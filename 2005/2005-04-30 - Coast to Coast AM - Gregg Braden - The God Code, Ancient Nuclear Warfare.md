@@ -9,15 +9,15 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 All right, we have something going on in the Bell household which I should tell you about. As you know, we have four cats. Four. Well, we're close to having number five. I'm afraid. Turns out a little white cat seems to be a female, about by a year or less old, has been coming up to our porch and laying on. You know, on the bench out there on the front porch, and so once again the Bells have deployed the Havahart trap. We have put in the Havahart trap a little bit of tuna fish, which they find totally irresistible. However, I must add, last night we put down you know two little dribbles of tuna fish before the Havahart trap, and this cat ate the two little dribbles of and then didn't go in and feast on the really big feast inside. Of course, the door would have closed, so we may have a very smart female cat on our hands. I'll let you know as developments occur. It could well be that during one of my programs tonight or tomorrow, this little girl will walk into our trap and then we have five cats. That's the way it's going to work out. We can't let her just stay out and fend for herself. We you know she's taken care of a couple of birds. We found the carcasses. So, she's hungry.
 
-All right. The following, what I'm going to do right now is sort of narrowcasting, you know, and I fully understand that, but that's okay. My hobby is amateur radio, as you know, and I'm here to tell you tonight there has been. I hope all the hams are listening, and if you're not, I'm going to repeat this tomorrow night, so you'll get to hear it twice. I'm doing that so that the hams out there can call up their friends and say, " Hey, listen." And I hope what I'm about to do turns out all right. So turn on the best radio you have. There's been a giant technical advance in ham radio, in single sideband communications. It's called ESSB, Enhanced Single Sideband. Now, you're about to hear two very short recordings that I just made. Actually, I didn't make them at all. A friend of mine, Ben, in Salem, Oregon, made them. So both of these recordings were made. Oh, I don't know, almost a thousand miles away. They're of me, but they're made about a thousand miles away. So they were recorded by the same station, about 900 or a thousand miles, whatever Salem is from here. The first recording you're going to hear is standard, single sideband that's been used for years by hams and other, you know, shortwave broadcasters, and it's the typical sort of Mickey Mouse sounding sideband. And the second represents the advance that I'm talking to you about. And for the hams out there, recorded by an ICOM radio at 3.6 kilohertz. So first the 2.4, and then the enhanced sideband. Let's see what sounds best to you. Here's the standard old usual 2.4. All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of two point four. Hello, test one two three four. I think you get the idea. Here's enhanced sideband. We go. Here we go. Good evening. This is W6 Oscar Bravo Bravo, located in Pahrump, Nevada, where it is a beautiful evening at about 65 degrees right now on a Saturday night. Absolutely wonderful, and I'm giving you a demonstration of what audio at 3.6 sounds like. All right, we'll hold it right there. So that should have been as plain to you as it was to me. This is a gigantic advance, and I'm doing it for two reasons. So that the hams out there who have never heard it before, if all they have is a 2.4 receiver, can hear it now. That's one good reason. The second reason is the organization that represents hams. You know, the ARRL. For some strange reason, even after the Federal Communications Commission has stated, without any equivocation, they will not regulate ham radio by bandwidth, and that's the question we're talking about here: bandwidth. They have put forward a proposal to the FCC that would, in fact, handcuff what has always been an experimental service. Ham radio is an experimental service. You know that's what we're here for-to experiment, to develop new things. And this ESSB is a new thing. And guess what, folks? The FCC just announced. I mean, this is an advance that amateur radio operators came up with. But it's so good, the FCC just announced that the commercial broadcast stations, shortwave broadcast stations, are going to start using it. This enhanced SSB. And again, the FCC said recently they wouldn't regulate ham radio by bandwidth. Nevertheless, one of the most exciting changes in ham radio, and it is an exciting change. I mean, after all, one more time, listen to the difference, please. Listen carefully. All right. This is W6OBB in Pahrump, Nevada. All right. That versus what you're going to hear now. Good evening. This is W6 Oscar Bravo Bravo. What is easier to listen to? Well, it's there's not much choice there, is there? So. So, you know, I petition the hams to write to the league or whatever, and say let's not do this. I mean, what, for example, if some really spiffy new digital thing comes along that, you know, would be four kilohertz, and we will have shot ourselves in the foot. That wouldn't be a good idea. I mean, radios that have been made hundreds, thousands, even hundreds of thousands of radios would suddenly be illegal because they would be too wide. We're talking about bandwidth here, and so instead of sounding like Mickey Mouse, it doesn't have to be that way anymore. As you can clearly hear, there is a significant difference. Now, I'll repeat this tomorrow night. So, if you have a friend who's a ham radio operator, call him up. Say, " Hey, listen, tomorrow night, because Art's going to-he's got something kind of important to talk about." That's ESSB.
+All right. The following, what I'm going to do right now is sort of narrowcasting, you know, and I fully understand that, but that's okay. My hobby is amateur radio, as you know, and I'm here to tell you tonight there has been. I hope all the hams are listening, and if you're not, I'm going to repeat this tomorrow night, so you'll get to hear it twice. I'm doing that so that the hams out there can call up their friends and say, "Hey, listen." And I hope what I'm about to do turns out all right. So turn on the best radio you have. There's been a giant technical advance in ham radio, in single sideband communications. It's called ESSB, Enhanced Single Sideband. Now, you're about to hear two very short recordings that I just made. Actually, I didn't make them at all. A friend of mine, Ben, in Salem, Oregon, made them. So both of these recordings were made. Oh, I don't know, almost a thousand miles away. They're of me, but they're made about a thousand miles away. So they were recorded by the same station, about 900 or a thousand miles, whatever Salem is from here. The first recording you're going to hear is standard, single sideband that's been used for years by hams and other, you know, shortwave broadcasters, and it's the typical sort of Mickey Mouse sounding sideband. And the second represents the advance that I'm talking to you about. And for the hams out there, recorded by an ICOM radio at 3.6 kilohertz. So first the 2.4, and then the enhanced sideband. Let's see what sounds best to you. Here's the standard old usual 2.4. All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of 2.4. Hello, test one two three four. I think you get the idea. Here's enhanced sideband. We go. Here we go. Good evening. This is W6 Oscar Bravo Bravo, located in Pahrump, Nevada, where it is a beautiful evening at about 65 degrees right now on a Saturday night. Absolutely wonderful, and I'm giving you a demonstration of what audio at 3.6 sounds like. All right, we'll hold it right there. So that should have been as plain to you as it was to me. This is a gigantic advance, and I'm doing it for two reasons. So that the hams out there who have never heard it before, if all they have is a 2.4 receiver, can hear it now. That's one good reason. The second reason is the organization that represents hams. You know, the ARRL. For some strange reason, even after the Federal Communications Commission has stated, without any equivocation, they will not regulate ham radio by bandwidth, and that's the question we're talking about here: bandwidth. They have put forward a proposal to the FCC that would, in fact, handcuff what has always been an experimental service. Ham radio is an experimental service. You know that's what we're here for-to experiment, to develop new things. And this ESSB is a new thing. And guess what, folks? The FCC just announced. I mean, this is an advance that amateur radio operators came up with. But it's so good, the FCC just announced that the commercial broadcast stations, shortwave broadcast stations, are going to start using it. This enhanced SSB. And again, the FCC said recently they wouldn't regulate ham radio by bandwidth. Nevertheless, one of the most exciting changes in ham radio, and it is an exciting change. I mean, after all, one more time, listen to the difference, please. Listen carefully. All right. This is W6OBB in Pahrump, Nevada. All right. That versus what you're going to hear now. Good evening. This is W6 Oscar Bravo Bravo. What is easier to listen to? Well, it's there's not much choice there, is there? So. So, you know, I petition the hams to write to the league or whatever, and say let's not do this. I mean, what, for example, if some really spiffy new digital thing comes along that, you know, would be four kilohertz, and we will have shot ourselves in the foot. That wouldn't be a good idea. I mean, radios that have been made hundreds, thousands, even hundreds of thousands of radios would suddenly be illegal because they would be too wide. We're talking about bandwidth here, and so instead of sounding like Mickey Mouse, it doesn't have to be that way anymore. As you can clearly hear, there is a significant difference. Now, I'll repeat this tomorrow night. So, if you have a friend who's a ham radio operator, call him up. Say, "Hey, listen, tomorrow night, because Art's going to-he's got something kind of important to talk about." That's ESSB.
 
 Now, let's look briefly at the rest of the world. Distressed, out of cash, in disguise-it seems a missing Georgia bride to be turned up on a seedy stretch of Route 66 and told authorities Saturday that she'd been abducted. Then finally copped to the truth. Seems she fled the feeling of pressure she had about her looming wedding. Jennifer Wilbanks, 32, was picked up by police after a bus trip that took her through Las Vegas, near me here to a payphone just outside Albuquerque, a 7-Eleven down there where she called her fiance John. This would be a dear John phone call, right? And said she'd been freed by kidnappers. So I don't know if that amounts to a dear John or John. I'm nervous. We'll try it later, kind of thing. Two veiled women shot at a tour bus, and a man, the brother of one shooter and the fiance of the second, blew himself up as he leapt off a bridge during a police chase on Saturday. All three attackers died, and nine people, four of them foreigners, were wounded. In an apparent revival of violence against Egypt's vital tourism industry, as a matter of fact, when I, when Ramona and myself were in Egypt, we barely escaped a big slaughter that occurred there.
 
-Oh, this is sort of another program note. I know I promised last week, last weekend, that you would hear George Lutz of the Amityville Horror, and somehow the left hand and the right hand didn't know what they were doing. It ended up with a repeat of the incredible Evelyn Paglini, but not what was promised, which was George Lutz. There's a big deal going on now about the Amityville Horror, as you know, with the remake out. And so we received so many emails. So many, in fact. This guy goes on. I didn't go out. He had told all his friends, so he says I didn't go out the next day for fear of facing the wrath of my friends. It was also meant to be an introduction for many of them to Coast to Coast, and what an introduction it would have been. Well, and here's another one. I was disappointed when the rebroadcast of the George Lutz interview did not air on 4/24/05. I pray you decide to air this interview in the very near future, or make it a blast from the past show that perhaps the subscribers can listen to. All right, well you're saved. What we're going to do because we got so many emails, I mean it was a tragic technical screw up of some kind. I don't know what happened. We are going to replay the George Lutz interview next Saturday, May seventh. So I really feel very badly about that. I'm poorly about it. I'm very sorry we didn't get it on. It's just one of those things, and so we'll get it on May seventh. It is really worth hearing. George Lutz was an amazing interview. The real story of the real Amityville horror, and it's quite a story. So coming up May seventh.
+Oh, this is sort of another program note. I know I promised last week, last weekend, that you would hear George Lutz of the Amityville Horror, and somehow the left hand and the right hand didn't know what they were doing. It ended up with a repeat of the incredible Evelyn Paglini, but not what was promised, which was George Lutz. There's a big deal going on now about the Amityville Horror, as you know, with the remake out. And so we received so many emails. So many, in fact. This guy goes on. I didn't go out. He had told all his friends, so he says I didn't go out the next day for fear of facing the wrath of my friends. It was also meant to be an introduction for many of them to Coast to Coast, and what an introduction it would have been. Well, and here's another one. I was disappointed when the rebroadcast of the George Lutz interview did not air on 4/24/05. I pray you decide to air this interview in the very near future, or make it a blast from the past show that perhaps the subscribers can listen to. All right, well you're saved. What we're going to do because we got so many emails, I mean it was a tragic technical screw up of some kind. I don't know what happened. We are going to replay the George Lutz interview next Saturday, May 7th. So I really feel very badly about that. I'm poorly about it. I'm very sorry we didn't get it on. It's just one of those things, and so we'll get it on May 7th. It is really worth hearing. George Lutz was an amazing interview. The real story of the real Amityville horror, and it's quite a story. So coming up May 7th.
 
-More than four years after solar maximum, the sun continues to produce very big sunspots. There is one transiting the solar disk now. It would be about five times the size of planet Earth. That's big. In other words, big enough to see with the unaided eye. But please do not look at the sun without aid, or you may end up blind as a bat. The sun can hurt you, so be very careful about that. But there is indeed a very very large sunspot up there. Seek. All right, I'm already getting assailed by tons and tons of fast blast. Gary in Newberg, Oregon says, " All right, you sounded great on the SSB. I'll write and support it." Well, write the league and support it. The AAR, the American Radio Relay League. And Aaron in Ontario says, ' Outrage is what I feel about what the FCC is doing.' Wrong. It's not the FCC. This is a proposal to the FCC that is going to be made by the American Radio Relay League that I think is terribly misguided. And then I've got about ten people begging me to do it one more time. Okay, very briefly, this is a standard recorded at the same distance by the same person on the same well, not the same night, actually different nights. At any rate, one is 2.4, the standard old, in my opinion, Mickey Mouse sounding hard to listen to sideband. Here you go. All right, this is W6OBB in Pahrump, Nevada with a brief recording at standard bandwidth of 2.4. Sounds a little. Hello, test one two three four. Once again, this is a recording at standard bandwidth generally used at 2.4. Hello, test one two three four. W6OBB. Sounds a little Mickey Mouseish, right? A little thin. Well, here it is, not quite so thin. Good evening. This is W6 Oscar Bravo Bravo, located in Pahrump, Nevada. It is a beautiful evening at about 65 degrees right now on a Saturday night. Absolutely wonderful, and I'm giving you a demonstration of what audio at 3.6 sounds like. So there you have it from Pahrump, Nevada. I'm Art Bell W6OBB. There you have it, indeed. That's quite a difference, I would say. Now I don't know if it's coming through your radios and you're able to hear the difference. It was my hope that you could. I mean, it is a gigantic, gigantic advance. And being an experimental band, we don't want to go backwards. We want to go forward. There's so much excitement about this on the ham bands. Anyway, I'll repeat that tomorrow night. So if you didn't get a chance to get it or whatever, please now, don't fast blast me. Wait until tomorrow night. We'll repeat it.
+More than four years after solar maximum, the sun continues to produce very big sunspots. There is one transiting the solar disk now. It would be about five times the size of planet Earth. That's big. In other words, big enough to see with the unaided eye. But please do not look at the sun without aid, or you may end up blind as a bat. The sun can hurt you, so be very careful about that. But there is indeed a very very large sunspot up there. Seek. All right, I'm already getting assailed by tons and tons of Fast Blasts. Gary in Newberg, Oregon says, "All right, you sounded great on the ESSB. I'll write and support it." Well, write the league and support it. The ARRL, the American Radio Relay League. And Aaron in Ontario says, 'Outrage is what I feel about what the FCC is doing.' Wrong. It's not the FCC. This is a proposal to the FCC that is going to be made by the American Radio Relay League that I think is terribly misguided. And then I've got about ten people begging me to do it one more time. Okay, very briefly, this is a standard recorded at the same distance by the same person on the same well, not the same night, actually different nights. At any rate, one is 2.4, the standard old, in my opinion, Mickey Mouse sounding hard to listen to sideband. Here you go. All right, this is W6OBB in Pahrump, Nevada with a brief recording at standard bandwidth of 2.4. Sounds a little. Hello, test one two three four. Once again, this is a recording at standard bandwidth generally used at 2.4. Hello, test one two three four. W6OBB. Sounds a little Mickey Mouseish, right? A little thin. Well, here it is, not quite so thin. Good evening. This is W6 Oscar Bravo Bravo, located in Pahrump, Nevada. It is a beautiful evening at about 65 degrees right now on a Saturday night. Absolutely wonderful, and I'm giving you a demonstration of what audio at 3.6 sounds like. So there you have it from Pahrump, Nevada. I'm Art Bell W6OBB. There you have it, indeed. That's quite a difference, I would say. Now I don't know if it's coming through your radios and you're able to hear the difference. It was my hope that you could. I mean, it is a gigantic, gigantic advance. And being an experimental band, we don't want to go backwards. We want to go forward. There's so much excitement about this on the ham bands. Anyway, I'll repeat that tomorrow night. So if you didn't get a chance to get it or whatever, please now, don't fast blast me. Wait until tomorrow night. We'll repeat it.
 
-This is worrisome. Do you remember when Ed Dames talked about bees? Bees dying. Said a lot of bees would die. Hello, Art. I just saw this on mainstream TV about the honeybees dying. All half of them are already dead. It brought back for me what Dames- Ed Dames said. Eek! By last spring, by late spring rather, we could see an awful lot of bees die. Warned Laurence Cutts, a bee inspector with the Florida Division of Plant Industry, we're in considerable trouble. U.S. Beekeeper Jane Beckman said, " This bee die-off is nearly unprecedented." I've been on the bee biology list a long, long time, and there's no record of a bee die-off of this magnitude. In the U.K. It's the United Kingdom. Peter Dalby said that Varroa is already responsible for some keepers losing up to 90 percent of hive populations. That's incredible.
+This is worrisome. Do you remember when Ed Dames talked about bees? Bees dying. Said a lot of bees would die. Hello, Art. I just saw this on mainstream TV about the honeybees dying. All half of them are already dead. It brought back for me what Dames- Ed Dames said. Eek! By last spring, by late spring rather, we could see an awful lot of bees die. Warned Laurence Cutts, a bee inspector with the Florida Division of Plant Industry, we're in considerable trouble. U.S. Beekeeper Jane Beckman said, "This bee die-off is nearly unprecedented." I've been on the bee biology list a long, long time, and there's no record of a bee die-off of this magnitude. In the U.K. It's the United Kingdom. Peter Dalby said that Varroa is already responsible for some keepers losing up to 90 percent of hive populations. That's incredible.
 
 And if that's not enough for you, that's in the category of bees. We now have exploding toads, and I'm sure if you listen to the program last week, George could not have avoided reading about exploding toads. Boom! More than a thousand toads have indeed puffed up and exploded in a Hamburg pond in recent weeks, and German scientists have no explanation whatsoever for what could be causing the combustion. Both the pond's water and the body parts-ooh, that sounds awful-of the toads have been tested, but scientists have been unable to find bacteria or any kind of virus or anything that would cause the toads to swell up and pop. So a thousand, a thousand toads have blown up in a pond in Germany. Good Lord, that is absolutely, absolutely awful. You know, you're sitting at your local pond. Can you imagine just sitting at your local pond, enjoying the sounds of the pond and the water and the little insects that are buzzing around? When kaboom, a frog blows up. Absolutely, sort of ruin everything for you, wouldn't it?
 
@@ -29,10 +29,10 @@ Oil prices. How are you doing at the pump out there, folks? Listen to this. Will
 All right, we're about to go into open lines. So the numbers are a little different through the weekend. Listen very carefully for that which is appropriate to you.
 
 [00:23:25] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:06] Art Bell:  
-Top of the hour comes Gregg Braden and The God Code, The Secret of Our Past, the Promise of Our Future. He's an expert at connecting the past and future, and he thinks he's found something in our genes. There is- and strange. All right, to the phones we go. First time caller line, you're on the air. Hello.
+Top of the hour comes Gregg Braden and The God Code, The Secret of Our Past, the Promise of Our Future. He's an expert at connecting the past and future, and he thinks he's found something in our genes. There is- and strange. All right, to the phones we go. First-time caller line, you're on the air. Hello.
 
 [00:24:35] Caller 1:  
 Yes. Good morning, Art.
@@ -131,7 +131,7 @@ Oh, even my like my Ranger 2950?
 There's nothing, sir, that cannot be modified.
 
 [00:28:12] Caller 2 (Justin):  
-All right,
+All right.
 
 [00:28:13] Art Bell:  
 It's just a matter of will.
@@ -203,13 +203,13 @@ Yes.
 Well, there's going to be more and more of that as time goes on. So we had, in my opinion, sir, better get off our collective duffs and start doing some alternative energy work fast. There ought to be a Manhattan-style project to move America as quickly as possible into all these. You know, there's no single answer. There's really no magic bullet in this area. We're going to have to do biodiesel. We're going to have to do solar panels and wind and every other form of energy that we can muster up. And we're going to have to start doing it damn soon, or we're going to be in trouble. Wildcard line, you're on the air. Hi. Hello. Hello.
 
 [00:30:00] Caller 4:  
-Hey,
+Hey.
 
 [00:30:01] Art Bell:  
 Yes, yes, yes, yes.
 
 [00:30:03] Caller 4:  
-Hey, I wanted to talk about the jogger that went missing. News recently,
+Hey, I wanted to talk about the jogger that went missing on the news recently.
 
 [00:30:08] Art Bell:  
 The lady who apparently got cold high heels and yeah,
@@ -221,7 +221,7 @@ Yeah. I think that was the weirdest story, and it almost seems like the way the 
 Well, you know, we worry a lot of course, about kidnappings, and they thought that's what it was, and that's why it became a story. If she had just gotten cold feet, that would have been one thing, but to come up with that story because of it, that's why she got the attention.
 
 [00:30:37] Caller 4:  
-But the idea that she perpetrated a hoax, it was really the media that perpetrated a hoax on the American people. At first, you know, they said she got abducted, and
+But the idea that she perpetrated a hoax, it was really the media that perpetrated a hoax on the American people. At first, you know, they said she got abducted, and -
 
 [00:30:45] Art Bell:  
 Well, that's not the media's fault. I mean, it was thought she was abducted because that's what the message that went back that she was abducted, right? So, it's not the media that perpetrated the hoax. The media just sort of reported what really happened, I guess. East of the Rockies, you're on the air. Hello.
@@ -266,7 +266,7 @@ Man, I'll tell you the ratings were incredible.
 Listen, let me tell you real quick. We had the-I won't mention the-the talk show host who was on in your spot last year.
 
 [00:31:41] Art Bell:  
-Yes,
+Yes.
 
 [00:31:41] Caller 5 (Tom):  
 And we all missed you a lot. And maybe you know some of us sent in emails and we called. So we're glad to have you here. You've been here a while, but it's just a pleasure, Art.
@@ -290,7 +290,7 @@ Well, what do you think they were doing?
 Well, they were after these white lights, and the reason I know this about 17 or 18 minutes into us watching this, my wife and I, out the window, two of them came close enough that we could just see what they were. They were just white circles. We couldn't see any you know anything physical there. And as one of the Sikorsky helicopters peeled off to turn around towards it, they just took off for it. They were gone. And there were quite a few over. And you know we thought well we'd see something on the news here or something, but nothing was ever played. But that they were up there for about an hour and a half. And the activity lasted probably over forty minutes.
 
 [00:33:36] Art Bell:  
-Well, that's bizarre. Maybe somebody will call in with an explanation. You know, some kind of exercise going on or something. West of the Rockies, you're a dial tone, so we'll not talk to you. First time caller line, you're on the air. Hi.
+Well, that's bizarre. Maybe somebody will call in with an explanation. You know, some kind of exercise going on or something. West of the Rockies, you're a dial tone, so we'll not talk to you. First-time caller line, you're on the air. Hi.
 
 [00:33:49] Caller 6:  
 Oh my God, I am.
@@ -374,13 +374,13 @@ Really? What have you read?
 I read that there is a certain computer game. How do you want me to spill the beans, or would you like to have the honor?
 
 [00:36:17] Art Bell:  
-I don't care. You go and spill them.
+I don't care. You go ahead and spill them.
 
 [00:36:19] Caller 7:  
-Okay. I had read in the most recent issue of Computer, or excuse me, a PC Gamer,
+Okay. I had read in the most recent issue of Computer, or excuse me, of PC Gamer -
 
 [00:36:25] Art Bell:  
-Yeah,
+Yeah.
 
 [00:36:25] Caller 7:  
 About a game coming out called Prey that features clips of you doing voiceover with callers reporting UFO activity that correlates with events in the games, and I was very interested to know if that was true or not.
@@ -389,10 +389,10 @@ About a game coming out called Prey that features clips of you doing voiceover w
 Yes, I believe that is to be true.
 
 [00:36:46] Caller 7:  
-Oh, how much voiceover work have you done, or have you?
+Oh, how much voiceover work have you done, or have you not?
 
 [00:36:49] Art Bell:  
-Absolutely none yet. It's arranged to be done, so I'll I guess I'll be doing it.
+Absolutely none yet. It's arranged to be done, so I'll - I guess I'll be doing it.
 
 [00:36:54] Caller 7:  
 Oh, good deal, good deal. I look forward to buying that game when it comes out.
@@ -470,7 +470,7 @@ How do you?
 Yep, it happened about. I remember my dad kept telling me, "Grandpa's dead," and I kept saying no. And I go to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream was like twenty after four in the morning. And I got go to school in the morning. Tell my mom about it. And probably just ten minutes later, phone rang. And my mom took it, went to the bathroom, and came out. Said Keith, your dad wants to talk to you. My parents were divorced.
 
 [00:39:22] Art Bell:  
-Okay, well, I think there and then he told you. I think there's absolutely no question that the human mind does receive these kinds of messages in the form of a dream or even in a waking state. I think there's no question about it. At least none in my mind. The only question remaining in my mind, and it'll probably forever be there is what's over on the other side of this physical existence. But the fact that we have increased abilities that we don't yet understand in our brains, I think, is almost simply without question. The living human brain, without question, has qualities that I think will not know about for decades or perhaps a hundred years yet. First time caller line, you're on the air. Hi.
+Okay, well, I think there and then he told you. I think there's absolutely no question that the human mind does receive these kinds of messages in the form of a dream or even in a waking state. I think there's no question about it. At least none in my mind. The only question remaining in my mind, and it'll probably forever be there is what's over on the other side of this physical existence. But the fact that we have increased abilities that we don't yet understand in our brains, I think, is almost simply without question. The living human brain, without question, has qualities that I think will not know about for decades or perhaps a hundred years yet. First-time caller line, you're on the air. Hi.
 
 [00:40:15] Caller 10 (Danny):  
 Hi, Art.
@@ -533,7 +533,7 @@ Yeah.
 No, we were running at pathetically small speeds. I'm talking about a time when Commodore was king. I'm talking about a time when a one gigabyte hard drive was unheard of. But I had eleven of them. A whole gigabyte! My God! I think it was a couple thousand bucks per drive. Oh my! How times have changed, eh? East of the Rockies, you're on the air. Hello.
 
 [00:42:20] Caller 11 (Jeff):  
-Hi Art. This is Jeff from Birmingham.
+Hi, Art. This is Jeff from Birmingham.
 
 [00:42:22] Art Bell:  
 Yo, Jeff.
@@ -581,7 +581,7 @@ Very quickly. Both Boeing and Lockheed Martin, with the Zenit Sea Launch and Atl
 All right, thanks. Take care. We've got a break. We're at top of the hour here. We're going to pause, and then we're going to talk with Gregg Braden. He's been on before. He's a fascinating guy.
 
 [00:45:57] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:46:38] Art Bell:  
 It is indeed. Good morning. Coming up, Gregg Braden, New York Times best-selling author. Gregg Braden has been a featured guest for international conferences and media specials exploring the role of spirituality in technology. That in itself is extremely interesting. He is a former senior computer systems designer for Martin Marietta Aerospace, a computer geologist for Phillips Petroleum, and a technical operations supervisor for Cisco Systems. Gregg is now considered a leading authority on bridging the wisdom of the past with the science, medicine, and peace, I hope, of our future. His journeys into the remote mountain villages, monasteries, and temples of times past, coupled with his background in the hard sciences, uniquely qualify him to bring the benefit of long lost traditions to the forefront of our lives today. From his groundbreaking book Awakening to Zero Point to his pioneering work in Walking Between the Worlds, and the controversy of the Isaiah Effect, Gregg Braden ventures beyond the traditional boundaries of science and spirituality, offering meaningful solutions to the challenges of our time. His most recent book, The God Code, describes the 12-year-long project and the remarkable discovery that now reveals the text message. Get this, coded as the DNA within every cell of every life. That would mean all of us. In a moment, Gregg Braden.
@@ -734,7 +734,7 @@ The introduction into the cells of all life. It is a very brief message. And we 
 Well, I'm dying to know, and everybody else is too. So, how much have you actually found it before you give it to me? How much have you actually found in there? You found this. Have you found more? Is there more yet to find?
 
 [01:02:33] Gregg Braden:  
-The introduction has been found, validated, and confirmed by the experts, and I'm comfortable sharing that. The deeper layers of the message, until we can validate precisely everything that's happening, I feel responsibility to have that all confirmed and validated before. And we're still working on it. We don't know. We simply don't know what all the deeper layers are saying to us. But I'd like to share early on, right now, the introduction into the cells of all life, from a single cell amoeba to a blade of grass to the complexity of a human, at this topmost layer reads the same, and it literally reads as the words " God eternal within the body." God eternal within the body. And when we look at a strand of DNA, at the topmost layer, we're literally looking at different combinations of those words of God within the body.
+The introduction has been found, validated, and confirmed by the experts, and I'm comfortable sharing that. The deeper layers of the message, until we can validate precisely everything that's happening, I feel responsibility to have that all confirmed and validated before. And we're still working on it. We don't know. We simply don't know what all the deeper layers are saying to us. But I'd like to share early on, right now, the introduction into the cells of all life, from a single cell amoeba to a blade of grass to the complexity of a human, at this topmost layer reads the same, and it literally reads as the words "God eternal within the body." God eternal within the body. And when we look at a strand of DNA, at the topmost layer, we're literally looking at different combinations of those words of God within the body.
 
 [01:03:30] Art Bell:  
 God eternal
@@ -776,7 +776,7 @@ Well, it is amazing, and what's even more amazing is although we used ancient bi
 That's almost impossible. So, all right, hold on. Gregg Braden is my guest. So, found within the genetic code, all of us, the message, unambiguous message, God eternal within the body. Man, oh man, if that's true, if that's true.
 
 [01:07:41] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:08:28] Art Bell:  
 Always love this song. You know who that is? George Harrison. Because it's simple and it's happy. Kind of like the message that Gregg Braden has found simple and kind of happy. I'd say, wouldn't you? Anyway, we'll be right back. Stay right where you are.
@@ -884,7 +884,7 @@ Oh, you've confirmed that.
 No, I'm saying if we do,
 
 [01:17:54] Art Bell:  
-If we do,
+If we do.
 
 [01:17:55] Gregg Braden:  
 If we do, then it suggests that we have a common heritage. And number three, because we find this message in even the simplest forms of life, and in the most ancient forms, it suggests that the intelligence responsible pre-exists, preceded those forms of life.
@@ -917,7 +917,7 @@ All those different. There was even a movie that came out a few years ago called
 I saw it. Yes.
 
 [01:19:52] Gregg Braden:  
-Genetic sequence of someone in our future. Those bases that make up all life. It is a combination. Those bases are literally made of the words " God within the body," " God eternal within the body." So as we're as we are looking at the way that DNA is sequenced, we're looking. It's not that the message is hidden in the DNA; it's that the DNA literally is the message. We are made of these different sequences of God within the body, at this uppermost level.
+Genetic sequence of someone in our future. Those bases that make up all life. It is a combination. Those bases are literally made of the words "God within the body," "God eternal within the body." So as we're as we are looking at the way that DNA is sequenced, we're looking. It's not that the message is hidden in the DNA; it's that the DNA literally is the message. We are made of these different sequences of God within the body, at this uppermost level.
 
 [01:20:25] Art Bell:  
 Well, if that if the pattern is that apparent that when you sat and looked at the DNA, you said, "My God, there is a I see a pattern."
@@ -965,7 +965,7 @@ And then we take those numbers and we apply the ancient rules of gematria, allow
 But I guess I was saying, if it was Joshua, then it really couldn't be Buddha, could it? Or if it could, how?
 
 [01:24:18] Gregg Braden:  
-Well, it could. From this perspective, it couldn't. And
+Well, it could. From this perspective, it couldn't. And -
 
 [01:24:24] Art Bell:  
 There you are. It couldn't. Thank you.
@@ -1007,7 +1007,7 @@ Well, yes, precisely. And the correlation is that it appears that the message in
 All right, hold it right there. Gregg Braden is my guest. Yahweh, huh? So does that cross to all others? No, not necessarily. So it seems awfully conveniently Western, doesn't it? We'll take that issue up when we get back with Gregg Braden in the middle of the night, which is where we do our best work. I'm Art Bell.
 
 [01:30:05] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:30:46] Art Bell:  
 It is. My guest is Gregg Braden, and he's a scientist. Now, he's been trained to look for pattern recognition. That is to say, looking at anything and finding within it patterns, things that repeat again and again. And he claims he's found it in our own DNA. Our DNA is, of course, the internal instruction that basically tells our body what to do. And the message is God eternal within the body, or the name Yahweh Yah, the Yah sound, which is apparently, and I'm going to clarify this one more time, but apparently, is common throughout the world. The world's religions, and then it also crosses over to speech. In a moment, Gregg will be right back. Once again, Gregg Braden. Gregg, welcome back.
@@ -1043,7 +1043,7 @@ Well, precisely what it says is that the potential, the potential exists within 
 Right.
 
 [01:33:30] Gregg Braden:  
-This is one of the things that's so exciting about this. Art, I just had the opportunity late last year to present this material to a closed conference of military medical personnel, and one of the things that they were excited about, they said, " Okay, if DNA, if we can actually translate DNA in the text that we read, like the pages of a newspaper,
+This is one of the things that's so exciting about this. Art, I just had the opportunity late last year to present this material to a closed conference of military medical personnel, and one of the things that they were excited about, they said, "Okay, if DNA, if we can actually translate DNA in the text that we read, like the pages of a newspaper,
 
 [01:33:54] Art Bell:  
 Right?
@@ -1058,7 +1058,7 @@ So you think it could get there?
 I believe that's where we're going right now. As we go into the deeper layers, as the algorithm is developed, we'll be able to take the sequence, all the C T A G G A T T C A's,
 
 [01:34:24] Art Bell:  
-Yes,
+Yes.
 
 [01:34:25] Gregg Braden:  
 From any tissue and any body and any life form, run it through the algorithm, and it's going to tell us in the language of our choice, whether it's Hebrew or Arabic or English, what it is that that DNA is actually expressing.
@@ -1130,19 +1130,19 @@ But from what I understand, you've told me so far, you don't really need the spi
 That's correct. The spirituality comes from the fact that they are spiritual texts, such as the Sefer Yetzirah.
 
 [01:40:24] Art Bell:  
-Well, that's fine,
+Well, that's fine.
 
 [01:40:25] Gregg Braden:  
-And so
+And so -
 
 [01:40:26] Art Bell:  
 That doesn't bother me. What bothers me is that there was no okay. Here's what I believe. So we'll make this mean that there was none of that baloney in there. This is just pattern recognition.
 
 [01:40:39] Gregg Braden:  
-Yeah, we're just following numbers. We're linking the numbers when we convert
+Yeah, we're just following numbers. We're linking the numbers when we convert -
 
 [01:40:42] Art Bell:  
-Exactly
+Exactly.
 
 [01:40:43] Gregg Braden:  
 DNA into numbers, and we match those numbers with the numbers of the ancient alphabets. We plug in letters where the numbers used to be, and say, "Tell me what this says." This is what it says.
@@ -1169,22 +1169,22 @@ They ask him. They said, "Dr. Sagan, why should we fund this project? Although i
 Well, it would no, it would change the world. If the world suddenly realized that there was an unambiguous, real message in our own DNA that there is God eternal, reads the same within our body. If that message really existed, that certainly would change the world.
 
 [01:43:22] Gregg Braden:  
-I would like to think
+I would like to think -
 
 [01:43:23] Art Bell:  
 In many good ways.
 
 [01:43:24] Gregg Braden:  
-I would like to think that that possibility exists. Many people have said is it's such a short message. Isn't there more? Well, to me, that's like saying we only found one temple on Mars. It is a short message.
+I would like to think that that possibility exists. What many people have said is it's such a short message. Isn't there more? Well, to me, that's like saying we only found one temple on Mars. It is a short message.
 
 [01:43:37] Art Bell:  
 No, this will do.
 
 [01:43:38] Gregg Braden:  
-And there's more. And as we go into, I debated. This breakthrough came in 2001, and I debated whether or not
+And there's more. And as we go into, I debated. This breakthrough came in 2001, and I debated whether or not -
 
 [01:43:46] Art Bell:  
-To hold off
+To hold off?
 
 [01:43:47] Gregg Braden:  
 To share it. Share it now, or to hold off until we had deeper layers. And where we were after 9/11 and in 2001, I chose to go forward with this part of the work because it takes, as you know, it takes a year, year and a half, two years for a new way of looking at things to really take hold and for people to really grasp the significance.
@@ -1193,10 +1193,10 @@ To share it. Share it now, or to hold off until we had deeper layers. And where 
 Gregg, who has looked at your methodology?
 
 [01:44:11] Gregg Braden:  
-Well, it's gone to the universities. It's gone to that the publisher sent it out to. It's gone to other peers, other researchers. I've had letters from everything from rabbis to Catholic priests to anthropologists and scientists. They each interpret it differently to mean something different from their walk of life. But what they're saying is, what I mean, the letters say, Gregg, we can't say why this message is there. But if we do what you just did, the message exists. It's there. And
+Well, it's gone to the universities. It's gone to that the publisher sent it out to. It's gone to other peers, other researchers. I've had letters from everything from rabbis to Catholic priests to anthropologists and scientists. They each interpret it differently to mean something different from their walk of life. But what they're saying is, what I mean, the letters say, Gregg, we can't say why this message is there. But if we do what you just did, the message exists. It's there.
 
 [01:44:45] Art Bell:  
-If we do what you just did, if we do what you just did,
+And if we share what you just did, if we do what you just did?
 
 [01:44:49] Gregg Braden:  
 Sure, I shared it in the book. I mean, you can do it on a paper napkin at your kitchen table with your family and friends. Once you understand how this works, there are no secrets. I wanted everyone to see.
@@ -1283,7 +1283,7 @@ I've had very little controversy with regard to the methodology once the documen
 All right, hold it right there. We're at the bottom of the hour, and so if there's little controversy about the methodology used and the message is clear, then well, then what are we waiting for? Because we're all connected in the very same way.
 
 [01:50:59] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:56] Art Bell:  
 It is. My guest is Gregg Braden, and I must admit, I find this absolutely fascinating. The whole concept is fascinating. If the methodology is sound, and so far it would seem to be, and the message is really there in our DNA, that message being God or eternal God eternal within the body, then that would seem so clear and nearly so universal that its acceptance, underline that word very important, would change the world.
@@ -1478,7 +1478,7 @@ Sure.
 It'll be fascinating to see what they have to say. Gregg Braden is my guest. He'll relax for a moment. You will prepare your questions, call, and of course, when you get on the air, turn your radios down. Right from the high desert, the middle of the night, the darkness. This is Coast to Coast AM. Good morning.
 
 [02:13:30] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:14:11] Art Bell:  
 Good morning, everybody. Patrick in Lafayette, Louisiana says, "Hey, Art, I thought the Bible code was amazing, but this takes the cake. If this is completely true, this DNA code will change people. It'll make people that don't believe in God believe. This code can change the world, connect people." Patrick, Lafayette, Louisiana. I suppose if everybody bought it, if everybody believed it, if everybody understood it, it would, in fact, do that. We'll be right back.
@@ -1490,22 +1490,22 @@ Well, I'll tell you, it would indeed change the world, wouldn't it? But you see,
 My senses are that, based on what we know about the field that connects all things, the way it connects all things, it's not that they have to be convinced of anything. I, I've seen under laboratory conditions, we've seen the experiments in major U.S. cities when a certain number of people shift the way that they feel about themselves and their world, the whole benefits from that because we're all linked into the same field. We're all linked into the same consciousness.
 
 [02:15:56] Art Bell:  
-Oh,
+Oh.
 
 [02:15:57] Gregg Braden:  
 This is what the studies at Princeton University were all about.
 
 [02:15:59] Art Bell:  
-Exactly,
+Exactly.
 
 [02:16:00] Gregg Braden:  
-GCP Global Consciousness Project.
+GCP, Global Consciousness Project.
 
 [02:16:02] Art Bell:  
 Right, I'm watching that like a hawk.
 
 [02:16:04] Gregg Braden:  
-And
+And -
 
 [02:16:05] Art Bell:  
 And that's kind of what allows me to buy into the whole thing, really. You know, in a lot of ways, I'm under. I'm beginning, I think, to grasp and understand this universal consciousness that seems connected, absolutely connected. That's all there is to it. I've seen it work. I've seen it happen. I've seen it demonstrated. It seems real. So you're saying that once this is understood by enough people, it will be shared at a level that we don't exactly understand yet, but nevertheless shared.
@@ -1538,7 +1538,7 @@ Well, I don't know that we can arrange that for you, but we can arrange perhaps 
 Sure. Well, it's on the website, `greggbraden.com`.
 
 [02:18:36] Art Bell:  
-Right,
+Right.
 
 [02:18:37] Gregg Braden:  
 Gregg with two G's, and there's contact information on there. I'm on the road, so it all goes through my office in Santa Fe, New Mexico.
@@ -1577,7 +1577,7 @@ My sense is that I think we're going to find a replica of some of our most cheri
 You don't suppose they might find what was inscribed on tablets as well as now cells, do you?
 
 [02:19:57] Gregg Braden:  
-It's a possibility, and I'll just be very very clear. Art, I haven't seen that yet, so I don't want to imply that I have. But
+It's a possibility, and I'll just be very very clear. Art, I haven't seen that yet, so I don't want to imply that I have. But -
 
 [02:20:05] Art Bell:  
 No, I asked you for speculation.
@@ -1655,7 +1655,7 @@ Well, the you know the implications. I mean, we can intuit what our bodies are s
 Talking to tissue. All right, east of the Rockies, you are on the air with Gregg Braden. Good morning.
 
 [02:25:10] Caller 14:  
-Yes, hi Gregg.
+Yes, hi, Gregg.
 
 [02:25:11] Gregg Braden:  
 Good morning.
@@ -1703,10 +1703,10 @@ Well, I'm happy to hear your voice. You have a question for me this morning?
 I have two things I want to run by you. I wanted to ask you. First of all, are you aware? Well, this is what I believe. I have been doing research on the symbol of the twin snakes and the caduceus, and how it relates to our DNA-the symbol of our DNA, the strands-and I believe that we've known since the beginning of time about the sacredness of DNA, or the sacredness in symbolisms, and because it's everywhere in ancient times, and we've never really been able to figure out exactly what they were saying with all of these snakes entwined. And Western civilizations demonized snakes, so we didn't get very far. I don't think. With and I was going to ask you what your opinion is about that. Somehow, it was instilled in us somewhere along the line, just as a symbol before language, as something sacred. And hello?
 
 [02:26:57] Gregg Braden:  
-Yes,
+Yes.
 
 [02:26:58] Caller 15 (Olwen):  
-And did you were you aware of that?
+And did you - were you aware of that?
 
 [02:27:00] Gregg Braden:  
 Well, certainly.
@@ -1718,7 +1718,7 @@ Well, I thought maybe you might be. But the other thing I wanted to ask you abou
 Ma'am, I don't think Gregg Braden is a biblical expert.
 
 [02:27:39] Caller 15 (Olwen):  
-No,
+No.
 
 [02:27:40] Art Bell:  
 If you want to comment on this, Gregg,
@@ -1751,7 +1751,7 @@ All right, west of the Rockies, you're on the air with Gregg Braden. Good mornin
 Good morning, Mr. Bell. I have two questions if time allows for Gregg.
 
 [02:30:14] Art Bell:  
-All right,
+All right.
 
 [02:30:14] Caller 16 (Blair):  
 Gregg, this is Blair in Sedona, Arizona. How you doing?
@@ -1802,7 +1802,7 @@ All right. Well, time relates in another way. We're breaking here, Gregg, but I 
 That's the race we're in, everybody. That's the race. On the one side, we've got God eternal within the body, perhaps somewhat as yet unrealized, and on the other side, we've got war, which in this modern technological age means the end of all.
 
 [02:35:24] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:36:06] Art Bell:  
 It is, and if that's the race, well, as you look around the world right now, if you answer absolutely honestly, which side do you think is winning right now? My guest is Gregg Braden. His book is The God Code: The Secret of Our Past, the Promise of Our Future. Well, I wonder if it's a promise, Gregg. As I mentioned, we're in a race. I think you would agree with that, acknowledging the possibility of blowing ourselves to smithereens. So, if you consider that we're in that race, and you look around the world right now, how are we doing?
@@ -1874,7 +1874,7 @@ But you agree there could be electromagnetic influence of some sort.
 Oh, certainly, certainly. Electromagnetic is part of it, and it's it goes even beyond that. It goes into scalar kinds of information for the engineers listening out there.
 
 [02:42:08] Art Bell:  
-Gotcha. Wildcard line, you're on the air with Gregg Braden. Hi,
+Gotcha. Wildcard line, you're on the air with Gregg Braden. Hi.
 
 [02:42:11] Caller 18 (Michael):  
 Hello, Art. It's a pleasure to be on the show. My name is Michael. Gregg, I'd like to talk to you about a few things. I don't think you're aware of it, but I believe that you may very well be the next Oppenheimer in history. It seems like what you're talking about is not so much a message, but possibly the Tetragrammaton. This Yahweh, you know, is actually the Jewish Tetragrammaton Yud Hey Vav Hey for the unspeakable name of God, and this is supposed to be the name that God spoke when creation was manifested, and it's believed that if mankind ever actually understands this name and is able to pronounce it, that all life in the universe would cease to exist. This is a very strong part of Jewish mysticism and Kabbalah, and I'm wondering if you're aware of this, and if you're aware of the possible ramifications of the work that you're doing, that you may not actually be decoding a message, but you may actually be undoing creation itself.
@@ -1907,19 +1907,19 @@ It's very interesting.
 Yes. East of the Rockies, your turn with Gregg Braden. Hello.
 
 [02:44:58] Caller 19:  
-Art, thanks so much for working two of the Beatles and tonight's incredibly important subject.
+Art, thanks so much for working two of the Beatles in tonight's incredibly important subject.
 
 [02:45:02] Art Bell:  
 You're very wel-
 
 [02:45:02] Caller 19:  
-The only one you missed was Lennon's " Across the Universe." Guys, I love this subject because it represents the world's ultimate paradox, or maybe division. It's become understood that the ultimate divine, in most religions, like mostly Western, cannot be defined by logic, but rather should simply be felt through the spirit or soul, through the definition of the word that we call faith. Yet it was logical science, thought, philosophy, that first introduced an above all, end all entity that must exist simply because the mind of man recognized it. To go back to the reference of the Koran, its diehard worshippers like those in Jakarta praise medicine, astronomy, and mathematics as arts that give direct glory to God. This leads to my question regarding the Time Magazine cover story of October '04 by who is it? Jeff Kluger called The God Gene, and I was wondering about your impressions of it. And second of all, in being raised Roman Catholic myself, I was always taught to believe that the division between science and faith was ultimate, and when the two worlds did combine, that it was an end of times. Yet, you know, being the one world religion, yet the ultimate religion actually is God's way of communicating, again through mathematics and everything else, is it actually? Does it more relate to the 2012 scenario, to where it's actually an age of enlightenment more so than an age of ending?
+The only one you missed was Lennon's "Across the Universe." Guys, I love this subject because it represents the world's ultimate paradox, or maybe division. It's become understood that the ultimate divine, in most religions, like mostly Western, cannot be defined by logic, but rather should simply be felt through the spirit or soul, through the definition of the word that we call faith. Yet it was logical science, thought, philosophy, that first introduced an above all, end all entity that must exist simply because the mind of man recognized it. To go back to the reference of the Koran, its diehard worshippers like those in Jakarta praise medicine, astronomy, and mathematics as arts that give direct glory to God. This leads to my question regarding the Time Magazine cover story of October '04 by who is it? Jeff Kluger called The God Gene, and I was wondering about your impressions of it. And second of all, in being raised Roman Catholic myself, I was always taught to believe that the division between science and faith was ultimate, and when the two worlds did combine, that it was an end of times. Yet, you know, being the one world religion, yet the ultimate religion actually is God's way of communicating, again through mathematics and everything else, is it actually? Does it more relate to the 2012 scenario, to where it's actually an age of enlightenment more so than an age of ending?
 
 [02:46:49] Art Bell:  
 All right. Well, that's a lot of questions. Two big ones, anyway. Where would you like to begin, Gregg?
 
 [02:46:57] Gregg Braden:  
-We'll be two very big, broad questions.
+Well, the two very big, broad questions.
 
 [02:47:01] Art Bell:  
 Yes.
@@ -2021,7 +2021,7 @@ You'll go where the numbers take you.
 Precisely. Otherwise we're imposing our beliefs, and that's where we're looking at those clouds are.
 
 [02:52:16] Art Bell:  
-Gotcha. First time caller line. Perhaps a quick question. Hello.
+Gotcha. First-time caller line. Perhaps a quick question. Hello.
 
 [02:52:21] Caller 22:  
 Hello.
@@ -2081,10 +2081,10 @@ Yeah. By the way, I'm a Catholic, and we sing lots of. We have many hymns to Yah
 Well, you do. You find almost universally, and again, Art, comes back. Many listeners may be familiar with Heinrich Schliemann, the amateur archaeologist, the 19th century. He read the book, The Iliad, that was believed to be fictional. He simply said, "What if these are literal instructions to an ancient civilization?" He followed them step by step, and he found and excavated the ancient city of Troy. My question is, could the same thing be possible? All the texts that say, "If you want to know who you are, look within, seek within, and you shall find," Sefer Yetzirah tells a step by step how to do that. My question was, what if we take it literally? Where will it lead us? And where it led us is God eternal within the body. Thus far, we'll see where it goes.
 
 [02:53:54] Art Bell:  
-And I'm going to be fascinated to see where it goes. All right, Gregg, your book, The God Code: The Secret of Our Past, the Promise of Our Future is available. I assume, in all the usual places, `Amazon.com` and so forth.
+And I'm going to be fascinated to see where it goes. All right, Gregg, your book, The God Code: The Secret of Our Past, the Promise of Our Future is available. I assume, in all the usual places, `amazon.com` and so forth.
 
 [02:54:06] Gregg Braden:  
-Barnes & Noble, `Amazon.com`, wherever books are sold.
+Barnes & Noble, `amazon.com`, wherever books are sold.
 
 [02:54:09] Art Bell:  
 How have sales gone so far? How's-
@@ -2102,7 +2102,7 @@ For me, it is, Art, because it's all about us becoming better people and hopeful
 Well, listen, my friend. Quite obviously, as you decode more, we will have you back, and I'm certainly looking forward to the coming layers.
 
 [02:55:00] Gregg Braden:  
-Art, I appreciate very much. Thanks for being such a gracious host, and for having the forum, so we can have these. I'm amazed that three hours went by so quickly.
+Art, I appreciate it very much. Thanks for being such a gracious host, and for having the forum, so we can have these. I'm amazed that three hours went by so quickly.
 
 [02:55:07] Art Bell:  
 Good night, my friend.
@@ -2111,4 +2111,4 @@ Good night, my friend.
 All right, good night.
 
 [02:55:09] Art Bell:  
-Take care. That's it for tonight. See you tomorrow night. Don't forget tell any hams, you know, to be listening tomorrow night because we'll repeat all that. Here is Crystal from the High Desert. Ciao.
+Take care. That's it for tonight. See you tomorrow night. Don't forget, tell any hams you know to be listening tomorrow night because we'll repeat all that. Here is Crystal from the High Desert. Ciao.
