@@ -1582,4 +1582,5 @@ And the other item that I want to get out: if you want a copy of this program, s
 
 On behalf of everybody who makes this program possible, thank you all, and good night.
 
+[01:48:58] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
