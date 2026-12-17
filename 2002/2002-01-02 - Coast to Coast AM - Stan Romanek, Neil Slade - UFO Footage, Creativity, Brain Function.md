@@ -1579,7 +1579,7 @@ If Mullah Omar is captured, the U.S., not Afghanistan, will likely determine his
 [01:38:18] Cheri Preston:  
 Parts of Afghanistan and northern Pakistan have been shaken by an earthquake. It was felt in Kabul and Islamabad, cities more than 300 miles apart. No reports of damage or injuries yet. The only man charged in the September 11th attack so far will go on trial in October. Zacarias Moussaoui declined to enter a plea, so a judge entered a not guilty plea for him. Cheri Preston, ABC News.
 
-[01:41:57] Ross Mitchell:  
+[01:41:57] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:43:02] Art Bell:  
