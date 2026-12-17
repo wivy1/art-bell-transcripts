@@ -352,22 +352,22 @@ Are. And so, imagine a civilization that is advanced knows that there's great ch
 [00:49:05] Art Bell:  
 They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
 
-[00:49:59] Art Bell:  
-Forty
+[00:49:59] Unknown Speaker 7:  
+AM 840 KXNT.
 
 [00:50:01] Unknown Speaker 7:  
-KXNT. Please listen to this important message.
+Please listen to this important message.
 
-AM 840 KXNT North Las Vegas, where we not only bring you the best local news, we bring you the world. CBS News.
+AM 840 KXNT North Las Vegas, where we not only bring you the best local news, we bring you the world.
 
 [00:50:11] Dan Raviv:  
-I'm Dan Raviv, live in Times Square, New York. One hour to go. Y2K means Year 2000. So far, no major Y2K problems. The new year begins here and all over the East Coast in 60 minutes, and an estimated million and a half people are here in Times Square to cheer the moment. As a matter of fact, CBS News correspondent Lou Miliano, they've been cheering all day, right? Ah,
+CBS News. I'm Dan Raviv, live in Times Square, New York. One hour to go. Y2K means Year 2000. So far, no major Y2K problems. The new year begins here and all over the East Coast in 60 minutes, and an estimated million and a half people are here in Times Square to cheer the moment. As a matter of fact, CBS News correspondent Lou Miliano, they've been cheering all day, right? Ah,
 
 [00:50:38] Lou Miliano:  
-Wigs of tinsel, a sea of colorful bouncing balloons, as yet another cheering countdown and another exploding cheer for the arrival of the new year. This time, including the Caribbean islands, the latest of hourly warmups for the Times Square climax, coming less than an hour from now. The glittering ball drop and an incredible fireworks display for this the party of the century. Now let's go to the mall in Washington, and CBS News correspondent Peter Maer. And
+Wigs of tinsel, a sea of colorful bouncing balloons, as yet another cheering countdown and another exploding cheer for the arrival of the new year. This time, including the Caribbean islands, the latest of hourly warmups for the Times Square climax, coming less than an hour from now. The glittering ball drop and an incredible fireworks display for this the party of the century. Now let's go to the mall in Washington, and CBS News correspondent Peter Maer.
 
 [00:51:03] Peter Maer:  
-With less than an hour until 2000, a huge crowd has packed the mall. First Lady Hillary Clinton pointed to the statue of Abraham Lincoln and said, " This crowd is celebrating on sacred ground."
+And with less than an hour until 2000, a huge crowd has packed the mall. First Lady Hillary Clinton pointed to the statue of Abraham Lincoln and said, "This crowd is celebrating on sacred ground."
 
 [00:51:15] Hillary Clinton (recording):  
 Under Mr. Lincoln's gaze, we each stand taller and we all reach higher.
@@ -379,7 +379,7 @@ The president will speak in less than an hour, just before a spectacular firewor
 On the Thames was spectacular. The sky lit up with colors, starbursts, spirals, and flares. The tens of thousands marvelled at the sight, and of course, warm embraces and an overriding feeling of optimism pervaded the atmosphere. Dan,
 
 [00:51:48] Dan Raviv:  
-That's Tom Rivers in London Times Square. It felt like part of the world all day. Right now, the 18th of 24 time zone celebrations. Every hour, performers on stage. Now marking the start of 2000 in Puerto Rico, Bermuda, and other places just east of Eastern Time. At the Vatican, Pope John Paul prayed with 130,000 young people in St. Peter's Square, asking God for a millennium filled with joy and peace. In Bethlehem, birthplace of Jesus, 2,000 doves of peace took wing as fireworks lit the sky over the Church of the Nativity. In Russia, acting President Vladimir Putin took the reins of power from Boris Yeltsin after his surprise resignation. And good news, no computer glitch caused anything weird to happen to Russia's nuclear reactors and intercontinental missiles. Here in Times Square, New York, I asked one woman from Columbus, Ohio, why everyone in the big crowd seems so friendly.
+That's Tom Rivers in London. Times Square, it felt like part of the world all day. Right now, the 18th of 24 time zone celebrations. Every hour, performers on stage. Now marking the start of 2000 in Puerto Rico, Bermuda, and other places just east of Eastern Time. At the Vatican, Pope John Paul prayed with 130,000 young people in St. Peter's Square, asking God for a millennium filled with joy and peace. In Bethlehem, birthplace of Jesus, 2,000 doves of peace took wing as fireworks lit the sky over the Church of the Nativity. In Russia, acting President Vladimir Putin took the reins of power from Boris Yeltsin after his surprise resignation. And good news, no computer glitch caused anything weird to happen to Russia's nuclear reactors and intercontinental missiles. Here in Times Square, New York, I asked one woman from Columbus, Ohio, why everyone in the big crowd seems so friendly.
 
 [00:52:44] Unknown Speaker 8:  
 Because no one's from New York today around here.
@@ -786,10 +786,10 @@ Okay. There are. That does not mean that is the end of civilization. I just, it 
 Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about two minutes and fifty seconds.
 
 [01:41:04] Unknown Speaker 6:  
-X N T. The best in talk radio. But when you're in the mood for some
+KXNT. The best in talk radio. But when you're in the mood for some music...
 
 [01:41:09] Unknown Speaker 9:  
-Music, we bring you the best local news
+We bring you the best local news.
 
 [01:41:17] Dan Raviv:  
 Year, Happy New Century, and most would say Happy New Millennium. Fireworks go off over Times Square, New York. Hacked in behind metal barriers, the crowd goes wild, unaware that police just reported arresting one man nearby with a loaded, unlicensed rifle. But no other trouble reported. Our live coverage continues with CBS News correspondent Lou Miliano, barely able to hear. I'll bet with all their shouting, hugging, and kissing, what
@@ -801,10 +801,10 @@ An absolutely incredible display! A thrilling outpouring of emotion, every imagi
 That's Lou Miliano live here in Times Square. And where did President Clinton speak at the giant Washington D.C. celebration on the Mall? Where CBS News White House correspondent Peter Maer is standing by. Peter,
 
 [01:42:34] Peter Maer:  
-This is the crowning moment of the national New Year's celebration here on the Washington Mall. President Clinton has just ignited a symbolic fuse that is turning the Washington Monument into a huge Roman candle. Hundreds of small rocket-shaped sparklers are cascading, sending a fountain of fireworks off the sides of the towering monument. It's called the Midnight Moment here, as the memories of 1999 flow into the hopes for 2000 and beyond. Reporting live, I'm Peter Maer, CBS News, with the President at the Lincoln Memorial. What about computer glitches? Here's CBS News correspondent Barry Bagnato at the Y2K Center here in Washington.
+This is the crowning moment of the national New Year's celebration here on the Washington Mall. President Clinton has just ignited a symbolic fuse that is turning the Washington Monument into a huge Roman candle. Hundreds of small rocket-shaped sparklers are cascading, sending a fountain of fireworks off the sides of the towering monument. It's called the Midnight Moment here, as the memories of 1999 flow into the hopes for 2000 and beyond. Reporting live, I'm Peter Maer, CBS News, with the President at the Lincoln Memorial. What about computer glitches? Here's CBS News correspondent Barry Bagnato at the Y2K Center here in Washington. Barry?
 
 [01:43:18] Barry Bagnato:  
-Barry. Worrying and billions of dollars spent, officials here are surprised, pleasantly surprised that no significant Y2K problems have been reported anywhere in the world. Power and communication systems.
+Worrying and billions of dollars spent, officials here are surprised, pleasantly surprised that no significant Y2K problems have been reported anywhere in the world. Power and communication systems.
 
 [01:43:32] Sam Litzinger:  
 Rivoli says two women there walked into a bank and took hostages. Six have now been released safely. Police Lieutenant Joe Pruitt can't say yet if more are still inside.
@@ -1202,19 +1202,31 @@ AM 840 KXNT.
 Las Vegas, are you ready? Ready.
 
 [02:26:58] Unknown Speaker 18:  
-Three, two, one... Here on Chicago's lakefront, almost as big a crowd as the one that's here for the Fourth of July fireworks. It's a lot colder. But you've walked away, and Mayor Daley is playing host to two people from almost every country on Earth. And here, fireworks are going off in many, many different directions. And the laser light show continues here in Chicago. I'm Steve Miller, CBS News, live in Chicago. Now the CBS reporter Rob Milford in Fort Worth, Texas. This is Fort Worth where the West begins. We now start the new millennium. directions as the laser light show continues here in Chicago. I'm Steve Miller, CBS News, live in Chicago. Now to CBS reporter Rob Milford in Fort Worth, Texas. This is Fort Worth, where the show and 20 minutes of fireworks, all hotter than chili pepper. Across North Texas, no Y2K problems. So far, people are welcoming 2000 Texas style with lots of hooting and hollering. I'm Rob Milford, live in Fort Worth. Now to the Crescent City of New Orleans, and reporter Dave Collins, CBS News, W.W.L.
+Three, two, one...
+
+[02:27:04] Steve Miller:  
+Here on Chicago's lakefront, almost as big a crowd as the one that's here for the Fourth of July fireworks. It's a lot colder. A few blocks away, and Mayor Daley is playing host to two people from almost every country on Earth. And here, fireworks are going off in many, many different directions as the laser light show continues here in Chicago. I'm Steve Miller, CBS News, live in Chicago. Now to CBS reporter Rob Milford in Fort Worth, Texas.
+
+[02:27:34] Rob Milford:  
+This is Fort Worth where the West begins. We now start the new millennium. We got clear skies. The stars are big and bright... a laser light show and 20 minutes of fireworks, all hotter than chili pepper. Across North Texas, no Y2K problems so far. People are welcoming 2000 Texas style with lots of hooting and hollering. I'm Rob Milford, live in Fort Worth. Now to the Crescent City of New Orleans, and reporter Dave Collins, CBS News, W.W.L.
 
 [02:28:01] Dave Collins:  
-Confetti cannons have just showered the hundreds of thousands of people gathered here in the French Quarter. Confetti. We're waiting for a huge fireworks display. And there it goes. Happy New Year from New Orleans. Residents are absolutely wild. A massive crowd, shoulder to shoulder, packed into the French Quarter, having a wonderful time. Now it's time to Dan Raviv in Times Square.
+Confetti cannons have just showered the hundreds of thousands of people gathered here in the French Quarter in confetti. We're waiting for a huge fireworks display. And there it goes. Happy New Year from New Orleans. Residents are absolutely wild. A massive crowd, shoulder to shoulder, packed into the French Quarter, having a wonderful time. Now it's time to Dan Raviv in Times Square.
 
 [02:28:21] Dan Raviv:  
 And here in New York, the crowds are dispersing. Some people are still cheering. Police said they arrested one man about 10 blocks away with a loaded, unlicensed rifle in his car, but otherwise not much trouble. Four disorderly conduct arrests. The lights have stayed on. More on the national picture at the CBS News Y2K desk. Correspondent Howard Arenstein joins us live.
 
 [02:28:43] Howard Arenstein:  
-Dan, some minor problems, but mostly tonight it sounded like this from the FAA's Monty Belger. We can say with certainty that we've had absolutely no safety problems, no breakdowns or interruptions in any of our active air traffic control systems. Cash is still spitting out of ATMs, water is still flowing through the pipes, and computers are still working. Officials say the transition appears to be successful, but they warn problems could still emerge. Live at the CBS News Y2K desk, I'm Howard Arenstein. Dan.
+Dan, some minor problems, but mostly tonight it sounded like this from the FAA's Monty Belger.
+
+[02:28:48] Monty Belger (recording):  
+We can say with certainty that we've had absolutely no safety problems, no breakdowns or interruptions in any of our active air traffic control systems.
+
+[02:28:55] Howard Arenstein:  
+Cash is still spitting out of ATMs, water is still flowing through the pipes, and computers are still working. Officials say the transition appears to be successful, but they warn problems could still emerge. Live at the CBS News Y2K desk, I'm Howard Arenstein. Dan.
 
 [02:29:10] Dan Raviv:  
-President Clinton led the New Year's celebrations on the Mall in Washington between the Washington Monument Monument and the Lincoln Memorial, where huge screens showed a documentary film made by Steven Spielberg, in part narrated by Mr. Clinton. People all over the world seem to be having a happy New Year so far. Here's CBS News reporter Elaine Cobbe in Paris, where 12 o'clock came seven hours ago.
+President Clinton led the New Year's celebrations on the Mall in Washington between the Washington Monument and the Lincoln Memorial, where huge screens showed a documentary film made by Steven Spielberg, in part narrated by Mr. Clinton. People all over the world seem to be having a happy New Year so far. Here's CBS News reporter Elaine Cobbe in Paris, where 12 o'clock came seven hours ago.
 
 [02:29:29] Elaine Cobbe:  
 The show is over now. It's time to go in search of a party. An estimated 1.2 million people thronged the Champs Elysees for midnight and a stunning 90-minute music and light show. Eleven giant Ferris wheels lit up the avenue. The Eiffel Tower danced its way into the year 2000 with a dazzling fireworks display. Elaine Cobbe, CBS News, on the Champs Elysees, Paris.
@@ -1835,10 +1847,16 @@ Rick Lindsay live in Salt Lake City. Now to NORAD, the Air Defense Command, not 
 American and Russian military officers who ten hours ago shared celebrating midnight Moscow time now together commemorate midnight U.S. Mountain time. Former superpower enemies are sitting side by side, sharing information about any long-range missile launches to avoid any millennium misunderstanding. The U.S. Air Force checking more than 60 bases worldwide has found four minor problems. The most critical time for military systems was seven hours ago, zero hours Greenwich Mean Time. But concerns will continue through the rest of the time zone rollovers and for days to come in the new year 2000. Live at Peterson Air Force Base, Colorado, Lee Frank, CBS News.
 
 [03:16:48] Unknown Speaker 30:  
-President Clinton led the celebrations in Washington. If we want the story of the 21st century to be the triumph of peace and harmony, we must embrace our common humanity and our shared destiny. There on the Mall, CBS News White House correspondent Peter Maer took it all in.
+President Clinton led the celebrations in Washington.
+
+[03:16:51] Bill Clinton (recording):  
+If we want the story of the 21st century to be the triumph of peace and harmony, we must embrace our common humanity and our shared destiny.
+
+[03:17:02] Unknown Speaker 30:  
+There on the Mall, CBS News White House correspondent Peter Maer took it all in.
 
 [03:17:09] Peter Maer:  
-This massive fireworks display is the finale to Washington's National New Year's Party. The white, and blue rockets flare is turning night into day in the first hour of the year 2000. It's what President Clinton calls the dawning of the new millennium. Many people in this party crowd say it's a rare moment to celebrate, to ponder the past and consider the future of a new century. Peter Maer, CBS News, at the Lincoln Memorial.
+This massive fireworks display is the finale to Washington's National New Year's Party. The red, white, and blue rockets' flare is turning night into day in the first hour of the year 2000. It's what President Clinton calls the dawning of the new millennium. Many people in this party crowd say it's a rare moment to celebrate, to ponder the past and consider the future of a new century. Peter Maer, CBS News, at the Lincoln Memorial.
 
 [03:17:38] Dan Raviv:  
 On the West Coast, about 58 minutes till midnight. Let's go live to CBS News Los Angeles correspondent David Dow on the Paramount lot. David,
@@ -1856,7 +1874,7 @@ Excuse me. This ain't Buenos Aires. To the new century in Puerto Rico. Reporter 
 Goes up must come down. That's been the real fear here in several neighborhoods as people fired off hundreds of rounds of bullets into the air to welcome in the new year. So far, no reports of injuries. That could come later. In the capital, San Juan, the celebration of thousands of revelers not at all dampened as the rain began to pour just at midnight. And what many are surprised at, there have been no Y2K rollover problems.
 
 [03:19:13] Sam Litzinger:  
-Don't bother wishing San Francisco artist and writer Dwayne Neutron a happy new millennium. He and about a dozen other folks took to the streets of San Francisco to protest what he says is millennium hype. Neutron says the millennium doesn't really begin until next year. Besides, the whole calendar thing is entirely arbitrary. He says this Y two K hoopla just makes people spend and drink too much. I'm Sam Litzinger, CBS News. To make this commercial.
+Don't bother wishing San Francisco artist and writer Dwayne Newtron a happy new millennium. He and about a dozen other folks took to the streets of San Francisco to protest what he says is millennium hype. Newtron says the millennium doesn't really begin until next year. Besides, the whole calendar thing is entirely arbitrary. He says this Y two K hoopla just makes people spend and drink too much. I'm Sam Litzinger, CBS News. To make this commercial.
 
 [03:20:12] Ross Mitchell:  
 It's full of pride, in a world made of steel, made of stone. When I hear the music, close my eyes, feel the rhythm.
