@@ -151,7 +151,13 @@ I mean, you know, gazillion places to go.
 Oh, I see. Well, as a result of your comments, I'm sure somebody will send me the requested information. I never did use it. It was kind of cool what really happened. You know, I was I went through this phase where I really wanted to phase some music. I was having fun with that, you know. I still use some of it, as you well know. It's so hard to do using two turntables or two tape recorders, reel to reel, or you know whatever cart machines. I mean, it's you can spend hours trying to phase one song and still drive yourself insane. Group ZZ Top, you know the rock group ZZ Top, they're going to be using Ross Mitchell's voice, giving out my numbers in one of their new songs. I'm dying to hear it, by the way. And as a present for giving them permission, they sent me this CD player that has a provision on it called Jet, and it automatically phases songs, and it's pretty good. It's not as good as the hard labor version, but it's almost as good. And I've heard there is software as well, and I would imagine that would be true. But I don't know exactly what it is. Sorry. East of the Rockies, you're on the air. Good morning.
 
 [00:28:46] Caller 3 (James):  
-Hello. Yes. Hello. Good morning. This is James calling from Worcester, Massachusetts.
+Hello?
+
+[00:28:47] Art Bell:  
+Yes, hello.
+
+[00:28:47] Caller 3 (James):  
+Good morning. This is James calling from Worcester, Massachusetts.
 
 [00:28:51] Art Bell:  
 Hey, James.
