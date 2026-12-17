@@ -1446,31 +1446,31 @@ I haven't. No particular information about this particular story. No, so I can't
 [01:52:45] Art Bell:  
 All right, let's go to Danville, Virginia, I think, on the phone. Hi.
 
-[01:52:52] Caller 9:  
+[01:52:52] Caller 9 (John):  
 Yes, I want to say thank God you're back on air. First of all, you know what I mean by that.
 
 [01:52:57] Art Bell:  
 Thank you.
 
-[01:52:58] Caller 9:  
+[01:52:58] Caller 9 (John):  
 Thank you. But I lived in southern Virginia in 1974 to '76, and I wish I could do a whole show with your guest. We were a bunch of teenage boys, and we had dirt bikes and trail bikes, and we stayed in the woods more than we stayed at home.
 
 [01:53:13] Art Bell:  
 Yes, sir.
 
-[01:53:14] Caller 9:  
+[01:53:14] Caller 9 (John):  
 And there was one of these things that migrated through Danville, Virginia, and we've seen it so many times. And we tried to tell our parents about it, and they said it's just somebody to be who's trying to scare you, that type thing.
 
 [01:53:29] Art Bell:  
 So it is. You would describe this as a Bigfoot.
 
-[01:53:33] Caller 9:  
+[01:53:33] Caller 9 (John):  
 The Patterson film. I've seen that exact thing standing 15 feet from it, except it did not have the breasts.
 
 [01:53:42] Art Bell:  
 Wow.
 
-[01:53:43] Caller 9:  
+[01:53:43] Caller 9 (John):  
 15 feet. I've seen it.
 
 [01:53:46] Art Bell:  
@@ -1479,37 +1479,37 @@ Okay, so okay, Mike. You hear people with stories like this. What questions woul
 [01:53:52] Michael Rugg:  
 Well, well, I would try to find out what time of day it was, and you know where the spot, you know, and just to see how it might come about, he said he's having multiple sightings. Did you see it more than once?
 
-[01:54:07] Caller 9:  
+[01:54:07] Caller 9 (John):  
 Yes, we've seen it over a period of about two years. The thing migrates through that area.
 
 [01:54:12] Michael Rugg:  
 You said we. How many people are we talking about?
 
-[01:54:14] Caller 9:  
+[01:54:14] Caller 9 (John):  
 Five to six. It was just local neighborhood boys. We all had dirt bikes and trail bikes, and we spent a lot of time in the woods.
 
 [01:54:21] Michael Rugg:  
 And so, when you saw it, what sort? Go ahead and tell us what it was doing.
 
-[01:54:28] Caller 9:  
+[01:54:28] Caller 9 (John):  
 Mainly it looked like it was observing us. It was looking at us and watching what we were doing. And it was never violent, except one time, if you could call it violent, they started throwing rocks at us down on the creek. We were having a little cookout, little party type deal,
 
 [01:54:45] Michael Rugg:  
 Huh? Mm-hmm.
 
-[01:54:47] Caller 9:  
+[01:54:47] Caller 9 (John):  
 And it started, rocks started sailing through the top of the trees.
 
 [01:54:50] Michael Rugg:  
 Were you playing loud music or anything?
 
-[01:54:53] Caller 9:  
+[01:54:53] Caller 9 (John):  
 No, just a bunch of boys sitting around laughing and talking, roasting the weenies on the fire. You know how that is.
 
 [01:54:58] Art Bell:  
 That's kind of like loud music.
 
-[01:55:00] Caller 9:  
+[01:55:00] Caller 9 (John):  
 Well, this is one of the things that started having rocks.
 
 [01:55:05] Art Bell:  
@@ -1524,7 +1524,7 @@ Annoyed,
 [01:55:18] Michael Rugg:  
 Letting you know that you're not wanted here, that you're bothering him in some way, shape, or form. Maybe he didn't like the sound of what you guys were talking about or the smell of your jib. I don't know. He, for some reason, was trying to make you think about maybe moving on down the road. That's generally what it's about. And they will throw a pretty good. Go ahead.
 
-[01:55:42] Caller 9:  
+[01:55:42] Caller 9 (John):  
 The only emotion that we ever got out of this thing was sheer terror. And the rocks it was throwing were half the size of basketballs.
 
 [01:55:51] Art Bell:  
@@ -1533,49 +1533,49 @@ Oh.
 [01:55:52] Michael Rugg:  
 Yeah, but did they hit you?
 
-[01:55:54] Caller 9:  
+[01:55:54] Caller 9 (John):  
 No. What? They did not.
 
 [01:55:56] Michael Rugg:  
 No, they never hit you.
 
-[01:55:56] Caller 9:  
+[01:55:56] Caller 9 (John):  
 They did not.
 
 [01:55:57] Michael Rugg:  
 They probably came close, but they didn't hit you. And that's the way it always is.
 
-[01:56:02] Caller 9:  
+[01:56:02] Caller 9 (John):  
 Yes.
 
 [01:56:02] Michael Rugg:  
 They'll throw rocks. Go ahead.
 
-[01:56:07] Caller 9:  
+[01:56:07] Caller 9 (John):  
 Go ahead.
 
 [01:56:08] Art Bell:  
 Both of you cannot speak at the same time, so.
 
-[01:56:11] Caller 9:  
+[01:56:11] Caller 9 (John):  
 Yeah.
 
 [01:56:12] Art Bell:  
 You go ahead and say what you want, caller, and then, Michael's.
 
-[01:56:16] Caller 9:  
+[01:56:16] Caller 9 (John):  
 Okay. Okay. The night that I observed it, it was late night, and I was right in the edge of the woods there. And this thing, it was an old abandoned tobacco road. Do you know how a grown-up dirt road looks? How wide it is?
 
 [01:56:33] Art Bell:  
 Oh yes.
 
-[01:56:34] Caller 9:  
+[01:56:34] Caller 9 (John):  
 I had a flashlight go from side to side because I was scared to death was going to run into it. And this thing took one step sideways, and it was in the middle of that road, and it was about fifteen feet from me. And
 
 [01:56:49] Art Bell:  
 Oh, that's close!
 
-[01:56:50] Caller 9:  
+[01:56:50] Caller 9 (John):  
 It terrified me. It stood there and looked down at me. It didn't move. It didn't act hostile. It just stood there and looked at me, and I turned and ran in sheer terror. And I was 16 years old then, and I've never been back down in that area since then. To be honest with you, not at night, not by myself.
 
 [01:57:10] Art Bell:  
@@ -1587,7 +1587,7 @@ Yeah, sounds real to me.
 [01:57:15] Art Bell:  
 Yeah. Any other questions?
 
-[01:57:19] Caller 9:  
+[01:57:19] Caller 9 (John):  
 Me?
 
 [01:57:20] Art Bell:  
@@ -1596,7 +1596,7 @@ No, Mike.
 [01:57:22] Michael Rugg:  
 Oh. Was the area where this was happening a fairly remote area? Were there any homes nearby?
 
-[01:57:31] Caller 9:  
+[01:57:31] Caller 9 (John):  
 No, this place down in Virginia.
 
 [01:57:35] Art Bell:  
