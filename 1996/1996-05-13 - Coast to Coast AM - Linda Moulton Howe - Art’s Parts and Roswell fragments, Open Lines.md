@@ -2199,10 +2199,10 @@ Right. An entire society that believes that.
 It's true. That is true. It just it. I was just very when I heard that, and then I remember that movie.
 
 [02:27:22] Art Bell:  
-It's kind of like it's one of those things where you you simply cannot please all the people all the time. I have learned that, and I live with it. No matter what I do with interviews when I interview somebody, there's critics out there. Well, you did this wrong. You did that wrong. You should have done this. Should have done that. If I bring Hoagland and Mitchell together, they say, "Oh, it's all set up." Oh, I
+It's kind of like it's one of those things where you you simply cannot please all the people all the time. I have learned that, and I live with it. No matter what I do with interviews when I interview somebody, there's critics out there. Well, you did this wrong. You did that wrong. You should have done this. Should have done that. If I bring Hoagland and Mitchell together, they say, "Oh, it's all set up." Oh.
 
 [02:27:43] Caller 47 (Chris):  
-Don't believe that.
+I don't believe that.
 
 [02:27:44] Art Bell:  
 Well, a lot of people do. So it doesn't matter what you do or what the debate is about. If it's controversial, there will be people who will think it's all a big setup.
@@ -2214,7 +2214,7 @@ Yeah.
 No matter what.
 
 [02:27:57] Caller 47 (Chris):  
-Well, you're right. Well, that's all I had to say. Just want to make a comment about that.
+Well, you're right. Well, that's all I had to say. I just want to make a comment about that.
 
 [02:28:00] Art Bell:  
 Appreciate your call. Thank you. I've I've learned that over a period of time, and there will be criticism no matter what you do. So you just, you know, you ignore it and plow ahead and do what you do. All right, back to it we go, and to the first-time caller line, you're on the air. Hi.
