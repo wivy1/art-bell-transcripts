@@ -371,7 +371,7 @@ Okay, doctor, a real quick question, layman question. Sorry about these, but jus
 Oh, absolutely. Way, way. Absolutely. If you want to say it's a 14th century artifact, it's predated by 500 years. If it's a shroud of Jesus, it's predated by 2,000 years. All right, so no, whatever date you'd like to pick.
 
 [01:16:04] Art Bell:  
-No argument on all that then. All right, doctor, hold on. We're at the bottom of the hour. That's a good place to break. Or you've got to see this. You ought to. You look at the negative, and then you look at the positive. Photo number 85 on the website, on our website, and you will recognize this as every photograph you've ever seen of Jesus. I'm Art Bell.
+No argument on all that then. All right, doctor, hold on. We're at the bottom of the hour. That's a good place to break. Boy, you've got to see this. You ought to. You look at the negative, and then you look at the positive. Photo number 85 on the website, on our website, and you will recognize this as every photograph you've ever seen of Jesus. I'm Art Bell.
 
 [01:21:31] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -380,7 +380,7 @@ Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at
 We have an internationally recognized expert on the shroud of Turin here, Dr. Gilbert R. Lavoie, and we've got photographic evidence that you might want to follow along with on my website. You might try to make it to his website. You might make it. It's slowing up a little right now as thousands of you hit it. So good luck. There's a lot more information on his website than there is on mine right now. We just got these ten photographs so that you might follow along, just in case what's happening right now began to happen, and his website began to slow down a little bit. My, there are a lot of you out there. A question about the negative to the positive on the shroud of Turin in a moment. Stay right where you are. Back now to Doctor Lavoie, Doctor. I'm going to. I'm afraid I'm going to ask some stupid layman like questions, but going back to 84, the negative of the shroud. Here's what I'm trying to understand. Going, I think everybody knows if you have a negative as a photographer, you can create a positive, and that's what was done here. So what is the surprise? You seem to suggest that how could there be a negative and a positive? I didn't quite understand that.
 
 [01:25:31] Gilbert Lavoie:  
-Well, first of all, what you have is you have a- if you have a negative, okay,
+Well, first of all, what you have is you have a—if you have a negative, okay?
 
 [01:25:35] Art Bell:  
 Right?
@@ -500,7 +500,7 @@ Okay. The carbon dating occurred in 1988. And that is, I have been studying the 
 What did it say?
 
 [01:30:37] Gilbert Lavoie:  
-It said that the cloth was a 14th century cloth. Cloth is in other words made in the 14th century. Simply because in carbon dating, that's when the plant would have been like picked from the ground, and I feel it was a 14th century cloth. I accepted that date, and you sort of- it was sort of like two truths sort of colliding, and I had a buzz in my head. I said something's going on here. Anyway, I said, well, I'm going to I accepted that date, and I actually went out and made presentations and whatever, stating that the shroud was actually a 14th century artifact, and then I would show my pictures and the work that I had done, and it was very interesting because my audiences would say they'd end up doubting all the carbon dating, and I said, well, I must be doing something right. So I decided to- being here in Boston, I went to MIT and started studying the scientific literature with regard to carbon dating.
+It said that the cloth was a 14th century cloth. Cloth is in other words made in the 14th century. Simply because in carbon dating, that's when the plant would have been like picked from the ground, and I feel it was a 14th century cloth. I accepted that date, and you sort of- it was sort of like two truths sort of colliding, and I had a buzz in my head. I said, "Something's going on here." Anyway, I said, well, I'm going to I accepted that date, and I actually went out and made presentations and whatever, stating that the shroud was actually a 14th century artifact, and then I would show my pictures and the work that I had done, and it was very interesting because my audiences would say they'd end up doubting all the carbon dating, and I said, well, I must be doing something right. So I decided to- being here in Boston, I went to MIT and started studying the scientific literature with regard to carbon dating.
 
 [01:31:40] Art Bell:  
 Sure.
@@ -548,13 +548,13 @@ It was at a- it was at a-
 Well, why would they take it from a repaired area in the first place?
 
 [01:34:29] Gilbert Lavoie:  
-Well, they took it from that corner. That was the designated area they were supposed to take. So, there they were near a repair area. They were near a burn mark. They were near a water mark. And if you were going to pick this cloth up, that would be the exact corner that you would have used to pick it up for 2,000 years. So, there's a lot of problems with that. Okay. And so, therefore, really, the carbon dating, because of the fact that the chemistry is different, is really of no value, unfortunately.
+Well, they took it from that corner. That was the designated area they were supposed to take. So, there they were near a repair area. They were near a burn mark. They were near a watermark. And if you were going to pick this cloth up, that would be the exact corner that you would have used to pick it up for 2,000 years. So, there's a lot of problems with that. Okay. And so, therefore, really, the carbon dating, because of the fact that the chemistry is different, is really of no value, unfortunately.
 
 [01:35:04] Art Bell:  
 Oh no, that's-
 
 [01:35:05] Gilbert Lavoie:  
-This in the this is in the scientific literature. I mean, this is not in my book, Resurrected. You know, if anybody's interested in these references, they're all there.
+This in the—this is in the scientific literature. I mean, this is not in my book, Resurrected. You know, if anybody's interested in these references, they're all there.
 
 [01:35:13] Art Bell:  
 All right. Is there any scientific evidence to suggest that it is as old as you represent it to be? That is, to be, of course, the time when Jesus was crucified.
