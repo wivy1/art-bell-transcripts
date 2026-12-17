@@ -209,7 +209,7 @@ Yeah, yeah. I mean, I got them all around. So just put me up for a moment.
 All right, Monarch.
 
 [00:16:46] Dannion Brinkley:  
-You know what? Think about it. Zahi has no idea where the where it came from.
+You know what? Think about it. Zahi has no idea where it came from.
 
 [00:16:51] Art Bell:  
 He must have totally freaked out.
@@ -254,7 +254,7 @@ He could read the hieroglyphics on it.
 He could read the hieroglyphics, yes. And he said, if I had a sample of it, I could date it and see where it came from, in what region, what period of time. And usually they would know when it was excavated or when, you know, discovered or been looted or whatever. And he would tell me.
 
 [00:17:49] Art Bell:  
-So we, you know, like we have one of two things here. We either have the biggest hoax ever perpetrated anywhere. I mean, it's like salting a mine with diamonds or something, or we've got something that is going to blow open archaeology in the history of the world as we thought we knew it. We have one of these two, right?
+So we, you know, like we have one of two things here. We either have the biggest hoax ever perpetrated anywhere. I mean, it's like salting a mine with diamonds or something, or we've got something that is going to blow open archaeology and the history of the world as we thought we knew it. We have one of these two, right?
 
 [00:18:09] Robert Ghost Wolf:  
 And that's the third part.
@@ -419,7 +419,7 @@ Does this mean? Let me see if I can get this straight. Are you saying that this 
 They weren't just loose pieces laying around. They were actually part of the structure.
 
 [00:28:07] Dannion Brinkley:  
-They were built and put into a sacred temple as a part of what it would be to uncover. The same way Cayce described the hall of knowledge. And he talks about those halls of knowledge being found at this time. What I like about Robert, or no matter what people are always saying, native tradition gave it to him because he learned the right to protect it. He came to me. He didn't go pushing it all to everybody to make a movie or make himself great. He kept it sacred. He came to me. I looked and I keep it quiet. I'm going to help. Try to verify it from my way. I went to Egypt, I came back, and I learned about the Britney Capstone on. And he's never done anything to try to glorify himself. That's it, almost broke. He's protecting a himself. Does it almost broke? It's protecting a sacred site.
+They were built and put into a sacred temple as a part of what it would be to uncover. The same way Cayce described the hall of knowledge. And he talks about those halls of knowledge being found at this time. What I like about Robert, or no matter what people are always saying, native tradition gave it to him because he learned the right to protect it. He came to me. He didn't go pushing it off to everybody to make a movie or make himself great. He kept it sacred. He came to me. I looked and I keep it quiet. I'm going to help. Try to verify it from my way. I went to Egypt, I came back, and I learned about the Britney Capstone on. And he's never done anything to try to glorify himself. That's it, almost broke. He's protecting a himself. Does it almost broke? It's protecting a sacred site.
 
 [00:29:01] Art Bell:  
 This is not a sacred indigenous American native site, is it? Well, where is it, Robert? I don't know.
@@ -884,7 +884,7 @@ Somebody did some really good work.
 Yeah, they did. I mean, it's been a tremendous jigsaw puzzle putting this together, and it's also been quite a interesting drama.
 
 [01:13:43] Art Bell:  
-I bet it has. I don't even know how you consider going public about with all this.
+I bet it has. I don't even know how you consider going public with all this.
 
 [01:13:48] Robert Ghost Wolf:  
 Well, that was Dannion.
@@ -1157,7 +1157,7 @@ Yeah, in his book he had the pictures of the palaces and the caves and the mothe
 Very much so.
 
 [01:38:06] Art Bell:  
-All right. Listen, I've got a couple of things I want to get in here. One, we're approaching an hour where I always give my guests the either continue for another hour, if you've got it in you, or head off to bed if you are exhausted.
+All right. Listen, I've got a couple of things I want to get in here. One, we're approaching an hour where I always give my guests the choice to either continue for another hour, if you've got it in you, or head off to bed if you are exhausted.
 
 [01:38:24] Robert Ghost Wolf:  
 I think we can go for another hour.
