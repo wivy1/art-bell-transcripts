@@ -127,7 +127,7 @@ Yes, and up here in Canada, we have a Sergeant Kipling who refused to take his v
 [00:13:58] Art Bell:  
 Boy, boy, I well, you know, they are officers and they can resign. Enlisted men don't have that luxury, and so generally they end up with Article 15s or court-martials or whatever the military dispenses these days, what they call justice. William Thomas, contrails, really a misnomer. He says what's really going on is we're being sprayed. We'll be right back.
 
-[00:14:32] Ross Mitchell:  
+[00:14:32] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:14:39] Art Bell:  
@@ -789,7 +789,7 @@ Good night, Art.
 [01:13:33] Art Bell:  
 And I don't know what to say to all of you. I present this material for you to digest and consider. And sometimes it scares the hell out of me. From the high desert, I'm Art.
 
-[01:13:57] Ross Mitchell:  
+[01:13:57] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:14:04] Art Bell:  
