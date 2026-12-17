@@ -2230,7 +2230,7 @@ And the thing is now that you know, thanks in part to the the power that we gain
 Yeah, that would be the name in use. All right. Thank you very much for the call.
 
 [02:22:56] Caller 25 (Sean):  
-All right. You have a good night.
+All right. You have a good night, Art.
 
 [02:22:57] Art Bell:  
 Right. Right. You too. And I hope this is sort of sinking in. Certainly is to me. In other words, what would occur? Is there really any question about what would occur if the pinch turned into a grab? If the oils began to dry up from an economic point of view, what at five, six, seven, eight, nine, ten dollars a gallon? Wherever it's ultimately headed, each one of those dollars would bring with it millions of Americans who would be homeless, or would not be able to feed their families, or would not be able to make their mortgage payments, or whatever. East of the Rockies, you're on the air. Hello.
