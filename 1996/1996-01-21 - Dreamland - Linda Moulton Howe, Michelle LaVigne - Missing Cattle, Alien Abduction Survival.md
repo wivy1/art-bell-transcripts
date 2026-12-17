@@ -1023,7 +1023,7 @@ I'm sure.
 [01:09:41] Michelle LaVigne:  
 I probably couldn't hum the A above high C very very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone
 
-[01:10:02] Unknown Speaker 4:  
+[01:10:02] Art Bell:  
 Stone
 
 [01:10:02] Art Bell:  
@@ -1296,7 +1296,7 @@ Huh. Is impregnation always? Do you think an antiseptic sort of medical procedur
 [01:25:44] Michelle LaVigne:  
 Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
-[01:26:03] Unknown Speaker 5:  
+[01:26:03] Unknown Speaker 4:  
 Naked
 
 [01:26:04] Art Bell:  
