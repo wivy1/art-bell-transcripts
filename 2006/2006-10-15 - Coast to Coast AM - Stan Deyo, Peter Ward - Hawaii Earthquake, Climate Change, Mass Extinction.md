@@ -36,7 +36,7 @@ Yeah, and you know what that means. You get to sample the day before I do, and y
 I don't know. It was a rough one getting up today. My God, this earthquake in Hawaii is certainly a weird one. Yeah, really a weird one. Did you have any precognition or any warning this was coming?
 
 [00:06:47] Stan Deyo:  
-I did on the 11th and 12th of this month on our website. There, put up the warnings for quakes around the planet, and for the first time in a long time, I got some seismic stress signals west of the islands on the 11th and then the 12th, and actually got another one today, moving further west away from the islands. But it's puzzling because the method I use is you know very good on probably 90 of the water-covered areas of the planet, but on Hawaii and on the Aleutians up in Alaska, very small signals come and then very big earthquakes happen, and it's very hard to read them. They're just such tiny signals. So I was surprised that I was able to see anything on this one, but I certainly did. If you look on our website, `standeyo.com`, Holly has kindly put up a page there. Right at the beginning of it, you'll see Coast to Coast AM talking points, and it's the story of the day as well. It tells, you know, shows people what signals we saw, and you'll see there my comments on the 12th of October. I said I think this is going to be a small seismic signal, but you know, I was using small compared to what I normally see other places on the planet, and this turned out to be bigger than I thought it would be. So-
+I did on the 11th and 12th of this month on our website. There, put up the warnings for quakes around the planet, and for the first time in a long time, I got some seismic stress signals west of the islands on the 11th and then the 12th, and actually we got another one today, moving further west away from the islands. But it's puzzling because the method I use is you know very good on probably 90 of the water-covered areas of the planet, but on Hawaii and on the Aleutians up in Alaska, very small signals come and then very big earthquakes happen, and it's very hard to read them. They're just such tiny signals. So I was surprised that I was able to see anything on this one, but I certainly did. If you look on our website, `standeyo.com`, Holly has kindly put up a page there. Right at the beginning of it, you'll see Coast to Coast AM talking points, and it's the story of the day as well. It tells, you know, shows people what signals we saw, and you'll see there in my comments on the 12th of October. I said I think this is going to be a small seismic signal, but you know, I was using small compared to what I normally see other places on the planet, and this turned out to be bigger than I thought it would be. So -
 
 [00:08:08] Art Bell:  
 Well, again, this is a very different kind of earthquake. So maybe the signs are different, but it was explained very well on KITV Channel Four in Honolulu, and that is that this is apparently from the weight of the volcanoes on the Big Island. In other words, it's actually the weight pushing down on the plate. It's not the plates move against each other kind of earthquake. This is a Hawaii just got too damn heavy and shifted downward, so it was mostly a vertical kind of earthquake.
@@ -54,7 +54,7 @@ No, they don't. It's very rare to have a major quake like this and then have the
 Oh, I hadn't thought about that.
 
 [00:11:35] Stan Deyo:  
-Well, you think about you know that 50 aftershocks. I mean, you can get hundreds of aftershocks over a period of years, but this I just get a feeling by reading the data on this that this is a rapid harmonic vibration, and so it settled. What did it settle on? Did it break a chamber? Is the chamber full of hot magma? Are we going to have an intrusion by seawater and a you know a pyroclastic explosion? I mean that's like a bomb. You know, I don't know. I'd hate to scare anybody, but simply they can't go anywhere anyway. So what they better do if they can hear us is what they're probably already doing now is getting food and water and trying to figure out how to save the food in their fridge and in their freezers until power comes back on. The good news is I think the power will be back on within 48 hours. We have contacts. Greg Reinhardt, friend of ours up Nebraska, has a son on a ship over there at Maui, and he said that the local authorities had cut the power off. They could turn it back on, but they were afraid to do so until they checked majority of lines to be sure they weren't going to short and blow.
+Well, you think about you know that 50 aftershocks. I mean, you can get hundreds of aftershocks over a period of years, but this I just get a feeling by reading the data on this that this is a rapid harmonic vibration, and so it settled. What did it settle on? Did it break a chamber? Is the chamber full of hot magma? Are we going to have an intrusion by seawater and a you know a pyroclastic explosion? I mean that's like a bomb. You know, I don't know. I'd hate to scare anybody, but simply they can't go anywhere anyway. So what they better do if they can hear us is what they're probably already doing now is getting food and water and trying to figure out how to save the food in their fridge and in their freezers until power comes back on. The good news is I think the power will be back on within 48 hours. We have contacts. Greg Reinhardt, friend of ours up Nebraska, has a son on a ship over there at Maui, and he said that the local authorities had cut the power off. They could turn it back on, but they were afraid to do so until they checked majority of lines to be sure they weren't going to short and blow it off.
 
 [00:12:43] Art Bell:  
 Yeah, that's right. What they're doing is bringing it slowly back up in stages, and I guess they've got about 30% of Oahu back. I don't know about the Big Island. I do have a couple of calls from Hawaii, so apparently they're hearing us. Let's see what we've got. West of the Rockies, Dave, in I believe Honolulu. You're on the air.
@@ -66,13 +66,13 @@ Mabuhay, calling from Honolulu.
 Howdy.
 
 [00:13:05] Caller 1 (Dave):  
-I felt the earthquake twelve hours ago. It was like a roll, and then a jolt, and then back to a roll. And a couple of minutes later, the power went out. And while I was on the phone trying to call the electric company, there was an aftershock, which is more like a roll about fifteen seconds.
+I felt the earthquake 12 hours ago. It was like a roll, and then a jolt, and then back to a roll. And a couple of minutes later, the power went out. And while I was on the phone trying to call the electric company, there was an aftershock, which is more like a roll about 15 seconds.
 
 [00:13:23] Art Bell:  
-How many aftershocks have you felt thus far? Was that the-
+How many aftershocks have you felt thus far? Was that the aftershock?
 
 [00:13:26] Caller 1 (Dave):  
-I've only felt the one aftershock. There was a much- There was another large aftershock around 10:30 Hawaii time, 1:30 p.m. Pacific Coast time. But other than that, most of the aftershocks have been felt mostly on the Big Island.
+I've only felt the one aftershock. There was a much - There was another large aftershock around 10:30 Hawaii time, 1:30 p.m. Pacific Coast time. But other than that, most of the aftershocks have been felt mostly on the Big Island.
 
 [00:13:43] Art Bell:  
 Right, you've got power again?
@@ -81,7 +81,7 @@ Right, you've got power again?
 No, like you said, about 30% of the island has power, mostly in the southwest part of the island and the central part of the island. Where I live in East Honolulu, and it's still dark.
 
 [00:13:57] Art Bell:  
-All right, all right, Dave. Thank you very, very much for the call. One more quickly, first time caller line, Janice, Mount View, Hawaii. Where is- that's on the main island?
+All right, all right, Dave. Thank you very, very much for the call. One more quickly, first-time caller line, Janice, Mount View, Hawaii. Where is - that's on the main island?
 
 [00:14:07] Caller 2 (Janice):  
 Well, that's on the Big Island of Hawaii. When you say the main island, most of our population is in Oahu, Honolulu. So we're very rural here. I'm about what, 90, 100 miles from where the epicenter was.
@@ -93,7 +93,7 @@ Oh my!
 And I didn't know there was anything going on until I turned on the news.
 
 [00:14:29] Stan Deyo:  
-You're-
+You're -
 
 [00:14:29] Art Bell:  
 Really?
@@ -111,7 +111,7 @@ And I'm listening to you on my Freeplay windup radio, so you know, no big deal.
 God bless the Freeplay radio, boy. I'll tell you, when you need it, you really need it.
 
 [00:14:45] Caller 2 (Janice):  
-Oh yeah, but I was talking to neighbors, and we're all saying, "Yeah, yeah, we felt it." And I was talking with my contractor when I heard it, when we felt it, and we were discussing it. It was like shaking, and then some wave action. I didn't really feel it too much, but he's about five miles closer than I am, and he confirmed that it's like it feels like you're surfing when you're standing on the land, and so that indicated to me it was a big one. So we were guessing, you know, I thought it's like 5.2 at first, and then turned out.
+Oh yeah, but I was talking to neighbors, and we're all saying, "Yeah, yeah, we felt it." And I was talking with my contractor when I heard it, when we felt it, and we were discussing it. It was like shaking, and then some wave action. I didn't really feel it too much, but he's about five miles closer than I am, and he confirmed that it's like it feels like you're surfing when you're standing on the land, and so that indicated to me it was a big one. So we were guessing, you know, I thought it's like 5.2 at first, and then turned out -
 
 [00:15:17] Art Bell:  
 Last word I have is 6.6 from KITV.
@@ -165,7 +165,7 @@ I can't remember when that was, but I would think probably so.
 Yeah, it's been a while.
 
 [00:18:14] Stan Deyo:  
-What I'm seeing a very interesting pattern developing on the Ring of Fire in the Western New Guinea and just south of you, just a wee bit there. There's a lot of stress, and directly across from that is Hawaii, and then directly across from that in a straight line is the West Coast and the Juan de Fuca and the area that I've talked about the Mendocino Fault joining in there at in Western Coast just above Sacramento. The areas that are apart completely on either side, you know, antipodal of the Ring of Fire, could trigger each other if you get the right timing of earthquakes. Either side, the shockwaves travel around that fault line or the Ring of Fire, as well as across it. And we've noticed that if one big one goes, like you know, seven or eight on one side, it within three days, three four days, it meets over on the other side. And if they're equally spaced, like they are, opposite sides, I would it's possible that they could just trigger each other and have you know reciprocal earthquakes. But it doesn't happen very often. And but what we're seeing in the South Pacific is a new, possibly a break in the Pacific plate.
+What I'm seeing - a very interesting pattern developing on the Ring of Fire in the Western New Guinea and just south of you, just a wee bit there. There's a lot of stress, and directly across from that is Hawaii, and then directly across from that in a straight line is the West Coast and the Juan de Fuca and the area that I've talked about the Mendocino Fault joining in there at in Western Coast just above Sacramento. The areas that are apart completely on either side, you know, antipodal of the Ring of Fire, could trigger each other if you get the right timing of earthquakes to either side, the shockwaves travel around that fault line or the Ring of Fire, as well as across it. And we've noticed that if one big one goes, like you know, seven or eight on one side, it within three days, three four days, it meets over on the other side. And if they're equally spaced, like they are, opposite sides, I would it's possible that they could just trigger each other and have you know reciprocal earthquakes. But it doesn't happen very often. And but what we're seeing in the South Pacific is a new, possibly a break in the Pacific plate.
 
 [00:19:28] Art Bell:  
 That goes to my question, Stan. It's not going to be one that the Hawaiians are going to like, but I'm a neophyte, so this may mean absolutely nothing. But when you get an earthquake that's caused by the weight of an island, the weight of volcanoes, and it's a vertical earthquake, I mean, in my mind, somewhere in the back of my mind, I think of the earth beneath the Hawaiian islands sort of breaking. I mean, there's no chance, is there? There could be some gigantic something happen, and one of the islands just sort of fall into the sea. You couldn't have anything like that, could you?
@@ -186,7 +186,7 @@ Hi, Sarah.
 Good to talk to you, yeah.
 
 [00:22:01] Art Bell:  
-Good to- yes.
+Good to - yes.
 
 [00:22:02] Caller 3 (Sarah):  
 We're having a little excitement over here on the Big Island.
@@ -207,7 +207,7 @@ Yeah.
 In other words, most all the electricity was gone on Oahu. They've got it back to about 30% now, but you didn't lose it there on the Big Island. There is quite a bit of rock fall damage, I guess. Well, without cable, you wouldn't have seen it.
 
 [00:23:14] Caller 3 (Sarah):  
-Yes, but also there is a large amount of landslides. Folks over there on the Hamakua coast, they're losing their property on the cliffs and Kealakekua Bay, which is a very famous bay. They've lost a lot of land right down into the bay, and it's all orange. And there is-
+Yes, but also there is a large amount of landslides. Folks over there on the Hamakua coast, they're losing their property on the cliffs and Kealakekua Bay, which is a very famous bay. They've lost a lot of land right down into the bay, and it's all orange. And there is -
 
 [00:23:39] Art Bell:  
 You're exactly right. I watched an interview with your governor Linda Lingle, and she had taken a flight which looked around the Big Island a little bit, and she said, "My God, the cliffs falling into the ocean were just astounding."
@@ -240,7 +240,7 @@ Aloha indeed. And over very quickly to Carol, also on the Big Island of Hawaii. 
 Yes, hi. I'm on the Hamakua Coast, and I'm about. I was looking at a map. It's about 60 miles from where the epicenter was. I'm on the east coast and look out on the Pacific in an old plantation house. And I'll tell you, I this is the strongest earthquake I experienced here. And the whole time that the earthquake was happening, the walls were just shaking. My next door neighbor said he was outside and he looked at his house and he thought it was going to come off of its foundation. And when I finally got up, I had glass all over the kitchen. I had broken glasses and broken plates and dishes, and they were strewn all over the floor. In the afternoon, I discovered I couldn't get a drawer open because my stove had moved. I measured the amount of movement that it had moved almost three inches on the floor. And this is also a post and pier house, so you know there's a lot of movement. It's a single wall construction, so there was a lot of movement. But the whole time, the whole 30 seconds, it felt like about two minutes, and it was glass breaking the whole time. I just it was just incredible. And we do have the landslides. We had power out on the Hamakua coast. We had power out here for five hours. It finally went on about noon.
 
 [00:26:12] Art Bell:  
-Okay. Well, even as far away as Honolulu, there are houses that have just come off their foundation. There are places on the street where the sidewalk has separated from the stores that it is adjacent to. That kind of thing. So, it's pretty serious.
+Okay. Well, even as far away as Honolulu, there are houses, hon, that have just come off their foundation. There are places on the street where the sidewalk has separated from the stores that it is adjacent to. That kind of thing. So, it's pretty serious.
 
 [00:26:28] Caller 4 (Carol):  
 Yeah.
@@ -288,13 +288,19 @@ Stan, here's the other thing I want to ask you about. Normally, when you have a 
 Are you looking at the thing on our site or on USGS?
 
 [00:30:13] Art Bell:  
-No, well, I was looking at the KITV channel four Honolulu. You know, they've got a sort of a weather map converted into a where the epicenter of each one of these was.
+No, well, I was looking at the KITV, Channel 4, Honolulu. You know, they've got a sort of a weather map converted into a where the epicenter of each one of these was.
 
 [00:30:25] Stan Deyo:  
 Okay, now on that weather map, does it look like they're a cluster, kind of circular around the main quake?
 
 [00:30:31] Art Bell:  
-Not exactly. Perhaps a semicircle to the southwest, to the south, and to yes, I think that'd be right.
+Not exactly. Perhaps a semicircle.
+
+[00:30:37] Stan Deyo:  
+To the southwest?
+
+[00:30:37] Art Bell:  
+To the south, and to - yes, I think that'd be right.
 
 [00:30:44] Stan Deyo:  
 Okay. For people that can't see that one, they can see it on the website. Holly's got that picture from USGS earlier this afternoon up on the website of Coast to Coast AM Talking Points. They can see it on our site. Now, what I'm seeing there is like more like a caldera edge, you know, signal with all those little small aftershocks going around forming that semicircle.
@@ -321,7 +327,7 @@ And imagine that is a hard granite needle that, if you tap on it on the top, you
 All right, Stan, on that note I've got to take a break that I should have taken a little while ago, so let's do that and we'll be right back. All right, Barry in Vancouver says, "Please tell Stan to make his earthquake predictions more prominent. His format is garbled mishmash, not plain language. Stan's a geek; he needs to popularize his format for the lowest reading level." Thanks, Stan. Let's discuss. Obviously, the people in San Francisco are going to be very concerned hearing what you're saying. What size quake do you expect? How far offshore?
 
 [00:33:36] Stan Deyo:  
-Well, it looks like it can be anywhere from about fifty, sixty miles offshore, just south of the Juan de Fuca Plate, to onshore near Sacramento or just north of there at Eureka. Again, at this point, I'm waiting for a stronger signal before I get too excited about it, because the signal appeared and disappeared very rapidly during what two days ago, three days ago, Thursday I think it was.
+Well, it looks like it can be anywhere from about 50, 60 miles offshore, just south of the Juan de Fuca Plate, to onshore near Sacramento or just north of there at Eureka. Again, at this point, I'm waiting for a stronger signal before I get too excited about it, because the signal appeared and disappeared very rapidly during what two days ago, three days ago, Thursday I think it was.
 
 [00:34:02] Art Bell:  
 But so did the Hawaiian one.
@@ -387,10 +393,10 @@ I believe it's KPUA.
 Okay, well, bless their hearts for having us on the air. Okay, very quickly, we're about out of time. How are you doing there?
 
 [00:38:50] Caller 5 (John):  
-We're doing good. I own two homes here. I own one in Hilo and one about five miles north of Hilo, and it we sustained a little bit of damage in both homes, just drywall cracks, things like that. A friend above me, he lives about a mile above me on the same road. He had a lot of personal property damage. In other words, things that were attached to walls, shelves, TVs flying around, things like that. So he, for some reason, his area up there got hit just a little bit harder than down here below. I'm below.
+We're doing good. I own two homes here. I own one in Hilo and one about five miles north of Hilo, and it - we sustained a little bit of damage in both homes, just drywall cracks, things like that. A friend above me, he lives about a mile above me on the same road. He had a lot of personal property damage. In other words, things that were attached to walls, shelves, TVs flying around, things like that. So he, for some reason, his area up there got hit just a little bit harder than down here below. I'm below him.
 
 [00:39:23] Art Bell:  
-Depends a lot of times, John, on the ground beneath you. Thank you very much for the report, and Stan. We are short on time. What a day, huh?
+Depends a lot of times, John, on the ground beneath you. Thank you very much for the report, and Stan, we are short on time. What a day, huh?
 
 [00:39:32] Stan Deyo:  
 Yes, I don't know whether they've got power enough to look at the website, but as you know, for some time Holly's had a whole thing up there on emergency preparedness for particular things like earthquake. Some very good practical suggestions there. We don't have time to say over the air, but like you know, what kind of stuff you need to put together.
@@ -402,7 +408,7 @@ All right, we've got a link to Stan's website. Stan, we've got to go. Thank you 
 Not a problem. Good talking to you again, Art.
 
 [00:40:00] Art Bell:  
-Thank you. Take care, Stan. Yeah, we sort of switch spots in the world. He was in Australia. Now here I am in the Far East, to be specific, Manila. This is Coast to Coast AM. I'm Art Bell. We'll be right back. You are indeed. Good morning, afternoon, or evening, wherever you are. We're covering breaking news right now. At about 7:07 in the morning, the Hawaiian Islands experienced a 6.6 earthquake off the main island. It's a very unusual quake in that it's not the normal tectonic shift, but rather was attributed to the weight of the volcanoes. If you can believe that on the land below the ocean, very strange earthquake with a very strange series of aftershocks following it. Now, before going to my guest Peter Ward, I'm going to very quickly because people have been kind enough to call in from the islands. I'm going to try and clear these calls, and then we will go to our guest. Wildcard Line Three. Check that. I hit four. Wildcard Line Three. You're on the air. Hello.
+Thank you. Take care, Stan. Yeah, we sort of switched spots in the world. He was in Australia. Now here I am in the Far East, to be specific, Manila. This is Coast to Coast AM. I'm Art Bell. We'll be right back. You are indeed. Good morning, afternoon, or evening, wherever you are. We're covering breaking news right now. At about 7:07 in the morning, the Hawaiian Islands experienced a 6.6 earthquake off the main island. It's a very unusual quake in that it's not the normal tectonic shift, but rather was attributed to the weight of the volcanoes. If you can believe that on the land below the ocean, very strange earthquake with a very strange series of aftershocks following it. Now, before going to my guest Peter Ward, I'm going to very quickly because people have been kind enough to call in from the islands. I'm going to try and clear these calls, and then we will go to our guest. Wildcard Line Three. Check that. I hit four. Wildcard Line Three. You're on the air. Hello.
 
 [00:41:09] Caller 6 (Kelby):  
 Hi. Is this me?
@@ -411,7 +417,7 @@ Hi. Is this me?
 Yeah, that's you on the Big Island. I would guess. Kelby, is that correct?
 
 [00:41:15] Caller 6 (Kelby):  
-Yes, yes. I was staying at our other house in South Kona, so just south of where the earthquake originated. And one thing that you said was it was more vertical, right? It certainly didn't feel that way. Where I was, I woke up, you know, and it felt like our little house over there was doing the hula. It was going in circles, kind of rocking back and forth. But-
+Yes, yes. I was staying at our other house in South Kona, so just south of where the earthquake originated. And one thing that you said was it was more vertical, right? It certainly didn't feel that way. Where I was, I woke up, you know, and it felt like our little house over there was doing the hula. It was going in circles, kind of rocking back and forth. But -
 
 [00:41:42] Art Bell:  
 Did you have stuff falling off walls, shelves, that sort of thing?
@@ -465,7 +471,7 @@ You know, we have felt a lot of them all day long. Just about an hour ago, we fe
 Yeah, I bet it's going to be hard to get to sleep tonight.
 
 [00:45:12] Caller 7 (Kathy):  
-Yeah, probably a little bit. But the cat's home, and the bed is made, and things are back up on the walls, and all the broken glass is in the trash. So I think.
+Yeah, probably a little bit. But the cat's home, and the bed is made, and things are back up on the walls, and all the broken glass is in the trash. So I think -
 
 [00:45:20] Art Bell:  
 All right, well, Kathy and everybody else, keep your electronics off until you're sure the power is stable. Also, don't let your cat out. Your cat might take off under these conditions.
@@ -501,19 +507,19 @@ I have electricity. Thankfully, I'm in nursing school and there's an exam, so yo
 All right, buddy. Well, listen, I appreciate the call. I appreciate the update, and I've got to move along very quickly. West of the Rockies, we'll take one more and then go to our guest. Peter on the Big Island.
 
 [00:47:54] Caller 9 (Peter):  
-Hello, Art, long time listener.
+Hello, Art, long-time listener.
 
 [00:47:57] Art Bell:  
 Yes, sir.
 
 [00:47:58] Caller 9 (Peter):  
-I am standing here looking at the ocean, we live right about maybe 200 feet from the ocean, and about five miles from where the lava flows into the ocean over here on the east side. Quite a shaker. I do have an answer for the last guy that called. When something like this occurs, they have to go into total shutdown on the electricity because we always have the chance of the tsunami hitting. So the whole state, you know, anything close, you know, we're a few hundred miles away.
+I am standing here looking at the ocean, we live right about maybe 200 feet from the ocean, and about 5 miles from where the lava flows into the ocean over here on the east side. Quite a shaker. I do have an answer for the last guy that called. When something like this occurs, they have to go into total shutdown on the electricity because we always have the chance of the tsunami hitting. So the whole state, you know, anything close, you know, we're a few hundred miles away.
 
 [00:48:39] Art Bell:  
 And then I guess what they do is bring it up in increments slowly, looking for trouble, and that's what they're doing now.
 
 [00:48:46] Caller 9 (Peter):  
-Yeah, and one thing I wanted to tell you: the ham operators over here just bang up job.
+Yeah, and one thing I wanted to tell you: the ham operators over here, just bang-up job.
 
 [00:48:55] Art Bell:  
 God bless the ham operators. That's it. When nothing else will get through, ham radio operators will. Peter.
@@ -525,7 +531,7 @@ Oh, it's the best, and just want to let everybody know we're okay, and we sure d
 Oh, sorry to hear that.
 
 [00:49:19] Caller 9 (Peter):  
-It fell about oh fifteen feet out of the loft. That's first thing I woke up to, that and the shaking, and wow, bang!
+It fell about, oh, 15 feet out of the loft. That's the first thing I woke up to, that and the shaking, and wow, bang!
 
 [00:49:29] Art Bell:  
 All right, buddy. Thank you for getting through to us. We certainly appreciate it. That's Peter on the Big Island. So that gives you kind of a snapshot picture of what's going on right now in the Hawaiian or on the Hawaiian Islands. Peter Ward, coming up in a moment, is a professor of biology, a professor of Earth and Space Sciences, an adjunct professor of astronomy at the University of Washington in Seattle. He is principal investigator at the University of Washington Node of the NASA Astrobiology Institute, which involves the leadership of over twenty-five scientists studying the probability of finding life beyond our Earth. He's also senior counsel of the Paleontological Society. I'll get that right, and I certainly didn't then. Paleo. We'll have him do it, and was awarded an affiliate professorship at the California Institute of Technology. Coming up in a moment, Peter Ward. Welcome to the show, Peter. Is it Paleontological Society? Is that closer?
@@ -573,7 +579,7 @@ Yep.
 If oxygen right now were at that level, would we be walking around and still enjoying Earth day to day?
 
 [00:54:12] Peter Ward:  
-Well, we may not enjoy it because the amount of forest fires would make the sky absolutely yellow. We would be choking on all the smoke. We would be spending all of our kids' young lives drafted into the fire service because, of course, when oxygen goes so high, the amount of fires set by lightning in forests is frightening. It just would have been a hideous world.
+Well, we may not enjoy it because the amount of forest fires would make the sky absolutely yellow. We would be choking on all the smoke. We would be spending all of our kids' young lives drafted into the fire service because, of course, when oxygen goes so high that the amount of fires set by lightning in forests is frightening. It just would have been a hideous world.
 
 [00:54:35] Art Bell:  
 Okay, Peter. As a matter of curiosity, what changed? What do we know about the changes that brought the oxygen level down?
@@ -624,7 +630,7 @@ All right, well, tease me after we do a tease. We're at a break point here. Pete
 Paradoxically, Art, I think air pressure was lower during the entire Mesozoic than today. Nitrogen doesn't change; oxygen does. So, when oxygen drops from 21% to 10%, the entire atmospheric pressure at sea level also drops. And conversely, when those big bugs were around three hundred billion years ago, it was thicker air.
 
 [01:02:43] Art Bell:  
-Okay. Now back to the E. That was sort of an acronym for ELE or Extinction Level Event in a movie that I enjoyed, and I'm sure you saw ELE, Extinction Level Event. Could the oxygen level precipitously fall, or would it be one of those things that occurs very slowly over many, many, many millennia, generations, or what?
+Okay. Now back to the ELE. That was sort of an acronym for ELE or Extinction Level Event in a movie that I enjoyed, and I'm sure you saw ELE, Extinction Level Event. Could the oxygen level precipitously fall, or would it be one of those things that occurs very slowly over many, many, many millennia, generations, or what?
 
 [01:03:11] Peter Ward:  
 Yeah, I think it would be slow. It certainly will not, within the next few thousands of years, even affect human history. But it's not the oxygen we have to work on and worry about. Carbon dioxide is far more dangerous, and it- carbon dioxide- when carbon dioxide goes up, oxygen goes down. But there's a third gas that's the most dangerous of all in the mass extinction fraternity. Those of us who study the great mass extinctions, you know, those times when 50%, 60%, up to 90% of all species died out, have always thought that impacts, asteroids, of course, were the cause of all of them. And now we have a new monster in the rogues' gallery, and it's hydrogen sulfide, a very toxic gas, is produced by bacteria when oxygen in the oceans drops. So the oxygen drops, bacteria that, as a waste product of the metabolism, produce hydrogen sulfide. If enough of that is produced, it goes up into the atmosphere and kills things.
@@ -663,7 +669,7 @@ Yeah, the rainforest is- at least the Brazilian rainforest is a really odd deal.
 There was also a story recently of a Russian astronomer who believes that he has found a comet that he says is headed directly for Earth. Now, I have no confirmation of this. It's a story that's been zipping around the internet. I have no idea whether it's true or not. Have you heard anything about this? And if we did get hit by something large, how does it unfold from the point where it probably impacts the ocean? Since we have more ocean than land?
 
 [01:10:44] Peter Ward:  
-I worry not only about large ones. Well, first of all, the comet-I haven't heard, but I can certainly find out tomorrow. I've got colleagues in the astrobiology program who stay up on that. But I think if it were credible, we would have all heard about it. Marsden at the Harvard Observatory is very good about getting out this stuff almost within the same day. Every one of these things has turned out to be an imprecise calculation, or-
+I worry not only about large ones. Well, first of all, the comet - I haven't heard, but I can certainly find out tomorrow. I've got colleagues in the astrobiology program who stay up on that. But I think if it were credible, we would have all heard about it. Marsden at the Harvard Observatory is very good about getting out this stuff almost within the same day. Every one of these things has turned out to be an imprecise calculation, or -
 
 [01:11:07] Art Bell:  
 Sure.
@@ -678,7 +684,7 @@ So you think something even the size of a half a kilometer hitting the ocean wou
 Oh, I'm sure. I think even a half kilometer in the ocean would perturb weather enough that if even 10% of arable land area was no longer arable simply because of climate effects, we don't have room for a 10% surplus. I mean, so many people are on the edge of starvation. What is our- 25% or something? It's just-I've spent a lot of time in Africa and some of these areas, and it's just heartbreaking. We in America, of course, are fat and happy, but it's not that way over much of the world.
 
 [01:12:56] Art Bell:  
-No, that's quite true. We spend a shockingly small amount of money, Peter, professor-that is to say, I'm sorry-you know, looking for these things. And I'm sure I can almost picture in my mind the Senate hearings, assuming we still had a Senate to have hearings, pointing fingers about why we weren't spending more money looking for these things after one of them hit.
+No, that's quite true. We spend a shockingly small amount of money, Peter, professor - that is to say, I'm sorry - you know, looking for these things. And I'm sure I can almost picture in my mind the Senate hearings, assuming we still had a Senate to have hearings, pointing fingers about why we weren't spending more money looking for these things after one of them hit.
 
 [01:13:26] Peter Ward:  
 There's been any number of deputations to higher powers to suggest this, and Art, the scariest thing that a number of we scientists are worried about, is that. But the second part is, what would happen if we had a Tunguska-like event? And your listeners surely know that in the early 1900s there was a strange event in Siberia where 50 square miles of trees got knocked down. And there's all kinds of interesting speculation. I saw David Brin, the science fiction writer, even said that it was caused by a tiny black hole. Well, we know now it was an airburst. It was a small asteroid. Anything that's 50 meters or less, because of the pressure of air as it rushes through the atmosphere, never makes it to the surface. It explodes up in the air. But this still creates this huge downward shockwave, as it did in Siberia. Let's say we have an airburst right now over New York City, and somebody calls the White House and said, "Oh my God, somebody has exploded a nuke over New York City." Now, how does one get through the switchboard to say it's an asteroid?
@@ -708,7 +714,7 @@ And if we were at a thousand parts per million right now, how would the Earth be
 Well, the first thing that would happen, and the worst thing that would happen, is this big circulation system called the conveyor belt circulation system, and this was featured in that movie, a terrible movie, The Day After Tomorrow. They had their science right to begin with. Indeed, there's this current that keeps Europe anomalously warm, and if it shuts down, bad things happen. Well, it's not so much if it shuts down that bad things happen; it's if it moves where it dumps the water down. That's when bad things happen. As it is now, it's taking warm water all the way up north and dropping it down where it gets cold. But if you take warm water only halfway up and drop it down, cold water has a lot more oxygen in it than warm water, and so you're dumping oxygen-free water on the bottom of the oceans.
 
 [01:19:23] Art Bell:  
-There have been recent- Peter, There have been recent studies showing two things: one that it is slowing down, a significant slowing, and two, that it's sort of splitting up toward the end instead of staying in a steady flow. It's beginning to split in different directions. Have you been watching that?
+There have been recent - Peter, there have been recent studies showing two things: one that it is slowing down, a significant slowing, and two, that it's sort of splitting up toward the end instead of staying in a steady flow. It's beginning to split in different directions. Have you been watching that?
 
 [01:19:41] Peter Ward:  
 Yes, absolutely. And when I was saying that, there, what keeps me up awake is the North Korea. It is exactly that. This is the scariest scenario of all: is that we change this conveyor belt circulation system, and then we have an ocean state change, and we begin building the big dead zones. And once we build the bottom dead zones, we start producing conditions so that very toxic bacteria can begin gassing the planet.
@@ -779,7 +785,7 @@ I don't think the politicians, many of them, because are well enough educated in
 Well, there is a valid question though, and I've been trying to figure out why the muzzling is going on. Could it be that they've calculated that they really cannot hit the economy, or not? There's really nothing they can do to change it. And if that's the case, then all the warnings in the world don't make a whole lot of difference because realistically they cannot change it. So they might as well not deal with it.
 
 [01:30:23] Peter Ward:  
-That's a great question, Art. I mean, that is the best of all questions. There's- that question is- there's a wonderful website called `RealClimate.org`, which has I think the best climate scientists in the world batting back and forth. That and others. I personally am an optimist, simply because well, it doesn't sound like it. Sometimes the other view is just too, too terrible to comprehend, but there are an awful lot of things that can be done, and some of the large scale engineering jobs. You know, the ocean is capable of taking up a huge amount of carbon dioxide, and we can bury it away in any number of ways. It wouldn't take a huge, huge, huge effort if all of the world made the same sort of fixes simultaneously. As long as my people tell me, as long as we don't get above 450 to 500 parts per million, if we can stem it at that, we're going to avoid major catastrophe.
+That's a great question, Art. I mean, that is the best of all questions. There's- that question is- there's a wonderful website called `realclimate.org`, which has I think the best climate scientists in the world batting back and forth. That and others. I personally am an optimist, simply because well, it doesn't sound like it. Sometimes the other view is just too, too terrible to comprehend, but there are an awful lot of things that can be done, and some of the large scale engineering jobs. You know, the ocean is capable of taking up a huge amount of carbon dioxide, and we can bury it away in any number of ways. It wouldn't take a huge, huge, huge effort if all of the world made the same sort of fixes simultaneously. As long as my people tell me, as long as we don't get above 450 to 500 parts per million, if we can stem it at that, we're going to avoid major catastrophe.
 
 [01:31:21] Art Bell:  
 That'd be nice.
@@ -827,7 +833,7 @@ Well, that's a tough one. I think you know. I think I might go for the latter. I
 Right.
 
 [01:36:37] Peter Ward:  
-You tell him. Of course, they always tell him. They have to by whatever ethics there are. But wouldn't it be nicer to just go up till the last couple days, and then you're finally told it. I think of the agony, knowing that sort of the end is near. So that's a really tough ethical question. Luckily, I'm a peon; I never have to worry about it.
+You tell him? Of course, they always tell him. They have to by whatever ethics there are. But wouldn't it be nicer to just go up till the last couple days, and then you're finally told it. I think of the agony, knowing that sort of the end is near. So that's a really tough ethical question. Luckily, I'm a peon; I never have to worry about it.
 
 [01:36:57] Art Bell:  
 Well, not so much of a peon, professor. It is entirely possible that you would come to be in possession of this sort of knowledge, and you would have that ethical question when it came to: Do I tell the people in power about it? Do we get a lot of scientists together, sign a letter, send it to the president? What do we do?
@@ -839,7 +845,7 @@ Well, the whole idea that this hydrogen sulfide has spewed out is only a year an
 Well, no, no offense to Al Gore, but a lot of people are politically polarized, and even if Al Gore had a new slide which virtually showed an ELE, I don't think all that many people would pay attention.
 
 [01:38:14] Peter Ward:  
-I'm sure you're right. It's just at some point, you know, I hark back to the movie Network, where the man finally says, you know, I'm mad as heck and I'm not going to take it anymore. And many of we scientists have gotten to that point about climate change, and that one yells as loudly as possible in the way that one can. And for we scientists, it's not sticking our heads out windows, but it's writing, and hopefully that the writing actually gets somewhere. But you know as well as I do, that most of these articles and most of the books are read by the true believers already. It's virtually impossible to jump to people who are unprepared or unwilling to read into what we are trying-
+I'm sure you're right. It's just at some point, you know, I hark back to the movie Network, where the man finally says, you know, I'm mad as heck and I'm not going to take it anymore. And many of we scientists have gotten to that point about climate change, and that one yells as loudly as possible in the way that one can. And for we scientists, it's not sticking our heads out windows, but it's writing, and hopefully that the writing actually gets somewhere. But you know as well as I do, that most of these articles and most of the books are read by the true believers already. It's virtually impossible to jump to people who are unprepared or unwilling to read into what we are trying to say.
 
 [01:39:00] Art Bell:  
 Well, again, if something came along that was that threatening, I'm not sure, to be honest with you, that there would be that much point in telling everybody about it. And I can easily see how our politicians would conclude that there would be simply no point in reporting this. That we'd go out in a sort of a Mad Max type scenario where everybody decided to run the credit cards up to the limit, and that would be the least of the violent reactions.
@@ -866,7 +872,7 @@ All right, we will explore exactly that when we get back. Professor Peter Ward i
 I think the greatest threat is the melting of the ice caps, and this is going back into your territory. Certainly, when we are- we're melting Greenland at a very rapid rate, and we're starting to melt Antarctica. Sea level rises from Greenland alone would certainly be sufficient to flood a huge amount of the world's deltas. It turns out most about 25, 20% to 25% of the world's crops come from low-lying coastal areas. I mean, it's not the highlands that do it, and if we don't have to raise sea level about two meters, six feet, to effectively remove 10%, 20% of the arable land area in the coastal zones. And this is by far the best soil. You know, it's not just covering it up, as you know, Art. It's when sea level rises, it moves up the aquifers where fresh water sits. We're seeing this now in the Sacramento and the San Joaquin Valley. Salt is being injected ever higher up into the valley itself. So, with the rising sea level caused by the melting of Greenland right now, the worst case prediction is what's going to happen to Bangladesh. Bangladesh is at sea level essentially. If you have sea level rise from six to 12 feet, let's say, even a six-foot rise has a huge effect on the planet. But a 12-foot rise displaces, I believe, it's 28 million people in Bangladesh alone. That's one country. Now displacement on a global scale involves famine. It involves hardship. My guess is that what is going to happen is that the rise in sea level is going to unleash the nuclear genie. That the changes in countries, the mass migrations, and the difference in some countries having food and others aren't are going to lead to warfare here, there, and everywhere. And sooner or later, somebody's going to pop out a nuke and take out a city or several cities.
 
 [01:43:27] Art Bell:  
-Well, it's now possible, Professor. Excuse me, to navigate- I believe already now possible to navigate across the North Pole in a ship, because the ice is gone.
+Well, it's now possible, Professor. Excuse me, to navigate - I believe already now possible to navigate across the North Pole in a ship, because the ice is gone.
 
 [01:43:38] Peter Ward:  
 Correct. Northwest Passage.
@@ -911,13 +917,13 @@ Yeah, R Y S K I N from Northwestern. He's a professor of chemistry. He knows the
 And you know him, right?
 
 [01:49:33] Peter Ward:  
-I've never spoken with-
+I've never spoken with -
 
 [01:49:34] Art Bell:  
 Oh.
 
 [01:49:34] Peter Ward:  
-I've emailed with him many times, but I've never-
+I've emailed with him many times, but I've never -
 
 [01:49:36] Art Bell:  
 I was hoping I could enlist you.
@@ -926,7 +932,7 @@ I was hoping I could enlist you.
 I don't know if he can talk or not.
 
 [01:49:38] Art Bell:  
-Uh-huh. I was hoping to enlist you in trying to get him on the air. He sounds like a-
+Uh-huh. I was hoping to enlist you in trying to get him on the air. He sounds like a -
 
 [01:49:42] Peter Ward:  
 Well, I could send him an email, but again, I've never spoken to him. Who knows if he can talk on the radio or not? But we can find out.
@@ -935,7 +941,7 @@ Well, I could send him an email, but again, I've never spoken to him. Who knows 
 Okay. Interesting. All right. Well, is that a significant threat? I mean, do you buy into it?
 
 [01:49:57] Peter Ward:  
-I don't. My oceanographic friends say they don't think that those type- that methane could come out in those types of bubbles. They worry much more about frozen methane. These are these gas hydrates, the so-called clathrates, and methane is frozen in very cold permafrost. We know there's great reserves of it, not only underwater, but in cold water far to the north, and even in permafrost. And that the thing about this is a feedback system. A feedback system works that you know the more it goes on, the more it goes on.
+I don't. My oceanographic friends say they don't think that those type - that methane could come out in those types of bubbles. They worry much more about frozen methane. These are these gas hydrates, the so-called clathrates, and methane is frozen in very cold permafrost. We know there's great reserves of it, not only underwater, but in cold water far to the north, and even in permafrost. And that the thing about this is a feedback system. A feedback system works that you know the more it goes on, the more it goes on.
 
 [01:50:31] Art Bell:  
 Right.
@@ -947,7 +953,7 @@ The more global warming there is, there's a feedback, and this works with methan
 Well, this is what I've been worried about. Is this triggering point now, scientists are agreeing pretty much across the world that the global warming is certainly going on. What they don't agree about necessarily is whether there is a cascading type trigger moment. I mean, we all know that, for example, when we have ice melting, let's say in the north part of the world, up at the North Pole, as it melts, we then get more ocean instead of ice, which reflects light. We then have water, which more or less absorbs that light, adding to the heating, and that it's a cascading event. Now, is there a moment? Do you believe, Peter, there's a moment, a trigger effect moment when all of this, you know, cascades out of control?
 
 [01:51:45] Peter Ward:  
-Yeah, that's the hardest and most interesting of all questions. There's a big group of people who are looking for what they call tipping points where you tip over the edge, just like you're falling off a dock, and there's no coming back. And the tipping point can be in any number of factors. It could be runaway global warming. It could be changes in the fresh water system. But the tipping point towards global climate change, the debate is whether or not we've passed it. In other words, we're going back to the previous part of the conversation. It could be that nothing we do now, we're a train that's heading out a cliff, and there's nothing we can do. Whereas others say, look, too early to know. We haven't hit the tipping point. We can still pull back. You know, it's not too late. The train can be turned around, and no one quite knows. But the tipping point really is going to involve levels of carbon dioxide. There is some level. There's going to be some magic part per million, at which point, once we surpass that, it's over, and we're going.
+Yeah, that's the hardest and most interesting of all questions. There's a big group of people who are looking for what they call tipping points where you tip over the edge, just like you're falling off a dock, and there's no coming back. And the tipping point can be in any number of factors. It could be runaway global warming. It could be changes in the fresh water system. But the tipping point towards global climate change, the debate is whether or not we've passed it. In other words, we're going back to the previous part of the conversation. It could be that nothing we do now, we're a train that's heading out a cliff, and there's nothing we can do. Whereas others say, look, too early to know. We haven't hit the tipping point. We can still pull back. You know, it's not too late. The train can be turned around, and no one quite knows. But the tipping point really is going to involve levels of carbon dioxide. There is some level. There's going to be some magic part per million, at which point, once we surpass that, it's over, and we're going -
 
 [01:52:44] Art Bell:  
 Well, are you one who subscribes to that particular view, Professor?
@@ -1022,7 +1028,7 @@ Well aware, but he used the word redistribution.
 I don't think so. Again, the Earth is so unbelievably massive that although it seems like a huge area, ice has a very low density, and we're talking about something that is water essentially. It's much less dense than rock itself. So, even magnificent changes in ice distribution probably have absolutely no effect on Earth's wobble.
 
 [02:03:15] Art Bell:  
-Got it. All right, let's go to the phones and say first time caller line. You're on the air with Professor Peter Ward.
+Got it. All right, let's go to the phones and say first-time caller line. You're on the air with Professor Peter Ward.
 
 [02:03:21] Caller 10:  
 Hello. How y'all doing tonight, gentlemen?
@@ -1067,7 +1073,7 @@ Oh, the atmosphere itself is really strange stuff. Great question. Most of it's 
 Yeah, I was always wondering how tall. Because when I took my scuba class, they always said that at sea level it's 14.7. I was wondering how tall that little square inch would have to be of air.
 
 [02:05:49] Peter Ward:  
-Yeah, well, that's a great question. And I took the same. I used to teach scuba class, and I say, think of it at a hundred miles tall, but it's not true. You know, think of it as well five thousand feet, fifteen. Think of as six miles. Okay, six miles will be about 99% of it, and that's how tall your little cylinder has to be.
+Yeah, well, that's a great question. And I took the same. I used to teach scuba class, and I say, think of it at 100 miles tall, but it's not true. You know, think of it as, well, 5,000 feet, 15. Think of it as 6 miles, okay? 6 miles will be about 99% of it, and that's how tall your little cylinder has to be.
 
 [02:06:08] Art Bell:  
 Okay, wildcard line. You're on the air with Professor Peter Ward. Hi there, in Pennsylvania, Lonnie, I believe. Hello, Lonnie. I guess we don't have Lonnie on there. Let's try again. No, we still don't have Lonnie. So let's try another one and see if we can go. For example, to the international line. You are on the air.
@@ -1085,7 +1091,7 @@ Up here, close. Yeah, close to the North Pole.
 How you doing, buddy?
 
 [02:06:42] Caller 12 (George):  
-Oh, pretty good, pretty good. It's getting a little cold here, so I'll have to head back to my other home in Florida soon. I wanted to mention an interesting thing we were talking about the meteors earlier on your show, and I was just out at on Friday at the farm of John Leedskalnin, who's actually a relative of Ed Leedskalnin, the Coral Castle builder. And we were talking about how the latest geological evidence suggests that there are a lot of stones that we find littered all over the landscape, which are originally thought to be deposited by glacier movement, are now thought to be due to remnants of meteorites. In fact, he actually showed me a piece that he's tried to chisel with various metal instruments and can't break it apart. There was a oh, a piece that's several feet by several feet thick, so perhaps there was a lot more activity, and for some reason up here north, than and people maybe have thought about in the past.
+Oh, pretty good, pretty good. It's getting a little cold here, so I'll have to head back to my other home in Florida soon. I wanted to mention an interesting thing we were talking about the meteors earlier on your show, and I was just out at on Friday at the farm of John Leedskalnin, who's actually a relative of Ed Leedskalnin, the Coral Castle builder. And we were talking about how the latest geological evidence suggests that there are a lot of stones that we find littered all over the landscape, which are originally thought to be deposited by glacier movement, are now thought to be due to remnants of meteorites. In fact, he actually showed me a piece that he's tried to chisel with various metal instruments and can't break it apart. There was a - oh, a piece that's several feet by several feet thick, so perhaps there was a lot more activity, and for some reason up here north than - and people maybe have thought about in the past.
 
 [02:07:42] Peter Ward:  
 Well, you know the meteor hunters go to a couple different places, and one is Morocco, and they go there because the desert is a great place to find a strange looking rock. But the best place, and where we get the Mars meteorites, is Antarctica on the ice, because you can see them. You've got this nice big flat ice, and there's a rock, and if you find a rock out in the middle of an ice sheet in Antarctica, you can be pretty sure it came out of space. However, if your friend has really found a meteor and it's several feet by several feet. Rich. At the price that meteors go, anything that big is going to be worth a fortune. Probably at that size, it's not a meteor. If a piece that big, there would be a nice little crater right there with it. But tell him to keep looking, and it's easy enough. And there's so many people you could send it to to get it authenticated or not.
@@ -1118,7 +1124,7 @@ Hello.
 Hello.
 
 [02:10:58] Caller 13:  
-Well, I got bad news, gentlemen. I'm afraid they're going to make Soylent Green. First of all, I just- I thought I heard it, and I googled it. It's true. So I know.
+Well, I got bad news, gentlemen. I'm afraid they're going to make Soylent Green. First of all, I just - I thought I heard it, and I googled it. It's true. So I know.
 
 [02:11:07] Peter Ward:  
 A remake?
@@ -1136,7 +1142,7 @@ Guy that did Dark City, which was a pretty good film. So hey, who knows? Maybe. 
 Well, that's a great question. I had not. I started thinking about the corn economy. If we start getting much of our fuels as biofuels, what is the effect on the whole carbon cycle? I will look into that. I have no answer right now, but I have so many friends who really think deeply about these. It's never crossed my mind. It should have. Great question.
 
 [02:12:07] Caller 13:  
-Yeah, I've heard though that corn is definitely not the way to go though, because it requires so much energy and for what you're getting out of it. So we really got to go to other, you know, do like the Brazilians do with the sugarcane. Because I mean, in this country, it's so subsidized the corn is, and we kind of move away from that. So at least I hope our policymakers will go that way, and so we don't be doing it the wrong way.
+Yeah, I've heard though that corn is definitely not the way to go though, because it requires so much energy and for what you're getting out of it. So we really got to go to other, you know, do like the Brazilians do with the sugarcane. Because I mean, in this country, it's so subsidized as the corn is, and then we kind of move away from that. So at least I hope our policymakers will go that way, and so we won't be doing it the wrong way.
 
 [02:12:31] Peter Ward:  
 Well, you're absolutely correct. But as you well know, people go where they're comfortable, and corn farmers have been comfortable growing corn, and you know they're darn well going to keep growing corn, and that's the attitude in Iowa and Ohio and all through the Midwest, but you're totally correct. Brazilians, I think, are taking a leap on the rest of the world. You really do have to look for the plants that the most energy out for the least energy in. But even as Art pointed out, you know, it's all about soil too. You know, what is the net effect of several generations now of growing these types of plants for the soil underneath them? And that's critical. It's not just the one time.
@@ -1160,7 +1166,7 @@ Well, it's always been my sense that of all the animals on the planet, we're the
 All right. Speaking of Hawaii, from Maui, Hawaii, here's Morgan for Professor Ward. Hi.
 
 [02:15:18] Caller 15 (Morgan):  
-Hi there. I'm here in Maui, beautiful, beautiful place. We felt the earthquake over here this morning. It was quite a rumble. It lasted for I don't know. Some people said twenty seconds of rumbling. It was the old stilt houses were shaking. No, they took it. They took the full energy force of the earth right there. I'm in Maui, so I'm just-I think I'm about 20 miles north of where this epicenter was above Kona.
+Hi there. I'm here in Maui, beautiful, beautiful place. We felt the earthquake over here this morning. It was quite a rumble. It lasted for, I don't know. Some people said 20 seconds of rumbling. It was the old stilt houses were shaking. No, they took it. They took the full energy force of the earth right there. I'm in Maui, so I'm just - I think I'm about 20 miles north of where this epicenter was above Kona.
 
 [02:15:53] Peter Ward:  
 How's Lahaina?
@@ -1187,7 +1193,7 @@ Yeah, bad, bad, bad.
 Methane and sugar they go methane way. That's not the bio way. Bio is through different kinds of renewable energy that's less polluting than any petroleum. I guess the figure in the newspapers and even off-roading diesel trucks. So you know, do you think your car is going to be slow? You can have an off-road diesel truck that'll kick ass. They actually say it lubricates better than regular diesel, and is 78% less pollutant. Also, the fact that the Earth needs 70%-the top scientists in the world are saying this. Earth needs 70% of what we are right now to keep our CO2 gases at this level. We need to quit by 70%. The number one pollutant factor is motor vehicles. I've heard.
 
 [02:17:49] Art Bell:  
-Okay, let's let the- Morgan hold tight a moment. Morgan, hold tight. Let's let the professor comment on that.
+Okay, let's let the - Morgan hold tight a moment. Morgan, hold tight. Let's let the professor comment on that.
 
 [02:17:56] Peter Ward:  
 Well, there's certainly an awful lot of motor vehicles putting a tremendous amount of pollutants in, but don't forget that an awful lot of energy comes from coal-fired plants as well. And we in the United States are thought to be the are called the Saudi Arabia of coal. As oil gets more expensive, once again we start looking back at coal plants, and these are tremendously hard on the environment. It's funny; I just got an email in that said, "Ask me who did I vote for in the last presidential elections." I don't know. It's interesting topic, and all of this, of course, is economics. It's all political, but it's all about species survival. Again, not so much humans, but certainly those animals and plants around us.
@@ -1207,25 +1213,25 @@ I kind of hope not. You know, again, if we're not at a tipping point, we never g
 [02:20:43] Art Bell:  
 Okay, let me take a look. I think Wildcard Line Three has been waiting long enough. You're on the air with Professor Peter Ward. Hi. Gee whiz. Hi there.
 
-[02:20:58] Caller 16 (Rat Man):  
-Hi, this is Rat Man from Hoagie Land.
+[02:20:58] Caller 16 (Ratman):  
+Hi, this is Ratman from Hoagie Land.
 
 [02:21:01] Art Bell:  
-Rat Man, there's an interesting name. Okay, Rat Man.
+Ratman, there's an interesting name. Okay, Ratman.
 
-[02:21:07] Caller 16 (Rat Man):  
+[02:21:07] Caller 16 (Ratman):  
 Mr. Ward and Mr. Bell.
 
 [02:21:09] Art Bell:  
 That's Professor Ward.
 
-[02:21:12] Caller 16 (Rat Man):  
+[02:21:12] Caller 16 (Ratman):  
 Oh, Professor is even okay by me.
 
 [02:21:14] Art Bell:  
 Okay.
 
-[02:21:16] Caller 16 (Rat Man):  
+[02:21:16] Caller 16 (Ratman):  
 When we're looking at our human cultures' response to this harsh scientific information, are we able to draw upon either religious or cultural ethics as precedents for where we have to look as a large group of people to reform, so we can prepare for the generations yet to come?
 
 [02:21:40] Art Bell:  
@@ -1283,7 +1289,7 @@ Thank you.
 And I was wondering, firstly, if you are familiar with the rather dire predictions that Major Ed Dames has been repeating for several years, to the effect that he expects a confluence of geophysical events that really spell, if not destruction, at least widespread disaster, and it involves the collision with Earth of an asteroid, in addition to several other geophysical perturbations, you might say disturbances, in the rather near term, and do you see this as a plausible phenomenon?
 
 [02:27:06] Peter Ward:  
-Well, as we speak, tons of rocks are hitting the Earth in the form of dust. We are just covered, and sprinkling of cometary dust is falling on us all the time. But we know of no impending. Art and I spoke of this earlier. There's certainly no good idea of even a half kilometer body or even something smaller heading our way. So people are increasingly looking. They're not seeing anything. So I don't know of these predictions. I would be very skeptical of such predictions, to tell you the truth. Just because when you speak in geophysical, the Earth is a certainly the atmosphere is a very lively thing, but the Earth itself is a pretty big giant body, and for instance, one of the most interesting hypotheses out there is that an asteroid collision will cause a flood basalt on the exact opposite side of the Earth, and that idea keeps popping up back and forth and has finally been refuted. So even these huge events, such an asteroid hitting the Earth, probably are not causing these big tectonic paroxysms, if you will.
+Well, as we speak, tons of rocks are hitting the Earth in the form of dust. We are just covered, and sprinkling of cometary dust is falling on us all the time. But we know of no impending. Art and I spoke of this earlier. There's certainly no good idea of even a half kilometer body or even something smaller heading our way. So people are increasingly looking. They're not seeing anything. So I don't know of these predictions. I would be very skeptical of such predictions, to tell you the truth. Just because when you speak in geophysical, the Earth is a certainly the atmosphere is a very lively thing, but the Earth itself is a pretty big giant body, and for instance, one of the most interesting hypotheses out there is that an asteroid collision will cause a flood basalt on the exact opposite side of the Earth, and that idea keeps popping up back and forth and has finally been refuted. So even these huge events, such as an asteroid hitting the Earth, probably are not causing these big tectonic paroxysms, if you will.
 
 [02:28:08] Art Bell:  
 Professor, I want to promote your book. Of course, you have Life as We Do Not Know It, but I believe you've got a book in the works, right?
@@ -1322,7 +1328,7 @@ Well, this I do know, and that is that previously it was, you know, the climate 
 Yes, I'm listening to the show from Brooklyn, New York. Jimmy here, WABC Radio. The professor claims, you know, he's talking about this very scary global environmental catastrophe we're facing, but he mentioned and didn't get into it. One of his remedies or necessities we have to do to counter it is world government. I think world government is a bigger, more immediate threat than any potential environmental catastrophe coming. It's been the communists have talked about it for years. The globalists today are talking about it. Global solutions are required for global threats. But world government is going to destroy our Constitution and we'll be in worse shape than if it was just Mother Nature.
 
 [02:32:44] Art Bell:  
-Yeah. Okay. Let's ask about that. He's certainly right, Professor. A world government would require a world constitution. Perhaps ideally patterned after ours. It would allow freedoms and rights and all the rest of it. Whatever's left of what we have, what do you think about that?
+Yeah. Okay. Let's ask about that. He's certainly right, Professor. A world government would require a world constitution. Perhaps ideally patterned after ours. It would allow freedoms and rights and all the rest of it. Whatever's left of what we have. What do you think about that?
 
 [02:33:02] Peter Ward:  
 Well, maybe "government" is the wrong word. And again, this isn't me. I just was mimicking conversations I had with some other scientists, and their point was that they just did not see any political system that is now present that can deal with catastrophes or troubles that last decades. I mean, we're used to like an earthquake knocks down a city and you build it back up. But Bill Calvin, for instance, a wonderful writer and a neurophysicist who was one of the first people in Atlantic to write an article called "The Great Climate Flip-Flop," talking about the same thing that Art has talked about is the change in this particular current. And he said, "Look, a 10-year catastrophe is almost impossible for humans to deal with, whereas a one-year or a six-month is much easier." World government, perhaps, is just a wrong way of describing it. But my friend was thinking that we needed some sort of sociological or political or some sort of system that can deal with a global problem. And as it is now, that clearly isn't the case. We don't.
@@ -1352,7 +1358,7 @@ Okay, caller, we're almost out of time here. So, go ahead.
 The cry for help. I need. I'm blind and I can't get your podcast because I'm having trouble with the program that you all offer to download. I can't open it in my Windows. Is there anybody I can talk to? I'm not very good with emails. I need to speak to people.
 
 [02:38:15] Art Bell:  
-Yeah, I understand. I'm not sure about that one. Perhaps somebody at the network can help you out. That's- you're in a tough position to be sure. Professor, We're just about out of time. So, is there sort of any final, I don't know, final word you'd like to leave us with?
+Yeah, I understand. I'm not sure about that one. Perhaps somebody at the network can help you out. That's - you're in a tough position to be sure. Professor, we're just about out of time. So, is there sort of any final, I don't know, final word you'd like to leave us with?
 
 [02:38:36] Peter Ward:  
 Hope. I mean, if you run out of hope, nobody does anything. Hope, and I think just try to educate ourselves, and all of us have a voice. And I think if any of us don't speak out, that's the sin.
