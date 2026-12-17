@@ -317,7 +317,7 @@ Sure.
 Then you've got all this stuff that's available on the internet. I mean, you know, however much is out there in terms of products, goods and services.
 
 [00:36:24] Art Bell:  
-Well, look at this. If what you just described came true even by 20%, Sean, you would have television, a broadcast television would cease to exist for all practical purposes because you could deliver high-resolution video and audio to somebody's computer screen. That's right, it would fill the entire screen and would be better resolution than you can get from satellite or anything else right over your phone line. That's to give people some idea of how it would change.
+Well, look at this. If what you just described came true, even by 20%, Sean, you would have television- a- broadcast television would cease to exist for all practical purposes because you could deliver high-resolution video and audio to somebody's computer screen. That's right, it would fill the entire screen and would be better resolution than you can get from satellite or anything else right over your phone line. That's to give people some idea of how it would change.
 
 [00:36:54] Sean David Morton:  
 That's absolutely correct, and you would also then have a DVD player that would then directly connect into it, and of course you could then download movies and do whatever it is you wanted that way. Let me give before I go into the rest of the Nasdaq, let me just give you know, I mean, a couple of I think sort of interesting predictions for what's ahead.
@@ -1031,16 +1031,16 @@ From the desert of the sea, and that's what we are right now as the rain pounds 
 I'm stuck in a hotel, obviously in New York City.
 
 [01:48:54] Art Bell:  
-I understand.
+I understand. I understand.
 
 [01:48:55] Sean David Morton:  
-I understand. Let me to actually play into that. Once again, reading from this the prediction issue of the newsletter. And by the way, I just talked to my web mistress, and everything's fixed on the site. So they just fixed it. Actually, when you mentioned it, they really went in and fixed it. So all right. There's two buttons. There's Delphi products, and another button that says to order the Delphi newsletter. So those are now fixed.
+Let me- to actually play into that, once again, reading from this- the prediction issue of the newsletter. And by the way, I just talked to my webmistress, and everything's fixed on the site. So they just fixed it. Actually, when you mentioned it, they really went in and fixed it. So all right. There's two buttons. There's Delphi products, and another button that says to order the Delphi newsletter. So those are now fixed.
 
 [01:49:17] Art Bell:  
 Oh.
 
 [01:49:18] Sean David Morton:  
-And the 888-452-7999 number. Obviously, they've only got about 20 people work, and they're slammed. It may be a little while before people can get in to order. And as I said, they get the predictions issue of the newsletter, the one that's just been published, and the March issue will also come at the same time because we just completed that one. All right. But out of the February 21st, this was all in packages that I sent you on Wednesday, and I know you haven't been feeling well, but let me quote from the newsletter, from page 13 of the newsletter. Once again, I'm seeing what appears to be massive UFO activity returning to Arizona, and actually remember it was the it was back in '97, and it was in March of '97 when I was on the show, and the UFOs started over Phoenix.
+And the 888-452-7999 number. Obviously, they've only got about 20 people work, and they're slammed. It may be a little while before people can get in to order. And as I said, they get the predictions issue of the newsletter, the one that's just been published. And the March issue will also come at the same time because we just completed that one. All right. But out of the February 21st- this was all in packages that I sent you on Wednesday, and I know you haven't been feeling well. But let me quote from the newsletter, from page 13 of the newsletter. Once again, I'm seeing what appears to be massive UFO activity returning to Arizona, and actually remember it was the it was back in '97, and it was in March of '97 when I was on the show, and the UFOs started over Phoenix.
 
 [01:49:59] Art Bell:  
 I remember.
