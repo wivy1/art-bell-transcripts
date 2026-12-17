@@ -1352,7 +1352,7 @@ Yes, and that had not been after the death of the tragic death of Versace. The h
 Wow. Wow. All right. Yes, I've got that newspaper story here. All right, gals, hold on. We're at the top of the hour. I'm Art Bell. This is Coast to Coast AM. Eighty different varieties. It's more than the ice cream place has.
 
 [01:23:57] Ross Mitchell:  
-Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:24:34] Art Bell:  
 I live among the creatures of the night, and I like it that way. Good morning, everybody. This is Coast to Coast AM. My guests right now are Ginny Porter and Diana Burney, and they clear things. They're in the clearance business. About eighty different varieties, they say. We'll get back to them in a moment. All right, back to the spirit busters in Jacksonville, Florida. That's where you guys are, you gals, right? In Jacksonville, Florida. Correct. Okay, I want to pause for a moment. I'm going to take your pots down, and I'm going to read you a story from a police officer in Jacksonville, Florida. All right.
