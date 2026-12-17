@@ -3330,7 +3330,7 @@ Yeah.
 [03:17:26] Caller 46 (Matt):  
 Where he describes the humans have been manipulated throughout history by extraterrestrials. And what I wanted to know is if you've had any information indicating that possibly the New World Order push is being orchestrated by these beings.
 
-[03:17:46] Unknown Speaker 9:  
+[03:17:46] John Lear:  
 The order of what?
 
 [03:17:46] Caller 46 (Matt):  
