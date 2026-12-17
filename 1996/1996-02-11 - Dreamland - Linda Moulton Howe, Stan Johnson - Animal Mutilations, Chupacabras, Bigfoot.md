@@ -11,30 +11,30 @@ And I have a case with a veterinarian report that goes back to 1989 period in Re
 
 Now, as I reported before, eyewitnesses in different parts of the island have described encounters with different kinds of creatures, ranging from a large monkey or primate to the chupacabras with the big eyes to things that fly in the sky, leaving a very confusing picture. And even in the same area of Canóvanas, San Juan, there have been different descriptions. 
 
-The following excerpts from interviews that I did a couple weeks ago begin with a family who all saw on the same day, last August, a big, dark-eyed humanoid near their house. First, you will hear the husband, Miguel Ugosa, who watched the creature jump from inside a truck to the ground and over a five-foot-high chain-link fence. Then his wife, Madeline, and her mother, who watched through the front window of their house as the creature stood about six feet away.
+The following excerpts from interviews that I did a couple weeks ago begin with a family who all saw on the same day, last August, a big, dark-eyed humanoid near their house. First, you will hear the husband, Miguel Agosto, who watched the creature jump from inside a truck to the ground and over a five-foot-high chain-link fence. Then his wife, Madeline, and her mother, who watched through the front window of their house as the creature stood about six feet away.
 
 [00:02:06] Unknown Speaker 1 (recording):  
 This creature is about around three to four feet high.
 
-[00:02:12] Miguel Ugosa (recording):  
+[00:02:12] Miguel Agosto (recording):  
 Esta criatura venía en una forma como
 
 [00:02:16] Unknown Speaker 1 (recording):  
 In a crawling way, crawling like he was crawling.
 
-[00:02:21] Miguel Ugosa (recording):  
+[00:02:21] Miguel Agosto (recording):  
 Es así cuando se para aquí da un salto.
 
 [00:02:27] Unknown Speaker 1 (recording):  
 It's just that way when he just stood right here and then he just jumped.
 
-[00:02:34] Miguel Ugosa (recording):  
+[00:02:34] Miguel Agosto (recording):  
 Saltó esta vez.
 
 [00:02:34] Unknown Speaker 1 (recording):  
 Jump over the cyclone, fence.
 
-[00:02:36] Miguel Ugosa (recording):  
+[00:02:36] Miguel Agosto (recording):  
 Y se internó en ese pastizal alejado al taller.
 
 [00:02:40] Unknown Speaker 1 (recording):  
@@ -216,28 +216,28 @@ I'm in Oakland, Oregon. That's right, southern central part. I'm about seventy m
 Very good.
 
 [00:15:59] Stan Johnson:  
-I'm
+I'm in the mountains.
 
 [00:16:01] Art Bell:  
-In the mountains. In the mountains, that that would be actually Bigfoot country, wouldn't
+In the mountains, that would be actually Bigfoot country, wouldn't it?
 
 [00:16:04] Stan Johnson:  
-It? Yes, it would. All
+Yes, it would.
 
 [00:16:07] Art Bell:  
-Right, Stan. I don't know where to begin. I recently got a photograph of what somebody claims to be a bigfoot creature. I is. Are you sure? Certain? Absolutely positive? You must be based on the advanced billing here that there is such a thing as Sasquatch.
+All right, Stan. I don't know where to begin. I recently got a photograph of what somebody claims to be a bigfoot creature. I is. Are you sure? Certain? Absolutely positive? You must be based on the advanced billing here that there is such a thing as Sasquatch.
 
 [00:16:26] Stan Johnson:  
-Well, I tell you, I would like introduce myself. All
+Well, I tell you, I would like to introduce myself.
 
 [00:16:31] Art Bell:  
-Right,
+All right.
 
 [00:16:32] Stan Johnson:  
-I am Stan Johnson. As you know, I have been hypnotized twice. I took sodium pentothal once, the voice stress test once, to prove that everything I'm saying is my experience. Mine. Nobody else is telling me. I don't go investigate it. Nobody, or nothing. They come and get me, and that's all my experience. Yeah,
+I am Stan Johnson. As you know, I have been hypnotized twice. I took sodium pentothal once, the voice stress test once, to prove that everything I'm saying is my experience. Mine. Nobody else is telling me. I don't go investigate it. Nobody, or nothing. They come and get me, and that's all my experience.
 
 [00:16:54] Art Bell:  
-I guess you've come
+Yeah, I guess you've come
 
 [00:16:56] Stan Johnson:  
 And get me to go to teleport me up there.
@@ -258,10 +258,10 @@ I haven't any idea. I asked that question. They said because you're you, you wil
 And that's kept you alive.
 
 [00:17:38] Stan Johnson:  
-That's kept me alive and going. I
+That's kept me alive and going, I think.
 
 [00:17:42] Art Bell:  
-Think. When was your first encounter?
+When was your first encounter?
 
 [00:17:44] Stan Johnson:  
 Well, now we have to go back on that. Actually, most of the stuff I start out there, about where I met him up here. But the first time I ever met the, I was born in the state of Missouri, in the Ozark Mountains. met what they called the Wild Man, which was the Bigfoot. Back there they called him the Wild Man. My dad, my mother, everybody never thought nothing about it, about him. So they knew if they were round there in the Ozark Mountains. We moved away, and I got pretty well acquainted with him. I'd go over and get the cattle of the evening when I was eight, seven, eight years old. 
@@ -422,7 +422,7 @@ Charlie McLean will be my host.
 No kidding.
 
 [00:23:12] Stan Johnson:  
-And we have I don't know how many of the people will be there, and a guy that you had not too long ago, which is the very dear friend of mine, the Colonel Harley Bird.
+And we have I don't know how many of the people will be there, and a guy that you had not too long ago, which is the very dear friend of mine, the Colonel Harley Byrd.
 
 [00:23:21] Art Bell:  
 Oh yes,
@@ -581,22 +581,22 @@ Yeah,
 I have.
 
 [00:29:09] Art Bell:  
-And what did they tell
+And what did they tell you?
 
 [00:29:10] Stan Johnson:  
-You? They said because you're you, and always will be you. You'll never change. They meant because money is sure. I can use money. We got a place. This paid for. We got $900 a month. Why do we worry about money? My wife's seventy-five and I'm eighty.
+They said because you're you, and always will be you. You'll never change. They meant because money is sure. I can use money. We got a place. This paid for. We got $900 a month. Why do we worry about money? My wife's seventy-five and I'm eighty.
 
 [00:29:25] Art Bell:  
-So they they feel safe with you.
+So they feel safe with you?
 
 [00:29:27] Stan Johnson:  
-And they they I know because Steven Spielberg's not a feel man out here. Nineteen eighty-seven.
+And they- I know because Steven Spielberg's not a feel man out here. Nineteen eighty-seven.
 
 [00:29:35] Art Bell:  
 Did he really?
 
 [00:29:36] Stan Johnson:  
-Yes, did. I don't know where he sent him or not, but he came out here and he had a blank check. We wouldn't accept it. I don't know how much he gave me.
+Yes, he did. I don't know where he sent him or not, but he came out here and he had a blank check. We wouldn't accept it. I don't know how much he gave me.
 
 [00:29:43] Art Bell:  
 What did
@@ -677,10 +677,10 @@ And
 I asked them if that was good to eat, and they said yes. It was hanging right pretty down to the ground, and I said they asked me if I wanted them to pick me one. I said absolutely not. I want to pick it. I picked and ate it, and it it did taste like a honeydew melon.
 
 [00:33:14] Art Bell:  
-All
+All right.
 
 [00:33:14] Stan Johnson:  
-Right, all right. I'll go back to the story.
+All right. I'll go back to the story.
 
 [00:33:17] Art Bell:  
 No, we're going to have to hold up, Stan, for just a moment. We're at the top of the hour, so relax for a few minutes. I know you've got a cold, and we'll be right back to you. This is Dreamland.
@@ -977,28 +977,22 @@ Yes. I was wondering if your guest was familiar with the Patterson film and if h
 Where's that? So I know him. I knew him for years.
 
 [00:44:13] Caller 2:  
-Is that an actual picture, photograph, and movie of
+Is that an actual picture, photograph, and movie of it?
 
 [00:44:16] Stan Johnson:  
-It. It could be a picture of him, but if it is, it's touched. That's what I was talking about while ago. But the guy that took that picture was, if he did, he said he did anyway. That did all the work on it. That it was touched
+It could be a picture of him, but if it is, it's touched. That's what I was talking about while ago. But the guy that took that picture was, if he did, he said he did anyway. That did all the work on it. That it was touched up.
 
 [00:44:35] Caller 2:  
-Up. Oh, that one was touched up.
+Oh, that one was touched up.
 
 [00:44:36] Stan Johnson:  
 That's all I know about it.
 
 [00:44:37] Art Bell:  
-Are you talking about the caller? Is this the the famous moving video of Bigfoot?
+Are you talking about the caller? Is this the famous moving video of Bigfoot?
 
 [00:44:45] Caller 2:  
-Yes, where
-
-[00:44:45] Art Bell:  
-He
-
-[00:44:45] Caller 2:  
-Was riding the horse and was thrown, and I think it was taken somewhere in California.
+Yes, where he was riding the horse and was thrown, and I think it was taken somewhere in California.
 
 [00:44:49] Art Bell:  
 Yeah. And so, Stan, you're saying that picture was touched up?
@@ -1040,10 +1034,10 @@ I I no, there's no comment on that, because I know Frank Strange is pretty well,
 Odd.
 
 [00:46:22] Stan Johnson:  
-But whatever it's made out
+But whatever it's made out of.
 
 [00:46:25] Art Bell:  
-Of. Well, it's quite a story you've got. Instead of Sasquatch, as the facts are said, being a remnant still on this plane in this dimension with us, you're telling us Sasquatch has a whole other world in another dimension, that there are connections to aliens and all the rest of it. Right?
+Well, it's quite a story you've got. Instead of Sasquatch, as the facts are said, being a remnant still on this plane in this dimension with us, you're telling us Sasquatch has a whole other world in another dimension, that there are connections to aliens and all the rest of it. Right?
 
 [00:46:45] Stan Johnson:  
 That's right. He was. He came. Like I say, he. Now they live just on other planets and mostly in other dimensions in the fifth dimension, but we are in the third dimension ourselves. Science tells us that.
@@ -1151,19 +1145,19 @@ Yes. Hello. Art Bell.
 Yes.
 
 [00:52:16] Caller 5:  
-Good evening. This is great. Stan Johnson. The only plan is a choice. It's a book, and it talks about somebody by the name of Tom representing the Council of Nine, and they talk about extraterrestrials and that we were out there. Now we're here. Do you have a comment on that book?
+Good evening. This is great. Stan Johnson. *The Only Planet of Choice*. It's a book, and it talks about somebody by the name of Tom representing the Council of Nine, and they talk about extraterrestrials and that we were out there. Now we're here. Do you have a comment on that book?
 
 [00:52:42] Stan Johnson:  
 Do I have what?
 
 [00:52:43] Art Bell:  
-Do you have a comment on that book? He said
+"Do you have a comment on that book?" he said.
 
 [00:52:45] Stan Johnson:  
-I
+I haven't read it.
 
 [00:52:47] Art Bell:  
-Haven't read it. Yeah.
+Yeah.
 
 [00:52:48] Caller 5:  
 Well, it talks a lot about what you're talking about. That we're not from here, and
@@ -1187,13 +1181,13 @@ God had us put down here. Archangel Michael was the one that helped finish the p
 Architectural angels.
 
 [00:53:33] Stan Johnson:  
-That's why they're called
+That's why they're called archangels.
 
 [00:53:35] Art Bell:  
-Archangels. Archangels. Look it up in the Bible and you'll find it
+Archangels.
 
 [00:53:37] Stan Johnson:  
-There.
+Look it up in the Bible and you'll find it there.
 
 [00:53:38] Art Bell:  
 I see. Wildcard line, you're on the air with Stan Johnson. Hello.
@@ -1394,10 +1388,10 @@ Are you afraid to think that they're together?
 No, no, Stan, I'm not.
 
 [01:05:34] Stan Johnson:  
-Well, that's what the people are. I think out there are afraid to, really afraid to admit it. They're afraid of the unknown. I
+Well, that's what the people are. I think out there are afraid to, really afraid to admit it. They're afraid of the unknown. I was.
 
 [01:05:43] Art Bell:  
-Was. Well, yes, people are afraid, perhaps, of the unknown, but we deal with that on a regular basis on this program. It's the meat potatoes of this program.
+Well, yes, people are afraid, perhaps, of the unknown, but we deal with that on a regular basis on this program. It's the meat and potatoes of this program.
 
 [01:05:52] Stan Johnson:  
 What I was trying to say is, why are these people going to pay my plane ticket and hotel room and everything to get me back there, and they know me. Jerry McLean knows me, and all of them people knows me. Why are they going to do that if they don't believe that that I am telling the truth?
@@ -1454,10 +1448,10 @@ Stan. Hello. I'd like to say that I'd like to encourage Stan to keep telling the
 Where are you, sir?
 
 [01:08:19] Caller 11:  
-I'm in
+I'm in Arizona.
 
 [01:08:19] Art Bell:  
-Arizona. Arizona. And you, you say this because of what? You say this because you know what he says is so. You've experienced it.
+Arizona. And you say this because of what? You say this because you know what he says is so. You've experienced it.
 
 [01:08:29] Caller 11:  
 I I have experiences that correlate with what he's saying, and when someone tells the truth, you can tell if if you know what you're listening for. And what he says is true. I would also like to say that in physics, there are an infinite number of two-dimensional spaces in three-dimensional space, which correlates. There are an infinite number of three-dimensional spaces in fourth and fifth-dimensional space.
@@ -1619,13 +1613,13 @@ Hello, Art. This Dave from Cape Coral, Florida.
 Yes, sir.
 
 [01:18:27] Caller 15 (Dave):  
-Yeah, I think Stan and Harley Bird met in the fifth dimension.
+Yeah, I think Stan and Harley Byrd met in the fifth dimension.
 
 [01:18:31] Art Bell:  
-That could be. You
+That could be. You know, I should have asked.
 
 [01:18:33] Caller 15 (Dave):  
-Know, I should have I should have asked. I was wondering, do you still drive the Geo?
+I was wondering, do you still drive the Geos?
 
 [01:18:37] Art Bell:  
 Absolutely.
@@ -1655,13 +1649,13 @@ Appreciate the answer.
 Right. Thank you for asking. That way, everybody hears it. Wildcard line, you're on the air. Hi.
 
 [01:19:18] Caller 16:  
-Hi. Well, I just wanted to comment, like others have called, and you've been observing. That was a pretty frustrating interview
+Hi. Well, I just wanted to comment, like others have called, and you've been observing. That was a pretty frustrating interview there.
 
 [01:19:26] Art Bell:  
-There. Yeah. But
+Yeah.
 
 [01:19:27] Caller 16:  
-Especially because the subject matter is of great interest.
+But especially because the subject matter is of great interest.
 
 [01:19:30] Art Bell:  
 It is. You know, you're exactly right, and I have. We have looked long and hard for somebody to give us an articulate presentation on Sasquatch.
@@ -1787,13 +1781,7 @@ Suddenly that. No, no, no, no. He didn't say he was with the CIA, and that is no
 Yeah.
 
 [01:27:27] Art Bell:  
-That didn't get bleeped. What got bleeped was the Lord's name mentioned in a way that people would have
-
-[01:27:34] Caller 18:  
-Found
-
-[01:27:35] Art Bell:  
-Discomforting.
+That didn't get bleeped. What got bleeped was the Lord's name mentioned in a way that people would have found discomforting.
 
 [01:27:37] Caller 18:  
 Okay, I got the wrong impression.
@@ -1820,13 +1808,13 @@ And yet he began his lecture by saying that only those that believe in the Lord 
 Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I I I would give much the same answer. I I feel the same way. I'm not. I do too,
 
 [01:28:56] Caller 18:  
-But it. But at the time, that is what he said at the lecture. I mean, who knows? You know, I'm not. And I agree with a lot of the other callers. I he has his own experiences, and I want to respect that. But as you've said, he's just tying all of these things together, and it's troublesome. And
+But it. But at the time, that is what he said at the lecture. I mean, who knows? You know, I'm not. And I agree with a lot of the other callers. I he has his own experiences, and I want to respect that. But as you've said, he's just tying all of these things together, and it's troublesome. And-
 
 [01:29:18] Art Bell:  
-Too many baskets. Exactly,
+Too many baskets.
 
 [01:29:20] Caller 18:  
-And I would love to hear a really good speaker on the Bigfoot.
+Exactly, and I would love to hear a really good speaker on the Bigfoot.
 
 [01:29:25] Art Bell:  
 Well, that makes two of us,
@@ -1841,10 +1829,10 @@ Or probably a million of us.
 Yes.
 
 [01:29:29] Art Bell:  
-Thank you very very
+Thank you very, very much.
 
 [01:29:30] Caller 18:  
-Much. Thank you. Bye.
+Thank you. Bye.
 
 [01:29:31] Art Bell:  
 Art Bell and Stan Johnson. Art, it would seem to me that if any of it's true, then all of it's true. Many people leave their body, experience worlds that are far beyond the chicken muck that we live in. It all must be connected. If it's not connected, then none of it is true. Then we should all stop wasting time talking about it. Since I know that at least some of it is true-paranormal, E.T.s, astral projection, etc.-then I'm not so arrogant. presume I can make such sweeping determinations to try to identify what is and what is not. That's absolutely true, Dave. Wildcard line, you're on the air. Hello.
