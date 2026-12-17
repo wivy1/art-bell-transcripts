@@ -989,7 +989,7 @@ All right. Good. We've got lots of calls here. First time caller line, you're on
 Are you talking to me?
 
 [01:50:31] Art Bell:  
-Yes, ma'am. Where are where are?
+Yes, ma'am. Where are- where are you?
 
 [01:50:32] Caller 3:  
 I wasn't. I'm in Wilmington, North Carolina.
@@ -1166,10 +1166,10 @@ That's the only thing you can do.
 Right. My responsibility is is to help them as much as possible. That's first and foremost, and if I get to the point where they get sick of it and they don't ever want to see me again, I figure that's great. That's exactly what I want.
 
 [02:02:22] Art Bell:  
-All right, west of the Rockies, you're on the air with Professor Jacobs. Hello.
+All right, west of the Rockies, you're on the air with Professor Jacobs.
 
 [02:02:25] Caller 5:  
-Good morning, gentlemen. How are you?
+Hello. Good morning, gentlemen. How are you?
 
 [02:02:27] Art Bell:  
 Fine. Where are you, sir?
@@ -1592,7 +1592,7 @@ Yes, hello. I'm here.
 Good.
 
 [02:25:48] Caller 9:  
-Yes, Art Bell.
+Yes, Art Bell?
 
 [02:25:49] Art Bell:  
 Yes.
