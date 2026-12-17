@@ -1519,7 +1519,7 @@ Yeah, that's what he was told me.
 Do you have? I don't suppose you have that on tape?
 
 [02:27:55] Jay Weidner:  
-No, but he'll say it. I bet he'll. James Fox will say it. I mean, he said it was just matter of factly to him.
+No, but he'll say it. I bet. James Fox will say it. I mean, he said it just matter-of-factly to him.
 
 [02:28:01] Art Bell:  
 "We might have faked a few things."
