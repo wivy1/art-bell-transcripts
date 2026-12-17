@@ -343,139 +343,139 @@ All right, hold hold hold that, and repeat it when we get back. We're going to a
 
 First time caller line, you're on the air. Hello. How
 
-[00:24:02] Caller 1:  
+[00:24:02] Caller 1 (recording):  
 Are you?
 
-[00:24:02] Art Bell:  
+[00:24:02] Art Bell (recording):  
 I'm all right. How old are you?
 
-[00:24:05] Caller 1:  
+[00:24:05] Caller 1 (recording):  
 I'm thirteen.
 
-[00:24:05] Art Bell:  
+[00:24:05] Art Bell (recording):  
 Thirteen. Since you've gotten through, you can make a prediction for 2002. Something you think might happen or will happen, or I will even accept you would like to happen.
 
-[00:24:15] Caller 1:  
+[00:24:15] Caller 1 (recording):  
 I'll get a really high allowance.
 
-[00:24:17] Art Bell:  
+[00:24:17] Art Bell (recording):  
 Like how big?
 
-[00:24:19] Caller 1:  
+[00:24:19] Caller 1 (recording):  
 $50 each week.
 
-[00:24:21] Art Bell:  
+[00:24:21] Art Bell (recording):  
 $50 a week?
 
-[00:24:23] Caller 1:  
+[00:24:23] Caller 1 (recording):  
 Yeah. I do so much around here.
 
-[00:24:26] Art Bell:  
+[00:24:26] Art Bell (recording):  
 Oh, what do you what do you presently get?
 
-[00:24:28] Caller 1:  
+[00:24:28] Caller 1 (recording):  
 $5.
 
-[00:24:29] Art Bell:  
+[00:24:29] Art Bell (recording):  
 So you don't want much then. You want a ten times boost in your allowance. Yeah. But what would you be willing to do for that?
 
-[00:24:36] Caller 1:  
+[00:24:36] Caller 1 (recording):  
 Do laundry. Do the dishes. Clean the living room. My brothers and sisters' bedroom.
 
-[00:24:42] Art Bell:  
+[00:24:42] Art Bell (recording):  
 That's pretty heavy. Yeah. Tell your parents, Art said ten times. Okay. All right.
 
-[00:24:48] Caller 1:  
+[00:24:48] Caller 1 (recording):  
 Thank you.
 
-[00:24:48] Art Bell:  
+[00:24:48] Art Bell (recording):  
 Okay. See you later. I would look for lightning to strike before you get it, but you can ask.
 
-[00:25:00] Art Bell:  
+[00:25:00] Art Bell (recording):  
 A West of the Rockies, you're on the air. Are you going to speak?
 
-[00:25:02] Caller 2 (Deborah):  
+[00:25:02] Caller 2 (Deborah) (recording):  
 Art.
 
-[00:25:02] Art Bell:  
+[00:25:02] Art Bell (recording):  
 Yes.
 
-[00:25:03] Caller 2 (Deborah):  
+[00:25:03] Caller 2 (Deborah) (recording):  
 This is Deborah in Missoula, Montana.
 
-[00:25:05] Art Bell:  
+[00:25:05] Art Bell (recording):  
 How you doing?
 
-[00:25:05] Caller 2 (Deborah):  
+[00:25:05] Caller 2 (Deborah) (recording):  
 Very good, and I am a satanic feminist.
 
-[00:25:10] Art Bell:  
+[00:25:10] Art Bell (recording):  
 A satanic feminist.
 
-[00:25:11] Caller 2 (Deborah):  
+[00:25:11] Caller 2 (Deborah) (recording):  
 Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was the first satanic feminist. I mean, she starts out as a simple country girl tending a garden.
 
-[00:25:20] Unknown Speaker 1:  
+[00:25:20] Unknown Speaker 1 (recording):  
 Yeah.
 
-[00:25:20] Caller 2 (Deborah):  
+[00:25:20] Caller 2 (Deborah) (recording):  
 Along comes the friendly garden snake who enlightens her. And when the omnipotent God of Adam asked, " Who gave him the fruit of the tree of knowledge?" Adam did not hesitate to rat Eve out. Well, it was obvious that it was her. He could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
-[00:25:41] Art Bell:  
+[00:25:41] Art Bell (recording):  
 You're saying this for real, huh?
 
-[00:25:42] Caller 2 (Deborah):  
+[00:25:42] Caller 2 (Deborah) (recording):  
 Well, of course it's for real. Why would I want to lie about something like this?
 
-[00:25:45] Art Bell:  
+[00:25:45] Art Bell (recording):  
 Because you're satanic.
 
-[00:25:47] Caller 2 (Deborah):  
+[00:25:47] Caller 2 (Deborah) (recording):  
 That's right.
 
-[00:25:48] Art Bell:  
+[00:25:48] Art Bell (recording):  
 Hello. The satanic feminist. You know, there's a lot of people say, " Well, they're all satanic."
 
-[00:26:00] Unknown Speaker 2:  
+[00:26:00] Unknown Speaker 2 (recording):  
 Coast to coast AM with Art Bell. Anyone
 
-[00:26:03] Art Bell:  
+[00:26:03] Art Bell (recording):  
 For a dentist?
 
-[00:26:04] Art Bell:  
+[00:26:04] Art Bell (recording):  
 East of the Rockies, you're on the air.
 
-[00:26:05] Caller 3:  
+[00:26:05] Caller 3 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
 
-[00:26:13] Art Bell:  
+[00:26:13] Art Bell (recording):  
 Oh.
 
-[00:26:13] Caller 3:  
+[00:26:13] Caller 3 (recording):  
 And there are many, crowns with a little Art Bell twist on them.
 
-[00:26:19] Art Bell:  
+[00:26:19] Art Bell (recording):  
 Are you are you serious?
 
-[00:26:20] Caller 3:  
+[00:26:20] Caller 3 (recording):  
 Yeah, I I weave little A's and B's into the anatomy.
 
-[00:26:26] Art Bell:  
+[00:26:26] Art Bell (recording):  
 So there are people walking around with my initials in their in their anatomy and their crown of bridge.
 
-[00:26:32] Caller 3:  
+[00:26:32] Caller 3 (recording):  
 Yeah.
 
-[00:26:32] Art Bell:  
+[00:26:32] Art Bell (recording):  
 How many how many of these things you?
 
-[00:26:35] Caller 3:  
+[00:26:35] Caller 3 (recording):  
 Oh, I've done thousands.
 
-[00:26:39] Art Bell:  
+[00:26:39] Art Bell (recording):  
 That's the best yet.
 
-[00:26:42] Caller 3:  
+[00:26:42] Caller 3 (recording):  
 All right, I appreciate it, sir. All right, thanks, sir. Take care.
 
 [00:26:45] Art Bell:  
@@ -717,31 +717,31 @@ It's a good place to pick up. I'm Art Bell.
 [00:51:52] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on ardbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[00:53:19] Art Bell:  
+[00:53:19] Art Bell (recording):  
 West of the Rockies are on the air. Hello.
 
-[00:53:20] Caller 4:  
+[00:53:20] Caller 4 (recording):  
 Who is it?
 
-[00:53:21] Art Bell:  
+[00:53:21] Art Bell (recording):  
 Who do you think might be?
 
-[00:53:23] Caller 4:  
+[00:53:23] Caller 4 (recording):  
 I don't know.
 
-[00:53:24] Art Bell:  
+[00:53:24] Art Bell (recording):  
 Let's try it differently. So let's try a different approach. Who were you trying to reach?
 
-[00:53:29] Caller 4:  
+[00:53:29] Caller 4 (recording):  
 Art Bell.
 
-[00:53:30] Art Bell:  
+[00:53:30] Art Bell (recording):  
 That's me.
 
-[00:53:31] Caller 4:  
+[00:53:31] Caller 4 (recording):  
 No, it's not.
 
-[00:53:32] Art Bell:  
+[00:53:32] Art Bell (recording):  
 Oh well. So you think I'm just kidding? Yeah. Darn. I try and tell people I'm Art Bell all the time. You know, and sometimes they believe me and sometimes they don't. But looks like you caught me.
 
 [00:53:59] Unknown Speaker 4:  
@@ -1140,115 +1140,115 @@ Great.
 [01:23:24] Art Bell:  
 Dan, hold on. We're at the bottom of the hour. A crystal city, hoops of flames. That's where we are, and that's where we'll pick it up. I've got Dannion Brinkley on the line. It's been a long time, and he's in rare form. So stay right where you are. You'll hear details tonight. I think you've never heard before.
 
-[01:23:56] Art Bell:  
+[01:23:56] Art Bell (recording):  
 You are on the air on the international line. Where are you calling from, please?
 
-[01:24:02] Caller 5:  
+[01:24:02] Caller 5 (recording):  
 From Scotland.
 
-[01:24:03] Art Bell:  
+[01:24:03] Art Bell (recording):  
 You are the first caller from Scotland. Where are you, please?
 
-[01:24:05] Caller 6:  
+[01:24:05] Caller 6 (recording):  
 I'm in Madrid, Spain.
 
-[01:24:08] Art Bell:  
+[01:24:08] Art Bell (recording):  
 In Madrid, Spain. On the international line, you're on the air. Hello.
 
-[01:24:10] Caller 7 (Maria):  
+[01:24:10] Caller 7 (Maria) (recording):  
 Maria from South Africa, Cape Town.
 
-[01:24:11] Art Bell:  
+[01:24:11] Art Bell (recording):  
 On the international line, you're on the air. Where are you, please?
 
-[01:24:14] Caller 8:  
+[01:24:14] Caller 8 (recording):  
 Oslo, Norway.
 
-[01:24:15] Programme announcer:  
+[01:24:15] Programme announcer (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
-[01:25:27] Caller 9 (Kayla):  
+[01:25:27] Caller 9 (Kayla) (recording):  
 Hi, this is Kayla. I'd to tell you about the shadow people I've seen.
 
-[01:25:32] Art Bell:  
+[01:25:32] Art Bell (recording):  
 You've seen them?
 
-[01:25:32] Caller 9 (Kayla):  
+[01:25:32] Caller 9 (Kayla) (recording):  
 Yes, I looked over to the hall, the hallway, the entrance to the hallway, and I saw these figures standing there. I mean, they were shadows, black shadows of figures of people.
 
-[01:25:44] Art Bell:  
+[01:25:44] Art Bell (recording):  
 That's right. Yes. You looked at them. Was there any sign that they knew you were seeing them?
 
-[01:25:51] Caller 9 (Kayla):  
+[01:25:51] Caller 9 (Kayla) (recording):  
 I got up and I went in my grandma's room, and I could not sleep there anymore.
 
-[01:25:59] Art Bell:  
+[01:25:59] Art Bell (recording):  
 You've got your radio on, don't you? Turn your radio off.
 
-[01:26:03] Caller 10:  
+[01:26:03] Caller 10 (recording):  
 Is this Arp?
 
-[01:26:04] Art Bell:  
+[01:26:04] Art Bell (recording):  
 Yes, it is. Extinguish your radio, please. Yes, thank you. Yes, turn your radio off.
 
-[01:26:09] Caller 10:  
+[01:26:09] Caller 10 (recording):  
 Who's this?
 
-[01:26:11] Art Bell:  
+[01:26:11] Art Bell (recording):  
 What's your best guess? Are
 
-[01:26:13] Caller 10:  
+[01:26:13] Caller 10 (recording):  
 You Art Bell? No,
 
-[01:26:14] Art Bell:  
+[01:26:14] Art Bell (recording):  
 I'm Harry. Turn Turn off the radio. West of the Rockies, you're on the air.
 
-[01:26:17] Caller 11:  
+[01:26:17] Caller 11 (recording):  
 Hi.
 
-[01:26:19] Art Bell:  
+[01:26:19] Art Bell (recording):  
 Hi.
 
-[01:26:21] Caller 11:  
+[01:26:21] Caller 11 (recording):  
 Hello.
 
-[01:26:24] Caller 11:  
+[01:26:24] Caller 11 (recording):  
 Who am I calling?
 
-[01:26:24] Art Bell:  
+[01:26:24] Art Bell (recording):  
 Well, now with regard to who you're calling, you would know more about that than I would.
 
-[01:26:27] Caller 11:  
+[01:26:27] Caller 11 (recording):  
 I'm trying to reach Art Bell.
 
-[01:26:29] Art Bell:  
+[01:26:29] Art Bell (recording):  
 Aha. Who do you think you've reached?
 
-[01:26:32] Caller 11:  
+[01:26:32] Caller 11 (recording):  
 Oh, I have no idea.
 
-[01:26:34] Art Bell:  
+[01:26:34] Art Bell (recording):  
 Well, you you wanted what kind of pizza?
 
-[01:26:36] Caller 11:  
+[01:26:36] Caller 11 (recording):  
 Oh, I don't want any pizza. No, thank you.
 
-[01:26:39] Art Bell:  
+[01:26:39] Art Bell (recording):  
 You did order one, anchovies, right?
 
-[01:26:43] Caller 11:  
+[01:26:43] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[01:26:46] Programme announcer:  
+[01:26:46] Programme announcer (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
-[01:26:52] Art Bell:  
+[01:26:52] Art Bell (recording):  
 Are you sure you're canceling this order then? No pizza.
 
-[01:26:57] Caller 11:  
+[01:26:57] Caller 11 (recording):  
 All right.
 
-[01:26:58] Art Bell:  
+[01:26:58] Art Bell (recording):  
 Well,
 
 [01:27:00] Art Bell:  
@@ -1595,61 +1595,61 @@ Oh, I couldn't move. I was paralyzed six days, and it took seven months before I
 [01:51:13] Art Bell:  
 You're doing what you were instructed to do. Exactly. Hold on, hold on, Dan. We're at the top of the hour. Well, there you are. Maybe we do it all again and again. I don't know. Dan sure seems to be. Dannion Brinkley is my guest. I'm Art Bell. Don't touch now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[01:52:47] Programme announcer:  
+[01:52:47] Programme announcer (recording):  
 Coast to coast AM with Art Bell. If it's important to you, it's important to him.
 
-[01:52:51] Art Bell:  
+[01:52:51] Art Bell (recording):  
 You must really like enclosed spaces.
 
-[01:52:54] Caller 12:  
+[01:52:54] Caller 12 (recording):  
 Well, Sam, I was thinking if you could build your own coffin and get used to it.
 
-[01:53:00] Art Bell:  
+[01:53:00] Art Bell (recording):  
 People, they don't think about these things, but yeah, you could go out and buy a coffin
 
-[01:53:04] Caller 12:  
+[01:53:04] Caller 12 (recording):  
 And just
 
-[01:53:04] Art Bell:  
+[01:53:04] Art Bell (recording):  
 Sort of and try to get used to.
 
-[01:53:06] Caller 12:  
+[01:53:06] Caller 12 (recording):  
 Sleeping.
 
-[01:53:06] Art Bell:  
+[01:53:06] Art Bell (recording):  
 Oh, that's right. You know, spend a little recreational time in your coffin.
 
-[01:53:10] Caller 12:  
+[01:53:10] Caller 12 (recording):  
 Put the door down.
 
-[01:53:10] Art Bell:  
+[01:53:10] Art Bell (recording):  
 You know, when you had the urge. Every now. Yeah,
 
-[01:53:13] Caller 12:  
+[01:53:13] Caller 12 (recording):  
 But see, I want sound in there.
 
-[01:53:14] Art Bell:  
+[01:53:14] Art Bell (recording):  
 Coffins are generally quiet. Well,
 
-[01:53:17] Caller 12:  
+[01:53:17] Caller 12 (recording):  
 But that doesn't go together, so I decided to be cremated instead, because it's too quiet.
 
-[01:53:22] Art Bell:  
+[01:53:22] Art Bell (recording):  
 Well, there's a kind of sound with cremation
 
-[01:53:24] Caller 12:  
+[01:53:24] Caller 12 (recording):  
 Too. You mean like the sizzle, like the cry?
 
-[01:53:26] Art Bell:  
+[01:53:26] Art Bell (recording):  
 Like listen.
 
-[01:53:28] Caller 12:  
+[01:53:28] Caller 12 (recording):  
 Yes. I don't know if I like that sound.
 
-[01:53:34] Art Bell:  
+[01:53:34] Art Bell (recording):  
 Well, well, you'll find out. I guess it'll
 
-[01:53:38] Caller 12:  
+[01:53:38] Caller 12 (recording):  
 It'll last. You know how they cook you for several hours, and I get used to it and like
 
 [01:54:00] USA Radio announcer:  
@@ -3392,28 +3392,28 @@ There you are. See you later. That's Dannion Brinkley, and there's his story for
 [03:51:50] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:52:48] Unknown Speaker 16:  
+[03:52:48] Unknown Speaker 16 (recording):  
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
-[03:52:57] Caller 27:  
+[03:52:57] Caller 27 (recording):  
 I'm with the society that it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
 
-[03:53:05] Art Bell:  
+[03:53:05] Art Bell (recording):  
 And you lying sucker, the Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
 
-[03:53:13] Caller 27:  
+[03:53:13] Caller 27 (recording):  
 Oh really?
 
-[03:53:15] Art Bell:  
+[03:53:15] Art Bell (recording):  
 Gerbil. Declawed gerbil. There's no such thing.
 
-[03:53:18] Caller 27:  
+[03:53:18] Caller 27 (recording):  
 Oh yeah, we. It's a it's a rigorous process to get in.
 
-[03:53:22] Art Bell:  
+[03:53:22] Art Bell (recording):  
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here. This order of the declawed gerbil, my butt.
 
-[03:53:34] Art Bell:  
+[03:53:34] Art Bell (recording):  
 That. That I
 
 [03:54:00] Unknown Speaker 17:  
@@ -3452,20 +3452,20 @@ Republicans and Democrats in the Senate are down to working out the details on a
 [03:58:33] Jason Walker:  
 Incredibly, a five-year-old girl has been caught at JFK Airport with more than a kilo of heroin. It's the second time in less than a month that a child has been stopped in New York acting as a mule for a drug trafficker. Customs agents say the child was traveling by herself on a flight from Bogota, Colombia. Jason Walker with news on the USA Radio Network.
 
-[04:26:32] Art Bell:  
+[04:26:32] Art Bell (recording):  
 Anomalous line, I guess we'll call it. Possessed or timeline, whatever. You're on the air.
 
-[04:26:36] Caller 28 (Elvis Presley):  
+[04:26:36] Caller 28 (Elvis Presley) (recording):  
 Hello, this is this is this is
 
-[04:26:37] Caller 28 (Elvis Presley):  
+[04:26:37] Caller 28 (Elvis Presley) (recording):  
 Elvis Presley.
 
-[04:26:40] Art Bell:  
+[04:26:40] Art Bell (recording):  
 This is Elvis Presley.
 
-[04:26:41] Caller 28 (Elvis Presley):  
+[04:26:41] Caller 28 (Elvis Presley) (recording):  
 That's right. This is Elvis Presley. I don't want you to get the wrong idea because a lot of people say I'm still alive. I'm not alive. I've been just hanging out on the sidelines.
 
-[04:26:48] Programme announcer:  
+[04:26:48] Programme announcer (recording):  
 Coast to Coast AM with Art Bell. Come and hang out with us.
