@@ -565,7 +565,7 @@ Yeah, the situation there. I should have known better. I guess I was feeling my 
 [00:48:18] Art Bell:  
 Hold that, hold that thought. Violent murders in that house. Up off the floor you went, like the mountains high. I'm Art Bell. This, of course, is Coast to Coast AM with the Weird World of Brad Steiger. We'll be right back. Ghost stories lie ahead.
 
-[00:49:49] Ross Mitchell:  
+[00:49:49] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:50:23] Art Bell:  
@@ -2023,7 +2023,7 @@ Well, again, this is not an uncommon phenomenon, believe it or not. The electric
 [02:25:37] Art Bell:  
 We'll be right back.
 
-[02:26:39] Ross Mitchell:  
+[02:26:39] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:27:13] Art Bell:  
