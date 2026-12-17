@@ -1165,7 +1165,7 @@ That would not be something that I was trying to achieve.
 Ah, right. Well, okay. Hold on, Ray. A lot of times, though, inventors, you see, achieve things that were not their original intention. When they, you know, when the light bulb went off. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:25:13] Ross Mitchell:  
-Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:25:48] Art Bell:  
 My guest is Ray Alden. He has invented a cloaking device, a device that will cause things, people, even articulating things in people, to become invisible to the human eye and more. We'll be right back. Once again, here's Ray Alden. Ray has a patent, and even a little better than on a device to cloak to make a person or a thing invisible. And I get these questions by computer, Ray, as we're doing the program. And here's one of them. This is Tim from Birmingham, Alabama, who notes you're an inventor, but you're also a businessman, and I think you would agree with that, right?
