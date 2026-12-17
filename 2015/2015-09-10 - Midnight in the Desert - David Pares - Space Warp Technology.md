@@ -1289,7 +1289,7 @@ Well, let that be in the history books. William, you're on the air with Professo
 [02:09:52] Caller 3 (William):  
 Yes. Hey, Art. Hey, Professor. How you doing?
 
-[02:09:53] Unknown Speaker 5:  
+[02:09:53] David Pares:  
 Good.
 
 [02:09:54] Caller 3 (William):  
