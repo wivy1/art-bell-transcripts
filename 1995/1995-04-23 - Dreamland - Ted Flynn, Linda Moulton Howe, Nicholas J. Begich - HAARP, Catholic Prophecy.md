@@ -819,4 +819,5 @@ And to repeat an earlier note, all of those photographs, about fourteen of them 
 
 I want to thank you all in behalf of everybody that makes Dreamland possible. Thank you, and from the high desert, good night.
 
+[01:16:56] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
