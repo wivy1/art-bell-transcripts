@@ -5,7 +5,7 @@
 **Topics:** Ancient Weapons, Stargates, Ark of the Covenant  
 
 [00:00:01] Art Bell:  
-From the Southeast Asian capital city of the Philippines, 7,107 islands, Manila. I'm Art Bell, and this is Coast to Coast AM. I greet you for the weekend, my honor, privilege, and whatever to take you on through the weekend with fascinating stuff. I'm going to begin tonight with what is the top story, and then I'm going to follow up on it a little bit or a lot. The top story this hour. Wait a minute. Just before I get into that, let me say that the webcam photo this week on Coast to Coast. I always get to put one or maybe two webcam photos up, and this was taken through my window, through my office window, just about sunset here, and looks out on Makati, Metro Manila at sunset. Kind of pretty, I thought. Actually, taken through the window, not with the window open, mind you, but right through the windows. You might want to take a look at that `coasttocoastam.com`. In addition, as you know, I spent about ten years on the island of Okinawa, and I would very much like to get an email from somebody presently on Okinawa, preferably in Naha, Okinawa. So, if anybody's on Okinawa right now and listening, please email me. I am Art Bell at `aol.com`. That's Art Bell, A R T B E L L at `aol.com`, or Art Bell at `mindspring.com`. That's A R T B E L L. Probably best to send it to Mindspring M I N D S P R I N G Art Bell at Mindspring dot com now.
+From the Southeast Asian capital city of the Philippines, 7,107 islands, Manila. I'm Art Bell, and this is Coast to Coast AM. I greet you for the weekend, my honor, privilege, and whatever to take you on through the weekend with fascinating stuff. I'm going to begin tonight with what is the top story, and then I'm going to follow up on it a little bit or a lot. The top story this hour. Wait a minute. Just before I get into that, let me say that the webcam photo this week on Coast to Coast. I always get to put one or maybe two webcam photos up, and this was taken through my window, through my office window, just about sunset here, and looks out on Makati, Metro Manila at sunset. Kind of pretty, I thought. Actually, taken through the window, not with the window open, mind you, but right through the windows. You might want to take a look at that `coasttocoastam.com`. In addition, as you know, I spent about ten years on the island of Okinawa, and I would very much like to get an email from somebody presently on Okinawa, preferably in Naha, Okinawa. So, if anybody's on Okinawa right now and listening, please email me. I am `artbell@aol.com`. That's Art Bell, A-R-T-B-E-L-L at `aol.com`, or `artbell@mindspring.com`. That's A-R-T-B-E-L-L. Probably best to send it to Mindspring, M-I-N-D-S-P-R-I-N-G, `artbell@mindspring.com` now.
 
 The top story: an American thought to be an Al Qaeda activist appeared in a videotape with the terror group's deputy leader on Saturday. That's our big story, and called on his countrymen to convert to Islam and for U.S. soldiers to switch sides in the Iraq and Afghan wars. The 48-minute video posted on an Islamic militant website had footage of Al Qaeda's number two leader and of Adam Gadahn, a 28-year-old American who the FBI believes attended Al Qaeda training camps in Pakistan and served as an Al Qaeda translator. So, basically, what he said, you can see for yourself. I saw it on Fox News just minutes prior to the broadcast. He said, "Convert to Islam or die," which, of course, is what is being repeated again and again and again. Convert to Islam or die. In a moment, I'll have a few reflections on that statement and what all this war really means. As many of you know, longtime listeners, prior to the Iraq War, I was adamantly opposed to our getting in. However, once we got in, if you'll recall, my comments were that we damn well better win it, whether I was opposed to it or not. Once we're in, we better win.
 
@@ -28,7 +28,7 @@ Is this me?
 Yeah, it's you.
 
 [00:18:38] Caller 1:  
-Oh, I wanted to know if what your thoughts were on the Goth thing.
+Oh, I wanted to know if - what your thoughts were on the Goth thing.
 
 [00:18:44] Art Bell:  
 I'm sorry. On the what?
@@ -40,7 +40,7 @@ The Goth subculture.
 The what subculture?
 
 [00:18:51] Caller 1:  
-Goth. G O T H.
+Goth. G-O-T-H.
 
 [00:18:54] Art Bell:  
 Well, the Goth subculture. I don't have any thoughts because I don't know what that is. What is it?
@@ -55,10 +55,10 @@ That's probably why I couldn't answer your question. I, not understanding what i
 Oh.
 
 [00:19:19] Art Bell:  
-Okay. I appreciate you're hurling it toward me, but and I'll try and educate myself about it. But I really don't know. And apparently, you're not fully informed on it yourself. West of the Rockies, you are on the air. Hello,
+Okay. I appreciate your hurling it toward me, but - and I'll try and educate myself about it. But I really don't know. And apparently, you're not fully informed on it yourself. West of the Rockies, you are on the air. Hello.
 
 [00:19:31] Caller 2:  
-Hello, Mister Bell.
+Hello, Mr. Bell.
 
 [00:19:34] Art Bell:  
 Yes.
@@ -76,7 +76,7 @@ Okay. I am a former employee of Area 51, and-
 Oh.
 
 [00:19:47] Caller 2:  
-About you know, I'm a little bit nervous, but around April of last year, I had an alien experience, and I've been a little bit too nervous to talk about it. But now I'm able to speak about it.
+About - you know, I'm a little bit nervous, but around April of last year, I had an alien experience, and I've been a little bit too nervous to talk about it. But now I'm able to speak about it.
 
 [00:20:01] Art Bell:  
 All right, all right, calm down. I'll tell you what. A former employee of Area 51, eh?
@@ -148,13 +148,13 @@ Mm-hmm. Uh-huh.
 Did it document when contact between those at Area 51 and those from elsewhere began? Did it document anything about Roswell? Did you get to read anything about that?
 
 [00:24:51] Caller 2:  
-A lot of it was encrypted. I did not get full rights, but there was the night that I quit my job. I was abducted, and if you like, I can tell you this.
+A lot of it was encrypted. I did not get full rights, but there was the night that I quit my job. I was abducted, and if you'd like, I can tell you this story.
 
 [00:25:07] Art Bell:  
-All right, let's hear about that night. That night apparently is what's haunting. What happened that night that caused you to quit?
+All right, let's hear about that night. That night apparently is what's haunting you. What happened that night that caused you to quit?
 
 [00:25:12] Caller 2:  
-Well, I was on the graveyard shift. We were backing up files. We have a tape backup device that says every night we back up information on the secret server. And when I went outside to talk to the security guards, I was on my break. We were just having a cigarette or something. We were eating Krispy Kreme donuts, and then what appeared to be a banana-shaped spaceship or something split through the sky, coming down. And I won't repeat the words I said on the radio station. I'm a gentleman, but I said some words. I'm very. I was very scared. Now these blue, they were these smooth, blue creatures. I'm sorry. I'm really nervous.
+Well, I was on the graveyard shift. We were backing up files. We have a tape backup device that says every night we back up information on the secret server. And when I went outside to talk to the security guards, I was on my break. We were just having a cigarette or something. We were eating Krispy Kreme donuts, and then what appeared to be a banana-shaped spaceship or something split through the sky, coming down. And I won't repeat the words that I said on the radio station. I'm a gentleman, but I said some words. I'm very - I was very scared. Now these blue, they were these smooth, blue creatures. I'm sorry. I'm really nervous.
 
 [00:26:03] Art Bell:  
 No, I understand.
@@ -181,10 +181,10 @@ My immediate thought is, and I'm sorry you didn't stick around to get the messag
 Yeah.
 
 [00:27:41] Art Bell:  
-So no, that's so that's when you quit then.
+So no, that's when you quit then?
 
 [00:27:45] Caller 2:  
-Yes, I. After that, I don't know what happened. That just happened. I was so scared. They took me to the hospital, and I was, you know, just in the hospital for a few days. And then when I got out, I contact my supervisor. I said, "What happened to me that night? I do not want to talk about it. I'm done with this. I'm sorry, and I am going to move far away as possible." Now I'm in the California area, the Kern County area.
+Yes, I - after that, I don't know what happened. That just happened. I was so scared. They took me to the hospital, and I was, you know, just in the hospital for a few days. And then when I got out, I contact my supervisor. I said, "What happened to me that night? I do not want to talk about it. I'm done with this. I'm sorry, and I am going to move as far away as possible." Now I'm in the California area, the Kern County area.
 
 [00:28:20] Art Bell:  
 So you're all the way on the other side of the country. All right. Well, listen. Is there anything else critical that we should know that you found out there?
@@ -202,13 +202,13 @@ Can you repeat the question, sir?
 Yeah. Do you think the fact that you were abducted and that and those experiments they did to you is that affecting what you're telling us right now?
 
 [00:29:04] Caller 2:  
-In other words, are they mind controlling me or telling me what I?
+In other words, are they mind controlling me or telling me what I -
 
 [00:29:08] Art Bell:  
 Yeah. Do you think you're under some kind of control?
 
 [00:29:12] Caller 2:  
-Well. That's what I'm thinking, sir. I haven't been myself lately for the past year, and
+Well. That's what I'm thinking, sir. I haven't been myself lately for the past year, and -
 
 [00:29:22] Art Bell:  
 All right. Well, listen. If anything else occurs to you, you get back to us, all right?
@@ -241,7 +241,7 @@ Yeah, I suppose so. Go ahead.
 See, in my line of work, you got to keep repeating things over and over and over again for the truth to sink in, to kind of catapult the propaganda. Greece, New York, May 24, 2005. And
 
 [00:31:24] Art Bell:  
-All right, well, thank you very much. I look, I imagine that one day-not in our lifetimes, but one day in the future, somewhere-it probably will be one world. After all, we've gone from what was it in the beginning-the Stone Age-and then tribes. We were tribal for a period of time, and tribes began trading with each other, and then small villages sprang up, and the villages began trading with each other, and then eventually, of course, cities and nations sprang up, and those cities began trading, as did the nations, as do the nations now trade. And now, of course, in our lifetimes, we've witnessed blocs beginning to form: the European bloc, the Asian bloc, the American bloc or the Americas bloc, if you will, and those blocs are beginning to trade with each other. So, if you look at what's happened since the dawn of mankind, I think it's fairly safe to assume that indeed one day we're going to be one world. We're going to be a single world of some sort. Let's go to the international line and say hello there. You are on the air.
+All right, well, thank you very much. I - look, I imagine that one day - not in our lifetimes, but one day in the future, somewhere - it probably will be one world. After all, we've gone from what was it in the beginning - the Stone Age - and then tribes. We were tribal for a period of time, and tribes began trading with each other, and then small villages sprang up, and the villages began trading with each other, and then eventually, of course, cities and nations sprang up, and those cities began trading, as did the nations, as do the nations now trade. And now, of course, in our lifetimes, we've witnessed blocs beginning to form: the European bloc, the Asian bloc, the American bloc or the Americas bloc, if you will, and those blocs are beginning to trade with each other. So, if you look at what's happened since the dawn of mankind, I think it's fairly safe to assume that indeed one day we're going to be one world. We're going to be a single world of some sort. Let's go to the international line and say hello there. You are on the air.
 
 [00:32:40] Caller 4 (Nena):  
 Hi, Art. Good afternoon. This is Nena. I'm calling from Richmond, British Columbia, and we have spoken a few times. Remember, I was the one who wanted to talk to Ramona.
@@ -256,10 +256,10 @@ Yes, actually, the reason why I called is I'll be coming over for a holiday in t
 Oh, really?
 
 [00:33:03] Caller 4 (Nena):  
-Yes, next week. I wonder if is there a chance that I can invite you and your wife, beautiful wife, for you know for a get together. You know, I really really want to see you.
+Yes, next week. I wonder if - is there a chance that I can invite you and your wife, beautiful wife, for, you know, for a get-together? You know, I really, really want to see you.
 
 [00:33:14] Art Bell:  
-All right, here's the way to do it. Email me. I'm Art Bell at mindspring dot com. Art Bell A R T B E L L at mindspring dot com. Email me. Let me know what your schedule is, and I'll do the very best I can. That's all I can promise. I'll email back, and we'll see what we can do.
+All right, here's the way to do it. Email me. I'm `artbell@mindspring.com`. Art Bell, A-R-T-B-E-L-L at `mindspring.com`. Email me. Let me know what your schedule is, and I'll do the very best I can. That's all I can promise. I'll email back, and we'll see what we can do.
 
 [00:33:36] Caller 4 (Nena):  
 Okay. I'll be there between September 11 and 24. Anyway, my house is just close to where you live, so maybe I would be lucky to see your wife.
@@ -280,13 +280,13 @@ All right, all right. Your show is number one on the internet, kid.
 Hey, buddy, how you doing?
 
 [00:34:42] Caller 5 (John):  
-Great. You actually are ranked by `TalkStreamLive.com`. Congratulations, you're number one. I guess you know.
+Great. You actually are ranked by `talkstreamlive.com`. Congratulations, you're number one. I guess you know what I'm saying.
 
 [00:34:47] Art Bell:  
 No kidding. I, you know, that's amazing. I keep getting word of these things that have been happening to me lately. Honors bestowed on me, top twenty-five talk show host of all time, that kind of thing, which is pretty cool. And I get it from all of the listeners out there. And so here, you just gave me another one. So we're ranked number one, eh?
 
 [00:35:04] Caller 5 (John):  
-That's right. TalkStreamLive. Also,
+That's right. TalkStreamLive. Also -
 
 [00:35:06] Art Bell:  
 Where are you located, by the way?
@@ -451,7 +451,7 @@ What kind of preparation would they have done to move through a gate like that?
 Well, they describe it first of all as entering the Field of the Blessed, which is a really powerful word to me. When you talk about a field, you're talking about a plane, but you're also talking perhaps about an energy field, and what they sought to do was to match their frequency, their vibration with this field or dimension of the blessed, if you will. And this is why I feel that we see so many examples in ancient art of gods standing in the gate. It's almost as if they're in some kind of a decompression chamber, an intermediate realm between the earthly world and the heavenly world. And what they're trying to do is match their frequency with the dimension of the blessed.
 
 [01:05:04] Art Bell:  
-Boy, bingo, William. Something else we've discussed on Coast for now, actually a couple of years. It began with a discussion of the shadow people. I'm sure you know about that. These are beings or spirits or entities that we can sometimes, occasionally, get glimpses of. Some people claim to have seen them full on, and you know, frequency is involved in this. And I've had a theory that modern computers and modern monitors, for that matter, which we spend all many of us spend hours and hours and hours staring at, operate at a certain refresh frequency. Now, after you've stared at a computer monitor long enough, your brain, I believe, begins to change a little bit and adjust itself to that refresh frequency, and is just different enough, William, that for short periods of time, people who have stared at monitors long enough begin to see other things that they would not normally see. Now, does that mean anything to you?
+Boy, bingo, William. Something else we've discussed on Coast for now, actually a couple of years. It began with a discussion of the shadow people. I'm sure you know about that. These are beings or spirits or entities that we can sometimes, occasionally, get glimpses of. Some people claim to have seen them full on, and you know, frequency is involved in this. And I've had a theory that modern computers and modern monitors, for that matter, which we spend all - many of us spend hours and hours and hours staring at, operate at a certain refresh frequency. Now, after you've stared at a computer monitor long enough, your brain, I believe, begins to change a little bit and adjust itself to that refresh frequency, and is just different enough, William, that for short periods of time, people who have stared at monitors long enough begin to see other things that they would not normally see. Now, does that mean anything to you?
 
 [01:06:09] William Henry:  
 Well, absolutely. I mean, just in the sense that I always like to, and I'll introduce it here. I always like to put forward a phrase from a quote from Terence McKenna. He says, "We are like caterpillars contemplating pupation. No longer will I chew on the cabbage leaves. No longer will I spend my time moving around on the underside of the foliage. Life must be a preparation for the transition to another dimension." And if, in fact, our civilization is transcending or transitioning into another dimension, it would make sense that the tools, the technology, are going is going to be around us at all times. It's going to be ubiquitous, and I think that that's a good, good testimonial. What you're offering there to this idea that while we appear to be using the computer for one purpose, it's actually tuning us into this other dimension.
@@ -469,7 +469,7 @@ Are you familiar with the name Robert Bigelow?
 Yes.
 
 [01:09:23] Art Bell:  
-Okay. Robert Bigelow is a good friend of mine. He recently did an incredible thing and launched a spacecraft. It's going to eventually be a hotel in space. That's what he's doing right now. But Robert Bigelow had a ranch, and I still won't identify the location where a number of anomalous things were going on, William, and a couple of witnesses using night vision equipment. Again, looking at frequencies that our eyes normally would not be able to see, both reported seeing. Believe me, I'm telling you the truth. Both reported seeing with night vision a what some kind of hole suddenly appear, a hole of light, and they saw a creature crawl through it. Some kind of creature crawl through this hole, and again, there you have it. Somebody using equipment that enabled them to see with their eyes something they would not normally have seen. Night vision equipment, and they actually witnessed a creature crawling through some kind of-I don't know what to call it-I, you know, some kind of hole.
+Okay. Robert Bigelow is a good friend of mine. He recently did an incredible thing and launched a spacecraft. It's going to eventually be a hotel in space. That's what he's doing right now. But Robert Bigelow had a ranch, and I still won't identify the location where a number of anomalous things were going on, William, and a couple of witnesses using night vision equipment. Again, looking at frequencies that our eyes normally would not be able to see, both reported seeing. Believe me, I'm telling you the truth. Both reported seeing with night vision a - what - some kind of hole suddenly appear, a hole of light, and they saw a creature crawl through it. Some kind of creature crawl through this hole, and again, there you have it. Somebody using equipment that enabled them to see with their eyes something they would not normally have seen. Night vision equipment, and they actually witnessed a creature crawling through some kind of - I don't know what to call it - I, you know, some kind of hole.
 
 [01:10:39] William Henry:  
 A gateway.
@@ -478,13 +478,13 @@ A gateway.
 A gateway. Yeah, a gateway. That's as good a word as any.
 
 [01:10:43] William Henry:  
-Absolutely. More and more, I hear this. I have people contacting me. There's a site in northern Michigan, extreme northern Michigan, in the U.P. I've been contacted about a site in Arizona, in the Phoenix area, where they're reporting these incredible anomalies. And these sites, the difference that separates them from other sites is that there are accredited scientists presently involved with studying and measuring what's going on at these sites. And I can't say a whole lot more about either of them because I've been asked to keep some of it private, other than to describe it generally. But this is happening right now, and I would expect that within the next couple of years, we're going to see more and more evidence of these gateways. And we're talking about scientists from brand name universities who are involved, who are starting to take this very seriously.
+Absolutely. More and more, Art, I hear this. I have people contacting me. There's a site in northern Michigan, extreme northern Michigan, in the U.P. I've been contacted about a site in Arizona, in the Phoenix area, where they're reporting these incredible anomalies. And these sites, the difference that separates them from other sites is that there are accredited scientists presently involved with studying and measuring what's going on at these sites. And I can't say a whole lot more about either of them because I've been asked to keep some of it private, other than to describe it generally. But this is happening right now, and I would expect that within the next couple of years, we're going to see more and more evidence of these gateways. And we're talking about scientists from brand name universities who are involved, who are starting to take this very seriously.
 
 [01:11:36] Art Bell:  
-Can you talk at all about the nature of what was? Let's see. How can I put this? The nature of what was seen or experienced with these gateways, without telling me.
+Can you talk at all about the nature of what was - Let's see. How can I put this? The nature of what was seen or experienced with these gateways, without telling me -
 
 [01:11:48] William Henry:  
-Yep, very similar to what you're describing. I've been sent videos that have that show what appear to be craft coming and going through these gateways. There's always this notion of the bright light, the hole, the tunnel of light that opens up, and objects seeming to come and go from those holes in space, those points of light.
+Yep, very similar to what you're describing. I've been sent videos that have - that show what appear to be craft coming and going through these gateways. There's always this notion of the bright light, the hole, the tunnel of light that opens up, and objects seeming to come and go from those holes in space, those points of light.
 
 [01:12:07] Art Bell:  
 Really?
@@ -799,13 +799,13 @@ Well, I hear them all the time. Actually, I travel a couple, three times a month
 I think we're getting closer to some kind of understanding about why people are having all of these experiences. And I know they sound crazy when you just sort of open up to them, as we do on this program. They and I said this last week. They sound kind of crazy, but something obviously is going on, and it's going on now with increasing frequency. If you'll pardon the sort of half pun there, increasing frequency. And it sounds wild. It sounds crazy, but there's no denying that something really is going on. There's more of whatever it is that you've been talking about that the scientists have been talking about beginning to come through. It's as though the veil is slowly lifting, and we're just getting more and more of whatever is out there.
 
 [01:57:18] William Henry:  
-And I think it's going to accelerate. I mean, next year, 2007, couple events. We've got the Large Hadron Collider opening up, and physicists are talking in terms of mythic terms, like entering new territories, like Christopher Columbus, and talking about new realms, new physics, new dimensions, and new particles, and all kinds of things like this. This is a brand new world that we're entering into, and it's tremendously exciting.
+And I think it's going to accelerate. I mean, next year, 2007, a couple of events. We've got the Large Hadron Collider opening up, and physicists are talking in terms of mythic terms, like entering new territories, like Christopher Columbus, and talking about new realms, new physics, new dimensions, and new particles, and all kinds of things like this. This is a brand new world that we're entering into, and it's tremendously exciting.
 
 [01:57:43] Art Bell:  
-West of the Rockies, you're on air with William Henry. Hi,
+West of the Rockies, you're on air with William Henry. Hi.
 
 [01:57:47] Caller 10 (Jonathan):  
-Hi. My name is Jonathan, 570 KVI Seattle. I'm wondering, William, what do you think about the whole 2012 golden age theory? Is it a golden age or apocalypse or neither?
+Hi. My name is Jonathan, 570 KVI, Seattle. I'm wondering, William, what do you think about the whole 2012 golden age theory? Is it a golden age or apocalypse or neither?
 
 [01:58:00] William Henry:  
 Well, I really like the whole idea of 2012 as a moment of cosmogenesis, to borrow John Major Jenkins' term, and I've locked on to his interpretation of the Maya prophecy that talks about the opening of a the black hole at the center of our galaxy and a serpent rope emerging, and the way what John believes is a valid interpretation of that prophecy is that we can take out the archaic Mayan term serpent rope and insert the modern word wormhole, and we have what the Maya were describing, and so I've actually collected-I've got half a dozen, six, eight, maybe-depictions of feathered serpent beings that correspond with what the Maya say is going to emerge from that wormhole in other ancient cultures, such as Egypt and Sumeria. And you'd be surprised at how they correlate with these beings riding upon serpents in the stars. And we ask the question: Are these serpents that they're riding through the stars actually wormholes? I believe that they are, and we're right on the verge of opening up that primordial sacred science.
@@ -874,7 +874,7 @@ That's right. I, in fact, I'm going to Egypt again in January with John Anthony 
 Okay, well, that should be an interesting trip, and you're going with the right guy. East of the Rockies, yeah, east of the Rockies. Your turn with William Henry. Hi,
 
 [02:09:47] Caller 12 (Connie):  
-Hi, Art Bell. This is Connie from. I'm originally calling from Daytona Beach, Florida, but I'm originally from. Hello.
+Hi, Art Bell. This is Connie from - I'm originally calling from Daytona Beach, Florida, but I'm originally from - hello?
 
 [02:09:58] Art Bell:  
 Hello.
@@ -886,19 +886,19 @@ Hi, I'm originally from Virginia, the mountains of Virginia and the foothills of
 Okay, Connie, do you have a question for William?
 
 [02:10:09] Caller 12 (Connie):  
-Yes. Well, actually, I have. What I know where there is one pyramid. I've seen it myself at the foothills of Virginia, and it goes from the ground. My brother lived at the base of it, and you could stand in his yard, and you have to look straight up. I mean, straight up into the sky to see the top of this mountain, and he says that there's three more about five miles apart, right where he lived at, and he has found artifacts. I mean, he has found jewels that is twice as big as your fist because he tilled the ground, and he grew gardens, and he would dig up and plow up emeralds and rubies and sapphires. I mean, they were as big or bigger than twice the size of your fist.
+Yes. Well, actually, I have. What - I know where there is one pyramid. I've seen it myself at the foothills of Virginia, and it goes from the ground. My brother lived at the base of it, and you could stand in his yard, and you have to look straight up. I mean, straight up into the sky to see the top of this mountain, and he says that there's three more about five miles apart, right where he lived at, and he has found artifacts. I mean, he has found jewels that is twice as big as your fist because he tilled the ground, and he grew gardens, and he would dig up and plow up emeralds and rubies and sapphires. I mean, they were as big or bigger than twice the size of your fist.
 
 [02:11:09] Art Bell:  
-Well, there you go, Connie. There have been discoveries, and William, I'm sure you are aware of this. There have been discoveries all over the world of pyramids that have sort of just-I don't know-as they uncover and do work for modern structures, they suddenly uncover these apparent sacred sites and these pyramids in different parts of the world, not just Egypt.
+Well, there you go, Connie. There have been discoveries, and William, I'm sure you are aware of this. There have been discoveries all over the world of pyramids that have sort of just - I don't know-as they uncover and do work for modern structures, they suddenly uncover these apparent sacred sites and these pyramids in different parts of the world, not just Egypt.
 
 [02:11:31] William Henry:  
-Right. It's they. I believe in this whole idea of this network of pyramids throughout the planet that are working with the ley lines, the energy lines of the planet, and that the ancients did possess this technology where they could network or gang these pyramids together as perhaps a power system or even a communication system.
+Right. It's - they - I believe in this whole idea of this network of pyramids throughout the planet that are working with the ley lines, the energy lines of the planet, and that the ancients did possess this technology where they could network or gang these pyramids together as perhaps a power system or even a communication system.
 
 [02:11:50] Art Bell:  
 Must have been something, William. Because how in the world could it be the entire world? In other words, sure, maybe it's something the Egyptians developed, but now we find pyramids in Central and South America. We find them in Asia. We find them even in the United States. And so, somehow, there had to have been some form of communication at a time when people could not get from here to there or talk from here to there.
 
 [02:12:19] William Henry:  
-Right, and this is something I have a new book coming out later this year called "The Dimension of the Blessed." And what I started noticing through the years is that, especially when you're beside pyramid sites or other teaching facilities, they're always talking about this field of the blessed, this dimension of the blessed that accompanies this place. And I'm talking about Teotihuacan near Mexico City. They talk about that place as the place of the gods, and they called it the place of reeds, the place of the blessed, and then you have the same thing in Egypt-an identical temple layout with the pyramid in the same place, the same myths, and it just-you get this idea that okay, they're telling the same story and over and over again because it's very important and it is the key story that we want to focus on.
+Right, and this is something I have a new book coming out later this year called "The Dimension of the Blessed." And what I started noticing through the years is that, especially when you're beside pyramid sites or other teaching facilities, they're always talking about this field of the blessed, this dimension of the blessed that accompanies this place. And I'm talking about Teotihuacan near Mexico City. They talk about that place as the place of the gods, and they called it the place of reeds, the place of the blessed, and then you have the same thing in Egypt - an identical temple layout with the pyramid in the same place, the same myths, and it just - you get this idea that okay, they're telling the same story and over and over again because it's very important and it is the key story that we want to focus on.
 
 [02:13:03] Art Bell:  
 And how could it be? West of the Rockies, you're on the air with William Henry. Hi.
@@ -1021,13 +1021,13 @@ Good morning.
 Good morning.
 
 [02:23:35] Caller 16 (William):  
-Great conversation, gentlemen. This is just great. There's so many. I had so many different things I want to say to point on everything that you had talked about. By the way, this is William, Detroit, CKLW, 800 AM.
+Great conversation, gentlemen. This is just great. There's so many - I had so many different things I wanted to say to point on everything that you had talked about. By the way, this is William from Detroit, CKLW, 800 AM.
 
 [02:23:46] Art Bell:  
 Yes, sir.
 
 [02:23:46] Caller 16 (William):  
-First thing I wanted to mention was how earlier in the program he mentioned the Illuminati and how there seems to be two facets: one that wants to help us evolve into the transcendent life, basically take us to the next evolutionary step of humankind, and the other that seems to want to oppress it. They're almost actually one and the same, and how that would be-it's kind of like in alchemy or in magic, or in any group situation where the goal and the aim is the same focus, and you have a leader or a directive, and the rest of the devotees are the ones who go through the motions. They all reap the rewards, but there'll be those above who will transcend a little further, based on the hierarchical scale and where they're at in the midst of the change itself. So they're kind of one and the same, and that's basically how symbolism works and much of the esoteric and occult sciences. Which brings me to the next statement slash question for your guest, and I'm sure he's aware of this. But are you aware that pretty much everything that was talked about from every different aspect of belief or foundation could be related to a system right now that is also used by the Jews, the mystical Jews, the Kabbalah, where as we progress scientifically into understanding different realms of energy, and the more sensitive our instruments, the deeper we go, and we find out that they all deal with two things: wavelengths, and well, basically vibrational wavelengths?
+First thing I wanted to mention was how earlier in the program he mentioned the Illuminati and how there seems to be two facets: one that wants to help us evolve into the transcendent life, basically take us to the next evolutionary step of humankind, and the other that seems to want to oppress it. They're almost actually one and the same, and how that would be - it's kind of like in alchemy or in magic, or in any group situation where the goal and the aim is the same focus, and you have a leader or a directive, and the rest of the devotees are the ones who go through the motions. They all reap the rewards, but there'll be those above who will transcend a little further, based on the hierarchical scale and where they're at in the midst of the change itself. So they're kind of one and the same, and that's basically how symbolism works in much of the esoteric and occult sciences. Which brings me to the next statement slash question for your guest, and I'm sure he's aware of this. But are you aware that pretty much everything that was talked about from every different aspect of belief or foundation could be related to a system right now that is also used by the Jews, the mystical Jews, the Kabbalah, where as we progress scientifically into understanding different realms of energy, and the more sensitive our instruments, the deeper we go, and we find out that they all deal with two things: wavelengths, and well, basically vibrational wavelengths?
 
 [02:25:19] Art Bell:  
 Frequency.
@@ -1045,16 +1045,16 @@ So basically, everything that you know, basic. I guess the question is: Is your 
 Okay, we're starting to lose you. You're on a portable phone or something.
 
 [02:26:00] Caller 16 (William):  
-I mean, it is. I'm in the back room, so I didn't interfere, and it's actually interfering. I'll stay.
+I mean, it is. I'm in the back room, so I didn't interfere, and it's actually interfering. I'll stay here.
 
 [02:26:05] Art Bell:  
 I see.
 
 [02:26:06] Caller 16 (William):  
-And be honest with you, Art. This is not too different to what Aaron speaks about. Aaron Donahue, although I know,
+And to be honest with you, Art, this is not too different to what Aaron speaks about. Aaron Donahue, although -
 
 [02:26:12] Art Bell:  
-I know, I know, I know. Whether it's Aaron Donahue or it's a modern witch. It's all very close, William.
+I know, I know, I know, I know. Whether it's Aaron Donahue or it's a modern witch, it's all very close, William.
 
 [02:26:19] William Henry:  
 Yes, I am aware of the Kabbalah, and I appreciate the call from Detroit. I grew up in Birmingham, Michigan, so it's always nice to hear from the hometown there. And I think it is all about tuning, and the human body is an instrument that is meant to be tuned to the highest possible frequency, and we do this through the food that we eat, the thoughts that we think, the air that we breathe, and it all comes together. And I certainly encourage people to look into these mysteries from that perspective. That this body is meant to be a tool of ascension for our soul, and what we see is we have these conversations about the Illuminati. Is so many times they're trying to control and manipulate the input and the output of this instrument of this body, and they-I mean, literally-the body is an energy device. Jordan Maxwell calls it a cell, and this is why when a person is put into a prison, we put them into a cell. It's because our body is a. It's all about energy. It's all about vibration, and who's going to control it? Who's going to manipulate it? And for what purpose?
@@ -1228,10 +1228,10 @@ Yeah, thank you. Yeah, my new DVD set, Shadow of Atlantis, is the most recent, a
 And those are available?
 
 [02:38:03] William Henry:  
-`WilliamHenry.net`.
+`williamhenry.net`.
 
 [02:38:04] Art Bell:  
-`WilliamHenry.net`. All right, buddy. It has been a pleasure. Thank you for being here.
+`williamhenry.net`. All right, buddy. It has been a pleasure. Thank you for being here.
 
 [02:38:10] William Henry:  
 Thank you, Art, so much.
