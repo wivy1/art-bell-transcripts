@@ -50,10 +50,10 @@ Oh, Roger Corman. Good heavens! He was very closely associated with American Int
 And what kind of movies did they turn out that you are suspect of because of these storylines? And or even better yet, what kind of storylines are you suspect of, and why?
 
 [00:06:23] Bruce Rux:  
-Well, it's not suspect of so much. It's more just noticing that the actual facts concerning UFOs happen to match those in these movies. You mean you want some titles?
+Well, it's not suspect of so much. It's more just noticing that the actual facts concerning UFOs happen to match those in these movies. Do you want some titles?
 
 [00:06:35] Art Bell:  
-Well, why not? I we can talk about movies. Sure.
+Well, why not? We can talk about movies. Sure.
 
 [00:06:37] Bruce Rux:  
 Sure. Yeah. On the mind control front, for instance, I Was a Teenage Werewolf. It was 1957.
@@ -1852,7 +1852,7 @@ Oh, it doesn't do anything. I wouldn't suspect anything on that.
 Damn,
 
 [01:44:11] Bruce Rux:  
-You're a known figure. They would want it's perfectly natural. They'd want to stick you in a cameo someplace.
+You're a known figure. They would want to. It's perfectly natural. They'd want to stick you on a cameo someplace.
 
 [01:44:16] Art Bell:  
 Yeah, but a pretty big coincidence, really, in a lot of ways. I mean, MJ-12. Come on, that would be your ideal.
@@ -2053,7 +2053,7 @@ All right. Well, listen. I wish you luck.
 Thank you, Art.
 
 [01:54:20] Art Bell:  
-Take care. I think that's what it comes down to, Bruce. I really do. In other words, I, as I said earlier, I honestly at times wonder about myself. Not that I'm doing it intentionally, because I know I'm not. But everything, everything has fallen in place. Now he tried to do a political kind of wag the dog thing.
+Take care. I think that's what it comes down to, Bruce. I really do. In other words, I, as I said earlier, I honestly at times wonder about myself. Not that I'm doing it intentionally, because I know I'm not. Everything, everything has fallen in place. Now he tried to do a political kind of wag the dog thing.
 
 [01:54:40] Bruce Rux:  
 Sure.
@@ -2122,7 +2122,7 @@ I mean, as they call it, Hot Atlanta. Yep. Is this book selling Barnes and Noble
 Oh God, I should have asked that already. All right. Yeah. Is it nationwide?
 
 [01:57:26] Bruce Rux:  
-Yes, it's nationwide, and you could order it at any bookstore. But Barnes and Nobles and Borders are the major outlet for my publishing distributor group.
+Yes, it's nationwide, and you could order it at any bookstore. But Barnes and Nobles and Borders are the major outlet for my publishing distributor groups.
 
 [01:57:33] Art Bell:  
 Is your original book still available?
