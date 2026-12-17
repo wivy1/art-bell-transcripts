@@ -582,7 +582,7 @@ In another field, this Dr. John Mack, who's a psychiatrist at Harvard.
 He's been a guest on the program.
 
 [00:53:27] Michael Cremo:  
-Right. Now, here's what's happened to him recently. We've received some communication from his his attorneys, who have told us that he is- of course, you know what he does. He he he has investigated reports of alien abductions of people under hypnosis,
+Right. Now, here's what's happened to him recently. We've received some communication from his his attorneys, who have told us that he is- of course, you know what he does. He has investigated reports of alien abductions of people under hypnosis,
 
 [00:53:45] Art Bell:  
 And
