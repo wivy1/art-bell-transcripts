@@ -506,7 +506,7 @@ Wow. Okay.
 Is there anything that you can say on the record for radio this morning that I could do some kind of an update?
 
 [00:43:39] Paul Weinzweig (recording):  
-For the record, you can say that the Center for Marine Archaeology and Anthropology at the Cuban Academy of Sciences is currently analyzing video data, which we have on the from the perimeter of the site from megalithic stones. They're working on inscriptions that they have detected on these stones, and they are analyzing them at this time.
+For the record, you can say that the Center for Marine Archaeology and Anthropology at the Cuban Academy of Sciences is currently analyzing video data, which we have from the perimeter of the site from megalithic stones. They're working on inscriptions that they have detected on these stones, and they are analyzing them at this time.
 
 [00:44:13] Linda Moulton Howe (recording):  
 And what are the estimated sizes of these stones?
@@ -521,7 +521,7 @@ Two by five.
 Very large stones. And you know, that's about six feet by you know, fifteen feet, sixteen feet, something like that.
 
 [00:44:38] Linda Moulton Howe (recording):  
-And you mentioned possibly the same kind of look as the perimeter stones at Stonehenge, that kind of looking rectangular.
+And you mentioned possibly the same kind of look as the perimeter stones at Stonehenge, that kind of looking rectangular stones?
 
 [00:44:45] Paul Weinzweig (recording):  
 Yeah, this, yeah, the same kind of stone that you see in Easter Island, in Stonehenge, very large and smooth and light colored. That there no as I say there no relationship to the surrounding ecology, and also there's evidence of smooth cut and fit, smooth cut and fit. That is one on top of another, you know, as if it were the basis of a pyramid or a large building.
@@ -560,7 +560,7 @@ Well, there's no light at all. Yeah. Except what we provided.
 And so that's you're limited in only what you can get in that light in front of you. And
 
 [00:47:05] Paul Weinzweig (recording):  
-Yeah, that's okay. We have good lighting now, and we have a low light camera to add to our two other two or three other cameras that we have there as well. Our Zoom camera. We have several cameras that work down there, and we have good lighting, so there's no reason. There was a lot of debris in the water at that time, created by a strong current or probably plankton.
+Yeah, that's okay. We have good lighting now, and we have a low-light camera to add to our two other, two or three other cameras that we have there as well, to our zoom camera. We have several cameras that work down there, and we have good lighting, so there's no reason. There was a lot of debris in the water at that time, created by a strong current or probably plankton.
 
 [00:47:32] Linda Moulton Howe (recording):  
 When do you think you're going to be able to go down with all the cameras and everything functioning?
@@ -569,7 +569,7 @@ When do you think you're going to be able to go down with all the cameras and ev
 Well, hopefully, if we get all our systems back together again within the next two months, and we get a break in the weather.
 
 [00:47:52] Linda Moulton Howe (recording):  
-And the museum that's doing trying to analyze these carved inscriptions on the stones you've seen so far, have you had any indication that they think it matches any known ancient script?
+And the museum that's doing... trying to analyze these carved inscriptions on the stones you've seen so far, have you had any indication that they think it matches any known ancient script?
 
 [00:48:09] Paul Weinzweig (recording):  
 No, we don't have any conclusions yet. It's still in process. The analysis is still in process.
@@ -632,7 +632,7 @@ Mm-hmm.
 And that's where that cross that's made of ovals crossing each other. That would be an example.
 
 [00:50:31] Paulina Zelitsky (recording):  
-That's an example. That's correct. And this type of cross is called American cross. And we find the thousand Cuba in a variety of caves all around the island. They are very ancient. They are pre-Columbian, thousands of years before Columbus. And so, though, you know, Cuba has submerged three times. Cuba. History of formation of island.
+That's an example. That's correct. And this type of cross is called American cross. And we find it in Cuba in a variety of caves all around the island. They are very ancient. They are pre-Columbian, thousands of years before Columbus. And so, though, you know, Cuba has submerged three times. Cuba. History of formation of island.
 
 [00:50:58] Linda Moulton Howe (recording):  
 Okay, so Cuba has gone under the water three times.
@@ -647,7 +647,7 @@ And in caves under water around the island, the American cross has been found ca
 Yes, another symbol, the other cosmic type depiction. Yes, and you find it in Cuban caves around the island. Really, not only in the south, but also in the north. And those caves are underwater caves. Yes, and just one cave I know of, an Isle of Youth, is on land that has this type of symbol as well.
 
 [00:51:40] Linda Moulton Howe (recording):  
-And when archaeologists have studied the carvings in the caves on Cuba. Have they been able to match those symbols and those glyphs to any other pre-existing known language?
+And when archaeologists have studied the carvings in the caves on Cuba, have they been able to match those symbols and those glyphs to any other pre-existing known language?
 
 [00:51:56] Paulina Zelitsky (recording):  
 They're trying to match it to Central American, but each is distinctive on its own, right? It's very difficult to say that Central American ancient symbology is identical to this. It's not identical. It's similar, but not identical.
