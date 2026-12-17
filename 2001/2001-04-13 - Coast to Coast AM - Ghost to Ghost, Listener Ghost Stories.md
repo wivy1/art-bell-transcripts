@@ -1114,7 +1114,7 @@ Okay. And before I get started, this is a good ghost story about my brother. I w
 All right. So you are.
 
 [01:16:02] Caller 15:  
-Okay. My brother died a real violent death, and we were at his funeral, and he always told us that he'd believe in astral travel and out-of-body experience and practiced all that. And he told us he would find a way to tell us. So we're at the funeral home, and we're in a little room where there's a Coke machine and vending machines, and my brother Bill says, "Okay, Howard, if you're there, let us know." The lights in the room start flickering. The Coke machine flickers. Goes on about five or six minutes and stops. We talk to the guy who works there, and he says that's never happened before. He's never had any kind of problems like that in a funeral home. So we were thinking, "Okay, that might be a coincidence." We're leaving after the funeral, and he had an old pickup truck that was rust bucket, and we had worked on the radio on it for a long time, over a year, trying to get it to work.
+Okay. My brother died a real violent death, and we were at his funeral, and he always told us that he'd believe in astral travel and out-of-body experience and practiced all that. And he told us he would find a way to tell us. So we're at the funeral home, and we're in a little room where there's a Coke machine and vending machines, and my brother Bill says, "Okay, Howard, if you're there, let us know." The lights in the room start flickering. The Coke machine flickers. It goes on about five or six minutes and stops. We talk to the guy who works there, and he says that's never happened before. He's never had any kind of problems like that in a funeral home. So we were thinking, "Okay, that might be a coincidence." We're leaving after the funeral, and he had an old pickup truck that was a rust bucket, and we had worked on this radio in it for a long time, over a year, trying to get it to work.
 
 [01:16:49] Art Bell:  
 Right.
@@ -1168,7 +1168,7 @@ Even- no, I- you know, but I did later because when we got the film back, we for
 Yes.
 
 [01:19:28] Caller 16:  
-And I forgot all about it. So when we got the film back, there's this giant white glowing around me, and I had two St. Michael's medallions, one in each hand, because I was going to give them as gifts to people, and I put one in each pocket. And my hands look like they're on fire, and this giant form is radiating above me, and you can see a face. Now I have a friend who's a graphic artist, and she went looking for faces, and I said, "I'm not going to tell you where the faces are. You tell me." So she went looking for faces, and she does like layouts for magazines. She's an editor, so she's got a very detailed eye, and she found another face which is directly above the cross in the steeple of the Mission of Santa Barbara, which looks like a little bit like you know the picture that you have on your web of Jesus at the Vatican. It looks a little bit like that.
+And I forgot all about it. So when we got the film back, there's this giant white glowing around me, and I had two St. Michael's medallions, one in each hand, because I was going to give them as gifts to people, and I put one in each pocket. And my hands look like they're on fire, and this giant form is radiating above me, and you can see a face. Now I have a friend who's a graphic artist, and she went looking for faces, and I said, "I'm not going to tell you where the faces are. You tell me." So she went looking for faces, and she does like layouts for magazines. She's an editor. So she's got a very detailed eye, and she found another face, which is directly above the cross in the steeple of the Mission of Santa Barbara, which looks like, a little bit like, you know, the picture that you have on your web of Jesus at the Vatican. It looks a little bit like that.
 
 [01:20:16] Art Bell:  
 Yes.
@@ -1177,10 +1177,10 @@ Yes.
 And it was just- it was really overwhelming. And then I went and I showed this picture to a friend, and she said, "I never believed you about your ghost until I went and visited a friend who went to Santa Barbara and I walked through that graveyard." She said, "I just had to get out of there. It was- I was panicking."
 
 [01:20:32] Art Bell:  
-Well, see now, there's another aspect, thank you, of all this that bothers me, and that is graveyards. Again, I'm going to say this, and I don't know how you all want to be disposed of when your time on Earth is gone, but graveyards don't sound too good to me. I mean, in terms of where I think I would like to go when my time comes, I'm leaning toward the ash idea. This graveyard thing- I don't know. Don't want to think that there's any consciousness left, and if there is, that it's stuck anywhere near a graveyard, because that wouldn't be a good place to spend a lot of after time. We're going to have our, by the way, our electronic voice phenomena people on again soon. They record voices in graveyards. So you see what I mean? Think about your own final disposal. Do you really, really want to be down six for at least part of the day? East of the Rockies, you're on the air. Hi.
+Well, see now, there's another aspect, thank you, of all this that bothers me, and that is graveyards. Again, I'm going to say this, and I don't know how you all want to be disposed of when your time on Earth is gone, but graveyards don't sound too good to me. I mean, in terms of where I think I would like to go when my time comes, I'm leaning toward the ash idea. This graveyard thing- I don't know. Don't want to think that there's any consciousness left, and if there is, that it's stuck anywhere near a graveyard, because that wouldn't be a good place to spend a lot of after time. We're going to have our, by the way, our electronic voice phenomena people on again soon. They record voices in graveyards. So you see what I mean? Think about your own final disposal. Do you really, really want to be down six for at least part of the day? East of the Rockies, you're on the air.
 
 [01:21:53] Caller 17:  
-Hello. Hello.
+Hi. Hello. Hello.
 
 [01:21:54] Art Bell:  
 Hello. Yes, sir. Yes.
@@ -1204,7 +1204,7 @@ Okay, I have this one for you. I was- this road that I'm referring to, that thes
 What incidents?
 
 [01:22:17] Caller 17:  
-Okay, one is on a school night back in high school. There was- I had a grand- I had a stepmother that I had to pay mileage on her car use her car to go somewhere. So that's what I was doing on a school night. I went to a friend's house, supposedly to study, and I went over and I picked up two girls. One was named Sue, and one was named Alexis. I hope they're listening tonight.
+Okay, one is on a school night back in high school. There was- I had a grand- I had a stepmother that I had to pay mileage on her car to use her car to go somewhere. So that's what I was doing. On a school night, I went to a friend's house, supposedly to study, and I went over and I picked up two girls. One was named Sue, and one was named Alexis. I hope they're listening tonight.
 
 [01:22:47] Art Bell:  
 Hey, Sue and Alexis.
