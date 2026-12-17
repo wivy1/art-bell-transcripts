@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Tom Van Flandern, Ron Nicks  
 **Topic:** Mars Images  
 
-[00:00:03] Ross Mitchell:  
+[00:00:03] Ross Mitchell (recording):  
 In the Kingdom of Nye, send it to him at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:00:43] Art Bell:  
@@ -88,7 +88,7 @@ It is the first item at the top of the homepage. There is a subset image of the 
 [00:17:36] Art Bell:  
 All right, hold it right there. So all you computer people, be on your way. Go take a look. It's new. It's
 
-[00:17:59] Ross Mitchell:  
+[00:17:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art
 
 [00:19:07] Art Bell:  
