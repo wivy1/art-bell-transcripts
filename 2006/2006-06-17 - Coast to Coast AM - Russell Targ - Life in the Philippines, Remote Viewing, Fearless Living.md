@@ -519,7 +519,7 @@ So we sent - my brother-in-law is Bobby Fischer, the world champion. So we sent 
 [01:22:02] Art Bell:  
 Wait a minute! Wait a minute! Your brother-in-law is Bobby Fischer, really? Now there is a fact I didn't know. My God! Well, that's fascinating.
 
-[01:22:10] Unknown Speaker 2:  
+[01:22:10] Art Bell:  
 That is some proof.
 
 [01:22:12] Russell Targ:  
