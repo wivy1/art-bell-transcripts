@@ -295,7 +295,7 @@ So this represented a significant investment of student personal resources. When
 Yes,
 
 [00:30:02] Richard C. Hoagland:  
-And he admitted. I mean, he he he found it, and he was quite excited because this represented the first confirmation outside of my Goddard source that he provided to me initially that an average person ordering the photograph through NASA could get this frame with this structure. He then proceeded to send me the original negative after he made duplicates and prints and all that. And when we got it and compared it to our own data, we then realized that Alex Cook had made a major step forward in the investigation at that point because his frame, the Cook 4822, contained the first stereo pair of the castle, an image taken a few minutes later showing it had changed the angle and position over the surface, so we can get a 3D stereo comparison with actually how big it is and how far away it is.
+And he admitted. I mean, he found it, and he was quite excited because this represented the first confirmation outside of my Goddard source that he provided to me initially that an average person ordering the photograph through NASA could get this frame with this structure. He then proceeded to send me the original negative after he made duplicates and prints and all that. And when we got it and compared it to our own data, we then realized that Alex Cook had made a major step forward in the investigation at that point because his frame, the Cook 4822, contained the first stereo pair of the castle, an image taken a few minutes later showing it had changed the angle and position over the surface, so we can get a 3D stereo comparison with actually how big it is and how far away it is.
 
 [00:30:52] Art Bell:  
 Ken, would you agree with that assessment?
@@ -373,7 +373,7 @@ So you had engineers. You had Ken, who was a photo documentation supervisor with
 They would be the copies right off the first generation positive transparencies that were taken.
 
 [00:35:41] Richard C. Hoagland:  
-Now, see, this is a very important piece of information. When when when NASA sent the Apollo crews to the moon, for some reason, and we have our suspicions, but we don't have a memo describing why, there wasn't any negative film sent. In other words, they didn't send a a roll of film that, when you bring it back and develop it, you get a negative from which you can make a paper print.
+Now, see, this is a very important piece of information. When NASA sent the Apollo crews to the moon, for some reason, and we have our suspicions, but we don't have a memo describing why, there wasn't any negative film sent. In other words, they didn't send a a roll of film that, when you bring it back and develop it, you get a negative from which you can make a paper print.
 
 [00:36:04] Art Bell:  
 Right.
@@ -421,7 +421,7 @@ In fact, when you start looking at Ken's prints, which now remember are third ge
 A bluish
 
 [00:38:13] Richard C. Hoagland:  
-Haze. A very deep, deep, deep. You know, looking at it on a bright light, just holding the print at the right angle, and I started to think, wait a minute. Why is this sky not black? Why does it have any haze at all? Because the photos were not overexposed. They were very well exposed. They were perfectly exposed. They were. I mean, these things have been sitting in in in archives for thirty years, and they were better in terms of quality than the photos we were seeing right out of the lab at NSSDC just a few months before.
+Haze. A very deep, deep, deep. You know, looking at it on a bright light, just holding the print at the right angle, and I started to think, wait a minute. Why is this sky not black? Why does it have any haze at all? Because the photos were not overexposed. They were very well exposed. They were perfectly exposed. They were. I mean, these things have been sitting in archives for thirty years, and they were better in terms of quality than the photos we were seeing right out of the lab at NSSDC just a few months before.
 
 [00:38:41] Art Bell:  
 What What about the possibility of dust that had been kicked up by the
@@ -508,7 +508,7 @@ Right. As we go back to our two guests, this report of coverage by KABC Televisi
 It's interesting about Alan Bean. We have a film that was released by NASA in 1969 called Apollo 12: Pinpoint for Science, which was the half-hour official NASA PR film on the Apollo 12 mission.
 
 [00:46:27] Richard C. Hoagland:  
-And we have had that film analyzed frame by frame. There are some remarkable sequences from that film, and I have to describe how the film was made because when when when the Apollo program was underway, what people have to understand is there was this incredible demand for time. Ken, how many hours a day were you putting in on Apollo when you were there?
+And we have had that film analyzed frame by frame. There are some remarkable sequences from that film, and I have to describe how the film was made because when the Apollo program was underway, what people have to understand is there was this incredible demand for time. Ken, how many hours a day were you putting in on Apollo when you were there?
 
 [00:46:51] Ken Johnston:  
 Well, for most of it, the early stages, we were putting in anywhere from twelve to fourteen hours, seven days a week, and it was back in Bethpage, Long Island, in the final assembly plant for the lunar module. We had one guy had been doing that for like three years, came in, clocked in, turned around, had a heart attack, and died because that was extremely stressful to do
@@ -574,7 +574,7 @@ Good question. Excellent
 Question.
 
 [00:51:51] Richard C. Hoagland:  
-The astronauts' visors were gold, and Ken, correct me at any point where if I'm wrong here. Okay. They were gold-plated, multiple layer of Lexan, which is a very hard plastic, and and and they had a pull-down gold Lexan covering so that they could filter out ultraviolet light. Now, the first thing I thought of when we got these photographs is, oh my God! I mean, here's the greatest tragedy in history: we send human beings to the moon to explore the moon to find, you know, what no one has found before, and because of the the basic equipment they had, which was a filter that cut out ultraviolet. They missed seeing the most stunning, obvious thing they should have seen, which is these tiered ruins around them made of glass, shining brightly in the ultraviolet.
+The astronauts' visors were gold, and Ken, correct me at any point where if I'm wrong here. Okay. They were gold-plated, multiple layer of Lexan, which is a very hard plastic, and they had a pull-down gold Lexan covering so that they could filter out ultraviolet light. Now, the first thing I thought of when we got these photographs is, oh my God! I mean, here's the greatest tragedy in history: we send human beings to the moon to explore the moon to find, you know, what no one has found before, and because of the the basic equipment they had, which was a filter that cut out ultraviolet. They missed seeing the most stunning, obvious thing they should have seen, which is these tiered ruins around them made of glass, shining brightly in the ultraviolet.
 
 [00:52:40] Art Bell:  
 Could it be?
@@ -586,7 +586,7 @@ No, and I'll tell you why, because we have photographs of the astronauts with th
 Right. Those were used when looking directly in up sun, looking towards sun.
 
 [00:52:57] Richard C. Hoagland:  
-And because these things glow most brightly looking away from the sun, when you look at the Apollo fourteen panorama provided by Ken, you can see Shepard's shadow extending out, and the stuff in the sky, the crud, the glass, the domes, the the the the ruins are most brightly visible away from the sun, when you would put the visor up so you could see.
+And because these things glow most brightly looking away from the sun, when you look at the Apollo fourteen panorama provided by Ken, you can see Shepard's shadow extending out, and the stuff in the sky, the crud, the glass, the domes, the ruins are most brightly visible away from the sun, when you would put the visor up so you could see.
 
 [00:53:20] Art Bell:  
 All right, Ken.
@@ -631,7 +631,7 @@ Two years ago, when Alan Bean, and it's interesting that Alan Bean has, has been
 Sure.
 
 [00:55:00] Richard C. Hoagland:  
-The thing that struck strikes me about Bean is that Bean was a visual guy. Alan Bean, when he retired from the astronaut corps, became an artist. Alan Bean is a professional artist, and he's a damn good artist. All right. And I used to do art when I was in the museum game back in Springfield. One of the things that I did was I painted. And when I went to NBC as a as an unpaid consultant the night of the first Surveyor landing, I came back to the museum from from New York, you know, in ’65 or ’66, and I painted the the version of what it would have been like to stand on the moon next to Surveyor, looking up at the Earth, which still hangs in the Museum of Science in Springfield, Massachusetts. One of my heroes was Chesley Bonestell, who was the first real realistic space illustrator of this century. When Alan Bean retired from being an astronaut, he took his talent and turned into a professional space illustrator, and he has produced all kinds of artwork, centering and you know, moving around the theme of the Apollo missions to the moon. So his artistic background and training and curiosity and and and and talent was honed to a fine art, pun intended, in terms of his later profession, and he's done some very, very, very striking work, which has captured the essence of the Apollo spirit and what we all thought was going on.
+The thing that struck strikes me about Bean is that Bean was a visual guy. Alan Bean, when he retired from the astronaut corps, became an artist. Alan Bean is a professional artist, and he's a damn good artist. All right. And I used to do art when I was in the museum game back in Springfield. One of the things that I did was I painted. And when I went to NBC as a as an unpaid consultant the night of the first Surveyor landing, I came back to the museum from from New York, you know, in ’65 or ’66, and I painted the the version of what it would have been like to stand on the moon next to Surveyor, looking up at the Earth, which still hangs in the Museum of Science in Springfield, Massachusetts. One of my heroes was Chesley Bonestell, who was the first real realistic space illustrator of this century. When Alan Bean retired from being an astronaut, he took his talent and turned into a professional space illustrator, and he has produced all kinds of artwork, centering and you know, moving around the theme of the Apollo missions to the moon. So his artistic background and training and curiosity and talent was honed to a fine art, pun intended, in terms of his later profession, and he's done some very, very, very striking work, which has captured the essence of the Apollo spirit and what we all thought was going on.
 
 [00:56:23] Art Bell:  
 Well, this makes it all the more difficult.
@@ -853,7 +853,7 @@ It's more like ten million.
 All right, ten million dollars, and and yet here's Richard C. Hoagland at a press conference with people like Ken Johnston and engineers and others, and they ignore it.
 
 [01:10:32] Richard C. Hoagland:  
-Well, what I said, I believe, in response was that the whole premise of SETI is that there are mathematical symbols that would be coming in on radio. There be there be coded signals that would differentiate between background radio static and radio telescope and an actual ET signal, you know, toward directed toward the Earth. And what we have found in the NASA data is is geometric mathematical coded data, not in a radio way, but in in in in pictures and photographs. And we actually have found that same data on the moon in terms of the Clementine data, which we do not have time to get into tonight. The whole point of this press conference is there's a whole there's a whole perspective on the NASA experience that has been restricted from those outside of the agency,
+Well, what I said, I believe, in response was that the whole premise of SETI is that there are mathematical symbols that would be coming in on radio. There be there be coded signals that would differentiate between background radio static and radio telescope and an actual ET signal, you know, toward directed toward the Earth. And what we have found in the NASA data is is geometric mathematical coded data, not in a radio way, but in pictures and photographs. And we actually have found that same data on the moon in terms of the Clementine data, which we do not have time to get into tonight. The whole point of this press conference is there's a whole there's a whole perspective on the NASA experience that has been restricted from those outside of the agency,
 
 [01:11:20] Art Bell:  
 And
@@ -979,7 +979,7 @@ They fax us at 201-271-1703, or they can leave a message with the Art Bell websi
 That's true.
 
 [01:18:54] Richard C. Hoagland:  
-Which is rapidly becoming the Enterprise Mission, you know, Starbase One. we're going to make some further arrangements for setting up our own website, but in in in the interim, you're a very interesting way station on the road to the future, Art.
+Which is rapidly becoming the Enterprise Mission, you know, Starbase One. we're going to make some further arrangements for setting up our own website, but in the interim, you're a very interesting way station on the road to the future, Art.
 
 [01:19:08] Art Bell:  
 There you are,
@@ -1773,7 +1773,7 @@ And another thing, there was another story-a cataclysm. Labelitz. I'm wondering,
 Oh come on!
 
 [02:22:03] Caller 11 (Pete):  
-And if you if you are, I I I want to bid for your thumb as a relic. I'm you know using it any longer. So
+And if you if you are, I want to bid for your thumb as a relic. I'm you know using it any longer. So
 
 [02:22:10] Art Bell:  
 A pickled thumb. All right, sir. Yeah, thank you. That's great. Canonized, pickled thumb, put on display somewhere. I have not had luck with this hand. I have just not had luck with this hand. But it figures. I mean, it's my right hand. It's the one I use. And if it's not a thumb, then it's a cat. This cat really got me. I mean, you you guys have no idea. It's like I I'll count them for you. One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen total puncture marks. Punctures, serious, deep punctures. Thirteen of them. Now you would think that I would be willing to quit after half that number, but it happened in a flash. It's like I grabbed the cat. He turned around and sunk his teeth in. And how stupid is it? Three seconds later, you know, I realized I had been bitten. But three seconds later, he's trying to get away because of course I dropped him when he bit me. Normal human reaction. I grabbed him again. He bit me again. Now that's stupid. First time caller line. You're on the air. Hi.
@@ -1878,13 +1878,13 @@ Not, not, not when Bob Dole gets in there.
 I don't think Bob Dole overrides it either.
 
 [02:27:18] Caller 13 (Charlie Liberal):  
-Let me say, let me say, let me say, lastly that that your guest that you had on, he gets a lot of criticism, but I want to say that I think he's from listening to him. He seems to be an extremely intelligent guy. I happen to disagree with him. I personally, I feel that that that societies probably should be separated, meaning that the best, the greatest thing that God ever did is separate technological societies by hundreds of of light years.
+Let me say, let me say, let me say, lastly that that your guest that you had on, he gets a lot of criticism, but I want to say that I think he's from listening to him. He seems to be an extremely intelligent guy. I happen to disagree with him. I personally, I feel that societies probably should be separated, meaning that the best, the greatest thing that God ever did is separate technological societies by hundreds of of light years.
 
 [02:27:50] Art Bell:  
 So you believe it could be?
 
 [02:27:52] Caller 13 (Charlie Liberal):  
-I think it could be, but I'll tell you something. If if if two societies that different ever came into contact with each other, I think I think it would be very very awful. So I think I think science, the people in charge, are probably correct.
+I think it could be, but I'll tell you something. If two societies that different ever came into contact with each other, I think I think it would be very very awful. So I think I think science, the people in charge, are probably correct.
 
 [02:28:08] Art Bell:  
 We actually agree with each other on one thing. That's good. All right, Charles. Thank you. Next time you call, be sure and point out to us all, please, the difference between any any semi-automatic weapon and those banned. I'll tell you what it is. It's only cosmetic. Kind of like your argument, cosmetic.
@@ -2109,7 +2109,7 @@ Yeah, yeah. Well, anyway, no, there's a couple of reasons I called. First of all
 Well, there actually are, and the Wall Street Journal has estimated there'd be a half trillion dollars injected into the economy every year from it.
 
 [02:42:55] Caller 17 (London):  
-Yeah, right. And and you know besides the medicinal purposes and and and fuel generating purposes, there's a million. There's you know there's there's countless. But on the gun control issue, I understand you're a pro pro gun.
+Yeah, right. And and you know besides the medicinal purposes and fuel generating purposes, there's a million. There's you know there's there's countless. But on the gun control issue, I understand you're a pro pro gun.
 
 [02:43:10] Art Bell:  
 I am, yes.

@@ -202,7 +202,7 @@ Now, as far as I can figure out from his manifesto, he thinks that technology is
 No, well, that's that's not quite accurate. He thinks technology eventually will take us down. In other words, as we advance technologically, socially, we regress.
 
 [00:36:30] Caller 3 (Pete):  
-Well, that that that is kind of true, but we started it. Remember, a while back we discussed the different modes of of living, like migratory nomadism and agriculture, and building of cities. When you when you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product.
+Well, that is kind of true, but we started it. Remember, a while back we discussed the different modes of of living, like migratory nomadism and agriculture, and building of cities. When you when you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product.
 
 [00:37:05] Art Bell:  
 Okay.
@@ -251,7 +251,7 @@ Sure, sure. I think essentially, you know, the more you have, the more of it you
 That's quite an accusation, and I'll think it over. I appreciate your call, sir. I don't think I worship technology. I enjoy it. I plunge myself into it, but worship, no. Technology and all it brings to me. There's no confusion between that and deity or God. So I, I think I reject that. I'm very thoughtful about the implications of technology, but I think I reject the argument that I worship it or that anybody does. Oh, maybe somebody does, but technology is but man's doings. I mean, we're the ones bringing it. And if God didn't want us to bring technology to the world, then why is He allowing us to do it? One might ask. Free will, one might answer. Anyway, we'll be right back.
 
 [00:43:01] Art Bell:  
-Here I am, and you're listening to live overnight talk radio because this radio station cares enough to have live talk radio on. Morning, everybody. I'm Art Bell, talking about the Unabomber technology. A lot of what he's had to say. Jerry Spence was on over the weekend, saying perhaps an insanity plea. In other words, a man with the right message who doesn't know right from wrong. Interesting. But here's a facter who. faxed me the Unabomber's written motives for his essay? Quote: If we, plural, had never done anything violent and had submitted the present writings to a publisher, they probably would not have been accepted. If they had been accepted and published, they probably would not have attracted many readers, because it's more fun to watch the entertainment put out by the media than to read a sober essay. Even if these writings had attracted many readers, most of them would have forgotten what they had read as their minds were flooded by the massive material to which the media exposes them. In order to get our message again, plural, our message before the public, with some chance of making a lasting impression, we've had to kill people. End quote. Now that exposes a mind that very well indeed understands it is doing wrong for a specific reason, and would seem to me to rule out the possibility of an insanity plea. Interesting. All right. Reminding you, we do have our international line up and running, and whether you're listening to us long distance on AM or on the internet, and soon on one million watts of short wave, no matter how you're hearing us, if you would like to contact us from any other country, fine. I've lost it again. Try to keep all my stuff together here. What you do is dial the USA Direct Access number, whatever that is for your country, or get the operator, and then simply dial 800-893-0903 from anywhere in the world. That number again: 800-893-0903. Now the catastrophe theory. Tom Strong, that's T H O M, is known for his development of catastrophe theory, a mathematical treatment of continuous action producing a discontinuous result. His theory is an attempt to describe, in a way that is impossible, using differential calculus, those situations in which gradually changing forces lead to so-called catastrophes or abrupt changes. The theory has widespread application in the physical and biological sciences, and in the social sciences. So that apparently is one that this man with a IQ of 150 or better followed. Somebody sent me an unkind cartoon about Montana. It is pretty funny. It shows this long, long straight road apparently cutting through Montana, headed toward the mountains, and it says, " There's a sign that says, ' Welcome to Montana. Thank you for not blowing up anything.' And then there's a sign on the right says, ' Speed limit, you name it.' And then there's another sign says, ' Anti-government militias, 185 miles. Nutcase bombers, 230 miles. Junction to Idaho and white separatists, supremists rather, 315 miles. Cold. I don't know where I think this came from. From Phoenix, the poor people of Montana. All of a sudden, I I I don't think Montana's been this much in the news since it joined the Union. East of the Rockies, you're on the air. Good morning.
+Here I am, and you're listening to live overnight talk radio because this radio station cares enough to have live talk radio on. Morning, everybody. I'm Art Bell, talking about the Unabomber technology. A lot of what he's had to say. Jerry Spence was on over the weekend, saying perhaps an insanity plea. In other words, a man with the right message who doesn't know right from wrong. Interesting. But here's a facter who. faxed me the Unabomber's written motives for his essay? Quote: If we, plural, had never done anything violent and had submitted the present writings to a publisher, they probably would not have been accepted. If they had been accepted and published, they probably would not have attracted many readers, because it's more fun to watch the entertainment put out by the media than to read a sober essay. Even if these writings had attracted many readers, most of them would have forgotten what they had read as their minds were flooded by the massive material to which the media exposes them. In order to get our message again, plural, our message before the public, with some chance of making a lasting impression, we've had to kill people. End quote. Now that exposes a mind that very well indeed understands it is doing wrong for a specific reason, and would seem to me to rule out the possibility of an insanity plea. Interesting. All right. Reminding you, we do have our international line up and running, and whether you're listening to us long distance on AM or on the internet, and soon on one million watts of short wave, no matter how you're hearing us, if you would like to contact us from any other country, fine. I've lost it again. Try to keep all my stuff together here. What you do is dial the USA Direct Access number, whatever that is for your country, or get the operator, and then simply dial 800-893-0903 from anywhere in the world. That number again: 800-893-0903. Now the catastrophe theory. Tom Strong, that's T H O M, is known for his development of catastrophe theory, a mathematical treatment of continuous action producing a discontinuous result. His theory is an attempt to describe, in a way that is impossible, using differential calculus, those situations in which gradually changing forces lead to so-called catastrophes or abrupt changes. The theory has widespread application in the physical and biological sciences, and in the social sciences. So that apparently is one that this man with a IQ of 150 or better followed. Somebody sent me an unkind cartoon about Montana. It is pretty funny. It shows this long, long straight road apparently cutting through Montana, headed toward the mountains, and it says, " There's a sign that says, ' Welcome to Montana. Thank you for not blowing up anything.' And then there's a sign on the right says, ' Speed limit, you name it.' And then there's another sign says, ' Anti-government militias, 185 miles. Nutcase bombers, 230 miles. Junction to Idaho and white separatists, supremists rather, 315 miles. Cold. I don't know where I think this came from. From Phoenix, the poor people of Montana. All of a sudden, I don't think Montana's been this much in the news since it joined the Union. East of the Rockies, you're on the air. Good morning.
 
 [00:47:23] Caller 5 (Jack):  
 Hello, this is Jack in Charleston, South Carolina.
@@ -638,7 +638,7 @@ I'm in Belize on Caye Caulker.
 Ah, in Belize. Yes, sir. Well, that's absolutely excellent. This is our second call. Are you the man who called from Belize before?
 
 [01:08:08] Caller 10 (Bob):  
-Yes, yes. I, I, I have went down the bank. I thought I'd put a little, thought in your mind on the new beginning? Yes, sure. Or, or, or not? Maybe not the the new beginning, but the the the monies, the new money coming out.
+Yes, yes. I, I, I have went down the bank. I thought I'd put a little, thought in your mind on the new beginning? Yes, sure. Or, or, or not? Maybe not the the new beginning, but the monies, the new money coming out.
 
 [01:08:29] Art Bell:  
 Yes.
@@ -931,7 +931,7 @@ Yes. Uh huh.
 That's number one. Number two.
 
 [01:22:04] Art Bell:  
-That that that's not proof, though.
+That's not proof, though.
 
 [01:22:06] Caller 13 (Mike):  
 No. Number two. Why don't you see any flashes of anybody taking photographs? Still photographs.
@@ -975,7 +975,7 @@ Maximum.
 But Arthur, you had a guest on the air who said that it can also be Yeah.
 
 [01:23:15] Art Bell:  
-Yeah. Why is it? But that that that that implies a conspiracy that spans, you know, a lot of years.
+Yeah. Why is it? But that implies a conspiracy that spans, you know, a lot of years.
 
 [01:23:24] Caller 13 (Mike):  
 Well, if they want to test the chemical, if they want to test the film and the age of it, why didn't they test the labels that were on the can or the ink that was on the labels? That's a lot easier to test the age of.
@@ -1883,7 +1883,7 @@ I believe if when that happens, I believe that's going to be the thousand-year p
 Really,
 
 [02:02:46] Caller 24 (Italian Stallion):  
-I really believe that computers are are are disasters.
+I really believe that computers are disasters.
 
 [02:02:52] Art Bell:  
 Why?
@@ -2247,7 +2247,7 @@ But I also am mindful of the negative side. I really am mindful of it, and I thi
 Well.
 
 [02:16:50] Art Bell:  
-Because oh no, I I I think there's a good argument there because even though we've got more information, we now have the ability never to leave home to get it. I'm classic example of that, and we have less of a reason to socialize or interact with each other than ever before. And every time we take another step forward, we slip back a little socially.
+Because oh no, I think there's a good argument there because even though we've got more information, we now have the ability never to leave home to get it. I'm classic example of that, and we have less of a reason to socialize or interact with each other than ever before. And every time we take another step forward, we slip back a little socially.
 
 [02:17:15] Caller 29:  
 Yeah, but what you're insinuating is that the technology is what has control, and that's not true. You choose to stay home. You could get in your car and go to your neighbor's house any time you want.

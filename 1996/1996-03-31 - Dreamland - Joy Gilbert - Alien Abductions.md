@@ -363,7 +363,7 @@ It
 Of an independent marionette.
 
 [00:24:47] Joy Gilbert:  
-Yeah, you got. So like, no, would I have in my little mind as Joy wanted to have an experience like that, or thought that that was happening to my life? No, but as the person I am now, it it it was a part. It was an integral part of what made me who I am at this moment, and who I am at this moment is absolutely magnificent, just like you are.
+Yeah, you got. So like, no, would I have in my little mind as Joy wanted to have an experience like that, or thought that that was happening to my life? No, but as the person I am now, it was a part. It was an integral part of what made me who I am at this moment, and who I am at this moment is absolutely magnificent, just like you are.
 
 Everything that's happened to you in your life makes you the person that you are, you know. And everything leads to the next step. It's all planned. I you know I mean I I'm you know a lot of people are going oh be different. I you know I think it's an unfoldment. Creation is just an unfoldment. Each of us participate in it, you know, exactly the way we're supposed to, and we play our little role out. You know, there's there's not as much choice as people would like to believe. You know, there just isn't.
 
@@ -752,7 +752,7 @@ I mean, with such great humor.
 I do, I do, because because during when it happened, Art, you know, obviously if you talk to me a day after it happened, I was in shock. I was devastated. Even though I was feeling the love that I had felt all my life from these beings with them and knowing that they had been with me all my life, knowing they'd save my daughters, knowing that these beings were always leading me and caring for me, and yet I saw them physically. I saw what they looked like, and yes, that's devastating to have somebody touch you with a hand that the skin skin texture different than the skin texture. But what they
 
 [00:46:46] Art Bell:  
-What what what is it like, scaly?
+What is it like, scaly?
 
 [00:46:47] Joy Gilbert:  
 Oh no, it's just rubbery.
@@ -821,7 +821,7 @@ I mean, just because, just you think that it's so far out, or I might think it's
 Well, I guess that's your interpretation, right? It's just-it's just craziness to take an experience like that and try to turn it into some type of a a positive experience. Is beyond me.
 
 [00:48:17] Art Bell:  
-Well, everything. Look, I don't react to it that way either, as you as you must know if you've been listening. With with joy here, everything is is is light. It's spirit. It's happiness. Yep. Yep.
+Well, everything. Look, I don't react to it that way either, as you as you must know if you've been listening. With with joy here, everything is light. It's spirit. It's happiness. Yep. Yep.
 
 [00:48:30] Joy Gilbert:  
 That's right.
@@ -1028,7 +1028,7 @@ And do you think there may have been technological civilizations if we're able t
 Oh, absolutely. Absolutely.
 
 [00:58:30] Art Bell:  
-You you you don't even hesitate.
+You don't even hesitate.
 
 [00:58:31] Joy Gilbert:  
 Not at all. No, I'm the most. I mean, this is just so you know. Yes. I mean, this is just there's no doubt. I mean, this is true. Period.

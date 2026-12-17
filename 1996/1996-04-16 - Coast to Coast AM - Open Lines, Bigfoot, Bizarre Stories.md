@@ -882,7 +882,7 @@ All right.
 There are seven. There are still seven photographs out there somewhere.
 
 [01:02:31] Art Bell:  
-Uh huh. Here's so you you you feel you could return to the area, the site where these creatures are buried.
+Uh huh. Here's so you feel you could return to the area, the site where these creatures are buried.
 
 [01:02:39] Caller 11 (Bugs):  
 I know exactly where they're buried.
@@ -912,7 +912,7 @@ All right. Look, here's what I propose to do. I will, with your permission. get 
 Keep it that way,
 
 [01:03:55] Art Bell:  
-And I'll keep it that way. I promise. What I will do is I'll contact the people at the Bigfoot Project, and if if if if you want to proceed, I will then give you their number, and you can call them and take it a step at a time with them. How does that sound?
+And I'll keep it that way. I promise. What I will do is I'll contact the people at the Bigfoot Project, and if you want to proceed, I will then give you their number, and you can call them and take it a step at a time with them. How does that sound?
 
 [01:04:12] Caller 11 (Bugs):  
 Well, that sounds fine, but I tell you, I still have to talk to my other two friends. They no longer live here. One of them, well, they let's put it this way: if I told you where the other,
@@ -1059,7 +1059,7 @@ Well, look, a lot, a lot of sportsmen. Yeah, but sir, wait a minute, wait a minu
 But they usually have a license about what they're shooting at.
 
 [01:11:34] Art Bell:  
-Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I I I believe it. I think we've got somebody here who who took down a couple of Bigfoot, or something like a Bigfoot. First time caller line, you're on the air. Hello.
+Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who who took down a couple of Bigfoot, or something like a Bigfoot. First time caller line, you're on the air. Hello.
 
 [01:12:36] Caller 14:  
 Hi, Art.
@@ -1976,7 +1976,7 @@ Well, they what they did was
 They had some doubts about it. They didn't say trash. No,
 
 [02:01:37] Caller 29 (Lone Eagle):  
-They didn't. They said that that that some of the things he said just couldn't be true. the other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
+They didn't. They said that some of the things he said just couldn't be true. the other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
 
 [02:02:01] Art Bell:  
 Yeah,
@@ -2188,7 +2188,7 @@ It would depend, like the fax I just got through. It would depend on where hits 
 Well, and that's. I'm assuming he qualified himself as an army sniper, so I would assume he's a pretty decent shot. I got to believe he's that they're hitting most of these shots in pretty vital areas.
 
 [02:21:58] Art Bell:  
-Yeah. Again, we're sitting here picking somebody's story apart in minutia here and saying, well, this or that can't happen, or this can't happen, or why didn't this happen? I I I thank you for the call, but I again, we're getting a thousand. There's a thousand different stories and thoughts in the big city about this. I thought overall the story sounded. I thought it was credible. But I've been fooled before. You know who am I? I'm not a hunter. I don't know about all these things. I just know that I thought it sounded credible, and now I really do feel in the middle of this morally. So, in that sense, Bugs has managed to shift some of the weight, perhaps. But but it's like I understand that you would want to do that. There are certain things that you just don't want to die with the weight of. That is a really normal human reaction. East of the Rockies, you're on the air.
+Yeah. Again, we're sitting here picking somebody's story apart in minutia here and saying, well, this or that can't happen, or this can't happen, or why didn't this happen? I thank you for the call, but I again, we're getting a thousand. There's a thousand different stories and thoughts in the big city about this. I thought overall the story sounded. I thought it was credible. But I've been fooled before. You know who am I? I'm not a hunter. I don't know about all these things. I just know that I thought it sounded credible, and now I really do feel in the middle of this morally. So, in that sense, Bugs has managed to shift some of the weight, perhaps. But but it's like I understand that you would want to do that. There are certain things that you just don't want to die with the weight of. That is a really normal human reaction. East of the Rockies, you're on the air.
 
 [02:23:14] Caller 32 (Randy):  
 Yes. Good morning, Art. This is Randy in Tampa, Florida.
@@ -2514,7 +2514,7 @@ First of all, I hate hunters. I think they're animals, vicious Neanderthals, ver
 There are now three more that have come down with it, and they are saying they may have to eliminate the entire population.
 
 [02:41:59] Caller 39 (Charlie Liberal):  
-Let me ask you. Let me ask you a question. If there were a virus that that struck in the United States that it that we could you know judge down to a certain area, certain geographic area, would you be in favor of cutting those people off, installing the military, and perhaps say eliminating this group of people in order to keep the virus from spreading? Or would you consider that to be communistic? Or what would be your feelings on on on dealing with that?
+Let me ask you. Let me ask you a question. If there were a virus that that struck in the United States that it that we could you know judge down to a certain area, certain geographic area, would you be in favor of cutting those people off, installing the military, and perhaps say eliminating this group of people in order to keep the virus from spreading? Or would you consider that to be communistic? Or what would be your feelings on dealing with that?
 
 [02:42:30] Art Bell:  
 Now you're describing the scenario and outbreak.

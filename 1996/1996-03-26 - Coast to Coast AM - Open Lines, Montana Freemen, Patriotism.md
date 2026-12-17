@@ -890,7 +890,7 @@ Well, I really don't know what they're doing. I don't know if they know what the
 How's your family trying to communicate to him? I'm sure you have.
 
 [01:14:36] Caller 13:  
-We we we received a letter about three weeks ago,
+We received a letter about three weeks ago,
 
 [01:14:39] Art Bell:  
 And
@@ -1043,7 +1043,7 @@ And trying to arrange bond for for one of the Freemen here, so they have written
 Okay, that's that's a specific. Beyond that, no driver's licenses, no license plates, no paying federal income tax.
 
 [01:23:47] Caller 15:  
-Well, that's what the check was. There was one of the of the Freemen that live in the county here had had had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to to post his bond here in this county.
+Well, that's what the check was. There was one of the of the Freemen that live in the county here had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to to post his bond here in this county.
 
 [01:24:14] Art Bell:  
 Well, what is your attitude about what they're doing? Simple, straightforward. They are breaking the law.
@@ -1073,13 +1073,13 @@ I have I have heard that too. I couldn't I couldn't give you any type of an offi
 If you were in charge of having to deal with this, would you take the attitude of just sort of, in effect, surrounding them, or or having a standoff and just waiting till hell freezes over, if necessary, so that it can end peacefully, or how would you handle it?
 
 [01:26:53] Caller 15:  
-Well, I think that what's being done is is is the correct way. There's a good quote in in Billings paper that that stated that taking Leroy Schweitzer away from the Freemen was like having half of your brain removed. That's a quote out of the Billings Gazette, and I think that's a good quote. Him and Mister Peterson were were were both spearheading this. They're the the mouthpieces for for them folks up there.
+Well, I think that what's being done is the correct way. There's a good quote in in Billings paper that that stated that taking Leroy Schweitzer away from the Freemen was like having half of your brain removed. That's a quote out of the Billings Gazette, and I think that's a good quote. Him and Mister Peterson were both spearheading this. They're the the mouthpieces for for them folks up there.
 
 [01:27:26] Art Bell:  
 So, in other words, it may it may sort of fall apart given a little bit of time without their presence.
 
 [01:27:31] Caller 15:  
-Well, let’s hope so. I sure hope that that that it it can be solved peacefully.
+Well, let’s hope so. I sure hope that it it can be solved peacefully.
 
 [01:27:36] Art Bell:  
 Listen, my friend, thank you for the call, and thank you very much for the information. In this particular situation, I really, really think. that getting the truth out is essential to preventing trouble, and I can tell you right now there are faxes, there are stories that are crossing fax machines and across the internet that are making this group out to be heroic anti-government people deserving of protection, with the entire U.S. armed services closing in on them and all the rest of it. And it's a bunch of baloney, folks. Near as I can tell, it's absolute baloney. So you make up your own mind. You continue to listen to the people that are calling that know about this, and you make up your own mind. If there is a time when there's going to be a conflict. I think this should not be it, and that those who would think of coming to the assistance of this group should think twice and three times before they do it. Pick your cause carefully, gentlemen. The I want to say one other thing. The photographs that we had up yesterday on the internet just had were terrible, and there was a problem in the translation of them going up to the going up to the web page. And I refer now to the Richard Hoagland pictures. And here is one sent to me by fax, “Dear Art, This picture, the one above of an astronaut and what's in the background, and certainly the Zond photographs seem to cry out for an explanation from the never-a-straight-answer boys. I admit I was skeptical, but these are beyond interesting. They are fascinating.” This is from Mike. So we've got the photographs up there correctly now for you to download. And again, I do indeed recommend you see the Zond photographs and several of the others that are up there now. And if you tried them yesterday and had no luck, try them again today because today they've been put up there properly. And I want to thank Keith, who worked damn near all night on it to get it done last night. He runs the web page, and so they're there now. Be my guest and go get him. My web page is art. Excuse me, `www.artbell.com`. That's `www.artbell.com`. West of the Rockies, you're on the air. Hello.
@@ -1103,7 +1103,7 @@ Well, I'm on a less liberal note. On a more something, maybe I can be a little c
 Oh, it's a cool idea. So, in other words, if I need some money, I could create the Bank of Art Bell and then write write checks.
 
 [01:31:20] Caller 16 (Anson):  
-Because they don't understand why, like their their farms will start to go down, the prices you know go up, whatever. They they they can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, three hundred dollars. So that's how much I have in my bank, and and I can write a check out on that.
+Because they don't understand why, like their their farms will start to go down, the prices you know go up, whatever. They can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, three hundred dollars. So that's how much I have in my bank, and and I can write a check out on that.
 
 [01:31:57] Art Bell:  
 Interesting.
@@ -1520,7 +1520,7 @@ Here's my my take on it, anyway. This is this has been going on for years and ye
 Understood.
 
 [01:52:25] Caller 20 (Murph):  
-And half the town, the the is related to these guys in the small town. The law enforcement is related to some of these guys, and we're very patient people out here. You know what I mean? It was like, well, let's just sit back and wait and see what happens here. And some of the militia wannabe types in the state, the militant types, said, " Well, here, here, guys, here's what you do. You know, set up a phony account, get on this, and they said, you know, at least you could live on your land, and and and you know, so you're trying to go into the big city and get a job?
+And half the town, the the is related to these guys in the small town. The law enforcement is related to some of these guys, and we're very patient people out here. You know what I mean? It was like, well, let's just sit back and wait and see what happens here. And some of the militia wannabe types in the state, the militant types, said, " Well, here, here, guys, here's what you do. You know, set up a phony account, get on this, and they said, you know, at least you could live on your land, and you know, so you're trying to go into the big city and get a job?
 
 [01:53:04] Art Bell:  
 Yeah, hold on, sir, hold on, hold, hold, hold. You're trying to tell us the militia instructed the free?
@@ -1920,7 +1920,7 @@ Let's put it this way: you say it's anarchy, correct?
 Pardon?
 
 [02:12:54] Caller 24 (Bob):  
-You you you you're on the side that the Freemen are creating anarchy, correct?
+You're on the side that the Freemen are creating anarchy, correct?
 
 [02:12:59] Caller 25 (Jim):  
 Absolutely, they're choosing what law they want to believe.
@@ -2370,7 +2370,7 @@ I understand. Hey, I'm hanging on by the skin of my teeth.
 Same here.
 
 [02:27:20] Art Bell:  
-All right. Well, so all right, but but but here's the thing: you don't pay your phone bill, they're going to shut off your phone.
+All right. Well, so all right, but here's the thing: you don't pay your phone bill, they're going to shut off your phone.
 
 [02:27:25] Caller 24 (Bob):  
 Correct. But but the point is, when when you work and you buy into the American system, and all of a sudden you're poor. I mean, where did the term " the working poor" come from? Let me pass by a couple terms too: the Rust Belt, the X Generation, the Lesser Generation, the Hourglass Society. I

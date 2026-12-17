@@ -386,7 +386,7 @@ It is absolutely correct. Yes, but but for now we're going to let him hide out.
 All right. Well, I just thought I'd call you up and give you that little bit of advice.
 
 [00:50:52] Art Bell:  
-I appreciate it. Thank you. The interesting thing about him, and I'll only repeat this portion: we brought him home. He was drugged to the gills. you know. I mean, he was in. He he was in cat drugged him, and we watched him and you know kind of petted him and he didn't mind of course because he was out of it, and then his little eyes blinked twice, his eyes opened, and this cat jumped clear five and a half feet into the air, vertically, absolutely vertically, five and one half feet into the air. It has been, to say the least, a very interesting day. This is a wild, feral cat, who has never been around human beings. And I held him for quite a while, and he he he lay in my arm, crying and purring, at the same time, screeching in terror, and yet happy that he was finally close to another. I mean, it must have been a very lonely, lonely life. So anyway, Comet is here, residing right now behind the washer, and happy about it. First-time caller line, you're on the air. Hello.
+I appreciate it. Thank you. The interesting thing about him, and I'll only repeat this portion: we brought him home. He was drugged to the gills. you know. I mean, he was in. He he was in cat drugged him, and we watched him and you know kind of petted him and he didn't mind of course because he was out of it, and then his little eyes blinked twice, his eyes opened, and this cat jumped clear five and a half feet into the air, vertically, absolutely vertically, five and one half feet into the air. It has been, to say the least, a very interesting day. This is a wild, feral cat, who has never been around human beings. And I held him for quite a while, and he lay in my arm, crying and purring, at the same time, screeching in terror, and yet happy that he was finally close to another. I mean, it must have been a very lonely, lonely life. So anyway, Comet is here, residing right now behind the washer, and happy about it. First-time caller line, you're on the air. Hello.
 
 [00:52:04] Caller 6:  
 Hi there, Art. How are you doing?
@@ -578,7 +578,7 @@ So then, how are you going to better that.
 Well, a lot less government.
 
 [00:59:19] Art Bell:  
-All right, thank you. You know that that's an interesting question, isn't it? Now, I suppose you could go to an island held by, you know, I don't know, some South American country, and declare and make your own flag and your little national symbol, and take a boat in and plant your flag, and suggest that you are a new democracy. Now, once you made a statement like that, the United States, it seems to me, would be compelled to protect you, because we we we go around taking care of claimed democracies, even many that really aren't. So that'd be your best bet. Go down and claim the island, plant your flag, begin your little society, and claim you are a democracy. Might even get foreign aid. They made a movie about that-the little something or another that roared. Remember, west of the Rockies, you're on the air. Hi.
+All right, thank you. You know that that's an interesting question, isn't it? Now, I suppose you could go to an island held by, you know, I don't know, some South American country, and declare and make your own flag and your little national symbol, and take a boat in and plant your flag, and suggest that you are a new democracy. Now, once you made a statement like that, the United States, it seems to me, would be compelled to protect you, because we go around taking care of claimed democracies, even many that really aren't. So that'd be your best bet. Go down and claim the island, plant your flag, begin your little society, and claim you are a democracy. Might even get foreign aid. They made a movie about that-the little something or another that roared. Remember, west of the Rockies, you're on the air. Hi.
 
 [01:00:19] Caller 9 (Stan):  
 Let me get the radio, Art.
@@ -1234,7 +1234,7 @@ You know, I hadn't thought about that. Probably part of it. You're right.
 Great. Well, you'll be hearing from me later then.
 
 [01:40:37] Art Bell:  
-All right, my friend. Thank you. the Art Bell show. Yeah. Sure. But I'm not sure. You you you could either conclude that calling attention to these things either causes them to accelerate, or possibly knowledge of them causes a slowing. I don't know. I really don't know. What's your best guess? Do you think that calling attention to the quickening actually accelerates it, adds fuel, throws fuel on the fire, or do you think knowledge of it is the only potential thing to slow it up. Maybe like a backfire. Now they set backfires, right? I'm not sure. I don't know the answer, but I admit it could be, and I have put it down. West of the Rockies, you're on the air. Hi.
+All right, my friend. Thank you. the Art Bell show. Yeah. Sure. But I'm not sure. You could either conclude that calling attention to these things either causes them to accelerate, or possibly knowledge of them causes a slowing. I don't know. I really don't know. What's your best guess? Do you think that calling attention to the quickening actually accelerates it, adds fuel, throws fuel on the fire, or do you think knowledge of it is the only potential thing to slow it up. Maybe like a backfire. Now they set backfires, right? I'm not sure. I don't know the answer, but I admit it could be, and I have put it down. West of the Rockies, you're on the air. Hi.
 
 [01:41:34] Caller 20:  
 Aloha from Hawaii.
@@ -3043,7 +3043,7 @@ Sorry about that.
 Sorry.
 
 [02:47:42] Caller 43:  
-You know how the the the handle comes up and then it makes a little angle?
+You know how the handle comes up and then it makes a little angle?
 
 [02:47:46] Art Bell:  
 Yes.

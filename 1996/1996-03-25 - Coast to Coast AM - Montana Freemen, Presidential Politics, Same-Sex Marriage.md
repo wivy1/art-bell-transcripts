@@ -458,7 +458,7 @@ Don't know.
 I mean, everybody to their own. No. Personally, I like to just hold an open mind.
 
 [00:52:52] Caller 7:  
-Yeah, I well, I I I think we don't know half what's going on. So anyway, keep up the good work.
+Yeah, I well, I think we don't know half what's going on. So anyway, keep up the good work.
 
 [00:52:58] Art Bell:  
 Thank you very much. I just hold an open mind on things until I've got proof one way or the other. That's why I allow these topics. I don't I don't trash anything that I'm not sure of. Nor do I support anything that I'm not sure of. 
@@ -850,7 +850,7 @@ Oh God! No, you can go back to the Greeks where homosexuality was perfectly. I'm
 Talking within once again the Judeo type Christian type Judeo
 
 [01:21:44] Caller 15 (Ryan):  
-Christian. I I I believe in Christ and I believe in the Bible.
+Christian. I believe in Christ and I believe in the Bible.
 
 [01:21:49] Art Bell:  
 Call toll free 1-800-618-8255.
@@ -1089,7 +1089,7 @@ One could argue that a homosexual union that would then adopt would provide a ho
 Not at all. Not at all. As a matter of fact, I think it's completely opposite. I think that child is going to grow up a lot more open in a society that is today. We're moving away from the chains and the old religious values. We're moving into a technological society that that is out of people's lives. We'll have our own person if we have to just stay. So
 
 [01:29:38] Art Bell:  
-You you you would say polygamy for good family values?
+You would say polygamy for good family values?
 
 [01:29:41] Caller 17 (Anson):  
 I would say polygamy for it's your own business and nobody gets hurt. I mean, no one literally do what you want to do as long as no one else gets hurt. And polygamy is a situation where no one gets hurt, not even psychologically. So is the same sex marriage. No one is getting hurt there, especially us who are judging it. And there's one thing that all these, you know, people, these all these Christians, so-called, calling in, what the hell ever happened to " Thou shalt not judge"? You know, pull the thorns out of your own. You can believe in God vehemently, love Him vehemently, but don't use Him to hurt others or to defy others' their lives. Let they have. They're here. God trusts them to make their own choices, and He will watch them. Nobody else's business. We should just stay right the heck out of that. Let people live.
@@ -1131,7 +1131,7 @@ Well, you were you were really cranked up there, Anson. All right. Oh, I
 Get
 
 [01:30:49] Art Bell:  
-Going. Hold on a moment. So, Anson is a devout believer in in in the homosexual union and homosexual marriage. Anybody want to take on Anson? We'll be right back. Back to the lines we go, and I believe it's Anson. Is Anson right?
+Going. Hold on a moment. So, Anson is a devout believer in the homosexual union and homosexual marriage. Anybody want to take on Anson? We'll be right back. Back to the lines we go, and I believe it's Anson. Is Anson right?
 
 [01:31:28] Caller 17 (Anson):  
 Yep, that's
@@ -1660,7 +1660,7 @@ You know, it's been funny listening to people who who talk a lot about God, but 
 Well, I thought the last debate was interesting. The man, the man was making the case that Christianity is on its last legs. To survive, he said, it's going to have to embrace all that it does not embrace.
 
 [01:52:03] Caller 20 (Scott):  
-That's right. And and and I, except for a few minutes there at the break, I heard most of everything that that he said. When it comes to communicating, I need to ask your advice on how to do this with a mother of two kids who doesn't believe fathers have any rights. She doesn't believe that if if right now I'm negotiating with her for getting my son for the summer, I don't get my daughter until summer of 97, she left while I was at work. She left Spokane here in the dead of winter back in '94, and it's just every time I call to talk to the kids, it's a fight. Every time I go back there to actually visit them, either for a birthday or for Christmas, I get my daughter for maybe thirty minutes or an hour at a time. Well, yeah, your
+That's right. And I, except for a few minutes there at the break, I heard most of everything that that he said. When it comes to communicating, I need to ask your advice on how to do this with a mother of two kids who doesn't believe fathers have any rights. She doesn't believe that if if right now I'm negotiating with her for getting my son for the summer, I don't get my daughter until summer of 97, she left while I was at work. She left Spokane here in the dead of winter back in '94, and it's just every time I call to talk to the kids, it's a fight. Every time I go back there to actually visit them, either for a birthday or for Christmas, I get my daughter for maybe thirty minutes or an hour at a time. Well, yeah, your
 
 [01:52:56] Art Bell:  
 Redress. Obviously, I could give you things to say to her, but she doesn't sound like she can be reasoned with. So go to court.
@@ -2098,7 +2098,7 @@ Hi, Tim.
 Hi. This homosexuality between and marriage, I don't see that as exclusively just a moral issue, as you said. I think that if the state's going to acknowledge it, that it should be beneficial to the state. I mean, if they're going to be receiving benefits, shouldn't it benefit society?
 
 [02:11:13] Art Bell:  
-Well, in in in what way greater than a heterosexual union or marriage now benefits society?
+Well, in what way greater than a heterosexual union or marriage now benefits society?
 
 [02:11:20] Caller 26 (Tim):  
 Well, for example, I think it's been proven over time that. I
@@ -2385,7 +2385,7 @@ You know, in anything, and and either a male and a male or female and a female c
 In the strictest sense, yes, correct.
 
 [02:25:30] Caller 29 (Mike):  
-Okay and then the other thing I thought was sort of somewhat amusing was they keep saying well I can love anybody I want if I want to love another man or I want you know or if you know another woman wants to love the woman well before you love anyone you have to love yourself and you have to accept yourself and part of accepting yourself is your sexuality and if you have a quality in you that's worth passing to someone else then then you would want if you have that value it would seem to me and I think anybody with any logic that you would find a person of the opposite sex to take whatever those little nuts of of of value that you see in yourself and pass them on in procreation, and and so I I find that when they're saying, well, I can love anybody, it's not. And and here's another thing.
+Okay and then the other thing I thought was sort of somewhat amusing was they keep saying well I can love anybody I want if I want to love another man or I want you know or if you know another woman wants to love the woman well before you love anyone you have to love yourself and you have to accept yourself and part of accepting yourself is your sexuality and if you have a quality in you that's worth passing to someone else then then you would want if you have that value it would seem to me and I think anybody with any logic that you would find a person of the opposite sex to take whatever those little nuts of value that you see in yourself and pass them on in procreation, and and so I I find that when they're saying, well, I can love anybody, it's not. And and here's another thing.
 
 [02:26:22] Art Bell:  
 In what way would such a relationship be different than a heterosexual relationship in which a decision is made not to have any children?

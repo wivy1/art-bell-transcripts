@@ -2332,7 +2332,7 @@ Yeah, that's true. But the principles of this country are not Christian.
 That's right.
 
 [02:35:51] Caller 29 (Raphael):  
-All right. Second point I want to do- I want to make is about the right to to to lie. I don't want nobody to cut my life, no matter what my condition is. All right, so
+All right. Second point I want to do- I want to make is about the right to lie. I don't want nobody to cut my life, no matter what my condition is. All right, so
 
 [02:36:07] Art Bell:  
 Yeah, but maybe you would like to make the decision yourself.

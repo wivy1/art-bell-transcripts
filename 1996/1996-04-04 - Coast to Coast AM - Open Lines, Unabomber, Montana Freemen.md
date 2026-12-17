@@ -131,7 +131,7 @@ Do that.
 So have I.
 
 [00:31:59] Caller 2 (Frank):  
-You know, I mean, I have a little bit of chemistry background, and and and I don't know if if what I'm doing is illegal, but I'm not doing it for illegal purposes.
+You know, I mean, I have a little bit of chemistry background, and I don't know if if what I'm doing is illegal, but I'm not doing it for illegal purposes.
 
 [00:32:08] Art Bell:  
 How many of these people make pipe bombs and then and then construct meticulous notes on how to place them and send them in packages.
@@ -506,7 +506,7 @@ Well, I I think because I appreciate the humor in it that someone thought and th
 It's just it's too much of a slam for you.
 
 [00:51:57] Caller 8 (Lyle):  
-Yeah, that's it. It's such a slam. So I don't know. I I I think they're funny, but I I can understand those people who call.
+Yeah, that's it. It's such a slam. So I don't know. I think they're funny, but I I can understand those people who call.
 
 [00:52:04] Art Bell:  
 I wonder. Do you think that vehicles so equipped, displaying such a symbol, are keyed more or less frequently than other vehicles?
@@ -926,7 +926,7 @@ No, it's true.
 Yeah.
 
 [01:21:43] Art Bell:  
-But but but there is a valid argument, don't you think, to be or at least a controversy to be chewed through, about how fast we move, whether we're going too fast, and and there is a downside to it. I mean, I'm in the middle of it, and I know that.
+But there is a valid argument, don't you think, to be or at least a controversy to be chewed through, about how fast we move, whether we're going too fast, and and there is a downside to it. I mean, I'm in the middle of it, and I know that.
 
 [01:21:57] Caller 14 (Brett):  
 Sure, I think it's evolutionary. You know, we must evolve to adapt to keep up with what's going on, and, um, I think it's just a response to the society and changings of the human body and things like that.

@@ -430,7 +430,7 @@ Was that none of us really all agreed with you on everything, which was kind of 
 Well, if you did, it would be pretty boring.
 
 [00:47:14] Caller 8 (Tim):  
-It really would, and it shows. I think the the overall audience type of feelings they have towards the show that they listen to you not because of your opinion or how that matters to them. They listen to you because of the way you present everything, and the the the regular guy type of attitude with extraordinary talents and an extraordinary condition, which I think you are being able to speak to so many people in a vast audience night after night. It means a lot. And
+It really would, and it shows. I think the the overall audience type of feelings they have towards the show that they listen to you not because of your opinion or how that matters to them. They listen to you because of the way you present everything, and the regular guy type of attitude with extraordinary talents and an extraordinary condition, which I think you are being able to speak to so many people in a vast audience night after night. It means a lot. And
 
 [00:47:52] Art Bell:  
 Well, thank you, and again for the Streisand beautiful picture. I I really thank you.
@@ -1887,7 +1887,7 @@ Yes, oh yes, I know. No, Leonard, you're exactly right. It is.
 I've got another Select-A-Tenna that I've discovered from this one. It's really working. It's the Holy Spirit tells me a lot of things that I need to know, and the Holy Spirit works just like the Select-A-Tenna.
 
 [01:59:11] Art Bell:  
-In other words, you you you tune your Select-A-Tenna to a special part on the dial, and you get the Holy Spirit.
+In other words, you tune your Select-A-Tenna to a special part on the dial, and you get the Holy Spirit.
 
 [01:59:18] Caller 31 (Leonard):  
 Well, I turned the Holy Spirit on on the Bible. Put the Holy Spirit on the Bible, and it explains the Bible.
@@ -2281,7 +2281,7 @@ Huh. He was sincere. He was absolutely sincere, and he says it just can't be rig
 And there are a lot of people like that, Christians,
 
 [02:13:49] Caller 36 (Scott):  
-Right? And and and that's probably due just to a lack of sophistication on some people's part, because there's some good archaeology going on right now where they're discovering things like electromagnetic transmitters and stuff. There are thousands year old, you know, that could that are dating back to a pre-flood civilization. So it's possible. Like if you study the Tower of Babel, I mean, building a towers to the heavens, maybe that was a rocket launcher.
+Right? And that's probably due just to a lack of sophistication on some people's part, because there's some good archaeology going on right now where they're discovering things like electromagnetic transmitters and stuff. There are thousands year old, you know, that could that are dating back to a pre-flood civilization. So it's possible. Like if you study the Tower of Babel, I mean, building a towers to the heavens, maybe that was a rocket launcher.
 
 [02:14:14] Art Bell:  
 Yeah, but again, no matter what, sir, my only point is, and he proved my point, that there are a lot of people who would be very, very, very upset.

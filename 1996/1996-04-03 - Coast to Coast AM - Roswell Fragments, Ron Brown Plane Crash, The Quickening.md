@@ -1140,7 +1140,7 @@ Yeah, it's a men's magazine. It was a quote that I found kind of shocking, and i
 I see,
 
 [01:33:48] Caller 18 (Charles):  
-And it's an all-white group, and they he recommended to them apparently. It's an article about the the group and details in in in the article. You recommended to them that they get a black member for ratings, and they asked him why, and he he said, "Well, it's important to the late night demographic because there's three reasons why why black people is important to late night demographic. The first would be that that that black people have nowhere to go in the in the morning, so they can stay up late watching something like this. The second would be that, that CBS - that CBS is, it's free."
+And it's an all-white group, and they he recommended to them apparently. It's an article about the the group and details in the article. You recommended to them that they get a black member for ratings, and they asked him why, and he he said, "Well, it's important to the late night demographic because there's three reasons why why black people is important to late night demographic. The first would be that black people have nowhere to go in the in the morning, so they can stay up late watching something like this. The second would be that, that CBS - that CBS is, it's free."
 
 [01:34:33] Art Bell:  
 Why isn't that just? Why isn't that just as true of white people?
@@ -1718,7 +1718,7 @@ Well, you know, first off, I just caught some of the comments you were saying ab
 Sure,
 
 [02:11:50] Caller 22 (Mike):  
-I understand it completely. I could not do this job. You know, as a musician, I sell guitars during the day. It's the only job I could find myself doing. I couldn't dig ditches all day because I'd probably just fall into it, and that'd be it, you know. But beyond all that, you know, I just wanted to register one little thing about the the two cops down here that did what they did and all that. Yes. They they they did go way too far. A lot of people are really uptight about down here about all that, and it's I think that you know like you were saying before, at some point, let's wait until the whole thing weighs in and see what the whole thing's about before anybody goes pointing fingers at those you know the two policemen, and it's you know it's just it's a very very touchy subject here. I don't know. It's like, but everyone's like taken to an extreme now. It's like,
+I understand it completely. I could not do this job. You know, as a musician, I sell guitars during the day. It's the only job I could find myself doing. I couldn't dig ditches all day because I'd probably just fall into it, and that'd be it, you know. But beyond all that, you know, I just wanted to register one little thing about the the two cops down here that did what they did and all that. Yes. They did go way too far. A lot of people are really uptight about down here about all that, and it's I think that you know like you were saying before, at some point, let's wait until the whole thing weighs in and see what the whole thing's about before anybody goes pointing fingers at those you know the two policemen, and it's you know it's just it's a very very touchy subject here. I don't know. It's like, but everyone's like taken to an extreme now. It's like,
 
 [02:12:50] Art Bell:  
 Well, it's a lot of things, but I don't think it's racial.
@@ -1925,7 +1925,7 @@ Sure.
 Okay. The the thing is about I heard on the factor earlier tonight, and it got me upset because they said that that they got what they deserve. Well, now all of them, as reported on the TV, are now up to six months allowed to stay in this country until this thing is resolved.
 
 [02:22:12] Art Bell:  
-Well, that's because they are material witnesses in in in in a crime.
+Well, that's because they are material witnesses in a crime.
 
 [02:22:19] Caller 25 (James):  
 Oh, absolutely. But see now, their means have have been met as far as now that they have been they're allowed to have work cards and everything, and so going back to that factor, they they did get what they wanted.
