@@ -398,13 +398,16 @@ It would be a mess because you forget it's not just our government. There's enou
 And it would leak actually pretty soon. I mean, if 2003 is the real date, then it would begin leaking. Which, you know, we have sort of pre-leaks right now, right? But then you'd get big leaks, and then they'd get so big that they'd have to say, Yeah, it's true.
 
 [00:42:08] Ross Mitchell:  
-Kingdom of Nye, this is coast to coast on WPRO weekday mornings at five. The WPRO Morning News has everything you need to start the day on AM six thirty. WPRO.
+From the Kingdom of Nye, this is Coast to Coast on WPRO.
+
+[00:42:13] WPRO Announcer:  
+Weekday mornings at five, the WPRO Morning News has everything you need to start the day on AM 630 WPRO.
 
 [00:42:19] Art Bell:  
 That's the fight song.
 
 [00:42:43] Art Bell:  
-Would you fight, would you go out, stand in the middle of your lawn, and watch that baby come in?
+Would you fight? Or would you go out, stand in the middle of your lawn, and watch that baby come in?
 
 [00:42:50] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -2097,7 +2100,7 @@ Uh huh. Right. All right. Well, listen, I got to go. Thank you. I'm Art Bell fro
 You went away, but I can't make
 
 [02:05:53] Ross Mitchell:  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:27] Art Bell:  
 There'd be a lot of loving going on out there. I can tell you that Planet X approached. If it really did. By the way, Keith has now found the right links. Ones I was looking for under what's new. Be my guest from nineteen ninety nine. The BBC, a planet beyond Pluto. Read that article and the one below that from 1999, ABC News, a tenth planet? Question mark. So, if you want a little mainstream injection of fear with regard to this possibility, and that's all it is, is a possibility, then you might want to read these articles. They're up there now under What's New. Knew he'd get the right ones up there. He did. And I've already had about 2,000 emails since the program began about all this. Yikes! There is an intense, incredible interest in this whole Planet X scenario. Maybe too much interest. Maybe way too much interest. I'm starting to think about this myself. I just downloaded about 2,000 emails. that says an awful lot to me now. God, I, I wonder if it's because I mean this is a totally disproportionate response to the program I'm doing right now. Totally disproportionate, and the only reason that I would imagine that might be so is because a lot of people feel it somewhere. You actually feel it. All right. Once again, for those of you who want to read some mainstream stuff about this, I mean it does all piece together in a somewhat worrisome way. We've got it on the website right now, `artbell.com`, under What's New, two important articles from the year 1999: the BBC's " A Planet Beyond Pluto" and from ABC, an article entitled "A Tenth Planet?" Question mark. Be my guest. First-time caller line, you're on the air. Hello.
