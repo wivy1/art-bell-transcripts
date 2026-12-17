@@ -135,7 +135,7 @@ White, white light, you know, blue-white light.
 Oh my!
 
 [00:12:47] Janice Price:  
-And the trees were just lit up, and it was like they were moving because the shadow was moving. There was something moving above, and the way it was moving, it almost made you dizzy because the trees were just lit up like day, and it was so strange. And I walked over to the other end of our deck that isn't covered, and I asked my son. I said, " Well, what was that?" And he just stood there for about it seemed like a long time. It was probably anywhere from five to eight seconds, and he didn't say anything. And I thought, well, that you know, that was very strange for him, and then he looked at me and he said, " Did you see that?" And he, well, I'll let him explain the rest of the story.
+And the trees were just lit up, and it was like they were moving because the shadow was moving. There was something moving above, and the way it was moving, it almost made you dizzy because the trees were just lit up like day, and it was so strange. And I walked over to the other end of our deck that isn't covered, and I asked my son. I said, "Well, what was that?" And he just stood there for about it seemed like a long time. It was probably anywhere from five to eight seconds, and he didn't say anything. And I thought, well, that you know, that was very strange for him, and then he looked at me and he said, "Did you see that?" And he, well, I'll let him explain the rest of the story.
 
 [00:13:41] Art Bell:  
 All right, and your son's name is?
@@ -969,7 +969,7 @@ Hi there.
 Yep. All right. You also have discovered a comet, right?
 
 [00:58:47] Roy A. Tucker:  
-Yeah, that's right. It's a kind of an interesting story. We have a monsoon season here during the summers, just getting started now, as a matter of fact, and observing basically comes to an end for about two or three months. And September of last year, September 13th, was the very first night after the end of the monsoon season, and the very first sequence of observations I made that evening revealed a fuzzy moving object, and I thought, " Oh boy, it looks like a comet." And basically, needed to check first of all to see if it was a known object. I checked the list of comets that were observable at that time; didn't show up on the list. So I figured, " Looks like I've got something here." Sent off an email message to the Minor Planet Center and reported it. And found the next day that looks like I'd found myself a comet.
+Yeah, that's right. It's a kind of an interesting story. We have a monsoon season here during the summers, just getting started now, as a matter of fact, and observing basically comes to an end for about two or three months. And September of last year, September 13th, was the very first night after the end of the monsoon season, and the very first sequence of observations I made that evening revealed a fuzzy moving object, and I thought, "Oh boy, it looks like a comet." And basically, needed to check first of all to see if it was a known object. I checked the list of comets that were observable at that time; didn't show up on the list. So I figured, "Looks like I've got something here." Sent off an email message to the Minor Planet Center and reported it. And found the next day that looks like I'd found myself a comet.
 
 [00:59:40] Art Bell:  
 Wow!
@@ -1014,7 +1014,7 @@ We do.
 Yes, indeed. Well, usually there are some stories from the early days of asteroid discoveries. For example, there is a numbered object, 719 Albert, which was discovered, as I recall, back in 1911, and at that time it was pretty easy to get an asteroid numbered, and so they went ahead and numbered this thing after only a short series of observations. But it was lost. Nowadays, the procedure for getting objects numbered is much, much tighter. So before an object is officially numbered, it has to be observed for many years, and the orbit has to be known quite precisely. The way it works: when an object is first discovered, you have to get two nights of observations of it, and it is given then a provisional designation by the Minor Planet Center, and that provisional designation is used until the object finally becomes numbered.
 
 [01:02:25] Art Bell:  
-I see. Well, listen, Paul. You know, Roy, I've been doing this show now for oh boy, going on 14 years or something, and so I've been reading stories about asteroids for all that time from the Associated Press, UPI, wherever, whatever news service we had at the time, and I can't tell you how many times I've read stories. I know from the Associated Press, for example, that will begin by saying, " Yesterday, the Earth had a surprisingly very close call."
+I see. Well, listen, Paul. You know, Roy, I've been doing this show now for oh boy, going on 14 years or something, and so I've been reading stories about asteroids for all that time from the Associated Press, UPI, wherever, whatever news service we had at the time, and I can't tell you how many times I've read stories. I know from the Associated Press, for example, that will begin by saying, "Yesterday, the Earth had a surprisingly very close call."
 
 [01:03:02] Roy A. Tucker:  
 Yep.
@@ -1302,7 +1302,7 @@ Well, I guess I'm asking, would the public likely be told right away? And here's
 Yeah, there have been three instances in recent times. There was the 1997 XF11 affair, which was really the first time the alarm bell was rung, and then this year they recognized 1999 AN10, and then just about a month or two ago, 1998 OX4. I guess it is. These are objects that you know could pose serious risk. In fact, 1998 OX4. No, I'm sorry, it's 1999, or AN10 is the one that's supposed to be especially in the vicinity of the Earth for something like 600 years and could pose a risk all during that time. And the orbit is sort of chaotic. You can't really tell into the indefinite future exactly what it's going to do.
 
 [01:25:24] Art Bell:  
-Well, we got one report that said very possibly a collision. And 24 hours later, they changed that and said, " No, no, no, no, no collision." Remember?
+Well, we got one report that said very possibly a collision. And 24 hours later, they changed that and said, "No, no, no, no, no collision." Remember?
 
 [01:25:36] Roy A. Tucker:  
 That was, I think, 1997 XF11, the first one. Yeah, that initially it looked like there was a minute, but compared to the usual risk, a significant risk of possible impact, like 30 years away.
@@ -1458,7 +1458,7 @@ Got a 100-foot tower outside now. I'm into it big time, and I prepared myself, R
 Yep.
 
 [01:37:49] Art Bell:  
-Mm-hmm. You know, I could finally afford it, so I got the equipment and the antennas I wanted. I said, " By God, this time I'm going to be ready."
+Mm-hmm. You know, I could finally afford it, so I got the equipment and the antennas I wanted. I said, "By God, this time I'm going to be ready."
 
 [01:37:55] Roy A. Tucker:  
 Yeah.
@@ -1692,7 +1692,7 @@ If that were to occur. I do understand. All right, stay right there. Yes, the re
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:57:53] Art Bell:  
-And we have with us a man, Roy A. Tucker, who has discovered quite a number of near-Earth asteroids as well as a comet. Plus, he's a ham operator too. He's really interesting. We're discussing comets, asteroids, the sun, and things generally planetary. And here we go. Let me read this to you. This is breaking news. This is Drudge tonight, and it says, " Subject: Alert. Freak clouds over Colorado. Drudge Report, Thursday, June 24th. Freak rare cloud with possible warning seen over Colorado. High-flying clouds of ice crystals were spotted in the skies over Colorado Tuesday night, for the first time they've ever been seen this close to the equator. The cloud clusters are common closer to both poles of the Earth during the summer, but never have they been spotted in the U.S. south of North Dakota, at best." Now, the spokesman, a professor at the University of Colorado's Laboratory for Atmospheric and Space Physics, tells Friday's Denver Rocky Mountain News, a very mainstream paper, quote, " This could be a signal that something is happening to our upper atmosphere." End quote. What do you make out of that, Roy?
+And we have with us a man, Roy A. Tucker, who has discovered quite a number of near-Earth asteroids as well as a comet. Plus, he's a ham operator too. He's really interesting. We're discussing comets, asteroids, the sun, and things generally planetary. And here we go. Let me read this to you. This is breaking news. This is Drudge tonight, and it says, "Subject: Alert. Freak clouds over Colorado. Drudge Report, Thursday, June 24th. Freak rare cloud with possible warning seen over Colorado. High-flying clouds of ice crystals were spotted in the skies over Colorado Tuesday night, for the first time they've ever been seen this close to the equator. The cloud clusters are common closer to both poles of the Earth during the summer, but never have they been spotted in the U.S. south of North Dakota, at best." Now, the spokesman, a professor at the University of Colorado's Laboratory for Atmospheric and Space Physics, tells Friday's Denver Rocky Mountain News, a very mainstream paper, quote, "This could be a signal that something is happening to our upper atmosphere." End quote. What do you make out of that, Roy?
 
 [01:59:18] Roy A. Tucker:  
 Well, let's see. I've not looked at the report myself. I can only speculate about what kind of clouds they may be referring to. There are, of course, ice crystal clouds, you know, cirrus clouds, but these are, you know, at an altitude perhaps 20,000 feet or so. I'm wondering if perhaps they're referring to what are called noctilucent clouds. These are clouds which are generally seen at high latitudes. For example, you can see them in Scandinavia, Alaska, and such. And these are extraordinary clouds because they're actually at an altitude of about 85 kilometers in the atmosphere, far above what you would consider the troposphere. It's near the top of what we would call the mesosphere in Earth's atmosphere.
@@ -1704,7 +1704,7 @@ Right.
 And to see water vapor at that altitude would be indeed quite remarkable, especially at the latitude of Colorado. I can only speculate that it may have something to do with the solar cycle somehow changing the dissociation of water vapor into hydrogen and oxygen, or something like that. Not having seen the report, though, that's about as much as I could speculate, I'd say.
 
 [02:00:30] Art Bell:  
-Interesting. And then I've got this little item from the Electronic Telegraph entitled " Hidden Asteroids Could Hit Us Without Warning."
+Interesting. And then I've got this little item from the Electronic Telegraph entitled "Hidden Asteroids Could Hit Us Without Warning."
 
 [02:00:40] Roy A. Tucker:  
 Oh yeah.
@@ -1989,7 +1989,7 @@ We're talking about tsunamis and such.
 Oh, in the ocean.
 
 [02:17:02] Roy A. Tucker:  
-Yeah, and it was quite a remarkable footage. They'd set up some sort of a ship, anchored a ship there, and then some distance beyond the ship, they set off this device. And the first thing you saw was just this huge mass of seawater just heading straight up, and it was just this boiling mass. And you sort of wondered, " Gee, what's going on here?" And then you realize that there's the ship suddenly disappears because this enormous wave, over 100 feet high, is washed over it. And the folks that are photographing this event are on an island some miles away. And when the third wave washes up the beach, they have to climb up the trees because this tidal wave that had been created just totally washed over the island.
+Yeah, and it was quite a remarkable footage. They'd set up some sort of a ship, anchored a ship there, and then some distance beyond the ship, they set off this device. And the first thing you saw was just this huge mass of seawater just heading straight up, and it was just this boiling mass. And you sort of wondered, "Gee, what's going on here?" And then you realize that there's the ship suddenly disappears because this enormous wave, over 100 feet high, is washed over it. And the folks that are photographing this event are on an island some miles away. And when the third wave washes up the beach, they have to climb up the trees because this tidal wave that had been created just totally washed over the island.
 
 [02:17:49] Art Bell:  
 No, I never heard about that before.
@@ -2205,7 +2205,7 @@ How you doing? I'm a little tardy to the party this evening, so I have a topic o
 It's all right.
 
 [02:25:42] Caller 5 (John):  
-One concerns a gentleman you had on a few months back, a Roman Catholic priest, in fact, who predicted that on June 30th, less than a week away, we were slated for the big smacker. I haven't heard much about it since then. Once or twice has been referred to. The other question would revolve around Mr. Graham Hancock's book, " The Mars Mystery," whether or not Mr. Tucker is in fact acquainted with that, and if he has any comments about the sun porpoising in its orbit around the galaxy and heading into a denser area of stuff in space.
+One concerns a gentleman you had on a few months back, a Roman Catholic priest, in fact, who predicted that on June 30th, less than a week away, we were slated for the big smacker. I haven't heard much about it since then. Once or twice has been referred to. The other question would revolve around Mr. Graham Hancock's book, "The Mars Mystery," whether or not Mr. Tucker is in fact acquainted with that, and if he has any comments about the sun porpoising in its orbit around the galaxy and heading into a denser area of stuff in space.
 
 [02:26:20] Art Bell:  
 Well, that's a lot of questions. The first one,
@@ -2289,7 +2289,7 @@ And by the time I looked up, it was just fading away. It was just sort of a gree
 Yes.
 
 [02:32:03] Roy A. Tucker:  
-But I will say, this thought fleetingly went through my mind: " Is this it?" It was a little scary there for just a moment. And you have to ask yourself: How lucky do you feel in the long run? Imagine the consequences to humanity if-
+But I will say, this thought fleetingly went through my mind: "Is this it?" It was a little scary there for just a moment. And you have to ask yourself: How lucky do you feel in the long run? Imagine the consequences to humanity if-
 
 [02:32:22] Art Bell:  
 If it should happen.
@@ -2664,10 +2664,10 @@ Any comments?
 Oh, yeah, it's just- yeah, basically the flight controllers apparently goofed and let the thing get out of control and lost contact with it.
 
 [03:00:54] Art Bell:  
-Yeah, the joke running around was, " Oh my God, they've killed SOHO."
+Yeah, the joke running around was, "Oh my God, they've killed SOHO."
 
 [03:00:58] Roy A. Tucker:  
-Well, I'm sort of reminded of the Chernobyl disaster some years ago. Sometime afterwards, some Russian official was describing to a roomful of reporters what had happened, and basically told them that the engineers had conducted a poorly planned and unauthorized experiment, and things had gotten out of hand. And one of the reporters asked, " Oh, what happened to those engineers?" And the Russian official kind of chuckled. "Oh, I am not a specialist in that field."
+Well, I'm sort of reminded of the Chernobyl disaster some years ago. Sometime afterwards, some Russian official was describing to a roomful of reporters what had happened, and basically told them that the engineers had conducted a poorly planned and unauthorized experiment, and things had gotten out of hand. And one of the reporters asked, "Oh, what happened to those engineers?" And the Russian official kind of chuckled. "Oh, I am not a specialist in that field."
 
 [03:01:37] Art Bell:  
 But nobody's seen them around since.

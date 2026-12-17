@@ -83,7 +83,7 @@ Well, if and the reason I believe, and this is the question I pose: Why is it th
 I'm more interested in your answer.
 
 [00:11:49] Gregg Braden:  
-What I believe I'm seeing both sides of the story, and what I'm seeing is there are many more people that are ready, and a handful of people it appears that are reluctant. And even in the power structures, I'm seeing a lot of disagreement within the power structures. In the past, that have said we're not ready, and now there are some that say, " Well, maybe this is the time if we're ever going to do it."
+What I believe I'm seeing both sides of the story, and what I'm seeing is there are many more people that are ready, and a handful of people it appears that are reluctant. And even in the power structures, I'm seeing a lot of disagreement within the power structures. In the past, that have said we're not ready, and now there are some that say, "Well, maybe this is the time if we're ever going to do it."
 
 [00:12:13] Art Bell:  
 Maybe let me give you an example of why I feel the way I do, and I want you to jump in, and you just jump all over me anytime you want to. All right, I get mail by bins. I get bins of mail at a time. Every time we go to the post office, we have bins of mail, thousands and thousands of letters, and about 20% of those letters, Gregg, are from devout Christians,
@@ -302,7 +302,7 @@ Was that an accurate quote?
 It was not accurate. We were just there. We came home in December, and to the best of my knowledge, when we left, it had not been opened. Although I believe we're very close.
 
 [00:25:55] Art Bell:  
-I am answering as Zahi would. I didn't say that was necessarily what I believed. Zahi would say no, and then I asked him another question. I've got it on videotape when I was there. I said, Doctor Hawass, what evidence is there that at one time this may have been Atlantis? And his answer, in good, strong Egyptian-accented voice, was, " Art, never one drop of sand has ever indicated Atlantis was anywhere near here."
+I am answering as Zahi would. I didn't say that was necessarily what I believed. Zahi would say no, and then I asked him another question. I've got it on videotape when I was there. I said, Doctor Hawass, what evidence is there that at one time this may have been Atlantis? And his answer, in good, strong Egyptian-accented voice, was, "Art, never one drop of sand has ever indicated Atlantis was anywhere near here."
 
 [00:26:28] Gregg Braden:  
 You know, Art, this ties back to the first question you asked me when we came on almost an hour ago. If we were to confirm this face on Mars, which by some estimates is being dated at over fifty thousand years old, which incidentally is the same age that the Hall of Records, the continuous record of human history, over fifty thousand years. Or if,
@@ -395,7 +395,7 @@ The first thing I asked myself was, " Why me? Of all people, with my background,
 Yes.
 
 [00:33:32] Gregg Braden:  
-Why did I find myself in that project? And I think that's exactly why. Because I had such a, at that time, such a charge on, such a judgment about that kind of technology. I had just read a book by Carl Sagan called " The Cold and the Dark,"
+Why did I find myself in that project? And I think that's exactly why. Because I had such a, at that time, such a charge on, such a judgment about that kind of technology. I had just read a book by Carl Sagan called "The Cold and the Dark,"
 
 [00:33:47] Art Bell:  
 Yes.
@@ -419,7 +419,7 @@ Space shuttle.
 That was a joke.
 
 [00:34:24] Gregg Braden:  
-I know it was. I should have taken a minute to laugh. It was. It was a really very difficult time in my life, and when the when my assignment came down, you know, I thought I'd be on the space shuttle or something like that, and they said, " Well, you know, you'll write software in support of the Peacekeeper."
+I know it was. I should have taken a minute to laugh. It was. It was a really very difficult time in my life, and when the when my assignment came down, you know, I thought I'd be on the space shuttle or something like that, and they said, "Well, you know, you'll write software in support of the Peacekeeper."
 
 [00:34:40] Art Bell:  
 Yeah, Peacekeeper.
@@ -437,7 +437,7 @@ And I had to work through that. I had many sleepless nights.
 That's what I was asking.
 
 [00:34:54] Gregg Braden:  
-Sure, many sleepless nights. My wife at that time would see me wake up in bed sweating at night because I said, " Why in the world am I doing this?" And what I came to understand, and many listeners already know this, the technology in and of itself isn't good or bad. It's how it's applied. And at that time, Art, I'm not saying that.
+Sure, many sleepless nights. My wife at that time would see me wake up in bed sweating at night because I said, "Why in the world am I doing this?" And what I came to understand, and many listeners already know this, the technology in and of itself isn't good or bad. It's how it's applied. And at that time, Art, I'm not saying that.
 
 [00:35:15] Art Bell:  
 Wait a minute now. Does that statement really apply to the MX? In other words, I can't think of any more negative side of nuclear technology than we could discuss than the MX or the SS-18 or 20 or you know on the other side or whatever nuclear missiles that if used would. Well, you tell me.
@@ -545,7 +545,7 @@ The example I- well, I had two examples when I was working in oil and gas, and a
 Yes.
 
 [00:41:57] Gregg Braden:  
-When they saw them as threatening to what they had at that time. Yes, that's when we ran into the problems. And when we went in with them and said, " Look, this is a possibility. Let's work together to develop this and implement this the way it makes sense," it was received in a much different vein. And those programs are continuing today. And I believe that this
+When they saw them as threatening to what they had at that time. Yes, that's when we ran into the problems. And when we went in with them and said, "Look, this is a possibility. Let's work together to develop this and implement this the way it makes sense," it was received in a much different vein. And those programs are continuing today. And I believe that this
 
 [00:42:23] Art Bell:  
 What would be some examples, Gregg?
@@ -635,7 +635,7 @@ What I'm saying is, when that kind of information is taken into an existing powe
 Well, the fact of the matter is, Gregg, looking around America and the Third World, and I've done a lot of travel in the Third World. Believe me, you know what they're doing. They're burning coal. They're burning oil. They're burning fossil fuels, and I think they're going to keep doing it for another 45 years, which is about when we're going to run out.
 
 [00:46:24] Gregg Braden:  
-Well, they know they can't do it that long, and that's why I don't think it'll happen for that long. But the same, the concept that we're applying here that's the same thing with history. If you go barging into the power structures and say, " Look, your history is going out the window. This is the history we're going to use from this point forward." We've just gotten nowhere. We've done that before, and we've seen that. Now, I think we have the opportunity to say to Zahi Hawass, for example, it's a perfect example. We were just in Egypt, Art, and we saw this. The Egyptians, some of them don't care about any of this. They could care less.
+Well, they know they can't do it that long, and that's why I don't think it'll happen for that long. But the same, the concept that we're applying here that's the same thing with history. If you go barging into the power structures and say, "Look, your history is going out the window. This is the history we're going to use from this point forward." We've just gotten nowhere. We've done that before, and we've seen that. Now, I think we have the opportunity to say to Zahi Hawass, for example, it's a perfect example. We were just in Egypt, Art, and we saw this. The Egyptians, some of them don't care about any of this. They could care less.
 
 [00:47:01] Art Bell:  
 Oh, I know.
@@ -647,7 +647,7 @@ Some of them are genuinely interested, and they're really frightened by what thi
 It would very much disturb Egyptian history and belief systems, and they would be a fine first example.
 
 [00:47:19] Gregg Braden:  
-Certainly. So, so what I'm saying, what I've found is that when we go and work with these people and say, " Look, you don't have all the information. We don't have all the information. Let's work together. Get all the facts. And from those facts, let's move forward and see what makes sense." That's much different than going in and saying your story doesn't work anymore. We're going to toss it out the window and we're going to implement this new history. When we were there, I was in Egypt in let's see, it was December of '96, and one of the most mysterious, and by some estimates, John West certainly believes it's one of the oldest sites outside of Giza is about 90 miles west of Luxor, a little village of Abydos, and that's where we find the Seti the First temple that's built on top of something even older that's called the Osireion,
+Certainly. So, so what I'm saying, what I've found is that when we go and work with these people and say, "Look, you don't have all the information. We don't have all the information. Let's work together. Get all the facts. And from those facts, let's move forward and see what makes sense." That's much different than going in and saying your story doesn't work anymore. We're going to toss it out the window and we're going to implement this new history. When we were there, I was in Egypt in let's see, it was December of '96, and one of the most mysterious, and by some estimates, John West certainly believes it's one of the oldest sites outside of Giza is about 90 miles west of Luxor, a little village of Abydos, and that's where we find the Seti the First temple that's built on top of something even older that's called the Osireion,
 
 [00:48:14] Art Bell:  
 Yes.
@@ -659,19 +659,19 @@ The Temple of Osiris, very non-Egyptian. You may have seen it when you were ther
 I did not, but I know of it.
 
 [00:48:21] Gregg Braden:  
-Well, when we were there, it's been off limits intermittently. Depends on the political situation, things like that. We were there in '96. There was an archaeologist who was there. There's no no dates, no hieroglyphics. This it's never really been dated. We know that there's a another temple on top that's dated at 2800 BC, so this one has to predate that, and there wasn't supposed to be anything happening there, certainly on that magnitude. And what the archaeologist was doing, he was saying, " Okay, let's look at empirical dating methods, assuming the Nile River floods once a year, which it has throughout recorded human history."
+Well, when we were there, it's been off limits intermittently. Depends on the political situation, things like that. We were there in '96. There was an archaeologist who was there. There's no no dates, no hieroglyphics. This it's never really been dated. We know that there's a another temple on top that's dated at 2800 BC, so this one has to predate that, and there wasn't supposed to be anything happening there, certainly on that magnitude. And what the archaeologist was doing, he was saying, "Okay, let's look at empirical dating methods, assuming the Nile River floods once a year, which it has throughout recorded human history."
 
 [00:49:03] Art Bell:  
 Right.
 
 [00:49:04] Gregg Braden:  
-He said, " Let's count the number of layers of silt on top of this." And he said, even if there were times in history where the Nile flooded twice a year, we'd be off by fifty percent. We'd still have some idea of what we're talking about. Well, when we were there in '96, they counted our twenty-two thousand layers of Nile silt on top of this temple. So if we assume one per year, one Nile flood per year, we're talking about twenty-two thousand years. If they're off by fifty percent, it's still eleven thousand years. And that kind of data, the Egyptian archaeologists, they have to look at that.
+He said, "Let's count the number of layers of silt on top of this." And he said, even if there were times in history where the Nile flooded twice a year, we'd be off by fifty percent. We'd still have some idea of what we're talking about. Well, when we were there in '96, they counted our twenty-two thousand layers of Nile silt on top of this temple. So if we assume one per year, one Nile flood per year, we're talking about twenty-two thousand years. If they're off by fifty percent, it's still eleven thousand years. And that kind of data, the Egyptian archaeologists, they have to look at that.
 
 [00:49:42] Art Bell:  
 I believe, Gregg, that it that in fact there were prior high, technologically achieving civilizations on Earth that may have come and gone many times. I believe that almost without question.
 
 [00:49:59] Gregg Braden:  
-I believe that as well, Art, and that's precisely where the rest of our conversation tonight is going to lead to. Because up until seventeen hundred years ago, we knew pretty much what they knew. We understood fundamental key relationships between ourselves, our world, the way that we function within our world, and when those left, when they were taken out of our texts 1,700 years ago, we developed a science, a mathematics, a technology that it's the best we could do with what we had, and it's based on incomplete information. Now, even though those texts were taken from us, as we're going back into the great libraries in Lhasa and Tibet, for example, or through the Nag Hammadi Library, or the Dead Sea Scrolls, or the Gnostic traditions, or wherever the in Ethiopia, the translations in Ethiopia, wherever they're coming from, they're telling us about they're reminding us of what I think many people always felt inside-that's just what you're saying, Art-that that our history predates what our texts are saying to us, and that we lived our lives much differently then than we do now. The reason this is important is because I know you've had many guests on your show, and I certainly have people that come to my conferences and my seminars, and they're saying, " Well, Gregg, what about the breakdown of the ozone layer and high-frequency ultraviolet light?"
+I believe that as well, Art, and that's precisely where the rest of our conversation tonight is going to lead to. Because up until seventeen hundred years ago, we knew pretty much what they knew. We understood fundamental key relationships between ourselves, our world, the way that we function within our world, and when those left, when they were taken out of our texts 1,700 years ago, we developed a science, a mathematics, a technology that it's the best we could do with what we had, and it's based on incomplete information. Now, even though those texts were taken from us, as we're going back into the great libraries in Lhasa and Tibet, for example, or through the Nag Hammadi Library, or the Dead Sea Scrolls, or the Gnostic traditions, or wherever the in Ethiopia, the translations in Ethiopia, wherever they're coming from, they're telling us about they're reminding us of what I think many people always felt inside-that's just what you're saying, Art-that that our history predates what our texts are saying to us, and that we lived our lives much differently then than we do now. The reason this is important is because I know you've had many guests on your show, and I certainly have people that come to my conferences and my seminars, and they're saying, "Well, Gregg, what about the breakdown of the ozone layer and high-frequency ultraviolet light?"
 
 [00:51:26] Art Bell:  
 Just before we're going to get to specifics, but just before we delve into that, Gregg, you must know of Professor Michio Kaku.
@@ -1072,7 +1072,7 @@ I would agree. I'm seeing that on many different levels, Art, and you know, agai
 You see them all in a larger context.
 
 [01:20:54] Gregg Braden:  
-Yes, there's another perspective that says, look at this time in history, and what gives us that context, Art, is the continuity of the ancient traditions that apparently were so clear of what we were about to move into now. Apparently, because we have done this before to varying degrees, and this ties back into our earlier conversation. They said, " Sure, your Earth is going to change, and you're going to see that your body will change." And they left us, what I believe as a scientist and a researcher, I say this in all sincerity. They left us a technology that allows us to transcend these great changes and carry forward fully enabled, fully empowered, perhaps more than we had ever been as humans in recorded human history.
+Yes, there's another perspective that says, look at this time in history, and what gives us that context, Art, is the continuity of the ancient traditions that apparently were so clear of what we were about to move into now. Apparently, because we have done this before to varying degrees, and this ties back into our earlier conversation. They said, "Sure, your Earth is going to change, and you're going to see that your body will change." And they left us, what I believe as a scientist and a researcher, I say this in all sincerity. They left us a technology that allows us to transcend these great changes and carry forward fully enabled, fully empowered, perhaps more than we had ever been as humans in recorded human history.
 
 [01:21:49] Art Bell:  
 All right, that's exciting.
@@ -1084,7 +1084,7 @@ That's exciting.
 It is exciting, it's true. One of your main, I think, proof points is you claim new patterns of human DNA triggering spontaneous healings of incurable conditions. Now, let's leave AIDS alone because we're going to end up probably arguing about soups and so forth. Can we, in any way, scientifically document per capita more spontaneous healings, whether we're talking about cancer or whatever, today than ten, twenty, thirty, forty, fifty years ago? I mean, I could quote you some pretty worrisome stats. For example, with regard to men in America, since World War, the end of World War II, there is a three hundred percent increase in non-smoking related cancer. So I'm wondering, with regard to spontaneous remission, can we in any way document an increase per capita in the last fifty or even hundred years?
 
 [01:22:58] Gregg Braden:  
-Let me answer that in two ways. Art, I think the studies researchers are just now seeing a reason to even carry out these studies, and that's why they're so new. 1995, '96. I believe that we've always had that capability, and the second part of your question, the answer to that is where we're going with this. You said, " Well, what's the difference between you know prostitutes in Africa that that seem to be you know HIV cases on the rise, and what we're seeing in other places?" And that was where just the top of the hour I tied back into the studies that were showing that the belief systems, which is a really nebulous area to get into, the belief systems of the individuals appear to be linked to their ability to enable these codes. And I say that it appears to be nebulous until 1995 and 96 when we began seeing studies come out of Stanford University, the Institute of HeartMath, for example, in Northern California, Stanford University, around in that area, that we're actually viewing our bodies as biological oscillators, and showing how our choice in thought, feeling, and emotion either tune or detune those oscillators in our bodies, and they even carried that into a study, 1995. It was a really interesting study that was published in the Journal of Advancement in Medicine. It's the first study that I saw, and there may be others out there. 1995 is the first one that I saw that actually linked emotion with our immune system, and what they did on this study, there's an antibody.
+Let me answer that in two ways. Art, I think the studies researchers are just now seeing a reason to even carry out these studies, and that's why they're so new. 1995, '96. I believe that we've always had that capability, and the second part of your question, the answer to that is where we're going with this. You said, "Well, what's the difference between you know prostitutes in Africa that that seem to be you know HIV cases on the rise, and what we're seeing in other places?" And that was where just the top of the hour I tied back into the studies that were showing that the belief systems, which is a really nebulous area to get into, the belief systems of the individuals appear to be linked to their ability to enable these codes. And I say that it appears to be nebulous until 1995 and 96 when we began seeing studies come out of Stanford University, the Institute of HeartMath, for example, in Northern California, Stanford University, around in that area, that we're actually viewing our bodies as biological oscillators, and showing how our choice in thought, feeling, and emotion either tune or detune those oscillators in our bodies, and they even carried that into a study, 1995. It was a really interesting study that was published in the Journal of Advancement in Medicine. It's the first study that I saw, and there may be others out there. 1995 is the first one that I saw that actually linked emotion with our immune system, and what they did on this study, there's an antibody.
 
 [01:24:49] Art Bell:  
 Oh, I believe it. The mind-body connection. I think we don't need to have any. Okay. I mean, look, your attitude about living or conquering a cancer or whatever it is that you're facing is critical. Most irregular physicians these days have come to recognize that the importance of that. There's no question about it.
@@ -1450,7 +1450,7 @@ Oh, Gregg, neither one of us are in dispute with that.
 Yeah.
 
 [01:49:45] Caller 2 (Nancy):  
-Don't want to see it though, Gregg, because they make you. They will not allow you to open. Okay. I said. I said to my brother-in-law, who's a pastor, not a year ago, that I had just seen a wonderful program on the Dalai Lama, and his instant remark was, " There's a man that's going straight to hell," and I was horrified. Now, how do you deal with that mindset? Because they will not read any books about Tibetan Buddhists. They won't read about Native Americans. They think are all Satanists.
+Don't want to see it though, Gregg, because they make you. They will not allow you to open. Okay. I said. I said to my brother-in-law, who's a pastor, not a year ago, that I had just seen a wonderful program on the Dalai Lama, and his instant remark was, "There's a man that's going straight to hell," and I was horrified. Now, how do you deal with that mindset? Because they will not read any books about Tibetan Buddhists. They won't read about Native Americans. They think are all Satanists.
 
 [01:50:17] Art Bell:  
 Yeah, right.
@@ -1942,7 +1942,7 @@ If that were the case, Art, and what I see is an overwhelming support. I have th
 In my case, as I've listened to you, Gregg, I cannot embrace all that you say is so, but on the other hand, I absolutely don't reject it as a definite possibility.
 
 [02:21:46] Gregg Braden:  
-You know what I think will happen? It'll be kind of like when I was looking for Jeep Cherokees years ago. I went and looked at them a lot, and I started seeing them everywhere. Now that I've laid out these possibilities, I think you'll have guests on your show, and you'll say, " Well, you know, Gregg Braden just said something about that the other night," and you'll it'll because now you all of us we have a new context, and within that context, you'll hear information that some may support it, some may not, and I think you'll hear more and more. Where you'll find room for these kind this kind of thinking and these kinds of possibilities in the paradigm that you entertain in your life. And we're all. I'll just emphasize this: we're all learning. This is new for all of us, and we're always getting updated information.
+You know what I think will happen? It'll be kind of like when I was looking for Jeep Cherokees years ago. I went and looked at them a lot, and I started seeing them everywhere. Now that I've laid out these possibilities, I think you'll have guests on your show, and you'll say, "Well, you know, Gregg Braden just said something about that the other night," and you'll it'll because now you all of us we have a new context, and within that context, you'll hear information that some may support it, some may not, and I think you'll hear more and more. Where you'll find room for these kind this kind of thinking and these kinds of possibilities in the paradigm that you entertain in your life. And we're all. I'll just emphasize this: we're all learning. This is new for all of us, and we're always getting updated information.
 
 [02:22:34] Art Bell:  
 Okay, here's a whopper for you, Gregg.

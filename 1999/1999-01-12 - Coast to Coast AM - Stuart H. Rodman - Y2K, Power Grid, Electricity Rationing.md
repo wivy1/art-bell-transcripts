@@ -58,13 +58,13 @@ So I called up PSE&G and I said to them exactly what she said.
 Yes.
 
 [00:14:29] Caller 1 (Kathy):  
-And she says, " Oh, she's absolutely right. You see, the only thing we have gone into computer is the way we let you pay your bills and the way we send your bills out."
+And she says, "Oh, she's absolutely right. You see, the only thing we have gone into computer is the way we let you pay your bills and the way we send your bills out."
 
 [00:14:38] Art Bell:  
 Uh huh.
 
 [00:14:39] Caller 1 (Kathy):  
-The bills. And I said, " Oh, good. That means when the computers misread 2000 for 1900, I will be getting bills like they did in 1900. In other words, my $200 electric bill will read $5." And she says, " Oh, no, no, no, no. It won't do that. No, we hope not."
+The bills. And I said, "Oh, good. That means when the computers misread 2000 for 1900, I will be getting bills like they did in 1900. In other words, my $200 electric bill will read $5." And she says, "Oh, no, no, no, no. It won't do that. No, we hope not."
 
 [00:14:59] Art Bell:  
 Well, I'll tell you one thing. If that does happen, Kathy,
@@ -163,7 +163,7 @@ I was the first one, as far as I know, in America to break the story.
 Right?
 
 [00:16:44] Art Bell:  
-I had him on the show last Friday night, and then the story broke. San Francisco Chronicle had it on Saturday front page, entitled " Silicon Wizard Quits Over UFO Views," and now Joe has a taste. I'm sorry to say, of what the American media does to people, and he's right. You know, he said the only redeeming value out there is broadcast media. In other words, he can come on a show like mine and tell truth, and get the word out to those who are reading the you know the trash.
+I had him on the show last Friday night, and then the story broke. San Francisco Chronicle had it on Saturday front page, entitled "Silicon Wizard Quits Over UFO Views," and now Joe has a taste. I'm sorry to say, of what the American media does to people, and he's right. You know, he said the only redeeming value out there is broadcast media. In other words, he can come on a show like mine and tell truth, and get the word out to those who are reading the you know the trash.
 
 [00:17:21] Caller 1 (Kathy):  
 Well, I don't think it's trash. I tell you, I'm
@@ -644,19 +644,19 @@ Because it was nine months between, you know.
 I see.
 
 [00:35:01] Caller 5 (Carol):  
-Anyway, I said to her, " Three months you've been having trouble with your phone lines," and she said, " Yes, in fact, I'm surprised you got through today." And I said, " We aren't having a little Y2 K problem already, are we?"
+Anyway, I said to her, "Three months you've been having trouble with your phone lines," and she said, "Yes, in fact, I'm surprised you got through today." And I said, "We aren't having a little Y2 K problem already, are we?"
 
 [00:35:18] Art Bell:  
 And?
 
 [00:35:19] Caller 5 (Carol):  
-And she said, " Ah, how did you know about that?"
+And she said, "Ah, how did you know about that?"
 
 [00:35:22] Art Bell:  
 Yeah.
 
 [00:35:23] Caller 5 (Carol):  
-I said, " I listened to Art Bell."
+I said, "I listened to Art Bell."
 
 [00:35:24] Art Bell:  
 You're kidding.
@@ -665,7 +665,7 @@ You're kidding.
 I am not.
 
 [00:35:26] Art Bell:  
-She honestly said, " How did you know about that?"
+She honestly said, "How did you know about that?"
 
 [00:35:28] Caller 5 (Carol):  
 Yes, she did.
@@ -683,7 +683,7 @@ All right. Thanks.
 Okay, thank you.
 
 [00:35:39] Art Bell:  
-See you later. Yeah. Doesn't that make you feel all warm inside? You ask if it's Y2K. She says, " How did you know about that?" I wish I knew the truth about Y2K. I wish I knew the truth, and I really don't. I'm seeing stories on both sides, big time. Anyway, if you stick around, that is what we're going to talk about. Stuart H. Rodman is my guest, and he's going to be talking about the power grid. Now, that should be close to the hearts of all of you out there. You know, the power grid. Any idea what it's like to go without power? Well, you're going to find out. Actually, you can find out right now if you want. If you feel like doing it, and you can do it safely, to just go turn off the main circuit breaker to your house and sit there for a couple hours. It's like being in a tomb. We really do depend heavily on electricity. We depend on it being there. So that's going to be the topic of discussion coming up next from the High Desert. I'm Art Bell, and this is the Go Anywhere, Coast to Coast AM. We're going to be talking about Y2K. Get a comfortable seat. We'll be right back.
+See you later. Yeah. Doesn't that make you feel all warm inside? You ask if it's Y2K. She says, "How did you know about that?" I wish I knew the truth about Y2K. I wish I knew the truth, and I really don't. I'm seeing stories on both sides, big time. Anyway, if you stick around, that is what we're going to talk about. Stuart H. Rodman is my guest, and he's going to be talking about the power grid. Now, that should be close to the hearts of all of you out there. You know, the power grid. Any idea what it's like to go without power? Well, you're going to find out. Actually, you can find out right now if you want. If you feel like doing it, and you can do it safely, to just go turn off the main circuit breaker to your house and sit there for a couple hours. It's like being in a tomb. We really do depend heavily on electricity. We depend on it being there. So that's going to be the topic of discussion coming up next from the High Desert. I'm Art Bell, and this is the Go Anywhere, Coast to Coast AM. We're going to be talking about Y2K. Get a comfortable seat. We'll be right back.
 
 [00:37:16] Stuart H. Rodman:  
 Enjoying some seasonal winter weather here today. It's cool, cooler than normal, but still very pleasant.
@@ -713,7 +713,7 @@ It sure is.
 It definitely is.
 
 [00:39:40] Art Bell:  
-Now, the title of your website, " The Last Days of Power," that's pretty ominous, right?
+Now, the title of your website, "The Last Days of Power," that's pretty ominous, right?
 
 [00:39:45] Stuart H. Rodman:  
 There's certainly plenty of reason to be concerned. As you pointed out, I heard some of your discussion in a previous hour. There's a lot of, that being said, on the optimistic side, and I'd like to talk about that in the course of our discussion also. But in balance, even those who are responsible for explaining to the public and to the government what the condition of the power system is themselves hold back some degree of reservation. I think your listeners might want to hear about that as well.
@@ -1517,7 +1517,7 @@ Yes,
 They just.
 
 [01:21:30] Stuart H. Rodman:  
-That's true. I don't think that they're as widely read or viewed, and I think another possible problem is that most of the people within the industry itself are people that probably could come forward and talk about their experiences, and they could come forward and say, " Hey, I'm a credible person. Listen to me. I work in the electric industry, and I want you to know these things."
+That's true. I don't think that they're as widely read or viewed, and I think another possible problem is that most of the people within the industry itself are people that probably could come forward and talk about their experiences, and they could come forward and say, "Hey, I'm a credible person. Listen to me. I work in the electric industry, and I want you to know these things."
 
 [01:21:55] Art Bell:  
 Well, I think you know. I'll tell you what I can do. I can when I open lines here. I can open lines for people in the electric industry.
@@ -1946,7 +1946,7 @@ Okay.
 As far as the comment goes, what I'd like to say is that that I am aware that at least some major power companies are seeking legal opinions as to the extent of their liability due to a Y2K power outage.
 
 [01:50:32] Art Bell:  
-Ah. Ah. Yes, I can imagine they would be doing that. Very interesting. So they're going to their attorneys and they're saying, " Look, what is our exposure? You know, if something happens."
+Ah. Ah. Yes, I can imagine they would be doing that. Very interesting. So they're going to their attorneys and they're saying, "Look, what is our exposure? You know, if something happens."
 
 [01:50:45] Caller 8:  
 That's exactly right. There's a number of considerations there. One being time: two days versus two weeks. Another, for example, being third-party liability.
@@ -2567,7 +2567,7 @@ As I believe a lot of your listeners are, would sit by and see this equipment to
 Right,
 
 [02:25:06] Caller 17 (Larry):  
-And it took them a while to realize this. But then that's when the emergency resources of people's imagination start kicking in, and they start saying, " Look, this motor wants to work, and this microchip's not going to let it." So what they do is just like I'm sure you would.
+And it took them a while to realize this. But then that's when the emergency resources of people's imagination start kicking in, and they start saying, "Look, this motor wants to work, and this microchip's not going to let it." So what they do is just like I'm sure you would.
 
 [02:25:21] Art Bell:  
 No, I exactly understand what you're saying, and people will become innovative and fix things themselves. Some of that absolutely is going to go on, but I think the operative question is for the average citizen: what should they prepare for? A short, sort of a short period of disruption and problems, or what?

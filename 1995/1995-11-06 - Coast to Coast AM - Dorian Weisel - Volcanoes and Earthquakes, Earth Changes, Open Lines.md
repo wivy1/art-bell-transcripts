@@ -130,7 +130,7 @@ So what do you have, like a five-minute delay here?
 No, five seconds.
 
 [00:13:49] Caller 2:  
-Oh, all right. Okay. Sorry about that, Art. All right, let's get on with it then, because I know how bored I get listening to calls where people say, " Is it you, Art? Is it you?" Anyway, okay, Art. Colin Powell don't know not don't know enough about him, so I don't see how anyone can really say that he would win or should win or that they would vote for him because you don't know anything. I don't mean you, but well,
+Oh, all right. Okay. Sorry about that, Art. All right, let's get on with it then, because I know how bored I get listening to calls where people say, "Is it you, Art? Is it you?" Anyway, okay, Art. Colin Powell don't know not don't know enough about him, so I don't see how anyone can really say that he would win or should win or that they would vote for him because you don't know anything. I don't mean you, but well,
 
 [00:14:12] Art Bell:  
 Then your question is why are the polls saying that he would win? Would you turn that radio off, please, sir?
@@ -473,13 +473,13 @@ I think the I think the devil did it. Well, let me finish up real quick.
 Right.
 
 [00:28:14] Caller 4 (Jeff):  
-And so I go into this terrifying apparition, and and I did I did kind of want to capitulate, but I was so confused. I think that's what really saved me. And all of a sudden, I started feeling a light from behind me. I felt the heat from the light first, then I noticed the the light shining on the backs of my arms, and I was and I got confidence. I said, " No, I don't have to. I don't have to capitulate to this this bully." And and all the time he's raging and gnashing his teeth and and telling how he's going to rip my heart out and and you know do all these disgusting things to me. And I said, " No, you're not." And I held my hands up as he approached me, just actually just physically to try to ward him off, like I had any chance of doing that.
+And so I go into this terrifying apparition, and and I did I did kind of want to capitulate, but I was so confused. I think that's what really saved me. And all of a sudden, I started feeling a light from behind me. I felt the heat from the light first, then I noticed the the light shining on the backs of my arms, and I was and I got confidence. I said, "No, I don't have to. I don't have to capitulate to this this bully." And and all the time he's raging and gnashing his teeth and and telling how he's going to rip my heart out and and you know do all these disgusting things to me. And I said, "No, you're not." And I held my hands up as he approached me, just actually just physically to try to ward him off, like I had any chance of doing that.
 
 [00:28:56] Art Bell:  
 Right.
 
 [00:28:57] Caller 4 (Jeff):  
-And the light got very bright. Now, I have a background in in my college education of a minor in classical Greek and Latin, and I started speaking Latin. Now, the unusual thing about this is I've never spoken Latin. I can translate it, written barely now these days. But by that time, my wife, I probably couldn't even do that that well. And here I was speaking it, and I do remember the what some of the words were. Basically, I remember saying " Spiritus Sanctus," which is Holy Holy Ghost, and and Deus.
+And the light got very bright. Now, I have a background in in my college education of a minor in classical Greek and Latin, and I started speaking Latin. Now, the unusual thing about this is I've never spoken Latin. I can translate it, written barely now these days. But by that time, my wife, I probably couldn't even do that that well. And here I was speaking it, and I do remember the what some of the words were. Basically, I remember saying "Spiritus Sanctus," which is Holy Holy Ghost, and and Deus.
 
 [00:29:33] Art Bell:  
 Okay, we've got to wrap this up. Yeah.
@@ -1177,7 +1177,7 @@ Well, that's true.
 That is. If you want to give another bend to your concept of quickening, you know it's essentially what I believe. I see all the people around me going through is an internal search for a betterment, a way, and and they're still bouncing up against a wall. They're still trying their damnedest to be good people, and somehow hitting hard. And to to have so much hell on this earth, so many starving people, so many hurt people, so many people trying and not accomplishing.
 
 [01:26:42] Art Bell:  
-Okay, look, we're at the we're at the we're at the top of the hour, so we got to go. We'll sum up this hour by saying, " Don't fear the reaper."
+Okay, look, we're at the we're at the we're at the top of the hour, so we got to go. We'll sum up this hour by saying, "Don't fear the reaper."
 
 [01:26:52] Dorian Weisel:  
 Amen.
@@ -1186,7 +1186,7 @@ Amen.
 All right, amen. We'll be right back.
 
 [01:28:19] Art Bell:  
-Indeed, it is. My guest Dorian Weisel. He is about a quarter mile from the Kilauea crater, the active Kilauea on the Big Island of Hawaii. While he dances a little bit, he stays put long enough to to pin him down too, and that's what I've now begun to do. Pretty obvious that he's been listening to the show for some time. He consulted with some scientists at USGS about Gordon Michael Scallion. Their initial reaction: balderdash. About a week later, he says they came back, and most of them or all of them said, " Well, maybe." And Dorian has written a book with actually three books. The latest of which is Fire on the Mountain. Pretty good title for a book, huh? And we'll get back to him and your questions in just a moment. We are going to open lines. We've got a cool fax for him here too.
+Indeed, it is. My guest Dorian Weisel. He is about a quarter mile from the Kilauea crater, the active Kilauea on the Big Island of Hawaii. While he dances a little bit, he stays put long enough to to pin him down too, and that's what I've now begun to do. Pretty obvious that he's been listening to the show for some time. He consulted with some scientists at USGS about Gordon Michael Scallion. Their initial reaction: balderdash. About a week later, he says they came back, and most of them or all of them said, "Well, maybe." And Dorian has written a book with actually three books. The latest of which is Fire on the Mountain. Pretty good title for a book, huh? And we'll get back to him and your questions in just a moment. We are going to open lines. We've got a cool fax for him here too.
 
 [01:32:44] Art Bell:  
 All right, a fax for Dorian, Art. The conversation is incredible. Please ask about the following faults, which opened during the Landers quake: Eureka Peak, Burnt Mountain, Johnson Valley. These all run parallel with the San Andreas, about 45 miles east of that particular fault. Next, will the Pinto Mountain Fault play in the division of Earth and Water? This fault runs east-west, parallel with the Joshua Tree National Park. Art, this is what I felt when I faxed you about well water rising. I believe the next phenomena we will see here locally is the heating of well water. What about the geothermal facility is running from Lone Pine to Imperial Valley? What about all of that, Dorian?
@@ -1201,7 +1201,7 @@ Yes. Oh, yes, I recall that.
 And that fault was essentially ninety degrees to the the fault, the the fissure that I'm talking about having opened up, or almost, in a sense, creating a triangle between that a north running crack and the San Andreas fault. And essentially, you can imagine how the earth would has it trying to stretch, have to create break up in because it's rigid, having to break up into these these sections that are definitely in response to a bigger picture, i.e., these giant plates moving.
 
 [01:34:32] Art Bell:  
-Okay, again, back to the bigger picture. What dropped my jaw so hard was Scallion said, " Watch Etna and Vesuvius." Well, I got a newspaper article from Europe saying there have been many, many quakes suddenly under Etna as well. And on the CBS piece Sunday a week ago, they said they have now called for a voluntary evacuation of the area around Vesuvius, where there, you know, twenty-five- in 79 A.D. I think 25,000 died.
+Okay, again, back to the bigger picture. What dropped my jaw so hard was Scallion said, "Watch Etna and Vesuvius." Well, I got a newspaper article from Europe saying there have been many, many quakes suddenly under Etna as well. And on the CBS piece Sunday a week ago, they said they have now called for a voluntary evacuation of the area around Vesuvius, where there, you know, twenty-five- in 79 A.D. I think 25,000 died.
 
 [01:35:02] Dorian Weisel:  
 Yep.
@@ -1237,7 +1237,7 @@ Yes, hi, Chris.
 Hi. We've been hearing a lot about seismic activity on the west coast, and recently we've had some activity actually here in Minnesota on the Minnesota-South Dakota border, and we had some activity a few years ago in the same general fault area. Could you comment on this activity, Dorian, and predict or possibly explain it?
 
 [01:35:51] Art Bell:  
-All right, Dorian, he is right. I've had a lot of callers from South Dakota, a lot of listeners up in Sioux Falls in that area, suddenly phoned in and said, " My God, we're beginning to have earthquakes." And normally, the Dakotas and Wisconsin; these are not earthquake-prone areas.
+All right, Dorian, he is right. I've had a lot of callers from South Dakota, a lot of listeners up in Sioux Falls in that area, suddenly phoned in and said, "My God, we're beginning to have earthquakes." And normally, the Dakotas and Wisconsin; these are not earthquake-prone areas.
 
 [01:36:08] Dorian Weisel:  
 No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer in the longer range picture, that there's a there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity. That's right, and that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they they fall in line as pieces of the puzzle, if you will.
@@ -1464,7 +1464,7 @@ All right. Well, that's almost something Robert Morning Sky or somebody ought to
 Absolutely.
 
 [01:55:49] Art Bell:  
-Now, I want to. What I want to do with you, Dorian, is go back to what you were saying about Antarctica. I had an article, a rather extensive one, Associated Press article, in which they were quoting a couple of scientists who had the holy, you know, what scared out of them. One of them exclaimed, " My God, look at the crack!" And they were talking about this giant crack through. Did you read any of that?
+Now, I want to. What I want to do with you, Dorian, is go back to what you were saying about Antarctica. I had an article, a rather extensive one, Associated Press article, in which they were quoting a couple of scientists who had the holy, you know, what scared out of them. One of them exclaimed, "My God, look at the crack!" And they were talking about this giant crack through. Did you read any of that?
 
 [01:56:13] Dorian Weisel:  
 Eighty kilometers long.
@@ -1524,7 +1524,7 @@ I see. Well, there is recent information on it, and it's a thing. One of the thi
 I know nothing. Nothing. It's all news to me.
 
 [01:59:07] Caller 13 (Dorothy):  
-What I know about it, or what I remember about it, it was that a, I think was a Mexican was tilling his potato patch, and a crack appeared in the earth, and smoke began spewing out of it, and this became a volcano. And later, they wrote a song about it: " Pop a Caterpillar."
+What I know about it, or what I remember about it, it was that a, I think was a Mexican was tilling his potato patch, and a crack appeared in the earth, and smoke began spewing out of it, and this became a volcano. And later, they wrote a song about it: "Pop a Caterpillar."
 
 [01:59:24] Art Bell:  
 I do believe that's the way it was created. As a matter of fact, now I recall that story as well. It's one of the things that Scallion apparently is watching. And as you know, Dorian, I think they've had some pretty big quakes down on the coast of Mexico.
@@ -1824,7 +1824,7 @@ I've been trying to get the other book, Kilauea, the Newest Land on Earth, and I
 Well, I might suggest that what you would want to do is contact my distributor for that book, which is Island Heritage in Hawaii, and they actually have a one eight hundred number.
 
 [02:15:47] Art Bell:  
-Yeah, I guess so. It sounds like you began in in your field the way I began in mine. I went down to a radio station, just hung around, bugged them until they finally said, " Hey, kid, come here."
+Yeah, I guess so. It sounds like you began in in your field the way I began in mine. I went down to a radio station, just hung around, bugged them until they finally said, "Hey, kid, come here."
 
 [02:15:57] Dorian Weisel:  
 You were in love, right?
@@ -1848,7 +1848,7 @@ I know. I kind of believe that too, and I'm just common old person. And I, but I
 Okay, so I personally am one that believes that all is okay. It's like there's some sense of perfection, even though I can't see it. So I guess you might call that faith. I have faith in perfection, even though I can't achieve a vision of it myself and around me. So I spoke of agony. I spoke of hurt. I spoke of of all sorts of things I see, and somehow I sense that there is. I have this faith that there's a way out of this. There's a there's a gift in this, as you said, some other person might have observed. There's a gift in this.
 
 [02:17:20] Art Bell:  
-My network person, who is in Medford during the break, I talked to him, and he said, " Magma boldly going where no magma has gone before." There you go.
+My network person, who is in Medford during the break, I talked to him, and he said, "Magma boldly going where no magma has gone before." There you go.
 
 [02:17:30] Art Bell:  
 And that that seems. Yeah, is that going? Is that nationwide? Excuse me, worldwide. In other words, are there enough signs worldwide to basically say this, or there is a commonality that there has been a shift? Is that a safe scientific assumption?
@@ -1869,7 +1869,7 @@ And once again, for those who joined us late, you do work with USGS.
 I work as an associate.
 
 [02:18:18] Art Bell:  
-Right, and or no, the point I'm trying to get to here is that you originally listened to my program, heard GMS Gordon Michael Scallion, heard what he said, allowed no doubt these scientists to hear it. They said, " Ah, baloney." Went away, came back about a week later, and said, basically, I'll let you.
+Right, and or no, the point I'm trying to get to here is that you originally listened to my program, heard GMS Gordon Michael Scallion, heard what he said, allowed no doubt these scientists to hear it. They said, "Ah, baloney." Went away, came back about a week later, and said, basically, I'll let you.
 
 [02:18:40] Dorian Weisel:  
 Feasible?
@@ -2109,7 +2109,7 @@ So did you hear me rapping on you there, Dorian?
 Oh yeah.
 
 [02:35:52] Art Bell:  
-Now, in other words, to me at first you sounded really like the kind of guy who is at peace with himself and his volcano, and lives there and expects to be at the center of the first catastrophic moment in Earth change lingo. But then, as time went on, I realized you're really saying, " Uh-uh, this is one of the safer places, Debbie." So that accounts for your light-hearted attitude. Now, here is a question for you: What's happening in the Seattle Northwest area, Mount Rainier, Mount St. Helens, and the rest? Where are we on the activity list, and where are we in relationship to the breakoff point of the cone?
+Now, in other words, to me at first you sounded really like the kind of guy who is at peace with himself and his volcano, and lives there and expects to be at the center of the first catastrophic moment in Earth change lingo. But then, as time went on, I realized you're really saying, "Uh-uh, this is one of the safer places, Debbie." So that accounts for your light-hearted attitude. Now, here is a question for you: What's happening in the Seattle Northwest area, Mount Rainier, Mount St. Helens, and the rest? Where are we on the activity list, and where are we in relationship to the breakoff point of the cone?
 
 [02:36:41] Dorian Weisel:  
 I actually have no idea. I all I all I really can say is that the acceleration in activity is real. Not that I can I can draw conclusions to where it all goes. A bit about Mount Rainier in Seattle. You understand that Seattle is built on very recent lahars, and lahars are mud and ash flows that come off the side of steep sloped volcanoes. They don't have to be generated by an actual volcanic activity. It can just be the release of a slope, of an upper portion of a volcano that comes down a valley. And the entire Seattle area is built on areas that it's understood that this activity will happen repetitively. To another example of of you know man becoming very very very populated in a hazardous area. It's not so much that that area has such a blatant you know scarred earth that man would see it over and over again. But if you go back, I mean you know the Indians knew about all these volcanoes erupting. It's not unusual ongoing occurrence.
@@ -2413,7 +2413,7 @@ Right. All right. Well, that's you mean kind of like where you live?
 Well, no, where you live, where everyone lives, whether the timescale of its movement or the the the the catastrophicness of any given part of its movement is is a variable, but the Earth is alive. And
 
 [02:53:23] Art Bell:  
-I will tell you this, Gordon Michael Scallion, upon the occasion of his last interview, at the end of the interview, like we're at right now, said, " Follow your gut, follow your instinct." Absolutely, and you agree with that?
+I will tell you this, Gordon Michael Scallion, upon the occasion of his last interview, at the end of the interview, like we're at right now, said, "Follow your gut, follow your instinct." Absolutely, and you agree with that?
 
 [02:53:36] Dorian Weisel:  
 Oh, absolutely! Give up your intellect and follow your instincts, follow your intuitive center.

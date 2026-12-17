@@ -169,7 +169,7 @@ Ah, their bedroom. Their bedroom, and I was in a crib, right next to them.
 Now, see, for me, this is of course just me. But if there were two men suddenly standing in my bedroom, I would put as much twelve gauge through them as I could manage to do real quickly, figuring they had no right to be in my bedroom.
 
 [00:25:48] Caller 2 (Max):  
-Well, of course, but I guess they were woken up very suddenly, and they really didn't know what to do, and so the story goes that apparently my father said, " Well, let's try and run for it," and then all of a sudden they were gone. But the most the experience that I remember that is the most vivid. I've heard that this is not uncommon because I've talked to Budd Hopkins, and I'm involved with some other people also who have gone through this. Ah, is it somewhere in late adolescence, early adulthood? There is a very outstanding experience, and mine was in 1976. I was 19 years old, and it was in the Black Hills of South Dakota.
+Well, of course, but I guess they were woken up very suddenly, and they really didn't know what to do, and so the story goes that apparently my father said, "Well, let's try and run for it," and then all of a sudden they were gone. But the most the experience that I remember that is the most vivid. I've heard that this is not uncommon because I've talked to Budd Hopkins, and I'm involved with some other people also who have gone through this. Ah, is it somewhere in late adolescence, early adulthood? There is a very outstanding experience, and mine was in 1976. I was 19 years old, and it was in the Black Hills of South Dakota.
 
 [00:26:30] Art Bell:  
 Yes,
@@ -205,7 +205,7 @@ Because it's not a dream, Art. You just know, you just know it's not a dream. It
 Probably true. Why do you think they abducted you?
 
 [00:27:48] Caller 2 (Max):  
-Well, I've got some rather interesting ideas. I asked the large gray. I said, " Why me?"
+Well, I've got some rather interesting ideas. I asked the large gray. I said, "Why me?"
 
 [00:27:55] Art Bell:  
 Sure.
@@ -229,7 +229,7 @@ I think we all are. I do. I believe that we all are.
 Not me.
 
 [00:28:25] Caller 2 (Max):  
-Well, you know, it's like when people talk about people I tell about this experience, and they say, " Oh, I wish that would happen to me." And I go, " No, you really don't." I mean, it was very horrifying. It is just now recently. I just recently now kind of come to grips with it through some people I've met. But what I did ask the gray was, I said, " Why me?" He said, " There are people that we're in contact all their lives." I said, " Lives?" He says, " Past, future lives." So this is something that when I'm done with this life, I'm probably going to go through this again. And the one thing that I got to do.
+Well, you know, it's like when people talk about people I tell about this experience, and they say, "Oh, I wish that would happen to me." And I go, "No, you really don't." I mean, it was very horrifying. It is just now recently. I just recently now kind of come to grips with it through some people I've met. But what I did ask the gray was, I said, "Why me?" He said, "There are people that we're in contact all their lives." I said, "Lives?" He says, "Past, future lives." So this is something that when I'm done with this life, I'm probably going to go through this again. And the one thing that I got to do.
 
 [00:29:03] Art Bell:  
 Gee, there's something to look forward to.
@@ -265,13 +265,13 @@ And it, I cannot even begin to describe the experience. He was very ancient. He 
 But that knowledge is not with you now.
 
 [00:30:52] Caller 2 (Max):  
-I really don't know. I had I told this to some people, and they've said, " Well, maybe we should hypnotize you and see if we can download all of it out." Maybe we should. I said, " Well, I don't think it works that way, really." So that's what I got to do. That was kind of my fun for doing this. And like I said, it was just.
+I really don't know. I had I told this to some people, and they've said, "Well, maybe we should hypnotize you and see if we can download all of it out." Maybe we should. I said, "Well, I don't think it works that way, really." So that's what I got to do. That was kind of my fun for doing this. And like I said, it was just.
 
 [00:31:12] Art Bell:  
 Do you remember being transported? Do you remember a ship? You certainly remember the beams.
 
 [00:31:17] Caller 2 (Max):  
-I was going up, and all of a sudden, I was there. I was there, and then after it was done, I woke up, and I'm laying back in bed in this small cabin, and but what one of the things that I asked him, I asked the gray, and I do feel that he is a male, is I get to keep this, right? Because I felt like I was a god in a sense. It was so empowering, and I said, " I get to keep this, don't I?" And he says, " No, you don't. You don't." So what I mean by we're not having any fun anymore is when this has happened to me recently, and it's happened as recently as within the last two years that I know of, is it's over just real way quick. It is just I know something's happened, and it's just over with very very suddenly,
+I was going up, and all of a sudden, I was there. I was there, and then after it was done, I woke up, and I'm laying back in bed in this small cabin, and but what one of the things that I asked him, I asked the gray, and I do feel that he is a male, is I get to keep this, right? Because I felt like I was a god in a sense. It was so empowering, and I said, "I get to keep this, don't I?" And he says, "No, you don't. You don't." So what I mean by we're not having any fun anymore is when this has happened to me recently, and it's happened as recently as within the last two years that I know of, is it's over just real way quick. It is just I know something's happened, and it's just over with very very suddenly,
 
 [00:32:10] Art Bell:  
 Tantalizing but very frustrating.
@@ -463,7 +463,7 @@ He's intriguing. He's captivating, and he can stay up really late. It's Coast to
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:50:48] Art Bell:  
-Well, this is interesting. Good morning, everybody. Tonight we are doing kind of a special thing. I've never done this before. I have interviewed abductees, ones known about worldwide, really, Travis Walton and others. But I have never opened an abduction line, and so beginning last hour, I did exactly that. I opened an abduction line, and lo and behold, it is as full as full can be. And then I said, " Well, might as well make it any line. Anybody who's been abducted physically, abducted, give us a call." And now I've got a second suggestion. And it is as follows: Are to you know why not also open tonight's lines to abductors? Oh, beings from other times or other worlds who do abduct humans. So I hereby do so. Prepare thyself for a very strange night. The phone lines are absolutely boiling. I should have done this a long time ago. Abductees and abductors are welcome tonight. All right, prepare thyself. It is going to be an unusual night, and we have from the last hour a caller on the line. Are you there?
+Well, this is interesting. Good morning, everybody. Tonight we are doing kind of a special thing. I've never done this before. I have interviewed abductees, ones known about worldwide, really, Travis Walton and others. But I have never opened an abduction line, and so beginning last hour, I did exactly that. I opened an abduction line, and lo and behold, it is as full as full can be. And then I said, "Well, might as well make it any line. Anybody who's been abducted physically, abducted, give us a call." And now I've got a second suggestion. And it is as follows: Are to you know why not also open tonight's lines to abductors? Oh, beings from other times or other worlds who do abduct humans. So I hereby do so. Prepare thyself for a very strange night. The phone lines are absolutely boiling. I should have done this a long time ago. Abductees and abductors are welcome tonight. All right, prepare thyself. It is going to be an unusual night, and we have from the last hour a caller on the line. Are you there?
 
 [00:54:49] Caller 3 (Woody):  
 I'm here.
@@ -2254,7 +2254,7 @@ Oh gosh, I would not.
 I mean, is that what you conclude, though?
 
 [02:56:17] Caller 21:  
-Well, after hearing, you know, all these stories I heard on the learning channel, all these, you know, kind of things that happen similar, I was thinking maybe that was it because the scoop marks that you were talking about-I didn't know anything about that until about a week ago. I heard it on your show, and I said, " Oh, now that-that was strange. When I was eight, it just happened, and then years later, well, it was just very strange."
+Well, after hearing, you know, all these stories I heard on the learning channel, all these, you know, kind of things that happen similar, I was thinking maybe that was it because the scoop marks that you were talking about-I didn't know anything about that until about a week ago. I heard it on your show, and I said, "Oh, now that-that was strange. When I was eight, it just happened, and then years later, well, it was just very strange."
 
 [02:56:48] Art Bell:  
 Indeed. How old are you now?
@@ -2410,7 +2410,7 @@ Okay. I saw this amber ring again, and it kind of like burst, and then the next 
 So you believe you were abducted?
 
 [03:04:59] Caller 23 (David):  
-Yes, I do. I have a in the very center of my forehead, right up by the widow's peak. Yes. I have a line, and in the middle of the line, about a quarter of an inch wide, and in the middle of it is a like a hole or a dimple. Yes. And I've always had this desire to go out at night, or go out for long drives, and just be out in the woods. Like every chance I got, I'd go up Sonora Pass, up around June Lake. And I get this, like you know how your conscience tells you to do something. Yes. And it was it would be this inner voice that would say, " Look up." And every time that happened, I'd look up. There would be what looked like a meteor that would just streak across the sky. All right. And in these, what I felt were like dreams. People talk about grays, but they didn't appear to me that way. They appeared; they didn't appear to be as pointed or elongated. The eyes didn't seem to be as you know, they're almond shape, but they weren't as pointed or some of the common pictures that you see of them. Through the years, with these experiences and that, I felt this desire to go to the Middle East. And last year, I traveled to Israel, and I spent about four months there. Right. And when I got to Tel Aviv, what really you talk about synchronicity? What really scared me was, and that's where I found out that David looks like 717 when I was in Israel. When I got to Tel Aviv, there were these faces of aliens painted all over the place, and it really kind of brought back memories. All I could think about was everything that all the things that have been happening since 1991.
+Yes, I do. I have a in the very center of my forehead, right up by the widow's peak. Yes. I have a line, and in the middle of the line, about a quarter of an inch wide, and in the middle of it is a like a hole or a dimple. Yes. And I've always had this desire to go out at night, or go out for long drives, and just be out in the woods. Like every chance I got, I'd go up Sonora Pass, up around June Lake. And I get this, like you know how your conscience tells you to do something. Yes. And it was it would be this inner voice that would say, "Look up." And every time that happened, I'd look up. There would be what looked like a meteor that would just streak across the sky. All right. And in these, what I felt were like dreams. People talk about grays, but they didn't appear to me that way. They appeared; they didn't appear to be as pointed or elongated. The eyes didn't seem to be as you know, they're almond shape, but they weren't as pointed or some of the common pictures that you see of them. Through the years, with these experiences and that, I felt this desire to go to the Middle East. And last year, I traveled to Israel, and I spent about four months there. Right. And when I got to Tel Aviv, what really you talk about synchronicity? What really scared me was, and that's where I found out that David looks like 717 when I was in Israel. When I got to Tel Aviv, there were these faces of aliens painted all over the place, and it really kind of brought back memories. All I could think about was everything that all the things that have been happening since 1991.
 
 [03:07:05] Art Bell:  
 Well, it sounds like you really, really have been through it. That's all I can say. I mean, you've just really been through the wringer. I appreciate your call.

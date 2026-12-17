@@ -269,7 +269,7 @@ Well, that's the key, I think, here in terms of the risk that it's not necessary
 All right, so why? Look, I note for example, we're using solar panels on Mars. We use them in orbit very effectively, producing high amounts of electricity. So then, why not use them with Cassini? What's the problem?
 
 [00:35:01] Karl Grossman:  
-That's the central question of this whole thing, because in fact, the European Space Agency back in ' 94 with a company called Deutsche Aerospace did a breakthrough on high efficiency solar cells. In fact, I have their announcement right here. They talk about how these new high efficiency cells, with the highest efficiency ever achieved in solar arrays, will replace plutonium powered systems on deep space probes. ESA expects the new high performance silicon cells could profitably used in deep space missions. It goes on. In 1995, a physicist from ESA said, " Give us a few years and a few dollars, and we do solar for your Cassini mission." And in fact, I was in Germany a few months ago, and Gerhard Strobel of Deutsche Aerospace said that you couldn't do it immediately. You couldn't just slap on solar panels the Cassini probe, but redesign the probe, and we'd have a solar system ready. In fact, Strobel stressed that the European Space Agency will be sending up the Rosetta space probe beyond the orbit of Jupiter to rendezvous with a comet, and it's going to be equipped not with the plutonium system like Cassini has, but with solar. So, I mean, the technology is here, and Saturn is further than Jupiter. And as Dr. Michio Kaku, professor of nuclear physics at the City University of New York, says, if you couldn't get to the last mile to Saturn with the solar, because the sun becomes a little spot in the sky way way out there, some long life fuel cells could take it on.
+That's the central question of this whole thing, because in fact, the European Space Agency back in ' 94 with a company called Deutsche Aerospace did a breakthrough on high efficiency solar cells. In fact, I have their announcement right here. They talk about how these new high efficiency cells, with the highest efficiency ever achieved in solar arrays, will replace plutonium powered systems on deep space probes. ESA expects the new high performance silicon cells could profitably used in deep space missions. It goes on. In 1995, a physicist from ESA said, "Give us a few years and a few dollars, and we do solar for your Cassini mission." And in fact, I was in Germany a few months ago, and Gerhard Strobel of Deutsche Aerospace said that you couldn't do it immediately. You couldn't just slap on solar panels the Cassini probe, but redesign the probe, and we'd have a solar system ready. In fact, Strobel stressed that the European Space Agency will be sending up the Rosetta space probe beyond the orbit of Jupiter to rendezvous with a comet, and it's going to be equipped not with the plutonium system like Cassini has, but with solar. So, I mean, the technology is here, and Saturn is further than Jupiter. And as Dr. Michio Kaku, professor of nuclear physics at the City University of New York, says, if you couldn't get to the last mile to Saturn with the solar, because the sun becomes a little spot in the sky way way out there, some long life fuel cells could take it on.
 
 [00:36:47] Art Bell:  
 Is that what the problem is? In other words, the sun is not of sufficient strength by the time you're out near Saturn.
@@ -1433,7 +1433,7 @@ And came back on, and then the sky flashed red. I mean, it looked like a negativ
 Well, a lot of people should have seen it.
 
 [01:53:16] Caller 14:  
-That's what I thought, and then our electricity went off totally. And then I mean, I went to the phone to call somebody and say, " My gosh!" And the phone was dead. And we live like in a beach area out on an Indian reservation, and there's like maybe 25 houses along the beach there, and the entire beach was dark. So, I mean, all of the electricity went out, and it's next to a pretty big size city called Marysville, and I mean, there wasn't anything in the paper, and nobody said anything about it, and I.
+That's what I thought, and then our electricity went off totally. And then I mean, I went to the phone to call somebody and say, "My gosh!" And the phone was dead. And we live like in a beach area out on an Indian reservation, and there's like maybe 25 houses along the beach there, and the entire beach was dark. So, I mean, all of the electricity went out, and it's next to a pretty big size city called Marysville, and I mean, there wasn't anything in the paper, and nobody said anything about it, and I.
 
 [01:53:51] Art Bell:  
 Sounds to me like a quick dimensional door might have opened.
@@ -1745,7 +1745,7 @@ By just a little. I mean, it was more like one in 25.
 As a human being, who polices the people, or who's in charge to make the decision to say, well, you know, if we have an accident, we can kill so many billions of people, but that's okay. Let's go ahead and do that. You know, we don't have a choice.
 
 [02:05:03] Art Bell:  
-Well, I think that's the whole point that I was trying to make. Whether you consider what he was saying alarmist or not, I think that the American people, the people of the world, have a right to know what the risks are, and that it should not take freedom of information demands, requests, to discern what the real risks are. In other words, NASA should be upfront and should say, " Here's what we're doing. Here's what could happen," because they have all this on paper. It's just that you got to pry it out from them.
+Well, I think that's the whole point that I was trying to make. Whether you consider what he was saying alarmist or not, I think that the American people, the people of the world, have a right to know what the risks are, and that it should not take freedom of information demands, requests, to discern what the real risks are. In other words, NASA should be upfront and should say, "Here's what we're doing. Here's what could happen," because they have all this on paper. It's just that you got to pry it out from them.
 
 [02:05:39] Caller 17:  
 Well, you know, I listen to your show every night because I work all the nights, and when I can't listen to it up here on 1190 KEX, I they play your rebroadcast.
@@ -2297,13 +2297,13 @@ Uh huh. And it has a pathway or an opening that goes from the center to the what
 Right.
 
 [02:28:41] Caller 21 (Marianne Koch):  
-That nobody responded. Then I called again the next morning. They said, " Oh, they declined to cover it."
+That nobody responded. Then I called again the next morning. They said, "Oh, they declined to cover it."
 
 [02:28:47] Art Bell:  
 Really?
 
 [02:28:48] Caller 21 (Marianne Koch):  
-Yeah, I thought that was pretty interesting. So I said, " Well, thank you very much. I'm going to call the next biggest paper I know, and I call Portland." And they said, " Yeah, we'll come down." They did. It did take them a little longer than I hoped, but it was over the Fourth of July, and on Saturday morning we met out the field and they did some filming, and they also went up the helicopter and took some overhead shots.
+Yeah, I thought that was pretty interesting. So I said, "Well, thank you very much. I'm going to call the next biggest paper I know, and I call Portland." And they said, "Yeah, we'll come down." They did. It did take them a little longer than I hoped, but it was over the Fourth of July, and on Saturday morning we met out the field and they did some filming, and they also went up the helicopter and took some overhead shots.
 
 [02:29:12] Art Bell:  
 Oh.
@@ -2423,7 +2423,7 @@ It can affect you. You can have headache and stomach ache and that kind of thing
 Well, maybe. I certainly appreciate the information you've given me. It's not every day you get to talk to somebody who actually found a crop circle.
 
 [02:34:36] Caller 21 (Marianne Koch):  
-Well, I have another little piece of news that now that we got it on the newspaper, a couple people called me and said, " Oh, is this the one that's over between Corvallis and Independence?" And I said, " No, this is the one between Stayton and Salem." So there may be another one over here because some people said, " Oh, I saw one over," you know, and so I have to go see if they really saw one or not.
+Well, I have another little piece of news that now that we got it on the newspaper, a couple people called me and said, "Oh, is this the one that's over between Corvallis and Independence?" And I said, "No, this is the one between Stayton and Salem." So there may be another one over here because some people said, "Oh, I saw one over," you know, and so I have to go see if they really saw one or not.
 
 [02:34:56] Art Bell:  
 Well, now what's going on in Oregon?
@@ -2696,7 +2696,7 @@ Really?
 Really.
 
 [02:43:01] Art Bell:  
-I'm always embarrassed. I mean, I offer them, and they say, " Hey, I meant a real cigarette." Well,
+I'm always embarrassed. I mean, I offer them, and they say, "Hey, I meant a real cigarette." Well,
 
 [02:43:06] Caller 24 (Josh):  
 Those aren't real cigarettes; they're manly cigarettes.
