@@ -444,7 +444,7 @@ Hold on a minute.
 [00:39:21] Art Bell:  
 I'm hanging. Cell phones, we have to live with these days, but speakerphones on cell phones? Who knew?
 
-[00:39:27] Unknown Speaker 2:  
+[00:39:27] Caller 10:  
 Yeah.
 
 [00:39:28] Caller 10:  
@@ -741,7 +741,7 @@ Okay, did I say that too? By the way. All right. Medical. What happened?
 [00:54:03] Caller 16:  
 Well, I was having some shoulder pain, and I went to the local hospital, and they were going to give me an MRI to check it out, see if I tore anything in my shoulder. And they asked me if I work with metal or anything before you do an MRI, and I said, Yeah, I'm a pipe fitter welder. And they said, Well, we'll have to do an X-ray first. So they X-ray up around my head, my shoulder area, and they said, Oh, you have a piece of metal in your shoulder. I didn't think anything of it, and I said, Well, maybe you know, something gets under the skin. In my profession, if I'm fitter, sharp metal could happen. So they said, Well, we can't remove it. People with this and you know, this stuff, metal in the shoulder or something like that. We're going to send you to a bigger hospital up in Boston. So they do. I go in there thinking they just got to pull a shot of metal out. You know, I'm thinking, is it a bigger operation or something? Yeah, they just numbed up the area and he pulls out this metal and I take a look and it's like a little shiny cylinder tube, like stainless steel. And I ask to look at it, and before I could, you know, the doctor just walks out of the room with it. Yeah, I'm told just to patch me up, which was basically a band aid, and it wasn't really much of a procedure. And then I asked him if I could see the piece of metal, and he said, "Oh, we already got rid of it." And it was
 
-[00:55:28] Unknown Speaker 3:  
+[00:55:28] Unknown Speaker 2:  
 Oh,
 
 [00:55:29] Art Bell:  
@@ -938,7 +938,7 @@ Yes.
 [01:07:18] Caller 19 (John):  
 I'm a pilot, and I'm building an airplane, and what I plan to do is I plan to break the absolute world's record for doing outside loops. Now my only problem is I had been sick for the last seven years. I've had like MRSA seven times. I've had like six or seven back operations. I became diabetic. That I had to sell my the airplane I had then, you know. But I became non-diabetic. You know, I lost weight and I took got off some medications I was taking. And my problem is I need like oh I don't know $25,000 or so to get this sucker finished.
 
-[01:07:56] Unknown Speaker 4:  
+[01:07:56] Unknown Speaker 3:  
 Huh.
 
 [01:07:57] Caller 19 (John):  
@@ -1265,7 +1265,7 @@ Yes.
 [01:31:59] Caller 27 (Lloyd):  
 Okay. Remember when the Chinese submarine supposedly shot off a missile in Los Angeles?
 
-[01:32:08] Unknown Speaker 5:  
+[01:32:08] Unknown Speaker 4:  
 That was.
 
 [01:32:09] Caller 27 (Lloyd):  
