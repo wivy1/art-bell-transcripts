@@ -1627,10 +1627,10 @@ Well, anyway, it's not has nothing to do with this subject. So please stay on th
 Radio Free America.
 
 [01:08:43] Art Bell:  
-Hello,
+Hello.
 
 [01:08:43] Caller 6 (Claude):  
-Art. Your program is great. I tell you what, you come out with some of the most unbelievable guests.
+Art, your program is great. I tell you what, you come out with some of the most unbelievable guests.
 
 [01:08:49] Art Bell:  
 Thanks.
