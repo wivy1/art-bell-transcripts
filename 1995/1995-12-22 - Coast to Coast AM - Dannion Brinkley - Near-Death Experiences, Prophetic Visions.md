@@ -1160,7 +1160,13 @@ Hey, how you doing? This is Pete from Hudot.
 Hudot down in. What? Michaeline and In Light Time. Is there a phone number or something? Thank you, and thanks for letting me into the hearts and minds of your audience. I wrote down all eight hundred numbers. You made it.
 
 [02:06:45] Art Bell:  
-Thanks, Dannion Brinkley. Have a good night, Dannion Brinkley. CBC. We'll be right back.
+Thanks, Dannion Brinkley.
+
+[02:06:46] Dannion Brinkley:  
+Bye, guys.
+
+[02:06:47] Art Bell:  
+Have a good night. Dannion Brinkley, CBC. We'll be right back.
 
 [02:06:52] Unknown Speaker 1:  
 You. Thank you. A great pleasure to interview,
