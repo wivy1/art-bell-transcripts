@@ -388,7 +388,7 @@ Oh, I talk about having luck and the right guy, but at just the wrong time. Dr. 
 It came out about this time last year in hardback, and they just reissued it. In fact, this month, the beginning of the month, in mass market paperback. And so, yeah, just out within the past few days.
 
 [01:02:18] Art Bell:  
-Which means that it's a reasonable buy, very reasonable now on `Amazon.com` and places like that, right?
+Which means that it's a reasonable buy, very reasonable now on `amazon.com` and places like that, right?
 
 [01:02:24] Doug Beason:  
 Absolutely. In fact, it's really talk about being at the right place at the wrong time. The North Korea threat is one of the first ones that I use in the opening chapters of my book. In fact, trying.
@@ -811,7 +811,7 @@ Well, that's right. Today is particularly bad. Today is particularly bad. But I'
 Wildcard line, you're on the air with an optimistic Dr. Beason. Hello.
 
 [02:17:02] Caller 3:  
-Hello. Congratulations, first of all, there, Art, and
+Hello. Congratulations, first of all, there, Art, and -
 
 [02:17:05] Art Bell:  
 Thank you.
@@ -939,7 +939,7 @@ I'm here to be interviewed about a book on The E-Bomb.
 That's true. I don't respond to it. That's fine. Hey, by the way, I let's go ahead and plug your. You're absolutely right. I mean, that's what you were here for, and so your book is available at a very reasonable price right now, isn't it?
 
 [02:27:17] Doug Beason:  
-Yes, it is. In fact, `Amazon.com`, or even through my own website, `DougBeason.com`, you can learn about not only how to obtain the book, but also more about directed energy. I try to give you not only information about that, but to also get you to other sites that talk about lasers, high power microwaves, some of the advances. In fact, there are even some educational websites that are out there. There's the Center for Directed Energy in Dayton, Ohio, for example, that is involved with looking at the effects of directed energy weapons.
+Yes, it is. In fact, `amazon.com`, or even through my own website, `dougbeason.com`, you can learn about not only how to obtain the book, but also more about directed energy. I try to give you not only information about that, but to also get you to other sites that talk about lasers, high power microwaves, some of the advances. In fact, there are even some educational websites that are out there. There's the Center for Directed Energy in Dayton, Ohio, for example, that is involved with looking at the effects of directed energy weapons.
 
 [02:27:54] Art Bell:  
 And again, it's called The E-Bomb: How America's New Directed Energy Weapons Will Change the Way Wars Will Be Fought in the Future. And I guess the way it's going right now, we better hope the very near future. Let's try. Well, let's see. First-time caller line. You're on the air with Dr. Beason. Hello.
@@ -999,7 +999,7 @@ All right, Doctor Beason, our time is up. I want to thank you for being here. It
 That's great. And if people would pick up a copy of The E-Bomb, I'd really appreciate that.
 
 [02:38:53] Art Bell:  
-That indeed so, Doctor. Good night.
+Indeed so. Doctor, good night.
 
 [02:38:55] Doug Beason:  
 Thank you. Good night.
