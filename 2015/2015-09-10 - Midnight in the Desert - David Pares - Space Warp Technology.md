@@ -7,12 +7,9 @@
 [00:00:31] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world. And it is a big one, with time zones stretching all the way around until tomorrow. I'm Art Bell, and this is a program called Midnight in the Desert, and it is so because, well, of our theme song, of course, and also the fact that when we're doing it, it's always midnight somewhere across the U.S. Just sweeps across. So here are the rules for the show, and they are very simple: no bad language, and only one call per show. Let me do some thank yous. Telos, Joe Talbot, thank you, Keith Rowland, my webmaster, Heather Wade, producers, Stream Guys, of course. I know you love it when they do their ad. LV.net, sales, Pete Eberhardt, TuneIn Radio naturally since they get it out there, and Leo Ashcraft, who is our Dark Matter News guy. 
 
-Okay, have you ever had something that just really gnaws at your soul? And I don't know why this is gnawing at my soul, but I'm going to bring it up again tonight because it's doing that. If I have a soul, it's definitely gnawing at it. Otherwise, it's gnawing at whatever we call a soul. According to the Inuit elders, the Earth has shifted. This is not a minor matter. It's a new warning that comes to NASA from the Inuits. They are warning the change in the climate that we are experiencing has nothing to do with global warming, but rather because the Earth is shifting a bit. Now, so far I'm not worried, right? But it goes on. The Inuits are local people that live in the Arctic regions of Canada, the U.S. and Greenland. They are excellent weather forecasters and always have been, and so were their ancestors. Presently, they're warning NASA because I guess they want NASA to look that the cause of change in weather, earthquakes, so forth, not due to global warming, as the world thinks, but they say we have shifted or wobbled the whole Earth. Now here is where it gets worrisome to me. This is what's gnawing at me. They say, and this is in quotes, their sky has changed. The elders declare that the sun rises at a different position now. Worrisome, not where it used to be previously. They also have longer daylight to hunt than they used to have. Sun is much higher than earlier. They say it gets warmer much quickly. Other elders across parts of North America, also or the entire North actually, also confirmed the same thing about the sky changing when interviewed. They also allege the position of the sun, moon, and stars have all changed for them, causing changes in all kinds of things. Now this has affected even the wind. They say it's very difficult to predict the weather now, according to them. But I don't know. When they say that their sky has changed, that actually it really gnaws at me and worries me a lot. By the way, not that I think anything is going to happen in September this month, in five days or whenever people have been saying. But you remember I told you there was this generation going on, this generation of worry on the internet about September. And it was funny because when I said it, I guess it must have been early. I caught it early because people came and said, " Ah, come on, what are you talking about?" I looked on the internet; I don't see anything. Now it's like a tsunami, an absolute tsunami. So I don't know. People are saying, " All right, you've got to have somebody on about what's going to happen in September." I don't know what that would be, unless CERN is going to do an experiment. I don't think they are. They might create a black hole, eat us all. I don't know. Anything else? Well, the government exercise is going on, I guess. Then there's this moon thing. I don't know. People-they've always got to have something to talk about, right? So now it's September. Okay, so Arizona nastiness, sign of the times. Somebody taking pot shots at vehicles on I-10 in Arizona. What the hell is going on that people would sit there with a rifle and take shots at cars? You know, shattering windows and stuff like that. One 13-year-old hurt by a shattered window, and eventually somebody will die, of course. Crazy. We have Russian troops now in Syria. Wonderful, just wonderful. Russian troops. It is beginning to feel again like the Cold War. Every day it gets colder and colder. Now there is a climate change for you. Every day the Cold War gets colder, or what should have been the warming gets colder. I don't know what I'm talking about. Then finally this, a squeeze down a narrow crack, and then an amazing, amazing discovery in South Africa. Jagged rocks hooked into Stephen Tucker's overalls as he squeezed down a crack deep in a subterranean cave, and upon emerging at the other end, he saw he was in a chamber dripping with stalactites. Then his headlamp shone on a bone, then more bones, and half a skull. It was the night of September 13th, 2013, and Tucker and his caving partner had just discovered the remains of what scientists would later determine to be a new member of the human family tree. They think about two million years old, and they did, you know, a kind of a reconstruction of what it would have looked like. And I must tell you, if accurate, it's half human and half monkey, ape. It really looks as much ape as human to me. And if it is what it appears to be. It's another another blow for creation, and certainly a big star for evolution. Right. 
+Okay, have you ever had something that just really gnaws at your soul? And I don't know why this is gnawing at my soul, but I'm going to bring it up again tonight because it's doing that. If I have a soul, it's definitely gnawing at it. Otherwise, it's gnawing at whatever we call a soul. According to the Inuit elders, the Earth has shifted. This is not a minor matter. It's a new warning that comes to NASA from the Inuits. They are warning the change in the climate that we are experiencing has nothing to do with global warming, but rather because the Earth is shifting a bit. Now, so far I'm not worried, right? But it goes on. The Inuits are local people that live in the Arctic regions of Canada, the U.S. and Greenland. They are excellent weather forecasters and always have been, and so were their ancestors. Presently, they're warning NASA because I guess they want NASA to look that the cause of change in weather, earthquakes, so forth, not due to global warming, as the world thinks, but they say we have shifted or wobbled the whole Earth. Now here is where it gets worrisome to me. This is what's gnawing at me. They say, and this is in quotes, their sky has changed. The elders declare that the sun rises at a different position now. Worrisome, not where it used to be previously. They also have longer daylight to hunt than they used to have. Sun is much higher than earlier. They say it gets warmer much quickly. Other elders across parts of North America, also or the entire North actually, also confirmed the same thing about the sky changing when interviewed. They also allege the position of the sun, moon, and stars have all changed for them, causing changes in all kinds of things. Now this has affected even the wind. They say it's very difficult to predict the weather now, according to them. But I don't know. When they say that their sky has changed, that actually it really gnaws at me and worries me a lot. By the way, not that I think anything is going to happen in September this month, in five days or whenever people have been saying. But you remember I told you there was this generation going on, this generation of worry on the internet about September. And it was funny because when I said it, I guess it must have been early. I caught it early because people came and said, "Ah, come on, what are you talking about?" I looked on the internet; I don't see anything. Now it's like a tsunami, an absolute tsunami. So I don't know. People are saying, "All right, you've got to have somebody on about what's going to happen in September." I don't know what that would be, unless CERN is going to do an experiment. I don't think they are. They might create a black hole, eat us all. I don't know. Anything else? Well, the government exercise is going on, I guess. Then there's this moon thing. I don't know. People-they've always got to have something to talk about, right? So now it's September. Okay, so Arizona nastiness, sign of the times. Somebody taking pot shots at vehicles on I-10 in Arizona. What the hell is going on that people would sit there with a rifle and take shots at cars? You know, shattering windows and stuff like that. One 13-year-old hurt by a shattered window, and eventually somebody will die, of course. Crazy. We have Russian troops now in Syria. Wonderful, just wonderful. Russian troops. It is beginning to feel again like the Cold War. Every day it gets colder and colder. Now there is a climate change for you. Every day the Cold War gets colder, or what should have been the warming gets colder. I don't know what I'm talking about. Then finally this, a squeeze down a narrow crack, and then an amazing, amazing discovery in South Africa. Jagged rocks hooked into Stephen Tucker's overalls as he squeezed down a crack deep in a subterranean cave, and upon emerging at the other end, he saw he was in a chamber dripping with stalactites. Then his headlamp shone on a bone, then more bones, and half a skull. It was the night of September 13th, 2013, and Tucker and his caving partner had just discovered the remains of what scientists would later determine to be a new member of the human family tree. They think about two million years old, and they did, you know, a kind of a reconstruction of what it would have looked like. And I must tell you, if accurate, it's half human and half monkey, ape. It really looks as much ape as human to me. And if it is what it appears to be. It's another another blow for creation, and certainly a big star for evolution. Right. 
 
-Okay, coming up in a moment. This is going to be, I guarantee, a very interesting evening. Professor David Pares is president of Space Warp Dynamics LLC. This is a newly formed company that is conducting research and development of the first functional space warp motor. That's right. I said space warp. David also teaches as an adjunct professor at the University of Nebraska at Omaha. He teaches astronomy, meteorology, geography, and geology. He has also taught college physics for over six years. So, oh, I want to see something very quickly. Somebody on my Facebook said that I talk about audio for must be 40 minutes every hour. So I'm going to time myself right now. If you want to sound better, here's how you do it. If you have an iPhone or whatever you've got, doesn't matter. Download Skype. It is free, absolutely free. When you get Skype, go to add a contact. It's a little plus sign, and you can call us for free on Skype from anywhere in the world. North America, you would simply put MITD51 in, and then we'll appear on your contact list, and you can call us MITD five one. If you're outside the U.S. anywhere else, MITD five five. All right, stop this. Okay, so sound talk was thirty three point six five seconds. So the person who wrote that I spend forty minutes an hour talking about that is dead wrong. Now, if you'll just stay where you are in just a moment, we'll come back with Professor David Pares, and we're going to be talking warp drive. So, Scotty, prepare to move the levers forward.
-
-[00:09:44] Unknown Speaker 1:  
-Place. go
+Okay, coming up in a moment. This is going to be, I guarantee, a very interesting evening. Professor David Pares is president of Space Warp Dynamics LLC. This is a newly formed company that is conducting research and development of the first functional space warp motor. That's right. I said space warp. David also teaches as an adjunct professor at the University of Nebraska at Omaha. He teaches astronomy, meteorology, geography, and geology. He has also taught college physics for over six years. So, oh, I want to see something very quickly. Somebody on my Facebook said that I talk about audio for must be 40 minutes every hour. So I'm going to time myself right now. If you want to sound better, here's how you do it. If you have an iPhone or whatever you've got, doesn't matter. Download Skype. It is free, absolutely free. When you get Skype, go to add a contact. It's a little plus sign, and you can call us for free on Skype from anywhere in the world. North America, you would simply put MITD51 in, and then we'll appear on your contact list, and you can call us MITD five one. If you're outside the U.S. anywhere else, MITD five five. All right, let me stop this. Okay, so sound talk was thirty three point six five seconds. So the person who wrote that I spend forty minutes an hour talking about that is dead wrong. Now, if you'll just stay where you are in just a moment, we'll come back with Professor David Pares, and we're going to be talking warp drive. So, Scotty, prepare to move the levers forward.
 
 [00:11:17] Ross Mitchell:  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
@@ -105,10 +102,10 @@ Yeah, I'm the state director of Nebraska. Just was appointed that position. Dr. 
 Let's let's talk about MUFON a little bit. You probably know Peter Davenport. I interview him regularly.
 
 [00:17:21] David Pares:  
-Yes, huh. Look at his site on a regular basis.
+Yes. I look at his site on a regular basis.
 
 [00:17:23] Art Bell:  
-National UFO Reporting Center. he and I had a discussion about the number of UFO reports compared with, I don't know, from the what the mid 40s on, and whether it's actually dropped in recent years. Do you think it has?
+National UFO Reporting Center. He and I had a discussion about the number of UFO reports compared with, I don't know, from the what the mid 40s on, and whether it's actually dropped in recent years. Do you think it has?
 
 [00:17:46] David Pares:  
 You know, our records indicate that the sightings at least in Nebraska have gone up.
@@ -279,7 +276,7 @@ They're they're tremendous. But his aircraft was an A36 Beech Bonanza.
 All right, hold it, hold it right there. That's what we call a hook, and actually a perfectly timed hook at that. The clouds are circling the aircraft. The cloud tops are at 65,000 feet, and when we come back, we'll find out what happened.
 
 [00:29:25] Ross Mitchell:  
-While midnight sweeps across America, you found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
+While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:29:39] Art Bell:  
 One time a night, it does that. Hi, everybody. I'm Art Bell. This is Midnight in the Desert. Professor David Pares is here. He has invented a warp drive. This is serious stuff. Really serious stuff. But at the moment, we're talking about how he got there, and that involves, at the moment, a flight. down into the Caribbean, and I guess with only a fixed amount of fuel, and now storm clouds gather about the plane with tops at sixty-five thousand feet, and I think that's about where we were.
@@ -315,13 +312,13 @@ And as he went through this tunnel, which would have taken him literally minutes
 That's what I was going to ask about the instruments.
 
 [00:33:04] David Pares:  
-Yeah, the instrument compass is spinning. Everything's all haywire. It's a brand new airplane, you know, and he's kind of perplexed here. He's still flying the thing. He indicate that he felt the aircraft hydroplane slightly, and he had a very slight feeling of weightlessness. And then suddenly, about three minutes later, and during this time period, he's calling to air traffic control, approach control, and he's saying, " Hey, look, I'm here in Bimini. I can't see. Can you see me on radar?"
+Yeah, the instrument compass is spinning. Everything's all haywire. It's a brand new airplane, you know, and he's kind of perplexed here. He's still flying the thing. He indicate that he felt the aircraft hydroplane slightly, and he had a very slight feeling of weightlessness. And then suddenly, about three minutes later, and during this time period, he's calling to air traffic control, approach control, and he's saying, "Hey, look, I'm here in Bimini. I can't see. Can you see me on radar?"
 
 [00:33:35] Art Bell:  
 Quick question: the brief feeling of weightlessness. If you're in a plane, that could come from a sudden loss of altitude.
 
 [00:33:42] David Pares:  
-That's correct. But as as we still explore this particular story, and we relate it back to the theoretical concepts of Miguel Miguel Alcubierre in 1994, he lays out a very specific procedural thing of why people in a warp bubble how they would feel the momentum. There wouldn't be any momentum. In other words, you could make 90 degree turns. There would be the bubble would have certain characteristics, and in his case, as we determine or as I determine, was that he fits all the protocol for what Alcubierre was talking about. And interestingly, it was a non-sustainable warp bubble that allowed him to be a linear displacement of 100 miles from Bimini to Miami Beach, because the radar operator tells him on the radio, " The only aircraft I have is over Miami Beach. There's nothing in Bimini," and he gets all upset. And I guess the passengers are getting kind of upset as well.
+That's correct. But as as we still explore this particular story, and we relate it back to the theoretical concepts of Miguel Miguel Alcubierre in 1994, he lays out a very specific procedural thing of why people in a warp bubble how they would feel the momentum. There wouldn't be any momentum. In other words, you could make 90 degree turns. There would be the bubble would have certain characteristics, and in his case, as we determine or as I determine, was that he fits all the protocol for what Alcubierre was talking about. And interestingly, it was a non-sustainable warp bubble that allowed him to be a linear displacement of 100 miles from Bimini to Miami Beach, because the radar operator tells him on the radio, "The only aircraft I have is over Miami Beach. There's nothing in Bimini," and he gets all upset. And I guess the passengers are getting kind of upset as well.
 
 [00:34:50] Art Bell:  
 I'm sure,
@@ -477,7 +474,7 @@ Well, we had some pilots that agreed that they would help fly and chase the UAV.
 I was going to say it is. It was dangerous.
 
 [00:52:27] David Pares:  
-Oh well, yeah, but I mean, sometimes in order to gain the knowledge, you got to take some chances. Sometimes, and it was a calculated risk, I guess. And as it turned out, we didn't do it. But I did take this one step further. I said, " Well, look, my thought on the matter was, if this is produced by thunderstorms and these types of fields, why can't we reproduce it in the lab?"
+Oh well, yeah, but I mean, sometimes in order to gain the knowledge, you got to take some chances. Sometimes, and it was a calculated risk, I guess. And as it turned out, we didn't do it. But I did take this one step further. I said, "Well, look, my thought on the matter was, if this is produced by thunderstorms and these types of fields, why can't we reproduce it in the lab?"
 
 [00:52:52] Art Bell:  
 Right.
@@ -555,13 +552,13 @@ Yeah,
 It would look like it was bent.
 
 [00:56:13] David Pares:  
-Well, it just means that the center of this thing was more compressed than than open when when the system wasn't on. So we got these results, which was very encouraging. And then I also did a test for redshift. If this was truly an effect, then we should be able to detect a redshift in the frequency, and we did. And as we did numbers and measurements on that, that meant that the frequencies were being pulled into the motor. The device that we have, and if everybody in the audience starts looking at the pictures, you'll notice that this thing is shaped like a V. Most people would look at that and say, " Well, it's got to be thrusting." It doesn't thrust; it pulls. So everything goes in towards the V shape, right? Which is well, is extremely unusual because the way this thing is set up, you wouldn't expect that, at least you know the normal observer looking at this thing. But our results have indicated that the the it creates a field, we call it the warp field, but it draws in it into the engine, and we've even gone as far as taking an isolated case, made of glass and wood structure top and bottom, and we have a torsion bar inside, and we mount weights on it.
+Well, it just means that the center of this thing was more compressed than than open when when the system wasn't on. So we got these results, which was very encouraging. And then I also did a test for redshift. If this was truly an effect, then we should be able to detect a redshift in the frequency, and we did. And as we did numbers and measurements on that, that meant that the frequencies were being pulled into the motor. The device that we have, and if everybody in the audience starts looking at the pictures, you'll notice that this thing is shaped like a V. Most people would look at that and say, "Well, it's got to be thrusting." It doesn't thrust; it pulls. So everything goes in towards the V shape, right? Which is well, is extremely unusual because the way this thing is set up, you wouldn't expect that, at least you know the normal observer looking at this thing. But our results have indicated that the the it creates a field, we call it the warp field, but it draws in it into the engine, and we've even gone as far as taking an isolated case, made of glass and wood structure top and bottom, and we have a torsion bar inside, and we mount weights on it.
 
 [00:57:34] Art Bell:  
 Right.
 
 [00:57:35] David Pares:  
-We have ferrous material and non-ferrous material. It pulls the materials, whether makes no difference what it is, it will pull the material on the torsion bar towards the engine, so that's another indicator that the fabric of space is literally being torn, is being moved through solid objects, and being affected by something that's stationary. In this case, a torsion bar which is freely suspended. Now, some people will claim, " Oh, you're just electrifying the air." These experiments only run fifteen seconds at a time. There's no way you can energize or charge the air in that little amount of time.
+We have ferrous material and non-ferrous material. It pulls the materials, whether makes no difference what it is, it will pull the material on the torsion bar towards the engine, so that's another indicator that the fabric of space is literally being torn, is being moved through solid objects, and being affected by something that's stationary. In this case, a torsion bar which is freely suspended. Now, some people will claim, "Oh, you're just electrifying the air." These experiments only run fifteen seconds at a time. There's no way you can energize or charge the air in that little amount of time.
 
 [00:58:18] Art Bell:  
 Right.
@@ -579,7 +576,7 @@ It's actually exponential
 It is
 
 [00:59:06] David Pares:  
-And this is the most exciting part about it and that's why I'm very happy to talk with you about this because this is probably our one. It's not just the discovery that warp, warping of space, happens naturally, but it's also that we can artificially induce it. Now, some will say, " Well, if you're doing this, how come other people aren't doing it?"
+And this is the most exciting part about it and that's why I'm very happy to talk with you about this because this is probably our one. It's not just the discovery that warp, warping of space, happens naturally, but it's also that we can artificially induce it. Now, some will say, "Well, if you're doing this, how come other people aren't doing it?"
 
 [00:59:33] Art Bell:  
 Yes, of course.
@@ -633,7 +630,7 @@ Yes.
 And
 
 [01:03:55] David Pares:  
-This this will work in the atmosphere. It could change the whole transportation systems that we have. In other words, being able to cross the Atlantic, and well, you can set the margins to how fast do you want to go across, but you literally cross the Atlantic in less than a minute. You know how much fuel you'll be able to save, and I know a lot of people are going to say, " Oh, here it goes. This guy's going to be a target now." Well, I can't help progress. I mean, when am I supposed to wait on this for a hundred years until everybody makes their money?
+This this will work in the atmosphere. It could change the whole transportation systems that we have. In other words, being able to cross the Atlantic, and well, you can set the margins to how fast do you want to go across, but you literally cross the Atlantic in less than a minute. You know how much fuel you'll be able to save, and I know a lot of people are going to say, "Oh, here it goes. This guy's going to be a target now." Well, I can't help progress. I mean, when am I supposed to wait on this for a hundred years until everybody makes their money?
 
 [01:04:29] Art Bell:  
 No,
@@ -681,7 +678,7 @@ Well, they're going to have a big fight on their hands legally because these are
 I don't mean to laugh, but they don't care.
 
 [01:11:01] David Pares:  
-Well, I understand that, but you know, I've tried to figure. Well, that's why we also are in the public venue of putting out a lot of our materials, not everything, but letting people know. We've had over seventy-five thousand people hit our site. So if we go away for some reason, there's going to be a lot of people saying, " Hey, what happened to these guys?" And you know, we're spread out all over the country. So you know,
+Well, I understand that, but you know, I've tried to figure. Well, that's why we also are in the public venue of putting out a lot of our materials, not everything, but letting people know. We've had over seventy-five thousand people hit our site. So if we go away for some reason, there's going to be a lot of people saying, "Hey, what happened to these guys?" And you know, we're spread out all over the country. So you know,
 
 [01:11:28] Art Bell:  
 They want to come here. There's a family right now near Area 51 that's about to get kicked out of their property because the government's going to declare eminent domain, take their property, and that's end of that. They're on a hill overlooking Area 51.
@@ -693,7 +690,7 @@ Well, I think we've got a real problem with personal rights and intellectual pro
 Oh
 
 [01:11:54] David Pares:  
-Well, we're we're just you know, then what's the advantage of of doing progress with the advantage of coming up with new out you know new ideas outside the box. I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, " No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
+Well, we're we're just you know, then what's the advantage of of doing progress with the advantage of coming up with new out you know new ideas outside the box. I don't report to anybody, and if I was in a NASA component or other organizations, I'd have to go through design routines, engineering reviews. I would have managers on top of me saying, "No, this is impossible." Hey, I don't care what anybody else thinks. I'm out there as an independent, and I put my money where my mouth is, and I fund this thing. And we do have a donate button that came up because people keep sending us emails. We want to give you money. All right, fine. So you know, and what they're talking about is like $10, $20. They just want to be a part of the development of what we're doing.
 
 [01:12:42] Art Bell:  
 I get it.
@@ -753,9 +750,9 @@ You know, and and that's what our that's what our goal is. And we'll probably. I
 Yeah, I know.
 
 [01:14:30] David Pares:  
-Always comes knocking at my dot my door.
+Always comes knocking at my door.
 
-[01:14:33] Unknown Speaker 2:  
+[01:14:33] Unknown Speaker 1:  
 Everybody's.
 
 [01:14:34] David Pares:  
@@ -776,11 +773,8 @@ We use a lot of that new technology, and if I hadn't, if that stuff hadn't come 
 [01:16:04] Art Bell:  
 I understand. Believe me, I understand. If I ran this program, based and took actions based on the comments that people listened to it early on, middle, and end of the show, God knows what I would do. So you can't listen to people. You have to keep going forward with what you know is right until you figure out maybe I'm wrong or you are right. I mean, you just can't listen to other people. That's all there is to it. Professor, hold on. We'll be right back.
 
-[01:17:14] Unknown Speaker 1:  
-Who's
-
 [01:18:08] Ross Mitchell:  
-The desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
+Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
 
 [01:18:21] Art Bell:  
 Good evening, morning, afternoon, whatever the case may be. This is really serious stuff. My guest is Professor Pares. He's president of the Space Warp Dynamics LLC, his company formed for this reason, a newly formed company that's conducting research and development of the first functional space warp motor. Serious stuff, folks. He teaches as an adjunct professor at the University of Nebraska in Omaha. Teaches astronomy, meteorology, geography, geology. Has taught college physics for six years, over six years now. So understand who you're listening to, professor. So you are in time. How far from the kind of demonstration that you talked about a little while ago?
@@ -798,7 +792,7 @@ There's a lot of work has to still be done. We're we're in the process of buildi
 Right.
 
 [01:19:58] David Pares:  
-I mean these things take months to do. And with our new CNC machine that we bought, we have just got all that software up and running, and we've gone through our testing to actually begin to mill these things out. We have seven of our new fractal designs that have been milled out, and we need sixteen for each one of the for an individual motor. And we can scale these up, we can scale them down. We utilize fractal technology in the sense that it allows us to compress and provide and put into a lot of forward power into the arrays, and to generate these effects that you know we've described over the last hours.
+I mean these things take months to do. And with our new CNC machine that we bought, we have just got all that software up and running, and we've gone through our testing to actually begin to mill these things out. We have seven of our new fractal designs that have been milled out, and we need sixteen for each one of the for an individual motor. And we can scale these up, we can scale them down. We utilize fractal technology in the sense that it allows us to compress and provide and put into a lot of forward power into the arrays, and to generate these effects that you know we've described over the last hour or so.
 
 [01:20:43] Art Bell:  
 How much gain do you get using fractal technology?
@@ -858,7 +852,7 @@ Well, and that that's another thing that again research will prove out what happ
 What about the effect on biologics?
 
 [01:28:59] David Pares:  
-We have taken measurements or radiation measurements off the motor, and it's negligible. It's like seven tenths of one thousandths of a rem of radiation, so we've done the we've done the the measurements. It's nothing. The background radiation is like eight to twelve, and then during the strong side of the sun during the day, you can get up to twenty five microrems. So there's a thousand microrems in one rem, and so we're seven tenths of one thousandths of a of a microrem. So it's negligible. As and here's the other thing, where a lot of people say, " Well, you're heating the air." Well, we have infrared temperature sensors, and we look at the ambient temperature between the arrays. Tell them,
+We have taken measurements or radiation measurements off the motor, and it's negligible. It's like seven tenths of one thousandths of a rem of radiation, so we've done the we've done the the measurements. It's nothing. The background radiation is like eight to twelve, and then during the strong side of the sun during the day, you can get up to twenty five microrems. So there's a thousand microrems in one rem, and so we're seven tenths of one thousandths of a of a microrem. So it's negligible. As and here's the other thing, where a lot of people say, "Well, you're heating the air." Well, we have infrared temperature sensors, and we look at the ambient temperature between the arrays. Tell them,
 
 [01:29:52] Art Bell:  
 So does lightning.
@@ -947,11 +941,8 @@ Oh, you know, I kind of play it down. You know, you know, last week we were work
 [01:37:14] Art Bell:  
 Professor, hold on. I'm going to open the phone lines. So, call.
 
-[01:38:57] Unknown Speaker 3:  
-Street, did my
-
 [01:39:11] Ross Mitchell:  
-When calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
+Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:24] Art Bell:  
 Professor David Pares is my guest. He is building a warp drive, and he really is building a warp drive. Incredible stuff. So if you have questions, the public number nine five two two two five five two seven eight, and you know about Skype, MIT D five North America, MITD55 Worldwide. Professor, welcome back. Are you willing to take a few calls and questions?
@@ -1083,7 +1074,7 @@ Hold it right there. A professor, David Pares, is my guest, and if you're follow
 Midnight in the desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:56:57] Art Bell:  
-Professor David Pares is my guest. He's developing a warp drive, or maybe we should say he has developed a warp drive, and he's trying to get a working model that would demonstrate beyond any anybody's reasonable question that he has done exactly what he says he can do or has done. In other words, get to the next level, and the next level is that level where people are going to go, " My God," and it's also the level where they're going to begin to knock on his door. And I'm sure, well, I'm sure you have anticipated. If it hasn't happened already, at that point it will happen. And then how will you deal with the the DARPs and the NASAs, or are have you already had a call?
+Professor David Pares is my guest. He's developing a warp drive, or maybe we should say he has developed a warp drive, and he's trying to get a working model that would demonstrate beyond any anybody's reasonable question that he has done exactly what he says he can do or has done. In other words, get to the next level, and the next level is that level where people are going to go, "My God," and it's also the level where they're going to begin to knock on his door. And I'm sure, well, I'm sure you have anticipated. If it hasn't happened already, at that point it will happen. And then how will you deal with the the DARPs and the NASAs, or are have you already had a call?
 
 [01:57:51] David Pares:  
 Well, I've not had calls from them. I have had calls from other people through the backwaters, I guess, and and I've just turned them down. And you know, at this point, I I can't take direction from somebody else to take a project over. I'm not done with this, and I won't be done with it. And the anticipation of when this thing is totally completed and we demonstrate beyond any shadow of a doubt what we've done at that juncture, we would look at licensing agreements, I guess.
@@ -1100,7 +1091,7 @@ Right.
 [01:58:43] David Pares:  
 I I know I will not be able to prevent it, but if everybody was in agreement, this could advance civilization to such a degree that we would reduce the famine. The economy would be a boom going into space, and this is something that we have to do as as a civilization, or else we're going to be we're going to die. It's not just taking care of the Earth as good stewards of the land and and water and whatnot, but it's a it's a whole new paradigm shift. We all there are so many people out there that want to go to space. They're anxious to get there, and they want to see what they can do and make their mark into space. But it's a it's a place that's never ending. And once you leave the solar system, you know maybe it's Alpha Centauri, Proxima Centauri, maybe it's Gamma Epsilon, maybe the new one that is 1,400 light years away. I believe this mechanism was sufficient power. Now of course ours is operating on battery at this next plateau that we reach, but there are definitely energy generation systems there, possibly even maybe a small fusion reactor, or fission, or plutonium reactor.
 
-[02:00:02] Unknown Speaker 4:  
+[02:00:02] Unknown Speaker 2:  
 Right.
 
 [02:00:03] Art Bell:  
@@ -1241,7 +1232,7 @@ And on certain occasions, when you get an overage of over 300 kilometers per sec
 [02:05:25] Art Bell:  
 All right, all right,
 
-[02:05:25] Unknown Speaker 5:  
+[02:05:25] Unknown Speaker 3:  
 And
 
 [02:05:26] Art Bell:  
@@ -1265,7 +1256,7 @@ Three and a half years.
 [02:07:09] Art Bell:  
 Three and a half years. So,
 
-[02:07:10] Unknown Speaker 6:  
+[02:07:10] Unknown Speaker 4:  
 Yeah,
 
 [02:07:11] Art Bell:  
@@ -1284,7 +1275,7 @@ Yeah, that was the impetus behind everything of the detective story of correlati
 Right?
 
 [02:07:55] David Pares:  
-Bidirectional flow of energy from ground to space, space to ground, right? All of this was involved in that, and then the subsequent discovery of reading some other papers of the tripoled field structure within the clouds and antimatter. gave all the the various pieces of the puzzle to put together, at least from my perspective, that paralleled Alcubierre's theoretical projections of what space warp would be, what it would look like, and the manifestation of of how it would occur. And that's been the whole big bugaboo about all of this: is all these other teams trying to figure out how do you artificially engage in in warp space? It was non-sustainable from a thunderstorm, but given that concept of the internal structures, that's where it led me to develop this these fractal arrays, or initially these antennas that simulated what happened inside the thunderstorms, and I would also add that a banner day of when we had our first success of actually sensing the warping of space, October fifteenth at six fifteen p.m. I remember that date specifically because that was the date my brother called me, and we had a long conversation. He goes, " You did what?" And he was four years older than me, and he was always the guy punching me in the arm. You know,
+Bidirectional flow of energy from ground to space, space to ground, right? All of this was involved in that, and then the subsequent discovery of reading some other papers of the tripoled field structure within the clouds and antimatter. gave all the the various pieces of the puzzle to put together, at least from my perspective, that paralleled Alcubierre's theoretical projections of what space warp would be, what it would look like, and the manifestation of of how it would occur. And that's been the whole big bugaboo about all of this: is all these other teams trying to figure out how do you artificially engage in in warp space? It was non-sustainable from a thunderstorm, but given that concept of the internal structures, that's where it led me to develop this these fractal arrays, or initially these antennas that simulated what happened inside the thunderstorms, and I would also add that a banner day of when we had our first success of actually sensing the warping of space, October fifteenth at six fifteen p.m. I remember that date specifically because that was the date my brother called me, and we had a long conversation. He goes, "You did what?" And he was four years older than me, and he was always the guy punching me in the arm. You know,
 
 [02:09:29] Art Bell:  
 Yeah, sure.
@@ -1298,7 +1289,7 @@ Well, let that be in the history books. William, you're on the air with Professo
 [02:09:52] Caller 3 (William):  
 Yes. Hey, Art. Hey, Professor. How you doing?
 
-[02:09:53] Unknown Speaker 7:  
+[02:09:53] Unknown Speaker 5:  
 Good.
 
 [02:09:54] Caller 3 (William):  
