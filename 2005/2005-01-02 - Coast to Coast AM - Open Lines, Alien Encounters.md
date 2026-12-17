@@ -62,7 +62,7 @@ If I had not saw them, yeah, had I not seen them, I would have thought maybe it 
 Could it have been a bizarre episode accompanied by something in your imagination? Could that be, or what? You know, was there any way for you to discern that you were fully conscious? You know, reach down, pinch yourself, whatever.
 
 [00:14:11] Caller 1 (Mary):  
-I was. I was walking around. I was- I actually went outside and was walking around. I was- I could- I was talking to my husband, but I was also experiencing this. How else do you explain something else being in your body? It's hard to tell you.
+I was. I was walking around. I was- I actually went outside and I was walking around. I was- I could- I was talking to my husband, but I was also experiencing this. How else do you explain something else being in your body? It's hard to tell you.
 
 [00:14:29] Art Bell:  
 I don't know. What do you? All right. What do you think the intent was of what was done to you? What? Why? Any idea? Guess.
@@ -110,7 +110,7 @@ No intrusion.
 Yeah. Well, I don't know about that.
 
 [00:16:34] Caller 1 (Mary):  
-There was none of that. It was like a child touching things and walking for the first time. So it was really unique experience for me too.
+There was none of that. It was like a child touching things and walking for the first time. So it was really a unique experience for me too.
 
 [00:16:45] Art Bell:  
 Well, that's a very interesting description, like a child doing something for the first time. That's what it would be like too.
@@ -743,7 +743,7 @@ Galloway Township is kind of a rural area. We're on the outside of Atlantic City
 Yes.
 
 [00:51:38] Caller 6 (Mike):  
-And we were dispatched. This going back in October, and I've been trying to call you. I'm glad I got through. I don't know if you've ever heard of the Jersey Devil? It's like an old wives' tale.
+And we were dispatched. This is going back in October, and I've been trying to call you. I'm glad I got through. I don't know if you've ever heard of the Jersey Devil? It's like an old wives' tale.
 
 [00:51:47] Art Bell:  
 Oh, I absolutely have. Yes,
@@ -818,7 +818,7 @@ Whatever was hit should have been real dead.
 Oh yeah, if it was a deer, that's why we went back the next day. If he hit something, it would have been thrown to the side of the road. There would have been enough trees to stop it from going too far into the woodline, but we didn't see anything except those like ostrich-sized footprints, and we didn't follow it into the Pine Barrens. But I'm just like it was too strange.
 
 [00:54:54] Art Bell:  
-So you reported as possibly the Jersey Devil. Have you heard the end of this yet?
+So you reported it as possibly the Jersey Devil. Have you heard the end of this yet?
 
 [00:55:00] Caller 6 (Mike):  
 Well, this back in October, there was no follow-up. You know, I never heard from insurance companies or whatever. But-
@@ -1061,7 +1061,7 @@ Well, we're the only ones with free will.
 Well, yeah, but you met a dog on the other side, sir. That says a couple things here and there, right?
 
 [01:12:06] Caller 9:  
-Oh, definitely. I believe everything, all things are connected, like every bit of energy, like quantum physics level. Well, whether it's a dog or a plant, or it's all one thing.
+Oh, definitely. I believe everything, all things, all things are connected, like every bit of energy, like quantum physics level. Well, whether it's a dog or a plant, or it's all one thing.
 
 [01:12:17] Art Bell:  
 All right, good enough. That's an interesting story to contemplate. He only had a dream, but in the dream, he was with the dog that was going through the door that had, in fact, died. Now, what does that say about us? About our abilities? About dogs and souls? A lot, I suppose. First-time caller line. Oh no, no, special line. You're on the air.
@@ -1727,10 +1727,10 @@ You know, it's just it's something I've never seen.
 It's my natural instinct to ask these kinds of questions.
 
 [01:41:01] Caller 15:  
-Oh no, it's cool. If I could try to explain it, I would the best way say it looks like a football, but not a football.
+Oh no, it's cool. If I could try to explain it, I would, the best way to say it, looks like a football, but not a football.
 
 [01:41:08] Art Bell:  
-All right, that's something. That's something. Anyway, so this something that looks like a football but isn't lands.
+All right, that's something. That's something. Anyway, so this is something that looks like a football but isn't lands.
 
 [01:41:16] Caller 15:  
 I assumed it landed, stopped. At that point, I'm, you know, I'm trying to figure out what's going on here. I can't understand what's going on here. I don't know if I'm dreaming or what, whatever it is. So anyway, I don't know if it was a door or something opened up, but a light hit me in my face. I couldn't see, but I know it's a light. And you know how you hear stories about they say they talk to you, but they like they communicate with your mind.
@@ -1964,7 +1964,7 @@ Oh, I don't know. I mean, I wasn't afraid. I mean,
 Well, I'm talking about an experience. No, one that's going to help you out with this. Now, listen to me. What I want you to do is consider going to somebody for regressive hypnosis. You can recover those three hours. You may not want to know, but if you do want to know, it's possible.
 
 [01:56:25] Caller 16 (Pat):  
-Ooh, I don't know if I have that kind of heart. I really don't. I mean, I wasn't afraid at the time that I was experiencing. Actually, again, it was the closest thing that I could explain what it looked like. Have you ever seen black shiny rock with sparkles in it?
+Ooh, I don't know if I have that kind of heart. I really don't. I mean, I wasn't afraid at the time that I was experiencing it. Actually, again, it was the closest thing that I could explain what it looked like. Have you ever seen black shiny rock with sparkles in it?
 
 [01:56:44] Art Bell:  
 I guess I have.
@@ -2396,13 +2396,13 @@ Yes, that's what it was.
 But in the sky.
 
 [02:16:14] Caller 21 (Diane):  
-But in the sky, and then in the middle, I looked at the middle one, and I thought him to be a king, and he was wearing but a small crown, a small ring, and then at each point was these jewels, and he was looking down at what he was holding, and it was a globe.
+But in the sky, and then in the middle, I looked at the middle one, and I thought him to be a king, a king, and he was wearing but a small crown, a small ring, and then at each point was these jewels, and he was looking down at what he was holding, and it was a globe.
 
 [02:16:34] Art Bell:  
 This sounds like a cartoon almost.
 
 [02:16:36] Caller 21 (Diane):  
-Oh, many of these things do. And then the third thing was about, as I remember, was about five rows of what I thought to look exactly like fractions that we learned, that I learned in junior high fractions in a row, all going down. Now I said to myself, I said, I heard myself say, "Does anybody else see this?" And two, nobody else was around, no cars, nothing. And I then I thought, "Oh, this is just normal. We see this every day." And then I was back in the park. We had an out-of-body experience.
+Oh, many of these things, many of these things do. And then the third thing was about, as I remember, was about five rows of what I thought to look exactly like fractions that we learned, that I learned in junior high fractions in a row, all going down. Now I said to myself, I said, I heard myself say, "Does anybody else see this?" And two, nobody else was around, no cars, nothing. And I then I thought, "Oh, this is just normal. We see this every day." And then I was back in the park. We had an out-of-body experience.
 
 [02:17:14] Art Bell:  
 Well, what- You think so? That other lady said that, yeah, when she got back, the world, the streets, the cars, the buzz of New York City-it was all back. But during that time, it was all gone. Same thing, huh?
@@ -2654,7 +2654,7 @@ Yes, sir. I'm 32.
 Okay.
 
 [02:29:58] Caller 25 (Ron):  
-And time, I was about seven years old, I think, and my parents used to send the three youngest of us boys out of the five to my aunt and uncle's up Connecticut every summer for summer vacation. Ah! And I'm not real sure how to explain what it was, but us, my aunt and uncle took us to my two brothers and I took us to a local lake. They used to take us to go swimming and just picnic and that. And my two brothers and I were out in the water. I didn't quite know how to swim yet, and the water was about chest high to me. And my two brothers were out a little bit deeper, and they were calling me, "Come on, come on, Iron Ron, come on!" And just being brothers, I know how they are, and I was afraid to go out because I'm thinking they're going to dunk me and grab me and hold me under and all that. And there, and I kept saying, no, it's too far out. And they said, no, look, you know, look how you know it was up to their waist. They were taller than I was, but what it was, they were on a rock, and they were just trying to get me to come out there, and they were going to mess with me. And right on the other side of this rock was a really deep drop-off. And my two brothers, you know, kept egging me on, come on, come on, come on. And I didn't want to go because I knew they were going to do something. Well, my aunt and uncle end up calling us in for that, you know, have a picnic, have a sandwich, and so my two brothers start going in, and when as they start going in, after they got past me, I start going out deeper because I wanted to really see if it was still shallow.
+And time, I was about seven years old, I think, and my parents used to send the three youngest of us boys out of the five to my aunt and uncle's up to Connecticut every summer for summer vacation. Ah! And I'm not real sure how to explain what it was, but us, my aunt and uncle took us to my two brothers and I took us to a local lake. They used to take us to go swimming and just picnic and that. And my two brothers and I were out in the water. I didn't quite know how to swim yet, and the water was about chest high to me. And my two brothers were out a little bit deeper, and they were calling me, "Come on, come on, Iron Ron, come on!" And just being brothers, I know how they are, and I was afraid to go out because I'm thinking they're going to dunk me and grab me and hold me under and all that. And there, and I kept saying, no, it's too far out. And they said, no, look, you know, look how you know it was up to their waist. They were taller than I was, but what it was, they were on a rock, and they were just trying to get me to come out there, and they were going to mess with me. And right on the other side of this rock was a really deep drop-off. And my two brothers, you know, kept egging me on, come on, come on, come on. And I didn't want to go because I knew they were going to do something. Well, my aunt and uncle end up calling us in for that, you know, have a picnic, have a sandwich, and so my two brothers start going in, and when as they start going in, after they got past me, I start going out deeper because I wanted to really see if it was still shallow.
 
 [02:31:25] Art Bell:  
 Hold that thought, Ron. Hold that thought. We'll bring you back after the break. It is coming as inevitably as the sun in the morning. Ah, I'll be in bed by then, of course.
@@ -3038,7 +3038,7 @@ It was inside in the judge's chambers.
 See, that's even more impressive.
 
 [02:52:03] Caller 30 (Donna):  
-And he said, "Well, my goodness!" We were just looking at. Of course, we were happy, so we were smiling and everything.
+And he said, "Well, my goodness!" We were just looking at it. Of course, we were happy, so we were smiling and everything.
 
 [02:52:10] Art Bell:  
 Of course. And now, has it all worked out well? Have you lived happily ever after?
