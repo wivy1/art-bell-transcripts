@@ -485,22 +485,22 @@ I can see it clearly. Yes.
 As if someone had hit this man with either a fist or a stick. This is just remarkable. You don't see that in paintings. I mean, these are details here that are just remarkable. All right. A beating.
 
 [01:29:40] Art Bell:  
-All right. What the argument about how old this shroud is?
+All right. The argument about how old this shroud is.
 
 [01:29:43] Gilbert Lavoie:  
 Okay.
 
 [01:29:43] Art Bell:  
-I know that there's been carbon dating, which would seem to argue with the time period that it ought to be in. Right. When Jesus was crucified. So when does carbon dating say this shroud is from, and is it why is it wrong?
+I know that there's been carbon dating, which would seem to argue with the time period that it ought to be in. Right. When Jesus was crucified. So when does carbon dating say this shroud is from, and why is it wrong?
 
 [01:30:04] Gilbert Lavoie:  
-Okay, in by that the carbon dating occurred in 1988, and that is I have been studying the cloth about ten years when that came out. Being a physician, I deal with data all the time, and we're trained to look at data, and so we're also trained to question data if it comes back and it doesn't seem to fit the circumstances. Well, anyway, when the 1988 data came back on the carbon dating, I accept I accepted that date.
+Okay. The carbon dating occurred in 1988. And that is, I have been studying the cloth about ten years when that came out. Being a physician, I deal with data all the time, and we're trained to look at data, and so we're also trained to question data if it comes back and it doesn't seem to fit the circumstances. Well, anyway, when the 1988 data came back on the carbon dating, I accept I accepted that date.
 
 [01:30:36] Art Bell:  
 What did it say?
 
 [01:30:37] Gilbert Lavoie:  
-It said that the cloth was a 14th century cloth. Cloth is in other words made in the 14th century. Simply because in carbon dating, that's when the plant was would have been like picked from the ground, and I feel it was a 14th century cloth. I accepted that date, and you sort of it was sort of like two truths sort of colliding, and I had a buzz in my head. I said something's going on here. Anyway, I said, well, I'm going to I accepted that date, and I actually went out and made presentations and whatever, stating that the shroud was actually a 14th century artifact, and then I would show my pictures and the work that I had done, and it was very interesting because my audiences would say they'd end up doubting all the carbon dating, and I said, well, I must be doing something right. So I decided to being here in Boston. I went to MIT and started studying the scientific literature with regard to carbon dating.
+It said that the cloth was a 14th century cloth. Cloth is in other words made in the 14th century. Simply because in carbon dating, that's when the plant would have been like picked from the ground, and I feel it was a 14th century cloth. I accepted that date, and you sort of- it was sort of like two truths sort of colliding, and I had a buzz in my head. I said something's going on here. Anyway, I said, well, I'm going to I accepted that date, and I actually went out and made presentations and whatever, stating that the shroud was actually a 14th century artifact, and then I would show my pictures and the work that I had done, and it was very interesting because my audiences would say they'd end up doubting all the carbon dating, and I said, well, I must be doing something right. So I decided to- being here in Boston, I went to MIT and started studying the scientific literature with regard to carbon dating.
 
 [01:31:40] Art Bell:  
 Sure.
@@ -512,7 +512,7 @@ And I came to find the following a fascinating thing. The when they when we do s
 Yes, sir.
 
 [01:31:59] Gilbert Lavoie:  
-From the point of view of care and therapy. Anyway, the scientific protocol that the carbon daters used, they stated that they should take six samples from the shroud and send it to seven labs to be get the best results, right? Now, and of course, the reason for that throughout the carbon dating literature and all the literature when you do sampling and everyone who does this kind of work, either in chemistry, physics, or whatever, biology, epidemiology, we know that you need to have a number of samples to be sure that the samples that you have are representative of the material you're testing.
+From the point of view of care and therapy. Anyway, the scientific protocol that the carbon daters used, they stated that they should take six samples from the shroud and send it to seven labs to get the best results, right? Now, and of course, the reason for that throughout the carbon dating literature and all the literature when you do sampling and everyone who does this kind of work, either in chemistry, physics, or whatever, biology, epidemiology, we know that you need to have a number of samples to be sure that the samples that you have are representative of the material you're testing.
 
 [01:32:40] Art Bell:  
 Sure.
@@ -542,7 +542,7 @@ It was in fact from an area of the shroud that was near a repair area or at a re
 Oh,
 
 [01:34:21] Gilbert Lavoie:  
-It was at a it was at a.
+It was at a- it was at a-
 
 [01:34:25] Art Bell:  
 Well, why would they take it from a repaired area in the first place?
