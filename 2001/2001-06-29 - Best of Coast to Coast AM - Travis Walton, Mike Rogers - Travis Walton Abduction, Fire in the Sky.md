@@ -336,13 +336,15 @@ Yeah, in a way, you're like Travis. Common sense returned about a quarter mile d
 Right.
 
 [00:16:15] Art Bell:  
-So it hit both of you really the same way. Utter absolute panic. I I do understand. And so then you began. You finally stopped the truck. Is that right?
+So it hit both of you really the same way, utter, absolute panic. I, I do understand. And so then you began... you finally stopped the truck. Is that right?
 
 [00:16:23] Mike Rogers:  
 Yeah, did stop the truck a quarter mile down the road. Just hit the brakes and stopped.
 
 [00:16:27] Art Bell:  
-All right, both of you, hold on one second. We'll be right back to you. My guests are Mike Rogers and Travis Walton. Now to Travis Walton and Mike Rogers. I'll try to give them equal top billing here as we go along. Back with you again. So Mike, the truck stops, and you say what?
+All right, both of you, hold on one second. We'll be right back to you. My guests are Mike Rogers and Travis Walton.
+
+Back now to Travis Walton and Mike Rogers. I'll try to give them equal top billing here as we go along. Back with you again. So Mike, the truck stops, and you say what?
 
 [00:16:51] Mike Rogers:  
 Well, Ken and I looked at each other, and nobody said anything for a moment.
@@ -363,7 +365,9 @@ Right, and we're yeah we're standing there in the dark, and it was even the moon
 Oh, that's a pretty big difference. Yeah. And as a matter of fact, I would think the other guys would resent the way the movie portrayed them.
 
 [00:19:12] Mike Rogers:  
-Well, yeah, there has been little of that. Well, for all of us, I guess there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and had any, you know, know, look, see, when in reality everybody went back, and one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back, is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys are getting in, we looked back over in the direction that this thing had been, and a light. This thing never really got above the treetops. It just you could see the light. I mean, it lifted up and streaked away to the northeast.
+Well, yeah, there has been a little of that. Well, for all of us, I guess there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and had any, you know, know, look-see, when in reality everybody went back.
+
+And one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys are getting in, we looked back over in the direction that this thing had been, and a light. This thing never really got above the treetops. It just... you could see the light. I mean, it lifted up and streaked away to the northeast.
 
 [00:20:04] Art Bell:  
 Oh my! Well, now see, they missed that one in the movie too, really.
