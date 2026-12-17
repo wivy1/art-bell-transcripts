@@ -421,7 +421,7 @@ Oh, absolutely. I think the Eden paradise is an expression of that same collecti
 All right, Dave, we've got to hold it right there. We're going to take a break here at the bottom of the hour. We'll be back and open the telephone lines for Dave Talbott, who's talking about Velikovsky and more.
 
 [00:55:18] Ross Mitchell:  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-825, callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:55:42] Art Bell:  
 Worlds in collision? Could they have been? Could the solar system have been aligned, as Dave Talbott, an extension of some of Velikovsky's work suggests. If you have questions, we'd be glad to try and answer them for you, or engage in any discussion you would like. We'll give you the full. All right, back now to Dave Talbott. Dave, you there?
@@ -1287,4 +1287,5 @@ Now, I want to remind everybody that next week, Dr. Raymond Moody is going to be
 
 And I guess this is my last opportunity, and I mean my last opportunity, to urge you to call and get our newsletter After Dark. This is it. The deadline is in about two hours. Two hours from now. After that, your opportunity to get the premiere issue is gone. Only Visa and Mastercard orders. Repeat, only Visa and Mastercard orders. Do it now or be sorry. The number is 1-800-917-4278. Again, 1-800-917-4278. For everybody at the network, thank you and good night.
 
+[01:55:30] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
