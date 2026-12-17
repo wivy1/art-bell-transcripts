@@ -706,8 +706,8 @@ And she, I believe, spoke to him because she's you know friends with him sociall
 [00:54:21] Art Bell:  
 So obviously, she didn't want to press any more. He didn't want to talk about it. All right, both of you, hold on a moment. We'll be right back.
 
-[00:54:44] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+[00:54:44] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:55:55] Art Bell:  
 Yes, it is, and Richard C. Hoagland is here, along with David Giammarco, and to be joined shortly by Stephen Bassett in Washington D.C. or actually just outside, but in the Beltway area. So if you'll stand by, we've got a lot planned for you tonight and a lot so we'll be right back.
@@ -922,7 +922,7 @@ It's like you know. In other words, this is big stuff, and big stuff is going to
 [01:13:17] Art Bell:  
 All right, now hold on, you two. We're at the top of the hour. I can almost envision now not only the face ride. I mean, in a Disney theme park about Mars, there'd be a face ride, and probably there'd be a, you know the Abe Lincoln that has motion? They'd probably have a Richard C. Hoagland that would have motion, you know, he'd move around, maybe point toward Mars, or Osiris, or his arm would it, you know, it'd be at 19.5 or something. I'm Art Bell.
 
-[01:14:21] Ross Mitchell:  
+[01:14:21] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:14:38] Art Bell:  
@@ -1033,7 +1033,7 @@ She has seen the movie as far as I know.
 [01:29:50] Art Bell:  
 All right, good. Well then, her input is going to be fascinating. All right, stay right there, Richard C. Hoagland, and soon the gal who's been making faces for Richard for a long time now. Ha ha ha. Kynthia. I'm Art Bell.
 
-[01:30:55] Ross Mitchell:  
+[01:30:55] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:31:02] Art Bell:  
@@ -1324,7 +1324,7 @@ Good night, Kynthia.
 [01:51:28] Art Bell:  
 All right. When we come back, Richard C. Hoagland and Thomas Van Flandern will continue. I'm Art Bell from the High Desert. This is Coast to Coast and Beyond AM.
 
-[01:52:27] Ross Mitchell:  
+[01:52:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:52:54] Art Bell:  
@@ -1480,7 +1480,7 @@ Remember, I'm not alone. The Disney Corporation has said exactly the same thing.
 [02:10:25] Art Bell:  
 All right, both of you hold. We're at the bottom of the hour. Never to be disappointed. My guests are Richard C. Hoagland, who wrote the book on Cydonia all those years ago, which you can get, by the way, at `Amazon.com`, through his website, of course, through my website, and astronomer Dr. Thomas Van Flandern. I'm Art Bell.
 
-[02:11:12] Ross Mitchell:  
+[02:11:12] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:12:03] Art Bell:  
