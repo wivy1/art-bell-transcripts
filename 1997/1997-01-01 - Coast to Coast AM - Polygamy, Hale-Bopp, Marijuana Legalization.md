@@ -1951,7 +1951,7 @@ Yes.
 And I'm hearing you on 1500 KSTP in Saint Paul, Minneapolis, Minnesota.
 
 [01:33:25] Art Bell:  
-Do the wild thing. It's seven zero two seven two seven one two nine five. That's all right. I had to eliminate it. You hit touch tones and we knock them out, sir.
+Do the wild thing. It's 702-727-1295. That's all right. I had to eliminate it. You hit touch tones and we knock them out, sir.
 
 [01:33:34] Caller 30 (Val):  
 Yeah, I know. I just pressed the button by accident.
