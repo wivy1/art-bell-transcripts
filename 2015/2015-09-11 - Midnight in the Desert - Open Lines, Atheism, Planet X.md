@@ -2776,7 +2776,7 @@ Yes.
 Explain to me how that handful of nothing is going to create a universe out of itself. Everything around us, the entire universe, it created itself from nothing. Something had to create it, and if he would say, "Well, it took trillions and trillions of years," then I was going to say, "If I fly up in an airplane and at ten thousand feet and throw a deck of cards out. What are the odds against that deck of cards at ten thousand feet landing back on the ground, perfectly stacked, neatly, all suits in order, in numerical order? I mean, what trillions and zillions to one? So much more.
 
 [02:17:32] Art Bell:  
-Yeah, I I do get what you're saying, and you might have been a worthy opponent for for Matt. and I'm so sorry. I, you know that the show is ending, and that's not much I can do about it. I'm just shocked. I I'm shocked that we didn't get a better opposition from Matt. Aren't you?
+Yeah, I I do get what you're saying, and you might have been a worthy opponent for for Matt. and I'm so sorry. I, you know that the show is ending, and there's not much I can do about it. I'm just shocked. I I'm shocked that we didn't get a better opposition from Matt. Aren't you?
 
 [02:17:53] Caller 33 (John):  
 Yes, and to me, science proves God. If you got the time to sit down and talk it out.
