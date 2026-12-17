@@ -2808,4 +2808,4 @@ So. Do it.
 All through the universe, from east to west, from north to south. Good night, y'all.
 
 [02:54:44] Art Bell:  
-Ha ha that was east of the Rockies somewhere. Well, I guess that's it. She said it very well from the high desert. Good night, y'all.
+Ha ha that was east of the Rockies somewhere. Well, I guess that's it. She said it very well. From the high desert, good night, y'all.
