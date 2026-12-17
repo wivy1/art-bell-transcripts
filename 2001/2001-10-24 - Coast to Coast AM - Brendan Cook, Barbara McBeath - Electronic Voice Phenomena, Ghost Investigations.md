@@ -2822,7 +2822,7 @@ We'll do that. Anything else?
 Oh no, it's fine.
 
 [02:39:41] Art Bell:  
-All right. Thank you very much. What do you two want? I mean, you're not selling anything. You're only mildly suggesting people try for themselves or saying they can. So it's not like you're recruiting. You're not selling a newsletter. You're not selling anything at all. So what is it you want?
+All right. Thank you very much. What do you two want? I mean, you're not selling anything. You're only mildly suggesting people try it for themselves or saying they can. So it's not like you're recruiting. You're not selling a newsletter. You're not selling anything at all. So what is it you want?
 
 [02:40:05] Brendan Cook:  
 Ah, really? What we want from all of this, you know, is for one and thanks to you to be able to present this to people and show them that this is a real phenomenon that's taking place. And like we said before, for the people who think this is something they want to do, for them to go out and try it. And other than that, you know, it's really a re-education thing because people automatically have a preconceived notion of what a ghost is, thanks to Hollywood, and you know it isn't that. Not all hauntings take place on Indian burial grounds. Right. Not everything is a poltergeist. You know, it's really quite different from what Hollywood portrays it as. So really, all we want is for people to listen to these voices, check out our website. We will never charge for anything. Never charge for access to the website. There's really no point to it.
@@ -2840,7 +2840,7 @@ Or I suppose many even send you tapes.
 No, actually they haven't sent tapes yet, and I think that's really just because we're leery about giving out an address.
 
 [02:41:45] Art Bell:  
-I understand very well, even now more than ever. All right, well, you two, as always. It has been. I'm not going to say fun. It has been extremely educational and totally freaky, but this has been the best one yet. No question about it.
+I understand very well, even now more than ever. All right, well, you two, as always, it has been... I'm not going to say fun. It has been extremely educational and totally freaky, but this has been the best one yet. No question about it.
 
 [02:42:03] Barbara McBeath:  
 Well, we appreciate the opportunity to come on.
