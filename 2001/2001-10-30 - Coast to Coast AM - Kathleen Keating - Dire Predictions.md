@@ -2876,10 +2876,10 @@ Yeah, and if anything new and spectacular comes up,
 I'll let you know.
 
 [02:30:20] Art Bell:  
-All right. Okay.
+All right. Take care.
 
 [02:30:21] Kathleen Keating:  
-Take care. Take care. God bless.
+Take care. God bless.
 
 [02:30:22] Art Bell:  
 Good night from the high desert.
