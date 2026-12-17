@@ -5,7 +5,7 @@
 **Topics:** Poltergeist Encounters, Broadband over Power Lines, Open Lines  
 
 [00:00:28] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be in the prolific time zones circling this Earth, all of which are covered one way or the other by this program known as Coast to Coast AM. I'm Art Bell. But whatever. Great to have you here, an honor to be here. And tonight we're going to have open lines. When I say open lines, I mean anything goes. Rip them, tear them, old-fashioned open lines. All I ask is that you try and have something very interesting to say. If you just want to say hi, then hey, hi. But if you have something really dramatic, really interesting to say, then I'm all over it. So we'll get to that shortly, and also in a moment, we're going to do a couple things on ham radio tonight. The first is a ham operator that I talked to on actually I talked to him on 160 meters, which is down just actually above the broadcast band, and he's all the way over in Florida. But of late, he has begun to send me some emails indicating there's something in his house that ought not be there. His name is Tom, and for the hams in the audience, he is KN4LF. That's Kilowatt Nancy 4 London Foxtrot, and something very strange has begun to happen in Tom's house. In a moment, we'll tell you all about it. All right, as mentioned, I talked to Tom on 160 meters. He's all the way in Florida, so he's one of the first guys got here my new antenna when I got on with it on that very low band, huh, Tom?
+From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be in the prolific time zones circling this Earth, all of which are covered one way or the other by this program known as Coast to Coast AM. I'm Art Bell. But whatever. Great to have you here, an honor to be here. And tonight we're going to have open lines. When I say open lines, I mean anything goes. Rip them, tear them, old-fashioned open lines. All I ask is that you try and have something very interesting to say. If you just want to say hi, then hey, hi. But if you have something really dramatic, really interesting to say, then I'm all over it. So we'll get to that shortly, and also in a moment, we're going to do a couple things on ham radio tonight. The first is a ham operator that I talked to on actually I talked to him on 160 meters, which is down just actually above the broadcast band, and he's all the way over in Florida. But of late, he has begun to send me some emails indicating there's something in his house that ought not be there. His name is Tom, and for the hams in the audience, he is KN4LF. That's Kilowatt Nancy 4 London Foxtrot, and something very strange has begun to happen in Tom's house. In a moment, we'll tell you all about it. All right, as mentioned, I talked to Tom on 160 meters. He's all the way in Florida, so he's one of the first guys who got to hear my new antenna when I got on with it on that very low band, huh, Tom?
 
 [00:02:29] Tom:  
 Oh yeah, absolutely. He had a beautiful signal.
@@ -260,7 +260,7 @@ Oh, it's just overwhelming, and I was able to. She was here long enough during t
 Okay, exactly. Describe, Sarah.
 
 [00:12:23] Tom:  
-Well, she was about four feet tall. Appeared to be a young girl, child, maybe six, seven, eight years old. Wearing what I would consider to be nineteenth-century clothing, kind of like Little House on a Prairie type of dresses. She had long brown hair. She had brown eyes.
+Well, she was about four feet tall. Appeared to be a young girl, child, maybe six, seven, eight years old. Wearing what I would consider to be nineteenth-century clothing, kind of like Little House on a Prairie type of dresses. She had long brown hair and she had brown eyes.
 
 [00:12:42] Art Bell:  
 Wow. And she was there for how long? Just an instant?
@@ -434,7 +434,7 @@ Yeah. Yeah, and you know, he's almost 21.
 But still, I mean, you say go ahead and stay up. Nah, I'm going to bed.
 
 [00:17:55] Ann:  
-I'm going to bed. And one morning he got up, and something had happened to us, you know. So much has happened, and I got up and I. We were telling the kids about it, and he looked at me. He says, "Well, well, you in my room shaking my bed to wake me up?" And I said, "No." He says, "Well, something shook my bed," and he says, "I got up." He says, "I thought you were in here," and I said, "No, it wasn't me." And then he had a friend stay the night with us, just recently this past week, and they were in there on the computer together, and all of a sudden we have this huge china cabinet in our dining room, and they kept hearing something hitting the glass of the like knocking on the glass of the china cabinet, and know, they would get up and go, you know, go look, and there was nothing there. And then you could hear the door knobs rattling, and you'd hear, you know, nothing's there. And then we had this big screened porch, and the door opens and closes. It'll open, and you can hear it slam. Open and slam.
+I'm going to bed. And one morning he got up, and something had happened to us, you know. So much has happened, and I got up and I. We were telling the kids about it, and he looked at me. He says, "Well, were you in my room shaking my bed to wake me up?" And I said, "No." He says, "Well, something shook my bed," and he says, "I got up." He says, "I thought you were in here," and I said, "No, it wasn't me." And then he had a friend stay the night with us, just recently this past week, and they were in there on the computer together, and all of a sudden we have this huge china cabinet in our dining room, and they kept hearing something hitting the glass of the like knocking on the glass of the china cabinet, and know, they would get up and go, you know, go look, and there was nothing there. And then you could hear the door knobs rattling, and you'd hear, you know, nothing's there. And then we had this big screened porch, and the door opens and closes. It'll open, and you can hear it slam. Open and slam.
 
 [00:19:05] Art Bell:  
 Boy, this really does sound like the classic, you know, how they define a poltergeist.
@@ -761,7 +761,7 @@ Music all Pahrump in the night.
 That's it.
 
 [00:52:48] Caller 3 (Steve):  
-Hey, listen, I've had an experience. And first off, I want to tell you that before this experience, I was agnostic and probably more atheist than agnostic. I lived in L.A. in 1980 in Manhattan Beach specifically, and we had a party around Christmas, a few days before Christmas, and the easiest, quickest way to get to Lynwood where the party was straight down Imperial Highway. Well, if you go down Imperial Highway, you go through South Central, L.A., which is a pretty rough part of town.
+Hey, listen, I've had an experience. And first off, I want to tell you that before this experience, I was agnostic and probably more atheist than agnostic. I lived in L.A. in 1980 in Manhattan Beach specifically, and we had a party around Christmas, a few days before Christmas, and the easiest, quickest way to get to Lynwood, where the party was, was straight down Imperial Highway. Well, if you go down Imperial Highway, you go through South Central, L.A., which is a pretty rough part of town.
 
 [00:53:28] Art Bell:  
 Sure, it is.
@@ -1073,7 +1073,7 @@ Yeah, and then all of a sudden you hear your name spoken.
 Oh. You
 
 [01:11:15] Caller 5:  
-Yeah, just real clear as a bell, and then and you look around, you look out the window, and there's nothing there but the sea and the sand. You know, that was pretty interesting,
+Yeah, just real clear as a bell, and then and you look around and you look out the window, and there's nothing there but the sea and the sand. You know, that was pretty interesting,
 
 [01:11:27] Art Bell:  
 And that happened to both of you?
@@ -1334,7 +1334,7 @@ Yes, I. Well, Young Guns I saw. Yes.
 Okay, well, in Young Guns II, it starts out in 1950, and this actually happened in 1950. This 92-year-old guy comes out of the desert, and he met an attorney. Drives up in a 1949 Chevrolet, and he's getting ready to die, and he wants to go before the New Mexico governor to get the pardon that Governor Wallace promised Billy the Kid in 1881, if he would turn state's evidence against the bad guys. You know, the Lincoln County War, and he had several older people that identified him, the real Billy the Kid, and but he was not given his pardon. So anyway, I guess they're trying to settle this once and for all. But I wish you, and I think there's a lot of your listeners out there would wish that you could get the sheriff of De Baca County as a guest on your show.
 
 [01:21:42] Art Bell:  
-All right, suggestion noted. Has anybody noticed that westerns are coming back? Have you noticed what, in fact, with a vengeance? All of a sudden, we're beginning to get westerns again. I think it's great. You seen the one on HBO yet? They kind of hope to follow up the Sopranos with their new hit. Oh gosh, what's the name of that? Ramona's going to come in, rushing in here any moment now, and tell me. At any rate, westerns are definitely. What was that? Yell it again. I get a yell six seconds later. You know. Yes. Deadwood. Deadwood. Thank you. That's the HBO hit, Deadwood, and it's I've yet to decide about it. There was a fair amount of gratuitous violence in it. However, there was a fair amount of gratuitous violence in Deadwood. We have a unique history in America, don't we? With our Old West, there is I suppose the samurai warrior in Japan might be a parallel of sorts. But I mean, it is certainly our American Wild West, and Deadwood was right in the middle of that. Does have a very very unique history, and of course I'm in the Old West right here, gold mining country actually. East of the Rockies, you're on the air. Hi. Hello.
+All right, suggestion noted. Has anybody noticed that westerns are coming back? Have you noticed what, in fact, with a vengeance? All of a sudden, we're beginning to get westerns again. I think it's great. You seen the one on HBO yet? They kind of hope to follow up the Sopranos with their new hit. Oh gosh, what's the name of that? Ramona's going to come in, rushing in here any moment now, and tell me. At any rate, westerns are definitely. What was that? Yell it again. I get a yell six seconds later. You know. Yes. Deadwood. Deadwood. Thank you. That's the HBO hit, Deadwood, and it's I've yet to decide about it. There was a fair amount of gratuitous violence in it. However, there was a fair amount of gratuitous violence in Deadwood. We have a unique history in America, don't we? With our Old West, there is I suppose the samurai warrior in Japan might be a parallel of sorts. But I mean, it is certainly our American Wild West, and Deadwood was right in the middle of that. Does have a very very unique history, and of course I'm in the Old West right here, in gold mining country, actually. East of the Rockies, you're on the air. Hi. Hello.
 
 [01:23:08] Caller 9 (Wayne):  
 Hello. This is Wayne.
@@ -1823,7 +1823,7 @@ Yes, I did.
 I find that very impressive. I don't know why. It's just there's something about things flying through. Things don't do that. Period.
 
 [01:44:16] Caller 14 (Theo):  
-And then one day I was we were at home and talcum powder. We were sitting on the bed talking and talcum powders powder started flying through the air. But this is the one thing that got us that made us move. Is I went down to the local guesthouse and to pick up some good German beer.
+And then one day I was we were at home and talcum powder. We were sitting on the bed talking and talcum powders powder started flying through the air. But this is the one thing that got us that made us move. Is I went down to the local guesthouse to pick up some good German beer.
 
 [01:44:39] Art Bell:  
 Yes.
@@ -2077,7 +2077,7 @@ Right. Well, for the past few months, about three times a week, I have this enti
 Couldn't be Ann-Margret, but instead you describe this. All right.
 
 [02:01:43] Caller 18:  
-The thing is, is the sheets are being messed up, and I am alert. I can move. I could get up and walk away, but I just stand there staring or lay there staring. Thing-the thing is-is it's. I wake up in the morning and I know this is true because what I do is I go to bed, I lay down on my back, I fall asleep, I wake up, the sheets aren't even on the bed anymore.
+The thing is, is the sheets are being messed up, and I am alert. I can move. I could get up and walk away, but I just stand there and stare, or lay there staring. Thing-the thing is-is it's. I wake up in the morning and I know this is true because what I do is I go to bed, I lay down on my back, I fall asleep, I wake up, the sheets aren't even on the bed anymore.
 
 [02:02:13] Art Bell:  
 You believe it?
@@ -2407,7 +2407,7 @@ And yeah, I've noticed that over the years, you're getting pretty savvy in a lot
 As in building the pyramid, as in that sort of thing.
 
 [02:18:14] Caller 23 (Dennis):  
-Exactly. Well, not just that, but you know, they talk about Vimana aircraft. There's an example that John Michell, in his book "New View Over Atlantis," talks about sacred engineering of the ancients.
+Exactly. Well, not just that, but you know, they talk about Vimana aircraft. There's an example that John Michell, in his book "The New View over Atlantis," talks about sacred engineering of the ancients.
 
 [02:18:30] Art Bell:  
 Well, let's cut to the chase. How do you think that those large stones were moved?
@@ -2539,7 +2539,7 @@ Check out a gentleman named WillThomas dot com.
 I've interviewed Will.
 
 [02:23:11] Caller 25 (Ricky):  
-I didn't hear that. The caller prior to this guy was a pilot that flew out of Edwards, and he said that he flies over Catalina. This is the South Bay, south of Los Angeles Airport, and he participates in distributing chemicals. Now, this afternoon, I went for a walk down to the store, quarter of a mile.
+I didn't hear that. The caller prior to this guy was a pilot that flew out of Edwards, and he said that he flies over Catalina. This is the South Bay, south of Los Angeles Airport, and he participates in distributing chemicals. Now, this afternoon, I went for a walk down to the store, a quarter of a mile.
 
 [02:23:41] Art Bell:  
 And what did George suggest that this man, who was admitting that he makes chemtrails, do?
