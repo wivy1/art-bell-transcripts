@@ -6,7 +6,7 @@
 [00:00:01] Art Bell:  
 It should be a very, very good new year ahead for all of you. I certainly wish that and hope that for myself. Now, the West is getting pounded. A powerful storm sent rivers, creeks way over their banks into cities, set off mudslides, blocked major highways all across Northern California on Saturday. At least a dozen people had to be rescued. So it's bad news in California, and there's another storm on the way. Now, briefly, I would like to say it looks like 2005 was dominated by Hurricane Katrina. This is according to 1,500 people who responded to a LexisNexis survey. About 97% of Americans considered the August hurricane that devastated New Orleans the most talked-about event in their homes, and I believe that certainly. Followed by the gas hikes, that's real personal. The war in Iraq and the tsunami, of course. The London bombings in July took five, just ahead of the U.S. Supreme Court nominations. Two human interest stories were next on the list. Remember Terri Schiavo, and of course Natalee Holloway, a missing teenager.
 
-Now, with regard to the predictions we took last night, a few corrections. Actually, all on the plus side, really. Dear Art, from the 2005 predictions, I believe it was number 51 or 52 that you read last night, prediction was a celebrity has a tree accident. Well, if you consider an athlete a celebrity, then it was a ding ding ding. Former Steeler football player Steve Courson died when he was crushed felling a tree on his property in November of 2005. So that is now corrected. Also, the giant sucking sound referred to that I couldn't recall. I should have known. It was, of course, the Christian Rapture. So that would be a bonk, and then another ding ding ding on technology. Says Arthur. Sorry, "Toshiba and IBM have indeed implemented the cell processor. The cell processor professor. The next generation nine processor computer chip, which can be as much as a hundred times faster than current technology. I think the prediction deserves a big ding, ding, ding." Okay, so I'm up for that. Two dings and a bonk, and I had already bonked the large sucking sound. Therefore, we add two dings to the list.
+Now, with regard to the predictions that we took last night, a few corrections. Actually, all on the plus side, really. Dear Art, from the 2005 predictions, I believe it was number 51 or 52 that you read last night, prediction was a celebrity has a tree accident. Well, if you consider an athlete a celebrity, then it was a ding ding ding. Former Steeler football player Steve Courson died when he was crushed felling a tree on his property in November of 2005. So that is now corrected. Also, the giant sucking sound referred to that I couldn't recall. I should have known. It was, of course, the Christian Rapture. So that would be a bonk, and then another ding ding ding on technology. Says Arthur. Sorry, "Toshiba and IBM have indeed implemented the cell processor. The cell processor professor. The next generation nine processor computer chip, which can be as much as a hundred times faster than current technology. I think the prediction deserves a big ding, ding, ding." Okay, so I'm up for that. Two dings and a bonk, and I had already bonked the large sucking sound. Therefore, we add two dings to the list.
 
 Now we will continue to allow you to make predictions tonight. Here are the rules: only one prediction per customer. That's all. Only one served. One prediction. So make it a big one, a good one. No email predictions. No fast blast predictions. Only on-air predictions that are numbered, so they can be recorded, given a number, and then stored in the Bell family vault for yet another year. Please think very hard about your prediction before you make it. Don't just dial to get on the air. You know, try to draw something from your psychic center. I believe that all of you, or many of you, percentage-wise, are above average in terms of the national population with regard to you know ESP and remote viewing and all the things that are covered. Covered, and I know, followed by many on this program. So obviously, you're going to do better than the average, and you have. One last rule: no predictions of assassinations of U.S. politicians-that gets me a visit by the Secret Service. They've been here many times. I hate it, so I will bleep that out. Don't bother doing it. Beyond that, there are no rules. So when we resume with prediction number 67, well, actually, we have to take a break. They get so touchy about these breaks. It's like, all right, quit forgetting the commercials. So let's take the break, get it done, and begin with number 67. Kind of remember, as a child, when I could begin remembering such things, that I wondered many times, would I ever see the year 2000? The year 2000, it seemed a million miles away at the time. And now here we are with 2006 rushing at us here on the west coast. So let us proceed then with predictions. This will be the final night. It is a yearly event. Many times, many programs, in fact, most all of them have some sort of expert on to make predictions. This program is no different. It will, but really, this is the only opportunity for the audience in general to take their best shot at it. So again, I implore you to please consider carefully the prediction that you're going to make. Don't make it a wish. Don't make it a hope. Don't make it a dream. Don't make it a political or religious statement. Instead, make it, you know, from your psychic center, what you really feel is something that's going to happen in 2006. With that, first-time caller line, you're on the air. Hi.
 
@@ -563,7 +563,7 @@ You know what? I thought about that, but with all the other secret stuff that go
 Yeah, but -
 
 [00:26:05] Caller 10 (Sue):  
-Yeah, but as far as I can tell, who needs all these white vans? Because they're painted out there. They - and if you drive by the plant, there's - they paint for companies and stuff, they paint logos and stuff on sides of vans for companies. So these ones are finished and going somewhere.
+Yeah, but as far as I can tell, who needs all these white vans? Because they're painted out there. They - and if you drive by the plant, there's - they paint for companies and stuff, they paint logos and stuff on the sides of vans for companies. So these ones are finished and going somewhere.
 
 [00:26:20] Art Bell:  
 So you think that suddenly there will be this mass swarm of white vans descending on every small town and city in the United States with the - with UN guys in them taking over?
@@ -794,7 +794,7 @@ I guess that was the last special that Peter did.
 Correct. You know, one thing I noticed is that when you do your show, I expected you to be sort of lounging in an office chair, leaning back, and but you're right up close to the mic and sitting up straight. And I mean, is that normal broadcast?
 
 [00:37:43] Art Bell:  
-I have no idea. That's just the way I do. I sit up straight and I'm close to the mic. That's what I do. I whether everybody else does that or not, I don't know. I've always been kind of a loner in broadcasting. You've got to remember, I'm here in Pahrump, Nevada, out in the middle of the desert, and it goes up from satellite, you know, from Pahrump, and then gets to LA and New York City, and then all over the world. But it's just little old me sitting here.
+I have no idea. That's just the way I do it. I sit up straight and I'm close to the mic. That's what I do. I whether everybody else does that or not, I don't know. I've always been kind of a loner in broadcasting. You've got to remember, I'm here in Pahrump, Nevada, out in the middle of the desert, and it goes up from satellite, you know, from Pahrump, and then gets to LA and New York City, and then all over the world. But it's just little old me sitting here.
 
 And the first half, we actually had quite a number of dings. The second half, I don't think we're going to do as well. Beginning with number fifty-seven, I'll try and do it quickly. Let's see. Nuke goes off in India. Would be a bonk. Number fifty-eight. New York City hit by a virus. As far as I know, certainly a bonk. Number fifty-nine. Hostile act in the Persian Gulf involving a U.S. carrier. Thank God that one's a bonk. Sixty. Lucifer is Jesus. That it's revealed that Lucifer is actually Jesus. Again, bonk. Hadn't heard that. Number sixty-one. A major earthquake in Japan with a tsunami hitting Seattle. Now, there was a major earthquake, and there were tsunami warnings. You know, that's close enough, I think, to give it a ding. So ding sixty-two. Iraq elections not held. Definite bonk. They were. Sixty-three. Red River becomes Red Sea, Canada. That's bonk. Let's see. The Ark of the Covenant found is sixty-four. I don't think it has been. Some people think they know where it is. Sixty-five. Apostle Paul is the Antichrist. Revealed to be the Antichrist. Another bonk. Sixty-six. North Korea becomes democratic. Not even close. Sixty-seven. Boat has oil spill in Massachusetts. Ooh, ooh. I'm not sure about that one. There's vaguely something in my memory about that. I will hold that one as a question mark and ask you for verification on that. Boat has oil spill in Massachusetts. And number sixty-eight. Orbiting pieces rain down on the planet. That was caller we had a little while ago. Definitely a bonk. They have not rained down. Let me see a couple of more. Sixty-nine. The New Madrid fault lets loose. That's a bonk. That's always predicted. Number seventy. Time travelers finally reveal themselves. Might be a little argument, but I'll bonk it. Seventy-one. A new species, a new cat, is discovered. Ooh, I think that's a ding. In fact, I. In fact, yes, they did discover a new species of cat. Some ding. Number seventy-two, World War, bonk. God, seventy-three, volcano, very destructive, goes off, bonk. You see how apocalyptic they were. That's what I was saying. People were in a very bad, negative mood last year. Seventy-four, another tsunami, and soon two, and then a third. Well, that's bonk. And we'll stop right there for now. So that gives you some idea of how apocalyptic and wrong last year's audience was. This year, we're getting a much larger variety of different sorts of predictions. In a moment, we'll continue with them. Once again, a possible look at the future.
 
@@ -1431,7 +1431,7 @@ I've known that since the early '80s, and yet tonight was the first time I've th
 And this will happen in '06?
 
 [01:04:16] Caller 25 (Elizabeth):  
-I'm not sure that, but I feel like.
+I'm not sure of that, but I feel like.
 
 [01:04:18] Art Bell:  
 Well, now, now, wait a minute. We're, yes, but we're making predictions for '06. So, you know, I'll be reading this next year, saying British prince becomes king. Well, didn't happen. Bonk.
@@ -1458,7 +1458,7 @@ Got it.
 When they do, I can tell.
 
 [01:05:12] Art Bell:  
-All right. Well, you're a kingmaker. Thank you for the call and your prediction is number 89. International line, you're on the air. Where would you be calling from, please?
+All right. Well, you're a kingmaker. Thank you for the call and your prediction is number 89. On the international line, you're on the air. Where would you be calling from, please?
 
 [01:05:23] Caller 26 (Ivan):  
 I'm calling from New Zealand. My name's Ivan and Happy New Year.
@@ -1668,7 +1668,7 @@ Where?
 In southern Europe.
 
 [01:15:28] Art Bell:  
-You're in southern Europe. Oh, okay. Time to review a few more of the somewhat apocalyptic predictions made for 2005 that didn't turn out so well. 75, something to do with Yosemite and gas. Now, it's going to be a question mark for me. There may have been an occurrence at Yosemite, something to do with gas, but I can't recall what. A tentative bonk. I'll give it a bonk, unless I hear differently. 76, a seven-point earthquake in central California. I believe that's bonk. 77, January 18th through May 1st, there's going to be some sort of major UFO event. That would be a bonk. 78, bridge collapse in the east. Now, I think that's a big ding. There were, in fact, a couple of them. Seventy-nine Mount Hood explodes between March and June. Bonk. Eighty, volcanoes will go off to cool the Earth. Volcanoes to cool Earth. Anyway, bonk. Eighty-one, Korea is bombed. Bonk. Eighty-two, a seven-point-five earthquake in the northeast, and that would be a bonk. Eighty-three Cheney does not conclude his term. So far, bonk. New South American currency, eighty-four, is a bonk. Eighty-five just said the Denver airport, so something about it I don't know, but I believe bonk. Eighty-six, space shuttle problem, something involving the tanks. Now. You know that did happen, didn't it? Ding. There was a problem with some of the tanks. Ah, eighty-seven by June, five hundred thousand dead because of tsunami. Now, of course, remember last year we were still in that event and we were learning, just beginning to learn, how many had died. But the final figure far short of five hundred thousand, so we'll call that a bonk. Eighty-eight, L.A. hit by earthquake, 6.2 to 7.0. Bonk. Now, if I'm wrong about any of these, fast blast me along. Number eighty-nine, cannibals are noted in Korea, I believe a bonk. Number ninety, development of a Northwest Passage. Northwest Passage. I think we have a bonk there. Ninety-one, we buy Canadian beef again. I believe that would be a ding. We did indeed begin to buy it again. On number ninety-two, a growth in transport, grain between the China between China and the rest of the world. I believe that's a ding. Certainly, that trade has been going on. Ninety-three, a scandal in government cover-ups. Ding, ding, ding. That's easy, of course. There's always a scandal in government and always cover-ups of them. Ninety-four, huge computer virus hits America. Well, we've had quite a few of those, haven't we? So I'm going to give that a ding. Always get computer viruses. Number ninety-five, car industry depression. Ding, ding, ding, ding, ding. That gets a ding too. So, and that gentleman made the same prediction, by the way, for 2006, and definitely deserves a ding for it. So we got a few dings, but by and large, a lot were missed. First time caller line, you're on the air. Hello.
+You're in southern Europe. Oh, okay. Time to review a few more of the somewhat apocalyptic predictions made for 2005 that didn't turn out so well. 75, something to do with Yosemite and gas. Now, it's going to be a question mark for me. There may have been an occurrence at Yosemite, something to do with gas, but I can't recall what. A tentative bonk. I'll give it a bonk, unless I hear it differently. 76, a seven-point earthquake in central California. I believe that's bonk. 77, January 18th through May 1st, there's going to be some sort of major UFO event. That would be a bonk. 78, bridge collapse in the east. Now, I think that's a big ding. There were, in fact, a couple of them. Seventy-nine Mount Hood explodes between March and June. Bonk. Eighty, volcanoes will go off to cool the Earth. Volcanoes to cool Earth. Anyway, bonk. Eighty-one, Korea is bombed. Bonk. Eighty-two, a seven-point-five earthquake in the northeast, and that would be a bonk. Eighty-three Cheney does not conclude his term. So far, bonk. New South American currency, eighty-four, is a bonk. Eighty-five just said the Denver airport, so something about it I don't know, but I believe bonk. Eighty-six, space shuttle problem, something involving the tanks. Now. You know that did happen, didn't it? Ding. There was a problem with some of the tanks. Ah, eighty-seven by June, five hundred thousand dead because of tsunami. Now, of course, remember last year we were still in that event and we were learning, just beginning to learn, how many had died. But the final figure far short of five hundred thousand, so we'll call that a bonk. Eighty-eight, L.A. hit by earthquake, 6.2 to 7.0. Bonk. Now, if I'm wrong about any of these, fast blast me along. Number eighty-nine, cannibals are noted in Korea, I believe a bonk. Number ninety, development of a Northwest Passage. Northwest Passage. I think we have a bonk there. Ninety-one, we buy Canadian beef again. I believe that would be a ding. We did indeed begin to buy it again. On number ninety-two, a growth in transport, grain between the China between China and the rest of the world. I believe that's a ding. Certainly, that trade has been going on. Ninety-three, a scandal in government cover-ups. Ding, ding, ding. That's easy, of course. There's always a scandal in government and always cover-ups of them. Ninety-four, huge computer virus hits America. Well, we've had quite a few of those, haven't we? So I'm going to give that a ding. Always get computer viruses. Number ninety-five, car industry depression. Ding, ding, ding, ding, ding. That gets a ding too. So, and that gentleman made the same prediction, by the way, for 2006, and definitely deserves a ding for it. So we got a few dings, but by and large, a lot were missed. First time caller line, you're on the air. Hello.
 
 [01:19:07] Caller 31:  
 Hi, Art. Hi. How are you doing tonight?
@@ -2022,7 +2022,7 @@ In other words, only after something really big has occurred.
 Something really big, but the people. I, not to be a total doomsayer, but I mean, I all I can feel is peace with the people who are left.
 
 [01:34:00] Art Bell:  
-Yeah, what's left? In a moment, we will continue one more hour of your predictions for the year ahead. No, I did not leap more than a second. It's an hour and a half we've got left. I'm rushing things a little bit, huh? Glass of champagne. It's the only liquor I've had all year long. One glass of champagne, and I'm running thirty minutes ahead of schedule. First-time caller line. You're on the air. Hello.
+Yeah, what's left? In a moment, we will continue one more hour. One more hour of your predictions for the year ahead. No, I did not leap more than a second. It's an hour and a half we've got left. I'm rushing things a little bit, huh? Glass of champagne. It's the only liquor I've had all year long. One glass of champagne, and I'm running thirty minutes ahead of schedule. First-time caller line. You're on the air. Hello.
 
 [01:34:47] Caller 39 (Warren):  
 Hello, Art.
@@ -2346,7 +2346,7 @@ So just a 30-minute show, huh?
 Yeah.
 
 [01:44:33] Art Bell:  
-That wouldn't be bad, I guess.
+That wouldn't be so bad, I guess.
 
 [01:44:35] Caller 44:  
 They will come. They will listen, and this way you can still enjoy your family and not spend too much time on the radio.
@@ -2442,7 +2442,7 @@ Yes.
 It's going to be a planet-wide realization brought about through hard times and oppression that will move people away from their petty prejudices, and they will have to unite those that have survived this cataclysmic event. But the main thing is that the 2012 by the Mayans is coming up next year.
 
 [01:47:52] Art Bell:  
-Got it. All right, thank you. So 2006 is really 2012, and will happen is a great coming together of the peoples. Others, of course, think the Mayan calendar's finish means the real finish. West of the Rockies, you're on the air. Hi.
+Got it. All right, thank you. So 2006 is really 2012, and what he thinks will happen is a great coming together of the peoples. Others, of course, think the Mayan calendar's finish means the real finish. West of the Rockies, you're on the air. Hi.
 
 [01:48:12] Caller 46:  
 Yes, I'd like to make a prediction.
@@ -2623,7 +2623,7 @@ Oh. Don't know what happened there. I wasn't nervous when I originally. Oh, I'm 
 Okay, Tom.
 
 [01:56:28] Caller 51 (Tom):  
-I wasn't nervous when I originally thought to call you, but all.
+I wasn't nervous when I originally thought to call you, but all this.
 
 [01:56:30] Art Bell:  
 But now you're a wreck, right?
@@ -2941,7 +2941,7 @@ Well, I'm a security guard, so I see a lot of debris falling out of the air all 
 Yes.
 
 [02:06:02] Caller 56 (Michael):  
-Because I work at night. Yes, and here lately I've seen a lot of meteorites and everything falling out of the sky. So something got to be coming at us, you know, to fall that little stuff is because I've been a skywatcher for a long time, but here lately it's getting pretty bad, especially around Texas way. I mean, every time you look up, there's a shooting star.
+Because I work at night. Yes, and here lately I've seen a lot, a lot of meteorites and everything falling out of the sky. So something got to be coming at us, you know, to fall that little stuff is because I've been a skywatcher for a long time, but here lately it's getting pretty bad, especially around Texas way. I mean, every time you look up, there's a shooting star.
 
 [02:06:23] Art Bell:  
 You know, if I was making a new science fiction movie, if I was directing it,
@@ -3031,7 +3031,7 @@ Hi. This is Charlie in Ormond Beach, Florida. Happy New Year to you.
 Happy New Year, Charlie.
 
 [02:08:48] Caller 58 (Charlie):  
-Okay, I have a written prediction and one that you can just put on the back burner if you like.
+Okay, I have a written prediction and then one that you can just put on the back burner if you like.
 
 [02:08:54] Art Bell:  
 No, no, no. Only one prediction.
