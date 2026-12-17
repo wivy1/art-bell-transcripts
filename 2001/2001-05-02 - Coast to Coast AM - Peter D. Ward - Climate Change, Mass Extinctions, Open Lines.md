@@ -995,13 +995,13 @@ Well, I've been lucky enough to be a paleontologist. I think it's one of the rea
 Are you a tenured?
 
 [01:38:26] Peter D. Ward:  
-Oh yes, I'm old. I've been tenured for a long time.
+Oh, yes. I'm old. I've been tenured for a long time.
 
 [01:38:29] Art Bell:  
 No problem.
 
 [01:38:30] Peter D. Ward:  
-Well, that leads to other problems because as you get tenured and further along, and this hair turns gray, universities try to turn you into an administrator. And just when you figure out how to be a good scientist, along comes the need to do other stuff. But I have temper tantrums every once in a while. My colleagues realize I'd be a terrible administrator.
+Well, that leads to other problems, because as you get tenured and further along and this hair turns gray, universities try to turn you into an administrator. And just when you figure out how to be a good scientist, along comes the need to do other stuff. But I have temper tantrums every once in a while. My colleagues realize I'd be a terrible administrator.
 
 [01:38:49] Art Bell:  
 Good, keep doing it. Yeah.
@@ -1151,13 +1151,13 @@ Well, do you think extinctions equal evolution? And if so, should we welcome the
 Once again, Professor Peter D. Ward, professor at the University of Washington, Seattle. Professor, does extinction probably equal the jumps that we have such a hard time finding otherwise in evolution?
 
 [01:51:36] Peter D. Ward:  
-Well, that's one of the most interesting questions and one of the hardest to get at. Surely, clearly, after the dinosaurs die out, all the mammals diversify. They evolve very quickly.
+Boy, that's one of the most interesting questions and one of the hardest to get at. Surely, clearly, after the dinosaurs die out, all the mammals diversify. They evolve very quickly.
 
 [01:51:46] Art Bell:  
 Right.
 
 [01:51:46] Peter D. Ward:  
-So the removal of the dinosaurs opens up the evolutionary taps, and you get all this new stuff. And so, if that's the case, maybe you could say, "Well, gee, just because we're losing so many species today, that's a good thing. Maybe we can have a new age with a better, cooler set of organisms." That's the logical conclusion. Yet, there's a number of people, myself included, who think that humans have changed the rules, and this is why I named one of my books *The End of Evolution*. It's not that evolution ends; it's just that the way things will evolve and what will evolve might be totally different than has gone on before.
+So the removal of the dinosaurs opens up the evolutionary taps, and you get all this new stuff. And so, if that's the case, maybe you could say, "Well, gee, just because we're losing so many species today, that's a good thing. Maybe we can have a new age with a better, cooler set of organisms." That's the logical conclusion. Yet there's a number of people, myself included, who think that humans have changed the rules. And this is why I named one of my books *The End of Evolution*. It's not that evolution ends; it's just that the way things will evolve and what will evolve might be totally different than has gone on before.
 
 [01:52:21] Art Bell:  
 A super cockroach? Ah, yes. You see, there are a lot of, for example, Native Americans that I've interviewed, and they say it's a-coming, and then I talk to the New Age types, and they say, "Yeah, it's a-coming, but it's gonna be wonderful. We're all going to be transformed into energy beings who are going to have a much better way to go. No more physical body to contend with. It's going to be wonderful." And then I, you know, I stop them, and I say, "Well, you know, I might agree with you. It's a-coming, but in this transformation, this wonderful transformation you're talking about, doesn't it actually mean that most humans, if not all, die?" And there's usually a long pause because they don't like that part of it. And they say, "Well, actually, yes." You know, but they're looking at sort of the bright side of the spiritual thing on the other side. They just don't talk much about the physical death part.
