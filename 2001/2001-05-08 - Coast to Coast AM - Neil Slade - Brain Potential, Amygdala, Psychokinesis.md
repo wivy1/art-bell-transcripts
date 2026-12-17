@@ -269,7 +269,7 @@ And you're very welcome. And I think, obviously, you feel this very same way. We
 Know why I think I like this song so much? Because it's a good comment on the general human condition right now. I think that's it. Well, so far I can't get hold of Neil Slade. I don't know where he is.
 
 [00:42:31] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:08] Art Bell:  
 Well, I hope Neil's all right. All I get when I call his the number that we arranged for air is a message. I've got two numbers, both answer, but Neil's not there. So you never know what we're going to do. As a matter of fact, let me try again so you can actually hear yourself.
@@ -572,10 +572,10 @@ Where do they put those?
 Well, you know, this. If we're looking at the video, is probably you know this needle is is placed in an area that is adjacent to the amygdala and probably you know into the rear of the eyeball as well. So this was an eye ailment that he was treated for.
 
 [01:01:01] Art Bell:  
-That's right. All right, listen, Neil. We're at the bottom of the hour. Hold on. Neil Slade is my guest. Lots to talk about tonight. An incredible video at `artbell.com`. This is one you really got
+That's right. All right, listen, Neil. We're at the bottom of the hour. Hold on. Neil Slade is my guest. Lots to talk about tonight. An incredible video at `artbell.com`. This is one you really got to see.
 
 [01:02:14] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:03:14] Art Bell:  
 Good morning, the brain guy is here, Neil Slade, and I distracted him a little bit and stopped him from giving a sort of a vocal rendering of the visual rendition you can get on my website of this absolutely astounding piece of video. There's sound and video. Go see it. Trust me on this. Your friends are going to want to see it. You'll complain if you don't see it. So just take the time and trouble and go to your computer and go to `artbell.com` and see it. I distracted him because to me there's always been something particularly horrible about the specter of taking a needle and screwing it into somebody's brain. I mean, that's about to me that's as bad as it gets. And I can tell you something. I'd have a lot of I've one awful eye infection before I'd ever let anybody screw anything in my brain. For an eye infection, I wouldn't do it. Give me penicillin. But no, there's so much more to this story that I didn't mean to distract him. We'll get back to that story in a moment for those who cannot see.
@@ -1115,10 +1115,10 @@ And in his seminars, he teaches people, among other things, how to guide the ene
 All right. No, listen. I'm okay with your description. Now, yes, I know what a transformer does and how it does it. And so, yes, if one could direct one's nerve endings to act in effect as a transformer would, and I can imagine that could be done with your
 
 [01:44:10] Ross Mitchell:  
-Ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:44:48] Art Bell:  
-Good morning, Neil Slade is here and we're talking about our brains and he just said something makes all kinds of sense to me about a transformer. I think I can buy that one. This is an amazing man, an amazing story, and an amazing video on my website. For those who keep saying I can't find it, just go to `artbell.com`. All right, click on program on the left. Tonight's guest info below the name Neil Slade. You'll see right there, Real Video, Fire Brain-Man, high speed or low speed. Click on one of those and see for yourself. That's all I can say. See for yourself. We'll be right back.
+Good morning, Neil Slade is here and we're talking about our brains and he just said something that makes all kinds of sense to me about a transformer. I think I can buy that one. This is an amazing man, an amazing story, and an amazing video on my website. For those who keep saying I can't find it, just go to `artbell.com`. All right, click on program on the left. Tonight's guest info below the name Neil Slade. You'll see right there, Real Video, Fire Brain-Man, high speed or low speed. Click on one of those and see for yourself. That's all I can say. See for yourself. We'll be right back.
 
 [01:45:33] KCMO Station ID:  
 KCMO.
