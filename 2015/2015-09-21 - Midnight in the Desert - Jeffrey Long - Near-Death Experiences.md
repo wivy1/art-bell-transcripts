@@ -445,7 +445,7 @@ Seven, six.
 Discovery, you have a go for... start on time.
 
 [01:12:17] Rob Navias (recording):  
-One final time from the start of a sentimental journey into history.
+One final time for the start of a sentimental journey into history.
 
 [01:12:20] Chris Hadfield (recording):  
 They were in this little microcosm of humanity, and they understood their experience better because they sang the songs that describe it with each other. They wrote them as they went.
@@ -526,10 +526,10 @@ Yeah, that's probably in the realm of you know doesn't sound like an imminent lo
 I'll say.
 
 [01:24:02] Jeffrey Long:  
-And that's an extremely important experience. I mean, good gosh, how evidential could you get for the reality?
+And that's an extremely important experience. I mean, good gosh, how evidential could you get for the reality of that?
 
 [01:24:09] Art Bell:  
-Extraordinary, absolutely extraordinary.
+That's extraordinary, absolutely extraordinary.
 
 [01:24:11] Jeffrey Long:  
 Oh, really? You know, it just shows how you know. Wow, that so thanks for sharing that, Bernard. That's you know something that I hope you share widely because I think that more people need to hear about that. That's one of the more rem- I've studied literally thousands of out of body experiences over the years, and that's one of the more remarkable I've heard.
@@ -630,7 +630,7 @@ Ah yes, this is Carl from South Africa.
 Hello there.
 
 [01:33:45] Caller 3 (Carl):  
-A question for Doctor Long.
+I have a question for Doctor Long.
 
 [01:33:47] Art Bell:  
 Yes.
