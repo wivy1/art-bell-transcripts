@@ -127,7 +127,7 @@ Bye.
 [00:20:44] Art Bell:  
 Bye. Bye bye. All right, headed toward the bottom of the hour. Can you imagine that they actually want to move Earth or out of its present? Or I wonder how far they would have to move Earth to get away from the heat? 40% brighter. So would we have to be 40% farther away from the sun? That's a question for Dr. Kaku. That's not exactly like going and getting a U-Haul. I'm Art Bell and this is Coast to Coast AM. Stay right where you are.
 
-[00:21:34] Ross Mitchell:  
+[00:21:34] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:10] Maggie (recording):  
@@ -904,7 +904,7 @@ However, a new generation of software will be created that will begin to block t
 [01:03:42] Art Bell:  
 All right, doctor, hold it right there. We're at the bottom of the hour. You're listening to Dr. Michio Kaku, who is one of our nation's greatest theoretical physicists. How does the future sound to you? Imagine your toilet commenting on your diet. Perhaps when you know the silicon's gone, the new computers will even develop a sense of humor. A place where you don't want to hear it. I'm Art Bell. This is Coast to Coast AM.
 
-[01:05:34] Ross Mitchell:  
+[01:05:34] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:06:11] Art Bell:  
@@ -1150,7 +1150,7 @@ Make the transition to Type One.
 [01:24:19] Art Bell:  
 All right. We'll talk more about that in a moment. Dr. Michio Kaku from New York City, one of America, one of the world's greatest theoretical physicists, would be my guest at the moment. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
-[01:25:17] Ross Mitchell:  
+[01:25:17] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or call the wildcard line at 1-775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:26:10] Art Bell:  
@@ -1600,7 +1600,7 @@ Well, I think we'll use it for quite a while because it's very cheap. Okay. Howe
 [02:07:16] Art Bell:  
 They may. All right, Doctor, hold it right there. We'll be right back. I'm Art Bell.
 
-[02:08:41] Ross Mitchell:  
+[02:08:41] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:09:18] Art Bell:  
@@ -1810,7 +1810,7 @@ That's right.
 [02:28:39] Art Bell:  
 But unfortunately, that's how it's going to happen. Ten years of kind of sitting around. All right, I think I've got it. Stay right there, Doctor. We'll be right back. Bottom of the hour. Doctor Michio Kaku, the author of *Visions*, is my guest, and we'll try and get some contact information on the air when we get back, in case you want to send him an email or however it is you communicate in this day and age. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:29:53] Ross Mitchell:  
+[02:29:53] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or call the wildcard line at 1-775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:30:28] Art Bell:  
