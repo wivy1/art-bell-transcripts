@@ -5,7 +5,10 @@
 **Topics:** Nuclear Contamination, Synchronicity  
 
 [00:00:22] Art Bell:  
-Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland. Indeed it is. Another Sunday evening, another Dreamland underway. I'm Art Bell. Linda Moulton Howe will be here in a moment with her report, and then it's Phil Cousineau and his book Soul Moments, which really is about synchronicity. I think you'll find it very, very interesting. We've talked a lot about synchronicity. Now we'll talk to somebody who's an expert in it. So that's all ahead tonight on Dreamland from Philadelphia, Pennsylvania, investigator into crop circles, animal mutilations, and all kinds of strange things-high strangeness actually-as well as a science reporter for this program and Coast on occasion, environmental, a documentary producer and award winner for the very same, here from Philadelphia is Linda Moulton Howe. Linda, good evening.
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
+
+[00:00:43] Art Bell:  
+Indeed it is. Another Sunday evening, another Dreamland underway. I'm Art Bell. Linda Moulton Howe will be here in a moment with her report, and then it's Phil Cousineau and his book Soul Moments, which really is about synchronicity. I think you'll find it very, very interesting. We've talked a lot about synchronicity. Now we'll talk to somebody who's an expert in it. So that's all ahead tonight on Dreamland from Philadelphia, Pennsylvania, investigator into crop circles, animal mutilations, and all kinds of strange things-high strangeness actually-as well as a science reporter for this program and Coast on occasion, environmental, a documentary producer and award winner for the very same, here from Philadelphia is Linda Moulton Howe. Linda, good evening.
 
 [00:01:39] Linda Moulton Howe:  
 Hi, Art.
