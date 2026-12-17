@@ -497,7 +497,13 @@ Hello again.
 Are you there?
 
 [00:26:58] Art Bell:  
-I am here. Are you there? Yes. Don't be sorry. Just proceed.
+I am here. Are you there?
+
+[00:26:59] Caller 3:  
+Yes, hello. I'm sorry.
+
+[00:27:01] Art Bell:  
+Don't be sorry. Just proceed.
 
 [00:27:03] Caller 3:  
 I have a concern about people are talking about the resonance between the British probe and the American probe succeeding, and that the relationship between that and some sort of conspiracy. And I like to think less about that and more about how that might be a good thing. About how, and as it's been stated in books, about there is a reason that we might be lied to. So could you speak about that?
