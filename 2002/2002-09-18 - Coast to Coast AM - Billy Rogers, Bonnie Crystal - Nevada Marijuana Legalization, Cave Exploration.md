@@ -181,7 +181,7 @@ Really?
 No, not at all. You know, the opponents, the most vocal opponents in this campaign have been the federal drugs czar and the head of the DEA. We've got some local law enforcement officers who've taken it upon themselves to wage a campaign against us. I think what's interesting, though, is of all the people who are opposing us publicly, every single one of them gets a check from the taxpayers. There has yet to be any vocal opposition from anyone who actually earns their money in the private sector or through a political campaign, and you know it's interesting to me that the opponents of this measure, you know, I guess if I had you know if my salary were paid by the taxpayers and I could fly around on an airplane across the country, I guess I wouldn't want to set up a political action committee either to wage campaign.
 
 [00:18:17] Art Bell:  
-I was in Alaska and read the teletype on KENI when Alaska actually legalized small amounts of pot with a decision by the U.S., or rather the Alaskan Supreme Court. And there was never a problem in Alaska with people using marijuana. I was there. I know the problem came when the federal government came to town and said this just can't be and waged a real war until it was turned around. Billy, hold on. We're at the bottom of the hour. We'll be right back with a little more of this. Bonnie Crystal up at top of the hour. Whoa, what a fascinating lady! One of the more fascinating women you're ever going to meet your whole life. Bonnie Crystal, she's a caver and she's a whole lot more. I'm Art Bell. This is Coast to Coast AM in the nighttime.
+I was in Alaska and read the teletype on KENI when Alaska actually legalized small amounts of pot with a decision by the U.S., or rather the Alaskan Supreme Court. And there was never a problem in Alaska with people using marijuana. I was there. I know the problem came when the federal government came to town and said this just can't be and waged a real war until it was turned around. Billy, hold on. We're at the bottom of the hour. We'll be right back with a little more of this. Bonnie Crystal up at the top of the hour. Whoa, what a fascinating lady! One of the more fascinating women you're ever going to meet your whole life. Bonnie Crystal, she's a caver and she's a whole lot more. I'm Art Bell. This is Coast to Coast AM in the nighttime.
 
 [00:20:20] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -545,7 +545,7 @@ Oh yeah. Well, what was the premise of your book? I mean, was it just sort of th
 How-to and how it works and about the culture of it, and
 
 [00:56:51] Art Bell:  
-Yeah, that's what I was going to ask. The culture of it. What was the good of it and the bad of it?
+Yeah, I thought I was going to ask the culture of it. What was the good of it and the bad of it?
 
 [00:56:55] Bonnie Crystal:  
 Well, the good of it was that it's a free communication system for everyone in the world that, you know, has a country that allows it, and that's a lot of countries now. And it's independent communication, independent of the internet, independent of cell phones, free. You can talk to each other over short distances, less than say 20 miles.
@@ -886,7 +886,7 @@ Right, and lower voltage. No longer is it thousands of volts. It doesn't put out
 That's right.
 
 [01:18:12] Bonnie Crystal:  
-And the image is not quite as good. So we developed this really brilliant image, and it's just everybody loves it. We've really had a great time. I co-invented it with Jessica Stevens. She is the original inventor of the first part of the technology. We got together and produced a lot of prototypes of it. We have development going on. We've been working on it for the past 15 years, and finally, now just recently, we've been able to start commercializing it, and that's really one of the big breakthroughs. It's going to be low cost. It's going to be the cost of a regular TV set, only flat.
+And the image is not quite as good. So we developed this really brilliant image, and it's just everybody loves it. We really had a great time. I co-invented it with Jessica Stevens. She is the original inventor of the first part of the technology. We got together and produced a lot of prototypes of it. We have development going on. We've been working on it for the past 15 years, and finally, now just recently, we've been able to start commercializing it, and that's really one of the big breakthroughs. It's going to be low cost. It's going to be the cost of a regular TV set, only flat.
 
 [01:18:55] Art Bell:  
 Only flat. Wow. And it's as bright and as detailed as regular TV.
@@ -1641,7 +1641,7 @@ All right, hold on, Bonnie. We're at the top of the hour, and we will be right b
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:06:25] Art Bell:  
-It is indeed. My guest is Bonnie Crystal. For shortwave listeners or hams out there, will be on 3830, 75-meter band following the program tonight. We've talked her into that, so that should be kind of fun for a little while. In the meantime, we've got another hour ahead of us. We're going to begin taking questions from you on the phone for Bonnie Crystal just a few minutes, so you know the numbers. We give 'em out all the time. If you've got a question, that's what we're here for.
+It is indeed. My guest is Bonnie Crystal. For shortwave listeners or hams out there, will be on 3830, 75-meter band following the program tonight. We've talked her into that, so that should be kind of fun for a little while. In the meantime, we've got another hour ahead of us. We're going to begin taking questions from you on the phone for Bonnie Crystal in just a few minutes, so you know the numbers. We give 'em out all the time. If you've got a question, that's what we're here for.
 
 Well, all right, we're going to have to attempt to get Bonnie Crystal back on the phone. Sorry about that. The phone company, I think it comes to about one o'clock in the morning, and what they do is just dump everything. They make some change out there, and all lines die. So I'm terribly sorry about that. Let's first get Bonnie back, and then we'll sort of go from there. Here we go. See if we can get a
 
@@ -1865,7 +1865,7 @@ Bonnie, hold on. We're going to take calls. I should have done it this afternoon
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:02] Art Bell:  
-Indeed it is. Bonnie Crystal is my guest, and I want to remind everybody, shortwave listeners and hams, we'll be on 3830 or thereabouts when we get off the air here for at least a brief time. Bonnie is a ham. KQ6XA. As I am, I'm sure you're aware. W6OBB. So that's where we'll be. In the meantime, we've got Bonnie Crystal and lots of people who want to ask her questions. So stay right there. Well, all right. Once again, here is Bonnie Crystal, and I've been so fascinated. I know I've hogged it. So, Bonnie, I want to take some calls, if that's all right.
+Indeed it is. Bonnie Crystal is my guest, and I want to remind everybody, shortwave listeners and hams, we'll be on 3830 or thereabouts when we get off the air here for at least a brief time. Bonnie's a ham. KQ6XA. As I am, I'm sure you're aware. W6OBB. So that's where we'll be. In the meantime, we've got Bonnie Crystal and lots of people who want to ask her questions. So stay right there. Well, all right. Once again, here is Bonnie Crystal, and I've been so fascinated. I know I've hogged it. So, Bonnie, I want to take some calls, if that's all right.
 
 [02:26:38] Bonnie Crystal:  
 Sure. Let's talk to all those great listeners.
@@ -2270,7 +2270,7 @@ As scientists, we want to make sure that we've, you know, protected what we foun
 All the way around, you're an incredible person, Bonnie, and I want to thank you for being on the program tonight. And don't forget, folks, `cavescience@aol.com` is where to get hold of Bonnie, and you will answer email.
 
 [02:45:26] Bonnie Crystal:  
-I will answer email, and I look forward to.
+I will answer email, and I look forward to it.
 
 [02:45:29] Art Bell:  
 Well, you're in for it. All right, Bonnie, thank you for being on the program, and in a few minutes here, five or ten minutes, see you on 3830, huh?
