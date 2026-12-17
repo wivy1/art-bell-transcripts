@@ -847,7 +847,7 @@ Okay. All right. Well, I'll describe the two alien photographs.
 Okay.
 
 [01:09:43] Ellen Crystall:  
-I'll describe the circumstances of how they came to be. Okay. In 1980, I found out about a town called Pine Bush, New York. I actually met a man called Harry Webleson who was working at Omni magazine at that time, and he knew about this town of Pine Bush. So I went with him, and we met a couple in Pine Bush, and they said, "We'll take you to the field where the ships land, and that's it." And I said, "Well, okay."
+I'll describe the circumstances of how they came to be. Okay. In 1980, I found out about a town called Pine Bush, New York. I actually met a man called Harry Lebelson who was working at Omni magazine at that time, and he knew about this town of Pine Bush. So I went with him, and we met a couple in Pine Bush, and they said, "We'll take you to the field where the ships land, and that's it." And I said, "Well, okay."
 
 [01:10:15] Art Bell:  
 We'll take you out there, and then you're on your own.
@@ -1826,7 +1826,7 @@ Well, that's what I am. What do you think?
 I this is what I talk about in the book. There are these hot spots like Pine Bush around the world. Right. You have to get into the hot spots and really work at them to see these crafts regularly. And also, I want to say I have about a hundred segments of videotape also of the crafts.
 
 [02:14:37] Art Bell:  
-Oh, do you?
+Oh, do you really?
 
 [02:14:38] Ellen Crystall:  
 And yeah, and so do my colleagues.
@@ -3052,10 +3052,10 @@ There's one biography, Tesla: Man Out of Time, and there's another one. It's in 
 All right, look. I want to be able to give you your address. Obviously, your book Silent Invasion is available on `Amazon.com`. We've got a link to that. Okay. That's one way to get it. The other is to go to a bookstore and order it. Silent Invasion by Dr. Ellen Crystall.
 
 [03:42:06] Ellen Crystall:  
-Saint Martin's Press.
+St. Martin's Press.
 
 [03:42:07] Art Bell:  
-Saint Martin's Press, right? I guess that's important to know. And you have an address you're willing to give out, right?
+St. Martin's Press, right? I guess that's important to know. And you have an address you're willing to give out, right?
 
 [03:42:12] Ellen Crystall:  
 Yes.
@@ -3394,7 +3394,7 @@ You ever heard of the books called the Gilgamesh Scribes?
 No. Have I? I mean, it's vaguely familiar, only.
 
 [04:03:13] Caller 15 (Jason):  
-If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They said the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really obsesses a lot of people who are deep into their roots in the religion.
+If you could find any information, I think you would be pretty much intrigued. From what little bit that I do understand, they can't even do carbon-14 tests on it. They said the book is so old, you know, it's supposedly not even written in any text that they can decipher. And there's a lot to it. It talks about like the creation of Earth, and it really upsets a lot of people who are deep into their roots in the religion.
 
 [04:03:39] Art Bell:  
 So. In some movies, all they find is a badge. Anyway, I gotta go, sir. Yes, sir. Thank you. Good luck to you. Wildcard line, you're on the air. Hi.
@@ -3793,7 +3793,7 @@ Mulroney. Have now who?
 Who now?
 
 [04:16:11] Caller 20:  
-He's gone. You have Chretien.
+He's gone. You have Chrétien.
 
 [04:16:13] Art Bell:  
 Right. And Mulroney's gone, right?
@@ -3893,7 +3893,7 @@ Now this is pertaining to Dr. Crystall.
 Yes.
 
 [04:31:41] Caller 22 (Jan):  
-I want to. I almost got in on the wildcard line that time, but missed it. I'm a skygazer, and one night a couple of us were out back, and I hope you can answer this for me, because or send me the right direction.
+I want to. I almost got in on the wildcard line that time, but missed it. I'm an avid skygazer, and one night a couple of us were out back, and I hope you can answer this for me, because or send me the right direction.
 
 [04:31:53] Art Bell:  
 I can try.
