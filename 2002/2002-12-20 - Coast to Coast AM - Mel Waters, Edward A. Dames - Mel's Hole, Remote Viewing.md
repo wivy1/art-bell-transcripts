@@ -1627,7 +1627,7 @@ It goes away.
 It goes away.
 
 [01:43:53] Art Bell:  
-As we will for a second here, bottom of the hour. Ed Dames is my guest, and he's talking about contact, and he's talking about what happened at Roswell. We'll continue with that in a moment. I'm Art Bell.
+As we will for a second here, bottom of the hour. Major Ed Dames is my guest, and he's talking about contact, and he's talking about what happened at Roswell. We'll continue with that in a moment. I'm Art Bell.
 
 [01:46:13] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1972,7 +1972,7 @@ Nothing really, unless you want your clock stopped.
 No, leave my clocks alone.
 
 [02:09:15] Edward A. Dames:  
-I just, I think I'd like to say a thanks to Keith Rowland. That's about it. I just like to say a word of thanks to Keith. Thank you for being there for us.
+I just, I think I'd like to say thanks to Keith Rowland. That's about it. I'd just like to say a word of thanks to Keith. Thank you for being there for us.
 
 [02:09:24] Art Bell:  
 Oh, I have a lot of thanks to give to Keith. He pioneered all this with me, the website, the radio show together, and we have this really cool CD that is going to summarize and capture as much of the website that's going away as humanly possible. And Keith is offering that, and I suggest people get to the website. Not to be offered after the 31st. That's it. Really ends then, folks. Thank you. I wanted to promote that very quickly. All right, then Ed, here it comes. On the international line. Good morning, or whatever. You're on the air with Major Ed Dames.
@@ -2008,7 +2008,7 @@ There's a lot of heat too from induction, Art. If Europa has, let's say, has a c
 Indeed, so that would say there's probably life there. A wildcard line. You're on the air with Major Ed Dames. Hello.
 
 [02:12:32] Caller 2 (Dave):  
-Yeah, hi, Art. This is Dave from San Jose, and real quick, I just like to thank you for what you've done in the past. Yeah, I'm the caller, and thank you for letting me on so many times. But thanks a lot for what you've done, and you mentioned last night with Sylvia that things aren't always what they appear, and so we'll be looking forward to you in the future in some incarnation. Thanks a lot. Thanks a lot to Ed Dames. And so my question goes to Ed. Ed, Mars will be approaching in August, I believe. You know, 50- the closest it's ever been in 50,000 years.
+Yeah, hi, Art. This is Dave from San Jose, and real quick, I'd just like to thank you for what you've done in the past. Yeah, I'm the caller, and thank you for letting me on so many times. But thanks a lot for what you've done, and you mentioned last night with Sylvia that things aren't always what they appear, and so we'll be looking forward to you in the future in some incarnation. Thanks a lot. Thanks a lot to Ed Dames. And so my question goes to Ed. Ed, Mars will be approaching in August, I believe. You know, 50- the closest it's ever been in 50,000 years.
 
 [02:13:06] Art Bell:  
 He's right about that.
