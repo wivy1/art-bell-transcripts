@@ -832,13 +832,13 @@ I have a question for you.
 Yes.
 
 [01:08:08] Caller 15 (Stephen):  
-Did you hear today that there was a solar explosion and not a solar flare, but a solar explosion that's supposed to create aurora borealis as far down as the Midwest.
+Did you hear today that there was a solar explosion, and not a solar flare, but a solar explosion that's supposed to create aurora borealis as far down as the Midwest?
 
 [01:08:21] Art Bell:  
 You know, I did hear something about that. Now, I'm looking at the X-ray flux right now. There was an M-flare that we had just a very few minutes ago, within the hour. And then there was a gigantic M-flare, and that's all I see here. Now, explosion-wise, I'm not exactly sure that I have a website that shows explosions.
 
 [01:08:46] Caller 15 (Stephen):  
-I wonder what that would mean, though. What an explosion would mean is, I mean, I know about solar flares, but I
+I wonder what that would mean, though, what an explosion would mean. I mean, I know about solar flares, but I don't know.
 
 [01:08:52] Art Bell:  
 Well, flares are kind of explosions. However, I will tell you this. Oh my God, I'm looking at the index, the solar index, right now, and it's two- Holy mackerel! It's 275. That's astounding. Two hundred. Holy mackerel!
@@ -958,13 +958,13 @@ And that is that this will be the year 2002. That is, will be the year when a di
 Now, I don't mean to stir anybody up or shake anybody up, but you know, all over the net right now there are all kinds of really, really, really strong rumors about scientists having detected something that we haven't all been told about yet. You've been getting that too.
 
 [01:14:15] Caller 17 (Joe):  
-Well, I tell you what. I work in that field, and one of the professionals who works in the minor planet that is in the Near Earth asteroid
+Well, I tell you what. I work in that field. I'm one of the professionals who works in the minor planet that is in the Near Earth asteroid
 
 [01:14:23] Art Bell:  
 Are you? Are you? Are you really?
 
 [01:14:26] Caller 17 (Joe):  
-Yeah, here in the Arizona desert, right, using two telescopes that on a high mountain here. Okay. Anyway,
+Yeah, here in the Arizona desert, right, using two telescopes on a high mountain here. Okay. Anyway,
 
 [01:14:33] Art Bell:  
 No, no, no, no, no. Wait, wait.
@@ -1024,7 +1024,7 @@ And there's no way to stop that because it's you know information is free to flo
 Yeah, there have been a number of false alarms.
 
 [01:16:36] Caller 17 (Joe):  
-Yeah, that's embarrassing, but it's really nobody's fault. The fact is that an orbit can become much more precise overnight just by one extra observation, or perhaps one of our colleagues could look back and find the object on a photographic plate made in say 1970.
+Yeah, that's embarrassing, but it's really nobody's fault. The fact is that an orbit can become much more precise overnight just by one extra observation, or perhaps one of our colleagues could look back and find the object on a photographic plate made in, say, 1970.
 
 [01:16:57] Art Bell:  
 Sure, sure, sure.
