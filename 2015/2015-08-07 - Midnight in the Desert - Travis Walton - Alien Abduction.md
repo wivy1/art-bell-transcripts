@@ -5,9 +5,9 @@
 **Topic:** Alien Abduction  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world. Every single inch of it covered one way or the other by this program, Midnight in the Desert. I'm Art Bell. Great to be here. I had a surprise for you tonight, but it got blown by social media. That's all right. My guest tonight, in a bit, is going to be Travis Walton, abductee, not alleged abductee, as it says on Wiki, but abductee, the real deal, folks. Two rules for my show: no bad language, no bad language, and only one call per show. That's the rules. The thank yous are Telos for the great sound. It is astounding what this Telos gear does. Keith Rowland, my webmaster, my producer, Heather Wade. Tell you more about her in a moment. All of you, of course, BellGab website. Check them out. Yeah, they're mean. Well, they think they're mean. Slightly lovable, mostly mean. If you can handle it. People Who Love Art Bell, `MidnightInDesert.com`. All chat sites and the StreamGuys, of course, who get it all to you. `LV.net`, who gets it from here to StreamGuys, and then Peter Eberhardt, our sales guy. And you know, I've been forgetting. I've been forgetting Leo. Our newsman, who does an incredible job, no question about it.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world. Every single inch of it covered one way or the other by this program, Midnight in the Desert. I'm Art Bell. Great to be here. I had a surprise for you tonight, but it got blown by social media. That's all right. My guest tonight, in a bit, is going to be Travis Walton, abductee, not alleged abductee, as it says on Wiki, but abductee, the real deal, folks. Two rules for my show: no bad language, no bad language, and only one call per show. That's the rules. The thank yous are Telos for the great sound. It is astounding what this Telos gear does. Keith Rowland, my webmaster, my producer, Heather Wade. Tell you more about her in a moment. All of you, of course, BellGab website. Check them out. Yeah, they're mean. Well, they think they're mean. Slightly lovable, mostly mean. If you can handle it. People Who Love Art Bell, `midnightindesert.com`. All chat sites and the StreamGuys, of course, who get it all to you. `lv.net`, who gets it from here to StreamGuys, and then Peter Eberhardt, our sales guy. And you know, I've been forgetting. I've been forgetting Leo. Our newsman, who does an incredible job, no question about it.
 
-All right, real quick in the news, Trump says Fox was mean to him. Mean, and I thought they were too, actually. A French search plane is lifting off, looking for more debris near Reunion. Nothing officially spotted as of yet. And then this item. Hi, Art. Email first: Welcome back to the airwaves, podcast, late night radio, and all that. Great to hear you again. This photo I took in the winter of 2007. I took it right after it snowed here in Everett, Washington. It was around midnight or so. My back deck, looking northwest toward Port Gardner Bay, which is part of Puget Sound. There is a neighbor's house in the background, and there appears to be a ghost image. A pretty awful one I might add, near the back edge of the deck, and it seems to be looking at me. Now, I didn't see it at the time of the photo, or the photo would not exist. I would have been heading indoors at a quick pace, locking the doors behind me. Hope you find it of interest. Boy, I sure do, Ron. Thank you very much. It's on `ArtBell.com`. If you want to go up and take a look, this thing is creepy by any measure. One of the better either ghost photographs or creature photographs I've ever seen in my life. So `ArtBell.com`.
+All right, real quick in the news, Trump says Fox was mean to him. Mean, and I thought they were too, actually. A French search plane is lifting off, looking for more debris near Reunion. Nothing officially spotted as of yet. And then this item. Hi, Art. Email first: Welcome back to the airwaves, podcast, late night radio, and all that. Great to hear you again. This photo I took in the winter of 2007. I took it right after it snowed here in Everett, Washington. It was around midnight or so. My back deck, looking northwest toward Port Gardner Bay, which is part of Puget Sound. There is a neighbor's house in the background, and there appears to be a ghost image. A pretty awful one I might add, near the back edge of the deck, and it seems to be looking at me. Now, I didn't see it at the time of the photo, or the photo would not exist. I would have been heading indoors at a quick pace, locking the doors behind me. Hope you find it of interest. Boy, I sure do, Ron. Thank you very much. It's on `artbell.com`. If you want to go up and take a look, this thing is creepy by any measure. One of the better either ghost photographs or creature photographs I've ever seen in my life. So `artbell.com`.
 
 All right. So in a moment, Travis Walton. I looked him up on Wiki. I've interviewed Travis probably six or ten years ago or something. Travis, Wiki says, is an American logger who was allegedly, and I scratched that word out, who was abducted by UFO, a UFO, on November 5th, 1975, after working with a logging crew in the Apache National Forest in Arizona. Walton could not be found, but in fact reappeared after a five-day intensive search. The case received mainstream publicity, remains one of the best-known instances of alien abduction. Again, I went right past “alleged.” UFO historian Jerome Clark writes that few abduction reports have generated as much controversy as the Walton case. It was made, you know, into a movie, a very, very popular movie called Fire in the Sky. And prior to doing tonight's interview, I again watched Fire in the Sky with my wife, who was utterly freaked out, completely freaked out. And so I imagine she is sitting intently, listening to this interview. So what's going to happen is coming up in a moment. The real McCoy. That's what he is. The real McCoy, Travis Walton. Stay right where you are. These interviews are few and far between. This is Midnight in the Desert, and I'm Art Bell, as usual, raging in the nighttime.
 
@@ -138,7 +138,7 @@ Right.
 You know, and the sun had gone down, of course, in the west, so it could not have been the sun. It had to be a fire, or as you mentioned, a crash, or something like that. Anyway, it was apparently pretty much directly ahead of where you were headed on that only road you were on to get out of there, right?
 
 [00:15:09] Travis Walton:  
-Right, and closer we got, I could see that there was a break in the trees ahead, where the light was shining across the road. I said, "Mike, hurry up and get up there when you see what it is," because by then, you know, all of us had noticed it. And so we bounced along, went on up there. I mean, it was curious, but it wasn't all that alarming at first. But burst into the clearing, man, it was bam! It just hit us right between the eyes. It was unmistakable. Allen yelled out, "It's a flying saucer!" Just
+Right, and closer we got, I could see that there was a break in the trees ahead, where the light was shining across the road. I said, "Mike, hurry up and get up there when you see what it is," because by then, you know, all of us had noticed it. And so we bounced along and went on up there. I mean, it was curious, but it wasn't all that alarming at first. But we burst into the clearing, man, it was bam! It just hit us right between the eyes. It was unmistakable. Allen yelled out, "It's a flying saucer!" Just
 
 [00:15:39] Art Bell:  
 Oh, did he really?
@@ -267,7 +267,7 @@ Bless their hearts.
 I give them credit for that. That took courage.
 
 [00:24:57] Art Bell:  
-Yeah, sure did.
+Yeah, it sure did.
 
 [00:24:57] Travis Walton:  
 You know, like I was telling Steve today, courage is not the absence of fear. Courage is to keep going in the presence of fear.
@@ -300,7 +300,7 @@ Yeah, the second round, Allen Dalis up first, because obviously he had walked ou
 Okay, Travis, hold on. You can relax for about seven. This is Midnight in the Desert, and I'm Art Bell.
 
 [00:28:03] Leo Ashcraft:  
-For Dark Matter News, I'm Leo Ashcraft. NASA's one-ton Curiosity rover landed on Mars three years ago this week. As the car-sized rover touched down on the Martian surface, it ushered in a new era of planetary exploration on Mars. But it was also the start of something else. Curiosity's sardonic Twitter alter ego, known as the Sarcastic Rover. The Sarcastic Rover parody Twitter account came into being on August 6, 2012, the night of the famous seven minutes of terror landing that brought Curiosity to the Martian surface. Sarcastic Rover's brand of science-minded wit was apparent from the moment it arrived on Twitter. Sarcastic Rover acts like any of us would. After being sent to Mars, it's kind of upset, a little lonely, and it wants to make fun of everything. The parody account resonated with people immediately. The account attracted some 7,000 followers during its first night online, according to Jason Filiatrault, a screenwriter and the mind behind the Sarcastic Rover. Sarcastic Rover now has about 134,000 followers. Three years into Curiosity's mission. One of our listeners, Ron, ran across a photo from the winter of 2007 that he says he took right after it snowed there in Everett, Washington. He says it was around midnight or so, and the photo was taken on his back deck, which is looking northwest towards Port Gardner Bay, which is part of the Puget Sound. You can just see the neighbor's house in the background. There appears to be a ghost image near the edge of the deck, and it seems to be looking at Ron. He says he didn't see it at the time the photo was snapped. Instead, Ron says he would be heading indoors at a quick pace and locking the door behind him. Take a look at the backyard ghost sent in from one of our listeners, Ron, at `DarkMatterNews.com` or `ArtBell.com`.
+For Dark Matter News, I'm Leo Ashcraft. NASA's one-ton Curiosity rover landed on Mars three years ago this week. As the car-sized rover touched down on the Martian surface, it ushered in a new era of planetary exploration on Mars. But it was also the start of something else. Curiosity's sardonic Twitter alter ego, known as the Sarcastic Rover. The Sarcastic Rover parody Twitter account came into being on August 6, 2012, the night of the famous seven minutes of terror landing that brought Curiosity to the Martian surface. Sarcastic Rover's brand of science-minded wit was apparent from the moment it arrived on Twitter. Sarcastic Rover acts like any of us would. After being sent to Mars, it's kind of upset, a little lonely, and it wants to make fun of everything. The parody account resonated with people immediately. The account attracted some 7,000 followers during its first night online, according to Jason Filiatrault, a screenwriter and the mind behind the Sarcastic Rover. Sarcastic Rover now has about 134,000 followers. Three years into Curiosity's mission. One of our listeners, Ron, ran across a photo from the winter of 2007 that he says he took right after it snowed there in Everett, Washington. He says it was around midnight or so, and the photo was taken on his back deck, which is looking northwest towards Port Gardner Bay, which is part of the Puget Sound. You can just see the neighbor's house in the background. There appears to be a ghost image near the edge of the deck, and it seems to be looking at Ron. He says he didn't see it at the time the photo was snapped. Instead, Ron says he would be heading indoors at a quick pace and locking the door behind him. Take a look at the backyard ghost sent in from one of our listeners, Ron, at `darkmatternews.com` or `artbell.com`.
 
 [00:29:53] John G:  
 After last night's show on Bigfoot, we've had earthquakes, meteors, asteroids, UFOs, volcanic activity, and something has shaken loose. Earlier today, young Eric Walters had an experience that will change his life forever. Today, a Boone man trying to enjoy a little bit of time in the North Carolina mountains had a run-in with Sasquatch. His little doggy was able to chase it away. Due to some licensing issues on YouTube, we were not able to get the audio or the video for this. I am going to attempt to reenact today's video.
@@ -348,13 +348,13 @@ I'm gonna have a couple of them come and speak at my conference, which we'll get
 I do understand. All right, back to the movie for a second. One thing they never explained in the interviewing they were doing, you know, as they thought you might have been murdered, they spoke to Allen Dalis. Now it was referred in the movie or referenced in the movie that Dalis he was kind of a I don't know what words would you use to describe him?
 
 [00:35:46] Travis Walton:  
-Black sheep of the crew. Yeah, he had had some trouble with the law, and he was just generally you know had a few run-ins with various guys on the crew, he and I had done a little sparring and
+Black sheep of the crew. Yeah, he had had some trouble with the law, and he was just generally you know had a few run-ins with various guys on the crew, and he and I had done a little sparring and
 
 [00:36:04] Art Bell:  
 Yeah, he didn't much like you, I guess, huh?
 
 [00:36:07] Travis Walton:  
-Well, I- there was a little bit of antagonism over some things. You know, was a girl that he had been approached that I had been dating. This was before my wife, but- and then he and Mike got in a fist fight in the street in front of my house, and so you know it was just his nature. But the days of this incident he had dropped a tree nearly on me and that's what led to all this problem with the polygraph. You know, did he have any bad intentions towards?
+Well, I- there was a little bit of antagonism over some things. You know, it was a girl that he had been approached that I had been dating. This was before my wife, but- and then he and Mike got in a fist fight in the street in front of my house, and so you know it was just his nature. But the days of this incident he had dropped a tree nearly on me and that's what led to all this problem with the polygraph. You know, did he have any bad intentions towards?
 
 [00:36:48] Art Bell:  
 I see. That's why it came out a little screwy.
@@ -582,13 +582,13 @@ Well, the conscious memory that I had upon return, I was a very brief period of 
 Wow!
 
 [00:51:37] Travis Walton:  
-Everybody leaps to the question: What about time dilation? You travel near the speed of light, and time passes more slowly for you.
+Everybody leaps to the question: Well, what about time dilation? You travel near the speed of light, and time passes more slowly for you.
 
 [00:51:44] Art Bell:  
 Right.
 
 [00:51:45] Travis Walton:  
-Well, I the thing that refutes that was when I told my brother, you know, said something immediately upon being recovered. Something he said about my mom worrying these days. I he could tell that I thought it was still the same night.
+Well, I the thing that refutes that was when I told my brother, you know, said something immediately upon being recovered. Something he said about my mom worrying for these days. I he could tell that I thought it was still the same night.
 
 [00:52:06] Art Bell:  
 Wow!
@@ -636,13 +636,13 @@ Yeah, Richard's question is related to what I was just saying. That at the time,
 You said you don't. You didn't feel as though you were. Oh, more than about an hour in total had passed on board the craft. Yes.
 
 [00:56:29] Travis Walton:  
-Yeah, a very brief period of time. Of course, in a state of complete hysteria, it seems like forever. But you know, when you piece together what happened and you know even the waiting periods, it was less than I thought. You know, it certainly doesn't account for the entire time. But there were little glimmers of memory, and you know the hypnosis reinforces this that there were blocked memories to happen that I'm unable to recollect even after all this time that other than what you know came out under that first hypnosis session.
+Yeah, a very brief period of time. Of course, in a state of complete hysteria, it seems like forever. But you know, when you piece together what happened and you know even the waiting periods, it was less than I thought. You know, it certainly doesn't account for the entire time. But there were little glimmers of memory, and you know the hypnosis reinforces this that there were blocked memories that happened that I'm unable to recollect even after all this time that other than what you know came out under that first hypnosis session.
 
 [00:57:10] Art Bell:  
 What did come out under the hypnosis session? What did you find out?
 
 [00:57:14] Travis Walton:  
-Well, you know, up to that point, I was so traumatized that I could hardly finish a sentence about it, and I had not really told the entire story of what I had experienced to anyone, including my brother, until that hypnosis. And it was because it was just so traumatic I'd break down. I could hardly finish a sentence, and so the technique was to separate the fear from the experience.
+Well, you know, up to that point, I was so traumatized that I could hardly finish a sentence about it, and I had not really told the entire story of what I had experienced to anyone, including my brother, until that hypnosis. And it was because it was just so traumatic I'd break down and I could hardly finish a sentence, and so the technique was to separate the fear from the experience.
 
 [00:57:44] Art Bell:  
 Okay.
@@ -660,7 +660,7 @@ Well, my unskilled, I would say, button pushing, trying to open a door, must hav
 Really.
 
 [00:58:51] Travis Walton:  
-Or it could have been a part of a larger craft. It had a sort of a look to the roof and wall that looked sort of like I'd seen in airplane hangars. But it the light coming from these panels could have been filtered sunlight through a translucent panel, or it might have been an artificial natural light sort of light fixture. I have no idea where it was. I couldn't see out through these windows, or if they were windows.
+Or it could have been a part of a larger craft. It had a sort of a look to the roof and wall that looked sort of like I'd seen in airplane hangars. But it the light coming from these panels could have been filtered sunlight through a translucent panel, or it might have been an artificial natural light sort of light fixture. I have no idea of where it was. I couldn't see out through these windows, or if they were windows.
 
 [00:59:29] Art Bell:  
 At any point, did any of these creatures communicate with you in any way, either vocally or telepathically?
@@ -672,13 +672,13 @@ I think that that excruciating encounter initially with the three of them was an
 Fully human?
 
 [01:01:34] Travis Walton:  
-And I apparently, in most ways, there was something odd about the eyes. But again, I go back to the biology. See, skeptics are really fond of saying this is ridiculous. There are no aliens because everybody reports bipedal, two hands, two legs, you know, a head on top. Oh, they're not going to look anything like that. They're going to be a tentacled octopus. Well, that's ridiculous. If you understand the principles of biology, bilateral symmetry is almost you know throughout all life on Earth, no matter how diverse it. And you have many cases where animals that resemble each other very, very much are completely unrelated, just because they are in a similar ecological niche, a certain similar environment.
+And I apparently, in most ways, there was something odd about the eyes. But again, I go back to the biology. See, skeptics are really fond of saying this is ridiculous. There are no aliens because everybody reports bipedal, two hands, two legs, you know, a head on top. Oh, they're not going to look anything like that. They're going to be a tentacled octopus. Well, that's ridiculous. If you understand the principles of biology, bilateral symmetry is almost you know throughout all life on Earth, no matter how diverse it is. And you have many cases where animals that resemble each other very, very much are completely unrelated, just because they are in a similar ecological niche, a certain similar environment.
 
 [01:02:29] Art Bell:  
-Sure. These creatures were they wearing helmets, or were they breathing?
+Sure. These creatures, were they wearing helmets, or were they breathing, if they were breathing?
 
 [01:02:37] Travis Walton:  
-If they were breathing, human-looking was the human one. What so-called greys were not wearing anything but coveralls, but the human-looking one was wearing a helmet over his head, and so that was the reason I sort of accepted the fact that he was not responding to my babbling, my screaming, begging questions, you know.
+Well, the human-looking one, the so-called greys were not wearing anything but coveralls, but the human-looking one was wearing a helmet over his head, and so that was the reason I sort of accepted the fact that he was not responding to my babbling, my screaming, begging questions, you know.
 
 [01:03:02] Art Bell:  
 All right, I'm going back to my computer for a second here, with a question. Yes, I've got it. Heather would like to know. She may have information. Is it true Travis was found to have radiation signatures in his blood that can only be found if a person is exposed to radiation, like in space, outside of Earth's atmosphere?
@@ -690,7 +690,7 @@ That is an untrue rumor. Unfortunately, that specific test was not performed. Th
 Wow!
 
 [01:03:51] Travis Walton:  
-And we can get into that in detail, but this accelerated growth that was generated in these trees has been duplicated in the trees. It's a Scots pine tree species near the Chernobyl nuclear accident. That's very similar to ponderosa pine, where this forest was, and the radiation at Chernobyl caused an accelerated growth there, just like it did at the clearing. Now the trees nearest where the craft came down had the greatest accelerated growth, and then the affected the woods, and most interestingly, the most recent discovery was that the accelerated growth was primarily on the side of the tree in the direction of the craft. So, in a circle of trees around where the craft came down, the thickened growth would be on the east, west, south, or north, or whatever side was facing the craft, which completely undercuts any skeptic's idea that there was some growth effect that had nothing to do with the craft.
+And we can get into that in detail, but this accelerated growth that was generated in these trees has been duplicated in the trees. It's a Scots pine tree species near the Chernobyl nuclear accident. That's very similar to ponderosa pine, where this forest was, and the radiation at Chernobyl caused an accelerated growth there, just like it did at the clearing. Now the trees nearest where the craft came down had the greatest accelerated growth, and then the effect faded back into the woods, and most interestingly, the most recent discovery was that the accelerated growth was primarily on the side of the tree in the direction of the craft. So, in a circle of trees around where the craft came down, the thickened growth would be on the east, west, south, or north, or whatever side was facing the craft, which completely undercuts any skeptic's idea that there was some growth effect that had nothing to do with the craft.
 
 [01:05:07] Art Bell:  
 This is all new information to me.
@@ -756,7 +756,7 @@ You know, I was a babbling idiot. I was screaming, crying. You know, carrying on
 But where were you when you woke up back on Earth? Where were you? It showed you at a in the movie at a gas station or something.
 
 [01:08:36] Travis Walton:  
-Well, I woke up and I was lying face down in the dark on a cold pavement, but there was a when I looked to see where the light was coming from, but it went off. But when I looked up, I could still see the shiny bottom of this craft hovering there, just for an instant before it shot straight up into the air. But I think probably quite a bit of time between the time I was put unconscious and the time I was lying there on the pavement. I could feel that my clothes were still warm, even though the pavement was very cold. The air was very cold.
+Well, I woke up and I was lying face down in the dark on a cold pavement, but there was a when I looked to see where the light was coming from, but it went off. But when I looked up, I could still see the shiny bottom of this craft hovering there, just for an instant before it shot straight up into the air. But I think probably quite a bit of time went on between the time I was put unconscious and the time I was lying there on the pavement. I could feel that my clothes were still warm, even though the pavement was very cold. The air was very cold.
 
 [01:09:15] Art Bell:  
 All right, the movie showed you naked as a jaybird. Not true.
@@ -827,7 +827,7 @@ For Dark Matter News, I'm Leo Ashcraft. The increase in availability of drones i
 Well, the Mars rover has been producing quite a few interesting photographs, to say the least, lately. One appears to be a ghostly woman, and another one may indicate an infestation of crabs on Mars. This recent Mars photograph seems to show a giant alien crab. Well, the mysterious object closely resembles the crustacean anyway. It's unknown exactly who found it, but it's really interesting. It does appear alive. It may be a crab-like animal, or it might also be a plant. This object has many arms, and one of them goes to the left of the picture, a very long ways. That arm is longer than all the others. Plant or animal? Well, it really doesn't matter. The significance of this may be that it might show signs of life on Mars. Take a look at the photos yourself, and let us know what you see at `darkmatternews.com`. It's Friday, that means open lines night on Art Bell. Let us know what you think of the stories on Dark Matter News tonight. And remember, you can always submit a tip online at `darkmatternews.com`.
 
 [01:23:05] John G:  
-After last night's show on Bigfoot, we've had earthquakes, meteors, asteroids, UFOs, volcanic activity, and something has shaken loose. Bigfoot, Yeti, the Sasquatch, the abominable snowman-whatever you may call it-showed up today in North Carolina. Little Eric and little dog Zippy-they caught it firsthand and on video. The recording is of a Sasquatch mating call, war scream, or greeting from some other dimension. Here it comes. It continues to haunt me. In the terrifying last few moments of Art Bell's show, a final caller came in with a recording-a recording that still sends chills down my spine.
+After last night's show on Bigfoot, we've had earthquakes, meteors, asteroids, UFOs, volcanic activity, and something has shaken loose. Bigfoot, Yeti, the Sasquatch, the abominable snowman-whatever you may call it-showed up today in North Carolina. Little Eric and little dog Zippy-they caught it firsthand and on video. The recording is of a Sasquatch mating call, war scream, or a greeting from some other dimension. Here it comes. It continues to haunt me. In the terrifying last few moments of Art Bell's show, a final caller came in with a recording-a recording that still sends chills down my spine.
 
 [01:24:00] Caller 1 (Danny) (recording):  
 I guess. Do you want me to end your show with what I would think may be a Bigfoot scream that I heard out there in the woods in southeast Oklahoma?
@@ -887,7 +887,7 @@ Excellent. Also, you've got a conference coming up, right?
 Yeah, this is the 40th anniversary of the event, and we've got quite a lineup of speakers. Tracy Tormé, who was the original screenwriter on Fire in the Sky, will be there, and his co-producer on 701, the movie, James Fox, will also be speaking. We've got David Childress, Ben Hansen, Lee Speigel from the Huffington Post (UFO editor), Paola Harris. Lynne Kitei will be speaking about the Phoenix Lights, and I've got Robert Uriarte and Noe Torres. They wrote a book called Cowboys and Aliens, and I think it's fascinating to go back to the pre-history of UFOs and show that this is not some kind of a phenomenon exclusive to post Roswell. I mean, this goes way back. Reports in the American Southwest.
 
 [01:29:01] Art Bell:  
-All right, here's a big question. Gilberto wants to know by computer: Were you ever debriefed? It's good question. By any government agency about the abduction experience? I would think they would be interested.
+All right, here's a big question. Gilberto wants to know by computer: Were you ever debriefed? It's a good question. By any government agency about the abduction experience? I would think they would be interested.
 
 [01:29:13] Travis Walton:  
 You would think they would, and it's very, very curious that I have received no interest from any government agency. Now, it was widely suspected for a long time that our chief debunker for many years, Philip Klass, was acting as some kind of a covert disinformationist on behalf of some government agency, and he harassed the heck out of Mike Rogers and he often to you know discredit it. And this bribe offer is well documented. It was carried by local deputy James Click, and you, Art, challenged Philip Klass to take a polygraph test on the air.
@@ -896,10 +896,10 @@ You would think they would, and it's very, very curious that I have received no 
 I did.
 
 [01:30:07] Travis Walton:  
-Call.
+You recall?
 
 [01:30:07] Art Bell:  
-Yes,
+Yes.
 
 [01:30:08] Travis Walton:  
 And you got quite a bit of backlash over that. Well, you have been vindicated through the Freedom of Information Act. After Klass passed away, his FBI file revealed some very interesting stuff that I wish you had been able to get Philip Klass to take a polygraph test because I think he would have flunked it in regards to his covert disinformationist role.
@@ -908,13 +908,13 @@ And you got quite a bit of backlash over that. Well, you have been vindicated th
 Well, I don't think anybody in the audience is surprised that that kind of thing is going on. All right, let's see who we've got. Richard somewhere out in the world. You're on with Travis. Hi.
 
 [01:30:51] Caller 2 (Richard):  
-Good morning, Richard. Richard from Northern Ireland.
+Good morning, Art. It's Richard from Northern Ireland.
 
 [01:30:54] Art Bell:  
 Northern Ireland. Okay.
 
 [01:30:56] Caller 2 (Richard):  
-Yep. And great shows always. And big shout out to BellGab. And I have a question for Travis.
+Yep. And great show as always. And a big shout out to BellGab. And I have a question for Travis.
 
 [01:31:04] Art Bell:  
 Okay.
@@ -950,7 +950,7 @@ Yes.
 Yeah, yeah, yeah. Travis, I have a question for you. Do you think that the spotlight on you, because now you have a celebrity status, do you think that now that you have a celebrity status, maybe the ETs are kind of backing away from you a little bit?
 
 [01:32:38] Travis Walton:  
-I don't know. If that were a security measure, then okay. But I don't know. You know, here February four last, I was driving, leaving a MUFON meeting in L.A. I was going, let's see north up the five towards the ten to come back to Arizona. I was with my girlfriend and my son, and we saw a giant triangular black craft come low overhead. You know, undeniable, incredibly close. And I was astonished that you would have something over a city the size of L.A. and not have all kinds of reports. Well, we did a little research online. My son found this website called `UFOStalker.com`, and at that exact time and place, there were over a dozen reports of the same thing. So others saw it too.
+I don't know. If that were a security measure, then okay. But I don't know. You know, here February four last, I was driving, leaving a MUFON meeting in L.A. I was going, let's see north up the five towards the ten to come back to Arizona. I was with my girlfriend and my son, and we saw a giant triangular black craft come low overhead. You know, undeniable, incredibly close. And I was astonished that you would have something over a city the size of L.A. and not have all kinds of reports. Well, we did a little research online. My son found this website called `ufostalker.com`, and at that exact time and place, there were over a dozen reports of the same thing. So others saw it too.
 
 [01:33:44] Art Bell:  
 I saw one of them, Travis. A big triangular craft. Scott, anything else?
@@ -1025,7 +1025,7 @@ Got it.
 All right. Proceed.
 
 [01:37:24] Caller 5:  
-All right. I have a question for Travis. As part of pop culture that the aliens, when they abduct you, they stick probes in you. Is there any truth to that?
+All right. I have a question for Travis. It's part of pop culture that the aliens, when they abduct you, they stick probes in you. Is there any truth to that?
 
 [01:37:36] Art Bell:  
 You mean, did it happen to Travis?
@@ -1220,7 +1220,7 @@ No, actually, I have total patience for that. I totally understand. You know, on
 I do, and I do understand what it's like to deal with celebrity, and you have to be patient with people because at times they do jump in at the oddest moments.
 
 [01:49:03] Travis Walton:  
-Yeah, it's fortunate I live in a very out of the way place, and you know, a little bit harder to reach. But when I go out, I try to be gracious with people. I understand their interest and do my best because that's my mission is to educate people. And
+Yeah, it's fortunate I live in a very out of the way place, and you know, I'm a little bit harder to reach. But when I go out, I try to be gracious with people. I understand their interest and do my best because that's my mission is to educate people. And
 
 [01:49:22] Art Bell:  
 Well, on their behalf, thank you for that. On Skype, Jacob, you are on the air. Hi.
@@ -1229,7 +1229,7 @@ Well, on their behalf, thank you for that. On Skype, Jacob, you are on the air. 
 Good evening.
 
 [01:49:29] Art Bell:  
-Good-
+Good evening.
 
 [01:49:30] Caller 8 (Jacob):  
 I have a question for Travis.
@@ -1256,7 +1256,7 @@ Yeah, but you know, like I say, I just try to stick to what I can document and l
 I so understand that. Hello there, wherever you are, you're on the air. Turn your device off or down, please.
 
 [01:51:12] Caller 9 (Grizz):  
-How you doing, Art? It's Grizz on TuneIn Chat. I want to say hi to everybody on TuneIn.
+How are you doing, Art? It's Grizz on TuneIn Chat. I want to say hi to everybody on TuneIn.
 
 [01:51:17] Art Bell:  
 Yes, sir.
@@ -1286,13 +1286,13 @@ Yeah, very humid, and I was consistent. I was breathing hard time, and I just fe
 Yeah, maybe they got as close as they could get. Chris, hello on Skype. You're on the air.
 
 [01:52:57] Caller 10 (Chris):  
-Hi, how you doing?
+Hi, how are you doing?
 
 [01:52:58] Art Bell:  
 Very well.
 
 [01:52:58] Caller 10 (Chris):  
-Hi, good. I was calling up. Thank you for having me on. It's an honor to be on. Don, you described, you know, that on the movie Fire in the Sky that the craft wasn't what it looked like. He said, but I had my own encounter. I won't get into that, but the one we did, we had an encounter with the craft had a huge glass dome on top of it. Did you happen to notice if there was a huge glass dome on top of the craft that you seen? You know, you see so many.
+Hi, good. I was calling up. Thank you for having me on. It's an honor to be on. Don, you described, you know, that on the movie Fire in the Sky that the craft wasn't what it looked like. He said, but I had my own encounter. I won't get into that, but the one we did, we had an encounter with the craft had a huge glass dome on top of it. Did you happen to notice if there was a huge glass dome on top of the craft that you've seen? You know, you see so many.
 
 [01:53:33] Travis Walton:  
 There was a dome on top. There was a dome on top, but I did not look out from it from the inside. I never got to that part of the craft, but it did have a dome on top.
@@ -1388,7 +1388,7 @@ I'm ringing from New Zealand.
 New Zealand. Okay.
 
 [02:01:38] Caller 13 (Harmony):  
-Yeah, from Nelson, New Zealand. And I had a couple of encounters in the very similar time period as what Travis is. Where I looked on the net, I've read some of his story, but I'll tell you the second one first because I think it'll corroborate some of what he's saying. The second one was a visual that we had in 1978. It was a some sort of a craft that came across the Pacific Ocean from the distance, about 100 miles, and it covered 100 miles in about 10 seconds. Went directly over our heads, flashing strobe lights, red, white, yellow, and blue. It covered that distance in 10 seconds. Not didn't make a sound and it was within a half a mile of us when it went over our heads. There was and there's reports in Ludington, Michigan on the 20 I think the 28th of July that year, 1978. A lot of other people saw it as well, including quite a few people from the Coast Guard and the Sheriff's Department. So you can look at the `NICAP.org` website for that. Okay. Anyway, that was a visual. The other one was around the same time in 1975. I was in Los Angeles and I was being threatened by a biker. And instead of defending myself, I sat down in cross-legged position and closed my eyes, and I got hit by a tractor beam or something, and it was like a billion volts of electricity knocked me down on the ground and shook me for a minute, almost like I was having a seizure.
+Yeah, from Nelson, New Zealand. And I had a couple of encounters in the very similar time period as what Travis is. Where I looked on the net, I've read some of his story, but I'll tell you the second one first because I think it'll corroborate some of what he's saying. The second one was a visual that we had in 1978. It was a some sort of a craft that came across the Pacific Ocean from the distance, about 100 miles, and it covered 100 miles in about 10 seconds. Went directly over our heads, flashing strobe lights, red, white, yellow, and blue. It covered that distance in 10 seconds. Not didn't make a sound and it was within a half a mile of us when it went over our heads. There was and there's reports in Ludington, Michigan on the 20 I think the 28th of July that year, 1978. A lot of other people saw it as well, including quite a few people from the Coast Guard and the Sheriff's Department. So you can look at the `nicap.org` website for that. Okay. Anyway, that was a visual. The other one was around the same time in 1975. I was in Los Angeles and I was being threatened by a biker. And instead of defending myself, I sat down in cross-legged position and closed my eyes, and I got hit by a tractor beam or something, and it was like a billion volts of electricity knocked me down on the ground and shook me for a minute, almost like I was having a seizure.
 
 [02:03:08] Art Bell:  
 You sure the biker didn't hit you, right?
@@ -1472,7 +1472,7 @@ But that's the nature of the beast.
 It is indeed. Glad you know that. Wilmington, North Carolina. Hello.
 
 [02:09:42] Caller 15 (Gabrielle):  
-Hi, all. This is Gabrielle of Eastern Paranormal. I ask my question, and then I'll jump off the air to listen. I just wanted to know Travis's thoughts on God before his abduction versus after his abduction, and that's it. Thank you.
+Hi, Art. This is Gabrielle of Eastern Paranormal. I ask my question, and then I'll jump off the air to listen. I just wanted to know Travis's thoughts on God before his abduction versus after his abduction, and that's it. Thank you.
 
 [02:09:56] Art Bell:  
 Thank you. All right. So, did you find God with the aliens?
@@ -1556,7 +1556,7 @@ Yeah, they did have irises. They did not have a black obsidian like eye. I specu
 All right, we're at break. So think about it during the break, and we'll talk more about what they look like when we come back.
 
 [02:13:43] Leo Ashcraft:  
-For Dark Matter News, I'm Leo Ashcraft. Is our universe a fake, an elaborate computer simulation? Philosopher Nick Bostrom, director of the Future of Humanity Institute of Oxford University, describes a fake universe as a richly detailed software simulation of people, including their historical predecessors. He says this fake universe was created by a very technologically advanced civilization. David Brin, sci-fi writer and space scientist, relates the Chinese parable of an emperor dreaming that he was a butterfly, dreaming that he was an emperor. In contemporary versions, Brin said it may be the year 2050, and people are living in a computer simulation of what life was like in the early 21st century. Or it may be billions of years from now, and people are in the simulation of what primitive plants and people were once like. David said he began bemused. The notion that humanity might be living in an artificial reality, a simulated universe, seemed sophomoric at best, science fiction. But speaking with scientists and philosophers on Closer to Truth, he says he realizes that the notion that everything humans see and know is a gigantic computer game of sorts. The creation of super smart hackers existing somewhere else is not a joke. Exploring a whole world simulation, he says he discovered is a deep probe of reality. Check out the video from Closer to Truth at `DarkMatterNews.com` and also `ArtBell.com`. Remember yesterday when NASA's Mars Curiosity rover took a photo that really looked like an alien crab monster on the surface of the red planet? Well, now they've gone one better. A new closer photo appears to show a ghost woman on Mars. It really does kind of look like a ghost woman. Take a look at the photos on `ArtBell.com` and let us know what you see.
+For Dark Matter News, I'm Leo Ashcraft. Is our universe a fake, an elaborate computer simulation? Philosopher Nick Bostrom, director of the Future of Humanity Institute of Oxford University, describes a fake universe as a richly detailed software simulation of people, including their historical predecessors. He says this fake universe was created by a very technologically advanced civilization. David Brin, sci-fi writer and space scientist, relates the Chinese parable of an emperor dreaming that he was a butterfly, dreaming that he was an emperor. In contemporary versions, Brin said it may be the year 2050, and people are living in a computer simulation of what life was like in the early 21st century. Or it may be billions of years from now, and people are in the simulation of what primitive plants and people were once like. David said he began bemused. The notion that humanity might be living in an artificial reality, a simulated universe, seemed sophomoric at best, science fiction. But speaking with scientists and philosophers on Closer to Truth, he says he realizes that the notion that everything humans see and know is a gigantic computer game of sorts. The creation of super smart hackers existing somewhere else is not a joke. Exploring a whole world simulation, he says he discovered is a deep probe of reality. Check out the video from Closer to Truth at `darkmatternews.com` and also `artbell.com`. Remember yesterday when NASA's Mars Curiosity rover took a photo that really looked like an alien crab monster on the surface of the red planet? Well, now they've gone one better. A new closer photo appears to show a ghost woman on Mars. It really does kind of look like a ghost woman. Take a look at the photos on `artbell.com` and let us know what you see.
 
 The HAARP Project in Alaska, the subject of many conspiracy theories, is being blamed by some in Moscow for the failure of the wheat crop and the smoke that has been choking the city in recent weeks. The Russian government said it will suspend wheat exports until December because of the severe drought that has hit much of the country. Moscow's tabloid press has even speculated that the United States orchestrated the heat wave in order to favor its own grain exporters by blasting Russia with harmful rays from a research station in Alaska known as HAARP. But the paranoia goes beyond the comments of some newspaper editors. Andrei Areshev, the deputy director of the Strategic Culture Foundation, said the real purpose of the high-frequency active auroral research project in Alaska is to build a weapon in order to destabilize environmental and agricultural systems in local countries. At the moment, climate weapons may be reaching their target capacity and may be used to provoke droughts, erase crops, and induce various anomalous phenomena in certain countries. These harsh words were published in an article written by Andrei. The article has been carried by publications throughout Russia, including International Affairs. As far as weather control goes, HAARP states on its website that its transmitter array of 180 antennas has no impact on that part of the atmosphere. They say transmitted energy and the frequency ranges that will be used by HAARP is not absorbed in either the ionosphere or the stratosphere, the two levels of the atmosphere that produce the Earth's weather. But Russia isn't alone placing blame on the United States HAARP project. Iran has also recently blamed the U.S. HAARP project for the recent heat wave permeating the country this summer. Othana Zuck, an Air Force spokesman, said HAARP is scheduled to be handed over on August 11 to the University of Alaska. A ceremony for the handover is also scheduled to take place later this month. That agreement allows access for two years, which will provide the university and the Air Force time to negotiate an agreement regarding the transfer of the land. They say the facility has been dormant this summer and don't expect to be operational until next spring because of Alaska's harsh winter. Russia and Italy, on the other hand, don't believe a word of that. I'm Leo Ashcraft for Dark Matter News.
 
@@ -1615,7 +1615,7 @@ I'm with MUFON Canada. I've had an experience with a UFO, and very similar to wh
 Well, I think okay, Travis, for you.
 
 [02:23:13] Travis Walton:  
-Well, you know, it lit up the area with a very strange sort of a ethereal kind of glow. It was a very soft light, and but it was still visible from back down the road.
+Well, you know, it lit up the area with a very strange sort of a ethereal kind of a glow. It was a very soft light, and but it was still visible from back down the road.
 
 [02:23:29] Art Bell:  
 Right.
@@ -1627,7 +1627,7 @@ The reason it was washing across the road at that point was because there was a 
 All right. The earlier before the break, the caller asked for the best description of the alien creatures that you could give. In other words, hands, legs, digits, fingers, color of eyes, anything you can come up with at all.
 
 [02:24:02] Travis Walton:  
-Well, the hands had a normal number of digits and were, you know, looked like four fingers and a thumb extended towards me. They seemed to lack fingernails and creases at the bend points. Now there is a possibility that that was actually a surgical glove, you know, but that was way the hands looked to me that were extended towards me. If they were in the midst of medical type procedures, perhaps they were wearing gloves. Now, as far as the eyes are concerned, now that's the reason I say, you know, people that are lumping them together as grays, the ones I saw had a pupil, an iris, and lids, eyelids that blinked. No eyelashes, but definitely a very large iris, a very large pupil. Even in that dim lighting, the pupil was fairly constricted.
+Well, the hands had a normal number of digits and were, you know, looked like four fingers and a thumb extended towards me. They seemed to lack fingernails and creases at the bend points. Now there is a possibility that that was actually a surgical glove, you know, but that was the way the hands looked to me that were extended towards me. If they were in the midst of medical type procedures, perhaps they were wearing gloves. Now, as far as the eyes are concerned, now that's the reason I say, you know, people that are lumping them together as grays, the ones I saw had a pupil, an iris, and lids, eyelids that blinked. No eyelashes, but definitely a very large iris, a very large pupil. Even in that dim lighting, the pupil was fairly constricted.
 
 [02:25:08] Art Bell:  
 Almond shape, as we see depicted.
@@ -1699,7 +1699,7 @@ Hi, Art.
 Yes.
 
 [02:27:33] Caller 19:  
-I got a question for-
+I've got a question for-
 
 [02:27:35] Art Bell:  
 Travis?
@@ -1711,7 +1711,7 @@ For you and Travis, thank you.
 Okay.
 
 [02:27:39] Caller 19:  
-I was wondering if you would have Clyde Lewis on sometime, and Travis to you. Was wondering if they spoke to you telepathically.
+I was wondering if you would have Clyde Lewis on sometime, and Travis, to you. I was wondering if they spoke to you telepathically.
 
 [02:27:50] Travis Walton:  
 I think they were attempting to do so, and it wasn't working because of the brain injury. Now the brainwave scan, the EEG I underwent, was at a very, very prestigious brain trauma center, the Barrow Neurological Institute. It's world famous, and I was put in under an assumed name, which made the test double-blind. The technician did not know the nature of my injury; he was just told to look for injury, and he found it. So that brainwave pattern, that report, those scans are going to be reinterpreted with some neuroscientists, and hopefully a follow-up to see if there's any remaining evidence of that pattern.
@@ -1807,7 +1807,7 @@ A. When was the last time he had anything to eat or drink prior to the abduction
 Awfully good questions, Travis.
 
 [02:33:17] Travis Walton:  
-Yeah, good question. I've heard it before. Obviously, been a lot of years. Since I was only conscious for that brief, you know, hysterical period of time, I obviously wasn't sitting down to a meal. However, medical tests did show that there had to have been some kind of nourishment, according to you know their indicators, which is the presence of something they call ketones, which is a sign that you've been breaking down your own body stores to stay alive, and that was absent.
+Yeah, good question. I've heard it before. Obviously, it's been a lot of years. Since I was only conscious for that brief, you know, hysterical period of time, I obviously wasn't sitting down to a meal. However, medical tests did show that there had to have been some kind of nourishment, according to you know their indicators, which is the presence of something they call ketones, which is a sign that you've been breaking down your own body stores to stay alive, and that was absent.
 
 [02:33:52] Art Bell:  
 But they would have tested you for dehydration, of course.
@@ -1831,13 +1831,13 @@ You know whatever means of sustenance, or for that matter, using the restroom. Y
 All right, let's do it quickly. The documentary, simply called Travis, is available on your website or where else was it?
 
 [02:35:17] Travis Walton:  
-`TravisWalton.com` or Onwinges. And the Wings with a G E S on the end, Onwinges Productions.
+`traviswalton.com` or Onwinges. And the Wings with a G E S on the end, Onwinges Productions.
 
 [02:35:25] Art Bell:  
 And you've got a conference coming up, a conference called Skyfire Summit, and it's.
 
 [02:35:31] Travis Walton:  
-Yes, and that's the website, `SkyfireSummit.com`.
+Yes, and that's the website, `skyfiresummit.com`.
 
 [02:35:34] Art Bell:  
 Okay, so they can, I guess get tickets or join you there. Nothing like seeing somebody really in the flesh. Well, Travis, it's been a long time since we talked. Thank you so much for coming on the program.
