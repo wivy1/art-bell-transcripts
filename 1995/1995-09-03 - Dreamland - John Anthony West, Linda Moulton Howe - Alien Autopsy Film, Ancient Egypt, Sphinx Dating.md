@@ -565,7 +565,7 @@ All right.
 [01:07:27] Caller 3 (Karen):  
 All right. I had a a family member in whom I was talking well, rather deeply with about a family problem, and in order to get a dramatic response from him, a yes or a no, a very direct response, I had to word a question I had to ask about another family member and say it in such a way that I would get the right response. You know, from the heart is what I was looking for, and so I had to be a bit abrupt and curt. But I said it, and then the person sat very calmly. But this dark brown eyed person, his eyes flashed blue, and then he was very calm and serene. And instead of getting a very verbal answer back, he was very quiet and got up and walked out of the room and came back and his whole personality had changed. I did. I've never seen this happen before, where the brown eyes turned blue, but I knew there was something that was emitted there in response. And so several days later, I happened to pick up a book by Nikola about Nikola Tesla's life.
 
-[01:08:38] Unknown Speaker 2:  
+[01:08:38] John Anthony West:  
 Oh yeah.
 
 [01:08:38] Caller 3 (Karen):  
@@ -633,7 +633,7 @@ Well, I I just wondered if you had any information on that. I guess the assumpti
 [01:13:38] John Anthony West:  
 Hard to say. Certainly, it was once. I mean, it had a you know perfect coating of limestone. The top of it may well have had you know gold, you know gold or silver or crystal. Some people think. Nobody knows. There's no evidence.
 
-[01:13:53] Unknown Speaker 3:  
+[01:13:53] Unknown Speaker 2:  
 Gone.
 
 [01:13:53] Art Bell:  
@@ -759,7 +759,7 @@ What you're calling comet?
 [01:21:37] Caller 6 (Mark):  
 Yes, sir. Hale-Bopp. Yeah.
 
-[01:21:38] Unknown Speaker 4:  
+[01:21:38] Unknown Speaker 3:  
 Mm-hmm.
 
 [01:21:39] Caller 6 (Mark):  
