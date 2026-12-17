@@ -4,7 +4,7 @@
 **Topics:** Open Lines, September Doomsday Predictions, Time Travel  
 
 [00:00:00] Art Bell:  
-Anything in the world you want to talk about. However, I am going to do a little bit of a setup. I was going to do this Friday, but now I'm going to do it tonight. First, the rules of the show: no bad language, only one call per show. We're so easy; just two rules total. The thank yous go to Telos. Great sound, by the way. We are making tiny little tweaks and adjustments in the audio, so if you hear it slightly changing day to day, and you're going to hear a pretty big change actually in the programs that you're able to download, making a change there as well. So you know, tweaks as we go along here with a brand new network. Keith Rowland, my webmaster of two decades, my producer Heather Wade, the BellGab website, they're great people. Until they're not. That's why I call them vaguely lovable, just vaguely. People Love Art Bell and `MidnightInDesert.com`. StreamGuys, they get it to you. `LV.net` gets it to them, and our sales guy Peter Eberhardt, really a cool dude. If you want to advertise, it really works well here because we have so few ads, frankly, and so because of that, your ad gets all kinds of exposure. Well, okay, let's review a couple of things that have happened during the day before I sort of launch with what I think we might do, you know, on open lines nights, I never know. And oh, by the way, by the by, I'm going to open a special line tonight in case my time traveler, the one of written fame, we weren't going to have a time traveler on tonight, but the one of written fame would like to call in. That number would be. Well, let's see which one do I want to use. Well, let me decide about that. I've got a number of numbers that I can use for a time travel. Oh, here it is. I will use. It says here and find. Well, I still don't know. I'll pick one of them. All right.
+Anything in the world you want to talk about. However, I am going to do a little bit of a setup. I was going to do this Friday, but now I'm going to do it tonight. First, the rules of the show: no bad language, only one call per show. We're so easy; just two rules total. The thank yous go to Telos. Great sound, by the way. We are making tiny little tweaks and adjustments in the audio, so if you hear it slightly changing day to day, and you're going to hear a pretty big change actually in the programs that you're able to download, making a change there as well. So you know, tweaks as we go along here with a brand new network. Keith Rowland, my webmaster of two decades, my producer Heather Wade, the BellGab website, they're great people. Until they're not. That's why I call them vaguely lovable, just vaguely. People Love Art Bell and `midnightindesert.com`. StreamGuys, they get it to you. `lv.net` gets it to them, and our sales guy Peter Eberhardt, really a cool dude. If you want to advertise, it really works well here because we have so few ads, frankly, and so because of that, your ad gets all kinds of exposure. Well, okay, let's review a couple of things that have happened during the day before I sort of launch with what I think we might do, you know, on open lines nights, I never know. And oh, by the way, by the by, I'm going to open a special line tonight in case my time traveler, the one of written fame, we weren't going to have a time traveler on tonight, but the one of written fame would like to call in. That number would be. Well, let's see which one do I want to use. Well, let me decide about that. I've got a number of numbers that I can use for a time travel. Oh, here it is. I will use. It says here and find. Well, I still don't know. I'll pick one of them. All right.
 
 Huge explosions. I'm sure you saw this, right? Overnight at a warehouse for dangerous materials in the northeastern Chinese port city of Tianjin, killed at least 13 so far, probably more. Injured hundreds. It actually looked mostly like a nuclear detonation. Frankly, pretty serious stuff, and I'm sure there's going to be a lot more hurt. Former President Jimmy Carter announced that he has been diagnosed with cancer. I'm so sorry to say. In a brief statement issued Wednesday, "Recent liver surgery revealed that the cancer is now in other parts of my body." That does not sound good for Jimmy Carter-not good at all. And I want to take a moment to note the passing of Anne Strieber, Whitley Strieber's wife. I am so so sorry. Anne passed cancer after a long illness. I spoke with Whitley earlier today, and when this kind of thing happens, you know there really are not words. I know people say all kinds of words to you, and there is nothing that works. So please note and have a thought for Anne Strieber who passed. Okay, I do have a photograph on the website that I would like you to examine. It's pretty odd stuff, I would say. It's a UFO video captured. You're gonna love this. Captured by Homeland Security, of all people, to capture a UFO. They did. They caught it on film, and they are analyzing it. It exhibited some very very strange behavior. The object that is. The source is remaining anonymous. Yeah, I can imagine. And they can. The you know the officials are assuring us all that the source of this video is evidence. They call it is vetted and identified. That's the source of the video. However, this is a UFO. Now let's think about this: a UFO captured by Homeland Security. Who was ready for that? Not me. Okay, I'm going to do today what I was going to do Friday. We'll find a guest for Friday, and again tonight's guest was unable to appear because, well, his Skype audio was full of hum, and his other phone was a cell phone, and I'm not doing that. That always ends up, well, like the explosion in China, pretty much.
 
@@ -185,7 +185,7 @@ Yeah, we'll be kind of high and dry. I'm afraid all the people that live in the 
 Uh huh. Interesting. So many people are trying to get through on Skype. My Skype just said I give up. It didn't say that. It just said it has stopped working. I'm sorry. And people calling on Skype, you're going to have to. I'm going to have to bring the program up again. That's really weird to get so many calling in. It just goes. I give up.
 
 [00:19:32] Caller 2:  
-Well, I'm really low tech. I sit at my PC, and when I get tired of that, I use my flip top cell phone and put it on speaker and use the dialing numbers.
+Well, I'm really low tech. I sit at my PC, and when I get tired of that, I use my flip top cell phone and put it on speaker and use the dial-in numbers.
 
 [00:19:44] Art Bell:  
 Gotcha. Anyway, you'll be probably even there wading around and under a little bit of water. It's going to be rough in Florida. It really is.
@@ -230,7 +230,7 @@ Stay dry.
 Oh yeah, and positive.
 
 [00:20:56] Art Bell:  
-Yeah, positive. Okay. Yeah, the predictions, Florida after sea level rise are pretty dire, frankly, and New York City too. It'll be under too, so don't be laughing up there. Laser Cat, hello on Skype.
+Yeah, positive. Okay. Yeah, the predictions for Florida after sea level rise are pretty dire, frankly, and New York City too. It'll be under too, so don't be laughing up there. Laser Cat, hello on Skype.
 
 [00:21:14] Caller 3 (Laser Cat):  
 Hello, Laser Cat here in Portland, Oregon. A longtime listener, first time caller.
@@ -278,10 +278,10 @@ It's a bet.
 Okay.
 
 [00:22:18] Art Bell:  
-All right. Oh yeah. That way, you'll have a 38-cent check from me that you can frame. I don't think Ventura is any possible. I think he'll go for, you know, especially in view recent remark that he made, not considered exactly pro-feminine. I think he's going to go for if he's smart, he'll go for a woman. That's what I say. Hello there, you are on the air.
+All right. Oh yeah. That way, you'll have a 38-cent check from me that you can frame. I don't think Ventura is any possible. I think he'll go for, you know, especially in view of the recent remark that he made, not considered exactly pro-feminine. I think he's going to go for if he's smart, he'll go for a woman. That's what I say. Hello there, you are on the air.
 
 [00:22:44] Caller 4 (John):  
-Hi, how you doing, Art? This is John from Michigan. I'm a first time caller. Been listening most of my life. I really enjoy the show.
+Hi, how you doing, Art? This is John from Michigan. I'm a first-time caller. I've been listening most of my life. I really enjoy the show.
 
 [00:22:52] Art Bell:  
 How old are you?
@@ -331,7 +331,7 @@ Oh my God!
 [00:23:54] Leo Ashcraft:  
 Hundreds of people have been injured and at least 17 killed after a series of devastating blasts and a fireball hundreds of meters into the air at an industrial port in northern China.
 
-[00:24:04] Monica Andrews:  
+[00:24:04] Monica Andrews (recording):  
 I was sleeping and got woken up by a massive explosion. I could just feel my whole building shake. I thought it was an earthquake, so I just kind of woke up in a panic, looked out the window, and sky was red. I could hear my neighbors all leaving their apartment, so I quickly tried to get some clothes, and then I remembered I couldn't talk to anyone, so I just watched a second explosion go off. Pure chaos. It was crazy. The amount of light that this explosion and fire lit up.
 
 [00:24:31] Leo Ashcraft:  
@@ -346,7 +346,7 @@ Another UFO has been spotted hovering over the International Space Station. Foot
 Another dream of the great Nikola Tesla might become reality. Experts from the University of Washington have managed to recharge batteries wirelessly, thanks to implementation of a special router. The system, which researchers have called PoWiFi, manages to recharge batteries at a distance of 8.5 meters, gathering its energy from the Wi-Fi and charging devices in a continuous manner. Experts state that even though the trials have been quite successful, it is still too early to see a widespread use of the technology anytime soon. The device manages to recharge small batteries, so it probably wouldn't do much for your iPhone. But they'll soon perfect this technology in the near future. All week we've been telling you about the Perseid showers that are coming up, and tonight's the night. If the weather's good tonight, and that's a large portion of the United States this evening, expect one shooting star a minute. Be sure to look up early this morning, about 3 a.m. The sky show is pieces of comet Swift-Tuttle hitting Earth's atmosphere at more than 133 miles an hour and burning up. The best way to catch this show is to lie down and look up. No telescopes needed. Enjoy the show. For Dark Matter News. I'm Leo Ashcraft.
 
 [00:27:41] Art Bell:  
-You guys should see my Skype. It's a kind of humorous, actually. If you've never done really multiple, multiple Skypes, you should. My God, I should take a picture. It looks like 500 Skypes doing a happy dance with the phone. You know, up and down, up and down, up and down. A little while ago, it was so bad it gave up. It just went. This program has stopped working. Ah, anyway, back to my caller, and you've had time to collect your thoughts, think about it, and now you can say it. Go ahead.
+You guys should see my Skype. It's a kind of humorous, actually. If you've never done really multiple, multiple Skypes, you should see. My God, I should take a picture. It looks like 500 Skypes doing a happy dance with the phone. You know, up and down, up and down, up and down. A little while ago, it was so bad it gave up. It just went. This program has stopped working. Ah, anyway, back to my caller, and you've had time to collect your thoughts, think about it, and now you can say it. Go ahead.
 
 [00:28:14] Caller 4 (John):  
 Hey, well, like you said, like the animal in the wilderness, it's you know, they can kind of tell the storm's coming or the volcano's going to erupt. They just kind of know it's. I'm, you know, just been kind of having a feeling that something's going to happen, something big, something's changing. Can't quite put my finger on it, but
@@ -406,10 +406,10 @@ Oh, that's right. I forgot about that. Your motorcycle.
 Yes.
 
 [00:31:30] Art Bell:  
-All right. Well, that's
+All right.
 
 [00:31:31] Caller 5:  
-Me. That's I. I can do it walking. I can do it driving in a car. I can do it on a motorcycle. I have never flown in an airplane, so I have no idea if I could or even would want to.
+Well, that's me. I can do it walking. I can do it driving in a car. I can do it on a motorcycle. I have never flown in an airplane, so I have no idea if I could or even would want to.
 
 [00:31:42] Art Bell:  
 You know, I think time traveling while on a motorcycle is worse than driving and texting. Frankly, I. It just seems like, as I mentioned, I think last time that you would reappear in another time, where they have suddenly built a building, and I mean, if you are on a motorcycle, that's just not going to be a good day.
@@ -577,7 +577,7 @@ Yeah, that's why I love the past.
 All right. Well, listen. Thank you very much. Is there anything else that I failed to ask that I should have?
 
 [00:39:34] Caller 5:  
-Oh, oh, I don't know. You talked to Dr. Jay. He's talked to me extensively. And if I could give a shout out to Swamp, hi guys!
+Oh, oh, I don't know. You talked to Dr. Jay. He's talked to me extensively. And if I could give a shout out to the Swamp, hi guys!
 
 [00:39:49] Art Bell:  
 All right, all right. Thank you very much for the call. And I'd still be careful on that motorcycle. I'd just really take it easy on that motorcycle. Let's go to our Skype line and say, Peter, hello. You're on the air.
@@ -604,7 +604,7 @@ Thank you.
 And the new technology is great. I'm calling in my Skype on my iPhone right now, and couldn't sound better.
 
 [00:40:25] Art Bell:  
-See, you're a perfect example of what I've been telling people. If they would put Skype in their phone, this is how you can sound, folks. He's using what do you say a six,
+See, you're a perfect example of what I've been telling people. If they would put Skype in their phone, this is how you can sound, folks. He's using, what did you say, a 6?
 
 [00:40:35] Caller 6 (Peter):  
 An iPhone 6?
@@ -739,7 +739,7 @@ Is this me?
 It is.
 
 [00:43:26] Caller 7 (Jay):  
-Hey, Art Bell, how you going, mate?
+Hey, Art Bell, how are you going, mate?
 
 [00:43:27] Art Bell:  
 I'm well, mate, and where are you calling from?
@@ -958,7 +958,7 @@ Jay.
 Yeah.
 
 [00:51:36] Art Bell:  
-Jay, the time traveler from Australia. Jay, thank you for the call. I do appreciate it, and actually, you sounded pretty good, frankly. Kind of like that one. I don't know why. You get a sense about these things. Some of them, you know, I'm going. He sounded well for an Aussie, pretty normal. That's the best way to put it, huh? Hello there on Skype. No, I guess you're not on the air. This poor person gave up just before I went. Here she is. I believe it's Amanda. Hello, Amanda.
+Jay, the time traveler from Australia. Jay, thank you for the call. I do appreciate it, and actually, you sounded pretty good, frankly. I kind of like that one. I don't know why. You get a sense about these things. Some of them, you know, I'm going. He sounded well for an Aussie, pretty normal. That's the best way to put it, huh? Hello there on Skype. No, I guess you're not on the air. This poor person gave up just before I went. Here she is. I believe it's Amanda. Hello, Amanda.
 
 [00:52:11] Caller 8:  
 How you doing?
@@ -967,10 +967,10 @@ How you doing?
 Well, you don't sound like an Amanda.
 
 [00:52:15] Caller 8:  
-Doing today, Art?
+How are you doing today, Art?
 
 [00:52:17] Caller 8:  
-No, it's my wife. This is my.
+No, it's my wife. This is my-
 
 [00:52:19] Art Bell:  
 Amanda is your wife?
@@ -1024,7 +1024,7 @@ Yeah. And the taps. The weird thing about the taps is I play. I'm an online game
 I could swear I heard something.
 
 [00:53:18] Caller 8:  
-They've heard the taps through the microphone. I don't do it now. It freaks me out every time it does. Me and my son was matter of fact was sitting in here like three days ago in my living room, and lights down the hallway were turning on and off.
+They've heard the taps through the microphone. I don't do it now. It freaks me out every time it does it. Me and my son was matter of fact was sitting in here like three days ago in my living room, and lights down the hallway were turning on and off.
 
 [00:53:31] Art Bell:  
 Are not good.
@@ -1033,7 +1033,7 @@ Are not good.
 So I mean, they're not. I don't know if they're hostile. I don't know if they're mean, but and it's not an old property. It's only been here since '92.
 
 [00:53:41] Art Bell:  
-You'll know, sir, soon, sir. You know, you're wondering if they're hostile. You're hearing knocks and you're hearing bangs. Yes, you'll know soon. It may be no more than pieces of you that will be able to tell whatever forensic story we can piece together. Shouldn't joke about this. It could be very serious.
+You'll know, sir, soon, sir. You know, you're wondering if they're hostile. You're hearing knocks and you're hearing bangs. Yes, you'll know soon. It may be no more than pieces of you that will be able to tell whatever forensic story we can piece together. I shouldn't joke about this. It could be very serious.
 
 [00:54:04] Caller 8:  
 As of right now, like I said, I mean, they haven't done anything to me or any of my kids, but I mean, it's well the knocking and the lights turning on, you know.
@@ -1240,7 +1240,7 @@ It's pretty amazing. Anyway, yeah, good show tonight. But I'm just glad you're b
 A more important and pressing question is: Are we doomed next month?
 
 [01:00:28] Caller 10 (Sean):  
-Ah, boy. You know, I'd kind of like to think that we're not, but you know, like one of your callers said before, there is something in the air. Something's coming. You know, there we are. Too sure what, when, you know, but something's in the midst.
+Ah, boy. You know, I'd kind of like to think that we're not, but you know, like one of your callers said before, there is something in the air. Something's coming. You know, there you are. I'm not too sure what, when, you know, but something's in the midst.
 
 [01:00:47] Art Bell:  
 I agree.
@@ -1390,16 +1390,16 @@ Yeah, yeah, yeah.
 In the meantime, anything else?
 
 [01:05:18] Caller 11 (Kim):  
-Ah, it's first time I come through, and now I don't know what to say. I'm happy.
+Ah, it's the first time I come through, and now I don't know what to say. I'm happy.
 
 [01:05:26] Art Bell:  
 It happens.
 
 [01:05:27] Caller 11 (Kim):  
-I'm happy to talk to you. And
+I'm happy to talk to you.
 
 [01:05:29] Art Bell:  
-I'm happy to talk to you too. And it's my first call from Belgium. So now I've had my first call from Switzerland, and now Belgium. How neat is that?
+And I'm happy to talk to you too. And it's my first call from Belgium. So now I've had my first call from Switzerland, and now Belgium. How neat is that?
 
 [01:05:38] Caller 11 (Kim):  
 Yeah.
@@ -1420,7 +1420,7 @@ Yes.
 Okay, you're on the air, Idaho.
 
 [01:06:09] Caller 12 (Idaho):  
-Okay. I've got a couple questions for you, and thank you for so much for getting back on the air. You know, you were my savior years ago.
+Okay. I've got a couple of questions for you, and thank you for so much for getting back on the air. You know, you were my savior years ago.
 
 [01:06:24] Art Bell:  
 Thank you.
@@ -1683,7 +1683,7 @@ And I actually have a meeting in the Fort at 3 o'clock. So in an hour and 15 min
 Oh, all right. Listen, tell everybody how is it to drive in Metro Manila?
 
 [01:20:28] Caller 14 (Pete):  
-Not as bad as L.A. I lived in L.A. for 15 years, and I still think L.A. I lived on the west.
+Not as bad as L.A. I lived in L.A. for 15 years, and I still think L.A. I lived on the west side.
 
 [01:20:35] Art Bell:  
 Oh, come on. L.A. can be bad, but it's nowhere near like Manila. In Manila, it's the strong survive. Period.
@@ -1899,7 +1899,7 @@ They have them now, and that they were being developed by Lexus.
 Yes,
 
 [01:32:53] Caller 17 (Michelle):  
-This is a news story that went around. There was a video of it. Tony Hawk was helping promote it. He was actually in the video, and they had these hoverboards, and they were new. They could only be used on certain surfaces, but they looked really cool, and they had actual video of it. Well, the whole thing was staged. It was a prank between Lexus, and I believe was Lexus, and Tony Hawk, and some other company.
+This is a news story that went around. There was a video of it. Tony Hawk was helping promote it. He was actually in the video, and they had these hoverboards, and they were new. They could only be used on certain surfaces, but they looked really cool, and they had actual video of it. Well, the whole thing was staged. It was a prank between Lexus, and I believe it was Lexus, and Tony Hawk, and some other company.
 
 [01:33:16] Art Bell:  
 Yeah,
@@ -1953,7 +1953,7 @@ Yeah. Oh, hey.
 Would you like to apply?
 
 [01:34:50] Caller 17 (Michelle):  
-Not a witch, but if I was, I'd be letting you know on show topics.
+I'm not a witch, but if I was, I'd be letting you know on show topics.
 
 [01:34:57] Art Bell:  
 Yes.
@@ -2052,7 +2052,7 @@ Oh yes.
 Literally, like I'm telling you, for the past two or three years, you know that feeling like your vacation is about to come to an end.
 
 [01:37:53] Art Bell:  
-Oh yes, the last three days.
+Oh yes, like the last three days.
 
 [01:37:55] Caller 18 (Janice):  
 Total. And everything's moving slow but fast at the same time.
@@ -2133,7 +2133,7 @@ It's my bucket list.
 Yeah, it's kind of like a bucket list. She knew how to fill it.
 
 [01:42:17] Caller 18 (Janice):  
-Or you know, kind of like something was just handed me the things that I knew I wanted to see before I was done. So I don't know, but I mean, it feels like it. It feels
+Or you know, kind of like something was just handing me the things that I knew I wanted to see before I was done. So I don't know, but I mean, it feels like it. It feels like-
 
 [01:42:30] Art Bell:  
 I get it. I get it. Trust me, I get it. All right, listen. Thank you for the call. Thank you very much for the call. Even though I don't know, that was kind of depressing, huh? Can you imagine? I don't know your entire life. Being decisions being made, plans being made, knowing that you're not going to make it-that's really something. Let's go here on the phone line. Say you're on the air.
@@ -2406,7 +2406,7 @@ Well, that's what I'm doing the show. That's why I'm doing the show, sir.
 I mean, I don't know. I just think there's something in the air. I think people just, you know, it's society as a whole. I think nobody trusts, you know, government anymore. There's that cynicism and suspicion, and I think it just feeds through into everything. And I think you know it's like 2012 all over again, but it never seems to ever come to anything.
 
 [01:54:52] Art Bell:  
-Well, clearly, buddy, something is in the air. I mean, there's something in the air. I mean, it's all over the internet. Call after call. You hear that girl a little while ago? That was almost depressing. You know, she knows her life is going to end soon.
+Well, clearly, buddy, something is in the air. I mean, there's something in the air. I mean, it's all over the internet. Call after call. Do you hear that girl a little while ago? That was almost depressing. You know, she knows her life is going to end soon.
 
 [01:55:08] Caller 22 (Nicholas):  
 That's well. I think all our lives are going to end, but we just don't know when.
@@ -2415,7 +2415,7 @@ That's well. I think all our lives are going to end, but we just don't know when
 All right, you want to hold on? I've got to take a quick break, but since you're in London, hold tight.
 
 [01:55:20] Leo Ashcraft:  
-Dark Matter News. I'm Leo Ashcraft. Reports this year from Chile described a woman who, at 91 years old, found out she had a calcified fetus within her body after going into the hospital for an isolated surgery. The woman, Estela Meléndez from La Boca, Chile, discovered this strange entity while in a hospital for treatment after falling over. The doctors told her that she had a tumor and they needed to operate. A second X-ray revealed that the mass was not a tumor. It was a calcified fetus. Calcified fetuses occur when a pregnancy happens outside the womb. While this fetus had settled in her uterus, calcified fetuses are often found within the mother's abdomen, usually ending up in a miscarriage. The fetus can also be reabsorbed back into the mother's body if small enough, or surgically removed if too big. For over 50 years, Melendez lived with this four-pound stone within her body. Remarkably, she experiences very little pain and has had no serious health issues because of the stone baby. In fact, the layer of calcification formed around the fetus protects the mother from its dead tissue, preventing it from becoming a source of infection. Doctors chose not to remove the calcified fetus due to Melendez's age and because the 4.4-pound stone matter had formed inside Melendez's uterus. She was unfortunately never able to give birth to living children. Do you have an interesting story or news tip that you think our listeners would be interested in hearing? Visit `DarkMatterNews.com` and let us know.
+Dark Matter News. I'm Leo Ashcraft. Reports this year from Chile described a woman who, at 91 years old, found out she had a calcified fetus within her body after going into the hospital for an isolated surgery. The woman, Estela Meléndez from La Boca, Chile, discovered this strange entity while in a hospital for treatment after falling over. The doctors told her that she had a tumor and they needed to operate. A second X-ray revealed that the mass was not a tumor. It was a calcified fetus. Calcified fetuses occur when a pregnancy happens outside the womb. While this fetus had settled in her uterus, calcified fetuses are often found within the mother's abdomen, usually ending up in a miscarriage. The fetus can also be reabsorbed back into the mother's body if small enough, or surgically removed if too big. For over 50 years, Melendez lived with this four-pound stone within her body. Remarkably, she experiences very little pain and has had no serious health issues because of the stone baby. In fact, the layer of calcification formed around the fetus protects the mother from its dead tissue, preventing it from becoming a source of infection. Doctors chose not to remove the calcified fetus due to Melendez's age and because the 4.4-pound stone matter had formed inside Melendez's uterus. She was unfortunately never able to give birth to living children. Do you have an interesting story or news tip that you think our listeners would be interested in hearing? Visit `darkmatternews.com` and let us know.
 
 A castle mysteriously crumbles in Scotland. Did ghosts cause this castle to collapse? Called Scotland's most haunted site, paranormal experts are blaming spirits who were angry that it was about to be turned into apartments. Historic Birkwood Castle in Lanarkshire was formerly used as a psychiatric hospital and is considered among paranormal circles to be one of the UK's most haunted places. The dilapidated buildings on the 86-acre estate, which dates back to 1860, are currently being renovated as part of a multi-million-dollar project to convert it into a boutique hotel and luxury housing. But the plans have been thrown into jeopardy after parts of the building fell down, collapsing with such force that nearby residents reported hearing an explosion. Local paranormal experts have now suggested that the partial collapse of the Gothic mansion is linked to the reported ghost activity on site. One local resident believes the ghosts might have forced the wall to fall because they were being evicted from their home. According to local folklore, the imposing property is home to the ghosts of the former patients who were treated at the hospital. A number of people have reported supernatural occurrences at that castle, including the sighting of a cigar-smoking spook and the spirit of a man stabbed through the throat. There are also rumors of strange smells, lights turning themselves off, and the sound of mysterious footsteps tramping up and down the empty corridors. Among the paranormal inhabitants, a boy called Michael is believed to stalk the grand spiral staircase where he fell and died. A young girl's voice has been reported crying and singing within empty rooms in other parts of the castle, and it has been claimed that the figure of a doctor who suffered a heart attack and died while working at the hospital has been seen at the huge sash windows. In 2013, Ghost Hunters Glasgow paranormal investigations filmed an episode of their series Haunted Planet TV there, and said it was one of the most active locations in which they had filmed. The castle closed as a hospital in 2002, but plans were announced last year to bring it back to life as part of a $50 million project by property tycoons Chris Naylor and Joe Lloyd. The developers want to regenerate the estate with the castle as a focal point. They hope to finish the work, which would include a luxury hotel and apartments, by April 2016. I'm Leo Ashcraft for Dark Matter News.
 
@@ -2570,7 +2570,7 @@ Yeah.
 Because these kids are writing the news.
 
 [02:08:16] Art Bell:  
-I get it. I get. I so totally get it. Well, that's fight. I guess it goes on from you know every generation to every generation in the since the electronic media began. But it is anyway. Good luck.
+I get it. I get. I so totally get it. Well, that's a fight. I guess it goes on from you know every generation to every generation in the since the electronic media began. But it is anyway. Good luck.
 
 [02:08:36] Caller 23 (John):  
 Thank you.
@@ -2615,7 +2615,7 @@ Hi. How are you?
 I'm very well, thank you.
 
 [02:09:59] Caller 24:  
-My friend 79 Trans Am, he wants to say hi, and when you spin his letters around, it says Starman.
+My friend 79 Trans Am, he wants to say hi, and when you spin those letters around, it says Starman.
 
 [02:10:09] Art Bell:  
 Really.
@@ -2657,7 +2657,7 @@ Well, I've had an encounter myself in 2008 or ’09. I went up in spirit and I w
 Let me stop you right there. You said you went to darkness.
 
 [02:11:03] Caller 24:  
-Yeah, well, it is kind of like through. I don't know how I got out of my body, but I was up in spirit, and I seen ETs and jinn. And these beings that I've seen, the aliens even and the jinn, the aliens appeared with fur instead of just being like a bare skin or anything.
+Yeah, well, it is kind of like through spirit. I don't know how I got out of my body, but I was up in spirit, and I seen ETs and jinn. And these beings that I've seen, the aliens even and the jinn, the aliens appeared with fur instead of just being like a bare skin or anything.
 
 [02:11:25] Art Bell:  
 Right.
