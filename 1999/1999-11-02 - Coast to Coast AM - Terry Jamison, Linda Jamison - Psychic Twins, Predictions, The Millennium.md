@@ -284,9 +284,7 @@ Right, Stuart Wild.
 Yes, and my room lit up like somebody just took a flash, and I couldn't figure out what it was. I walked outside, I see nothing. My neighbor was outside, dogs were raising cane.
 
 [00:35:07] Art Bell:  
-What
-
-Did your neighbor say?
+What did your neighbor say?
 
 [00:35:09] Caller 4 (Ron):  
 Well, they seen it also, and they don't know what it was, but it lit up. It lit up this whole north end of this valley, and it was, it was so quick.
