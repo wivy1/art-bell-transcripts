@@ -1946,13 +1946,13 @@ Okay. All right. Thank you for having Aaron on. Aaron, thank you for being on th
 Yes.
 
 [02:17:09] Caller 16:  
-Yes. Okay. And if somebody wants to sign up for the PAN training, it's very simple. It's psiomni dot com. P s i o m n i dot com. So, thank
+Yes. Okay. And if somebody wants to sign up for the PAN training, it's very simple. It's psiomni dot com. P s i o m n i dot com. So, anyway.
 
 [02:17:22] Aaron C. Donahue:  
-You,
+Thank you, sir.
 
 [02:17:22] Caller 16:  
-Sir. All right. My question is this: You know, the the Bible thumpers rant and rave about demon possession. The real scary thing is angelic possession, and you've touched on this. How widespread is it, and how afraid should we be?
+All right. My question is this: You know, the the Bible thumpers rant and rave about demon possession. The real scary thing is angelic possession, and you've touched on this. How widespread is it, and how afraid should we be?
 
 [02:17:39] Art Bell:  
 All right.
