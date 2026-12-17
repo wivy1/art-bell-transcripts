@@ -1243,16 +1243,16 @@ Wow.
 Yeah. Yeah. It sounds crazy, but it's more scree- Well, I shouldn't use that word, but I was.
 
 [01:08:06] Art Bell:  
-East to the Rockies, call toll free 1-800-825-5033. And
+East of the Rockies, call toll free 1-800-825-5033.
 
 [01:08:12] John Hutchison:  
-All that stuff. All
+And all that stuff.
 
 [01:08:12] Art Bell:  
-Right, wait a minute. I'm
+All right, wait a minute.
 
 [01:08:14] John Hutchison:  
-Kind of running around.
+I'm kind of running around.
 
 [01:08:15] Art Bell:  
 Don't name the company. Okay, sorry, I took that out. But you were coerced. You said by some agents of a company,
