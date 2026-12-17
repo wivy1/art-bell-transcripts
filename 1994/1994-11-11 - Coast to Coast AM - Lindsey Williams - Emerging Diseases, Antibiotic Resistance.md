@@ -1366,7 +1366,7 @@ Yeah, but sometimes they also drop dead of infections that could cured with a li
 Ah, yes. But then, if they built up that immune system deficiency as a result of the use of the penicillin, then the next one might get them. So, yes, there are places for all of these things. But personally, now you asking me for my personal opinion. Yes. My wife and I would not be without certain oriental herbs that we use daily, and I will mention no company because there are many of them out there. But they do work, and the Orientals have known this for thousands of years and have developed them.
 
 [01:53:45] Art Bell:  
-All right, dear Art, please ask your guest to comment on the swine flu vaccination program during the seventies from Dave in Portland.
+All right. "Dear Art, please ask your guest to comment on the swine flu vaccination program during the seventies." From Dave in Portland.
 
 [01:53:54] Lindsey Williams:  
 Well, swine flu vaccine, I think, could possibly be answered by the doctors. Talk on my video about vaccinations. I should maybe I should go to well. If I let me dig through something here, I have a statement that is to be signed by a company in Utah, and they were urging all of their employees to get the flu shot last year,
