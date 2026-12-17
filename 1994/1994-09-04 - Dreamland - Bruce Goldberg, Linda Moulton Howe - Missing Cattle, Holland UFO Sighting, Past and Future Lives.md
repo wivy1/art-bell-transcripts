@@ -1152,10 +1152,7 @@ All right, we'll have to hold it there. Thank you very much, caller, doctor. Hol
 Four.
 
 [01:44:26] Ross Mitchell:  
-Call
-
-[01:44:33] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers 702-727-1222. 702-727-1222. Or use the wild card line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network,
+Call Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers 702-727-1222. 702-727-1222. Or use the wild card line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:45:01] Art Bell:  
 From an area just adjacent to Area 51, the High Desert. This is Dreamland. I'm Art Bell, and in a moment I've got a fax here for Dr. Goldberg that I find fascinating, and I bet he will too. And we'll get back to him in just a moment. And now the fax that I wanted to read to Dr. Goldberg. Although I have been a meditator for over 30 years, I still have not been able to figure out recurring this recurring enigma. Perhaps you can shed some light on it for me.
