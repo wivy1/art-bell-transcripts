@@ -322,7 +322,7 @@ My pleasure, Art.
 [00:20:06] Art Bell:  
 Sure, great to have you back. Thank you very much. Good night, Jim. That's Jim Berkland, who was the county geologist, the official one for Santa Clara County for twenty years, and I don't know what to tell you up there in Seattle. Hang on, folks. I'm Art Bell, and from the high desert, this is Coast to Coast AM.
 
-[00:21:38] Ross Mitchell:  
+[00:21:38] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:22:06] Art Bell:  
@@ -1646,7 +1646,7 @@ Thank you.
 [01:57:00] Art Bell:  
 Take care. As I said, all of this is cumulative. But if you listen through the night and you don't believe when it's over, then you just haven't been listening or thinking. I'm Art Bell and this is Coast to Coast AM.
 
-[01:57:40] Ross Mitchell:  
+[01:57:40] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:58:44] Art Bell:  
