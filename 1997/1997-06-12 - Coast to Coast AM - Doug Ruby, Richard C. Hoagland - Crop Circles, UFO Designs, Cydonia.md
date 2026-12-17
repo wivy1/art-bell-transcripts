@@ -997,16 +997,16 @@ Yes, I know what you're saying, and that's exactly what we're getting. We're get
 It's hiding in plain sight.
 
 [01:56:55] Doug Ruby:  
-It's right in front of you. And if you want to, if you want to have a trip of your life? Go over there this summer or next summer, and you're going to have a wonderful time. It's just head out on M4 out of London, and an hour and a half later, you're in Marlborough, and you're right there at the bar gin and.
+It's right in front of you. And if you want to, if you want to have a trip of your life, go over there this summer or next summer, and you're going to have a wonderful time. It's just head out on M4 out of London, and an hour and a half later, you're in Marlborough, and you're right there at the Barge Inn.
 
 [01:57:14] Art Bell:  
-Yeah, let me ask you about that. You went Stonehenge, didn't you?
+Yeah, let me ask you about that. You went to Stonehenge, didn't you?
 
 [01:57:20] Doug Ruby:  
 Yes.
 
 [01:57:22] Art Bell:  
-Is it worth asking, particularly for you, what was it like to actually be in the middle of one dub?
+Is it worth asking, particularly for you, what was it like to actually be in the middle of one, Doug?
 
 [01:57:32] Doug Ruby:  
 Well, it's awesome. I, for me, it was if I ever had religious experience in my life, you want to call it that, that's what it was. The energies, you become forgetful. The energies really affect you there within these formations, and I was lucky that the first day I got there, the very first morning I met up with Isla, who's coordinator for crop circles for the United States, and her and another gal were heading out to look at a crop circle. I look up on a hill and not never seeing one in real life. I said, "Is that something up on that hill?" And the two of the girls went, "Oh my God!" And tore up this road, and they had just been formed that night. They were brand new. Only the farmer and his daughter had been in the field, and we were the first in. In there was two formations on one field, and by the way, this field was on a hill, and that hill there's a ruins of a castle on it, and it's where King Charles died in combat. So the history here sort of overwhelms you, and that was an unbelievable experience. I spent a week over there.
