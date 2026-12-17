@@ -699,7 +699,7 @@ Okay. Let's go to our West of the Rockies line. You're on the air with Emmanuel 
 [01:11:15] Caller 2:  
 How are you doing?
 
-[01:11:16] Unknown Speaker 5:  
+[01:11:16] Art Bell:  
 Hi,
 
 [01:11:16] Art Bell:  
@@ -1053,7 +1053,7 @@ Yes,
 [01:23:24] Art Bell:  
 I am. Okay. I think it's dishonest. In other words, you were getting down to where you were saying.
 
-[01:23:28] Unknown Speaker 6:  
+[01:23:28] Unknown Speaker 5:  
 It's
 
 [01:23:29] Emmanuel McLittle:  
@@ -1080,7 +1080,7 @@ Yes,
 [01:24:07] Caller 4:  
 And you know, marriage in at its best is is work, and I think that's true regardless of of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
-[01:25:02] Unknown Speaker 7:  
+[01:25:02] Unknown Speaker 6:  
 Yeah.
 
 [01:25:02] Caller 4:  
@@ -1149,7 +1149,7 @@ True.
 [01:31:27] Emmanuel McLittle:  
 And this is not happening to a few.
 
-[01:31:29] Unknown Speaker 7:  
+[01:31:29] Art Bell:  
 Both.
 
 [01:31:29] Emmanuel McLittle:  
@@ -1227,7 +1227,7 @@ We have been living in the time of wise men, wise men would have told us in the 
 [01:35:41] Art Bell:  
 Okay, then the direction,
 
-[01:35:43] Unknown Speaker 8:  
+[01:35:43] Unknown Speaker 7:  
 Okay,
 
 [01:35:44] Emmanuel McLittle:  
@@ -1284,7 +1284,7 @@ Yeah.
 [01:38:50] Caller 5:  
 The issue that really is important here, Art, I think, is how blacks who don't view liberal ideas and racism as the primary determinant of the outcome of their life. Can't overcome that.
 
-[01:39:07] Unknown Speaker 9:  
+[01:39:07] Unknown Speaker 8:  
 Mm-hmm.
 
 [01:39:08] Art Bell:  
@@ -1440,7 +1440,7 @@ Welcome.
 [01:51:59] Caller 7:  
 Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you. Okay. First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
 
-[01:52:24] Unknown Speaker 7:  
+[01:52:24] Unknown Speaker 6:  
 Yes.
 
 [01:52:24] Caller 7:  
@@ -1626,7 +1626,7 @@ I see.
 [01:57:58] Caller 9 (Pete):  
 And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff. Yeah. Because I was having trouble in school. Yeah. He's the one who told me that American education was woefully inadequate compared with European education. He grew up in Germany.
 
-[01:58:23] Unknown Speaker 10:  
+[01:58:23] Unknown Speaker 9:  
 Yeah.
 
 [01:58:25] Caller 9 (Pete):  
@@ -2480,7 +2480,7 @@ Right. Right.
 [02:50:37] Emmanuel McLittle:  
 Distraction because it's painful in there.
 
-[02:50:41] Unknown Speaker 7:  
+[02:50:41] Unknown Speaker 6:  
 Mm-hmm.
 
 [02:50:42] Emmanuel McLittle:  
