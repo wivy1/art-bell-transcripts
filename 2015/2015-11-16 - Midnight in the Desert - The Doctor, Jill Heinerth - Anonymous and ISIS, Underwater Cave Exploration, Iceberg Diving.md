@@ -362,7 +362,7 @@ Yeah, I think that wouldn't be good.
 Okay, so then one more thing: what would the temperature of the water in the vicinity of the ice island be?
 
 [00:34:13] Jill Heinerth:  
-So, just about 20 degrees Fahrenheit or -1.8 Celsius.
+So, just about 28 degrees Fahrenheit or -1.8 Celsius.
 
 [00:34:18] Art Bell:  
 Good lord!
@@ -698,7 +698,7 @@ Which is actually the first place where people wintered in Antarctica and spent 
 I bet they panicked.
 
 [00:53:03] Jill Heinerth:  
-Yeah, they did because at that point they realized that there was nobody left on the expedition who was prepared to rescue us or nothing they could do. Basically, they assumed we were dead.
+Yeah, they did because at that point they realized that there was nobody left on the expedition who was prepared to rescue us. There was nothing they could do. Basically, they assumed we were dead.
 
 [00:53:13] Art Bell:  
 There was no- Was there any communication line between you and those above?
@@ -1597,7 +1597,7 @@ So that'd probably be my favorite cave.
 Okay.
 
 [01:49:37] Caller 1:  
-Ever coming across a big fish?
+Have you ever come across a big fish?
 
 [01:49:40] Jill Heinerth:  
 Oh, lots of big fish. Yeah, I've come face to face with a shark in an entrance to a cave. I've come close to- well, leaned on alligators underwater
@@ -1732,7 +1732,7 @@ Might have been a story, but I heard that quite a few times. That came over that
 Is that possible?
 
 [01:55:04] Jill Heinerth:  
-No, well, probably not. However, I mean, if we think of the way water can travel through the planet, you know, sometimes it's traveling in between grains of sand, and then sometimes it's traveling through spaces that are you know large enough for me to swim through. So, you know, springsheds and watersheds cover vast regions. You know, like that Nubian aquifer that's beneath Egypt, Libya, Chad, and Sudan. You know, four entire countries, or the Florida aquifer underneath northern Florida, Georgia, Alabama. So these are you know vast bodies of water locked up inside the earth, but it doesn't necessarily mean that we can swim all the way through that. But the water can, materials can, and life forms can.
+No, well, probably not. However, I mean, if we think of the way water can travel through the planet, you know, sometimes it's traveling in between grains of sand, and then sometimes it's traveling through spaces that are you know large enough for me to swim through. So, you know, springsheds and watersheds cover vast regions. You know, like that Nubian aquifer that's beneath Egypt, Libya, Chad, and Sudan. You know, four entire countries, or the Floridan aquifer underneath northern Florida, Georgia, Alabama. So these are you know vast bodies of water locked up inside the earth, but it doesn't necessarily mean that we can swim all the way through that. But the water can, materials can, and life forms can.
 
 [01:55:49] Caller 3 (Frank):  
 Can any of these, like the ones you were talking about in Egypt, can any of those wells or anything be connected to Antarctica, possibly, or do they see their way through the earth, through certain ways like that?
@@ -2085,7 +2085,7 @@ Right.
 No, that's how I count. That's how I count my dives, sir.
 
 [02:19:13] Caller 8:  
-But other real question is: so, in all these dives, in all these fantastic places all over the world, what's your most profound spiritual experience that you've ever had while you're diving? Where you felt like, oh my God, there's underwater angels around me. There's underwater God, whatever that means, and it's just wow! What a transformative experience!
+But the real question is: so, in all these dives, in all these fantastic places all over the world, what's your most profound spiritual experience that you've ever had while you're diving? Where you felt like, oh my God, there's underwater angels around me. There's underwater God, whatever that means, and it's just wow! What a transformative experience!
 
 [02:19:39] Art Bell:  
 What a good question. Really, it is a good question, Jill.
