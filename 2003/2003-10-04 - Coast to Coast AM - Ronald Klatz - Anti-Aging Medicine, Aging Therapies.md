@@ -307,7 +307,7 @@ Be a hundred, maybe a thousand, stay right there.
 [00:43:17] Unknown Speaker 2:  
 We'll see you next week.
 
-[00:43:45] Ross Mitchell:  
+[00:43:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
 
 [00:44:21] Art Bell:  
@@ -620,13 +620,13 @@ It could be someday. It's not like Doctor Jekyll and Mister Hyde. When I say, wh
 [01:03:43] Art Bell:  
 Sure, sure, but I mean, what? right. Well, hold on. We'll we'll get back to this in a second. Dr. Ronald Klatz is my guest. Oh, what's coming? You're not going to believe it. He'll talk about what may be possible during our lifetimes. You know, so if you can make it to a certain age, then maybe, maybe you've got it made.
 
-[01:04:04] Ross Mitchell:  
+[01:04:04] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [01:04:13] Unknown Speaker 1:  
 Electricity so fine. Look and dry your eyes.
 
-[01:05:12] Ross Mitchell:  
+[01:05:12] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:46] Art Bell:  
@@ -901,10 +901,10 @@ But if you act in a in a prudent manner and do things in a reasonable way, it's 
 [01:25:17] Art Bell:  
 Well, it certainly is. It's changing the world in untellable ways. Okay, my guest is Dr. Ronald Klatz. We'll talk more about Viagra actually when we get back, it's very interesting.
 
-[01:25:36] Ross Mitchell:  
+[01:25:36] Ross Mitchell (recording):  
 The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
-[01:25:54] Ross Mitchell:  
+[01:25:54] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:27:21] Art Bell:  
@@ -1226,7 +1226,7 @@ Who are doing wrong. Yes, I've had a collar, but the a man. for now, there again
 [01:48:10] Art Bell:  
 Sometimes my own bumper music kills me. I mean, this is so right on. Listen, listen to the words very carefully.
 
-[01:48:46] Ross Mitchell:  
+[01:48:46] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:49:22] Art Bell:  
@@ -1601,7 +1601,7 @@ Gotcha. All right. Hold it right there, doctor. Doctor Ronald Klatz is my guest,
 [02:09:44] Art Bell:  
 Want you to listen very closely to the telephone numbers that are coming up. Because you know, just a couple of moments, you're going to have an opportunity to call and ask Doctor Klatz anything you would like about anti-aging. So listen carefully.
 
-[02:10:10] Ross Mitchell:  
+[02:10:10] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:48] Art Bell:  
@@ -2045,7 +2045,7 @@ Gotcha. Hold on, Doctor. Doctor Ronald Klatz is my guest, and we're talking abou
 [02:31:24] Unknown Speaker 4:  
 Ronald
 
-[02:31:36] Ross Mitchell:  
+[02:31:36] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:32:12] Art Bell:  
