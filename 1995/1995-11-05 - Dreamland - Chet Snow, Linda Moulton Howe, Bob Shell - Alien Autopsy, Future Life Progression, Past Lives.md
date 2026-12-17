@@ -498,7 +498,7 @@ And urgent. That's what you have
 [00:46:25] Art Bell:  
 Of this conference. Yes, and urgent.
 
-[00:46:27] Unknown Speaker 1:  
+[00:46:27] Art Bell:  
 Yes, and urgent.
 
 [00:46:28] Chet Snow:  
@@ -1047,7 +1047,7 @@ Get that out of the way. I want to come back just for a second, Art, because I t
 [01:29:22] Art Bell:  
 Doctor, we're at the bottom of the hour, and so we'll be right back, and I'll let you answer it. For my part, in the old days, remember the high and mighty, the point of no return. I think it's been passed, but that's the dark side. We'll be back.
 
-[01:30:06] Unknown Speaker 2:  
+[01:30:06] Unknown Speaker 1:  
 Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena, then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, An Alien Harvest and Glimpses of Other Realities, are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial 1-800-707-9993 to order. That's 1-800-707-9993.
 
 [01:31:04] Art Bell:  
