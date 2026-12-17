@@ -2874,7 +2874,7 @@ Yes, I've been in for 13 years. I used to listen to you high school when I was i
 And so, let me guess-you're ready for retirement now, right?
 
 [02:33:07] Caller 31:  
-I wish there's no money in radio, but it's fun, though.
+I wish. There's no money in radio, but it's fun, though.
 
 [02:33:10] Art Bell:  
 I these people who call up like you and say, you know, I've known you since well, since I was three. I was listening on the radio with my mom, and now I'm fifty.
@@ -2910,7 +2910,7 @@ Yes, I've heard him on your show. That was amazing.
 Yeah.
 
 [02:34:23] Caller 31:  
-My dad and I used to listen to that. We actually listened to the archives before you came back and countdown time till he came back. So
+My dad and I used to listen to that. We actually listened to the archives before you came back and count down time till he came back. So
 
 [02:34:29] Art Bell:  
 Sure, I should interview Travis again. Now his story doesn't change, you know. So it's something that you'll just hear again. But it is such a believable story.
