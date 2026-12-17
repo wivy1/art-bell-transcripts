@@ -314,13 +314,13 @@ Velcro.
 All right.
 
 [00:48:58] Gene Meyers:  
-Actually, though, there has been quite a bit of thought given to what you would do up there. There's a an architectural design firm based in Newport Beach in California and also over in Hawaii. Right. That specializes in designing hotels or exotic locations and cruise ship interiors. And they learned about this about a year ago, and they've sort of become part of the Space Islands project. They've put to get started putting together sample brochures of what exactly the people would do aboard a station like this for entertainment.
+Actually, though, there has been quite a bit of thought given to what you would do up there. There's a an architectural design firm based in Newport Beach in California and also over in Hawaii that specializes in designing hotels or exotic locations and cruise ship interiors. And they learned about this about a year ago, and they've sort of become part of the Space Islands project. They've started putting together sample brochures of what exactly the people would do aboard a station like this for entertainment.
 
 [00:49:32] Art Bell:  
 All right, that's what I was getting to. So, what would it come to? I mean, how would you advertise it?
 
 [00:49:36] Gene Meyers:  
-Well, as you mentioned, just the just being able to, you know, in effect, you could say seeing the Earth the way God sees it is that alone would be quite a thrill. I would think for quite a few people.
+Well, as you mentioned, just the just being able to, you know, in effect, you could say seeing the Earth the way God sees it, that alone would be quite a thrill. I would think for quite a few people.
 
 [00:49:49] Art Bell:  
 Oh yes. And I suppose you could have special observation decks.
@@ -923,7 +923,7 @@ And it's private money. It's you know I think the taxpayers should support NASA 
 Just like 2001, you'd be able to sit in a little booth and talk home, wouldn't you?
 
 [01:51:20] Gene Meyers:  
-Yeah, sure. So the first habitable tank could go up in about 18 months, and what as the assembly sequence went ahead, what you would have to have is two or three of these individual tanks that would act as construction shacks for the guys that were building the ring. Sure. So the first tank that went up would be sort of a test article that would you'd be able to test the you know the solar controls, some of these connections that we were talking about. What would be the best interior to put on the walls? You know, they've looked at three or four different types of padding that would go on the walls. One of them is a kind of a self-sealing material that, in case there's a puncture, this stuff would sort of ooze out the hole the way it does in a self-sealing tire.
+Yeah, sure. So the first habitable tank could go up in about 18 months, and as, as the assembly sequence went ahead, what you would have to have is two or three of these individual tanks that would act as construction shacks for the guys that were building the ring. Sure. So the first tank that went up would be sort of a test article that would you'd be able to test the you know the solar controls, some of these connections that we were talking about. What would be the best interior to put on the walls? You know, they've looked at three or four different types of padding that would go on the walls. One of them is a kind of a self-sealing material that, in case there's a puncture, this stuff would sort of ooze out the hole the way it does in a self-sealing tire.
 
 [01:52:06] Art Bell:  
 Sure.
@@ -1277,7 +1277,7 @@ Right, so that station would, in effect, be an endless ferry that could carry pe
 Really serious about this, aren't you?
 
 [02:15:58] Gene Meyers:  
-Oh yeah, and it's you know this stuff was those of us that grew up in the fifties and sixties. This is what we lived for. I mean, this Disney was talking about this, and Wernher von Braun is the guy that proposed these ring shaped space stations in the first place back in 1956 and '55. So there was nothing new about it. It's just sort of going back and revisiting what Hollywood really has been selling us since the fifties,
+Oh yeah, and it's you know this stuff was those of us that grew up in the fifties and sixties. This is what we live for. I mean, Disney was talking about this, and Wernher von Braun is the guy that proposed these ring shaped space stations in the first place back in 1956 and '55. So there was nothing new about it. It's just sort of going back and revisiting what Hollywood really has been selling us since the fifties,
 
 [02:16:22] Art Bell:  
 Except in a totally practical sense. All right, east of the Rockies, you're on the air with Gene Meyers. Good morning.
@@ -1802,7 +1802,7 @@ Oklahoma City.
 Okay.
 
 [03:08:24] Caller 13:  
-And well, my second question was going to be like if those space stations worked. What if they wanted to start building some more around the other planets? Do you think that would be possible?
+And well, my second question was going to be like if those space stations work, what if they wanted to start building some more around the other planets? Do you think that would be possible?
 
 [03:08:38] Art Bell:  
 All right.
