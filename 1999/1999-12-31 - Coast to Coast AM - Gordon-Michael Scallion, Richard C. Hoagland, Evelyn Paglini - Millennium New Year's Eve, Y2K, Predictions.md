@@ -4029,10 +4029,16 @@ All right. Well, listen. We'll see. Okay.
 Right.
 
 [04:37:35] Art Bell:  
-Take care. I've had worse. I've predictions that I will die. Usually, that I will be off the air. And that's been going on for better part of fifteen years now. First time caller line. You're on. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
+Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for better part of fifteen years now. First time caller line. You're on. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
 
 [04:37:54] Caller 34:  
-Hi. How are you? Fine. Happy New Year.
+Hi. How are you?
+
+[04:37:55] Art Bell:  
+Fine.
+
+[04:37:55] Caller 34:  
+Happy New Year.
 
 [04:37:56] Art Bell:  
 Thank you.
@@ -4053,16 +4059,16 @@ Following my being in the hospital.
 Okay. Okay. I hope that doesn't happen. Yeah, me too. I predict that the society will be told about something serious, and they will go into mass hysteria.
 
 [04:38:16] Art Bell:  
-Mean like ET presence, that kind of thing?
+You mean like ET presence, that kind of thing?
 
 [04:38:18] Caller 34:  
-I don't know. Just something, just the way I saw people react today to just thinking of White Tuesday and the way they were in the stores, just was unbelievable. How
+I don't know. Just something, just the way I saw people react today to just thinking of Y2K and the way they were in the stores, just was unbelievable.
 
 [04:38:28] Art Bell:  
-Are they?
+How were they? Where are you again?
 
 [04:38:29] Caller 34:  
-Where are you again? I'm in Bakersfield, California.
+I'm in Bakersfield, California.
 
 [04:38:31] Art Bell:  
 Bakersfield, and and what were the stores like?
@@ -4073,14 +4079,23 @@ Crazy. People were buying bottled water by the cartfuls. There was no water. The
 [04:38:45] Art Bell:  
 Really?
 
-[04:38:46] Art Bell:  
-And
-
 [04:38:46] Caller 34:  
-It like last minute, I just went to do my regular shopping and I stood in line for maybe 25 minutes just to go through the grocery line. The gas lines were crazy. I couldn't believe it. It was unbelievable. I'd never seen anything like it before.
+And it's like last minute, I just went to do my regular shopping and I stood in line for maybe 25 minutes just to go through the grocery line. The gas lines were crazy. I couldn't believe it. It was unbelievable. I'd never seen anything like it before.
 
 [04:39:00] Art Bell:  
-I know that a lot of people think it's all over now, but it's not. No. Not by a long shot. No. Actually, until we get into the business day next week, we're not going to know. What we do know now is the power didn't go tumbling down, which is a good thing. But there's still going to be a lot of disruption, and it's going to begin next week. Mark my words.
+I know that a lot of people think it's all over now, but it's not.
+
+[04:39:05] Caller 34:  
+No.
+
+[04:39:06] Art Bell:  
+Not by a long shot.
+
+[04:39:07] Caller 34:  
+No.
+
+[04:39:08] Art Bell:  
+Actually, until we get into the business day next week, we're not going to know. What we do know now is the power didn't go tumbling down, which is a good thing. But there's still going to be a lot of disruption, and it's going to begin next week. Mark my words.
 
 [04:39:23] Caller 34:  
 And people should have been prepared already. Not wait till the very last day.
@@ -4095,16 +4110,16 @@ I couldn't believe it. It was scary. I was really scared.
 Well, people get a little strange when they get worried.
 
 [04:39:38] Caller 34:  
-I guess I wasn't really worried. Yeah, I just went to do my regular shopping. I was already
+I guess I wasn't really worried. Yeah, I just went to do my regular shopping. I was already prepared.
 
 [04:39:44] Art Bell:  
-Prepared. Yeah, but people can you.
+Yeah, but people can worry you.
 
 [04:39:45] Caller 34:  
-Yeah, they did. I was wondering,
+Yeah, they did. I was wondering, should I get more water?
 
 [04:39:48] Art Bell:  
-Should I get more water? I know that's well. That's how it works. Do you know that once Johnny Carson said that there was a there was a going to be a nationwide shortage of toilet paper? And this is serious. Everybody ran out and bought toilet paper. They thought he was serious, and there did become you couldn't get toilet paper, no matter what.
+I know that's... Well, that's how it works. Do you know that once Johnny Carson said that there was a there was a going to be a nationwide shortage of toilet paper? And this is serious. Everybody ran out and bought toilet paper. They thought he was serious, and there did become you couldn't get toilet paper, no matter what.
 
 [04:40:11] Caller 34:  
 Oh my goodness!
@@ -4113,10 +4128,10 @@ Oh my goodness!
 It actually happened.
 
 [04:40:14] Caller 34:  
-And the media can do
+And the media can do that.
 
 [04:40:15] Art Bell:  
-That. Yeah.
+Yeah.
 
 [04:40:16] Caller 34:  
 Yeah. Yep. It's strange.
@@ -4143,19 +4158,19 @@ Yes. Hello. Hello from Portland.
 How you doing?
 
 [04:40:37] Caller 35:  
-Fine. Hi, I'd like to take your challenge. I got
+Fine. Hi, I'd like to take your challenge. I got every one of those songs so far.
 
 [04:40:42] Art Bell:  
-Every one of those songs
+Yeah?
 
 [04:40:42] Caller 35:  
-So far. Yeah. Yeah.
+Yeah.
 
 [04:40:43] Art Bell:  
-All right. Well, I'm not going to give you the ones that I've already done. No, that's
+All right. Well, I'm not going to give you the ones that I've already done.
 
 [04:40:46] Caller 35:  
-Okay.
+No, that's okay.
 
 [04:40:47] Art Bell:  
 I'm going to start you with the balance of this CD.
@@ -4164,13 +4179,22 @@ I'm going to start you with the balance of this CD.
 Just don't hit me with anything from the early fifties. I'm good after fifty-eight.
 
 [04:40:53] Art Bell:  
-Yeah, you get hit with what you get hit with. All right, here we go. You ready? Yeah. I
+Yeah, you get hit with what you get hit with. All right, here we go. You ready?
+
+[04:40:57] Caller 35:  
+Yeah.
 
 [04:40:59] Caller 35:  
-Saw her
+I Saw Her Again.
 
 [04:41:00] Art Bell:  
-Again. Woo. You're good. All right. Monday, Monday. Monday, Monday. You're good. You're scaring me here.
+Woo. You're good. All right.
+
+[04:41:05] Caller 35:  
+Monday, Monday.
+
+[04:41:06] Art Bell:  
+Monday, Monday. You're good. You're scaring me here.
 
 [04:41:12] Caller 35:  
 Hey, little girl.
@@ -4191,13 +4215,7 @@ One second.
 Is that your final answer?
 
 [04:41:41] Caller 35:  
-Yeah. I don't
-
-[04:41:42] Art Bell:  
-Know.
-
-[04:41:42] Caller 35:  
-I know it's not the name though.
+Yeah. I don't know. I know it's not the name though.
 
 [04:41:43] Art Bell:  
 It's still my hundred. I know.
@@ -4218,7 +4236,7 @@ Ah! I got a prediction for you too.
 All right, it'll be it'll be number sixty-four.
 
 [04:41:56] Caller 35:  
-I say that this year you're going to become of the herb-infused, flavored oil pizza sauce empire, and you're going to market and make a million.
+I say that this year you're going to become the king of the herb-infused, flavored oil pizza sauce empire, and you're going to market and make a million.
 
 [04:42:08] Caller 35:  
 I want to taste it. I was listening the other night.
