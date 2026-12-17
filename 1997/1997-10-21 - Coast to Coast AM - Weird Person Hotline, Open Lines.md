@@ -1213,7 +1213,13 @@ I could tell you. I could tell you maybe, you know, person to person conversatio
 All right. Well, then I'm going to leave it at that. Then you've got to be able to tell everybody, not just me. Got to be able to tell everybody. This is an open radio program, so when you get ready to, you know, make it all public, when you are going to let it all out, well, call me back on my weird person line. You are on the air. Good morning.
 
 [01:15:58] Caller 13 (Teddy):  
-Hello, Art. Hello. My name is Teddy.
+Hello, Art.
+
+[01:15:59] Art Bell:  
+Hello.
+
+[01:16:00] Caller 13 (Teddy):  
+My name is Teddy.
 
 [01:16:01] Art Bell:  
 Okay.
