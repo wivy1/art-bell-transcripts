@@ -2366,7 +2366,7 @@ Well, I've had this fax machine online now for about a year and a half, and I'll
 Okay. Security wise, I heard you say. I've been running in and out by the radio, and I heard you say, "
 
 [02:35:14] Art Bell:  
-Do the wild thing. It's seven zero two seven two seven one two nine five.
+Do the wild thing. It's 702-727-1295.
 
 [02:35:19] Caller 34 (Alan):  
 You said something.
