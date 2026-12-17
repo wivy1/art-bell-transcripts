@@ -2124,7 +2124,13 @@ Yes.
 `Mysticalblend.com`. That shouldn't be too hard for you. All first time caller line. You're on the air with Dr. Evelyn Paglini. Good morning. Hello.
 
 [02:23:06] Caller 6 (Mary):  
-Hello, Miss Evelyn. Yes. Hello. Hi. I'm so happy that I was able to talk to you, but wanted to mention too that.
+Hello, Miss Evelyn.
+
+[02:23:08] Evelyn Paglini:  
+Yes. Hello.
+
+[02:23:09] Caller 6 (Mary):  
+Hi. I'm so happy that I was able to talk to you, but wanted to mention too that.
 
 [02:23:16] Evelyn Paglini:  
 What's your name, hon?
