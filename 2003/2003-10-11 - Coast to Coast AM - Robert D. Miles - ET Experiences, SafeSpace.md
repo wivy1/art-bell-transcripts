@@ -1812,7 +1812,7 @@ Well, maybe, Maybe you have not you have not yet convinced me that you have the 
 Find
 
 [02:09:07] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:09:42] Art Bell:  
 It certainly is. My guest is amazing, Robert D. Miles, and he's been there, done that. Where? Venus, actually. Jupiter. I guess it was Jupiter. And and he's he's got one hell of a story. I mean, it's the Federation, folks. It's like the Borg, almost. It's the good guys, the bad guys, and Earth, and we're a prison planet, and it's fairly wild stuff. We'll get right back to him.
