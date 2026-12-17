@@ -2321,10 +2321,10 @@ That that would wake me up, by golly. Hey, am I am I close enough to the five o'
 Oh,
 
 [02:44:45] Caller 17 (Mike):  
-I hear
+I hear the music.
 
 [02:44:45] Art Bell:  
-Them. Well, in let's see, you're in Denver, so it is almost five o'clock. You absolutely get the honors. So my board operator from Denver, KHOW Radio, gets the honors tonight. You know how to say it.
+Well, let's see, you're in Denver, so it is almost five o'clock. You absolutely get the honors. So my board operator from Denver, KHOW Radio, gets the honors tonight. You know how to say it.
 
 [02:44:56] Caller 17 (Mike):  
 Good night, America, from KHOW in Denver.
