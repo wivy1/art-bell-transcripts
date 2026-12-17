@@ -8,7 +8,7 @@
 Now from Philadelphia, Pennsylvania comes Linda Moulton Howe. She is a crop circle investigator, actually investigator of all things kind of strange and unusual. That's Linda, and that's our Linda. She recently hopped off to Laos, something she probably should not have done. It's a very dangerous place, remains that, with a lot of- a pretty wild life, and a lot of landmines that were planted, frankly, by both sides and remain there. So it's a very dangerous place to go. Nevertheless, she went. She also is very much onto the story that we brought you last night about the incredible occurrences at the radio station in Tennessee, WJKM, in Hartsville, Tennessee. A remarkable story with photographs of those birds that apparently were scorched out of midair. It's just a remarkable story. Here from Philadelphia is Linda Moulton Howe. Linda, hi.
 
 [00:00:57] Linda Moulton Howe:  
-Art, hi there. And I do have some developing news today about that story. But first, I would like to let coasters here in Arizona know that I'll be in Phoenix Friday night, July 20th, day after tomorrow, to speak about my latest book, Mysterious Lights and Crop Circles. The location would be Vision Quest Bookstore at 2212 North Scottsdale Road, just south of Oak Street. I will have lots of color slides and video excerpts of mysterious lights, crop formations, and scientific research. The program by Mishka Productions begins at 7 p.m. and I would like to meet Coast listeners there. For tickets and information, I have a phone number that you can call for ticket information to this mysterious lights in circles presentation this Friday, day after tomorrow, July 20th, at the Vision Quest Bookstore. Sorry.
+Art, hi there. And I do have some developing news today about that story. But first, I would like to let coasters here in Arizona know that I'll be in Phoenix Friday night, July 20th, day after tomorrow, to speak about my latest book, Mysterious Lights and Crop Circles. The location would be Vision Quest Bookstore at 2212 North Scottsdale Road, just south of Oak Street. I will have lots of color slides and video excerpts of mysterious lights, crop formations, and scientific research. The program by Mishka Productions begins at 7 p.m. and I would like to meet Coast listeners there. For tickets and information, I have a phone number that you can call for ticket information to this *Mysterious Lights and Crop Circles* presentation this Friday, day after tomorrow, July 20th, at the Vision Quest Bookstore. Sorry.
 
 [00:01:48] Art Bell:  
 Fire away. What is it?
@@ -23,7 +23,7 @@ Oh, no kidding.
 Yes, and this afternoon, I talked with Ted Randall and Dave Fluehe, owner of Dave's Covert Surveillance in Hartsville, who provides electronic camera and video security monitoring equipment for businesses. My news reports about the Hartsville phenomena are posted in the Environment section of my website `www.earthfiles.com`, along with several photographs of some of the many dead birds found scattered all over the large mile-long city park. On July 6 in the afternoon, Dave Fluehe was in an insurance company mile away from WJKM. Later in the afternoon, when more electronic interference occurred.
 
 [00:03:23] Dave Fluehe (recording):  
-Again, huh? The only thing that I noticed was that the lights dimmed once. The computers kind of flickered, and I said, "What in the world was that?" to one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once, breaker box.
+Again, huh? The only thing that I noticed was that the lights dimmed once. The computers kind of flickered, and I said, "What in the world was that?" to one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once. And when I was there, actually, the electrician came in and looked at the breaker box.
 
 [00:03:52] Linda Moulton Howe (recording):  
 And this insurance company is how far from the radio station and the newspaper?
@@ -38,7 +38,7 @@ And a half?
 A mile and a half.
 
 [00:04:04] Linda Moulton Howe (recording):  
-Yeah, a mile and a half. And had they had any computer equipment actually go out?
+Yeah, a mile and a half. And had they had any computer equipment actually go out, or?
 
 [00:04:08] Dave Fluehe (recording):  
 No, it wasn't smoke. There was nothing there that was smoky. Just there was a real groaning sound like Ted had described. It was like a-
@@ -47,7 +47,7 @@ No, it wasn't smoke. There was nothing there that was smoky. Just there was a re
 Oh, they had a morning impact out there as there had been at the radio station and the newspaper in the center of town, and then you're there in the afternoon, and you're experiencing firsthand seeing lights flicker.
 
 [00:04:28] Dave Fluehe (recording):  
-And that's all. Hearing what the electrician say, they couldn't figure it out. It baffled the heck out of them.
+And that's all. Hearing what the electrician has to say, they couldn't figure it out. It baffled the heck out of them.
 
 [00:04:32] Linda Moulton Howe (recording):  
 Ted, you're there. Why do you think the grounding efforts that you've done are not working?
