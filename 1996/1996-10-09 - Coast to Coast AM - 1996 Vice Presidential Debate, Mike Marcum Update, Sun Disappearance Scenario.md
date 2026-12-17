@@ -2607,13 +2607,7 @@ Right.
 We are aware that, but of course, we're still on the AM station there.
 
 [02:33:15] Caller 36:  
-Yeah, it's it fades very much,
-
-[02:33:18] Art Bell:  
-Even
-
-[02:33:18] Caller 36:  
-Though I've got the San Gene, and I still have a real hard time picking up.
+Yeah, it's, it fades very much, even though I've got the Sangean, and I still have a real hard time picking up.
 
 [02:33:22] Art Bell:  
 Ah.
