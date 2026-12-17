@@ -2556,7 +2556,7 @@ Actually, the presence of yes, a cat died in my arms. Somebody shot it.
 Oh, I'm so sorry.
 
 [02:33:57] Art Bell:  
-And I didn't know that it was shot. I saw the wound, but I never related it to a bullet wound. And it in fact healed, but the poor cat died of lead poisoning. And I never knew it until afterward. It was it was horrible. It died in my lap, and I I once that it was a cat named Jesu, and it was the saddest thing that ever happened to me. But I once and in fact a few times I felt the presence of that cat. Now see that'll really drive people crazy. the soul of an animal returned. Oh
+And I didn't know that it was shot. I saw the wound, but I never related it to a bullet wound. And it in fact healed, but the poor cat died of lead poisoning. And I never knew it until afterward. It was it was horrible. It died in my lap, and I I once that it was a cat named Yaesu, and it was the saddest thing that ever happened to me. But I once and in fact a few times I felt the presence of that cat. Now see that'll really drive people crazy. the soul of an animal returned. Oh
 
 [02:34:32] Caller 42:  
 Yeah, there was you know you would take showers. I know my mom. I was I wasn't really old enough to to understand what was happening, but my mom she's told me stories to where she would be in the shower and she would get this sense this feeling that there was somebody in the shower with her. She would get out because it would scare to the point where she didn't want to be in the shower anymore.
