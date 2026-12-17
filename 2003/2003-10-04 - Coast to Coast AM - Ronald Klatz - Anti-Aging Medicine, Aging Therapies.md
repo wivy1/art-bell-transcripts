@@ -1230,7 +1230,10 @@ Sometimes my own bumper music kills me. I mean, this is so right on. Listen, lis
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:49:22] Art Bell:  
-Is indeed, Doctor Ronald Klatz is here. He is the physician founder and president of the American Academy of Anti-Aging Medicine. In other words, not getting older. Stay right there. All right. Let's ask a very impertinent question. Sort of a nasty little question here. This is from Robert in Oxford, Alabama. So I don't have to claim credit for this, but I like the question. Does Doctor Klatz believe in the soul or in existence after the death of the body?
+Is indeed, Doctor Ronald Klatz is here. He is the physician founder and president of the American Academy of Anti-Aging Medicine. In other words, not getting older. Stay right there.
+
+[01:49:48] Art Bell:  
+All right. Let's ask a very impertinent question. Sort of a nasty little question here. This is from Robert in Oxford, Alabama. So I don't have to claim credit for this, but I like the question. Does Doctor Klatz believe in the soul or in existence after the death of the body?
 
 [01:50:07] Ronald Klatz:  
 Okay. All right. That's a tough one.
