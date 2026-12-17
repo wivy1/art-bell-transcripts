@@ -5,40 +5,40 @@
 **Topics:** Peak Oil, Space and Military Technology  
 
 [00:00:00] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world. Time zones, prolific as they are, each and every one covered like a blanket by this program, the very largest of its sort in the world, called Coast to Coast AM. I'm Art Bell, and it is my honor and privilege to be escorting you through the weekend. Now we're guest heavy this night, so Matt Savinar is standing by on Peak Oil, so I'll just read you the headlines only. It's enough. Ohio mom's body found; boyfriend charged. Man charged with killing wife and three kids. Roadside bombs kill seven U.S. troops in Iraq. Iran warns against any nuclear sanctions. Talk shows influence immigration debate. Larry King lands first Hilton interview, and that that's all the bad news, in my opinion. The good news, one good news story: Atlantis's crew reunites with families. Now you're up to date. That's it. Matt Savinar, and oh by the way, next hour. Oh man, next hour. I'm a big fan, and that's always a problem in trying to do an interview. Brown, the author Dale Brown. My God, I am such a fan. I have read virtually all of his books. So that'll be next hour, coming up in a moment. Matt Savinar. Now Matt is a California licensed attorney. He's got a bachelor's degree in political science from the University of California Davis, law degree from the University of California at Hastings College of the Law. He is the author and administrator of Life After the Oil Crash dot net, which explains global peak oil, its ramifications, and what we can do to address it or can't do. So coming up in a moment. Yeah, it's all about. Well, all right. I was going to go on to say it's all about oil, and it is. As we bring Matt on, I want to read this email. It's short from Don. Don says, "I knew you could not ignore peak oil much longer. This is the biggest issue of our time. Everyone is burying their heads in the sand, hoping that some kind of magic bullet of alternative energy comes along to save the day. However, without cheap energy, we're in big trouble economically. I find it amazing that the stock market is thriving with this backdrop. The peak oil story is really very simple. The decline rate is going to get us. The minimum decline rate for existing fields is at least three percent, and three percent of seventy-three million, the current daily production of conventional oil, is two point two million. Thus, we have to find that much new oil just to spin in place. Once you do a little homework, you realize that all of this is a lot of new oil to bring online each year. By the end of the decade, the decline rate is going to be up around four percent. Soon, it will be impossible to offset this huge decline rate. We are literally on the precipice of peak oil because of the decline rate." Thanks, Don. Matt, welcome to the program.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world. Time zones, prolific as they are, each and every one covered like a blanket by this program, the very largest of its sort in the world, called Coast to Coast AM. I'm Art Bell, and it is my honor and privilege to be escorting you through the weekend. Now we're guest heavy this night, so Matt Savinar is standing by on Peak Oil, so I'll just read you the headlines only. It's enough. Ohio mom's body found; boyfriend charged. Man charged with killing wife and three kids. Roadside bombs kill seven U.S. troops in Iraq. Iran warns against any nuclear sanctions. Talk shows influence immigration debate. Larry King lands first Hilton interview, and that that's all the bad news, in my opinion. The good news, one good news story: Atlantis's crew reunites with families. Now you're up to date. That's it. Matt Savinar, and oh by the way, next hour. Oh man, next hour. I'm a big fan, and that's always a problem in trying to do an interview. Brown, the author Dale Brown. My God, I am such a fan. I have read virtually all of his books. So that'll be next hour, coming up in a moment. Matt Savinar. Now Matt is a California licensed attorney. He's got a bachelor's degree in political science from the University of California Davis, law degree from the University of California at Hastings College of the Law. He is the author and administrator of Life After the Oil Crash dot net, which explains global peak oil, its ramifications, and what we can do to address it or can't do. So coming up in a moment. Yeah, it's all about. Well, all right. I was going to go on to say it's all about oil, and it is. As we bring Matt on, I want to read this email. It's short from Don. Don says, "I knew you could not ignore peak oil much longer. This is the biggest issue of our time. Everyone is burying their heads in the sand, hoping that some kind of magic bullet of alternative energy comes along to save the day. However, without cheap energy, we're in big trouble economically. I find it amazing that the stock market is thriving with this backdrop. The peak oil story is really very simple. The decline rate is going to get us. The minimum decline rate for existing fields is at least 3%, and 3% of 73 million, the current daily production of conventional oil, is 2.2 million. Thus, we have to find that much new oil just to spin in place. Once you do a little homework, you realize that all of this is a lot of new oil to bring online each year. By the end of the decade, the decline rate is going to be up around 4%. Soon, it will be impossible to offset this huge decline rate. We are literally on the precipice of peak oil because of the decline rate." Thanks, Don. Matt, welcome to the program.
 
 [00:03:34] Matt Savinar:  
-Well, thank you, Art, for having me on. Actually, it's a it's much worse than what he just made out. People in the peak who study this topic often think the decline rate may only be three or four percent. That would be true if we only had to deal with geologic factors. The U.S., for example, peaked in 1971 and has declined at a rate of about three percent per year. But most of the world's oil is located in extremely dangerous and unstable parts of the world, where, in addition to the geologic base, the decline from just what's left in the ground, you've got war and terrorism and massive political corruption, all sorts of other things. So, in reality, the rate, the effective decline rate, will probably be closer to 10 percent.
+Well, thank you, Art, for having me on. Actually, it's a it's much worse than what he just made out. People in the peak who study this topic often think the decline rate may only be 3% or 4%. That would be true if we only had to deal with geologic factors. The U.S., for example, peaked in 1971 and has declined at a rate of about 3% per year. But most of the world's oil is located in extremely dangerous and unstable parts of the world, where, in addition to the geologic base, the decline from just what's left in the ground, you've got war and terrorism and massive political corruption, all sorts of other things. So, in reality, the rate, the effective decline rate, will probably be closer to 10%.
 
 [00:04:19] Art Bell:  
 Oh my God!
 
 [00:04:19] Matt Savinar:  
-And which would cut global supply in half in seven years from from the from the time of the the peak. And what's worse on top of that is here in the U.S., it to us it's not so important when the actual day of the total peak is. It's the it's the date of when exports peak because we import so much of our oil. You've got you have oil coming from places like Nigeria, where sure in in in theory, if Nigeria was as peaceful as Texas, the decline rate would be four percent. But when you add up all these other things, it's probably going to be much higher. So we're looking at a a catastrophe that even the most pessimistic of catastrophists, such as the person who emailed you, it's really almost impossible to get your mind around the the the size of the catastrophe we're facing.
+And which would cut global supply in half in seven years from the time of the peak. And what's worse on top of that is here in the U.S., it to us it's not so important when the actual day of the total peak is. It's the date of when exports peak because we import so much of our oil. You've got you have oil coming from places like Nigeria, where sure in theory, if Nigeria was as peaceful as Texas, the decline rate would be 4%. But when you add up all these other things, it's probably going to be much higher. So we're looking at a catastrophe that even the most pessimistic of catastrophists, such as the person who emailed you, it's really almost impossible to get your mind around the size of the catastrophe we're facing.
 
 [00:05:09] Art Bell:  
-Well, Matt, if you and I can sit here and come to these conclusions, then surely the experts who advise the president of the United States and and and those he listens to, I guess his staff, they must be telling the president all of this. Yes.
+Well, Matt, if you and I can sit here and come to these conclusions, then surely the experts who advise the president of the United States and those he listens to, I guess his staff, they must be telling the president all of this. Yes.
 
 [00:05:28] Matt Savinar:  
 Well, I think. Well, first of all, we have to be clear that that Dick Cheney is, for all intents and purposes, the president. And Dick Cheney is fully aware of this. He was talking about it, and that's not to say that Bush isn't. But you know, just to be completely real with everybody, Cheney was talking about this back in the late ' 90s when he was with Halliburton. The biggest piece of evidence, I think, I mean, besides the entire war in Iraq, is that the Department of Homeland Security just gave Kellogg Brown and Root four hundred million dollar contract to build massive new detention camps, quote for an emergency influx of immigrants. Now, why are they expecting an emergency influx of immigrants? It's because Mexico is a major oil producer. Their oil production has dropped by seven percent in the last year, which is huge. Their entire government and security, everything, is dependent on revenues from oil. So, as their oil production crashes, their ability to maintain order is going to fall apart, and there will be an emergency influx of immigrants.
 
 [00:06:26] Art Bell:  
-My God, seven percent. Now, Mexico has declined seven percent.
+My God, 7%. Now, Mexico has declined 7%.
 
 [00:06:30] Matt Savinar:  
-I've just got the story; it's on my breaking news page today, linked up at the top. PEMEX, which is their their national oil company, has seen its production drop 6.6% since this time last year.
+I've just got the story; it's on my breaking news page today, linked up at the top. PEMEX, which is their national oil company, has seen its production drop 6.6% since this time last year.
 
 [00:06:41] Art Bell:  
 Wow!
 
 [00:06:42] Matt Savinar:  
-If you just do the second major, if you just do a search for Mexico oil production, tons of stories will will come up documenting this. I've had lots of stories on on my site, but just doing the Google search would probably be the easiest way to bring them up.
+If you just do the second major, if you just do a search for Mexico oil production, tons of stories will come up documenting this. I've had lots of stories on my site, but just doing the Google search would probably be the easiest way to bring them up.
 
 [00:06:57] Art Bell:  
 All right. Well, listen. This email brought up I thought an interesting point, and that is, in the face of this, surely the captains of industry, Matt, understand all of this as well as the president, whoever you think he is. They understand it. So, why is the market continuing to flourish in the way it is in the face of this?
 
 [00:07:21] Matt Savinar:  
-All right. Have you ever seen? You've seen. I'm sure you've seen videos of traders on the market where they're yelling at each other.
+Art, have you ever seen? You've seen. I'm sure you've seen videos of traders on the market where they're yelling at each other.
 
 [00:07:26] Art Bell:  
 Oh yeah.
@@ -47,28 +47,28 @@ Oh yeah.
 Do they look like they're planning more than a couple days in advance?
 
 [00:07:30] Art Bell:  
-No, they're they're down to hours, right?
+No, they're down to hours.
 
 [00:07:33] Matt Savinar:  
-And so our entire this is it's very it's hard for me to get my mind around. It's even harder.
+Right. And so our entire this is it's very it's hard for me to get my mind around. It's even harder.
 
 [00:07:38] Art Bell:  
 Wait, wait, wait, wait! I'm talking about people in the know who are putting big, big money into the market, not just the guys yelling for the trades, but the people investing. Matt,
 
 [00:07:50] Matt Savinar:  
-I'll tell you one of for most part they're subject to the same sort of blind spots that the average person is subject to. So most people are even at the highest levels of our society are in total denial. Now there are some who who are not in denial. One of Bush's friends, a man by the name of Richard Rainwater, who's worth multi billions of dollars, a year and a half ago in the year-end investing issue of Fortune Magazine, they did an entire special on him, and he said he said he pulled five hundred million dollars out of the stock market because he's expecting things to quote blow up. And in there, they came out and they took a picture of me, and I've got it up on the site. If you click about about us or about me, and he reads my site every day, and he reads the other peak oil sites. So there are some people who have big money who are preparing for this, but I think the majority aren't as much. It's hard to believe that.
+I'll tell you one of for most part they're subject to the same sort of blind spots that the average person is subject to. So most people are even at the highest levels of our society are in total denial. Now there are some who are not in denial. One of Bush's friends, a man by the name of Richard Rainwater, who's worth multi billions of dollars, a year and a half ago in the year-end investing issue of Fortune Magazine, they did an entire special on him, and he said he pulled $500 million out of the stock market because he's expecting things to quote blow up. And in there, they came out and they took a picture of me, and I've got it up on the site. If you click about about us or about me, and he reads my site every day, and he reads the other peak oil sites. So there are some people who have big money who are preparing for this, but I think the majority aren't as much. It's hard to believe that.
 
 [00:08:47] Art Bell:  
 What do you know about the theory of abiotic oil?
 
 [00:08:50] Matt Savinar:  
-Well, even if it's true, it's not doing us any good because there are forty thousand oil fields across the world.
+Well, even if it's true, it's not doing us any good because there are 40,000 oil fields across the world.
 
 [00:08:56] Art Bell:  
 Explain the theory.
 
 [00:08:58] Matt Savinar:  
-It's basically this theory that oil is not a fossil fuel that doesn't come from organic matter that's been compressed over millions and millions of years, which is the the traditional theory of oil formation.
+It's basically this theory that oil is not a fossil fuel that doesn't come from organic matter that's been compressed over millions and millions of years, which is the traditional theory of oil formation.
 
 [00:09:07] Art Bell:  
 Right.
@@ -98,37 +98,37 @@ There is only one person on this planet who is advocating abiotic oil, and that'
 All right, let's leave that one alone. I think it's just fantasy. But getting beyond that, let's move to another one. There's two more things we can talk about. One is how many giant undiscovered oil fields do you think remain in the world?
 
 [00:10:39] Matt Savinar:  
-Well, the really oil discovery peaked in in 1961, so there's virtually there. It is now costing the big oil companies more money to go look for for oil than that what they find from all. So they'll spend say 10 billion dollars looking for oil, and they only find 8 billion dollars worth.
+Well, the really oil discovery peaked in 1961, so there's virtually there. It is now costing the big oil companies more money to go look for oil than that what they find from all. So they'll spend say $10 billion looking for oil, and they only find $8 billion worth.
 
 [00:10:58] Art Bell:  
 Ah, that's interesting.
 
 [00:10:59] Matt Savinar:  
-So they they really aren't there. I mean, there we may find an occasional field, but it's pretty slim pickings at this point. We I'll put it this way: there was the Jack Two find, which everybody got all hyped up about about a year ago, and you saw all over the media people like, oh, this means peak oil is not a problem. Well, hold on a minute. It was only 15 billion barrels, which would put we consume 30 billion barrels a year. The peak occurs at the halfway point. So, if the 15 billion barrel estimate was the most optimistic estimate, that puts the peak off by 7.5 billion barrels, which means which buys us maybe an extra four months. To make matters worse, the oil is five miles below the ocean. We the companies would not be looking for oil five miles below the ocean if there was oil anywhere else left to be found.
+So they really aren't there. I mean, there we may find an occasional field, but it's pretty slim pickings at this point. We I'll put it this way: there was the Jack #2 find, which everybody got all hyped up about about a year ago, and you saw all over the media people like, oh, this means peak oil is not a problem. Well, hold on a minute. It was only 15 billion barrels, which would put we consume 30 billion barrels a year. The peak occurs at the halfway point. So, if the 15 billion barrel estimate was the most optimistic estimate, that puts the peak off by 7.5 billion barrels, which means which buys us maybe an extra four months. To make matters worse, the oil is five miles below the ocean. We the companies would not be looking for oil five miles below the ocean if there was oil anywhere else left to be found.
 
 [00:11:47] Art Bell:  
-Well, what you said earlier was more worrisome. I mean, if you spend 10 billion dollars looking for oil and you only get eight billion dollars worth of oil, no company is going to do that very long.
+Well, what you said earlier was more worrisome. I mean, if you spend $10 billion looking for oil and you only get $8 billion worth of oil, no company is going to do that very long.
 
 [00:12:00] Matt Savinar:  
-Yeah, that that actually it was here. I've got the article. It's the October 2004 New York Times article entitled "Top Oil Groups Fail to Recoup Exploration Costs." The top ten oil groups spent eight billion combined on exploration. They only found four billion in oil.
+Yeah, that actually it was here. I've got the article. It's the October 2004 New York Times article entitled "Top Oil Groups Fail to Recoup Exploration Costs." The top ten oil groups spent $8 billion combined on exploration. They only found $4 billion in oil.
 
 [00:12:16] Art Bell:  
 Yikes! I'm also hearing that we're cutting back on refining capacity. Is that true?
 
 [00:12:26] Matt Savinar:  
-I I believe so. I mean, we haven't built a new refinery here in in about twenty five to thirty years. People say, well, that's because the oil companies are manipulating the supply, and there may be some truth to that. But the real reason that they're not building new refineries is because they know that that we're you know we're we're basically more or less " quote unquote" running out, and refineries are billion-dollar endeavors. And you're not going to build more refineries if you don't anticipate that there's going to be more oil to actually refine.
+I believe so. I mean, we haven't built a new refinery here in about 25 to 30 years. People say, well, that's because the oil companies are manipulating the supply, and there may be some truth to that. But the real reason that they're not building new refineries is because they know that we're you know we're basically more or less "quote unquote" running out, and refineries are billion-dollar endeavors. And you're not going to build more refineries if you don't anticipate that there's going to be more oil to actually refine.
 
 [00:12:54] Art Bell:  
-All right. Before oil Armageddon, there's going to be a hell of a lot of pain, and there's already pain. If you go to the gas pump now, there's pain, plenty of pain. I don't know what we're up to three thirty, three forty, whatever it is for premium, and over three for regular. I think in in most places now. So based on what you know, Matt, where are gas prices going to go? I don't know. Look ahead the next five years, say.
+All right. Before oil Armageddon, there's going to be a hell of a lot of pain, and there's already pain. If you go to the gas pump now, there's pain, plenty of pain. I don't know what we're up to $3.30, $3.40, whatever it is for premium, and over $3 for regular. I think in most places now. So based on what you know, Matt, where are gas prices going to go? I don't know. Look ahead the next five years, say.
 
 [00:13:25] Matt Savinar:  
-Well, I mean, I you know I can't really give you a specific number, but I mean it's most likely going to continue to go up unless we get a deflation, massive deflationary depression where the demand for you know commodities goes down. Which, in that case, you know we're in a lot of trouble as well. But the problem is in country like in here, we'll just use the U.S. as an example. We really can't stop driving because we don't have we haven't really invested in mass transit. We really haven't invested you know aggressively in in any sort of alternatives. We built our entire economy around the idea the gas is always going to be seventy five cents a gallon.
+Well, I mean, I you know I can't really give you a specific number, but I mean it's most likely going to continue to go up unless we get a deflation, massive deflationary depression where the demand for you know commodities goes down. Which, in that case, you know we're in a lot of trouble as well. But the problem is in country like in here, we'll just use the U.S. as an example. We really can't stop driving because we don't have we haven't really invested in mass transit. We really haven't invested you know aggressively in any sort of alternatives. We built our entire economy around the idea that gas is always going to be 75 cents a gallon.
 
 [00:14:01] Art Bell:  
 Yeah,
 
 [00:14:02] Matt Savinar:  
-And it was incredibly stupid. This is the sort of thing that causes societies to collapse. If you if you look over the course of history, these sort of boneheaded boneheaded on a massive scale type decisions.
+And it was incredibly stupid. This is the sort of thing that causes societies to collapse. If you look over the course of history, these sort of boneheaded boneheaded on a massive scale type decisions.
 
 [00:14:12] Art Bell:  
 I agree.
@@ -140,10 +140,10 @@ So I you know I people always want to give me a price. Give me, I really can't g
 All right, no, that's all right. You know, let's go over that one. Let me ask you another question: What percentage of electricity in France is generated by nuclear power?
 
 [00:14:31] Matt Savinar:  
-I think it's something like eighty percent.
+I think it's something like 80%.
 
 [00:14:33] Art Bell:  
-Eighty or ninety percent.
+80% or 90%.
 
 [00:14:34] Matt Savinar:  
 No, we don't use oil to generate electricity. Most of our electricity comes from natural gas or coal.
@@ -158,7 +158,7 @@ Well, we what would happen if we made that a significant switch over to nuclear 
 And do what, Matt?
 
 [00:15:50] Matt Savinar:  
-And well, like the bicycle and and mass transit and good.
+And well, like the bicycle and mass transit and good.
 
 [00:15:55] Art Bell:  
 Come on, let's be realistic. Forget the bicycle. People are not going to take up bicycles. It's just not going to happen. Some people will, but realistically, Matt.
@@ -170,37 +170,37 @@ Well, then realistically, we're screwed. We're going to go the way.
 Well, yeah. I mean, that's what this program is about. Realistically,
 
 [00:16:09] Matt Savinar:  
-Let me give you, Art. The Vikings. They there was a whole book about this by Jared Diamond called "Collapse." They had a society based on raising livestock that depleted their topsoil, and their society collapsed into chaos. Now, what they could have done, they could have gone over to the Inuit and learned how to fish. To you and me, it seems ridiculous. Why not just go learn to fish? But to them the idea of fishing was totally was as ridiculous to them as using a bicycle is to us. So they made their bed and they lied in it, and they had a ninety percent die off of their population. We're now in a situation where it's either your car. We if you do you love your children or do you love your car? Because if you love your car more than you love your children, your children are even going to have to fight for oil, or we can run the cars on ethanol if we if we stop growing food and just start growing ethanol. So it's either get away from the car.
+Let me give you, Art. The Vikings. They there was a whole book about this by Jared Diamond called "Collapse." They had a society based on raising livestock that depleted their topsoil, and their society collapsed into chaos. Now, what they could have done, they could have gone over to the Inuit and learned how to fish. To you and me, it seems ridiculous. Why not just go learn to fish? But to them the idea of fishing was totally was as ridiculous to them as using a bicycle is to us. So they made their bed and they lied in it, and they had a 90% die-off of their population. We're now in a situation where it's either your car. We if you do you love your children or do you love your car? Because if you love your car more than you love your children, your children are even going to have to fight for oil, or we can run the cars on ethanol if we stop growing food and just start growing ethanol. So it's either get away from the car.
 
 [00:16:56] Art Bell:  
 Yeah, that's the argument I've heard against ethanol is that you would virtually have to cut back so far on food you'd be starving. Is that realistic?
 
 [00:17:05] Matt Savinar:  
-That yes, that is accurate. If on if we were to put the amount of ethanol, the amount of corn it takes to put enough ethanol for the average SUV is gassing, you could feed a person for a year on on that amount of corn.
+That yes, that is accurate. If on if we were to put the amount of ethanol, the amount of corn it takes to put enough ethanol for the average SUV is gassing, you could feed a person for a year on that amount of corn.
 
 [00:17:18] Art Bell:  
 Well, what about importing ethanol?
 
 [00:17:22] Matt Savinar:  
-Well, again, you've got you know globally. I mean, you basically end up running into the same constraints. We we could you know attempt to turn all of Africa deforest all of Africa and turn into a giant biofuel farm. We could run our fleet of cars on that. But then you're talking about massive deforestation, and that would only worsen the climate change problem. Not to mention the fact that you've got people in Africa who are already starving, who probably won't be too happy with us trying to move in and convert all of their their farmland into fuel.
+Well, again, you've got you know globally. I mean, you basically end up running into the same constraints. We could you know attempt to turn all of Africa deforest all of Africa and turn into a giant biofuel farm. We could run our fleet of cars on that. But then you're talking about massive deforestation, and that would only worsen the climate change problem. Not to mention the fact that you've got people in Africa who are already starving, who probably won't be too happy with us trying to move in and convert all of their farmland into fuel.
 
 [00:17:49] Art Bell:  
-And then there's Central and South America, and they're they're moving with ethanol, aren't they?
+And then there's Central and South America, and they're moving with ethanol, aren't they?
 
 [00:17:54] Matt Savinar:  
-Ah, well, they are. But when you you know sit down and look at the numbers, and I don't have them right in front of me, is the scale what we need to do is so huge that, and and you'd basically have to convert the entire world into a giant ethanol farm or a giant biofuel farm. These things are great in small doses. I'm all for them. In you know, if you wanted to, we got 800 million cars on the road right now. If you wanted to say, okay, we're going to use only a hundred million of those cars, and we're going to run them, have everybody carpool and do mass transit, and run that on you know ethanol or biofuel, it might be doable. But this idea that we're going to keep things running as they are today, we're all driving by ourselves in our 4,000 pound vehicles, and just going to do it on ethanol or biofuel imported from wherever, this is ridiculous.
+Ah, well, they are. But when you know sit down and look at the numbers, and I don't have them right in front of me, is the scale of what we need to do is so huge that, and you'd basically have to convert the entire world into a giant ethanol farm or a giant biofuel farm. These things are great in small doses. I'm all for them. In you know, if you wanted to, we got 800 million cars on the road right now. If you wanted to say, okay, we're going to use only 100 million of those cars, and we're going to run them, have everybody carpool and do mass transit, and run that on you know ethanol or biofuel, it might be doable. But this idea that we're going to keep things running as they are today, we're all driving by ourselves in our 4,000 pound vehicles, and just going to do it on ethanol or biofuel imported from wherever, this is ridiculous.
 
 [00:18:38] Art Bell:  
-Do you think, Matt, that our leaders, whoever you think they are, have concluded that we are, as you put it, so screwed, and there's no answer. That there's no point in in even addressing the issue because there is no answer, and the collapse is going to happen. Period.
+Do you think, Matt, that our leaders, whoever you think they are, have concluded that we are, as you put it, so screwed, and there's no answer. That there's no point in even addressing the issue because there is no answer, and the collapse is going to happen. Period.
 
 [00:18:54] Matt Savinar:  
-I I think my feeling, I this is just I cannot prove this like I can prove everything. Is that our leaders have figured the that it's either that there's a rapidly diminishing supply energy, and it's either going to be the Christians and the capitalists who get it, or it's going to be the Muslims and the communists, and they figure it's better the Christians and the capitalists get to the oil than the Muslims and the communists, and that's basically what our entire foreign policy and even a lot of our domestic policy is based around.
+I think my feeling, I this is just I cannot prove this like I can prove everything. Is that our leaders have figured the that it's either that there's a rapidly diminishing supply energy, and it's either going to be the Christians and the capitalists who get it, or it's going to be the Muslims and the communists, and they figure it's better the Christians and the capitalists get to the oil than the Muslims and the communists, and that's basically what our entire foreign policy and even a lot of our domestic policy is based around.
 
 [00:19:24] Art Bell:  
 Well, of course, India and China are rapidly moving toward eclipsing us in terms of the amount of oil that they're plucking from the spot market, anyway, right?
 
 [00:19:35] Matt Savinar:  
-Well, exactly. So even this is another problem. Is even if we in the U.S. manage to get our act together, how are you going to convince everybody else to get
+Well, exactly. So even this is another problem. Is even if we in the U.S. manage to get our act together, how are you going to convince everybody else to get together?
 
 [00:19:44] Art Bell:  
 The rest of the world? Well, you're not. The rest of the world sees our Hollywood output, Matt, and they want a couple of cars in the garage. They want the kind of life that we have, and that means right now, that means oil. There is no other reasonable answer, and that's what they're using oil.
@@ -209,49 +209,49 @@ The rest of the world? Well, you're not. The rest of the world sees our Hollywoo
 Yeah, it's a, it's a, I mean, it's a grim situation, to say the least.
 
 [00:20:08] Art Bell:  
-Yeah, grim to say the least. All right, Matt Matt Savinar is my guest. We're talking about peak oil. Peak oil is really means when you have you've begun to use more than you're taking from the ground, or can take from the ground. And Matt maintains that we've definitely reached that point. We are at peak or past peak oil, and from here on out, it's only going to get worse. I'm Art Bell. There's one thing about being my age, 62 years of age. You don't you don't feel any inclination to feed anybody any bulls. So we'll just discuss it as we see it. And right now, the way we see it, I guess the both of us, Matt and myself, is pretty dim. It's a It's not a good future directly ahead of us if we're going to depend on oil. Well, Matt used the word " we're screwed." We'll be right back. We're a pretty bright people. I think we'll figure something out. But I mean, the way it's going right now, it really does look like we're screwed. I want to bring something up with you, Matt, and that's shale oil. Now, Canada has more shale oil than all of the Middle East, according to Michael in East Helena, Montana. The Western U.S. has enough to last about a hundred years, and production is currently ramping up. What about shale oil?
+Yeah, grim to say the least. All right, Matt Savinar is my guest. We're talking about peak oil. Peak oil is really means when you have you've begun to use more than you're taking from the ground, or can take from the ground. And Matt maintains that we've definitely reached that point. We are at peak or past peak oil, and from here on out, it's only going to get worse. I'm Art Bell. There's one thing about being my age, 62 years of age. You don't you don't feel any inclination to feed anybody any bulls. So we'll just discuss it as we see it. And right now, the way we see it, I guess the both of us, Matt and myself, is pretty dim. It's a It's not a good future directly ahead of us if we're going to depend on oil. Well, Matt used the word "we're screwed." We'll be right back. We're a pretty bright people. I think we'll figure something out. But I mean, the way it's going right now, it really does look like we're screwed. I want to bring something up with you, Matt, and that's shale oil. Now, Canada has more shale oil than all of the Middle East, according to Michael in East Helena, Montana. The Western U.S. has enough to last about 100 years, and production is currently ramping up. What about shale oil?
 
 [00:21:39] Matt Savinar:  
-Okay, he's confusing. This is this is pretty typical. He's confusing the oil sands in Canada with the oil shale in the American West.
+Okay, he's confusing. This is pretty typical. He's confusing the oil sands in Canada with the oil shale in the American West.
 
 [00:21:48] Art Bell:  
 Okay.
 
 [00:21:48] Matt Savinar:  
-Okay. The the oil sands, it's not like the oil. We you think of oil, you poke a hole in the ground and it comes out.
+Okay. The oil sands, it's not like the oil. We you think of oil, you poke a hole in the ground and it comes out.
 
 [00:21:55] Art Bell:  
 Yeah.
 
 [00:21:56] Matt Savinar:  
-Okay. The oil sands up in Canada and down in Venezuela, they basically have to be mined. And unlike the oil, we we are accustomed. We run our economy on light sweet crude for the most part, which has an energy return on energy invested ratio of as high as a hundred to one. So you you spend one barrel of oil, you get out a hundred. The oil sands up in Canada, depending on whose numbers you believe, are you know one point five to one or three to one. They require massive amounts of natural gas, which is also running out, and massive amounts of fresh water, which we're also running into problems with. If you are listen to the optimists, they say that the oil sands will peak in production of three to five million barrels a day. Global demand is currently eighty five to eighty six million barrels a day, and a business as usual scenario is going to grow to one hundred and twenty million barrels a day. It's we're not we're not going to get to that point. So even in the best case scenario, we'll have a few years where you're getting three or four million barrels a day out out of the oil sands at tremendous energetic, financial, and and environmental costs. And if he goes to my site, I cover all this stuff on the site, and I've got all these articles linked up about how the oil sands projects are all the the the price is skyrocketing because all the materials they use to get the oil to mine the oil sands, they need to bring in heavy-duty oil-powered machinery to mine the oil sands. So it's really sort of like the law of receding horizons. The higher,
+Okay. The oil sands up in Canada and down in Venezuela, they basically have to be mined. And unlike the oil, we are accustomed. We run our economy on light sweet crude for the most part, which has an energy return on energy invested ratio of as high as 100 to 1. So you spend 1 barrel of oil, you get out 100. The oil sands up in Canada, depending on whose numbers you believe, are you know 1.5 to 1 or 3 to 1. They require massive amounts of natural gas, which is also running out, and massive amounts of fresh water, which we're also running into problems with. If you are listen to the optimists, they say that the oil sands will peak in production of 3 to 5 million barrels a day. Global demand is currently 85 to 86 million barrels a day, and a business as usual scenario is going to grow to 120 million barrels a day. It's we're not going to get to that point. So even in the best case scenario, we'll have a few years where you're getting 3 or 4 million barrels a day out of the oil sands at tremendous energetic, financial, and environmental costs. And if he goes to my site, I cover all this stuff on the site, and I've got all these articles linked up about how the oil sands projects are all the price is skyrocketing because all the materials they use to get the oil to mine the oil sands, they need to bring in heavy-duty oil-powered machinery to mine the oil sands. So it's really sort of like the law of receding horizons. The higher,
 
 [00:23:24] Art Bell:  
-Yeah, I know. I look. I just want to cover all the the possible points here.
+Yeah, I know. I look. I just want to cover all the possible points here.
 
 [00:23:29] Matt Savinar:  
 And shale oil, it actually it requires. This is we have a total lack of energy literacy, so I don't even know how to explain this in a way that people will will grasp. It takes more energy to heat stuff up than you get out of it, and it doesn't matter the type of technology you you use. It's like if even if you have a a machine that is 100 percent efficient, there's no such machine. But even if you have technology that advanced to cook the stuff up, the amount of energy expended in the cooking process, you get less from that. Now, because it offers sort of this false hope and this false illusion, people will throw money at it because they because we lack energy literacy at every level of our society, from the guy who emailed you to pushing on the street, all the way up to to the to people, the highest people on Wall Street don't understand this. So they hear, oh, there's this massive amount of oil shale, and they hear we're running out of oil, so that they're going to toss some money there. Just to give you an example, there was a they thought about exploding nuclear bombs in the oil shale about 30 years ago to maybe liquefy it. Okay, it was called Project Bronco. You can do a Google search just to give you. They also thought about there was one proposal to reroute the Mississippi River in order to get enough fresh water to do it. So I mean these are are it's really what will happen. People don't want to believe people like me, and I understand why. It's pretty horrifying what we're talking about.
 
 [00:24:53] Art Bell:  
-Okay, Matt, I want to cover something else with you. You know, we have limited time here. Another thing that is said, and it's said loudly and frequently, is that the whole thing is bull. That the oil companies are manipulating the the availability of oil, the production of oil, in order to manipulate prices, gouge us, make a ton of money. There's really plenty of oil if only the oil companies weren't so greedy and raping us the way they are. There'd be plenty of oil, and there wouldn't be any of this problem at all. You want to deal with that one?
+Okay, Matt, I want to cover something else with you. You know, we have limited time here. Another thing that is said, and it's said loudly and frequently, is that the whole thing is bull. That the oil companies are manipulating the availability of oil, the production of oil, in order to manipulate prices, gouge us, make a ton of money. There's really plenty of oil if only the oil companies weren't so greedy and raping us the way they are. There'd be plenty of oil, and there wouldn't be any of this problem at all. You want to deal with that one?
 
 [00:25:30] Matt Savinar:  
-Yeah, most everybody who's talking about peak oil are independent of the oil companies. The oil companies. So people will say to me, "You're just a shill for the oil companies." They say all the oil companies, all their CEOs have gone on on missions throughout the country to tell everybody that everything's okay and that there's plenty of oil. Now, why the people who email you that they don't understand how publicly traded oil companies work? Okay, if Company A CEO goes out and says, "Look, we're in serious trouble. We're not finding enough to replace our reserve base. Our reserves are declining," so on and so forth, and then Company B, the CEO from Company B comes out and says, "Look, everything's great. We've got plenty of oil." Blah blah blah. Where will investors shift their money? They shift their money to the to the company that is creating an atmosphere not of artificial scarcity, but of artificial abundance.
+Yeah, most everybody who's talking about peak oil are independent of the oil companies. The oil companies. So people will say to me, "You're just a shill for the oil companies." They say all the oil companies, all their CEOs have gone on missions throughout the country to tell everybody that everything's okay and that there's plenty of oil. Now, why the people who email you that they don't understand how publicly traded oil companies work? Okay, if Company A CEO goes out and says, "Look, we're in serious trouble. We're not finding enough to replace our reserve base. Our reserves are declining," so on and so forth, and then Company B, the CEO from Company B comes out and says, "Look, everything's great. We've got plenty of oil." Blah blah blah. Where will investors shift their money? They shift their money to the company that is creating an atmosphere not of artificial scarcity, but of artificial abundance.
 
 [00:26:18] Art Bell:  
-I suppose so. I suppose I suppose there's some truth in that. I have to give a little thought, but yeah, I suppose that's right.
+I suppose so. I suppose there's some truth in that. I have to give a little thought, but yeah, I suppose that's right.
 
 [00:26:25] Matt Savinar:  
 Well, all you have to do is look. Like the most, like the I've got videos of the CEO of Exxon saying that there's nothing to worry about with peak oil.
 
 [00:26:33] Art Bell:  
-Well, the reason the reason, Matt, that people believe this kind of stuff is that, frankly, in the past, you could name some times when we have seen manipulation of all kinds of things, including power and brownouts and stuff that got blamed on it wasn't real. It was done for a reason. You know what I'm talking about?
+Well, the reason, Matt, that people believe this kind of stuff is that, frankly, in the past, you could name some times when we have seen manipulation of all kinds of things, including power and brownouts and stuff that got blamed on companies. It wasn't real. It was done for a reason. You know what I'm talking about?
 
 [00:26:55] Matt Savinar:  
 Oh yeah, I don't blink that the if there's two things that go in common with oil and energy; it's crime and corruption. So I don't blame people for thinking this is all a big conspiracy by the oil companies. I think, in fact, they'll continue to believe that it's the it's what's comfortable to believe. But I can bring out tons of independent geologists, family owned who own small, tiny oil companies who are usually at odds with the big oil companies, and they'll tell you exactly what I'm telling you, which is that yes, reserves actually do decline. You wouldn't have companies searching for oil all the way out five miles below the ocean if production hadn't already peaked in the other oil-producing provinces throughout the world.
 
 [00:27:34] Art Bell:  
-Well, unless unless it proves to be profitable to go look for oil, they're going to stop even even doing that. Nobody's going to spend what eight billion to make four billion very long.
+Well, unless it proves to be profitable to go look for oil, they're going to stop even doing that. Nobody's going to spend what $8 billion to make $4 billion very long.
 
 [00:27:45] Matt Savinar:  
 Well, exactly.
@@ -260,13 +260,13 @@ Well, exactly.
 Now, so I don't, I, you know, that you gave me an instance. I don't know if that's universally true. Is it?
 
 [00:27:56] Matt Savinar:  
-Well, that was the top ten oil, top ten oil. Like I said, New York Times, two thousand and four. I can, you know, dig up the article for you here again. This is all in the site, so people can confirm all this stuff for themselves. I don't ask them to take my word or anything. Top ten oil groups spent eight billion combined on exploration. They only had commercial discoveries with a net value of slightly less than four billion.
+Well, that was the top ten oil, top ten oil. Like I said, New York Times, 2004. I can, you know, dig up the article for you here again. This is all on the site, so people can confirm all this stuff for themselves. I don't ask them to take my word or anything. Top ten oil groups spent $8 billion combined on exploration. They only had commercial discoveries with a net value of slightly less than $4 billion.
 
 [00:28:17] Art Bell:  
 No company is going to do that very long.
 
 [00:28:20] Matt Savinar:  
-And I've got articles linked up on today's news page that they're they're not able to replace their reserves, so they're finding they're not finding enough to replace what they're selling to us.
+And I've got articles linked up on today's news page that they're not able to replace their reserves, so they're finding they're not finding enough to replace what they're selling to us.
 
 [00:28:32] Art Bell:  
 All right, Matt. How do you see this? Look, we're not going to go to bicycles. I mean,
@@ -281,22 +281,22 @@ Just accept that as a fact. We're not going to bicycles. So, how do you see this
 Well, if you look at civilization, industrial civilization, we're already collapsing one city at a time. You know, Baghdad used to be the Paris of the Middle East. Okay, now it's a hellhole. New Orleans, which is not because of peak oil, but because of climate change, and in my mind, the two were sort of related. New Orleans used to be one of the top cities in the U.S. Now it's a hellhole. Detroit, back in the ' 50s, was economically the strongest city in America. Now it's also a hellhole. What I talked about at the top of the hour with Mexico's oil production crashing-that's going to-and they're they're having mass civil unrest there. That's going to make Mexico City a hellhole. You're going to get an emergency influx of immigrants, just like what they're preparing for. That's going to turn Los Angeles into a hellhole. So it's already sort of happening one city at a time. Now, at what point does does stuff get bad for the person listening to me? I don't know. It depends where you live, what sector of the economy you're in, you know, your financial standing, all sorts of stuff. But it's not looking good right now.
 
 [00:29:45] Art Bell:  
-Well, but there's going to come a point where it's either too expensive and the economy collapses. I suppose that that'll happen before before the rest of civilization begins to crumble. In other words, the price of gas will simply become so expensive that you know the economy will collapse. That that'll happen, and and somebody who looks at the numbers like yourself, you know, you are quoting numbers about where we are with peak oil. You ought to be able to project economically when the crunch point comes.
+Well, but there's going to come a point where it's either too expensive and the economy collapses. I suppose that'll happen before the rest of civilization begins to crumble. In other words, the price of gas will simply become so expensive that you know the economy will collapse. That'll happen, and somebody who looks at the numbers like yourself, you know, you are quoting numbers about where we are with peak oil. You ought to be able to project economically when the crunch point comes.
 
 [00:30:17] Matt Savinar:  
-Yeah, there are certain numbers like at what point the price of gas, at what point does it take so much money out of the rest of the economy that the rest of the economy can't survive? The you know it depends on which experts you talk to, but I've seen numbers anywhere from you know five to eight dollars a gallon would be the point at which you know you for instance can no longer run the school buses to get kids to to school, or the point at which it no longer makes sense for people to actually commute to work because you'd be spending so much money on energy.
+Yeah, there are certain numbers like at what point the price of gas, at what point does it take so much money out of the rest of the economy that the rest of the economy can't survive? The you know it depends on which experts you talk to, but I've seen numbers anywhere from you know $5 to $8 a gallon would be the point at which you know you for instance can no longer run the school buses to get kids to school, or the point at which it no longer makes sense for people to actually commute to work because you'd be spending so much money on energy.
 
 [00:30:46] Art Bell:  
-Actually, I suppose the audience can tell us. In other words, send me an email at at what price point: five dollars, six, seven, eight, nine, ten. At what point, folks, would you not be able to continue the life to which you have become accustomed?
+Actually, I suppose the audience can tell us. In other words, send me an email at what price point: $5, $6, $7, $8, $9, $10. At what point, folks, would you not be able to continue the life to which you have become accustomed?
 
 [00:31:01] Matt Savinar:  
-There's a problem with that that people don't think about is that when the price, they just think, well, in my current situation, if the price goes to six dollars a gallon, will I be able to afford it? What most people don't account for is that the price goes to five, six, seven dollars a gallon. The job that you have, if it's not in the, if it's in the discretionary part of the economy, which is where most of us are, you may not have the job to commute to when gas is five or six dollars a gallon, because that may have taken so much out of the steam out of the economy that you know, if you sell, you know, you know, beauty products, well, people might not be buying beauty products when you know gas is six bucks a gallon.
+There's a problem with that that people don't think about is that when the price, they just think, well, in my current situation, if the price goes to $6 a gallon, will I be able to afford it? What most people don't account for is that the price goes to $5, $6, $7 a gallon. The job that you have, if it's not in the, if it's in the discretionary part of the economy, which is where most of us are, you may not have the job to commute to when gas is $5 or $6 a gallon, because that may have taken so much out of the steam out of the economy that you know, if you sell, you know, you know, beauty products, well, people might not be buying beauty products when you know gas is $6 a gallon.
 
 [00:31:39] Art Bell:  
 It's going to hit. Let me tell you something, Matt. It's going to hit the poorer countries first. I spent I don't know eight or nine months recently in the Philippines, and while most things in the Philippines and services are very inexpensive, the price of gas at the pump is exactly more or less what it is here. In other words, they're buying they're buying oil on the spot market just the way we are, and right now over there they've got taxicabs going on strike because the taxis aren't making any money because of the price of gas. So the poorer countries are going to begin their collapse before us.
 
 [00:32:18] Matt Savinar:  
-That's true. I think it's already happening. If you look throughout throughout the world, one of the problems with that, and this doesn't apply to the to the Philippines so much, but to countries like Nigeria and a lot of the Middle Eastern countries, is that as the population can't afford the oil, they're not they're going to. There's a lot of social chaos, and then if the country is an oil producing country, that social chaos then impedes the ability to export oil to wealthy countries like us. And you know, again, Mexico is a good example of that too. If if they're if like if people can't afford gas and food, you get riots, and they're going to get upset at the government and the oil companies, and so on and so forth. And then so I think sometimes people think, well, I don't care what happens to poor people in other countries. And I'm like, well, I kind of understand that, and I understand the thinking of America first and whatever. But if these poor people in these oil producing countries can't eat or drive to work, they're going to go crazy, and then that's going to affect us.
+That's true. I think it's already happening. If you look throughout the world, one of the problems with that, and this doesn't apply to the Philippines so much, but to countries like Nigeria and a lot of the Middle Eastern countries, is that as the population can't afford the oil, they're not they're going to. There's a lot of social chaos, and then if the country is an oil producing country, that social chaos then impedes the ability to export oil to wealthy countries like us. And you know, again, Mexico is a good example of that too. If they're if like if people can't afford gas and food, you get riots, and they're going to get upset at the government and the oil companies, and so on and so forth. And then so I think sometimes people think, well, I don't care what happens to poor people in other countries. And I'm like, well, I kind of understand that, and I understand the thinking of America first and whatever. But if these poor people in these oil producing countries can't eat or drive to work, they're going to go crazy, and then that's going to affect us.
 
 [00:33:16] Art Bell:  
 Well, I'm talking virtually about every third world country in the world. The price of oil is the price of oil, period. And you're going to see them begin falling apart economically ahead of the U.S. Maybe not far ahead of the U.S., but definitely ahead of the U.S. Wouldn't you agree?
@@ -335,7 +335,7 @@ Right.
 So, what, what I haven't heard stated other than Saddam Hussein was a bad guy mistreating his people, other than that I haven't heard any reason for that war unless you want to talk about oil.
 
 [00:35:29] Matt Savinar:  
-Yeah, no that that the only way the large oil companies can stay large oil companies is if they they grab what's left and what most of what's left is in the Middle East.
+Yeah, no that the only way the large oil companies can stay large oil companies is if they grab what's left and what most of what's left is in the Middle East.
 
 [00:35:39] Art Bell:  
 The trouble is it's not working out too well yet.
@@ -344,7 +344,7 @@ The trouble is it's not working out too well yet.
 It will. It depends. You know, I don't want to get too conspiratorial. If the because in war the if you have the number you know if you can't get a certain resource or a certain strategic point, the second goal is to deny it to your enemy. And you you could argue that we're not getting at the oil, but neither are China or you know Russia or whoever else. That's true. A lot of the contracts that Saddam had, they were with the you know Chinese or French companies, and they're not getting at the oil.
 
 [00:36:12] Art Bell:  
-What about the oil in in the old Soviet Union? I mean, there is there's an awful lot of there's quite a number of fields. I don't know how much potential there is there, but I know there.
+What about the oil in the old Soviet Union? I mean, there is there's an awful lot of there's quite a number of fields. I don't know how much potential there is there, but I know there.
 
 [00:36:23] Matt Savinar:  
 Yeah, they peaked in 1987. I mean, they're still one of the biggest producers right up there with Saudi Arabia. But and there's Western companies, Anglo American companies, who want to get their hands on it, and Putin wants to keep his hands on it.
@@ -371,7 +371,7 @@ Well, I just actually came back from a trip scouting a part of the world that I 
 Oh no, I was just going to force it from you.
 
 [00:37:47] Matt Savinar:  
-Well, the the problem is there's people. You know, my site's quite popular, and there are people out there who think that I'm getting inside information from whoever about, you know, how things are going to fall apart and where to move and all that sort of stuff. And I'm really
+Well, the problem is there's people. You know, my site's quite popular, and there are people out there who think that I'm getting inside information from whoever about, you know, how things are going to fall apart and where to move and all that sort of stuff. And I'm really
 
 [00:37:59] Art Bell:  
 Are you?
@@ -395,7 +395,7 @@ No, because for one thing, because what'll happen? People assume I'm the expert,
 Interesting.
 
 [00:38:51] Matt Savinar:  
-Okay. So, and this is all open. I mean, you can anybody with access to Google can figure this stuff out. You know, you know, you know. So
+Okay. So, and this is all open. I mean, you can anybody with access to Google can figure this stuff out. You know. So
 
 [00:38:59] Art Bell:  
 Yes, I instantly was trying to figure out where you were talking about.
