@@ -707,7 +707,13 @@ Oh, oh, I remember. Yes, sir. Thank you very much. Thank you very much, and than
 Okay, thank you.
 
 [00:41:54] Art Bell:  
-You have a good night. Yes. Strange place, but it's an intriguing thing to live in a place as strange as this. On a final time, I think final call we can take on my Pahrump line, KNYE. You're on the air. Hello.
+You have a good night.
+
+[00:41:57] Caller 10:  
+Yes.
+
+[00:41:58] Art Bell:  
+Strange place, but it's an intriguing thing to live in a place as strange as this. On a final time, I think final call we can take on my Pahrump line, KNYE. You're on the air. Hello.
 
 [00:42:11] Caller 11 (Paul):  
 Hey Art, it's Paul.
