@@ -1616,7 +1616,7 @@ I'll go and try it in the lab now.
 Ah, no, don't do that. Stay right there, though. We've got another hour to do. Professor Kevin Warwick, the world's first human cyborg. I'm Art Bell.
 
 [02:07:05] Ross Mitchell:  
-Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:07:41] Art Bell:  
 Thought it was absolute genius if Keith picked Phaedra as the one hundred millionth visitor to the website last night. The unlucky Greek goddess Phaedra. What a great code name that was. I'm Art Bell. The professor will be right back, and we're about to go to phones. Once again from Great Britain, here is Professor Warwick. Professor, welcome back.
