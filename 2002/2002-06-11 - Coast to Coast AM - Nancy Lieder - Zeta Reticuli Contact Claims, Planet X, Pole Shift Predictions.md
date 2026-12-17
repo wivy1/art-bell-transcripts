@@ -761,7 +761,7 @@ It's going to happen over a period of a hundred years as they die off, and it's 
 Oh yes, that's fair. That is fair.
 
 [01:08:12] Nancy Lieder:  
-Yes, yes, and there's a change. There seems be more truth out there.
+Yes, yes, and there's a change. There seems to be more truth out there.
 
 [01:08:16] Art Bell:  
 However, Nancy, at the same time, all of this is occurring. I agree with you. Consciousness is expanding. I talked about that with Gordon-Michael Scallion yesterday. He said there's going to be a big break in that. But at the same time, you know, they're driving airplanes into buildings and threatening to poison us with radioactivity or biological terror. In other words, for every good thing you could name, I could name one negative thing that's occurring, and these are all occurring at the same time.
@@ -944,7 +944,7 @@ Well, that's catastrophic tidings, actually. We haven't even got to the catastro
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:20:20] Art Bell:  
-Bald, no hair at all, no hair at all, and then smaller breasts. You know, we've gone for war. We've gone to war, and we've killed for less than that, much less. I'm kidding, sort of. Once again, here is. Oh no, actually she isn't there. I promised I'd call her back, and forgot to do it. Got so involved in what I was doing. Let me do that right now, and we'll see if we can get a. I had her change telephones, is what I did. So let's see if we can get her. Mm-hmm. Mm-hmm. Let's see if she's got a new phone and she's ready to rock.
+Bald, no hair at all, no hair at all, and then smaller breasts. You know, we've gone for war. We've gone to war, and we've killed for less than that, much less. I'm kidding, sort of. Once again, here is. Oh no, actually she isn't there. I promised I'd call her back, and forgot to do it. Got so involved in what I was doing. Let me do that right now, and we'll see if we can get a. I had her change telephones, is what I did. So let's see if we can get her. Mm-hmm. Mm-hmm. We'll see if she's got a new phone and she's ready to rock.
 
 [01:21:11] Nancy Lieder:  
 This is better.
@@ -992,7 +992,7 @@ Okay.
 Hey, is this better? I hope.
 
 [01:22:22] Art Bell:  
-No, I just heard a go. So you know what? We're going to have to live with it, I guess.
+No, I just heard it go. So you know what? We're going to have to live with it, I guess.
 
 [01:22:25] Nancy Lieder:  
 All right.
@@ -1286,7 +1286,7 @@ I recall, yes.
 Yes. Well, the same thing is true of the Hubble. My goodness, the taxpayer pays for it.
 
 [01:45:15] Art Bell:  
-In fact, actually, you know what, Nancy? I've got something on my website: STS-909 UFO on NASA Select TV. And the striking thing about this is, frankly, it looks like a piece of space junk to me. But here's this ongoing feed from NASA, and you can tell, you know, the camera on the shuttle focuses on this whatever the hell it is tumbling in space, and you can tell that the guy doing the narration, who's talking about some spacewalk they're about to do or some function they're about to do, you can tell the guy is beginning to freak out. You know, his voice is beginning to change because he's seeing this on the screen. And then, about twenty seconds later, you suddenly the feed disappears and you go back to the typical shot of the control room. And when they finally go back to it again, no more shot of this tumbling whatever the hell it is, and they're all of a sudden back to work. And it was so obviously cut. I mean, it was obviously cut.
+In fact, actually, you know what, Nancy? I've got something on my website: STS-909 UFO on NASA Select TV. And the striking thing about this is, frankly, it looks like a piece of space junk to me. But here's this ongoing feed from NASA, and you can tell, you know, the camera on the shuttle focuses on this whatever in the hell it is tumbling in space, and you can tell that the guy doing the narration, who's talking about some spacewalk they're about to do or some function they're about to do, you can tell the guy is beginning to freak out. You know, his voice is beginning to change because he's seeing this on the screen. And then, about twenty seconds later, you suddenly the feed disappears and you go back to the typical shot of the control room. And when they finally go back to it again, no more shot of this tumbling whatever the hell it is, and they're all of a sudden back to work. And it was so obviously cut. I mean, it was obviously cut.
 
 [01:46:22] Nancy Lieder:  
 Yeah, here's the interesting thing. Here comes France taking an infrared shot on the 19th, and the blob is no longer where it was on the fifth. It's moved down to a new place. In declination, it moved, but not in right angle. Now on the fifth, where it is on the nineteenth is nothing there. On the nineteenth, where it was on the fifth is not there. These are both and. And the guy in France on the nineteenth got the original camera FITS file, which we've made available to the world. Interesting thing when that broke the news in February because they waited till they had all this information well in hand and we had many copies around the globe, right?
@@ -1553,7 +1553,7 @@ And I've enjoyed your show quite a lot. I find it much more entertaining than th
 Well, it's different. Yeah. I mean, we're real different.
 
 [02:07:41] Caller 5 (David):  
-I like it. It's much more intriguing and entertaining. Anyway, I got a question for Nancy.
+Well, I like it. It's much more intriguing and entertaining. Anyway, I got a question for Nancy.
 
 [02:07:47] Art Bell:  
 Of course.
