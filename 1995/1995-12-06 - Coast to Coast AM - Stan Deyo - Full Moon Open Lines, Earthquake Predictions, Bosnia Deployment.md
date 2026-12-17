@@ -1983,11 +1983,8 @@ Right.
 [02:17:02] Art Bell:  
 I really, really appreciate you taking a few minutes out. And
 
-[02:17:05] Unknown Speaker 4:  
-Well,
-
 [02:17:05] Stan Deyo:  
-Thanks for sharing with that telegram. I didn't know that had happened.
+Well, thanks for sharing with that telegram. I didn't know that had happened.
 
 [02:17:08] Art Bell:  
 Yeah. How do you how do you react to that after what you've just seen? By the way.
