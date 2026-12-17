@@ -160,7 +160,7 @@ I just had a quick question on George Noory's program the other night when he wa
 Yes, the supposed alleged time traveler.
 
 [00:30:39] Caller 5:  
-He said somebody in ' 98 sent you a fax on a skyscraper in New York being knocked down. Didn't say he was John Titor, but kind of talked like him.
+He said somebody in '98 sent you a fax on a skyscraper in New York being knocked down. Didn't say he was John Titor, but kind of talked like him.
 
 [00:30:49] Art Bell:  
 You know, that may well be that, sir. That was back during the time when early in the even the network program. I used to maintain a fax machine here and give my fax number out on the air. I had tens of thousands of faxes. I had this machine called a Gestetner, which finally just sort of like an old, you know, beat up something or another. It expired. I mean, it had spit out one too many faxes and it went. So anyway, bottom line, I got so many faxes that probably I, you know, I can't tell you. Okay,

@@ -705,7 +705,7 @@ And from that point on, yeah, absolute conspiracy. It really is.
 Well, I'm not sure. I'm not sure that the Enron debacle, and I read all the same stuff you did. It was sickening, but I'm not sure that that means that we're not eventually going to run out of oil.
 
 [00:59:20] Caller 9 (Scott):  
-Well, that you know, these I did in the ' 70s, and again, I was 16, 15, 15, living in Pennsylvania at that time. But I've seen the news reports, the long lines right around the corner, and everything.
+Well, that you know, these I did in the '70s, and again, I was 16, 15, 15, living in Pennsylvania at that time. But I've seen the news reports, the long lines right around the corner, and everything.
 
 [00:59:31] Art Bell:  
 Well, it was artificial, though. I mean, we were cut off, and so yeah, it was a crisis. But it was because we were cut off, not because it didn't exist.

@@ -473,7 +473,7 @@ Oh, absolutely.
 Where you were celebrated. You got into my computer. You did me in. By God, you get an A.
 
 [00:52:29] Kevin Mitnick:  
-Oh yeah, like if you came up with clever, innovative stuff like back in the ' 70s, you're actually rewarded for this stuff,
+Oh yeah, like if you came up with clever, innovative stuff like back in the '70s, you're actually rewarded for this stuff,
 
 [00:52:35] Art Bell:  
 And

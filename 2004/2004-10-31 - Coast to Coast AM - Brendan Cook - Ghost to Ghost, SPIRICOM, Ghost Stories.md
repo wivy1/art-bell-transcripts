@@ -917,7 +917,7 @@ Hey, Art, how you doing?
 All right.
 
 [01:44:34] Caller 12 (Gismo):  
-Hey, this is Gismo. That's my preferred nickname. Hey, you know what? Somebody told me about you back in ' 98, and I've been listening as much as I can ever since.
+Hey, this is Gismo. That's my preferred nickname. Hey, you know what? Somebody told me about you back in '98, and I've been listening as much as I can ever since.
 
 [01:44:45] Art Bell:  
 All right.
@@ -1355,7 +1355,7 @@ I'm Robert, and I'm in Pennsylvania.
 Okay, right.
 
 [02:16:37] Caller 21 (Robert):  
-And I had just gone to Dubuque, Iowa, with some friends. We were working on the ' 96 presidential election, and over the course of a few days, I heard all of these people talking about a guy named George. And they didn't really clue me in the beginning, but I figured out that George was a ghost that lived in one of lived in one of the people's homes, and apparently George followed them around and rode around in the car. And sometimes they could see George, and sometimes they couldn't. And they talked about this consistently. I was raised very fundamental Christian. I don't. I didn't believe such things were possible. I still retain my beliefs, except on this particular subject, and I just felt compelled to tell them that you know stuff like that can't happen, and I mocked them and I did it pretty much in an arrogant, not nice way, and I didn't believe them at all, and then one night we were doing some election work and they ran out for pizza, and I was watching some news station, and there was a stack of papers that that we had near the entertainment center, and they started to I can't even explain what happened. It sounds like it's out of Ghostbusters, but these papers raised up on the side and they started flying around and swirling and going. And I thought it was a joke. I thought you know there's candid camera around here. These people are playing a joke on me, and I don't remember exactly what I said, but I said something to the effect of, you know, stop playing around, guys, or what kind of joke. And where is
+And I had just gone to Dubuque, Iowa, with some friends. We were working on the '96 presidential election, and over the course of a few days, I heard all of these people talking about a guy named George. And they didn't really clue me in the beginning, but I figured out that George was a ghost that lived in one of lived in one of the people's homes, and apparently George followed them around and rode around in the car. And sometimes they could see George, and sometimes they couldn't. And they talked about this consistently. I was raised very fundamental Christian. I don't. I didn't believe such things were possible. I still retain my beliefs, except on this particular subject, and I just felt compelled to tell them that you know stuff like that can't happen, and I mocked them and I did it pretty much in an arrogant, not nice way, and I didn't believe them at all, and then one night we were doing some election work and they ran out for pizza, and I was watching some news station, and there was a stack of papers that that we had near the entertainment center, and they started to I can't even explain what happened. It sounds like it's out of Ghostbusters, but these papers raised up on the side and they started flying around and swirling and going. And I thought it was a joke. I thought you know there's candid camera around here. These people are playing a joke on me, and I don't remember exactly what I said, but I said something to the effect of, you know, stop playing around, guys, or what kind of joke. And where is
 
 [02:18:10] Art Bell:  
 Allen Funt?
@@ -1847,7 +1847,7 @@ I had when I was growing up, lived in this house that was built in the late 1800
 You know, sir. You know, not very long ago on this program, we had somebody on who said that everybody has the ability to know when they're being stared at. Most everybody has that. If you know, if you're standing and somebody's staring at you from behind you, where you cannot see them. You can feel their presence.
 
 [02:50:21] Caller 30:  
-Right. Well, we, my mom, kind of a bohemian, late ' 60s, early ' 70s, went out, had this artist as a boyfriend, and he had brought this new painting in and hung it up on the wall. It was a figure, a humanoid figure, kind of chained to some abstract buildings.
+Right. Well, we, my mom, kind of a bohemian, late '60s, early '70s, went out, had this artist as a boyfriend, and he had brought this new painting in and hung it up on the wall. It was a figure, a humanoid figure, kind of chained to some abstract buildings.
 
 [02:50:45] Art Bell:  
 Yes.
