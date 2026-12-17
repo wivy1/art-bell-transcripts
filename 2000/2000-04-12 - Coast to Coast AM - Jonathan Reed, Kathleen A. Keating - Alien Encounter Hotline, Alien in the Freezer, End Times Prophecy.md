@@ -5,7 +5,7 @@
 **Topics:** Alien Encounter Hotline, Alien in the Freezer, End Times Prophecy  
 
 [00:00:28] Art Bell:  
-From the high desert and the Great American Southwest. Good evening, and or good morning, wherever you may be across this great land of ours, from the Tahitian and Hawaiian Islands, softly basking in the breezes of the trade winds, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. Just in case you missed it last night, the announcement has been made, and upon my retirement, it'll be Mike Siegel closing Coast to Coast AM. Hosting, hosting. I think he's going to do a great job, and he is immersed in research on various topics that we constantly talk about here on the air, and is going to be rare. And as a matter of fact, you'll hear him this a Friday night, Saturday morning. So I suggest you sit back and listen to a veteran broadcaster, many many years, who will assume the reins of this show on the 27th of this month, and we'll be here between now and then, actually as well. So there you have it. That is the official announcement. Now I'll tell you what I'd like to do in the first hour tonight. I would like to talk to anybody out there who has actually had an alien encounter, and I don't mean somebody who saw some lights in the sky. I'm talking about an actual alien encounter. I'm getting some pretty strange email, to be sure. Really weird stuff. Actually, I'm getting. I have. I talked to Peter Davenport earlier, and he said that he had a report of a triangle in Portugal that knocked a part of a cliff off. And I got this earlier today. Dear Art, this morning I saw at my parents the news directly from Chile on TV. The news showed an occurrence on the north portion of Chile, the Atacama Desert. That's A T A C A M A Desert. They showed videos of a triangle on the ground, about 20 to 40 meters on each side, and the ground appeared to be burned by some sort of energy. Also, the TV broadcasting camera got affected by the area in eliminating all color. Well, I yes, that could happen. So, if this is true, and I have no way of knowing, a large triangle is down in Chile. May or may not be true, but we sure are getting an awful lot of triangle reports lately. This one kind of interesting. Can you imagine that down in the middle of the desert, burned? So we'll discuss that and a few other items. But this hour, what I'm looking for are those of you out there who have actually had an alien encounter, an abduction, a real encounter with an alien of any sort from a triangle or any other shaped craft. Should be interesting. So everybody else, sort of hang up and just mellow out. Kathleen Keating, by the way, in the next hour, she'll come along to scare the hell out of you. She's written a book called The Final Warning, and she was a gigantic hit the last time we had her on Coast. She was a close confidant of the late Father Malachi Martin. And if anything, her stuff is every bit as scary as his, and the reason for that is pretty good, because frankly, it's the same stuff. So my lines are open for anybody who's had an alien encounter, and I mean close up, where you've actually seen an alien being, not in your dreams, but for real. Anybody out there? We'll be right back and get to it. Well, this ought to give you a little whiplash. This hour, we're going to talk to those of you who have had real encounters with alien beings, and next hour we're going to talk about the final warning with Kathleen Keating. So you'll get some whiplash from this. Stick around, and remember the old attorney saying: whiplash equals quick cash. First-time caller line, you're on the air. Good morning.
+From the high desert and the Great American Southwest, I bid you all good evening, and or good morning, wherever you may be across this great land of ours, from the Tahitian and Hawaiian Islands, softly basking in the breezes of the trade winds, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. Just in case you missed it last night, the announcement has been made, and upon my retirement, it'll be Mike Siegel closing Coast to Coast AM. Hosting, hosting. I think he's going to do a great job, and he is immersed in research on various topics that we constantly talk about here on the air, and is going to be rare. And as a matter of fact, you'll hear him this a Friday night, Saturday morning. So I suggest you sit back and listen to a veteran broadcaster, many many years, who will assume the reins of this show on the 27th of this month, and we'll be here between now and then, actually as well. So there you have it. That is the official announcement. Now I'll tell you what I'd like to do in the first hour tonight. I would like to talk to anybody out there who has actually had an alien encounter, and I don't mean somebody who saw some lights in the sky. I'm talking about an actual alien encounter. I'm getting some pretty strange email, to be sure. Really weird stuff. Actually, I'm getting. I have. I talked to Peter Davenport earlier, and he said that he had a report of a triangle in Portugal that knocked a part of a cliff off. And I got this earlier today. Dear Art, this morning I saw at my parents the news directly from Chile on TV. The news showed an occurrence on the north portion of Chile, the Atacama Desert. That's A T A C A M A Desert. They showed videos of a triangle on the ground, about 20 to 40 meters on each side, and the ground appeared to be burned by some sort of energy. Also, the TV broadcasting camera got affected by the area in eliminating all color. Well, I yes, that could happen. So, if this is true, and I have no way of knowing, a large triangle is down in Chile. May or may not be true, but we sure are getting an awful lot of triangle reports lately. This one kind of interesting. Can you imagine that down in the middle of the desert, burned? So we'll discuss that and a few other items. But this hour, what I'm looking for are those of you out there who have actually had an alien encounter, an abduction, a real encounter with an alien of any sort from a triangle or any other shaped craft. Should be interesting. So everybody else, sort of hang up and just mellow out. Kathleen Keating, by the way, in the next hour, she'll come along to scare the hell out of you. She's written a book called The Final Warning, and she was a gigantic hit the last time we had her on Coast. She was a close confidant of the late Father Malachi Martin. And if anything, her stuff is every bit as scary as his, and the reason for that is pretty good, because frankly, it's the same stuff. So my lines are open for anybody who's had an alien encounter, and I mean close up, where you've actually seen an alien being, not in your dreams, but for real. Anybody out there? We'll be right back and get to it. Well, this ought to give you a little whiplash. This hour, we're going to talk to those of you who have had real encounters with alien beings, and next hour we're going to talk about the final warning with Kathleen Keating. So you'll get some whiplash from this. Stick around, and remember the old attorney saying: whiplash equals quick cash. First-time caller line, you're on the air. Good morning.
 
 [00:05:39] Caller 1 (Diane):  
 Hello.
@@ -29,7 +29,7 @@ Where? Well, what's your first name?
 Diane.
 
 [00:05:48] Art Bell:  
-Diane. All right, and.
+Diane. All right, and-
 
 [00:05:49] Caller 1 (Diane):  
 And I'm in Fresno, California.
@@ -53,10 +53,10 @@ What was it?
 It was 30 years ago. My son was five years old at the time, and we both saw it.
 
 [00:06:23] Art Bell:  
-And you were a young mother of
+And you were a young mother of?
 
 [00:06:25] Caller 1 (Diane):  
-A young mother with two children
+A young mother with two children.
 
 [00:06:27] Art Bell:  
 Of how what age?
@@ -158,13 +158,13 @@ I sat in his room for quite a long time. My daughter was sleeping right in the n
 Did she stay in the room? I guess she did, huh?
 
 [00:10:05] Caller 1 (Diane):  
-She didn't. She didn't wake. She didn't wake up. But
+She didn't wake up. But-
 
 [00:10:08] Art Bell:  
 It's just as well.
 
 [00:10:09] Caller 1 (Diane):  
-Yeah, and it was so funny because I knew that that the whatever the thing was intended to harm my son.
+Yeah, and it was so funny because I knew that the- whatever the thing was intended to harm my son.
 
 [00:10:19] Art Bell:  
 Oh my God.
@@ -221,7 +221,7 @@ Mm-hmm.
 It was a cold Halloween night, and this particular area. There were very few streetlights in this neighborhood, and I'm driving around and I see this house and I hear the revelry and I realize you know that's where the party is.
 
 [00:12:13] Art Bell:  
-Party,
+There is the party.
 
 [00:12:14] Caller 2 (Mark):  
 Yeah. I find a place to park and I get out of my car, start walking towards this house, and there were no kids trick or treating. It was just a dark neighborhood, cold night.
@@ -242,10 +242,16 @@ Exactly.
 And anyway, I'm sorry. Continue.
 
 [00:12:41] Caller 2 (Mark):  
-Yeah, and this was even prior, I believe, to Spielberg's movie Close Encounters. Close Encounters, when they had that little warm and fuzzy guy showing up on Halloween. I'm walking towards his house and I see what appeared to be a guy. He had a big, giant, a big bald head. He had his back to me, and it looked like someone in a costume. And this was up in the Los Angeles area, and I thought, you know, somebody got a costume from Hollywood Studio, and a
+Yeah, and this was even prior, I believe, to Spielberg's movie.
+
+[00:12:47] Art Bell:  
+Close Encounters.
+
+[00:12:48] Caller 2 (Mark):  
+Close Encounters, when they had that little warm and fuzzy guy showing up on Halloween. I'm walking towards his house and I see what appeared to be a guy. He had a big, giant, a big bald head. He had his back to me, and it looked like someone in a costume. And this was up in the Los Angeles area, and I thought, you know, somebody got a costume from a Hollywood studio.
 
 [00:13:13] Art Bell:  
-Really good one.
+A really good one.
 
 [00:13:14] Caller 2 (Mark):  
 A really good one, exactly. And so I'm walking up to this guy, real quietly, silently. It's kind of the way I walk, and sort of in a way sneaking up on him. But I was going to walk up to him and say, you know, hey, high five. You know, it's pretty reputable costume,
@@ -263,19 +269,25 @@ Yes.
 And stared at me, made direct eye contact. At that point, I realized this guy wasn't in a costume; it was real. He. At that point, he smiled at me.
 
 [00:14:30] Art Bell:  
-Smiled at you.
+Smiled at you?
 
 [00:14:31] Caller 2 (Mark):  
-Smiled at me, and he had cone shaped teeth. Cone shaped. Conical shaped teeth. I noticed he had very long fingers.
+Smiled at me, and he had cone-shaped teeth.
+
+[00:14:34] Art Bell:  
+Conical-shaped.
+
+[00:14:35] Caller 2 (Mark):  
+Conical-shaped teeth. I noticed he had very long fingers.
 
 [00:14:39] Art Bell:  
 Yes.
 
 [00:14:41] Caller 2 (Mark):  
-And what's really strange is it seems like I downloaded some information from him. It just seemed that what I
+And what's really strange is it seems like I downloaded some information from him. It just seemed that what I was saying-
 
 [00:14:50] Art Bell:  
-Actually he uploaded information to you
+And actually he uploaded information to you.
 
 [00:14:54] Caller 2 (Mark):  
 Exactly. And what I felt was a number, a couple things. One, he was from the future. Two, he was a cannibal, cannibalistic.
@@ -287,10 +299,10 @@ Oh, that's the piece of information I'd be most concerned about.
 Yeah,
 
 [00:15:09] Art Bell:  
-Because he would have been looking at you like, you know,
+Because he would have been looking at you like, you know, a burger.
 
 [00:15:13] Caller 2 (Mark):  
-Yeah, a burger. Right. Exactly. And my hunch was that he was here for quote unquote fresh meat, and that he could.
+Yeah. Right. Exactly. And my hunch was that he was here for quote unquote fresh meat, and that he could.
 
 [00:15:20] Art Bell:  
 Oh man.
@@ -302,7 +314,7 @@ Yeah, yeah, and that he could actually, since he was a time traveler, this is ju
 Yes.
 
 [00:15:28] Caller 2 (Mark):  
-That he could come to Halloween every night. Essentially, he could keep coming back to Halloween. Anyway, what's really strange is that
+That he could come to Halloween every night. Essentially, he could keep coming back to Halloween. Anyway, what's really strange is that-
 
 [00:15:36] Art Bell:  
 Maybe he only had to feed once a year, and that was the day he chose because it was easy walking around.
@@ -347,10 +359,10 @@ How you doing, sir?
 I'm doing fine. How are you? Is a better question.
 
 [00:20:44] Jonathan Reed:  
-Pretty good. I'm out in the middle of Colorado in my jeep.
+Pretty good. I'm out in the middle of Colorado in my Jeep.
 
 [00:20:48] Art Bell:  
-In a jeep, huh?
+In a Jeep, huh?
 
 [00:20:49] Jonathan Reed:  
 Yeah.
@@ -362,13 +374,13 @@ Are you on the run?
 Well, I'm still following the shadows.
 
 [00:20:58] Art Bell:  
-Following the shadows.
+Following the shadows?
 
 [00:20:58] Jonathan Reed:  
-Should I say
+Should I say the shadows are following me?
 
 [00:20:59] Art Bell:  
-The shadows are going to ask. The shadows still follow you.
+I was going to ask, the shadows still follow you?
 
 [00:21:04] Jonathan Reed:  
 Yes, sir. It continues.
@@ -410,10 +422,10 @@ Wow.
 But people have definitely gotten on the bandwagon and are trying to do their best to get this information out.
 
 [00:22:33] Art Bell:  
-Well, you know, I mean, what comes next for you in life, Doctor? You don't have much of a present life because you're running. So, you
+Well, you know, I mean, what comes next for you in life, Doctor? You don't have much of a present life because you're running. So-
 
 [00:22:42] Jonathan Reed:  
-And me both.
+You and me both.
 
 [00:22:45] Art Bell:  
 That's true. I mean, what comes next for you? Where do you go from here?
@@ -422,13 +434,13 @@ That's true. I mean, what comes next for you? Where do you go from here?
 Well, actually, we have been sponsored by an independent, very, very tremendous gentleman to take this information to the next step to the world. We are planning a world conference where we are going to take my information with all of the supportive evidence that has been ascertained since I have given my information to other people. They have independently researched it to a conclusion of fact, where it absolutely, without dispute, can be looked at and seen for what it is. That in fact this event did happen. We're going to Japan. We're going to England. We're going to Australia. And all I can say is, God bless everyone.
 
 [00:23:40] Art Bell:  
-I know your book is out, and I want to thank you for the autograph copy.
+I know your book is out, and I want to thank you for the autographed copy.
 
 [00:23:44] Jonathan Reed:  
 The book is doing unbelievably well. We're getting thousands of supportive emails.
 
 [00:23:50] Art Bell:  
-And the title? The title of the book
+And the title? The title of the book?
 
 [00:23:52] Jonathan Reed:  
 Is Link: An Extraterrestrial Odyssey.
@@ -515,7 +527,7 @@ Hi, Art.
 Hello.
 
 [00:27:21] Caller 3:  
-Hi. Yes, I have a story to tell, and it kind of even goes in with the triangle thing. But my husband and I lived in a remote area in Utah, and we were coming back from town, and it was snowing pretty hard, and we had a big four by four truck, Ford truck, and we were heading towards the Kaibab, and it's real, real remote out there, and we decided to go and get some snow. It was about, I mean, some wood. It was about, I'd say, twelve thirty, you know, at night.
+Hi. Yes, I have a story to tell, and it kind of even goes in with the triangle thing. But my husband and I lived in a remote area in Utah, and we were coming back from town, and it was snowing pretty hard, and we had a big 4x4 truck, Ford truck, and we were heading towards the Kaibab, and it's real, real remote out there, and we decided to go and get some snow. It was about, I mean, some wood. It was about, I'd say, 12:30, you know, at night.
 
 [00:27:54] Art Bell:  
 Right.
@@ -530,7 +542,7 @@ Was, huh?
 Yes. And so we parked the truck, and all of a sudden it just started snowing harder. So we decided to wait a few minutes, and then we saw what appeared to be like snowmobiles coming towards us, and my husband Rick said, you know, what are these guys doing out here this late? And I go, I don't know. I go, is that a truck? And he said, no, it looks like snowmobiles, and they were heading straight at us. Next thing, we were asleep, and we next thing
 
 [00:28:46] Art Bell:  
-You were asleep.
+You were asleep?
 
 [00:28:47] Caller 3:  
 We were asleep, and you'd think we'd be, you know, alert after something like that because, you know, seeing these snowmobiles by this time it's one in the morning coming straight at us, you know.
@@ -539,7 +551,7 @@ We were asleep, and you'd think we'd be, you know, alert after something like th
 Not only would you be awake, but your adrenaline would be pumping.
 
 [00:29:01] Caller 3:  
-Exactly, exactly, and we had we have a gray wolf, and he was in the in between us in the front seats, and so anyways, we fell asleep, and next thing I know, my the wolf is growling, and it felt I had fallen asleep with my feet on the dashboard, and I was wearing cowboy boots, and it felt like somebody was putting a cigarette out on the bottom.
+Exactly, exactly, and we had we have a gray wolf, and he was in between us in the front seats, and so anyways, we fell asleep, and next thing I know, my the wolf is growling, and it felt I had fallen asleep with my feet on the dashboard, and I was wearing cowboy boots, and it felt like somebody was putting a cigarette out on the bottom of my foot.
 
 [00:29:24] Art Bell:  
 So you were both in the car.
@@ -635,7 +647,7 @@ And so by this time, I don't know, it's like three thirty in the morning. So we 
 All the while, these things are hovering above.
 
 [00:32:35] Caller 3:  
-Right next to us, they're within twenty feet of us.
+Right next to us, they're within 20 feet of us.
 
 [00:32:37] Art Bell:  
 Oh my!
@@ -656,7 +668,7 @@ On a real air show.
 They put exactly. They put on this air show, and I was even, you know, trying to communicate with them. I don't know if they, you know, I don't know, but they.
 
 [00:33:21] Art Bell:  
-Well, maybe you did. I mean, obviously, it has got to have occurred to you that during the time you were quote asleep, end quote, that something happened.
+Well, maybe you did. I mean, obviously, it has got to have occurred to you that during the time you were quote asleep, end quote, that something happened to you.
 
 [00:33:32] Caller 3:  
 Well, yeah, and my husband kept saying, "No, I wasn't asleep." I go, "Yes, you were asleep." You know, and then we looked at the clock and the truck, and sure enough, but.
@@ -701,22 +713,22 @@ Yeah, and then the newspaper got a hold of it, but I wouldn't do an interview. I
 Thank you for coming here. I mean, what did they? Is there a way to vocally describe what they looked like?
 
 [00:34:45] Caller 3:  
-Yeah, they were a sort of a flat kind of flat sort of you know metal and but flat
+Yeah, they were a sort of a flat kind of flat sort of, you know, metal and- but flat.
 
 [00:34:57] Art Bell:  
-Flat black they call it
+Flat black, they call it.
 
 [00:34:58] Caller 3:  
-Not black but dark gray flat color and they were very thin on the outer edges you know real saucer shaped and very aerodynamic and they had like on each side it was hard to tell because they would I don't know if they were spinning you know. Sometimes, but they would have like three. I could see on each side three lights. One was yellow, one was blue, and one was violet. And I can still sometimes I can look up in the sky and see those light those colors.
+Not black, but a dark gray, flat color. And they were very thin on the outer edges, you know, real saucer-shaped and very aerodynamic. And they had like on each side it was hard to tell because they would I don't know if they were spinning you know. Sometimes, but they would have like three. I could see on each side three lights. One was yellow, one was blue, and one was violet. And I can still sometimes I can look up in the sky and see those light those colors.
 
 [00:35:28] Art Bell:  
 What made you decide you were not going to do an interview?
 
 [00:35:34] Caller 3:  
-Because it's a small town, and my well, okay, when we left, okay, when everything was said and done, and we left, my husband said, "Don't tell anybody what we saw." And I said, "Rick, don't you ever forget what we saw?" I said because later on, we're going to try to find an explanation for everything we saw, and we're going to try to deny to ourselves that we saw that. But you know, and I know, what we saw, and so and we do. We've always kept that agreement, and we you know, we clearly know. I mean, there's no doubt in my mind what we saw. You know, it was too many hours we watched them, and so it wasn't long after that that we were at home, and I was going, I was carrying some laundry into the middle room, down the hallway, and I went to step in the middle room, and this electrical type, yeah, energy like it wasn't dark though, was like almost sparking off the roof, and I couldn't walk in the room, so I ran out to the garage where my husband was fiddling with the truck, and I said, Rick, come here, come here, you know, and so he comes in the house, and I said, walk in that middle room, and he goes, what? I said, just walk in there.
+Because it's a small town, and my husband- well, okay, when we left, okay, when everything was said and done, and we left, my husband said, "Don't tell anybody what we saw." And I said, "Rick, don't you ever forget what we saw?" I said because later on, we're going to try to find an explanation for everything we saw, and we're going to try to deny to ourselves that we saw that. But you know, and I know, what we saw, and so and we do. We've always kept that agreement, and we you know, we clearly know. I mean, there's no doubt in my mind what we saw. You know, it was too many hours we watched them, and so it wasn't long after that that we were at home, and I was going, I was carrying some laundry into the middle room, down the hallway, and I went to step in the middle room, and this electrical type, yeah, energy like it wasn't dark though, was like almost sparking off the roof, and I couldn't walk in the room, so I ran out to the garage where my husband was fiddling with the truck, and I said, Rick, come here, come here, you know, and so he comes in the house, and I said, walk in that middle room, and he goes, what? I said, just walk in there.
 
 [00:36:39] Art Bell:  
-You send him in there.
+You sent him in there.
 
 [00:36:40] Caller 3:  
 Yeah, I told him walk in there.
@@ -731,7 +743,13 @@ And because I wanted to see if he could walk in there, because I couldn't. Whate
 Hey Rick, there's something evil in there.
 
 [00:36:48] Caller 3:  
-No, it wasn't evil. Just the room. It wasn't evil. I mean, I didn't feel anything evil. It was just a real energy. Couldn't walk. So he went to walk in the room and fell right down on his knees because it pushed him back out.
+No, it wasn't evil.
+
+[00:36:49] Art Bell:  
+It was just the room.
+
+[00:36:50] Caller 3:  
+It wasn't evil. I mean, I didn't feel anything evil. It was just a real energy. Couldn't walk. So he went to walk in the room and fell right down on his knees because it pushed him back out.
 
 [00:37:00] Art Bell:  
 Great.
@@ -746,13 +764,13 @@ Well, then it's not over.
 I hope not.
 
 [00:37:07] Art Bell:  
-You hope not.
+You hope not?
 
 [00:37:08] Caller 3:  
 I hope not. See, I'd always wanted to experience that. My husband thought I was crazy.
 
 [00:37:12] Art Bell:  
-Well, listen. To some degree, I join them. You should be very careful what you wish for. I mean, you have no idea what was done to you for 45 minutes or an hour.
+Well, listen. To some degree, I join him. You should be very careful what you wish for. I mean, you have no idea what was done to you for 45 minutes or an hour.
 
 [00:37:22] Caller 3:  
 It was done. It was done, and I'm still okay. You know, I.
@@ -782,13 +800,13 @@ Oh, there you are.
 What?
 
 [00:37:45] Art Bell:  
-A gouge in the back of your.
+A gouge in the back of your calf?
 
 [00:37:46] Caller 3:  
-It looked like a little, like
+It looked like a little, like-
 
 [00:37:49] Art Bell:  
-Scoop mark.
+Scoop mark?
 
 [00:37:49] Caller 3:  
 Yeah, exactly. But it was like in the back of my, you know, calf. What can they do there?
@@ -815,7 +833,7 @@ Okay, thank you.
 You take care and thank you very very much for the story. Well, on this program you do get what you wish for. Thank you for the interesting, no, fascinating, riveting hour. What would you have done in her shoes, so to speak? All right, coming up after the break is Kathleen Keating, who was a close confidant of Father Malachi Martin. Her book, The Final Warning, and more in the works. Up next.
 
 [00:41:17] Art Bell:  
-And I warn you that what you're about to hear really may scare the hell out of you. Kathleen Keating is a confidant was of the late Father Malachi Martin. She has a book called The Final Warning, and I guess you'll find out what that is here in a moment. You may have not caught her the first time around. She's got a lot of other works underway. An action thriller, Cat's Cradle. The Final Warning actually is your survival guide to the new millennium. I wonder if survival is a key word. Could be Torn Sky, an end time thriller, which we've got to ask about, and she's at work on yet other projects: one book, a screenplay, actually called The Gates of Hell, as well as a sequel to Cat's Cradle. So, this is one busy lady, and what you're about here-and certainly in part-is going to be pretty scary stuff. So, if The Exorcist scared you, and that movie scared me as no other ever has since, even the drooly, drooly-mouthed monsters on Alien, which was pretty bad, The Exorcist did to me as no other movie has ever done it to me, and I still don't know why. I'm not even a Catholic, but it did a job on me, and I'm sure a lot of the rest of you. I've got to get a good copy of The Exorcist too. I don't think I have a good copy of it, and I have almost every movie you could imagine, but that's one I think that I need to replace. Anyway, coming up in a moment is Kathleen Keating. Prepare yourself. More ways than one. Here from Ainsworth, Nebraska, out in the middle of the country, is Kathleen Keating. Kathleen, welcome back to the program.
+And I warn you that what you're about to hear really may scare the hell out of you. Kathleen Keating is a confidant was of the late Father Malachi Martin. She has a book called The Final Warning, and I guess you'll find out what that is here in a moment. You may have not caught her the first time around. She's got a lot of other works underway. An action thriller, Cat's Cradle. The Final Warning actually is your survival guide to the new millennium. I wonder if survival is a key word. Could be. Torn Sky, an end time thriller, which we've got to ask about, and she's at work on yet other projects: one book, a screenplay, actually called The Gates of Hell, as well as a sequel to Cat's Cradle. So, this is one busy lady, and what you're about to hear, and certainly in part, is going to be pretty scary stuff. So, if The Exorcist scared you, and that movie scared me as no other ever has since, even the drooly, drooly-mouthed monsters on Alien, which was pretty bad, The Exorcist did it to me as no other movie has ever done it to me, and I still don't know why. I'm not even a Catholic, but it did a job on me, and I'm sure a lot of the rest of you. I've got to get a good copy of The Exorcist too. I don't think I have a good copy of it, and I have almost every movie you could imagine, but that's one I think that I need to replace. Anyway, coming up in a moment is Kathleen Keating. Prepare yourself. More ways than one. Here from Ainsworth, Nebraska, out in the middle of the country, is Kathleen Keating. Kathleen, welcome back to the program.
 
 [00:43:22] Kathleen Keating:  
 Well, thanks, Art. How are you doing tonight?
@@ -896,10 +914,10 @@ Yes, I have no doubt.
 How do you know that? Is it just a knowing or?
 
 [00:46:56] Kathleen Keating:  
-No, well, it's both. But let me just say that I was doing some research on this person when several hundred visionaries have mentioned this man. And so, like a fool and an investigative journalist wanting to know the whole story, I started to do a lot of research, and I actually talked to some of his people, which I think was a very big mistake because it wasn't long after that phone conversation
+No, well, it's both. But let me just say that I was doing some research on this person when several hundred visionaries have mentioned this man. And so, like a fool and an investigative journalist wanting to know the whole story, I started to do a lot of research, and I actually talked to some of his people, which I think was a very big mistake because it wasn't long after that phone conversation-
 
 [00:47:23] Art Bell:  
-That you got contacted
+That you got contacted?
 
 [00:47:25] Kathleen Keating:  
 That I was contacted, and that's something that I praise God that the state of my soul at that time was such that he couldn't come in the house.
@@ -908,7 +926,7 @@ That I was contacted, and that's something that I praise God that the state of m
 Briefly tell it again.
 
 [00:47:37] Kathleen Keating:  
-Okay, well, it was early in the morning, and I had to get my dog out, and she's very early type dog, so you have to get her out. And I walked her out to the backyard, and opened the back door, and down the stairs she went, and immediately we both saw this man standing in the backyard, and out in this country, most people wear cowboy boots and a cowboy hat and jeans, and here's this guy in what looked like a three thousand dollar Armani suit, but not a tie or anything. He had like a turtleneck on, and his hair was tied back, and he was swarthy looking, good looking, very slick hair. You know, I won't say greasy, but it looked really slick.
+Okay, well, it was early in the morning, and I had to get my dog out, and she's a very early type dog, so you have to get her out. And I walked her out to the backyard, and opened the back door, and down the stairs she went, and immediately we both saw this man standing in the backyard, and out in this country, most people wear cowboy boots and a cowboy hat and jeans, and here's this guy in what looked like a $3,000 Armani suit, but not a tie or anything. He had like a turtleneck on, and his hair was tied back, and he was swarthy looking, good looking, very slick hair. You know, I won't say greasy, but it looked really slick.
 
 [00:48:20] Art Bell:  
 Do you ever see The Devil's Advocate?
@@ -941,7 +959,7 @@ And so there he was, and what did he say to you?
 He said hi, and it was like, oh, I mean, my gosh! First of all, I was standing there in my pajamas, which weren't the best in the world anyway.
 
 [00:48:58] Art Bell:  
-You should probably said, no, I'm not.
+You should have probably said, "No, I'm not."
 
 [00:49:00] Kathleen Keating:  
 Yeah, no, I'm not. I wish I were because that would explain this.
@@ -959,10 +977,10 @@ Couldn't move.
 She couldn't bark, and this dog lives to bark.
 
 [00:49:22] Art Bell:  
-And
+And?
 
 [00:49:23] Kathleen Keating:  
-She could not move. She could not move, and he started walking back and forth, looking at me. And I got behind the door a little bit, and somewhat looked at him, but I didn't want to meet his eyes because I've been warned about that. He's so charismatic; he'll pull you in into his power, into his realm.
+She could not move. She could not move, and he started walking back and forth, looking at me. And I got behind the door a little bit, and somewhat looked at him, but I didn't want to meet his eyes because I've been warned about that. He's so charismatic; he'll pull you into his power, into his realm.
 
 [00:49:42] Art Bell:  
 Sure.
@@ -977,7 +995,7 @@ How did you interpret that encounter? There was a message there for you, obvious
 There was. I started working on the Torn Sky project during that time, and basically what that is is the screenplay to the Final Warning, and it involves the end times and the warning that God's going to give us, and the good and evil as they square off against one another in the end days, and.
 
 [00:50:54] Art Bell:  
-That that ought to be some battle.
+That ought to be some battle.
 
 [00:50:56] Kathleen Keating:  
 Yeah, and there're going to be two major battles, but we can get into that later. But it's going to be huge. And of course, this man plays a pertinent role in the rest of our time. And I had talked to somebody, a visionary, who was helping me a lot with the research. And I spoke with Father Martin about it. And I mentioned who it was, and I was told by the visionary that another woman in England had had the same occurrence, except he knocked on her door and spoke to her more at length.
@@ -1025,10 +1043,10 @@ And you're right about the fax machine.
 Oh yeah. I mean, you know, you deal with him long enough, you know that's you don't send stuff like that. And that's true with anybody that's really handling this sort of information. You've got to be very, very cautious. And that would include emails to Father Malachi on anything specific.
 
 [00:53:51] Art Bell:  
-Does the other side have ways of monitoring? I mean, even our own government with Echelon monitors email and
+Does the other side have ways of monitoring? I mean, even our own government with Echelon monitors email and channels.
 
 [00:54:00] Kathleen Keating:  
-Internet's a big playground for the demonic forces. They use it quite extensively. I know as a fact that they have targeted television this year in order to get into your homes. And if you've noticed, a lot of people have written these things. Boy, people are getting more irritable lately.
+Sure. The Internet's a big playground for the demonic forces. They use it quite extensively. I know as a fact that they have targeted television this year in order to get into your homes. And if you've noticed, a lot of people have written me saying, "Boy, people are getting more irritable lately."
 
 [00:54:20] Art Bell:  
 Yes.
@@ -1043,10 +1061,10 @@ So in other words, it's using every available medium, including television, the 
 Basically, the electronics, whatever music, definitely in the music. I know they've targeted children in the past, and we've seen what kids are doing to each other now. But you know, you find yourself out of control with the people you love, and we found so out that the same thing at this house that we find if we turn off the TV, we're a lot more easy to get along with.
 
 [00:55:02] Art Bell:  
-I yeah, I think you're absolutely right. I watch almost no regular television, a little bit of it, hardly anything, and beyond that, I do watch motion pictures. I love those. But you're probably right about TV. Do you think it is in the direct message or it's more subtle what's coming to us through television?
+I yeah, I think you're absolutely right. I watch almost no regular television, a little bit of it, hardly anything, and beyond that, I do watch motion pictures. I love those. But you're probably right about TV. Do you think it is in the direct message or it's more subtle what's coming to us through television, for example?
 
 [00:55:25] Kathleen Keating:  
-For example, it's subtle. I wouldn't go as far as saying they're subliminals, but they could be. But I think what we're seeing- I mean, you're seeing things in prime-time TV that no child should be seeing at all. It's completely sexually explicit. It's going too far. The morality of television has just really, really deteriorated to the point that it's kind of scary to even let your child in the room when the.
+It's subtle. I wouldn't go as far as saying they're subliminals, but they could be. But I think what we're seeing- I mean, you're seeing things in prime-time TV that no child should be seeing at all. It's completely sexually explicit. It's going too far. The morality of television has just really, really deteriorated to the point that it's kind of scary to even let your child in the room when the TV-
 
 [00:55:49] Art Bell:  
 Well, you know, they decided that violence was not good.
@@ -1103,7 +1121,7 @@ Speaking of getting in trouble, Father Malachi Martin got in a lot of trouble fo
 Yes.
 
 [00:57:54] Art Bell:  
-And I mean a lot of trouble. Do you believe what he said is the truth? That there is there's evil within the walls of the Vatican itself.
+And I mean a lot of trouble. Do you believe what he said is the truth? That there's evil within the walls of the Vatican itself.
 
 [00:58:07] Kathleen Keating:  
 I believe it. I believe that Father Martin was totally honest when he was talking about it. Pope Paul VI mentioned the smoke of Satan had entered the Vatican, and that just sends chills down your back. But then again, Fatima had predicted that that was what was going to happen, and Father Martin wrote about it, trying to get the truth out because that's so important in these final days.
@@ -1139,7 +1157,7 @@ It starts with basically that everybody is feeling something coming. It looks at
 Well, we've already got a situation where almost everybody feels something big is virtually on the horizon now.
 
 [01:04:04] Kathleen Keating:  
-Right. Well, that that is God has our number and He's getting ready to dial.
+Right. Well, that is, God has our number and He's getting ready to dial.
 
 [01:04:09] Art Bell:  
 Got it.
@@ -1208,10 +1226,10 @@ Lust in his heart.
 Well, you know, and I guess everybody has been in that particular situation, you know, growing up or whatever.
 
 [01:07:53] Art Bell:  
-Listen, I've lusted in my heart enough times so that you know, if lust in your heart means, boy, I'd like to go to bed with that woman. Boy, I'd like to be in bed with that woman. However you want to put it, then I got a big bill, and I think a lot of us do. I mean, sure, but
+Listen, I've lusted in my heart enough times so that you know, if lust in your heart means, boy, I'd like to go to bed with that woman. Boy, I'd like to be in bed with that woman. However you want to put it, then I got a big bill, and I think a lot of us do. I mean-
 
 [01:08:14] Kathleen Keating:  
-Let me ask you something. Did you want to take her to bed because of the way she was dressed, or because of what she was doing? Because she's going to be accountable for causing you to sin. We don't think about that. We think about that. Oh, everybody has their own problems, but what we do interacts with everything else that everybody else does.
+Sure. But let me ask you something. Did you want to take her to bed because of the way she was dressed, or because of what she was doing? Because she's going to be accountable for causing you to sin. We don't think about that. We think about that. Oh, everybody has their own problems, but what we do interacts with everything else that everybody else does.
 
 [01:08:35] Art Bell:  
 So, she's as accountable for causing these,
@@ -1244,7 +1262,7 @@ Sure.
 Yeah. I think that has something to do with it. I think our souls are intrinsically attuned to the Lord, and I think that when we start getting a little older, we start to realize, you know, maybe lust isn't such a good thing.
 
 [01:10:37] Art Bell:  
-I have good memories of it, though.
+I have good memories of it, though, Kathleen.
 
 [01:10:38] Kathleen Keating:  
 Don't we all?
@@ -1280,7 +1298,7 @@ I know that's a fear of most every government agency that deals with that kind o
 Right.
 
 [01:12:13] Art Bell:  
-And they ought to be. Is that does that fit the description of what you're talking about?
+And they ought to be. Is that- does that fit the description of what you're talking about?
 
 [01:12:18] Kathleen Keating:  
 It does, and that's only a small piece. If you can imagine that, you know, it goes beyond the contrails that we're seeing in the sky that don't dissipate. It goes beyond just perhaps some sort of chemical agent being released in St. Louis or wherever. It's more than that. It's the whole world on the verge of madness. Because we're going to see practically most of humanity tip over into insanity. Without God, you don't stand a chance. You can't be grounded enough. And this warning that's coming is going to allow each of us to see how we look to God and how what we have done, and if we died right at that moment, would we go to heaven, purgatory, or hell? And that's eight days of an unending problems. The warning itself is a small period of time, perhaps only a few minutes. But if you experience your sins the way God sees you, and you feel the intensity of heat that you would feel if you were in hell, that five minutes of time is going to seem like an eternity.
@@ -1355,7 +1373,7 @@ Well, that's an advancement, isn't it? I guess.
 I well, I don't know an advancement. I guess it is. What is your feeling about hell? Is it a real place like that? Is it a place of torture and fire and?
 
 [01:17:12] Kathleen Keating:  
-It is. It is a place that is located actually in the center of the earth. This has been told to visionaries since Christ time.
+It is. It is a place that is located actually in the center of the earth. This has been told to visionaries since Christ's time.
 
 [01:17:21] Art Bell:  
 Physically in the center of our earth.
@@ -1370,7 +1388,7 @@ What is limbo?
 Well, that's like the place where before Jesus was born, we're taught that the souls died and went to limbo to be held until he was crucified on the cross, and then he set the souls free. So it's like a holding area. It's neither bad nor terribly good. It's just a place to be.
 
 [01:17:50] Art Bell:  
-And purgatory, by comparison.
+And purgatory, by comparison?
 
 [01:17:52] Kathleen Keating:  
 Purgatory is lower towards hell. There are thirteen levels of purgatory. The thirteenth level being the closest to hell, therefore giving a little more punishment, quite a lot more punishment than the first or second or third level of purgatory. And this is because we need to be purified, because we sin, and even though Jesus died for our sins, our soul maintains like that nasty ring around the collar that you can't get out, and that's where you go for the last bleaching process.
@@ -1385,7 +1403,7 @@ Yes, absolutely. Now you can't pray for yourself when you're there, but other pe
 Sure.
 
 [01:18:53] Kathleen Keating:  
-Refining those last few points of his soul, and you can you work your way up. I mean, if you start at 13 and you go up to seven or whatever, and each level are depends on the kinds of sins you committed. I mean, if you had a problem with like women wearing too many rings or too many fancy things, and they had a real attachment to that to the point that it bankrupted the husband or the father or whatever.
+Refining those last few points of his soul, and you can- you work your way up. I mean, if you start at 13 and you go up to 7 or whatever, and each level are depends on the kinds of sins you committed. I mean, if you had a problem with like women wearing too many rings or too many fancy things, and they had a real attachment to that to the point that it bankrupted the husband or the father or whatever.
 
 [01:19:20] Art Bell:  
 Yes.
@@ -1424,16 +1442,16 @@ Oh.
 You are down there. You are trapped in whatever room with whatever device and whatever punishment that you get for eternity.
 
 [01:20:42] Art Bell:  
-Room, device.
+Room, device?
 
 [01:20:43] Kathleen Keating:  
 Yes.
 
 [01:20:46] Art Bell:  
-What do you mean room device? A device.
+What do you mean, room, device? A device?
 
 [01:20:48] Kathleen Keating:  
-Although they don't have their bodies with them, the souls take on a human body type form. It looks just like you or me, the soul, and that particular soul feels pain the way we do on Earth. So just because you don't have your body doesn't mean it's terribly not terribly hot or terribly cold, or that you don't have to perform some lewd act for the devil for his enjoyment
+Although they don't have their bodies with them, the souls take on a human body type form. It looks just like you or me, the soul, and that particular soul feels pain the way we do on Earth. So just because you don't have your body doesn't mean it's terribly not terribly hot or terribly cold, or that you don't have to perform some lewd act for the devil for his enjoyment-
 
 [01:21:12] Art Bell:  
 Or terribly painful.
@@ -1496,7 +1514,7 @@ Yeah, and a lot more than that.
 Yeah.
 
 [01:24:49] Kathleen Keating:  
-You know, it's one thing to die; it's another thing to live with the guy for the for eternity.
+You know, it's one thing to die; it's another thing to live with the guy for eternity.
 
 [01:24:53] Art Bell:  
 Now, the next fax that came along might be an interesting one to read, Kathleen. It simply says, "Art, please. Why should we believe this woman, you, Kathleen, knows anything about the third secret of Fatima? If she knows, why will she not tell us?"
@@ -1517,7 +1535,7 @@ If they are delusions, yes.
 Yes. What we see in our disposable society are these people ending up on the streets, subsisting because they're having these visions or these delusions. And I think perhaps we're going to come to the conclusion very soon that maybe these poor people that are suffering are they actually seeing what's there that we are going to see when the veil is lifted soon? I mean, that's food for thought. Are they really delusional, or do they have the ability to see beyond what we cannot see?
 
 [01:26:14] Art Bell:  
-I don't know, and I was I can't judge. One more, please ask Kathleen about the church's belief that the Earth is only six thousand years old. Exactly, how do the dinosaurs fit into that? Also, when did the demons start using spacecraft? Is this a twentieth-century phenomena, or did they develop flight long before us, mere humans?
+I don't know, and I was I can't judge. One more, please ask Kathleen about the church's belief that the Earth is only 6,000 years old. Exactly, how do the dinosaurs fit into that? Also, when did the demons start using spacecraft? Is this a 20th-century phenomena, or did they develop flight long before us, mere humans?
 
 [01:26:39] Kathleen Keating:  
 Oh, sure. I think that you can see that evidenced in the Bible with references, and I think that you've even seen paintings. I know I have of religious paintings that show craft in the sky. I think they've been with us from the beginning.
@@ -1526,7 +1544,7 @@ Oh, sure. I think that you can see that evidenced in the Bible with references, 
 That's a fact.
 
 [01:26:56] Kathleen Keating:  
-That is, and history as far as the six thousand years goes. That's the civilization of man with souls. That's like Earth history. But the dinosaurs were here. The Earth was formed hundreds of thousands of years ago.
+That is, and history as far as the 6,000 years goes. That's the civilization of man with souls. That's like Earth history. But the dinosaurs were here. The Earth was formed hundreds of thousands of years ago.
 
 [01:27:11] Art Bell:  
 Father Martin was absolutely certain that three days of darkness were coming soon.
@@ -1547,7 +1565,7 @@ A quarter of the population.
 Yeah, if we all make it out of there, then we can worry about getting to the three days of darkness. But I think we have to be prepared for that first part of what Malachi would call the triple correction.
 
 [01:28:04] Art Bell:  
-Okay, but
+Okay, but-
 
 [01:28:04] Kathleen Keating:  
 Now what do we do to prepare for the three days or the warning?
@@ -1556,7 +1574,7 @@ Now what do we do to prepare for the three days or the warning?
 That's right.
 
 [01:28:08] Kathleen Keating:  
-Wear your get scapulars and wear them. Scapulars are something that heaven has given us for protection. You have to be spiritually prepared for what's coming. There have been stories about people that have worn scapulars that the promise of heaven is that you will not go to hell if you wear that scapular, and that's a very comforting thought, especially with what's coming.
+Wear your- get scapulars and wear them. Scapulars are something that heaven has given us for protection. You have to be spiritually prepared for what's coming. There have been stories about people that have worn scapulars that the promise of heaven is that you will not go to hell if you wear that scapular, and that's a very comforting thought, especially with what's coming.
 
 [01:28:34] Art Bell:  
 Is this a time in which you would remain inside, in which you would?
@@ -1604,7 +1622,7 @@ Camps are waiting for you now. Yes, it will be horrible if you live that long. I
 So for some, then, the world as they know it may not end.
 
 [01:31:13] Kathleen Keating:  
-Well, I go out on a limb and say, with due certainty, that the world as anybody knows it will not be the same. Even for the people that that will be embracing the aliens, nothing you know of will be the same after the warning, and that is a very scary notion because we are grounded in our everyday lives. We come home, we flick on the TV, we eat dinner. You know, you do laundry, you live from one moment to the next. You make love.
+Well, I go out on a limb and say, with due certainty, that the world as anybody knows it will not be the same. Even for the people that will be embracing the aliens, nothing you know of will be the same after the warning, and that is a very scary notion because we are grounded in our everyday lives. We come home, we flick on the TV, we eat dinner. You know, you do laundry, you live from one moment to the next. You make love.
 
 [01:31:39] Art Bell:  
 That's right.
@@ -1616,7 +1634,7 @@ But it's not going to be that way after the warning.
 Kathleen, if I were to tell you that in recent days I've had a lot of email and faxes from people who've been saying they see a red sky. What would you say?
 
 [01:32:00] Kathleen Keating:  
-I say this is the sign of the times. I think that's just another clue that we are approaching an interesting situation. A lot of people saw beautiful sunsets or red skies right before World War Two,
+I say this is the sign of the times. I think that's just another clue that we are approaching an interesting situation. A lot of people saw beautiful sunsets or red skies right before World War II.
 
 [01:32:15] Art Bell:  
 I haven't mentioned this to anybody on the air, but I've been getting from separate sources a lot of people who have been seeing a reddened sky, a red sky behind clouds, or just plain red sky. Now we are having aurora from time to time, and maybe that accounts for some of it. I have no idea, but I thought I would drop that on you just because I've been getting the faxes.
@@ -1634,7 +1652,7 @@ As much as I want to know, which doesn't really answer your question. I know eno
 Why have the popes who have known this secret been unwilling to reveal it?
 
 [01:33:32] Kathleen Keating:  
-That's been the great debate. John the twenty-third, Pope John the twenty-third, was supposed to have revealed it by 1960. And Father Martin mentioned in his book, The Keys of This Blood, that perhaps the reason that he didn't was that it would have given Russia a strategic advantage towards the end of the world as we know it. They have a goal, and their goal is world domination, but it's going to start with the Vatican. And he was very clear, Father Martin, that this was part of the reason. I think a lot of the other reason was the fact that Satan was going to enter the Vatican, and if they had told Catholics perhaps in 1955, 1960, they thought people would lose their faith and just give up. So that was part of the reason.
+That's been the great debate. John XXIII, Pope John XXIII, was supposed to have revealed it by 1960. And Father Martin mentioned in his book, The Keys of This Blood, that perhaps the reason that he didn't was that it would have given Russia a strategic advantage towards the end of the world as we know it. They have a goal, and their goal is world domination, but it's going to start with the Vatican. And he was very clear, Father Martin, that this was part of the reason. I think a lot of the other reason was the fact that Satan was going to enter the Vatican, and if they had told Catholics perhaps in 1955, 1960, they thought people would lose their faith and just give up. So that was part of the reason.
 
 [01:34:24] Art Bell:  
 How do you view the reports that the Pope may consecrate Russia this year?
@@ -1658,7 +1676,7 @@ That depends on us. I told you privately, and I could tell your listeners that H
 Boy, that's almost too heavy for me to imagine that heaven would notice anything I would do.
 
 [01:36:51] Kathleen Keating:  
-Oh, I wouldn't say so. I think you've played a very pivotal role, certainly with Father Martin, in getting these things out to people and letting people know that there is the dark side, that it will reach and touch into your lives any chance it gets.
+Oh, I wouldn't say so, Art. I think you've played a very pivotal role, certainly with Father Martin, in getting these things out to people and letting people know that there is the dark side, that it will reach and touch into your lives any chance it gets.
 
 [01:37:04] Art Bell:  
 You're working. Speaking of the dark side, one of your latest works is a screenplay called The Gates of Hell.
@@ -1718,7 +1736,7 @@ Yeah. The writing's on the wall, or in the sky, or wherever it is now, we can se
 So, the death of this pope and the next pope, with what you said, people are going to have terrible trepidation at that process.
 
 [01:38:59] Kathleen Keating:  
-Well, they are. I mean, some people think that maybe it would be a good pope that would follow John Paul, but we have to look at the fact that he may be declared dead and not legally dead, so that this agenda can be carried forth. Because everybody
+Well, they are. I mean, some people think that maybe it would be a good pope that would follow John Paul, but we have to look at the fact that he may be declared dead and not legally dead, so that this agenda can be carried forth. Because everybody-
 
 [01:39:14] Art Bell:  
 Now that does sound like evil. You're saying that he would go into some sort of coma or some truly infirm more than now.
@@ -1745,7 +1763,7 @@ So then, you're really suggesting that there is evil all about him, all around h
 Yes.
 
 [01:40:02] Art Bell:  
-And does he is he aware of this?
+And does he- is he aware of this?
 
 [01:40:04] Kathleen Keating:  
 Yes, and that's very tough because, can you imagine being have a mind like that with a body that won't cooperate?
@@ -1790,7 +1808,7 @@ Both. But I would say that if you can do all the physical planning in the world,
 Yes.
 
 [01:41:31] Kathleen Keating:  
-But it won't do you lick a good unless you're spiritually prepared for this.
+But it won't do you a lick of good unless you're spiritually prepared for this.
 
 [01:41:38] Art Bell:  
 How do you do that? How do you get spiritually prepared for it?
@@ -1820,13 +1838,13 @@ Well, to tell you how serious a lot of people are about this, somebody just sent
 Okay.
 
 [01:46:19] Art Bell:  
-And we'll see how you do with it. All right.
+And we'll see how you do with it. All right?
 
 [01:46:20] Kathleen Keating:  
 All right.
 
 [01:46:22] Art Bell:  
-All right. With all due respect to Kathleen and her obvious sincere faith, I'd like to know what kind of allegedly all-knowing and all-loving God could visit such horror and suffering upon His children. It seems to me that using the analogy of a parent-child model, such a parent would be charged with neglect, if not outright abuse. I've heard the arguments, all of them involving free will, original sin, but a truly all-loving God that is also all-knowing would surely not rig the game so as to set most of us up to fail. Anyway, it would appear that God has a very insecure ego if He's that pissed off over the specifics of how we see Him.
+All right. "With all due respect to Kathleen and her obvious sincere faith, I'd like to know what kind of allegedly all-knowing and all-loving God could visit such horror and suffering upon His children. It seems to me that using the analogy of a parent-child model, such a parent would be charged with neglect, if not outright abuse. I've heard the arguments, all of them involving free will, original sin, but a truly all-loving God that is also all-knowing would surely not rig the game so as to set most of us up to fail. Anyway, it would appear that God has a very insecure ego if He's that pissed off over the specifics of how we see Him."
 
 [01:47:09] Kathleen Keating:  
 Is that it?
@@ -1886,7 +1904,7 @@ All right.
 I just have more of a comment, but I just wonder what really Kathleen is. What her point of all this, like saying all this, is it? It seems like guests like this, all they do is they're pushing their books and nothing else. I mean, is she really doing any good by scaring the hell out of everybody like this?
 
 [01:49:30] Kathleen Keating:  
-I don't know if I'm doing any good by doing this. I feel I have a responsibility to get this information out. I don't want that on my soul or my conscience that I didn't tell the world what was going on, and to give them a chance. I've seen people they've written me coming back to the God and going to church and rediscovering what life is all about. So I don't know if that's good or bad. I do know that that God wants everybody to know that this is going to happen.
+I don't know if I'm doing any good by doing this. I feel I have a responsibility to get this information out. I don't want that on my soul or my conscience that I didn't tell the world what was going on, and to give them a chance. I've seen people they've written me coming back to the God and going to church and rediscovering what life is all about. So I don't know if that's good or bad. I do know that God wants everybody to know that this is going to happen.
 
 [01:49:57] Caller 4 (John):  
 Okay, fair enough.
@@ -1925,7 +1943,7 @@ No, and I think it'd be. Why rush it? You know.
 And that would do it. That would open the doors, so to speak.
 
 [01:52:09] Kathleen Keating:  
-It could. I don't think anybody's going to get there. I think that the. I think that they have security, but it'd be a marvelous try, wouldn't it? Maybe Richard ought to get a ship and go down instead of out into space.
+It could. I don't think anybody's going to get there. I think that they have security up, but it'd be a marvelous try, wouldn't it? Maybe Richard ought to get a ship and go down instead of out into space.
 
 [01:52:20] Art Bell:  
 That's been suggested to him, anyway.
@@ -1979,7 +1997,7 @@ It is absolutely, especially at baptism.
 But that's not a clean slate. Not if the sins of the father or the grandfather are being visited.
 
 [01:54:29] Kathleen Keating:  
-I'm not so sure about the accuracy of that. I think what we have is that the parents just overwhelm that pure soul with their sins and their addictions, and I think that that the soul gets bruised. I don't necessarily agree that it's a generational thing. I think you see it, and I think that the curse is heavy and the baggage that comes along with each generation can be really staggering. I don't think that's something God wants for us, and I really don't think that that suffering is of God. I think that's something else.
+I'm not so sure about the accuracy of that. I think what we have is that the parents just overwhelm that pure soul with their sins and their addictions, and I think that the soul gets bruised. I don't necessarily agree that it's a generational thing. I think you see it, and I think that the curse is heavy and the baggage that comes along with each generation can be really staggering. I don't think that's something God wants for us, and I really don't think that that suffering is of God. I think that's something else.
 
 [01:55:00] Art Bell:  
 All right, caller.
@@ -2003,7 +2021,7 @@ Just gone.
 Just gone. You're going to see people during the warning be raptured and just come up missing, but you're going to see the bulk of people going at the miracle. Now, the miracle to answer the gentleman's question is just about pre-tribulation. Things are going to start getting really, really ugly after the miracle. So I think it's pre-trib the way he would define it as a Protestant.
 
 [01:56:29] Art Bell:  
-When you say really ugly, Earth changes worse.
+When you say really ugly, Earth changes worse?
 
 [01:56:35] Kathleen Keating:  
 Nuclear war.
@@ -2036,7 +2054,7 @@ I reached a point where I did. I felt that it was over. It didn't matter what yo
 All right, east of the Rockies, you're on the air with Kathleen Keating. Hi. Hello.
 
 [01:58:42] Caller 6 (Mike):  
-Hello. Hi. I just want to make a. My name is Mike. I'm from Chicago.
+Hello. Hi. I just want to make a- My name is Mike. I'm from Chicago.
 
 [01:58:47] Art Bell:  
 All right, Mike.
@@ -2063,10 +2081,10 @@ Well, how many major churches that you know of, caller? Well, wait a minute. Let
 Point well taken.
 
 [02:00:06] Art Bell:  
-Well, yeah, yeah.
+Well, yeah.
 
 [02:00:08] Caller 6 (Mike):  
-There's not off the bat, I can't think of any.
+Yeah, there's not- off the bat, I can't think of any.
 
 [02:00:13] Art Bell:  
 Yeah, me either.
@@ -2075,7 +2093,7 @@ Yeah, me either.
 I mean, it just seems that, like, I don't know, almost like they put themselves above everybody else.
 
 [02:00:26] Art Bell:  
-Well, again, circling back, most religions do that. But I repeat, I don't know of any other major church that claims that the highest levels they are surrounded by evil in the way that Kathleen and then, of course, the late Father Malachi Martin has said. West of the Rockies, You're on the air with Kathleen Keating. Hi.
+Well, again, circling back, most religions do that. But I repeat, I don't know of any other major church that claims that the highest levels they are surrounded by evil in the way that Kathleen and then, of course, the late Father Malachi Martin has said. West of the Rockies, you're on the air with Kathleen Keating. Hi.
 
 [02:00:48] Caller 7 (James):  
 Hey, hello.
@@ -2102,7 +2120,7 @@ Hi, my name's James. Can you tell me? Can I tell you briefly about my certain ex
 Sure.
 
 [02:01:09] Caller 7 (James):  
-Tell me if I'm being delusional or.
+Tell me if I'm being delusional or-
 
 [02:01:11] Kathleen Keating:  
 Sure.
@@ -2114,7 +2132,7 @@ I've been looking for an answer for several years, or an explanation, or guidanc
 All right, we are so short on time, Kathleen. Let me translate that. I think I heard clearly what he was saying. What's happened to him in his life? How is a person to know the difference between delusion and a real message, a real prophecy, a real knowing? How is a person to know the difference?
 
 [02:03:02] Kathleen Keating:  
-Not many people are dream of seeing the Blessed Mother or God. They may want to, but they don't always see them. And I think that that is something you listen to, but you have to test the spirits to make sure that that is indeed a holy vision and not a delusion or something put there by the devil.
+Not many people dream of seeing the Blessed Mother or God. They may want to, but they don't always see them. And I think that that is something you listen to, but you have to test the spirits to make sure that that is indeed a holy vision and not a delusion or something put there by the devil.
 
 [02:03:20] Art Bell:  
 I've never had anything of that sort. I've had a lot of dreams, but never one of a message from God or about God, for that matter.
@@ -2123,7 +2141,7 @@ I've never had anything of that sort. I've had a lot of dreams, but never one of
 Right, and that's rare in that sense. It's not rare for people to say God speaks to me, you know, because we run into those people all the time. Usually when they want a buck for coffee, but and I don't mean that in a derogatory way. I mean people are suffering with true maladies, you know, where they hear these voices, and they need help. But this sounds like, you know, not many people have those dreams.
 
 [02:03:55] Art Bell:  
-If you have them, you then have a responsibility to talk about them and to take the message forth.
+If you have them, you then have a responsibility to talk about them and to take the message forth?
 
 [02:04:02] Kathleen Keating:  
 Perhaps, depending on the message, it may be a private revelation to you.
@@ -2132,7 +2150,7 @@ Perhaps, depending on the message, it may be a private revelation to you.
 All right, hold on, Kathleen. Kathleen Keating is my guest, all the way from Nebraska.
 
 [02:06:44] Art Bell:  
-It is indeed. Good morning, Kathleen Keating is here, and it's controversial, that's for sure. A lot of people do get angry at this. They don't want to hear it, or they have a vision of God that they're angry about, a God who's not there, who's going to kill people and eliminate a large part of the population, and they're downright angry. There's no question about it. That was that fellow. The only thing he had wrong was this program. This program is essentially without limits, and what we discuss here is without limits. What he really meant was not that I was defiling my program, while in his estimation I was defiling the program by discussing a subject that made him this angry, because he wants to believe something else. That is not an indication of an open mind. Hey, listen, I talked to Keith. Finally got him on the border. He's about two hours from home, and that that photograph I mentioned of Area 51 is sitting in his email box. And so, in about two hours, when he gets home, he says he's going to post it. Once again, here we go, Kathleen Keating. Kathleen, welcome back.
+It is indeed. Good morning, Kathleen Keating is here, and it's controversial, that's for sure. A lot of people do get angry at this. They don't want to hear it, or they have a vision of God that they're angry about, a God who's not there, who's going to kill people and eliminate a large part of the population, and they're downright angry. There's no question about it. That was that fellow. The only thing he had wrong was this program. This program is essentially without limits, and what we discuss here is without limits. What he really meant was not that I was defiling my program, while in his estimation I was defiling the program by discussing a subject that made him this angry, because he wants to believe something else. That is not an indication of an open mind. Hey, listen, I talked to Keith. Finally got him on the border. He's about two hours from home, and that photograph I mentioned of Area 51 is sitting in his email box. And so, in about two hours, when he gets home, he says he's going to post it. Once again, here we go, Kathleen Keating. Kathleen, welcome back.
 
 [02:08:05] Kathleen Keating:  
 Thanks, Art.
@@ -2159,7 +2177,7 @@ Okay. Hi, Kathleen. Hi, Art.
 Hi. Hi.
 
 [02:08:20] Caller 8:  
-A pleasure to speak with both of you. I want to kind of clear up a mistake about the word "create evil." Well, a little bit of scholarship goes a long way when you study the Bible. If you get yourself a strong concordance and a King James Bible, you're getting probably as close to the original translation as you can. But the problem being that in the Hebrew, which is about eight thousand some odd words, eighty nine hundred words, by virtue of where they put accent marks, will change the entire characteristic of the verb. And in this case, the word "create evil." And by the way, Kathleen, in fact, does say that he does create evil in the King James. But a little scholarship again goes a long way. The word "create" here means to bring about. It does not mean to actually bring it in. And in fact, if you look at the, I believe it's the 28th chapter of Ezekiel, you'll see an entire starting at verse 13. You'll see an entire description of Lucifer, and basically what he was made of. He's a composite being. He's a cherub, and it is a mistake to believe that he's an archangel. He's the cherub who covers the ark, but he is not considered an archangel. Those two angels that have been seen in depictions of the Ark of the Covenant are in fact there, but those are not the archangels. Those are covering angels, and basically it's a big mistake to think that. There's only one archangel that's ever mentioned in the Bible, and that of course is Michael. Many think that others such as Gabriel and others are archangels, and they are simply not. Gabriel is the messenger. But I'd like to comment on what you've said up to this point. I think it's very accurate. And the Bible, in fact, if you go to it's Joel chapter two, you read the entire Joel chapter two. You'll see the locust army coming on the earth. That locust army, in fact, are in fact insectoids, and those insectoids, Art, as you and I both know, are the greys. So if you want to see a complete description of what's going to happen to the earth, you look at Joel chapter two, and you will see that when they fall on the sword, they cannot be wounded. This is a very brilliant description of what's going to happen, and other than that,
+A pleasure to speak with both of you. I want to kind of clear up a mistake about the word "create evil." Well, a little bit of scholarship goes a long way when you study the Bible. If you get yourself a Strong's Concordance and a King James Bible, you're getting probably as close to the original translation as you can. But the problem being that in the Hebrew, which is about 8,000 some-odd words, 8,900 words, by virtue of where they put accent marks, will change the entire characteristic of the verb. And in this case, the word "create evil." And by the way, Kathleen, in fact, does say that he does create evil in the King James. But a little scholarship again goes a long way. The word "create" here means to bring about. It does not mean to actually bring it in. And in fact, if you look at the, I believe it's the 28th chapter of Ezekiel, you'll see an entire starting at verse 13. You'll see an entire description of Lucifer, and basically what he was made of. He's a composite being. He's a cherub, and it is a mistake to believe that he's an archangel. He's the cherub who covers the ark, but he is not considered an archangel. Those two angels that have been seen in depictions of the Ark of the Covenant are in fact there, but those are not the archangels. Those are covering angels, and basically it's a big mistake to think that. There's only one archangel that's ever mentioned in the Bible, and that of course is Michael. Many think that others such as Gabriel and others are archangels, and they are simply not. Gabriel is the messenger. But I'd like to comment on what you've said up to this point. I think it's very accurate. And the Bible, in fact, if you go to it's Joel chapter two, you read the entire Joel chapter two. You'll see the locust army coming on the earth. That locust army, in fact, are in fact insectoids, and those insectoids, Art, as you and I both know, are the greys. So if you want to see a complete description of what's going to happen to the earth, you look at Joel chapter two, and you will see that when they fall on the sword, they cannot be wounded. This is a very brilliant description of what's going to happen, and other than that,
 
 [02:10:32] Art Bell:  
 You know what, sir? I do have, and Kathleen, I do have a feeling that we're going to get to the bottom of the UFO question and begin to realize what Kathleen has been talking about at about the same time.
@@ -2168,7 +2186,7 @@ You know what, sir? I do have, and Kathleen, I do have a feeling that we're goin
 I agree with you, Art. I think it's all coming together to one point.
 
 [02:10:52] Caller 8:  
-Yeah, very quickly. Yeah, I think Art, that you've been on this for a very long time, and I think that some of your deductions, like the global superstorm storm, and basically everything that you've brought forth over these last few years, is very accurate. And I want to just thank you for allowing as much science and technology that the average guy on the street has not understood about a lot of these, a lot of this technology, whether it be alien technology or alien derived technology, is very accurate. I myself am a researcher and a student of first the Bible, and then after I got to the point in the Bible where I didn't find the aliens, and I'm thinking, hey, this Bible says it tells us everything we need to know. As Kathleen said, he tells us the end before the beginning before the end, and or he tells us everything at the beginning that will happen in the end. I couldn't find it, and eventually it required reading the Bible ten separate times. And I do it with a software program called BibleSoft, and I'm able to click on a word and look it up in the Hebrew and the Greek, depending on New or Old Testament, or the Chaldean. There's some of that, the Aramaic and the Old Testament, and Daniel, that basically will get you much closer to the truth than what the 1611 translators of the 1611 King James did. Because keep in mind that communications and so on and so forth at that time, given all the information that we have today, was non-existent. These guys did the best they could, and they even said there's a preface in the original King James 1611 says, "Let the buyer beware." We think we did a good job here, but we're not sure, and you better check every single sentence here because this is between you and the big guy, and that's it. This is not between us and you; it is between you and the Lord.
+Yeah, very quickly. Yeah, I think Art, that you've been on this for a very long time, and I think that some of your deductions, like the global superstorm, and basically everything that you've brought forth over these last few years, is very accurate. And I want to just thank you for allowing as much science and technology that the average guy on the street has not understood about a lot of these, a lot of this technology, whether it be alien technology or alien derived technology, is very accurate. I myself am a researcher and a student of first the Bible, and then after I got to the point in the Bible where I didn't find the aliens, and I'm thinking, hey, this Bible says it tells us everything we need to know. As Kathleen said, he tells us the end before the beginning before the end, and or he tells us everything at the beginning that will happen in the end. I couldn't find it, and eventually it required reading the Bible ten separate times. And I do it with a software program called BibleSoft, and I'm able to click on a word and look it up in the Hebrew and the Greek, depending on New or Old Testament, or the Chaldean. There's some of that, the Aramaic and the Old Testament, and Daniel, that basically will get you much closer to the truth than what the 1611 translators of the 1611 King James did. Because keep in mind that communications and so on and so forth at that time, given all the information that we have today, was non-existent. These guys did the best they could, and they even said there's a preface in the original King James 1611 says, "Let the buyer beware." We think we did a good job here, but we're not sure, and you better check every single sentence here because this is between you and the big guy, and that's it. This is not between us and you; it is between you and the Lord.
 
 [02:12:39] Art Bell:  
 Caveat emptor. All right, thank you very much, y'all. Kathleen, I have this feeling that we're going to solve both at the same time, which says something.
@@ -2240,10 +2258,10 @@ Yeah, I would never judge anybody, much less judge myself, but at my own view, a
 Well, if somebody who has not become comfortable with the concept that we are to a great degree left to our own devices, in other words, all-knowing, all-controlling, he believes, well, it's not God is not all-controlling. A lot of it's up to us, and I think he's blaming on God what he should be blaming on us, Kathleen.
 
 [02:16:58] Kathleen Keating:  
-I agree, and I think if you look at the Ten Commandments, you honor God, you keep holy the Sabbath. That's how we are angering the Lord, and because he's just, he can't avoid telling us to, you know, if you spare the rod, you spoil the child. You spank your children when they're wrong, and we're due, have to. Yeah.
+I agree, and I think if you look at the Ten Commandments, you honor God, you keep holy the Sabbath. That's how we are angering the Lord, and because he's just, he can't avoid telling us to, you know, if you spare the rod, you spoil the child. You spank your children when they're wrong, and we're due. Past due.
 
 [02:17:20] Art Bell:  
-East of the Rockies, you're on the air with Kathleen Keating. Hi.
+Yeah. East of the Rockies, you're on the air with Kathleen Keating. Hi.
 
 [02:17:24] Caller 11 (Nancy):  
 Hi. This is Nancy from Pennsylvania.
@@ -2261,7 +2279,7 @@ Hi. I have two questions. You had mentioned earlier that your previous show that
 I don't know what particular thing you're talking about. Heaven is upset by a lot of things.
 
 [02:17:46] Caller 11 (Nancy):  
-Well, I thought you said I might have misunderstood that that because of the word got out from the previous show that you were on with Art.
+Well, I thought you said I might have misunderstood that because of the word got out from the previous show that you were on with Art.
 
 [02:17:53] Kathleen Keating:  
 Oh, well, yeah. Heaven was. This is through some visionaries that are very trusted and they're. Their what they prophesy has come true. So there's a lot of validity in it. And this one particular visionary was associate of Father Martin, and I was told that Art had a big splash in heaven because people finally got caught on to what was being said, and because of his believability, that it helped the message to come through.
@@ -2303,7 +2321,7 @@ That is also true in the three days of darkness for holy people. God will protec
 Okay, West of the Rockies, you're on the air with Kathleen Keating. Hi.
 
 [02:19:50] Caller 12:  
-Yes, sir. Good evening. This Art.
+Yes, sir. Good evening. This Art?
 
 [02:19:52] Art Bell:  
 It is yes.
@@ -2312,16 +2330,16 @@ It is yes.
 Hello, Art. First of all, I'd just like to say that I feel horrible that you're leaving, but I know you want to move on with other things in your life. I think you're an incredible individual and a gentleman.
 
 [02:20:03] Art Bell:  
-Well, I have things in my life, sir, that my family that that I must put first.
+Well, I have things in my life, sir, that my family that I must put first.
 
 [02:20:10] Caller 12:  
-Okay, and Kathleen, what I have for you tonight, your, actually, your first-time caller kind of beat me to the punch, but I also have a strong, exhaustive concordance of the Bible. I'm a, I don't study the Bible probably as much as he does, but I do understand that in the passage that is in Isaiah, where he, the Lord speaks, saying that he is the cause of good and evil, not that he created evil, but is all directly related to him. And I think that to help you along, Art, with being open and the way your show is run, is that one of the most important prayers that we can have for God is to give us wisdom to make the right decisions in our life. A big part of that is when we are hearing information that's given to us from different people, and or even listening to these guys that get on TV, these evangelists, we should be able to, in ourselves, choose what we believe is the correct path to follow, and which is not exactly true. That things that we should stay away from.
+Okay, and Kathleen, what I have for you tonight, your, actually, your first-time caller kind of beat me to the punch, but I also have a Strong's Exhaustive Concordance of the Bible. I'm a, I don't study the Bible probably as much as he does, but I do understand that in the passage that is in Isaiah, where he, the Lord speaks, saying that he is the cause of good and evil, not that he created evil, but is all directly related to him. And I think that to help you along, Art, with being open and the way your show is run, is that one of the most important prayers that we can have for God is to give us wisdom to make the right decisions in our life. A big part of that is when we are hearing information that's given to us from different people, and or even listening to these guys that get on TV, these evangelists, we should be able to, in ourselves, choose what we believe is the correct path to follow, and which is not exactly true. That things that we should stay away from.
 
 [02:21:25] Art Bell:  
 Well, you know, I think Father Martin would probably take great exception to that, and he would say you're wanting to have it your way and cherry pick your way along, and it that isn't the way it works, Kathleen.
 
 [02:21:39] Kathleen Keating:  
-Well, I agree. It's kind of like we want to play spiritual monopoly where we change the rules.
+Well, I agree. It's kind of like we want to play spiritual Monopoly where we change the rules.
 
 [02:21:44] Caller 12:  
 Right.
@@ -2363,7 +2381,7 @@ Yes.
 I was just wondering if you could explain about that a little bit, please.
 
 [02:23:06] Kathleen Keating:  
-The scapular in the Catholic faith was given to us by the Blessed Mother, and it was it's on brown wool with a picture of the Immaculate Heart of Mary and the Sacred Heart of Jesus, and there have been a lot of stories attributed to the scapular, some very miraculous. There was a man that tried to kill himself, but he had a scapular on and couldn't succeed, and finally he figured out and he took the scapular off and died. It has is saved a lot of people, especially in spiritual warfare, which what is approaching us now. There are promises that are linked to the scapular, that if you wear that scapular, you will not go to hell. If you are a good person, you will be spared hell, and that's a pretty good promise right there. I think that should make a lot of us want to wear them, but it does give us strength in an armament that not everyone is going to have. I know I hadn't worn one in years, and I put one on, and I felt like a great big whoosh came down on my shoulders. Literally, it was just like almost being bowled over, and I really don't want to go anywhere without it.
+The scapular in the Catholic faith was given to us by the Blessed Mother, and it was- it's on brown wool with a picture of the Immaculate Heart of Mary and the Sacred Heart of Jesus, and there have been a lot of stories attributed to the scapular, some very miraculous. There was a man that tried to kill himself, but he had a scapular on and couldn't succeed, and finally he figured out and he took the scapular off and died. It has saved a lot of people, especially in spiritual warfare, which what is approaching us now. There are promises that are linked to the scapular, that if you wear that scapular, you will not go to hell. If you are a good person, you will be spared hell, and that's a pretty good promise right there. I think that should make a lot of us want to wear them, but it does give us strength in an armament that not everyone is going to have. I know I hadn't worn one in years, and I put one on, and I felt like a great big whoosh came down on my shoulders. Literally, it was just like almost being bowled over, and I really don't want to go anywhere without it.
 
 [02:24:19] Caller 13 (John):  
 Okay,
@@ -2390,7 +2408,7 @@ In the past ten years, I've seen certain documentaries and talked to certain peo
 Uh-huh.
 
 [02:25:07] Caller 14 (Andy):  
-I don't know if you've ever heard anything about this, but
+I don't know if you've ever heard anything about this, but-
 
 [02:25:09] Kathleen Keating:  
 Yes.
@@ -2402,13 +2420,13 @@ Well, it's. Oh, you have.
 It is, but I mean, considering some of our politicians, does it surprise you that they know the way to hell?
 
 [02:25:18] Caller 14 (Andy):  
-Well, yeah, really, really. Furthermore, if that's the case, that would blow the lid off of a lot of things. I mean, we can keep a cap on UFOs and the reality of that, but hell itself being in the center of the Earth, it's the year two thousand. You think by now somebody would have gone down there? Whether it's a
+Well, yeah, really, really. Furthermore, if that's the case, that would blow the lid off of a lot of things. I mean, we can keep a cap on UFOs and the reality of that, but hell itself being in the center of the Earth, it's the year 2000. You think by now somebody would have gone down there? Whether it's a-
 
 [02:25:39] Kathleen Keating:  
 Well, maybe they have, but they're not coming back.
 
 [02:25:42] Caller 14 (Andy):  
-Well, true, but do we have the technology to go down there? If we did, why we would? Who knows?
+Well, true, but do we have the technology to go down there? If we did, why we would, who knows?
 
 [02:25:49] Kathleen Keating:  
 Well, I mean, if they've got spacecraft at Area 51, then I think we have the technology to get there.
@@ -2426,7 +2444,7 @@ Well, Art, listen, thanks, and take care. And it's time for you to start doing s
 All right. Well, enjoy life. I'll vote for that. Thank you very much for the call. Kathleen, hold on. There's more to come. Stay right where you are. Don't touch that dial.
 
 [02:28:36] Art Bell:  
-Good morning, everybody. Indeed, they do. Kathleen Keating has written a book called The Final Warning. It is something that I would suggest you give equal consideration to, and they're really giving you a good deal on it. It's like half price or something, or only for you who have listened to the program tonight. Everybody else pay his regular price, and the phones are so jammed they are now that you should try tomorrow or the next day. If you don't get through right away, give it a try later. Back to Kathleen Keating, and somebody writes Kathleen: During the three days of darkness or the warning, what about our pets? A human concern.
+Good morning, everybody. Indeed, they do. Kathleen Keating has written a book called The Final Warning. It is something that I would suggest you give equal consideration to, and they're really giving you a good deal on it. It's like half price or something, or only for you who have listened to the program tonight. Everybody else pay his regular price, and the phones are so jammed they are now that you should try tomorrow or the next day. If you don't get through right away, give it a try later. Back to Kathleen Keating, and somebody writes, "Kathleen, during the three days of darkness or the warning, what about our pets?" A human concern.
 
 [02:29:30] Kathleen Keating:  
 That's a very good question. If the pets are inside and they survive inside most of the time, then just take care of them and feed them if you can. If they can be let out, put St. Benedict medals on them, and they'll be protected. Obviously, if you have horses and things like that, you can't bring them inside.
@@ -2447,13 +2465,13 @@ All right. I had a thing before I get five thousand emails tomorrow. I've been a
 Really?
 
 [02:30:10] Kathleen Keating:  
-It's yeah. It's called the Messenger, and it'll be $14.95, and you can jump from our website to the Messenger site to order it. It'll come out monthly, starting in June, and if you want to send check or money order, it's Post Office Box 23856. That's 23856, Columbus, Ohio, 43222, and anybody that wants to write me there, they can, and I'll be glad to answer them.
+It's yeah. It's called The Messenger, and it'll be $14.95, and you can jump from our website to The Messenger site to order it. It'll come out monthly, starting in June, and if you want to send check or money order, it's Post Office Box 23856. That's 23856, Columbus, Ohio, 43222, and anybody that wants to write me there, they can, and I'll be glad to answer them.
 
 [02:30:38] Art Bell:  
 All right. You need to give that address again. Nobody ever gets it first time.
 
 [02:30:42] Kathleen Keating:  
-That's true. It's the Messenger, at Post Office Box 23856, Post Office Box 23856, in Columbus, Ohio, 43222, and that's $14.95, and it's a little over a dollar a copy.
+That's true. It's The Messenger, at Post Office Box 23856, Post Office Box 23856, in Columbus, Ohio, 43222, and that's $14.95, and it's a little over a dollar a copy.
 
 [02:31:00] Art Bell:  
 All right, The Messenger.
@@ -2579,10 +2597,10 @@ That's better. Yes, that's better.
 Okay, Kathleen. Yes. I feel a real kinship with you.
 
 [02:32:59] Kathleen Keating:  
-You do.
+You do?
 
 [02:33:00] Caller 16 (Gary):  
-Yes, I'm a born again Christian.
+Yes, I'm a born-again Christian.
 
 [02:33:03] Kathleen Keating:  
 Oh good, I thought you were going to say I owed you money.
@@ -2594,7 +2612,7 @@ I accept, you know, Christ as my Lord and Savior. I came to Him and, you know, k
 That's a different way, all right.
 
 [02:33:22] Caller 16 (Gary):  
-Vision quest, and you know, I accept Jesus. He is, you know, He is the way. And, Art, you may actually may be interested in this. The Spirit led me. Oh God, I guess first time was about '92 down to a place. It's about 30 miles southwest of you. I'm not going to say the exact spot. It's one of those desert mountains there, and I go down there two three times a year to pray, and every time I do have I have a vision, and when I started reading the Book of Joel, it was like right out of the Book of Joel. There was one night where I've been praying. I looked up at the you know at the sky, and it was like there was no light coming through. It was like God had turned off the electricity. I guess we don't pay our bills. And every time it's something like that, you know, having to do with you know Christ coming back. And I get okay. I'm kind of rambling, so I want to get to the point.
+Vision quest, and you know, I accept Jesus. He is, you know, He is the way. And, Art, you may actually be interested in this. The Spirit led me. Oh God, I guess first time was about '92 down to a place. It's about 30 miles southwest of you. I'm not going to say the exact spot. It's one of those desert mountains there, and I go down there two three times a year to pray, and every time I have a vision, and when I started reading the Book of Joel, it was like right out of the Book of Joel. There was one night where I've been praying. I looked up at the you know at the sky, and it was like there was no light coming through. It was like God had turned off the electricity. I guess we don't pay our bills. And every time it's something like that, you know, having to do with you know Christ coming back. And I get okay. I'm kind of rambling, so I want to get to the point.
 
 [02:34:30] Art Bell:  
 Thank you.
@@ -2612,10 +2630,10 @@ They say that it was the darkest since Christ was crucified, and all kinds of th
 Yes, it was a very strange week, also.
 
 [02:34:49] Caller 16 (Gary):  
-It was. Our friend Putin was actually appointed prime minister that week, also, on August the ninth. Kathleen, you see any special significance to that? What is your take on that?
+It was. Our friend Putin was actually appointed prime minister that week, also, on August the 9th. Kathleen, you see any special significance to that? What is your take on that?
 
 [02:35:03] Kathleen Keating:  
-What? Yeah. Well, Pope John Paul II was born under an eclipse, and some people have said that he would die under that eclipse. But I think that that is a the eclipse itself. Obviously, the Pope is still with us. I think it signifies because it darkened the Vatican. I think we're going to see the rise of the anti Pope very soon, and I think it was a significant part of the eclipse itself.
+What? Yeah. Well, Pope John Paul II was born under an eclipse, and some people have said that he would die under that eclipse. But I think that that is the eclipse itself. Obviously, the Pope is still with us. I think it signifies because it darkened the Vatican. I think we're going to see the rise of the antipope very soon, and I think it was a significant part of the eclipse itself.
 
 [02:35:30] Art Bell:  
 All right, east of the Rockies, you're on the air with Kathleen Keating. Good morning.
@@ -2630,10 +2648,10 @@ Thank you.
 A great deal. There's no way to replace you. Kathleen, I've been listening with great righteous frustration all night, redialing the phone as fast as I could in my auto redial, trying to get through, practically praying I could get through. I just, I'm curious about something. I'm going to bring up a statement a young, another young man made. It seems to me that, in to some extent, your knowledge of the Bible, and I'm talking about the Bible as it breaks down back to the Chaldee, the Greek, the you know the Masorah, the original manuscripts, is not very strong, and that concerns me a great deal. I think particularly for some of the people that have been listening tonight, one young girl who was very confused, other people who have their own conceptions about what's happening and what isn't happening, and some of the things that you yourself have said about the end times are somewhat inaccurate. I guess I just wonder, you know, does this concern you? I mean, how do you feel about that?
 
 [02:36:53] Kathleen Keating:  
-The Bible I use is the Bible that was translated by Saint Jerome, so it differs from the King James in the fact that.
+The Bible I use is the Bible that was translated by Saint Jerome, so it differs from the King James in the fact that-
 
 [02:37:00] Caller 17:  
-I'm sorry, I'm not referring to the King James now. I'm.
+I'm sorry, I'm not referring to the King James now. I'm-
 
 [02:37:03] Kathleen Keating:  
 No, I know that, and I was trying to make a statement.
@@ -2645,7 +2663,7 @@ I'm sorry, I apologize.
 No, no problem. I'm no Malachi Martin. I never claim to be, and I wish I had a tenth of his knowledge when it comes to the Bible. But the things that I'm talking about are definitely in the Bible, and the things that are coming are definitely in the Bible.
 
 [02:37:22] Caller 17:  
-I guess the one thing I would like to ask you is, you know, in the Catholic faith, I'm not Catholic, but I know that you've discussed earlier this evening the various levels of hell and tradition and so forth, that's not, those are non-scriptural, and I guess that concerns me. I mean, this is strictly a Catholic tradition in terms of describing the levels of hell, its location, and so forth.
+I guess the one thing I would like to ask you is, you know, in the Catholic faith, I'm not Catholic, but I know that you've discussed earlier this evening the various levels of hell and perdition and so forth, that's not, those are non-scriptural, and I guess that concerns me. I mean, this is strictly a Catholic tradition in terms of describing the levels of hell, its location, and so forth.
 
 [02:37:44] Art Bell:  
 Well, she's a Catholic.
@@ -2654,19 +2672,19 @@ Well, she's a Catholic.
 Well, I understand that, Art, but we are also talking about something that is going to affect the people of the entire world here,
 
 [02:37:51] Kathleen Keating:  
-And that's where the warning is going to clear that up. We'll find out if I'm right or wrong, or the Catholic Church is right or wrong on that. But I feel very strongly about the purgatorial teachings of the Church because the evidence is there, given to visionaries who have again prophesied and been a hundred percent accurate.
+And that's where the warning is going to clear that up. We'll find out if I'm right or wrong, or the Catholic Church is right or wrong on that. But I feel very strongly about the purgatorial teachings of the Church because the evidence is there, given to visionaries who have again prophesied and been 100% accurate.
 
 [02:38:08] Caller 17:  
-Okay, I would like to just leave with one last statement. You know, thanking Art again. I guess I would just suggest Kathleen for yourself and also with a lot of the people listening out there, please try to find a scholarly individual who can teach the Bible from its foundation. The young man offered to you, Art, before, a pastor by the name of Arnold Murray, who teaches on a pre-recorded program weekly around the United States called Shepherd's Chapel, and he's a very no-nonsense ex-marine. I think you'd get a big kick out of him. I doubt there's time before you leave.
+Okay, I would like to just leave with one last statement. You know, thanking Art again. I guess I would just suggest Kathleen for yourself and also with a lot of the people listening out there, please try to find a scholarly individual who can teach the Bible from its foundation. The young man offered to you, Art, before, a pastor by the name of Arnold Murray, who teaches on a pre-recorded program weekly around the United States called Shepherd's Chapel, and he's a very no-nonsense ex-Marine. I think you'd get a big kick out of him. I doubt there's time before you leave.
 
 [02:38:38] Art Bell:  
-Yeah, he might make a good guest, and there might be enough time. If there's time,
+Yeah, he might make a good guest, and there might be enough time.
 
 [02:38:42] Caller 17:  
-And he would be willing. I'm not sure he'd be willing. He's pretty cantankerous about that kind of thing.
+If there's time, and he would be willing. I'm not sure he'd be willing. He's pretty cantankerous about that kind of thing.
 
 [02:38:46] Art Bell:  
-Well, so am I. So we might do well. Well, and then again, you've got to think that you might be at some level yelling up. Hey, Kathleen, you were right.
+Well, so am I. So we might do well. Well, and then again, you've got to think that you might be at some level yelling up, "Hey, Kathleen, you were right."
 
 [02:38:56] Caller 17:  
 Yes, but this is true. Ultimately, what the other guy said might be true. Maybe none of us really know what's coming. You know.
@@ -2711,10 +2729,10 @@ Yeah, I understand.
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:39:38] Caller 18:  
-Little Johnny Carson, late night television is just not there. It's he was him and you were you. I appreciate that, sir.
+Little Johnny Carson, late night television is just not there. It's he was him and you were you.
 
 [02:39:44] Art Bell:  
-Thank you.
+I appreciate that, sir. Thank you.
 
 [02:39:44] Caller 18:  
 But that's from the bottom of my heart. There aren't enough people like you out there talking about things that need to be talked about. As for Kathleen, your guest, the only thing I can say to you is I'm not a religious person by any stretch of the imagination. I was born in a Jewish family. I'm not religious, but I consider myself to be highly spiritual. And there's a great deal of difference. I don't subscribe to any organized religion because I think what it does is tries to instill fear in people. I think it did that from historically to try to group people together. And historically, when we were in the Dark Ages, coming out of the cave, I think there was a need for it to bring people together with some form of structure and some sort of belief that everyone could adhere to establish some sort of kinship. But I think those days are over. I think there's goodness. There's God with, in your terms, God within each of us. There's a spirit in each of us. I do believe in reincarnation, by the way, and I've proven that to myself. I have also hypnotized people as Art has, and they have verified events that happened in their past lifetimes. So that's enough proof for me. And I know these people very well. And they check on historical records, places they've never been. They describe their death.
@@ -2741,7 +2759,7 @@ Hello, Art.
 Hello.
 
 [02:41:47] Caller 19 (Ross):  
-Yeah, this Ross, Apple Valley.
+Yeah, this is Ross in Apple Valley.
 
 [02:41:48] Art Bell:  
 Yes, sir.
@@ -2759,22 +2777,22 @@ Yes, Kathleen. Yes. Yes, I believe in God and evil, you know, Satan and all that
 Right.
 
 [02:42:22] Caller 19 (Ross):  
-Noah and his family had to restart life. Right.
+Noah and his family had to restart life, right?
 
 [02:42:25] Kathleen Keating:  
 Right.
 
 [02:42:26] Caller 19 (Ross):  
-Okay. Then you go back further. Do you believe that Adam and Eve were their our parents, our first human beings on Earth?
+Okay. Then you go back further. Do you believe that Adam and Eve were our parents, our first human beings on Earth?
 
 [02:42:34] Kathleen Keating:  
 I think they were the first human beings that had souls.
 
 [02:42:38] Caller 19 (Ross):  
-Okay, but isn't that more or less saying that God is okay in incest? Because if they, mean, that's basically what it is, and I don't. The God I believe in would not go for that incest.
+Okay, but isn't that more or less saying that God is okay in incest? Because if they- I mean, that's basically what it is, and I don't. The God I believe in would not go for that.
 
 [02:42:52] Kathleen Keating:  
-How?
+Incest, how?
 
 [02:42:54] Caller 19 (Ross):  
 Well,
@@ -2792,10 +2810,10 @@ Oh, I see what you're saying.
 That would be basic. That would be incest.
 
 [02:43:15] Kathleen Keating:  
-There are cases that that come up that certainly smack of incest in the Bible, but I think you have to look at it in particular to the situation in which Noah found himself.
+There are cases that come up that certainly smack of incest in the Bible, but I think you have to look at it in particular to the situation in which Noah found himself.
 
 [02:43:29] Caller 19 (Ross):  
-I just. That's what's always puzzling.
+I just- that's what's always puzzled me.
 
 [02:43:34] Kathleen Keating:  
 Well, you brought up a very good point that I don't think many people talk about.
@@ -2822,7 +2840,7 @@ Art, I haven't always agreed with you, but I can honestly say there'll never be 
 Yeah. Well, you can say that about Castro too.
 
 [02:44:08] Caller 20 (Paul):  
-Yeah. Thank you. I probably have. Kathleen, I wanted to. Funny you brought that up, Art. I wanted to ask you if there any way you could tell us if it would be God's will that the Cuban boy should stay or should go, or I've been having a terrible time with this. Or they, what was eight hundred thousand people? That's what I heard on the news down there protesting. I don't know if that's true or not, but it sounds pretty biblical.
+Yeah. Thank you. I probably have. Kathleen, I wanted to. Funny you brought that up, Art. I wanted to ask you if there any way you could tell us if it would be God's will that the Cuban boy should stay or should go, or I've been having a terrible time with this. Or they, what was it, 800,000 people? That's what I heard on the news down there protesting. I don't know if that's true or not, but it sounds pretty biblical.
 
 [02:44:37] Art Bell:  
 All right, Kathleen. Yeah, there is a classic question. The Cuban boy makes it to our shores. Mom dies getting him here. Dad wants him back. He's in communist Cuba. We are in one of the worst moral dilemmas that we've ever been in for one little boy in our nation's history.
@@ -2831,7 +2849,7 @@ All right, Kathleen. Yeah, there is a classic question. The Cuban boy makes it t
 Definitely, and I don't know where you fall on this one because it's the father has rights, the child has rights, and freedom. I think a lot of people think that that should win over everything over emotional family ties. So I don't know. I don't have the answer. It's a tough one, but I think you are going to see a change in diplomacy with Cuba because of this.
 
 [02:45:19] Art Bell:  
-But you don't necessarily regard that as a good sign.
+But you don't necessarily regard that as a good sign?
 
 [02:45:23] Kathleen Keating:  
 No, I don't. I think it's good for the people that have family still in Cuba and so forth. But I think it's, like I said, a precursor to the warning, and to me, that's it's just one of the other pieces.
@@ -2858,10 +2876,10 @@ And it won't be in bookstores till August.
 Until August. Until August. Not only do you get it early, but you get it cheap: $10.95, $5.95 shipping and handling. That's it. The number to call is 1-877-620-2665. That's 1-877-620-2665. And you wanted also Kathleen to give out an address again, I believe.
 
 [02:46:18] Kathleen Keating:  
-It's for the Messenger. That's the monthly newsletter. It's Post Office Box 23856, Columbus, Ohio, 43222.
+It's for The Messenger. That's the monthly newsletter. It's Post Office Box 23856, Columbus, Ohio, 43222.
 
 [02:46:29] Art Bell:  
-Now that's also an address where people can write to you
+Now that's also an address where people can write to you?
 
 [02:46:32] Kathleen Keating:  
 Personally.
@@ -2903,4 +2921,4 @@ Good night, Kathleen.
 God bless. Bye bye.
 
 [02:47:06] Art Bell:  
-All right, folks, that's it. That's all the time we've got this night. Now tomorrow, we'll twist you back around again. James Oberg, who recently had a remarkable United Press International story about NASA, who was in fact at NASA Mission Control for I don't know twenty years, a long time, and has a lot to say about NASA, is going to be here. That's going to be a very important program. James Oberg tomorrow night, right here. For now, from the High Desert, I'm Art Bell. Good night.
+All right, folks, that's it. That's all the time we've got this night. Now tomorrow, we'll twist you back around again. James Oberg, who recently had a remarkable United Press International story about NASA, who was in fact at NASA Mission Control for, I don't know, 20 years, a long time, and has a lot to say about NASA, is going to be here. That's going to be a very important program. James Oberg tomorrow night, right here. For now, from the High Desert, I'm Art Bell. Good night.
