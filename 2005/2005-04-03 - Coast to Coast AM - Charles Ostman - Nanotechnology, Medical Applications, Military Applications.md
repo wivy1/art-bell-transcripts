@@ -2629,6 +2629,10 @@ I'm well aware, buddy. We're all done. Again, your email address is?
 `charles000@aol.com`.
 
 [02:53:39] Art Bell:  
-Have a great night, buddy. Talk to you next time. Thanks so much.
+Have a great night, buddy. Talk to you next time.
 
+[02:53:42] Charles Ostman:  
+Thanks so much.
+
+[02:53:42] Art Bell:  
 It's been an incredible weekend, a wonderful weekend. Thank you all. Have a great week from the high desert. Good night.
