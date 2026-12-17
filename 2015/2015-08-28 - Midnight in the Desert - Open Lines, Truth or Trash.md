@@ -605,7 +605,7 @@ So it was tied. Yeah.
 [00:26:10] Art Bell:  
 Yeah, that's right. All right. Well, good job. Thank you very much, Shane. This is Midnight in the Justice System.
 
-[00:26:50] Ross Mitchell:  
+[00:26:50] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:26:58] Art Bell:  
@@ -2981,7 +2981,7 @@ I thought I'd spring it on you guys, and I was three quarters of the way success
 [01:44:57] Art Bell:  
 You were. Thank you very much. We're going to break here, and then we'll come back to our jury and our stories. You know, I actually bought that one. I could kind of see that happen. Anyway, this is Midnight in the Desert. Stay right there.
 
-[01:45:43] Ross Mitchell:  
+[01:45:43] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:45:59] Art Bell:  
