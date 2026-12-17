@@ -2870,7 +2870,7 @@ Yeah, I know, right? Yeah. But I remember exactly what she looked like. I know t
 Sure.
 
 [02:29:10] Caller 26:  
-So I what you know I just didn't say anything about it, and the next day one of my roommates went into the kitchen to go make something, and all of a sudden I hear her scream in the kitchen. She is just freaking out, and I go in there, and she and I said, "What happened?" She says, "You know, I just went in here, and there was a woman standing by the sink, and she described what the woman looked like and everything." And she says, "You know, it looked like she was washing dishes in the sink, and then I turned around and she was gone." And I said, "Oh my God, that's the same woman that I saw that was like standing over me in you know in my bedroom like a week ago."
+So I what you know I just didn't say anything about it, and the next day one of my roommates went into the kitchen to go make something, and all of a sudden I hear her scream in the kitchen. She is just freaking out, and I go in there, and I said, "What happened?" She says, "You know, I just went in here, and there was a woman standing by the sink," and she described what the woman looked like and everything. And she says, "You know, it looked like she was washing dishes in the sink, and then I turned around and she was gone." And I said, "Oh my God, that's the same woman that I saw that was like standing over me in you know in my bedroom like a week ago."
 
 [02:29:50] Art Bell:  
 Right.
