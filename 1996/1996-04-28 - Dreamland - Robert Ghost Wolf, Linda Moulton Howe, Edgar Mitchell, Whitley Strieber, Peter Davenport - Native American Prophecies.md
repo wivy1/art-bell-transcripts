@@ -727,7 +727,7 @@ There's also an antidote for every poison within 20 feet of whatever that poison
 [01:14:59] Art Bell:  
 All right. Well then, Robert, for me that would mean I'm going to have to learn to eat rabbits in quick, because that's what we've got here-lots of them. This is Dreamland. I'm Art Bell. We'll be right back.
 
-[01:15:14] Ross Mitchell:  
+[01:15:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. Seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [01:16:04] Art Bell:  
