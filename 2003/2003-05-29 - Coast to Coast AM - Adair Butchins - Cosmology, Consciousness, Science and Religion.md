@@ -27,7 +27,7 @@ I've got another little item that I would like to read you about the war. As you
 
 So anyway, a couple of other items, and we'll get phone lines open. I've got a very interesting guest coming next hour. Adair Butchins is his name, all the way from Great Britain. Assuming we can establish telephone connections, and we're going to be talking about one of my favorite topics: consciousness. Consciousness. Are you conscious right now? Well, you are. But do you know what that is? Can you define it? Probably not. Maybe like foreign though, and a Supreme Court justice, you know it when you see it, right?
 
-[00:22:21] Ross Mitchell:  
+[00:22:21] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:06] Art Bell:  
@@ -1210,7 +1210,7 @@ No, no, I think there'll be a lot of excitement, and there'll be great headlines
 [02:04:34] Art Bell:  
 Yeah, one of the first, no doubt. Adair, hold on, please. We're at a break here at the top there. When we come back, we'll talk a little bit about time, as it relates to all this.
 
-[02:06:24] Ross Mitchell:  
+[02:06:24] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:07:09] Art Bell:  
