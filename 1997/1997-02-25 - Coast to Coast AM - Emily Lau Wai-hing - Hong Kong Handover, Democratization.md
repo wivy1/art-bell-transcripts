@@ -5,25 +5,25 @@
 **Topics:** Hong Kong Handover, Democratization  
 
 [00:00:23] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening, good morning, as the case may be across this great land, this great globe. I'm Art Bell from the Hawaiian and Tahitian island chains in the West, at minimum, all the way east to the Virgin Islands in the Caribbean, U.S. Virgin Islands, south into South America, north to the Pole, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. This morning, I am going to take you to China, Hong Kong, actually soon to be China, and we're going to speak with a member of the Hong Kong Legislative Council that has been called the Iron Lady of Hong Kong, Emily Lau. She is a spokesperson for The Frontier, which is a pro-democracy group, not party, but group. And so we will talk with Emily Lau. She was on CBS News this past Sunday. You may have seen her.
+From the High Desert in the Great American Southwest, I bid you all good evening, good morning, as the case may be across this great land, this great globe. I'm Art Bell from the Hawaiian and Tahitian island chains in the West, at minimum, all the way east to the Virgin Islands in the Caribbean, U.S. Virgin Islands, south into South America, north to the Pole, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. This morning, I am going to take you to China, Hong Kong, actually soon to be China, and we're going to speak with a member of the Hong Kong Legislative Council that has been called the Iron Lady of Hong Kong, Emily Lau. She is a spokesperson for The Frontier, which is a pro-democracy group, not party, but group. And so we will talk with Emily Lau. She was on CBS News this past Sunday. You may have seen her.
 
 [00:02:41] Art Bell:  
-Now we are going to the other side of the world, where I suspect it's probably wearing on in the afternoon, sometime after three o'clock or so. And here is Emily Lau. Emily, are you there?
+Now we are going to the other side of the world, where I suspect it's probably wearing on in the afternoon, sometime after 3 o'clock or so. And here is Emily Lau. Emily, are you there?
 
 [00:02:56] Emily Lau Wai-hing:  
 Yes, I am, Art.
 
 [00:02:57] Art Bell:  
-Oh, good. Welcome to the program. Very very happy to have you, Emily. How long have you been a member of the Hong Kong Legislative Council?
+Oh, good. Welcome to the program. Very, very happy to have you, Emily. How long have you been a member of the Hong Kong Legislative Council?
 
 [00:03:08] Emily Lau Wai-hing:  
 Since September of 1991, and that's the year that that was the first time that we had elections in Hong Kong.
 
 [00:03:16] Art Bell:  
-Oh yes, indeed. Well, I visited your beautiful city, and I came away, Emily, with many impressions of a very very vibrant, alive, a capitalist jewel of a city where the people were very very happy, and but a little bit worried. And then I travelled into Canton, China, up to Canton, and there I found that people were not so happy. People were seemed to be afraid. They were surprised to see Americans. They would come running out of their stores just to see Americans. So I had many very strange impressions of Communist China, and one of them was it scared me. I had never seen so many factories, so much business going on, so many trucks going back and forth. And now in July, Hong Kong is going to revert to China, and I guess there's some trouble on the horizon. China apparently has voted down some laws that were supposed to stay in place, human rights-type laws. What what happened on Sunday?
+Oh yes, indeed. Well, I visited your beautiful city, and I came away, Emily, with many impressions of a very, very vibrant, alive, a capitalist jewel of a city where the people were very, very happy, and- but a little bit worried. And then I travelled into Canton, China, up to Canton, and there I found that people were not so happy. People were seemed to be afraid. They were surprised to see Americans. They would come running out of their stores just to see Americans. So I had many very strange impressions of Communist China, and one of them was it scared me. I had never seen so many factories, so much business going on, so many trucks going back and forth. And now in July, Hong Kong is going to revert to China, and I guess there's some trouble on the horizon. China apparently has voted down some laws that were supposed to stay in place, human rights-type laws. What happened on Sunday?
 
 [00:04:36] Emily Lau Wai-hing:  
-Well, on Sunday, the National People's Congress, and that is the Chinese Parliament, decided to repeal certain provisions in Hong Kong laws. Some of those are colonial laws, which of course should cease to be in force at the end of June anyway. But others relate to human rights, very fundamental, basic human rights like the freedom of demonstration, the freedom of association, freedom of assembly, and so on. And because they think that we are too free, and their excuse is that these rights are in breach of the Basic Law, which will be our mini constitution in July, and that was of course promulgated by the National People's Congress in 1990. So the long and short of it is that the people are concerned. We are afraid that we will lose our freedoms.
+Well, on Sunday, the National People's Congress, and that is the Chinese Parliament, decided to repeal certain provisions in Hong Kong laws. Some of those are colonial laws, which of course should cease to be in force at the end of June anyway. But others relate to human rights, very fundamental, basic human rights like the freedom of demonstration, the freedom of association, freedom of assembly, and so on. And because they think that we are too free, and their excuse is that these rights are in breach of the Basic Law, which will be our mini-constitution in July, and that was of course promulgated by the National People's Congress in 1990. So the long and short of it, Art, is that the people are concerned. We are afraid that we will lose our freedoms.
 
 [00:05:35] Art Bell:  
 How many people have left Hong Kong in the last several years, Emily? Do you know?
@@ -38,10 +38,10 @@ Emily, how many people, percentage-wise, do you think would like to leave if the
 I just don't know. I don't think too many people really want to leave. This is our home. But if things go horribly wrong, then I would think many would want to leave.
 
 [00:06:47] Art Bell:  
-By then, of course, it will be too late. Now, China would have a great interest. It seems to many Americans in keeping Hong Kong as an open trading center to the rest of the world to increase their already great trade. In other words, not to screw up a good thing, Emily. How do you feel about that?
+By then, of course, it will be too late. Now, China would have a great interest, it seems to many Americans, in keeping Hong Kong as an open trading center to the rest of the world to increase their already great trade. In other words, not to screw up a good thing, Emily. How do you feel about that?
 
 [00:07:11] Emily Lau Wai-hing:  
-Oh yes, I mean this is what what they call the China will not kill the goose that lays the golden egg.
+Oh yes, I mean this is what they call the China will not kill the goose that lays the golden egg.
 
 [00:07:17] Art Bell:  
 That's right.
@@ -62,19 +62,19 @@ Yes.
 So there are many clocks.
 
 [00:08:03] Art Bell:  
-Yes, I see. Emily, what you're very outspoken. What do you think is going to happen to you in July when the change occurs? What will you suddenly just be out of office, or what will your position be?
+Yes, I see. Emily, what- you're very outspoken. What do you think is going to happen to you in July when the change occurs? What- will you suddenly just be out of office, or what will your position be?
 
 [00:08:23] Emily Lau Wai-hing:  
-Yes, you're right. I will be out of office on July 1st, and so will all members of the pro democracy lobby because we have refused to take part in this farce called selection to the provisional legislature. We don't want to have anything to do with that. We want proper elections. The Chinese have said there is no time for election, so they have handpicked a provisional legislature, and 20 26 of us will have nothing to do with it. So we will all be out of a job.
+Yes, you're right. I will be out of office on July 1st, and so will all members of the pro-democracy lobby because we have refused to take part in this farce called selection to the provisional legislature. We don't want to have anything to do with that. We want proper elections. The Chinese have said there is no time for election, so they have handpicked a provisional legislature, and 20- 26 of us will have nothing to do with it. So we will all be out of a job.
 
 [00:08:58] Art Bell:  
-The United States is is a great force in the world, or at least we always have been, and I'm sure that many there look to the United States for some guidance, some help. What are you? What signals are the pro-democracy groups getting officially from the United States?
+The United States is a great force in the world, or at least we always have been, and I'm sure that many there look to the United States for some guidance, some help. What are you- what signals are the pro-democracy groups getting officially from the United States?
 
 [00:09:21] Emily Lau Wai-hing:  
-Well, officially, members of the Clinton administration and even members of Congress have told us that they are very concerned about Hong Kong and and this handover is a very big event this year. But somehow we get the feeling that okay, they may be concerned, but there is not very much they will do if things go wrong, and so just what we, I think, what we are getting seem to be just lip service. And it's not just about Hong Kong; it's over human rights in general. Yes. Because it seems President Clinton is now more interested in trade than in human rights. But because there are many Americans who still care about human rights, and that's why he and his officials have to pay lip service to it. But deep down inside, they just they're just after money.
+Well, officially, members of the Clinton administration and even members of Congress have told us that they are very concerned about Hong Kong and this handover is a very big event this year. But somehow we get the feeling that okay, they may be concerned, but there is not very much they will do if things go wrong, and so just what we, I think, what we are getting seem to be just lip service. And it's not just about Hong Kong; it's over human rights in general. Yes. Because it seems President Clinton is now more interested in trade than in human rights. But because there are many Americans who still care about human rights, and that's why he and his officials have to pay lip service to it. But deep down inside, they just- they're just after money.
 
 [00:10:13] Art Bell:  
-Well, okay, we will come back to that. How wrong do you think it is likely to go? I mean, what is your real sense now of what China is going to do? There is a change there now in leadership. Is there any change in the political direction of China,
+Well, okay, we will come back to that. How wrong do you think it is likely to go? I mean, what is your real sense now of what China is going to do? There is a change there now in leadership. Is there any change in the political direction of China?
 
 [00:10:33] Emily Lau Wai-hing:  
 You mean in in Peking, in the leadership of Peking after the death of Deng Xiaoping?
@@ -83,10 +83,10 @@ You mean in in Peking, in the leadership of Peking after the death of Deng Xiaop
 Yes, yes.
 
 [00:10:37] Emily Lau Wai-hing:  
-Of course, I mean, I think the situation must be quite tense, and there is, of course, fierce power struggle going on. But I guess in the short term, and I'm talking talking about the next few weeks and months, there may not be any drastic change. There is a very important Communist Party Congress coming up in October, and and I think, but but we are not going to see any big change. Otherwise, I mean, it could be very very devastating. That the feeling is that there won't be any abrupt changes in the coming months. But who knows what will happen? Whether the the person that has been handpicked by Deng Xiaoping to succeed him, President Jiang Zemin. Who knows whether he is able to consolidate his power base or not?
+Of course, I mean, I think the situation must be quite tense, and there is, of course, fierce power struggle going on. But I guess in the short term, and I'm talking about the next few weeks and months, there may not be any drastic change. There is a very important Communist Party Congress coming up in October, and I think, but we are not going to see any big change. Otherwise, I mean, it could be very, very devastating. That the feeling is that there won't be any abrupt changes in the coming months. But who knows what will happen? Whether the person that has been handpicked by Deng Xiaoping to succeed him, President Jiang Zemin. Who knows whether he is able to consolidate his power base or not?
 
 [00:11:22] Art Bell:  
-What is your sense of this new leader? Is he he is handpicked? Is is he not? And is he not likely to continue policies exactly as they were?
+What is your sense of this new leader? Is he- he is handpicked, is he not? And is he not likely to continue policies exactly as they were?
 
 [00:11:37] Emily Lau Wai-hing:  
 Well, I mean, it's very uncertain. I mean, he used to be a bit of a hardliner, but during Deng's funeral, he gave a speech which talked about reform and so on. And and I think people are just waiting and see. Not so much of what he stands for, but whether he is able to maintain his grip on power. That is the first thing. and what does he have to do to win over the various factions? I read in a paper last week that the CIA recently had a report saying there are about six or seven factions which are fighting against him. So I don't know whether that report is correct or not, but it is of course correct to say there's constant power struggle going on, and heaven knows whether he will ultimately triumph.
@@ -104,16 +104,16 @@ Oh my God! Hong Kong is full of lots of dissidents, lots of people who enjoy fre
 Well, the Hong Kong people feel very powerless and fatalistic, because after all, most of our parents fled from China, and mine came in '48, the year before the communists came to power, and then the other half of the population are people like myself, children of such refugees. So they are very very scared of the communists, and before the might of the communist giant, they feel very very defenceless and powerless. And so I think people here are now getting more and more quiet because they don't want to say things and then become marked enemies. And because the Chinese have a habit of settling accounts with its enemies, even if it's long time later, people are very scared. So people, you know, if you come to Hong Kong, you don't see many people demonstrating, speaking out. Although deep down inside, they are very frustrated.
 
 [00:14:18] Art Bell:  
-But still, they are used. Even in one generation, Emily, they are used to freedom now. And if if China comes in with with an iron hand, it is is going to be big trouble, and potentially much bigger trouble than there ever was in Tiananmen Square. Or do you think the Chinese will wait a period of time and slowly bring on the iron hand?
+But still, they are used. Even in one generation, Emily, they are used to freedom now. And if China comes in with an iron hand, it is going to be big trouble, and potentially much bigger trouble than there ever was in Tiananmen Square. Or do you think the Chinese will wait a period of time and slowly bring on the iron hand?
 
 [00:14:45] Emily Lau Wai-hing:  
-Well, I think they have brought on the iron hand already by dismantling the legislature and throwing all of us out of work in July. So that is something quite drastic. But of course, sadly, many countries all over the world, including Britain and the United States, have been quite restrained in criticizing China. But this is a very big thing to throw a legitimately constituted legislature out of work, and then to impose an appointed legislature. And also the recent decision to roll back on our civil liberties laws. These things are quite drastic. Art. I mean, what are you talking about? You sound as if they haven't done anything.
+Well, I think they have brought on the iron hand already by dismantling the legislature and throwing all of us out of work in July. So that is something quite drastic. But of course, sadly, many countries all over the world, including Britain and the United States, have been quite restrained in criticizing China. But this is a very big thing to throw a legitimately constituted legislature out of work, and then to impose an appointed legislature. And also the recent decision to roll back on our civil liberties laws. These things are quite drastic, Art. I mean, what are you talking about? You sound as if they haven't done anything.
 
 [00:15:27] Art Bell:  
-Oh no, I am very well aware of what they've done. But but when it really gets down to control of the individual, and of course in China they do that. If you Americans should know, if you go to China, they watch you every single minute. And to get to that level of control in Hong Kong, with as you point out, six million people would take a very large force. Do you think that will happen quickly, or will that be a slow evolution?
+Oh no, I am very well aware of what they've done. But when it really gets down to control of the individual, and of course in China they do that. If you- Americans should know, if you go to China, they watch you every single minute. And to get to that level of control in Hong Kong, with, as you point out, 6 million people, would take a very large force. Do you think that will happen quickly, or will that be a slow evolution?
 
 [00:15:57] Emily Lau Wai-hing:  
-Well, I certainly hope things will not get that extreme, but but who knows? But what we are doing now is to stop that from happening. I think the people are quite happy to see the end of colonial rule. What we want is then to have the right to elect our government under Deng Xiaoping's concept of one country, two systems. We are not trying to overthrow the communists. We are just saying that please give us democracy, give us freedom. We will continue to prosper, and that would be in the interest of Hong Kong as well as in the interests of China.
+Well, I certainly hope things will not get that extreme, but who knows? But what we are doing now is to stop that from happening. I think the people are quite happy to see the end of colonial rule. What we want is then to have the right to elect our government under Deng Xiaoping's concept of one country, two systems. We are not trying to overthrow the communists. We are just saying that please give us democracy, give us freedom. We will continue to prosper, and that would be in the interest of Hong Kong as well as in the interests of China.
 
 [00:16:31] Art Bell:  
 Well, it seems like China, yes, has two policies. In China, there is so much commerce, there is so much commerce going on, but politically, it is still all closed up the way it always was, and I'm afraid that's exactly what they're going to try to do to Hong Kong. But I don't think it's going to work in Hong Kong because the people of Hong Kong have had freedom for some time now, and there is an expression in America about once they've been to Paris, how are you going to keep them down on the farm?
@@ -125,13 +125,13 @@ Well, I hope you're right, but sadly, it seems the people do not. They are not y
 Nobody wants to see another Tiananmen Square or anything like it. But I can imagine such a thing occurring. And what about you personally, Emily? You're speaking out. Here you are, talking to all of the West about what's going on there. You said it yourself: the Chinese do not forget, and even if it's a long time, they settle accounts. What about your account, Emily?
 
 [00:18:15] Emily Lau Wai-hing:  
-Well, I don't know. I'm sure I'm one of those marked people, but the fact that I'm concerned about my future has not, you know, stopped me from speaking out, whether it's on the phone or physically traveling to America and to the West and so on. But of course, I know there is a price that I have to pay ultimately, and and there could be dire consequences. It is a very sorry saga, Art, but but I mean, I just go on doing the best I can when while I'm still at liberty.
+Well, I don't know. I'm sure I'm one of those marked people, but the fact that I'm concerned about my future has not, you know, stopped me from speaking out, whether it's on the phone or physically traveling to America and to the West and so on. But of course, I know there is a price that I have to pay ultimately, and there could be dire consequences. It is a very sorry saga, Art, but I mean, I just go on doing the best I can when- while I'm still at liberty.
 
 [00:18:49] Art Bell:  
-Exactly, what liberties will disappear in July? In other words, if if nothing else between now and then changes, when the turnover comes, what liberties will be gone?
+Exactly, what liberties will disappear in July? In other words, if nothing else between now and then changes, when the turnover comes, what liberties will be gone?
 
 [00:19:01] Emily Lau Wai-hing:  
-Well, because the National People's Congress has decided to take back some of our rights about the freedom to associate, the freedom to assemble, the freedom to protest. So those rights would be very heavily circumscribed come July 1st, and this illegal provisional legislature will actually operate in the next few months to make new laws regarding those freedoms. So I think those are the first freedoms that will go, and also the freedom of the press, which is very dear to our hearts, is going quite fast. There is a lot of self-censorship here already, and last year Chinese government officials came out and told the press that, of course, they will be free after '97, but they can report but cannot advocate, and they should not criticise the Chinese leaders. So I think they they put down so many markers, and and people are, I mean, some of them are being intimidated.
+Well, because the National People's Congress has decided to take back some of our rights about the freedom to associate, the freedom to assemble, the freedom to protest. So those rights would be very heavily circumscribed come July 1st, and this illegal provisional legislature will actually operate in the next few months to make new laws regarding those freedoms. So I think those are the first freedoms that will go, and also the freedom of the press, which is very dear to our hearts, is going quite fast. There is a lot of self-censorship here already, and last year Chinese government officials came out and told the press that, of course, they will be free after '97, but they can report but cannot advocate, and they should not criticise the Chinese leaders. So I think they put down so many markers, and people are, I mean, some of them are being intimidated.
 
 [00:20:00] Art Bell:  
 So report the news, but no more editorial policy.
@@ -143,15 +143,15 @@ Something like that, I guess.
 I mean, how do you draw the line between reporting and advocacy? I mean, the mind boggles.
 
 [00:20:09] Art Bell:  
-And how do you squash assembly in a place like Hong Kong, which is nothing but one giant assembly of the people. Anyhow,
+And how do you squash assembly in a place like Hong Kong, which is nothing but one giant assembly of the people anyhow?
 
 [00:20:18] Emily Lau Wai-hing:  
-Well, they say that in future, if you want to have an assembly, you go to the commissioner of police to get his permission. Yeah, well, that actually don't laugh. That was a few years ago.
+Well, they say that in future, if you want to have an assembly, you go to the commissioner of police to get his permission. Yeah, well, that's actually- don't laugh. That was a few years ago.
 
-It is. We only changed that very recently when the British, of very late, suddenly found a conscience and said that, oh, we should not have such harsh laws. So they changed them, and the and the Chinese got very very upset, saying, you have had all these harsh, the harsh laws all these years. Now you're about to leave, and you change them, you give the people more democracy. No way, we're going to bring them back.
+It is. We only changed that very recently when the British, of very late, suddenly found a conscience and said that, "Oh, we should not have such harsh laws." So they changed them, and the Chinese got very, very upset, saying, "You have had all these harsh, the harsh laws all these years. Now you're about to leave, and you change them, you give the people more democracy? No way, we're going to bring them back."
 
 [00:20:53] Art Bell:  
-All right, Emily, hold on. We are at the bottom of the hour. We'll be back in several minutes and and speak with you further. Emily Lau, who is a member of the Hong Kong Legislative Council for just a little while longer, will be back in a moment, and we will get the phones open. We will let you talk to her. She's in Hong Kong, and I'm in the high desert.
+All right, Emily, hold on. We are at the bottom of the hour. We'll be back in several minutes and speak with you further. Emily Lau, who is a member of the Hong Kong Legislative Council for just a little while longer, will be back in a moment, and we will get the phones open. We will let you talk to her. She's in Hong Kong, and I'm in the high desert.
 
 [00:22:23] Art Bell:  
 My guest from Hong Kong is Emily Lau, an endangered species member of the Hong Kong Legislative Council for just a little while longer.
@@ -163,16 +163,16 @@ Back now to Hong Kong and Emily Lau. Emily, welcome back.
 Thank you, Art.
 
 [00:23:07] Art Bell:  
-Emily, on the internet, Hong Kong is every place you can see people and talk to people in Hong Kong every day on the internet, but not so much in China. What do you think that China will do with regard to internet access for Hong Kong residents?
+Emily, on the internet, Hong Kong is every place. You can see people and talk to people in Hong Kong every day on the internet, but not so much in China. What do you think that China will do with regard to internet access for Hong Kong residents?
 
 [00:23:32] Emily Lau Wai-hing:  
 Well, I certainly hope China will do nothing, and I don't think we have got any clear indication on whether China will exert very tight control. Of course, if that should happen, people would not be too surprised. But we certainly hope that China will exercise self-restraint and not to interfere with such basic rights.
 
 [00:23:57] Art Bell:  
-Emily, things go wrong, if things go terribly wrong, would it be more effective for you to continue your work or try to continue your work from Hong Kong, or would it be better for you to be out?
+Emily, if things go wrong, if things go terribly wrong, would it be more effective for you to continue your work or try to continue your work from Hong Kong, or would it be better for you to be out?
 
 [00:24:15] Emily Lau Wai-hing:  
-I think this is the case with any dissident. Once you leave your country, your effectiveness will decrease or may even evaporate. So I think that the best thing really is to stay in the place and fight. And then, of course, you may be locked up. But even then, I mean, look at President Nelson Mandela of South Africa, having been locked up for twenty-six, twenty-seven years. And but but if he had been away, it would have been completely different.
+I think this is the case with any dissident. Once you leave your country, your effectiveness will decrease or may even evaporate. So I think that the best thing really is to stay in the place and fight. And then, of course, you may be locked up. But even then, I mean, look at President Nelson Mandela of South Africa, having been locked up for 26, 27 years. And- but if he had been away, it would have been completely different.
 
 [00:24:47] Art Bell:  
 Well, that is true. That's a big price to pay, Emily. Have you come to terms with yourself that you are prepared to pay that price?
@@ -187,7 +187,7 @@ All right. In Washington, right now, there is, as you know, much trouble with sc
 Well, I'm not so sure. I think, well, of course, I think we would like to see what kind of things these investigations would come up with. But maybe President Clinton would like to show that he is really quite independent in terms of pursuing these foreign policy objectives, and to show that he has not completely succumbed to the influence and pressure of people with money wherever you know from the world where they're from. So I don't necessarily think that now because of these investigations, which are of course very serious, that would completely undermine his ability to stand up and speak up for human rights in Asia.
 
 [00:26:44] Art Bell:  
-You have the Times Magazine of London last month rated you as one of the world's 100 most powerful women. If the Chinese take over Hong Kong and shut down the press, the freedom of association, assembly, and protest, where will your power base come from?
+You have- the Times Magazine of London last month rated you as one of the world's 100 most powerful women. If the Chinese take over Hong Kong and shut down the press, the freedom of association, assembly, and protest, where will your power base come from?
 
 [00:27:05] Emily Lau Wai-hing:  
 Well, I don't really believe I'm one of the 100 most powerful women in the world. I don't believe that for one minute. If you come and look at me, you will see that I'm quite quite powerless in the sense that, as I said before, this communist giant, very few people in Hong Kong can look that powerful. But of course, my power base, as an elected politician, has to come from the people.
@@ -199,34 +199,34 @@ Yes.
 And if the people don't want to stand up, then there is, you know, not very much power remaining in me.
 
 [00:27:40] Art Bell:  
-All right. Let's talk about that. You don't seem very hopeful that the people will stand up. Right now, when I listen to your as I listen to your voice in the first half hour of the interview, you sound somewhat discouraged about the people of Hong Kong. Is that unfair?
+All right. Let's talk about that. You don't seem very hopeful that the people will stand up. Right now, when I listen to your- as I listen to your voice in the first half hour of the interview, you sound somewhat discouraged about the people of Hong Kong. Is that unfair?
 
 [00:28:00] Emily Lau Wai-hing:  
-No, no. And and of course, I mean, for journalists, for people who've been in Hong Kong in the last few months and have seen our demonstrations, they they they find it very amazing that so few people bothered to demonstrate. In many cases, the number of foreign journalists outnumber the demonstrators, and they have put this question to me time and time again. They say, "Where are the people? Where are the people?"
+No, no. And of course, I mean, for journalists, for people who've been in Hong Kong in the last few months and have seen our demonstrations, they find it very amazing that so few people bothered to demonstrate. In many cases, the number of foreign journalists outnumber the demonstrators, and they have put this question to me time and time again. They say, "Where are the people? Where are the people?"
 
 [00:28:25] Art Bell:  
 Yes.
 
 [00:28:26] Emily Lau Wai-hing:  
-And so it is. It's true that people just feel you know. They just feel that it is useless to take to the streets. They don't think we can change China, and also, of course, they feel quite comfortable right now. I mean, in Hong Kong, it's not as if we are all terribly intimidated yet, and and and the economy is not doing too badly. So the people feel they're okay. But if the if and when the crackdown comes, I guess people will want to rush out and and and show you know how they feel.
+And so it is. It's true that people just feel you know. They just feel that it is useless to take to the streets. They don't think we can change China, and also, of course, they feel quite comfortable right now. I mean, in Hong Kong, it's not as if we are all terribly intimidated yet, and the economy is not doing too badly. So the people feel they're okay. But if the- if and when the crackdown comes, I guess people will want to rush out and show, you know, how they feel.
 
 [00:29:00] Art Bell:  
 Would you lead them if it comes to that?
 
 [00:29:03] Emily Lau Wai-hing:  
-Well, it's not a question of me leading them. I think I would want to demonstrate with the people, and I have been demonstrating, but not too many of them bothered to come out with us, and that's why it is really sad. When I was in Washington D.C. last week or two weeks ago, I was asked whether we in Hong Kong have ever heard of Belgrade, where the people demonstrated for eighty, ninety days nonstop. And of course, Hong Kong is not Belgrade, but I think the Hong Kong people must learn that they have to stand up for their rights.
+Well, it's not a question of me leading them. I think I would want to demonstrate with the people, and I have been demonstrating, but not too many of them bothered to come out with us, and that's why it is really sad. When I was in Washington D.C. last week or two weeks ago, I was asked whether we in Hong Kong have ever heard of Belgrade, where the people demonstrated for 80, 90 days nonstop. And of course, Hong Kong is not Belgrade, but I think the Hong Kong people must learn that they have to stand up for their rights.
 
 [00:29:40] Art Bell:  
 Well, isn't it true, Emily, that sometimes you don't know what you have lost until it is gone, and that the current generation of young people in Hong Kong have never known anything but freedom, and so they may not know what they have lost until it is gone.
 
 [00:29:57] Emily Lau Wai-hing:  
-Well, if that's the case, it's very sad, and we have actually even a cruder expression. It's your tears only come out when you see the coffin. I mean that's terrible, and that's what we are doing, urging them not to wait until they see the coffin, but stand up now because it is not that difficult to envisage losing our freedoms. All they have to do is look across the border, then they know what to expect. And and sometimes I get a bit exasperated with the people saying, oh well, oh well, there's not much we can do. I said, what do you mean? Come on, stand up and fight.
+Well, if that's the case, it's very sad, and we have actually even a cruder expression. It's "Your tears only come out when you see the coffin." I mean that's terrible, and that's what we are doing, urging them not to wait until they see the coffin, but stand up now because it is not that difficult to envisage losing our freedoms. All they have to do is look across the border, then they know what to expect. And sometimes I get a bit exasperated with the people saying, "Oh well, oh well, there's not much we can do." I said, "What do you mean? Come on, stand up and fight."
 
 [00:30:35] Art Bell:  
 Do many Hong Kong residents regularly go across the border and experience what is in China, or is that not the case?
 
 [00:30:45] Emily Lau Wai-hing:  
-Oh no, many of them go. They have relatives and friends. Oh, any holiday, any any time, there are many people who go in, come in and out of China, and people from China come to Hong Kong as well. So it's not as if they don't know. And also, of course, our future chief executive, Mr. C. H. Tung, the one who will replace Governor Chris Patten, has said that he has a lot of admiration for Singapore. So he wants us to be like Singapore. Don't talk about politics; just make money.
+Oh no, many of them go. They have relatives and friends. Oh, any holiday or any time, there are many people who go in, come in and out of China, and people from China come to Hong Kong as well. So it's not as if they don't know. And also, of course, our future chief executive, Mr. C. H. Tung, the one who will replace Governor Chris Patten, has said that he has a lot of admiration for Singapore. So he wants us to be like Singapore. Don't talk about politics; just make money.
 
 [00:31:16] Art Bell:  
 Just make money.
@@ -235,16 +235,16 @@ Just make money.
 Do you think that a political crackdown, and there must be one in all of these areas, will stifle the ability to make money? I mean, there will be an effect if they really begin to crack down in all of these areas. The money will be squeezed, won't it?
 
 [00:31:37] Emily Lau Wai-hing:  
-Well, if you hear what some business people say, you may not, you know, think like that 100%. Because some of the business people seem to be prepared for some kind of crackdown, and then they say they also operate in some very repressive countries, including, you know, Burma and other places. So they say, big deal. I mean, if there is money to be made, I'll go there and forget about human rights. But what they do not want, of course, is uncertainty or where the society is very chaotic. That's that what they don't want. A crackdown, so long as it is contained. they think they can still make money.
+Well, if you hear what some business people say, you may not, you know, think like that 100%. Because some of the business people seem to be prepared for some kind of crackdown, and then they say they also operate in some very repressive countries, including, you know, Burma and other places. So they say, big deal. I mean, if there is money to be made, I'll go there and forget about human rights. But what they do not want, of course, is uncertainty or where the society is very chaotic. That's that what they don't want. A crackdown, so long as it is contained, they think they can still make money.
 
 [00:32:18] Art Bell:  
 What will happen to the free market now? Americans have heard it is very expensive to rent an apartment, for example, in Hong Kong. Very, very expensive.
 
 [00:32:28] Emily Lau Wai-hing:  
-It is true, and and some people are quite surprised because some some expect that you know with 1997 coming, the economy and everything will you know will have a will experience a downturn. But instead, I mean, the economy is still buoyant, and the stock market is going through the roof. And of course, we are seeing Chinese money coming in, taking part to prop up the economy. But we also see some people feeling quite confident because 1997 is here already. If if the thing hasn't gone down the tube, that may maybe it won't, and so they they they all come in and buy, and hence you see this feeling of a euphoria.
+It is true, and some people are quite surprised because some expect that you know with 1997 coming, the economy and everything will, you know, will have a- will experience a downturn. But instead, I mean, the economy is still buoyant, and the stock market is going through the roof. And of course, we are seeing Chinese money coming in, taking part to prop up the economy. But we also see some people feeling quite confident because 1997 is here already. If the thing hasn't gone down the tube, that may- maybe it won't, and so they all come in and buy, and hence you see this feeling of a euphoria.
 
 [00:33:11] Art Bell:  
-What do you think will occur with investment after after the takeover?
+What do you think will occur with investment after the takeover?
 
 [00:33:17] Emily Lau Wai-hing:  
 Well, I certainly hope nothing drastic will take place and scare the investors, whether it's local or foreign. And I think on this we are quite united, whether we are members of the pro-democracy lobby or not. I think we want Hong Kong to stay as a as an international business and financial centre and remain very attractive to local and foreign investors. And I don't think the Chinese want to tamper with that, so on the economic side, the things look more positive.
@@ -253,13 +253,13 @@ Well, I certainly hope nothing drastic will take place and scare the investors, 
 If there is a crackdown on the press, freedom of association, assembly, and protest, surely these short days before the takeover, people like you must be preparing for alternative means of distribution of information and so forth, just in case. Are you doing any work like that now?
 
 [00:34:14] Emily Lau Wai-hing:  
-Well, not really. If you say we are going to publish something underground and then distribute it, then I think we will get arrested even more quickly. And then, of course, we want to use the internet. And and but if they want to block it, like they did in China, they can do that as well. So and it's not easy for us to have our own radio station to broadcast to the people. So I think the means are quite limited. Art and and what we are working towards is not so much of looking at these alternative means, but rather putting pressure on them to say you don't do it. Let us keep our freedoms.
+Well, not really. If you say we are going to publish something underground and then distribute it, then I think we will get arrested even more quickly. And then, of course, we want to use the internet. And- but if they want to block it, like they did in China, they can do that as well. So and it's not easy for us to have our own radio station to broadcast to the people. So I think the means are quite limited, Art, and what we are working towards is not so much of looking at these alternative means, but rather putting pressure on them to say you don't do it. Let us keep our freedoms.
 
 [00:34:55] Art Bell:  
-Well, the internet is a very powerful tool. What can you tell me about China? I see a few Chinese on the internet. It seems like sometimes, but very very few. Have they completely shut it down, or what's going on now?
+Well, the internet is a very powerful tool. What can you tell me about China? I see a few Chinese on the internet. It seems like sometimes, but very, very few. Have they completely shut it down, or what's going on now?
 
 [00:35:13] Emily Lau Wai-hing:  
-Well, I think they have to route it through some kind of approved service provider or something like that. So and they can block sites that they think are unacceptable. So over there is very much controlled, but nevertheless, I think it provides a lot of opportunities. But here in Hong Kong, we are still quite free, and and so I just hope that you know the Chinese government can be encouraged into you know giving the people a bit of a more of a free hand.
+Well, I think they have to route it through some kind of approved service provider or something like that. So and they can block sites that they think are unacceptable. So over there is very much controlled, but nevertheless, I think it provides a lot of opportunities. But here in Hong Kong, we are still quite free, and so I just hope that you know the Chinese government can be encouraged into you know giving the people a bit of a more of a free hand.
 
 [00:35:43] Art Bell:  
 All right, we have a link now to your website from Hong Kong directly from Hong Kong, the English language portion of your website. People can go to my website now and see that. I hope that will remain true after July. What are you putting on your website to tell the world?
@@ -268,16 +268,16 @@ All right, we have a link now to your website from Hong Kong directly from Hong 
 Oh, all sorts of things: my life history, and also the speeches I've made, the articles I've written, and interviews and so on. It's very, very interesting, and I certainly would urge people to spend some time to look at it. And also, please send me your comments.
 
 [00:36:20] Art Bell:  
-All right. What is going to happen to the the infrastructure in Hong Kong? The police, for example. What What will happen there?
+All right. What is going to happen to the infrastructure in Hong Kong? The police, for example. What will happen there?
 
 [00:36:30] Emily Lau Wai-hing:  
-Well, I mean, ostensibly we are told that everything will not change, but of course, I mean, the leader will change, and hence the policy may change. So, if they are really going to crack down on their political enemies, then surely they will use the police. They will use the Commission against Corruption. They will use all these law enforcement agencies to go after us. So, so that is the concern, and and and so it is mainly a question of political freedom. With the other things, I think they may be quite relaxed. I mean, they want to make money. Everybody wants to get rich, but it's just that they cannot stand criticisms. So those who dare to dissent may, you know, get into trouble.
+Well, I mean, ostensibly we are told that everything will not change, but of course, I mean, the leader will change, and hence the policy may change. So, if they are really going to crack down on their political enemies, then surely they will use the police. They will use the Commission against Corruption. They will use all these law enforcement agencies to go after us. So that is the concern, and so it is mainly a question of political freedom. With the other things, I think they may be quite relaxed. I mean, they want to make money. Everybody wants to get rich, but it's just that they cannot stand criticisms. So those who dare to dissent may, you know, get into trouble.
 
 [00:37:17] Art Bell:  
 So if a newspaper writes an editorial that is anti-Chinese, the police could be ordered to go in and close down a newspaper. Do you think the Hong Kong police would just simply take those orders and do it.
 
 [00:37:32] Emily Lau Wai-hing:  
-Well, I don't know. That is the short answer, because in the past they have worked under British colonial rule. In future, they will work under Chinese rule, and many of them would tell you that they carry out orders. If their leaders should decide to make such orders, I would not be surprised that some of them would would be quite willing to carry them out.
+Well, I don't know. That is the short answer, because in the past they have worked under British colonial rule. In future, they will work under Chinese rule, and many of them would tell you that they carry out orders. If their leaders should decide to make such orders, I would not be surprised that some of them would be quite willing to carry them out.
 
 [00:37:58] Art Bell:  
 That's very sad. That's very sad.
@@ -289,13 +289,13 @@ That's also a fact, isn't it?
 Yes, many people in America ask such sad questions about their own military, and it is it is very sad to contemplate. So, you think they might carry enough of them would carry out the orders that the Chinese would not have to bring in their own police or even their military to proceed with this crackdown.
 
 [00:38:26] Emily Lau Wai-hing:  
-No, I think I think I think that's possible. And anyway, I was arrested last December.
+No, I think that's possible. And anyway, I was arrested last December.
 
 [00:38:32] Art Bell:  
-You were
+You were?
 
 [00:38:33] Emily Lau Wai-hing:  
-By the Hong Kong police
+By the Hong Kong police.
 
 [00:38:35] Art Bell:  
 For what?
@@ -304,10 +304,10 @@ For what?
 It's not as if we're just talking about something in the future.
 
 [00:38:39] Art Bell:  
-Oh, arrested right now?
+Oh, arrested?
 
 [00:38:40] Emily Lau Wai-hing:  
-It's still British rule.
+Right now, it's still British rule.
 
 [00:38:41] Art Bell:  
 Arrested for what, Emily?
@@ -319,22 +319,22 @@ For demonstrating, and that was we're talking about the 11th of December last ye
 Right.
 
 [00:39:59] Emily Lau Wai-hing:  
-So there were about only thirty, forty odd of us, very small number. There were over five hundred policemen there to deal with us. I mean, it was really pathetic. And then, of course, we refused to go into this so-called designated area to demonstrate. We wanted to demonstrate near the entrance so that when these people arrived to cast their vote, they could see us. The police said, "No, you can't." So we decided to just march around the block because the the whole place was you know there were barriers everywhere, so we we were marching and suddenly we saw a part there was no barrier, so we tried to cross the road to go over to near the entrance, and all these policemen descended upon us and tried to push us back. So what did we do? We sat on the road. We actually lay on the road, and they say if you don't get up, you're breaking the law. We're going to arrest you, and we refused to get up. We we lay there for half an hour. They came, lifted us up one by one, put us in the police truck, drove us back to the Wan Chai police station, and kept us there for over four hours. So that happened in December.
+So there were about only 30, 40-odd of us, very small number. There were over 500 policemen there to deal with us. I mean, it was really pathetic. And then, of course, we refused to go into this so-called designated area to demonstrate. We wanted to demonstrate near the entrance so that when these people arrived to cast their vote, they could see us. The police said, "No, you can't." So we decided to just march around the block because the whole place was, you know, there were barriers everywhere, so we were marching and suddenly we saw a part. There was no barrier, so we tried to cross the road to go over to near the entrance, and all these policemen descended upon us and tried to push us back. So what did we do? We sat on the road. We actually lay on the road, and they say, "If you don't get up, you're breaking the law. We're going to arrest you," and we refused to get up. We lay there for half an hour. They came, lifted us up one by one, put us in the police truck, drove us back to the Wan Chai police station, and kept us there for over four hours. So that happened in December.
 
 [00:41:13] Art Bell:  
 After the takeover, of course the consequences of a demonstration of that sort could be much worse.
 
 [00:41:22] Emily Lau Wai-hing:  
-Oh, you're right. Because we were not we were not prosecuted in the end. The government decided not to press any charges, and so that was the end of the matter. And in fact, a journalist came to interview me a few weeks ago, and he said he had just been to see a banker. The banker told him that he was very pleased that I was arrested. Why? Because he said, or he was, of course, was very optimistic, very confident about about the future. The banker, but he somehow feels that you know people like me would be arrested again in future by the Chinese, but now because the British have set a precedent of arresting me, so in future when I'm arrested by the Chinese, nobody, including people like you Art, should be surprised or concerned. You should then shrug your shoulders and say, Oh, that poor girl again. Oh, Chris Patten arrested her in '96. Oh, now the Communists are arresting her in '97 or '98. Oh, big deal.
+Oh, you're right. Because we were not we were not prosecuted in the end. The government decided not to press any charges, and so that was the end of the matter. And in fact, a journalist came to interview me a few weeks ago, and he said he had just been to see a banker. The banker told him that he was very pleased that I was arrested. Why? Because he said, or he was, of course, was very optimistic, very confident about the future. The banker, but he somehow feels that you know people like me would be arrested again in future by the Chinese, but now because the British have set a precedent of arresting me, so in future when I'm arrested by the Chinese, nobody, including people like you, Art, should be surprised or concerned. You should then shrug your shoulders and say, "Oh, that poor girl again. Oh, Chris Patten arrested her in '96. Oh, now the Communists are arresting her in '97 or '98. Oh, big deal."
 
 [00:42:26] Art Bell:  
-No big surprise, huh? The American people have been said to have been very lazy, lazy about their democracy, and it sounds to me like you're saying the people of Hong Kong are lazy about their democracy. True.
+No big surprise, huh? The American people have been said to have been very lazy, lazy about their democracy, and it sounds to me like you're saying the people of Hong Kong are lazy about their democracy. True?
 
 [00:42:43] Emily Lau Wai-hing:  
 You're absolutely right.
 
 [00:42:46] Art Bell:  
-Well, the American people then should watch very closely what happens in in Hong Kong in the coming months. All right, Emily, we are going to open the phone lines and let you talk to the American people in the next hour if you can stay. All right. All right. Good. Emily Lau is my guest, a member of the Hong Kong Legislative Council. If it can happen there, it can happen here.
+Well, the American people then should watch very closely what happens in Hong Kong in the coming months. All right, Emily, we are going to open the phone lines and let you talk to the American people in the next hour if you can stay. All right? All right. Good. Emily Lau is my guest, a member of the Hong Kong Legislative Council. If it can happen there, it can happen here.
 
 [00:43:40] Unknown Speaker 1:  
 Worldwide humiliation.
@@ -343,7 +343,7 @@ Worldwide humiliation.
 You may never have been there, but Hong Kong is one of the most beautiful places in the entire world. It's free, it's fun, it's rich, it's capitalist, and it's about to change. My guest is Emily Lau. She's in Hong Kong. As a matter of fact, she is a member of the Hong Kong Legislative Council. She is a spokesperson for a pro-democracy group there called The Frontier. She's probably going to be in trouble when the takeover occurs in July, we'll hope not, but she probably is going to be. The Chinese people, so far, according to Emily, don't seem to be exactly rallying behind the cause. They're scared, or they're lazy, or we're not sure what the situation is. They're probably unsure of what's going to occur. If you have any questions for Emily Lau, now would be a good time. We're going to devote this hour, as much as possible, to your questions. Emily Lau, a member of the Hong Kong Legislative Council, back in a moment.
 
 [00:46:30] Art Bell:  
-Back now to the other side of the world, and Hong Kong, and Emily Lau, again a member of the Hong Kong Legislative Council, due to be disbanded by law, the new law in July when Hong Kong goes back to China, and the freedom of the press, freedom of association, assembly, protest will all at that time probably end. This was found out this last Sunday when China's legislator voted to dilute the Hong Kong civil liberties laws, and so we're talking about the return. Emily, in the United States, the average couple, I believe, has two point three children per per couple in China. There is a one child per family law. Will that law then apply to Hong Kong?
+Back now to the other side of the world, and Hong Kong, and Emily Lau, again a member of the Hong Kong Legislative Council, due to be disbanded by law, the new law in July when Hong Kong goes back to China, and the freedom of the press, freedom of association, assembly, protest will all at that time probably end. This was found out this last Sunday when China's legislator voted to dilute the Hong Kong civil liberties laws, and so we're talking about the return. Emily, in the United States, the average couple, I believe, has 2.3 children per couple. In China, there is a one-child-per-family law. Will that law then apply to Hong Kong?
 
 [00:47:30] Emily Lau Wai-hing:  
 No, I don't think so. I don't think there are any plans to do that. But in fact, Hong Kong people do not like to have children. Really, the birth rate is the lowest in the world. And Art, if I may just say one thing, is that I I don't think that it is right yet to say that on July first we will lose all our freedoms. It may happen, but I think you know we will not lose everything from day one. Our concern is that you know there could be all kinds of restrictions, but I don't think even I don't think we're going to be like China immediately.
@@ -358,7 +358,7 @@ Yes, maybe not too slowly, but not necessarily in one go on day one. That's the 
 On the other hand, Emily, if there is a very strong reaction, then you're inviting another Tiananmen Square.
 
 [00:49:07] Emily Lau Wai-hing:  
-That's also true. Yes, but but even if it's strong, the stronger that we, the strongest that we've seen in Hong Kong is in '89 when we had a million people taking to the streets in a very peaceful manner. Not one single bottle was broken. So I mean, would you regard that as strong? The peaceful. mean, people out in full force.
+That's also true. Yes, but even if it's strong, the stronger that we- the strongest that we've seen in Hong Kong is in '89 when we had a million people taking to the streets in a very peaceful manner. Not one single bottle was broken. So I mean, would you regard that as strong? Peaceful? I mean, people out in full force?
 
 [00:49:31] Art Bell:  
 Well, strong, strong in numbers, Emily.
@@ -370,7 +370,7 @@ Yeah.
 Strong.
 
 [00:49:34] Emily Lau Wai-hing:  
-So I mean, yes, people have said that. They say, yeah, if you all come out, you will get the crackdown even quickly, more quickly. But I mean, so we're damned if we do and damned if we don't. So, but but I think we must stand up, and and I think China listens a lot.
+So I mean, yes, people have said that. They say, yeah, if you all come out, you will get the crackdown even quickly, more quickly. But I mean, so we're damned if we do and damned if we don't. So, but I think we must stand up, and I think China listens a lot.
 
 [00:49:52] Art Bell:  
 All right.
@@ -397,7 +397,7 @@ Well, will they keep a separation? In other words, the Chinese are very worried 
 Oh, obviously they are. I mean, if you were sitting in Peking, you would probably be concerned as well. But infection being one thing, but even without the infection, I don't think they would like to see a free and democratic Hong Kong. But nevertheless, of course, they are saying that if we allow democracy to flourish in Hong Kong, it could spread like cancer to the rest of the Chinese nation.
 
 [00:51:48] Art Bell:  
-Yes,
+Yes.
 
 [00:51:48] Emily Lau Wai-hing:  
 And so that is their concern, obviously.
@@ -418,19 +418,19 @@ Yes, ma'am, Miss Lau. I pray that your voice will never be silenced.
 Thank you.
 
 [00:52:07] Caller 1 (Liz):  
-I want to ask. I know that many Americans have made a very good living working in Hong Kong. Have you any sense of of what their reaction will be? Will they turn tail and run, or will they stay and fight with you?
+I want to ask. I know that many Americans have made a very good living working in Hong Kong. Have you any sense of what their reaction will be? Will they turn tail and run, or will they stay and fight with you?
 
 [00:52:28] Art Bell:  
 All right. Well, the question then is: The Americans in Hong Kong, Emily, who have made very good money, many foreigners, many Americans. Do you believe they will stay and not worry, or will they flee?
 
 [00:52:40] Emily Lau Wai-hing:  
-Well, I am not very sure because the Americans have been quite quiet. The American business people, some of whom have been quite outspoken in saying that it's important to concentrate on doing business with China, and I have not really heard that many Americans speaking out in favour of human rights and democracy in Hong Kong. It's disappointing. So I don't know. I mean, if things go horribly wrong, then of course they would they would flee, but I just am not very sure that the the ones who are in Hong Kong are really that determined to fight with us.
+Well, I am not very sure because the Americans have been quite quiet. The American business people, some of whom have been quite outspoken in saying that it's important to concentrate on doing business with China, and I have not really heard that many Americans speaking out in favour of human rights and democracy in Hong Kong. It's disappointing. So I don't know. I mean, if things go horribly wrong, then of course they would flee, but I just am not very sure that the ones who are in Hong Kong are really that determined to fight with us.
 
 [00:53:25] Art Bell:  
 Emily, it's very hard to know which is the best course for you, to organize large and peaceful demonstrations that may be taken the wrong way by China, or to quietly wait and see what happens and only begin protest if there are big crackdowns. It's hard to know which is the right or best course.
 
 [00:53:48] Emily Lau Wai-hing:  
-I'm not going to wait. There's no way. I mean, I was in New Zealand yesterday, and then someone asked me and said, "What do you want us to do when you are arrested?" I said, "For heaven's sake, don't wait until I'm arrested before you do something, so don't wait. And and I mean, we we can organize demonstrations, but people will have to come out spontaneously. And I certainly think they should come out now. I wouldn't tell people do do not come out. We don't want to provoke China. Of course, we we don't want to provoke China, but we want to show China we care. And if I can organize a demonstration of a million people tomorrow, I'll do it.
+I'm not going to wait. There's no way. I mean, I was in New Zealand yesterday, and then someone asked me and said, "What do you want us to do when you are arrested?" I said, "For heaven's sake, don't wait until I'm arrested before you do something, so don't wait." And I mean, we can organize demonstrations, but people will have to come out spontaneously. And I certainly think they should come out now. I wouldn't tell people, "Do not come out. We don't want to provoke China." Of course, we don't want to provoke China, but we want to show China we care. And if I can organize a demonstration of a million people tomorrow, I'll do it.
 
 [00:54:26] Art Bell:  
 How about the the Hong Kong press now? Very free when I was there. It is it is no doubt now beginning to chill a little bit. How much change have you noticed in the press there?
