@@ -1148,7 +1148,7 @@ This is not a localized problem, but you know these sort of societal problems se
 All across the country, not just California.
 
 [01:17:34] Richard Perez:  
-Yeah, and you know this is something new for Americans, but if you went to a developing nation such as, for example, Colombia, it's common down there, and to see the utility have rolling blackouts most of the time, and the lights are on and then they're off, and folks have learned to live with it. But I'm not too sure that Americans are prepared to live with it, and I'm not too sure we should live with it, you know. We have things to do, and electricity is pretty much essential for most of them, and we can carry on. You know, what folks can do immediately is energy efficiency, and I'm not saying conserve. I'm not saying turn it off or take that appliance and throw it away. I'm talking about just using it intelligently and making darn sure that it's the most effective type that you can get your hands on.
+Yeah, and you know this is something new for Americans, but if you went to a developing nation such as, for example, Colombia, it's common down there, and to see the utility have rolling blackouts most of the time, and the lights are on and then they're off, and folks have learned to live with it. But I'm not too sure that Americans are prepared to live with it, and I'm not too sure that we should live with it. You know, we have things to do, and electricity is pretty much essential for most of them, and we can carry on. You know, what folks can do immediately is energy efficiency, and I'm not saying conserve. I'm not saying turn it off or take that appliance and throw it away. I'm talking about just using it intelligently and making darn sure that it's the most effective type that you can get your hands on.
 
 [01:18:28] Art Bell:  
 Well,
@@ -1166,7 +1166,7 @@ Washing machines.
 Oh, yes.
 
 [01:18:46] Richard Perez:  
-There's a specialty washers now, and you're starting to see them. We're starting to see them in the major brands like you know Maytag and Frigidaire and Whirlpool. But there have been companies like Staber in Ohio who've been manufacturing very efficient washers for years now. We have one. It takes about 156 watt hours average per load of wash.
+There's specialty washers now, and you're starting to see them. We're starting to see them in the major brands like you know Maytag and Frigidaire and Whirlpool. But there have been companies like Staber in Ohio who've been manufacturing very efficient washers for years now. We have one. It takes about 156 watt-hours average per load of wash.
 
 [01:19:11] Art Bell:  
 Watts?
@@ -1178,10 +1178,10 @@ Yes.
 Watts.
 
 [01:19:13] Richard Perez:  
-156 watt hours.
+156 watt-hours.
 
 [01:19:15] Art Bell:  
-Watt hours, as compared to
+Watt-hours, as compared to...
 
 [01:19:16] Richard Perez:  
 As compared to four to six hundred for other washers.
@@ -1226,13 +1226,13 @@ But hot water heating is a big consumer in most homes, so turn it down and slap 
 Tell me about solar hot water. That's something I don't know a lot about.
 
 [01:20:55] Richard Perez:  
-Well, it's pretty simple. You put a collector up on the roof, and it absorbs the sun's thermal energy and transfers it into the water. And this water is heat is stored in a tank downstairs, there in the service area or wherever your hot water, you know, is.
+Well, it's pretty simple. You put a collector up on the roof, and it absorbs the sun's thermal energy and transfers it into the water. And this water is heated and stored in a tank downstairs, there in the service area or wherever your hot water, you know, is.
 
 [01:21:14] Art Bell:  
 Yes.
 
 [01:21:14] Richard Perez:  
-There are a number of different systems. The most common is a batch heater, and this is for locations like Florida or Southern California where it doesn't freeze. And there, we actually pump the water up to the roof into a tank that's in an insulated enclosure with glass in the front, and we warm up the whole tank. And the area where I live in Oregon, it's not possible because we get numerous hard freezes in the winter. So what we do is we have a flat plate collector. It's about four by ten feet on the roof. It's about four and a half, five inches thick, and we have a glycol and water.
+There are a number of different systems. The most common is a batch heater, and this is for locations like Florida or Southern California where it doesn't freeze. And there, we actually pump the water up to the roof into a tank that's in an insulated enclosure with glass in the front, and we warm up the whole tank. And the area where I live in Oregon, it's not possible because we get numerous hard freezes in the winter. So what we do is we have a flat plate collector. It's about 4 by 10 feet on the roof. It's about four and a half, five inches thick, and we have a glycol and water.
 
 [01:21:50] Art Bell:  
 Excuse me, this collector. What is it?
