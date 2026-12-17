@@ -1283,7 +1283,7 @@ Was intelligent. You know, that was very intelligent. Now, I just I lay out open
 [02:08:00] Art Bell:  
 Good morning, everybody. I'm Art Bell. Good to be here. Great to be here. Actually, it's a beautiful night in the desert. I hope where you are as well. We know it was beautiful in Perth, Australia.
 
-[02:08:11] Unknown Speaker 3:  
+[02:08:11] Art Bell:  
 Oh my!
 
 [02:08:11] Art Bell:  
@@ -1607,7 +1607,7 @@ Well, I'm beginning to believe it is, and you know, there's too much, there's to
 [02:27:39] Art Bell:  
 All right, all right, sir. I've got to leave it there. We're at the bottom of the hour. I appreciate your call and. don't necessarily disagree with you. I'm just not sure. We'll be right back.
 
-[02:28:05] Unknown Speaker 4:  
+[02:28:05] Unknown Speaker 3:  
 Memories will last
 
 [02:29:19] Art Bell:  
@@ -1721,7 +1721,7 @@ You know what, sir? I've got a I do have a heart, and I'm subject to seeing, kno
 [02:36:42] Caller 23:  
 Absolutely, it's inevitable, Art, and you know not only are we facing that, but I think that you know we've made lifelong enemies out of the Serbs. Now they have very long memories about that sort of thing.
 
-[02:36:55] Unknown Speaker 5:  
+[02:36:55] Unknown Speaker 4:  
 Yep.
 
 [02:36:56] Caller 23:  
