@@ -2160,10 +2160,10 @@ Well, you believe it or not, I already have like a YouTube account. I mean, I th
 So. Oh, that happens a lot.
 
 [02:22:49] Michael Marcum:  
-Yeah, but I
+Yeah, but-
 
 [02:22:51] Art Bell:  
-Know. I know. Two years in the bigger scheme of things is is short, but I'm wondering: Did you? Were you jolted by the change in technology? Because we are a fast-moving world. Was there any?
+I know. I know. Two years in the bigger scheme of things is is short, but I'm wondering: Did you? Were you jolted by the change in technology? Because we are a fast-moving world. Was there any?
 
 [02:23:08] Michael Marcum:  
 Yeah, I mean, like I said, basically I had to go to the library and catch up on what I missed.
