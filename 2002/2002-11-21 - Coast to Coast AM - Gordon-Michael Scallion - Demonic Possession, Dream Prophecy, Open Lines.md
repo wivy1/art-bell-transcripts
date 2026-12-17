@@ -566,7 +566,7 @@ Yeah, we are at the point where a terrorist attack on the country would definite
 Hold on, Gordon. Gordon-Michael Scallion is my guest. A repeat of '29 from the High Desert. I'm Art Bell.
 
 [01:04:44] Ross Mitchell:  
-Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:19] Art Bell:  
 It is indeed Gordon-Michael Scallion as my guest. Today we are shortly going to be talking about possession, but a repeat of 1929, the Great Depression, around the corner. You think people are ready for that one? Once again, here is Gordon-Michael Scallion. Well, a repeat of 1929 is really serious stuff. Most Americans today, of course, have absolutely no idea how serious. Do they, Gordon?
@@ -710,7 +710,7 @@ And now we have terrorism is just one more stress plus we can add to this whole 
 Gordon, got to hold it. We're right here at the top of the hour. We'll be right back. Time, time, time indeed. Of us. So the stress has come to the breaking point. I'm Art Bell.
 
 [01:25:43] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:19] Art Bell:  
 Good morning. Gordon-Michael Scallion is here, and there's something in his voice tonight. We'll talk more about that in a moment. Stay right there. We're talking about, of all things, possession. Once again, here is Gordon-Michael Scallion, and I've been interviewing Gordon for years, but tonight I hear, you know, I hear an edge in your voice tonight that I'm unaccustomed to, Gordon. Something it's kind of like something you know, something you're talking all around, something that you know and you haven't quite fully said yet. You know, there's an edge there that I'm trying to identify.
