@@ -199,7 +199,7 @@ You know, when I was a little kid, my parents took me to the Meteor Crater out i
 Oh, maybe. All right. Well, that's a good prediction. I appreciate it. Thank you.
 
 [00:16:38] Caller 3 (Rick):  
-Thank you so much.
+Thank you so much. Bye.
 
 [00:16:39] Art Bell:  
 All right. So WD5, so called, will smack Mars, and in the process reveal well something that shows there were others. Wouldn't that be something? First-time caller line. You are on the air. Hi.
