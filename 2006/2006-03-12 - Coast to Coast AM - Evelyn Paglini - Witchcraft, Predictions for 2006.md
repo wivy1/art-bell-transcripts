@@ -26,7 +26,7 @@ Yeah, back in May.
 In May, no kidding. Yeah. You know, I kind of remember.
 
 [00:09:03] Caller 1 (Michael):  
-Yeah, there was a Dutch station on. We were sequencing. You came in there. It was it was kind of cool.
+Yeah, there was a Dutch station on. We were sequencing. You came in there. It was kind of cool.
 
 [00:09:07] Art Bell:  
 Yeah.
@@ -41,13 +41,13 @@ Congratulations.
 Yeah, it's a lot of fun.
 
 [00:09:23] Art Bell:  
-Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're you're a little bit younger? how would you say we would best go about getting more people interested, young people interested in amateur radios? You well know as you tune across bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we get young people to realize that?
+Oh man, it's a blast. Do you maybe you've got some thoughts since you know you're a little bit younger? How would you say we would best go about getting more people interested, young people interested in amateur radios? You well know as you tune across bands, you know it's older guys that are in there. We've got the internet, and somehow the current population has become so entranced. I'm not saying there's a thing wrong with the internet. God knows I use it all the time, but it's not comparable to the magic of talking to somebody on the other side of the world and doing it through nothing but air. I mean, there's just no comparison. But how do we get young people to realize that?
 
 [00:10:09] Caller 1 (Michael):  
 I'm not exactly sure. What did it for me was contesting. I'm very active in contesting now because it's a lot of fun just to work stations really fast. But yeah, the internet has taken some of it away, but I think a lot of it actually helps because we're able to schedule things and I can meet friends on the air, stuff like that.
 
 [00:10:28] Art Bell:  
-Oh well, the internet and ham radio have meshed big time, no question about it. But it seems like young people use it, and they look at ham radio and they say, "Well, why? You know, I can I can send email to the other side of the world in a flash. Why use radio?"
+Oh well, the internet and ham radio have meshed big time, no question about it. But it seems like young people use it, and they look at ham radio and they say, "Well, why? You know, I can send email to the other side of the world in a flash. Why use radio?"
 
 [00:10:43] Caller 1 (Michael):  
 Yeah, well, there is a certain magic, you know, just putting up a wire in the trees and talking to a country that most people in the United States haven't even heard of.
@@ -56,7 +56,7 @@ Yeah, well, there is a certain magic, you know, just putting up a wire in the tr
 There's not a certain magic; it's total magic.
 
 [00:10:53] Caller 1 (Michael):  
-Yeah,
+Yeah.
 
 [00:10:54] Art Bell:  
 It really is. All right, thank you very much, and congrats on getting to be an extra.
@@ -65,10 +65,10 @@ It really is. All right, thank you very much, and congrats on getting to be an e
 Thanks.
 
 [00:11:00] Art Bell:  
-Take care, buddy. Yeah, somehow we have to keep this hobby alive. There, you know there there are more older people on amateur radio now than certainly when I came in in around 1958, and we have to figure out a way to transfer, to tell people to to let people know that there's this magic involved in as this caller said, you know, throwing a wire up in a tree and transmitting and talking to somebody on the other side of the world, which is wire up in the tree. It's awesome, and we're coming into a sunspot cycle that is really going to be awesome. They say it's going to be the biggest one since ' 58, and so with very low power rigs, people are going to be talking all over the world, even to places where the internet has not yet arrived, islands in the middle of nowhere. Wildcard line, you're on the air. Hello.
+Take care, buddy. Yeah, somehow we have to keep this hobby alive. There, you know, there are more older people on amateur radio now than certainly when I came in around 1958, and we have to figure out a way to transfer, to tell people to let people know that there's this magic involved in as this caller said, you know, throwing a wire up in a tree and transmitting and talking to somebody on the other side of the world, which is wire up in the tree. It's awesome, and we're coming into a sunspot cycle that is really going to be awesome. They say it's going to be the biggest one since '58, and so with very low power rigs, people are going to be talking all over the world, even to places where the internet has not yet arrived, islands in the middle of nowhere. Wildcard line, you're on the air. Hello.
 
 [00:11:58] Caller 2 (Kalum):  
-Hey Art.
+Hey, Art.
 
 [00:11:58] Art Bell:  
 Hey.
@@ -122,22 +122,22 @@ Reincarnated over seven thousand times on this planet alone.
 Now, see, how do you remember that? Everybody I talk to about reincarnation is clear on one thing, and that is conscious memories don't move from life to life.
 
 [00:13:23] Caller 2 (Kalum):  
-Usually, that's the the basis or reference of preferential desire to incarnating and somewhat of the agreement of the space-time.
+Usually, that's the basis or reference of preferential desire to incarnating and somewhat of the agreement of the space-time.
 
 [00:13:36] Art Bell:  
 Well, come on, say it so I can understand it. That's gibberish to me.
 
 [00:13:39] Caller 2 (Kalum):  
-Okay,
+Okay.
 
 [00:13:39] Art Bell:  
-How do you how do you remember a previous life?
+How do you remember a previous life?
 
 [00:13:44] Caller 2 (Kalum):  
-Or do you you know how magnetic tapes work, right?
+Or do you - you know how magnetic tapes work, right?
 
 [00:13:46] Art Bell:  
-Yes,
+Yes.
 
 [00:13:47] Caller 2 (Kalum):  
 You understand that the brain is magnetite, correct?
@@ -155,7 +155,7 @@ All right, I you know most of it I get and I understand what you're saying. You'
 Well, also not only that, but the function of which you are seeing the rise of shadow beings is part of another spectrum of the electromagnetic portion of which multidimensionality exists upon.
 
 [00:15:24] Art Bell:  
-Well, I have thought. Thank you very much. I that was very interesting. I have thought that modern day computers, which frequently vibrate, they actually vibrate. In other words, there are you have a refresh rate with a monitor, for example, and you can set that refresh rate. And as you sit in front of a computer for hours on end, it is my theory, and it's only a theory, that you actually your your brain begins to assimilate the vibrational characteristics of what you've been watching for hours, and that just may give us a peek, a look, an occasional glimpse of what may be another dimension. And I'm talking now about another virtual vibrational state. This will make sense to some of you and be gibberish to others, but I I'm rather convinced that's why modern people are beginning to see things that they just can't account for, you know, little, little movements and shadows and things that might be going on at a different vibrational rate. East of the Rockies, you're on the air. Hello.
+Well, I have thought. Thank you very much. I that was very interesting. I have thought that modern day computers, which frequently vibrate, they actually vibrate. In other words, there are you have a refresh rate with a monitor, for example, and you can set that refresh rate. And as you sit in front of a computer for hours on end, it is my theory, and it's only a theory, that you actually your brain begins to assimilate the vibrational characteristics of what you've been watching for hours, and that just may give us a peek, a look, an occasional glimpse of what may be another dimension. And I'm talking now about another virtual vibrational state. This will make sense to some of you and be gibberish to others, but I'm rather convinced that's why modern people are beginning to see things that they just can't account for, you know, little, little movements and shadows and things that might be going on at a different vibrational rate. East of the Rockies, you're on the air. Hello.
 
 [00:16:41] Caller 3 (Bob):  
 Yes, sir.
@@ -173,7 +173,7 @@ Yes, sir. Welcome.
 I would like if you would have a guest on that would describe the mechanism that would make it possible to shade the equator and as far north as hurricanes and tornadoes like this evening exist, such that there would be less thermal gradient from the equator to the poles, and you could still have essentially the same weather at the pole, but we wouldn't have these violent windstorms.
 
 [00:17:17] Art Bell:  
-All right. Well, I follow you completely. Thank you. I, I don't know. That's toying an awful lot with Mother Nature. I understand you are fed up with the violent storms. I don't blame you for one second. And it's going to get a lot worse before it gets better. I mean, obviously, I, I really don't think there are that many people who no longer believe that we're not in a very rapid transitional moment with the weather. We obviously are. However, something of that magnitude-he's talking about shading an actual portion of the Earth from the Sun to allow the poles to remain roughly the same, but to cool things off-we don't know enough about doing that kind of thing. I'm not saying we couldn't do it. We probably have the ability, technically, to launch stuff that could actually accomplish that. But I think you know, messing around with Mother Nature in that way might have consequences. It's kind of like the consciousness thing. We really don't know what would happen. Possibly nothing good. West of the Rockies, you're on the air. Hello.
+All right. Well, I follow you completely. Thank you. I, I don't know. That's toying an awful lot with Mother Nature. I understand you are fed up with the violent storms. I don't blame you for one second. And it's going to get a lot worse before it gets better. I mean, obviously, I, I really don't think there are that many people who no longer believe that we're not in a very rapid transitional moment with the weather. We obviously are. However, something of that magnitude - he's talking about shading an actual portion of the Earth from the Sun to allow the poles to remain roughly the same, but to cool things off - we don't know enough about doing that kind of thing. I'm not saying we couldn't do it. We probably have the ability, technically, to launch stuff that could actually accomplish that. But I think you know, messing around with Mother Nature in that way might have consequences. It's kind of like the consciousness thing. We really don't know what would happen. Possibly nothing good. West of the Rockies, you're on the air. Hello.
 
 [00:18:23] Caller 4 (Amos):  
 Hello.
@@ -188,7 +188,13 @@ It's off.
 Okay. Good. Proceed.
 
 [00:18:29] Caller 4 (Amos):  
-Oh, Mr. Amos. Amos. Yeah.
+Oh, Mr. Amos.
+
+[00:18:31] Art Bell:  
+Amos?
+
+[00:18:32] Caller 4 (Amos):  
+Yeah.
 
 [00:18:32] Art Bell:  
 All right, Amos.
@@ -203,19 +209,25 @@ Yes.
 Yeah, we talk. Yeah, we talk about, but you never see it. And I got a magnetic motor for you.
 
 [00:18:46] Art Bell:  
-You have a motor for me. Yeah. Is this a motor that that runs on nothing?
+You have a motor for me?
+
+[00:18:47] Caller 4 (Amos):  
+Yeah.
+
+[00:18:48] Art Bell:  
+Is this a motor that runs on nothing?
 
 [00:18:51] Caller 4 (Amos):  
-Yeah, it went on on magnetic. I I made it half a long time, but now I got the whole thing all, all how you call it, all put in a box and everything waiting to send it, wait to you. All
+Yeah, it went on magnetic. I made it half a long time, but now I got the whole thing all, all how you call it, all put in a box and everything waiting to send it, wait to you.
 
 [00:19:05] Art Bell:  
-Right. The way, okay, sir. Listen very carefully to me. What you're going to have to do is send it to the Premiere Radio Network, and they will get it to me. I'm no longer accepting direct mail here, so you're going to have to send it to Premiere, and I would be, as I've always said, more than happy to examine it if it's a real McCoy.
+All right. The way, okay, sir. Listen very carefully to me. What you're going to have to do is send it to the Premiere Radio Network, and they will get it to me. I'm no longer accepting direct mail here, so you're going to have to send it to Premiere, and I would be, as I've always said, more than happy to examine it if it's a real McCoy.
 
 [00:19:24] Caller 4 (Amos):  
 Oh, it is. I got the whole thing all put together.
 
 [00:19:27] Art Bell:  
-Okay, I've got it. Okay. So you you get it to Premiere Radio Networks, all right? Once again, let's plunge back into open lines. First time caller line, you're on the air. Good morning,
+Okay, I've got it. Okay. So you get it to Premiere Radio Networks, all right? Once again, let's plunge back into open lines. First-time caller line, you're on the air. Good morning,
 
 [00:19:50] Caller 5:  
 Mr. Art Bell. Good morning, sir.
@@ -260,7 +272,7 @@ Oh come on!
 Thirteen years. Legend crap has got to stop.
 
 [00:20:20] Caller 5:  
-Thirteen years I've grown up with you. Thirteen years of listening to you and and being fascinated by your side, fighting with with you by your side, laughing with you by your side, crying with you by your side. Not at all. You've done it all.
+Thirteen years I've grown up with you. Thirteen years of listening to you and being fascinated by your side, fighting with you by your side, laughing with you by your side, crying with you by your side. Not at all. You've done it all.
 
 [00:20:38] Art Bell:  
 Well, I don't know. You're just trying. This is just called to make me feel old, isn't it?
@@ -272,25 +284,25 @@ Well, hey, that means I'm old too. So let's not go there.
 All right.
 
 [00:20:47] Caller 5:  
-I I had to come up with a gift for you. You don't come to Chicago much.
+I had to come up with a gift for you. You don't come to Chicago much.
 
 [00:20:51] Art Bell:  
 Not a lot.
 
 [00:20:52] Caller 5:  
-No. So I
+No. So I -
 
 [00:20:53] Art Bell:  
-Mostly I go through Chicago. Chicago is the kind of place that you know you you land at O'Hare and then you take off from O'Hare and you go wow that Chicago under that mess there,
+Mostly I go through Chicago. Chicago is the kind of place that you know you land at O'Hare and then you take off from O'Hare and you go wow that Chicago under that mess there,
 
 [00:21:01] Caller 5:  
 Absolutely. Yeah. So I, I came up with a gift for you,
 
 [00:21:05] Art Bell:  
-And that would be
+And that would be?
 
 [00:21:06] Caller 5:  
-Your your deep voiced announcer. I cannot remember his name,
+Your deep-voiced announcer. I cannot remember his name,
 
 [00:21:11] Art Bell:  
 Ross Mitchell.
@@ -314,7 +326,7 @@ I see.
 And it's actually the title.
 
 [00:21:27] Art Bell:  
-Well, then email email it to me.
+Well, then email it to me.
 
 [00:21:29] Caller 5:  
 I will do that.
@@ -326,7 +338,7 @@ You know how to do that, right?
 Absolutely.
 
 [00:21:33] Art Bell:  
-All right. All right. That would be. Let me give it to everybody. You and everybody. Art Bell at that's A R T B E L L. Very easy. A R T B E L L at A O L dot com or Art Bell, preferably I think at `mindspring.com`. That'd be the main one. Art Bell at `mindspring.com`. So there you have it. Get it to me, and I'll take a look. If it's a Ross kind of bit of material, I'll forward it on. Wildcard line, you're on the air. Good morning.
+All right. All right. That would be. Let me give it to everybody. You and everybody. Art Bell at that's A R T B E L L. Very easy. A R T B E L L at `aol.com` or Art Bell, preferably I think at `mindspring.com`. That'd be the main one. Art Bell at `mindspring.com`. So there you have it. Get it to me, and I'll take a look. If it's a Ross kind of bit of material, I'll forward it on. Wildcard line, you're on the air. Good morning.
 
 [00:22:04] Caller 6:  
 Good morning. Hi. Hi. I'm a local ham operator in Michigan.
@@ -341,10 +353,10 @@ Son has also been licensed. His call sign's KD.
 No, no, no, no, no, no, no. Don't do that. That'll identify your location, sir.
 
 [00:22:19] Caller 6:  
-Oh, okay. And he started a program called Ham Kids to start to to get youth involved. We get into the hobby, and there isn't many youth.
+Oh, okay. And he started a program called Ham Kids to start to get youth involved. We get into the hobby, and there isn't many youth.
 
 [00:22:28] Art Bell:  
-No, there isn't. There certainly are not. and and my question would be, how is he doing it? What enticement, when he talks to other young people, is he using?
+No, there isn't. There certainly are not. And my question would be, how is he doing it? What enticement, when he talks to other young people, is he using?
 
 [00:22:38] Caller 6:  
 A lot to do with the space station, and then.
@@ -368,7 +380,7 @@ Yeah.
 Yeah, and then talking with people all around the world seems to be a real big attraction for youth, and then you know people of all ages.
 
 [00:23:15] Art Bell:  
-Well, the the problem again is that you know people, young people, will say, "Well, I can do that on my computer," and somehow we've got to we've got to ingrain in today's young people how much fun the magic is of of being able to do it through the air with, as the caller said a little while ago, nothing more than a wire up in the tree. It's magic. Radio is magic. It's always been magic. And I I should go on to add this that my entry into amateur radio guided my entire life. It got me jobs. You know, amateur radio is a fraternity in which other members frequently help each other out. It's like a secret society. We don't have a special handshake, but we have special numbers we use, and it's all I can tell you is that it shaped my entire life. And then my movement from amateur radio into commercial radio was a natural. You know, I entered in the technical end of things, and I'm still there. And then, of course, this side of the microphone. So it shaped my whole life. That's how much I have to thank amateur radio for. Now, again, today's youth looks at a computer and says, Ah, you know, I can do that with a computer. No, you can't. No, you can't. And in an emergency, that's certainly one appeal. You may have noticed that newspapers and radio stations, when all other communications are down, and believe me, cell phones go down like matchsticks. And when there's an emergency, the hams get through, when nobody else does. East of the Rockies, you're on the air. Hello.
+Well, the problem again is that you know people, young people, will say, "Well, I can do that on my computer," and somehow we've got to we've got to ingrain in today's young people how much fun the magic is of being able to do it through the air with, as the caller said a little while ago, nothing more than a wire up in the tree. It's magic. Radio is magic. It's always been magic. And I should go on to add this that my entry into amateur radio guided my entire life. It got me jobs. You know, amateur radio is a fraternity in which other members frequently help each other out. It's like a secret society. We don't have a special handshake, but we have special numbers we use, and it's all I can tell you is that it shaped my entire life. And then my movement from amateur radio into commercial radio was a natural. You know, I entered in the technical end of things, and I'm still there. And then, of course, this side of the microphone. So it shaped my whole life. That's how much I have to thank amateur radio for. Now, again, today's youth looks at a computer and says, Ah, you know, I can do that with a computer. No, you can't. No, you can't. And in an emergency, that's certainly one appeal. You may have noticed that newspapers and radio stations, when all other communications are down, and believe me, cell phones go down like matchsticks. And when there's an emergency, the hams get through, when nobody else does. East of the Rockies, you're on the air. Hello.
 
 [00:25:00] Caller 7 (Ellen):  
 Hello?
@@ -389,7 +401,7 @@ This is Ellen, and I'm in Nebraska.
 Hello, Ellen.
 
 [00:25:09] Caller 7 (Ellen):  
-I'm calling because I had a vision that I am concerned might come true, and I don't usually have this kind of a vision. I saw a big cargo ship in a river, and to the left of it, to the west of it, was a building about six floors high and two, if not three, blocks long. And suddenly, the the shore end of the building just totally collapsed, and the rest of it collapsed in that direction. And at the same time, I got the word Philadelphia.
+I'm calling because I had a vision that I am concerned might come true, and I don't usually have this kind of a vision. I saw a big cargo ship in a river, and to the left of it, to the west of it, was a building about six floors high and two, if not three, blocks long. And suddenly, the shore end of the building just totally collapsed, and the rest of it collapsed in that direction. And at the same time, I got the word Philadelphia.
 
 [00:25:50] Art Bell:  
 Philadelphia.
@@ -413,13 +425,13 @@ It just comes to me. I don't know. I've never had anything quite like this befor
 That's quite a vision, all right. Did you have it once, or is it one of these repeated things?
 
 [00:26:22] Caller 7 (Ellen):  
-No, no. It just-I've never had anything go like this, you know. Especially with a word, you know. And this is not a a place that I would ever visit or envision.
+No, no. It just - I've never had anything go like this, you know. Especially with a word, you know. And this is not a place that I would ever visit or envision.
 
 [00:26:33] Art Bell:  
 Right.
 
 [00:26:34] Caller 7 (Ellen):  
-It was-I was just walking across the room, getting ready to sit down, and here came this thing, you know, with an announcement, and I couldn't help thinking there was a reason why I was getting it.
+It was - I was just walking across the room, getting ready to sit down, and here came this thing, you know, with an announcement, and I couldn't help thinking there was a reason why I was getting it.
 
 [00:26:46] Art Bell:  
 And maybe there's a reason why you got through on the phones tonight.
@@ -428,10 +440,10 @@ And maybe there's a reason why you got through on the phones tonight.
 I think so too.
 
 [00:26:50] Art Bell:  
-Maybe I
+Maybe.
 
 [00:26:50] Caller 7 (Ellen):  
-Actually had my cousin email you today for fear I wouldn't get through. I've been trying for three or four nights.
+I actually had my cousin email you today for fear I wouldn't get through. I've been trying for three or four nights.
 
 [00:26:55] Art Bell:  
 All right. Well, it is now duly registered, I assure you. And if you are correct, why? Of course, we'll have you back. And oh
@@ -455,10 +467,10 @@ I am in York, Nebraska, right now.
 Okay.
 
 [00:27:44] Caller 8:  
-I'm calling about your show last night about the the Phoenix Lights.
+I'm calling about your show last night about the Phoenix Lights.
 
 [00:27:50] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:27:51] Caller 8:  
 And what was really strange is when I was listening to it last night, I didn't have any cell phone signal out in the middle of Wyoming because there was a blizzard. But when that was happening, I was with meeting my wife. Where I met my wife was at the Grand Canyon.
@@ -467,7 +479,7 @@ And what was really strange is when I was listening to it last night, I didn't h
 Yes, sir.
 
 [00:28:06] Caller 8:  
-And we we have pictures of these lights at the Grand Canyon. There was three orbs hovering around the south rim of the Grand Canyon for like 20 minutes.
+And we have pictures of these lights at the Grand Canyon. There was three orbs hovering around the south rim of the Grand Canyon for like 20 minutes.
 
 [00:28:14] Art Bell:  
 How good is your photography?
@@ -479,7 +491,7 @@ Well, it's good enough that you can actually see the solid orbs.
 Oh my! All right. And do you have the ability to get these photographs to me? Can you scan them? Can you, in some way, get them to me?
 
 [00:28:34] Caller 8:  
-Yes, I can. I can email them to to your email address, either at the AOL or the Mindspring.
+Yes, I can. I can email them to your email address, either at the AOL or the Mindspring.
 
 [00:28:39] Art Bell:  
 Please do that post haste. How long have you? How long have you been hanging on? Well, obviously, this entire time. Have you sent these photographs elsewhere?
@@ -491,13 +503,13 @@ No, I haven't.
 Why not?
 
 [00:28:53] Caller 8:  
-For fear of being called a kook, or or they're not real.
+For fear of being called a kook, or they're not real.
 
 [00:28:59] Art Bell:  
 All right. Well, you won't get that from me. So
 
 [00:29:01] Caller 8:  
-I understand that. And and the the thing that really really got me going last night was when they the guest that you had on said they were moving towards the Tucson area.
+I understand that. And the thing that really really got me going last night was when they the guest that you had on said they were moving towards the Tucson area.
 
 [00:29:14] Art Bell:  
 That's right.
@@ -506,7 +518,7 @@ That's right.
 And between Tucson and Phoenix, I have a buddy who lives in Casa Grande, which is right in the middle of Tucson and Phoenix. It's actually closer to Phoenix, but he saw the same lights as well.
 
 [00:29:31] Art Bell:  
-Yeah, well, a whole lot of people saw them. Get that to me, post haste, please, and I'll get it up. If it's a really good stuff, I'll not only get it up for the audience, but we'll get them examined. That case is going to continue to be examined for a very long time, but fresh evidence like that and good quality photographs will really add to the mix. So, anybody else hanging on to evidence? Why would you hang on to evidence like that? Well, I guess I do understand. Nobody wants to be called a kook, but if you have actual photographic evidence of that kind of thing, please, by all means, get it to me. We'll get it examined. First time caller line, you're on the air. Hello.
+Yeah, well, a whole lot of people saw them. Get that to me, post haste, please, and I'll get it up. If it's a really good stuff, I'll not only get it up for the audience, but we'll get them examined. That case is going to continue to be examined for a very long time, but fresh evidence like that and good quality photographs will really add to the mix. So, anybody else hanging on to evidence? Why would you hang on to evidence like that? Well, I guess I do understand. Nobody wants to be called a kook, but if you have actual photographic evidence of that kind of thing, please, by all means, get it to me. We'll get it examined. First-time caller line, you're on the air. Hello.
 
 [00:30:09] Caller 9 (Amy):  
 Hi, this is Amy in Kansas City.
@@ -518,7 +530,7 @@ Hey there.
 Hi. I had a really terrifying dream the other night. Can I tell you about it?
 
 [00:30:17] Art Bell:  
-You may. it's it doesn't involve a a big fish place in Philly, does it?
+You may. It's - it doesn't involve a big fish place in Philly, does it?
 
 [00:30:22] Caller 9 (Amy):  
 No, it doesn't.
@@ -536,7 +548,7 @@ Really.
 And I've never had a dream where time just stopped. It felt like.
 
 [00:30:39] Art Bell:  
-Well, all right. Wait. Back up. Back up. I I describe to me. I mean, it's unimaginable that time would stop. Otherwise, how could you dream of it, unless time had stopped for everything and everybody except you?
+Well, all right. Wait. Back up. Back up. I describe to me. I mean, it's unimaginable that time would stop. Otherwise, how could you dream of it, unless time had stopped for everything and everybody except you?
 
 [00:30:56] Caller 9 (Amy):  
 Well, that's what was so strange. It was like when you watch a DVD and it gets stuck on a scratch or something.
@@ -593,28 +605,28 @@ Oh, we don't even want to think about it. All our roofs still have tarp on it fr
 Yes.
 
 [00:33:40] Caller 10 (Larry):  
-Two things came to mind. One, last night during one of your breaks, I don't know if you played it or a premiere played it or it was local, but there was a PSA that very succinctly explained the glorious and the good and the satisfying parts of ham radios and how they survive when everything else fails, like the telephone lines, cable lines, and everything else.
+Two things came to mind. One, last night during one of your breaks, I don't know if you played it or Premiere played it or it was local, but there was a PSA that very succinctly explained the glorious and the good and the satisfying parts of ham radios and how they survive when everything else fails, like the telephone lines, cable lines, and everything else.
 
 [00:33:59] Art Bell:  
-Yes, I believe that's an ARRL PSA, and I run it on KNYE here in Pahrump, Nevada. Oh, again, sir, it's a matter of trying to describe something that's almost indescribable-the magic that you experience when you transmit through the air. It's just magic.
+Yes, I believe that's an ARRL PSA, and I run it on KNYE here in Pahrump, Nevada. Oh, again, sir, it's a matter of trying to describe something that's almost indescribable - the magic that you experience when you transmit through the air. It's just magic.
 
 [00:34:17] Caller 10 (Larry):  
-Well, there is another way to do that, and that is this. And looking back, what gets young people interested is if a writer was to put it into a mainline teenage action movie or an episodic television show, then teens tend to want to emulate that, and the one and the ones that are really interested will start researching it. They'll go to the ARRL website, and I think you'd see probably thousands of new licenses being issued just for
+Well, there is another way to do that, and that is this. And looking back, what gets young people interested is if a writer was to put it into a mainline teenage action movie or an episodic television show, then teens tend to want to emulate that, and the one and the ones that are really interested will start researching it. They'll go to the ARRL website, and I think you'd see probably thousands of new licenses being issued just for a while.
 
 [00:34:44] Art Bell:  
-What a really good idea. You have hit on a good one. The the tube goes everywhere and is paid attention to by young people. What a really good idea!
+What a really good idea. You have hit on a good one. The tube goes everywhere and is paid attention to by young people. What a really good idea!
 
 [00:34:56] Caller 10 (Larry):  
 If a writer is listening of a episodic TV series or an action movie, it's an angle that you usually don't see. It was in a, I think, in a ' 60s movie where a kid was, cripple kid was stuck in a building that all the electric and the phones were cut off, and the only way he got out was, I think, by CB. But it wouldn't take much of a stretch of imagination for someone to write in a very good ham part, especially in a disaster type movie where everything else is down and all you've got the car battery and a radio and like the guy says a wire in a tree.
 
 [00:35:24] Art Bell:  
-Well, it's been used, of course, in many movies like, well, Gee Whiz, Frequency was a movie in which ham radio was portrayed. Contact, remember Jodie Foster, portrayed there and in many others. But and in many end of the world movies, you know, this is Lawrence Kansas calling. Right. But you're right. We need we we need a good TV, very popular TV series to actually show it in action, and that that sure would move mountains. Very good idea, sir.
+Well, it's been used, of course, in many movies like, well, Gee Whiz, Frequency was a movie in which ham radio was portrayed. Contact, remember Jodie Foster, portrayed there and in many others. But and in many end of the world movies, you know, this is Lawrence Kansas calling. Right. But you're right. We need we need a good TV, very popular TV series to actually show it in action, and that that sure would move mountains. Very good idea, sir.
 
 [00:35:58] Caller 10 (Larry):  
 Thank you.
 
 [00:35:58] Art Bell:  
-All right. So if there's any writers listening out there, you know, if you write, if you write weekly series, please consider that. And I would be glad to consult, or you'll be able to find a very good consultant. But portraying amateur radio as it as it really is would be awesome, and it would do a lot of good. East of the Rockies, you're on the air.
+All right. So if there's any writers listening out there, you know, if you write, if you write weekly series, please consider that. And I would be glad to consult, or you'll be able to find a very good consultant. But portraying amateur radio as it really is would be awesome, and it would do a lot of good. East of the Rockies, you're on the air.
 
 [00:36:21] Caller 11 (Lisa):  
 Hello, this is Lisa in Pensacola.
@@ -638,7 +650,7 @@ Yeah.
 And still recovering from Ivan, Dennis, Katrina.
 
 [00:36:35] Art Bell:  
-And I must tell you, the the count so far on tornadoes, which have begun in a very serious way this year, is 82. We've had 82 tornadoes already.
+And I must tell you, the count so far on tornadoes, which have begun in a very serious way this year, is 82. We've had 82 tornadoes already.
 
 [00:36:45] Caller 11 (Lisa):  
 It's terrible. I live in a mobile home, so I dread any kind of bad weather. Of course. And luckily, this thing has survived all the hurricanes, the little tornadoes that come through here. So I consider myself blessed. I was going to say, the caller that was talking about, you know, changing the weather or whatever.
@@ -650,28 +662,28 @@ Yes.
 Don't do it. As bad as it is, don't even consider it, because we need these weather events to avoid the big blowup.
 
 [00:37:18] Art Bell:  
-Well, I'm sorry, but we do. I mean, even even the hurricanes, man, they're nature's air conditioners. You know, they're converting the heat in the oceans, which is too prolific at the moment, into. in into moisture and and just they're they're air conditioning the planet.
+Well, I'm sorry, but we do. I mean, even the hurricanes, man, they're nature's air conditioners. You know, they're converting the heat in the oceans, which is too prolific at the moment, into moisture and just they're air conditioning the planet.
 
 [00:37:35] Caller 11 (Lisa):  
 It's like a pressure cooker. If you don't let the steam out, the thing explodes.
 
 [00:37:39] Art Bell:  
-Yeah,
+Yeah.
 
 [00:37:40] Caller 11 (Lisa):  
-And that's what I fear would happen if people start tampering with the weather, and also on the ham radio the show idea. That's a great one.
+And that's what I fear would happen if people start tampering with the weather, and also on the ham radio - the show idea. That's a great one.
 
 [00:37:50] Art Bell:  
-It is. They
+It is.
 
 [00:37:52] Caller 11 (Lisa):  
-Need to portray the young people actually as the ham operators, though, to get to get the teenagers interested. Get a late teens, twenty something star of the series. You know, I'm older, so I, you know, would like to see more people my age.
+They need to portray the young people actually as the ham operators, though, to get the teenagers interested. Get a late teens, twenty something star of the series. You know, I'm older, so I, you know, would like to see more people my age.
 
 [00:38:08] Art Bell:  
-It scars your sensibilities and take the opportunity to tune out now. Dr. Evelyn Paglini, parapsychologist, is one of the leading authorities on the occult and the supernatural in the United States, and therefore in in the world. Really, she was born into a centuries-old family of practitioners of the occult, and at the age of four, her grandfather began teaching her what she calls natural magic. She is a psychic, metaphysical teacher, lecturer, consultant, Doctor of Divinity, and spiritual warrior. She also founded the International Psychic Center, a research investigation organization, and has been called upon as an expert by law enforcement agencies. So that tells you what they think. She has set precedent in the Texas court system on a child abuse case with ritual overtones, and worked with law enforcement on missing persons and murder cases involving the occult and the supernatural. And once again, if you are offended by such material, now would be the time to tune out for the rest of you. Brace yourselves.
+It scars your sensibilities and take the opportunity to tune out now. Dr. Evelyn Paglini, parapsychologist, is one of the leading authorities on the occult and the supernatural in the United States, and therefore in the world. Really, she was born into a centuries-old family of practitioners of the occult, and at the age of four, her grandfather began teaching her what she calls natural magic. She is a psychic, metaphysical teacher, lecturer, consultant, Doctor of Divinity, and spiritual warrior. She also founded the International Psychic Center, a research investigation organization, and has been called upon as an expert by law enforcement agencies. So that tells you what they think. She has set precedent in the Texas court system on a child abuse case with ritual overtones, and worked with law enforcement on missing persons and murder cases involving the occult and the supernatural. And once again, if you are offended by such material, now would be the time to tune out for the rest of you. Brace yourselves.
 
 [00:39:24] Art Bell:  
-I have personal reasons to understand that Evelyn Paglini is is the real thing. Ramona was a protege; she was very much involved, and therefore, I know a great deal about Evelyn that you don't. And I'm telling you, she's a real McCoy. Here she is, Evelyn Paglini. Evelyn, welcome to the program.
+I have personal reasons to understand that Evelyn Paglini is the real thing. Ramona was a protege; she was very much involved, and therefore, I know a great deal about Evelyn that you don't. And I'm telling you, she's a real McCoy. Here she is, Evelyn Paglini. Evelyn, welcome to the program.
 
 [00:40:04] Evelyn Paglini:  
 Thank you so much. It's always a pleasure to be with you, Art, and coast to coast.
@@ -701,13 +713,13 @@ So it's a practical thing. Now, let me run this by you. I think most Americans h
 Well, I could understand why, because certainly, it is always the negative that has been responded to, and talked about. When you are dealing with power, power is a double-edged sword. It can be either negative or positive, and it is that which is wielded by the practitioner, where they either make it white or black. And so, in so doing, there is times that only the negative is being used, because those practitioners out there realize that they have the power to subjugate,
 
 [00:42:40] Art Bell:  
-Right,
+Right.
 
 [00:42:41] Evelyn Paglini:  
 Or victimize,
 
 [00:42:42] Art Bell:  
-Right,
+Right.
 
 [00:42:42] Evelyn Paglini:  
 Others.
@@ -734,19 +746,19 @@ Yes, I was initiated at four years old, and I was trained in the occult to becom
 In other words, see a lot of witches out there. They say they only deal in white magic.
 
 [00:44:23] Art Bell:  
-Yes, I know
+Yes, I know.
 
 [00:44:24] Evelyn Paglini:  
 That they harm none.
 
 [00:44:25] Art Bell:  
-I know, I know. I talk to them all the time, and by the way, they're really after somebody like you all the time. They they don't believe. Well, I'm not saying they don't believe you. You you're real, but they they say look, that's Wicca is where it's at, and we inevitably get Wiccans calling up saying this is all baloney, and it can only be used for good. I I tend not to believe that myself. If the power is real, then like any other power, it can be wielded with the intent of the user.
+I know, I know. I talk to them all the time, and by the way, they're really after somebody like you all the time. They don't believe. Well, I'm not saying they don't believe you. You're real, but they say look, that's Wicca is where it's at, and we inevitably get Wiccans calling up saying this is all baloney, and it can only be used for good. I tend not to believe that myself. If the power is real, then like any other power, it can be wielded with the intent of the user.
 
 [00:44:55] Evelyn Paglini:  
 That is correct, and I don't blame them. They're trying to, because witchcraft has had such a negative influence on people and the media, when a person that is a practitioner says that they are only practicing white magic, it's trying to avail those individuals so that there is no fear. But like you said, Art, if you know magic, magic is a power, and that power is neutral. And so, therefore, if I'm going to use it to help you, I'm still using the same magic. If I want to destroy you,
 
 [00:45:34] Art Bell:  
-Right, and you just will not hear people utter the words that you have just uttered. I mean, they just say it's impossible, and to that you say, " I'm sure, rubbish.
+Right, and you just will not hear people utter the words that you have just uttered. I mean, they just say it's impossible, and to that you say, I'm sure, "Rubbish."
 
 [00:45:45] Evelyn Paglini:  
 Well, there's been too many traditions and cultures out there and practitioners who have proved it otherwise, and have so for thousands of years. So again, the practitioner or the Wiccan that is saying that they only do white is trying to say, "I'm a good person; I won't harm you." But that doesn't mean they can't. They're only saying they won't.
@@ -764,10 +776,10 @@ Well, I don't know. Would they actually admit that they could, if they wished or
 Well, when we open up the phone lines, why don't you have them call in and answer that question?
 
 [00:46:25] Art Bell:  
-Inevitably, they're going to Evelyn, so I'm sure we will, and we'll will ask is exactly that. Now, look on a previous program. I don't. I forget now. It was a long time ago.
+Inevitably, they're going to, Evelyn, so I'm sure we will, and we'll ask exactly that. Now, look on a previous program. I don't. I forget now. It was a long time ago.
 
 [00:46:36] Evelyn Paglini:  
-November the twenty first, two thousand and four.
+November the 21st, 2004.
 
 [00:46:39] Art Bell:  
 Good memory. You issued some very strong warnings, many of which have come true. I think you talked about flooding, gas interruptions, oil prices, interest rate hikes, the housing slowdown, layoffs. You laid all of that out, and by God, it all came true.
@@ -806,13 +818,13 @@ Yes, we do.
 Well, the severe flooding for the Midwest and the Northeast is only the beginning. As the year progresses, these tornadoes will gain in intensity. I'm seeing clusters of them. I'm looking for, and Art, I don't want this to be right, but I am picking up an F4 or an F5. I mean, very destructive tornadoes with winds in excess of 250 miles an hour. These tornadoes are going to defy the rules. They're going to be doing things they have not done before.
 
 [00:49:36] Art Bell:  
-Many, many of the the weather patterns are are right now defying the rules. And I actually want to move backwards: air, earth, fire, and water. You said that you sensed a much higher activity or energy level in these elements. Yeah, they
+Many, many of the weather patterns are right now defying the rules. And I actually want to move backwards: air, earth, fire, and water. You said that you sensed a much higher activity or energy level in these elements. Yeah, they
 
 [00:49:55] Evelyn Paglini:  
-They happened about two years ago, Art, and I had mentioned it on air with you. I said that the elements have been called into action. I didn't understand why I used that word, but later, when I was going into the altar over the months that had progressed, it was as if the elements were telling me that they were going to unleash their forces by combining the elements together in order to cleanse the earth. It's like there was a a rage going on within the planet, within the forces of nature, and it wanting to cleanse or rid the earth, teaching it a lesson somehow.
+They happened about two years ago, Art, and I had mentioned it on air with you. I said that the elements have been called into action. I didn't understand why I used that word, but later, when I was going into the altar over the months that had progressed, it was as if the elements were telling me that they were going to unleash their forces by combining the elements together in order to cleanse the earth. It's like there was a rage going on within the planet, within the forces of nature, and it wanting to cleanse or rid the earth, teaching it a lesson somehow.
 
 [00:50:40] Art Bell:  
-Well, we use the term Mother Nature in a pretty cavalier way. Is there is there a Mother Nature? Is there a spirit, or what would you? How would you describe? Is there really a Mother Nature?
+Well, we use the term Mother Nature in a pretty cavalier way. Is there a Mother Nature? Is there a spirit, or what would you? How would you describe? Is there really a Mother Nature?
 
 [00:50:58] Evelyn Paglini:  
 Well, we call the goddess the Mother Nature, and so yes, there is a deity, and many people will call upon the goddess when they are performing ritual.
@@ -830,7 +842,7 @@ Is it actually a chastisement, or you know, I've said frequently on the show, Mo
 Well, that's chastisement to me.
 
 [00:51:42] Art Bell:  
-Well, I guess it is, but. but you know, come at it from this way, Evelyn. Is is there an actual anger there, or or is it simply that we have some things out of balance, and Mother Nature prefers balance?
+Well, I guess it is, but, you know, come at it from this way, Evelyn. Is there an actual anger there, or is it simply that we have some things out of balance, and Mother Nature prefers balance?
 
 [00:52:01] Evelyn Paglini:  
 I would have to agree with that. She does prefer balance, and will set things right in a forceful way. If we do not handle it, she handles it. And as I had mentioned, this intensity that I am picking up just with the hurricanes and the tornadoes. Speaking of hurricanes, Art, again, a very very active and long-lived hurricane season we are about to enter, with at least five major hurricanes.
@@ -854,7 +866,7 @@ If you lived in one of those areas, are you sure enough of what you're saying th
 I would move, or I would make sure that I got prepared. You saw what happened to Hurricane Katrina and the people involved. They were on their own, and so with power out, with flooding, with inaccessibility, people are going to be on their own, and they must be prepared so that they can save themselves and their families and their pets.
 
 [00:54:07] Art Bell:  
-Well, let me tell you this, Evelyn. I watched with morbid fascination. I, Ramona, and myself tracked these hurricanes. We watched them, and literally had the Weather Channel going on all the time. And then when they were hitting between Fox and CNN, I mean, we were just absolutely riveted. And Evelyn, I've got to tell you, some of these hurricanes, in their formative stage, and as they moved from like Category Ones or even tropical storms all the way to Cat Five hurricanes, did some of the weirdest damn things I've ever seen. Hurricanes, and I know the meteorologists probably will write to me and say you're crazy. But I I saw some jogs that were taken that were almost paranormal. They were so weird. I saw some intensities build that almost had to be paranormal. They were so fast and so violent.
+Well, let me tell you this, Evelyn. I watched with morbid fascination. I, Ramona, and myself tracked these hurricanes. We watched them, and literally had the Weather Channel going on all the time. And then when they were hitting between Fox and CNN, I mean, we were just absolutely riveted. And Evelyn, I've got to tell you, some of these hurricanes, in their formative stage, and as they moved from like Category Ones or even tropical storms all the way to Cat Five hurricanes, did some of the weirdest damn things I've ever seen. Hurricanes, and I know the meteorologists probably will write to me and say you're crazy. But I saw some jogs that were taken that were almost paranormal. They were so weird. I saw some intensities build that almost had to be paranormal. They were so fast and so violent.
 
 [00:55:02] Evelyn Paglini:  
 And that's what you're going to have again this season and next season. Huh. And next winter, this nation will not have a mild season as we have this year. I want people to look forward to bitter cold, and it's going to begin late fall, and it's going to stay cold. There's going to be record snowfalls. There is going to be whiteouts, naturally power outages, closing of airports, many flight delays, and what I'm really worried about is travelers being stranded for hours.
@@ -872,7 +884,7 @@ Well, based on the hits that you had from that prediction show last November, it
 Well, the predictions that I have made in the past have already come true. As far as witchcraft is concerned, I think most people out there know that it works. And for those people who don't, that's their opinion, and that's okay. But as far as being a charlatan,
 
 [00:57:58] Art Bell:  
-Yeah,
+Yeah.
 
 [00:57:58] Evelyn Paglini:  
 No, sir. What I try to do is give people the edge on their future. I try to empower them. So a person that's a charlatan is a taker, not a giver. And since I have been on your show for the last nine years, I have taught magic right on air.
@@ -902,16 +914,16 @@ Oh, now that's weird.
 Major fires will be in California, Arizona, and even parts of the Midwest. We are going to contend with raging fires this summer and fall.
 
 [00:59:48] Art Bell:  
-And and how do you get that with you know the amount of moisture?
+And how do you get that with you know the amount of moisture?
 
 [00:59:53] Evelyn Paglini:  
-That's what I want to know. But that's what I'm seeing. I looked at all of the flooding and all of the. damage that is going to be caused by it, and I could not understand why, in the heat of summer, July, August, and again in October, November, these fires were breaking out in all these different states. And I went, "This has got to be something I've not seen before."
+That's what I want to know. But that's what I'm seeing. I looked at all of the flooding and all of the damage that is going to be caused by it, and I could not understand why, in the heat of summer, July, August, and again in October, November, these fires were breaking out in all these different states. And I went, "This has got to be something I've not seen before."
 
 [01:00:18] Art Bell:  
-Oh, that's really weird. And
+Oh, that's really weird.
 
 [01:00:20] Evelyn Paglini:  
-I'm not done.
+And I'm not done.
 
 [01:00:21] Art Bell:  
 Okay.
@@ -929,7 +941,7 @@ Yep, I feel that there will be two major earthquakes in this nation.
 Shake and bake.
 
 [01:00:33] Evelyn Paglini:  
-There will be this year one in California and the other in the Midwest. Even though they will be over a six on the Richter scale. They are only a precursor to what is coming in two thousand and seven.
+There will be this year one in California and the other in the Midwest. Even though they will be over a six on the Richter scale. They are only a precursor to what is coming in 2007.
 
 [01:00:54] Art Bell:  
 Really?
@@ -947,7 +959,7 @@ Well, I got news for you. Art, you're right on again. The element of earth and f
 It's not me. It's a news story. I read a news story, Evelyn. They said Vesuvius and what it did to Pompeii could be nothing compared to what it's capable of.
 
 [01:01:18] Evelyn Paglini:  
-Well, I have to agree because I've got the element of earth and the element of fire being ready to display its force by the use of volcanoes. becoming very active, and I've got more than one.
+Well, I have to agree because I've got the element of earth and the element of fire being ready to display its force by the use of volcanoes becoming very active, and I've got more than one.
 
 [01:01:35] Art Bell:  
 Okay, I've had other intuitives in the past, like Gordon Michael Scallion, who use volcanic eruptions as markers for the rest of their predictions. You know, they say once this happens, then the following is going to happen.
@@ -968,7 +980,7 @@ Yes.
 Now the economy is going to continue. It's going to see increases in the interest rates, still moving up.
 
 [01:02:21] Art Bell:  
-See, a lot of people want to know about that. They, they're, they're all wondering. Well, new Fed chairman, are they going to keep the rates going up? Sort of in honor of he who was doing it when he left, or will they go back down again? Or are they have they topped out? Everybody wants to know. You're saying
+See, a lot of people want to know about that. They, they're, they're all wondering. Well, new Fed chairman, are they going to keep the rates going up? Sort of in honor of he who was doing it when he left, or will they go back down again? Or are they have they topped out? Everybody wants to know. You're saying -
 
 [01:02:37] Evelyn Paglini:  
 They have not topped out. They should go up at least two to three times more, causing people to lose their homes.
@@ -1016,25 +1028,25 @@ Yes.
 Well, there's going to be a shortage of gasoline before the year is out, and another interruption of oil. Because of this, there will be a major stock market correction this fall.
 
 [01:04:20] Art Bell:  
-Okay. The
+Okay.
 
 [01:04:22] Evelyn Paglini:  
-Dow Jones will not be able to stop the free fall.
+The Dow Jones will not be able to stop the free fall.
 
 [01:04:27] Art Bell:  
 Okay, let's pin this one down. This fall, the market. I. I. Nobody likes to use the word crashes.
 
 [01:04:34] Evelyn Paglini:  
-No
+No, correction.
 
 [01:04:34] Art Bell:  
-Correction. You're saying correction.
+You're saying correction.
 
 [01:04:36] Evelyn Paglini:  
 Major correction.
 
 [01:04:38] Art Bell:  
-All right. If. If. And I don't know what it is right now. Somewhere around eleven thousand something.
+All right. If. If. And I don't know what it is right now. Somewhere around 11,000 something.
 
 [01:04:42] Evelyn Paglini:  
 Yeah.
@@ -1058,7 +1070,7 @@ The. The beginning.
 Yeah, because then money and credit is going to become very tight. And also, I want to mention, there's going to be a major increase in civil unrest, with riots breaking out in cities.
 
 [01:05:13] Art Bell:  
-This is getting worse and worse and every category.
+This is getting worse and worse in every category.
 
 [01:05:16] Evelyn Paglini:  
 Yeah, I know art.
@@ -1130,7 +1142,7 @@ Correct.
 I wish you would write a book called the coming economic storm.
 
 [01:09:21] Art Bell:  
-Well, that was in The Quickening. I I can I can certainly see it happening. And you're suggesting that the economic superstorm is going to be basically oil based. In other words, the price of everything, and that pushes. We all know that as goes oil, goes America.
+Well, that was in The Quickening. I can I can certainly see it happening. And you're suggesting that the economic superstorm is going to be basically oil based. In other words, the price of everything, and that pushes. We all know that as goes oil, goes America.
 
 [01:09:39] Evelyn Paglini:  
 Correct. So number one, if you still have an adjustable rate mortgage? Would you please get out of it?
@@ -1196,7 +1208,7 @@ Even in the high interest rate environment.
 Yep, because people will be selling their homes because they can't pay the mortgage. So it's going to become a buyer's market.
 
 [01:13:46] Art Bell:  
-Well, you know, Evelyn, I've paid my mortgage off a long time ago. By the credit card, I think the credit card companies call me a deadbeat, and they do that because I never ever allow anything to go over a month within the month of the use of a credit card. And they are useful; you can order things on the internet, you can use them, it's fine. But you you pay it off right away, and so they never collect any interest from you, and as a result, they consider me a deadbeat.
+Well, you know, Evelyn, I've paid my mortgage off a long time ago. By the credit card, I think the credit card companies call me a deadbeat, and they do that because I never ever allow anything to go over a month within the month of the use of a credit card. And they are useful; you can order things on the internet, you can use them, it's fine. But you pay it off right away, and so they never collect any interest from you, and as a result, they consider me a deadbeat.
 
 [01:14:20] Evelyn Paglini:  
 Well, I would suggest that everybody become one if they could. Now, for all of the jewelers and the jewelry makers out there, believe it or not, your natural colored stones are tripling in price.
@@ -1265,7 +1277,7 @@ Yeah.
 There is popular legend that there's karma, right?
 
 [01:17:25] Evelyn Paglini:  
-And and so you would pay the price.
+And so you would pay the price.
 
 [01:17:25] Art Bell:  
 That's my question, young.
@@ -1316,7 +1328,7 @@ And the kind of things that have happened to these people are what?
 I have seen people's health completely ruined, their career completely ruined, marriages destroyed, companies and businesses failed.
 
 [01:18:52] Art Bell:  
-Yeah, these are the things. These people write to me or complaining about Evelyn. They're they're complaining about exactly that. Yeah. Now in America, I guess we might as well talk about America. How many people are practitioners of what you're doing?
+Yeah, these are the things. These people write to me or complaining about Evelyn. They're complaining about exactly that. Yeah. Now in America, I guess we might as well talk about America. How many people are practitioners of what you're doing?
 
 [01:19:08] Evelyn Paglini:  
 Tens of thousands, maybe hundreds of thousands.
@@ -1328,16 +1340,16 @@ Really?
 Oh yeah.
 
 [01:19:14] Art Bell:  
-And they're that far underground. There, I mean, there are not many people like you, Evelyn, who come on the air and admit what what you're doing, what you are.
+And they're that far underground. There, I mean, there are not many people like you, Evelyn, who come on the air and admit what you're doing, what you are.
 
 [01:19:22] Evelyn Paglini:  
 Well, that's because again, most people want to consider that they are only practicing white magic, so that the normal population will not fear them.
 
 [01:19:32] Art Bell:  
-I tell it like it is. Witches probably have a good reason for not causing that kind of fear around. I mean, after all, they they really did get get burned. At you know, they burned burned a lot of witches. Right? They
+I tell it like it is. Witches probably have a good reason for not causing that kind of fear around. I mean, after all, they really did get burned. At you know, they burned a lot of witches. Right?
 
 [01:19:45] Evelyn Paglini:  
-Got burned at the stake.
+They got burned at the stake.
 
 [01:19:46] Art Bell:  
 Yeah.
@@ -1364,7 +1376,7 @@ I haven't actually. I've not met another. I don't. Well, I did interview that yo
 You're talking about the satanist witch.
 
 [01:20:30] Art Bell:  
-Yeah. Oh, god, she was frightening, and and and as chilling as it gets. She said she was going to make sure that her son came to her, came to hell with her, and she was she was real serious.
+Yeah. Oh, god, she was frightening, and as chilling as it gets. She said she was going to make sure that her son came to her, came to hell with her, and she was real serious.
 
 [01:20:44] Evelyn Paglini:  
 Yeah, she was dead serious, and she was going to do it, and could do it,
@@ -1388,7 +1400,7 @@ Well, you know, law enforcement tends to say that there's very little of that ki
 It? But
 
 [01:21:41] Art Bell:  
-On the on the other hand, Evelyn, there have been ritual killings, haven't there?
+On the other hand, Evelyn, there have been ritual killings, haven't there?
 
 [01:21:47] Evelyn Paglini:  
 Very much so, and the police force is not going to find out about it. They don't advertise it to the public. These are secret societies that have been around for centuries, and part of their ritual practices is sometimes the sacrificing of human.
@@ -1433,10 +1445,10 @@ No, not when you are fighting a practitioner on the dark side. Love is not going
 Well, you said there's tens of thousands or hundreds of thousands of practitioners. How many of those are on the dark side? Do you think?
 
 [01:23:30] Evelyn Paglini:  
-I'm going to say maybe oh forty, forty five percent, if not more. Oh
+I'm going to say maybe, oh, 40, 45%, if not more.
 
 [01:23:34] Art Bell:  
-My God!
+Oh, my God!
 
 [01:23:36] Evelyn Paglini:  
 Art, when you deal in magic, you gain knowledge and power, and power can corrupt. If you are not in balance, then you are going to be prone to lean toward the dark side because your ego is going to get involved, and you're going to want to manipulate, control, and subjugate, and intimidate.
@@ -1448,7 +1460,7 @@ All right, let's talk about that. Controlling, for example, I've had a whole str
 Well, that's because it is very dangerous. It has been used for again thousands of years. There is no practitioner out there, no matter the culture or the tradition, that has not been able to use remote influencing. When I open up my altar, when I have an effigy or a representation of an individual, the ritual I am performing is to influence that person to manipulate them in the fashion I desire. Positive,
 
 [01:25:20] Art Bell:  
-All right,
+All right.
 
 [01:25:20] Evelyn Paglini:  
 Or negative?
@@ -1460,7 +1472,7 @@ When you say altar, describe it.
 I have an altar. That altar has, Let's say candles, an athame, a boline,
 
 [01:25:34] Art Bell:  
-Oh, wait, wait-
+Oh, wait, wait -
 
 [01:25:34] Evelyn Paglini:  
 A chafing dish,
@@ -1474,11 +1486,8 @@ A chalice.
 [01:25:37] Art Bell:  
 I don't know what. Oh well, chalice. I know. Back up. What are the tools of the trade?
 
-[01:25:43] Art Bell:  
-All
-
-[01:25:44] Evelyn Paglini:  
-Right. Specific candles in colors to represent what I am attempting to accomplish.
+[01:25:43] Evelyn Paglini:  
+All right. Specific candles in colors to represent what I am attempting to accomplish.
 
 [01:25:52] Art Bell:  
 All right.
@@ -1487,10 +1496,10 @@ All right.
 A image candle to represent the individual or subject I am working on. Then I will call down a cone of power. I will call upon the elements of air, earth, fire, and water to assist me, as well as to, let's say, bear witness for what I am about to do. When I open up this altar, then and calling upon my elements, that's when I am performing a ritual, either to help or to harm a subject.
 
 [01:26:38] Art Bell:  
-Would the would would these things-the altar and the candles and so forth and so on-if they weren't there, could it still be done, or is it is it dependent upon these very very specific rituals, specific words to do these things?
+Would the would these things - the altar and the candles and so forth and so on - if they weren't there, could it still be done, or is it dependent upon these very very specific rituals, specific words to do these things?
 
 [01:26:57] Evelyn Paglini:  
-It can be done with the mind alone. Most people do not realize the power of the mind. Art, we only use less than ten percent of our brain capacity?
+It can be done with the mind alone. Most people do not realize the power of the mind. Art, we only use less than 10% of our brain capacity?
 
 [01:27:13] Art Bell:  
 Right.
@@ -1499,7 +1508,7 @@ Right.
 I would have to say the real last frontier is the mind. With meditation and visualization, you can relieve stress, anxiety, pressure, and tension just by the power of your own mind to help yourself. People have had and have undergone surgery with the power of the mind.
 
 [01:27:43] Art Bell:  
-I've heard that
+I've heard that.
 
 [01:27:44] Evelyn Paglini:  
 You can program the mind to even have a dream to solve a problem that you have.
@@ -1517,7 +1526,7 @@ Or, or conversely, I've heard people can make themselves sick. That's right. Peo
 That's right.
 
 [01:28:09] Art Bell:  
-They can make themselves so sick, and and all of that can be done with the mind. And I agree totally with you that it is, without a doubt, the last frontier. And I've done some experiments, as you well know, that lead me to believe it may be the most powerful frontier.
+They can make themselves so sick, and all of that can be done with the mind. And I agree totally with you that it is, without a doubt, the last frontier. And I've done some experiments, as you well know, that lead me to believe it may be the most powerful frontier.
 
 [01:28:25] Evelyn Paglini:  
 It is, if you want to affect change, if you want to attract good fortune, to improve your lifestyle, your career, your social life, and even your love life, you can with the power of your mind, using meditation, and visualization. Just like placing a curse, putting a spell, affecting a cure, healing the body, or protection of yourself, your family, your loved ones, or your home. All can be done with the power of the mind, and in order to influence others, you are able to affect change in those same categories, either on a positive basis, working on your family, your loved ones, your friends.
@@ -1541,7 +1550,7 @@ I know, Evelyn, but if you can influence the president of the United States, or 
 Well, there are people out there in the years past that have been trained in order to influence politicians as well as other people, and that's been done for the last thirty-five, forty years that I know of.
 
 [01:30:14] Art Bell:  
-Yes,
+Yes.
 
 [01:30:15] Evelyn Paglini:  
 Our government was involved in it. Other governments have been involved in it.
@@ -1559,7 +1568,7 @@ Well, all the remote viewers that you talk to, you say, "Hey, do you guys think 
 That's right. Covert operations are still in existence in that area.
 
 [01:30:58] Art Bell:  
-I believe it. How could it not be? If the first thing all these remote viewers say is true, and that is that it works, then sure as hell they're going to keep using it, and and you know they're going to use it the way governments use these things.
+I believe it. How could it not be? If the first thing all these remote viewers say is true, and that is that it works, then sure as hell they're going to keep using it, and you know they're going to use it the way governments use these things.
 
 [01:31:13] Evelyn Paglini:  
 We have to here because, over in Russia, as well as in China and in other parts of the countries, they are using it. Art. They're well aware of it.
@@ -1595,7 +1604,7 @@ I do believe it. I do believe it. We can't have a remote influencing gap.
 That's right.
 
 [01:32:06] Art Bell:  
-So, could let's let's just ask this straight out: Could the mind of George Bush Be affected so that he would take a decision that he otherwise would not have taken.
+So, could let's just ask this straight out: Could the mind of George Bush Be affected so that he would take a decision that he otherwise would not have taken.
 
 [01:32:21] Evelyn Paglini:  
 With the proper individuals focusing their attention like a laser beam, absolutely.
@@ -1625,10 +1634,10 @@ Do you think these remote viewers know about such programs and just totally can'
 If they have only stayed in the remote viewing end of it or the arena of remote viewing, I would think they would think it was over.
 
 [01:33:30] Art Bell:  
-Yeah, they they sound honest when they say
+Yeah, they sound honest when they say that.
 
 [01:33:32] Evelyn Paglini:  
-That. We're talking about remote influencing, and that's been being done for tens of thousands of years.
+We're talking about remote influencing, and that's been being done for tens of thousands of years.
 
 [01:33:38] Art Bell:  
 Just know what she's saying is correct. And have questions, for example, if a curse is given and is put on your name, Darlene wonders if you change your name, do you confuse the dark forces? That that is an interesting question. We'll ask in a moment. All right. I know that Evelyn makes available, and I want to give her a chance to plug it. The implements of the craft, and we'll get to that in a moment. But I do want that question answered. It's a really neat one. If you have a curse put on your name or your family's name, and you change your name, is that a way to escape the curse?
@@ -1643,7 +1652,7 @@ No.
 And most of the time, number one, because it is your original name, and so changing the name is not going to change the curse. But a practitioner normally, when they are affecting a curse, will use imitative and sympathetic magic.
 
 [01:35:02] Art Bell:  
-And those are
+And those are?
 
 [01:35:03] Evelyn Paglini:  
 Imitative magic is as I had said before, making an effigy or a representation of the individual. Oh,
@@ -1712,10 +1721,10 @@ Yes.
 All right. Wait. Wait. Before we get into that, and we're just about to, because I want to hear about it. How, from your website, or how do people do this? Or do you have a phone number? What's the deal?
 
 [01:37:38] Evelyn Paglini:  
-Well, first of all, for those people who want to contact me, eight one eight nine eight five nine nine three five, or eight one eight four zero seven one nine five one.
+Well, first of all, for those people who want to contact me, 818-985-9935, or 818-407-1951.
 
 [01:37:54] Art Bell:  
-All right, a lot of people are going to be scrambling for pencils. So, one of them was eight one eight nine eight five nine nine three five, right?
+All right, a lot of people are going to be scrambling for pencils. So, one of them was 818-985-9935, right?
 
 [01:38:04] Evelyn Paglini:  
 Correct.
@@ -1724,13 +1733,10 @@ Correct.
 And the other one was what?
 
 [01:38:06] Evelyn Paglini:  
-Eight one eight four zero seven. Four
-
-[01:38:10] Art Bell:  
-Zero
+818-407. 407-1951.
 
 [01:38:10] Evelyn Paglini:  
-Seven. One nine five one. And for those still using snail mail, I will send out a free catalog. They can write me at Paglini, P-A-G-L-I-N-I, at P.O. Box five seven nine three two, Sherman Oaks, California, nine one four one three.
+And for those still using snail mail, I will send out a free catalog. They can write me at Paglini, P-A-G-L-I-N-I, at P.O. Box 57932, Sherman Oaks, California, 91413.
 
 [01:38:42] Art Bell:  
 Sherman Oaks, home of the network.
@@ -1748,7 +1754,7 @@ Has been.
 All right. Mirror magic. What do you? What's that?
 
 [01:38:54] Evelyn Paglini:  
-Well, mirror magic is when number one, you can see into your past. get information about the present, as well as go into the future.
+Well, mirror magic is when number one, you can see into your past. Get information about the present, as well as go into the future.
 
 [01:39:07] Art Bell:  
 Well, that would be useful. I mean, we can all look in our past. It's called memories.
@@ -1757,7 +1763,7 @@ Well, that would be useful. I mean, we can all look in our past. It's called mem
 Yes, but I'm talking about your reincarnated past.
 
 [01:39:15] Art Bell:  
-Oh,
+Oh.
 
 [01:39:16] Evelyn Paglini:  
 Past lives.
@@ -1781,7 +1787,7 @@ And again, all of this comes with careful instructions. I, you know, I never rea
 Well, I would suggest most people get a foundation in meditation and visualization before they do a ritual,
 
 [01:40:31] Art Bell:  
-Yes,
+Yes.
 
 [01:40:32] Evelyn Paglini:  
 So that they can focus their attention minutely and, as a laser beam, affect the change.
@@ -1793,7 +1799,7 @@ All right, mirror magic. You said you can look into the future.
 Correct.
 
 [01:40:45] Art Bell:  
-Now, I would like to ask if you're able to look into the future, Evelyn. Are you able to to change what you see?
+Now, I would like to ask if you're able to look into the future, Evelyn. Are you able to change what you see?
 
 [01:40:57] Evelyn Paglini:  
 Forewarned is forearmed. Yes.
@@ -1805,7 +1811,7 @@ So there's nothing. It's malleable. In other words,
 Yeah, it's not set in
 
 [01:41:05] Art Bell:  
-Stone. It doesn't have to be whatever way it is that it's going to. That's fascinating. And so, therefore, couldn't people virtually avoid accidents, avoid death. Avoid illness. Avoid-I mean-you could go on and on.
+Stone. It doesn't have to be whatever way it is that it's going to. That's fascinating. And so, therefore, couldn't people virtually avoid accidents, avoid death. Avoid illness. Avoid - I mean - you could go on and on.
 
 [01:41:19] Evelyn Paglini:  
 Yes, you can.
@@ -1817,7 +1823,7 @@ And all of this with mirror magic.
 Yeah. Yeah. See, there are tools out there to help us. All we have to do is tune in, get the discipline, and the practice makes perfect. We were talking about mass consciousness.
 
 [01:41:43] Art Bell:  
-Yes, yes, yes. As you know, I've done some wild experiments in in my past here on the radio with mass consciousness. You know of an experiment?
+Yes, yes, yes. As you know, I've done some wild experiments in my past here on the radio with mass consciousness. You know of an experiment?
 
 [01:41:53] Evelyn Paglini:  
 Art. There have been many experiments that have been done, but I want to talk about two that most people don't know about.
@@ -1829,7 +1835,7 @@ Fire away.
 Now there are people in England that will know about this. It is documented and can certainly back me up. If you want to know, has mass consciousness ever been used? Yes. One was all of those practitioners in all of the cultures and traditions in England, in Europe, and in the U.S. In 1940, on an August night called Lammas, We, collectively, mass consciously targeted Hitler and affected change and stopped an invasion to England. The second time that it was done was in 1944 on March the 21st, the vernal equinox.
 
 [01:43:15] Art Bell:  
-Yes,
+Yes.
 
 [01:43:16] Evelyn Paglini:  
 And that was done the second time to end the Second World War. It was again all of the practitioners around the world, no matter the tradition or the culture.
@@ -1847,7 +1853,7 @@ How does that happen? Can you talk about that?
 We have societies that are across the world, and each and every one of them are in touch with each other, whether it is by physical means,
 
 [01:43:56] Art Bell:  
-Yes,
+Yes.
 
 [01:43:56] Evelyn Paglini:  
 Or by telepathic means.
@@ -1859,13 +1865,7 @@ Oh, that's wild!
 And when we put out the call, it is answered. I am speaking on the 1944, especially because in both instances, in 1940 as well as in 1944, my own family was involved, and so I speak from knowledge.
 
 [01:44:23] Evelyn Paglini:  
-Huh. So yes, mass consciousness has been done, but again, Art, you're talking about a specific night where all have come together as one, focused their attention on a specific target-the
-
-[01:44:39] Art Bell:  
-Night of the witch-and
-
-[01:44:41] Evelyn Paglini:  
-Affected, and altered, and influenced
+Huh. So yes, mass consciousness has been done, but again, Art, you're talking about a specific night where all have come together as one, focused their attention on a specific target, the night of the witch, and affected, and altered, and influenced -
 
 [01:44:45] Art Bell:  
 History.
@@ -1874,7 +1874,7 @@ History.
 The outcome.
 
 [01:44:46] Art Bell:  
-Yeah, that's amazing. Is there? I mean, you're telling me about this. Is there any further? I don't know documentation or proof or
+Yeah, that's amazing. Is there? I mean, you're telling me about this. Is there any further? I don't know documentation or proof or -
 
 [01:44:59] Evelyn Paglini:  
 Yeah, like I said in England, any person out there in the audience that is of English descent can back me up. This is documented.
@@ -1886,7 +1886,7 @@ Okay, all right, that's astounding, and I didn't know it. Listen, you promised t
 That is correct.
 
 [01:45:22] Art Bell:  
-As some kind of experiment, what what do you have in mind before you do it, please?
+As some kind of experiment, what do you have in mind before you do it, please?
 
 [01:45:28] Evelyn Paglini:  
 Well, first of all, sir, I would like to give a warning. I want no one that is driving an automobile or a truck or operating any machinery to be going into an altered state of consciousness. I would like them to listen, but to not partake.
@@ -1895,7 +1895,7 @@ Well, first of all, sir, I would like to give a warning. I want no one that is d
 Okay, I have a warning like that on some of my prescription medicine.
 
 [01:45:50] Evelyn Paglini:  
-Well, I want
+Well, I want -
 
 [01:45:50] Art Bell:  
 Heavy machinery.
@@ -1904,10 +1904,10 @@ Heavy machinery.
 Yeah, because I want to do this for those people. They can record it and then they can try it at a later date.
 
 [01:46:02] Art Bell:  
-All right,
+All right.
 
 [01:46:02] Evelyn Paglini:  
-But for those who would like to participate, last night, Art, I opened up the altar. I placed a black candle on the left, a white candle on the right for balance, and I opened the portal. I called down a cone of power, and now what I want people to do is to close their eyes. and to visualize a big, beautiful room. This room is going to be very well lit. It's very comfortable, and I want them to now walk into the room. They're going to see a nice, big, comfortable chair. I want them to walk to that chair and sit in it. Once they are comfortable in that chair, they're going to notice on the right side of the arm of the chair there are two buttons. One is a red button, and the other will be a white button. I am asking them, please do not push any of these buttons yet.
+But for those who would like to participate, last night, Art, I opened up the altar. I placed a black candle on the left, a white candle on the right for balance, and I opened the portal. I called down a cone of power, and now what I want people to do is to close their eyes and to visualize a big, beautiful room. This room is going to be very well lit. It's very comfortable, and I want them to now walk into the room. They're going to see a nice, big, comfortable chair. I want them to walk to that chair and sit in it. Once they are comfortable in that chair, they're going to notice on the right side of the arm of the chair there are two buttons. One is a red button, and the other will be a white button. I am asking them, please do not push any of these buttons yet.
 
 [01:47:28] Art Bell:  
 Several people, because you said that so slowly, are already dead, having pushed the buttons. I might have been one of them. Go ahead.
@@ -1937,7 +1937,7 @@ That is correct.
 All right. So that I don't forget, let's give out the numbers once again, Evelyn. Those who didn't have a pencil or anything earlier, it saves me countless requests.
 
 [01:52:20] Evelyn Paglini:  
-The phone number is eight one eight nine eight five nine nine three five or. eight one eight four zero seven one nine five one.
+The phone number is 818-985-9935 or 818-407-1951.
 
 [01:52:37] Art Bell:  
 Very good.
@@ -1949,10 +1949,10 @@ Art on my website, under Magic 101, there are those who would like to learn tea 
 Really?
 
 [01:52:52] Evelyn Paglini:  
-Yes. Also, for a little ha ha, under Mystical Kitchen, there is a wonderful card sharp chowder that you can oh let's say give to people who are giving you a fast shuffle, and if you want to run in poker or canasta or pinochle, I would suggest you serve it hot. So let them go to my website and have some fun. Mysticalblend dot com.
+Yes. Also, for a little ha ha, under Mystical Kitchen, there is a wonderful card sharp chowder that you can oh let's say give to people who are giving you a fast shuffle, and if you want to run in poker or canasta or pinochle, I would suggest you serve it hot. So let them go to my website and have some fun. `mysticalblend.com`.
 
 [01:53:23] Art Bell:  
-Served up hot. All right, all right. Oh, I want to go to the phones and allow people to ask you questions. The phones been going totally, absolutely berserk now the whole show. So let's let's give them a chance. First time caller line, you're on the air with Dr. Evelyn Paglini. Hi.
+Served up hot. All right, all right. Oh, I want to go to the phones and allow people to ask you questions. The phones been going totally, absolutely berserk now the whole show. So let's give them a chance. First-time caller line, you're on the air with Dr. Evelyn Paglini. Hi.
 
 [01:53:39] Caller 12:  
 Hello.
@@ -1985,10 +1985,10 @@ Most important thing is visualization. To make it as clear and succinct and minu
 Is that why a lot of people in the clergy thought that the whole meditation thing has got tinges of evil associated with it?
 
 [01:54:45] Evelyn Paglini:  
-I don't understand. Say that again.
+I don't understand, Art. Say that again.
 
 [01:54:47] Art Bell:  
-Well, I said a lot of clergy feel that the process of meditation itself is is evil somehow.
+Well, I said a lot of clergy feel that the process of meditation itself is evil somehow.
 
 [01:54:56] Evelyn Paglini:  
 I can't see why clergy would think that. Most of the time, when you go to church, what you're doing is praying, and that is a form of meditation.
@@ -2033,13 +2033,13 @@ That's what I kind of thought it was because after a few times of this, I realiz
 So you will notice gender changes that will happen as you look into the mirror, especially when you are requesting within your mind to see past lives.
 
 [01:56:46] Caller 13:  
-Yeah, and I want to tell you when I see the older one, I just break away from it instantly because it just scares me. But my question is: is there ever a point where you're when you're seeing this? Do they are they ever able to? Well, for instance, one time when I was seeing the face of the the young woman, she was beautiful. At one point, she smiled at me, and that shocked me so much because I wasn't smiling into the mirror. Yeah,
+Yeah, and I want to tell you when I see the older one, I just break away from it instantly because it just scares me. But my question is: is there ever a point where you're when you're seeing this? Do they are they ever able to? Well, for instance, one time when I was seeing the face of the young woman, she was beautiful. At one point, she smiled at me, and that shocked me so much because I wasn't smiling into the mirror. Yeah,
 
 [01:57:20] Evelyn Paglini:  
 That was because the essence of that spirit was able to do so.
 
 [01:57:27] Art Bell:  
-Maybe this will help some of the audience understand that there's a world going on out there that they don't they don't know about. There are people doing these practices and doing these things, and people go, "Oh, come on, this is so much baloney." But you know, when you get the callers who fully understand, like that lady, about this, you've got to know it's going on whether you support it or believe it or don't. It is going on east of the Rockies. You're on the air with Dr. Evelyn Paglini. Hello.
+Maybe this will help some of the audience understand that there's a world going on out there that they don't know about. There are people doing these practices and doing these things, and people go, "Oh, come on, this is so much baloney." But you know, when you get the callers who fully understand, like that lady, about this, you've got to know it's going on whether you support it or believe it or don't. It is going on east of the Rockies. You're on the air with Dr. Evelyn Paglini. Hello.
 
 [01:58:00] Caller 14:  
 Hello.
@@ -2060,7 +2060,7 @@ The Illuminati is definitely in existence. Have been for centuries. Certainly ma
 Okay, that's a double yes. Very good. West of the Rockies, you're on the air with Dr. Evelyn Paglini. Good morning.
 
 [01:58:56] Caller 15:  
-Did you did you say West?
+Did you say West?
 
 [01:58:58] Art Bell:  
 I beg your pardon.
@@ -2096,7 +2096,7 @@ That's just me and cats. You know me and cats. If, if one of my cats hates someb
 Cats are highly intuitive, highly sensitive, and apparently this cat of hers is trying to protect her and warn her that the individual whose presence there is is one of negativity and possibly wants to do this woman harm. So I would suggest she listen to the cat and not get too close to the person.
 
 [02:00:24] Art Bell:  
-Boy, I'm with you all the way. I mean, I just absolutely-if my cat went berserk like that over somebody, I would invite them to take a long walk out out my door. International line, you're on the air with Evelyn Paglini. Hello.
+Boy, I'm with you all the way. I mean, I just absolutely-if my cat went berserk like that over somebody, I would invite them to take a long walk out my door. International line, you're on the air with Evelyn Paglini. Hello.
 
 [02:00:38] Caller 16:  
 Hello, Evelyn.
@@ -2123,7 +2123,7 @@ I'm sorry.
 I'll take a very fast question.
 
 [02:00:48] Caller 16:  
-Do you lift curses, and can you do it over over the phone from Los Angeles?
+Do you lift curses, and can you do it over the phone from Los Angeles?
 
 [02:00:54] Evelyn Paglini:  
 I do not perform any ritual for anyone. I teach them how to help themselves. Once I have empowered you, no one can take that knowledge from you. I don't want you going out there to some charlatan who's going to charge you X amount of dollars, and you've got to keep your finger crossed that they're going to do it properly, if at all.
@@ -2144,7 +2144,7 @@ Yeah.
 Yes, when they are against another practitioner that has too much power for the novice or the chela, then I will step in.
 
 [02:01:50] Art Bell:  
-Got it. First time caller line. You're on the air with Evelyn Paglini. Good morning.
+Got it. First-time caller line. You're on the air with Evelyn Paglini. Good morning.
 
 [02:01:54] Caller 17 (Emry):  
 Hi. How you doing, Art?
@@ -2159,7 +2159,7 @@ My name is Emry. I'm calling from Columbus, Ohio.
 Right.
 
 [02:02:00] Caller 17 (Emry):  
-And see, I've since I was eight, I've been in touch with my spiritual guide. But recently, in the past year, I've not had no feelings or nothing from this spiritual guide. And I just wondered, Evelyn was saying that you you can lose your spiritual guide, or they can move on.
+And see, I've since I was eight, I've been in touch with my spiritual guide. But recently, in the past year, I've not had no feelings or nothing from this spiritual guide. And I just wondered, Evelyn was saying that you can lose your spiritual guide, or they can move on.
 
 [02:02:17] Caller 17 (Emry):  
 Is is that correct?
@@ -2168,7 +2168,7 @@ Is is that correct?
 That is correct. But you can always get another one, and I just gave the technique out for you to be able to get it.
 
 [02:02:25] Art Bell:  
-All right, I'd I'd kind of like to understand what the caller said too. How how is it that? I mean, you would think a spiritual guide would be attached to you for your life or something.
+All right, I'd kind of like to understand what the caller said too. How how is it that? I mean, you would think a spiritual guide would be attached to you for your life or something.
 
 [02:02:36] Evelyn Paglini:  
 Not always. Sometimes a spirit guide was only there for a time being to assist you in a particular situation or problem. Sometimes they are there until you have gained maturity or have gone through a particular cycle or phase, and then another spirit guide will take its place.
@@ -2267,16 +2267,16 @@ Oh yes.
 I would have to say that you have a highly intuitive nature, a very sensitive nature, and what you may be receiving is warnings.
 
 [02:06:13] Caller 19:  
-Right,
+Right.
 
 [02:06:14] Evelyn Paglini:  
 And these warnings you're going to have to decipher through the dreams what it's trying to tell you. It may be giving you a warning of a person, or a situation, or a problem that is about to occur.
 
 [02:06:29] Caller 19:  
-Right. So
+Right.
 
 [02:06:30] Evelyn Paglini:  
-It is the deciphering of it that will give you the knowledge of what you should be preparing yourself for.
+So it is the deciphering of it that will give you the knowledge of what you should be preparing yourself for.
 
 [02:06:36] Caller 19:  
 Right. If
@@ -2354,7 +2354,7 @@ Yes, I have.
 Oh, yes, you have.
 
 [02:09:48] Evelyn Paglini:  
-Yes, I have. I have gone against those people who have been of Jamaican, Santeria, Haitian, Voodoo-you name it. We battled.
+Yes, I have. I have gone against those people who have been of Jamaican, Santeria, Haitian, Voodoo - you name it. We battled.
 
 [02:09:59] Art Bell:  
 Yeah, I can imagine. As public as your profile is, I would think that you know it'd be kind of like a contender fight. I mean, people would want to take you on with what they consider to be their strong magic.
@@ -2363,7 +2363,7 @@ Yeah, I can imagine. As public as your profile is, I would think that you know i
 And they have, and some of the most powerful in the nation have. Someday, Art, I'm going to tell you about what happened in 1968 through 1970.
 
 [02:10:26] Art Bell:  
-But I hope that even if you're one of the non-believers, as you listen to these calls, and as you listen to these people who do understand that these things go on, the very least you should come away from in this program is to understand there's a world out there that you don't know about. There's a world you don't understand out there. It it beats cursing the darkness. First time caller line, you're on the air with Evelyn Paglini. Hello.
+But I hope that even if you're one of the non-believers, as you listen to these calls, and as you listen to these people who do understand that these things go on, the very least you should come away from in this program is to understand there's a world out there that you don't know about. There's a world you don't understand out there. It beats cursing the darkness. First-time caller line, you're on the air with Evelyn Paglini. Hello.
 
 [02:10:53] Caller 21:  
 Yes. Good morning, Art. Good morning, Miss Evelyn. Good morning. I was actually calling about. I live in West Kentucky, and the New Madrid Fault is, of course, near me. And you had made some predictions earlier in the show. I didn't know if you had possibly meant the New Madrid Fault, and also maybe if you could tell me something about maybe some tornadic activity for this summer.
@@ -2384,7 +2384,7 @@ New Madrid, Missouri. Yes.
 And I don't like what I'm seeing. And as far as tornadoes are concerned, I told you I am not only looking at the intensity of tornadoes, but I've got a category four and a category five. F four is an F five.
 
 [02:11:58] Art Bell:  
-Oh, hurricanes. I mean tornadoes. okay. All right. Well, I take that as a definite possible, sir.
+Oh, hurricanes. I mean tornadoes. Okay. All right. Well, I take that as a definite possible, sir.
 
 [02:12:04] Caller 21:  
 Yes.
@@ -2399,37 +2399,37 @@ Yes. Hi, Art. I'm listening to you guys from 550 KFYI. My name is Robert, and I'
 Absolutely. Most of the time, it is.
 
 [02:12:23] Caller 22 (Robert):  
-Because the reason why I ask is that I know from listening to my family members that my grandmother and my father's side was really heavy into into the craft, and I've had two or three, two separate psychic counselors and a actual practicing witch come up to me, and you know, one was in Las Vegas, one was here in Phoenix, And and told me and actually looked at me and says you are a very powerful witch and I didn't know how to deal with it and how to respond to that you know and it just kind of confused me and I'm not sure how I should follow this.
+Because the reason why I ask is that I know from listening to my family members that my grandmother and my father's side was really heavy into the craft, and I've had two or three, two separate psychic counselors and a actual practicing witch come up to me, and you know, one was in Las Vegas, one was here in Phoenix, And told me and actually looked at me and says you are a very powerful witch and I didn't know how to deal with it and how to respond to that you know and it just kind of confused me and I'm not sure how I should follow this.
 
 [02:12:58] Evelyn Paglini:  
 Well, because it is hereditary for you, I would start to learn how to become a solitary practitioner. I would get into nature and the elements and learn magic. Not only will you be able to help yourself, but your family, your friends, and your loved ones.
 
 [02:13:17] Caller 22 (Robert):  
-Because I noticed there there was a somebody had placed a spell on my father that no male member of my family would ever be happy in in love or in marriage. My dad was married four times, and now is on his fifth wife. Myself, I went through various relationships.
+Because I noticed there was a somebody had placed a spell on my father that no male member of my family would ever be happy in love or in marriage. My dad was married four times, and now is on his fifth wife. Myself, I went through various relationships.
 
 [02:13:34] Art Bell:  
 Well, maybe he's been happy five times.
 
 [02:13:36] Caller 22 (Robert):  
-Well, well, it's funny. Is the the the last psychic counselor I went to gave me a spell, saying that I was powerful enough to to break this spell. And my dad has been married now four years to the same woman. I've been with my wife for going on three years.
+Well, well, it's funny. Is the last psychic counselor I went to gave me a spell, saying that I was powerful enough to break this spell. And my dad has been married now four years to the same woman. I've been with my wife for going on three years.
 
 [02:13:52] Art Bell:  
-Way to go! And so you you're saying you broke the spell against your family?
+Way to go! And so you're saying you broke the spell against your family?
 
 [02:13:57] Caller 22 (Robert):  
-Yes, and, and-
+Yes, and, and -
 
 [02:13:57] Art Bell:  
 Yeah. Okay.
 
 [02:13:59] Caller 22 (Robert):  
-Is it possible that that spell could ever come back again? Or no, once
+Is it possible that that spell could ever come back again? Or -
 
 [02:14:03] Evelyn Paglini:  
-It is broken, it is ended.
+No, once it is broken, it is ended.
 
 [02:14:05] Art Bell:  
-There you go. It's all over. So once you break a spell, it's gone unless replaced or what? Or or could it not be replaced?
+There you go. It's all over. So once you break a spell, it's gone unless replaced or what? Or could it not be replaced?
 
 [02:14:14] Evelyn Paglini:  
 It could be replaced if that particular practitioner is still living and still wants that same outcome.
@@ -2453,19 +2453,16 @@ I don't believe that there is a curse on the Chicago Cubs, but I do believe that
 Well, look at the Sox. That was a miracle.
 
 [02:15:02] Evelyn Paglini:  
-Yes,
+Yes.
 
-[02:15:03] Art Bell:  
-But you said
-
-[02:15:04] Caller 23:  
-That there was a curse on the on the Red Sox,
+[02:15:03] Caller 23:  
+But you said that there was a curse on the Red Sox.
 
 [02:15:06] Evelyn Paglini:  
-The White Sox,
+The White Sox?
 
 [02:15:08] Caller 23:  
-No Boston, a couple years ago.
+No, Boston, a couple years ago.
 
 [02:15:09] Art Bell:  
 Yeah. Oh well, everybody believed that. Was there? There really was, Evelyn.
@@ -2486,7 +2483,7 @@ Maybe just bad management. Interestingly enough.
 Okay.
 
 [02:15:20] Caller 23:  
-And she-
+And she -
 
 [02:15:20] Evelyn Paglini:  
 And your second question?
@@ -2555,10 +2552,10 @@ There are no new souls. There are no new souls.
 No, if you are doing mirror magic and you are in front of the mirror, you will see past reincarnations, and they will change gender, size, age, and look or appearance.
 
 [02:17:32] Art Bell:  
-Well, what about that age-old question? If reincarnation is reality, Evelyn, then there's more and more people in the world all the time. Where, if there are no new new new souls, then you
+Well, what about that age-old question? If reincarnation is reality, Evelyn, then there's more and more people in the world all the time. Where, if there are no new souls, then you know -
 
 [02:17:50] Evelyn Paglini:  
-Know, because not all of the souls are born at once. There will be those spirits that will refrain from reincarnating. Some fifty years, a hundred years, five hundred years. Right now, because we are in a what I call the countdown years, there are so many souls out there, spirits that have reincarnated from times past, like Atlantis, Lemuria, and Mu, because they are once again here to experience the changes that are going to take place. That's why we have so many on Earth at this time.
+Because not all of the souls are born at once. There will be those spirits that will refrain from reincarnating. Some 50 years, 100 years, 500 years. Right now, because we are in a what I call the countdown years, there are so many souls out there, spirits that have reincarnated from times past, like Atlantis, Lemuria, and Mu, because they are once again here to experience the changes that are going to take place. That's why we have so many on Earth at this time.
 
 [02:18:34] Art Bell:  
 Changes that are coming. Wildcard line, you're on the air with Dr. Paglini. Hello.
@@ -2570,7 +2567,7 @@ Hi, Mr. Bell. Thank you very much for taking my call. It's a pleasure to speak w
 Good to have you.
 
 [02:18:44] Caller 25:  
-I. yes. Actually, my question is: you guys were talking about natural disasters and volcanoes and whatnot in the U.S., and I was just wondering if she might have seen anything for Canada by any chance. Is anything? By the way, I'm calling from Calgary. I forgot.
+I. Yes. Actually, my question is: you guys were talking about natural disasters and volcanoes and whatnot in the U.S., and I was just wondering if she might have seen anything for Canada by any chance. Is anything? By the way, I'm calling from Calgary. I forgot.
 
 [02:18:59] Art Bell:  
 Calgary, Canada. All right, Evelyn, our neighbor to the north.
@@ -2636,7 +2633,7 @@ Here we go again, and you did, huh?
 And I did it. I was supposed to do it for seven days. I was supposed to go to, and I will not. I was supposed to. I did it. I went to all of the openings in the house, all the doors, all the windows. I did rose oil. I did candles. I did at seven o'clock every evening. I was supposed to do a reading in the room that my great aunt slept in, and by myself.
 
 [02:21:34] Art Bell:  
-Well, you obviously know that all of this works. There's a large audience. They're obviously not calling in because all of you who know this works are calling in. But would you affirm that for the rest of the audience out there who thinks all this is hogwash, there's there's really something to it. It's real, isn't it?
+Well, you obviously know that all of this works. There's a large audience. They're obviously not calling in because all of you who know this works are calling in. But would you affirm that for the rest of the audience out there who thinks all this is hogwash, there's really something to it. It's real, isn't it?
 
 [02:21:50] Caller 27 (Val):  
 Well, all I know is that before that, I used to have like a heavy feeling when I went to the back of the house. It was really dark, and I used to go back there really quick and get out really quick. But I was just a normal kid. But after that,
@@ -2648,10 +2645,10 @@ Yeah.
 But what I'm getting at is, it worked for you.
 
 [02:22:02] Caller 27 (Val):  
-It worked, and I experienced things that I've never experienced before. And ever since then, I've been continuing to experience things, and I've had premonitions. I've had past life stuff come to me. I had angels come to me and
+It worked, and I experienced things that I've never experienced before. And ever since then, I've been continuing to experience things, and I've had premonitions. I've had past life stuff come to me. I had angels come to me and show me.
 
 [02:22:18] Art Bell:  
-Show me. Okay, so then then Evelyn, she should, as that gentleman, enlarge on what she has already developed, right?
+Okay, so then Evelyn, she should, as that gentleman, enlarge on what she has already developed, right?
 
 [02:22:26] Evelyn Paglini:  
 Absolutely. And when anybody is doing a cleansing of their home, they must understand that they are going to feel the pressure from the spirit not wanting to release itself. So as they make their way from room to room, they must, in the end, make sure that they leave either a window cracked open or a door ajar in the last part of the house that they are cleansing in order for that spirit to have an escape. But they will feel the pressure as they move from room to room as they are doing the cleansing, and I'm sure she did.
@@ -2705,13 +2702,13 @@ Why, I boy, Evelyn.
 I would have to talk to her personally, get into her energy. It sounds as if a cycle has been placed upon them. It seems to be generational. It sounds like it's probably more than seventy-five years old, and so therefore.
 
 [02:25:24] Art Bell:  
-I think she said no. She said eighty-five, and and you know, or eighty-seven. And by the time you get to be that age, you're going to see a lot of people come and go.
+I think she said no. She said eighty-five, and you know, or eighty-seven. And by the time you get to be that age, you're going to see a lot of people come and go.
 
 [02:25:32] Evelyn Paglini:  
 Yeah, but if she's been having a rash of it, and it's she's been saying on children,
 
 [02:25:37] Art Bell:  
-Yeah,
+Yeah.
 
 [02:25:37] Evelyn Paglini:  
 And parents unnaturally dying unexpectedly,
@@ -2723,13 +2720,13 @@ Fair enough.
 Then that's a curse.
 
 [02:25:44] Art Bell:  
-All right,
+All right.
 
 [02:25:45] Evelyn Paglini:  
 And it's a generational one.
 
 [02:25:47] Art Bell:  
-And and there's so much more of this going on, even in this modern enlightened America, than we can possibly understand as casual radio listeners. Correct.
+And there's so much more of this going on, even in this modern enlightened America, than we can possibly understand as casual radio listeners. Correct.
 
 [02:25:58] Evelyn Paglini:  
 Correct.
@@ -2744,7 +2741,7 @@ Hi, I'm so glad I got through.
 Yes.
 
 [02:26:08] Caller 30 (Judy):  
-Okay, for Dr. Paglini. yeah, my name is Judy. I've kind of had a bad run. and just like unnatural, like you know, job, this, that, the other. Do you feel that there was like something on me, or if it was a family?
+Okay, for Dr. Paglini. Yeah, my name is Judy. I've kind of had a bad run. And just like unnatural, like you know, job, this, that, the other. Do you feel that there was like something on me, or if it was a family?
 
 [02:26:26] Evelyn Paglini:  
 Well, first of all, how long has it been happening?
@@ -2780,16 +2777,16 @@ So you're saying, really, it doesn't matter. You can begin protecting yourself i
 It is at `mysticalblend.com`.
 
 [02:27:59] Art Bell:  
-Mystical blend b l e n d dot com.
+Mystical Blend, B-L-E-N-D dot com.
 
 [02:28:04] Evelyn Paglini:  
-Or they can call me at eight one eight nine eight five nine nine three five, or eight one eight four zero seven one nine five one. But I can't forget those with the snail mail. If they want a free catalog,
+Or they can call me at 818-985-9935, or 818-407-1951. But I can't forget those with the snail mail. If they want a free catalog,
 
 [02:28:21] Art Bell:  
 Real quickly.
 
 [02:28:22] Evelyn Paglini:  
-P-A-G-L-I-N-I, P O Box five seven nine three two, Sherman Oaks, California, nine one four one three.
+P-A-G-L-I-N-I, P.O. Box 57932, Sherman Oaks, California, 91413.
 
 [02:28:34] Art Bell:  
 As always, Evelyn, thank you and blessed be. Blessed be. Good night. There you have it, Evelyn Paglini.
