@@ -23,7 +23,7 @@ All right.
 Lake Michigan shoreline.
 
 [00:05:27] Art Bell:  
-Well, man, you hit it early. Twenty years old-that's awfully early to be.
+Well, man, you hit it early. 20 years old - that's awfully early to be.
 
 [00:05:31] Mark Farner:  
 It sure is.
@@ -53,7 +53,7 @@ You betcha. Well, there was no choice. Believe me, your records hit it so hard a
 Well, we were touring. We were doing two major tours a year, and then doing two studio albums a year. So we were kind of used up and didn't really realize until well into you know years into it just how big the band had actually gotten. We were kind of kept from the media by the manager Terry Knight, who recently passed away. He was actually murdered in an apartment in Texas at his daughter's apartment. But yeah, Terry wanted to create a mystique, and that was that's what he was telling us, anyways. But we found out that that was giving him the opportunity to do interviews and claim himself to be the mentor and creator of all of the great things that were going on with Grand Funk.
 
 [00:06:49] Art Bell:  
-I see, and they were great things. I mean, you guys were as hot as it gets. From you know, from the song "American Band," I wonder if that was written, you know, if it was like reality written into a record. I mean, forty days on tour, Little Rock, Arkansas, bunch of wonderful women, and all of that. Did that really happen?
+I see, and they were great things. I mean, you guys were as hot as it gets. From, you know, from the song "American Band," I wonder if that was written, you know, if it was like reality written into a record. I mean, 40 days on tour, Little Rock, Arkansas, bunch of wonderful women, and all of that. Did that really happen?
 
 [00:07:14] Mark Farner:  
 Yes. Every word of it is true.
@@ -74,13 +74,13 @@ Oh, yeah.
 We had a pretty good number of groupies, but nothing, nothing like you guys must have experienced. What was it like?
 
 [00:07:43] Mark Farner:  
-It was a beautiful thing. I mean, you know, for all that male energy within a young man to be have the focal of you know thousands of women at one time. I mean, the guys were there too, brother. But
+It was a beautiful thing. I mean, you know, for all that male energy within a young man to be have the focal of you know thousands of women at one time. I mean, the guys were there too, brother. But -
 
 [00:07:57] Art Bell:  
 It must have been rough.
 
 [00:07:58] Mark Farner:  
-Yeah,
+Yeah.
 
 [00:08:00] Art Bell:  
 Must have been really rough. The world has changed an awful lot since those days. I see it, and you must too. I mean, what do you see that's so different around you now?
@@ -104,10 +104,10 @@ You can go from state to state to state on the tour bus, and I can name you the 
 You're on Clear Channel, by the way.
 
 [00:09:12] Mark Farner:  
-Yeah,
+Yeah.
 
 [00:09:12] Art Bell:  
-I am. I work for Clear Channel,
+I am. I work for Clear Channel.
 
 [00:09:14] Mark Farner:  
 But it's corporate conglomerate.
@@ -137,7 +137,7 @@ We've got your stuff all over the place. You know, how could we not? Of course, 
 Yeah, we are.
 
 [00:09:45] Art Bell:  
-And how do you feel about that? I mean, twenty, you were doing that, and now,
+And how do you feel about that? I mean, 20, you were doing that, and now -
 
 [00:09:50] Mark Farner:  
 Dude, I'm proud to be sucking air, let alone singing music today.
@@ -155,13 +155,13 @@ Is it?
 Well, no, because the roots are gone. You know, I think the roots have to be in there. But people are gravitating to. I mean, my 16-year-old son, Art, listens to country music because there is a message in the song, and it's not you know go out and kill somebody or take your life or be mad or you know do something stupid. It's you know, and I'm seeing a lot of young kids turning to the country because they just don't like that crap.
 
 [00:10:44] Art Bell:  
-Moreover, I can't understand that crap, and it's and moreover, it's not even to me. It's not even music. I mean, music had certain a certain criterion had to live up to, like I don't know, having a melody, you know, for starters, some kind of melody anyway,
+Moreover, I can't understand that crap, and it's - and moreover, it's not even to me. It's not even music. I mean, music had certain - a certain criterion had to live up to, like I don't know, having a melody, you know, for starters, some kind of melody anyway.
 
 [00:11:01] Mark Farner:  
-Yeah,
+Yeah.
 
 [00:11:01] Art Bell:  
-And then a message on top of that. The music in the '60s, '50s, '60s, '70s, maybe a few early '80s, that all had a message to it, one kind or another,
+And then a message on top of that. The music in the '60s, '50s, '60s, '70s, maybe a few early '80s, that all had a message to it, one kind or another.
 
 [00:11:12] Mark Farner:  
 Exactly.
@@ -176,7 +176,7 @@ Well, it's critical. It will remain to be critical because these words that you 
 You know, during the Vietnam years, we had anti-Vietnam music, a lot of it. And eventually, Vietnam got up and went away.
 
 [00:12:13] Mark Farner:  
-Yeah,
+Yeah.
 
 [00:12:13] Art Bell:  
 Thank God. And music had something to do with that. I mean, it absolutely had. That's how important music is, and that's why I'm saying today. You know, if we're if our kids are listening to music urging them to kill cops or something, is that message every bit as strong and as real and as impressive as the one then? I would guess, huh?
@@ -215,7 +215,7 @@ In the game.
 Unbelievable.
 
 [00:14:55] Art Bell:  
-Ah,
+Ah.
 
 [00:14:56] Mark Farner:  
 Yeah, and it's in this world that we're living in where we're hearing that music, I think that those images that have been projected into their young minds are-it's validated. We're raising soldiers. I mean, these kids that are playing the video games-they see a commercial that the Air Force is running on, and this guy is sitting in this mock three helicopters up, you know, and every way he turns his head, the laser sight turns the gun, and it seems like a big video game. So the, you know, it's fun and games until their buddy falls dead next to them, and the blood is soaking into the sand. Then reality hits.
@@ -233,7 +233,7 @@ Well, what happened?
 You know, we got back together in after I did the Ringo Starr tour. We got back together '96, and they wanted me to stop touring. Don and Mel wanted me to stop touring solo for the time period that I was going to be out with them. And I said, "Well, I'll do that, but only for two years." And I actually put in an additional year because the first year was kind of like we were being booked by Punch Andrews, Bob Seger's manager, and
 
 [00:16:13] Art Bell:  
-Right
+Right.
 
 [00:16:13] Mark Farner:  
 And managed by them. And we moved on after that and did the Behind the Music thing with the VH1. But at the end of that third year, then I was going to go back and do my solo, like I told them. And then they went, "Well, we want to keep going." I said, "Well, too bad because the agreement was two years, and I put in three. So I'm really going to go do this. I can't do this anymore. You know, I mean, the reunion was fun, but I got my solo career, and we had talked about this previously." And then all of a sudden, they go, "Well, we don't. We remember you saying that, but we don't remember it being two years." Anyways, it was just a bunch of crap. And because the corporation GFR controls the trademark, see, Don Brewer came to me one day, and he's gone to law school, and I never graduated high school, which I'm not proud of that. But I just to let you know that I don't know much about law itself. But Don told me that if I signed my ownership of the corporation or my trademark into the corporation that it would have some kind of a protective umbrella or something. It sounded good to me, and I said, "Okay, cool, let's do it." And then the next thing you know, they're voting me out, telling me they're going to go on the road and they're going to get replacements for me, and there's not a thing I can do about it because I'm only one third of the corporation.
@@ -254,7 +254,7 @@ Yeah.
 That's a pretty big third.
 
 [00:17:41] Mark Farner:  
-Yeah, ninety some percent of the music.
+Yeah, 90-some percent of the music.
 
 [00:17:43] Art Bell:  
 Yeah. Exactly. I mean, that's heavy duty. So I don't see how they could take such cavalier attitude.
@@ -281,10 +281,10 @@ In fact, I doubt you can even get to the House or the Senate without lots of big
 Oh yeah.
 
 [00:18:26] Art Bell:  
-So all right. So the big break. It seems like why do all the big groups break up?
+So all right. So the big breakup. It seems like - why do all the big groups break up?
 
 [00:18:35] Mark Farner:  
-I haven't. I think it's a lot of it is ego. To tell you the truth, I mean, you know, and we think so much of ourselves, and well, you can't tell me that because I'm the one that made that, and oh, God is just back and forth, and well, I'm the one responsible for that, and I, I'm, you know,
+I haven't. I think it's - a lot of it is ego. To tell you the truth, I mean, you know, and we think so much of ourselves, and well, you can't tell me that because I'm the one that made that, and oh, God is just back and forth, and well, I'm the one responsible for that, and I, I'm, you know -
 
 [00:18:51] Art Bell:  
 Is it a natural thing to occur? Because you're always worried that you know, like you're just part, your success is just because you're part of a group, and somehow you, I'm sure you want to prove to yourself. Mark, you have a book out. You had it out for a couple of years. What is the name of your book?
@@ -305,7 +305,7 @@ No kidding.
 Oh yeah. Yeah, it's quite a story. Kristofer Engelhardt, the author, is a Michigan resident, knows the whole the history of Michigan and the different groups. That of course, a lot of music came out of Michigan because I believe from the auto factories being there that it drew people from all over the United States, different various types of you know musical tastes, especially from well, my mother's side of the family was Leachville, Arkansas, and my grandpa Cotton, Uncle Woody, everybody moved to Flint, Michigan to get these high-paying auto factory jobs. Brought a lot of musicians into the area that you know combined their musical talents with other musicians who were brought in from there, and so we had a nice pool of talent in Michigan. A lot of bands came out of the area, and so Chris put together the whole book in a really good way. I mean, you know, kids, he's very meticulous about detail, and I'm very satisfied with the job that was done on it.
 
 [00:20:55] Art Bell:  
-All right, so if you want to know the story, that's how it's available. Well, I don't know `Amazon.com`, probably, right?
+All right, so if you want to know the story, that's how it's available. Well, I don't know `amazon.com`, probably, right?
 
 [00:21:02] Mark Farner:  
 Right, and the author's website, which is 6270 at `charter.net`, and my website `markfarner.com`.
@@ -314,7 +314,7 @@ Right, and the author's website, which is 6270 at `charter.net`, and my website 
 All right, excellent. Remember Rick Nelson's Garden Party?
 
 [00:21:16] Mark Farner:  
-Oh yeah,
+Oh yeah.
 
 [00:21:16] Art Bell:  
 Yeah. When well, you know, he had a rough experience at the Garden, and I wonder if that translates. I mean, sometimes when you go and you play and you lay down the old stuff and you lay down the new stuff, do you ever get a Garden Party kind of feeling? You know, like they want to hear the old stuff, they don't want to hear the new stuff.
@@ -329,13 +329,13 @@ It is again, isn't it?
 Yes, and I wrote it during the Vietnam era, of course, and it was big then, but it gets a good reception today. And-
 
 [00:22:02] Art Bell:  
-Yeah, I can see why. Yeah, but I so you've got plenty to pull from that's new, and you've actually you've got plenty to pull from that's old, really.
+Yeah, I can see why. Yeah, but I - so you've got plenty to pull from that's new, and you've actually - you've got plenty to pull from that's old, really.
 
 [00:22:12] Mark Farner:  
 Yeah.
 
 [00:22:12] Art Bell:  
-So
+So -
 
 [00:22:13] Mark Farner:  
 Yeah, and I don't do you know the contemporary Christian albums that I made. Actually, there was three of them. One was like a compilation that was on a contemporary Christian label. But when I would go to churches and when I would you know, play at these religious functions and tell people that you know God didn't need their money and stuff. I mean, I wasn't welcome back to a lot. See, I believe in an unconditional love, and that's the way I read it, and that's the way it works for me. It's the unconditional love of God shown to all people from the beginning to the end of time, and He loves us all the same, and we're all in, and any of this other crap don't apply.
@@ -398,13 +398,13 @@ Like, where the hell did that come from? And who was in it? You know. Yeah, and 
 Mark, do you think that what you saw was not of this earth? I'm sure that you've turned that over in your mind enough times.
 
 [00:28:24] Mark Farner:  
-Yes, I considered whether it was or wasn't, and order for somebody to survive that kind of takeoff, I mean, I don't even know of a G suit that would keep you from, you know, just
+Yes, I considered whether it was or wasn't, and in order for somebody to survive that kind of takeoff, I mean, I don't even know of a G-suit that would keep you from, you know, just -
 
 [00:28:41] Art Bell:  
 Turning into a pancake.
 
 [00:28:43] Mark Farner:  
-Yeah,
+Yeah.
 
 [00:28:43] Art Bell:  
 Yeah. So with that kind of an experience, if you think they're not of this earth, that would change a lot of things. Or actually, I, you know, we go around about this all the time on this program. You know, spirituality and religion versus the possibility that what if we were put here by them?
@@ -422,16 +422,16 @@ Yeah, that's, you know, it's all speculation, of course. But after seeing that, 
 A lot of people understand that. Believe me.
 
 [00:30:02] Mark Farner:  
-Yes, she said, just keep it to yourself. So, anyways, I was out at my cousin's, and I'm telling him about this sighting, and as I'm telling him, the door to his office is open. His secretary walks around the corner. She's crying. She says, Mister Hall, can I? I don't mean to bother you, but can I come in here right now? And he's going, What's going on, Cat? Well, then she told the story because she had heard me telling my cousin Don, and she actually lived a quarter mile down the cross road, which was only a quarter mile away,
+Yes, she said, just keep it to yourself. So, anyways, I was out at my cousin's, and I'm telling him about this sighting, and as I'm telling him, the door to his office is open. His secretary walks around the corner. She's crying. She says, Mister Hall, can I? I don't mean to bother you, but can I come in here right now? And he's going, What's going on, Cat? Well, then she told the story because she had heard me telling my cousin Don, and she actually lived a quarter mile down the crossroad, which was only a quarter mile away -
 
 [00:30:37] Art Bell:  
-Right
+Right.
 
 [00:30:38] Mark Farner:  
-From where I was at. Saw the same night, the same year. I mean, you know, and it when it took off, it went to the east, which was would have been over the top of her house, and that's the way it took off. And she, I mean, then she asked me, "What does this mean?" I mean, here this girl is. I'd never, you know,
+From where I was at. Saw the same night, the same year. I mean, you know, and it - when it took off, it went to the east, which was - would have been over the top of her house, and that's the way it took off. And she, I mean, then she asked me, "What does this mean?" I mean, here this girl is. I'd never, you know -
 
 [00:30:56] Art Bell:  
-Yes,
+Yes.
 
 [00:30:57] Mark Farner:  
 Shared this with anybody, and she just happens to be there and just happened to live a quarter of a mile.
@@ -446,7 +446,7 @@ Well, I told her because she was crying. I mean, she was just losing it, and she
 I mean, a million things could run through your head. Seeing something as close as you did, you could think we were being invaded. You could think a million different things could go through your mind. How much from where you were standing when you saw this disc? How big would you describe the disc? And by that I mean, like we all know how big a full moon looks up in the sky, right? We know how big certain things look. So how big was it to you?
 
 [00:32:01] Mark Farner:  
-It appeared to be about 200 feet in diameter,
+It appeared to be about 200 feet in diameter.
 
 [00:32:07] Art Bell:  
 Filling up how much of the sky?
@@ -455,7 +455,7 @@ Filling up how much of the sky?
 Oh, it was huge, because it was only a hundred yards away from us. I mean, it was just over across the street in the field, and the full moon had it just illuminated. And like I said, it had this haze around it. Oh, and one thing: when it took off, Art, the haze that was surrounding this saucer,
 
 [00:32:27] Art Bell:  
-Yes,
+Yes.
 
 [00:32:28] Mark Farner:  
 Stayed in the shape of a smoke ring. It was like a haze ring, but it was a billowing. It was just kept rolling and rolling and rolling.
@@ -476,7 +476,7 @@ No.
 And that's not the only sighting you had, is it?
 
 [00:33:27] Mark Farner:  
-No, it's not. We were at a recording studio in Florida, and we saw-well, we couldn't make out the crafts, but we saw the lights and the radical movements of these crafts that were over the ocean. And Mel had gone out to smoke a cigarette, and he come running back in. He says, "You guys come and see this, man! I can't believe what's going on out here." And we all walked out there and said, "Got to be UFOs, you know? Nothing moves like that. I mean, straight down and in a hard ninety at a fast rate of speed."
+No, it's not. We were at a recording studio in Florida, and we saw - well, we couldn't make out the crafts, but we saw the lights and the radical movements of these crafts that were over the ocean. And Mel had gone out to smoke a cigarette, and he come running back in. He says, "You guys come and see this, man! I can't believe what's going on out here." And we all walked out there and said, "Got to be UFOs, you know? Nothing moves like that. I mean, straight down and in a hard ninety at a fast rate of speed."
 
 [00:34:01] Art Bell:  
 Do you have any personal theories, Mark, on whether I don't know whether contact actually has been made? Whether this is something that our government is fully aware of and has made some sort of deal with them? Many people believe that. You think that our government knows what the hell's flying around in our skies?
@@ -488,7 +488,7 @@ Well, I believe so. I do. I do have. I won't mention any names, but I do have fr
 All right, I can imagine that.
 
 [00:34:36] Mark Farner:  
-Told me and showed me a few things that that made me aware that the government is fully aware of what's going on. And I don't know to what degree that the involvement is.
+Told me and showed me a few things that made me aware that the government is fully aware of what's going on. And I don't know to what degree that the involvement is.
 
 [00:34:49] Art Bell:  
 Can you share any of those? Generally, if you have to.
@@ -497,7 +497,7 @@ Can you share any of those? Generally, if you have to.
 Well, this one person actually investigated crash sites, UFO crash sites, and this person was very good with the hieroglyphics and all this other stuff. Very into you know the just the detail and what she showed us was pictures.
 
 [00:35:20] Art Bell:  
-Oh,
+Oh.
 
 [00:35:21] Mark Farner:  
 Yes, of things that I mean, you would think that they were out of a magazine or something.
@@ -506,7 +506,7 @@ Yes, of things that I mean, you would think that they were out of a magazine or 
 This was a military person.
 
 [00:35:29] Mark Farner:  
-Well, yes,
+Well, yes.
 
 [00:35:30] Art Bell:  
 Or a government person.
@@ -527,25 +527,25 @@ Are you talking about these files that you were shown?
 Yes. Yeah.
 
 [00:36:27] Art Bell:  
-Now,
+Now -
 
 [00:36:29] Mark Farner:  
-You know if
+You know, if -
 
 [00:36:31] Art Bell:  
 Obviously I've got to ask, do you have copies of these files?
 
 [00:36:34] Mark Farner:  
-Oh no,
+Oh no.
 
 [00:36:35] Art Bell:  
-No. Could you? Are the?
+No? Could you? Are the -
 
 [00:36:37] Mark Farner:  
-I didn't even want copies of. I looked at that and I said, "Are you kidding me?"
+I didn't even want copies of them. I looked at that and I said, "Are you kidding me?"
 
 [00:36:41] Art Bell:  
-Yeah,
+Yeah.
 
 [00:36:41] Mark Farner:  
 This is what's going on.
@@ -557,10 +557,10 @@ Okay. Do you think those files still exist?
 Oh yeah, I believe so.
 
 [00:36:50] Art Bell:  
-Oh,
+Oh.
 
 [00:36:51] Mark Farner:  
-And I know inside there's a lot of them that exist, but
+And I know inside there's a lot of them that exist, but -
 
 [00:36:55] Art Bell:  
 And you know who has them?
@@ -590,13 +590,13 @@ Yeah.
 Okay.
 
 [00:37:39] Mark Farner:  
-In the meantime, you know, I definitely because I think you know people are there's enough fear out there. You know, we don't need more fear. We need understanding. And
+In the meantime, you know, I definitely - because I think, you know, people are - there's enough fear out there. You know, we don't need more fear. We need understanding.
 
 [00:37:49] Art Bell:  
-You're right about that.
+And you're right about that.
 
 [00:37:50] Mark Farner:  
-Talking about it. And
+Talking about it. And -
 
 [00:37:52] Art Bell:  
 All right, listen, my friend, it has been an honor to have you on the program.
@@ -605,7 +605,7 @@ All right, listen, my friend, it has been an honor to have you on the program.
 Thank you, brother Art. I appreciate the time, and sure appreciate you and your good work over the years. You still got a great voice, bro.
 
 [00:38:08] Art Bell:  
-Here's what happened. We- Robert Dean up here in a moment. We mourned the loss of our Abbey cat just you know a couple of days of heavy mourning, and we both looked at each other and said, "Let's get a kitten." So, raced to the phone, called the animal shelter. They were closed, too late. You know me, day sleeper, right? So, I thought, you know what? We own a radio station. Why don't we put an announcement on the air and see if anybody's got any kittens ready for adoption? And so I put on one announcement, one very tiny, brief announcement. You know, if anybody had a litter and they had kittens, and by the time that announcement, two seconds had passed, it might not have even finished airing, and the phone rang. He said, "I've just got exactly what you need," and boy, did he ever! Right across town here in Pahrump, newly born, Dusty was the first one handed to me when I walked through the door. I put her on my knee. Mama jumped up, and they said, Gee, that's strange. She never gets on laps. Licked her little kitty goodbye, and Dusty has been ours. Dusty. Well, I'll tell you more about Dusty as time goes on. But Dusty is. If you could actually maintain this level of energy and harness it, you would solve the nation's oil problems. We'll be right back.
+Here's what happened. We- Robert Dean up here in a moment. We mourned the loss of our Abbey cat just you know a couple of days of heavy mourning, and we both looked at each other and said, "Let's get a kitten." So, raced to the phone, called the animal shelter. They were closed, too late. You know me, day sleeper, right? So, I thought, you know what? We own a radio station. Why don't we put an announcement on the air and see if anybody's got any kittens ready for adoption? And so I put on one announcement, one very tiny, brief announcement. You know, if anybody had a litter and they had kittens, and by the time that announcement, two seconds had passed, it might not have even finished airing, and the phone rang. He said, "I've just got exactly what you need," and boy, did he ever! Right across town here in Pahrump, newly born, Dusty was the first one handed to me when I walked through the door. I put her on my knee. Mama jumped up, and they said, "Gee, that's strange. She never gets on laps." Licked her little kitty goodbye, and Dusty has been ours. Dusty. Well, I'll tell you more about Dusty as time goes on. But Dusty is - if you could actually maintain this level of energy and harness it, you would solve the nation's oil problems. We'll be right back.
 
 [00:39:57] Art Bell:  
 Anyway, that's a little Dusty in the webcam photograph. Be my guest, take a look. God, what a bundle of joy! All right, coming up, actually an extension of last hour in a way, but I think it's going to be shocking for you. I have a feeling this is going to be a, I don't know, kind of a shocking interview. Robert Dean, retired actually, command sergeant major Robert Dean, served on the front lines of Korea and Vietnam as a highly decorated combat veteran, stationed at NATO SHAPE Command Headquarters in France during the '60s, he had access to classified documents confirming government knowledge of the extraterrestrial reality. A prominent and internationally recognized speaker, he has countless television, radio, video, and news documentary appearances to his credit. In addition, Mr. Dean has been involved in UFO research for more than 40 years and has been honored with two lifetime achievement awards for his contribution to the world of ufology. That said, I think you're in for a really big shock coming up. Robert, welcome to the program.
@@ -644,7 +644,7 @@ Yeah, it has been a very, very long time. And I said to my audience, by the way,
 Yeah. I'm afraid so, Art. Yeah.
 
 [00:42:05] Art Bell:  
-Yeah,
+Yeah.
 
 [00:42:05] Robert O. Dean:  
 A lot has happened over the years. I, as you may remember, I spoke out rather bluntly and rather loudly for a long time.
@@ -1250,7 +1250,7 @@ Yes, I've had the same talk with Steven.
 But he's a bit naive. He doesn't realize what he's up against.
 
 [01:11:05] Art Bell:  
-Well, think of this way, Robert. He's you at an earlier stage. He's you at an earlier stage. I mean, there's a certain cycle to all of this discovery. Then you want to tell the world. He's still in the "I want to tell the world" sort of
+Well, think of this way, Robert. He's you at an earlier stage. He's you at an earlier stage. I mean, there's a certain cycle to all of this discovery. Then you want to tell the world. He's still in the "I want to tell the world" sort of -
 
 [01:11:22] Robert O. Dean:  
 The learning curve, Art.
@@ -1262,7 +1262,7 @@ So you've chatted with him, but it doesn't go anywhere exactly, right?
 Well, Steven, as I said, is a sweet man, and he keeps having these press conferences every year, and he brings in a lot of people. A lot of my old cronies go with him to Washington, and they stand up and tell in the National Press Club what they've learned, and what happens? It doesn't get to first base. The Washington Post, the New York Times, you know, CNN. Nobody pays attention.
 
 [01:11:56] Art Bell:  
-That's all true,
+That's all true.
 
 [01:11:57] Robert O. Dean:  
 And I think the government's damn happy about it because they want to keep the lid on this thing. So, Art, what I've done over the years that you know, I'm getting up there. I turned 76 here in March.
@@ -1316,10 +1316,16 @@ Then with your background, I suppose it would be completely irresistible.
 Anyhow, they will follow you home. They'll walk right into your living room, so to speak. But I have learned a great deal with my remote viewing, and I tell you honestly, Art, it has brought me to a point where I have become totally aware of the immortality of the human soul. And that to me is important.
 
 [01:13:59] Art Bell:  
-That's a very large conclusion to come to. On what basis do you come to it?
+That's a very large conclusion to come to.
+
+[01:14:02] Robert O. Dean:  
+Well, I've been at this.
+
+[01:14:03] Art Bell:  
+On what basis do you come to it?
 
 [01:14:05] Robert O. Dean:  
-Well, I have been I have had a couple of you know near death experiences, and that'll make a believer out of you. And it struck me, and it has become very apparent to me, Art, that we are immortal souls enjoying a temporary human physical, you know, existence. We're here at this level of existence only for a very short period of time.
+Well, I have been - I have had a couple of, you know, near-death experiences, and that'll make a believer out of you. And it struck me, and it has become very apparent to me, Art, that we are immortal souls enjoying a temporary human physical, you know, existence. We're here at this level of existence only for a very short period of time.
 
 [01:14:36] Art Bell:  
 Well, you're so lucky. You're so lucky that you know that.
@@ -1373,7 +1379,7 @@ Your listening audience is about ten or twelve cuts above the average American o
 In terms of possibly embracing,
 
 [01:19:33] Robert O. Dean:  
-Yeah,
+Yeah.
 
 [01:19:34] Art Bell:  
 The otherwise unembraceable. Yeah, I agree with you, Robert.
@@ -1400,7 +1406,7 @@ Well, you can't. And I don't know how I explain my audience, Robert. I can only 
 Well, that's the other thing that worries me is that so many of the fundamentalists look upon these guys as being demons.
 
 [01:21:59] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:22:00] Robert O. Dean:  
 And you know they simply don't know what the hell they're talking about. They've not done their homework. They really haven't.
@@ -1517,7 +1523,7 @@ It's all on film. Now, if we could show that
 With President Eisenhower there,
 
 [01:30:21] Robert O. Dean:  
-Exactly, yeah,
+Exactly, yeah.
 
 [01:30:22] Art Bell:  
 You're right. If we could show that, well, I don't know. We live in an odd age, Robert. We really do, where people are disinclined to even believe what they see.
@@ -1571,7 +1577,7 @@ Yeah. But you can't convince people of that, you know. If they don't want to bel
 So then, maybe a film of Eisenhower with discs and apparent extraterrestrial beings by this modern society would be just scoffed at.
 
 [01:31:46] Robert O. Dean:  
-Yeah,
+Yeah.
 
 [01:31:47] Art Bell:  
 Somebody made this up, you know. It's photoshopped.
@@ -1667,10 +1673,10 @@ Yeah, I've concluded that we are confronted by what Michio would call a Type II 
 You know. And you believe that their interest in us is as our creators.
 
 [01:36:21] Robert O. Dean:  
-Well, I believe that the one group
+Well, I believe that the one group -
 
 [01:36:24] Art Bell:  
-That one group,
+That one group.
 
 [01:36:25] Robert O. Dean:  
 Yeah, had a hand in genetically upgrading us to a point, and they've nurtured us over the centuries. And I say nurtured; they've literally created most of the major religions on the planet. And I do believe that they have an attitude like you know we've got some involvement here. We have some investment with these guys, and I think they'd like to see the human race make it, because I believe they are related to us. There have been
@@ -1727,7 +1733,7 @@ Yeah, I purposely wanted to visit some of the places that Ingo Swann told me abo
 Have you?
 
 [01:40:35] Robert O. Dean:  
-Yes. And as I told you earlier, when you, when you're present, that I call it a soul travel. When you get into their presence, they sense that you're there. I'm not sure how, but they do. They sense that you're there, and they want to know who you are and what you're doing, nosing around in their
+Yes. And as I told you earlier, when you, when you're present, that I call it a soul travel. When you get into their presence, they sense that you're there. I'm not sure how, but they do. They sense that you're there, and they want to know who you are and what you're doing, nosing around in their -
 
 [01:40:59] Art Bell:  
 In their world.
@@ -1754,13 +1760,13 @@ Well, is that really true? Now, I've interviewed over the years, Robert, a lot o
 Well, physically, in a physical dimension,
 
 [01:42:14] Art Bell:  
-The one we live in,
+The one we live in.
 
 [01:42:14] Robert O. Dean:  
-The one we live in, and the one that many of them are living in. Yes, that's true. Art. There apparently are at least four, maybe a half a dozen different groups, and they have agendas that are different. They have motives and purposes, and agendas that are at variance to each other. And some of them don't much like us as human beings. They think of us as primitive and savage and dangerous. And frankly, Art, so do I. But anyhow, there are those out there that they may not necessarily be malevolent, but they're sure as hell not benevolent either. They have an agenda of their own.
+The one we live in, and the one that many of them are living in. Yes, that's true, Art. There apparently are at least four, maybe a half a dozen different groups, and they have agendas that are different. They have motives and purposes, and agendas that are at variance to each other. And some of them don't much like us as human beings. They think of us as primitive and savage and dangerous. And frankly, Art, so do I. But anyhow, there are those out there that they may not necessarily be malevolent, but they're sure as hell not benevolent either. They have an agenda of their own.
 
 [01:43:03] Art Bell:  
-All right, I have a lot of people who wish to speak to you, and so I want to start taking a few calls. First time caller line, you're on the air with Robert Dean. Good morning.
+All right, I have a lot of people who wish to speak to you, and so I want to start taking a few calls. First-time caller line, you're on the air with Robert Dean. Good morning.
 
 [01:43:13] Caller 1:  
 Hi. How are you? Good morning.
@@ -1826,13 +1832,13 @@ Okay, your question is a very legit one about the media, Robert. Who's got their
 Mr. Bell, I have to tell you, you're a damn maverick. You're not typical. You're like your listening audience. You're not typical in any sense.
 
 [01:48:13] Art Bell:  
-No, I'm not typical. Listen
+No, I'm not typical.
 
 [01:48:14] Robert O. Dean:  
-In answer the question about the media. And I've asked myself the same damn thing. Follow the money, Art. Follow the money.
+Listen, in answer to the question about the media, and I've asked myself the same damn thing. Follow the money, Art. Follow the money.
 
 [01:48:23] Art Bell:  
-Well,
+Well -
 
 [01:48:23] Robert O. Dean:  
 Media is not independent. Never has been.
@@ -1865,7 +1871,7 @@ Sadly enough, I wasn't here when that happened.
 Here we have craft over a major U.S. city, seen by zillions of people. We've got photographs of it. We've got it all well documented. It went on the night it happened. It went nuts here on the show, call after call. I mean, you could have taken a million calls on the night it happened. And then there were several months of absolute silence in the media, the big media,
 
 [01:50:15] Robert O. Dean:  
-Yeah,
+Yeah.
 
 [01:50:15] Art Bell:  
 And then, just like somebody threw a switch, Robert, all of a sudden ABC and NBC and CBS all at once covered it like it happened yesterday.
@@ -1997,10 +2003,10 @@ Well, you have a good question, Kyle. All I can do is point to the old Brookings
 Well, now from 1961 until now, we've had tons and tons of Hollywood movies and television shows, and everything has been so sensationalized as far you know, aliens and spacecraft and space travel.
 
 [01:57:48] Art Bell:  
-Yes,
+Yes.
 
 [01:57:48] Caller 3 (Kyle):  
-I mean it. It just seems that maybe I don't know. It just seems that maybe we wouldn't it wouldn't be such a big shock to everybody.
+I mean it. It just seems that maybe I don't know. It just seems that maybe we wouldn't - it wouldn't be such a big shock to everybody.
 
 [01:57:56] Art Bell:  
 Caller, why do you think we had such a blast of exposure to all things alien in our media?
@@ -2030,10 +2036,10 @@ Good.
 Good. I was wondering if Mr. Dean had ever heard of a gentleman by the name. I actually would think was on Coast to Coast before by the name of Prophet Yahweh.
 
 [01:59:21] Art Bell:  
-Oh yes, yes, yes, yes, Yahweh. I've been getting communications from Yahweh recently. By the way,
+Oh yes, yes, yes, yes, Yahweh. I've been getting communications from Yahweh recently, by the way.
 
 [01:59:27] Caller 4:  
-I remember seeing a news report where an actually reporter took him to a park and he actually summoned one on the news.
+I remember seeing a news report where an actual reporter took him to a park and he actually summoned one on the news.
 
 [01:59:36] Art Bell:  
 Absolutely correct, Channel 13.
@@ -2063,13 +2069,13 @@ Okay.
 I'm not kidding you.
 
 [02:00:11] Caller 4:  
-I was thinking perhaps Washington D.C. might be a better locale, but
+I was thinking perhaps Washington, D.C., might be a better locale, but -
 
 [02:00:14] Art Bell:  
 That's it. That's it. Let's ask Robert. Robert, there is this fellow, this man, calls himself the Prophet Yahweh, out here in the desert, from Las Vegas, you know, around the southern Nevada area. He's been saying he can call in spacecraft, and I must say, he took a reporter from Channel 13 ABC in Las Vegas out, and damn well called one in, and they caught it on camera, and they ran the story. Now, that's pretty weird, but true.
 
 [02:00:52] Robert O. Dean:  
-Well, Art, I'll tell you honestly. If he gets a hold of George Knapp, and you know George,
+Well, Art, I'll tell you honestly. If he gets a hold of George Knapp, and you know George -
 
 [02:00:57] Art Bell:  
 I know George, yes.
@@ -2144,7 +2150,7 @@ Some other facility in Alaska.
 No, listen. I think I know you know Ingo, and I know you respect him.
 
 [02:02:15] Art Bell:  
-Yes,
+Yes.
 
 [02:02:17] Robert O. Dean:  
 He's got a book called Penetration. And in that book, he tells about being physically taken up to Alaska by somebody from the Department of Defense, one of the intelligence groups, who took him up there one night near that facility under that mountain. So I began to stick my nose into that, and I had people, I had intelligences, I had consciousness show up in my house, and it's I haven't shared this with hardly anybody.
@@ -2168,7 +2174,7 @@ Well, if you're able to do what you just said, then doesn't it make it at least 
 Well, listen, Art. I've seen so damn much in my life that I would never say Yahweh is a nutcase. No, he may be doing exactly what he says he's doing. But I said I'd love to see George out there. You and he and George some night, and if you guys can call one in, then I'll you know I'll come up and shake Yahweh's hand.
 
 [02:03:55] Art Bell:  
-You got it. All right, Robert. First time caller line. You're on the air with Robert Dean. Good morning.
+You got it. All right, Robert. First-time caller line. You're on the air with Robert Dean. Good morning.
 
 [02:04:00] Caller 5 (Average Caller):  
 How you doing, gentlemen?
@@ -2189,13 +2195,13 @@ Yeah, but he has three guest hosts coming next week. So that does not mean you a
 George is on vacation, sir.
 
 [02:04:22] Caller 5 (Average Caller):  
-Okay, so the guest hosts are
+Okay, so the guest hosts are -
 
 [02:04:24] Art Bell:  
 He's on vacation all next week.
 
 [02:04:27] Caller 5 (Average Caller):  
-Well, let me give you a 15-second brief history. I was born Roman Catholic, Polish Roman Catholic in you know 1970 in Toledo, Ohio, which means it's pretty substantial. From there, we went to Wapakoneta, Ohio, and by the way, that that lends credence to the fact that Neil Armstrong came from Wapakoneta, Ohio, and actually, from the age of 10 to 12, I delivered papers to his parents. Now, being a Roman Catholic, I was brought up in very specific ways. Yet, I would still just like to be considered, as far as names go, Average Caller because Robert, how long is it going to take? Is it going to be the fact that Pepsi is going to introduce the first alien, or is it going to be you know something that is yeah Pepsi or Coke or Doritos or Frito-Lay or whoever introduces the first Vulcan, you know, or the first alien or the or is it going to be the fact that you know they finally realize that even a person, even a person born Roman Catholic being an altar boy for eight years, even the person doing you know
+Well, let me give you a 15-second brief history. I was born Roman Catholic, Polish Roman Catholic in you know 1970 in Toledo, Ohio, which means it's pretty substantial. From there, we went to Wapakoneta, Ohio, and by the way, that lends credence to the fact that Neil Armstrong came from Wapakoneta, Ohio, and actually, from the age of 10 to 12, I delivered papers to his parents. Now, being a Roman Catholic, I was brought up in very specific ways. Yet, I would still just like to be considered, as far as names go, Average Caller. Because, Robert, how long is it going to take? Is it going to be the fact that Pepsi is going to introduce the first alien, or is it going to be you know something that is yeah Pepsi or Coke or Doritos or Frito-Lay or whoever introduces the first Vulcan, you know, or the first alien or the or is it going to be the fact that you know they finally realize that even a person, even a person born Roman Catholic being an altar boy for eight years, even the person doing, you know -
 
 [02:05:50] Art Bell:  
 What about this person?
@@ -2252,7 +2258,7 @@ When the tenth planet passes near Earth again. Do you know what is coming?
 Well, I can pretty well put together, and I'm only a you know an amateur here. I all I know is what happened the last time it made a pass. It was 1600 B.C. The entire Minoan civilization came to an end. One of the largest volcanoes in the Mediterranean blew its top and literally obliterated the great Minoan civilization. Santorini, they call it, or Thera.
 
 [02:09:45] Art Bell:  
-Well, I'm absolutely willing to believe that
+Well, I'm absolutely willing to believe that -
 
 [02:09:48] Robert O. Dean:  
 1600 B.C.
@@ -2354,7 +2360,7 @@ Well, I certainly have seen the photograph, Robert.
 You haven't seen the really good photograph.
 
 [02:15:36] Art Bell:  
-You're probably right. Really good photograph.
+You're probably right. Really good photograph?
 
 [02:15:39] Robert O. Dean:  
 They're classified, Art. They're classified top secret. I saw one little bit, a piece that was classified that I was shown, and I could walk away with it.
@@ -2372,7 +2378,7 @@ Ah, I've got to have to give that some serious thought.
 That gives you some example of the kind of thinking that's going on in government. For example, they've discovered a massive facility under the ice in Antarctica, at Lake Vostok.
 
 [02:16:17] Art Bell:  
-Boy,
+Boy.
 
 [02:16:18] Robert O. Dean:  
 Apparently it's an alien facility, and it's at one end of Lake Vostok.
@@ -2426,7 +2432,7 @@ Yes.
 This may sound like a stretch of the imagination, this type of question, but it's the only one I can come up with. I've studied the Bible to the point of, you know, knowing a little bit more than average about it, and I was wondering if it's possible that this tenth planet that people talk about could it be something like what Revelations in the King James Bible describes as the New Jerusalem? I mean, that's the only logic I can come up with for its dimension.
 
 [02:20:42] Art Bell:  
-And Robert,
+And Robert -
 
 [02:20:43] Robert O. Dean:  
 Well, it's an interesting point. I don't really know about the New Jerusalem. I've read the Bible, and I was raised a Christian, and I think there's a lot of beauty and truth and poetry in the Bible. But this twelfth planet or tenth planet, actually, apparently two and a half times the size of the Earth, and it is in an orbit apparently where it comes back every 3,600 years, and its last pass apparently was 1600 B.C. So it's right on time.
@@ -2438,7 +2444,7 @@ Do the math, yeah.
 I suspect we'll probably be seeing a little bit about it, and maybe they'll start releasing a little bit of information here in the next year or so.
 
 [02:21:24] Art Bell:  
-Year or so. First time caller line, you're on the air with Robert Dean. Good morning.
+Year or so. First-time caller line, you're on the air with Robert Dean. Good morning.
 
 [02:21:28] Caller 8:  
 Yes. Good morning. First of all, I want to say it's an honor to speak with both of you.
@@ -2507,7 +2513,7 @@ And McMoneagle is, in my opinion, one of the top remote viewers.
 No question about it.
 
 [02:25:09] Robert O. Dean:  
-He's really top. He's under matter of fact, he's under contract to some of the top aerospace companies in this country.
+He's really top. He's under - matter of fact, he's under contract to some of the top aerospace companies in this country.
 
 [02:25:17] Art Bell:  
 I'm sure he is.
@@ -2519,10 +2525,10 @@ But I talked to him, and he talked to me about how it had opened spiritual doorw
 One of the things, Robert, that's concerned me about remote viewing is the ability to know the future. I don't know that I want to know the future. I don't want to know perhaps the manner of my own demise. I don't want to know any of that, and so I've chosen not to pursue remote viewing for myself.
 
 [02:25:51] Robert O. Dean:  
-Well, Art, that's a choice that you make yourself. When you really get into it, you know there is no such thing as time. The past, the present, and the future is
+Well, Art, that's a choice that you make yourself. When you really get into it, you know there is no such thing as time. The past, the present, and the future is -
 
 [02:26:01] Art Bell:  
-That I believe
+That I believe.
 
 [02:26:02] Robert O. Dean:  
 All the same.
@@ -2600,7 +2606,7 @@ And you know this comfortably without any question, as much as you know you are 
 God exists, Art, and I know that beyond a question of doubt.
 
 [02:29:14] Art Bell:  
-Well,
+Well -
 
 [02:29:14] Robert O. Dean:  
 If I may, before you sign off here, I'd like to tell people to go to my website.
