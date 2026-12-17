@@ -1179,7 +1179,7 @@ Ah, oh well, that would have cleared it all up. Caller, anything else?
 [02:38:36] John Hogue:  
 You're my editor.
 
-[02:38:37] Unknown Speaker 3:  
+[02:38:37] Art Bell:  
 Anything,
 
 [02:38:40] Art Bell:  
@@ -1280,7 +1280,7 @@ Hello, my name is Dan. I'm from Saint Paul, Minnesota.
 [02:46:55] Art Bell:  
 Okay.
 
-[02:46:57] Unknown Speaker 4:  
+[02:46:57] Unknown Speaker 3:  
 Hi, Dan.
 
 [02:46:57] Caller 11 (Dan):  
