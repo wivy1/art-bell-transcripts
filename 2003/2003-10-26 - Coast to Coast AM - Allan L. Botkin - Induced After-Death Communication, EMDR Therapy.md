@@ -2141,7 +2141,7 @@ And all the initial fears, you know, about going into this just wash away comple
 Remarkable. Well, Doctor, our time is ending. It has been a total pleasure having you here.
 
 [02:48:28] Allan L. Botkin:  
-Well, thanks, Art. I've really enjoyed. Can I just say thanks to a couple people?
+Well, thanks, Art. I've really enjoyed it. Can I just say thanks to a couple people?
 
 [02:48:32] Art Bell:  
 Of course.
