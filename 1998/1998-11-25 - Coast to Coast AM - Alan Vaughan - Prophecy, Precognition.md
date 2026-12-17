@@ -241,7 +241,7 @@ But you're off now.
 Well, they had me work second shift today instead of third.
 
 [00:29:52] Art Bell:  
-Everything gets weird going. You know, everything sort of grounds on Wednesday, ahead of Thanksgiving. Everything kind of about midday begins to drag to a halt. You know, business drags to a halt. Everybody goes away, and everything sort of stops. But that's why I decide to work through the holiday.
+Everything gets weird going. You know, everything sort of grounds on Wednesday, ahead of Thanksgiving. Everything kind of about midday begins to drag to a halt. You know, business drags to a halt. Everybody goes away, and everything sort of stops. But that's why I decided to work through the holiday.
 
 [00:30:13] Caller 3:  
 Yeah, I want the call when you had that guy from the Satanist on.
@@ -850,7 +850,7 @@ As well as our own ten-dimensional universe.
 That's it. And so our understanding of time. One has to open one's mind to begin to grapple with this. But it may be that in another universe, there simply is not linear time, as we understand it. Period.
 
 [01:03:40] Alan Vaughan:  
-Yeah. Well, many people have suggest, many scientists have suggested consciousness, as it were, creates time.
+Yeah. Well, many people have suggest, many scientists have suggested that our consciousness, as it were, creates time.
 
 [01:03:50] Art Bell:  
 All right, and
@@ -1081,7 +1081,7 @@ There's a thought, huh?
 Well, unless of course you can hypnotize them.
 
 [01:25:38] Art Bell:  
-It's a thought. It's really a thought. All right, doctor, hold on just one moment, and we're going to take a break here at the top of the hour, and we'll be right back. Soon we'll get to phones, but the doctor has a prediction coming for California that you're going to need to hear about. In fact, we're going to pick his brain about predictions. We will be right back.
+It's a thought. It's really a thought. All right, doctor, hold on just one moment, and we're going to take a break here at the top of the hour, and we'll be right back. Soon we'll get to the phones, but the doctor has a prediction coming for California that you're going to need to hear about. In fact, we're going to pick his brain about predictions. We will be right back.
 
 [01:28:17] Art Bell:  
 Doctor Alan Vaughan, the only living person profiled in the new book " Visions of Nostradamus and Other Prophets." Now, Doctor Vaughan is documented to be the most successful predictor in the world alive today, and this is all documented by the Central Premonitions Registry, an organization run by a New York Times staffer, 1968 through 1988, and again out of 3,500 people from 28 countries who registered predictions. He was judged as having the greatest number of detailed predictions come true. In fact, 54 percent, the next closest out of all those, only 10 percent accuracy. In a moment, we're going to ask what's coming.
@@ -1576,7 +1576,7 @@ Seven.
 Seven. Okay.
 
 [02:04:54] Alan Vaughan:  
-But that one's still in print, Ballantine. But I presented a you know basic theory that consciousness creates reality at the atomic level or the subatomic level that our mind influences things and space and creates create space, time, and matter, and outlined on a scientific paper a dozen experimental tests of it. And in fact, one of those tests has already been done at Princeton by a group you were talking about earlier.
+But that one's still in print, Ballantine. But I presented a you know basic theory that consciousness creates reality at the atomic level or the subatomic level that our mind influences things and space and creates create space, time, and matter, and outlined in a scientific paper a dozen experimental tests of it. And in fact, one of those tests has already been done at Princeton by a group you were talking about earlier.
 
 [02:05:29] Art Bell:  
 Yes, indeed.
@@ -1816,7 +1816,7 @@ Oh, I see. It must be from an expert on Satanism. I have no idea.
 Could be. Do you hear that frequently?
 
 [02:24:14] Alan Vaughan:  
-Well, I have, yeah. Very, very often, people who are in fundamentalist groups, their cults, only know what their leader tells them, and they haven't done any research themselves. And but if you read Saint Paul's letters to the Corinthians, he talks about at great length the value of prophecy and urges every Christian to learn how to prophesy, he feels of the gifts of spirit. Now, of course, I write about this in my book, my new book, "Doorways to Higher Consciousness," published by Celest Press. But it's as if we're dedicated to St. Paul's view that by learning to prophesy, we can ennoble people. That was the practice in the early Christian Church, and every member of the group was expected to do this. And it's exactly what we call doing a psychic reading today. I mean, he makes it very clear. But there was a second purpose, and that was to convince the skeptics. He would he said, "Well, you can look into the dark secrets of the skeptics and reveal it, and they'll recoil in fear and know that you are in touch with God, that you are channeling the Holy Spirit." Oh, for people who purport to be Christians and deny the precepts of the founder of Christianity, I suggest that they're in total ignorance.
+Well, I have, yeah. Very, very often, people who are in fundamentalist groups, their cults, only know what their leader tells them, and they haven't done any research themselves. And but if you read Saint Paul's letters to the Corinthians, he talks about at great length the value of prophecy and urges every Christian to learn how to prophesy, he feels of the gifts of spirit. Now, of course, I write about this in my book, my new book, "Doorways to Higher Consciousness," published by Celest Press. But it's, as it were, dedicated to St. Paul's view that by learning to prophesy, we can ennoble people. That was the practice in the early Christian Church, and every member of the group was expected to do this. And it's exactly what we call doing a psychic reading today. I mean, he makes it very clear. But there was a second purpose, and that was to convince the skeptics. He would he said, "Well, you can look into the dark secrets of the skeptics and reveal it, and they'll recoil in fear and know that you are in touch with God, that you are channeling the Holy Spirit." Oh, for people who purport to be Christians and deny the precepts of the founder of Christianity, I suggest that they're in total ignorance.
 
 [02:25:53] Art Bell:  
 Ah, you believe in God, the Big G?
@@ -1870,7 +1870,7 @@ Well, by experiencing entities on the other side. Now, when I first began doing 
 I must tell you, I've always been a great skeptic when it comes to channeling.
 
 [02:28:59] Alan Vaughan:  
-Well, I was too. And certainly there are a lot of people, especially the ones that are so often appearing in the media, that one could cast great doubts when you experience it yourself and realize that, well, of course, I use the term channeling as a model for all these psychic perceptions. It explains how the gifts of spirit work.
+Well, I was too. And certainly there are a lot of people, especially the ones that are so often appearing in the media, that one could cast great doubts on. But when you experience it yourself and realize that, well, of course, I use the term channeling as a model for all these psychic perceptions. It explains how the gifts of spirit work.
 
 [02:29:30] Art Bell:  
 Explain me.
@@ -2071,7 +2071,7 @@ So you think consciousness continues after physical death?
 Yeah, it precedes physical life and it continues after physical life. It's neither created nor destroyed. It's energy.
 
 [02:43:08] Art Bell:  
-Well, energy is certainly not destroyed. There's no question about that. But whether it exists in a form that we would recognize as consciousness or not, I think is an open question.
+Well, energy changes. Energy is certainly not destroyed. There's no question about that. But whether it exists in a form that we would recognize as consciousness or not, I think is an open question.
 
 [02:43:21] Alan Vaughan:  
 Well, it certainly is a very open scientific question. Absolutely, there's great debate about it, and I think there will be. But from a, these scientists are arguing from a logical point of view. That is to say, without having any experience of what they're talking about. But people, you know, I wrote the book. I wrote the chapter on psychics in Edgar Mitchell's handbook called Psychic Exploration.
