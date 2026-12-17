@@ -232,7 +232,7 @@ I don't understand. You shouldn't worry, I said. That ain't no crime. As if you 
 [00:21:17] Unknown Speaker 3:  
 Ah, bum
 
-[00:22:19] Ross Mitchell:  
+[00:22:19] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:53] Art Bell:  
@@ -382,7 +382,7 @@ All right, that's Jose Escamilla, and he has maintained for years that there are
 [00:43:30] Unknown Speaker 2:  
 Can
 
-[00:43:34] Ross Mitchell:  
+[00:43:34] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two twelve twenty two. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:44:35] Art Bell:  
@@ -535,7 +535,7 @@ I remember that call. It might have been. You might have. It might be true. But 
 [01:03:54] Art Bell:  
 I tell you what, right? We're right at a break. You two, hold on, hold on a sec. We'll be right back. Two of the greats are here: Budd Hopkins, Doctor David Jacobs from the High Desert. In the nighttime, when you think about things like this, this is Coast to Coast AM.
 
-[01:05:26] Ross Mitchell:  
+[01:05:26] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network,
 
 [01:06:02] Art Bell:  
@@ -745,7 +745,7 @@ So thank you very much.
 [01:25:11] Art Bell:  
 Thank you, Budd Hopkins. Thank you, and David, hold tight. And all of you, hold tight. That that was quite a bit to digest. Good evening, everybody. David, Dr. David Jacobs, continues with us next. Stay right there.
 
-[01:26:27] Ross Mitchell:  
+[01:26:27] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:04] Art Bell:  
@@ -973,7 +973,7 @@ Already altered, and so we do see that between adult hybrids and and women and a
 [01:46:14] Art Bell:  
 I just even imagine this. All right, hold on. We're at a break point. Doctor David Jacobs is my guest, and what we're talking about is abduction, and maybe we're talking about a lot more than that. Are we talking about a new world? Are we talking about a change in human beings forever and ever? I wonder. You know, every once in a while, a piece of bumper music is so good and it fits so well. You really have to use it twice, in conjunction with what we've been talking about. Listen to the words here.
 
-[01:47:59] Ross Mitchell:  
+[01:47:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:48:35] Art Bell:  
@@ -1195,7 +1195,7 @@ Well, okay,
 [02:07:13] Art Bell:  
 Half an hour. We're trying to finish. All right, done deal. Half an hour. Dr. David Jacobs is my guest. We're talking about abductions.
 
-[02:08:55] Ross Mitchell:  
+[02:08:55] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:09:29] Art Bell:  
@@ -1378,7 +1378,7 @@ Take care, Doctor David Jacobs.
 [02:29:59] Unknown Speaker 8:  
 Should
 
-[02:30:55] Ross Mitchell:  
+[02:30:55] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. But wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:31:32] Art Bell:  
