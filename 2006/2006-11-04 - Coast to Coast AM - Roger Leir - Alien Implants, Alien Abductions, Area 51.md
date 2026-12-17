@@ -131,7 +131,7 @@ Yeah, look, and that's not to say, sir, that look, I know it sounds very dire wh
 Oh yes, I'm aware, but I decided I would cut my losses, and I budgeted my package of cigarettes out over the weekend there until Sunday night. I held one back so that I would have one for the end of the barbecue there, and on Monday the new leaf would fall. You see, so I go to retrieve the cigarette, and I arrive much to my dismay and find out that Sally, my wife, has smoked my last cigarette.
 
 [00:20:42] Art Bell:  
-Well, then that's a message to you, buddy. She did it. Your cigarette was gone. Hopefully, from that point you did not resume. We'll take break and be right back. This is Coast to Coast AM. I'm Art Bell. Yes, indeed. Here I am. It should be a very very interesting week in the U.S. elections. I mean, that's really going to be something, and I'm looking for what some of you think is going to happen. How really big the Democrats' victory is going to be. Now that I think about all realistically, that's all that remains, other than the fat lady singing, screaming, whatever it is she does after an election of this sort. But there's going to be a victory. It's just a matter of what size. Now the various polls tell different stories. The only meaningful poll, as we all know, is the one coming up quite shortly. Here, let's go to the wildcard line and Cliff in Houston, Texas. Hey there.
+Well, then that's a message to you, buddy. She did it. Your cigarette was gone. Hopefully, from that point you did not resume. We'll take a break and be right back. This is Coast to Coast AM. I'm Art Bell. Yes, indeed. Here I am. It should be a very very interesting week in the U.S. elections. I mean, that's really going to be something, and I'm looking for what some of you think is going to happen. How really big the Democrats' victory is going to be. Now that I think about all realistically, that's all that remains, other than the fat lady singing, screaming, whatever it is she does after an election of this sort. But there's going to be a victory. It's just a matter of what size. Now the various polls tell different stories. The only meaningful poll, as we all know, is the one coming up quite shortly. Here, let's go to the wildcard line and Cliff in Houston, Texas. Hey there.
 
 [00:21:46] Caller 3 (Cliff):  
 Hi. How's everything, Art?
@@ -197,7 +197,7 @@ Oh my goodness, that must have been something.
 It was unbelievable. Only because I asked them to communicate to get me through to you, but she came instead.
 
 [00:27:43] Art Bell:  
-Well, you sure can't beat that. And sometimes this program provides that kind of coincidence, if you will. Is that yeah? I guess you would call that's reasonably called a coincidence, isn't it? Or there are none. I don't know. First time caller line. No, let's make that the wild card line. John in Long Island. A lot of New York tonight. You're on the air. No, I have not properly pressed the right button. Let me try it again. Let's see. Why can I not get John in Long Island? For some reason, I cannot. Let's try David in North Hollywood. Let's see if we can do that. David, in no, instead we went to Jeff in Missouri. Hi, Jeff.
+Well, you sure can't beat that. And sometimes this program provides that kind of coincidence, if you will. Is that yeah? I guess you would call that's reasonably called a coincidence, isn't it? Or there are none. I don't know. First time caller line. No, let's make that the wild card line. John in Long Island. A lot of New York tonight. You're on the air. No, I have not properly pressed the right button. Let me try it again. Let's see. Why can I not get to John in Long Island? For some reason, I cannot. Let's try David in North Hollywood. Let's see if we can do that. David, in no, instead we went to Jeff in Missouri. Hi, Jeff.
 
 [00:28:35] Caller 5 (Jeff):  
 Hey, thank you for taking my call.
@@ -476,7 +476,7 @@ Oh gosh, I don't know what to say. If it happened today, you know, I usually whe
 That's probably exactly right. People in L.A. would just be bent out of shape at the traffic situation. I'm.
 
 [00:51:38] Roger Leir:  
-That would be the extent of the panic. I mean, when you drive down the street and you bumper stickers of gray aliens on the back of the bumpers, and the kids are running around wearing T-shirts with the typical gray face on it. And the History Channel, and the Sci-Fi Channel, and Discovery Channel, and all the rest of them are continuously broadcasting things about UFOs and UFO documentaries and all sub subjects of the field day in and day out. And then you talk to the kids, you know, like my daughter, who has really no particular interest in the subject, but because she looks at it like, hey, the grass is growing on the lawn. I mean, what's the big deal? Oh, of course, you know, we can't be the only, know, living intelligent creatures in this universe. So
+That would be the extent of the panic. I mean, when you drive down the street and you see bumper stickers of gray aliens on the back of the bumpers, and the kids are running around wearing T-shirts with the typical gray face on it. And the History Channel, and the Sci-Fi Channel, and Discovery Channel, and all the rest of them are continuously broadcasting things about UFOs and UFO documentaries and all sub subjects of the field day in and day out. And then you talk to the kids, you know, like my daughter, who has really no particular interest in the subject, but because she looks at it like, hey, the grass is growing on the lawn. I mean, what's the big deal? Oh, of course, you know, we can't be the only, know, living intelligent creatures in this universe. So
 
 [00:52:34] Art Bell:  
 Perhaps the next generation, Doctor, really would take it well. I mean, just hardly even blinking.
@@ -1042,7 +1042,7 @@ It's called Earth's Original Sin.
 Really? What a great! Oh, that's a great title.
 
 [01:50:45] Roger Leir:  
-Yeah, I've got. In fact, we did a teaser for the movie, and Coast to Coast's own Ross Mitchell did the narrative for the space scene.
+Yeah, and I've got. In fact, we did a teaser for the movie, and Coast to Coast's own Ross Mitchell did the narrative for the space scene.
 
 [01:50:56] Art Bell:  
 He'd be ideal for that.
@@ -1060,13 +1060,13 @@ And you can look at some clips from the teaser on my website if anybody out ther
 And if you make money from this, which by the way is not a norm for movies, depending on how you do them, it will go for research.
 
 [01:51:44] Roger Leir:  
-That's right. It's going to go to either pay for and build, or if we can get, there's a chance we can build this without the funds from the movie. But the movie, if it's successful, and I'm beginning to believe that if things are supposed to be, it's going to happen. And if they're not, they won't. But like you said, it's very difficult to make money from movies, especially if you go through the norm. So we want to produce this as a privately endowed film and create a situation in which we will get major distribution. So there's some new things that have happened in the last couple of years, and I've had to got quite an education in doing so I've got a wonderful partner in this who's got a lot of experience in the motion picture field. So everything looks like we're waiting to get the budget now, and to find two people to get along together without stealing from each other, the motion picture business is strange.
+That's right. It's going to go to either pay for and build, or if we can get, there's a chance we can build this without the funds from the movie. But the movie, if it's successful, and I'm beginning to believe that if things are supposed to be, it's going to happen. And if they're not, they won't. But like you said, it's very difficult to make money from movies, especially if you go through the norm. So we want to produce this as a privately endowed film and create a situation in which we will get major distribution. So there's some new things that have happened in the last couple of years, and I've had to got quite an education in doing so I've got a wonderful partner in this who's got a lot of experience in the motion picture field. So everything looks like we're waiting to get the budget now, and to find two people to get along together without stealing from each other in the motion picture business is strange.
 
 [01:52:49] Art Bell:  
 Tell me about it. I know.
 
 [01:52:51] Roger Leir:  
-We found the gal that wrote the script met with the script handler, and she's the one that's doing the budget. And we had the most wonderful, marvelous, productive meeting I have had on anything. Certainly, a lot better than medicine. But they just got along tremendously, and that's why I'm waiting for now is the budget.
+We found that the gal that wrote the script met with the script handler, and she's the one that's doing the budget. And we had the most wonderful, marvelous, productive meeting I have had on anything. Certainly, a lot better than medicine. But they just got along tremendously, and that's why I'm waiting for now is the budget.
 
 [01:53:15] Art Bell:  
 All right, another route to mainstream science, of course, is publishing in some sort of peer-reviewed journal. Have you done that yet?
@@ -1182,13 +1182,13 @@ Good to be here again, Art.
 I do want to ask you one general question, which actually was listed on the list of questions, and it's one I'm highly curious about, and that is whether you think, in your opinion, whether the truth about UFOs, whatever that is, will ever be released. Well, I guess maybe the first question ought to be: Do you think that our government or any government knows the truth about UFOs, and if so, will it ever be released?
 
 [02:05:10] Roger Leir:  
-Answer to part one is yes and no. The word government and its qualification. I don't think that every representative, elected representative that sits in Congress, knows about what's going on. Maybe some of them do. Maybe some of them are don't. But I think the term government is too is painted with too broad a brush. Some people in this government, I'm sure, know. Some people in the government of the UK know. Some of them in Australia know. Certainly, some of them in Belgium know. Brazil know. But is it all governments and all of the government no, and will it ever be released? I've come to conclusion that the timetable may not be in human hands at all. If you go back through history and you look at the history of this subject and the supposed meetings that have taken place and the Eisenhower meeting and so on, you know, if you just accept ten percent of that as the reality, there's a good indication that this is some kind of a joint effort between us and them, and you know, it depends on who wants it released. Maybe it'll never be released. Sorry.
+Answer to part one is yes and no. The word government and its qualification. I don't think that every representative, elected representative that sits in Congress, knows about what's going on. Maybe some of them do. Maybe some of them are don't. But I think the term government is too is painted with too broad a brush. Some people in this government, I'm sure, know. Some people in the government of the UK know. Some of them in Australia know. Certainly, some of them in Belgium know. Brazil know. But is it all governments and all of the government no, and will it ever be released? I've come to the conclusion that the timetable may not be in human hands at all. If you go back through history and you look at the history of this subject and the supposed meetings that have taken place and the Eisenhower meeting and so on, you know, if you just accept ten percent of that as the reality, there's a good indication that this is some kind of a joint effort between us and them, and you know, it depends on who wants it released. Maybe it'll never be released. Sorry.
 
 [02:06:41] Art Bell:  
 Do you think what do you think the reaction would be if, in fact, it was released. If what we least expect actually occurred, and let's say our government, the U.S. government, were to suddenly the president comes on TV and lays it out for us, what? How would that go down?
 
 [02:07:02] Roger Leir:  
-Well, I think as far as the United States and more progressive societies in this world would probably take it with a grain of salt. Okay, yeah, well, you know, now we know there's what McLeod going on, close to 200 extrasolar planets. The next step is, oh yeah, gee, you know, some of them look like they're inhabited. The next step, yeah, well, they are inhabited. Not only that, but they've been visiting. So, what's the big deal? Whereas you go somewhere else in Africa or the Amazon in Brazil, and they'll say, "Well, you know, it's probably the work of God," and they'll go out, you know, in the jungle and start praying to it. So, reaction worldwide would probably be a lot different.
+Well, I think as far as the United States and the more progressive societies in this world would probably take it with a grain of salt. Okay, yeah, well, you know, now we know there's what McLeod going on, close to 200 extrasolar planets. The next step is, oh yeah, gee, you know, some of them look like they're inhabited. The next step, yeah, well, they are inhabited. Not only that, but they've been visiting. So, what's the big deal? Whereas you go somewhere else in Africa or the Amazon in Brazil, and they'll say, "Well, you know, it's probably the work of God," and they'll go out, you know, in the jungle and start praying to it. So, reaction worldwide would probably be a lot different.
 
 [02:07:55] Art Bell:  
 All right, all right. To the phones we go. Anybody with a question for Dr. Leir is certainly welcome. First-time caller line would be James in Arizona. You're on with Dr. Leir. Hi.
@@ -1206,7 +1206,7 @@ All right, and then just a general comment: When Diana Spencer married Windsor C
 Well, obviously we have no way of knowing that, sir. But as far as the Illuminati being real, Dr. Leir, you've looked into these societies a little bit, haven't you?
 
 [02:09:25] Roger Leir:  
-Oh yes. You know, I have some friends have studied this for numbers of years, and I always remember that years ago I had some nice copies of Gary Allen's books. You know, the political science professor from Stanford University, where he wrote numerous books on the CFR, CFR, CFR. What in the world is the CFR Committee on Foreign Relations? Well, what do they do? Well, my gosh, you know, back in those days, written in those books was the names of people that were around, you know, ten years ago, written, you know, thirty years ago, like Henry Kissinger. Who ever heard of Henry Kissinger or William Clinton? You know, these people were all in the books having to do with the CFR. And you know, if the CFR is a reality, which it certainly is, you know, we know where they meet and they know how many times a year they meet, and then Bill Clinton was photographed a few years back by the news folks coming out of a Bilderberger meeting in Canada. We know about the Illuminati. We know about the Bush being a member of the Skull and Bones. Of course, these things are real.
+Oh yes. You know, I have some friends who have studied this for numbers of years, and I always remember that years ago I had some nice copies of Gary Allen's books. You know, the political science professor from Stanford University, where he wrote numerous books on the CFR, CFR, CFR. What in the world is the CFR Committee on Foreign Relations? Well, what do they do? Well, my gosh, you know, back in those days, written in those books was the names of people that were around, you know, ten years ago, written, you know, thirty years ago, like Henry Kissinger. Who ever heard of Henry Kissinger or William Clinton? You know, these people were all in the books having to do with the CFR. And you know, if the CFR is a reality, which it certainly is, you know, we know where they meet and they know how many times a year they meet, and then Bill Clinton was photographed a few years back by the news folks coming out of a Bilderberger meeting in Canada. We know about the Illuminati. We know about the Bush being a member of the Skull and Bones. Of course, these things are real.
 
 [02:10:50] Art Bell:  
 But are they the? What's right way to phrase this? Are they the dark, ominous, scary, evil things that people make them out to be, or are they something less?
@@ -1461,7 +1461,7 @@ And there was an awful lot of information that kind of correlates with certain t
 Well, the only thing I can tell you is that he has a very bad case of cancer, and we all are praying for him.
 
 [02:35:26] Art Bell:  
-Certainly, sorry to hear that.
+I'm certainly sorry to hear that.
 
 [02:35:29] Roger Leir:  
 Yeah, that's it's a very sad situation because I've known him for many, many years. But I've lost a number of friends to cancer. Every single person that was involved with that piece of material from the we suspected Roswell crash site is dead, except me.
