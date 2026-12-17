@@ -689,13 +689,13 @@ Hello.
 Hello. This is Elvis Presley.
 
 [01:08:25] Art Bell:  
-This is Elvis Presley.
+This is Elvis Presley?
 
 [01:08:27] Caller 4 (Elvis Presley):  
 That's right. This is Elvis Presley.
 
 [01:08:28] Art Bell:  
-The Elvis Presley.
+The Elvis Presley?
 
 [01:08:30] Caller 4 (Elvis Presley):  
 You know, I don't want you to get the wrong idea because a lot of people say I'm still alive. I'm not alive. Okay, I'm dead.
@@ -719,7 +719,7 @@ Well, are they? I mean, don't you have to eat? Even if you're, what are you in s
 Yeah, basically, I've been just hanging out on the sidelines, going back to some of my old haunts, and I was actually in Vegas. I was in Vegas last August, and I was checking out this kid who was working at one of the-
 
 [01:09:10] Art Bell:  
-There are Elvises in Vegas, so you could sort of go. I wouldn't say unnoticed, but certainly nobody would raise their eyebrows too high there in Vegas.
+There are Elvises in Vegas, so you could sort of go- I wouldn't say unnoticed, but certainly nobody would raise their eyebrows too high there in Vegas.
 
 [01:09:19] Caller 4 (Elvis Presley):  
 Right. Well.
@@ -728,10 +728,10 @@ Right. Well.
 Seeing you.
 
 [01:09:21] Caller 4 (Elvis Presley):  
-Basically, I found this kid. Now he must be like 24, 25 years old, and he was different than some of the other impersonators I've seen. He had a kind of special, a special magic about him, and he also seemed like he was only alive when he was on stage. You know, and I really I could identify with that.
+Basically, I found this kid. Now he must be like 24, 25 years old, and he was different than some of the other impersonators I've seen. He had a kind of special- a special magic about him, and he also seemed like he was only alive when he was on stage. You know, and I really I could identify with that.
 
 [01:09:40] Art Bell:  
-And that's why you took his body.
+And that's why you took his body?
 
 [01:09:42] Caller 4 (Elvis Presley):  
 Right. Right. Actually, I approached him in the bar after the end of his performance, and I just, you know, asked him point blank, "Do you know who I am?"
@@ -743,7 +743,7 @@ Did he?
 That was it, man. He didn't have time to answer.
 
 [01:09:56] Art Bell:  
-In other words, you had him at that point.
+In other words, you had him at that point?
 
 [01:09:59] Caller 4 (Elvis Presley):  
 I was inside.
@@ -776,10 +776,10 @@ There were a lot of lies about me too, but yeah, I just want to say, you know.
 This is such an unusual opportunity. I don't get Elvises often. I have to ask you a special question.
 
 [01:10:38] Caller 4 (Elvis Presley):  
-Yes, sir. What is?
+Yes, sir. What is it?
 
 [01:10:39] Art Bell:  
-I hope you will mind. It's about your music.
+I hope you won't mind. It's about your music.
 
 [01:10:41] Caller 4 (Elvis Presley):  
 Okay.
