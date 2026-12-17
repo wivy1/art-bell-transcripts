@@ -88,7 +88,7 @@ Last weekend, we were driving between Cheyenne and Laramie. You go up in some mo
 Yes.
 
 [00:17:02] Caller 3:  
-Got stuck in a snowstorm. That dumped two feet of snow in Laramie. Were you aware of that?
+Got stuck in a snowstorm that dumped 2 feet of snow in Laramie. Were you aware of that?
 
 [00:17:09] Art Bell:  
 I've been hearing not only of that, but even this night of snow in Colorado. I'm telling you, boy. I'm telling you, the weather is turning upon us.
@@ -103,7 +103,7 @@ Mm-hmm.
 Thought we'd tell you about that one. It was quite strange.
 
 [00:17:35] Art Bell:  
-Well, we live in a strange time, and again, the weather. I mean, quite obviously, the weather is changing. Every story, so many stories here, Europe. Europe is changing as forecast, particularly quickly. And I don't know that man can do all that much about it. To be honest with you, I would like to be very green and say we could all change this by somehow driving a little less or driving and getting better mileage. But I think there's no turning it back. The weather is going to change. Man may or may not have any part of it, or you know, accelerating the process or whatever. I have no idea. But what we should be doing is preparing, and that means shifting the areas where we know stuff is going to grow, and beginning to abandon the areas where it won't grow so well anymore. That would seem the logical approach, but you see, that would require from our government a little bit of planning on our behalf. They're supposed to act to be protecting us, right? To protect and serve. Well, that's police, and I guess it's the government too, to protect and serve. And part of that means looking ahead and seeing what you know might affect our welfare. And if, frankly, one of those things happens to be the weather, then by God, it's their job to look ahead and say, here's what we bet, here's what's going to happen, and here's what we better do so we can keep growing enough crops so we can feed the people that we govern, because that you know it's one of our basic jobs. But what do we do instead? Well, we give the job of watching the climate to some oil company executive who writes reports. Specifically, writing reports, changed reports that just don't exactly reflect reality. And now, as promised, all of you, first time caller line, you're on the air. Hi.
+Well, we live in a strange time, and again, the weather. I mean, quite obviously, the weather is changing. Every story, so many stories here, Europe. Europe is changing as forecast, particularly quickly. And I don't know that man can do all that much about it. To be honest with you, I would like to be very green and say we could all change this by somehow driving a little less or driving and getting better mileage. But I think there's no turning it back. The weather is going to change. Man may or may not have any part of it, or you know, accelerating the process or whatever. I have no idea. But what we should be doing is preparing, and that means shifting the areas where we know stuff is going to grow, and beginning to abandon the areas where it won't grow so well anymore. That would seem the logical approach, but you see, that would require from our government a little bit of planning on our behalf. They're supposed to act to be protecting us, right? To protect and serve. Well, that's police, and I guess it's the government too, to protect and serve. And part of that means looking ahead and seeing what you know might affect our welfare. And if, frankly, one of those things happens to be the weather, then by God, it's their job to look ahead and say, here's what we bet, here's what's going to happen, and here's what we better do so we can keep growing enough crops so we can feed the people that we govern, because that you know it's one of our basic jobs. But what do we do instead? Well, we give the job of watching the climate to some oil company executive who writes reports. Specifically, writing reports, changed reports that just don't exactly reflect reality. And now, as promised, all of you, first-time caller line, you're on the air. Hi.
 
 [00:20:01] Caller 4 (Paula):  
 Hi.
@@ -166,7 +166,7 @@ I'm calling from Fort Worth. I'm listening on 570 KLIF.
 Yes, ma'am.
 
 [00:22:33] Caller 5:  
-Anyway, I was just calling to. I was wondering, anyone else had seen this animal? My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. She described it as a cross between a lizard and a chicken, but it stood on two feet and is about three feet tall.
+Anyway, I was just calling to - I was wondering, anyone else had seen this animal? My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. She described it as a cross between a lizard and a chicken, but it stood on two feet and is about 3 feet tall.
 
 [00:22:54] Art Bell:  
 I'm trying to picture anything that would be a cross between a lizard and a chicken.
@@ -451,7 +451,7 @@ Mm-hmm.
 Great book. All right, Art. Thanks.
 
 [00:32:52] Art Bell:  
-You're very welcome. First time caller line, you're on the air. Hi.
+You're very welcome. First-time caller line, you're on the air. Hi.
 
 [00:32:56] Caller 12:  
 Hello.
@@ -652,7 +652,7 @@ Exactly right. And when you can't have a theory of everything, if you're leaving
 That's correct.
 
 [00:42:17] Claude Swanson:  
-And so once I realized that it was leaving out that, I said, well, what else is it leaving out? What else that we've been told is a hoax? That's not a hoax. What else is being left out? So I began a very intensive program in the mid-'80s for about 15 years, just researching every literature on every aspect of the paranormal. And eventually, of course, UFOs come into there too, because it occurred to me one day that maybe somebody has already figured out this stuff a long time ago and has engineering now. So,
+And so once I realized that it was leaving out that, I said, well, what else is it leaving out? What else that we've been told is a hoax? That's not a hoax. What else is being left out? So I began a very intensive program in the mid-'80s for about 15 years, just researching every literature on every aspect of the paranormal. And eventually, of course, UFOs come into there too, because it occurred to me one day that maybe somebody has already figured out this stuff a long time ago and has engineering now. So -
 
 [00:42:47] Art Bell:  
 Well, I'm big on the search for truth as well, Doctor. So, in all these years, I mean, you obviously approached this whole subject as a scientist.
@@ -664,7 +664,7 @@ Right. Right.
 As a physicist, and you know, how convinced did you become that remote viewing and that other things that are claimed in the paranormal world, including the ability to move things or affect things, how convinced have you become it's real?
 
 [00:43:14] Claude Swanson:  
-Well, eventually, very convinced. But I was skeptical to start with on everything. I didn't want to. I wanted to make sure that I had really good, solid data, and I wanted so I would look in the papers first, of course, on who was doing the research. But then I would try to meet the researchers and see what they were like, understand what their procedures were, go to conferences, hear people give talks, and eventually also experiment myself with some of these things because this is, after all, consciousness, and so we're all capable of these things to some extent. So I wanted to have some direct experience. So I took remote viewing courses, psychic development courses, and things like that too.
+Well, eventually, very convinced. But I was skeptical to start with on everything. I didn't want to. I wanted to make sure that I had really good, solid data, and I wanted - so I would look in the papers first, of course, on who was doing the research. But then I would try to meet the researchers and see what they were like, understand what their procedures were, go to conferences, hear people give talks, and eventually also experiment myself with some of these things because this is, after all, consciousness, and so we're all capable of these things to some extent. So I wanted to have some direct experience. So I took remote viewing courses, psychic development courses, and things like that too.
 
 [00:43:53] Art Bell:  
 No kidding.
@@ -694,7 +694,7 @@ Exactly.
 Uh-huh.
 
 [00:44:48] Claude Swanson:  
-Good, be our guest. And
+Good, be our guest. And -
 
 [00:44:51] Art Bell:  
 So I am. I've always been curious. I've seen this done on television in the movies, of course. But what is it really like when you actually put your foot down and step on these hot coals? What do you feel?
@@ -724,7 +724,7 @@ And I could see red embers flying up, and then I get off the path and-
 Could you, at any moment, smell your skin burning?
 
 [00:46:09] Claude Swanson:  
-No, I didn't smell my skin burning, but my feet did feel funny on the bottom after the last two steps, and I got one small blister as a result. But I was one of about ten people out of a thousand that got a small blister.
+No, I didn't smell my skin burning, but my feet did feel funny on the bottom after the last two steps, and I got one small blister as a result. But I was one of about 10 people out of 1,000 that got a small blister.
 
 [00:46:21] Art Bell:  
 Well, so you were probably more left-brained than the majority.
@@ -754,7 +754,7 @@ Well, I think the answer is that when we're in special states, there are some ph
 Oh, what a remarkable man!
 
 [00:47:28] Claude Swanson:  
-Exactly,
+Exactly.
 
 [00:47:29] Art Bell:  
 Remarkable. You heard that program?
@@ -763,10 +763,10 @@ Remarkable. You heard that program?
 Oh, yeah, yeah.
 
 [00:47:32] Art Bell:  
-I'm so glad. Well,
+I'm so glad.
 
 [00:47:33] Claude Swanson:  
-I know him, and I've been to his lab.
+Well, I know him, and I've been to his lab.
 
 [00:47:35] Art Bell:  
 Oh, I see.
@@ -1159,7 +1159,7 @@ There's a realization that hey, this stuff works, you know. And I was far from p
 God, this is that's absolutely incredible. I mean, the odds of your hitting that are actually they could be worked out. I think mathematically they really could be worked out. Anyway, it's impossible.
 
 [01:21:08] Claude Swanson:  
-Yeah, but you know the Princeton PEAR lab folks have done studies on remote viewing, and they find you know their data is like five billion to one odds against chance. I mean this stuff is real; it really does happen.
+Yeah, but you know the Princeton PEAR lab folks have done studies on remote viewing, and they find you know their data is like 5 billion to 1 odds against chance. I mean this stuff is real; it really does happen.
 
 [01:21:22] Art Bell:  
 That must be quite an epiphany when you go from a scientific straight-on view and then you actually experience something as you did, giving you credit for that. What an incredible epiphany it must be for you! I mean, gee, you go everything I've learned all these years at MIT and Princeton and nary a word about anything like this. That must hit you awfully hard.
@@ -1231,7 +1231,7 @@ He could tell how far away this thing was.
 And so you're telling me your friend didn't watch the camera, didn't watch the view, took the picture, and watched outside and actually saw with his own eyes what turned up on the photograph?
 
 [01:25:44] Claude Swanson:  
-Yeah, he saw the orb as a three-dimensional spherical object. Oh, you know, about six or eight feet away from him.
+Yeah, he saw the orb as a three-dimensional spherical object. Oh, you know, about 6 or 8 feet away from him.
 
 [01:25:51] Art Bell:  
 Oh, that's an interesting observation. I've never done that myself.
@@ -1333,7 +1333,7 @@ I think so. That's exactly what I think. Yeah, I knew a Brazilian UFO investigat
 Isn't that fascinating? Absolutely fascinating. What are the odds if you were to spend-I don't know-a few hours experimenting with this that you wouldn't be disappointed that you would get to visually see an orb, actually see one?
 
 [01:31:54] Claude Swanson:  
-I don't know. I mean, if you go to a rich area where there's lots of hauntings, I think there's probably pretty good odds. I mean, the two areas that I'm familiar with-that haunted farmhouse and this cemetery-we did not spend more than an hour or two, and then you get you'll see an orb.
+I don't know. I mean, if you go to a rich area where there's lots of hauntings, I think there's probably pretty good odds. I mean, the two areas that I'm familiar with-that haunted farmhouse and this cemetery-we did not spend more than an hour or two, and then you get - you'll see an orb.
 
 [01:32:10] Art Bell:  
 Well, I wonder how you'd react to this. I interview a couple of wonderful people up in Utah, every few weeks about EVP, they're EVP researchers, and in the very same places you're talking about that are rich with orbs, they carry recorders of various sorts, and doctor, they record voices.
@@ -1342,7 +1342,7 @@ Well, I wonder how you'd react to this. I interview a couple of wonderful people
 Yep.
 
 [01:32:35] Art Bell:  
-I mean, are these or? I wonder if these orbs are the same source of the recordings as they are of the visual sightings that you're talking about.
+I mean, are these orbs - I wonder if these orbs are the same source of the recordings as they are of the visual sightings that you're talking about.
 
 [01:32:48] Claude Swanson:  
 I think it must be. I mean, I know people who - I belong to a little ghost hunting group up in Denver, and they go out to cemeteries, and some of the people in the group are quite gifted at kind of attracting the ghosts.
@@ -1417,7 +1417,7 @@ Within about a minute, there was this enormous peace that just enveloped me. It 
 I think I can tell.
 
 [01:37:15] Claude Swanson:  
-And then another minute or so, maybe it was like a prickly kind of energy that I could feel. It was very strange, hard to describe, but unusual. And a couple other things after that. And
+And then another minute or so, maybe it was like a prickly kind of energy that I could feel. It was very strange, hard to describe, but unusual. And a couple other things after that. And -
 
 [01:37:29] Art Bell:  
 Well, that's already pretty intense. Now, how do you know? Of course, you don't. Do you wonder at all, doctor? And only you can answer this. If this effect was coming as an expectation generated by your brain, or it was so external and so unmistakable that it had to have been external?
@@ -1438,7 +1438,13 @@ Yeah, but the real crux of the question here is: was it so powerful and so obvio
 It was, yeah. It was unusual. It was unusual. Both the two or three of the feelings that happened were unusual. Also, Michael read to me the testimony of people who have received this type of energy, and the symptoms they were describing were the same as what I described: the quietness and the prickly and several different things.
 
 [01:38:40] Art Bell:  
-Well, that's even worse in a way because he described to you what was about to happen to you, or was this afterwards?
+Well, that's even worse in a way because he described to you what was about to happen to you.
+
+[01:38:47] Claude Swanson:  
+No.
+
+[01:38:48] Art Bell:  
+Or was this afterwards?
 
 [01:38:49] Claude Swanson:  
 Afterwards.
@@ -1471,13 +1477,13 @@ And he did both diagnosis and healing. And so he, I was trying to understand how
 Okay.
 
 [01:40:46] Claude Swanson:  
-And I was in my typical state at the end of the day, having had six cups of coffee and being very left brain and kind of hyper and everything. And I'm standing up, and he's walking behind me, and he's breathing kind of funny. He goes, he's like a very slow intake and then a couple of sharp exhalations. And he's walking three or four feet away, and he's walking very, very slowly. And I'm thinking, what can this do?
+And I was in my typical state at the end of the day, having had six cups of coffee and being very left-brained and kind of hyper and everything. And I'm standing up, and he's walking behind me, and he's breathing kind of funny. He goes, he's like a very slow intake and then a couple of sharp exhalations. And he's walking 3 or 4 feet away, and he's walking very, very slowly. And I'm thinking, what can this do?
 
 [01:41:11] Art Bell:  
 He's probably thinking, did I use a stick this morning?
 
 [01:41:17] Claude Swanson:  
-Just very pessimistic, you know, and thinking like you do, you know. Well, even if it works for some people, it's not going to work for me, you know. And within about five minutes, I noticed that I was not only relaxing, but also feeling really happy. And within about 15 minutes, I felt so exuberant and so full of energy and vitality. I felt almost like I could fly, you know. There was just this amazing change in my physiology from whatever he was doing. And so there was no question in my mind. This was not expectation. But anyway,
+Just very pessimistic, you know, and thinking like you do, you know. Well, even if it works for some people, it's not going to work for me, you know. And within about five minutes, I noticed that I was not only relaxing, but also feeling really happy. And within about 15 minutes, I felt so exuberant and so full of energy and vitality. I felt almost like I could fly, you know. There was just this amazing change in my physiology from whatever he was doing. And so there was no question in my mind. This was not expectation. But anyway -
 
 [01:41:53] Art Bell:  
 No, it was dramatic.
@@ -1486,7 +1492,7 @@ No, it was dramatic.
 It was dramatic, but I think the best cases and there's been a lot of them done. I talk about some of them in the book. Are the remote healing where there are either you know non-human subjects who don't know what to expect, or in the good randomized studies where they're humans but they don't know what's being done to them. So again, the placebo is kind of you know canceled out there.
 
 [01:42:18] Art Bell:  
-Well, I'll tell you. Until I understood the possible, or even now I think probable, power of consciousness, Doctor, I really thought this healing stuff was a bunch of bunk. Honestly, but you know it explains it. I mean, if there can be this effect that we're talking about, it's not placebo. It's real, and we're getting enough proof now that it's real from the hardcore scientific community,
+Well, I'll tell you. Until I understood the possible, or even now I think probable, power of consciousness, Doctor, I really thought this healing stuff was a bunch of bunk. Honestly, but you know it explains it. I mean, if there can be this effect that we're talking about, it's not placebo. It's real, and we're getting enough proof now that it's real from the hardcore scientific community -
 
 [01:42:46] Claude Swanson:  
 Yeah.
@@ -1555,7 +1561,7 @@ And he'll scrape their eyeball while looking out into the crowd for like the nex
 What?
 
 [01:46:58] Claude Swanson:  
-He'll scrape their eyeball
+He'll scrape their eyeball.
 
 [01:46:59] Art Bell:  
 While he's looking into the crowd?
@@ -1576,13 +1582,13 @@ What? Where people bleed after being treated?
 No, no, no. No, apparently not. There's a room off to the side where people sit in what they call current. They pray to send him energy, and my friend was in this room, helping to support him by praying, and he brought in a patient who needed some kind of abdominal surgery, and he lifted up their shirt and pointed at their abdomen, and a cut, a suture or something, an incision appeared while she was watching.
 
 [01:48:09] Art Bell:  
-Now that's very impressive. I that's you know, that's very impressive. And I, where's the film?
+Now that's very impressive. I - that's, you know, that's very impressive. And I - where's the film?
 
 [01:48:18] Claude Swanson:  
 Well, I understand. I understand. It's a type of thing that would take a lot of documentation to convince people who don't go there.
 
 [01:48:29] Art Bell:  
-Actually, I've heard there are. I've heard
+Actually, I've heard there are. I've heard -
 
 [01:48:31] Claude Swanson:  
 There are films, yeah.
@@ -1612,13 +1618,13 @@ All the way to Brazil to follow John of God. So, must be a big deal. Is it possi
 Apparently so. Yeah, yeah. And he would even say that he's not doing it. That his physical body is there, but there are these entities which he describes. He knows who they are, and he'll give the names. Basically they are doctors or other very enlightened people who are dead, and he describes gives the names of them who are these various entities, and they take over his body during these operations. So it's all kind of unseen paranormal type forces that are really involved in this, and he doesn't even know what he's done when it's over.
 
 [01:50:34] Art Bell:  
-Is there any record of this going wrong, or is the success rate just you know complete? I'm trying to decide. What are we? Is this like a miracle?
+Is there any record of this going wrong, or is the success rate just you know complete? I'm trying to decide. What are we up to? Is this like a miracle?
 
 [01:50:47] Claude Swanson:  
-It is like a miracle, but I don't know. I don't know about that. That's a good question. I don't know what the. I don't know who's keeping the data. You know,
+It is like a miracle, but I don't know. I don't know about that. That's a good question. I don't know what the - I don't know who's keeping the data. You know -
 
 [01:50:55] Art Bell:  
-Following up, finding out if these things come back or
+Following up, finding out if these things come back or -
 
 [01:51:00] Claude Swanson:  
 If you read Pellegrino-Estrich's book about John of God, he does talk about doctors who have gone down there to do research. I think he mentions a skeptical doctor who went down there and ended up becoming a helper.
@@ -1668,7 +1674,7 @@ Right, right.
 [01:53:49] Art Bell:  
 So here it comes. First time, and we just lost him. Stand by a second. We'll try this one more time. That wasn't supposed to happen. Live radio, folks. That's the way it works. Here we go. We'll give it one more try. And with luck, Doctor, you're there now.
 
-[01:54:13] Blue Moon Haunted History recording:  
+[01:54:13] Blue Moon Haunted History (recording):  
 Greetings and welcome to Blue Moon Haunted History.
 
 [01:54:16] Art Bell:  
@@ -1681,7 +1687,7 @@ Yes.
 You are there.
 
 [01:55:00] Claude Swanson:  
-I was, but after silence, it began beeping strangely. I think the line.
+I was, but after silence, it began beeping strangely. I think the line -
 
 [01:55:05] Art Bell:  
 Yes. Well, let me tell you, I occasioned to in a panic call back, and I got this quite remarkable recording. Absolutely remarkable, actually.
@@ -1690,7 +1696,7 @@ Yes. Well, let me tell you, I occasioned to in a panic call back, and I got this
 The ghost museum, I take it.
 
 [01:55:21] Art Bell:  
-It was absolute riot. All right, we're going to try it now. Let's try it again. Okay. Okay. First time caller line, you're on the air with Doctor Swanson. Good morning.
+It was absolute riot. All right, we're going to try it now. Let's try it again. Okay. Okay. First-time caller line, you're on the air with Doctor Swanson. Good morning.
 
 [01:55:31] Caller 16 (Kevin):  
 Hi, Art.
@@ -1732,7 +1738,7 @@ Yeah.
 And that is, I've heard that they've done Kirlian photography of people who, for example, recently lost a limb, and the limb in that photography still shows up, or some outline of it, or a plant with a leaf cut off, or something like that.
 
 [01:57:44] Claude Swanson:  
-Right. Yes, I've seen those too, and
+Right. Yes, I've seen those too, and -
 
 [01:57:46] Art Bell:  
 That is true?
@@ -1741,10 +1747,10 @@ That is true?
 Yes, it is true. Yeah.
 
 [01:57:48] Art Bell:  
-See,
+See?
 
 [01:57:49] Claude Swanson:  
-And also, well, you know, there's one set of whole-body Kirlians. There's a technique for taking the whole body as a Kirlian photograph, and I've seen a couple of those. And there's one remarkable picture where the lady is going out of body while the Kirlian photograph is being made, and it actually shows her the lights from her chakras and part of her aura kind of displaced off to the side, away from her physical body. It's just very remarkable. So I think there's something very real to it. I think in America we're probably kind of behind the curve as far as understanding the technology as well as the Russians do. But I think there's something real to it. As far as Yogananda goes, came, you know, from India to the West because he and his teachers believed that we in the West it was time to reunite this Eastern wisdom that they have with the West with the Western technology basically, and that's really what he was about, and I so it really fits in very well with the whole Hopi prophecy idea, and I think it's very true, and it meshes very well with what we're talking about tonight.
+And also, well, you know, there's one set of whole-body Kirlians. There's a technique for taking the whole body as a Kirlian photograph, and I've seen a couple of those. And there's one remarkable picture where the lady is going out of body while the Kirlian photograph is being made, and it actually shows her the lights from her chakras and part of her aura kind of displaced off to the side, away from her physical body. It's just very remarkable. So I think there's something very real to it. I think in America we're probably kind of behind the curve as far as understanding the technology as well as the Russians do. But I think there's something real to it. As far as Yogananda goes, came, you know, from India to the West because he and his teachers believed that we in the West it was time to reunite this Eastern wisdom that they have with the West - with the Western technology basically, and that's really what he was about, and I so it really fits in very well with the whole Hopi prophecy idea, and I think it's very true, and it meshes very well with what we're talking about tonight.
 
 [01:59:04] Art Bell:  
 All right, all right, a wild card line, your turn with Dr. Claude Swanson. Good morning.
@@ -1783,13 +1789,13 @@ Uh huh.
 This guy's right on the money, and I guess I would ask the same question. Unfortunately, Doctor Swanson, we live in a day and age where with film and digitizing and computers, oh God, anything's possible now. So actual physical evidence of the kind of thing we're talking, or video evidence of the kind of thing we're talking about, is going to always be suspect.
 
 [02:00:06] Claude Swanson:  
-Yeah, unless you go down there yourself. In terms of John of God, or which
+Yeah, unless you go down there yourself. In terms of John of God, or which -
 
 [02:00:10] Art Bell:  
 Any of them.
 
 [02:00:11] Claude Swanson:  
-Yeah. Well, you're right. I mean, it's always unless you get personally involved and take your own equipment, and then when you come back, then at least you become convinced. But show it to somebody else, and they have the same questions. So it's a good question. I think for me, what is you know persuasive at least is that word of mouth among the peasants and the farmers in Brazil. I mean, they would not be you know they would very quickly you know tell their neighbors if he was faking it because they wouldn't you know they wouldn't be healed. But it's a good question.
+Yeah. Well, you're right. I mean, it's always unless you get personally involved and take your own equipment, and then when you come back, then at least you become convinced. But show it to somebody else, and they have the same questions. So it's a good question. I think for me, what is you know persuasive at least is that word of mouth among the peasants and the farmers in Brazil. I mean, they would not be - you know, they would very quickly, you know, tell their neighbors if he was faking it because they wouldn't, you know, they wouldn't be healed. But it's a good question.
 
 [02:00:44] Art Bell:  
 Yeah. I, you know, I guess it's the kind of thing that you would have to see with your own eyes, and nothing short of that really would do. And even then, gosh, I, you know, magicians are capable of sleight of hand. Hi, East of the Rockies, you're on the air with Dr. Swanson. Hi.
@@ -1801,7 +1807,7 @@ Hello, Art and Dr. Swanson. Dr. Swanson, my mother lives in Southwest Utah and g
 Right.
 
 [02:01:59] Caller 18:  
-Now I'm not a closed-minded person, but to me this sounds somewhat arbitrary. And
+Now I'm not a closed-minded person, but to me this sounds somewhat arbitrary. And -
 
 [02:02:06] Art Bell:  
 I'm shaking my head.
@@ -1987,10 +1993,10 @@ And a variety of different conditions. The whole thing began to change, includin
 Well, that doesn't seem fair. The judges, it seems, should be nonpartisan. I mean, that's a - right?
 
 [02:12:00] Claude Swanson:  
-One would think, yeah. And the other part is that, you know, Randi would go on TV and he would say, "Well, here's how Uri Geller bent that spoon." And he would take a broken spoon and do a sleight of hand and have that in his fingers, and he would wiggle it and kind of say, "Well, this is what he's doing." But there are dozens of cases where Geller bent spoons in other people's hands. You know, didn't even touch it, didn't come close to it. And I've been to spoon bending parties where a ten-year-old boy next to me was bending his spoon up into a pretzel. He never even met Uri Geller, and Geller was nowhere around. So that people can learn these skills, so that it's not a fraud, despite what Randi's saying.
+One would think, yeah. And the other part is that, you know, Randi would go on TV and he would say, "Well, here's how Uri Geller bent that spoon." And he would take a broken spoon and do a sleight of hand and have that in his fingers, and he would wiggle it and kind of say, "Well, this is what he's doing." But there are dozens of cases where Geller bent spoons in other people's hands. You know, didn't even touch it, didn't come close to it. And I've been to spoon bending parties where a 10-year-old boy next to me was bending his spoon up into a pretzel. He never even met Uri Geller, and Geller was nowhere around. So that people can learn these skills, so that it's not a fraud, despite what Randi's saying.
 
 [02:12:39] Art Bell:  
-I sure would love to see that for myself. All right, first time caller line, you're on the air with Dr. Swanson. Good morning.
+I sure would love to see that for myself. All right, first-time caller line, you're on the air with Dr. Swanson. Good morning.
 
 [02:12:47] Caller 20 (Larry):  
 Good evening, Dr. Swanson. This is Larry from Fort Lauderdale.
@@ -2065,7 +2071,7 @@ Anyway, and as far as the money, not asking for money, that was also very exciti
 All right, doctor, enough, young lady. I get the picture, and I'm sure the doctor does. Doctor, what do you say?
 
 [02:17:18] Claude Swanson:  
-Well, what can you say? I mean, that those are good points, and I have not been there, haven't been there myself, and all we have are these kind of anecdotal stories from lots of different people. So
+Well, what can you say? I mean, that those are good points, and I have not been there, haven't been there myself, and all we have are these kind of anecdotal stories from lots of different people. So -
 
 [02:17:31] Art Bell:  
 I wonder if these are like vendors separate from John of God, or whether they're actually sort of in the employ of John of God.
@@ -2119,13 +2125,13 @@ Of course.
 Of course. So I wonder.
 
 [02:19:51] Claude Swanson:  
-What I was going to say is that my understanding is that they used to do a lot more of these public demonstrations, and they've kind of gone behind the scenes now because of legal problems. But
+What I was going to say is that my understanding is that they used to do a lot more of these public demonstrations, and they've kind of gone behind the scenes now because of legal problems. But -
 
 [02:20:03] Art Bell:  
 I can bet. Yeah, I'm sure.
 
 [02:20:05] Claude Swanson:  
-But it's all important. I mean, this is who knows? I mean, who knows? I don't know. All we have is, you
+But it's all important. I mean, this is - who knows? I mean, who knows? I don't know. All we have is, you -
 
 [02:20:15] Art Bell:  
 Well, all we have is what?
@@ -2167,7 +2173,7 @@ I'm getting everybody to listen to you over here, but I wanted to tell you and y
 All right, we're kind of short on time, so lay it on us.
 
 [02:21:09] Caller 22:  
-It was a seance, and in the seance, these ascended masters materialized, and there were objects like came into the room, and at the end of the seance, the medium came out, and all these objects came out of his eyes and his mouth, and we were allowed to, you know, check out the circumstances and make sure that there was no like
+It was a seance, and in the seance, these ascended masters materialized, and there were objects like came into the room, and at the end of the seance, the medium came out, and all these objects came out of his eyes and his mouth, and we were allowed to, you know, check out the circumstances and make sure that there was no, like -
 
 [02:21:41] Art Bell:  
 Fakery.
@@ -2179,7 +2185,7 @@ Fakery or anything like that. I do come from somewhat of a background of scienti
 You think it was real?
 
 [02:22:04] Caller 22:  
-I think it was real because I was healed. I felt like a healing had take place, and that night, after years of trying to astrally project, I had my first astral projection experience, and ever since then, it's been like one thing after another as far as the paranormal experiences are concerned.
+I think it was real because I was healed. I felt like a healing had taken place, and that night, after years of trying to astrally project, I had my first astral projection experience, and ever since then, it's been like one thing after another as far as the paranormal experiences are concerned.
 
 [02:22:27] Art Bell:  
 Okay, A positive for you, obviously. All right. Well, there you are, doctor. I mean, one very negative followed by one very positive.
