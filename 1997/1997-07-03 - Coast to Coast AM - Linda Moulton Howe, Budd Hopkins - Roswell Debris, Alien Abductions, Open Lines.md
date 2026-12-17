@@ -1795,13 +1795,13 @@ Okay, and also, what was that music? It's called the Ballerina something you had
 Little Ballerina Blue.
 
 [02:40:49] Caller 23 (Greg):  
-Little Ballerina Blue. Blue.
+Little Ballerina Blue.
 
 [02:40:51] Art Bell:  
 That's right.
 
 [02:40:51] Caller 23 (Greg):  
-Okay, because I like I like that.
+Okay, because I like that.
 
 [02:40:54] Art Bell:  
 So do I. Okay, take care. Wildcard line, you're on the air. Good morning.
