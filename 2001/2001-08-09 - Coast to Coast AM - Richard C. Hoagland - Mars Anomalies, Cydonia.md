@@ -2198,22 +2198,22 @@ Okay, we'll answer it. Why do they have tides?
 Why do they have tides? Because it has to be an echo. It has to be telling us about an ancient Mars, a condition, a situation, where Mars was close to a big object with good gravity, which maintained those tides.
 
 [01:46:12] Art Bell:  
-Yeah, but that accounts for then, not now.
+Yeah, but that accounts for it then, not now.
 
 [01:46:15] Richard C. Hoagland:  
-Because well, here's where things get more interesting. Okay, go go go the next graphic down.
+Because well, here's where things get more interesting. Okay, go, go, go to the next graphic down.
 
 [01:46:22] Art Bell:  
 All right. Right. All right. All right. Okay, here we have a picture of I guess Mars.
 
 [01:46:25] Richard C. Hoagland:  
-Here we well we have Palermo's map. You know, computers can now take Mercator and wrap them around spheres.
+Here we... well, we have Palermo's map. You know, computers can now take Mercator and wrap them around spheres.
 
 [01:46:31] Art Bell:  
 Right.
 
 [01:46:31] Richard C. Hoagland:  
-So what we did is we had Efrain wrap his map around a globe of Mars, and you wind up now. Look at the reas captions. You wind up with the most of the stains are on what's called the Tharsis bulge.
+So what we did is we had Efrain wrap his map around a globe of Mars, and you wind up... Now, look at his captions. You wind up with most of the stains are on what's called the Tharsis bulge.
 
 [01:46:45] Art Bell:  
 Right.
@@ -2237,7 +2237,7 @@ So it's and to the right it says two planet five.
 Yes. Yes. That would account for it then, but how now, Brown?
 
 [01:47:07] Richard C. Hoagland:  
-We'll get there. All right. Remember Tom Van Flandern. Tom Van Flandern has maintained for many many years that Mars used to be a satellite of a bigger guy,
+We'll get there. All right. Remember Tom Van Flandern? Tom Van Flandern has maintained for many, many years that Mars used to be a satellite of a bigger guy,
 
 [01:47:16] Art Bell:  
 Right? In the outer solar system, gotcha.
@@ -2303,10 +2303,10 @@ So it's developed this incredible, complete Mars map of the altitudes to an erro
 Okay, I'm on it.
 
 [01:48:26] Richard C. Hoagland:  
-Okay. Notice that the red stuff. If you look at the key at the top.
+Okay. Notice that the red stuff, if you look at the key at the top...
 
 [01:48:30] Art Bell:  
-Yeah. What does that indicate? What that color scale? What does it mean?
+Yeah. What does that indicate? That color scale, what does it mean?
 
 [01:48:34] Richard C. Hoagland:  
 The blue stuff is low.
