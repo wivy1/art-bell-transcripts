@@ -1924,10 +1924,10 @@ Keith seed, yeah. The world according to Keith,
 Yeah. And I was also thinking too. I believe I'm nippied, and anyway, I've talked to you several times about my bad luck. I think God would want me here anyway, just to kick the sand in my face.
 
 [01:59:42] Art Bell:  
-All right, sir. Well, listen, I appreciate the call. Thank you. There's another one, see. He's in the. You'd have to put him in the rape, pillage category. Yes, he threw a few words out about repopulating the Earth, but we all know what he had in mind. West of the Rockies, you're on the air. Hello,
+All right, sir. Well, listen, I appreciate the call. Thank you. There's another one, see. He's in the. You'd have to put him in the rape, pillage category. Yes, he threw a few words out about repopulating the Earth, but we all know what he had in mind. West of the Rockies, you're on the air.
 
 [02:00:03] Caller 28 (Natalie):  
-Art.
+Hello. Art?
 
 [02:00:03] Art Bell:  
 Yes.
