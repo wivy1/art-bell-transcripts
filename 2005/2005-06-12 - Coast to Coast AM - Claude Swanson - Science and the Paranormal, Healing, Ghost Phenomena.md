@@ -967,10 +967,10 @@ Yes, I saw that.
 Oh, did you really?
 
 [01:01:28] Claude Swanson:  
-I did. Yeah. And
+I did. Yeah.
 
 [01:01:29] Art Bell:  
-You know, the first thing I wondered was why would you get an oil company executive to write the truth about what's going on with the climate in the first place? But that issue aside, the fact that he was leaving for having modified them, meaning the president has given information that provides him with plausible deniability.
+And, you know, the first thing I wondered was why would you get an oil company executive to write the truth about what's going on with the climate in the first place? But that issue aside, the fact that he was leaving for having modified them, meaning the president has given information that provides him with plausible deniability.
 
 [01:01:52] Claude Swanson:  
 Well, my impression is he was not leaving because he'd modified them. He was leaving because someone had found out that he was modifying them and made it public.
@@ -2242,7 +2242,13 @@ Yeah. Okay. I'm clear on it. Thank you very much. So there you go. Another very 
 Hedge your bets. Yeah.
 
 [02:26:45] Art Bell:  
-Well, yeah, hedge my bets. Sure. Would you hedge yours?
+Well, yeah, hedge my bets.
+
+[02:26:48] Claude Swanson:  
+Sure.
+
+[02:26:49] Art Bell:  
+Would you hedge yours?
 
 [02:26:50] Claude Swanson:  
 I think so. It depends, probably on the disease too. I mean, obviously some things the body really does seem to respond very well to if it's if the immune system, the healing powers of the body, like a lot of cancers for example, our medical science does not seem to have a good handle on. You know, the chemotherapy and things a lot of times are very hard on the body itself, and it may be even worse than the disease sometimes. So it depends on how well our medical system is able to handle a particular problem. I think.
