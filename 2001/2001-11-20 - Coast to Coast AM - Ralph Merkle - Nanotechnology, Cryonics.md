@@ -850,7 +850,7 @@ Yes.
 Has got everybody's interest. The government has a National Nanotechnology Initiative, which is funded at half a billion dollars a year, and it looks like that's going to go up. We're seeing funding by a lot of major companies, IBM, Hewlett-Packard, a lot of the major players in the computer industry are very interested in this because it'll let them make better computers.
 
 [00:51:09] Art Bell:  
-Well, they're about to hit a wall at some point. Do you believe they are? From, I mean, they're you in Silicon Valley. At some point, instead of doubling processor speeds every 18 months, they're bound to hit some kind of wall with conventional technology, aren't they?
+Well, they're about to hit a wall at some point. Do you believe they are? From- I mean, there you are in Silicon Valley. At some point, instead of doubling processor speeds every 18 months, they're bound to hit some kind of wall with conventional technology, aren't they?
 
 [00:51:24] Ralph Merkle:  
 Well, everyone says we're going to hit a wall, and as we shrink the circuit sizes down smaller and smaller, at some point, what we're using-I mean, we're using optical lithography right now-that's going to run out of steam. It won't let us build those small circuits. We'll have to switch over to something else.
@@ -892,7 +892,7 @@ Okay. Well, again, with regard to funding, our government does not fund things q
 Well, right now, I think a lot of the funding is at the very basic science level. So we find NSF, the National Science Foundation, deeply interested. We also find a lot of other governmental organizations. I think right now we really don't know exactly what this new technology is going to be able to do, and so there's a lot of basic research going on to figure out what it is and what we can do with it. I think everyone's in agreement we're going to be able to build better computers, so there are a lot of people putting a lot of bucks on it to do the research to build better computers to keep the computer hardware revolution going.
 
 [00:55:40] Art Bell:  
-Well, doctor, this may be out of your away from your field as well, too. But there you are in the middle Silicon Valley. If we build computers that good, you know, I suppose this will even brush up against religion in a way. But at some point, with so much speed, an unimaginable amount of speed and storage capability, you begin to approach and pass the human brain in capability. And aren't you at some point going to get an aware computer, a computer that is aware of itself?
+Well, doctor, this may be out of your away from your field as well, too. But there you are in the middle of Silicon Valley. If we build computers that good, you know, I suppose this will even brush up against religion in a way. But at some point, with so much speed, an unimaginable amount of speed and storage capability, you begin to approach and pass the human brain in capability. And aren't you at some point going to get an aware computer, a computer that is aware of itself?
 
 [00:56:11] Ralph Merkle:  
 There are a couple of things you can look at. First off, you can ask how much computer power does the human brain have? Good question. A couple of estimates of that, and you know that number. It's an impressive number, but it is finite, and it looks as though if things keep going, we're going to have computers that have more raw computational power than the human brain.
@@ -901,7 +901,7 @@ There are a couple of things you can look at. First off, you can ask how much co
 How much do we have? Is there any comparison you can give me that we would understand?
 
 [00:56:41] Ralph Merkle:  
-Well, basically, if you have 10 to the 13th operations a second, I believe that was one estimate of the computational power of the human brain. Then that would be roughly what the human brain could do, and that is 10 trillion operations a second. Now, when you go down and buy your computer, you get a gigahertz computer. That's about a factor of 10,000 slower. So we're not quite there yet, but we're getting there. And at the rate at which computer hardware keeps improving, we're going to have that kind of power, the raw power of the human brain, in another decade or two or three. And then you get into a question, a price tag. Okay, you can build a big computer, a supercomputer that has that kind of power, but can you have a desktop computer that has the raw computational power of the human brain? Now I've been ducking one question here. I've been saying raw computational power.
+Well, basically, if you have 10 to the 13th operations a second, I believe that was one estimate of the computational power of the human brain. Then that would be roughly what the human brain could do, and that is 10 trillion operations a second. Now, when you go down and buy your computer, you get a gigahertz computer. That's about a factor of 10,000 slower. So we're not quite there yet, but we're getting there. And at the rate at which computer hardware keeps improving, we're going to have that kind of power, the raw power of the human brain, in another decade or two or three. And then you get into a question of price tag. Okay, you can build a big computer, a supercomputer that has that kind of power, but can you have a desktop computer that has the raw computational power of the human brain? Now I've been ducking one question here. I've been saying raw computational power.
 
 [00:57:42] Art Bell:  
 Yes.
@@ -910,7 +910,7 @@ Yes.
 The next question is how do you program it, and there's a lot of discussion about that. I think if we have a lot of raw computational power, several orders of magnitude more raw computational power than the human brain, then it ought to make the problem of programming computers so that they are acting intelligent in some sense a lot easier.
 
 [00:58:10] Art Bell:  
-Huh. Well, do we want them acting intelligently, and by that I mean maybe this is hard for you to discuss, but I'm not sure what consciousness really is, and it's a argue a thing that everybody argues about, but at some point doesn't computational power and storage equal eventual awareness?
+Huh. Well, do we want them acting intelligently, and by that I mean maybe this is hard for you to discuss, but I'm not sure what consciousness really is, and it's a thing that everybody argues about, but at some point, doesn't computational power and storage equal eventual awareness?
 
 [00:58:35] Ralph Merkle:  
 Well, there are a lot of philosophical arguments about that. People have really vigorous opinions, and I have to confess, I usually cop out. I ask people how they define consciousness, right? And I say, look, if you'll define consciousness, then I'll try to answer the question of whether a computer is or is not conscious.
@@ -943,19 +943,19 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Good morning, everybody. Dr. Merkle is with us, Dr. Ralph Merkle, and we're talking about nanotechnology and right now about molecular computers-computers so powerful and so small that right now they're virtually unimaginable-and yet they're actually on the horizon. We'll get right back to Dr. Merkle. Maybe things like emotion and envy and ego are products of computational power, Doctor.
 
 [01:01:38] Ralph Merkle:  
-Well, I think there's a fair argument that says that's true. I know that a lot of researchers in artificial intelligence are of the opinion that a appropriately programmed computer would be conscious, would be aware, and all of the other good things. Whether or not that's true in some ultimate sense is debated vigorously by philosophers and others.
+Well, I think there's a fair argument that says that's true. I know that a lot of researchers in artificial intelligence are of the opinion that an appropriately programmed computer would be conscious, would be aware, and all of the other good things. Whether or not that's true in some ultimate sense is debated vigorously by philosophers and others.
 
 [01:02:00] Art Bell:  
-I take it that your take on this is it probably is not true. In other words, you mentioned we could have a we could have a intelligent computer that would not be conscious or would perhaps not yeah would not have
+I take it that your take on this is it probably is not true. In other words, you mentioned we could have a we could have a intelligent computer that would not be conscious or would perhaps not yeah, would not have-
 
 [01:02:14] Ralph Merkle:  
-Intelligence without consciousness, and depending on exactly what consciousness is, presumably you could have consciousness without intelligence. One might argue that there are people who demonstrate this today, but that's obviously not a deep philosophical argument.
+You could have intelligence without consciousness, and depending on exactly what consciousness is, presumably you could have consciousness without intelligence. One might argue that there are people who demonstrate this today, but that's obviously not a deep philosophical argument.
 
 [01:02:29] Art Bell:  
 Yes. How far away, in practical terms, might we be? I know that we move very quickly, and sometimes we take big jumps. Could we take a sudden jump that would put us faster than we imagine into this world?
 
 [01:02:45] Ralph Merkle:  
-Well, as always possible, things will move more rapidly than expected, and they might move more slowly than expected. I actually have an entire web page devoted to not answering the question of how long it will take to develop this technology. But I think mostly when you talk with people, they give answers of a few decades-ten, twenty, thirty years-that ballpark. And I think if we're looking at the more dramatic developments in nanotechnology, that that's a fair assessment. Now, others will say, of course, that we already have some aspects of nanotechnology today, so we're seeing things moving forward.
+Well, it's always possible things will move more rapidly than expected, and they might move more slowly than expected. I actually have an entire web page devoted to not answering the question of how long it will take to develop this technology. But I think mostly when you talk with people, they give answers of a few decades-ten, twenty, thirty years-that ballpark. And I think if we're looking at the more dramatic developments in nanotechnology, that that's a fair assessment. Now, others will say, of course, that we already have some aspects of nanotechnology today, so we're seeing things moving forward.
 
 [01:03:21] Art Bell:  
 Indeed, and we're about to cover one of those. Your website, I take it, is the `foresight.org` website.
