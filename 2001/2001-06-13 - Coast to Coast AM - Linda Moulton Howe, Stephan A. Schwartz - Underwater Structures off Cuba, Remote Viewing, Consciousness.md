@@ -325,7 +325,7 @@ And how do you feel about this?
 Well, I am very interested because there, to me, in my life, the most satisfying aspect of my profession has been to go into the field, into actual places where human beings and unusual earth mysteries are being reported. And it is only I've found putting my feet in the same land and being able to talk with people and watch their faces and have them do drawings and have them look at images in books. And we're going to have a Laotian and Vietnamese translator with us all the time. That we may learn some things that maybe no one else has heard before, and that is going to be a step. And the second thing is, is that there was a very unusual footprint cast that was made of a very, very large primate-like foot in Vietnam. And it, I've seen a photograph from 1982, and the thing that really got me is I've seen a lot of the images that Jimmy Chilcutt, the forensic police guy down in Texas, has taken, and what Jeff Meldrum, the anthropologist, has is going to be interesting to see what they find in Texas. But this photograph of this, of what this is in Vietnam, print has the longest, most elegant foot and toes. It is so refined-looking that it is almost shocking, and that is the area that we are going to be going to, and whether or not we will ever see anything, we will be talking with people who have seen it, and a zoologist talking to us about what is there. And I'm going to at least have that eerie Bigfoot sound that I've played in so many shows. I'm going to take that.
 
 [00:40:52] Art Bell:  
-You're going to take it with you and a boombox or something.
+You're going to take it with you and a boombox or something?
 
 [00:40:54] Linda Moulton Howe:  
 And I'm going to at least run it by some of the villagers and see what their reaction is.
@@ -334,7 +334,7 @@ And I'm going to at least run it by some of the villagers and see what their rea
 Yeah, they're going to just love that. And hopefully, it's not some kind of mating call.
 
 [00:41:07] Linda Moulton Howe:  
-Oh boy! Well, and then my hope is that after I get back, and I'll do a coast with you from Hong Kong, and then on July seventh, I'll be doing a long Dreamland with Whitley about the whole adventure. My hope is is that somewhere around mid July, that maybe Paulina Zelitsky and her husband will know by then.
+Oh boy! Well, and then my hope is that after I get back, I'll do a Coast with you from Hong Kong, and then on July seventh, I'll be doing a long Dreamland with Whitley about the whole adventure. My hope is is that somewhere around mid July, that maybe Paulina Zelitsky and her husband will know by then.
 
 [00:41:34] Art Bell:  
 Linda, you know, you can hear the mouths snapping shut. I mean, from National Geographic to Ms. Zelitsky's husband. I mean, talk about a guarded interview. Holy moly, Linda, you could just hear it clamping shut. And so somebody's onto something really big there. This is fascinating.
@@ -846,10 +846,10 @@ Oh, absolutely. I organized this thing. There were about 45. It was filmed. The 
 All right, Stephan, we're at the top of the hour, so we'll bite into this hard when we get back. Stephan A. Schwartz is my guest, and when we get back, we'll find out what he did, when he did it, and what it resulted in in Egypt. Even though we sort of already know, wild stuff. I'm Art Bell. This is Coast to Coast AM.
 
 [01:28:58] Art Bell:  
-There's something very appropriate about Year of the Cat when you're about to talk about Egypt. Cats are very Egyptian. Look at them carefully. In fact, you don't even really have to look carefully. They're just playing very Egyptian. Egypt is a very strange place that all of you must get to if you have the time and inclination in your life. I was there and I can tell you, it's inexplicable. It's just something that you have to experience. Get your ticket. Anyway, Stephan A. Schwartz will be right back.
+There's something very appropriate about "Year of the Cat" when you're about to talk about Egypt. Cats are very Egyptian. Look at them carefully. In fact, you don't even really have to look carefully. They're just plain very Egyptian. Egypt is a very strange place that all of you must get to if you have the time and inclination in your life. I was there and I can tell you, it's inexplicable. It's just something that you have to experience. Get your ticket. Anyway, Stephan A. Schwartz will be right back.
 
 [01:30:37] Art Bell:  
-All right, Egypt is a it's a place you've just got to get to. I had my tour. I was very privileged. I had my tour by the man who runs the entire Giza Plateau, Zahi Hawass, and he took me places where other people don't get to go. It was remarkable and just remarkable. And there's no way to explain it. You've got to see it. Doctor Hawass showed me how the stones could have been split to make the pyramids, and indeed it can be done on the ground. They can split these big five-ton rocks. However, when it came time, and he's a real well-grounded individual, not given to flights of fancy, when it came to explaining how the blocks, particularly the big ones, were put in place, he didn't have a clue and said so. Nobody has a clue. Nobody's been able to duplicate it. Nobody knows how all those things were built. Stephan, what do you know?
+All right, Egypt is a- it's a place you've just got to get to. I had my tour. I was very privileged. I had my tour by the man who runs the entire Giza Plateau, Zahi Hawass, and he took me places where other people don't get to go. It was remarkable and just remarkable. And there's no way to explain it. You've got to see it. Doctor Hawass showed me how the stones could have been split to make the pyramids, and indeed it can be done on the ground. They can split these big five-ton rocks. However, when it came time, and he's a real well-grounded individual, not given to flights of fancy, when it came to explaining how the blocks, particularly the big ones, were put in place, he didn't have a clue and said so. Nobody has a clue. Nobody's been able to duplicate it. Nobody knows how all those things were built. Stephan, what do you know?
 
 [01:31:40] Stephan A. Schwartz:  
 Well, I actually think we know a little more than that, Art.
@@ -858,7 +858,7 @@ Well, I actually think we know a little more than that, Art.
 Do we?
 
 [01:31:44] Stephan A. Schwartz:  
-I think Mark Lehner and Zahi Hawass have given us a pretty good. I mean, they found the workers' village where the workers were.
+I think Mark Lehner and Zahi Hawass have given us a pretty good- I mean, they found the workers' village where the workers were.
 
 [01:31:59] Art Bell:  
 Oh, I stood in it. I know that.
@@ -870,7 +870,7 @@ Yeah, and they found the tools. They've moved the blocks. They figured out how t
 That's right. But they not explained to me was how the big blocks were actually moved up.
 
 [01:32:14] Stephan A. Schwartz:  
-Well, it's they have done a line of blocks to test the idea, so there is a way it could have been done. They now think, or at least the last thing I read was a paper about six or eight months ago, and that was arguing that it actually only took about 10,000 people instead of hundreds of thousands. And they've got the dating down pretty solidly now. So I think we know more about this than is generally recognized. And is the funny thing is that a lot of stuff that people think of as sort of weird stuff doesn't turn out really to hold up very well when science looks at it, but that doesn't mean that there's not a lot of other weird stuff that that really is extraordinary and for which there is just absolutely no explanation. I mean, psi. We were talking about that earlier, is a good example of that. There's no question that remote viewers have the capacity to describe persons, places, and events from which they are shielded by time or space.
+Well, it's they have done a line of blocks to test the idea, so there is a way it could have been done. They now think, or at least the last thing I read was a paper about six or eight months ago, and that was arguing that it actually only took about 10,000 people instead of hundreds of thousands. And they've got the dating down pretty solidly now. So I think we know more about this than is generally recognized. And the funny thing is that a lot of stuff that people think of as sort of weird stuff doesn't turn out really to hold up very well when science looks at it, but that doesn't mean that there's not a lot of other weird stuff that that really is extraordinary and for which there is just absolutely no explanation. I mean, psi. We were talking about that earlier, is a good example of that. There's no question that remote viewers have the capacity to describe persons, places, and events from which they are shielded by time or space.
 
 [01:33:25] Art Bell:  
 Right.
