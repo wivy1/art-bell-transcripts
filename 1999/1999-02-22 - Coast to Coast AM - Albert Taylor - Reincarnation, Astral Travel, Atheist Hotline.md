@@ -226,7 +226,7 @@ Yes,
 I hate them. I hate them.
 
 [00:14:31] Albert Taylor:  
-It can be very bad because you don't get to see what you want. You don't get to absorb. You're constantly moving on, and they're reciting the same rhetoric that they've recited thousands and thousands of times.
+It can be very bad because you don't get to see what you want. You don't get to absorb it. You're constantly moving on, and they're reciting the same rhetoric that they've recited thousands and thousands of times.
 
 [00:14:41] Art Bell:  
 You're not allowed to stop. You know, you go by a storefront. There's something really cool. But you can't stop because
@@ -868,7 +868,7 @@ Worm food.
 Worm food. What do you say to someone like this, huh?
 
 [00:49:12] Albert Taylor:  
-Well, first of all, I don't try to convince anybody. It's not, you know, it's not even up to me. The whole reason that I'm into this whole thing is that I was keeping a diary of some strange things that I didn't even believe in, and I have to say, before all this happened, I looked at the. I would say that I was as close an atheist as closer to an atheist than I am now.
+Well, first of all, I don't try to convince anybody. It's not, you know, it's not even up to me. The whole reason that I'm into this whole thing is that I was keeping a diary of some strange things that I didn't even believe in, and I have to say, before all this happened, I looked at the. I would say that I was as close to an atheist as, closer to an atheist than I am now.
 
 [00:49:33] Art Bell:  
 All right, let's ask this caller then. Hey, caller.
@@ -922,7 +922,7 @@ That would make me start wondering what I'd start looking in a different directi
 Well, I wouldn't. Yeah, exactly. I wouldn't worry. I wouldn't wonder about my own mental state. I wouldn't think I was cracking up. I would say it's impossible. Therefore,
 
 [00:51:04] Albert Taylor:  
-I don't know. You know, sometimes even though you're confronted with something that has a lot of validity, you still doubt it. There's been so many people. Have had real situations happen.
+I don't know, Art. You know, sometimes even though you're confronted with something that has a lot of validity, you still doubt it. There's been so many people that have had real situations happen.
 
 [00:51:15] Art Bell:  
 But how could you go through that
@@ -1111,7 +1111,7 @@ Right. Right.
 You have.
 
 [00:57:12] Albert Taylor:  
-And without it, I totally would not even begin to even look in that direction. And not just one experience. It has taken me many, many, many times before I was even begin to look at this because I thought there was. I looked for every explanation because I didn't believe in this stuff at all.
+And without it, I totally would not even begin to even look in that direction. And not just one experience. It has taken me many, many, many times before I would even begin to look at this because I thought there was. I looked for every explanation because I didn't believe in this stuff at all.
 
 [00:57:30] Art Bell:  
 All right.
@@ -1915,7 +1915,7 @@ I gotta tell you, Al, I would give a lot of money to see that happen.
 Oh, I would. I when we see each other again, Art, I would just show you the spoon. I'm shocked at it.
 
 [01:42:03] Art Bell:  
-Then I'll give you a lot of money. Not just to show them the spoon. I want to see you actually bend one.
+Then I'll give you a lot of money. Not just to show me the spoon. I want to see you actually bend one.
 
 [01:42:08] Albert Taylor:  
 Oh, you know, Art, I can give. We can. I. There's so much information on PK parties and demonstrations like this where you can actually do this.
@@ -2530,7 +2530,7 @@ Yeah, I know.
 You know, I loved him so dearly. He was just such a good animal. He was such a good character. And I'd like to think that when I pass on, there's a chance, like we say, we see our relatives beckoning, or we see friends, and which I certainly hope so, and I do believe. But I'd also like to believe that I'm going to see this animal again. And it.
 
 [02:19:09] Albert Taylor:  
-You know, I think that all living things have an eternal element to them. If you if you're in if you believe in Zen Buddhism, they believe even far more than that that every life form is evolving to eventually attain a human life form. And they believe well, I don't necessarily buy into this. That it's possible to actually go in reverse, depending on your karma. So I do believe I, you know, I haven't mentioned it to anybody, and I've been very reluctant. And I'm writing about in my book because I'm still trying to understand it myself. But I can say this: I have had an astral experience with what I do believe to be an animal spirit. I don't quite understand it because it kind of shocked me, and it was the first time.
+You know, I think that all living things have an eternal element to them. If you if you're in if you believe in Zen Buddhism, they believe even far more than that that every life form is evolving to eventually attain a human life form. And they believe well, I don't necessarily buy into this. That it's possible to actually go in reverse, depending on your karma. So I do believe I, you know, I haven't mentioned it to anybody, and I've been very reluctant. And I'm writing about it in my book because I'm still trying to understand it myself. But I can say this: I have had an astral experience with what I do believe to be an animal spirit. I don't quite understand it because it kind of shocked me, and it was the first time.
 
 [02:19:50] Caller 12 (Dave):  
 Right.
@@ -2812,7 +2812,7 @@ I have been trying to find out for two years how you got my email address. I got
 That is quite a remarkable story. I mean, that really is quite remarkable.
 
 [02:30:35] Albert Taylor:  
-It's a miracle, Art. It really is. And here now,
+It's a miracle, Art. It really is. And here and now,
 
 [02:30:38] Art Bell:  
 Well, it was all synchronistic because you full well know how it developed on my show with just people calling and calling, and I was grasping at straws trying to figure out how to get somebody to talk to this phenomenon that was occurring. And Darlene, I now know,
@@ -3175,7 +3175,7 @@ March twelfth through the fourteenth.
 Twelfth through the fourteenth.
 
 [02:45:06] Albert Taylor:  
-William Buhlman, Patricia Leva, myself, and I believe even Robert Bob Peterson is signed on, who's written another book, a book on out-of-body experiences. So there'll be four of us there, and that's a ton of information.
+William Buhlman, Patricia Leva, myself, and I believe even Robert Bob Peterson has signed on, who's written another book, a book on out-of-body experiences. So there'll be four of us there, and that's a ton of information.
 
 [02:45:17] Art Bell:  
 It sure is. 1-888-416-4312.
