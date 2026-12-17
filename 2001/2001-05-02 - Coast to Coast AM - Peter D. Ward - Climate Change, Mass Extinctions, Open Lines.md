@@ -1415,13 +1415,13 @@ Not impossible in the least. And in an upcoming book I have called *The Future o
 Actually, gray goo would sterilize everything.
 
 [02:06:29] Peter D. Ward:  
-That's right. That's why I'm so spooked by it. Gray goo is one of the really scary things. You know, I think it's a much worse danger than nuclear war. That that this Holocaust we've always thought about as the way the humans might end. I think gray goo is a much scarier.
+That's right. That's why I'm so spooked by it. Gray goo is one of the really scary things. You know, I think it's a much worse danger than nuclear war. That- this holocaust we've always thought about as the way the humans might end. I think gray goo is a much scarier.
 
 [02:06:44] Art Bell:  
-It is now. If you balance the two, if you believe there's an extinction coming, what percentage of probability would you assign to the fact that it would be by man's hand versus a natural event?
+It is. Now, if you balance the two, if you believe there's an extinction coming, what percentage of probability would you assign to the fact that it would be by man's hand versus a natural event?
 
 [02:07:01] Peter D. Ward:  
-Oh, I'd say it's about ninety-nine point nine nine percent that's going to happen by man's hand.
+Oh, I'd say it's about 99.99% that's going to happen by man's hand.
 
 [02:07:05] Art Bell:  
 Really?
@@ -1430,16 +1430,16 @@ Really?
 Yeah.
 
 [02:07:07] Art Bell:  
-Here now. Now, see, I thought you were pretty much a proponent of it happens every so often. We've documented it with ice cores and all the rest of it, and yet you think it's more likely by our own hand?
+Here now. Now, see, I thought you were pretty much a proponent of "it happens every so often." We've documented it with ice cores and all the rest of it, and yet you think it's more likely by our own hand?
 
 [02:07:18] Peter D. Ward:  
 I think the natural forces start it, but then I think we, in our wisdom, because we are hungry, really create the chaos. I just think again, we have way too many people on this planet, and that we start a natural process, a sudden climate change, and that's the scenario where we unleash biological weapons or nuclear weapons that kill off so much.
 
 [02:07:42] Art Bell:  
-Oh, in if we went sliding weatherwise or environmentally toward violent extinction, you think there would be plenty of biological and nuclear and chemical warfare that would come along with it as that was occurring?
+Oh, in- if we went sliding weather-wise or environmentally toward violent extinction, you think there would be plenty of biological and nuclear and chemical warfare that would come along with it as that was occurring?
 
 [02:07:59] Peter D. Ward:  
-Well, there's a guy in Seattle named Bill Calvin, is a really smart, wise man, and his point is that the natural disasters that affect humanity, like an earthquake, take place in a day, and then people build things back in the year or so. Things get back up, or things are really slow, like some of the paces of technology. But what humans he thinks can't deal with are decade-long breaks. He thinks civilization is just very poorly equipped to deal with a like an earthquake doesn't last for decades. Let's imagine an earthquake just keeps going on and on and on and on. You just can't get enough resources to fix it. And a climate change is these decadal-long events. The breakdown of agriculture that ensues are things we just can't fix.
+Well, there's a guy in Seattle named Bill Calvin who's a really smart, wise man, and his point is that the natural disasters that affect humanity, like an earthquake, take place in a day, and then people build things back in a year or so. Things get back up, or things are really slow, like some of the paces of technology. But what humans, he thinks, can't deal with are decade-long breaks. He thinks civilization is just very poorly equipped to deal with a- like, an earthquake doesn't last for decades. Let's imagine an earthquake just keeps going on and on and on and on. You just can't get enough resources to fix it. And a climate change is these decadal-long events. The breakdown of agriculture that ensues are things we just can't fix.
 
 [02:08:50] Art Bell:  
 Pretty pessimistic, huh?
@@ -1451,7 +1451,7 @@ That's what my wife says.
 Is that what your wife says?
 
 [02:08:57] Peter D. Ward:  
-Well, she just says, "Come on, you know, it's not that bad, but when you really think hard about it, there's some pretty scary stuff happening.
+Well, she just says, "Come on, you know, it's not that bad." But when you really think hard about it, there's some pretty scary stuff happening.
 
 [02:09:05] Art Bell:  
 Well, unfortunately, you're talking to all the people who are doing all this work, and so you know a lot more about it than we do, and probably your wife does. And so forced to grasp one opinion or the other, I'd be inclined toward yours because I feel it myself. You good to go for another hour here?
@@ -1469,7 +1469,7 @@ I don't have to work tomorrow. I just have to lecture undergraduates, and they'l
 So. All right. Hold on. Oh my. Oh, we forgot Egypt. We'll get to that. And we're going to get to your calls too. What a fascinating man! I'm Art Bell.
 
 [02:11:57] Art Bell:  
-Professor Peter D. Ward, who had a rough day yesterday and has more to do today. Professor of Geological Sciences at the University of Washington, Seattle, is our guest, and he'll be right back for at least another segment. Stay right where you are.
+Professor Peter D. Ward, who had a rough day yesterday and has more to do today, professor of Geological Sciences at the University of Washington, Seattle, is our guest, and he'll be right back for at least another segment. Stay right where you are.
 
 [02:12:31] Art Bell:  
 Back now to Professor Ward. Welcome back, Professor.
@@ -1478,7 +1478,7 @@ Back now to Professor Ward. Welcome back, Professor.
 Thank you, Art.
 
 [02:12:41] Art Bell:  
-I just there are so many questions, but I'm going to try and stick with the phones in this last segment if we can. East of the Rockies, you're on the air with Professor Ward.
+I just- there are so many questions, but I'm going to try and stick with the phones in this last segment if we can. East of the Rockies, you're on the air with Professor Ward.
 
 [02:12:52] Caller 6:  
 Hello. Yes, thanks for taking my call.
@@ -1487,33 +1487,37 @@ Hello. Yes, thanks for taking my call.
 Boy, I can barely hear you, sir.
 
 [02:12:55] Caller 6:  
-Yes, thanks for taking my call. That's better. And good morning, Professor.
+Yes, thanks for taking my call.
+
+[02:12:57] Art Bell:  
+That's better.
+
+[02:12:58] Caller 6:  
+And good morning, Professor.
 
 [02:12:59] Peter D. Ward:  
 Good morning.
 
 [02:13:00] Caller 6:  
-I was wondering if you had generated maybe any data or statistical facts that would have to do with methane ice in a solid form on vast ocean floors in the world and the release of such gas within the last 20 years at probably a rate of 11 to 12 percent, and what effect that may have on our ozone layer.
+I was wondering if you had generated maybe any data or statistical facts that would have to do with methane ice in a solid form on vast ocean floors in the world and the release of such gas within the last 20 years at probably a rate of 11 to 12%, and what effect that may have on our ozone layer?
 
 [02:13:23] Peter D. Ward:  
-Yeah, that's a very good question. The stuff you're talking about is called clathrate. Funny word. Clathrates are frozen methane ice. One of the aspects that we worry about, of course, is if we had drops in sea level, it exposes methane ice, which can thereby melt. I'm not an expert on it. I know people who worry about it a lot. It looks as if that particular stuff has been more involved in past global warming than what is going on now. But once again, I just I know about it. I know that it is of a concern, but the industrial release is far more dangerous and problematical than the clathrates are.
+Yeah, that's a very good question. The stuff you're talking about is called a clathrate. Funny word. Clathrates are frozen methane ice. One of the aspects that we worry about, of course, is if we had drops in sea level, it exposes methane ice, which can thereby melt. I'm not an expert on it. I know people who worry about it a lot. It looks as if that particular stuff has been more involved in past global warming than what is going on now. But once again, I just- I know about it. I know that it is of a concern, but the industrial release is far more dangerous and problematical than the clathrates are.
 
 [02:14:05] Art Bell:  
-Professor, you know so much about what may well happen, what's happened in the past, and will happen again, that I'm surprised. I wonder if you've considered doing, in essence what Preston did, and that is taking your knowledge of science, and applying it to a scenario, and writing a sort of a pseudo science, or maybe that's a bad phrase, a science fiction novel based on based in reality.
+Professor, you know so much about what may well happen, what's happened in the past, and will happen again, that I'm surprised. I wonder if you've considered doing, in essence, what Preston did, and that is taking your knowledge of science, and applying it to a scenario, and writing a sort of a pseudoscience, or maybe that's a bad phrase, a science fiction novel based on- based in reality.
 
 [02:14:34] Peter D. Ward:  
-Well, Art, how about this? I'll come down to your trailer. We'll spend a month together. How about co-authoring it?
-
-I'd love to spend some time with you.
+Well, Art, how about this? I'll come down to your trailer. We'll spend a month together. How about co-authoring it? I'd love to spend some time with you.
 
 [02:14:40] Art Bell:  
-I would. I would love. I'd absolutely love to do that.
+I would- I would love- I'd absolutely love to do that.
 
 [02:14:47] Peter D. Ward:  
 And well, get me on the show again. You know where I am, and I'm happy. Anytime you want me, I'll be here.
 
 [02:14:52] Art Bell:  
-I'll actually consider that. I've tried. I've been swearing off writing another book. I've got four under my belt. Three more than anybody's supposed to have, and
+I'll actually consider that. I've tried. I've been swearing off writing another book. I've got four under my belt, three more than anybody's supposed to have, and-
 
 [02:15:02] Peter D. Ward:  
 You know that swearing off is impossible. You and I are these. Once it's there, you can't stop.
@@ -1534,19 +1538,19 @@ Hello, Professor Ward.
 Yes, how are you, sir?
 
 [02:15:21] Caller 7:  
-My brother was an exploration geologist out of McGill University. He spent forty years traveling Newfoundland, Peru, Colombia, Tierra del Fuego, and so on. And his center was British Columbia.
+My brother was an exploration geologist out of McGill University. He spent 40 years traveling Newfoundland, Peru, Colombia, Tierra del Fuego, and so on. And his center was British Columbia.
 
 [02:15:36] Peter D. Ward:  
 Yes.
 
 [02:15:37] Caller 7:  
-And he said that he believed that there was more oil up in the North Slope of Alaska than there was in all the Middle
+And he said that he believed that there was more oil up in the North Slope of Alaska than there was in all the Middle East.
 
 [02:15:45] Art Bell:  
 Did he?
 
 [02:15:46] Caller 7:  
-And he believed that the whole north Pole, was a rainforest before the moon was blown into orbit.
+And he believed that the whole North Pole was a rainforest before the moon was blown into orbit.
 
 [02:15:57] Peter D. Ward:  
 Well, that's probably not true. I don't think it's true that there's more oil there than the Middle East. The Saudi Arabian oil fields are just so stupendous, but nevertheless, there is a hell of a lot of oil in the North Slope. But it looks like the moon effect happened long before there were forests. There weren't forests before the Silurian, which is 400 million years ago, and that moon was caused, as we know now, by the impact of a Mars-sized object with the Earth at 4.6 billion years ago. Now that effect, you know, a lot of us are wondering if there were no moon, what would be happening to the Earth?
@@ -1555,7 +1559,7 @@ Well, that's probably not true. I don't think it's true that there's more oil th
 Right.
 
 [02:16:35] Peter D. Ward:  
-It really looks as if the moon is our flywheel that keeps us from flopping around. Other planets change their obliquity, which is the angle of the spin. That, by calculations by a number of French people scientists, it looks as if without our moon, we would be changing obliquities, so the equator becomes the north pole and vice versa over time spans of hundreds of thousands of years or less. That's catastrophic.
+It really looks as if the moon is our flywheel that keeps us from flopping around. Other planets change their obliquity, which is the angle of the spin. That, by calculations by a number of French people, scientists, it looks as if without our moon, we would be changing obliquities, so the equator becomes the North Pole and vice versa over time spans of hundreds of thousands of years or less. That's catastrophic.
 
 [02:17:00] Art Bell:  
 Indeed. All right.
@@ -1573,19 +1577,19 @@ Good morning. Hello, gentlemen. Another great show. This is Will, Madison, Wisco
 Thank you, Will.
 
 [02:17:14] Caller 8 (Will):  
-Ten years ago, I was with the Department of Geology, University of Helsinki, in Finland. When I was young in the '60s, I worked with Nobel Prize-winning geneticist Dr. Joshua Lederberg. I coined the term "mutator race" for creating via hypermutation the binding sites in antibodies. Also coined the term "fishing wildlife" for the Federal Fish and Wildlife Service.
+Ten years ago, I was with the Department of Geology, University of Helsinki, in Finland. When I was young in the '60s, I worked with Nobel Prize-winning geneticist Dr. Joshua Lederberg. I coined the term "mutator race" for creating via hypermutation the binding sites in antibodies. Also coined the term "fish and wildlife" for the Federal Fish and Wildlife Service.
 
 [02:17:41] Peter D. Ward:  
 Well, it's a pleasure to speak to you, sir.
 
 [02:17:43] Caller 8 (Will):  
-When oh, I'm just honored that Art will allow me to speak with a great scientist like you. Went to Russia in '60s and '70s and found people having to survive living under the earth. They gathered leaves and grass and made soup in the winter time just to survive. It was hideous over there.
+When- oh, I'm just honored that Art will allow me to speak with a great scientist like you. Went to Russia in the '60s and '70s and found people having to survive living under the earth. They gathered leaves and grass and made soup in the wintertime just to survive. It was hideous over there.
 
 [02:18:01] Art Bell:  
 Will, do you have a question?
 
 [02:18:02] Caller 8 (Will):  
-Yeah, you were talking about, Art. I don't know why you use the term. It's fantastic. Iceball Earth. I have that in my book, How to Know Our Origins and Hidden History to Save Our Future. Will, or can we? But here's my question. To get through Iceball Earth, early human may have been semi-aquatic, an aquatic ape. Now my question is, are you, Professor Ward, aware of the loess deposits? The stratigraphists have searched them, looked at them in high Asia, and that they've been gathering from a wind-blown dust for over 2.4 million years, and that these layers predict that we will have continued slow creeping warming from the current 48 degrees Fahrenheit up to 72 degrees Fahrenheit in the next 8,000 years before the next downturn. Are you aware of that, sir?
+Yeah, you were talking about, Art- I don't know why you use the term. It's fantastic. Iceball Earth. I have that in my book, *How to Know Our Origins and Hidden History to Save Our Future*. Will, or can we? But here's my question. To get through Iceball Earth, early human may have been semi-aquatic, an aquatic ape. Now my question is, are you, Professor Ward, aware of the loess deposits? The stratigraphists have searched them, looked at them in high Asia, and that they've been gathering from a wind-blown dust for over 2.4 million years, and that these layers predict that we will have continued slow creeping warming from the current 48 degrees Fahrenheit up to 72 degrees Fahrenheit in the next 8,000 years before the next downturn. Are you aware of that, sir?
 
 [02:19:06] Peter D. Ward:  
 Well, I certainly know about the layers you're talking about in some areas in China. It's hundreds of feet thick. However, everybody that I know about who thinks about climate change understands that much of the ice ages are based, as you know, on Milankovitch, Mr. Milankovitch, and his orbital parameters. And no one that I know predicts that it's going to get that warm. That sort of warmth was reserved not for what's going on naturally, but what's going on through man-made fossil fuels in the atmosphere.
@@ -1600,25 +1604,31 @@ True.
 Can you explain the activity and tell us more or less what happens, or what would happen to us should the shift occur?
 
 [02:19:49] Peter D. Ward:  
-Great, great, great, great question. I know intimately about these things because part of my work is involved in measuring these shifts. These things happen regularly, but it's a long, slow regularity. It's about every hundred thousand to several millions of years. The Earth's magnetic pole shifts. Nobody knows exactly why it happens, but we certainly know how it happens. The magnetic field is produced by the dynamo. It is the liquid core up against a solid part of the inner Earth. That liquid to solid interface, by spinning, produces a magnetic field. There are irregularities in the liquid, and that those irregularities are sufficient that they cause the field to flip. Somehow, that liquid changes slightly in composition, or maybe whirlpools or eddies in it, but it causes the magnet to go north to south, south to north. The question is, when they turn over, we have no magnetic field for a brief period of time. Magnetic field protects us from cosmic rays. It could be that in the next shift, we could experience a higher rate of mutation. However, there have been so many of these that we've not seen really catastrophes,
+Great, great, great, great question. I know intimately about these things because part of my work is involved in measuring these shifts. These things happen regularly, but it's a long, slow regularity. It's about every 100,000 to several millions of years the Earth's magnetic pole shifts. Nobody knows exactly why it happens, but we certainly know how it happens. The magnetic field is produced by the dynamo. It is the liquid core up against a solid part of the inner Earth. That liquid-to-solid interface, by spinning, produces a magnetic field. There are irregularities in the liquid, and that those irregularities are sufficient that they cause the field to flip. Somehow, that liquid changes slightly in composition. There may be whirlpools or eddies in it, but it causes the magnet to go north to south, south to north. The question is, when they turn over, we have no magnetic field for a brief period of time. Magnetic field protects us from cosmic rays. It could be that in the next shift, we could experience a higher rate of mutation. However, there have been so many of these that we've not seen really catastrophes.
 
 [02:21:01] Art Bell:  
-Or a really piece of bad luck would be. Now it was about a month ago, I guess, Professor, when our sun let loose with a with an eruption that was so severe that had it been pointed toward Earth, it would have taken out most of our satellites. It would have taken down power grids. It was by magnitudes the biggest one actually they've ever recorded. I talked to a scientist about it who was watching this and recording it, and he said their instruments saturated. Now fortunately was not pointed toward Earth, but if you were to have a shift of the field occurring, and one of these unfortunately gigantic mega flares occur, which was coming at Earth. You'd have some changes.
+Or a really piece of bad luck would be- now it was about a month ago, I guess, Professor, when our sun let loose with an eruption that was so severe that had it been pointed toward Earth, it would have taken out most of our satellites. It would have taken down power grids. It was by magnitudes the biggest one actually they've ever recorded. I talked to a scientist about it who was watching this and recording it, and he said their instruments saturated. Now, fortunately, it was not pointed toward Earth, but if you were to have a shift of the field occurring, and one of these unfortunately gigantic megaflares occur, which was coming at Earth, you'd have some changes.
 
 [02:21:51] Peter D. Ward:  
 Yes, I agree. And, Art, I was able to observe that solar flare in the sense that our astronomy department pointed out on the day that that happened, they actually had a darkened piece of glass. The only time in my life that I had been able to see a sunspot with the naked eye.
 
 [02:22:07] Art Bell:  
-With the naked eye, I know. Naked eye sunspots. That was 9393, and it went all the way around the sun. It actually maintained itself. It was incredible.
+With the naked eye, I know.
+
+[02:22:08] Peter D. Ward:  
+Naked-eye sunspots.
+
+[02:22:09] Art Bell:  
+That was 9393, and it went all the way around the sun. It actually maintained itself. It was incredible.
 
 [02:22:16] Peter D. Ward:  
-It was incredible, and yes, you're right. Thank God it wasn't pointed directly at us. And were that to happen during one of these field reversals, you would probably have. Well, we don't know what would happen. I mean, a lot of estimates, but would not be a happy thing. Certainly, all electronic communications would be snuffed out of the planet through the pulse. How much biological damage is remains to be seen. There would be considerable damage.
+It was incredible, and yes, you're right. Thank God it wasn't pointed directly at us. And were that to happen during one of these field reversals, you would probably have- well, we don't know what would happen. I mean, there are a lot of estimates, but it would not be a happy thing. Certainly, all electronic communications would be snuffed out of the planet through the pulse. How much biological damage- remains to be seen. There would be considerable damage.
 
 [02:22:40] Art Bell:  
-Well, even they say that even with the magnetic field fully intact and all the protection we have right now, if something of that size would hit, it would produce in excess of, for example, somebody on an airliner would get in excess of a hundred instant chest X-rays. Now, now if you remove the protection, imagine what it would be.
+Well, even they say that even with the magnetic field fully intact and all the protection we have right now, if something of that size would hit, it would produce in excess of- for example, somebody on an airliner would get in excess of 100 instant chest X-rays. Now, now if you remove the protection, imagine what it would be.
 
 [02:23:02] Peter D. Ward:  
-Well, it translates to off-put a cancer.
+Well, it translates to an awful lot of cancer.
 
 [02:23:05] Art Bell:  
 At least, at the very least, yes, indeed. East of the Rockies, you're on the air with Professor Ward.
@@ -1630,25 +1640,25 @@ Hi. Hi, that's me.
 Yeah, well, only you know that for certain, but it sounds like you.
 
 [02:23:14] Caller 9:  
-Excellent, Professor Ward. I read your book End of Evolution a few years ago. That was most excellent. Very much thank you, Hoyt. My question is about resources, and that if we came to a situation where our civilization collapses, and I tend to agree that we probably survive as a species, we would, when we start coming back out of the caves again, we're going to have a situation where most of the good oil has been taken out of the ground and the coal, and as I understand it, a lot of the species that were domesticated, the wild ancestor is now extinct.
+Excellent. Professor Ward, I read your book *End of Evolution* a few years ago. That was most excellent. Very much thank you, Hoyt. My question is about resources, and that if we came to a situation where our civilization collapses, and I tend to agree that we'd probably survive as a species, we would- when we start coming back out of the caves again, we're going to have a situation where most of the good oil has been taken out of the ground and the coal, and as I understand it, a lot of the species that were domesticated, the wild ancestor is now extinct.
 
 [02:23:52] Peter D. Ward:  
 Yep.
 
 [02:23:52] Caller 9:  
-And this leads to the question of how long would it take for us to redevelop a civilization, or even if it's possible, and that we could be looking at the total loss of our cultural heritage here,
+And this leads to the question of how long would it take for us to redevelop a civilization, or even if it's possible, and that we could be looking at the total loss of our cultural heritage here.
 
 [02:24:06] Peter D. Ward:  
-I you know it's a great question. Personally, I think that because we have such great record keeping now, unlike other crashes of civilizations in the past when writing skills were just beginning, and it wasn't so much the lack of writing, it was the lack of material to write on that had any sort of permanence. Papyrus, because it could rot so easily, is a miserable material to keep stuff on. I mean, now we are able to inscribe enormous amounts of information simply not just on chips, because if we lose civilization, we're going to lose the computers to run the chips. But we can scratch letters on things. I think we crash, but we don't thoroughly crash. I don't see us going back to caves. I see things changing radically in ways that are unforeseen now. But I think we bounce back up pretty quickly. This is because, in spite of my being a horrible pessimist, I'm a wonderful optimist.
+I- you know, it's a great question. Personally, I think that because we have such great record-keeping now, unlike other crashes of civilizations in the past when writing skills were just beginning, and it wasn't so much the lack of writing, it was the lack of material to write on that had any sort of permanence. Papyrus, because it could rot so easily, is a miserable material to keep stuff on. I mean, now we are able to inscribe enormous amounts of information simply not just on chips, because if we lose civilization, we're going to lose the computers to run the chips. But we can scratch letters on things. I think we crash, but we don't thoroughly crash. I don't see us going back to caves. I see things changing radically in ways that are unforeseen now. But I think we bounce back up pretty quickly. This is because, in spite of my being a horrible pessimist, I'm a wonderful optimist.
 
 [02:24:59] Caller 9:  
-So you would think
+So you would think-
 
 [02:24:59] Peter D. Ward:  
 I can't explain it either. That, that's my guess. I think we will have enough written record of how to build things again that we get back on our feet.
 
 [02:25:06] Caller 9:  
-So you would say then that we would probably have isolated pockets that would survive and maintain a reasonable level of technology. Then
+So you would say then that we would probably have isolated pockets that would survive and maintain a reasonable level of technology then?
 
 [02:25:14] Peter D. Ward:  
 I think so. That's my guess.
@@ -1660,19 +1670,19 @@ All right. Good. Thank you. Thank you. Are you, Professor, familiar with Profess
 Yes.
 
 [02:25:22] Art Bell:  
-Uh-huh. He talks about levels of civilization: Type zero, Type one, Type two, type three. I'm sure you've heard it. He suggests that we are, I guess, a zero, and he thinks we're on the cusp of perhaps being a type one, a zero using all the, you know, the coal and the oil and whatever you can dredge up from the planet itself. But he says the odds of our making it from zero to one. Well, you don't want to hear about the odds because they're just not good at all. And he thinks it possible that civilizations do, perhaps, are even common, but that they are snuffed out very quickly indeed, and almost no zeros make it to type one, much less type two. Agree with that, or
+Uh-huh. He talks about levels of civilization: Type 0, Type 1, Type 2, Type 3. I'm sure you've heard it. He suggests that we are, I guess, a zero, and he thinks we're on the cusp of perhaps being a Type 1, a zero using all the, you know, the coal and the oil and whatever you can dredge up from the planet itself. But he says the odds of our making it from 0 to 1- well, you don't want to hear about the odds because they're just not good at all. And he thinks it possible that civilizations do, perhaps, are even common, but that they are snuffed out very quickly indeed, and almost no zeros make it to Type 1, much less Type 2. Agree with that, or-
 
 [02:26:17] Peter D. Ward:  
 I do. And actually, SETI thinks a lot about these levels of civilization because they need to have civilizations obviously able to transmit electronically, and some of those electronic transmissions require huge amounts of energy.
 
 [02:26:31] Art Bell:  
-Power, sure,
+Power, sure.
 
 [02:26:32] Peter D. Ward:  
-Power. And so the levels of civilization mentioned there go into their thinking. Again, as the optimist, I'm hoping that what we do is we avoid major climatic shifts to the point that civilization crashes, and that we can work ourselves into very practical lower population levels with renewable resources. Whether we can pull it off or not, I don't know. But
+Power. And so the levels of civilization mentioned there go into their thinking. Again, as the optimist, I'm hoping that what we do is we avoid major climatic shifts to the point that civilization crashes, and that we can work ourselves into very practical lower population levels with renewable resources. Whether we can pull it off or not, I don't know. But-
 
 [02:26:58] Art Bell:  
-So then you might go far as to say, dispassionately, very dispassionately, that a partial extinction could be a good thing.
+So then you might go so far as to say, dispassionately, very dispassionately, that a partial extinction could be a good thing?
 
 [02:27:07] Peter D. Ward:  
 Boy, but I love humans, you know. And partial extinction translates to kids dying. And how can one face that?
@@ -1687,31 +1697,37 @@ Yeah, it is. We have to reduce population somehow. A partial removal of all the 
 Okay, West of the Rockies, you're on the air with Professor Ward. Hi.
 
 [02:27:40] Caller 10:  
-Hello. Hello. This is not so much a question, but a little bit of a story on Antarctica.
+Hello.
+
+[02:27:40] Peter D. Ward:  
+Hello.
+
+[02:27:41] Caller 10:  
+This is not so much a question, but a little bit of a story on Antarctica.
 
 [02:27:45] Art Bell:  
-Yes,
+Yes.
 
 [02:27:45] Caller 10:  
-I was stationed in Antarctica in 1967. I went wintered over with Operation Deep Freeze at Byrd Station, Antarctica, in Marie Byrd Land, which is between McMurdo Sound and the South Pole.
+I was stationed in Antarctica in 1967. I went- wintered over with Operation Deep Freeze at Byrd Station, Antarctica, in Marie Byrd Land, which is between McMurdo Sound and the South Pole.
 
 [02:27:58] Art Bell:  
 Right.
 
 [02:27:58] Caller 10:  
-And during one of the summer projects there, they had a an ice core driller brought in to drill down to ground, which was about 5,000 feet of solid ice.
+And during one of the summer projects there, they had an ice core driller brought in to drill down to ground, which was about 5,000 feet of solid ice.
 
 [02:28:12] Art Bell:  
 Right.
 
 [02:28:13] Caller 10:  
-And they're going to take these ice cores back and you know melt them down and study the air that was trapped in them and so forth.
+And they were going to take these ice cores back and, you know, melt them down and study the air that was trapped in them and so forth.
 
 [02:28:19] Art Bell:  
 Exactly.
 
 [02:28:20] Caller 10:  
-But the funny thing is, is that while I was there, they had a VIP that was visiting McMurdo Sound and was coming to take a look at the ice core drilling machine spend a day there and then go off to the South Pole and spend a day and then come back.
+But the funny thing is, is that while I was there, they had a VIP that was visiting McMurdo Sound and was coming to take a look at the ice core drilling machine, spend a day there and then go off to the South Pole and spend a day and then come back.
 
 [02:28:35] Art Bell:  
 And could you imagine who this VIP was?
@@ -1735,22 +1751,22 @@ Why do you suppose he was there?
 They said he was just there for basically kind of like a vacation.
 
 [02:29:01] Art Bell:  
-I said, well, it's possible, I suppose. My question about this coring in that area, my question, Professor, would be, isn't it possible that they would drill down and bring up some organism that's been basically existing but dormant and unknown to us for millions of years or billions of years, even something that we might not like when we get it up here.
+I said, well, it's possible, I suppose. My question about this coring in that area, my question, Professor, would be, isn't it possible that they would drill down and bring up some organism that's been basically existing but dormant and unknown to us for millions of years or billions of years, even something that we might not like when we get it up here?
 
 [02:29:31] Peter D. Ward:  
-Well, that just happened actually. Someone brought back to life a bacterium from the Permian period, 250 million years ago. This happened in the last year.
+Well, that just happened, actually, Art. Someone brought back to life a bacterium from the Permian period, 250 million years ago. This happened in the last year.
 
 [02:29:40] Art Bell:  
 Really?
 
 [02:29:40] Peter D. Ward:  
-Yeah. A lot of scientists thought that was hooey. You know, the hard part about any of these such analyses is that how do you differentiate between bringing back the dead bug and contamination? Bacteria coat everything in this world. It's very tough. I mean, that's going to be the hard problem with the Mars rocks, isn't it? On our sample return from Mars, how do we know the bacteria if we find them weren't just contaminants. So you really got a big problem. If life is radically different on Mars, it's no problem. But if life is DNA, say DNA evolves independently in both planets, it might be really tough to tell. So this is the contamination problem. Your question is really valid, not just valid simply for drilling down and pick it up stuff, which could happen.
+Yeah. A lot of scientists thought that was hooey. You know, the hard part about any of these such analyses is that how do you differentiate between bringing back the dead bug and contamination? Bacteria coat everything in this world. It's very tough. I mean, that's going to be the hard problem with the Mars rocks, isn't it? On our sample return from Mars, how do we know the bacteria if we find them weren't just contaminants. So you really got a big problem. If life is radically different on Mars, it's no problem. But if life is DNA, say DNA evolves independently in both planets, it might be really tough to tell. So this is the contamination problem. Your question is really valid, not just valid simply for drilling down and picking up stuff, which could happen.
 
 [02:30:25] Art Bell:  
 We're also going to dead bodies from the killer flu and trying to resurrect that, so we can mess with it.
 
 [02:30:31] Peter D. Ward:  
-You know, there's just a lot of people produce these projects and think it's a good idea at the time, and sometimes things aren't really thought through
+You know, there's just a lot of people produce these projects and think it's a good idea at the time, and sometimes things aren't really thought through-
 
 [02:30:39] Art Bell:  
 All the way.
@@ -1759,13 +1775,13 @@ All the way.
 NASA really is interested. They have a planetary protection program, and they are very worried about infectious agents coming back from wherever they're going to. So there's a lot of protocols. I mean, they have addressed this.
 
 [02:30:51] Art Bell:  
-Oh, good. I hope they keep doing that, Professor. It's the bottom of the hour. You promised thirty. That's thirty. And
+Oh, good. I hope they keep doing that, Professor. It's the bottom of the hour. You promised 30. That's 30. And-
 
 [02:30:59] Peter D. Ward:  
-Well, you tell me. Art, we can do one more thirty. Shall I go to bed? My wife is up there saying.
+Well, you tell me, Art. We can do one more 30? Shall I go to bed? My wife is up there saying-
 
 [02:31:03] Art Bell:  
-Oh, you're saying. You're saying. You're asking me?
+Oh, you're saying- you're saying- you're asking me?
 
 [02:31:07] Peter D. Ward:  
 Yeah. Well, how are we doing?
@@ -1780,16 +1796,16 @@ All right, I'll do one more shot.
 Yeah, and that's it. All right, Professor, hold on. And you know, think what a killer book we could write. I mean, he really planted the seed in my mind with what he's had to say and what I can imagine. This is how these things get started, and it's kind of a sickness, actually. I'm Art Bell. This is Coast to Coast AM. Don't touch that dial.
 
 [02:33:55] Art Bell:  
-Professor Peter D. Ward, professor of geological sciences at the University of Washington, Seattle. We'll get back to him in a moment with your questions and one last second.
+Professor Peter D. Ward, professor of geological sciences at the University of Washington, Seattle. We'll get back to him in a moment with your questions and one last segment.
 
 [02:34:33] Art Bell:  
-All right, I know two things. Sharon at the north side of our valley here in Pahrump saying she's getting blown away over there. Yes, we've had fierce winds here in the desert, really fierce, forty to fifty mile an hour straight line sustained winds all day long. It's been incredible, and I'm told now by the professor that's what I can expect in the future for our desert area. One very likely scenario. Welcome back, professor. Did your students know you were going to be doing the show tonight?
+All right, I know two things. Sharon at the north side of our valley here in Pahrump saying she's getting blown away over there. Yes, we've had fierce winds here in the desert, really fierce, 40- to 50-mile-an-hour straight-line sustained winds all day long. It's been incredible, and I'm told now by the professor that's what I can expect in the future for our desert area. One very likely scenario. Welcome back, professor. Did your students know you were going to be doing the show tonight?
 
 [02:35:01] Peter D. Ward:  
-Well, some did. I was off again in L.A. yesterday, but I may hear about this tomorrow. Yes, today is today.
+Well, some did. I was off again in L.A. yesterday, but I may hear about this tomorrow, yes. Today, is it?
 
 [02:35:10] Art Bell:  
-It's today actually. Yes, indeed. Also, let me note for the internet audience. Our new streaming partner, Akamai, apparently dropped the streaming at about 1:52 Pacific time. Unfortunately, sorry about that. Work in progress. First-time caller line, you're on the air with Professor Ward. Hello.
+It's today, actually. Yes, indeed. Also, let me note for the internet audience, our new streaming partner, Akamai, apparently dropped the streaming at about 1:52 Pacific time, unfortunately. Sorry about that. Work in progress. First-time caller line, you're on the air with Professor Ward. Hello.
 
 [02:35:32] Caller 11:  
 Hello. First-time caller, calling from Phoenix, KFYI, 550 AM.
@@ -1798,16 +1814,22 @@ Hello. First-time caller, calling from Phoenix, KFYI, 550 AM.
 You bet.
 
 [02:35:38] Caller 11:  
-My question is, and this is kind of vague. I wish I had more details on this, but apparently there's another theory out there. Some scientists believe that somehow, I guess three, four hundred thousand years ago, maybe longer, somehow the Earth went topsy turvy. Somehow, like what we call North and South Pole now, used I guess to be more along the equator, and somehow there was like a shift in the planet. Have you heard anything about this kind of theory or anything? There apparently was a special about it on a TV. I want to say four years ago. Like I said, I'm real vague about this. I'm sorry, I don't have more details.
+My question is, and this is kind of vague. I wish I had more details on this, but apparently there's another theory out there. Some scientists believe that somehow, I guess 300,000, 400,000 years ago, maybe longer, somehow the Earth went topsy-turvy. Somehow, like what we call North and South Pole now, used I guess to be more along the equator, and somehow there was like a shift in the planet. Have you heard anything about this kind of theory or anything? There apparently was a special about it on TV. I want to say four years ago. Like I said, I'm real vague about this. I'm sorry, I don't have more details.
 
 [02:36:20] Peter D. Ward:  
-It's a very legitimate question. We sit in this world we've been watching for some thousands of years with written language, and assume the way we see it now is the way it's always been. Three or four hundred thousand years ago, perhaps obliquity changed, but I think the chances are pretty small. From what we know of the physics of the Earth-Moon system, it'd be extremely difficult for the Earth to shake out of its twenty-three and a half degree obliquity that we now have. It's just physically, it'd be very tough to do. I have seen so many theories that seem crackpot turn out to be correct that I'm just not going to say it's impossible. I would just suspect improbable.
+It's a very legitimate question. We sit in this world we've been watching for some thousands of years with written language, and assume the way we see it now is the way it's always been. 300,000 or 400,000 years ago, perhaps obliquity changed, but I think the chances are pretty small. From what we know of the physics of the Earth-Moon system, it'd be extremely difficult for the Earth to shake out of its 23.5-degree obliquity that we now have. It's just physically, it'd be very tough to do. I have seen so many theories that seem crackpot turn out to be correct that I'm just not going to say it's impossible. I would just suspect improbable.
 
 [02:37:03] Caller 11:  
 Okay.
 
 [02:37:04] Art Bell:  
-All right. All right. Well, thank you very much. Thank you, caller. Take care. Wildcard line, you're on the air with Professor Ward. Hello.
+All right. All right. Well, thank you very much. Thank you, caller.
+
+[02:37:06] Peter D. Ward:  
+Take care.
+
+[02:37:07] Art Bell:  
+Wildcard line, you're on the air with Professor Ward. Hello.
 
 [02:37:10] Caller 12 (Christopher):  
 Good morning, Art. Good morning, Professor Ward.
@@ -1816,7 +1838,7 @@ Good morning, Art. Good morning, Professor Ward.
 Good morning.
 
 [02:37:13] Caller 12 (Christopher):  
-Christopher calling from the hotspot of the Earth, Hawaii. Listening to you from KHVH, the Big Eight Thirty.
+Christopher calling from the hotspot of the Earth, Hawaii. Listening to you from KHVH, the Big 830.
 
 [02:37:20] Art Bell:  
 Yes, sir.
@@ -1831,10 +1853,10 @@ Thank you.
 They're even more cutting edge. In fact, I should say more bleeding edge, you know, beyond cutting edge.
 
 [02:37:32] Art Bell:  
-Yes,
+Yes.
 
 [02:37:33] Caller 12 (Christopher):  
-Professor Ward, you astound me. I'm blinded by your science. You're a brilliant man, and well,
+Professor Ward, you astound me. I'm blinded by your science. You're a brilliant man, and, well-
 
 [02:37:42] Peter D. Ward:  
 I've just been alive a long time, and you just start seeing stuff after a while.
@@ -1843,7 +1865,7 @@ I've just been alive a long time, and you just start seeing stuff after a while.
 Well, how long is that?
 
 [02:37:48] Peter D. Ward:  
-Gosh, I'm not going to tell you. I got another birthday coming up.
+Gosh, I'm not going to tell you. I've got another birthday coming up.
 
 [02:37:51] Caller 12 (Christopher):  
 Oh well, you couldn't be too much older than me, or Art. We're about the same age.
@@ -1852,10 +1874,10 @@ Oh well, you couldn't be too much older than me, or Art. We're about the same ag
 I'm coming to see you guys, though. The University of Hawaii is bringing me out in November for a week of lectures in Honolulu.
 
 [02:38:01] Caller 12 (Christopher):  
-Oh well, you got a when's that? November,
+Oh well, you got a- when's that?
 
 [02:38:05] Peter D. Ward:  
-Third week in November. You'll see it there.
+November, third week in November. You'll see it there.
 
 [02:38:07] Caller 12 (Christopher):  
 Oh great, and I'll be there.
@@ -1864,25 +1886,25 @@ Oh great, and I'll be there.
 I'm going to be talking in several auditoriums.
 
 [02:38:12] Caller 12 (Christopher):  
-Okay, that's I'm there. I got to hear this. Listen, you know the guy just talked about the Earth wobble. More likely, it was something like an asteroid strike that even created the 23 and a half degree shift in the first place. But the reason I called, and it was a couple of callers ago, mentioned about trying to survive this underwater, under the sea, and growing gills or something. And I think it's far more, you know, reasonable since we're on the verge of. I'm a diver.
+Okay, that's- I'm there. I've got to hear this. Listen, you know the guy just talked about the Earth wobble. More likely, it was something like an asteroid strike that even created the 23.5-degree shift in the first place. But the reason I called, and it was a couple of callers ago, mentioned about trying to survive this underwater, under the sea, and growing gills or something. And I think it's far more, you know, reasonable since we're on the verge of- I'm a diver.
 
 [02:38:38] Peter D. Ward:  
 Me too.
 
 [02:38:39] Caller 12 (Christopher):  
-And I say, in fact, I majored in marine biology. That was my major in college, and my minor was astronomy. And I love diving. And the thing that I'm really excited about is the new technology for rebreathing, and that the ability to take your air, scrub it, and bring it back. And that in the next hundred years, it'll probably develop to a point where we could stay underwater indefinitely, within a certain you know extent. I mean, we can't go too far down; the pressure will be too great. But
+And I say, in fact, I majored in marine biology. That was my major in college, and my minor was astronomy. And I love diving. And the thing that I'm really excited about is the new technology for rebreathing, and that- the ability to take your air, scrub it, and bring it back. And that in the next 100 years, it'll probably develop to a point where we could stay underwater indefinitely, within a certain, you know, extent. I mean, we can't go too far down; the pressure will be too great. But-
 
 [02:39:06] Art Bell:  
 I also have heard that.
 
 [02:39:08] Caller 12 (Christopher):  
-Well, I mean, that's a scenario. Now, now the problem is now. Here's what here's the question I want to pose to you, and I'll and when I'm done, I'll get off and listen off air. So hopefully, you can squeeze another caller in. You know, the problem is motivating the government. Now, we have had big projects before, going to the moon and everything else. We somehow got motivated to get to the moon, and I believe we went to the moon. And I'm not even going to touch that argument about whether we went there or not. The fact of the matter is, we spent billions of dollars, and we went to the moon, and we went there several times. Somehow, we the wind was knocked out of us as a culture, as a society. Everything's deteriorated. But we need the same kind of command decision. Like Bush is an ex-fighter pilot. I can imagine him having dreamed of going into space, you know, being an astronaut. I wish he would have the kind of vision we need as a leader to make the hard decisions that need to be made. Because, like you said, we can't put all our eggs in one basket. We need space stations with permanent inhabitants. We need a moon base with a permanent inhabitant. We need a Mars base, maybe even asteroids with people on them. And we need to do it right away. And the other side of it is, you know, we can terraform the Earth to a certain extent too. We can bring seawater into places and fill them where there used to be seawater. I know the environmentalists would hate that because there would be certain kinds of insects that might be lost. That or you know, oh what a shame that the boll weevil in this area is going to be gone. But hey, we can terraform it, bring back seawater, cause climate change in the area, bring it back so it's usable. You know, we're going to have to start doing that, reclaiming land that we lost because human beings over centuries have destroyed the earth wherever they've been. They build cities, they cut down the trees. Pretty soon, there's a desert. They move on to the next place and create another desert.
+Well, I mean, that's a scenario. Now, the problem is- now, here's what- here's the question I want to pose to you, and I'll- and when I'm done, I'll get off and listen off-air. So hopefully, you can squeeze another caller in. You know, the problem is motivating the government. Now, we have had big projects before, going to the moon and everything else. We somehow got motivated to get to the moon, and I believe we went to the moon. And I'm not even going to touch that argument about whether we went there or not. The fact of the matter is, we spent billions of dollars, and we went to the moon, and we went there several times. Somehow, we- the wind was knocked out of us as a culture, as a society. Everything's deteriorated. But we need the same kind of command decision. Like Bush is an ex-fighter pilot. I can imagine him having dreamed of going into space, you know, being an astronaut. I wish he would have the kind of vision we need as a leader to make the hard decisions that need to be made. Because, like you said, we can't put all our eggs in one basket. We need space stations with permanent inhabitants. We need a moon base with a permanent inhabitant. We need a Mars base, maybe even asteroids with people on them. And we need to do it right away. And the other side of it is, you know, we can terraform the Earth to a certain extent too. We can bring seawater into places and fill them where there used to be seawater. I know the environmentalists would hate that because there would be certain kinds of insects that might be lost. That- or, you know, "Oh, what a shame that the boll weevil in this area is going to be gone." But hey, we can terraform it, bring back seawater, cause climate change in the area, bring it back so it's usable. You know, we're going to have to start doing that, reclaiming land that we lost because human beings over centuries have destroyed the earth wherever they've been. They build cities, they cut down the trees. Pretty soon, there's a desert. They move on to the next place and create another desert.
 
 [02:40:51] Art Bell:  
 All right. Then a good question would be: Can we make enough change, Professor, in the manner he just described, to head off what may be coming?
 
 [02:41:01] Peter D. Ward:  
-Well, every change creates change somewhere else. And again, we have to have the wisdom of Solomon if we do such events, just to be sure that our change doesn't create more havoc than just the physical act. I just think if you want to go to Mars, and that was one of your questions.
+Well, every change creates change somewhere else. And again, we have to have the wisdom of Solomon if we do such events, just to be sure that our change doesn't create more havoc than just the physical act. I just think if you want to go to Mars, and that was one of your questions-
 
 [02:41:18] Art Bell:  
 Yes.
@@ -1897,16 +1919,16 @@ I agree.
 And I think if you see a Chinese threat to go into space in a big way, then the U.S. will respond. Things are done on that scale because of politics.
 
 [02:41:38] Art Bell:  
-Unfortunately, David asks, Art, please ask the professor to comment on what he might imagine an explanation to be for the magnetic anomaly in Lake Vostok in the Antarctic. They do indeed have a big magnetic anomaly there.
+Unfortunately. David asks, "Art, please ask the professor to comment on what he might imagine an explanation to be for the magnetic anomaly in Lake Vostok in the Antarctic." They do indeed have a big magnetic anomaly there.
 
 [02:41:56] Peter D. Ward:  
-See, I'm not familiar with this, and I can't really address that. The most interesting thing that I did hear from we're going back to an earlier part of the conversation. Edward Teller thinks that these magnetic anomalies are caused by meteor strikes.
+See, I'm not familiar with this, and I can't really address that. The most interesting thing that I did hear from- we're going back to an earlier part of the conversation- Edward Teller thinks that these magnetic anomalies are caused by meteor strikes.
 
 [02:42:11] Art Bell:  
-Oh,
+Oh.
 
 [02:42:12] Peter D. Ward:  
-His point was, and he was born I think the same day that that Tunguska event took place in 1908. There is a record that when that Tunguska meteorite hit the atmosphere, it caused a momentary perturbation in the Earth's magnetic field, and this is because the speed of the meteor is so fast it affects dust grains in the atmosphere, and this causes there's enough magnetite in dust grains to affect the Earth's magnetic poles. So his point is a big meteor strike would have a gigantic effect on the Earth's magnetic field for short periods of time. If you have an anomaly in Vostok, perhaps it is an age where we had two or three or four hundred thousand years ago a large-scale meteor bombardment of the planet.
+His point was- and he was born, I think, the same day that that Tunguska event took place in 1908- there is a record that when that Tunguska meteorite hit the atmosphere, it caused a momentary perturbation in the Earth's magnetic field, and this is because the speed of the meteor is so fast it affects dust grains in the atmosphere, and this causes- there's enough magnetite in dust grains to affect the Earth's magnetic poles. So his point is a big meteor strike would have a gigantic effect on the Earth's magnetic field for short periods of time. If you have an anomaly in Vostok, perhaps it is an age where we had 200,000 or 300,000 or 400,000 years ago a large-scale meteor bombardment of the planet.
 
 [02:43:00] Art Bell:  
 Actually, that might be the reason the lake is there.
@@ -1915,10 +1937,10 @@ Actually, that might be the reason the lake is there.
 It could be. I thought these craters died.
 
 [02:43:05] Art Bell:  
-Yeah, that's right. East of the Rockies, you're on the air with Professor Ward. Hello,
+Yeah, that's right. East of the Rockies, you're on the air with Professor Ward. Hello.
 
 [02:43:11] Caller 13 (Glenn):  
-Professor Ward. Great show.
+Professor Ward, great show.
 
 [02:43:13] Peter D. Ward:  
 I appreciate it.
@@ -1942,10 +1964,10 @@ It seems to me I saw a show. It was either on volcanism or human ancestry, but I
 That's correct, sir.
 
 [02:43:35] Caller 13 (Glenn):  
-Was that you? I thought.
+Was that you I saw?
 
 [02:43:38] Peter D. Ward:  
-No, certainly it wasn't me. But it was one of my colleagues, Mike Rampino from a University in New York. And Rampino's point is that 78,000 or 80,000 years ago, there was a gigantic explosion of a volcano around Africa. It's called Mount Toba. A caldera. Yeah, a huge caldera explosion, and that Homo sapiens sapiens, our particular group at that time, was of a very small population size. We hadn't really expanded and taken over the Earth yet. And that the theory is that that explosion created climate change so catastrophic that the population on the African plains dwindled to very low numbers.
+No, certainly it wasn't me. But it was one of my colleagues, Mike Rampino from a university in New York. And Rampino's point is that 78,000 or 80,000 years ago, there was a gigantic explosion of a volcano around Africa. It's called Mount Toba. A caldera. Yeah, a huge caldera explosion, and that Homo sapiens sapiens, our particular group at that time, was of a very small population size. We hadn't really expanded and taken over the Earth yet. And that the theory is that that explosion created climate change so catastrophic that the population on the African plains dwindled to very low numbers.
 
 [02:44:22] Caller 13 (Glenn):  
 That's very interesting.
@@ -1954,10 +1976,10 @@ That's very interesting.
 It's just a theory, but nevertheless, it's very provocative and very interesting, and I find it quite compelling.
 
 [02:44:29] Caller 13 (Glenn):  
-Well, I think you have to remove yourself from your humanity for a moment, and you might say that the Eskimos and the Yanomami and in the jungle and it might be a good thing for a little little people.
+Well, I think you have to remove yourself from your humanity for a moment, and you might say that the Eskimos and the Yanomami in the jungle and it might be a good thing for a little people.
 
 [02:44:46] Art Bell:  
-It might be, you know. There's a lot of Native American lore that suggests the kind of calamities in the past and the future that you've talked about tonight, Professor, have you looked into that at all as possible supporting evidence, even though it's lore?
+It might be, you know. There's a lot of Native American lore that suggests the kind of calamities in the past and the future that you've talked about tonight, Professor. Have you looked into that at all as possible supporting evidence, even though it's lore?
 
 [02:45:08] Peter D. Ward:  
 Yeah, there's a couple of really interesting recent books, again dealing with the flood and going back to just I guess cultural lore that is dealing with times of flood and other times of catastrophe.
@@ -1966,19 +1988,19 @@ Yeah, there's a couple of really interesting recent books, again dealing with th
 Exactly.
 
 [02:45:21] Peter D. Ward:  
-And a lot of people over time have dismissed that, of course, as nonsense. You need to come at all these things with healthy skepticism, but not dismissal, because there's a hell of a lot of information out there that is relevant. I think any time you have such a cultural record, you want to get physical scientific support from geology or biology, there's that might be ancillary data, but I think cultural information is ignored at our peril.
+And a lot of people over time have dismissed that, of course, as nonsense. You need to come at all these things with healthy skepticism, but not dismissal, because there's a hell of a lot of information out there that is relevant. I think any time you have such a cultural record, you want to get physical scientific support from geology or biology. There's- that might be ancillary data, but I think cultural information is ignored at our peril.
 
 [02:45:53] Art Bell:  
-Yeah, so do I. West of the Rockies, you're on the air with Professor Ward. Hello. Hello. Oh no, I didn't push the button. Now we'll do it. Hello, on West of the Rockies line, you're on the air,
+Yeah, so do I. West of the Rockies, you're on the air with Professor Ward. Hello. Hello. Oh no, I didn't push the button. Now we'll do it. Hello, on west of the Rockies line, you're on the air.
 
 [02:46:04] Caller 14:  
-Mr. Bell.
+Mr. Bell?
 
 [02:46:05] Art Bell:  
 Yes, sir.
 
 [02:46:05] Caller 14:  
-Oh, good. You can hear me, sir. First of all, I'd like to say to you personally, after all these years of listening to you, and the fact that knowing you as I do, that this is more than a job for you, a passion.
+Oh, good. You can hear me, sir. First of all, I'd like to say to you personally, after all these years of listening to you, and the fact that knowing you as I do, that this is more than a job for you, a passion-
 
 [02:46:19] Art Bell:  
 Sure.
@@ -1990,13 +2012,13 @@ In caring about us, the listeners, I appeal to all of the millions of people tha
 Very kind, thank you.
 
 [02:46:35] Caller 14:  
-Yes, sir. And Professor Ward, it's really very nice to hear you this evening, sir. I want to ask two quick questions. I listened to you on the air. The first one being a few years ago on Mr. Bell's show, Sean David Morton, prophet. I had mentioned to him that I heard from other scientists that the Earth had been slowing down at the rate of approximately 24 seconds over about 20 years. Prior to that, they thought that the Earth had only slowed down one second per millennium. My second question, sir, is that I'm quite concerned. China made the announcement; they're going to be testing hydrogen or nuclear explosives below ground. And I've heard that when this does occur within less than 30 days on other parts of the Earth, it creates earthquakes. And I was just wondering, sir, and I'll listen to you on the air if you care to address that. If you know anything about those,
+Yes, sir. And Professor Ward, it's really very nice to hear you this evening, sir. I want to ask two quick questions. I'll listen to you on the air. The first one being a few years ago on Mr. Bell's show, Sean David Morton, prophet, I had mentioned to him that I heard from other scientists that the Earth had been slowing down at the rate of approximately 24 seconds over about 20 years. Prior to that, they thought that the Earth had only slowed down one second per millennium. My second question, sir, is that I'm quite concerned. China made the announcement; they're going to be testing hydrogen or nuclear explosives below ground. And I've heard that when this does occur within less than 30 days on other parts of the Earth, it creates earthquakes. And I was just wondering, sir, and I'll listen to you on the air if you care to address that, if you know anything about those things.
 
 [02:47:39] Art Bell:  
-All right. China has already begun testing. Actually, they've they conducted one recently to have an effect in Taiwan, I believe, psychological effect. Professor, the Earth slowing. There are people who have had theories about dams and all kinds of things regarding the slowing of the Earth. Anything on that?
+All right. China has already begun testing. Actually, they've- they conducted one recently to have an effect in Taiwan, I believe, psychological effect. Professor, the Earth slowing- there are people who have had theories about dams and all kinds of things regarding the slowing of the Earth. Anything on that?
 
 [02:47:59] Peter D. Ward:  
-I don't know about this more rapid slowing. Certainly, the Earth has been slowing, but it's a very slow rate of slow over long periods of time. If you go back to the Paleozoic era of say 400 billion years ago, we can look at fossil corals, and we certainly see that there were the day was shorter because the Earth was spinning faster back then. We know that we had more days in the month. We can count growth rings, and we know this. From this, you can pretty well and pretty accurately calculate the rate of slowing. I don't know it offhand. With regard to the Chinese, of course, every nuclear explosion is going to create an earthquake, but not a catastrophic one. We're dealing again with a point source, and it's a pretty big world. And even though nuclear bombs are big things, when they're encased in dirt, they create seismic effects, but not anything that would create, say, a catastrophic earthquake.
+I don't know about this more rapid slowing. Certainly, the Earth has been slowing, but it's a very slow rate of slowing over long periods of time. If you go back to the Paleozoic era of, say, 400 billion years ago, we can look at fossil corals, and we certainly see that there were- the day was shorter because the Earth was spinning faster back then. We know that we had more days in the month. We can count growth rings, and we know this. From this, you can pretty well and pretty accurately calculate the rate of slowing. I don't know it offhand. With regard to the Chinese, of course, every nuclear explosion is going to create an earthquake, but not a catastrophic one. We're dealing again with a point source, and it's a pretty big world. And even though nuclear bombs are big things, when they're encased in dirt, they create seismic effects, but not anything that would create, say, a catastrophic earthquake.
 
 [02:48:51] Art Bell:  
 You wouldn't want to drop one down the Hayward Fault and let it go.
@@ -2014,7 +2036,7 @@ But again, just how much sense is it to blow up bombs, anyways?
 That's right. East of the Rockies, you're on the air with Professor Ward. Not a lot of time. Hello.
 
 [02:49:12] Caller 15 (Pat):  
-Hi, this is Pat in Fort Worth. For in the '80s, just before God blew up Chernobyl, he told me about Earth that was going to shift when the Earth was going to shift on its axis. But you know, he didn't give me a date or anything. And there are other prophets that pretty well take it for granted now. And one of them said that God said it's because of people. He's got to rearrange it like a Rubik's cube because people are congregating in certain spaces and it's wobbling.
+Hi, this is Pat in Fort Worth. For- in the '80s, just before God blew up Chernobyl, he told me about Earth that was going to shift when the Earth was going to shift on its axis. But you know, he didn't give me a date or anything. And there are other prophets that pretty well take it for granted now. And one of them said that God said it's because of people. He's got to rearrange it like a Rubik's Cube because people are congregating in certain spaces and it's wobbling.
 
 [02:49:38] Art Bell:  
 Well, I don't know. I don't know about the wobble. There is a wobble, the Chandler wobble, I think it's called, right, Professor?
@@ -2026,7 +2048,7 @@ I don't think people are massive enough to do it. Although, gee, I was just down
 Yes.
 
 [02:49:55] Peter D. Ward:  
-More of more interest is the position of continents because when continents they move around through continental drift. When they accumulate in places, it affects the Earth markedly.
+Of more interest is the position of continents because when continents- they move around through continental drift- when they accumulate in places, it affects the Earth markedly.
 
 [02:50:07] Art Bell:  
 I may be able to fit one in here. First-time caller line. You're on the air with Professor Ward. Hello.
@@ -2038,7 +2060,7 @@ Hello, this is Joe over in Albuquerque.
 Yes, Joe.
 
 [02:50:15] Caller 16 (Joe):  
-Yeah, I have a question for you. Before you were talking about the pyramids and the water erosion.
+Yeah, I have a question for you. Before, you were talking about the pyramids and the water erosion.
 
 [02:50:21] Art Bell:  
 Yes.
@@ -2050,7 +2072,7 @@ And then you were talking about the core samples and bacteria.
 Yes.
 
 [02:50:26] Caller 16 (Joe):  
-I'm wondering that if it's possible for with all the excavation being done, like in Egypt, that a bacteria could live long enough that can open up like another Pandora's box.
+I'm wondering that if it's possible for, with all the excavation being done, like in Egypt, that a bacteria could live long enough that it can open up like another Pandora's box?
 
 [02:50:39] Peter D. Ward:  
 Well, it could in a way, and I think what scares us about bacteria is that not the individual bacterium can't live long period of times, but many bacteria can produce spores, and these they go into these almost like seeds, and they the spores themselves live great periods of time, and then can be reactivated. This may be a way send bacteria from planet to planet. There's a whole theory that life was brought into our system by something called panspermia. With regard to one of these things becoming activated and creating a disease, I think anything's possible.
@@ -2059,7 +2081,7 @@ Well, it could in a way, and I think what scares us about bacteria is that not t
 How concerned about this whole prion thing should we be?
 
 [02:51:17] Peter D. Ward:  
-I think pretty concerned. Art, I'm. I personally am concerned enough by it, and I think we really need to change our agricultural practices. And what in the world are we doing feeding a herbivore ground up meat? And what's that about? And that's the cause of the prion mad cow disease.
+I think pretty concerned. Art, I'm- I personally am concerned enough by it, and I think we really need to change our agricultural practices. And what in the world are we doing feeding a herbivore ground-up meat? And what's that about? And that's the cause of the prion mad cow disease.
 
 [02:51:36] Art Bell:  
 And I understand that when they burn these carcasses, they do burn the carcasses, but prions don't get destroyed until you get far higher temperatures, and so they sort of drift about in the atmosphere.
@@ -2068,13 +2090,13 @@ And I understand that when they burn these carcasses, they do burn the carcasses
 Well, they do, but I think at very low concentrations. Again, a prion isn't something that multiplies in a way a virus does. It doesn't get in you and then start multiplying like crazy. You have to ingest large quantities of them. So I think airborne isn't the problem. The problem is when you eat meat that has huge concentrations of these prions.
 
 [02:52:14] Art Bell:  
-Yes,
+Yes.
 
 [02:52:14] Peter D. Ward:  
 And that's when you get it.
 
 [02:52:16] Art Bell:  
-Well, I kind of worried earlier tonight with the news from Europe. I got this front page from the Mount Airy News in North Carolina, and they're talking about their plan to isolate farms and people, and kill every cloven hoofed animal within two mile radius of any breakout, and they're getting this all set now for North Carolina. That was on the front page of their news there, and it's just discomforting. What a pleasure it has been to have you on the program tonight, Professor. We'll obviously have to do it again. You held up incredibly well through all of this. I thought you'd be dimming out like an hour and a half ago, but somehow you there you are.
+Well, I kind of worried earlier tonight with the news from Europe. I got this front page from the Mount Airy News in North Carolina, and they're talking about their plan to isolate farms and people, and kill every cloven hoofed animal within two mile radius of any breakout, and they're getting this all set now for North Carolina. That was on the front page of their news there, and it's just discomforting. What a pleasure it has been to have you on the program tonight, Professor. We'll obviously have to do it again. You held up incredibly well through all of this. I thought you'd be dimming out like an hour and a half ago, but somehow you- there you are.
 
 [02:52:59] Peter D. Ward:  
 Well, thank you for the opportunity. Let's do it again, Art.
@@ -2089,13 +2111,13 @@ You know where to get hold of it?
 Yeah, I do. In the meantime, your book is available on `amazon.com`. How about bookstores?
 
 [02:53:14] Peter D. Ward:  
-Yes, it's in bookstores too. Again, science. The science sections in bookstores are pretty minimal, but most bookstores will have it.
+Yes, it's in bookstores too. Again, science- the science sections in bookstores are pretty minimal, but most bookstores will have it.
 
 [02:53:21] Art Bell:  
 Indeed. All right, Professor. Thank you, my friend, and good night.
 
 [02:53:25] Peter D. Ward:  
-Good. Thank you.
+Good. Thank you, Art.
 
 [02:53:25] Art Bell:  
-Until next time. His book is Rivers in Time, and you can get it. You can go get it at `amazon.com`. After hearing the professor tonight, I cannot imagine that you would not want to read this book and others. And of course, when you go to Amazon, it will list the others that he has written. But Rivers in Time. Now that's a book title. Anyway, this river has got to float away right now. We'll do this again tomorrow night. And by the way, tomorrow night, we're going to all take a trip to hell and back. I'm Art Bell.
+Until next time. His book is *Rivers in Time*, and you can get it. You can go get it at `amazon.com`. After hearing the professor tonight, I cannot imagine that you would not want to read this book and others. And of course, when you go to Amazon, it will list the others that he has written. But *Rivers in Time*. Now that's a book title. Anyway, this river has got to float away right now. We'll do this again tomorrow night. And by the way, tomorrow night, we're going to all take a trip to hell and back. I'm Art Bell.
