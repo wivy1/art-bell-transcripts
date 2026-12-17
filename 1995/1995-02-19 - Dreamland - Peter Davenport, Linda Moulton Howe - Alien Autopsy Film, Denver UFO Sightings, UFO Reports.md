@@ -457,7 +457,10 @@ Good enough.
 Stay right there, and thank you very much. My guest.
 
 [00:31:44] Ross Mitchell:  
-This is Talk 102, WTAZ, Morton-Peoria. You're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+This is Talk 102, WTAZ, Morton-Peoria.
+
+[00:32:30] Ross Mitchell:  
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:32:55] Art Bell:  
 It's Sunday evening. That means Dreamland. My guest is Peter Davenport from the National UFO Reporting Center, located in Seattle, Washington, and we're going to get phone calls here shortly. We've got a lot going on. He's got a number of other reports he would like to get to you, and there's a lot to go on Dreamland. So stay right where you are. Davenport, Peter, are you there?
