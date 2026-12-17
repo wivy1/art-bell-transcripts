@@ -1202,7 +1202,7 @@ Well, I'm not. I probably like to let that go because I don't have a good sense 
 Yeah, I would too. West of the Rockies, you're on the air with Russell Targ. Hello.
 
 [02:29:26] Caller 10 (Richard):  
-Do the wild thing at seven seven five seven two seven one two nine five.
+Do the wild thing at 775-727-1295.
 
 [02:29:32] Art Bell:  
 We don't allow last names on the show, so I'm going to bleep that out, and we're going to start fresh. Your name is Richard, right?

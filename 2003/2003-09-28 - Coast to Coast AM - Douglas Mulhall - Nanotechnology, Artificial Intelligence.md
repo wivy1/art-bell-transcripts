@@ -1555,7 +1555,7 @@ Man and machine. That you may already have a backup attached to your brain that 
 We'll be right back.
 
 [02:28:53] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at one seven seven five seven two seven twelve ninety-five, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:29:33] Art Bell:  
 Douglas Mulhall is-he's actually telling you exactly the ride you're on. It's quite a ride, and I don't even know about the ending. Do you imagine as this technology develops, what would be the end? There literally would be no end. So maybe for us, see, I look at the glass the other way-not exactly the way Douglas does-but I see the certainly the positive aspects of this technology, but where does it end? I don't think we've drawn that one yet. We'll be right back. The end of anything is always interesting to contemplate, but the end of nanotechnological applications-you just really can't see it at all today, can you, Douglas?

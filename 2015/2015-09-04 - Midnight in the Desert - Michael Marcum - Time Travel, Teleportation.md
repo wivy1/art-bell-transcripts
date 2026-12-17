@@ -1491,7 +1491,7 @@ Well, that really does make sense to me because somebody surely would have stopp
 I don't know if they would have or not. I mean, technically, it'd be kind of hard to prove it was a suicide attempt. I mean, and when it exactly wasn't.
 
 [01:41:19] Art Bell:  
-They they they might have looked at that equipment and figured out it was going to be a suicide, whether no matter what. Hold on one sec, Mike. All right, so phone lines are open, folks. Here it is. Finally, they're open. You can ask questions if you would like, and I'm sure you have questions. This is a man who's traveled in time. Area code nine five two two two five five two seven eight. Put a one in front of that. 1-952-225-5278. If you're calling on Skype, MITD five one, or outside North America, MITD five five. They probably would have. I think Madman figured Madman figured you you were going to do yourself in, and they you know somebody would have stopped you, I'm sure.
+They they they might have looked at that equipment and figured out it was going to be a suicide, whether no matter what. Hold on one sec, Mike. All right, so phone lines are open, folks. Here it is. Finally, they're open. You can ask questions if you would like, and I'm sure you have questions. This is a man who's traveled in time. Area code 952-225-5278. Put a one in front of that. 1-952-225-5278. If you're calling on Skype, MITD five one, or outside North America, MITD five five. They probably would have. I think Madman figured Madman figured you you were going to do yourself in, and they you know somebody would have stopped you, I'm sure.
 
 [01:42:06] Michael Marcum:  
 Well, nobody did.
