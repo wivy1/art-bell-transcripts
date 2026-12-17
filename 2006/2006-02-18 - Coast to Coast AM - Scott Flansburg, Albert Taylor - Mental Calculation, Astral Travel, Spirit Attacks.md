@@ -56,7 +56,7 @@ Yeah, he puts up with me. He calls himself the anti math guy, and I'm the math g
 I'm glad all this works for you.
 
 [00:04:24] Scott Flansburg:  
-Yeah,
+Yeah.
 
 [00:04:25] Art Bell:  
 I'm glad. But I don't think I buy the fact that you can essentially help anybody to do this. I really don't think that. I think you're a savant.
@@ -68,7 +68,7 @@ Thank you. I appreciate the opportunity to show you that I can teach you or anyb
 You're welcome to try.
 
 [00:04:50] Scott Flansburg:  
-Okay, if I'm a human calculator, and when I'm speaking to you as a human, I'm using the English language, and I have to use the twenty-six letters of the alphabet, A through Z. And when I'm speaking to you as a calculator, I'm using the ten digits, zero through nine. And if you had a calculator, if you turned it on, the first thing that shows up is a zero. And a calculator is wired to start at zero, and that's what allows it to do what it does. And the human mind is wired to start thinking about numbers at one. We all count our fingers: one, two, three, four, five, six, seven, eight, nine, ten.
+Okay, if I'm a human calculator, and when I'm speaking to you as a human, I'm using the English language, and I have to use the 26 letters of the alphabet, A through Z. And when I'm speaking to you as a calculator, I'm using the ten digits, zero through nine. And if you had a calculator, if you turned it on, the first thing that shows up is a zero. And a calculator is wired to start at zero, and that's what allows it to do what it does. And the human mind is wired to start thinking about numbers at one. We all count our fingers: one, two, three, four, five, six, seven, eight, nine, ten.
 
 [00:05:26] Art Bell:  
 Yeah.
@@ -83,13 +83,13 @@ But Scott, I've seen what you've done. Come on now, not everybody's going to be 
 I'll show you the one thing, Art, that I do that I can't explain, and that's my Guinness World Record, where I can just count by any number you say. So you know we don't need a calculator. I promise you, I've just this is just natural. It happens so fast, my mouth actually slows me down.
 
 [00:07:12] Art Bell:  
-I know
+I know.
 
 [00:07:13] Scott Flansburg:  
-Going so fast. Just throw out a two digit number, and I'm just going to start counting by it.
+Going so fast. Just throw out a two-digit number, and I'm just going to start counting by it.
 
 [00:07:17] Art Bell:  
-61,
+61.
 
 [00:07:18] Scott Flansburg:  
 122, 183, 244, 305, 366, 427, 488, 549, 610, 671, 732, 793, 854, 915, 976, 1037, 1098, 1159, 1220, 1281.
@@ -104,13 +104,13 @@ Yeah, exactly.
 So, all right. See, I don't care how much the epiphany says nine. The average person is not going to be able to do that. Now, obviously, there's something different about your brain. So, my first question is, have they taken you in for I don't know MRIs, CAT scans, whatever might look at your brain and try and figure out what's cattywampus?
 
 [00:08:01] Scott Flansburg:  
-Yeah, Discovery Channel has a show called More Than Human, and they took me to the UCLA Neurobiological Research Center and hooked my brain up to a computer and all the little fuzzies coming out of it attached on. And hey, he had me do my world record, and the only problem was is that my mouth was moving and it was actually messing up the readings because of the other the side movement. So he said, "Okay, Scott, this time I'm going to pick a number and say it out loud, and I just want you to count by it, but just do it in your head, don't say it out loud." And he said a number, and it just lit up, and it showed that my entire brain just gets so focused, it's like a laser. As soon as you said sixty-one, I can just see a path of sixty-one through the number line, sixty-one
+Yeah, Discovery Channel has a show called More Than Human, and they took me to the UCLA Neurobiological Research Center and hooked my brain up to a computer and all the little fuzzies coming out of it attached on. And hey, he had me do my world record, and the only problem was is that my mouth was moving and it was actually messing up the readings because of the other - the side movement. So he said, "Okay, Scott, this time I'm going to pick a number and say it out loud, and I just want you to count by it, but just do it in your head, don't say it out loud." And he said a number, and it just lit up, and it showed that my entire brain just gets so focused, it's like a laser. As soon as you said 61, I can just see a path of 61 through the number line.
 
 [00:08:46] Art Bell:  
-Right on down the line,
+61 right on down the line.
 
 [00:08:47] Scott Flansburg:  
-Right? Like I'm already twenty, thirty deep. I mean, yeah,
+Right? Like I'm already 20, 30 deep. I mean, yeah -
 
 [00:08:49] Art Bell:  
 I was going to ask, you see it far further down the line than you can say it.
@@ -119,10 +119,10 @@ I was going to ask, you see it far further down the line than you can say it.
 Well put, Art. That's you're the word guy, I'm the numbers guy. You just said it better than I ever have.
 
 [00:09:00] Art Bell:  
-That's amazing! That so, there is something. Let's go back now. They did what an MRI?
+That's amazing! That so, there is something. Let's go back now. They did what, an MRI?
 
 [00:09:08] Scott Flansburg:  
-No, it was more of just to test where the activity of my brain was,
+No, it was more of just to test where the activity of my brain was.
 
 [00:09:12] Art Bell:  
 And showed that all the synapses lit up like light bulbs or what?
@@ -134,16 +134,16 @@ Yeah, it was pretty freaky. I never really had anything done like that before. E
 All right. Well, you know, that's my next question. Take me back to your youth. When did you or other people around you begin to figure out that you were a little different?
 
 [00:09:45] Scott Flansburg:  
-I remember very clearly, actually, that it was in fourth grade, and I was sitting in the back of the room, talking to my buddy about baseball. And the teacher had just shown us how to carry when you have to add up a column of numbers. You have to carry to the tens and such. And I wasn't listening. I was talking about baseball, and she saw that I wasn't listening, so she picked me to come up to the board and do the first example. And I walked up there in total fear. And for some reason, my I just did it backwards. I said, "Well, there's ten and ten more is twenty, and ten more is thirty. Plus two is thirty-two. Plus two is thirty-four. Plus two is thirty-six." So I just said the answer out loud, thirty-six. And she said, "Well, how did you do that?" And then I did another one with a carry, and she's like, "How are you doing that so fast?" And I said, "Well, it's real easy. You just go like this," and it just made sense to me.
+I remember very clearly, actually, that it was in fourth grade, and I was sitting in the back of the room, talking to my buddy about baseball. And the teacher had just shown us how to carry when you have to add up a column of numbers. You have to carry to the tens and such. And I wasn't listening. I was talking about baseball, and she saw that I wasn't listening, so she picked me to come up to the board and do the first example. And I walked up there in total fear. And for some reason, my - I just did it backwards. I said, "Well, there's 10 and 10 more is 20, and 10 more is 30. Plus 2 is 32. Plus 2 is 34. Plus 2 is 36." So I just said the answer out loud, 36. And she said, "Well, how did you do that?" And then I did another one with a carry, and she's like, "How are you doing that so fast?" And I said, "Well, it's real easy. You just go like this," and it just made sense to me.
 
 [00:10:36] Art Bell:  
-And this was in the fourth grade,
+And this was in the fourth grade?
 
 [00:10:38] Scott Flansburg:  
-Nine years old,
+Nine years old.
 
 [00:10:39] Art Bell:  
-Nine years old,
+Nine years old.
 
 [00:10:41] Scott Flansburg:  
 And it just made sense.
@@ -164,7 +164,7 @@ And then my parents took me to the grocery store. We have a lot of kids, no mone
 Scott, do you make your living as the human calculator?
 
 [00:11:37] Scott Flansburg:  
-Yeah, I was. I got. I didn't make it through school. I never graduated. It didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So
+Yeah, I was. I got. I didn't make it through school. I never graduated. It didn't work out my senior year. I had a little personality conflict with my English teacher, and he failed me by one point on my last credit of my last day. So -
 
 [00:11:51] Art Bell:  
 Figures.
@@ -206,7 +206,7 @@ Exactly, and the same. That's how we see everything. All those everything around
 Have you ever tried to block it? In other words, I would think that with the way you are, numbers would be in some ways a burden because you'd be seeing them constantly, doing math constantly. I remember learning the Morse code. It was when I was a youngster, thirteen years old, and I. But still, to this very day, I tap out the Morse code when I see billboards and signs. And so, what about you?
 
 [00:15:25] Scott Flansburg:  
-Yeah,
+Yeah.
 
 [00:15:25] Art Bell:  
 Yeah, I knew it. I knew it. I knew it. I knew it.
@@ -272,13 +272,13 @@ And Art, I sat down at many a blackjack table and handed them all my money that 
 Well, nevertheless, maybe you can answer this: counting the cards. If you can count them as well as you no doubt can, how much of an advantage does that give you in percentage points?
 
 [00:18:37] Scott Flansburg:  
-One percent on the last few hands. If you're at a six shoe deck.
+1% on the last few hands, if you're at a six shoe deck.
 
 [00:18:42] Art Bell:  
 All right. Listen. Hold it.
 
 [00:18:43] Scott Flansburg:  
-Six deck shoe.
+Six-deck shoe.
 
 [00:18:44] Art Bell:  
 Got it. Hold it right there. Human mind is way more than we know it is. The human mind is capable of things that, well, produce wonderment in the average person. Certainly in me, absolute wonderment. And so when we talk about the minds being capable of so many things that to us seem, I don't know, magical, just impossible, we ascribe things to mass human consciousness and all the rest of it. Think of it, folks. Scott can do this now. Okay, he's a savant of sorts, no question about it. But that means the brain can do it. So the brain is capable of so much more, so much more that to us, as we look at it and listen to people like Scott, then baby, it's magic. So Scott, as I mentioned on this program, we deal all the time with things that the human mind can do that seem to be to the audience, to me, like magic. I mean, really, truly, like magic, like leaving your body with nothing more than your brain and appearing elsewhere. I'll talk to Albert Taylor about that in the next hour, or any number of other this whole new mass consciousness thing that's going on. In fact, I may want you to comment for me on that a little bit. Do you have any thoughts on consciousness itself, what real what it really is, Scott, and whether the human mind has the ability to, with many other minds, essentially move mountains?
@@ -302,7 +302,7 @@ Yes, and I can calculate any date like that in less than a second, and that isn'
 Actually, I was born on Sunday, Father's Day.
 
 [00:21:26] Scott Flansburg:  
-Yes, that's right. Thank you. And it happens, you know, the calendar's pretty messed up, but it repeats every twenty-eight years. So if you like the way your birthday was, the year you were born, every twenty-eight years it will repeat itself.
+Yes, that's right. Thank you. And it happens, you know, the calendar's pretty messed up, but it repeats every 28 years. So if you like the way your birthday was, the year you were born, every 28 years it will repeat itself.
 
 [00:21:40] Art Bell:  
 Do you have any thoughts on the Mayan calendar, which seems to abruptly end in 2012?
@@ -356,10 +356,10 @@ Well, I don't do miracles, Art, but I really feel like I can help people with ba
 So this is more of a avocation, and you wouldn't want it to be a vocation. You wouldn't want to be, oh, I don't know, an accountant or something.
 
 [00:25:01] Scott Flansburg:  
-Exactly. Yeah. Like it's that's the farthest thing from my mind. I've never been to college. I've never studied the higher math. I've always stuck with realistic stuff. And you know, it's really interesting, Art, that we live around numbers and numbers and time are everything around us, and we still think about time and numbers like the Romans did two thousand years ago. If you'd have met me two thousand years ago and interviewed me as a human calculator, you wouldn't say twenty-four times twelve. You would say XXIV times XII.
+Exactly. Yeah. Like it's - that's the farthest thing from my mind. I've never been to college. I've never studied the higher math. I've always stuck with realistic stuff. And you know, it's really interesting, Art, that we live around numbers and numbers and time are everything around us, and we still think about time and numbers like the Romans did 2,000 years ago. If you'd have met me 2,000 years ago and interviewed me as a human calculator, you wouldn't say 24 times 12. You would say XXIV times XII.
 
 [00:25:31] Art Bell:  
-Two thousand years ago, buddy, we'd have burned you.
+2,000 years ago, buddy, we'd have burned you.
 
 [00:25:34] Scott Flansburg:  
 Listen, maybe you too.
@@ -386,7 +386,7 @@ Yeah, my book is Math Magic, and also Math Magic for Kids, and it's a national b
 You know, theoretical physicists, Scott, are looking for this formula that may be no longer than your thumb. They say, or it may be that represents the theory of everything. You know, Einstein was chasing it, and modern physicists are chasing it. Is there anything that you can tell me as you look down long lines of numbers that that amounts to a real revelation for everybody?
 
 [00:28:15] Scott Flansburg:  
-Yes. Two. I'll tell you two of them that I've come up with, Art, that I thought were fascinating, interesting. Anyway, for me as a numbers guy, is the Roman numerals are one, five, ten, fifty, a hundred, and five hundred, and that's what they had to speak with. And if you add those up, it adds up to 666, and that's the number that the Bible has made famous in Revelation.
+Yes. Two. I'll tell you two of them that I've come up with, Art, that I thought were fascinating, interesting. Anyway, for me as a numbers guy, is the Roman numerals are 1, 5, 10, 50, 100, and 500, and that's what they had to speak with. And if you add those up, it adds up to 666, and that's the number that the Bible has made famous in Revelation.
 
 [00:28:36] Art Bell:  
 I know.
@@ -404,7 +404,7 @@ That is, it's and it's a small i equals zero, and I woke up on the anniversary. 
 It might. Scott, here's another one for you. With really, really brilliant people like Einstein and some modern theoretical physicists, they have their most brilliant years very early, and then past a certain point, I don't know, maybe in their twenties or at early thirties at the latest, they begin to go downhill. And so, if they're going to really make a giant discovery, it's going to be in those early years.
 
 [00:30:33] Scott Flansburg:  
-Well, mine was 36. We're my calendar in the nine theory and the matrix. I discovered what's called the math matrix, and people can see that the site that you have is connected to, and it's a grid that goes zero through ninety nine, and I woke up with that one night, and that's going to be in every classroom in the country within the next year. It's called the Math Matrix, and it's just a grid that zero through ninety nine, and it reveals nine patterns in numbers that nobody ever noticed. And I introduced it at the National Math Convention, Art, where there were five hundred math teachers that teach teachers math and write curriculum standards, and I showed them that every number in the universe goes down to nine. And I turned around and I said, "How many of you knew that before you walked in the room today?" And not one teacher raised their hand, and so that just blew my mind. And then I was the keynote speaker in Amsterdam at the National Math Convention there, and I went to the World Mental Math Championships in Germany last year and met the top seventeen human calculators in the world. It was the funnest four days of my life. It was amazing to talk to guys that think like I do. And yeah,
+Well, mine was 36, where my calendar and the nine theory and the matrix. I discovered what's called the math matrix, and people can see that. The site that you have is connected to, and it's a grid that goes 0 through 99, and I woke up with that one night, and that's going to be in every classroom in the country within the next year. It's called the Math Matrix, and it's just a grid that 0 through 99, and it reveals nine patterns in numbers that nobody ever noticed. And I introduced it at the National Math Convention, Art, where there were 500 math teachers that teach teachers math and write curriculum standards, and I showed them that every number in the universe goes down to nine. And I turned around and I said, "How many of you knew that before you walked in the room today?" And not one teacher raised their hand, and so that just blew my mind. And then I was the keynote speaker in Amsterdam at the National Math Convention there, and I went to the World Mental Math Championships in Germany last year and met the top seventeen human calculators in the world. It was the funnest four days of my life. It was amazing to talk to guys that think like I do. And yeah.
 
 [00:31:37] Art Bell:  
 What was that like? I mean, you meet another person who can do. And by the way, was it all guys?
@@ -416,13 +416,13 @@ No, great question. One girl. She was from Germany and was held in Germany. And 
 There's just one girl.
 
 [00:31:56] Scott Flansburg:  
-One girl from Germany, and she was amazing. She did. She went for the overall. There were six contests. I just set my world record for my counting skills at 36, and nobody could beat that. I met the multiplication king, the guy from Germany who can multiply two eight-digit numbers together in less than thirty seconds, which is no big deal to most people, but it's mind-boggling because I, you know, I was there, knew what he was doing, and we. The other thing we had was a human calendar contest. There was about a half dozen of us that could all calculate the days of the week instantly, and so they have six people lined up, and a judge yell out a date, and six people yell the date, and the girl was part of that too. It was just fascinating, and we learned so much about each other about how we see numbers and why we think the way we do. And I introduced the nine thing to everybody from every country, and they all took it back with them, and none of them have sent me anything to show me documentation that it existed there before.
+One girl from Germany, and she was amazing. She did. She went for the overall. There were six contests. I just set my world record for my counting skills at 36, and nobody could beat that. I met the multiplication king, the guy from Germany who can multiply two eight-digit numbers together in less than 30 seconds, which is no big deal to most people, but it's mind-boggling because I, you know, I was there, knew what he was doing, and we. The other thing we had was a human calendar contest. There was about a half dozen of us that could all calculate the days of the week instantly, and so they have six people lined up, and a judge yell out a date, and six people yell the date, and the girl was part of that too. It was just fascinating, and we learned so much about each other about how we see numbers and why we think the way we do. And I introduced the nine thing to everybody from every country, and they all took it back with them, and none of them have sent me anything to show me documentation that it existed there before.
 
 [00:32:50] Art Bell:  
 Huh?
 
 [00:32:50] Scott Flansburg:  
-So I can't explain it, but I feel like I have an opportunity to really help people see numbers in a clear way, and all these guys sat down. We went through all this stuff together, and now they're helping me disseminate that around the world. So I don't know if it's going to make all the difference in the world, Art, but I can tell you when I leave a school visiting kids, and I see thirty kids or three hundred kids get excited about math and be able to add a small column of numbers in their head and look at numbers in a fun way and not be afraid. I really feel like that's going to open up doors that we cannot comprehend or calculate. Because which one of those kids is going to be awoken or inspired to maybe cure cancer? You know, it's incalculable. So it's a blast to go in there every day and see these kids get their the light bulb go off in their brain.
+So I can't explain it, but I feel like I have an opportunity to really help people see numbers in a clear way, and all these guys sat down. We went through all this stuff together, and now they're helping me disseminate that around the world. So I don't know if it's going to make all the difference in the world, Art, but I can tell you when I leave a school visiting kids, and I see 30 kids or 300 kids get excited about math and be able to add a small column of numbers in their head and look at numbers in a fun way and not be afraid. I really feel like that's going to open up doors that we cannot comprehend or calculate. Because which one of those kids is going to be awoken or inspired to maybe cure cancer? You know, it's incalculable. So it's a blast to go in there every day and see these kids get their - the light bulb go off in their brain.
 
 [00:33:36] Art Bell:  
 Yes.
@@ -434,7 +434,7 @@ One more thing.
 When you do pass on, are you leaving special permission to you know have your brain you know sliced and diced and examined?
 
 [00:33:45] Scott Flansburg:  
-I guess I ought to consider that, Art. Any- I'm open to suggestions. I mean, you know, I just like religion. It seems like every. All we think about doing is trying to figure out how to avoid death or overcome it or delay it or make it not exist. You know, and yeah,
+I guess I ought to consider that, Art. Any - I'm open to suggestions. I mean, you know, I just like religion. It seems like every. All we think about doing is trying to figure out how to avoid death or overcome it or delay it or make it not exist. You know, and yeah,
 
 [00:34:01] Art Bell:  
 If only.
@@ -446,7 +446,7 @@ You know, so I don't know what that means, but I feel like when you ask me to do
 Is it a? Would you describe it as a trance state? In other words, does everything else around you blur and go away?
 
 [00:34:23] Scott Flansburg:  
-Sometimes, but I can also, you know, I was in a golf tournament and a kid asked me to count by some number, and I teed up my ball and hit an eight iron within a foot of the hole the entire time, counting by a number. So, I was learning at the same time. I didn't know if I could do it or not, but it worked out. So,
+Sometimes, but I can also, you know, I was in a golf tournament and a kid asked me to count by some number, and I teed up my ball and hit an eight iron within a foot of the hole the entire time, counting by a number. So, I was learning at the same time. I didn't know if I could do it or not, but it worked out. So -
 
 [00:34:44] Art Bell:  
 Well, that almost sounds like it's something that you can do with just part of your brain-a kind of a multitasking deal, where you can do that and concentrate on something else at the same time. Would that be accurate?
@@ -458,7 +458,7 @@ Absolutely accurate. And I didn't really know that about myself until recently.
 That is fascinating.
 
 [00:35:03] Scott Flansburg:  
-Yeah, I always went into a zone. Or I mean, you know, especially when you're performing at events like that. You know, you're doing world records and stuff, and you're calculating. There's not one digit that can be wrong. You know, I mean,
+Yeah, I always went into a zone. Or I mean, you know, especially when you're performing at events like that. You know, you're doing world records and stuff, and you're calculating. There's not one digit that can be wrong. You know, I mean -
 
 [00:35:15] Art Bell:  
 Okay. So, would you describe what you do as you have to concentrate, or in fact, you can be, as we just mentioned, sort of doing something else and thinking about something else, or concentrating on hitting a ball and do every bit as good a job?
@@ -470,10 +470,10 @@ Yes, and I actually seem like I go faster because I believe the key is relaxatio
 Gotcha. All right. Time is short, so again, if you were to send somebody to a website or recommend your book or whatever you want to do.
 
 [00:36:13] Scott Flansburg:  
-Thanks, Art. `Thehumancalendar.com` is you know this year is the first year that my calendar lines up with the Gregorian calendar. My zero day has to be a Sunday, and 2006 is the first time. The next one is 2012. Interestingly enough, and people can download it for free. And then my books are available at `humancalculator.com`, and they can order those DVDs and workbooks for free as well.
+Thanks, Art. `thehumancalendar.com` is you know this year is the first year that my calendar lines up with the Gregorian calendar. My zero day has to be a Sunday, and 2006 is the first time. The next one is 2012. Interestingly enough, and people can download it for free. And then my books are available at `humancalculator.com`, and they can order those DVDs and workbooks for free as well.
 
 [00:36:37] Art Bell:  
-All right,
+All right.
 
 [00:36:38] Scott Flansburg:  
 And that's all I got.
@@ -488,7 +488,7 @@ I'd be honored, Art, because I wanted you to be the first guy to hear the word T
 Yeah, that's right. I heard about that. All right, we'll cover that in the next program. New poker game. All right, Bud. Thank you.
 
 [00:37:04] Scott Flansburg:  
-Pleasure, Art,
+Pleasure, Art.
 
 [00:37:05] Art Bell:  
 And good night. Al quit his NASA job to write and promote what became the number one LA Times best-selling book. It's called Soul Traveler. Al was a crew chief for the ultra-secret U-2 planes earlier in his career. Was part of the stealth program, and was just recently one of the engineers responsible for some of the design of the U.S. Space Station. So again, the very last person in the world you would expect to be doing what he's doing. It just simply doesn't make sense. Kind of like the human calculator, but it is coming up in a moment. Well, it's been a long time, so we're going to retread some ground with Albert Taylor. Albert, welcome to the program.
@@ -521,7 +521,7 @@ I'm listening.
 Back in 1996, when I did quit my job on the space station, I decided to start my own publishing company, and the first product was, of course, my self-published version of Soul Traveler. Well, shortly after that, I got some really bad news from my distributor who went bankrupt with about $100,000 of my money, and that was all my money I needed to pay bills and really support myself. A couple months after that, I was literally sitting on the edge of my bed at two o'clock in the morning, with an eviction notice in my hand, with a repo man. The repo man was looking for my car, and all my utilities in my house were going to be cut off in about a week.
 
 [00:39:14] Art Bell:  
-Brother,
+Brother.
 
 [00:39:14] Albert Taylor:  
 But because of my spiritual experiences I've had, I said a prayer. I said, you know, I really thought you wanted me to do this, and if you really do want me to do this, I need a miracle. I went to bed and I woke up the next morning, and I decided to check my email account, which on AOL. And after sifting through, there was an email in there from a gentleman, said his name was Art Bell, and he said, "Please call me." And I opened up the email and there was a number in there. And I called, and on the end of the phone was this raspy voice.
@@ -539,7 +539,7 @@ That's right.
 And the phone lines lit up.
 
 [00:40:00] Art Bell:  
-Yeah, well, there was a reason why I wrote to you. Obviously. I mean, it had started to come up on the program again and again and again. I had callers who were making claims, and I had had an experience myself that I'm sure you recall. So
+Yeah, well, there was a reason why I wrote to you. Obviously. I mean, it had started to come up on the program again and again and again. I had callers who were making claims, and I had had an experience myself that I'm sure you recall. So -
 
 [00:40:16] Albert Taylor:  
 Yeah, your Paris experience.
@@ -557,7 +557,7 @@ Well, some sort of cosmic, whatever, I guess. I'm glad to have helped. I'm glad 
 Definitely did that.
 
 [00:40:49] Art Bell:  
-Yeah,
+Yeah.
 
 [00:40:50] Albert Taylor:  
 It was a wild ride, and it has been ever since.
@@ -602,10 +602,10 @@ Yeah, it seems to be independent of the physical body, and you don't lose your h
 Right. You know, you come from this hard science background, really a hard science background, and so totally does not make sense,
 
 [00:42:53] Albert Taylor:  
-Right,
+Right.
 
 [00:42:53] Art Bell:  
-For you to be doing this kind of work now,
+For you to be doing this kind of work now.
 
 [00:42:56] Albert Taylor:  
 Right?
@@ -626,7 +626,7 @@ Yes. So it wasn't an easy thing to do, and the last thing I wanted to do, since 
 So listen, the first person you sat down with and started telling that you know you can leave your body mentally, you can travel, and I can prove it to you, your secret clearance would have been.
 
 [00:44:08] Albert Taylor:  
-Yeah, pretty much. Yeah,
+Yeah, pretty much. Yeah.
 
 [00:44:09] Art Bell:  
 Shredded.
@@ -641,7 +641,7 @@ Gone in the wind. Sure.
 Yeah, they would have thought I had some kind of mental problem that would have opened me to the - they would have been worried about me being blackmailed and revealing secrets and a host of other things that would have probably jeopardized that. And I - and believe me, coming out with this was not an easy thing. I really labored over it emotionally for two months before the book hit, and I finally made up my mind. I talked to a gentleman and he said, it sounds like it's more of a responsibility that you have to put this information out rather than desire.
 
 [00:44:41] Art Bell:  
-Albert, back away from the phone a little bit. You're-
+Albert, back away from the phone a little bit. You're -
 
 [00:44:43] Albert Taylor:  
 I'm sorry.
@@ -653,7 +653,7 @@ You're crackling.
 Yeah.
 
 [00:44:44] Art Bell:  
-I usually have the opposite problem. Anyway, back away a little. So did you then figure, all right, look, I've written the book, it's coming out, I might as well quit I might as well just leave the job, otherwise I'm doomed?
+I usually have the opposite problem. Anyway, back away a little bit. So did you then figure, all right, look, I've written the book, it's coming out, I might as well quit I might as well just leave the job, otherwise I'm doomed?
 
 [00:45:00] Albert Taylor:  
 Well, they told me I had to go to Johnson Space Center for about four months to finish up some work, and at the same time, my book was going to be released. So I had to make the decision on whether I was going to stay and promote the book and everything that I've been doing, or whether to go on and continue to do my job and let the book fall by the wayside. And I finally made my decision that I was going to leave, and they were kind enough to keep me from quitting. They said, "Well, we'll just go ahead and lay you off, so that way you can collect unemployment."
@@ -665,7 +665,7 @@ I see.
 And that was nice, and that's what I did: is I let them lay me off, and I tell you, Art, it was probably the scariest thing I've ever done in my life because in aerospace, you know, there every Friday, whether you do work or not, you pull a little handle and the check pops out. You really don't have to worry about it. And now all of a sudden, I really didn't know if the book was going to sell. I'd never written anything before like that, only technical manuals. So it probably was the scariest thing I've ever done in my life.
 
 [00:46:00] Art Bell:  
-All right. Again, going back to why I sent you that email, I started getting all these calls about people having various states of paralysis. People who would call up and say things like, you know, I felt like I was falling down through my bed, and or rising up above my body, and it scared the you know what out of me, and I snapped awake. So after a number of those calls, I truly began to want to know what's going on. It was obvious. The number of emails I was getting. This was a real
+All right. Again, going back to why I sent you that email, I started getting all these calls about people having various states of paralysis. People who would call up and say things like, you know, I felt like I was falling down through my bed, and or rising up above my body, and it scared the you know what out of me, and I snapped awake. So after a number of those calls, I truly began to want to know what's going on. It was obvious. The number of emails I was getting. This was a real -
 
 [00:46:34] Albert Taylor:  
 Phenomena.
@@ -686,10 +686,10 @@ Right.
 And so I guess it's worth explaining to some people who are tuning in tonight and saying, "What the hell are they talking about? Traveling outside of your body."
 
 [00:46:46] Albert Taylor:  
-Right. There's always someone coming up who hasn't heard this. And
+Right. There's always someone coming up who hasn't heard this. And -
 
 [00:46:50] Art Bell:  
-Well, of course,
+Well, of course.
 
 [00:46:51] Albert Taylor:  
 My story begins when I was five years old, and I would wake up in the middle of the night, paralyzed, and not knowing what it is. I could see and hear, but I was incapable of moving my physical body, and it was very terrifying. And on top of that, I would often see a transparent shape, a humanoid shape, sitting on the edge of my bed, calling my name.
@@ -707,7 +707,7 @@ You're a devil's child. Leave my presence. Yes.
 Well, needless to say, I go back to bed, terrified, staring at the ceiling, covering myself up with the blankets, you know, and stay up all night long because of this phenomenon, and that was the explanation of it. They'd call it the witches are riding you or the haunts, and that's something that my family's from the South in New Orleans, that was pretty much the accepted norm for this phenomenon.
 
 [00:48:04] Art Bell:  
-All right, prove it to me. In other words, give me-you've done it in the past. We'll let history repeat itself, Albert. Give me the-if I were to ask you for the best proof that you've got that OBEs are real, and when I say proof, I mean external confirmation by somebody or whatever. The best cases you can give me that prove that this is true. What would you say?
+All right, prove it to me. In other words, give me - you've done it in the past. We'll let history repeat itself, Albert. Give me the - if I were to ask you for the best proof that you've got that OBEs are real, and when I say proof, I mean external confirmation by somebody or whatever. The best cases you can give me that prove that this is true. What would you say?
 
 [00:48:31] Albert Taylor:  
 Well, you know, and that was important to me to prove because without these two experiences that I think were extremely important, I would have thought, well, maybe it's just a lucid dream. Well, one time I was attending this class at the local college out here in Southern California, and the class was being taught by a doctor who had had a near-death experience. And during the middle of the class, she said, "Has anybody ever felt paralyzed?" And outside of my family, no one had ever asked me that. So I immediately raised my hand, and she said, "I think." And she was the first person that said this to me. "I think you're on the verge, or you've been having out-of-body experiences." And I had to admit, I laughed at her because I thought that was the most ridiculous thing I'd ever heard. And she said, "You can't tell me what you don't know." And I said, "Well, it happens to me almost three times a night sometimes." She said, "The next time it happens, I want you to think about seeing me and come to see me." And I thought, "Okay, it probably happened tonight. I'll try that." So of course, that night, I found myself paralyzed. I found myself floating up out of my body. I could see the room, and I thought about it. Thought, okay, I want to see the doctor. And the strangest thing happened is, all of a sudden, I felt two hands grab me and kind of push me toward the window. The next thing I knew, I was flying like I had done so many times before, but never from consciousness all the way to this experience. I traveled faster than I had ever traveled in my memory. I could go higher and faster than I'd ever done. Then finally, I was being drawn to this house that I'd never been to. I kind of entered through the ceiling and literally saw all the wiring and insulation in the attic. And then I found myself standing at the foot of this bed, and in the bed appeared to be the woman that I wanted to see, the doctor.
@@ -758,15 +758,15 @@ The second one was - by this time I thought, well, I want - I mentioned to a fri
 Yes.
 
 [00:52:51] Albert Taylor:  
-And she said, " You can leave your body and visit people." I said, " Well, I think I had an experience with this doctor," but she said, " I tell you what, next time come visit me." And I thought, " Okay." So the same sequence of events happened before. I floated out of body. I made my request. I want to see my friend. And the next thing I had these hands grab me the same way, push pull me through the air. I ended up the location I ended up in was this apartment in a dining room, and I looked around, and the first thing I noticed was that in the dining room there was this humongous chandelier. I mean, it was it dwarfed the dining room, and it literally didn't look like it belonged. And I thought, okay, that's a good thing to remember. Then I moved down the hallway, and there was last door on the right. I moved into that bedroom, and the strangest thing is that normally when you have twin beds in a room, the window's in the center, and the twin beds on either side. But this window was in the corner of the room, and I thought, well, that's kind of strange. And I looked out the window, and half of it was blocked by a telephone pole. And then I looked out, and I could see the alleyway below and an apartment building across the way. So I returned exactly the way I did on the night that I saw the doctor. Literally was slammed in my body again, or under the bed, jumped up and wrote all this down.
+And she said, "You can leave your body and visit people." I said, "Well, I think I had an experience with this doctor," but she said, "I tell you what, next time come visit me." And I thought, "Okay." So the same sequence of events happened before. I floated out of body. I made my request. I want to see my friend. And the next thing I had these hands grab me the same way, push pull me through the air. I ended up the location I ended up in was this apartment in a dining room, and I looked around, and the first thing I noticed was that in the dining room there was this humongous chandelier. I mean, it was it dwarfed the dining room, and it literally didn't look like it belonged. And I thought, okay, that's a good thing to remember. Then I moved down the hallway, and there was last door on the right. I moved into that bedroom, and the strangest thing is that normally when you have twin beds in a room, the window's in the center, and the twin beds on either side. But this window was in the corner of the room, and I thought, well, that's kind of strange. And I looked out the window, and half of it was blocked by a telephone pole. And then I looked out, and I could see the alleyway below and an apartment building across the way. So I returned exactly the way I did on the night that I saw the doctor. Literally was slammed in my body again, or under the bed, jumped up and wrote all this down.
 
 Well, when I went to work, I got a chance to see my friend, and I said, you know, I think I had another one of those lucid dream-like experiences. But I said I ended up in this dining room with this humongous chandelier, and she said, you know, I bought that chandelier, I bought this huge chandelier at a swap meet, and it's really too big for my dining room. But I couldn't bear to let it sit in the box and get dusty, so I decided to hang it up. And I thought, well, okay, that's an interesting coincidence. Then I said, you know, I went down to this room, the third one on the right, and I went in, and it had a really odd window in the corner. And she said, before I could even tell her anymore, she said, I don't. She said that's the strangest room in my apartment. I don't know why they put the window in the corner because you can't see out of it very well because half of it is blocked by a telephone pole. And I thought, oh my god,
 
 [00:54:53] Art Bell:  
-Yes,
+Yes.
 
 [00:54:54] Albert Taylor:  
-Oh my god, this is real. And that and I described what I saw outside. It matched her description perfectly. And I wrote this down. And that's when I started leaning into that direction. Now, recently, I had a really interesting experience where I saw a friend of mine. His name is Bill on the astral plane. And I thought to myself, you know, I didn't know Bill could travel out of his physical body because occasionally you do encounter, you know, living beings and people who you know spirits who or souls who've passed away.
+Oh my god, this is real. And that - and I described what I saw outside. It matched her description perfectly. And I wrote this down. And that's when I started leaning into that direction. Now, recently, I had a really interesting experience where I saw a friend of mine. His name is Bill on the astral plane. And I thought to myself, you know, I didn't know Bill could travel out of his physical body because occasionally you do encounter, you know, living beings and people who you know spirits who or souls who've passed away.
 
 [00:55:27] Art Bell:  
 All right, hold it right there. Bill will be the subject when we return. Once again, Albert Taylor, and we were talking about Bill.
@@ -775,10 +775,10 @@ All right, hold it right there. Bill will be the subject when we return. Once ag
 Right, Bill. Well, first of all, Bill was a good friend of mine, and I saw him on the other side. And first thing I said to him because you don't really speak like I'm speaking to you; it's more like a thought form or kind of like mental telepathy or something like that. But you feel it. But it's very natural, and it's not something you have to you know try and do, or that's different from speaking now. But I said, "What are you doing here?" And I didn't know you could do this. And he said, "I passed away, I died." And I was like I was really skeptical and some because sometimes I still challenge my experiences because you have to be very focused in thought because it still it could have some dream material come in there and contaminate your out-of-body experience.
 
 [00:56:32] Art Bell:  
-You know, you're really making a this is a gigantic jump.
+You know, you're really making a big - this is a gigantic jump.
 
 [00:56:35] Albert Taylor:  
-Oh yeah, completely. So after I returned back to my physical body, I hadn't seen Bill in like three months. So I went to he lived in Downey, California. I went to his house and I knocked on the door and his wife Marge answered the door and I said, Hey, how you doing? She said, Long time no see. We haven't seen you in a while. I said, Well, I've been kind of busy, but I came to see Bill. And she said, Al, we haven't been able to get a hold of you. We tried to get hold of you three months ago, but Bill died two months ago of cancer.
+Oh yeah, completely. So after I returned back to my physical body, I hadn't seen Bill in like three months. So I went to - he lived in Downey, California. I went to his house and I knocked on the door and his wife Marge answered the door and I said, Hey, how you doing? She said, Long time no see. We haven't seen you in a while. I said, Well, I've been kind of busy, but I came to see Bill. And she said, Al, we haven't been able to get a hold of you. We tried to get hold of you three months ago, but Bill died two months ago of cancer.
 
 [00:57:02] Art Bell:  
 My God!
@@ -811,16 +811,16 @@ Yes.
 Because it's going everything it does, everything it tries to influence and influence you to do, is definitely 110% going to be in your own best interest.
 
 [00:58:55] Art Bell:  
-Why then doesn't this angel
+Why then doesn't this angel -
 
 [00:59:00] Albert Taylor:  
 Higher self? I don't know what label to call it.
 
 [00:59:05] Art Bell:  
-Guide. Why doesn't this
+Guide. Why doesn't this -
 
 [00:59:07] Albert Taylor:  
-Depends on your belief system?
+Depends on your belief system.
 
 [00:59:07] Art Bell:  
 Why doesn't this guide pull us out just before we're hit by a car, or otherwise stop all these seemingly senseless, horrible tragedies that occur?
@@ -835,7 +835,7 @@ Yeah.
 Let's just say that we've lived a hundred times before, and this is our hundredth life. Well, life and death really doesn't have as much of a meaning if as or permanency as we think it does. If this is just one out of a hundred times that we've lived, really what matters is the life experience that we have and what we've learned that we will take to the next life. So there is a given time period that we all agree to spend here on Earth, and that when that time period is up, then I mean, be it trauma, unfortunately, or just dying in our sleep, that time is over. But we don't cease to exist; our consciousness goes on. And one of the things I think is really one of the most interesting proofs of that is I've been a member of the International Association of Near Death Studies for like 15 years now, and in the near-death experience, one of the things that I think is a clue that we go on is you have a panoramic past life review, which basically you get to feel and see how everyone you've met in your life is affected. Well, if why would we have that panoramic past life review if we're never going to come back and be able to learn from that experience? So I think that's a clue that we come back. And if that is a clue, then you know, what happens to us in this physical life, even though it's dramatic and sad and pulls at our heartstrings in so many different ways. If it's only one of many, then it's not as important as we may think it is.
 
 [01:01:14] Art Bell:  
-Well,
+Well -
 
 [01:01:15] Albert Taylor:  
 The important thing is the lesson.
@@ -844,7 +844,7 @@ The important thing is the lesson.
 These lessons then are all essentially subconscious, because of course none of us recall consciously.
 
 [01:01:25] Albert Taylor:  
-Well, yeah, in a way they are, yes, but they influence us in a lot of ways. Sometimes we do things and we don't know why we want to do things. Sometimes when you can go through a regression, which I've been through through hypnosis, and you draw up all these memories of things that you never knew existed. So I believe that they may be subconscious, but I do believe that there's an aspect of them that is definitely influencing us.
+Well, yeah, in a way they are, yes, but they influence us in a lot of ways. Sometimes we do things and we don't know why we want to do things. Sometimes when you can go through a regression, which I've been through, through hypnosis, and you draw up all these memories of things that you never knew existed. So I believe that they may be subconscious, but I do believe that there's an aspect of them that is definitely influencing us.
 
 [01:01:49] Art Bell:  
 Okay, here's something. So again, your belief system tells you these hands are your guide. Is that correct?
@@ -853,7 +853,7 @@ Okay, here's something. So again, your belief system tells you these hands are y
 Yes, my higher self. The one I prefer.
 
 [01:02:00] Art Bell:  
-Higher self. All right. During an OBE, Albert, are you aware of yourself? I mean, in other words, do you still-
+Your higher self. All right. During an OBE, Albert, are you aware of yourself? I mean, in other words, do you still -
 
 [01:02:10] Albert Taylor:  
 My physical self?
@@ -889,13 +889,13 @@ Well, you definitely don't look your best when you're dead.
 No, no, not or unconscious or drooling or any of those things.
 
 [01:03:23] Art Bell:  
-Yes, that's right. That's right. Okay. Well, so you know this is real, and I suppose after you wrote your book, you probably, if my guess is correct, you were inundated. You were probably buried in emails and letters and correspondence from people because this is going on all around the world,
+Yes, that's right. That's right. Okay. Well, so you know this is real, and I suppose after you wrote your book, you probably, if my guess is correct, you were inundated. You were probably buried in emails and letters and correspondence from people because this is going on all around the world.
 
 [01:03:41] Albert Taylor:  
 Over the world.
 
 [01:03:42] Art Bell:  
-Yeah,
+Yeah.
 
 [01:03:43] Albert Taylor:  
 From Greece, Turkey, New Delhi. I mean, just amazing places.
@@ -907,7 +907,7 @@ Yeah, yeah.
 People and people sharing with me parts of my story, things that I'd already experienced, and then other parts of my story that parts of their story that I hadn't experienced. And I think that one of the most interesting things that somebody shared with me is you calling me from Paris, telling me about the experience you had.
 
 [01:04:06] Art Bell:  
-Yeah,
+Yeah.
 
 [01:04:07] Albert Taylor:  
 I think that was amazing.
@@ -916,13 +916,13 @@ I think that was amazing.
 Well, it was an amazing, truly amazing experience, Albert. I was outside my body for just what seemed to be a very few instants, but oh man, there was no question about it. I absolutely was outside my body. I was within visual distance out my hotel room of the Eiffel Tower, and with Ramona in bed and asleep, and all of a sudden, just for no apparent reason whatsoever, kaboom! I was up above it. I was in. I can only remember it as absolute, indescribable joy.
 
 [01:04:46] Albert Taylor:  
-Yeah,
+Yeah.
 
 [01:04:46] Art Bell:  
 It was. It was total contentment and joy, and it lasted about that long.
 
 [01:04:52] Albert Taylor:  
-Right,
+Right.
 
 [01:04:53] Art Bell:  
 And I was back, and I was scared, and I woke Ramona, and I said, "My God, what? You're not going to believe this. You've got to wake up, and I've got to tell you about this." And I was extremely excited.
@@ -955,7 +955,7 @@ But yes, when this thing happens to you, here's what I'm skeptical about, Albert
 Yeah.
 
 [01:06:23] Art Bell:  
-And that's why I reached out to you for the stories, the proof stories,
+And that's why I reached out to you for the stories, the proof stories.
 
 [01:06:27] Albert Taylor:  
 Right? One of the things I have to say, this Art, and I understand your skepticism because I was even after a myriad of experiences, I was extremely skeptical. But one of the things I have to say is I've had many, many, many dreams in my life, as have you. But out of all the dreams I've had in my life, none of them stand out like the experience I had in the out-of-body experience. It is really different. It is it's extremely exhilarating. It's unlike any type of dream that I've ever had. And why would that be? If it were just a dream or even a lucid dream, why would it be? Why would it be something so profound and affect me in so many ways? If it was just like anything that I've been experiencing since I've been on this planet?
@@ -964,7 +964,7 @@ Right? One of the things I have to say, this Art, and I understand your skeptici
 Yeah, sure enough. You said when you were, for example, in the doctor's room, there were a couple of things that you said to yourself. You know, I've got to remember that.
 
 [01:07:22] Albert Taylor:  
-Right
+Right.
 
 [01:07:22] Art Bell:  
 Now, that implies to me that you're fully conscious, as conscious as you are when you're awake.
@@ -985,7 +985,7 @@ All right. Are all of OBEs in the here and now? In other words, every time you d
 First of all, there is no time in that in the out-of-body experience. You could feel like you had a three hour experience and come back and look at the clock and find that you've only been gone for fifteen twenty minutes. There's no time. It's irrelevant. But yes, access to the past and the future is something definitely possible. I've experimented so many ways, trying new things. That's one of the things I did do. But I've also that's probably one of the only and few warnings that I give to people is I warn them against traveling in the future because it is a very real experience. And any data that you gain from the future,
 
 [01:08:54] Art Bell:  
-Yes,
+Yes.
 
 [01:08:55] Albert Taylor:  
 It may come to be, and it may be something. It may not be something halfway around the world in Russia. It may be something that's going to unfold in your very in your close to your life.
@@ -994,7 +994,7 @@ It may come to be, and it may be something. It may not be something halfway arou
 How about Connecticut? They've got that what is it $365 million lottery going on right now.
 
 [01:09:09] Albert Taylor:  
-That would be wonderful to see something like that. I don't know of anybody who's recalled lottery numbers, but you know anything is possible. I don't think there's any limitations, but I do warn people against that because I it happened to me, Art, and I'm coming. It's coming from the horse's mouth. I saw something that I did everything I could to change. I thought, well, it doesn't. If nothing's etched in stone, I can I have free will and I could change it. And this thing
+That would be wonderful to see something like that. I don't know of anybody who's recalled lottery numbers, but you know anything is possible. I don't think there's any limitations, but I do warn people against that because I - it happened to me, Art, and I'm coming. It's coming from the horse's mouth. I saw something that I did everything I could to change. I thought, well, it doesn't. If nothing's etched in stone, I can I have free will and I could change it. And this thing -
 
 [01:09:34] Art Bell:  
 Break it down. Break it down. What did you see?
@@ -1048,7 +1048,7 @@ Once the consciousness gets there, then the vibration goes away.
 So paralysis.
 
 [01:12:40] Albert Taylor:  
-Yeah. Paralysis first,
+Yeah. Paralysis first.
 
 [01:12:41] Art Bell:  
 And then vibration.
@@ -1060,7 +1060,7 @@ Vibration. And then the next thing, right before you connect fully with the astr
 Yes, I've been there.
 
 [01:12:56] Albert Taylor:  
-And then when you connect, all of that's over, and then you may be able to see. And sometimes your vision cuts on by itself, and sometimes it doesn't. And you can command, "I want to see," and you will see. And the next thing is, sometimes you end up floating out of your physical body, and sometimes you don't. And if you don't, all you have to say is, "I want to float upward." Everything that you experience in the out-of-body state should begin with " I want," and it literally " ask and you shall receive." Now, there's other things that there's other sounds that you would hear, like the buzzing sound could go to a loud roar. The loud roar could go to a loud musical tone or a note, and then the note could actually go to some type of musical sound.
+And then when you connect, all of that's over, and then you may be able to see. And sometimes your vision cuts on by itself, and sometimes it doesn't. And you can command, "I want to see," and you will see. And the next thing is, sometimes you end up floating out of your physical body, and sometimes you don't. And if you don't, all you have to say is, "I want to float upward." Everything that you experience in the out-of-body state should begin with "I want," and it literally "ask and you shall receive." Now, there's other things that there's other sounds that you would hear, like the buzzing sound could go to a loud roar. The loud roar could go to a loud musical tone or a note, and then the note could actually go to some type of musical sound.
 
 [01:13:41] Art Bell:  
 Okay. What percentage of the audience listening right now do you think identifies with one of the things that you've just said?
@@ -1069,7 +1069,7 @@ Okay. What percentage of the audience listening right now do you think identifie
 I'd say about 70%.
 
 [01:13:50] Art Bell:  
-Oh,
+Oh.
 
 [01:13:50] Albert Taylor:  
 I already tested it. I already tested it.
@@ -1084,7 +1084,7 @@ I went into. I had a lecture that I did, and it was matter of fact. It was they 
 Yeah.
 
 [01:14:04] Albert Taylor:  
-And I started. I said I'm going to mention these things, and I want each of you to raise your hand and keep it up. And when I'm finished, I want to look at the room. So I started saying, "How many people have ever felt paralyzed? How many people have ever heard their name being called while they were drifting off to sleep or waking up? How many people have ever felt like vibrating?" And I mentioned all these things, and by the time I was done, it was about a hundred representatives in the room who sell books to libraries and things like that. By the time I was finished, seventy people had their hands up.
+And I started. I said I'm going to mention these things, and I want each of you to raise your hand and keep it up. And when I'm finished, I want to look at the room. So I started saying, "How many people have ever felt paralyzed? How many people have ever heard their name being called while they were drifting off to sleep or waking up? How many people have ever felt like vibrating?" And I mentioned all these things, and by the time I was done, it was about 100 representatives in the room who sell books to libraries and things like that. By the time I was finished, 70 people had their hands up.
 
 [01:14:33] Art Bell:  
 Yeah, I believe it. I might have even called it. I might have even guessed a higher figure. Albert, hold on. Really, I've got to ask, Albert. Astral sex. You know, sex is such a, in one way, big part of life. In another way, not a big part of life. But I mean, it's a very, it's one of the stronger human drives. I think you know, be fair to say that, right?
@@ -1213,7 +1213,7 @@ The whole concept of an attack, you know, I mean, really, for these women, for t
 Right? It's worse. I would say it's worse because you can't call the police. There's no place you can go. You know, I'd say it's worse, and then it even challenges their sanity.
 
 [01:19:48] Art Bell:  
-Yep,
+Yep.
 
 [01:19:48] Albert Taylor:  
 For sure. Because of the nature of it.
@@ -1234,7 +1234,7 @@ Well, I you know I don't understand how this particularly works. Maybe it has so
 Fascinating.
 
 [01:20:45] Albert Taylor:  
-Yes,
+Yes.
 
 [01:20:46] Art Bell:  
 Fascinating.
@@ -1258,7 +1258,7 @@ That may very well be. It may because the people come from all walks of life. On
 The psychiatrist, of course, Albert would say. Look, even with regard to the bite marks on the thigh,
 
 [01:21:55] Albert Taylor:  
-Right
+Right.
 
 [01:21:56] Art Bell:  
 The mind, the human mind is a very very powerful thing, and if it believes that it's been attacked, it will actually produce marks and bruises and things like that.
@@ -1300,7 +1300,7 @@ Well, I can't really say me. I have people on my team that do that because I don
 What essentially do they do?
 
 [01:23:59] Albert Taylor:  
-They go burn sage. I'm not sure about the prayer that they say. They burn some type of incense. They do like an energy swipe, which is having the individual sit down and clearing the negative energy out of their aura. I think it. You know, I don't understand it because, like I said, I'm a scientist. But
+They go burn sage. I'm not sure about the prayer that they say. They burn some type of incense. They do like an energy swipe, which is having the individual sit down and clearing the negative energy out of their aura. I think it. You know, I don't understand it because, like I said, I'm a scientist. But -
 
 [01:24:19] Art Bell:  
 Sounds almost like it sounds almost like an exorcism of sorts.
@@ -1324,7 +1324,7 @@ Right.
 And then suddenly they will in droves, which means there's a whole lot of it going on.
 
 [01:25:34] Albert Taylor:  
-Yeah, and that's the part that is, you know, in a non-I don't mean to be insensitive, but it scientifically is amazing and fascinating. But unfortunately, there's victims involved. And I remember one woman told me, and it doesn't even matter what they're doing or what they believe. One woman was in the process of praying and was attacked.
+Yeah, and that's the part that is, you know, in a non - I don't mean to be insensitive, but it scientifically is amazing and fascinating. But unfortunately, there's victims involved. And I remember one woman told me, and it doesn't even matter what they're doing or what they believe. One woman was in the process of praying and was attacked.
 
 [01:25:53] Art Bell:  
 Yeah.
@@ -1363,7 +1363,7 @@ Can you describe? Can you describe for us the various levels of the astral plane
 The vibratory rate of the astral plane is similar to the vibratory rate of the astral body. At the lowest vibration, which is still above the physical vibration,
 
 [01:27:38] Art Bell:  
-Yes,
+Yes.
 
 [01:27:39] Albert Taylor:  
 Is the lowest area of the astral plane. But as vibration increases, and that means that your particular astral body or soul has to be able to vibrate at a higher level for you to achieve access to these areas. If it doesn't, then you're going to be limited to a certain part of the astral plane. But as you start going up, part of the astral plane is not really here. It's meaning that it's not in the physical. And if you arrive there vibratory wise, you cannot perceive the physical any longer. So the physical world ceases to be something perceivable. And what it what's going on is it changes into like a gaseous kind of no up no down kind of environment. The a lot of souls. I've even encountered my deceased aunt in that location on more than one occasion. So I would say there's human souls definitely populating that area, but not as much as the lower aspects.
@@ -1378,7 +1378,7 @@ I've been able to leave the astral body behind and travel in what I call the lig
 Okay, so you're like a black belt soul traveler.
 
 [01:28:52] Albert Taylor:  
-I never heard that term before, but
+I never heard that term before, but -
 
 [01:28:54] Art Bell:  
 I just made it up. I just made it up. I mean, obviously, you are able to go on these higher planes.
@@ -1447,10 +1447,10 @@ Well, wait a minute. There's colorful, you know. I don't think we go to hell for
 No, no. Well, there was a lot more than that. She was active. Let's say if she was in Star Wars, she would have been on the dark side.
 
 [01:34:01] Art Bell:  
-Okay, so she should have been there, and
+Okay, so she should have been there, and -
 
 [01:34:03] Albert Taylor:  
-Oh yeah,
+Oh yeah.
 
 [01:34:04] Art Bell:  
 Was not.
@@ -1504,7 +1504,7 @@ Right. Well, I understand that.
 Do you?
 
 [01:36:19] Albert Taylor:  
-Oh yeah, I have tons of EVPs that we've collected, where it's very clear, and I know. First of all, I have one that's a little girl, and there was no little girl on my team, and there was another one, a guy saying, "Help me!" And-
+Oh yeah, I have tons of EVPs that we've collected, where it's very clear, and I know. First of all, I have one that's a little girl, and there was no little girl on my team, and there was another one, a guy saying, "Help me!" And -
 
 [01:36:31] Art Bell:  
 Too many little girls,
@@ -1513,7 +1513,7 @@ Too many little girls,
 Or maybe it was a little boy.
 
 [01:36:32] Art Bell:  
-Too many little children. That's what I-
+Too many little children. That's what I -
 
 [01:36:35] Albert Taylor:  
 It was a child.
@@ -1564,10 +1564,10 @@ Yes.
 Oh, a lot of them.
 
 [01:38:19] Albert Taylor:  
-Yes, quite a few. I mean,
+Yes, quite a few. I mean -
 
 [01:38:21] Art Bell:  
-One thing that
+One thing that -
 
 [01:38:22] Albert Taylor:  
 Even hundreds.
@@ -1579,7 +1579,7 @@ Okay, hundreds. One thing that stands out is that the personalities that come th
 Well, you know, think about this, Art. Just think about them being the same way they were in life and moving on, and a population the same where they were in life, and then moving on to a non-physical existence.
 
 [01:39:04] Art Bell:  
-Yes,
+Yes.
 
 [01:39:05] Albert Taylor:  
 You're going to get a variety of people. Not everybody. Just because you lose your physical body doesn't mean that all of a sudden you become evil, and it doesn't mean all of a sudden you become angelic.
@@ -1600,16 +1600,16 @@ Well, you want to know why I started doing it first.
 Well, sure.
 
 [01:39:35] Albert Taylor:  
-Well, I you know it's really nice that people believe what I have to say about what I've encountered and what I've experienced. But as a scientist myself, to me that's not good enough for me. I want evidence. I want data. And so that's when I began. I thought about this for five years before I even created the group, Paranormal Research Investigations (PRI). I wanted to actually collect data that would start showing maybe the capability of the human consciousness to leave the body, and then of course the disembodied or deceased soul. So that's what was the motivator: is proof and data to support everything that I had already experienced, and I didn't want people to have to believe me. So that's what motivated me. But now, since we've done that, I had no idea that my team was going to grow from three people, you know, as a hobby type of thing. Actually, maybe, you know, I think I have 40 or 50 people on my roster that we do and you know that are investigators. Had no idea. And I had no idea that we would actually be actually collecting data. I thought this was going to be an exercise in futility, but we actually have not only
+Well, I - you know, it's really nice that people believe what I have to say about what I've encountered and what I've experienced. But as a scientist myself, to me that's not good enough for me. I want evidence. I want data. And so that's when I began. I thought about this for five years before I even created the group, Paranormal Research Investigations (PRI). I wanted to actually collect data that would start showing maybe the capability of the human consciousness to leave the body, and then of course the disembodied or deceased soul. So that's what was the motivator: is proof and data to support everything that I had already experienced, and I didn't want people to have to believe me. So that's what motivated me. But now, since we've done that, I had no idea that my team was going to grow from three people, you know, as a hobby type of thing. Actually, maybe, you know, I think I have 40 or 50 people on my roster that we do and you know that are investigators. Had no idea. And I had no idea that we would actually be actually collecting data. I thought this was going to be an exercise in futility, but we actually have not only -
 
 [01:40:45] Art Bell:  
 Oh no, it works.
 
 [01:40:46] Albert Taylor:  
-No not only EVPs though, Art, we have video phenomenon of things flying around that are unexplained.
+No, not only EVPs though, Art, we have video phenomenon of things flying around that are unexplained.
 
 [01:40:55] Art Bell:  
-Yeah
+Yeah.
 
 [01:40:55] Albert Taylor:  
 And there and to draw a conclusion as to what they are - well, I was calling a deceased person's name at that particular time and this anomaly showed up. So you can kind of extrapolate on that and think what you know what it could possibly be and then at the same time within a few seconds later we ended up getting an EVP. So you put all three of those together, and it's starting to point in the direction that this could likely be, possibly be the essence of this particular disembodied person or disembodied soul. So we have, and then that's not even including the still photos that we've captured of really strange anomalies. Presently, we've relocated. We have three different groups, or three different sections or factions of PRI. One is in PRI North, we call it PRI Anaheim, and then recently we've just opened up a section on the Queen Mary.
@@ -1630,7 +1630,7 @@ Yeah, well, a little bit. We're it seems to be growing. It's like developed this
 Are you going to write another book?
 
 [01:43:00] Albert Taylor:  
-I'm, you know, I'm I've been working on Soul Traveler 2 and got sidetracked, and I'm also now I'm working on paranormal research investigator. It's called Diary of a Paranormal Research Investigator. So I am working on two books right now, in between writing the screenplays and things that I'm doing. But I'm working on it. I know it's been a while, but it's life has its way of you know kind of guiding you down different paths.
+I'm, you know, I've been working on Soul Traveler 2 and got sidetracked, and I'm also now I'm working on paranormal research investigator. It's called Diary of a Paranormal Research Investigator. So I am working on two books right now, in between writing the screenplays and things that I'm doing. But I'm working on it. I know it's been a while, but it's - life has its way of, you know, kind of guiding you down different paths.
 
 [01:43:26] Art Bell:  
 It does, and it sounds almost as though you've left Soul Traveler 2, and you're moving in a different direction.
@@ -1642,7 +1642,7 @@ It you know a little bit. I'm still having out-of-body experiences once a week, 
 Really?
 
 [01:43:38] Albert Taylor:  
-So there is a lot to report. I mean, I just had a really incredible experience where I was talking about where Dannion Brinkley talked about the Crystal City. Well, There was this other place on the other side that I, for lack of a better name, I call it a way station. Maybe
+So there is a lot to report. I mean, I just had a really incredible experience where I was talking about where Dannion Brinkley talked about the Crystal City. Well, There was this other place on the other side that I, for lack of a better name, I call it a way station. Maybe -
 
 [01:43:51] Art Bell:  
 Okay. Move away from the phone a little bit again.
@@ -1654,7 +1654,7 @@ Oh, sorry. I get so excited talking to you.
 I know. I know.
 
 [01:43:56] Albert Taylor:  
-It's like a way station. It maybe it's you know when people suffer traumas during the death process, it's like a place that they go to try to recover from that traumatic experience. And I went there astrally, and it you know it looked like a train station, almost like a waiting room for a train station. But beyond that, people-they actually were. There was something or someone arriving to when these people had recovered enough to transfer them onto a higher plane of consciousness.
+It's like a way station. It maybe it's you know when people suffer traumas during the death process, it's like a place that they go to try to recover from that traumatic experience. And I went there astrally, and it you know it looked like a train station, almost like a waiting room for a train station. But beyond that, people - they actually were. There was something or someone arriving to when these people had recovered enough to transfer them onto a higher plane of consciousness.
 
 [01:44:29] Art Bell:  
 So you've actually been able to visit, you know.
@@ -1675,7 +1675,7 @@ So there is this adjustment place.
 Yes, there is an adjustment place.
 
 [01:45:03] Art Bell:  
-There have been a lot of movies that have depicted exactly that about death-that that you go to this sort of I don't know way station, adjustment point, place, whatever it is.
+There have been a lot of movies that have depicted exactly that about death - that - that you go to this sort of I don't know way station, adjustment point, place, whatever it is.
 
 [01:45:14] Albert Taylor:  
 That's the best way I can describe it. People are traumatized. Some of them didn't know they were dead.
@@ -1783,10 +1783,10 @@ Maybe not.
 There won't be a lot of the things that we are plagued with today.
 
 [01:49:58] Art Bell:  
-Finish the sentence for me. The difference between soul traveling and remote viewing is
+Finish the sentence for me. The difference between soul traveling and remote viewing is -
 
 [01:50:06] Albert Taylor:  
-Remote viewing is like being watching a football game on television, and soul traveling is like being the quarterback on the field.
+Remote viewing is like being - watching a football game on television, and soul traveling is like being the quarterback on the field.
 
 [01:50:16] Art Bell:  
 Well, I don't know that I'd want to be the quarterback on the field. They get trounced just about every single play they're on their back.
@@ -1813,7 +1813,7 @@ Scary.
 Eventually, they'll cease to be a problem.
 
 [01:51:20] Art Bell:  
-Scary stuff. Once again, here is Albert Taylor. His book is Soul Traveler. If you're intrigued, if you've had the beginning of the experience or the experience itself-it doesn't matter. That's a book you ought to grab right away. And I-and by the way, Albert, I assume they still can grab that book at Amazon and all the usuals, right?
+Scary stuff. Once again, here is Albert Taylor. His book is Soul Traveler. If you're intrigued, if you've had the beginning of the experience or the experience itself - it doesn't matter. That's a book you ought to grab right away. And I - and by the way, Albert, I assume they still can grab that book at Amazon and all the usuals, right?
 
 [01:51:55] Albert Taylor:  
 Right. It because of the demand, my publisher is trying to catch up, but it's still out there, still available.
@@ -1837,7 +1837,7 @@ Like me, I haven't changed in all the years.
 You haven't, Art.
 
 [01:52:21] Art Bell:  
-No,
+No.
 
 [01:52:21] Albert Taylor:  
 Ten years, Art.
@@ -1861,7 +1861,7 @@ How do you get over the fear?
 It's you have to realize. Just take little jaunts. Don't go very far.
 
 [01:52:57] Art Bell:  
-No, no, no, no. That's look, look. That's over on the other side of the fear part. You don't get to go anywhere until you get past the fear part.
+No, no, no, no. That's - look, look. That's over on the other side of the fear part. You don't get to go anywhere until you get past the fear part.
 
 [01:53:06] Albert Taylor:  
 That's true. Well, I think the only thing you can do is just practice leaving your body. Practice floating just a little bit above your body. Practice basking in that paralysis vibrational area.
@@ -1870,13 +1870,13 @@ That's true. Well, I think the only thing you can do is just practice leaving yo
 Okay, that's the part that I need to know about.
 
 [01:53:20] Albert Taylor:  
-Yeah,
+Yeah.
 
 [01:53:20] Art Bell:  
 The paralysis, the vibration, the big buzzing sound.
 
 [01:53:24] Albert Taylor:  
-Yeah,
+Yeah.
 
 [01:53:24] Art Bell:  
 All of that. I've left once at the big buzz. Well, more than once at the big buzzing sound.
@@ -1942,7 +1942,7 @@ Yes, but it's always like we're having a dream together or something.
 Well, it is, I guess, Albert. It is like that, right?
 
 [01:54:55] Albert Taylor:  
-Right. Well, yeah. It depends on how consciously aware you are. You can be in a semi dream state, and you can be in a conscious state, or you can be in a super conscious state. It just depends on the individual.
+Right. Well, yeah. It depends on how consciously aware you are. You can be in a semi dream state, and you can be in a conscious state, or you can be in a superconscious state. It just depends on the individual.
 
 [01:55:08] Art Bell:  
 And how many times, when you've had a collective experience like the one he described, does the other person come back and say, "Well, yeah, I had the same dream, or I was there."
@@ -1981,7 +1981,7 @@ Okay, but you're traveling many of the same highways.
 Yes, definitely, definitely. But one is you're a passenger, and one is you're the driver.
 
 [01:57:06] Art Bell:  
-Okay. First time caller line, you're on the air with Albert Taylor. Good morning.
+Okay. First-time caller line, you're on the air with Albert Taylor. Good morning.
 
 [01:57:12] Caller 2 (Bob):  
 Yes, is that me?
@@ -1996,7 +1996,7 @@ I'm sorry. I'm Bob, and I was wondering if Albert has had the experience of meet
 I barely hear him, Art.
 
 [01:57:23] Caller 2 (Bob):  
-Where
+Where -
 
 [01:57:23] Art Bell:  
 Did you say your soul parents?
@@ -2080,7 +2080,7 @@ Thank you.
 Hi, Sandra.
 
 [01:59:38] Caller 3 (Sandra):  
-The 360 degree vision that you mentioned as part of an OBE state, I've had a few fully conscious OBEs myself, and I've experienced the same type of vision in my mediumship work, sometimes in a solid meditative state. But I wanted, I was hoping you could comment on the concept of lucid dreaming. I've had a few lucid dreams, also, or a number of them through my whole life, but a few where I was in two or three places at the same time, at seeming to view from two or three vantage points. Where in one I would be me thinking consciously as the human part of Sandra, looking out through my eyes, and then suddenly I'm at another vantage point where I have more knowing of what's going on in the situation, and I'm observing myself doing some kind of stupid, ignorant things, which I guess I would normally do in my waking state. And then from there, I'm sometimes in a third perspective, looking at the two of me. We're all observing kind of each other. The more ignorant human part not being aware of the other two parts.
+The 360-degree vision that you mentioned as part of an OBE state, I've had a few fully conscious OBEs myself, and I've experienced the same type of vision in my mediumship work, sometimes in a solid meditative state. But I wanted, I was hoping you could comment on the concept of lucid dreaming. I've had a few lucid dreams, also, or a number of them through my whole life, but a few where I was in two or three places at the same time, at seeming to view from two or three vantage points. Where in one I would be me thinking consciously as the human part of Sandra, looking out through my eyes, and then suddenly I'm at another vantage point where I have more knowing of what's going on in the situation, and I'm observing myself doing some kind of stupid, ignorant things, which I guess I would normally do in my waking state. And then from there, I'm sometimes in a third perspective, looking at the two of me. We're all observing kind of each other. The more ignorant human part not being aware of the other two parts.
 
 [02:00:43] Albert Taylor:  
 You're too hard on yourself, Sandra.
@@ -2158,7 +2158,7 @@ Well, my question was, the paralysis dreams. There would be a presence there, bu
 Well, yeah, but see, that might be subjective.
 
 [02:04:13] Caller 4:  
-I mean, can you bring if you allow yourself to go? Can you bring back something bad?
+I mean, can you bring - if you allow yourself to go? Can you bring back something bad?
 
 [02:04:18] Albert Taylor:  
 Not that, to my knowledge. You know, like, but let me explain to you the feeling you had of something negative.
@@ -2170,7 +2170,7 @@ Okay.
 Because fear is heightened tenfold. Just the intensity of the fear is going to convince you that it's real, but it doesn't mean that that's a negative thing. But it's going to be extremely scary. Yes, there's always something around us. That's always there, but it's more positive. I mean, it's extremely positive.
 
 [02:04:42] Caller 4:  
-But can you die
+But can you die -
 
 [02:04:42] Albert Taylor:  
 It's nothing to be feared.
@@ -2179,10 +2179,10 @@ It's nothing to be feared.
 Can you die?
 
 [02:04:45] Albert Taylor:  
-Pardon me.
+Pardon me?
 
 [02:04:46] Caller 4:  
-From it? Can
+From it? Can -
 
 [02:04:47] Albert Taylor:  
 No.
@@ -2221,7 +2221,7 @@ I don't go back to sleep.
 But you can move past it.
 
 [02:05:27] Caller 4:  
-Yeah,
+Yeah.
 
 [02:05:27] Albert Taylor:  
 And then all of that goes away. The breathing problems, the paralysis, the weight on your chest. Some people feel that all goes away.
@@ -2254,19 +2254,19 @@ Well, now you're in a safe environment, and the body still requires about two to
 Yeah, that totally makes sense.
 
 [02:07:18] Albert Taylor:  
-Yeah. So try it, all the listeners out there, try it, and I guarantee you, a lot of people will have their if they haven't had out-of-body experiences before, they will definitely have an out-of-body experience from that. That interrupted sleep technique, I call it,
+Yeah. So try it, all the listeners out there, try it, and I guarantee you, a lot of people will have their if they haven't had out-of-body experiences before, they will definitely have an out-of-body experience from that. That interrupted sleep technique, I call it.
 
 [02:07:31] Art Bell:  
 And it's plus there's intent.
 
 [02:07:34] Albert Taylor:  
-Yes,
+Yes.
 
 [02:07:35] Art Bell:  
 You know, very serious intent. If you go to the trouble to set your alarm clock, and you say, "I'm going to give this a shot,"
 
 [02:07:40] Albert Taylor:  
-Right,
+Right.
 
 [02:07:41] Art Bell:  
 You have created a gigantic intent,
@@ -2302,10 +2302,10 @@ This has been plaguing me for about fifteen years, and I wonder if you've ever h
 A violent spinning.
 
 [02:08:46] Caller 5:  
-Yeah, and the very, very first time it was what I would call a lucid dream, and then immediately thereafter, maybe once or twice a year, and it's usually when I'm really tired. It happens in between the state of
+Yeah, and the very, very first time it was what I would call a lucid dream, and then immediately thereafter, maybe once or twice a year, and it's usually when I'm really tired. It happens in between the state of -
 
 [02:09:00] Art Bell:  
-Yes,
+Yes.
 
 [02:09:01] Caller 5:  
 Consciousness of going to sleep and being awake.
@@ -2317,7 +2317,7 @@ Like you're going into a vortex.
 Yeah, just I don't see it.
 
 [02:09:08] Art Bell:  
-All right, we don't have a lot. I've got it. We don't have a lot of time here, Albert. What about it?
+All right, we don't have a lot. I've got it. We don't have a lot of time here, Albert. What about it? A vortex?
 
 [02:09:12] Albert Taylor:  
 Well, if you do not set your intention on what you want to experience, the astral body kind of just does its thing and it goes crazy. You can spin; it'll spin around. It'll bounce you off the walls. It'll do all kinds of things because it's not being guided. I don't know when you're having this exactly, but and if you're flying around or having an out-of-body experience, electrical wires can kind of cause you to have that uncontrolled trapped feeling too.
@@ -2344,7 +2344,7 @@ I mean, I would, you know, and it makes sense if it was on solitary confinement,
 We got a big, big audience in the joint Albert.
 
 [02:10:51] Albert Taylor:  
-Definitely,
+Definitely.
 
 [02:10:51] Art Bell:  
 No question about it.
@@ -2407,7 +2407,7 @@ Right.
 But if you intend after you have one, the door swings open, so to speak, and it's up to you to pursue it. And it's easier the second time, and it gets easier the third time. So I suggest if you have one, then you can have a host of experiences if you aggressively pursue it.
 
 [02:13:23] Art Bell:  
-All right. First time caller line, your turn with Albert Taylor.
+All right. First-time caller line, your turn with Albert Taylor.
 
 [02:13:27] Caller 6:  
 Hello. How are you both doing tonight?
@@ -2431,7 +2431,7 @@ Nasty,
 And it really, yeah, it really hit me emotionally. It was one of the most despairing feelings I've ever had in my life.
 
 [02:14:20] Art Bell:  
-All right, we'll have to hold it there. But what he said, Albert, about traveling virtually into his wife's body next to him-that's fascinating.
+All right, we'll have to hold it there. But what he said, Albert, about traveling virtually into his wife's body next to him - that's fascinating.
 
 [02:14:29] Albert Taylor:  
 Right. Yeah. And you, and when you do that, you should have been able to. I don't know if she was conscious, and I guess she was asleep, but you should be able to feel her emotions too. So that's definitely possible. Now, the other thing that you mentioned-you got to really be careful when you're in that state of consciousness, because any wayward thoughts, any kind of thing, can be created out of the substance that surrounds you. But it doesn't mean that it's real. Even something that appears to be an entity can be created. So the haggard, ugly-looking person that you saw may have been that something that you created, and because it was so intense, that's what I was mentioning before. The fear emotion is multiplied tenfold, so it would be so intense it would actually convince you it's real. You just have to be an observer, and it takes practice. But like I said, I've been doing this a long time. I continue to do it. My mother's 83 years old, and she does it, and she doesn't have any negative experiences.
@@ -2464,16 +2464,16 @@ I have a question for your guest. The one thing I just wanted to tell very brief
 I think you hit the nail right on the head. Like Chief Seattle said, there is no death, only a change of worlds, and that's truly what it is. And this is just like a play that we're acting in, and it's very temporary. And the play is going to end, and then we're going to return back to the place where we came from, which was home, and which is the non-physical realm.
 
 [02:17:25] Caller 7:  
-Now, home-that's an interesting point because I have always felt like there's something really important that I'm trying to remember, and it's like not just a fact, but more like a place or a realm or a state of being that I can almost remember, but not quite.
+Now, home - that's an interesting point because I have always felt like there's something really important that I'm trying to remember, and it's like not just a fact, but more like a place or a realm or a state of being that I can almost remember, but not quite.
 
 [02:17:44] Albert Taylor:  
 Well, do you meditate?
 
 [02:17:46] Caller 7:  
-No, I get a little frightened when I wasn't frightened when I did the out-of-body thing, but I get a little frightened when I try to meditate. And well, I'm trying something new. I'm trying to do it in a sort of a half doze, lying on my back instead of sitting in a chair, so
+No, I get a little frightened when I wasn't frightened when I did the out-of-body thing, but I get a little frightened when I try to meditate. And well, I'm trying something new. I'm trying to do it in a sort of a half doze, lying on my back instead of sitting in a chair, so -
 
 [02:18:01] Albert Taylor:  
-Through the meditative process, and I don't mean visualization where you think of things. I mean clearing your mind and practicing ignoring the data that the five senses is giving you. Through that state, that you can achieve an altered state of consciousness, and the thing that you can't remember will be accessible if you practice it. Nothing to be afraid of. I understand the fear, but if you practice it over and over again, I guarantee you that you will be able to access memories that are you're having difficult with now. Difficulty.
+Through the meditative process, and I don't mean visualization where you think of things. I mean clearing your mind and practicing ignoring the data that the five senses is giving you. Through that state, that you can achieve an altered state of consciousness, and the thing that you can't remember will be accessible if you practice it. Nothing to be afraid of. I understand the fear, but if you practice it over and over again, I guarantee you that you will be able to access memories that are - you're having difficult with now. Difficulty.
 
 [02:18:30] Caller 7:  
 Well, I have a feeling that's very important that we do that.
@@ -2497,7 +2497,7 @@ I mean, is it like walking into the Star Wars bar,
 You know, just about.
 
 [02:19:33] Art Bell:  
-Really,
+Really?
 
 [02:19:33] Albert Taylor:  
 It's going to be souls who've never been incarnated on this planet as humans. There's going to be disembodied souls who were human. There's going to be astral travelers. There's even going to be pets. Even I discovered that recently. So there's going to be a multitude of souls that from all walks of life or lack thereof, so to speak.
@@ -2512,13 +2512,13 @@ I mean, yeah, my dog.
 Yes, all right. Does that imply to you that our pets have souls exactly as we do?
 
 [02:20:07] Albert Taylor:  
-I it existed. I petted it. It was functional. I'd say it was as close to what we are as anything else is. Exactly, I don't know.
+I - it existed. I petted it. It was functional. I'd say it was as close to what we are as anything else is. Exactly, I don't know.
 
 [02:20:18] Art Bell:  
-Well,
+Well, I believe that.
 
 [02:20:18] Albert Taylor:  
-I believe that it definitely was there, and it surprised me because I wasn't expecting it.
+It definitely was there, and it surprised me because I wasn't expecting it.
 
 [02:20:23] Art Bell:  
 Well, I believe that.
@@ -2557,7 +2557,7 @@ I remember days like that in school.
 But this was not my imagination. And so anyway, then I instantly I was back in the classroom, hovering over my body. I remember looking down, seeing the back of my head, seeing my dress, and then snap back in my body, and I didn't tell anybody about that for years because I didn't know what an OBE was or that anybody else had ever had that kind of experience.
 
 [02:22:36] Albert Taylor:  
-Right,
+Right.
 
 [02:22:37] Caller 8:  
 But I've never had one, you know, from the sleeping paralysis type of thing.
@@ -2566,13 +2566,13 @@ But I've never had one, you know, from the sleeping paralysis type of thing.
 Right, there's different ways that what you had was called a spontaneous control. Well, spontaneous, controlled out-of-body experience. Some people through the nap process, if you fell asleep, or even I've heard of reports of people writing me who've been jogging and get into that rhythm and find themselves above their bodies. So that's what you had was something that sometimes happens to us that's spontaneous.
 
 [02:23:07] Art Bell:  
-You want to hear the
+You want to hear the -
 
 [02:23:07] Albert Taylor:  
-Very natural,
+That's very natural.
 
 [02:23:08] Art Bell:  
-The coolest one I ever had dream. I guess it was a dream. I'm not really sure because it was so incredibly vivid, it was something like out of a Disney movie. I was at the very top of the Empire State Building in New York, and a fairy-go ahead and laugh-I don't care-a fairy or something like a fairy-sprinkled me with this multicolored, I don't know, stuff, and I was able to fly up above Manhattan in the most free, amazing, wonderful flight. And you know, it was when I woke up. It was so vivid and so wonderful. I suppose that could have been an OBE, but I regarded it at the time as just a wonderful dream. Really, a good one.
+The coolest one I ever had, a dream. I guess it was a dream. I'm not really sure because it was so incredibly vivid, it was something like out of a Disney movie. I was at the very top of the Empire State Building in New York, and a fairy - go ahead and laugh, I don't care - a fairy or something like a fairy - sprinkled me with this multicolored, I don't know, stuff, and I was able to fly up above Manhattan in the most free, amazing, wonderful flight. And you know, it was when I woke up. It was so vivid and so wonderful. I suppose that could have been an OBE, but I regarded it at the time as just a wonderful dream. Really, a good one.
 
 [02:23:54] Albert Taylor:  
 Well, it could have been. Sometimes OBEs are mixed in with this dream material or this imagination material.
@@ -2626,7 +2626,7 @@ That's a very good question.
 That is a good question. I can't say there's going to be like an abrupt change, like you know a shift, but it's already in progress. There's a lot of people thinking or looking beyond the religious beliefs that they've grew up in and found things a peaceful realization in a more spiritual way. I eventually when we begin, we become to dominate the planet with that kind of belief system. Then things are going to change. They have to change because you cannot behave the way you used to. You have a new understanding. Even in my own personal life, my life has changed. That there's certain behaviors and ideals that I that no longer serve me. So definitely there is a change. It's not it may not happen in our lifetime because there's still a lot going on in other areas. But eventually, I do see something this planet changing and becoming truly like heaven on earth.
 
 [02:26:05] Art Bell:  
-Albert, have you ever considered going into the future, not to view your own personal future? I have a sort of a personal concern about doing that. However, but going ahead to look at mankind's more immediate future. You know, fifty years, hundred years, a thousand years from now.
+Albert, have you ever considered going into the future, not to view your own personal future? I have a sort of a personal concern about doing that. However, but going ahead to look at mankind's more immediate future. You know, 50 years, 100 years, 1,000 years from now.
 
 [02:26:25] Albert Taylor:  
 I thought about it, Art, but I'm so afraid now because of what happened to me that I pretty much stay away from that. But I definitely thought about it. That's maybe that's a hurdle that I can't get over because of what happened to me. So I stay away from that.
@@ -2707,7 +2707,7 @@ Thank you, Art.
 Thank you for being here.
 
 [02:28:43] Albert Taylor:  
-Okay,
+Okay.
 
 [02:28:43] Art Bell:  
 It's been great.
