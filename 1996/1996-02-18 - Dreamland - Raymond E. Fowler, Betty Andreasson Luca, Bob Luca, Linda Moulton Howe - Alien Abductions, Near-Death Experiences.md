@@ -17,10 +17,10 @@ Good, good to have you on the program. It's been a long time.
 Well, nice to be with you again.
 
 [00:00:21] Art Bell:  
-I guess the way to begin is to begin, and that is to go back and find out how you begin. How did you meet up with and learn about Ms. Luca? Well,
+I guess the way to begin is to begin, and that is to go back and find out how you begin. How did you meet up with and learn about Ms. Luca?
 
 [00:00:33] Raymond E. Fowler:  
-Back in 1976, and the Massachusetts MUFON group was looking for a good close encounter of the fourth kind to look into, and Dr. J. Allen Hynek, who was chief scientific consultant to the Air Force's Sign, Grudge, and Blue Book, forwarded Betty's letter to us. We sent an investigator to talk to Betty to see what kind of a person she was, and then instigated an investigation that lasted between 1977 and 1978, and resulted in a three-volume, 528-page report for peer review. Betty, of course, was abducted from her home on January 25, 1967, and underwent a remarkable abduction experience, which is paralleled by you know many other cases since then.
+Well, it was back in 1976, and the Massachusetts MUFON group was looking for a good close encounter of the fourth kind to look into, and Dr. J. Allen Hynek, who was chief scientific consultant to the Air Force's Sign, Grudge, and Blue Book, forwarded Betty's letter to us. We sent an investigator to talk to Betty to see what kind of a person she was, and then instigated an investigation that lasted between 1977 and 1978, and resulted in a three-volume, 528-page report for peer review. Betty, of course, was abducted from her home on January 25, 1967, and underwent a remarkable abduction experience, which is paralleled by you know many other cases since then.
 
 [00:01:31] Art Bell:  
 What I'm if I might back up a little bit, when you go and you investigate a case like this or any other, what kind of questions do you ask? Have you learned to ask certain key questions that will help you determine fairly quickly what you've got on your hands?
@@ -61,7 +61,7 @@ That's the ability of the cutting room floor. All right. Well, you did. You've d
 Yeah, nine books actually.
 
 [00:10:07] Art Bell:  
-But not on Luca. Right. And my question is, with what you've told me about her experience thus far, it that's a lot of material. That's a lot of material. So apparently the follow up books then looked further into her background from that first incident.
+But not on Luca. Right. And my question is, with what you've told me about her experience thus far, it that's a lot of material. That's a lot of material. So apparently the follow-up books then look further into her background from that first incident?
 
 [00:10:26] Raymond E. Fowler:  
 Ah yes. What we did was the first incident. She relived a needle being placed up her nose and a little beady-like object being taken out of it, and we wondered how that got there. And when the hypnotist tried to find out, she became so upset that he felt he didn't want to put it through that, and so it was just sort of left for a while. And then we went back with a phase two investigation with another hypnotist, and he let her go through it. And it happened when she was a 13-year-old. And probing deeper, we found out that it went even further back to you know an earlier age. So we documented all of that in the Andrea's and the phase phase. Andrea's in the phase two, and we get up to 1973, and again, she became so traumatized that we decided not to go any further. And later on, again, we picked it up and tried again, and was interesting how that happened. But it's a long story. But we picked up at 1973 and Watchers II, and progressed through several abduction experiences that she had.
@@ -138,7 +138,7 @@ Yeah, and you have that global warming, warming reducing the amount of plankton.
 That's a good point.
 
 [00:26:00] Raymond E. Fowler:  
-I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's gotten all fit together. And and again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
+I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's starting to all fit together. And and again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
 
 [00:26:49] Art Bell:  
 How have your colleagues greeted your latest effort?
@@ -209,7 +209,7 @@ Thank you very much.
 [00:36:18] Art Bell:  
 Take care. That's Raymond Fowler, author of many, many, many books. The latest of which is The Watchers II, written all about Betty Andreasson Luca. And guess who's next? That's right, Betty Andreasson Luca. Coming up next, right here on Dreamland, one of the most famous abduction cases in all history. We'll be back. 
 
-evening across the country. Now 171 affiliates strong. This is Dreamland. I'm Art Bell, and I'm sure the rest of you felt as this faxer does about Raymond Fowler. Simply, Art, here's one ufologist who is with Ray Fowler. I always appreciate his willingness to move forward, and he certainly has done that. A number of books now. The latest, Watchers II, all about the Andreasson Luca affair, and we are privileged to have with us in a moment Betty Andreasson Luca and her husband Bob, and he'll corroborate some of what she has to say. All coming up in just a moment. Two, three. Now, off we go to speak with. I hope we're connected well. Betty Andreasson Luca and her husband Bob, are you two there?
+evening across the country. Now 171 affiliates strong. This is Dreamland. I'm Art Bell, and I'm sure the rest of you felt as this faxer does about Raymond Fowler. Simply: "Art, here's one ufologist who is with Ray Fowler." I always appreciate his willingness to move forward, and he certainly has done that. A number of books now. The latest, Watchers II, all about the Andreasson Luca affair, and we are privileged to have with us in a moment Betty Andreasson Luca and her husband Bob, and he'll corroborate some of what she has to say. All coming up in just a moment. Two, three. Now, off we go to speak with. I hope we're connected well. Betty Andreasson Luca and her husband Bob, are you two there?
 
 [00:37:58] Betty Andreasson Luca:  
 Yes, we are. Hello to you and hello to all your listeners.
@@ -383,7 +383,7 @@ Well, at this point, we have just moved from Connecticut to Virginia, and there 
 Well, what I'm curious about is how other Christians, your friends, your associates, so forth, reacted to your story, which is now world famous, and so everybody knows it.
 
 [00:51:27] Betty Andreasson Luca:  
-Well, most of the people that we've come in contact with, Christians, they've been very nice. I have hundreds of letters from other Christians that write to me and tell me about their experiences, they dare not speak them out loud in the church or even sometimes to the minister.
+Well, most of the people that we've come in contact with, Christians, they've been very nice. I have hundreds of letters from other Christians that write to me and tell me about their experiences, but they dare not speak them out loud in the church or even sometimes to the minister.
 
 [00:51:52] Art Bell:  
 That's interesting. Do the did the the elder group that spoke with you tell you what was going to happen, or just what was going to happen if we didn't straighten out, or how much information did you actually get from them?
@@ -469,19 +469,19 @@ Right? Right, and we resonate at eight hertz, and these extremely low frequencie
 Well, I you would think that as we get closer to Project HAARP, cranking up the really big power, or other conditions worsen, the incidents of rings or messages from those people that talk to you would increase. In other words, they would become increasingly concerned as we keep going in the wrong direction.
 
 [01:02:57] Bob Luca:  
-That's right. think that has been happening by the number of new people that you see entering the phenomena that are that are finally coming forth and telling their stories that are that are well documented by credible people. I think you are seeing more and more of that.
+That's right. I think that has been happening by the number of new people that you see entering the phenomena that are that are finally coming forth and telling their stories that are that are well documented by credible people. I think you are seeing more and more of that.
 
 [01:03:13] Art Bell:  
 Do people tend to come to you with their stories?
 
 [01:03:16] Betty Andreasson Luca:  
-Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing daring encounters and experiences which they cannot talk to their their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they they have Written to us and told us about them. At least it kept their off their chest. And
+Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing their encounters and experiences which they cannot talk to their their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they they have Written to us and told us about them. At least it kept their off their chest. And
 
 [01:03:48] Bob Luca:  
 Many of these people are highly credible. They can be doctors, psychiatrists, military. I've spoken personally to people from every branch of the military: Air Force, Marines, Army, that have had experiences and so forth. And they can't really put their name to a statement because, for obvious reasons, there goes pension, jail, whatever.
 
 [01:04:08] Art Bell:  
-Sure. Oh no, it ruins reputations. And if you've got a position as your pilot, for example, you dare not report a UFO.
+Sure. Oh no, it ruins reputations. And if you've got a position, if you're a pilot, for example, you dare not report a UFO.
 
 [01:04:16] Bob Luca:  
 That's right.
@@ -877,7 +877,7 @@ All right. Thanks, Art. It's been a pleasure to be on for an hour with some of t
 All right, Linda, you're a darling, and I guess next week at the regular time.
 
 [01:45:38] Linda Moulton Howe:  
-Yes, on the regular time, and I'll have a very special report from New York City on a new program upcoming about the the mysterious origins of man.
+Yes, at the regular time, and I'll have a very special report from New York City on a new program upcoming about the the mysterious origins of man.
 
 [01:45:50] Art Bell:  
 I'm looking forward to it. Thank you, Linda, and good night in Philadelphia. All right, everybody, that's it. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see.
