@@ -741,7 +741,7 @@ You could ask them to bring you a copy.
 [00:42:26] Art Bell:  
 You know, you're right. I could, couldn't I? Poor President Bush. That's a terrible thing to have said by mistake. All right, thank you. All right. Right, take care. From the high desert in the middle of the night, this is Coast to Coast AM. How you doing?
 
-[00:44:31] Ross Mitchell:  
+[00:44:31] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:11] Art Bell:  
@@ -1016,8 +1016,8 @@ Pretty, yeah, it's almost not there as far as heat is concerned. Heat goes right
 [01:03:51] Art Bell:  
 Heat goes right through it. All right, Richard, hold tight right there. Richard Perez from Home Power Magazine is my guest, and if you would like to live independent of the grid, independent, and I might add, in a long run, a lot more cheaply, then you're going to want to listen very closely this morning. Richard Perez from Home Power Magazine on Coast to Coast AM, roaring at you in the darkness from the high desert. I'm Art Bell.
 
-[01:05:55] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:05:55] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:34] Art Bell:  
 I don't know about you, but I've always wondered about R ratings. You know, contractors and people like that, people sell homes, always throw around R ratings, and I've never quite known what they mean. For example, can you convert an R rating to a typical family's savings in, I don't know, heating bills or electricity or whatever? How much does an R rating really mean? In a moment, we'll try and find out. As I said, Richard, contractors and people sell homes are always throwing around R ratings. It's got R so and so. Is there some way that you can translate in a way that we'll all understand what these R ratings mean in terms of, I don't know, how much electricity you might save or how much heating bill you might save so because it doesn't mean R whatever.
@@ -1304,8 +1304,8 @@ So I thought $280,000, fine. So, and we've got roughly about oh, $30,000 investe
 [01:25:43] Art Bell:  
 All right, Richard, hold tight right there. We're at the top of the hour, and we'll be right back and continue with Richard Perez from Home Power.
 
-[01:27:22] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:27:22] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:00] Art Bell:  
 Richard Perez is my guest. He's from Home Power Magazine. They're the ones who can tell you how to get energy independent. But funny thing, you know, at the end of the last hour, I asked Richard about you know going off grid, and he said, "Oh no, no, I don't recommend people go off the grid because the grid needs you." Now we're going to explore that a little bit. I wonder if he was being facetious or if in fact the grid really does need you. We'll find out in a moment. Would you? The grid needs you. You remember the thing with Uncle Sam? You know they still have it, right? Uncle Sam needs you with the pointing finger. Maybe we need Reddy Kilowatt or something. You know, a guy with a beard, maybe, and hair standing, of course, straight up. You know, like he'd been just hit by 5,000 volts, and he could say the grid needs you. Anyway, we're going to find out about that right now, Richard. What did you mean? Were you being facetious when you said the grid needs you,
@@ -1646,7 +1646,7 @@ Right.
 [01:46:59] Art Bell:  
 Because that's generating energy. All right, Richard Perez is my guest from Home Power Magazine, and I'm learning all kinds of things that I didn't know about the world around me. The latest being this car, that is so cool. When you consider it, stopping, going down hills, all of that is a potential energy generator, and he's using it. We'll be right back.
 
-[01:48:42] Ross Mitchell:  
+[01:48:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [01:49:23] Art Bell:  
@@ -1856,8 +1856,8 @@ It's going to be a lot late by then, and that's why I keep preaching the solar B
 [02:08:40] Art Bell:  
 All right, hold it right there, Richard. We'll be back, and we're going to take phone calls. If you have a question about energy, well, we're your people. So coming up in the next hour, we'll let all of you ask questions of Richard Perez from Home Power Magazine.
 
-[02:08:56] Ross Mitchell:  
-Find out more about tonight's guest. Log on to `coasttocoastam.com`. Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+[02:08:56] Ross Mitchell (recording):  
+Find out more about tonight's guest. Log on to `coasttocoastam.com`. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [02:11:11] Art Bell:  
 From the high desert in the middle of the night. Indeed, that would be us. Richard Perez from Home Power Magazine is my guest. We're going to tell you, by the way, how to get Home Power Magazine. That's only fair. Coming up in a little bit, and that could save you an awful lot of money. Richard Perez coming right up. I understand that I'm asking the impossible, and it is the impossible. But you know, somehow or another, what we're talking about is so important-the conservation of energy, the correct use of energy, and the harvesting of the natural energy that we're not harvesting is so damned important that I wish it could be separated from politics. Now, you know, in the course of the interview, it's already very apparent. Richard Perez is not a Bush guy at all, not even close. The problem, of course, with expressing publicly your political views is that you know about half the country goes, ah, he's a Bush basher, click, and you know the radio's off or they've stopped listening the moment they detect their favorite guy getting you know or they think he's getting bashed. If there was some way, Richard, to separate the politics from just the cold, hard facts of energy diminishing, energy availability, and ultimately a crisis and what's coming. I mean, all of that is just a fact that's ahead of us, Richard. And but you can't sell. You can't. You can't take it away from politics, can you?
@@ -2114,7 +2114,7 @@ You know, I don't know what to think. So I'm going to just pass on that. I reall
 [02:30:05] Art Bell:  
 But all right, hold it right there. We've got a break for the bottom of the hour. We'll get you on the line with Richard Perez from Home Power Magazine if you stay right where you are.
 
-[02:30:21] Ross Mitchell:  
+[02:30:21] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:32] Art Bell:  
