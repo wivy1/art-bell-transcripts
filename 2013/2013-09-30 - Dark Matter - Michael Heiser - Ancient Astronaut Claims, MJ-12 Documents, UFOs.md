@@ -637,7 +637,7 @@ Well, I would want proof, but in that in that scenario, I'd also want to know wh
 [01:59:16] Art Bell:  
 All right, hold it right there. We've got a break. What I want to do is open the phone lines. Okay, 1-855-REAL-UFO. That's 855-REAL-UFO for Michael Heiser. Should be a very very interesting discussion.
 
-[02:01:04] Ross Mitchell:  
+[02:01:04] Ross Mitchell (recording):  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:01:20] Art Bell:  
@@ -829,7 +829,7 @@ Well, I don't. I don't have a white Jesus. I have a Middle Eastern Jesus because
 [02:19:09] Art Bell:  
 Mike, hold it right there. I've got control of some software here, so stand by. We'll take a bit of an early break, and we'll be right back with Michael Heiser.
 
-[02:21:23] Ross Mitchell:  
+[02:21:23] Ross Mitchell (recording):  
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:21:37] Art Bell:  
