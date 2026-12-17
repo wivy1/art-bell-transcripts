@@ -2315,7 +2315,7 @@ Well, his astral body. I've sat up and still occupied half of my physical body. 
 [02:40:29] Caller 16 (Steve):  
 All right. See, I wasn't sure whether I should be talking to to Doctor Taylor or whether I should be talking to Whitley Strieber. The second problem that I had, the second weird happening that I had, we had moved away from the house that this happened in, and we moved into another place. And I was laying down on the bed one night. Had a bed coach pulled out watching TV. Well, I decided it's time to go to bed. I closed up the bed coach. I walked up the stairs. I got in bed upstairs. Now I hear the doorbell ring. The next thing I know, I'm standing beside the bed coach again.
 
-[02:41:04] Unknown Speaker 1:  
+[02:41:04] Albert Taylor:  
 Mmm,
 
 [02:41:04] Albert Taylor:  
