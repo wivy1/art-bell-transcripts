@@ -365,7 +365,7 @@ Tell you what, we don't have time to develop this properly. Hold on, stay right 
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:49] Art Bell:  
-Y'all just got to trust me when I tell you. If you can get access to a computer, go run into it now. Go to my website `www.artbell.com`. Go to the program section. Tonight's guest, Richard C. Hoagland, first hour. The D&M photographs. Take a look. There is no question about what's there. The only question is how did it get there? And there are only two answers to that question. One is they were there when they took the pictures. The implications of that are obvious. The other is somebody decided to put Arabic there broke the chain of custody of the photographs. Either one of those two answers, if what we see is what we see, is an incredible story. All right. So now we get to this part of it. I think it's important, and Richard has some 'splaining to do. He held onto these photographs for three years. Right, Richard?
+Y'all just got to trust me when I tell you. If you can get access to a computer, go run into it now. Go to my website `www.artbell.com`. Go to the program section. Tonight's guest, Richard C. Hoagland, first hour. The D&M photographs. Take a look. There is no question about what's there. The only question is how did it get there? And there are only two answers to that question. One is they were there when they took the pictures. The implications of that are obvious. The other is somebody decided to put Arabic there and broke the chain of custody of the photographs. Either one of those two answers, if what we see is what we see, is an incredible story. All right. So now we get to this part of it. I think it's important, and Richard has some 'splaining to do. He held onto these photographs for three years. Right, Richard?
 
 [00:22:57] Richard C. Hoagland:  
 Yes.
@@ -430,13 +430,13 @@ Because the other guys couldn't shoot.
 That's right.
 
 [00:29:12] Richard C. Hoagland:  
-Well, Malin keeps taking pictures all around the face, and we've got a mosaic up on the web tonight. If you go to `enterprisemission.com`, you will see a story called "Letters from Mars" at the very top. By the way, right under it, there is a link to the Pax Television Network. Our show is now up on the official lineup.
+Well, Malin keeps taking pictures all around the face, and we've got a mosaic up on the web tonight. If you go to `enterprisemission.com`, you will see a story called "Letters from Mars" at the very top. By the way, right under it, there is a link to the PAX Television Network. Our show is now up on the official lineup.
 
 [00:29:31] Art Bell:  
 Don't forget. Yeah, don't forget to remind me the date again, please.
 
 [00:29:36] Richard C. Hoagland:  
-April 27th, Friday evening, three weeks from tomorrow night. We will have a one-hour special on the Pax Television Network with all the people, including Van Flandern. He's going to be represented, you know, on that special with his various ideas. Basically, the history of the Cydonia investigation to date, including Arthur C. Clarke's provocative comments, and I've got another one for you tonight. Anyway, before we close this out, I want to know-
+April 27th, Friday evening, three weeks from tomorrow night. We will have a one-hour special on the PAX Television Network with all the people, including Van Flandern. He's going to be represented, you know, on that special with his various ideas. Basically, the history of the Cydonia investigation to date, including Arthur C. Clarke's provocative comments, and I've got another one for you tonight. Anyway, before we close this out, I want to know-
 
 [00:30:03] Art Bell:  
 What you have said is so serious.
@@ -496,7 +496,7 @@ Our friend Arthur-
 Arthur C. Clarke, Sir Arthur,
 
 [00:33:08] Richard C. Hoagland:  
-Has been up to it again. Well, come on, I've known him 30 years. I can call him Arthur. All right. He sent an email last Saturday, which was the launch of his spacecraft to Mars. Remember, we're going back to Mars, and on Saturday morning at eleven o'clock Eastern Time, 2001 Mars Odyssey, which NASA has officially named after my good friend, got it off to Mars. Right. Right. And apparently, it's the best launch they've had. The spacecraft has no problems. They're all grinning. It looks like it's going to really- it's going to do some amazing things when it gets there, and we'll do other shows about what it's going to find. But we have some specific predictions about what the instruments on the spacecraft are going to find.
+Has been up to it again. Well, come on, I've known him 30 years. I can call him Arthur. All right. He sent an email last Saturday, which was the launch of his spacecraft to Mars. Remember, we're going back to Mars, and on Saturday morning at 11:02 Eastern Time, 2001 Mars Odyssey, which NASA has officially named after my good friend, got it off to Mars. Right. Right. And apparently, it's the best launch they've had. The spacecraft has no problems. They're all grinning. It looks like it's going to really- it's going to do some amazing things when it gets there, and we'll do other shows about what it's going to find. But we have some specific predictions about what the instruments on the spacecraft are going to find.
 
 [00:33:47] Art Bell:  
 What do you think the odds are of it successfully getting there?
