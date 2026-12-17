@@ -408,7 +408,7 @@ All of them, all the ones that I I talk about and write about.
 Yes.
 
 [00:36:25] Katharina Wilson:  
-Are vivid. They are. When I- when I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the the experiences I chose to to to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
+Are vivid. They are. When I- when I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the the experiences I chose to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
 
 [00:36:58] Art Bell:  
 All right. All right. Well, then give me some of those that are very specific. Because what you described when you got your scoop mark, for example, where were you? Were you taken to a craft? What kind of a craft were you in? Who was this doctor? Was he- you said vaguely or fairly humanoid. Or-
@@ -650,7 +650,7 @@ So far, though, so good. No, no abnormalities.
 [00:59:52] Katharina Wilson:  
 No, and I'm the kind of person that I want to know the truth. I don't care what it is. You know, I don't care if the truth, one day, 20 years down the road, we find out that this was all chemically induced by the brain, and you had the scars because of stigmata. You know, I mean, I want the truth.
 
-And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and and and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data. That's right. So I, you know, it would it wouldn't be fair for me to say anything else. I mean, to believe anything else.
+And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data. That's right. So I, you know, it would it wouldn't be fair for me to say anything else. I mean, to believe anything else.
 
 But but right now, where I am now in my life and what I know and what I've learned from my experiences, I believe that they're real physical experiences.
 
@@ -857,7 +857,7 @@ Yes.
 I don't think any of us, when we were six years old or five years old, said, "Gee, I want to be an abductee, or I want to be abducted by aliens."
 
 [01:12:35] Art Bell:  
-Well, I'm sure there are some people, Katharina, who listen to this and think, "Oh, how romantic! Oh, it'd be great! Boy, what a story I'd have to tell! I'd be unique individual if this happened to me." I mean, there are people who, for their own reasons, maybe even self-esteem, Katharina would would would would like to have this happen.
+Well, I'm sure there are some people, Katharina, who listen to this and think, "Oh, how romantic! Oh, it'd be great! Boy, what a story I'd have to tell! I'd be unique individual if this happened to me." I mean, there are people who, for their own reasons, maybe even self-esteem, Katharina would like to have this happen.
 
 [01:12:56] Katharina Wilson:  
 Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
@@ -1057,7 +1057,7 @@ Pretty dim.
 Why?
 
 [01:24:25] Katharina Wilson:  
-Well, I- you know, I- I was thinking earlier that maybe I should just do a little speculating and not worry so much about you know what everybody's going to say about- you know, Dr. Overlade used to say, "Well, what- what do you think, Katharina? If you just let your fantasy or your your your imagination, you know, take this information forward?"
+Well, I- you know, I- I was thinking earlier that maybe I should just do a little speculating and not worry so much about you know what everybody's going to say about- you know, Dr. Overlade used to say, "Well, what- what do you think, Katharina? If you just let your fantasy or your imagination, you know, take this information forward?"
 
 [01:24:53] Art Bell:  
 Yes.
@@ -1337,7 +1337,7 @@ Humans, yeah,
 Yeah. Boy, the only other comment I'd like you to to touch on is you keep using what, quote, humans do, is- as if it was a justification. Well, we do experiments on animals. Well, we do this. Well, we do genetic, as if that were an excuse, as if that made it right. If it's abhorrent for humans to do it, why isn't it abhorrent for aliens to do it? And I'll get off the air and listen to your answer. Thank you very much.
 
 [01:41:17] Katharina Wilson:  
-Yeah. Well, I don't think it's good for aliens to experiment on people. You know, I'm not saying because humans experiment on others that it's okay for aliens to experiment on us. I'm just saying that if you were visiting a planet and and and studying the the beings or people on that planet, you're going to look at their behavior towards the other species on their planet. And all I'm saying when I bring that up is, as far as the alien to human, human to other species, is that I'm just glad that I'm not being treated as badly as I could be treated.
+Yeah. Well, I don't think it's good for aliens to experiment on people. You know, I'm not saying because humans experiment on others that it's okay for aliens to experiment on us. I'm just saying that if you were visiting a planet and studying the the beings or people on that planet, you're going to look at their behavior towards the other species on their planet. And all I'm saying when I bring that up is, as far as the alien to human, human to other species, is that I'm just glad that I'm not being treated as badly as I could be treated.
 
 [01:42:00] Art Bell:  
 Well,
