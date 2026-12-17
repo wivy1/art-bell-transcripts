@@ -120,7 +120,7 @@ No, sir. Because my first impression was that it was a balloon, and to satisfy m
 Gotcha.
 
 [00:10:27] Kim Shaffer:  
-And so happened, had a hot battery, had a camcorder, and an empty tape.
+And so happened, I had a hot battery, had a camcorder, and an empty tape.
 
 [00:10:34] Art Bell:  
 Look, that's very lucky. That's very lucky. And so you came back out with the binoculars and then began to take video, or were you sharing duties with someone else, or what?
@@ -150,7 +150,7 @@ Honestly. I do not know. I really, I have no idea. I would like to think that th
 Do you have a air base or something close to you, Kim?
 
 [00:13:06] Kim Shaffer:  
-There is an airport that, as a matter of fact, I called them right after the sighting, which was next thing I did.
+There is an airport that, as a matter of fact, I called them right after the sighting, which was the next thing I did.
 
 [00:13:13] Art Bell:  
 Oh, and what did they say?
@@ -483,7 +483,7 @@ Number three is that it's an advanced military craft of some sort that is being 
 Well, a given. But you know, if you're an extraterrestrial craft and you don't want to be seen, or gee, if you're a Area 51 type secret craft and you don't want to be seen, in either one of those cases, the last place you'd want to appear, it seems to me, would be adjacent to an air show where everybody be looking into the sky. What do you think?
 
 [00:38:52] Steve Cattola:  
-Well, you know that's a good point. The only thing I'd say is that if you didn't know where to look for this craft with the naked eye, you probably never see it.
+Well, you know that's a good point. The only thing I'd say is that if you didn't know where to look for this craft with the naked eye, you would probably never see it.
 
 [00:39:02] Art Bell:  
 You wouldn't have seen it.
@@ -738,7 +738,7 @@ Yes.
 Well, shows that's working, Peter.
 
 [00:58:18] Peter Davenport:  
-Yeah, we're pretty well known down in those that neck of the woods. Sue, you are an American hero, in my opinion. You're one of the best witnesses that we've been able to identify from that incident that Thursday night back in March of '97, but I have a specific question. My objective in having you on this evening is to lay to rest for the many, many people who are listening to us tonight, lay to rest once and for all for those listeners we have as to whether this object that went over your head, and I think you've answered the question already, could possibly have been Venus, as some people have suggested, or could possibly have been those military flares 80 miles to the southwest of Phoenix over Gila Bend firing range, or could possibly have been the Canadian aerobatic team, the Snowbirds, as has been suggested. What would your reaction to those proposals be, based on what you and your two sons and two daughters saw that night?
+Yeah, we're pretty well known down in those that neck of the woods. Sue, you are an American hero, in my opinion. You're one of the best witnesses that we've been able to identify from that incident that Thursday night back in March of '97, but I have a specific question. My objective in having you on this evening is to lay to rest for the many, many people who are listening to us tonight, lay to rest once and for all for those listeners we have as to whether this object that went over your head, and I think you've answered the question already, could possibly, could possibly have been Venus, as some people have suggested, or could possibly have been those military flares 80 miles to the southwest of Phoenix over Gila Bend firing range, or could possibly have been the Canadian aerobatic team, the Snowbirds, as has been suggested. What would your reaction to those proposals be, based on what you and your two sons and two daughters saw that night?
 
 [00:59:30] Art Bell:  
 Remember, this is family radio.
@@ -1090,7 +1090,7 @@ People say, wait a minute, you've got to listen to my report because you're the 
 Yes.
 
 [01:31:17] Peter Davenport:  
-The problem with listening to report over the telephone is after the person has told me the report, then two people know about it.
+The problem with listening to a report over the telephone is after the person has told me the report, then two people know about it.
 
 [01:31:24] Art Bell:  
 Yes.
@@ -1108,7 +1108,7 @@ Oh yeah.
 Dot-gov, dot-gov.
 
 [01:31:41] Peter Davenport:  
-A lot of people in government are interested in our cases. You know, I am. I sit up here. Not only do I take cases, but I ruminate on this subject aggressively. This is an intellectual challenge for me to explain what is going on with regard to UFOs. I am a person for whom it is a given that UFOs are present on this planet, and I've posted 27,000 reports to our website. Many of which I think, any one of which would support my statement, but I've gotten to the point where I'm now wondering what is the significance of all of this, and how are these I presume aliens we're talking about? How are they manifesting themselves on this planet? Are we to believe that they just fly by, go streaking by in the atmosphere, pull back up into space, and they're gone? Possibly, but I don't think so. Now, I'm the first to admit that terrestrial logic, the type of logic that you and I, as human beings on this speck of sand, have grown up with, does not apply. It doesn't necessarily give us any hint as to how aliens from other parts of our galaxy or universe would think, but it does not seem logical that they would come all this distance from another star, another galaxy, just whisk by for a matter of a few seconds and be gone. Doesn't make sense.
+A lot of people in government are interested in our cases. You know, I am. I sit up here. Not only do I take cases, but I ruminate on this subject aggressively. This is an intellectual challenge for me to explain what is going on with regard to UFOs. I am a person for whom it is a given that UFOs are present on this planet, and I've posted 27,000 reports to our website. Many of which I think, any one of which would support my statement, but I've gotten to the point where I'm now wondering what is the significance of all of this, and how are these I presume aliens we're talking about? How are they manifesting themselves on this planet? Are we to believe that they just fly by, go streaking by in the atmosphere, pull back up into space, and they're gone? Possibly, but I don't think so. Now, I'm the first to admit that terrestrial logic, the type of logic that you and I, as human beings on this speck of sand, have grown up with, does not apply. It doesn't necessarily give us any hint as to how aliens from other parts of our galaxy or universe would think, but it does not seem logical that they would come all this distance from another star or another galaxy, just whisk by for a matter of a few seconds and be gone. Doesn't make sense.
 
 [01:33:17] Art Bell:  
 And the other, well, here is the other thing that doesn't make sense: why we got to talk about government? We all know they're here. We have sightings ad nauseam.
@@ -1405,7 +1405,7 @@ Uh-huh. Well, I knew that was a hard question for you to answer. I mean, really,
 Yeah. Well, I've changed a lot, Art. I just had my 56th birthday last Sunday. I am struck by how different many of my attitudes are today than they were just 10 years ago. Capital punishment, case in point. For probably the first 40 years of my life, I accepted it without really thinking about it, without really challenging it. And now, I am very uncomfortable with the notion that the government, a government, any government, is empowered to take the life of one of its citizens. After all, that legal system is intended to protect society, not to extract a pound of flesh.
 
 [02:07:41] Art Bell:  
-Well, we're pretty far adrift here, but that's a very interesting statement, and I might be very interested in taking you on with regard to that a little bit, because I think there are crimes that justify the death penalty. I really do, and maybe some crimes that would shock you. But that issue aside, we'll get the phones shortly with Peter Davenport. Now, what I want to do, I want to be very specific about what I want to do. I don't want to take report sightings. I want to talk about the general state of ufology and the knowledge that our government probably has, and how you feel about all of that now, instead of reports, that's what we're going to be looking for when we get back. Stay right where you are.
+Well, we're pretty far adrift here, but that's a very interesting statement, and I might be very interested in taking you on with regard to that a little bit, because I think there are crimes that justify the death penalty. I really do, and maybe some crimes that would shock you. But that issue aside, we'll get to the phones shortly with Peter Davenport. Now, what I want to do, I want to be very specific about what I want to do. I don't want to take report sightings. I want to talk about the general state of ufology and the knowledge that our government probably has, and how you feel about all of that now, instead of reports, that's what we're going to be looking for when we get back. Stay right where you are.
 
 [02:09:58] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1498,7 +1498,7 @@ Yeah, it is.
 Dig into that. How do you think right now religion is handling it? And or I guess more importantly, if a major event occurs, an undeniable smoking gun, they are here event. How do you think it will be handled?
 
 [02:17:04] Peter Davenport:  
-Yeah, interestingly, I'm approached by a lot of people who are members of churches or in religion in one respect or another, and they, to my great pleasure, they are much more intrigued by this question of UFOs than would have guessed. Some people, of course, interpret it as being demonic. Other people say, well, there could be good aliens and then bad aliens. After all, when you wander into the forest, what are the animals like?
+Yeah, interestingly, I'm approached by a lot of people who are members of churches or in religion in one respect or another, and they, to my great pleasure, they are much more intrigued by this question of UFOs than I would have guessed. Some people, of course, interpret it as being demonic. Other people say, well, there could be good aliens and then bad aliens. After all, when you wander into the forest, what are the animals like?
 
 [02:17:36] Art Bell:  
 Well, many interpret it as demonic, Peter, more than you would imagine.
@@ -1600,7 +1600,7 @@ Just as an aside, you know, Tip O'Neill once said he said all politics really is
 Yeah.
 
 [02:23:53] Peter Davenport:  
-That the easiest way through this intimidating forest of responsibility to sort of conform and try to avoid hitting the trees squarely on and trying to slip between them as you go through the forest.
+That the easiest way through this intimidating forest of responsibility is to sort of conform and try to avoid hitting the trees squarely on and trying to slip between them as you go through the forest.
 
 [02:24:07] Art Bell:  
 The other thing he said was that people just, it's not possible to shock them anymore, and he's got a point there too.
@@ -1615,7 +1615,7 @@ Yes.
 And you sort of lose certain elements of your individuality. I think the caller has some very good insight into what's going on.
 
 [02:25:01] Art Bell:  
-Yeah, and indeed he does. I mean, this would be if you consider the majority of society be this way. It would be a very easy society to manipulate.
+Yeah, and indeed he does. I mean, this would be if you consider the majority of society to be this way. It would be a very easy society to manipulate.
 
 [02:25:12] Peter Davenport:  
 Oh yeah.
@@ -1993,7 +1993,7 @@ And so religion is a big factor in ufology, probably a big factor in the secrecy
 Absolutely, resolution of the UFO phenomenon is going to say a great deal about religion. Perhaps there's. I feel that's the case. Yeah, it is a very big issue, and I agree. This may be the reason that government does not want us even thinking along the lines of UFOs, and I think they spend a lot to disseminate disinformation to keep our minds off of it or to stir the pot and muddle it terribly.
 
 [02:48:31] Art Bell:  
-Well, Brookings, of course, reached certain conclusions. I really don't believe, Peter, that Brookings was wrong then or is wrong now. In other words, I feel that complete disclosure would be so upsetting to a lot of people's faith systems that there would be disruption at a level that government couldn't begin to control or tolerate.
+Well, Brookings, of course, reached certain conclusions. I really don't believe, Peter, that Brookings was wrong then or is wrong now. In other words, I feel that a complete disclosure would be so upsetting to a lot of people's faith systems that there would be disruption at a level that government couldn't begin to control or tolerate.
 
 [02:49:00] Peter Davenport:  
 Yeah, that is possible. But I go back to the point I made when we were last together in November. Art, good, bad, or indifferent outcome. I feel the government has a responsibility to its citizens to let them know the truth. After all, there may be somebody in that population, somebody among those citizens, who may come up with the solution to the problem.
