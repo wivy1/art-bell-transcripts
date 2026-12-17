@@ -77,10 +77,10 @@ Oh really?
 Yeah, I think she might have.
 
 [00:09:24] Caller 1:  
-Why don't why I think she? Well,
+Why don't why I think she?
 
 [00:09:27] Art Bell:  
-She would not have told you who she is.
+Well, she would not have told you who she is.
 
 [00:09:29] Caller 1:  
 No, I know, but now I recognize her. Yeah, black hair, long black hair,
