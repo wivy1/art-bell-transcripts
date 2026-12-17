@@ -113,10 +113,10 @@ Yes, sir.
 In the book of Genesis, this is a UFO alien after death, whatever kind of reference you want to make of it. Lucifer was kicked out of heaven and cast to the earth, and basically from that time on, Lucifer was never allowed to leave, or his or the demons were never allowed to leave this earth after the war with Michael. Yeah, and it's also said in Revelation that Lucifer now Satan could appear as even an angel of light. He can appear basically as anything, and the angels were super geniuses.
 
 [00:19:25] Art Bell:  
-Well, I mean, you know what? I don't think we're going to be all that hard to fool. He may appear as an angel; that would do it, or anything else that appears good. We wouldn't be all that hard to fool, would we? We have very fixed ideas, thanks to Hollywood, of what good and evil are. So I don't think we'd be real difficult to fool. West of the Rockies, you're on the air. Hi,
+Well, I mean, you know what? I don't think we're going to be all that hard to fool. He may appear as an angel; that would do it, or anything else that appears good. We wouldn't be all that hard to fool, would we? We have very fixed ideas, thanks to Hollywood, of what good and evil are. So I don't think we'd be real difficult to fool. West of the Rockies, you're on the air.
 
 [00:19:45] Caller 3:  
-How's it going, Art?
+Hi. How's it going, Art?
 
 [00:19:46] Art Bell:  
 It's going.
