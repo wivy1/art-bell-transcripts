@@ -26,7 +26,7 @@ Yeah, I am being a little facetious. I would probably just sit back and wait. It
 Yeah, if they looked at our planet and said, "What a beautiful, blue, wonderful planet! Look at all the water and the natural resources." But we don't have to invade. We just have to wait a little longer, and it'll all be ours.
 
 [00:14:15] Caller 1:  
-Pretty much, and if they've got the technology to get here, they might be able to time travel into the future a few thousand years. You know, things clean it clean themselves up, and they can grab the resources. You know, that's assuming that you know another breed of ape doesn't evolve.
+Pretty much, and if they've got the technology to get here, they might be able to time travel into the future a few thousand years. You know, things clean it clean themselves up, and they can grab the resources. You know, that's assuming that you know another breed of ape doesn't evolve or something.
 
 [00:14:32] Art Bell:  
 Yeah, it's true. All right. Well, I get it, and I kind of agree. Now, would they monitor us? Yes, and that's probably what we're seeing in our skies. We're seeing all kinds of things, and I'm sure that we're being monitored, and probably have been since '47. That's when most say it began. West of the Rockies, you are on the air.
@@ -187,7 +187,7 @@ Huh. Is there any missing time or any other effect that you had from it?
 Yes. Yes, I be having crazy dreams about it too.
 
 [00:24:47] Art Bell:  
-Well, maybe something happened to you. Sometimes the only way to really find out about something like that is to go back and have somebody hypnotically regress you. It wouldn't seem like the Bronx would be a place that would be UFO-infested, but on the other hand, why not? Because in the Bronx, you'd hardly ever take a moment to look up, would you? Wouldn't spend a lot of time with the sky. And in most cities, to be honest, most people they don't. They just they keep their eyes straight ahead, looking out for danger. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. First time caller line. You are on. Hello. Hi.
+Well, maybe something happened to you. Sometimes the only way to really find out about something like that is to go back and have somebody hypnotically regress you. It wouldn't seem like the Bronx would be a place that would be UFO-infested, but on the other hand, why not? Because in the Bronx, you'd hardly ever take a moment to look up, would you? Wouldn't spend a lot of time with the sky. And in most cities, to be honest, most people they don't. They just they keep their eyes straight ahead, looking out for danger. West of the Rockies, you're on the air. Hello. Going once, going twice, gone. First time caller line. You are on the air. Hello. Hi.
 
 [00:25:30] Caller 6 (Tom):  
 This is this?
@@ -232,7 +232,7 @@ Well, see, I grew up next to my grandmother's house, and well, that was the firs
 Okay, but what does that have to do with ghosts?
 
 [00:26:58] Caller 6 (Tom):  
-Well, the ghosts were there already. The ghosts-that was the first place I seen the ghosts. But the aliens are coming in next. The thing is, and my parents still live in denial over this. And like, finally, my sister came out of denial last year over this. But as a kid, there was one time I went out and I was drinking again a glass of water, and all of a sudden I looked up and there was five lights shining down on my grandmother's barn. And I completely, you know, freaked out. And I'm-it took me about two minutes to finally start yelling at my father. To my father, and my father came out there. My sister finally admits that this happened. My parents still live in denial. They-they don't believe that this happened still.
+Well, the ghosts were there already. The ghosts-that was the first place I seen the ghosts. But the aliens are coming in next. The thing is, and my parents still live in denial over this. And like, finally, my sister came out of denial last year over this. But as a kid, there was one time I went out and I was drinking again a glass of water, and all of a sudden I looked up and there was five lights shining down on my grandmother's barn. And I completely, you know, freaked out. And I'm-it took me about two minutes to finally start yelling at my father. To my father, and my father came out there. My sister finally admits that this happened. My parents still live in denial. They don't believe that this happened still.
 
 [00:27:43] Art Bell:  
 So they actually saw it and deny it.
@@ -292,7 +292,7 @@ And we know with all these videos that are being sold and all these workshops th
 Oh no, you're wrong. No, no, no, no, you're way wrong. We've had many of Ed's students call on the air and say they had a great time in his workshops.
 
 [00:29:53] Caller 7 (Mike):  
-Oh wow! Did they give any specific answers or any kind of things that they remote viewed that they
+Oh wow! Did they give any specific answers or any kind of things that they remote viewed that they shared?
 
 [00:29:59] Art Bell:  
 Many times, yes, sir.
@@ -340,13 +340,13 @@ Hey, well, doggone! This is great. I'm calling from Bakersfield, California.
 Wonderful.
 
 [00:32:24] Caller 8:  
-And you probably talked to him before. Hey, you know what I was thinking? You had these people on here who were talking about magnetism and UFO crafts and how the government has things. Now, I figure you know you have a lot of us listeners here. We're all family. I've been living in your family here for over ten years right now. And why don't you ask us to donate a dollar a month so that you can get cheaper? Well, so that we can remember that guy you had years ago. I bought his book, Doug Ruby.
+And you probably talked to him before. Hey, you know what I was thinking? You had these people on here who were talking about magnetism and UFO crafts and how the government has things. Now, I figure you know you have a lot of us listeners here. We're all family. I've been living in your family here for over ten years right now. And why don't you ask us to donate $1 a month so that you can get cheaper? Well, so that we can remember that guy you had years ago. I bought his book, Doug Ruby.
 
 [00:32:58] Art Bell:  
 Oh, yes.
 
 [00:32:59] Caller 8:  
-Okay, his book. I've only bought two books off your people there, but you know those crop circles. He shows you. So you want to get some people together who can build a craft, and those who have the instructions and have the money for it. You see, now you can afford, Art, to go up there and ride around the spaceships. You know, average Joe here make fifty grand or less. We can't actually afford that. But you have all these experts coming out here talking about that they know the secrets of anti gravity and can and they write these books on it. And we want to find out who's got the truth. And with enough money, you know, I'd be more than happy to give you a dollar a month. You know, considering if most of your listeners did that, you orchestrated so that somebody with some property would come out there and maybe take shifts. I'd be happy to work on a project like that, and try to find out what works and what doesn't work before the big rock comes and gets us, or you know, the new the thirteenth planet. Whatever happens, if Uncle Sam is doing this stuff already, which you seem to you know is good, pretty good chance there is, we can do the same thing too. And if it costs money, I'll bet you if you ask, a lot of people would send you a buck a month so to be able to afford something like that. And you got all those Art’s Parts and everything that you don't use. And I think you know you should do that. Be our leader and make something happen.
+Okay, his book. I've only bought two books off your people there, but you know those crop circles. He shows you. So you want to get some people together who can build a craft, and those who have the instructions and have the money for it. You see, now you can afford, Art, to go up there and ride around the spaceships. You know, average Joe here make fifty grand or less. We can't actually afford that. But you have all these experts coming out here talking about that they know the secrets of anti gravity and can and they write these books on it. And we want to find out who's got the truth. And with enough money, you know, I'd be more than happy to give you $1 a month. You know, considering if most of your listeners did that, you orchestrated so that somebody with some property would come out there and maybe take shifts. I'd be happy to work on a project like that, and try to find out what works and what doesn't work before the big rock comes and gets us, or you know, the new the thirteenth planet. Whatever happens, if Uncle Sam is doing this stuff already, which you seem to you know is good, pretty good chance there is, we can do the same thing too. And if it costs money, I'll bet you if you ask, a lot of people would send you a buck a month so to be able to afford something like that. And you got all those Art’s Parts and everything that you don't use. And I think you know you should do that. Be our leader and make something happen.
 
 [00:34:17] Art Bell:  
 All right. Well, first of all, I am certainly not rich enough, nor do I know anybody who is to go be riding around in rocket ships. Save those who have booked a passage on the space shuttle for a short period of time. I guess you can pay for that around $20 million is what I hear the going rate is. But I'm certainly nowhere near that category. Thank you. East of the Rockies, you're on the air.
@@ -397,7 +397,7 @@ The reincarnated Marilyn?
 Right, right. Do you know where she is?
 
 [00:36:13] Art Bell:  
-No, I'm going to have to I'm going to have to refer you to George on that one.
+No, I'm going to have to refer you to George on that one.
 
 [00:36:17] Caller 9:  
 Okay, okay.
@@ -1546,7 +1546,13 @@ I'm not-I'm not saying people should never try to fight, but it sounds like in y
 Yeah, I agree. Bob, in Tulsa, Oklahoma. You're on with Stanley.
 
 [02:32:10] Caller 24 (Bob):  
-Hey, Art. How's it going tonight? I just heard that call and maybe I'm just a good old Okie boy, but doing something like that, in my opinion, simply encourages people like that to do things like that in the future. You know, to go ahead and prey on innocent people.
+Hey, Art. How's it going tonight?
+
+[02:32:12] Art Bell:  
+Fine.
+
+[02:32:13] Caller 24 (Bob):  
+I just heard that call and maybe I'm just a good old Okie boy, but doing something like that, in my opinion, simply encourages people like that to do things like that in the future. You know, to go ahead and prey on innocent people.
 
 [02:32:30] Art Bell:  
 What would you have done?
@@ -1576,7 +1582,7 @@ You know, part of me likes what the caller is saying. I mean, I'm not a criminal
 Stanley, I've got to stop you. I've got to stop you. The show is over. It's been a pleasure. The book is The Birthday Party: A Memoir of Survival. My friend, thank you.
 
 [02:36:38] Stanley Alpert:  
-Thanks a lot, Art. Thanks having me on.
+Thanks a lot, Art. Thanks for having me on.
 
 [02:36:40] Art Bell:  
 Good night, all.
