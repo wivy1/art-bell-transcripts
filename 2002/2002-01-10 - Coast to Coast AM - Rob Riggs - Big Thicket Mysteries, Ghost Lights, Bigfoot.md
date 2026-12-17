@@ -89,7 +89,7 @@ Correct. Now, the Big Thicket is what is a name that has traditionally been give
 Okay.
 
 [00:05:42] Rob Riggs:  
-This is roughly between the Trinity River, the lower Trinity River, which is just east of Houston, about to the Louisiana border. And it's the region is about 60, 70 miles wide and about the same distance north to south, and it encompasses the two biggest river swamp systems in East Texas and many valleys marshes.
+This is roughly between the Trinity River, the lower Trinity River, which is just east of Houston, about to the Louisiana border. And it's the region is about 60, 70 miles wide and about the same distance north to south, and it encompasses the two biggest river swamp systems in East Texas and many bayous, marshes.
 
 [00:06:12] Art Bell:  
 Oh, I want to stop you. Yes, for just one moment.
@@ -197,7 +197,7 @@ Right.
 Instead of considering that we have an important find here that may be a link, they don't want to think about that, so they just they put it up on the shelf. Pretty crazy, huh?
 
 [00:13:26] Rob Riggs:  
-Yep. Well, now what I was going to say about these Karankawas is that, and many now. If you can imagine a male warrior Karankawa, seven feet tall, he's got black hair down past his waist. He's wearing animal skins, and they were known to have covered their bodies with mud to keep off and alligator or shark oil to keep off the mosquitoes in the marshes. If you can imagine that you're in the woods and dim light and shadow, and you were to come across one of those, it would look like he was covered with hair.
+Yep. Well, now what I was going to say about these Karankawas is that, and many now. If you can imagine a male warrior Karankawa, seven feet tall, he's got black hair down past his waist. He's wearing animal skins, and they were known to have covered their bodies with mud to keep off and alligator or shark oil to keep off the mosquitoes in the marshes. If you can imagine that you're in the woods in dim light and shadow, and you were to come across one of those, it would look like he was covered with hair.
 
 [00:14:02] Art Bell:  
 Well,
@@ -278,7 +278,7 @@ All right, hold it right there. We're at the bottom of the hour. He's I'm sure h
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:28] Art Bell:  
-It certainly is, and I just got a very interesting fast blast. This is interesting. I'm not going to give the name of the person who sent it from Bangor, Maine. But it says, "Art, when I was a kid in Boston, and obviously he's older now, right? I met a man who represented himself as you, meaning me, Art Bell. Was it you or an impostor? Now, get this, folks. If it was you, I told you all about time travel and about the future. If it was, it wasn't you. Let me know." This person might want to send me an email for any further communication. Back now into the thicket with Rob Riggs, who wrote a book that you can find out about on my website and of course `amazon.com` and so forth and so on. It's called "In the Big Thicket: On the Trail of the Wild Man." Here's Rob again. Okay, Rob, question for you, if you don't mind. With regard to either one of these classes, you know, the wild man or Sasquatch or Bigfoot, whatever you want to call it, what are the reports that you consider perhaps credible involving what they can do that to us seems paranormal?
+It certainly is, and I just got a very interesting fast blast. This is interesting. I'm not going to give the name of the person who sent it from Bangor, Maine. But it says, "Art, when I was a kid in Boston, and obviously he's older now, right? I met a man who represented himself as you, meaning me, Art Bell. Was it you or an impostor? Now, get this, folks. If it was you, I told you all about time travel and about the future. If it was or wasn't you, let me know." This person might want to send me an email for any further communication. Back now into the thicket with Rob Riggs, who wrote a book that you can find out about on my website and of course `amazon.com` and so forth and so on. It's called "In the Big Thicket: On the Trail of the Wild Man." Here's Rob again. Okay, Rob, question for you, if you don't mind. With regard to either one of these classes, you know, the wild man or Sasquatch or Bigfoot, whatever you want to call it, what are the reports that you consider perhaps credible involving what they can do that to us seems paranormal?
 
 [00:24:00] Rob Riggs:  
 Well, the James Swan, who is a professor at Cal State Davis, did a study in the Pacific Northwest about 12 years ago, and he noted that a typical Bigfoot sighting involved a feeling of charged energy in the atmosphere, and then you would hear. Typically, you would hear a howling sound. Sometimes you would smell a musky odor. Then people would see. Frequently, would see the wild man or the Sasquatch or the Bigfoot in a range of usually a few miles over a period of a few days, and then it would simply vanish. And many times there have been search parties put together and posses going out with bloodhounds and so on.
@@ -290,7 +290,7 @@ Yeah,
 People still they have failed. They have failed to find any of them.
 
 [00:25:16] Art Bell:  
-A lot of people don't know that's true. That these stories have been sort of more than just stories. So much so that yeah, posses have been formed. People have gone out in mass looking for these things, and they are just gone.
+A lot of people don't know that's true. That these stories have been sort of more than just stories. So much so that yeah, posses have been formed. People have gone out en masse looking for these things, and they are just gone.
 
 [00:25:31] Rob Riggs:  
 Right. Now, this is why, Art. You know, there's two basic schools in regard to the Bigfoot phenomenon, and that is what they call the flesh and blood, and the paranormal.
@@ -623,7 +623,7 @@ It actually had it actually has different phases that it can you know that it ca
 Who caught these photographs as it manifested like this? Wow.
 
 [00:41:02] Rob Riggs:  
-My friend and Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this is really interesting. We went to the ghost road, and drove about halfway down the link. And in the distant, we in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
+My friend and Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this is really interesting. We went to the ghost road, and drove about halfway down the length. And in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
 
 [00:41:37] Art Bell:  
 Hold your story. Hold your no. Hold your story right there. It'll be a cliffhanger during the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `mysteriousdimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
@@ -956,13 +956,13 @@ Right.
 Yeah, absolutely.
 
 [01:01:16] Rob Riggs:  
-And you know if you've ever read you know like John Michell and John Keel a number of people written about this. Ted Holiday.
+And you know if you've ever read you know like John Michell and John Keel a number of people have written about this. Ted Holiday.
 
 [01:01:25] Art Bell:  
 Yes.
 
 [01:01:26] Rob Riggs:  
-Wrote a very famous book called the Dragon and the Disc. Apparently, one of the functions of these lines was to connect power points and to facilitate the flow of energy on these lines that they call the serpent power and so on.
+Wrote a very famous book called *The Dragon and the Disc*. Apparently, one of the functions of these lines was to connect power points and to facilitate the flow of energy on these lines that they call the serpent power and so on.
 
 [01:01:45] Art Bell:  
 There's an interesting thought.
@@ -1367,7 +1367,7 @@ I am actually from the Beaumont area. Well, I grew up there and graduated high s
 So you've seen all of this yourself.
 
 [01:28:24] Caller 1:  
-I have seen this myself. Yes, I have more than once. I think twice. The one time I went out there, we did not see anything, but I, you know, you never know. I guess it was just one of those things. But I've seen it twice out in Saratoga, on the Bragg Road. It was, it's kind of a, like you were saying earlier, it's kind of a thing that you do when you're in high school and you're young and you want to go out and drink and party and have a good time. And it's like a rite of passage in Southeast Texas, or exactly, exactly. I mean, there's a lot of rites of passage, I guess, in Southeast Texas as far as the Big Thicket goes. Well, I went on a lot of camping trips out there and saw a lot of weird things then too. Well, I know Camp Ireland is a Boy Scout camp up in there, and they had a lot of strange lights around Camp Ireland when I was a kid going to Scout camp up there.
+I have seen this myself. Yes, I have more than once. I think twice. The one time I went out there, we did not see anything, but I, you know, you never know. I guess it was just one of those things. But I've seen it twice out in Saratoga, on the Bragg Road. It was, it's kind of a, like you were saying earlier, it's kind of a thing that you do when you're in high school and you're young and you want to go out and drink and party and have a good time. And it's like a rite of passage in Southeast Texas, or exactly, exactly. I mean, there's a lot of rites of passage, I guess, in Southeast Texas as far as the Big Thicket goes. Well, I went on a lot of camping trips out there and saw a lot of weird things then too. Well, I know Camp Urland is a Boy Scout camp up in there, and they had a lot of strange lights around Camp Urland when I was a kid going to Scout camp up there.
 
 [01:29:12] Art Bell:  
 I know this. I know that a lot of horror movies begin on a road like that late at night, and usually there's some loving going on, and then all that's left after it is just pieces and gore. Well,
