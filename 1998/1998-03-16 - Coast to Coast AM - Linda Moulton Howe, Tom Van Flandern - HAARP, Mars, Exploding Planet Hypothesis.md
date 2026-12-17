@@ -89,7 +89,7 @@ Well, we had a. At this point, the answer, the simple answer, is no. But that's 
 All right, we're going to have to hold it right there. I'm Art Bell and from the High Desert this is Coast to Coast AM.
 
 [00:19:30] Ross Mitchell:  
-Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
+To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:19:57] Art Bell:  
 Once again, here I am, and we will continue with Linda Moulton Howe's interview in just a moment. Boy, do I have some bones to pick with this ionospheric physicist, and we'll pick them at the end of the interview. Philadelphia, to continue the interview, here is Linda Moulton Howe. Linda?
