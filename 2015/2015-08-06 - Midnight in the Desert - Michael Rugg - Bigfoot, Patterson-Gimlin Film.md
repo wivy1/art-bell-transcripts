@@ -727,7 +727,13 @@ Okay. The Patterson.
 Instinctive.
 
 [00:59:03] Art Bell:  
-I'm sorry. Go ahead. No, no, I was just going to say the Patterson film is pretty much regarded as you know Bigfoot gold, as the best. Would you say that's true?
+I'm sorry.
+
+[00:59:04] Michael Rugg:  
+Go ahead.
+
+[00:59:04] Art Bell:  
+No, no, I was just going to say the Patterson film is pretty much regarded as you know Bigfoot gold, as the best. Would you say that's true?
 
 [00:59:16] Michael Rugg:  
 100%.
