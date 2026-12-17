@@ -2351,7 +2351,10 @@ First time caller line, you're on the air with David Adair. Hello.
 Hello.
 
 [03:06:52] Art Bell:  
-Where are you? Call toll free 1-800-618-8255.
+Where are you?
+
+[03:06:54] Art Bell (recording):  
+Call toll free 1-800-618-8255.
 
 [03:06:59] Caller 12 (Francis):  
 David mentioned first.
