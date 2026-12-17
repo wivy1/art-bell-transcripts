@@ -575,7 +575,7 @@ That's right. The Majestic Twelve, and it was actually supposed to be the ones t
 Yeah, cover for the public.
 
 [01:02:47] Merle Haggard:  
-Right. And anyway, he wound up with those files, and I've been extremely interested. I have read in State of Boston just about everything that happened on that Roswell thing down there. It's and
+Right. And anyway, he wound up with those files, and I've been extremely interested. I have read and stayed abreast of just about everything that happened on that Roswell thing down there. It's and
 
 [01:03:03] Art Bell:  
 Did you see the Air Force news conference?
@@ -821,7 +821,13 @@ I don't remember that. You know, it's hard to see the sky light up from the from
 Right.
 
 [01:30:37] Merle Haggard:  
-Unless you have reason to be looking up, you might miss something like that. And I was working about twelve hours some great years in the music.
+Unless you have reason to be looking up, you might miss something like that. And I was working about twelve hours a day in nightclubs and hosting a show on the rock and roll station at 11 o'clock every night.
+
+[01:30:51] Art Bell:  
+Were you?
+
+[01:30:52] Merle Haggard:  
+Yeah, and was having some great years in the music.
 
 [01:31:00] Art Bell:  
 You worked in rock and roll.
@@ -1067,7 +1073,7 @@ That's the moment you're just about to go under. He woke me up. Out in the bus, 
 That is an incredible story.
 
 [01:53:49] Merle Haggard:  
-It was something. I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. Can you think of his name?
+It was something. I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. I can't think of his name.
 
 [01:54:11] Art Bell:  
 Well, anyway, it's a grand.
@@ -1436,7 +1442,7 @@ I'm from Milwaukee.
 Milwaukee, all right.
 
 [02:21:17] Caller 3:  
-And I wanted to call about some of your earliest recording.
+And I wanted to call about some of your earliest recordings.
 
 [02:21:24] Merle Haggard:  
 Okay. I love you.
@@ -1694,7 +1700,7 @@ We've got exactly one more hour in yours, if I can have for it.
 I'm up for it.
 
 [02:31:47] Art Bell:  
-Well, then you'll stay there. We're going to break here at the hour. My guest is an absolute legend. If you're looking for him, it's what we have phone lines for, and so I assume you do have questions. I'm Art Bell, and this, of course, is Coast to Coast AM. Back now to Merle Haggard, and Merle, here's the facts I want to read you. I recall Mr. Haggard when I was growing up in East Bakersfield in the '50s and '60s. I was a boy at the time, and I remember him to be a near desperado musician, always at the forefront of the local country music, and always in trouble with the law. Please ask Merle about his memories of Bakersfield in the '50s and '60s, most particularly how the country music scene in the honky tonks along the Edison Highway affected his music style. And did he play with cousin Herb Henson, Buck Owens, or Rose Maddox? Did he work for or know Semie Moseley? Can he tell us his most memorable experience from that time? Merle,
+Well, then you'll stay there. We're going to break here at the hour. My guest is an absolute legend. If you're looking for him, it's what we have phone lines for, and so I assume you do have questions. I'm Art Bell, and this, of course, is Coast to Coast AM. Back now to Merle Haggard, and Merle, here's the fax I want to read you. I recall Mr. Haggard when I was growing up in East Bakersfield in the '50s and '60s. I was a boy at the time, and I remember him to be a near desperado musician, always at the forefront of the local country music, and always in trouble with the law. Please ask Merle about his memories of Bakersfield in the '50s and '60s, most particularly how the country music scene in the honky tonks along the Edison Highway affected his music style. And did he play with cousin Herb Henson, Buck Owens, or Rose Maddox? Did he work for or know Semie Moseley? Can he tell us his most memorable experience from that time? Merle,
 
 [02:33:23] Merle Haggard:  
 I did know Semie Moseley, and I did work with cousin Herb and Buck Owens and Rose Maddox and all those people that he mentioned. And what was the last part of the question?
