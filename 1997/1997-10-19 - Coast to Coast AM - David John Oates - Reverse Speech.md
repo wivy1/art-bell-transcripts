@@ -1301,7 +1301,7 @@ I've got you,
 [01:00:27] David John Oates:  
 Dear demented girl. See, and part of the issue in determining what reversals mean. See, you've got to realize they don't come in long, elaborate sentences. They're very they're almost like footnotes from the unconscious. You'll get four or five words, and it's condensed down, so you don't get this encyclopaedia definition, and it's a different language, a different feel. And once you get used, I mean, that's what training is all about. I'm probably half of my training program of my year course is spent in actually teaching people how to decipher what they mean. And okay, so then we got another one on you coming up. And what we're seeing in Mark Fuhrman, though, at least so far, is a fairly compassionate man. Both of these reversals are reversals of compassion. These people don't have love, dear demented girls. And as you start to move on, this is you next. And here we go.
 
-[01:01:28] Art Bell:  
+[01:01:28] Art Bell (recording):  
 And then I guess became, as you said, a battle for territory and what they did control they were selling in, and what they wanted control they fought for.
 
 [01:01:38] David John Oates:  
