@@ -1958,16 +1958,16 @@ Way up there. Yep. Okay. You're going to take a cruise up here pretty quick. Tha
 All right.
 
 [02:44:13] Caller 20:  
-Did you mention the other night that there was a fire on on Mir.
+Did you mention the other night that there was a fire on on Mir?
 
 [02:44:18] Art Bell:  
 Yes, sir, I did.
 
 [02:44:19] Caller 20:  
-What I haven't heard a thing about
+What? I haven't heard a thing about it.
 
 [02:44:21] Art Bell:  
-It. Well, there. I'll try and get some more information for you on that. But there indeed was a fire on Mir. We discussed it rather extensively with Richard Hoagland, and I've read a number of reports. So I'll try and catch you up on that. If you have a question for Lori, go ahead.
+Well, there. I'll try and get some more information for you on that. But there indeed was a fire on Mir. We discussed it rather extensively with Richard Hoagland, and I've read a number of reports. So I'll try and catch you up on that. If you have a question for Lori, go ahead.
 
 [02:44:36] Caller 20:  
 I do. Lori, all all you said tonight is is really very positive. I have been ordered by the masters or whoever to prepare a place. Do that.
