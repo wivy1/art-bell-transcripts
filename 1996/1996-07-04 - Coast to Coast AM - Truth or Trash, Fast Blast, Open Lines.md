@@ -1165,7 +1165,7 @@ No, no, no, he said I believe he said $72,000. Isn't that right, Roger?
 [00:55:40] Caller 25 (Roger):  
 Yep, that's right.
 
-[00:55:41] Unknown Speaker 2:  
+[00:55:41] Caller 27:  
 So he said he said that both at the same time.
 
 [00:55:44] Art Bell:  
@@ -1812,7 +1812,7 @@ Oh, it's too sick of a thought. I'm going to say trash.
 [01:20:50] Art Bell:  
 Trash. All right. It's something you would not hope to be true.
 
-[01:20:53] Unknown Speaker 3:  
+[01:20:53] Unknown Speaker 2:  
 No.
 
 [01:20:54] Art Bell:  
