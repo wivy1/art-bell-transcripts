@@ -2042,13 +2042,13 @@ I was hoping we forgot that story.
 No.
 
 [01:46:23] Marilyn Schlitz:  
-Yeah. Well, we did one night. I was with a couple friends, and we were at a conference that was located at university that was right on a cemetery grounds, and we went walking through the cemetery just because it's the place that one walked. And under the full moon, we decided to pay homage to Diana, the goddess of the moon. Every time we came to a crosswalk, you know, we were just goofing, you know.
+Yeah. Well, we did. One night I was with a couple friends, and we were at a conference that was located at a university that was right on a cemetery grounds, and we went walking through the cemetery just because it's the place that one walked. And under the full moon, we decided to pay homage to Diana, the goddess of the moon, every time we came to a crosswalk. You know, we were just goofing, you know.
 
 [01:46:49] Art Bell:  
 Sure.
 
 [01:46:50] Marilyn Schlitz:  
-And suddenly one of the members of our party said, "Wow, look!" And it was this bright light, and he went chasing after it. And he called us over, and he'd seen this light, and we saw the light too. We saw a bright light. Led him to the statue that was right in an open crosswalk under the full moon of Diana in the cemetery. Was like this really remarkable little.
+And suddenly one of the members of our party said, "Wow, look!" And it was this bright light, and he went chasing after it. And he called us over, and he'd seen this light, and we saw the light too. We saw a bright light. It led him to the statue that was right in an open crosswalk under the full moon of Diana in the cemetery. It was like this really remarkable little...
 
 [01:47:16] Art Bell:  
 Oh my my!
