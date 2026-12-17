@@ -1812,7 +1812,13 @@ Okay, well, all I can say is keep trying. You know, it is spectacular. And if yo
 You bet.
 
 [01:40:45] Art Bell:  
-All right, thank you very much for the call. Let's go to the time traveler line and say you are on the air. Hello. Hello. Yes, hello.
+All right, thank you very much for the call. Let's go to the time traveler line and say you are on the air.
+
+[01:40:53] Caller 18 (Rich):  
+Hello. Hello?
+
+[01:40:56] Art Bell:  
+Yes, hello.
 
 [01:40:58] Caller 18 (Rich):  
 Hi, this is Rich. I'm in Southern New Mexico.
