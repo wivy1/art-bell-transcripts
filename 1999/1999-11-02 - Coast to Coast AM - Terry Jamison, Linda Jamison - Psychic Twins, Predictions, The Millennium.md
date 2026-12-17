@@ -1945,10 +1945,10 @@ Hi, this is Mike from Joy, Illinois.
 Yes, sir.
 
 [02:00:52] Caller 24 (Mike):  
-First of all, the default down by St. Louis is called the New Madrid Fault. You might not. You might check the records. Some
+First of all, the fault down by St. Louis is called the New Madrid Fault. You might not. You might check the records. 
 
 [02:00:59] Art Bell:  
-People say New Madrid.
+Some people say New Madrid.
 
 [02:01:00] Unknown Speaker 62:  
 Yeah.
@@ -1957,7 +1957,7 @@ Yeah.
 And next, secondly, what I was concerned with is any tips on how to how to get into an astral travel state and to talk to my guides and higher ups.
 
 [02:01:13] Unknown Speaker 63:  
-I'm not an astral travel person, but I know that there are books written on that. And yeah, I don't specifically.
+I'm not an astral travel person, but I know that there are books written on that. And yeah, I don't specifically teach you.
 
 [02:01:21] Caller 24 (Mike):  
 Or any other tips for accessing your guides?
@@ -2415,10 +2415,10 @@ Psychic people care about the weather, you know, in Florida, because it's gettin
 Cold?
 
 [02:20:44] Caller 31 (Steve):  
-Yeah, it's cold down here. I can't believe it's cold down here. What
+Yeah, it's cold down here. I can't believe it's cold down here. 
 
 [02:20:47] Art Bell:  
-Do you call cold?
+What do you call cold?
 
 [02:20:49] Caller 31 (Steve):  
 Well, it's down below sixty degrees.
@@ -2487,10 +2487,10 @@ Which new discovery there?
 Well, there was some news about two weeks ago. Somebody was telling me about they discovered another tomb.
 
 [02:22:49] Art Bell:  
-Not two weeks ago. A recent, a recent. Yeah, there has been the recent discovery of a tomb. But they haven't
+Not two weeks ago. A recent, a recent. Yeah, there has been the recent discovery of a tomb. 
 
 [02:22:54] Caller 32 (Mick):  
-Spoke of it. And then I was-I finally got one of these books on taking trips to Egypt and stuff, and I'm trying to get sponsors to see if they can help me out and get me over there. Mm-hmm. And I've been working on it for about nine months now.
+But they haven't spoken of it. And then I was-I finally got one of these books on taking trips to Egypt and stuff, and I'm trying to get sponsors to see if they can help me out and get me over there. Mm-hmm. And I've been working on it for about nine months now.
 
 [02:23:12] Art Bell:  
 Well, keep at it. That's all I can say. I went to Egypt and I found it to be a really interesting place. You cannot go to Giza. You cannot go to the plateau with the pyramids and the the Sphinx and all that surrounds it without being affected. It's obvious that something very special occurred there, and you can talk about it until the cows come home. But there is something special, and there there was, I believe, as the sisters said, some kind of intervention that occurred. Wildcard line, you're on the air. Hi.
@@ -2700,7 +2700,7 @@ I wondered. God, it's probably about a year and a half, two years ago now. But t
 You're going to get one.
 
 [02:32:21] Caller 36 (Craig):  
-All right, it'll great
+All right. Oh, great.
 
 [02:32:22] Art Bell:  
 Because the the people involved have contacted me.
@@ -2805,7 +2805,7 @@ Okay.
 And I was just wanting. I don't know how long I'm going to get my cell phone to work. I'm going to be going into a dead area, but I was wondering if they could update us on Rodney and Everett, the guy that captured the spirit.
 
 [02:41:01] Art Bell:  
-Okay. Well, I'll I say I'll say what I can. Let had a lot of echo there too. The last I heard, the spirit is loose. There is no update from the program you heard, unless you had not heard the the last portion of it, in which Rodney was released, and apparently has moved on to wherever spirits move on to. That was the only update. Rodney is gone. Wildcard line, you're on the air. Hello.
+Okay. Well, I'll I say I'll say what I can. I had a lot of echo there too. The last I heard, the spirit is loose. There is no update from the program you heard, unless you had not heard the the last portion of it, in which Rodney was released, and apparently has moved on to wherever spirits move on to. That was the only update. Rodney is gone. Wildcard line, you're on the air. Hello.
 
 [02:41:35] Caller 40 (Mike):  
 Hi, this is the Mike from Elk Grove Village. Listen to me on W T A M, Cincinnati, and then I switch over to W J T W M T T J M. I'm not sure. W
