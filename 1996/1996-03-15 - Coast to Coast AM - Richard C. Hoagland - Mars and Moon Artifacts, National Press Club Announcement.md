@@ -145,7 +145,7 @@ And what we've uncovered is that there's a lot more photographs they took that w
 All right.
 
 [00:15:59] Richard C. Hoagland:  
-With appropriate captions, I uploaded it to Keith Rowland this afternoon. It is sitting there, attached with a little graphic to our press release vis a vis the press club briefing next to next Thursday, and people can, you know, I'll get these dates straight eventually. People can, you know,
+With appropriate captions, I uploaded it to Keith Rowland this afternoon. It is sitting there, attached with a little graphic to our press release vis a vis the press club briefing next Tuesday, next Thursday, and people can, you know, I'll get these dates straight eventually. People can, you know,
 
 [00:16:18] Art Bell:  
 Download it. People can download it, I guess.
@@ -513,7 +513,7 @@ If anybody wants to know, they're being ripped off in Hawaii by Federal Express.
 I guess.
 
 [00:48:12] Richard C. Hoagland:  
-Anyway, so it came in, and I looked at it several times. I showed it to my associates. They are stunned. Now there are several reasons to be stunned. One is it is crystal clear. It's in color, all right. It's drifting against the background stars. It's rather remarkable, and it's not exactly the way we saw it on the shuttle video from this from the spacecraft. Those are the two images, by the way, that we have in our third press release up on your web page now live. There are two shuttle shots that I was able to grab from NASA Select, taken from the shuttle, that show this thing far away and much closer, as seen from the Columbia, the morning of the close flyby, which was what Thursday morning when we did our show, right?
+Anyway, so it came in, and I looked at it several times. I showed it to some of my associates. They are stunned. Now there are several reasons to be stunned. One is it is crystal clear. It's in color, all right. It's drifting against the background stars. It's rather remarkable, and it's not exactly the way we saw it on the shuttle video from this from the spacecraft. Those are the two images, by the way, that we have in our third press release up on your web page now live. There are two shuttle shots that I was able to grab from NASA Select, taken from the shuttle, that show this thing far away and much closer, as seen from the Columbia, the morning of the close flyby, which was what Thursday morning when we did our show, right?
 
 [00:49:01] Art Bell:  
 Yes, correct.
@@ -627,7 +627,7 @@ Releases. There are three of them that we've released on three successive days.
 Releases, excuse me, the-
 
 [00:53:03] Art Bell:  
-The New York Times article of Thursday, December fifteenth, is it 1960? Mankind warned for to prepare for discovery of life in space that civilization would collapse.
+The New York Times article of Thursday, December fifteenth, is it 1960? Mankind warned to prepare for discovery of life in space that civilization would collapse.
 
 [00:53:16] Richard C. Hoagland:  
 If we found it.
@@ -921,7 +921,7 @@ Well, now this is circumstantial. I cannot prove this. I do not have a smoking g
 All right.
 
 [01:10:18] Richard C. Hoagland:  
-Hancock was supposed to be in Egypt on the morning of the 21st. So obviously, can't get him in two places at the same time. Kerry Clark, my esteemed photographic expert and right person came up with a brilliant idea. She said, " Why don't we have Graham participate via satellite from the plateau, which he is going to do?
+Hancock was supposed to be in Egypt on the morning of the 21st. So obviously, we can't get him in two places at the same time. Kerry Clark, my esteemed photographic expert and right-hand person came up with a brilliant idea. She said, " Why don't we have Graham participate via satellite from the plateau, which he is going to do?
 
 [01:10:39] Art Bell:  
 He is.
@@ -933,7 +933,7 @@ Yes, he will be standing on the plateau with a cell phone, talking to us in Wash
 Well, that ought to get people's attention.
 
 [01:10:51] Richard C. Hoagland:  
-Now, the reason that we're doing it this way, and Graham loved it. He says, ' Boy,' he says, in this esteemed British accent, he says, ' This is going to be a very good show.' The reason we're doing it this way is because I want to make a point to both the press and everyone else who may have forgotten that the world we now inhabit in the 1990s is not the world of the paranoid people of the 1950s and 60s. It is now possible to have a reporter standing a quarter of the way around the world on a plateau on a sand dune, holding a gadget that looks like a Star Trek communicator, and talking live to a worldwide audience.
+Now, the reason that we're doing it this way, and Graham loved it. He says, ' Boy,' he says, in this esteemed British accent, he says, ' Dick, this is going to be a very good show.' The reason we're doing it this way is because I want to make a point to both the press and everyone else who may have forgotten that the world we now inhabit in the 1990s is not the world of the paranoid people of the 1950s and 60s. It is now possible to have a reporter standing a quarter of the way around the world on a plateau on a sand dune, holding a gadget that looks like a Star Trek communicator, and talking live to a worldwide audience.
 
 [01:11:28] Art Bell:  
 That's true.
@@ -1378,7 +1378,7 @@ But if I pick up the telephone, as some people will no doubt do, and call the Ne
 They will claim they don't have it.
 
 [01:46:26] Richard C. Hoagland:  
-So what you need to do is call other libraries. Okay, now I find it kind of curious. The New York Times has not, in what is it, 1996, in 36 years, replenished this issue.
+So what you need to do is call other libraries. Okay, now I find it kind of curious that the New York Times has not, in what is it, 1996, in 36 years, replenished this issue.
 
 [01:46:40] Art Bell:  
 Unbelievable. Yes.
@@ -1488,7 +1488,7 @@ Since we went public, the price of this data has gone up 800 percent.
 Inflation.
 
 [01:52:18] Richard C. Hoagland:  
-And yeah, really. And most people, yeah, Steve Forbes, where are you? Where we need you? And most people are not willing, on a gander, to risk 800 percent markup on something that they really don't think is going to be there if they look at it. After all, so in essence, we're using money again to censor the truth.
+And yeah, really. And most people, yeah, Steve Forbes, where are you when we need you? And most people are not willing, on a gander, to risk 800 percent markup on something that they really don't think is going to be there if they look at it. After all, so in essence, we're using money again to censor the truth.
 
 [01:52:39] Art Bell:  
 All right, here's another one, Richard. Art okay, but what about us without internet access? What can we do to help make sure the media promotes Hoagland's or gets to your news conference? Can I fax or phone certain places? And what would be the best place to do my damage and gain information? In other words, he's asking, as somebody without the internet access, what he can do.
@@ -1545,7 +1545,7 @@ Yes, of course.
 Well, if you think of drilling through a hard substance like an obsidian bead or something with that kind of technique, it just won't work with the finest. So it's these little clues that we're looking at scraps and bits and pieces of a former high tech civilization here on Earth, which of course is why I'm bringing Graham Hancock live by satellite from the Giza Plateau, because he is going to address the idea that the stuff on the Moon may be part of a continuum. It may be our stuff, our era so old we have literally forgotten.
 
 [01:56:31] Art Bell:  
-All right, Richard, hold on. One note for everybody tonight on KLAS in Las Vegas: It was announced that 60 Minutes is going to be doing a segment on Area 51. Lesley Stahl coming up this Sunday at seven, and I thought the audience ought to get that. All right, everybody, we're going to break, and then we'll get to the phones. Don't forget the only book signing I'm ever going to do later today in Oregon. Just hours from now, on my way to Portland, zoom zoom up to the Oregon Convention Center. We're going to have a book signing and sort of a meet, I guess. Any of you within range of Portland, see at high noon at the Oregon Convention Center. Hey there, as they say in the car commercials. Here we go again. This hour, I'm going to get the phone lines open, and we will let you ask Richard some questions. Art just talked with WNEP in Scranton, Pennsylvania, which is owned by the New York Times. They refuse to cover the story. They say though the national hookup ABC might carry it. That's from somebody in Scranton, Pennsylvania. There you go, Richard. Interesting.
+All right, Richard, hold on. One note for everybody tonight on KLAS in Las Vegas: It was announced that 60 Minutes is going to be doing a segment on Area 51. Lesley Stahl coming up this Sunday at seven, and I thought the audience ought to get that. All right, everybody, we're going to break, and then we'll get to the phones. Don't forget the only book signing I'm ever going to do later today in Oregon. Just hours from now, on my way to Portland, zoom zoom up to the Oregon Convention Center. We're going to have a book signing and sort of a meet, I guess. Any of you within range of Portland, see you at high noon at the Oregon Convention Center. Hey there, as they say in the car commercials. Here we go again. This hour, I'm going to get the phone lines open, and we will let you ask Richard some questions. Art just talked with WNEP in Scranton, Pennsylvania, which is owned by the New York Times. They refuse to cover the story. They say though the national hookup ABC might carry it. That's from somebody in Scranton, Pennsylvania. There you go, Richard. Interesting.
 
 [01:57:39] Richard C. Hoagland:  
 Interesting. Well, see, it's interesting. If the New York Times is not there. Everybody else is. They'll kind of look because they're the ones that published in '60 that if this stuff was out there,
@@ -1856,7 +1856,7 @@ All right, and give it again.
 201-271-1703.
 
 [02:14:47] Art Bell:  
-All right. On that note, hold on. We're going to do another half hour, and I'm going to lay heavily on the phone lines. So, if you'd like to speak with Richard C. Hoagland, this would be, I guess, your last opportunity prior to the March 21st news conference that I believe is going to rock a bunch of people, you've been listening. I don't know how you can see it any differently. So there you are, Richard C. Hoagland. Back in a moment. I will be getting on an airplane, going to Portland, Oregon, in now just a matter of a few hours, and I hope to see you there. It's the only book signing I'm ever going to do. The Oregon Convention Center, big twin towers. You can't miss them in Portland, and it's going to be a lot of fun. So, you know, around midday or so, you're going to sleep in after a show like this. Come on over, and let's get together. Oregon Convention Center, High Noon, Portland. Be there. Back now to Richard C. Hoagland and your questions. Richard, are you there?
+All right. On that note, hold on. We're going to do another half hour, and I'm going to lay heavily on the phone lines. So, if you'd like to speak with Richard C. Hoagland, this would be, I guess, your last opportunity prior to the March 21st news conference that I believe is going to rock a bunch of people. If you've been listening, I don't know how you can see it any differently. So there you are, Richard C. Hoagland. Back in a moment. I will be getting on an airplane, going to Portland, Oregon, in now just a matter of a few hours, and I hope to see you there. It's the only book signing I'm ever going to do. The Oregon Convention Center, big twin towers. You can't miss them in Portland, and it's going to be a lot of fun. So, you know, around midday or so, you're going to sleep in after a show like this. Come on over, and let's get together. Oregon Convention Center, High Noon, Portland. Be there. Back now to Richard C. Hoagland and your questions. Richard, are you there?
 
 [02:16:02] Richard C. Hoagland:  
 Yeah, let me say something. I just got a very important fax, and I want to bring this to everyone's attention.
