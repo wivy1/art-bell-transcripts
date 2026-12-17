@@ -2694,7 +2694,7 @@ Yes, I was wondering if, like a remote viewer, could be sensed by the person, or
 Right. Good question. Yeah, a good question. In other words, would the object, Ed, of a remote viewing, if it were a person, be aware of the fact that you were viewing him or her?
 
 [02:26:41] Edward A. Dames:  
-Only if there are very gifted psychics. They're the only ones we've found, and the Russians actually during the tenure of the CIA spy unit that I was the operations officer for and training officer, the Russians actually had very gifted psychics near their leaders in the leadership positions, especially during meetings of the Soviet Defense Council, to sense whether or not we were targeting Defense Council meetings. But an ordinary remote viewer like myself, for instance, or an ordinary person who is not psychically gifted, could not would not know that someone's targeting them.
+Only if there are very gifted psychics. They're the only ones we've found, and the Russians actually during the tenure of the psi-spy unit that I was the operations officer for and training officer, the Russians actually had very gifted psychics near their leaders in the leadership positions, especially during meetings of the Soviet Defense Council, to sense whether or not we were targeting Defense Council meetings. But an ordinary remote viewer like myself, for instance, or an ordinary person who is not psychically gifted, could not would not know that someone's targeting them.
 
 [02:27:21] Art Bell:  
 So even you wouldn't know.
