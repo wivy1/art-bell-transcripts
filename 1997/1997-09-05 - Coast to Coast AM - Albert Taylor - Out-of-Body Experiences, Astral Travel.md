@@ -933,7 +933,7 @@ I understand. All right. Here's somebody else. This topic hits home. I thought I
 Yes, and that may and that possibly may be an illusion of being alone, because in all actuality, you are not alone. Really, you're always you always have one or more entities around you at all times. But you can't always perceive them. So yes, I have felt drastically alone at times. But what I have to remember is that any thoughts and emotions that I have can be amplified tenfold. So just a fear thought, you feel ten times as fearful when you're having the experience versus when you would have. Think about it in the physical. If you feel alone, alone, or think that you are, you're going to feel ten times as much alone as you would if in any other condition.
 
 [01:43:54] Art Bell:  
-All right. Here's Bob in Como country, brace yourself. This is going to be a rough one.
+All right. Here's Bob in KOMO country, brace yourself. This is going to be a rough one.
 
 [01:43:59] Albert Taylor:  
 All right.
