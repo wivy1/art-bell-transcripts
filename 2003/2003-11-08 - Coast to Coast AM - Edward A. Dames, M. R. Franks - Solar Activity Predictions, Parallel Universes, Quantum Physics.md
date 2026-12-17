@@ -1298,7 +1298,7 @@ Oh, absolutely. There's no math in the book. There's a glossary at the end of it
 Gotcha.
 
 [01:56:16] M. R. Franks:  
-Is a minimalist book, and therefore one that I wanted to be easy on people's wallets. But anybody of ordinary intelligence will come out of reading the book with a new insight on life, on the paranormal, on the occult, on miracles, on prayer, and how prayer happens.
+It is a minimalist book, and therefore one that I wanted to be easy on people's wallets. But anybody of ordinary intelligence will come out of reading the book with a new insight on life, on the paranormal, on the occult, on miracles, on prayer, and how prayer happens.
 
 [01:56:39] Art Bell:  
 Yeah, I'm curious, Professor. Did you when you said you were in New Orleans, did you actually go out and study the paranormal? Did you go to people who practiced voodoo and talk to them?
