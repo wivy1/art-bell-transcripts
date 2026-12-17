@@ -635,9 +635,7 @@ I don't think you go backwards. I think it's upwards. I think if you're a human 
 Well, they did find him in a hole.
 
 [01:59:44] Bernard Haisch:  
-Good
-
-Point. Very good point.
+Good point. Very good point.
 
 [01:59:46] Art Bell:  
 All right, listen. I I have pretty well dominated you selfishly here for a couple of hours, and it's been just absolutely incredible. What I want to do is allow the audience to have a crack at you. That's what we sort of traditionally do in the last hour, and it'll be interesting, I think, to see what I mean. You're liable to get anything. Remember that there's every person, every every manner of person listening. Many of them devout Catholics, for example, or what have you. Every manner of person. So you're going to have to prepare yourself for nearly anything. Can you do that?
