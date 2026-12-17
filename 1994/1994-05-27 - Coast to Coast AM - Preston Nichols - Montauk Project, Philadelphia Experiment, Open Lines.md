@@ -3108,7 +3108,7 @@ Right. According to Bob Barker, she said she started the affair. She came on to 
 [02:34:47] Art Bell:  
 Well, who knows?
 
-[02:34:48] Unknown Speaker 1:  
+[02:34:48] Caller 35 (Doctor Democrat):  
 Yeah.
 
 [02:34:49] Art Bell:  
