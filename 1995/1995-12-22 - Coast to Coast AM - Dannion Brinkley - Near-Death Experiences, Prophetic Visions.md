@@ -954,7 +954,7 @@ Where are you?
 [01:48:21] Caller 4 (Jack):  
 In Boulder, Colorado.
 
-[01:48:22] Unknown Speaker 1:  
+[01:48:22] Dannion Brinkley:  
 All right.
 
 [01:48:22] Dannion Brinkley:  
