@@ -319,7 +319,7 @@ You talked with them?
 I tried to get hold of them, but believe it or not, it's a bank holiday in Britain today.
 
 [00:17:24] Art Bell:  
-Okay. Anyway, there it is, right in front of this observatory, and it could not be more clearly in front and pointing right at it. Why do you think? And I know you do think this that this is not a valid reply to the signal sent out.
+Okay. Anyway, there it is, right in front of this observatory, and it could not be more clearly in front of it and pointing right at it. Why do you think? And I know you do think this that this is not a valid reply to the signal sent out.
 
 [00:17:43] Seth Shostak:  
 Well, there are lots of reasons. Some of them just have to do with the whole crop circle phenomenon. To begin with, it's rather an inefficient way of getting any information to us. I mean, if the aliens had intercepted that Arecibo message, they would clearly have radio technology. They would need that to pick up the message, right? And if they were able to come to Hampshire and you know burn graffiti in the grain there, well, that means they're capable of interstellar travel. So these are fairly sophisticated critters. Now the idea that
@@ -328,7 +328,7 @@ Well, there are lots of reasons. Some of them just have to do with the whole cro
 So then you're saying then why in a wheat field?
 
 [00:18:18] Seth Shostak:  
-Well, why would you do it with really simple graphics? Why not just leave the Encyclopedia Galactica at the front door of the observatory or at the front door the farmer himself?
+Well, why would you do it with really simple graphics? Why not just leave the Encyclopedia Galactica at the front door of the observatory or at the front door of the farmer himself?
 
 [00:18:28] Art Bell:  
 Oh, I see. You mean actually deliver it as opposed to putting it in wheat?
@@ -355,7 +355,7 @@ Okay, so you're not hot on the idea that it really is an answer, obviously.
 Well, there's that. There are other reasons, and some of them I'm sure we'll get into here.
 
 [00:19:15] Art Bell:  
-All right, my audience said almost together an email that I received when you get to that part where everybody says, "Well, how come in a wheat field? Why would they do it in a wheat field?" I'll tell you what the answer was that my audience gave, cause it can't be covered up.
+All right, my audience said almost together in email that I received, when you get to that part where everybody says, "Well, how come in a wheat field? Why would they do it in a wheat field?" I'll tell you what the answer was that my audience gave, and you'll chuckle: because it can't be covered up.
 
 [00:19:33] Seth Shostak:  
 Ah, well,
@@ -367,16 +367,16 @@ That's the answer they gave.
 Oh, oh, oh! You mean the government can't cover it up? Apparently, the farmer covered it up.
 
 [00:19:38] Art Bell:  
-Well, in other words, nobody. Well, yeah, the farmer I think went after it, but in other words, you know what they're saying.
+Well, in other words, nobody could. Well, yeah, the farmer I think went after it, but in other words, you know what they're saying.
 
 [00:19:45] Seth Shostak:  
 Yes, you know I understand that, but if you know if you're worried about that, if you're worried that the message won't reach, you know everybody, then you could write it in the sky, or you could you know just burn it into the pavement of the local interstate. Right. I mean, there are lots of other things you could do, but the real point is, if you're going to burn any message, I mean, just try and picture this: you're in an alien parliament, right, a hundred or a thousand light years away, and trying to decide whether to spend a hundred thousand galactic credits to build this big spaceship with the burner on the bottom to send you know a hundred or a thousand light years to this little blue planet just to come down and carve graffiti in our wheat. You know, that's a really expensive proposition for very little gain. So I think that if that's all you wanted to do was give us a little bit of info, why not broadcast it to us? Because, you know, to begin with, you can pick that up anywhere on the planet and it's a heck of a lot cheaper.
 
 [00:20:41] Art Bell:  
-If you had picked up the equivalent of this, Seth, this answer, but on radio somewhere up near hydrogen, you'd be jumping up and down now, I bet.
+If you had picked up the equivalent of this, Seth, this answer, but on radio somewhere up near hydrogen, you'd be jumping up and down now?
 
 [00:20:50] Seth Shostak:  
-I would.
+I bet I would.
 
 [00:20:52] Art Bell:  
 Let's add quickly, Richard C. Hoagland. Richard, welcome.
@@ -385,7 +385,7 @@ Let's add quickly, Richard C. Hoagland. Richard, welcome.
 Good evening.
 
 [00:20:56] Art Bell:  
-Good evening. And you supplied a lot of the images or the arrangement for this evening's discussion, Richard.
+Good evening. And you supplied a lot of the images or the arrangement of them for this evening's discussion, Richard?
 
 [00:21:02] Richard C. Hoagland:  
 Well, I've been in touch with a lot of the folks in England, and you know we now have the web, so you can ship images back and forth, and everybody's getting their appropriate credits. And there's a lot of people over there scratching their heads, trying to figure out what this really is all about. And you're going to have one of them on in a few minutes, so you'll have a lot of questions for Michael.
@@ -427,10 +427,10 @@ The most compelling reason is that this signal hasn't reached anybody yet.
 Well, it was on Fox tonight.
 
 [00:22:28] Seth Shostak:  
-Well, that may be a limited audience. Well, but
+Well, that may be a limited audience.
 
 [00:22:32] Richard C. Hoagland:  
-But you know I'm intrigued that Art's audience almost to a person says the biggest reason to do this is so it can't be covered up, because that's basically the reason that I would come up with, that this cannot be covered up no matter what the motives of government or institutions or your motives or whoever's involved in SETI, this stuff is out in the open and because of the internet and because of cable television and satellites, it has gone around the world. This has caused a tremendous stir.
+Well, but, you know I'm intrigued that Art's audience almost to a person says the biggest reason to do this is so it can't be covered up, because that's basically the reason that I would come up with, that this cannot be covered up no matter what the motives of government or institutions or your motives or whoever's involved in SETI, this stuff is out in the open and because of the internet and because of cable television and satellites, it has gone around the world. This has caused a tremendous stir.
 
 [00:23:01] Art Bell:  
 You know though this is the exact same reason that Seth says that a similar signal received at SETI could not be covered up because of all the networks and because of the internet and all the rest, right, Seth?
