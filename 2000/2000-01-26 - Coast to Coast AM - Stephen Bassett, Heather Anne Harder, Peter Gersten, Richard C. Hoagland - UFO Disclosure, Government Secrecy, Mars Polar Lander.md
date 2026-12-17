@@ -206,7 +206,7 @@ Well, I'm sure. I'm sure you don't doubt for one second he will come up with mon
 [00:24:53] Stephen Bassett:  
 Yeah, I want to add, I think an important comment. One of the things that's been lost in the television electioneering that we've become used to in the last 20 years is that elections in America aren't just about winning. They're really about ideas and about debate and talking to each other and talking to candidates and getting things out there. I can tell you that a great deal of the things we enjoy in this country were came to us because of ideas, concepts, and struggles of candidates that did not win elections. The media has made it so much about winning that we've lost sight of that. The money Heather is talking about, Doctor Harder is talking about $100,000.
 
-[00:25:34] Unknown Speaker 2:  
+[00:25:34] Stephen Bassett:  
 Nothing.
 
 [00:25:34] Stephen Bassett:  
@@ -613,7 +613,7 @@ Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8
 [01:12:54] Art Bell:  
 That's who we are. Good morning. I have with me a whole array of people. It's Disclosure Two Thousand. Richard C. Hoagland is here. Stephen Bassett is here. Mr. Gersten is here, and we're just going to tell you about all kinds of things. Peter Gersten, as we go throughout the night, we're going to be touching on all kinds of things that relate to disclosure and how we can achieve it. And I've got a pretty encouraging fax here, which I'll read you in a moment.
 
-[01:13:29] Unknown Speaker 3:  
+[01:13:29] Unknown Speaker 2:  
 At least half the people I see are dead. You mean that's not normal?
 
 [01:13:35] Art Bell:  
@@ -898,7 +898,7 @@ It disappears too.
 [01:37:55] Richard C. Hoagland:  
 No.
 
-[01:37:56] Unknown Speaker 4:  
+[01:37:56] Unknown Speaker 3:  
 All help.
 
 [01:37:57] Art Bell:  
@@ -954,7 +954,7 @@ Well, they certainly know where the coast to coast audience interest is.
 [01:42:37] Art Bell:  
 Well, no, even the larger audience, Richard. I mean, what do you expect? Are they going to land on some red barren rock strewn nowhere, or are they going to land where something extraordinary might occur? If you're making a movie,
 
-[01:42:49] Unknown Speaker 5:  
+[01:42:49] Unknown Speaker 4:  
 Well,
 
 [01:42:49] Art Bell:  
