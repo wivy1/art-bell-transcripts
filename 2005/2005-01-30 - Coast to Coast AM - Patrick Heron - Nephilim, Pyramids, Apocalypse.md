@@ -76,7 +76,7 @@ Oh, blue laser. It's not out yet. But I'm certainly looking forward to it. It's 
 [00:23:03] Art Bell:  
 You all listen very carefully. The numbers we use here on the weekend are a little different. Here they are.
 
-[00:23:08] Ross Mitchell:  
+[00:23:08] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:50] Art Bell:  
@@ -502,7 +502,7 @@ Yes, in yes, in reference to the underground video. Nevertheless, Mr. Bell, I ap
 [00:41:58] Art Bell:  
 Ah, you're very welcome. Take care. By the way, that underground video. I got an email from somebody today who said, "You know, that was Kal Korff. Beginning to end, it was Kal Korff." Now, I have no way of knowing if that is true. Kal Korff is a debunker. Aside, not really a skeptic. He might use the word skeptic, but really, Kal Korff is a debunker. I mean, he is as fervently on the other side of things as those who suggest the incredible. I mean, he's just totally on the other side. And no matter what it is, if it is associated with anything paranormal, ufology, any of the rest of it, he is fervently opposed to it, and that would be the word debunker. That's Kal Korff, all right. Oh, Kal. Anyway, we're going to break here. When we come back, we're going all the way across this country and across the Atlantic to Ireland. Stay right where you are.
 
-[00:45:11] Ross Mitchell:  
+[00:45:11] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:52] Art Bell:  
@@ -694,7 +694,7 @@ And so that's 5,500 years ago. I mean, there's a lot of people living around tha
 [01:04:22] Art Bell:  
 Ah, yes, but there were specific inscriptions regarding you know foremen and people who had different described jobs, in building the pyramids. Hold tight here. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast.
 
-[01:06:50] Ross Mitchell:  
+[01:06:50] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:32] Art Bell:  
@@ -894,7 +894,7 @@ Well, I have some stories about appearances of these guys. For instance, I spoke
 [01:26:35] Art Bell:  
 I'll tell you what. I'll tell you what, Patrick. We're at the top of the hour here, where we have to take a break. So we'll get right back to their appearance. I'm particularly interested in that because, well, because we have these reports of things seen in forests around the U.S. from the southeast, actually the area of Florida and the southeast, the marshes, the those kinds of areas to the American Northwest, and we do have descriptions of these creatures, and they're big, and they're hairy. I wonder if there's any connection. Patrick Heron from Dublin, Ireland. We'll be right back.
 
-[01:28:46] Ross Mitchell:  
+[01:28:46] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:27] Art Bell:  
@@ -1084,7 +1084,7 @@ Well, I'll come to that later on, Art. The point is that the bad news is that th
 [01:48:22] Art Bell:  
 All right, we've got a hold there. We're at the bottom of the hour. Something like that, I would guess. That may have been more than just the second trumpet. All right, everybody, stay right where you are. We'll be right back.
 
-[01:50:20] Ross Mitchell:  
+[01:50:20] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:02] Art Bell:  
@@ -1246,7 +1246,7 @@ The name of my book is The Nephilim. N-E-P-H-I-L-I-M. The Nephilim, subtitled Th
 [02:10:23] Art Bell:  
 $13.99. All right, Patrick, hold tight. We're going to get to the phone in a moment. Let people call and see what they have to say, but the message from Patrick is clear. The - what was it he called it? The muck is about to hit the fan, and the trumpet approaches the lips.
 
-[02:12:31] Ross Mitchell:  
+[02:12:31] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:12] Art Bell:  
@@ -1525,7 +1525,7 @@ No, it is not impossible, and it is the great hope. It is what the future and th
 [02:32:11] Art Bell:  
 Caller, hold on, and Patrick, hold on. I'll bring you both back. Bottom of the hour from the High Desert. I'm Art Bell.
 
-[02:34:17] Ross Mitchell:  
+[02:34:17] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:58] Art Bell:  
