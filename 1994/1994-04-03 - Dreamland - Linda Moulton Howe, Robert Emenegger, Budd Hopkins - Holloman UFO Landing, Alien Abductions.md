@@ -185,7 +185,7 @@ Take care, Art.
 [00:13:57] Art Bell:  
 That's that's Linda Moulton Howe, literally at the airport, and sometimes that's the way things work out. I thought she had perhaps spaced out on the time change that, of course, we all went through the one hour time change.
 
-Well, on a summer afternoon in 1964, Budd Hopkins and two others watched a small, round metallic craft maneuver in the sky over Cape Cod. This daylight sighting marked the beginning of his interest in UFO phenomena. But his first nationally known investigation did not take place until 1975. Well, I understand that you need a while to think about an experience. Then a UFO apparently landed less than a mile from Manhattan, was observed from various vantage points by a number of witnesses. Budd Hopkins' carefully researched account of this incident appeared in the Village Voice, Cosmopolitan magazine, and elsewhere, and was covered extensively by television and radio, Bud is an accomplished author, probably the nation's premier UFO investigator. And he has appeared just about on everybody's important television show, and I'm sure that you know him, so he doesn't really need a great introduction beyond all of that. Let's go to Budd Hopkins. Budd, good evening.
+Well, on a summer afternoon in 1964, Budd Hopkins and two others watched a small, round metallic craft maneuver in the sky over Cape Cod. This daylight sighting marked the beginning of his interest in UFO phenomena. But his first nationally known investigation did not take place until 1975. Well, I understand that you need a while to think about an experience. Then a UFO apparently landed less than a mile from Manhattan, was observed from various vantage points by a number of witnesses. Budd Hopkins' carefully researched account of this incident appeared in the Village Voice, Cosmopolitan magazine, and elsewhere, and was covered extensively by television and radio, Budd is an accomplished author, probably the nation's premier UFO investigator. And he has appeared just about on everybody's important television show, and I'm sure that you know him, so he doesn't really need a great introduction beyond all of that. Let's go to Budd Hopkins. Budd, good evening.
 
 [00:15:22] Budd Hopkins:  
 Good evening, Art.
@@ -197,7 +197,7 @@ Are you able to hear me okay?
 I certainly can. I hope you can hear me.
 
 [00:15:26] Art Bell:  
-Just fine, clear as can be. Bud, first of all, welcome back. We had had you on Area 2000. Now the program is syndicated, and we're sure glad to have you back again. Listen, what did happen? I speculated there a little bit. I had my own sighting, Bud, and I had to sit back for a long time after it and think about it. Was that the case with you?
+Just fine, clear as can be. Budd, first of all, welcome back. We had had you on Area 2000. Now the program is syndicated, and we're sure glad to have you back again. Listen, what did happen? I speculated there a little bit. I had my own sighting, Budd, and I had to sit back for a long time after it and think about it. Was that the case with you?
 
 [00:15:49] Budd Hopkins:  
 Yeah, that was the case. And of course, I didn't think of myself at any point of someone who was going to do investigations. I was making my art and exhibiting, and that was my life. And it wasn't until this friend of mine reported an object landing near his car and little guys getting out, little figures and so forth, in a quite dramatic way, that I just simply thought, I've got to look into this. And so, I think I was sort of pulled into this business by circumstance rather than by choice.
@@ -205,7 +205,7 @@ Yeah, that was the case. And of course, I didn't think of myself at any point of
 But I think you're right about sitting back and thinking it over. You see, no one can overestimate really the resistance all of us have to what this really implies. This is the biggest change, the biggest event in all of human history that's going on, and the evidence is there. And it is so absolutely shocking that people who have the experiences are sometimes even more hesitant to accept their reality than the people who are just reading about them on the outside because it is so shocking.
 
 [00:16:48] Art Bell:  
-Sure. As you got down line from your experience a year or so, Bud, did you find that you began to question the experience yourself in your own mind, or did you find it became more clear to you?
+Sure. As you got down line from your experience a year or so, Budd, did you find that you began to question the experience yourself in your own mind, or did you find it became more clear to you?
 
 [00:17:01] Budd Hopkins:  
 Well, that's an interesting question. I would say, depending upon the day you might have asked the question, one or the other might have been the answer. There is a strange way in which, if everything's going well and the world seems orderly and the edges are nice and clean, you just convince yourself it just must have been something. You don't know what it was. It must have been something. So you convince yourself as best you can that it's just something that's going to go away because it has to have an explanation.
@@ -237,7 +237,7 @@ Well, maybe it's easier for the storyteller, no matter how it is, how real it is
 Yeah. Well, I don't think it's so much the fear, although that does enter into it, the fear of ridicule. It's the fact that if you accept the reality yourself, what this does to your whole belief system about virtually everything in the world.
 
 [00:18:55] Art Bell:  
-Yeah, but there's a lot of fear about about the listener and how they're going to react. I remember after my experience, I thought, do I say anything or don't I say anything? I finally decided to, but I was in great fear, Bud, about what people would think of me.
+Yeah, but there's a lot of fear about about the listener and how they're going to react. I remember after my experience, I thought, do I say anything or don't I say anything? I finally decided to, but I was in great fear, Budd, about what people would think of me.
 
 [00:19:07] Budd Hopkins:  
 Yeah, that's true. Well, well, this is excuse me. I've just finished writing an article which I'll be publishing fairly soon out to the MUFON Journal, and the title is "Losing a Battle but Winning the War," something to that effect.
@@ -294,7 +294,7 @@ Can't do it.
 And that's that's a big problem. That's a battle which we really are losing.
 
 [00:23:25] Art Bell:  
-How big a person? How big a person are we talking about, Bud?
+How big a person? How big a person are we talking about, Budd?
 
 [00:23:29] Budd Hopkins:  
 Well, we're talking about. It's hard to say. Let's find an analogy. Let's say the importance of the level of, let's say, former Secretary of Defense of the United States, a former Prime Minister of Great Britain, something of that level.
@@ -312,21 +312,21 @@ Yeah, that's.
 But the point is.
 
 [00:23:51] Art Bell:  
-All right, Bud. Listen, point is we're at the bottom of the hour right now, so let's take a quick break and we'll be right back. My guest is Budd Hopkins, and this is already fascinating stuff. You're listening to Dreamland on a Sunday night from the CBC Radio Network.
+All right, Budd. Listen, point is we're at the bottom of the hour right now, so let's take a quick break and we'll be right back. My guest is Budd Hopkins, and this is already fascinating stuff. You're listening to Dreamland on a Sunday night from the CBC Radio Network.
 
 [00:24:29] Ross Mitchell:  
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:24:36] Art Bell:  
-Another Sunday night, another Dreamland. My guest is Bob Budd Hopkins, and he really ought not need anybody's introduction, and really doesn't. He is the nation's premier UFO investigator, author of Intruders and Missing Time, and talks about all that sort of thing. And he's telling us now about a fascinating case, actually, involving somebody up high who's had an experience, an apparent abduction, and has been interviewed recently by 48 Hours. And Bud, I want to ask you about 48 Hours. Have you noticed any sort of sea change, Bud, in the way 48 Hours and other programs are are coming at you? In other words, are they more serious about the subject?
+Another Sunday night, another Dreamland. My guest is Bob Budd Hopkins, and he really ought not need anybody's introduction, and really doesn't. He is the nation's premier UFO investigator, author of Intruders and Missing Time, and talks about all that sort of thing. And he's telling us now about a fascinating case, actually, involving somebody up high who's had an experience, an apparent abduction, and has been interviewed recently by 48 Hours. And Budd, I want to ask you about 48 Hours. Have you noticed any sort of sea change, Budd, in the way 48 Hours and other programs are are coming at you? In other words, are they more serious about the subject?
 
 [00:25:21] Budd Hopkins:  
-Absolutely, Bud. I don't think there's any doubt about it. And I believe that this really began. The change began back in '87, because it was the simultaneous appearance of my book *Intruders* through Random House, Whitley Strieber's book *Communion* through Morrow, and *Light Years* by Gary Kinder. I've forgotten the publication, the publisher, but it was a major publisher. Three books came out at the same time, taking the subject very seriously, and they were published by major publishing houses. And at that point, there was just no way that the press could totally ignore this. And things began to change at that time. I was favorably reviewed in the New York Times, in the Washington Post, in places like that. 20/20 did a piece, and so forth. Plus, you know, lots of other things.
+Absolutely, Budd. I don't think there's any doubt about it. And I believe that this really began. The change began back in '87, because it was the simultaneous appearance of my book *Intruders* through Random House, Whitley Strieber's book *Communion* through Morrow, and *Light Years* by Gary Kinder. I've forgotten the publication, the publisher, but it was a major publisher. Three books came out at the same time, taking the subject very seriously, and they were published by major publishing houses. And at that point, there was just no way that the press could totally ignore this. And things began to change at that time. I was favorably reviewed in the New York Times, in the Washington Post, in places like that. 20/20 did a piece, and so forth. Plus, you know, lots of other things.
 
 But the point is that the public is extremely interested in this because I think there is a subtle awareness in this country that this has never gone away. That the subject just the evidence is there, and that there's an effort on the part of the government and other people to keep this quiet. And people just want more and more to hear about it.
 
 [00:26:32] Art Bell:  
-All right, I'd like to understand, Bud, what you can tell us about your own success. In other words, you are regarded so well regarded throughout the mainstream media, and why is that compared to others who are ridiculed, frankly, and laughed at at times? Why?
+All right, I'd like to understand, Budd, what you can tell us about your own success. In other words, you are regarded so well regarded throughout the mainstream media, and why is that compared to others who are ridiculed, frankly, and laughed at at times? Why?
 
 [00:26:47] Budd Hopkins:  
 Well, I don't think maybe you should ask the press to answer that question instead of instead of me. I can just tell you what I try to do, and that is I try to never make any assertions beyond those that I feel the evidence can really support in a very clear-cut way. I tend to sit on aspects of the phenomenon which are more outre, more peculiar, which I cannot really support so well by clear-cut evidence. A lot of people want to go with the the most most dramatic story they can find, which of course then makes it sound as if, even though they may be very sincere and actually have some evidence for it, but it make it makes them sound a little bit more like the supermarket dreadfuls those little papers than you know serious individuals.
@@ -334,7 +334,7 @@ Well, I don't think maybe you should ask the press to answer that question inste
 And I think that I can say I haven't really had to retract anything that I've written the years, simply because I've been very careful, and I think that that carefulness comes out because in people's response, and they feel that well, here's somebody who doesn't sound wild and crazy, and does marshal his evidence, and perhaps he should be attended to or listened to. I think that's perhaps I hope that's the reason why I have received more attention on some of these subjects from mainstream people.
 
 [00:28:12] Art Bell:  
-All right, what about people like Phil Klass? Phil Klass, I'm going to have on the program in in debate in a few weeks. How has Phil treated you? Evenly, along with everybody else, Bud.
+All right, what about people like Phil Klass? Phil Klass, I'm going to have on the program in in debate in a few weeks. How has Phil treated you? Evenly, along with everybody else, Budd.
 
 [00:28:24] Budd Hopkins:  
 Oh, the man has lied. As a matter of fact, I you see when we talk about and Philip Klass. It would be as if you were having a program on on politics. And supposing I were Senator Senator Lautenberg, say, and for balance you've got Lyndon LaRouche.
@@ -374,7 +374,7 @@ Oh, really? How did he react to that?
 Well, he was of course, immediate thing was to counterattack and say, well, you should have done it earlier, you know. And of course, it was an exercise in futility because the letter I got back from the FBI was exactly what I expected. You know, dear Mr. Hopkins, the FBI does not look into such cases. Please report it to MUFON, etc. Any rate, the basic point is that as recently as two weeks ago or three weeks ago, something like that, someone was interviewing him and he went into his FBI routine again and said, maybe because of the law against it, maybe that's why to this day no one has ever reported a UFO abduction to the FBI. Now that is an outright lie, which he knows to be a lie. I don't know what's eating the man. He certainly seems to be an unhappy human being, but I wish you well with your experience. I think I've talked as much as I want to about this man.
 
 [00:33:07] Art Bell:  
-Yeah, that's fine. My next question would be a really broad one, Bud. What is it in your view, which is and has been for years now been seen in our skies? What what are all these things? How many of them would you say are legitimate possible extraterrestrial visitors of some sort?
+Yeah, that's fine. My next question would be a really broad one, Budd. What is it in your view, which is and has been for years now been seen in our skies? What what are all these things? How many of them would you say are legitimate possible extraterrestrial visitors of some sort?
 
 [00:33:28] Budd Hopkins:  
 Right. Well, the the first point is as to what they are. I mean, obviously, none of us know what they are in any kind of absolute way. We know what they aren't. Yeah, the word alien defines something in terms of what it isn't. You know, when I'm in Mexico City, I'm an alien. It doesn't say about me. The basic point is they're not from Nebraska or wherever. I mean, they are an alien phenomenon. Therefore, what we can say about their origin and their nature is always speculative.
@@ -386,13 +386,13 @@ So when people get into arguments about, oh, I think they're interdimensionals a
 What do we know about them? We know that they obviously exhibit intelligence. They have a humanoid appearance. They have obviously a technology which is thousands of years ahead of ours. They seem deeply interested in us. They are deeply foreign to us in their sense of not really understanding human emotions. We know many many many things about how they behave, but as to what the bottom line is, what their goal is ultimately, what they're going to be doing a year from now, twenty year, hundred years from now, we have no way of knowing.
 
 [00:35:14] Art Bell:  
-You are okay, Bud. You are nevertheless convinced that they are in one of those categories, whether it's interdimensional or it's extragalactic or whatever.
+You are okay, Budd. You are nevertheless convinced that they are in one of those categories, whether it's interdimensional or it's extragalactic or whatever.
 
 [00:35:24] Budd Hopkins:  
 They are physically real at least some of the time. Now they seem to be able to dematerialize, virtually disappear, and so forth and so on. Whether that's whether you want to talk, invent a term called interdimensional, or whether we want to just say it's an advanced technology, you can flip a coin. It doesn't really make any difference to me. But the point is that they represent a non-human intelligence from elsewhere, which is of enormous advancement over us technologically and so on.
 
 [00:35:54] Art Bell:  
-All right, we are a commercial operation, so we're going to do a little of that right now, Bud. Relax for a second. We'll be right back to you.
+All right, we are a commercial operation, so we're going to do a little of that right now, Budd. Relax for a second. We'll be right back to you.
 
 [00:35:59] Budd Hopkins:  
 Okay.
@@ -410,7 +410,7 @@ Yes, we are.
 If you are interested in that.
 
 [00:36:10] Art Bell:  
-Yes. Well, they're coming up in the next hour, Bud. Uh huh.
+Yes. Well, they're coming up in the next hour, Budd. Uh huh.
 
 [00:36:13] Budd Hopkins:  
 Good.
@@ -442,7 +442,7 @@ So they are taking from us our genetic material and our DNA, our particular gene
 And really, this has been replicated and is accepted by virtually all abduction researchers that I know of. They are picking people up in childhood and picking them up again at intervals throughout their lives as objects of study, and they seem to be taking sperm and ovum samples and genetic material in what is apparently an attempt to create a mixture of themselves and ourselves, a hybrid being, and quite along with that, they seem extremely interested in understanding our emotions, our thoughts, our feelings about one another, our sense of relationship with one another, love we feel for one another, for our children, and so forth. All of those wonderful human things they seem to lack, and they seem to be very anxious upon to acquire them.
 
 [00:40:09] Art Bell:  
-Well, as you look at their behavior, Bud, would you say they're more likely? Oh, let's see. How can I put this? Would you say they're more likely our creators, or they are tampering with what has been created?
+Well, as you look at their behavior, Budd, would you say they're more likely? Oh, let's see. How can I put this? Would you say they're more likely our creators, or they are tampering with what has been created?
 
 [00:40:24] Budd Hopkins:  
 Well, that's a tough one to answer. I mean, we're out in real deep speculation. I mean, there are a lot of people who talk about them as our creators and so forth? The idea being that we must have some common genetic roots for a hybrid program to work. I really don't know how to answer that.
@@ -456,7 +456,7 @@ Okay, again, that it is they have reached the dead end.
 Yes, exactly. They rather than us. I think they're envious of us, to tell you the truth. I think that they're gaining spiritual and emotional nutrients from us at the same time that they're taking forcibly, I should say, our genetic material.
 
 [00:41:45] Art Bell:  
-All right. A lot of people speculate. In order to do that, there was with our government or somebody a deal made, Bud, a long time ago, some kind of a technology swap for genetic tampering permission or whatever.
+All right. A lot of people speculate. In order to do that, there was with our government or somebody a deal made, Budd, a long time ago, some kind of a technology swap for genetic tampering permission or whatever.
 
 [00:42:00] Budd Hopkins:  
 I think that's totally without foundation. I think it's even kind of ludicrous, just on the ground that if all we've gotten out of it is some stealth technology, as people allege, stealth planes manage to cost an enormous amount of money and don't even work very well. I don't know what we've gotten out of it. I don't see anything that we've gotten out of it that any kind of a quantum leap in technology.
@@ -504,7 +504,7 @@ No, I cannot. Budd Hopkins, hold on. We're going to take a break. Top of the hou
 88255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network,
 
 [00:46:07] Art Bell:  
-And we own the night or evening, whatever day part it happens to be. My guest is Budd Hopkins, and as the man just told you, those are the telephone numbers. The telephone lines are now open. Bud is our nation's, I believe, premier UFO investigator. I'm honored to have him on the program. Bud, are you there?
+And we own the night or evening, whatever day part it happens to be. My guest is Budd Hopkins, and as the man just told you, those are the telephone numbers. The telephone lines are now open. Budd is our nation's, I believe, premier UFO investigator. I'm honored to have him on the program. Budd, are you there?
 
 [00:46:27] Budd Hopkins:  
 I certainly am.
@@ -516,7 +516,7 @@ Okay,
 And if I may just make a comment, because we do live in the real world too, with all the rest of this, I'm always, I'm sort of astonished at the heavy duty right wing bias of the news reports we're getting. It's really on your program. It isn't so much news as a little sermonette about how bad anything liberal is. I'm surprised, but at any rate, I don't want to short circuit what we're talking about. But we do live in the real world, and these other things are important to us too.
 
 [00:46:56] Art Bell:  
-They really are. And does the twain ever meet, Bud?
+They really are. And does the twain ever meet, Budd?
 
 [00:47:02] Budd Hopkins:  
 Oh, yeah, it does. Yeah, absolutely. Well, the twain meets in the sense that these experiences, and we're again dealing with the whole abduction phenomenon. These experiences have such powerful effects on people's lives that there is no way that your day-to-day existence is not affected very subtly by what's happened to you.
@@ -533,7 +533,7 @@ What happens, of course, is a terrible kind of split develops between the child 
 Sure.
 
 [00:48:48] Art Bell:  
-All right, Bud. One other thing you brought up politics. So one question, then we'll go to the phones, and that is, this administration-they've revealed an awful lot about the nuclear testing and a bunch of other baloney that's going on. What what kind of hopes do you have that they're going to release information or what they know about UFOs?
+All right, Budd. One other thing you brought up politics. So one question, then we'll go to the phones, and that is, this administration-they've revealed an awful lot about the nuclear testing and a bunch of other baloney that's going on. What what kind of hopes do you have that they're going to release information or what they know about UFOs?
 
 [00:49:04] Budd Hopkins:  
 Well, my hopes are slender, if they had to say. I mean, I, we have been hearing day after year after year after year that this is the year, and they're going to come clean and so on and so forth. I honestly don't see how they can do that without really terrifying the country. They've put themselves in a completely terrible position by the government cover-up program because by denigrating the experiences of literally millions of people. They're really saying you didn't have these experiences. You're either made them up, you're a liar, or you're mentally ill. It didn't happen. Some some problem psychologically.
@@ -592,7 +592,7 @@ Good evening. This is Fritz from Los Angeles.
 Los Angeles. Yes. Okay, Fritz, go ahead.
 
 [00:54:19] Caller 2 (Fritz):  
-Now to a very serious, sensitive subject about the alien. Way back in 1965, I learned about two alien federations on the cosmic doorsteps. Now the kind ones with a democratic, utopian, free will belief, and the not so kind ones with a socialistic, "I'm your leader, you will follow me" system. What I want to say is that for hundreds of years there has been a great conflict over who will connect with this solar system. Now, my question to Bud is: Have you heard new research running into this conflict about the two alien races out there who want to seize this? They go with the Earth sooner or later.
+Now to a very serious, sensitive subject about the alien. Way back in 1965, I learned about two alien federations on the cosmic doorsteps. Now the kind ones with a democratic, utopian, free will belief, and the not so kind ones with a socialistic, "I'm your leader, you will follow me" system. What I want to say is that for hundreds of years there has been a great conflict over who will connect with this solar system. Now, my question to Budd is: Have you heard new research running into this conflict about the two alien races out there who want to seize this? They go with the Earth sooner or later.
 
 [00:54:56] Art Bell:  
 All right, thanks, Fritz. Well, we've got the left and the right in this country. It's kind of a question about extragalactic politics.
@@ -647,7 +647,7 @@ Would doubt that very seriously. I'm not a scientist, and but I would doubt very
 I think that there are undoubtedly aircraft under you know in the planning stages, advanced aircraft of one sort or another, and also there is evidence that has come up actually in in Nevada and so forth that would suggest that perhaps there's been some reverse engineering of crashed UFOs, which would suggest attempts to try to get something to work. But the idea that we've got anything that can go near the speed of light that if somebody had that NASA would be out of business and somebody would be making zillions of dollars at it and so on.
 
 [00:58:21] Art Bell:  
-What about modes of travel, Bud? I've heard a lot of people talk about the bending of time and space and a leap across that bend. Have you heard a lot about that?
+What about modes of travel, Budd? I've heard a lot of people talk about the bending of time and space and a leap across that bend. Have you heard a lot about that?
 
 [00:58:30] Budd Hopkins:  
 There are lots of theories of that sort, and we really don't know what to make of it. I mean, I don't. As I say, leave that kind of speculation to other people. I'd rather stay with the data and away from heavy speculation. It's a it's fun to do, but we know that this is going on in the lives of many many millions of people. Actually, how they get here, how they travel, where they're coming from.
@@ -750,7 +750,7 @@ All right, good enough. All right, I've got to run, caller.
 Well, there is, of course, an amazing amount of interference. Lives are being interfered with daily. Suicides have resulted in this. In other words, the the interference is extraordinary. So it isn't a question of of let's say deliberate interference in the sense that governments are being changed or altered or something, but lives are being altered on a vast scale. I don't feel it is possible to say there's been no interference.
 
 [01:03:03] Art Bell:  
-Bud, that was a remarkable call. Would you like that person to contact you privately?
+Budd, that was a remarkable call. Would you like that person to contact you privately?
 
 [01:03:08] Budd Hopkins:  
 Well, I would like to hear more. Yes, absolutely. And he could that address could be given. I would like to talk to him about it. As I say, the the theory has been around for a long, long time. The question is whether or not there's some kind of official statement coming from you know from from a research scientist.
@@ -758,13 +758,13 @@ Well, I would like to hear more. Yes, absolutely. And he could that address coul
 [01:03:28] Art Bell:  
 Absolutely.
 
-All right, Bud.
+All right, Budd.
 
 [01:03:29] Budd Hopkins:  
 That's the news.
 
 [01:03:30] Art Bell:  
-Yes, that that might be big news. But hold on, we've got a couple of things to do. Let's get those done, and let me give Bud's address. Write simply to IF, IF, Box 30233, 30233 New York, New York, 10011. Did you get that? IF, Box 30233, New York, New York, 10011. And we'll be back to Budd Hopkins in just a moment. I want you to know us. Okay. All right. Hello there, on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?
+Yes, that that might be big news. But hold on, we've got a couple of things to do. Let's get those done, and let me give Budd's address. Write simply to IF, IF, Box 30233, 30233 New York, New York, 10011. Did you get that? IF, Box 30233, New York, New York, 10011. And we'll be back to Budd Hopkins in just a moment. I want you to know us. Okay. All right. Hello there, on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?
 
 [01:04:05] Caller 5:  
 I'm calling from Grants Pass, Oregon.
@@ -826,7 +826,7 @@ Essentially, I just hesitate to ever speculate on ancient astronaut issues. Ther
 And to worry about the Sumerians at this point in my life seems a long way away. I'll leave that to the the historians.
 
 [01:05:52] Art Bell:  
-All right, Bud. We're at the bottom of the hour.
+All right, Budd. We're at the bottom of the hour.
 
 [01:05:53] Budd Hopkins:  
 Almost.
@@ -939,7 +939,7 @@ Hi. I was disappointed because baseball preempted this show, so I've only been l
 Oh well, we're sorry about that.
 
 [01:12:27] Caller 7 (Brandi):  
-Well, I mean it's not your fault, the people at KZR. But anyway, I wanted to say it's a pleasure to speak with you, Bud. I just wanted to ask you, since you've researched this for many years, do you think that demonology plays any type of role in these abductions? And also, is there any way that Whitley Strieber could also come on the show?
+Well, I mean it's not your fault, the people at KZR. But anyway, I wanted to say it's a pleasure to speak with you, Budd. I just wanted to ask you, since you've researched this for many years, do you think that demonology plays any type of role in these abductions? And also, is there any way that Whitley Strieber could also come on the show?
 
 [01:12:47] Art Bell:  
 All right, all right. Take it off the air.
@@ -948,7 +948,7 @@ All right, all right. Take it off the air.
 Thanks.
 
 [01:12:49] Art Bell:  
-All right, thank you. And of course there is. I'll answer the second question. Demonology. I'm sure you get that one a lot, Bud.
+All right, thank you. And of course there is. I'll answer the second question. Demonology. I'm sure you get that one a lot, Budd.
 
 [01:12:54] Budd Hopkins:  
 Yeah. Well, again, as I try to explain, we have a basic need to kind of shove the whole alien phenomenon, abduction phenomenon, UFO phenomenon into the idea of gods or devils. And I do not connect this with any kind of theological beings, demons. Just as I don't connect it with theological beings, angels. I think that this is a very distinct phenomenon.
@@ -1078,7 +1078,7 @@ San Jose, California.
 San Jose, good.
 
 [01:20:11] Caller 9 (Tim):  
-Hi, Art. Hello, Bud. This is Tim from San Jose.
+Hi, Art. Hello, Budd. This is Tim from San Jose.
 
 [01:20:14] Budd Hopkins:  
 Well, Tim, how are you?
@@ -1138,7 +1138,7 @@ Not, not to her, but to her mother. Yeah,
 More to her mother than to her. Yeah. Well, let's hope she wasn't taken. No. But well, thanks very much, Tim. I'm, you know, sorry this happened. These have been extremely difficult situations to handle for a family, but I think you're doing a fine job.
 
 [01:22:12] Art Bell:  
-Would you recommend somebody like that, Bud, investigate further, contact somebody, find out if, in fact, the child or the mother are both were taken?
+Would you recommend somebody like that, Budd, investigate further, contact somebody, find out if, in fact, the child or the mother are both were taken?
 
 [01:22:21] Budd Hopkins:  
 Well, I certainly would. The mother has worked with a psychologist in the area. Who's very very helpful. Has done a very good job, and since I know Tim, there is there are various people in the area, including another pediatrician and others who who could be helpful.
@@ -1217,7 +1217,7 @@ A lot of the abduction accounts talk about implants, and it's like in the nose, 
 All right. Well, that is a good question.
 
 [01:29:50] Art Bell:  
-Very good question. And have we detected any, Bud?
+Very good question. And have we detected any, Budd?
 
 [01:29:52] Budd Hopkins:  
 Yeah. Now, this is a complicated subject. I'm getting much more interested in as time goes on. There have I know now personally, of two cases where an X-ray indicated the presence of a strange object, and before the X-ray, before anybody could do anything about the situation, in one case the X-ray was not in the possession of the person with the implant until a week after it was taken. That person was re-abducted, found herself bleeding from the nostril when she woke up in the morning, and evidently our little friends in the sky had come back and removed it, as if when the X-ray was taken, some alarm bell goes off, so to speak, and they come and take it.
@@ -1239,7 +1239,7 @@ However, this is the big problem: the objects that have been recovered so far, u
 Might be a bit of a problem to imagine how an object lodges on the underside of the under the skin on the underside of a man's penis, but nevertheless. it's possible to imagine an alien implant which is made of fairly neutral materials, but which is charged in such a way that it does what they needed to do. We really have no way of knowing what these objects do while they're there, and I always use the example to show how complicated it would be to guess alien motivations.
 
 [01:34:07] Art Bell:  
-All right. Well, what about this, Bud? In the case of the ones you talked about, where they have it in a portion of the brain, is anybody talking to these people about signing a release for when they die?
+All right. Well, what about this, Budd? In the case of the ones you talked about, where they have it in a portion of the brain, is anybody talking to these people about signing a release for when they die?
 
 [01:34:17] Budd Hopkins:  
 That's what I would like to do. That's what we have to do. The idea of autopsies-that's something we have to go into.
@@ -1268,7 +1268,7 @@ Am I on the air?
 Yeah, you're on the air. Go ahead.
 
 [01:35:37] Caller 12:  
-Bud, this kind of goes with the last caller.
+Budd, this kind of goes with the last caller.
 
 [01:35:41] Budd Hopkins:  
 Huh.
@@ -1326,7 +1326,7 @@ Yes, I'm calling from Seattle, Washington.
 Seattle, yes.
 
 [01:38:02] Caller 13:  
-Bud. Mm-hmm. Yes, hi, Bud. Listen, I've been trying to discuss this situation for a long time, and I tried calling that number out in Arizona, and they would never return my call. Here's what happened: the night that all of the lights went out on the East Coast, I think it was like '65 or '66. Well, that afternoon, while I was with my parent, my mother, we were driving in West Covina, California, and I would say I saw a flying saucer.
+Budd. Mm-hmm. Yes, hi, Budd. Listen, I've been trying to discuss this situation for a long time, and I tried calling that number out in Arizona, and they would never return my call. Here's what happened: the night that all of the lights went out on the East Coast, I think it was like '65 or '66. Well, that afternoon, while I was with my parent, my mother, we were driving in West Covina, California, and I would say I saw a flying saucer.
 
 This thing was about, I'd say, it was between seven and eight thousand feet. I was amazed at the time because I was a young fellow, about fifteen. I saw three or four jet planes following it, and I noticed that they fired what I thought was a missile, and the thing exploded. And it was headed eastbound. This would have been toward the Pomona area.
 
@@ -1414,7 +1414,7 @@ I didn't see that movie.
 Did you?
 
 [01:44:49] Caller 14:  
-Did you? But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Bud. Sure, very quickly. Do you recall back in the fifties and into the sixties, there was the Air Force had an operation called Operation Blue Book. It was supposedly the big government collection of data on UFOs.
+Did you? But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Budd. Sure, very quickly. Do you recall back in the fifties and into the sixties, there was the Air Force had an operation called Operation Blue Book. It was supposedly the big government collection of data on UFOs.
 
 [01:45:16] Budd Hopkins:  
 It was called Project Blue Book, and it was very little actually. It was billed as big, but it was little. But go ahead.
@@ -1441,7 +1441,7 @@ All right. Well, that has to be the end of that too. Thank you very much, caller
 Thank you.
 
 [01:46:22] Art Bell:  
-And Bud, we're going to have to take a break here at the bottom of the hour. Do you have any quick comments on what he said?
+And Budd, we're going to have to take a break here at the bottom of the hour. Do you have any quick comments on what he said?
 
 [01:46:27] Budd Hopkins:  
 No. We'll be when we come back.
@@ -1523,7 +1523,7 @@ No, I really didn't. I told my wife about it. I told people about it, and everyb
 But you send me a letter and with your name, address, and maybe I can give you a phone call back because it's something I'd like to follow up.
 
 [01:50:15] Art Bell:  
-All right, good. Thanks very much. Please do that, caller. And Bud, there are a lot of plane crashes-not a lot, but a significant number-and of course, car crashes. And I guess I want to ask: Could some of them be the result of some sort of time loss and improper recovery?
+All right, good. Thanks very much. Please do that, caller. And Budd, there are a lot of plane crashes-not a lot, but a significant number-and of course, car crashes. And I guess I want to ask: Could some of them be the result of some sort of time loss and improper recovery?
 
 [01:50:33] Budd Hopkins:  
 Well, things like that could happen. You know, I obviously the the aftereffects of these experiences are are unfortunate, not just in psychologically. That I hate to suggest even more possible problems to people, but things have happened.
@@ -1593,7 +1593,7 @@ All right. Do that, caller. Send him.
 Thank you very much, and I'm sorry. I hope that I, you know, didn't just drop this one. Okay.
 
 [01:52:43] Art Bell:  
-Thank you very much, sir. Is it hard to handle the amount of mail that you get, Bud?
+Thank you very much, sir. Is it hard to handle the amount of mail that you get, Budd?
 
 [01:52:46] Budd Hopkins:  
 Oh, it's extraordinary, and it's you know I'm still getting. I figure even though the books have been out for quite a while, Intruders Missing Time, I'm still getting probably two new cases, potential cases a day.
@@ -1716,13 +1716,13 @@ Right?
 Who is a propulsion system engineer who claims to have been hired to examine one of the discs that they had found, and he claims that it is propelled by gravity waves.
 
 [01:58:16] Art Bell:  
-Yes. All right. Listen on the air, Bud-not Bob, but Bud. Are you familiar with the Lazar story?
+Yes. All right. Listen on the air. Budd, not Bob, but Budd, are you familiar with the Lazar story?
 
 [01:58:23] Budd Hopkins:  
 Oh, yes, I am. And George Knapp is the investigator who's done the most careful work in relation to the Lazar case, and it's an ambiguous case. But there seems to be some solid evidence for his claims. And it's an extremely difficult topic to go into at any depth. And I'm since it's outside my area of expertise, really. I think George Knapp would be the man to talk to about that.
 
 [01:58:54] Art Bell:  
-All right, and we do speak with him frequently. Stand by, Bud. Stand by just one second. We'll be right back to you. All right, back to Budd Hopkins. Are you there, Bud?
+All right, and we do speak with him frequently. Stand by, Budd. Stand by just one second. We'll be right back to you. All right, back to Budd Hopkins. Are you there, Budd?
 
 [01:59:02] Budd Hopkins:  
 I certainly am.
@@ -1755,7 +1755,7 @@ I'm calling from Reno.
 Reno, Nevada. Yes.
 
 [01:59:50] Caller 21:  
-Bud. Mm-hmm. Is there any other technique of remembering an abduction experience other than hypnosis that you know of.
+Budd. Mm-hmm. Is there any other technique of remembering an abduction experience other than hypnosis that you know of.
 
 [02:00:02] Art Bell:  
 All right, thank you.
@@ -1781,7 +1781,7 @@ Okay, can you hear me now?
 Yeah, we can. What's up, Jackie?
 
 [02:00:58] Caller 22 (Jackie):  
-Hi, Bud.
+Hi, Budd.
 
 [02:00:59] Budd Hopkins:  
 Hi.
@@ -1856,31 +1856,31 @@ Albuquerque. Yes.
 I'd like to ask him if he thinks UFOs have anything to do with the lost squadron, like when those five planes disappeared.
 
 [02:04:56] Art Bell:  
-Oh yes, the lost squadron, Bud. You remember they thought they found it, and then I guess they didn't. What is the story?
+Oh yes, the lost squadron, Budd. You remember they thought they found it, and then I guess they didn't. What is the story?
 
 [02:05:01] Budd Hopkins:  
 Yeah, this is the one of the Bermuda Triangle issues. That story has been pretty much analyzed and discussed and explained away as series of genuine navigational mistakes, people caught in a storm, and there doesn't seem to be a big mystery attached to it. Now, other things have disappeared. There was a pilot who disappeared, Fred Valentich, off the coast of Australia in 1977, and he was last heard talking on the radio. I've heard the radio tape of, I mean, the broadcast to Melbourne Tower. That's a genuine case. The lost squadron, quote unquote, which did happen, seems to have a natural explanation, though. Unfortunately.
 
 [02:05:45] Art Bell:  
-All right. Well, I guess they say even wanting more, and you are. It's a full board we've got here. Bud, go ahead and give your address out one more time. Would you please?
+All right. Well, I guess they say even wanting more, and you are. It's a full board we've got here. Budd, go ahead and give your address out one more time. Would you please?
 
 [02:05:54] Budd Hopkins:  
 Okay. You can write to me care of IF, IF that's box three o two York, 10011, and I can be reached there if you want information, a sample of the IF bulletin, information about subscriptions, or especially if you have something to report about personal experiences. We would like to hear from you, and thank you very much.
 
 [02:06:22] Art Bell:  
-Well, Bud, it has been a pleasure having you on, and I hope we can tap your expertise at some future date. Would you possibly be able to come back?
+Well, Budd, it has been a pleasure having you on, and I hope we can tap your expertise at some future date. Would you possibly be able to come back?
 
 [02:06:30] Budd Hopkins:  
 Oh, I think I would. It's kind of late here in New York for me, one o'clock in the morning. Us city boys have to get up early.
 
 [02:06:37] Art Bell:  
-All right, Bud.
+All right, Budd.
 
 [02:06:38] Budd Hopkins:  
 At any rate, I certainly enjoy the program very much, Art, and I especially appreciate our listeners who have been so open about talking about their own personal experiences here?
 
 [02:06:49] Art Bell:  
-It is amazing, isn't it? Thank you, Bud.
+It is amazing, isn't it? Thank you, Budd.
 
 [02:06:51] Budd Hopkins:  
 Thank you.
