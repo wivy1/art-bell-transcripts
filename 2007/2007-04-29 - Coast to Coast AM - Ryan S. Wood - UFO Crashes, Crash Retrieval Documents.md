@@ -68,7 +68,7 @@ I have a short story and then a question for you.
 All right.
 
 [00:21:16] Caller 2:  
-All right. On Friday evening, I was riding a bicycle, and I have a bike with coaster brakes, and so you need the chain to be on to brake. So I was riding with a group of about a hundred people, and we were going down a hill, and my brakes went out while I was going down a rather steep hill, and I started careening, and I had to go into oncoming traffic to avoid all the bikes ahead of me, and I was maybe six inches away from getting decapitated by a side view mirror. And the rest of the night, it was the strangest sort of spiritual experience I think I've ever had in my life. It felt like I should be dead, like I was kind of. It was just a very strange spiritual experience.
+All right. On Friday evening, I was riding a bicycle, and I have a bike with coaster brakes, and so you need the chain to be on to brake. So I was riding with a group of about 100 people, and we were going down a hill, and my brakes went out while I was going down a rather steep hill, and I started careening, and I had to go into oncoming traffic to avoid all the bikes ahead of me, and I was maybe six inches away from getting decapitated by a side view mirror. And the rest of the night, it was the strangest sort of spiritual experience I think I've ever had in my life. It felt like I should be dead, like I was kind of. It was just a very strange spiritual experience.
 
 [00:22:16] Art Bell:  
 Have you considered the possibility that you were killed?
@@ -208,13 +208,13 @@ Excuse me.
 What is all that?
 
 [00:34:45] Caller 6 (Joe):  
-I have a radio. Hold on.
+I have a radio. Hold on one second. Okay.
 
 [00:34:48] Art Bell:  
-Okay. Turn it down for just the time you're on the air here.
+Turn it down for just the time you're on the air here.
 
 [00:34:53] Caller 6 (Joe):  
-And I apologize for that, Art. And anyway, I'm highly allergic to bees. I was walking along Zuma Beach, and I walked the whole distance of this beach, and I see all of these bees just washing out of the water. All of them on their backs, all of the ears, legs up in the air, flailing. And I'm being conscious of the bees since I'm allergic, and I'll be damned if I wasn't all the way at the end, and I stepped dead on one of the bees on my right big toe, and for a moment I just started cussing, and because I knew what the impending reaction was going to be, and nothing happened. The bee was very much alive when it stung me, and absolutely nothing happened, Art, and we heard nothing about it on the news here in L.A. Nothing was reported locally. Nothing was put in the beach reports. Nothing, and I mean thousands, thousands and thousands of bees washing out of the ocean just in the surf. So anyway, nothing, no questions really. I just want to put that out there, and I'll listen to you on the radio.
+And I apologize for that, Art. And anyway, I'm highly allergic to bees. I was walking along Zuma Beach, and I walked the whole distance of this beach, and I see all of these bees just washing out of the water. All of them on their backs, all of the ears, legs up in the air, flailing. And I'm being conscious of the bees since I'm allergic, and I'll be damned if I wasn't all the way at the end, and I stepped dead on one of the bees on my right big toe, and for a moment I just started cussing, and because I knew what the impending reaction was going to be, and nothing happened. The bee was very much alive when it stung me, and absolutely nothing happened, Art, and we heard nothing about it on the news here in L.A. Nothing was reported locally. Nothing was put in the beach reports. Nothing, and I mean thousands, thousands and thousands of bees washing out of the ocean just in the surf. So anyway, nothing, no questions really. I just want to put that out there, and I'll listen to you on the radio. Thank you.
 
 [00:35:56] Art Bell:  
 All right, all right. Thank you very much for the call. I have no idea what to say about this whole bee matter, except I suspect Einstein was correct, and they better find an answer pretty soon. I don't think that I really don't think that I've ever seen a mystery of this magnitude drag on this long. We don't really have the answers yet. Many think they might have this answer or that answer, but we still don't know, do we? And one would think, with all the little bee autopsies that are going on, and all of the intense science being trained on this problem, that we would have some sort of answer by now, but we don't. And I guess we better find out pretty quickly, or we're in deep doo-doo. Wildcard line, you're on the air.
@@ -274,7 +274,7 @@ Yeah, well, it's the Majestic Documents have come from seven different sources f
 Wow, you believe these to be authentic?
 
 [00:46:17] Ryan S. Wood:  
-This particular manual, I you know, I would go to 99, you know, 9%, and my dad would probably say 96.7% or something. You know, we've studied it every which way to Sunday from every word to every nuance to type to other documents inside the archives. And every place we look we have not found showstoppers or real problems, and we've verified all sorts of subtleties of the hot lead printing press and interviewed people that were in the Government Printing Office that looked at this. The one guy who wrote the style manual for the Special Operations Manual flipped through the originals and said, "Wow, I think this is real." Well, the Z's are raised off the line which is an artifact of the Monotype Modern hot lead printing press that was in use back in the fifties, and just some really obscure subtleties that say, yeah, I think this is
+This particular manual, I you know, I would go to 99, you know, 9%, and my dad would probably say 96.7% or something. You know, we've studied it every which way to Sunday from every word to every nuance to type to other documents inside the archives. And every place we look we have not found showstoppers or real problems, and we've verified all sorts of subtleties of the hot lead printing press and interviewed people that were in the Government Printing Office that looked at this. The one guy who wrote the style manual for the Special Operations Manual flipped through the originals and said, "Wow, I think this is real." Well, the Z's are raised off the line which is an artifact of the Monotype Modern hot lead printing press that was in use back in the fifties, and just some really obscure subtleties that say, yeah, I think this is totally real.
 
 [00:47:24] Art Bell:  
 All right. Even if something can be authenticated as having been produced or copied in the fifties, doesn't make it authentic. So, what else do you look for? I mean, you look for.
@@ -442,7 +442,7 @@ Yeah, it narrows it down. But it's looking for things in the desert was humbling
 Yes.
 
 [01:09:24] Ryan S. Wood:  
-And I'm going back with a magnetometer crew as the next final step to hopefully get parts out of the ground. But without parts, you have just an interesting story. You know, we've got newspaper articles. I think I've confirmed it. I've got some physical tracing going on. I've got the mining sites identified. It's mostly there, but I wouldn't rate it past a fifty-fifty sort of thing right now. But if I had some parts that were weird, then I would pop up to 80%.
+And I'm going back with a magnetometer crew as the next final step to hopefully get parts out of the ground. But without parts, you have just an interesting story. You know, we've got newspaper articles. I think I've confirmed it. I've got some physical tracing going on. I've got the mining sites identified. It's mostly there, but I wouldn't rate it past a 50-50 sort of thing right now. But if I had some parts that were weird, then I would pop up to 80%.
 
 [01:10:02] Art Bell:  
 Yeah, it's not even if you get parts, Ryan. It's not a slam dunk.
@@ -688,7 +688,7 @@ Yeah.
 So we have that ability. We can virtually stop all communication. How we do that? What kind of electromagnetic blanket we're able to lay down? I have no idea, but we can do it.
 
 [01:38:09] Ryan S. Wood:  
-That's right, and that's what they did in this little town, and then according to a couple of witnesses that we've got videotape on, they pulled the vehicle off the hillside, put it on a semi tractor trailer, tarped it all up. It was very heavy and nearly maxing out the semi, disc shaped, and drove it out. There's a small newspaper article, sort of saying there was a fire, but nothing more. And that's where the story ends until we.
+That's right, and that's what they did in this little town, and then according to a couple of witnesses that we've got videotape on, they pulled the vehicle off the hillside, put it on a semi tractor trailer, tarped it all up. It was very heavy and nearly maxing out the semi, disc shaped, and drove it out. There's a small newspaper article, sort of saying there was a fire, but nothing more. And that's where the story ends until we get to the next one.
 
 [01:38:48] Art Bell:  
 All right, and that's where this segment ends, Ryan. We'll be right back. Well, all right, Ryan Wood is my guest. He's actually started some crash retrieval conferences now. I would imagine somebody like Ryan, who's written a book on the subject, looked into 74 crashes, continues to look into them. Might be watched very carefully by our government. Somebody in our government. I wonder if that has occurred. In a moment, we'll ask about that. Well, all right. Good job, Lex Lonehood. If you go to the `coasttocoastam.com` website right now, the very top center part of the website, you'll see feature article Area 29 Convoy, and all you've got to do is click where it tells you to, and you will see the photograph in question that Ryan sent to me about an hour ago. So there you go, Ryan. It's up on the website right now. Everybody's going to get to see it.
@@ -700,7 +700,7 @@ Cool.
 Now, with regard to these retrieval conferences, you began one. What goes on at those conferences? I mean, do you have people who come and actually testify about things they've seen or know about with regard to retrievals?
 
 [01:40:06] Ryan S. Wood:  
-I hope no. It's more like it's a traditional UFO conference in that sense. I have speakers that do PowerPoint presentations and write written proceedings, and I try to select people that are not only interesting, but they're good orators and deliver good, you know, charisma and value to the audience. So, but most of the time, I Linda Moulton Howe is a regular. She's been to every crash retrieval conference. I cover between three and six crashes at every conference. So there's an hour long presentation about a specific crash, where we'd have an expert in that particular crash talk about the status of it, where the investigations are, what they've learned, where they're going. It's been a forum to push the hard physical evidence and the core. In my opinion, the two things the government or the control group does not want the world to know. One is that they have real hardware and bodies, and two that abductions are real and they can't do a damn thing about it. And it's a big trauma that people's minds can be manipulated and changed and influenced, and they don't know what to do about that.
+I hope no. It's more like it's a traditional UFO conference in that sense. I have speakers that do PowerPoint presentations and write written proceedings, and I try to select people that are not only interesting, but they're good orators and deliver good, you know, charisma and value to the audience. So, but most of the time, I Linda Moulton Howe is a regular. She's been to every crash retrieval conference. I cover between three and six crashes at every conference. So there's an hour long presentation about a specific crash, where we'd have an expert in that particular crash talk about the status of it, where the investigations are, what they've learned, where they're going. It's been a wonderful forum to push the hard physical evidence and the core. In my opinion, the two things the government or the control group does not want the world to know. One is that they have real hardware and bodies, and two that abductions are real and they can't do a damn thing about it. And it's a big trauma that people's minds can be manipulated and changed and influenced, and they don't know what to do about that.
 
 [01:41:52] Art Bell:  
 All right. Well, you've written a book. You've looked into a lot of crashes. You're holding these conferences. At any point, Ryan, have you felt as though you have been observed, or have you been contacted by anybody that you think may have been from our government?
@@ -724,7 +724,7 @@ Right. Well, they all register, and I'd love to have the resources to you know d
 Have you ever done any research, for example, on your website? That's another thing that I am told, Ryan, that our government does, and that is regularly visits websites like yours, and it's not all that hard to do some traces on IPs and find out who's looking.
 
 [01:43:29] Ryan S. Wood:  
-Yeah, I mean I've done a little bit of that, and there's the usual 5% or 10% that is .mil or .gov, and maybe that's a little higher than most websites. But yeah, I get some traffic like that. Actually, one of the other interesting projects that I'm working on is something called UFOdex, `UFOdex.net`, which is a complete compendium of all UFO knowledge. It's a mother of a project, but as a little pilot, I've scanned and OCR'd 200 books, UFO books that are full text searchable, newspaper articles. I've got like five, ten thousand pages. This is still in beta. It isn't really launched yet into the public domain. But people that want to learn a little bit about it can go to `ufodex.net`. But I suspect that in the next month or so, it's going to go online, and for the first time ever, you're really going to have a dedicated UFO library that you can search just like Google, and start to get the correlations. And well, give me all the abduction cases in Tennessee, or I want flying triangles in Nevada only. And you can full text search, you know, thousands of books and newspaper articles and things like that, and that's never been available before.
+Yeah, I mean I've done a little bit of that, and there's the usual 5% or 10% that is .mil or .gov, and maybe that's a little higher than most websites. But yeah, I get some traffic like that. Actually, one of the other interesting projects that I'm working on is something called UFOdex, `ufodex.net`, which is a complete compendium of all UFO knowledge. It's a mother of a project, but as a little pilot, I've scanned and OCR'd 200 books, UFO books that are full text searchable, newspaper articles. I've got like five, ten thousand pages. This is still in beta. It isn't really launched yet into the public domain. But people that want to learn a little bit about it can go to `ufodex.net`. But I suspect that in the next month or so, it's going to go online, and for the first time ever, you're really going to have a dedicated UFO library that you can search just like Google, and start to get the correlations. And well, give me all the abduction cases in Tennessee, or I want flying triangles in Nevada only. And you can full text search, you know, thousands of books and newspaper articles and things like that, and that's never been available before.
 
 [01:45:06] Art Bell:  
 Have you interfaced with Dr. Greer at all?
@@ -832,7 +832,7 @@ Yeah. Well, you know that's it's always that risk, and it's for the benefit of h
 Yes.
 
 [01:54:11] Ryan S. Wood:  
-And I just focused on. I have a whole database of people that I believe have been murdered for the sake of UFO secrecy. But I just focused on ten people in the talk in the crash retrieval proceedings, which you can buy on `UFOconference.com`. And a couple of cases were like that, where you had this escalation.
+And I just focused on. I have a whole database of people that I believe have been murdered for the sake of UFO secrecy. But I just focused on ten people in the talk in the crash retrieval proceedings, which you can buy on `ufoconference.com`. And a couple of cases were like that, where you had this escalation.
 
 [01:54:37] Art Bell:  
 Well, if there was a sort of a gentle escalation of revelation, then I can see that what you said might be true. You might get a kind of a warning, then you might even get another warning, and then something might happen. But if you really stumbled into something extremely hot,
@@ -844,7 +844,7 @@ Right?
 Yeah, you might not get any warning at all, Ryan.
 
 [01:54:58] Ryan S. Wood:  
-Yes, yes, I think that's true, and so you know the question is is a hatch door of a flying saucer that hot? And
+Yes, yes, I think that's true, and so you know the question is, is a hatch door of a flying saucer that hot? And
 
 [01:55:11] Art Bell:  
 I would tend to think yes. Yeah, I mean, if you could really present a hatch door made of materials that were not of Earth, as an example, and it was obviously a manufactured but not earthly item, I would say that would rate right on up there. Yes.
@@ -892,7 +892,7 @@ Well, I don't think it's that bad. I mean, I've been to MUFON conferences and be
 Heated debates are fine, but when it degenerates into personal attacks, which inevitably it does, I've watched. I've watched it over the years, Ryan. Ufology just decimates itself; it really does.
 
 [02:01:12] Ryan S. Wood:  
-Well, I just want to do what I can do, and that is to focus on what I think is the important stuff, and that's crashes and the documents and the.
+Well, I just want to do what I can do, and that is to focus on what I think is the important stuff, and that's crashes and the documents and the things that you're doing.
 
 [02:01:26] Art Bell:  
 Oh, it's important work. It's important work, Ryan. There's no question about it. It's just that I hate to see ufology do this to itself. God knows, there's few enough who are investigating all of this sort of thing, as you are. Very few of us, indeed, in the world, and we seem to just eternally fight with each other. Maybe it's just the nature of man. Let's take some calls and see what we've got. Randy in Georgia, you're on the air with Ryan Wood. Hello.
@@ -1027,7 +1027,7 @@ Yeah, I called you up,
 John. You were already on the line when that other caller called.
 
 [02:06:52] Caller 9 (John):  
-Right. Yeah, but I talked to you months ago, and I told you the contract work, and they used to tell me what would you do under these circumstances.
+Right. Yeah, but I talked to you months ago, and I told you I did the contract work, and they used to tell me what would you do under these circumstances.
 
 [02:07:01] Art Bell:  
 Boy, are you ever breaking up, Ryan?
@@ -1172,7 +1172,7 @@ The next thing I know, I'm on the floor of my guard shack with my eyes shut, wit
 Yeah, well, that's quite an experience, all right. Yeah, and that's something you might want to explore with somebody who's able to perhaps put you in some sort of hypnotic state and take you back. I'd want to know what happened during that period of time.
 
 [02:22:57] Caller 11 (Richard):  
-Yeah, I just understand. I mean, listened to your show quite a bit, and I understand that sometimes hypnosis can put ideas in your mind that really weren't there.
+Yeah, I just understand. I mean, I've listened to your show quite a bit, and I understand that sometimes hypnosis can put ideas in your mind that really weren't there.
 
 [02:23:05] Art Bell:  
 It can, but a good hypnotist won't do that, and it is possible to retrieve memories that way. So I'd give it a try. Thank you very, very much for the call. It was very interesting. Steve in Trinity Lake, California. You're on with Ryan Wood.
@@ -1294,7 +1294,7 @@ Well, who do you report it to? You call the police. They say you're nuts. Who's 
 Yeah.
 
 [02:34:04] Ryan S. Wood:  
-Yeah. Well, the MUFON Mutual UFO Network would love to hear a report, and somebody be very sympathetic, responsible, and mature about it.
+Yeah. Well, the MUFON Mutual UFO Network would love to hear a report, and somebody would be very sympathetic, responsible, and mature about it.
 
 [02:34:12] Art Bell:  
 Yeah, particularly in a multiple witness situation like that, or a multiple encounter situation like that. I would say, as Ryan just suggested, go to MUFON, report it. Jot in Texas, you're on the air with Ryan Wood. Hi.
