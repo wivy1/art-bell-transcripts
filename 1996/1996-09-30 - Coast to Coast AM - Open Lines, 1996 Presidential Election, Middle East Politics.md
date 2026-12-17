@@ -2529,7 +2529,7 @@ Yep.
 I I appreciate that, but it's a horribly long address. All right.
 
 [02:29:21] Caller 35:  
-Thank you, my friend. Have a look and probably come back to you as well with some feedback, because it may lead you may lead you further on the on answering some of your arts parts questions, and I'm sure it will.
+Thank you, my friend. Have a look and probably come back to you as well with some feedback, because it may lead you may lead you further on the on answering some of your Art's Parts questions, and I'm sure it will.
 
 [02:29:37] Art Bell:  
 All right. One last. I have one last question for you.
