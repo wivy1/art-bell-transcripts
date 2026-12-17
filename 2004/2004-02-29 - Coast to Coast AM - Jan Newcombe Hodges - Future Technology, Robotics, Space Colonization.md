@@ -1320,10 +1320,10 @@ Correct.
 Uh huh. All right. You, so you couldn't scan and deliver life, and yet you claim something about the soul here. Are you saying we can store the soul that we can in effect download or store the soul somehow?
 
 [01:15:46] Jan Newcombe Hodges:  
-Okay, as a radio man, as electronics whiz, you understand that any electronic device above, such as a television, can recreate every device below it. Radio. You need all the components that led up to that. Okay.
+Okay, as a radio man, as electronics whiz, you understand that any electronic device above, such as a television, can recreate every device below it. Radio. You need all the components that led up to that.
 
 [01:16:06] Art Bell:  
-I'm not quite clear on what you're saying.
+Okay. I'm not quite clear on what you're saying.
 
 [01:16:09] Jan Newcombe Hodges:  
 Okay, then you need audio. You're going to need power supply. You're going to need all the various components that led up to a television.
