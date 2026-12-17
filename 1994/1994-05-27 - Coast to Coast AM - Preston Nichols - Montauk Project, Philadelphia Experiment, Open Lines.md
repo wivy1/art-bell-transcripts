@@ -1382,7 +1382,7 @@ Okay.
 [01:07:41] Caller 8:  
 And now I'm 28 years old, and I'm intelligent. I know for a fact that I've got a 138 IQ, borderline genius. Yet at the same time, I've always wondered why I was never in tune with what was going on politically. I never could quite understand the political process.
 
-[01:08:05] Unknown Speaker 1:  
+[01:08:05] Preston Nichols:  
 You're not the only one.
 
 [01:08:08] Caller 8:  
@@ -3108,7 +3108,7 @@ Right. According to Bob Barker, she said she started the affair. She came on to 
 [02:34:47] Art Bell:  
 Well, who knows?
 
-[02:34:48] Unknown Speaker 2:  
+[02:34:48] Unknown Speaker 1:  
 Yeah.
 
 [02:34:49] Art Bell:  
