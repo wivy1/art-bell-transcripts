@@ -146,7 +146,7 @@ We're Talk One Hundred and Two, Central Illinois Talk Radio.
 [00:20:08] Lyle Dean:  
 Anger, hostility, and mental stress have long been linked to heart attacks. In a study at the University of Florida College of Medicine shows fashion. For more severe heart problems, he reported to the American College of Cardiology that the task of making a short speech was stressful enough to cause ischemia in people who normally do not show it. To your health, brought to you by Proctor Hospital, proud to be one of Peoria's three fine hospitals. I'm Lyle Dean.
 
-[00:22:32] Ross Mitchell:  
+[00:22:32] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:23:03] Art Bell:  
@@ -629,7 +629,7 @@ Exactly.
 [01:04:06] Art Bell:  
 Stay right there. We're at the bottom of the hour. We'll be back. A rumor whispered to him in the strictest confidence. Coming up next, right here on this radio station. You're listening to Dreamland from the High Desert. I'm Art Bell. Don't move.
 
-[01:05:53] Ross Mitchell:  
+[01:05:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [01:06:25] Art Bell:  
