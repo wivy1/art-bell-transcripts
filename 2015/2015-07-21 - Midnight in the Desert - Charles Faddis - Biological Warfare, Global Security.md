@@ -71,9 +71,7 @@ Mm-hmm.
 And we stood there. I was standing by a counter and he stopped, right next to the counter.
 
 [00:17:46] Art Bell:  
-When was
-
-It? How long ago? I'm sorry. How long ago?
+When was it? How long ago? I'm sorry. How long ago?
 
 [00:17:48] Caller 1 (Michael):  
 It was two years ago.
@@ -103,9 +101,7 @@ Really?
 It is on.
 
 [00:18:17] Art Bell:  
-Oh man, you should
-
-Have had that ready to play.
+Oh man, you should have had that ready to play.
 
 [00:18:19] Caller 1 (Michael):  
 Oh, it's on a video camera from our trip, but I will have it.
