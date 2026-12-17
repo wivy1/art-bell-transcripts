@@ -1694,10 +1694,10 @@ I was looking for the callsign book, the big one that gets published out of New 
 Out of. Yes, okay.
 
 [01:40:54] Art Bell:  
-What about
+What about it?
 
 [01:40:55] Caller 10 (Dave):  
-It? Well, I was looking for the address for W6 Oscar Bravo Bravo, and I couldn't find it.
+Well, I was looking for the address for W6 Oscar Bravo Bravo, and I couldn't find it.
 
 [01:41:01] Art Bell:  
 That's me.
