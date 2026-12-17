@@ -8,7 +8,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 So the words of Howard Kunstler, not necessarily mine. However, I buy into it sufficiently. I've had any number of guests on the, you know, the subject of peak oil, and so clearly I think I believe that, and I believe the basic tenets of this article. Perhaps not some of the social conclusions toward the end that that he had. And by the way, I skipped portions of it, some rather substantial portions of it. So I definitely recommend that you go to Rolling Stone, read the whole thing. Still, it kind of sets up the criticality, the degree of criticality of the situation. So I've come up with a number of questions for you, and I would only ask that you answer them honestly. That's all. Five simple, well, not so simple questions. One. Do you believe what you just heard, that the crisis, the oil crisis just described, is real? Do you think the thing is real? Are we really facing, or is it just all some sort of grand conspiracy? Is it not real? We've got more. Hell, we've got more oil than we could ever use. I don't care about Japan and India and China and what they're telling us. Is it real? That's the first question. The second question is, do you think most Americans can accept the amount of reality that you just heard, assuming that you do accept it as real. Do you think most Americans can accept that level of reality? Three. At what pump price would? And I want you to think about this. At what pump price would your current lifestyle be unsustainable? It's already getting high out there. It's already getting expensive out there, folks. So, at what pump price would your current life, as you lead it, become unsustainable? Four. Would you, if it came to it, would you steal or even kill to feed your family? That's number four. Number five is like number four. Our number five is: Do you support the United States going to war to obtain additional energy supplies?
 
-[00:23:18] Ross Mitchell:  
+[00:23:18] Ross Mitchell (recording):  
 Want to take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:01] Art Bell:  
@@ -395,7 +395,7 @@ Yeah, take care. Bad Moon Rising. At least. So, if you have a comment, here we a
 [00:43:29] Unknown Speaker 1:  
 Jet
 
-[00:44:32] Ross Mitchell:  
+[00:44:32] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [00:45:11] Art Bell:  
@@ -769,7 +769,7 @@ I want to see you guys coming out with technology. Don't go around the rest of t
 [01:04:44] Art Bell:  
 We're squandering things here. Okay, listen, I got a break. We're at the bottom of the hour. I appreciate your call, sir. Your Canadian call. We'll be right back. From the high desert in the middle of the night, if you can't tell already, this is going to be one rock and roll kind of night. I'm looking
 
-[01:06:19] Ross Mitchell:  
+[01:06:19] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:00] Art Bell:  
@@ -1194,7 +1194,7 @@ Yes, I will.
 [01:26:20] Art Bell:  
 All right, good. Hold on.
 
-[01:28:19] Ross Mitchell:  
+[01:28:19] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:00] Art Bell:  
@@ -1586,7 +1586,7 @@ True,
 [01:49:24] Unknown Speaker 7:  
 Always
 
-[01:49:53] Ross Mitchell:  
+[01:49:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:34] Art Bell:  
@@ -2084,7 +2084,7 @@ So I wanted just to hear what you would say with that scenario.
 [02:10:06] Art Bell:  
 I don't know now. See, how would you want to make money? Look, I got to go. I'm at the top of the hour. You want to make money with it? If you didn't want to make money, then fine. Publish it on the internet. Give it to the world.
 
-[02:11:57] Ross Mitchell:  
+[02:11:57] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:38] Art Bell:  
@@ -2399,7 +2399,7 @@ I'm in my early seventies. My father said 50 years ago that before I died, for m
 [02:31:51] Art Bell:  
 Well, I was going to articulate some things about the current state of the American people, but you did it very well for me. Thank you very much. We're at break point here. He's right. It's that serious, and it's upon us right now. And so you may want to ponder, if not, grab a telephone and answer some of these very, very difficult questions that I'm asking this morning. Do you think it's all real, or do you think it's fake? Beyond that, does it really matter?
 
-[02:32:58] Ross Mitchell:  
+[02:32:58] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:39] Art Bell:  
