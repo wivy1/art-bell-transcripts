@@ -1090,10 +1090,10 @@ Yeah, so I was in New Mexico in Placitas, New Mexico, back in '97, and I was thi
 Jose, they sought you out, so work with them. Maybe we're going to see more of that stuff.
 
 [01:12:54] Jose Escamilla:  
-Maybe so. I mean, you know, I'm doing my best, man. I'm -
+Maybe so. I mean, you know, I'm doing my best, man. I'm
 
-[01:12:56] Caller 4 (Fritz):  
-Keep up.
+[01:12:56] Jose Escamilla:  
+keeping up.
 
 [01:12:57] Jose Escamilla:  
 I want to go all the way with it.
