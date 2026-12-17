@@ -179,7 +179,7 @@ Whoever can afford to fly an Apache attack helicopter.
 Well, let's see who would that be. Hey, listen, I want to ask you something. How does a CNN Science Features news producer get from CNN totally mainstream, albeit interesting science news to what you're talking about right now?
 
 [00:13:04] Marshall Masters:  
-Well, I got the DSL connection back in ' 99 and was just giving it a test spin, and decided to go for sites that would be colorful and not well designed. And so I was looking for prophecy sites. Came across the Millennium Group, and they were talking about Comet Lee at the time. And this was, as you recall, the the King of Terror.
+Well, I got the DSL connection back in '99 and was just giving it a test spin, and decided to go for sites that would be colorful and not well designed. And so I was looking for prophecy sites. Came across the Millennium Group, and they were talking about Comet Lee at the time. And this was, as you recall, the the King of Terror.
 
 [00:13:28] Art Bell:  
 Sure.
@@ -536,7 +536,7 @@ I must say, Art, you are still the true Mac Daddy of talk radio. We we appreciat
 Yes,
 
 [00:48:39] Caller 2 (Lido):  
-In ' 93, and this was way before *The Matrix* came out. You're my Morpheus. You convinced me to take the red pill, my friend, and when I did, I my mind just really opened to the things that you expound on your on your on your radio program.
+In '93, and this was way before *The Matrix* came out. You're my Morpheus. You convinced me to take the red pill, my friend, and when I did, I my mind just really opened to the things that you expound on your on your on your radio program.
 
 [00:48:54] Art Bell:  
 Was it a psychedelic psychedelic red pill?
@@ -554,7 +554,7 @@ Well, I could only see it from one point of view though. But you helped me get i
 Oh yes,
 
 [00:49:16] Caller 2 (Lido):  
-I heard that interview in ' 93, and it just woke me up. I'm saying to myself, these people, there are people out there who see things that are going on, and it's coming from so many different point of views. Art, I'm telling you, the veil is is coming down quickly.
+I heard that interview in '93, and it just woke me up. I'm saying to myself, these people, there are people out there who see things that are going on, and it's coming from so many different point of views. Art, I'm telling you, the veil is is coming down quickly.
 
 [00:49:30] Art Bell:  
 Oh, I know. Whether it's Native Americans, whether it's people who just are claimed to be prophets or people who have visions, and I've talked to the best of them, there is a central core of similarity to all of their messages, and that's what I find most intriguing. Either they're all listening to each other, which I sort of doubt, or there really is a central message coming through to a lot of people.
@@ -1954,7 +1954,7 @@ Hi, this is Joanne from Milwaukee.
 Hey, Joanne.
 
 [02:00:50] Caller 22 (Joanne):  
-Back in ' 95, I saw two triangular, black triangular aircraft in the sky. They had no cockpit. They had no landing gears. They were absolutely smooth and absolutely silent. And they kind of hovered there for a while, and then they did a vertical lift and did a simultaneously, they did this perfect ninety degree turn and were out of sight, literally in just a second.
+Back in '95, I saw two triangular, black triangular aircraft in the sky. They had no cockpit. They had no landing gears. They were absolutely smooth and absolutely silent. And they kind of hovered there for a while, and then they did a vertical lift and did a simultaneously, they did this perfect ninety degree turn and were out of sight, literally in just a second.
 
 [02:01:16] Art Bell:  
 Any doubt in your mind about what you saw?

@@ -2266,7 +2266,7 @@ What they were worried about was political activism.
 Yeah. Okay. Well,
 
 [02:15:44] Richard C. Hoagland:  
-Well, they were most concerned not about domestic American fundamental political activism, but in this context of ' 59, they were worried about Buddhists as an example of a coherent religious political response in the international community. Now, let me let me leapfrog here. When they wrote this, remember how they said that the these missions overseas were the centers of education, publications, literacy, etc.
+Well, they were most concerned not about domestic American fundamental political activism, but in this context of '59, they were worried about Buddhists as an example of a coherent religious political response in the international community. Now, let me let me leapfrog here. When they wrote this, remember how they said that the these missions overseas were the centers of education, publications, literacy, etc.
 
 [02:16:13] Art Bell:  
 Yes, yes.

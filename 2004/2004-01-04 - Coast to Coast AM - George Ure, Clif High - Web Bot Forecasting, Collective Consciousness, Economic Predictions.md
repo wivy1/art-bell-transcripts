@@ -1088,7 +1088,7 @@ Correct.
 How did you begin to discern that that it meant, or what it meant, or what it might mean, or even beginning to decipher?
 
 [00:59:29] Clif High:  
-That started really in ' 97 when I started thinking about this sort of thing in general. Eventually, got to the point where I wrote the software, and then I had one of those " my isn't that odd" moments when I started getting back data and stuff that I hadn't really anticipated. And then, just being curious, I started digging into it. It was only after reading some of the stuff that George had up about a subject called the Debtberg that I realized that what my
+That started really in '97 when I started thinking about this sort of thing in general. Eventually, got to the point where I wrote the software, and then I had one of those " my isn't that odd" moments when I started getting back data and stuff that I hadn't really anticipated. And then, just being curious, I started digging into it. It was only after reading some of the stuff that George had up about a subject called the Debtberg that I realized that what my
 
 [00:59:56] Art Bell:  
 The Debtberg
@@ -1607,7 +1607,7 @@ It must have been an awful shock, suddenly realizing,
 Oh.
 
 [01:37:38] Clif High:  
-I think George heard me in Florida when I when I discovered what I was looking at. Because first off, I saw it as validation. Bear in mind that for years, since like ' 97, I've been pretty much toiling in in the little garage here, not even knowing if my basic premise was successful or would be successful.
+I think George heard me in Florida when I when I discovered what I was looking at. Because first off, I saw it as validation. Bear in mind that for years, since like '97, I've been pretty much toiling in in the little garage here, not even knowing if my basic premise was successful or would be successful.
 
 [01:37:58] Art Bell:  
 Well, when do you do you have any sense of the source in China? You probably wouldn't. I mean, is it another guy like you?

@@ -1512,7 +1512,7 @@ Well, it kind of anything can happen, except in the later years I had it down to
 Yeah.
 
 [01:42:10] John Hutchison:  
-So we could get a lot of stuff covered, and that would be the late ' 80s. So get a lot of stuff covered that way too, and
+So we could get a lot of stuff covered, and that would be the late '80s. So get a lot of stuff covered that way too, and
 
 [01:42:21] Art Bell:  
 You mean you would just set the process in motion?
@@ -2702,7 +2702,7 @@ Right.
 Yeah. In other words, what what happens? Do you have much control? Have you been able to actually narrow it down to a specific application of energy for a specific effect,
 
 [02:36:47] John Hutchison:  
-Pretty well in the late ' 80s. I was very getting very very good at that area because I was replacing some of the Tesla technology with vacuum tube technology, where you hold a more stable frequency.
+Pretty well in the late '80s. I was very getting very very good at that area because I was replacing some of the Tesla technology with vacuum tube technology, where you hold a more stable frequency.
 
 [02:36:58] Art Bell:  
 Yes,
@@ -2711,7 +2711,7 @@ Yes,
 And these things seem to the effects happen a lot more per hour.
 
 [02:37:04] Art Bell:  
-You talk. Thank you, caller. You talk so much about the ' 80s, like you did all the experiments in the ' 80s, and all this is proven as just a fact as far as you're concerned. You're selling the tapes now,
+You talk. Thank you, caller. You talk so much about the '80s, like you did all the experiments in the '80s, and all this is proven as just a fact as far as you're concerned. You're selling the tapes now,
 
 [02:37:18] John Hutchison:  
 Yeah.
@@ -2720,7 +2720,7 @@ Yeah.
 And so you're just talking about. You're not even going further with a new lab and current experiments and going further.
 
 [02:37:26] John Hutchison:  
-It's more been in the ' 90s. More of to Japan and other countries to go on lecture tours, and there was a huge, huge in Hiroshima City a huge Tesla lab set up there for me. But it just seemed to be, I call it the Roaring Nineties of doing. The
+It's more been in the '90s. More of to Japan and other countries to go on lecture tours, and there was a huge, huge in Hiroshima City a huge Tesla lab set up there for me. But it just seemed to be, I call it the Roaring Nineties of doing. The
 
 [02:37:46] Art Bell:  
 Nineties were roaring for you. You did the work in the eighties. It got noticed and to some degree funded in the nineties. But now, not not so much. Is that true?
@@ -2750,7 +2750,7 @@ How much would it cost to build a unit to power a house? And I gave the estimate
 Five million to develop a prototype. You mean that's basically it?
 
 [02:38:48] John Hutchison:  
-Yes, Congressman Berkeley. I'll just say Berkeley and leave leave the last name out. He's a friend of mine who came personally here in ' 98 and wrote me a letter.
+Yes, Congressman Berkeley. I'll just say Berkeley and leave leave the last name out. He's a friend of mine who came personally here in '98 and wrote me a letter.
 
 [02:38:57] Art Bell:  
 Well, it's actually a hell of a good question. Can you can you believe then that given five million dollars, you could develop a unit that would power a house from, for lack of a better term, the ether?

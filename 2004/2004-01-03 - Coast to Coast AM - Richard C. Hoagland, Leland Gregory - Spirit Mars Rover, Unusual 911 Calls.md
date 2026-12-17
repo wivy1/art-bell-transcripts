@@ -320,7 +320,7 @@ And so watch carefully the first panoramas tonight to see what we get because th
 Oh, we'll be watching.
 
 [00:16:36] Richard C. Hoagland:  
-Pick some tape in and roll tape because as you know with Pathfinder there were cool things around that lander in ' 97 and they changed.
+Pick some tape in and roll tape because as you know with Pathfinder there were cool things around that lander in '97 and they changed.
 
 [00:16:45] Art Bell:  
 So everybody roll your tape. Exactly. All right. I was watching CNN when they were discussing the possibility of life, past or present or whatever, on Mars, and the scientist being interviewed said it's wonderful. He said it's almost theological. And boy, that one stopped me cold in my tracks. It's almost theological. Are we getting close?
@@ -485,7 +485,7 @@ Well, I've got to admit, I really have a hard time with this duality thing. This
 Well, I grant you that, and I also have been a you know agreed with that. It's this evening I heard some things that made me question my own sanity, but it's hard to think that we'd be lied to that much. Nevertheless, there's certainly a lot going on that nobody's talking about. There, there has to be.
 
 [00:26:01] Art Bell:  
-I'm with you. It's thank you very much. It's really hard for me to absorb and deal with the fact that we've been lied to again and again and again, and so deeply. Now that just may be the prejudice of somebody who was born in ' 45 and grew up during the years when the FBI said it, baby, you could take it to the bank, and when government officials said things, you automatically believed them. Now I know to many that sounds stupid and foolish, but that is generally the way it was then. We've come a long way, baby, and not necessarily in a good direction. I mean, we have arrived in a place today where as many people doubt anything said by a high government official as just buy it automatically. Maybe even more. East of the Rockies, you're on the air. Hello. Yes. Hello.
+I'm with you. It's thank you very much. It's really hard for me to absorb and deal with the fact that we've been lied to again and again and again, and so deeply. Now that just may be the prejudice of somebody who was born in '45 and grew up during the years when the FBI said it, baby, you could take it to the bank, and when government officials said things, you automatically believed them. Now I know to many that sounds stupid and foolish, but that is generally the way it was then. We've come a long way, baby, and not necessarily in a good direction. I mean, we have arrived in a place today where as many people doubt anything said by a high government official as just buy it automatically. Maybe even more. East of the Rockies, you're on the air. Hello. Yes. Hello.
 
 [00:26:54] Caller 3:  
 Hello.
@@ -2855,7 +2855,7 @@ Yeah, it's you know what Hey, Idiot is is exactly that, and I have no delusions.
 Yes, but you know it's a good thing.
 
 [01:55:34] Leland Gregory:  
-Yeah, it's a funny book. Hey, idiot! It's my eighth book. Like you mentioned, I've been writing books since ' 95. I've got one New York Times bestseller and two national bestsellers. Again, I'll thank you for the what's the number for nine one one? Became a national bestseller right after I did your show.
+Yeah, it's a funny book. Hey, idiot! It's my eighth book. Like you mentioned, I've been writing books since '95. I've got one New York Times bestseller and two national bestsellers. Again, I'll thank you for the what's the number for nine one one? Became a national bestseller right after I did your show.
 
 [01:55:50] Art Bell:  
 Sure.
@@ -3068,7 +3068,7 @@ Yeah. Here it comes.
 Thank you for calling SST Towing. How may I help you?
 
 [02:05:59] Phone caller 22 (recording):  
-I just picked up my ' 92 Accord from your lot, and there is a huge turd in the back seat.
+I just picked up my '92 Accord from your lot, and there is a huge turd in the back seat.
 
 [02:06:06] Unknown Speaker 18 (recording):  
 A huge turd?
@@ -3284,7 +3284,7 @@ Okay. It's track eleven.
 Track eleven. Okay. All right. Now, what is this at this point in this clip's life? This is a very funny clip, folks. It is very. But what do we know about anything more about its origins?
 
 [02:12:34] Leland Gregory:  
-Yes, the I did. I actually spoke with the original dispatcher who took the call. It took place in Houston, Texas, in the mid ' 80s, and it turns out that the deal is, they had recently installed brand new operating, a brand new operating program, and everyone in the station was nervous about how to use the new technology. The man who installed the program.
+Yes, the I did. I actually spoke with the original dispatcher who took the call. It took place in Houston, Texas, in the mid '80s, and it turns out that the deal is, they had recently installed brand new operating, a brand new operating program, and everyone in the station was nervous about how to use the new technology. The man who installed the program.
 
 [02:13:01] Art Bell:  
 You're talking about the 911 system.

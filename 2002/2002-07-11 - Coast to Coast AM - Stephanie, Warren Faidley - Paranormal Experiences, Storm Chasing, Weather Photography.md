@@ -569,7 +569,7 @@ Yes. Yes.
 Or cremated him or what?
 
 [00:23:47] Caller 3:  
-Well, he was cremated. Now this picture is taken before he died. It was taken in June of ' 78.
+Well, he was cremated. Now this picture is taken before he died. It was taken in June of '78.
 
 [00:23:55] Art Bell:  
 Oh.

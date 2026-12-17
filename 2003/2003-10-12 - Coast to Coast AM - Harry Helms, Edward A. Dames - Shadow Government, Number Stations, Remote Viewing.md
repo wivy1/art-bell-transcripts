@@ -2244,7 +2244,7 @@ Hello. This is Tawasi in Eugene, Oregon.
 Howdy.
 
 [02:47:01] Caller 10 (Tawasi):  
-Howdy. I wanted to ask Mr. Dames. I believe it was the ' 97 show. You were talking about the importance of growing food in completely isolated settings. Do you still see it being important in the future to have pure strains of food and seeds?
+Howdy. I wanted to ask Mr. Dames. I believe it was the '97 show. You were talking about the importance of growing food in completely isolated settings. Do you still see it being important in the future to have pure strains of food and seeds?
 
 [02:47:19] Edward A. Dames:  
 Oh yeah, absolutely. On Art's first show on Halloween seven years ago, almost to the day, one of the things I said on that two-hour program was we are because of the vicissitudes of weather that there's going to be no more seasons, what and and we're going to be forced to grow crops. We'll we won't be able to grow crops like we used to. We're going to have to put them in environmentally controlled structures that will actually form the template for human habitats. So eventually we'll start migrating into them because the weather will change so drastically. Yes, I believe that, and we need pure strains. We don't have pure strain of seeds. Guess what? The genetically modified stuff out there-we all know our worst fears will come true.
