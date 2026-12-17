@@ -873,7 +873,7 @@ And when
 [01:55:56] Ed Sherwood:  
 Thank you.
 
-[01:55:57] Unknown Speaker 6:  
+[01:55:57] Kris Sherwood:  
 Thank you.
 
 [01:55:57] Art Bell:  
@@ -1056,7 +1056,7 @@ I've been chasing this one because it's one that you sent after me.
 [02:06:52] Art Bell:  
 Well, part
 
-[02:06:53] Unknown Speaker 7:  
+[02:06:53] Unknown Speaker 6:  
 Of
 
 [02:06:53] Caller 13 (J.C.):  
@@ -1533,7 +1533,7 @@ And during what part? Because I've got a copy.
 [02:32:27] Caller 26 (James):  
 Well, good. our driver is on top of the boat and it's kind of like dark, and he's looking through this thing that he brought, a bag or something, for a gun.
 
-[02:32:38] Unknown Speaker 8:  
+[02:32:38] Unknown Speaker 7:  
 Right.
 
 [02:32:38] Art Bell:  
