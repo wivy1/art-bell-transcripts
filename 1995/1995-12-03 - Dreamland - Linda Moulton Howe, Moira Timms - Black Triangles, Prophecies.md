@@ -365,10 +365,10 @@ Well, Moira, there are people who believe that our planet has been here for bill
 Of course, yes.
 
 [00:45:55] Art Bell:  
-Of course, yes. You say. why do you say that? What evidence is there to back up the myth that civilizations have come and
+Of course, yes. You say. why do you say that? What evidence is there to back up the myth that civilizations have come and gone?
 
 [00:46:05] Moira Timms:  
-Gone? Well, are you talking hard evidence or soft evidence?
+Well, are you talking hard evidence or soft evidence?
 
 [00:46:11] Art Bell:  
 Well, I'm talking the best you've got.
