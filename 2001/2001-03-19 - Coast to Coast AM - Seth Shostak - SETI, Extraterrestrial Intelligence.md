@@ -1802,7 +1802,7 @@ Sure, and you'd have to be pretty sure before you made that call to another beca
 There'd be that, and you know, you're inconveniencing them too. And if you do it once, and it turns out that it was a false alarm, and it was, you know, that's no real great harm done there. But if you do it, you know, five times a year or something like that, then you know they probably don't want to hear from you anymore because you just keep interrupting what they're trying to do. So, it's got to be a pretty high threshold. I mean, you got to have the feeling that this has a pretty good probability of being real before you'll call people up.
 
 [01:52:02] Art Bell:  
-All right, how does the regular radio astronomy academic community view SETI these days? In the movie Contact, it was a very, very cynical relationship indeed, and they didn't think a whole lot of SETI. Is that really still true in some quarters or not?
+All right, how does the regular radio astronomy academic community view SETI these days? In the movie *Contact*, it was a very, very cynical relationship indeed, and they didn't think a whole lot of SETI. Is that really still true in some quarters or not?
 
 [01:52:25] Seth Shostak:  
 Well, I'm sure it is true in some quarters, but not in the majority of quarters. I think three quarters out of four, it's not the case because the astronomical community in the United States, once every 10 years, produces a report in which they describe what they feel are the important scientific questions to be answered in astronomy, say for the next 10 years.
@@ -1811,7 +1811,7 @@ Well, I'm sure it is true in some quarters, but not in the majority of quarters.
 Yes,
 
 [01:52:48] Seth Shostak:  
-And you know the questions about the expansion of the universe and missing matter and you know all these very fundamental things about how the universe is constructed. Those, of course, are always in there. But so is SETI. SETI is always in there, and the rationale is that no, this is a hard to predict experiment. It might take a long time. We don't know whether it will succeed, and if it will succeed, we don't know when. But if it does, it's so incredibly interesting that it's really worth some effort to keep this program going.
+And you know the questions about the expansion of the universe and missing matter and you know all these very fundamental things about how the universe is constructed. Those, of course, are always in there. But so is SETI. SETI is always in there, and the rationale is that, you know, this is a hard-to-predict experiment. It might take a long time. We don't know whether it will succeed, and if it will succeed, we don't know when. But if it does, it's so incredibly interesting that it's really worth some effort to keep this program going.
 
 [01:53:20] Art Bell:  
 Well, if they really feel that way, though, there are lots of observatories that could be themselves doing SETI time, and yet SETI, your organization, is forced to pay money to rent Arecibo, right?
@@ -1823,7 +1823,7 @@ Well, we actually don't pay money for the use of Arecibo.
 You don't?
 
 [01:53:40] Seth Shostak:  
-No, we don't. The SETI Institute was granted. I might mention our website, by the way, because people who are interested.
+No, we don't. The SETI Institute was granted- I might mention our website, by the way, because people who are interested-
 
 [01:53:48] Art Bell:  
 Oh, by all means.
@@ -1835,16 +1835,16 @@ Yeah, we should really go check it out. In fact, they can join our membership or
 Yeah, I think we've got a link up there, right?
 
 [01:54:00] Seth Shostak:  
-Yeah, so you know they had to check that out. But in fact, we don't pay for the use of Arecibo because that observing time was granted to us almost 10 years ago, back when we were still a NASA program, on the basis of scientific merit. If you want to use Arecibo, you want to go down there, you want to observe whatever galaxies, quasars, whatever pulsars. You as a U.S. citizen can just put in a request and say, I want 18 hours to study, you know, these two quasars or whatever, and that will be reviewed by a bunch of astronomers, and they'll say, okay, well, Art Bell's proposal looks okay to us. Let's give him 12 hours, and you will not pay for that time. The taxpayers have paid for that instrument. It's a national facility. You do not pay for it. You couldn't afford to pay for it.
+Yeah, so, you know, they ought to check that out. But in fact, we don't pay for the use of Arecibo because that observing time was granted to us almost 10 years ago, back when we were still a NASA program, on the basis of scientific merit. If you want to use Arecibo, you want to go down there, you want to observe whatever galaxies, quasars, whatever pulsars. You as a U.S. citizen can just put in a request and say, "I want 18 hours to study, you know, these two quasars or whatever," and that will be reviewed by a bunch of astronomers, and they'll say, "Okay, well, Art Bell's proposal looks okay to us. Let's give him 12 hours," and you will not pay for that time. The taxpayers have paid for that instrument. It's a national facility. You do not pay for it. You couldn't afford to pay for it.
 
 [01:54:51] Art Bell:  
 Do you have any idea how unlikely it is that they would give Art Bell 12 hours for anything at all? I mean, come on, Seth. You're going to have to have some credentials.
 
 [01:55:02] Seth Shostak:  
-Right? Well, I can't deny that. You know, if you're on the faculty of XYZ University, you probably you know get looked at a little more seriously than if you're you know Joe Sixpack who just had this crazy idea. But in the end, and I don't say you're Joe Sixpack. Of course.
+Right? Well, I can't deny that. You know, if you're on the faculty of XYZ University, you probably, you know, get looked at a little more seriously than if you're, you know, Joe Sixpack who just had this crazy idea. But in the end, and I don't say you're Joe Sixpack. Of course.
 
 [01:55:19] Art Bell:  
-Oh no, they view me that way. Believe me, they think I was looking for the Anunnaki coming back or something.
+Oh no, they'd view me that way. Believe me, they'd think I was looking for the Anunnaki coming back or something.
 
 [01:55:24] Seth Shostak:  
 Well, listen, they'd look at the science.
