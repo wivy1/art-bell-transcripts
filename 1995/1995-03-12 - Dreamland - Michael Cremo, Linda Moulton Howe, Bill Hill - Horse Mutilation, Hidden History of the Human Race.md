@@ -249,7 +249,7 @@ All right.
 [00:19:06] Art Bell:  
 Michael Cremo is my guest. "The Hidden History of the Human Race," his book, and we will probe.
 
-[00:19:15] Ross Mitchell:  
+[00:19:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wild-card line at 702-727-1295. This is the CBC Radio Network.
 
 [00:19:42] Art Bell:  
@@ -455,7 +455,7 @@ All right, we're going to hold it right there, Michael. We're at the top of the 
 
 All right, we're going to break here at the top of the hour, and we'll be back. Michael Cremo is my guest. His book, "The Hidden History of the Human Race." And indeed, it is very different than I have imagined. We'll be back with more. You're listening to the CBC Radio Network.
 
-[00:40:30] Ross Mitchell:  
+[00:40:30] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222. 70-
 
 [00:40:48] Art Bell:  
