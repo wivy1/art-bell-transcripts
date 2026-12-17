@@ -3128,7 +3128,7 @@ After I had processed a few of them and asked about the blocks, and not gotten a
 Had you been in communication with Richard prior to?
 
 [02:21:29] Keith Laney:  
-No, no, no.
+No, no, no. Oh, no.
 
 [02:21:30] Art Bell:  
 No, so you never had talked to Richard?
