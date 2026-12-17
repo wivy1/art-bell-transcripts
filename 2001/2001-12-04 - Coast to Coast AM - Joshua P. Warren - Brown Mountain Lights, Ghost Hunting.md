@@ -662,7 +662,7 @@ Well, there are many tales about the lights appearing in different fashions and 
 Are you aware that lights of the sort you're talking about have been associated with crop circles?
 
 [00:42:25] Joshua P. Warren:  
-Well, you know, I've heard lots of tales about unexplained lights appearing at those areas, but I've never heard the specific descriptions about the movement of the lights. So, those types of lights lining up, for example, are described with crop circles.
+Well, you know, I've heard lots of tales about unexplained lights appearing at those areas, but I've never heard the specific descriptions about the movement of the lights. So, those types of lights lining up, for example, are described with crop circles?
 
 [00:42:38] Art Bell:  
 Oh yes, yes, yes. Small lights flitting about, and then the instant appearance of a crop circle. Now, I'm not sure if it's the same. We're talking about the same thing here, but this has been going on for so long. Do you? I'm going to ask you to go out on a limb and just speculate for me what it might be. Do you think it's a natural occurrence, some sort of disturbance from the earth or atmospheric disturbance, or something a bit more paranormal?
@@ -701,7 +701,7 @@ We had an earthquake.
 Yeah.
 
 [00:45:34] Art Bell:  
-All right. Is there any connection, do you believe, between alien visitation or presence, and what might be going on at Brown Mountain.
+All right. Is there any connection, do you believe, between alien visitation or presence and what might be going on at Brown Mountain?
 
 [00:45:47] Joshua P. Warren:  
 Well, there are certainly lots and lots of reports of alien-oriented activity taking place around the mountain. And before I give you some examples, I will also tell you that during an expedition that our team did last month, we actually witnessed and videotaped an unidentified flying object around the mountain, which was not consistent with any of the lights we are used to seeing.
@@ -2027,7 +2027,7 @@ Right.
 And they influenced your life.
 
 [02:37:56] Art Bell:  
-So listen, you two were extremely short on time, ma'am. Would you please fire me an email with contact information for you?
+So listen, you two, we're extremely short on time. Ma'am, would you please fire me an email with contact information for you?
 
 [02:38:03] Caller 13:  
 Sure. I work for Deepak Chopra in La Jolla.
@@ -2039,7 +2039,7 @@ Oh, okay. All right. Fire me some email.
 I will.
 
 [02:38:09] Art Bell:  
-`artbell@mindspring.com` with some contact. Okay. Good. Thank you very much. And we are woefully, Joshua. We're out of time. Too bad. Program is ending. Nothing I can do about that. I really, truly appreciate your being here, and obviously we will have you back again.
+`artbell@mindspring.com` with some contact information. Okay. Good. Thank you very much. And we are woefully, Joshua. We're out of time. Too bad. Program is ending. Nothing I can do about that. I really, truly appreciate your being here, and obviously we will have you back again.
 
 [02:38:26] Joshua P. Warren:  
 Sounds wonderful. Thank you, Art.
@@ -2048,7 +2048,7 @@ Sounds wonderful. Thank you, Art.
 And again for the Paranormal Weekend that's coming up, how do people contact you?
 
 [02:38:34] Joshua P. Warren:  
-Well, they can go to `ParanormalWeekend.com`, which is the easiest way, and of course there's a link on your website, or they can call the Grove Park Inn here in Asheville, North Carolina. I don't have that number on hand, but it's easy to find the Grove Park Inn.
+Well, they can go to `paranormalweekend.com`, which is the easiest way, and of course there's a link on your website, or they can call the Grove Park Inn here in Asheville, North Carolina. I don't have that number on hand, but it's easy to find the Grove Park Inn.
 
 [02:38:47] Art Bell:  
 The Grove Park Inn in Asheville, North Carolina, huh?
