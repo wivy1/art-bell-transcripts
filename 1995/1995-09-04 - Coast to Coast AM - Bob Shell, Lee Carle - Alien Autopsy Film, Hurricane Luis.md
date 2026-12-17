@@ -2500,10 +2500,10 @@ Hi, Lee.
 Stand by. Let me get you up on the regular line. Line two.
 
 [02:24:30] Art Bell:  
-All right. Bring me up on that line. Hello. Yes, hello. Are you able to hear me? Hello. Okay. It looks like that line is not going to work. Yes.
+All right. Bring me up on that line. Hello. Yes, hello. Are you able to hear me? Hello. Okay. It looks like that line is not going to work.
 
 [02:24:42] Lee Carle:  
-Can you hear me?
+Yes, can you hear me?
 
 [02:24:43] Art Bell:  
 I hear you just fine.
