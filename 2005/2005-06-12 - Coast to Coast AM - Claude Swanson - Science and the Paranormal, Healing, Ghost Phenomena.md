@@ -73,7 +73,7 @@ Oh, here's my prosthetic device. It's a cane with a little thing on it here. Any
 Okay. Now you had a guy from Oklahoma, White Cloud, I guess, the Indian, American Native, and he said that that hole went 26 miles down.
 
 [00:16:27] Art Bell:  
-Well, that's quite some way to be sure. I've always been fascinated by holes in the ground. You know, the new deepest hole. I would love to see somebody drill all the way to the very center of the earth. I wonder how far down they'll get before they reach the screams, the screams of the damned. East of the Rockies, you're on the air. Hello.
+Well, that's quite some way to be sure. Again, I've always been fascinated by holes in the ground. You know, the new deepest hole. I would love to see somebody drill all the way to the very center of the earth. I wonder how far down they'll get before they reach the screams, the screams of the damned. East of the Rockies, you're on the air. Hello.
 
 [00:16:51] Caller 3:  
 Hey, Art. Hey, you're talking about the weather up in Europe.
@@ -166,7 +166,7 @@ I'm calling from Fort Worth. I'm listening on 570 KLIF.
 Yes, ma'am.
 
 [00:22:33] Caller 5:  
-Anyway, I was just calling to - I was wondering, anyone else had seen this animal? My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. She described it as a cross between a lizard and a chicken, but it stood on two feet and is about 3 feet tall.
+Anyway, I was just calling to - I was wondering if anyone else had seen this animal. My mom was driving to work near Fort Worth, Texas, and there was this. She it ran in front of her car. She described it as a cross between a lizard and a chicken, but it stood on two feet and is about 3 feet tall.
 
 [00:22:54] Art Bell:  
 I'm trying to picture anything that would be a cross between a lizard and a chicken.
@@ -208,7 +208,7 @@ Hi. This is Steve from Merritt Island, Florida.
 Yes, sir.
 
 [00:24:00] Caller 6 (Steve):  
-Okay, I just want to tell you about a story that a friend and I, I guess I was about 20 years old. He's a couple years older than I. We was summertime. We was sitting out in a county park. It was like in a wooded area. It's a football field, and each end had like seating, so we were sitting on the benches, and we just hanging out, enjoying a summer day. And all of a sudden, this woman comes out of the woods, and I'm not sure she's carrying like a wooden box or a cardboard box or something like that. She comes out in the center field around a 50-yard line, and all of a sudden, we're both like kind of watching her. And all of a sudden, she pulls out. It looks like an arm or something.
+Okay, I just want to tell you about a story that a friend and I, I guess I was about 20 years old. He's a couple years older than I. We was summertime. We was sitting out in a county park. It was like in a wooded area. It's a football field, and each end had like seating, so we were sitting on the benches, and we just hanging out, enjoying a summer day. And all of a sudden, this woman comes out of the woods, and I'm not sure if she's carrying like a wooden box or a cardboard box or something like that. She comes out in the center field around a 50-yard line, and all of a sudden, we're both like kind of watching her. And all of a sudden, she pulls out. It looks like an arm or something.
 
 [00:24:41] Art Bell:  
 An arm.
@@ -604,7 +604,7 @@ Definitely something. I wouldn't say, like, you know, I wouldn't say that it was
 Any idea why Phoenix seems to be the focal point for so much of what's going on right now?
 
 [00:37:58] Caller 15:  
-I'm not sure. We'll tell you one thing real quick. That I was flying out there on the Wednesday, going back to California, and I seen the same type of light going across the sky underneath the plane. I thought by Lake Havasu, but I didn't think anything of it at the time.
+I'm not sure. We'll tell you one thing real quick. That I was flying out of there on the Wednesday, going back to California, and I seen the same type of light going across the sky underneath the plane. I thought by Lake Havasu, but I didn't think anything of it at the time.
 
 [00:38:14] Art Bell:  
 Princeton-educated physicist, he has worked as a conventional applied physicist for more than 20 years, and has conducted extensive research into the physics of the paranormal. This research has involved underwater archaeology in Bimini, scientific measurements in haunted houses, experiments in remote viewing and psychokinesis, and testing of new devices which can measure these strange forces. He has also, as you might imagine, written a book, The Synchronized Universe: New Science of the Paranormal, describing the scientific revolution he believes is underway right now, and if I heard him correctly in our pre-show conversation about a minute, I believe he might be in a haunted house tonight. First of all, Doctor Swanson, welcome to the program.
@@ -682,7 +682,7 @@ Yes, to a degree. You know, our education system, you know, really kind of educa
 What, thinking all the firewalking would be done by then, perhaps?
 
 [00:44:38] Claude Swanson:  
-I was kind of hoping that would be too late to be able to do it.
+I was kind of hoping that it would be too late to be able to do it.
 
 [00:44:41] Art Bell:  
 But they probably said, "Well, doctor, you're just in time. The coals are hot as hell. Look at that."
@@ -913,7 +913,7 @@ What he said at the beginning of the program was he wanted to know the truth. We
 Doctor Swanson, you began your book with a quote about the Hopi prophecy, and I wonder how you thought it was relevant.
 
 [00:57:50] Claude Swanson:  
-Well, the Hopi prophecy, the one that is well known, has many prophecies about our present time that we're living in now in terms of predictions that have come true. But there's a timeline there, a timeline for the evolution of the Hopi people and also of the white man, the Western man, in America. And there's two horizontal timelines. There are several events that are noted on that timeline that are supposed to be by the Hopi interpretation: World War One, World War Two, and the present day. And there are also two vertical lines that are opportunities to connect the wisdom of the Hopi with the Western culture. They depict the Western man as being someone with his head and his body separated, which to them means that we're not really in tune with our spiritual wisdom. We're not listening to that side of our wisdom, and their prophecy predicts has World War One, World War Two. There was a time just before that, an opportunity to make a connection with the Hopi wisdom and sort of bring in some of that spiritual understanding into Western culture, and we did not take advantage of that. In the present day, at the millennium here, there's also an opportunity to do that. If we don't do that, according to their prophecy, there's a time of great destruction ahead of us.
+Well, the Hopi prophecy, the one that is well known, it has many prophecies about our present time that we're living in now in terms of predictions that have come true. But there's a timeline there, a timeline for the evolution of the Hopi people and also of the white man, the Western man, in America. And there's two horizontal timelines. There are several events that are noted on that timeline that are supposed to be by the Hopi interpretation: World War One, World War Two, and the present day. And there are also two vertical lines that are opportunities to connect the wisdom of the Hopi with the Western culture. They depict the Western man as being someone with his head and his body separated, which to them means that we're not really in tune with our spiritual wisdom. We're not listening to that side of our wisdom, and their prophecy predicts has World War One, World War Two. There was a time just before that, an opportunity to make a connection with the Hopi wisdom and sort of bring in some of that spiritual understanding into Western culture, and we did not take advantage of that. In the present day, at the millennium here, there's also an opportunity to do that. If we don't do that, according to their prophecy, there's a time of great destruction ahead of us.
 
 [00:59:23] Art Bell:  
 And how immediately ahead of us, Doctor?
@@ -1009,7 +1009,7 @@ Yeah. Yeah.
 And I wonder how far we are from that. What do you? So the Hopi would seem to indicate that within the next decade or so, or your belief that it's within the next decade or so, something rather major is going to occur.
 
 [01:03:27] Claude Swanson:  
-I think so. Yeah. Yeah. And to me, what the science of the paranormal is allowing us to do is introduce some of the spiritual wisdom into Western culture. What I'm, I mean, obviously, you can come from different directions at this problem. But to a very large degree, Western culture is a scientific culture. We kind of worship science. Science tells us the answers to our questions, like how old the universe is and how man came to be and things like that. So, one way of addressing this issue of spirituality is to point out that Western science is missing some really important things. And if we start to introduce the truths that come from studying paranormal phenomena, it will modify science and it'll help us to understand that the spirit and the soul and the power of consciousness and the power of love and all these things that are kind of mushy that we Westerners don't like to you know to think about very much, but they're real.
+I think so. Yeah. Yeah. And to me, what the science of the paranormal is allowing us to do is introduce some of the spiritual wisdom into Western culture. What I'm, I mean, obviously, you can come from different directions at this problem. But to a very large degree, Western culture is a scientific culture. We kind of worship science. Science tells us the answers to our questions, like how old the universe is and how man came to be and things like that. So, one way of trying, of addressing this issue of spirituality is to point out that Western science is missing some really important things. And if we start to introduce the truths that come from studying paranormal phenomena, it will modify science and it'll help us to understand that the spirit and the soul and the power of consciousness and the power of love and all these things that are kind of mushy that we Westerners don't like to you know to think about very much, but they're real.
 
 [01:04:29] Art Bell:  
 Yeah, I know. We roll our eyes a lot on this thing.
@@ -1069,7 +1069,7 @@ I think that might be accurate. I think we really need to learn. I think that's 
 I know there are times that even our own government has consulted with Native Americans. So you, what did you do? Did you spend time with the Hopi?
 
 [01:10:08] Claude Swanson:  
-Not to get the information that's in the book here. I have been to the Hopi reservation. I've been to Old Oraibi village, which is probably the oldest and most traditional of the villages. I did have for me I came at this like most average Americans, you know, and I really have to say I felt very embarrassed. I felt my process of education probably started off when I was a kid watching those old westerns with the cowboys and the Indians. So I had the same prejudice as the average American did, and I met some real Native Americans at a couple of big meetings up in South Dakota and Wyoming, couple of their big conferences, and I was just blown away by the level of integrity, the level of just centeredness and spirituality that they have, and you know, and I felt very guilty for what we have done, and it was kind of late in coming, but I do think that it is time that we start trying to learn what they have to teach us.
+Not to get the information that's in the book here. I have been to the Hopi reservation. I've been to Old Oraibi village, which is probably the oldest and most traditional of the villages. I did have for me I came at this like most average Americans, you know, and I really have to say I felt very embarrassed. I felt my process of education probably started off when I was a kid watching those old westerns with the cowboys and the Indians. So I had the same prejudice as the average American did, and I met some real Native Americans at a couple of big meetings up in South Dakota and Wyoming, a couple of their big conferences, and I was just blown away by the level of integrity, the level of just centeredness and spirituality that they have, and you know, and I felt very guilty for what we have done, and it was kind of late in coming, but I do think that it is time that we start trying to learn what they have to teach us.
 
 [01:11:14] Art Bell:  
 Were you surprised you didn't have to go into a teepee? Look, I'm with you all the way. I just, I think that, well, first of all, let's go back to Dr. Tiller for a moment. His experiments are incredibly important, and I told him so when we did the program. In terms of trying to move all of this from where it is into the hardcore scientific literature, it seems to me what Professor Tiller is doing is terribly important, and we need to get it into Science or whatever, Nature. I don't know some sort of publication. It needs to get into mainstream science, right?
@@ -1321,7 +1321,7 @@ And he was very skeptical. "Oh no, you never can photograph a ghost. Nothing eve
 Darn little balls of light. Well, do you? How much do you think you know about the nature of these orbs? I mean, you're saying you believe them to be souls.
 
 [01:30:48] Claude Swanson:  
-Well, I don't really claim to have the final answer. And also, I don't think we really quite know what a soul is anyway. You know, we have some general idea that it is the consciousness of the person, or something, some part of the identity, is an energy form of some kind that continues when the body dies, and it probably also is part of what goes out of body during out of body experiences, or some types of remote viewing experiences.
+Well, I don't think we, I don't really claim to have the final answer. And also, I don't think we really quite know what a soul is anyway. You know, we have some general idea that it is the consciousness of the person, or something, some part of the identity, is an energy form of some kind that continues when the body dies, and it probably also is part of what goes out of body during out of body experiences, or some types of remote viewing experiences.
 
 [01:31:15] Art Bell:  
 Could some of these orbs be people on OBEs?
@@ -1678,7 +1678,7 @@ So here it comes. First time, and we just lost him. Stand by a second. We'll try
 Greetings and welcome to Blue Moon Haunted History.
 
 [01:54:16] Art Bell:  
-All right, we're going to try this one last time. You wouldn't have believed what was on there. You just flat would not have believed what I got when I called that number. Absolutely wouldn't have believed it. We're going to give this another try. See if the good doctor is there. I'm particularly looking forward to the questions you're going to ask. I have a feeling, as I said, they're going to range all over the place. Let's see if we can connect this time, Doctor.
+All right, we're going to try this one last time. You wouldn't have believed what was on there. You just flat would not have believed what I got when I called that number. Absolutely wouldn't have believed it. We're going to give this another try. Let's see if the good doctor is there. I'm particularly looking forward to the questions you're going to ask. I have a feeling, as I said, they're going to range all over the place. Let's see if we can connect this time, Doctor.
 
 [01:54:58] Claude Swanson:  
 Yes.
@@ -1696,7 +1696,7 @@ Yes. Well, let me tell you, I occasioned to in a panic call back, and I got this
 The ghost museum, I take it.
 
 [01:55:21] Art Bell:  
-It was absolute riot. All right, we're going to try it now. Let's try it again. Okay. Okay. First-time caller line, you're on the air with Doctor Swanson. Good morning.
+It was an absolute riot. All right, we're going to try it now. Let's try it again. Okay. Okay. First-time caller line, you're on the air with Doctor Swanson. Good morning.
 
 [01:55:31] Caller 16 (Kevin):  
 Hi, Art.
@@ -1786,7 +1786,7 @@ My question for your guest is about those miracle healings. Could there be some 
 Uh huh.
 
 [01:59:41] Art Bell:  
-This guy's right on the money, and I guess I would ask the same question. Unfortunately, Doctor Swanson, we live in a day and age where with film and digitizing and computers, oh God, anything's possible now. So actual physical evidence of the kind of thing we're talking, or video evidence of the kind of thing we're talking about, is going to always be suspect.
+This guy's right on the money, and I guess I would ask the same question. Unfortunately, Doctor Swanson, we live in a day and age where with film and digitizing and computers, oh God, anything's possible now. So actual physical evidence of the kind of thing we're talking about, or video evidence of the kind of thing we're talking about, is going to always be suspect.
 
 [02:00:06] Claude Swanson:  
 Yeah, unless you go down there yourself. In terms of John of God, or which -
