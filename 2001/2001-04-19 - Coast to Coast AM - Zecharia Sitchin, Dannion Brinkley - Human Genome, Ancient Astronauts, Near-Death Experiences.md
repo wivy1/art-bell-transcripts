@@ -2399,7 +2399,7 @@ I'd like to stay. I mean, thank you.
 Right. Consider doing rest, revive, take a good deep breath, and we'll answer a lot of phones in the next hour.
 
 [02:49:16] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:49:53] Art Bell:  
 Now I'm trying to watch that international line as carefully as I can. I can't always concentrate on it, but for heaven's sakes, wherever you are in Europe or Asia, go ahead, take the plunge. If you've got a question for Dannion, the international number is there. All you've got to do is figure out how to get through. We've got codes on our website, which is `www.artbell.com` that you can try before the eight hundred number, or you can call the AT&T operator wherever you are. The number is 800-893-0903, and I'm watching that international line like a hawk, sort of half a hawk. 800-893-0903. This hour's on the phone with Dannion Brinkley. Once again, Dannion Brinkley, Dan, you're back.
