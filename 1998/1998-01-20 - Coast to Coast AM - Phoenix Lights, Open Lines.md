@@ -3,7 +3,7 @@
 **Host:** Art Bell  
 **Topics:** Phoenix Lights, Open Lines  
 
-[00:00:10] Ross Mitchell:  
+[00:00:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:48] Art Bell:  
