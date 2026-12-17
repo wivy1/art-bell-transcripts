@@ -206,7 +206,7 @@ The first night we were there, we were unloading the van and moving boxes into t
 [00:18:09] Art Bell:  
 Bad sign. We're
 
-[00:18:12] Unknown Speaker 2:  
+[00:18:12] Sharon Gill:  
 Just
 
 [00:18:13] Sharon Gill:  
@@ -839,7 +839,7 @@ It is true about cats. Oh yes. Hold on just a moment. We'll be right back to you
 
 Now I also believe to be true. Essentially, what that lady said, and they just affirmed, that there are people that can see things that have developed, in effect, an ability that the rest of us, through the noise of everyday living, have essentially simply forgotten about. We'll be right back. How many of you two still there?
 
-[01:09:19] Unknown Speaker 3:  
+[01:09:19] Unknown Speaker 2:  
 We sure are.
 
 [01:09:21] Art Bell:  
@@ -859,55 +859,55 @@ And I have a story from about 15 years ago. My mom had died when I was just befo
 
 At any rate, we're going to try and bear down hard on your calls this hour. Dave and Sharon, are you there?
 
-[01:10:23] Unknown Speaker 4:  
+[01:10:23] Unknown Speaker 3:  
 We are.
 
 [01:10:26] Art Bell:  
 All right. Look, I would like to give you guys an opportunity to promote your book a little bit. If people wish to get Twilight Visitors, how many ghost stories are in here?
 
-[01:10:38] Unknown Speaker 4:  
+[01:10:38] Unknown Speaker 3:  
 There are 70 ghost stories.
 
 [01:10:40] Art Bell:  
 70,
 
-[01:10:40] Unknown Speaker 4:  
+[01:10:40] Unknown Speaker 3:  
 And everyone's true.
 
 [01:10:43] Art Bell:  
 And everyone's true. How would they get the book?
 
-[01:10:48] Unknown Speaker 4:  
+[01:10:48] Unknown Speaker 3:  
 They can call one eight hundred weird ninety four.
 
 [01:10:53] Art Bell:  
 1-800-WEIRD-94. That's pretty good number.
 
-[01:10:57] Unknown Speaker 4:  
+[01:10:57] Unknown Speaker 3:  
 We thought so.
 
 [01:11:00] Art Bell:  
 I take it that you established it in 1994.
 
-[01:11:03] Unknown Speaker 4:  
+[01:11:03] Unknown Speaker 3:  
 Yes.
 
 [01:11:05] Art Bell:  
 1-800-WEIRD-94. How much is your book?
 
-[01:11:09] Unknown Speaker 4:  
+[01:11:09] Unknown Speaker 3:  
 $13.95.
 
 [01:11:10] Art Bell:  
 Very reasonable indeed. How can you say? You say every one of these is true.
 
-[01:11:18] Unknown Speaker 4:  
+[01:11:18] Unknown Speaker 3:  
 They're allegedly true. The stories that they've been given to us are alleged to have happened to the individuals, and talking to the individuals or our feelings are that what has happened has happened to them because they get very serious. It's like the gentleman you called about that voice.
 
 [01:11:41] Art Bell:  
 Right.
 
-[01:11:41] Unknown Speaker 4:  
+[01:11:41] Unknown Speaker 3:  
 It's not something you forget.
 
 [01:11:43] Art Bell:  
@@ -1050,7 +1050,7 @@ Well, you know there is a different aspect of it over in the Orient. You know wh
 [01:19:19] Art Bell:  
 Well, I lived on the island of Okinawa, and there is an interesting custom they have, which I got to participate in once, where at a certain time of the year, you go to a cave or a location, and you reverently clean the bones of your dead ancestors. And that makes me ask again about the link between the place of burial and the entities. In other words, try not to build on top of a graveyard of some sort. Is it generally true that entities stay close to what was their body?
 
-[01:19:59] Unknown Speaker 5:  
+[01:19:59] Unknown Speaker 4:  
 Well, you know, that's hard to tell because when you become a spirit, you know, you're outside of the realm of space and time. We have it. You operate in a different environment. And whether they can, they can be next to their bones, and instantly they can be, you know, a thousand miles away.
 
 [01:20:16] Art Bell:  
@@ -1144,7 +1144,7 @@ Right, well, we'll get your email address on the air. We're at the half hour mar
 
 All right, back now to Dave and Sharon. Are you there?
 
-[01:25:45] Unknown Speaker 6:  
+[01:25:45] Unknown Speaker 5:  
 We are.
 
 [01:25:46] Art Bell:  
