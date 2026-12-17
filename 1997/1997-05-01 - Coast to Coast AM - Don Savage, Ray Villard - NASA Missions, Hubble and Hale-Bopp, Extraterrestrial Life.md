@@ -772,22 +772,16 @@ You consider to be possible that we are undergoing a change right now. Certainly
 Very good question. Just a few weeks ago, there was an interesting hearing in Congress, and Eugene Shoemaker, who is a big proponent of studying near-Earth asteroids and comets, testified. I don't have all the hard numbers and so forth, but there there could be a couple of thousand of these Earth-crossing
 
 [01:43:11] Art Bell:  
-Asteroids. The question is, are we doing are we doing enough, Don? Well,
+Asteroids. The question is, are we doing are we doing enough, Don?
 
 [01:43:16] Don Savage:  
-It's going to take us a number of years. We're working with the Air Force, and it's a modest level of effort right now. And of course, all
+Well, it's going to take us a number of years. We're working with the Air Force, and it's a modest level of effort right now. And of course,
 
 [01:43:26] Art Bell:  
-Right, I've got I've got to stop you right there. I'm sorry. Clock says I've Villard; NASA. I'm
-
-[01:44:07] Art Bell:  
-Art Bell, and this is CBC.
+All right, I've got to stop you right there. I'm sorry. Clock says I've got to stop. Bottom of the hour, we'll be right back with Don Savage and Ray Villard from NASA. I'm Art Bell, and this is CBC.
 
 [01:44:07] Ross Mitchell:  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. Seven zero two seven two seven one two
-
-[01:44:28] Ross Mitchell:  
-Two two. Now, here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:44:31] Art Bell:  
 Well, once again, here I am. My guests are Don Savage and Ray Villard from NASA, and we'll get right back to them. Do you drink bottled water from Alaska or Hawaii? Call nine one eight six eight seven zero four zero four. All right, back to my guests now, Don Savage and Ray Villard from NASA. And Don, I would like to again say, with regard to these asteroids, many of them, as you mentioned, that cross our orbit one of of them is going to head toward us. And my question to you was: In your opinion, are we doing enough right now in in trying to observe them and know if one is headed our way?
@@ -964,7 +958,7 @@ That's Don Savage and Ray Villard, both from NASA. And I hope that some of your 
 Free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:11:21] Art Bell:  
-It absolutely is, and I've got a couple of announcements for you. One is tomorrow night, Henselin, Richard Hoagland, and the Doctor Van Flandern, who are going to be here, no doubt, with some comments on what was heard tonight. That's tomorrow night, right here, beginning of the program. Also, I am working on, presently working on. It's probably the better part of thirty days away, three weeks, four weeks, something like that. But the elusive of the of the alleged interview with an alien from Area 51, Victor has agreed apparently to appear on this program only for one hour. His voice will be masked, but he will appear and answer questions about that video. In addition, there will be another photograph supplied. This one showing, you may recall, the something or another coming from the alien's mouth and doctors in attendance. So, in addition to the photograph we've got on the website, for the very first time anywhere, you will see a photograph from later on in that video that has been revealed yet in no other place. So we will have an exclusive for that coming up. All right, we're going to go to open phone lines here in a moment, and I'm sure you've got comments of all sorts, and so you'll be able to make unscreened, unexpected, strange, but wonderful talk radio just ahead. The Vtech 900 Indio telephone is just now GMX six nine on Sunday, May fourth. One of the most spectacular movie events of the year
+It absolutely is, and I've got a couple of announcements for you. One is tomorrow night, Henselin, Richard Hoagland, and the Doctor Van Flandern, who are going to be here, no doubt, with some comments on what was heard tonight. That's tomorrow night, right here, beginning of the program. Also, I am working on, presently working on. It's probably the better part of thirty days away, three weeks, four weeks, something like that. But the elusive Victor, who is the fellow who supplied the videotape of the alleged interview with an alien from Area 51. Victor has agreed apparently to appear on this program only for one hour. His voice will be masked, but he will appear and answer questions about that video. In addition, there will be another photograph supplied. This one showing, you may recall, the something or another coming from the alien's mouth and doctors in attendance. So, in addition to the photograph we've got on the website, for the very first time anywhere, you will see a photograph from later on in that video that has been revealed yet in no other place. So we will have an exclusive for that coming up. All right, we're going to go to open phone lines here in a moment, and I'm sure you've got comments of all sorts, and so you'll be able to make them unscreened, unexpected, strange, but wonderful talk radio just ahead. The Vtech 900 Indio telephone is just now GMX six nine on Sunday, May fourth. One of the most spectacular movie events of the year
 
 [02:14:23] Art Bell:  
 As Peter, oh, that's one you can't miss coming up this Sunday on NBC, and I'll have my VCR set. I probably will be on the air with Dreamland, not probably, I will be, but my VCR will be running. You can depend on that. All right, very briefly in the news before I open the lines, Texas separatists holed up in a mountain hideout have broken two days of silence and reopened negotiations with police, raising modest hopes of a peaceful solution to the five-day standoff. Now, Richard McLaren apparently did after the police, the Texas Department of Public Safety cut off his communication to his website. At least the authorities believe that that is what caused the turnaround. As you know, I had a guest on from the Republic of Texas, the president, the other day, who believes this will not end peacefully. That Mr. McLaren will not come out peacefully, and we'll just have to wait and see. Meanwhile, California authorities have arrested six men, some suspected of links to anti-government groups. Here we go again. They have seized explosives powerful enough to quote have leveled three city blocks, unquote. Police say they seized 500 pounds of explosive at a home in Yuba City, 50 miles north of Sacramento. Police have no idea what they plan to do with the explosives, which officials believe were obtained illegally from a Montana mining company.
