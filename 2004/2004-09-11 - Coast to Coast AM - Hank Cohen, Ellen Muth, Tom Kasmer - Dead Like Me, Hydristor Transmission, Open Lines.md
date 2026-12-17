@@ -298,14 +298,14 @@ Interesting as it would seem.
 [00:20:41] Art Bell:  
 Hank, Ellen, hold tight for a moment. We're at the bottom of the hour. Ellen Muth, star of Showtime's Dead Like Me. Hank Cohen, president of MGM Television. That's quite a duo to have on, huh? Of one of my favorite programs. I'm a giant fan.
 
-[00:21:05] Ross Mitchell:  
+[00:21:05] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [00:21:44] Unknown Speaker 3:  
 Together
 
-[00:22:42] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[00:22:42] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:23] Art Bell:  
 Dead Like Me is about a young lady, beautiful young lady. In this case, Ellen Muth, who plays Georgia, who gets hit by a re-entering toilet seat, re-enters the atmosphere and kills her. And instead of dying completely, actually she does die. She becomes a reaper, and her assignment is to take others' souls, other people's souls, just before they die in generally horrific, and if they can be funny, and they are funny, deaths of others. So she reaps souls. We'll get back to Ellen and Hank Cohen, who's president of MGM Television Entertainment, in just a moment. Stay right there. Once again, Hank Cohen, president of MGM Television, and Ellen Muth, star of Dead Like Me. Hello again, you two. Hank.
@@ -1025,7 +1025,7 @@ Okay.
 [01:03:27] Art Bell:  
 And so just hang tough for a second, and we'll be right back. Only in America do you get phone connections like this actually? So we're going to have to talk with Tom and redial the number and see if we can get it connected properly or something. It may be the motel's phones. Only in America.
 
-[01:05:22] Ross Mitchell:  
+[01:05:22] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:03] Art Bell:  
@@ -1400,7 +1400,7 @@ No, they're coming to take me away, haha.
 [01:25:01] Art Bell:  
 That's it. That's what it was. Oh, you've got your lyrics down, that's for sure. Remember that? They're coming to take me away, huh? Well, be careful who you tell about the voices. Would be my advice, or they will be coming to get you. As far as being abnormal, I don't know. I mean, you were just basically telling me you could control your own thoughts. That's not so abnormal. We'll be right back.
 
-[01:26:27] Ross Mitchell:  
+[01:26:27] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:27:08] Art Bell:  
@@ -1823,7 +1823,7 @@ Uh huh. You're just what I need. A Satan worshiper. What do you think? Is he for
 [01:48:07] Art Bell:  
 Good morning, everybody. I'm Art Bell, and we are riding through the night in the wind, actually, and the lightning and the storms. And if you've got something of cosmic importance to get on the air, I've got some phone numbers for you
 
-[01:48:20] Ross Mitchell:  
+[01:48:20] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:02] Art Bell:  
@@ -2152,7 +2152,7 @@ It's past Lincoln, Nebraska. I really couldn't tell. I know it was between Linco
 [02:06:20] Art Bell:  
 All right. Good enough. Well, we'll ask the rest of the audience if anybody else has seen such thing. But assuming that you did see an alien craft, you know, it brings up the question of what we're listening for if they're already here on with regard to SETI, right? And you know what they'd say if they were here, SETI, that is, they'd say, "Well, there is no proof." Well, many millions of all of you, many millions of Americans now, have seen these craft. Many millions, as Chad does, believe that they are alien craft, and so, you know, it begs a lot of questions. I mean, what are they doing here? Why are they observing us? Why are they taking cows and mutilating them? And right now, it does really look as though it is them that does that sort of thing. We certainly have not explained it. Some of the crop circles, no question, done by others. And so, why are they here? What do they want? Well, it's been my view that nothing good necessarily, as far as we're concerned, and that's another subject we could cover tonight if you would like to, and that is the intent of those who are watching us, observing us, or, I don't know, tugging on our strings as though we were marionettes, causing us to do what they want us to do. Or do you think the whole thing is baloney? I don't know. That's one of the reasons we're here in the middle of the night talking to all of you, trying to figure out the answers, the real answers to those questions. I'm Art Bell, and the program is Coast to Coast AM. Right now, ensconced tightly in open line. Stay right where you are.
 
-[02:09:36] Ross Mitchell:  
+[02:09:36] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:18] Art Bell:  
@@ -2548,8 +2548,8 @@ Well, and not particularly. What if we already knew what the future was going to
 [02:29:25] Art Bell:  
 All right, I got it. Well, that's a lot of what ifs. You know, what if, what if, what if, what if? Maybe, I guess you can go along with that. Well, if all of that happened, then yes, maybe. But is there any indication that all of that is ahead for us? No. So what are we left with? A bunch of what ifs. You never know. From the high desert in the middle of the night, doing what we do best. I'm Art Bell. Happy.
 
-[02:31:19] Ross Mitchell:  
-With Art Bell. Call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:31:19] Ross Mitchell (recording):  
+Talk with Art Bell. Call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:00] Art Bell:  
 Hey, you remember the guy who is a Satan worshipper? Said he was anyway. Well, maybe his masters intervened because he's managed to get through again. So he'll be right back. If I recall properly, and I think that I do, as we were at the point we were disconnected, this caller, was telling us that he was going to get into the church. See if he's there. Are you there, caller?
