@@ -2888,7 +2888,13 @@ Well, they do.
 Call that number. It will tell you the nearest one.
 
 [03:29:31] Art Bell:  
-Nearest one to Pahrump, Nevada, huh? Yep. All right, Richard. Jig's up, to use an old Navy term. Show's over and all that stuff. So say good night, Cosmos.
+Nearest one to Pahrump, Nevada, huh?
+
+[03:29:32] Richard C. Hoagland:  
+Yep.
+
+[03:29:33] Art Bell:  
+All right, Richard. Jig's up, to use an old Navy term. Show's over and all that stuff. So say good night, Cosmos.
 
 [03:29:42] Richard C. Hoagland:  
 Oh no no no! I'll say steady as she goes. I'll at the helm again before you know it.
