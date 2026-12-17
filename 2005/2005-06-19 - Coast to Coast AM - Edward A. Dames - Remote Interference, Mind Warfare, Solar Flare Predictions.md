@@ -118,13 +118,13 @@ This is Wade calling from Louisa, Kentucky.
 Yes, sir.
 
 [00:18:04] Caller 2 (Wade):  
-The reason I'm calling tonight was about the earthquakes and stuff. It's all been going on.
+The reason I'm calling you tonight was about the earthquakes and stuff. It's all been going on.
 
 [00:18:10] Art Bell:  
 You beginning to feel something? I mean, we're getting news of like two or three a day. Yeah. It starts to feel weird, like you know, oh man, something's coming.
 
 [00:18:19] Caller 2 (Wade):  
-Well, you know, yeah, I am. Probably all the times I've talked to you or George over 30 years, it's probably the first call that's actually gave me some trepidation because what I believe is coming very, very soon, possibly in the next two to three days. Right? I believe we're on the verge of having multiple cataclysms, both natural and man-made, throughout the world.
+Well, you know, yeah, I am. Probably all the times I've talked to you or George over 30 years, it's probably the first call that's actually gave me some trepidation because of what I believe is coming very, very soon, possibly in the next two to three days. Right? I believe we're on the verge of having multiple cataclysms, both natural and man-made, throughout the world.
 
 [00:18:42] Art Bell:  
 Well, a good friend of mine who's a ham operator down in Southern California, down in Burbank, California. Matter of fact, thinks we're about to have a big earthquake. So much that he has been spending the last week Velcroing his equipment to the desk and to each other. You know, there's Velcro like everywhere.
@@ -163,7 +163,7 @@ You know, the podcast. Oh man, I've been getting email about the podcast. Yes.
 Yeah. What I mean, can't - is there anything that we can do?
 
 [00:20:21] Art Bell:  
-No, I tell you exactly what's up, man. I bitched myself. I called the network. I said, "What the hell's up with this? You can't take the bumper music out of the show. It's like cutting the right arm off." You know, we use bumper music. I do anyway. I use bumper music to sort of accent whatever I'm doing at the time. And here's the deal: if they put the music in the pod thing broadcast, then they have to pay this enormous, outrageous fee that would then have to be passed on to the podcast users. And so instead of doing that, they chop it out, which is rough, but it makes it affordable for podcast users. So that's what they were faced with. You know, either charge them a lot more or take out the music and just give you the meat.
+No, I tell you exactly what's up, man. I bitched myself. I called the network and I said, "Hey, what the hell's up with this? You can't take the bumper music out of the show. It's like cutting the right arm off." You know, we use bumper music. I do anyway. I use bumper music to sort of accent whatever I'm doing at the time. And here's the deal: if they put the music in the pod thing broadcast, then they have to pay this enormous, outrageous fee that would then have to be passed on to the podcast users. And so instead of doing that, they chop it out, which is rough, but it makes it affordable for podcast users. So that's what they were faced with. You know, either charge them a lot more or take out the music and just give you the meat.
 
 [00:21:11] Caller 3 (Brian):  
 Well, I guess they have to do what they have to do.
@@ -214,7 +214,7 @@ I know it's a hard thing to go through,
 Like losing a child.
 
 [00:22:34] Caller 4:  
-Oh yeah, I just lost a little sixteen-year-old dog that I've had eleven years old, not long ago.
+Oh yeah, I just lost a little sixteen-year-old dog that I've had since I was eleven years old, not long ago.
 
 [00:22:40] Art Bell:  
 Only pet owners can understand this, and others scoff. But you know, it is. It's like losing a child. It's part one. You know, Abby was one of our family. End of story. Anyway, what's up?
@@ -526,7 +526,7 @@ And as far as animals having souls, the Bible mentions horses. Says Jesus is goi
 Yes.
 
 [00:34:41] Caller 9 (Steve):  
-So our church believes. Hey, if they're going to have horses, you're going to have everything else. So I'm looking forward to doing a little fishing.
+So our church believes, hey, if they're going to have horses, they're going to have everything else. So I'm looking forward to doing a little fishing.
 
 [00:34:48] Art Bell:  
 Well, you're certainly right about the biblical reference to the horse, but of course it doesn't say specifically the horse has a soul. It simply indicates he will come back on horse.
@@ -622,7 +622,7 @@ For another couple days, and then it's back to good old California.
 Good old California.
 
 [00:40:45] Art Bell:  
-Ed, I had an emailer that really sparked my interest earlier tonight, and he suggested to me. I know that what is claimed in your bio in the beginning is absolutely true because I do have your military record. But this person said, "Look, Art-" We've got hiss on this line. Do you hear that?
+Ed, I had an emailer that really sparked my interest earlier tonight, and he suggested to me. I know that what is claimed in your bio in the beginning is absolutely true because I do have your military record. But this person said, "Look, Art-" We've got a hiss on this line. Do you hear that?
 
 [00:41:06] Edward A. Dames:  
 Let's see. No, I don't.
@@ -1831,7 +1831,7 @@ Oh, I love to teach.
 So, how do people get involved? There's a phone number or something, or what can they order?
 
 [01:54:17] Edward A. Dames:  
-There are live operators. They need them, or they can order my DVD set. It's a very effective set.
+There are live operators if they need them, or they can order my DVD set. It's a very effective set.
 
 [01:54:23] Art Bell:  
 You've got live operators at this hour?
@@ -2401,7 +2401,7 @@ Well, calling from a suburb of Philadelphia, but having to listen to you on a st
 Okay.
 
 [02:19:02] Caller 18:  
-Anyway, I'm a personal believer in this stuff, and I had a personal experience with someone similar to the woman you see on the television show Medium. I had an apartment robbed, and she helped me find my stuff. She described these three people that lived right around the corner from me. Okay, so I believe this stuff, but that's not why I'm calling. What have you and your people done on trying to find Osama bin Laden?
+Anyway, I'm a personal believer in this stuff, and I had a personal experience with someone similar to the woman that you see on the television show Medium. I had an apartment robbed, and she helped me find my stuff. She described these three people that lived right around the corner from me. Okay, so I believe this stuff, but that's not why I'm calling. What have you and your people done on trying to find Osama bin Laden?
 
 [02:19:29] Art Bell:  
 Well, that's certainly a long story, isn't it, Ed?
