@@ -46,10 +46,10 @@ It's like 231 miles.
 231 miles on one tank, which you can put in there in 10 minutes.
 
 [00:15:20] Caller 1:  
-Yeah, they claim. Yes, I can give you a website for it.
+Yeah, they claim. Yes, I can give you a website for it, Art.
 
 [00:15:24] Art Bell:  
-Card. Ah, no, not on there.
+Ah, no, not on there.
 
 [00:15:25] Caller 1:  
 It went not on there. But here's another one. There's a thing called the Lotus ZAP Auto. They claim that's 10 minutes. At a each mile cost about a penny of electricity. Three hundred and thirty five hundred miles. Top speed 155 miles an hour, 0 to 64 in 4 seconds. Will carry five people and luggage.
