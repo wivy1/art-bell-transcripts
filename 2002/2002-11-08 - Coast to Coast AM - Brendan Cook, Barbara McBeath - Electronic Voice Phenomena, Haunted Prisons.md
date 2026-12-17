@@ -2666,4 +2666,7 @@ You want to call that entertainment? I guess in a sense it is. Good night, you t
 Good night. Thank you.
 
 [02:44:33] Art Bell:  
-And take me out. Here's Crystal Gayle. Good night from the high desert. You might like to hear the whole thing. That's a Crystal Gayle, the beautiful Crystal Gayle from the high desert. I'm Art Bell. Again, goodnight.
+And take me out. Here's Crystal Gayle. Good night from the high desert.
+
+[02:47:32] Art Bell:  
+Thought you might like to hear the whole thing. That's a Crystal Gayle, the beautiful Crystal Gayle from the high desert. I'm Art Bell. Again, goodnight.
