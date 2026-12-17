@@ -592,7 +592,7 @@ Peter Hadfield, you probably heard him on ABC. A Tokyo freelance reporter who's 
 [00:56:40] Art Bell:  
 There are a few rides you really don't want to take.
 
-[00:56:45] Ross Mitchell:  
+[00:56:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:57:23] Art Bell:  
@@ -720,7 +720,7 @@ I hear you. All right, Peter, hold on. We're going to break here again at the to
 [01:16:16] Unknown Speaker 2:  
 [unclear: When you]
 
-[01:17:09] Ross Mitchell:  
+[01:17:09] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:17:44] Art Bell:  
@@ -1070,7 +1070,7 @@ Thanks, Art. Good talking to you.
 [01:54:35] Art Bell:  
 Take care. That's Peter Hadfield in Tokyo, Japan. I'm Art Bell, and this, of course, is Coast to Coast AM. We'll be right back. Open lines directly ahead and lots to talk about.
 
-[01:55:23] Ross Mitchell:  
+[01:55:23] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:55:59] Art Bell:  
@@ -1487,7 +1487,7 @@ I never did find out what happened. But
 [02:32:19] Art Bell:  
 Well, I can understand why that story would resonate with you, and I very much appreciate your call. Can you imagine waking up during surgery? God, what a horror!  Stay right there. Because I think we'll be right back. You never know for sure, but I bet we are.
 
-[02:35:32] Ross Mitchell:  
+[02:35:32] Ross Mitchell (recording):  
 To reach Art Bell on the toll free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:35:48] Art Bell:  
