@@ -1850,13 +1850,13 @@ I'm in Sault Ste. Marie, Ontario.
 Sault Ste. Marie, up above Michigan, there. Yeah. Okay. All right. Well, thank you very much for the call, and I would have said keep your day job, but you don't have one. Wildcard line, you're on the air. Good morning.
 
 [02:19:40] Caller 28:  
-KQMS, right in California.
+KQMS, Redding, California.
 
 [02:19:42] Art Bell:  
 Top of the morning.
 
 [02:19:43] Caller 28:  
-We didn't say. Well, there she is.
+Well, you didn't say, "Well, there she is."
 
 [02:19:45] Art Bell:  
 There she is.
