@@ -772,7 +772,7 @@ Genoa.
 Genoa, Nevada.
 
 [01:09:18] Caller 14 (Chris):  
-Genoa.
+Oh, Genoa.
 
 [01:09:19] Art Bell:  
 Where is that?
