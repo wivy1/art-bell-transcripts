@@ -2042,10 +2042,10 @@ And I understand that they didn't want to reveal who these people were because t
 I believe it to be true, but I think Art would know more about it if he interviewed them.
 
 [02:54:03] Art Bell:  
-Well, I did, and you know they've got recordings on tape and all kinds of wild things. Whether I believe it or not, I don't know. But it's pretty hard research they were doing, Stuart. We're out of time. Again, your favorite book, if you've got to say, go get one of my twenty books. Would be the
+Well, I did, and you know they've got recordings on tape and all kinds of wild things. Whether I believe it or not, I don't know. But it's pretty hard research they were doing, Stuart. We're out of time. Again, your favorite book, if you've got to say, go get one of my twenty books. Would be?
 
 [02:54:23] Stuart Wilde:  
-Infinite Self.
+The Infinite Self.
 
 [02:54:25] Art Bell:  
 The Infinite Self. Well, it sure is nice having you here in the States. And when do you come back?
