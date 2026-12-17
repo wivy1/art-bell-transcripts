@@ -1580,10 +1580,10 @@ Yes. Good morning.
 Ah, you know, I think the reason about probably you don't fear about the major asteroid coming down is that you know that know that there's something greater beyond this.
 
 [02:09:48] Art Bell:  
-Maybe you're right, sir. I
+Maybe you're right, sir.
 
 [02:09:49] Caller 12:  
-Mean that's the way I feel about it. That's why I mean you know we're according to her we're destined to drop off into the sea.
+I mean, that's the way I feel about it. That's why I mean you know we're according to her we're destined to drop off into the sea.
 
 [02:09:54] Art Bell:  
 No no no. Actually you didn't listen carefully. I think San Diego, she said, would in some form still be there, isn't that right, Lori? Mm-hmm.
