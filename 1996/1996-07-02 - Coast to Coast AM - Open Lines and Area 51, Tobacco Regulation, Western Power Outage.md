@@ -214,7 +214,7 @@ Dole's last name has four letters in it, so it's kind of just a.
 Are we into a little political political numerology now, Charles?
 
 [00:27:57] Caller 3 (Charlie Liberal):  
-Very strange. But the thing, the thing about the thing about Bob Dole, if I were Bob Dole, you're going up against a guy who has more charisma than you do. If you're going up a guy against a guy who has more charisma, he's got all these trends in his favor. The thing about it is, you have to try to not make any big mistakes and hope something happens, and either foreign policy or something goes wrong around the world because the world is not constant. Things are going on, and that's that's what I would hope just to stay in the ball game and not make any big blunders. But the thing about Bob Dole, he can't even do that because he's got this damn temper of his that he's that's always hurt him, consistently hurt him. Even even it's Bush when he came on the air in that on that one show and said, " Why do you keep lying about my record?" Which it was true, Bush was lying about his record, but it made it made Dole look like the sucker in that. And so he can he needs to mellow down on his that temper of his and just play it close to the vest. Hopes something happens to Clinton. Something does not happen. Clinton is going to win the election.
+Very strange. But the thing, the thing about the thing about Bob Dole, if I were Bob Dole, you're going up against a guy who has more charisma than you do. If you're going up a guy against a guy who has more charisma, he's got all these trends in his favor. The thing about it is, you have to try to not make any big mistakes and hope something happens, and either foreign policy or something goes wrong around the world because the world is not constant. Things are going on, and that's that's what I would hope just to stay in the ball game and not make any big blunders. But the thing about Bob Dole, he can't even do that because he's got this damn temper of his that he's that's always hurt him, consistently hurt him. Even even it's Bush when he came on the air in that on that one show and said, "Why do you keep lying about my record?" Which it was true, Bush was lying about his record, but it made it made Dole look like the sucker in that. And so he can he needs to mellow down on his that temper of his and just play it close to the vest. Hopes something happens to Clinton. Something does not happen. Clinton is going to win the election.
 
 [00:28:57] Art Bell:  
 I don't disagree. Thank you. I don't disagree. That is my assessment as well. I watched carefully the Couric interview, and it was a disaster. It was an absolute disaster. The fax I read accurately described it. Bob Dole looked and sounded terrible. You can have a temper, but you've got to project it in a non-mean-spirited way. And the way he came across was a contentious, mean-spirited Bob Dole. It's not going to work. So Charlie is right. The best thing Bob Dole could do would be to sort of stay on an even keel and hope to hell something happens. I've said it right along. President Clinton is going to have to do himself in. He's fully capable of that, by the way. But barring that, he is going to be re-elected. I've come to terms with it. East of the Rockies, you're on the air. Hello.
@@ -934,7 +934,7 @@ Well.
 Excuse me.
 
 [01:14:55] Art Bell:  
-I said, " Well, your time is short."
+I said, "Well, your time is short."
 
 [01:14:59] Caller 18:  
 Oh, it is.
@@ -1159,7 +1159,7 @@ I don't really care how bad Bob Dole looks. I'm going to vote for him anyway, ev
 It does.
 
 [01:25:50] Caller 21 (Rittmeister Gerhard):  
-I mean, with Haiti, Bosnia, Somalia, all of these disasters, Dole went along with Clinton, and people like me were out there trying to say, " Look, the only way that the conservatives should go is Pat Buchanan," and you know as well as I do that Pat Buchanan would chew up and spit out into unequal little piles, Bill Clinton, and it would be a glory. It would be a pleasure to watch him do it. Now the Republican Party seems to be intent on doing what they did in 1976. You know what that was, and I'm kind of unhappy with that, really. But maybe something will happen between now and the convention.
+I mean, with Haiti, Bosnia, Somalia, all of these disasters, Dole went along with Clinton, and people like me were out there trying to say, "Look, the only way that the conservatives should go is Pat Buchanan," and you know as well as I do that Pat Buchanan would chew up and spit out into unequal little piles, Bill Clinton, and it would be a glory. It would be a pleasure to watch him do it. Now the Republican Party seems to be intent on doing what they did in 1976. You know what that was, and I'm kind of unhappy with that, really. But maybe something will happen between now and the convention.
 
 [01:26:40] Art Bell:  
 Best thing to hope for. All right, thank you, Hype Meister. Thank you. Look, maybe something will happen. That's the best thing you said. Something to hope for. I don't think so, though, and I believe the convention is going to nominate Bob Dole. And I again, I would ask those of you who have listened to Rush: Has he really been positive on Bob Dole? That's what somebody faxed me and said. Boy, you know, Rush has been so positive on Bob Dole, and you have been so negative. And I'm, I'm, neg. I guess I am negative. I am. I admit it. I am so negative, frankly, that I'm bored with the whole political process.
@@ -1324,7 +1324,7 @@ Hi, Bill, down here, two lines.
 Hi, Bill.
 
 [01:36:58] Caller 25 (Bill):  
-The latest Carl Sagan book was called " The Demon-Haunted World."
+The latest Carl Sagan book was called "The Demon-Haunted World."
 
 [01:37:02] Art Bell:  
 There you are. Thank you.
@@ -2589,13 +2589,13 @@ I guarantee.
 I I don't think it will either, and I think these people were two people I've had call up who didn't like it.
 
 [02:28:31] Caller 48:  
-I heard them, and I can't believe that. If you can't go and enjoy this film, then there's there's something wrong with you. I took along an actor friend of mine who's very much the film critic and very hard to please. He went in very skeptical, said, " You're going to be disappointed. You know, it'll be just all special effects." But he came out saying, " I'm going again, and this is the blockbuster of the summer, without a doubt."
+I heard them, and I can't believe that. If you can't go and enjoy this film, then there's there's something wrong with you. I took along an actor friend of mine who's very much the film critic and very hard to please. He went in very skeptical, said, "You're going to be disappointed. You know, it'll be just all special effects." But he came out saying, "I'm going again, and this is the blockbuster of the summer, without a doubt."
 
 [02:28:58] Art Bell:  
 Well, that cheers me up.
 
 [02:29:00] Caller 48:  
-Yeah. Oh, it's fantastic. And and he said one of the things he didn't like was Will Smith being in it. He said, " Oh, I hate Will Smith." He came out saying, " You know, Will was pretty good." So.
+Yeah. Oh, it's fantastic. And and he said one of the things he didn't like was Will Smith being in it. He said, "Oh, I hate Will Smith." He came out saying, "You know, Will was pretty good." So.
 
 [02:29:13] Art Bell:  
 Well, I'm a big movie buff, and so I'm looking forward to it. Thank you. I'm glad to get that review. I really am looking forward to it. I do love movies. It's my one passion. Television. The FCC Commissioner was correct. It is a vast wasteland. Except for Hill Street Blues on TV Land, the rest of it is worthless. Otherwise, motion pictures. Yes. East of the Rockies, you're on the air.
@@ -2803,7 +2803,7 @@ Him, on Earth,
 According to him, you do.
 
 [02:34:51] Art Bell:  
-Well, according to Bob Lazar, you do. But I mean, where is the debate? Bob Lazar would say, " I had my hands on one one five," and the scientists would say, " But we don't have one one five yet."
+Well, according to Bob Lazar, you do. But I mean, where is the debate? Bob Lazar would say, "I had my hands on one one five," and the scientists would say, "But we don't have one one five yet."
 
 [02:35:03] Caller 54:  
 Well, no, it would be a debate about the physics involved. I mean, I looked at the model. You know, there was a model that came out, the Lazar Force Model, or whatever. And in his explanation, he was talking about the strong nuclear force as being one type of gravity that was accessible only in these heavy elements, and it would be interesting to me. I don't know if you don't if you don't think it's interesting. That's fine. Let's talk about something else. But did anybody talk about Lockheed winning the X-33?

@@ -53,10 +53,10 @@ Oh no, I think no. I vote no. You know, it would take us, presumably, 1,500 ligh
 It also means that they probably have pretty good radio telescopes.
 
 [00:14:33] Art Bell:  
-It does, and you know, one of the things I wonder is, now that we have realized that they are here, have they realized that we now know they are there? I wonder. I wonder. Anyway, it's exciting. I mean, this is the kind of thing that you know, for my whole career, I've been hoping for. Frankly, that one day, you know, I'd get to read a headline like this, and the reaction to it is really amazing. It ranges from some people get angry. They, you know, they say it's a big hoax, and they get angry. Other people say, " No, I just don't believe it." Other people say it's the devil or hell or some religiously based comment. And there are a few of pure science out there who look at this and go, " Oh my God, this really may be it." But there's a lot of denial.
+It does, and you know, one of the things I wonder is, now that we have realized that they are here, have they realized that we now know they are there? I wonder. I wonder. Anyway, it's exciting. I mean, this is the kind of thing that you know, for my whole career, I've been hoping for. Frankly, that one day, you know, I'd get to read a headline like this, and the reaction to it is really amazing. It ranges from some people get angry. They, you know, they say it's a big hoax, and they get angry. Other people say, "No, I just don't believe it." Other people say it's the devil or hell or some religiously based comment. And there are a few of pure science out there who look at this and go, "Oh my God, this really may be it." But there's a lot of denial.
 
 [00:15:29] Douglas Mulhall:  
-But it's interesting because you and I have never heard any statement from any of the space agencies or any of the military agencies or governments stating, in the unlikely event that this were to happen, what would be the response of our governments or agencies? We've never ever heard any statement like that, and that would be the sensible thing to do. I mean, you've got people like Hawking saying, " Well, the history of superior civilizations meeting lesser civilizations is not great on Earth."
+But it's interesting because you and I have never heard any statement from any of the space agencies or any of the military agencies or governments stating, in the unlikely event that this were to happen, what would be the response of our governments or agencies? We've never ever heard any statement like that, and that would be the sensible thing to do. I mean, you've got people like Hawking saying, "Well, the history of superior civilizations meeting lesser civilizations is not great on Earth."
 
 [00:16:05] Art Bell:  
 Not good. Right.
@@ -74,7 +74,7 @@ That's correct. But have you heard any statements out of any of the agencies? Wh
 Right. You know, Douglas, I wonder, can you imagine some of the meetings that must be going on? I mean, this is news that well, the agencies you spoke of and our government cannot ignore, and so there have got to be meetings going on discussing this, and scenarios, I guess, of how we react if we find out it's absolutely certainly real, or if worse yet, we somehow come in contact with these people.
 
 [00:17:29] Douglas Mulhall:  
-Yeah. So the question is, why are they having the meetings now? This is the disturbing part. Is you know, we should have a game plan, and this game plan is not apparent in any way in any of the literature that I have read. There is no announced plan. I'm sure there are lots of unannounced plans, but I think it just shows that we've been the agencies have been so busy in public denial for the last 45, 50 years, that no one has just had the good sense to say, " Well, here is what we might do."
+Yeah. So the question is, why are they having the meetings now? This is the disturbing part. Is you know, we should have a game plan, and this game plan is not apparent in any way in any of the literature that I have read. There is no announced plan. I'm sure there are lots of unannounced plans, but I think it just shows that we've been the agencies have been so busy in public denial for the last 45, 50 years, that no one has just had the good sense to say, "Well, here is what we might do."
 
 [00:18:06] Art Bell:  
 It seems to me, Douglas. So honestly, somewhere in government, somewhere, Douglas, there's got to be a manual marked above top secret, and then probably at the top says what to do if aliens land.
@@ -98,7 +98,7 @@ Exactly. All right. You know, there's a lot of communicators out there who have 
 How about you personally? When you hear this news, if this news were to become 100%, they really are there. How would you greet that? I mean,
 
 [00:19:39] Douglas Mulhall:  
-Well, you know, when Einstein was asked if he were told that the world was ending in an hour, what would you do? He said, " I would spend the first 55 minutes thinking about it, and then five minutes doing something about it."
+Well, you know, when Einstein was asked if he were told that the world was ending in an hour, what would you do? He said, "I would spend the first 55 minutes thinking about it, and then five minutes doing something about it."
 
 [00:19:50] Art Bell:  
 Yeah,
@@ -188,7 +188,7 @@ Well, I'm just about 25 kilometers south of Munich, and I am surrounded by farmh
 That's astounding. 30% of the total energy.
 
 [00:28:39] Douglas Mulhall:  
-Yeah, and it's important because when we talked earlier about skeptics about technology, all the skeptics were saying, " Never possible. Going to be too expensive. Yada yada yada." And here we are. It's happening ahead of time. It's realistic to the extent where some people are complaining that Germany is exporting too much of its renewable energy across the borders and competing against fossil fuel energy in surrounding countries. Can you imagine?
+Yeah, and it's important because when we talked earlier about skeptics about technology, all the skeptics were saying, "Never possible. Going to be too expensive. Yada yada yada." And here we are. It's happening ahead of time. It's realistic to the extent where some people are complaining that Germany is exporting too much of its renewable energy across the borders and competing against fossil fuel energy in surrounding countries. Can you imagine?
 
 [00:29:09] Art Bell:  
 I'm afraid I can't actually. All right, let's go back to Cuba now. Meningitis. Where you started to lose me was meningitis. I guess when it infects you, has these nanoparticles that you were describing. Is that right?
@@ -500,7 +500,7 @@ Exactly. Think Edward Teller.
 Yeah, sure. The whole atmosphere could have gone up in a chain reaction. They weren't sure.
 
 [00:58:43] Douglas Mulhall:  
-Yeah, and that you know, ten years ago on this show, you and I talked about the article that was written by Bill Joy, called " Why the Future Doesn't Need Us." And at the time, it was the most published article in the history of humanity. It went like wildfire through the internet. And Bill basically said exactly that. He said there are some technologies we just shouldn't simply go there. But I think that Bill has come to the inevitable conclusion that we're going to go there anyways. So Bill Joy's article still stands out there as an iconic example of where we're going. And in the ensuing ten years, I have yet to see a better piece than what he wrote. All of the, you know, everyone, Kurzweil, Rothblatt, everyone who very, very smart people. I haven't seen an evolution beyond that would in any way contradict what Joy said in that article.
+Yeah, and that you know, ten years ago on this show, you and I talked about the article that was written by Bill Joy, called "Why the Future Doesn't Need Us." And at the time, it was the most published article in the history of humanity. It went like wildfire through the internet. And Bill basically said exactly that. He said there are some technologies we just shouldn't simply go there. But I think that Bill has come to the inevitable conclusion that we're going to go there anyways. So Bill Joy's article still stands out there as an iconic example of where we're going. And in the ensuing ten years, I have yet to see a better piece than what he wrote. All of the, you know, everyone, Kurzweil, Rothblatt, everyone who very, very smart people. I haven't seen an evolution beyond that would in any way contradict what Joy said in that article.
 
 [00:59:56] Art Bell:  
 They're saying that what they're doing are going to do at CERN. By the way, it's going to the highest power it's ever gone, and this experiment is, I believe, expected perhaps within the week. And this experiment may cause, they said, some magnetic waves from here to leak into another dimension.
@@ -593,7 +593,7 @@ Wow!
 So that kind of ties everything together. But anyways, Rothblatt is probably my favorite person on the whole planet, and she's written this book called Virtually Human, that basically says the singularity is beginning now, with us beginning to merge with the internet intelligence, and so we're on our way. So you're correct. We have entered this era, and it's going to go on probably for the next, you know, 25 or 40 years.
 
 [01:09:00] Art Bell:  
-Let us talk about where you think it's going to go. Now, I mentioned living to 150 years of age a little while ago, and you said, " Well, maybe." So, where are we with that?
+Let us talk about where you think it's going to go. Now, I mentioned living to 150 years of age a little while ago, and you said, "Well, maybe." So, where are we with that?
 
 [01:09:16] Douglas Mulhall:  
 Well, where we are and where we're going are two different questions. So, we could start with where we are, and then I'll get into where we're going and the potential contradictions.
@@ -1132,7 +1132,7 @@ Yeah, it's a fantastic story, but basically, it's not any one thing. But number 
 Okay,
 
 [01:50:19] Douglas Mulhall:  
-So that's number one. Number two, there is quite a bit of growing trepidation over the sheer volume of people. So it's gone from, " Hey, you're more than welcome," to, " Oh, wait a minute." So,
+So that's number one. Number two, there is quite a bit of growing trepidation over the sheer volume of people. So it's gone from, "Hey, you're more than welcome," to, "Oh, wait a minute." So,
 
 [01:50:31] Art Bell:  
 Well, Douglas, like-
@@ -1288,7 +1288,7 @@ He said, you know, below the radar modification. That's
 I would say that their software was definitely below something.
 
 [01:59:20] Douglas Mulhall:  
-That's for sure. And you know, talking about the so-called conspiracy theory, and I really dislike this word theory because there's so many examples in the legal annals of conspiracies that have been proven and prosecuted. It's no, it's not a theory. It happens all the time. It's human nature. And in the case of Volkswagen, this was an absolute classic. Where at the very top of the company, they took a decision to develop an extremely sophisticated hardware that hid everything. And when regulators in Europe and the United States asked them about that, they told them they were crazy, and they were absolutely wrong. And then they told them what how to fix it, and they fixed it, and it still didn't work. And finally, they had to admit after two years of testing that yes, they actually had done it. But the first reaction was, " You're all lying. No, you're telling the wrong story. No, actually, your equipment doesn't work." And this went on for two years. So first of all, they went ahead and they deliberately hid the thing, and then they started telling people they were crazy when they identified it. So you know, yes, the risk of this going on with high technology is not only there, but it's already shown.
+That's for sure. And you know, talking about the so-called conspiracy theory, and I really dislike this word theory because there's so many examples in the legal annals of conspiracies that have been proven and prosecuted. It's no, it's not a theory. It happens all the time. It's human nature. And in the case of Volkswagen, this was an absolute classic. Where at the very top of the company, they took a decision to develop an extremely sophisticated hardware that hid everything. And when regulators in Europe and the United States asked them about that, they told them they were crazy, and they were absolutely wrong. And then they told them what how to fix it, and they fixed it, and it still didn't work. And finally, they had to admit after two years of testing that yes, they actually had done it. But the first reaction was, "You're all lying. No, you're telling the wrong story. No, actually, your equipment doesn't work." And this went on for two years. So first of all, they went ahead and they deliberately hid the thing, and then they started telling people they were crazy when they identified it. So you know, yes, the risk of this going on with high technology is not only there, but it's already shown.
 
 [02:00:32] Art Bell:  
 Indeed. Well, I'm sorry, I was about to absolutely calcify you for lighting a cigarette after all this ecological talk, but it was a guy in London. Sorry about that. All right, Doug. Doug, you're on with the well with Doug.

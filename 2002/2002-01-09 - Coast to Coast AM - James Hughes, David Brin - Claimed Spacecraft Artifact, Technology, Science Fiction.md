@@ -134,7 +134,7 @@ But
 Most of the time, the item was in a safety deposit box or just in a drawer.
 
 [00:11:23] Art Bell:  
-Well, most people would say, " But, but my God, if it's really a piece of a UFO, maybe a piece of the drive mechanism itself." Or you wonder why they throw that out the door. Anyway, if it is that, to hold on to that for 44 years without some further examination. Oh,
+Well, most people would say, "But, but my God, if it's really a piece of a UFO, maybe a piece of the drive mechanism itself." Or you wonder why they throw that out the door. Anyway, if it is that, to hold on to that for 44 years without some further examination. Oh,
 
 [00:11:41] James Hughes:  
 I did. I did examine it further.
@@ -781,7 +781,7 @@ I've got in the ad here. Let me give that again so everybody gets it. And you an
 I answer personally.
 
 [00:37:23] Art Bell:  
-Personally. All right. Area code three two one five zero four three zero eight nine. Now, suppose somebody calls you and says, " Look, I might have the money or part of the money for you, at least some millions, if you're willing to allow me to do this test or that test on it, you know, before I buy."
+Personally. All right. Area code three two one five zero four three zero eight nine. Now, suppose somebody calls you and says, "Look, I might have the money or part of the money for you, at least some millions, if you're willing to allow me to do this test or that test on it, you know, before I buy."
 
 [00:37:45] James Hughes:  
 Well, what we want to do is having a good relation with this potential buyer. I will go, or maybe Paul will go, and we will kind of safeguard the.
@@ -1431,7 +1431,7 @@ And he talks about many, many situations in which smart guys came up with a sche
 Yes,
 
 [01:26:37] David Brin:  
-I would be known today as Hazelwood. But because they looked for every excuse to try to stop my pipeline, they found an awful lot of my mistakes. And then civilization was wise enough to say, keep on criticizing, keep on criticizing, keep on criticizing. Okay, you're not coming up with anything new now. Go ahead and build your pipeline. And he said, " Now we have oil and caribou."
+I would be known today as Hazelwood. But because they looked for every excuse to try to stop my pipeline, they found an awful lot of my mistakes. And then civilization was wise enough to say, keep on criticizing, keep on criticizing, keep on criticizing. Okay, you're not coming up with anything new now. Go ahead and build your pipeline. And he said, "Now we have oil and caribou."
 
 [01:27:06] Art Bell:  
 Well, you know that's a that's a pretty interesting point. I've got to say. Listen, you've written a lot about aliens, contact with aliens. Let's take you into the area that you suggest you can speak on easily, and not that you seem to have any difficulties speaking on any of these areas. But you've done a lot with aliens, right? So
@@ -1641,7 +1641,7 @@ I live near Area 51.
 No, I believe there are all sorts of funny things going on.
 
 [01:38:05] Art Bell:  
-I see. Okay. Well, I want to just tell you a little story, and you can make of it what you will. All right. Several years ago, my wife and I were on the way home from Las Vegas, a quarter mile from our house, my wife, who was in the passenger seat, you know, I used to have to commute back and forth, so I did this every day. She saw something over her shoulder at the back of the car and said, " What the hell is that?" And we stopped the car, and we both got out. In a little Geo Metro, we both got out and stood on the street. We live in a very rural area near Death Valley, a little town called Pahrump, Nevada. And I
+I see. Okay. Well, I want to just tell you a little story, and you can make of it what you will. All right. Several years ago, my wife and I were on the way home from Las Vegas, a quarter mile from our house, my wife, who was in the passenger seat, you know, I used to have to commute back and forth, so I did this every day. She saw something over her shoulder at the back of the car and said, "What the hell is that?" And we stopped the car, and we both got out. In a little Geo Metro, we both got out and stood on the street. We live in a very rural area near Death Valley, a little town called Pahrump, Nevada. And I
 
 [01:38:37] David Brin:  
 Was just there a week ago.
@@ -1674,7 +1674,7 @@ Yeah, 53 years-that is three generations. Now, if you are going to study this st
 It is because he might not know.
 
 [01:41:49] David Brin:  
-Well, yeah, of course, but he stuck out his lower lip, and he said, " I thought I was the best." You know, he said, " If they've been studying this thing, why was he left out?" Now, of course, he could be lying to me.
+Well, yeah, of course, but he stuck out his lower lip, and he said, "I thought I was the best." You know, he said, "If they've been studying this thing, why was he left out?" Now, of course, he could be lying to me.
 
 [01:42:06] Art Bell:  
 Well, okay. How far into it have you looked?
@@ -1752,7 +1752,7 @@ Well, perhaps I I know the guy to be very very smart.
 Well, of course he's a bright guy, but he takes off on some on some tangents that that have those who would believe smirking.
 
 [01:45:37] David Brin:  
-Well, that may very well be, Art, but here's the here's the quandary that both Phil and guys like I face. If you do investigate one of these cases and you and you work your way through it and work your way through it and work your way through it and solve it, in the end, the guys you're talking to will say, " Oh, fine, here's another."
+Well, that may very well be, Art, but here's the here's the quandary that both Phil and guys like I face. If you do investigate one of these cases and you and you work your way through it and work your way through it and work your way through it and solve it, in the end, the guys you're talking to will say, "Oh, fine, here's another."
 
 [01:46:00] Art Bell:  
 Oh sure.
@@ -2023,7 +2023,7 @@ Well, if they're good, fine. Then leave us alone is what I say. And and people w
 Absolutely.
 
 [02:03:22] David Brin:  
-So he set up an internet site saying, " Hello, aliens. This is for you. This is a discussion group. We invite you to join." Instead of having to beam the message into outer space, it simply says, " Here's a website." And he invited me to join.
+So he set up an internet site saying, "Hello, aliens. This is for you. This is a discussion group. We invite you to join." Instead of having to beam the message into outer space, it simply says, "Here's a website." And he invited me to join.
 
 [02:03:36] Art Bell:  
 Right.
@@ -2089,7 +2089,7 @@ I I was wondering, Mr. Brin, it seemed like you would like to explain that a lot
 Mm-hmm. It's a good question. I mean, after all, David, you did take apart the whole secrecy question that we just for three generations would not be possible to keep a secret, but then did allude to the fact that we could keep secrets about, say, anti-gravity.
 
 [02:07:39] David Brin:  
-Well, no, I didn't. I didn't say that I believed it, but what I say is that it's much more plausible that instead of three generations, that you might get ten or fifteen years of a small number of engineers saying, " This is dangerous stuff. We don't want the Russians to have it, or the Chinese, or somebody else. Or this is dangerous stuff. We don't want people burning their fingers with it till we figure out how to keep it from exploding in our faces." That I consider to be much more plausible. I didn't say that I believe that UFOs are strange ships over Area 51, but your story art is highly plausible. I've heard several like that, and I would find it thrilling to suddenly find out that we can get past this awful, awful drudgery of having to put things on top of these gigantic, horrible Roman candles.
+Well, no, I didn't. I didn't say that I believed it, but what I say is that it's much more plausible that instead of three generations, that you might get ten or fifteen years of a small number of engineers saying, "This is dangerous stuff. We don't want the Russians to have it, or the Chinese, or somebody else. Or this is dangerous stuff. We don't want people burning their fingers with it till we figure out how to keep it from exploding in our faces." That I consider to be much more plausible. I didn't say that I believe that UFOs are strange ships over Area 51, but your story art is highly plausible. I've heard several like that, and I would find it thrilling to suddenly find out that we can get past this awful, awful drudgery of having to put things on top of these gigantic, horrible Roman candles.
 
 [02:08:34] Art Bell:  
 Yes. Well, if if you had been in my place and you had seen this, would it have made any sort of attitude adjustment? Do you think in the way your presentation is unfolding tonight?
@@ -2257,7 +2257,7 @@ Okay. Did you ever consider the possibility that the dead may be waiting to be r
 Actually, that's a pretty intriguing question in a lot of ways because cloning brings with it one other possibility that we didn't discuss with with David, and that is the the cloning of the dead. You thought about that one, David?
 
 [02:22:47] David Brin:  
-Well, actually, it is. It's a fascinating notion that's been a lot in the literature lately in several different ways. For instance, a physicist, one of the best physicists in the world, named Frank Tipler, wrote a book called " The Physics of Immortality" about five years ago, in which he suggested the possibility that physics itself predicts that at the end of the universe, all the intelligent life forms would have so much energy and computing power available to them that they'd be able to take all the infrared radiation in space and use it to see the people who stood outside and radiated it from their bodies into space, and therefore know who they were and compute, simulate, bring them back. That's sort of it's a fascinating notion that is sort of very, very much in many ways parallels some of the religious notions of resurrection of the dead. Now, on a more near-term basis, there's the notion of potentially cloning, but that only brings back the body, not the mind. There are people who talk about freezing, who sign up to have their head frozen until?
+Well, actually, it is. It's a fascinating notion that's been a lot in the literature lately in several different ways. For instance, a physicist, one of the best physicists in the world, named Frank Tipler, wrote a book called "The Physics of Immortality" about five years ago, in which he suggested the possibility that physics itself predicts that at the end of the universe, all the intelligent life forms would have so much energy and computing power available to them that they'd be able to take all the infrared radiation in space and use it to see the people who stood outside and radiated it from their bodies into space, and therefore know who they were and compute, simulate, bring them back. That's sort of it's a fascinating notion that is sort of very, very much in many ways parallels some of the religious notions of resurrection of the dead. Now, on a more near-term basis, there's the notion of potentially cloning, but that only brings back the body, not the mind. There are people who talk about freezing, who sign up to have their head frozen until?
 
 [02:24:01] Art Bell:  
 I've interviewed many of those people

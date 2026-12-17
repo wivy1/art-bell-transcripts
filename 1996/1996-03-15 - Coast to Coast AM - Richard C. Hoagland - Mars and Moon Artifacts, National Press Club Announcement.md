@@ -94,7 +94,7 @@ All right. How do we know this is a legitimate New York Times article? How can w
 Well, let me tell you. This came to me from one of our researchers. The clue that this actually existed came to me from one of the former NASA aerospace employees who is going to be standing up with us at the press club on Thursday. I had asked all our participants, which include scientists and engineers and photographic experts and geologists and and construction people. I mean, we have a large panoply of experts who are going to be standing there in front of the press for two hours, going through this remarkable data.
 
 [00:11:15] Art Bell:  
-All right, and one of those people, Richard. Hold it, just before the show tonight, I asked you if there's a headline to what's coming. What would that headline be? And you said, " Experts to testify on 30 years of cover-up." Is that about?
+All right, and one of those people, Richard. Hold it, just before the show tonight, I asked you if there's a headline to what's coming. What would that headline be? And you said, "Experts to testify on 30 years of cover-up." Is that about?
 
 [00:11:29] Richard C. Hoagland:  
 That's it.
@@ -121,7 +121,7 @@ This is as the science editor for Popular Mechanics said to me today when he mad
 And you do. Might I ask, because everybody's going to, Richard, are any of these photographs yet up on the internet?
 
 [00:12:27] Richard C. Hoagland:  
-No, there is one photo which I sent to Keith Rowland this evening, which is a comparative stereo panel. It's a left right panel. It is from frame 4822, which is this famous Apollo 10 frame that we've been discussing since my presentation at Ohio State in '94, it is of a mile-sized object, looking something like a Grecian temple, made of glass, glittering in the sunlight, brilliantly reflecting sunlight from a variety of facets to it, hanging about nine miles above Sinus Medii, which is the central bay in the center part of the Moon. Photographed on, in May of 1969 by one of two astronauts, either Tom Stafford or Gene Cernan. We don't know who actually was wielding the camera yet. They were photographing it out the window of the Lunar Module, which was testing the lunar landing parameters for the eventually successful Apollo 11, which followed in July of that year. we originally got this photograph from one of my inside sources at the Goddard Space Flight Center, and found that it had this incredibly remarkable, intensely geometric, intensely artificial-looking thing, pinioned above the moon surface against a relatively dark background. We spent a lot of time looking for corroboration. After Ohio State, I basically gave people, you know, through the internet, through through frames that had been grabbed, license to try to get additional corroborating data from NASA. I told them how to order the frames from Houston, how to order them from NSSDC, which is the National Space Science Data Center. A few weeks later, a young student named Alex Cook, who lives in the northwest, called me very excited. He said, " Mr. Hoagland, he said I've ordered 4822 and I've got it, and it looks like it has the castle on it." So I asked him to FedEx it to me. He did. We made large blowups, and not only is it a duplicate, it's another 4822. It's a different 4822. It's not the same picture. It's another frame given the same frame number by NASA, but it is a different version of the castle, and it turned out to be our first stereo pair. So now we have two frames taken at slightly different times, a few seconds apart, slightly different geometric angles because you're moving in orbit around the moon at one mile, about a mile and a half per second.
+No, there is one photo which I sent to Keith Rowland this evening, which is a comparative stereo panel. It's a left right panel. It is from frame 4822, which is this famous Apollo 10 frame that we've been discussing since my presentation at Ohio State in '94, it is of a mile-sized object, looking something like a Grecian temple, made of glass, glittering in the sunlight, brilliantly reflecting sunlight from a variety of facets to it, hanging about nine miles above Sinus Medii, which is the central bay in the center part of the Moon. Photographed on, in May of 1969 by one of two astronauts, either Tom Stafford or Gene Cernan. We don't know who actually was wielding the camera yet. They were photographing it out the window of the Lunar Module, which was testing the lunar landing parameters for the eventually successful Apollo 11, which followed in July of that year. we originally got this photograph from one of my inside sources at the Goddard Space Flight Center, and found that it had this incredibly remarkable, intensely geometric, intensely artificial-looking thing, pinioned above the moon surface against a relatively dark background. We spent a lot of time looking for corroboration. After Ohio State, I basically gave people, you know, through the internet, through through frames that had been grabbed, license to try to get additional corroborating data from NASA. I told them how to order the frames from Houston, how to order them from NSSDC, which is the National Space Science Data Center. A few weeks later, a young student named Alex Cook, who lives in the northwest, called me very excited. He said, "Mr. Hoagland, he said I've ordered 4822 and I've got it, and it looks like it has the castle on it." So I asked him to FedEx it to me. He did. We made large blowups, and not only is it a duplicate, it's another 4822. It's a different 4822. It's not the same picture. It's another frame given the same frame number by NASA, but it is a different version of the castle, and it turned out to be our first stereo pair. So now we have two frames taken at slightly different times, a few seconds apart, slightly different geometric angles because you're moving in orbit around the moon at one mile, about a mile and a half per second.
 
 [00:15:07] Art Bell:  
 Let me understand. How does it get assigned the number 4822? In other words, how can there be more than, or should there be more than one?
@@ -501,7 +501,7 @@ So she went out to look, and lo and behold, and on the Big Island apparently sen
 Boy.
 
 [00:47:56] Richard C. Hoagland:  
-And I said, " No way, Jose." Okay, so it took two days to get here. That's twenty bucks.
+And I said, "No way, Jose." Okay, so it took two days to get here. That's twenty bucks.
 
 [00:48:02] Art Bell:  
 Yes, that's better.
@@ -798,7 +798,7 @@ Susan Karaban, who is our esteemed editor of Martian Horizons, is going to take 
 All right.
 
 [01:06:15] Richard C. Hoagland:  
-She asked me a question this evening before she was smart enough to go to bed. She said, " How will we be able to get questions from Art's audience back into the press conference?" And that is a Keith Rowland question. Well, I am not.
+She asked me a question this evening before she was smart enough to go to bed. She said, "How will we be able to get questions from Art's audience back into the press conference?" And that is a Keith Rowland question. Well, I am not.
 
 [01:06:29] Art Bell:  
 I'm not sure that's possible. Keith would know more about that.
@@ -969,7 +969,7 @@ But because there is a major legal question here, and it was brought up by the s
 You bet.
 
 [01:13:50] Richard C. Hoagland:  
-His question to me was, " Is there a presidential finding that kept the secret?" And my question to the panel of legal experts on Burden of Proof, if if they agree, if the producers agree to have us on, and as of this afternoon, they basically said that it's almost a done deal. They were, you'll be very tickled to death that they were pleased that I was going to be on your show tonight.
+His question to me was, "Is there a presidential finding that kept the secret?" And my question to the panel of legal experts on Burden of Proof, if if they agree, if the producers agree to have us on, and as of this afternoon, they basically said that it's almost a done deal. They were, you'll be very tickled to death that they were pleased that I was going to be on your show tonight.
 
 [01:14:11] Art Bell:  
 Oh,
@@ -1310,13 +1310,13 @@ Half an hour after I concluded the interview with Bevan French and the host of G
 I recall.
 
 [01:41:43] Richard C. Hoagland:  
-And it was never heard from again. We went through with the press conference. We had about a hundred of the best and the brightest show up, and inevitably they said, " Well, what do you think happened to it?" And I suggested at that point that because of the Brookings report, which we had just found, and I actually had a copy of the report in the press kit that there was a rogue group within NASA which had been there for some time, which had taken it upon itself to hide this kind of information because of fear that civilization would collapse, which is what Brookings warned.
+And it was never heard from again. We went through with the press conference. We had about a hundred of the best and the brightest show up, and inevitably they said, "Well, what do you think happened to it?" And I suggested at that point that because of the Brookings report, which we had just found, and I actually had a copy of the report in the press kit that there was a rogue group within NASA which had been there for some time, which had taken it upon itself to hide this kind of information because of fear that civilization would collapse, which is what Brookings warned.
 
 [01:42:18] Art Bell:  
 Right.
 
 [01:42:19] Richard C. Hoagland:  
-The press reacted with a resounding yawn and went away, and nobody ever dug and asked NASA, " Did you really lose the spacecraft?" And in the final edition to the Monuments of Mars, I lay out blow by blow in a chronology in the update in the fourth edition what NASA amazing inconsistencies in NASA's story about what happened to Mars Observer, but nobody in the press is paying attention, is following up, is doing their homework, so we never get to know.
+The press reacted with a resounding yawn and went away, and nobody ever dug and asked NASA, "Did you really lose the spacecraft?" And in the final edition to the Monuments of Mars, I lay out blow by blow in a chronology in the update in the fourth edition what NASA amazing inconsistencies in NASA's story about what happened to Mars Observer, but nobody in the press is paying attention, is following up, is doing their homework, so we never get to know.
 
 [01:42:51] Art Bell:  
 Sure.
@@ -1334,7 +1334,7 @@ Okay, so I put one of my press people, Rowana Martin, who is on the on the press
 Right.
 
 [01:44:13] Richard C. Hoagland:  
-That's what they're there for. I asked Rowana. I said, " Find me this copy of the New York Times." Now, why did I ask her? Because she has some very good connections with the New York Times.
+That's what they're there for. I asked Rowana. I said, "Find me this copy of the New York Times." Now, why did I ask her? Because she has some very good connections with the New York Times.
 
 [01:44:25] Art Bell:  
 Okay.
@@ -1390,7 +1390,7 @@ It's kind of curious. Now, the story gets even weirder. We are in discussion thr
 Yes, sir.
 
 [01:46:53] Richard C. Hoagland:  
-Who I have been trying to get to pay attention to this as a major story. I've basically been saying to him, "Look, you missed out on Watergate. Here's one where you can win one for the Gipper. Yeah. All right. You can really be front and center on the runway on this one." We sent him. We've been sending him a series of of press releases on the tethered satellite last week, and then on the press conference this week, he calls up my friend this afternoon, and he said he complains to this person. He says, " Why did you run that old story? What possible relevance is that old thing?" Now think about this: the New York Times in 1960 saw fit to run a headline and major story that a federal document, a government report, warned that if NASA found evidence of life in space, it should not tell us because it might destroy civilization. And the current publisher of the New York Times wants to know why we might think that's relevant.
+Who I have been trying to get to pay attention to this as a major story. I've basically been saying to him, "Look, you missed out on Watergate. Here's one where you can win one for the Gipper. Yeah. All right. You can really be front and center on the runway on this one." We sent him. We've been sending him a series of of press releases on the tethered satellite last week, and then on the press conference this week, he calls up my friend this afternoon, and he said he complains to this person. He says, "Why did you run that old story? What possible relevance is that old thing?" Now think about this: the New York Times in 1960 saw fit to run a headline and major story that a federal document, a government report, warned that if NASA found evidence of life in space, it should not tell us because it might destroy civilization. And the current publisher of the New York Times wants to know why we might think that's relevant.
 
 [01:47:53] Art Bell:  
 Well,
@@ -2189,7 +2189,7 @@ I have to move the cat over to read it. It's called *The Demon-Haunted World*, j
 Well, it may-that
 
 [02:31:36] Richard C. Hoagland:  
-May explain many things. Let me get to my punchline, Arthur. Please, he has a whole chapter on Maxwell. When was the last time you heard anybody, except me and maybe Tom Bearden, mention Maxwell? And suddenly, Carl Sagan is devoting an entire chapter in his new book. He also has a chapter called " The Man in the Moon and the Face on Mars," where, guess what? He recommends that the new NASA missions going back to Cydonia make Cydonia a priority and rephotograph it, and finally tell us the truth.
+May explain many things. Let me get to my punchline, Arthur. Please, he has a whole chapter on Maxwell. When was the last time you heard anybody, except me and maybe Tom Bearden, mention Maxwell? And suddenly, Carl Sagan is devoting an entire chapter in his new book. He also has a chapter called "The Man in the Moon and the Face on Mars," where, guess what? He recommends that the new NASA missions going back to Cydonia make Cydonia a priority and rephotograph it, and finally tell us the truth.
 
 [02:32:12] Art Bell:  
 Do you think, Richard, that it could be sort of a, as you know, he's not well.

@@ -224,7 +224,7 @@ I've got a comment about last night's show. Okay. And the overwhelming sentiment
 Oh no no no no no no no no no no no not true. The certainly, David feels that at least the odds are fifty-fifty with regard to you know whether there are friends or our enemies. He's not saying that he's definitely right. He's simply saying, look, everybody out there has been saying the other warm, friendly, fuzzy little guys are going to save our butts. Well, you know, don't depend on that. Is what he's saying.
 
 [00:35:15] Caller 4 (Patrick):  
-Well, I've also run across some information that may or may not be true. Maybe okay. If you're an abductee, you can try this out, I guess. I read the story about a guy who was out in his lawn and he saw his wife being beamed up to a ship or something, and he yelled out, " Stop or my God will crush your ship." And and they looked at him confused and said, " Well, okay." We then they dropped her. I guess they don't understand what God is or don't understand that whole thing. So I guess if you're a religious person or not, you can try it out. It didn't work.
+Well, I've also run across some information that may or may not be true. Maybe okay. If you're an abductee, you can try this out, I guess. I read the story about a guy who was out in his lawn and he saw his wife being beamed up to a ship or something, and he yelled out, "Stop or my God will crush your ship." And and they looked at him confused and said, "Well, okay." We then they dropped her. I guess they don't understand what God is or don't understand that whole thing. So I guess if you're a religious person or not, you can try it out. It didn't work.
 
 [00:35:46] Art Bell:  
 Well, and they dropped her. I hope from not too high an altitude.
@@ -401,7 +401,7 @@ It makes you think. All right. Thank you very much. That's what we're here for, 
 Wanna take a ride? Well, call Art Bell from west of the Rockies at one eight hundred six one eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:43:37] Art Bell:  
-In a moment, we'll talk about the little things. By the way, if you would wish to email me with a guest suggestion, or you are a guest who would like to appear on the program and you have compelling, fascinating stuff to talk about, like my guest coming up, you can reach me at Art Bell at mindspring dot com. That's my email address: Art Bell, A R T B E L L, all in lowercase at mindspring dot com. I think there's a link on the website to do exactly that. Or I have a second address, by the way: Art Bell at aol dot com. Okay, here comes a fascinating guy. Douglas Mulhall's work examines the transformative role of nanotechnology, robotics, genetics, artificial intelligence. He explains how we might use them to improve our lives and cope with natural threats that range from diseases to climate change. He is one of the first journalists to describe the field of nanoecology, that would be the interface between nanotechnology and ecology. He has also co-authored work that depicts nanobacteria, an infectious bacterium whose discovery has stunned healthcare professionals and may lead to cures for heart and joint diseases. His experience in communications started with an advanced degree in journalism, progressed to documentary filmmaking, has produced a broad range of technology training materials, and written for national media such as the Futurist, Small Times Magazine, and the National Post. Now, most times when I I see journalists, I get all concerned because a lot of times when you talk to a journalist, they can sort of tell you the headline and a little bit of the story, but none of the background. So I asked Douglas about that earlier, and he said, " Oh no, I I well, what do you say, Douglas? Hi."
+In a moment, we'll talk about the little things. By the way, if you would wish to email me with a guest suggestion, or you are a guest who would like to appear on the program and you have compelling, fascinating stuff to talk about, like my guest coming up, you can reach me at Art Bell at mindspring dot com. That's my email address: Art Bell, A R T B E L L, all in lowercase at mindspring dot com. I think there's a link on the website to do exactly that. Or I have a second address, by the way: Art Bell at aol dot com. Okay, here comes a fascinating guy. Douglas Mulhall's work examines the transformative role of nanotechnology, robotics, genetics, artificial intelligence. He explains how we might use them to improve our lives and cope with natural threats that range from diseases to climate change. He is one of the first journalists to describe the field of nanoecology, that would be the interface between nanotechnology and ecology. He has also co-authored work that depicts nanobacteria, an infectious bacterium whose discovery has stunned healthcare professionals and may lead to cures for heart and joint diseases. His experience in communications started with an advanced degree in journalism, progressed to documentary filmmaking, has produced a broad range of technology training materials, and written for national media such as the Futurist, Small Times Magazine, and the National Post. Now, most times when I I see journalists, I get all concerned because a lot of times when you talk to a journalist, they can sort of tell you the headline and a little bit of the story, but none of the background. So I asked Douglas about that earlier, and he said, "Oh no, I I well, what do you say, Douglas? Hi."
 
 [00:45:32] Douglas Mulhall:  
 Hi, Art. It's good to be back, and it's good to have you back.
@@ -419,13 +419,13 @@ Gotta be us.
 So I think that's probably where we're going to start tonight.
 
 [00:46:17] Art Bell:  
-All right. Just before we do, though, I noted when I talked to you earlier, I said, " Oh, by the way, where you are? Where are you?" And you said, " Oh, I'm in the Bahamas. I'm in the Bahamas." Now, unless I miss my guess, and I know I don't, I saw this giant hurricane go over the Bahamas here recently. You were you there for that?
+All right. Just before we do, though, I noted when I talked to you earlier, I said, "Oh, by the way, where you are? Where are you?" And you said, "Oh, I'm in the Bahamas. I'm in the Bahamas." Now, unless I miss my guess, and I know I don't, I saw this giant hurricane go over the Bahamas here recently. You were you there for that?
 
 [00:46:36] Douglas Mulhall:  
 We actually were, and fortunately, it missed us. But later on the show, I think we can talk about why what we're about to talk about is so important for helping everybody on the hurricane coasts deal with hurricanes. And also here in the Bahamas and on the east coast of the U.S., we have another potential big problem that we'll talk about a little later.
 
 [00:47:03] Art Bell:  
-Still, when that thing came by, it was a giant mother, and I-I bet you guys looked at that and said, " Oh, jeez, you know, if that hits us, we're toast."
+Still, when that thing came by, it was a giant mother, and I-I bet you guys looked at that and said, "Oh, jeez, you know, if that hits us, we're toast."
 
 [00:47:11] Douglas Mulhall:  
 Well, especially seeing as the plane stopped flying out about three days before.
@@ -710,7 +710,7 @@ Holy mackerel! So in other words, right now to get into space, we've got to get 
 Yeah, and be real heavy. And you know the genius of what he's proposing is interesting, and this has just happened over the last 12 months. What he's proposing is to drop the cable down instead of build it up, and it being so light.
 
 [01:12:56] Art Bell:  
-So you're dropping it through the ionosphere, through the higher levels, down through the atmosphere, down through the clouds, and then somebody at Cape Kennedy grabs it and says, " Got it."
+So you're dropping it through the ionosphere, through the higher levels, down through the atmosphere, down through the clouds, and then somebody at Cape Kennedy grabs it and says, "Got it."
 
 [01:13:08] Douglas Mulhall:  
 Yeah, that's about it.
@@ -911,7 +911,7 @@ Yes. Already is, and I can tell you.
 You know, De Beers is not happy about it. They're going to hate this. Absolutely going to hate this.
 
 [01:32:54] Douglas Mulhall:  
-De Beers is not going to is not happy about it, and there there is a journalist who's been investigating this story who walked into De Beers' offices about a month and a half ago, and they were saying, " Oh yes, we've heard about that, but it's being manufactured in such small quantities it doesn't really matter, and we can distinguish it anyways." At which point he took, reached into his pocket, pulled out a handful of these diamonds, and put them on the counter in front of these guys, and he said, " Everyone just blanched."
+De Beers is not going to is not happy about it, and there there is a journalist who's been investigating this story who walked into De Beers' offices about a month and a half ago, and they were saying, "Oh yes, we've heard about that, but it's being manufactured in such small quantities it doesn't really matter, and we can distinguish it anyways." At which point he took, reached into his pocket, pulled out a handful of these diamonds, and put them on the counter in front of these guys, and he said, "Everyone just blanched."
 
 [01:33:23] Art Bell:  
 Well, let's let's hear a little more about this. I mean, how do you make a diamond? I always thought you just compress coal. You know, if you were Superman, you grabbed a lump coal and there was a diamond, right?
@@ -1190,7 +1190,7 @@ Really?
 There's a bunch of universities out there right now that are installing robotic controls into all-terrain vehicles, and those terrain vehicles have to go from a Los Angeles to Las Vegas without any human input. They don't find out the route until two hours before the race starts. So they have to build these vehicles, put the software in them, figure out how to get there, and then program them within two hours of receiving the information, and then off they go on their own, and everyone waits at the other end.
 
 [01:54:57] Art Bell:  
-Well, all I can say is God help Baker and Barstow. That's incredible. That's incredible. All right, I'm going to drag you over here now. There's there is this little thing called gray goo, and from all the technical people in nanotechnology that I've talked about, they all say, " Yep, it's true." Now, please, as best you can, and in the most non-technical way you can, please explain to us what gray goo is and its its potential consequences.
+Well, all I can say is God help Baker and Barstow. That's incredible. That's incredible. All right, I'm going to drag you over here now. There's there is this little thing called gray goo, and from all the technical people in nanotechnology that I've talked about, they all say, "Yep, it's true." Now, please, as best you can, and in the most non-technical way you can, please explain to us what gray goo is and its its potential consequences.
 
 [01:55:32] Douglas Mulhall:  
 Gray goo comes from a machine thinking that carbon-based life forms are food.
@@ -1651,7 +1651,7 @@ Aha!
 Ah, very good question. Actually, diamondoid structures have also been hypothesized for the for the space elevator. So there has been a lot of thinking going into that. The the and the advantage of of nanostructured diamondoid structures in theory is that they're a lot more flexible and a lot less brittle. So there there is a lot of investigation going into precisely what you're talking about. But I don't know that there are any practical applications because these fibers that you're talking about have still have yet to be developed.
 
 [02:35:08] Art Bell:  
-Count the implications of what you've said tonight. I mean, you might as well have come on and said, " Well, I really do know how to turn lead into gold." You might as well have said that. It's pretty close.
+Count the implications of what you've said tonight. I mean, you might as well have come on and said, "Well, I really do know how to turn lead into gold." You might as well have said that. It's pretty close.
 
 [02:35:17] Douglas Mulhall:  
 At least into diamonds, Art.

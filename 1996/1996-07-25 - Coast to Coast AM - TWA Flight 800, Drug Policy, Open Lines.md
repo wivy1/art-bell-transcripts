@@ -734,7 +734,7 @@ You know, I just wanted to call you and comment on that nitwit Charlie from Sout
 Yes. And
 
 [00:53:31] Caller 11 (Scott):  
-What is so difficult about seeing that these people in the White House, the thing they're doing wrong is not admitting that what they did was wrong. All they're doing is saying, " So what? I smoked pot back in the ' 70s." Well, I, I
+What is so difficult about seeing that these people in the White House, the thing they're doing wrong is not admitting that what they did was wrong. All they're doing is saying, "So what? I smoked pot back in the ' 70s." Well, I, I
 
 [00:53:47] Art Bell:  
 Frankly think it's close to the time when both sides regarding pot ought to drop the whole thing. That's the only part that I thought he was right about. We've got a whole generation. Look, a lot of people that smoke pot. Let's get down to cases here. All right, a lot of people that, when they were in their teens, smoked pot because it was a thing to do, have now grown up, become wiser, and have become conservatives. Another group of them never got wiser, remained liberals. Both sides, probably the majority of them, or a good half half of them anyway, of the whole generation, smoke pot. So it's probably time to stop on both sides. I I really do agree with that. The only thing that I found ridiculous, like the rest of the country, is the " I didn't inhale" part.
@@ -1214,7 +1214,7 @@ Yeah, I understand that. Now when I'm on vacation, they're going to replay the l
 Mm-hmm.
 
 [01:18:09] Art Bell:  
-And what I did is, Dr. Brown was wanting to launch into an area regarding our origins and the fact that extraterrestrials are here on Earth, in fact, in New Mexico and beneath the surface of Mars. And I understood where he was going, and and with regard to our origins, as you pointed out, with Adam and Eve, and I knew where he wanted to go because I I know about Dr. Brown? I've, you know, I've read the book. I knew where he wanted to go. I didn't want to go there until I had laid down a sufficient foundation for the audience regarding his expertise, his credentials, how he got where he was going. He was ready to hop out there very early in the program, and I knew that if we did that without first laying down a solid base, that the audience would go, " Come on, what a bunch of total crapola." So I let him go where he wanted to go. In fact, I made him go there beginning at two o'clock Pacific time, and then it really got wild. I intentionally held it off so that we could all understand the basis, scientific basis for remote viewing. So you missed the cool part. I'm sorry it happened that way.
+And what I did is, Dr. Brown was wanting to launch into an area regarding our origins and the fact that extraterrestrials are here on Earth, in fact, in New Mexico and beneath the surface of Mars. And I understood where he was going, and and with regard to our origins, as you pointed out, with Adam and Eve, and I knew where he wanted to go because I I know about Dr. Brown? I've, you know, I've read the book. I knew where he wanted to go. I didn't want to go there until I had laid down a sufficient foundation for the audience regarding his expertise, his credentials, how he got where he was going. He was ready to hop out there very early in the program, and I knew that if we did that without first laying down a solid base, that the audience would go, "Come on, what a bunch of total crapola." So I let him go where he wanted to go. In fact, I made him go there beginning at two o'clock Pacific time, and then it really got wild. I intentionally held it off so that we could all understand the basis, scientific basis for remote viewing. So you missed the cool part. I'm sorry it happened that way.
 
 [01:19:37] Caller 17:  
 Well,
@@ -1776,7 +1776,7 @@ Well, and so am I in a way. I mean, there's a lot of libertarian in me, just not
 Well, if he can give you straight answers, maybe he's not a politician. I don't.
 
 [01:45:49] Art Bell:  
-That's right. At one point, there he did go on for a little while, and then he stopped himself. It was really funny, and he said, " Oh, wait a minute! I'm beginning to say, am I sounding too much like a politician?"
+That's right. At one point, there he did go on for a little while, and then he stopped himself. It was really funny, and he said, "Oh, wait a minute! I'm beginning to say, am I sounding too much like a politician?"
 
 [01:46:00] Caller 26:  
 Well, I had a comment or two, and I'm going to ask you something.
@@ -2127,7 +2127,7 @@ But Monday, I can give that away.
 In any case, I had some ideas that might help out in these various issues that you all and you've been discussing, and the other people have been discussing. And one of them is about the drug thing, and that has to do with the Harry Browne. I I wouldn't vote for him because I would not want to privatize parks and end up with wall-to-wall shopping malls from one end of the country to the other.
 
 [02:00:08] Art Bell:  
-Well, his his argument was fairly reasonable. I said the same thing, and he said, " But why would they do that when the attraction of the area is its beauty?" And you know, you might be able to charge to get in or something, and they would maintain it for you know profit's sake.
+Well, his his argument was fairly reasonable. I said the same thing, and he said, "But why would they do that when the attraction of the area is its beauty?" And you know, you might be able to charge to get in or something, and they would maintain it for you know profit's sake.
 
 [02:00:28] Caller 31 (Josie):  
 If it was for profit, it would eventually be sold to somebody who wanted to develop it for mining and whatever else. I I'm a little thinking.
@@ -2157,7 +2157,7 @@ Disagree with you.
 So I would say generally that people really ought to be out there voting for wisdom, Dole, and maybe even Elizabeth Dole might be the vice president. Who knows? But certainly she's capable of it and and qualified. And Bill Buckley, I was just reading.
 
 [02:02:01] Art Bell:  
-Well, it's not going to happen. Let me tell you why. All right. Do you remember back when Bill Clinton said, " You're going to get two for the price of one"?
+Well, it's not going to happen. Let me tell you why. All right. Do you remember back when Bill Clinton said, "You're going to get two for the price of one"?
 
 [02:02:11] Caller 31 (Josie):  
 Right.
@@ -2621,7 +2621,7 @@ Now, wait. Let me rephrase that. At the presidential level, with the two candida
 No, I don't think so either. It should have been a clue to everybody in the country when Mary Magdalene married James Carville after you know the last election that somebody was getting in whatever.
 
 [02:20:31] Art Bell:  
-You're absolutely right, and you know if I see them together one more time, saying, " But oh dear, oh dear, I'm going to throw up." No, I can't
+You're absolutely right, and you know if I see them together one more time, saying, "But oh dear, oh dear, I'm going to throw up." No, I can't
 
 [02:20:41] Caller 37:  
 Stand. Like I can't stand the clenched teeth talking anyway.
@@ -2942,7 +2942,7 @@ I got a real quick one for you. Being a cat lover.
 Okay.
 
 [02:31:28] Caller 40 (Chuck):  
-Seems that Mister Clinton walks into the White House Oval Office with a cat under each arm. Al Gore says, " What's the story?" And he said, " I got these for Hillary." Al Gore smiles and says, " Seems like you made a good swap to me."
+Seems that Mister Clinton walks into the White House Oval Office with a cat under each arm. Al Gore says, "What's the story?" And he said, "I got these for Hillary." Al Gore smiles and says, "Seems like you made a good swap to me."
 
 [02:31:44] Art Bell:  
 Oh, that's terrible, sir.
@@ -3122,7 +3122,7 @@ Phone books. Yeah.
 Well, if you will be 20 kilograms.
 
 [02:38:29] Art Bell:  
-Yeah, that's right. All right. Well, listen, I'll say it again since you asked. Yeah, sure. We're going to have a full five hours of Harry Browne during the Republican convention. Then maybe, to be absolutely fair, we'll play him again during the Democrat convention. I don't know. Actually, I'm willing to interview all of the candidates, and I say it again. That includes Bill Clinton. That includes Bob Dole. God, I would love to interview Bob Dole, and I would give him a truly fair interview, and why this man has-I, you know-I've issued an official invitation to Bob Dole's campaign. I sent them information on all the affiliates, how big we are, the whole ball of wax. And anybody who's listened to this show for any period of time knows darn well-even Bill Clinton-I'd give a fair interview to. And why they have not yet come to us and said, " Yeah, come on," I mean, Bob Dole is short of money, right? That's what I'm hearing. He's having trouble getting his message out because he's short of money, and here I am, with 10 or 20 million listeners any given moment, and and he and he's not responded. He's not responded to me. I am astounded, and and frankly, if they don't, you know, you know, this this might sound very egotistical, but I promise you, it's not. It has nothing to do with me. It has to do with the size of the forum, and the fact that I give fair interviews to everybody I interview. I think it's my style of interviewing. I don't go after people. I ask sometimes fair and hard questions, but I don't go after them. I'm no Katie Couric, and so why I haven't heard from the Dole campaign absolutely astounds me. Wildcard line, you're on the air. Hi.
+Yeah, that's right. All right. Well, listen, I'll say it again since you asked. Yeah, sure. We're going to have a full five hours of Harry Browne during the Republican convention. Then maybe, to be absolutely fair, we'll play him again during the Democrat convention. I don't know. Actually, I'm willing to interview all of the candidates, and I say it again. That includes Bill Clinton. That includes Bob Dole. God, I would love to interview Bob Dole, and I would give him a truly fair interview, and why this man has-I, you know-I've issued an official invitation to Bob Dole's campaign. I sent them information on all the affiliates, how big we are, the whole ball of wax. And anybody who's listened to this show for any period of time knows darn well-even Bill Clinton-I'd give a fair interview to. And why they have not yet come to us and said, "Yeah, come on," I mean, Bob Dole is short of money, right? That's what I'm hearing. He's having trouble getting his message out because he's short of money, and here I am, with 10 or 20 million listeners any given moment, and and he and he's not responded. He's not responded to me. I am astounded, and and frankly, if they don't, you know, you know, this this might sound very egotistical, but I promise you, it's not. It has nothing to do with me. It has to do with the size of the forum, and the fact that I give fair interviews to everybody I interview. I think it's my style of interviewing. I don't go after people. I ask sometimes fair and hard questions, but I don't go after them. I'm no Katie Couric, and so why I haven't heard from the Dole campaign absolutely astounds me. Wildcard line, you're on the air. Hi.
 
 [02:40:45] Caller 44:  
 Hi. You were talking about a couple days ago about what may be on the president's mind about the time that plane went down, and then he visited the Olympics. And I videoed the opening ceremonies.

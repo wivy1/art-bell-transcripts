@@ -744,7 +744,7 @@ Yeah.
 That about right?
 
 [00:46:32] Mike Rogers:  
-Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he'd pop me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he'd say, " You're not lying, are you?" And pop me on the shoulder. You know,
+Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he'd pop me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he'd say, "You're not lying, are you?" And pop me on the shoulder. You know,
 
 [00:47:13] Art Bell:  
 Boy, boy. you know, I'd be thinking he's trying to get the graph to spike.
@@ -1294,7 +1294,7 @@ Well, it is widely regarded as one of the best documented cases ever. There's no
 It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. they they gave me the role of doing certain things like calling the police initially, and then again, being the one that Travis called from telephone booth. You know.
 
 [01:19:39] Art Bell:  
-Right. No, I understand that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, " Guess what?" Right.
+Right. No, I understand that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
 
 [01:19:45] Mike Rogers:  
 Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he he was actually had already been transported down to Phoenix and was beginning the process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him. I didn't even know that he was returned for almost a whole day after he had actually been returned, nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and
@@ -2240,10 +2240,10 @@ They fell back easily. It wasn't like they were gigantic and fearsome in that wa
 Of course,
 
 [02:22:40] Travis Walton:  
-You know, you know, some people thought, " What's so scary about that?" You Know, back then, you know.
+You know, you know, some people thought, "What's so scary about that?" You Know, back then, you know.
 
 [02:22:47] Art Bell:  
-No, Travis, I don't think that's true. I mean, somebody might subjectively say, " What's so scary about that?" I sure wouldn't be one of those people. That's really scary. And so they went out the door and they left you alone. They closed the door.
+No, Travis, I don't think that's true. I mean, somebody might subjectively say, "What's so scary about that?" I sure wouldn't be one of those people. That's really scary. And so they went out the door and they left you alone. They closed the door.
 
 [02:23:01] Travis Walton:  
 Well, no, the door remained open, or if there was a way to close it, I don't, I couldn't detect that. But I was afraid they would come back, and so I went to the door and looked. I didn't see them in the direction they went, and so I went in the other direction. There was a hallway outside the door. It was a very small, cramped, dimly lit hallway passage.
@@ -2508,7 +2508,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 So the well, this is very interesting. so he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [02:43:51] Mike Rogers:  
-That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, " Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
+That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
 
 [02:44:20] Art Bell:  
 And and and actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -2532,7 +2532,7 @@ No,
 You know what I think he wanted at that time. He wanted answers. You know, he he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his on his investigation, he just wanted to close close out with that.
 
 [02:45:55] Art Bell:  
-So at this point, he was beginning to break with Phil Klass and saying, " Come on, folks, there's more to this than than you're saying."
+So at this point, he was beginning to break with Phil Klass and saying, "Come on, folks, there's more to this than than you're saying."
 
 [02:46:02] Mike Rogers:  
 Yes, and it did create a rift between him and Phil. But you know, Jerry Black is still skeptical about Gulf Breeze and even Roswell and almost every major case there is, except this one.
@@ -2591,7 +2591,7 @@ Put it more in perspective, there's actually a 200 point spread, especially on t
 Mine was .964 and .961. Mike's was .99, and Allen's was .993. You know, these are up near the absolute theoretical maximums that you can have.
 
 [02:51:58] Art Bell:  
-So he then wrote a letter saying, " Look, these guys are telling the truth."
+So he then wrote a letter saying, "Look, these guys are telling the truth."
 
 [02:52:04] Travis Walton:  
 Yes, he appeared on television saying that.
@@ -2681,7 +2681,7 @@ Too dangerous.
 Well, there was a there was a post hypnotic suggestion or a block or you know some of the people present thought it might be my own fears, but for whatever reason I felt that I would die if if regression continued any deeper. So you know they they backed off on that.
 
 [02:56:08] Art Bell:  
-Commonly known as a block. In other words, the fellow who was doing it, I believe according to the book, said, " This is too dangerous. Here is where we stop."
+Commonly known as a block. In other words, the fellow who was doing it, I believe according to the book, said, "This is too dangerous. Here is where we stop."
 
 [02:56:18] Travis Walton:  
 Yeah, basically, you know, that was what I was told later, and I've been reluctant to, you know, go at it, and I, you know, probably never will.
@@ -3001,7 +3001,7 @@ That's true. And that test has been reviewed by two of the top examiners in the 
 Well, with all the tests you guys have taken and passed with flying colors, not just barely passed, but with flying colors, right up at the top of the chart, I kind of agree with Steve in Santa Barbara. I think it's time that Phil Klass went and took a test.
 
 [03:19:26] Mike Rogers:  
-Well, Phil might agree to take a test. That's the way he is. He'll say, " Oh, sure, no problem." But a year later, after actually getting him to do it by someone who was actually trying to get to what he's covered up, he's never going to do that.
+Well, Phil might agree to take a test. That's the way he is. He'll say, "Oh, sure, no problem." But a year later, after actually getting him to do it by someone who was actually trying to get to what he's covered up, he's never going to do that.
 
 [03:19:41] Art Bell:  
 All right. Please ask Travis and Mike if their book is going to be available in audio. Do you have any idea?
@@ -3040,7 +3040,7 @@ Okay.
 And it was it was a pretty intense experience.
 
 [03:21:29] Art Bell:  
-Well, as you sat there watching the movie, how many times did you look up and go, " Ah, come on"?
+Well, as you sat there watching the movie, how many times did you look up and go, "Ah, come on"?
 
 [03:21:36] Travis Walton:  
 Well, you know, I finally did had an opportunity to learn about these departures prior to that, and I'd had a little time to get used to these things.
@@ -3097,7 +3097,7 @@ I'm sure. Have you two begun to figure that there is more to this whole UFO thin
 Yeah, and I think that some of these things may come out.
 
 [03:24:27] Art Bell:  
-Oh, you have reason to believe there may be sort of a a magic day when somebody say from the government comes forward and says, " Okay, we do know more than we've told. Here it is."
+Oh, you have reason to believe there may be sort of a a magic day when somebody say from the government comes forward and says, "Okay, we do know more than we've told. Here it is."
 
 [03:24:41] Travis Walton:  
 Well, we've uncovered some leads, and people are uncovering bits of pieces of evidence all the time.
