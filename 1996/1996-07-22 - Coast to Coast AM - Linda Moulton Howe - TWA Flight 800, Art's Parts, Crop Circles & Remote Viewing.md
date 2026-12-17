@@ -2258,7 +2258,7 @@ Uh-huh.
 So I'm sure you went yippee.
 
 [02:00:16] Caller 31 (John):  
-Yeah, I really did. Now about this real talk that you sell.
+Yeah, I really did. Now about this Reel-Talk that you sell.
 
 [02:00:20] Art Bell:  
 Yes.
