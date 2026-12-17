@@ -373,11 +373,8 @@ And that's why you have the numbers. Yeah. Which allows us, you know, when we co
 [00:42:28] Art Bell:  
 Every time I mention it, you smile. I do. In fact, I even sometimes chuckle just because of the reactions. The old Navy stores. Could you give us just a little hint, Richard? What you suspected about the old Navy stores that led you to do what you did?
 
-[00:42:43] Unknown Speaker 7:  
-Okay.
-
 [00:42:43] Richard C. Hoagland:  
-All it's not rocket science. It's very simple. We started out looking at data. All right, data indicating that this government was not telling us the total truth. These are the extraterrestrial artifacts, habitation, personages, entities, beings, members of the dysfunctional family, whatever you want to call them. All right. And for many years, for over a decade and a half now, we've been pursuing what I hope is a reasonable scientific study involving a lot of other people in looking at artifacts first on Mars and on the Moon, and you know, recently some work we did even before I could say that I was occupied with this full time. That is the Europa, you know, insights have now borne rather interesting and remarkable fruit. So, we're expanding our search through the solar system, and about 20 years ago we were ahead of the pack, and probably I can say with some justification we may be 20 years ahead of them still, which is very depressing because we don't have 20 years for everybody to catch up. There's a lot of practical things that this knowledge and this investigation should be turned to. Well, as part of this investigation, part of discovering that NASA has found evidence of structures on other planets, and because of the Brookings report, because of this official study that they themselves commissioned back 19. you know, I'm sorry, 37 years ago, that they haven't gotten around to to leveling with the American people and telling us the truth, we began to strongly suspect that in addition to the science, we had to open a political wing to the investigation. We had to deal with this as if, in fact, somebody was deliberately not telling us the truth. And so we've had our feelers out, and we've had sources, and we have cultivated, you know, inside people, and we've had a lot of people now at NASA who are as basically affronted by this contradiction to the charter as as we are. Provide us with data and leads and sources. We've had people in the aerospace community who have labored, you know, at no cost to do analyses to to try to corroborate what we have found. We've had independent researchers, some of whom I'm going to be mentioning by name, and their their work in the next few weeks, both on our website at Enterprise Mission as well as on your show, if you would like to hear about it, who have duplicated and verified and extended our work in terms of the artifacts. And as we have pursued this science, it has become more and more apparent that there is a parallel, hidden political agenda by some to keep the rest of us in the dark regarding these related subjects. And so, I became very interested in who's behind the plot, who's behind the conspiracy. Oh my God, I've said it. The the the c word, dreaded c word. You know why do we have the RICO statute? Because the federal government, in its infinite wisdom, foresaw several years ago that you needed a racketeering statute to basically confront a conspiracy where a whole bunch of people get together and don't tell the outside crowd what's going on and do things that are not good for the society. Well, we have found that there is a group of people who seem to be transgovernmental, transagency, transnational. They seem to owe allegiance to no one nation, but an ideology, a philosophy, which, for want of a better term, can be termed a secret society-secret cabal.
+Okay. All it's not rocket science. It's very simple. We started out looking at data. All right, data indicating that this government was not telling us the total truth. These are the extraterrestrial artifacts, habitation, personages, entities, beings, members of the dysfunctional family, whatever you want to call them. All right. And for many years, for over a decade and a half now, we've been pursuing what I hope is a reasonable scientific study involving a lot of other people in looking at artifacts first on Mars and on the Moon, and you know, recently some work we did even before I could say that I was occupied with this full time. That is the Europa, you know, insights have now borne rather interesting and remarkable fruit. So, we're expanding our search through the solar system, and about 20 years ago we were ahead of the pack, and probably I can say with some justification we may be 20 years ahead of them still, which is very depressing because we don't have 20 years for everybody to catch up. There's a lot of practical things that this knowledge and this investigation should be turned to. Well, as part of this investigation, part of discovering that NASA has found evidence of structures on other planets, and because of the Brookings report, because of this official study that they themselves commissioned back 19. you know, I'm sorry, 37 years ago, that they haven't gotten around to to leveling with the American people and telling us the truth, we began to strongly suspect that in addition to the science, we had to open a political wing to the investigation. We had to deal with this as if, in fact, somebody was deliberately not telling us the truth. And so we've had our feelers out, and we've had sources, and we have cultivated, you know, inside people, and we've had a lot of people now at NASA who are as basically affronted by this contradiction to the charter as as we are. Provide us with data and leads and sources. We've had people in the aerospace community who have labored, you know, at no cost to do analyses to to try to corroborate what we have found. We've had independent researchers, some of whom I'm going to be mentioning by name, and their their work in the next few weeks, both on our website at Enterprise Mission as well as on your show, if you would like to hear about it, who have duplicated and verified and extended our work in terms of the artifacts. And as we have pursued this science, it has become more and more apparent that there is a parallel, hidden political agenda by some to keep the rest of us in the dark regarding these related subjects. And so, I became very interested in who's behind the plot, who's behind the conspiracy. Oh my God, I've said it. The the the c word, dreaded c word. You know why do we have the RICO statute? Because the federal government, in its infinite wisdom, foresaw several years ago that you needed a racketeering statute to basically confront a conspiracy where a whole bunch of people get together and don't tell the outside crowd what's going on and do things that are not good for the society. Well, we have found that there is a group of people who seem to be transgovernmental, transagency, transnational. They seem to owe allegiance to no one nation, but an ideology, a philosophy, which, for want of a better term, can be termed a secret society-secret cabal.
 
 [00:46:41] Richard C. Hoagland:  
 Cabal makes it-it almost sounds too formal. All right, this is-and people tend to put labels on things, and it's so easy to haul up your latest hate group and say, "Okay, they're responsible." In fact, it's not that simple. There's an awful lot of gamesmanship. There's an awful lot of deception. There's an awful lot of-you know-leading with your left when you're doing something over on the right. But somebody, for whatever reason, has made a concerted effort to keep us from knowing that the human race has a much more extraordinary history than most of the textbooks talk about, and as the space program developed, they made darn sure that the data that came back to Earth first was filtered through key eyes and hands. And what the American people, and the political people, and the so-called people in responsible positions at NASA and others got was sanitized information. Because it's now very obvious that 99.9 percent of the space agency doesn't know what's out there.
@@ -442,7 +439,7 @@ I did.
 [01:00:01] Richard C. Hoagland:  
 When when you know Doe was Bo and T was Peeble, right? Right. You know these people had a consistent philosophical position and some considered perspective in exactly how they were going to transcend their fellow human relationships, and it had to do with a physical. I repeat, a physical transition, a la a spacecraft. All right, and nothing in their literature, nothing in the twenty years that I've been able to find, nothing in the dialogues or reportage or personal statements and recollections of the various former members, like Dick Josselyn, who was on Larry King a couple of times, right? Contradict that. Everyone, to a person who was a former member, has expressed surprise that these people committed suicide, and no one has picked up on it. No one in authority has said, "Hey, wait a minute, maybe there's a problem here." You know, because they're kooks. Because we've written them off as less, not more than human, less than human, because they have a different belief system. And you know, I'm working from the advantage of having who called me early on as this thing was unfolding, unfolding, and who frankly told me that they had been approached 20 some years ago by Doe, who was calling himself Bo at that time, Applegate. And the reason this individual did not get involved is because these two people, Bo and Peep, were government agents.
 
-[01:01:53] Unknown Speaker 8:  
+[01:01:53] Unknown Speaker 7:  
 Really?
 
 [01:01:54] Richard C. Hoagland:  
@@ -493,7 +490,7 @@ Be careful what you say. I don't care.
 [01:05:26] Art Bell:  
 The
 
-[01:05:26] Unknown Speaker 9:  
+[01:05:26] Unknown Speaker 8:  
 Truth is
 
 [01:05:26] Richard C. Hoagland:  
@@ -607,7 +604,7 @@ It's a possible hypothesis. I'm not saying that's what happened. I'm saying that
 [01:15:13] Art Bell:  
 And and you believe on purpose, Richard. Hold tight. We're at the top of the hour. Rest. We will be back. My guest is Richard C. Hoagland. This is CBC.
 
-[01:15:30] Unknown Speaker 10:  
+[01:15:30] Unknown Speaker 9:  
 Hi, this is Joe Garri. Call free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033.
 
 [01:15:49] Ross Mitchell:  
@@ -625,7 +622,7 @@ Let me ask a question. Yeah, sure. Where does
 [01:18:29] Richard C. Hoagland:  
 It mention suicide?
 
-[01:18:31] Unknown Speaker 11:  
+[01:18:31] Unknown Speaker 10:  
 Nowhere.
 
 [01:18:32] Art Bell:  
@@ -763,7 +760,7 @@ Was it? That's my point, Art. That's the contradiction. When you pack your bags 
 [01:25:46] Art Bell:  
 Your point is well taken. Your point is well taken. Let's move on, if we can now. Leave this alone, and for a second, talk about this new video. And I would presume, maybe I shouldn't, that the new material is now up on the website.
 
-[01:26:04] Unknown Speaker 12:  
+[01:26:04] Unknown Speaker 11:  
 No,
 
 [01:26:04] Richard C. Hoagland:  
@@ -832,7 +829,7 @@ That's right. But although extensive analyses by myself, Dr. Mark Carlotto, and 
 [01:31:10] Art Bell:  
 Right.
 
-[01:31:10] Unknown Speaker 13:  
+[01:31:10] Unknown Speaker 12:  
 Okay.
 
 [01:31:11] Richard C. Hoagland:  
@@ -928,7 +925,7 @@ Why? Because I have. You didn't yet. You didn't yet. Are you now using that?
 [01:34:45] Richard C. Hoagland:  
 I'm now using it. I'll tell you why. I have had in the last 48 hours what I consider to be some expert experts reviewing this video. Yes. I've sent it to them. They are veterans of the aerospace community.
 
-[01:35:01] Unknown Speaker 14:  
+[01:35:01] Unknown Speaker 13:  
 Yes.
 
 [01:35:02] Richard C. Hoagland:  
@@ -964,7 +961,7 @@ I agree.
 [01:38:26] Richard C. Hoagland:  
 It's an order of magnitude or more beyond what we had with SDS 48. And let me start with what we can absolutely say in terms of the video. All
 
-[01:38:35] Unknown Speaker 15:  
+[01:38:35] Unknown Speaker 14:  
 Right.
 
 [01:38:36] Richard C. Hoagland:  
@@ -988,13 +985,13 @@ So we're not dealing with tumbling
 [01:39:55] Richard C. Hoagland:  
 Urine. Well, my point is that objects in space, not under intelligent or self-control, move move in straight lines, and they tumble and they blink at a constant rate. In one part of this video, the camera operator, who was presumably at Houston, right, is really intrigued with this thing which flew into the field of view, station kept for a while, then left at five miles per second without getting dimmer. That's one really neat trick. How's a little tiny ice particle, smaller than your fingernail, get obviously ten, twenty, thirty, forty, fifty miles away from the shuttle, and stay the same brightness. There's a little thing called the one over r squared law, the inverse square law. If I am shining by reflected sunlight, and I start out at a certain distance from you, and then I move back to twice that distance, the laws of physics say that I will apparently become one quarter as bright. I will be dimmed by a factor of four, two squared divided into one. Of course,
 
-[01:41:03] Unknown Speaker 16:  
+[01:41:03] Unknown Speaker 15:  
 Yes.
 
 [01:41:04] Richard C. Hoagland:  
 Three times farther away, I'm one ninth as bright. Five times, one twenty-fifth is bright, and so on. When these objects move away, they maintain constant brightness, even though it's demonstrable, because they're moving with the ground speed of the clouds below the shuttle, that they're getting five miles further away each second. So we're seeing several laws of physics just casually, rather frivolously violated by what these things are doing. And the most interesting and the most hilarious, and that's why I'm really smiling about this, is when the camera operator on the ground, through the Teeter satellite remote control, sends up the signals to frantically zoom in on one set of objects, kind of cavorting at the edge of the atmosphere above the airglow. You can see before he starts the zoom that this object is blinking at a certain rate. You can time it: blink, blink, blink, blink. zooms in, the blink rate suddenly goes blink, blink, blink, blink, blink, blink, blink, blink.
 
-[01:42:07] Unknown Speaker 17:  
+[01:42:07] Unknown Speaker 16:  
 Right.
 
 [01:42:08] Richard C. Hoagland:  
@@ -1175,10 +1172,7 @@ Well, we could go on forever. At the same time, politics has become irrelevant. 
 Irrelevant.
 
 [01:52:47] Art Bell:  
-That's
-
-[01:52:47] Unknown Speaker 18:  
-Right.
+That's right.
 
 [01:52:48] Richard C. Hoagland:  
 And only CNN and C-SPAN seem to care anymore. The American people are light years beyond it. They don't give a damn where you know what's his name borrowed his money from. Yeah,
@@ -1210,7 +1204,7 @@ Happen.
 [01:53:34] Art Bell:  
 Okay, hold tight. We'll pick this up after the top of the hour. All right. Let me quickly mention, and then we will hear from Richard after the top of the hour about his book. I do have a book. It's called The Quickening, and the the first edition is nearly sold out. If you order now, you will get an autographed first edition copy. Within the next few days, it's going to be sold out. I've never seen. I guess publisher said it. He's never seen anything like it in his whole life. So if you want an autographed copy of the quickening, call one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one.
 
-[01:54:22] Unknown Speaker 19:  
+[01:54:22] Unknown Speaker 17:  
 Right now. We'll be right
 
 [01:54:49] Ross Mitchell:  
@@ -1222,7 +1216,7 @@ Network. It is good morning. My guest is Richard C. Hoagland, Angstrom Science A
 [01:55:44] Richard C. Hoagland:  
 Do you have, Richard? I've lost track. We have been publishing on this for the last fifteen years, and it includes, you know, the books and the monographs and the various videos at NASA and the UN and Ohio State and other places. And we've assembled them all in our own website ship stores,
 
-[01:56:03] Unknown Speaker 8:  
+[01:56:03] Unknown Speaker 7:  
 Sure,
 
 [01:56:04] Richard C. Hoagland:  
@@ -1258,7 +1252,7 @@ Richard. Let's try this approach. If you're new to Richard C. Hoagland and all t
 [01:57:45] Richard C. Hoagland:  
 If you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start? Nineteen eighty-three, which has now gone through four editions. We recently revised it just at the end of last year, January, and it's now in its fourth edition.
 
-[01:58:03] Unknown Speaker 8:  
+[01:58:03] Unknown Speaker 7:  
 Okay.
 
 [01:58:04] Richard C. Hoagland:  
@@ -1378,7 +1372,7 @@ Who
 [02:07:22] Richard C. Hoagland:  
 Knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down. I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was
 
-[02:07:53] Unknown Speaker 20:  
+[02:07:53] Unknown Speaker 18:  
 Going to hit. Okay. All right.
 
 [02:07:54] Art Bell:  
@@ -1438,13 +1432,13 @@ All right,
 [02:13:21] Richard C. Hoagland:  
 Because it's the key to our past.
 
-[02:13:22] Unknown Speaker 21:  
+[02:13:22] Unknown Speaker 19:  
 All
 
 [02:13:23] Art Bell:  
 Right, hold it right there. To get Richard's materials or to get my book, The Quickening, Richard has has a whole bunch of materials. Monuments of Mars would be a good place to start. In my book, The Quickening. You can call now. One eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. Hail Bob, just ahead.
 
-[02:13:53] Unknown Speaker 8:  
+[02:13:53] Unknown Speaker 7:  
 Parents.
 
 [02:14:15] Ross Mitchell:  
@@ -1474,7 +1468,7 @@ What does that mean for
 [02:17:37] Richard C. Hoagland:  
 Us?
 
-[02:17:37] Unknown Speaker 22:  
+[02:17:37] Unknown Speaker 20:  
 Well,
 
 [02:17:37] Art Bell:  
@@ -1615,7 +1609,7 @@ Where on the one side of the line things were going along, and then suddenly the
 [02:25:58] Art Bell:  
 Right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens, blown up, blown up. All
 
-[02:26:07] Unknown Speaker 23:  
+[02:26:07] Unknown Speaker 21:  
 Right, blown
 
 [02:26:07] Richard C. Hoagland:  
@@ -1666,11 +1660,8 @@ Small physics, of course. Why do you think it's so important that we reconnect w
 [02:31:45] Art Bell:  
 Well, you misinterpret what I say. I'm not saying everything's going to hell in a handbasket. I'm saying that events of all natures are moving faster. You'll discern that if you get to read my book.
 
-[02:31:58] Unknown Speaker 24:  
-Well,
-
 [02:31:58] Richard C. Hoagland:  
-If someone were to send me an autographed copy, I might consider.
+Well, if someone were to send me an autographed copy, I might consider.
 
 [02:32:01] Art Bell:  
 I will send you an autographed copy, but no events in all categories of life, Richard, are getting faster at truly an exponential Now that includes some good things. It's not all bad. I'm just saying we're moving toward you call it a node point or whatever. I call it some sort of event. It may be spiritual. I don't even rule that out. I mean, I look. Let me
@@ -1741,7 +1732,7 @@ If that's true, what else might also be a blind
 [02:34:40] Art Bell:  
 Alley? All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call one eight hundred eight six four seven nine nine one. I'm Art Bell, and this is CBC.
 
-[02:34:59] Unknown Speaker 25:  
+[02:34:59] Unknown Speaker 22:  
 Five
 
 [02:35:11] Art Bell:  
@@ -1783,7 +1774,7 @@ This reminds me of that old joke about from my grandmother during during the Dep
 [02:38:41] Art Bell:  
 To, you know, pass them.
 
-[02:38:43] Unknown Speaker 26:  
+[02:38:43] Unknown Speaker 23:  
 Decline,
 
 [02:38:43] Richard C. Hoagland:  
@@ -1804,13 +1795,13 @@ Well, but I mean, he says this in absolutely, you know, straight face sincerity.
 [02:40:05] Art Bell:  
 That is dangerous.
 
-[02:40:07] Unknown Speaker 27:  
+[02:40:07] Unknown Speaker 24:  
 Yes.
 
 [02:40:07] Richard C. Hoagland:  
 When he properly acknowledged our priority in terms of the Europa material, I have it on excellent authority because a friend of mine was there. That when he got into the elevator and was going down to leave that that morning in his car, he made the comment to this crowded elevator that a lot of of other things that had been revealed to him on this subject matter appeared to be coming true. So it looks like there has been a learning curve and a learning process that that at you know underway even in Washington at major media levels. My my my point of all this art was you cannot listen to people based only on who you think they are. You have to listen to the words. You have to listen to the logic. You have to actually follow the evidence, follow the reasoning, follow the paper trail. And if it's internally consistent and it's testable, and you can go out and verify pieces of it, even if you can't verify all of it, Then you should look further. If you can't verify it, if none of it makes sense, then turn the dial. Nobody has to listen to me.
 
-[02:41:22] Unknown Speaker 28:  
+[02:41:22] Unknown Speaker 25:  
 All right?
 
 [02:41:24] Art Bell:  
@@ -1936,7 +1927,7 @@ Well, actually, I have new data. There's another data
 [02:51:06] Art Bell:  
 Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. From the High Desert, this is CBC, the talk station, AM fifteen hundred
 
-[02:52:12] Unknown Speaker 29:  
+[02:52:12] Unknown Speaker 26:  
 KSTP.
 
 [02:52:29] Ross Mitchell:  
@@ -1951,7 +1942,7 @@ Bell.
 [02:53:12] Art Bell:  
 Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment,
 
-[02:53:31] Unknown Speaker 30:  
+[02:53:31] Unknown Speaker 27:  
 Or maybe not.
 
 [02:53:32] Art Bell:  
@@ -2125,7 +2116,7 @@ Yeah. How can that be possible?
 [03:05:07] Richard C. Hoagland:  
 Well, it may be that this so-called planet-wide ocean or satellite-wide ocean that we've been talking about, that I was talking about, may not be not be on it. Why? There may actually be pieces of solid stuff sticking up, i.e., continents. In which case, we have an even more eerie analog to Earth in terms of Europa, and that portends a whole other discussion, which we have no time to get into tonight.
 
-[03:05:30] Unknown Speaker 8:  
+[03:05:30] Unknown Speaker 7:  
 Sure.
 
 [03:05:32] Richard C. Hoagland:  
@@ -2250,7 +2241,7 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here. That has the Navy store here.
 
-[03:08:18] Unknown Speaker 31:  
+[03:08:18] Unknown Speaker 28:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2274,7 +2265,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 31:  
+[03:10:52] Unknown Speaker 28:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  
