@@ -5,7 +5,7 @@
 **Topics:** Alien Abductions, Souls and Spirits, Life After Death  
 
 [00:00:00] Art Bell:  
-[Welcome to Dreamland, a program dedicated to an examination of areas] in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 Good evening, everybody. It's Sunday evening. Welcome to another Dreamland. I'm Art Bell, and there's a bunch of news to catch you up on, and a couple of programming notes, and we'll launch as usual with Linda Moulton Howe this evening, parked in Denver, Colorado.
 
