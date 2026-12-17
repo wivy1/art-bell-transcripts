@@ -4,7 +4,7 @@
 **Guest:** Bruce Goldberg  
 **Topics:** Conscious Dying, Past-Life Regression  
 
-[00:00:18] Art Bell:  
+[00:00:18] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
 [00:00:39] Art Bell:  
