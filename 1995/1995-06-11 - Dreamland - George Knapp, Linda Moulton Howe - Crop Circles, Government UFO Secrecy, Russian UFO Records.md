@@ -765,7 +765,7 @@ Well, this is before. This was when they still said they didn't even exist at To
 Well, that's, that's probably it. Could be it.
 
 [01:04:52] Caller 4 (Ed):  
-Could be. You know, I I was observing them when they didn't exist, but but but I was just wondering where Area 51 was.
+Could be. You know, I I was observing them when they didn't exist, but I was just wondering where Area 51 was.
 
 [01:04:59] George Knapp:  
 It's on the other side of the of the test site range. It's east east of Tonopah.
