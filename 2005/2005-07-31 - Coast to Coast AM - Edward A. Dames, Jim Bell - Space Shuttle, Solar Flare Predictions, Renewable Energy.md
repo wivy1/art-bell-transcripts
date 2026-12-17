@@ -27,7 +27,7 @@ He would appear on every single list of the loved, most loved, and most hated gu
 Thank you, Art. It's a pleasure to be back.
 
 [00:10:45] Art Bell:  
-I'm curious, for my own curiosity, Ed. I did place a call to you. You recall, and you said no, you know, no. And then I found from my producer you apparently changed your mind and decided you did want some airtime tonight for, I guess, to sort of update people because of this confluence of events.
+I'm curious, for my own curiosity, Ed. I did place a call to you. You recall, and you said no, you know, no. And then I found from my producer you apparently had changed your mind and decided you did want some airtime tonight for, I guess, to sort of update people because of this confluence of events.
 
 [00:11:04] Edward A. Dames:  
 Correct. I wanted to make a statement based on some follow-up remote viewing that I did, and that's why I'm here.
@@ -120,7 +120,7 @@ They had to actually rearchitecture them.
 So you can depend on it, Ed. A lot of my friends have been calling me, and they're concerned about this. I mean, really concerned. Concerned as in getting ready to get in a car and get out of Dodge. Concerned.
 
 [00:17:07] Edward A. Dames:  
-I think we have two years max. Is my call, and that's not as remote view as a gut feeling that this thing will start slowly. That will have a series of hot flares and strong flares.
+I think we have two years max. Is my call, and that's not as a remote viewer, as a gut feeling that this thing will start slowly. That will have a series of hot flares and strong flares.
 
 [00:17:17] Art Bell:  
 Okay, well that's interesting. I was ready for doomsday here. Now you're saying maybe a couple of years. In other words, the worst unfolds over a two year period.
@@ -734,7 +734,7 @@ It is impressive, but I mean that's probably gone up because of the cost of ener
 Yeah, it's a good point. I, you see, I didn't think there was anything really profitable there yet in alternative energy, and you're telling me, oh, yeah, there is.
 
 [00:56:23] Jim Bell:  
-Yeah, and it's kind of like you know, you can do something stupidly, or you can do it intelligently. Right. And basically, what I said, well, what does everybody have in common in you know, in the city or in the region, at least in the county? And well, one way or another, they all pay utility bills. They all go to the you know, gasoline gas station and buy gas, right? You know, and all this. And when we do that in our region right now, all the money leaves the region. I mean, we import 90% of our energy, so we're extra vulnerable.
+Yeah, and it's kind of like you know, you can do something stupidly, or you can do it intelligently. Right. And basically, what I said, I said, well, what does everybody have in common in you know, in the city or in the region, at least in the county? And well, one way or another, they all pay utility bills. They all go to the you know, gasoline gas station and buy gas, right? You know, and all this. And when we do that in our region right now, all the money leaves the region. I mean, we import 90% of our energy, so we're extra vulnerable.
 
 [00:56:51] Art Bell:  
 That's an awfully good point. If you if your dollars are staying there in the community, that means a lot, doesn't it?
@@ -773,7 +773,7 @@ In your area alone?
 Well, San Diego County is 3 million people.
 
 [00:57:43] Art Bell:  
-Man, that's a lot of money, Jim. I have no illusions about energy in any way at all. I've taken a number of steps myself, as many of you know. I have enough solar power and wind power here to power my house. I have batteries, inverters. You know, I went the whole megillah, and I know, and I can tell you that when I did it now several years ago, and so the situation might have changed, and we'll ask Jim about that. But when I did it was so expensive that I really wouldn't see the return in my lifetime. So obviously, I did it for other reasons. I wanted uninterrupted power. I wanted pure power. I wanted. There were there are a lot of reasons that I did it, not all of which are necessarily green. They're just things that I wanted, and I wanted to be able to see if I could do it. Frankly, and but it costs far too much money, and I'll be dead and gone by the time the payoff occurs. And that's just fact, or was a fact when I did it. Now, Jim, you should know that as I do the program, and people are listening to you, and they listen, believe me, to every word you and I say. I get computer messages from the audience. The audience can be cruel. Jim, Don in Tallahassee is a little cruel. He says, "Look, how can your guest say he's an expert in the field and yet not be specific on anything? He can say that so and so company saved X number of dollars or percent of money or something, but he can't give any specifics. I also cannot find any company named Energy Services Company."
+Man, that's a lot of money, Jim. I have no illusions about energy in any way at all. I've taken a number of steps myself, as many of you know. I have enough solar power and wind power here to power my house. I have batteries, inverters. You know, I went the whole megillah, and I know, and I can tell you that when I did it now several years ago, and so the situation might have changed, and we'll ask Jim about that. But when I did it, it was so expensive that I really wouldn't see the return in my lifetime. So obviously, I did it for other reasons. I wanted uninterrupted power. I wanted pure power. I wanted. There were there are a lot of reasons that I did it, not all of which are necessarily green. They're just things that I wanted, and I wanted to be able to see if I could do it. Frankly, and but it costs far too much money, and I'll be dead and gone by the time the payoff occurs. And that's just fact, or was a fact when I did it. Now, Jim, you should know that as I do the program, and people are listening to you, and they listen, believe me, to every word you and I say. I get computer messages from the audience. The audience can be cruel. Jim, Don in Tallahassee is a little cruel. He says, "Look, how can your guest say he's an expert in the field and yet not be specific on anything? He can say that so and so company saved X number of dollars or percent of money or something, but he can't give any specifics. I also cannot find any company named Energy Services Company."
 
 [00:59:33] Jim Bell:  
 It's a class of companies.
@@ -842,7 +842,7 @@ Yeah.
 And where did San Diego Gas and Electric make that statement in the newspaper or what?
 
 [01:01:14] Jim Bell:  
-I believe it was in the newspaper because it's been a big deal and it's actually been one of the first because I've been somewhat involved in politics here and one of the frustrating things is they had this building showing this wonderful return, and I was going asking the mayor why aren't you know doing all the buildings? I mean, this is a positive cash flow deal.
+I believe it was in the newspaper because it's been a big deal and it's actually been one of the frustrating things, because I've been somewhat involved in politics here and one of the frustrating things is they had this building showing this wonderful return, and I was going asking the mayor why aren't you know doing all the buildings? I mean, this is a positive cash flow deal.
 
 [01:01:32] Art Bell:  
 And the answer to that was?
@@ -1022,7 +1022,7 @@ Yeah.
 There is that.
 
 [01:08:16] Jim Bell:  
-Yeah, but you know, if you do with a little attention, like you know, I mean, this is what I do professionally. Is an I'm an ecological designer. So I, when I get my paid job, when I have one, is basically helping people do whatever they're trying to do in ways that are as non-polluting, non-toxic, non-you know-even designing buildings so that when they wear out, they're going to be relatively easy to recycle.
+Yeah, but you know, if you do it with a little attention, like you know, I mean, this is what I do professionally. Is an I'm an ecological designer. So I, when I get my paid job, when I have one, is basically helping people do whatever they're trying to do in ways that are as non-polluting, non-toxic, non-you know-even designing buildings so that when they wear out, they're going to be relatively easy to recycle.
 
 [01:08:41] Art Bell:  
 Do you understand the implications of giving away a free book, Jim?
@@ -1121,7 +1121,7 @@ This is coming from your heart.
 Yeah, and like I, you know, I, you know, like if some - somebody would maybe look at my life and say, well, I don't think I would, you know, like to live there, but I do like to live where I live, and it's actually comfortable. I have good friends, and we're doing. I think we're doing some important things, and I have a lot of fun. And -
 
 [01:11:51] Art Bell:  
-You wouldn't go as far to say you live a sort of a commune type life, right?
+You wouldn't go as far as to say you live a sort of a commune type life, right?
 
 [01:11:58] Jim Bell:  
 Not really anything formal at all.
@@ -1211,7 +1211,7 @@ Well -
 But -
 
 [01:14:29] Art Bell:  
-But I mean you know we're going to inevitably be talking about politics, Jim, whether it's at your local San Diego level or at the national level and that's a political decision to begin ending subsidies would encourage people to put in solar power.
+But I mean you know we're going to inevitably be talking about politics, Jim, whether it's at your local San Diego level or at the national level and that's a political decision to begin ending subsidies that would encourage people to put in solar power.
 
 [01:14:44] Jim Bell:  
 Well with my plan you don't really need subsidies.
@@ -1466,7 +1466,7 @@ Yeah.
 So -
 
 [01:26:42] Jim Bell:  
-It's this. You know, this gets into the whole issue of does our economy even create wealth? Does it increase the material energy wealth of our planet? And the answer is no. I mean, even if it's because it's all dependent on these fossil fuels and non you know basically not a non renewable world. And all you have to do is go to a landfill and, you know, and you know, watch what's happening there for five minutes.
+It's this. You know, this gets into the whole issue of does our economy even create wealth? Does it increase the material and energy wealth of our planet? And the answer is no. I mean, even if it's because it's all dependent on these fossil fuels and non you know basically not a non renewable world. And all you have to do is go to a landfill and, you know, and you know, watch what's happening there for five minutes.
 
 [01:27:03] Art Bell:  
 Well, I guess what I'm getting at is there's a lot of people making a lot of money on these fossil fuels. There are entire industries and lives and careers based on these fossil fuels and the whole infrastructure that delivers them and lets us burn them. And that's not going to be given up easily, Jim.
@@ -1661,7 +1661,7 @@ Good morning, everybody. We'll check into the details for you as they become ava
 Good morning.
 
 [01:36:07] Art Bell:  
-Hi. Do you have a question for my guest, sir?
+Hi. Do you have a quick question for my guest, sir?
 
 [01:36:10] Caller 3:  
 Yeah, he had mentioned energy service companies. Actually, the way they seem to work down in the southeast part of the country, and I actually just got back from China working on it. Also, it's called performance contracts.
@@ -2333,7 +2333,7 @@ With solar panels, and even in a way a longer warranty for double glazed windows
 You actually had a question for some reason here about UFOs and space visitors and that kind of thing. How did you manage to throw it, or did you just toss that in here so you'd have some sort of relevant question for some of this audience?
 
 [02:19:20] Jim Bell:  
-Well, it was kind of funny thing because I think the last time I heard you had you have never seen a flying saucer yourself.
+Well, it was kind of a funny thing because I think the last time I heard you had you have never seen a flying saucer yourself.
 
 [02:19:26] Art Bell:  
 That's wrong.
