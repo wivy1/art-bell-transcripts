@@ -1167,7 +1167,7 @@ I've been reading about penguins that are retreating in the Antarctic because it
 Yeah.
 
 [02:03:56] Art Bell:  
-Tonight here in the U.S., Graham, they're running a story about a ice chunk two times the size of Manhattan that just broke off from Antarctica.
+Tonight here in the U.S., Graham, they're running a story about an ice chunk two times the size of Manhattan that just broke off from Antarctica.
 
 [02:04:08] Graham Hancock:  
 Yeah.
@@ -1322,7 +1322,7 @@ Yeah, it was a natural linear progression, and also partly an attempt to listen 
 What is it like to see it for yourself?
 
 [02:20:40] Graham Hancock:  
-Wonderful, wonderful. I've had I have had the most amazing experiences underwater in the last four years. To see, for example, an enormous megalithic stone circle, a hundred and feet underwater, still intact, off the coast of Japan, in beautiful water, which is so limpid and blue that you can see for three, four hundred feet underwater, is just incredible. And to drop down through this onto this the most amazing structure-it's a huge stone circle. The central upright is fourteen feet high. It's surrounded by uprights in a circle around it. There's a central pathway. It's the most amazing thing to see something like that at that depth is surreal.
+Wonderful, wonderful. I've had I have had the most amazing experiences underwater in the last four years. To see, for example, an enormous megalithic stone circle, a hundred feet underwater, still intact, off the coast of Japan, in beautiful water, which is so limpid and blue that you can see for three, four hundred feet underwater, is just incredible. And to drop down through this onto this the most amazing structure-it's a huge stone circle. The central upright is fourteen feet high. It's surrounded by uprights in a circle around it. There's a central pathway. It's the most amazing thing to see something like that at that depth is surreal.
 
 [02:21:22] Art Bell:  
 Well, I can only then ask you about your own personal experience. Is there any way in your mind, after seeing it, that you can say to yourself that this is not, or is there any way you can imagine in your mind this is all sort of a natural one hundred monkeys?
