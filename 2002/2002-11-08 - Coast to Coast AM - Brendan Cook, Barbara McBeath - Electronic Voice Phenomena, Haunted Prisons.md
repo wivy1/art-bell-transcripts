@@ -185,7 +185,7 @@ Okay, let me first back you up a little bit.
 Yeah.
 
 [00:25:28] Art Bell:  
-Did you say you were sitting in the yard, contemplating your grandmother's passing.
+Did you say you were sitting in the yard, contemplating your grandmother's passing?
 
 [00:25:32] Caller 4 (Margaret):  
 Well, I was.
@@ -635,7 +635,7 @@ That's interesting. That's very interesting. Okay, all right. The second one.
 All right, this one it was recorded in a train station, a very old Union Pacific train station, and it's now a train museum. And on this clip, Barbara recorded this, and you're going to hear the night security guard or maintenance worker say, "I know it was a kid because I hear the kid," and he's speaking in a very strong Spanish accent. And right after that, you hear a child say, "Come to Papa."
 
 [00:56:55] Art Bell:  
-Now. Now the person. Let's go over this again. The person saying, "I know it was kid because I hear the kid." Who is that?
+Now. Now the person. Let's go over this again. The person saying, "I know it was a kid because I hear the kid." Who is that?
 
 [00:57:04] Brendan Cook:  
 This is the night maintenance worker there.
@@ -644,19 +644,19 @@ This is the night maintenance worker there.
 Okay, so he was there and alive, right?
 
 [00:57:09] Brendan Cook:  
-Yes, he was there. We're actually speaking with. However, the second voice we hear, "Come to Papa," is a child's voice, and it sounds absolutely nothing like this man that's speaking right before him.
+Yes, he was there. We're actually speaking with him. However, the second voice we hear, "Come to Papa," is a child's voice, and it sounds absolutely nothing like this man that's speaking right before him.
 
 [00:57:20] Art Bell:  
 Here we go.
 
-[00:57:20] EVP recording:  
-I know it's kid because I hear the kid. You know.
+[00:57:20] Night Maintenance Worker (recording):  
+I know it was a kid because I hear the kid. You know.
 
 [00:57:32] Art Bell:  
 The child's voice. God, the children, the children-they really get me. Let's listen one more time. That child's voice is very distinct.
 
-[00:57:41] EVP recording:  
-I know it's kid because I hear the kid. You know.
+[00:57:41] Night Maintenance Worker (recording):  
+I know it was a kid because I hear the kid. You know.
 
 [00:57:50] Art Bell:  
 There's no way anybody in that room said anything that could have remotely been that, right?
@@ -770,13 +770,13 @@ Well, we know you love it, so that's why we put that one on there for you. It's 
 When I say I don't like number four, it scares the hell out of me, and some of the others here scare the hell out of me. That's what I mean by I don't like it. So like it, yeah, it's scary, but it is it's really scary. So I don't know how much I like it.
 
 [01:06:19] Brendan Cook:  
-Well, in this clip, you're going to hear GIS member Roger say it's just a great picture. I'll have to show you guys. And right after he says that, you hear what sounds like an older lady say, "I'm completely dead." And it's almost like a self-realization, like us being there. She just realized, "Oh, I'm dead all the way. There's no halfway point here. I'm really completely dead."
+Well, in this clip, you're going to hear GIS member Roger say, "It's just a great picture. I'll have to show you guys." And right after he says that, you hear what sounds like an older lady say, "I'm completely dead." And it's almost like a self-realization, like us being there. She just realized, "Oh, I'm dead."
 
 [01:06:43] Art Bell:  
-Here we go.
+All the way. There's no halfway point here. I'm really completely dead. Here we go.
 
 [01:06:44] Roger (recording):  
-It's First off, to show you guys,
+It's just a great picture. I'll have to show you guys.
 
 [01:06:47] EVP recording:  
 I'm completely dead. I'm completely dead. I'm completely dead.
@@ -784,11 +784,14 @@ I'm completely dead. I'm completely dead. I'm completely dead.
 [01:07:04] Art Bell:  
 That's what's being said there. Does that sound like an old woman's voice? Listen again.
 
-[01:07:09] EVP recording:  
-It's just great. First off, to show you guys, I'm completely dead. I'm completely dead. I'm completely dead. Okay.
+[01:07:09] Roger (recording):  
+It's just a great picture. I'll have to show you guys.
+
+[01:07:12] EVP recording:  
+I'm completely dead. I'm completely dead. I'm completely dead.
 
 [01:07:25] Art Bell:  
-You could hear. You could hear in the repeats that you did for us that you ran the gain up a little bit,
+Okay. You could hear. You could hear in the repeats that you did for us that you ran the gain up a little bit,
 
 [01:07:31] Brendan Cook:  
 Yes,
@@ -980,7 +983,7 @@ If anything physical happens, that's a plus.
 All right, here it is.
 
 [01:15:52] Jenny (recording):  
-This is where over here, Sir Roger, grab.
+This is where, over here, where Roger got grabbed.
 
 [01:15:54] Art Bell:  
 Oh yeah. Oh yeah. Oh yeah. That's a child, big time, and the child-that's a very young child-and the child is saying, "Oh God," is saying, "Help me find my dad." Ay, ay, ay.
@@ -992,7 +995,7 @@ I need to stress. I mean, I'm sure you know I have before, but how the emotions 
 A man in the first show said, "All the voices that seem to get through are so emotive." They're so emotive. That's the right word. I mean, they're just full of emotion, and they're just pouring. Emotion is just pouring out of them. And if you listen carefully to that young girl's voice, there's emotion just pouring out of it. Listen.
 
 [01:16:55] Jenny (recording):  
-This is for over here. Hey, Roger, grab.
+This is where, over here, where Roger got grabbed.
 
 [01:17:14] Art Bell:  
 She's almost crying. She's almost crying.
@@ -1051,8 +1054,8 @@ And you hear a male's voice say, "I appear."
 [01:20:01] Art Bell:  
 All right, listen carefully.
 
-[01:20:10] EVP recording:  
-These guys are so
+[01:20:10] Woman (recording):  
+These guys are so funny.
 
 [01:20:15] Art Bell:  
 I appear, and this was recorded near a death house, or immediately adjacent to a death chamber, an execution chamber. That would be a pretty wild place, it seems to me, to think about going to record anything. Would be a prison, and then, of course, if that prison was one that did executions, I mean that's really going the extra mile, the extra green mile.
@@ -1249,14 +1252,14 @@ This one was recorded in a private residence. A woman had called us there that h
 [01:35:17] Art Bell:  
 A child again. Sounds like a child tells her to go to bed. Okay, here we go.
 
-[01:35:22] EVP recording:  
+[01:35:22] Resident (recording):  
 The room is always cold. It is. I mean, just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
 [01:35:39] Art Bell:  
 Oh yeah. Oh my God, that's clear. That's so clear. That's a, clearly a child saying go to bed.
 
-[01:35:45] EVP recording:  
-The room is always cold. It is. I mean, just walk in here, it is cold. I don't like this room. Every time I slept in here, I
+[01:35:45] Resident (recording):  
+The room is always cold. It is. I mean, just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
 [01:36:02] Art Bell:  
 That's interesting. I really hear something else with that in two different places. In the middle of what she was saying, I really thought I could hear the same child's voice start to say, something. Yes. You also heard that?
@@ -1265,16 +1268,28 @@ That's interesting. I really hear something else with that in two different plac
 Yes.
 
 [01:36:17] Art Bell:  
-And then, while the child was saying go to bed, and it was very clear, the go to bed part was very clear. In the middle of that, I heard something else. Really? Yeah. In the middle of the go to bed, there was a sound with it. Didn't you hear that?
+And then, while the child was saying go to bed, and it was very clear, the go to bed part was very clear. In the middle of that, I heard something else.
+
+[01:36:27] Brendan Cook:  
+Really?
+
+[01:36:28] Art Bell:  
+Yeah. In the middle of the go to bed, there was a sound with it. Didn't you hear that?
 
 [01:36:34] Brendan Cook:  
 No, actually, the only thing I hear with that, aside from the child's voice, is the sound of a camera winding.
 
 [01:36:41] Art Bell:  
-Is that what it is? Yes. The sound of a camera. All right, I've got to listen again.
+Is that what it is?
 
-[01:36:45] EVP recording:  
-The room is always cold, and if I just walk in here, it is cold. I don't like this room. Every time I step in here, I have nightmares.
+[01:36:42] Brendan Cook:  
+Yes.
+
+[01:36:43] Art Bell:  
+The sound of a camera. All right, I've got to listen again.
+
+[01:36:45] Resident (recording):  
+The room is always cold, and if I just walk in here, it is cold. I don't like this room. Every time I slept in here, I had nightmares.
 
 [01:36:59] Art Bell:  
 That's what that was.
@@ -1522,14 +1537,20 @@ Yes. He had seen this little ghost child in his son's room on previous occasions
 [01:50:16] Art Bell:  
 Okay, listen everybody to this one. This is really trippy. This one really is trippy. When the child stops, considers, and says, "good," that's what I remember about it. Listen very carefully.
 
-[01:50:29] EVP recording:  
-Hey, buddy. Okay. Okay. Okay. Okay. Okay. Okay.
+[01:50:29] Funeral Director (recording):  
+Hey, buddy.
+
+[01:50:33] EVP recording:  
+Okay. Okay. Okay. Okay. Okay. Okay.
 
 [01:50:52] Art Bell:  
 Oh my God. The, you know, the earlier caller said it so emotive. Oh my God, this child obviously in between the two goods. I didn't have the second one written here. In between the two goods, obviously, is kind of considering the way a child does. You know, in that moment of a child when the child thinks about something and then repeats it. Good, good, like that. It's so clear.
 
-[01:51:25] EVP recording:  
-Hey, buddy. Okay. Okay.
+[01:51:25] Funeral Director (recording):  
+Hey, buddy.
+
+[01:51:29] EVP recording:  
+Okay. Okay.
 
 [01:51:40] Art Bell:  
 It's incredible.
@@ -1577,10 +1598,16 @@ And anyway, right when I see that, he actually comes in on the tape and says, "E
 Really? Here we go.
 
 [01:54:33] Brendan Cook (recording):  
-Is anyone here?
+Is anyone here? No way.
+
+[01:54:50] Art Bell:  
+Wow.
+
+[01:54:54] Brendan Cook (recording):  
+No way. No way.
 
 [01:55:04] Art Bell:  
-Wow. No way. No way. Wow. There's no question about it. I'm a good boy. I hear you say no way. You're responding to what you just saw.
+Wow. There's no question about it. I'm a good boy. I hear you say no way. You're responding to what you just saw.
 
 [01:55:14] Brendan Cook:  
 Yeah, I mean because I was,
@@ -1598,10 +1625,13 @@ And this child had a broken neck.
 That's really the only way I can describe it is that he had a broken neck, because that's what struck me about it was his neck did not look right.
 
 [01:55:40] Art Bell:  
-Yeah, I think we all know, you know, we've seen it like NFL. You watch NFL, and occasionally they have these horrible scenes where somebody really is horrendously hurt. I mean, a leg is turned around the wrong way, something is obviously bent and isn't going to be right, you know, for maybe forever. And you see these horrible injuries that occur on the field, and so that's what he's talking about. He said this boy looked like that. Apparently, the way he died. And again, there's a pretty long pause in the beginning. He says, "Is anyone there?" Then you've got to remember. When he says no way? When Brendan says no way, that's when he actually saw this boy with a broken neck. But before that, he actually says the spirit says I'm a good boy. You hear Brendan say no way. Then you hear the boy laugh, ha ha ha. You hear the boy laugh at the end. Listen again carefully. Does anyone hear?
+Yeah, I think we all know, you know, we've seen it like NFL. You watch NFL, and occasionally they have these horrible scenes where somebody really is horrendously hurt. I mean, a leg is turned around the wrong way, something is obviously bent and isn't going to be right, you know, for maybe forever. And you see these horrible injuries that occur on the field, and so that's what he's talking about. He said this boy looked like that. Apparently, the way he died. And again, there's a pretty long pause in the beginning. He says, "Is anyone there?" Then you've got to remember. When he says no way? When Brendan says no way, that's when he actually saw this boy with a broken neck. But before that, he actually says the spirit says I'm a good boy. You hear Brendan say no way. Then you hear the boy laugh, ha ha ha. You hear the boy laugh at the end. Listen again carefully.
 
-[01:56:50] EVP recording:  
-No way. No
+[01:56:36] Brendan Cook (recording):  
+Is anyone here?
+
+[01:56:50] Brendan Cook (recording):  
+No way. No way.
 
 [01:57:05] Art Bell:  
 That laugh, you know, that laugh. There's no way in five million years that laugh could be faked by an adult. There's no way.
@@ -1856,7 +1886,13 @@ You know, that has the sound of you don't want to mess with me to it.
 We were sitting in our car.
 
 [02:13:04] Art Bell:  
-It still has that sound to it. Yeah, it does. All right, all right. Nineteen.
+It still has that sound to it.
+
+[02:13:06] Barbara McBeath:  
+Yeah, it does.
+
+[02:13:08] Art Bell:  
+All right, all right. Nineteen.
 
 [02:13:13] Barbara McBeath:  
 This one was recorded by Jenny in the same cemetery, and we had just I just purchased a infrared night scope, a Russian night scope, and Brendan was using it, and you'll hear me say, "Come and see Brendan if it makes a difference with the infrared."
@@ -1985,7 +2021,7 @@ No, any mausoleum that that we've gone into has it's all marble, you know, and v
 That's just what it sounds like-a high ceiling marble room.
 
 [02:19:30] Jenny (recording):  
-Can you please show yourself to us? May we make a noise?
+Will you please show yourself to us? Will you make a noise?
 
 [02:19:48] Barbara McBeath:  
 Interesting, as even the EVP echoes in there.
@@ -2198,7 +2234,13 @@ I see. And you enjoy hearing from people.
 Oh yes, in fact, you know when we get an overwhelming amount of emails, and it's just almost impossible to respond to everybody. If we could afford it, we'd have to. We would. We should really hire a secretary.
 
 [02:31:04] Art Bell:  
-A secretary, huh? Then everybody would get They'd get rubber stamp replies if you did that. So just as well, this way, if you reply, at least it's from y'all. All right, first time caller line, you're on the air with the GIS. Hi.
+A secretary, huh? Then everybody would get it.
+
+[02:31:06] Barbara McBeath:  
+It's almost impossible to respond to everybody.
+
+[02:31:08] Art Bell:  
+They'd get rubber stamp replies if you did that. So just as well, this way, if you reply, at least it's from y'all. All right, first time caller line, you're on the air with the GIS. Hi.
 
 [02:31:18] Caller 8:  
 Thank you, Art.
@@ -2272,8 +2314,11 @@ Yes, it has produced reactions.
 [02:33:43] Brendan Cook:  
 Well, I mean, if you just look at the voice that we played earlier tonight, the mortician's house, where we told him to interact with the boy, and he put down his child's toy, and the child says, "I see, good, good."
 
-[02:33:58] EVP recording:  
-Hey, buddy. I see. Okay. Okay.
+[02:33:58] Funeral Director (recording):  
+Hey, buddy.
+
+[02:34:02] EVP recording:  
+I see. Okay. Okay.
 
 [02:34:08] Art Bell:  
 This is one that gets me.
@@ -2540,13 +2585,13 @@ Right. Great show.
 Right. Thank you. Take care. First time caller line. You're on the air with GIS. Hello.
 
 [02:41:05] Caller 12:  
-Hi.
+Hi. How are you?
 
 [02:41:06] Art Bell:  
-How are you? Okay, sir.
+Okay, sir.
 
 [02:41:07] Caller 12:  
-Good. I just like to ask a question. Have you guys ever wondered why there has to be physical proximity to the cemetery, or could you record these in any given area?
+Good. I'd just like to ask a question. Have you guys ever wondered why there has to be physical proximity to the cemetery, or could you record these in any given area?
 
 [02:41:17] Brendan Cook:  
 Yes, you could record these in any area.
@@ -2576,10 +2621,10 @@ There are sometimes that we do hear the voices. Very rarely do we actually hear 
 Did you ever film any orbs or anything like that?
 
 [02:42:36] Barbara McBeath:  
-Or at least we have on our website we have several videos that show. We have two apparitions on the website that we've recorded and
+Oh, yes, on our website we have several videos that show. We have two apparitions on the website that we've recorded.
 
 [02:42:48] Caller 12:  
-Do ghosts ever take any form other than like white orbs or in your experience or is that basically what it is?
+And do ghosts ever take any form other than like white orbs or in your experience or is that basically what it is?
 
 [02:42:55] Brendan Cook:  
 It's basically it's just white, but that may be just how we're looking at it because when we see them, it's through the infrared and it's obviously going to only appear in green, black, and white.
