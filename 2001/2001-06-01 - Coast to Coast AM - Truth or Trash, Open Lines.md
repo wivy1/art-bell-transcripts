@@ -3631,13 +3631,25 @@ And we said your goat that you gave us moos, and they said, "Oh, of course." We 
 And so it mooed. It learned to moo.
 
 [02:18:51] Caller 76 (Ruth):  
-It learned to moo. That's an incredible story. It's wonderful. And so we've-I've shared it with kids. I'm a counselor, and I've shared it with kids, saying, you know, you might become like the people you hang around with. You know, and very good point. Yes, and it's wonderful. Can I share quickly a dream, real quick?
+It learned to moo.
+
+[02:18:52] Art Bell:  
+That's an incredible story.
+
+[02:18:53] Caller 76 (Ruth):  
+It's wonderful. And so we've- I've shared it with kids. I'm a counselor, and I've shared it with kids, saying, you know, you might become like the people you hang around with. You know, and-
+
+[02:19:03] Art Bell:  
+Very good point.
+
+[02:19:04] Caller 76 (Ruth):  
+Yes, and it's wonderful. Can I share quickly a dream, real quick?
 
 [02:19:08] Art Bell:  
 Real quick.
 
 [02:19:09] Caller 76 (Ruth):  
-It's very short. It's an animal lover dream. I have a guide dog. I had this is my second one. My first one died. It was a horrible experience. I mean, I just incredible. And she, I had a dream, and she came to me, and she said, you know, this new dog of yours, when you get her, is not going to take my place," she said. "I'm sliding over and making room, so there'll be room for her, but room for me." And she said, "She'll never take my place, and I'll never take hers."
+It's very short. It's an animal lover dream. I have a guide dog. I had this is my second one. My first one died. It was a horrible experience. I mean, I just- it's just incredible. And she, I had a dream, and she came to me, and she said, "You know, this new dog of yours, when you get her, is not going to take my place," she said. "I'm sliding over and making room, so there'll be room for her, but room for me." And she said, "She'll never take my place, and I'll never take hers."
 
 [02:19:42] Art Bell:  
 That's great.
