@@ -1213,21 +1213,21 @@ Listening on KFI 640 AM, more stimulating talk radio.
 Boy, that's how you do it.
 
 [01:48:06] Caller 3 (Mike):  
-Okay, Mr. Thompson. Some years ago, I bought a copy of your book, Vedic Cosmology.
+Okay, Mr. Thompson. Some years ago, I bought a copy of your book, *Vedic Cosmology*.
 
-And I want to compliment you on your obvious command of the ancient sources. It appears at that time you were affiliated with the International Society for Krishna Consciousness, and I was wondering if that was still the case.
+And I want to compliment you on your obvious command of the ancient sources. It appears at that time you were affiliated with the International Society for Krishna Consciousness. And I was wondering if that was still the case.
 
 [01:48:25] Richard L. Thompson:  
 Yeah, it is.
 
 [01:48:26] Caller 3 (Mike):  
-Oh, okay. Very interesting. Okay. Have you found that you find yourself making common cause with, say, Christian creationists and those because they take because they ask similar questions about inconsistencies?
+Oh, okay. Very interesting. Okay. Have you found that you find yourself making common cause with, say, Christian creationists and those because they take- because they ask similar questions about inconsistencies?
 
 [01:48:44] Richard L. Thompson:  
 Yes, there's some common cause there.
 
 [01:48:46] Caller 3 (Mike):  
-Okay. I had the pleasure of recently attending one such, and they were pointing out things like what they call interstratate fossils, in other words, where one fossil goes across what supposedly several million years of strata in geological time, and that sort of thing.
+Okay. I had the pleasure of recently attending one such, and they were pointing out things like what they call interstratate fossils, in other words, where one fossil goes across what's supposedly several million years of strata in geological time, and that sort of thing.
 
 [01:49:01] Richard L. Thompson:  
 Well, of course, the one school of Christian creationism wants to make everything very young.
@@ -1242,10 +1242,10 @@ The young earth approach. Basically, in the work I've done, I have more or less 
 Okay.
 
 [01:49:22] Richard L. Thompson:  
-And I haven't really seen much reason to doubt that. Now, of course, you can say there's a motive there because, in the Indian,
+And I haven't really seen much reason to doubt that. Now, of course, you can say there's a motive there because, in the Indian-
 
 [01:49:32] Caller 3 (Mike):  
-in the Vedic scriptures, yeah,
+In the Vedic scriptures, yeah.
 
 [01:49:33] Richard L. Thompson:  
 Vedic cosmological system, they speak about very long time spans, like the day of Brahma is a bit more than 4 billion years in length. So, that's compatible with the geological timescale, although the events that occur during those time periods, as described in the Vedic literatures, would be different from the events in the geological history.
@@ -1262,7 +1262,7 @@ And once you get it started, people do those promos. It's great.
 [01:50:20] Caller 4 (Christopher):  
 Well, that's what you wanted, yes, sir. I try to remember every time. Well, two things, doctor. I'd like to talk to you about the first subject you touched on, and then the next subject. I'll try to make it brief, so hopefully somebody else can get on.
 
-Art, I just wanted to say, last night I got in at the last minute, and I didn't get a chance to finish what I wanted to say. And that what I really wanted to say at the end was, I thought you were magnificent last night, the way you handled that debate as a moderator.
+Art, I just wanted to say, last night I got in at the last minute, and I didn't get a chance to finish what I wanted to say. And what I really wanted to say at the end was, I thought you were magnificent last night, the way you handled that debate as a moderator.
 
 [01:50:50] Art Bell:  
 Ah, thank you.
