@@ -1419,16 +1419,16 @@ No. Oh, what a shame.
 But it's widely available on the internet. If any of your listeners after the show,
 
 [01:27:39] Art Bell:  
-Oh, they will. Where Where would what would you suggest? Where do they go?
+Oh, they will. Where would what would you suggest? Where do they go?
 
 [01:27:43] Nick Pope:  
-Just oh, I know. There's there's a site. I think it's Rendlesham Incident. dot co. dot uk, and you can listen to the tape recording there.
+Just oh, I know. There's a site. I think it's rendlesham-incident.co.uk, and you can listen to the tape recording there.
 
 [01:27:58] Art Bell:  
 All right. You want to spell that for us, please?
 
 [01:28:01] Nick Pope:  
-It's R E N D L E S H A M. dot. Sorry, hyphen Incident. dot co. dot uk. So rendlesham-incident.co.uk. Alternatively, if you just go on to Google and search on something like Charles Halt, and that's H A L T, and tape recording, something like that.
+It's R-E-N-D-L-E-S-H-A-M dot. Sorry, hyphen, incident dot co dot uk. So rendlesham-incident.co.uk. Alternatively, if you just go on to Google and search on something like Charles Halt, and that's H-A-L-T, and tape recording, something like that.
 
 [01:28:35] Art Bell:  
 Okay,
@@ -1437,10 +1437,10 @@ Okay,
 And you'll find it.
 
 [01:28:36] Art Bell:  
-All
+All right.
 
 [01:28:37] Nick Pope:  
-Right, it talks about light beams coming down. Over it talks. It ends up talking about the UFO directly over the base, firing light beams down at one of the special storage areas.
+It talks about light beams coming down. Over it talks. It ends up talking about the UFO directly over the base, firing light beams down at one of the special storage areas.
 
 [01:28:50] Art Bell:  
 Was there any direct military response?
