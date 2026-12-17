@@ -2720,10 +2720,10 @@ Yeah, sure. Fire away.
 I happen to have a young daughter.
 
 [02:22:43] Art Bell:  
-Okay. I
+Okay.
 
 [02:22:43] Caller 16:  
-Happen to be a married man, and I'm sure you're a married man.
+I happen to be a married man, and I'm sure you're a married man.
 
 [02:22:46] Art Bell:  
 I am, yes.
