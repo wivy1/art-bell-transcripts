@@ -1430,7 +1430,7 @@ Yeah.
 All right. Well, we'll ask the audience. 20 years ago. That's a long time. I generally don't take UFO reports unless they're current. Now, obviously, if you're seeing something currently in the sky, we want to get the news on the air and get as many people as possible outside trying to confirm what's going on. But as a general rule, we don't take UFO reports from the far distant past. West of the Rockies, you're on the air, huh?
 
 [01:20:36] Caller 24 (Italian Stallion):  
-Carbel, the Italian stallion.
+Art Bell, the Italian Stallion.
 
 [01:20:37] Art Bell:  
 Hello.
@@ -1439,13 +1439,13 @@ Hello.
 Hey, I wanted to explain what's the big problem in our country, and I want to commend you on how you defended the Bible. That was your Holy Spirit really coming out of you.
 
 [01:20:50] Art Bell:  
-No, look, it is. I've
+No, look, it is.
 
 [01:20:50] Caller 24 (Italian Stallion):  
-Never heard you. No, no.
+I've never heard you.
 
 [01:20:52] Art Bell:  
-Well, nobody ever asked me that way. The fact of the matter is, there is probably more documentation for the God of the Bible than there is for the concept that a alien craft.
+No, no, it isn't. Well, nobody ever asked me that way. The fact of the matter is, there is probably more documentation for the God of the Bible than there is for the concept that a alien craft.
 
 [01:21:05] Caller 24 (Italian Stallion):  
 Yeah, that guy was real ignorant, but I really respect you for that. But the biggest problem, you know, what the biggest disease in America is?
@@ -1454,7 +1454,7 @@ Yeah, that guy was real ignorant, but I really respect you for that. But the big
 What?
 
 [01:21:14] Caller 24 (Italian Stallion):  
-That is godlessness, and and a few other reasons is because our children they see the six trillion dollar deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back. Right. America is really in a bad state right now. We don't realize it.
+That is godlessness, and and a few other reasons is because our children they see the $6 trillion deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back. Right. America is really in a bad state right now. We don't realize it.
 
 [01:21:41] Art Bell:  
 Well, there is that. Thank you. As a matter of fact, our children are going to be cursing us, and their children. I mean, we're doing all kinds of things that we're not quite thinking through clearly. Have you ever read the the implications of storage of high-level nuclear materials, which they plan to store somewhere near me here at Yucca Mountain? We have very short lifespans-70, 80 years, if we're lucky. Some, a very few, longer, not much. That's about it. But we are proposing to store poisonous materials that will have to stay stored and safe for tens of thousands of years. Tens of thousands of years. Can you imagine that? I can barely imagine that these materials will have to stay safe from geologic disruption and trouble for tens of thousands of years. That, my friend, is quite an undertaking and somewhat egotistical. I know they show us containers that will hold this high-level nuclear stuff, and they drop them out of cars and out of airplanes and so forth and so on. Tens of thousands of years. Boy, a lot can happen in that kind of the Rockies, you're on the air. Hi.
@@ -1543,11 +1543,11 @@ Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 [01:27:17] Art Bell:  
 It is good morning and this comes under the category of here we go again.
 
-[01:27:25] Caller 25:  
-Good morning, Art.
+[01:27:25] Art Bell:  
+"Good morning, Art."
 
 [01:27:27] Art Bell:  
-Wow, guess what? I fly for the above company, and he gives the name of the company. It's not important. I fly for the above company and just got in from Seattle. When I got my approach clearance, the tower informed me of a degree magnetic heading deviation, when I lined up on final, here it was. I was landing on runway 3/21, 321, which I was approaching on magnetic heading of 30 degrees. I adjusted as per tower instructions, and there was indeed a 10 degree shift. What's going on? Thought you'd be interested to hear this. All right, that'll set it off for sure. We have observed on this program no less than about four times a magnetic sudden deviation. 10 degrees is a big deviation. So anybody else out there with a compass would do well to go check her out this morning. Woo, ten degrees. Interesting. Thank you, Mark. That is from Spokane. So anybody with a with a good compass out there might take a reading and see what you see. Is it going on again? Well, as you know, there has been a recent strong rumor generated upon the internet that I died, that I was dead. They wrote my obit on the internet. Really quite well done, actually. And so I've been answering questions, trying to correct this rumor that I am dead, with actually very little success, despite the apparent fact that I'm here on the air. Isn't that amazing? That's how hard it is to kill rumors. Now we've got another one. Apparently on a radio program earlier tonight, some guest somewhere said that I had been invited to join the Trilateral Commission. Now I would like to know who it is that said this. I mean, they came right out as a guest on a radio show. I think it was in Las Vegas. I'm not sure, and said that I had been invited or was a member of the Trilateral Commission. They stated this as fact, and I would like to know where people get this stuff. Now, my only way of fighting back, generally, has been to admit it. Yeah, I'm a member, so what? What's it to you? And I belong to the Illuminati too, and a lot of other organizations that have symbols like skull and crossbones, all kinds of stuff like that. Secret ceremonies every weekend. West of the Rockies, you're on the air, huh? Hello. Going once, going twice, gone east of the Rockies. You're on the air.
+"Wow, guess what? I fly for the above company," and he gives the name of the company. It's not important. "I fly for the above company and just got in from Seattle. When I got my approach clearance, the tower informed me of a 10-degree magnetic heading deviation. When I lined up on final, here it was. I was landing on runway 3/21, 321, which I was approaching on magnetic heading of 30 degrees. I adjusted as per tower instructions, and there was indeed a 10-degree shift. What's going on? Thought you'd be interested to hear this." All right, that'll set it off for sure. We have observed on this program no less than about four times a magnetic sudden deviation. 10 degrees is a big deviation. So anybody else out there with a compass would do well to go check her out this morning. Woo, ten degrees. Interesting. Thank you, Mark. That is from Spokane. So anybody with a with a good compass out there might take a reading and see what you see. Is it going on again? Well, as you know, there has been a recent strong rumor generated upon the internet that I died, that I was dead. They wrote my obit on the internet. Really quite well done, actually. And so I've been answering questions, trying to correct this rumor that I am dead, with actually very little success, despite the apparent fact that I'm here on the air. Isn't that amazing? That's how hard it is to kill rumors. Now we've got another one. Apparently on a radio program earlier tonight, some guest somewhere said that I had been invited to join the Trilateral Commission. Now I would like to know who it is that said this. I mean, they came right out as a guest on a radio show. I think it was in Las Vegas. I'm not sure, and said that I had been invited or was a member of the Trilateral Commission. They stated this as fact, and I would like to know where people get this stuff. Now, my only way of fighting back, generally, has been to admit it. Yeah, I'm a member, so what? What's it to you? And I belong to the Illuminati too, and a lot of other organizations that have symbols like skull and crossbones, all kinds of stuff like that. Secret ceremonies every weekend. West of the Rockies, you're on the air, huh? Hello. Going once, going twice, gone. East of the Rockies, you're on the air.
 
 [01:30:49] Caller 26:  
 Yeah, I'm down in Austin, Texas, listening to my radio.
