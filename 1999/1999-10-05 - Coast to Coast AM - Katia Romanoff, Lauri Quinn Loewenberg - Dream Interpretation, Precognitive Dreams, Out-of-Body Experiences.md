@@ -602,7 +602,7 @@ I see. All right. And Lauri, are you there?
 I am here.
 
 [01:09:41] Art Bell:  
-Good. All right. Now we've covered aspects of dreaming, and we talked about perhaps dreams people have when they die, which we'll never really know for sure. Do people have precognitive dreams frequently? In other words, I will. It'll happen when we open the lines. If I do, people call and say, "I dream things that then always happen." I've had these people call me. What do you know about that?
+Good. All right. Now we've covered some aspects of dreaming, and we talked about perhaps dreams people have when they die, which we'll never really know for sure. Do people have precognitive dreams frequently? In other words, I will. It'll happen when we open the lines. If I do, people call and say, "I dream things that then always happen." I've had these people call me. What do you know about that?
 
 [01:10:15] Katia Romanoff:  
 A lot. There are certain criteria that a precognitive dream must meet in order to be considered a precognitive dream.
@@ -947,7 +947,7 @@ Yeah. Those are called shared dreams, right? And shared dreams happen more than 
 Now, now that's interesting. But I'd be a lot more interested if two people saw the same red Corvette.
 
 [01:33:53] Lauri Quinn Loewenberg:  
-Actually, yes, but someone else would might see a red chair. But there was always one significant thing that would make them all believe that they all were there and saw each other in some form, because you know how dreams speak to us in weird symbols and images.
+Actually, yes, but someone else might see a red chair. But there was always one significant thing that would make them all believe that they all were there and saw each other in some form, because you know how dreams speak to us in weird symbols and images.
 
 [01:34:12] Art Bell:  
 Do you believe that? Well, do you believe that actual out of body experiences are possible?
@@ -974,7 +974,7 @@ Definitely. Definitely.
 Oh, really?
 
 [01:35:37] Katia Romanoff:  
-Those are yeah. Those are issues that so much time and so many men have and women have written about and theorized about that is bound to color it with human error.
+Those are yeah. Those are issues that so much time and so many men and women have written about and theorized about that is bound to color it with human error.
 
 [01:35:51] Art Bell:  
 Uh huh.
@@ -1463,7 +1463,7 @@ All right,
 Good to hear, guys.
 
 [01:59:07] Art Bell:  
-There you are, and I really appreciate you answering that question about a road. I mean, it's hard for me to. Does the road have a texture, or is it smooth?
+There you are, and I really appreciate your answering that question about a road. I mean, it's hard for me to. Does the road have a texture, or is it smooth?
 
 [01:59:16] Caller 7 (Faith):  
 It depends.
@@ -1625,7 +1625,7 @@ Grab an idea from space.
 Grab an idea from space. Well, that would imply a kind of collective consciousness, would it? Yes. Would it? Yes.
 
 [02:05:24] Katia Romanoff:  
-Yes, I think so. Jung coined that term, the collective unconscious, and that's that blueprint of humanity that we all are interwoven together. Pretty cool. It's like a library you can tap into. It's like the internet. You just tap into it, ask your question, and your dreaming mind will answer it. But it's can you interpret that answer? Are you listening to that answer?
+Yes, I think so. Carl Jung coined that term, the collective unconscious, and that's that blueprint of humanity that we all are interwoven together. Pretty cool. It's like a library you can tap into. It's like the internet. You just tap into it, ask your question, and your dreaming mind will answer it. But can you interpret that answer? Are you listening to that answer?
 
 [02:05:52] Art Bell:  
 Yeah, I must say I lean toward your explanation more than I do my little argumentative presentation of they mean absolutely nothing. I think they do mean something, but I'm not sure we've got it all figured out. First time caller line, you're on the air with Dr. Katia and Lauri Quinn Loewenberg. Hi.
@@ -1643,7 +1643,7 @@ Oh, Nova Scotia. Yes.
 Whoa. All right.
 
 [02:06:16] Caller 9 (John):  
-I just want to comment on that one last thing they were saying there about. Jeez, I think I've lost my thought on that. Basically, I should get to the point. I have two actual dreams. One that's odd I've had all my life, where even before I go to sleep, I can feel almost trance coming on, and
+I just want to comment on that one last thing they were saying there about. Jeez, I think I've lost my thoughts on that. Basically, I should get to the point. I have two actual dreams. One that's odd I've had all my life, where even before I go to sleep, I can feel almost trance coming on, and
 
 [02:06:39] Art Bell:  
 You can feel what?
