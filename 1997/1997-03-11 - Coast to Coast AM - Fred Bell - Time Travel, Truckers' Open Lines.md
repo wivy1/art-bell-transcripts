@@ -1991,10 +1991,10 @@ It's only it's only two pages and then a paragraph, so it's like on three pages.
 That'd be all right.
 
 [01:57:36] Caller 12 (J.J.):  
-Yeah, I didn't. I'm probably just not sending it right. Secondly, I wonder if you. I tried to get through while he was on, but I wonder if he knows of the work that Stephen Gibbs claims that he's done.
+Yeah, I didn't. I'm probably just not sending it right. Secondly, I wonder if you. I tried to get through while he was on, but I wonder if he knows of the work that Steven Gibbs claims that he's done.
 
 [01:57:54] Art Bell:  
-I should have asked. I did. I did, of course, mention Madman Marcum, not Stephen Gibbs.
+I should have asked. I did. I did, of course, mention Madman Marcum, not Steven Gibbs.
 
 [01:57:59] Caller 12 (J.J.):  
 Uh huh. I'm familiar with your story on Madman Marcum.
@@ -2003,19 +2003,19 @@ Uh huh. I'm familiar with your story on Madman Marcum.
 Yeah.
 
 [01:58:03] Caller 12 (J.J.):  
-I think Stephen Gibbs's claim is much more fascinating than so far. And so far, every time you've discussed this matter, the people that are dealing with this subject on the level that Doctor Bell is dealing with it on,
+I think Steven Gibbs's claim is much more fascinating than so far. And so far, every time you've discussed this matter, the people that are dealing with this subject on the level that Doctor Bell is dealing with it on,
 
 [01:58:23] Art Bell:  
 Right?
 
 [01:58:24] Caller 12 (J.J.):  
-They kind of point fingers in the direction that Stephen Gibbs's claim How he claims the machine works. I agree. All of that.
+They kind of point fingers in the direction that Steven Gibbs's claim How he claims the machine works. I agree. All of that.
 
 [01:58:34] Art Bell:  
 I agree. I mean, they all seem to be moving in the same kind of direction. Definitely.
 
 [01:58:39] Caller 12 (J.J.):  
-I I really would love to hear more stuff on Stephen Gibbs. I've I know you, me, and other callers in the past have been asking a little bit about him.
+I I really would love to hear more stuff on Steven Gibbs. I've I know you, me, and other callers in the past have been asking a little bit about him.
 
 [01:58:51] Art Bell:  
 Well, I I also would like to solicit. Thank you. Right now, anybody else who's got a good guest for me on the subject of time travel, I'm definitely stuck on this. I know it's a soft spot right here in the middle of my head. Time travel. I am absolutely fascinated by it, and I really do think it winds into Tesla technology, winds into the technology used during the so-called Philadelphia experiment, and the propulsion technology that so many people talk about. And I know this is going to fly over a lot of heads out there, but I'm telling you, somewhere there is somebody working on a time machine with today's technology, and I am bound and determined to find them. So if you know of a person like that, fax me at area code seven o two seven two seven eight four nine nine, or send me email at art bell at aol dot com, Art Bell at aol dot com. Try and provide a phone number. West of the Rockies, you're on the air.
