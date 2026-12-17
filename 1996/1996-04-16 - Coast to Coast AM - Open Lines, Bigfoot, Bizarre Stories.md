@@ -2278,7 +2278,19 @@ Well, you might. You You could. You might. I. I don't look. It could be baloney,
 I do too.
 
 [02:26:22] Art Bell:  
-Anyway, we'll find out, won't we? Yes, we will. Appreciate the call. Have a good night. You too. West of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air.
+Anyway, we'll find out, won't we?
+
+[02:26:24] Caller 33:  
+Yes, we will.
+
+[02:26:26] Art Bell:  
+Appreciate the call.
+
+[02:26:27] Caller 33:  
+Have a good night.
+
+[02:26:27] Art Bell:  
+You too. West of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air.
 
 [02:26:36] Art Bell:  
 Hi.
