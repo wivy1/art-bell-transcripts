@@ -1516,7 +1516,7 @@ Hello, Darrell.
 Hey, how's it going?
 
 [01:32:05] Art Bell:  
-A pretty well, thank you.
+Pretty well, thank you.
 
 [01:32:06] Caller 15 (Darrell):  
 Good. Okay. See if I can tell this story short and not ramble as I tend to do.
