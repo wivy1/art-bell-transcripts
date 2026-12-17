@@ -944,7 +944,7 @@ Yes, this is a wonderful book for anyone that wants some of the things we were t
 Well, I'm trying to shoot hole. I mean, your work is incredible, but in a way, I'm trying to shoot holes in it because if it's real, then it has such incredible significance that you know all of the world science should be all over it. So, so that's why I asked you about the skeptics, Cleve. There must be some major way they knock all this down, or is there not?
 
 [01:08:44] Cleve Backster:  
-Well, they'll use excuses like repeatability, and of course, as far as current scientific method is concerned, is sort of built on the idea of designing an experiment and getting a lot of repetitions and accumulating
+Well, they'll use excuses like repeatability, and of course, as far as current scientific method is concerned, is sort of built on the idea of designing an experiment and getting a lot of repetitions and accumulating data.
 
 [01:09:00] Art Bell:  
 It is repeatable, isn't it?
@@ -1151,7 +1151,7 @@ So juveniles not having the same rights as full adults.
 Well, I'm not sure. I think they're just a little more liberal in allowing it in. Yes. For instance, a judge that has to make a decision that needs help. Yes. A lot of times, judges have even ordered polygraph tests before pre-sentencing polygraph examinations. So you can't just say it's kept out. You know, most of the good that's done by polygraph is done at the level of the district attorney level. In other words, where they have had the suspect examined to see if they should even file charges, and there is extensive use of that throughout the entire-
 
 [01:21:00] Art Bell:  
-Frequently might a prosecutor who uses polygraph information dismiss charges or proceed based on the outcome of the polygraph?
+How frequently might a prosecutor who uses polygraph information dismiss charges or proceed based on the outcome of the polygraph?
 
 [01:21:11] Cleve Backster:  
 Well, I would estimate quite often. Just talking to the people that come from the various departments, because they trust the polygraph, they know it's had good success in the past, and they don't spend a lot of investigative time and money and so forth on a subject that you know passes the polygraph test.
@@ -1433,7 +1433,7 @@ Yes,
 Just the imagery coming to the mind will create the reaction, and the words come out from the person after.
 
 [01:39:33] Art Bell:  
-So then, what CBS should do from now on, next presidential debate, in fact, would be to have a monitor and some yogurt, and just while the debate's going on, just the yogurt. Let the yogurt decide.
+So then, what CBS should do from now on, next presidential debate, in fact, would be to have a monitor and some yogurt, and just while the debate's going on, just monitor the yogurt. Let the yogurt decide.
 
 [01:39:47] Cleve Backster:  
 That would be very interesting. The yogurt would at least show. Well, we won't get that involved in the politics. All my yogurt is non political. Listen.
@@ -1556,7 +1556,7 @@ And Dr. Raymond Moody. You know, who I'm not sure you've had some of these peopl
 I know all of them.
 
 [01:46:53] Cleve Backster:  
-And Sam Krippner's another. Stanley Krippner's, and oh gee whiz, there are a whole bunch of people who are going to be over there. And they have on their little promotion thing. They have Living the Field Conference 2004. The once-in-a-lifetime chance to see the icons of consciousness research. I'm thrilled. I'm put in such good company.
+And Stan Krippner's another. Stanley Krippner's, and oh gee whiz, there are a whole bunch of people who are going to be over there. And they have on their little promotion thing. They have Living the Field Conference 2004. The once-in-a-lifetime chance to see the icons of consciousness research. I'm thrilled. I'm put in such good company.
 
 [01:47:14] Art Bell:  
 Well, you are an icon, and they are icons indeed of consciousness research, which I think someday will be known to be the most powerful force in the universe. Someday, mark my words. By the time they discover it, I'll be long gone. But mark them anyway.
