@@ -31,9 +31,9 @@ On 23 November 53, F-89C serial number 51-5853A was scrambled by GCI from Kinros
 
 The Chicago Tribune reported eleven aircraft and numerous boats were searching for the F-89. A spokesperson at the field in Madison, Wisconsin, gave the Associated Press this official press release, and it's basically the same thing. Jet two aboard vanishes over Lake Superior. Plane was followed by radar till it merged with an object 70 miles off. I believe it's Keweenaw Point in Upper Michigan. I know I'll get email on that. Later, the U.S. Air Force denied. Get this, denied the F-89 had merged with anything, and it claimed the unknown aircraft being intercepted. Now listen closely. Was a Royal Canadian Air Force Dakota C-47, serial number VC-912, flying from Winnipeg to Sudbury, Canada. The Canadian government, however, claimed their aircraft was never over the water. Couldn't have been involved. Search for the missing aircraft was conducted by both the USAF and RCAF aircraft without any success. You can visit Lieutenant Moncla's memorial headstone at Sacred Heart Catholic Cemetery in Louisiana, Moreauville, Louisiana. It reads, " In loving memory of Gene Felix Moncla, Jr., First Lieutenant United States Air Force, born October 21st, 1926, disappeared November 23rd, 1953, intercepting a UFO over the Canadian border as pilot of an F-89 jet plane."
 
-Now, all of this was just a mystery until along comes the Great Dive Company. It says it's been overwhelmed by emails concerning the object that is believed to have hit the F-89C and caused it to crash. Representative Adam Jimenez stated, " We didn't notice the object at first when we discovered the plane. You see, they found the plane, and of course that went flashing across the world, and everybody thought, ' Ah, mystery over.' The UFO did not eat it; it just crashed. However, he goes on, ' When we did a detailed search surrounding the aircraft, trying to locate the missing wing, seems a portion of the side scan came back distorted in an area near the wreckage of the F-89. We focused on the area, tried to scan it with a shark too, but had no luck. It was still distorted. One of our team recalled F-89s were known to carry nuclear weapons called a genie rocket, though this rocket was not deployed until later versions of the F-89. We didn't know if some sort of covert testing might have happened, perhaps on earlier versions, and that might be what was causing our experimental issues. Returning with a Geiger counter later in the day, we put that theory to test. No, no radiation levels detected. Initially, the object appeared to be large and almost teardrop in shape. It was only 212 feet from the F-89. Remember, folks, they found an object, a teardrop shaped object, that close to the F-89. Nothing else was close. He added: The scan showed something very interesting: a plow mark trailing behind the object, as if it had crashed. The plow mark caused us to focus our immediate attention on the object. We lowered our ROV, remotely operated vehicle, to it and confirmed that the mystery object was metallic, had a strike mark that matched the missing wing hole on the F-89. It's possible the missing wing may be underneath the mystery object. The section of the object that is visible above the sand is approximately 15 feet long by 8.4 feet wide, and as previously mentioned, has a teardrop shape. However, this may be just the tip of the iceberg, with the majority of the craft hidden below tons of sand. Except for the wreckage of the F-89 Scorpion and the unidentified object, there is nothing else on the lake bottom for miles and miles. Our conclusion is, it would be highly coincidental for this object containing a suspicious strike mark and plowed sand near the F-89 to not have anything to do with its crash. We'll have to wait until next year, and for the new dive season, for more answers about this mysterious object and the fate of the crew of the F-89 Scorpion. So, I very much wanted to update you on that story, and that is as much as I have up until this moment.
+Now, all of this was just a mystery until along comes the Great Dive Company. It says it's been overwhelmed by emails concerning the object that is believed to have hit the F-89C and caused it to crash. Representative Adam Jimenez stated, "We didn't notice the object at first when we discovered the plane." You see, they found the plane, and of course that went flashing across the world, and everybody thought, 'Ah, mystery over.' The UFO did not eat it; it just crashed. However, he goes on, 'When we did a detailed search surrounding the aircraft, trying to locate the missing wing, seems a portion of the side scan came back distorted in an area near the wreckage of the F-89. We focused on the area, tried to scan it with a shark too, but had no luck. It was still distorted. One of our team recalled F-89s were known to carry nuclear weapons called a genie rocket, though this rocket was not deployed until later versions of the F-89. We didn't know if some sort of covert testing might have happened, perhaps on earlier versions, and that might be what was causing our experimental issues. Returning with a Geiger counter later in the day, we put that theory to test. No, no radiation levels detected. Initially, the object appeared to be large and almost teardrop in shape. It was only 212 feet from the F-89. Remember, folks, they found an object, a teardrop shaped object, that close to the F-89. Nothing else was close. He added: The scan showed something very interesting: a plow mark trailing behind the object, as if it had crashed. The plow mark caused us to focus our immediate attention on the object. We lowered our ROV, remotely operated vehicle, to it and confirmed that the mystery object was metallic, had a strike mark that matched the missing wing hole on the F-89. It's possible the missing wing may be underneath the mystery object. The section of the object that is visible above the sand is approximately 15 feet long by 8.4 feet wide, and as previously mentioned, has a teardrop shape. However, this may be just the tip of the iceberg, with the majority of the craft hidden below tons of sand. Except for the wreckage of the F-89 Scorpion and the unidentified object, there is nothing else on the lake bottom for miles and miles. Our conclusion is, it would be highly coincidental for this object containing a suspicious strike mark and plowed sand near the F-89 to not have anything to do with its crash. We'll have to wait until next year, and for the new dive season, for more answers about this mysterious object and the fate of the crew of the F-89 Scorpion. So, I very much wanted to update you on that story, and that is as much as I have up until this moment.
 
-Listen, the summer of 2006 was the warmest June through August period. Make that the second warmest June through August period in the continental U.S. since record keeping began in 1895. So over a hundred years of record keeping, ladies and gentlemen, and this last summer turns out to have been the second warmest of all time. Now, those who would, I suppose, be in doubt of this whole global warming thing would probably say, " You see, ah, only the second warmest, not yet the warmest." But I don't believe in those kinds of coincidences, not those types anyway. Do you? They would say, " You see, it's cyclic." No, no, it's indeed not cyclic. It's downright scary. I'm Art Bell, and this is Coast to Coast AM, raging through the night across most of the listening globe. I'm Art Bell.
+Listen, the summer of 2006 was the warmest June through August period. Make that the second warmest June through August period in the continental U.S. since record keeping began in 1895. So over a hundred years of record keeping, ladies and gentlemen, and this last summer turns out to have been the second warmest of all time. Now, those who would, I suppose, be in doubt of this whole global warming thing would probably say, "You see, ah, only the second warmest, not yet the warmest." But I don't believe in those kinds of coincidences, not those types anyway. Do you? They would say, "You see, it's cyclic." No, no, it's indeed not cyclic. It's downright scary. I'm Art Bell, and this is Coast to Coast AM, raging through the night across most of the listening globe. I'm Art Bell.
 
 By the way, for the record, the ride to Hong Kong from here in Manila is about an hour and a half. Same over to Bangkok, Vietnam. I've been considering, and I've actually been considering for years and years now whether I want to visit Vietnam again or not. I had one other opportunity some years ago, and I passed. Maybe I'll maybe I still haven't made up my mind about that. I just don't know if I want to see it again. Even seeing it from the air, and we did cross the Mekong in a jet at about forty or forty-five thousand feet, and it was kind of unnerving. Anyway, that's Enya in the background. That's something Airyn turned me on to. It's absolutely beautiful music in just about every cut on that. We'll try and get some other cuts during the show tonight of Enya on there. In a moment, you're welcome. By the way, to pick up the phone if you have anything that you think the majority of the world would be interested in hearing, something of some magnitude, by all means, pick up the phone and join us because we're about to take calls. In a moment, however, I will tell you something totally unnerving from Pravda, the Russian newspaper. We'll be right back.
 
@@ -68,13 +68,13 @@ Hello. Is this Art?
 It is indeed, sir.
 
 [00:29:16] Caller 2:  
-It's a pleasure to talk to you. I've heard you for years and years, even decades. First time I've-
+It's a pleasure to talk to you. I've heard you for years and years, even decades. First time I've gotten to you.
 
 [00:29:23] Art Bell:  
 God. Don't remind me. Everybody keeps saying that to me. Decades.
 
 [00:29:27] Caller 2:  
-I heard-
+I heard -
 
 [00:29:28] Art Bell:  
 When people start calling you an icon, sir, it means you're getting on up there.
@@ -134,7 +134,7 @@ No, this was. And a few days later, a black movement came out of me, and I felt 
 Wait a minute. A black movement came out of you.
 
 [00:32:28] Caller 2:  
-Yeah,
+Yeah.
 
 [00:32:28] Art Bell:  
 We're talking of the normal movements?
@@ -170,13 +170,13 @@ Hello, Art.
 Hi.
 
 [00:35:05] Caller 3:  
-Went your website Coast to Coast, and I saw your picture there. Just standing there. I've never seen you so happy. You're and you've been happy for a while now. I'm glad for you. Keep you living a long time.
+I went to your website, Coast to Coast, and I saw your picture there. I just see you standing there. I've never seen you so happy. You're - and you've been happy for a while now. I'm glad for you. It'll keep you living a long time.
 
 [00:35:17] Art Bell:  
 Well, I think that is absolutely correct. Yes.
 
 [00:35:20] Caller 3:  
-Yeah. Heck, good for you. Well, I called basically a follow up. I talked to you many months ago, and you know how they say, like, if lies told long enough, people start to believe it. Well, we've heard this many, many, many times that there's a shortage of oil. There's a shortage of oil. We've all heard that saying that when the cat's away, the mice will play. Now we have. See, I'm not one of those guys who are like liberal or whatever. You know, I don't support you know Democrats. I think are stupid. Republicans, I think are thieves. So I'm not one of those Democrats. But
+Yeah. Heck, good for you. Well, I called basically a follow-up. I talked to you many months ago, and you know how they say, like, if lies told long enough, people start to believe it. Well, we've heard this many, many, many times that there's a shortage of oil. There's a shortage of oil. We've all heard that saying that when the cat's away, the mice will play. Now we have. See, I'm not one of those guys who are like liberal or whatever. You know, I don't support - you know, Democrats, I think, are stupid. Republicans, I think, are thieves. So I'm not one of those Democrats. But -
 
 [00:35:52] Art Bell:  
 I'm sorry, Democrats are stupid and Republicans are what?
@@ -194,7 +194,7 @@ Yeah. Well.
 Okay. Well, just don't be afraid to say what you really mean.
 
 [00:36:03] Caller 3:  
-Well, just getting to that point. Now, like I said, the cat's away, and the mice will play. Now we have a complete, we have Republicans running everything now, right? So we have gas at three dollars a gallon. People go, ah, you're nuts. It's just it's a market thing, right? But as we have the November elections are coming up. Now the Republicans are scared because now there's going to be a few seats in Democrat and Democrats are going to take some seats and they're dropping the oil prices. Right now the prices are dropping all the way down to two dollars. Now if gas was three dollars a gallon and we had the Democrats in the White House, there'd be people going to prison and we'd be talking impeachment. So-
+Well, just getting to that point. Now, like I said, the cat's away, and the mice will play. Now we have a complete, we have Republicans running everything now, right? So we have gas at three dollars a gallon. People go, ah, you're nuts. It's just it's a market thing, right? But as we have the November elections are coming up. Now the Republicans are scared because now there's going to be a few seats in Democrat and Democrats are going to take some seats and they're dropping the oil prices. Right now the prices are dropping all the way down to two dollars. Now if gas was three dollars a gallon and we had the Democrats in the White House, there'd be people going to prison and we'd be talking impeachment. So -
 
 [00:36:38] Art Bell:  
 It is magic, sir. I must admit, it is magic. Prior to every election, we all know gas prices fall. Now can there be a connection?
@@ -251,7 +251,7 @@ Well, be darned.
 And so it's a difference in how you collect the sunlight before you try to convert it into useful energy.
 
 [00:45:02] Art Bell:  
-I see. So then, one would have to imagine if you only have, say, ten percent of the light that you had when you were closer to the sun, that the solar panels that we would use for such a trip would have to be ninety percent more efficient than they were.
+I see. So then, one would have to imagine if you only have, say, 10% of the light that you had when you were closer to the sun, that the solar panels that we would use for such a trip would have to be 90% more efficient than they were.
 
 [00:45:18] John C. Mankins:  
 Or you use a large this large reflector, and you simply use regular old solar panels, but you concentrate the sunlight up to normal strength before you illuminate those solar panels.
@@ -266,19 +266,19 @@ Yeah, it's well. There have been advanced studies on lots of things for years an
 Well, do you agree that we have an energy problem?
 
 [00:46:50] John C. Mankins:  
-Oh, I think that well, I've bought gas this week, so yes. Although the certainly it's cheaper today than it was last week or two weeks.
+Oh, I think that, well, I've bought gas this week, so yes. Although the - certainly it's cheaper today than it was last week or two weeks ago.
 
 [00:47:01] Art Bell:  
 Well, it's interesting you should note that, and perhaps you would like to tackle this question. I had a caller in the first hour of the program who said that he was just absolutely amazed that as the closer that the election seems to come, the more the price of oil seems to drop.
 
 [00:47:20] John C. Mankins:  
-I must confess I was listening in on during the first hour and I found that observation to be quite quite reasonable. Yes, I get I've seen that in the past. Although it is also the end of the summer driving season and that's typically a time when the prices come down because the demand goes down.
+I must confess I was listening in on - during the first hour and I found that observation to be quite, quite reasonable. Yes, I get - I've seen that in the past. Although it is also the end of the summer driving season and that's typically a time when the prices come down because the demand goes down.
 
 [00:47:40] Art Bell:  
 Well, a little bit, but perhaps not this much.
 
 [00:47:43] John C. Mankins:  
-Not fifty cents in ten days.
+Not 50 cents in ten days.
 
 [00:47:45] Art Bell:  
 No.
@@ -305,7 +305,7 @@ That, of course, I - in my case, for example, I had large banks of telephone com
 And those haven't gotten a lot cheaper yet.
 
 [00:49:30] Art Bell:  
-That's right. But here's a good question for you: This technology that you were just talking about that would work way out past where we normally put spacecraft, you know, close in with only perhaps ten percent of the energy, can that particular technology be applied here on Earth effectively with existing systems?
+That's right. But here's a good question for you: This technology that you were just talking about that would work way out past where we normally put spacecraft, you know, close in with only perhaps 10% of the energy, can that particular technology be applied here on Earth effectively with existing systems?
 
 [00:49:52] John C. Mankins:  
 Not the same. Not the same kind of reflectors, but the same concept. The reflectors out in space, you're up and it's weightless and there's no air, there's no weather, so you can use very large thin films like Mylar balloons. Down on the Earth, you use more conventional structures like aluminum steel structures, and use more conventional mirrors. But if you look on the web, you can Google and find a number of different projects that use concentrators to collect the sunlight and then convert it into electricity.
@@ -353,7 +353,7 @@ Right.
 And I think it could be in that range in terms of the power delivered.
 
 [00:54:25] Art Bell:  
-So we're still a decade or two away from anything being, or even getting close to being practical. Because I understand wind power now is around three cents per kilowatt hour, something like that.
+So we're still a decade or two away from anything being, or even getting close to being practical. Because I understand wind power now is around 3 cents per kilowatt-hour, something like that.
 
 [00:54:35] John C. Mankins:  
 Yeah, it's a little higher. It's wind's a little higher, but again, that's wind for when the wind is blowing.
@@ -383,7 +383,7 @@ Okay, how about this? With communication satellites, you can do spot beams. In o
 In fact, that's a very elegant solution, and it's one that has been looked at in recent years. The solid state electronics makes that possible, and the if, say, for example, you had a single large satellite that was capable of delivering power to the Earth, you could set it up so that it could deliver power into several markets down on the ground, East Coast, West Coast, in the U.S., Canada, and do it simultaneously.
 
 [00:57:25] Art Bell:  
-That's such a good idea. How did you get involved with all this? I mean, somewhere along the line, your history with NASA and so forth, just it wouldn't seem to lend itself to such passion. How did this happen?
+God, that's such a good idea. How did you get involved with all this? I mean, somewhere along the line, your history with NASA and so forth, just it wouldn't seem to lend itself to such passion. How did this happen?
 
 [00:57:43] John C. Mankins:  
 Well, I spent as you mentioned in my introduction, in your introduction, I spent my first decade at JPL working advanced studies and spacecraft systems projects, and I really had no particular interest in space solar power. I'd always regarded it as rather an odd topic, but when I came back to NASA in the late '80s, I got involved in managing a number of advanced technology programs, and in the mid-'90s, I became the manager at NASA headquarters for advanced studies, advanced concept studies, and one of my first assignments was to take a fresh look at space solar power. And the concept, as I mentioned, had been looked at earlier, had largely faded away because of the high cost. My own interest sort of came at it from the standpoint of doing a fair and independent look to see whether or not new technologies might make solar power satellites more feasible than they had been in the '70s. And after two, three years of looking at it, I decided that that was in fact the case.
@@ -512,25 +512,25 @@ Yeah.
 And so the kind of you know the kind of power you're talking about, it seems to me, would be I'm trying to envision how it gets delivered safely without that beam cooking every living thing crossing its path.
 
 [01:14:15] John C. Mankins:  
-Well, if you think in terms of the intensity, normal sunlight, say midday, is sort of what we evolved to be able to withstand. Delivers about a thousand watts, one kilowatt of energy per square yard or per square meter. That's about the normal intensity that we evolved to stand in terms of heat. So we can stand in that and we get warm, but that's but our bodies deal with it. The intensity and we don't normally have that kind of heat. Normally, it's less than that because cloud cover, haze, or something, or the sun is low in the sky. And-
+Well, if you think in terms of the intensity, normal sunlight, say midday, this is sort of what we evolved to be able to withstand. Delivers about 1,000 watts, 1 kilowatt of energy per square yard or per square meter. That's about the normal intensity that we evolved to stand in terms of heat. So we can stand in that and we get warm, but that's but our bodies deal with it. The intensity and we don't normally have that kind of heat. Normally, it's less than that because cloud cover, haze, or something, or the sun is low in the sky. And -
 
 [01:14:50] Art Bell:  
 Sure.
 
 [01:14:51] John C. Mankins:  
-The intensity of the beam that's been looked at would be normally about ten percent of that, and only in the very center, and so during a normal day, you know, let's suppose it was four o'clock in the afternoon. The sun's a little low in the sky. You're not getting a kilowatt per square meter. You're getting a couple of three hundred watts. You'd get an extra hundred watts from the power beam.
+The intensity of the beam that's been looked at would be normally about 10% of that, and only in the very center, and so during a normal day, you know, let's suppose it was four o'clock in the afternoon. The sun's a little low in the sky. You're not getting a kilowatt per square meter. You're getting a couple of three hundred watts. You'd get an extra hundred watts from the power beam.
 
 [01:15:19] Art Bell:  
 Boy, that's not much. I would have imagined much more. I mean, with the amount of power you're talking about transferring.
 
 [01:15:24] John C. Mankins:  
-Yeah, but if you think about it, a square, a kilometer on a side, a thousand meters on a side. I worked hard, by the way, to go metric years ago, so I use metric units rather than English units. But-
+Yeah, but if you think about it, a square, a kilometer on a side, 1,000 meters on a side. I worked hard, by the way, to go metric years ago, so I use metric units rather than English units. But -
 
 [01:15:36] Art Bell:  
 It's quite all right.
 
 [01:15:37] John C. Mankins:  
-About a half a mile on a side, or about a kilometer on a side. That's a million square meters, and so that area, which is just a half a mile on the side, if you had a thousand watts per square meter and you had a million square meters, that's a gigawatt.
+About a half a mile on a side, or about a kilometer on a side. That's 1 million square meters, and so that area, which is just a half a mile on the side, if you had 1,000 watts per square meter and you had 1 million square meters, that's a gigawatt.
 
 [01:15:52] Art Bell:  
 Mm-hmm. That's true. That's very true.
@@ -563,7 +563,7 @@ Well, no, actually, Bob said to me that the best way to take a billionaire and t
 Yeah, yeah.
 
 [01:19:49] Art Bell:  
-I mean, they're looking for a return for their money, so I mean, you know, saying this is a decade or two and a half decades away probably would keep them from entering the game at this point. Listen, we're at a break point at the top of the hour, so John, hold on a moment. We'll be right back. I'm Art Bell from Manila in the Philippines. This is Coast to Coast AM. People like Branson and Bigelow, they didn't get to be billionaires by, well, donating money to things. They're interested in making money, so I wonder if you took a scaled down, faster, cheaper, type version of what we've been talking about tonight-solar power from space-and gave it a shot. I wonder if it, I wonder if it could be done in the faster, cheaper mode. We'll ask John Mankins, 25 years with NASA, about exactly that. In a moment. All right. Once again, John Mankins. John, suppose somebody like Bob Bigelow came to you and said, "Look, you've been studying this for a long time. What if we took sort of a faster, cheaper approach to this? Give me your best. Could we put something together that would be marginally profitable and would demonstrate at the same time to the world that this could be done? Could it be done?"
+I mean, they're looking for a return for their money, so I mean, you know, saying this is a decade or two and a half decades away probably would keep them from entering the game at this point. Listen, we're at a break point at the top of the hour, so John, hold on a moment. We'll be right back. I'm Art Bell from Manila in the Philippines. This is Coast to Coast AM. People like Branson and Bigelow, they didn't get to be billionaires by, well, donating money to things. They're interested in making money, so I wonder if you took a scaled down, faster, cheaper, type version of what we've been talking about tonight - solar power from space - and gave it a shot. I wonder if it, I wonder if it could be done in the faster, cheaper mode. We'll ask John Mankins, 25 years with NASA, about exactly that. In a moment. All right. Once again, John Mankins. John, suppose somebody like Bob Bigelow came to you and said, "Look, you've been studying this for a long time. What if we took sort of a faster, cheaper approach to this? Give me your best. Could we put something together that would be marginally profitable and would demonstrate at the same time to the world that this could be done? Could it be done?"
 
 [01:21:26] John C. Mankins:  
 The simple answer is yes. The longer answer is take the moment. One of the biggest things that has changed in the last thirty years since space solar power satellites were looked at seriously back in the '70s is the information revolution same technologies that make possible the internet and cell phones and personal digital assistants and these ubiquitous networks of computing machines that are all so much more powerful than anything that existed decades ago. Those same technologies make it possible to think about putting very very big systems up in space out of lots and lots and lots of little pieces. And so these modular concepts, you can easily envision how you might put together a demo where the pieces are full scale, but you don't put together as many of them as you would for a large solar power satellite. And this kind of scenario, you could probably do certainly the ground R&D for a lot less money for tens of millions, not tens of billions. And the nice thing about it is that the problem is sufficiently hard. It's a little bit like a an Apollo type situation where the goal is sufficiently hard that you're going to get a lot of very high value new technologies out of solving this problem. And I think that's part of a viable business case. You can start smaller. You can put together a demo, and by solving the problem, you end up with a lot of technologies which have value both in space for new kinds of communication satellites and new kinds of power systems for NASA or for others, and you can use those technologies here on the ground or new types of you know rooftop solar and so on.
@@ -575,7 +575,7 @@ You know, it's very difficult to put that in a business proposal, though. It rea
 Absolutely, absolutely. And but it's a your point is very well taken. It's very hard to raise money on the basis of trust me, as opposed to let me show you the patent number.
 
 [01:24:00] Art Bell:  
-Yes. All right. Let's go back to the bigger project. Assuming that we would do something gigantic, it's not just the United States that needs energy. I just came back from China two days ago, and let me tell you, China-that's one of the reasons, one of the reasons that our gas prices are going up the way they are, because China is competing for the oil that we use. And when you see China these days, you understand exactly why. My God, they're going nuts over there. And so, shouldn't this be more of an international project than just national?
+Yes. All right. Let's go back to the bigger project. Assuming that we would do something gigantic, it's not just the United States that needs energy. I just came back from China two days ago, and let me tell you, China - that's one of the reasons, one of the reasons that our gas prices are going up the way they are, because China is competing for the oil that we use. And when you see China these days, you understand exactly why. My God, they're going nuts over there. And so, shouldn't this be more of an international project than just national?
 
 [01:24:36] John C. Mankins:  
 Yeah. Just to follow on what you said for a moment, another area where you don't see it so obviously, even in an area like wind power, I was part of a review of the U.S. wind program some months ago, and one of the issues that came up in that meeting was that even for wind power, the cost of a kilowatt of wind had gone up 15% or 20% in the last year and a half because the commodities, the raw materials, the steel out of which you make the wind generators, is under terrible pressure from the Chinese market. That they're just buying up a lot of these raw materials.
@@ -620,22 +620,22 @@ Certainly the idea is a really good one. I think there's a lot to be done in spa
 Yeah. It's it. What is the current? Do you have any idea what the current projected cost when we're done will be?
 
 [01:28:00] John C. Mankins:  
-It's in the many tens of billions ultimately. I don't remember precisely whether or not it's you know $35 billion or $45 billion, but it's some very very large number.
+It's in the many tens of billions ultimately. I don't remember precisely whether or not it's you know $35 billion or $45 billion, but it's some very, very large number.
 
 [01:28:15] Art Bell:  
-The reason it's such a very very very large number is because it costs so very much to put a pound into space, right?
+The reason it's such a very, very, very large number is because it costs so very much to put a pound into space, right?
 
 [01:28:23] John C. Mankins:  
-Well, actually, the number I just cited I think is is doesn't include the launch cost.
+Well, actually, the number I just cited I think is - doesn't include the launch cost.
 
 [01:28:28] Art Bell:  
-Oh,
+Oh.
 
 [01:28:29] John C. Mankins:  
 That's just the hardware.
 
 [01:28:30] Art Bell:  
-Oh,
+Oh.
 
 [01:28:32] John C. Mankins:  
 If you add in the launch cost, then that number goes up. But your point is well taken. It costs a lot right now using existing launchers to launch things into space.
@@ -644,7 +644,7 @@ If you add in the launch cost, then that number goes up. But your point is well 
 Right, isn't that kind of the key to almost everything we want to do? Not just the space station, but whether we want to put solar power in space or whatever else we want to do, we've got to be able to find a way to get per pound down to something reasonable, don't we?
 
 [01:28:58] John C. Mankins:  
-Yeah, absolutely. Although I will say I'm a little bit of an iconoclast on this. In that I think that the cost of the hardware is as important as the cost of launch. A lot of people believe the cost of launch is the only thing that matters. But if the hardware is costing you $20,000 or $30,000 a kilogram, and the launches costing you twenty or- $10,000 or $20,000 a kilogram-they're both really important.
+Yeah, absolutely. Although I will say I'm a little bit of an iconoclast on this. In that I think that the cost of the hardware is as important as the cost of launch. A lot of people believe the cost of launch is the only thing that matters. But if the hardware is costing you $20,000 or $30,000 a kilogram, and the launches costing you twenty or- $10,000 or $20,000 a kilogram - they're both really important.
 
 [01:29:24] Art Bell:  
 Sure.
@@ -866,7 +866,7 @@ Yeah, there's been so much progress in the last 20 years in computing and in mec
 Yeah.
 
 [01:46:37] John C. Mankins:  
-Think about what an ant colony can accomplish. An individual ant is very little, but a colony of ants can do amazing things. Well, similarly, collections of very intelligent-sorry, insect class intelligent, but very capable modular robots could do amazing things in space.
+Think about what an ant colony can accomplish. An individual ant is very little, but a colony of ants can do amazing things. Well, similarly, collections of very intelligent - sorry, insect-class intelligent, but very capable modular robots could do amazing things in space.
 
 [01:46:58] Art Bell:  
 So then, in the bigger picture, you're more of a fan of not necessarily the Manned Program, is that correct?
@@ -881,7 +881,7 @@ Right.
 I'm a, I'm very, very even-handed on that subject. I think there are lots of things that only people can do, like science, like discovery, like research, and there are lots of other things that machines do very, very well.
 
 [01:47:33] Art Bell:  
-Well, explain to me how this concept of insect intelligent, smaller robotic things would, how would that work?
+Well, explain to me how this concept of insect intelligent, smaller robotic things would - how would that work?
 
 [01:47:44] John C. Mankins:  
 Well, as a good example, let's come back to the idea of a solar power satellite. In the seventies, the concepts that were looked at were like stick-built homes or stick-built skyscrapers. You had pieces that were dumb, and you had workers, and you had factories, and the pieces got put together either in the factory or out on the field with people doing welding and you know turning wrenches and so on, quite similar to the way that the space station operations were done earlier this week, and it takes a lot of effort to put together systems in that way. If you instead think of a collection of spacecraft elements that they looked like say a set of plates like tiles in a tile floor, but instead of being dumb, let's suppose each of the tiles in your tile floor was smart, so they could position themselves and sort of take their place in the mosaic without needing any kind of assistance from a factory or from a construction crew, you can envision remarkably large space solar power systems sort of assembling themselves out of a kit once they get into space and get to the right location.
@@ -905,34 +905,34 @@ Huh.
 So they have to dumb down to do these remarkable formations. But I don't know if you've ever seen synchronized skating or synchronized swimming. Quite.
 
 [01:49:53] Art Bell:  
-I have. Yes, I have. Then it's just sad to me that we're not. I mean, you've already mentioned so much that we're we could be doing, but we're not doing. Now, is it politics of within NASA that is propelling us in this single minded, not necessarily efficient direction?
+I have. Yes, I have. Then it's just sad to me that we're not. I mean, you've already mentioned so much that we're we could be doing, but we're not doing. Now, is it politics of within NASA that is propelling us in this single-minded, not necessarily efficient direction?
 
 [01:50:17] John C. Mankins:  
-Well, it's just a question of tactical priorities. I don't think it's at all politics. I don't think it's in any way related to one party or another or one vision or another per se. It's a it's just a question of tactical emphasis.
+Well, it's just a question of tactical priorities. I don't think it's at all politics. I don't think it's in any way related to one party or another or one vision or another per se. It's a - it's just a question of tactical emphasis.
 
 [01:50:32] Art Bell:  
-Yes, but that the tactical emphasis is decided by those in you know high management positions or even national.
+Yes, but that - the tactical emphasis is decided by those in, you know, high management positions or even national.
 
 [01:50:41] John C. Mankins:  
-It's certainly a judgment question, but it's I just wouldn't characterize it as a political question. It's a question of judgment.
+It's certainly a judgment question, but it's - I just wouldn't characterize it as a political question. It's a question of judgment.
 
 [01:50:48] Art Bell:  
 Well, then is our judgment flawed?
 
 [01:50:52] John C. Mankins:  
-Well, as we mentioned before, it if you looked at it as sort of an investment within any major organization, you tend to see any large, sort of future-looking organization spending five, ten, or fifteen percent of its total resources each year on its farther-term future, and that's just sort of a healthy kind of level, depending on the business.
+Well, as we mentioned before, it - if you looked at it as sort of an investment within any major organization, you tend to see any large, sort of future-looking organization spending 5, 10, or 15% of its total resources each year on its farther-term future, and that's just sort of a healthy kind of level, depending on the business.
 
 [01:51:19] Art Bell:  
 And the percentage that NASA is spending now?
 
 [01:51:21] John C. Mankins:  
-No, no, no. But I'm just saying that would make a that'd be well.
+No, no, no. But I'm just saying that would make a - that'd be - well -
 
 [01:51:24] Art Bell:  
 I understand. So I'm following up and asking, what is NASA spending in that department?
 
 [01:51:29] John C. Mankins:  
-These days, it's substantially less. I don't know the precise number, but it's substantially less. In the Apollo era, NASA spent about ten percent of its budget on the farther-term future.
+These days, it's substantially less. I don't know the precise number, but it's substantially less. In the Apollo era, NASA spent about 10% of its budget on the farther-term future.
 
 [01:51:45] Art Bell:  
 But so what happened? What happened?
@@ -941,7 +941,7 @@ But so what happened? What happened?
 Well, it's just a question of having a lot of obligations of for current programs, things like finishing station assembly, and a lot of ongoing science programs, and at the same time wanting to accelerate the development of the shuttle replacement and to move forward on the new launcher, the capsule and the booster.
 
 [01:52:08] Art Bell:  
-Yes, but it the fact that we're not spending that money, or at least ten percent, in the direction you talked about, isn't that? I mean, failure or waste almost becomes a self fulfilling prophecy.
+Yes, but it - the fact that we're not spending that money, or at least 10%, in the direction you talked about, isn't that? I mean, failure or waste almost becomes a self-fulfilling prophecy.
 
 [01:52:24] John C. Mankins:  
 And the dilemma is all the statistics going back both on the NASA side and in defense and in industry, suggests that if you're not spending that kind of money, your future programs are going to be in some difficulty. You end up with a lesser understanding of the technical issues that you face, not today but tomorrow, and that leads to cost problems in the future.
@@ -974,7 +974,7 @@ I would.
 I don't want to get you in trouble here.
 
 [01:55:07] John C. Mankins:  
-No, I understand. I'm and I appreciate that. But I think that NASA is as forward looking as it ever was. The question is, what's its? How far is its reach? So you know, in it's in thinking about the farther term future, you can think about you know retire. You can think about your retirement, and you can put away one percent of your income towards your retirement, or you can put away ten percent of your income towards your retirement. It's not that you're not thinking about you know your future twenty years from now. Question is, how much are you investing in twenty years from now, versus how much you're investing in for today? And the difference is not so much one of the longer term perspective, but rather what's the investment portfolio, what's the balance in the investments between the near term and the farther term.
+No, I understand. I'm - and I appreciate that. But I think that NASA is as forward looking as it ever was. The question is, what's its - how far is its reach? So you know, in it's in thinking about the farther term future, you can think about you know retire. You can think about your retirement, and you can put away one percent of your income towards your retirement, or you can put away ten percent of your income towards your retirement. It's not that you're not thinking about you know your future twenty years from now. Question is, how much are you investing in twenty years from now, versus how much you're investing in for today? And the difference is not so much one of the longer term perspective, but rather what's the investment portfolio, what's the balance in the investments between the near term and the farther term.
 
 [01:55:57] Art Bell:  
 Well, the difference is that if it's one percent along with inflation, you're probably going to starve to death when you get to be sixty-five.
@@ -992,7 +992,7 @@ Yeah, certainly from my perspective, I think that the investment portfolio has t
 And furthermore, since the monies aren't available for these developing these other ideas, nobody bothers. I mean, if they come up with a really good idea, whether it's a StarTram or anything else, they're not going to pursue it because there's not going to be any money available for it.
 
 [01:56:47] John C. Mankins:  
-And so that they just kind of languish. Yeah, no, that's true. Although you know, there's still small amounts of money. There's still some very novel things that are being done. For example, the NASA Institute for Advanced Concepts and by a number of the NASA centers, and a lot of very very smart people.
+And so that they just kind of languish. Yeah, no, that's true. Although you know, there's still small amounts of money. There's still some very novel things that are being done. For example, at the NASA Institute for Advanced Concepts and by a number of the NASA centers, and a lot of very, very smart people.
 
 [01:57:07] Art Bell:  
 Well, I'm sure there are. It's just that as I mentioned, they're really almost prohibited from pursuing these things without everything takes money.
@@ -1040,7 +1040,7 @@ Correct.
 Yeah. The central challenge. There are a couple of central challenges with that particular architecture. One, obviously, it's going to work when the sun is shining, but you do have challenges with regard to when the sun is not shining. Namely, you need a considerable amount of energy storage. The other challenge is that it won't necessarily work for all locations in the world, and there are some technical risks with regard to taking large amounts of power-gigawatts, hundreds of gigawatts of power-across some international boundaries, some geopolitical issues. So the fundamental trade there's always going to be an increasing demand. I mean, I think for the rest of the century, for more and more solar power on the ground. The more fundamental competition is between the energy storage systems that you need for ground solar power and other competing technologies, whether it's you know carbon sequestration or solar power satellite.
 
 [02:03:44] Art Bell:  
-And you think solar powered satellites will, for example, John, in Nevada, where I'm from, or in Arizona, as you point out, or that part of the country generally, you have in excess of 300 days of sunshine, usually. And when you don't have sun, you usually have wind. You also have a great deal-about 90 percent-in the case of Nevada, of government land. That's an awful lot of area where you could put an awful lot of solar and wind power.
+And you think solar-powered satellites will, for example, John, in Nevada, where I'm from, or in Arizona, as you point out, or that part of the country generally, you have in excess of 300 days of sunshine, usually. And when you don't have sun, you usually have wind. You also have a great deal - about 90% - in the case of Nevada, of government land. That's an awful lot of area where you could put an awful lot of solar and wind power.
 
 [02:04:13] John C. Mankins:  
 Yeah. No.
@@ -1049,7 +1049,7 @@ Yeah. No.
 So, I mean, how does that add up compared to doing it from space?
 
 [02:04:18] John C. Mankins:  
-The challenge. It the best recent study was actually done by the European Space Agency. They looked at a very similar scenario where they would, and they didn't take into account any kind of geopolitical issues. They looked at the engineering of putting a very very large solar array in North Africa, large enough, a hundred gigawatts, so that it would provide a substantial fraction of the energy for Europe, and then bringing that energy around, say, through the Middle East or up through Spain, through large cables, power cables, high voltage cables. Compared that to the space solar power case, and they ended up with about a wash. That, i.e., the cost of the two approaches, if you included the energy storage, because it's such a stupendous amount of power that you've got to store, that it turned out the costs were about equal.
+The challenge. It - the best recent study was actually done by the European Space Agency. They looked at a very similar scenario where they would, and they didn't take into account any kind of geopolitical issues. They looked at the engineering of putting a very very large solar array in North Africa, large enough, a hundred gigawatts, so that it would provide a substantial fraction of the energy for Europe, and then bringing that energy around, say, through the Middle East or up through Spain, through large cables, power cables, high voltage cables. Compared that to the space solar power case, and they ended up with about a wash. That, i.e., the cost of the two approaches, if you included the energy storage, because it's such a stupendous amount of power that you've got to store, that it turned out the costs were about equal.
 
 [02:05:09] Art Bell:  
 Okay, east of the Rockies, you're on the air with John Mankins. Hi.
@@ -1073,28 +1073,28 @@ I wonder if we could convert the liquid storage tanks on the shuttle type mechan
 All right. What about that, John? I've heard that proposal made by many.
 
 [02:06:08] John C. Mankins:  
-Yeah, and there's a very nice website which has been up for a long time. It's a it's the Space Island Group has been looking at the potential use of the space shuttle's external tank for other purposes in space for a number of years. And I guess the trouble, the difficulty, of course, for the shuttle is that the rest of that infrastructure is already coming up on thirty years old and is at the end of its useful engineering life. And so replacing a particular element like the external tank, when there's only three four years left in the overall system, is kind of is problematic. It doesn't.
+Yeah, and there's a very nice website which has been up for a long time. It's a it's the Space Island Group has been looking at the potential use of the space shuttle's external tank for other purposes in space for a number of years. And I guess the trouble, the difficulty, of course, for the shuttle is that the rest of that infrastructure is already coming up on thirty years old and is at the end of its useful engineering life. And so replacing a particular element like the external tank, when there's only three, four years left in the overall system, is kind of - is problematic. It doesn't really matter.
 
 [02:06:53] Art Bell:  
-That would have been a viable idea though years ago,
+That would have been a viable idea though years ago -
 
 [02:06:56] John C. Mankins:  
-If it had been designed in. You know, if you go back to the decisions that were made during the Nixon administration, to in the face of strong budget cuts from the White House at that time, if you could go back then and somehow get a little extra money, another you know billion dollars, and design that in, then you could have done it. But putting it in after the fact is just very very hard.
+If it had been designed in. You know, if you go back to the decisions that were made during the Nixon administration, to in the face of strong budget cuts from the White House at that time, if you could go back then and somehow get a little extra money, another, you know, $1 billion, and design that in, then you could have done it. But putting it in after the fact is just very, very hard.
 
 [02:07:21] Art Bell:  
-Got it. Okay. First time caller line. Your turn with John Mankins. Hi. Hello.
+Got it. Okay. First-time caller line. Your turn with John Mankins. Hi. Hello.
 
 [02:07:28] Caller 6:  
 Hello.
 
 [02:07:29] Art Bell:  
-First time caller line, yes.
+First-time caller line, yes.
 
 [02:07:31] Caller 6:  
 Yes, hi. I was listening about that design where the tube in the space, everything using electromagnetics. One based on the Earth, and the other one based in space. I wanted to know, basically, lines of flux that propagate don't propagate straight. They're more of a clover leaf when they come off, going from north to south or from south to north, whichever. So, how would you solve the problem of that tube wanting to roll off to the edges? If you hold two magnets together, they hold together fine as long as you got a hold of them. But the second you let go, they move off to one side or the other. So, how would you solve a problem like that? I just was wondering.
 
 [02:08:20] John C. Mankins:  
-Yeah, it's a the guy in question here. His name is Jim Powell, and I would actually for details I would refer you to his patent because he does have a patent on the StarTram. But the simple answer is that the electromagnetic system is actively controlled. So, I mean, you're absolutely right. If you take two permanent magnets that are not in some way controlled, and you get them, you try to get them to sort of float on top of each other, it won't work. It's like an egg standing on the pointing end. It wants to slip off one way or the other.
+Yeah, it's a - the guy in question here. His name is Jim Powell, and I would actually for details I would refer you to his patent because he does have a patent on the StarTram. But the simple answer is that the electromagnetic system is actively controlled. So, I mean, you're absolutely right. If you take two permanent magnets that are not in some way controlled, and you get them, you try to get them to sort of float on top of each other, it won't work. It's like an egg standing on the pointing end. It wants to slip off one way or the other.
 
 [02:08:55] Art Bell:  
 That's right.
@@ -1112,7 +1112,7 @@ Wildcard.
 Yes.
 
 [02:09:26] Caller 7 (Steve):  
-Oh, hi, Art. This is Steve in Los Angeles. How you doing?
+Oh, hi, Art. This is Steve in Los Angeles. How are you doing?
 
 [02:09:29] Art Bell:  
 Fine, Steve.
@@ -1142,19 +1142,13 @@ Okay, John. Hi. Are you aware that NASA produced a TV show, and in that show the
 What program was that? I'm curious.
 
 [02:10:02] Caller 7 (Steve):  
-That's Los Angeles TV show in the late 70s. It might have been on Channel 11. They showed everyone. I just like to point out real quickly one that really caught my attention because I saw James McDivitt on a TV interview previous to this show, in which he said he took a picture of a cylindrical object with an appendage coming out the side, like a Coke can with a straw coming out the side. And when he got back to Houston, they said, "No, we don't have anything like that." And then NASA's show, you know, produced at the top of the show, they had a claim, a disclaimer, said, you know, this may alarm some people, and they went one by one through all the flights, and they said, and here James McDivitt, and boy, I said, oh boy, and there it was, just like he said, a cylindrical object with an appendage, and every flight to and from the moon, they showed all the objects. So where has that information gone? I can't be the only one that saw the show. I mean, that information needs to be brought to the public.
+That's Los Angeles TV show in the late '70s. It might have been on Channel 11. They showed everyone. I'd just like to point out real quickly one that really caught my attention because I saw James McDivitt on a TV interview previous to this show, in which he said he took a picture of a cylindrical object with an appendage coming out the side, like a Coke can with a straw coming out the side. And when he got back to Houston, they said, "No, we don't have anything like that." And then NASA's show, you know, produced at the top of the show, they had a claim, a disclaimer, said, you know, this may alarm some people, and they went one by one through all the flights, and they said, and here James McDivitt, and boy, I said, oh boy, and there it was, just like he said, a cylindrical object with an appendage, and every flight to and from the moon, they showed all the objects. So where has that information gone? I can't be the only one that saw the show. I mean, that information needs to be brought to the public.
 
 [02:10:58] Art Bell:  
 Are you sure that was a NASA production?
 
 [02:11:00] Caller 7 (Steve):  
-NASA,
-
-[02:11:01] Art Bell:  
-Actually, an-
-
-[02:11:02] Caller 7 (Steve):  
-Absolutely NASA produced show. Absolutely.
+NASA production. Actually, an absolutely NASA-produced show. Absolutely.
 
 [02:11:05] Art Bell:  
 Okay, John, are you at all familiar with that?
@@ -1166,7 +1160,7 @@ No, no, I've never heard of such a thing, but I have to say, I wasn't with NASA 
 No,
 
 [02:11:24] John C. Mankins:  
-It just- NASA wouldn't ordinarily do a program like that. It's just it's not like NASA. NASA would support other media activities, but
+It just - NASA wouldn't ordinarily do a program like that. It's just it's not like NASA. NASA would support other media activities, but
 
 [02:11:34] Art Bell:  
 I would have to agree with you. It doesn't sound like it would be NASA. West of the Rockies, you're on the air with John Mankins. Hello.
@@ -1190,7 +1184,7 @@ Well, the reason I asked that is you were talking earlier about smaller objects 
 It would depend on whether or not you could get enough power to get a meaningful payload up there. It's a challenge. It's a challenge. The these modular robots that we were talking about earlier, they tend to you know sort of be really successful if it's sort of human size and larger, so like 100 kilograms, 100 pounds to 1,000 pounds, the kinds of light craft that Leik was looking at are much much smaller.
 
 [02:14:27] Art Bell:  
-Okay, first time
+Okay, first-time -
 
 [02:14:28] John C. Mankins:  
 They're like Mylar balloons. They're a little bit like Mylar balloons that are pushed or accelerated by a beam of light, a laser beam.
@@ -1295,7 +1289,7 @@ I had a question. It's a little on the smaller scale about solar energy, and lik
 Mm-hmm. Okay. Well, let's try and answer that, and then I don't know, even expand it to a home, for example. I could actually answer that. I well, no, I can't. I don't know what it takes today, John.
 
 [02:21:36] John C. Mankins:  
-Well, nominally, if you want to run your home, you need something like depending on the size of the home, something from like three to five kilowatts. Depending on what you do at night, for the there's a lot of a great many websites these days that offer insight or information into what you can do with home solar photovoltaic systems. The production is so high, and the market has just grown so much in the last five ten years. In general, the efficiencies are going to be something like ten to twenty percent, which means something like ten to twenty percent of the sunlight which falls on that part of your roof is going to be turned into voltage. And so, if the if it's the middle of the day, so it's not in the afternoon, if it's the middle of the day, you might get a hundred or two hundred watts per square yard of solar array, and so it would depend on how much power that you want to have come from solar versus from the grid.
+Well, nominally, if you want to run your home, you need something like depending on the size of the home, something from like 3 to 5 kilowatts. Depending on what you do at night, for the - there's a lot of - a great many websites these days that offer insight or information into what you can do with home solar photovoltaic systems. The production is so high, and the market has just grown so much in the last five, ten years. In general, the efficiencies are going to be something like 10 to 20%, which means something like 10 to 20% of the sunlight which falls on that part of your roof is going to be turned into voltage. And so, if the - if it's the middle of the day, so it's not in the afternoon, if it's the middle of the day, you might get 100 or 200 watts per square yard of solar array, and so it would depend on how much power that you want to have come from solar versus from the grid.
 
 [02:22:41] Art Bell:  
 And for her question, there are all kinds of spiffy new products on the market today that run, for example, small fountains and lights that will stay on all night and that sort of thing. There are all kinds of things like that out there right now. But when you're talking about powering a whole house, it takes actually a lot more than people imagine. You use more power than you imagine that way. Wildcard line, you're on the air with John Mankins. Hi,
@@ -1394,7 +1388,7 @@ Oh gosh! This is an incredible accomplishment, sir, which you have achieved at t
 Fire away.
 
 [02:31:32] David Kagan:  
-John. It's a genuine privilege to speak with you, and I would like to ask you, sir, if you have read the U.S. Office of Technology Assessment evaluation of solar power satellites. This was published in the early '80s by the U.S. Congress. Have you read that document, sir?
+John, it's a genuine privilege to speak with you, and I would like to ask you, sir, if you have read the U.S. Office of Technology Assessment evaluation of solar power satellites. This was published in the early '80s by the U.S. Congress. Have you read that document, sir?
 
 [02:31:55] John C. Mankins:  
 You bet. The OTA report, 1980 or '81. I have a copy.
@@ -1454,13 +1448,13 @@ Hi, George. Hi, John.
 Hi.
 
 [02:35:22] Caller 15:  
-I have a point to make. It's kind of a question and a comment. I guess it comes down to, I guess, effectively being able to do some of the research or, you know, put funds into not so much the institutional level or government level, but even, you know, sort of free enterprise inventors or, you know, guys out of the shops that have these sort of good ideas. Has NASA ever looked at using a approach that's similar to what the Defense Department does for, you know, autonomous vehicles and such? Have you ever thought about putting money into, say, you know, competition based, you know, public input?
+I have a point to make. It's kind of a question and a comment. I guess it comes down to, I guess, effectively being able to do some of the research or, you know, put funds into not so much the institutional level or government level, but even, you know, sort of free enterprise inventors or, you know, guys out of the shops that have these sort of good ideas. Has NASA ever looked at using a approach that's similar to what the Defense Department does for, you know, autonomous vehicles and such? Have you ever thought about putting money into, say, you know, competition-based, you know, public input?
 
 [02:36:05] Art Bell:  
-Kind of like I think you mean is kind of like a DARPA thing.
+Kind of like, I think he means kind of like a DARPA thing.
 
 [02:36:08] John C. Mankins:  
-No, no, I understood. Well, I have to say, you know, it's just to be-it's not the right personal pronoun since I'm no longer with NASA. But there is a thing called the Centennial Challenges, which is a current program out of NASA headquarters, and they have what are really relatively minor prizes being offered for in a variety of different areas, like a half a dozen different areas. One of them does involve power beaming, and it's related to the idea of space elevators, where you would beam power. The competition is to beam power to a machine that would ascend a cable like a space elevator, going up the strands of the buckminsterfullerene tube. So there is a small competition in that area at this time. I don't know of any others, though, that are related to space solar power.
+No, no, I understood. Well, I have to say, you know, it's just to be - it's not the right personal pronoun since I'm no longer with NASA. But there is a thing called the Centennial Challenges, which is a current program out of NASA headquarters, and they have what are really relatively minor prizes being offered for in a variety of different areas, like a half a dozen different areas. One of them does involve power beaming, and it's related to the idea of space elevators, where you would beam power. The competition is to beam power to a machine that would ascend a cable like a space elevator, going up the strands of the buckminsterfullerene tube. So there is a small competition in that area at this time. I don't know of any others, though, that are related to space solar power.
 
 [02:37:06] Art Bell:  
 Okay, you have a website, right?
@@ -1472,19 +1466,19 @@ I do.
 And what is on that website?
 
 [02:37:13] John C. Mankins:  
-There's a and in fact, I had an update to the one that's listed on your. And the question: What the hell did I do?
+There's a - and in fact, I had an update to the one that's listed on your - and the question: What the hell did I do?
 
 [02:37:22] Art Bell:  
 Our website.
 
 [02:37:23] John C. Mankins:  
-The one that you had listed on your website, is a link actually to my consulting site,
+The one that you had listed on your website is a link actually to my consulting site,
 
 [02:37:30] Art Bell:  
 Ah.
 
 [02:37:32] John C. Mankins:  
-Which is a different one. If you go to a another website, which is the `www.spacepowerassociation.org`, that's a new website that we're building for the SunSat Energy Council, and provides information on the space solar power and on the council. And there's the old website, which is also still current, which is I think it's `sunsatenergycouncil.org` or `sunsat.org`.
+Which is a different one. If you go to another website, which is the `www.spacepowerassociation.org`, that's a new website that we're building for the SunSat Energy Council, and provides information on the space solar power and on the council. And there's the old website, which is also still current, which is I think it's `sunsatenergycouncil.org` or `sunsat.org`.
 
 [02:38:03] Art Bell:  
 All right. Well, it has been an absolute pleasure having you here, John. We will do it again for sure. So thank you for staying up late, and thank you for informing us, my friend.
