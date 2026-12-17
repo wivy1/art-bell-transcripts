@@ -813,7 +813,7 @@ I scanned it and I sent it to Keith now. Keith usually listens to the show. Keit
 Also up, by the way, is the version of the book online book by Joseph Firmage. Keith has translated it and put it up on our website because we've got a lot of, you know, we've really got a lot of bandwidth. It says here in fine print. So we've got it up there for you, Joseph Firmage. Very interesting guy. All right, back to my guest, Alex Heard. Alex, you should be wired. You can get on the net, right?
 
 [00:44:58] Alex Heard:  
-I'm on it right now. As long as we're talking at the net, can we? Can you mention my nifty website?
+I'm on it right now. As long as we're talking at the net, can you mention my nifty website?
 
 [00:45:04] Art Bell:  
 Aren't we linked to it?
@@ -828,13 +828,13 @@ Oh well, listen. You're on my site. That's probably better than being on some of
 Oh great!
 
 [00:45:16] Art Bell:  
-A lot of them. So people will go to my site and just scroll down to the name Alex Heard. My audience is very used to this. Just click on `www.apocalypseprettysoon.com`, or Apocalypse Pretty Soon. The book, Travels in End-Time America. That Apocalypse- So that's a subtitle, I guess. Travels in End-Time America.
+A lot of them. So if people will go to my site and just scroll down to the name Alex Heard. My audience is very used to this. Just click on `www.apocalypseprettysoon.com`, or Apocalypse Pretty Soon. The book, Travels in End-Time America. That Apocalypse- So that's a subtitle, I guess. Travels in End-Time America.
 
 [00:45:41] Alex Heard:  
 Right.
 
 [00:45:42] Art Bell:  
-Absolutely excellent. And so my folks can go down and read much more about you and your book, and even order it at `Amazon.com` right across right through my website. It's being wired is wonderful, huh?
+Absolutely excellent. And so my folks can go down and read much more about you and your book, and even order it at `Amazon.com` right through my website. Being wired is wonderful, huh?
 
 [00:45:57] Alex Heard:  
 It's fun. Tell me when the ghost picture is.
@@ -1038,7 +1038,7 @@ You know, we used to chase the damn things in Volkswagen, in a Volkswagen.
 Not your best choice of vehicle.
 
 [00:51:56] Art Bell:  
-Why? It was the only one we had at the time. We were out of our mind. We actually we chased some tornadoes all the way up into Oklahoma, you know, out of the Panhandle.
+Why? It was the only one we had at the time. We were out of our mind. Actually, we chased some tornadoes all the way up into Oklahoma, you know, out of the Panhandle.
 
 [00:52:07] Alex Heard:  
 Yeah.
@@ -1227,7 +1227,7 @@ And the picture was taken on Denton Road, which is very notorious around here fo
 Yes.
 
 [01:01:56] Caller 1 (Jeff Burden):  
-And we're all just goofing around late one night, and we're like, "Hey, so we get our pictures taken by the sign and Denton Road." So we're just you know, grabbing a lot of pictures, no big deal. And about I guess a week later, maybe two weeks later, we got the film developed, and oh my.
+And we're all just goofing around late one night, and we're like, "Hey, so we get our pictures taken by the sign on Denton Road." So we're just you know, grabbing a lot of pictures, no big deal. And about I guess a week later, maybe two weeks later, we got the film developed, and oh my.
 
 [01:02:15] Art Bell:  
 Now that
