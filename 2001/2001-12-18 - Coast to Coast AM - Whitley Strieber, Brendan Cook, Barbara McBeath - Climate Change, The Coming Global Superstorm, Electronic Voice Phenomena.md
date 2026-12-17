@@ -2031,7 +2031,7 @@ Hi. This is almost as chilling as Some Velvet Morning, Art.
 Sure it is.
 
 [02:28:27] Caller 2:  
-Oh yeah. I want to ask your guests. Whatever happened to Doctor Rod? Is I believe, was his name?
+Oh yeah. I want to ask your guests. Whatever happened to Dr. Raudive, I believe, was his name?
 
 [02:28:35] Brendan Cook:  
 Oh, Raudive?
