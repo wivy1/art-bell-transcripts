@@ -725,52 +725,46 @@ Yes, indeed. Well, it's been can't
 Regret you know because I'm having to take the heat now that he took for so long and
 
 [00:39:50] Art Bell:  
-That's right that's right
+That's right, that's right.
 
-[00:39:52] Jesse Marcel Jr.:  
-And
-
-[00:39:53] Art Bell:  
-Poor old you you were just 12 years old yeah
+[00:39:52] Art Bell:  
+And poor old you, you were just 12 years old.
 
 [00:39:55] Jesse Marcel Jr.:  
-Just a little kid you know here here it is you know 50 years later
+Yeah, just a little kid, you know. Here, here it is, you know, 50 years later.
 
 [00:39:59] Art Bell:  
-A little foggy eyed at one or two in the morning
-
-[00:40:01] Jesse Marcel Jr.:  
-And
+A little foggy-eyed at one or two in the morning
 
 [00:40:01] Art Bell:  
-Trying to always recollect things from yikes
+And trying to always recollect things from... Yikes.
 
 [00:40:05] Jesse Marcel Jr.:  
-Right
+Right.
 
 [00:40:06] Art Bell:  
-All right let me take one quick call and see if somebody's got a question for you wildcard line you're on the air with Dr Jesse Marcel hello
+All right, let me take one quick call and see if somebody's got a question for you. Wildcard line, you're on the air with Dr. Jesse Marcel. Hello.
 
 [00:40:14] Caller 1:  
-Hi how you doing tonight Art
+Hi, how you doing tonight, Art?
 
 [00:40:15] Art Bell:  
-Fine where are you sir
+Fine. Where are you, sir?
 
 [00:40:16] Caller 1:  
-I'm in Las Vegas
+I'm in Las Vegas.
 
 [00:40:18] Art Bell:  
-Las Vegas all right
+Las Vegas, all right.
 
 [00:40:20] Caller 1:  
 Yep I just am fascinated that you have a Jesse on the show tonight Junior it's beautiful and I was just wondering when he handled any of that material Did he get a hold of any soft materials, and did he get sick later, him or his deck?
 
 [00:40:37] Art Bell:  
-All right, that's good. Did anybody get ill, or any any anything at all unusual that you would attribute to the handling of that material? Yeah, people
+All right, that's good. Did anybody get ill, or any any anything at all unusual that you would attribute to the handling of that material?
 
 [00:40:44] Jesse Marcel Jr.:  
-Asked about about this, but no, there was no no unusual events there. Yeah, they asked me to have any strange odor. No, I don't recall anything like that, and certainly no sickness that I could attribute to that. No strange viruses, I guess.
+Yeah, people asked about about this, but no, there was no no unusual events there. Yeah, they asked me, "Did it have any strange odors?" No, I don't recall anything like that, and certainly no sickness that I could attribute to that. No strange viruses, I guess.
 
 [00:41:00] Art Bell:  
 The again going back to that material, the anomalous material that seemed to snap back into shape. If if you didn't do that and you didn't note that, the movie I'm trying to recall had some young lady, I think, who did that, and the details are kind of foggy right now. But did you hear anything at all about that? Yeah,
