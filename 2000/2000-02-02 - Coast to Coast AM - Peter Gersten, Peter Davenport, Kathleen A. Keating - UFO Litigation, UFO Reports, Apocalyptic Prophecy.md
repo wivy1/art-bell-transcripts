@@ -585,9 +585,7 @@ That's true, and he was he had such I don't know a plethora of information that 
 Yeah, I know.
 
 [00:42:05] Kathleen A. Keating:  
-So
-
-Heavy. It's it's. He didn't like to alarm people, and some of that those things that that he and I discussed are certainly beyond alarming. And I think it's facing humanity now, and and I think that we're at the point, probably, because of Father Martin's death, we need to get this out. He was a major source for this, and I think it's time that, with the UFOs and whatever they are, and whoever is flying them, and so forth, and whatever the government is doing with the tie in there, we need to get it out. People have the right to know.
+So heavy. It's it's. He didn't like to alarm people, and some of that those things that that he and I discussed are certainly beyond alarming. And I think it's facing humanity now, and and I think that we're at the point, probably, because of Father Martin's death, we need to get this out. He was a major source for this, and I think it's time that, with the UFOs and whatever they are, and whoever is flying them, and so forth, and whatever the government is doing with the tie in there, we need to get it out. People have the right to know.
 
 [00:42:42] Art Bell:  
 I was I guess I can say this much. I was approached with some information that I took to Father Martin,
@@ -1929,9 +1927,7 @@ Hi.
 How are you tonight?
 
 [01:57:09] Kathleen A. Keating:  
-All
-
-Right. How are you?
+All right. How are you?
 
 [01:57:11] Caller 1 (Chris):  
 Fine, thank you. My name is Chris, and I'm in Long Beach, California. And I'm someone that has traveled the world. I have lived a very fortunate life as the son of a very wealthy man, and I attribute most of my knowledge about life because of my travels. And I've concentrated when I traveled to study people and the way we live, and and to study our relationship with the earth. And something unique about my life, which has been increasing over the past year, are clairvoyant experiences that I've never shared with anyone except Linda Moulton Howe, outside of my own family, and this includes also healing animals, pets in the neighborhood, freeing them from disease, and it's nothing that I can control. It's something that something happens to me. I know it's something I should do, and I see an injured animal and I do it, or I'll have these visions just shortly before I wake up of something that will happen that day, and I'm able to give exact details of an incident and tell someone in my family something that will happen to them that has prevented injury, and even fires. in automobiles and car accidents that happen later on in the day. I've told about it first thing in the morning. 
@@ -2615,9 +2611,7 @@ And in 1983, we talk about the triangular shapes, art, and flying at tree level.
 I've heard stories like this before.
 
 [02:36:11] Caller 9 (Julia):  
-This
-
-Is the truth.
+This is the truth.
 
 [02:36:12] Art Bell:  
 Right.
