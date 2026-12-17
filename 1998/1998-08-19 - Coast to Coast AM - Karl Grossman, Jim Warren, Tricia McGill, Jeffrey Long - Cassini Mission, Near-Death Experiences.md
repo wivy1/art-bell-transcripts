@@ -305,10 +305,10 @@ Gentlemen, our hour is up. Look, is there? You would like them to contact their 
 Well, it's more than that. To get the U.S. Department of Energy, which has the equipment, to get out there, we can trust them. Give us readings. If the government is not going to do it, universities with physics departments with the proper equipment, people can be deployed. We got to find out.
 
 [00:35:36] Art Bell:  
-Look, my fax machine and the conduit to me is open. So if there's anybody checking radiation levels and we get any information, I'll pass it on. If you get any more information, you guys call me. We'll go from there. All right. Right. All right. Thank you all, and good night, gentlemen. And thank you very much for coming on. That's it. Now you've heard it. It may be completely groundless, but sort of sounded like there might be something to it. I'm Art Bell. This is Coast to Coast
+Look, my fax machine and the conduit to me is open. So if there's anybody checking radiation levels and we get any information, I'll pass it on. If you get any more information, you guys call me. We'll go from there. All right. Right. All right. Thank you all, and good night, gentlemen. And thank you very much for coming on. That's it. Now you've heard it. It may be completely groundless, but sort of sounded like there might be something to it. I'm Art Bell. This is Coast to Coast AM.
 
 [00:36:44] Ross Mitchell:  
-Art Bell. From east of the Rockies, call at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach at area code 702-727-1222.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222.
 
 [00:37:09] Art Bell:  
 Good morning. Anybody out there think of any subject that is really more important to us inside than whether we live after we die, whether we continue to exist, whether we come back as something else or somebody else, or whether it's just lights out. Good night. Worms crawl in and worms crawl out. It's, I suppose, life's biggest question. And tonight we're going to move toward a very controversial way of answering it. I have two guests coming up that were both inducted both of them agreeing to come on virtually at the last minute earlier today. Both of them well qualified to be discussing what they are discussing. So I will introduce them to you in a moment. You have heard the rumors of a drug which induces a near-death experience. I think I talked about that not long ago, and I told you there was a rumor out there running hard that such a drug existed. Well, tonight we are going to talk about generally about NDEs, and we are going to specifically touch on something which we are going to call drug X, because there is apparently such a drug. So I'll tell you about my guests and all of this in just a moment. Let's take care of a little bit of business. Good morning. It should be a fascinating morning. Strap in. All right, here they come. My guests are Dr. McGill, who is a clinical psychologist, she also holds a Ph.D. in hypnotherapy. She has, in the past, hosted her own talk show regarding psychology issues. We are, as well, joined by Dr. Jeff Long. He is a radiation oncologist. I don't know what that is. He'll have to tell us. I guess he treats cancer patients with radiation therapy. And both practice in Las Vegas. Both have had a long-term interest in the near-death experience (NDE). And we are going to be touching on some pretty things this evening. So as I said, strap in. Both of you, welcome. Let's see if we all can hear each other. Dr. McGill.
@@ -935,7 +935,7 @@ Absolutely.
 All right, stay right there, everybody. We are going to break here at the top of the hour. I have two guests, Dr. Tricia McGill, who is a clinical psychologist, and Dr. Jeff Long, who is an oncologist, radiation oncologist, and we're discussing near-death experiences. The really controversial part of this discussion lays ahead. Stay right where you are.
 
 [01:17:15] Ross Mitchell:  
-If you have a fax for Art Bell in the Kingdom of Nye Send it to him at area code 702-727-8499 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:18:06] Art Bell:  
 Once again, here I am. We're talking very seriously, talking about near death experiences. We have two guests right now, Dr. Tricia McGill, who is a clinical psychologist, and Dr. Jeff Long, who's a radiation oncologist. And they're both talking about NDEs. Dr. McGill has told us several stories now that seem, in some cases, irrefutable. People who have clinically died for varying periods of time, and then have seen things that they could not possibly have seen, things that were checked out and proven to be true. They have visited relatives. In one case, one woman who died saw a sneaker on a ledge outside of the building that she was in the hospital, and that was confirmed. Now, some of this sort of testimony and evidence really begins to seem irrefutable. We will continue with some of that and talk to Dr. Long about brain death, brain cell death, in a moment. I'm Art Bell, and this is Coast to Coast AM. All right, back now to my guests, Dr. Jeff Long and Dr. Tricia McGill, welcome back, both of you. Hi. Lots of good stories. I wanted to move to Dr. Long for a moment and ask Dr. Long. A lot of regular physicians, Doctor, stand up as we briefly touched on earlier, and they say, " Look, this whole NDE experience is easily explained. The brain dies, and it does so from the outside, moving inward to the more inner portions of the brain, and that accounts for the white light that people see. And there are endorphins released in a protective manner by the body to make the dying process, I guess, more physically palatable for a person, and there is really nothing more to this whole NDE thing than that. And I'm sure if they were to hear you deviate from that, they would no doubt take issue with you. Most of your colleagues would, wouldn't they?
@@ -1336,7 +1336,7 @@ Okay, Dr. Long, do you imagine that a board of physicians like yourself reviewin
 [01:49:32] Jeffrey Long:  
 Yes, absolutely. In fact, National Institute.
 
-[01:49:35] Ross Mitchell:  
+[01:49:35] Ross Mitchell (recording):  
 Call us toll free at 1-800-618-8255.
 
 [01:49:40] Jeffrey Long:  
@@ -1436,7 +1436,7 @@ I immediately called him to see what he knew about some of the history, and he t
 Well, look, I'll tell you something. Look, I've interviewed Doctor Moody many times, and trust me, he's never mentioned drug X. The two of you. Hold on. We're in a break. We'll be back. Take a rest. This is Coast to Coast AM.
 
 [01:56:23] Ross Mitchell:  
-Your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard Line at area code 702-727-1295. This is coast to the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:57:00] Art Bell:  
 That's exactly what it is. I'm Art Bell. Morning, everybody. We're treading some pretty strange ground here. Dr. Jeff Long, who's a toxicologist, and Dr. Tricia McGill, who's a psychologist, are my guests, and we are discussing something now called Drug X that is said to produce an NDE. And we'll get back to these two in a moment. It is a, it's definitely a wild subject. So stay right where you are. There is more to come. This is Coast to Coast AM, venturing out on what I call the cut edge. Now back to my guests. Welcome back, you two.
@@ -1721,7 +1721,7 @@ But before you might have been skeptical, but now you are a firm believer in OBE
 But and I'll pick up on that after the break here. We're at the bottom of the hour. Stand by. We'll be right back.
 
 [02:17:15] Ross Mitchell:  
-With Art Bell. Now again, here's Art.
+This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:17:28] Art Bell:  
 Once again, here I am. Good morning. We're going to begin taking calls shortly for Doctor Jeff Long and Doctor Tricia McGill. Now listen to me. Now listen to me very closely. When you call, even if you know what drug X is, don't name it. I repeat, do not name it. If you do, I'll blow you out of here like a bad wind. So that's the only caveat as I invite you to call in. Don't name this drug, even if you know what it is. I certainly didn't. All of this is new to me, and I've been interviewing people on NDEs for years, and I sure have never heard of it. But apparently, it's been around for years. So, with that caveat, we're going to shortly open the lines. I'm Art Bell, and this is Coast to Coast AM. You two are back on the air again. How you doing? You holding up okay?
@@ -1849,7 +1849,7 @@ Well, something doctor that something that adapted as the ages went on in order 
 [02:26:46] Tricia McGill:  
 Well, you know that's a distinct possibility. The way I kind of look at a lot of this sort of the possibility of brain chemicals and a part of the body actually being or the brain rather being identified as where an NDE takes place, I kind of feel that if I can just you know lay it out loud, God works in mysterious ways. I do believe in that, and I believe that if God created our brain, we have sort of a partnership in that, and He may have very well come up with a very true way for us to go to a different and very real plane of existence. In other words, just
 
-[02:27:31] Ross Mitchell:  
+[02:27:31] Ross Mitchell (recording):  
 First time callers area 702-727-1222.
 
 [02:27:37] Tricia McGill:  
@@ -2051,7 +2051,7 @@ Okay.
 All right. All right. Then both of you stand by. There are going to be many people out there who are going to want copies of this program. To get a copy of this program, I'm getting so many inquiries. Please call 1-800-917-4278. It's going to be a four hour program. Again, it's 1-800-917-4278. And when I say ride, you know, hey, want If you want to take a ride, I mean a real ride, I had a real sharp one, but boy, it was a real ride, believe me.
 
 [02:37:28] Ross Mitchell:  
-To talk with Art Bell in the Kingdom of Nye, from east to the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First line callers may reach Art at area code seven two seven twelve twenty two, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:38:38] Art Bell:  
 Do I scare you? I've had a number of faxes lately. People saying, you know, you really scare me. You actually scare me. Are these subjects that scary for you all? I'm curious. I don't work and live in a scary world. This doesn't scare me, but I can understand that it would. I guess it would scare a lot of people, wouldn't it? Anyway, my guests will be right back, and we're going to lay heavily into the phones this hour. All right, back to my guests now, Dr. Jeff Long and Dr. Tricia McGill. Dr. Long is a radiation oncologist. Dr. Tricia McGill is a clinical psychologist. The subject is a near death, and I'm not sure near death is an appropriate term exactly. And that's almost worth little discussion on its own. But I wanted to backtrack and provide closure for something. Dr. McGill, you said to me you now a believer in OBEs?
