@@ -905,28 +905,28 @@ Well, just because of how large they are, we can really disperse from each other
 All right, here we go. What have we got here?
 
 [01:25:45] Barbara McBeath:  
-On this one, you're going to hear Barry say, "Did you did the guards kill you, or did you kill yourself?" He was down in a place, a location that the prison called Siberia. It was solitary confinement, and but the response that Barry recorded is, "It sounds like I almost had the key."
+On this one, you're going to hear Barry say, "Did the guards kill you, or did you kill yourself?" He was down in a place, a location that the prison called Siberia. It was solitary confinement, and but the response that Barry recorded is, "It sounds like I almost had the key."
 
 [01:26:16] Art Bell:  
 Let's see. Here we go.
 
 [01:26:19] Barry (recording):  
-Did the guards kill you, or you kill yourself?
+Did the guards kill you, or did you kill yourself?
 
 [01:26:22] Unknown Speaker 3 (recording):  
 Now I want to save the key. Oh. Now I want to save the key. Now I want to save the key.
 
 [01:26:34] Art Bell:  
-Oh, that-that's extremely clear.
+Oh, that's extremely clear.
 
 [01:26:36] Barbara McBeath:  
 Very clear.
 
 [01:26:37] Art Bell:  
-I hear that very clearly, and it is. I almost had the key, and that would be something you would imagine a prisoner would think about. Listen one more time, folks.
+I hear that very clearly, and it is, "I almost had the key," and that would be something you would imagine a prisoner would think about. Listen one more time, folks.
 
 [01:26:48] Barry (recording):  
-Did the guards kill you, or you kill yourself?
+Did the guards kill you, or did you kill yourself?
 
 [01:26:51] Unknown Speaker 3 (recording):  
 Now I want to save the key. Now I want to say the key.
@@ -1316,7 +1316,7 @@ Brendan, you'll hear him. He dropped his recorder as he's walking in, and he say
 Oh, here we go.
 
 [01:53:15] Brendan Cook (recording):  
-Oh, I can't do this.
+Oh, that can't be good.
 
 [01:53:20] Art Bell:  
 Oh boy. That is chillingly clear.
@@ -1340,7 +1340,7 @@ So the clarity is very, very good, and it picks up very good. You know, almost t
 And here it is again.
 
 [01:54:00] Brendan Cook (recording):  
-Oh, I can't be good.
+Oh, that can't be good.
 
 [01:54:05] Unknown Speaker 8 (recording):  
 Good luck. Good luck. Good luck.
