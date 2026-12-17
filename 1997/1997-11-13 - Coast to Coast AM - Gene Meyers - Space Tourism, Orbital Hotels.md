@@ -476,10 +476,10 @@ My God, this is an exciting idea.
 That's going to drop the cost for the customers, you know, the actual clients. Right, we'd drop it down to a few hundred dollars per day.
 
 [01:01:20] Art Bell:  
-Oh, a few hundred. Hey, listen, you can barely stay in Paris in a decent hotel for a few hundred dollars a day. Oh my! All right, hold on, Gene. Gene Meyers is my guest, and he and well, you can hear what he's talking about. What do you think, folks? So far, sound like fun, or is that a drastic understatement? Is it something that could become reality? You bet. This is Coast to Coast
+Oh, a few hundred. Hey, listen, you can barely stay in Paris in a decent hotel for a few hundred dollars a day. Oh my! All right, hold on, Gene. Gene Meyers is my guest, and he and well, you can hear what he's talking about. What do you think, folks? So far, sound like fun, or is that a drastic understatement? Is it something that could become reality? You bet. This is Coast to Coast AM.
 
 [01:02:17] Ross Mitchell:  
-Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
+To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:02:31] Art Bell:  
 Once again, here I am. Can you imagine, folks? I mean, sit back and think about it for a moment. How about thirty days in space on a luxurious space station, where you'd have pleasures in the night and the day? Which, by the way, would occur every roughly ninety minutes. You'd hit the terminator, so you'd have nighttime every ninety minutes. Oh my! Carnal delights. Every ninety minutes. But how many people would die in space? Well, anyway, we'll get back to Mr. Gene Meyers and his incredible idea in a moment. All right. Back now to Gene Meyers. Gene, here we are again. Now, who have you approached about this?
