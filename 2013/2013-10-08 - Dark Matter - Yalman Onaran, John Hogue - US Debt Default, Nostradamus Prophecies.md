@@ -1378,7 +1378,7 @@ Hi.
 [02:52:18] Caller 13:  
 Hi. Okay. Is it me?
 
-[02:52:20] Unknown Speaker 3:  
+[02:52:20] Art Bell:  
 It is you. Who else could it be?
 
 [02:52:25] Art Bell:  
