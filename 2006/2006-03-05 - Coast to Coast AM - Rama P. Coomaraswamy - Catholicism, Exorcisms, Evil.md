@@ -8,7 +8,7 @@
 Coomaraswamy-that's his name-and he was apparently a a friend of Father Malachi Martin's. So it should be-it should be actually very, very, very interesting. We've got all kinds of questions for him about exorcisms and entities and all just all kinds of things. So, Father Coomaraswamy-that's better. Coomaraswamy-I can just stick with that. All right, let's look briefly at the world. Never a great pleasure, though. The ensemble drama Crash pulled off one of the biggest upsets in Academy Award history, winning Best Picture Sunday over the cowboy romance *Brokeback Mountain*, which had been the front runner, *Crash*, featuring a huge cast in crisscrossing storylines over a chaotic 36-hour period in L.A., rode a late surge of praise that lifted it past *Brokeback Mountain*, a film that had won most other key Hollywood honors. Iran has threatened, in fact, it did threaten on Sunday, to embark on a full-scale uranium enrichment if the U.N. nuclear agency presses for action over its atomic program. Now, here we're not so happy about that. A top U.S. diplomat warned the Islamic Republic of possible quote painful consequences end quote. Now, when a U.S. government guy warns a country of possible painful consequences, what do you think we might mean? Comments came as the International Atomic Energies Board prepared to meet Monday to discuss referring Iran to the U.N. Security Council. But delegate said whatever the whatever step the council might take would somehow stop short of sanctions. I have a feeling when we're talking about painful consequences, we're not talking about diplomacy, but I could be wrong. AT&T is doing something interesting. The government, you'll recall, came along and broke up AT&T They said you're too big, you're too much of a monopolistic entity, and so we are going to break you up. Well, AT&T is going to buy BellSouth. Now that that's one of the baby bells, and so looks like the bells are getting back together. And maybe AT&T will buy them all back, and then we'll have just AT&T again. Then the government have to come along again and break them up again. Never should have broken up AT&T in the first place. In a moment, I'll tell you about some new paint. This paint is amazing. It's a nanotechnological wonder, and it might affect your cell phone. That's right, your cell phone. In a moment. Coomaraswamy. Coomaraswamy. I've got to get that. This is going to be an interesting guy. He received early education in India in an orthodox Hindu setting. But get this: then he graduated from Harvard University and went on to medical school. Then check this out: he spent 30 years as a thoracic and cardiovascular surgeon. 30 years, retrained in psychiatry, and then in ' 97 was ordained by the traditional rites in the Roman Catholic Church. Wow, that's some background. A Rochester, New York company has developed paint. Now, this paint can switch between blocking cell phone signals and allowing them through. You could use this, for example, in a concert hall, allowing cell phones to work before the concert and during breaks, but during the performance, one click of the switch, and none of them work. As a quote from the president of Natural Nano, ha ha ha ha ha ha! Natural Nano, Natural Nano. Nano. I like that name. Maybe I ought to interview this guy, huh? Natural Nano. He's got a hard name to pronounce too. Looks like Reedlinger or something. Natural Nano. That's a a bit of a contradiction, isn't it? Nanotechnology is the arrangement of molecules in a specific way by man. So why would you call it natural Nano? I don't know. That just caught my attention. In yeah, down in North Texas, they've got some unusual lights that are showing up in the world of paranormal. Experts there are saying there are many phenomena that can occur involving light, but one North Texas church has reported not only the appearance of orbs but other religious manifestations. Riverwalk Fellowship Church is a charismatic church in Haltom City. The services aren't exactly traditional. Neither are some of the reported phenomena happening there lately. The church's senior pastor, Steve Solomon, I can pronounce that. Maybe I ought to interview him. A messianic Jew, a Jew who believes Jesus is his or her Messiah, has reported, among other things, an oil substance manifesting on the balcony and on the baptismal and the pulpit of the sanctuary. One of the church's prayer intercessors, Velva Alexander, was the first person to discover the oil when entering the sanctuary one day and simply touching one of the columns in the church. Says her initial reaction was somebody better call the pastor, cause oil don't come out of wood and brass. Alexander said when the pastor first heard about it, thought something had broken. Thus, their investigation into the whole matter began. Solomon said as people began taking pictures of the oil, something else began to appear in the pictures. He said we'd started taking pictures at church, and almost everyone would just take a picture, and all these orbs would show up. We decided to pay a visit to the church and take our own picture. It revealed a large blue orb, hovering over a woman's head as she was being prayed over. Now that was the investigator of this story who had that bit of proof dropped in her lap. Of course, I guess most of you know that Harry Browne, and I interviewed Harry Browne a couple of times as libertarian candidate for the presidency, has passed away. I'm so so sorry about that. Harry Browne was quite a guy. Now that's kind of old news now, but I didn't want to let it pass by without saying something. Harry Browne was quite a man. Now the following story, I'm reading for as much for my own amusement as yours. You might have heard it. I don't know. But I enjoyed it, so here it comes. Only a guy would probably do this. This was submitted by a guy who purchased his lovely wife a pocket taser for their anniversary. Well, little hint here, guys. tasers are really cool, but you don't buy one for your wife's anniversary. Last weekend, I saw something at Larry's pistol and pawn shop that sparked my interest. The occasion was our 22nd wedding anniversary, and I was looking for a little, you know, something extra for my wife Tony. What I came across was a 100,000 volt pocket purse-sized taser. The effects of the taser were supposed to be short-lived, with no long-term adverse effect on your assailant, thus allowing her or him adequate time to retreat safety. Way cool, I thought. Long story short, I bought the device and I brought it home. I loaded two AAA batteries in the darn thing and pushed the button. Nada. I was rather disappointed. I learned, however, that if I push the button and press it against a metal surface at the same time, I'd get this really cool blue arc of electricity darting back and forth between the prongs. Awesome. Unfortunately, I have yet to explain to Tony what that burn spot is on the face of her microwave. Okay. So here I am at home with this new toy, thinking to myself, "Well, couldn't be all that bad. It's only got two AAA batteries, right? Little bitty things." So there I sat in my recliner, me and my cat Gracie. Gracie looking at me intently, trusting little soul, while I was reading the directions and thinking that I really needed to try this thing out on some kind of flesh and blood moving target, I must admit I thought about zapping Gracie for just a fraction of a second and then thought better of it. She's a sweet cat, but if I was going to give this thing to my wife to protect herself against any potential mugger, well, well, certainly I needed some assurance that it would work as advertised. Am I wrong? So, I sat there in a pair of shorts and a tank top with my reading glasses perched delicately on the bridge of my nose. Directions, directions in one hand, taser in the other. The directions said that a one-second burst would shock and disorient your assailant. A two-second burst was supposed to cause muscle spasms, and a major loss of bodily control. A three-second burst would purportedly make your assailant flop on the ground like a fish out of water. Any burst longer than three seconds would be wasting the batteries. All the while, I'm looking at this little device, measuring about five inches long, less than three quarters of an inch in circumference. Pretty cute, really, and loaded with two itzy little bitty AAA batteries. Thinking to myself, no way. What happened next is nearly beyond description, but I will do my best. I'm sitting there alone, Gracie looking on with her head cocked to one side, as if to say, "Don't do it, master," reasoning that a one-second burst from such a tiny little thing couldn't hurt that bad, so I decided to give myself a one-second burst just for the heck of it. I touched the prongs to my naked thigh, pushed the button, and holy mother, weapons of mass destruction! I'm pretty sure Jesse Ventura ran in through the side door, picked me up in the recliner, and then body slammed us both on the carpet over and over again. I vaguely recall waking up on my side, in the fetal position, with tears in my eyes, body soaking wet, both nipples on fire, testicles nowhere to be found, my left arm tucked under my body in the oddest position, and a lot of tingling in my legs. The cat was standing over me, making meowing sounds I've never heard before, licking my face, undoubtedly thinking to herself, "Do it again! Do it again!" Note: If you ever feel compelled to mug yourself with a taser, one note of caution: there is no such thing as a one-second burst when you zap yourself. You will not let go of the thing until it is actually dislodged from your hand by a violent thrashing about on the floor. A three-second burst would be considered conservative. Son of a! That hurt like hell. A minute or so later, I can't be sure as time seemed to be a relative thing at that point. I collected my wits, what little I had left, sat up, and surveyed the landscape. My bent reading reading glasses were on the mantel of the fireplace. How in the hell did they get up there? My triceps, right thigh, and both nipples were twitching. My face felt like it had been shot up with Novocaine, and my bottom lip weighed 88 pounds. I'm still looking for my testicles. I'm offering a significant reward for their safe return. Still in shock, Tommy.
 
 [00:12:24] Art Bell:  
-Well, it is a guy kind of thing. All right, let's take some unscreened, random, God only knows what might be coming calls. First time caller line, you are on the air. Good morning.
+Well, it is a guy kind of thing. All right, let's take some unscreened, random, God only knows what might be coming calls. First-time caller line, you are on the air. Good morning.
 
 [00:12:40] Caller 1 (Jeremy):  
 Good morning.
@@ -44,10 +44,7 @@ You bet.
 I've appreciated your service over the years.
 
 [00:13:01] Art Bell:  
-What is your first
-
-[00:13:03] Caller 1 (Jeremy):  
-Name?
+What is your first name?
 
 [00:13:04] Caller 1 (Jeremy):  
 Jeremy.
@@ -71,10 +68,10 @@ You had a female. I guess it was a professor of psychology, and she was talking 
 I'm thinking, yes.
 
 [00:13:26] Caller 1 (Jeremy):  
-And in relation to walking past streetlights, being
+And in relation to walking past streetlights, being able -
 
 [00:13:33] Art Bell:  
-able-was this that thing when you turn off streetlights?
+Was this that thing when you turn off streetlights?
 
 [00:13:35] Caller 1 (Jeremy):  
 Yeah, turn them off and on. So I'm walking past one.
@@ -89,7 +86,7 @@ It meant something, and I missed the repeat.
 In other words, this guest, whoever it was, said it meant something.
 
 [00:13:49] Caller 1 (Jeremy):  
-Yeah, about the individual that you could go and and and turn them on and off as you just walk by them?
+Yeah, how about the individual that you could go and turn them on and off as you just walk by them?
 
 [00:13:55] Art Bell:  
 I'm afraid that I missed the program, so I'm just not. There's no way I can help you. No,
@@ -98,7 +95,7 @@ I'm afraid that I missed the program, so I'm just not. There's no way I can help
 It was with you.
 
 [00:14:03] Art Bell:  
-Well, I don't remember it. I must have missed it anyway. I've I've over the years here, I've had a lot of people who claim that they turn them on and off. There's supposed to be some kind of conventional, real explanation for that, but maybe you're just weird.
+Well, I don't remember it. I must have missed it anyway. I've over the years here, I've had a lot of people who claim that they turn them on and off. There's supposed to be some kind of conventional, real explanation for that, but maybe you're just weird.
 
 [00:14:19] Caller 1 (Jeremy):  
 Maybe I'm just weird.
@@ -107,16 +104,16 @@ Maybe I'm just weird.
 I don't know. I don't have an answer for you. I'm sorry.
 
 [00:14:23] Caller 1 (Jeremy):  
-Oh, okay. I'm
+Oh, okay.
 
 [00:14:30] Art Bell:  
-Afraid that's it. You're weird.
+I'm afraid that's it. You're weird.
 
 [00:14:31] Caller 1 (Jeremy):  
 I'm weird. Well, I don't want to leave. I don't want to leave you being weird.
 
 [00:14:36] Art Bell:  
-I appreciate your call, and if I if I come across somebody who tells me what it might mean, I'll be sure and pass it along to you,
+I appreciate your call, and if I come across somebody who tells me what it might mean, I'll be sure and pass it along to you,
 
 [00:14:44] Caller 1 (Jeremy):  
 Doctor Somebody, and it was
@@ -143,13 +140,13 @@ Hi. I was calling for Art Bell.
 You were. Why would? Why did you want to speak with him?
 
 [00:15:00] Caller 2:  
-Pardon
+Pardon me.
 
 [00:15:00] Art Bell:  
-Me. Now, why did you want to speak with him?
+Now, why did you want to speak with him?
 
 [00:15:02] Caller 2:  
-Well, I wanted to thank him for all the time that he spent with me here in the truck, and that letter he wrote there had my eyes just just watering.
+Well, I wanted to thank him for all the time that he spent with me here in the truck, and that letter he wrote there had my eyes just watering.
 
 [00:15:10] Art Bell:  
 The one I just read. This is Art Bell, sir.
@@ -164,10 +161,10 @@ Yeah, well,
 I don't.
 
 [00:15:17] Art Bell:  
-I don't have a screener, so it's just like boom-you go right on the air.
+I don't have a screener, so it's just like boom - you go right on the air.
 
 [00:15:21] Caller 2:  
-Oh, I see. I was kind of kind of listening in the radio in my right ear and listening at phone ringing in my left ear, so I didn't know it was you.
+Oh, I see. I was kind of listening in the radio in my right ear and listening at phone ringing in my left ear, so I didn't know it was you.
 
 [00:15:28] Art Bell:  
 Well, you know, you see, as I read that story, I kind of identified with it. I mean, a little device like that-you'd have to like try it out once at least.
@@ -179,22 +176,22 @@ Well, you know, what was so funny to me is, as you're reading this, I picked out
 Oh yeah,
 
 [00:15:47] Caller 2:  
-Yeah, and and and it justified why they did it.
+Yeah, and it justified why they did it.
 
 [00:15:49] Art Bell:  
 Oh yeah, absolutely. It's just you know another experience in life.
 
 [00:15:55] Caller 2:  
-Oh good lord! But anyway, thank you so much for for everything you've done.
+Oh good lord! But anyway, thank you so much for everything you've done.
 
 [00:16:00] Art Bell:  
-You're
+You're very welcome.
 
 [00:16:00] Caller 2:  
-Very welcome. Like I said, I'm a I'm a driver, been a driver all my life, and and I I found you back in I think in ninety one or ninety two, and I I've never tried calling in because I knew I I just wouldn't make it.
+Like I said, I'm a driver, been a driver all my life, and I found you back in I think in ninety one or ninety two, and I've never tried calling in because I knew I just wouldn't make it.
 
 [00:16:12] Art Bell:  
-Well, see, you made it, so it it can happen. Thank you very much. I very much of course enjoy all the the truckers out there, and I'll tell you, it was a lot of fun when I was RVing, and you know I'd get out there in the RV and I turn on the CB radio. I'm not ashamed of it. I've got a CB radio in the RV, and you know, you get talking to the truckers, and a very, very-I think, to be honest with you-more truckers, and I've said this before on the program, listen to this program as they traverse the highways and byways of America than any other radio program in existence. Period. I mean, there was there was never a trucker out there that I could not talk to on CB who didn't know who I was and what the show was all about. Now, some of them didn't believe it was me, but that's all right. East of the Rockies, you're on the air. Hi.
+Well, see, you made it, so it can happen. Thank you very much. I very much of course enjoy all the truckers out there, and I'll tell you, it was a lot of fun when I was RVing, and you know I'd get out there in the RV and I turn on the CB radio. I'm not ashamed of it. I've got a CB radio in the RV, and you know, you get talking to the truckers, and a very, very-I think, to be honest with you-more truckers, and I've said this before on the program, listen to this program as they traverse the highways and byways of America than any other radio program in existence. Period. I mean, there was never a trucker out there that I could not talk to on CB who didn't know who I was and what the show was all about. Now, some of them didn't believe it was me, but that's all right. East of the Rockies, you're on the air. Hi.
 
 [00:17:03] Caller 3 (Earl):  
 Hey, Mr. Bell.
@@ -215,7 +212,7 @@ This is Earl from Kentucky?
 Okay, Earl, you're going to have to yell at me. You're not too loud.
 
 [00:17:10] Caller 3 (Earl):  
-Okay, sorry about that. I just wanted to tell you about an interesting experience I had the other or last week I guess just kind of sitting in my chair in my house and early in the morning just the birds just started it's probably about three a.m. birds just started chirping really kind of wildly.
+Okay, sorry about that. I just wanted to tell you about an interesting experience I had the other or last week I guess just kind of sitting in my chair in my house and early in the morning just the birds just started it's probably about 3 a.m. Birds just started chirping really kind of wildly.
 
 [00:17:31] Art Bell:  
 Yeah, that's a very odd time. The birds shouldn't do that until the sun begins coming up.
@@ -302,10 +299,10 @@ I'm going to send you a video of all the things he can do, he does so many thing
 In the mood, I fully listen. I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
 
 [00:24:30] Caller 6:  
-Hello, Art. What a delight to speak with you again. Spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a it's a multifaceted thing. The the first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas. I think an
+Hello, Art. What a delight to speak with you again. Spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a it's a multifaceted thing. The the first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
 
 [00:25:21] Art Bell:  
-Invasion.
+I think an invasion?
 
 [00:25:23] Caller 6:  
 An invasion.
@@ -359,13 +356,10 @@ Kind of annoying?
 Oh my God, you know, and it wouldn't stop. I said, "Is it a rusty door? Is it? You know, I mean, what is this?"
 
 [00:27:51] Caller 7:  
-I
-
-[00:27:52] Caller 7:  
-Look out and there's this goose.
+I look out and there's this goose.
 
 [00:27:55] Art Bell:  
-A goose.
+A goose?
 
 [00:27:56] Caller 7:  
 A goose.
@@ -374,48 +368,34 @@ A goose.
 Now that is unusual.
 
 [00:27:58] Caller 7:  
-Oh, Art. Yeah. This thing is just just cackling away at me, right? And it won't shut up.
+Oh, Art. Yeah. This thing is just cackling away at me, right? And it won't shut up.
 
 [00:28:07] Art Bell:  
 Uh huh.
 
 [00:28:08] Caller 7:  
-And I want to sleep, so I get up. I go outside. The goose. I was living in a trailer, so you know you can hear people walking inside the trailer. The goose followed me. He was waiting in front of my front door
-
-[00:28:20] Caller 7:  
-When
-
-[00:28:21] Caller 7:  
-I went out,
-
-And
-
-[00:28:23] Caller 7:  
-Just started cooing at me, Art. And I thought, "What is this?" Yeah. And when I was a kid, my brother and I were feeding geese at a pond, and my brother got his hand too close to the goose's mouth with popcorn, and damn near took his hand off. So I'm scared of the geese, right? But before I know it, this goose has got his neck wrapped around my leg, and he's got his wing up, and he's patting me on the bottom.
+And I want to sleep, so I get up. I go outside. The goose follows. I was living in a trailer, so you know you can hear people walking inside the trailer. The goose followed me. He was waiting in front of my front door when I went out and just started cooing at me, Art. And I thought, "What is this?" Yeah. And when I was a kid, my brother and I were feeding geese at a pond, and my brother got his hand too close to the goose's mouth with popcorn, and damn near took his hand off. So I'm scared of the geese, right? But before I know it, this goose has got his neck wrapped around my leg, and he's got his wing up, and he's patting me on the bottom.
 
 [00:28:50] Art Bell:  
-Patting you on the bottom? Yes,
+Patting you on the bottom?
 
 [00:28:51] Caller 7:  
-He is. And true story, this is a true story.
+Yes, he is. And it's a true story, this is a true story.
 
 [00:28:54] Art Bell:  
 So this goose just wanted a gander.
 
 [00:28:57] Caller 7:  
-You know what? That's the truth. I found out he was widowed. The people who owned him ate his mate, and he decided that I was it. And he hung around for months and months and months and
-
-[00:29:16] Caller 7:  
-Months
+You know what? That's the truth. I found out he was widowed. The people who owned him ate his mate, and he decided that I was it. And he hung around for months and months and months and months.
 
 [00:29:17] Caller 7:  
-Followed me around. It was and you know what, Art? It was one of the darkest, most miserable periods of my life. And I think if it hadn't been for that goose to give me some sort of wonder and awe at life, I might not be here.
+He followed me around. It was and you know what, Art? It was one of the darkest, most miserable periods of my life. And I think if it hadn't been for that goose to give me some sort of wonder and awe at life, I might not be here.
 
 [00:29:32] Art Bell:  
 That's a remarkable story. I there's something about these feathered friends of ours, some sort of something. And I haven't put it all together in my mind yet, but I'm telling you.
 
 [00:29:44] Caller 7:  
-You know, there's there's something that I've heard about called the secret language of the birds. Do you know anything about that?
+You know, there's something that I've heard about called the secret language of the birds. Do you know anything about that?
 
 [00:29:50] Art Bell:  
 No, I don't. It's you know what? It's something that I think I'll if I'm able to, if I can find a guest on the subject, I'll explore it.
@@ -460,10 +440,10 @@ I'm off grid now, sir.
 You are.
 
 [00:34:21] Art Bell:  
-No. In other words, I have I have the capability to be hooked up to the grid that's here. But no, I'm off grid. I've got solar and wind power.
+No. In other words, I have the capability to be hooked up to the grid that's here. But no, I'm off grid. I've got solar and wind power.
 
 [00:34:32] Caller 9 (Thomas):  
-Yeah, that's what I thought. I thought you had mentioned that years ago when I was listening to the show one night. I'm about ready to move a hop, skip and a jump away from you over to Flagstaff, and I was just wondering if you have any good leads on on how to get started into solar and wind power.
+Yeah, that's what I thought. I thought you had mentioned that years ago when I was listening to the show one night. I'm about ready to move a hop, skip and a jump away from you over to Flagstaff, and I was just wondering if you have any good leads on how to get started into solar and wind power.
 
 [00:34:46] Art Bell:  
 Well, you're going to have to contact. You're going to have to start to do some research, and the best thing you can do is get on the web.
@@ -472,10 +452,10 @@ Well, you're going to have to contact. You're going to have to start to do some 
 Oh, I've been doing that quite a bit.
 
 [00:34:54] Art Bell:  
-Yeah, and and begin to investigate the cost of solar panels. Begin to investigate. Be be very careful when you get to the inverters you're going to use. Assuming that you're going to use the power instead of selling it back, is that correct? Yes. Uh huh. So if you're going to use the power, you've got to be very careful about the inverters you get. You want to get true sine wave inverters, and if you get the right ones, and I don't want to, you know, give a company name here, but if you give get the right ones, you'll have better power, a more pure sine wave, better for your equipment, you know, like CD players and that kind of thing. Then, right, yeah, then the power company could ever deliver to you in a million years.
+Yeah, and begin to investigate the cost of solar panels. Begin to investigate. Be be very careful when you get to the inverters you're going to use. Assuming that you're going to use the power instead of selling it back, is that correct? Yes. Uh huh. So if you're going to use the power, you've got to be very careful about the inverters you get. You want to get true sine wave inverters, and if you get the right ones, and I don't want to, you know, give a company name here, but if you give get the right ones, you'll have better power, a more pure sine wave, better for your equipment, you know, like CD players and that kind of thing. Then, right, yeah, then the power company could ever deliver to you in a million years.
 
 [00:35:38] Caller 9 (Thomas):  
-Now, the sine wave-that's the the nice round wave and not a square wave.
+Now, the sine wave-that's the nice round wave and not a square wave.
 
 [00:35:42] Art Bell:  
 Well, a sine wave is exactly that, sir-a sine wave. But what I'm saying is the purity, the purity, the power that you'll get will exceed that which the local power company can deliver to you many times. There will be-it'll be kind of dirty. There'll be some, you know, type interruptions very quick. That's bad for electronics. So, if you get the right inverters, you will enjoy very pure power. Indeed, wildcard line, you're on the air. Hi. Hello.
@@ -568,7 +548,7 @@ All right. Well, I very, very much appreciate it. As I mentioned earlier, in an 
 Yes, it's very correct.
 
 [00:40:15] Art Bell:  
-I see, sir. How Father, how how long did you know him, and how did you come to know him?
+I see, sir. How - Father, how long did you know him, and how did you come to know him?
 
 [00:40:23] Rama P. Coomaraswamy:  
 Well, he called me up one day because he liked a book I had published called "The Problems of the New Mass," and he invited me to lunch.
@@ -580,10 +560,10 @@ No kidding.
 And we developed a close friendship after that, and I would say that we probably had lunch or dinner every other week for the last two to three years of his life.
 
 [00:40:45] Art Bell:  
-My goodness. Then perhaps you you knew him even better than I did. I I want to ask you this, and you you feel free not to answer. But there was some controversy regarding his passing, Father. Do you have any comments or any knowledge about that?
+My goodness. Then perhaps you knew him even better than I did. I want to ask you this, and you feel free not to answer. But there was some controversy regarding his passing, Father. Do you have any comments or any knowledge about that?
 
 [00:41:07] Rama P. Coomaraswamy:  
-Well, I I do have some knowledge about it. In fact, I was with him in the hospital, he said that he had been knocked down by a demon, and he hit his head, and he had a hemorrhage. He was on anticoagulants,
+Well, I do have some knowledge about it. In fact, I was with him in the hospital, he said that he had been knocked down by a demon, and he hit his head, and he had a hemorrhage. He was on anticoagulants,
 
 [00:41:30] Art Bell:  
 Right?
@@ -610,13 +590,13 @@ Yes, sir.
 And he told me that when he said mass that day, it was Christ who was present and said it, and not him.
 
 [00:42:26] Art Bell:  
-That's that's all quite remarkable. Wow.
+That's all quite remarkable. Wow.
 
 [00:42:31] Rama P. Coomaraswamy:  
 He was a very incredible person.
 
 [00:42:33] Art Bell:  
-He certainly was. Did did he teach you? He of course did exorcisms. I noticed that your area code two zero three. I think that's probably up in New England, right?
+He certainly was. Did he teach you? He of course did exorcisms. I noticed that your area code two zero three. I think that's probably up in New England, right?
 
 [00:42:47] Rama P. Coomaraswamy:  
 Yes, in Connecticut.
@@ -652,7 +632,7 @@ Yes. Okay, you were aware of that.
 Yes, indeed.
 
 [00:44:15] Art Bell:  
-He also had knowledge of the the third secret of Fatima.
+He also had knowledge of the third secret of Fatima.
 
 [00:44:22] Rama P. Coomaraswamy:  
 Yes, he did. He told me that he was actually driving with John the Twenty Third, and John the Twenty Third in the car read the third secret, and then passed it. He was in the back seat, and John the Twenty Third passed the secret back to him, and he read the secret, and then John the Twenty Third made him swear that he would not reveal it. And
@@ -667,7 +647,7 @@ What he did say to me, though, Father, was that if you can imagine the very wors
 Well, that much he would say.
 
 [00:45:12] Art Bell:  
-That and then, of course, the the Vatican sort of released, although I don't for one second believe that they released the real McCoy, but they did release what they said was the third secret. And how do you feel about that?
+That and then, of course, the Vatican sort of released, although I don't for one second believe that they released the real McCoy, but they did release what they said was the third secret. And how do you feel about that?
 
 [00:45:28] Rama P. Coomaraswamy:  
 Well, I think it's inconsistent with what Malachi did say.
@@ -676,10 +656,10 @@ Well, I think it's inconsistent with what Malachi did say.
 It certainly is.
 
 [00:45:34] Rama P. Coomaraswamy:  
-And I also think it's inconsistent with the area in the Apocalypse which Malachi referred to. Do you chapter seven to thirteen? He said, "Would had much of the information that was in in the letter, and it's inconsistent with that too."
+And I also think it's inconsistent with the area in the Apocalypse which Malachi referred to. Do you chapter seven to thirteen? He said, "Would had much of the information that was in the letter, and it's inconsistent with that too."
 
 [00:45:52] Art Bell:  
-Chapters seven through thirteen.
+Chapters 7 through 13?
 
 [00:45:54] Rama P. Coomaraswamy:  
 I think that's what he said.
@@ -697,19 +677,19 @@ Well, I'm sure Father Malachi knew what he was doing. Oh,
 That he did.
 
 [00:47:02] Art Bell:  
-Have you have you done other exorcisms? Have you ever been involved in an exorcism like some of the ones that Father Martin described?
+Have you done other exorcisms? Have you ever been involved in an exorcism like some of the ones that Father Martin described?
 
 [00:47:13] Rama P. Coomaraswamy:  
 Well, yes, maybe not quite as intense, you know. There are exorcisms and exorcisms, but I have assisted with exorcisms which were done by Bishop McKenna, and probably
 
 [00:47:33] Rama P. Coomaraswamy:  
-As many as thirty of them. Wow! In addition to which, Malachi's what you call her-I hate to call her a housekeeper, but whatever-a
+As many as thirty of them. Wow! In addition to which, Malachi's what do you call her - I hate to call her a housekeeper, but whatever -
 
 [00:47:50] Art Bell:  
-Very, a very, a very protective individual. I've spoken to that person. Yes.
+A very protective individual. I've spoken to that person.
 
 [00:47:56] Rama P. Coomaraswamy:  
-When Malachi got called, she would refer them to me. because she was trying to be protective to Malachi.
+Yes. When Malachi got called, she would refer them to me because she was trying to be protective to Malachi.
 
 [00:48:03] Art Bell:  
 Of course, she was very protective.
@@ -733,16 +713,16 @@ I would say they're very, very few and far between, because most people don't re
 Well, let's talk about that a little bit. You're quite right. Most people don't believe in an entity, the devil, or in evil. What is the nature of evil?
 
 [00:49:03] Rama P. Coomaraswamy:  
-Wow, that's the sixty-four million dollar question. It-I don't know how I can answer that.
+Wow, that's the $64 million question. It - I don't know how I can answer that.
 
 [00:49:12] Art Bell:  
-Well, can you can you answer this? Is there an entity behind evil? Do you believe there's an entity behind evil? Many evil actions.
+Well, can you answer this? Is there an entity behind evil? Do you believe there's an entity behind evil? Many evil actions.
 
 [00:49:25] Rama P. Coomaraswamy:  
 Well, I think there's no question that Satan is alive and well. if I can use the colloquial expression, and as a as a Catholic, I certainly am obliged to believe in the reality of the fact that Satan is around and does influence people.
 
 [00:49:47] Art Bell:  
-And you have observed this, and then and then going on to exorcism, the exorcisms that you did and Father Malachi did were these authorized exorcisms by the Catholic Church, or were they sort of? I don't know what the right word is, but decisions made by Father Malachi without the usual, you know, church procedure for authorizing it.
+And you have observed this, and then going on to exorcism, the exorcisms that you did and Father Malachi did were these authorized exorcisms by the Catholic Church, or were they sort of? I don't know what the right word is, but decisions made by Father Malachi without the usual, you know, church procedure for authorizing it.
 
 [00:50:14] Rama P. Coomaraswamy:  
 Well, the reason why the church requires a bishop's permission is simply because they don't want people going off who are immature, who are seeking after sensations and so forth.
@@ -754,10 +734,10 @@ Yes.
 Yes.
 
 [00:50:32] Rama P. Coomaraswamy:  
-And so usually the bishop will appoint, under normal circumstances, a mature priest who is also holy. Now Malachi first was involved with exorcisms when he was in Cairo. An exorcism was being carried on by a priest, and his assistant had got sick, and this priest called Malachi up and said, "Would you mind assisting?" So
+And so usually the bishop will appoint, under normal circumstances, a mature priest who is also holy. Now Malachi first was involved with exorcisms when he was in Cairo. An exorcism was being carried on by a priest, and his assistant had got sick, and this priest called Malachi up and said, "Would you mind assisting?"
 
 [00:51:03] Rama P. Coomaraswamy:  
-Malachi did that, and shortly after that, he was back in Rome. And he told me, he said, "I knew nothing about this aspect of things. It was not taught to me in the seminary." And so I began to study it and investigate it with various exorcists in Rome.
+So Malachi did that, and shortly after that, he was back in Rome. And he told me, he said, "I knew nothing about this aspect of things. It was not taught to me in the seminary." And so I began to study it and investigate it with various exorcists in Rome.
 
 [00:51:25] Art Bell:  
 Now, that's if I may stop you. He said he was taught nothing about it in seminary. Would that be true of you also?
@@ -769,16 +749,16 @@ That would certainly is true of me. Yes,
 Wow.
 
 [00:51:37] Rama P. Coomaraswamy:  
-Actually, I would say of most
+That's true, actually, I would say of most priests.
 
 [00:51:39] Art Bell:  
-Priests. That's a wow because, Father, it just seems as though You know, in in being a servant of God, you would have to be aware of of the devil. You'd have to be aware. Certainly, it's written about. It's understood. It's part of the Catholic religion. And so, why would it not be covered in in seminary? Why not? I wonder.
+That's a wow because, Father, it just seems as though, you know, in being a servant of God, you would have to be aware of the devil. You'd have to be aware. Certainly, it's written about. It's understood. It's part of the Catholic religion. And so, why would it not be covered in seminary? Why not? I wonder.
 
 [00:52:09] Rama P. Coomaraswamy:  
 Well, I think it's a fact that the majority of priests, even traditional priests, know very little about the field, and I think, in a certain sense, want to keep away from it because you know it can be a little scary to deal with these things,
 
 [00:52:31] Art Bell:  
-Very scary, but but but still, it's so I don't know. In some way, intimately involved, you know. I just, I guess, I don't get it. I, I don't get it.
+Very scary, but still, it's so I don't know. In some way, intimately involved, you know. I just, I guess, I don't get it. I, I don't get it.
 
 [00:52:47] Rama P. Coomaraswamy:  
 I agree with you, but you know, there's so much for a priest to learn in the seminary that it's very easy for a certain area to be neglected, and this is one that often is. And I think your comments are very appropriate. Well,
@@ -787,7 +767,7 @@ I agree with you, but you know, there's so much for a priest to learn in the sem
 I'm going to ask stupid questions, Father. I'm not a Catholic, so I'm probably going to ask stupid questions. But that did amaze me that that in seminary you would not cover that which you're trying to stay away from, that which essentially is the enemy, that which-that just astounds me. That's all.
 
 [00:53:24] Rama P. Coomaraswamy:  
-Well, it's particularly important because Malachi felt that the incidence of possession had gone up some eight hundred percent.
+Well, it's particularly important because Malachi felt that the incidence of possession had gone up some 800%.
 
 [00:53:32] Art Bell:  
 Right.
@@ -850,10 +830,10 @@ It's a good point, I suppose, unless the genetic transmission is, you know, like
 Not a politically correct area to get into.
 
 [00:55:54] Art Bell:  
-No, but if it's what you believe, that's fine. We're here to let people present what they believe, and and you clearly feel that homosexuality is evil.
+No, but if it's what you believe, that's fine. We're here to let people present what they believe, and you clearly feel that homosexuality is evil.
 
 [00:56:03] Rama P. Coomaraswamy:  
-Well, that that would be my opinion. Yes.
+Well, that would be my opinion. Yes.
 
 [00:56:05] Art Bell:  
 Yeah. Well, that's fine.
@@ -904,13 +884,13 @@ Yes.
 As a as a Catholic priest, I am obliged to adhere to the teaching of the Church, and as such, I cannot give approval to the lifestyle. But as for treating a homosexual without dignity and respect, that would also be against my religion.
 
 [00:59:16] Art Bell:  
-So, the church then is the last word on on this.
+So, the church then is the last word on this.
 
 [00:59:24] Rama P. Coomaraswamy:  
 It would be for me the last word on pretty much everything.
 
 [00:59:29] Art Bell:  
-All right, Father. With that in mind, in the Bible, what what would you what would you quote in the Bible to to uphold your your point of view or the church's point of view with regard to homosexuality? Is there anything specific that you would?
+All right, Father. With that in mind, in the Bible, what what would you what would you quote in the Bible to uphold your point of view or the church's point of view with regard to homosexuality? Is there anything specific that you would?
 
 [00:59:50] Rama P. Coomaraswamy:  
 There are passages in Scripture. I can't quote them off the top of my head, but there are passages both in the Old and the New Testament That speak against homosexuality, and the whole. But I should also emphasize, because in my book on The Destruction of the Christian Tradition, there is a chapter that deals with scripture, and also deals with what's called tradition. So, for a Catholic, one is not entirely dependent upon scripture; one also depends upon the traditional teachings of the Church, which are found outside of scripture.
@@ -925,43 +905,37 @@ Well, in essence, I think the Christian tradition, which includes scripture, has
 Wow! Again, kind of in agreement then with Father Martin.
 
 [01:01:50] Rama P. Coomaraswamy:  
-Yes, I would say that we we were in full agreement about almost everything.
+Yes, I would say that we were in full agreement about almost everything.
 
 [01:01:58] Art Bell:  
-Well, I've heard stories that, for example, at one time reincarnation was embraced by the church as what occurred, and that a certain council, Nicaea, I believe it was, virtually erased that from from scripture. Is is there? Is that true?
+Well, I've heard stories that, for example, at one time reincarnation was embraced by the church as what occurred, and that a certain council, Nicaea, I believe it was, virtually erased that from scripture. Is is there? Is that true?
 
 [01:02:23] Rama P. Coomaraswamy:  
-Well, I certainly think that reincarnation is not a Catholic belief, even though I'm told that at certain polls that as many as a third of Catholics believe in it. Actually, reincarnation is strictly speaking not even a Hindu belief, though there are many people in India who do believe in reincarnation. In
+Well, I certainly think that reincarnation is not a Catholic belief, even though I'm told that at certain polls that as many as a third of Catholics believe in it. Actually, reincarnation is strictly speaking not even a Hindu belief, though there are many people in India who do believe in reincarnation.
 
 [01:02:50] Rama P. Coomaraswamy:  
-Fact, also I would add that there's nothing in the Quran about reincarnation, So I think that even the word was hardly in use in the English language three hundred years ago.
+In fact, also I would add that there's nothing in the Quran about reincarnation, So I think that even the word was hardly in use in the English language 300 years ago.
 
 [01:03:09] Art Bell:  
-Can you trace the the origins of it at all?
+Can you trace the origins of it at all?
 
 [01:03:14] Rama P. Coomaraswamy:  
-Well, mostly it is the spiritualists who have talked about reincarnation rather than theologians. And spiritualism kind of believe that they believe the soul evolves and grows and go through various reincarnations until somehow or other it it gets to that stage where it becomes one with something or another, but
+Well, mostly it is the spiritualists who have talked about reincarnation rather than theologians. And spiritualism kind of believe that they believe the soul evolves and grows and go through various reincarnations until somehow or other it gets to that stage where it becomes one with something or another, but
 
 [01:03:49] Art Bell:  
-One with something or another. Not sure quite
-
-[01:03:52] Rama P. Coomaraswamy:  
-What.
+One with something or another. Not sure quite what.
 
 [01:03:52] Art Bell:  
 Now, that's kind of an odd thing for a priest to say. With something or another, why do?
 
 [01:03:59] Rama P. Coomaraswamy:  
-I
-
-[01:04:00] Rama P. Coomaraswamy:  
-Don't know what reincarnated souls eventually get to.
+I don't know what reincarnated souls eventually get to.
 
 [01:04:05] Art Bell:  
 I see.
 
 [01:04:05] Rama P. Coomaraswamy:  
-But from from a very orthodox Hindu point of view, the last thing in the world one would want to do is be reincarnated. And also, if you can be reincarnated in something higher, you can also be reincarnated in something lower.
+But from a very orthodox Hindu point of view, the last thing in the world one would want to do is be reincarnated. And also, if you can be reincarnated in something higher, you can also be reincarnated in something lower.
 
 [01:04:21] Art Bell:  
 That's a point I hadn't considered. You always think up. Most people always think up. I guess so. Yes, I suppose one could be reincarnated and be very disappointed.
@@ -1000,22 +974,22 @@ Restraint of trade, in other words, no no Catholic could come to you for surgery
 Right.
 
 [01:05:48] Art Bell:  
-Oh my gosh. and while we're here, we'll we'll come back to this. But while we're here, you have gone through in your life such an odd group of transitions that I really do have to ask about that from Orthodox. I've had
+Oh my gosh. And while we're here, we'll come back to this. But while we're here, you have gone through in your life such an odd group of transitions that I really do have to ask about that from Orthodox.
 
 [01:06:04] Rama P. Coomaraswamy:  
-Many reincarnations in this life.
+I've had many reincarnations in this life.
 
 [01:06:07] Art Bell:  
-Yes, very good. From Hindu to medical school to thirty years in surgery as a as doing really rough surgery, thoracic and cardiovascular, rough stuff, and then into the priesthood. That just seems so non sequitur. I I don't know. It's how did this happen to you?
+Yes, very good. From Hindu to medical school to thirty years in surgery as a as doing really rough surgery, thoracic and cardiovascular, rough stuff, and then into the priesthood. That just seems so non sequitur. I don't know. It's how did this happen to you?
 
 [01:06:29] Rama P. Coomaraswamy:  
 Well, I don't know if I can answer that. Things just happened.
 
 [01:06:36] Art Bell:  
-Yeah, I'll say most most doctors. I interview a lot of scientists, father and doctors, and I must tell you that they they lean more toward, frankly, not even a belief in God.
+Yeah, I'll say most doctors. I interview a lot of scientists, father and doctors, and I must tell you that they lean more toward, frankly, not even a belief in God.
 
 [01:06:52] Rama P. Coomaraswamy:  
-Well, actually, probably 50 percent of scientists do believe in God. There've been all kinds of statistical studies, and you know, I think we all believe in something. You know, when I was actively in practice, they used to call me a believer, and themselves unbelievers, and that's not really true. They all believed in all kinds of things.
+Well, actually, probably 50% of scientists do believe in God. There've been all kinds of statistical studies, and you know, I think we all believe in something. You know, when I was actively in practice, they used to call me a believer, and themselves unbelievers, and that's not really true. They all believed in all kinds of things.
 
 [01:07:23] Art Bell:  
 Yes, but there's something about science and medicine that seems to have so many scoffing at religion in general. I'm not sure what it is. I guess it, you know, science is being able to prove things, absolutely being able to conclusively, scientifically, put your hand on it, prove it. Here's here's this, and here's why it is, and we can do the math, and we can figure it out. And of course, religion is none of that. It's faith.
@@ -1024,10 +998,10 @@ Yes, but there's something about science and medicine that seems to have so many
 Well, certainly, religion requires faith, but I think that it also follows from a certain amount of common sense.
 
 [01:08:02] Art Bell:  
-Give me the common sense part of it. Why why is it common sense
+Give me the common sense part of it. Why is it common sense to have faith?
 
 [01:08:06] Rama P. Coomaraswamy:  
-To have faith? For one thing, I think every human being has something in him that distinguishes between truth and falsehood, between reality and unreality.
+For one thing, I think every human being has something in him that distinguishes between truth and falsehood, between reality and unreality.
 
 [01:08:20] Art Bell:  
 I agree.
@@ -1054,7 +1028,7 @@ That's correct.
 And there are things in life, like love, which can never be really measured.
 
 [01:09:15] Art Bell:  
-Well, if we could measure it, then we'd know if the love that this homosexual gentleman claims to have for his mate is the same quality of love that a man might have for his wife. And and if we could measure it and be sure it was the same, then I don't know how it could be evil.
+Well, if we could measure it, then we'd know if the love that this homosexual gentleman claims to have for his mate is the same quality of love that a man might have for his wife. And if we could measure it and be sure it was the same, then I don't know how it could be evil.
 
 [01:09:34] Rama P. Coomaraswamy:  
 Well, if we could measure it and be sure it was the same, then I think you would have an argument against it being evil.
@@ -1114,13 +1088,13 @@ All right, Father, hold it right there. Including being a physician and doing su
 Beautiful,
 
 [01:17:09] Art Bell:  
-Coomaraswamy. Okay, well, no
+Coomaraswamy. Okay, well.
 
 [01:17:10] Rama P. Coomaraswamy:  
-Problem.
+No problem.
 
 [01:17:11] Art Bell:  
-Sorry, it's a tough one. So you would agree with that? The old traditional mass has strayed.
+Sorry, it's a tough one. So you would agree with that? The old traditional mass has strayed?
 
 [01:17:18] Rama P. Coomaraswamy:  
 Well, I wouldn't use the word " strayed." I'd be inclined to use that it's the the new mass is is a joke.
@@ -1147,7 +1121,7 @@ Well, that probably will, but nevertheless, just consider the fact that the new 
 Hutzpah.
 
 [01:18:42] Rama P. Coomaraswamy:  
-Just to use a good a good Jewish word.
+Just to use a good Jewish word.
 
 [01:18:44] Art Bell:  
 Don't stray away from controversy at all, do you?
@@ -1162,7 +1136,7 @@ And how did it get changed?
 Well, I think that fundamentally, and I go into this in great detail in my book on The Destruction of the Christian Tradition. Fundamentally, they decided they wanted to make one world religion. Now, Malachi spoke about this. He said that there were three major forces underlying much that's going on today: the desire for a one world economy, the desire for a one world government,
 
 [01:20:08] Art Bell:  
-Yes,
+Yes.
 
 [01:20:09] Rama P. Coomaraswamy:  
 And the desire for a one world religion.
@@ -1252,19 +1226,19 @@ I found this out. I was working in the emergency room. I had someone come in fro
 My wife recently died.
 
 [01:27:13] Rama P. Coomaraswamy:  
-I heard that, and I I'm so sorry. At
+I heard that, and I'm so sorry.
 
 [01:27:17] Art Bell:  
-Any rate, just for the record, there was my wife was Catholic, of course, and there was a priest there, and he did go in and give her last rites of some sort. And so I'm wondering what it is he did.
+At any rate, just for the record, there was my wife was Catholic, of course, and there was a priest there, and he did go in and give her last rites of some sort. And so I'm wondering what it is he did.
 
 [01:27:32] Rama P. Coomaraswamy:  
 Well, they have what's called a blessing for the sick, and it's an old blessing.
 
 [01:27:39] Art Bell:  
-But the sick,
+But the sick blessing.
 
 [01:27:40] Rama P. Coomaraswamy:  
-They call it the last rites because people, you know, they're used to asking for the last rites, and they call it the last rites, but it's really a blessing for the sick.
+But they call it the last rites because people, you know, they're used to asking for the last rites, and they call it the last rites, but it's really a blessing for the sick.
 
 [01:27:52] Art Bell:  
 I see. So that then that's changed as well.
@@ -1279,13 +1253,13 @@ Yes, this is a lot of change. All right. You would obviously consider yourself t
 Well, I would simply say that I'm a Catholic priest, but according to the criteria of the church before the changes.
 
 [01:28:20] Art Bell:  
-Would would fundamentalist be a proper word?
+Would fundamentalist be a proper word?
 
 [01:28:23] Rama P. Coomaraswamy:  
-Well, no, it's a little. I don't think there's any real need to characterize it beyond saying I'm just a traditional Catholic priest. The word " traditional" is almost redundant, but
+Well, no, it's a little. I don't think there's any real need to characterize it beyond saying I'm just a traditional Catholic priest. The word "traditional" is almost redundant.
 
 [01:28:40] Rama P. Coomaraswamy:  
-Nevertheless, it does describe the fact that I adhere to the to the old rites and so forth.
+But nevertheless, it does describe the fact that I adhere to the old rites and so forth.
 
 [01:28:47] Art Bell:  
 Okay. Again, coming back to the church's problem with pedophilia and priests, Father, why does it appear to be? I'm careful. I'm using the word " appear" to be hitting the Catholic Church disproportionately hard as compared with the general population. And I don't have any stats to back me up on that, so I may be wrong. But it seems that way.
@@ -1297,7 +1271,7 @@ Well, I think it's because they are not using the sacraments because they're inc
 So, so it's so far off course, Father, that in essence, the church and its representatives are are being disproportionately having this visited upon them in some sort of vengeful act.
 
 [01:29:42] Rama P. Coomaraswamy:  
-Well, I think I don't know if it's being visited upon them, but I think they they seem to certainly be involving themselves in these acts. These acts require the acquiescence of their will, so I don't think it's visited upon them so much as the fact that they wish to do these things.
+Well, I think I don't know if it's being visited upon them, but I think they seem to certainly be involving themselves in these acts. These acts require the acquiescence of their will, so I don't think it's visited upon them so much as the fact that they wish to do these things.
 
 [01:30:07] Art Bell:  
 Well, but wait, these are things that you earlier classified as evil.
@@ -1321,10 +1295,10 @@ Yes, yes, I would put you. I think you could put it that way.
 So you feel the church has strayed that far, and well,
 
 [01:31:07] Rama P. Coomaraswamy:  
-Let me quote Malachi. He said, "The new church is, in a sense, a dying institution. The church itself is not dying. The church is going underground, much like it did in the English Reformation. But the the structure of the church as we have known it, God is letting it die because it isn't working to save souls." That's almost a direct quote from Malachi.
+Let me quote Malachi. He said, "The new church is, in a sense, a dying institution. The church itself is not dying. The church is going underground, much like it did in the English Reformation. But the structure of the church as we have known it, God is letting it die because it isn't working to save souls." That's almost a direct quote from Malachi.
 
 [01:31:40] Art Bell:  
-Wow, he was really something, and and so are you. And I, I, I wonder. You mentioned earlier sanctions that very nearly got you, and you, and the way you fought it. I would think with a lot of what you've said tonight, that how can you be Catholic? How can they continue to allow you to be officially Catholic, saying these things?
+Wow, he was really something, and so are you. And I, I, I wonder. You mentioned earlier sanctions that very nearly got you, and you, and the way you fought it. I would think with a lot of what you've said tonight, that how can you be Catholic? How can they continue to allow you to be officially Catholic, saying these things?
 
 [01:32:09] Rama P. Coomaraswamy:  
 Well, in a certain sense, I think they would consider me not Catholic, and certainly, I would not consider myself Catholic in the sense that I am in obedience to the situation going on in Rome. In essence, for instance, the old Mass, though they they they cover it up with all kinds of linguistic games, but the old Mass is in essence forbidden.
@@ -1333,7 +1307,7 @@ Well, in a certain sense, I think they would consider me not Catholic, and certa
 Forbidden. Now that's another leap. Forbidden.
 
 [01:32:43] Rama P. Coomaraswamy:  
-Right. I mean, they they they don't quite come out and say that. You try and get, you try and get your local bishop to allow someone to say the old Mass.
+Right. I mean, they don't quite come out and say that. You try and get, you try and get your local bishop to allow someone to say the old Mass.
 
 [01:32:55] Art Bell:  
 And you can't do it.
@@ -1342,7 +1316,7 @@ And you can't do it.
 It's almost impossible.
 
 [01:32:58] Art Bell:  
-Almost impossible. and there there could be consequences for a priest who would perform an old mass.
+Almost impossible. And there could be consequences for a priest who would perform an old mass.
 
 [01:33:08] Rama P. Coomaraswamy:  
 Well, there are consequences for a priest who performs the old mass. Now, I think I should mention that I believe that Ratzinger Benedict XVI will probably allow the old mass to be said, but it's going to be said by priests who aren't ordained, and so it becomes again a kind of joke or smoke in our eyes.
@@ -1354,25 +1328,25 @@ You've said enough things to keep this audience going for ten years. Trust me wh
 I'd do my best.
 
 [01:33:52] Art Bell:  
-All right, good. Then stay right where you are. I think this will be very, very interesting, Father. Rama P. Coomaraswamy is going to take calls from the audience. He he actually, when you get right down to it, the different accent, but you know he sounds a lot like Father Martin in most respects. Father, welcome back.
+All right, good. Then stay right where you are. I think this will be very, very interesting, Father. Rama P. Coomaraswamy is going to take calls from the audience. He actually, when you get right down to it, the different accent, but you know he sounds a lot like Father Martin in most respects. Father, welcome back.
 
 [01:34:25] Rama P. Coomaraswamy:  
 Thank you.
 
 [01:34:25] Art Bell:  
-It'll be very interesting to see exactly. Thanks
+It'll be very interesting to see exactly.
 
 [01:34:27] Rama P. Coomaraswamy:  
-For the compliment. I can't think of anyone I'd rather sound like.
+Thanks for the compliment. I can't think of anyone I'd rather sound like.
 
 [01:34:32] Art Bell:  
-Yes. Well, not exactly sound like, but certainly he had a wonderful
+Yes. Well, not exactly sound like, but certainly -
 
 [01:34:36] Rama P. Coomaraswamy:  
-Brogue.
+He had a wonderful brogue.
 
 [01:34:37] Art Bell:  
-Yes, but certainly the words that you say are very, very similar to his. And let's let's take some calls and see what happens. First time caller line, you're on the air with Father Coomaraswamy.
+Yes, but certainly the words that you say are very, very similar to his. And let's let's take some calls and see what happens. First-time caller line, you're on the air with Father Coomaraswamy.
 
 [01:34:52] Caller 11:  
 Hi, Art.
@@ -1399,13 +1373,13 @@ And do you believe that there are different levels of evil?
 Well, I think yes. There are different levels of evil, and there are different levels of attacks by demons. Well, and
 
 [01:35:35] Caller 11:  
-This was this was primarily for for art, just as a demonstration to him. But if there are different levels of evil, and there are different levels of good, then there must be an ultimate evil, and there must be an ultimate good.
+This was primarily for Art, just as a demonstration to him. But if there are different levels of evil, and there are different levels of good, then there must be an ultimate evil, and there must be an ultimate good.
 
 [01:35:52] Rama P. Coomaraswamy:  
 Well, I think that's certainly true.
 
 [01:35:54] Caller 11:  
-And then, as far as for Father Coomaraswamy, a question for you. you feel that there are some perfectly possessed people who may be in the Vatican and people who are in control of the destiny of the church?
+And then, as far as for Father Coomaraswamy, a question for you. Do you feel that there are some perfectly possessed people who may be in the Vatican and people who are in control of the destiny of the church?
 
 [01:36:12] Art Bell:  
 All right. Oh, wow. Somehow I think you'll answer that.
@@ -1414,13 +1388,13 @@ All right. Oh, wow. Somehow I think you'll answer that.
 Certainly, there are. Certainly, that's a strong possibility. I wouldn't want to mention any names as such.
 
 [01:36:26] Art Bell:  
-I wouldn't want you to. So, obviously, it's more than a possibility, and obviously, you would be capable of naming names. Yes.
+I wouldn't want you to. So, obviously, it's more than a possibility, and obviously, you would be capable of naming names, yes?
 
 [01:36:38] Rama P. Coomaraswamy:  
-Well, I think one could, but I would, and I would not. Thank you. Legal reasons
+Well, I think one could, but I would, and I would not. Thank you. Legal reasons not to put my neck in the noose.
 
 [01:36:44] Art Bell:  
-To put my neck in the noose. Good for you. Wildcard line, you're on the air with Father Coomaraswamy.
+Good for you. Wildcard line, you're on the air with Father Coomaraswamy.
 
 [01:36:52] Caller 12:  
 Hi, Father. I have a question for you. I have been fascinated by spirit releasements and exorcisms for several years, over twenty now, and I have a question concerning women. Ah, I was raised a Catholic in a convent. I almost became a nun, and then I became a spiritual investigator and found out there was a whole lot out there I needed to know, and I went a route similar to yours-Buddhism, Hinduism-and I studied a lot of Judaism, Kabbalah, everything.
@@ -1432,13 +1406,13 @@ And
 And I want to know what your feelings are about women that perform spirit releasements or exorcisms. I have done these things in my lifetime because the Holy Spirit called me to do it, not because I sat out there and hung out a shingle, and it was ruthless.
 
 [01:37:50] Art Bell:  
-All right, I've got it, and it's a very good question, Father. Women doing the kinds of things this woman has done-your position on that?
+All right, I've got it, and it's a very good question, Father. Women doing the kinds of things this woman has done - your position on that?
 
 [01:38:01] Rama P. Coomaraswamy:  
-Well, in general, we would want to get permission from a bishop to do this, and
+Well, in general, we would want to get permission from a bishop to do this.
 
 [01:38:11] Rama P. Coomaraswamy:  
-In general, women from functioning as a priest.
+And in general, we would discourage women from functioning as a priest.
 
 [01:38:23] Art Bell:  
 Why?
@@ -1459,13 +1433,13 @@ In a sense, there is a hierarchy in spiritual matters, and while God Himself, in
 Right.
 
 [01:39:12] Rama P. Coomaraswamy:  
-And insofar as the various functions of a priest involve conforming ourselves to him, then it seems inappropriate for women to function in this capacity. Which does not mean that women cannot be as great a saint as anyone else. There's no there's no restriction on the sanctity of women, but only on the function of women.
+And insofar as the various functions of a priest involve conforming ourselves to him, then it seems inappropriate for women to function in this capacity. Which does not mean that women cannot be as great a saint as anyone else. There's no restriction on the sanctity of women, but only on the function of women.
 
 [01:39:46] Art Bell:  
 Now, let me stick my neck out and ask you if there is biblical support for that.
 
 [01:39:54] Rama P. Coomaraswamy:  
-Oh yes. For instance, the whole part of I think it's in Corinthians where it speaks about the fact that a woman should not preach in public and she should have her head covered. And there's a great deal in Scripture about the role of women, but it's not it's not to denigrate them. It's because women are different than men, and as such, they have different functions and different gifts.
+Oh yes. For instance, the whole part of I think it's in Corinthians where it speaks about the fact that a woman should not preach in public and she should have her head covered. And there's a great deal in Scripture about the role of women, but it's not to denigrate them. It's because women are different than men, and as such, they have different functions and different gifts.
 
 [01:40:33] Art Bell:  
 Okay, here here we go. East of the Rockies, you're on the air with Father Coomaraswamy.
@@ -1513,13 +1487,13 @@ Certainly a man can love a man, just as a father can love a child, or two two fr
 Okay. Mm-hmm. Okay. Well, again, love of course is somewhat intangible. West of the Rockies, you're on the air with Father Coomaraswamy. Hi.
 
 [01:42:08] Caller 14 (Richard):  
-Yes. Good evening, Father. Richard here from Las Vegas. Art, you're the best. I have a question, Father, about the when the Bible was first constructed in, I think it was the third century. They picked from different books. You know, I wonder what your feeling is about what they picked from, and and how they how they finally resolved it. Well, now they've resolved it, but how you feel about that resolution? and and if I can make a quick comment, if we went back to a Latin mass, I'd be out the door in a flash.
+Yes. Good evening, Father. Richard here from Las Vegas. Art, you're the best. I have a question, Father, about the when the Bible was first constructed in, I think it was the third century. They picked from different books. You know, I wonder what your feeling is about what they picked from, and how they finally resolved it. Well, now they've resolved it, but how you feel about that resolution? And if I can make a quick comment, if we went back to a Latin mass, I'd be out the door in a flash.
 
 [01:42:55] Rama P. Coomaraswamy:  
 Well, I'm sorry, you'd be out the door in a flash. I feel that way about the Novus Ordo. Well, anyway, getting back to your question,
 
 [01:43:06] Art Bell:  
-Yes,
+Yes.
 
 [01:43:06] Rama P. Coomaraswamy:  
 I do discuss this as a chapter on Scripture in my book on The Destruction of the Christian Tradition. In the early part of the church, early days of the church, many different texts were read in the church, and some of them were of questionable value. And at the Council of Carthage, which was. a relatively small. It's not an ecumenical council, but at the Council of Carthage in, I think, seven ninety three or, I'm sorry, three, three ninety or three seventy around there, they went through all the various books and all the things that were read, and they picked out those that they were sure represented the teaching of Christ, and these became the New Testament.
@@ -1534,7 +1508,7 @@ Well, I don't see why you should consider it hearsay. I mean, it did. This is a 
 Yeah, but weren't they gospels and writings of disciples who knew Jesus Christ as opposed to things that he may have actually been alive and said?
 
 [01:44:45] Rama P. Coomaraswamy:  
-Well, the problem was that there were heresies in those days, and they often would take a writing, say a writing attributed to one of the other apostles, and they would insert passages in it which were not acceptable, and so in order to be very careful to only have in the New Testament what was certain, they they would eliminate things that were questionable.
+Well, the problem was that there were heresies in those days, and they often would take a writing, say a writing attributed to one of the other apostles, and they would insert passages in it which were not acceptable, and so in order to be very careful to only have in the New Testament what was certain, they would eliminate things that were questionable.
 
 [01:45:13] Art Bell:  
 Okay, Father Amy Melinda Wilson. you know what? I just read read her whole name, and so now I'm not going to be able to do the the the. Well, yes, I will. What the heck? Amy says the guest had me until he started talking about women in the roles. Women have been priests in shamanic religions for thousands of years, and even God is female in many of them because she's the creator and giver of life. How dare him be so sexist?
@@ -1543,13 +1517,13 @@ Okay, Father Amy Melinda Wilson. you know what? I just read read her whole name,
 Well, first of all, I'm not sexist. I have the greatest respect for women, and I mean, I think they're absolutely wonderful. Even though I am a celibate Catholic priest, I happen to have been married for some almost getting on to 60 years, and not quite. And I have great great grandchildren, so I have nothing but the greatest respect for my wife. And I look back at my daughter in law and who has four children, and I am amazed at the virtues that she shows in the way of patience and and and love. I mean, this is a not a sexist attitude on my part.
 
 [01:46:44] Art Bell:  
-Okay, some view it though as sexist on the church's part, as you as you well know.
+Okay, some view it though as sexist on the church's part, as you well know.
 
 [01:46:50] Rama P. Coomaraswamy:  
 That's a distortion. I think the church has always held women in the highest esteem because the Blessed Mother is the model of a perfect soul.
 
 [01:47:02] Art Bell:  
-Yes, but when you were describing why really only a man can be a priest, there was a moment there where I don't know. I heard that you know, as I listened to you, I heard that women cannot rise to to the level of of faith to be able to preach. Just because I didn't
+Yes, but when you were describing why really only a man can be a priest, there was a moment there where I don't know. I heard that you know, as I listened to you, I heard that women cannot rise to the level of faith to be able to preach. Just because I didn't
 
 [01:47:28] Rama P. Coomaraswamy:  
 Say they cannot rise.
@@ -1594,7 +1568,7 @@ Yes, Michael.
 Yeah, hey, Father, it's an honor to talk to you.
 
 [01:48:07] Rama P. Coomaraswamy:  
-Yeah,
+Yeah.
 
 [01:48:07] Caller 15 (Michael):  
 And I don't know if you know my uncle. He was on a council in the Vatican. He's a physician like yourself, and his name is Dr. Robert White.
@@ -1603,28 +1577,28 @@ And I don't know if you know my uncle. He was on a council in the Vatican. He's 
 Oh my gosh!
 
 [01:48:16] Caller 15 (Michael):  
-And he he just retired a little while ago, but he's a former neurosurgeon. Do you know who that is?
+And he just retired a little while ago, but he's a former neurosurgeon. Do you know who that is?
 
 [01:48:22] Art Bell:  
-I, Father, do you know who this man is? He he he's a doctor who transferred. Now you stop me if I'm wrong, but go ahead. Actually, transferred heads on monkeys. On monkeys, yes. He actually, actually, I interviewed him.
+I, Father, do you know who this man is? He's a doctor who transferred. Now you stop me if I'm wrong, but go ahead. Actually, transferred heads on monkeys. On monkeys, yes. He actually, actually, I interviewed him.
 
 [01:48:42] Caller 15 (Michael):  
 Oh, did you?
 
 [01:48:42] Art Bell:  
-Yeah, yeah. I didn't
+Yeah, yeah.
 
 [01:48:43] Caller 15 (Michael):  
-Know that. I didn't know that.
+I didn't know that. I didn't know that.
 
 [01:48:44] Art Bell:  
-Yeah, and I think I did. Yeah, I did, or somebody that worked with him or something. Anyway, definitely, he transferred heads of monkeys and from one monkey to another. And in fact, these heads, the eyes blinked, the senses appeared to be working. He successfully did that. Now we're going to have to turn this into sort of a science. Yeah,
+Yeah, and I think I did. Yeah, I did, or somebody that worked with him or something. Anyway, definitely, he transferred heads of monkeys and from one monkey to another. And in fact, these heads, the eyes blinked, the senses appeared to be working. He successfully did that. Now we're going to have to turn this into sort of a science question.
 
 [01:49:06] Caller 15 (Michael):  
-It's actually a question about the soul. Actually, fire
+Yeah, it's actually a question about the soul. Actually.
 
 [01:49:09] Art Bell:  
-Away. Go
+Fire away. Go -
 
 [01:49:10] Caller 15 (Michael):  
 Ahead. Yeah, he did. He did that that experiment with monkeys for about twenty or thirty years. I think he did it probably a total of ten times. And his goal, and he still is working on, even though he's retired from surgery. But his goal is to have that done with humans, because sometimes you have somebody who is brain dead, like Terri Schiavo, you know, the girl in Florida,
@@ -1639,19 +1613,16 @@ Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve
 Which Pope?
 
 [01:50:04] Caller 15 (Michael):  
-Pope
-
-[01:50:05] Caller 15 (Michael):  
-John Paul.
+Pope John Paul.
 
 [01:50:06] Art Bell:  
 Okay.
 
 [01:50:06] Caller 15 (Michael):  
-Yeah, and it's in it's in the Reader's Digest November 2002 article, but about this interaction with the Pope, but you know the Pope kind of that's his domain about the soul. But I'm wondering if if you have an opinion if the soul resides in the brain or where
+Yeah, and it's in the Reader's Digest November 2002 article, but about this interaction with the Pope, but you know the Pope kind of that's his domain about the soul. But I'm wondering if you have an opinion if the soul resides in the brain or where it resides.
 
 [01:50:22] Rama P. Coomaraswamy:  
-Resides. Well, I I do have an opinion that it resides within the human being.
+Well, I do have an opinion that it resides within the human being.
 
 [01:50:28] Caller 15 (Michael):  
 Okay.
@@ -1663,7 +1634,7 @@ Not just not just the brain. Located in the right or left hand or in the brain, 
 No, no. I think the answer to that is no. If I recall correctly, their spinal cords, of course, were not attached. However, the head appeared to be functioning normally. Otherwise, is that correct?
 
 [01:51:05] Caller 15 (Michael):  
-Yeah, that is correct. The longest he got, the the best results he got with the transfer of heads was about eight days.
+Yeah, that is correct. The longest he got, the best results he got with the transfer of heads was about eight days.
 
 [01:51:14] Art Bell:  
 That's quite. That's quite a while.
@@ -1678,28 +1649,22 @@ Right, but it still did not involve connecting up the spinal cord.
 Right.
 
 [01:51:23] Rama P. Coomaraswamy:  
-And and if you take Reeve for instance, poor man, yeah, it would it would be the connecting up of the spinal cord, which would have returned him to a functional state. But he
+And if you take Reeve for instance, poor man, yeah, it would be the connecting up of the spinal cord, which would have returned him to a functional state.
 
 [01:51:40] Art Bell:  
-Still seemed to have a soul.
+But he still seemed to have a soul.
 
 [01:51:42] Rama P. Coomaraswamy:  
-Oh, did he? Did.
+Oh, indeed he did.
 
 [01:51:57] Art Bell:  
-Once again, Father Coomaraswamy is my guest, and this is quite a controversial session. There's no question about it. Unfortunately, Father, we lost the the caller who's relative of Doctor White. But thinking about it, sort of through the break, is there a possibility that the soul resides in the whole of the body? I
+Once again, Father Coomaraswamy is my guest, and this is quite a controversial session. There's no question about it. Unfortunately, Father, we lost the caller who's relative of Doctor White. But thinking about it, sort of through the break, is there a possibility that the soul resides in the whole of the body?
 
 [01:52:17] Rama P. Coomaraswamy:  
-Was going to say thanks to the break.
-
-[01:52:19] Rama P. Coomaraswamy:  
-Saint Thomas,
-
-[01:52:21] Rama P. Coomaraswamy:  
-Following Aristotle, would certainly hold that the soul is within the whole body and not limited to the head. Furthermore, if we had someone come into the emergency room with massive head injury, we would still give him extreme unction because we don't know just where the soul is. There's no possibility that it's just limited to the head.
+I was going to say, thanks to the break, Saint Thomas, following Aristotle, would certainly hold that the soul is within the whole body and not limited to the head. Furthermore, if we had someone come into the emergency room with massive head injury, we would still give him extreme unction because we don't know just where the soul is. There's no possibility that it's just limited to the head.
 
 [01:52:49] Art Bell:  
-I wouldn't have thought so. Having, as I said, thought thought about it during the break. All right, fine. Let's keep going then. First time caller line. You're on the air with Father Coomaraswamy.
+I wouldn't have thought so. Having, as I said, thought thought about it during the break. All right, fine. Let's keep going then. First-time caller line. You're on the air with Father Coomaraswamy.
 
 [01:53:01] Caller 16 (Rick):  
 Hello, my name is Rick. I'm from Wilmington, Delaware.
@@ -1729,7 +1694,7 @@ Yes, but his question, I believe, went to whether there is, in fact, any man on 
 I would rather doubt it.
 
 [01:54:03] Art Bell:  
-Okay, we all know that the the Catholic Church maintains extensive archives below the Vatican. Is that true?
+Okay, we all know that the Catholic Church maintains extensive archives below the Vatican. Is that true?
 
 [01:54:14] Unknown Speaker 3:  
 Mm-hmm.
@@ -1795,7 +1760,7 @@ Okay, I didn't hear you say East Coast. Our East of the Rockies, Father. I'm a C
 Were wise.
 
 [01:57:04] Caller 18:  
-I I still pray. I do the rosary every day and a bunch of other prayers, and I confess my sins to God. But I'm not going to go to that man.
+I still pray. I do the rosary every day and a bunch of other prayers, and I confess my sins to God. But I'm not going to go to that man.
 
 [01:57:15] Rama P. Coomaraswamy:  
 Well, I don't blame you.
@@ -1822,7 +1787,7 @@ Is it that is is replacing replacing what was? Well, I think,
 As I explained in my book on The Destruction of the Christian Tradition, that if it if the tradition is destroyed, a certain vacuum is created, and into this we have all kinds of new religions, new age religions, various different groups claiming to be a source of truth,
 
 [01:59:16] Art Bell:  
-But my question wasn't so much what else has sprung up. My question was within the church itself, if it's if it's replaced what was traditional with something else, then then what is it? What is the goal of what they're doing now?
+But my question wasn't so much what else has sprung up. My question was within the church itself, if it's replaced what was traditional with something else, then then what is it? What is the goal of what they're doing now?
 
 [01:59:32] Rama P. Coomaraswamy:  
 Well, it's not the Catholic religion, and its goal is, admittedly, to create a one-world religion.
@@ -1852,7 +1817,7 @@ Yes, sir.
 And my question is for the father: Is what kind of evil does he think is present in the church today?
 
 [02:00:08] Rama P. Coomaraswamy:  
-Well, I don't know that I can label a kind of evil. Certainly, there is evil in the church today because you should judge the tree by its fruits. But when you say what kind of evil, that's that's a hard question because there's so many kinds. Not everybody in the post-conciliar church is to the same degree involved in evil. Some more, some less. So it's a very difficult question to to answer in terms of what kind of evil,
+Well, I don't know that I can label a kind of evil. Certainly, there is evil in the church today because you should judge the tree by its fruits. But when you say what kind of evil, that's a hard question because there's so many kinds. Not everybody in the post-conciliar church is to the same degree involved in evil. Some more, some less. So it's a very difficult question to answer in terms of what kind of evil,
 
 [02:00:45] Art Bell:  
 The whole area is difficult because there's this silly free will thing, and I don't know how you delineate between free will and external evil influence.
@@ -1861,13 +1826,13 @@ The whole area is difficult because there's this silly free will thing, and I do
 How do you?
 
 [02:01:00] Rama P. Coomaraswamy:  
-Also true.
+That's also true.
 
 [02:01:01] Art Bell:  
 How do you do that?
 
 [02:01:04] Rama P. Coomaraswamy:  
-Well, I think you you can often get someone to tell you the degree to which they have committed themselves to evil.
+Well, I think you can often get someone to tell you the degree to which they have committed themselves to evil.
 
 [02:01:15] Art Bell:  
 Good point. I suppose then you'd know. Otherwise not.
@@ -1897,31 +1862,31 @@ How's that?
 Better.
 
 [02:01:36] Caller 20:  
-Okay. I'm not even going to try to say his name. It's quite difficult for you, so I might as well hang
+Okay. I'm not even going to try to say his name. It's quite difficult for you, so I might as well hang it up.
 
 [02:01:42] Art Bell:  
-It up. Don't try. Don't try. Just rock him.
+Don't try. Don't try. Just rock him.
 
 [02:01:44] Caller 20:  
-Oh, well, I'll call him Father. Father. Okay. The the question I have to ask is concerning the the term Father, and I'm sure that he's probably addressed this question before, when the Scripture talks about how when Jesus said, " Call no man upon this earth Father, for you have but one Father, and that is God," and " Call no man upon this earth Rabbi, for that means teacher, for you have but one teacher, and that's Jesus Christ. Okay, you follow me so far?
+Oh, well, I'll call him Father. Father. Okay. The question I have to ask is concerning the term Father, and I'm sure that he's probably addressed this question before, when the Scripture talks about how when Jesus said, "Call no man upon this earth Father, for you have but one Father, and that is God," and "Call no man upon this earth Rabbi, for that means teacher, for you have but one teacher, and that's Jesus Christ." Okay, you follow me so far?
 
-[02:02:19] Unknown Speaker 4:  
+[02:02:19] Rama P. Coomaraswamy:  
 Yes.
 
 [02:02:19] Caller 20:  
 Okay, praise God. Now, I have heard that that's that it was the Catholic Church that got started the term " dad" for a man or a woman's biological father, and why the Catholic Church bestowed upon themselves their priests calling themselves father, and the Pope calling himself a father.
 
 [02:02:42] Art Bell:  
-All right, maybe
+All right.
 
 [02:02:43] Caller 20:  
-I'm ignorant. I don't understand that.
+Maybe I'm ignorant. I don't understand that.
 
 [02:02:45] Art Bell:  
-No, I think we get the direction of the question. Absolutely. It
+No, I think we get the direction of the question. Absolutely.
 
 [02:02:49] Rama P. Coomaraswamy:  
-Sounds to me like you're what is referred to as a fundamentalist, and to my mind, the issue is issue is not terribly important. What would you like to call priests? Now you probably object to the fact. I'm making an assumption here.
+It sounds to me like you're what is referred to as a fundamentalist, and to my mind, the issue is not terribly important. What would you like to call priests? Now you probably object to the fact. I'm making an assumption here.
 
 [02:03:11] Art Bell:  
 Now you're calling him a fundamentalist.
@@ -1930,7 +1895,7 @@ Now you're calling him a fundamentalist.
 Now it sounds like he is. But you probably he probably objects to the fact that we have a priesthood.
 
 [02:03:23] Art Bell:  
-Perhaps so. He's gone now. But I mean, I was just chuckling that you were calling him a. I mean, you're pretty fundamentalist in in a lot of ways.
+Perhaps so. He's gone now. But I mean, I was just chuckling that you were calling him a fundamentalist. I mean, you're pretty fundamentalist in a lot of ways.
 
 [02:03:31] Rama P. Coomaraswamy:  
 Well, in some ways, yes. At least as the term was originally meant.
@@ -1939,16 +1904,16 @@ Well, in some ways, yes. At least as the term was originally meant.
 But he was quite a bit further down that road, huh?
 
 [02:03:38] Rama P. Coomaraswamy:  
-Right. And so I don't know why he objects to the fact that we are. are called Father God. True, it is true that God is a father, but we are, as it were, designated in the function of priest, and so the assumption is that we are living our lives based on the teaching of the father.
+Right. And so I don't know why he objects to the fact that we are called Father. God. True, it is true that God is a father, but we are, as it were, designated in the function of priest, and so the assumption is that we are living our lives based on the teaching of the father.
 
 [02:04:07] Art Bell:  
-Well, maybe you just should have said we're we're fathers with a small F or something. I don't know.
+Well, maybe you just should have said we're fathers with a small F or something. I don't know.
 
 [02:04:11] Rama P. Coomaraswamy:  
 Yes, I think that would be fine.
 
 [02:04:12] Art Bell:  
-First time caller line, you're on the air with Father Coomaraswamy.
+First-time caller line, you're on the air with Father Coomaraswamy.
 
 [02:04:16] Caller 21 (Patrick):  
 Okay, Patrick from Apopka Beach.
@@ -1966,19 +1931,19 @@ Much better.
 Okay, thank you, sir. Listen, I detect some inaccuracies in what number one are in what you said. doesn't say in the scripture that that it says no man knows the day or the hour when Jesus will return. It doesn't say no man knows the year.
 
 [02:04:42] Art Bell:  
-Okay. And
+Okay.
 
 [02:04:43] Caller 21 (Patrick):  
-The second thing is with Father Swami there, he says the church is against reincarnation. Now, in one sense, yes, but if you analyze that word to be re
+And the second thing is with Father Swami there, he says the church is against reincarnation. Now, in one sense, yes, but if you analyze that word to be reincarnated.
 
 [02:05:01] Art Bell:  
-Born again,
+Born again?
 
 [02:05:02] Caller 21 (Patrick):  
 Reincarnated means to come back in the flesh,
 
 [02:05:06] Caller 21 (Patrick):  
-And we know that Jesus is due back in the flesh. In fact, the sign is that He is already here. The first time Jesus came, the blood of the infants showed that He was already here, getting ready to restore me. That's right in the New American Bible in Matthew two sixteen.
+And we know that Jesus is due back in the flesh. In fact, the sign is that He is already here. The first time Jesus came, the blood of the infants showed that He was already here, getting ready to restore me. That's right in the New American Bible in Matthew 2:16.
 
 [02:05:25] Art Bell:  
 All right, sir. Thank you very much, Father.
@@ -2068,22 +2033,16 @@ Yes.
 In what way? And in what way did you know this to be true?
 
 [02:07:56] Caller 22:  
-Well, after I read the book review that was in the Minneapolis paper about Father Malachi's book, you know, Hostage to
-
-[02:08:04] Caller 22:  
-The
+Well, after I read the book review that was in the Minneapolis paper about Father Malachi's book, you know, Hostage to the Devil.
 
 [02:08:04] Art Bell:  
-Devil. Yes.
+Yes.
 
 [02:08:05] Caller 22:  
 Yes. He. It was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so so what happened is that I I asked him when he came home, you know, and he just looked at me. I said, "Are you?" I said, "I think I found out what's the matter with our marriage." I said, "I think," and I said it very calmly. I think you're possessed by evil spirits.
 
 [02:08:46] Caller 22:  
-And
-
-[02:08:47] Caller 22:  
-He he just looked at me and he went back to reading his paper. Well, that I thought I was going to get some. You know, when you do that to a man that's not even religious, you know, I figured I was going to really get it, and I didn't. And
+And he just looked at me and he went back to reading his paper. Well, that I thought I was going to get some. You know, when you do that to a man that's not even religious, you know, I figured I was going to really get it, and I didn't. And
 
 [02:09:02] Art Bell:  
 So he just went back to the paper.
@@ -2101,16 +2060,16 @@ No, same response. Nothing.
 Nothing.
 
 [02:09:13] Caller 22:  
-And I'm saying, oh no, I'm in for it. So the you know, and there's the thing about three times. Well, the third time, third time, he he looked at me very seriously, very calmly, and he said, " I don't know if I am." I will never forget that. And so then I propositioned him, like, let's see if we can do something about it, you know. And so then when I called him and I said, I don't, you know, how do I know what to do? So I said, " Would can you pray and say, you know, to the Jesus and say, " Lord Jesus, help me get rid of this evil spirit." Well, then it happened.
+And I'm saying, oh no, I'm in for it. So the you know, and there's the thing about three times. Well, the third time, third time, he looked at me very seriously, very calmly, and he said, "I don't know if I am." I will never forget that. And so then I propositioned him, like, let's see if we can do something about it, you know. And so then when I called him and I said, I don't, you know, how do I know what to do? So I said, "Would - can you pray and say, you know, to the Jesus and say, 'Lord Jesus, help me get rid of this evil spirit.'" Well, then it happened.
 
 [02:09:50] Art Bell:  
-What
+What?
 
 [02:09:50] Caller 22:  
 He come up out of his seat and he pointed his fingers at me, and what I saw in his eyes was something I never want to see was pure evil.
 
 [02:10:11] Art Bell:  
-Once again, Father Coomaraswamy, Father, welcome back. Thank you. Here we go again. First time caller line, you're on the air.
+Once again, Father Coomaraswamy, Father, welcome back. Thank you. Here we go again. First-time caller line, you're on the air.
 
 [02:10:19] Caller 23 (Michelle):  
 Yes. Hi. Thanks for taking my call.
@@ -2182,10 +2141,10 @@ Yes, I have a question. Ask. Actually, it's a two-part questions concerning the 
 What was the first part again?
 
 [02:14:06] Caller 25:  
-What is the Society of Saint Pius the Tenth Mass? Is that licit? It's
+What is the Society of Saint Pius the Tenth Mass? Is that licit?
 
 [02:14:12] Rama P. Coomaraswamy:  
-Not but it's in most in many cases it's valid. The the problem is that not all the priests in the society have been conditionally reordained, and so if a non-conditionally reordained priest says the Mass of John the Twenty Third, which is the Mass that they use, it would not be either valid or licit. Do I think that John Paul II's excommunication of the bishops is valid?
+It's not licit, but it's in most in many cases it's valid. The the problem is that not all the priests in the society have been conditionally reordained, and so if a non-conditionally reordained priest says the Mass of John XXIII, which is the Mass that they use, it would not be either valid or licit. Do I think that John Paul II's excommunication of the bishops is valid?
 
 What
 
@@ -2196,10 +2155,7 @@ The answer to that question is a little complex, because on the one hand they cl
 All right.
 
 [02:15:20] Caller 25:  
-All
-
-[02:15:21] Caller 25:  
-Righty, thank you.
+All righty, thank you.
 
 [02:15:22] Art Bell:  
 All right, thank you. West of the Rockies, you're on the air with Father Coomaraswamy.
@@ -2217,7 +2173,7 @@ And good evening, Father Coomaraswamy.
 Good evening.
 
 [02:15:34] Caller 26 (Brian):  
-I confess, I haven't heard the entirety of the conversation tonight, so I hope you don't mind my possibly retracing a little bit of ground. I thought maybe my question might be answered by the preceding caller, but it was not, in in as the case happened to be, because I thought perhaps that you may be a sedevacantist, as they're called. So I wanted to ask that
+I confess, I haven't heard the entirety of the conversation tonight, so I hope you don't mind my possibly retracing a little bit of ground. I thought maybe my question might be answered by the preceding caller, but it was not, in in as the case happened to be, because I thought perhaps that you may be a sedevacantist, as they're called. So I wanted to ask that.
 
 [02:16:10] Rama P. Coomaraswamy:  
 I am a sedevacantist.
@@ -2235,7 +2191,7 @@ Well, the Mass of John the Twenty Third, which is the mass that they use, is if 
 All right, caller.
 
 [02:18:04] Caller 26 (Brian):  
-Well, I'm not myself a member of the society, but the basic question remains: Who, in fact, has the authority to declare that a given pope is not, in fact, the pope? That's the ten million dollar question, and I
+Well, I'm not myself a member of the society, but the basic question remains: Who, in fact, has the authority to declare that a given pope is not, in fact, the pope? That's the $10 million question, and I
 
 [02:18:23] Rama P. Coomaraswamy:  
 Think the answer to that is fairly simple. The pope is free to walk away from the church. No one has to declare. If, for instance, I left the priesthood and I left the Catholic Church and became what have you, any one of the new age religions, I would be outside the church, and no one would have to come along and say, "I declare you outside the church." The Pope is a free has free will,
@@ -2247,7 +2203,7 @@ All right.
 And if the Pope acts in such a way that it's no longer Catholic, then one has to assume that he is not any longer a Catholic.
 
 [02:19:06] Art Bell:  
-First time caller line, you're on the air with Father Coomaraswamy. Hello, hello,
+First-time caller line, you're on the air with Father Coomaraswamy. Hello, hello,
 
 [02:19:13] Caller 27 (Lorene):  
 Hello.
@@ -2280,13 +2236,13 @@ Sure.
 My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for twenty-two years he he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do do souls know when they're going to die? Because he was writing things like, " I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
 
 [02:20:04] Art Bell:  
-All right. Well, I I guess the question on suffering is first, really.
+All right. Well, I guess the question on suffering is first, really.
 
 [02:20:10] Rama P. Coomaraswamy:  
 Well, you know, suffering is something very mysterious. often said that we can't join Christ in His glory, but we can join Him in His suffering. And surprisingly, as surprising as it may seem, suffering is really very often a tremendous blessing. It's what we do with the suffering that makes the difference. Now, some people, when they're faced with suffering, get angry at God. They get
 
 [02:20:45] Art Bell:  
-Yes,
+Yes.
 
 [02:20:46] Rama P. Coomaraswamy:  
 Impossible to to deal with. That doesn't do them very much good. But there are others who offer up their suffering, accept it, and as it were, go with the flow. And it sounds like this young man, who was visited with angels, didn't complain about his suffering.
@@ -2361,7 +2317,7 @@ Hey, you're going to have to yell at me, Jeff.
 Jeff from Yuba City, Marysville, California.
 
 [02:25:26] Art Bell:  
-Yes,
+Yes.
 
 [02:25:27] Caller 30 (Jeff):  
 And thank you for letting us for remembering Harry Browne, he was. I'm a 25 year old. That's the first man I voted for president for. So thank you for sharing that art. And on to the topic, I wanted to share that I used to be a Christian. I went to church. I was married to a beautiful young woman, and the truth that was revealed to me is that it is okay to be gay. That God loves me, and I, I do believe there is evil, but I flat out reject evil. And I'm sorry that. My conclusion is that it is okay to be gay. That God loves you, and it's the thing I'm concerned about is religiously, it's just going hand in hand with politics anymore, and I'm nervous. So forgive me, but anyway,
