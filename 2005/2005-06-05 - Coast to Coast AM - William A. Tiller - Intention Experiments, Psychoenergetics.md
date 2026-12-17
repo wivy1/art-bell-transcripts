@@ -126,7 +126,7 @@ Well, the thing I want to talk to you about was, what would you say if I told yo
 I would say, let's hear it.
 
 [00:16:08] Caller 3:  
-Okay. Well, basically, it's it comes down to electromagnetic principles. The first time I ever got the idea was actually when I read the book by Philip Corso. I don't know if you have you read that book.
+Okay. Well, basically, it's - it comes down to electromagnetic principles. The first time I ever got the idea was actually when I read the book by Philip Corso. I don't know if you - have you read that book?
 
 [00:16:18] Art Bell:  
 Of course.
@@ -210,7 +210,7 @@ Ah, it's not the speediest vehicle in the world, but maybe 25 something like tha
 25? That's not bad. That's not bad. Sounds like fun.
 
 [00:20:33] Caller 4 (Andrea):  
-It's fun and it stops traffic. So every time I take it out, I get some visitations from the traffic police. Also, it's really it stands out a little bit.
+It's fun and it stops traffic. So every time I take it out, I get some visitations from the traffic police. Also, it's really - it stands out a little bit.
 
 [00:20:46] Art Bell:  
 Yeah, sure does. All right. Well, thank you very much. I've got a couple of little electric carts, and they go right into the bins under the RV, and then we ride those round wherever we might be, and they too get stares. People go, "Wow, what's that?"
@@ -221,7 +221,7 @@ This is Coast to Coast AM with Art Bell.
 [00:21:09] Art Bell:  
 It is. Oh, this is an interesting Fast Blast from Matt in Beatty, Nevada. Of course, I never really know that these things, whether they're right or wrong. But Matt in Beatty says, "Hey, Art, Yucca Mountain is burning right now. Two hundred firefighters are staging in Beatty. The fire is huge. My info, since news has not picked it up," and he gives a blog spot. Now I have no way of knowing if a blog spot is telling us the real story or not, but that certainly would be news if Yucca Mountain was on fire, wouldn't it? I thought Yucca was kind of out in the middle of nowhere, without much to burn on top of it. But we'll check.
 
-Every now and then, I pick an email I get, and tonight is one of those nights. This is a pretty unusual email, folks. I'm going to withhold the name, but I do have a name and phone number to go with this. It says, "Hey, Art. My eight-year-old son has-" The kids say the darndest things, don't they? "My eight-year-old son has been telling us he's not a boy, and believes he is part alien. He's not sure what race. Funny enough, since he was young, he'd draw pictures of what he believes he saw on an alien craft. Once he drew with chalk on the sidewalk a picture of our solar system, in its infancy stage, as he put it. The sun he drew was gigantic, and when I asked him about that, said that he said he was told that's how it looked when it was created, before we knew it as it was as it is the sun today, much smaller in size. Last week, my wife caught him looking to the heavens, doing sign language and speaking gibberish. When she asked him what he was doing, he told her he was downloading. What does all this mean? He mentioned when he was younger, he had three alien friends that took him on a ship and never hurt him, just played with him. He does, however, remember seeing people laying on gurneys and what looked like operations being done. I'm telling you, Art, this kid's TV his whole life has been monitored. He's never taken a sign language, and these stories started when he was three. Who can we talk to? My son has seen a psychologist, who's determined him to be near genius status and probably ADHD. He has outgrown her assistance emotionally. He's always had a hard time because of his intellect. Getting along with other kids has been tough for him. We need to talk to somebody. Recommend somebody if you can." Well, I'm not good in the field recommending somebody would talk to him, but he's a very, very interesting case, as they say, out of the mouths of babes, huh? What do you all make out of that? First time caller line, you're on the air. Hello.
+Every now and then, I pick an email I get, and tonight is one of those nights. This is a pretty unusual email, folks. I'm going to withhold the name, but I do have a name and phone number to go with this. It says, "Hey, Art. My eight-year-old son has-" The kids say the darndest things, don't they? "My eight-year-old son has been telling us he's not a boy, and believes he is part alien. He's not sure what race. Funny enough, since he was young, he'd draw pictures of what he believes he saw on an alien craft. Once he drew with chalk on the sidewalk a picture of our solar system, in its infancy stage, as he put it. The sun he drew was gigantic, and when I asked him about that, said that he said he was told that's how it looked when it was created, before we knew it as it was as it is the sun today, much smaller in size. Last week, my wife caught him looking to the heavens, doing sign language and speaking gibberish. When she asked him what he was doing, he told her he was downloading. What does all this mean? He mentioned when he was younger, he had three alien friends that took him on a ship and never hurt him, just played with him. He does, however, remember seeing people laying on gurneys and what looked like operations being done. I'm telling you, Art, this kid's TV his whole life has been monitored. He's never taken a sign language, and these stories started when he was three. Who can we talk to? My son has seen a psychologist, who's determined him to be near genius status and probably ADHD. He has outgrown her assistance emotionally. He's always had a hard time because of his intellect. Getting along with other kids has been tough for him. We need to talk to somebody. Recommend somebody if you can." Well, I'm not good in the field recommending somebody would talk to him, but he's a very, very interesting case, as they say, out of the mouths of babes, huh? What do you all make out of that? First-time caller line, you're on the air. Hello.
 
 [00:24:22] Caller 5 (JD):  
 Hi, Art. Hi, this is JD at WTAQ 1360 Green Bay, Wisconsin.
@@ -431,7 +431,7 @@ What would you have done?
 I would have run. I would have done the same.
 
 [00:31:56] Art Bell:  
-They plugged the hole. They grabbed their.
+They plugged the hole. They grabbed their -
 
 [00:31:57] Caller 7:  
 That I don't know. No.
@@ -443,13 +443,13 @@ Oh no, no, no.
 About three paragraphs.
 
 [00:32:01] Art Bell:  
-The Reuters story, my dear, went on to say.
+The Reuters story, my dear, went on to say -
 
 [00:32:04] Caller 7:  
 Oh, good! You got more than we did.
 
 [00:32:05] Art Bell:  
-Went on to say they plugged the hole. They grab well. They grabbed their microphones up, plugged the hole, and ran like hell.
+Went on to say they plugged the hole. They grab - well, they grabbed their microphones up, plugged the hole, and ran like hell.
 
 [00:32:13] Caller 7:  
 I'll be darned.
@@ -497,7 +497,7 @@ So he didn't say the next shuttle. He said when you see a shuttle in that kind o
 Okay. It seemed to me, and maybe I'm remembering it incorrectly. Very possible, but he seemed to tie this in with at least approximately around January or February, and of course that has since passed. So I'm wondering if you've modified that or not.
 
 [00:34:22] Art Bell:  
-Okay. Well, obviously I cannot answer for Ed. I thought it was December of this year that he had talked of, he would-I think he would have had to have been because we weren't flying the shuttle as we are not yet doing now. So I think that it would have been perhaps this coming December. I'd have to check the tape myself. First time caller line, you're on the air. Hi.
+Okay. Well, obviously I cannot answer for Ed. I thought it was December of this year that he had talked of, he would-I think he would have had to have been because we weren't flying the shuttle as we are not yet doing now. So I think that it would have been perhaps this coming December. I'd have to check the tape myself. First-time caller line, you're on the air. Hi.
 
 [00:34:49] Caller 9 (Pete):  
 Good morning, Art.
@@ -593,7 +593,7 @@ I recall all of that, sir.
 Right. Just to tie it into the field, I would just like to propose that your listenership may have had something to do with that. You, in talking about it the night before, I'm sure many, many of us, you know, kind of focused on the situation, and I just thought maybe that might have had something to do with it. I just wanted to put that idea out there, capping off where I started about a month ago.
 
 [00:39:15] Art Bell:  
-All right, I've got it. Well, you can't look. It's entirely possible. You know, who knows what happens when you fling an idea out over a radio program like this, where you're reaching millions and millions of people, even if you're not trying to suggest an experiment and try not trying to suggest thought en masse in any certain pattern. The mere suggestion of considering the item itself may be sufficient to affect it. These are all things that I'm considering, and that's just virtually what that man was saying. That perhaps the mere introduction of the fact that our, the idea that our magnetosphere was getting clobbered, affected what immediately changed about it. I don't know. This whole consciousness thing has got me by the throat, and it's squeezing. Good morning, William A. Tiller, coming up after the break from the High Desert, in the middle of the darkness. This is Coast to Coast AM.
+All right, I've got it. Well, you can't - look, It's entirely possible. You know, who knows what happens when you fling an idea out over a radio program like this, where you're reaching millions and millions of people, even if you're not trying to suggest an experiment and try not trying to suggest thought en masse in any certain pattern. The mere suggestion of considering the item itself may be sufficient to affect it. These are all things that I'm considering, and that's just virtually what that man was saying. That perhaps the mere introduction of the fact that our, the idea that our magnetosphere was getting clobbered, affected what immediately changed about it. I don't know. This whole consciousness thing has got me by the throat, and it's squeezing. Good morning, William A. Tiller, coming up after the break from the High Desert, in the middle of the darkness. This is Coast to Coast AM.
 
 [00:40:31] Ross Mitchell:  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -734,7 +734,7 @@ The approach we took was the following. I started with two simple low-tech elect
 What are they?
 
 [00:47:14] William A. Tiller:  
-Basically, it has some EEPROM memory element in it, and oscillator or more than one oscillator, a few diodes and resistors and capacitors, but very, very low tech.
+Basically, it has some EEPROM memory element in it, and an oscillator or more than one oscillator, a few diodes and resistors and capacitors, but very, very low tech.
 
 [00:47:27] Art Bell:  
 What is it?
@@ -896,7 +896,7 @@ And then basically we would come out of meditation, and we would pass it around 
 All right.
 
 [00:51:15] William A. Tiller:  
-And so then we did an experiment in which we set these two devices: the control and the imprinted device. So we'll call them the unimprinted and the imprinted. We set them about a hundred meters apart. We turned them off electrically, and we noted we left them that way for a number of days. We noted that in less than a week, the imprint had somehow transferred from the IIED, we call that an intention-imprinted electrical device.
+And so then we did an experiment in which we set these two devices: the control and the imprinted device. So we'll call them the unimprinted and the imprinted. We set them about 100 meters apart. We turned them off electrically, and we noted we left them that way for a number of days. We noted that in less than a week, the imprint had somehow transferred from the IIED, we call that an intention-imprinted electrical device.
 
 [00:51:48] Art Bell:  
 Yes.
@@ -905,7 +905,7 @@ Yes.
 To the UED, the unimprinted device.
 
 [00:51:52] Art Bell:  
-Are you telling me that information that was in an EPROM in one of your devices-
+Are you telling me that information that was in an EPROM in one of your devices -
 
 [00:52:00] William A. Tiller:  
 Yes.
@@ -923,7 +923,7 @@ Good God! Good Lord! How can that?
 Well, you'll understand as we go through and talk about the experiments. But the issue is, it indicated that there was another information channel available in the universe that we knew nothing about. It certainly was not electromagnetic, and that'll become very clear.
 
 [00:52:27] Art Bell:  
-Well, I okay. Right away, that's what I want to know about. How can you be sure that what you have not built is a receiver and transmitter capable of some kind of direct transmission?
+Well, I - okay. Right away, that's what I want to know about. How can you be sure that what you have not built is a receiver and transmitter capable of some kind of direct transmission?
 
 [00:52:39] William A. Tiller:  
 Well, it's turned off electrically. There's no electrical power.
@@ -950,7 +950,7 @@ Yep. Yeah. Both empty.
 Oh. Okay. I'm getting it.
 
 [00:53:01] William A. Tiller:  
-There's nothing. There's in. There's nothing placed intentionally in the system.
+There's nothing. There's in - there's nothing placed intentionally in the system.
 
 [00:53:07] Art Bell:  
 Got it.
@@ -968,7 +968,7 @@ Which meant that we could then do experiments.
 Mm-hmm.
 
 [00:53:47] William A. Tiller:  
-Yeah,
+Yeah.
 
 [00:53:48] Art Bell:  
 And now you're going to tell me that despite the Faraday shielding-
@@ -1136,7 +1136,7 @@ Way wrong indeed. And the second is that the intention applied this way that the
 This is to us as magic.
 
 [01:04:05] William A. Tiller:  
-Well, exactly, and you know Arthur C. Clarke said a long time ago that any sufficiently advanced technology beyond your own must appear as magic,
+Well, exactly, and you know Arthur C. Clarke said a long time ago that any sufficiently advanced technology beyond your own must appear as magic.
 
 [01:04:15] Art Bell:  
 And it does appear as magic.
@@ -1172,7 +1172,7 @@ Well, we'll get. We'll talk about that.
 That is where it's going, though, right?
 
 [01:07:37] William A. Tiller:  
-It may get- Well, yes, it's quantum, but it's not conventional quantum because we're talking about macroscopic spaces like a thousand cubic feet at room temperature being information entangled with another laboratory of a similar size six thousand miles away, and so we'll come to that. That's another that came out of the replication experiment.
+It may get- Well, yes, it's quantum, but it's not conventional quantum because we're talking about macroscopic spaces like 1,000 cubic feet at room temperature being information entangled with another laboratory of a similar size 6,000 miles away, and so we'll come to that. That's another that came out of the replication experiment.
 
 [01:08:06] Art Bell:  
 That's quantum, though. It sounds quantum to me.
@@ -1205,22 +1205,22 @@ Right.
 And in fact, if you do that in an unconditioned space, you get no effect. However, we see differences of a half a pH unit in a conditioned space, or one and a half pH units in the conditioned space. Huge effects. And so, if you say, "Well, how is that possible?"
 
 [01:10:09] Art Bell:  
-In pH, the reason I'm saying this is because they make magnetic water conditioners. Are you aware of?
+In pH? The reason I'm saying this is because they make magnetic water conditioners. Are you aware of those?
 
 [01:10:17] William A. Tiller:  
-Yeah, I'm aware of those. That's a different. They're using.
+Yeah, I'm aware of those. That's a different - they're using -
 
 [01:10:21] Art Bell:  
-They're trying to remove
+They're trying to remove -
 
 [01:10:22] William A. Tiller:  
-Normal dipole magnet systems
+Normal dipole magnet systems.
 
 [01:10:24] Art Bell:  
-To remove particulate matter. Right.
+To remove particulate matter, right?
 
 [01:10:27] William A. Tiller:  
-Yes, exactly. Yeah, that's a standard kind of procedure,
+Yes, exactly. Yeah, that's a standard kind of procedure.
 
 [01:10:30] Art Bell:  
 But it shouldn't have any effect on pH, or what?
@@ -1253,7 +1253,7 @@ Dark matter.
 Well, we can come to that too, because there is a relationship.
 
 [01:14:13] Art Bell:  
-Well, could that be what you're talking about when you talk about that?
+Well, could that be what you're talking about when you talk about that relationship?
 
 [01:14:16] William A. Tiller:  
 Well, let me say there is a distinct connection, but it's more complicated than that. So I don't want to jump to that conclusion, but I can indicate how that can come about.
@@ -1334,7 +1334,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 Tell you something. As a talk show host, all these years, all these years, I think this subject is the most important one that I've taken up, studied, stumbled into. However you want to put it, I'm not sure. But this whole consciousness subject is absolutely the most important thing that I've talked about on the air in all these years I've been on the air. There's no question. And here we have a guest, Professor William A. Tiller, who has hard evidence of the effect of intent, the absolute fact of effect of consciousness. It is astounding stuff, no less than astounding stuff. Now, I don't want to get lost in the minutia of the physics of what we're talking about, although I will ask where appropriate, and I think there is a danger that we could get lost in that minutia. But the overarching, archingly important fact is that this whole consciousness thing is as real as a heart attack. In street parlance, this is heavy stuff, folks. More of it in a moment. Yes, so monumental. I don't want to get lost in the minutia, Professor Tiller. Welcome back. Your first experiments, the ones you described last hour, in the first part of last hour, including measuring the size of the field, is just incredible to me. Incredible. Million questions. For example, did you attempt to measure the effect of positive intent on any given object or any effect versus negative intent?
 
 [01:21:13] William A. Tiller:  
-Well,
+Well -
 
 [01:21:15] Art Bell:  
 You're going to have to talk up good and loud.
@@ -1352,7 +1352,7 @@ We have seen such effects. They would be called the experimenter effect. Someone
 But you know, we mentioned the analogy earlier to magic because it's so far beyond our understanding. There are witches. Stay with me, Professor, that I interview, who claim that negative intent, if applied correctly, can be as powerful as positive intent. Period. That it's only, it is only an ability, a force, or whatever it is we end up describing this thing as, and it can be used negatively just as easily as positively.
 
 [01:22:18] William A. Tiller:  
-I think that that's probably true at some, maybe even most levels. Certainly, physics is neutral in the sense that
+I think that that's probably true at some, maybe even most levels. Certainly, physics is neutral in the sense that -
 
 [01:22:27] Art Bell:  
 It's just a power or it's just an effect, whatever it is.
@@ -1421,7 +1421,7 @@ Okay, good. So you well know about human consciousness.
 Yes, and their device and such.
 
 [01:28:15] Art Bell:  
-Yes,
+Yes.
 
 [01:28:16] William A. Tiller:  
 And it turns out that we find that our conditioned space is a very sensitive detector of biofield emissions from humans.
@@ -1460,13 +1460,13 @@ Right. It would be another way to put it, and therefore to see the precursors of
 Well, it apparently is.
 
 [01:30:07] William A. Tiller:  
-Yes,
+Yes.
 
 [01:30:08] Art Bell:  
 That's what Princeton seems to be proving. And I remember I asked you earlier. Do you have any hints of the nature of the communication involved in this entanglement business? How is it achieved?
 
 [01:30:25] William A. Tiller:  
-Well, okay. Now we get into the. I have to start bringing in some theoretical modeling that I have done relative. Let me go first. Relative to this, what we've discovered. First thing is to make the step where you have two levels to physical reality. You have our normal atom molecule level, and you have the coarsest level of the physical vacuum, where magnetic monopoles seem to function. All right,
+Well, okay. Now we get into the. I have to start bringing in some theoretical modeling that I have done relative. Let me go first. Relative to this, what we've discovered. First thing is to make the step where you have two levels to physical reality. You have our normal atom molecule level, and you have the coarsest level of the physical vacuum, where magnetic monopoles seem to function. All right.
 
 [01:31:00] Art Bell:  
 Maybe.
@@ -1502,7 +1502,7 @@ Because there are no boundaries in terms of frequencies that we know of. I mean,
 But it does so with the speed of communication that can't be measured because it's probably it's not measurable. Well, it's instant, right?
 
 [01:33:30] William A. Tiller:  
-I don't think- No. I don't like infinities, and I don't like instant.
+I don't think - no. I don't like infinities, and I don't like instant.
 
 [01:33:34] Art Bell:  
 From our point of view,
@@ -1526,13 +1526,13 @@ But I think it's really in the measurement system that the limitation is, and yo
 Yeah, that's true.
 
 [01:34:02] William A. Tiller:  
-So, in essence, let's just say very, very large or very, very small. I mean, those kinds of things are you can deal with them
+So, in essence, let's just say very, very large or very, very small. I mean, those kinds of things are - you can deal with them.
 
 [01:34:09] Art Bell:  
-From your point of view. It has to have a number. Damn it.
+From your point of view, it has to have a number. Damn it.
 
 [01:34:12] William A. Tiller:  
-Well, I mean, ultimately it has to have a-
+Well, I mean, ultimately it has to have a number.
 
 [01:34:14] Art Bell:  
 Well, maybe.
@@ -1586,10 +1586,10 @@ Yeah, except I've got millions of people doing it, and so I did this, and so dam
 Well, well, the issue is, is we have an awful lot to learn in this kind of area, and the and so it's better to work with simpler systems, smaller systems. That's why I've done the kind of experiments I've done.
 
 [01:41:47] Art Bell:  
-Does it surprise you though that?
+Does it surprise you, though, that -
 
 [01:41:50] William A. Tiller:  
-No, doesn't surprise me at all
+No, doesn't surprise me at all.
 
 [01:41:52] Art Bell:  
 That they worked?
@@ -1625,7 +1625,7 @@ Basically, and what we did, we started to use the Missouri and Kansas and Payson
 Okay, and the results?
 
 [01:44:09] William A. Tiller:  
-The results were that we found that the pH went up exponentially with time, and the amplitude increased to one pH unit at each of these three sites, and but surprisingly, it also increased at the same way at the control sites where there were no IIED.
+The results were that we found that the pH went up exponentially with time, and the amplitude increased to one pH unit at each of these three sites, and but surprisingly, it also increased at the same way at the control sites where there were no IIEDs.
 
 [01:44:35] Art Bell:  
 All right, and again, so the audience understands one pH. The likelihood of that is what?
@@ -1724,7 +1724,7 @@ Exactly.
 You got to get outside the box, and I'm saying when I say the conventional science is stuck, it's stuck in the box, the box of conventional quantum mechanics and spacetime as the only reference frame, and those limitations I mentioned in the very beginning. I would love to help them get out of that. Well, but all I can do is go forward and do experiments and publish.
 
 [01:52:57] Art Bell:  
-Absolutely, but professor, when you do publish something like that and it shows all the hard, cold facts, nobody
+Absolutely, but professor, when you do publish something like that and it shows all the hard, cold facts, nobody -
 
 [01:53:05] William A. Tiller:  
 They have to read it.
@@ -1757,7 +1757,7 @@ Yes. Well, maybe I should tell people how they could access these books.
 Be my guest.
 
 [01:54:20] William A. Tiller:  
-Yeah, they can call from the U.S. toll-free to 888-281-5170, and for international callers, they I need to put my glasses on. They need to call 620-229-8979, or they could go and visit my website `www.tiller.org`, and this information, lots of other stuff.
+Yeah, they can call from the U.S. toll-free to 888-281-5170, and for international callers, they - I need to put my glasses on. They need to call 620-229-8979, or they could go and visit my website `www.tiller.org`, and this information, lots of other stuff.
 
 [01:54:55] Art Bell:  
 I think we've got a link up on the website.
@@ -1799,10 +1799,10 @@ Yeah.
 Well, it, you know, again, it is... It's what is. It is as magic. So...
 
 [01:56:25] William A. Tiller:  
-Yeah,
+Yeah.
 
 [01:56:26] Art Bell:  
-I guess there's that, but still, when you get down to the true, honest to God, scientific, experimental proof that you do have,
+I guess there's that, but still, when you get down to the true, honest-to-God, scientific, experimental proof that you do have,
 
 [01:56:35] William A. Tiller:  
 Yes.
@@ -1852,7 +1852,7 @@ Yeah, good. I'm going to introduce you now to the audience, which will probably 
 Probably is.
 
 [02:01:35] Art Bell:  
-Here we go. Let's see what's on their minds. First time caller line, you're on the air with Professor Tiller. Hi. Hello.
+Here we go. Let's see what's on their minds. First-time caller line, you're on the air with Professor Tiller. Hi. Hello.
 
 [02:01:42] Caller 12:  
 Is that me?
@@ -1897,19 +1897,19 @@ Hello.
 Hello.
 
 [02:04:06] Caller 13:  
-Yes, Professor, you are amazing. I had studied very briefly Edgar Cayce before, but moving on, the two questions I have specifically concerning to define and then condition the environment, but and also what was the
+Yes, Professor, you are amazing. I had studied very briefly Edgar Cayce before, but moving on, the two questions I have specifically concerning to define and then condition the environment, but - and also what was the -
 
 [02:04:24] Art Bell:  
-Wait. Wait a minute. What's your?
+Wait. Wait a minute. What's your -
 
 [02:04:25] William A. Tiller:  
 Didn't quite catch that.
 
 [02:04:26] Art Bell:  
-Neither did I. What do? What do? What is your question about conditioning the environment?
+Neither did I. What do - what is your question about conditioning the environment?
 
 [02:04:30] Caller 13:  
-Yeah, I'm just concerned about. I was wondering about the conditioned environment. How do you define, and then how do you condition it?
+Yeah, I'm just concerned about - I was wondering about the conditioned environment. How do you define, and then how do you condition it?
 
 [02:04:39] Art Bell:  
 Okay.
@@ -1933,7 +1933,7 @@ Well, the way which we condition a space is to use an IID with a particular inte
 IID is what?
 
 [02:04:55] William A. Tiller:  
-This intention-imprinted electrical device. This simple device I talked about
+This intention-imprinted electrical device, this simple device I talked about.
 
 [02:04:59] Art Bell:  
 In the beginning. Okay.
@@ -1951,7 +1951,7 @@ In 1998, and the intention that we used was that the laboratory be lifted to a h
 In other words, it was a blast of intent, caller.
 
 [02:05:39] Caller 13:  
-The intent
+The intent.
 
 [02:05:39] Art Bell:  
 Conditioning that environment, yes.
@@ -2008,7 +2008,7 @@ Yes, sure. With Cleve Backster,
 Absolutely. Yes.
 
 [02:08:00] William A. Tiller:  
-Yes. No, I agree. I communicate with all of these people, and so we're in fact.
+Yes. No, I agree. I communicate with all of these people, and so we're in fact -
 
 [02:08:07] Art Bell:  
 I'm happy to hear that.
@@ -2062,7 +2062,7 @@ I'm going to have to take this caller away from you, professor.
 Sorry. Okay.
 
 [02:10:04] Art Bell:  
-But
+But -
 
 [02:10:06] William A. Tiller:  
 But yeah.
@@ -2071,7 +2071,7 @@ But yeah.
 Because it's just that's.
 
 [02:10:08] William A. Tiller:  
-Yeah. Okay. The let me say one other thing. I won't be technical. It is that these spatial oscillations, which are global in a laboratory,
+Yeah. Okay. The - let me say one other thing. I won't be technical. It is that these spatial oscillations, which are global in a laboratory,
 
 [02:10:19] Art Bell:  
 Yes.
@@ -2098,7 +2098,7 @@ Here, west of the Rockies, you're on the air with Professor Tiller. Hi.
 Yes. Hi. A few years ago, I accomplished something that truly seemed magical slash scientific, and I was wondering if the professor might be able to comment on how I might be able to increase my chances of pulling this off again.
 
 [02:11:28] Art Bell:  
-Well, since we don't know what you did,
+Well, since we don't know what you did -
 
 [02:11:30] Caller 15:  
 I'm going to tell you what I did.
@@ -2134,7 +2134,7 @@ But as she mentioned, it was sort of a small window of.
 Yeah. Well, the Ouija board thing is, is I think potentially dangerous because you can access levels of the universe that you don't want to deal with. But I would suspect you got a pretty high level of the unseen to do that. You know, Edgar Cayce used to be able to go into a trance and say all kinds of things for people.
 
 [02:13:08] Art Bell:  
-Yes,
+Yes.
 
 [02:13:08] William A. Tiller:  
 And remarkable levels of accuracy over, you know, tens of thousands of readings. So the potential is there. All the answers seem to be available in the universe. You have to learn how to access them, which really means that you have to go within. You have to look, build your inner muscles, as distinct from the outer muscles, and you tune in to these other capabilities because they're present in the universe, and it is your subconscious that really accesses them for you, and the subconscious will feed you information that it gathers so long as you consider to be meaningful. In your case, you obviously consider it to be very meaningful and important for your life,
@@ -2143,22 +2143,22 @@ And remarkable levels of accuracy over, you know, tens of thousands of readings.
 Life and death.
 
 [02:14:01] William A. Tiller:  
-Yes,
+Yes.
 
 [02:14:01] Art Bell:  
-Doesn't get any more important than that,
+Doesn't get any more important than that.
 
 [02:14:03] William A. Tiller:  
 Right? And so I think indeed that if you begin to look at these kinds of considerations and these kinds of concepts, then you may be able to revisit that in a real practical way. Certainly, as people develop within what you're talking about is just a natural consequence of moving from a normal individual to an adept.
 
 [02:14:29] Art Bell:  
-Just
+Just -
 
 [02:14:30] William A. Tiller:  
 All of these things are latent human capabilities.
 
 [02:14:34] Art Bell:  
-Got it. You just got to know to grab them when they pass you by. On our international line, you're on the air with Professor Tiller. Good morning. Hello. Going once, going twice, gone. First time caller line. You're on the air with Professor Tiller. Good morning.
+Got it. You just got to know to grab them when they pass you by. On our international line, you're on the air with Professor Tiller. Good morning. Hello. Going once, going twice, gone. First-time caller line. You're on the air with Professor Tiller. Good morning.
 
 [02:14:52] Caller 16:  
 Hello.
@@ -2215,10 +2215,10 @@ All right, Professor, hold on. We're at the bottom of the hour. My guest is Prof
 Professor, welcome back. Your colleagues at Stanford University, when they became aware of the line of research you were doing, how did you fare? And I ask that question knowing that some other very important people who have done sort of off the wall, considered to be off the wall research, have actually been in danger of losing their tenure and even the position at university. I mean, just really getting into big trouble.
 
 [02:18:31] William A. Tiller:  
-Well, the reality is they would have preferred that I didn't do this kind of thing. I did have tenure as a full professor, and I did my conventional work, and I had as many PhD students as anyone else, but
+Well, the reality is they would have preferred that I didn't do this kind of thing. I did have tenure as a full professor, and I did my conventional work, and I had as many PhD students as anyone else.
 
 [02:18:46] Art Bell:  
-They didn't come after you officially.
+But they didn't come after you officially.
 
 [02:18:48] William A. Tiller:  
 Well, there were no grounds. You see, the issue is that so long as you do what you're paid to do,
@@ -2227,7 +2227,7 @@ Well, there were no grounds. You see, the issue is that so long as you do what y
 Yes.
 
 [02:18:56] William A. Tiller:  
-Then the other is
+Then the other is -
 
 [02:19:00] Art Bell:  
 Good old American freedom.
@@ -2263,7 +2263,7 @@ Well, the issue is, I because I told you what my bias was in the beginning.
 You did.
 
 [02:22:06] William A. Tiller:  
-I have no difficulty with God. God and I are on good terms. But it's not the.
+I have no difficulty with God. God and I are on good terms. But it's not the -
 
 [02:22:12] Art Bell:  
 So you are willing to say that this power, this ability, this phenomena comes from God?
@@ -2281,10 +2281,10 @@ Well, the issue is we don't know enough. I mean, we. I mean, here we are. Okay, 
 So, you believe God will eventually have an equation?
 
 [02:22:44] William A. Tiller:  
-Well, I think we will slowly, over the next millennia, build equations for the domains of spirit. Pardon me, the domains of emotion and the domains of mind, and we'll get into the domains of spirit. So, now, God is a concept. When I was younger, I had lots of ideas about God, but I realize at this point I'm not even I'm not conscious enough, really, to have a meaningful image of God.
+Well, I think we will slowly, over the next millennia, build equations for the domains of spirit. Pardon me, the domains of emotion and the domains of mind, and we'll get into the domains of spirit. So, now, God is a concept. When I was younger, I had lots of ideas about God, but I realize at this point I'm not even - I'm not conscious enough, really, to have a meaningful image of God.
 
 [02:23:10] Art Bell:  
-Right. Right. No, I'm with you. We're ignoring people, and we can't. First time caller line, you're on the air with Professor Tiller. Hi.
+Right. Right. No, I'm with you. We're ignoring people, and we can't. First-time caller line, you're on the air with Professor Tiller. Hi.
 
 [02:23:17] Caller 17:  
 Yes, sorry.
@@ -2293,7 +2293,7 @@ Yes, sorry.
 Hi, you're going to have to yell at us. You're not too loud.
 
 [02:23:19] Caller 17:  
-I'm sorry. Good morning, gentlemen. Professor, I couldn't help but notice that when you were speaking about your meditators,
+I'm sorry. Good morning, gentlemen. Professor, I couldn't help but notice that when you were speaking about your meditators -
 
 [02:23:27] William A. Tiller:  
 Yes.
@@ -2302,7 +2302,7 @@ Yes.
 Imprinting the devices that you noted two, four, and six individuals partaking that experience.
 
 [02:23:37] William A. Tiller:  
-Yeah, but I had I haven't studied odd numbers.
+Yeah, but I had - I haven't studied odd numbers.
 
 [02:23:40] Caller 17:  
 Yeah, I was wondering if there was a particular reason.
@@ -2314,13 +2314,13 @@ Significance to the even numbers?
 There were really only- That was just happenstance.
 
 [02:23:52] Art Bell:  
-It was all couples and
+It was all couples and -
 
 [02:23:53] William A. Tiller:  
-There were two when the four initial ones which we published all that data in Conscious Acts of Creation they there were two couples, and then when we came here to Arizona and needed to imprint the lab, the other two people weren't available, so my wife and I did it alone, and it works very well.
+There were two when the four initial ones which we published all that data in Conscious Acts of Creation, they - there were two couples, and then when we came here to Arizona and needed to imprint the lab, the other two people weren't available, so my wife and I did it alone, and it works very well.
 
 [02:24:13] Art Bell:  
-Professor,
+Professor?
 
 [02:24:15] William A. Tiller:  
 Yes, go ahead.
@@ -2392,10 +2392,10 @@ What is the next level?
 Well, there's the transcendental meditators. They meditate for 20 minutes. Then there's the yogic flyers, which is they're supposed to be that much more powerful. And then there's the Vedic Pandits, and there's supposed to be 40,000 of them coming together in one place somewhere in the Ganges in July during this celebration called Guru Purnima. Were you aware of this experiment?
 
 [02:27:29] William A. Tiller:  
-No, I'm not aware of it, but I'll look forward to the results with great expectation. I know that in India there are groups of swamis that are doing the kinds of things that we're doing with these simple little electrical devices. I mean, they've built themselves inside sufficiently that they do it. And our experiments have shown that the acupuncture meridian chakra system of the of all humans and probably all vertebrates is at this higher electromagnetic gauge symmetry state. So the mind can modulate the chi flowing through that system, and that in turn can drive all the processes of the normal atom and molecule level of reality. And if they're coherent enough, of course, they can influence things outside the body. I mean, in the first book, again, I did work for about four years with the Institute of HeartMath and
+No, I'm not aware of it, but I'll look forward to the results with great expectation. I know that in India there are groups of swamis that are doing the kinds of things that we're doing with these simple little electrical devices. I mean, they've built themselves inside sufficiently that they do it. And our experiments have shown that the acupuncture meridian chakra system of the of all humans and probably all vertebrates is at this higher electromagnetic gauge symmetry state. So the mind can modulate the chi flowing through that system, and that in turn can drive all the processes of the normal atom and molecule level of reality. And if they're coherent enough, of course, they can influence things outside the body. I mean, in the first book, again, I did work for about four years with the Institute of HeartMath and -
 
 [02:28:25] Art Bell:  
-Isn't the fact, Doctor, that your work has so much in common with East Indian teachings.
+Isn't the fact, Doctor, that your work has so much in common with East Indian teachings -
 
 [02:28:32] William A. Tiller:  
 Oh, very much.
@@ -2410,7 +2410,7 @@ Ah, well.
 In this country.
 
 [02:28:43] William A. Tiller:  
-Yeah, it might be. It seems to have a lot in common with Kabbalah, and I've been contacted by lots and lots of.
+Yeah, it might be. It seems to have a lot in common with Kabbalah, and I've been contacted by lots and lots of -
 
 [02:28:52] Art Bell:  
 There is another wall.
@@ -2497,16 +2497,16 @@ Good morning, Professor Tiller. Before I pose my question, I would like to first
 Yes.
 
 [02:33:31] Caller 20:  
-With that saying, with that being as it is, my question is: It seems from what I heard tonight, from tonight's interview, I have understood that intentions are as a vehicle, so sincerity should be the fuel. With the right sincere intentions, can we be elevated to a higher state of being? And if so, could that be the purpose of intention?
+With that saying, with that being as it is, my question is: It seems from what I heard tonight, from tonight's interview, I have understood that intentions are as a vehicle, so sincerity should be the fuel. With the right sincere intentions, can we be elevated to a higher state of being? And if so, could that be the purpose of intention -
 
 [02:33:54] Art Bell:  
-All right,
+All right.
 
 [02:33:54] Caller 20:  
-Propel us to a higher state of being.
+To propel us to a higher state of being?
 
 [02:33:57] Art Bell:  
-All right, we're out of time. So, professor,
+All right, we're out of time. So, Professor?
 
 [02:33:59] William A. Tiller:  
 It's a good question. An intention, to me, is an imprint from the domain of spirit onto the domain of mind, which then goes through all the other levels of reality. And we're in this classroom, which is like a teaching machine. And so, the spirit learns and grows. So there's a real connection. But now you're getting my speculation. There's I have no scientific proof of this at this point in time, but I hope to get it before I die.
