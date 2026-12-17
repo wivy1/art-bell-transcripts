@@ -172,7 +172,7 @@ No.
 [00:18:39] Elaine:  
 Well, I'm up there, but I'm. What was that?
 
-[00:18:41] Unknown Speaker 1:  
+[00:18:41] Art Bell:  
 Twenty-nine.
 
 [00:18:42] Art Bell:  
@@ -235,7 +235,7 @@ Are you, Elaine? Are you isolated where you are? How close is the next residence
 [00:22:24] Elaine:  
 Well, this is like a little tiny rural community, and when we moved here, there weren't very many people at all. There was about in city talk, it would be a trailer house about a block and a half down the way.
 
-[00:22:43] Unknown Speaker 2:  
+[00:22:43] Unknown Speaker 1:  
 Pretty isolated.
 
 [00:22:44] Art Bell:  
@@ -406,28 +406,28 @@ All right, I'm going to play a little bit of audio. But when the audio that I'm 
 [00:38:20] Elaine (recording):  
 Sierra, something's out here.
 
-[00:38:21] Unknown Speaker 2 (recording):  
+[00:38:21] Unknown Speaker 1 (recording):  
 I know. Oh God, get the camera. I got it. John,
 
-[00:38:31] Unknown Speaker 4 (recording):  
+[00:38:31] Unknown Speaker 3 (recording):  
 There's
 
-[00:38:32] Unknown Speaker 2 (recording):  
+[00:38:32] Unknown Speaker 1 (recording):  
 Something.
 
-[00:38:32] Unknown Speaker 4 (recording):  
+[00:38:32] Unknown Speaker 3 (recording):  
 Someone's alive. There's
 
-[00:38:33] Unknown Speaker 5 (recording):  
+[00:38:33] Unknown Speaker 4 (recording):  
 Something
 
-[00:38:33] Unknown Speaker 2 (recording):  
+[00:38:33] Unknown Speaker 1 (recording):  
 Out here. Oh God, listen.
 
-[00:38:37] Unknown Speaker 6 (recording):  
+[00:38:37] Unknown Speaker 5 (recording):  
 It's a Bigfoot out in my front yard. Ah. Oh my God. Oh, oh my God,
 
-[00:38:53] Unknown Speaker 2 (recording):  
+[00:38:53] Unknown Speaker 1 (recording):  
 It's scary. I got the green
 
 [00:38:59] Art Bell:  
@@ -577,7 +577,7 @@ At times, I was scared so, and just like around Halloween, it picks up just like
 [00:48:36] Art Bell:  
 All right. Well, I'd like to get other recordings from you. We've got to take a break here, Sierra. You can go ahead and put your mom back on, and we'll continue in a moment. That's Sierra. Oh,
 
-[00:48:54] Unknown Speaker 7:  
+[00:48:54] Unknown Speaker 6:  
 The night
 
 [00:50:07] Ross Mitchell:  
@@ -730,7 +730,7 @@ Now, with respect to calling us, here's the easy way to do it. The public number
 
 Okay, once again, Elaine's back, and that's that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd you'd probably have photographs because there's a million of them on the internet. You could grab and say, "See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years." So people can think what they want, I guess.
 
-[01:07:11] Unknown Speaker 8:  
+[01:07:11] Unknown Speaker 7:  
 Now
 
 [01:07:12] Art Bell:  
@@ -751,7 +751,7 @@ I really appreciate your candor. On Skype, I think it's Scott. Hello, Scott.
 [01:08:41] Caller 1 (Scott):  
 Hi, Art. How? Hi, Elaine. How are you?
 
-[01:08:44] Unknown Speaker 9:  
+[01:08:44] Elaine:  
 Hi, Scott.
 
 [01:08:47] Caller 1 (Scott):  
@@ -799,7 +799,7 @@ Well, I mean, I guess the guy who recorded them kind of compared them to maybe l
 [01:11:13] Elaine:  
 Right.
 
-[01:11:13] Unknown Speaker 10:  
+[01:11:13] Unknown Speaker 8:  
 Well.
 
 [01:11:14] Art Bell:  
@@ -1420,19 +1420,19 @@ So more people than not appeared be believing you, Elaine, and and I do too. Not
 [01:53:14] Elaine (recording):  
 Oh, Sierra, something's out here.
 
-[01:53:14] Unknown Speaker 3 (recording):  
+[01:53:14] Unknown Speaker 2 (recording):  
 I know.
 
-[01:53:29] Unknown Speaker 11 (recording):  
+[01:53:29] Unknown Speaker 9 (recording):  
 Oh
 
-[01:53:35] Unknown Speaker 8 (recording):  
+[01:53:35] Unknown Speaker 7 (recording):  
 God. Get the camera. I got it. John, something's alive. Oh
 
-[01:53:37] Unknown Speaker 12 (recording):  
+[01:53:37] Unknown Speaker 10 (recording):  
 God. Listen. It's
 
-[01:53:37] Unknown Speaker 11 (recording):  
+[01:53:37] Unknown Speaker 9 (recording):  
 A bigfoot out in my front yard. Ah. Oh my God. Oh, oh my
 
 [01:54:03] Art Bell:  
@@ -1522,7 +1522,7 @@ I think since he has this new child that's come on and is growing, that he's cha
 [01:58:48] Art Bell:  
 Gotcha. All right. Well, I wouldn't like that. My guest is Elaine. No further ID than that. And Sierra, her son. They're in East Texas.
 
-[01:59:59] Unknown Speaker 13:  
+[01:59:59] Unknown Speaker 11:  
 In
 
 [02:00:40] Ross Mitchell:  
@@ -1798,7 +1798,7 @@ Hi.
 [02:21:51] Caller 22:  
 Hi. I'm sorry. I have not been on the radio before either. I actually was told to call in, or actually listen to your show for the first time by a gentleman named David Ellis. He's part of the Olympic Project, and he thought I would be very interested in this story because I have the same thing happening here at my place.
 
-[02:22:07] Unknown Speaker 14:  
+[02:22:07] Unknown Speaker 12:  
 Really?
 
 [02:22:08] Caller 22:  
