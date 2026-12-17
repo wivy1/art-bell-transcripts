@@ -2459,7 +2459,7 @@ Where are you, sir?
 Oh, I'm calling. I'm from Sacramento.
 
 [02:27:36] Art Bell:  
-Sacramento. So it must be whatever comes on KST after me.
+Sacramento. So it must be whatever comes on KSTE after me.
 
 [02:27:40] Caller 31:  
 Okay. What it was, it was on the decriminalization of marijuana, and I like to know what are your your views on that. What do you think?
