@@ -7,11 +7,8 @@
 [00:00:29] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in all the world's time zones. From this great now drying, finally drying high desert, I'm Art Bell. Great to be in for George Noory. Thank you, George, and Premiere Radio Networks, and everybody involved. Great to be here. Our first hour tonight, we're going to examine a pretty close-in, perhaps, phenomena. There are people who think that a 1995 crop circle may have predicted something for September 6, so we won't have long to wait. Whatever that is. Coming up, Marshall Masters in a moment. Next hour, after reading all of the possibilities, I've decided we are simply going to throw open the unscreened dimensional portals and see what hops through. In other words, we'll just have fun. But coming up in a moment, Marshall Masters is a former CNN science features news producer, freelance technical writer, television analyst, and publisher of the website `YOWUSA.com`. YOWUSA, I guess he spent three years researching the material for his book *Godschild Covenant: Return of Nibiru*, has written extensively on Nibiru flyby-related topics, to include catastrophic Earth changes, crop circles, impact events, and future technologies. So, coming up in a moment, we'll find out what all this is about about the sixth. I mean, it's just right around the corner, after all. Stay right there.
 
-[00:02:12] Unknown Speaker 1:  
-Across.
-
-[00:02:15] Art Bell:  
-Crop circle that may for may look at the the date September sixth as something of some event, some catastrophic event. I don't know an alignment of the planets. A crop circle covered up by a government. All of that is what we're about to talk to. Welcome to the program, Marshall.
+[00:02:12] Art Bell:  
+A crop circle that may look at the date September sixth as something of some event, some catastrophic event. I don't know an alignment of the planets. A crop circle covered up by a government. All of that is what we're about to talk to. Welcome to the program, Marshall.
 
 [00:02:35] Marshall Masters:  
 Welcome.
@@ -100,7 +97,7 @@ You think we just we just got the header.
 [00:07:51] Marshall Masters:  
 Yes, I'm seeing the header.
 
-[00:07:53] Unknown Speaker 2:  
+[00:07:53] Unknown Speaker 1:  
 Okay.
 
 [00:07:54] Marshall Masters:  
@@ -266,7 +263,7 @@ You're going to be talking in things that people can grasp. You're going to be t
 But if somebody sends me a message and the only message is believe, oh my, what am I to believe? We'll be right back.
 
 [00:22:37] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:22] Art Bell:  
 Here I am. I find this music very mysterious and reassuring. My guest is Marshall Masters. He worked for CNN, but not now. He's into crop circles, and he wrote. Despite the fact that he he said he didn't really have any thoughts on what it was all about, he wrote the following. In the final analysis, I believe that we've been denied another important crop circle message as the early season trends in England were showing a build up to something significant. What could that message have been? Who knows. But whoever they were, I do not believe they simply wanted to ask us, "So how's the weather?" Rather, I think perhaps they may have wanted to explain the why of our intemperate weather, which, by the way, claimed over eleven thousand heat deaths in France, as well as a lot more. So, in a moment, we'll specifically ask about this.
@@ -857,7 +854,7 @@ No, it wasn't. No, it wasn't Stevie that was on my mind. It was a different woma
 Well, listen, I'm afraid. I'm afraid this torch has got to go out. I appreciate the whatever it was you just gave us. What do you think? Was that a real contact story, folks?
 
 [01:04:00] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:04:44] Art Bell:  
 I begin to sense the possibility of a contact night. Is that what it's going to be about? Is contact? If so, then let it be. Good morning, everybody. Open lines. Anything you want to talk about is fair game. A recently seen bumper sticker: Eagles may soar, but weasels don't get sucked into jet engines. On our international line, you're on the air. Hello.
@@ -1206,7 +1203,7 @@ Yeah.
 [01:20:57] Caller 11 (Jeff):  
 My second question. I'll listen off the air.
 
-[01:20:59] Unknown Speaker 3:  
+[01:20:59] Unknown Speaker 2:  
 Huh.
 
 [01:20:59] Caller 11 (Jeff):  
@@ -1243,10 +1240,10 @@ Gonna have to be real fast.
 Yes. Okay. The thing is that I'll cut it short. I was at the edge of this cliff. There was nothing but sand, and it was late, late at night. It was nothing but stars out, and I could see a bunch of lights coming over the top of the sky. It looked like falling stars, but when I started noticing, it just got completely filled up with nothing but UFOs. And at the middle of all the UFOs, I could see a counter, like you would see a speedometer, and the numbers were just going and going and going and going and going, and then finally they stopped, and they stopped for about five seconds, and I saw two thousand and three, and then the numbers stopped there, and when they stopped there, then they continued to go again, and they didn't stop again.
 
 [01:24:03] Art Bell:  
-Well, maybe, maybe, maybe, sir, I gotta go. But that that may have been a prophetic dream. You imagine looking out and seeing as far as the eye can see, nothing but millions of UFOs, the entire Earth being invaded. The entire Earth. That many of them. Wouldn't be time to do anything, would there? We'll be right back. .
+Well, maybe, maybe, maybe, sir, I gotta go. But that that may have been a prophetic dream. You imagine looking out and seeing as far as the eye can see, nothing but millions of UFOs, the entire Earth being invaded. The entire Earth. That many of them. Wouldn't be time to do anything, would there? We'll be right back.
 
 [01:26:14] Ross Mitchell:  
-To coast and worldwide on the internet. This is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:59] Art Bell:  
 If you've had contact, it would be very interesting to hear from you. Indeed, perhaps we should do that, and so that by the next break we're into contact ease. That's a pretty good idea. So, if any of you out there have had serious contact, then yes, call any line. Contact night. I kind of like that. We'll be right back. Back into that velvet night on the international line. You're on the air. Hello.
@@ -1695,11 +1692,8 @@ Believe in the energy that was sent by the comet. It increased the energy of the
 [01:43:55] Art Bell:  
 Well, there are many, the Hopi, and obviously you, and many others who give comets a great deal of credence. The Hopi, of course, believe that the that comets are the harbinger of very large change. That they will announce change, and then they will bring change. And in fact, science would pretty much back that up with regard to comets. Comets certainly have brought change. In fact, others would even argue that comets have brought life. That the ice particles, or rather the what's contained within the ice particles, is what distributes life, kind of like a cosmic Johnny Appleseed. That comets go blazing through empty space, space occasionally coming upon a planet suitable for life, and that as they re-enter that planet, that planet's atmosphere, they distribute the seeds of life. so there are many many people who attach a great deal of significance to comets, perhaps not without reason, either. All right, well we're talking about some pretty interesting things. Sounds like contact night. Anyway, you're welcome to join us. You know the numbers. I'm Art Bell in for George Noory on this early Saturday morning.
 
-[01:46:26] Unknown Speaker 4:  
-Understood.
-
 [01:47:08] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:47:53] Art Bell:  
 Those are the portals. I am merely the messenger. How you doing? I'm Art Bell, and from the high desert, this is Coast to Coast AM, raging throughout the night time. Open lines, anything goes. Be right back. Believe, isn't that such an interesting word all by itself? If you're not told what to believe, or you're not, it's not expressed to you what you should be believing in. Then you're going to attach that probably what you believed anyway, aren't you? East of the Rockies, you're on the air. Hello.
@@ -1854,7 +1848,7 @@ Los Angeles area.
 [01:57:25] Art Bell:  
 L.A.
 
-[01:57:26] Unknown Speaker 5:  
+[01:57:26] Unknown Speaker 3:  
 Okay.
 
 [01:57:26] Caller 21:  
@@ -1893,61 +1887,61 @@ All right, go.
 [01:58:05] Caller 21:  
 Okay.
 
-[01:58:06] Unknown Speaker 6 (recording):  
+[01:58:06] Unknown Speaker 4 (recording):  
 I pray the blood of Jesus over the door to his soul. The place, the blood of the lamb, the burnt ram, the burnt ram, the blood of Jesus, the blood of Jesus. Now, Jim, you are with me. You fire in the name of Jesus Christ. If there's anything left in there, I ask that he come up now and be forced to get out of there In the name of Jesus Christ. The Son of God was manifested to destroy the works of the devil. Come up, Spirit. Put your name and line up to the Holy Ghost. In the name of Jesus Christ, the Son of the Most High God, I command you to speak on what's spoken to. What is your name? What's your name?
 
-[01:58:50] Unknown Speaker 7 (recording):  
+[01:58:50] Unknown Speaker 5 (recording):  
 I'm not dancing to you.
 
-[01:58:52] Unknown Speaker 6 (recording):  
+[01:58:52] Unknown Speaker 4 (recording):  
 God asked for Michael Harkin to take his sword right now and put to this devil's throat in the name of Jesus Christ.
 
-[01:59:00] Unknown Speaker 7 (recording):  
+[01:59:00] Unknown Speaker 5 (recording):  
 Oh, please don't blow the rest of Jesus' name.
 
-[01:59:03] Unknown Speaker 6 (recording):  
+[01:59:03] Unknown Speaker 4 (recording):  
 Jesus, Jesus, Jesus, Jesus.
 
-[01:59:05] Unknown Speaker 7 (recording):  
+[01:59:05] Unknown Speaker 5 (recording):  
 Oh, I hate that name.
 
-[01:59:08] Unknown Speaker 6 (recording):  
+[01:59:08] Unknown Speaker 4 (recording):  
 What is your name? What's your name?
 
-[01:59:11] Unknown Speaker 7 (recording):  
+[01:59:11] Unknown Speaker 5 (recording):  
 Lust.
 
-[01:59:12] Unknown Speaker 6 (recording):  
+[01:59:12] Unknown Speaker 4 (recording):  
 Lust. Are you the only one left?
 
-[01:59:14] Unknown Speaker 7 (recording):  
+[01:59:14] Unknown Speaker 5 (recording):  
 Yes. I'm the only one left.
 
-[01:59:18] Unknown Speaker 6 (recording):  
+[01:59:18] Unknown Speaker 4 (recording):  
 Jesus, did God forgive him of his sin of lust?
 
-[01:59:21] Unknown Speaker 7 (recording):  
+[01:59:21] Unknown Speaker 5 (recording):  
 Yes, he did. I hated God.
 
-[01:59:23] Unknown Speaker 6 (recording):  
+[01:59:23] Unknown Speaker 4 (recording):  
 Do you have any legal right in him?
 
-[01:59:25] Unknown Speaker 7 (recording):  
+[01:59:25] Unknown Speaker 5 (recording):  
 No, I don't.
 
-[01:59:27] Unknown Speaker 6 (recording):  
+[01:59:27] Unknown Speaker 4 (recording):  
 I command you to speak on what's spoken to him and say what I tell you to say. Do you understand me?
 
-[01:59:31] Unknown Speaker 7 (recording):  
+[01:59:31] Unknown Speaker 5 (recording):  
 Yes, sir.
 
-[01:59:34] Unknown Speaker 6 (recording):  
+[01:59:34] Unknown Speaker 4 (recording):  
 You're the only one left?
 
-[01:59:35] Unknown Speaker 7 (recording):  
+[01:59:35] Unknown Speaker 5 (recording):  
 Yes.
 
-[01:59:36] Unknown Speaker 6 (recording):  
+[01:59:36] Unknown Speaker 4 (recording):  
 I'll take that answer and I'll hold it up to the Holy Ghost right now. If he's right to me, Father, I used to be smitten and thrown into torment. Come up, lust. Come up, lust. Come up, lust. I command you to go in the pit. You're not ready till I tell you. I command the spirit of lust to come up. Come up, come up, come up, lust. Jim, yes, you're free, buddy. Amen. That's the last one. God is good.
 
 [02:00:17] Art Bell:  
@@ -2006,7 +2000,7 @@ Sure.
 [02:03:58] Caller 23 (Teresa):  
 They looked at us like we were crazy and said there had only been one to begin with. There was never two of them, but yet we have them on pictures. We we both saw them. You know, this was every day, two or three times a day, going to town to get food.
 
-[02:04:13] Unknown Speaker 4:  
+[02:04:13] Unknown Speaker 6:  
 Well,
 
 [02:04:14] Caller 23 (Teresa):  
@@ -2015,7 +2009,7 @@ You know, we don't know what happened to what you know as far as a nuclear react
 [02:04:22] Art Bell:  
 That really is weird.
 
-[02:04:25] Unknown Speaker 8:  
+[02:04:25] Unknown Speaker 7:  
 Yeah.
 
 [02:04:27] Art Bell:  
@@ -2064,7 +2058,7 @@ Yes, I sure can.
 Oh, actually, we're paying for the call, so we can afford for you to hold on. So stay right where you are, and we'll come back to you. We've got to take a break here for news at the top of the hour. Yeah, I guess this is Contact Night.
 
 [02:08:43] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach us by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:09:28] Art Bell:  
 We do live in a very mysterious and reassuring cosmos, don't we? Where anything is possible, where anything can happen-contact or anything else. But we seem to be talking about contact tonight. What a night! We'll be actually. We'll get right back to it. Open lines for contact. East of the Rockies, you're on the air. Hello.
@@ -2258,7 +2252,7 @@ The cat. You mean? That poor cat. It's that second one that gets me.
 [02:20:13] Caller 27 (Mark):  
 I know,
 
-[02:20:14] Unknown Speaker 9:  
+[02:20:14] Unknown Speaker 8:  
 Huh?
 
 [02:20:14] Art Bell:  
@@ -2442,7 +2436,7 @@ All of that might be. But I mean, if you're coming at this from the direction, I
 [02:25:55] Caller 29 (Tony):  
 Well, I also think it's
 
-[02:25:56] Unknown Speaker 10:  
+[02:25:56] Unknown Speaker 9:  
 Right.
 
 [02:25:57] Caller 29 (Tony):  
@@ -2490,7 +2484,7 @@ I don't know.
 All right. Thank you for the call.
 
 [02:29:05] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:29:50] Art Bell:  
 We're rocking into the night at the unknown. Good morning, everybody from the high desert. We'll continue with all of this almost immediately. I've got to admit, it certainly is a trip getting to talk to all of you again, east of the Rockies. You're on the air. Good morning. Hello.
@@ -2597,7 +2591,7 @@ Here it goes, people. Here it goes.
 [02:33:12] Art Bell:  
 Supposed to be hell. It's from a rock band, which. I hear the flame.
 
-[02:33:20] Unknown Speaker 11:  
+[02:33:20] Unknown Speaker 10:  
 Yeah.
 
 [02:33:22] Art Bell:  
@@ -2669,7 +2663,7 @@ Uh huh.
 [02:36:27] Caller 32 (Frank):  
 Those are true.
 
-[02:36:28] Unknown Speaker 12:  
+[02:36:28] Unknown Speaker 11:  
 Huh.
 
 [02:36:29] Caller 32 (Frank):  
