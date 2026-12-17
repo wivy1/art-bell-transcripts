@@ -1339,10 +1339,10 @@ Why lame duck?
 That's right.
 
 [01:23:35] Caller 22 (Scott):  
-That I wouldn't know. I
+That I wouldn't know.
 
 [01:23:37] Art Bell:  
-Mean, does it actually refer to a duck limping along?
+I mean, does it actually refer to a duck limping along?
 
 [01:23:41] Caller 22 (Scott):  
 Possibly.
