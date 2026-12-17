@@ -1081,7 +1081,7 @@ Doing really great.
 Okay.
 
 [00:46:12] Caller 17 (Steve):  
-T A W in Texas. My name is Steve.
+WTAW in Texas. My name is Steve.
 
 [00:46:15] Art Bell:  
 Steve.
