@@ -356,7 +356,7 @@ The point is, is that they they couldn't find his tracks anywhere in any of the 
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.
 
 [00:25:07] Mike Rogers:  
-Well, the other two fellows there, the other two policemen, didn't believe it at all, and they they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he he at least took it serious to the extent that he conducted a search and didn't just say, " Ah, you guys leave me alone." You know.
+Well, the other two fellows there, the other two policemen, didn't believe it at all, and they they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he he at least took it serious to the extent that he conducted a search and didn't just say, "Ah, you guys leave me alone." You know.
 
 [00:25:43] Travis Walton:  
 Well, they said they could see, you know, the shock and the emotion in these guys' faces. You know, one of the guys was still crying, so they figured something really bad had happened, but maybe not quite what was being said.
@@ -539,7 +539,7 @@ They fell back easily. It wasn't like they were gigantic and fearsome in that wa
 Of course.
 
 [00:37:10] Travis Walton:  
-You know. You know. Some people go, " What's so scary about that?" You know.
+You know. You know. Some people go, "What's so scary about that?" You know.
 
 [00:37:14] Art Bell:  
 Oh.
@@ -548,7 +548,7 @@ Oh.
 Back then, you know.
 
 [00:37:16] Art Bell:  
-No, Travis. I don't think that's true. I mean, somebody might subjectively say, " What's so scary about that?" I sure wouldn't be one of those people. That's really scary. And so they went out the door and they left you alone. They closed the door.
+No, Travis. I don't think that's true. I mean, somebody might subjectively say, "What's so scary about that?" I sure wouldn't be one of those people. That's really scary. And so they went out the door and they left you alone. They closed the door.
 
 [00:37:30] Travis Walton:  
 Well, no, the door remained open, or if there was a way to close it, I don't, I couldn't detect that. But I was afraid they would come back, and so I went to the door and looked. I didn't see them in the direction they went, and so I went in the other direction. There was a hallway outside the door. It was a very small, cramped, dimly lit hallway passage.
@@ -815,7 +815,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [00:58:22] Mike Rogers:  
-That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, " Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
+That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And and and actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -836,7 +836,7 @@ Do you think at that point, he wanted to blow away the movie? In other words, he
 You know what I think he wanted at that time. He wanted answers. You know, he he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his on his investigation, he just wanted to close close out with that.
 
 [01:00:27] Art Bell:  
-So at this point, he was beginning to break with Phil Klass and saying, " Come on, folks, there's more to this than than you're saying."
+So at this point, he was beginning to break with Phil Klass and saying, "Come on, folks, there's more to this than than you're saying."
 
 [01:00:33] Mike Rogers:  
 Yes, and it did create a rift between him and Phil. But you know, Jerry Black is still skeptical about Gulf Breeze and even Roswell and almost every major case there is, except this one.
@@ -890,7 +890,7 @@ Put it more in perspective, there's actually a 200 point spread, especially on t
 Mine was .964 and .961. Mike's was .99, and Allen's was .993. You know, these are up near the absolute theoretical maximums that you can have.
 
 [01:04:11] Art Bell:  
-So he then wrote a letter saying, " Look, these guys are telling the truth."
+So he then wrote a letter saying, "Look, these guys are telling the truth."
 
 [01:04:17] Travis Walton:  
 Yes, he appeared on television saying that.
@@ -986,7 +986,7 @@ Too dangerous.
 Well, there was a there was a post hypnotic suggestion or a block, or you know, some of the people present thought it might be my own fears, but for whatever reason, I felt that I would die if if regression continued any deeper. So you know they they backed off on that.
 
 [01:08:22] Art Bell:  
-Commonly known as a block. In other words, the fellow who was doing it, I believe according to the book, said, " This is too dangerous. Here is where we stop."
+Commonly known as a block. In other words, the fellow who was doing it, I believe according to the book, said, "This is too dangerous. Here is where we stop."
 
 [01:08:32] Travis Walton:  
 Yeah. Basically, you know that was what I was told later. And I've been reluctant to you know go at it, and I you know probably never will.
@@ -1301,7 +1301,7 @@ That's true, and that test has been reviewed by two of the top examiners in the 
 Well, with all the tests you guys have taken and passed with flying colors-not just barely passed, but with flying colors, right up at the top of the chart-I I kind of agree with Steve in Santa Barbara. I think it's time that Phil Klass went and took a test.
 
 [01:30:07] Mike Rogers:  
-Well, Phil might agree to take a test. That's the way he is. He'll say, " Oh, sure, no problem." But a year later, after actually getting him to do it by someone who was actually trying to get to what he's covered up, he's never going to do that.
+Well, Phil might agree to take a test. That's the way he is. He'll say, "Oh, sure, no problem." But a year later, after actually getting him to do it by someone who was actually trying to get to what he's covered up, he's never going to do that.
 
 [01:30:22] Art Bell:  
 All right. Please ask Travis and Mike if their book is going to be available in audio. Do you have any idea?
@@ -1397,7 +1397,7 @@ I'm sure. Have you two begun to figure that there is more to this whole UFO thin
 Yeah, and I think that some of these things may come out.
 
 [01:35:08] Art Bell:  
-Oh, you have reason to believe there may be sort of a a magic day when somebody say from the government comes forward and says, " Okay, we do know more than we've told. Here it is."
+Oh, you have reason to believe there may be sort of a a magic day when somebody say from the government comes forward and says, "Okay, we do know more than we've told. Here it is."
 
 [01:35:22] Travis Walton:  
 Well, we've uncovered some leads, and people are uncovering bits, pieces of evidence all the time.

@@ -56,7 +56,7 @@ Well, you just gave me more information already than I had about Telstar, so tha
 Well, in the world of UFOs, a very interesting thing happened last October. In my journal on my website, I asked the question: Would 2003 be the year of the alien? And it has turned out to be quite a year. The reason I asked the question was simple. Back in the 60s, Jacques Vallée, the great UFO researcher, discovered what he called the Mars effect, and that is that UFOs increase in intensity activity intensity when Mars is closest to the Earth.
 
 [00:05:27] Art Bell:  
-And I can imagine an alternative explanation for that. Every night, all the people I talk to, my friends on ham radio, they're all running outside saying, " Whoa, look at Mars! Look at Mars!" You know, and we're dragging telescopes out and looking at Mars. The point, my point is, we were all looking at the sky at night.
+And I can imagine an alternative explanation for that. Every night, all the people I talk to, my friends on ham radio, they're all running outside saying, "Whoa, look at Mars! Look at Mars!" You know, and we're dragging telescopes out and looking at Mars. The point, my point is, we were all looking at the sky at night.
 
 [00:05:46] Whitley Strieber:  
 Well, that could be one of the reasons, except it wouldn't explain. I mean, it could be one of the reasons this time, but it wouldn't explain the consistency of the pattern over now the past fifty years. It's the only consistent pattern in UFO sighting that that UFO sightings increase when Mars is close, and in many of those instances, Mars has been closer, but not close enough, not like it is now, not spectacularly close. This one, it's true, it's spectacularly close, and I'm sure that a lot more people are looking at the sky than normal. But we are having some unusual things happen, quite unusual. First, there's been some amazingly good UFO video taken. Some of the, in fact, two of the best and most convincing pieces of UFO video have appeared in the past three weeks.
@@ -149,13 +149,13 @@ Yeah, I mean it's a big case. It's a it's a an extraordinary case, and to hear t
 Well, having one person abducted and getting the story is one thing. Having two people is quite another. Having two people and then separate witnesses altogether-that's really something else.
 
 [00:14:04] Whitley Strieber:  
-What happened was this: these two ladies had not seen each other in a long time. They lived up in British Columbia in a rather isolated area. The the one of them, the the get the friend who was a guest in the house said, " Well, let's go stargazing." And it was they've done that a lot when they were younger. And so they went out. It was about midnight. They went out onto a road and got out of the car. And the lady who does the interview turned on her flashlight. She had a powerful flashlight because you know, out in British Columbia, you got on a roadside at night. You want to be sure there's no bears or anything nearby.
+What happened was this: these two ladies had not seen each other in a long time. They lived up in British Columbia in a rather isolated area. The the one of them, the the get the friend who was a guest in the house said, "Well, let's go stargazing." And it was they've done that a lot when they were younger. And so they went out. It was about midnight. They went out onto a road and got out of the car. And the lady who does the interview turned on her flashlight. She had a powerful flashlight because you know, out in British Columbia, you got on a roadside at night. You want to be sure there's no bears or anything nearby.
 
 [00:14:42] Art Bell:  
 Right.
 
 [00:14:42] Whitley Strieber:  
-You know, it's not like it is down in this part of the world. You might really encounter something. So she shined the flashlight. First, the reason they, as soon as they stopped before she did the flashlight, they saw a triangle of stars in the sky, which were moving slowly along, and it immediately, as soon as I heard her say that to me, I knew what was going to happen because that triangle of stars-it means that these little gray guys are coming. That's what it always-I mean, they often, not always, but they often show up with this triangular formation and these groups of three that are so much a part of what they do. Anyway, they see the triangle of stars, and they're not really thinking UFO at all. They're just-it's unusual-and they, she turns on the flashlight to check the area so that to be sure that they're safe. And to her horror, they see off in the brush beside the road, five sets of eyes glowing bright green, slanted eyes, about four feet off the ground, and they were absolutely flabbergasted and terrified. They could see the bulbous gray head of one of these creatures, and they started to move. And they were just beside themselves. They were screaming, " Get back in the car!" They couldn't move quickly. They were like slowed down somehow. They got back in the car and drove home. Now you notice I didn't say they were abducted or anything, right?
+You know, it's not like it is down in this part of the world. You might really encounter something. So she shined the flashlight. First, the reason they, as soon as they stopped before she did the flashlight, they saw a triangle of stars in the sky, which were moving slowly along, and it immediately, as soon as I heard her say that to me, I knew what was going to happen because that triangle of stars-it means that these little gray guys are coming. That's what it always-I mean, they often, not always, but they often show up with this triangular formation and these groups of three that are so much a part of what they do. Anyway, they see the triangle of stars, and they're not really thinking UFO at all. They're just-it's unusual-and they, she turns on the flashlight to check the area so that to be sure that they're safe. And to her horror, they see off in the brush beside the road, five sets of eyes glowing bright green, slanted eyes, about four feet off the ground, and they were absolutely flabbergasted and terrified. They could see the bulbous gray head of one of these creatures, and they started to move. And they were just beside themselves. They were screaming, "Get back in the car!" They couldn't move quickly. They were like slowed down somehow. They got back in the car and drove home. Now you notice I didn't say they were abducted or anything, right?
 
 [00:16:20] Whitley Strieber:  
 It was totally seamless. Problem is that instead of the one or two minutes passing that should have passed, thirty-five minutes had mysteriously disappeared from their lives.
@@ -209,7 +209,7 @@ Here's one other thing that I want to explore with you. You said it right in the
 Yes, I have,
 
 [00:18:41] Art Bell:  
-Might bring it on yourselves? I mean, it's like you're opening a door and saying, " Here I am, brother. Come and visit."
+Might bring it on yourselves? I mean, it's like you're opening a door and saying, "Here I am, brother. Come and visit."
 
 [00:18:49] Whitley Strieber:  
 I asked her that very question. Why in the world did she even ask to do this at this hour of the night? And neither of them have a good answer. Neither of them. I think they were called and they went. And indeed, well, let me finish with the injuries, though, because the most important one I haven't mentioned.
@@ -440,7 +440,7 @@ Yeah, they may depend on us in some way. But you know, I don't, I don't feel lik
 Well, I I frequently wonder about you, Whit. In other words, you've got a you've got an implant, and I would have no way of knowing what kind of control that implant has over what, you know, who you are, what you think, what you say. Have you ever wondered about that?
 
 [00:39:51] Whitley Strieber:  
-Well, of course I have. All I can say is this: that I have, in my life, in dealing with this, there's been a consistent pattern, which is that when it started to happen to me, I was absolutely terrified, and I decided to make something of it for myself because it was there, and I it was like the mountain to climb. I went out into the woods alone in the dead of the night to challenge it, and the result was a whole lot of knowledge came my way that I have been trying to communicate through my books and my website ever since. I have a new journal entry up on my website called " Dancing in the Mirrors," which is about this this amazing mirror like quality that the whole thing has.
+Well, of course I have. All I can say is this: that I have, in my life, in dealing with this, there's been a consistent pattern, which is that when it started to happen to me, I was absolutely terrified, and I decided to make something of it for myself because it was there, and I it was like the mountain to climb. I went out into the woods alone in the dead of the night to challenge it, and the result was a whole lot of knowledge came my way that I have been trying to communicate through my books and my website ever since. I have a new journal entry up on my website called "Dancing in the Mirrors," which is about this this amazing mirror like quality that the whole thing has.
 
 [00:40:41] Art Bell:  
 I know this whole thing now is your life, and
@@ -575,7 +575,7 @@ Well, I don't know what tradition or sect of Wiccan that you are talking to. I k
 Well, I think the reason perhaps they say that is they just don't want. It has a lot to do, after all, with belief and faith and things. And maybe they feel that if they say that, that people will just conclude that and and and and think that way, and that's.
 
 [00:52:08] Evelyn Paglini:  
-And they won't be persecuted. So, in other words, if I keep telling you all I do is practice white magic, you're going to say, " Well, all right, she's safe." Okay, he's safe, so therefore there's no fear. They're only going to practice white magic, but there is no color in magic. Magic is neutral. So if I have knowledge and I have power, it is my responsibility where I direct that power or that action, and it's either going to be black or white, depending on my target.
+And they won't be persecuted. So, in other words, if I keep telling you all I do is practice white magic, you're going to say, "Well, all right, she's safe." Okay, he's safe, so therefore there's no fear. They're only going to practice white magic, but there is no color in magic. Magic is neutral. So if I have knowledge and I have power, it is my responsibility where I direct that power or that action, and it's either going to be black or white, depending on my target.
 
 [00:52:43] Art Bell:  
 Well, the word
@@ -749,7 +749,7 @@ And competition. Well, what I have told them is that they can do what we call a 
 Huh.
 
 [01:01:51] Evelyn Paglini:  
-And therefore, let's say someone is going to attempt to either hijack you, what they would see as you would walk to your car or to your truck is that you had an animal with you, and what was waiting in that car or truck was another. And so usually the culprits will say, " Let's go find something that's a little easier."
+And therefore, let's say someone is going to attempt to either hijack you, what they would see as you would walk to your car or to your truck is that you had an animal with you, and what was waiting in that car or truck was another. And so usually the culprits will say, "Let's go find something that's a little easier."
 
 [01:02:14] Art Bell:  
 Yeah, well, sure. Yeah, sure. But they would they would see.
@@ -854,7 +854,7 @@ Is there anything wrong with using magic to your own benefit, not just in the pr
 Oh, absolutely not. In fact, that's what you're supposed to do. You are supposed to allow and attract prosperity and wealth and success to you.
 
 [01:13:31] Art Bell:  
-The reason I'm laughing is because one of your questions here was, " Is magic used in big business corporations? Is it used in the entertainment field?" And so here I'm closing my eyes and thinking about the executives at Premiere running around a desk and sticking pins in a doll or something.
+The reason I'm laughing is because one of your questions here was, "Is magic used in big business corporations? Is it used in the entertainment field?" And so here I'm closing my eyes and thinking about the executives at Premiere running around a desk and sticking pins in a doll or something.
 
 [01:13:51] Evelyn Paglini:  
 Yeah, but you see, that is the choice.
@@ -1486,7 +1486,7 @@ Yes.
 Immediately disappear.
 
 [01:51:47] Art Bell:  
-Exactly. So they are aware of your presence, and that says, " Boy, does that say a lot." In other words, there's.
+Exactly. So they are aware of your presence, and that says, "Boy, does that say a lot." In other words, there's.
 
 [01:51:54] Evelyn Paglini:  
 And therefore, you're dealing with other.

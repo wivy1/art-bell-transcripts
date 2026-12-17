@@ -81,7 +81,7 @@ Yeah.
 Okay. And
 
 [00:26:04] Caller 1 (Jim):  
-I couldn't believe it. And I just told him, " Well, I'm not interested." And the guy just cursed me to no end. Really? I thought I'd let you know.
+I couldn't believe it. And I just told him, "Well, I'm not interested." And the guy just cursed me to no end. Really? I thought I'd let you know.
 
 [00:26:13] Art Bell:  
 Well, that is terrible if true, and we will check into it. Where are you calling from?
@@ -658,7 +658,7 @@ Right.
 I just want you to understand.
 
 [00:47:38] Art Bell:  
-Everybody attacks me. Nah, it doesn't matter. Let me ask you this: If you remember the caller last hour who said, " What if we kidnapped aliens?"
+Everybody attacks me. Nah, it doesn't matter. Let me ask you this: If you remember the caller last hour who said, "What if we kidnapped aliens?"
 
 [00:47:47] Caller 9:  
 Yeah.
@@ -1246,7 +1246,7 @@ Indeed, they are.
 Thanks very much, Arthur.
 
 [01:10:13] Art Bell:  
-You're welcome. Yeah, I've never been into that Germany. If you want to call us internationally, two feet of snow, boy, it must be nice there, huh? Austria within sight, the Alps, cool, really cool. All right. Anyway, if you want to call us internationally, the way to do it is to get the AT&T operator on the line. Call her up. Say, " Give me that AT&T operator." When you get her, even though she's not the MCI girl, God, she's cute. Ask to call our 800 number. It's free. It will not cost you a penny from anywhere in the world. You call the AT&T USA direct access number, or get the operator, as I said, and then dial 800-893-0903. That's 800-893-0903. Wildcard line, you're on the air. Hello.
+You're welcome. Yeah, I've never been into that Germany. If you want to call us internationally, two feet of snow, boy, it must be nice there, huh? Austria within sight, the Alps, cool, really cool. All right. Anyway, if you want to call us internationally, the way to do it is to get the AT&T operator on the line. Call her up. Say, "Give me that AT&T operator." When you get her, even though she's not the MCI girl, God, she's cute. Ask to call our 800 number. It's free. It will not cost you a penny from anywhere in the world. You call the AT&T USA direct access number, or get the operator, as I said, and then dial 800-893-0903. That's 800-893-0903. Wildcard line, you're on the air. Hello.
 
 [01:11:12] Caller 18:  
 Good evening, Art.
@@ -2158,7 +2158,7 @@ Ha ha! Underground, right? Right. Well, listen, it's great talking to you.
 And to you as well, sir. Take care. Bye. And stay, stay alert. There. We'll be right back.
 
 [01:41:29] Art Bell:  
-All right, now here's an interesting fact. Art, I chose to fax rather than call because I know your phone is tapped as well as my own. Please try to decode this cry for help. The mouse is in the trap. The spider in the web. That's all I can say for now. I know you will try to help me in turn helping yourself. Please notify the proper authorities and be extremely cautious of imposters. Don't try to contact me. I will contact you. Then we've got this. Art. Just because someone is paranoid does not necessarily mean that they are not out to get them. Frank in Marysville. And this, Art. Talk about paranoid. I met a friend in line at the grocery store. He had just seen Independence Day. He was sure that an elite inside government was selling the rest of us out to the aliens for technology and their own independence. He thinks HAARP is going to be used to put us all asleep and load us on UFOs. He wanted to know how to fight back. I pointed out that it would be like Germany at the end of World War II. Do I want to surrender to the Grays or the Blues? He got upset and insisted there must be a way to know who was who. I know he is a fan of yours, so I said, " Just wait for marching orders from Art Bell." Think about it. Art's underground army of the right, acting under the cloak of darkness with trained chupacabras. Wait for my signal. Don't do anything until you get my signal, sir. First-time caller line. You're on the air. That's my paranoid line, actually.
+All right, now here's an interesting fact. Art, I chose to fax rather than call because I know your phone is tapped as well as my own. Please try to decode this cry for help. The mouse is in the trap. The spider in the web. That's all I can say for now. I know you will try to help me in turn helping yourself. Please notify the proper authorities and be extremely cautious of imposters. Don't try to contact me. I will contact you. Then we've got this. Art. Just because someone is paranoid does not necessarily mean that they are not out to get them. Frank in Marysville. And this, Art. Talk about paranoid. I met a friend in line at the grocery store. He had just seen Independence Day. He was sure that an elite inside government was selling the rest of us out to the aliens for technology and their own independence. He thinks HAARP is going to be used to put us all asleep and load us on UFOs. He wanted to know how to fight back. I pointed out that it would be like Germany at the end of World War II. Do I want to surrender to the Grays or the Blues? He got upset and insisted there must be a way to know who was who. I know he is a fan of yours, so I said, "Just wait for marching orders from Art Bell." Think about it. Art's underground army of the right, acting under the cloak of darkness with trained chupacabras. Wait for my signal. Don't do anything until you get my signal, sir. First-time caller line. You're on the air. That's my paranoid line, actually.
 
 [01:43:14] Caller 29:  
 Yeah, you know who I'm paranoid about, Art?
@@ -2253,7 +2253,7 @@ Well, of course not.
 Yeah. Well, then you belong on this line properly. I understand. Thank you very much for the call.
 
 [01:45:28] Art Bell:  
-The police. It is true we pay them, but if you're not doing anything, of course you wouldn't understand that because you're paranoid. But generally, if you're not doing anything wrong, then they are there to protect you, and that would be the proper way to think about it. Not that they are there to get you. but on the other hand, if you write, well, you know, I mean, there are certain things you can do in life that you can expect to bring certain consequences. Like if you have a bumper sticker that says " Cops suck," the likelihood or percentage of likelihood that you're going to get pulled over is going to be significantly higher than the guy who doesn't have that kind of bumper sticker. You know, as one says, " We support the police" or something like that. I don't know if that makes you less likely. It'd be interesting. It'd make an interesting study, wouldn't it? A pro and anti-police bumper sticker car driven around for a year. How many moving violations each vehicle got? Identical vehicles, nearly identical simply different bumper stickers. East of the Rockies, you're on the air. Hello.
+The police. It is true we pay them, but if you're not doing anything, of course you wouldn't understand that because you're paranoid. But generally, if you're not doing anything wrong, then they are there to protect you, and that would be the proper way to think about it. Not that they are there to get you. but on the other hand, if you write, well, you know, I mean, there are certain things you can do in life that you can expect to bring certain consequences. Like if you have a bumper sticker that says "Cops suck," the likelihood or percentage of likelihood that you're going to get pulled over is going to be significantly higher than the guy who doesn't have that kind of bumper sticker. You know, as one says, "We support the police" or something like that. I don't know if that makes you less likely. It'd be interesting. It'd make an interesting study, wouldn't it? A pro and anti-police bumper sticker car driven around for a year. How many moving violations each vehicle got? Identical vehicles, nearly identical simply different bumper stickers. East of the Rockies, you're on the air. Hello.
 
 [01:46:37] Caller 30 (Steve):  
 Hi, Art. Steve from South Dakota.
@@ -2307,7 +2307,7 @@ Oh, yes.
 Oh, wow, that'd be great. And third, in the report, it says they're not in the form. The you know Mars landforms aren't in the form of you know structures that embody architectural and symbolic values. Not ordinary. Not ordinarily in the purview of you know physics and and you know you know you know, mainly in astronomy. You know, and it sort of baffles me because, you know, both SETI and the Mars mission are sort of studying different areas of the same subject.
 
 [01:48:12] Art Bell:  
-Well, they are. It's true, and one of these days, I think we will get a signal. I wonder what would happen if the SETI people got a signal that basically said, " Nice talking to you. Call us back when you grow up."
+Well, they are. It's true, and one of these days, I think we will get a signal. I wonder what would happen if the SETI people got a signal that basically said, "Nice talking to you. Call us back when you grow up."
 
 [01:50:52] Art Bell:  
 Good morning, everybody.
@@ -2511,7 +2511,7 @@ Charlie, there's been so damn much attrition with the Democrats lately. You're l
 Well, a, there's the the Republicans right now are are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress. Well, you are. The bottom line.
 
 [01:57:33] Art Bell:  
-You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, " Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's that's going to be all that's left.
+You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, "Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's that's going to be all that's left.
 
 [02:00:27] Art Bell:  
 West of the Rockies, you're on the air. Hi.
@@ -3071,7 +3071,7 @@ Hi, how are you doing?
 Okay.
 
 [02:16:07] Caller 40:  
-You know, he says, " SETI is ever successful?". You know what the message we're going to hear is going to be?
+You know, he says, "SETI is ever successful?". You know what the message we're going to hear is going to be?
 
 [02:16:13] Art Bell:  
 What?

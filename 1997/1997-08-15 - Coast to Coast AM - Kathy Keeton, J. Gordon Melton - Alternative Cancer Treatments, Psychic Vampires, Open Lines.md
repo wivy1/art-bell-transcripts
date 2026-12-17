@@ -134,7 +134,7 @@ Yes, that's. I mean, that's. Hydrazine gave me a sixty-five percent chance.
 Now you had printed articles for how long on hydrazine?
 
 [00:08:53] Kathy Keeton:  
-Years and ten years ago, a girlfriend of mine got very was very ill. She had she'd been in a cast for four months, and it had spread to her lungs. And the doctors told her she had no chance at all. She'd been through all the chemo and all the radiation. And Barb and I were on holiday in South Africa, and Barb talked to her father, and we got the stuff out to her, and she started to take it in South Africa, and she got a lot stronger. And then we brought her to the States to see Joe Gold, who said, " My God, this girl is in a lot worse state than anybody's told us. Her lungs are about eighty percent gone."
+Years and ten years ago, a girlfriend of mine got very was very ill. She had she'd been in a cast for four months, and it had spread to her lungs. And the doctors told her she had no chance at all. She'd been through all the chemo and all the radiation. And Barb and I were on holiday in South Africa, and Barb talked to her father, and we got the stuff out to her, and she started to take it in South Africa, and she got a lot stronger. And then we brought her to the States to see Joe Gold, who said, "My God, this girl is in a lot worse state than anybody's told us. Her lungs are about eighty percent gone."
 
 [00:09:34] Art Bell:  
 Yeah, that's Doctor Gold, right?
@@ -203,7 +203,7 @@ Vitamin
 C. Which I eventually located after much trial and tribulation.
 
 [00:11:44] Art Bell:  
-All right, there's a million people out there this morning listening, saying, " All right, here's something I think I'd like to do." What would you say to people that?
+All right, there's a million people out there this morning listening, saying, "All right, here's something I think I'd like to do." What would you say to people that?
 
 [00:11:52] Kathy Keeton:  
 It helps, but it's not essential.
@@ -920,7 +920,7 @@ What I've done is I've read four books on oxygen therapy.
 Well, my question is, why were you taking these treatments?
 
 [00:39:52] Caller 9 (Mark):  
-Okay, I have severe allergies. Three and a half years ago, I've had it for almost forty years. It's called seasonal conjunctivitis. I had it back in nineteen fifty-eight, and I've taken a lot of herbs and that sort of thing. Friend of mine gave me a paper called " Oxygen and the Future of Life on Earth" by Waves Forest, Monterey, California.
+Okay, I have severe allergies. Three and a half years ago, I've had it for almost forty years. It's called seasonal conjunctivitis. I had it back in nineteen fifty-eight, and I've taken a lot of herbs and that sort of thing. Friend of mine gave me a paper called "Oxygen and the Future of Life on Earth" by Waves Forest, Monterey, California.
 
 [00:40:20] Art Bell:  
 Yes,
@@ -1025,13 +1025,13 @@ I think we're talking about the latter. That the possibility that there actually
 So subconscious, possibly.
 
 [00:48:38] J. Gordon Melton:  
-Right. The best data that we have on this actually comes from research on spiritual healing, I'm sure that you're quite aware that there is a large body of research that supports the concept of spiritual healing. Along the way, there was some research that said, " What would happen if a healer, instead of attempting to do healing, attempted to do something malevolent?"
+Right. The best data that we have on this actually comes from research on spiritual healing, I'm sure that you're quite aware that there is a large body of research that supports the concept of spiritual healing. Along the way, there was some research that said, "What would happen if a healer, instead of attempting to do healing, attempted to do something malevolent?"
 
 [00:49:08] Art Bell:  
 It's a good point. In other words, for every plus, there is a negative.
 
 [00:49:12] J. Gordon Melton:  
-And there actually was some experiments run by a man named Bernard Grad, the very famous cancer researcher who researched spiritual healing using mice and using barley to see if a healer could stimulate the growth of barley, or could improve the healing rate in wounded mice. And then he asked Mr. Estabani, who was the healer involved in the experiment, " Don't try to heal. Try to inhibit the healing. Don't try to stimulate the barley seeds. Try to inhibit their growth."
+And there actually was some experiments run by a man named Bernard Grad, the very famous cancer researcher who researched spiritual healing using mice and using barley to see if a healer could stimulate the growth of barley, or could improve the healing rate in wounded mice. And then he asked Mr. Estabani, who was the healer involved in the experiment, "Don't try to heal. Try to inhibit the healing. Don't try to stimulate the barley seeds. Try to inhibit their growth."
 
 [00:49:52] Art Bell:  
 With what result?
@@ -1205,7 +1205,7 @@ Lust for a Vampire.
 Very famous movie from Hammer Studios in England.
 
 [01:03:27] Art Bell:  
-Indeed, and she, of course, her she's English, and as a requirement for doing this interview, even though I would have done it anyway, I required her to send me a copy of that movie, which she did with great reluctance. And I have not yet viewed that movie. I will do that when I get off the air. At any rate, there is some sort of festival or gathering going on in Southern California that she is going to, and so she told me about it. And I said, " Sure, it sounds like a really interesting interview. What's going on?"
+Indeed, and she, of course, her she's English, and as a requirement for doing this interview, even though I would have done it anyway, I required her to send me a copy of that movie, which she did with great reluctance. And I have not yet viewed that movie. I will do that when I get off the air. At any rate, there is some sort of festival or gathering going on in Southern California that she is going to, and so she told me about it. And I said, "Sure, it sounds like a really interesting interview. What's going on?"
 
 [01:04:06] J. Gordon Melton:  
 This year is the hundredth anniversary of the publication of the novel Dracula.
@@ -1385,7 +1385,7 @@ You're really something, Doctor. Why have they not disenfranchised you entirely 
 Because I'm a fairly orthodox Christian minister. I study some very unusual things, but it hasn't really affected my orthodoxy that much.
 
 [01:16:41] Art Bell:  
-So nobody really has come to you and said, " What are you doing?"
+So nobody really has come to you and said, "What are you doing?"
 
 [01:16:45] J. Gordon Melton:  
 Not really. I keep my bishop pretty fully informed of my activities and what I'm doing, and make sure he gets all a copy of all my books and writings.
@@ -1709,7 +1709,7 @@ Oh, God help us.
 But I don't know how they could do that without having your fidget influence your input.
 
 [01:28:24] Caller 11 (Mr. Fidget):  
-Here's the thing: is I haven't absolutely put anything on the web or certified anything to be on the web. Although the way I look at it, Art, is it's a cyclical process, technology, and you know, there's quote people all the time for six years have been saying, " What if they steal your idea?" All right, my answer to that is, you can't steal a gift. It's a gift that I got to make it. It's a gift that you get to have it and use it. And it's a gift that anybody who ends up with one has the benefit of having circumstances.
+Here's the thing: is I haven't absolutely put anything on the web or certified anything to be on the web. Although the way I look at it, Art, is it's a cyclical process, technology, and you know, there's quote people all the time for six years have been saying, "What if they steal your idea?" All right, my answer to that is, you can't steal a gift. It's a gift that I got to make it. It's a gift that you get to have it and use it. And it's a gift that anybody who ends up with one has the benefit of having circumstances.
 
 [01:28:52] Art Bell:  
 Well, and the fact of the matter is, they don't have to get a fidget from you. They can make one themselves.
@@ -1763,7 +1763,7 @@ Oh, I've used it in the dentist chair. I'm not kidding. Art, the darn thing, you
 Yeah, I know, but you're holding onto it real hard because you're having intense, unbearable, horrible pain.
 
 [01:31:22] Caller 11 (Mr. Fidget):  
-It's got to be studied. What happens when this happens? I don't know. You know, I'm working on it. That's what CPT is going to be about. Cyclical Process technology is going to assimilate people's interpretations of the objects and allow the forum for them to be examined. And you know the fellow people called in earlier said, " What is a fidget?" The best answer to that question is is a fidget is a structure that you can interact with your hands. That's made out of bike chain, and by proxy of its structure, it's able to be a bottle opener, door stop, zipper pull, rope stay, multi-directional pulley, multi-clip, paperclip, bookmark. It illustrates torque cycle, process, friction, leverage, balance, unity, harmony, order, and contrast. It doesn't break, fail, or wear out, and you only get better at it. And you don't have to be a rocket scientist to make one. And they're going to be all over the place. And if you haven't seen one, then you're in for a treat. And when you do see it, it's a once in a lifetime thing that you will never forget.
+It's got to be studied. What happens when this happens? I don't know. You know, I'm working on it. That's what CPT is going to be about. Cyclical Process technology is going to assimilate people's interpretations of the objects and allow the forum for them to be examined. And you know the fellow people called in earlier said, "What is a fidget?" The best answer to that question is is a fidget is a structure that you can interact with your hands. That's made out of bike chain, and by proxy of its structure, it's able to be a bottle opener, door stop, zipper pull, rope stay, multi-directional pulley, multi-clip, paperclip, bookmark. It illustrates torque cycle, process, friction, leverage, balance, unity, harmony, order, and contrast. It doesn't break, fail, or wear out, and you only get better at it. And you don't have to be a rocket scientist to make one. And they're going to be all over the place. And if you haven't seen one, then you're in for a treat. And when you do see it, it's a once in a lifetime thing that you will never forget.
 
 [01:32:16] Art Bell:  
 All right, Mr. Fidget, you call me next week and let me know how the mail is.

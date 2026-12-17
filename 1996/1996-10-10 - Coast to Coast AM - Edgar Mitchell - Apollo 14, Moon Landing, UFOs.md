@@ -59,7 +59,7 @@ Oh no, kidding!
 So you get hold of the ladder going up to the up into the spacecraft and lean way back, and then you could look overhead. So we didn't get too much chance to do that while while we're actually on the surface.
 
 [00:10:38] Art Bell:  
-Fascinating. I had a little fellow who called me just before the show began this evening. Had no idea you were going to be on. He said, " Art, art, art! Sightings! I just saw a promo for Sightings. Doctor Edgar Mitchell is going to be on Sightings tomorrow night, and he's going to say he saw UFOs on the moon."
+Fascinating. I had a little fellow who called me just before the show began this evening. Had no idea you were going to be on. He said, "Art, art, art! Sightings! I just saw a promo for Sightings. Doctor Edgar Mitchell is going to be on Sightings tomorrow night, and he's going to say he saw UFOs on the moon."
 
 [00:10:56] Edgar Mitchell:  
 Gee, that's that's news to me. I didn't hadn't heard that one. I guess we'll both have to look and find out.
@@ -83,7 +83,7 @@ All right, CBS Evening News, according to another caller, tomorrow night is goin
 Yes, the people speculate. I'm not terribly impressed with the evidence, frankly. It is quite possible, however, that's true. Life is one thing; very highly evolved life is quite something else. But I do think that we will find throughout the universe we will find evidence of the beginnings of life. For example, I think on Mars it was probably too chilly out there at that period for life to have evolved to any high level. But it's quite quite possible that precursors are there, and I think we'll find those throughout the universe.
 
 [00:13:59] Art Bell:  
-Somebody sent me a poster of the universe last night that very much impressed me. It showed the universe, and then it had an arrow that came down, and it said, " You are here."
+Somebody sent me a poster of the universe last night that very much impressed me. It showed the universe, and then it had an arrow that came down, and it said, "You are here."
 
 [00:14:11] Edgar Mitchell:  
 There you go.
@@ -611,7 +611,7 @@ Precisely. Do you wonder where we are in that process? In other words, frequentl
 Right, sure do.
 
 [00:55:12] Art Bell:  
-In those days, I think an airplane could only carry enough fuel to get from a point A to point B on the other side of the Pacific, and when you get more than about halfway across, a little light comes on and says " Point of No Return." In other words, if something goes wrong, baby, you're going forward because you're sure not going back.
+In those days, I think an airplane could only carry enough fuel to get from a point A to point B on the other side of the Pacific, and when you get more than about halfway across, a little light comes on and says "Point of No Return." In other words, if something goes wrong, baby, you're going forward because you're sure not going back.
 
 [00:55:29] Edgar Mitchell:  
 Yeah.
@@ -776,7 +776,7 @@ Well, there's. Let me answer it in two ways. I'm not sure what goes out of body,
 It is. Yes,
 
 [01:07:10] Edgar Mitchell:  
-But it seems to be the basis of this interconnectedness we talk about. The it's a little early to say, but I was talking with my colleagues in Europe just a few weeks ago, as we were looking at this quantum holographic notion we're dealing with and its non-local implications. It would seem that there is some reason to believe we could say, " Beam me somewhere, Scotty," and
+But it seems to be the basis of this interconnectedness we talk about. The it's a little early to say, but I was talking with my colleagues in Europe just a few weeks ago, as we were looking at this quantum holographic notion we're dealing with and its non-local implications. It would seem that there is some reason to believe we could say, "Beam me somewhere, Scotty," and
 
 [01:07:37] Art Bell:  
 Exactly
@@ -917,7 +917,7 @@ And I, I hate to tell the story again, but I'm going to very quickly. About two 
 Right.
 
 [01:17:49] Art Bell:  
-My wife and I were in the car together. She turned around and she said, " What the hell is that?" And so she said, " Stop the car." So I stopped the car, And it was late at night. We're in the desert. There's hardly anything out here. It's very sparsely populated. We got out of the car, and here coming up from behind us, at about 150 feet in altitude, I would guess, is this large, very large, I would triangular craft. It was a nearly a full moon night, doctor. You could hear crickets at a quarter mile. I mean, there was no noise at all. And it had two white lights on the back part of the triangle, and a strobing or red lights, and a strobing white light in the front part of the triangle. And it flew. No, it didn't fly. Fly. It moved. I was in the air force, doctor. I know what aerodynamic flight takes. This floated without sound, directly over our heads at 150 feet. I mean, blocking out the moon, blocking out the stars, and just kept floating right across the valley, out toward the west and slightly to the north west. And we stood there and watched it float out across the entire valley. About a week later, a number of a number of people had seen it. Not just the two of us, but a number of people here in the valley had seen it. The local newspaper ran a story saying it was a C-130 on a secret mission from Nellis. Well, doctor, I flew C-130s, and at 150 feet they'd rattle your bones. This was no C-130. I don't know what it was. I'm not saying it was extraterrestrial, but I'm telling you it wasn't flying; it was floating, and I don't know of any technology that allows that.
+My wife and I were in the car together. She turned around and she said, "What the hell is that?" And so she said, "Stop the car." So I stopped the car, And it was late at night. We're in the desert. There's hardly anything out here. It's very sparsely populated. We got out of the car, and here coming up from behind us, at about 150 feet in altitude, I would guess, is this large, very large, I would triangular craft. It was a nearly a full moon night, doctor. You could hear crickets at a quarter mile. I mean, there was no noise at all. And it had two white lights on the back part of the triangle, and a strobing or red lights, and a strobing white light in the front part of the triangle. And it flew. No, it didn't fly. Fly. It moved. I was in the air force, doctor. I know what aerodynamic flight takes. This floated without sound, directly over our heads at 150 feet. I mean, blocking out the moon, blocking out the stars, and just kept floating right across the valley, out toward the west and slightly to the north west. And we stood there and watched it float out across the entire valley. About a week later, a number of a number of people had seen it. Not just the two of us, but a number of people here in the valley had seen it. The local newspaper ran a story saying it was a C-130 on a secret mission from Nellis. Well, doctor, I flew C-130s, and at 150 feet they'd rattle your bones. This was no C-130. I don't know what it was. I'm not saying it was extraterrestrial, but I'm telling you it wasn't flying; it was floating, and I don't know of any technology that allows that.
 
 [01:19:38] Edgar Mitchell:  
 Yeah, Art, I don't doubt your story because I've heard the same story. I've talked with a lot of people, and investigators I work with have talked with a lot of people have had very similar experiences in the same area. This was
@@ -1001,7 +1001,7 @@ Thank you very much. I've been listening to your show a little bit on and off fo
 Go right ahead.
 
 [01:25:12] Caller 1:  
-I first want to ask: Are either of you familiar with Ralph Rene's or Bill Casings' work? I can't say that I am. That flew me a little bit. Maybe I would be if I heard. All right. Bill Casings wrote a book. He was the first one to do original work on the Apollo missions, called " When Everyone to the Moon." Ralph Frenay recently published the third edition of his book called *NASA and America*, and it's the best research I've seen on.
+I first want to ask: Are either of you familiar with Ralph Rene's or Bill Casings' work? I can't say that I am. That flew me a little bit. Maybe I would be if I heard. All right. Bill Casings wrote a book. He was the first one to do original work on the Apollo missions, called "When Everyone to the Moon." Ralph Frenay recently published the third edition of his book called *NASA and America*, and it's the best research I've seen on.
 
 [01:25:38] Art Bell:  
 In other words, in other words, let me stop you, Clara. The contention that we never went-that what we saw on television was produced in a studio somewhere-about right.
@@ -2372,7 +2372,7 @@ Yes, sir. We are. Well,
 Mr. Bell, that's pretty much all I had to contribute this morning.
 
 [02:53:56] Art Bell:  
-All right. Well, I very much appreciate your call. Thank you. And I I've got a big thank you to say to Anne McCarty, M C C A R T Y. She just wrote me a letter. Hello, Art Bell. You're my late night companion. Well, me and my little dog Daisy. So late last night, you were talking about someone's eyes changing from brown to gold. You remember that call? Two of them actually. I had another one. Somebody, somebody said my eyes have changed color. And I heard you say, wasn't it Crystal Gayle who sang, " Don't it make my brown eyes blue?" And I wish I had a copy of that song. I did say that. Well, here it is, along with an autographed picture of Crystal. I've been working with Crystal for the last year and a half, and I can truly say she's as nice as she seems, and as beautiful in person as she is on TV or stage. I love your radio program, your website. Sometimes I fall asleep before you come on, but usually wake up sometime during the wee wee hours of the night to hear you. And I always hear the last hour of your show. And so very, very, very appropriately from Nashville, Tennessee, which I believe is her home. Thank you, thank you, thank you. And the picture is beautiful. God, she's got great hair. Crystal Gayle is a beauty, and here she is.
+All right. Well, I very much appreciate your call. Thank you. And I I've got a big thank you to say to Anne McCarty, M C C A R T Y. She just wrote me a letter. Hello, Art Bell. You're my late night companion. Well, me and my little dog Daisy. So late last night, you were talking about someone's eyes changing from brown to gold. You remember that call? Two of them actually. I had another one. Somebody, somebody said my eyes have changed color. And I heard you say, wasn't it Crystal Gayle who sang, "Don't it make my brown eyes blue?" And I wish I had a copy of that song. I did say that. Well, here it is, along with an autographed picture of Crystal. I've been working with Crystal for the last year and a half, and I can truly say she's as nice as she seems, and as beautiful in person as she is on TV or stage. I love your radio program, your website. Sometimes I fall asleep before you come on, but usually wake up sometime during the wee wee hours of the night to hear you. And I always hear the last hour of your show. And so very, very, very appropriately from Nashville, Tennessee, which I believe is her home. Thank you, thank you, thank you. And the picture is beautiful. God, she's got great hair. Crystal Gayle is a beauty, and here she is.
 
 [02:55:54] Art Bell:  
 Oh, isn't that nice? She's another one I saw at Caesar's. That's some woman, Crystal Gayle. Stay put. We'll be right back.

@@ -266,7 +266,7 @@ Maybe it'll make you into a regular person.
 Mm-hmm. Well, I was thinking maybe somebody would buy it or something, but I don't even know if that's what it is yet. Like, who do I call?
 
 [00:18:45] Art Bell:  
-Well, the problem is that how do we know that somebody didn't just, even you, chuck a rock into your pool saying, " Hey, it's a meteorite."
+Well, the problem is that how do we know that somebody didn't just, even you, chuck a rock into your pool saying, "Hey, it's a meteorite."
 
 [00:18:53] Caller 3:  
 Yeah, but I was thinking if somebody's pulling a prank or something, it'd have to be pretty hard for it to break the pool.
@@ -326,7 +326,7 @@ Speed of light.
 Oh, that's right.
 
 [00:22:27] Caller 4 (Mark):  
-So we got the speed of light, and it's amazing. The commentary that Moses, speaking the word of God, immediately after that says, " These are the ones who break camp first." Kind of an interesting thought about the speed of light.
+So we got the speed of light, and it's amazing. The commentary that Moses, speaking the word of God, immediately after that says, "These are the ones who break camp first." Kind of an interesting thought about the speed of light.
 
 [00:22:41] Art Bell:  
 Well, it is, isn't it? And it is. You know, Einstein suggests that when we achieve the speed of light, we become our mass becomes infinite.
@@ -560,10 +560,10 @@ Oh yeah, matter of fact, I was taking pictures of it tonight that we're going to
 Sure.
 
 [00:30:14] Caller 7 (Patrick):  
-That it's already got a very beautiful double tail on it, very easy to see. Now, this, of course, is for people out in the country. Last year with Hyakutake, we had a problem with people seeing it from in the city and going, " That's it." And of course, it was.
+That it's already got a very beautiful double tail on it, very easy to see. Now, this, of course, is for people out in the country. Last year with Hyakutake, we had a problem with people seeing it from in the city and going, "That's it." And of course, it was.
 
 [00:30:27] Art Bell:  
-Well, look, I'm out in the country and I saw it. Even I said, " That's it." This is much brighter than Hyakutake.
+Well, look, I'm out in the country and I saw it. Even I said, "That's it." This is much brighter than Hyakutake.
 
 [00:30:34] Caller 7 (Patrick):  
 Definitely brighter. And as a matter of fact, on the hilltop homepage, I just noticed two days ago they're talking about the possibility of a negative one magnitude, which, putting in lay terms, means basically that could be among the three brightest comets of all all time.
@@ -848,7 +848,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:04] Art Bell:  
-That it is top of the morning, everybody. It is great to be here. Open lines all night long. Anything you want to talk about is absolutely fair game. Anything. Aloha, art the proper pronunciation of our new island here in the islands is Loaiki. That's as close as I can get, anyway. And he says, " Is it true that your wife is from Ewa Beach, Hawaii?" Kevin, yes, Kevin in Honolulu. It is true. Born in Ewa Beach, indeed. And I understand that I have many, many, many relatives in Ewa Beach. And one of these days, we're going to go to Hawaii, and I'm going to meet the family. And I understand that takes a lot of doing, according to my wife. All right, Thursday night, Friday morning, Ed Dames and Kathy Kramer are going to be on the program Friday night, Saturday morning. Mark it down now. Alan Hale, co-discoverer of the comet Hale-Bopp, is going to be here. And if you have not yet seen Hale-Bopp, I implore you, I implore you, wake up about an hour to an hour and a half before sunrise. Go out and look to the east on a clear night, and then a little bit to the north, and 30 or 40 degrees above the horizon, and there will be one of the most spectacular things you are ever going to see in your whole life. It is that good. You don't want to miss it. It's there now every morning. pick a clear morning and go take a look. You may not ever see another comet that bright. West of the Rockies, you're on the air, huh?
+That it is top of the morning, everybody. It is great to be here. Open lines all night long. Anything you want to talk about is absolutely fair game. Anything. Aloha, art the proper pronunciation of our new island here in the islands is Loaiki. That's as close as I can get, anyway. And he says, "Is it true that your wife is from Ewa Beach, Hawaii?" Kevin, yes, Kevin in Honolulu. It is true. Born in Ewa Beach, indeed. And I understand that I have many, many, many relatives in Ewa Beach. And one of these days, we're going to go to Hawaii, and I'm going to meet the family. And I understand that takes a lot of doing, according to my wife. All right, Thursday night, Friday morning, Ed Dames and Kathy Kramer are going to be on the program Friday night, Saturday morning. Mark it down now. Alan Hale, co-discoverer of the comet Hale-Bopp, is going to be here. And if you have not yet seen Hale-Bopp, I implore you, I implore you, wake up about an hour to an hour and a half before sunrise. Go out and look to the east on a clear night, and then a little bit to the north, and 30 or 40 degrees above the horizon, and there will be one of the most spectacular things you are ever going to see in your whole life. It is that good. You don't want to miss it. It's there now every morning. pick a clear morning and go take a look. You may not ever see another comet that bright. West of the Rockies, you're on the air, huh?
 
 [00:42:55] Caller 10:  
 Ah, Mr. Bell.
@@ -1206,7 +1206,7 @@ No. Well, that makes it to be possibly where I am. Okay. And the other, well, it
 Yes.
 
 [00:57:43] Caller 18 (James):  
-I've been listening for maybe almost a year, and well, I've heard a lot of things, and I've been a skeptic for quite a while, actually. And just recently, have I been actually getting my eyes open? And I came across something that I read a while back, and it said, " For every man who has a rational explanation for a myth, he is completely void of all understanding." And that would be just about it. That would. Bruce,
+I've been listening for maybe almost a year, and well, I've heard a lot of things, and I've been a skeptic for quite a while, actually. And just recently, have I been actually getting my eyes open? And I came across something that I read a while back, and it said, "For every man who has a rational explanation for a myth, he is completely void of all understanding." And that would be just about it. That would. Bruce,
 
 [00:58:16] Art Bell:  
 Say it again. For every man who has a rational explanation for what?
@@ -1221,7 +1221,7 @@ Yes.
 He is void of completely, completely of all understanding. And that would be like with Mel’s Hole. Yeah, anything is possible nowadays.
 
 [00:58:33] Art Bell:  
-Oh, I'm a great believer in that. A great believer in that. You bet. Thank you. I've learned, over the years, I have learned from people who call in and say things that seem absolutely incredible and unbelievable, and over the edge and all the rest of it. And I have learned to listen and not to scoff because whenever I do, I get in trouble. And inevitably, people call and say, " Guess what? That caller was dead right, and you laughed at him." Wildcard Line, you're on the air, huh?
+Oh, I'm a great believer in that. A great believer in that. You bet. Thank you. I've learned, over the years, I have learned from people who call in and say things that seem absolutely incredible and unbelievable, and over the edge and all the rest of it. And I have learned to listen and not to scoff because whenever I do, I get in trouble. And inevitably, people call and say, "Guess what? That caller was dead right, and you laughed at him." Wildcard Line, you're on the air, huh?
 
 [00:59:07] Caller 19 (Michael):  
 Hi, it's Michael in Lake Elsinore.
@@ -1373,7 +1373,7 @@ I've got an amusing little story for you.
 Amuse me.
 
 [01:17:22] Caller 22 (Tim):  
-Saturday night at our meeting, while we were gathering just before the meeting, we had about a probably a five to one mix of club members to actual patrons of the bookstore, and someone in the club kind of said loudly to some of the other members, " Does anyone have any information on Mel's Hole?" And about ten people turned and looked at him like he was out of his mind. Who had no idea what he was talking about.
+Saturday night at our meeting, while we were gathering just before the meeting, we had about a probably a five to one mix of club members to actual patrons of the bookstore, and someone in the club kind of said loudly to some of the other members, "Does anyone have any information on Mel's Hole?" And about ten people turned and looked at him like he was out of his mind. Who had no idea what he was talking about.
 
 [01:17:51] Art Bell:  
 I see.
@@ -1388,7 +1388,7 @@ Well, we had quite a conversation, Tim. And look, this comet is too big and too 
 Well, we we're putting together a party to go out on an early morning here in the next couple weeks and view it. So I agree with you. I think it's very important.
 
 [01:18:35] Art Bell:  
-It is very important. Thank you very much. You have never seen anything like it. I dragged my wife out at about 4:30 in the morning, and she doesn't much like cold weather. It gets pretty cold here in the desert, you know, early morning hours. And I, she said, " Holy smokes!" Actually, a derivative of that that I can't say on the air when she saw it. I mean, it is that impressive. Take the time, set your alarm clock, get up, you know, before you go to bed. Go outside, look. Be sure you've got a clear sky, and get up about an hour before sunrise and go look at this comet. Ooh, it's something. First time caller line, you're on the air. Hi.
+It is very important. Thank you very much. You have never seen anything like it. I dragged my wife out at about 4:30 in the morning, and she doesn't much like cold weather. It gets pretty cold here in the desert, you know, early morning hours. And I, she said, "Holy smokes!" Actually, a derivative of that that I can't say on the air when she saw it. I mean, it is that impressive. Take the time, set your alarm clock, get up, you know, before you go to bed. Go outside, look. Be sure you've got a clear sky, and get up about an hour before sunrise and go look at this comet. Ooh, it's something. First time caller line, you're on the air. Hi.
 
 [01:19:21] Caller 23 (Jan):  
 Oh hi. I'm Jan from Agoura, and I just had a question about.

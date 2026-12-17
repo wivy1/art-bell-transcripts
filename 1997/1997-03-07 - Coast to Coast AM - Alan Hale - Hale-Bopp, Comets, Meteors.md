@@ -158,7 +158,7 @@ All right. I've got a whole series of questions about Hale-Bopp. The first one i
 Jupiter.
 
 [00:12:58] Art Bell:  
-I'm sorry, seemed to be so bright, unaccountably bright, outgassing like crazy, more outgassing than should occur for the amount of energy available from the sun to be causing that. And for that reason, a lot of them back then were saying, " We think this is first time round for Hale-Bopp."
+I'm sorry, seemed to be so bright, unaccountably bright, outgassing like crazy, more outgassing than should occur for the amount of energy available from the sun to be causing that. And for that reason, a lot of them back then were saying, "We think this is first time round for Hale-Bopp."
 
 [00:13:18] Alan Hale:  
 No, they really weren't quite saying that. The comet was definitely very active and very bright. In fact, unprecedentedly bright for a comet at that distance. Although we do occasionally see comets that have outbursts, which blow off material for some for reasons which we don't entirely understand yet. At that distance, there's there's one comet that travels around the sun in almost circular orbit between Jupiter and Saturn, and usually is a very dim object. But every once in a while, every once or twice a year or so, blows off material, brightens up for two or three weeks, and then fades kind of fades around again until six or eight months later when it blows again. So there was some thought that comet was actually something like this. Tom and I just happened to spy this thing when it was going through such an outburst like that, and of course it turns out it wasn't. The comet continued to brighten from that point. It didn't didn't fade away.
@@ -328,7 +328,7 @@ So
 And so by the second week of April or so, the comet is well up above the horizon. It's not as close. It's higher up, and you've got at least if this comet follows the traditional thing that comets are supposed to do, whether or not this one will do it, it remains to be seen. You'll probably have our longest and our brightest tail right around that time. It seems to be the tail makes the comet more than anything else, at least to the average person.
 
 [00:25:39] Art Bell:  
-Oh, I don't know about that. I guess I would have said that before I saw yours or ours or whoever it belongs to. It is spectacular. In fact, people have no idea. Those who have been too lazy so far to get up early and lose a little sleep and go out and look. I took my wife out, who has seen a comet or two, Hyakutake and others, and I took her out about a week and a half ago, and she said, " Holy smokes!" or some derivation of that, and that's how surprised she was and how dramatic it is. I mean, it really is dramatic. now. As you know, I got a a really nice Meade for Christmas telescope, and I find less magnification more to provide a better view of the comet. I can't quite figure out why that is.
+Oh, I don't know about that. I guess I would have said that before I saw yours or ours or whoever it belongs to. It is spectacular. In fact, people have no idea. Those who have been too lazy so far to get up early and lose a little sleep and go out and look. I took my wife out, who has seen a comet or two, Hyakutake and others, and I took her out about a week and a half ago, and she said, "Holy smokes!" or some derivation of that, and that's how surprised she was and how dramatic it is. I mean, it really is dramatic. now. As you know, I got a a really nice Meade for Christmas telescope, and I find less magnification more to provide a better view of the comet. I can't quite figure out why that is.
 
 [00:26:35] Alan Hale:  
 Okay, usually when you have a telescope, you're on an object this size, you're actually cutting your field down too much. You want really as wide a field as you can to grab it more of the outside detail, especially when you start looking at details on some of these maybe lower brightness structures. When you're putting on a telescope like that and putting on a magnification, you're almost looking right through it, and that really kind of tends to lessen the contrast, and you're not getting as much. Now, a telescope will certainly give you a lot of very exciting views of what's going on in the middle of the coma.
@@ -520,7 +520,7 @@ All right, and we're a whole lot smaller than dinosaurs. Doctor, stand by. We'll
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:41:24] Art Bell:  
-Once again, here I am, and I've been preaching this to you every morning. This is not; it's a very non-trivial event. Comet Hale-Bopp is incredible, and you don't need to be an astronomer to find it. All you need to do is walk outside your house at the right time, look up, and you'll go. Well, you'll say something. You'll go, " Holy smokes!" Or you know what pilots are said to say just prior to augering into the ground. I mean, it really is a shocking sight, an amazing sight. It'll stop you cold. That kind of a deal. Back now to New Mexico and Dr. Alan Hale. Dr. Hale, welcome back.
+Once again, here I am, and I've been preaching this to you every morning. This is not; it's a very non-trivial event. Comet Hale-Bopp is incredible, and you don't need to be an astronomer to find it. All you need to do is walk outside your house at the right time, look up, and you'll go. Well, you'll say something. You'll go, "Holy smokes!" Or you know what pilots are said to say just prior to augering into the ground. I mean, it really is a shocking sight, an amazing sight. It'll stop you cold. That kind of a deal. Back now to New Mexico and Dr. Alan Hale. Dr. Hale, welcome back.
 
 [00:42:05] Alan Hale:  
 Thank you.
@@ -529,7 +529,7 @@ Thank you.
 Let me ask you this, because I'm just curious. When you began hearing all of the the news about the SLO, they called it Saturn-like object, the companion, spaceships following Hale-Bopp, blah blah blah. We could go on and on. How did you react?
 
 [00:42:29] Alan Hale:  
-The first indication I got of anything like this was the morning after the broadcast of your show, where this was discussed. There was a radio station in Cincinnati called me about eight o'clock that morning, and asked, " What do you think about this mysterious spacecraft that's following your comet?"
+The first indication I got of anything like this was the morning after the broadcast of your show, where this was discussed. There was a radio station in Cincinnati called me about eight o'clock that morning, and asked, "What do you think about this mysterious spacecraft that's following your comet?"
 
 [00:42:52] Art Bell:  
 Ah, and what did you say?
@@ -547,7 +547,7 @@ And I started getting phone calls and emails all day long from all over the plac
 Huh. I thought, well, I let me see what's going on here. So I was finally, through some of the local media folks around here, kind of pointing me where this was coming from. I got finally was able to look at Mr. Shramek's webpage, and that kind of pretty much told me everything I needed to know, except for the fact I hadn't seen the image itself.
 
 [00:43:30] Alan Hale:  
-And finally, I was able to track down a copy of that image, and I pretty much recognized immediately what it was. I could tell right away it was a bright star that was in the field. But to me, it's not enough just to say, " Well, it's a bright star," because I said so. I went and dug up some old photographs taken of that exact same part of the sky. Back in the early 1950s, there was an all-sky photographic survey conducted from Palomar Observatory in California. That over the past few years, that entire what's called the Palomar Sky Survey has been digitized and put on the World Wide Web. And I went ahead and got on the web, downloaded a Copy of that same part of the sky was able to match the stars in Mr. Shramek's image with the star field on the Palomar Sky Survey, and sure enough, there is a very bright star in the exact same position as his object.
+And finally, I was able to track down a copy of that image, and I pretty much recognized immediately what it was. I could tell right away it was a bright star that was in the field. But to me, it's not enough just to say, "Well, it's a bright star," because I said so. I went and dug up some old photographs taken of that exact same part of the sky. Back in the early 1950s, there was an all-sky photographic survey conducted from Palomar Observatory in California. That over the past few years, that entire what's called the Palomar Sky Survey has been digitized and put on the World Wide Web. And I went ahead and got on the web, downloaded a Copy of that same part of the sky was able to match the stars in Mr. Shramek's image with the star field on the Palomar Sky Survey, and sure enough, there is a very bright star in the exact same position as his object.
 
 [00:44:28] Art Bell:  
 How did how did he manage to get that Saturn-like appearance or what appeared to be rings when other stars in the same image didn't have them? Why would that have occurred?
@@ -700,7 +700,7 @@ Are we likely to get? I, you know, it's impossible to say. I suppose, but are we
 It's possible. Great comets tend to come about once every ten years or so, on the average. We had Comet West in 1976, which was a beautiful object in the morning sky, and then we didn't really have anything for 20 years, and then Comet Hyakutake came by a year ago. Although that was really more of an ordinary comet, which just happened to come very close to the Earth, and we were able to view the tail in such a way as to have a phenomenally long tail across the sky. But by my definition, that was certainly a great comet.
 
 [00:52:56] Art Bell:  
-Okay. Well, one of the things that I remember about that comet, and I do, I try to follow these things from a layman's point of view. I found it very interesting. They said, " Ooh, surprise, surprise! Hyakutake is emitting X rays." Why would a comet emit X rays?
+Okay. Well, one of the things that I remember about that comet, and I do, I try to follow these things from a layman's point of view. I found it very interesting. They said, "Ooh, surprise, surprise! Hyakutake is emitting X rays." Why would a comet emit X rays?
 
 [00:53:13] Alan Hale:  
 That is a good question. We really don't know for sure. That was kind of a that was a definite surprise, and we still, although now let me make a disclaimer here. I'm not exactly an expert on all the different emissions and everything which come from comets, although I do know a fair amount about it. My understanding is we still don't really have a mechanism yet for what is causing the X rays to be emitted, and for a while it's thought we might just be seeing reflections of the sun's X ray emission, which the sun does give off X rays.
@@ -1351,7 +1351,7 @@ At the bottom of the hour break here, you better check.
 I can do that right now while we're talking. So.
 
 [01:35:37] Art Bell:  
-All right. you know, you sort of stopped when you got toward the end there, and you said, " I wrote about what this comment means to me." So that sounds like an awfully good question. Phones, I'm coming to you in a second. Hold tight. The question is, Doctor. You know, on a personal level, what what does this mean to you?
+All right. you know, you sort of stopped when you got toward the end there, and you said, "I wrote about what this comment means to me." So that sounds like an awfully good question. Phones, I'm coming to you in a second. Hold tight. The question is, Doctor. You know, on a personal level, what what does this mean to you?
 
 [01:35:59] Alan Hale:  
 It's given me a chance to to actually make a career out of science. I guess if I could put it in a nutshell. I think we talked about this a little bit earlier. That I was one of those who was inspired by Apollo and so on to go pursue a career in science. And there were quite a few of us in our generation that were inspired to do just that. And so we went through all the the rigors of college and majoring in one of the sciences and going through graduate school. And let me tell you, graduate school is no picnic. It's a definitely a lot of work.
@@ -2461,7 +2461,7 @@ Yes,
 Things like that that he was trying not to say.
 
 [02:35:23] Art Bell:  
-Yeah, so that maybe in reversal he'll be saying, " See you on Tahiti."
+Yeah, so that maybe in reversal he'll be saying, "See you on Tahiti."
 
 [02:35:30] Caller 18:  
 Who knows?
@@ -3018,7 +3018,7 @@ HARP is a project in Alaska.
 Mm-hmm.
 
 [02:52:42] Art Bell:  
-Ah, to actually heat the ionosphere, our ionospheric layer, and actually burn a hole in it. There are a lot of people who don't much like the the idea and worry about the implications of HARP. We've done programs on it before, and I'll do yet another. Mm-hmm. so there are a lot of people worry about it. Other people say, " No, it's no big deal." Uh-huh. we have.
+Ah, to actually heat the ionosphere, our ionospheric layer, and actually burn a hole in it. There are a lot of people who don't much like the the idea and worry about the implications of HARP. We've done programs on it before, and I'll do yet another. Mm-hmm. so there are a lot of people worry about it. Other people say, "No, it's no big deal." Uh-huh. we have.
 
 [02:53:07] Caller 25 (Sam):  
 It is a big deal.
