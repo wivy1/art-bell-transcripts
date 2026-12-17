@@ -840,7 +840,7 @@ Because that's a good thing. Because eventually, it's only going to go to a cert
 Right.
 
 [00:58:25] Albert Taylor:  
-So, and if you can hang on past that, you'll realize that soon all of that will be gone, kind of like my friend saying there was a pop and then he felt fine. All of that will be gone, and then you will be in total control of a new body, or not a new body, really very old, but a new vehicle to be that you can move, actually move around your environment in.
+So, and if you can hang on past that, you'll realize that soon all of that will be gone, kind of like my friend saying there was a pop and then he felt fine. All of that will be gone, and then you will be in total control of a new body, or not a new body, really very old, but a new vehicle that you can move, actually move around your environment in.
 
 [00:58:48] Art Bell:  
 All right, we'll pick up there in a moment. I promised the international line I'd give them a good deal tonight. International line, you're on the air. Where are you calling from, please?
@@ -876,10 +876,10 @@ Hi. I had a question about what I think might have been an out-of-body experienc
 All right.
 
 [00:59:13] Caller 3 (Brenna):  
-I- well, it started out as a dream, and then a bunch of scary stuff happened as usual. And I felt myself doing a motion, kind of like where you're trying to swim out of deep water, like you know, with your arms. And all of a sudden, I could see myself on the bed, and I ooh, that scared me. And I looked down, and I realized that that's what it was. But there was some other people in the room, I thought, but there really wasn't.
+I- well, it started out as a dream, and then a bunch of scary stuff happened as usual. And I felt myself doing a motion, kind of like where you're trying to swim out of deep water, like you know, with your arms. And all of a sudden, I could see myself on the bed, and I... ooh, that scared me. And I looked down, and I realized that that's what it was. But there was some other people in the room, I thought, but there really wasn't.
 
 [00:59:40] Albert Taylor:  
-Non-physical people.
+Non-physical people?
 
 [00:59:42] Caller 3 (Brenna):  
 Yeah.
@@ -942,10 +942,10 @@ Yeah, a lot of very strange things happened in that apartment. That was before I
 Right.
 
 [01:01:27] Caller 3 (Brenna):  
-Very strange things, and so it kind of nice.
+Very strange things, and so it was kind of nice.
 
 [01:01:30] Albert Taylor:  
-Well, you seeing your body is the number one key right there. I mean, you can have a lot of out-of-body experiences, but some people don't see their bodies right away. You seeing it is definitely a big clue. And think about this. Think about the similarities to your experience to someone who has a near death experience. It's almost identical, except you haven't had a trauma. So that would mean some credibility or some understanding that maybe this is an out-of-body experience because it is very similar. And then it's happened more than once, and each time none of the times you've been injured or frightened, right?
+Well, you seeing your body is the number one key right there. I mean, you can have a lot of out-of-body experiences, but some people don't see their bodies right away. You seeing it is definitely a big clue. And think about this. Think about the similarities to your experience to someone who has a near death experience. It's almost identical, except you haven't had a trauma. So that would lend some credibility or some understanding that maybe this is an out-of-body experience because it is very similar. And then it's happened more than once, and each time none of the times you've been injured or frightened, right?
 
 [01:02:07] Caller 3 (Brenna):  
 Right.
@@ -954,10 +954,10 @@ Right.
 All of the times, were there people in the room or images?
 
 [01:02:11] Caller 3 (Brenna):  
-Yeah, there was this one just one woman, and she was very mean looking.
+Yeah, there was this one, just one woman, and she was very mean looking.
 
 [01:02:15] Albert Taylor:  
-Okay, and another thing, one thing, when you're in that state, is very easy to project onto an entity or a being your emotions and feelings. So if you're afraid, it is very easy for you to use a thought form and to project onto them something that is going to frighten you. It doesn't mean that they're she's really looking at you mean. It just means that you may be contaminating your experience because of some sort of fear or reluctance.
+Okay, and another thing, one thing, when you're in that state, it is very easy to project onto an entity or a being your emotions and feelings. So if you're afraid, it is very easy for you to use a thought form and to project onto them something that is going to frighten you. It doesn't mean that they're she's really looking at you mean. It just means that you may be contaminating your experience because of some sort of fear or reluctance.
 
 [01:02:41] Art Bell:  
 All right. Well, listen. Thank you very much. That's provoking to me, and it sends me over the edge. Now, now here we go. You maintain that when leaving your body, and we did cover sort of getting up out of your body, I guess, and short of having a full-length mirror above your bed, and there'll be questions about that. Seeing yourself is a key, right?
