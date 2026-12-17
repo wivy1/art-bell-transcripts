@@ -1595,10 +1595,10 @@ Good evening. Where are you?
 I am in Florida.
 
 [02:10:55] Art Bell:  
-Florida. Okay.
+Florida.
 
 [02:10:56] Caller 8:  
-Yes. Home of the weird weather and chemtrails.
+Okay. Yes. Home of the weird weather and chemtrails.
 
 [02:11:00] Art Bell:  
 Yeah. A lot of things these days. What's up, sir?
