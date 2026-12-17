@@ -266,7 +266,7 @@ Okay.
 I mean, there's already so much dire news about the South Pole. What are you going to add?
 
 [00:26:56] Stan Deyo:  
-Well, this on the website there on our website. If people go to it on the front page, there'll be a button on the left. It's green. It says Art Bell. You punch that, and you'll go to see the picture. We've got an animation I put up of two quadrants down there, just off the ice pack, in between New Zealand and South America, to show you that there are some very odd heating patterns coming and going down there, and they have been over the last 105 days. This animation covers 105 days. It goes pretty quick, but you click on the picture, and it animates and shows.
+Well, this on the website there on our website. If people go to it on the front page, there'll be a button on the left. It's green. It says Art Bell. You punch that, and you'll go to see the picture. We've got an animation I've put up of two quadrants down there, just off the ice pack, in between New Zealand and South America, to show you that there are some very odd heating patterns coming and going down there, and they have been over the last 105 days. This animation covers 105 days. It goes pretty quick, but you click on the picture, and it animates and shows.
 
 [00:27:31] Art Bell:  
 You know what? Somehow Keith has not caught your website yet, and I sort of expected him to. So give it to me slowly again. I'm going to type it in.
@@ -410,7 +410,7 @@ Okay, that has a picture of the whole Earth, and there's the bottom circle down 
 Yes, yes, I do.
 
 [00:33:28] Stan Deyo:  
-And that, that's the green and the brown, the heating, cooling, but the green one's the one that you want to kind of pay attention to in this particular image, and that one's only about the size of, or maybe 85 percent the size of Texas, but that's big. Being from Texas, I got to remind you of-
+And that, that's the green and the brown, the heating, cooling, but the green one's the one that you want to kind of pay attention to in this particular image, and that one's only about the size of, or maybe 85 percent the size of Texas, but that's big. Being from Texas, I've got to remind you of that.
 
 [00:33:45] Art Bell:  
 Well, I'm just trying to get an idea of the scale. In other words, Antarctica's a pretty big place.
@@ -422,7 +422,7 @@ Now, on this map we're looking at, you understand? Well, for the for your listen
 Yes.
 
 [00:34:22] Stan Deyo:  
-There's one more to the left. That those two squares are what we're showing in the animation, and then to the left of that is New Zealand, which sits on one of the most dangerous tectonic plate junctures in the world today, and in the last month we've been watching the earthquakes happen right there at Lake Taupo, where I had that dream vision about you know years ago down in New Zealand, and it is starting to have Richter fours and Richter fives within 10 to 20 kilometers of this huge huge crater volcano. When this thing goes, the sun will go out for three days around the planet. I mean, the Romans and the Chinese recorded the last time in 186 A.D., and this thing is starting to become active. And these red dots down around the pole seem to be connected to something on that on the eastern plate of all this.
+There's one more to the left of that. Those two squares are what we're showing in the animation, and then to the left of that is New Zealand, which sits on one of the most dangerous tectonic plate junctures in the world today, and in the last month we've been watching the earthquakes happen right there at Lake Taupo, where I had that dream vision about you know years ago down in New Zealand, and it is starting to have Richter fours and Richter fives within 10 to 20 kilometers of this huge huge crater volcano. When this thing goes, the sun will go out for three days around the planet. I mean, the Romans and the Chinese recorded the last time in 186 A.D., and this thing is starting to become active. And these red dots down around the pole seem to be connected to something on that on the eastern plate of all this.
 
 [00:35:05] Art Bell:  
 I was having a conversation with a ham operator the other night who was saying, "Oh, you know, this is such baloney. It doesn't matter if the Antarctic melts, because the weight is the weight, and if the Ross Ice Shelf goes into the water, it's not going to change anything because of the weight." And I thought, boy, are you out to lunch? The Ross Ice Shelf is above the water level now, so if it goes into the water, like taking ice cubes and putting it in a full glass of water, you're going to spill, right?
@@ -482,7 +482,7 @@ I know. I know. I tend to think that certainly a great deal of it will be, you k
 There was another recent very near hit, near miss for the Earth, and again, they didn't know about it until after it had passed.
 
 [00:39:07] Stan Deyo:  
-Well, you and I both know that that's not, you know, for lack of trying, but just because there's no reflection, there's no albedo.
+Well, you and I both know that that's not, you know, for lack of trying, but it's just because there's no reflection, there's no albedo.
 
 [00:39:13] Art Bell:  
 The ones that are coming straight at you, you don't see the ones coming straight at you.
@@ -590,7 +590,7 @@ Well, what's happening is the universe is expanding, so the rubber sheet is bein
 But if the universe is expanding from some apparent central point, but you're saying that's not true, right?
 
 [00:49:17] Paul J. Steinhardt:  
-I say it's not true. So there's no- What we see over here, if we went to a different part of the universe, we would see everything moving away from us, just as where we are here, we see everything moving away from us. One of the remarkable things about the universe is that it's uniform. That there's no special point in the universe. Everything is moving away from everything else at the present time.
+I say it's not true. So there's no difference. What we see over here, if we went to a different part of the universe, we would see everything moving away from us, just as where we are here, we see everything moving away from us. One of the remarkable things about the universe is that it's uniform. That there's no special point in the universe. Everything is moving away from everything else at the present time.
 
 [00:49:35] Art Bell:  
 So expansion is true.
@@ -1148,7 +1148,7 @@ Well, yeah. I mean, I think it was a major step backwards for this country in a 
 And why do you think we did that?
 
 [01:44:43] Paul J. Steinhardt:  
-I that's I think there are many reasons that contributed to it. You know, most of them being political. Some of them having to do with the Cold War having ended right about the time that that decision was made and are a lot of some of it having to do with the fact that it was in Texas, and you know, having to do with just internal U.S. politics. I think it was a- I personally think it was a hasty and overly political decision, and it put us in a position where we're seeing is what's happening today is that the leadership in this field has moved to Europe to a large degree. The U.S. has become a participant in a European program that is the next best bet after the SSC that was being built in Texas. So most of we've given up our leadership in that field, and that is going to have a profound effect on our leadership in fundamental physics over the coming decades. No doubt about it.
+I that's I think there are many reasons that contributed to it. You know, most of them being political. Some of them having to do with the Cold War having ended right about the time that that decision was made and are a lot of some of it having to do with the fact that it was in Texas, and you know, having to do with just internal U.S. politics. I think it was a- I personally think it was a hasty and overly political decision, and it put us in a position where we're seeing is what's happening today is that the leadership in this field has moved to Europe to a large degree. The U.S. has become a participant in a European program that is the next best bet after the SSC that was being built in Texas. So we can see we've given up our leadership in that field, and that is going to have a profound effect on our leadership in fundamental physics over the coming decades. No doubt about it.
 
 [01:45:54] Art Bell:  
 So a step backward for the U.S. here. So what we need to get good advances is either the threat of a gigantic war or a war itself. We seem to make the advances when we're threatened. Is that an unfair thing to say?
@@ -1472,7 +1472,7 @@ Art?
 Yes.
 
 [02:21:34] Caller 2:  
-Hi. Hi. Glad to have you on. Although George, I've had chance to talk with George about a week ago regarding Hans Bethe's Nobel Prize lecture in physics, but for Dr. Steinhardt, before the hour, he mentioned something. I wrote it down. I believe this is a quoted citation. Universe spreads out, and I think he used the word currently. So, in the current cycle, I think the quote is-is this correct, Professor Steinhardt-that the universe spreads out? And is this correct?
+Hi. Hi. Glad to have you on. Although George, I've had a chance to talk with George about a week ago regarding Hans Bethe's Nobel Prize lecture in physics, but for Dr. Steinhardt, before the hour, he mentioned something. I wrote it down. I believe this is a quoted citation. Universe spreads out, and I think he used the word currently. So, in the current cycle, I think the quote is-is this correct, Professor Steinhardt-that the universe spreads out? And is this correct?
 
 [02:22:05] Paul J. Steinhardt:  
 So far, yes.
