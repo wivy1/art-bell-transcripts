@@ -1879,10 +1879,16 @@ Yeah, the Ark we're going to have.
 Yeah. Our own intelligence is going to be our Ark to get us through the navigate through this time.
 
 [02:52:44] Art Bell:  
-John, once again, it has been a great pleasure having you on, and we shall together watch events unfold. Oh yes,
+John, once again, it has been a great pleasure having you on, and we shall together watch events unfold.
 
 [02:52:51] John Hogue:  
-I always enjoy being on your show. It's wonderful.
+Oh, yes. I always enjoy being on your show. It's wonderful.
 
 [02:52:53] Art Bell:  
-Good night, my friend. Good night. That's John Hogue, one of the world's greatest experts on Nostradamus. Tomorrow night in the first hour, Gordon Lightfoot. I'm Art Bell from the High Desert. Good night.
+Good night, my friend.
+
+[02:52:55] John Hogue:  
+Good night.
+
+[02:52:56] Art Bell:  
+That's John Hogue, one of the world's greatest experts on Nostradamus. Tomorrow night in the first hour, Gordon Lightfoot. I'm Art Bell from the High Desert. Good night.
