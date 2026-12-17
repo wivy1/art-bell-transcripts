@@ -275,7 +275,7 @@ Doctor Steven Greer from CSETI, and there you have it. A lot set up to occur thi
 All right, listen to me, everybody, listen very closely. We are going on the definitive Alaska cruise, and I mean the definitive Alaska cruise. There's lots of Alaskan cruises out there that are totally lightweight. We're going on the real one. It'll be the third week in August. It begins in Vancouver, British Columbia. There, we board a spectacular, brand new ship of the Princess Line, and I mean brand new, just commissioned, and we'll sail through the Inside Passage to Ketchikan, Juneau, historic Skagway, then right up to the base of the towering ice fields in Glacier Bay National Park, and in the majestic College Fiord. The cruise itself is great, but take it from me, because I know Alaska.
 
 [00:47:51] Art Bell:  
-All right, open lines coming up. I've got quite a bit of information that I'm going to sprinkle around. Here's one, for example, Comes from Gary in Las Vegas, listening to KXNT eight forty. Art, did you see the story on Channel Eight? That's our CBS affiliate in Las Vegas at six. George Knapp did a story about the strange humming noise in Pahrump. People in Pahrump can't find the source of the hum. Could it be from your radio station? No, it's not on the air yet. Or could it be something going on in Dreamland? Anyway, in case you haven't seen it, I thought you'd like to know. Well, no, I didn't see it. Yes, I certainly do know about the Pahrump hum. As I've said on this program before, I've got a very good friend lives across town, works at the test site, and he lives over on the the other side of town. I guess I better not say, but the other side of town. And he built a porch, and in doing so, he sunk some two by fours or bigger into the ground. And when he did, he got so much hum that he couldn't sleep at night. This is no joke. He ended up removing that porch because he could not sleep at night. So there you've got it. A little bit of an update on a sort of a weird thing going on out here where I am. Now, I got a fax tonight that you've got here. This is incredible. Maybe somebody out there can help out with this. All right, I'm writing to you to see if I can get some help from you or your vast listening audience. I live in rural Eastern Washington near the Manastash Ridge. That's M-A-N-A-S-T-A-S-H, Manastash Ridge. On our property, there is a hole. Like the previous owners and the owners before them, we have been throwing our trash into the hole. Apparently, the hole has been there as long as anybody can remember. At first, I thought it was an ancient well. Anyway, the hole is nine feet nine inches in diameter. There is a stone retaining wall around it, and we've put a steel door on top to keep anybody from falling into it. As I said earlier, people have been throwing their trash into the well. That's in quotes for decades. Furniture, household trash, dead cows, building debris-you name it. The thing is that I noticed that the hole never filled up, so I got curious, actually obsessed. I began trying to measure the depth of the hole, so I emptied three fishing reels of about fifteen hundred yards of monofilament, trying to determine the depth. Soon I was buying fishing line in bulk. So far I've sunk about eighty thousand feet of line into the hole without reaching bottom. My wife, that's eighty thousand feet, folks. My wife works at a local university with a geology department. We hope to get some professional scholarly help in determining the depth of the hole. As far as I can tell, there's nothing else particularly strange about the hole except for two other things. One, dogs refuse to get within about a hundred feet of it. Birds will not sit on the retaining wall or metal door. Another strange thing is there is no echo when you yell into it, none. Indeed, I've never heard anything hit bottom when tossed in. We once tossed in an old refrigerator and never heard it hit bottom. No crash, no splash, no crunch. I hope your listeners can help with possible explanations. I'm wondering if this, based on my measurements so far, is the deepest hole on earth. Signed Mel, and I've got his last name here. Thank you, Art Bell, and listeners. And I thought you would enjoy hearing about that. I sure did. Bruising the mainstream news a little bit, Kenneth Starr now says he's going to stay and finish. There were a bunch of people out there saying that Kenneth Starr had conducted two mock trials of the Clintons. That's now said to have been a rubbish story. Prosecutors are vowing to seek the death penalty in the case of Lawrence Singleton, now accused of killing a prostitute. and I guess the best you can say there is better late than never. Should have done that first time around. There should have never been a case of Lawrence Singleton involved in the justice system after the first time he should have been gone forever, and you and I both know it. Airline accidents rose last year. National Transportation Safety Board saying that passenger deaths and major accidents rose last year. 380 people dead. But you know that's from crashes, and they didn't say how many died from just getting sick on airplanes. I'm telling you, I'm going to do it. I'm going to find the right person. I'm going to do a program on that. I'm so angry about that I could scream. If I was any better, I would scream. Here's the facts. Lately, it seems I get sick a few days after beginning a trip, or a few days after returning. Art. If I get sick as a result of the outbound portion, the trip is seriously disrupted. In either case, I lose several days' productivity. The prevalence of non-refundable tickets has undoubtedly increased the number of infectious people on airliners. Considering how many people get sick from diseases they contract in poorly ventilated airliner cabins, I would suspect many more are killed by poor ventilation than are killed in airline crashes. Right on the money, my friend. Right on the money. You see, in the days when they used to allow smoking on aircraft, remember those days long ago? They had to bring in a lot of outside air in order to take care of the smoke problem. Now, once they stopped the smoking, they began more recirculating, and the germs go round and round. That's how I got sick. Question about it? You could count back the day the day I began to get sick from was just the right germination period from when I've been on the airliner going to coming back from Mexico. Our friends in Chicago are underwater nearly. The weather across the U.S. is utterly, absolutely bizarre. Buffalo, New York, yesterday, seventy degrees. Chicago with a couple of inches of rain, boom like that. The South with ugly, violent weather. It's changing. Former heavyweight boxing champ Riddick Bowe, in and out of the U.S. Marine Corps, injured in days, hours, really. And I think the Marine Corps is not necessarily for millionaires who are used to being. pampered and having whatever they want, I'm sure he got down to Paris Island and found out you don't get whatever you want when you're in basic training in the Marine Corps, and so he didn't last very long. That was generally predictable, wasn't it? Well, I've got a lot more because it has been adding up. There has been another response from the person who calls himself Priest. We're going to get that up on the web page. Few informed as it comes along. So, open lines Friday night, Saturday morning. Anything you cats want to talk about is fair game. I do. I'm trying to be fair now to Major Ed Dames. I have got a definitive result on the Philip Taylor Kramer case, and I'm really trying to get hold of Kathy Kramer. So Kathy, if you're out there, call me. Somehow I lost Kathy's number, and I've got to talk to Kathy before I make public what Ed Dames has reported. At any rate, he will be going on the air with us March 6, and we'll get it resolved between now and then. Hopefully, long before. All right, to the Limes, west of the Rockies. You're on the air. Hi.
+All right, open lines coming up. I've got quite a bit of information that I'm going to sprinkle around. Here's one, for example. This comes from Gary in Las Vegas, listening to KXNT 840. "Art, did you see the story on Channel 8?" That's our CBS affiliate in Las Vegas at 6. "George Knapp did a story about the strange humming noise in Pahrump. People in Pahrump can't find the source of the hum. Could it be from your radio station?" No, it's not on the air yet. "Or could it be something going on in Dreamland? Anyway, in case you haven't seen it, I thought you'd like to know." Well, no, I didn't see it. Yes, I certainly do know about the Pahrump hum. As I've said on this program before, I've got a very good friend lives across town, works at the test site, and he lives over on the other side of town. I guess I better not say, but the other side of town. And he built a porch, and in doing so, he sunk some 2x4s or bigger into the ground. And when he did, he got so much hum that he couldn't sleep at night. This is no joke. He ended up removing that porch because he could not sleep at night. So there you've got it. A little bit of an update on a sort of a weird thing going on out here where I am. Now, I got a fax tonight that you've got to hear. This is incredible. Maybe somebody out there can help out with this. "Dear Art, I'm writing to you to see if I can get some help from you or your vast listening audience. I live in rural Eastern Washington near the Manastash Ridge." That's M-A-N-A-S-T-A-S-H, Manastash Ridge. "On our property, there is a hole. Like the previous owners and the owners before them, we have been throwing our trash into the hole. Apparently, the hole has been there as long as anybody can remember. At first, I thought it was an ancient well. Anyway, the hole is 9 feet 9 inches in diameter. There is a stone retaining wall around it, and we've put a steel door on top to keep anybody from falling into it. As I said earlier, people have been throwing their trash into the 'well,' that's in quotes, for decades. Furniture, household trash, dead cows, building debris-you name it. The thing is that I noticed that the hole never filled up, so I got curious, actually obsessed. I began trying to measure the depth of the hole, so I emptied three fishing reels of about 1,500 yards of monofilament, trying to determine the depth. Soon I was buying fishing line in bulk. So far I've sunk about 80,000 feet of line into the hole without reaching bottom. My wife-" That's 80,000 feet, folks. "My wife works at a local university with a geology department. We hope to get some professional scholarly help in determining the depth of the hole. As far as I can tell, there's nothing else particularly strange about the hole except for two other things. One, dogs refuse to get within about 100 feet of it. Birds will not sit on the retaining wall or metal door. Another strange thing is there is no echo when you yell into it, none. Indeed, I've never heard anything hit bottom when tossed in. We once tossed in an old refrigerator and never heard it hit bottom. No crash, no splash, no crunch. I hope your listeners can help with possible explanations. I'm wondering if this, based on my measurements so far, is the deepest hole on earth." Signed, Mel, and I've got his last name here. "Thank you, Art Bell, and listeners." And I thought you would enjoy hearing about that. I sure did. Perusing the mainstream news a little bit, Kenneth Starr now says he's going to stay and finish. There were a bunch of people out there saying that Kenneth Starr had conducted two mock trials of the Clintons. That's now said to have been a rubbish story. Prosecutors are vowing to seek the death penalty in the case of Lawrence Singleton, now accused of killing a prostitute. and I guess the best you can say there is better late than never. Should have done that first time around. There should have never been a case of Lawrence Singleton involved in the justice system after the first time he should have been gone forever, and you and I both know it. Airline accidents rose last year. National Transportation Safety Board saying that passenger deaths and major accidents rose last year. 380 people dead. But you know that's from crashes, and they didn't say how many died from just getting sick on airplanes. I'm telling you, I'm going to do it. I'm going to find the right person. I'm going to do a program on that. I'm so angry about that I could scream. If I was any better, I would scream. Here's the facts. Lately, it seems I get sick a few days after beginning a trip, or a few days after returning. Art. If I get sick as a result of the outbound portion, the trip is seriously disrupted. In either case, I lose several days' productivity. The prevalence of non-refundable tickets has undoubtedly increased the number of infectious people on airliners. Considering how many people get sick from diseases they contract in poorly ventilated airliner cabins, I would suspect many more are killed by poor ventilation than are killed in airline crashes. Right on the money, my friend. Right on the money. You see, in the days when they used to allow smoking on aircraft, remember those days long ago? They had to bring in a lot of outside air in order to take care of the smoke problem. Now, once they stopped the smoking, they began more recirculating, and the germs go round and round. That's how I got sick. Question about it? You could count back the day the day I began to get sick from was just the right germination period from when I've been on the airliner going to coming back from Mexico. Our friends in Chicago are underwater nearly. The weather across the U.S. is utterly, absolutely bizarre. Buffalo, New York, yesterday, seventy degrees. Chicago with a couple of inches of rain, boom like that. The South with ugly, violent weather. It's changing. Former heavyweight boxing champ Riddick Bowe, in and out of the U.S. Marine Corps. Measured in days, hours, really. And I think the Marine Corps is not necessarily for millionaires who are used to being pampered and having whatever they want, I'm sure he got down to Parris Island and found out you don't get whatever you want when you're in basic training in the Marine Corps, and so he didn't last very long. That was generally predictable, wasn't it? Well, I've got a lot more because it has been adding up. There has been another response from the person who calls himself Priest. We're going to get that up on the web page and keep you informed as it comes along. So, open lines Friday night, Saturday morning. Anything you cats want to talk about is fair game. I do. I'm trying to be fair now to Major Ed Dames. I have got a definitive result on the Philip Taylor Kramer case, and I'm really trying to get hold of Kathy Kramer. So Kathy, if you're out there, call me. Somehow I lost Kathy's number, and I've got to talk to Kathy before I make public what Ed Dames has reported. At any rate, he will be going on the air with us March 6, and we'll get it resolved between now and then. Hopefully, long before. All right, to the lines. West of the Rockies, you're on the air. Hi.
 
 [00:57:40] Caller 4:  
 Hi, Mr. Bell. How are you?
@@ -1013,28 +1013,28 @@ But if the guy has credentials and he did work for NSA and this and that, it war
 Well, he did work for the government remote viewing program. He did.
 
 [01:23:47] Caller 13:  
-No, I understand, but I'm not saying I, I as a citizen, you know, I listen to you. I don't know what if that's true or not, but I believe it to be true. You know what I'm saying? I, I don't doubt it. But
+No, I understand, but I'm not saying I, as a citizen, you know, I listen to you. I don't know what if that's true or not, but I believe it to be true. You know what I'm saying? I don't doubt it. But-
 
 [01:23:58] Art Bell:  
 So obviously, I mean, they're not going to send any sort of enforcement folks over there, based on what you said, right?
 
 [01:24:04] Caller 13:  
-No, but I I was going to contact the people at Shea itself.
+No, but I was going to contact the people at Shea itself.
 
 [01:24:08] Art Bell:  
-Well, look, why not just do as I said and and go to Curtis and he and his gang of green hats or whatever they are will go over there and.
+Well, look, why not just do as I said and go to Curtis and he and his gang of green hats or whatever they are will go over there and-
 
 [01:24:15] Caller 13:  
 Well, I think he would have a more hostile view than the detective that answers the phone. But anyhow, it's nice to speak with you. I work in midnights and you really make my night go by. So I thank you much for taking the call. And I'm shocked that I'm speaking to you. Really, it's a pleasure.
 
 [01:24:33] Art Bell:  
-Well, I'm glad you called. Thank you, New York City, WABC. I've got those jingles, you know. That that was sort of a lifelong dream of mine to get WABC's old jingle package. I grew up with that. I grew up with that. Cousin Brucie, WABC, boy, I grew up with that. And no matter where I moved around the northeast part of the country, the WABC was always there, always there because they've got a signal that's everywhere in the northeast and beyond. All right, this is Coast to Coast AM doing not much of anything, and we'll be right back to do some more of it.
+Well, I'm glad you called. Thank you, New York City, WABC. I've got those jingles, you know. That was sort of a lifelong dream of mine to get WABC's old jingle package. I grew up with that. I grew up with that. Cousin Brucie, WABC, boy, I grew up with that. And no matter where I moved around the northeast part of the country, the WABC was always there, always there because they've got a signal that's everywhere in the northeast and beyond. All right, this is Coast to Coast AM doing not much of anything, and we'll be right back to do some more of it.
 
 [01:26:44] Art Bell:  
 How long does it take for a piece of a lip to grow back? People writing me saying, "Put acetone on it. Put acetone on." It's an open wound. Putting acetone on it now. Besides, what was there is gone, along with part of my lip, I told you it's in the ashtray, sitting right there, looking as that lady said, quite gross. When it rains, it pours.
 
 [01:29:36] Art Bell:  
-Well, I believe as a talk show host, I now probably had it all happen to me. This is the perhaps one of the largest atrocities that I've ever committed upon myself yet. Hey, Art, if like the man in Eastern Washington, I had a deep hole in my backyard, I'm afraid curiosity'd get the better of me, and here's what I'd do: after building a platform to work from, I'd mount a good telescope like the one you have. Thank you. Then, with a good quality mirror, I would reflect sunlight down the hole to see exactly what was there using the telescope. Well, that's not a bad idea, but I mean he's got eighty thousand feet of monofilament down there so far, and I'm not sure reflected light would would do the job. Maybe a maybe a laser. I don't know. Hey Art, do you think JC was behind this lip job? No, it was me. It's my own stupidity. Wasn't JC? That's Nathan in Bristol, Tennessee. I'm sure he might have wished it on me. Picking this off for the rest of the weekend. East of the Rockies, you're on the air. Hello.
+Well, I believe as a talk show host, I now probably had it all happen to me. This is the perhaps one of the largest atrocities that I've ever committed upon myself yet. "Hey, Art, if like the man in Eastern Washington, I had a deep hole in my backyard, I'm afraid curiosity'd get the better of me, and here's what I'd do: after building a platform to work from, I'd mount a good telescope like the one you have." Thank you. "Then, with a good quality mirror, I would reflect sunlight down the hole to see exactly what was there using the telescope." Well, that's not a bad idea, but I mean he's got 80,000 feet of monofilament down there so far, and I'm not sure reflected light would do the job. Maybe a laser. I don't know. "Hey, Art, do you think J.C. was behind this lip job?" No, it was me. It's my own stupidity. It wasn't J.C. That's Nathan in Bristol, Tennessee. I'm sure he might have wished it on me. Well, I'm going to be picking this off for the rest of the weekend. East of the Rockies, you're on the air. Hello.
 
 [01:30:56] Caller 14:  
 Yeah, let me turn that off.
@@ -1049,7 +1049,7 @@ Art.
 Yes.
 
 [01:30:59] Caller 14:  
-First things first. When you play that Yeti yell.
+First things first. When you play that Yeti yell-
 
 [01:31:01] Art Bell:  
 Yes.
@@ -1061,10 +1061,10 @@ My three cats just went nuts.
 Oh, I know. They don't like it.
 
 [01:31:05] Caller 14:  
-Number two, JC, keep up the good work. These guys, I I think they're so comical. I receive so much entertainment from them. I grew up with Jim and Tammy Bakker.
+Number two, J.C., keep up the good work. These guys, I think they're so comical. I receive so much entertainment from them. I grew up with Jim and Tammy Bakker.
 
 [01:31:16] Art Bell:  
-Oh, you did.
+Oh, you did?
 
 [01:31:17] Caller 14:  
 Oh yeah, it's just hilarious.
@@ -1085,22 +1085,22 @@ Well, for that matter, my family too. It was just comical.
 Yeah, it was.
 
 [01:31:29] Caller 14:  
-Tammy was also a Calvinist?
+And then again, I'm also a Calvinist.
 
 [01:31:32] Art Bell:  
-Tammy was a lot of fun too. Was a Calvinist?
+Tammy was a lot of fun too. What's a Calvinist?
 
 [01:31:35] Caller 14:  
-John Calvin,
+John Calvin?
 
 [01:31:36] Art Bell:  
-Yeah,
+Yeah.
 
 [01:31:36] Caller 14:  
 In the Great Reformation, back with Martin Luther.
 
 [01:31:39] Art Bell:  
-Oh yes,
+Oh, yes.
 
 [01:31:40] Caller 14:  
 I was reared in that type of church. Number three, with your guest, I too have seen things up in the sky that I have no knowledge of what they are, but yeah, somewhat mysterious. What bothers me is he would not name those people that are willing to go public.
@@ -1108,13 +1108,13 @@ I was reared in that type of church. Number three, with your guest, I too have s
 [01:31:56] Art Bell:  
 Well, he is willing to do that at the appropriate time.
 
-Yeah, but to do that ahead of time would put them in danger. And he, he, yeah, because he wants them all to come out at once.
+Yeah, but to do that ahead of time would put them in danger. And he, yeah, because he wants them all to come out at once.
 
 [01:32:08] Art Bell:  
 He's going to do that this spring. Weren't you listening?
 
 [01:32:09] Caller 14:  
-Oh yeah, I was listening, and that's what bothers me. There's so many outlet. I guess it's the onslaught that I find troublesome. So many people at one time.
+Oh yeah, I was listening, and that's what bothers me. There's so many outlets. I guess it's the onslaught that I find troublesome. So many people at one time.
 
 [01:32:23] Art Bell:  
 Well, I think though he's right. Thank you for the call. Safety in numbers. I think Doctor Greer is exactly right. Safety in numbers. I would not expect him to name people willy nilly tonight in the interview. I think that would be very irresponsible. If you listen carefully to what his objective was, it is to get a lot of people of great character who are vetted, who can go before congressional sources under sworn conditions, and give testimony and break this whole thing open. No, I think he's on exactly the right track. Exactly the right track. Wildcard line, you're on the air. Hi.
@@ -1150,7 +1150,7 @@ Is that?
 Nobody would kiss me right now. Lips do grow back, right?
 
 [01:33:28] Caller 15:  
-Excuse me.
+Excuse me?
 
 [01:33:28] Art Bell:  
 I said lips grow back, right?
@@ -1159,31 +1159,31 @@ I said lips grow back, right?
 Yes, hopefully. Yeah. Yes, sir. I really enjoy your program. I just got the BayGen radio.
 
 [01:33:38] Art Bell:  
-Oh, you got the BayGen. Yeah,
+Oh, you got the BayGen? Yeah.
 
 [01:33:40] Caller 15:  
 Fantastic.
 
 [01:33:41] Art Bell:  
-Tell everybody, is it or is it not absolutely
+Tell everybody, is it or is it not absolutely amazing?
 
 [01:33:45] Caller 15:  
-It is great. I'll tell you, I've got a couple of other shortwave radios in that price range, but they can't hold a candle to this art.
+It is great. I'll tell you, I've got a couple of other shortwave radios in that price range, but they can't hold a candle to this, Art.
 
 [01:33:54] Art Bell:  
-I know it is the most amazing radio,
+I know. It is the most amazing radio.
 
 [01:33:58] Caller 15:  
-And I I also have the well, of course, the crank. It takes about I get about thirty minutes, and also I have the solar power pack.
+And I also have the- Well, of course, the crank. It takes about- I get about 30 minutes, and also I have the solar power pack.
 
 [01:34:08] Art Bell:  
-They do sell it. You don't need it, but it's kind of neat. I mean, you can, you know, have you tried it yet? You can put that solar pack under under a light bulb.
+They do sell it. You don't need it, but it's kind of neat. I mean, you can, you know, have you tried it yet? You can put that solar pack under a light bulb.
 
 [01:34:17] Caller 15:  
 Yeah, right now I'm charging it up. I about an hour from now, I'm still going to listen to your show, and I'll email you as to how it is.
 
 [01:34:28] Art Bell:  
-Yeah, but what I was telling everybody is, you can actually run that radio directly off no more light than comes from like a hundred watt bulb. It's amazing. All right, sir, I appreciate the call. Thank you. If you want to get one of the BayGen radios before they're gone, it's 1-800-522-8863. West of the Rockies, you're on the air. Hi.
+Yeah, but what I was telling everybody is, you can actually run that radio directly off no more light than comes from like a 100-watt bulb. It's amazing. All right, sir, I appreciate the call. Thank you. If you want to get one of the BayGen radios before they're gone, it's 1-800-522-8863. West of the Rockies, you're on the air. Hi.
 
 [01:34:53] Caller 16:  
 Oh, Art.
@@ -1192,13 +1192,13 @@ Oh, Art.
 Yes.
 
 [01:34:55] Caller 16:  
-When you had Whitley Strieber on, he said that the asteroid crossed the Earth's path about two hundred and seventy thousand miles.
+When you had Whitley Strieber on, he said that the asteroid crossed the Earth's path about 270,000 miles.
 
 [01:35:03] Art Bell:  
 That's right.
 
 [01:35:04] Caller 16:  
-Well, in Strange Universe, they had a they showed a guy in California took a picture of a asteroid going through the atmosphere, and it was only about 80 miles high.
+Well, in Strange Universe, they had a- they showed a guy in California took a picture of a asteroid going through the atmosphere, and it was only about 80 miles high.
 
 [01:35:16] Art Bell:  
 That's right. It's also on Dark Skies.
@@ -1216,13 +1216,13 @@ Yeah, that just glanced off the atmosphere.
 That's right.
 
 [01:35:29] Caller 16:  
-Yeah, and Isaiah 24:20 it talks about a the Earth wobbling when one of these things hit. That the Earth will wobble like a drunkard.
+Yeah, and Isaiah 24:20 it talks about a- the Earth wobbling when one of these things hit. That the Earth will wobble like a drunkard.
 
 [01:35:38] Art Bell:  
 What would happen if the Earth actually began to wobble?
 
 [01:35:41] Caller 16:  
-I don't know, but
+I don't know, but-
 
 [01:35:42] Art Bell:  
 Whatever, it wouldn't be good.
@@ -1231,7 +1231,7 @@ Whatever, it wouldn't be good.
 That's right.
 
 [01:35:44] Art Bell:  
-Sure of that. I wonder if we'd all sort of start to jerk around. Ah,
+I'm pretty sure of that. I wonder if we'd all sort of start to jerk around. Ah.
 
 [01:35:49] Caller 16:  
 I don't know what's going to happen with that.
@@ -1264,7 +1264,7 @@ Los Angeles.
 That's a good place to be. What's on your mind?
 
 [01:37:38] Caller 17:  
-Well, art.
+Well, Art.
 
 [01:37:40] Art Bell:  
 Yes.
@@ -1279,13 +1279,13 @@ Yes.
 One, I wondered, with Steven Greer, what makes him think that anybody will listen when they treated Richard Hoagland the way they did? When he had his press conference, the press wouldn't show up and stuff.
 
 [01:37:58] Art Bell:  
-Yeah, I. You know, it's not a reason not to try, though. And he's going to gather together some very heavy-duty people, government and private sector. And they're going to tell what they know.
+Yeah, I- You know, it's not a reason not to try, though. And he's going to gather together some very heavy-duty people, government and private sector. And they're going to tell what they know.
 
 [01:38:12] Caller 17:  
-Yeah. Yeah. Okay. I
+Yeah. Yeah. Okay.
 
 [01:38:13] Art Bell:  
-Mean, it's worth a try.
+I mean, it's worth a try.
 
 [01:38:14] Caller 17:  
 Yeah, it is. The other thing is, I faxed you about Ed Dames.
@@ -1294,10 +1294,10 @@ Yeah, it is. The other thing is, I faxed you about Ed Dames.
 Yes.
 
 [01:38:20] Caller 17:  
-Appearing the other day at MUFON. Mm-hmm. And I went to that, and he was very evasive in answering questions about ETs and stuff, which I thought was interesting. And he said there was no such branch as MJ-12. Well,
+Appearing the other day at MUFON. Mm-hmm. And I went to that, and he was very evasive in answering questions about ETs and stuff, which I thought was interesting. And he said there was no such branch as MJ-12.
 
 [01:38:41] Art Bell:  
-Doctor Greer said yes, there is, but it's not called MJ12. And as he points out, what you know, what's in a name? MJ12, magic, whatever it is. It is the idea of what it is, not not what it's called. Who cares what it's called? If there is a group that possesses this information, in effect, government within a government. I'm not saying there is, as is what Dr. Greer said. Then its name is not particularly important. Its existence certainly is. Speaking of Ed Dames, you should see what I've got here from the Electronic Telegraph. Headline: Japan milk fears as Australian anthrax spreads. Australia's worst anthrax outbreak for a century spread to sheep yesterday, as authorities tried to reassure milk and beef customers in Asia, that they were not in the middle of a in quotes mad cow type of crisis. The deputy prime minister told Asian trading partners there was no threat to human health, as a large vaccination program was stepped up to cover 32,000 cattle and sheep in Victoria. So far, more than 130 cattle, and at least one sheep have died since the outbreak was reported January 26. Wow. Milk. Remember what Ed Ames had to say about milk. West of the Rockies, you're on the air. Hi.
+Well, Doctor Greer said yes, there is, but it's not called MJ-12. And as he points out, what you know, what's in a name? MJ-12, magic, whatever it is. It is the idea of what it is, not what it's called. Who cares what it's called? If there is a group that possesses this information, in effect, government within a government. I'm not saying there is, as is what Dr. Greer said. Then its name is not particularly important. Its existence certainly is. Speaking of Ed Dames, you should see what I've got here from the Electronic Telegraph. Headline: Japan milk fears as Australian anthrax spreads. Australia's worst anthrax outbreak for a century spread to sheep yesterday, as authorities tried to reassure milk and beef customers in Asia, that they were not in the middle of a in quotes mad cow type of crisis. The deputy prime minister told Asian trading partners there was no threat to human health, as a large vaccination program was stepped up to cover 32,000 cattle and sheep in Victoria. So far, more than 130 cattle, and at least one sheep have died since the outbreak was reported January 26. Wow. Milk. Remember what Ed Ames had to say about milk. West of the Rockies, you're on the air. Hi.
 
 [01:40:29] Caller 18 (Ed):  
 Good morning, Art. This is Ed in San Diego.
@@ -1312,7 +1312,7 @@ Your infamous board op at KFMB.
 Yes, sir.
 
 [01:40:34] Caller 18 (Ed):  
-Are they nicknaming me Bellboy now?
+You know, they nickname me Bellboy now.
 
 [01:40:36] Art Bell:  
 Really?
@@ -1321,13 +1321,13 @@ Really?
 Yes. So my boss calls me.
 
 [01:40:39] Art Bell:  
-Calls you Bellboy? Uh huh.
+Calls you Bellboy?
 
 [01:40:41] Caller 18 (Ed):  
-Because I'm like your biggest fan down here, as far as like station personnel.
+Uh huh. Because I'm like your biggest fan down here, as far as like station personnel.
 
 [01:40:45] Art Bell:  
-Well, that's that's then that's an honor.
+Well, that's- Then that's an honor.
 
 [01:40:48] Caller 18 (Ed):  
 Yeah, I thought so.
@@ -1348,7 +1348,7 @@ What?
 I've got glue all over my nose too.
 
 [01:41:00] Caller 18 (Ed):  
-Oh Art! Art, quick! I was talking to your your board op at CBC. Acetone stuff like nail polish remover is really good for debasing that stuff.
+Oh Art! Art, quick! I was talking to your board op at CBC. Acetone stuff like nail polish remover is really good for debasing that stuff.
 
 [01:41:10] Art Bell:  
 Oh man, it's all over my nose. I didn't even notice that before. I was so worried about my lip. Oh, I really wiped myself out. I'm sorry. Anyway, go ahead.
@@ -1374,11 +1374,8 @@ It is. Yeah, it is. It's all over. Yeah.
 [01:41:41] Caller 18 (Ed):  
 What a mess.
 
-[01:41:42] Art Bell:  
-Well,
-
 [01:41:42] Caller 18 (Ed):  
-I hope your cats were keeping you company when you were sick. I know they're good. You know.
+Well, I hope your cats were keeping you company when you were sick. I know they're good.
 
 [01:41:46] Art Bell:  
 You know what? They know when you're sick.
@@ -1387,7 +1384,7 @@ You know what? They know when you're sick.
 They certainly do.
 
 [01:41:49] Art Bell:  
-And and they come to you and they try and comfort you in their own little cat way.
+And they come to you and they try and comfort you in their own little cat way.
 
 [01:41:53] Caller 18 (Ed):  
 They certainly do.
@@ -1396,7 +1393,7 @@ They certainly do.
 Yep.
 
 [01:41:55] Caller 18 (Ed):  
-They can be wonderful wonderful companions when you're when you're ill.
+They can be wonderful, wonderful companions when you're ill.
 
 [01:41:58] Art Bell:  
 Cats are very sensitive that way.
@@ -1426,7 +1423,7 @@ I'd like to tell you about a little dream that I had a couple years ago. It was 
 Like you were a king.
 
 [01:43:08] Caller 19 (Lou):  
-Yeah, you just say whatever you want. You know, your wish your wish was their their greatest desire.
+Yeah, you just say whatever you want. You know, your wish was their greatest desire.
 
 [01:43:14] Art Bell:  
 Right. Got you. Yes.
@@ -1456,10 +1453,7 @@ Well, well, this gas started to come out, right?
 Yeah.
 
 [01:44:34] Caller 19 (Lou):  
-And I said, wait a minute, I don't want to be here, right? And and I I went knocked on the door, you know, before the just as the gas started to come out. Hey, let me out! Let
-
-[01:44:45] Caller 19 (Lou):  
-Me out! Let me out! And the person, the person opened up the door, right?
+And I said, "Wait a minute, I don't want to be here," right? And I went and knocked on the door, you know, before the- just as the gas started to come out. "Hey, let me out! Let me out! Let me out!" And the person opened up the door, right?
 
 [01:44:48] Art Bell:  
 Oh, really?
@@ -1479,7 +1473,7 @@ Hey Art, how are you doing?
 If you've been listening, why do you even ask? I've got a cold. I'm all congested. I glued my lip together. My nose is glued. I've got glue on my hands. Otherwise, it's a great day, sir.
 
 [01:45:46] Caller 20:  
-Well, I was just gonna say I missed you the last couple days. I'm working nights, and I
+Well, I was just gonna say I missed you the last couple days. I'm working nights, and I-
 
 [01:45:52] Art Bell:  
 Because I've been sick.
@@ -1497,7 +1491,7 @@ I'm gonna say.
 Oh, I gotta go try to find that press release. Somebody issued a press release saying I'm dead. Now, is that the pits or what?
 
 [01:46:06] Caller 20:  
-Oh, for real. An actual press release.
+Oh, for real? An actual press release?
 
 [01:46:08] Art Bell:  
 Yeah.
@@ -1509,10 +1503,13 @@ Holy cow!
 I know.
 
 [01:46:11] Caller 20:  
-Anyway, I was I was just gonna comment. I was listening to your speaker tonight, and or your speaker, Doctor Steven Greer.
+Anyway, I was just gonna comment. I was listening to your speaker tonight, and- or your speaker-
+
+[01:46:17] Art Bell:  
+Doctor Steven Greer.
 
 [01:46:19] Caller 20:  
-Right, and I really enjoyed that, and this goes along with a lot of the stuff you know you get in the obscure press about hearing all sorts of facts regarding Project Blue Book and the cover up of that.
+Right, and I really enjoyed that, and this goes along with a lot of the stuff you know you get in the obscure press about hearing all sorts of facts regarding Project Blue Book and the cover-up of that.
 
 [01:46:35] Art Bell:  
 Listen, can you hold on through the break?
@@ -1545,16 +1542,16 @@ Your.
 I'm a paramedic by trade.
 
 [01:51:28] Art Bell:  
-This is a big opportunity for you. Then, do you have any questions?
+This is a big opportunity for you then. Do you have any questions?
 
 [01:51:31] Caller 20:  
-Well, what I was going to talking before the break, there, I've been interested in this stuff ever since I was a kid. I grew up in Southern Illinois, and you probably remember the stories of the Missouri Monster.
+Well, what I was going to talk about before the break, there, I've been interested in this stuff ever since I was a kid. I grew up in Southern Illinois, and you probably remember the stories of the Missouri Monster.
 
 [01:51:44] Art Bell:  
 Oh sure.
 
 [01:51:45] Caller 20:  
-And that tied in with UFOs and and their sightings. I remember. I mean, every day my mom and I would turn on the the local radio station to hear what happened the night before. Dogs being carried off in the mouth of these monsters.
+And that tied in with UFOs and their sightings. I remember. I mean, every day my mom and I would turn on the local radio station to hear what happened the night before. Dogs being carried off in the mouths of these monsters.
 
 [01:51:59] Art Bell:  
 Yep.
@@ -1563,7 +1560,7 @@ Yep.
 But anyway, I don't know how I'm going to tie that in, other than I would just like to see some sort of resolution to all this now, and it sounds like it's not too far in the coming.
 
 [01:52:12] Art Bell:  
-Well, I certainly agree with that. I certainly agree with that, and I appreciate your call, sir. Thank you. First time caller line, you're on the air. Hello.
+Well, I certainly agree with that. I certainly agree with that, and I appreciate your call, sir. Thank you. First-time caller line, you're on the air. Hello.
 
 [01:52:23] Caller 21 (Dave):  
 Hi, Art. This is Dave calling from the East Bay area in California.
@@ -1587,7 +1584,7 @@ Oh, you thought it was funny?
 Yeah.
 
 [01:52:50] Art Bell:  
-Well, wait a minute. So, you know, maybe it's. Or maybe at a distance it's funny, but it wasn't so funny here.
+Well, wait a minute. So, you know, maybe it's funny. Well, maybe at a distance it's funny, but it wasn't so funny here.
 
 [01:52:56] Caller 21 (Dave):  
 I understand. I understand, but it was quite humorous to me.
@@ -1605,7 +1602,7 @@ Huh.
 Now, when she finds out I'm listening to your radio program, she smacks me. Now I'm injured.
 
 [01:53:12] Art Bell:  
-Oh. Well, I hope she. I hope she hit you hard.
+Oh. Well, I hope she hit you hard.
 
 [01:53:15] Art Bell:  
 Where'd you get it? Where'd she smack you?
@@ -1629,13 +1626,13 @@ Yeah, I will.
 All right.
 
 [01:53:27] Caller 21 (Dave):  
-80k is a quick calculation. A friend that called from Washington about the hole.
+In any case, a quick calculation. Our friend that called from Washington about the hole.
 
 [01:53:32] Art Bell:  
 Oh yeah.
 
 [01:53:33] Caller 21 (Dave):  
-That's that's over 15 miles deep.
+That's over 15 miles deep.
 
 [01:53:35] Art Bell:  
 You got it.
@@ -1650,7 +1647,7 @@ Well, I don't know if I can believe it or not. It's a very intriguing letter. Th
 Certainly is. I think it requires further investigation.
 
 [01:53:46] Art Bell:  
-I absolutely agree with you. Look, I I'll tell you something. I've got the guy's phone number here.
+I absolutely agree with you. Look, I'll tell you something. I've got the guy's phone number here.
 
 [01:53:54] Caller 21 (Dave):  
 Don't get it.
@@ -1659,13 +1656,13 @@ Don't get it.
 Yep. So.
 
 [01:53:56] Caller 21 (Dave):  
-Yeah, well that that needs a call back for sure.
+Yeah, well, that needs a callback for sure.
 
 [01:53:59] Art Bell:  
 I agree with you.
 
 [01:54:00] Caller 21 (Dave):  
-Listen. Another thing here too. You know, I never really stopped to think that all these meteorites and asteroids and and space junk and satellites that reenter the atmosphere that spark up our sky.
+Listen. Another thing here too. You know, I never really stopped to think that all these meteorites and asteroids and space junk and satellites that reenter the atmosphere that spark up our sky.
 
 [01:54:11] Art Bell:  
 Yeah.
@@ -1674,28 +1671,28 @@ Yeah.
 I never stopped to think that these are alien space vehicles that we're shooting out of the sky. The new high tech weapons.
 
 [01:54:18] Art Bell:  
-It's entirely possible. As a matter of fact, that's what Doctor Greer said. Yeah, this is really an intriguing letter. I would like to talk to Mel. Mel, if you're out there, how about giving me a call, Mel? Huh? I I don't think I want to call Mel at this time in the morning. But I, you know, obviously I'll follow up on this. So, Mel, if you're out there, would you call me? Let me see What line would be good for Mel to call in on? How about, how about my first time caller line? Would everybody else be willing to hold up and see if Mel can get through? Mel is the guy with the hole in the ground. This is a remarkable, remarkable story. Sounds possible. So Mel, if you're out there, call me at the following number now. Area code seven o two seven two seven one two two two seven o two seven two seven one two two two. Everybody else, hold off. I want to talk to Mel, the guy with the hole. And I, I think I'm going to reread that letter to you. It is absolutely remarkable. Mel only at that number. In case he's awake. I bet he is. Dear Art, I'm writing to you to see if I can get some help from you or your vast listening audience. I live in rural Eastern Washington, near the Manastash Ridge, wherever that is. M A N A S T A S H, Manistash Ridge. On our property, there is a hole. Like the previous owners and the owners before them, we've been throwing our trash in the hole. Apparently, the hole has been there as long as anybody can remember. At first, I thought it was an ancient well. Anyway, the hole is nine feet, nine inches in diameter. That's pretty good size hole. There is a stone retaining wall around it, and we put a steel door on top to keep anybody from falling into it. As I said earlier, people have been throwing their trash into the in quotes well for decades. Furniture, household trash, dead cows, building debris, you name it. The thing is that I noticed the hole never filled up. So I got curious, actually obsessed. I began trying to measure the depth of the hole. I emptied three fishing reels of about fifteen hundred yards of monofilament line, trying to determine the depth. Soon, I was buying fishing line in bulk. So far, I have sunk about eighty thousand feet of line into the hole without reaching bottom. My wife works at a local university with a geology department.
+It's entirely possible. As a matter of fact, that's what Doctor Greer said. Yeah, this is really an intriguing letter. I would like to talk to Mel. Mel, if you're out there, how about giving me a call, Mel? Huh? I don't think I want to call Mel at this time in the morning. But I, you know, obviously I'll follow up on this. So, Mel, if you're out there, would you call me? Let me see. What line would be good for Mel to call in on? How about my first-time caller line? Would everybody else be willing to hold up and see if Mel can get through? Mel is the guy with the hole in the ground. This is a remarkable, remarkable story. Sounds possible. So Mel, if you're out there, call me at the following number now. Area code 702-727-1222, 702-727-1222. Everybody else, hold off. I want to talk to Mel, the guy with the hole. And I think I'm going to reread that letter to you. It is absolutely remarkable. Mel only at that number. In case he's awake. I bet he is. "Dear Art, I'm writing to you to see if I can get some help from you or your vast listening audience. I live in rural Eastern Washington, near the Manastash Ridge," wherever that is. M-A-N-A-S-T-A-S-H, Manastash Ridge. "On our property, there is a hole. Like the previous owners and the owners before them, we've been throwing our trash in the hole. Apparently, the hole has been there as long as anybody can remember. At first, I thought it was an ancient well. Anyway, the hole is 9 feet, 9 inches in diameter." That's a pretty good size hole. "There is a stone retaining wall around it, and we put a steel door on top to keep anybody from falling into it. As I said earlier, people have been throwing their trash into the, in quotes, 'well' for decades. Furniture, household trash, dead cows, building debris, you name it. The thing is that I noticed the hole never filled up. So I got curious, actually obsessed. I began trying to measure the depth of the hole. I emptied three fishing reels of about 1,500 yards of monofilament line, trying to determine the depth. Soon, I was buying fishing line in bulk. So far, I have sunk about 80,000 feet of line into the hole without reaching bottom. My wife works at a local university with a geology department."
 
 [01:57:20] Art Bell:  
-We hope to get some professional scholarly help in determining the depth of the hole. As far as I can tell, there is nothing else particularly strange about the hole except for the except for two other things. One, dogs refuse to get within a hundred feet of the hole. Birds will not sit on the retaining wall or metal door. Another very strange thing is there is no echo when you yell into the hole. Indeed, I've never heard anything hit bottom when tossed in. We once tossed an old refrigerator in, and never heard it hit bottom. No crash, no splash, no crunch. I hope your listeners might be able to help with possible explanations. I'm wondering if this, based on my measurements so far, is the deepest hole on Earth. Thanks, Art Bell, listeners. Signed, Mel, and I won't give his last name. First time caller line, you're on the air.
+"We hope to get some professional scholarly help in determining the depth of the hole. As far as I can tell, there is nothing else particularly strange about the hole except for two other things. One, dogs refuse to get within 100 feet of the hole. Birds will not sit on the retaining wall or metal door. Another very strange thing is there is no echo when you yell into the hole. Indeed, I've never heard anything hit bottom when tossed in. We once tossed an old refrigerator in, and never heard it hit bottom. No crash, no splash, no crunch. I hope your listeners might be able to help with possible explanations. I'm wondering if this, based on my measurements so far, is the deepest hole on Earth. Thanks, Art Bell, and listeners." Signed, Mel, and I won't give his last name. First-time caller line, you're on the air.
 
 [01:58:21] Caller 22:  
 Art, I have to apologize.
 
 [01:58:23] Art Bell:  
-Art, you're not Mel.
+Art, you're not Mel?
 
 [01:58:24] Caller 22:  
 I am Mel.
 
 [01:58:25] Art Bell:  
-You, you are Mel.
+You are Mel?
 
 [01:58:26] Caller 22:  
-I put that thing on on on the news group, Art Fan, Art Bell.
+I put that thing on the newsgroup, alt.fan.art-bell.
 
 [01:58:33] Art Bell:  
-You did? All right, if you're if you're really Mel, there's a way you can prove it.
+You did? All right, if you're really Mel, there's a way you can prove it.
 
 [01:58:35] Caller 22:  
 How's that?
@@ -1722,25 +1719,28 @@ I am.
 Goodbye. See, you're not Mel. Didn't think I had a way to test you, did I? Twit, you're probably the kind of guy who wrote my death notice. Idiot. Wildcard line, you're on the air. Hello.
 
 [01:59:00] Caller 23:  
-Hi,
-
-[01:59:01] Caller 23:  
-Art.
+Hi, Art.
 
 [01:59:01] Art Bell:  
 Hello.
 
 [01:59:02] Caller 23:  
-I can't believe on the first caller that talked about Dr. Greer.
+I can't believe I was the first caller that talked about Dr. Greer.
 
 [01:59:06] Art Bell:  
 You're not.
 
 [01:59:07] Caller 23:  
-Well, that's true. But the thing that I can't understand is, according to his protocol, if two ambulances pulled up at his emergency room bay at the same time, and in one was Mother Teresa and she was in the advanced stages of pneumonia, the other one was a child molester who had confessed his sins to a fellow inmate and a crack addict. Right.
+Well, that's true. But the thing that I can't understand is, according to his protocol, if two ambulances pulled up at his emergency room bay at the same time, and in one was Mother Teresa and she was in the advanced stages of pneumonia, the other one was a child molester who had confessed his sins to a fellow inmate.
+
+[01:59:28] Art Bell:  
+And a crack addict.
+
+[01:59:30] Caller 23:  
+Right.
 
 [01:59:31] Art Bell:  
-Let's add that and a crack addict.
+Let's add that. And a crack addict.
 
 [01:59:33] Caller 23:  
 Make it as bad as you want, but he was stabbed.
@@ -1749,16 +1749,16 @@ Make it as bad as you want, but he was stabbed.
 Yeah.
 
 [01:59:37] Caller 23:  
-They would treat him first. So, with all the stuff that he presented tonight, and he
+They would treat him first. So, with all the stuff that he presented tonight, and he-
 
 [01:59:46] Art Bell:  
 He laid out some pretty heavy stuff.
 
 [01:59:48] Caller 23:  
-Well, yes, he did, and he's going after the heart of the beast. Yep. Then, what is What is their protocol? Why are they interested in us? Is it about quickening? Is it about they want to save us? Is it about?
+Well, yes, he did, and he's going after the heart of the beast. Yep. Then what is their protocol? Why are they interested in us? Is it about the quickening? Is it about they want to save us? Is it about-
 
 [02:00:07] Art Bell:  
-My guess is yes that it is related to what we're headed for if nothing changes. That that's just my guess. I this look this quickening business is real. It is and finally I have laid it down. Now I'm going to say this again. I've written a book called The Quickening. Please do not call my publisher. You can't get it yet. So please don't call my publisher. They're being besieged up there right now. Just wait. I'll let you know when it's out. But I feel so strongly about this that this book just tore out of me, and it's going to be available soon. I will let you know. All right, I'll let you know. And it documents carefully what the quickening is. And so, is it related to what's coming as a result of that? Yes, I believe probably so. I do believe that. First time caller line, you're on the air. Hello.
+My guess is yes that it is related to what we're headed for if nothing changes. That's just my guess. I- This- Look, this quickening business is real. It is and finally I have laid it down. Now I'm going to say this again. I've written a book called The Quickening. Please do not call my publisher. You can't get it yet. So please don't call my publisher. They're being besieged up there right now. Just wait. I'll let you know when it's out. But I feel so strongly about this that this book just tore out of me, and it's going to be available soon. I will let you know. All right, I'll let you know. And it documents carefully what the quickening is. And so, is it related to what's coming as a result of that? Yes, I believe probably so. I do believe that. First-time caller line, you're on the air. Hello.
 
 [02:01:28] Caller 24 (Marilyn):  
 Hello.
@@ -1767,10 +1767,10 @@ Hello.
 Yes, you're obviously not Mel, are you?
 
 [02:01:32] Caller 24 (Marilyn):  
-No, no, I am not. I am Marilyn, and good evening, Art. I am calling you to let you know about Egyptian magic with the.
+No, no, I am not. I am Marilyn, and good evening, Art. I am calling you to let you know about Egyptian magic with the-
 
 [02:01:41] Art Bell:  
-Well, listen, I appreciate the call, but you're going to have to call on another line. This is the Mel line. I want to talk to Mel, the guy with the hole in the ground. So call me on another line. This is the Mel line. The Mel only Mel call. Area code seven o two, seven two seven, one two two two. Until I say otherwise, it's the Mel line. It's the guy with the hole in the ground. That wasn't Mel either. West of the Rockies, you're on the air.
+Well, listen, I appreciate the call, but you're going to have to call on another line. This is the Mel line. I want to talk to Mel, the guy with the hole in the ground. So call me on another line. This is the Mel line. The Mel- Only Mel call. Area code 702-727-1222. Until I say otherwise, it's the Mel line. It's the guy with the hole in the ground. That wasn't Mel either. West of the Rockies, you're on the air.
 
 [02:02:11] Caller 25 (Joe):  
 Hi.
