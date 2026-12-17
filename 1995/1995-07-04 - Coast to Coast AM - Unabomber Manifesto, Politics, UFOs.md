@@ -1918,16 +1918,10 @@ There have been some reports of balloons being sent up with candles, sort of as 
 You know, you know what I always thought would be cool if you wanted to hoax it. You get a - you get a big balloon. You can buy them; they're industrial balloons, and you fill it up, and below it you hang a battery operated strobe light.
 
 [03:08:40] Caller 27:  
-Oh,
+Oh, I would do it.
 
 [03:08:41] Art Bell:  
-I
-
-[03:08:41] Caller 27:  
-Would do
-
-[03:08:41] Art Bell:  
-It. You want to freak people out? Now there, there is an idea.
+You want to freak people out? Now there, there is an idea.
 
 [03:08:45] Caller 27:  
 I would do it.
