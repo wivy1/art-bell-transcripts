@@ -55,7 +55,7 @@ Well, yeah, but maybe a much more profound state than we know of in our present 
 [00:25:41] Art Bell:  
 Oh, listen! I studied Buddhism. I studied Nichiren Shoshu Buddhism, and in that you chant Nam Myoho Renge Kyo, Nam Myoho Renge Kyo, Nam Myoho Renge Kyo. Right.
 
-[00:25:53] Unknown Speaker 1:  
+[00:25:53] Art Bell:  
 I know,
 
 [00:25:53] John Chambers:  
@@ -1346,7 +1346,7 @@ Oh my god!
 [01:45:27] Caller 12 (Gilbert):  
 Yeah, but I never had a bad wreck. You know, that never got hurt, and even raced up until I was thirty three in four wheelers and stuff.
 
-[01:45:33] Unknown Speaker 2:  
+[01:45:33] Unknown Speaker 1:  
 And
 
 [01:45:34] Art Bell:  
@@ -1770,7 +1770,7 @@ Oh, jeez.
 [02:06:15] Caller 16 (Debra):  
 They're not coming. You know, and it went on for fifteen, twenty minutes. And we are looking at like over the top of the building, trying to see if they might be drifting down over that way.
 
-[02:06:25] Unknown Speaker 3:  
+[02:06:25] Unknown Speaker 2:  
 Yeah.
 
 [02:06:26] Caller 16 (Debra):  
