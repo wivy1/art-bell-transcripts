@@ -1135,7 +1135,7 @@ In Los Angeles, that that same I have monthly weekend workshops, on on the remot
 Okay,
 
 [01:35:25] Edward A. Dames:  
-And the same number will get you information on both those things, Mindazzle and and the workshops, and that's one eight hundred, four four one, eight five four seven.
+And the same number will get you information on both those things, Mindazzle and and the workshops, and that's 1-800-441-8547.
 
 [01:35:35] Art Bell:  
 Eight five four seven. That that number is good when.
@@ -1150,7 +1150,7 @@ Even even now.
 Even now.
 
 [01:35:43] Art Bell:  
-One eight hundred four four one, eight five four seven. Is that correct?
+1-800-441-8547. Is that correct?
 
 [01:35:50] Edward A. Dames:  
 That's correct. Or you can simply go to remoteviewing dot la and take it from there.
@@ -1807,10 +1807,10 @@ Well, we didn't say preamp.
 You thank you. Don't say preamp. Let's one more. I don't know why I should, but I'll give you a plug for Mindazzle again. After this, what's the number for Mindazzle again, please?
 
 [02:22:22] Edward A. Dames:  
-For both the weekend workshops in the City of Angels and the and the information about the workshops and to order a Mindazzle kit, It's one eight hundred four four one eight five four seven. That's toll free in the U.S. and Canada.
+For both the weekend workshops in the City of Angels and the and the information about the workshops and to order a Mindazzle kit, It's 1-800-441-8547. That's toll free in the U.S. and Canada.
 
 [02:22:40] Art Bell:  
-Okay, one eight hundred four four one eight five four seven.
+Okay, 1-800-441-8547.
 
 [02:22:44] Edward A. Dames:  
 Or any other information you need about what we do, except for stopping clocks, is at or speeding them up. Remoteviewing. La. A lot of people ask, you know, what are you doing in LA? I'm asked to teach all over the world, but I don't want to travel that much. I pick Los Angeles because some of the most creative minds, some of them are warped, but the most creative minds I have ever run into, you know, on the planet are in LA.
