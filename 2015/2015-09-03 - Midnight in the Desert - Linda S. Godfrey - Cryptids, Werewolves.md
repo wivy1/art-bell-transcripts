@@ -1135,7 +1135,7 @@ I don't know what your question is.
 [01:56:05] Linda S. Godfrey:  
 Yeah, I think it was more of a statement.
 
-[01:56:07] Unknown Speaker 3:  
+[01:56:07] Caller 8 (Matthew):  
 I didn't ask a question.
 
 [01:56:10] Art Bell:  
@@ -1177,7 +1177,7 @@ Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake, 
 [01:58:53] Art Bell:  
 And that's Asia. All right, Linda, welcome back. I want to remind everybody I have found Madman Marcum. He'll be here tomorrow night. Linda, it's great to have you back, and boy, we've been through a lot tonight. A lot of really good calls. I'm very
 
-[01:59:12] Unknown Speaker 4:  
+[01:59:12] Unknown Speaker 3:  
 Great.
 
 [01:59:12] Art Bell:  
@@ -1399,10 +1399,10 @@ That's right.
 [02:11:53] Caller 12 (AR):  
 I've considered the thought that possibly they're intelligent enough that they don't leave bodies behind to be found. They either bury them
 
-[02:12:00] Unknown Speaker 5:  
+[02:12:00] Unknown Speaker 4:  
 Before,
 
-[02:12:01] Unknown Speaker 6:  
+[02:12:01] Unknown Speaker 5:  
 Yeah,
 
 [02:12:02] Unknown Speaker 2:  
@@ -1417,10 +1417,10 @@ Well, I've heard that suggested before, and there's another thing too concerning
 [02:13:22] Caller 12 (AR):  
 I was going to say, from what I saw, it was purely physical. But this thing was definitely physical, but it was as solid as the bear
 
-[02:13:30] Unknown Speaker 5:  
+[02:13:30] Unknown Speaker 4:  
 On set. Right, right. They and that. I was to say
 
-[02:13:34] Unknown Speaker 5:  
+[02:13:34] Unknown Speaker 4:  
 In it. Right.
 
 [02:13:37] Caller 12 (AR):  
