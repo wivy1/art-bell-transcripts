@@ -685,7 +685,7 @@ And this one, the the one we were testing that night was actually a nice little.
 [00:56:32] Art Bell:  
 Mosamara.
 
-[00:56:32] Unknown Speaker 2:  
+[00:56:32] Art Bell:  
 Yeah.
 
 [00:56:33] Brendan Cook:  
@@ -739,10 +739,10 @@ Oh, by an old woman yet, huh? All right, here we go.
 [00:59:57] Jenny (recording):  
 Can we go [unclear: look for that grave]?
 
-[00:59:59] Unknown Speaker 3 (recording):  
+[00:59:59] Unknown Speaker 2 (recording):  
 Yeah.
 
-[01:00:02] Unknown Speaker 4 (recording):  
+[01:00:02] Unknown Speaker 3 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:00:07] Art Bell:  
@@ -751,10 +751,10 @@ Oh God, that does sound like a decrepit old voice. I'm doing these twice. They'r
 [01:00:18] Jenny (recording):  
 Can we go [unclear: look for that grave]?
 
-[01:00:20] Unknown Speaker 3 (recording):  
+[01:00:20] Unknown Speaker 2 (recording):  
 Yeah.
 
-[01:00:22] Unknown Speaker 4 (recording):  
+[01:00:22] Unknown Speaker 3 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:00:27] Art Bell:  
@@ -826,7 +826,7 @@ Oh, that's interesting. Side note: referring to a mosquito that flew into an ear
 [01:02:44] Jenny (recording):  
 Says, "Let me live in there. It's warm in there."
 
-[01:02:47] Unknown Speaker 5 (recording):  
+[01:02:47] Unknown Speaker 4 (recording):  
 This is my life. This is my life. This is my life.
 
 [01:02:54] Art Bell:  
@@ -835,7 +835,7 @@ Oh, without question, "End of my life" is what I'm hearing. Oh, that's weird. Le
 [01:03:01] Jenny (recording):  
 Let me live in there. It's warm in there.
 
-[01:03:03] Unknown Speaker 5 (recording):  
+[01:03:03] Unknown Speaker 4 (recording):  
 This is my life. This is my life. This is my life.
 
 [01:03:10] Art Bell:  
@@ -892,7 +892,7 @@ Did you just pull down the blanket?
 [01:05:36] Barbara McBeath (recording):  
 No,
 
-[01:05:36] Unknown Speaker 6 (recording):  
+[01:05:36] Unknown Speaker 5 (recording):  
 I did.
 
 [01:05:39] Jenny (recording):  
@@ -901,7 +901,7 @@ Did you feel like a tug?
 [01:05:40] Barbara McBeath (recording):  
 No.
 
-[01:05:45] Unknown Speaker 6 (recording):  
+[01:05:45] Unknown Speaker 5 (recording):  
 I did. I did.
 
 [01:05:56] Art Bell:  
@@ -913,7 +913,7 @@ Did you just pull down the blanket?
 [01:06:07] Barbara McBeath (recording):  
 No.
 
-[01:06:08] Unknown Speaker 6 (recording):  
+[01:06:08] Unknown Speaker 5 (recording):  
 I did.
 
 [01:06:09] Jenny (recording):  
@@ -922,7 +922,7 @@ Did you feel like a tug?
 [01:06:13] Barbara McBeath (recording):  
 No.
 
-[01:06:15] Unknown Speaker 6 (recording):  
+[01:06:15] Unknown Speaker 5 (recording):  
 I did. I did.
 
 [01:06:20] Art Bell:  
@@ -994,16 +994,16 @@ Okay, here it comes.
 [01:09:16] Jenny (recording):  
 Do you see light?
 
-[01:09:21] Unknown Speaker 3 (recording):  
+[01:09:21] Unknown Speaker 2 (recording):  
 Yeah. Yeah.
 
-[01:09:27] Unknown Speaker 7 (recording):  
+[01:09:27] Unknown Speaker 6 (recording):  
 Yeah. Yeah. Yeah. Wow. Yeah. Yeah.
 
-[01:09:30] Unknown Speaker 3 (recording):  
+[01:09:30] Unknown Speaker 2 (recording):  
 Yeah.
 
-[01:09:31] Unknown Speaker 8 (recording):  
+[01:09:31] Unknown Speaker 7 (recording):  
 Yeah. Wow. Yeah. Yeah. Yeah. Yeah.
 
 [01:09:32] Brendan Cook (recording):  
@@ -1096,7 +1096,7 @@ Yes, it does.
 [01:13:22] Art Bell:  
 And I don't know. I don't know if that's my idea of the way it ought to be. Of course, who am I? It is. I guess it's going to be whatever it's going to be, and I'm not going to have a thing to say about it. Or maybe, maybe I will. Maybe everybody gets what they think they're going to get over on the other side.
 
-[01:13:42] Unknown Speaker 9:  
+[01:13:42] Unknown Speaker 8:  
 I don't know.
 
 [01:13:43] Barbara McBeath:  
@@ -1306,13 +1306,13 @@ And these voices, these two, these two voices-the no and the yes-they sound like
 [01:26:53] Art Bell:  
 Really? Maybe it's a debate. All right, hold on. Let's let's see if we hear it. No, and then yes.
 
-[01:26:59] Unknown Speaker 10 (recording):  
+[01:26:59] Unknown Speaker 9 (recording):  
 No. Yeah. If I give anyone any responsibility. No. Yeah. No. Yeah.
 
 [01:27:10] Art Bell:  
 Kind of sounds like a domestic squabble or something. Listen one more time.
 
-[01:27:15] Unknown Speaker 10 (recording):  
+[01:27:15] Unknown Speaker 9 (recording):  
 No. Yeah. If I give anyone any responsibility. No. Yeah. No. Yeah.
 
 [01:27:22] Art Bell:  
@@ -1375,13 +1375,13 @@ Oh, one step in the light. Let's see.
 [01:30:40] Brendan Cook (recording):  
 If anyone's here, I ask you to speak to me. I'm willing to listen to anything you have to say.
 
-[01:30:48] Unknown Speaker 11 (recording):  
+[01:30:48] Unknown Speaker 10 (recording):  
 Okay. Stay alive.
 
 [01:30:51] Brendan Cook (recording):  
 Just got really cold. I don't know if that's because of you guys or not.
 
-[01:30:58] Unknown Speaker 11 (recording):  
+[01:30:58] Unknown Speaker 10 (recording):  
 Okay. Stay alive.
 
 [01:31:05] Art Bell:  
@@ -1390,13 +1390,13 @@ Oh man, is that freaky? That is so freaky. One more time.
 [01:31:10] Brendan Cook (recording):  
 If anyone's here, I asked you to speak to me. I'm willing to listen to anything you have to say.
 
-[01:31:16] Unknown Speaker 11 (recording):  
+[01:31:16] Unknown Speaker 10 (recording):  
 Okay. Stay alive.
 
 [01:31:21] Brendan Cook (recording):  
 Just got really cold. I don't know if that's because of you guys or not.
 
-[01:31:29] Unknown Speaker 11 (recording):  
+[01:31:29] Unknown Speaker 10 (recording):  
 Okay. Stay
 
 [01:31:34] Art Bell:  
@@ -1456,7 +1456,7 @@ Yes. Yeah. That that definitely sounds like Hazel to me.
 [01:34:24] Roger (recording):  
 Can you give us a name?
 
-[01:34:29] Unknown Speaker 12 (recording):  
+[01:34:29] Unknown Speaker 11 (recording):  
 Yes.
 
 [01:34:34] Art Bell:  
@@ -1897,7 +1897,7 @@ KOMO, yes, sir. 1000, Seattle.
 [01:56:34] Caller 10 (Greg):  
 Oh yeah, the big bad boy. So, two questions. One, does this ever freak you out while you're out there?
 
-[01:56:43] Unknown Speaker 13:  
+[01:56:43] Unknown Speaker 12:  
 Yeah.
 
 [01:56:43] Caller 10 (Greg):  
@@ -2089,7 +2089,7 @@ The reason it's just so clear and loud. Okay. But then again, that goes back to 
 [02:02:43] Art Bell:  
 Yeah. Let's all listen again, number sixteen. And actually, number sixteen, they think, and I thought too, was very clear, and I thought it said out by the south side. Listen.
 
-[02:02:53] Unknown Speaker 14 (recording):  
+[02:02:53] Unknown Speaker 13 (recording):  
 Out by the south side. Out by the south side. Out by the south side.
 
 [02:02:59] Art Bell:  
