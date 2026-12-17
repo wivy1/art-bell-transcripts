@@ -22,7 +22,7 @@ And here it comes.
 Thanks for inviting me back.
 
 [00:05:04] Art Bell:  
-You bet. Always fun. Great to have you. Now tell me some of your early experience with T.D.A. Lingo, if you would.
+You bet. That was fun. Great to have you. Now tell me some of your early experience with T.D.A. Lingo, if you would.
 
 [00:05:13] Neil Slade:  
 He was probably one of the most interesting people I will ever get to know. I first saw T.D. Lingo on our local public television station, and someone had made a documentary film about his life and his work.
@@ -52,10 +52,10 @@ And what was the form or the nature of the research that he pursued privately?
 Well, what's very interesting about this, he didn't directly go into research because he didn't have the money to do it. You know, to set up a lab.
 
 [00:07:42] Art Bell:  
-That's the problem. When you leave the universities, the money dries-
+That's the problem. When you leave the universities, the money dries up.
 
 [00:07:46] Neil Slade:  
-Money dries up. So he thought, well, what can I do? And he thought about it. Well, let's see. I can tell a good story, and I know three chords on the guitar. So what he did is he became folk singer in Denver, and he started playing around all the nightclubs and nightspots in Denver. And he got a radio show on KFML here, and he built up a reputation. And he somehow managed to get himself on Groucho Marx's You Bet Your Life television show.
+Money dries up. So he thought, well, what can I do? And he thought about it. Well, let's see. I can tell a good story, and I know three chords on the guitar. So what he did is he became a folk singer in Denver, and he started playing around all the nightclubs and nightspots in Denver. And he got a radio show on KFML here, and he built up a reputation. And he somehow managed to get himself on Groucho Marx's You Bet Your Life television show.
 
 [00:08:19] Art Bell:  
 No kidding.
@@ -79,7 +79,7 @@ They didn't know this in New York or Hollywood, right? But anyway, so they broug
 Uh huh.
 
 [00:09:39] Neil Slade:  
-And he had people like Burl Ives and Woody Guthrie on him. You can still, once in a while, you can run into these old tapes of this program, and he did this for a summer, and they paid him like $2,000 an hour to do this show.
+And he had people like Burl Ives and Woody Guthrie on. And you can still, once in a while, you can run into these old tapes of this program, and he did this for a summer, and they paid him like $2,000 an hour to do this show.
 
 [00:09:53] Art Bell:  
 An hour?
@@ -91,7 +91,7 @@ He did. In back in nine- This is back in 1956.
 So now he's beginning to accumulate some money.
 
 [00:09:59] Neil Slade:  
-Now he's getting some money. Now, in the very last show, he still got his research lab in the back of his mind during all of this. He looks into the camera and he says to the millions of viewers watching, "If anybody out there has a mountain to sell, call me." Right. And so somebody from back again in Colorado called him, and they had 350 acres of wilderness located at about 10,000 feet, about 40 miles west of Denver. So Lingo took his two grocery sacks full of money that he made from NBC, and he gave one to the IRS.
+Now he's getting some money. Now, in the very last show, he still got his research lab in the back of his mind during all of this. He looks into the camera and he says to the million viewers watching, "If anybody out there has a mountain to sell, call me." Right. And so somebody from back again in Colorado called him, and they had 350 acres of wilderness located at about 10,000 feet, about 40 miles west of Denver. So Lingo took his two grocery sacks full of money that he made from NBC, and he gave one to the IRS.
 
 [00:10:33] Art Bell:  
 Ah, of course.
@@ -712,7 +712,7 @@ People can find that on the web, and I'll have a link on my website. By the way,
 Well, I doubt they're falling asleep yet. I mean, we haven't told them about the one-hour orgasm that's coming up. But go right ahead. Yes.
 
 [00:47:05] Neil Slade:  
-Okay. If you want some more information or books, just call 1-888-331-7589, and you get all your ordering information on that. You can order by mail or credit card or whatever you want to do. And of course, they can go to the website, which they can get through yours. I'll give that number again: 888-331-7589.
+Okay. If you want some more information or books, just call 1-888-331-7589, and you'll get all your ordering information on that. You can order by mail or credit card or whatever you want to do. And of course, they can go to the website, which they can get through yours. I'll give that number again: 888-331-7589.
 
 [00:47:28] Art Bell:  
 What do they get there?
@@ -1474,7 +1474,7 @@ Yes,
 That's in control of it.
 
 [01:20:52] Art Bell:  
-Yes. Well, most gamblers are not at all in control, of course, and they just gamble. They don't pay any. They're way past those kinds of feelings, but you- there is a knowing.
+Yes. Well, most gamblers are not at all in control, of course, and they just gamble. They don't pay any attention. They're way past those kinds of feelings, but you- there is a knowing.
 
 [01:21:04] Neil Slade:  
 Yes.
@@ -2407,7 +2407,7 @@ Yeah.
 They have been unable to avoid the operators of these machines being affected themselves. Now, interestingly, the HAARP Project in Alaska is operated remotely. It has the capability to be operated remotely, which means they don't have to be in the immediate vicinity of the machine they're operating. And I'll leave that to the audience to decide why that might be. Wildcard line, you're on the air with Neil Slade. Hi.
 
 [02:09:37] Caller 10 (Charles):  
-Good morning, Art. Charles from Grand Tower, Illinois.
+Good morning, Art. This is Charles from Grand Tower, Illinois.
 
 [02:09:40] Art Bell:  
 Yes, sir.
