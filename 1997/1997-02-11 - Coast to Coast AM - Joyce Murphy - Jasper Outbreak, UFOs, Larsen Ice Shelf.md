@@ -3116,7 +3116,7 @@ Ah, that everybody tells me that, Bob.
 I suppose so. All right, I want to talk about that. Is it Antarctic or Arctic ice shelf?
 
 [02:36:05] Art Bell:  
-The Antarctic,
+The Antarctic.
 
 [02:36:06] Caller 36 (Bob):  
 Antarctic.
@@ -3125,19 +3125,19 @@ Antarctic.
 Yes, sir.
 
 [02:36:07] Caller 36 (Bob):  
-Well, first thing I wanted to say was that four thousand four hundred square miles is really not really very big. The big island out here is four thousand square miles. So, in terms of a nice,
+Well, first thing I wanted to say was that 4,400 square miles is really not really very big. The big island out here is 4,000 square miles. So, in terms of a nice,
 
 [02:36:22] Art Bell:  
 That's pretty big, my friend.
 
 [02:36:23] Caller 36 (Bob):  
-Well, in terms of the whole Pacific Ocean, the amount of ice and fresh water, I don't think it's really that big. But what I wanted to to mention was that a year ago, at least, I read in Discover magazine.
+Well, in terms of the whole Pacific Ocean, the amount of ice and fresh water, I don't think it's really that big. But what I wanted to mention was that a year ago, at least, I read in *Discover* magazine.
 
 [02:36:38] Art Bell:  
 Yes.
 
 [02:36:39] Caller 36 (Bob):  
-About evidence that had been collected down there by scientists that the entire ice shelf-not the shelf, but the entire cap, the western and eastern caps-had shown evidence of having slid into the ocean on two or three occasions in the past. And we're talking now, like the, I believe the the western ice shelf is bigger than the United States, the whole continent of the United States.
+About evidence that had been collected down there by scientists that the entire ice shelf-not the shelf, but the entire cap, the western and eastern caps-had shown evidence of having slid into the ocean on two or three occasions in the past. And we're talking now, like the, I believe the western ice shelf is bigger than the United States, the whole continent of the United States.
 
 [02:37:10] Art Bell:  
 Yeah. Well, the Larsen shelf, should it break up completely, which is what they're saying is going to occur, would be a precursor, possibly, to the rest of it.
@@ -3149,19 +3149,19 @@ Oh, definitely.
 Going. And I mean, this is quite serious, and nobody's talking about what it is going to mean.
 
 [02:37:27] Caller 36 (Bob):  
-Well, from what I read in this article, if the eastern ice shelf, if I have it right, the smaller one, was to slide into the ocean, and that was the one that the article was mainly about. At the end of the article, there was kind of a an epilogue, or or that said that they had recently discovered the same evidence of the of the western, the bigger Arctic Antarctic layer, ice layer, right,
+Well, from what I read in this article, if the eastern ice shelf, if I have it right, the smaller one, was to slide into the ocean, and that was the one that the article was mainly about. At the end of the article, there was kind of a an epilogue, or that said that they had recently discovered the same evidence of the western, the bigger Arctic Antarctic layer, ice layer, right,
 
 [02:37:54] Art Bell:  
 Right, right.
 
 [02:37:55] Caller 36 (Bob):  
-But it said if the smaller one had slid in, besides the waves that it would produce, probably would be you know thousand feet high, but it would raise the sea level by I think the figure was sixty feet, which would give me oceanfront property here in in on Kauai. but if the bigger ice shelf was to go, which computer models that they that they ran, some scientists ran, and it was noted in this article, if it actually went in, that it would raise worldwide sea level by 200 feet. And and I just this last month was reading in one of the magazines that I read, and I can't remember which one, but there is a whole article about the same thing, not so much the the ice shelf, but the the entire continental cap, and it has to do with the the glacial streams that that occur underneath these ice layers. Apparently, when when melting occurs, or at least by their computer models, when melting occurs, this water accumulates underneath this ice and becomes a frictionless type of a coating-a super cold, frictionless coating-which is what allows this whole cap to it in one motion, just sort of boom into the into the ocean. So,
+But it said if the smaller one had slid in, besides the waves that it would produce, probably would be you know, 1,000 feet high, but it would raise the sea level by I think the figure was 60 feet, which would give me oceanfront property here in- on Kauai. But if the bigger ice shelf was to go, which computer models that they ran, some scientists ran, and it was noted in this article, if it actually went in, that it would raise worldwide sea level by 200 feet. And I just this last month was reading in one of the magazines that I read, and I can't remember which one, but there is a whole article about the same thing, not so much the ice shelf, but the entire continental cap, and it has to do with the glacial streams that occur underneath these ice layers. Apparently, when melting occurs, or at least by their computer models, when melting occurs, this water accumulates underneath this ice and becomes a frictionless type of a coating-a super cold, frictionless coating-which is what allows this whole cap to, in one motion, just sort of boom into the ocean. So,
 
 [02:39:23] Art Bell:  
-Well, this has sure been a cheery little call. At any rate, we'll have more information for you tomorrow night, and I I very much appreciate what you've said.
+Well, this has sure been a cheery little call. At any rate, we'll have more information for you tomorrow night, and I very much appreciate what you've said.
 
 [02:39:32] Caller 36 (Bob):  
-Well, I I really enjoy listening to your show. I I do think that that the quick and my own personal belief is that is that we're not going to see anything in a major major catastrophe. I mean, there have been these sorts of things that have, but as far as a, you know, taking out the whole of the human population at one time, I really, I really think that God has different plans for us. We're intended to become, you know, an example for for a whole universe of of people that have, you know, grown into spiritual truth.
+Well, I really enjoy listening to your show. I do think that the quickening- my own personal belief is that we're not going to see anything in a major, major catastrophe. I mean, there have been these sorts of things that have, but as far as a, you know, taking out the whole of the human population at one time, I really think that God has different plans for us. We're intended to become, you know, an example for a whole universe of people that have, you know, grown into spiritual truth.
 
 [02:40:04] Art Bell:  
 Great,
@@ -3170,7 +3170,7 @@ Great,
 I don't think He plans to cut us off.
 
 [02:40:06] Art Bell:  
-Right. Well, I hope not, and I don't want to serve as an example. Remember when you were younger, parents. Remember getting punished. You wouldn't want to serve as an example, so God could turn to the rest of the cosmos and see, see, these these things we call human beings, these two-legged things, they misbehaved. See what happened to them. You all watch your step now. East of the Rockies, you're on the air. Hello.
+Right. Well, I hope not, and I don't want to serve as an example. Remember when you were younger? Parents, remember getting punished? You wouldn't want to serve as an example, so God could turn to the rest of the cosmos and see, see, these things we call human beings, these two-legged things, they misbehaved. See what happened to them? You all watch your step now. East of the Rockies, you're on the air. Hello.
 
 [02:40:35] Caller 37:  
 Yeah. I wanted to talk to you off the air about the thing in Wilmington sometime.
@@ -3179,7 +3179,7 @@ Yeah. I wanted to talk to you off the air about the thing in Wilmington sometime
 Well, I can't talk to you off the air. Look. Why don't you just tell everybody?
 
 [02:40:49] Caller 37:  
-Well, it's gonna take about fifteen twenty minutes. Why about the what do you know about? Sorry, in Wilmington. I understand. In Wilmington.
+Well, it's gonna take about 15, 20 minutes. Why about the what do you know about? Sorry, in Wilmington. I understand. In Wilmington.
 
 [02:40:58] Art Bell:  
 What do you are
@@ -3194,7 +3194,7 @@ To live there.
 All right. And I have a lot of friends and family in the military that know some things that have told me, hinted a few things. You know.
 
 [02:41:11] Art Bell:  
-Well, all we know is there was a UFO sighting or several near Wilmington. That I've got reports that a mid fifties car fell out of the sky in Wilmington. Literally fell out of the sky. Is that what you know to be true?
+Well, all we know is there was a UFO sighting or several near Wilmington. That I've got reports that a mid-'50s car fell out of the sky in Wilmington. Literally fell out of the sky. Is that what you know to be true?
 
 [02:41:30] Caller 37:  
 I don't know so much that it's true or not. I do know that there are cranes down on the docks where the car is supposed to be fell out. Also, I think I may have actually been on one of the ships. You know the one ship.
@@ -3206,7 +3206,7 @@ You think you might have been?
 Well, it it's like vague memory type thing. Like there might be some kind of memory erasure or something.
 
 [02:41:57] Art Bell:  
-Do you remember seeing a mid fifties car on one of the ships?
+Do you remember seeing a mid-'50s car on one of the ships?
 
 [02:42:00] Caller 37:  
 No,
@@ -3242,19 +3242,19 @@ That's true. They might be.
 And as far as the Greys that you see on *Dark Skies*, the show, I really think that's just entertainment. I know that there are military installations underground. I've been in one that's now defunct. There in San Pedro.
 
 [02:43:08] Art Bell:  
-Now you're sure about that, or you you think you might have been?
+Now you're sure about that, or you think you might have been?
 
 [02:43:12] Caller 37:  
 I'm sure I'm being in there at the museum.
 
 [02:43:16] Art Bell:  
-It's a museum.
+It's a museum?
 
 [02:43:17] Caller 37:  
-Yeah, it's an old World War II. They it's defunct. They've opened it up. I think some to do with the MacArthurism. The name.
+Yeah, it's an old World War II. They it's defunct. They've opened it up. I think some to do with MacArthur is in the name.
 
 [02:43:26] Art Bell:  
-Okay. Help me out here. What does all this have to do with the mid-fifties car falling out of the sky.
+Okay. Help me out here. What does all this have to do with the mid-'50s car falling out of the sky?
 
 [02:43:32] Caller 37:  
 Well, it kind of relates to it. It could be that somebody picked up a car in the crane and swung it around, or it could be that a car dropped out of the sky. I think all of this might just be publicity.
@@ -3263,16 +3263,16 @@ Well, it kind of relates to it. It could be that somebody picked up a car in the
 For what?
 
 [02:43:51] Caller 37:  
-Well, to make us think that there's aliens and not kind of kind of a diversion thing, you know. Make us think that there's aliens instead of actual Earth-originated spaceship.
+Well, to make us think that there's aliens and not kind of a diversion thing, you know. Make us think that there's aliens instead of actual Earth-originated spaceship.
 
 [02:44:09] Art Bell:  
-I see. Ah, so maybe then the government loaded a mid fifties car on a high altitude transport. Dump that sucker out. Comes crashing down. To make us think there are aliens. To divert our attention from something else, right?
+I see. Ah, so maybe then the government loaded a mid-'50s car on a high altitude transport. Dump that sucker out. Comes crashing down. To make us think there are aliens. To divert our attention from something else, right?
 
 [02:44:28] Caller 37:  
 Yeah. Pretty much.
 
 [02:44:30] Art Bell:  
-Okay. I think I've got it. I appreciate the call, sir. Seems like a lot of trouble to go through, doesn't it? All right. Well, it's the hour. We'll take a break here, and we will be back. I think I'm Art Bell, and this is CBC.
+Okay. I think I've got it. I appreciate the call, sir. Seems like a lot of trouble to go through, doesn't it? All right. Well, it's the hour. We'll take a break here, and we will be back, I think. I'm Art Bell, and this is CBC.
 
 [02:44:59] Unknown Speaker 7:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -3281,10 +3281,10 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:47:01] Art Bell:  
-Me too. Good morning. Great to be here. I'm Art Bell. Back after a short, short but great vacation in Mexico. I'm telling you guys right now, you watch news from Mexico is going to be coming soon. There's troubles down there, and we're going to be feeling it. Trust me when I tell you that. "Dear Art, I believe I can estimate roughly the effect on sea level of the melting of the ice shelf. I heard once that if all of the ice on Earth melted, sea level would be raised about 600 feet. If we estimate the amount of water trapped in this ice above the surface of sea due to the accumulation of precipitation on the shelf, this might be one one thousandth to one five thousandth of the total volume. In other words, the melting of this ice would raise sea level somewhere between two and eight inches in some coastal areas and on islands. This could have a significant effect. In other areas, the effect would be virtually unnoticeable. The addition of this volume of fresh water to the oceans probably would have very little effect overall. Remember, when it rains, large amounts of fresh water are deposited on the surface of the ocean." Ah, that certainly is true, but not in this kind of amount all at once. I'm not sure how the assimilation of that would be. Mike in San Jose, west of the Rockies. You're on the air.
+Me too. Good morning. Great to be here. I'm Art Bell. Back after a short, short but great vacation in Mexico. I'm telling you guys right now, you watch. News from Mexico is going to be coming soon. There's troubles down there, and we're going to be feeling it. Trust me when I tell you that. "Dear Art, I believe I can estimate roughly the effect on sea level of the melting of the ice shelf. I heard once that if all of the ice on Earth melted, sea level would be raised about 600 feet. If we estimate the amount of water trapped in this ice above the surface of sea due to the accumulation of precipitation on the shelf, this might be 1/1,000 to 1/5,000 of the total volume. In other words, the melting of this ice would raise sea level somewhere between 2 and 8 inches. In some coastal areas and on islands, this could have a significant effect. In other areas, the effect would be virtually unnoticeable. The addition of this volume of fresh water to the oceans probably would have very little effect overall. Remember, when it rains, large amounts of fresh water are deposited on the surface of the ocean." Ah, that certainly is true, but not in this kind of amount all at once. I'm not sure how the assimilation of that would be. Mike in San Jose. West of the Rockies, you're on the air.
 
 [02:48:41] Caller 38 (Robert):  
-This is west of the Rockies.
+This is west of the Rockies?
 
 [02:48:43] Art Bell:  
 Ah, yes.
@@ -3296,19 +3296,16 @@ This is Robert from San Diego.
 Well, you're definitely west of the Rockies, Robert.
 
 [02:48:49] Caller 38 (Robert):  
-Thank you for your message. I'm calling from North Island News Station, San Diego.
+Thank you very much. I'm calling from North Island Navy Station in San Diego.
 
 [02:48:53] Art Bell:  
 Yes, sir.
 
 [02:48:54] Caller 38 (Robert):  
-Hey, last time I was on your show was about three years ago when I won the debate that Fenton was a great president. It's been a while.
-
-[02:49:02] Caller 38 (Robert):  
-I have an interesting theory for you about UFOs and aliens. You know, Carl Sagan didn't really believe in the popular belief of aliens. You know, he believes in life in outer space. But believes that the odds of life in outer space evolving to look like what they do in popular fiction is probably a million to one.
+Hey, last time I was on your show was about three years ago when I won the debate that Fenton was a great president. It's been a while. I have an interesting theory for you about UFOs and aliens. You know, Carl Sagan didn't really believe in the popular belief of aliens. You know, he believes in life in outer space. But believes that the odds of life in outer space evolving to look like what they do in popular fiction is probably a million to one.
 
 [02:49:26] Art Bell:  
-Well, you know, only if we if we could only ask Carl Sagan now, he would have those answers.
+Well, you know, only if we could only ask Carl Sagan now, he would have those answers.
 
 [02:49:31] Caller 38 (Robert):  
 Well, I think I have an answer for him. I've been thinking if when you look at the drawings of aliens and what people think they look like, they pretty much look like us. They have flat heads.
@@ -3317,13 +3314,13 @@ Well, I think I have an answer for him. I've been thinking if when you look at t
 Well, the eyes are a little different. Well, they have two, but they're
 
 [02:49:45] Caller 38 (Robert):  
-But they're bip but they're bipedal, you know, bipedal,
+But they're bipedal, you know, bipedal, you know.
 
 [02:49:47] Art Bell:  
-You know. Yes, yes, yes. So
+Yes, yes, yes.
 
 [02:49:48] Caller 38 (Robert):  
-I'm thinking maybe that the aliens are not coming from outer space. That they're actually from Earth. They're somewhere on Earth. We can't find them, or they came from Earth and left Earth a long time ago. But in any event, they are from the product of the same evolution that we are from, and that's why they look as they do.
+So I'm thinking maybe that the aliens are not coming from outer space. That they're actually from Earth. They're somewhere on Earth. We can't find them, or they came from Earth and left Earth a long time ago. But in any event, they are from the product of the same evolution that we are from, and that's why they look as they do.
 
 [02:50:06] Art Bell:  
 Well, that's as good a theory as anybody's.
@@ -3371,7 +3368,7 @@ In the ice bank, I suppose there's some ancient, possibly virus or something in 
 Great.
 
 [02:51:23] Caller 39 (Greg):  
-You know, just just an idea, but that might be a possibility.
+You know, just an idea, but that might be a possibility.
 
 [02:51:28] Art Bell:  
 A long frozen virus that will suddenly be released into the ocean.
@@ -3401,13 +3398,10 @@ Right, and just wanted to mention that part of it was filmed here in Denver.
 Oh really?
 
 [02:52:03] Caller 39 (Greg):  
-Yeah. So, they had torn down a mall and. Actually, they they scattered out that site to use as part of the, the shots for after the impact. So.
+Yeah. So, they had torn down a mall and actually, they scattered out that site to use as part of the shots for after the impact. So.
 
 [02:52:15] Art Bell:  
-I'm looking forward to the movie. I just wonder. Thank you for the call. With all of the news. About asteroids, and I've got a lot of news sitting right here, and I've been kind of holding it because it is something we are going to discuss tomorrow night. I'm a little. Is it wrong to be suspicious? I mean, all of a sudden we're told that they have found a near-Earth asteroid that has the possibility, a very short return time, of hitting Earth. Now, we've got a movie, or we've had many movies actually about this kind of thing, and I am, frankly and honestly, a little suspicious. Should I be? Do I have reason to be? Are you? It's almost like fiction preceding reality, or a known reality being presented as fiction to accustom us to the idea. So when the sucker hits, we'll say, "Oh yeah, an asteroid." Now I know that sounds a little paranoid, and maybe it is, but I find it a little more than just simply coincidental. West of the Rockies, you're on the air.
-
-[02:53:35] Art Bell:  
-Hi.
+I'm looking forward to the movie. I just wonder. Thank you for the call. With all of the news about asteroids, and I've got a lot of news sitting right here, and I've been kind of holding it because it is something we are going to discuss tomorrow night. I'm a little- is it wrong to be suspicious? I mean, all of a sudden we're told that they have found a near-Earth asteroid that has the possibility, a very short return time, of hitting Earth. Now, we've got a movie, or we've had many movies actually about this kind of thing, and I am, frankly and honestly, a little suspicious. Should I be? Do I have a reason to be? Are you? It's almost like fiction preceding reality, or a known reality being presented as fiction to accustom us to the idea. So when the sucker hits, we'll say, "Oh yeah, an asteroid." Now I know that sounds a little paranoid, and maybe it is, but I find it a little more than just simply coincidental. West of the Rockies, you're on the air. Hi.
 
 [02:53:37] Caller 40:  
 Hi, Art. How you doing?
@@ -3422,7 +3416,7 @@ Art, I wanted to talk about a subject that was probably four months old.
 All right.
 
 [02:53:46] Caller 40:  
-What it was was I think a guy with a camper that was doing water injection and said he got excuse me what like forty five miles per gallon kind of thing or something.
+What it was was I think a guy with a camper that was doing water injection and said he got excuse me what like 45 miles per gallon kind of thing or something.
 
 [02:54:02] Art Bell:  
 Yeah.
@@ -3464,13 +3458,16 @@ I think the reason for water injection, and it's a good one, if you look into th
 Right.
 
 [02:55:31] Caller 40:  
-And so, if you've got highly leaded gases, which are typically aircraft, you know. And if you look at aircraft, it's not untypical to see water injection. With with
+And so, if you've got highly leaded gases, which are typically aircraft, you know. And if you look at aircraft, it's not untypical to see water injection.
 
 [02:55:46] Art Bell:  
-The use of kerosene in jet aircraft, you mean?
+With the use of kerosene in jet aircraft, you mean?
 
 [02:55:49] Caller 40:  
-No, no, no. I'm talking about your piston engine conventional aircraft.
+No, no, no. I'm talking about your-
+
+[02:55:51] Art Bell:  
+Piston engine conventional aircraft.
 
 [02:55:53] Caller 40:  
 Yeah.
@@ -3530,60 +3527,57 @@ That's what I wanted to know.
 But don't let anyone tell you the end because it's very surprising and it stars Loretta Swit as president. But every inch of it is totally funny. I tell you, and just get a check of it. And then something else. Let's see. I talked with someone who is over from China recently, last night, and I asked them about the pyramids that are supposed to be over there, and he did not know anything about it. But surprisingly, without him even knowing of my interest in your show or UFOs, he said, "But there are UFOs, and so I'm going to talk to him again, maybe later, and try to ask more questions very carefully."
 
 [02:58:43] Art Bell:  
-All right, I would appreciate that. There's also a lot of news coming from China, and it's not good. The Communist Chinese have already squarely indicated that the people in Hong Kong can kiss off their civil rights, and there's going to be a big crackdown. Hong Kong is going to be taken over in July, and I'm going to have a guest on. As a matter of fact, I'm looking for a good guest on the takeover of Hong Kong. What a sad, sad thing this is going to be. Yes, the communists will maintain some sort of economic open door to the West through Hong Kong, I'm sure. But for the many residents of Hong Kong, life is about to change drastically and sadly. And I think that I would not go back to Hong Kong. It was a very, very happy place when I was there a couple of years ago, and Communist China was a very, very unhappy place. And the only real difference, other than a substantial economic difference, a Would be the government that was running these places, and when the government in Hong Kong is the same as that in Communist China, there are going to be a lot of very unhappy people. It's just not going to be the same place. So I'm going to have a guest about that. Wildcard line, you're on the air. Hi, missed you. West of the Rockies on the air. Good morning.
+All right, I would appreciate that. There's also a lot of news coming from China, and it's not good. The Communist Chinese have already squarely indicated that the people in Hong Kong can kiss off their civil rights, and there's going to be a big crackdown. Hong Kong is going to be taken over in July, and I'm going to have a guest on. As a matter of fact, I'm looking for a good guest on the takeover of Hong Kong. What a sad, sad thing this is going to be. Yes, the communists will maintain some sort of economic open door to the West through Hong Kong, I'm sure. But for the many residents of Hong Kong, life is about to change drastically and sadly. And I think that I would not go back to Hong Kong. It was a very, very happy place when I was there a couple of years ago, and Communist China was a very, very unhappy place. And the only real difference, other than a substantial economic difference, a Would be the government that was running these places, and when the government in Hong Kong is the same as that in Communist China, there are going to be a lot of very unhappy people. It's just not going to be the same place. So I'm going to have a guest about that. Wildcard line, you're on the air. Hi. Missed you. West of the Rockies, on the air. Good morning.
 
-[03:00:20] Caller 42:  
-Hey, all right. This is Italian Italian.
+[03:00:20] Caller 42 (Italian Stallion):  
+Hey, all right. This is the Italian Stallion.
 
 [03:00:23] Art Bell:  
 Yes.
 
-[03:00:23] Caller 42:  
+[03:00:23] Caller 42 (Italian Stallion):  
 How's your vacation?
 
 [03:00:24] Art Bell:  
-Good.
+Good. Great.
 
-[03:00:25] Art Bell:  
-Great.
-
-[03:00:25] Caller 42:  
+[03:00:25] Caller 42 (Italian Stallion):  
 Hey, I have two things I'm really concerned with. first of all, all the military craft that have been brushing against our passenger airliners.
 
 [03:00:37] Art Bell:  
 Yes.
 
-[03:00:37] Caller 42:  
+[03:00:37] Caller 42 (Italian Stallion):  
 And I feel that real strange, and I think it's been going on for a lot of years. And not only that, I think the our passenger airlines having the radar detection on them. I don't think the military aircraft would, you know, that the military would ever admit it, you know, unless we had those kind of instruments on the plane. And I'm just kind of wondering why is that happening all the time? And and and the the 800 flight, I think really, I really believe that it was shot down, and our government is denying the whole thing. I really, in my heart, believe that it was shot down. And
 
 [03:01:20] Art Bell:  
 Where do you think the proof of that is?
 
-[03:01:23] Caller 42:  
+[03:01:23] Caller 42 (Italian Stallion):  
 There's no there's there's proof of it, but they're not going to let it out. If they ever let something like that out, you could see what would happen to.
 
 [03:01:32] Art Bell:  
 Yeah, but I mean, what are you basing it on?
 
-[03:01:35] Caller 42:  
+[03:01:35] Caller 42 (Italian Stallion):  
 Just because of the the the news lately about how these fighter aircraft are coming out of nowhere and brushing against, you know.
 
 [03:01:43] Art Bell:  
 Yeah, but what does that have to do with the shoot down of a civilian plane?
 
-[03:01:48] Caller 42:  
+[03:01:48] Caller 42 (Italian Stallion):  
 Well, I believe there's a lot of gung-ho fighter pilots out there that just coming up, you know, against some of these passenger airlines. I really think that you know that shouldn't happen at all.
 
 [03:02:02] Art Bell:  
 So you think some some gung-ho fighter pilot shot it down?
 
-[03:02:07] Caller 42:  
+[03:02:07] Caller 42 (Italian Stallion):  
 Shot it. I really believe that, and our government will never admit it.
 
 [03:02:10] Art Bell:  
 For the fun of it?
 
-[03:02:11] Caller 42:  
+[03:02:11] Caller 42 (Italian Stallion):  
 For the fun of it? Not for the fun of it, but I don't. You know, I'm not sure what's going on, but why is this happening now? And why is it they're looking into like Texas and what New York it was, somewhere off the Florida, somewhere it was.
 
 [03:02:24] Art Bell:  
@@ -3593,37 +3587,34 @@ All right, I know, I know. All right. Well, the last I heard with regard to Flig
 TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:03:54] Ross Mitchell:  
-Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:04:15] Art Bell:  
-That's what it is. All right. Good morning, everybody. It's great to be here. I'm Art Bell. Now, listen. I'm just going to read this to you because this is the home of the strange, and I would like to run it by you. Comes from Mark, who faxes from La Selva Beach, La Selva Beach, California? Ah, dear Art. Recently, I went to the doctor complaining of muscle twitching in my eyelids. I experienced this briefly a few months ago and again over the last two weeks. I thought it was just stress the first time, but this time there wasn't anything causing stress in my life. So I thought I'd have a doctor check it out. The nurse took me into one of the examination rooms and asked what brought me in that morning. So I told her about the twitching. She just smiled and said, "We've been getting a lot of that lately." She assured me it was probably nothing. A good friend of hers, in fact, had been experiencing the same thing. What gives, Art? Could you please ask some of your listeners if any of them are experiencing similar symptoms? Thanks, Mark from La Selva Beach, California. What about it, folks? Anybody else out there having unaccounted for twitch? All right, back to the lines and east of the Rockies. You're on the air. Good morning.
+That's what it is. All right. Good morning, everybody. It's great to be here. I'm Art Bell. Now, listen. I'm just going to read this to you because this is the home of the strange, and I would like to run it by you. Comes from Mark, who faxes from La Selva Beach, La Selva Beach, California? Ah, "Dear Art. Recently, I went to the doctor complaining of muscle twitching in my eyelids. I experienced this briefly a few months ago and again over the last two weeks. I thought it was just stress the first time, but this time there wasn't anything causing stress in my life. So I thought I'd have a doctor check it out. The nurse took me into one of the examination rooms and asked what brought me in that morning. So I told her about the twitching. She just smiled and said, 'We've been getting a lot of that lately.' She assured me it was probably nothing. A good friend of hers, in fact, had been experiencing the same thing. What gives, Art? Could you please ask some of your listeners if any of them are experiencing similar symptoms? Thanks, Mark from La Selva Beach, California." What about it, folks? Anybody else out there having unaccounted for twitch? All right, back to the lines and east of the Rockies. You're on the air. Good morning.
 
 [03:05:36] Caller 43 (Doran):  
 Hi, Art. Doran from Washington.
 
 [03:05:40] Art Bell:  
-Yes, sir.
-
-[03:05:41] Caller 43 (Doran):  
-Okay.
-
-[03:05:43] Art Bell:  
-You're not. You're not very strong, so you're going to have to get into that phone.
+Yes, sir. Okay. You're not very strong, so you're going to have to get into that phone.
 
 [03:05:45] Caller 43 (Doran):  
+I'm going to speak to the phone.
+
+[03:05:46] Art Bell:  
 Oh, that's good.
 
 [03:05:47] Caller 43 (Doran):  
-Okay. I heard your phrasely OBE experiences.
+Okay. I heard your phrase, the OBE experiences.
 
 [03:05:52] Art Bell:  
 Mm-hmm.
 
 [03:05:53] Caller 43 (Doran):  
-So, one thing after listening to your show, I was greatly relieved because every once in a while a voice would say, "You know, Doran and Clarice Bell." First thing in the morning,
+So, one thing after listening to your show, I was greatly relieved because every once in a while a voice would say, you know, "Doran," and clear as the bell, first thing in the morning.
 
 [03:06:07] Art Bell:  
-Call your name.
+Call your name?
 
 [03:06:08] Caller 43 (Doran):  
 Call my name. It is startling, extremely startling. But what's even more strange is, many mornings I will look at the clock.
@@ -3632,13 +3623,7 @@ Call my name. It is startling, extremely startling. But what's even more strange
 Right.
 
 [03:06:19] Caller 43 (Doran):  
-Before I wake up, and this actually happened. I took a nap tonight and looked at the clock. It was 9 p.m.
-
-[03:06:27] Caller 43 (Doran):  
-Then my sister called me. I woke up and looked at the clock. It was 9 p.m.
-
-[03:06:34] Caller 43 (Doran):  
-So very. It happens very frequently.
+Before I wake up, and this actually happened. I took a nap tonight and looked at the clock. It was 9 p.m. Then my sister called me. I woke up and looked at the clock. It was 9 p.m. So very. It happens very frequently.
 
 [03:06:41] Art Bell:  
 Well, I don't know how that exactly relates to OBEs. Thank you. I do know this. I have the ability to wake up, and I think a lot of people can do this. I can program myself to wake up exactly when I want to, to the minute. If I decide before I go to sleep I want to be up at a certain time, I wake up, I look at the clock, and it's like an internal alarm clock went off. Now I've only been able to do that as an adult. When I was a child, you couldn't get me out of bed with a stick of dynamite. I mean, I could sleep through people pounding on me, and I was always late to this or that because I would oversleep, and I-I for the life of me, alarm clocks-they meant nothing. I would either turn them off and not remember that I did it. But now, as an adult, the exact opposite. I can wake up like that on a dime. West of the Rockies, you're on the air.
@@ -3650,25 +3635,25 @@ Hi. Hi, Art Bell.
 Yes, sir.
 
 [03:07:48] Caller 44:  
-Yeah, was it was true? Someone told me you had a show about someone about reptilian aliens, women.
+Yeah, was it true? Someone told me you had a show about someone about reptilian aliens, women.
 
 [03:07:55] Art Bell:  
 Oh yes.
 
 [03:07:55] Caller 44:  
-Yeah. Well, this is really strange because I was telling a friend of mine about my my girlfriend, who recently left me, and she gave me this story that this was the reason why she left me-that she had a reptilian something boyfriend.
+Yeah. Well, this is really strange because I was telling a friend of mine about my girlfriend, who recently left me, and she gave me this story that this was the reason why she left me-that she had a reptilian something boyfriend.
 
 [03:08:12] Art Bell:  
 Really?
 
 [03:08:13] Caller 44:  
-Yeah. And I was telling when when when
+Yeah. And I was telling you-
 
 [03:08:16] Art Bell:  
-She when she said that to you, how did you take it?
+When she said that to you, how did you take it?
 
 [03:08:20] Caller 44:  
-I I was flabbergasted.
+I was flabbergasted.
 
 [03:08:22] Art Bell:  
 I mean, being left for a lizard is a real bummer.
@@ -3680,7 +3665,7 @@ Yeah,
 Essentially a lizard.
 
 [03:08:28] Caller 44:  
-I mean, if if this is happening, quite a bit, we're all in danger, I suppose.
+I mean, if this is happening quite a bit, we're all in danger, I suppose.
 
 [03:08:37] Art Bell:  
 Well, you know, I know it's an old twist. Uh huh. But frankly, any woman who would leave you for a lizard,
@@ -3695,7 +3680,7 @@ You don't want her anyway.
 Yeah, that's true. Yeah. But it was a strange story, you know.
 
 [03:08:55] Art Bell:  
-It was. She actually
+It was. She actually-
 
 [03:08:55] Caller 44:  
 Very detailed.
@@ -3731,34 +3716,19 @@ Really?
 Yeah. Now, now, do you think all this stuff is true?
 
 [03:09:37] Art Bell:  
-Well, I don't know, but it seems exceptionally cruel, whether it's true or not, for your girlfriend X now to have told you this. I mean she could have made up something better, like a human guy.
-
-[03:09:50] Art Bell:  
-I mean then gone off to her lizard, and you wouldn't have been shocked.
+Well, I don't know, but it seems exceptionally cruel, whether it's true or not, for your girlfriend, ex now, to have told you this. I mean, she could have made up something better, like a human guy. I mean, then gone off to her lizard, and you wouldn't have been shocked.
 
 [03:09:55] Caller 44:  
-Well, she she says they're better than humans.
-
-[03:09:59] Caller 44:  
-Yeah,
+Well, she says they're better than humans.
 
 [03:09:59] Art Bell:  
-I know. I keep hearing it too. It's a
+Yeah, I know. I keep hearing it too. It's a whale of a tale.
 
-[03:10:02] Caller 44:  
-Whale of a tale,
-
-[03:10:03] Art Bell:  
-Lizard tale.
-
-[03:10:05] Caller 44:  
-Maybe you should ask other people if this is happening.
+[03:10:03] Caller 44:  
+Lizard tale. Maybe you should ask other people if this is happening.
 
 [03:10:07] Art Bell:  
-All right,
-
-[03:10:08] Art Bell:  
-Okay. We'll do that, sir. Thank you very much for the call. And as I said, the only comfort that I can possibly give you is that any woman who would leave somebody like yourself for a lizard, well, you're better off without her. That's just sort of a new twist on an old tale. No pun intended. West of the Rockies, you're on the air. Hello.
+All right. Okay. We'll do that, sir. Thank you very much for the call. And as I said, the only comfort that I can possibly give you is that any woman who would leave somebody like yourself for a lizard, well, you're better off without her. That's just sort of a new twist on an old tale. No pun intended. West of the Rockies, you're on the air. Hello.
 
 [03:10:32] Caller 45:  
 Hey, good evening, Art.
@@ -3821,10 +3791,10 @@ And you just happened to be on the subject of the entity and the fear scared me 
 Well, I guess since you like them, that's bad.
 
 [03:12:11] Caller 45:  
-That's true. You have to really get past the fear, though. That's really the the obstacle. Like people were saying, once you're there, it's all it's all your imagination and the power of your mind. It's very true.
+That's true. You have to really get past the fear, though. That's really the obstacle. Like people were saying, once you're there, it's all your imagination and the power of your mind.
 
 [03:12:22] Art Bell:  
-All right, my friend. Thank you, and good travels to you. First time caller line, you're on the air. Good morning.
+It's very true. All right, my friend. Thank you, and good travels to you. First time caller line, you're on the air. Good morning.
 
 [03:12:32] Caller 46:  
 Hello, Art.
@@ -3851,10 +3821,7 @@ Right. I have a friend that saw the same craft you saw about the same time.
 Oh.
 
 [03:12:54] Caller 46:  
-Yeah. And also, my wife and I, we were driving across this valley, and we saw.
-
-[03:13:04] Caller 46:  
-I've been out here several years, and we saw a two white that were green, and they traveled across the valley. Real fast.
+Yeah. And also, my wife and I, we were driving across this valley, and we saw- I've been out here several years, and we saw two lights that were green, and they traveled across the valley real fast.
 
 [03:13:19] Art Bell:  
 Well, believe me, sir, you're not alone. We have, as you well know, this is an area where all kinds of things are going on. From there or here, I don't know. But in the Pahrump Valley, many many things are seen, and everybody in the valley who's been here for any period of time has seen them. A lot of people don't talk about them at all. I don't blame them. But this is an area of let's see how. West of the Rockies, you're on the air. Good morning.
@@ -3866,19 +3833,19 @@ Oh. Hello. Hi, my name is Currid from LA.
 Yes, sir.
 
 [03:13:58] Caller 47:  
-I do have a pen in front of you. Almost write down a number so you can see it in front of you.
+Do you have a pen in front of you? I want to write down a number so you can see it in front of you.
 
 [03:14:04] Art Bell:  
 All right.
 
 [03:14:06] Caller 47:  
-Okay, it's six comma zero zero two comma zero two zero comma. Two zero six. That's the approximate population of the world in April. Okay. You know when we started the year, when we started last year, we were at five point five billion.
+Okay, it's 6,002,020,206. That's the approximate population of the world in April. Okay. You know when we started the year, when we started last year, we were at 5.5 billion.
 
 [03:14:31] Art Bell:  
 Yes.
 
 [03:14:32] Caller 47:  
-You're familiar with the Bible, the the Mark of the Beast entry. You've heard about that a bunch of times. Says for he who has knowledge, whether know that the number is six six six.
+You're familiar with the Bible, the Mark of the Beast. I'm sure you've heard about that a bunch of times. It says, "For he who has knowledge, let him know that the number is 666."
 
 [03:14:40] Art Bell:  
 Yes, and we have a six, and then two, and then three twos, which is a six, and then another six at the end.
@@ -3890,10 +3857,16 @@ It says six three score and six.
 Yeah.
 
 [03:14:49] Caller 47:  
-For he who has knowledge, which means it's not exactly the way it's written. There's something that you have to figure out there. If you write out that number as, I'm sorry, six hundred three score and six. If you write out that number, six hundred three score, which is three twenties, right? And then six, right? You have the population in April. Cool. Just thought it might be a little interesting for you.
+For he who has knowledge, which means it's not exactly the way it's written. There's something that you have to figure out there. If you write out that number as, I'm sorry, 600, three score, and six. If you write out that number, 600, three score, which is three 20s, right? And then six, right? You have the population in April. Cool. Just thought it might be a little interesting for you.
 
 [03:15:11] Art Bell:  
-Sometime in April. They don't know, of course, exactly when. April, May, or June, actually. April, May, or June. In the spring, sometime.
+Sometime in April. They don't know, of course, exactly when.
+
+[03:15:14] Caller 47:  
+April, May, or June, actually.
+
+[03:15:16] Art Bell:  
+April, May, or June. In the spring, sometime.
 
 [03:15:18] Caller 47:  
 Right. Uh huh.
@@ -3911,7 +3884,19 @@ End of time.
 Just a fun idea to play with.
 
 [03:15:39] Art Bell:  
-Either that, or it's just a number. Right. All right. Take care. Thank you very much. I love my numerologist out there. East of the Rockies, you're on the air. Hi.
+Either that, or it's just a number.
+
+[03:15:41] Caller 47:  
+Right.
+
+[03:15:41] Art Bell:  
+All right.
+
+[03:15:42] Caller 47:  
+Take care.
+
+[03:15:42] Art Bell:  
+Thank you very much. I love my numerologists out there. East of the Rockies, you're on the air. Hi.
 
 [03:15:50] Caller 48 (Rose):  
 Hello, Art. It's Rose.
@@ -3926,7 +3911,7 @@ My name is Rose. I'm in El Paso.
 Rose in El Paso.
 
 [03:15:58] Caller 48 (Rose):  
-Right. I sent your postcard about my cat Barty, who saved saved me from a bird. Anyhow, I was wondering what the station is in Sidewalks. Where would we go?
+Right. I sent you a postcard about my cat Barty, who saved me from a burglar. Anyhow, I was wondering what the station is in San Juan, Puerto Rico?
 
 [03:16:13] Art Bell:  
 Well, the station is not yet. Not yet.
@@ -3935,7 +3920,7 @@ Well, the station is not yet. Not yet.
 Okay,
 
 [03:16:16] Art Bell:  
-I'll give you a hint. It's going to be at 10,000-watter in San Juan.
+I'll give you a hint. It's going to be a 10,000-watter in San Juan.
 
 [03:16:21] Caller 48 (Rose):  
 Okay. Well, I see. I have friends there, and I want to let them know because.
@@ -3950,7 +3935,7 @@ Okay.
 All right.
 
 [03:16:30] Caller 48 (Rose):  
-Soon.
+Soon?
 
 [03:16:31] Art Bell:  
 Soon.
@@ -3986,19 +3971,19 @@ Oh, I'm sorry.
 All right.
 
 [03:16:52] Caller 49 (Horace):  
-Yes. Are you in the mood for a how you say when someone tells something that's happening? They're something of whistleblower.
+Yes. Are you in the mood for a, how do you say, when someone tells something that's happened in their company, a whistleblower?
 
 [03:17:04] Art Bell:  
-When you mean you're a whistleblower?
+You mean you're a whistleblower?
 
 [03:17:07] Caller 49 (Horace):  
-Well, I'm excited to be tonight, Art.
+Well, I decided to be tonight, Art.
 
 [03:17:09] Art Bell:  
 All right, Horace. Blow, blow your whistle.
 
 [03:17:12] Caller 49 (Horace):  
-Well, first of all, you know my sister worked for William Paley back in the mid ' 60s.
+Well, first of all, you know my sister worked for William Paley back in the mid-'60s.
 
 [03:17:19] Art Bell:  
 Really?
@@ -4016,13 +4001,13 @@ For CBS for quite a few years there.
 Right.
 
 [03:17:25] Caller 49 (Horace):  
-And I now I work, believe it or not, for ABC back east up in Seattle right now.
+And I now work, believe it or not, for ABC back east. I'm in Seattle right now.
 
 [03:17:31] Art Bell:  
 You're a traitor, Horace.
 
 [03:17:32] Caller 49 (Horace):  
-And some of the shop talk around there is quite interesting. That, you know, I heard on your program not too long ago where you're saying that that the national news has not really reported the what is the title 50?
+And some of the shop talk around there is quite interesting. That, you know, I heard on your program not too long ago where you're saying that the national news has not really reported the, what is the Title 50?
 
 [03:17:51] Art Bell:  
 Yes.
@@ -4031,22 +4016,22 @@ Yes.
 Well, guess what, Art? They know about it.
 
 [03:17:56] Art Bell:  
-They do.
+They do?
 
 [03:17:57] Caller 49 (Horace):  
-They do. And what the deal is here, Art, is that you know that all three of the network anchors know about this, but they are not allowed to broadcast it because the chairpersons of the corporation that owns the broadcast company will not let them keep it on a pretty short leash, there, Art.
+They do. And what the deal is here, Art, is that you know that all three of the network anchors know about this, but they are not allowed to broadcast it because the chairpersons of the corporation that owns the broadcast company will not let them. Keep it on a pretty short leash there, Art.
 
 [03:18:27] Art Bell:  
-How about Fox? Fox.
+How about Fox?
 
 [03:18:30] Caller 49 (Horace):  
-Fox or Fox
+Fox, or-
 
 [03:18:31] Art Bell:  
-Will do anything.
+Fox will do anything.
 
 [03:18:31] Caller 49 (Horace):  
-I don't know about Fox. I I do know that.
+I don't know about Fox. I do know that.
 
 [03:18:34] Art Bell:  
 How about CNN?
@@ -4058,12 +4043,12 @@ Wolf Blitzer. I the in the mail here is Wolf Blitzer knows about it and he's try
 I have no problem talking about it. I talk about it all the time. Of course, they might kill me, but they haven't yet.
 
 [03:18:51] Caller 49 (Horace):  
-Well, you know, the thing of it is that that they've got. There's three. What they call the three runaway cannons in this whole area here is Ted Koppel, and you know, let's see. I'm a little nervous here. I never called him before.
+Well, you know, the thing of it is that they've got- There's three, what they call the three runaway cannons in this whole area here is Ted Koppel, and you know, let's see. I'm a little nervous here. I never called him before.
 
-You know the what's the gentleman that has the David Brinkley program now?
+You know, the, what's the gentleman that has the David Brinkley program now?
 
 [03:19:22] Art Bell:  
-Well, with nobody really has it now. I mean, it's Cokie Roberts and company. As a matter of fact, they're talking. They're talking about having somebody take over Brinkley. I'm trying to recall who it was.
+Well, nobody really has it now. I mean, it's Cokie Roberts and company. As a matter of fact, they're talking about having somebody take over Brinkley. I'm trying to recall who it was.
 
 [03:19:39] Caller 49 (Horace):  
 Oh yeah. It. Well, for some reason, I'm just.
@@ -4078,13 +4063,13 @@ Sam Donaldson, yes.
 Okay.
 
 [03:19:49] Caller 49 (Horace):  
-And Sam Donaldson and Walter Cronkite have got wind of this, but they don't. But they don't know exactly what it is. Now, I called Cornell University, and they told me the name of the person that sponsored this bill, and you'll never guess. My friend Bill.
+And Sam Donaldson and Walter Cronkite have got wind of this, but they don't know exactly what it is. Now, I called Cornell University, and they told me the name of the person that sponsored this bill, and you'll never guess. My friend Bill. Bill Clinton.
 
 [03:20:10] Art Bell:  
-Bill. Clinton. Well, I don't know how he could have done that because it was originally instituted this U.S. code back in the '50s, and Bill Clinton was just a political gleam in somebody's eye. So how could he have done that?
+Well, I don't know how he could have done that because it was originally instituted, this U.S. Code, back in the '50s, and Bill Clinton was just a political gleam in somebody's eye. So how could he have done that?
 
 [03:20:26] Caller 49 (Horace):  
-No, according to what they've been talking about, it was it was passed two years ago.
+No, according to what they've been talking about, it was passed two years ago.
 
 [03:20:33] Art Bell:  
 No.
@@ -4096,10 +4081,10 @@ Two years ago?
 No, that's wrong.
 
 [03:20:39] Caller 49 (Horace):  
-Well, then we've been getting some some bad information in here from Cornell because that's what they apprised us of.
+Well, then we've been getting some bad information in here from Cornell because that's what they apprised us of.
 
 [03:20:44] Art Bell:  
-Was no, it was either in the '50s or the '60s. Somebody will tell us, but I assure you, it was not a Bill Clinton baby. So you can blame that one on somebody, but I don't think Bill Clinton. Anyway, east of the Rockies, you're on the air. Hi.
+No, it was either in the '50s or the '60s. Somebody will tell us, but I assure you, it was not a Bill Clinton baby. So you can blame that one on somebody, but I don't think Bill Clinton. Anyway, east of the Rockies, you're on the air. Hi.
 
 [03:21:02] Caller 50 (Christian):  
 Hi, my name is Christian. I'm calling from Minnesota.
@@ -4117,7 +4102,7 @@ Yeah, it's going to be a subject of more depth tomorrow night, but right.
 One of your callers said that if they were to melt, it could raise the ocean level 200 feet. What would that do to the structure of the United States?
 
 [03:21:36] Art Bell:  
-Well, I doubt that it would bother the people in El Paso. But you know, if you're in Manhattan or LA or San Diego or Seattle. you probably have a pretty big problem.
+Well, I doubt that it would bother the people in El Paso. But you know, if you're in Manhattan or LA or San Diego or Seattle, you probably have a pretty big problem.
 
 [03:21:50] Caller 50 (Christian):  
 Okay. The other question I have was, you were talking about some creature or something that starts with a C.
@@ -4144,19 +4129,19 @@ Okay, let me get a radio.
 Okay.
 
 [03:22:36] Caller 51:  
-Have a comment about the ice shelf melting?
+I have a comment about the ice shelf melting.
 
 [03:22:39] Art Bell:  
 Yes.
 
 [03:22:40] Caller 51:  
-I would be more concerned with the weight dispersion. 4,400 square miles of ice is going to weigh something, and if that much weight is taken off of one particular point on the globe, then it would
+I would be more concerned with the weight dispersion. 4,400 square miles of ice is going to weigh something, and if that much weight is taken off of one particular point on the globe, then it would-
 
 [03:22:55] Art Bell:  
 Start us to wobbling, maybe.
 
 [03:22:56] Caller 51:  
-Well, yeah, that was that would be my fear. I mean, I'm not exactly a business business or anything.
+Well, yeah, that was- that would be my fear. I mean, I'm not exactly a physicist or anything, but-
 
 [03:23:03] Art Bell:  
 Are you a rocket scientist?
@@ -4168,16 +4153,16 @@ No.
 No.
 
 [03:23:06] Caller 51:  
-I split a few particles on the subatomic level.
+I split a few particles on the subatomic level, though.
 
 [03:23:09] Art Bell:  
 I see. Well, heaven knows it would be horrible if we began to wobble.
 
 [03:23:13] Caller 51:  
-Yeah, the weight factor would would concern me.
+Yeah, the weight factor would concern me.
 
 [03:23:17] Art Bell:  
-Well, it seems to me. Yes, we'll talk more about it tomorrow night. I, I honestly don't know what the implications are, and it's the one thing they're not talking about. Isn't that interesting? I've got a number of stories here on this ice shelf cracking and melting, but I have no stories. I mean, I've got stories absolutely, definitively saying it is occurring, but no stories telling us what it will do. Maybe they don't know. East of the Rockies, you're on the air. Hi.
+Well, it seems to me. Yes, we'll talk more about it tomorrow night. I honestly don't know what the implications are, and it's the one thing they're not talking about. Isn't that interesting? I've got a number of stories here on this ice shelf cracking and melting, but I have no stories. I mean, I've got stories absolutely, definitively saying it is occurring, but no stories telling us what it will do. Maybe they don't know. East of the Rockies, you're on the air. Hi.
 
 [03:23:52] Caller 52 (Paul):  
 Yeah. Hi, Art. This is Paul from Green Bay.
@@ -4204,21 +4189,19 @@ It's not an easy one. I just want to know what would you do if you had the power
 No, I don't think so. To directly answer your question, I don't think so. I think that whatever is occurring is supposed to occur. That doesn't mean that it's going to be a positive outcome for everybody concerned, but I think we're headed toward a change that must occur. And you know, it's the old line about not messing around with Mother Nature.
 
 [03:24:43] Caller 52 (Paul):  
-Yes. Yes, I understand. I understand. That's a it's a hard thing that someone would have to deal with, right? You have a good day, and God bless you in your house.
+Yes. Yes, I understand. I understand. That's a- it's a hard thing that someone would have to deal with, right? You have a good day, and God bless you in your house, okay?
 
 [03:24:55] Art Bell:  
-Okay.
-
-Thank you, my friend. Take care. That's a good, as direct an answer as I can give. West of the Rockies, you're on the air with almost no time. Where are you?
+Thank you, my friend. Take care. That's a good- as direct an answer as I can give. West of the Rockies, you're on the air with almost no time. Where are you?
 
 [03:25:04] Caller 53 (Norman):  
-In San Diego, Norman San Diego. I think the melting of ice will cause a polar shift because of the weight between the land and the water, so carefully balanced right now.
+In San Diego, Norman, San Diego. I think the melting of ice will cause a polar shift because of the weight between the land and the water, so carefully balanced right now.
 
 [03:25:14] Art Bell:  
-Well, we'll look at. We're going to be looking into this more and more. Listen, say, say what must be said.
+Well, we'll look at it. We're going to be looking into this more and more. Listen, say, say what must be said.
 
 [03:25:22] Caller 53 (Norman):  
 Oh. Good night, America.
 
 [03:25:25] Art Bell:  
-See, somebody knows how to do it from San Diego, from the high desert, new home of the Chupacabra. Good night, Cosmos.
+See, somebody knows how to do it from San Diego. From the high desert, new home of the Chupacabra. Good night, Cosmos.
