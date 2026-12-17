@@ -5,7 +5,7 @@
 **Topics:** Electronic Voice Phenomena, Haunted Houses  
 
 [00:00:01] Art Bell:  
-Abby the second, if you will, the name of honor, given to the fifth cat in the Bell household. That's number five, and I don't know what you do. You know, this little guy showed up outside our window, and this cat never makes sound. I mean, it opens its mouth, but no meow comes out, nothing audible. But boy, I'll tell you, the night he wanted to get into this house, he just screamed, and we went running back into the house to see if it was one of the other four. No, this is a new guy who had decided he wanted to live with us, and he was going to scream until we darn well came out and got him, which we did. So now we have five, and I, you know, and then a bird, five cats and a bird. So I don't know what you do. I have no idea what you do. You can't. You know, I know we're a soft touch and all that. There's probably some sort of cat visible sign only out there that says suckers. I'm sure they marked us, marked the house somehow, like the old bums did, and you know, in the old days. A soft touch here, feline heaven located with an arrow pointing this way. I don't know. So we have five now, and that's the new Abby. Now, we also, of course, have a bird who is now matured into a mature whatever it is. We don't know, but it loves it in there, and if you let it out and fly around the room. It flies right back into its cage, where it has toys and it plays and it loves it in there. And lands on my wife's hair. And ah, we have so many animals. I think Ramona says we've got barnyard babies. That's what we've got, all right. And you know, animals are going to take a little bit of a piece of what we're going to do tonight. Again, just with a couple of notes, I've made available a receiver. Actually, Bob has made available a site where you can hear shortwave radio, and I think it's really, really cool. So, I want to direct as many of you as I can now. Only about a hundred and fifteen at a time can listen. On the one site, the Pahrump receiver, but there are several other receivers there that can be tuned. Receivers, and I think up near Salt Lake and Ogden and Dallas, Texas, and Pahrump, Nevada, and so several receivers at one site where you can listen to short wave. It's really cool. It's called `Smeter.net`. That's S-M-E-T-E-R dot net. So take a cruise over, and by the way, on the front page of `Smeter.net` this night is a high resolution picture of my five acre antenna farm. That antenna I've talked to you about so many times. It generates its own little Boulder Dam in a way. It generates quite a bit of electricity, and you can get a bit of a scale. It's very hard in a picture to depict really how massive something is, but believe me, it's massive. On the left, you'll see our guest house, and to the right, the blue and white house is the one we live in most of the time. But we've got a guest house there, so that's what you'll see, and that's on the front page of `Smeter.net`. And while we're on the subject of ham radio, from Gloria, Hey Art, I heard that ham operators were not invited to help with the Hurricane Katrina catastrophe. Is this true? I know that in general communications among rescuers were in disarray, and as a person who worked online to do what I can from afar to assist pet rescuers, it seems to everyone. It seems that everybody has been depending on high-tech cell phones, phone lines, and all that, has let them down. I know the pet rescue community could sure use some ham communicators. It takes them hours to travel between rescue sites and temporary shelters, and communications is still difficult. And I'd like to hear what you have to say about this. I have a lot to say. There were initial reports that jamming was going on. Not true, for the most part. Of course, there can always be some incidental things going on, but there was no massive jamming going on in New Orleans. There was massive lack of readiness. In fact, here from ABC News: After surviving Hurricane Katrina's initial blow, the radio communication system for the New Orleans police and fire departments dissolved. That's the radio. The radio. That's the word used by ABC. It dissolved as its radio towers lost their backup power generators in the ensuing flood. Some of the equipment could have been brought back up quickly, except that technicians were blocked from entering the submerged city for three days by state troopers, who were themselves struggling with an overwhelmed radio system from a different manufacturer. As a matter of fact, the only thing available was maybe a little bit of ham radio and a little bit of CB. But they would not let the ham operators in. Now, with regard to what people thought was jamming, we've been getting a series of sun flares. I'm sure this, I hope this has been covered on Coast to Coast. Gigantic sun flares, an X17 followed by a bevy of X flares, that made communications past a certain time in the evening on HF virtually impossible for short, medium range distances. It was just impossible, and I'm sure some interpreted that as jamming. Indeed, it was not jamming, but just the ionosphere refusing to cooperate at a time of national emergency when, a, the ham operators were not let in. That hopefully has been resolved now. I trust that it has, but certainly in the early emergency hours, they were turned away. Just as people trying to get out of New Orleans, incredibly, were turned away from entering other communities where they might have found, at least at the very least, dry ground, if not water and food and such. In a moment, a word about the littlest ones, the smallest ones, other than human babies, caught up in the disaster in New Orleans, and that, of course, would be animals. The animals. God, the story about the animals. You're going to have to brace yourself for what I'm about to tell you. Well, all right. The following is from a blog, and you know you've got to be very careful. Hello there. You got to be very careful about blogs because, well, I mean they're like rumor mills. So initially, I received this information from a blog. It says dogs are being shot or wounded and left to die in St. Bernard Parish, New Orleans. Please help! Urgent. Dogs being shot by officers in New Orleans, St. Bernard Parish, and I went, oh no, and talked to some friends on ham radio, and we all got looking into this. And oh yes, I'm sorry to say it's apparently true. Hopefully it's isolated, and this is going to be no comfort to those who have been evacuated. The evacuees from New Orleans now scattered all over the country. But it's so important. This is something that I feel needs to go to the court of public opinion. And so on the `coasttocoastam.com` website right now, you'll see a little headline on the front page that says Katrina's Strays, and then unfortunately a clickable item that says video report. And so, what was only on a blog, I'm sorry to say, is true. And I warn you, that video is terribly graphic. They are, in fact, shooting dogs, wounded ones, perhaps being run over. Oh God, it's just, it's. I can't imagine being, first of all, evacuated and separated from my pet. In my in our case, five pets. I wouldn't let it happen. I don't think I could leave. I don't think I could leave my pets. What about you? Your dog, your cat, your bird, your whatever? Could you leave that animal? Well, maybe you know when the rubber hits the road. Maybe you could. Maybe, your life and the life of your children takes precedence, and you could leave. But I don't know if I could do that. I just, I don't think that I could. Perhaps until that moment came, I wouldn't know. But whatever the case may be, these people who did have to leave their pets heartbroken, to imagine that this is what might be happening to them, and in some cases, I mean, these were friendly dogs wagging their tails, and they were getting shot. So I think that the reason the public has to know about this is to get it stopped. This can't go on. I know there's a SPCA down there. There's various organizations trying to get the animals out. I've seen plenty of video. I'm sure you have too, but in the meantime, go God, don't let this go on. One could understand, perhaps, if they were in packs and becoming vicious, but boy, that isn't what I saw here. And you're welcome to judge for yourself. So, you be careful. You watch that video, but you be careful who sees it. Don't allow children to see that. Well, I think there's been plenty of dialogue among the. Incidentally, the Atlantic right now, the Caribbean is really churning them out. We've got a couple of hurricanes, tropical slash tropical storms about to be hurricanes. One of them looks like it's headed into the Gulf, not necessarily with a north turn planned yet, but it's going to go by the Keys, where they now have hurricane warnings in the Florida Keys, and it will then proceed into the Gulf, and we'll have to see what happens then. That's too scary to even contemplate. There's going to be more of it. Our world is changing. Here's an interesting one from the Guardian in the UK. So much of this has to come from Great Britain. Headline: Warming hits tipping point. Siberia feels heat. A frozen peat bog, the size of France and Germany combined, contains billions of tons of greenhouse gas, and for the first time since the ice age, it has begun to melt. A vast expanse of western Siberia is undergoing an unprecedented thaw, that could dramatically increase the rate of global warming, according to scientists. Researchers who have recently returned from that region found an area of permafrost, spanning a million, spanning rather a million square miles, the size of France and Germany combined, has started to melt for the first time since it formed 11,000 years ago. That's an interesting amount of time, at the end of the last ice age. Now it melts. The area that covers the entire subarctic region of western Siberia is the world's largest frozen peat bog, and scientists fear that as it thaws, it might release billions of tons of methane, a greenhouse gas. Get this, twenty times more potent than carbon dioxide, into the atmosphere. It is a scenario climate scientists have feared since first identifying tipping points. Those would be delicate thresholds where a slight rise in the Earth's temperature can cause a dramatic change in the environment, that itself triggers a far greater increase in global temperatures. And this, from the Independent, a record loss of sea ice in the Arctic this summer, is convincing scientists that the northern hemisphere may have crossed the critical threshold beyond which the climate may never recover. Scientists fear that the Arctic has now entered an irreversible phase of warming, which will accelerate the loss of the polar sea ice and has helped to help to keep our climate stable now for thousands of years. Well, if that has kept it stable, imagine what we're looking at. So I think that Katrina and this other bevy of hurricanes now forming up in the Caribbean is just sort of a symptom of a much larger global event underway right now. Not to say it's man's hand, not to say it's not, or what it is or isn't. It's just that it is going on, which is what I've been pleading for years now. That I really don't care which it is because really in the end doesn't matter, does it? It's happening, and we have to prepare to deal with it. And by the way, with regard to Katrina, if you can boil it down to a single, simple lesson, the whole Katrina disaster. To me, it's it is simple relatively complex as it was in detail the real lesson was simple. It's you can only when everything falls apart. Civilization is if it was ever proven, it was proven in this case. Civilization exists across a very held by a very thin thread indeed, and when it breaks down, you can't depend on local government, nor state government, nor federal government, or anybody else. You can only depend on yourself. That's the great lesson of Katrina that you can only depend on yourself to so so. In other words, to whatever extent you can prepare for any sort of disaster like this, do it because when it gets down to crunch time, you're it. You are going to have to take care of your family. You are going to have to take charge of your own life in some way, the best way you can, because there will not be help. It's a hard, cruel thought, I know, but it's the truth. So if there's any lesson you take away from all of this, please take that one away, that you're going to have to depend on yourself. Period. And if help comes, fine, but as likely as not, it won't. Here's another one. These are sort of little crumbs that I think little hints that you put together for a larger picture from `CNN.com`. UN: Antarctic ozone hole nears record size. Antarctic ozone hole that would be from Geneva. The hole in the ozone layer above Antarctica has now grown to near record size this year, suggesting twenty years of pollution controls have thus far had little effect. That's according to the UN, the United Nations, on Friday. In a bulletin on the seasonal depletion of the ozone gas, which filters harmful ultraviolet radiation that can, of course, we know, cause skin cancer and cataracts, the UN's World Meteorological Organization, the WMO, said the hole would peak within a couple of weeks. It will probably not break any records, but it shows that ozone depletion is still going on, and that the so-called ozone recovery has yet to be confirmed. So there you have it. The ozone, ladies and gentlemen, is still depleting despite the best efforts of man. We thought we had that one under control, but the UN is saying, "Oh no, you don't." Few people objected. Now, here's another one that was almost blog stuff, but this actually does come from a news service. Few people objected when police began gathering firearms that they found in abandoned New Orleans homes to prevent them from falling into the hands of criminals, but one gun policy expert says, confiscating guns from law-abiding citizens who remain in the city is increasing the danger posed by criminals. New Orleans' police superintendent, P. Edwin Compass III, explained September 9th that the impending mandatory evacuation of the city was truly mandatory this time, and that residents had to leave for their own safety. Individuals are at a risk of dying, he told the New York Times. There's nothing more important than the preservation of human life, but many residents whose neighborhoods were undamaged by either Hurricane Katrina or the flooding just don't want to leave. Most fear that looters will damage or destroy anything they can't steal, and some of those citizens, as you can imagine, have armed themselves. So it may well be that they're beginning to pick up some guns from houses they say that were abandoned. Well, abandoned really is the wrong word to use, isn't it? There was a mandatory evacuation. The NRA, as you might imagine, just is not happy at all. They said, in part, as was reported last week, in the wake of unspeakable crimes perpetrated by roving armed gangs and individuals, authorities in the New Orleans area seized legal firearms from lawful residents, effectively disarming the very citizenry they are sworn to protect. On Monday, NRA executive vice president Wayne LaPierre and NRA-ILA executive director Chris Cox slammed New Orleans authorities for this incredible, their words, incredible action. What we've seen in Louisiana, the breakdown of law and order in the aftermath of disaster, is exactly, exactly the kind of situation where the Second Amendment was intended to allow citizens to protect themselves. That's LaPierre, quote. He said, "For state, local, or federal government to disarm these good people in their own homes using the threat of imminent deadly force is unthinkable. The NRA will not stand by while guns are confiscated from law-abiding people who are just trying to defend themselves, said Cox, we're exploring every legal option available to protect the rights of the lawful people in New Orleans. It sounded kind of like a firecracker. He told the radio station there on a Friday. Within about five minutes, the carpet began to erupt. Employees, unsure of the cause of the mysterious burning smell, telephoned firefighters, and they, in turn, evacuated the whole building. There were several scorch marks on the carpet. We could hear a crackling noise, a bit like a whip, both inside and outside the building. So this guy, incredible firefighters, cut electricity to the building, thinking the burns might have been caused by some kind of power surge or something, but no clue. After leaving the building, discovered he had scorched a piece of plastic on the roof of his own car. Returned to seek help from the firefighters. We tested his clothes with a static electricity field meter and measured a current of 40,000 volts, voltage actually, which is one step shy of spontaneous combustion, a situation where his clothes would have simply self ignited. Said Barton. So, there you have it. Back in a moment with you. Just one more quick note on the `Smeter.net` site, and that is-that's repetitive, isn't it? I don't understand that at all. Shouldn't be doing that. At any rate, one quick note on the Smeter site, and that is: we tape for about eight hours. We record is a proper word for about eight hours when my friends and I are on at night, usually from about eight at night to four in the morning, and then that is then twice repeated during the day. So if you go to the `Smeter.net` site and you cannot get in, then have hard and try it later in the day or you know some other part of the day, and you'll simply hear what went on the night before, and it's pretty wild, uncensored, unscripted, and sometimes totally uncontrollable. But it's a lot of fun. All right, to the phones. Wildcard line, you're on the air. Hi.
+Abby the second, if you will, the name of honor, given to the fifth cat in the Bell household. That's number five, and I don't know what you do. You know, this little guy showed up outside our window, and this cat never makes sound. I mean, it opens its mouth, but no meow comes out, nothing audible. But boy, I'll tell you, the night he wanted to get into this house, he just screamed, and we went running back into the house to see if it was one of the other four. No, this is a new guy who had decided he wanted to live with us, and he was going to scream until we darn well came out and got him, which we did. So now we have five, and I, you know, and then a bird, five cats and a bird. So I don't know what you do. I have no idea what you do. You can't. You know, I know we're a soft touch and all that. There's probably some sort of cat visible sign only out there that says suckers. I'm sure they marked us, marked the house somehow, like the old bums did, and you know, in the old days. A soft touch here, feline heaven located with an arrow pointing this way. I don't know. So we have five now, and that's the new Abby. Now, we also, of course, have a bird who is now matured into a mature whatever it is. We don't know, but it loves it in there, and if you let it out and fly around the room. It flies right back into its cage, where it has toys and it plays and it loves it in there. And lands on my wife's hair. And ah, we have so many animals. I think Ramona says we've got barnyard babies. That's what we've got, all right. And you know, animals are going to take a little bit of a piece of what we're going to do tonight. Again, just with a couple of notes, I've made available a receiver. Actually, Bob has made available a site where you can hear shortwave radio, and I think it's really, really cool. So, I want to direct as many of you as I can now. Only about a hundred and fifteen at a time can listen. On the one site, the Pahrump receiver, but there are several other receivers there that can be tuned. Receivers, and I think up near Salt Lake and Ogden and Dallas, Texas, and Pahrump, Nevada, and so several receivers at one site where you can listen to short wave. It's really cool. It's called `smeter.net`. That's S-M-E-T-E-R dot net. So take a cruise over, and by the way, on the front page of `smeter.net` this night is a high resolution picture of my five acre antenna farm. That antenna I've talked to you about so many times. It generates its own little Boulder Dam in a way. It generates quite a bit of electricity, and you can get a bit of a scale. It's very hard in a picture to depict really how massive something is, but believe me, it's massive. On the left, you'll see our guest house, and to the right, the blue and white house is the one we live in most of the time. But we've got a guest house there, so that's what you'll see, and that's on the front page of `smeter.net`. And while we're on the subject of ham radio, from Gloria, Hey Art, I heard that ham operators were not invited to help with the Hurricane Katrina catastrophe. Is this true? I know that in general communications among rescuers were in disarray, and as a person who worked online to do what I can from afar to assist pet rescuers, it seems to everyone. It seems that everybody has been depending on high-tech cell phones, phone lines, and all that, has let them down. I know the pet rescue community could sure use some ham communicators. It takes them hours to travel between rescue sites and temporary shelters, and communications is still difficult. And I'd like to hear what you have to say about this. I have a lot to say. There were initial reports that jamming was going on. Not true, for the most part. Of course, there can always be some incidental things going on, but there was no massive jamming going on in New Orleans. There was massive lack of readiness. In fact, here from ABC News: After surviving Hurricane Katrina's initial blow, the radio communication system for the New Orleans police and fire departments dissolved. That's the radio. The radio. That's the word used by ABC. It dissolved as its radio towers lost their backup power generators in the ensuing flood. Some of the equipment could have been brought back up quickly, except that technicians were blocked from entering the submerged city for three days by state troopers, who were themselves struggling with an overwhelmed radio system from a different manufacturer. As a matter of fact, the only thing available was maybe a little bit of ham radio and a little bit of CB. But they would not let the ham operators in. Now, with regard to what people thought was jamming, we've been getting a series of sun flares. I'm sure this, I hope this has been covered on Coast to Coast. Gigantic sun flares, an X17 followed by a bevy of X flares, that made communications past a certain time in the evening on HF virtually impossible for short, medium range distances. It was just impossible, and I'm sure some interpreted that as jamming. Indeed, it was not jamming, but just the ionosphere refusing to cooperate at a time of national emergency when, a, the ham operators were not let in. That hopefully has been resolved now. I trust that it has, but certainly in the early emergency hours, they were turned away. Just as people trying to get out of New Orleans, incredibly, were turned away from entering other communities where they might have found, at least at the very least, dry ground, if not water and food and such. In a moment, a word about the littlest ones, the smallest ones, other than human babies, caught up in the disaster in New Orleans, and that, of course, would be animals. The animals. God, the story about the animals. You're going to have to brace yourself for what I'm about to tell you. Well, all right. The following is from a blog, and you know you've got to be very careful. Hello there. You got to be very careful about blogs because, well, I mean they're like rumor mills. So initially, I received this information from a blog. It says dogs are being shot or wounded and left to die in St. Bernard Parish, New Orleans. Please help! Urgent. Dogs being shot by officers in New Orleans, St. Bernard Parish, and I went, oh no, and talked to some friends on ham radio, and we all got looking into this. And oh yes, I'm sorry to say it's apparently true. Hopefully it's isolated, and this is going to be no comfort to those who have been evacuated. The evacuees from New Orleans now scattered all over the country. But it's so important. This is something that I feel needs to go to the court of public opinion. And so on the `coasttocoastam.com` website right now, you'll see a little headline on the front page that says Katrina's Strays, and then unfortunately a clickable item that says video report. And so, what was only on a blog, I'm sorry to say, is true. And I warn you, that video is terribly graphic. They are, in fact, shooting dogs, wounded ones, perhaps being run over. Oh God, it's just, it's. I can't imagine being, first of all, evacuated and separated from my pet. In my in our case, five pets. I wouldn't let it happen. I don't think I could leave. I don't think I could leave my pets. What about you? Your dog, your cat, your bird, your whatever? Could you leave that animal? Well, maybe you know when the rubber hits the road. Maybe you could. Maybe, your life and the life of your children takes precedence, and you could leave. But I don't know if I could do that. I just, I don't think that I could. Perhaps until that moment came, I wouldn't know. But whatever the case may be, these people who did have to leave their pets heartbroken, to imagine that this is what might be happening to them, and in some cases, I mean, these were friendly dogs wagging their tails, and they were getting shot. So I think that the reason the public has to know about this is to get it stopped. This can't go on. I know there's a SPCA down there. There's various organizations trying to get the animals out. I've seen plenty of video. I'm sure you have too, but in the meantime, go God, don't let this go on. One could understand, perhaps, if they were in packs and becoming vicious, but boy, that isn't what I saw here. And you're welcome to judge for yourself. So, you be careful. You watch that video, but you be careful who sees it. Don't allow children to see that. Well, I think there's been plenty of dialogue among the. Incidentally, the Atlantic right now, the Caribbean is really churning them out. We've got a couple of hurricanes, tropical slash tropical storms about to be hurricanes. One of them looks like it's headed into the Gulf, not necessarily with a north turn planned yet, but it's going to go by the Keys, where they now have hurricane warnings in the Florida Keys, and it will then proceed into the Gulf, and we'll have to see what happens then. That's too scary to even contemplate. There's going to be more of it. Our world is changing. Here's an interesting one from the Guardian in the UK. So much of this has to come from Great Britain. Headline: Warming hits tipping point. Siberia feels heat. A frozen peat bog, the size of France and Germany combined, contains billions of tons of greenhouse gas, and for the first time since the ice age, it has begun to melt. A vast expanse of western Siberia is undergoing an unprecedented thaw, that could dramatically increase the rate of global warming, according to scientists. Researchers who have recently returned from that region found an area of permafrost, spanning a million, spanning rather a million square miles, the size of France and Germany combined, has started to melt for the first time since it formed 11,000 years ago. That's an interesting amount of time, at the end of the last ice age. Now it melts. The area that covers the entire subarctic region of western Siberia is the world's largest frozen peat bog, and scientists fear that as it thaws, it might release billions of tons of methane, a greenhouse gas. Get this, twenty times more potent than carbon dioxide, into the atmosphere. It is a scenario climate scientists have feared since first identifying tipping points. Those would be delicate thresholds where a slight rise in the Earth's temperature can cause a dramatic change in the environment, that itself triggers a far greater increase in global temperatures. And this, from the Independent, a record loss of sea ice in the Arctic this summer, is convincing scientists that the northern hemisphere may have crossed the critical threshold beyond which the climate may never recover. Scientists fear that the Arctic has now entered an irreversible phase of warming, which will accelerate the loss of the polar sea ice and has helped to help to keep our climate stable now for thousands of years. Well, if that has kept it stable, imagine what we're looking at. So I think that Katrina and this other bevy of hurricanes now forming up in the Caribbean is just sort of a symptom of a much larger global event underway right now. Not to say it's man's hand, not to say it's not, or what it is or isn't. It's just that it is going on, which is what I've been pleading for years now. That I really don't care which it is because really in the end doesn't matter, does it? It's happening, and we have to prepare to deal with it. And by the way, with regard to Katrina, if you can boil it down to a single, simple lesson, the whole Katrina disaster. To me, it's it is simple relatively complex as it was in detail the real lesson was simple. It's you can only when everything falls apart. Civilization is if it was ever proven, it was proven in this case. Civilization exists across a very held by a very thin thread indeed, and when it breaks down, you can't depend on local government, nor state government, nor federal government, or anybody else. You can only depend on yourself. That's the great lesson of Katrina that you can only depend on yourself to so so. In other words, to whatever extent you can prepare for any sort of disaster like this, do it because when it gets down to crunch time, you're it. You are going to have to take care of your family. You are going to have to take charge of your own life in some way, the best way you can, because there will not be help. It's a hard, cruel thought, I know, but it's the truth. So if there's any lesson you take away from all of this, please take that one away, that you're going to have to depend on yourself. Period. And if help comes, fine, but as likely as not, it won't. Here's another one. These are sort of little crumbs that I think little hints that you put together for a larger picture from `cnn.com`. UN: Antarctic ozone hole nears record size. Antarctic ozone hole that would be from Geneva. The hole in the ozone layer above Antarctica has now grown to near record size this year, suggesting twenty years of pollution controls have thus far had little effect. That's according to the UN, the United Nations, on Friday. In a bulletin on the seasonal depletion of the ozone gas, which filters harmful ultraviolet radiation that can, of course, we know, cause skin cancer and cataracts, the UN's World Meteorological Organization, the WMO, said the hole would peak within a couple of weeks. It will probably not break any records, but it shows that ozone depletion is still going on, and that the so-called ozone recovery has yet to be confirmed. So there you have it. The ozone, ladies and gentlemen, is still depleting despite the best efforts of man. We thought we had that one under control, but the UN is saying, "Oh no, you don't." Few people objected. Now, here's another one that was almost blog stuff, but this actually does come from a news service. Few people objected when police began gathering firearms that they found in abandoned New Orleans homes to prevent them from falling into the hands of criminals, but one gun policy expert says, confiscating guns from law-abiding citizens who remain in the city is increasing the danger posed by criminals. New Orleans' police superintendent, P. Edwin Compass III, explained September 9th that the impending mandatory evacuation of the city was truly mandatory this time, and that residents had to leave for their own safety. Individuals are at a risk of dying, he told the New York Times. There's nothing more important than the preservation of human life, but many residents whose neighborhoods were undamaged by either Hurricane Katrina or the flooding just don't want to leave. Most fear that looters will damage or destroy anything they can't steal, and some of those citizens, as you can imagine, have armed themselves. So it may well be that they're beginning to pick up some guns from houses they say that were abandoned. Well, abandoned really is the wrong word to use, isn't it? There was a mandatory evacuation. The NRA, as you might imagine, just is not happy at all. They said, in part, as was reported last week, in the wake of unspeakable crimes perpetrated by roving armed gangs and individuals, authorities in the New Orleans area seized legal firearms from lawful residents, effectively disarming the very citizenry they are sworn to protect. On Monday, NRA executive vice president Wayne LaPierre and NRA-ILA executive director Chris Cox slammed New Orleans authorities for this incredible, their words, incredible action. What we've seen in Louisiana, the breakdown of law and order in the aftermath of disaster, is exactly, exactly the kind of situation where the Second Amendment was intended to allow citizens to protect themselves. That's LaPierre, quote. He said, "For state, local, or federal government to disarm these good people in their own homes using the threat of imminent deadly force is unthinkable. The NRA will not stand by while guns are confiscated from law-abiding people who are just trying to defend themselves, said Cox, we're exploring every legal option available to protect the rights of the lawful people in New Orleans. It sounded kind of like a firecracker. He told the radio station there on a Friday. Within about five minutes, the carpet began to erupt. Employees, unsure of the cause of the mysterious burning smell, telephoned firefighters, and they, in turn, evacuated the whole building. There were several scorch marks on the carpet. We could hear a crackling noise, a bit like a whip, both inside and outside the building. So this guy, incredible firefighters, cut electricity to the building, thinking the burns might have been caused by some kind of power surge or something, but no clue. After leaving the building, discovered he had scorched a piece of plastic on the roof of his own car. Returned to seek help from the firefighters. We tested his clothes with a static electricity field meter and measured a current of 40,000 volts, voltage actually, which is one step shy of spontaneous combustion, a situation where his clothes would have simply self ignited. Said Barton. So, there you have it. Back in a moment with you. Just one more quick note on the `smeter.net` site, and that is-that's repetitive, isn't it? I don't understand that at all. Shouldn't be doing that. At any rate, one quick note on the Smeter site, and that is: we tape for about eight hours. We record is a proper word for about eight hours when my friends and I are on at night, usually from about eight at night to four in the morning, and then that is then twice repeated during the day. So if you go to the `smeter.net` site and you cannot get in, then have hard and try it later in the day or you know some other part of the day, and you'll simply hear what went on the night before, and it's pretty wild, uncensored, unscripted, and sometimes totally uncontrollable. But it's a lot of fun. All right, to the phones. Wildcard line, you're on the air. Hi.
 
 [00:22:00] Caller 1 (Wes):  
 Hi. This is Wes. How are you tonight?
@@ -83,7 +83,7 @@ Actually, not so much that I mentioned it, but we had a string of callers who be
 Well, just go out and look at the full moon now. It's sure a hell of a lot brighter than it was in the '60s, '70s, and '80s. I mean, that's one thing a lot of people are noticing when they're out of the city. The full moons they comment, you know, hey, look at the full moon. It's brighter. So we got some solar energy that's coming down. Wouldn't you think that this also adds a boost to whatever we decide we want to believe or focus on? It sort of gives us that extra solar boost for either good or bad.
 
 [00:28:21] Art Bell:  
-Oh, gee, I don't know. I worry more that thank you. If there has been a change in solar output, which is measured frequently, by the way, the satellite that measures that about a million miles out is having some difficulty right now. As a result, I believe of the latest large flares from the sun, and so they've got what they describe as a voltage problem. And so, one of the sites where you would normally see the sun from a satellite out there, it's simply not available right now. First time caller line, you are on the air. Hello.
+Oh, gee, I don't know. I worry more that thank you. If there has been a change in solar output, which is measured frequently, by the way, the satellite that measures that about a million miles out is having some difficulty right now. As a result, I believe of the latest large flares from the sun, and so they've got what they describe as a voltage problem. And so, one of the sites where you would normally see the sun from a satellite out there, it's simply not available right now. First-time caller line, you are on the air. Hello.
 
 [00:28:57] Caller 4 (Rob):  
 Hi, Art. This is Rob in Kansas City.
@@ -107,7 +107,7 @@ Oh yes.
 You do.
 
 [00:29:14] Art Bell:  
-Oh, sure. I
+Oh, sure. I -
 
 [00:29:15] Caller 4 (Rob):  
 I would be curious to test it on a windy day as opposed to a calm day.
@@ -125,7 +125,7 @@ Well, what is your theory about what puts the electricity there when there's no 
 I really did. I didn't know if you had a way of testing it or not, but sounds like you've done all the testing.
 
 [00:30:04] Art Bell:  
-Oh yeah. Well, not as much as I would like. Thank you very much. Not as much as I would like to do, but that which I have done is rather conclusive. It's there all the time, cloudy day, clear day, windy day, calm day, doesn't matter. Now there is more when you have clouds with electrical activity in them, obviously, in fact, dangerously more. But of course, I've got that all grounded out for safety. First time caller line, you're on the air. Hi.
+Oh yeah. Well, not as much as I would like. Thank you very much. Not as much as I would like to do, but that which I have done is rather conclusive. It's there all the time, cloudy day, clear day, windy day, calm day, doesn't matter. Now there is more when you have clouds with electrical activity in them, obviously, in fact, dangerously more. But of course, I've got that all grounded out for safety. First-time caller line, you're on the air. Hi.
 
 [00:30:39] Caller 5 (Jeff):  
 Hello.
@@ -176,7 +176,7 @@ Yeah, I want to talk to Art about a psychic experience I had just past my grandm
 Well, I am Art.
 
 [00:32:35] Caller 6:  
-Oh, you're
+Oh, you're -
 
 [00:32:35] Art Bell:  
 Now, see, see. That's something you can't say on the air.
@@ -209,7 +209,7 @@ I think there's no question. There are people with that gift, and there are a lo
 Well, Art. This gift goes on because about three years later, my mother passed away, and I sat down with this lady. And my family is dead set Assembly of God Evangelist Christians, and it's like church for six hours on Sunday and so forth.
 
 [00:34:27] Art Bell:  
-Yes,
+Yes.
 
 [00:34:28] Caller 6:  
 And I've never been a religious man, but I've always been a spiritual man. If you know what I'm saying, so I mean, I've always not necessarily fought my mother on this, but we sort of kept our respectful distances from that. And when she passed away, I went to see the psychic again. It just seems I see her when I'm grief stricken, but she does help through grief. I mean, there's a way when you go through grief, Art. I just believe that when you connect spiritually somehow, whether it takes a medium or whatever, I mean that does help with grief. At least for me, it does.
@@ -218,7 +218,13 @@ And I've never been a religious man, but I've always been a spiritual man. If yo
 I do I agree with that. I think that mediums and people do help with grief, whether their information is really derived in the manner they're suggesting it is or not. And again, I think there is the they are there really are gifted people in this area, and then a lot of charlatans. And by the way, I hope you like the TV show Medium. I love it. I must say the awards did go quite well this year. Just about every show that we love seems to have been awarded, and that includes Medium. Congratulations, Patricia. Actually, I would say my favorite shows, in order, would be House, and Medium, and Boston Legal, and they all, and Lost, and they all came. That's Ramona. She loves Lost. But I'm telling you right now, look for a show called House if you haven't found it yet, and Medium, and Boston Legal, and of course Lost, if you so desire. They're all absolutely superlative shows, and they all walked away with awards, rightfully so. East of the Rockies, you're on the air. Hi.
 
 [00:36:05] Caller 7:  
-Hello. Hello. This is Art Bell, sir?
+Hello.
+
+[00:36:05] Art Bell:  
+Hello.
+
+[00:36:06] Caller 7:  
+This is Art Bell, sir?
 
 [00:36:07] Art Bell:  
 Yeah, be me.
@@ -245,7 +251,7 @@ Well, you know, it's really a problem. I mean, it's a very serious problem, as y
 You can't, especially when you love them, and you can't. They're not wild animals; they're, you know, tame animals. Like I have raccoons out there. I feed raccoons every night, and I go out. There's like 15 raccoons that come around. I give them dog food and what have you, and you feel sorry for them. There's one out there that has a poor guy. He's having trouble breathing, and his tongue is hanging out. And there's really nothing you can do about that. But I've had strays that I've had to take to the vet and have put to sleep that have been attacked by animals out there.
 
 [00:37:30] Art Bell:  
-Yes,
+Yes.
 
 [00:37:30] Caller 7:  
 Some wild dogs got a hold of a cat, and I had to take it in. And there's nothing you can do about it except you know give your heart out, your money out, and do what you can for them, and or try to get them fixed, put them back out again, and you know in areas where people feed them.
@@ -341,13 +347,13 @@ He was pretty loud. We could not make out what it said. And in fact, when I firs
 Okay, we've always talked about people with EVP, and I've got a question. Corey from Minneapolis emailed me and said, "Hey, Art, I'm not sure whether you take." Of course, I take questions from my guests, but he wants to know whether you all have ever picked up the sound of an animal or any animal sounds at all, or what you thought were animal sounds from the other side.
 
 [00:48:16] Barbara McBeath:  
-Yes, we've picked up growling, which sounded like a an animal growl, but although it could have been a person growling, you know, I mean a ghost voice growling. We've also picked up a snarling that sounded like a large mountain lion or cougar or something like that.
+Yes, we've picked up growling, which sounded like an animal growl, but although it could have been a person growling, you know, I mean a ghost voice growling. We've also picked up a snarling that sounded like a large mountain lion or cougar or something like that.
 
 [00:48:42] Art Bell:  
-What about dogs barking, cats meowing, anything of that sort. You know,
+What about dogs barking, cats meowing, anything of that sort?
 
 [00:48:46] Brendan Cook:  
-I don't think we picked up a cat meowing. We have. There's been dogs barking. I do remember outside of a mausoleum one time.
+You know, I don't think we picked up a cat meowing. We have. There's been dogs barking. I do remember outside of a mausoleum one time.
 
 [00:48:53] Art Bell:  
 Really?
@@ -368,7 +374,7 @@ Because a lot of people want to know the answer to that question. If we move on 
 Yeah, and you know I am glad you brought up you know the purposes of doing a radio show and the EVP that we play because you do notice that the EVP that we played on your show has been for the most part fairly loud and you know you may not be able to understand what's being said but you can hear there's a voice there.
 
 [00:49:53] Art Bell:  
-All right,
+All right.
 
 [00:49:53] Brendan Cook:  
 And it's not always that way. There, the majority of the time the EVP we get is very low and very staticy and whispery, almost in the background. You certainly could not play it on the radio, and we don't want people to think that you know this is how EVP sounds all the time because it doesn't always sound like this.
@@ -383,7 +389,7 @@ Exactly.
 How can you not?
 
 [00:50:50] Brendan Cook:  
-I mean, that's how we started. You know, I have always believed in ghosts, but I have never, when you know, when I first heard about EVP, it just sounded nuts to me. Why would you go to a cemetery and talk to yourself till one o'clock in the morning and ask these questions? And you know, God forbid, somebody walks by you and wonders what you're doing, and you know, calls the police, and you end up in a straight jacket. So, I mean, but ultimately,
+I mean, that's how we started. You know, I have always believed in ghosts, but I have never, when you know, when I first heard about EVP, it just sounded nuts to me. Why would you go to a cemetery and talk to yourself till one o'clock in the morning and ask these questions? And you know, God forbid, somebody walks by you and wonders what you're doing, and you know, calls the police, and you end up in a straitjacket. So, I mean, but ultimately,
 
 [00:51:17] Art Bell:  
 How close have you come?
@@ -431,13 +437,13 @@ Well, it's you know it's the same thing. As I mentioned before, I've always beli
 All right, people inevitably are going to say, "What kind of equipment?" If you were to recommend to a beginner, somebody who's going to make their first sojourn to a cemetery or something, and there are a lot of them who will listen tonight and then be willing to give it a try because they want the answer to this ultimate question, just like we all do. Brendan, what would you recommend they have with them? What'll work?
 
 [00:54:29] Brendan Cook:  
-Well, anything that can record sound will work. We, I mean, you can spend as much or as little money on this as you want. So you can go buy, like I said, a twenty dollar recorder from Radio Shack, and as long as you're using a brand new tape, there's nothing wrong with that, but you can also spend. You know, right now, I've got a Vaio laptop set up to do nothing but record for EVP.
+Well, anything that can record sound will work. We, I mean, you can spend as much or as little money on this as you want. So you can go buy, like I said, a $20 recorder from Radio Shack, and as long as you're using a brand new tape, there's nothing wrong with that, but you can also spend. You know, right now, I've got a VAIO laptop set up to do nothing but record for EVP.
 
 [00:54:56] Art Bell:  
 So you're recording on hard drive.
 
 [00:54:58] Brendan Cook:  
-Yes, exactly. And then I've also got an iPod connected to that to store everything else. So
+Yes, exactly. And then I've also got an iPod connected to that to store everything else. So -
 
 [00:55:03] Art Bell:  
 All right.
@@ -446,7 +452,7 @@ All right.
 I mean, you know, we've gotten pretty hard into this as far as equipment goes.
 
 [00:55:08] Art Bell:  
-And then, so the audience knows. So from a simple tape recorder, which would be sufficient, what should a person's expectations be if they go out and they spend several hours, either one of you, and they come home and carefully listen to what they've got? What should their expectations be? Are they going to have to go out once, twice, ten times, a hundred times to get something?
+And then, so the audience knows. So from a simple tape recorder, which would be sufficient, what should a person's expectations be if they go out and they spend several hours, either one of you, and they come home and carefully listen to what they've got? What should their expectations be? Are they going to have to go out once, twice, 10 times, 100 times to get something?
 
 [00:55:31] Barbara McBeath:  
 It just really depends. There's no guarantee that the spot that they choose to go and record is going to have any kind of ghost there.
@@ -476,13 +482,13 @@ Your attitude, okay. Barbara McBeath and Brendan Cook go into really weird place
 No, not at all.
 
 [00:57:20] Art Bell:  
-Not at all. Of course,
+Not at all. Of course.
 
 [00:57:21] Brendan Cook:  
 Wherever there's activity, that's where we go.
 
 [00:57:24] Art Bell:  
-Okay, so now we're going to present to the public what are voices from the other side. Now, sometimes these voices are responsive to what you say, indicating that there's awareness in the present. Pretty strong fact, and sometimes they don't, as though you're just listening into somebody's party line conversation is that correct?
+Okay, so now we're going to present to the public what are voices from the other side. Now, sometimes these voices are responsive to what you say, indicating that there's awareness in the present. Pretty strong fact, and sometimes they don't, as though you're just listening into somebody's party line conversation. Is that correct?
 
 [00:57:47] Brendan Cook:  
 Yes.
@@ -494,10 +500,10 @@ Which is which do you get more of the responsive stuff to something you've said 
 I think the majority of the time we get responsive EVP. I mean things that somehow relate to what we're doing.
 
 [00:58:11] Art Bell:  
-Okay, although you know the human brain can always find some sort of attachment because it struggles to do exactly that. But some of them do seem absolutely very
+Okay, although you know the human brain can always find some sort of attachment because it struggles to do exactly that. But some of them do seem absolutely -
 
 [00:58:23] Barbara McBeath:  
-Clear and they are responding to us.
+Some are very clear and they are responding to us.
 
 [00:58:27] Art Bell:  
 Let's let them decide for themselves. Let's do it, folks. What have we got first?
@@ -521,10 +527,10 @@ Well, they these two women they emailed us oh about a month and a half, two mont
 Oh.
 
 [00:59:41] Brendan Cook:  
-And you know, just paraphrasing what they said in the email, it was one lady that lived there had been scratched repeatedly. She said the day that they wrote the email was the last time that she was scratched, and it was really deep on the back of her neck. Their Wiccan altar that they had when they had gone outside to do some yard work. When they came back in, it had been torn apart and thrown all over the house. There was
+And you know, just paraphrasing what they said in the email, it was one lady that lived there had been scratched repeatedly. She said the day that they wrote the email was the last time that she was scratched, and it was really deep on the back of her neck. Their Wiccan altar that they had when they had gone outside to do some yard work. When they came back in, it had been torn apart and thrown all over the house.
 
 [01:00:12] Barbara McBeath:  
-Also a letter on the inside of their front door on the back of the door that they discovered when they were going to close the door for the day. There was this huge letter on the door, and we they left it on the door for us to see it.
+There was also a letter on the inside of their front door on the back of the door that they discovered when they were going to close the door for the day. There was this huge letter on the door, and we - they left it on the door for us to see it.
 
 [01:00:36] Art Bell:  
 Which was what?
@@ -569,7 +575,7 @@ Right.
 They were quite deep. They were very, very thin, almost like somebody had taken a needle and scratched.
 
 [01:02:19] Art Bell:  
-And finish what she says, and then
+And finish what she says, and then -
 
 [01:02:21] Barbara McBeath:  
 She says, "And this one occurred today. This one and that one occurred last night." And she's talking about the scratches showing up on her neck. And then I say, "Let me see your fingernails." And then it sounds like a child that says, "It ran away."
@@ -593,7 +599,7 @@ It ran away. That's of course another very troubling thing about EVP in general.
 I would say that at least 80% that we get are children.
 
 [01:04:07] Art Bell:  
-Yeah,
+Yeah.
 
 [01:04:08] Brendan Cook:  
 Yeah.
@@ -629,7 +635,7 @@ All right. Did you two get the feeling that you were in the presence of somethin
 I did. I thought, and I don't know if it's so much what these people were involved in, or if it will what was actually there. I mean, the entity that was actually there. I told Barbara when I was going through some of these voices that I had a feeling. I mean, you'll hear a man's voice, you'll hear a woman's voice, you'll hear a child's voice, all from the same house, and I get the feeling this is all the same entity. I don't think this is different voices.
 
 [01:06:03] Art Bell:  
-Really,
+Really?
 
 [01:06:04] Brendan Cook:  
 I just-
@@ -638,7 +644,7 @@ I just-
 It's like Brendan had the impression that it was some entity playing a game with us.
 
 [01:06:11] Art Bell:  
-And you two both feel that the women who were living there opened this door
+And you two both feel that the women who were living there opened this door?
 
 [01:06:19] Barbara McBeath:  
 Without a doubt. Yes.
@@ -653,7 +659,7 @@ Okay. Now this one, this I recorded right after we had finished the initial inte
 Right.
 
 [01:06:42] Brendan Cook:  
-And then you hear a young girl. It's not quite a child, just a young girl that sounds like she says Christian tore her clothes.
+And then you hear a young girl. It's not quite a child, just a young girl that sounds like she says, "Christian tore her clothes."
 
 [01:06:50] Art Bell:  
 Christian tore her clothes.
@@ -689,7 +695,7 @@ So two machines, but only one gets it.
 Yes.
 
 [01:08:08] Art Bell:  
-Got it. All right. I want to do that last one again. It is. It is so clear. It's as Christian tore her clothes. Now listen carefully.
+Got it. All right. I want to do that last one again. It is. It is so clear. It says, "Christian tore her clothes." Now listen carefully.
 
 [01:08:17] Brendan Cook (recording):  
 Still had that plugged in there for a second.
@@ -698,7 +704,7 @@ Still had that plugged in there for a second.
 Wow. All right. So, other than the possibility, and this sounds brutal to say, and I, I'm going to say it anyway, just see what happens. But other than the possibility that the two of you, if not the five of you, have faked something. Ah, that's very harsh. But other than that possibility, I think what you have on, we have on our hands is absolute proof of something on the other side. Now, I'm sure people have accused you of faking things. I mean, the human mind reaches out and demands an explanation for something. I mean, after all, something this incredible requires incredible proof, and you're delivering this incredible proof.
 
 [01:09:18] Brendan Cook:  
-Well,
+Well -
 
 [01:09:18] Art Bell:  
 If it's real,
@@ -725,16 +731,16 @@ So I'm not trying. I don't know if that's true. I, you know, there are a lot of 
 Not so much the concept, but to actually believe in it, and that's where we see a lot of this. You know, we do lectures and things like that, and people say, you know, I've been told that this doesn't exist. So what you're showing me is, and they almost start getting defensive with it because they have it set in their mind that this does not exist, and we're trying to challenge what they believed for so long.
 
 [01:10:20] Art Bell:  
-Yes,
+Yes.
 
 [01:10:21] Brendan Cook:  
-And I think that's really what bothers them. But this whole thing goes back to what we initially said. We don't make any money of this. We don't want to make any money at this. We're never going to make any money at this. And
+And I think that's really what bothers them. But this whole thing goes back to what we initially said. We don't make any money of this. We don't want to make any money at this. We're never going to make any money at this. And -
 
 [01:10:33] Art Bell:  
 Yes, but you could make money.
 
 [01:10:36] Brendan Cook:  
-Yes, we could, and we won't. We will not make money at this. We've said that from day one since we started this group. We don't want
+Yes, we could, and we won't. We will not make money at this. We've said that from day one since we started this group. We don't want money.
 
 [01:10:44] Art Bell:  
 My guess is you've had offers.
@@ -746,13 +752,13 @@ Oh yes, yeah. We've I mean, for anything from book deals, selling our shirts, ch
 Why do you enjoy doing all of that?
 
 [01:11:06] Brendan Cook:  
-It's amazing. It's interesting to do. I
+It's amazing. It's interesting to do. I -
 
 [01:11:10] Barbara McBeath:  
 When you have a ghost experience, a real physical ghost experience, it's unlike anything you'll ever encounter in your life.
 
 [01:11:19] Brendan Cook:  
-I mean, it's-it just defies your logic.
+I mean, it's - it just defies your logic.
 
 [01:11:22] Art Bell:  
 It certainly does defy logic. But only when you look at it in a certain way, perhaps the way you were brought up. All right, let's try and squeeze number three in here if we can.
@@ -764,7 +770,7 @@ Okay, I was talking to the women in the house, and I was suggesting to them to g
 Strange light. Do you think that was in any way referring to anything you said?
 
 [01:12:06] Barbara McBeath:  
-I do not think so, but
+I do not think so, but -
 
 [01:12:08] Brendan Cook:  
 Very well could have been referring to your infrared camera, though.
@@ -779,7 +785,7 @@ So you had infrared radiating?
 Yes.
 
 [01:12:20] Art Bell:  
-Aha! In oh, isn't that fascinating? All right, let's listen.
+Aha! Oh, isn't that fascinating? All right, let's listen.
 
 [01:12:24] Barbara McBeath (recording):  
 Start documentation. Time of day. What the weather's like.
@@ -791,16 +797,16 @@ Whispered. Whispered. So they had an infrared light radiating from the camera, a
 Yes, it was very whispery. But she, even though it was a whisper, she was loud.
 
 [01:13:04] Art Bell:  
-Why would it? Why would it go? Someone on the other side whisper.
+Why would it - why would a ghost, someone on the other side, whisper?
 
 [01:13:11] Barbara McBeath:  
-It could be the possibility that's as loud as she her energy, the energy, you know, was at the time.
+It could be the possibility that that's as loud as she - her energy, the energy, you know, was at the time.
 
 [01:13:21] Art Bell:  
 Well, it takes as much energy to whisper as it does to say something, doesn't it?
 
-[01:13:27] Brendan Cook:  
-You would think so, but you're dealing with an unknown here, so
+[01:13:27] Barbara McBeath:  
+You would think so, but you're dealing with an unknown here, so -
 
 [01:13:31] Art Bell:  
 Sure it does. Every bit as much energy, believe me. Absolutely. So, was there some attempt at being dramatic there? Do you think?
@@ -809,19 +815,25 @@ Sure it does. Every bit as much energy, believe me. Absolutely. So, was there so
 Well, and you know, I really do. Well, it's like I said earlier that the majority of the EVPs we get are very whispery. I mean, what we present on your show are the best of the best of what we record after hours and hours and hours.
 
 [01:13:57] Art Bell:  
-Yes, it is very important the audience understand that these the ones we have heard so far are very clear to me, and I think very clear to the audience. And but do remember these are the best of the best. Out of curiosity, how many hours do you all spend on this every day, every week, every month, whatever.
+Yes, it is very important the audience understand that these the ones we have heard so far are very clear to me, and I think very clear to the audience. And but do remember these are the best of the best. Out of curiosity, how many hours do you all spend on this every day, every week, every month, whatever?
 
-[01:14:17] Barbara McBeath:  
-Oh, good God, boy, that's hard. We've never really timed it. I don't know. I really don't know. It's hours.
+[01:14:17] Brendan Cook:  
+Oh, good God.
+
+[01:14:20] Barbara McBeath:  
+Boy, that's hard. We've never really timed it. I don't know. I really don't know. It's hours.
 
 [01:14:25] Brendan Cook:  
 Basically, our free time is devoted to this. That's just what we do. So, if we're not working, we're working on this.
 
 [01:14:32] Art Bell:  
-So you're talking about hours every day.
+So you're talking about hours every day?
 
 [01:14:35] Brendan Cook:  
-Yes, majority of days, yes.
+Yes.
+
+[01:14:35] Barbara McBeath:  
+The majority of days, yes.
 
 [01:14:38] Art Bell:  
 Wow, that's an awful lot of listening. And for, I mean, do you hear? Again, I'm trying to give the audience some idea of what they might expect if they experiment themselves. How often do you hear something? I know that's hard to answer, and maybe you hear a couple things in a row, but I mean, if you sit there for three hours and you don't hear something, is that a bad session? And I don't for a second think they fake them. I've run through in my mind all of the technical possible explanations, alternative explanations for what we're getting, and I've ruled those out. Therefore, I believe this is the real McCoy. However, there is a slight fly in the ointment for me, and we'll talk about that aspect in just a moment. Fly in the ointment. What do I mean by that? Well, here it is. If there is consciousness and continuation following what we have now, most Christians. Well, why limit it to Christians? The world's population, I think, has it in their mind that there is the traditional picture of, you know, the angel with wings bopping about from nice cloud to nice cloud. There is the image of meeting with relatives who have passed on on the other side, loved ones, pets, all of that. Or perhaps you believe there'll be seventy virgins on the other side. I don't know. You know, it takes that range. But many people believe many things. The problem in the ointment in the fly in the ointment is that what we're hearing tonight and what we always hear when we do EVPs, well, it just doesn't sound somebody like somebody in the middle of seventy virgins, or flying and flitting about from cloud to cloud or any of the rest of that. It sounds, well, in some cases, scary. Scary'd be the right word. So it doesn't meet a lot of expectations of what the other side is like for a lot of people. You two, any comments?
@@ -842,10 +854,13 @@ Yes.
 I think this is just something else that happens. You know personally, I do believe that there is a heaven and hell. I think that's something that's out there, and for whatever reason, these people haven't gone there.
 
 [01:17:45] Art Bell:  
-All right. So your answer is these people aren't there wherever there is yet, but they're also not here. So
+All right. So your answer is these people aren't there wherever there is yet, but they're also not here. So -
 
-[01:17:55] Brendan Cook:  
-Got a foot here, but you know they're still anchored here, and you know there. There's been times and locations that we've gone numerous times, and you know we've recorded the same voice a couple of times, and then all of a sudden the voice just disappears. That person does not appear on our recorders anymore, and we just don't hear it again.
+[01:17:55] Barbara McBeath:  
+They've got a foot here, but you know they're still anchored here.
+
+[01:18:00] Brendan Cook:  
+And you know there - there's been times and locations that we've gone numerous times, and you know we've recorded the same voice a couple of times, and then all of a sudden the voice just disappears. That person does not appear on our recorders anymore, and we just don't hear it again.
 
 [01:18:16] Art Bell:  
 You believe they've moved on?
@@ -871,14 +886,17 @@ Exactly. It's something that's in between,
 [01:19:09] Art Bell:  
 And that something in between has these people on Earth, not necessarily even knowing they're dead.
 
-[01:19:16] Brendan Cook:  
-I believe that's the case in some instances, especially when you look at them interacting with us. And I mean, there's definitely cases where they are aware of us, aware of what we're doing.
+[01:19:16] Barbara McBeath:  
+I believe that's the case in some instances.
+
+[01:19:19] Brendan Cook:  
+Especially when you look at them interacting with us. And I mean, there's definitely cases where they are aware of us, aware of what we're doing.
 
 [01:19:27] Art Bell:  
 Case number four.
 
 [01:19:29] Brendan Cook:  
-Okay. Now this one. This also from the Wiccans' house, and I had just gone into the basement where the lady had said that she felt such an evil presence, and she was being scratched, and you know the door was blowing open and shit.
+Okay. Now this one. This is also from the Wiccans' house, and I had just gone into the basement where the lady had said that she felt such an evil presence, and she was being scratched, and you know the door was blowing open and shut.
 
 [01:19:41] Art Bell:  
 Right.
@@ -890,7 +908,7 @@ And you hear me say, "Is anyone down here?" And then this makes no sense, really
 I want to feed bugs. Ah, okay.
 
 [01:19:56] Brendan Cook (recording):  
-Is anyone down here.
+Is anyone down here?
 
 [01:19:59] Art Bell:  
 Well, that's one of those that I'm not sure that's what I hear, and I don't know if it's as clear to me as that. One more time.
@@ -899,7 +917,7 @@ Well, that's one of those that I'm not sure that's what I hear, and I don't know
 Is anyone down here?
 
 [01:20:22] Art Bell:  
-Okay. And I want to feed the bugs, but you know, that's one of those cases where I can't tell what you've suggested to me. I should hear is what I then hear, or what?
+Okay. And I want to feed the bugs, but you know, that's one of those cases where I can't tell what you've suggested to me I should hear is what I then hear, or what?
 
 [01:20:40] Brendan Cook:  
 Yeah, it is. It's you know, as we've mentioned, this is very subjective. You know, some are very clear, and it's just you don't come to any other conclusion. But there are some that are. I mean, if we say it, that's more than likely what you're going to hear because we've already trained your mind to hear that.
@@ -923,13 +941,13 @@ That spell it for everybody.
 It's G-H-O-S-T-P-I-X dot com.
 
 [01:21:32] Art Bell:  
-All right, and
+All right, and -
 
 [01:21:33] Brendan Cook:  
 Actually, real quick, I do want to announce that we just put the second recording of the Spiricom tapes up there.
 
 [01:21:39] Art Bell:  
-Oh, the whole second half.
+Oh, the whole second half?
 
 [01:21:42] Brendan Cook:  
 The whole second half, the entire hour of it.
@@ -962,31 +980,31 @@ Oh yeah, yeah. I mean, how can it not? It's. I mean, if that's true, I mean, it'
 Have you two ever thought of trying to get into the business of live communication?
 
 [01:22:56] Brendan Cook:  
-We have. Yes, it's been a hard thing. I know we mentioned about two years ago we'd started working with a real time recorder is what we called and it was basically just a tape player that had a second playhead and
+We have. Yes, it's been a hard thing. I know we mentioned about two years ago we'd started working with a real-time recorder is what we called and it was basically just a tape player that had a second playhead and -
 
 [01:23:12] Art Bell:  
-So that you could hear whatever it is live
+So that you could hear whatever it is live.
 
 [01:23:15] Brendan Cook:  
 Exactly. It was about a second delay between the time we said something and the time we actually heard the recording of it.
 
 [01:23:22] Art Bell:  
-All right, and it didn't
+All right.
 
 [01:23:24] Brendan Cook:  
-Work so well.
+And it didn't work so well.
 
 [01:23:25] Art Bell:  
 It didn't work so well.
 
 [01:23:26] Brendan Cook:  
-No, it took a lot of modifying, and we're still now toying with it. But
+No, it took a lot of modifying, and we're still now toying with it. But -
 
 [01:23:31] Art Bell:  
 Okay, you understand, don't you? The concept that Meek worked with the sort of white noise, and you'd have to study the circuitry. But he produced a noise that made it very easy for spirits on the other side of whatever to modulate this white noise or this noise that he created.
 
 [01:23:54] Brendan Cook:  
-Oh yes,
+Oh yes.
 
 [01:23:55] Art Bell:  
 And how about pursuing that?
@@ -1043,7 +1061,10 @@ Yes.
 It also has that odd noise behind it. She didn't put it down. But if you all listen closely to that, there's a kind of a, it's the right word for it, a kind of wavery aspect to the way the voice comes through, and it's very apparent in this one. What do you all think that is?
 
 [01:26:24] Brendan Cook:  
-You know, we hear that from time to time. Not every voice, but there are certain voices that we hear that wavery sound. And there's also we've noticed a popping noise every once in a while before these voices comes in. There's almost like a pop or a click, snap or something.
+You know, we hear that from time to time. Not every voice, but there are certain voices that we hear that wavery sound. And there's also we've noticed a popping noise every once in a while before these voices comes in. There's almost like a pop or a click.
+
+[01:26:39] Barbara McBeath:  
+Snap or something.
 
 [01:26:40] Art Bell:  
 Interesting. So, do you frequently record that pop or click in what you give us here on the radio, or do you just ignore that part? That's very interesting. And do you hear a pop or a click at the end?
@@ -1064,7 +1085,7 @@ Fascinating. Okay, onward and upward. Let's continue. What's next?
 Okay, now this one. I'm still in the basement, and I'm talking to the ghost, which is what we normally do. We treat them like regular people, and you hear me say, "Did you scratch that lady? Why would you do that?" And then this man sounds like he says, "I'm a big freak." Now here's the interesting part about this: this voice and the voice right after that,
 
 [01:27:57] Art Bell:  
-Right,
+Right.
 
 [01:27:58] Brendan Cook:  
 Were recorded within 20 seconds of each other. And this is where I get the feeling, like I told you earlier, that this is the same entity, just acting as different things, because this is a man's voice, and the next voice is a kid's voice.
@@ -1097,10 +1118,10 @@ Yes, it does.
 Why did you scratch that lady? Because I'm a big freak. All right. So look, what's being suggested here? Obviously, we've said this before, is that this place that we're tapped into, whatever you want to call it, is in fact some kind of middle area where people are still here on Earth. Is there any time that you can attach to it? I mean, have you had people that are from hundreds of years ago who still are not gone, or is it usually a recent death or what?
 
 [01:29:42] Brendan Cook:  
-No, we've never really been able to correlate any kind of time with it, other than there's some voices that we record and it's almost in a slang. I mean, a slang that you know maybe was from you know
+No, we've never really been able to correlate any kind of time with it, other than there's some voices that we record and it's almost in a slang. I mean, a slang that you know maybe was from, you know -
 
 [01:29:55] Barbara McBeath:  
-In the last ten, twenty years.
+In the last 10, 20 years.
 
 [01:29:56] Brendan Cook:  
 Yeah, and you know you can correlate it with that because you know well that word wasn't around that long ago. So, but I mean we've never had somebody say you know I lived in a log cabin in 1834 something like that,
@@ -1121,7 +1142,7 @@ Oh yes, that would be wonderful.
 I think ultimately that's our goal. I mean, if we could ever get to the point that the technology is there to do that, I mean that's what we're working for.
 
 [01:30:59] Art Bell:  
-Well, of course, with the right person and the right equipment, you can follow on the Meek trail and give it a try. I think it would be pretty scary stuff to do. Myself. Okay, the next one, number seven.
+Well, of course, with the right person and the right equipment, you can follow on the Meek trail and give it a try. I think it would be pretty scary stuff to do myself. Okay, the next one, number seven.
 
 [01:31:13] Barbara McBeath:  
 All right, this one you will hear Brendan say, and then and this was just shortly after the last voice. You will hear Brendan say, "Did you do it to hurt her or to scare her?" And it sounds like a child that said she did hurt me.
@@ -1129,11 +1150,11 @@ All right, this one you will hear Brendan say, and then and this was just shortl
 [01:31:34] Art Bell:  
 Okay, here we go.
 
-[01:31:35] EVP recording:  
-Did you do it to hurt her or to scare her? She did hurt me.
+[01:31:35] Brendan Cook (recording):  
+Did you do it to hurt her or to scare her?
 
 [01:31:49] Art Bell:  
-Is that what you all are hearing at the end? Again, it's a little tough, but once suggested, clearly you do hear that. One more time.
+"She did hurt me." Is that what you all are hearing at the end? Again, it's a little tough, but once suggested, clearly you do hear that. One more time.
 
 [01:31:59] Brendan Cook (recording):  
 Did you do it to hurt her or to scare her?
@@ -1157,7 +1178,7 @@ Can you capsulize your feelings about these two women? Were you being leveled wi
 Yeah, I had a sense that they were telling the truth. It was something that was- afraid of them, and I mean that they were afraid of. And with talking with them, they didn't really realize what they were dealing with.
 
 [01:33:57] Art Bell:  
-Got it. All right, hold tight. By the way, once again, if you want a sneak peek into the world of shortwave radio, it's free. It's a free site called `Smeter.net`. `www.smeter.net`. Day or night, it doesn't matter. You can check out the site, and there's several receivers that will introduce you into the world of short wave. In the meantime, Brendan Cook, Barbara McBeath are here, and again, with respect to the nature of the things that we're hearing, some of them are quite frightening. You two, this is not a very appealing area where these people are, or it doesn't seem like it is. It seems, at times, to me, and maybe that's just negative old me, but it seems more negative than positive and scary than fun.
+Got it. All right, hold tight. By the way, once again, if you want a sneak peek into the world of shortwave radio, it's free. It's a free site called `smeter.net`. `www.smeter.net`. Day or night, it doesn't matter. You can check out the site, and there's several receivers that will introduce you into the world of short wave. In the meantime, Brendan Cook, Barbara McBeath are here, and again, with respect to the nature of the things that we're hearing, some of them are quite frightening. You two, this is not a very appealing area where these people are, or it doesn't seem like it is. It seems, at times, to me, and maybe that's just negative old me, but it seems more negative than positive and scary than fun.
 
 [01:34:59] Brendan Cook:  
 Yeah, yeah, definitely. This, I mean, these two women were definitely afraid of where they were at, and we could feel that as soon as we went into the house. You know, I don't feel anything. I'm definitely not a psychic or sensitive or whatever you call it, but when we walked into the house, I mean, it just it didn't feel good. I mean, you knew something bad was going on there. So, I mean, I almost felt bad for them in a way because they, like Barbara said, they didn't know what they were getting into, and now they're stuck dealing with it.
@@ -1178,16 +1199,16 @@ All right. Well, this one I was down another section of the basement again, and 
 Oh, wonderful! Here we go.
 
 [01:36:34] Brendan Cook (recording):  
-Anyone here? They want to talk to me.
+Anyone here? Do you want to talk to me?
 
 [01:36:39] Art Bell:  
 Oh my. Oh my goodness, that's almost too clear this time in my mind. It clearly says there was blood. There was blood. Well, all right. Listen one more time.
 
 [01:36:57] Brendan Cook (recording):  
-Anyone here? They want to talk to me.
+Anyone here? Do you want to talk to me?
 
 [01:37:06] Art Bell:  
-All right, comments.
+All right, comments?
 
 [01:37:08] Brendan Cook:  
 Well, listen to the way she says blood.
@@ -1289,7 +1310,7 @@ Well, the first thing, and then this is the thing that struck me right off is th
 Is there interaction going on between these entities? Have you learned that?
 
 [01:42:37] Brendan Cook:  
-Yes,
+Yes.
 
 [01:42:38] Barbara McBeath:  
 We have recorded what sounds like conversation between two entities.
@@ -1304,10 +1325,10 @@ Exactly.
 Exactly.
 
 [01:43:07] Barbara McBeath:  
-I believe if you don't get your ducks in a row before you pass on, they're still going to be disheveled in your consciousness when you pass. And
+I believe if you don't get your ducks in a row before you pass on, they're still going to be disheveled in your consciousness when you pass.
 
 [01:43:18] Brendan Cook:  
-You know, every EVP session we have ever done, one of our standard questions that we always ask is, "What is it like where you're at?"
+And you know, every EVP session we have ever done, one of our standard questions that we always ask is, "What is it like where you're at?"
 
 [01:43:26] Art Bell:  
 Uh huh.
@@ -1349,10 +1370,10 @@ I advise them to start researching what Wiccan is, not the new, not the new age 
 Well, and I'm sure Art, you remember. In fact, we were talking about this tonight. I'm sure you remember Harlot the Witch and all that. Of course, I think that's a lot of what these people don't understand.
 
 [01:44:43] Art Bell:  
-But now, wait just a moment. A lot of people are going to be very upset. Harlot the Witch, actually the Satanist by her own description, was it wasn't just Wiccan. Now Wiccan, a lot of people are going to write emails and be very upset because most Wiccans view themselves as
+But now, wait just a moment. A lot of people are going to be very upset. Harlot the Witch, actually the Satanist by her own description, was it wasn't just Wiccan. Now Wiccan, a lot of people are going to write emails and be very upset because most Wiccans view themselves as -
 
 [01:45:06] Brendan Cook:  
-White witches,
+White witches.
 
 [01:45:07] Art Bell:  
 Very positive people. Right? Oh yes, yeah. Not at all. Like I mean, to make that comparison is to make a giant leap that we ought not make. That that young lady was, you know, a Satanist. I mean, hail Satan, all that sort of thing. She said that she was going to take her son to hell with her, and it was very dramatic.
@@ -1394,7 +1415,7 @@ Well, it depends on if they've continued doing what they were doing and have not
 So, what kind of specific precaution would you talk about, for example?
 
 [01:47:58] Brendan Cook:  
-Well,
+Well -
 
 [01:48:00] Barbara McBeath:  
 See, this is out of our realm.
@@ -1487,7 +1508,7 @@ No question about it. No question about it. So, we're about to take a break. But
 Yes, pictures, videos. Well, we have all sorts of stuff.
 
 [01:53:54] Art Bell:  
-`Ghostpix.com`. That's G-H-O-S-T-P-I-X.
+`ghostpix.com`. That's G-H-O-S-T-P-I-X.
 
 [01:54:00] Brendan Cook:  
 That's correct.
@@ -1526,7 +1547,7 @@ I kind of refer to it as like a. At well, now I can't think of the word.
 Purgatory?
 
 [01:55:31] Barbara McBeath:  
-No, no. I just feel like it's like almost a different dimension. It's a
+No, no. I just feel like it's like almost a different dimension. It's a -
 
 [01:55:39] Art Bell:  
 Oh, I think clearly it's another dimension.
@@ -1550,10 +1571,10 @@ Let's check it out. Here we go. Oh yeah, that's a woman humming, and oh yeah, I 
 Exactly.
 
 [01:57:34] Art Bell:  
-You know, I look. I hate to come back to this, but the only explanation that's even possibly available to me at this point, and I know it sounds rude, is that you guys are faking this. If you're not faking this stuff, then, then, then this is real because, you know, I know you're careful. I know you take care with the machines you use, the electronic devices you use, all the rest of it. But this is just too damn good. Well, so it's either faked or it's a real McCoy. And
+You know, I look. I hate to come back to this, but the only explanation that's even possibly available to me at this point, and I know it sounds rude, is that you guys are faking this. If you're not faking this stuff, then this is real because, you know, I know you're careful. I know you take care with the machines you use, the electronic devices you use, all the rest of it. But this is just too damn good. Well, so it's either faked or it's a real McCoy.
 
 [01:58:12] Brendan Cook:  
-You do have to ask that.
+And you do have to ask that.
 
 [01:58:14] Art Bell:  
 I mean, I am asking that.
@@ -1568,10 +1589,10 @@ You have the luxury of knowing you didn't fake it.
 Well, well, yeah, that's definitely.
 
 [01:58:32] Art Bell:  
-I mean, what do you say to somebody out there who says, "Okay, they're faked." I mean, and
+I mean, what do you say to somebody out there who says, "Okay, they're faked?" I mean -
 
 [01:58:36] Brendan Cook:  
-You have to ask yourself why. I mean, what do we have to gain by that?
+And you have to ask yourself why. I mean, what do we have to gain by that?
 
 [01:58:40] Art Bell:  
 I mean, I do ask myself that.
@@ -1583,7 +1604,7 @@ I mean, with as much as we put into doing this, and you know, maintaining the we
 What can come of this, Brendan? Where can this go? I mean, okay, let's take the working assumption; it's real. Where can this go? Can we develop a ongoing talk, a relationship with the other side? Can we begin understanding, breaking down the barriers between here and the other side, or is it always going to be at a distance like this? You know, just getting little snatches and pieces.
 
 [01:59:33] Barbara McBeath:  
-You see, and that's the problem because I mean, you've got well, you know, it
+You see, and that's the problem because I mean, you've got well, you know, it -
 
 [01:59:41] Barbara McBeath:  
 It might be very different ten years from now as the technology develops, where whole conversations can be taking place.
@@ -1606,11 +1627,11 @@ Okay. On this next one, you're going to hear Brendan dropped his flashlight, and
 [02:00:31] Art Bell:  
 Here it comes.
 
-[02:00:33] EVP recording:  
-Oh, I can't do this.
+[02:00:33] Brendan Cook (recording):  
+Oh, that can't be good.
 
 [02:00:35] Art Bell:  
-Oh God, that's clear. Too clear. I agree. That is, it is very disturbing. The way he said it, or the way-I'm sorry-the way she said it. Clearly, a woman's voice. It was almost in a. It was almost as if somebody had been interrogating her, and she, in disgust, there was a kind of a disgust in her voice. If you listen carefully, list do listen carefully. Kind of a disgust in her voice. Here you go.
+Oh God, that's clear. Too clear. I agree. That is, it is very disturbing. The way he said it, or the way - I'm sorry - the way she said it. Clearly, a woman's voice. It was almost in a. It was almost as if somebody had been interrogating her, and she, in disgust, there was a kind of a disgust in her voice. If you listen carefully, do listen carefully. Kind of a disgust in her voice. Here you go.
 
 [02:01:13] Brendan Cook (recording):  
 Oh, that can't be good.
@@ -1619,7 +1640,7 @@ Oh, that can't be good.
 You guys get the same thing?
 
 [02:01:23] Barbara McBeath:  
-Yes, it sounds like she's mad about it, disgusted about it, or something. But she's.
+Yes, it sounds like she's mad about it, disgusted about it, or something. But she's -
 
 [02:01:31] Art Bell:  
 He broke my neck. God, what a line. Okay, I don't know what else to do other than to just keep going. Otherwise, I sort of dwell on the fact that it all seems. It all seems so damn negative. So let's keep going. Number twelve.
@@ -1673,7 +1694,7 @@ Yes.
 Okay, number thirteen.
 
 [02:04:51] Barbara McBeath:  
-On this next one, you will hear Brendan say, "We are we're at the Exchange Building, and we're looking to see if there's any evidence of a water basin or anything like that." And then a male a male's voice says, "You hate me."
+On this next one, you will hear Brendan say, "We are we're at the Exchange Building, and we're looking to see if there's any evidence of a water basin or anything like that." And then a male's voice says, "You hate me."
 
 [02:05:09] Art Bell:  
 Here we go.
@@ -1682,7 +1703,7 @@ Here we go.
 We're at the Exchange Building, and we're looking to see if there is any go into a water basin or anything like that.
 
 [02:05:24] Art Bell:  
-All right, I'm listen. I'm not an expert at this, but there's more than you hate me there.
+All right, I'm - listen. I'm not an expert at this, but there's more than "you hate me" there.
 
 [02:05:38] Barbara McBeath:  
 Yes, there is.
@@ -1691,7 +1712,7 @@ Yes, there is.
 I can't make out what it is, but I can hear more syllables coming forth than you hate me. Even if you were to drag that out, you hate me. There was more there than that.
 
 [02:05:52] Barbara McBeath:  
-To me, it sounds like he does like a you hate me. You know, like a growl or
+To me, it sounds like he does like a "you hate me." You know, like a growl or -
 
 [02:06:00] Art Bell:  
 Let me try it from that perspective.
@@ -1727,7 +1748,7 @@ Yes. Oh yes.
 All right. Number fourteen.
 
 [02:07:49] Brendan Cook:  
-Okay. Now this one, what was odd is as I was recording with the laptop, it started stopping as I was recording, just for no reason. It would just stop recording, and I'd have to go restart it and get it going again. And it had just done that, and I started again. You hear me say, "Testing one two." We've got it going again, and I walk off. And as I'm walking off, you hear a kid say, "I was really swimming."
+Okay. Now this one, what was odd is as I was recording with the laptop, it started stopping as I was recording, just for no reason. It would just stop recording, and I'd have to go restart it and get it going again. And it had just done that, and I started again. You hear me say, "Testing one, two. We've got it going again," and I walk off. And as I'm walking off, you hear a kid say, "I was really swimming."
 
 [02:08:17] Art Bell:  
 Really.
@@ -1744,8 +1765,11 @@ I and see, and I don't know if I'm just wanting to put that together with that d
 [02:08:30] Art Bell:  
 But swimming doesn't sound like drowning.
 
-[02:08:32] Brendan Cook:  
-No, it doesn't. No, but just listen to it and see which one you hear.
+[02:08:32] Barbara McBeath:  
+No, it doesn't.
+
+[02:08:33] Brendan Cook:  
+No, but just listen to it and see which one you hear.
 
 [02:08:36] Art Bell:  
 No problem. Here we go.
@@ -1763,7 +1787,7 @@ We've had people say that they hear drowning instead of swimming. We hear the sw
 I hear swimming clearly. One more time. Listen very carefully, and here's what I would recommend you do as you listen to it this time, folks. Try to actually assign drowning. That's what I did. I tried to set up. I'm going to hear drowning in my head. I didn't. I heard swimming. Here we go.
 
 [02:09:27] Brendan Cook (recording):  
-All right. Testing one two. We've got it going again.
+All right. Testing one, two. We've got it going again.
 
 [02:09:40] Art Bell:  
 I couldn't make drowning work.
@@ -1778,7 +1802,7 @@ Okay, so I was really swimming, and again, a child. The whole child thing is jus
 No, it is not. And the only rational explanation that I can come up with,
 
 [02:10:07] Art Bell:  
-Yes,
+Yes.
 
 [02:10:08] Barbara McBeath:  
 Is maybe they are able to put themselves back as they were when they were a child, and so the voice, however it gets implanted on a tape or a digital whatever recording, if they are recalling themselves as a child, the voice comes out as a child. That's the only thing that I can explain.
@@ -1847,7 +1871,7 @@ So I know Leanna was saying that there was basins in some of the rooms, and that
 It's so cold. It's so cold. That's certainly inspiring. It's so cold. Why did you choose to include Brendan's words after the EVP? I'm curious.
 
 [02:14:16] Brendan Cook:  
-You know, I think when you're doing this, it helps to get some kind of
+You know, I think when you're doing this, it helps to get some kind of -
 
 [02:14:20] Art Bell:  
 Reference.
@@ -1859,7 +1883,7 @@ Yeah, a context of what's going on. I mean, to play the voice by itself. Yes. Be
 Okay. All right. Number sixteen.
 
 [02:14:37] Brendan Cook:  
-Okay. Now this one, I was actually downstairs in the Exchange Building, and I'm asking Roger. I say, Hey, Roger, can you hand me that flashlight? And then it sounds like a kid saying, "You're so horrible." And then I say, "Thank you," because Roger just handed me the flashlight.
+Okay. Now this one, I was actually downstairs in the Exchange Building, and I'm asking Roger. I say, "Hey, Roger, can you hand me that flashlight?" And then it sounds like a kid saying, "You're so horrible." And then I say, "Thank you," because Roger just handed me the flashlight.
 
 [02:14:52] Art Bell:  
 Here we go.
@@ -1880,25 +1904,25 @@ So context really is important, and in this context, he certainly was not thanki
 Hey, Roger, can you hand me the flashlight? Thank you.
 
 [02:15:26] Art Bell:  
-You're so horrible. I think that was quite clear, and again, kind of on the negative side of things. So
+You're so horrible. I think that was quite clear, and again, kind of on the negative side of things. So -
 
 [02:15:40] Brendan Cook:  
 Yeah, it's definitely a little bit negative.
 
 [02:15:44] Art Bell:  
-Yeah, a little bit negative blood.
+Yeah, a little bit negative. Blood.
 
 [02:15:46] Brendan Cook:  
 I do want to mention some horrible yes about this.
 
 [02:15:49] Art Bell:  
-Yes,
+Yes.
 
 [02:15:50] Brendan Cook:  
 You'll notice a lot of these voices come in when you know nobody's talking, or at the end or beginning of sentences, things like that.
 
 [02:15:56] Art Bell:  
-Yes,
+Yes.
 
 [02:15:57] Brendan Cook:  
 And that that certainly does not always happen. A lot of times, and it really upsets us when it happens. We have this great voice, great loud voice, that's talking right over us, and there's just I mean you can't use it.
@@ -1906,8 +1930,11 @@ And that that certainly does not always happen. A lot of times, and it really up
 [02:16:10] Art Bell:  
 I can imagine. Yes, I can imagine there would be many instances of that.
 
-[02:16:16] Brendan Cook:  
-There's too many. There's way too many, and it really upsets us when we have this great voice, but it's just going right over us.
+[02:16:16] Barbara McBeath:  
+There's too many.
+
+[02:16:17] Brendan Cook:  
+There's way too many, and it really upsets us when we have this great voice, but it's just going right over us.
 
 [02:16:23] Art Bell:  
 But I understand that it would occur if the people involved were not in a contemporary conversation with you.
@@ -1919,7 +1946,7 @@ And that's true. Yes, definitely.
 A big, big question that we've had. I mean, how many, how often do you get these? What we call in radio doubles.
 
 [02:16:39] Brendan Cook:  
-You know, I it's hard. I would say probably 50%, but
+You know, I it's hard. I would say probably 50%, but -
 
 [02:16:48] Art Bell:  
 See that really goes then to the theory that it's not a contemporary interaction, but it's just a sort of a glimpse at two worlds, and you're catching little bits of what's coming from another world, and half the time, by your own admission, it collides with something you're saying
@@ -1931,7 +1958,7 @@ Exactly,
 And becomes unusable.
 
 [02:17:07] Brendan Cook:  
-And I think that's more into like a residual haunting kind of deal, whereas just something being played over and over.
+And I think that's more into like a residual haunting kind of deal, where it's just something being played over and over.
 
 [02:17:14] Art Bell:  
 All right, a lot of people with questions. Wildcard line, you're on the air with GIS.
@@ -1952,7 +1979,7 @@ There you go.
 Great show, Art. My question to your guests is: Do you ever ask these earthbound entities the date of their birth?
 
 [02:17:33] Barbara McBeath:  
-Oh yes,
+Oh yes.
 
 [02:17:33] Brendan Cook:  
 Yes we have.
@@ -2045,7 +2072,13 @@ On your show,
 Yes, sir.
 
 [02:20:14] Caller 10:  
-Concerning entity that had visited me, yes, and he gave me a prayer to say. And at that time, the entity had left, but just recently, my granddaughter had seen something that really freaked me out.
+Concerning an entity that had visited me.
+
+[02:20:17] Art Bell:  
+Yes.
+
+[02:20:18] Caller 10:  
+And he gave me a prayer to say. And at that time, the entity had left, but just recently, my granddaughter had seen something that really freaked me out.
 
 [02:20:31] Art Bell:  
 And so, you think it's back?
@@ -2117,7 +2150,10 @@ And it leads me to believe that it is some acoustic deal, and a lot of that is b
 I wonder if it could be that the sound that is produced is actually in the audible range, but that perhaps the entity can only get it. It's so weak that it can only get it right in front of that mic or right involved in that mic, some somehow or another. Does that seem reasonable?
 
 [02:23:40] Brendan Cook:  
-Well, yeah, it's definitely a possibility. Very possible.
+Well, yeah, it's definitely a possibility.
+
+[02:23:42] Barbara McBeath:  
+Very possible.
 
 [02:23:44] Art Bell:  
 And that's why sometimes every now and then you actually audibly hear these. Correct?
@@ -2126,7 +2162,7 @@ And that's why sometimes every now and then you actually audibly hear these. Cor
 That's correct. You don't expect to, but there are occasions that we do.
 
 [02:23:55] Art Bell:  
-Got it. First time caller line. You're on the air with Brendan Cook and Barbara McBeath. Hi.
+Got it. First-time caller line. You're on the air with Brendan Cook and Barbara McBeath. Hi.
 
 [02:24:01] Caller 12:  
 Hello.
@@ -2159,7 +2195,7 @@ Maybe if Uncle Joe was kind of a rotten, disturbed guy, you're more likely to be
 I don't. Maybe if he was in prison.
 
 [02:25:10] Art Bell:  
-Sorry, I mean it's an it's a reasonable observation made on a lot of the recent materials.
+Sorry, I mean it's an - it's a reasonable observation made on a lot of the recent materials.
 
 [02:25:18] Brendan Cook:  
 Yes, it is definitely.
@@ -2186,10 +2222,16 @@ The Theosophists and Gnostics say that there are when we die, there are two part
 And we have, I mean, we have definitely heard of that, and it would go to show. I mean, as we said before, the personality survives. So the way you acted continues when you pass on, and that would certainly make sense with what you're saying.
 
 [02:26:26] Caller 13 (Scarek):  
-Well, what they're saying though is that the personality is actually left behind. Yes, memories and personality are sort of left behind and go into this new. Well, maybe not the personality per se, but it the mind the memories are left behind.
+Well, what they're saying though is that the personality is actually left behind.
+
+[02:26:31] Brendan Cook:  
+Yes.
+
+[02:26:32] Caller 13 (Scarek):  
+Memories and personality are sort of left behind and go into this new. Well, maybe not the personality per se, but it - the mind, the memories are left behind.
 
 [02:26:46] Brendan Cook:  
-Exactly, the memories are really what makes up your personality. That's
+Exactly, the memories are really what makes up your personality. That's -
 
 [02:26:50] Art Bell:  
 Yeah, that's a true statement, isn't it? Your memories are your personality. You are correct. Yes. Huh. All right. East of the Rockies, you're on the air with the GIS. Good morning. Hello.
@@ -2258,4 +2300,4 @@ Well, as always with you two, it's a pleasure to have you on the air. It's alway
 I sleep real good.
 
 [02:29:46] Art Bell:  
-Do you now? Well, the nature of what we've been hearing tonight wouldn't cause me to sleep well at all if I had to give it a whole lot of thought. So, kind of like a cop who has to forget a lot of bad things that happened to him during the day. I'm going to say goodbye to you two and try to forget some of what I've heard. Listen, thank you both for being here, and we will of course do it again. Okay, have a good night. Take care of everybody. It's been another grand weekend or weekend day for me, and I will see you next Sunday and or at `Smeter.net`, whichever comes first. That's it for tonight. It's just an absolute blast to be here with you, and it's what I consider to be I say it many times at the beginning of the show a rare opportunity to share this time with you.
+Do you now? Well, the nature of what we've been hearing tonight wouldn't cause me to sleep well at all if I had to give it a whole lot of thought. So, kind of like a cop who has to forget a lot of bad things that happened to him during the day. I'm going to say goodbye to you two and try to forget some of what I've heard. Listen, thank you both for being here, and we will of course do it again. Okay, have a good night. Take care of everybody. It's been another grand weekend or weekend day for me, and I will see you next Sunday and or at `smeter.net`, whichever comes first. That's it for tonight. It's just an absolute blast to be here with you, and it's what I consider to be I say it many times at the beginning of the show a rare opportunity to share this time with you.
