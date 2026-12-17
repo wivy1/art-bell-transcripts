@@ -400,7 +400,7 @@ Okay, so I called up Greer's operation in Charlottesville, Virginia, and I asked
 Right?
 
 [00:39:06] Seth Shostak:  
-Of course, if Frank Drake had known that we'd pick up a signal, Frank Drake would be you know he'd have a Nobel Prize on his mantel today. And they didn't let me talk to Greer actually, and in the end they just stonewalled me. They said, well, he's busy, and I said, well, could you just at least send me an email? Just have him tell me a date or a location where he heard this information, just so I can verify it.
+Of course, if Frank Drake had known that we'd pick up a signal, Frank Drake would be you know he'd have a Nobel Prize on his mantel today. And they didn't let me talk to Greer actually, and in the end they just stonewalled me. They said, "Well, he's busy," and I said, "Well, could you just at least send me an email? Just have him tell me a date or a location where he heard this information, just so I can verify it."
 
 [00:39:31] Art Bell:  
 Yes,
