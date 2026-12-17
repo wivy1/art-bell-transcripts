@@ -512,7 +512,7 @@ Has the government said anything yet about this, or have they? Are they seeing i
 Yeah, they're seeing it tonight along with you. I don't expect them to say anything unless it gets into a major news cycle or the internet goes nuts over it somewhere. Oh,
 
 [00:58:23] Art Bell:  
-The internet will go nuts over it. All right, I say take Keith Rolland, take him now. I had nothing to do with poor Keith. He's suffering lots of slings and arrows. He might as well go to the pokey. Yeah, this thing is awful. It's really awful. And I think now that people realize this is the first time that this is being seen, there's going to be a sort of a period of time now that's going to go by. People are going to rush up there by the Gazillions and watch it and come to their own conclusions. But I'm not a rocket scientist. I look at it and I know what I'm looking at. Right,
+The internet will go nuts over it. All right, I say take Keith Rowland, take him now. I had nothing to do with poor Keith. He's suffering lots of slings and arrows. He might as well go to the pokey. Yeah, this thing is awful. It's really awful. And I think now that people realize this is the first time that this is being seen, there's going to be a sort of a period of time now that's going to go by. People are going to rush up there by the Gazillions and watch it and come to their own conclusions. But I'm not a rocket scientist. I look at it and I know what I'm looking at. Right,
 
 [00:59:06] William Birnes:  
 And the disc itself stamped on the disc is the word declassified. So this isn't even a top secret video anymore because the government itself declassified it,
