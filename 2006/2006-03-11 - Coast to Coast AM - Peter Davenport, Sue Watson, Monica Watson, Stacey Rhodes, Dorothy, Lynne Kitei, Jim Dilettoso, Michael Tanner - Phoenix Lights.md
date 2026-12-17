@@ -895,7 +895,7 @@ Oh, I see. Something we had done that would, and the major announcement would be
 [01:01:09] Sue Watson:  
 Right.
 
-[01:01:10] Unknown Speaker 1:  
+[01:01:10] Sue Watson:  
 Right.
 
 [01:01:10] Art Bell:  
@@ -1300,7 +1300,7 @@ Once again, Doctor Lynne Kitei, and Doctor, it's always fascinating to know what
 [01:32:18] Lynne Kitei:  
 Well, there's so much more to the story than March 13th. Actually, two months before the mass sighting, the lights came back, and of course, the two years in between, I did wonder what this advanced technology was. If I would ever find out what we saw, what it was all about.
 
-[01:32:33] Unknown Speaker 2:  
+[01:32:33] Unknown Speaker 1:  
 Right.
 
 [01:32:33] Lynne Kitei:  
@@ -1875,7 +1875,7 @@ Yes.
 [02:21:14] Peter Davenport:  
 It's a local homicide or yes accidental death of some variety. Don't know that foul play was involved, but the mutilation suggests almost certainly there was, and it would not have fallen under federal jurisdiction. There was no kidnapping across a state line, etc. Now it gets even more interesting, Art. It is asserted that the some two hundred members of that search party, which had who had just scoured the mountain top. By the way, the body was found very close to Mr. Sees' house, only about one or two hundred meters from the house he had left at five o'clock that Sunday morning. Oh, well, the interesting thing is, it is asserted by people with whom I've corresponded, who allege to have been members of that search party, that all of the members of the search party were ordered to go to a local fire station, where they were told that under no circumstance would they talk about this case or that search.
 
-[02:22:24] Unknown Speaker 2:  
+[02:22:24] Unknown Speaker 1:  
 Huh?
 
 [02:22:25] Peter Davenport:  
