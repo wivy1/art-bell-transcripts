@@ -188,7 +188,7 @@ Can't make use of the last couple of moments before the bottom of the hour to go
 
 We well understand most of you don't have a computer, so in the next issue of our newsletter, we're publishing all five photographs by special permission from Ray Santilli in London. If you want the newsletter, it is $29.95 a year. As long as you order now, you'll get the issue with the photos. Have I said enough to get the newsletter? The number is 1-800-917-4278. That's 1-800-917-4278. Or send a check or money order for $29.95 to newsletter 744 East Pine Street, P-I-N-E, Central Point, Oregon, zip code 97502. Newsletter 744 East Pine, Central Point, Oregon, 97502. Max the
 
-[00:19:29] Ross Mitchell:  
+[00:19:29] Ross Mitchell (recording):  
 First time callers, area code 702-727-1222 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:25] Art Bell:  
