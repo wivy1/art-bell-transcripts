@@ -92,7 +92,7 @@ I know, and I've always wondered about that. Well, this guy that did this within
 No, it was probably your cloven footed friend that shoved you. Interesting. This world is full of so many things that we just don't understand. But now, perhaps we do understand one of the things that actually did happen. How big a story is this? Does it get any bigger? Short of the second coming, I don't think so. A wild card line. You're on the air. Good morning.
 
 [00:26:39] Caller 3:  
-Oh, good. This Coast to Coast?
+Oh, good. Is this Coast to Coast?
 
 [00:26:41] Art Bell:  
 It is yes.
@@ -185,7 +185,7 @@ Yes, sir.
 Are we only quoting on the Roswell incident?
 
 [00:32:16] Art Bell:  
-You have something to quote, or you mean talking about?
+You have something to quote, or you mean talking about it?
 
 [00:32:19] Caller 5:  
 No, in reference to yes.
