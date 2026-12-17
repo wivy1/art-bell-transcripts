@@ -2366,10 +2366,10 @@ It's such a firm, fixed belief, and they're quick to say, "Oh, we don't believe 
 Yes, they do.
 
 [02:07:00] Art Bell:  
-Sure. East of the Rockies, you're on the air with Kathleen Keating. Hello.
+Sure. East of the Rockies, you're on the air with Kathleen Keating.
 
 [02:07:05] Caller 27 (Val):  
-Hello. Good morning.
+Hello. Hello. Good morning.
 
 [02:07:06] Art Bell:  
 Yes, good morning.
