@@ -1558,7 +1558,7 @@ Yes, absolutely. That's a quote. You can quote Swami Rama on that. And he went i
 [01:36:37] Art Bell:  
 Okay, hold on. We're at a break point. So there is something separate, folks.
 
-[01:36:44] WPRO Announcer:  
+[01:36:44] WPRO Announcer (recording):  
 This is Coast to Coast with Art Bell. Mega Ocean State dittos: Rush Limbaugh, noon to three on News Talk Radio 630 WPRO. Southern New England depends on WPRO's exclusive AccuWeather forecast.
 
 [01:37:13] AccuWeather Forecaster:  
