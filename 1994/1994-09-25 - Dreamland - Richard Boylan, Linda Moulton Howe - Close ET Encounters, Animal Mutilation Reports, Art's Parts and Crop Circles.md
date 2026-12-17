@@ -350,22 +350,22 @@ I also want to let him and all the others out there know that we've just formed 
 
 The point of this is to pull together all of these professionals who are sitting out there: psychiatrists, psychologists, mental health specialists, hypnotherapists, social workers, physicians, and others who are sitting in isolation in towns and villages around this country and indeed around the world, scratching their heads, puzzled because this patient comes in and after they trust him, looks around kind of furtively and says, "Doc, you probably won't believe this, but last night there was this you know individual standing in the corner of my room and all the place was lit up and and I went out through the window and the window didn't even bother to open. You know, the E.T. I went right out through the closed window pane glass," and on and on. You know, one of these typical accounts.
 
-All of these poor therapists and medical professionals sitting out here in isolation. We need to come together, be there for each other. Pool all the information we're getting in in one place and develop and advance the art of of how to rapidly and briefly debrief and and help people move rapidly through the strangeness and the scariness and the unusualness of the experience to a place of settledness and and and resolvedness.
+All of these poor therapists and medical professionals sitting out here in isolation. We need to come together, be there for each other. Pool all the information we're getting in in one place and develop and advance the art of how to rapidly and briefly debrief and help people move rapidly through the strangeness and the scariness and the unusualness of the experience to a place of settledness and resolvedness.
 
 [00:41:42] Art Bell:  
-All right, Doctor, we've got we've got to hold it there. We're at the top of the hour. Stay right there. We'll be back to you. Doctor Richard Boylan is my guest. More in a moment.
+All right, Doctor, we've got to hold it there. We're at the top of the hour. Stay right there. We'll be back to you. Doctor Richard Boylan is my guest. More in a moment.
 
 [00:42:36] Unknown Speaker 1:  
-Talk one and two.
+Talk 102.
 
 [00:42:45] Ross Mitchell:  
-The Kingdom of Nye, you're hearing Dreamland with Art Bell.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 
 [00:42:55] Ross Mitchell:  
 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:43:12] Art Bell:  
-It is Sunday evening means Dreamland. My guest is Doctor Richard J. Boylan, PhD, clinical psychologist, and author of Close Extraterrestrial Encounters. And that is indeed what we're talking about. We'll get back to him in just a moment.
+It is. Sunday evening means Dreamland. My guest is Doctor Richard J. Boylan, PhD, clinical psychologist, and author of Close Extraterrestrial Encounters. And that is indeed what we're talking about. We'll get back to him in just a moment.
 
 Down to Doctor Richard Boylan. And Doctor, are you there?
 
