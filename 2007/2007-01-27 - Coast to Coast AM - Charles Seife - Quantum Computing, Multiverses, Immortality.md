@@ -339,7 +339,7 @@ No, it doesn't. It doesn't. And there is so much that scientists don't know abou
 All right, you told us clearly last week, and honestly, and in a straightforward manner, you don't believe in God, and that's fine. Most of the scientists and doctors I talk to don't, but you know, it seems so godlike that instant of creation that we really no scientist can answer how that could happen. It seems so out, so far beyond us that it's very godlike.
 
 [00:43:17] Charles Seife:  
-It does, it does, and it is a mystery that I mean, maybe beyond the reach of science forever. They keep trying, and they keep pushing back our window, our range of knowledge. There's a accelerator that's in Long Island, RHIC, the Relativistic Hadron Heavy Ion Collider, which takes atoms and smashes them so hard that it's equivalent to the universe a few microseconds after the Big Bang. So they're beginning to understand the physics in that realm shortly after. But you know, pushing those extra microseconds is the biggest mystery out there. And of course, when there's mystery, I mean, if science doesn't have an answer, speculation is all that there is.
+It does, it does, and it is a mystery that, I mean, may be beyond the reach of science forever. They keep trying, and they keep pushing back our window, our range of knowledge. There's a accelerator that's in Long Island, RHIC, the Relativistic Hadron Heavy Ion Collider, which takes atoms and smashes them so hard that it's equivalent to the universe a few microseconds after the Big Bang. So they're beginning to understand the physics in that realm shortly after. But you know, pushing those extra microseconds is the biggest mystery out there. And of course, when there's mystery, I mean, if science doesn't have an answer, speculation is all that there is.
 
 [00:44:08] Art Bell:  
 So those who say God, you know, there could be intelligent design. Do you allow for that possibility, intelligent design, without using the word God? Could there be intelligent design?
@@ -357,7 +357,7 @@ Absolutely. I mean, some speculate that we already are. Every time one of those 
 Well, there you are.
 
 [00:45:28] Charles Seife:  
-Yeah, it's possible, and some have speculate that if you put if you pour enough energy into a small enough space, and that's exactly what colliders do, that you could spark another universe. Of course, this is speculative. It's something that is not reachable by us. So it's a philosophical rather than scientific idea at this point.
+Yeah, it's possible, and some have speculate that if you put if you pour enough energy into a small enough space, and that's exactly what colliders do, that you could spark another universe. Of course, this is speculative. It's something that is not reachable by us. So it's a philosophical rather than a scientific idea at this point.
 
 [00:45:49] Art Bell:  
 But are we really positive, by the way, that when we get this big collider going, or a big enough collider going, that we actually won't - we might call it a tiny universe, but maybe somebody else is calling what we have here a tiny universe.
@@ -621,7 +621,7 @@ That's absolutely correct, and it seems unfair. But I don't think very many beli
 You believe that, and I said this at the beginning of this segment. You believe that information, virtually short of a black hole, doesn't die. Kind of like energy is said not to die. You think the same of information? Is that correct?
 
 [01:11:07] Charles Seife:  
-That's correct. That's correct. Energy can't be created or destroyed out of nothing, and similarly, information can't is something and it can't be destroyed. Nature loves to dissipate information, spread it out throughout the universe, and make it inaccessible and make it hard to reach. But it doesn't evaporate. It doesn't disappear. Even the act of erasing a bit on your hard drive takes energy, and it heats up the hard drive and it heats up the universe around. So that information kind of spreads out in the heat and the radiation. So in theory, if you had a machine that collected all of that heat, you could reconstruct that bit on your hard drive.
+That's correct. That's correct. Energy can't be created or destroyed out of nothing, and similarly, information can't is something and it can't be destroyed. Nature loves to dissipate information and spread it out throughout the universe, and make it inaccessible and make it hard to reach. But it doesn't evaporate. It doesn't disappear. Even the act of erasing a bit on your hard drive takes energy, and it heats up the hard drive and it heats up the universe around. So that information kind of spreads out in the heat and the radiation. So in theory, if you had a machine that collected all of that heat, you could reconstruct that bit on your hard drive.
 
 [01:11:49] Art Bell:  
 All right. I cannot recall who it was, but there are a number of scientists who believe that everything, like my desk, like the window. Windows are particularly good at it, and other inanimate, from our point of view, objects, actually collect information. Now that's pretty far out, but there are those working on this. That joke about if this bed could talk, right? Maybe one day the bed can talk. You imagine that could be true?
@@ -636,7 +636,7 @@ So, if we had a good enough collection device, it may be that at some level, eve
 That's absolutely right, and it's a hard concept. But the idea that nothing is destroyed, everything is there somewhere. That every bit of information that we have in our bodies is going to survive past our death. It may be gone in a sense that no one will remember it, no one will be able to access it. But it is still fundamentally there until the end of the universe.
 
 [01:14:12] Art Bell:  
-When you look, Charles, at all the weirdness in the world, and on this program, I deal with that. I deal with people who see ghosts, they see apparitions, they see things like Bigfoot, they see all kinds of things. And I suppose, in a lot of cases, you can just write it off as I don't know somebody who had too much to drink or a million other causes. But some of this stuff, Charles, it really seems to have basis in reality, and I wonder if another universe, is occasionally accessible in some brief, strange way, and if that could account for some of the things that we deal with on this program.
+When you look, Charles, at all the weirdness in the world, and on this program, I deal with that. I deal with people who see ghosts, they see apparitions, they see things like Bigfoot, they see all kinds of things. And I suppose, in a lot of cases, you can just write it off as I don't know somebody who had too much to drink or a million other causes. But some of this stuff, Charles, it really seems to have basis in reality, and I wonder if another universe, another universe is occasionally accessible in some brief, strange way, and if that could account for some of the things that we deal with on this program.
 
 [01:15:06] Charles Seife:  
 Well, that's a really interesting thought. You know, it's from the parallel universes that we're talking about with the multiverse. The accessibility is so limited that I mean the reason that quantum weirdness is so weird is because of this interaction of universes. But as soon as you get to a large scale, then things don't behave like quantum objects anymore; they behave classically. So large objects can't have this multiple universe access. However, I mean it is on a probabilistic scale. I mean, it's very, very unlikely, but you can't absolutely say no.
@@ -830,7 +830,7 @@ If that's true, then our actions are not all our own. We're being influenced by 
 That our other selves are ourselves-that there's there in some sense is no distinction. That we are one and the same until something causes us to split off. And in a very real sense, I mean, this can be thought of as the enemy of free will, because in some sense, in some universe, every action that is possible has been taken.
 
 [01:39:36] Art Bell:  
-Prove that one, and lawyers will have a field day with it. I didn't do it. You know, it was some other me from some other universe that influenced me, I wouldn't have made that decision.
+Prove that one, and the lawyers will have a field day with it. I didn't do it. You know, it was some other me from some other universe that influenced me, I wouldn't have made that decision.
 
 [01:39:48] Charles Seife:  
 Yeah, that's absolutely right, and it's also a paradox. I mean, if you look back in time, we the idea of time as this flowing whole gives a free will problem because if I mean if you look if you're able to kind of have this godlike eye and step back and see the entire evolution of the universe, then in some sense everything that is ever going to happen is visible and has happened. So every time slice, every moment that we're taking, it looks like we're taking action or have free will or doing something,
@@ -869,7 +869,7 @@ Well, I have absolutely no answer for you. As you probably guessed, the hardhead
 Ignore the hardheaded skeptic part of you for a moment, and make the assumption that what I just told you is absolutely true, which it is. And by the way, I've never had it since. I didn't invite it then. I didn't want it. It just happened. But just make the assumption that it's true. If it's true, what does it mean?
 
 [01:43:48] Charles Seife:  
-Well, I certainly believe that is true, and I believe that you had this experience.
+Well, I certainly believe that it is true, and I believe that you had this experience.
 
 [01:43:53] Art Bell:  
 I did.
@@ -995,7 +995,7 @@ No, no. Although you know, maybe if I've got a terminal disease, quantum suicide
 And that's something. Okay. Well, we're about to move to the audience. They've obviously got a million questions. All of this is really tantalizing and also really depressing because I want to. I honestly want to believe, and I'm sure in some sense you do too, that you have free will and that everything you're doing is spur of the moment and something you just thought of. And to think that everything that we're doing has all been done before, and as they say, there's nothing new under the sun. It's just terribly depressing.
 
 [01:55:37] Charles Seife:  
-Yeah, it's vanity of vanities. That the loss of free will. I mean, what we pride ourselves on, and what even God, in most philosophies, grants us, is the ability to make choices. If everything's been done, and not only is everything being done, but in that the universe, everything is being done exactly in the same way, or exactly the same way with a little change, it's inhuman. It really is.
+Yeah, it's vanity of vanities. That the loss of free will. I mean, what we pride ourselves on, and what even God, in most philosophies, grants us, is the ability to make choices. If everything's been done, and not only is everything being done, but in that the universe, everything is being done exactly in the same way, or exactly in the same way with a little change, it's inhuman. It really is.
 
 [01:56:07] Art Bell:  
 Charles, only time for one quick question before the top of the hour, and it's a beaut. Is there any religion on Earth right now, that is closer to what you believe than is Christianity?
@@ -1058,7 +1058,7 @@ That's the word I was going to use. Leak. Is it possible? Is it possible that th
 Well, it's if you believe the multiverse, that there certainly is such a universe where Nelson Mandela passed away, and the communication between those universes, with the laws of physics that I am aware of, I don't see any way to do it. But again, it's limited, and so if you were to have some sort of probably with you'd have to have something equivalent to a wormhole created out of exotic matter or out of a huge amount of energy, it may be that you could re-link up these universes and transport things back and forth. So I wouldn't say no.
 
 [02:05:57] Art Bell:  
-Maybe there's something a lot more subtle than wormhole that allows information to cross every now and then. Wildcard line, Jim in Pennsylvania. You're on with Charles.
+Maybe there's something a lot more subtle than a wormhole that allows information to cross every now and then. Wildcard line, Jim in Pennsylvania. You're on with Charles.
 
 [02:06:10] Caller 8 (Jim):  
 Charles, Art, good evening.
@@ -1067,7 +1067,7 @@ Charles, Art, good evening.
 Good evening.
 
 [02:06:13] Caller 8 (Jim):  
-I have a kind of a religious question for you. Now, I understand, Charles, that you don't believe in God, so I'm going to ask this in the context of if God existed. And this goes something that Art was saying earlier about the scary aspect of the alternate universes. And what I want to know is if God exists in an alternate universe, could God possibly be evil, or would God be exempt from the spooky action and always be a benevolent creator in all the universes?
+I have a kind of a religious question for you. Now, I understand, Charles, that you don't believe in God, so I'm going to ask this in the context of if God existed. And this goes to something that Art was saying earlier about the scary aspect of the alternate universes. And what I want to know is if God exists in an alternate universe, could God possibly be evil, or would God be exempt from the spooky action and always be a benevolent creator in all the universes?
 
 [02:06:49] Charles Seife:  
 Ah, that's a good question. It depends on whether you think the God is a creature of the universe or exists outside of it. If you see your God as embedded within the fabric of the universe that we're embedded in, every possible permutation of matter and energy. If God is created out of matter or energy or something like that, yes, there would have to be universes where God has different properties. If you see God as kind of sitting on top and external to this multiverse, and kind of sitting outside and watching it from afar, there's no reason why you'd have to have different gods with different properties.
