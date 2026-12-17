@@ -359,7 +359,7 @@ Okay.
 Sure. Are they gonna? The first question would be: Are they going to happen?
 
 [00:28:53] Caller 5:  
-No. 28th and the 29th, around there, it's going to come up that they're not going to be, you know, having a draft. I mean, having the elections, and then he's going to come on and say that he's going to need to have a draft.
+No. 28th and the 29th, around there, it's going to come up that they're not going to be, you know, having a draft. I mean, not having the elections, and then he's going to come on and say that he's going to need to have a draft.
 
 [00:29:11] Art Bell:  
 Oh, President Bush will call for the draft.
@@ -2233,7 +2233,7 @@ I believe that Los Angeles will be hit by seismic activity in February, but with
 An earthquake.
 
 [01:59:37] Caller 32:  
-Yeah, and it will be at least magnitude of six to on the magnitude seven. And I've been pretty more or less successful on predicting them because when I was up in Denver, I was there during the Northridge earthquake, and I told my roommates, I said, "We're going to have one in the morning, and it's going to be a large one." And the reason why I knew that because I got a bad shock.
+Yeah, and it will be at least the magnitude of 6 to the magnitude of 7. And I've been pretty more or less successful on predicting them because when I was up in Tujunga, I was there during the Northridge earthquake, and I told my roommates, I said, "We're going to have one in the morning, and it's going to be a large one." And the reason why I knew that because I got a bad shock.
 
 [02:00:03] Art Bell:  
 I'm sorry, because you got a bad what?
@@ -3111,7 +3111,7 @@ Roger Hedgecock.
 That's right.
 
 [02:42:12] Caller 48 (Laura):  
-Where is Roger?
+Where is Roger Hedgecock?
 
 [02:42:13] Art Bell:  
 Well, you'll have to look up the name. Anyway, all this comes from a gray, and-
@@ -3135,7 +3135,7 @@ Hey. Good morning. Is Art Bell, is it?
 Well, yes, it is.
 
 [02:43:12] Caller 49 (Albert):  
-Okay. Good morning, Art Bell. This is Albert from-
+Okay. Good morning, Art Bell. This is Albert from Plattsburgh.
 
 [02:43:15] Art Bell:  
 Albert, you're going to have to really just project, like there were people listening a mile away who couldn't hear you.
