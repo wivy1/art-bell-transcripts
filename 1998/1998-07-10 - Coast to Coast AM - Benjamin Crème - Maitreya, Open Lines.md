@@ -128,13 +128,13 @@ Right now, living in London, in
 Living in London. All right. Okay. We're going to break here at the bottom of the hour. Zillions of you have requested Benjamin Crème, and tonight he's here. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:21:39] Art Bell:  
-Good morning, everybody. Benjamin Crème is here. He has a voice that sounds strangely like Malachi Martin's, doesn't he? He's here talking about Maitreya. Maitreya, who is here on Earth now, right now, lives in London. Woof! How about that? So we'll get back to him in just a moment. All right. The same person who said Benjamin Crème is dangerous now writes, "You ask what's dangerous, Art? Why don't you ask one of your favorite guests, Malachi Martin, what he thinks about Benjamin Crème?" Well, I will, because Malachi Martin will be here Monday night. As a matter of fact, a little promo time here. Brad Steiger will be here on Dreamland Sunday, and then Malachi Martin, Father Malachi Martin, will be here on Monday night. So, let's go back now to Benjamin Crème. I think he's Benjamin. You're in New York, aren't you?
+Good morning, everybody. Benjamin Crème is here. He has a voice that sounds strangely like Malachi Martin's, doesn't he? He's here talking about Maitreya. Maitreya, who is here on Earth now, right now, lives in London. Woof! How about that? So we'll get back to him in just a moment. All right. The same person who said Benjamin Crème is dangerous now writes, "You ask what's dangerous, Art? Why don't you ask one of your favorite guests, Malachi Martin, what he thinks about Benjamin Crème?" Well, I will, because Malachi Martin will be here Monday night. As a matter of fact, a little promo time here. Brad Steiger will be here on Dreamland Sunday, and then Malachi Martin, Father Malachi Martin, will be here on Monday night. So, let's go back now to Benjamin Crème. I think he's... Benjamin, you're in New York, aren't you?
 
 [00:22:43] Benjamin Crème:  
 I'm in New York, yes.
 
 [00:22:44] Art Bell:  
-And actually, you-that is the very same place Father Malachi Martin is. Been advisor to a couple of popes. Remarkable man. And my faxer says why I should ask Malachi Martin about you. What do you think a Catholic priest would have to say about what you're saying?
+And actually, you-that is the very same place Father Malachi Martin is. He's been an advisor to a couple of popes. Remarkable man. And my faxer says why I should ask Malachi Martin about you. What do you think a Catholic priest would have to say about what you're saying?
 
 [00:23:03] Benjamin Crème:  
 He would think I was talking about the devil, as you said, the Antichrist.
@@ -710,13 +710,13 @@ Well, I think he'd be a libertarian. I really do.
 Yeah, that's a good safe answer. Yeah, yeah, he might be.
 
 [01:12:21] Caller 6 (Vance):  
-You know why I say that? Because Jesus basically said this world is a hopeless case, and the only hope is to think of the next one, and that's caused a lot of interesting phenomenon over the.
+You know why I say that? Because Jesus basically said this world is a hopeless case, and their only hope is to think of the next one, and that's caused a lot of interesting phenomenon over the years.
 
 [01:12:31] Art Bell:  
 But he did say something about trying to fit big old fat rich guys through the eye of a needle. No, that was a camel, or I don't know something like that.
 
 [01:12:39] Caller 6 (Vance):  
-Well, he sort of shunned. He believed that we should all just trust in God. You know, there's so many parts. The gospel that said, well, you know, if God takes care of a sparrow, and you know, you're more valuable than a sparrow, kind of thing. That's one thing he said. And by the way, as far as the Bible is concerned, I'm not a Bible something guy. I'm sort of a spiritual guy, but I'm not a toe the line religious guy. And one of the things Jesus said in the Bible, though, that Benjamin Crème addressed was the part about the Antichrist. And there's a specific thing that I was reading tonight about what Jesus said about the Antichrist. And what he said was, if anybody says that this guy is the Christ or that is the guy is the Christ, don't believe him. If he says he's in the desert or he's in the closed room, don't believe him. He said Christ would come as the lightning in the sky, so to speak, come in the clouds. It almost sounds like an abduction, Art, but you know that's where the rapture comes from, where you come like the one would be left, one would be taken.
+Well, he sort of shunned. He believed that we should all just trust in God. You know, there's so many parts of the gospel that said, well, you know, if God takes care of a sparrow, and you know, you're more valuable than a sparrow, kind of thing. That's one thing he said. And by the way, as far as the Bible is concerned, I'm not a Bible-thumping guy. I'm sort of a spiritual guy, but I'm not a toe the line religious guy. And one of the things Jesus said in the Bible, though, that Benjamin Crème addressed was the part about the Antichrist. And there's a specific thing that I was reading tonight about what Jesus said about the Antichrist. And what he said was, if anybody says that this guy is the Christ or that is the guy is the Christ, don't believe him. If he says he's in the desert or he's in the closed room, don't believe him. He said Christ would come as the lightning in the sky, so to speak, come in the clouds. It almost sounds like an abduction, Art, but you know that's where the rapture comes from, where you come like the one would be left, one would be taken.
 
 [01:13:38] Art Bell:  
 Yeah, you're right. It sounds like an abduction. You're right.
@@ -917,10 +917,10 @@ You got to have what?
 Well, I.
 
 [01:19:10] Art Bell:  
-But tempt me.
+But tempt me. Give me a reason.
 
 [01:19:11] Caller 9:  
-Give me a reason. Okay. One book he wrote was called The Ultimate Frontier. That was his first book back in '63. And concerning Maitreya and that subject, he wrote a little bit about that in a book he wrote in '86. I think it was called Spiritual Seeker's Guidebook.
+Okay. One book he wrote was called The Ultimate Frontier. That was his first book back in '63. And concerning Maitreya and that subject, he wrote a little bit about that in a book he wrote in '86. I think it was called Spiritual Seeker's Guidebook.
 
 [01:19:29] Art Bell:  
 Yes. So it's the sort of thing.
@@ -1436,7 +1436,7 @@ You forget.
 All right. Well, I'll catch you next time.
 
 [01:40:51] Art Bell:  
-All right. Take care. I mean, you call up and say, "Our three things. You got to let me on. I got to go. Hold on." And then he forgets number three. International line, you're on the air.
+All right. Take care. I mean, you call up and say, "Art, three things. You got to let me on. I got to go. Hold on." And then he forgets number three. International line, you're on the air.
 
 [01:41:03] Caller 18 (Eric):  
 Hi, Art. This is Eric calling from Amsterdam in the Netherlands.
