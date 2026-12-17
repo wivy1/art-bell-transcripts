@@ -1515,7 +1515,7 @@ Hutchison has had McDonnell Douglas, Lockheed Martin, all of the defense contrac
 [02:24:57] Art Bell:  
 All right, you two, hold on. We'll be right back. I'm Art Bell. Dan Aykroyd and David Sereda are here. This is Coast to Coast AM, roaring through the nighttime like a freight train. Stay right there.
 
-[02:25:27] Ross Mitchell:  
+[02:26:34] Ross Mitchell:  
 Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:27:10] Art Bell:  
