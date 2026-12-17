@@ -287,11 +287,11 @@ Do a lot of it, don't you?
 [00:40:02] Dannion Brinkley:  
 Absolutely. I don't just talk this crap.
 
-[00:40:04] Art Bell:  
+[00:40:04] Dannion Brinkley:  
 You
 
 [00:40:05] Dannion Brinkley:  
-Just I do it.
+just, I do it.
 
 [00:40:06] Art Bell:  
 You when you go in and you're working with a dying person, do you come at them just about the way you're coming at us right now?
