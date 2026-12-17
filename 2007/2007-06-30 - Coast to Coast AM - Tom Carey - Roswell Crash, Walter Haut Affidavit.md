@@ -1195,7 +1195,7 @@ They found out that it was inexplicably
 [02:03:09] Art Bell:  
 Missing.
 
-[02:03:09] Caller 8:  
+[02:03:09] Tom Carey:  
 There was none. It was. It was. There was a.
 
 [02:03:12] Art Bell:  
@@ -1208,7 +1208,7 @@ The papers out of Roswell were inexplicably destroyed without apparent authority
 Well, do you recall a congressman looking very, very hard for that information and coming up empty?
 
 [02:03:27] Tom Carey:  
-Empty, and now we know from Patrick Saunders that the the vacuuming, the destruction of the paper trail-not that he did it all, but it started with him.
+Empty, and now we know from Patrick Saunders that the vacuuming, the destruction of the paper trail-not that he did it all, but it started with him.
 
 [02:03:41] Art Bell:  
 Gotcha. All right.
@@ -1217,33 +1217,33 @@ Gotcha. All right.
 That's in our book.
 
 [02:03:45] Art Bell:  
-All right, and and a lot more. All right, here we go. John in Houston, Texas. You're you're on with Tom. Hi,
+All right, and a lot more. All right, here we go. John in Houston, Texas. You're on with Tom. Hi,
 
-[02:03:53] Caller 9 (John):  
+[02:03:53] Caller 8 (John):  
 Hi, Art. I'm proud to be talking with you.
 
 [02:03:56] Art Bell:  
 Thank you.
 
-[02:03:56] Caller 9 (John):  
+[02:03:56] Caller 8 (John):  
 Enjoy your show all these years, and Mr. Carey. Thank you for your work. My father was the flight operations officer that night, and he was flight operations officer on the plane that Mr. Marcel flew out of there. And I wondered if you had talked with him. I know Mr. Schmitt, Mr. Randle have interviewed him for their other books.
 
 [02:04:16] Tom Carey:  
 Do you mean Bob Shirkey?
 
-[02:04:18] Caller 9 (John):  
+[02:04:18] Caller 8 (John):  
 Yes, that's my dad.
 
 [02:04:20] Tom Carey:  
 Oh yes. Well, hello.
 
-[02:04:22] Caller 9 (John):  
+[02:04:22] Caller 8 (John):  
 Hi there.
 
 [02:04:23] Tom Carey:  
 Yes, we, you know, we talk to Bob as often as we can. I understand he's in a he's in a assisted care facility now. Is that
 
-[02:04:33] Caller 9 (John):  
+[02:04:33] Caller 8 (John):  
 That's correct? Yes, he's had some health problems and he's not going to make it to Roswell this year. And he's sad about that. And we're all hoping he gets better. But he's a he was great guy.
 
 [02:04:43] Tom Carey:  
@@ -1252,67 +1252,67 @@ Great guy. We've talked too often, and his story is.
 [02:04:49] Art Bell:  
 I I'll tell you what. Why don't we ask since since we got his son on the line? Why don't we ask what your dad told you?
 
-[02:04:57] Caller 9 (John):  
+[02:04:57] Caller 8 (John):  
 Well, he didn't talk about it. He was like all those other fellows. Nobody talked until 1989, and all of a sudden it broke. I was watching television one night and saw my dad on TV, and I went, " My God!" And I called him and I said, " What in the world is this?" And he laid it out to me and told me he had stood with Colonel Blanchard and watched them load the wreckage and told me what it looked like and said it was nothing none of them had ever seen before. And my dad was a pilot; he just happened to be the operations officer that night. They all traded jobs so everybody would know each other's job, you know. And he was a a pilot. And
 
 [02:05:31] Art Bell:  
 Do you remember his exact words when when he described what he saw?
 
-[02:05:35] Caller 9 (John):  
+[02:05:35] Caller 8 (John):  
 He just told me he saw pieces of it looked like metal beams and it had strange writing on it and none of them knew what it was and it wasn't hieroglyphics and it wasn't anything that any of them had ever seen before. And Glenn Dennis, the man that sent the caskets to the funeral home, I've known him all my life. I was born in Roswell in 1949, and my family. We knew Glenn Dennis. He took care of the funerals for my grandparents and a lot of my relatives. And Walter Haut lived around the corner from my aunt and uncle. And I've known those men all my life, and they were just stand-up guys. And they they didn't all get together in a coffee shop one afternoon to say, " Hey, let's make a story."
 
 [02:06:17] Art Bell:  
 Yeah, I hear you. So when you when you heard this affidavit of Walter Haut, it rang true to you?
 
-[02:06:24] Caller 9 (John):  
+[02:06:24] Caller 8 (John):  
 Oh, absolutely, absolutely. He was a stand-up guy. I mean, none of those men, not like I said, none of those men were even talking. They never talked about this. Nobody ever said a word about this until until I guess Stanton Friedman and those fellows, Mister Brown, Mister Smith, went out and they all started looking into it, and the dam broke, and then everybody else started coming out with their stories.
 
 [02:06:49] Art Bell:  
 And is there anything your dad told you you haven't made public?
 
-[02:06:54] Caller 9 (John):  
+[02:06:54] Caller 8 (John):  
 Ah, he he told me pretty much what Walter Haut had said. Walter and and my dad were were friends, good friends, and and Walter had told my dad about the bodies and about what he had seen, and my dad told me about that.
 
 [02:07:09] Art Bell:  
 Wow!
 
-[02:07:10] Caller 9 (John):  
+[02:07:10] Caller 8 (John):  
 So I've known that since 1989.
 
 [02:07:13] Art Bell:  
 And your your dad was now. Let me get this straight. your dad was a witness to the same thing that Walter Haut was.
 
-[02:07:21] Caller 9 (John):  
+[02:07:21] Caller 8 (John):  
 No, he didn't. He didn't ever say he saw the bodies. He just saw the material being loaded onto the B-29.
 
 [02:07:28] Tom Carey:  
 Okay.
 
-[02:07:29] Caller 9 (John):  
+[02:07:29] Caller 8 (John):  
 He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they they lived up to their oath of silence they didn't want to they didn't want to mess it up I mean they were they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
 
 [02:08:11] Art Bell:  
 Yeah, I was going to say it's a very different generation we're in now
 
-[02:08:14] Caller 9 (John):  
+[02:08:14] Caller 8 (John):  
 Well there's just so many people. I have the same name as my father. I'm a junior, so after this broke, I was getting phone calls from all over the place, and I finally just had to get an answering machine. Because
 
 [02:08:25] Tom Carey:  
 Is is your father in Houston now?
 
-[02:08:28] Caller 9 (John):  
+[02:08:28] Caller 8 (John):  
 No, no, he's in a he's on assisted living outside Las Vegas.
 
 [02:08:34] Tom Carey:  
 Oh, New Mexico or
 
-[02:08:36] Caller 9 (John):  
+[02:08:36] Caller 8 (John):  
 Oh, in Nevada.
 
 [02:08:38] Tom Carey:  
 Okay, because I tried to find him when I heard that that he was in assisted living. That I called all around and well,
 
-[02:08:45] Caller 9 (John):  
+[02:08:45] Caller 8 (John):  
 If you'll take me off the air, I'll be glad to give you his number.
 
 [02:08:48] Art Bell:  
@@ -1324,25 +1324,25 @@ Yes, my you you can reach me at T Carey. That's T C A R E followed by the numera
 [02:09:09] Art Bell:  
 Did you get that caller?
 
-[02:09:10] Caller 9 (John):  
+[02:09:10] Caller 8 (John):  
 Yes, I'm writing it down right now.
 
 [02:09:11] Art Bell:  
 All right, that's T Carey, T C A R E Y, one nine four seven at aol dot com.
 
-[02:09:19] Caller 9 (John):  
+[02:09:19] Caller 8 (John):  
 Okay.
 
 [02:09:20] Art Bell:  
 All right.
 
-[02:09:21] Caller 9 (John):  
+[02:09:21] Caller 8 (John):  
 I've got it. It'll be tomorrow.
 
 [02:09:22] Art Bell:  
 So yeah. Okay. Fine. Let's keep that private. John, thank you so very much.
 
-[02:09:26] Caller 9 (John):  
+[02:09:26] Caller 8 (John):  
 Well, thank you for all your work, and and you too, Mr. Carey, and keep it up.
 
 [02:09:30] Tom Carey:  
@@ -1351,31 +1351,31 @@ My pleasure.
 [02:09:31] Tom Carey:  
 Nice talking to you.
 
-[02:09:32] Caller 9 (John):  
+[02:09:32] Caller 8 (John):  
 Nice to talk to you, please. Thank you, sir.
 
 [02:09:34] Art Bell:  
 Wow. All right, to Carol in Claremont, California. You're on with Tom.
 
-[02:09:40] Caller 10 (Carol):  
+[02:09:40] Caller 9 (Carol):  
 Well, I'll try my best, sir. But I want to say my jaw is on my chest after what I've been hearing,
 
 [02:09:45] Art Bell:  
 Yeah,
 
-[02:09:46] Caller 10 (Carol):  
+[02:09:46] Caller 9 (Carol):  
 I I am so dramatically shocked to be kind of even a fringe player on this evening. I can hardly believe my fortune, and I want to thank you all. I I have in my possession a clip from the 1890s from a newspaper in Michigan where one of my father's grandfather's employees saw a UFO over a railroad. So I've sort of been a lifelong interest person here. I want to also give you quick information. On my internet, I was able to find out Art McQuiddy. You referenced him earlier, and you didn't know if he was the KSWS or
 
 [02:10:18] Art Bell:  
 Yeah. Apparently, he was the dispatch, right?
 
-[02:10:20] Caller 10 (Carol):  
+[02:10:20] Caller 9 (Carol):  
 The dispatch. Yes, indeed. Yep, indeed. But I'm very curious and I'm puzzled about the heavy-handed tactics that apparently, according to a lot of documentaries I've seen tactics used verbally, threats, something as melodramatic as actually taking a truncheon is that is that the right word?
 
 [02:10:42] Tom Carey:  
 Yes.
 
-[02:10:43] Caller 10 (Carol):  
+[02:10:43] Caller 9 (Carol):  
 And and pounding it in a palm and saying you don't remember any of this, this didn't happen, you didn't see this and so, what what do you know of this?
 
 [02:10:52] Tom Carey:  
@@ -1402,13 +1402,13 @@ Yes. The the Anaya brothers and Pete Anaya's wife recall vividly when Wilcox cam
 [02:14:31] Art Bell:  
 That's right. All right, Greg in Cape Cod, Massachusetts. Hi there. You're on with Tom Carey.
 
-[02:14:38] Caller 11 (Greg):  
+[02:14:38] Caller 10 (Greg):  
 Hi, Art and Tom. This is Greg from Cape Cod. How are you doing?
 
 [02:14:42] Art Bell:  
 All right, Greg.
 
-[02:14:43] Caller 11 (Greg):  
+[02:14:43] Caller 10 (Greg):  
 I thought you guys would be interested, and this might be reopened now. Do you remember that special they did on either the Discovery Channel or TLC, where they had General Ramey holding those papers in his hands right in front of the weather balloon lie, but that guy I can't recall his name with the computer, you know, enhanced that and blew it up, and we could actually read what was on the paper.
 
 [02:15:10] Art Bell:  
@@ -1423,19 +1423,19 @@ No, he certainly could not have imagined that then.
 [02:15:45] Tom Carey:  
 Exactly.
 
-[02:15:47] Caller 11 (Greg):  
+[02:15:47] Caller 10 (Greg):  
 That's more proof, Art, and I agree with you that this is the Holy Grail. This guy's deathbed letter.
 
 [02:15:54] Tom Carey:  
 That's just one more piece of the puzzle. It'll confirm it. It's hard to refute because we know its provenance. It's not something that you can trace back to a UFO investigator with an agenda. It's something held by General Ramey himself. And I know when I first looked at it, I got a copy of it and I looked at it, and I didn't know what it. I didn't know what it was going to say. I thought it might have something to do with, you know, the water condenser at Fort Worth was not working. Who knew what it was going to say? But the words " victims of the wreck" just jumped right out at me, and what what sort of weather balloon has victims?
 
-[02:16:36] Caller 11 (Greg):  
+[02:16:36] Caller 10 (Greg):  
 I thought that was fascinating. It becomes more fascinating now with this new news.
 
 [02:16:41] Art Bell:  
 It certainly does. It seems to me, in fact, it's just me, but it cinched it for me, Greg. What I heard tonight, what I read tonight, just completely cinched it for me. That's all there is to it. It seems to me it's so cinched that somebody in in charge, somebody in power, is going to have to respond to what's been on the air tonight.
 
-[02:17:08] Caller 11 (Greg):  
+[02:17:08] Caller 10 (Greg):  
 They have to. There's no doubt about it.
 
 [02:17:12] Art Bell:  
@@ -1465,25 +1465,25 @@ Yes.
 [02:19:31] Art Bell:  
 All right. All the way over to the United Kingdom on the international line. Michelle, you're on with Tom.
 
-[02:19:37] Caller 12:  
+[02:19:37] Caller 11:  
 Hello, Art. This is Oscar, Art.
 
 [02:19:41] Art Bell:  
 No, it isn't, and it's. I don't know how that got screened. I have no idea how that got screened. Diane in Dallas, you're on with Tom.
 
-[02:19:51] Caller 13 (Diane):  
+[02:19:51] Caller 12 (Diane):  
 Oh, hi, Tom and Art. Art, I just got to tell you, I'm a longtime listener for about ten years, and I really appreciate you and and George and Ian. And I wanted to tell you that whenever you received your lifelong achievement award, I downloaded the picture of you three fellows and put you up on my little personal shrine of my greatest, best teachers in the world.
 
 [02:20:15] Art Bell:  
 Thank you, Diane.
 
-[02:20:16] Caller 13 (Diane):  
+[02:20:16] Caller 12 (Diane):  
 I thank you.
 
 [02:20:18] Art Bell:  
 Okay. Do you have a question for Tom?
 
-[02:20:20] Caller 13 (Diane):  
+[02:20:20] Caller 12 (Diane):  
 Well, I do. I I missed a little bit of the show earlier, and whenever you started talking about the preacher, my my I wanted to ask you if you've been able to get contact with his son, who is living in Richardson, Texas, and and I wanted to ask you if if if this is the same preacher because I'm
 
 [02:20:46] Art Bell:  
@@ -1492,37 +1492,37 @@ I'm not sure who you're talking. Tom, do you know who she's talking about?
 [02:20:49] Tom Carey:  
 I do not know who she's talking about.
 
-[02:20:51] Caller 13 (Diane):  
+[02:20:51] Caller 12 (Diane):  
 All righty. Well, let me just tell you very quickly. I just recently, past couple of years, connected with a high school friend of mine, who we were very close, and we're still close today, and he told me he had a neighbor who was the son of a preacher who was asked to come out and pray over the bodies at Roswell.
 
 [02:21:16] Unknown Speaker 2:  
 Huh.
 
-[02:21:17] Caller 13 (Diane):  
+[02:21:17] Caller 12 (Diane):  
 And he told me that his father-he's a minister now himself-and he's in his sixties. And his father has since passed away. And and really, that's all I know, except that they had told the story about how another rancher or farmer was showing the the preacher. And I'm not sure about the son being there, but this is the story that he told my my dear friend was that they he had his rancher neighbor had a piece of the material, and showed it to him, and was willing to give him a piece, except he said he couldn't cut it. But he they demonstrated how they could form it into a cone, put fire underneath it, and water in the cone, and of course the water was never affected. It didn't warm up, heat up, or anything.
 
 [02:22:05] Art Bell:  
 Wow!
 
-[02:22:06] Caller 13 (Diane):  
+[02:22:06] Caller 12 (Diane):  
 And of course they just couldn't cut any off at all.
 
 [02:22:10] Tom Carey:  
 Is he a Roswell preacher?
 
-[02:22:12] Caller 13 (Diane):  
+[02:22:12] Caller 12 (Diane):  
 Yes, sir.
 
 [02:22:13] Tom Carey:  
 You know this is interesting because,
 
-[02:22:17] Caller 13 (Diane):  
+[02:22:17] Caller 12 (Diane):  
 And I'd love to give you my my friend's name and number.
 
 [02:22:22] Art Bell:  
 Well, listen, don't do it here. Do you have the email address that we gave out?
 
-[02:22:26] Caller 13 (Diane):  
+[02:22:26] Caller 12 (Diane):  
 Yes, I do, and I'll do that. I'll all right. I'll contact you by email.
 
 [02:22:31] Tom Carey:  
@@ -1537,13 +1537,13 @@ This appears to be the same lead, not not you know the same preacher, but I woul
 [02:23:20] Art Bell:  
 My guess is it's on the way. James in Lincoln, Nebraska. You're on with Tom Carey.
 
-[02:23:26] Caller 14 (James):  
+[02:23:26] Caller 13 (James):  
 Hey, I appreciate that. It's been a wonderful story so far. My questions for you are about the broader implications of what was happening in 1947 and things like Operation Paperclip with the Nazi scientists coming over.
 
 [02:23:45] Tom Carey:  
 Yes.
 
-[02:23:46] Caller 14 (James):  
+[02:23:46] Caller 13 (James):  
 The Admiral Byrd's expedition to the South Pole, where they had the UFO bases or the U-boat bases, secret bases? Was there a secret war going on at this time? And what you know was Roswell kind of at the center of that? You know, based on well, this was where the bomber wing that that dropped the atomic bombs in the end of World War II. I'm I just I'm kind of wondering you know with this piece of the puzzle coming in, it's trying to make a lot of those other questions a lot more important. Any comments?
 
 [02:24:34] Tom Carey:  
@@ -1558,7 +1558,7 @@ Yep.
 [02:26:40] Art Bell:  
 Yeah, it'd be a beacon, all right. Saying this civilization has just reached a certain level. I don't know how they'd regard that level, but it would be like a beacon in the night. And who knows? Maybe it brought that visit. David in Sherman Oaks, California. You're on the air with Tom Carey.
 
-[02:26:59] Caller 15 (David):  
+[02:26:59] Caller 14 (David):  
 Hello, Tom. Hello, gentlemen.
 
 [02:27:01] Art Bell:  
@@ -1567,7 +1567,7 @@ Hi.
 [02:27:01] Tom Carey:  
 How are you?
 
-[02:27:02] Caller 15 (David):  
+[02:27:02] Caller 14 (David):  
 I'm very, very good. I was listening to your story this morning, and I've followed the Roswell incident for many years. And it seems like the water's really muddy on this case here. You get so many different conflicting reports about what they look like, what the craft is, how many craft there were. I mean, I've got everything from an ET looking like a CT looking for the the one in the movie ET, Steven Spielberg's looking like that, all the way from children-like. So it's really hard to figure out what's going on. But I worked on a stealth fighter F-117A project. If you're familiar with that at all.
 
 [02:27:35] Art Bell:  
@@ -1579,19 +1579,19 @@ The was it the Nighthawk or
 [02:27:40] Art Bell:  
 The F-117 stealth? Yeah,
 
-[02:27:42] Caller 15 (David):  
+[02:27:42] Caller 14 (David):  
 That's correct. Yeah, it was built in
 
 [02:27:43] Art Bell:  
 Stealth aircraft. Are you talking about the the bomber or the the fighter?
 
-[02:27:47] Caller 15 (David):  
+[02:27:47] Caller 14 (David):  
 The fighter, the
 
 [02:27:48] Art Bell:  
 Fighter, one seventeen. Okay.
 
-[02:27:49] Caller 15 (David):  
+[02:27:49] Caller 14 (David):  
 The one that has the irregular shape edges and stops.
 
 [02:27:52] Art Bell:  
@@ -1603,13 +1603,13 @@ Triangular shape.
 [02:27:55] Art Bell:  
 Well, it it had irregular shape to in order to deflect radar, as well as the composite materials. Anyway, go ahead, caller.
 
-[02:28:04] Caller 15 (David):  
+[02:28:04] Caller 14 (David):  
 Yeah. Okay. Well, I worked on that project, and and it was called Have Blue when we first started it. As you know, the word blue is connected to UFO investigation and reverse engineering projects. So when we we were first told that this this thing that we're developing is similar to something that was reverse engineered, okay? Now this aircraft was made of all composite materials, and outer skin portion before we put the special paint on it, was made out of a material precisely, exactly what you described is a a foil. It's a plastic foil. You you you wad it up in your hand. As soon as you open up your hand, it turns completely flat. And guess what? The military spec, the MLS spec, is this won't burn, tear, or fuse. Which means you can't tear it, you can't burn it, or anything. It's incredibly strong and durable. And it exactly when I hear this Roswell to the vessel and holding something in their hand, they could bend it up and curl it up, and and it's precisely like the material we used on F-117A. And looking at that, it's just bizarre how how much of a coincidence that is. And then number number two here, I've talked to people, you know, being around the project and stuff, and asked them about UFO stuff because they were talking about UFO reconnaissance and using a stealth fighter actually to get close to UFOs to get pictures of it since, you know, it's radar absorbent and reflective. And they said that we actually have some hybrid beings in some facilities that help with technology. And I found it completely bizarre when I first heard that. But here, you want the smoking gun on UFOs? I really, and Art Bell, he's so passionate about this UFO thing that I'll really give it to you right now, okay? UFO research basically, most UFOs globally admit have an orange aura to them. They're like a glowing orange light. Okay, they look like a glowing orb, an orb basically. Okay, when most people see these devices, most of them will land in in a area wooded areas. Now the government came to this conclusion and said, okay, the first people who's going to be on scene at any UFO when UFO lands, a lot of the time they're having a problem. They just don't land and become visible visible to people. They're you know there's something wrong. The UFO lands and people see it. There's something wrong with the craft. So the government said, okay, who's going to be the first on scene? Is it going to be the police officers? No, it's going to be the fire department. Why? Because when a UFO lands and it's flickering orange, it looks like a fire. Okay, people when they see a flickering orange something in the in the bushes, they go, oh my God, there's a fire. They call the fire department. So the fire department is on the scene first. so guess what? Here's your smoking gun. Every single fire department in the United States of America has a instruction manual, and guess what's in that manual? On one of the pages, how to deal with crashed UFOs, extraterrestrial craft, is inside of every fire department in the United States. You can get a photocopy of that. Go to any fire department; they have it in there. How? What to deal with an extraterrestrial craft? Now they don't exist. What's that doing in every fire department in the United States?
 
 [02:31:11] Art Bell:  
 Do you know the designation of that manual?
 
-[02:31:13] Caller 15 (David):  
+[02:31:13] Caller 14 (David):  
 It's a standard operating procedure manual that every fire department has, and it only has maybe about three or four hundred pages. And you could look look in it. Talk to any fireman. Go through it, and it will say right there it says how to deal with a crash.
 
 [02:31:27] Art Bell:  
@@ -1633,31 +1633,31 @@ He is right about that.
 [02:32:06] Art Bell:  
 Okay, Ed in Allentown, Pennsylvania. You're on with Tom Carey.
 
-[02:32:11] Caller 16 (Ed):  
+[02:32:11] Caller 15 (Ed):  
 Good morning, Art. Good morning, Tom. My name's Ed. Hey, show tonight. Thank you for the show. A comment, a brief comment, and a question, please. I don't know if any either of you had watched during the 50th anniversary of Roswell on Good Morning America. Joan Lunden was interviewing the general who had the press conference for the case closed book. He was a many decorate.
 
 [02:32:36] Tom Carey:  
 Oh, Richard Weaver or
 
-[02:32:40] Caller 16 (Ed):  
+[02:32:40] Caller 15 (Ed):  
 I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, " But excuse me, General Roswell, the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, " Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary.
 
 [02:33:31] Tom Carey:  
 Yeah, of course. Yes, they were.
 
-[02:33:32] Caller 16 (Ed):  
+[02:33:32] Caller 15 (Ed):  
 I'm going to watch it for it again. Now, my question is, I don't know if you've ever interviewed one of the daughters, one of the firemen that was a guest on at the time in the media, said that they were roughhoused by the MPs that were on the scene.
 
 [02:33:47] Tom Carey:  
 Frankie Rowe, yes.
 
-[02:33:49] Caller 16 (Ed):  
+[02:33:49] Caller 15 (Ed):  
 Okay, I didn't know her name, but I thought is she included in your book because her her story was pretty compelling.
 
 [02:33:55] Tom Carey:  
 She's not only included, her picture’s in there too that I took.
 
-[02:33:59] Caller 16 (Ed):  
+[02:33:59] Caller 15 (Ed):  
 Okay, great. If you can get a copy, if you can get a copy of that Good Morning America episode, it was pretty shocking. And Joan Lunden got fired shortly afterwards. I don't know if it was related, but it was it was pretty shocking the way it appeared because it was kind of stunted. They went to a commercial immediately.
 
 [02:34:16] Art Bell:  
@@ -1675,13 +1675,13 @@ Not a decade.
 [02:34:56] Art Bell:  
 I'm with you. Songs are used for that ID IDing decades. David in Mesa, Arizona, you're on with Tom Carey.
 
-[02:35:04] Caller 17 (David):  
+[02:35:04] Caller 16 (David):  
 A pleasure. I have a question for Tom, but I want to first say I'm a longtime listener since Richard C. Hoagland told you about what was going on with weather experimentation in Alaska. I'm a 30-year veteran of the United States Air Force, and here in America.
 
 [02:35:22] Art Bell:  
 Yes, sir.
 
-[02:35:22] Caller 17 (David):  
+[02:35:22] Caller 16 (David):  
 And I want to ask your guest Tom why he thinks that it's taken so long for this to come out-that it was a reality. What was first told to the American public in 1947? My father was working for the Philadelphia Naval Yard when the Philadelphia Experiment took place.
 
 [02:35:44] Art Bell:  
