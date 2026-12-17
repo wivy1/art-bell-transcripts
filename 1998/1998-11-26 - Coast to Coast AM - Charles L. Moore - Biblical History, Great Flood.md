@@ -249,7 +249,7 @@ Well, good luck to you and yours, and I hope you have happy holidays.
 [00:18:04] Art Bell:  
 Thank you, and I wish you the very same. There will come a time that I'll be able to talk about that, obviously, and when that time is here, I will. Period. I'll have a lot to say, as a matter of fact. There already has been some information that is broken in some publications, and it's getting closer all the time. But when, and it will finally, I suppose, break, but I shall not be the one to do it. When it does, however, I'll have a lot to say, as I keep saying. Until then, I'm going to keep my own counsel. Anyway, coming up on the bottom of the hour. Don't forget at the top of the hour, Doctor, Father, Doctor Charles L. Moore, Father Moore actually, and we'll talk about the Anunnaki. We'll talk about the twelfth planet. We'll talk about Zecharia Sitchin. It should be a different kind of conversation.
 
-[00:19:56] Ross Mitchell:  
+[00:19:56] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:20:35] Art Bell:  
@@ -723,7 +723,7 @@ Yeah.
 [00:37:45] Art Bell:  
 Oh, much bigger. And there's even yet a bigger one getting ready to break off. All right, got to break it off here. We'll be back at the top of the hour with a Catholic priest who knows all about Zecharia Sitchin's work. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:39:11] Ross Mitchell:  
+[00:39:11] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:39:56] Art Bell:  
@@ -1257,7 +1257,7 @@ Yes, I do it on the radio on occasion. I used to do it on Seeing Beyond, as a st
 [01:17:50] Art Bell:  
 Okay, stay right where you are, Father. This should be absolutely, positively fascinating. My guest is a Catholic priest, and one who began as a very conservative Catholic priest, Father Charles L. Moore. And if you've heard the last hour and you don't have questions, I suggest you check your pulse. Holy smokes! He was recommended to me by Zecharia Sitchin, who was on earlier in the week. And after the news, we'll open the phone lines. Buckle in.
 
-[01:19:22] Ross Mitchell:  
+[01:19:22] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:20:01] Art Bell:  
@@ -1536,7 +1536,7 @@ No, I am not. As a matter of fact, but I believe that it wouldn't be too hard to
 [01:35:40] Art Bell:  
 Internet and all. All right, Father. Hold on. Father Charles L. Moore is my guest. June 30, 1999. The father says that is the third secret of Fatima, and then on that date a bolide is going to strike Earth, land or sea, and it's more or less a moot point which it is for us. This is Coast to Coast-
 
-[01:36:44] Ross Mitchell:  
+[01:36:44] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:37:29] Art Bell:  
@@ -1797,7 +1797,7 @@ Sure.
 [01:55:08] Art Bell:  
 All right. Good. Father Moore is my guest. Father Charles L. Moore. He says the Third Secret of Fatima has been released. He says the third secret is that this coming June 30th, as Graham Hancock, he says, also predicts, is going to be when a bolide hits Earth, water or land-it may be somewhat academic for all of us. It doesn't really matter. But that would be about it. And the trumpet sounded. Stay right where you are.
 
-[01:56:27] Ross Mitchell:  
+[01:56:27] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:57:12] Art Bell:  
