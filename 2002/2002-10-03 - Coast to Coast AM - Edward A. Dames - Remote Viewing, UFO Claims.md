@@ -25,7 +25,7 @@ Number two tonight is fun photos, and I just want to run through these a little 
 
 Now, the West Nile virus has been detected for the first time in Washington State. I'm sure you'll be all real pleased to hear about that up there. It's in a dead raven found in Pend Oreille County. I guess it is. The State Department of Health said all this Wednesday that tests at the National Wildlife Health Center in Madison, Wisconsin, confirmed the discovery near Newport in northeastern Washington found during a state-run surveillance program. No humans have yet contracted the mosquito-borne infection in Washington, not Washington State, but here is the first sign of West Nile virus in Washington. So the number of states now that don't have confirmed West Nile dwindle once again, and I think it's my state and maybe one or two others and baby, that's it. Otherwise, West Nile virus is just about everywhere else now. Just about everywhere else. So, what can I say? We're going to have to learn to deal with it. It's part of the Quickening, and that word is as relevant. No, it's more relevant today than the day I wrote that book. That word will become increasingly relevant as time goes on, until it's so relevant that nobody will be able to think about anything else.
 
-[00:22:04] Ross Mitchell:  
+[00:22:04] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:40] Art Bell:  
@@ -448,7 +448,7 @@ Didn't walk. She kind of floated away.
 [00:41:27] Art Bell:  
 That was a shadow person, sir. I'm sorry, but we're coming up on the top of the hour. You encountered a shadow person. Don't forget Harvest Festival right here in my little town this weekend, Saturday, Sunday. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:42:35] Ross Mitchell:  
+[00:42:35] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:58] Art Bell:  
@@ -654,8 +654,8 @@ Well, nobody wanted to deal with us openly, but they sure wanted to meet us afte
 [01:01:42] Art Bell:  
 That of course was your major work. I mean, you were doing intel work and finding gas canisters. They did. They found a gas canister, by the way, in Iraq. It's one of the things they did do, and the military very accurately described as specific gas canister, nasty gas canister, and its whereabouts, and that was then confirmed in the war. So, that's the man you're listening to tonight. And again, I want to caution you, and I really mean this: segue the children from this program because you're going to be hearing a lot of very disturbing things as the night progresses. My guest is Major Ed Dames, the world's foremost remote viewing teacher. I'm Art Bell. This is Coast to Coast AM.
 
-[01:03:49] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:03:49] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:04:26] Art Bell:  
 Major Ed Dames, more about remote viewing and UFOs in a moment. Once again, Major Ed Dames. Subject: UFOs. Everywhere, every shape, every form. Been going on for as long as people been looking at the skies. Some obviously, oh, they can be explained away. Some are probably military test flights, but not all of them. Ed, there's something going on. Clearly, I mean, something is going on, and we all wonder: Are we being observed? Are we? What? What are UFOs?
@@ -1032,8 +1032,8 @@ Well, my students did because I'm not interested.
 [01:23:15] Art Bell:  
 You're not interested, Ed. Hold on, we're at the top of the hour. So he did it, huh? I knew, I knew somebody did it. I'm Art Bell. This is Coast to Coast AM.
 
-[01:25:26] Ross Mitchell:  
-East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[01:25:26] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:00] Art Bell:  
 Ooh, R.J. in Fontana, California, asked last me something that may be right down on the money. Ed was talking about those machines that are not exactly alive, but produce projections, manifestations of things that are not quite alive, but do take material form, right? I think I've got that about right. R.J. says, "Art, doesn't this sound a lot like Ed is describing the machine, the Krell built under the surface in the movie *Forbidden Planet*?" Didn't it do exactly that? Wasn't it an energy source that, in some senses, was alive, that projected things that had, for a time, substance could bend metal and kill people, and yet, I'll tell you, that sounds right on the money to me. We'll be right back. Once again, here's Major Ed Dames. Ed, that was pretty good, I thought. R.J. from Fontana, California. I thought it really hit it pretty well. I don't know if you ever saw *Forbidden Planet*. Did you?
