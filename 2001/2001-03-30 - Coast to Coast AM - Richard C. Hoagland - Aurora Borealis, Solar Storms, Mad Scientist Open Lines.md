@@ -32,7 +32,7 @@ We're 8,000 feet up in the Manzano Mountains, and it is amazing. I have not seen
 Oh, yeah.
 
 [00:00:43] Richard C. Hoagland:  
-About 35° north. What's amazing is that these streamers and the color is extending past the zenith to the south of it.
+About 35° north. What's amazing is that these streamers and the color is extending past the zenith to the south of us.
 
 [00:00:53] Art Bell:  
 Oh, really?
@@ -59,7 +59,7 @@ Yeah, but this is going to be the prime time night, I guarantee you.
 By all means, don't miss it. Now we even woke up some people in New York who were very upset that we woke them up, and we said, "Go outside, take a look. You're not going to see this again." If I'm looking now directly north, I can see Polaris.
 
 [00:02:05] Art Bell:  
-The one thing you don't want to do, Richard, before you wake anybody up anywhere, is check the weather forecast. You know, when you wake them up, it's all right. But when they go outside and it's raining, they're going to come back to the phone. Not happy.
+The one thing you don't want to do, Richard, before you wake anybody up anywhere, is check the weather forecast. You know, when you wake them up, it's all right. But when they go outside and it's raining, they're going to come back to the phone not happy.
 
 [00:02:16] Richard C. Hoagland:  
 It is incredibly clear here, as it usually is in New Mexico.
@@ -80,13 +80,13 @@ It's a bluish green.
 Oh my.
 
 [00:02:36] Richard C. Hoagland:  
-It's fluorescing. If I look overhead a little while ago, there were streamers that were coming up past Gemini and through Leo, and they were all bunching like a comet. It looked like a vibrant comet, and you could actually see it flickering, like you were inside some giant cathode ray tube, which is what this really is.
+It's fluorescing. If I look overhead a little while ago, there were streamers that were coming up past Gemini and through Leo, and they were all bunching like a comet. It looked like a vibrant comet, and you could actually see it flickering, like you were inside some giant cathode-ray tube, which is what this really is.
 
 [00:02:57] Art Bell:  
-Actually, it is.
+Actually, it is, yeah.
 
 [00:02:57] Richard C. Hoagland:  
-Yeah. This is electrons and protons spiraling around the magnetic lines of force of the Earth. The magnetic field of the Earth is being hit by these enormous storms of particles, and it's ringing like a bell. And then it's cascading down into the atmosphere, and you're seeing the colors are caused by various emissions from the various elements, nitrogen and oxygen, things like that. And it comes and goes, comes in waves, and the waves are moving from west to east. We're in New Mexico. We're just now opposite the sun. It's midnight.
+This is electrons and protons spiraling around the magnetic lines of force of the Earth. The magnetic field of the Earth is being hit by these enormous storms of particles, and it's ringing like a bell. And then it's cascading down into the atmosphere, and you're seeing the colors are caused by various emissions from the various elements, nitrogen and oxygen, things like that. And it comes and goes, comes in waves, and the waves are moving from west to east. We're in New Mexico. We're just now opposite the sun. It's midnight.
 
 [00:03:28] Art Bell:  
 Now, Richard, isn't that interesting? I watched one move from the east to the west.
@@ -98,7 +98,7 @@ Well, they're moving from west to east here.
 Okay, that's really interesting. I watched one. I watched a whole part of the red sky, Richard, move from the east nearly toward Las Vegas, from where I am, all the way to the west toward California.
 
 [00:03:48] Richard C. Hoagland:  
-Oh well, now toward you, toward the west. I'm on the portable here, but I change my orientation, the antenna pattern goes weird. I'm seeing red streamers, pale, large, diffuse red streamers. But if I look to the north, they're brilliant blue-green, and I can now begin to see spikes in them, like long, spiky shafts, picking up like the classic photos you've seen of aurora. It is so bright. Get a long mic cord and go outside and do the rest of the show.
+Oh, well, now toward you, toward the west. I'm on the portable here, but I change my orientation—the antenna pattern goes weird. I'm seeing red streamers, pale, large, diffuse red streamers. But if I look to the north, they're brilliant blue-green, and I can now begin to see spikes in them, like long, spiky shafts, picking up like the classic photos you've seen of aurora. It is so bright. Get a long mic cord and go outside and do the rest of the show.
 
 [00:04:17] Art Bell:  
 I wish I had that long of mic cord. I might get myself on a portable phone if it really gets berserk out there. I'm not going to be able to stand it.
