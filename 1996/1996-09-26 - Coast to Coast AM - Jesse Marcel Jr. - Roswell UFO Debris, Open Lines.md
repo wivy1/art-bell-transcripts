@@ -2645,7 +2645,7 @@ Hey, Art.
 Hello.
 
 [02:19:16] Caller 26 (Mark):  
-Yeah, this is Mark in KEX slash Como Country. Yes, sir. Headed up there. Hey, when you go to Israel, you ought to go to the Tomb of the Patriarchs, and what town is that in? It's in a Hebron.
+Yeah, this is Mark in KEX slash KOMO Country. Yes, sir. Headed up there. Hey, when you go to Israel, you ought to go to the Tomb of the Patriarchs, and what town is that in? It's in a Hebron.
 
 [02:19:30] Art Bell:  
 Okay.
