@@ -104,7 +104,7 @@ I mean, probably we're going to shake the camera.
 Yes, well, there you have it. I mean, look, I interview people here. Some of them make astounding claims. Some of them are very entertaining. I let them make astounding claims. I can't disprove what they're saying, but on the other hand, I do sit here and doubt it. There are others who make claims that I understand very well may be true, and some of it, as I mentioned, I've experienced myself, and I'll have a big fight with anybody who says that's not true.
 
 [00:18:07] Barry E. Taff:  
-What drew me into this field was not simple scientific curiosity; that was sufficient. But what drew me in was growing up. I had all these extraordinary paranormal encounters, experiences. Now, ghosts, telepathy, precognition, out-of-body experiences. Why me? Why not my family and friends? Why? What? You know. So I had to make a choice: either I'm nuts, everyone else is nuts, or something extraordinary is going on. And I pick latter of all three because these things kept happening. And on my website, I have a blog called "A Different Kind of Psychic: Being a Medical Intuitive," and this is sort of where it all began for me. I've told the story many times and it bears repeating because I remember it like it was yesterday. I was ten years old in the fifth grade and playing in the courtyard one sunny day, and this little blonde girl named Christine is walking towards me, and beautiful little blonde girl, blue eyes, a sky blue dress with a flower on the top, and I'm looking at her, and suddenly it just clicked on. What I mean by clicked on is suddenly I could see that there was a tube coming out of her right side, and there was a plastic bag under her dress, and I kept rubbing my eyes. What's this? I went up to her, I said, "Christine, what's this tube?" And she starts screaming and yelling, so they drag me in the teacher's office and then the principal's office. It turned out she had a colostomy. Colostomy was about ten years old. So, you know, I told the principal of school, "Look, this is." He said, "Look, did you peek in the girls' bathroom, or did you look under her dress?" I said, " I didn't either. It just came on." He goes, "You know, like X-ray vision." He goes, "All right." So he calls my mom, and my mom talks to him. He says, "Yeah." She goes, "Yeah, Barry can do this." And the doctor and the principal went, "What?"
+What drew me into this field was not simple scientific curiosity; that was sufficient. But what drew me in was growing up. I had all these extraordinary paranormal encounters, experiences. Now, ghosts, telepathy, precognition, out-of-body experiences. Why me? Why not my family and friends? Why? What? You know. So I had to make a choice: either I'm nuts, everyone else is nuts, or something extraordinary is going on. And I pick latter of all three because these things kept happening. And on my website, I have a blog called "A Different Kind of Psychic: Being a Medical Intuitive," and this is sort of where it all began for me. I've told the story many times and it bears repeating because I remember it like it was yesterday. I was ten years old in the fifth grade and playing in the courtyard one sunny day, and this little blonde girl named Christine is walking towards me, and beautiful little blonde girl, blue eyes, a sky blue dress with a flower on the top, and I'm looking at her, and suddenly it just clicked on. What I mean by clicked on is suddenly I could see that there was a tube coming out of her right side, and there was a plastic bag under her dress, and I kept rubbing my eyes. What's this? I went up to her, I said, "Christine, what's this tube?" And she starts screaming and yelling, so they drag me in the teacher's office and then the principal's office. It turned out she had a colostomy. Colostomy was about ten years old. So, you know, I told the principal of school, "Look, this is." He said, "Look, did you peek in the girls' bathroom, or did you look under her dress?" I said, "I didn't either. It just came on." He goes, "You know, like X-ray vision." He goes, "All right." So he calls my mom, and my mom talks to him. He says, "Yeah." She goes, "Yeah, Barry can do this." And the doctor and the principal went, "What?"
 
 [00:19:58] Art Bell:  
 So obviously, this had begun much earlier, if your mom knew about it.
@@ -432,13 +432,13 @@ And each chair was numbered beneath it. And she described the chair she sat in b
 Okay.
 
 [00:56:04] Barry E. Taff:  
-So the next week, new people come in. We never met. They were brought in by third parties. They had not been in our group for weeks. Each person was given a little envelope with a piece of paper in it with a number. People sit down. We roll dice. Okay, open your packets. Whoever's number matches the number on the dice, let us know. This woman says, " Oh, it's me." Then we had forgotten what we said a week earlier. I mean, who remembers stuff from a week ago when it's not about your exact life? We told the woman, " Here's the control for the tape for the recorder. Start playing it back. If you hear anything that correlates to you, stop it and comment. If it doesn't, don't." So we start. She hears the recording. We described her perfectly: height, face, hair, figure, and clothing. Could have been coincidence. We described the house she lived in. Could have been coincidence. Growing up, the piano could have been coincidence. But then we get to the tall man, all in black, and she just hesitation on her part. And we didn't even know her name. She turns to us and she goes, " Do you know who I am?" And we said, " No." She said, " I'm Toni Williams." And we went, " And?" She said, " Do you know who?" " No." "My father is Guy Williams, who played Zorro for Disney."
+So the next week, new people come in. We never met. They were brought in by third parties. They had not been in our group for weeks. Each person was given a little envelope with a piece of paper in it with a number. People sit down. We roll dice. Okay, open your packets. Whoever's number matches the number on the dice, let us know. This woman says, "Oh, it's me." Then we had forgotten what we said a week earlier. I mean, who remembers stuff from a week ago when it's not about your exact life? We told the woman, "Here's the control for the tape for the recorder. Start playing it back. If you hear anything that correlates to you, stop it and comment. If it doesn't, don't." So we start. She hears the recording. We described her perfectly: height, face, hair, figure, and clothing. Could have been coincidence. We described the house she lived in. Could have been coincidence. Growing up, the piano could have been coincidence. But then we get to the tall man, all in black, and she just hesitation on her part. And we didn't even know her name. She turns to us and she goes, "Do you know who I am?" And we said, "No." She said, "I'm Toni Williams." And we went, "And?" She said, "Do you know who?" "No." "My father is Guy Williams, who played Zorro for Disney."
 
 [00:57:15] Art Bell:  
 Right?
 
 [00:57:16] Barry E. Taff:  
-And she went, " Wait a minute. When did you make this tape?" We said, " A week ago." "A week ago? I didn't know I was coming here till three hours ago." And then she was randomly chosen on top of it. Wait a minute. I don't get it. Neither do we. You can't see a future that's not there. You're perceiving information. What's the source? It's not random probability. Come on. You never have these occurrences ever. And this is where it gets more interesting. There's a idea called implicate order, and it implies and there's been some research done at Caltech by a well-known researcher who was relieved of his duties because of what he discovered. He spent more than two decades, and he proved the fact to the best of medical science that our long-term memories are very likely not stored in our own brain. What?
+And she went, "Wait a minute. When did you make this tape?" We said, "A week ago." "A week ago? I didn't know I was coming here till three hours ago." And then she was randomly chosen on top of it. Wait a minute. I don't get it. Neither do we. You can't see a future that's not there. You're perceiving information. What's the source? It's not random probability. Come on. You never have these occurrences ever. And this is where it gets more interesting. There's a idea called implicate order, and it implies and there's been some research done at Caltech by a well-known researcher who was relieved of his duties because of what he discovered. He spent more than two decades, and he proved the fact to the best of medical science that our long-term memories are very likely not stored in our own brain. What?
 
 [00:58:07] Art Bell:  
 What?
@@ -640,7 +640,7 @@ No, that's what I most normal, rational, intelligent people would say. In the en
 He might have been. All right, I do have one more really big question for you, and then I guess we'll try and dive into the phone lines. And by the way, I forgot to mention I do now have a first time caller line, which is area code 775-285-5800. So if you have never called the show, that's what it means you're a first time caller. Area code 775-285-5800. Doctor, what do you know about a secret space program?
 
 [01:24:09] Barry E. Taff:  
-Well, I've read and listened. I've read every book Richard Dolan has written. I've talked with him a number of occasions. He was on my show for a couple of years ago. I had a brief podcast show, and I've seen all the interviews online. I believe he's telling the truth. I believe there's evidence supporting the fact we have a secret space program. It's well beyond anything NASA is willing to discuss. We may have crude starships, not like the Starship Enterprise. We may have reverse engineered UFOs, developed something equivalent to warp drive. And before Ben Rich died, the ex head of Lockheed Skunk Works, he was at Lockheed. He was at UCLA Alumni Engineering in the early nineties, giving a talk, and he said some great things that's been replayed over and over. He said, " We have things flying that would make George Lucas drool. We now know how to take ET home in real time." And he said. Then afterwards, when the crowd thinned out, I went up to him and I talked to him. I said, " The technology you speak of, did you develop it or did you acquire it?" He goes, " What do you think?" I think the latter. He goes, " You might be right." "Will this stuff ever be released to the public?" He goes, " How old are you?" I was in my early forties then. He goes, " No, it's not going to happen. Why? Because it's world changing."
+Well, I've read and listened. I've read every book Richard Dolan has written. I've talked with him a number of occasions. He was on my show for a couple of years ago. I had a brief podcast show, and I've seen all the interviews online. I believe he's telling the truth. I believe there's evidence supporting the fact we have a secret space program. It's well beyond anything NASA is willing to discuss. We may have crude starships, not like the Starship Enterprise. We may have reverse engineered UFOs, developed something equivalent to warp drive. And before Ben Rich died, the ex head of Lockheed Skunk Works, he was at Lockheed. He was at UCLA Alumni Engineering in the early nineties, giving a talk, and he said some great things that's been replayed over and over. He said, "We have things flying that would make George Lucas drool. We now know how to take ET home in real time." And he said. Then afterwards, when the crowd thinned out, I went up to him and I talked to him. I said, "The technology you speak of, did you develop it or did you acquire it?" He goes, "What do you think?" I think the latter. He goes, "You might be right." "Will this stuff ever be released to the public?" He goes, "How old are you?" I was in my early forties then. He goes, "No, it's not going to happen. Why? Because it's world changing."
 
 [01:25:23] Art Bell:  
 All right, it's world changing is right. And here's the problem I have with it. If we had a drive of the type you talked about, so we could have a secret space program. So we're going to other star systems, doing all kinds of wild things. This drive would be an energy source that would yank us out of this horrid, horrid problem we have right now - burning fossil fuels and endangering the future of the planet. Period. And they would be withholding that from us for what?
@@ -1225,7 +1225,7 @@ Hello.
 Hello.
 
 [01:56:49] Caller 9:  
-Yes, sir. I was just want to speak to the doctor. I had an experience many years ago, and I've never had anybody explain to me what this was. I was dating a girl. We were out. We came back to her house, brought fast food. She went outside, and I'm sitting there on the couch. And literally, the bag turns sideways. The hamburger comes out of the bag in front of me and starts to unwrap. And I ask her about it. She goes, " Oh, that's Bob." I'm like, " Well, who's Bob?" "Well, he's a spirit that's been following me forever." When we got married, and she was gone quite a bit on the road. At night, every night while she was gone, there'd be a glow in the corner of the same room, up like in the corner, almost like a hive.
+Yes, sir. I was just want to speak to the doctor. I had an experience many years ago, and I've never had anybody explain to me what this was. I was dating a girl. We were out. We came back to her house, brought fast food. She went outside, and I'm sitting there on the couch. And literally, the bag turns sideways. The hamburger comes out of the bag in front of me and starts to unwrap. And I ask her about it. She goes, "Oh, that's Bob." I'm like, "Well, who's Bob?" "Well, he's a spirit that's been following me forever." When we got married, and she was gone quite a bit on the road. At night, every night while she was gone, there'd be a glow in the corner of the same room, up like in the corner, almost like a hive.
 
 [01:57:32] Art Bell:  
 Can we go back for a second? Caller, to the burger. I want to hear that again.
@@ -1507,7 +1507,7 @@ Got-
 [02:13:11] Art Bell:  
 A lot of calls here, El Paso, Texas. Let's try that. You're on the air.
 
-[02:13:17] Caller 12 (Felipe):  
+[02:13:17] Caller 8 (Felipe):  
 Hello, Art. Hello, Doctor.
 
 [02:13:19] Barry E. Taff:  
@@ -1516,25 +1516,25 @@ Hello.
 [02:13:19] Art Bell:  
 Hi.
 
-[02:13:20] Caller 12 (Felipe):  
+[02:13:20] Caller 8 (Felipe):  
 I'm glad I got through. I was on Skype that you couldn't hear me. And my question is:
 
 [02:13:26] Art Bell:  
 Is your name Robert?
 
-[02:13:28] Caller 12 (Felipe):  
+[02:13:28] Caller 8 (Felipe):  
 No, sir. My name is Felipe.
 
 [02:13:30] Art Bell:  
 Felipe, okay, Felipe, you better use the phone because that was one terrible Skype connection, brother.
 
-[02:13:35] Caller 12 (Felipe):  
+[02:13:35] Caller 8 (Felipe):  
 Yes, I know. I apologize.
 
 [02:13:36] Art Bell:  
 Quite all right.
 
-[02:13:37] Caller 12 (Felipe):  
+[02:13:37] Caller 8 (Felipe):  
 The question for the doctor: What is the scariest thing you have witnessed with your own eyes?
 
 [02:13:44] Barry E. Taff:  
@@ -1573,169 +1573,169 @@ Right. One stranger, 1978, Television City, Fairfax and Beverly. My colleague an
 [02:15:08] Art Bell:  
 All right, caller, how's that? Half a room shaking, the other half not.
 
-[02:15:12] Caller 12 (Felipe):  
+[02:15:12] Caller 8 (Felipe):  
 Sounds pretty scary.
 
 [02:15:13] Art Bell:  
 Yeah, I would say so too. If I was there, I'd be scared out of my wits. Going to Denver, Colorado on the first time caller line. You're on the air.
 
-[02:15:23] Caller 13:  
+[02:15:23] Caller 12:  
 Hey, you guys, how's it going?
 
 [02:15:24] Art Bell:  
 It's going well, sir.
 
-[02:15:27] Caller 13:  
+[02:15:27] Caller 12:  
 Hey, I wanted to ask the doctor if he believes in past lives.
 
 [02:15:32] Art Bell:  
 Oh, good question. Doctor? You know, I think we've sort of lost him. I don't know where he went. He's still there. He's still connected, but it's like he's gone. So I don't know what to say. Caller, since I've got you, do you believe in past lives?
 
-[02:16:01] Caller 13:  
+[02:16:01] Caller 12:  
 I think I do.
 
 [02:16:02] Art Bell:  
 You think you do?
 
-[02:16:06] Caller 13:  
+[02:16:06] Caller 12:  
 Yeah, because of something that you know happened to me when I was younger. But
 
 [02:16:10] Art Bell:  
 Go ahead, tell me.
 
-[02:16:15] Caller 13:  
+[02:16:15] Caller 12:  
 Well, when I was about 27, all of a sudden I got this madness about this girl I knew when I was in the fifth grade. You know, and it was so terrible.
 
 [02:16:32] Art Bell:  
 What do you mean by madness? You mean like wanting to see her again, or what?
 
-[02:16:39] Caller 13:  
+[02:16:39] Caller 12:  
 Right, right. Or I thought something was wrong, terribly, terribly wrong. You know. And I woke up the next day, and I ran into her, and I almost went nuts. You're crazy, you know. And then what happened was, a psychic told me. I didn't know who to go to. I thought I was getting ready to go to a mental hospital, and the psychic told me that we were in a past life together, and that's what this was, you know,
 
 [02:17:16] Art Bell:  
 And that straightened you out.
 
-[02:17:19] Caller 13:  
+[02:17:19] Caller 12:  
 Pardon me?
 
 [02:17:20] Art Bell:  
 That straightened you out. In other words, you said you were ready to go to a mental hospital, right?
 
-[02:17:28] Caller 13:  
+[02:17:28] Caller 12:  
 Yes, sir. That gave me an explanation, you know, as to what this, you know, this madness was, you know,
 
 [02:17:37] Art Bell:  
 Right. An obsession, I guess you would call it. Is it? Is that a fair word? Obsession.
 
-[02:17:44] Caller 13:  
+[02:17:44] Caller 12:  
 I guess you could say that.
 
 [02:17:45] Art Bell:  
 I did. All right. Well, thank you very much. Very interesting, and I would like to say something. I and by the way, we've lost the doctor. I can't really dial him back up right now in the middle of a show or in the middle of the last minutes of a show, but I am very, very interested in the possibility of past lives. I have no idea whether it could be or is, but I have this feeling that there is something to it, and I've sort of looked into it more than you know, and it's something I would like to get some guests on. Let's go to Fallon, Nevada. You're on the air. Hello.
 
-[02:18:31] Caller 14:  
+[02:18:31] Caller 13:  
 Hello, Art. How you doing?
 
 [02:18:32] Art Bell:  
 Fine. I lost my guest, unfortunately, but
 
-[02:18:35] Caller 14:  
+[02:18:35] Caller 13:  
 Yeah. Well, my question was going to be for Dr. Taff. Is I believe he was involved in the infamous entity case.
 
 [02:18:43] Art Bell:  
 Oh, he explained it. Did you hear the beginning of the show?
 
-[02:18:47] Caller 14:  
+[02:18:47] Caller 13:  
 I did. Yes.
 
 [02:18:48] Art Bell:  
 Okay, he explained the whole thing.
 
-[02:18:51] Caller 14:  
+[02:18:51] Caller 13:  
 Yeah, my question really was going to be if someone can actually produce because I believe his synopsis was that she created it herself.
 
 [02:19:00] Art Bell:  
 Yes.
 
-[02:19:01] Caller 14:  
+[02:19:01] Caller 13:  
 Is there a way you can channel that to a more positive? If someone has that kind of ability or that kind of power, is there a way to channel that for a more positive
 
 [02:19:15] Art Bell:  
 Result?
 
-[02:19:16] Caller 14:  
+[02:19:16] Caller 13:  
 Result, yeah. You know, that was going to be my question. Have they thought about?
 
 [02:19:22] Art Bell:  
 Well, it may not be. It may be, sir, that if somebody is producing so much energy, so much in this case negative energy. It's like asking them to suddenly be a happy person and make something jump up and down on the table, you know, to excite people instead of doing this negative stuff. And I don't see how that'd work out.
 
-[02:19:45] Caller 14:  
+[02:19:45] Caller 13:  
 Yeah, I was kind of basing it on there was some mental conditions going on as well. So, okay, that's what's going to be my question.
 
 [02:19:55] Art Bell:  
 Okay, well, I'm sorry, that's the best answer I can offer. I don't think so. George, on Skype. It's your turn. Hello. Hello. Going once. Going twice. And gone. Let's go to Little Rock, Arkansas. Hi, you're on the air.
 
-[02:20:17] Caller 15:  
+[02:20:17] Caller 14:  
 Hello.
 
 [02:20:17] Art Bell:  
 Hello. Yes.
 
-[02:20:19] Caller 15:  
+[02:20:19] Caller 14:  
 Just wanted to make sure it was me.
 
 [02:20:21] Art Bell:  
 It's you.
 
-[02:20:23] Caller 15:  
+[02:20:23] Caller 14:  
 Okay. Thank you. Well, I had a question for the doctor also, and I wanted to ask him. Maybe you can if you get a chance. Has he said he had had a lot of out-of-body experiences? Well, I had one. It was a long time ago, and how it started was, I was just sitting in my living room, and I just sort of kind of went into a trance, stare at my curtains on the wall.
 
 [02:20:53] Art Bell:  
 Yes.
 
-[02:20:54] Caller 15:  
+[02:20:54] Caller 14:  
 And all of a sudden, I heard a voice saying, "I am that I am," and this happened a few times, and then I sort of had a reaction that I can either go with this or say no, and I said I'm gone. I'm going with it, and the next thing I knew, I was leaving my body. I looked back, saw myself on the couch. I had slumped over sideways, like I was unconscious, and fell over. And there was like I want to say it was the Holy Spirit or an angel, something like that was - had a hold-
 
 [02:21:42] Art Bell:  
 Well, that's probably based on your religious background, I would guess, right?
 
-[02:21:48] Caller 15:  
+[02:21:48] Caller 14:  
 Well, I am a believer, but
 
 [02:21:50] Art Bell:  
 There you have it.
 
-[02:21:51] Caller 15:  
+[02:21:51] Caller 14:  
 I'm not. I don't go to church all the time. Let's put it that way. But I am a believer in Jesus Christ.
 
 [02:21:59] Art Bell:  
 Gotcha, but I mean, I think it's reasonable for us to discuss the fact that if you're a religious person and something like this happens to you, you're probably going to assign it to something that fits your belief system. Is that fair?
 
-[02:22:16] Caller 15:  
+[02:22:16] Caller 14:  
 I yeah. I would say that's fair.
 
 [02:22:18] Art Bell:  
 Okay.
 
-[02:22:19] Caller 15:  
+[02:22:19] Caller 14:  
 And the next thing I knew, I was going through the air with this being, and I was on like I figured out. I at the time I wasn't sure what was happening, but I was on a mountain, which I now think was like where Moses received the Ten Commandments, and he saw the finger of God writing them on the wall on the stone.
 
 [02:22:44] Art Bell:  
 Yes.
 
-[02:22:45] Caller 15:  
+[02:22:45] Caller 14:  
 And I saw that, and there was two commandments. One was, "Thou shalt have no other gods before me," and the other was, "Honor thy father and thy mother."
 
 [02:22:57] Art Bell:  
 So you didn't get to stick around for all ten.
 
-[02:23:01] Caller 15:  
+[02:23:01] Caller 14:  
 No, I only got two.
 
 [02:23:03] Art Bell:  
 Okay,
 
-[02:23:04] Caller 15:  
+[02:23:04] Caller 14:  
 But it went-
 
 [02:23:06] Art Bell:  
