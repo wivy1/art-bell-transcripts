@@ -187,7 +187,7 @@ Love you. Do do a lot of people tell you that?
 Oh yeah, I get that quite a lot actually.
 
 [00:31:36] Art Bell:  
-I mean, like you answer the phone and they say, " Is your mom home, please?"
+I mean, like you answer the phone and they say, "Is your mom home, please?"
 
 [00:31:38] Caller 3 (Don):  
 Yeah, is my mom home? Is my dad? Can my dad come to the phone? Yeah.
@@ -202,7 +202,7 @@ No, it isn't, and I love every minute of it.
 Wonderful.
 
 [00:31:50] Caller 3 (Don):  
-My husband was the one who originally he worked late nights, and he he came home and he told me one day, " You got to listen to this show. It's great," and I've been hooked ever since.
+My husband was the one who originally he worked late nights, and he he came home and he told me one day, "You got to listen to this show. It's great," and I've been hooked ever since.
 
 [00:31:59] Art Bell:  
 Well, thank him, and I thank you.
@@ -525,7 +525,7 @@ And I was concerned. You know, this is a seven hundred and fifty dollar watch. Y
 Yeah.
 
 [00:48:35] Dan:  
-To which his comment was, " Don't be concerned about it. It won't be damaged. If it is, it'll be replaced." So I gave him my watch. Climbed on the aircraft, and we departed Wright-Patt about four hours later we landed. I knew that we flew west, but that was about it. There was virtually no contact between the cockpit and myself, and I found that a little frustrating because in my background I have about 10,000 hours airtime, and I am typed in an NA-265, which is basically Sabres or T-39.
+To which his comment was, "Don't be concerned about it. It won't be damaged. If it is, it'll be replaced." So I gave him my watch. Climbed on the aircraft, and we departed Wright-Patt about four hours later we landed. I knew that we flew west, but that was about it. There was virtually no contact between the cockpit and myself, and I found that a little frustrating because in my background I have about 10,000 hours airtime, and I am typed in an NA-265, which is basically Sabres or T-39.
 
 [00:49:06] Art Bell:  
 Okay.
@@ -817,7 +817,7 @@ Take care, my friend.
 Okay, thank you very much.
 
 [01:11:33] Art Bell:  
-Right. That's Dan at an undisclosed location. So now maybe all of you get a sense of what I'm in the middle of here. That I'm not all that happy about being in the middle of. A lot of people would say, " Wow, how exciting! Getting these parts." Yeah. For a little while, it was pretty exciting. But you have no idea, No idea, no idea what this has led to. Now, I've received a number of other faxes. The latest will review at one o'clock. Here is a typical fax, Art. I have examined your photograph of the alleged B-24. After performing some enhancement using my Photo Magic software, I would agree the plane is definitely a World War II vintage B-24 Liberator. I am familiar with the plane from having built models of it and many other aircraft from that era. Listening to you on KHOW Denver from Robert. So the mystery continues and deepens. Back to open lines now, east of the Rockies. You're on the air. Hi.
+Right. That's Dan at an undisclosed location. So now maybe all of you get a sense of what I'm in the middle of here. That I'm not all that happy about being in the middle of. A lot of people would say, "Wow, how exciting! Getting these parts." Yeah. For a little while, it was pretty exciting. But you have no idea, No idea, no idea what this has led to. Now, I've received a number of other faxes. The latest will review at one o'clock. Here is a typical fax, Art. I have examined your photograph of the alleged B-24. After performing some enhancement using my Photo Magic software, I would agree the plane is definitely a World War II vintage B-24 Liberator. I am familiar with the plane from having built models of it and many other aircraft from that era. Listening to you on KHOW Denver from Robert. So the mystery continues and deepens. Back to open lines now, east of the Rockies. You're on the air. Hi.
 
 [01:12:48] Caller 7 (Gordon):  
 Hey, Art. This is Gordon in Columbia, Mo.
@@ -955,7 +955,7 @@ I I I no, that's not true. That's not true. I have verified his credentials. I s
 This isn't like the guy who was talking about suspect number three in the Oklahoma City bombing last.
 
 [01:17:49] Art Bell:  
-No, this man has been in communication now for some time with Linda Moulton Howe and myself, and I chose not to air anything about him until I got this business on his visit from the DIA, Defense Intelligence Agency, today, at that point, I I phoned him and I said, " Look, you're you're better off going public. You'll be safer." So I asked him to go go public. He did not ask to come on the air.
+No, this man has been in communication now for some time with Linda Moulton Howe and myself, and I chose not to air anything about him until I got this business on his visit from the DIA, Defense Intelligence Agency, today, at that point, I I phoned him and I said, "Look, you're you're better off going public. You'll be safer." So I asked him to go go public. He did not ask to come on the air.
 
 [01:18:15] Caller 8 (Tim):  
 Oh yeah, yeah,
@@ -1539,7 +1539,7 @@ God, they are powerful, aren't they?
 They absolutely are. Yes.
 
 [01:52:00] Caller 19:  
-I want to talk about it. I don't want to give the movie away. ID four. I really didn't want to go, and I had a friend tell me, " You just go see it, go see it, go see it." Fascinating. I think all you people that are calling it bad or bad acting, just don't call the Art Bell show. This is a pro ID four show.
+I want to talk about it. I don't want to give the movie away. ID four. I really didn't want to go, and I had a friend tell me, "You just go see it, go see it, go see it." Fascinating. I think all you people that are calling it bad or bad acting, just don't call the Art Bell show. This is a pro ID four show.
 
 [01:52:20] Art Bell:  
 No, we don't. That's not true. No, no, I'll take all opinions here.
@@ -1803,7 +1803,7 @@ Well, look, his safety is guaranteed by the fact a that he went public, b that h
 Well, Art, God bless you for doing that. Second thing, I have seen the movie ID Four in Bennett's Day, the inferences that they have with Roswell, it is just unreal. It's just the movie is just it is an e-ticket. That's the best way to put it. So
 
 [02:01:01] Art Bell:  
-Well, that's that's what most people are saying. I would say eight out of ten people that call are raving about it, and two of them inevitably will call up and go, " Boy, I really hated it. Boy, what a foul movie." Well, I don't think so. It's breaking every record, and for a good reason.
+Well, that's that's what most people are saying. I would say eight out of ten people that call are raving about it, and two of them inevitably will call up and go, "Boy, I really hated it. Boy, what a foul movie." Well, I don't think so. It's breaking every record, and for a good reason.
 
 [02:01:16] Caller 23 (Cliff):  
 Okay. All right. Well, Art, I just wanted to call in, and I the man sounded so scared, and I.
@@ -2513,7 +2513,7 @@ I don't know. What do you think?
 I'd really like to find him. I've tried to look up several articles on him, and it's hard to find actually him.
 
 [02:33:10] Art Bell:  
-I wouldn't know how to find him myself. I have no idea now. It's really hard, you know. We get people all the time who are saying, " Please get this person or that person as a guest," and then you start to try to track them down, and you can spend days at it.
+I wouldn't know how to find him myself. I have no idea now. It's really hard, you know. We get people all the time who are saying, "Please get this person or that person as a guest," and then you start to try to track them down, and you can spend days at it.
 
 [02:33:26] Caller 33 (Hitman):  
 So would it help if you had outside people helping?

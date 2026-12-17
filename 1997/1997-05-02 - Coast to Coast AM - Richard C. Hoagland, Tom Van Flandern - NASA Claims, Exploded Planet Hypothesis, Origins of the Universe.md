@@ -300,7 +300,7 @@ But that's for the next several hours. A half. as you
 Well, you can break in here at any moment. You know, I don't want to monopolize.
 
 [00:30:07] Tom Van Flandern:  
-I was just going to amplify what you were saying before we to pick up on Europa. That there is a, it's been an evolving situation, as Richard says, and there is a strong tendency now through several years of tight budgets and highly strong competition for grants and funds of the NSF. But there's a strong tendency to to stay with the standard paradigms. The the challenging models can no longer successfully compete for funds because they can't get enough for something that's challenging to the mainstream to compete with the vastly oversubscribed mainstream research proposals. And when you put in a proposal to NASA, if you get one bad review, somebody trashes it. I had a proposal years ago where somebody said, " Given who wrote this, I'm not even going to waste my time reading it." Really? And there's no opportunity for at all, unlike say with a journal where there's peer review. At least the author can respond, but not with proposals.
+I was just going to amplify what you were saying before we to pick up on Europa. That there is a, it's been an evolving situation, as Richard says, and there is a strong tendency now through several years of tight budgets and highly strong competition for grants and funds of the NSF. But there's a strong tendency to to stay with the standard paradigms. The the challenging models can no longer successfully compete for funds because they can't get enough for something that's challenging to the mainstream to compete with the vastly oversubscribed mainstream research proposals. And when you put in a proposal to NASA, if you get one bad review, somebody trashes it. I had a proposal years ago where somebody said, "Given who wrote this, I'm not even going to waste my time reading it." Really? And there's no opportunity for at all, unlike say with a journal where there's peer review. At least the author can respond, but not with proposals.
 
 [00:31:18] Art Bell:  
 In other words, they just say it doesn't make the cut. And it doesn't
@@ -511,7 +511,7 @@ Right?
 Watching pictures come in live from Mathilde. This is the identical technology CCD cameras and downlinks and X band transmission and all that that is being used on Pathfinder and is being used on Galileo and is being used on Global Surveyor. In other words, it's the state of the art. If they could admit they're going to give us live pictures of Mathilde, why can't they give us live pictures of everything else? Answer: Because they don't expect anybody to be waving from Mathilde.
 
 [00:55:57] Art Bell:  
-All right, all right, gentlemen, hold on. When we come back, we are going to delve into this a little further. Since STS 48 and some of the absolutely incredible photographs that came back, that people are still arguing about, and now some latter ones. I asked them about STS 80 or 82. I can't recall which it was, and they said, " Well, we didn't know anything about that." But we got into quite a discussion about whether or not shuttle video, either inside or outside, is delayed. And so we're going to talk about that when we come back because I think we have a yet another area of disagreement. From the high desert, this is the seat. Coming for the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of
+All right, all right, gentlemen, hold on. When we come back, we are going to delve into this a little further. Since STS 48 and some of the absolutely incredible photographs that came back, that people are still arguing about, and now some latter ones. I asked them about STS 80 or 82. I can't recall which it was, and they said, "Well, we didn't know anything about that." But we got into quite a discussion about whether or not shuttle video, either inside or outside, is delayed. And so we're going to talk about that when we come back because I think we have a yet another area of disagreement. From the high desert, this is the seat. Coming for the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas: is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of
 
 [00:57:26] Ross Mitchell:  
 Art Bell. Or two.
@@ -579,7 +579,7 @@ Right. Let me stop you there and and see if I understand. In STS-48, the argumen
 No, it would have been the puff of gas from the thrusters, basically.
 
 [01:04:21] Art Bell:  
-Yeah, but but Richard, objects once in motion in a certain direction in space should continue in that direction. Yes, right. And if they don't, then you have to account for it by saying, " Well, the shuttle itself moved, and so our view of that object changed." Which I think is what Tom was suggesting was occurring with STS forty eight. Correct, Tom?
+Yeah, but but Richard, objects once in motion in a certain direction in space should continue in that direction. Yes, right. And if they don't, then you have to account for it by saying, "Well, the shuttle itself moved, and so our view of that object changed." Which I think is what Tom was suggesting was occurring with STS forty eight. Correct, Tom?
 
 [01:04:43] Tom Van Flandern:  
 Yes, that's that is what one of the explanations put forward.
@@ -957,7 +957,7 @@ No, I'm not. I don't rule it out as a possibility, but I think it would. That th
 No, it doesn't, Tom. All it requires is somebody at the top saying no to this proposal.
 
 [01:27:28] Art Bell:  
-Okay, that's what they said last night. They offered that up. They said, " Look, anything that big, that exciting, could no more be contained than the man in the moon." Well,
+Okay, that's what they said last night. They offered that up. They said, "Look, anything that big, that exciting, could no more be contained than the man in the moon." Well,
 
 [01:27:39] Richard C. Hoagland:  
 See, this is where it's very important to look at this STS-80 video, because if in fact it's not ice crystals but spaceships that we're
@@ -1546,7 +1546,7 @@ If there's life attached to it, and that's the pattern. And remember, science be
 Sure.
 
 [02:10:47] Richard C. Hoagland:  
-NASA's Origins Program. Dan Goldin is sitting on every television show and in front of every congressional committee, saying, " Oh, we're going to build huge, neat telescopes to find planets like the Earth around other stars." Well, how about finding a planet like the Earth right in our own backyard called Europa and going? Yeah. Right. Or they'll send a mission to Mars, and inevitably in the press release they'll talk about you know a place in the solar system where life could have originated and we might find fossils, or they'll look for meteorites in the Antarctic, and they'll look inside and they'll say, " Oh, look what we got! Nice, safely dead, three and a half billion year old little microorganism."
+NASA's Origins Program. Dan Goldin is sitting on every television show and in front of every congressional committee, saying, "Oh, we're going to build huge, neat telescopes to find planets like the Earth around other stars." Well, how about finding a planet like the Earth right in our own backyard called Europa and going? Yeah. Right. Or they'll send a mission to Mars, and inevitably in the press release they'll talk about you know a place in the solar system where life could have originated and we might find fossils, or they'll look for meteorites in the Antarctic, and they'll look inside and they'll say, "Oh, look what we got! Nice, safely dead, three and a half billion year old little microorganism."
 
 [02:11:20] Art Bell:  
 Oh, you're exactly right, Richard. And Doctor, hold on, we'll be right back to you. Bottom of the hour once again from the High Desert. I think we now have a reason to have a reasoned, adult scientific debate between the gentlemen you're hearing now and anybody else from NASA about what the priorities ought to be. What do you think, folks? I'm Art Bell. This is CBC.
@@ -2095,7 +2095,7 @@ That's true.
 You can't do it by remote sensing. Now, what you can do, and this is a very interesting, and this is a brilliantly interesting idea, you could take some of these meteors, meteorites that they're finding, like the guy that fell from Mars, so called. Yep. And you could apply this analysis to the chunks that fall to Earth, and who knows what we might find? It's such an interesting idea. I will be thinking now as I go to sleep this morning about who I can call up to maybe start the process to get something like this done.
 
 [02:42:13] Art Bell:  
-All right, I wanted to pass something on to you. By the way, a lady called the other night and said, " Guess what? My son or daughter-I can't recall which-just won a science award in school based on Richard C. Hoagland's experiment on growing grass on a turntable."
+All right, I wanted to pass something on to you. By the way, a lady called the other night and said, "Guess what? My son or daughter-I can't recall which-just won a science award in school based on Richard C. Hoagland's experiment on growing grass on a turntable."
 
 [02:42:28] Richard C. Hoagland:  
 You're kidding!
@@ -2245,7 +2245,7 @@ Hi there, Mike.
 Yeah, I just felt absolutely compelled to call today. you know, I've been thinking about all this for a long time, and it's just become completely obvious to me that one of the biggest problems we've got is these lies that that are being told by the government and by agencies. It's made everybody so suspicious. Nobody trusts anything anybody has to say anymore. Yes, true. We don't believe anything that people say anymore. Cynicism has descended. Cynicism is rampant. Yep. If NASA is truly the people they say they are, they need to confront this head on, answer any questions that anybody has with the people that have the answers, and let us know what's going on, so that we can trust them.
 
 [02:49:39] Art Bell:  
-We have the beginning of that kind of dialogue possible right now. We really, really do. For the first time, I mean, NASA has moved. They contacted us. They came on the air. Now we're inviting them to a reasoned debate on on scientific questions, and so there is a chance for us all to move back together again. All NASA has to do is grab it and say, " Okay, we'll try it."
+We have the beginning of that kind of dialogue possible right now. We really, really do. For the first time, I mean, NASA has moved. They contacted us. They came on the air. Now we're inviting them to a reasoned debate on on scientific questions, and so there is a chance for us all to move back together again. All NASA has to do is grab it and say, "Okay, we'll try it."
 
 [02:50:03] Caller 6 (Mike):  
 These people seem to think that they were kind of crazy for even questioning what they do. In other words, we're the scientists. We know what we're doing. You know, you people aren't smart enough to figure out what this is all about. You're not even worth the time to justify what we're doing.

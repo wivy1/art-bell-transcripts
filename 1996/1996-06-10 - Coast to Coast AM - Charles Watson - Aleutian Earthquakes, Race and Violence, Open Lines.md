@@ -159,7 +159,7 @@ I mean it's really coming unglued. April. Let me give you some numbers real quic
 Sure.
 
 [00:10:51] Charles Watson:  
-Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first ten days. So what it what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, " Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
+Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first ten days. So what it what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
 
 [00:11:27] Art Bell:  
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can you can look, but is there a discernible pattern?
@@ -970,7 +970,7 @@ The topic I want to talk to you about, like switches, the first side of side. We
 Oh.
 
 [00:55:10] Caller 7 (the Reverend):  
-Then someone will call up and say, " Well, maybe I." Then I'm thinking, maybe I should talk about this. Maybe I should talk about that.
+Then someone will call up and say, "Well, maybe I." Then I'm thinking, maybe I should talk about this. Maybe I should talk about that.
 
 [00:55:15] Art Bell:  
 Yes. Well.
@@ -1136,7 +1136,7 @@ But in between the church bombings in Birmingham in ' 67, I think it was. I've f
 Oh my God!
 
 [01:07:50] Caller 9:  
-That he almost he he he would have hit me. He somebody had to hold him back physically and tell him, " She doesn't understand." Thank God, I never understood.
+That he almost he he he would have hit me. He somebody had to hold him back physically and tell him, "She doesn't understand." Thank God, I never understood.
 
 [01:07:58] Art Bell:  
 Well, you know, let's talk about the Unabomber for a second. You remember Ted Kaczynski, the Unabomber? Yeah. His brother, as you know, turned him in.
@@ -1334,7 +1334,7 @@ What
 Part of California are we in?
 
 [01:19:19] Art Bell:  
-All right, thank you, sir. Well, I don't know what to tell you about Hale-Bopp. It's coming. It will be a major comet. Somebody sent me a fax earlier, said, " Hey, have you heard Hyakutake has turned around and it's headed for Earth?" People send me the damnedest things. Comet turned around. Comets don't turn around. They don't cut U-turns in space. First-time caller line. You're on the air. Hello.
+All right, thank you, sir. Well, I don't know what to tell you about Hale-Bopp. It's coming. It will be a major comet. Somebody sent me a fax earlier, said, "Hey, have you heard Hyakutake has turned around and it's headed for Earth?" People send me the damnedest things. Comet turned around. Comets don't turn around. They don't cut U-turns in space. First-time caller line. You're on the air. Hello.
 
 [01:19:46] Caller 12:  
 Hi.
@@ -1635,7 +1635,7 @@ Hi, Art. Nonpartisan Tim in San Diego.
 How you doing?
 
 [01:31:53] Caller 15 (Nonpartisan Tim):  
-Pretty good. Someone said it. I don't know who, but it was something to the effect of, " Why do I need to hate groups of people when there are so many good reasons to hate people individually?" And these bigots, I hate them.
+Pretty good. Someone said it. I don't know who, but it was something to the effect of, "Why do I need to hate groups of people when there are so many good reasons to hate people individually?" And these bigots, I hate them.
 
 [01:32:09] Art Bell:  
 Well, it seems like there's more and more of them.
@@ -1689,7 +1689,7 @@ Yeah, very close quarters in Hillcrest, which is known to be the gay area of San
 So, what did the president say to you?
 
 [01:34:00] Caller 16:  
-He said, he smiled. He said, turned to his secret service, said, " UFOs," and that's all.
+He said, he smiled. He said, turned to his secret service, said, "UFOs," and that's all.
 
 [01:34:07] Art Bell:  
 And the secret service guy probably made a note. And another guy at a distance focused his telescopic lens and took your photograph.
@@ -1698,7 +1698,7 @@ And the secret service guy probably made a note. And another guy at a distance f
 And I made sure, talking to a little old lady in the crowd, that I mentioned your name out loud.
 
 [01:34:23] Art Bell:  
-That's good. And so then they probably said, " Art Bell again, huh?" There's another check mark.
+That's good. And so then they probably said, "Art Bell again, huh?" There's another check mark.
 
 [01:34:28] Caller 16:  
 Yeah, and the local TV station KNSD, Art Bell. That's the reason why I asked it. So, but
@@ -2099,7 +2099,7 @@ And they are looking forward to having to adopt young boys, and that upset me ve
 I imagine it would. I mean, that's that's also and even some of
 
 [01:54:49] Caller 24 (Andrew):  
-The ones you know, they said they wanted to bring up up their children up gay. They said, " What's wrong with that?" They said that they felt there'd be a more peaceful world if we had more gay people around.
+The ones you know, they said they wanted to bring up up their children up gay. They said, "What's wrong with that?" They said that they felt there'd be a more peaceful world if we had more gay people around.
 
 [01:55:00] Art Bell:  
 Really? How how do you even equate the adult gay movement with NAMBLA? I think they're not the same thing at all. And most gay people, as far as I know, are not molesters of Children.

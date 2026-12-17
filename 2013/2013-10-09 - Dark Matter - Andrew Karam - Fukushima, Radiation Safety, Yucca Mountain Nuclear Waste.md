@@ -115,7 +115,7 @@ Yeah. Okay. I'm sorry about that. Yeah, but our the boat that I was on had two t
 Okay.
 
 [00:15:53] Andrew Karam:  
-But there, I mean, I remember once when we were offloading the nuclear weapons, and my reactor water chemistry lab was right where they lifted the things out from, and it was just kind of a Dr. Strangelove moment. Once I opened up the door to my lab, and it was just sitting there while they were pulling it off with a warhead section about eye level, and I just looked at the guards and said, " Okay, make it go away." And I shut the door, and you know, five minutes later, opened it up, and it was gone. Yeah, it was one of those things. Most of the time, we really didn't think about it too much. They were just there in the torpedo room, along with the Harpoon missiles and the torpedoes. But every now and again, I would just find myself looking at it, thinking like, " Okay, yeah, that really is a nuclear weapon." And it was just
+But there, I mean, I remember once when we were offloading the nuclear weapons, and my reactor water chemistry lab was right where they lifted the things out from, and it was just kind of a Dr. Strangelove moment. Once I opened up the door to my lab, and it was just sitting there while they were pulling it off with a warhead section about eye level, and I just looked at the guards and said, "Okay, make it go away." And I shut the door, and you know, five minutes later, opened it up, and it was gone. Yeah, it was one of those things. Most of the time, we really didn't think about it too much. They were just there in the torpedo room, along with the Harpoon missiles and the torpedoes. But every now and again, I would just find myself looking at it, thinking like, "Okay, yeah, that really is a nuclear weapon." And it was just
 
 [00:16:37] Art Bell:  
 So you were kind of like a hunter-killer. In other words, if you were pressed into service, God forbid, you'd be looking for the enemy and with nuclear-tipped whatevers.
@@ -468,7 +468,7 @@ And as far as typhoons are concerned, they definitely come along. So that's fair
 Yeah, and I guess see, this is where my inner geek comes out, and I can say that it's plausible, but I wouldn't want to quote you on it.
 
 [00:52:26] Art Bell:  
-Well, that's okay. You don't have to quote me on it. I just thinking, and I, you know, I'm kind of with you in one way. I understand where you're coming from. You're a proponent, and you said, " Well, we wouldn't produce 100% of our energy with nuclear power. If it were up to you, how much of our energy would we produce with nuclear power?"
+Well, that's okay. You don't have to quote me on it. I just thinking, and I, you know, I'm kind of with you in one way. I understand where you're coming from. You're a proponent, and you said, "Well, we wouldn't produce 100% of our energy with nuclear power. If it were up to you, how much of our energy would we produce with nuclear power?"
 
 [00:52:54] Andrew Karam:  
 That's where, and I'm kind of thinking out loud here because, to be honest with you, I've never really thought about that in those terms. So, with nuclear power, we all know the risks of that, and I think the benefits are fairly well known too. One of the biggest ones being no greenhouse gases. So, with coal, believe it or not, you get radiation exposure from that because the way the coal forms, you end up with a lot of uranium in coal deposits. So there's radiation dose from that, and then you've got the problems with coal mining and all of that. And then we all know about the oil field accidents and spills and greenhouse gases from petroleum and natural gas.
@@ -620,10 +620,10 @@ Why did we do that? Why have I mean, was it design improvements as we went along
 Part of it is because I think we were trying too much to tailor the reactors exactly to the sites and to the company's needs, and so they ended up, you know, just maybe making a little bit of an improvement here or a little bit of an improvement there. What they saw as an improvement, and maybe it was, but I don't think that they necessarily considered that what might make the plant marginally safer, engineering wise, might make it a little bit less safe from the standpoint of the operators. You know, the familiarity with it. You know,
 
 [01:08:07] Art Bell:  
-Maybe so. If they have an accident, they can say, " Don't worry, it won't happen again" because it was one of a kind.
+Maybe so. If they have an accident, they can say, "Don't worry, it won't happen again" because it was one of a kind.
 
 [01:08:14] Andrew Karam:  
-I don't know that anybody gave it that much thought. To be honest with you, I think that everybody just wanted what they wanted, and they said, " Okay, you know, so let us take this design and then do this to it because of the location, and this to it because of our corporate needs and everything else." And I think they just kind of ended up that way.
+I don't know that anybody gave it that much thought. To be honest with you, I think that everybody just wanted what they wanted, and they said, "Okay, you know, so let us take this design and then do this to it because of the location, and this to it because of our corporate needs and everything else." And I think they just kind of ended up that way.
 
 [01:08:33] Art Bell:  
 All right, let's turn our attention to this area where I live, and when I say where I live, I really mean where I live. The trucks carrying the-I don't know if it's low-level or medium-level waste-are coming right through town here. Actually, coming right through town, you see, drive through town-it's amazing. So we're talking about Yucca Mountain and the storage of a very potentially great deal of high-level radioactive waste, and I wonder how you stand on that. You know, on storing this much radioactive waste in Yucca Mountain is it going to be safe?
@@ -925,7 +925,7 @@ We stopped doing that during the Carter administration, and the main reason why 
 I'm not quite clear on what you said. What you seem to say was that if other people did it like France and other countries and recycled, that we shouldn't, and the reason would be that it would be less likely that the terrorists would get their hands on.
 
 [01:33:21] Andrew Karam:  
-Yeah, but basically what we were trying to do was to set a good example for the rest of the world, and hoping that if we did everything the way that we considered right, that everybody would say, " Wow, why didn't we think of that?" and that they would just follow us. And what we didn't consider was that the rest of the world might say, " Wow, that's really a pretty stupid idea," and that they would go ahead and do things a different way. So there were just two different ways of looking at it.
+Yeah, but basically what we were trying to do was to set a good example for the rest of the world, and hoping that if we did everything the way that we considered right, that everybody would say, "Wow, why didn't we think of that?" and that they would just follow us. And what we didn't consider was that the rest of the world might say, "Wow, that's really a pretty stupid idea," and that they would go ahead and do things a different way. So there were just two different ways of looking at it.
 
 [01:33:43] Art Bell:  
 Yeah, it's puzzling to me. I just- I guess I don't get the psychology of it yet.
@@ -1937,7 +1937,7 @@ I do.
 I don't think you've had a boring guy on yet, Andy? I got a question for you about storing the waste long term. Rather than hundreds of thousands of years, you think about just a couple of hundred. There's many people are working, many governments and companies and so forth change, and of course the personnel change over the years. What's going to happen two or three hundred years from now? If people start get wondering what's buried over Yucca Mountain, maybe nobody remembers what was put there.
 
 [02:37:23] Art Bell:  
-Well, gee, just in a couple of hundred years, you're worried about that? Yeah, that'd be a poor choice to go over and just you know dig. You should at least have a big sign that says " Call before digging."
+Well, gee, just in a couple of hundred years, you're worried about that? Yeah, that'd be a poor choice to go over and just you know dig. You should at least have a big sign that says "Call before digging."
 
 [02:37:36] Andrew Karam:  
 Hell, or actually, we could just mix it all in with fruitcake because those things just seem to accumulate forever.
@@ -2309,7 +2309,7 @@ Well, and I'm even thinking beyond that, but just the way that they explain thin
 I wasn't satisfied at all.
 
 [03:02:37] Andrew Karam:  
-Yeah, because what they did was basically the equivalent of saying, " Okay, do this because I say so." Okay, now do this, and because I say it's best for you, is opposed to assuming that the public could understand some of the reasons for these things and telling them why they were having them take these actions. But another thing too that one of my friends pointed out, who's an expert in communications and emergencies and stuff, he said that when you have a health question, you don't go to your auto mechanic or to a politician. You go to a doctor. And unfortunately, the Japanese they have politicians and engineers who are giving a lot of the answers to health related questions, and it just it wasn't the best way to communicate that. So their actions, I thought they did a pretty good job, but the way that they communicated their actions and the information and everything that left room for improvement.
+Yeah, because what they did was basically the equivalent of saying, "Okay, do this because I say so." Okay, now do this, and because I say it's best for you, is opposed to assuming that the public could understand some of the reasons for these things and telling them why they were having them take these actions. But another thing too that one of my friends pointed out, who's an expert in communications and emergencies and stuff, he said that when you have a health question, you don't go to your auto mechanic or to a politician. You go to a doctor. And unfortunately, the Japanese they have politicians and engineers who are giving a lot of the answers to health related questions, and it just it wasn't the best way to communicate that. So their actions, I thought they did a pretty good job, but the way that they communicated their actions and the information and everything that left room for improvement.
 
 [03:03:29] Art Bell:  
 Actually, Professor, we're running out of time here. But one last question: In almost every nuclear accident, will governments have lied about it? It doesn't matter whether you're talking about the one in the old Soviet Union or Three Mile Island, I was nearby that one when it happened. Or now Fukushima, the lies have just you know, it's like radiation. Yeah, everywhere.

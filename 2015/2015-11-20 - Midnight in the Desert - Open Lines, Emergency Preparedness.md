@@ -73,7 +73,7 @@ Yeah, yes.
 Well, similar though to dianetics, you said.
 
 [00:17:42] Caller 1 (Dave):  
-Yeah, they are very similar to that. I do have a couple small critiques, though. For example, you had asked him, " How do you know if the guy is faking it or not?"
+Yeah, they are very similar to that. I do have a couple small critiques, though. For example, you had asked him, "How do you know if the guy is faking it or not?"
 
 [00:17:54] Art Bell:  
 Yeah,
@@ -412,7 +412,7 @@ It's mine. Ah, you guys are all right. Okay. Well, I guess that that makes sense
 I also I am I am a believer in God, so I do believe at some point, you know, the Messiah Jesus is going to come back. But there's a lot of bad stuff. I think that has to happen before then. Don't actually don't figure I'll probably be living on this planet for another 15 years. You know, you might be. I could be.
 
 [00:38:05] Art Bell:  
-I frequently surprise myself. You know, every day I wake up and go, " Really again?"
+I frequently surprise myself. You know, every day I wake up and go, "Really again?"
 
 [00:38:10] Caller 5 (Glenn):  
 Yeah. Well, no, I just sort of trust God with everything, and you know what? I'm a caregiver by trade, by profession, and so I figure, you know, I'm going to end up, you know, I'm just going to, well, you know, I'm not going to just worry about covering my own posterior, you know, I'm probably going to be with other people who are suffering or something. If you know,
@@ -502,7 +502,7 @@ Oh, how much stock did you have for Y2K?
 Well, I've been a long time listener to you guys, and I love your program. I bought the year supply that you were promoting at the time. Excellent. Actually, I've kind of dipped into that lately, and that stuff is still good.
 
 [00:43:24] Art Bell:  
-Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y two K, and I want to add before anybody calls up and says, " Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.
+Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y two K, and I want to add before anybody calls up and says, "Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.
 
 [00:43:51] Caller 7:  
 My brother was a programmer, and he advised me to you know prepare. Of course, and I just figure you know it's better to have it and not need it than need it and not have it.
@@ -700,7 +700,7 @@ No,
 There was money on the table.
 
 [00:58:20] Caller 9:  
-No, no, I will not do that. I will. I will tell you a story. Not be short. If your other listeners' time, I had a very close girlfriend who I was with for some time, who was a stockbroker, and she handed me the paper one day and said, " Well, if you're so good at this, tell me which stocks I should buy in the market, and so forth." And I went bingity, and said this and this. These will go up. This will go down. Handed it over to her. Gave her twelve stocks, and that was it. The next day, she came back and she said, " If I had done what you said, I would have made $1 million today." I want you to help. I said, " I won't do it." Let's just say that relationship didn't last long.
+No, no, I will not do that. I will. I will tell you a story. Not be short. If your other listeners' time, I had a very close girlfriend who I was with for some time, who was a stockbroker, and she handed me the paper one day and said, "Well, if you're so good at this, tell me which stocks I should buy in the market, and so forth." And I went bingity, and said this and this. These will go up. This will go down. Handed it over to her. Gave her twelve stocks, and that was it. The next day, she came back and she said, "If I had done what you said, I would have made $1 million today." I want you to help. I said, "I won't do it." Let's just say that relationship didn't last long.
 
 [00:58:59] Art Bell:  
 Not that.
@@ -1717,7 +1717,7 @@ And
 And I proposed that NASA could do something about this whole thing. And I think you and him kind of backed that off. And I kind of wanted to push the case again. I don't see how NASA escapes being our eyes in the space. It's unacceptable, and I don't see how they can get outside of our fire our influence. All they need to do is put up a 360 camera with telescoping and zooming capability.
 
 [01:50:09] Art Bell:  
-All right. Well, we're going to have to hold your list there, sir. But I, you know, we can say what we want from NASA, but we better come up with a few bucks. I mean, really, NASA's budget gets smaller and smaller, and our expectations for NASA get bigger and bigger. I think we need to back it up with money. I really mean that, money. And people say, " Oh, no, no, no, no, no." If we don't get busy and set a goal for ourselves, something that you know is going to be really hard to do, whether it's going to Mars or whatever, we're going to atrophy as a nation. That's what I believe. As a nation, it's already begun. We're going to atrophy. What is that? Well, if you are lazy and don't use something, it after a while it will atrophy, right? Your arm, your leg, your muscles-you've got to use them or you atrophy. And that's kind of mentally what's happening to America. We don't have a clear goal. We have clear fears, but not a clear goal. Anyway, off soapbox Skype, you're on the air. Hi,
+All right. Well, we're going to have to hold your list there, sir. But I, you know, we can say what we want from NASA, but we better come up with a few bucks. I mean, really, NASA's budget gets smaller and smaller, and our expectations for NASA get bigger and bigger. I think we need to back it up with money. I really mean that, money. And people say, "Oh, no, no, no, no, no." If we don't get busy and set a goal for ourselves, something that you know is going to be really hard to do, whether it's going to Mars or whatever, we're going to atrophy as a nation. That's what I believe. As a nation, it's already begun. We're going to atrophy. What is that? Well, if you are lazy and don't use something, it after a while it will atrophy, right? Your arm, your leg, your muscles-you've got to use them or you atrophy. And that's kind of mentally what's happening to America. We don't have a clear goal. We have clear fears, but not a clear goal. Anyway, off soapbox Skype, you're on the air. Hi,
 
 [01:51:27] Caller 22:  
 Hi. How are you?
@@ -1735,7 +1735,7 @@ Well, I'm not sure that's Matrix, but it might be.
 You never know, eh?
 
 [01:51:55] Art Bell:  
-You never know. If it's all the digital world, it could be just a glitch. Yeah. When I saw this picture on my own website of people who spontaneously ceased to exist, I looked at that picture and I went, " Did you see it?".
+You never know. If it's all the digital world, it could be just a glitch. Yeah. When I saw this picture on my own website of people who spontaneously ceased to exist, I looked at that picture and I went, "Did you see it?".
 
 [01:52:17] Caller 22:  
 Yeah. Oh, by the way, Art, I would like to ask if you were all right and everyone was worried from DM Talk whether if you're okay and whatnot.
@@ -1975,7 +1975,7 @@ Yeah, I'm. I'm giving it to you already. This is scary stuff. So you're sure it 
 Just made? I had just made it before I walked right over to the counter and put the cigarette on. Oh man! Just made it. All right.
 
 [02:10:02] Art Bell:  
-So what did he do? Just turn around, walk out, or did he come over and say, " Listen, I really needed that coffee hot," and then paid you, or how did this resolve?
+So what did he do? Just turn around, walk out, or did he come over and say, "Listen, I really needed that coffee hot," and then paid you, or how did this resolve?
 
 [02:10:16] Caller 25 (Jerry):  
 I was froze. I looked at him. He looked me right in the eyes, and he had nothing but blackness-just black eyes, no whites. Then he walked right out that door, got in his car, and drove away. You know,

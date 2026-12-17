@@ -334,7 +334,7 @@ KNBC,
 Right? Right. I understand. And so they found. When did they do this operation?
 
 [00:32:12] Caller 5:  
-Evidently, it was quite recently because it came on the news, and his name is Dr. L-E-I-R. And then the doctor says, " Well, I can't explain it. It's not up to me to explain it. It's up to the scientist." And he said, " Well," and he kind of he said, " Well, maybe it was entry of metal years ago, and it calcified." And
+Evidently, it was quite recently because it came on the news, and his name is Dr. L-E-I-R. And then the doctor says, "Well, I can't explain it. It's not up to me to explain it. It's up to the scientist." And he said, "Well," and he kind of he said, "Well, maybe it was entry of metal years ago, and it calcified." And
 
 [00:32:41] Art Bell:  
 And healed perfectly, so there would be no scar.
@@ -1725,7 +1725,7 @@ But I really like your show.
 Thank you. You guys do well.
 
 [01:55:39] Art Bell:  
-Thank you. It'll it'll take you a little while to get used to it. Now, we'll talk about anything. For one thing, what is the show all about? I try to tell people it's open lines. I don't screen calls. There's no producer here. I do the show from my home. I'm out in the desert, about 65 miles to the west of Las Vegas, not far from an area called Area 51 or Dreamland. And the show just got bigger and bigger and bigger and bigger. It's one of those things that just happen, and we don't concentrate a lot on politics, but it's not verboten. You can talk about politics if you want. It's just that everybody else does that incessantly, and so here we talk about other stuff. And you'll just have to sort of keep listening and and see. Now, when a lot of people hear the show for the first time, they go, " Huh." It takes a while. West of the Rockies, you're on the air. Good morning.
+Thank you. It'll it'll take you a little while to get used to it. Now, we'll talk about anything. For one thing, what is the show all about? I try to tell people it's open lines. I don't screen calls. There's no producer here. I do the show from my home. I'm out in the desert, about 65 miles to the west of Las Vegas, not far from an area called Area 51 or Dreamland. And the show just got bigger and bigger and bigger and bigger. It's one of those things that just happen, and we don't concentrate a lot on politics, but it's not verboten. You can talk about politics if you want. It's just that everybody else does that incessantly, and so here we talk about other stuff. And you'll just have to sort of keep listening and and see. Now, when a lot of people hear the show for the first time, they go, "Huh." It takes a while. West of the Rockies, you're on the air. Good morning.
 
 [01:56:42] Caller 35 (Judy):  
 Oh, good morning. This is Judy in Northern California.
@@ -2073,7 +2073,7 @@ And the other one is: do you know about Marilyn Ferguson? Who wrote a book thirt
 The Aquarian Conspiracy.
 
 [02:09:39] Caller 40 (She Eagle Light):  
-And she's probably still around. She's a scientist-type lady. But I want to read you something that was in here. It says, " Direct experience of a larger reality demands that we change our lives." This transformation, with its acceleration of connections and insights, can be a frightening period.
+And she's probably still around. She's a scientist-type lady. But I want to read you something that was in here. It says, "Direct experience of a larger reality demands that we change our lives." This transformation, with its acceleration of connections and insights, can be a frightening period.
 
 [02:10:03] Art Bell:  
 Well, that's exactly what I wrote about in a book called The Quickening. Now, you can't get my book. The first printing just sold out. Man, it was gone in two weeks, and I'm sorry about that. I will let you know when you can get it today. As what the sixth, probably in about a week. I'm waiting to hear from my publisher, something like that. But it is simply unavailable right now. Sold out. Way sold out. Now, the first book I've got is about to go into the fourth printing, and they've got a few left. If you would like a copy of the first book I wrote, which is about talk radio and about me, it's sort of autobiographical and with a cutesy title called The Art of Talk. They have a few of those left. A few of those left.
@@ -2553,7 +2553,7 @@ Right.
 If you want to make a stupid decision, then you ought to be able to make it.
 
 [02:32:01] Caller 49 (Tony):  
-But one of the key issues in the entire thing that I have discovered in dealing with this is that although there are many people who will say, " Go get help, go get counseling," for those that have been in that position and have tried to go get counseling, It isn't as existent as those as a lot of people believe. There are
+But one of the key issues in the entire thing that I have discovered in dealing with this is that although there are many people who will say, "Go get help, go get counseling," for those that have been in that position and have tried to go get counseling, It isn't as existent as those as a lot of people believe. There are
 
 [02:32:20] Art Bell:  
 Oh, there's a lot of hotlines.
@@ -3039,7 +3039,7 @@ A speed is something you can measure. Instantaneous is okay. Well, it
 Be from one point to another.
 
 [02:51:09] Art Bell:  
-Uh huh. All right. Well, right. It's a good, it's a good point. Now that that presumes, of course, that thought can be transferred other than from one brain firing neuron to the next, jumping across space and time. And I don't know that to be true. If I ask him, " What is the speed of thought?" Well, there is no speed. It is instantaneous. We don't know that for sure, do we? West of the Rockies, you're on the air. Hi.
+Uh huh. All right. Well, right. It's a good, it's a good point. Now that that presumes, of course, that thought can be transferred other than from one brain firing neuron to the next, jumping across space and time. And I don't know that to be true. If I ask him, "What is the speed of thought?" Well, there is no speed. It is instantaneous. We don't know that for sure, do we? West of the Rockies, you're on the air. Hi.
 
 [02:51:47] Caller 57:  
 Hi. Just want to tell you how much I enjoy your show. Thank you. But I don't get to watch this often as I'd like, or listen to it as often as I'd like to.
@@ -3165,7 +3165,7 @@ Well, you haven't heard.
 I've heard just about everything else. That's a new one.
 
 [02:54:02] Caller 58 (Carl):  
-Yeah, his girl. I heard his girlfriend was interviewed and said, " Well, if Craig was gay, that he would have a hard time dealing with that." And now she says it'll be an unanswered question for the rest of her life.
+Yeah, his girl. I heard his girlfriend was interviewed and said, "Well, if Craig was gay, that he would have a hard time dealing with that." And now she says it'll be an unanswered question for the rest of her life.
 
 [02:54:13] Art Bell:  
 Well, doesn't the fact that he had a girlfriend sort of tell you something right there?

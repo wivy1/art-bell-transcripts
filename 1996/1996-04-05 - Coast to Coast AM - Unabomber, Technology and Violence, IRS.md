@@ -410,7 +410,7 @@ Hello. Yes. Yeah, this is Dave in Pullil Washington.
 Hi, Dave.
 
 [00:39:10] Caller 8 (Dave):  
-Yeah, I got a couple comments for you. We were, you know, all week we've been talking about like the Freemen, and I was wondering, like, you know, if it was the Hell's Angels, Ku Klux Klan, you know, how much tolerance would we have for them? If all of a sudden the Hells Angels said, " Hey, we're patriots," you know, how much how much tolerance would we have for them? We wouldn't have any.
+Yeah, I got a couple comments for you. We were, you know, all week we've been talking about like the Freemen, and I was wondering, like, you know, if it was the Hell's Angels, Ku Klux Klan, you know, how much tolerance would we have for them? If all of a sudden the Hells Angels said, "Hey, we're patriots," you know, how much how much tolerance would we have for them? We wouldn't have any.
 
 [00:39:30] Art Bell:  
 Well, in my opinion, that's exactly what's occurred. In other words, these men have done things that are not legal. It is alleged, and I believe.
@@ -428,13 +428,13 @@ Yeah,
 Patriot.
 
 [00:39:47] Caller 8 (Dave):  
-You know, is the Crips, the Bloods, and all the rest of them ought to say, " Well, we're the crip patriot."
+You know, is the Crips, the Bloods, and all the rest of them ought to say, "Well, we're the crip patriot."
 
 [00:39:52] Art Bell:  
 Well, crip patriots. So that's why I began to try and define the word patriot the other night, exactly what it means and what it doesn't mean.
 
 [00:40:02] Caller 8 (Dave):  
-That's it. It's not these kooks and things. You know, these people that call out and say, " Well, I'm a good Christian," and you know, God says, " Thou shall not kill." Well, they go out and eat. You know, their hamburgers. God in the Bible doesn't say, " Thou shall not kill just humans." You know,
+That's it. It's not these kooks and things. You know, these people that call out and say, "Well, I'm a good Christian," and you know, God says, "Thou shall not kill." Well, they go out and eat. You know, their hamburgers. God in the Bible doesn't say, "Thou shall not kill just humans." You know,
 
 [00:40:17] Art Bell:  
 Don't start.
@@ -1313,7 +1313,7 @@ Well, maybe he's an angel now.
 Well, I don't. All I'm going to say is God is not in God. God will not put up with any one world government unless it includes Jesus Christ. So all right, gentlemen. If they think they can pull it off without him.
 
 [01:33:22] Art Bell:  
-All right. Thank you very much. Well, I don't. I don't think there's going to be any one world government, anyhow. Not in our lifetimes. Not in the lifetimes of our children. And probably never, unless Marlon Brando gets his way and the gene gene that controls our violent nature is somehow modified. We're about the most cantankerous, isolationist, argumentative people in the whole world. One world government. People in this country. I don't think so. Somebody joking sent this to me. Question: When flying saucers land on the White House lawn and the aliens say, "Take me to your leader," how will the Secret Service respond? Answer: Hillary. There's someone here who wants to talk to you. Well, if you were to take that question and modify it just a little bit, I'm wondering what kind of answer you would give if the little gray guys landed anywhere in this country and said, " Take me to your leader." Who do you think they would be taken to? Now, the obvious answer is, well, President Clinton. But there's a lot of people here who don't think he's the real leader. So if the saucer came down and the CIA or the Secret Service or the FBI-I suppose you would hope it would be the FBI if it was a domestic landing. Were consulted and wanted to go to the leader. Who would the little gray guys really be taken to? East of the Rockies, you're on the air. Hi.
+All right. Thank you very much. Well, I don't. I don't think there's going to be any one world government, anyhow. Not in our lifetimes. Not in the lifetimes of our children. And probably never, unless Marlon Brando gets his way and the gene gene that controls our violent nature is somehow modified. We're about the most cantankerous, isolationist, argumentative people in the whole world. One world government. People in this country. I don't think so. Somebody joking sent this to me. Question: When flying saucers land on the White House lawn and the aliens say, "Take me to your leader," how will the Secret Service respond? Answer: Hillary. There's someone here who wants to talk to you. Well, if you were to take that question and modify it just a little bit, I'm wondering what kind of answer you would give if the little gray guys landed anywhere in this country and said, "Take me to your leader." Who do you think they would be taken to? Now, the obvious answer is, well, President Clinton. But there's a lot of people here who don't think he's the real leader. So if the saucer came down and the CIA or the Secret Service or the FBI-I suppose you would hope it would be the FBI if it was a domestic landing. Were consulted and wanted to go to the leader. Who would the little gray guys really be taken to? East of the Rockies, you're on the air. Hi.
 
 [01:35:30] Caller 23 (Stacy):  
 Oh, hi.
@@ -1499,7 +1499,7 @@ Well, that's correct. You know, I mean, you know, over the years I've had a few 
 No, I don't. You know, I'm a little heavy on the pedal there, and I've been given my share of speeding tickets. And I've always been, with one exception, I've always been in the wrong, and knew that he had me cold, and I accepted the ticket graciously, and usually at the end, even though I kick myself for doing it, he hands me the ticket. I say thank you.
 
 [01:41:21] Caller 24 (Jim):  
-Yeah, I understand that. Well, I'll fend that away myself. Even you know, out of uniform. Luckily, the police officers that I have been stopped that stopped me have been very gracious and give me the courtesy of saying, " Well, thank you, sir," and " Could you please slow it down?" And yes, sir, I will sure will. Of course, a lot of police officers I've stopped have had a different attitude. Hey, I'm a police officer. I can do what I want to you on duty or off duty. And I explain to them real quick, you can't do that. Of course, then they they really bow up and they get. Yeah,
+Yeah, I understand that. Well, I'll fend that away myself. Even you know, out of uniform. Luckily, the police officers that I have been stopped that stopped me have been very gracious and give me the courtesy of saying, "Well, thank you, sir," and " Could you please slow it down?" And yes, sir, I will sure will. Of course, a lot of police officers I've stopped have had a different attitude. Hey, I'm a police officer. I can do what I want to you on duty or off duty. And I explain to them real quick, you can't do that. Of course, then they they really bow up and they get. Yeah,
 
 [01:41:49] Art Bell:  
 But I bet you don't really give them a ticket, though, huh?
@@ -1762,7 +1762,7 @@ Yes.
 You know, I kept waiting. Yes,
 
 [01:56:20] Art Bell:  
-I. I couldn't agree more. I couldn't agree more. I was sitting there saying, " Oh, please don't cop out." You know, during those last few seconds, and then they didn't. And that's all we can say.
+I. I couldn't agree more. I couldn't agree more. I was sitting there saying, "Oh, please don't cop out." You know, during those last few seconds, and then they didn't. And that's all we can say.
 
 [01:56:31] Caller 29:  
 Excellent,
