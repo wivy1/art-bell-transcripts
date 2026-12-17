@@ -5,7 +5,7 @@
 **Topics:** Christian Faith, Prophecy, Open Lines  
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition, a Friday night, Saturday morning edition of Coast to Coast AM live out across this great land, across all these time zones, from Christmas Island and Tahiti in the Hawaiian Islands, east into the Caribbean, south into northern South America, and of course north to the North Pole. Fair coverage, huh? Good to be here, everybody.
+From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition, a Friday night, Saturday morning edition of Coast to Coast AM live out across this great land, across all these time zones, from Christmas Island and Tahiti and the Hawaiian Islands, east into the Caribbean, south into northern South America, and of course north to the North Pole. Fair coverage, huh? Good to be here, everybody.
 
 And we are going to take a bit of a, a turn, as I do so many times on this program. It's my feeling that talk radio should be no single thing, and, and I've conducted it that way for years and years now.
 
