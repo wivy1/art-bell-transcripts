@@ -358,10 +358,10 @@ Yeah, you'd be an absolute wreck if this was escalating, and and when it began t
 Yeah, that that would certainly make things intimidating. Of course, they they could not. You know, you couldn't just move away from it.
 
 [00:53:54] Art Bell:  
-Well, that's exactly where I was going. Well,
+Well, that's exactly where I was going.
 
 [00:53:56] Neal Sibley:  
-What what I was going to say, I'm getting ahead of myself here, but when when this entity, what what they did was they asked a preacher to finally to visit the home and to pray for him because they knew that after the first year they were this thing wasn't going away on its own.
+Well, what what I was going to say, I'm getting ahead of myself here, but when when this entity, what what they did was they asked a preacher to finally to visit the home and to pray for him because they knew that after the first year they were this thing wasn't going away on its own.
 
 [00:54:10] Art Bell:  
 So what happened?
@@ -2050,7 +2050,7 @@ You've done very well. Don't worry about it. Don't worry about it. So, any loose
 [02:36:08] Neal Sibley:  
 I'll be glad if anything you need, you just give me a call, and I'll be glad to try to help you out. But I want to find your family tree. I really believe, Art. I just feel like it. Look, what you need to do is a show on location. Okay.
 
-[02:36:21] Art Bell:  
+[02:36:21] Neal Sibley:  
 You know.
 
 [02:36:22] Neal Sibley:  
