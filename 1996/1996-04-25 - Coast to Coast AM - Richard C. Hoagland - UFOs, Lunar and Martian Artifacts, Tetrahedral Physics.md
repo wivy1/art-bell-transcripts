@@ -567,7 +567,7 @@ Well, I'm slightly prejudiced, but yes, of course, I agree. This this film is fr
 Apollo 10. This is from the from the lunar module. It was taken by the 60 millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is is is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
 
 [00:51:38] Art Bell:  
-When will all of this? By the way, young fellow in Memphis, thank you. Thank you. I appreciate that. I wanted, and anybody else in Memphis who would like to comment one way or the other, it's one eight hundred eight two five five zero three three. Richard, you do have a new website. Apparently, you went to Keith Rowland, who does my website.
+When will all of this? By the way, young fellow in Memphis, thank you. Thank you. I appreciate that. I wanted, and anybody else in Memphis who would like to comment one way or the other, it's 1-800-825-5033. Richard, you do have a new website. Apparently, you went to Keith Rowland, who does my website.
 
 [00:51:57] Richard C. Hoagland:  
 Keith Rowland and Myron McCloud.
@@ -2346,7 +2346,7 @@ Come on, wake up out there! Don't touch that dial. Art Bell is taking
 Taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:35:38] Art Bell:  
-Once again, here I am reminding you. At any point outside the U.S., Canada, and Mexico, you can call us toll free internationally by getting hold of your AT and T Direct Access number or the AT and T operator, and then calling 800-893-0903. That's eight hundred eight nine three zero nine zero three. Now back to Richard C. Hoagland. Hi,
+Once again, here I am reminding you. At any point outside the U.S., Canada, and Mexico, you can call us toll free internationally by getting hold of your AT and T Direct Access number or the AT and T operator, and then calling 800-893-0903. That's 800-893-0903. Now back to Richard C. Hoagland. Hi,
 
 [02:36:04] Richard C. Hoagland:  
 Hi there.
