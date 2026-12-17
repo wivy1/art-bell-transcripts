@@ -1666,7 +1666,7 @@ So then what happens? Somebody calls you back.
 Yes.
 
 [02:21:43] Art Bell:  
-All right. Correct. All right. Here are the numbers. Three numbers, one eight eight eight eight seven eight zero three three three. That's one eight eight eight eight seven eight zero three three three, or one eight seven seven eight seven eight one seven seven seven. And I really do personally recommend them to you, particularly the the first one. Now, GRV is not for everybody, is it, Ed?
+All right. Correct. All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the the first one. Now, GRV is not for everybody, is it, Ed?
 
 [02:22:19] Edward A. Dames:  
 No, it requires dedication and commitment to master the intermediate skills, skills that would essentially allow you to solve the problem of what brought like 990 down, or what that object was that your pilots earlier reported, that will require at least four months of instruction. It's ten hours of instruction on both the tapes. We we are offering $70 off the the price last year's price of those tapes to as an incentive to buyers. So we want we've sold about twelve thousand copies of tapes. So we have a lot of people out there who are on the same sheet of music. This is a standardized procedure. It's not a close your eyes, lay lay down, relax, and tell me what you see type of thing. It's very rigorous. Your eyes are open.
