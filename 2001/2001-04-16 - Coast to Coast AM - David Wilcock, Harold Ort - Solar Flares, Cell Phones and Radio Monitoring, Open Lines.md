@@ -23,10 +23,10 @@ It really is. Being a ham operator, radio operator, I've been watching the sun a
 You need to be tapped into the ionosphere, no doubt.
 
 [00:06:17] Art Bell:  
-Yeah, I've been a sun watcher, and in all that time, I've never seen a solar cycle that compares with the one we're having right now. And I'm not talking about just in general magnitude. I mean the anomalous behavior of what we're getting right now. How about you?
+Yeah, I've been a sun watcher. And in all that time, I've never seen a solar cycle that compares with the one we're having right now. And I'm not talking about just in general magnitude. I mean the anomalous behavior of what we're getting right now. How about you?
 
 [00:06:34] David Wilcock:  
-The scales that were designed to register these things have had to be completely improvised and reworked as they go, because we didn't have- for example, the class of solar flare only went up to severe, but they had to rename a new category called extreme, in order to handle the degree and the magnitude of the behavior that we're seeing.
+The scales that were designed to register these things have had to be completely improvised and reworked as they go. Because we didn't have... for example, the class of solar flare only went up to severe, but they had to rename a new category called extreme, in order to handle the degree and the magnitude of the behavior that we're seeing.
 
 [00:06:57] Art Bell:  
 Yeah, they have several classifications. Mega flare is what they're calling it on some sites.
@@ -41,10 +41,10 @@ It is, and people here on Earth, they really don't understand how close a call t
 X20.
 
 [00:07:24] Art Bell:  
-And then I talked to actually I talked to the fellow who runs the Big Bear Solar Observatory, and he said, "Art, I think it's an X22, which makes it the biggest ever measured because our equipment saturated at X20."
+And then I talked to... actually, I talked to the fellow who runs the Big Bear Solar Observatory, and he said, "Art, I think it's an X22, which makes it the biggest ever measured because our equipment saturated at X20."
 
 [00:07:38] David Wilcock:  
-Right. Well, that frequently happens. Various satellites, including the Advanced Composition Explorer, some of the satellites have been put up by the ESA and by Japan. They are not built to handle these type of emissions. And there was something that you meant- that you didn't mention in your introduction.
+Right. Well, that frequently happens. Various satellites, including the Advanced Composition Explorer, some of the satellites that have been put up by the ESA and by Japan, they are not built to handle these types of emissions. And there was something that you meant... that you didn't mention in your introduction.
 
 [00:07:55] Art Bell:  
 Yes. Okay.
