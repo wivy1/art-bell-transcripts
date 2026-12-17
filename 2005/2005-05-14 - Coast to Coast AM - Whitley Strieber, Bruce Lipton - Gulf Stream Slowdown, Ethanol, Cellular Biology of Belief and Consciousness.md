@@ -137,7 +137,7 @@ Well, that's the thing. The other aspect of this that is troubling, really troub
 [00:21:04] Art Bell:  
 Last year actually wasn't so hot. Whitley, hold on. We're here at the bottom of the hour from the High Desert in the middle of the night. I'm Art Bell. This is Coast to Coast AM.
 
-[00:22:49] Ross Mitchell:  
+[00:22:49] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:30] Art Bell:  
@@ -356,7 +356,7 @@ Good night.
 [00:43:05] Art Bell:  
 All right, there you have it, folks. Whitley Strieber. I'm Art Bell. From the high desert in the middle of the night, there is an hour worth listening to a couple of times because what we wrote about, what we imagined, is happening.
 
-[00:45:12] Ross Mitchell:  
+[00:45:12] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:54] Art Bell:  
@@ -556,7 +556,7 @@ Yeah.
 [01:04:53] Art Bell:  
 Okay. All right. Doctor Bruce Lipton is my guest. From the High Desert in the middle of the night. Lots to be learned this night about consciousness and the nature of what we really are. We tend to think of ourselves in such separate way. Our skin, all the rest of us, in our brain. That's all separate. Right. Wrong.
 
-[01:06:57] Ross Mitchell:  
+[01:06:57] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:37] Art Bell:  
@@ -706,7 +706,7 @@ And the pressure is like so much that the only way out is to disconnect. And so 
 [01:26:43] Art Bell:  
 All right, doctor, hold it right there. So, what I'm interested in is, if you had such a diagnosis, what precise real steps would you begin to take to reverse it, or would it begin to reverse the moment you decided you were going to reverse it? Fascinating stuff from the high desert. I'm Art Bell and this is Coast to Coast AM.
 
-[01:28:28] Ross Mitchell:  
+[01:28:28] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:29] Art Bell:  
@@ -888,7 +888,7 @@ And then you work harder, and the harder you work, is the less likely it's going
 [01:48:07] Art Bell:  
 Well, I certainly have experienced that, and I would imagine many, many, many, many people in this audience have also experienced that. I mean, it's just an absolute truth. But the trouble is, we've never known why it's true. It just is. It's- all right. Hold on, we're at the bottom of the hour. Dr. Bruce Lipton is my guest, and he left a tenured position at a big university because he realized something all of a sudden about the very nature of ourselves, who we are, what we are, what drives us, not necessarily that curly little genetic thing.
 
-[01:51:05] Ross Mitchell:  
+[01:51:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:46] Art Bell:  
@@ -1002,7 +1002,7 @@ And so that's why you say. So what's our issues with our lives? And most of the 
 [02:10:53] Art Bell:  
 All right, hold it right there, doctor. We're at the top of the hour. We're going to go to the phones with Doctor Lipton when we get back from the High Desert. Perhaps all of it, every bit of it, is in the air tonight, and every night.
 
-[02:12:42] Ross Mitchell:  
+[02:12:42] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:24] Art Bell:  
@@ -1170,7 +1170,7 @@ Absolutely, because the evolution is just an evolution of awareness, and that's 
 [02:32:27] Art Bell:  
 I think you're right. All right, hold on, Doctor. Doctor Bruce Lipton is my guest as we cruise through the night. Hopefully, with some new understanding this morning, I can feel it. A lot of this hit you right between the eyes this morning, didn't it? I'm Art Bell.
 
-[02:34:29] Ross Mitchell:  
+[02:34:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:10] Art Bell:  
