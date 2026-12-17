@@ -699,25 +699,25 @@ Coast to Coast AM with Art Bell.
 [00:52:49] Art Bell (recording):  
 Anyone for a dentist? East of the Rockies, you're on the air.
 
-[00:52:52] Caller 9 (recording):  
+[00:52:52] Caller 4 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
 
 [00:53:00] Art Bell (recording):  
 Oh.
 
-[00:53:00] Caller 9 (recording):  
+[00:53:00] Caller 4 (recording):  
 And there are many, many crowns with a little Art Bell twist on them.
 
 [00:53:06] Art Bell (recording):  
 Are you Are you serious?
 
-[00:53:07] Caller 9 (recording):  
+[00:53:07] Caller 4 (recording):  
 Yeah. I weave little A's and B's into the anatomy.
 
 [00:53:13] Art Bell (recording):  
 So there are people walking around with my initials in their in their anatomy and their crown of bridge. Yeah. How many how many of these things do you?
 
-[00:53:22] Caller 9 (recording):  
+[00:53:22] Caller 4 (recording):  
 Oh, I've done thousands.
 
 [00:53:27] Art Bell (recording):  
@@ -834,160 +834,160 @@ Thanks.
 [01:07:41] Art Bell:  
 Take care. Mirrors. A second, very live, obviously very lively topic. Pretty strange stuff, huh? What do you think it is about mirrors? First time caller line. You're on the air. Hello.
 
-[01:07:57] Caller 10 (Mike):  
+[01:07:57] Caller 9 (Mike):  
 Hi.
 
-[01:07:58] Caller 10 (Mike):  
+[01:07:58] Caller 9 (Mike):  
 How are you? Mike in Tempe.
 
 [01:08:00] Art Bell:  
 Mike, hi.
 
-[01:08:01] Caller 10 (Mike):  
+[01:08:01] Caller 9 (Mike):  
 Hi. I wanted to clue you and your audience in on something they can do. It has to do with mirrors and feedback loops. Basically, everyone knows how you hold a mirror up to mirror and you see through the tunnel to infinity. If you can do the same thing, you hook a camera, a video camera, up to a television, and film the television, you get the same effect.
 
 [01:08:23] Art Bell:  
 You get a million images of you holding the camera.
 
-[01:08:28] Caller 10 (Mike):  
+[01:08:28] Caller 9 (Mike):  
 Right, or not even you holding a camera. You can just zoom it in enough to all you see is the tunnel.
 
 [01:08:32] Art Bell:  
 That's right. A big, long, endlessly repeated millions of tunnels. Right. Oh, yeah.
 
-[01:08:39] Caller 10 (Mike):  
+[01:08:39] Caller 9 (Mike):  
 You are connected to infinity at that point.
 
 [01:08:41] Art Bell:  
 And you know, oh God, that's a fascinating concept. You are connected to infinity at that point. You are connected to infinity. You're right. And another thing, have you ever noticed this? That when you have the camera there, if you move the camera to the left or to the right, long tunnel of endlessly repeating images will-you'll see the curve in the tunnel.
 
-[01:09:10] Caller 10 (Mike):  
+[01:09:10] Caller 9 (Mike):  
 Yeah, yeah. Now that is
 
 [01:09:11] Art Bell:  
 Totally awesome.
 
-[01:09:11] Caller 10 (Mike):  
+[01:09:11] Caller 9 (Mike):  
 Oh, it is! It's a great effect, and not only in infinity. If you take-if you roll tape while you're doing this, play it back and capture still frames, you-you will see some of the most incredible imagery. And I'm not just talking, you know, a cool-looking graphic, but I'm talking faces, entities, and anyone with a camera and a monitor can try this.
 
 [01:09:35] Art Bell:  
 Ho ho ho ho ho! My friend, hold on. Have you captured any of these still images and kept them?
 
-[01:09:42] Caller 10 (Mike):  
+[01:09:42] Caller 9 (Mike):  
 Oh yeah, yeah, sure have. Oh,
 
 [01:09:44] Art Bell:  
 You just happen to have them, do you?
 
-[01:09:46] Caller 10 (Mike):  
+[01:09:46] Caller 9 (Mike):  
 Yeah, sure do.
 
 [01:09:47] Art Bell:  
 Oh, gee, how about emailing me a couple?
 
-[01:09:50] Caller 10 (Mike):  
+[01:09:50] Caller 9 (Mike):  
 You bet. You know, that's not a problem.
 
 [01:09:52] Art Bell:  
 Really?
 
-[01:09:52] Caller 10 (Mike):  
+[01:09:52] Caller 9 (Mike):  
 Yeah.
 
 [01:09:54] Art Bell:  
 Go to your computer and do it forthwith. I
 
-[01:09:57] Caller 10 (Mike):  
+[01:09:57] Caller 9 (Mike):  
 Sure will, and I encourage everyone to try because I mean it. It's really incredible.
 
 [01:10:02] Art Bell:  
 Oh, you're you're. Listen, you're probably dead right on. you do at that moment have a connection with infinity, and maybe that opens a door to all kinds of things, and maybe that it not only explains the mirrors, but it becomes intensified or magnified, doing the kind of thing you're talking about.
 
-[01:10:24] Caller 10 (Mike):  
+[01:10:24] Caller 9 (Mike):  
 After we started doing this, me and a couple of my buddies, we started seeing UFOs. We started filming UFOs. Oh yes, it opens you up to a lot of weird stuff. So if you want to get opened up and experience the weirdness that you can in this lifetime, I mean, do it up because I it definitely brings about.
 
 [01:10:44] Art Bell:  
 How long have you been doing this?
 
-[01:10:48] Caller 10 (Mike):  
+[01:10:48] Caller 9 (Mike):  
 Almost ten years now.
 
 [01:10:49] Art Bell:  
 Ten years?
 
-[01:10:50] Caller 10 (Mike):  
+[01:10:50] Caller 9 (Mike):  
 Yeah, not focusing just on on the monitor filming and all the connections to infinity, but
 
 [01:10:55] Art Bell:  
 Have you published any of your work?
 
-[01:10:59] Caller 10 (Mike):  
+[01:10:59] Caller 9 (Mike):  
 Published? Well, I've been I've had a lot of stuff on different websites. I've been involved in the paranormal realm with a lot of people. You know, I've done book covers for New York Times bestselling authors. You know,
 
 [01:11:10] Art Bell:  
 Really?
 
-[01:11:10] Caller 10 (Mike):  
+[01:11:10] Caller 9 (Mike):  
 Oh yeah, I've met just about you know I've met a lot of people in the field, and
 
 [01:11:17] Art Bell:  
 So when when you do that, for example, what you talked about with the camera and the monitor, and I've played with that a million times, it's so fascinating.
 
-[01:11:25] Caller 10 (Mike):  
+[01:11:25] Caller 9 (Mike):  
 It is,
 
 [01:11:25] Art Bell:  
 But I've never tried to capture images and then look for things within. What if you you want to hazard a guess about what you're seeing? I mean, if you see a craft or a face or a person or an image, what do you think you're seeing? Do you think you're seeing through time, space, dimensions? What
 
-[01:11:46] Caller 10 (Mike):  
+[01:11:46] Caller 9 (Mike):  
 You know, probably all of the above. It's probably different for each person. Each person experiences their own reality, and and they bring to it, you know, to bring to the table what whatever they have, you know, whatever's in them, whatever is around them, could be multidimensional. You know, it's up in the air, but it's definitely something. Definitely
 
 [01:12:07] Art Bell:  
 Something. Send me your best examples. I'll get them on my website quickly.
 
-[01:12:16] Caller 10 (Mike):  
+[01:12:16] Caller 9 (Mike):  
 Okay, I sure will.
 
 [01:12:17] Art Bell:  
 Just put in the put in the header so that I know. You know, I get so much email. Right. Put in put in the header. Infinity images.
 
-[01:12:29] Caller 10 (Mike):  
+[01:12:29] Caller 9 (Mike):  
 Okay.
 
 [01:12:30] Art Bell:  
 So I know what it is. All right.
 
-[01:12:31] Caller 10 (Mike):  
+[01:12:31] Caller 9 (Mike):  
 We'll do all right.
 
 [01:12:32] Art Bell:  
 Thank you, and take care. Oh, isn't that ever interesting? He's so right about that, and and I'm and I'm so right about the the other aspect of it that's so interesting is to move out from the center, either up, down, left, or right, or actually at any angle from center. You begin to bend the infinite images, the infinite, the whole thing. The whole it's like a giant tunnel of images, and it bends, doesn't it? Fascinating. Wildcard line, you're on the air.
 
-[01:13:13] Caller 11:  
+[01:13:13] Caller 10:  
 Hello. Art, you know, people should be aware that playing around with mirrors might be in the same category as playing around with a Ouija board.
 
 [01:13:22] Art Bell:  
 It might.
 
-[01:13:22] Caller 11:  
+[01:13:22] Caller 10:  
 A lot of this stuff sounds like the exact same experiences that people have with Ouija boards. So people might want to think twice. They might bite off a little more than they can chew.
 
 [01:13:31] Art Bell:  
 They might want to think ten times. But but but but boy, it's interesting.
 
-[01:13:35] Caller 11:  
+[01:13:35] Caller 10:  
 Well, yeah, but it's just you know people. Be careful.
 
 [01:13:37] Art Bell:  
 Now, did you hear what the man just said about the video camera?
 
-[01:13:41] Caller 11:  
+[01:13:41] Caller 10:  
 Yeah, I've seen that type of an effect
 
 [01:13:44] Art Bell:  
 Before. I think most people have. But I think there is a relationship to what he just said and the effect of mirrors as well. Oh yeah, right. It's all
 
-[01:13:53] Caller 11:  
+[01:13:53] Caller 10:  
 All the same stuff.
 
 [01:13:54] Art Bell:  
@@ -996,31 +996,31 @@ All the same stuff.
 [01:13:55] Art Bell:  
 Yes, except except perhaps when you do it with video, you enhance the effect even further, and maybe you're getting a look across some kind of barrier, and to be able to get a still image of that, pretty cool.
 
-[01:14:06] Caller 11:  
+[01:14:06] Caller 10:  
 Well, that's what I'm saying. Ouija boards, all that might be the same stuff. But anyway, onto the subject of red elk and inner earth and holes in the ground and
 
 [01:14:14] Art Bell:  
 Stuff. Oh yes, yes,
 
-[01:14:15] Caller 11:  
+[01:14:15] Caller 10:  
 Yeah. You know, in the book of Revelation, when the fifth trumpet, when the fifth angel blows his trumpet,
 
 [01:14:21] Art Bell:  
 A
 
-[01:14:22] Caller 11:  
+[01:14:22] Caller 10:  
 Hole opens in the ground,
 
 [01:14:24] Art Bell:  
 From which
 
-[01:14:25] Caller 11:  
+[01:14:25] Caller 10:  
 From which locusts with scorpion-type stingers on them come out, and their job is not to attack trees and plants, but to attack people for five months. And I would be curious what Red Elk has to say about what these things might
 
 [01:14:43] Art Bell:  
 Be to attack people for five months. That's
 
-[01:14:46] Caller 11:  
+[01:14:46] Caller 10:  
 What it says. They're not going to attack the trees and the plants like they would normally do, but they're going to go after people for five months. One, these are creatures coming out of the earth. Now, people might say, " Well, this is all figurative language."
 
 [01:14:59] Art Bell:  
@@ -1029,170 +1029,176 @@ Let me ask you a question.
 [01:15:01] Art Bell:  
 Sure. Let's say it's literal. Yeah. All right. How do you think the modern world today, now, would react to that occurrence? I mean, if a if biblical prophecy began to unfold, and and here's this hole, and these locust things come out and begin attacking people, how do you think modern society would react to that? Number one, we'd call in the military.
 
-[01:15:26] Caller 11:  
+[01:15:26] Caller 10:  
 Yeah.
 
 [01:15:27] Art Bell:  
 Right. Right. And we'd have a locust war. If necessary, we'd nuke the locusts.
 
-[01:15:31] Caller 11:  
+[01:15:31] Caller 10:  
 Probably. They'd probably react the exact same way that they did back during the plagues, you know, in Pharaoh's time and all that with Moses and all that. But the
 
 [01:15:41] Art Bell:  
 Point is, in science fiction movies, the locusts would eat the nuke up and get bigger.
 
-[01:15:47] Caller 11:  
+[01:15:47] Caller 10:  
 Well, maybe, but the point is, if things are as bad as they're going to be, as it says it's going to be in the Book of Revelation, I think this situation is going to be so chaotic. You know, the locusts are just going to be one more bad thing in a whole pot of bad things.
 
 [01:16:03] Art Bell:  
 Yeah, well, it would be a dozer.
 
-[01:16:05] Caller 11:  
+[01:16:05] Caller 10:  
 Yeah, so
 
 [01:16:05] Art Bell:  
 No question. I appreciate the call, sir. Thank you. Very interesting. But but again, think about it. How would modern society react to a biblical or biblically prophesized event literally coming true? Huh? A giant hole beginning to spew locusts all over the world, which then were got big and attacked people. There'd be there'd be a human locust war. The United Nations would convene. We would talk about the use of nuclear weapons and all sorts of things. That would be the modern response. You know, back in old biblical times, there'd be no defense, right? People just locusts would carry them away. Today, we've got nukes. East of the Rockies, you're on the air. Hello.
 
-[01:16:53] Caller 12 (Tom):  
+[01:16:53] Caller 11 (Tom):  
 Hi, Art. Hi. Great show as always. Yeah.
 
 [01:16:56] Art Bell:  
 Interesting, anyway.
 
-[01:16:57] Caller 12 (Tom):  
+[01:16:57] Caller 11 (Tom):  
 Yes, it is. My name is Tom. Calling. Actually, I'm from Skaneateles, New York, but tonight, traveling to Chicago. I'm just about 30 miles north of Green Bay.
 
 [01:17:09] Art Bell:  
 Okay.
 
-[01:17:09] Caller 12 (Tom):  
+[01:17:09] Caller 11 (Tom):  
 And let's be on radio here. I'd like to talk about the invisibility thing.
 
 [01:17:14] Art Bell:  
 Let's rock.
 
-[01:17:15] Caller 12 (Tom):  
+[01:17:15] Caller 11 (Tom):  
 Now, if you recall, during President Bush's inauguration, as he was walking to his presidential limousine, a gentleman came out of the crowd and handed him an item-a coin.
 
 [01:17:29] Art Bell:  
 I remember. Yes.
 
-[01:17:31] Caller 12 (Tom):  
+[01:17:31] Caller 11 (Tom):  
 Now, this gentleman is is claiming that he has invisibility powers. That's
 
 [01:17:39] Art Bell:  
 Right. Yes, yes, yes, yes, yes. I do. That's right. And and by God, he got by all of the the Secret Service, and they don't have the they didn't have a clue how he did it, and he claimed he was invisible. You're absolutely right. He's done that with not just this president, but I believe several others.
 
-[01:17:59] Caller 12 (Tom):  
+[01:17:59] Caller 11 (Tom):  
 Yes, that's what I was going to get to next. He also did it with President Clinton. Now, think about it. If this guy didn't have this power, then I mean, he got through the first time. You would think they'd be watching for him again, right? Wouldn't he be on that list of possibility, a
 
 [01:18:18] Art Bell:  
 Danger
 
-[01:18:19] Caller 12 (Tom):  
+[01:18:19] Caller 11 (Tom):  
 To the president?
 
 [01:18:20] Art Bell:  
 Big time,
 
-[01:18:22] Caller 12 (Tom):  
+[01:18:22] Caller 11 (Tom):  
 Sir. So how is it that he does it a second time?
 
-[01:18:27] Caller 12 (Tom):  
+[01:18:27] Caller 11 (Tom):  
 There we go with a documented point. I mean, we got video and cameras everywhere. It'd be amazing to to really sit back and look at the video and see when he actually appeared. I mean, it's got to be a bump right then and there. That's
 
 [01:18:41] Art Bell:  
 Incredible. That's incredible. That's right. I had forgotten entirely about that story, and I sort of laughed it off at the time. But he said that that he was he could make himself invisible.
 
-[01:18:52] Caller 12 (Tom):  
+[01:18:52] Caller 11 (Tom):  
 That's right. Now think about it. With all those cameras, I mean, isn't that an amazing thing? We could go back. I'm quite sure we can get some stock footage. Look at it. It would be really interesting to see right when he boom appears right there.
 
 [01:19:07] Art Bell:  
 You see it all. You've got a good point. If the cameras were on that part of the crowd, it would be very interesting to examine it frame by frame and see if suddenly in the crowd, past the lines where he should have been, and all the people protecting the president, he he just suddenly sort of pops into a frame. a frame. Yeah, I wonder if anybody's actually gone back and studied that.
 
-[01:19:34] Caller 12 (Tom):  
+[01:19:34] Caller 11 (Tom):  
 That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors and with with crossing over, contacting people.
 
 [01:19:46] Art Bell:  
 Yeah, you heard the guy with the video camera angle, right? Yeah,
 
-[01:19:49] Caller 12 (Tom):  
+[01:19:49] Caller 11 (Tom):  
 And I have a degree in television production, and when he said about the seeing the images in there, if you do it and you look close, now I have all Super VHS equipment now with the HDTV equipment, it's even higher resolution.
 
 [01:20:05] Art Bell:  
 In fact, so high, so high that you would be looking so much further into infinity.
 
-[01:20:10] Caller 12 (Tom):  
+[01:20:10] Caller 11 (Tom):  
 Right. Absolutely.
 
 [01:20:12] Art Bell:  
 Yeah. Certainly.
 
-[01:20:13] Caller 12 (Tom):  
+[01:20:13] Caller 11 (Tom):  
 And in my own experiences with the mirrors, in my own house is haunted, and it is amazing how many times that you know I'll be getting ready, grooming myself, and I look in the mirror, and bam! Isn't there somebody standing right there? And you turn around, there's nobody there. I actually believe we're looking right.
 
 [01:20:35] Art Bell:  
 You swear? You swear to me this is true?
 
-[01:20:38] Caller 12 (Tom):  
+[01:20:38] Caller 11 (Tom):  
 Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen it. As a matter of fact, the home that I live in has been in my wife's family for nearly a hundred years. Her father was actually born in that house, and he passed away in that.
 
 [01:20:56] Art Bell:  
 Can you describe the image that you see or have seen?
 
-[01:21:00] Caller 12 (Tom):  
+[01:21:00] Caller 11 (Tom):  
 A matter of fact, the image that we have seen many, many times is of my deceased father-in-law, and it's not a clear-cut image. It's more outlined.
 
 [01:21:13] Art Bell:  
 You know that to be true from photographs, or I don't know what.
 
-[01:21:16] Caller 12 (Tom):  
+[01:21:16] Caller 11 (Tom):  
 Well, I knew him personally
 
 [01:21:19] Art Bell:  
 Before he passed
 
-[01:21:19] Caller 12 (Tom):  
+[01:21:19] Caller 11 (Tom):  
 On.
 
 [01:21:20] Art Bell:  
 Okay. What's
 
-[01:21:21] Caller 12 (Tom):  
+[01:21:21] Caller 11 (Tom):  
 Really amazing is there are times that you could smell. He would wear the the the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, three thousand square feet. Just
 
 [01:21:38] Art Bell:  
 Her and I. You can also smell it,
 
-[01:21:40] Caller 12 (Tom):  
+[01:21:40] Caller 11 (Tom):  
 And you would smell it. It is amazing. And then there's other. There's I can go on and on about some really neat things that have happened.
 
 [01:21:47] Art Bell:  
 Well, it may be that this this look into infinity, whether it's a mirror and a partial look into infinity, or it's something you know a little fancier like that man described. Either way, it may be that you're opening a door.
 
-[01:22:03] Caller 12 (Tom):  
+[01:22:03] Caller 11 (Tom):  
 And I believe so. I believe so. I believe the other side does try to come back and contact us and warn us about things and tell us about things and also even pat us on the back when we're not feeling that good. You know, maybe
 
 [01:22:15] Art Bell:  
 Maybe, sir, the other side. It kind of stands to reason. The other side is infinite.
 
-[01:22:23] Caller 12 (Tom):  
+[01:22:23] Caller 11 (Tom):  
 Absolutely.
 
 [01:22:25] Art Bell:  
 Thank you very much.
 
-[01:22:28] Caller 12 (Tom):  
+[01:22:28] Caller 11 (Tom):  
 Thanks, sir.
 
 [01:22:28] Art Bell:  
 Great show. Take care. Maybe the other side is infinite, and perhaps the pathway to infinity is at least partially achieved with a mirror, and perhaps, as he pointed out, with ever higher definition, the the pathway, the tunnel, if you want to call it a tunnel, to infinity, is longer and ever so much more clear. Any way you look at it, it's absolutely fascinating topic, isn't it? Anybody else on this? Good morning. I'm Art Bell.
 
 [01:23:58] Art Bell (recording):  
-You are on the air on the international line, where are you calling from, please? From Scotland. You are the first caller from Scotland. Where are you, please? I'm
+You are on the air on the international line, where are you calling from, please?
+
+[01:24:02] Caller 12 (recording):  
+From Scotland.
+
+[01:24:03] Art Bell (recording):  
+You are the first caller from Scotland. Where are you, please?
 
 [01:24:05] Caller 13 (recording):  
-In
+I'm in
 
 [01:24:06] Caller 13 (recording):  
 Madrid, Spain.
@@ -2338,25 +2344,25 @@ Hello. The satanic feminist. You know, there's a lot of people say, " Well, they
 [02:25:59] Art Bell (recording):  
 Coast to coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
 
-[02:26:05] Caller 9 (recording):  
+[02:26:05] Caller 4 (recording):  
 Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory. Oh. And there are many, many crowns with a little Art Bell twist on them.
 
 [02:26:18] Art Bell (recording):  
 Are you Are you serious?
 
-[02:26:18] Caller 9 (recording):  
+[02:26:18] Caller 4 (recording):  
 Yeah, I I weave little A's and B's into the anatomy.
 
 [02:26:25] Art Bell (recording):  
 So there are people walking around with my initials in their in their anatomy and their crown of bridge. Yeah. How many How many of these things you?
 
-[02:26:38] Caller 9 (recording):  
+[02:26:38] Caller 4 (recording):  
 Oh, I've done thousands.
 
 [02:26:38] Art Bell (recording):  
 That's the best yet. All right, I appreciate it, sir.
 
-[02:26:42] Caller 9 (recording):  
+[02:26:42] Caller 4 (recording):  
 All right, thanks, Art.
 
 [02:26:44] Art Bell:  
@@ -2793,7 +2799,10 @@ I will. Okay.
 Recovered from a mile and a half below the ocean surface. Would I like to hold on? Yes, I think I would.
 
 [02:51:52] Art Bell:  
-Your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at `ArtBell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505. A Western Rockies, you're on the air. Are you going to speak?
+Your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at `ArtBell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
+
+[02:52:47] Art Bell (recording):  
+West of the Rockies, you're on the air. Are you going to speak?
 
 [02:52:49] Caller 3 (Deborah) (recording):  
 Art?
@@ -3286,7 +3295,7 @@ Too. You mean like the sizzle?
 [03:25:34] Art Bell (recording):  
 Like the crying? Like listen. Yeah,
 
-[03:25:36] Unknown Speaker 13 (recording):  
+[03:25:36] Caller 32 (recording):  
 I don't know if I like that sound.
 
 [03:25:43] Art Bell (recording):  
