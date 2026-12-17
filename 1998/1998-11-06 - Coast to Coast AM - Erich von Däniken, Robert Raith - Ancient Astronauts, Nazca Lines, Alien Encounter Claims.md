@@ -336,7 +336,7 @@ I mean, if I drive with my car in Jeep, then my wheels would leave traces behind
 So you believe all of this occurred at least 6,000 years before Christ?
 
 [00:07:39] Erich von Däniken:  
-Yes and no. The 6,000 years figures comes from the old Indian literature, but it has occurred to me during my research in the past 40 years that we must have been visited from outer space at least two times, if not three times. Now the dating in Nazca itself is very controversial. The oldest datings which we have found so far goes back 1400 BC, but the youngest is 800 DC. So between 1400 BC and 800 DC, there's quite a big lap of time.
+Yes and no. The 6,000 years figure stems from the old Indian literature, but it has occurred to me during my research in the past 40 years that we must have been visited from outer space at least two times, if not three times. Now the dating in Nazca itself is very controversial. The oldest datings which we have found so far goes back 1400 BC, but the youngest is 800 DC. So between 1400 BC and 800 DC, there's quite a big lap of time.
 
 [00:08:18] Art Bell:  
 In one of your older books, "Gold of the Gods," you described going to an area in South America where there was a giant ancient cave. This cave or tunnel, you seem to say, was carved out of the earth by some device that used great heat to melt and fuse the surface of the walls. One of the rooms was said to be about size of a football stadium, I believe. And it's been a long time, but one question that comes to mind is, what happened there, and why has nothing more been said about that? Have you done any further research?
@@ -366,7 +366,7 @@ Okay. So of course I was there, and of course I tried to make a digging, but thi
 That's right.
 
 [00:12:38] Erich von Däniken:  
-It might be that we have, with the example of the Ark of the Covenant, some extraterrestrial object left on this planet, but because of our religious belief, it is practically not possible to go there. And this is only one example. I have more of them.
+So it might be that we have, with the example of the Ark of the Covenant, some extraterrestrial object left on this planet, but because of our religious belief, it is practically not possible to go there. And this is only one example. I have more of them.
 
 [00:12:54] Art Bell:  
 Do you think, Erich, that the God of the Bible is actually the God of space, the gods that came from space?
@@ -408,7 +408,7 @@ Precisely, this is at least what the holy texts in antiquity say, including the 
 What gods? Another question would be, why?
 
 [00:23:17] Erich von Däniken:  
-Why? That's a very good question. That's probably the most intelligent one. In my 63 years of life, I and my friends and my colleagues, in so many discussions, we have asked the same question: why? Until today, we have about 28 possible answers. One of them is the following: Let us assume that somewhere in the universe there was the first intelligent form of life. Now we could start the game and ask how have they evolved? We don't know, but we have to start somewhere.
+Why? That's a very good question. That's probably the most intelligent one. In my 63 years of life, I and my friends and my colleagues, in so many discussions, we have asked the same question: why? Until today, we have about 28 possible answers. One of them is the following: Let us assume that somewhere in the universe there was the first intelligent form of life. Now we could start again: how have they evolved? We don't know, but we have to start somewhere.
 
 [00:23:54] Art Bell:  
 Okay.
@@ -795,7 +795,7 @@ Pardon me?
 Thank you.
 
 [00:56:43] Caller 5 (Pete):  
-Ah, quite welcome. Been a fan of yours for over 20 years.
+Ah, quite welcome. I've been a fan of yours for over 20 years.
 
 [00:56:47] Erich von Däniken:  
 Well, now read the newest books of mine.
@@ -891,7 +891,7 @@ That's in Switzerland, and once you are in my website, you really can see everyt
 Yes, I heard about this theme park. What- tell me about that? A theme park.
 
 [01:01:03] Erich von Däniken:  
-Look, I know that we have many mysteries of the world. Nazca is one example, but there are other ones. Now, most of the people have neither money nor time to visit all these countries to go into the jungle or to climb into the desert and so on. So, if people can't go to the mysteries, Erich von Däniken brings the mystery to the people. Now, in Interlaken, that's where I live in Switzerland, in the center of the mountains, we will, within the next four years, construct a theme park which is called the Mysteries of the World. Now, this will not be a sort of museum. You know, it will rather be something like a Epcot, very electronically, three-dimensional, absolutely sensational. And once you visited this park, you don't have answers at the end. You go out of the park with a head full of question marks.
+Look, I know that we have many mysteries of the world. Nazca is one example, but there are other ones. Now, most of the people have neither money nor time to visit all these countries to go into the jungle or to climb into the desert and so on. So, if people can't go to the mysteries, Erich von Däniken brings the mystery to the people. Now, in Interlaken, that's where I live in Switzerland, in the center of the mountains, we will, within the next four years, construct a theme park which is called the Mysteries of the World. Now, this will not be a sort of museum. You know, it will rather be something like an Epcot, very electronically, three-dimensional, absolutely sensational. And once you visited this park, you don't have answers at the end. You go out of the park with a head full of question marks.
 
 [01:01:58] Art Bell:  
 That's normally the case with most mysteries. They create more questions than they do answers. But it certainly is intriguing. That's really a good idea.
@@ -1122,7 +1122,7 @@ That is what I believe, but I have interviewed people from SETI who say, "No, th
 That's not the case because there is a document which they have signed, and I have the document in my book, The Return of the Gods.
 
 [01:15:09] Art Bell:  
-Oh, you do. Now I would very much like to see that document. So I guess I must read your book. Listen, we're at the end of the hour. You promised two hours. I could give you more if you want it.
+Oh, you do? Now I would very much like to see that document. So I guess I must read your book. Listen, we're at the end of the hour. You promised two hours. I could give you more if you want it.
 
 [01:15:22] Erich von Däniken:  
 It's four o'clock. I really- I'm dying for sleep.
