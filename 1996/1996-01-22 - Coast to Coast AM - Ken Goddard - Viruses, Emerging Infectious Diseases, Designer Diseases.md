@@ -812,37 +812,13 @@ All the control and contain part. It sounds like it broke loose from probably th
 You know the control and contain part again. They detected it early. Remember in San Francisco, patient one or zero, they call them whatever it is. Yeah. And where was the control and containment?
 
 [00:38:43] Ken Goddard:  
-They
-
-[00:38:44] Art Bell:  
-Got
-
-[00:38:44] Ken Goddard:  
-Past
+They got past them.
 
 [00:38:45] Art Bell:  
-Them. Uh huh. Okay, I don't think they
+Uh huh.
 
 [00:38:47] Ken Goddard:  
-Had a sense
-
-[00:38:48] Art Bell:  
-Of
-
-[00:38:48] Ken Goddard:  
-How
-
-[00:38:49] Art Bell:  
-Of
-
-[00:38:49] Ken Goddard:  
-What they had
-
-[00:38:50] Art Bell:  
-At
-
-[00:38:50] Ken Goddard:  
-That time.
+Okay, I don't think they had a sense of how, of what they had at that time.
 
 [00:38:50] Art Bell:  
 I see. Art, great program. Here's a fax from Scott up in Oregon, where you are as a police officer in Oregon. I often deal with people that have poor hygiene skills, or who by choice expose themselves to dangerous substances, I'm far more terrified of bringing home a dangerous virus or bacteria to my family than a bullet from a crook I might encounter. What can I personally do to protect myself and my loved ones?
