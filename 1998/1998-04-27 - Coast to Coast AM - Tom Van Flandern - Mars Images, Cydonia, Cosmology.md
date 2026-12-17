@@ -130,11 +130,14 @@ Yes, and there are lots of things like that around here. But I have to, because 
 [00:20:03] Art Bell:  
 Still a possibility. All right. On that note, we'll break and be right back. My guest is Professor Tom Van Flandern. We're talking about Mars and what's on Mars in the region of Cydonia, and we'll bore in on that more in a moment. Now, once again, folks, bear with us. We're working with the website. I know a lot of you are trying to hit it, and it's like a wounded animal at the moment, taking all it can take. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[00:20:55] Art Bell:  
-The talk station, AM 1500 KSTP. 1500 KSTP, for the Twin Cities and beyond, I'm Art Bell, live on AM 1500 KSTP.
+[00:20:55] KSTP Station ID:  
+The talk station, AM 1500 KSTP. 1500 KSTP.
+
+[00:21:01] Art Bell (recording):  
+For the Twin Cities and beyond, I'm Art Bell, live on AM 1500 KSTP.
 
 [00:21:27] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
 
 [00:21:35] Art Bell:  
 Well, good morning, everybody. My guest is Professor Tom Van Flandern. He is an astronomer. We're talking about the Mars photographs. Still night in the desert. Boy, have we been getting blasted with the wind over the last few, but it finally calmed down. All right, tentatively, I am going to say that what we are going to now discuss, or what we are discussing, if you will go to my website at `www.artbell.com` and scroll down into the scheduled guests area, it's on the main page. Just scroll down to the bottom. You will see Dr. Tom Van Flandern's name, and below it, you will see one, two, three, four images. One entitled "The City Square," one entitled "Archaeology Model Confirmed," one entitled "Massive Tetrahedral Ruin." I recommend looking at that one, and one entitled "Eroding Ruins Like Berlin," and I'd recommend one too.
