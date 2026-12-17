@@ -2680,7 +2680,7 @@ Packages containing caustic sodium hydroxide were reportedly mailed to governmen
 [02:59:03] Art Bell:  
 The March issue of After Dark is not for the faint of heart. If you're the least bit squeamish, when the March issue comes in the mail, you might think twice about reading it. Not only are there scary articles about the legendary Mothman creature and the dangers of root canals, but there are pictures that very well may gross you out. See for yourself the revolutionary last-ditch treatment that's saving limbs from infection and gangrene when surgery and antibiotics have failed. It's not pretty, but it's great reading, and it's all in the strange medicine issue of the After Dark newsletter. It's a good time to get on board and subscribe. Call right now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's two free. The number once again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the library link to the secure server to order the one and only After Dark newsletter.
 
-[02:59:59] Ross Mitchell:  
+[02:59:59] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:01:44] Art Bell:  
@@ -3016,7 +3016,7 @@ Yes, no, I can assure you, I've been many places, and I've been in truck stops. 
 [03:27:01] Art Bell:  
 The March issue of After Dark is not for the faint of heart. If you're the least bit squeamish, when the March issue comes in the mail, you might think twice about reading it. Not only are there scary articles about the legendary Mothman creature and the dangers of root canals, but there are pictures that very well may gross you out. See for yourself the revolutionary last-ditch treatment that's saving limbs from infection and gangrene when surgery and antibiotics have failed. It's not pretty, but it's great reading, and it's all in the strange medicine issue of the After Dark newsletter. It's a good time to get on board and subscribe. Call right now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's two free. The number once again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the library link to the secure server to order the one and only After Dark newsletter.
 
-[03:28:08] Ross Mitchell:  
+[03:28:08] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:29:42] Art Bell:  
