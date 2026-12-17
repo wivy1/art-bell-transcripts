@@ -2708,4 +2708,4 @@ I guarantee a lot of light bulbs went on out there, including mine. Have a good 
 Thank you.
 
 [02:54:24] Art Bell:  
-And good luck. That was quite a brave thing for Scott Stevens to do, a TV weatherman from Eastern Idaho, blowing the lid off this whole thing from the High Desert this night. You all have a good night and a fair weather day tomorrow. Ciao.
+And good luck. That was quite a brave thing for Scott Stevens to do, a TV weatherman from Eastern Idaho, blowing the lid off this whole thing. From the High Desert this night, you all have a good night and a fair weather day tomorrow. Ciao.
