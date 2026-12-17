@@ -836,7 +836,7 @@ Right. Finding the animals is a little harder, but a lot of animals on Earth pro
 Ah, so then how would you get word back? Word would leave what at the speed of light, or do you imagine there might be a way to speed that up somewhat?
 
 [01:17:40] Seth Shostak:  
-Well, that's to me that's the kicker here because you know you got to ask yourself what's the value of the probe if when it does detect, for example, suppose it waits for something intelligent, so it waits until we invent radio and television,
+Well, that's to me that's the kicker here because you know you've got to ask yourself what's the value of the probe if when it does detect, for example, suppose it waits for something intelligent, so it waits until we invent radio and television,
 
 [01:17:54] Art Bell:  
 Right? Reasonable,
@@ -863,7 +863,7 @@ He's a nuclear physicist up in way up in Canada. Same time zone you're in, as a 
 Well, I have heard rumors to this effect.
 
 [01:19:38] Art Bell:  
-Have you now? Yes, he he brought it up the other night on the program. He's an interesting fellow, an advocate of the 1947 Roswell crash. He's done a very great deal of investigation into that and a lot of other things that have occurred here on Earth. And basically, his bone of contention with you is, look, we have a plenty of evidence, albeit I'll add somewhat anecdotal, I suppose, but eyewitness testimony from pilots and policemen and people who are trained to observe who have seen craft here on Earth, thousands and thousands and thousands and tens of thousands of sightings. Now, he would like to essentially say to you and to Jill and everybody there, why are we searching the distant heavens for what's here right now? That's what it comes down to.
+Have you now? Yes, he he brought it up the other night on the program. He's an interesting fellow, an advocate of the 1947 Roswell crash. He's done a very great deal of investigation into that and a lot of other things that have occurred here on Earth. And basically, his bone of contention with you is, look, we have plenty of evidence, albeit I'll add somewhat anecdotal, I suppose, but eyewitness testimony from pilots and policemen and people who are trained to observe who have seen craft here on Earth, thousands and thousands and thousands and tens of thousands of sightings. Now, he would like to essentially say to you and to Jill and everybody there, why are we searching the distant heavens for what's here right now? That's what it comes down to.
 
 [01:20:35] Seth Shostak:  
 Yeah. Well, I would grant him that that's a good point if he would simply produce good evidence that they are here.
@@ -1262,7 +1262,7 @@ We were, and that was what.
 As it turned out, that was the SOHO satellite, which is a European solar research satellite. You know, it's a million miles away and only ten watts, but that's a strong enough signal for us to to cause us to think that it might be real. That was another case where we had only one telescope. By the way, our second telescope was not working that particular day, too. Otherwise, we probably wouldn't have been fooled. But it was very interesting because we found out what it might be like if we really got that signal.
 
 [01:46:10] Art Bell:  
-Now, people don't generally know this, but because they watch Contact and they heard Jodie Foster listening to the headphones, you don't ever listen to headphones, do you?
+Now, people don't generally know this, but because they watched Contact and they heard Jodie Foster listening to the headphones, you don't ever listen to headphones, do you?
 
 [01:46:18] Seth Shostak:  
 We never do.
@@ -1301,7 +1301,7 @@ I think it could be done.
 Huh? I mean, after all, you really would want to hear kind of what it sounds like. I I certainly would anyway. All right, listen. Hold it right there. We're at the bottom of the hour. Seth Shostak, Dr. Seth Shostak from SETI is my guest. He is now at Arecibo. You can see if you follow the links, you'll see Dr. Shostak speaking with me on the telephone. Jill Tarter when she's in her seat and operators of the telescope.
 
 [01:50:53] Art Bell:  
-You know, I sort of wonder what would happen if they began to get a Wow signal as we were actually on the air. I mean, it's possible. He just said they're going off, which means that they're tuning off the signal and that won't come back to it. Now we'll explain how that occurs in a moment. But if they actually found a signal as they were talking to us, I wonder what would happen.
+You know, I sort of wonder what would happen if they began to get a Wow signal as we were actually on the air. I mean, it's possible. He just said they're going off, which means that they're tuning off the signal and then going to come back to it. Now we'll explain how that occurs in a moment. But if they actually found a signal as they were talking to us, I wonder what would happen.
 
 [01:51:38] Art Bell:  
 Now it's kind of interesting. I've been spying on the webcams all the way along here, which now are running a little better as the morning progresses, and when Seth told us a moment ago, somebody just yelled, "We're going off." I noticed that Jill Tarter started moving around all over the place, and I noticed that the gentleman running the telescope behind Seth has a very intense look, and he's bent toward the screen. Seth,
@@ -2106,7 +2106,7 @@ All right. A couple of very quick things. We're running out of time. Isn't it po
 It's quite possible, but we'll never we'll never hear from those guys. Simple bottom line. You're only going to hear from the guys who've got big transmitters turned on for whatever reason, and one reason they might do it is to avoid incoming rocks. You know, they might need some big radars to look for that.
 
 [02:51:55] Art Bell:  
-It's true. And in behalf of Stanton Friedman, I really should ask you: At some point, when you get back from Arecibo and you're relaxed at home, would you consider debating Stanton? Would you like to do that?
+It's true. And on behalf of Stanton Friedman, I really should ask you: At some point, when you get back from Arecibo and you're relaxed at home, would you consider debating Stanton? Would you like to do that?
 
 [02:52:09] Seth Shostak:  
 Well, I think we'll have to talk about that. Have to think about that.
