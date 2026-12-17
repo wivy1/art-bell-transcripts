@@ -305,7 +305,7 @@ Can I? Can I? May I, David? Ask you to do one, make a request, special request. 
 Oh yes, I've been trying to get hold of that speech actually.
 
 [00:20:41] Art Bell:  
-Oh, all right, we'll see if we can find it for you. But if if you, boy, would I love to hear what's in that one. All right.
+Oh, all right, we'll see if we can find it for you. But if you, boy, would I love to hear what's in that one. All right.
 
 [00:20:49] David John Oates:  
 I have got so many mysteries for you guys.
@@ -329,13 +329,13 @@ Sure. Here it is forward, coming up. Now.
 That's one small step for man, one giant leap for mankind.
 
 [00:24:44] David John Oates:  
-And now coming backwards, a man will spacewalk at three speed.
+And now coming backwards, "a man will spacewalk" at three speeds.
 
 [00:24:49] Unknown Speaker 1:  
 Man will spacewalk. Man will spacewalk. Man will spacewalk. Yeah.
 
 [00:24:59] David John Oates:  
-And there's a very interesting thing about this example too. Was Neil Armstrong actually had a prepared script to say? He was supposed to say that's one small step for a man, but he got his lines wrong and said it's one small step for man instead. Now, had he said his prepared script, that speech reversal would not have occurred. So it's my contention that his unconscious mind automatically switched his speech just prior to him speaking to it, so the reversal could appear.
+And there's a very interesting thing about this example too, is Neil Armstrong actually had a pre-prepared script to say. He was supposed to say, "That's one small step for a man," but he got his lines wrong and said, "It's one small step for man" instead. Now, had he said his prepared script, that speech reversal would not have occurred. So it's my contention that his unconscious mind automatically switched his speech just prior to him speaking to it, so the reversal could appear.
 
 [00:25:33] Art Bell:  
 You know, I don't know if it relates, but of course I do nothing but talk for five hours.
@@ -500,10 +500,10 @@ Damn your lust. Never see lovers.
 Damn your lust. Never see lovers. That's right. Now let's do another one on the same vein. This is actually on my second computer, and this is another conversation that he's repeating with Nicole. Let's just cue this one up, and we'll run it forward first.
 
 [00:32:12] Art Bell:  
-Okay. One because
+Okay.
 
 [00:32:15] O. J. Simpson (recording):  
-Because at one point I couldn't speak. I wanted to speak on NBC, and that is the only aborted interview.
+One, because at one point I couldn't speak. I wanted to speak on NBC, and that is the only aborted interview.
 
 [00:32:21] David John Oates:  
 And backwards, he says, "Where are we? Damn it! You you see men. I give snow." In this case, snow being a street term for coke, coke, cocaine.
@@ -524,10 +524,10 @@ Damn
 It! You see men. I give snow. And there we go. We'll just do that in one more speed again. Damn it! You see men. I give snow. In the next. There we go.
 
 [00:32:58] Art Bell:  
-Okay, I heard that. Not as clearly, perhaps, as some of the others, but it was it was discernible.
+Okay, I heard that. Not as clearly, perhaps, as some of the others, but it was discernible.
 
 [00:33:05] David John Oates:  
-Yeah. Okay. Okay. So let's look at some more on O.J. Simpson. Reverse speech has a fairly peculiar complementarity. What you're saying forwards will generally relate to what's being saying in reverse. So, in light of that, here he is talking about the American institution block block blocking him from making his from making some money. So here it is forward.
+Yeah. Okay. Okay. So let's look at some more on O.J. Simpson. Reverse speech has a fairly peculiar complementarity. What you're saying forwards will generally relate to what's being saying in reverse. So, in light of that, here he is talking about the American institution blocking him from making some money. So here it is forward.
 
 [00:33:33] O. J. Simpson (recording):  
 I've been a good American. I'm just as innocent as any of them. I should have the right to support my family and earn a living, and they have been blocking me or attempting to block me in every other avenue.
@@ -538,7 +538,7 @@ And backwards he says he cowed when you missed your aim. He cowed my bay bayonet
 [00:34:08] Art Bell:  
 All right.
 
-[00:34:09] O. J. Simpson (recording):  
+[00:34:09] O. J. Simpson (reversed recording):  
 In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my baby. In Harlem, it's destroying me. Harlem, my baby.
 
 [00:34:21] Art Bell:  
@@ -548,31 +548,28 @@ All right, David. Question.
 Yes.
 
 [00:34:24] Art Bell:  
-Two of them really. Yes. One. Does reverse speech exist in foreign languages?
+Two of them, really. Yes. One: Does reverse speech exist in foreign languages?
 
 [00:34:32] David John Oates:  
 Yes, it does. I am currently training a student from Germany right now. What we are finding is that the reversals are occurring in the language that you are thinking in at the time. So if you are speaking in English but thinking in German and translating, the reversals will be in German.
 
 [00:34:53] Art Bell:  
-Wow! Now that's really impressive. Yeah. That's really impressive. Now it must be tough for you because you can't be conversing in all these languages.
+Wow! Now that's really impressive. Yeah. That's really impressive. Now it must be tough for you because you can't be conversant in all these languages.
 
 [00:35:04] David John Oates:  
-We actually have quite a problem now because my German student is currently lecturing in Germany this week, and we're getting a fair bit of interest from there. And so I have a problem on my hands because I have to I have to go there next year to teach a training class
-
-[00:35:20] Art Bell:  
-And
+We actually have quite a problem now because my German student is currently lecturing in Germany this week, and we're getting a fair bit of interest from there. And so I have a problem on my hands because I have to go there next year to teach a training class.
 
 [00:35:21] David John Oates:  
-And I don't speak speak German.
+And I don't speak German.
 
 [00:35:23] Art Bell:  
 I understand.
 
 [00:35:24] David John Oates:  
-So going to try to co-ordinate with her and with her and myself.
+So I'm going to try to co-ordinate with her and with her and myself.
 
 [00:35:29] Art Bell:  
-All right. Now have you studied yourself? You're an interesting case because you do have a speech impediment. All right. You stutter. So does that does that affect the reverse speech in any way?
+All right. Now have you studied yourself? You're an interesting case because you do have a speech impediment. All right. You stutter. So does that affect the reverse speech in any way?
 
 [00:35:41] David John Oates:  
 Well, surprisingly enough, when I have a when I have my speech stutter, which is my speech impediment, I have very few reversals on my actual speech impediment. But when I speak normally, you know, and I have the normal stutters and pauses that everyone does. That is where you'll find the reversals.
@@ -584,7 +581,7 @@ Absolutely.
 Yeah, and I've been doing my speech for 13 years. It can be a pretty scary thing, you know, because we tend to live in a world of denial and create our own reality. What, what, what, what we think is real, and then to suddenly be confronted with your, with your, with your own voice backwards.
 
 [00:36:23] Art Bell:  
-All right. All right. Well, listen. Let's move on and do another one. Anything that you think is is interesting from your files.
+All right. All right. Well, listen. Let's move on and do another one. Anything that you think is interesting from your files.
 
 [00:36:29] David John Oates:  
 Well, why don't we move on to some on the JFK assassination, Lee Harvey Oswald? Would you be interested in that?
@@ -683,16 +680,16 @@ Yes.
 Was that clear or not?
 
 [00:40:29] Art Bell:  
-No. I no, I I couldn't verify that that's what I heard.
+No. I no, I couldn't verify that that's what I heard.
 
 [00:40:33] David John Oates:  
-Yeah, okay, no, that's fine. It's it it it it's a radio interview way back then. So, okay, well look, let's move on to kids. Okay,
+Yeah, okay, no, that's fine. It's a radio interview way back then. So, okay, well look, let's move on to kids, okay?
 
 [00:40:42] Unknown Speaker 1:  
 All right.
 
 [00:40:43] David John Oates:  
-And when when I first wrote my theory of reverse speech, I wrote it in April of nineteen of nineteen eighty seven. That essentially states language is twofold. And in July of eighty seven, my wife at the time gave birth to twin to twin girls, and I was not too sure what I was more excited about the girls or a brand new research project. So from the moment they came home from hospital, I began to tape them from as early four months of age, I was finding simple single word backwards.
+And when I first wrote my theory of reverse speech, I wrote it in April of 1987. That essentially states language is twofold. And in July of '87, my wife at the time gave birth to twin to twin girls, and I was not too sure what I was more excited about, the girls or a brand new research project. So from the moment they came home from hospital, I began to tape them. From as early as four months of age, I was finding simple single word backwards.
 
 [00:41:18] Art Bell:  
 Had they had little microphones stuck in their little faces?
@@ -704,13 +701,13 @@ Exactly correct, and it's quite fascinating that you should say that what you ju
 It figures.
 
 [00:41:36] David John Oates:  
-Yeah, of course. And one of the kids suddenly noticed the tape player and she reaches out for it with interest. And so here is this sound forwards when she suddenly realised Dad had a tape player trying trying to get her to speak into it.
+Yeah, of course. And one of the kids suddenly noticed the tape player and she reaches out for it with interest. And so here is this sound forwards when she suddenly realised Dad had a tape player trying to get her to speak into it.
 
 [00:41:51] Art Bell:  
 All right.
 
 [00:42:00] David John Oates:  
-Backwards, she says, " What's that?
+Backwards, she says, "What's that?"
 
 [00:42:10] Art Bell:  
 Ha! Oh God, that's fascinating.
@@ -719,58 +716,58 @@ Ha! Oh God, that's fascinating.
 Yeah, now that's fairly clear.
 
 [00:42:14] Art Bell:  
-Oh, that's fairly clear as right. Yeah,
+Oh, "that's fairly clear" is right. Yeah.
 
 [00:42:16] David John Oates:  
-And the kids' reversals are just great. I love kids' reversals because, yeah, as I find out, as people age, their reversals tend to get less and less clear. But when they're young, they are just so crystal clear. It's just, it's just amazing. So, oh
+And the kids' reversals are just great. I love kids' reversals because, yeah, as I find out, as people age, their reversals tend to get less and less clear. But when they're young, they are just so crystal clear. It's just amazing. So, oh
 
 [00:42:32] Art Bell:  
-No, wait, no wait. We're here at the top of the hour, so we have to pause. Okay. So stay right where you are. I wonder what that would come out like in reverse. My guest is David John Oates, and we're talking about reverse speech. What's that, man? That was really clear.
+No, wait, no wait. We're here at the top of the hour, so we have to pause. Okay. So stay right where you are. I wonder what that would come out like in reverse. My guest is David John Oates, and we're talking about reverse speech. "What's that?" Man, that was really clear.
 
 [00:44:37] Art Bell:  
-My guest is David John Oates. He for thirteen years has been studying reverse speech, and it is trippy. Let me tell you, reverse speech, in other words, simply playing somebody's speech, certain portions of it in reverse. the contention being the subconscious mind drives in reverse certain things to be said that are not said when you listen to it in a forward direction. Examples, stunning ones from Bob Dole, Neil Armstrong, Aliyah Harvey Oswald to a lesser degree, but still very stunning, O.J. Simpson, and most recently David's daughters. And I know he's on the line, so David, cue the one on your daughter up again. That one was really a trip. We'll replay that one. David has a speech impediment himself. He at times stutters. That obviously led to an interest in speech. We'll get back to David in a moment. you're going to find this really fascinating. Believe it or not, it sure is fascinating.
+My guest is David John Oates. He for 13 years has been studying reverse speech, and it is trippy. Let me tell you, reverse speech, in other words, simply playing somebody's speech, certain portions of it in reverse. The contention being the subconscious mind drives in reverse certain things to be said that are not said when you listen to it in a forward direction. Examples, stunning ones from Bob Dole, Neil Armstrong, Aliyah Harvey Oswald to a lesser degree, but still very stunning, O.J. Simpson, and most recently David's daughters. And I know he's on the line, so David, cue the one on your daughter up again. That one was really a trip. We'll replay that one. David has a speech impediment himself. He at times stutters. That obviously led to an interest in speech. We'll get back to David in a moment. You're going to find this really fascinating. Believe it or not, it sure is fascinating.
 
 [00:47:18] Art Bell:  
-Now to David John Oates, and the last one really blew my mind, David. It was your daughter, and you say you have twins.
+Back now to David John Oates, and the last one really blew my mind, David. It was your daughter, and you say you have twins?
 
 [00:47:26] David John Oates:  
-I have twins,
+I have twins.
 
 [00:47:26] Art Bell:  
-Yeah. And so, being in to the hobby you are, I guess a hobby now turning into a business.
+Yeah. And so, being into the hobby you are, I guess a hobby now turning into a business?
 
 [00:47:33] David John Oates:  
-Oh yes, yeah, yeah. Well, I've been I've been doing this for living now for ten years.
+Oh yes, yeah, yeah. Well, I've been doing this for a living now for ten years.
 
 [00:47:38] Art Bell:  
 Ten years.
 
 [00:47:40] David John Oates:  
-I actually have quite quite a thriving practice in San Diego where I use this in therapy and counseling.
+I actually have quite a thriving practice in San Diego where I use this in therapy and counseling.
 
 [00:47:48] Art Bell:  
 All right, well, all right. So you being so interested, and I know about being compelled to do things. Yeah, I'm very much that way myself. Followed your little daughters before they could speak, putting a tape recorder in their little faces and recording their sounds. And if you would give us that example one more time, and here you were chasing them around the house with a tape recorder, putting in their face. So what you hear in reverse is so logical that it gives you the heebie-jeebies. This was before they could talk, folks. Now play it forward.
 
 [00:48:22] David John Oates:  
-Okay, this one was at seven months of age, and she was actually reaching for the tape player. And and the noise she makes is when she actually saw the tape player and reached and reached for it. And backwards she says, "What's that?"
+Okay, this one was at seven months of age, and she was actually reaching for the tape player. And the noise she makes is when she actually saw the tape player and reached for it. And backwards she says, "What's that?"
 
 [00:48:49] Art Bell:  
-And we should we should tell everybody we play that in reverse at three separate speeds. Now, somebody is asking a question from Indiana, Lafayette, Indiana. Dear Art, there is no way the examples of reverse speech can be obtained by simply reversing the speech. There has to be some other extensive processing. What is that? In other words, he's hardly believing his ears, and he believes you're processing this.
+And we should tell everybody we play that in reverse at three separate speeds. Now, somebody is asking a question from Indiana, Lafayette, Indiana. "Dear Art, there is no way the examples of reverse speech can be obtained by simply reversing the speech. There has to be some other extensive processing. What is that?" In other words, he's hardly believing his ears, and he believes you're processing this.
 
 [00:49:14] David John Oates:  
-No, I'm not processing this at all. This is just straight forwards and backwards. And if anyone would like to take this program and take the examples and go and put it on their computer on the sound, and you know, most computers you can reverse the They will see that the whole-that all I'm doing is simply playing it backwards.
+No, I'm not processing this at all. This is just straight forwards and backwards. And if anyone would like to take this program and take the examples and go and put it on their computer on the sound, and you know, most computers you can reverse the sound. They will see that the whole-that all I'm doing is simply playing it backwards.
 
 [00:49:34] Art Bell:  
-All right, you're not doing any speed. No
+All right, you're not doing any speed.
 
 [00:49:36] David John Oates:  
-Processing whatsoever.
+No processing whatsoever.
 
 [00:49:39] Art Bell:  
-No, no echo, no. No echo, no
+No, no echo, no.
 
 [00:49:41] David John Oates:  
-Nothing. This is just straightforward and reverse.
+No echo, no nothing. This is just straightforward and reverse.
 
 [00:49:45] Art Bell:  
 All right,
@@ -797,13 +794,13 @@ I have a little bit of fear about when this thing launches. Well, I'm launching 
 Well, David, it's well grounded fear.
 
 [00:50:13] David John Oates:  
-Oh, absolutely, it's well based in fact, and see too, it's been well documented for years that the brain has reversing functions. Like sight, for example, is reversed before it's processed by the brain. We have the condition of dys dyslexia where speech is reversed. The left and right brain hemispheres mirror each other. Chinese philosophy talks about the yin and the yang. You know, the the whole of creation is surrounded with opposites. The point of fact, I actually think it takes more faith to believe that this doesn't exist than it does exist. It's so logical and so natural, you know. And it's like any new theory that hits the planet. You know, the world is round. I mean, how can you say that? You'll fall. You'll fall off. You know, or the horseless carriage, or whatever you want to think about. Whenever any new discovery hits the face of the planet, we go, Oh no, that's crazy. That can't be true. And it's simply because it's outside of our realm of experience. It's true. It falls into the same category.
+Oh, absolutely, it's well based in fact, and see too, it's been well documented for years that the brain has reversing functions. Like sight, for example, is reversed before it's processed by the brain. We have the condition of dyslexia where speech is reversed. The left and right brain hemispheres mirror each other. Chinese philosophy talks about the yin and the yang. You know, the whole of creation is surrounded with opposites. In point of fact, I actually think it takes more faith to believe that this doesn't exist than it does exist. It's so logical and so natural, you know. And it's like any new theory that hits the planet. You know, the world is round. I mean, how can you say that? You'll fall. You'll fall off. You know, or the horseless carriage, or whatever you want to think about. Whenever any new discovery hits the face of the planet, we go, "Oh no, that's crazy. That can't be true." And it's simply because it's outside of our realm of experience. It's true. It falls into the same category.
 
 [00:51:26] Art Bell:  
 It's true. All right, let's try another example. And again, I'm depending on you to pick out the ones that you disagree.
 
 [00:51:32] David John Oates:  
-No, that's fine. Well, let's look at a couple more kids, okay? Because that, because kids, because kids are so clear. You know.
+No, that's fine. Well, let's look at a couple more kids, okay? Because that, because kids are so clear. You know.
 
 [00:51:37] Art Bell:  
 All right, all right, fire away.
@@ -821,12 +818,12 @@ And listen, this one's so clear. I think you better hear this without me telling
 All right.
 
 [00:51:57] David John Oates:  
-Run it backwards at three speeds. Listen to very carefully and tell me what you hear.
+Run it backwards at three speeds. Listen very carefully and tell me what you hear.
 
 [00:52:01] Art Bell:  
 All right.
 
-[00:52:06] Unknown Speaker 6 (recording):  
+[00:52:06] Unknown Speaker 6 (reversed recording):  
 Daddy loves. Daddy loves. Daddy loves.
 
 [00:52:13] David John Oates:  
@@ -836,43 +833,43 @@ What did you hear there?
 Daddy loves something.
 
 [00:52:16] David John Oates:  
-Daddy loves mum. And what you heard? The mum normally confuses people because it's the Aussie accent. It's not daddy loves mom. It's daddy loves mum. Mum, of course.
+"Daddy loves mum." And what you heard, the "mum" normally confuses people because it's the Aussie accent. It's not "Daddy loves mom." It's "Daddy loves mum." Mum, of course.
 
 [00:52:28] Art Bell:  
 Your accent, I understand. Play it again, please.
 
 [00:52:31] David John Oates:  
-Here, here, here. This is, this is, this is. Strike back with the straight face.
+Here, here, here. This is straight backwards with three speeds.
 
 [00:52:35] Art Bell:  
-All right. Ah. Yes. Yes, I've got it, and it is necessary to adjust for the accent. Correct. She, of course, is listening to you, and her speech patterns are forming around around you naturally, of course.
+All right. Ah. Yes. Yes, I've got it, and it is necessary to adjust for the accent. Correct. She, of course, is listening to you, and her speech patterns are forming around you naturally, of course.
 
 [00:52:59] David John Oates:  
-And see, that's one of the great conveniences about reverse speech as well, because you do hear accents in reverse. It's quite easy to pick out an American or or or or an Australian, because the accents become very pronounced. you know. Once you get used to the accent of reverse speech itself, because it's got this melodious sing-song tone to it, you know, and it tends to take. I've been training. I've been training classes this for seven years now, and it tends to take new students probably a good three or four months to to settle into the backward sounds and begin to pull them out of the tape. And they're quite fast, you know. They're normally only one or two seconds long, and they frequently occur in the high tones of speech. And I think it's probably one of the reasons why it hasn't been discovered be before, because it's like learning any foreign language. You've got to sit down and get used to the intonation and get used to the words. And
+And see, that's one of the great convincers about reverse speech as well, because you do hear accents in reverse. It's quite easy to pick out an American or an Australian, because the accents become very pronounced, you know. Once you get used to the accent of reverse speech itself, because it's got this melodious sing-song tone to it, you know, and it tends to take. I've been training. I've been training classes this for seven years now, and it tends to take new students probably a good three or four months to settle into the backward sounds and begin to pull them out of the tape. And they're quite fast, you know. They're normally only one or two seconds long, and they frequently occur in the high tones of speech. And I think it's probably one of the reasons why it hasn't been discovered before, because it's like learning any foreign language. You've got to sit down and get used to the intonation and get used to the words. And
 
 [00:53:55] Art Bell:  
-Well, you you pointed out earlier we're both ham operators. Listening to single sideband is a lot like You've got get your ear attuned to it. It's true.
+Well, you pointed out earlier we're both ham operators. Listening to single sideband is a lot like that. You've got to get your ear attuned to it. It's true.
 
 [00:54:02] David John Oates:  
-Yeah, right. And you know, and reverse speech is exactly the same way. Let me do one more on kids, and then, and we can move on to some celebrities. depends on how long we've got. one of the fascinating things, a things about reverse speech. I'm currently only playing you fairly straightforward, simple examples. You know, of normal forward, what a fairly logical stuff. By far, the greatest proportion of reverse speech speaks in metaphors or arch archetypes. More more more than ninety percent of reverse speech language speaks in pictures and images because this is how the human mind, at its deepest level, processes, and when we get into the metaphors of reverse speech, is when the real power comes through. Because at the deepest levels, reverse speech is describing how human behaviour is formed and how personality is formed, and the breakthroughs that it can offer in therapy are just mind, mind, mind blowing.
+Yeah, right. And you know, and reverse speech is exactly the same way. Let me do one more on kids, and then, and we can move on to some celebrities. It depends on how long we've got. One of the fascinating things about reverse speech. I'm currently only playing you fairly straightforward, simple examples. You know, of normal forward, what a fairly logical stuff. By far, the greatest proportion of reverse speech speaks in metaphors or archetypes. More than 90% of reverse speech language speaks in pictures and images because this is how the human mind, at its deepest level, processes, and when we get into the metaphors of reverse speech, is when the real power comes through. Because at the deepest levels, reverse speech is describing how human behaviour is formed and how personality is formed, and the breakthroughs that it can offer in therapy are just mind, mind, mind blowing.
 
 [00:55:06] Art Bell:  
 All right.
 
 [00:55:06] David John Oates:  
-But anyway, here's another one of kids. This is this is at I think it's 14 months of age. I just moved them from one room to another. I was actually setting up a table to record, you know, and I just moved the kids from the lounge room to the kitchen, and they were sitting around the table. And you'll hear me shuffling papers in the background, and then the kid, then one of the kids makes quite a loud noise. Here it forwards and backwards. It says, "I now come here."
+But anyway, here's another one of kids. This is at I think it's 14 months of age. I just moved them from one room to another. I was actually setting up a table to record, you know, and I just moved the kids from the lounge room to the kitchen, and they were sitting around the table. And you'll hear me shuffling papers in the background, and then the kid, then one of the kids makes quite a loud noise. Here it is. Okay, and that was a simple sound forwards, and backwards it says, "I now come here."
 
 [00:55:45] Art Bell:  
 Oh, Jesus! Oh, yeah, it's quite clear.
 
 [00:55:55] David John Oates:  
-Yeah, that's quite clear. And one of the things we see we see in reverse speech is the young mind processing and sorting out information. This this is a tree. That is mum. That is dad. I've just moved from this room to a to the next room. And what reverse speech can offer child psychology is just well, it's just mind blowing because
+Yeah, that's quite clear. And one of the things we see in reverse speech is the young mind processing and sorting out information. This is a tree. That is mum. That is dad. I've just moved from this room to the next room. And what reverse speech can offer child psychology is just well, it's just mind blowing because
 
 [00:56:19] Art Bell:  
 Because
 
 [00:56:20] David John Oates:  
-We can now have a way to trace the cognitive processes of children as they grow up. I do a lot of work with kids, and I've had a couple of kids being brought to me who have been a fairly traumatic experiences. And one of the problems facing child psychologists is what is this kid thinking? I mean, what is really going on inside this child's mind?
+We can now have a way to trace the cognitive processes of children as they grow up. I do a lot of work with kids, and I've had a couple of kids being brought to me who have been in fairly traumatic experiences. And one of the problems facing child psychologists is what is this kid thinking? I mean, what is really going on inside this child's mind?
 
 [00:56:45] David John Oates:  
 Reverse speech goes straight to it. I mean, you know exactly what they're thinking and exactly what they're feeling.
@@ -881,7 +878,7 @@ Reverse speech goes straight to it. I mean, you know exactly what they're thinki
 All right, what have you got in good celebrities?
 
 [00:56:54] David John Oates:  
-Oh, goodly, I got some great ones. Let's go to let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg.
+Oh, goodly, I got some great ones. Let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg.
 
 [00:57:32] Unknown Speaker 7 (recording):  
 How much fun was this film then to do?
@@ -895,7 +892,7 @@ And this is a fairly long one, but you should be able to pick it out now. She sa
 [00:57:52] Art Bell:  
 Right, let's see.
 
-[00:57:53] Whoopi Goldberg (recording):  
+[00:57:53] Whoopi Goldberg (reversed recording):  
 She wants the wealth, but I got as much money. She wants the wealth, but I got as much money. She wants the wealth, but I got as much money.
 
 [00:58:09] David John Oates:  
@@ -905,7 +902,7 @@ And that one should have been fairly clear. Yeah, and that anyone who knows Whoo
 All right.
 
 [00:58:20] David John Oates:  
-Yeah. So that one was fairly clear too. And see, I need to stress these things are happening once every five or ten seconds of speech, as clear as that. And I mean, it's a it's a monumental find. It's a monumental discovery, and I firmly believe it's going to.
+Yeah. So that one was fairly clear too. And see, I need to stress these things are happening once every five or ten seconds of speech, as clear as that. And I mean, it's a monumental find. It's a monumental discovery, and I firmly believe it's going to.
 
 [00:58:40] Art Bell:  
 All right. When you sent me a fax, first sent me a fax, you said in fact a wire service is reportedly coming out with news reports about it in the next few weeks.
