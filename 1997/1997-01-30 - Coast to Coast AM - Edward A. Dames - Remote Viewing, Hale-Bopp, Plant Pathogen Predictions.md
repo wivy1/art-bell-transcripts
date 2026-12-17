@@ -1643,9 +1643,7 @@ It is, and and about thirty seconds, and you're going to lose it because it's no
 All right, that's that's fastly.
 
 [02:21:38] Ed Dames:  
-This technique is
-
-Very accurate.
+This technique is very accurate.
 
 [02:21:39] Art Bell:  
 All right, hold on, Ed. We'll be right back.
@@ -1699,9 +1697,7 @@ About three months ago, and over a period of three weeks. But we just can't seem
 Oh. All right.
 
 [02:25:24] Ed Dames:  
-I'd be
-
-Glad to take this three quarter of a mil.
+I'd be glad to take this three quarter of a mil.
 
 [02:25:26] Art Bell:  
 I'm sure you would. East of the Rockies, you're on the air with Major Ed Dames. Hello.
@@ -2667,9 +2663,7 @@ And
 Good morning, Major.
 
 [03:19:27] Ed Dames:  
-Good
-
-Morning.
+Good morning.
 
 [03:19:27] Caller 28:  
 I was, you know, someone brought up the Kennedy assassination earlier, and I don't know if this is a question that maybe I should ask or not. But I was seven years old when that took place, and you know, just a kid, and I always thought, you know, at that time, that Oswald was the one did it and all that stuff. But I have different views now that I've gotten older, and I've I've often wondered, you know, they they say that Marilyn Monroe was linked with JFK and Robert and what have you. And I've often wondered, maybe if she knew too much or something, and maybe they somebody might have had just maybe they have something to do with her death.
@@ -2725,15 +2719,13 @@ And I mean, actually, be with them during these times because those are the type
 Yeah, yeah. I mean, I'm not personally concerned about surviving myself. I've escaped death on at least fifteen occasions that I know of, and had the privilege of drowning. And when I realized that I was drowning, panic just hit, and I thought, " Wow, this is really interesting. You know, what a fascinating state to be in. However, in this panic, I can't be aware of anything else,
 
 [03:22:35] Art Bell:  
-Ma'am. We are so short on time. I I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391. Correct.
+Ma'am. We are so short on time. I I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391, correct?
 
 [03:22:52] Ed Dames:  
 Technical remote viewing home study course.
 
 [03:22:55] Ed Dames:  
-Home
-
-Training course.
+Home training course.
 
 [03:22:56] Art Bell:  
 So I know we'll do it again. It's not goodbye. I guess just till next time, Ed.
