@@ -2747,7 +2747,7 @@ Oh. Okay.
 Yes. Okay. And the question I have is, on a different program, a few days later, I heard someone who is obviously not believing any of this saying that they called UC San Diego and this guy had absolutely no affiliation.
 
 [02:16:08] Art Bell:  
-Well, yes, there was an Associated Press wire story that broke that said there was this man was not affiliated with University of San Diego, but we did some very careful checking and found out that in fact he is employed there, and that in fact he is a PhD. So there is a lot of disinformation. This is not my parts that were tested. If you thought those were art parts, they were not. These were different materials that were submitted by others, and so in fact, this man really is employed, and that part of it was determined to be real. And so, yeah, there's a hell of a lot of disinformation out there. Right.
+Well, yes, there was an Associated Press wire story that broke that said there was this man was not affiliated with University of San Diego, but we did some very careful checking and found out that in fact he is employed there, and that in fact he is a PhD. So there is a lot of disinformation. This is not my parts that were tested. If you thought those were Art's Parts, they were not. These were different materials that were submitted by others, and so in fact, this man really is employed, and that part of it was determined to be real. And so, yeah, there's a hell of a lot of disinformation out there. Right.
 
 [02:16:57] Caller 22 (Chris):  
 The person who was on that show was really disinforming because he said he called UC San Diego, and there was absolutely no trace of anybody who had been ever employed or was employed.
