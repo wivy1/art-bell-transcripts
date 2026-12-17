@@ -286,7 +286,7 @@ I completely agree. I I'm simply amazed that it made it into the New York Times.
 Let me let me we we can easily get scattered. So let me close this thought. We now have people who, in good conscience, saw what was going on at the time. Now understand a great deal more that was going on that they didn't understand. We're following their orders. We're doing their duty. We're good soldiers in, in you know, common defense of the country and their culture and what they deem to be the wisdom of experts above their pay grade. And it is only recently, in the last several months, when they have seen our data and they have seen the evidence that things are not exactly as it was represented. As well as in the hindsight of thirty years, that in fact we now have television filled with discussions and thoughts of aliens and spacecraft and visitations, whatever, and we're not exactly falling apart. All right, the stock market is going through the roof. People are making money hand over fist, you know, except for those who are employed by by construction people, where the jobs are going to other countries and stuff like that. The point is that they understand now that the wisdom that they were told 30 years ago does not fit the 1990s. Richard, I made a decision to stand up and tell the truth with us, and to try to force the official establishment, NASA, the government, the White House, whoever's keeping the lid on. Our objective here is to force them to simply honor their commitment to the American people to tell the truth under the Space Act as it was conceived in 1958.
 
 [00:26:15] Art Bell:  
-All right, I I can understand how all of this in the beginning happened. Without there are certain things I too can't say on the air, Richard. And I've had some people come to visit me on a couple of subjects that don't relate to this, but official type government stuff. And I you know I can't talk about it. And they told me I can't talk about it, and I I respect that. It's sort of a this is a national security kind of thing, and we've got to ask your cooperation. And and and I cooperated. Now again, it doesn't relate to this. So before everybody starts faxing me like crazy, but it is a national security thing. And and frankly, you got a couple guys sitting here in suits, you know, from a unnamed big agency, and you you you cooperate, Richard. I mean, if you're a good American, you cooperate. Now, we're down line from this thing with you with the the NASA business a long way, and it may be that people have had second thoughts and people, for their own reasons, have decided it's time. But I'll tell you, that's a very brave thing to do.
+All right, I I can understand how all of this in the beginning happened. Without there are certain things I too can't say on the air, Richard. And I've had some people come to visit me on a couple of subjects that don't relate to this, but official type government stuff. And I you know I can't talk about it. And they told me I can't talk about it, and I I respect that. It's sort of a this is a national security kind of thing, and we've got to ask your cooperation. And I cooperated. Now again, it doesn't relate to this. So before everybody starts faxing me like crazy, but it is a national security thing. And and frankly, you got a couple guys sitting here in suits, you know, from a unnamed big agency, and you you you cooperate, Richard. I mean, if you're a good American, you cooperate. Now, we're down line from this thing with you with the the NASA business a long way, and it may be that people have had second thoughts and people, for their own reasons, have decided it's time. But I'll tell you, that's a very brave thing to do.
 
 [00:27:30] Richard C. Hoagland:  
 Well, I think well, not to take away from the courage and integrity of the individuals who are going to be standing up there with us on on Thursday, the fact is that I think they and many others are seeing the handwriting on the wall. It is only a matter of time before this comes out. The data which we have marshaled, the data we have put together, the the comprehensive, different missions, different lighting, different geometry, is overwhelming. Any rational person who sets aside their preconception that this can't be real, and simply looks at the evidence,
@@ -447,7 +447,7 @@ There is no way that the human eye can see a line a tenth of an inch wide 600 mi
 Or
 
 [00:38:50] Richard C. Hoagland:  
-If the human eye unaided could see a something that thin, then we wouldn't have needed the Hubble Space Telescope. This person needs to, since he obviously has a technical background. Sit down and do the calculation. The the the resolution of the human eye is about one arc minute. Calculate how far away a tenth-inch-wide object has to be before it is smaller than one arc minute on the celestial sphere.
+If the human eye unaided could see a something that thin, then we wouldn't have needed the Hubble Space Telescope. This person needs to, since he obviously has a technical background. Sit down and do the calculation. The resolution of the human eye is about one arc minute. Calculate how far away a tenth-inch-wide object has to be before it is smaller than one arc minute on the celestial sphere.
 
 [00:39:18] Art Bell:  
 Well, without the kind of scientific basis, I sort of said that to him last night. I said, " Look, take a thread, hang it from the other side of the living room. Yeah, and the odds are you're not even going to see that.
@@ -714,13 +714,13 @@ Well, for one thing, the Cold War is over. This can no longer be, you know, view
 All right.
 
 [01:02:37] Richard C. Hoagland:  
-That's the first thing. The second thing is that you know we we we know more. We are much more sophisticated now. We know that government does not tell us the truth. We know that all right. This thing is sending. All right. And Keith will tell me momentarily whether it's successful.
+That's the first thing. The second thing is that you know we know more. We are much more sophisticated now. We know that government does not tell us the truth. We know that all right. This thing is sending. All right. And Keith will tell me momentarily whether it's successful.
 
 [01:02:57] Art Bell:  
 All right. Good.
 
 [01:02:58] Richard C. Hoagland:  
-We know that government has lied to us consistently and and and and with great abandon on a whole range of issues, not just on space, but on the economy, on politics, on you know secret programs, on the black budget, on on taxes, on everything. The government has not told us the truth. And we had presidents who had to resign in the history of the public. When did this ever happen? Except about twenty years ago, it began happening. All right, Keith says he's got it.
+We know that government has lied to us consistently and with great abandon on a whole range of issues, not just on space, but on the economy, on politics, on you know secret programs, on the black budget, on on taxes, on everything. The government has not told us the truth. And we had presidents who had to resign in the history of the public. When did this ever happen? Except about twenty years ago, it began happening. All right, Keith says he's got it.
 
 [01:03:27] Art Bell:  
 He's got it.
@@ -915,7 +915,7 @@ On the Thursday before a weekend. In this case, I wanted it to be the Thursday b
 Let's stop there for a second. What really did happen to Apollo 13?
 
 [01:09:56] Richard C. Hoagland:  
-Well, now this is circumstantial. I cannot prove this. I do not have a smoking gun yet. I have circumstantial evidence. I want to make that very clear. But if you have a model which is developing that John Kennedy, you know, and we got to get back to Graham Hancock. We we we tend to do this, you know. We leave things dangling. Let me close the loop on Hancock, and I'll come back to that question.
+Well, now this is circumstantial. I cannot prove this. I do not have a smoking gun yet. I have circumstantial evidence. I want to make that very clear. But if you have a model which is developing that John Kennedy, you know, and we got to get back to Graham Hancock. We tend to do this, you know. We leave things dangling. Let me close the loop on Hancock, and I'll come back to that question.
 
 [01:10:17] Art Bell:  
 All right.
@@ -1092,7 +1092,7 @@ Well, Art, this is what happens when you tell 20 million people to go to your we
 I see.
 
 [01:22:39] Keith Rowland:  
-The the the system generally gets pretty good, equal amount of hits all during the day. We get a little bit busier just before the program and during the first and second hour. But obviously, it's gotten very busy tonight because we're concentrating heavily on the information that's up there, and the system that normally runs fine during the regular type usage during the day and throughout the evening is just getting overloaded. And this happens quite a bit when addresses are given out over over the radio or TV stations. That all of a sudden get very busy. And so, I guess what I'd like to recommend is that, and I know you have real good success at this in the past. Let's try to get a little cooperation among the users, and maybe ask that the first half of the alphabet try during the first half of the hour, and the second half of the alphabet try the second half of the hour, and see if that'll help things out a little bit.
+The system generally gets pretty good, equal amount of hits all during the day. We get a little bit busier just before the program and during the first and second hour. But obviously, it's gotten very busy tonight because we're concentrating heavily on the information that's up there, and the system that normally runs fine during the regular type usage during the day and throughout the evening is just getting overloaded. And this happens quite a bit when addresses are given out over over the radio or TV stations. That all of a sudden get very busy. And so, I guess what I'd like to recommend is that, and I know you have real good success at this in the past. Let's try to get a little cooperation among the users, and maybe ask that the first half of the alphabet try during the first half of the hour, and the second half of the alphabet try the second half of the hour, and see if that'll help things out a little bit.
 
 [01:23:27] Art Bell:  
 Would that be by first name or last name?
@@ -1104,7 +1104,7 @@ Well, I don't know. Let's pick one. How about first name?
 All right, first name. If your first name begins with the first half of the alphabet, try during the first half hour. Second half, second half hour. Website address is. Should I? By the way, Keith shows you what I know. Should I always say HTTP colon forward slash forward slash, or is it okay to just say `www.artbell.com`?
 
 [01:23:53] Keith Rowland:  
-Well, the the the second is just fine. Most of the browsers today will allow you to just type in the www, will automatically put the HTTP in front of it. So, a lot of cases you don't even have to do that. But anybody that's been around long enough knows that when you go to a web page, you need to put that in front of it. So, either way, you're doing fine the way you're announcing it.
+Well, the second is just fine. Most of the browsers today will allow you to just type in the www, will automatically put the HTTP in front of it. So, a lot of cases you don't even have to do that. But anybody that's been around long enough knows that when you go to a web page, you need to put that in front of it. So, either way, you're doing fine the way you're announcing it.
 
 [01:24:14] Art Bell:  
 All right, and I assume the RealAudio sites are also getting a good workout.
@@ -1536,7 +1536,7 @@ So engineering on Earth is catching up.
 All right, before we leave the subject of glass, one more. Listening to Richard, I'm reminded that ancient Egyptian glass beads were found in a pyramid whose diameter of the beads, a hole, is so small that we could not reproduce it today, or that a large glass telescope lens was found intact at an Israeli archaeological dig. Had you heard of that?
 
 [01:55:21] Richard C. Hoagland:  
-Yeah, there's a lens actually was found in Baghdad, and it's in some museum, either in in in Germany, in Berlin, or maybe it's back in Baghdad now, but there there was a glass lens found that actually was a refracting lens, which is several thousand years old. And yes, I know about the beads, and they're what they call feline beads, and the hole is microns wide down through the center of them. And there's no way with primitive twirling technology, you know, little guys, you know how Indians are supposed to start fires by twirling a stick between their hands.
+Yeah, there's a lens actually was found in Baghdad, and it's in some museum, either in Germany, in Berlin, or maybe it's back in Baghdad now, but there there was a glass lens found that actually was a refracting lens, which is several thousand years old. And yes, I know about the beads, and they're what they call feline beads, and the hole is microns wide down through the center of them. And there's no way with primitive twirling technology, you know, little guys, you know how Indians are supposed to start fires by twirling a stick between their hands.
 
 [01:55:57] Art Bell:  
 Yes, of course.
@@ -1548,7 +1548,7 @@ Well, if you think of drilling through a hard substance like an obsidian bead or
 All right, Richard, hold on. One note for everybody tonight on KLAS in Las Vegas: It was announced that 60 Minutes is going to be doing a segment on Area 51. Lesley Stahl coming up this Sunday at seven, and I thought the audience ought to get that. All right, everybody, we're going to break, and then we'll get to the phones. Don't forget the only book signing I'm ever going to do later today in Oregon. Just hours from now, on my way to Portland, zoom zoom up to the Oregon Convention Center. We're going to have a book signing and sort of a meet, I guess. Any of you within range of Portland, see at high noon at the Oregon Convention Center. Hey there, as they say in the car commercials. Here we go again. This hour, I'm going to get the phone lines open, and we will let you ask Richard some questions. Art just talked with WNEP in Scranton, Pennsylvania, which is owned by the New York Times. They refuse to cover the story. They say though the national hookup ABC might carry it. That's from somebody in Scranton, Pennsylvania. There you go, Richard. Interesting.
 
 [01:57:39] Richard C. Hoagland:  
-Interesting. Well, see, it's interesting. If the New York Times is not there. Everybody else is. They'll kind of look because they're the ones that published in '60 that if this stuff was was was out there,
+Interesting. Well, see, it's interesting. If the New York Times is not there. Everybody else is. They'll kind of look because they're the ones that published in '60 that if this stuff was out there,
 
 [01:57:53] Art Bell:  
 Their own article, yeah,
@@ -1982,7 +1982,7 @@ All right. Let me do this in two parts. There is no direct connection. In other 
 Yes.
 
 [02:20:11] Richard C. Hoagland:  
-What I think is going on here is if if if there are extraterrestrial vehicles from some place currently visiting planet Earth, if you find evidence in your own backyard in the solar system of an extraordinary panoply of ruins built by someone, then it is plausible to imagine that maybe, just maybe, those ruins were built by a previous human civilization.
+What I think is going on here is if there are extraterrestrial vehicles from some place currently visiting planet Earth, if you find evidence in your own backyard in the solar system of an extraordinary panoply of ruins built by someone, then it is plausible to imagine that maybe, just maybe, those ruins were built by a previous human civilization.
 
 [02:20:41] Caller 6:  
 Sure.

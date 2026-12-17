@@ -701,7 +701,7 @@ Yeah, it was on the north coast of New Guinea, which is the western half of New 
 What happened? Can you tell the folks out there? I mean, what did this quake do?
 
 [01:25:11] Charles Watson:  
-Well, it was a subduction zone kind of earthquake. A subduction zone is where one plate slides underneath another, or is forced under another. And this one, it was a real complex movement where it it jolted and then, bow, it just jased and it it it was like a a car that didn't quite start right. You know, it goes pop, pop, pop, pop, pow, pow, pow.
+Well, it was a subduction zone kind of earthquake. A subduction zone is where one plate slides underneath another, or is forced under another. And this one, it was a real complex movement where it it jolted and then, bow, it just jased and it was like a a car that didn't quite start right. You know, it goes pop, pop, pop, pop, pow, pow, pow.
 
 [01:25:37] Art Bell:  
 Yeah, right.

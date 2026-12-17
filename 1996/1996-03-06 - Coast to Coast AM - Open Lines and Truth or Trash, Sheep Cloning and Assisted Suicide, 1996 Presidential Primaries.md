@@ -1810,7 +1810,7 @@ Oh my God, that seems impossible.
 Yeah, it does.
 
 [01:32:29] Art Bell:  
-But Jim, you you you you swear on that old car of yours, on the memory of it, that that is the truth.
+But Jim, you swear on that old car of yours, on the memory of it, that that is the truth.
 
 [01:32:36] Caller 37 (Jim):  
 Certainly.
@@ -2641,7 +2641,7 @@ But for children, I mean, we could get through those stalks without much trouble
 Sure.
 
 [02:01:47] Caller 64 (Milo):  
-So we we we kind of crept down this precipice in the in the dank and dark jungle is the way it felt to us as little children. And we came upon a big, huge slab of rusty steel, leaning up against a you know, just kind of leaning up against the side of the mountain. Yeah. And there was, but there was enough room for us to crawl in to the hole that this big slab was covering, and we went in there. And when there was enough light in there, when our eyes adjusted, we found ourselves in this cave, full of little miniature temples, like made out of porcelain, with blue ink, you know, with blue detailing, little porcelain urns. And we, you know, we played around in these little urns for a while, and then we figured out that that the the tops of the temples were were actually lids, and we pushed one of these urn lids aside, and and we looked in there, and there was a skull in there.
+So we kind of crept down this precipice in the in the dank and dark jungle is the way it felt to us as little children. And we came upon a big, huge slab of rusty steel, leaning up against a you know, just kind of leaning up against the side of the mountain. Yeah. And there was, but there was enough room for us to crawl in to the hole that this big slab was covering, and we went in there. And when there was enough light in there, when our eyes adjusted, we found ourselves in this cave, full of little miniature temples, like made out of porcelain, with blue ink, you know, with blue detailing, little porcelain urns. And we, you know, we played around in these little urns for a while, and then we figured out that that the the tops of the temples were were actually lids, and we pushed one of these urn lids aside, and and we looked in there, and there was a skull in there.
 
 [02:03:03] Art Bell:  
 Oh yes.
