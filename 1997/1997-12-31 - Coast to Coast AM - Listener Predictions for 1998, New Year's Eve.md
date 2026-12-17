@@ -24,7 +24,7 @@ Now, what are the rules for predictions? A, that you only make one, one predicti
 
 Yesterday we were talking about anti-gravity. Somebody called up and said that they thought anti-gravity would become a reality. And somebody, Ron from Birmingham, Alabama, sent me a fax simply saying, "Art, here's another use for the anti-gravity device." And then in bold print it says trash disposal. Now let us think about this a little bit. Trash disposal. He goes on with anti-gravity. What goes up needn't necessarily come down. And he's got a pretty good point there. So the you'd simply put this little device on a trash can or even an entire landfill of trash, turn it on, and the whole pile would simply drift up and on out into space, maybe even into the sun, where it would be burned up and provide heat and light. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:18:09] Ross Mitchell:  
+[00:18:09] Ross Mitchell (recording):  
 From East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [00:18:24] Art Bell:  
