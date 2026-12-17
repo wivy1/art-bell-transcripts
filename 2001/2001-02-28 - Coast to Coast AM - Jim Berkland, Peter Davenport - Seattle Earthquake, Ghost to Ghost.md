@@ -1371,19 +1371,19 @@ I have a little ghost story, I guess, to tell you. I went to a friend of a frien
 Gotcha.
 
 [01:39:39] Caller 6 (Melissa):  
-I get a drink, and as I'm walking back, I walk to a game room that has basically the only thing in it is pool table, and as I'm walking past the pool table, a multicolored ball rolls past my feet really quickly, and it's like a baseball-sized rubber ball, like a kid's ball. And I, when I had walked in the door, I'd noticed that the family had two cats, and I, of course, think it's one of the cats batting the ball at me.
+I get a drink, and as I'm walking back, I walk to a game room that has basically- the only thing in it is a pool table. And as I'm walking past the pool table, a multicolored ball rolls past my feet really quickly, and it's like a baseball-sized rubber ball, like a kid's ball. And I- when I had walked in the door, I'd noticed that the family had two cats. And I, of course, think it's one of the cats batting the ball at me.
 
 [01:40:05] Art Bell:  
 Sure.
 
 [01:40:05] Caller 6 (Melissa):  
-So I look to the corner to see which little kitty had batted the ball, and the cats aren't there. And immediately, what flashes through my mind is, okay, the ball went really fast. The floor's not uneven. Something else did it, and I don't know what.
+So I look to the corner to see which little kitty had batted the ball, and the cats aren't there. And immediately, what flashes through my mind is, "Okay, the ball went really fast. The floor's not uneven. Something else did it, and I don't know what."
 
 [01:40:22] Art Bell:  
 Right.
 
 [01:40:22] Caller 6 (Melissa):  
-So I look to the library, which is about 500 feet away, and there are glass French doors where all the other women are, so to see if there's something going on, and the two cats are in there, so the cats could not have batted the ball. And like I said, it was really fast, and it rolled right past my feet and then stopped. I kind of get the hair on my arm stands up. I walk to this stranger's library and say, "Excuse me," to the lady who owns the house. "You don't have ghosts, do you?" Ha ha ha! And she said- the smile falls from her face, and she said, "What did they do now?" And I'm like, "Oh, so this has happened before?" And she said, "What did they do?" And I said, "Well, a large ball rolled in front of my feet really quickly and stopped." And she said, "Yeah, well, they're kind of pranksters," then she goes on to explain that her daughter they had only lived in the house a few years. Her daughter had had some sort of a incident in the basement where the ghost had tripped her, and she'd sprained her ankle. And she'd finally gone into the history of the house because she didn't know what was going on. And it turns out they're the third family to own the house. The house was built in 1927. The original owners of the house had a very hard life, very hard time, lost a daughter to a very difficult circumstance, and the woman who they feel is the person occupying the house still was very sad. And so she started telling me a little bit about her. And she said her name was Mary Wells Brown. And she said, "Oh, I have a picture of her." And I said, "Oh, I'd love to see it." Which I think is probably going to be a small snapshot. She said, "I found a picture of her in the attic, and I've decided to honor her. I had this picture of her, so she doesn't feel like I'm occupying her house and not honoring her." And I said, "I'd love to see it." She touches a panel on the parquet wall, and the wall moves.
+So I look to the library, which is about 500 feet away, and there are glass French doors where all the other women are, so to see if there's something going on, and the two cats are in there, so the cats could not have batted the ball. And like I said, it was really fast, and it rolled right past my feet and then stopped. I kind of get the hair on my arm stands up. I walk to this stranger's library and say, "Excuse me," to the lady who owns the house. "You don't have ghosts, do you?" Ha ha ha! And she said- the smile falls from her face, and she said, "What did they do now?" And I'm like, "Oh, so this has happened before?" And she said, "What did they do?" And I said, "Well, a large ball rolled in front of my feet really quickly and stopped." And she said, "Yeah, well, they're kind of pranksters." And then she goes on to explain that her daughter- they had only lived in the house a few years. Her daughter had had some sort of a incident in the basement where the ghost had tripped her, and she'd sprained her ankle. And she'd finally gone into the history of the house because she didn't know what was going on. And it turns out they're the third family to own the house. The house was built in 1927. The original owners of the house had a very hard life, very hard time, lost a daughter to a very difficult circumstance, and the woman who they feel is the person occupying the house still was very sad. And so she started telling me a little bit about her. And she said her name was Mary Wells Brown. And she said, "Oh, I have a picture of her." And I said, "Oh, I'd love to see it." Which I think is probably going to be a small snapshot. She said, "I found a picture of her in the attic, and I've decided to honor her. I had this picture of her, so she doesn't feel like I'm occupying her house and not honoring her." And I said, "I'd love to see it." She touches a panel on the parquet wall, and the wall moves.
 
 [01:42:23] Art Bell:  
 Really?
@@ -1395,13 +1395,13 @@ Yeah. Revealing a hidden back room that is basically a shrine to this woman. The
 What do you mean you can't?
 
 [01:42:47] Caller 6 (Melissa):  
-It's very cold to begin with. When she, which it was December, so it could have been, except that this is California. But anyway, the room was amazingly cold. I put one foot in to get closer to the picture of the woman, and I feel like I'm trapped in molasses.
+It's very cold to begin with. When she- which, it was December, so it could have been, except that this is California. But anyway, the room was amazingly cold. I put one foot in to get closer to the picture of the woman, and I feel like I'm trapped in molasses.
 
 [01:43:03] Art Bell:  
 Good lord!
 
 [01:43:04] Caller 6 (Melissa):  
-And I'm like, I can't move. And the woman goes, "You know what? That happens. I understand." So I literally back out of the room. I can't. I can't even. I'm not even in control of myself enough to turn around and move. I can only back my foot out of the room to get back into the library again because I can't go in that room. I have never had an experience like that. I couldn't explain it.
+And I'm like, "I can't move." And the woman goes, "You know what? That happens. I understand." So I literally back out of the room. I can't. I can't even. I'm not even in control of myself enough to turn around and move. I can only back my foot out of the room to get back into the library again because I can't go in that room. I have never had an experience like that. I couldn't explain it.
 
 [01:43:29] Art Bell:  
 Before you. Before this occurred to you, had you ever had an experience like this?
