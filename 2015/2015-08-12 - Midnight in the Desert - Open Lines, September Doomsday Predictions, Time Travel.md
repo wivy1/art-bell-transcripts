@@ -346,7 +346,7 @@ Another UFO has been spotted hovering over the International Space Station. Foot
 Another dream of the great Nikola Tesla might become reality. Experts from the University of Washington have managed to recharge batteries wirelessly, thanks to implementation of a special router. The system, which researchers have called PoWiFi, manages to recharge batteries at a distance of 8.5 meters, gathering its energy from the Wi-Fi and charging devices in a continuous manner. Experts state that even though the trials have been quite successful, it is still too early to see a widespread use of the technology anytime soon. The device manages to recharge small batteries, so it probably wouldn't do much for your iPhone. But they'll soon perfect this technology in the near future. All week we've been telling you about the Perseid showers that are coming up, and tonight's the night. If the weather's good tonight, and that's a large portion of the United States this evening, expect one shooting star a minute. Be sure to look up early this morning, about 3 a.m. The sky show is pieces of comet Swift-Tuttle hitting Earth's atmosphere at more than 133 miles an hour and burning up. The best way to catch this show is to lie down and look up. No telescopes needed. Enjoy the show. For Dark Matter News. I'm Leo Ashcraft.
 
 [00:27:41] Art Bell:  
-You guys should see my Skype. It's a kind of humorous, actually. If you've never done really multiple, multiple Skypes, you should see. My God, I should take a picture. It looks like 500 Skypes doing a happy dance with the phone. You know, up and down, up and down, up and down. A little while ago, it was so bad it gave up. It just went. This program has stopped working. Ah, anyway, back to my caller, and you've had time to collect your thoughts, think about it, and now you can say it. Go ahead.
+You guys should see my Skype. It's a kind of humorous, actually. If you've never done really multiple, multiple Skypes, you should see. My God, I should take a picture. It looks like 500 Skypes doing a happy dance with the phone. You know, up and down, up and down, up and down. A little while ago, it was so bad it gave up. It just went, "This program has stopped working." Ah, anyway, back to my caller, and you've had time to collect your thoughts, think about it, and now you can say it. Go ahead.
 
 [00:28:14] Caller 4 (John):  
 Hey, well, like you said, like the animal in the wilderness, it's you know, they can kind of tell the storm's coming or the volcano's going to erupt. They just kind of know it's. I'm, you know, just been kind of having a feeling that something's going to happen, something big, something's changing. Can't quite put my finger on it, but
@@ -640,7 +640,7 @@ I see. All right. Well,
 And actually, you know what? And you've been talking about time travelers. Well, I kind of have a time machine in my backyard.
 
 [00:41:12] Art Bell:  
-See, that's not a line you toss out like that. Hey, I kind of got a time machine in my backyard.
+See, that's not a line you toss out like that. "Hey, I kind of got a time machine in my backyard."
 
 [00:41:17] Caller 6 (Peter):  
 All right, I can't time travel, but I can look back through time. I've got a 10-inch telescope.
