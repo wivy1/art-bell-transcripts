@@ -110,7 +110,7 @@ Did it make any kind of sound?
 No sound, no nothing. It-
 
 [00:09:44] Linda Moulton Howe (recording):  
-How think this was?
+How big do you think this was?
 
 [00:09:46] Sergio Arellano (recording):  
 Well, based on what we all decided that it was about the average size of one of our barracks. Our barracks were five stories high and maybe about a couple of hundred feet long.
