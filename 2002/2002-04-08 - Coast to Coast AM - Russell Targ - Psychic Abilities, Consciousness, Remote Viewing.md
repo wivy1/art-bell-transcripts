@@ -1651,8 +1651,11 @@ Otherwise, prayer. First time caller line, you're on the air with Dr. Targ.
 [02:42:21] Caller 15 (Bud):  
 Hello. You talking to me?
 
-[02:42:23] Art Bell:  
-East of the Rockies, call toll-free 1-800-825-5033. No, I just had to... hold it, hold it. We're not allowed to give out last names on the air, so I had to-
+[02:42:23] Art Bell (recording):  
+East of the Rockies, call toll-free 1-800-825-5033.
+
+[02:42:29] Art Bell:  
+No, I just had to... hold it, hold it. We're not allowed to give out last names on the air, so I had to-
 
 [02:42:34] Caller 15 (Bud):  
 Oh, I'm sorry.
