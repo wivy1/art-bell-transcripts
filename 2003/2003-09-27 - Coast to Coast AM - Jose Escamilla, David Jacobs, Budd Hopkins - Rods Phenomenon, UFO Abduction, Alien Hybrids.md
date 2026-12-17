@@ -584,7 +584,7 @@ Oh, I've had many abductions that occur in New York City. That's where I happen 
 Yes, but this came right out of a skyscraper or something. I mean, this person literally came out of a skyscraper.
 
 [01:11:08] Budd Hopkins:  
-Oh yeah. Well, I've had of course the the the abduction case that was so important was the one that I wrote about a witness where the woman floated out of a twelve story window.
+Oh yeah. Well, I've had of course the the the abduction case that was so important was the one that I wrote about in *Witnessed*, where the woman floated out of a twelve story window.
 
 [01:11:20] Art Bell:  
 That's right,
