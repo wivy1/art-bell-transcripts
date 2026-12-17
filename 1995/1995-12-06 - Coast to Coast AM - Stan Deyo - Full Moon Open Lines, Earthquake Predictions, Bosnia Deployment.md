@@ -1086,110 +1086,83 @@ Not going to happen.
 [01:35:11] Art Bell:  
 No, it's not. We're walking into an entirely different situation in Bosnia. No, it's not at all. It's going to be cold. Entirely, it's going to be cold. There's dense cover. It's mountainous. It's going to be cold. And it's not going to be good duty. Cover. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are six million mines buried in the ground. No, it's not. It's not going to be good at all. Wildcard line, you're on the air. Hi.
 
-[01:35:59] Caller 21 (Charlie):  
+[01:35:59] Caller 21 (Charlie Liberal):  
 Hey, this is Charlie, liberal in California.
 
 [01:36:01] Art Bell:  
 Of course.
 
-[01:36:02] Caller 21 (Charlie):  
-First of all, that two points. Quick thing, laugh. Let me say. Let me say. First of all, that. Oh, Newt's really getting it, isn't he? Yes. This is what the. This is what the extremists deserve. They deserve what's happening to Newt Gingrich. They're the ones that put him there, and this is what's happening to him.
+[01:36:02] Caller 21 (Charlie Liberal):  
+First of all, that two points. Quick thing, laugh. Let me say. Let me say. First of all, that. Oh, Newt's really getting it, isn't he? Yes. This is what the extremists deserve. They deserve what's happening to Newt Gingrich. They're the ones that put him there, and this is what's happening to him.
 
 [01:36:21] Art Bell:  
 Did you think Jim Wright deserved everything that occurred to him?
 
-[01:36:24] Caller 21 (Charlie):  
+[01:36:24] Caller 21 (Charlie Liberal):  
 Well, the thing about Newt Jim Wright is that he wasn't an extremist. He was a moderate Democrat.
 
 [01:36:29] Art Bell:  
 Well,
 
-[01:36:30] Caller 21 (Charlie):  
+[01:36:30] Caller 21 (Charlie Liberal):  
 You have.
 
 [01:36:31] Art Bell:  
 Yeah, and
 
-[01:36:31] Caller 21 (Charlie):  
+[01:36:31] Caller 21 (Charlie Liberal):  
 The Republicans.
 
 [01:36:32] Art Bell:  
 Yeah, Charlie, but that's like saying one person's patriot is another person's terrorist. Come on.
 
-[01:36:36] Caller 21 (Charlie):  
-I don't care. I don't care. You know what? I I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
+[01:36:36] Caller 21 (Charlie Liberal):  
+I don't care. I don't care. You know what? I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
 
 [01:36:53] Art Bell:  
 In other words, you would feel a real loss if they should actually get Gingrich.
 
-[01:36:57] Caller 21 (Charlie):  
+[01:36:57] Caller 21 (Charlie Liberal):  
 Exactly. You know what's going to happen in 1996?
 
 [01:37:01] Art Bell:  
-What
+What?
 
-[01:37:01] Caller 21 (Charlie):  
+[01:37:01] Caller 21 (Charlie Liberal):  
 The Republicans will be framed as being extremists. That's what the Democrats are doing right now.
 
 [01:37:06] Art Bell:  
 Keyword is framed. You're you may be exactly right. I mean, the president is in the process of doing that, Charlie, and with some degree of success. As far as I
 
-[01:37:17] Caller 21 (Charlie):  
-Want. And why do you think he's having this success? I think I think because every single political attack sometimes has a tinge of truth to it.
+[01:37:17] Caller 21 (Charlie Liberal):  
+Want. And why do you think he's having this success? I think because every single political attack sometimes has a tinge of truth to it.
 
 [01:37:27] Art Bell:  
-Well,
+Well, certainly. Look, Charles. Look, Charles. He just vetoed the budget. I think the president is having success because the American people say they want a balanced budget. They say they want to pay down the debt, but when it really comes down to it, they really don't. And Clinton serves up that kind of. No. Oh yes.
 
-[01:37:28] Art Bell:  
-Certainly. Look, Charles.
+[01:37:45] Caller 21 (Charlie Liberal):  
+Well, I think it's because the American people understand that they want a balanced budget, but they care about their environment. They care about the elderly people. Whereas the Republicans obviously don't. That's the difference.
 
-[01:37:29] Art Bell:  
-Look, Charles. He just vetoed the budget. I think the president is having success because the American people say they want a balanced budget. They say they want to pay down the debt, but when it really comes down to it, they really don't. And Clinton serves up that kind of. No. Oh yes.
-
-[01:37:45] Caller 21 (Charlie):  
-Well,
-
-[01:37:46] Caller 21 (Charlie):  
-I think it's because the American the American people understand that they want a balanced budget, but they care about their environment. They care about the elderly people. Whereas the Republicans obviously don't. The difference.
-
-[01:37:57] Caller 21 (Charlie):  
-Let me say. Let me say. Lastly, on the quickening thing,
-
-[01:38:01] Caller 21 (Charlie):  
-You know something? I had one of my friend. One of my friends was listening to your show, and he became. He he was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they that they cannot stop. Is that correct? Am I saying that?
+[01:37:57] Caller 21 (Charlie Liberal):  
+Let me say. Let me say. Lastly, on the quickening thing, you know something? I had one of my friend. One of my friends was listening to your show, and he became. He was very upset with what you had to say about the quickening. He seems to he tends to think that you believe that the that. Correct me if I'm wrong, but you believe that the world or the United States is headed towards some irresistible, perilous doom that they cannot stop. Is that correct? Am I saying that?
 
 [01:38:31] Art Bell:  
-I think there is going to be a change. Do not translate that mean to mean I think it's going to be the end of the world. I haven't said that.
+I think there is going to be a change. Do not translate that to mean I think it's going to be the end of the world. I haven't said that.
 
-[01:38:39] Caller 21 (Charlie):  
-So you think it's going? You think
-
-[01:38:40] Caller 21 (Charlie):  
-It's going to be some calamity?
+[01:38:39] Caller 21 (Charlie Liberal):  
+So you think it's going? You think it's going to be some calamity?
 
 [01:38:40] Art Bell:  
-Yeah, there's going to be a big change. There's a
+Yeah, there's going to be a big change. There's a coming calamity I believe that we cannot avoid. I believe that.
 
-[01:38:43] Caller 21 (Charlie):  
-Coming calamity.
-
-[01:38:44] Art Bell:  
-I believe that we cannot
-
-[01:38:45] Caller 21 (Charlie):  
-Avoid.
-
-[01:38:45] Art Bell:  
-I believe that.
-
-[01:38:46] Caller 21 (Charlie):  
+[01:38:46] Caller 21 (Charlie Liberal):  
 See, that's where I.
 
 [01:38:47] Art Bell:  
 Yes, yes. To answer your question, I believe that.
 
-[01:38:50] Caller 21 (Charlie):  
-I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other. stuff, you know. You look at, there's going to be three million people in prison in in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think I think you're a doomsayer.
+[01:38:50] Caller 21 (Charlie Liberal):  
+I think. I, look, we're going into the next century. You're absolutely. You know something? You have some good points. You're absolutely correct. We face problems that are unparalleled, or any other stuff, you know. You look at, there's going to be three million people in prison in the next 20 years, and certainly there's untold social problems in this country. But I don't know. I don't necessarily think that that that means that we're headed towards some calamity that we cannot be avoided. It's there, but it can be avoided. All right. So I think you're a doomsayer.
 
 [01:39:18] Art Bell:  
 Okay. Thank you. So be it. I'm not saying it's the end of the world. I think that we're headed towards something. Yes, I do. I don't deny that. How could you? I mean, why did you even really have to ask the question? Doom? I don't think it's doom. To me, that means the end of the world. A change? Oh yes. Yes, indeed, and I believe that we are accelerating toward it. I do believe that. Wildcard line, you're on the air. Hi.
