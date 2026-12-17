@@ -27,7 +27,7 @@ Well, Billy, let's see. I'm a native New Hampshireite, and born up in Littleton,
 Boy, it has been that, has it?
 
 [00:02:58] Wayne Green:  
-Yeah, of my interest in amateur radio, I joined the Navy for World War II. You've read about that in history books,
+Yeah. Because of my interest in amateur radio, I joined the Navy for World War II. You've read about that in history books,
 
 [00:03:07] Art Bell:  
 Sure.
@@ -204,7 +204,7 @@ Oh, it's a blast!
 Sure.
 
 [00:13:56] Art Bell:  
-It's a blast. I mean, I can talk to people in Moscow or Communist China, and have, and as I said, 50 countries one weekend. You know, who cares what the sunspot cycle is doing? Doesn't make any difference. So, you know me, I'm an avid ham, and I just recently, by the way, got on 160 meters for the first time in my ham life, and I'm having a blast with that too. But boy, Wayne, I see new technology coming along and replacing ham radio.
+It's a blast. I mean, I can talk to people in Moscow or Communist China, and have, and as I said, 50 countries one weekend. You know, who cares what the sunspot cycle is doing? It doesn't make any difference. So, you know me, I'm an avid ham, and I just recently, by the way, got on 160 meters for the first time in my ham life, and I'm having a blast with that too. But boy, Wayne, I see new technology coming along and replacing ham radio.
 
 [00:14:25] Wayne Green:  
 Oh, I do in every facet. You know, the time was that if you needed emergency communications, amateur radio is about the only thing available. Now we have cellular telephones, and they seldom fail.
@@ -555,7 +555,7 @@ No, I have not.
 Well, it is amazing. It takes kids from 4 years old on through 20, and they have no classrooms. They have no classes. They have no curriculum.
 
 [00:34:26] Wayne Green:  
-The kids come in when they want, go when they want, and it is their responsibility for their education. The school makes anything available that they need, and if the group get together and say we want to learn mathematics, they set it up and have a class of mathematics every day for them. And they found that they could teach 8 years of mathematics in 20 hours because the kids are so anxious to learn.
+The kids come in when they want, go when they want, and it is their responsibility for their education. The school makes anything available that they need, and if the group get together and say we want to learn mathematics, they set it up and have a class in mathematics every day for them. And they found that they could teach 8 years of mathematics in 20 hours because the kids are so anxious to learn.
 
 [00:34:59] Art Bell:  
 Well, that's either a miracle or an indictment of the present system, and I suppose both.
@@ -1609,7 +1609,7 @@ Hi. Yeah, east of Chicago here.
 Yes, sir.
 
 [01:44:45] Caller 3:  
-Yeah, hey guys, I'm not bored at all tonight. Of course, I've been a ham for 40 years.
+Yeah, hey guys, listen, I'm not bored at all tonight. Of course, I've been a ham for 40 years.
 
 The question I have for your guest there is just about the FCC. Are they ever going to start policing and enforcing their own rules?
 
@@ -1953,7 +1953,7 @@ So, you know, through the years you find out all kinds of things like that. I'm 
 I love going on DXpeditions.
 
 [02:01:56] Art Bell:  
-He's right. Thank you, caller. He's right about the geography. That helps the- I mean, you sit and you talk to somebody on some island, and you've got to know where the hell they are. So you get out the globe or the atlas, and you begin looking, and you find out where they are.
+He's right. Thank you, caller. He's right about the geography. That has helped me. I mean, you sit and you talk to somebody on some island, and you've got to know where the hell they are. So you get out the globe or the atlas, and you begin looking, and you find out where they are.
 
 [02:02:10] Wayne Green:  
 You ask a ham where Spratly Island is, and he'll tell you.
@@ -1968,7 +1968,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. 
 That's what it is. Good morning, everybody. Wayne Green is my guest. Always fascinating. Nearly any topic, technical or otherwise, he'll take it on. So, if you have questions, get on the phone. Back all the way to New Hampshire, where morning is closing in quickly, and Wayne Green, Wayne a fax here. This is Ron from Nashville, Tennessee. Tonight on the local news, they reported that we had 50 to 100 mile per hour winds during thunderstorms earlier this morning. They reported these winds were caused by two factors: one, the thunderstorm clouds collapsing on themselves downward, and two, the jet stream very near the ground. And I've had some people in the past predicting the jet stream literally coming down on deck. And there have been quite a number of reports, not just this one, but on the west coast as well, getting extraordinary winds, you hear the weather guy say the jet stream literally just about came down to the ground. Now the jet stream is - I don't know a whole lot about it, Wayne, but I know it's supposed to be up there, not on the ground.
 
 [02:04:44] Wayne Green:  
-Yeah, this is exactly what Dr. Hamaker was predicting in his 1982 book. He predicted this was going to be happening and explained why. So, any rate, so it's happening just on schedule.
+Yeah, this is exactly what Dr. Hamaker was predicting in his 1982 book. He predicted this was going to be happening and explained why. So at any rate, so it's happening just on schedule.
 
 [02:05:00] Art Bell:  
 Great.
@@ -3350,7 +3350,7 @@ Just fine. I had a question for Mister Green about putting out a newsletter.
 All right.
 
 [03:05:37] Caller 27 (Tony):  
-And speaking of dollars, I'm an expert in the field of electrical sign repair, and I was thinking about putting something out for that effect and generating some revenue. Is it reasonable to ask for a moderate price on these newsletters, or do you have to get advertisers first?
+And speaking of dollars, I'm an expert in the field of electrical sign repair, and I was thinking about putting something out to that effect and generating some revenue. Is it reasonable to ask for a moderate price on these newsletters, or do you have to get advertisers first?
 
 [03:05:55] Wayne Green:  
 You want to get the subscribers first, and yes, it depends on how much it's worth to your readers. Now, if you can make it so that it pays for itself many times over, it hardly makes any difference what you charge.
@@ -3446,7 +3446,7 @@ What you want to do is read Galilean magazine. They cover that kind of thing ver
 I am fascinated by the whole subject of time, Wayne, and it's very elusive. I've thought many times: time, really, is man's invention.
 
 [03:08:18] Wayne Green:  
-Well, it is difficult for it because we're so immersed in it that we believe in it.
+Well, it is difficult for us because we're so immersed in it that we believe in it.
 
 [03:08:24] Caller 28:  
 Yes.
