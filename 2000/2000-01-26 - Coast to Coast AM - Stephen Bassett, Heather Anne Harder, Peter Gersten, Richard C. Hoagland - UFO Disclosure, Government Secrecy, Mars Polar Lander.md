@@ -16,7 +16,7 @@ But I wouldn't take money on that, John. Meanwhile, in the rest of the country, 
 [00:04:08] Art Bell:  
 A debate. Boring. The GOP candidates have been facing off in a number of debates, and I guess McCain is being accused of wibbling and wobbling on the abortion issue. They asked him some question about his own daughter. Has anybody out there noticed that the presidential? the primaries and then the campaigns themselves have settled into an absolute usual bet. I mean, you know the things they're going to talk about, like campaign finance reform, that they're not going to do a damn thing about nothing, and so forth and so on. I mean they are just too predictable to me to be interesting. And if it turns out to be Gore and Bush, I'm sure there's a great deal of difference in what they say they would do and not much at all in what they would actually in the way they would actually govern. Not much difference at all.
 
-Lawyers for smokers are planning lawsuits against get this states seeking a share of the two hundred and six billion dollars settlement against the tobacco industry. Remember the states sued the tobacco companies and won, right? Got the big settlement bucks. Vermont, let's see, filed this week. Pennsylvania, Vermont, West Virginia, North Carolina, South Carolina, Tennessee, Georgia, and Rhode Island. All those states are being sued by smokers, the very people that the states won ostensibly on behalf of. So the smokers are trying to get some of their money.
+Lawyers for smokers are planning lawsuits against get this states seeking a share of the $206 billion settlement against the tobacco industry. Remember the states sued the tobacco companies and won, right? Got the big settlement bucks. Vermont, let's see, filed this week. Pennsylvania, Vermont, West Virginia, North Carolina, South Carolina, Tennessee, Georgia, and Rhode Island. All those states are being sued by smokers, the very people that the states won ostensibly on behalf of. So the smokers are trying to get some of their money.
 
 Ah, gee. The polar lander, the Mars Polar Lander, is out there talking. Maybe. As scientists at NASA have said, that they have received when they looked at the data, not a signal they could actually hear, but buried somewhere in the data, they think they heard. Hello Earth. Hello Earth. Or you know whatever, whatever it says. Lander calling Earth. Probe calling Earth. Hello Earth.
 
@@ -174,10 +174,10 @@ If we can activate just your audience to get others involved, and we cause that 
 Are you going to get into any of the debates?
 
 [00:23:55] Heather Anne Harder:  
-Well, again, that's up to the American people. If I can raise the five thousand dollars in twenty states. I have to be invited into the debates because it's part of the rules. The stronger my base through popular support through the contributions as required by FEC.
+Well, again, that's up to the American people. If I can raise the $5,000 in twenty states. I have to be invited into the debates because it's part of the rules. The stronger my base through popular support through the contributions as required by FEC.
 
 [00:24:11] Art Bell:  
-Excuse me. Do you mean five thousand dollars in each state or or five thousand dollars in each twenty states?
+Excuse me. Do you mean $5,000 in each state or or $5,000 in each twenty states?
 
 [00:24:16] Heather Anne Harder:  
 In each of twenty.
@@ -186,25 +186,37 @@ In each of twenty.
 All right. I see.
 
 [00:24:19] Heather Anne Harder:  
-It's a threshold of a hundred thousand dollars that FEC recognizes as a credible candidate benchmark. Money. Money. And interestingly, George W. has not met that benchmark yet.
+It's a threshold of $100,000 that FEC recognizes as a credible candidate benchmark.
+
+[00:24:27] Art Bell:  
+Money.
+
+[00:24:28] Heather Anne Harder:  
+Money. And interestingly, George W. has not met that benchmark yet.
 
 [00:24:33] Art Bell:  
 No, really.
 
 [00:24:33] Heather Anne Harder:  
-It allows you to. Yeah, because his money's coming in from and not McGrathridge broad base support, but from a very intentional and finite population.
+It allows you to. Yeah, because his money's coming in from and not from a grassroots broad-based support, but from a very intentional and finite population.
 
 [00:24:44] Art Bell:  
-Well, I'm sure. I'm sure you don't doubt for one second he will come up with money if he has to send it himself. Steve, I hear you drawing breath like you want to say.
+Well, I'm sure. I'm sure you don't doubt for one second he will come up with money if he has to send it himself. Steve, I hear you drawing breath like you want to say something.
 
 [00:24:53] Stephen Bassett:  
-Yeah, I want to add, I think an important comment. One of the things that's been lost in the television electioneering that we've become used to in the last 20 years is that elections in America aren't just about winning. They're really about ideas and about debate and talking to each other and talking to candidates and getting things out there. I can tell you that a great deal of the things we enjoy in this country were came to us because of ideas, concepts, and struggles of candidates that did not win elections. The media has made it so much about winning that we've lost sight of that. The money Heather is talking about, Doctor Harder is talking about one hundred thousand.
+Yeah, I want to add, I think an important comment. One of the things that's been lost in the television electioneering that we've become used to in the last 20 years is that elections in America aren't just about winning. They're really about ideas and about debate and talking to each other and talking to candidates and getting things out there. I can tell you that a great deal of the things we enjoy in this country were came to us because of ideas, concepts, and struggles of candidates that did not win elections. The media has made it so much about winning that we've lost sight of that. The money Heather is talking about, Doctor Harder is talking about $100,000.
 
 [00:25:34] Unknown Speaker 2:  
 Nothing.
 
 [00:25:34] Stephen Bassett:  
-I invite your your your your readers to consider this. Whoever I have listeners. I mean listeners. I mean listeners are whoever they're thinking of voting for. That's fine. They may have a candidate already in mind, but by supporting someone like Doctor Harder, they are one supporting the idea of women running for the presidency, which is very important. And two, she has some issues that she's addressed that simply are not in play on any of the other candidates. And by getting her on a stage, by helping her to get exposure and debate, those issues suddenly are thrust into the mainstream, and the other candidates are forced to deal with them. And that is as valuable outcome of an election in terms of winning and losing.
+I invite your readers to consider this. Whoever
+
+[00:25:38] Art Bell:  
+I have listeners, Steve.
+
+[00:25:39] Stephen Bassett:  
+I mean listeners. I mean listeners, sorry. Whoever they're thinking of voting for. That's fine. They may have a candidate already in mind, but by supporting someone like Doctor Harder, they are one supporting the idea of women running for the presidency, which is very important. And two, she has some issues that she's addressed that simply are not in play on any of the other candidates. And by getting her on a stage, by helping her to get exposure and debate, those issues suddenly are thrust into the mainstream, and the other candidates are forced to deal with them. And that is as valuable as the outcome of an election in terms of winning and losing.
 
 [00:26:18] Art Bell:  
 Right now, I have great disappointment, Doctor Harder, in the fact that, for example, Al Gore, who was an environmentalist, seems to have lost his memory as the campaign proceeds. You don't hear anything about the environment from him, really. What we are hearing is some crazy argument about McCain's daughter and whether or not he'd let her have an abortion. That-that's where the news is. I mean, that's what everybody's getting fed. That's it, Doctor.
@@ -286,7 +298,7 @@ And when he got into the office, we never heard the topic come from his lips aga
 Yeah, that sit down that I was talking about a little while ago. Hold on, everybody, stay right where you are. We'll take a break here at the top of the hour, and then we'll continue with Dr. Heather Ann Harder, who is a Democrat, running for the presidency. Very, very interesting woman. I've interviewed her before. And those eyes can read license plates and the part in your hair. That's another issue. Privacy. privacy. Also Stephen Bassett, America's only UFO lobbyist. I'm Art Bell, and this is
 
 [00:34:30] Ross Mitchell:  
-Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:35:07] Art Bell:  
 Ah, secrets. That's what we're talking about right now. My guest is my guests actually are Stephen Bassett, who is a lobbyist in Washington D.C. lobbyist, but a lobbyist trying to get disclosure with regard to the possibility of extraterrestrial life or whatever is going on out there. And we have with us from New Hampshire a presidential candidate, Dr. Heather Anne Harder, who's been on the program previously. In a moment, we'll get back to both of them, and we'll keep talking about secrets. It is really an honor to have Dr. Heather Anne Harder, who's in New Hampshire, campaigning away, climbing a pretty big mountain, I must say, trying to get some attention and get into the debates and really get into the primaries. But she she is indeed a candidate for the presidency on the Democrat side.
@@ -434,7 +446,7 @@ You take care, and we'll be back with Stephen Bassett and Richard C. Hoagland an
 You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP. When the wind blows.
 
 [00:53:02] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, one eight eight hundred eight two five five zero three three. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:53:41] Art Bell:  
 When the wind blows, and the wind did blow today here in the desert. Good morning, everybody. I'm Art Bell, and coming up in a moment, we will continue with Stephen Bassett, who is our nation's only ufologist lobbyist. Maybe that sounds better. Ufology lobbyist. in a moment will be joined by the esteemed Richard C. Hoagland, founder of the Enterprise Mission, author of the Monuments of Mars. Oh, we've got some news about that too, and numerous videos addressing a range of space and science-related topics. He of course received the Angstrom Medal for his excellence in science in 1993, and he is beloved. All the halls of NASA, as you well know, and I always add somehow.
@@ -596,7 +608,7 @@ So it arose out of that. Brad Sparks and Todd Zekel, but listening Richard and a
 I agree with you, Peter, completely. Listen, we're at the top of the hour. Everybody, hold on. We'll be right back with more of this. Maybe there's still time to get some of you out there with the right new
 
 [01:12:19] Ross Mitchell:  
-Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:12:54] Art Bell:  
 That's who we are. Good morning. I have with me a whole array of people. It's Disclosure Two Thousand. Richard C. Hoagland is here. Stephen Bassett is here. Mr. Gersten is here, and we're just going to tell you about all kinds of things. Peter Gersten, as we go throughout the night, we're going to be touching on all kinds of things that relate to disclosure and how we can achieve it. And I've got a pretty encouraging fax here, which I'll read you in a moment.
@@ -788,16 +800,13 @@ So we actually made that point. You see, that was the the second unprecedented e
 Yeah, but Stephen, imagine this. I mean, even if the president had said, " Look, there are things that I'm afraid even I don't know about this subject. The whole thing would have come unzipped. He would have weakened it.
 
 [01:29:19] Stephen Bassett:  
-No, but yeah, whatever would have happened would have damaged his wife's campaign. In other words, he was in an impossible position. He's decided to take a path. That means the next president is going to be the discussion. I got
+No, but yeah, whatever would have happened would have damaged his wife's campaign. In other words, he was in an impossible position. He's decided to take a path. That means the next president is going to be the discussion.
 
 [01:29:29] Art Bell:  
-It. All right, hold on, everybody. We will be right back.
+I got it. All right, hold on, everybody. We will be right back.
 
 [01:29:40] Unknown Speaker 1:  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
-
-[01:29:48] Unknown Speaker 4:  
-Where will I be without my woman?
 
 [01:30:46] Ross Mitchell:  
 Callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
@@ -847,7 +856,7 @@ Okay. I would like to broaden the definition of disclosure because I think I can
 That sounds good. And
 
 [01:35:34] Richard C. Hoagland:  
-I'm speaking specifically to a major 120 million dollar film, which is destined to come out March 10th of this year, with a press preview in Hollywood on February 25th, which is called Mission to Mars.
+I'm speaking specifically to a major $120 million film, which is destined to come out March 10th of this year, with a press preview in Hollywood on February 25th, which is called Mission to Mars.
 
 [01:35:48] Art Bell:  
 Oh yes.
@@ -867,7 +876,7 @@ Well, I don't know. I mean, if you could ask a question, which you can, because 
 [01:36:19] Richard C. Hoagland:  
 Well, it's the same question that I'm going to have a major correspondent for a major newspaper, who is going to be at the press conference on the 25th, ask. Because although we are trying to arrange to be there and ask it ourselves, we may not succeed. But we this evening successfully planted the question with this major reporter who intends to ask in front of the entire press corps who are covering the premiere of the film on February 25th. So we'll have see how this plays out, and as the next few minutes evolve, you'll see what the obvious question is. All right.
 
-The point of fact here is that this film, which is being directed by Bruce, I'm sorry, Brian De Palma, is a major sci-fi flick with 120 million dollars behind it, produced by Disney, you know, put out forward by the by the Disney Corporation, right? Which happens also on ABC, et cetera, et cetera. I know. De Palma has never done a science fiction picture before. This is his first major sci-fi effort.
+The point of fact here is that this film, which is being directed by Bruce, I'm sorry, Brian De Palma, is a major sci-fi flick with $120 million behind it, produced by Disney, you know, put out forward by the by the Disney Corporation, right? Which happens also on ABC, et cetera, et cetera. I know. De Palma has never done a science fiction picture before. This is his first major sci-fi effort.
 
 What is remarkable is the plot of the film. Without giving anything away, I can tell you categorically that it's basically a revisit of the most remarkable parts of Ray Bradbury's Martian Chronicles, the the plotline goes something like: NASA sends mission to Mars.
 
@@ -889,14 +898,14 @@ It disappears too.
 [01:37:55] Richard C. Hoagland:  
 No.
 
-[01:37:56] Unknown Speaker 5:  
+[01:37:56] Unknown Speaker 4:  
 All help.
 
 [01:37:57] Art Bell:  
 So so in other words, something changes.
 
 [01:37:59] Richard C. Hoagland:  
-Something radically changes because the crew on the second mission undergo an extraordinary series of events and occurrences and bizarre things, and apparently a lot of the 120 million is being spent on special effects, the likes of which has never been seen on the screen before.
+Something radically changes because the crew on the second mission undergo an extraordinary series of events and occurrences and bizarre things, and apparently a lot of the $120 million is being spent on special effects, the likes of which has never been seen on the screen before.
 
 [01:38:18] Art Bell:  
 That's what I've been told as well. As matter of fact, the movie will not be available for screening until the very last minute because the special effects are so heavy, and nobody's they say has ever seen anything like it.
@@ -928,7 +937,7 @@ It has been our projection based on a lot of research we have done that I can't 
 Well, that would allow a non, what would be the right word, volatile reaction to the news. That's yeah.
 
 [01:41:19] Richard C. Hoagland:  
-This is what is called in Washington plausible deniability. Now, the major reporter for the major papers is going to ask the key De Palma question in front of the entire press corps at this film, you know, premiere. He is the one who told me that when Armageddon was rolled out, the Disney people had two official NASA spokespersons at the film to answer questions. And of course, they technically had, you know, they weren't, they did not fund the film. They were not involved in the film except, you know, in terms of some advice on how to get to meteors or asteroids and comets and land on them and all that kind of thing. But they were there in in force. He thought it was remarkable that they were there as a person covering film, he is going to be looking and asking questions about how much NASA support behind the scenes De Palma has had for this picture. Remember, we've been fighting an uphill battle for almost twenty years to get NASA to even admit that Cydonia exists, to even get pictures taken with missions that go there. Suddenly, we have a hundred and twenty million dollar motion picture, which is almost more than the real missions cost to go to Mars.
+This is what is called in Washington plausible deniability. Now, the major reporter for the major papers is going to ask the key De Palma question in front of the entire press corps at this film, you know, premiere. He is the one who told me that when Armageddon was rolled out, the Disney people had two official NASA spokespersons at the film to answer questions. And of course, they technically had, you know, they weren't, they did not fund the film. They were not involved in the film except, you know, in terms of some advice on how to get to meteors or asteroids and comets and land on them and all that kind of thing. But they were there in in force. He thought it was remarkable that they were there as a person covering film, he is going to be looking and asking questions about how much NASA support behind the scenes De Palma has had for this picture. Remember, we've been fighting an uphill battle for almost twenty years to get NASA to even admit that Cydonia exists, to even get pictures taken with missions that go there. Suddenly, we have a $120 million motion picture, which is almost more than the real missions cost to go to Mars.
 
 [01:42:24] Art Bell:  
 That's true.
@@ -945,14 +954,14 @@ Well, they certainly know where the coast to coast audience interest is.
 [01:42:37] Art Bell:  
 Well, no, even the larger audience, Richard. I mean, what do you expect? Are they going to land on some red barren rock strewn nowhere, or are they going to land where something extraordinary might occur? If you're making a movie,
 
-[01:42:49] Unknown Speaker 6:  
+[01:42:49] Unknown Speaker 5:  
 Well,
 
 [01:42:49] Art Bell:  
 Not a hard answer.
 
 [01:42:50] Richard C. Hoagland:  
-Given the De Palma connection with us and with Enterprise, right, and with the physics and with the experiments that De Palma conducted for years that are mind-boggling in terms of actually proving in the lab that this remarkable physics is real, all these extraordinary special effects you're going to see on the widescreen are going to be hyper-dimensional effects. I mean, this is this is the 120 million dollar infomercial for Enterprise.
+Given the De Palma connection with us and with Enterprise, right, and with the physics and with the experiments that De Palma conducted for years that are mind-boggling in terms of actually proving in the lab that this remarkable physics is real, all these extraordinary special effects you're going to see on the widescreen are going to be hyper-dimensional effects. I mean, this is this is the $120 million infomercial for Enterprise.
 
 [01:43:14] Art Bell:  
 All right, I've got you.
@@ -1029,7 +1038,7 @@ I'll keep you informed about February seventh.
 Please do.
 
 [01:48:50] Ross Mitchell:  
-I want to take a ride, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:49:33] Art Bell:  
 Ah, yes, it is. Well, you know, I think the best idea of the whole night, and I really mean this, is the questions, the injection into the campaign of questions from you out there. You can do it. All of you can do it. When you see a candidate appearing on Larry King or any other show, when you see a candidate in some sort of forum, you know where they answer questions, town hall meetings, that kind of thing. Well, go to my website, download the questions, assert yourself, call in, and remember what I said. By the way, when you get the call screener, be sure to tell them something like you want to ask about campaign finance reform. That'll zip right through. Then when you get on the air, ask them the real question. I mean, Howard sends his army forward with silly things, phone people up with. This is not so silly, and maybe we'll get a few serious responses. So, yes, I think it's a wonderful idea. Download the questions, come up with one of your own, but get it to one of the candidates, one way or the other, and let them know you're serious. We've still got Richard C. Hoagland, who's got a bomb he's going to drop, and Stephen Bassett. We'll have Bassett for just a few more moments, so we'll get to him first, and then Richard's bomb.
@@ -1045,7 +1054,7 @@ You've got a bomb. We'll put the bomb on hold, and Stephen, go ahead.
 [01:52:08] Stephen Bassett:  
 Okay, let me clear out at Ground Zero here. A number of things. First of all, I've been informed by Robert Bledman and Larry Bryant that the Secretary of State of the State of Missouri is just about to sign off on the language for the state ballot initiative, a UFO state ballot initiative there, which, as most of your listeners know, calls for congressional hearings through state election. As a result, then it formally begins. It's really underway. As of tonight, a temporary site for the state ballot initiative went up at the Paradigm Clock website. So someone can jump from your clock, go to the main page, and you'll see a button for the U.S. UFO State Ballot Initiative. That site is going to be beefed up over the next couple of weeks with lots of contact information and so forth. And eventually, we'll have a resting place at a high impact site. For now, the leader of the of that effort in Missouri is Bruce Widman, W-I-D-M-A-N, and he can. For those who want to get out and get those signatures, and they don't need that many, give him a call, and he'd love to have your assistance. And that number is one eight four eight nine four UFO. One eight hundred four eight nine four UFO. Okay. So the state ballot now, and there's obviously a number of people running for Congress in Missouri. That obviously opens up the door for a lot of interesting questions there.
 
-The the other thing I want to mention is that is continuing to develop. It intends to make this question issue one of its major issues this year. It has received about seventeen hundred dollars in contributions, and some people have said, " Well, told me that's not too much. Are you worried?" And I'm not. And the reason
+The the other thing I want to mention is that is continuing to develop. It intends to make this question issue one of its major issues this year. It has received about $1,700 in contributions, and some people have said, " Well, told me that's not too much. Are you worried?" And I'm not. And the reason
 
 [01:53:54] Art Bell:  
 Are you hungry?
@@ -1057,7 +1066,7 @@ No, no, no, no, no. At least of my problems. Believe me, for this, but you know,
 Yes.
 
 [01:54:12] Stephen Bassett:  
-A lot of them would say, " Well, we get some water." The correct answer to that question is, when the barn's on fire, the first thing you get is a bucket. The X-PPAC is intended to be a bucket. So far, people have put seventeen hundred dollars in that bucket, and we greatly appreciate that they have done that. X-PPAC needs about a hundred thousand dollars to really do some serious paradigm busting. If the public wants that to happen, then they'll fill that bucket up, and that's really what it's all about. But X-PPAC is going to have projects going on. It's going to be involved in the USBI. It's going to be certainly pressing this campaign issue and getting the the questions out there and in front of these candidates, and I think this is going to be a very very interesting year.
+A lot of them would say, " Well, we get some water." The correct answer to that question is, when the barn's on fire, the first thing you get is a bucket. The X-PPAC is intended to be a bucket. So far, people have put $1,700 in that bucket, and we greatly appreciate that they have done that. X-PPAC needs about $100,000 to really do some serious paradigm busting. If the public wants that to happen, then they'll fill that bucket up, and that's really what it's all about. But X-PPAC is going to have projects going on. It's going to be involved in the USBI. It's going to be certainly pressing this campaign issue and getting the the questions out there and in front of these candidates, and I think this is going to be a very very interesting year.
 
 [01:54:53] Art Bell:  
 Yeah, I think that's a fun project. I I will actually watch the debates in hopes of somebody out there doing the you know the right thing.
@@ -1302,10 +1311,10 @@ And it was a very working of the Stanford Dish, according to my sources that do 
 All right, hold on, Richard. We'll be right back.
 
 [02:06:41] Unknown Speaker 1:  
-You're listening to the Twin Cities Talk Station, AM
+You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [02:06:44] Ross Mitchell:  
-Of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:07:54] Art Bell:  
 All right, we're going to finish up what Richard is dropping on us about the Polar Lander, the lost Polar Lander, or is it the found Polar Lander? We don't know yet, I guess.
@@ -1342,7 +1351,7 @@ He's the one that took weeks to process the signals. Now it gets really interest
 Sure.
 
 [02:09:31] Richard C. Hoagland:  
-And find. I mean, he's in charge of a hundred sixty-five million dollar project that disappeared. You would think he would be kind of intrigued that maybe they found something. Let me let me quote you what he says. "Our experience with this sort of thing is that there are a lot of things out there that can cause this type of signal. Basically, they're looking for a needle in a haystack. You can get all sorts of weird stuff. It's very difficult problem, and you can hear things which are not real." Does that sound like someone who really wants to find a spacecraft?
+And find. I mean, he's in charge of a $165 million project that disappeared. You would think he would be kind of intrigued that maybe they found something. Let me let me quote you what he says. "Our experience with this sort of thing is that there are a lot of things out there that can cause this type of signal. Basically, they're looking for a needle in a haystack. You can get all sorts of weird stuff. It's very difficult problem, and you can hear things which are not real." Does that sound like someone who really wants to find a spacecraft?
 
 [02:09:59] Art Bell:  
 That sounds like somebody from SETI.
@@ -1491,7 +1500,7 @@ Yeah, but my point is, why would they allow from a from a budget point of view, 
 Because you're dealing with a secret rogue group. You're not dealing with official policy. I have said from the beginning that this is being done by a handful of people who are in positions to give orders and no one questions, and the left hand does not know what the right hand is doing.
 
 [02:18:08] Art Bell:  
-I know, but they're threatening the goose that lays the golden egg and the 160 million dollar golden egg. If if the funding is cut, they can't play games anymore, can they?
+I know, but they're threatening the goose that lays the golden egg and the $160 million golden egg. If if the funding is cut, they can't play games anymore, can they?
 
 [02:18:17] Richard C. Hoagland:  
 Well, but maybe there that's not their only source of funding, and maybe NASA is been a false front town from their perspective. Maybe they want NASA to die, as we said, you know, on our last appearance. There's a lot of ifs here that we cannot begin to speculate about because we have no data. What we do have data as of this evening is that after two efforts that were detected apparently on December 18th and January 4th, the same guy Ivan Linscott persevered and his team through apparently heard a successful signal on UHF this afternoon.
@@ -1620,7 +1629,7 @@ Absolutely.
 All right, good. We'll do it. Richard C. Hoagland is here. He'll spend the last hour on the phones. So if you have a question, here we are. I'm Art Bell. This is Coast to Coast AM.
 
 [02:25:51] Ross Mitchell:  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at seven seven five seven two Ninety-five to talk with Art on the toll-free international line. Call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:26:27] Art Bell:  
 That's exactly what it is. Good morning, everybody. Richard C. Hoagland is here, and we're about to go to the phones. First, though, the usual required and energetic commercial messages. See, I knew that we would get this kind of fax just real quickly, Richard. It says, " Dear Art, if there is an alien base on Mars, due to the lack of atmosphere, it would certainly be underground. The Mars Lander signal says it's underground. One plus one equals the lander is underground in their base. Thank you, Lonnie.
@@ -2002,15 +2011,16 @@ I got you. Hold it right there, Richard. I'm Art Bell. This is Coast to Coast AM
 [02:44:14] Unknown Speaker 1:  
 You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP.
 
-[02:44:54] Unknown Speaker 4:  
-Lots of lovin' for a man.
-
 [02:44:55] Ross Mitchell:  
-Call Art Bell in the at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at one seven seven five seven. Control card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:45:26] Art Bell:  
-I'll tell you, I've got a fax here for Richard. I mean, this is right down his alley. He's going to melt when he hears this. So we'll do that in a moment. All right. First of all, I have a Richard C. Hoagland kind of fax. I mean, if there ever was one, this is it. Richard, listen to the following, and then I've got some hard questions for you. Okay? Okay.
+I'll tell you, I've got a fax here for Richard. I mean, this is right down his alley. He's going to melt when he hears this. So we'll do that in a moment. All right. First of all, I have a Richard C. Hoagland kind of fax. I mean, if there ever was one, this is it. Richard, listen to the following, and then I've got some hard questions for you. Okay?
 
+[02:45:52] Richard C. Hoagland:  
+Okay.
+
+[02:45:53] Art Bell:  
 All right, "Dear Art. Here's an interesting tidbit on the Mars Polar Lander for Richard. The longitude and latitude of landing site given by NASA is 195 degrees west by 76 degrees south. The 195 in 195 degrees is a variation of the hyperdimensional number 19.5 commonly found at Cydonia. The 76 is 76 degrees, which is symbolic of the year 1976, a year in which the Viking spacecraft took the first pictures of Cydonia. Therefore, the real location of the Mars Polar Lander, which is at Cydonia is encoded in the official latitude and longitude given by NASA."
 
 [02:46:36] Richard C. Hoagland:  
