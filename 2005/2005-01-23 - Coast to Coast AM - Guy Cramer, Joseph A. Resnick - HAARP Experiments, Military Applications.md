@@ -110,7 +110,7 @@ Yeah, I did never recall hearing that before. But anyway, all those packages the
 Maybe, maybe not. I don't know about fighting off an alien threat. I think this is more like a threat to us. And if we have to fight anything off, it's a threat to us now. Perhaps we will hear differently tonight. Maybe they'll cancel the whole interview. I don't know, but something's going on with HAARP. HAARP is having an effect on one of our, the natural pieces of our world, the ionosphere, or something is, and my guess would be HAARP. We know it's active. We know it's operational. We know it's coming up near full power, and what we don't know is what they intend to do with it. We don't know whether we'll find that out or not tonight. I really can't say because I know there are an awful lot of aspects of this they cannot talk about now. Whether they're able to talk about the larger picture with reference to HAARP, I guess we're going to find out. Or whether some of the goals of HAARP have to remain classified, or whether only the details of technically what they're doing with HAARP have to remain classified, or I don't know. I guess we're going to find all of this out. That plus the little curveball they threw me here, causing my dilemma with regard to the bird flu-something I desperately, really would like to take the lid off of for you tonight-and will one way or the other before the program's over. Sometimes being a talk show host presents you with dilemmas, decisions that are very tough to make, and so what I'll do is I'll make a decision on this, and one way or the other, before the program's over, I'll read it to you. How's that? From the high desert, in the middle of absolute-well, you can't say absolute darkness with a full moon, can you? I'm Art Bell, and this is the best of the night.
 
 [00:23:12] Ross Mitchell:  
-With Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:53] Art Bell:  
 It is. Good morning, everybody. All right, I've got to note it. Have to note it. We just we got several calls, several fast blasts, and we check the official predictions made at the beginning of the year. It is number eleven. Whoever you are, number eleven. During the traditional Christmas and New Year sort of span, we always do the predictions. Number eleven was Johnny Carson passes. So those of you trying very hard to tell me that indeed that came to pass, it did come to pass. There is one very sad ding. I'm afraid number eleven, Johnny Carson, indeed passed rather quickly in the year. In a moment, we'll return to open lines.
@@ -179,7 +179,7 @@ I have a HAARP or a hum update for you.
 Well, which is it?
 
 [00:29:18] Caller 5 (Brooke):  
-Well,
+Well -
 
 [00:29:18] Art Bell:  
 Why do you -
@@ -272,13 +272,13 @@ I've heard about this so-called failsafe. I hope that's right.
 Well, we call that an ice age, and you know, there's there during the more severe ice ages throughout history, there are corresponding core samples that show the magnetic field flip-flopping four or five times within a period of just a few years. And as you know, the Earth stabilizes to its new polarity, and so to tie this all together, I this is just a theory that I've discussed with a few people, or I don't have a lot to back it up, but that HAARP may be an attempt to be able to set up an artificial magnetic field to keep the Earth from freezing over solid.
 
 [00:35:18] Art Bell:  
-I got it. All right,
+I got it. All right.
 
 [00:35:19] Caller 6 (Patrick):  
 The ice age survivable.
 
 [00:35:20] Art Bell:  
-I've got it. All right. So HAARP saving our butts from otherwise what would be a rough ride in a magnetic reversal. I don't know. Good, good theory actually with a sound basis behind it, but theory. I don't know, and it could be anything from that to the scientists just can do it, so they're doing it, and they're going to see what happens. These are you know some of the questions that we're going to be asking tonight. I mean, do they really know what is going to happen when they hit the ionosphere with a billion watts of power and modulated frequencies designed to actually have a sum and difference and produce a chain reaction in the ionosphere? Do we really know what that's going to do? Probably not. So is it one of those cases where the scientists are just going to go ahead and do it because they can do it and see what happens, or do we really have solid reason to believe it will do some certain specific thing? On the first time caller line, you're on the air.
+I've got it. All right. So HAARP saving our butts from otherwise what would be a rough ride in a magnetic reversal. I don't know. Good, good theory actually with a sound basis behind it, but theory. I don't know, and it could be anything from that to the scientists just can do it, so they're doing it, and they're going to see what happens. These are you know some of the questions that we're going to be asking tonight. I mean, do they really know what is going to happen when they hit the ionosphere with a billion watts of power and modulated frequencies designed to actually have a sum and difference and produce a chain reaction in the ionosphere? Do we really know what that's going to do? Probably not. So is it one of those cases where the scientists are just going to go ahead and do it because they can do it and see what happens, or do we really have solid reason to believe it will do some certain specific thing? On the first-time caller line, you're on the air.
 
 [00:36:22] David Kagan:  
 Yes, Mr. Bell. This is David calling from Salton City, California. I'm a longtime fan and a past guest on your fabulously informative program. I wrote a book called Sunstroke.
@@ -314,7 +314,7 @@ Okay.
 I had the time of my life on your program. I learned so much about how important talk radio really is.
 
 [00:36:55] Art Bell:  
-It really is,
+It really is.
 
 [00:36:56] David Kagan:  
 And I want to thank you so much for mentioning my book on last night's smashingly good show with Sir Charles.
@@ -479,12 +479,12 @@ Yes, however, it was a monumental experiment because it did prove conclusively
 That it can be done. Yes. Listen, all right, we're out of time. David Kagan, author of Sunstroke, one of my favorite science fiction books, commenting on last night's show with Sir Charles Shults. A little too, what was it, Mr. Greenspan said? Irrational exuberance. Anyway, it's going to be a hell of a show tonight. Don't go anywhere.
 
 [00:45:00] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:41] Art Bell:  
 It is, and this is just what I've been waiting for-a couple of real heavyweights on the subject of HAARP. That's who we've got coming up first. Dr. Joseph Resnick. Dr. Resnick is an accomplished applied scientist, author, electromechanical engineer, lecturer, holding 26 patents, 12 of those are classified, with extensive lateral skill sets in medicine, electrical and mechanical engineering, earth and space systems architecture, component design, defense security programs, global communication systems architectures, engineering, and military homeland strategic defense. He is a recognized expert in strategic defense program design, functioning in various public and private consultancies to both the U.S. government and Department of Defense. You beginning to get the idea? He has directed non classified strategic national and international defense initiatives for next generation and future space and soldier systems technology research and development programs. Dr. Resnick is a recognized international authority who is proficient in the areas of secure theater wide communications operations, clandestine procedures, encryption methodologies, and the design of secure communication networks within a defense environment. He is a noted authority in areas of COMSEC, INFOSEC, HAARP, and DIGSEC. I only know what some of those are.
 
-Then also, Guy Cramer is a president and CEO of HyperStealth Biotechnology Corporation, president of United Dynamics Corporation, inventor of the passive negative ion generator, and the developer of the `Superforce.com` algorithm. Good Lord! DreamWorks SKG Movie TV Studio purchased two internet sites early in 2001 that were developed and maintained by Cramer through his High Speed Tumbleweed Productions. Guy has worked with and/or corresponded on projects with the Edmonton Oilers National Hockey League team, NASA, JPL, Columbia Accident Investigation Board, U.S. military branches, and Canadian Forces programs. In 2003, Guy Cramer was commissioned by King Abdullah II of Jordan to develop a digital camouflage pattern that surpassed current U.S. issued uniforms. The King, King Abdullah, has approved this KA2 pattern for Jordanian armed forces and police. Mr. Cramer has since developed over 300 digital camouflage patterns, many based on fractals, feedback loops, and some of these patterns being used for concealment training in both the British and U.S. Army training. Mr. Cramer is also the grandson and former research assistant of Donald L. Hings, P. Engineering, M.B.E., C.M. Geophysicist, Inventor of the walkie-talkie radio frequency system for the Canadian military in 1942, which earned him the prestigious Member of British Empire Award and the Order of Canada. So, between Dr. Resnick and Guy Cramer, we've got one heck of a duo to tackle the subject of HAARP. I've been waiting a long time for this one. Be right back. Dr. Joseph Resnick, Resnick rather, and Guy Cramer. I would like to welcome both of you to the program, and I, you know, this is radio, so we have to learn to, I guess, recognize your voices, so we know who we're hearing. Doctor Resnick, say hi.
+Then also, Guy Cramer is a president and CEO of HyperStealth Biotechnology Corporation, president of United Dynamics Corporation, inventor of the passive negative ion generator, and the developer of the `superforce.com` algorithm. Good Lord! DreamWorks SKG Movie TV Studio purchased two internet sites early in 2001 that were developed and maintained by Cramer through his High Speed Tumbleweed Productions. Guy has worked with and/or corresponded on projects with the Edmonton Oilers National Hockey League team, NASA, JPL, Columbia Accident Investigation Board, U.S. military branches, and Canadian Forces programs. In 2003, Guy Cramer was commissioned by King Abdullah II of Jordan to develop a digital camouflage pattern that surpassed current U.S. issued uniforms. The King, King Abdullah, has approved this KA2 pattern for Jordanian armed forces and police. Mr. Cramer has since developed over 300 digital camouflage patterns, many based on fractals, feedback loops, and some of these patterns being used for concealment training in both the British and U.S. Army training. Mr. Cramer is also the grandson and former research assistant of Donald L. Hings, P. Engineering, M.B.E., C.M. Geophysicist, Inventor of the walkie-talkie radio frequency system for the Canadian military in 1942, which earned him the prestigious Member of British Empire Award and the Order of Canada. So, between Dr. Resnick and Guy Cramer, we've got one heck of a duo to tackle the subject of HAARP. I've been waiting a long time for this one. Be right back. Dr. Joseph Resnick, Resnick rather, and Guy Cramer. I would like to welcome both of you to the program, and I, you know, this is radio, so we have to learn to, I guess, recognize your voices, so we know who we're hearing. Doctor Resnick, say hi.
 
 [00:49:40] Joseph A. Resnick:  
 Hi, good evening, Art. Thank you.
@@ -532,7 +532,7 @@ Well, I'm a Canadian citizen, so I'm not privy to any kind of U.S. classified in
 So, in other words, you can't even make a mistake.
 
 [00:51:56] Guy Cramer:  
-Exactly. I can
+Exactly. I can -
 
 [00:51:59] Joseph A. Resnick:  
 No, Guy can say anything he wants to, and nobody can touch him. He's up there across the border.
@@ -637,7 +637,7 @@ Fifteen million.
 There are outbreaks all over the country.
 
 [00:56:07] Art Bell:  
-So,
+So -
 
 [00:56:07] Joseph A. Resnick:  
 In some places.
@@ -697,7 +697,7 @@ Do you happen to know any estimates of how deadly they think this particular flu
 I don't have that information in front of me, but the NIH probably has that data.
 
 [00:58:27] Art Bell:  
-Right,
+Right.
 
 [00:58:28] Joseph A. Resnick:  
 Your listeners could you know easily find that data. I don't have it in front of me. I'm more from the mechanical side and the delivery systems end of dealing with it, as opposed to the etiology and those statistics.
@@ -844,7 +844,7 @@ That's right.
 Is that correct? You see, I have a device exactly like that in my house. I've had one for years, so I know exactly what it is. Gentlemen, hold on. We're at the bottom of the hour. My guests are Dr. Joseph Resnick and Guy Cramer. The main topic that we're going to be discussing this night, or we'll drag as much out as we can from these fellows, is HAARP. That thing in Alaska, that giant. In fact, we've got a picture on the website of it. It's a very large antenna, indeed. Take a look.
 
 [01:06:47] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:28] Art Bell:  
 I play this in honor of Billy Goodman. Billy Goodman used this as a theme song back in the eighties, you know, a couple decades ago. When I was doing a show in Las Vegas about exactly this kind of topic, Billy was doing a very similar show right across town. And I just recently located Billy after all these years and had a chat with him. He's in New England, and one of the one of these days we'll have him on the show and let him say hi. I was so happy to find him after a couple of decades. Well, my guests, a couple of heavyweights, Guy Cramer and Dr. Joseph Resnick, and they're here basically about the HAARP project, and that's where we're going in a moment. I guess I would like to understand, with respect to both my guests, what their expertise is in the area of the HAARP project. By the way, everybody, it's High Frequency Active Auroral Research Program-that's the name. H
@@ -856,7 +856,7 @@ Yes.
 A A R P.
 
 [01:08:43] Joseph A. Resnick:  
-Let's get back to
+Let's get back to -
 
 [01:08:43] Art Bell:  
 So -
@@ -976,13 +976,13 @@ Could be elephants marching across Montana too.
 Well, I'm not aware of any triangulation stations or anything out that way.
 
 [01:17:15] Art Bell:  
-All right, so
+All right, so -
 
 [01:17:16] Joseph A. Resnick:  
 If there were, I would know about it. I think I would know about it.
 
 [01:17:20] Art Bell:  
-Uh huh. So, what
+Uh huh. So, what -
 
 [01:17:22] Joseph A. Resnick:  
 I think Guy would be able to track that.
@@ -1189,7 +1189,7 @@ There's a better array that the DOD says was canceled. But if it was better, why
 All right, hold it right there. We'll get right back. Three to steer it, huh? Three are needed to steer it. All right, all right. Dr. Joseph Resnick and Guy Cramer are my guests. The subject is HAARP, the High Frequency Active Auroral Research Program. Be right back.
 
 [01:28:18] Ross Mitchell:  
-With Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 - to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:59] Art Bell:  
 Little thought for all of you amateur radio operators out there to ponder. I wonder if the Federal Communications Commission became a cheering section and then finally passed something called broadband over power lines over the objections of everybody, wanted to use the shortwave spectrum, and I mean they became a cheering section for it, folks. And yeah, it passed. I wonder if the FCC did that knowing that HAARP was going to turn the shortwave bands into mush anyway. So what the hell? Subject: HAARP. Guests: Dr. Joseph Resnick and Guy Cramer. What I said a moment ago was a joke, kind of a joke, not really much of a joke actually. Some very interesting things happened. Along came this new technology, gentlemen, called BPL, Broadband over Power Lines, way to get oh I don't know the internet into every American household through the power lines. And the FCC just about went into a cheering motion for the whole thing, and it went through, went sailing through. And so I sort of jokingly said maybe they went ahead and did that over the objections of hams. And you know something interesting about it? Not just the hams were objecting to it. In fact, we all thought that ah the hams are right, the objections will be ignored. But you know what? The military, haha, they'll come along. And in fact, they did in the beginning, and they wrote terrible objections to the whole concept of BPL, and then all of a sudden, mysteriously, they backtracked on themselves, and the military virtually withdrew their objections to a BPL. And I wonder why. In other words, could they have been told to withdraw their objections because there was something bigger going on? Could it be that they knew that HAARP was going to turn the shortwave bands into mush anyway? And you know that was only a half a joke because they're sort of turning into mush. Some of the frequencies that we use to operate aren't behaving normally. Gentlemen, is that HAARP?
@@ -1213,7 +1213,7 @@ Yeah, and bees make more honey. That's right. And it's a wonderful world we live
 Well, Guy and I had a little conversation while we were on break here.
 
 [01:32:22] Art Bell:  
-Oh,
+Oh.
 
 [01:32:23] Joseph A. Resnick:  
 With regard to another positive aspect of HAARP, yeah, there are positive aspects. How would you like to throw your cell phone away? How would you like to?
@@ -1312,7 +1312,7 @@ So they bounce non-traditional frequencies, frequencies that would normally boun
 Well, you have to blow a hole through the ionosphere first.
 
 [01:35:30] Art Bell:  
-Yes,
+Yes.
 
 [01:35:31] Joseph A. Resnick:  
 And then send a secondary signal. So that would implicitly command a second system.
@@ -1339,7 +1339,7 @@ Oh yes, the camouflage.
 Yeah, I think you.
 
 [01:36:12] Guy Cramer:  
-The website can be found. It's the first link on the `Superforce.com` site
+The website can be found. It's the first link on the `superforce.com` site
 
 [01:36:17] Joseph A. Resnick:  
 For those of the listeners following this.
@@ -1348,7 +1348,7 @@ For those of the listeners following this.
 And on that page, we show how HAARP can essentially be gone. It's still there, but it's under camouflage, and you wouldn't be able to tell if you were flying a plane sixty feet over it.
 
 [01:36:32] Art Bell:  
-Right. So you're saying
+Right. So you're saying -
 
 [01:36:33] Joseph A. Resnick:  
 Like Roadrunner, Road out, your way.
@@ -1369,7 +1369,7 @@ Okay. Doctor Nick Begich is somebody I've interviewed on the subject of HAARP. H
 I don't know if you can turn them into blithering idiots, but you could.
 
 [01:37:40] Art Bell:  
-Well,
+Well -
 
 [01:37:41] Joseph A. Resnick:  
 Part of some kind of.
@@ -1471,7 +1471,7 @@ Geez, I you know you guys are scaring me. I didn't think I'd get this kind of in
 There's nothing to be scared of.
 
 [01:43:40] Art Bell:  
-Oh,
+Oh.
 
 [01:43:41] Joseph A. Resnick:  
 No, absolutely not. No, theoretically, it's all theoretical.
@@ -1483,7 +1483,7 @@ Learn to love the bomb, right? You know, Mark in Juneau, Alaska, I get questions
 Probably do the same thing if they had it set up to do such a thing. But why would they?
 
 [01:44:08] Joseph A. Resnick:  
-Yeah,
+Yeah.
 
 [01:44:09] Art Bell:  
 Right. Why would they? Indeed. So theorize that the third HAARP, the third finger of HAARP, is in fact existing, but you can't see it. You believe that? In other words, you need three. You're telling me for the steerage we've been talking about. So, so you pretty well believe this third one does exist.
@@ -1552,7 +1552,7 @@ Yeah, blithering idiots.
 Yeah. All right. Well, the fact that HAARP can trigger a nuclear-sized explosion without the radiation is a new one on me. And also, gentlemen, there's been some recent sightings of red skies, red parts of the upper atmosphere that scientists can't explain. Anyway, hold it right there. We're at the bottom of the hour. This is some program, isn't it? I'm Art Bell.
 
 [01:50:46] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:27] Art Bell:  
 This song always gives me just the right frame of mind to ask the question I want to ask. In this case, it's about science in general, and the I call it the "just push the button, Frank, and let's see what happens" question. In a moment, we'll ask exactly that. Evening in the darkness. Dr. Joseph Resnick and Guy Cramer are my guests. The subject is HAARP. They're both well credentialed to be discussing it. Gentlemen, welcome back.
@@ -1639,7 +1639,7 @@ It's possible. We knew that moonbounces were possible after 2001. We had shared 
 Clear implication being they bounced a signal off the moon.
 
 [01:56:03] Guy Cramer:  
-Yes,
+Yes.
 
 [01:56:04] Art Bell:  
 And so that would be with respect to Iraq. The answer to that would be a yes. It was used.
@@ -1759,7 +1759,7 @@ With antenna arrays. In the case of HAARP, they're bouncing something off the io
 Okay, so are you both saying that, as far as HAARP is concerned, weather control is not an objective? Is that -
 
 [01:58:56] Guy Cramer:  
-No. I wouldn't say that. That's
+No. I wouldn't say that. That's -
 
 [01:58:57] Art Bell:  
 Oh, you wouldn't?
@@ -1933,7 +1933,7 @@ It's
 Well, that's a countermeasure. That's not a weapon.
 
 [02:06:00] Art Bell:  
-Well,
+Well -
 
 [02:06:00] Joseph A. Resnick:  
 There's a difference between ECMs and CMs.
@@ -2014,7 +2014,7 @@ And you had mentioned something about the red skies, Guy. Let's go into that are
 Well, I mentioned a story I had about the Columbia crew prior to their burning up in the atmosphere, having actually captured on video one particular frame of a portion, a big portion of our sky lighting up red, not associated with a sprite or an elf or anything like that. This was some new phenomena of the atmosphere just turning red. Hello.
 
 [02:09:05] Guy Cramer:  
-I think your
+I think your -
 
 [02:09:06] Joseph A. Resnick:  
 Guy, I think you need to -
@@ -2029,10 +2029,10 @@ No, I have this. I have the story.
 Okay, he. Someone had gone onto my website because I had posted this up last week on the Superforce site on our paper that refers to the space shuttle and the Columbia accident. And we had a couple of years ago theorized that because the shuttle was flying through from dusk to dawn, or the dusk to dawn current sheet, meaning we had the shuttle flying from darkness into daylight. At about that time, it started to experience the major problems. Now, I'm not saying that a hole in the wing from liftoff wasn't the damage, but definitely there was, there looks to be a different problem there. And we had theorized that it could have been one of these high altitude lightning sources. Well, Columbia Accident Investigation Board looked at this and said we've never seen this event ever in any of the materials we've ever looked at having a high altitude lightning charge without a thundercloud present. Well, of course, the same shuttle mission that that crashed captured this TIGER event, which is high altitude lightning.
 
 [02:10:23] Art Bell:  
-Ah, yes. For the record, by the way, Guy, `NewScientist.com` published 19 January 2005 headline: Columbia crew saw new atmospheric phenomena. Gentlemen, hold on. We'll be right back. From the high desert, in the middle of the night. Yes, we're harping on it a bit. This is a really, you know, it's not just cute baby cheeks, happy frogs and crops and stuff. It's the whole world we're talking about here. Okay, let's rock.
+Ah, yes. For the record, by the way, Guy, `newscientist.com` published 19 January 2005 headline: Columbia crew saw new atmospheric phenomena. Gentlemen, hold on. We'll be right back. From the high desert, in the middle of the night. Yes, we're harping on it a bit. This is a really, you know, it's not just cute baby cheeks, happy frogs and crops and stuff. It's the whole world we're talking about here. Okay, let's rock.
 
 [02:12:19] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 From coast to coast and worldwide on the internet, This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:01] Art Bell:  
 Doctor Joseph Resnick and Guy Cramer are my guests, and I think it's safe to say they just might know a whole lot more than they're saying. But on the other hand, they've said a lot I didn't know.
@@ -2089,13 +2089,13 @@ I see.
 Let's digress for a second. You touched on IOLA again, the rainmaking thing.
 
 [02:16:29] Art Bell:  
-Yes,
+Yes.
 
 [02:16:29] Joseph A. Resnick:  
 I had some experience, and have someone in my association who had defected from the Soviet Union, and he knew. We had a conversation about the IOLA and rainmaking. To sum it all up, his response was: he rolled up his sleeve, asked me if I wanted to buy a Rolex. So I got his point.
 
 [02:16:50] Art Bell:  
-Yeah,
+Yeah.
 
 [02:16:50] Joseph A. Resnick:  
 I got his point.
@@ -2122,7 +2122,7 @@ It should be operational, but there was some kind of "but" in there somewhere.
 Not for me.
 
 [02:17:34] Art Bell:  
-No? no, it sounded like a sort of qualified. Okay. So HAARP's just spiffy, huh?
+No? No, it sounded like a sort of qualified. Okay. So HAARP's just spiffy, huh?
 
 [02:17:41] Guy Cramer:  
 When you're on the right side of the fence, you wouldn't want to be an adversary.
@@ -2542,7 +2542,7 @@ We are using these fractals.
 All right, gentlemen, hold on. Guy Cramer and Dr. Joseph Resnick, and we've been talking about some pretty exotic stuff, HAARP, and actually a lot more from the high desert in the middle of the night, which is where we do our business. A little different than other networks you might hear on the American airwaves. This is Coast to Coast AM, Top of the Darkness.
 
 [02:34:05] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 From coast to coast and worldwide on the internet, This is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:46] Art Bell:  
 And Guy Cramer and Dr. Joseph Resnick. It's up to all of you to decide how much of what you're hearing is the real McCoy, where little nuggets of truth might blossom into full hydrogen bomb sized bits of truth, and where not. It's kind of hard to tell sometimes, and I'll have a question about all that in a moment. You're done. All right. This is a straight-out question to both Dr. Resnick and Guy, gentlemen. Would you, if you thought it was the patriotic thing to do, give out disinformation?
@@ -2557,7 +2557,7 @@ And that is Dr. Resnick saying that?
 Art, I'm - let me put it to you this way: I can report only historical information. I don't. I'm in the business of factual.
 
 [02:36:08] Art Bell:  
-Yeah,
+Yeah.
 
 [02:36:08] Joseph A. Resnick:  
 I know. If I can't weigh it, cut it, or slice it, then I'm real suspect of it. I'm the kind of guy I may BS you a little bit, but I never tell you a lie. And what I tell you, take it to the bank.
@@ -2566,7 +2566,7 @@ I know. If I can't weigh it, cut it, or slice it, then I'm real suspect of it. I
 I need to add to that that I am a Canadian citizen, and when we say patriotic, I'm talking about Canada.
 
 [02:36:28] Art Bell:  
-Well, okay, that's
+Well, okay, that's -
 
 [02:36:31] Joseph A. Resnick:  
 Maybe if you posed the question a little differently.
@@ -2611,7 +2611,7 @@ Look it all up. Can you give us a audio description of what a phased array is?
 Yes, I can.
 
 [02:37:33] Art Bell:  
-Okay,
+Okay.
 
 [02:37:33] Joseph A. Resnick:  
 Phased array is a system that works in conjunction with multiple array antenna, such as the ones at Poker Flats. Some of them operate in the various frequency ranges at 70 to 150. What else do you want to know?
@@ -2740,7 +2740,7 @@ So you think "fry" is? Well, sounds harsh.
 I think that's an overstatement. I don't think "fry." Hey, listen, there's a BAA up right now for a phased array for that young guy that asked me about the definition.
 
 [02:45:49] Art Bell:  
-Yes,
+Yes.
 
 [02:45:49] Joseph A. Resnick:  
 There's a broad agency announcement at the DARPA website that maybe he should take a look at BAA 95-39.
