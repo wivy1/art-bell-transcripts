@@ -179,10 +179,10 @@ Wow.
 It's very fast, but and I was wrong by the way. The Pioneer craft were actually launched before this thing. But in any case, it moves at the speed of light, and now, at 27 light years, it's past a few hundred stars. In other words, it's farther than a few hundred stars away. Wow! So you know it's on its way. But
 
 [00:09:58] Art Bell:  
-I take it they pointed it at a part of the sky that was I don't know most favorable, that would have the most stars or whatever in line, best chance for reception. Did they go by that standard?
+I take it they pointed it at a part of the sky that was, I don't know, most favorable, that would have the most stars or whatever in line, best chance for reception. Did they go by that standard?
 
 [00:10:12] Seth Shostak:  
-What they did is they pointed it at a big cluster of stars. In fact, the name of that cluster it's got a very sexy name. It's called M13.
+What they did is they pointed it at a big cluster of stars. In fact, the name of that cluster, it's got a very sexy name. It's called M13.
 
 [00:10:19] Art Bell:  
 M13.
@@ -191,7 +191,7 @@ M13.
 Because it's number 13 in a list constructed by a guy by the name of Chucky Messier in France many years ago. Anyhow, that's just a big globular cluster. It's a ball of stars. There's several hundred thousand stars in that cluster, and the beam of the telescope conveniently more or less fit right over that cluster of stars.
 
 [00:10:40] Art Bell:  
-Oh, so they thought this one out pretty.
+Oh, so they thought this one out pretty well.
 
 [00:10:42] Seth Shostak:  
 They thought it out. Now there is an important point here, of course, and that is that M13 is not next door. It's about 25,000 light years away.
@@ -203,7 +203,7 @@ So it's going to be a while,
 Yeah. Don't yeah.
 
 [00:10:54] Art Bell:  
-So it's not at M13, but it is past several hundred stars. Now that means several hundred suns with the possibility of planets around those suns, getting more and more likely as we discover more planets around more stars.
+So it's not at M13, but it is past several hundred stars. Now that means several hundred suns with the possibility of planets around those suns, getting more and more likely as we discover more planets around more stars, right?
 
 [00:11:11] Seth Shostak:  
 Right. That's true. That stars do have planets. We know that now, and as you point out, more and more of them are found to have planets. But those stars are not in the direction in which this beam was pointed. Keep that in mind.
@@ -218,7 +218,7 @@ Keep that in mind. Now, as I say, this thing was aimed at M13, and you might thi
 And why was Royal riled?
 
 [00:11:51] Seth Shostak:  
-Well, yes, Martin Ryle, Sir Martin Ryle, got riled up because he thought this was a diplomatic act. Broadcasting into space was potentially dangerous. After all, the aliens would know we were here.
+Well, yes, Martin Ryle, Sir Martin Ryle, got riled up because he thought this was a diplomatic act. Broadcasting into space was potentially dangerous; after all, the aliens would know we were here.
 
 [00:12:04] Art Bell:  
 Well, he has a sort of a point.
@@ -239,10 +239,10 @@ Oh, FM stations too, I bet.
 Also, FM radio stations. So turn them all off. We'll be okay.
 
 [00:12:52] Art Bell:  
-So, conceptually, then, I just wanted to flesh out your position on it. You were, you would do it again today.
+So, conceptually, then, I just wanted to flesh out your position on it. You were- you would do it again today.
 
 [00:12:58] Seth Shostak:  
-Yeah, I think that a three-minute demonstration. I tell you what was interesting about this. Not so much the transmission per se, because that was just a very simple technical exercise. I think that the really interesting thing was, as you point out, coming up with this message. What would you say to the aliens? You know, I'm sure that that was the subject of lots of discussion, and we've talked a little bit about it tonight. I mean, it's just not entirely clear what you would tell.
+Yeah, I think that a three-minute demonstration- I tell you what was interesting about this, not so much the transmission per se, because that was just a very simple technical exercise. I think that the really interesting thing was, as you point out, coming up with this message. What would you say to the aliens? You know, I'm sure that that was the subject of lots of discussion, and we've talked a little bit about it tonight. I mean, it's just not entirely clear what you would tell.
 
 [00:13:24] Art Bell:  
 No, I think they did a pretty good job, actually, Seth. You know, as I look at it and I think about it, you want to tell the basics and in a way they did a pretty good job of that.
@@ -251,7 +251,7 @@ No, I think they did a pretty good job, actually, Seth. You know, as I look at i
 Actually, they did. They could have made it much more detailed, of course, if they had gone for a longer transmission. But given the fact that they wanted something short and relatively uncontroversial, I agree with you. I think they did do a good job.
 
 [00:13:47] Art Bell:  
-Okay, now on that we're at figure number, what is this, three, on the left-hand side is the Chilbolton glyph. Now a few days ago in a field in England, this Chilbolton glyph appeared. It's not really a classic crop circle. It is extremely complicated to do if you're going to try to tromp it out. I don't know how they would do that. It became what appears to be an answer to the Arecibo signal of 1974 in a crop glyph in England, and it is so close. I think you would at least agree, even though you think it might be a hoax, you would agree certainly that this would represent, obviously, an answer to that transmission. I mean, that would certainly be the intent here. It's not unclear, is it?
+Okay, now on that, we're at figure number- what is this, 3? On the left-hand side is the Chilbolton glyph. Now a few days ago in a field in England, this Chilbolton glyph appeared. It's not really a classic crop circle. It is extremely complicated to do if you're going to try to tromp it out. I don't know how they would do that. It became what appears to be an answer to the Arecibo signal of 1974 in a crop glyph in England, and it is so close. I think you would at least agree, even though you think it might be a hoax, you would agree certainly that this would represent, obviously, an answer to that transmission. I mean, that would certainly be the intent here. It's not unclear, is it?
 
 [00:14:39] Seth Shostak:  
 Not at all unclear. No, no doubt about that. This is indeed intended to mimic the Arecibo broadcast and to
