@@ -21,7 +21,7 @@ Into the grocery store of late, prices have risen more quickly than any time in 
 
 I watched a pretty interesting program on CNN Sunday, I believe it was called "Out of Gas." We were warned, and we were. And the program posited the possibility that oh, around say September of 2009, we'd probably be sitting at $5 or better per gallon. I think it could happen before then. And a large Category 5 hurricane would strike the Houston area, and that would quickly, and for quite some time, remove about 20% of our refining capacity in the U.S. That would drive prices probably upward toward $10 per gallon. Then they posited very soon thereafter, the terrorists who are just waiting for an opportunity of this sort would probably attack the oil fields in Saudi Arabia. That would put the price of gas out of reach of most people, and would bring on a virtual meltdown of our economy. Now I don't know that it's going to even take the kinds of things that CNN posited to occur for that meltdown to happen, and I'm concerned about us. I'm concerned about the U.S. and I'll tell you why. We're spoiled. This country has had it too good for too long, and I'm not sure. In fact, I'm fairly certain that most American citizens wouldn't have the slightest idea how to survive really tough times. I mean, yes, we made it through the Great Depression, but we were a very different people then. I wasn't around, but I've looked at it hard enough to know we were a very different people.
 
-Now, as you know, I spent some time in the Philippine Islands, and the people in the Philippines, approaching a population now of I believe around 90 million people or so. That's a lot of people for those islands. 90 million. Two thirds of that number survive on about two U.S. dollars or less per day. Think about that: 90 million people. Two thirds of them. These are families we're talking about surviving on two bucks a day or less. And yet, they're happy. Now, that much poverty, that kind of poverty, is poverty that redefines the word as we understand it in America. We have safety nets of various sorts, you know, food stamps, and I guess welfare, and various programs that will, at least to some degree, catch somebody if they're on tough times, if they have lost their job, their home. Certainly, many are beginning to lose their homes, and I have great doubts about how the American people would be able to handle the kind of poverty that could come in a major economic crash.
+Now, as you know, I spent some time in the Philippine Islands, and the people in the Philippines, approaching a population now of I believe around 90 million people or so. That's a lot of people for those islands. 90 million. Two thirds of that number survive on about two U.S. dollars or less per day. Think about that: 90 million people. Two thirds of them. These are families we're talking about surviving on $2 a day or less. And yet, they're happy. Now, that much poverty, that kind of poverty, is poverty that redefines the word as we understand it in America. We have safety nets of various sorts, you know, food stamps, and I guess welfare, and various programs that will, at least to some degree, catch somebody if they're on tough times, if they have lost their job, their home. Certainly, many are beginning to lose their homes, and I have great doubts about how the American people would be able to handle the kind of poverty that could come in a major economic crash.
 
 Now, let me hedge a little bit here. I'm not saying that we're right at the precipice of a major economic crash, but we may well be. This could be kind of a hiccup, but at the very least, it should serve as a warning to everybody that it could come. And if it doesn't come now, it could come next time. Everything could back away. You know, prices could begin to come down. Last time I looked, I think oil per barrel was my God, it was up around $135 or something. Wasn't all that long ago, that many years ago, that oil was in the $20-per-barrel range. Now, and then somewhere between $130, $135 a barrel in there. I didn't look at the price today, but what I would say again is, and there's a warning in this: the people in the Philippines are able to survive and be happy with virtually nothing. I don't think we're prepared to do that, and I do wonder what would occur with unrest and social problems if, in fact, the world keeps heading the way it is right now. If oil prices simply continue to rise, bearing in mind that oil controls everything else, the price of everything else, the food at the store, and I know that those of you have gone done the shopping lately? You know how bad it's beginning to get. Prices every week now are going up, up, up, and what you used to pay is now probably a third, anywhere between a third and about 50% higher than it was. And it could get much worse, very quickly. So you tell me, if that happened here in America, how do you think people would handle it? What do you think the population would do? People who are used to having it, well, frankly, pretty well, and I'm one of them. How do you think they'd handle it? I'll just leave that thought with you. Anyway, it's going to be a fascinating night coming up in the next hour. That man that people love to hate and some love, Major Ed Dames, a remote viewing teacher. I'm Art Bell, and this is Coast to Coast AM.
 
@@ -37,7 +37,7 @@ I've seen the previews. Is it as good as it looks?
 It was fun, but you should be getting money for this, and it should be called like Indiana Jones and the Raiders of the Lost Art, because it is. It was like so many Art Bell topics rolled into one movie. You lose track of them. How many of the classic Coast to Coast storylines run through this movie?
 
 [00:21:33] Art Bell:  
-Well, you've seen it, not me. So
+Well, you've seen it, not me. So-
 
 [00:21:35] Ian Punnett:  
 I mean, you'll be shocked. I was like, okay, we did that one, and yeah, okay, that's an Art Bell classic right there. I mean, you'll enjoy it, but I mean, there's sort of a weird feeling of been there, done that, and I wonder what the writer of this movie was up listening to at night. Well, maybe he'll be up listening tomorrow night. We will, with short of the actual name himself, we will reveal who Galen Cook, who's been investigating this for a long time, believes is D.B. Cooper. He's our suspect. We've had him since Thanksgiving, and we'll tell you more about the Coast to Coast listener who was listening that night back Thanksgiving last year when they heard us talking about D.B. Cooper and said, "I'm sorry, but that's my father," and led us on this path. And we'll have that son on the Coast to Coast listener on tomorrow night to talk about that, and the only thing we can't reveal is the actual name itself, not until Wednesday. But everything else about what D.B. Cooper did, who the real D.B. Cooper is, how he got away with it, et cetera, coming up tomorrow night.
@@ -67,7 +67,7 @@ Holy smokes! That ought to be quite a program tomorrow night, huh?
 Tomorrow night, and then also the McMafia, which is a whole nother discussion about the way organized crime is working and working against us, and we'll talk about that tomorrow night on Coast to Coast AM. Always a pleasure, Art.
 
 [00:23:28] Art Bell:  
-Always a pleasure, Ian. Thank you. Back in a moment with unscreened open lines. Well, all right, as promised, unscreened open lines. Let's rock. First time caller line. You are on the air. Good morning. Hello.
+Always a pleasure, Ian. Thank you. Back in a moment with unscreened open lines. Well, all right, as promised, unscreened open lines. Let's rock. First-time caller line. You are on the air. Good morning. Hello.
 
 [00:23:42] Caller 1:  
 Hello.
@@ -172,7 +172,7 @@ Good morning to you. This is Kathleen, Houston.
 Houston. Oh yes. Hey, have you seen any of those ants? I was reading.
 
 [00:30:56] Caller 3 (Kathleen):  
-No, that's well. I couldn't under. Did he say the lady was from Pearland? Is that what he said?
+No, that's what I couldn't understand. Did he say the lady was from Pearland? Is that what he said?
 
 [00:31:01] Art Bell:  
 I'd have to dig out the story here.
@@ -208,10 +208,10 @@ Oh, I am.
 Oh, absolutely. Unscreened open lines. I just put you right on the air.
 
 [00:31:42] Caller 3 (Kathleen):  
-I had turn my radio off like you're supposed to do. Well, yes, I'm in Houston, and if I don't get eaten by the ants or get blown away in the hurricane, but in the meantime, I've had some trouble the last few years, financial problems, and I just want to tell you that if it wasn't for my neighbors and my relatives and friends, I probably might not even be here very well. I think America is not just America, but the human beings have an inner spirit, inner strength that we don't even know we have, and when it gets really down to the bad parts where you don't know what to do. You're sitting here with no air conditioning, no phone, no gas, no whatever, and all you have is yourself and prayer. Well, that's all you have. And so when this was happening, I gave it to God, and all of a sudden these people I waved at all the time for years, but had never talked to, came over. Hey, you need anything? Or how are you? Or somebody stopped by. Hey, how are you? What's going on? And all these new friends have come up out of the woodwork, and people will pray for me I don't even know about. I mean, I think everybody has to rely on each other, whether they want to or not. And even if it's a complete stranger, go up to somebody every day and say, Hey, your dress is so pretty, or you have such pretty eyes, or something like that, just to make them feel good and pass it along because we are stronger than we think we are, and I one day going through all this bad stuff, I realized God gave me this tribulation to live through, so I could tell other people that we can survive whatever happens, no matter what it is. Good can come from bad, and even the worst kind of bad, if we look to each other and to God, and not give up because love is stronger than hate and fear and everything else, including ants and hurricanes.
+I had to turn my radio off like you're supposed to do. Well, yes, I'm in Houston, and if I don't get eaten by the ants, I'll get blown away by the hurricane, but in the meantime, I've had some trouble the last few years, financial problems, and I just want to tell you that if it wasn't for my neighbors and my relatives and friends, I probably might not even be here very well. I think America is not just America, but the human beings have an inner spirit, inner strength that we don't even know we have, and when it gets really down to the bad parts where you don't know what to do. You're sitting here with no air conditioning, no phone, no gas, no whatever, and all you have is yourself and prayer. Well, that's all you have. And so when this was happening, I gave it to God, and all of a sudden these people I waved at all the time for years, but had never talked to, came over. "Hey, you need anything?" Or "How are you?" Or somebody stopped by. "Hey, how are you? What's going on?" And all these new friends have come up out of the woodwork, and people will pray for me I don't even know about. I mean, I think everybody has to rely on each other, whether they want to or not. And even if it's a complete stranger, go up to somebody every day and say, "Hey, your dress is so pretty," or "You have such pretty eyes," or something like that, just to make them feel good and pass it along because we are stronger than we think we are, and I one day going through all this bad stuff, I realized God gave me this tribulation to live through, so I could tell other people that we can survive whatever happens, no matter what it is. Good can come from bad, and even the worst kind of bad, if we look to each other and to God, and not give up because love is stronger than hate and fear and everything else, including ants and hurricanes.
 
 [00:33:28] Art Bell:  
-All right, thank you very very much for the call. And there's somebody who obviously thinks that she's going to make it, and perhaps I framed the question. No, I didn't. I framed it just right, and she answered it in that spirit. And she thinks people will be fine. I wish I could say that I joined her, and had that kind of faith. But again, I feel that so many of us, and it doesn't take many in a really dire situation to truly upset the apple cart. And if you doubt that, look back through history about how many countries, or that is to say, how many leaders of various countries have been overturned in times of crisis, and how many people are what percentage of the people it took to do that. It really doesn't. It's amazing. It doesn't take that many. Wildcard line, you're on the air. Good morning.
+All right, thank you very very much for the call. And there's somebody who obviously thinks that she's going to make it, and perhaps I framed the question. No, I didn't. I framed it just right, and she answered it in that spirit. And she thinks people will be fine. I wish I could say that I joined her, and had that kind of faith. But again, I feel that so many of us, and it doesn't take many in a really dire situation to truly upset the apple cart. And if you doubt that, look back through history about how many countries, or that is to say, how many leaders of various countries have been overturned in times of crisis, and how many people or what percentage of the people it took to do that. It really doesn't. It's amazing. It doesn't take that many. Wildcard line, you're on the air. Good morning.
 
 [00:34:25] Caller 4 (Bob):  
 Hello, Art. Nice to hear your voice on the radio again. It's Bob from Los Angeles.
@@ -226,7 +226,7 @@ My God, you really got my topic here. Every time you brought up oil, I have call
 All right. Well, what do you think now?
 
 [00:34:40] Caller 4 (Bob):  
-Come on. All right. This is a no-brainer. Okay.
+Come on, Art. This is a no-brainer. Okay.
 
 [00:34:44] Art Bell:  
 Is it?
@@ -238,13 +238,13 @@ No. You know what's going on. I know what's going on, and everybody else knows w
 Well, tell us what you think is going on.
 
 [00:34:52] Caller 4 (Bob):  
-Okay. In America, most people in the United States of America don't do anything until it's too late. They only put up a stop sign if someone's been run over by a car. Oh, let's put up a stop sign. Little Jimmy got run over. What are we going to do? We're going to sit here until we're broke and bankrupt. Look at this. Oil is not just gas in your car. Oil is food. Everything is moved around with oil, and every single company that moves things around in their trucks, they don't pay for the oil. They increase the price on their goods, so we pay for it. So not only we paying for the oil in our car, we're paying for the oil that transports the food to grocery stores because they're inflating the prices on everything. And all these corporations are raising their prices, and we're still staying the same. This is going to-
+Okay. In America, most people in the United States of America don't do anything until it's too late. They only put up a stop sign if someone's been run over by a car. Oh, let's put up a stop sign. Little Jimmy got run over. What are we going to do? We're going to sit here until we're broke and bankrupt. Look at this. Oil is not just gas in your car. Oil is food. Everything is moved around with oil, and every single company that moves things around in their trucks, they don't pay for the oil. They increase the price on their goods, so we pay for it. So not only are we paying for the oil in our car, we're paying for the oil that transports the food to grocery stores because they're inflating the prices on everything. And all these corporations are raising their prices, and we're still staying the same. This is going to be a lot of fun.
 
 [00:35:32] Art Bell:  
 Well. It's interesting that for the most part, the transportation you're talking about is done by trucks that run on diesel, and diesel has escalated to the point it used to be way down cheaper than regular gas. You'll notice diesel is now actually way above premium in price.
 
 [00:35:51] Caller 4 (Bob):  
-You got it. You know what's going on here? I've talked to a few people about the SPP. How we're trying to unite. Some people are trying to unite Canada, Mexico, and the United States with one economy to make the euro to compete. I mean the amero in order to compete with the euro.
+You got it. You know what's going on here? I've talked to a few people about the SPP. How we're trying to unite. Some people are trying to unite Canada, Mexico, and the United States with one economy to make the euro to compete. I mean the Amero in order to compete with the euro.
 
 [00:36:05] Art Bell:  
 Yes.
@@ -474,7 +474,7 @@ Well, if people are hungry, that depresses their immune system, and any disease 
 We are, and I have great doubts about how many will react to very very difficult times. We simply have not had them.
 
 [01:02:19] Edward A. Dames:  
-No, I think earlier one of the callers that you had, she I think she lived in a rural area of America. There will be many rural areas, small areas, and where people already watch out for each other, especially farming communities and ranching communities. But in the cities, whoa! As remote viewers, we know we're already prepared. Know where to go, and it's not in the cities.
+No, I think earlier one of the callers that you had, she I think she lived in a rural area of America. There will be many rural areas, small areas, and where people already watch out for each other, especially farming communities and ranching communities. But in the cities, whoa! As remote viewers, we know we're already prepared to know where to go, and it's not in the cities.
 
 [01:02:43] Art Bell:  
 Well, Ed, I just read this article that indicated Russia seems to be a difficult place for H5N1 right now.
@@ -492,19 +492,19 @@ Gold, dollars.
 And now, do appear to be coming true now. For a lot of years, you were criticized for those because I think Ed, when you say something, people expect it the next day or the next week or the next month or a year at the most, and when it doesn't happen, well, you know, they're all over you.
 
 [01:03:34] Edward A. Dames:  
-Yeah, I'm not in the prediction business anymore because it's all here now. So we're we all of our operations now are just real time intelligence, and we have a couple of fun ones left. For instance, I have not forgotten my promise to you to bring you some gold, and we have field teams now that are in our intelligence, our remote viewing intelligence, and our precision work directs our field teams to gold to exposed gold targets. So you'll be happy to know that
+Yeah, I'm not in the prediction business anymore because it's all here now. So we're we all of our operations now are just real time intelligence, and we have a couple of fun ones left. For instance, I have not forgotten my promise to you to bring you some gold, and we have field teams now that are in our intelligence, our remote viewing intelligence, and our precision work directs our field teams to go to expose the gold targets. So you'll be happy to know that.
 
 [01:04:02] Art Bell:  
 I was going to mention the gold, Ed.
 
 [01:04:04] Edward A. Dames:  
-I'm sorry.
+I'm sorry?
 
 [01:04:05] Art Bell:  
 I was going to mention the gold.
 
 [01:04:06] Edward A. Dames:  
-Oh, the gold! I predicted gold. If you remember, in about seven or eight years ago, on your show, would go to $2,000 an ounce. That was laughable at the time, of course, but it's not laughable anymore.
+Oh, the gold! I predicted gold. If you remember, in about 7 or 8 years ago, on your show, would go to $2,000 an ounce. That was laughable at the time, of course, but it's not laughable anymore.
 
 [01:04:17] Art Bell:  
 I recall that as well.
@@ -528,7 +528,7 @@ Yeah, but it's free for us for remote viewers. When you go out in the field and 
 I just received a new DVD, "Viewing the Future: Grim Predictions" by Major Ed Dames. Right?
 
 [01:05:07] Edward A. Dames:  
-Yeah, that's. In fact, you know what we're going to do with that? Anyone who purchases to learn our my DVD is to teach remote viewing, Learn RV DVDs, or attends one of my workshops. And there's only two workshops this year, September and October. We're going to just give that to them because I think it's important for them to know.
+Yeah, that's. In fact, you know what we're going to do with that? Anyone who purchases to learn our- my DVDs to teach remote viewing, Learn RV DVDs, or attends one of my workshops. And there's only two workshops this year, September and October. We're going to just give that to them because I think it's important for them to know.
 
 [01:05:27] Art Bell:  
 You know the students that have called the show and there have been quite a number, and in the shows we've done have always been quite happy with what they went through when they, you know, were students of yours. So give you credit there too. In the on this DVD in the back it says a devastating terrorist attack, the month and location for an unprecedented earthquake, and the recent rise of new crop killing fungus. Now, obviously, that is a direct hit for you, isn't it?
@@ -540,13 +540,13 @@ They are. We could have many direct hits, Art, but this is not what I'm in the b
 Sure.
 
 [01:06:18] Edward A. Dames:  
-But we're in the intelligence gathering business, and information can save lives. I, the Ford Aerospace one is funny. In 1991, I was called in to by the head of the research division of Ford Aerospace, Phil Carver, a very good friend of the vice president at the time, Dan Quayle. And he opened the books for Ford, and he said, "Look, U.S. is thinking about going in to an invading Iraq, this was Desert Shield, the first war in the Gulf.
+But we're in the intelligence gathering business, and information can save lives. I, the Ford Aerospace one is funny. In 1991, I was called in to by the head of the research division of Ford Aerospace, Phil Carver, a very good friend of the vice president at the time, Dan Quayle. And he opened the books for Ford, and he said, "Look, the U.S. is thinking about going in and invading Iraq." This was Desert Shield, the first war in the Gulf.
 
 [01:06:50] Art Bell:  
 Right.
 
 [01:06:51] Edward A. Dames:  
-And he said, for every that's going to really raise the price of oil, and for every barrel, dollar, every $1 that a barrel of oil goes up, he said, Mr. Carver said, it will cost Ford a million sales, a million units of sale. We won't be able to that for every dollar.
+And he said, for every that's going to really raise the price of oil, and for every barrel, a dollar, every $1 that a barrel of oil goes up, he said, Mr. Carver said, it will cost Ford a million sales, a million units of sale. We won't be able to that for every dollar.
 
 [01:07:12] Art Bell:  
 Wow.
@@ -555,7 +555,7 @@ Wow.
 He said, so we need for you to look into the future, use your crystal ball, remote viewing techniques. He didn't care how we did it. He just wanted us to tell him whether or not there was going to be a war, and what so they could plan for that. And that's how sensitive the automobile industry is to the price of oil.
 
 [01:07:31] Art Bell:  
-Well, why don't you talk to me a little bit about the price of oil? I remember just very few years ago, Ed, it was in the $20 range per barrel, and it got very close to $135 a barrel just a day or two ago. So these are beginning, you know, it's beginning to reach levels that are going to cause a meltdown if something doesn't change. What do you know about the price of oil and the availability of oil and whether we've got we've reached peak oil? I mean, what can you tell us about this?
+Well, why don't you talk to me a little bit about the price of oil? I remember just a very few years ago, Ed, it was in the $20 range per barrel, and it got very close to $135 a barrel just a day or two ago. So these are beginning, you know, it's beginning to reach levels that are going to cause a meltdown if something doesn't change. What do you know about the price of oil and the availability of oil and whether we've got we've reached peak oil? I mean, what can you tell us about this?
 
 [01:08:05] Edward A. Dames:  
 Actually, I don't know. I'm not an expert in there, and I have not used any of our techniques and methods to research it, except we assumed that the problem was insoluble, and so we looked for a solution. So we turned our attention to look for a solution to the oil problem. And what we found was algae, ocean-grown algae, which is also a great food source. Now, I know that you would not like the idea of, no matter how nutritious it is, of eating algae.
@@ -618,7 +618,7 @@ We don't know yet, and even if it were, I cannot tell you because we'll be worki
 Okay.
 
 [01:13:06] Edward A. Dames:  
-And so, and I won't be able to talk about that publicly. I'll be sitting down with FBI folks and-
+And so, and I won't be able to talk about that publicly. I'll be sitting down with the FBI folks and-
 
 [01:13:11] Art Bell:  
 A timeline?
@@ -627,7 +627,7 @@ A timeline?
 There's no timeline because we're trying to interdict the event. We don't want the event to happen, so we're hoping there's no time. What we're seeing now is a probable future that this thing, this attack, is going to happen at this particular point on Earth and this structure, this specific structure. What we're attempting to do is interdict that, and make it far less probable, if you will.
 
 [01:13:39] Art Bell:  
-So then, without you're suggesting that nothing is locked in stone, right?
+So then, with that, you're suggesting that nothing is locked in stone, right?
 
 [01:13:43] Edward A. Dames:  
 I'm suggesting that things can be have probabilities. For instance, earthquakes and big wars, they're highly probable, especially when you look at geophysics. Those kinds of things are not changed and changeable by human decisions. Normally, they're going to happen and can predict be predicted way out.
@@ -642,7 +642,7 @@ Yes, an event that deals with human decisions, where only a small number of huma
 So it's got quite a bit of application in medicine.
 
 [01:14:56] Edward A. Dames:  
-Oh, tremendous! We've saved many lives in our careers as professional remote viewers, many. By, I've taught two of the world's leading doctors. I taught the. They were my students. The world's leading orthopedic surgeon and the world's leading ear doctor were students of mine. In class, I tell them, "Here's what I want you to do, doc. I want you to bring me as a practicum, your most intractable case in your history, the ones that you could not diagnose or cure. And what we do is use that as a practicum in remote viewing to show what could have been done with the patient or what can be done if the patient is still alive.
+Oh, tremendous! We've saved many lives in our careers as professional remote viewers, many. By, I've taught two of the world's leading doctors. I taught the. They were my students. The world's leading orthopedic surgeon and the world's leading ear doctor were students of mine. In class, I tell them, "Here's what I want you to do, doc. I want you to bring me as a practicum, your most intractable case in your history, the ones that you could not diagnose or cure." And what we do is use that as a practicum in remote viewing to show what could have been done with the patient or what can be done if the patient is still alive.
 
 [01:15:33] Art Bell:  
 You had tend not to highlight your successes. It's very hard to get you to talk about your successes. And as a result of that, I think people tend to focus, and they do that anyway on those failures you've had.
@@ -672,7 +672,7 @@ This also is of some interest. Listen to this, St. Petersburg, Russia, Reuters N
 Ed Dames. Normally, when you discuss the weather, it's pretty boring. When anybody does that, it's pretty boring. But you know, recently, I think this year they've clocked more tornadoes by percentage than any year in history. We just there was a terrible one, of course. Well, actually, there were terrible ones across the Midwest Plains. We just had one in the Denver area. There was one the other day in California. The weather is getting really bad, really weird, really unpredictable.
 
 [01:19:44] Edward A. Dames:  
-Well, let me tell you my take on this, based upon about 15 years of remote viewing the planet and geophysics and the linkage between the sun and the earth. The Earth's ozone layer took about two and a half billion years to form, according to scientists. And life on Earth was really not possible except for large green algae and what was the seas, primordial seas on Earth, until that ozone layer formed because it was required to block the very short ultraviolet rays of the sun, very energetic photons of light, which can destroy cells. It hits them like a cannonball. So when the ozone layer formed, all of a sudden, all kinds of life could pop forth on the planet. But what scientists don't see now, what they don't realize is that the ozone hole on the southern pole is not just ebbing, and it's not just waxing and waning, larger and smaller as the case may be, but the entire ozone layer on an Earth is metastasizing. It's beginning to look like Swiss cheese, and scientists do not know this. Remote viewers do. We sketch this and see it happening. The re that's the reason that a lot of the weather changes we feel are happening right now. You might have seen the reports today, where much much to the shock of Canadian scientists, the North Pole is cracking apart. It's splitting apart. Okay. The we don't know that the ozone layer is metastasizing and is being destroyed, but one of the harbingers, just like the canary in the coal mine, the key harbinger for us as remote viewers, why we started to look at this, was colony collapse disorder; bees dying worldwide.
+Well, let me tell you my take on this, based upon about 15 years of remote viewing the planet and geophysics and the linkage between the sun and the earth. The Earth's ozone layer took about 2.5 billion years to form, according to scientists. And life on Earth was really not possible except for large green algae and what was the seas, primordial seas on Earth, until that ozone layer formed because it was required to block the very short ultraviolet rays of the sun, very energetic photons of light, which can destroy cells. It hits them like a cannonball. So when the ozone layer formed, all of a sudden, all kinds of life could pop forth on the planet. But what scientists don't see now, what they don't realize is that the ozone hole on the southern pole is not just ebbing, and it's not just waxing and waning, larger and smaller as the case may be, but the entire ozone layer on an Earth is metastasizing. It's beginning to look like Swiss cheese, and scientists do not know this. Remote viewers do. We sketch this and see it happening. The re that's the reason that a lot of the weather changes we feel are happening right now. You might have seen the reports today, where much much to the shock of Canadian scientists, the North Pole is cracking apart. It's splitting apart. Okay. The we don't know that the ozone layer is metastasizing and is being destroyed, but one of the harbingers, just like the canary in the coal mine, the key harbinger for us as remote viewers, why we started to look at this, was colony collapse disorder; bees dying worldwide.
 
 [01:21:49] Art Bell:  
 Yes.
@@ -699,7 +699,7 @@ Where are the little bee bodies? It's what's puzzling the scientists. We can't f
 Because they're eaten by ants and birds. That's a really nice thing when, I mean, the bodies aren't in the hives. They're out, dispersed all over the a bee body over acres of land is pretty hard to find. I don't care how many millions of bees you have, they're going to be eaten by birds and other insects. But essentially, they're starving because they've been blinded.
 
 [01:23:44] Art Bell:  
-So you're saying the ozone layer, and they are watching it fairly carefully. Yet certainly, we know about the hole that does get larger and smaller.
+So you're saying the ozone layer, and they are watching it fairly carefully, Ed. Certainly, we know about the hole that does get larger and smaller.
 
 [01:23:53] Edward A. Dames:  
 But what I'm saying is, they're only watching the hole. They're not realizing scientists, atmospheric scientists, are not realizing that the ozone layer is not just thinning in the southern pole; it's thinning worldwide. In fact, if you sketch it as a remote viewer, you're sketching something that looks like Swiss cheese.
@@ -720,7 +720,7 @@ I don't know. I honestly don't know. I haven't looked at the cause of the demise
 And with the weather, I mean, where's this all going? It's obviously becoming considerably more. We've had a very violent spring going into summer here in North America. Very violent.
 
 [01:25:29] Edward A. Dames:  
-Well, the problem that I see, the key problem, and I've talked about this to you for the last eleven years, is food. The climate, because of the vicissitudes of weather, we are simply not going to be able to raise crops like we used to do, and that's the problem right there. Food shortages already, because of population densities and skyrocketing prices, are the causing food riots in Egypt and other places, as you know.
+Well, the problem that I see, the key problem, and I've talked about this to you for the last 11 years, is food. The climate, because of the vicissitudes of weather, we are simply not going to be able to raise crops like we used to do, and that's the problem right there. Food shortages already, because of population densities and skyrocketing prices, are the causing food riots in Egypt and other places, as you know.
 
 [01:26:01] Art Bell:  
 So, algae and earthworms, right?
@@ -756,7 +756,7 @@ We don't have to worry about EMP. I'm just saying that it's going to be ham radi
 People are listening to this. Ham radio could use the influx, no doubt about it. So, the next five or six years are survivable. Beyond that, it's going to be survival that's going to get you through, and only that. And do you have any specific recommendations? I mean, I remember you were talking about living underground for a while in Hawaii. Remember that?
 
 [01:28:58] Edward A. Dames:  
-Yeah, we have remote viewers know that there are enclaves and places. Your unconscious is your best friend. Your unconscious is the one that says, "Hey, this so and so is going to call you in the next few minutes," or this little insight about, "Oh, don't get on that plane tomorrow, Art." That kind of thing that keeps you alive is your best friend. But in our modern age, we pay short shrift to that. Whereas, if you were an Aboriginal in the outback in Australia, you would depend on it to save your life, shelter, food, water. That's it. But we don't have we don't need to worry about shelter, food, and water as modern day 21st century Americans. That's all a non-issue, right? Well, what I'm saying is that as a remote viewer, you take that unconscious and you give it a voice, and you learn the syntax and grammar for how it communicates effectively to you, so that you do know where water is and you do know what how to treat your wife if she's sick or something else like that? Because the structured technique allows unconscious to show you the way. That's what we teach.
+Yeah, we have remote viewers know that there are enclaves and places. Your unconscious is your best friend. Your unconscious is the one that says, "Hey, this so and so is going to call you in the next few minutes," or this little insight about, "Oh, don't get on that plane tomorrow, Art." That kind of thing, it keeps you alive. It's your best friend. But in our modern age, we pay short shrift to that. Whereas, if you were an Aboriginal in the outback in Australia, you would depend on it to save your life, shelter, food, water. That's it. But we don't have we don't need to worry about shelter, food, and water as modern day 21st century Americans. That's all a non-issue, right? Well, what I'm saying is that as a remote viewer, you take that unconscious and you give it a voice, and you learn the syntax and grammar for how it communicates effectively to you, so that you do know where water is and you do know what how to treat your wife if she's sick or something else like that? Because the structured technique allows unconscious to show you the way. That's what we teach.
 
 [01:30:10] Art Bell:  
 When I back when I wrote The Quickening, that came kind of from my unconscious. You know, it flowed to my conscious state, I guess. But my worries today are fully up in my conscious state. I'm looking around at what's going on, and it's scaring the hell out of me.
@@ -768,13 +768,13 @@ Okay, Art. As far as you're concerned, and here's the deal. I know where you. Do
 I do.
 
 [01:30:34] Edward A. Dames:  
-Okay. It the it's you need we in order to have any quality of life in the out years, we need to be around people, like-minded people who take care of each other. Don't this bunker mentality is not going to get it. Sooner or later, you're going to need to go. You're going to need dental work. You're going to need a doctor. You're going to need somebody to help you. You need other people, and other it has to be people to take care of each other. It can't be every man for himself or the bunker mentality. So you need to be in a community where people take care of each other, and there's water, and there's food, and that's the kind of enclaves that your unconscious points you to those kinds of places. If you have stocks of water and food, that's one thing, but how long will they last? That's another, and how many of how many zombies are going to be at your gate wanting the same thing? It's that's difficult thing, and also we as remote viewers, when we find our particular sanctuaries, and you need to know where they are now, so that you don't have to think about it when the stuff hits the fan. You need to know where they are and be comfortable with that place. Well, if you are preparing a place that's comfortable, let's call the sanctuary for lack of better term, then you also have to prepare room and resources for your loved ones because they're going to think you're nuts. Well, people think I'm nuts. I'm talking about this kind of stuff, and I'm saying I know where to go and I know where I'm digging in. But I also have to make room for my loved ones and my friends because those folks will say, "Okay, Ed, whatever you say," and go about their busy jobs and drive their classy cars and things like that in Hollywood. Those folks are going to look up in the sky one day and say, "Oh my God, no, Ed was right. What are we going to do now?" And then what they're going to do is come to me, and I'm going to take care of them because that's the you how what kind of quality of life would you have if you and your immediate family survived, but all of your in-laws, mother-in-law, notwithstanding, are still out there in the desert.
+Okay. It the it's you need we in order to have any quality of life in the out years, we need to be around people, like-minded people who take care of each other. Don't this bunker mentality is not going to get it. Sooner or later, you're going to need to go. You're going to need dental work. You're going to need a doctor. You're going to need somebody to help you. You need other people, and other it has to be people to take care of each other. It can't be every man for himself or the bunker mentality. So you need to be in a community where people take care of each other, and there's water, and there's food, and that's the kind of enclaves that your unconscious points you to those kinds of places. If you have stocks of water and food, that's one thing, but how long will they last? That's another, and how many of how many zombies are going to be at your gate wanting the same thing? It's- that's a difficult thing, and also we as remote viewers, when we find our particular sanctuaries, and you need to know where they are now, so that you don't have to think about it when the stuff hits the fan. You need to know where they are and be comfortable with that place. Well, if you are preparing a place that's comfortable, let's call it a sanctuary for lack of a better term, then you also have to prepare room and resources for your loved ones because they're going to think you're nuts. Well, people think I'm nuts. I'm talking about this kind of stuff, and I'm saying I know where to go and I know where I'm digging in. But I also have to make room for my loved ones and my friends because those folks will say, "Okay, Ed, whatever you say," and go about their busy jobs and drive their classy cars and things like that in Hollywood. Those folks are going to look up in the sky one day and say, "Oh my God, no, Ed was right. What are we going to do now?" And then what they're going to do is come to me, and I'm going to take care of them because that's the you how what kind of quality of life would you have if you and your immediate family survived, but all of your in-laws, mother-in-law, notwithstanding, are still out there in the desert.
 
 [01:32:49] Art Bell:  
 Well, as a general rule, Ed, would you rather be in the cities or out, as it were?
 
 [01:32:57] Edward A. Dames:  
-Cities are not going to work. The cities are the worst place. You need you can't. The survival in the cities is going to be very, very difficult, very difficult, and it's going to have to be away from the cities in a place where there's at least some fresh water. It's going to be very important because when protons from the sun come down to the deck, and that will be an unprecedented thing in the last 11,000 years of recorded history. When that happens, it's going to heat up the atmosphere. It's going to be very little water around. So places that have a lot of water to begin with now are still going to have it. That's one of the key things right there.
+Cities are not going to work. The cities are the worst place. You need you can't. The survival in the cities is going to be very, very difficult, very difficult indeed. It's going to have to be away from the cities in a place where there's at least some fresh water. It's going to be very important because when protons from the sun come down to the deck, and that will be an unprecedented thing in the last 11,000 years of recorded history. When that happens, it's going to heat up the atmosphere. It's going to be very little water around. So places that have a lot of water to begin with now are still going to have it. That's one of the key things right there.
 
 [01:33:36] Art Bell:  
 You know, Ed. It's funny you mentioned protons coming down. I recall a prediction you made about the jet stream coming down and touching Earth, and then there were there was a whole series of actual you could actually see it on the local weather. Several of the weather people reported that the jet stream actually touched ground. That was another one of the predictions that you got right. Now you're saying protons from the sun
@@ -892,7 +892,7 @@ Yeah, and I'm not going to do that again because the residents were very upset w
 All right. Well, you've always got to bear in mind there are millions of people out there at any given moment on this show. So yeah, that does occur.
 
 [01:44:26] Edward A. Dames:  
-Oh, the real estate agents loved me. There were approximately 3,000 people that moved to that town. I'm not kidding either. And the town went from a place where nobody ever locked their doors, and it was beautiful, was a paradise on earth in terms of fresh water. The town got their fresh water directly from one of the largest freshwater lakes in America. They didn't even filter it. That's how clean the water was. But anyway, the entire town changed because, well, everybody, including some ne'er-do-wells, went up there to be safe.
+Oh, the real estate agents loved me. There were approximately 3,000 people that moved to that town. I'm not kidding either. And the town went from a place where nobody ever locked their doors, and it was beautiful. It was a paradise on earth in terms of fresh water. The town got their fresh water directly from one of the largest freshwater lakes in America. They didn't even filter it. That's how clean the water was. But anyway, the entire town changed because, well, everybody, including some ne'er-do-wells, went up there to be safe.
 
 [01:45:01] Art Bell:  
 Ed, can I please request a project? I'd like you to look at the energy situation at oil and oil prices and our most immediate future in that area.
@@ -922,7 +922,7 @@ Yeah, I think we have to qualify that particular project a little bit more. But 
 Okay. All right. Very good. But in general, peak oil-have we reached it? Are prices going to continue up, or are we just sort of in a speculative mess right now?
 
 [01:46:47] Edward A. Dames:  
-Okay. I'll attend to that
+Okay. I'll attend to that.
 
 [01:46:49] Art Bell:  
 Because I think our very immediate economic future is dependent on the answer to that question. So I'd appreciate it. And then of course we've got this disease thing that you have never stopped talking about, and now you think that the disease you saw all those years ago is H five N one.
@@ -1112,7 +1112,7 @@ Hello, Art. Hello, Ed. How are you?
 Good, thank you.
 
 [02:02:55] Caller 6 (Gerald):  
-Yeah, I called a I called you a couple of years ago, Art. That's when Ed's phone went dead. He said it's never happened before, and he said something happened to Ed. And I was never able to talk with him. And then he came on to call later. But how you doing, Ed?
+Yeah, I called a I called you a couple of years ago, Art. That's when Ed's cell phone went dead. He said it's never happened before, and he said something happened to Ed. And I was never able to talk with him. And then he came on a call later. But how are you doing, Ed?
 
 [02:03:11] Edward A. Dames:  
 I'm good. My cell phone went dead.
@@ -1154,7 +1154,7 @@ The $2 million lawsuit. You got slapped with a $2 million judgment.
 No, I. I don't remember this.
 
 [02:03:54] Caller 6 (Gerald):  
-I know that you think that I don't know that I help you, but now I do.
+I know that you think that I don't know that I helped you, but now I do.
 
 [02:03:59] Art Bell:  
 Okay. In what way did you assist him, caller?
@@ -1166,13 +1166,13 @@ I first time I met Ed was at this Mindazzle workshop just south of LAX.
 Okay, let me say it again. Rather than giving us the whole history, in what way did you assist him?
 
 [02:04:19] Caller 6 (Gerald):  
-I gave him a stack of papers asking him to help me the first time I met Ed. The top sheet of papers on that stack of papers was a photocopy of a certified mail receipt. I sent to Ed when he was at PSI TECH in Maui supposedly asking him for help. Well, I never got a response from that, even though somebody signed for it. And I, as far as I know, that could have been his vice president at PSI TECH, the one that sued him for $2 million, and it resulted. It went beyond a lawsuit and actually slapped Ed with the $2 million judgment. The judge in the state of Washington said, "You either turn over boxes of records that you broke in a condo in Beverly Hills, along with that was his colleague, and stole from her."
+I gave him a stack of papers asking him to help me the first time I met Ed. The top sheet of papers on that stack of papers was a photocopy of a certified mail receipt that I sent to Ed when he was at PSI TECH in Maui supposedly asking him for help. Well, I never got a response from that, even though somebody signed for it. And I, as far as I know, that could have been his vice president at PSI TECH, the one that sued him for $2 million, and it resulted. It went beyond a lawsuit and actually slapped Ed with the $2 million judgment. The judge in the state of Washington said, "You either turn over boxes of records that you broke in a condo in Beverly Hills, along with that was his colleague, and stole from her."
 
 [02:05:07] Art Bell:  
 Okay, you're still not answering the question.
 
 [02:05:10] Caller 6 (Gerald):  
-You got to pay two million dollars.
+You got to pay $2 million.
 
 [02:05:11] Art Bell:  
 Okay.
@@ -1265,7 +1265,7 @@ I don't know if it's prophylaxis. I will tell you a personal, my personal story.
 Check with your doctor before doing anything that you're hearing about here. But Doctor Doom. Absolutely. All right. Let's go to Ray in Gainesville, Florida, who needs to turn his radio down first. Ray, you're on the air with Major Ed Dames.
 
 [02:11:59] Caller 10 (Ray):  
-Yeah, I had it on speakerphone to try to keep the from frying my brain on the solar on the cell phone. Okay. Like I wanted to ask about the moon first. A couple of comments about the ozone layer. First off, I believe the sun puts out electrons rays, which boost the ozone layer, and also because I think worldwide we're having a drought. There's not as many thunderstorms, and thunderstorms. You know, the lightning is a great generator of ozone, and if we're not getting as many lightning strikes, then I think that's reducing the ozone layer. Is that correct?
+Yeah, I had it on speakerphone to try to keep the phone from frying my brain on the solar on the cell phone. Okay. Like I wanted to ask about the moon first. A couple of comments about the ozone layer. First off, I believe the sun puts out electrons rays, which boost the ozone layer, and also because I think worldwide we're having a drought. There's not as many thunderstorms, and thunderstorms. You know, the lightning is a great generator of ozone, and if we're not getting as many lightning strikes, then I think that's reducing the ozone layer. Is that correct?
 
 [02:12:40] Edward A. Dames:  
 I don't know. I'm not a geophysicist.
@@ -1274,7 +1274,7 @@ I don't know. I'm not a geophysicist.
 I don't know either. It's an it they certainly lightning strikes generate ozone. Whether it gets to the ozone layer is an entirely separate question. I don't.
 
 [02:12:51] Caller 10 (Ray):  
-Well, it's lighter than air, so it goes up. Now, my comment about the moon is: I personally believe that the moon is getting larger. I think it's going to dip down. It's not going to. It's not going to be like its concretion of Earth, but it's.
+Well, it's lighter than air, so it goes up. Now, my comment about the moon is: I personally believe that the moon is getting larger. I think it's going to dip down. It's not going to. It's not going to be like it's going to crash into the Earth, but it's-
 
 [02:13:03] Art Bell:  
 You think the? Wait a minute! Whoa, whoa, whoa! You think the Earth, the moon is getting larger?
@@ -1298,7 +1298,7 @@ Yeah, I know it has an elliptic orbit. Certain times a year, it gets larger. But
 But also the apparition, of course, changes in size the year to year and month to month. But I don't know about the mass. I think scientists would have detected that. And had the mass changed, our Clementine mission would have been bye bye. The Air Force's NASA's Clementine mission mapping the Moon and spacecraft would be in big trouble. They're very sensitive to gravitational changes.
 
 [02:14:05] Art Bell:  
-That's something. But Moon is getting bigger. That's just based on sort of a casual observation. I mean, going out your back door and going, oh my God, look at it tonight.
+That's something. The moon is getting bigger. That's just based on sort of a casual observation. I mean, going out your back door and going, oh my God, look at it tonight.
 
 [02:14:13] Edward A. Dames:  
 Actually, the apparition does change.
@@ -1371,10 +1371,10 @@ Well, let's induce you quickly.
 Thank you. I'd appreciate your vote.
 
 [02:19:51] Caller 12 (Robin):  
-And also, Ed, I wanted to wish you all the happiness in the world on your wedding. I think when last we heard from you, you were going to say I do, and you've done.
+And also, Ed, I wanted to wish you all the happiness in the world on your wedding. I think when last we heard from you, you were going to say "I do," and you've done.
 
 [02:20:04] Art Bell:  
-When do you say I do? Or have you already?
+When do you say "I do"? Or have you already?
 
 [02:20:06] Edward A. Dames:  
 Probably August.
@@ -1386,7 +1386,7 @@ August.
 Okay. Oh, okay.
 
 [02:20:09] Edward A. Dames:  
-I sent Art a photo of my fiancee.
+I sent Art a photo of my fiancée.
 
 [02:20:11] Art Bell:  
 Yes, he did.
@@ -1398,13 +1398,13 @@ All best wishes.
 Beautiful gal.
 
 [02:20:15] Caller 12 (Robin):  
-I would hope so. Okay, here my questions. My questions are: with the satellites going down, I mean, what do you recommend, Ed? What is the best way for us to hold our money or have our money in the mattress as gold? Not in the bank, gold, cold cash.
+I would hope so. Okay, here are my questions. My questions are: with the satellites going down, I mean, what do you recommend, Ed? What is the best way for us to hold our money or have our money in the mattress as gold? Not in the bank, gold, cold cash.
 
 [02:20:38] Edward A. Dames:  
 No, no, and not cash really is problematic. I would have to say, if gold or silver, okay, numismatics.
 
 [02:20:50] Caller 12 (Robin):  
-Okay, all right. So basically, you know, when you save up enough, get gold or
+Okay, all right. So basically, you know, when you save up enough, get gold or-
 
 [02:20:56] Art Bell:  
 He says gold coins.
@@ -1437,7 +1437,7 @@ Hello.
 Hello, Charles.
 
 [02:22:28] Caller 13 (Charles):  
-Hello. I just had a comment to make earlier. He mentioned about the storms and everything going on, and the RV that you do is absolutely correct regarding what the Bible has to say as far as calling those things that are not as though they were, and you know, faith being the strongest substance known to man, because it says faith is the substance or the evidence things unseen.
+Hello. I just had a comment to make earlier. He mentioned about the storms and everything going on, and the RV that you do is absolutely correct regarding what the Bible has to say as far as calling those things that are not as though they were, and you know, faith being the strongest substance known to man, because it says faith is the substance or the evidence of things unseen.
 
 [02:22:59] Edward A. Dames:  
 That's right.
@@ -1497,7 +1497,7 @@ No.
 Is it-
 
 [02:24:34] Edward A. Dames:  
-Negative. Everybody is born with the same innate faculty, and we can teach that. Just if everybody is born with the ability to run or play basketball or ride a bicycle to the degree that they actually do that is up to them to make that decision about whether they want to do it or not. And yes, some people are born with a natural talent, so others can be above average in their performance.
+Negative. Everybody is born with the same innate faculty, and we can teach that. Just as if everybody is born with the ability to run or play basketball or ride a bicycle to the degree that they actually do that is up to them to make that decision about whether they want to do it or not. And yes, some people are born with a natural talent, so others can be above average in their performance.
 
 [02:24:57] Caller 14 (C.J.):  
 Okay, I appreciate that, and I'll let you get back to the other callers. Thank you, Art.
@@ -1584,16 +1584,16 @@ To make a long story short, yes.
 Okay, Harry in Texas, you're on the air with Major Ed Dames.
 
 [02:28:08] Caller 17 (Harry):  
-Thank you, thank you, Art. Congratulations, my daughter just got married. The time goes very fast, so enjoy while you can.
+Thank you, thank you, Art. Congratulations, my daughter just got married. The time goes very fast, so enjoy it while you can.
 
 [02:28:14] Art Bell:  
 Sure does.
 
 [02:28:15] Caller 17 (Harry):  
-Hey, first I want to share off an observation. I have a ranch down in South Texas, and we had an earthquake in Falls City, about seven miles from my place. And my brother had called me to tell me about it. He'd read it in the paper. I wasn't aware of it, and in the same conversation, I shared with him. I said, "You know, I was out there around the stock tank, and it's a small stock tank for watering the cattle, and I had never seen such a sight. There were thousands and thousands of very large frogs lined up along the bank, as close together as they could possibly be. And then the rest of them were in the water, and I never really connected it until I heard about the China and the frog or toad situation. I was wondering that earthquake happened just before the one in the Midwest, and then about a week later, the one in Nevada. But just wanted to share that observation. I thought it's kind of interesting. Beyond that, would you agree that technology and science has been to the detriment of society in this respect of humanity, because before we relied on science and technology to lull us into this false sense of security, humanity societies evolved with what was around them, their ecology, the environment. As things change, they learned how to change with it, and we've lost that possibility now.
+Hey, first I want to share off an observation. I have a ranch down in South Texas, and we had an earthquake in Falls City, about 7 miles from my place. And my brother had called me to tell me about it. He'd read it in the paper. I wasn't aware of it, and in the same conversation, I shared with him. I said, "You know, I was out there around the stock tank, and it's a small stock tank for watering the cattle, and I had never seen such a sight. There were thousands and thousands of very large frogs lined up along the bank, as close together as they could possibly be. And then the rest of them were in the water." And I never really connected it until I heard about the China and the frog or toad situation. I was wondering that earthquake happened just before the one in the Midwest, and then about a week later, the one in Nevada. But just wanted to share that observation. I thought it was kind of interesting. Beyond that, would you agree that technology and science has been to the detriment of society in this respect of humanity, because before we relied on science and technology to lull us into this false sense of security, humanity societies evolved with what was around them, their ecology, the environment. As things change, they learned how to change with it, and we've lost that possibility now.
 
 [02:29:38] Edward A. Dames:  
-We become generalists for one thing. In terms, each scientist has become. I'm sorry, we become specialists. Scientists have lost the forest, the trees. They're not naturalists anymore. The naturalists, two centuries ago, were philosophers as well as theologians. But I think that personal opinion that our technology is so far ahead of our spirituality. There's almost a break. We've lost contact with ourselves.
+We've become generalists for one thing. In terms of each scientist has become- I'm sorry, we've become specialists. Scientists have lost the forest, the trees. They're not naturalists anymore. The naturalists, two centuries ago, were philosophers as well as theologians. But I think that personal opinion that our technology is so far ahead of our spirituality. There's almost a break. We've lost contact with ourselves.
 
 [02:30:05] Caller 17 (Harry):  
 Yes, I'd agree with that. I'd agree with that. Well, thank you for your interview tonight. It was very interesting.
@@ -1602,7 +1602,7 @@ Yes, I'd agree with that. I'd agree with that. Well, thank you for your intervie
 Thank you, sir, and have a good morning, East of the Rockies, Mississippi. Cal, you're on the air.
 
 [02:30:17] Caller 18 (Cal):  
-Hi, I'm so glad to get through to you. I really appreciate it's great talking to you. All right, I've had a really rough time since Hurricane Katrina, and we've tried to get back on our feet here. We have a small farm, and we raise cattle and sheep and goats and various animals. I'm wondering if Major Dames sees any future for such an agricultural enterprise in face of all the problems. Is there a future for animal husbandry in the United States?
+Hi, I'm so glad to get through to you. I really appreciate it's great talking to you, Art. I've had a really rough time since Hurricane Katrina, and we've tried to get back on our feet here. We have a small farm, and we raise cattle and sheep and goats and various animals. I'm wondering if Major Dames sees any future for such an agricultural enterprise in face of all the problems. Is there a future for animal husbandry in the United States?
 
 [02:30:44] Edward A. Dames:  
 Well, you're talking to a vegan for one thing, so I'm a little bit biased.
@@ -1647,7 +1647,7 @@ All right, we don't have a lot of time left. Almost none. Reno, Nevada. Jackson,
 Yeah, hi. This is Jackson. I have a question for Major Dames. Is there any particular reason that you moved out of the United States and live in the Ukraine?
 
 [02:32:55] Art Bell:  
-Because that's where his girlfriend is, his fiancee. Other than that, Ed, any other reason?
+Because that's where his girlfriend is, his fiancée. Other than that, Ed, any other reason?
 
 [02:33:01] Edward A. Dames:  
 No, I've always wanted an excuse to learn Russian. I speak fluent Chinese, but now I'm learning Russian. Ya nemnogo ponimayu po-russki.
