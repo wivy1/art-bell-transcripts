@@ -890,4 +890,5 @@ Yeah, good. Thanks, Art.
 [01:26:16] Art Bell:  
 Thanks, John. Bye-bye. That's Doctor John Mack, and I am sorry, we are absolutely out of time. Only enough time for me to tell you that we would, of course, love to have you order a copy of this program, a very informative program with Doctor Mack, or any other Dreamland program that we have aired in the entire series. You can do so 24 hours a day by calling area code 503-664-7966. 503-664-7966. Thank you, and good night.
 
+[01:27:05] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
