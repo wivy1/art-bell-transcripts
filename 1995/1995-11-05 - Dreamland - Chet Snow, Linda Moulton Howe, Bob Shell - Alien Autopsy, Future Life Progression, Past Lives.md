@@ -313,7 +313,7 @@ Now what she was telling me was she was still very much involved with her identi
 [00:31:07] Art Bell:  
 All right, what I want you to - we got to take a quick break here, but when we come back, what I would like to know is how you are so sure, so that that experience you had with your grandmother was in fact your grandmother and not some unknown segment of your own mind settling out with itself, so to speak. So anyway, we'll be back in just a moment. You're listening to Dr. Chet Snow on Dreamland.
 
-I once had a cat. This is going to sound stupid to a lot of people. I don't care. I once had a cat named Jesu. Jesu was my closest friend, and Jesu died in my arms. And there are times when I have felt this cat's presence around me. Now, I have no way of knowing, really, whether this presence that I feel are the memories kept alive in my mind, and the longing that I still feel for this pet of mine that I was so close to.
+I once had a cat. This is going to sound stupid to a lot of people. I don't care. I once had a cat named Yaesu. Yaesu was my closest friend, and Yaesu died in my arms. And there are times when I have felt this cat's presence around me. Now, I have no way of knowing, really, whether this presence that I feel are the memories kept alive in my mind, and the longing that I still feel for this pet of mine that I was so close to.
 
 And so, Dr. Snow, I'm going to ask you, in essence, the same question with regard to your grandmother. Sir, how do you know what part of this was so real and so certain, or what even anecdotal proof is there that your grandmother was not a figment of your imagination?
 
