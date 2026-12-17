@@ -5,9 +5,9 @@
 **Topics:** Fire Predictions, Missing Bees, Torsion Field Physics  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the Earth's time zones. Prolific as they are, each and every one covered by the largest program of its type in the world, Coast to Coast AM. I'm Art Bell. It's my honor and privilege to be escorting you through the weekend. It's great to be here. The webcam photograph tonight I call simply " Three Sleeping Beauties," and I'm sure you can figure that one out for yourself. I got an interesting, just very simple little note from somebody. Despite the hyperdimensional aspect of what is going to be later said about the bees, I'm sure this gentleman says, " Art up here in Canada, there's lots of honey bees, more than I've ever seen before this early. Could it be that global warming is making them migrate farther north?" Jim in Alberta. You know that's as good a guess as any. And that's all we can do about the bees right now is guess because nobody really knows for sure. There is one thing I do know for sure, and that is that Evelyn Paglini is incredible. She'll be coming up in a moment, and all I can tell you, she's beginning to scare me. She was on the air a couple of several years ago and called for a year of rain and flooding, and oh God, did we get that? And I thought, right on. Then she came on the program, prior to Katrina, and said there was going to be a terrible flooding event that would displace tens or hundreds of thousands of people that wouldn't go back home. She called Katrina, and I thought, well, that's incredible, but two, you know, two could be just two incredible hits, right? Then she came on the air, and said there would be a lot of what I call headshakers, school shootings, people shooting, young people shooting each other in numbers that we've never seen before. I think I played the audio of that one for you recently. And then, oh my God, Virginia Tech happened. Well, that's three. And then I went, oh my God, this is the most accurate woman we've ever had on the program. And I originally had her on because she was a witch, a real- Well, I said originally when I solicited her, a broom-riding, cauldron-stirring witch, but a real witch, and that she is. And then she came on the program fairly recently, as I was giving her kudos for the horrible incident at Virginia Tech, calling it. And she said, " Art, what's directly ahead is fire. Fire, you just won't believe the fire."
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the Earth's time zones. Prolific as they are, each and every one covered by the largest program of its type in the world, Coast to Coast AM. I'm Art Bell. It's my honor and privilege to be escorting you through the weekend. It's great to be here. The webcam photograph tonight I call simply "Three Sleeping Beauties," and I'm sure you can figure that one out for yourself. I got an interesting, just very simple little note from somebody. Despite the hyperdimensional aspect of what is going to be later said about the bees, I'm sure this gentleman says, "Art, up here in Canada, there's lots of honey bees, more than I've ever seen before this early. Could it be that global warming is making them migrate farther north?" Jim in Alberta. You know that's as good a guess as any. And that's all we can do about the bees right now is guess because nobody really knows for sure. There is one thing I do know for sure, and that is that Evelyn Paglini is incredible. She'll be coming up in a moment, and all I can tell you, she's beginning to scare me. She was on the air a couple of several years ago and called for a year of rain and flooding, and oh God, did we get that? And I thought, right on. Then she came on the program, prior to Katrina, and said there was going to be a terrible flooding event that would displace tens or hundreds of thousands of people that wouldn't go back home. She called Katrina, and I thought, well, that's incredible, but two, you know, two could be just two incredible hits, right? Then she came on the air, and said there would be a lot of what I call headshakers, school shootings, people shooting, young people shooting each other in numbers that we've never seen before. I think I played the audio of that one for you recently. And then, oh my God, Virginia Tech happened. Well, that's three. And then I went, oh my God, this is the most accurate woman we've ever had on the program. And I originally had her on because she was a witch, a real- Well, I said originally when I solicited her, a broom-riding, cauldron-stirring witch, but a real witch, and that she is. And then she came on the program fairly recently, as I was giving her kudos for the horrible incident at Virginia Tech, calling it. And she said, "Art, what's directly ahead is fire. Fire, you just won't believe the fire."
 
-Let me read you from the Associated Press. Just hours ago, the headline is " Extreme Weather Fire Befalls Nation." New York: Nature's fury made life miserable Wednesday, from one end of the nation to the other, with people forced out of their homes by wildfires near both coasts and the Canadian border, and by major flooding in the Midwest. And although the calendar still said spring, the first named storm of the year was whipping up surf on the beaches of the southeast. A week-old fire in southern Georgia had become the state's biggest on record, charring 167 square miles of forest and swamp. Smoke and a dusting of ashes filled the air through much of Florida and southeastern Georgia. The haze over most of Florida even closed several highways, sent people with breathing problems indoors. On the west coast, in plain view of many Los Angeles residents, blaze had covered more than 800 acres in the city's sprawling Griffith Park, behind the iconic Griffith Observatory. The danger to homes south of the park had eased Wednesday. Many of the hundreds of residents evacuated overnight were allowed to return. However, fire officials warned it could still change. In the southeast, a wildfire in northern Florida's Bradford County forced the evacuation of 250 homes. The fire blackened 16,000 to 18,000 acres, was 20% contained only. The Florida governor said the state had more than 200 active fires Wednesday that had charred a total of 78 square miles. Officials in southeastern Georgia issued a mandatory evacuation Wednesday for an area including the town of Moniac, saying that by early Thursday it may be in the path of a 107,000-acre blaze in the Okefenokee National Wildlife Refuge, the largest recorded blaze in Georgia history. Another fire that started in Georgia crossed into Florida, threatened the small town of Taylor, but Baker County Sheriff Joey Dobson said Wednesday the wind appeared to have moved the blaze past the town, not out of the woods yet. There, smoke from those fires spreading across wide areas of Florida as wind circulated around subtropical storm Andrea, centered about 100 miles off the Georgia coast, with top sustained winds of 45 miles an hour. Actually, that's an extratropical. Andrea didn't seem to be much of a threat, according to the National Hurricane Center. Wind, with the wind, of course, would not do the fires any good at all in a moment.
+Let me read you from the Associated Press. Just hours ago, the headline is "Extreme Weather, Fire Befalls Nation." New York: Nature's fury made life miserable Wednesday, from one end of the nation to the other, with people forced out of their homes by wildfires near both coasts and the Canadian border, and by major flooding in the Midwest. And although the calendar still said spring, the first named storm of the year was whipping up surf on the beaches of the southeast. A week-old fire in southern Georgia had become the state's biggest on record, charring 167 square miles of forest and swamp. Smoke and a dusting of ashes filled the air through much of Florida and southeastern Georgia. The haze over most of Florida even closed several highways, sent people with breathing problems indoors. On the west coast, in plain view of many Los Angeles residents, blaze had covered more than 800 acres in the city's sprawling Griffith Park, behind the iconic Griffith Observatory. The danger to homes south of the park had eased Wednesday. Many of the hundreds of residents evacuated overnight were allowed to return. However, fire officials warned it could still change. In the southeast, a wildfire in northern Florida's Bradford County forced the evacuation of 250 homes. The fire blackened 16,000 to 18,000 acres, was 20% contained only. The Florida governor said the state had more than 200 active fires Wednesday that had charred a total of 78 square miles. Officials in southeastern Georgia issued a mandatory evacuation Wednesday for an area including the town of Moniac, saying that by early Thursday it may be in the path of a 107,000-acre blaze in the Okefenokee National Wildlife Refuge, the largest recorded blaze in Georgia history. Another fire that started in Georgia crossed into Florida, threatened the small town of Taylor, but Baker County Sheriff Joey Dobson said Wednesday the wind appeared to have moved the blaze past the town, not out of the woods yet. There, smoke from those fires spreading across wide areas of Florida as wind circulated around subtropical storm Andrea, centered about 100 miles off the Georgia coast, with top sustained winds of 45 miles an hour. Actually, that's an extratropical. Andrea didn't seem to be much of a threat, according to the National Hurricane Center. Wind, with the wind, of course, would not do the fires any good at all in a moment.
 
 And then, of course, you know the emails began to pile in. Tim in Columbia, South Carolina, Evelyn Paglini foresaw the Virginia Tech shootings. And as I'm sure you recall, also saw a lot of fire in the year ahead. As I write this, there are wildfires burning in Florida, Georgia, Minnesota, and California. Evelyn is good. I wish she'd be wrong once in a while, but she's good. Dear Mr. Bell, Miss Paglini was really more than correct with her fire prediction. I tape whenever you're on the radio using my VersaCorder. Seldom has anyone in the program had a higher veracity in prediction. It seems as if fires have occurred over large areas, new ones becoming frequent. So in a moment, this incredible woman comes back. Dr. Evelyn Paglini, parapsychologist, is one of the leading authorities on the occult and the supernatural, in the U.S. Doesn't claim to be a psychic, but she's got a better record than any claimed psychic we've had on the air. Born into a centuries-old family of practitioners of the occult, and at the age of four, her grandfather began teaching her natural magic. She's a, well, psychic, metaphysical teacher. So I guess in a way she claims it. Lecturer, consultant, doctor of divinity, and spiritual warrior. She's a research investigation organization all by herself. Has been called up many times by law enforcement agencies to help out. But the predictions that she's made right here on this program are now beyond any possibility of chance. In a moment, Evelyn Paglini. Evelyn Paglini, welcome back.
 
@@ -63,7 +63,7 @@ Well, that doesn't surprise me. That really, it doesn't surprise me. With the ch
 And that's the kind of suffering I'm seeing, and the kind of devastation. And I'm saying, the only thing I could do is warn,
 
 [00:12:34] Art Bell:  
-Yeah,
+Yeah.
 
 [00:12:34] Evelyn Paglini:  
 And hope to God that it's not as bad as I'm seeing it, that it's only going to be in a certain area and it can be handled. But sometimes, what I'm seeing is not in just a small vicinity.
@@ -117,7 +117,7 @@ Maybe FEMA should be consulting with you professionally. I'm not joking. I mean,
 They had better be ready for the next two years, and that's not talking about the rest. I'm talking about just now. They better get a handle on it because what's coming between now and 2012, I don't even want to talk about.
 
 [00:15:51] Art Bell:  
-Well, let's try this. If you were to be in charge of positioning FEMA resources over the next year or two, where would you put the majority?
+Well, let's try this. If you were to be in charge of positioning FEMA resources over the next year or two, where would you put the majority of FEMA?
 
 [00:16:01] Evelyn Paglini:  
 I put them all along the Gulf Coast as well as the Central Plains.
@@ -282,7 +282,7 @@ I don't know if it's accidental or not, but I felt deliberate. And I'm not sure 
 Any idea where it begins?
 
 [00:26:17] Evelyn Paglini:  
-Here,
+Here.
 
 [00:26:21] Art Bell:  
 We get it here in the United States?
@@ -306,7 +306,7 @@ No, no, no.
 You mentioned,
 
 [00:26:38] Evelyn Paglini:  
-And people ask me about the economy. I says, Are you kidding me? You want me to talk about the economy too?
+And people ask me about the economy. I says, "Are you kidding me? You want me to talk about the economy too?"
 
 [00:26:43] Art Bell:  
 You mentioned the time between now and 2012.
@@ -324,7 +324,7 @@ Well, we're going to have to muster up enough knowledge and fortitude in order t
 Recommendations for people. Forget governments. What
 
 [00:27:36] Evelyn Paglini:  
-Preparation? Get your communities going. Get your shelters going. Get your food, personal going. Get everything that is necessary for survival.
+Preparation? Get your communities going. Get your shelters going. Get your food personnel going. Get everything that is necessary for survival.
 
 [00:27:48] Art Bell:  
 So, put some food away, put some water away, put away the things you're going to need to live.
@@ -345,7 +345,7 @@ Yes.
 I had called once before an oil interruption, and I was right. And that was when Katrina happened. Well, we have another oil interruption, and it's not going to be caused by weather.
 
 [00:28:39] Art Bell:  
-Okay,
+Okay.
 
 [00:28:40] Evelyn Paglini:  
 That's enough.
@@ -354,7 +354,7 @@ That's enough.
 All right, that's more than enough. Thank you. Solomon in Vancouver, Canada. You're on with Evelyn Paglini.
 
 [00:28:48] Caller 1 (Suliman):  
-How are you doing, Art. It's Suliman, the world event psychic. How are you doing, Paglini?
+How are you doing, Art? It's Suliman, the world event psychic. How are you doing, Paglini?
 
 [00:28:53] Evelyn Paglini:  
 Hi.
@@ -378,7 +378,7 @@ Good evening.
 All the best to you, Art, and to Airyn.
 
 [00:30:33] Art Bell:  
-Thank you
+Thank you.
 
 [00:30:33] Caller 2 (Deborah):  
 For the new little coming baby. Evelyn, My question tonight is: I'd like to know when you get the spirits and look insightful to things. If you have felt or are going to feel something towards what Art had mentioned on previous programs as this fish incident, the disappearance of fish. And what I wanted to ask you was that we had a news blurb tonight that was saying that the fish now is showing some sort of blood poisoning from the inside out, and it's saying do not eat the fish if you see them in these lakes and streams, and they are dying. Thank you.
@@ -435,7 +435,7 @@ Okay, Larry in Fort Lauderdale, Florida.
 Hi, all. We're down here with smoke, drought, and everything else. And the reason I called before I get to it, I wanted to just make one comment. I think that the major riots you're seeing could be normal civilians fighting over bottled water. Water in Florida. They've hinted that we may even have to go to that because it's so bad. So when you mentioned riot, that came to my mind.
 
 [00:33:43] Art Bell:  
-Wow,
+Wow.
 
 [00:33:44] Evelyn Paglini:  
 Yeah, it's a possibility.
@@ -474,7 +474,7 @@ I have a question about: Do you see anything happening up in South Dakota in our
 No, honey. I'm sorry. I have not really put my mind in that direction. I wish I had, and if I do, believe me, the next time I'm on, I will mention it.
 
 [00:36:14] Art Bell:  
-Yeah, going to be a lot of people asking about that. That's kind of why I said, do you see any general safe places to be through all of this? Well, you don't really.
+Yeah, going to be a lot of people asking about that. That's kind of why I said, "Do you see any general safe places to be through all of this?" Well, you don't really.
 
 [00:36:25] Evelyn Paglini:  
 Well, yeah, like maybe Montana, okay, and Wyoming, and certain parts of Colorado, certain parts of Massachusetts, Minnesota. There are certain areas, but because of what I'm getting, the map has been going wild on me. I'm worried, okay, about Seattle, I'm worried about the coast, not just California. Only because of what I'm seeing, and I don't-I'm not getting it all clear, Art. I don't know if it's just flooding or if it's just huge waves or if it's being caused by an earthquake. It's not giving me enough.
@@ -486,7 +486,7 @@ Okay, Mick in London, England. You're on with Evelyn Paglini.
 Hi, Art. Thanks for taking my call again. Listening to you on 88 FM Kberg Radio Internet related stream. Evelyn, it's quite a basic question for you, really. How do how does the average person stop having visions of the future? Frankly, I'm worried about seeing these things. I could do without it.
 
 [00:37:31] Evelyn Paglini:  
-Well, you know, it's to me. I would say not to worry about seeing those dreams because they're coming to you in order to give you warning for you to help yourself and your family and your loved ones and your friends. And so, to me, I would write down whatever it is that you're perceiving, and I would tell as many people as you can, as I am trying to do. Okay,
+Well, you know, it's to me. I would say not to worry about seeing those dreams because they're coming to you in order to give you warning for you to help yourself and your family and your loved ones and your friends. And so, to me, I would write down whatever it is that you're perceiving, and I would tell as many people as you can, as I am trying to do. Okay.
 
 [00:37:56] Art Bell:  
 But in his behalf, what if he really doesn't want it?
@@ -552,7 +552,7 @@ I didn't start out from that position. I, like everybody else, have been kind of
 Well, you know, they couldn't make the accusation that she was inaccurate, so they're left to that.
 
 [00:42:33] Richard C. Hoagland:  
-Well, there are desperate people who they really can't handle. Is that old line from A Few Good Men? They can't handle the truth,
+Well, there are desperate people who they really can't handle. Is that old line from A Few Good Men? They can't handle the truth.
 
 [00:42:42] Art Bell:  
 Right?
@@ -561,7 +561,7 @@ Right?
 And we're dealing in a situation where there's a rising curve of changes in every direction. I mean, you called it. I don't know how you did it. You probably have sources, but you wrote a whole book called "The Quickening," pointing toward exactly what we're looking at now and what we're going to be seeing in a rising curve as we get closer to this nodal point, this date of 2012. And there are times when I'm saying to myself, "How the heck did he know?" Because when you and I started talking about stuff, which was what 10, 15 years ago,
 
 [00:43:15] Art Bell:  
-Sure,
+Sure.
 
 [00:43:16] Richard C. Hoagland:  
 We were at the very beginning. You had to really have your radar way out there on the distant time horizon to note that life was not going on as it had been.
@@ -570,7 +570,7 @@ We were at the very beginning. You had to really have your radar way out there o
 Intuition, intuition, Richard. That's all it was. Intuition. I felt it coming.
 
 [00:43:33] Richard C. Hoagland:  
-I mean, you're at the center of a spider web. If anybody in those years was going to get an early warning jiggled in the spider web, it would have been you,
+I mean, you're at the center of a spider web. If anybody in those years was going to get an early warning jiggled in the spider web, it would have been you.
 
 [00:43:41] Art Bell:  
 Right?
@@ -597,7 +597,7 @@ You become a night person.
 Well, yeah, because it's also easier to work when you're trying to do intellectual things. You're trying things.
 
 [00:45:00] Art Bell:  
-You're trying to think
+You're trying to think.
 
 [00:45:01] Richard C. Hoagland:  
 When you're trying to figure out problems and put pieces together.
@@ -645,7 +645,7 @@ Right.
 Now we have gone through previous, I found out, epidemics of bee disasters back in the fifties and the seventies. There were major waves of catastrophic bee die-offs, where the beekeepers would come out and they would find hives full of dead bees, bees stacked around the hives, dying of pesticides and the mites and the parasites that basically attack them. That's not what's going on with this crisis. This is so X-Files. This is so Chris Carter. This is so, if I may use the term, Star Trek. This is like, or someone basically said, "Scotty, beam them up."
 
 [00:50:45] Art Bell:  
-Yeah,
+Yeah.
 
 [00:50:46] Richard C. Hoagland:  
 And they're all gone. And what's interesting and even weirder is that normally when hives have these problems, they're full of honey, right? And they're full of little bees and pupae and larvae and you know the bee life cycle is going on, and so you've got this city of bees minus these. If they abandon the hive, if they swarm and go away, leaving a few and the queen and all that, they will be attacked by predators in the surrounding ecosystem very quickly. There are worms and there are moths and there are little guys waiting to move in to that incredible rich source of energy, the honey, to basically eat it.
@@ -717,13 +717,13 @@ Yes.
 No one can find any references in any of Einstein's letters, papers, documents, public speeches, to bees. Zero, none, zip, nada. He never said it. But the sentiment is, in fact, true. It's almost like somebody who knew that they could only get publicity if they used a famous name put this out and the net spread it, you know, all around the world. Without the bees in our you know ecosystem in the United States alone, it turns out that about a third of the food that we consume, particularly fruits and vegetables and apples and stuff like that, comes from bee pollination. If we lost the bees,
 
 [00:56:42] Art Bell:  
-Yes,
+Yes.
 
 [00:56:42] Richard C. Hoagland:  
 The domestic honey bee, the big commercial farms
 
 [00:56:45] Art Bell:  
-Disappear,
+Disappear.
 
 [00:56:46] Richard C. Hoagland:  
 Disappear. Then our entire food chain will be extraordinarily negatively impacted, and it will ripple. It's not linear. It's not like oh well, I can live without apples. It's the subtleties. Remember, these are all interrelated systems, and you cannot predict a linear cause and effect. If something of this magnitude takes hold, and at the moment, the only ray of good news, and this something we'll obviously get into in the next half hour, is that the only honeybees, well, let me back up. The only bees that seem to be radically affected like this,
@@ -753,7 +753,7 @@ All right. Well, look. What's the difference between the way the organic bees ar
 Well, the first clue I had was in an article in the Economist, which is the first paper listed or the first reference listed in our bee paper that will be posted, because the Economist made again. I knew nothing about how bee stuff went on until I started researching, and what I found is that we have this incredible migratory, corporate Henry Ford assembly line approach to where they truck millions of bees on big you know semis flatbeds
 
 [00:59:36] Art Bell:  
-Right
+Right.
 
 [00:59:37] Richard C. Hoagland:  
 From farm to farm, and they truck them across half the country. You will have a huge semi full of bees from Alabama going to the almond fields in California.
@@ -792,10 +792,10 @@ If something were changed in the environment, because you,
 But it would have to be something recent, Richard, because they've been doing this for years.
 
 [01:02:48] Richard C. Hoagland:  
-Absolutely, that's where the major clue comes in. So, you know, David and I and a couple other people that we're working with on this started comparing notes, and I said, you know, it's got to be what I've been saying all along, possibly a change in the physics. So I started doing bee research. I started looking up, you know, websites and looking at people who've been, you know, working with bees all their lives, who've done exquisite literature searches, who have massive databases on their sites going back literally hundreds of years to where bees were domesticated. I mean, you know, the domestic honeybee is not native; it comes from Europe. It was brought over in the 1600s, and it was first domesticated in Europe. And actually, it was domesticated originally in Egypt. You know, we have data going back that far, and the practices have not really changed very much up until the last couple hundred years.
+Absolutely, that's where the major clue comes in. So, you know, David and I and a couple other people that we're working with on this started comparing notes, and I said, "You know, it's got to be what I've been saying all along, possibly a change in the physics." So I started doing bee research. I started looking up, you know, websites and looking at people who've been, you know, working with bees all their lives, who've done exquisite literature searches, who have massive databases on their sites going back literally hundreds of years to where bees were domesticated. I mean, you know, the domestic honeybee is not native; it comes from Europe. It was brought over in the 1600s, and it was first domesticated in Europe. And actually, it was domesticated originally in Egypt. You know, we have data going back that far, and the practices have not really changed very much up until the last couple hundred years.
 
 [01:03:45] Art Bell:  
-Couple of hundred years,
+Couple of hundred years.
 
 [01:03:46] Richard C. Hoagland:  
 A couple hundred years out of thousands of years that man has lived with bees.
@@ -861,13 +861,13 @@ But a honeycomb geometry is consistent whether they're organic or trucked about,
 Ah, but it isn't. That's what I found. It's not. It's the same geometry, but what the corporate folks have done, and they basically done it out of the profit motive to make the bee industry more productive, more successful, more above the bottom line versus below the bottom line. All that stuff. Starting a couple hundred years ago, they started turning out on machines what they call foundation, which is basically an artificial template where you have a machine that in a matrix, probably metal. It can be plastic now. They stamp out what's called foundation honeycomb.
 
 [01:09:45] Art Bell:  
-Okay,
+Okay.
 
 [01:09:46] Richard C. Hoagland:  
 And the bees are they. They put this in these wooden structures, the hives, and the bees build their natural honeycomb with wax,
 
 [01:09:55] Art Bell:  
-Right,
+Right.
 
 [01:09:55] Richard C. Hoagland:  
 On this foundation.
@@ -945,7 +945,13 @@ I remember something about
 They were getting in there. They were dying because they can't find their way out, and they have no food and water and all that, but they weren't decomposing. The reason back engineering this is that the frequency of the torsion field of the pyramid is such that it does not permit bacteria to live. It basically is a place where those life forms do not resonate. They are dissonant with the background field of the pyramid in the torsion model.
 
 [01:17:40] Art Bell:  
-But this is nothing you can measure, is it? This is not an energy.
+But this is nothing you can measure, is it?
+
+[01:17:42] Richard C. Hoagland:  
+Oh, yes.
+
+[01:17:42] Art Bell:  
+This is not an energy.
 
 [01:17:43] Richard C. Hoagland:  
 No, no, yes, it is.
@@ -960,7 +966,7 @@ It's because Kozyrev built a whole bunch of detectors. David Wilcock has built d
 All right, can you say they put together detectors that can detect whatever this energy is?
 
 [01:18:43] Richard C. Hoagland:  
-Yes,
+Yes.
 
 [01:18:44] Art Bell:  
 Which should mean that you can tell me what kind of detectors they are and what kind of energy it is.
@@ -987,7 +993,7 @@ Right, right. I've got it.
 And he would put this in a vacuum bell, several meters away, even behind walls. That when he vibrated the spinning gyro, the torsion pendulum would rotate around almost like a locator beacon, one of those old-fashioned radio locator beacons where the antenna would focus on the source of radio waves.
 
 [01:22:15] Art Bell:  
-Right,
+Right.
 
 [01:22:16] Richard C. Hoagland:  
 And it would unerringly point to where the gyro was vibrating. And he realized that there was a physics, theoretical physics underlying this that went all the way back to 1913 to a guy named Dr. Élie Cartan, who came out after Einstein's relativity and produced an additional set of theories that were trying to, shall we say, refine relativity in terms of the properties of space-time, and it became known as the Einstein-Cartan theory. And it predicted that there would be these waves that would be radiated by spinning systems as part of deformed space-time predicted by Einstein's theory.
@@ -1011,7 +1017,7 @@ Well, I was about to ask you, even with the method you described of being able t
 Well, they are not working. The torsion field guys are probably not even aware that there is a relationship between the torsion field physics and the bee problem.
 
 [01:26:16] Art Bell:  
-Okay,
+Okay.
 
 [01:26:17] Richard C. Hoagland:  
 That requires generalists like me and David and others. All right, when we publish this, because the web goes all over, and we're going to make some calls to some of the key leading torsion field guys like Shipov, who was one of the leading lights now in the Soviet Union and in Russia. We're going to get them looking, and there's a whole separate study of honeycombs and how they are interacting with the torsion physics that was done by, as far as I know, only one guy. He's now dead. He was elderly. He was an iconoclast. He was your typical lone genius. You know, he pioneered the idea that bees and honeycombs were doing something that could be detected by detectors. But when he died, nobody picked up on his work. We have it on the web. It'll be part of the references in this series of references in the papers, and people can you know come to their own conclusion. The key thing here is it makes predictions, and one of the predictions is going back to why we got two separate bee tracks a couple hundred years ago between the commercial producers and the organic producers. The commercial producers, for economic reasons, tried to make bigger bees by making bigger honeycomb.
@@ -1035,7 +1041,7 @@ That's right. I'm willing to concede the torsion physics possibility. I'm willin
 Okay. If one looks at this strictly in terms of the waves, if you have little guys living in a honeycomb of a certain size, and the background field changes so that that frequency no longer is
 
 [01:29:29] Art Bell:  
-Sure
+Sure.
 
 [01:29:30] Richard C. Hoagland:  
 Resonantly in step with, then
@@ -1067,10 +1073,7 @@ And well, the bottom line is absolutely 100%. It is so because when I took it in
 And then I decided, was it possible that you could get rid of the castle if the physics was changing the way I've been predicting? The waves are getting higher and higher. The amplitude of this is getting stronger as well as the frequency shifts. You should be able to do it without the castle. So I did it here during the transit of Mercury, and I had Robin literally looking at the computer screen as the as Mercury moved onto the surface of the sun, blocking it from its close orbit, and bingo! Exactly when first contact occurred, when the edge of spinning Mercury, which is rotating every 85 days, 59 days, reached the edge of the sun, which is rotating backwards relative to Mercury every at the equator 27 days, there was this stunning frequency increase, not by a lot, by a few hundredths of a percent, but the accuracy of the tuning fork combination of the Accutron and the computer is down to one or two parts per million, so it's way above signal to noise. And Kozyrev said in his own calculations that these effects are on the order of ten to the minus fourth, ten to the minus fifth, meaning one ten thousandths to one one hundred thousandths of the normal background entropic electromagnetic, gravitational, other forces that objects feel, but if you have a tuned system, meaning two resonant rotating systems, you can increase that signal so that you can detect them easily. And with computer technology now, they're easily measurable. What I haven't done yet, and what I'm trying to figure out a way to do, is to use the tuning fork and measure the beehives, because my prediction is that the beehives that are happy and fine will have one set of frequencies that I can measure, and the beehives that are subject to this sudden, you know, colony collapse disorder, where the bees leave because they can't stand their environment anymore, does that sound kind of familiar to people in L.A. or New York? Have a different frequency, and it should be measurable with the same torsion type detectors that Kozyrev pioneered over fifty years ago.
 
 [01:35:27] Art Bell:  
-And all of this, you think, is occurring simply because of the change in the background frequency?
-
-[01:35:33] Art Bell:  
-Which is made apparent by the change in the construction of the hive.
+And all of this, you think, is occurring simply because of the change in the background frequency, which is made apparent by the change in the construction of the hive?
 
 [01:35:38] Richard C. Hoagland:  
 That's right. Now it turns out that what according to there's a beekeeper whose name I'm not going to talk about on the air tonight because there's some very curious things going on around his activities. He lived in Wyoming. He's got an extraordinary site. We'll be linking the site in the papers. He had done like fifteen years of research, 1,500 experiments with natural beekeeping versus commercial beekeeping standard foundation, and what he discovered was that even the organic beekeepers have gotten bad habits from their commercial friends. Into although they're producing smaller honeycomb and smaller bees, which turn out to be incredibly resistant to the mite problem. When you when what he found was that any bee can be made to reproduce in any size honeycomb without change, except in behavior. In the small honeycomb, the bees will clean the hive and eliminate the mites themselves. You don't have to fumigate. You don't have to put pesticides and fungicides and you know things will attack the parasites. The bees do it themselves. You take those same bees and put them in the large honeycomb; they suddenly forget what to do. There's something in the torsion field which is basically reinforcing their behavior to be good housekeepers.
@@ -1109,10 +1112,10 @@ Oh, question mark. Well, due to both the alignment of the planet with the galact
 All right, hold it right there, Richard. Hold it. Hold it. We'll be right back. Morning, everybody. Tomorrow night, Richard, Professor Richard C. J. Somerville, who is a distinguished professor at Scripps Institution of Oceanography and a climate scientist, is going to be my guest. Very distinguished indeed. One of the top scientists in the area on what's going on with our atmosphere, with global warming and such, is going to discuss the effect of carbon dioxide-that which mankind is pouring into the atmosphere-at a pretty great rate. Now, most of mainstream science right now is convinced, almost to the point of settled science, that this gas that we're putting into the atmosphere is indeed warming our planet. We just had a forecast by NASA that by what is it, 2080, we'll be in the 100 to 110 degree mark in cities like Chicago, Washington, and Atlanta. I don't think too many disagree that the warming now is going on. For years and years they did. Now they're pretty much agreed. I think even Richard would agree the warming is going on. I don't think that he attributes it though to that gas. He thinks the warming is going on on all the planets, and that probably weaves right back into what we were talking about with respect to the bees. That in a moment. Well, okay, a couple of quick things, Richard. First of all, am I right? Would you say that rather than the gases that we're putting into the atmosphere, you feel that not just Earth but all the planets are warming, and you don't feel it's due to the gases that we're emitting, but rather some sort of uniform change in frequency, if you will, that relates right back to this?
 
 [01:40:51] Richard C. Hoagland:  
-Well, it's both. You know, I mean, there's a natural cycle that's going on all over the solar system, and we can look at all the data. I mean, there's over a hundred papers that we referenced in that first series we did back in 2004.
+Well, it's both. You know, I mean, there's a natural cycle that's going on all over the solar system, and we can look at all the data. I mean, there's over 100 papers that we referenced in that first series we did back in 2004.
 
 [01:41:04] Art Bell:  
-Yes,
+Yes.
 
 [01:41:04] Richard C. Hoagland:  
 NASA studies of warming and energy changes and you know phenomenology changes on planets all over the solar system. The most stunning one, of course, is Pluto. Pluto, as you know, is about four billion miles from the sun. It's no longer a planet. Sorry about that. It's leaving the sun. It is in an elliptical orbit, and ever since back in the eighties, it's been moving away from the sun. And that's why there was this big ferment in NASA for years and years and years to get a probe out there while it still had an atmosphere, while whatever atmosphere and global dynamics and weather that it had was still ongoing. Because if you get the probe there too late, it takes you know like ten, twelve years to get there. If you arrive when the whole atmosphere is frozen out and is falling on the ground as snow, then you basically have a dead, you know, ball of rock with some snow on top, and that's not very interesting. So the JPL guys that were trying to get behind the Pluto mission, were really pushing the Congress and the President to get a mission funded, to get out to Pluto while it's still warm enough that there'd be something interesting to observe when they got there. Well, something strange happened on the way to Pluto, as it's getting further from the Sun and should be getting colder and colder, and the atmosphere getting thinner and thinner, and activity going lower and lower. In fact, it's exactly the opposite, Art.
@@ -1121,7 +1124,7 @@ NASA studies of warming and energy changes and you know phenomenology changes on
 Getting warmer.
 
 [01:42:26] Richard C. Hoagland:  
-It's getting warmer. There's more atmosphere. It's fluffier. There's clouds. There's weather. There's changes in light. There's all kind. And by the time you know the New Horizons mission gets there in a few years, end of this decade, it'll be an amazing place. The only problem being, where is the energy coming from? Because a quick calculation shows you that if it was coming from the sun, which is the latest, you know, model in vogue, the latest fad, that you know these all these planetary changes we talked about three years ago are basically the sun is doing it. If the sun was making Pluto warmer, then you and I would not be having this conversation because the life on Earth would be extinct. The sun would have to be so warm to warm Pluto up to the extent that it is so. We'd be boiling. Pluto is my canary in the mine for the hyperdimensional model that there's something bigger going on than SUVs. Yes, we on Earth have done very dumb and stupid things and continue to do them, and we should do a lot of the things to get not really, you know, cheaper SUVs and more efficient fossil fuel, you know, mechanisms. We need a radically different energy source. We need to stop emitting carbon dioxide and other, you know, fossil fuel emissions. Period. But even that won't solve the problem because the background physics is changing. So I'm not against the global warming people, the ones that say it's us that are the problem. We're just not the whole problem. We're in fact probably a small part of the problem. I listened carefully to your climatologist the other night. She made some good points, but what she's not taking into account is that this is going on all over the solar system, and it's all in consonance with our little canaries in the mine. To mix our metaphors here again, the bees. The bees are telling us there's something radically going on that's not man-made,
+It's getting warmer. There's more atmosphere. It's fluffier. There's clouds. There's weather. There's changes in light. There's all kind. And by the time you know the New Horizons mission gets there in a few years, end of this decade, it'll be an amazing place. The only problem being, where is the energy coming from? Because a quick calculation shows you that if it was coming from the sun, which is the latest, you know, model in vogue, the latest fad, that you know these all these planetary changes we talked about three years ago are basically the sun is doing it. If the sun was making Pluto warmer, then you and I would not be having this conversation because the life on Earth would be extinct. The sun would have to be so warm to warm Pluto up to the extent that it is so. We'd be boiling. Pluto is my canary in the mine for the hyperdimensional model that there's something bigger going on than SUVs. Yes, we on Earth have done very dumb and stupid things and continue to do them, and we should do a lot of the things to get not really, you know, cheaper SUVs and more efficient fossil fuel, you know, mechanisms. We need a radically different energy source. We need to stop emitting carbon dioxide and other, you know, fossil fuel emissions. Period. But even that won't solve the problem because the background physics is changing. So I'm not against the global warming people, the ones that say it's us that are the problem. We're just not the whole problem. We're in fact probably a small part of the problem. I listened carefully to your climatologist the other night. She made some good points, but what she's not taking into account is that this is going on all over the solar system, and it's all in consonance with our little canaries in the mine. To mix our metaphors here again, the bees. The bees are telling us there's something radically going on that's not man-made.
 
 [01:44:15] Art Bell:  
 Richard. If it is the alignment, the spin, the wobble-it's all of the alignment of the planets, whatever. Then it seems to me that's very far out of our control. And so, if we take the leap and we assume that you're correct and this is what's going wrong with the bees, then Robert in Anaheim asks, "Will you please lay down if you believe all this to be true, what you think the solution to the bee problem is?"
@@ -1163,34 +1166,34 @@ Trying to describe a spiral staircase without waving my arms, which on radio is 
 Right.
 
 [01:45:33] Richard C. Hoagland:  
-So what I want everybody to do is I want them to close their eyes. Listening to radio, closing your eyes is good. I want you to imagine a large flat pond, a still evening just after sunset, where you have twilight, you've got there isn't a breath of wind, and the pond is absolutely glassy smooth. Okay,
+So what I want everybody to do is I want them to close their eyes. Listening to radio, closing your eyes is good. I want you to imagine a large flat pond, a still evening just after sunset, where you have twilight, you've got there isn't a breath of wind, and the pond is absolutely glassy smooth. Okay?
 
 [01:45:52] Art Bell:  
-Okay,
+Okay.
 
 [01:45:53] Richard C. Hoagland:  
 And you've got some balls out there. Think of them as tennis balls or ping pong balls or whatever, and they're scattered around. Okay, and somehow you've got little motors in them, and you start them rotating. And what will happen is you will have waves spreading out from each of these little spinning balls.
 
 [01:46:12] Art Bell:  
-Yes,
+Yes.
 
 [01:46:12] Richard C. Hoagland:  
 And the waves will interact with each other.
 
 [01:46:14] Art Bell:  
-Yes,
+Yes.
 
 [01:46:14] Richard C. Hoagland:  
 How will they interact? They will create ripples. The ripples will have a wavelength, in other words, between crest to crest to crest.
 
 [01:46:22] Art Bell:  
-Sure,
+Sure.
 
 [01:46:22] Richard C. Hoagland:  
 And they will have an amplitude.
 
 [01:46:24] Art Bell:  
-Sure,
+Sure.
 
 [01:46:25] Richard C. Hoagland:  
 If I have another, let's say, let us make a detector for this. Let's say we've got a little special ball which has a light in it, okay? And we toss that out on the pond, and the sun is setting and it's getting dark, and now we can't see the pond or the ripples, so we don't know what's going on. All we see is our little one little ball with the light in it, and what do we observe? We know because we saw it in daylight that we've got all these ripples going back and forth, interfering interference patterns, the amplitudes getting bigger, smaller, the wavelength changing, but all we see of our little lighted ball is it's going up and down, up and down, and it changes going up and down erratically. Sometimes it sits almost still, other times it's violently jerking up and down a little bit from side to side. And what we have to do is mathematically piece together the from the visible, the invisible model of the waves causing the motion of our lighted detector in the dark. That's what we're dealing with in torsion field physics. We have to make detectors that respond to these invisible waves. Life itself, it turns out, is fundamentally based on torsion field interactions. That's why insects have those antenna; they are tuned torsion wave detectors in this model. And the bees have been building comfortably for millions of years natural size honeycomb that responds to the changes in the background physics, when the artificial guys came in and forced them all to live in one-size honeycomb, that was fine for the last couple hundred years, Art, when there was no real change going on in the physics. But as we opened the show, you wrote the book. You called it The Quickening, when the background changes, when the environment is no longer the way it used to be, you either adapt or die. And the natural bees are living in a variety of size honeycombs, and they simply move from one part of their hive to another, and they're perfectly happy. The artificial guys, the ones, the corporate ones, that are forced to live in the big honeycomb with the fixed, rigid cell size, it's too big for the frequency passing through the hive. It is actually making them sick and driving them away, and they can't find their way home. And millions are disappearing every day.
@@ -1220,7 +1223,7 @@ Right.
 You can cart them around because the natural hives are happy, they're pest free. But now we're getting into something that is almost like a religion, Art, because you have these two groups intensely polarized, and I found out how polarized when I started going through the web articles and the web papers and the blogs between the two groups. There was a guy who tried to mediate between them, and both groups turned on him like he was the enemy, because he was saying you don't have to be the strict purist, in terms of organics, you can actually, you know, you don't have to suffer huge diebacks when you go from the large comb back to the small comb, because the hives lose something like 70 to 80% of their population. When you do that, you know which for a commercial beekeeper would be catastrophic.
 
 [01:52:36] Art Bell:  
-Sure,
+Sure.
 
 [01:52:36] Richard C. Hoagland:  
 This guy was able to make the transition by going to the multiple sizes with very minimal losses-5%, some 6%, something like that. So that's usually what beekeepers sustain during a winter summer season. One of the things that was so interesting and how this relates to Kozyrev is Kozyrev found in his torsion experiments that at certain times of the year, as we orbit the sun on this spinning planet, his experiments worked fine. Other times of the year, he couldn't make them work at all. Now, what's that?
@@ -1232,7 +1235,7 @@ Science really hates that, huh? Science really hates
 Absolutely. That's what killed cold fusion? That unless you have the conditions right,
 
 [01:53:18] Art Bell:  
-Right,
+Right.
 
 [01:53:18] Richard C. Hoagland:  
 Just right, and the conditions are changing. I mean, cold fusion, by the way, is a torsion field phenomenon. You probably already suspected that. Okay. Anyway, Kozyrev found that during the fall and winter, the experiments worked wonderfully. During the summer, they worked not at all. Well, this bee guy, this organic beekeeper, who's done these fifteen years of experiments with different hive sizes and different cell sizes, found that in a natural honeycomb, the bees make different size comb, and they inhabit them at different times of the year, and they grow and they shrink in terms of the future generations, dependent on the seasons, a natural hive has a natural growth and diminution of bee size based on the size honeycomb they prefer to live in at that particular month. And this is replicable year after year after year. And he's trying to tell both of these sides, the commercial guys and the organic guys, wait a minute, you both have a piece of the puzzle, and they're not talking to each other, and they basically ostracized him and drove him out of the business. So our hardest problem is not to solve the problem. It's going to get these guys to sit down with each other and talk to each other, and basically have a conversation where, for the benefit of everybody, they drop their preconceptions, they look at the data, and they start doing something different. Remember the old definition of insanity.
@@ -1244,10 +1247,10 @@ Well, there's nothing like bankruptcy to get you talking.
 Hopefully, they'll talk before they get to bankruptcy.
 
 [01:54:53] Art Bell:  
-Well, they've got to be close. If the numbers we're hearing about are anywhere near correct, Richard,
+Well, they've got to be close. If the numbers we're hearing about are anywhere near correct, Richard.
 
 [01:55:00] Richard C. Hoagland:  
-I think they're on the low side. Art, I think we're getting filtered corporate media, and people don't want everybody to know how bad it really is. That's why you're getting all these theories that come out. New theories,
+I think they're on the low side. Art, I think we're getting filtered corporate media, and people don't want everybody to know how bad it really is. That's why you're getting all these theories that come out. New theories.
 
 [01:55:10] Art Bell:  
 As you know, it's in Europe as well. It's not just here.
@@ -1280,13 +1283,13 @@ Yes.
 Yeah. Well, why do you think the coming solar cycle 24 is going to be a mind boggler? It's because the freak, the amplitude of energy coming into the solar system, gating in from hyperspace, which is what is causing the ripples on the pond. That's where the energy is coming from. Is opening wider and wider, and the amplitude of energy is getting higher and higher, and the frequency is going up. That's where your quickening comes in, and this affects you know a whole cascade of systems, not just weather. It affects sun, solar activity. It affects consciousness. Have you been noticing unusual sociological things lately? In, you know, when you watch television, when you watch you know,
 
 [01:57:38] Art Bell:  
-Yes,
+Yes.
 
 [01:57:38] Richard C. Hoagland:  
 Basic events.
 
 [01:57:39] Art Bell:  
-Yes, it's part of what I call the quickening. Yeah,
+Yes, it's part of what I call the quickening. Yeah.
 
 [01:57:41] Richard C. Hoagland:  
 Sure. Have you noticed, for instance, that people seem to be more and more unable to lie? It's kind of like that Jim Carrey movie. They will blurt out. Look at the Don Imus thing. All right. Look at what happened with Al Sharpton a few days ago.
@@ -1328,7 +1331,7 @@ No, no, I do get it. I'm willing to concede that these effects may be connected 
 Absolutely.
 
 [02:00:10] Art Bell:  
-Yeah,
+Yeah.
 
 [02:00:10] Richard C. Hoagland:  
 That's one of the tenets of the model. Now let's get back to bees for a second. The honeycomb is a tuned antenna. You, of all people, know what that is. You remember the Bell Lab experiment that won Wilson and Penzias the Nobel Prize for picking up the Big Bang background
@@ -1377,7 +1380,7 @@ And it's loud and very unique. Here are the details. Okay. He says while working
 
 I heard this same sound a second time while working queen rearing hives. Many years later, this time the situation was different. Unlike the first encounter, where a single hive was just one of thousands worked never to be seen again, I worked these hives every few days. I knew these hives individually. Again, thinking a critter was in the hive, I promptly set out to discover what it was. While gently removing the cover, the sound stopped. So, keeping an eye on the hive entrance to prevent any drifter from escaping, I carefully removed a frame from the top super. After inspecting it, I set it aside. Then I inspected each frame inside the top super. Nothing. So I removed the top super, upended it, and set it on the ground next to the hive. The sound momentarily resumed, it was definitely coming from the remaining unexplored super, but it wasn't nearly as loud as before. I repeated the process again, watching the entrance for any escapees. As before, the sound stopped. I completely dismantled the hive and found absolutely nothing. So, thinking the critter must have escaped, I put the hive all back together. Then a most unusual thing happened. The sound, though much fainter, started again. It came from the first super I had pulled. It was still on the ground beside the hive. Ha ha! I thought I got you now. So I carefully lifted the upended super, set it down on top of an adjacent hive. The sound stopped. I carefully inspected the super without removing any frames. Again, nothing. So I watched and waited. About 15 minutes later, I decided to put the hive back together. Then, as I was putting the hive together, a most unusual thing occurred. The sound started again. It was soft and localized in a small area of the bottom super. I set the top super on it. The sound volume increased. It gradually spread throughout the bottom box into the lower portions of the top box. There were bees making the sound. Amazing creatures, I thought, and wondered what the sound meant. I closed up the hive.
 
-A half dozen years passed, Art. This is interesting. I set up a hive with a plexiglass inner cover in my backyard. I monitored it several times a day after returning from work. As I rounded the corner of the house, I heard that sound again. I was 75 feet away from the hive and immediately knew what it was. Oh my gosh! I thought. I ran to the hive, and sure enough, it was the hive making the same sound. I carefully backed away, not wanting to disturb them. Then I began a frantic search for a way to record it. What happened to all those old cassette tape recorders? Anyway, surely my teenage son, who's steeped in electronic gadgetry, has a means of recording sound. Not so. I couldn't believe it. Would I have time to rush to a box store and buy something before the bees switched gears? Then I remembered a feature on my digital camera. I had never used it and couldn't even remember how to use it. The camera could record small video clips with sound. So out came the camera and the manual. I carefully set the camera on top of the hive and recorded the sound. It just didn't do justice, though. I think the daytime sound just overwhelmed the camera's minuscule microphone. But it was the best I could do. By mid-afternoon, the sound stopped, and I haven't heard it in any hive since then. So here it is. Listen carefully. It's not the squawking bird, or the barking dog, or the car. I'm a little dismayed. The bee sound, which is so loud, sounds muted in this recording. If you have trouble discerning it, try turning up the volume on your computer speakers. Listen to the night sound first, as the sound at lower tempo helps. And then he asks his other bee guys, " Have you ever heard anything like this?" So let's try and see if I can do this.
+A half dozen years passed, Art. This is interesting. I set up a hive with a plexiglass inner cover in my backyard. I monitored it several times a day after returning from work. As I rounded the corner of the house, I heard that sound again. I was 75 feet away from the hive and immediately knew what it was. Oh my gosh! I thought. I ran to the hive, and sure enough, it was the hive making the same sound. I carefully backed away, not wanting to disturb them. Then I began a frantic search for a way to record it. What happened to all those old cassette tape recorders? Anyway, surely my teenage son, who's steeped in electronic gadgetry, has a means of recording sound. Not so. I couldn't believe it. Would I have time to rush to a box store and buy something before the bees switched gears? Then I remembered a feature on my digital camera. I had never used it and couldn't even remember how to use it. The camera could record small video clips with sound. So out came the camera and the manual. I carefully set the camera on top of the hive and recorded the sound. It just didn't do justice, though. I think the daytime sound just overwhelmed the camera's minuscule microphone. But it was the best I could do. By mid-afternoon, the sound stopped, and I haven't heard it in any hive since then. So here it is. Listen carefully. It's not the squawking bird, or the barking dog, or the car. I'm a little dismayed. The bee sound, which is so loud, sounds muted in this recording. If you have trouble discerning it, try turning up the volume on your computer speakers. Listen to the night sound first, as the sound at lower tempo helps. And then he asks his other bee guys, "Have you ever heard anything like this?" So let's try and see if I can do this.
 
 [02:06:43] Art Bell:  
 Sure. Sure. Ah.
@@ -1470,7 +1473,7 @@ Okay, Pat. We appreciate it. Bees in Hawaii. Doreen in Northern California. You'
 Hi. Hi. This is Doreen. I thank you very much for taking my call. Your last statement before the break, Richard, was telling truth, and I'm finding that to be quite true in my hemisphere, if you will. I want to know what you believe to be the most important and significant part of our history and truth at this point. I believe the politicians are going to start spewing things that they never thought would come out of their mouths.
 
 [02:10:04] Richard C. Hoagland:  
-Yep,
+Yep.
 
 [02:10:05] Caller 8 (Doreen):  
 I'll take your answer on the air.
@@ -1590,7 +1593,7 @@ Yeah, they do. The problem is we've completely wrecked the ecosystem in major pa
 Well, it sure seems like this is spreading exponentially.
 
 [02:19:11] Richard C. Hoagland:  
-Yep,
+Yep.
 
 [02:19:11] Art Bell:  
 And it's frightening, Richard. It really
@@ -1599,7 +1602,7 @@ And it's frightening, Richard. It really
 Well. That's why we got to get a handle on it. And see again, if it weren't for the fact that we've got empirical examples, theory aside, you know, toss my idea tonight in the ash can if you want. The fact is that natural organic bee farmers and natural bee communities, hives, colonies, are doing stunningly well with zero problems.
 
 [02:19:36] Art Bell:  
-Right,
+Right.
 
 [02:19:37] Richard C. Hoagland:  
 And these other guys are having the huge hits. And just on economics and empiricism alone, the corporate guys have got to start talking to the natural guys. Otherwise, we're all not going to be long for this.
@@ -1611,7 +1614,7 @@ Well, I certainly agree with that. Ken in San Francisco, you're on with Richard.
 Good morning, Art and Richard.
 
 [02:19:58] Art Bell:  
-Hi,
+Hi.
 
 [02:19:58] Richard C. Hoagland:  
 Morning.
@@ -1626,19 +1629,19 @@ Well, planets are involved, alignments are involved. I have measured these align
 It was interesting. I don't know that it translated very well on the radio, Richard.
 
 [02:21:02] Richard C. Hoagland:  
-I know because you're missing all the low frequencies,
+I know because you're missing all the low frequencies.
 
 [02:21:04] Art Bell:  
 Right?
 
 [02:21:04] Richard C. Hoagland:  
-Exactly. Going through a phone system, it's what 5,000 hertz
+Exactly. Going through a phone system, it's, what, 5,000 hertz?
 
 [02:21:07] Art Bell:  
 At best, more like three, probably. Anyway, Richard, look, it's interesting. I bought the whole torsion field physics concept and its effect on virtually everything. Again, I'm not sure that you've proven a change in frequency, and then beyond that, that's what happened to the hives, but could be. Charles in Osmond Beach, Florida. You're on the air with Richard.
 
 [02:21:35] Caller 14 (Charles):  
-Okay, that's Ormond Beach. It's a suburb of Daytona. Yeah, I'd like to address my question to Mr. Hoagland's reference to the climate or the cyclical climate in the universe, I personally am intrigued by his reference to the physics. The was the kind of physics you mentioned. It was the
+Okay, that's Ormond Beach. It's a suburb of Daytona. Yeah, I'd like to address my question to Mr. Hoagland's reference to the climate or the cyclical climate in the universe. I personally am intrigued by his reference to the physics, the kind of physics you mentioned? It was the-
 
 [02:22:02] Richard C. Hoagland:  
 Well, it's the field where the papers are all published is called torsion field physics.
@@ -1752,7 +1755,7 @@ Morning.
 My question is: I had a geology professor years ago say that in the rock record, there's proof that the periodically the Earth will its magnetic field, the polarity will change.
 
 [02:32:44] Richard C. Hoagland:  
-Yes,
+Yes.
 
 [02:32:45] Caller 18 (Joe):  
 I'm noticing down here in Merced that the bees. Now, I've always thought that they navigated using the Earth's magnetic field rather than this torsional wave energy or whatever, right? And I'm noticing the bees here are very disoriented. In fact, I'm picking them up off the sidewalk and out of the back of the yard, and I hold them up and up into the sun, and then they seem to gather some energy, and then they'll they head toward the sun. Then they circle a number of times, and then they seem to take off in a direction. I'm wondering if somehow, maybe with this planetary alignment and whatever, that the Earth is about to change its polarity.
