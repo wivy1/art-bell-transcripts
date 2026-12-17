@@ -413,10 +413,10 @@ I'm on the air.
 I hope so. Yes. Turn your radio off, please.
 
 [00:44:15] Caller 7:  
-One second, please.
+One second, please. All right.
 
 [00:44:16] Art Bell:  
-All right, you need to have your radio nearby so when you get on the air, you can turn it down immediately.
+You need to have your radio nearby so when you get on the air, you can turn it down immediately.
 
 [00:44:23] Caller 7:  
 Hi, Art.
