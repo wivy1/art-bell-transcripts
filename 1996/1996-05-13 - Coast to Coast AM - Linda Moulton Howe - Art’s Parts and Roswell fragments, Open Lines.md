@@ -2643,4 +2643,4 @@ All right, very good. Well, that is our Mr. Clinton, isn't it, Diane? I want to 
 Yes, and good night from the Golden State, America.
 
 [02:41:16] Art Bell:  
-Ha ha ha! Excellent, Diane. Thank you. Well, all right, there you are. Mr. Clinton has decided he will not give the Republicans the issue on homosexual marriage, and will not sign the bill. Well, we'll have to wait a couple days and see how that resonates. From the High Desert, I'm Art Bell. Don't forget tomorrow morning, Mitchell Hoagland. Thank you. Good night, America.
+Ha ha ha! Excellent, Diane. Thank you. Well, all right, there you are. Mr. Clinton has decided he will not give the Republicans the issue on homosexual marriage, and will not sign the bill. Well, we'll have to wait a couple days and see how that resonates. From the High Desert, I'm Art Bell. Don't forget, tomorrow morning: Mitchell, Hoagland. Thank you. Good night, America.
