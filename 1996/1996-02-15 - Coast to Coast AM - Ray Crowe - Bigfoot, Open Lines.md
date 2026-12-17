@@ -525,43 +525,43 @@ And what do they say? Why the film didn't disintegrate after all these years? Do
 [01:14:59] Art Bell:  
 Well, it was-I forget now-Kodak Double X, some or another. And yeah, I had a photographic expert on, and he he gave lots of good testimony about that. Fell has done work for the FBI and so forth. And so he seemed to think that it was perfectly reasonable that this film was in the shape that it is in because it was kept very well. It was more unlikely, according to my expert, that the film could have been kept. We know when the film was manufactured. Much more unlikely, the film could have been kept and exposed at a later date. And he had proof that the film was exposed during the time they suggest it was. That doesn't mean this is not a hoax, but it means that it would be a hoax that somebody held on to for all those years. For what reason? Wildcard line, you're on the air. Hello.
 
-[01:15:55] Caller 2 (Charlie):  
+[01:15:55] Caller 2 (Charlie Liberal):  
 It's Charlie, liberal in California. You know, I never thought I'd be grateful to the nuts and the those militias, but tonight I must say I'm rather grateful to the nuts and the militias.
 
 [01:16:08] Art Bell:  
 Actually, I think you're expressing your gratitude to Larry Pratt of Gun Owners of America.
 
-[01:16:14] Caller 2 (Charlie):  
+[01:16:14] Caller 2 (Charlie Liberal):  
 I think they've I think they've done a great job for their country. Let me tell you one thing. Even though Pat Buchanan would basically destroy the Republican Party, I have to say that I consider myself to be an American first, and I think he hurt. I think his getting the nomination would hurt the country, and that's
 
 [01:16:29] Art Bell:  
 Why. How?
 
-[01:16:31] Caller 2 (Charlie):  
+[01:16:31] Caller 2 (Charlie Liberal):  
 Oh, I think he'd be too. I think he'd be way too divisive. Way too divisive. Even getting a nomination.
 
 [01:16:36] Art Bell:  
 So was was Ronald Reagan way too divisive for you? Oh,
 
-[01:16:39] Caller 2 (Charlie):  
+[01:16:39] Caller 2 (Charlie Liberal):  
 Comparing Ronald Reagan.
 
 [01:16:41] Art Bell:  
 No, no, no. I just asked, was Ronald Reagan too divisive for you? No,
 
-[01:16:44] Caller 2 (Charlie):  
+[01:16:44] Caller 2 (Charlie Liberal):  
 Ronald Ronald Reagan. I think was. I put him in as being a conservative Republican, maybe very conservative, but nowhere near the extreme. But here's here's the thing. You've got all these nuts calling in saying, well, the liberals, the liberals are going to go after a Pat Buchanan. And actually, I just got through watching TV, and you know who you know who the people who are going after Pat Buchanan are.
 
 [01:17:05] Art Bell:  
 Who?
 
-[01:17:05] Caller 2 (Charlie):  
+[01:17:05] Caller 2 (Charlie Liberal):  
 You look at these old news shows. You have Newt Gingrich, who basically said Pat Buchanan is no conservative. He's an extremist. You have you have Bennett, who I know is a conservative. If Bennett's not a conservative, there's no such thing as a conservative. And Bennett said his his immigration policies are basically fascist. And that's Bennett. And then you've got you've got the other Republicans, such as Alexander, saying the guy's too extreme. Dole saying the guy's too extreme.
 
 [01:17:31] Art Bell:  
 I know.
 
-[01:17:31] Caller 2 (Charlie):  
+[01:17:31] Caller 2 (Charlie Liberal):  
 And I think it comes down to this: if you know, if if your enemies call you ugly, you might not be ugly. But when your own family starts calling you ugly, there's a chance that you're actually ugly. And I think I think these people better these Republicans need to start looking at some reality here. If conservatives are saying this guy's too extreme, then there maybe maybe there's something to that. And I think that I think the argument holds some water there.
 
 [01:17:58] Art Bell:  
