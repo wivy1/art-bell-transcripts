@@ -1412,7 +1412,7 @@ Yes. Hello. Is this the first time caller line?
 It is. Yes.
 
 [02:34:42] Caller 10 (Ronnie):  
-Well, my name is Ronnie, and perhaps.
+Well, my name is Ronnie, and perhaps you're going to be able to...
 
 [02:34:45] Art Bell:  
 Where are you? Ronnie, where are you?
