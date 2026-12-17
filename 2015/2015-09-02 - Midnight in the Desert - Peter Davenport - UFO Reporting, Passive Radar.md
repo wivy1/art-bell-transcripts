@@ -1073,10 +1073,10 @@ Hey, I just had a question for your caller. I mean, I'm sorry, your guest. Yeah.
 Sure.
 
 [02:16:12] Caller 5 (Ben):  
-I just, I wanted to know your perspective on Project Bluebeam, if you happen to know. I mean, obviously, I'm sure you do know about that. I'm afraid
+I just, I wanted to know your perspective on Project Bluebeam, if you happen to know. I mean, obviously, I'm sure you do know about that.
 
 [02:16:23] Peter Davenport:  
-I don't. I've heard the term, but can you describe it briefly, and I'll try to make a comment if I can.
+I'm afraid I don't. I've heard the term, but can you describe it briefly, and I'll try to make a comment if I can.
 
 [02:16:29] Caller 5 (Ben):  
 Absolutely, it's a four-step process. It's because of overpopulation and natural resources fading out. Supposedly, the top richest white males in 1954 congregated Bilderberg, and eventually, it's supposed to be the first step is to emit low-frequency electromagnetic, I'm sorry, pulse waves to you know, like lower people's you know minds and stuff. And number two is supposed to be the hologram show, and like the United States would see Jesus, over the Middle East would see Muhammad. Step three.
@@ -1100,7 +1100,7 @@ Okay. All right. Look, I want to thank you for being here tonight. We're coming 
 Yeah. The website for the National UFO Reporting Center is ufocenter dot com. U F O C E N T E R dot com. And the telephone hotline is area code two zero six for Seattle two zero six seven two two three thousand two zero six seven two two three thousand.
 
 [02:18:10] Art Bell:  
-All right. Well, you know, again, Peter, I'm going to leave you with this. In all the years I've interviewed you, and all the intervening years that I haven't, tonight marks some of the most profound statements of belief, I guess, that that you've made. I think in your entire career.
+All right. Well, you know, again, Peter, I'm going to leave you with this. In all the years I've interviewed you, and all the intervening years that I haven't, tonight marks some of the most profound statements of belief, I guess, that you've made, I think, in your entire career.
 
 [02:18:28] Peter Davenport:  
 Yeah, I think you're right, Art, and I'm very concerned about what's going on. We have to get to the bottom of this UFO phenomenon, and most of all, we have to get to the bottom of why the government is lying to us. That troubles me, as you've heard me say tonight
