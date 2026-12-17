@@ -739,7 +739,7 @@ Yeah, it's happening, isn't it?
 Quickly.
 
 [00:41:58] Caller 8:  
-Loose ends need to
+Loose ends need to be tied up.
 
 [00:41:59] Art Bell:  
 Hence the name, the quickening. All right, dear, I got to run. Thank you very much. We're gonna be talking to an astronomer in a moment. And he thinks we're looking in the wrong place for aliens if they are here.
@@ -1330,7 +1330,7 @@ Yeah, you can change the world, and you're immortal and everything. You know, bu
 Well, you know, the Romans were top dogs. Now my point is that I'm reading all of these stories every week, and these seem like big stories. You know, Antarctic glaciers melting, ice floes falling apart, and the North. You know, polar bears disappearing. I'm reading all these stories every week, and but I'm not seeing them on the ABC Evening News, CBS Evening News, NBC.
 
 [01:25:07] David Darling:  
-Not on our doorstep yet. And you know, it's not on doorstep. You know, it is.
+Not on our doorstep yet. And you know, it's not on our doorstep. You know, it is.
 
 [01:25:11] Art Bell:  
 Well, it depends on how you consider our doorstep. Is our doorstep begin? You know, on the east coast or the west coast?
@@ -1474,10 +1474,10 @@ On a practical base, not on an experimental basis. Just a kind of suggestion. No
 How did you arrive at this? This is fascinating.
 
 [01:42:07] David Darling:  
-Well, it's just not really my idea. Like I say, Paul Davies, this Australian astronomer, cosmologist, initiated that idea, but it just I kind of just extended that to, you know, from what I just told you there. I it just seems like a pretty neat solution, and I think the idea that you really do need that technology, you know, you have to be able to analyze the DNAs, you have to be at a certain level in your technology at the point, you know, and that's when alien intelligence would be interested in you, you know. So there it is for millions of years, and all of a sudden you crack the
+Well, it's just not really my idea. Like I say, Paul Davies, this Australian astronomer, cosmologist, initiated that idea, but it just I kind of just extended that to, you know, from what I just told you there. I it just seems like a pretty neat solution, and I think the idea that you really do need that technology, you know, you have to be able to analyze the DNAs, you have to be at a certain level in your technology at the point, you know, and that's when alien intelligence would be interested in you, you know. So there it is for millions of years, and all of a sudden you crack the code.
 
 [01:42:45] Art Bell:  
-Incredible concept that there is a whole message there. Just well, let's go further out on the limb. If there was a message there, what do you even hypothesise that message might mean or might be?
+What an incredible concept that there is a whole message there. Just well, let's go further out on the limb. If there was a message there, what do you even hypothesise that message might mean or might be?
 
 [01:43:04] David Darling:  
 Well, it could be like a series of instructions because it may be that all technological species go through the kind of crises that we're going through right now, and it will be at the point where their technology, you know, first reaches roughly where we are. You know, when you start to get these kind of advanced technologies and you're able to pollute the planet and cause all these environmental crises, that's the point at which you need the warning.
@@ -1781,7 +1781,7 @@ Yeah, instead of you know, because what you'd expect at death, if there's nothin
 Yes,
 
 [02:03:49] David Darling:  
-Blackness. And instead, people give entirely the opposite testimony that, in fact, the one universal characteristic of near-death experiences is that consciousness widens. Why should it do that if the brain's closing down? You know, so that kind of fits in with what I believe about nature.
+Blackness. And instead, people give entirely the opposite testimony that, in fact, the one universal characteristic of near-death experiences is that consciousness widens. Why should it do that if the brain's closing down? You know, so that kind of fits in with what I believe about the nature of consciousness.
 
 [02:04:06] Art Bell:  
 Have you read a number of books on life after death?
@@ -1871,7 +1871,7 @@ It's called Flatliners. Yeah, they were volunteer student volunteers. Right, rig
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:11] Art Bell:  
-Well, we've obviously got a professor here, Professor David Darling, an astronomer who thinks outside the box, way outside the box. So this should be interesting. Any questions you may have, this would be the appropriate time for them. And we just gave you the numbers, so if you'll stay right there, it's about to be all yours. By the way, I promised I would change the photograph up on my webcam, and I did earlier today. The cat you saw up there first, Yeti, who's a new one in the bunch. a rock off the porch, and he thought he saw this rock moving. So, the other cat in the photograph-that's Abby. That's had a you know near-death experience. Abby, thirteen-year-old, fourteen-year-old cat now, really an old cat now, but healthy as hell, just great. And when Yeti thought he saw this rock, he climbed over Abby, and he was looking at this rock, and Abby had an expression on his face like, " Get that body off me, or the next move you make will be your last one." Well, the Egyptians worshipped cats, you know, and they remember that today. All right, Professor, welcome back.
+Well, we've obviously got a professor here, Professor David Darling, an astronomer who thinks outside the box, way outside the box. So this should be interesting. Any questions you may have, this would be the appropriate time for them. And we just gave you the numbers, so if you'll stay right there, it's about to be all yours. By the way, I promised I would change the photograph up on my webcam, and I did earlier today. The cat you saw up there first, Yeti, who's a new one in the bunch. I kicked a rock off the porch, and he thought he saw this rock moving. So, the other cat in the photograph-that's Abby. That's had a you know near-death experience. Abby, thirteen-year-old, fourteen-year-old cat now, really an old cat now, but healthy as hell, just great. And when Yeti thought he saw this rock, he climbed over Abby, and he was looking at this rock, and Abby had an expression on his face like, " Get that body off me, or the next move you make will be your last one." Well, the Egyptians worshipped cats, you know, and they remember that today. All right, Professor, welcome back.
 
 [02:12:45] David Darling:  
 Okay, nice to be here.
@@ -1928,7 +1928,7 @@ Yeah, you go to my website, you know, and then you'll see it right at the top, y
 `daviddarling@daviddarling.info`?
 
 [02:16:28] David Darling:  
-Yeah, David Darling is the website. `www.daviddarling.info` is my website, and then you just stick David Darling in front of that, and you can email me.
+Yeah, `daviddarling.info` is the website. `www.daviddarling.info` is my website, and then you just stick David Darling in front of that, and you can email me.
 
 [02:16:38] Art Bell:  
 I didn't know there was an info.
@@ -2102,7 +2102,7 @@ Oh, okay, great. I finally got through. A week ago, this night, I saw a craft wa
 Yes.
 
 [02:25:48] Caller 14:  
-And I thought, I was looking at the. It looks like a triangle. One stars to the south, and two are.
+And I thought, I was looking at the. It looks like a triangle. One star to the south, and two are to the side.
 
 [02:25:55] Art Bell:  
 There have been many triangles seen. Yes.
@@ -2273,7 +2273,7 @@ Yeah, because you could starve to death in today's environment. All right, let's
 Good morning, sir. I would. I just had a quick question. Since relativity seems to impose a speed of light speed limit on the universe, how does your guest suggest the aliens are getting to this planet?
 
 [02:38:29] David Darling:  
-Well, yeah, special relativity does impose you can't actually you know start from zero and accelerate up to the speed of light. But general relativity, which is the other aspect of relativity, the theory of gravity, does actually provide short circuits in terms of things like wormholes. There are also ways of engineering space and time. There's something called the Alcubierre warp drive, which was devised by Mexican physicists, which allows you to create a space-time bubble, essentially deform time so you can you know travel through it. You're not actually traveling through it. You're traveling around it in a sense. So there are ways to short circuit without you know violating the speed limit, as it were.
+Well, yeah, special relativity does impose you can't actually you know start from zero and accelerate up to the speed of light. But general relativity, which is the other aspect of relativity, the theory of gravity, does actually provide short circuits in terms of things like wormholes. There are also ways of engineering space and time. There's something called the Alcubierre warp drive, which was devised by Mexican physicists, which allows you to create a space-time bubble, essentially deform space-time so you can you know travel through it. You're not actually traveling through it. You're traveling around it in a sense. So there are ways to short circuit without you know violating the speed limit, as it were.
 
 That's that's all mainstream stuff. It's not too much way out there.
 
@@ -2403,7 +2403,7 @@ Ah yes, I have a question. I have two of them.
 Yeah, but turn your radio off and proceed. Yes, that's very important. Yes, all the way off.
 
 [02:46:06] Caller 21:  
-All right. Two questions. First question is, I have a research party coming up. Where can I find? Hello.
+All right. Two questions. First question is, I have a research project coming up. Where can I find? Hello.
 
 [02:46:15] David Darling:  
 Yes.
@@ -2487,7 +2487,7 @@ Yeah, it's a similar sort of out-of-body.
 You bet.
 
 [02:50:44] David Darling:  
-Experience, and it falls into exactly the same category of the body being left behind as a shell, and possibly, you know, linking with a higher consciousness. So it sounds like a similar type of
+Experience, and it falls into exactly the same category of the body being left behind as a shell, and possibly, you know, linking with a higher consciousness. So it sounds like a similar type of phenomenon.
 
 [02:50:59] Art Bell:  
 Listen very quickly because we're about out of time here. Is your latest book the Universal Book of Astronomy from Andromeda Galaxy to Zone of Avoidance?
