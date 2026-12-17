@@ -1137,7 +1137,7 @@ Doing
 Off me.
 
 [02:01:46] Ross Mitchell:  
-Take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
+Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:02:02] Art Bell:  
 Around and around. What's it going to be like next time? Some songs are just so right. Whitley, welcome back. Hello, Whitley.
@@ -1974,7 +1974,7 @@ Sure.
 All right. I mean, Roger, hold tight. We're we're really burning time here. So stay right where you are, and we'll be right back. This is Dark Matter. Eight five five real UFO.
 
 [03:21:00] Ross Mitchell:  
-Ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
+Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:19] Art Bell:  
 Whitley, welcome back. We Satellite Radio is wonderful. We have, I don't know if you've noticed, but by comparison, we have all this time to actually talk about what matters.
