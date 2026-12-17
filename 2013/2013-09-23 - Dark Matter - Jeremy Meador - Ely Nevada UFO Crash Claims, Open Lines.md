@@ -1250,10 +1250,10 @@ I don't know what you mean. How do I not dispute what's going on? What do you me
 Oh, oh no, sorry. Like it's between pyramids and all this other stuff. It's this ancient alien thing. Doesn't that make complete sense?
 
 [02:01:53] Art Bell:  
-Only if you put it in context. What are you saying? He's gone. I think he knew what he wanted to say. He just couldn't figure out how to say it. Dark matter. You're on the air. Hi. I
+Only if you put it in context. What are you saying? He's gone. I think he knew what he wanted to say. He just couldn't figure out how to say it. Dark matter. You're on the air.
 
 [02:02:07] Caller 4:  
-Don't know what you mean. How do I not dispute what's going on with Laswell's art, Laswell? One thing about all these different crafts, and there's a lot of different descriptions, but if these aliens can come across hundreds of thousands of light years, couldn't they have the technology to navigate to our atmosphere? Why are they always crashing?
+Hi. I don't know what you mean. How do I not dispute what's going on with Laswell's art, Laswell? One thing about all these different crafts, and there's a lot of different descriptions, but if these aliens can come across hundreds of thousands of light years, couldn't they have the technology to navigate to our atmosphere? Why are they always crashing?
 
 [02:02:32] Art Bell:  
 It's a very good question, and I guess the answer might be the only ones we get to talk about and see are the ones that have a problem. You know, if they don't have a problem, then they're up and gone.
