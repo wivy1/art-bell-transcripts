@@ -415,7 +415,7 @@ No, he's free. According to law, we had consensual sex. I have no memory of the 
 [00:42:02] Art Bell:  
 All right, listen, listen. We're out of time. I appreciate that. I think you're sharing that with us. That's pretty horrible. That sounds like a soul possessed. That's what we're going to talk about coming up in a moment. From the high desert, this is Coast to Coast AM.
 
-[00:44:04] Ross Mitchell:  
+[00:44:04] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:39] Art Bell:  
@@ -571,7 +571,7 @@ Yeah, we are at the point where a terrorist attack on the country would definite
 [01:03:04] Art Bell:  
 Hold on, Gordon. Gordon-Michael Scallion is my guest. A repeat of '29 from the High Desert. I'm Art Bell.
 
-[01:04:44] Ross Mitchell:  
+[01:04:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:19] Art Bell:  
