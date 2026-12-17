@@ -1216,7 +1216,7 @@ Todd, I would ask you the same question I'm asking everybody else, and that is, 
 [01:13:19] Caller 15 (Todd):  
 That's correct. But if I may be completely truthful, Art, my and this is this may sound hateful, but my truth is, I mean, my my feeling is that I really
 
-[01:13:30] Unknown Speaker 2:  
+[01:13:30] Unknown Speaker 2 (recording):  
 Call the wild card line area 702-727-1295.
 
 [01:13:36] Art Bell:  
