@@ -86,7 +86,7 @@ Good, good evening, Art.
 That's right. It is evening still.
 
 [00:05:25] Peter Davenport:  
-It was quite a ride this morning, and I've just learned about all I know about earthquakes from Jim's description of magnitude and intensity. All I can tell you is that I'm glad it wasn't the magnitude and the intensity were no greater than they were this morning because we had quite a ride up here.
+It was quite a ride this morning, and I've just learned about all I know about earthquakes from Jim's description of magnitude and intensity. All I can tell you is that I'm glad it wasn't… the magnitude and the intensity were no greater than they were this morning because we had quite a ride up here.
 
 [00:05:41] Art Bell:  
 Well, what kind of ride? Describe it.
@@ -104,13 +104,13 @@ Pardon?
 Great presence of mind to be able to look at the watches.
 
 [00:05:59] Peter Davenport:  
-Well, I was running from the windows when that hit. I hit the power button on my protector, the power transformer up here for my computer, and headed for the center of the building. One thing I noticed, Art. I had a tall stack of newspapers stacked against a southern wall, and they were quickly propelled to the north. But interestingly, I had a pair of snow skis perched against a northern wall, quite precariously. It turns out they weren't disturbed at all. It quickly led me to conjecture that the shock may have come from the south of Seattle, and apparently that was the case.
+Well, I was running from the windows when that hit. I hit the power button on my protector, the power transformer up here for my computer, and headed for the center of the building. One thing I noticed, Art: I had a tall stack of newspapers stacked against a southern wall, and they were quickly propelled to the north. But interestingly, I had a pair of snow skis perched against a northern wall, quite precariously. It turns out they weren't disturbed at all. It quickly led me to conjecture that the shock may have come from the south of Seattle, and apparently that was the case.
 
 [00:06:36] Art Bell:  
 Is that a reasonable assumption, Jim?
 
 [00:06:39] Jim Berkland:  
-Very good. That's how the original seismograph by the Chinese a couple thousand years ago was devised. Lion's heads, a dragon heads with a little ball, and then they would drop off in a little pot. And whichever pots would have the ball in, they know the direction was the opposite.
+Very good. That's how the original seismograph by the Chinese a couple thousand years ago was devised. Lion's heads, dragon heads with a little ball, and then they would drop off in a little pot. And whichever pots would have the ball in them, they'd know the direction was the opposite.
 
 [00:06:56] Art Bell:  
 There we go, Peter. Dead on.
@@ -128,7 +128,7 @@ Exactly. I found there were both physical sensations and shortly thereafter psyc
 You'll re-experience that over the next few days, wondering if you've just had another quake.
 
 [00:08:15] Peter Davenport:  
-Yeah, I've seen that already, Jim. Uh huh. At 11:34 this morning, just about 40 minutes after the original event, I was sitting on my couch watching the news, and I had the sensation of another shock. But apparently, the seismology lab here at the University of Washington, not 15 or 20 minutes' walk from where I'm sitting, recorded that there were no aftershocks. So I would chalk that up to a psychological reaction.
+Yeah, I've sensed that already, Jim. Uh huh. At 11:34 this morning, just about 40 minutes after the original event, I was sitting on my couch watching the news, and I had the sensation of another shock. But apparently, the seismology lab here at the University of Washington, not 15 or 20 minutes' walk from where I'm sitting, recorded that there were no aftershocks. So I would chalk that up to a psychological reaction.
 
 [00:08:41] Jim Berkland:  
 Oh yeah, that's very natural.
