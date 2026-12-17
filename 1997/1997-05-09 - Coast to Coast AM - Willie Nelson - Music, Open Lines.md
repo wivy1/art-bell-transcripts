@@ -2530,13 +2530,13 @@ Yeah.
 Is that a is that a big part of your life, sense of humor?
 
 [02:00:42] Willie Nelson:  
-It has to be, Art. I
+It has to be, Art.
 
 [02:00:45] Art Bell:  
-Agree. You got
+I agree.
 
 [02:00:46] Willie Nelson:  
-To laugh a lot, or you're in really trouble.
+You got to laugh a lot, or you're in really trouble.
 
 [02:00:48] Art Bell:  
 That's right. It holds you off from going crazy, thinking about the more serious stuff.
