@@ -462,13 +462,13 @@ Are you are you serious?
 Yeah, I I weave little A's and B's into the anatomy.
 
 [00:26:26] Art Bell (recording):  
-So there are people walking around with my initials in their in their anatomy and their crown of bridge.
+So there are people walking around with my initials in their in their anatomy and their crown and bridge.
 
 [00:26:32] Caller 3 (recording):  
 Yeah.
 
 [00:26:32] Art Bell (recording):  
-How many how many of these things you?
+How many how many of these things do you?
 
 [00:26:35] Caller 3 (recording):  
 Oh, I've done thousands.
