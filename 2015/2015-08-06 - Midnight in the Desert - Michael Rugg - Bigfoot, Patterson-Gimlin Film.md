@@ -135,7 +135,7 @@ I don't believe so.
 [00:13:43] Art Bell:  
 You don't think so? All right, but hold that thought. Hold that thought. We have to take a break, and I better take it. Not the same thing. Why couldn't it be the same thing? Same fur, same height, same look. One's cold, one's not. Seems to me it could be the same thing. When we get back, we'll ask about that. I'm Art Bell, and this is Midnight in the Desert.
 
-[00:15:44] Ross Mitchell:  
+[00:15:44] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:15:58] Art Bell:  
