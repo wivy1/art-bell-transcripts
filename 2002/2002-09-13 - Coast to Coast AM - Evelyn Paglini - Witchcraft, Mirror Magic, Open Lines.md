@@ -1021,7 +1021,7 @@ I know. That's why it's taken years for people like myself to share the knowledg
 [01:24:12] Art Bell:  
 That it's all. Once you realize it's all real. I'll hold on, Evelyn. Yeah. Once you know it's all real, then there are, pardon the pun, infinite possibilities open to you. But you have to wonder where you're headed with it all, and I do wonder about that aspect of it. Definitely, as I listen, there's no question about it. This is that wicked old witchcraft. I'm Art Bell.
 
-[01:26:09] Ross Mitchell:  
+[01:26:09] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:44] Art Bell:  
@@ -1297,7 +1297,7 @@ You're talking about many, many years.
 [01:43:54] Art Bell:  
 Yeah, okay, hold on. That was sort of a joke, left alive part. You know, not burned, but sort of. We're going to break right here. My guest is Dr. Evelyn Paglini. She's a real thing. She is a witch. I'm Art Bell.
 
-[01:44:59] Ross Mitchell:  
+[01:44:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:17] Art Bell:  
