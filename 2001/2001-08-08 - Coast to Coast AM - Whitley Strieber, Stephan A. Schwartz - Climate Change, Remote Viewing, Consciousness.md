@@ -55,7 +55,7 @@ The Last Vampire.
 The Last Vampire.
 
 [00:07:05] Whitley Strieber:  
-It's going to be made into a movie. We're talking about and thinking about actors and actresses for it now, and it's exciting. It's it got amazing good reviews. The pre, the in the publishing industry has certain reviewers. There's a company called Kirkus Reviews that alerts the industry of what they think is good and what isn't. And normally I get just savaged because my subject matter. They punish me because I'm my subject matter is a little weird.
+It's going to be made into a movie. We're talking about and thinking about actors and actresses for it now, and it's exciting. It's it got amazing good reviews. The pre, the in the publishing industry has certain reviewers. There's a company called Kirkus Reviews that alerts the industry to what they think is good and what isn't. And normally I get just savaged because my subject matter. They punish me because I'm my subject matter is a little weird.
 
 [00:07:36] Art Bell:  
 Well, I know we got pretty punished after Superstorm.
@@ -64,7 +64,7 @@ Well, I know we got pretty punished after Superstorm.
 Superstorm, even though, as it turns out, the only thing that we erred in is we said it would happen far later than it actually will.
 
 [00:07:48] Art Bell:  
-Yeah, it's happening fast. That's exactly right.
+Yeah, it's happening faster. That's exactly right.
 
 [00:07:51] Whitley Strieber:  
 But anyway, The Last Vampire got great reviews and all of those things, and it's exciting to be back doing fiction, and I'm just having a wonderful time.
@@ -76,7 +76,7 @@ What is it, Whitley, that women like so much about vampires?
 I don't know.
 
 [00:08:05] Art Bell:  
-Do you like to comment on that? I wouldn't.
+Would you like to comment on that? I wouldn't.
 
 [00:08:07] Whitley Strieber:  
 I'm glad you said that. I wouldn't either. I like vampires, and I'm not a woman. I'm fascinated.
@@ -625,7 +625,7 @@ No, I think what we should say about all of these people, whether they are saint
 Yeah.
 
 [01:03:32] Stephan A. Schwartz:  
-So that's sort of the intellectual side, the discipline side. Then you have to have a belief that there is a solution. They all describe this. You know, I just knew there was an answer. I knew it could be done. I knew I couldn't see it, but that it was out there. So you have to have some capacity. You have to have a belief that it's going to happen. You have to have the ability to surrender cherished outcomes and all of your biases. And this is where most of it breaks down. The man who started Edwin Land, the guy who started Polaroid cameras, who was of course a great genius, said looking back over all the executives and scientists that he had hired, that the guys that really made it and made a difference were the people who could look at the same old information that everybody else was looking at, but they could see it in a new way.
+So that's sort of the intellectual side, the discipline side. Then you have to have a belief that there is a solution. They all describe this: "You know, I just knew there was an answer. I knew it could be done. I knew I couldn't see it, but that it was out there." So you have to have some capacity. You have to have a belief that it's going to happen. You have to have the ability to surrender cherished outcomes and all of your biases. And this is where most of it breaks down. The man who started—Edwin Land, the guy who started Polaroid cameras, who was, of course, a great genius, said looking back over all the executives and scientists that he had hired, that the guys that really made it and made a difference were the people who could look at the same old information that everybody else was looking at, but they could see it in a new way.
 
 [01:04:28] Art Bell:  
 Are we absolutely certain, Stephan, in your opinion, that we know where ideas come from, i.e., from the brain of the inventor?
@@ -670,7 +670,7 @@ Many, actually.
 Yeah, then it just, you know, people think you're a crank. It's only years later that they understand what a brilliant insight it was.
 
 [01:09:46] Art Bell:  
-So then, it for success, psi ability, actually may be more important than raw IQ?
+So then, for success, psi ability actually may be more important than raw IQ?
 
 [01:09:56] Stephan A. Schwartz:  
 No, no, you're not going to get me there.
@@ -679,7 +679,7 @@ No, no, you're not going to get me there.
 I would. Well, I thought I'd walk you out the plane.
 
 [01:10:02] Stephan A. Schwartz:  
-Both of them.
+It takes both of them.
 
 [01:10:03] Art Bell:  
 Yeah, it takes both. Well, sure, but the raw IQ is more the follow-up than it is the moment of epiphany. Yes.
