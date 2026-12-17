@@ -14,7 +14,7 @@ Yes, I am.
 Okay, first of all, thank you for coming on the air.
 
 [00:00:10] Single Seven:  
-You're welcome. Well, I need to tell everyone about this after the New Guinea tsunami. I'm quite concerned.
+You're welcome, sir. Well, I need to tell everyone about this after the New Guinea tsunami. I'm quite concerned.
 
 [00:00:17] Art Bell:  
 The New Guinea tsunami?
@@ -62,7 +62,7 @@ Correct.
 And the MIM want to cool the planet, as in ice ages that we have had before, to virtually take the planet. The MIM, otherwise known as the Grays, is that's what you're saying.
 
 [00:02:12] Single Seven:  
-That's what you call them here. Yes. Is, it's our parsecs of space is in a third dimension. You have to look at it like maybe a tabletop. It's the whole universe, and our part of it is in a bowl. We're very unique in our universe. We found out the rest of the universe they exist in somewhat of a fourth dimension. The Big Bang happened all at once. Their history has happened all at once, and the universe all collapsed at once. And they're trying to get into the third dimension here, and that's why they have problems staying here. But you've seen them all through history. To them, it's not all through history. It happens simultaneously many times. They've been trying to change it.
+That's what you call them here. Yes. The reason is, it's our parsecs of space is in a third dimension. You have to look at it like maybe a tabletop. It's the whole universe, and our part of it is in a bowl. We're very unique in our universe. We found out the rest of the universe they exist in somewhat of a fourth dimension. The Big Bang happened all at once. Their history has happened all at once, and the universe all collapsed at once. And they're trying to get into the third dimension here, and that's why they have problems staying here. But you've seen them all through history. To them, it's not all through history. It happens simultaneously many times. They've been trying to change it.
 
 [00:03:02] Art Bell:  
 All right.
@@ -110,7 +110,7 @@ So it will be completely inhospitable for the MIM.
 Correct. And this is where the time gets to be wavy at best. They can go, they can travel through time. They don't consider it traveling through time. When they come to Earth, they come to Earth in different times. They can't control that. And we think in a linear line, and this is where you have to study a lot to understand this. They exist in all times all at once, and we are following a linear course. That is right. That's the only part of the universe is what we live in exists that way, and they want that.
 
 [00:04:51] Art Bell:  
-They want our planet, our resources, or they want our, in fact, our dimension, our linear way of living in
+They want our planet, our resources, or they want our, in effect, our dimension, our linear way of living in
 
 [00:05:00] Single Seven:  
 Reality. We're sure they want the resources as well, but the main reason we feel is that they want the linear aspects of time.
@@ -688,7 +688,7 @@ Yes, Art. This is Dan in Virginia.
 Hi.
 
 [00:35:42] Caller 2 (Dan):  
-I think his name's Jonathan. He doesn't mind me. Is that correct?
+I think his name's Jonathan, if he doesn't mind me. Is that correct?
 
 [00:35:48] Single Seven:  
 I'm having trouble hearing. Are you? It sounded muddled. What was the?
@@ -703,10 +703,10 @@ Yes, Jonathan.
 Which would you prefer me to use, Single Seven or Jonathan?
 
 [00:36:01] Single Seven:  
-Jonathan, please. Now that I'm a ro, I don't really have a rank anymore.
+Jonathan, please. Now that I'm a rogue, I don't really have a rank anymore.
 
 [00:36:06] Caller 2 (Dan):  
-Okay, I have several questions. One has to do with a dimensional shift that we are since is happening now, moving us into the fourth dimension, and I was just wondering if you had any substantiation on that, you know, from your time period.
+Okay, I have several questions. One has to do with a dimensional shift that we sense is happening now, moving us into the fourth dimension, and I was just wondering if you had any substantiation on that, you know, from your time period.
 
 [00:36:23] Single Seven:  
 Well, there are dimensional shifts whenever a MIM craft comes into being. We, through history, you can see spontaneous combustions, things falling from the sky. You know, patchwork type of time frame. A part of the fourth dimension will come with them, and things will be jerked out of time and space, and a lot of times deposited.
@@ -1099,7 +1099,7 @@ Well, cool.
 Went to the South Dakota School of Mines for farming. Yeah. Go 49.
 
 [00:56:52] Caller 8 (Kevin):  
-Well, my second question is more of a pop culture question. I'm a big fan of rock and roll. I like Art does. I like Fleetwood Mac and Nirvana and stuff. I was wondering if rock and roll still exists in your time.
+Well, my second question is more of a pop culture question. I'm a big fan of rock and roll. I like, like Art does. I like Fleetwood Mac and Nirvana and stuff. I was wondering if rock and roll still exists in your time.
 
 [00:57:05] Art Bell:  
 Good question.
