@@ -1130,7 +1130,7 @@ We're light beings. We just forgot.
 All right. What about the critics and the skeptics who say, "Look, you're really off into an area that a lot of psychiatrists have slipped up in, an area where you're not really listening to people describe past lives. You're suggesting to them in a particularly suggestive state, sending them into their own fantasy mind, right? Which is making up excuses for behavior in this life and laying it off on some sort of past life that they're making up because they think they're getting regressed, and so they're just making it up. They're fantasizing the whole thing." How do you know that's not what's going on?
 
 [01:15:50] Bryan Jameison:  
-I don't. But I would say, based on the people that I've dealt with and my own past lives that I've explored, and I've explored 73 of them, I would say anybody in their right mind that's going to make up stuff like that needs some psychiatric help, because they're just not the kind of lies that you that you're going to make up. If you're going to picture yourself as, we'll say, maybe you're a Civil War buff, and so you come up with a past lifetime where you fought in the Battle of Shiloh. All right.
+I don't. But I would say, based on the people that I've dealt with and my own past lives that I've explored, and I've explored 73 of them, I would say anybody in their right mind that's going to make up stuff like that needs some psychiatric help, because they're just not the kind of lives that you're going to make up. If you're going to picture yourself as, we'll say, maybe you're a Civil War buff, and so you come up with a past lifetime where you fought in the Battle of Shiloh. All right.
 
 [01:16:18] Art Bell:  
 Yes.
@@ -1559,7 +1559,7 @@ Those would be post-Council Nicaea Bibles?
 I'm sorry, I can't.
 
 [01:44:42] Art Bell:  
-Those would be after the count. I was, it was a joke. I'm sorry. Bryan, give me a percentage of. In other words, you've done this many regressions. So, are you 50% sure that this is real? That reincarnation is real. Are you 75% sure? 90% sure?
+Those would be after the council. I was, it was a joke. I'm sorry. Bryan, give me a percentage of. In other words, you've done this many regressions. So, are you 50% sure that this is real? That reincarnation is real. Are you 75% sure? 90% sure?
 
 [01:45:03] Bryan Jameison:  
 I'm about 100%. It's close to 100% as you can get. I'd be a fool. You know, I'd be the biggest charlatan in the world if I kept regressing people in past lives and I didn't believe in it. And there's not that much money involved in it, quite frankly.
@@ -1889,7 +1889,7 @@ Well, how you doing?
 Fine.
 
 [02:02:10] Caller 4:  
-Wow, your guesses hold up really good. You're playing devil's advocate really good tonight, Art.
+Wow, your guest is holding up really good. You're playing devil's advocate really good tonight, Art.
 
 [02:02:14] Art Bell:  
 Thank you.
@@ -1904,7 +1904,7 @@ Oh, that's a great story. Apparently they do.
 They don't. I haven't found any evidence of animals reincarnating as human. But I'll bump onto people who have had the same cat or the same entity as a cat for thousands of years, or dogs, or whatever. Yeah.
 
 [02:03:17] Caller 4:  
-Yeah, and they seem to do the same exact things, have the same little traits, and they never knewed each other. It's just we got a stray cat, another one stray cat, but it stared at the same spot where the fish tank was. It was no longer there, and there's a reason for the cat to sit there all the time staring at one spot.
+Yeah, and they seem to do the same exact things, have the same little traits, and they never knewed each other. It's just we got a stray cat, another one stray cat, but it stared at the same spot where the fish tank was. It was no longer there, and there's no reason for the cat to sit there all the time staring at one spot.
 
 [02:03:32] Bryan Jameison:  
 No animals. From what I've seen, animals do reincarnate, but they don't come back as human.
@@ -2567,7 +2567,7 @@ Yeah.
 A lot of people are sort of going to dive into this and are going to be intrigued enough by this program to go and get your book, and so they'll be able to digest what you wrote.
 
 [02:34:44] Bryan Jameison:  
-I think so. Yeah, it's I wrote it to a twelve-year-old. As my assumption is, if a twelve-year-old understands it, anybody can.
+I think so. Yeah, it's I wrote it to a twelve-year-old. Because my assumption is, if a twelve-year-old understands it, anybody can.
 
 [02:34:52] Art Bell:  
 Well, what a pleasure it has been to have you on the air. Your views are interesting and extremely different, and we're going to have you back. Thank you, Bryan.
