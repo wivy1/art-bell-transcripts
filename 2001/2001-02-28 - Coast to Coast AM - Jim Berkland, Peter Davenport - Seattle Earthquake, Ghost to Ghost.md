@@ -296,16 +296,16 @@ In Seattle. Geez.
 Yeah. But after this, I mean, I wrote this up before the main shock, and so you're bound to have aftershocks, even though they're quite correct in saying with these deeper earthquakes you get fewer aftershocks. That's because down there there's less, a lot less water, and the pressure's so great it usually doesn't give you smaller quakes. Until it gets enough energy to give you a big quake.
 
 [00:18:47] Art Bell:  
-Asking you why we're having so many quakes? In fact, they're all around me. I don't know if you've been watching the maps, but they're all around. Oh man! So asking you why we're suddenly having so many-probably not a productive question,
+Asking you why we're having so many quakes? In fact, they're all around me. I don't know if you've been watching the maps, but they're all around. Oh man! So asking you why we're suddenly having so many-probably not a productive question, huh?
 
 [00:19:01] Jim Berkland:  
-Huh? Well, yes, we're at a solar max. That's one thing. And if you took the greatest solar flares in the last 30 years, tied for fourth place, were two in 1984 and in 1989, and both were within two days of the strongest two quakes in the Bay Area since 1911.
+Well, yes, we're at a solar max. That's one thing. And if you took the greatest solar flares in the last 30 years, tied for fourth place, were two in 1984 and in 1989, and both were within two days of the strongest two quakes in the Bay Area since 1911.
 
 [00:19:25] Art Bell:  
 All right, hold on to something strong, folks. How do people get your newsletter?
 
 [00:19:28] Jim Berkland:  
-Well, they can send me a sample. I'll send them a sample copy if they send me business-sized envelope with a couple of dollars in it, and I will mail them a recent copy of Syzygy. They must mail it to PO Box 1926, Glen Ellen, just like the line two words G-L-E-N, capital E-L-L-E-N, California 95442.
+Well, they can send me a sample- I'll send them a sample copy if they send me a business-sized envelope with a couple of dollars in it, and I will mail them a recent copy of Syzygy. They must mail it to PO Box 1926, Glen Ellen, just like the line two words G-L-E-N, capital E-L-L-E-N, California 95442.
 
 [00:19:54] Art Bell:  
 Well, could you do it again real fast?
@@ -681,7 +681,7 @@ All right. That certainly is appropriate for tonight, isn't it? Let me first tel
 
 Are ghosts captured on film? Yes, they are. On digital cameras, yes, they are. And if you'll go to my website right now, you see, and you go to program and tonight's guest info. You will see Ghost to Ghost AM with Art Bell. Then below it, you'll see recent ghost photos, three pages. Take a look at some of those. There's a fire photograph in there that is evil from start to finish. There's a photograph that'll just scare the you know what out of you. It's obviously not just the random flicker of a flame caught on film, but something truly evil caught on film. And that's one of many up there. But it is it's completely freaky. That's all I can tell you. Completely freaky. All right.
 
-Now, I've got somebody on the phone that sent me a fax earlier today that freaked me out because it has to do with a man that I worked with, and some of you may recall that I did a guest appearance on Dark Skies, NBC's Dark Skies. Remember that? I played one of the Majestic 12 board members, and the actor that I was with, who was the star of the show, was J.T. Walsh, who has who passed away? I think now about three years ago. JT was a great guy, a great actor, and a man who helped me. I hate TV, man. I hate television. I ward off TV like some people ward off evil. I just don't like it. I turn it down right left. But working with JT was really fun because he was so relaxed and so natural, and so intense with regard to what he was doing, and he just relaxed me, and we had a blast doing Dark Skies, an absolute blast. Now, why have I said all of this? Well, there's a reason. It's the man who sent me the fax. His name is Todd. Todd, welcome to the program.
+Now, I've got somebody on the phone that sent me a fax earlier today that freaked me out because it has to do with a man that I worked with, and some of you may recall that I did a guest appearance on Dark Skies, NBC's Dark Skies. Remember that? I played one of the Majestic 12 board members, and the actor that I was with, who was the star of the show, was J.T. Walsh, who has- who passed away, I think now about three years ago. JT was a great guy, a great actor, and a man who helped me. I hate TV. Man, I hate television. I ward off TV like some people ward off evil. I just don't like it. I turn it down right and left. But working with JT was really fun because he was so relaxed and so natural, and so intense with regard to what he was doing, and he just relaxed me, and we had a blast doing Dark Skies, an absolute blast. Now, why have I said all of this? Well, there's a reason. It's the man who sent me the fax. His name is Todd. Todd, welcome to the program.
 
 [01:04:32] Caller 2 (Todd):  
 Hi, Art.
@@ -690,7 +690,7 @@ Hi, Art.
 Hi there. I know that you're coming on here tentatively, and that you weren't even sure you wanted to do this, right?
 
 [01:04:39] Caller 2 (Todd):  
-Yeah, yeah, that's true, Art. The only reason I'm coming on tentatively, I guess, is because I guess I'm not worried about myself. I just wanted to think and respect the family of JT and his son is a good friend of mine and yeah, so it's an intimate thing. So I was a little bit tentative, but I thought, you know, JT was a big fan of yours and of your show and of this type of subject.
+Yeah, yeah, that's true, Art. The only reason I'm coming on tentatively, I guess, is because I guess I'm not worried about myself. I just wanted to think and respect the family of JT, and his son is a good friend of mine. And yeah, so it's an intimate thing. So I was a little bit tentative, but I thought, you know, JT was a big fan of yours and of your show and of this type of subject.
 
 [01:05:07] Art Bell:  
 Apparently so. Now, you know, I didn't really know that. I mean, I knew the show that JT was doing, but you put some details in the fax that surprised me. I had no idea JT was apparently into the unusual, but he was, wasn't he? Now, now you were in JT's house. Why were you in his house?
@@ -711,7 +711,7 @@ Oh, no kidding.
 Yeah.
 
 [01:05:58] Art Bell:  
-All right, so you moved into the house with his son, and then one other.
+All right, so you moved into the house with his son, and then one other?
 
 [01:06:04] Caller 2 (Todd):  
 Actually, two other,
