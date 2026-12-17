@@ -163,7 +163,7 @@ No, I can't remember anything else.
 [00:18:44] Art Bell:  
 All right, there you have it. That's pretty odd stuff to listen to, isn't it? And there are many ways, of course, that you could look at such thing, and that would be that a child is seeing what a child wants to see, and that is mommy still being there. Although the manner in which she described it, I found to be so dispassionate, in a way, as almost not to be a concocted story. It sounded just like she was telling what she saw, and she is but one of millions of Americans who have seen what appear to be ghosts. We don't know what ghosts really are. We really don't know. But I guess we're on a constant quest to find out because it means a great deal to all of us, doesn't it? The sun is going berserk. There's no question about what our sun is doing. We have had X flare, X class flare, one after another, after another, after another. Some of them quite severe. And for the sun to be doing this at this point in the 11-year solar cycle is very suspect and very interesting and very unusual. And it is just literally going berserk up there on the sun. And of course, such talk recalls things that Ed Dames has said in the past about our sun what may occur one day. So I don't know. I look at that, and every time I see the new chart, I go, my God, look at that! It really is going berserk. And this is a this song is what I call, or what's being called, an earworm. I'll explain all about an earworm coming up in a moment. From the high desert, this is Coast.
 
-[00:20:48] Ross Mitchell:  
+[00:20:48] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [00:22:00] Ross Mitchell:  
@@ -1060,11 +1060,11 @@ But and it does have that kind of carryover. I'm just saying it doesn't help the
 [01:24:41] Art Bell:  
 That's it. That's the whole thing. So far is absolutely remarkable. All right, Dr. Allan Botkin is my guest. We're talking about ADCs, communications with those have passed on. In really incredible stuff from the high desert in the middle of the night. As always, this is Coast to Coast AM. I'm Art Bell. Stay right where you are.
 
-[01:25:04] Ross Mitchell:  
+[01:25:04] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
-[01:26:24] Ross Mitchell:  
-Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[01:26:24] Ross Mitchell (recording):  
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:26:57] Art Bell:  
 No need to fear the ride. It's one we're all going to take. My guest is Dr. Allan Botkin. He is taking patients, many, many, many, through ADCs, communications with the dead. More in a moment. Dr. Botkin, for your own edification, have you ever attempted to acquire what would pass as proof that these communications are going on? Any sort of piece of contemporary information or anything that would set you on the trail of knowing this for sure?
@@ -1375,7 +1375,7 @@ Okay. This is a perfect time for that question too. I was doing virtually everyb
 [01:45:47] Art Bell:  
 Doctor, hold your response. Okay, we're at the bottom of the hour, and we'll be right back, and we'll deal with that two percent. Find out what the current percentage is from the high desert. I'm Art Bell.
 
-[01:46:02] Ross Mitchell:  
+[01:46:02] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [01:47:14] Ross Mitchell:  
@@ -1987,7 +1987,7 @@ I suppose that's true. Now I realize now, and I want to hedge a little bit and s
 [02:28:07] Art Bell:  
 Oh well, I'm guessing many will suggest the whole subject is awfully speculative. But that's all right. An awful lot of other people understand that what they're hearing is of great value. Thank you. Hold on, Doctor Botkin. We'll get back to you shortly. A quick break. And yes, we are taking phone calls for Dr. Botkin, and if you have questions, and I bet you do, from the high desert, this is Coast to Coast AM.
 
-[02:28:41] Ross Mitchell:  
+[02:28:41] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [02:30:34] Ross Mitchell:  
