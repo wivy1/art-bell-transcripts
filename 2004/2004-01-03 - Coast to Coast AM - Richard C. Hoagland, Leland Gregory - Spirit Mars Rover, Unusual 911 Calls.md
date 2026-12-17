@@ -173,7 +173,7 @@ That's right. Tom Van Flandern has been, you know, championing this idea for sev
 And the main belief at NASA is
 
 [00:11:06] Richard C. Hoagland:  
-That it's an ancient, ancient crater surface. Nothing has happened recently on Mars for billions of years, and that all this stuff happened a long, long, long, long, long, long time ago.
+That it's an ancient, ancient crater surface. Nothing has happened recently on Mars for billions of years, and that all this stuff happened a long, long, long, long, long, long, long time ago.
 
 [00:11:14] Art Bell:  
 And this mission could prove one or the other.
@@ -866,7 +866,7 @@ Will you are you are you going to miss Fidel if he exits left? Oh,
 Not personally. I'm just, you know, I don't, you know, I don't have want to see anybody have to go, but I think it's going to happen.
 
 [00:39:53] Art Bell:  
-Well, if he goes, he'll definitely exit left. All right, sir. Well, thank you. Thank you. Take care. Unfortunately, we're going to lose Fidel. All right. When we come back, we'll turn to the lighter side tonight. I think for a while with a man named Leland Gregory and some of the funniest stuff. And I mean some of the funniest stuff in the world comes from real life. I don't know, because that's how life is. It really has its funny moments, and he captures that as his business and records it on videotapes and books on CDs. Coming up after the break, Leland Gregory from the High Desert. I'm Art Bell.
+Well, if he goes, he'll definitely exit left. All right, sir. Well, thank you. Thank you. Take care. Unfortunately, we're going to lose Fidel. All right. When we come back, we'll turn to the lighter side tonight. I think for a while with a man named Leland Gregory. And some of the funniest stuff, and I mean some of the funniest stuff in the world, comes from real life. I don't know, because that's how life is. It really has its funny moments, and he captures that as his business and records it on videotapes and books on CDs. Coming up after the break, Leland Gregory from the High Desert. I'm Art Bell.
 
 [00:41:46] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -926,7 +926,7 @@ Well, true enough, and so you wallow in the shallow end of the gene pool.
 That's me. You like that?
 
 [00:47:13] Art Bell:  
-Well, you know, with all the computer stuff, I get. You know, if you have a computer, you get. Well, I don't know. I get more messages than most people, but I get thousands of them. Nevertheless, when the Darwin Awards come out, when all the stupid lists come out, when whenever there's a stupid criminal story, and they're pretty wild on the web.
+Well, you know, with all the computer stuff, I get. You know, if you have a computer, you get. Well, I don't know. I get more messages than most people do, but I get thousands of them. Nevertheless, when the Darwin Awards come out, when all the stupid lists come out, when whenever there's a stupid criminal story, and they're pretty wild on the web.
 
 [00:47:31] Leland Gregory:  
 Right.
@@ -1289,7 +1289,7 @@ It scared me. But seriously, and that's not even a bizarre example. That's just 
 No.
 
 [00:59:07] Leland Gregory:  
-I had one, an actual call. And here, this is good. This is a good transition. The next piece of audio that we have is a prime example some of the calls that 911 operators get. This lady wanted help with a minor appliance.
+I had one, an actual call. And here, this is good. This is a good transition. The next piece of audio that we have is a prime example of some of the calls that 911 operators get. This lady wanted help with a minor appliance.
 
 [00:59:23] Art Bell:  
 A minor appliance. How long is this?
@@ -1316,7 +1316,7 @@ All right. We will in a moment get to some of this audio for you. I did work nin
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:03:00] Art Bell:  
-Can you imagine being a paramedic of some sort, an emergency paramedic, rushing to somebody's house to save their insides, which have reportedly been falling out, and finding out when you got there that it was guy with belly button lint, encountering his own belly button lint for the first time in his life, and he calls nine one one. Good morning. We've got a lot of good news to celebrate. Leland Gregory is here, who will help us in moment? But we are now indeed beginning to get the first pictures back from the rover. It's the Spirit. It's already sending back photographs. So it looks like we're really in business. And now for a time they're going to be calibrating the cameras. But ladies and gentlemen, we're on Mars. This is very exciting. And there are these are stereo cameras that are going to give us incredible pictures of the surface area that they've landed in on Mars. So it's going to be a very exciting time. Good for us. Leland, welcome back.
+Can you imagine being a paramedic of some sort, an emergency paramedic, rushing to somebody's house to save their insides, which have reportedly been falling out, and finding out when you got there that it was a guy with belly button lint, encountering his own belly button lint for the first time in his life, and he calls nine one one. Good morning. We've got a lot of good news to celebrate. Leland Gregory is here, who will help us in a moment, but we are now indeed beginning to get the first pictures back from the rover. It's the Spirit. It's already sending back photographs. So it looks like we're really in business. And now for a time they're going to be calibrating the cameras. But ladies and gentlemen, we're on Mars. This is very exciting. And there are these are stereo cameras that are going to give us incredible pictures of the surface area that they've landed in on Mars. So it's going to be a very exciting time. Good for us. Leland, welcome back.
 
 [01:04:18] Leland Gregory:  
 Well, thank you, Art. And That's so cool. My son is six and a half years old and just started really getting interested in the space and the planets. In fact, we're working on a book together called the Planets Party, and so he was just really excited to hear that we landed on Mars today.
@@ -3272,7 +3272,7 @@ See, you know, that's a good question. I really don't know, but I never could tr
 So, but if you can find, for example, the radio station where that came from, you would be very interested in knowing.
 
 [02:11:56] Leland Gregory:  
-Yes, I would. I'd like to find out where it came from, and you know what they've done with it, and you know what kind of response they got from it.
+Yes, I would. I'd like to find out where it came from, and you know what they've done with it and what kind of response they got from it.
 
 [02:12:04] Art Bell:  
 All right, I've got. Listen, I've got the original.
@@ -3619,7 +3619,7 @@ All right, my guest is got a lot of funny stuff. Actually, I think it's a riot, 
 Sign up for Streamlink at www.coasttocoastam.com, and you can hear tonight's show over and over and over. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:24:34] Art Bell:  
-And Leland Gregory, and we're having a lighter night tonight. But the spirit is on Mars, and the first photographs are coming back. I'm looking at one right now on a JPL site, Jet Propulsion Lab site, and looks like a calibration shot. It's in strips, but it's high resolution and looks really good. Really, really good, actually. This is going to be very exciting. I must admit, what's out in front right now looks kind of like a cat box. It's a phrase I used a long time ago, cat box, but it does. You get a look at that one soon. We'll be getting the stereoscopic color photographs from Mars. It's obvious we're in for a really good ride, folks. Once again, here's Leland Gregory. Leland, when you know people call you and tell you, or they, I don't know, what contact your website, or suppose they've got something that they think is hilarious and they want to get hold of you. How do they do?
+And Leland Gregory, and we're having a lighter night tonight. But the spirit is on Mars, and the first photographs are coming back. I'm looking at one right now on a JPL site, Jet Propulsion Lab site, and looks like a calibration shot. It's in strips, but it's high resolution and looks really good. Really, really good, actually. This is going to be very exciting. I must admit, what's out in front of it right now looks kind of like a cat box. It's a phrase I used a long time ago, cat box, but it does. You get a look at that one soon. We'll be getting the stereoscopic color photographs from Mars. It's obvious we're in for a really good ride, folks. Once again, here's Leland Gregory. Leland, when you know people call you and tell you, or they, I don't know, what contact your website, or suppose they've got something that they think is hilarious and they want to get a hold of you. How do they do?
 
 [02:25:45] Leland Gregory:  
 Yeah, the best way. In fact, I'm checking my email right now, and I've gotten a couple people that are listening to your radio show.
@@ -3898,7 +3898,7 @@ Well, my my next favorite is the stupid crooks caught on tape video. It's just i
 Very. Do you have fun putting them together?
 
 [02:32:44] Leland Gregory:  
-Oh yeah, it was a blast. I mean, it's so fun because I get to sit in the edit booth and listen to the editor laugh. So it's fun to see the material. New people seeing the material because I like you said I've seen it so much I'm jaded, but then when I get to see it through someone else's eyes it's like okay yeah that is funny
+Oh yeah, it was a blast. I mean, it's so fun because I get to sit in the edit booth and listen to the editor laugh. So it's fun to see the material. New people seeing the material because I like you said I've seen it so much I'm jaded, but then when I get to see it through someone else's eyes it's like, oh, okay, yeah, that is funny
 
 [02:33:05] Art Bell:  
 Exactly
