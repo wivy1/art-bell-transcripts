@@ -5,7 +5,7 @@
 **Topics:** Nanotechnology, Medical Applications, Military Applications  
 
 [00:00:28] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's time zones. They really are screwed up today, aren't they? After having to change an hour, boy, did that mess up the day. Or what did for me anyway? if anybody else out there noticed that their atomic clocks, some brands of them, went whizzing forth at 2 a.m. and went to 3 a.m. But then, when you wake up the next day, they have slipped back an hour. Now, what accounts for that, Boulder? That's where it comes from, Boulder. Anyway, a couple of notes before we begin. One, the webcam photograph of the moment is of Comet. Comet is my wildcat. He was as feral as an animal can be. I mean, completely feral. He he lived in the bathroom for six months, and then he lived in in in a chest of drawers for. Let's see. He lived in a chest of drawers for about another three months at least, and now, I mean, he was completely emaciated. There was nothing to this cat-just a head and what was left of the body. It had been, you know, he had been eating himself away. And now, look at him. That's the wild one, folks. He now comes into bed with us. This is, of course, years later. Years later, and and he weighs-I'd guess-sixteen, seventeen, eighteen pounds somewhere in there. Fat and sassy. That's Comet. For those of you that remember. Now, a little lesson. Last night I told you about a new radio toy that I had. I put a picture of it up on the website. Was delivered by UPS, and this is how stories get out of control. I last night I told you UPS, no doubt. I mean, this is an eleven thousand five hundred dollar radio, right? That came early, and so I didn't have the gate open. I had no idea it was it was supposed to be delivered on Monday, but they brought it Friday to my chagrin. And the UPS person, whoever that would be, kindly grabbed the box and and slid it down the gate. Now, by the time the story had made it around the ham bands today, they had lobbed it over the gate, thrown it over the gate, where it tumbled several times, coming to rest, you know, like one day catapult or something. I think this is what happens to stories. You tell a story, and by the next day, after it's been told to I don't know how many other people, it's grown and it's become bigger and bigger and bigger. And that happened. One day catapult. At any rate, there is one sad note about my radio. I spent well. There's got to be a thousand knobs on that thing. I spent embarrassingly about well, I don't know how long. It's got a picture of a globe on the front, you know, and and Tokyo is spotlighted because that's where the radio came from. So I had to change that. Quite an affair, believe me. To Pahrump, and proudly I had Pahrump there, along with local Pahrump time, and that's what appeared on my on the front of the radio on the globe, and it was a proud moment. And then I turned the radio off, and turned it back on, and it went back to Tokyo. Now Tokyo is highlighted on the map and has Tokyo time, so I probably forgot to press some kind of save something. But I mean, it was like an hour, an hour of of getting out the manual, and bringing it all the way from Tokyo to Pahrump. Well, anyway, having fun. All right, so let's look at the world news. Finally, at rest after years of crippling disease, Pope John Paul II's body lay in state Sunday. His hands clutching a rosary, his pastoral staff under his arm. Millions prayed and wept at services across the globe as the Vatican prepared for the ritual-filled funeral and conclave that is going to choose a successor. And I'm telling those of you who have never been through this, you're in for a real treat. There is this strange ritual at the Vatican, and a whole generation of young people has never seen this happen. So pay attention. You're going to see something kind of interesting. There's a lot of ritual, and the Catholic Church is very interesting. And and when they finally pick a new pope, there will be white smoke coming out of the Vatican as the ballots are burned. It's an amazing amazing process, and many of you will never have seen it. So watch the nightly news as this process continues. For all his inspiring qualities, personal charm, deep spirituality, acceptance of other faiths, Pope Paul John Paul's tight grip on church leadership and unwillingness to change unpopular teachings, of course, clashed with the more democratic approach that many of the 65 million U.S. Catholics, of course, favor. So this is the other thing you're going to want to watch. There is going to be. My wife is a Catholic, as you know, and she tells me there's going to be a big fight. It it may, it'll probably, knowing the Vatican, be well behind the scenes, but a big fight between the traditionalists, the conservatives, and the American Catholics, and we would be certainly considered to be more progressive, liberal, and so there's going to be a giant fight between these two factions, and that may well determine the the. Well, in other words, when you see the kind of pope we get, you'll know who won. Let's put it that way. Lawmakers broke days of rancorous stalemate Sunday and reached out to Iraq's Sunni Muslim minority for their parliament speaker, cutting through ethnic and sectarian barriers that have held up selection of a new government for more than two months now. So hopefully they're somewhat satisfied. The arguments surrounding Terri Schiavo are going to live on in state house debate and new laws if an emerging coalition of disability rights activists and right to lifers succeed in turning the national agony over a case into a reexamination of when and how our lives come to an end. So far, only a few legislators in a handful of states have sought significant changes to any of their laws, which define the fundamental elements at stake-how a person, for example, can set limits on their medical care, who gets to decide what their wishes are, what evidence is needed to prove any claim-those looking for the market to make a substantial move higher will likely have a very frustrating week ahead. Chronic fears of inflation, spurred by record oil prices and reports of higher prices for consumer goods and services, have sent the major indexes to their lowest points of 2005. Are you surprised at that? As goes energy, so goes America. And as this energy goes up, and baby, it's going up fast, really fast. In fact, here since 2000, this is from what's it from? I don't know what it's from. I guess it's from Yahoo. Since 2000, the average price of a gallon of self-serve regular gas has gone up 39%, from $1.51 to $2.10. With record-breaking oil costs and seasonal summer price hikes, experts see no relief. No relief. No light at the end of the tunnel at all. The price at the pump is going to jump, and it's going to more than offset any increase in Saudi production. And some experts predict. Take a deep breath. Gas is going to hit three dollars a gallon in some parts of the country within a few months, no doubt. Some people are going to write to me and say it already has where I am. It has in some places. It's amazing. And then I want I want your help on the following story. I found nothing in a quick quick search to to verify what this person writes, Pat in Tucson. But should it be true, it's going to definitely bear some examination. I'm not saying it is. Pat says I'm so angry I could spit nails. First this CAV spacecraft that's going to militarize space, and now Bush slips it in while people are thinking about Terri Schiavo and the Pope, that he's going to cancel the space shuttle program. Now, I know there are problems with the program, and that the usefulness of the International Space Station can be debated. But this leaves a terrible void. Not only will thousands of jobs be lost, but dreams will also be lost. When we look to the stars, now all we're going to see is an incredible capability to provide a war fighter with a global reach capability against high-payoff targets. Oh, goody! Whatever happened to " We come in peace for all of mankind"? Yeah. Well, I so I can't verify all of that. I don't know that there was some recent announcement about the cancellation of the shuttle program, and I don't know about CAV spacecraft. And so, you know, obviously, this is a troublesome email. If there's some basis to it, more. As a matter of fact, we're going to do open line. So, if you have something to say, reach for your telephone now. Top of the hour, Charles Ostman. He is a an expert on nanotechnology, and I'll tell you something. There are a lot of topics that we talk about on Coast to Coast AM that are sort of, you know, science fiction that may well become science reality. The thing about nanotechnology, and the reason we're revisiting this so so often, is because this is not way out there. This is now. I was blown away a couple of weeks ago. We did this this show on energy, and we had somebody on nanotechnology who had said, " Hey, Art, you can already go out and buy a paint that nanotechnology has produced, a paint, and you paint your house with it, and it supplies energy for your house, and you can get that now, not a hundred years from now, now, so nanotechnology went from something we did, in fact, talk about on this program as sort of science fiction tomorrow's news. Now, now it's today's news. So it's a very, very exciting technology that is going to change our lives in our lifetime, even in my lifetime. As I crawl towards sixty years of age, I can look forward, even even in my limited time left on Earth, whatever that may be, to a gigantic, incredible change in the clothing we wear that will adapt itself to us, to the paint that goes on the house that creates the energy. Nanotechnology is exploding. and Mr. Ostman will tell you all about it. We'll see if we can keep him down to 110 miles an hour or so. Let's rock. First-time caller line, you are on the air. Hi.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's time zones. They really are screwed up today, aren't they? After having to change an hour, boy, did that mess up the day. Or what did for me anyway? if anybody else out there noticed that their atomic clocks, some brands of them, went whizzing forth at 2 a.m. and went to 3 a.m. But then, when you wake up the next day, they have slipped back an hour. Now, what accounts for that, Boulder? That's where it comes from, Boulder. Anyway, a couple of notes before we begin. One, the webcam photograph of the moment is of Comet. Comet is my wildcat. He was as feral as an animal can be. I mean, completely feral. He he lived in the bathroom for six months, and then he lived in in in a chest of drawers for. Let's see. He lived in a chest of drawers for about another three months at least, and now, I mean, he was completely emaciated. There was nothing to this cat-just a head and what was left of the body. It had been, you know, he had been eating himself away. And now, look at him. That's the wild one, folks. He now comes into bed with us. This is, of course, years later. Years later, and and he weighs-I'd guess-sixteen, seventeen, eighteen pounds somewhere in there. Fat and sassy. That's Comet. For those of you that remember. Now, a little lesson. Last night I told you about a new radio toy that I had. I put a picture of it up on the website. Was delivered by UPS, and this is how stories get out of control. I last night I told you UPS, no doubt. I mean, this is an eleven thousand five hundred dollar radio, right? That came early, and so I didn't have the gate open. I had no idea it was it was supposed to be delivered on Monday, but they brought it Friday to my chagrin. And the UPS person, whoever that would be, kindly grabbed the box and and slid it down the gate. Now, by the time the story had made it around the ham bands today, they had lobbed it over the gate, thrown it over the gate, where it tumbled several times, coming to rest, you know, like one day catapult or something. I think this is what happens to stories. You tell a story, and by the next day, after it's been told to I don't know how many other people, it's grown and it's become bigger and bigger and bigger. And that happened. One day catapult. At any rate, there is one sad note about my radio. I spent well. There's got to be a thousand knobs on that thing. I spent embarrassingly about well, I don't know how long. It's got a picture of a globe on the front, you know, and and Tokyo is spotlighted because that's where the radio came from. So I had to change that. Quite an affair, believe me. To Pahrump, and proudly I had Pahrump there, along with local Pahrump time, and that's what appeared on my on the front of the radio on the globe, and it was a proud moment. And then I turned the radio off, and turned it back on, and it went back to Tokyo. Now Tokyo is highlighted on the map and has Tokyo time, so I probably forgot to press some kind of save something. But I mean, it was like an hour, an hour of of getting out the manual, and bringing it all the way from Tokyo to Pahrump. Well, anyway, having fun. All right, so let's look at the world news. Finally, at rest after years of crippling disease, Pope John Paul II's body lay in state Sunday. His hands clutching a rosary, his pastoral staff under his arm. Millions prayed and wept at services across the globe as the Vatican prepared for the ritual-filled funeral and conclave that is going to choose a successor. And I'm telling those of you who have never been through this, you're in for a real treat. There is this strange ritual at the Vatican, and a whole generation of young people has never seen this happen. So pay attention. You're going to see something kind of interesting. There's a lot of ritual, and the Catholic Church is very interesting. And and when they finally pick a new pope, there will be white smoke coming out of the Vatican as the ballots are burned. It's an amazing amazing process, and many of you will never have seen it. So watch the nightly news as this process continues. For all his inspiring qualities, personal charm, deep spirituality, acceptance of other faiths, Pope Paul John Paul's tight grip on church leadership and unwillingness to change unpopular teachings, of course, clashed with the more democratic approach that many of the 65 million U.S. Catholics, of course, favor. So this is the other thing you're going to want to watch. There is going to be. My wife is a Catholic, as you know, and she tells me there's going to be a big fight. It it may, it'll probably, knowing the Vatican, be well behind the scenes, but a big fight between the traditionalists, the conservatives, and the American Catholics, and we would be certainly considered to be more progressive, liberal, and so there's going to be a giant fight between these two factions, and that may well determine the the. Well, in other words, when you see the kind of pope we get, you'll know who won. Let's put it that way. Lawmakers broke days of rancorous stalemate Sunday and reached out to Iraq's Sunni Muslim minority for their parliament speaker, cutting through ethnic and sectarian barriers that have held up selection of a new government for more than two months now. So hopefully they're somewhat satisfied. The arguments surrounding Terri Schiavo are going to live on in state house debate and new laws if an emerging coalition of disability rights activists and right to lifers succeed in turning the national agony over a case into a reexamination of when and how our lives come to an end. So far, only a few legislators in a handful of states have sought significant changes to any of their laws, which define the fundamental elements at stake-how a person, for example, can set limits on their medical care, who gets to decide what their wishes are, what evidence is needed to prove any claim-those looking for the market to make a substantial move higher will likely have a very frustrating week ahead. Chronic fears of inflation, spurred by record oil prices and reports of higher prices for consumer goods and services, have sent the major indexes to their lowest points of 2005. Are you surprised at that? As goes energy, so goes America. And as this energy goes up, and baby, it's going up fast, really fast. In fact, here since 2000, this is from what's it from? I don't know what it's from. I guess it's from Yahoo. Since 2000, the average price of a gallon of self-serve regular gas has gone up 39%, from $1.51 to $2.10. With record-breaking oil costs and seasonal summer price hikes, experts see no relief. No relief. No light at the end of the tunnel at all. The price at the pump is going to jump, and it's going to more than offset any increase in Saudi production. And some experts predict. Take a deep breath. Gas is going to hit three dollars a gallon in some parts of the country within a few months, no doubt. Some people are going to write to me and say it already has where I am. It has in some places. It's amazing. And then I want I want your help on the following story. I found nothing in a quick quick search to to verify what this person writes, Pat in Tucson. But should it be true, it's going to definitely bear some examination. I'm not saying it is. Pat says I'm so angry I could spit nails. First this CAV spacecraft that's going to militarize space, and now Bush slips it in while people are thinking about Terri Schiavo and the Pope, that he's going to cancel the space shuttle program. Now, I know there are problems with the program, and that the usefulness of the International Space Station can be debated. But this leaves a terrible void. Not only will thousands of jobs be lost, but dreams will also be lost. When we look to the stars, now all we're going to see is an incredible capability to provide a war fighter with a global reach capability against high-payoff targets. Oh, goody! Whatever happened to "We come in peace for all of mankind"? Yeah. Well, I so I can't verify all of that. I don't know that there was some recent announcement about the cancellation of the shuttle program, and I don't know about CAV spacecraft. And so, you know, obviously, this is a troublesome email. If there's some basis to it, more. As a matter of fact, we're going to do open line. So, if you have something to say, reach for your telephone now. Top of the hour, Charles Ostman. He is a an expert on nanotechnology, and I'll tell you something. There are a lot of topics that we talk about on Coast to Coast AM that are sort of, you know, science fiction that may well become science reality. The thing about nanotechnology, and the reason we're revisiting this so so often, is because this is not way out there. This is now. I was blown away a couple of weeks ago. We did this this show on energy, and we had somebody on nanotechnology who had said, "Hey, Art, you can already go out and buy a paint that nanotechnology has produced, a paint, and you paint your house with it, and it supplies energy for your house, and you can get that now, not a hundred years from now, now." So nanotechnology went from something we did, in fact, talk about on this program as sort of science fiction tomorrow's news. Now, now it's today's news. So it's a very, very exciting technology that is going to change our lives in our lifetime, even in my lifetime. As I crawl towards sixty years of age, I can look forward, even even in my limited time left on Earth, whatever that may be, to a gigantic, incredible change in the clothing we wear that will adapt itself to us, to the paint that goes on the house that creates the energy. Nanotechnology is exploding. and Mr. Ostman will tell you all about it. We'll see if we can keep him down to 110 miles an hour or so. Let's rock. First-time caller line, you are on the air. Hi.
 
 [00:12:58] Caller 1:  
 Hi.
@@ -29,13 +29,13 @@ Anthropology, yes.
 And I'm writing a paper on Coast to Coast for a class.
 
 [00:13:11] Art Bell:  
-You're writing a paper on this show? Oh
+You're writing a paper on this show?
 
 [00:13:13] Caller 1:  
-Yeah.
+Oh, yeah.
 
 [00:13:15] Art Bell:  
-And what's your what's your angle going to be?
+And what's your angle going to be?
 
 [00:13:18] Caller 1:  
 Well, I'm trying to see how what's thinking about Coast to Coast is kind of this virtual radio community, and I had a few questions for you about the show.
@@ -47,13 +47,13 @@ Yes. Turn your radio off, by the way.
 Oh, it's off. Okay.
 
 [00:13:34] Art Bell:  
-What what kind of questions?
+What kind of questions?
 
 [00:13:36] Caller 1:  
 Well, for example, what do you think is unique about a Coast to Coast listener? Like, what makes someone inclined to listen to Coast to Coast?
 
 [00:13:44] Art Bell:  
-Ah, what's unique about a coast listener? What's unique is they're every single age group from the youngest to the very oldest. There's the demographics to this program are would knock you off your feet. And maybe what you got to do is write to the network and get the information on that because it would make an interesting part of your article. In other words, the very youngest and the very oldest and everybody in between listens. So that's a that's a big deal. so that's one answer.
+Ah, what's unique about a Coast listener? What's unique is they're every single age group from the youngest to the very oldest. There's the demographics to this program are would knock you off your feet. And maybe what you got to do is write to the network and get the information on that because it would make an interesting part of your article. In other words, the very youngest and the very oldest and everybody in between listens. So that's a big deal. So that's one answer.
 
 [00:14:16] Caller 1:  
 Next, well, what do you think makes someone want to listen to Coast to Coast? What appeals to Coast to Coast? What's appealing about it to listeners?
@@ -68,16 +68,16 @@ What would you say to someone who thinks the material discussed on Coast to Coas
 I would say some of it fits squarely into that category, but I would also say that many things discussed on this program come true months and years ahead of time.
 
 [00:15:05] Caller 1:  
-Great. All right. One last question. One
+Great. All right. One last question.
 
 [00:15:08] Art Bell:  
-Last.
+One last.
 
 [00:15:09] Caller 1:  
 Would you describe Coast to Coast as a community of sorts?
 
 [00:15:14] Art Bell:  
-Yes, I think I would describe it as a kind of a community. Sure. And it's a community that, believe me, doesn't always agree on anything. Yes, it's a community. The people who listen to this program comprise a community, but people of of such varying belief systems and. I think that's the biggest thing about coast is the the demographic spread. The variety is just absolutely astounding. I think that we're all Peter Pan in that category. We don't ever grow up. When does the wonder end? Well, wonder is not over for me, and I'm almost sixty. I mean, I still find wonder in all the things that we talk about on this program. So that's one common thing. But then, but then the community occasionally gets divisive and fights a little bit. Those things happen. East of the Rockies, you're on the air. Hello.
+Yes, I think I would describe it as a kind of a community. Sure. And it's a community that, believe me, doesn't always agree on anything. Yes, it's a community. The people who listen to this program comprise a community, but people of such varying belief systems and. I think that's the biggest thing about Coast is the demographic spread. The variety is just absolutely astounding. I think that we're all Peter Pan in that category. We don't ever grow up. When does the wonder end? Well, wonder is not over for me, and I'm almost sixty. I mean, I still find wonder in all the things that we talk about on this program. So that's one common thing. But then, but then the community occasionally gets divisive and fights a little bit. Those things happen. East of the Rockies, you're on the air. Hello.
 
 [00:16:14] Caller 2 (TJ):  
 Hi, Art.
@@ -88,10 +88,10 @@ This is TJ in Kansas City. How you doing, sir?
 I'm good, buddy. How are you?
 
 [00:16:18] Caller 2 (TJ):  
-I had just put a post on the Fantastic Forum asking about the mission to Mars and the moon that Bush was talking about. Whatever happened to that? I mean, it's it seems. I'm
+I had just put a post on the Fantastic Forum asking about the mission to Mars and the moon that Bush was talking about. Whatever happened to that? I mean, it's, it seems -
 
 [00:16:27] Art Bell:  
-Going to tell you what I am going to. Yeah, I'm going to tell you what I believe, and and I hope I'm wrong. I think they were great, wondrous things for President Bush to have said, but I don't think he thought for one second that any of it was going to get funded.
+I'm going to tell you what I am going to. Yeah, I'm going to tell you what I believe, and I hope I'm wrong. I think they were great, wondrous things for President Bush to have said, but I don't think he thought for one second that any of it was going to get funded.
 
 [00:16:43] Caller 2 (TJ):  
 And as for the coast to coast community being a community, it's definitely community. I've been a listener for several years, sir.
@@ -103,7 +103,7 @@ Sure, sure it is.
 Thank you, sir.
 
 [00:16:51] Art Bell:  
-Right, thank you. That's just my take, and it's a sad take, but it's a good, it's a nice thing for a president to say. We're going to the moon. We're going to Mars. And I hope hope it's true. But you know, a lot of presidents can say things that are going to sound good to the public that the president darn well knows aren't going to get funded. West of the Rockies, you're on the air. Hi.
+Right, thank you. That's just my take, and it's a sad take, but it's a good, it's a nice thing for a president to say. We're going to the moon. We're going to Mars. And I hope it's true. But you know, a lot of presidents can say things that are going to sound good to the public that the president darn well knows aren't going to get funded. West of the Rockies, you're on the air. Hi.
 
 [00:17:11] Caller 3:  
 Hi.
@@ -124,13 +124,13 @@ You gave him some good answers, but I was wondering. I didn't hear how long he'd
 Quite a while.
 
 [00:17:25] Caller 3:  
-Oh, he had that
+Oh, he had that guy who was asking you the questions?
 
 [00:17:26] Art Bell:  
-Guy was
+Yes.
 
 [00:17:26] Caller 3:  
-Asking you the questions. Yes. Yeah. Okay. But anyway, I was going to talk about Terri Schiavo.
+Yeah. Okay. But anyway, I was going to talk about Terri Schiavo.
 
 [00:17:31] Art Bell:  
 Oh.
@@ -164,17 +164,8 @@ Yes.
 [00:18:52] Caller 4 (Andy):  
 Okay, just before I get to that, I want to make a comment on what you just said.
 
-[00:18:55] Unknown Speaker 1:  
-Well,
-
 [00:18:55] Art Bell:  
-No, no.
-
-[00:18:55] Caller 4 (Andy):  
-Get
-
-[00:18:56] Art Bell:  
-Go ahead and get to what you wanted to get to. Three-day supply food in most places. Trucks bring us everything, so yeah.
+Well, no, no. Get - go ahead and get to what you wanted to get to. Three-day supply of food in most places. Trucks bring us everything, so yeah.
 
 [00:19:03] Caller 4 (Andy):  
 Okay, it's about the money that people earn and put away.
@@ -195,13 +186,13 @@ Okay. Okay. People are turning over the earth to create wealth, in which they pu
 What do you mean, you people?
 
 [00:20:07] Caller 4 (Andy):  
-Well, what do you mean, you people? I think
+Well, what do you mean, you people?
 
 [00:20:11] Art Bell:  
-I take objection to that. Take that back. How about our friendly neighbors, the Americans, or something like that, instead of you people?
+I think I take objection to that. Take that back. How about our friendly neighbors, the Americans, or something like that, instead of you people?
 
 [00:20:21] Caller 4 (Andy):  
-Well, if you have a three-day supply of food,
+Well, if you have a three-day supply of food -
 
 [00:20:26] Art Bell:  
 Yes.
@@ -213,34 +204,37 @@ Here's the key word: humans are omnivorous, so there is no three-day supply of f
 That was three words. That was three words. So see, you can't even get your number of words straight. What do you know about our supply of food here in the states? God, one day a catapult. All right, everybody, hold tight. We're at the bottom of the hour, and you're listening to Coast to Coast AM from the High Desert. I'm Art Bell.
 
 [00:22:58] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:39] Art Bell:  
-Oh, one more thing for your anthropology study report. This program is one that doesn't screen calls. We just rock with the people. So put that in your report. Anyway, good morning, everybody. We're in open lines, which means anything you want to talk about between now and the top of the hour, and then Charles Ostman on nanotechnology. All right, into the night we go. First time caller line, you are on the air.
+Oh, one more thing for your anthropology study report. This program is one that doesn't screen calls. We just rock with the people. So put that in your report. Anyway, good morning, everybody. We're in open lines, which means anything you want to talk about between now and the top of the hour, and then Charles Ostman on nanotechnology. All right, into the night we go. First-time caller line, you are on the air.
 
 [00:24:28] Caller 5 (Alan):  
-Hello, Art. Hello.
+Hello, Art.
+
+[00:24:29] Art Bell:  
+Hello.
 
 [00:24:29] Caller 5 (Alan):  
-This is Alan. I'm in a San Antonio, Texas, on WOAI,
+This is Alan. I'm in San Antonio, Texas, on WOAI.
 
 [00:24:33] Art Bell:  
 The Mighty 1200.
 
 [00:24:36] Caller 5 (Alan):  
-Yes, sir. A couple of quick comments on the WOAI. They got a preacher like one day of the week, kind of cutting into your show, and just wanted to let them know down there we don't appreciate
+Yes, sir. A couple of quick comments on the WOAI. They got a preacher like one day of the week, kind of cutting into your show, and just wanted to let them know down there we don't appreciate that.
 
 [00:24:45] Art Bell:  
-That. So what does that mean? They're cutting into tonight's show?
+So what does that mean? They're cutting into tonight's show?
 
 [00:24:48] Caller 5 (Alan):  
-No, no, not tonight's show. This-I forget which day it is. There's a Thursday or something that it don't come on until like half an hour after the show starts. And
+No, no, not tonight's show. This-I forget which day it is. There's a Thursday or something that it don't come on until like half an hour after the show starts. And -
 
 [00:24:55] Art Bell:  
 But it's not Saturday or Sunday.
 
 [00:24:57] Caller 5 (Alan):  
-No, no,
+No, no.
 
 [00:24:59] Art Bell:  
 No. Hallelujah.
@@ -252,31 +246,28 @@ Yeah.
 All right, sir. What else?
 
 [00:25:02] Caller 5 (Alan):  
-All right. Also, let me see. Oh, did you hear Phil Hendrie's impression of you on April Fool's? That was like the most horrible impression of anybody. I mean, I'm sure I'm sure everybody got it right off the bat. Which one was you?
+All right. Also, let me see. Oh, did you hear Phil Hendrie's impression of you on April Fool's? That was like the most horrible impression of anybody. I mean, I'm sure everybody got it right off the bat. Which one was you?
 
 [00:25:16] Art Bell:  
 He's done like thirty or forty of them now. You know, the funny thing is, you know, General Jamison-he's real.
 
 [00:25:24] Caller 5 (Alan):  
-Right. Oh, and one more quick thing with George last week towards the end of the week, everybody's making a big deal about this weird guy that called in named Oscar, with this silly little voice, you know. And I don't understand why they're giving that guy attention. You know, he's he's obviously just got some problems. He's calling and trying to get attention.
+Right. Oh, and one more quick thing with George last week towards the end of the week, everybody's making a big deal about this weird guy that called in named Oscar, with this silly little voice, you know. And I don't understand why they're giving that guy attention. You know, he's obviously just got some problems. He's calling and trying to get attention.
 
-[00:25:45] Unknown Speaker 2:  
-What
-
-[00:25:46] Art Bell:  
-What was Oscar? He's
+[00:25:45] Art Bell:  
+What was Oscar?
 
 [00:25:47] Caller 5 (Alan):  
-Call. He was calling and saying that he was a devil and he was possessed in a body and he was calling and making this little weird voice that was very unconvincing and All these people are like, "Hey, that guy was really freaky," you know, giving him attention, and I just thought, you know, it was it was pathetic.
+He's call - he was calling and saying that he was a devil and he was possessed in a body and he was calling and making this little weird voice that was very unconvincing and All these people are like, "Hey, that guy was really freaky," you know, giving him attention, and I just thought, you know, it was pathetic.
 
 [00:26:05] Art Bell:  
-Well,
+Well -
 
 [00:26:05] Caller 5 (Alan):  
-But anyway,
+But anyway -
 
 [00:26:06] Art Bell:  
-Maybe maybe the devil is pathetic, sir. Think of it that way. Perhaps he is. Perhaps he's got no sophisticated sense of humor whatsoever. Perhaps actually the devil is a simpleton, doing really evil stuff. Wildcard line, you're on the air. Hello.
+Maybe the devil is pathetic, sir. Think of it that way. Perhaps he is. Perhaps he's got no sophisticated sense of humor whatsoever. Perhaps actually the devil is a simpleton, doing really evil stuff. Wildcard line, you're on the air. Hello.
 
 [00:26:26] Caller 6:  
 Well, good morning, Mr. Bell. How are you doing?
@@ -285,13 +276,13 @@ Well, good morning, Mr. Bell. How are you doing?
 I'm doing quite well, thank you.
 
 [00:26:30] Caller 6:  
-I have something about NASA. I could not find anything along the lines of what you were mentioning, but on `CNN.com`, they had an article that the launch of the Discovery, which they're aiming for on May 19th, it may be delayed because NASA apparently has been either delaying purposely or just caught up in the chaos, I guess you could say, with paperwork, and so the launch that they were hoping for may be delayed, and if they do not get it within a certain window, after that they're going to have to wait. I think maybe until July before they can get the program back up and running.
+I have something about NASA. I could not find anything along the lines of what you were mentioning, but on `cnn.com`, they had an article that the launch of the Discovery, which they're aiming for on May 19th, it may be delayed because NASA apparently has been either delaying purposely or just caught up in the chaos, I guess you could say, with paperwork, and so the launch that they were hoping for may be delayed, and if they do not get it within a certain window, after that they're going to have to wait. I think maybe until July before they can get the program back up and running.
 
 [00:27:11] Art Bell:  
-Well, clearly our space program is not in a good place right now. I mean, we're we are at the end of the shuttle's useful life. They're getting pretty old. I don't see anything really immediately online to replace it. And as far as Mars goes, it might as well be in another universe right now. That's
+Well, clearly our space program is not in a good place right now. I mean, we're we are at the end of the shuttle's useful life. They're getting pretty old. I don't see anything really immediately online to replace it. And as far as Mars goes, it might as well be in another universe right now.
 
 [00:27:28] Caller 6:  
-About right. That is, and also about the Oscar that was mentioned. I tried to call in the other night and do my own impression of him and claim that he was from my family and that we were all a bunch of interior decorators and that he just got to take his medicine.
+That's about right. That is, and also about the Oscar that was mentioned. I tried to call in the other night and do my own impression of him and claim that he was from my family and that we were all a bunch of interior decorators and that he just got to take his medicine.
 
 [00:27:47] Art Bell:  
 Yeah, well, a lot of medicine and a lot of needful people out there.
@@ -300,7 +291,7 @@ Yeah, well, a lot of medicine and a lot of needful people out there.
 Yes, that is true. But anyway, I'll get off here, and I hope you have a good night and enjoy your radio.
 
 [00:27:56] Art Bell:  
-Well, thank you very much. I still don't know why it went back to Tokyo. I mean, I spent three to four hours changing it from Tokyo to Pahrump, and then changing the time from Tokyo time to Pahrump time. Hours of of fiddling with knobs, and then it went back to Tokyo. East of the Rockies, you're on the air. Hello.
+Well, thank you very much. I still don't know why it went back to Tokyo. I mean, I spent three to four hours changing it from Tokyo to Pahrump, and then changing the time from Tokyo time to Pahrump time. Hours of fiddling with knobs, and then it went back to Tokyo. East of the Rockies, you're on the air. Hello.
 
 [00:28:19] Caller 7 (Dave):  
 Hello, Art.
@@ -315,19 +306,13 @@ This is Dave from Springfield, Illinois, on 1240 at WTAX.
 Yes, sir.
 
 [00:28:26] Caller 7 (Dave):  
-My question has to do with the Terri Schiavo
+My question has to do with the Terri Schiavo case.
 
 [00:28:29] Art Bell:  
-Case. right. If
+Right.
 
 [00:28:32] Caller 7 (Dave):  
-We had someone, or if we had capital punishment, where the person from death row was tied down to a table for two weeks with no food and no water
-
-[00:28:43] Art Bell:  
-Until
-
-[00:28:44] Caller 7 (Dave):  
-They expired, what would we call that?
+If we had someone, or if we had capital punishment, where the person from death row was tied down to a table for two weeks with no food and no water until they expired, what would we call that?
 
 [00:28:46] Art Bell:  
 Torture.
@@ -369,16 +354,28 @@ No, it does not. Of course, it doesn't. And World War II hotspots would be aweso
 Yeah, and it just has such good quality. I was also thinking that maybe the psychics, because I think that there's some kind of connection there that maybe they should keep a voice recorder in their pocket when they're doing their work.
 
 [00:30:56] Art Bell:  
-Well, the reason I keep having them back is because I can find no hole. I I don't find that these people. I don't for one second think these people are faking these things at all. I don't believe that at all. Nor do I. There's some other maybe there's some other explanation, but it's it ain't an easy one, brother.
+Well, the reason I keep having them back is because I can find no hole. I don't find that these people. I don't for one second think these people are faking these things at all. I don't believe that at all.
+
+[00:31:10] Caller 8:  
+Nor do I believe that.
+
+[00:31:13] Art Bell:  
+There's some other - maybe there's some other explanation, but it's it ain't an easy one, brother.
 
 [00:31:16] Caller 8:  
-Well, you didn't get the show for nothing. You have an intuition that's 100 usually. Well, 99.9.
+Well, you didn't get the show for nothing. You have an intuition that's 100% usually. Well, 99.9%.
 
 [00:31:21] Art Bell:  
-I appreciate it. Thank you very much. Yeah, I think we all do. We have good intuition. A lot of us have been trained into not listening to our intuition, and you know when you've screwed up, you know. I mean, you you sort of know in the back of your mind that you had a feeling that this was going to happen if you did the following, right? It happened. You said, Ah, damn it! I should have, I should have listened to myself. You know, you have that little moment where you're at a juncture in life, a decision-making point in life. And if you listen carefully to yourself, nine times or better out of ten, you'll make the right decision if you listen carefully. And when you don't, then you're usually in the position where you're saying, You know, I should have listened to myself. I knew it, right? International line. Once I I suspect north of the border again. You are on the air. Hello.
+I appreciate it. Thank you very much. Yeah, I think we all do. We have good intuition. A lot of us have been trained into not listening to our intuition, and you know when you've screwed up, you know. I mean, you sort of know in the back of your mind that you had a feeling that this was going to happen if you did the following, right? It happened. You said, Ah, damn it! I should have, I should have listened to myself. You know, you have that little moment where you're at a juncture in life, a decision-making point in life. And if you listen carefully to yourself, nine times or better out of ten, you'll make the right decision if you listen carefully. And when you don't, then you're usually in the position where you're saying, You know, I should have listened to myself. I knew it, right? International line. Once I suspect north of the border again. You are on the air. Hello.
 
 [00:32:16] Caller 9 (Bill):  
-This is Bill here in Winnipeg, Manitoba. Yes. Art, I feel privileged to be able to talk to you. I've tried many times, and here I am.
+This is Bill here in Winnipeg, Manitoba.
+
+[00:32:19] Art Bell:  
+Yes.
+
+[00:32:19] Caller 9 (Bill):  
+Art, I feel privileged to be able to talk to you. I've tried many times, and here I am.
 
 [00:32:25] Art Bell:  
 Here you are.
@@ -390,13 +387,13 @@ Yes, I'd like to comment about something you were talking about the oil business
 That's right.
 
 [00:32:35] Caller 9 (Bill):  
-We're already paying in some places here, converted to U.S. dollars and U.S. gallons, over three dollars a gallon, over a buck a liter.
+We're already paying in some places here, converted to U.S. dollars and U.S. gallons, over $3 a gallon, over $1 a liter.
 
 [00:32:45] Art Bell:  
 I know you've got a lot of tax there.
 
 [00:32:47] Caller 9 (Bill):  
-Well, I wouldn't be surprised if it went to four or even five dollars.
+Well, I wouldn't be surprised if it went to $4 or even $5.
 
 [00:32:52] Art Bell:  
 If it does, then your country's in the same trouble that our country's in here. It's going to change everything. Everything you get, just like in America, is transported to you, and the price of everything is going to go up. It could spiral us into inflation worldwide.
@@ -411,16 +408,16 @@ Vaguely, yes, sir.
 It's a patch of land, I would say, roughly the size of Maine, about two or three hundred miles north of Edmonton.
 
 [00:33:25] Art Bell:  
-Yes,
+Yes.
 
 [00:33:26] Caller 9 (Bill):  
 It's like a big swamp. Only it's full of tar, tar-like substance. It looks like ninety gear oil in sand. And they dig this stuff up, and they heat it and extract the oil, and then they convert that tar. Okay,
 
 [00:33:43] Art Bell:  
-Well, I think that's kind of like the the the shale oil thing, and it is a supply of energy, but I should tell you that it's kind of a secondary supply. It's the kind of oil you go after when the first half of the oil-that's what they're talking about when they're talking about peak oil. It's bell curve, and at the top, they say we're at the top of that curve worldwide now. And when you get there, you've taken half of all there is to take, and the thing about the second half that's left, which is a lot of oil, admittedly, still a lot of oil, it's not so cheap to get. It's not so easy to get. It's going to be a whole lot more expensive to get, and that's going to have ramifications worldwide for the world's economy. as goes the U.S., goes the world right now. In China, and the rest of the world. So we're entering an interesting time. One of the things that might save our butts, that might. And I, I don't want to offer, false hope, but nanotechnology actually does have the promise to perhaps answer some otherwise. Unanswerable questions. First time caller line, you're on the air. Hello.
+Well, I think that's kind of like the shale oil thing, and it is a supply of energy, but I should tell you that it's kind of a secondary supply. It's the kind of oil you go after when the first half of the oil-that's what they're talking about when they're talking about peak oil. It's bell curve, and at the top, they say we're at the top of that curve worldwide now. And when you get there, you've taken half of all there is to take, and the thing about the second half that's left, which is a lot of oil, admittedly, still a lot of oil, it's not so cheap to get. It's not so easy to get. It's going to be a whole lot more expensive to get, and that's going to have ramifications worldwide for the world's economy. as goes the U.S., goes the world right now. In China, and the rest of the world. So we're entering an interesting time. One of the things that might save our butts, that might. And I, I don't want to offer, false hope, but nanotechnology actually does have the promise to perhaps answer some otherwise unanswerable questions. First-time caller line, you're on the air. Hello.
 
 [00:34:57] Caller 10 (Brian):  
-Hi, this is Brian in Houston, Art. I'm a very long time listener and first time caller.
+Hi, this is Brian in Houston, Art. I'm a very longtime listener and first-time caller.
 
 [00:35:02] Art Bell:  
 Glad to have you.
@@ -453,34 +450,34 @@ Poor Pat. Pat got hustled, and I got hustled too. Because to me, I would been an
 Well, believe you me, when we saw it down here in Houston, our hearts all skipped a beat too.
 
 [00:35:42] Art Bell:  
-Well, you know what though? The the shuttle, it's believable because the shuttle really is almost at the end of its life.
+Well, you know what though? The shuttle, it's believable because the shuttle really is almost at the end of its life.
 
 [00:35:49] Caller 10 (Brian):  
 Well, we didn't doubt it. We just, you know, we're very, very upset when we first heard it might even be a rumor that, you know, it leaked out before that happened.
 
 [00:35:58] Art Bell:  
-Plus, you know, the other believable part of it. These these always make the best lies. I mean, we are working on an atmospheric skipping type of vehicle. I think right now, so you never know.
+Plus, you know, the other believable part of it. These always make the best lies. I mean, we are working on an atmospheric skipping type of vehicle. I think right now, so you never know.
 
 [00:36:10] Caller 10 (Brian):  
 Let me make one comment about your premonition thing.
 
 [00:36:13] Art Bell:  
-Yes,
+Yes.
 
 [00:36:14] Caller 10 (Brian):  
 It's exactly as you say. Except the one time I decide to act on it, guess what? It's the time I was wrong.
 
 [00:36:21] Art Bell:  
-Really? So
+Really? So -
 
 [00:36:21] Caller 10 (Brian):  
 I've got like a 180 degree out of phase on that.
 
 [00:36:25] Art Bell:  
-Well, in that case, you know how to act. Except tonight.
+Well, in that case, you know how to act.
 
 [00:36:29] Caller 10 (Brian):  
-Except tonight, I said I'm going to try to be a first time caller after 10 years, and you know what? It worked tonight. So you broke the spell.
+Except tonight. Except tonight, I said I'm going to try to be a first-time caller after 10 years, and you know what? It worked tonight. So you broke the spell.
 
 [00:36:36] Art Bell:  
 Well, then what do you have to depend on?
@@ -489,7 +486,7 @@ Well, then what do you have to depend on?
 Nothing. Hey, take care, Art. Great
 
 [00:36:42] Art Bell:  
-To finally meet you first. Yeah, you take care too. wrong fifty percent of the time or right fifty percent of the time, then you're just all screwed up. Premonition, intuition-it all means nothing to you. It's a toss-up. Wild card line, you're on the air. Hello.
+To finally meet you first. Yeah, you take care too. If you're wrong 50% of the time or right 50% of the time, then you're just all screwed up. Premonition, intuition-it all means nothing to you. It's a toss-up. Wildcard line, you're on the air. Hello.
 
 [00:36:59] Caller 11:  
 Yeah, about Terri Schiavo, somebody's killing husband.
@@ -504,31 +501,22 @@ Okay. Is this a little better?
 I guess.
 
 [00:37:14] Caller 11:  
-Okay, I'm sorry, but could it possibly be that after seven years, and he finally came to the realization that his wife was dying, that he decided he would fulfill his wife's wish and spent fifteen years trying to do the one thing, the last thing that he could do for his wife, what she wanted done,
-
-[00:37:33] Art Bell:  
-And
-
-[00:37:34] Caller 11:  
-What does he get for it?
+Okay, I'm sorry, but could it possibly be that after seven years, and he finally came to the realization that his wife was dying, that he decided he would fulfill his wife's wish and spent fifteen years trying to do the one thing, the last thing that he could do for his wife, what she wanted done, and what does he get for it?
 
 [00:37:35] Art Bell:  
 Wait a minute. You mean it took him seven? Did I just hear you say it took him seven years to come to the realization that that was her wish? Is that what I heard?
 
-[00:37:48] Caller 11:  
-Okay, if I understand this correctly,
-
-[00:37:50] Art Bell:  
-I mean that is what for seven
+[00:37:48] Art Bell:  
+Okay, if I understand this correctly, I mean, that is what -
 
 [00:37:51] Caller 11:  
-Years.
+For seven years.
 
 [00:37:52] Art Bell:  
-That is what you just said, right? And
+That is what you just said, right?
 
 [00:37:55] Caller 11:  
-Then for seven years he tried. He even went to medical. Was going to become a nurse to help her rehabilitate. And when he figured out that she was no longer there, then he spent fifteen years to fulfill her last wish.
+And then for seven years he tried. He even went to medical. Was going to become a nurse to help her rehabilitate. And when he figured out that she was no longer there, then he spent fifteen years to fulfill her last wish.
 
 [00:38:09] Art Bell:  
 All right. Well, that that may be. It may be. That's this is why I'm saying this is. It's never going to be over. The Schiavo case is going to be argued long after you and I have left, you know, shuffled off this earth. I think it's that big a deal. I have, I don't. Let's see. In recent memory, when was the last time? 9/11, maybe. I, I think we should check with Princeton and take a look at the whole Schiavo business. And I'm sure Princeton is doing that right now to see what the, in what way the eggs reacted. Because without a doubt, the Schiavo case was as emotional. I saw friends fighting with friends. I heard friends fighting over this, and I mean big fights over the Schiavo case and the way they felt about it. It was extremely divisive, and I'm sure that if the eggs are the real McCoy, they must have been bouncing up and down like crazy, just like 9/11, almost that much trauma. East of the Rockies, you're on the air. Hi.
@@ -537,31 +525,37 @@ All right. Well, that that may be. It may be. That's this is why I'm saying this
 Yes, hi. I heard you talk about the Terri Schiavo case, and I just heard something on another program about these judicial systems. They say they're becoming a dictatorship, and they said that we're in trouble. And they said they're even looking at laws in other countries to bring to this to this country. And they said we're in serious trouble, and they said we've got to the people have got to stand up and do something about this. But now I've been through this, like Terri Schiavo, my grandson was on a feeding tube and a and a Ventilator, and they did the same thing. They just killed him, and we never had any closure or anything on it. And this is happening to a lot of people, and it's horrible because I know God says only He can take a life, nobody else can. And her husband, I I know he went through a bad time, but what he did was wrong, and only he should let God do this instead of him.
 
 [00:40:10] Art Bell:  
-All right, there's the other side, folks. So there you go, two callers, two passionate, very very very passionate opinions, and that's exactly the example. I mean, if if I were to go to my email, which I did, I had thousands of emails about this subject. And by the way, I love getting email, and I do read it. So by all means, please send it. I'm Art Bell at `aol.com` or Art Bell at `mindspring.com`. A R T B E L L at `aol.com` or `mindspring.com`. It's really about a fifty-fifty split. Even though I know some of the national polls, depending on the question asked, indicated otherwise, my emails were about evenly split. I would say. West of the Rockies, you're on the air. Hi.
+All right, there's the other side, folks. So there you go, two callers, two passionate, very very very passionate opinions, and that's exactly the example. I mean, if I were to go to my email, which I did, I had thousands of emails about this subject. And by the way, I love getting email, and I do read it. So by all means, please send it. I'm Art Bell at `aol.com` or Art Bell at `mindspring.com`. A R T B E L L at `aol.com` or `mindspring.com`. It's really about a fifty-fifty split. Even though I know some of the national polls, depending on the question asked, indicated otherwise, my emails were about evenly split. I would say. West of the Rockies, you're on the air. Hi.
 
 [00:40:56] Caller 13:  
-Hello. Hello. Hey, Art. How you doing?
+Hello.
+
+[00:40:56] Art Bell:  
+Hello.
+
+[00:40:57] Caller 13:  
+Hey, Art. How you doing?
 
 [00:40:58] Art Bell:  
 I'm okay.
 
 [00:40:59] Caller 13:  
-Great show. This is in regard to the article that you read last week out of out of Rolling Stone. There was a book that was written by. It's called Hubbert's Peak. M. K. Hubbert predicted the oil shortage of the ' seventies and the fifties. He was an oil boy that was born, I think, in Oklahoma and worked with the petrochemical in Texas. He also said, and this book was several years old. Yes. That we're going to be peaking with oil production between 2004 and 2010. He said the U.S. Geological Survey and other people have smudged the records to their advantage. That I don't know, but that's what was in the book. And the man, I think his name is Deffeyes or something like that, is a professor at Princeton. So they're no slouches that wrote this book. But when I heard that, it really got my attention last week when you read that article.
+Great show. This is in regard to the article that you read last week out of Rolling Stone. There was a book that was written by. It's called Hubbert's Peak. M. K. Hubbert predicted the oil shortage of the seventies and the fifties. He was an oil boy that was born, I think, in Oklahoma and worked with the petrochemical in Texas. He also said, and this book was several years old. Yes. That we're going to be peaking with oil production between 2004 and 2010. He said the U.S. Geological Survey and other people have smudged the records to their advantage. That I don't know, but that's what was in the book. And the man, I think his name is Deffeyes or something like that, is a professor at Princeton. So they're no slouches that wrote this book. But when I heard that, it really got my attention last week when you read that article.
 
 [00:41:50] Art Bell:  
-Got mine too. That's why I went all the trouble to read it. Was called the Long Emergency, published in Rolling Stone, and And we're in it now. Can't you feel it? Come on, think about it. When you go to the gas pump, it's shock. When when we get a gas hike, a gas increase, which is very frequently, we take two or three steps forward, one back, two or three forward, one back, and so forth and so on. That's the the pace at which it is moving right now. You're going to want to watch the the cost of a barrel of oil, which is astronomical right now, and some predict could go to a hundred dollars a barrel. So the long emergency really already has begun. If there is any savior out there, it may come with the technology that we are going to discuss next. And I'm not saying that it will, but I'm saying that if anything that's in sight right now might do it, it might be this. Charles Ostman on nanotechnology coming up next. I'm Art Bell in the nighttime.
+It got mine too. That's why I went to all the trouble to read it. It was called The Long Emergency, published in Rolling Stone, and we're in it now. Can't you feel it? Come on, think about it. When you go to the gas pump, it's shock. When we get a gas hike, a gas increase, which is very frequently, we take two or three steps forward, one back, two or three forward, one back, and so forth and so on. That's the pace at which it is moving right now. You're going to want to watch the cost of a barrel of oil, which is astronomical right now, and some predict could go to $100 a barrel. So the long emergency really already has begun. If there is any savior out there, it may come with the technology that we are going to discuss next. And I'm not saying that it will, but I'm saying that if anything that's in sight right now might do it, it might be this. Charles Ostman on nanotechnology coming up next. I'm Art Bell in the nighttime.
 
 [00:44:41] Ross Mitchell:  
-Want to take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Want to take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:25] Art Bell:  
 Wanna take a ride? Ha ha, baby, we're on a ride. It has begun and your ticket is punched. We're all on it. We've reached peak oil. I think that's obvious. The second half, a lot left, is going to be real hard and very expensive to get. And as we dig for it, the price is going to go up and up and up and up, and our economy, if we're not careful, is going to go down and down and down and down. One of the saviors, one of the realistic possible saviors, is something called nanotechnology. My guest coming up is going to tell us all about it. His name is Charles Ostman. Charles Ostman is a senior fellow at the Institute for Global Futures and serves with the management team of Fourth Venture. Charles is also chair of the Nanoelectronics and Photonics Forum of Nanosig, senior consultant with Silicon Valley Nano Ventures, and he serves on the scientific advisory board of Legendary Pharmaceuticals. Wow, he is an active participant with the Millennium Project for Global Futures Studies and Research of the American Council for the United Nations University, he has authored numerous technical papers and published articles, lectures frequently around the country and abroad has contributed content featured in a number of books. He has been a featured guest and speaker in a diverse variety of nationally broadcast TV and radio programs. Charles has 25 plus years experience in the fields of electronics, materials science, computing, artificial intelligence, including eight years at Lawrence Berkeley Labs and the University of California Berkeley and Los Alamos National Laboratory. In a moment, subject: nanotechnology. guest Charles Ostman. This man really knows what he's talking about. Really knows what he's talking about. Now I have a brain that operates, you know, like in a fifteen mile per hour school zone type deal, right? Charles has a mouth driven by a brain that operates, you know, at a hundred miles an hour. So we're going to have to slow him down every now and then. That's my recollection of the Charles Ostman of old. Now it's been I don't know a long time. I interviewed you, Charles, years ago. Now it is years ago, right?
 
 [00:48:04] Charles Ostman:  
-I think it was in ' 96, if I remember correctly. '
+I think it was in '96, if I remember correctly.
 
 [00:48:06] Art Bell:  
-96\.
+'96.
 
 [00:48:07] Charles Ostman:  
 Correct. Yeah.
@@ -719,7 +713,7 @@ Yes, they are. And in fact, not to plug my event too much, but we're actually sp
 [00:58:38] Art Bell:  
 And and for how long then are you protected with regard to the use of that specific technology?
 
-[00:58:44] Unknown Speaker 3:  
+[00:58:44] Unknown Speaker 1:  
 Well,
 
 [00:58:45] Charles Ostman:  
@@ -819,7 +813,7 @@ Well, let me continue, if I may. Where the nano part comes in, by the way, think
 All right, all right, hold on, Charles. We're at the bottom of the hour. Commercial concepts, little things, nanotechnology, trying to cure a really big thing, and that would be peak oil in the declining years from the high desert. I'm Art Bell. This is Coast to Coast AM. Good morning.
 
 [01:06:42] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:23] Art Bell:  
 It is my guest is Charles Ostman. We're talking about bio, bio. Yeah, we are talking about biofuels. I guess, but nanotechnology, and he mentioned biofuels as we're talking about things that might help to slow down the long emergency and you know the ultimate crisis point. And we're going to try and lay those things out for you if they really do exist or will shortly in a moment. Remember the old thing about spinning straw into gold or lead into gold or I don't know water into oil or whatever. I I guess what I'm really asking, and you mentioned bio, is whether nanotechnology holds the promise of ordering materials at a molecular molecular level to get together and become oil or become some other combustible energy to change the nat their nature and become combustible and usable as an energy source.
@@ -1173,10 +1167,10 @@ And I'm not necessarily gleefully on that side of the fence. And there is certai
 All right. Well, in a moment, from the high desert in the middle of the night, talking of the small stuff, nanotechnology. I'm Art Bell.
 
 [01:28:30] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [01:29:03] Art Bell:  
-Running with the Night, playing in the shadows, kind of work we do here, coast to coast. And Charles Ostman is my guest. We're talking about nanotechnology, and coming up in just a second, the possible dark side of the little stuff. You know, success, success, and history forgive a lot of things, and the world just barely remembers that when we were about to harness the power of the atom, applied first, I might add, to a bomb. Of course, we were in a world war, and there were perhaps a million lives at stake. Nevertheless, there was a very strong body of scientific feeling at the time that if we exploded an atomic bomb in the atmosphere, there was a pretty significant possibility that the entire atmosphere, according to the scientists at the time, might virtually explode in a chain reaction. That we might start a chain reaction that would envelop the entire world and destroy all of us. That really was a strong scientific opinion at the time. Nevertheless, with the pressure of the war and all the rest of it, and for whatever reason, we pressed the button. And it's not the only example of that kind of science that we've done. We have virtually erased people's immune systems with AIDS, and introduced the immune system of other animals into that human being with potentially deadly results for all of humanity. Not that it happened, nor did the entire atmosphere explode. But with nanotechnology, gray goo, and no doubt endless other possibilities, there comes that moment when a scientist Charles has a choice of pressing a button with perhaps unknown, unpredictable results. Inevitably, the button gets pressed.
+Running with the Night, playing in the shadows, kind of work we do here, Coast to Coast. And Charles Ostman is my guest. We're talking about nanotechnology, and coming up in just a second, the possible dark side of the little stuff. You know, success, success, and history forgive a lot of things, and the world just barely remembers that when we were about to harness the power of the atom, applied first, I might add, to a bomb. Of course, we were in a world war, and there were perhaps a million lives at stake. Nevertheless, there was a very strong body of scientific feeling at the time that if we exploded an atomic bomb in the atmosphere, there was a pretty significant possibility that the entire atmosphere, according to the scientists at the time, might virtually explode in a chain reaction. That we might start a chain reaction that would envelop the entire world and destroy all of us. That really was a strong scientific opinion at the time. Nevertheless, with the pressure of the war and all the rest of it, and for whatever reason, we pressed the button. And it's not the only example of that kind of science that we've done. We have virtually erased people's immune systems with AIDS, and introduced the immune system of other animals into that human being with potentially deadly results for all of humanity. Not that it happened, nor did the entire atmosphere explode. But with nanotechnology, gray goo, and no doubt endless other possibilities, there comes that moment when a scientist Charles has a choice of pressing a button with perhaps unknown, unpredictable results. Inevitably, the button gets pressed.
 
 [01:31:25] Charles Ostman:  
 Well, I think about this a lot. In fact, I've served on several committees in Washington D.C. and elsewhere, with exactly these thoughts in mind. So it's not like we're just sort of blindly charging into this. In fact, I've talked to Bill Joy a number of times. He's the person, of course, that authored the very famous article that kind of was the first real warning on the horizon. Wired magazine published him, and he's a very bright guy. I really respect him a lot.
@@ -1239,7 +1233,7 @@ Sure, and think of it like this. In fact, when the movie Andromeda Strain came o
 I remember.
 
 [01:33:44] Charles Ostman:  
-And so that was actually a particularly interesting snapshot of this concept. Even though this film came out, I believe, in the mid ' 60s, it was kind of leaning in that direction. So now we actually have, I think, within a handful of years, perhaps, the ability to begin to unravel how this could actually be done. And I think that the target goal could be, and I'm not saying it's going to be done, but I'm saying that there are people looking at this. What if a weapon system could be developed that could, say, target mission-critical materials in vehicles, could disable a tank or disable a truck or maybe even bring an aircraft down because you could target specific chemistries within that structure and then dissolve them on the spot using some kind of a nano device, if you will, or a nanite system?
+And so that was actually a particularly interesting snapshot of this concept. Even though this film came out, I believe, in the mid '60s, it was kind of leaning in that direction. So now we actually have, I think, within a handful of years, perhaps, the ability to begin to unravel how this could actually be done. And I think that the target goal could be, and I'm not saying it's going to be done, but I'm saying that there are people looking at this. What if a weapon system could be developed that could, say, target mission-critical materials in vehicles, could disable a tank or disable a truck or maybe even bring an aircraft down because you could target specific chemistries within that structure and then dissolve them on the spot using some kind of a nano device, if you will, or a nanite system?
 
 [01:34:29] Art Bell:  
 Are you saying that an aircraft could just basically eat itself up, vaporize?
@@ -1383,7 +1377,7 @@ Exactly right. That was that was the point I was trying to make, and you said th
 All right. The first thing you talked about was selective disassembly, or no? it was the second thing. I'm sorry. What was the
 
 [01:41:09] Charles Ostman:  
-First? From proteomic targeting is the other one. What is that? Okay. Well, this is more of a nanobiology world, but the two sort of overlap, and proteomic targeting. This is one of those interesting examples where it could be a spectacular medical breakthrough. It could be a horrible weapon. It both come at the same time. So here's how this really works. And in fact, oddly enough, just to give you some background, I spoke with Dr. Ken Alibek, who I think you've had on your show before. He was the supreme director of bio weapon development for the Soviet Union before he defected in ' 94, and he wrote a book called Biohazard, which goes into great detail about the Soviet program at the time. But to kind of give a background, the original theme of biowarfare was to create horrible microbes that could do awful things, basically by modifying existing microbes that would be released into the general population. Proteomic targeting says that you make a much more selective microorganism that goes for some specific genetic traits.
+First? From proteomic targeting is the other one. What is that? Okay. Well, this is more of a nanobiology world, but the two sort of overlap, and proteomic targeting. This is one of those interesting examples where it could be a spectacular medical breakthrough. It could be a horrible weapon. It both come at the same time. So here's how this really works. And in fact, oddly enough, just to give you some background, I spoke with Dr. Ken Alibek, who I think you've had on your show before. He was the supreme director of bio weapon development for the Soviet Union before he defected in '94, and he wrote a book called Biohazard, which goes into great detail about the Soviet program at the time. But to kind of give a background, the original theme of biowarfare was to create horrible microbes that could do awful things, basically by modifying existing microbes that would be released into the general population. Proteomic targeting says that you make a much more selective microorganism that goes for some specific genetic traits.
 
 [01:42:03] Art Bell:  
 For example,
@@ -1497,10 +1491,10 @@ About. They they had this on their mind. It was not exactly a unknown topic.
 All right. So, it's not just internet traffic. Those who know about these kinds of things in these fields are noting, boy, that's that's pretty serious, if true, that worries me. How about you? From the high desert in the middle of the night, I'm Art Bell.
 
 [01:50:42] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell. We
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:23] Art Bell:  
-Keep coming upon these incredible things that can either save us or kill us. And we keep having these choices. Well, nanotechnology is the newest in this category of things that may save us or kill us. At the moment, we're sort of talking about the dark side. Now that's that's perhaps not something we should spend a whole lot of time on. It is a very very dark side. I'm sure you'll see movies made and all the rest about the dark side. The upside is very, very optimistic. I mean, it could do incredible things for mankind, and we're going to talk about those too. All right. In a few moments, I'm going to invite you all to ask questions of Charles Ostman. That's one good way to slow him down. Is to is to let you all ask him specific questions. This is a really fascinating topic because it's now nanotechnology is breaking out all over the place and it's for real. It's not science fiction. Some aspects of it perhaps are, but it's really underway. I mean, it's not just written about, thought about, imagined. It's actually underway right now, and it may change our world if it doesn't destroy it.
+We keep coming upon these incredible things that can either save us or kill us. And we keep having these choices. Well, nanotechnology is the newest in this category of things that may save us or kill us. At the moment, we're sort of talking about the dark side. Now that's that's perhaps not something we should spend a whole lot of time on. It is a very very dark side. I'm sure you'll see movies made and all the rest about the dark side. The upside is very, very optimistic. I mean, it could do incredible things for mankind, and we're going to talk about those too. All right. In a few moments, I'm going to invite you all to ask questions of Charles Ostman. That's one good way to slow him down. Is to is to let you all ask him specific questions. This is a really fascinating topic because it's now nanotechnology is breaking out all over the place and it's for real. It's not science fiction. Some aspects of it perhaps are, but it's really underway. I mean, it's not just written about, thought about, imagined. It's actually underway right now, and it may change our world if it doesn't destroy it.
 
 [01:52:57] Charles Ostman:  
 Well, this is the way of things, and you had it exactly right with your previous comment. This is just another step in our potential evolution, but we have to somehow-and this may be impossible-but in my way looking at it, we need to have a kind of a spiritual evolution in sync with our technical evolution. This may be a challenge that has seen in many other worlds, and we're just one of many worlds that goes through this trial and error process.
@@ -1556,7 +1550,7 @@ A really big blast. I mean, this would this would make a hydrogen bomb look smal
 [01:55:14] Art Bell:  
 Without making it unusable for countless years.
 
-[01:55:18] Unknown Speaker 4:  
+[01:55:18] Unknown Speaker 2:  
 Correct. That's right.
 
 [01:55:18] Charles Ostman:  
@@ -1572,7 +1566,7 @@ Oh, absolutely,
 And some of those emails are absolutely worrisome.
 
 [01:55:34] Charles Ostman:  
-Yes, I agree. Look, I, Art, I worked back in the mid ' 70s, back in Carter's time. I, right here at Lawrence Lab, we were trying to figure out then what to do with nuclear waste. We had, we didn't have an answer, by the way. I don't think.
+Yes, I agree. Look, I, Art, I worked back in the mid '70s, back in Carter's time. I, right here at Lawrence Lab, we were trying to figure out then what to do with nuclear waste. We had, we didn't have an answer, by the way. I don't think.
 
 [01:55:47] Art Bell:  
 I think we still don't.
@@ -1697,7 +1691,7 @@ Chemomechanical-that's a good, good way to put it, I suppose. But so in countrie
 [02:03:17] Charles Ostman:  
 And Taiwan is a good example as
 
-[02:03:18] Unknown Speaker 5:  
+[02:03:18] Unknown Speaker 3:  
 Well.
 
 [02:03:18] Art Bell:  
@@ -1733,7 +1727,7 @@ Good morning, Art. Good morning to your guest and good morning to the to the lis
 [02:04:26] Art Bell:  
 I'm not going to allow you to put it on the air, but okay.
 
-[02:04:29] Unknown Speaker 6:  
+[02:04:29] Unknown Speaker 4:  
 Okay,
 
 [02:04:29] Caller 15:  
@@ -1778,7 +1772,7 @@ Where? essentially, to be honest with you, AIDS was discussed. They didn't call 
 [02:06:10] Charles Ostman:  
 Yes, they wanted to be able to, in a control way, suppress the immune system. Yeah. And should they have found the virus available in a monkey with a little bit of modification to see if it could be spread to the human population, it's certainly a possibility. I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
 
-[02:06:30] Unknown Speaker 7:  
+[02:06:30] Unknown Speaker 5:  
 God.
 
 [02:06:31] Charles Ostman:  
@@ -1886,13 +1880,10 @@ Well, if he can do that, then why can't a fighter pilot control when to fire a H
 In, as in the film Firefox. You're right on the right path. In fact, Wright-Patterson Air Force Base. I'm not kidding at all. Was trying this back in the late 80s, and I can explain more about that if you wish.
 
 [02:10:26] Art Bell:  
-You're telling me? All right, hold on, Charles. We're at the top of the hour. Why not? Huh? A pilot sitting with well, what does he even need a heads-up display for? That's just in front of his brain. And he goes Fox One. Before you can even, or just as quickly as you can think it, or as quickly as he can think it, and it's all over. I'm
-
-[02:11:07] Unknown Speaker 8:  
-Art Bell.
+You're telling me? All right, hold on, Charles. We're at the top of the hour. Why not? Huh? A pilot sitting with well, what does he even need a heads-up display for? That's just in front of his brain. And he goes Fox One. Before you can even, or just as quickly as you can think it, or as quickly as he can think it, and it's all over. I'm Art Bell.
 
 [02:12:08] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is coast to coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:49] Art Bell:  
 Indeed, so who loves you, baby? Well, the nanotechnology scientists love you, baby, right? Cause you're a consumer. We'll be right back. I remember. Now, I could be wrong about this, but I remember I had a you know a VIC-20 computer. Then I had a Commodore 64, and so forth and so on until today we're up in the three gigahertz range, someplace or another, three point six, three point five. I don't know where we are right now, but I have begun to note that it's slowing down. It doesn't seem to me that we're making the same kind of leaps in computer speed. Certainly, in storage, we are. It's getting cheaper and bigger and better. But in terms of speed, I think we're slowing down. Now, somebody may call and correct me on that and say it's not true. But it doesn't seem like we're making quite the same doubling leaps that we were making. So we may be approaching some sort of wall. And there are many people who believe that nanotechnology may hold the future. In other words, when it gets too thin and too hard to do with traditional materials, it may be nanotechnology that that it makes our next computer. Could that be, Charles?
@@ -1960,7 +1951,7 @@ Either that, or you don't put a pilot in there at all.
 [02:19:41] Charles Ostman:  
 Thank you. Well, that's where. Thank you. That's kind of where we're going with this.
 
-[02:19:43] Unknown Speaker 9:  
+[02:19:43] Unknown Speaker 6:  
 Yeah,
 
 [02:19:43] Art Bell:  
@@ -1973,7 +1964,7 @@ Well, actually, you you've read my mind. Thank you. That's kind of where things 
 Have you seen a new movie, Charles, about about this wonderful chip that's implanted in some people when they're born, and all it does, Charles, is record what they see, virtually records actually their entire life, and then when they die, a sort of a memorial is made of them using the hopefully morally higher moments of their life.
 
 [02:20:37] Charles Ostman:  
-I haven't seen the film, but I can appreciate the concept. But let me give you one quick snapshot that's kind of parallel to this. I was actually part of something called the Ubiquitous Computing Forum a couple years ago near the Stanford campus. They have this event every so often, and one of my friends, Jim Hurd, who runs they call the NanoScience Exchange, he was making kind of a joke in a way, but wasn't that much of a joke. He said, " Well, Charles, at some point, we're going to be able to read people's consciousness in real time and tie that to their income stream, so that every thought that you make can be referenced to whoever is owed that effort, if you will, and that'll become the kind of socioeconomic structure of the future. Well, a bunch of people laughed, but some of them weren't laughing because the technology is sort of halfway there. That's just like a little glimpse of that kind of thinking.
+I haven't seen the film, but I can appreciate the concept. But let me give you one quick snapshot that's kind of parallel to this. I was actually part of something called the Ubiquitous Computing Forum a couple years ago near the Stanford campus. They have this event every so often, and one of my friends, Jim Hurd, who runs they call the NanoScience Exchange, he was making kind of a joke in a way, but wasn't that much of a joke. He said, "Well, Charles, at some point, we're going to be able to read people's consciousness in real time and tie that to their income stream, so that every thought that you make can be referenced to whoever is owed that effort, if you will, and that'll become the kind of socioeconomic structure of the future." Well, a bunch of people laughed, but some of them weren't laughing because the technology is sort of halfway there. That's just like a little glimpse of that kind of thinking.
 
 [02:21:22] Art Bell:  
 All right, back to the phones. First time caller line, you're on the air with Charles Ostman. Good morning.
@@ -2122,7 +2113,7 @@ Well, one of her questions, if I heard it correctly, was could we use, for examp
 [02:29:12] Charles Ostman:  
 Well, in a sense, yes, because even though the amount of current involved is very tiny, if you're working at the nano scale, the amount of current required is also very tiny.
 
-[02:29:19] Unknown Speaker 10:  
+[02:29:19] Unknown Speaker 7:  
 Very tiny.
 
 [02:29:20] Charles Ostman:  
@@ -2149,7 +2140,7 @@ Good morning.
 [02:29:33] Art Bell:  
 Hi.
 
-[02:29:34] Unknown Speaker 11:  
+[02:29:34] Unknown Speaker 8:  
 Oh,
 
 [02:29:34] Caller 21:  
@@ -2218,11 +2209,11 @@ We'll be back in a moment.
 [02:32:13] Art Bell:  
 In the middle of the night, in the darkness. This is Coast to Coast AM. Charles Ostman is here, and we're talking about nanotechnology.
 
-[02:33:13] Unknown Speaker 7:  
+[02:33:13] Unknown Speaker 5:  
 Talk
 
 [02:34:15] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:57] Art Bell:  
 And Charles Ostman. We're talking about nanotechnology, the pluses and minuses, and there's plenty of both, and they're happening right now. And I wonder if you all get the same sense I do as we talk about this with Charles that there's an awful lot he knows, and there's an awful lot he, I think, suspects that he doesn't talk about. Back now to the nano world with Charles Ostman, my guest. Good morning, everybody. Charles, are you there?
@@ -2455,19 +2446,19 @@ This is relevant. While we're at it, why don't you give out a way for people to 
 I'll give out my email. I know I'll get the trash, but that's okay. I don't mind at all.
 
 [02:46:01] Art Bell:  
-All right, it's
+All right, it's -
 
 [02:46:02] Charles Ostman:  
-Charles zero zero zero at aol dot com.
+`charles000@aol.com`.
 
 [02:46:06] Art Bell:  
-Charles Charles triple zero
+Charles triple zero -
 
 [02:46:09] Charles Ostman:  
-At aol dot com.
+At `aol.com`.
 
 [02:46:10] Art Bell:  
-Aol dot com.
+`aol.com`.
 
 [02:46:11] Charles Ostman:  
 And if this is the nano diode array person who has a small company, and I think I saw some information on this earlier, and wants to present at our conference, please send information. We'll be happy to talk with you.
@@ -2482,9 +2473,9 @@ Are you talking to me, sir?
 I'm talking to you.
 
 [02:46:27] Caller 17:  
-Okay. I was the one. I I didn't I was wasn't allowed to put my brother's name out there. I brought up the Nikola Tesla thing.
+Okay. I was the one. I didn't know I wasn't allowed to put my brother's name out there. I brought up the Nikola Tesla thing.
 
-[02:46:37] Unknown Speaker 12:  
+[02:46:37] Unknown Speaker 9:  
 Huh.
 
 [02:46:37] Caller 17:  
@@ -2632,12 +2623,12 @@ Are you admitting that you understand that HAARP is being used for climate modif
 Offer it a very qualified guess. I'll just put it that way. Okay. And and I mean the HAARP is not the only machine like this. There's a number of HAARPs out there in the world. The fact that the Russians wanted to offer as a commercial service business of changing the storm paths of typhoons, that kind of thing, kind of suggests where that's going.
 
 [02:53:33] Art Bell:  
-I'm well aware, buddy. We're all done. Again, your your email address is
+I'm well aware, buddy. We're all done. Again, your email address is?
 
 [02:53:37] Charles Ostman:  
-Charles zero zero zero at AOL dot com.
+`charles000@aol.com`.
 
 [02:53:39] Art Bell:  
 Have a great night, buddy. Talk to you next time. Thanks so much.
 
-It's been an incredible weekend, a wonderful weekend. Thank you all. Have a have a have a great week from the high desert. Good night.
+It's been an incredible weekend, a wonderful weekend. Thank you all. Have a great week from the high desert. Good night.
