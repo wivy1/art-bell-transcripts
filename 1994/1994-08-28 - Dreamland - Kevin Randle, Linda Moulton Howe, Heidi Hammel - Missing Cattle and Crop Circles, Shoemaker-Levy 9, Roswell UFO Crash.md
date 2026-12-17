@@ -1575,10 +1575,10 @@ Maybe I'm just dense. I don't know.
 Ah, that's right. Where are you?
 
 [01:54:13] Caller 23:  
-I'm in
+I'm in Fairbanks.
 
 [01:54:14] Art Bell:  
-Fairbanks. Fairbanks, Alaska.
+Fairbanks, Alaska.
 
 [01:54:16] Caller 23:  
 Yeah. But all the debris, it was broken into small pieces, and the bodies supposedly were appeared to be very fragile. Okay, if it's been showed that these pieces were hard to cut, couldn't be cut, whatever, how come it could have busted into so many small pieces? And you know, if the answer is well, it was such impact and force, then why wasn't why weren't the bodies, why weren't they just so much squashed tomatoes?
@@ -1590,10 +1590,10 @@ All right, all right. We'll tackle that. Well, I believe the answer to that woul
 Yes. Yeah, that may explain it right there. But frankly, we don't have a good answer for that question. All we can do is report on the testimony that we've been given and look at that. And it may be that there was some kind of outer shell that that was shed by this thing that accounts for the debris field, and the bodies themselves were protected in the in the in the vehicle or whatever that was found on the impact site. We just don't have a good answer for that.
 
 [01:55:22] Art Bell:  
-All right, good. On the wildcard line, you're on the air with Kevin Randle. Good evening. Good
+All right, good. On the wildcard line, you're on the air with Kevin Randle. Good evening.
 
 [01:55:26] Caller 24 (Dennis):  
-Evening, Art. Dennis, calling from Portland.
+Good evening, Art. Dennis, calling from Portland.
 
 [01:55:28] Art Bell:  
 Hi, Dennis.
