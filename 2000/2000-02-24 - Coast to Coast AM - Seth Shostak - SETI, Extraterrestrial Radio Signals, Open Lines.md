@@ -1507,7 +1507,7 @@ All right, then then this question, realistically, at 60 light years from Earth 
 [01:45:50] Seth Shostak:  
 Well, you'd have to you'd have to work at it. I worked this out actually once, what it would take to pick up the the carrier wave from the early I Love Lucy broadcast. Right,
 
-[01:46:00] Unknown Speaker 2:  
+[01:46:00] Art Bell:  
 Right.
 
 [01:46:01] Seth Shostak:  
@@ -1906,7 +1906,7 @@ But I mean, to that signal that we're talking about now, that you thought was so
 [02:12:24] Seth Shostak:  
 Yep.
 
-[02:12:25] Unknown Speaker 4:  
+[02:12:25] Seth Shostak:  
 Yep.
 
 [02:12:25] Seth Shostak:  
@@ -2380,5 +2380,5 @@ Okay, bye-bye.
 [02:40:06] Art Bell:  
 Good night. That's all the time we've got, folks. That's it. That was great, Professor Seth Shostak. And my advice to you would be, if you can, contribute the SETI Institute at 2035, 2035 Landings Drive in Mountain View, California 94043. Good night.
 
-[02:40:30] Unknown Speaker 5:  
+[02:40:30] Unknown Speaker 4:  
 SETI.
