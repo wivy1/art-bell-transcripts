@@ -1040,19 +1040,19 @@ Consider replacing it. The federal government has tightened up considerably on s
 Really? So how much more efficient can you buy now? How much better is it?
 
 [01:12:02] Richard Perez:  
-Well, you can get a if you follow the Energy Star guidelines, you can get a 19 cubic foot refrigerator freezer that'll consume about 1.3 to 1.4 kilowatt hours of electricity a day, and this is approximately a third of units made five to six years ago were consuming.
+Well, you can get a- if you follow the ENERGY STAR guidelines, you can get a 19-cubic-foot refrigerator-freezer that'll consume about 1.3 to 1.4 kilowatt-hours of electricity a day, and this is approximately a third of units made five to six years ago were consuming.
 
 [01:12:23] Art Bell:  
 Wow! Wow! My refrigerator is definitely that old. No kidding.
 
 [01:12:29] Richard Perez:  
-Yes, and we're not talking specialty models. You know, in the off grid community, we've been using these specialty refrigerators for a long time, and they were very expensive, approximately three to thousand dollars.
+Yes, and we're not talking specialty models. You know, in the off-grid community, we've been using these specialty refrigerators for a long time, and they were very expensive, approximately three to thousand dollars.
 
 [01:12:41] Art Bell:  
 Oh my God!
 
 [01:12:42] Richard Perez:  
-But they were worth it because they saved a pile of PV modules and a pile of batteries, and they were cost effective.
+But they were worth it because they saved a pile of PV modules and a pile of batteries, and they were cost-effective.
 
 [01:12:48] Art Bell:  
 How about now?
@@ -1076,10 +1076,10 @@ Better insulation, more efficient motors, more efficient design. I mean, they've
 That makes sense.
 
 [01:13:42] Richard Perez:  
-Better insulation. The insulation on modern refrigerators is foamed in place. After all the wiring and all the plumbing is put in, it is foamed in place, so it's absolutely tight. And a side benefit of this that we've noticed is quiet. Also, it's really shut the refrigerator up. You can barely hear it running.
+Better insulation. The insulation on modern refrigerators is foamed in place. After all the wiring and all the plumbing is put in, it is foamed in place, so it's absolutely tight. And a side benefit of this that we've noticed is quiet also. It's really shut the refrigerator up. You can barely hear it running.
 
 [01:14:02] Art Bell:  
-So you said 1.3 to 1.4 kilowatt hours per day.
+So you said 1.3 to 1.4 kilowatt-hours per day?
 
 [01:14:05] Richard Perez:  
 Yes.
@@ -1094,13 +1094,13 @@ Three times that amount.
 Three times that amount. That's a serious amount of electricity.
 
 [01:14:14] Richard Perez:  
-That is, per day, and yes, that if everybody was to move to efficient refrigeration, it would be oh a dozen or two dozen power plants. I'd have to work out the crunch the numbers, but this is an even bigger change than using a compact fluorescent. A bit more expensive, but
+That is, per day, and yes, that if everybody was to move to efficient refrigeration, it would be oh a dozen or two dozen power plants. I'd have to work out the- crunch the numbers, but this is an even bigger change than using a compact fluorescent.
 
 [01:14:33] Art Bell:  
-And you know, here's something for everybody to bear in mind: the California blackouts that are forecast to spread are happening because of a difference of just a few megawatts here and there. I mean, they really get tipped over the edge, I believe, by just a relatively few megawatts, don't they?
+A bit more expensive, but- and you know, here's something for everybody to bear in mind: the California blackouts that are forecast to spread are happening because of a difference of just a few megawatts here and there. I mean, they really get tipped over the edge, I believe, by just a relatively few megawatts, don't they?
 
 [01:14:53] Richard Perez:  
-Yes, it's could be as small as two megawatts, and they start blacking out different areas.
+Yes, it could be as small as two megawatts, and they start blacking out different areas.
 
 [01:15:02] Art Bell:  
 And a typical large power plant of the kind you talked about puts out how much power?
