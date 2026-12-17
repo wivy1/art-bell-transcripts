@@ -676,26 +676,26 @@ All right.
 [00:39:41] David John Oates:  
 Okay. So Kathleen Willey was a woman on 60 Minutes who claimed that Bill Clinton had basically made a pass at her, and I analysed this tape, and this is what I've come up with, and I'll just play the reversals one by one, and we will gradually draw a conclusion on this. Here we have the first one.
 
-[00:40:04] Ed Bradley:  
-How would you characterise at that time your relationship with President?
+[00:40:04] Ed Bradley (recording):  
+How would you characterise at that time your relationship with the President?
 
-[00:40:09] Kathleen Willey:  
+[00:40:09] Kathleen Willey (recording):  
 We were friends. We had had the occasion to speak with him on election night. He had called us right after the election, called me, just to thank us for our help. I would say good friends.
 
 [00:40:25] David John Oates:  
 Okay, now where she says I would say good friends, she says backwards how it's tipped. Yes.
 
-[00:40:31] Kathleen Willey:  
+[00:40:31] Kathleen Willey (reversed recording):  
 Now flip, yes.
 
 [00:40:32] David John Oates:  
 And again.
 
-[00:40:33] Kathleen Willey:  
-Now flip,
+[00:40:33] Kathleen Willey (reversed recording):  
+Now flip, yes.
 
 [00:40:35] David John Oates:  
-Yes. Do you hear that?
+Do you hear that?
 
 [00:40:36] Art Bell:  
 Yes, but I don't know what it means.
@@ -703,13 +703,13 @@ Yes, but I don't know what it means.
 [00:40:37] David John Oates:  
 No, it's now flipped. Let's do it again.
 
-[00:40:43] Kathleen Willey:  
+[00:40:43] Kathleen Willey (reversed recording):  
 Now flip, yes.
 
 [00:40:44] David John Oates:  
 And again.
 
-[00:40:45] Kathleen Willey:  
+[00:40:45] Kathleen Willey (reversed recording):  
 Now flip, yes.
 
 [00:40:47] Art Bell:  
@@ -734,21 +734,21 @@ Okay, let's do one. Yes. Yes. You see that as metaphoric?
 Sure.
 
 [00:41:05] David John Oates:  
-Huh. Okay. I would have thought that was fairly straightforward. If
+Huh. Okay. I would have thought that was fairly straightforward.
 
 [00:41:09] Art Bell:  
-She said something like "It's my turn for revenge," that would be quite direct, but it is somewhat metaphoric, yeah.
+If she said something like "It's my turn for revenge," that would be quite direct, but it is somewhat metaphoric, yeah.
 
 [00:41:19] David John Oates:  
 Okay. Well, maybe I've been doing this so long; I'm so used to the metaphors and think of them as normal. So here we have. Let's move on to the next one.
 
-[00:41:28] Kathleen Willey:  
+[00:41:28] Kathleen Willey (recording):  
 And when I got home that afternoon, there was a phone call from Nancy Hernreich, asking me if I would come up and meet with her. That the president had an interest in my working someplace else other than correspondence.
 
 [00:41:43] David John Oates:  
 Now this one, I'm hearing the brothel in the power.
 
-[00:41:47] Kathleen Willey:  
+[00:41:47] Kathleen Willey (reversed recording):  
 The brothel in the power. The brothel in the power.
 
 [00:41:51] David John Oates:  
@@ -772,13 +772,13 @@ It was clear anyway.
 [00:42:14] David John Oates:  
 Okay, and then in this one here, she's talking about walking down the hallway,
 
-[00:42:20] Kathleen Willey:  
+[00:42:20] Kathleen Willey (recording):  
 And we started walking back down the hall towards the Oval Office, and he said, "Why don't you come in here into my study? We can talk better in here."
 
 [00:42:32] David John Oates:  
-And backwards, she says, "They've seen us. They're full of eyes. In other words, people have you know they've been watched as they walk down. People are spying them with great care. I suspect."
+And backwards, she says, "They've seen us. They're full of eyes." In other words, people have you know they've been watched as they walk down. People are spying them with great care. I suspect.
 
-[00:42:44] Kathleen Willey:  
+[00:42:44] Kathleen Willey (reversed recording):  
 That's him. That's all of all of you. That's him. That's all of all of you.
 
 [00:42:48] Art Bell:  
@@ -799,13 +799,13 @@ Meat of everything.
 [00:43:03] David John Oates:  
 Yes. The real meat of this whole broadcast tonight. And here she is talking about Bill Clinton in his office. They were facing each other.
 
-[00:43:12] Kathleen Willey:  
-I stood and leaned. I was leaning against the door jam. He was in the office. We were standing facing each other, and I told him what had happened.
+[00:43:12] Kathleen Willey (recording):  
+I stood and leaned. I was leaning against the doorjamb. He was in the office. We were standing facing each other, and I told him what had happened.
 
 [00:43:24] David John Oates:  
 And here she says, "You're lusting yourself. You're natural." And I think she's referring to Bill Clinton here, standing in the office.
 
-[00:43:33] Kathleen Willey:  
+[00:43:33] Kathleen Willey (reversed recording):  
 Everybody loves me, loves me, natural. Everybody loves me, loves me, natural.
 
 [00:43:39] Art Bell:  
@@ -814,7 +814,7 @@ Okay. I yeah, give it to me at regular speed again, please.
 [00:43:42] David John Oates:  
 Okay, here we go.
 
-[00:43:44] Kathleen Willey:  
+[00:43:44] Kathleen Willey (reversed recording):  
 Everybody loves me, loves me, natural. Everybody loves me, loves me, natural.
 
 [00:43:50] Art Bell:  
@@ -823,40 +823,40 @@ Okay. I got you're lusting yourself very clearly. Right. I'm not sure about the 
 [00:43:53] David John Oates:  
 The natural. Will the R's rolled on the natural? Let's do it one more time.
 
-[00:43:58] Kathleen Willey:  
+[00:43:58] Kathleen Willey (reversed recording):  
 Everybody loves me, loves me, natural.
 
 [00:43:59] David John Oates:  
 And again.
 
-[00:44:00] Kathleen Willey:  
+[00:44:00] Kathleen Willey (reversed recording):  
 Everybody loves me, loves me.
 
 [00:44:00] Art Bell:  
 Okay, I've got it.
 
 [00:44:03] David John Oates:  
-Okay. All right. Now here's a reversal that really got quite through me when I found it, primarily because it's almost exactly the same words that Hillary Clinton used in an early reversal. So I want to play this one alongside of Hillary Clinton, and I will let people decide for themselves. I want you to listen to the forward words because there's completely different forward words on this one, and complete different forward words on Hillary Clinton.
+Okay. All right. Now here's a reversal that really quite threw me when I found it, primarily because it's almost exactly the same words that Hillary Clinton used in an early reversal. So I want to play this one alongside of Hillary Clinton, and I will let people decide for themselves. I want you to listen to the forward words because there's completely different forward words on this one, and complete different forward words on Hillary Clinton.
 
 [00:44:26] Art Bell:  
 Okay.
 
-[00:44:27] Ed Bradley:  
+[00:44:27] Ed Bradley (recording):  
 You think he betrayed your friendship?
 
-[00:44:29] Kathleen Willey:  
+[00:44:29] Kathleen Willey (recording):  
 Absolutely. Especially since he knew my husband also.
 
 [00:44:35] David John Oates:  
 Now this one says her sore lips are hammering it, which I think is a sexual reference, and I don't know who the her is.
 
-[00:44:44] Kathleen Willey:  
+[00:44:44] Kathleen Willey (reversed recording):  
 Her partner's hammering. Her partner's hammering.
 
 [00:44:48] David John Oates:  
 And again.
 
-[00:44:49] Kathleen Willey:  
+[00:44:49] Kathleen Willey (reversed recording):  
 Her partner's hammering.
 
 [00:44:51] Art Bell:  
@@ -925,13 +925,13 @@ All right, fair enough. We're way short on time, so if you have more relevant on
 [00:50:12] David John Oates:  
 I have a couple more that I think are fairly relevant. This one here really concerned me when I found it. She's talking about Bob Bennett talking to her about this.
 
-[00:50:26] Kathleen Willey:  
+[00:50:26] Kathleen Willey (recording):  
 We were together at some point before a court hearing, and he mentioned that he had just left. He had just been at the White House, and the president asked for me and told him just that he just thought the world of me.
 
 [00:50:43] David John Oates:  
 Now, but back when she says they could kill you, and I think she's actually afraid. And this is like this is well, let's just play it.
 
-[00:50:53] Kathleen Willey:  
+[00:50:53] Kathleen Willey (reversed recording):  
 Thank you for being. Thank you for being. Thank you for being.
 
 [00:50:58] Art Bell:  
@@ -940,16 +940,16 @@ Yeah, that's clear.
 [00:50:58] David John Oates:  
 And I think she's a woman who is a, afraid. She's talking about the brothel in the White House. They're talking about people who have seen her. She's talking about you're lusting yourself, talking to Bill Clinton. The sore lips are hammering it. She doesn't say my sore lips. It's her sore lips. They could kill you. This is a woman in fear, I suspect. And I think let's just look at one more reversal and then we'll move on to get Richard on the line. Yes, indeed. Let's get onto this stuff. This is a this is another part of reverse speech I particularly enjoy is this uncovering of stuff like this.
 
-[01:10:22] Ed Bradley:  
+[01:10:22] Ed Bradley (recording):  
 Did you say anything to her?
 
-[01:10:23] Kathleen Willey:  
-I remember saying to her, I saying you are just not going to believe this. And
+[01:10:23] Kathleen Willey (recording):  
+I remember saying to her, I, saying, "You are just not going to believe this."
 
 [01:10:30] David John Oates:  
-Backwards, she says. But we messed up.
+And backwards, she says. But we messed up.
 
-[01:10:33] Kathleen Willey:  
+[01:10:33] Kathleen Willey (reversed recording):  
 Oh yes, yeah. Oh yes, yeah.
 
 [01:10:37] David John Oates:  
