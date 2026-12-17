@@ -107,10 +107,10 @@ Now, isn't that something?
 That's really amazing how stuff like that. I figured, you know, it's some sort of oil, so I figured, what the heck, you know, I had to get it home anyway, and it worked.
 
 [00:15:59] Art Bell:  
-Well, with my luck, I would have done something like that, and I would have gone to the mechanic, and he'd say, " Well, I'm sorry, Art, you've done $4,000 worth of damage." But you're saying it works just fine.
+Well, with my luck, I would have done something like that, and I would have gone to the mechanic, and he'd say, "Well, I'm sorry, Art, you've done $4,000 worth of damage." But you're saying it works just fine.
 
 [00:16:12] Caller 3 (Paul):  
-Yeah, worked perfectly. Not, you couldn't even tell no difference. Another little thing I wanted to say too is I talked to my brother today, and I've been thinking about this every time I hear a lot of your programs on here. Back probably ten years ago, he had surgery on his back, and he was in hospital. So I'd called him and see how he was doing stuff. And when he moved to answer the phone, he broke his stitches loose and he started bleeding. He says, " Paul." He says - by the way, my name's Paul. I'm from Detroit area. And he says, " Paul." He says, " I'm bleeding really bad. Blood squirting all across the room." I said, " Well, man, holler for a nurse real quick." And he says, " He." A few minutes, a few seconds later, he says, " I see Mommy." Our mom had passed away in 1980, and he said he seen mommy sitting there, and was just, you know, there. And I asked him about that again today. He said, " Oh yeah, I remember that as plain as day." And I just wanted to mention that to you that the spirits are out there,
+Yeah, worked perfectly. Not, you couldn't even tell no difference. Another little thing I wanted to say too is I talked to my brother today, and I've been thinking about this every time I hear a lot of your programs on here. Back probably ten years ago, he had surgery on his back, and he was in hospital. So I'd called him and see how he was doing stuff. And when he moved to answer the phone, he broke his stitches loose and he started bleeding. He says, "Paul." He says - by the way, my name's Paul. I'm from Detroit area. And he says, "Paul." He says, "I'm bleeding really bad. Blood squirting all across the room." I said, "Well, man, holler for a nurse real quick." And he says, "He." A few minutes, a few seconds later, he says, "I see Mommy." Our mom had passed away in 1980, and he said he seen mommy sitting there, and was just, you know, there. And I asked him about that again today. He said, "Oh yeah, I remember that as plain as day." And I just wanted to mention that to you that the spirits are out there,
 
 [00:17:13] Art Bell:  
 But maybe it's just that we have to reach a certain condition to see them. In his case, he was losing blood rapidly, and who knows what kind of condition he was really in. I don't know. I guess that takes me, in a way, back to last night's program, doesn't it? And the nature of the soul and all these metaphysical things that seem to go on. West of the Rockies, you're on the air. Good morning.
@@ -365,7 +365,7 @@ Well, I had an idea. Personally, in fact, actually, I've got two ideas that I'd 
 No, that actually that was what I was calling you to have you ask him. Is there any way that we could allow the magma instead of blowing the top off everything, just let it seep out in a controlled manner?
 
 [00:29:11] Art Bell:  
-Really, you were going to ask that? Well, I will ask Jim Berkland tonight. I'm sure he will chuckle at me and say, " Well, exactly like you just did."
+Really, you were going to ask that? Well, I will ask Jim Berkland tonight. I'm sure he will chuckle at me and say, "Well, exactly like you just did."
 
 [00:29:22] Caller 7:  
 No, actually, it's a very very interesting idea. I wonder if there could be any way of doing it because I think that would be preferable to having an explosion. An explosion, right?
@@ -400,7 +400,7 @@ And I wish I had a cell phone at that time. I wish I had had an.
 Well, let's say you had a cell phone. Who would you have called, and what would you have said?
 
 [00:33:26] Caller 8 (Karina):  
-I was going to call my mom and just tell her if you're going to go out today, just watch out. I don't know why I'm telling you this. Just be careful. And she's like 2,000 miles up north, so I just had this feeling that I wanted to get out of my car or I wanted to drive back home and not go to the dentist. It was the worst feeling, and I was looking at other people in their cars, thinking, " Why doesn't anybody feel this?" And they're all just driving along, not realizing what's going on. But I had-I just wanted to like beam me up. That's the best way I could explain it.
+I was going to call my mom and just tell her if you're going to go out today, just watch out. I don't know why I'm telling you this. Just be careful. And she's like 2,000 miles up north, so I just had this feeling that I wanted to get out of my car or I wanted to drive back home and not go to the dentist. It was the worst feeling, and I was looking at other people in their cars, thinking, "Why doesn't anybody feel this?" And they're all just driving along, not realizing what's going on. But I had-I just wanted to like beam me up. That's the best way I could explain it.
 
 [00:34:06] Art Bell:  
 Got it, hun. Well, listen, but you're not the only one. And obviously, a lot of people had these feelings cross their consciousness, or perhaps their unconsciousness. I don't know. I mean, a lot of people had these feelings, and that's mirrored in the fact that the you know the charts just went off the scale. In the Princeton experiment prior to 9/11, as well as so many other large events, and once again, if any of you have access to the current Princeton information, I would be very interested. Are we in fact undergoing some big spike now? First time caller line, you're on the air. Hello.
@@ -637,7 +637,7 @@ All right, take care. Shooting cats and dogs, and oh yeah, we can tell the diffe
 To talk with Art Bell. Call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:33] Art Bell:  
-It is, and I keep using this bumper music so that Phil Hendrie's parodies of me will continue to be contemporary in nature. Good morning, everybody. Jim Berkland, geologist Jim Berkland, as many of you know, or some don't, was suspended from a California government geology job when he made a prediction that he shouldn't have made. A major quake would occur during the '89 World Series. Well, it happened. Remember? And then they thanked him. They suspended him. It hit. Government told him, " Don't make any more predictions." Now he's retired. He publicly states, " Quake windows." Mr. Berkland uses tidal flooding tables based upon lunar perigee, the time when the moon is closest to the Earth, to affect more gravitational pull on the Earth. And I've got you know that caller and myself about weeks ago, both had the same idea. Jim Berkland would be exactly the guy to ask about it, and we shall in a moment. Couple of ways to open a bottle of champagne, right? One is, and then of course you get champagne everywhere. And another is to just open it a little bit, and you get right. Now, I know this is probably a crackpot idea, no doubt. But this call two weeks ago, I mentioned this myself, and this caller just mentioned it as well with respect to volcanoes and the dome of the volcano. We get stories constantly about the dome of a volcano growing x number of inches or feet or whatever it's done, you know, bulging. And both that caller and myself think that well, why not send some kind of a drilling team up to the dome of a volcano and drill a hole and let it go, you know, and prevent an explosion? Now that's probably a crackpot idea, but it seems like it ought to have some merit, maybe, except for the guys probably drilling the hole. Jim, what about that?
+It is, and I keep using this bumper music so that Phil Hendrie's parodies of me will continue to be contemporary in nature. Good morning, everybody. Jim Berkland, geologist Jim Berkland, as many of you know, or some don't, was suspended from a California government geology job when he made a prediction that he shouldn't have made. A major quake would occur during the '89 World Series. Well, it happened. Remember? And then they thanked him. They suspended him. It hit. Government told him, "Don't make any more predictions." Now he's retired. He publicly states, "Quake windows." Mr. Berkland uses tidal flooding tables based upon lunar perigee, the time when the moon is closest to the Earth, to affect more gravitational pull on the Earth. And I've got you know that caller and myself about weeks ago, both had the same idea. Jim Berkland would be exactly the guy to ask about it, and we shall in a moment. Couple of ways to open a bottle of champagne, right? One is, and then of course you get champagne everywhere. And another is to just open it a little bit, and you get right. Now, I know this is probably a crackpot idea, no doubt. But this call two weeks ago, I mentioned this myself, and this caller just mentioned it as well with respect to volcanoes and the dome of the volcano. We get stories constantly about the dome of a volcano growing x number of inches or feet or whatever it's done, you know, bulging. And both that caller and myself think that well, why not send some kind of a drilling team up to the dome of a volcano and drill a hole and let it go, you know, and prevent an explosion? Now that's probably a crackpot idea, but it seems like it ought to have some merit, maybe, except for the guys probably drilling the hole. Jim, what about that?
 
 [00:48:05] Jim Berkland:  
 Well, good to talk to you again, Art.
@@ -778,13 +778,13 @@ Yeah.
 Okay. Now, of course, now we had St. Helens burp pretty hard the other day too.
 
 [00:53:46] Jim Berkland:  
-Yes, the strongest since 1980. I was up on the mountain. They were doing a television show called " The Invisible: Earthquakes and Volcanoes," some show from back Boston area, educational TV, and I had the last part of the section on earthquakes, and I was waving my arms over the Calaveras Fault and telling about how it was due to go, and it did in a couple of months. But as they were folding up the cameras, the director said, " Jim, speaking of other things, what do you think about Mount St. Helens?"
+Yes, the strongest since 1980. I was up on the mountain. They were doing a television show called "The Invisible: Earthquakes and Volcanoes," some show from back Boston area, educational TV, and I had the last part of the section on earthquakes, and I was waving my arms over the Calaveras Fault and telling about how it was due to go, and it did in a couple of months. But as they were folding up the cameras, the director said, "Jim, speaking of other things, what do you think about Mount St. Helens?"
 
 [00:54:16] Art Bell:  
 Right.
 
 [00:54:17] Jim Berkland:  
-Now this was March 27, 1980, and on March 20th, the strongest quake on the whole West Coast was a 4.3, right under Mount St. Helens, and then there were a couple of other smaller quakes during that week. And so on the 27th, when he asked me what do I think about it, I said, " I think that volcano means business. I'd give it a 50-50 chance to erupt this year, and become the first one since Mount Lassen to be active in the 48 states, and that was back in 1914 to 1917." So the director said, " I hope you're right, Jim. We're going to go fly around it this afternoon." And when they dropped me off back at the office, I found out that it was beginning to erupt at that very time.
+Now this was March 27, 1980, and on March 20th, the strongest quake on the whole West Coast was a 4.3, right under Mount St. Helens, and then there were a couple of other smaller quakes during that week. And so on the 27th, when he asked me what do I think about it, I said, "I think that volcano means business. I'd give it a 50-50 chance to erupt this year, and become the first one since Mount Lassen to be active in the 48 states, and that was back in 1914 to 1917." So the director said, "I hope you're right, Jim. We're going to go fly around it this afternoon." And when they dropped me off back at the office, I found out that it was beginning to erupt at that very time.
 
 [00:54:57] Art Bell:  
 My goodness!
@@ -826,7 +826,7 @@ Oh no, six of the seven in 1980, the major eruptions, I did predict.
 No, I'm sorry, I meant by the scientists that have the instruments around these mountains. From that point of view, Jim, are they always predictable, or can it just suddenly happen and all the instruments go berserk at once?
 
 [00:57:12] Jim Berkland:  
-Oh boy, they usually postdict them. They tell you after the fact, " Yep, we knew what that was going." There have been a few cases where you get harmonic tremors, you get continuous earthquakes,
+Oh boy, they usually postdict them. They tell you after the fact, "Yep, we knew what that was going." There have been a few cases where you get harmonic tremors, you get continuous earthquakes,
 
 [00:57:23] Art Bell:  
 Right,
@@ -862,7 +862,7 @@ Yeah. Well, like you know, the 9.5 magnitude quake down in Chile in 1960.
 Yes.
 
 [00:59:07] Jim Berkland:  
-It had nine quakes of seven magnitude or better as aftershocks, and two Chilean volcanoes sprang into activity, and in 1902, Pelée had been bulging and steaming and creating a lot of concern down the island of Martinique. But the governor down there was about to have an election, and he didn't want the wealthy people to take off, and so he brought in a French expert who said everything is fine, Pelée's fine. Well, 30,000 of them died a few days later, but the animals were fleeing the volcano, and they might also have noticed that the day before it erupted and wiped out all those people with a nuée ardente, the glowing avalanche of incredibly hot gases and particles that just cooked everything. The day before there was an eclipse of the moon, and the day before, about 200 miles to the south, there was another volcanic eruption on another island, and the people on Martinique breathed a sigh of relief and says, " Boy, that'll take the pressure off." Well, they weren't drilling for that one, but it naturally was in that same belt of the West Indies,
+It had nine quakes of seven magnitude or better as aftershocks, and two Chilean volcanoes sprang into activity, and in 1902, Pelée had been bulging and steaming and creating a lot of concern down the island of Martinique. But the governor down there was about to have an election, and he didn't want the wealthy people to take off, and so he brought in a French expert who said everything is fine, Pelée's fine. Well, 30,000 of them died a few days later, but the animals were fleeing the volcano, and they might also have noticed that the day before it erupted and wiped out all those people with a nuée ardente, the glowing avalanche of incredibly hot gases and particles that just cooked everything. The day before there was an eclipse of the moon, and the day before, about 200 miles to the south, there was another volcanic eruption on another island, and the people on Martinique breathed a sigh of relief and says, "Boy, that'll take the pressure off." Well, they weren't drilling for that one, but it naturally was in that same belt of the West Indies,
 
 [01:00:21] Art Bell:  
 Right?
@@ -934,7 +934,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 Really talking about one of the most scary things in the whole world. Have you ever been in a big earthquake? Really big earthquake? There's nothing quite like it. Nothing quite like it in terms of the absolute inability of your mind to deal with how helpless you really are. And then, of course, the quake at Sumatra and the killer tsunami. And you know, I was reading the stories in the aftermath, the immediate aftermath of that, in which people, along with the horrible tragedy, were commenting that not one single animal body was found. It was in all kinds of wire stories. And Jim, it seems to me that bolsters everything you've been saying about animals, doesn't it?
 
 [01:08:47] Jim Berkland:  
-It certainly caused a lot of communication my way, and a lot of people say, " Well, maybe there is something to it." Well, it's pretty hard to ignore when they have all these human bodies and no bodies of large mammals. There were reports of elephants heading up the hill, and
+It certainly caused a lot of communication my way, and a lot of people say, "Well, maybe there is something to it." Well, it's pretty hard to ignore when they have all these human bodies and no bodies of large mammals. There were reports of elephants heading up the hill, and
 
 [01:09:02] Art Bell:  
 Yes,
@@ -958,7 +958,7 @@ And that was on the day of the eclipse of the moon, also.
 Huh.
 
 [01:09:39] Jim Berkland:  
-So we had the tidal effects, and we had the marine mammals, and then I went back through the old L.A. Times, and sure enough, the missing animals rose abruptly just before that quake, and could have been predicted had I been looking at it in those days. And then there was an article on February 10th, the day after the quake, where they were citing the Griffith Park Observatory astronomer, Dr. Kaufmann, and he said, " I think yesterday's earthquake had something to do with yesterday's eclipse of the moon. Not that it caused the quake, but through extra gravitational stress, triggered a weak place in the fault." My idea. Only I didn't get it till three years later.
+So we had the tidal effects, and we had the marine mammals, and then I went back through the old L.A. Times, and sure enough, the missing animals rose abruptly just before that quake, and could have been predicted had I been looking at it in those days. And then there was an article on February 10th, the day after the quake, where they were citing the Griffith Park Observatory astronomer, Dr. Kaufmann, and he said, "I think yesterday's earthquake had something to do with yesterday's eclipse of the moon. Not that it caused the quake, but through extra gravitational stress, triggered a weak place in the fault." My idea. Only I didn't get it till three years later.
 
 [01:10:23] Art Bell:  
 Well, what do you think, Jim? That animals? What's going on here? Are they sensing of something, some vibration? Are they actually having some kind of instinctual, precognitive experience altogether? What do you think?
@@ -1054,7 +1054,7 @@ Yeah.
 At same time, right?
 
 [01:16:44] Jim Berkland:  
-Yeah, it's pretty hard. You have to learn from history. You know, I tell people, if you don't know your history, you're history. So it's stupid to ignore what's already happened, and I get people to keep telling me, " Oh, come on, you're not using enough information." You know, what about the last thousand years? And I said, " Well, I'm not worried so much about the last, you know, the previous thousand, but I can learn from the last few decades and see what happens." So we're going to have, I think, there's going to be a six plus in Southern Nevada or Southern California by this summer.
+Yeah, it's pretty hard. You have to learn from history. You know, I tell people, if you don't know your history, you're history. So it's stupid to ignore what's already happened, and I get people to keep telling me, "Oh, come on, you're not using enough information." You know, what about the last thousand years? And I said, "Well, I'm not worried so much about the last, you know, the previous thousand, but I can learn from the last few decades and see what happens." So we're going to have, I think, there's going to be a six plus in Southern Nevada or Southern California by this summer.
 
 [01:17:32] Art Bell:  
 By summertime,
@@ -1102,7 +1102,7 @@ And every year they were saying we're ten years away, we're a decade away, and I
 Right?
 
 [01:20:17] Jim Berkland:  
-And I spread my hands out on the desk and I leaned over and told all these experts, gentlemen, we have an earthquake prediction gap, and not one of them smiled. Oh boy! So, some people take themselves too seriously. But what I do is say, keep an open mind. If we don't keep an open mind, ears and eyes, we're not really being scientific. And it always troubled me. I was trained for ten years in college and university. I taught the universities on the East and West Coast, and was always kind of middle of the road, mainstream scientist. And I didn't think you could predict earthquakes until 1974, when I looked into six earthquakes that had greeted me as county geologist for Santa Clara County in late 1973, and all six of those quakes occurred at the time of the new or full moon, and I thought, " Well, this is a preferred time. This is kind of a seismic window, time of high potential for quakes." And I made a prediction on January 8th that we'd have a four to five magnitude quake in the county, and it happened two days later. And I thought, " Boy, this is simple. What's the tough about predicting earthquakes?" And I kept it quiet for a couple of years. When I was asked to speak to the alumni scholarship award-winning ceremony at San Jose State University, they said they couldn't interest the media that I have anything interesting and stimulating and controversial with the terms. And I said, " Well, I have something along that line. It's not ready for publication, but okay, I'll do it." And I didn't realize how effective they were. There were four television cameras and ten reporters with pencils poised to hear me speak and make a prediction, which didn't happen. So I said, call me back in October, and I got a double header on the first day of my window in October on the day of the eclipse of the moon. USGS said he's merely matching two random series of events. It's a little better than reading tea leaves, and they haven't changed their opinion ever since. So there are so many things that are happening. The windows, the seismic windows from the tides, tell me approximately when I have an eight-day window associated with the high tides.
+And I spread my hands out on the desk and I leaned over and told all these experts, gentlemen, we have an earthquake prediction gap, and not one of them smiled. Oh boy! So, some people take themselves too seriously. But what I do is say, keep an open mind. If we don't keep an open mind, ears and eyes, we're not really being scientific. And it always troubled me. I was trained for ten years in college and university. I taught the universities on the East and West Coast, and was always kind of middle of the road, mainstream scientist. And I didn't think you could predict earthquakes until 1974, when I looked into six earthquakes that had greeted me as county geologist for Santa Clara County in late 1973, and all six of those quakes occurred at the time of the new or full moon, and I thought, "Well, this is a preferred time. This is kind of a seismic window, time of high potential for quakes." And I made a prediction on January 8th that we'd have a four to five magnitude quake in the county, and it happened two days later. And I thought, "Boy, this is simple. What's the tough about predicting earthquakes?" And I kept it quiet for a couple of years. When I was asked to speak to the alumni scholarship award-winning ceremony at San Jose State University, they said they couldn't interest the media that I have anything interesting and stimulating and controversial with the terms. And I said, "Well, I have something along that line. It's not ready for publication, but okay, I'll do it." And I didn't realize how effective they were. There were four television cameras and ten reporters with pencils poised to hear me speak and make a prediction, which didn't happen. So I said, call me back in October, and I got a double header on the first day of my window in October on the day of the eclipse of the moon. USGS said he's merely matching two random series of events. It's a little better than reading tea leaves, and they haven't changed their opinion ever since. So there are so many things that are happening. The windows, the seismic windows from the tides, tell me approximately when I have an eight-day window associated with the high tides.
 
 [01:22:25] Art Bell:  
 But you've got to be able to say where too.
@@ -1162,7 +1162,7 @@ The next day we had the five magnitude quake over here in Bolinas on the San And
 Right.
 
 [01:25:17] Jim Berkland:  
-Well, that was a pretty good jolt. And then in the year 2000, in September, third, we had a 5.2 quake that did $50 million damage in the wine country at Napa. It was only centered about three miles from our house. It shook us really violently, but we didn't have any damage here. The energy mainly propagated southward, and we're to the west of the epicenter. But I hit both of those quakes right on the money. I had a TV crew from Great Britain come here, and they said, " Well, will you give us a specific prediction for our British audience?" And I said, " Well, based on all of these missing animals in the San Jose paper, the fact that I have three days left of my window here, I'm predicting we have at least a 4.5 in the Bay Area within the next three days." And they said, " Fine, thank you." They folded up their cameras and they went down to San Francisco to spend the night before they headed for Japan to continue their program. That night, a 5.5 shook the heck out of me in San Francisco. So they called me to congratulate me. This happens fairly frequently, and we just had talk. You were mentioning about animals, for sure.
+Well, that was a pretty good jolt. And then in the year 2000, in September, third, we had a 5.2 quake that did $50 million damage in the wine country at Napa. It was only centered about three miles from our house. It shook us really violently, but we didn't have any damage here. The energy mainly propagated southward, and we're to the west of the epicenter. But I hit both of those quakes right on the money. I had a TV crew from Great Britain come here, and they said, "Well, will you give us a specific prediction for our British audience?" And I said, "Well, based on all of these missing animals in the San Jose paper, the fact that I have three days left of my window here, I'm predicting we have at least a 4.5 in the Bay Area within the next three days." And they said, "Fine, thank you." They folded up their cameras and they went down to San Francisco to spend the night before they headed for Japan to continue their program. That night, a 5.5 shook the heck out of me in San Francisco. So they called me to congratulate me. This happens fairly frequently, and we just had talk. You were mentioning about animals, for sure.
 
 [01:26:31] Art Bell:  
 Yes.
@@ -1285,7 +1285,7 @@ No, because the scientists are one thing, and the people are something else. I h
 That's right.
 
 [01:36:56] Jim Berkland:  
-Send me a self-addressed stamped envelope, and you said, " Are you sure?" And I said, " Yeah, sure."
+Send me a self-addressed stamped envelope, and you said, "Are you sure?" And I said, "Yeah, sure."
 
 [01:37:00] Art Bell:  
 That's right.
@@ -1294,7 +1294,7 @@ That's right.
 I got 4,000, and I spent the next three months tearing open letters and stuffing newsletters for people.
 
 [01:37:07] Art Bell:  
-Well, I'm good at predicting that kind of thing. Listen, there's something on the Drudge Report that I'd like to call your attention to. If you haven't seen it, it's a picture of the top of Kilimanjaro. It says, " The peak of Mount Kilimanjaro, as it has not been seen for 11,000 years, developing." What's that all about?
+Well, I'm good at predicting that kind of thing. Listen, there's something on the Drudge Report that I'd like to call your attention to. If you haven't seen it, it's a picture of the top of Kilimanjaro. It says, "The peak of Mount Kilimanjaro, as it has not been seen for 11,000 years, developing." What's that all about?
 
 [01:37:27] Jim Berkland:  
 Well, apparently the global warming is happening. It's just not necessarily man caused, but no question that we're losing a lot of ice. And we had a very a warmer period than this when the Vikings were going my heritage back in 800 to about 1200. It was warmer than today. That's why they settled on Iceland and Greenland and Vinland.
@@ -1321,13 +1321,13 @@ About 90% of the time.
 That's a lot of the time, Jim.
 
 [01:38:58] Jim Berkland:  
-Yes. Well, I discovered in 1979 about the 1906 earthquake in San Francisco. I often raised the question: " Gee, we got awfully lucky. They're only losing a few hundred, 452, or 315, or 277." Various experts came up with different numbers, almost all less than 500 for San Francisco.
+Yes. Well, I discovered in 1979 about the 1906 earthquake in San Francisco. I often raised the question: "Gee, we got awfully lucky. They're only losing a few hundred, 452, or 315, or 277." Various experts came up with different numbers, almost all less than 500 for San Francisco.
 
 [01:39:20] Art Bell:  
 That's right.
 
 [01:39:21] Jim Berkland:  
-And they said, " Well, absolutely, the fire did most of the damage, and people just moved out ahead of the fire. You didn't expect them to wait around." Well, I did. If they were crushed under the buildings, the temperatures of that fire hit 2,500 degrees because cast iron melted, radiators and kegs and nails were retained the shape of the keg, and the wood was all gone. The nails fused together. Takes 2,500 degrees. I checked with a crematory, and they only use 1,800 degrees. So there wasn't there was very little to clean up. So the army, the early estimates by the telegraph company and General Funston were about 3,000 killed. And then General Greely came quickly to take over, and the Secretary of Commerce and Labor Metcalf was a direct emissary from Teddy Roosevelt, and they all had their act together. It's just like you recorded. There has been much exaggeration of the death. The true total is and pick a number from around 250 to 450. And people didn't want to deal with it because the army had everything in control, and they claimed there hadn't been anybody shot for looting, except one accidental one. Lies, lies, lies, and so I ran into an article in Great Disasters of the World by James Cornell, and it said that in 1968 this major quake hit Iran, and that at least 6,000 people died. There were reports that more than 18,000, but the truth will not be known because the reluctance of the Iranian government to admit to shoddy construction. I read that and said that sounds logical, and then I read a British almanac 1907, which said last April 18th, San Francisco was visited by a frightful earthquake, caused more than 60 million pounds damage. Not five bucks a pound in those days. 300 million, not too far off the real damage. But more lamentable was the loss of several thousand lives. Oh, my hackles rose on seeing that. What do these British mean, telling us lost several thousand when I know for a fact it was only a few hundred? Come on, where they think we are a third world country? And I was very provincial.
+And they said, "Well, absolutely, the fire did most of the damage, and people just moved out ahead of the fire. You didn't expect them to wait around." Well, I did. If they were crushed under the buildings, the temperatures of that fire hit 2,500 degrees because cast iron melted, radiators and kegs and nails were retained the shape of the keg, and the wood was all gone. The nails fused together. Takes 2,500 degrees. I checked with a crematory, and they only use 1,800 degrees. So there wasn't there was very little to clean up. So the army, the early estimates by the telegraph company and General Funston were about 3,000 killed. And then General Greely came quickly to take over, and the Secretary of Commerce and Labor Metcalf was a direct emissary from Teddy Roosevelt, and they all had their act together. It's just like you recorded. There has been much exaggeration of the death. The true total is and pick a number from around 250 to 450. And people didn't want to deal with it because the army had everything in control, and they claimed there hadn't been anybody shot for looting, except one accidental one. Lies, lies, lies, and so I ran into an article in Great Disasters of the World by James Cornell, and it said that in 1968 this major quake hit Iran, and that at least 6,000 people died. There were reports that more than 18,000, but the truth will not be known because the reluctance of the Iranian government to admit to shoddy construction. I read that and said that sounds logical, and then I read a British almanac 1907, which said last April 18th, San Francisco was visited by a frightful earthquake, caused more than 60 million pounds damage. Not five bucks a pound in those days. 300 million, not too far off the real damage. But more lamentable was the loss of several thousand lives. Oh, my hackles rose on seeing that. What do these British mean, telling us lost several thousand when I know for a fact it was only a few hundred? Come on, where they think we are a third world country? And I was very provincial.
 
 [01:41:37] Art Bell:  
 I really have wondered about this accident or accident, a tragedy toll that we get. It seems so strangely released. And
@@ -1381,7 +1381,7 @@ Yeah,
 That had to be one of the things that you considered.
 
 [01:43:49] Jim Berkland:  
-Yeah, the fallout. I said, " Am I going to conform or am I going to inform?"
+Yeah, the fallout. I said, "Am I going to conform or am I going to inform?"
 
 [01:43:53] Art Bell:  
 Yes. Well,
@@ -1423,7 +1423,7 @@ How do you follow up? And you get denials from everywhere. Well, they'll show up
 And they don't.
 
 [01:46:54] Jim Berkland:  
-No. And I found a similar. Now, had I been the county or city geologist for San Francisco, and I hear Mayor Schmitz, Governor Pardee, or Teddy Roosevelt say, " Jim, terrible disaster. Do you think it could happen again in another ten years?" No. Fifty years? Not likely. Hundred years? Maybe. Well, it's a long time away, and we have to look to the present and to the living. We have to rebuild. We have to encourage reinvestment. The leading military, social, economic center of the West Coast. You got 450,000 people lived in San Francisco. Only 250,000 in Los Angeles at the time. So, I would have agreed to a time capsule. You know, in twenty years, thirty years, let the truth come out, so we can prepare for the next one. What's the greater good to keep it quiet for a while, so that we absolutely the investors back east said no more. They had the big quake in 1892, and 1865, and 1868,
+No. And I found a similar. Now, had I been the county or city geologist for San Francisco, and I hear Mayor Schmitz, Governor Pardee, or Teddy Roosevelt say, "Jim, terrible disaster. Do you think it could happen again in another ten years?" No. Fifty years? Not likely. Hundred years? Maybe. Well, it's a long time away, and we have to look to the present and to the living. We have to rebuild. We have to encourage reinvestment. The leading military, social, economic center of the West Coast. You got 450,000 people lived in San Francisco. Only 250,000 in Los Angeles at the time. So, I would have agreed to a time capsule. You know, in twenty years, thirty years, let the truth come out, so we can prepare for the next one. What's the greater good to keep it quiet for a while, so that we absolutely the investors back east said no more. They had the big quake in 1892, and 1865, and 1868,
 
 [01:47:54] Art Bell:  
 Right,
@@ -1519,25 +1519,25 @@ I read a book by that title of May you know 5/5/2005, probably seven eight years
 All right, well, let's look into that. Sure, people have been talking about that forever, and some people would say the other planets have so little gravitational effect that line up any way they want. It doesn't compare much to, for example, the effect of the moon. What do you say, Jim?
 
 [01:56:43] Jim Berkland:  
-Art, you're so right. I would have, you know, kept an open mind on it, but when you have all the other planets, the tide raising force varies with the cube of the distance, and varies with the mass and the cube of the distance, and so these planets are out so far that really planets and stars have no effect on our crust. Now, if there's something magical, astrological, then it ought to work. I mean, if it if that worked, we would see it. I have yet to have an astrological prediction come true, but I've had a number of postdictions. People say, " Oh yeah, we could have predicted that because Uranus is trine Jupiter or something." But if you combine all of the gravitational forces from the rest of the planets, there'd be less than one thousandth the effect that the Moon has. So unless we're looking for a trigger on a trigger, it's just not there. So I don't worry about that 5/5/05 thing at all.
+Art, you're so right. I would have, you know, kept an open mind on it, but when you have all the other planets, the tide raising force varies with the cube of the distance, and varies with the mass and the cube of the distance, and so these planets are out so far that really planets and stars have no effect on our crust. Now, if there's something magical, astrological, then it ought to work. I mean, if it if that worked, we would see it. I have yet to have an astrological prediction come true, but I've had a number of postdictions. People say, "Oh yeah, we could have predicted that because Uranus is trine Jupiter or something." But if you combine all of the gravitational forces from the rest of the planets, there'd be less than one thousandth the effect that the Moon has. So unless we're looking for a trigger on a trigger, it's just not there. So I don't worry about that 5/5/05 thing at all.
 
 [01:57:47] Art Bell:  
 With regard to your colleagues, somebody fast blasted me that it was jealousy. With regard to the way they treated you, Jim. Now, do you think jealousy is at the core of it? With regard to your making predictions, or do you think that some other something else, just sort of a piling on professional?
 
 [01:58:10] Jim Berkland:  
-I would be happy if it were just jealousy. I know about five years ago, a lovely young gal was doing a television program on earthquakes and earthquake predictions. She said, Jim, I'd like you to be on, and I'd like you to be on with people from Berkeley and Stanford and Hayward State and USGS, and I said it's fine with me, but you may have a problem at the other end. She said, " Well, I don't think so." Three days later, she called me and said, " Jim, I've never seen such animosity in my life. They refuse to be on the same time with the same show with you."
+I would be happy if it were just jealousy. I know about five years ago, a lovely young gal was doing a television program on earthquakes and earthquake predictions. She said, Jim, I'd like you to be on, and I'd like you to be on with people from Berkeley and Stanford and Hayward State and USGS, and I said it's fine with me, but you may have a problem at the other end. She said, "Well, I don't think so." Three days later, she called me and said, "Jim, I've never seen such animosity in my life. They refuse to be on the same time with the same show with you."
 
 [01:58:44] Art Bell:  
-Well, I was about to say, " Is it a piling on of ridicule, just sort of piling on, or what's going on?"
+Well, I was about to say, "Is it a piling on of ridicule, just sort of piling on, or what's going on?"
 
 [01:58:50] Jim Berkland:  
-Well, back in I mentioned I missed that first one in April of 1976, the first time I went public, and said, " Call me back in October," and as long as I missed, there was no problem. But then when I hit a double header on the first day of my October window on the day of the eclipse, that's when heavy hitters came in,
+Well, back in I mentioned I missed that first one in April of 1976, the first time I went public, and said, "Call me back in October," and as long as I missed, there was no problem. But then when I hit a double header on the first day of my October window on the day of the eclipse, that's when heavy hitters came in,
 
 [01:59:15] Art Bell:  
 Yeah, I can see that. Of course, in other words, if you miss, you just sink to the back of the you know, and then out from sight altogether. But if you hit, then you become a target.
 
 [01:59:27] Jim Berkland:  
-Very much so. And then in 1990, I was written up in the Wall Street Journal, and of course they went to USGS for comments, and one of the geologists said, " We've known this fellow for his entire career, and he's been nothing but a clown." Now I'm listed in Who's Who in America and Who's Who in Science and Technology, and a bunch of other Who's Whos, and I'm a fellow in the Geological Society of America and a member of Association of Engineering Geologists and Earthquake Engineering Research Institute, and on and on, so I'm not a clown at all, and I. But that was a little too much. While I was still county geologist, and they're demeaning me like that, so I went to Pete McCloskey, an attorney, and he wrote them a letter, and they got off my back. It cost me a bundle, but it was worth it.
+Very much so. And then in 1990, I was written up in the Wall Street Journal, and of course they went to USGS for comments, and one of the geologists said, "We've known this fellow for his entire career, and he's been nothing but a clown." Now I'm listed in Who's Who in America and Who's Who in Science and Technology, and a bunch of other Who's Whos, and I'm a fellow in the Geological Society of America and a member of Association of Engineering Geologists and Earthquake Engineering Research Institute, and on and on, so I'm not a clown at all, and I. But that was a little too much. While I was still county geologist, and they're demeaning me like that, so I went to Pete McCloskey, an attorney, and he wrote them a letter, and they got off my back. It cost me a bundle, but it was worth it.
 
 [02:00:19] Art Bell:  
 Maybe you're nothing but a heartache for them.
@@ -1567,7 +1567,7 @@ I worked for them for six years.
 Right, but why?
 
 [02:01:26] Jim Berkland:  
-And I really enjoyed it. A fantastic experience. And really had thought I would be able to work, you know, closely with them for my entire career, and that was true until I started predicting earthquakes. And even my best friend, I went through high school and Berkeley with back in the late seventies, said, " Jim, come on, what are you doing? Why don't you predict some big quakes?" And I said, " Well, we're not having big quakes, you know. Why don't I predict quakes for around the world?" Well, I actually tried that in my newsletter for fifty tries. I took what I called a monthly outright seismic speculation. I just looked at a map or just looked for a hunch.
+And I really enjoyed it. A fantastic experience. And really had thought I would be able to work, you know, closely with them for my entire career, and that was true until I started predicting earthquakes. And even my best friend, I went through high school and Berkeley with back in the late seventies, said, "Jim, come on, what are you doing? Why don't you predict some big quakes?" And I said, "Well, we're not having big quakes, you know. Why don't I predict quakes for around the world?" Well, I actually tried that in my newsletter for fifty tries. I took what I called a monthly outright seismic speculation. I just looked at a map or just looked for a hunch.
 
 [02:02:10] Art Bell:  
 Yes,
@@ -1579,7 +1579,7 @@ I hit four out of fifty, but the one that I hit was really almost spectacular. W
 Yes.
 
 [02:02:33] Jim Berkland:  
-And I mentioned, " Oh, I'm looking to see if you have an earthquake." And he, his eyes widened up, and he pointed on the front page. They just had a 5.5 the day we arrived. So that was a hit, but it was you know pure luck.
+And I mentioned, "Oh, I'm looking to see if you have an earthquake." And he, his eyes widened up, and he pointed on the front page. They just had a 5.5 the day we arrived. So that was a hit, but it was you know pure luck.
 
 [02:02:45] Art Bell:  
 So you're really best off when it comes to actual predictions, predicting for the area where you can gather the information, right?
@@ -1603,7 +1603,7 @@ That a hundred, two hundred fish change instantly, and they don't bump into each
 Yes,
 
 [02:03:19] Jim Berkland:  
-How do they do that? It has to be electrical. Now, when I had a bobcat as a pet, I was with the U.S. Geological Survey. Used to go in traffic and drive down there with me, and when I'd leave him home, my mother would always say, " Jim's coming home. Put on the coffee or reheat the dinner." He's coming home at irregular hours, irregular days. She would know he's coming home because the bobcat would get up and wait by the front door, and I debunked it. I just didn't want to. My mom, what does she know? She's not a scientist. It can't be.
+How do they do that? It has to be electrical. Now, when I had a bobcat as a pet, I was with the U.S. Geological Survey. Used to go in traffic and drive down there with me, and when I'd leave him home, my mother would always say, "Jim's coming home. Put on the coffee or reheat the dinner." He's coming home at irregular hours, irregular days. She would know he's coming home because the bobcat would get up and wait by the front door, and I debunked it. I just didn't want to. My mom, what does she know? She's not a scientist. It can't be.
 
 [02:03:52] Art Bell:  
 Oh, it's been well proven.
@@ -1615,13 +1615,13 @@ Now it's well established. Yes. In fact, I met the author of " Dogs Know When Th
 That's right.
 
 [02:04:01] Jim Berkland:  
-And he was at a meeting here in the little town of Sonoma, a book signing about five years ago. And I was sitting back in the audience of about thirty, forty people, and a question rose after he finished talking. They said, " Well, what about this story about animals being able to predict earthquakes?" And he said, " Well, the one person that I know that's most advanced in that is Jim Berkland."
+And he was at a meeting here in the little town of Sonoma, a book signing about five years ago. And I was sitting back in the audience of about thirty, forty people, and a question rose after he finished talking. They said, "Well, what about this story about animals being able to predict earthquakes?" And he said, "Well, the one person that I know that's most advanced in that is Jim Berkland."
 
 [02:04:24] Art Bell:  
 Right.
 
 [02:04:24] Jim Berkland:  
-And I raised my hand and said, " How do you do?"
+And I raised my hand and said, "How do you do?"
 
 [02:04:29] Art Bell:  
 Parkfield. Go back to Parkfield for a moment. They really stuck their neck out on that.
@@ -1663,7 +1663,7 @@ Twenty-two years, but they had to ignore the fact that in 1922 to '34 was only 1
 So you're telling me they made this just on historical information?
 
 [02:06:06] Jim Berkland:  
-They said, " Well, if the fault is increasing strain at a given rate, it should slip every so often." And sure enough, it seemed to do that here. So they put instruments from all kinds and drilled holes and brought in international crews there, waiting to catch that earthquake.
+They said, "Well, if the fault is increasing strain at a given rate, it should slip every so often." And sure enough, it seemed to do that here. So they put instruments from all kinds and drilled holes and brought in international crews there, waiting to catch that earthquake.
 
 [02:06:26] Art Bell:  
 Did they see changes in their instrumentation that indicated it was on the way?
@@ -1693,7 +1693,7 @@ And I was a member for three years, a four year program. And if your pet or wild
 Yes,
 
 [02:08:44] Jim Berkland:  
-And I'd known that the geyser was slowing down its eruption cycle prior to Northern California quakes. So on that noon time, I called her from my office and said, "Olga, these things are happening with the cats and the tides. What's happening with your geyser?" "Jim, We're about to phone you. This morning it didn't erupt for three hours and twelve minutes instead of the normal forty minutes." That was the all-time record and still stands. And I said, " Oh, looks like a big one in Northern California. I'm going to call USGS and predict it." She says, " If you don't, I'm going to."
+And I'd known that the geyser was slowing down its eruption cycle prior to Northern California quakes. So on that noon time, I called her from my office and said, "Olga, these things are happening with the cats and the tides. What's happening with your geyser?" "Jim, We're about to phone you. This morning it didn't erupt for three hours and twelve minutes instead of the normal forty minutes." That was the all-time record and still stands. And I said, "Oh, looks like a big one in Northern California. I'm going to call USGS and predict it." She says, "If you don't, I'm going to."
 
 [02:09:15] Art Bell:  
 Oh.
@@ -1717,7 +1717,7 @@ Tape recorded. Yeah.
 Uh huh. Okay.
 
 [02:09:36] Jim Berkland:  
-Okay, and so at the end of the year and the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Long about July, I said, " Did you send those out?" " Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. " Oh, yeah, I meant to check on that." Then I got nine of my ten calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
+Okay, and so at the end of the year and the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Long about July, I said, "Did you send those out?" " Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. "Oh, yeah, I meant to check on that." Then I got nine of my ten calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
 
 [02:10:08] Art Bell:  
 Do you still call USGS?
@@ -2008,13 +2008,13 @@ Yes.
 My question, one thing is, I'd like to be sympathetic to Jim and tell him that his job has to be like looking outside of a soundproof window, and you're trying to yell at the person that there's a tidal wave coming, and they're only looking at your gestures of jumping up and down and not hearing what you're trying to say. And I hope that you do be able to sleep at night because you can't save the world. And the reason why I think that it's such a problem for you is that it's life versus economics. If you try to get to a large TV station and tell people what's going to happen, what would we do? And there's a question within itself: What would you do if you could get on Channel 10 at five o'clock and warn everyone? Are we saying evacuate a whole city? What's the cost of that? Where are we going to put them? Or are you telling them to prepare? And isn't it awful, like knowing that that's like somebody from across the field shooting a bullet, and in three days to four days it may hit you? Is it more like that? That's why maybe they don't want us to know.
 
 [02:24:13] Jim Berkland:  
-Just view me as a like a meteorologist, recognizing a low pressure cell developing out in the Atlantic, saying, " Watch it. Let's see what other clues are coming." You can make your own decisions if you're going to board up your windows or not and evacuate. But you're not going to evacuate for an earthquake. That just is not practical. There's too many problems that would develop. The traffic couldn't move. But you know, I urge people to check the seismic windows when the maximum tides are occurring, and then watch for the local effects. If you have, in San Jose, for example, here was this formerly artesian well that hadn't been artesian for 25 years that suddenly began to flow so rapidly, was flooding out the neighborhood, and so the city fathers came out and put a stop on the top, and it blew it, blew the cork. So they put a stronger cap on it, and they walked away and figured their job was done. It was April 17, 1906, the day before the big one hit San Francisco.
+Just view me as a like a meteorologist, recognizing a low pressure cell developing out in the Atlantic, saying, "Watch it. Let's see what other clues are coming." You can make your own decisions if you're going to board up your windows or not and evacuate. But you're not going to evacuate for an earthquake. That just is not practical. There's too many problems that would develop. The traffic couldn't move. But you know, I urge people to check the seismic windows when the maximum tides are occurring, and then watch for the local effects. If you have, in San Jose, for example, here was this formerly artesian well that hadn't been artesian for 25 years that suddenly began to flow so rapidly, was flooding out the neighborhood, and so the city fathers came out and put a stop on the top, and it blew it, blew the cork. So they put a stronger cap on it, and they walked away and figured their job was done. It was April 17, 1906, the day before the big one hit San Francisco.
 
 [02:25:18] Art Bell:  
 Wow!
 
 [02:25:19] Jim Berkland:  
-So there are these kinds of clues that develop, and the people just turn their back on them. They're never going to recognize them, and so I'm just keep. And by the way, I have no problem whatsoever sleeping. I'm very happy with what I'm doing, and very comfortable with myself. I went to the Great Pyramid, and when I came out of the Great Pyramid, I suddenly realized what it's all about. Why are we here? We are here to seek our purpose and strive to achieve it. Anything less is a waste of existence, and that just took a whole load off me. I said, " I'm doing what I'm supposed to be doing."
+So there are these kinds of clues that develop, and the people just turn their back on them. They're never going to recognize them, and so I'm just keep. And by the way, I have no problem whatsoever sleeping. I'm very happy with what I'm doing, and very comfortable with myself. I went to the Great Pyramid, and when I came out of the Great Pyramid, I suddenly realized what it's all about. Why are we here? We are here to seek our purpose and strive to achieve it. Anything less is a waste of existence, and that just took a whole load off me. I said, "I'm doing what I'm supposed to be doing."
 
 [02:25:55] Art Bell:  
 Well, it's important that you be comfortable with what you're doing because it's very controversial, and without that comfort, there'd be a lot of rough moments. No question about it, Jim.
@@ -2119,7 +2119,7 @@ All right. Well, where do you send a couple bucks?
 Easy enough. Jim Berkland. Spell it any way you want. P. O. Box 1926 in the little town of Glen Ellen. Two words: G L E N E L L E N, California, and the zip code is 95442. A business sized, self addressed, stamped envelope with a couple dollars in it, and I'll be happy to send them a sample copy of my newsletter.
 
 [02:32:07] Art Bell:  
-All right. Well, that's certainly fair enough. And also, there are going to be many people who just heard that and said, " Damn it! I didn't have a pencil or something." So I'll tell you what, folks. We'll take a break right here, and when we come back, we'll repeat that information for you. So that will give you an opportunity to go and get a pen, pencil, and paper because I know you didn't have it ready. Now you will have no excuse. Get that pencil. Get that paper right now.
+All right. Well, that's certainly fair enough. And also, there are going to be many people who just heard that and said, "Damn it! I didn't have a pencil or something." So I'll tell you what, folks. We'll take a break right here, and when we come back, we'll repeat that information for you. So that will give you an opportunity to go and get a pen, pencil, and paper because I know you didn't have it ready. Now you will have no excuse. Get that pencil. Get that paper right now.
 
 [02:34:34] Ross Mitchell:  
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell,
@@ -2353,7 +2353,7 @@ Well, I just think that I was born back when the Earth was cooling.
 I see.
 
 [02:47:08] Caller 22 (Rich):  
-Yeah, but anyway, this was before J. Allen Hynek was even there, and Immanuel Velikovsky's book came out, " Worlds in Collision."
+Yeah, but anyway, this was before J. Allen Hynek was even there, and Immanuel Velikovsky's book came out, "Worlds in Collision."
 
 [02:47:18] Jim Berkland:  
 Yep,

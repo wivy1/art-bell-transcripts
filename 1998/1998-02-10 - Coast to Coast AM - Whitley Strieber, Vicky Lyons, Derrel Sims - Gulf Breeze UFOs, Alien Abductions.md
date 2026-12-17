@@ -56,7 +56,7 @@ He's also a very, very skilled hypnotist. He's quite good at it when he- they sa
 Okay, anyway, here you were in Gulf Breeze.
 
 [00:06:52] Whitley Strieber:  
-It's the last of the five shoots. It's the last few minutes of the last shoot, and I'm sitting standing there on the beach with the people from Project Awareness who have kept the sightings in Gulf Breeze alive for years and have become absolute experts in documenting these sightings. They're really really well organized at this, and I'm thinking to myself, gosh, you know, I've been working on this for ten years. Tim's been joking with me about the fact that we've been all over the country and the UFOs never showed up. This is the last shot, right? The group of people we're taking photographs of her standing on the beach. None of them have seen the UFO over this beach in years, and Tim is pointing his camera at them. It's the evening, and he casually points over his shoulder and says, " Look in that direction." And they all start yelling. I turn around, and there, hanging at about twenty degrees above the northern horizon, is the most incredible, garnet red, light, about three quarters the brightness of Venus, on a bright night. Just hanging there.
+It's the last of the five shoots. It's the last few minutes of the last shoot, and I'm sitting standing there on the beach with the people from Project Awareness who have kept the sightings in Gulf Breeze alive for years and have become absolute experts in documenting these sightings. They're really really well organized at this, and I'm thinking to myself, gosh, you know, I've been working on this for ten years. Tim's been joking with me about the fact that we've been all over the country and the UFOs never showed up. This is the last shot, right? The group of people we're taking photographs of her standing on the beach. None of them have seen the UFO over this beach in years, and Tim is pointing his camera at them. It's the evening, and he casually points over his shoulder and says, "Look in that direction." And they all start yelling. I turn around, and there, hanging at about twenty degrees above the northern horizon, is the most incredible, garnet red, light, about three quarters the brightness of Venus, on a bright night. Just hanging there.
 
 [00:08:05] Art Bell:  
 Just hanging there.
@@ -521,7 +521,7 @@ Well, a lot of the stuff I did, of course, is still classified, and I can't disc
 Did you sign an agreement?
 
 [00:50:20] Derrel Sims:  
-Oh yes, you sign an agreement when you go in. The interesting thing is, I was flown on an interesting jet after the final after the top secret clearance was made and flown to top secret installation. And in that place, when the clearance finally was done, then I was of course awarded a particular rating for this. And then these individuals finally brought me in and explained to me exactly, and several other people, where we were, and smiled after they gave us the briefing and said, " Welcome to the Central Intelligence Agency, or as you will always refer to it as, the company."
+Oh yes, you sign an agreement when you go in. The interesting thing is, I was flown on an interesting jet after the final after the top secret clearance was made and flown to top secret installation. And in that place, when the clearance finally was done, then I was of course awarded a particular rating for this. And then these individuals finally brought me in and explained to me exactly, and several other people, where we were, and smiled after they gave us the briefing and said, "Welcome to the Central Intelligence Agency, or as you will always refer to it as, the company."
 
 [00:51:04] Art Bell:  
 The company.
@@ -539,7 +539,7 @@ Not at this time. I intend to. I'm running some things through my attorney curre
 You are writing a book. What is your book going to be called?
 
 [00:51:35] Derrel Sims:  
-The book is entitled " Alien Hunter."
+The book is entitled "Alien Hunter."
 
 [00:51:37] Art Bell:  
 Alien.
@@ -569,19 +569,19 @@ Well, I think a couple of things. I think number one, if you divulge, and this i
 Going to go to jail. No question of that. Alien Hunter. Tell me about that. What? Why that title, Alien Hunter?
 
 [00:53:34] Derrel Sims:  
-The title came years ago. A lady did an interview with me, and she smiled. She says, " My goodness." She says, " You look for evidence. You look for the beings. You look for everything about them. You look for the way they think, the way they process. Not just the abductees, but the beings themselves." And she wrote an article entitled Alien Hunter, and that stuck. And later I trademarked it.
+The title came years ago. A lady did an interview with me, and she smiled. She says, "My goodness." She says, "You look for evidence. You look for the beings. You look for everything about them. You look for the way they think, the way they process. Not just the abductees, but the beings themselves." And she wrote an article entitled Alien Hunter, and that stuck. And later I trademarked it.
 
 [00:53:59] Art Bell:  
 All right. We did a show with you and Dr. Roger Leir the other night. I should tell everybody that Dr. Leir is a surgeon who removes implants from human beings, and we have electron scanning microscope photographs of those implants on my website right now. They seem to be very, very, very hard evidence of alien presence. Is that the way they hit you?
 
 [00:54:26] Derrel Sims:  
-Well, Mr. Bigelow, when I was called to his location with Roger Leir when he was going to evaluate in his team of scientists as to whether or not they would fund our research for a period of time, asked the question. He said, " When you, if these are evaluated, and you find out that they're really alien in origin, what will that tell you?"
+Well, Mr. Bigelow, when I was called to his location with Roger Leir when he was going to evaluate in his team of scientists as to whether or not they would fund our research for a period of time, asked the question. He said, "When you, if these are evaluated, and you find out that they're really alien in origin, what will that tell you?"
 
 [00:54:50] Art Bell:  
 Yes,
 
 [00:54:51] Derrel Sims:  
-I said, " Do you mean like if that aliens are really real?" And he said, " Yes." I said, " No." I said, " That would not be the proof for me." I said, " As for the alien presence being real, I said I figured that out in 1952 when it was standing next to my bed."
+I said, "Do you mean like if that aliens are really real?" And he said, "Yes." I said, "No." I said, "That would not be the proof for me." I said, "As for the alien presence being real, I said I figured that out in 1952 when it was standing next to my bed."
 
 [00:55:06] Art Bell:  
 I have long since passed the threshold of understanding that we are being visited. You apparently have had more of a visit than I have. What year was that?
@@ -593,7 +593,7 @@ I have long since passed the threshold of understanding that we are being visite
 Well, that's entirely reasonable, I suppose. What did the rest of the creature look like? You say large round eyes.
 
 [00:56:10] Derrel Sims:  
-They were exactly the same thing, except that they were not gray or tan, as often people describe them, or off white. These were the most brilliant white I've ever seen, and I. It wasn't just when I was asleep, and it wasn't just some situation by which a person could say, " Well, you were in sleep paralysis and this sort of thing." The fact is that I woke up with the next day with a scoop mark on my leg at four years old, and I didn't have a I didn't have any kind of a cut or anything there, and didn't make any sense. And I actually remembered what it was they told me to say to think that it would be.
+They were exactly the same thing, except that they were not gray or tan, as often people describe them, or off white. These were the most brilliant white I've ever seen, and I. It wasn't just when I was asleep, and it wasn't just some situation by which a person could say, "Well, you were in sleep paralysis and this sort of thing." The fact is that I woke up with the next day with a scoop mark on my leg at four years old, and I didn't have a I didn't have any kind of a cut or anything there, and didn't make any sense. And I actually remembered what it was they told me to say to think that it would be.
 
 [00:56:47] Art Bell:  
 What did? What was that?
@@ -665,7 +665,7 @@ Well, there are a number of things that I'm still getting testing on, just to se
 I understand,
 
 [01:02:55] Derrel Sims:  
-But for me, I started looking at some neurological testing and other things that indicated to me that the so-called memories that I have are in fact true. Some of the surgical and other procedures that were done, and they were not done for my benefit. And I certainly don't apply this to everyone and say, " My goodness, because something pretty rough happened to me, it had to be for you too." I don't. I don't apply that to everyone. I'm just. I can only speak for myself in that regard. That's fine. But the last event that I had, I. You have to understand. This is in about 1964, and in that area, it would have been 17.
+But for me, I started looking at some neurological testing and other things that indicated to me that the so-called memories that I have are in fact true. Some of the surgical and other procedures that were done, and they were not done for my benefit. And I certainly don't apply this to everyone and say, "My goodness, because something pretty rough happened to me, it had to be for you too." I don't. I don't apply that to everyone. I'm just. I can only speak for myself in that regard. That's fine. But the last event that I had, I. You have to understand. This is in about 1964, and in that area, it would have been 17.
 
 [01:03:42] Art Bell:  
 Your memories of this should be good.
@@ -779,7 +779,7 @@ But now the memory that you recover is something different. In other words, if w
 Of course not.
 
 [01:10:54] Derrel Sims:  
-That's memory. However, if you run up to me and say, " Oh, I think I saw that you may have seen this murder. You may have seen something and everything." And the hypnotist may hypnotize you and say, " Well, tell me what it's all about." And they tell you this whopper. You have to know the difference between what the what these people are going through? Some of the difficulties, for instance, the trauma that an individual may have from an event, whether UFO related or not, can induce a an installed memory itself to even protect the person. You can have memories installed simply because the suggestions of the hypnotist he just made errors in his questioning techniques.
+That's memory. However, if you run up to me and say, "Oh, I think I saw that you may have seen this murder. You may have seen something and everything." And the hypnotist may hypnotize you and say, "Well, tell me what it's all about." And they tell you this whopper. You have to know the difference between what the what these people are going through? Some of the difficulties, for instance, the trauma that an individual may have from an event, whether UFO related or not, can induce a an installed memory itself to even protect the person. You can have memories installed simply because the suggestions of the hypnotist he just made errors in his questioning techniques.
 
 [01:11:38] Art Bell:  
 Is that installed by the person's own mind as a protective mechanism?
@@ -791,7 +791,7 @@ Absolutely, in the cases of trauma, and if the hypnotist is not skilled to know 
 Is that an easy trap to fall into, leading somebody on?
 
 [01:12:22] Derrel Sims:  
-It is because the fact that if you have an agenda, let's say that you and I have a friend of mine who's a psychiatrist who's been begging me to help him with some of his cases, and they are involved in this exact sort of thing. And I assure him that the first of all, I don't even want to look at the cases because they're wrong. Well, one of them is all these people are out molesting these little children. I said, well, who are the people identified? He said, " Well, it's very obvious, and it's very we got to be careful." I said, " Who?" Well, he mentioned the president and several other people of the country. I said, " You mean they're flying out here just to molest these little kids?" Oh, please, give me a break! I don't even want to know. Now, this is obvious that someone has done some pretty bad work here. But there again, these are professional people, and I just it's difficult for me to believe sometimes that some of these people's training is so poor that they don't know the difference between recall and memory.
+It is because the fact that if you have an agenda, let's say that you and I have a friend of mine who's a psychiatrist who's been begging me to help him with some of his cases, and they are involved in this exact sort of thing. And I assure him that the first of all, I don't even want to look at the cases because they're wrong. Well, one of them is all these people are out molesting these little children. I said, well, who are the people identified? He said, "Well, it's very obvious, and it's very we got to be careful." I said, "Who?" Well, he mentioned the president and several other people of the country. I said, "You mean they're flying out here just to molest these little kids?" Oh, please, give me a break! I don't even want to know. Now, this is obvious that someone has done some pretty bad work here. But there again, these are professional people, and I just it's difficult for me to believe sometimes that some of these people's training is so poor that they don't know the difference between recall and memory.
 
 [01:13:16] Art Bell:  
 Well, how do you, for the skeptical public, delineate between the two with respect to the work you're doing?
@@ -845,7 +845,7 @@ There's no question this lady is an abductee.
 Eight separate people on the same craft, same time,
 
 [01:15:33] Derrel Sims:  
-Same. It was. It's called the mass abduction event of 1992. It's one of my. It's a. It's a case that I'll mention a little later on in this that you'll just absolutely find astounding, but the point is that the lady is no question an abductee, but she also hallucinates, and we know that. She comes in, sits down, says, " Derrel, I'd like for you to work with me, because I've been abducted." He says, " Okay, have a seat." And she, he questions her a bit, and everything's a little dubious.
+Same. It was. It's called the mass abduction event of 1992. It's one of my. It's a. It's a case that I'll mention a little later on in this that you'll just absolutely find astounding, but the point is that the lady is no question an abductee, but she also hallucinates, and we know that. She comes in, sits down, says, "Derrel, I'd like for you to work with me, because I've been abducted." He says, "Okay, have a seat." And she, he questions her a bit, and everything's a little dubious.
 
 [01:16:08] Art Bell:  
 Oh, that, folks, is the sound of a broken telephone line. These things occasionally occur. Interestingly, these things more frequently occur when we have a guest talking of the kinds of things you're hearing right now. Quite remarkable, I would say. So we'll pick up Derrel on the other side of the news at the top of the hour. Very suspicious.       Now, updating you on a story with regard to the Canadian who has won a gold medal and has been disqualified for the use, or let me rephrase that, disqualified for testing positive for the use of marijuana, or marijuana present in his system. We're finding now that the claim is that it was secondhand smoke, that he was in the presence of some people that were smoking marijuana. But you know, again, I want to say, why would marijuana, just as a matter of interest, pharmaceutically, why would marijuana be considered a disqualifier for a gold medal? Most people, I think, in medicine regard marijuana as kind of a lazy drug that people kind of get laid back. Certainly, it's not regarded as an athletic stimulant or a stimulant for the body. So it seems to me that Canada is really getting screwed here. I was not aware that the that a positive test for marijuana would disqualify one for a gold medal, but apparently that has occurred. One more item I would like to urge everybody, to get to my website asap. See the photograph we put up there last hour. It is a photograph of an object, an unambiguously clear object, in Pensacola, Florida. In addition, we've got the Mexican photographs up there, showing a craft passing behind a high-rise building in Mexico City. Now we are discussing, when we get him back here in a moment, if we get him back with Derrel Sims, the reality of what's going on, what these creatures are, who they are, who they aren't, what they're doing to people, and what we can expect. That's all coming up as we continue with Coast to Coast AM from the High Desert. That's exactly what this is. I'm Art Bell. Don't touch that dial.
@@ -995,7 +995,7 @@ And because there again, it verifies the abductees are telling the truth. These 
 Again, the eight.
 
 [01:32:07] Derrel Sims:  
-There we go into the eight. The eight people. What happened? The lady was received the post-hypnotic suggestion. She looked at me and she said, " I'm going to tell you something, Derrel." She said, " I trust you implicitly. I like these beings. I don't like what they're doing. I think it's wrong. I think there's this thing's going to come to a conflict eventually between you and whoever they are." She said, " So I'll do whatever you want." I said, " Well, you're. I have to do this on video." And she says, " Why is that?" And I said, " Because I'm fixing to induce amnesia. You're not going to remember anything."
+There we go into the eight. The eight people. What happened? The lady was received the post-hypnotic suggestion. She looked at me and she said, "I'm going to tell you something, Derrel." She said, "I trust you implicitly. I like these beings. I don't like what they're doing. I think it's wrong. I think there's this thing's going to come to a conflict eventually between you and whoever they are." She said, "So I'll do whatever you want." I said, "Well, you're. I have to do this on video." And she says, "Why is that?" And I said, "Because I'm fixing to induce amnesia. You're not going to remember anything."
 
 [01:32:43] Art Bell:  
 Amnesia.
@@ -1112,7 +1112,7 @@ Well, it would have to be my detractors. The thing I can think. I've often thoug
 Oh my! My my my!
 
 [01:37:29] Derrel Sims:  
-So he looks at his fingernails. Says, " Oh my God, something's happened." He said, " Regress me. Let's see what's happened." And he starts describing the most bizarre situation I've ever heard of how eight of these people, including this lady, of course. Now, if this, you can back up and see the story. She was the one that we used as bait, and if you weren't going to abduct me, who would you get to get the information from? But my senior investigator, because he would ostensibly know everything that I know.
+So he looks at his fingernails. Says, "Oh my God, something's happened." He said, "Regress me. Let's see what's happened." And he starts describing the most bizarre situation I've ever heard of how eight of these people, including this lady, of course. Now, if this, you can back up and see the story. She was the one that we used as bait, and if you weren't going to abduct me, who would you get to get the information from? But my senior investigator, because he would ostensibly know everything that I know.
 
 [01:37:58] Art Bell:  
 Did these eight people know each other?
@@ -1166,7 +1166,7 @@ He gets taken by one of the two higher up beings that are there, and in his even
 My God!
 
 [01:42:18] Derrel Sims:  
-Now, why in the world would ask that if I already knew? And when he said, " Well, you know, he's very methodical and very scientific," he tries to give him a reasonable answer, and the being gets very upset, to say the very least. A Nordic, which is some people refer to as a human being type being of the this group, walks over and grabs Dale's head and holds it between his fingers, his hands.
+Now, why in the world would ask that if I already knew? And when he said, "Well, you know, he's very methodical and very scientific," he tries to give him a reasonable answer, and the being gets very upset, to say the very least. A Nordic, which is some people refer to as a human being type being of the this group, walks over and grabs Dale's head and holds it between his fingers, his hands.
 
 [01:42:42] Art Bell:  
 Yes.
@@ -1193,7 +1193,7 @@ Oh, you know, I really think you're messing around with some pretty scary stuff 
 Well, I think they shouldn't have been messing around with somebody four years old.
 
 [01:44:39] Art Bell:  
-I well, I agree with you. Listen to this, facts. Art, your guest is accurate all the way regarding the decoding of the screen memories to get to the truth. Please ask Derrel if he's familiar with the latest scientific proof put forth in the book called " The Threat" by David Jacobs, PhD. The information in the book describes exactly what your guest is saying, and it is an understatement when I say it is frightening.
+I well, I agree with you. Listen to this, facts. Art, your guest is accurate all the way regarding the decoding of the screen memories to get to the truth. Please ask Derrel if he's familiar with the latest scientific proof put forth in the book called "The Threat" by David Jacobs, PhD. The information in the book describes exactly what your guest is saying, and it is an understatement when I say it is frightening.
 
 [01:45:08] Derrel Sims:  
 Well, first of all, I know David Jacobs. I just I met him for the first time in Brazil, and I was sitting in a bar. I don't drink, but I do socialize, and I was sitting there, and David had his book, and I read through a little of it, not much, because I didn't have the time, and I certainly didn't want to insult him by sitting there reading his book when I should be out buying it. But it's a very good book. Yes, I know David Jacobs from that, and he watched my presentation, which dealt with the implant phenomena and a bunch of other physical evidence of which I have videotapes at the end of this program, I'd love to mention one of them called the Best Evidence Interview. It's two tapes, and it's just chock-full of evidence you haven't even heard.
@@ -1310,19 +1310,19 @@ My senior investigator is a beautiful example of it.
 All right. No, that makes sense. They would already know what we know. They already know it. They don't need this.
 
 [01:52:25] Derrel Sims:  
-They're interested in the way you process. You process something different than they do than other people. You're not necessarily smarter or anything like that. I don't say that at all. The second group is of two things seems to be spiritual and psychical. And in this, there again, they're not after Billy Graham. They don't want the brilliant and top people in spiritual things or the top psychics in the world, Gene Dixon or something like that. They're not interested. We're interested in how you process, as if they're looking for a neural level of how you do differently than any other person. And in the third level, has to do with physiological or psychological learning abilities, in which you're not either not taught anything, or you're taught very little. Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla Turner, dear friend of mine, was sitting out there with her husband Elton, and they were listening. This, and a lady stood up in the middle of one of my detractors. Actually, stood up in the middle of the conference and just shouted. She says, " Prove it." And I told her that I said I fit in the last two categories,
+They're interested in the way you process. You process something different than they do than other people. You're not necessarily smarter or anything like that. I don't say that at all. The second group is of two things seems to be spiritual and psychical. And in this, there again, they're not after Billy Graham. They don't want the brilliant and top people in spiritual things or the top psychics in the world, Gene Dixon or something like that. They're not interested. We're interested in how you process, as if they're looking for a neural level of how you do differently than any other person. And in the third level, has to do with physiological or psychological learning abilities, in which you're not either not taught anything, or you're taught very little. Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla Turner, dear friend of mine, was sitting out there with her husband Elton, and they were listening. This, and a lady stood up in the middle of one of my detractors. Actually, stood up in the middle of the conference and just shouted. She says, "Prove it." And I told her that I said I fit in the last two categories,
 
 [01:53:44] Art Bell:  
 Which are
 
 [01:53:46] Derrel Sims:  
-The physiological and psychological learning with very little training or no training. She said, " Prove it." And I said, " Well, young lady, I said I have a at the time a third degree black belt in Japanese karate." She says, " A lot of people have that." I said, " Well, this is not like some systems where you can order your belt in advance." I said, " Lady, I said this is something you have to earn. It's about like a four-year education."
+The physiological and psychological learning with very little training or no training. She said, "Prove it." And I said, "Well, young lady, I said I have a at the time a third degree black belt in Japanese karate." She says, "A lot of people have that." I said, "Well, this is not like some systems where you can order your belt in advance." I said, "Lady, I said this is something you have to earn. It's about like a four-year education."
 
 [01:54:08] Art Bell:  
 Yes.
 
 [01:54:09] Derrel Sims:  
-And she says, " So a lot of people have that." And I said, " Yes, but they probably had a teacher." I said, " Go try to get a third-degree black belt in Shotokan karate anywhere."
+And she says, "So a lot of people have that." And I said, "Yes, but they probably had a teacher." I said, "Go try to get a third-degree black belt in Shotokan karate anywhere."
 
 [01:54:18] Art Bell:  
 All of this was done without
@@ -1388,7 +1388,7 @@ If that is the case, but the point is, they're doing something, and they will no
 Right.
 
 [01:58:06] Derrel Sims:  
-And I asked the question. I said, " Is there anything else that you saw, you sensed, you heard in any way that you can tell me anything that I've missed?" And she said, " No, you've got everything. We've been there for hours." I said, " Okay." I so I asked you one last question. She said, " Okay." I said, " Is there anything that you're not supposed to tell me?" And she stayed for an hour and a half and described my last abduction event of when I was 17 years old. She described all five of those beings that are not listed in the literature anywhere. She described them in detail. So then they described what they did. Everything.
+And I asked the question. I said, "Is there anything else that you saw, you sensed, you heard in any way that you can tell me anything that I've missed?" And she said, "No, you've got everything. We've been there for hours." I said, "Okay." I so I asked you one last question. She said, "Okay." I said, "Is there anything that you're not supposed to tell me?" And she stayed for an hour and a half and described my last abduction event of when I was 17 years old. She described all five of those beings that are not listed in the literature anywhere. She described them in detail. So then they described what they did. Everything.
 
 [01:58:41] Art Bell:  
 They sent this back to you?
@@ -1403,7 +1403,7 @@ Yeah, you seem to keep an awful lot of this very close to the vest. All right, D
 Talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:30] Art Bell:  
-It is, and here I am again. Derrel Sims is my guest, and I'll tell you the kind of responses I'm getting on the phone. I screened the first few calls, which we do when we have a guest. I said, " Do you have a question for Derrel Sims?" First response was, " I sure as hell do." So I guess we've got something coming up here. Derrel Sims, a guy off into some pretty frightening areas, with regard to ETs, very frightening areas, actually. Here he is once again. Derrel, are you there?
+It is, and here I am again. Derrel Sims is my guest, and I'll tell you the kind of responses I'm getting on the phone. I screened the first few calls, which we do when we have a guest. I said, "Do you have a question for Derrel Sims?" First response was, "I sure as hell do." So I guess we've got something coming up here. Derrel Sims, a guy off into some pretty frightening areas, with regard to ETs, very frightening areas, actually. Here he is once again. Derrel, are you there?
 
 [02:02:05] Derrel Sims:  
 Yes.
@@ -1424,7 +1424,7 @@ Hello, good morning, guys. You connected with New Jersey, Kathy here.
 Hi, Kathy.
 
 [02:02:21] Caller 1 (Kathy):  
-All right, I have a daughter, 23 years old, who was born with what's called microcephaly. It's smallness of the brain. I was always told that she wasn't going to walk or talk or do anything of the sorts, and to put her away, and I never did. And she's not a genius, but she's doing pretty good. Around age 11, I got the scare of my life, and I never forgot it. But not being able to communicate with a child like this, how the hell am I going to find out if I what I saw was true? She was always afraid of going into the bed, so she slept in the couch like a lot of kids do, till around age ten and a half. I looked out in the hallway, which is about good thirty feet from where I was sleeping, and I saw what you guys call a regular gray. Those eyes looked at me. I could not get up out of the bed, but I looked at it and I said, " Get the hell away from her." And with my eye contact, it did leave. She changed from that night on. She went to sleep in the bed, but for one solid year, she would not take her shoes or socks off without going into a tantrum. Her attitude changed about a year. That year later, she got violent tantrums. She still, to this day, is very irritable. She draws pictures. She sees things on TV, and when she does see these people that look like this, she smiles. She does. I say, " You afraid of them?" She says, " No, that I can contact, but I have this weird feeling that I really should find out what happened. It's left us very uncomfortable." Derrel,
+All right, I have a daughter, 23 years old, who was born with what's called microcephaly. It's smallness of the brain. I was always told that she wasn't going to walk or talk or do anything of the sorts, and to put her away, and I never did. And she's not a genius, but she's doing pretty good. Around age 11, I got the scare of my life, and I never forgot it. But not being able to communicate with a child like this, how the hell am I going to find out if I what I saw was true? She was always afraid of going into the bed, so she slept in the couch like a lot of kids do, till around age ten and a half. I looked out in the hallway, which is about good thirty feet from where I was sleeping, and I saw what you guys call a regular gray. Those eyes looked at me. I could not get up out of the bed, but I looked at it and I said, "Get the hell away from her." And with my eye contact, it did leave. She changed from that night on. She went to sleep in the bed, but for one solid year, she would not take her shoes or socks off without going into a tantrum. Her attitude changed about a year. That year later, she got violent tantrums. She still, to this day, is very irritable. She draws pictures. She sees things on TV, and when she does see these people that look like this, she smiles. She does. I say, "You afraid of them?" She says, "No, that I can contact, but I have this weird feeling that I really should find out what happened. It's left us very uncomfortable." Derrel,
 
 [02:04:11] Derrel Sims:  
 I totally agree with you that you should find out what happened, and I don't mean to imply to others out there. I have very many friends who are quote unquote contactees, and I don't mean to offend anyone if they. I mean, just because my events were different than others may been radically different. I certainly don't mean to indicate that there are people who even have apparently been better off physically from some of their events as a result of their contacts. We have a lot more cases of where that was not the case. Bob Pratt in his wonderful book " UFO Danger Zone," thirty years of work that he did and of contacts that have been going on in Brazil in the Amazon region that have absolutely devastated those people. We know of one case where the man's eyes were surgically removed. A case I'm working on now in Brazil.
@@ -1610,7 +1610,7 @@ I did not encounter anything directly. What I did encounter, what I did do while
 Good luck,
 
 [02:16:38] Derrel Sims:  
-Because I think that it will tie into it. But I didn't, I didn't have direct contact myself. What did happen in the Houston UFO Network meeting several years ago is a gentleman came and visited the meeting. There were three of us speaking. I was speaking that night on implants. This was years before when no one even knew what an implant was at that point, as far as aliens were concerned. And I was speaking on implants that night. What I thought we would find, and this gentleman wrote me a letter afterward, and he identified himself as being in Central Intelligence. He identified himself in an area very similar to where you're at. He watched traffic come across his desk, and he saw something one day that absolutely frightened him. And he told me about it. Now, I didn't particularly necessarily believe his story, nor him claiming this ability or this having this information, until he identified certain things that I knew that only agency people would know. One of the things I found rather interesting is he told me about something that was going to occur, and two things he said. Number one, he said the area you're in and the area of implants. He said you need to exploit as quickly as you can. He said you're there, and I thought that was rather interesting. This was years before we did any surgeries. Number two, he told me of an event that was going to occur, involving a zombie-like person, and I thought, well, this is this has got to be the farthest out thing I've ever heard. And shortly after that, he sent me a an article. Shortly after he predicted this, and he just said, " It begins." And it showed an article from the FBI of a person in a zombie-like state robbing banks. He used no gun. He didn't do anything. He just walks in, tells you give money, and everybody does. They don't know why they do it.
+Because I think that it will tie into it. But I didn't, I didn't have direct contact myself. What did happen in the Houston UFO Network meeting several years ago is a gentleman came and visited the meeting. There were three of us speaking. I was speaking that night on implants. This was years before when no one even knew what an implant was at that point, as far as aliens were concerned. And I was speaking on implants that night. What I thought we would find, and this gentleman wrote me a letter afterward, and he identified himself as being in Central Intelligence. He identified himself in an area very similar to where you're at. He watched traffic come across his desk, and he saw something one day that absolutely frightened him. And he told me about it. Now, I didn't particularly necessarily believe his story, nor him claiming this ability or this having this information, until he identified certain things that I knew that only agency people would know. One of the things I found rather interesting is he told me about something that was going to occur, and two things he said. Number one, he said the area you're in and the area of implants. He said you need to exploit as quickly as you can. He said you're there, and I thought that was rather interesting. This was years before we did any surgeries. Number two, he told me of an event that was going to occur, involving a zombie-like person, and I thought, well, this is this has got to be the farthest out thing I've ever heard. And shortly after that, he sent me a an article. Shortly after he predicted this, and he just said, "It begins." And it showed an article from the FBI of a person in a zombie-like state robbing banks. He used no gun. He didn't do anything. He just walks in, tells you give money, and everybody does. They don't know why they do it.
 
 [02:18:33] Art Bell:  
 Back to the Manchurian Candidate.
@@ -1709,7 +1709,7 @@ Yeah, and
 One hell of a story.
 
 [02:26:25] Caller 3 (Todd):  
-Thank you. And I've never told you. You have this for me. I've been listening to you about six months, and I've been going like, " This is pretty wild." And then I expect to get through tonight. And right now, I'm. See, as Mister Sims will be aware, there's a you have a fan club, Art, in many organizations with Alphabet Soup in their names.
+Thank you. And I've never told you. You have this for me. I've been listening to you about six months, and I've been going like, "This is pretty wild." And then I expect to get through tonight. And right now, I'm. See, as Mister Sims will be aware, there's a you have a fan club, Art, in many organizations with Alphabet Soup in their names.
 
 [02:26:45] Art Bell:  
 I appreciate it, sir. Thank you. Pretty wild story, Derrel.
@@ -1799,7 +1799,7 @@ Art, I think you're likening this situation to the Manchurian Candidate. Maybe m
 I worked for the Central Intelligence Agency, and that was I went in this in the military in 10 March 68. I got out in '71. I spent a year in Korea. I spent two years in Central Intelligence Agency from '68 to '70.
 
 [02:32:21] Caller 5:  
-Okay, because this article here is titled " Cold War Guinea Pigs: The Government's Secret Experiments Using Radiation, Mind Control Chemicals, and Drugs on Its Citizens," and it goes on. The report talks about how thousands, possibly thousands, of people were worked on by the government under the theory that we needed to because of the Cold War. They were given LSD, electro shocks.
+Okay, because this article here is titled "Cold War Guinea Pigs: The Government's Secret Experiments Using Radiation, Mind Control Chemicals, and Drugs on Its Citizens," and it goes on. The report talks about how thousands, possibly thousands, of people were worked on by the government under the theory that we needed to because of the Cold War. They were given LSD, electro shocks.
 
 [02:32:46] Derrel Sims:  
 I am familiar with this, and that is what you're saying is in fact true.
@@ -1868,7 +1868,7 @@ Then I don't see what chance we have if they have the ability to manipulate our 
 But they can't do everything. There are holes in their thinking. One of the things that a very important person in UFO field asked me one time says, " Why I find you very very controversial?" And I said, " And what is that? What is that, sir?" And he says, " Well, you said that these little the little greys are not that intelligent." He said, " That's outrageous. I don't see how you could possibly make that kind of a statement? And I said, real simple. I said, watch my lips; they're not that intelligent. He said, what do you mean? I said, well, let me ask you a question: Have you ever seen an alien? No. Have you ever seen a UFO? No. Have you ever had a close encounter of the first, second, third, or fourth kind? No. Then what qualifies you to tell me anything about an alien? I said, I've been there up close and personal. You might say I was a captive audience for about 17 years.
 
 [02:38:41] Art Bell:  
-From Frank in Custer, Washington, he says, " A hell of a program." Art, one possibility is that we humans might be to a certain group of aliens virtually a resource, just like everything else on the planet. Simply a resource. Could we be that to them?
+From Frank in Custer, Washington, he says, "A hell of a program." Art, one possibility is that we humans might be to a certain group of aliens virtually a resource, just like everything else on the planet. Simply a resource. Could we be that to them?
 
 [02:38:58] Derrel Sims:  
 This is possible. I think the thing that we need to be looking at. I think the implant thing is certainly a serious thing, whatever they may be. But I think what's really important is that we need to find out what this breeding business is. Everybody has different ideas about that. I don't really care what the theories are. I really care about what the data really will suggest. And let me preface that by saying this: that when I talk about these screensaver memories, this illustration I use on your computer, we have found as many as three layers of screensavers before we ever really got to the real memory of what happened in that event. And that individual did not know the difference between any of those three. And if the hypnotist doesn't know that, he'll go to one or go to two or the third or whatever, and whatever he pulls out, he'll consider that the big one.
@@ -2123,7 +2123,7 @@ And if when if you get someone that really knows what they're doing hypnotically
 Yeah. You know. All right. Another screen. All right. Here's somebody who wants to go back a little bit in the program. Derrel, at age 17, was able to stop his abductions. It ended violently. What did he actually do to accomplish this? In other words, describe that last abduction experience.
 
 [02:55:39] Derrel Sims:  
-Well, the last abduction experience I've never told anybody. That's why the lady that I gave the post-hypnotic suggestion to, when she told me, described my last event. Why I stood there with my hair stood straight up, and the reason is because no one knows about that event, and my wife doesn't even know the details of it. And yet, this woman described every aspect of it. And I even asked her, " Is it you know because you think you're psychic or what?" And she said, " No. She said I just overheard what they were thinking." So in my event, in all of my events, from me personally, and as I keep saying this, if I could do resist to some degree. This at four years old, you can do it at forty.
+Well, the last abduction experience I've never told anybody. That's why the lady that I gave the post-hypnotic suggestion to, when she told me, described my last event. Why I stood there with my hair stood straight up, and the reason is because no one knows about that event, and my wife doesn't even know the details of it. And yet, this woman described every aspect of it. And I even asked her, "Is it you know because you think you're psychic or what?" And she said, "No. She said I just overheard what they were thinking." So in my event, in all of my events, from me personally, and as I keep saying this, if I could do resist to some degree. This at four years old, you can do it at forty.
 
 [02:56:19] Art Bell:  
 In what
@@ -2348,7 +2348,7 @@ Yes, Art.
 Yes,
 
 [03:13:16] Caller 16 (Pat):  
-I've got a question. I had this is kind of amazing. I was eight, seven or eight, in this was in 1957 or 58. We had two people who used to appear in our room and just look at us. And I would sit up and be completely wide awake. And about seven, eight years ago, my brother come back from Nevada to visit, and he goes, " You know, Pat, the aliens live in our closet." I never knew he seen these people, and I used to be afraid of that room. So we moved downstairs into a little offshoot from a living room, and I woke up and I was sitting up just wide awake. And a guy stepped into the entryway of this large doorway with a military uniform on, and I got scared, so I screamed. My folks came out and stuff. And that was in like '58 or whatever it was. And then in 1969, I was in Texas, and I was kind of into auras and energies at that time. And this same person that came into my room in that military uniform, come around a corner of the booth, and pulled his hands apart, and so you could see this light. And I got back to Minnesota here, and I was sleeping upstairs, just staying up my folks. And I was totally, I could think clear as a bell, but I couldn't move, and I was just going to have my brother pull my legs out so I could relax better, and I couldn't speak or anything, and I says just get the hell off me, and three lights came into my room and circled, and then I woke. I mean I could move again.
+I've got a question. I had this is kind of amazing. I was eight, seven or eight, in this was in 1957 or 58. We had two people who used to appear in our room and just look at us. And I would sit up and be completely wide awake. And about seven, eight years ago, my brother come back from Nevada to visit, and he goes, "You know, Pat, the aliens live in our closet." I never knew he seen these people, and I used to be afraid of that room. So we moved downstairs into a little offshoot from a living room, and I woke up and I was sitting up just wide awake. And a guy stepped into the entryway of this large doorway with a military uniform on, and I got scared, so I screamed. My folks came out and stuff. And that was in like '58 or whatever it was. And then in 1969, I was in Texas, and I was kind of into auras and energies at that time. And this same person that came into my room in that military uniform, come around a corner of the booth, and pulled his hands apart, and so you could see this light. And I got back to Minnesota here, and I was sleeping upstairs, just staying up my folks. And I was totally, I could think clear as a bell, but I couldn't move, and I was just going to have my brother pull my legs out so I could relax better, and I couldn't speak or anything, and I says just get the hell off me, and three lights came into my room and circled, and then I woke. I mean I could move again.
 
 [03:15:22] Art Bell:  
 Well, again, you know, you should be going through some sort of a regression to find out what really happened to you. The stories, Derrel, are endless and seem very similar, don't they?

@@ -56,7 +56,7 @@ Yeah, yeah, we knew Fats. I played Fats in New York, and I played him in Atlanta
 You say you were one of the only people who liked him, huh?
 
 [00:07:55] Amarillo Slim:  
-Well, yeah, because he was a man. He was strong to Nellie's breath. That that son of a gun was. Well, I liked Fats. Hell, he was okay with me. Very few people knew his name. His name was Rudolf Wanderone, and he was a showman and a good one. In fact, he told me one time I played in an exhibition in Reno, and sculled out on him. I couldn't beat him at that time. And he says to me, " Say, you skinny cowboy, if you want some notoriety, go set yourself on fire." So I thought that was all right. That suited me just fine.
+Well, yeah, because he was a man. He was strong to Nellie's breath. That that son of a gun was. Well, I liked Fats. Hell, he was okay with me. Very few people knew his name. His name was Rudolf Wanderone, and he was a showman and a good one. In fact, he told me one time I played in an exhibition in Reno, and sculled out on him. I couldn't beat him at that time. And he says to me, "Say, you skinny cowboy, if you want some notoriety, go set yourself on fire." So I thought that was all right. That suited me just fine.
 
 [00:08:32] Art Bell:  
 He was as good as his reputation says.
@@ -164,13 +164,13 @@ I know an attorney in Austin that bet a big figure that he could, and he didn't 
 And couldn't do it.
 
 [00:14:11] Amarillo Slim:  
-So a friend of ours bought the Holiday Inn Casino in Reno, and a bunch of the bosses, and then some of the FBIans too. We went to Reno to welcome him to Nevada, and he said, " Slim, get us something unusual for dinner." So I sent to back home and got some turkey fries. None of these guys are there eating turkey fries. So one night then I got some calf fries, and I sent to Louisiana and got some frog legs. You know, a bunch of old spoiled millionaires sitting around there. And finally, I he said, " Don't you have some quail?" I said, " Yeah." So I got some mess of quail. So he volunteered it. It all come up on the natural, and when it comes up natural, it's always a certainty to become a reality. You know what I'm saying?
+So a friend of ours bought the Holiday Inn Casino in Reno, and a bunch of the bosses, and then some of the FBIans too. We went to Reno to welcome him to Nevada, and he said, "Slim, get us something unusual for dinner." So I sent to back home and got some turkey fries. None of these guys are there eating turkey fries. So one night then I got some calf fries, and I sent to Louisiana and got some frog legs. You know, a bunch of old spoiled millionaires sitting around there. And finally, I he said, "Don't you have some quail?" I said, "Yeah." So I got some mess of quail. So he volunteered it. It all come up on the natural, and when it comes up natural, it's always a certainty to become a reality. You know what I'm saying?
 
 [00:14:58] Art Bell:  
 I well, I think I do.
 
 [00:15:00] Amarillo Slim:  
-So Tom said, " Oh, these are real people I'm talking about." He said, " Slim, do you think you could eat a quail a day for 30 days?" I said, " Hell, I know I can't because I, you know, I knew that." He said, " Well, you want to win a couple hundred thousand? I bet you can't eat a quail a day. Couple hundred thousand."
+So Tom said, "Oh, these are real people I'm talking about." He said, "Slim, do you think you could eat a quail a day for 30 days?" I said, "Hell, I know I can't because I, you know, I knew that." He said, "Well, you want to win a couple hundred thousand? I bet you can't eat a quail a day. Couple hundred thousand."
 
 [00:15:16] Art Bell:  
 $200,000 on that.
@@ -206,7 +206,7 @@ Quail.
 Yeah.
 
 [00:16:05] Amarillo Slim:  
-So anyway, that night where we went up, we had adjoining suites, and about two o'clock in the morning, Benny come in. He said, " Slim, you awake?" I said, " The hell, no." Going back and go to bed. Let's get some sleep. He says, " I got a chore for you." I said, " What's that?" He said, " You got to find a way where a man can eat a quail a day for thirty days." I said, " Benny, you can't do it." I said, " I know a lot of people have tried." He said, " I've heard that all my life." But he said, " Now you will find some way for a man to eat a quail a day." I said, " I don't know." He said, " Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, " Open that gate there, farmer, and let me show him a little bit of country." He said, " Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, " I'll see you later." So I looked down the end of that lane, started to step off of the horse to get open the gate, and this guy said, " Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, " How in the hell did you beat me down here?" He says, " What are you talking about?" I said, " Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, " That's my twin brother, identical twin." I said, " Lordy, Lordy, Lordy, look here." Now the light really come on.
+So anyway, that night where we went up, we had adjoining suites, and about two o'clock in the morning, Benny come in. He said, "Slim, you awake?" I said, "The hell, no." Going back and go to bed. Let's get some sleep. He says, "I got a chore for you." I said, "What's that?" He said, "You got to find a way where a man can eat a quail a day for thirty days." I said, "Benny, you can't do it." I said, "I know a lot of people have tried." He said, "I've heard that all my life." But he said, "Now you will find some way for a man to eat a quail a day." I said, "I don't know." He said, "Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, "Open that gate there, farmer, and let me show him a little bit of country." He said, "Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, "I'll see you later." So I looked down the end of that lane, started to step off of the horse to get open the gate, and this guy said, "Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, "How in the hell did you beat me down here?" He says, "What are you talking about?" I said, "Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, "That's my twin brother, identical twin." I said, "Lordy, Lordy, Lordy, look here." Now the light really come on.
 
 [00:17:41] Art Bell:  
 So apparently, you can eat a quail every other day.
@@ -260,7 +260,7 @@ So I went over there, and they determined that if I smoked in the hall there at 
 Uh-huh.
 
 [00:19:22] Amarillo Slim:  
-So I lit me a cigarette, and I was unable to pay my fine, so it looked like it was on the square, and they put me in there with this fella, and we were sitting on the edge of a little old-I guess you'd call it a bunk-because there's one below and one above. There was a little bench in the front of us, and this guy knew who I was, or he heard some stories about me. And he said, " My God, I bet you could get us some coffee." I said, " Well, probably." " What do you want?" He said, " Man, I'm a coffee hound. I know you are. Let's have some coffee." I said, " Okay." We hollered for what they call the jailer-that's the guy with the keys, I guess. He came back there, and I told him we wanted some coffee, and this guy said, " Slim! I use cream and sugar both." So I said, " Well, can you get us some cream and sugar?" And the guy said, " Yeah." So he brought us some, but the sugar he brought us was lump sugar cubes. Yeah, sure, sure. You've probably seen them.
+So I lit me a cigarette, and I was unable to pay my fine, so it looked like it was on the square, and they put me in there with this fella, and we were sitting on the edge of a little old-I guess you'd call it a bunk-because there's one below and one above. There was a little bench in the front of us, and this guy knew who I was, or he heard some stories about me. And he said, "My God, I bet you could get us some coffee." I said, "Well, probably." " What do you want?" He said, "Man, I'm a coffee hound. I know you are. Let's have some coffee." I said, "Okay." We hollered for what they call the jailer-that's the guy with the keys, I guess. He came back there, and I told him we wanted some coffee, and this guy said, "Slim! I use cream and sugar both." So I said, "Well, can you get us some cream and sugar?" And the guy said, "Yeah." So he brought us some, but the sugar he brought us was lump sugar cubes. Yeah, sure, sure. You've probably seen them.
 
 [00:20:18] Art Bell:  
 Yeah, of course.
@@ -314,7 +314,7 @@ And he said, " What? What do you mean?" I said, " Well, you see those flies." I 
 Yeah.
 
 [00:24:03] Amarillo Slim:  
-He said, " Well, you've got it." I said, " Well, not even money. There's five of them. Even money would be four to one, but I'll take seven to two." I knew he'd budge. You know, he wasn't the best at it, which is three and a half to one. So he didn't disappoint me. He said, " Nope, no, no, I'm not going to lay three and a half to one. I'll lay you three to one." I said, " Well, you got anything? Of course, I already knew he had." So he said, " Yeah, I'll lay it for what I've got on deposit." I said, " Well, you haven't got glass pockets. Let me see a receipt where I tell what you got on deposit." Of course, I already knew. So I designated the cube it would land on, and we wagered.
+He said, "Well, you've got it." I said, "Well, not even money. There's five of them. Even money would be four to one, but I'll take seven to two." I knew he'd budge. You know, he wasn't the best at it, which is three and a half to one. So he didn't disappoint me. He said, "Nope, no, no, I'm not going to lay three and a half to one. I'll lay you three to one." I said, "Well, you got anything? Of course, I already knew he had." So he said, "Yeah, I'll lay it for what I've got on deposit." I said, "Well, you haven't got glass pockets. Let me see a receipt where I tell what you got on deposit." Of course, I already knew. So I designated the cube it would land on, and we wagered.
 
 [00:24:39] Art Bell:  
 Yeah.
@@ -386,7 +386,7 @@ I know what this leading up to. Well, and
 No, you don't, because even I don't. Why hasn't a woman ever won? And will? Do you think one ever will? But no,
 
 [00:28:41] Amarillo Slim:  
-And see, y'all are going back when several years ago when that lady got hold about oh she got hold of seven or eight hundred thousand, about eight hundred thousand in less than two hours in one of our big tournaments. So I was doing an interview with UPI in there in the sombrero room during a break, and naturally she stuck her goat smelling fanny right in the middle of it, and said, " Well, looks like Slim, I'm going to find to be the first woman that wins the World Series of Poker." Now I did not say if a woman wins it. I said very well, I said, Miss, if you win it, you can take a dull knife and cut my throat. Well, by the time guys like you got hold of it, I was quoted as saying, " If a woman ever won it, they'd cut my throat." So every year during the World Series of Poker, some lady will get hold of a few hundred thousand or else.
+And see, y'all are going back when several years ago when that lady got hold about oh she got hold of seven or eight hundred thousand, about eight hundred thousand in less than two hours in one of our big tournaments. So I was doing an interview with UPI in there in the sombrero room during a break, and naturally she stuck her goat smelling fanny right in the middle of it, and said, "Well, looks like Slim, I'm going to find to be the first woman that wins the World Series of Poker." Now I did not say if a woman wins it. I said very well, I said, Miss, if you win it, you can take a dull knife and cut my throat. Well, by the time guys like you got hold of it, I was quoted as saying, "If a woman ever won it, they'd cut my throat." So every year during the World Series of Poker, some lady will get hold of a few hundred thousand or else.
 
 [00:29:37] Art Bell:  
 No, Amarillo, now listen to me now. I wasn't going down that trail. I really, I wanted to know. I mean, why hasn't a woman won? I mean, just the plain odds. It's got to be something different.
@@ -404,7 +404,7 @@ I just I've got I've kind of got an agreement with the ladies. If they won't do 
 Yeah, but you still haven't answered the question. Why do you think one hasn't won? What is it about a woman playing poker that's different?
 
 [00:30:16] Amarillo Slim:  
-I just don't think they've got a heart as big as a pea, and under duress, I think they'll give it up. Maybe they won't. Now wait a minute. I know a lot of good lady poker players. Huh. I know a lot of good would-be lady poker players. In fact, the best lady poker player that ever lived was a girl named Betty Carey. She hadn't been around the last few years. She went to Alaska and played, and she got herself completely rich. Now I think she's living in Montana, but she played about ten different guys in Vegas head up poker and beat every one of them. And I'm talking about top water players. I'm not talking about somebody that's running around looking for a hundred thousand to get in a game with. I'm talking about successful players. So she called me and said, " I'm ready to graduate." And I said, " What do you mean?" She said, " You're next." So I didn't disappoint her a damn bit. I went out there. In fact, she and I played right after my first tournament at the Hilton, and I treated her like a stepchild. But I knew her hand, and that's the psychology in poker. So somebody told her that I knew her hand. I mean, not by deceit or deception. I had, she had a tell on her, and I call. That's why I say there's a lot of psychology to poker.
+I just don't think they've got a heart as big as a pea, and under duress, I think they'll give it up. Maybe they won't. Now wait a minute. I know a lot of good lady poker players. Huh. I know a lot of good would-be lady poker players. In fact, the best lady poker player that ever lived was a girl named Betty Carey. She hadn't been around the last few years. She went to Alaska and played, and she got herself completely rich. Now I think she's living in Montana, but she played about ten different guys in Vegas head up poker and beat every one of them. And I'm talking about top water players. I'm not talking about somebody that's running around looking for a hundred thousand to get in a game with. I'm talking about successful players. So she called me and said, "I'm ready to graduate." And I said, "What do you mean?" She said, "You're next." So I didn't disappoint her a damn bit. I went out there. In fact, she and I played right after my first tournament at the Hilton, and I treated her like a stepchild. But I knew her hand, and that's the psychology in poker. So somebody told her that I knew her hand. I mean, not by deceit or deception. I had, she had a tell on her, and I call. That's why I say there's a lot of psychology to poker.
 
 [00:31:38] Art Bell:  
 Yeah. Now a tell is something that somebody does. It's a giveaway, right?
@@ -671,7 +671,7 @@ How do you now remember that special year with John, or maybe it was more than a
 Oh no, those are fond memories. It was fun and exciting back then, you know, before all the problems started and all the hassles from the feds and whatnot. But yeah, back in the early days, before all this became popular, and Area 51 was on the tip of everybody's tongue. You know, we were sneaking around out there when there was minimal security and whatnot. And I had the test flight schedule at that time, so we knew exactly what was going to happen and what was going on. And
 
 [00:48:49] Art Bell:  
-Well, you know what? I'd like to know why did you? I mean, you at that time had a pretty damn good, secure job at an extremely secret place. What made you decide to grab John by the collar and say, " Hey, buddy, I can show you something"? I mean, how do you make that choice?
+Well, you know what? I'd like to know why did you? I mean, you at that time had a pretty damn good, secure job at an extremely secret place. What made you decide to grab John by the collar and say, "Hey, buddy, I can show you something"? I mean, how do you make that choice?
 
 [00:49:11] Bob Lazar:  
 I have to place myself back in that time. Well, there, I. It's one of that. That's kind of a loaded question because there was a lot of stuff going on at that time, and you know, I kind of make a long story short. At the time, they were just calling me out. Usually at night, on specific days to go out there when I initially started working down at the test site.
@@ -983,7 +983,7 @@ Certainly, that would have been one of the early conclusions any military mind w
 No, I think these are way too valuable to use in combat. These aren't things that have been produced. You know, we have, if we have any, we're using the parts from the craft, and they're prototypes. And I don't think anybody is risking putting these valuable things into battle. I think it's you know, unless we've developed another source for the materials or have been able to duplicate them, you know. In the past ten years, I really don't see that we're going to be going anywhere with that. But who knows? Maybe by this time, research is continued and they've actually come up with something.
 
 [01:10:43] Art Bell:  
-One of the key things that John Lear did during our last interview was he said, " Hey, Art, I'm going to take you to a briefing, and you're going to get to say whether you think all of this there should be total disclosure about everything the United States government has done since day one regarding this whole issue of extraterrestrials. What we've learned, what information we have, how we got it, what we've done with it, the terrible things government has done to protect the secrets and all the rest of it. I'm going to lay it all out for you, and you decide whether or not it should be all publicly disclosed." You know, everybody in ufology is screaming for disclosure, and so I'm wondering about you, Bob. If you had a litany of things laid in front of you that we had done, some of them pretty terrible. If you buy it, would you say that there should be full disclosure, or is this something better kept from the American or the world public?
+One of the key things that John Lear did during our last interview was he said, "Hey, Art, I'm going to take you to a briefing, and you're going to get to say whether you think all of this there should be total disclosure about everything the United States government has done since day one regarding this whole issue of extraterrestrials. What we've learned, what information we have, how we got it, what we've done with it, the terrible things government has done to protect the secrets and all the rest of it. I'm going to lay it all out for you, and you decide whether or not it should be all publicly disclosed." You know, everybody in ufology is screaming for disclosure, and so I'm wondering about you, Bob. If you had a litany of things laid in front of you that we had done, some of them pretty terrible. If you buy it, would you say that there should be full disclosure, or is this something better kept from the American or the world public?
 
 [01:11:47] Bob Lazar:  
 Well, it's not better kept from the American people because you know we're supposed to be the government. We hire these guys, elect them to their positions to take care of business.
@@ -1043,7 +1043,7 @@ Well, I'm wondering how far I should go back. Well, essentially, after I left th
 It was George Knapp that talked you into it, wasn't it?
 
 [01:16:41] Bob Lazar:  
-Yeah, it was a combination of both. I think I had gone down to John Lear's house and really was afraid to go home at that time, and hid out there for a while. And John said, " Why don't you go talk to George Knapp and maybe if the stuff's all over the news, they'll just leave you alone? It'd be your way of kind of pushing back."
+Yeah, it was a combination of both. I think I had gone down to John Lear's house and really was afraid to go home at that time, and hid out there for a while. And John said, "Why don't you go talk to George Knapp and maybe if the stuff's all over the news, they'll just leave you alone? It'd be your way of kind of pushing back."
 
 [01:17:03] Art Bell:  
 George Knapp, folks, is a reporter for Channel Eight, the CBS affiliate in Las Vegas.
@@ -1106,7 +1106,7 @@ I see. Okay, so after that story broke, I mean, you must have you and John proba
 Well, kind of. Yeah, I mean, at that time, you know John Lear was out there himself saying that they were flying saucers at the test site, and you know all kinds of stuff that I thought was pretty silly. But as it turned out, you know he was right. I don't know what information source he had at that time, but he had been telling and saying that.
 
 [01:20:34] Art Bell:  
-So I guess maybe that's the reason that you went to John as dragging him along, saying, " Hey, I got something to show you." Maybe you just sort of felt as though you owed it to him in some way, huh?
+So I guess maybe that's the reason that you went to John as dragging him along, saying, "Hey, I got something to show you." Maybe you just sort of felt as though you owed it to him in some way, huh?
 
 [01:20:47] Bob Lazar:  
 Maybe I can't. I actually can't remember the exact reason, but it was just the people around me at the time. I felt obligated to at least give a peek to.
@@ -1121,7 +1121,7 @@ Oh, a hundred percent.
 A hundred percent.
 
 [01:21:19] Bob Lazar:  
-Yeah, yeah. John Andrews from Testors just sat down and said, " Hey, we want to make a model of this, and you want to help us or not?" I said, " Yeah, okay. This is it." And they brought a couple guys in, and you know, off the top of my head, I tried to remember some dimensions, and we did some initial drawings, and the craft just didn't look right. And he had a couple friends that were, I don't quite remember what they were. They were skilled in, but in any case, they were able to get the correct dimensions by me recognizing the sizes of known objects at various distances.
+Yeah, yeah. John Andrews from Testors just sat down and said, "Hey, we want to make a model of this, and you want to help us or not?" I said, "Yeah, okay. This is it." And they brought a couple guys in, and you know, off the top of my head, I tried to remember some dimensions, and we did some initial drawings, and the craft just didn't look right. And he had a couple friends that were, I don't quite remember what they were. They were skilled in, but in any case, they were able to get the correct dimensions by me recognizing the sizes of known objects at various distances.
 
 [01:22:02] Art Bell:  
 Sure.
@@ -1388,7 +1388,7 @@ Oh my, yes. Now I'm obligated to ask you about your project, what you envision, 
 Well, there's a there's actually I'm overburdened with projects in progress. As you mentioned, the hydrogen fuel systems, that's actually something I've been working on since the late '70s, and that's finally come to fruition, and a lot of the materials needed long-term testing, and they've certainly had it now. That's probably the biggest.
 
 [01:39:08] Art Bell:  
-Okay, perhaps you can answer a hydrogen question for me. Now, it's hydrogen is being touted. Even the president of the United States is touting it as the way to go, and but there are others, Bob, who say, " Look, this is in a way all foolishness because you know to create hydrogen in amounts that would be good for the public to use, you know, energy cells, fuel cells, would require manufacturing, pollution, the use of energy. In other words, all you're really doing is finding a new storage facility and way to store energy that still has to be produced, frankly, in the old-fashioned way."
+Okay, perhaps you can answer a hydrogen question for me. Now, it's hydrogen is being touted. Even the president of the United States is touting it as the way to go, and but there are others, Bob, who say, "Look, this is in a way all foolishness because you know to create hydrogen in amounts that would be good for the public to use, you know, energy cells, fuel cells, would require manufacturing, pollution, the use of energy. In other words, all you're really doing is finding a new storage facility and way to store energy that still has to be produced, frankly, in the old-fashioned way."
 
 [01:39:55] Bob Lazar:  
 No, not really.
@@ -1874,7 +1874,7 @@ It's fun, Bob. Don't worry. It's actually it's fun.
 What's the John Lear test, by the way?
 
 [02:11:09] Art Bell:  
-Oh, what's the John Lear test? It's really cool. To use your phrase, John took me to a briefing. In essence, he said, " Art, imagine you're going to this briefing, and I'm going to lay the briefing out for you, showing you slides and you know putting things on the blackboard, and I'm going to explain to you everything the United States and world governments have ever done, regarding the whole ET issue. And you tell me at the end of it if you would say, 'Okay, make it all public.'"
+Oh, what's the John Lear test? It's really cool. To use your phrase, John took me to a briefing. In essence, he said, "Art, imagine you're going to this briefing, and I'm going to lay the briefing out for you, showing you slides and you know putting things on the blackboard, and I'm going to explain to you everything the United States and world governments have ever done, regarding the whole ET issue. And you tell me at the end of it if you would say, 'Okay, make it all public.'"
 
 [02:11:41] Bob Lazar:  
 Okay, yeah, this is what you had touched on before. Okay,
@@ -1973,7 +1973,7 @@ John who? Lear?
 John Lear, yes, that's correct.
 
 [02:14:48] Bob Lazar:  
-Oh, okay, I know what you're talking about. He showed me a picture one time, and there was a perfectly square object on a moon picture, and said, " Well, what's this orange crate doing there?" And we were arguing about. You know some of the images from the moon and these grainy little things with a couple dots and John was claiming well that's just the reflection from a giant you know glass dome over so-and-so, and, but anyway he did have some pictures that you know I couldn't explain but
+Oh, okay, I know what you're talking about. He showed me a picture one time, and there was a perfectly square object on a moon picture, and said, "Well, what's this orange crate doing there?" And we were arguing about. You know some of the images from the moon and these grainy little things with a couple dots and John was claiming well that's just the reflection from a giant you know glass dome over so-and-so, and, but anyway he did have some pictures that you know I couldn't explain but
 
 [02:15:16] Art Bell:  
 Well, you know, Bob, some of what John says is pretty wild. I mean, there's no doubt about it. But on one hand, Bob, you're somebody who's actually seen alien craft. Most of us haven't. So to have seen what you've seen, are the things, then, John says really so crazy?
@@ -2003,7 +2003,7 @@ Well, and maybe so, but you don't know. Art, I'm spoiled.
 Yep.
 
 [02:17:37] Bob Lazar:  
-I had some things verified to me. I had hands-on experience. I got to touch them. I got to see them. I got to analyze them, and said, " Okay, this is real." Now, for the layman or researcher or whatever that hasn't, everything is in the same category to them. It's all conjecture. You know. Yet I've had some things proven to me, and I hold on to those like an anchor. Okay, I know this is real, but I don't know about anything else. I don't know if Betty and Barney Hill were abducted, but they have a compelling story. I don't know if the Roswell crash occurred, but that's a compelling story. Some of the stories you hear are totally illogical and don't make sense, and to me, they fit in the category. You know, you try and maintain an open mind and remain scientific about it, but there, you know, you have prejudices in either direction. You know, as most intelligent people do, and you know, there is, you know, I don't believe everybody that says they were abducted were was abducted, but they might have been. How would I know? It's just my own personal beliefs.
+I had some things verified to me. I had hands-on experience. I got to touch them. I got to see them. I got to analyze them, and said, "Okay, this is real." Now, for the layman or researcher or whatever that hasn't, everything is in the same category to them. It's all conjecture. You know. Yet I've had some things proven to me, and I hold on to those like an anchor. Okay, I know this is real, but I don't know about anything else. I don't know if Betty and Barney Hill were abducted, but they have a compelling story. I don't know if the Roswell crash occurred, but that's a compelling story. Some of the stories you hear are totally illogical and don't make sense, and to me, they fit in the category. You know, you try and maintain an open mind and remain scientific about it, but there, you know, you have prejudices in either direction. You know, as most intelligent people do, and you know, there is, you know, I don't believe everybody that says they were abducted were was abducted, but they might have been. How would I know? It's just my own personal beliefs.
 
 [02:18:36] Art Bell:  
 No, of course not. I don't. I don't believe it all either, Bob. Or even I might even go as far as say large chunks of it that I don't believe, but some of this I do believe is true, and based on what you saw and you know to be true, then it's not too hard to imagine that there was interaction. We might not know the exact parameters of that interaction, but there was interaction with aliens.
@@ -2351,7 +2351,7 @@ Okay, and here is where the
 Why did he think it was gravity?
 
 [02:41:07] Art Bell:  
-The metaphysical meets science. Well, regardless, he thought that. So, do you ever wonder about that at all, Bob? I mean, the entire metaphysical world. Maybe it's all hooey, and maybe it's another one where you can say, " Prove it to me first." But boy, I'll tell you, there's some good stories out there. I hear them all the time about things that we simply really don't understand regarding the afterlife.
+The metaphysical meets science. Well, regardless, he thought that. So, do you ever wonder about that at all, Bob? I mean, the entire metaphysical world. Maybe it's all hooey, and maybe it's another one where you can say, "Prove it to me first." But boy, I'll tell you, there's some good stories out there. I hear them all the time about things that we simply really don't understand regarding the afterlife.
 
 [02:41:34] Bob Lazar:  
 I'm sure that that is true. You know, to be so bold to say that, boy, we have science handled and we pretty much know what's going on and everything's cut and dry. And you know, that is so far from the truth. We, you know, we aren't even at the tip of the iceberg as far as knowledge about everything around us. And you know, talk about the metaphysical stuff. We really have no idea what's going on, and a lot of these things that you know people think are silly, you know, and things that I may laugh at may actually turn out to be true. So
@@ -2363,7 +2363,7 @@ There's going to be a place
 To keep an open mind.
 
 [02:42:13] Art Bell:  
-There's going to be a place, Bob, where the metaphysical or something in the metaphysical square on meets science, and science suddenly will say, " Oh my God, there is another side," or " Oh my God, we really now suddenly have proof to some degree of a soul, some way to prove something in the metaphysical." Who knows what it might turn out to be? But somewhere, science and metaphysical will suddenly meet. I predict it. First time caller line, you're on the air with Bob Lazar. Hello.
+There's going to be a place, Bob, where the metaphysical or something in the metaphysical square on meets science, and science suddenly will say, "Oh my God, there is another side," or " Oh my God, we really now suddenly have proof to some degree of a soul, some way to prove something in the metaphysical." Who knows what it might turn out to be? But somewhere, science and metaphysical will suddenly meet. I predict it. First time caller line, you're on the air with Bob Lazar. Hello.
 
 [02:42:43] Caller 6 (Ken):  
 Hi, this is Ken in Salt Lake, and I'm just loving your program. You guys are both wonderful.

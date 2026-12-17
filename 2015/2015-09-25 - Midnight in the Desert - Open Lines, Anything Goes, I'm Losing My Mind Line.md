@@ -122,7 +122,7 @@ Well, as look, so everybody knows when you call on Skype. If you hear audio like
 Yeah, that was me. Yeah, I'm a Skype novice, but had to give it a shot.
 
 [00:14:55] Art Bell:  
-The Vestal Virgins of the Dark, A.K.A. Art's Tarts. I was in a lousy mood until I looked at that and I went, " Wow."
+The Vestal Virgins of the Dark, A.K.A. Art's Tarts. I was in a lousy mood until I looked at that and I went, "Wow."
 
 [00:15:06] Caller 3 (Tiger Lily):  
 Well, that's what we're all about, Art. We want to keep you happy.
@@ -197,7 +197,7 @@ Yeah, he tossed me around. Finally, he let me go, and he stood back at the foot 
 Still like remote control defense.
 
 [00:17:49] Caller 4:  
-Exactly. So I didn't. I didn't know what to do but throw that thing. And so I got up out the bed, and I remember I was so tired that I literally crawled up maybe like thirteen stairs, you know, to go into the kitchen. I get into the kitchen. I'm sitting at the kitchen table, and my mother comes in. She was early riser. She comes in to make her coffee, and I guess it was obvious that something was wrong because she turned and looked at me. It was Sunday morning. She turned and looked at me and said, " What the hell is wrong with you?" So I explained to her what happened, and she just stood there and just kind of kept doing what she was doing, but she had a look of concern on her face. And she said, " Well, you want to go to church with me today?" And I, after that experience, I felt like I had to do something. But that experience stayed with me all to this point, and I never knew what to call it until like a few, you know, a few shows ago, and I heard the term " shadow person." I said, " Well, maybe that's what it was."
+Exactly. So I didn't. I didn't know what to do but throw that thing. And so I got up out the bed, and I remember I was so tired that I literally crawled up maybe like thirteen stairs, you know, to go into the kitchen. I get into the kitchen. I'm sitting at the kitchen table, and my mother comes in. She was early riser. She comes in to make her coffee, and I guess it was obvious that something was wrong because she turned and looked at me. It was Sunday morning. She turned and looked at me and said, "What the hell is wrong with you?" So I explained to her what happened, and she just stood there and just kind of kept doing what she was doing, but she had a look of concern on her face. And she said, "Well, you want to go to church with me today?" And I, after that experience, I felt like I had to do something. But that experience stayed with me all to this point, and I never knew what to call it until like a few, you know, a few shows ago, and I heard the term " shadow person." I said, "Well, maybe that's what it was."
 
 [00:18:50] Art Bell:  
 That's, sir, what it was, and I've got something for you now. I want you to listen on the air. The following is from Jason Offutt, and it's called " When Shadow People Attack." And since he brought it up, I can't resist. The first thought that crossed Stephen Painter's five-year-old mind was that someone had broken into his house in Bury, Greater Manchester, England, around 1986. My mother took me around the local estate to her friend's house. Says Painter, " I believe she'd been burgled because her kitchen, her entire kitchen, was covered, and I do mean covered in big black handprints, almost animal-like. I didn't say anything about the obvious black handprints. Not until later, I mentioned the incident to my mother. What I saw, she looked at me and said, " Nothing on the wall, Stephen." Now he didn't know how that could be. The prints were there. His mother's friend said she saw the shadows and the image of the dark faces on the walls. His mother was immune. There was nothing on the wall from her point of view.
@@ -357,7 +357,7 @@ So and I've always told her, look, when I'm gone, you can do anything you want w
 Yes.
 
 [00:33:28] Caller 6 (Craig):  
-So during the summer, I like to get up early and before I go into the office, and I'll stop in at Starbucks with my planner and have a cup of coffee and get ready for the day, usually between 6:30 and 7. So second week of August, I think it was the Wednesday, the twelfth. I am sitting in Starbucks having a cup of coffee. I'd ridden my little Honda 250 down that morning, and a fellow comes in and he says, "Hey, whose little Honda is that outside?" And I said, " Hey, it's mine." And he said, " Hey, I've got one. You know, this just like that." And so he comes over to the table and he stands there and we chat for a few minutes. And you know how sometimes you just run into somebody and you just have this rapport with them. And I just, I mean, this guy looked like he was maybe in his late twenties, early thirties. And we talked about cars and motorcycles. And in this short conversation we had, he also mentioned. He said, " Yeah," he said, " my grandfather left me a Model A and this bike." And I said, " Oh, that's you know, that's a coincidence because I've got a Model A as well." And I'm thinking, " God, you know, I had to get to know this guy as my soul brother."
+So during the summer, I like to get up early and before I go into the office, and I'll stop in at Starbucks with my planner and have a cup of coffee and get ready for the day, usually between 6:30 and 7. So second week of August, I think it was the Wednesday, the twelfth. I am sitting in Starbucks having a cup of coffee. I'd ridden my little Honda 250 down that morning, and a fellow comes in and he says, "Hey, whose little Honda is that outside?" And I said, "Hey, it's mine." And he said, "Hey, I've got one. You know, this just like that." And so he comes over to the table and he stands there and we chat for a few minutes. And you know how sometimes you just run into somebody and you just have this rapport with them. And I just, I mean, this guy looked like he was maybe in his late twenties, early thirties. And we talked about cars and motorcycles. And in this short conversation we had, he also mentioned. He said, "Yeah," he said, " my grandfather left me a Model A and this bike." And I said, "Oh, that's you know, that's a coincidence because I've got a Model A as well." And I'm thinking, "God, you know, I had to get to know this guy as my soul brother."
 
 [00:34:38] Art Bell:  
 Yeah, yeah.
@@ -369,7 +369,7 @@ You know, somebody that you know that that gets their hands greasy, and we can y
 Yes.
 
 [00:34:48] Caller 6 (Craig):  
-So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, " Hey, can I get a cup of coffee?" Because he hadn't gone to get one, and he said, " No," he said, " I don't have much time." He said, " I and I really need to be going." He said, " But I need to tell you something." He said, " And I know this is going to sound crazy." He said, " But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious, looking right into my eyes, and his tears started to well up in his eyes, and he says, " Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, " You know," he said, " I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, " Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about ten seconds processing what did he say? And suddenly, I it came to me. He said, " Love you, Grandpa." And
+So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, "Hey, can I get a cup of coffee?" Because he hadn't gone to get one, and he said, "No," he said, "I don't have much time." He said, "I and I really need to be going." He said, "But I need to tell you something." He said, "And I know this is going to sound crazy." He said, "But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious, looking right into my eyes, and his tears started to well up in his eyes, and he says, "Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, "You know," he said, "I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, "Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about ten seconds processing what did he say? And suddenly, I it came to me. He said, "Love you, Grandpa." And
 
 [00:36:30] Art Bell:  
 Oh my god! Oh my god!
@@ -504,7 +504,7 @@ It was believable,
 But believable.
 
 [00:40:32] Art Bell:  
-Yes, I'm. I'm afraid it was, and I don't rule out what he says. I mean, for somebody of his qualification to come on the air and say what he said last night alone is astounding. I, you know, I'm not sure if anybody else picked up on it who's interviewed the man lately, but you know, they came to the point where I said, " Hey, that's mind control, and that's an invasion." And he said, " Well, you said it as though nobody else has in response to what he's been saying lately." So, God, yeah, scary stuff.
+Yes, I'm. I'm afraid it was, and I don't rule out what he says. I mean, for somebody of his qualification to come on the air and say what he said last night alone is astounding. I, you know, I'm not sure if anybody else picked up on it who's interviewed the man lately, but you know, they came to the point where I said, "Hey, that's mind control, and that's an invasion." And he said, "Well, you said it as though nobody else has in response to what he's been saying lately." So, God, yeah, scary stuff.
 
 [00:41:07] Caller 7 (Mark):  
 And it could be that I've been meeting hybrids, and that's why they want sex so quickly.
@@ -615,7 +615,7 @@ It. You can hear the thought, but most of all, it will come as a complete senten
 Huh.
 
 [00:44:43] Caller 8 (Michelle):  
-And I call them, call her, whomever, and they will say, " We were just thinking about you, and we were just talking about you."
+And I call them, call her, whomever, and they will say, "We were just thinking about you, and we were just talking about you."
 
 [00:44:51] Art Bell:  
 Yes, actually, Michelle, there's a scientist doing a whole study on this right now. ESP, as it results, as it Involves getting or making calls. You know that. Yeah. I was just thinking about you, kind of deal. So that's actually being studied. But
@@ -627,7 +627,7 @@ It's more than that. Okay, this is an example. I was sitting on a train once.
 Yes.
 
 [00:45:13] Caller 8 (Michelle):  
-Reading a book, minding my own business, and I started humming a tune. And the man that was behind me, I started singing the tune, and then he tapped me on my shoulder and said, " I was just thinking about that that song."
+Reading a book, minding my own business, and I started humming a tune. And the man that was behind me, I started singing the tune, and then he tapped me on my shoulder and said, "I was just thinking about that that song."
 
 [00:45:31] Art Bell:  
 Really.
@@ -759,7 +759,7 @@ Okay, it was. I'm sitting there and I'm looking at it. It was kind of reddish, b
 Oh, really?
 
 [00:49:24] Caller 9:  
-That creeps me out. That right there, just those. But the thing is, this what happened. I'm shaking. It happened so fast. He picked up both his hands and slammed it down, his palms on the back of the trunk. And the guy tells me, " Don't let the kids look back." And he put his foot on the gas, and boom, we were gone. Okay, now in my mind and the memory, I was so freaked. I honestly don't remember hearing a sound from the creature.
+That creeps me out. That right there, just those. But the thing is, this what happened. I'm shaking. It happened so fast. He picked up both his hands and slammed it down, his palms on the back of the trunk. And the guy tells me, "Don't let the kids look back." And he put his foot on the gas, and boom, we were gone. Okay, now in my mind and the memory, I was so freaked. I honestly don't remember hearing a sound from the creature.
 
 [00:49:58] Art Bell:  
 Well, if you had, it would have sounded something like that. That is the sound of a Bigfoot.
@@ -831,7 +831,7 @@ Yes, of the dents only. Okay. Yeah, I don't know if there was hair. We didn't se
 Some hair.
 
 [00:52:14] Caller 9:  
-I wanted proof. Yeah, that was that's something that you will never forget. And just to joke with me, this guy takes me over, boyfriend of mine, right? Two weeks later, he takes me over there on the bike and goes, " I know where Bigfoot lives." I go, "Yeah, right." So we go walking down this path, and I go, "What is that smell?" And it don't smell like anything you ever smelt before. It's almost like a skunk and a bear. I smelt bear, wet bear.
+I wanted proof. Yeah, that was that's something that you will never forget. And just to joke with me, this guy takes me over, boyfriend of mine, right? Two weeks later, he takes me over there on the bike and goes, "I know where Bigfoot lives." I go, "Yeah, right." So we go walking down this path, and I go, "What is that smell?" And it don't smell like anything you ever smelt before. It's almost like a skunk and a bear. I smelt bear, wet bear.
 
 [00:52:44] Art Bell:  
 Right.
@@ -936,7 +936,7 @@ I understand. Yeah, I. You know what would make you feel better?
 What?
 
 [00:56:12] Art Bell:  
-Somebody's nagging on you in the background, saying, " I'm mad as hell, and I'm not going to take it anymore."
+Somebody's nagging on you in the background, saying, "I'm mad as hell, and I'm not going to take it anymore."
 
 [00:56:21] Caller 10 (Russell):  
 Yeah, well, I say that every day to the old lady. It doesn't work.
@@ -1020,7 +1020,7 @@ All right, then I want you to listen carefully because I do not necessarily have
 Yes, sir. I've actually read it recently.
 
 [00:58:39] Art Bell:  
-Okay. Well, it basically it says that people, institutions, civilization, religions would all be negatively affected, and people would go even crazier than they are right now. And they're bat-stuff crazy now. So if we actually had disclosure, you know, if like the president of the U.S. sat down and said, " American people, I want to disclose tonight that we have been, or how about this that we are being invaded by hybrids, by what are called hubrids." Imagine if the president sat down and said that. Already, the girls, according to an earlier caller, are giving it away. I mean, my God, what would happen? So you want to write all that down? Turn it in.
+Okay. Well, it basically it says that people, institutions, civilization, religions would all be negatively affected, and people would go even crazier than they are right now. And they're bat-stuff crazy now. So if we actually had disclosure, you know, if like the president of the U.S. sat down and said, "American people, I want to disclose tonight that we have been, or how about this that we are being invaded by hybrids, by what are called hubrids." Imagine if the president sat down and said that. Already, the girls, according to an earlier caller, are giving it away. I mean, my God, what would happen? So you want to write all that down? Turn it in.
 
 [00:59:30] Caller 11 (Jack):  
 I'm definitely, if you're giving me permission, putting that in my paper.
@@ -1047,7 +1047,7 @@ Okay, so this happened. I actually called into the first open lines and told you
 Yes.
 
 [01:00:37] Caller 12:  
-Now to finish off the story, I remember what happened. I was driving and I ended up going to a gas station. This is, and I met these two people, and they looked very familiar, and I couldn't quite place them at the time. There was this guy in a Charger, a brown Charger. I remember it distinctly, and he was going in the car with his girlfriend. I nodded to him, nodded to her, made communication, whatever. I later realized that I seen my parents before I was even born, and then I told Dad about, asked him if he worked at the gas station, and he goes, " Well, that's back in 1977 before you were even thought of."
+Now to finish off the story, I remember what happened. I was driving and I ended up going to a gas station. This is, and I met these two people, and they looked very familiar, and I couldn't quite place them at the time. There was this guy in a Charger, a brown Charger. I remember it distinctly, and he was going in the car with his girlfriend. I nodded to him, nodded to her, made communication, whatever. I later realized that I seen my parents before I was even born, and then I told Dad about, asked him if he worked at the gas station, and he goes, "Well, that's back in 1977 before you were even thought of."
 
 [01:01:13] Art Bell:  
 You saw your parents before you were born.
@@ -1059,7 +1059,7 @@ Yes,
 That definitely qualifies. How do you know for sure? I mean, there was no question in your mind about what you saw, who you saw.
 
 [01:01:28] Caller 12:  
-No question, all, because my parents haven't changed that much. And then I, my dad, showed me a picture of my mother from high school because he still holds it in her wallet. Same picture. It was this. It was her. And I talked to my mom. I told her about this coat I was wearing. She was wearing this light blue coat, and she recognized right away with what it was. And then I mentioned she had some cookbooks from Company's Coming. She goes, " Yeah, I got that from the gas station when your father worked there before you were born." And I didn't know about this before.
+No question, all, because my parents haven't changed that much. And then I, my dad, showed me a picture of my mother from high school because he still holds it in her wallet. Same picture. It was this. It was her. And I talked to my mom. I told her about this coat I was wearing. She was wearing this light blue coat, and she recognized right away with what it was. And then I mentioned she had some cookbooks from Company's Coming. She goes, "Yeah, I got that from the gas station when your father worked there before you were born." And I didn't know about this before.
 
 [01:01:58] Art Bell:  
 Yes.
@@ -1471,7 +1471,7 @@ Hello. This is Richard.
 Hi, Richard. Are you actually losing your mind?
 
 [01:19:32] Caller 18 (Richard):  
-Yes, I think I'm going nuts, and maybe because I live like a shut-in. But basically, I like to say, " Welcome back onto the air."
+Yes, I think I'm going nuts, and maybe because I live like a shut-in. But basically, I like to say, "Welcome back onto the air."
 
 [01:19:42] Art Bell:  
 Well, thank you. That's nice. But we need to get to the actual nugget of why you called, and that's because you're losing your mind.
@@ -1513,7 +1513,7 @@ Yeah. Okay. She. But it just seems like people are nuts. It's just like there's 
 Right?
 
 [01:20:51] Caller 18 (Richard):  
-It's just like nothing. There's no consequences. I mean, it seems like so many people nowadays want to be like stars. If they do something stupid, or they put it on YouTube, it's like you-you got a mental case that goes out and shoots a bunch of people. He wants to go out in fashion, so they-the first thing they do is say, " So and so did this."
+It's just like nothing. There's no consequences. I mean, it seems like so many people nowadays want to be like stars. If they do something stupid, or they put it on YouTube, it's like you-you got a mental case that goes out and shoots a bunch of people. He wants to go out in fashion, so they-the first thing they do is say, "So and so did this."
 
 [01:21:13] Art Bell:  
 Yeah, you're right.
@@ -1609,7 +1609,7 @@ That's cool. You know, it just seems like everyday life for me. From what you ea
 Well, one day, one day's your coffee is good for you. The next day, it's dangerous for you. One day, salt is good for you. The next day,
 
 [01:24:06] Caller 18 (Richard):  
-I never. I always thought anxiety, okay, was some made up thing. Like anxiety, people say, " Oh, you had anxiety attack." Da da da. One day, I'm sitting in my chair in my living room, just watching TV.
+I never. I always thought anxiety, okay, was some made up thing. Like anxiety, people say, "Oh, you had anxiety attack." Da da da. One day, I'm sitting in my chair in my living room, just watching TV.
 
 [01:24:19] Art Bell:  
 Yes.
@@ -1621,16 +1621,16 @@ All of a sudden, my heart starts racing.
 Yes.
 
 [01:24:22] Caller 18 (Richard):  
-And I, things start getting dark. Okay, and I'm just like, " oh, what's going on here?" I think I'm dying. I'm like, " Oh, I ate too much pizza last night. I don't know." And I call for my wife, and I'm like, " Michelle, well, something's going on here. My blood pressure is going through the roof. I feel like I'm fading out here."
+And I, things start getting dark. Okay, and I'm just like, " oh, what's going on here?" I think I'm dying. I'm like, "Oh, I ate too much pizza last night. I don't know." And I call for my wife, and I'm like, "Michelle, well, something's going on here. My blood pressure is going through the roof. I feel like I'm fading out here."
 
 [01:24:42] Art Bell:  
 Yes.
 
 [01:24:42] Caller 18 (Richard):  
-Well, come to find out, I they took me to the ER, and they said, " It seems like you had an anxiety attack." I'm like, " What is an anxiety? I thought that was made up." Oh no, it's real. Ativan, it's real. Ativan. You, I didn't. I thought it was made up. I couldn't believe what was happening. You know, and they're like, " Here's some Ativan." Every time you have an attack, you take the Ativan. Take this.
+Well, come to find out, I they took me to the ER, and they said, "It seems like you had an anxiety attack." I'm like, "What is an anxiety? I thought that was made up." Oh no, it's real. Ativan, it's real. Ativan. You, I didn't. I thought it was made up. I couldn't believe what was happening. You know, and they're like, "Here's some Ativan." Every time you have an attack, you take the Ativan. Take this.
 
 [01:25:05] Art Bell:  
-Oh boy, pills. I, you know, I was going to make a fake ad for a pill. I am so sick of these ads on TV. Anybody else agree with that? That makes me mad as hell. These ads for these pills. It's like, then they have to list every possible side effect in the world, up to and including, you know, melting livers, death, all of it, right? I kind of feel like advertising a pill. Tired of your friends taking pills, unable to join them in taking a pill. Well, this pill does absolutely nothing, and then list about every side effect known to humanity, like they do on TV. You almost wonder why they run the commercial. I mean, by the time it's over, you're ready to say, " I wouldn't touch that thing, whatever it is, with a ten foot pole." I mean, it makes whatever it is that I've got that makes me want to take the pill look like nothing compared to what might happen. God, it's awful. All right, where was I? Let's go to next call. Hello.
+Oh boy, pills. I, you know, I was going to make a fake ad for a pill. I am so sick of these ads on TV. Anybody else agree with that? That makes me mad as hell. These ads for these pills. It's like, then they have to list every possible side effect in the world, up to and including, you know, melting livers, death, all of it, right? I kind of feel like advertising a pill. Tired of your friends taking pills, unable to join them in taking a pill. Well, this pill does absolutely nothing, and then list about every side effect known to humanity, like they do on TV. You almost wonder why they run the commercial. I mean, by the time it's over, you're ready to say, "I wouldn't touch that thing, whatever it is, with a ten foot pole." I mean, it makes whatever it is that I've got that makes me want to take the pill look like nothing compared to what might happen. God, it's awful. All right, where was I? Let's go to next call. Hello.
 
 [01:26:17] Caller 19 (Ed):  
 Hey, Art. Ed from New Jersey. How you doing tonight?
@@ -1687,7 +1687,7 @@ So you know, fast forward a few months, I would see things out of the corner of 
 I've heard that many times about shadow people. They seem startled that we see them.
 
 [01:29:11] Caller 19 (Ed):  
-Yeah, and my the dog was actually looking at it, and I was like, I thought I was, I thought I was dreaming. I was like, what is going on here? And then all of a sudden, I got that overwhelming sadness and anger feeling again. And I'm not an overly religious person, but I wear a crucifix around my neck to appease my mother. So I pull it out and I start walking towards it, and I start screaming at it, " You don't belong here. Go back where you're from. You're not welcome." So on and so forth. And as I'm going towards it dissipates again like smoke. And freaked me out for a long time. And knock on wood that was the last time I've ever seen it.
+Yeah, and my the dog was actually looking at it, and I was like, I thought I was, I thought I was dreaming. I was like, what is going on here? And then all of a sudden, I got that overwhelming sadness and anger feeling again. And I'm not an overly religious person, but I wear a crucifix around my neck to appease my mother. So I pull it out and I start walking towards it, and I start screaming at it, "You don't belong here. Go back where you're from. You're not welcome." So on and so forth. And as I'm going towards it dissipates again like smoke. And freaked me out for a long time. And knock on wood that was the last time I've ever seen it.
 
 [01:29:49] Art Bell:  
 So this thing has no, it's never attacked you.
@@ -1966,7 +1966,7 @@ Yeah, you were popular.
 Ah, well, that makes me feel better. Well, kind of good. And I just have a couple questions for you, Art, and a comment, if I can. The first one is kind of off topic, but someone earlier just mentioned déjà vu, and I'm just wondering, Art, what is your description of déjà vu? Because when it occurs to me, not often, but I don't like the feeling. What is déjà vu?
 
 [01:39:59] Art Bell:  
-Déjà vu is the sudden, intense feeling that you have been here before, or that you have done something before, or that, for example, you walk into a house and you say to yourself, " I know I've been here. I know." Maybe in a prior life. Maybe so. That's kind of déjà vu.
+Déjà vu is the sudden, intense feeling that you have been here before, or that you have done something before, or that, for example, you walk into a house and you say to yourself, "I know I've been here. I know." Maybe in a prior life. Maybe so. That's kind of déjà vu.
 
 [01:40:19] Caller 24 (Sharon):  
 Yeah, yeah. I don't. I'm. I don't really like it, but it doesn't happen that often.
@@ -2062,7 +2062,7 @@ No, and the thing is, is the Pope was so refreshing for a solid week. Now we've 
 I couldn't agree more. Thank you very much. He is right about that. Tore Trump right off the screen. Oh, Sharon, you're not going around giving yourself away to every guy like a rock's going to hit the planet tomorrow, are you?
 
 [01:43:59] Caller 24 (Sharon):  
-Well, no. I'm just surprised that the people maybe some people find life so without meaning or without conscience or I don't know. It's almost when you were talking earlier, Art. I wanted to say, " Hey guys, turn off the TV. Just turn it off. I don't watch TV anymore, and I don't." I started to laugh when you were giving this rant about the medication that used to drive me nuts.
+Well, no. I'm just surprised that the people maybe some people find life so without meaning or without conscience or I don't know. It's almost when you were talking earlier, Art. I wanted to say, "Hey guys, turn off the TV. Just turn it off. I don't watch TV anymore, and I don't." I started to laugh when you were giving this rant about the medication that used to drive me nuts.
 
 [01:44:31] Art Bell:  
 It drives me insane. I was going to make my own advertisement: a pill that does absolutely nothing but has every side effect up to and including death.
@@ -2200,7 +2200,7 @@ Not anymore. I haven't had an experience like that probably in ten years. But fo
 Okay. Well, I don't want it to get to be the norm for me. And at my age, it probably wouldn't matter anyway. But I definitely don't want to see it again.
 
 [01:50:10] Caller 27 (John):  
-I know on one of your previous shows you had a man on. I don't remember his name. It was like Stormy skies or something like that, and he claimed that shadow beings were beings from another dimension who fed on negativity. And you asked, " Well, does that make them evil?" And he said, " No, they're no more evil than maggots who feed on dead flesh. It's just negative." And so that made a lot of sense to me because the times when I was seeing those things, I had a lot of depression in my life, and when I stopped having depression, I stopped seeing them.
+I know on one of your previous shows you had a man on. I don't remember his name. It was like Stormy skies or something like that, and he claimed that shadow beings were beings from another dimension who fed on negativity. And you asked, "Well, does that make them evil?" And he said, "No, they're no more evil than maggots who feed on dead flesh. It's just negative." And so that made a lot of sense to me because the times when I was seeing those things, I had a lot of depression in my life, and when I stopped having depression, I stopped seeing them.
 
 [01:50:47] Art Bell:  
 What a line! No more evil than maggots that feed on dead flesh.
@@ -2218,7 +2218,7 @@ So I guess my other question was: Did you, at that time, were you stressful abou
 You know that's a pretty good question. No, I don't think so. I was anticipating the beginning of this program, and I was doing research for it. It was before the show ever started, you know. So, no, I don't think so. I, no, no.
 
 [01:51:25] Caller 27 (John):  
-Okay. Well, that's just why I called. I've had numerous experiences. Let me just share one of them. I lived in Illinois in a 115-year-old house, and I think this might be more of a haunted house experience than a shadow person. But I woke up in the middle of the night to see six child size shadows standing around my bed, and I asked them what they wanted, and they didn't reply. And so I said, " Again, what do you want?" And they just stood there, no, no, you know, definition. I couldn't make out any features; just these shadowy images around my bed. And finally, they started to creep me out, so I told them they needed to leave, and they left.
+Okay. Well, that's just why I called. I've had numerous experiences. Let me just share one of them. I lived in Illinois in a 115-year-old house, and I think this might be more of a haunted house experience than a shadow person. But I woke up in the middle of the night to see six child size shadows standing around my bed, and I asked them what they wanted, and they didn't reply. And so I said, "Again, what do you want?" And they just stood there, no, no, you know, definition. I couldn't make out any features; just these shadowy images around my bed. And finally, they started to creep me out, so I told them they needed to leave, and they left.
 
 [01:52:10] Art Bell:  
 Okay, so it wasn't the norm for you. It creeped you out, you said.
@@ -2558,13 +2558,13 @@ So I already lost my mind. I was trying to follow your conversation from one of 
 Yes.
 
 [02:08:46] Caller 32 (Michael):  
-And I was following along, and then the conversation. You started talking about things. I kept saying, " What did he say?" And then I couldn't hear what the other person said.
+And I was following along, and then the conversation. You started talking about things. I kept saying, "What did he say?" And then I couldn't hear what the other person said.
 
 [02:08:54] Art Bell:  
 Really?
 
 [02:08:54] Caller 32 (Michael):  
-I was trying to follow your conversation, and pretty soon I was like, " I'm losing my mind trying to follow what you said." That what we talk about the virgins
+I was trying to follow your conversation, and pretty soon I was like, "I'm losing my mind trying to follow what you said." That what we talk about the virgins
 
 [02:09:01] Art Bell:  
 Are the vestal virgins, yes.
@@ -2612,7 +2612,7 @@ And I saw one once. It was during the day. We were hiking up the Finger Rock Tra
 Yes.
 
 [02:09:59] Caller 33 (Millie):  
-And it was just me, my husband, and a friend. And we were coming down the hill, down the trail. And I was next to our friend, and my husband was way ahead of us. He was running downhill, and my friend says, " Whoa, look at that!" And we stopped and we looked, and it was a shadow person.
+And it was just me, my husband, and a friend. And we were coming down the hill, down the trail. And I was next to our friend, and my husband was way ahead of us. He was running downhill, and my friend says, "Whoa, look at that!" And we stopped and we looked, and it was a shadow person.
 
 [02:10:23] Art Bell:  
 Now you're telling me three of you saw the shadow person.
@@ -2636,13 +2636,13 @@ Two of us.
 All right.
 
 [02:10:38] Caller 33 (Millie):  
-And he said, " Look at this." And we stopped and we looked, and the thing was running alongside of us, but it was up on the side of the hill, and it was in a terrain where there's no way it could be running, because there were rocks and cactus and things, but it was running along. And when we stopped, it stopped.
+And he said, "Look at this." And we stopped and we looked, and the thing was running alongside of us, but it was up on the side of the hill, and it was in a terrain where there's no way it could be running, because there were rocks and cactus and things, but it was running along. And when we stopped, it stopped.
 
 [02:10:56] Art Bell:  
 Well, you know, this is how people disappear in national parks too.
 
 [02:11:01] Caller 33 (Millie):  
-I know. And it knelt down. It kind of stooped down, like it thought maybe if it stooped lower, we wouldn't see it. And we and he said, " I've seen these before," and I said, " Man, I'm out of here!" And we just started running down the hill, and I'm calling for my husband.
+I know. And it knelt down. It kind of stooped down, like it thought maybe if it stooped lower, we wouldn't see it. And we and he said, "I've seen these before," and I said, "Man, I'm out of here!" And we just started running down the hill, and I'm calling for my husband.
 
 [02:11:20] Art Bell:  
 I'm with you. I, you know, I'm with you. It's terrifying.
@@ -2762,7 +2762,7 @@ So, and you know, it would be like white lights and then an orange lights, and t
 Sure.
 
 [02:16:40] Caller 34 (Brian):  
-I think the only reason I'm here is because when I went, and I had, I usually do periscopes of everything from Disneyland to like paranormal stuff. So I had a lot of followers. So I just started periscoping the whole event while it was going on, and I had like 300 people watching this, and they were like, " I don't know what that is, and I've never seen anything like that." So it was really weird. And I think that if I wouldn't have had some type of filming going on or people witnessing it, I think it probably, maybe, I wouldn't be here. I don't know. It was really odd. There was no sounds.
+I think the only reason I'm here is because when I went, and I had, I usually do periscopes of everything from Disneyland to like paranormal stuff. So I had a lot of followers. So I just started periscoping the whole event while it was going on, and I had like 300 people watching this, and they were like, "I don't know what that is, and I've never seen anything like that." So it was really weird. And I think that if I wouldn't have had some type of filming going on or people witnessing it, I think it probably, maybe, I wouldn't be here. I don't know. It was really odd. There was no sounds.
 
 [02:17:12] Art Bell:  
 So in a way, Periscope saved your life.
@@ -2810,7 +2810,7 @@ Over Ontario, and I saw that object, and I wanted to add to that story. Would yo
 I would, and I'm sure Peter would too.
 
 [02:18:40] Caller 35:  
-Me and Johnny and Katrina were sitting in Tim Hortons rather late one night, having a coffee. Our table was facing northwest, and Johnny, there was we're kind of kitty corner to the coffee shop. Johnny is out the looking out the right window. I'm looking at the left. Johnny says, " What the what is that?" And he sees. I look at the left window, and I saw this giant white flickering fireball pass over top of the intersection in Kingston, right at Bath and Gardiners, right over top of the plaza next door. You know, so it was like
+Me and Johnny and Katrina were sitting in Tim Hortons rather late one night, having a coffee. Our table was facing northwest, and Johnny, there was we're kind of kitty corner to the coffee shop. Johnny is out the looking out the right window. I'm looking at the left. Johnny says, "What the what is that?" And he sees. I look at the left window, and I saw this giant white flickering fireball pass over top of the intersection in Kingston, right at Bath and Gardiners, right over top of the plaza next door. You know, so it was like
 
 [02:19:28] Art Bell:  
 Was this like something entering the atmosphere, or was it like a craft?
@@ -2834,7 +2834,7 @@ And it was, and we just we stood there, and it was you know glowing green, shimm
 It was like sort of an extraterrestrial chemtrail.
 
 [02:22:02] Caller 35:  
-Yes, and I was emailing, I was texting with Johnny. I said, " Do you think?" Because my jaw hit the floor. I was listening to you interview Peter the next day on the podcast, and I my jaw hit the floor when he started talking about this because we saw it, and we've often talked about it, and you know, I wonder it was in the newspaper too, and they were saying it was debris left by the meteor.
+Yes, and I was emailing, I was texting with Johnny. I said, "Do you think?" Because my jaw hit the floor. I was listening to you interview Peter the next day on the podcast, and I my jaw hit the floor when he started talking about this because we saw it, and we've often talked about it, and you know, I wonder it was in the newspaper too, and they were saying it was debris left by the meteor.
 
 [02:22:32] Art Bell:  
 Yeah.

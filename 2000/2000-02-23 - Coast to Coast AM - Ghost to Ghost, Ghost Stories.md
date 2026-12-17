@@ -43,7 +43,7 @@ Yeah, I hear you. In other words, we we without having yet had our minds shaped 
 Exactly.
 
 [00:24:51] Caller 1 (Dean):  
-And I tell you what, then after that, it was almost it was an amazing thing. I went to kindergarten, and I'm sitting there. I can remember sitting in kindergarten on a swing set. I'm five years old, so I haven't gone to the TV route yet. In a private kindergarten, of all the things, but I'm off in a little corner, just swinging away, and I don't hear the bell. Right, I'm kind of off my little world, and I remember suddenly stopping and realizing there is nobody out there, and it's just literally dead silent. It went from like 500 kids to zero, just me. And I can remember the stillness being so just. It was like almost like silence truly as a sound. I remember looking up in the sky, and literally in the same color, in the transparency, I am then given a almost a short movie on on a cloud, and it looks like the back scene of a back alley, or like a 1920s scene, and I remember as a child just being stunned by watching this, and thinking, " What am I watching?" Because it was almost like watching a, almost like a 1920s back alley of what life was like out there, and all of a sudden, bam, it was gone. And I was thinking, "Okay, this was strange."
+And I tell you what, then after that, it was almost it was an amazing thing. I went to kindergarten, and I'm sitting there. I can remember sitting in kindergarten on a swing set. I'm five years old, so I haven't gone to the TV route yet. In a private kindergarten, of all the things, but I'm off in a little corner, just swinging away, and I don't hear the bell. Right, I'm kind of off my little world, and I remember suddenly stopping and realizing there is nobody out there, and it's just literally dead silent. It went from like 500 kids to zero, just me. And I can remember the stillness being so just. It was like almost like silence truly as a sound. I remember looking up in the sky, and literally in the same color, in the transparency, I am then given a almost a short movie on on a cloud, and it looks like the back scene of a back alley, or like a 1920s scene, and I remember as a child just being stunned by watching this, and thinking, "What am I watching?" Because it was almost like watching a, almost like a 1920s back alley of what life was like out there, and all of a sudden, bam, it was gone. And I was thinking, "Okay, this was strange."
 
 [00:25:47] Art Bell:  
 Like some some sort of time slip or something.
@@ -103,13 +103,13 @@ And so I'm lying there very still because I figure maybe he can't see me and may
 Exactly what most people would do.
 
 [00:28:34] Caller 2 (Mary Ann):  
-Right, and he's talking on the phone. I'm hearing saying, " Oh yes, I've got to get that done. I've got a lot of work to do." And he's going on and on about work, but I couldn't catch what he was talking about. And he was a oh, a young man, probably in his thirties, and he had a baseball cap on.
+Right, and he's talking on the phone. I'm hearing saying, "Oh yes, I've got to get that done. I've got a lot of work to do." And he's going on and on about work, but I couldn't catch what he was talking about. And he was a oh, a young man, probably in his thirties, and he had a baseball cap on.
 
 [00:28:50] Art Bell:  
 So, in other words, he was talking as though he were speaking on the phone in in his house.
 
 [00:28:57] Caller 2 (Mary Ann):  
-Right. Right. As if he came in from outside and said, " Oh, I got a call from somebody to do a job."
+Right. Right. As if he came in from outside and said, "Oh, I got a call from somebody to do a job."
 
 [00:29:01] Art Bell:  
 Yeah, I've got you. I've got you. Right.
@@ -181,7 +181,7 @@ Okay.
 How do you stop yourself from getting up and screaming bloody murder and running? Which would be what I do.
 
 [00:31:09] Caller 2 (Mary Ann):  
-I was so scared. I well, I just laid there, and many times I would say to it, " You stay on your side, and I'll stay on mine."
+I was so scared. I well, I just laid there, and many times I would say to it, "You stay on your side, and I'll stay on mine."
 
 [00:31:16] Art Bell:  
 Really?
@@ -190,7 +190,7 @@ Really?
 And that worked.
 
 [00:31:20] Caller 2 (Mary Ann):  
-Well, many times it would. My sister also had the same thing happen when she would stay in the back room, and she said something to grab her and get into bed. I said, " Yes, it happens to me too."
+Well, many times it would. My sister also had the same thing happen when she would stay in the back room, and she said something to grab her and get into bed. I said, "Yes, it happens to me too."
 
 [00:31:34] Art Bell:  
 Oh, bad!
@@ -199,7 +199,7 @@ Oh, bad!
 And
 
 [00:31:36] Art Bell:  
-I remember when kids, when you were kids, you drew lines down the middle of the bed, and you said, " There is a line. You don't come over on my side."
+I remember when kids, when you were kids, you drew lines down the middle of the bed, and you said, "There is a line. You don't come over on my side."
 
 [00:31:44] Caller 2 (Mary Ann):  
 And then another thing I had in my phone. About two years ago, I had to go in for tests on my heart.
@@ -208,7 +208,7 @@ And then another thing I had in my phone. About two years ago, I had to go in fo
 Yes.
 
 [00:31:52] Caller 2 (Mary Ann):  
-And I was waiting for the phone call, the doctor that scheduled the test. Right. And I didn't have an answering machine at the time, so I had to go out and I came home, and my phone rang, and the man on the phone said, " Your appointment is such and such," and I said, " Yes." He's when I was called a little while ago. He says I talked to the gentleman, and I said, " Gentleman," I says, " I'm sorry, sir, I live alone."
+And I was waiting for the phone call, the doctor that scheduled the test. Right. And I didn't have an answering machine at the time, so I had to go out and I came home, and my phone rang, and the man on the phone said, "Your appointment is such and such," and I said, "Yes." He's when I was called a little while ago. He says I talked to the gentleman, and I said, "Gentleman," I says, "I'm sorry, sir, I live alone."
 
 [00:32:12] Art Bell:  
 Yes.
@@ -220,13 +220,13 @@ He said, " No, no," he says, " I talked to the gentleman, and he said he was-he 
 Oh.
 
 [00:32:34] Caller 2 (Mary Ann):  
-I said to him, " Sir, you talked to a ghost because my father died in 1979."
+I said to him, "Sir, you talked to a ghost because my father died in 1979."
 
 [00:32:38] Art Bell:  
 And what did he say?
 
 [00:32:40] Caller 2 (Mary Ann):  
-He was kind of petrified. He said, " No, he's-you're kidding me, aren't you?" And I said, " No, I said I live alone. My father's name was Frederick, but he died here in the house in 1979."
+He was kind of petrified. He said, "No, he's-you're kidding me, aren't you?" And I said, "No, I said I live alone. My father's name was Frederick, but he died here in the house in 1979."
 
 [00:32:52] Art Bell:  
 Oh my!
@@ -475,13 +475,13 @@ That's right. Hey, had a story for you. My father was a victim of a homicide bac
 Right.
 
 [00:45:43] Caller 4 (Letty):  
-And was the whole thing around that was just very bizarre. The the day the early evening of his death, he dropped me off at my grandmother's where I was planning on spending the night. And you know, it's my dad, and he's just dropping me off at grandma's. So I jump out of the car and run up the walkway, but something makes me stop and turn around and look at him. And we kind of just, you know, he was in the car, I was standing on the sidewalk, and everything kind of slowed down. And I knew that, you know, that was probably the last time I was going to see him. But you know, as a little kid, I just kind of walked away and didn't really think anything of it. As it turns out, I didn't stay at my grandmother's. At the last minute, I stayed at my aunt's house, and we'd gone to bed, and about eleven o'clock that night, I woke with a start, just not feeling well. You know, sick to my stomach and everything, and I was uncomfortable. Something was going on. So I get up and I'm walking through the house by myself when it's dark, and right as I walk past the phone, it rings. I pick up the phone, and someone says to me, " Your father's been shot."
+And was the whole thing around that was just very bizarre. The the day the early evening of his death, he dropped me off at my grandmother's where I was planning on spending the night. And you know, it's my dad, and he's just dropping me off at grandma's. So I jump out of the car and run up the walkway, but something makes me stop and turn around and look at him. And we kind of just, you know, he was in the car, I was standing on the sidewalk, and everything kind of slowed down. And I knew that, you know, that was probably the last time I was going to see him. But you know, as a little kid, I just kind of walked away and didn't really think anything of it. As it turns out, I didn't stay at my grandmother's. At the last minute, I stayed at my aunt's house, and we'd gone to bed, and about eleven o'clock that night, I woke with a start, just not feeling well. You know, sick to my stomach and everything, and I was uncomfortable. Something was going on. So I get up and I'm walking through the house by myself when it's dark, and right as I walk past the phone, it rings. I pick up the phone, and someone says to me, "Your father's been shot."
 
 [00:46:54] Art Bell:  
 Your father has been shot.
 
 [00:46:55] Caller 4 (Letty):  
-Exactly, and quick. That was it. I got very sick. You know, I vomited and everything. Ran to the bathroom and vomited. Woke my aunt up. You know, something's wrong. Something's wrong. She's like, " What?" I said, " You know, the phone just rang." She's like, " I didn't hear the phone ring." I said, " Yes, it did. The phone rang." And no, no, no. You know, you just had a bad dream. Go back to sleep. No, I can't go to sleep. So I went in, laid on the couch. She went to bed. It says his sister, my father's sister. She went to bed. I'm lying there on the couch, and I know something's wrong. So I get up and I call my uncle, my mother's brother, and I ask him to let my grandmother know that something's happened to my father. And he's the same way. He's like, no, just go. You know, you just had a bad dream. Go back to sleep. Go back to sleep.
+Exactly, and quick. That was it. I got very sick. You know, I vomited and everything. Ran to the bathroom and vomited. Woke my aunt up. You know, something's wrong. Something's wrong. She's like, "What?" I said, "You know, the phone just rang." She's like, "I didn't hear the phone ring." I said, "Yes, it did. The phone rang." And no, no, no. You know, you just had a bad dream. Go back to sleep. No, I can't go to sleep. So I went in, laid on the couch. She went to bed. It says his sister, my father's sister. She went to bed. I'm lying there on the couch, and I know something's wrong. So I get up and I call my uncle, my mother's brother, and I ask him to let my grandmother know that something's happened to my father. And he's the same way. He's like, no, just go. You know, you just had a bad dream. Go back to sleep. Go back to sleep.
 
 [00:47:41] Unknown Speaker 2:  
 Yeah.
@@ -633,7 +633,7 @@ And the snow was falling and slushy. And all of a sudden, there was this figure 
 It was a her.
 
 [00:54:06] Caller 5 (George):  
-It was a lady, and at first I noticed her, and I I told my girlfriend, saying, " You see what I see? This girl walking out here in midnight, and it's probably about thirty degrees out there." Right. And the closer we got, the more detail I can make out. And in fact, I was going to roll down my window and say, " Hey, listen, you need some help or anything."
+It was a lady, and at first I noticed her, and I I told my girlfriend, saying, "You see what I see? This girl walking out here in midnight, and it's probably about thirty degrees out there." Right. And the closer we got, the more detail I can make out. And in fact, I was going to roll down my window and say, "Hey, listen, you need some help or anything."
 
 [00:54:26] Art Bell:  
 Sure.
@@ -645,13 +645,13 @@ But we noticed that she was wearing very, very old-I guess 19th-century garb clo
 In the middle of a snowstorm. Yeah,
 
 [00:54:59] Caller 5 (George):  
-Exactly. And I was just about to roll down my window, and my girlfriend goes, " Don't even stop! Don't even look!" She's a ghost, and you know that freaks me out because I was just about ready to slow down. She goes, " Don't even look in the mirror; she has no face." So,
+Exactly. And I was just about to roll down my window, and my girlfriend goes, "Don't even stop! Don't even look!" She's a ghost, and you know that freaks me out because I was just about ready to slow down. She goes, "Don't even look in the mirror; she has no face." So,
 
 [00:55:15] Art Bell:  
 Oh my god,
 
 [00:55:17] Caller 5 (George):  
-You can imagine-you know-here we are, putzing along a little Volkswagen, and I just slowly moved over to the right and to avoid hitting her, and I just moved on. And when we got to the the gate, the ranger said, " Sorry, but the the path is closed tonight through the snow." You mean we got to go back? And and he says, " Well, there's there's a little motel about half mile."
+You can imagine-you know-here we are, putzing along a little Volkswagen, and I just slowly moved over to the right and to avoid hitting her, and I just moved on. And when we got to the the gate, the ranger said, "Sorry, but the the path is closed tonight through the snow." You mean we got to go back? And and he says, "Well, there's there's a little motel about half mile."
 
 [00:55:38] Art Bell:  
 So you're thinking you got to drive back by this ghost?
@@ -888,7 +888,7 @@ Yes. she talked to her grandmother. Her grandmother has been dead for five years
 Have you, have you seen the sixth sense yet?
 
 [01:03:10] Caller 7 (Ken):  
-Yes, and it's a lot of similarities with my daughter. The first time she told me about it, I was at work, and when I got home, my roommate told me, " Call your daughter; she's real upset."
+Yes, and it's a lot of similarities with my daughter. The first time she told me about it, I was at work, and when I got home, my roommate told me, "Call your daughter; she's real upset."
 
 [01:03:27] Art Bell:  
 How old is your daughter? Was your daughter at that time?
@@ -936,19 +936,19 @@ And so I called, and they said Kimberly's real upset. She won't tell us what's w
 Huh.
 
 [01:04:03] Caller 7 (Ken):  
-So I go over and I talk to her, and she says, " Daddy, grandma's here."
+So I go over and I talk to her, and she says, "Daddy, grandma's here."
 
 [01:04:10] Unknown Speaker 5:  
 Huh.
 
 [01:04:11] Caller 7 (Ken):  
-I said, " What do you mean, Kimmy?" Says, " Grandma's here. I see grandma in the house."
+I said, "What do you mean, Kimmy?" Says, "Grandma's here. I see grandma in the house."
 
 [01:04:16] Unknown Speaker 6:  
 Huh.
 
 [01:04:17] Caller 7 (Ken):  
-And we're sitting round table talking to her, and she says, " Grandma's behind mommy right now."
+And we're sitting round table talking to her, and she says, "Grandma's behind mommy right now."
 
 [01:04:24] Art Bell:  
 Really.
@@ -966,7 +966,7 @@ It's still going on.
 It's still going on.
 
 [01:04:49] Caller 7 (Ken):  
-Yes, is she's fifteen now, and every now and then she'll tell me, " Oh, I talked to grandma today." It's a
+Yes, is she's fifteen now, and every now and then she'll tell me, "Oh, I talked to grandma today." It's a
 
 [01:05:00] Art Bell:  
 Matter of factly.
@@ -1131,25 +1131,25 @@ It has,
 Yeah,
 
 [01:11:29] Caller 9:  
-Okay. And I tell you what, I thought maybe it was the alcohol because at the time I sure wasn't, how you say the, you know, the giant James Bond of women at the time. But her name really intrigued me, and she finally said at the time. Ironically, I was driving my mother's car; she was out of town, and she goes, " Well, I just need to ride home." And I thought, " Well, it sounds you know pretty close to my little town of Grapevine." So I said, " No problem."
+Okay. And I tell you what, I thought maybe it was the alcohol because at the time I sure wasn't, how you say the, you know, the giant James Bond of women at the time. But her name really intrigued me, and she finally said at the time. Ironically, I was driving my mother's car; she was out of town, and she goes, "Well, I just need to ride home." And I thought, "Well, it sounds you know pretty close to my little town of Grapevine." So I said, "No problem."
 
 [01:11:49] Art Bell:  
 How far was it?
 
 [01:11:50] Caller 9:  
-It was only should only been about a thirty minute drive, or an hour and a half into it. After we're listening to the Eagles' album " Long Way," you know, " Long Way Home," and I'm suddenly realizing that I'm starting to see signs for Oklahoma. Maybe there might be a slight problem there. And she's like, " Oh, well, you know, we're just talking and talking and talking." And next thing I suddenly realize that you know this is not okay. So she goes, " Well, let me actually." She goes, " I used to live up here, so we, you know, we wanted."
+It was only should only been about a thirty minute drive, or an hour and a half into it. After we're listening to the Eagles' album " Long Way," you know, "Long Way Home," and I'm suddenly realizing that I'm starting to see signs for Oklahoma. Maybe there might be a slight problem there. And she's like, "Oh, well, you know, we're just talking and talking and talking." And next thing I suddenly realize that you know this is not okay. So she goes, "Well, let me actually." She goes, "I used to live up here, so we, you know, we wanted."
 
 [01:12:13] Art Bell:  
 She said what?
 
 [01:12:14] Caller 9:  
-She said that she had used to live up in this little town called Denton, Denton, Texas. Yes. And she said that if we got to Denton, she could lead me back to Grapevine. So I thought, okay, Craig, I have no clue. I've been living in Texas for two years. I just moved from Alaska, so you can tell that you know from the little town of Anchorage to this was just an experience. Yep. And so anyway, we get to this Denton, Texas, and she's like, " Oh, yeah." She's told me about her family and how everything is going, and I'm starting to feel, you know, starting to feel comfortable about this now. She goes, " Okay, we need to go over this apartment complex." We pull over to this apartment complex and stop.
+She said that she had used to live up in this little town called Denton, Denton, Texas. Yes. And she said that if we got to Denton, she could lead me back to Grapevine. So I thought, okay, Craig, I have no clue. I've been living in Texas for two years. I just moved from Alaska, so you can tell that you know from the little town of Anchorage to this was just an experience. Yep. And so anyway, we get to this Denton, Texas, and she's like, "Oh, yeah." She's told me about her family and how everything is going, and I'm starting to feel, you know, starting to feel comfortable about this now. She goes, "Okay, we need to go over this apartment complex." We pull over to this apartment complex and stop.
 
 [01:12:43] Art Bell:  
 And everything okay?
 
 [01:12:44] Caller 9:  
-Everything's fine. She goes, " Well, let's get out." And I'm thinking, " Well, maybe we're going to somebody's house, make a phone call, or something like that." She leads me over this hill, and suddenly I realize I'm standing there looking at a graveyard.
+Everything's fine. She goes, "Well, let's get out." And I'm thinking, "Well, maybe we're going to somebody's house, make a phone call, or something like that." She leads me over this hill, and suddenly I realize I'm standing there looking at a graveyard.
 
 [01:12:53] Art Bell:  
 You're in a graveyard.
@@ -1187,7 +1187,7 @@ Oh, it's an amazing sobering effect. It's almost like when the Christmas lights 
 Yeah, that's right.
 
 [01:14:55] Caller 9:  
-And at that moment, I had my moment of clarity. So I'm looking up and I'm just trying to get my bearings, and I see the birds. Yeah, I'm thinking to myself, " This is beautiful. This is different." And in the back of me, suddenly, hear this voice, and she's going, and she's quoting Bible prophecy about the seven white birds that would complete the full circle. And as I'm watching this and listening to this, thinking to myself, " This is interesting." It is just, I mean, I'm talking the words and the birds and everything was going perfectly. And finally, as she completes the prophecy, I'm just sitting here, really numb. In about, I must have been about five seconds, but I don't know how long. I turn around, she's gone. I'm like, okay, you know, let's not play fun here. You know, you got me spooked out with the Bible prophecy thing. You know, where are you? I looked everywhere. All right, no sign of her. I terror. I mean, I literally not to say I did a hard target search, but I looked and called and screamed and everything. And literally, I stood on the hill, stood on the hill and, you know, where are you, Clarity? Where are you? I'm sure the cops were probably coming because I'm kind of like some drunk man screaming for Clarity.
+And at that moment, I had my moment of clarity. So I'm looking up and I'm just trying to get my bearings, and I see the birds. Yeah, I'm thinking to myself, "This is beautiful. This is different." And in the back of me, suddenly, hear this voice, and she's going, and she's quoting Bible prophecy about the seven white birds that would complete the full circle. And as I'm watching this and listening to this, thinking to myself, "This is interesting." It is just, I mean, I'm talking the words and the birds and everything was going perfectly. And finally, as she completes the prophecy, I'm just sitting here, really numb. In about, I must have been about five seconds, but I don't know how long. I turn around, she's gone. I'm like, okay, you know, let's not play fun here. You know, you got me spooked out with the Bible prophecy thing. You know, where are you? I looked everywhere. All right, no sign of her. I terror. I mean, I literally not to say I did a hard target search, but I looked and called and screamed and everything. And literally, I stood on the hill, stood on the hill and, you know, where are you, Clarity? Where are you? I'm sure the cops were probably coming because I'm kind of like some drunk man screaming for Clarity.
 
 [01:15:52] Unknown Speaker 9:  
 Oh god!
@@ -1223,7 +1223,7 @@ And I'm looking around, and I finally go up to the gas station of the Texaco on 
 Yep.
 
 [01:17:14] Caller 9:  
-He looks at me. Goes well. Actually, goes nobody really goes by that graveyard anymore since the girl died a couple years ago. I swear to God, he tells me the story about this girl, and everything he tells me is almost verbatim what this girl's telling me that she went through. And I'm thinking to myself, whoa, it's literally like I took her home again. And that's what gave me the biggest chill because as he was describing her and telling me, he was saying, " Oh yeah, this little town hadn't much, hadn't had many."
+He looks at me. Goes well. Actually, goes nobody really goes by that graveyard anymore since the girl died a couple years ago. I swear to God, he tells me the story about this girl, and everything he tells me is almost verbatim what this girl's telling me that she went through. And I'm thinking to myself, whoa, it's literally like I took her home again. And that's what gave me the biggest chill because as he was describing her and telling me, he was saying, "Oh yeah, this little town hadn't much, hadn't had many."
 
 [01:17:38] Art Bell:  
 No, I think I've got the picture, sir.
@@ -1342,7 +1342,7 @@ Lived through it, and right when I was thinking that was a Grim Reaper, I kept i
 Yes.
 
 [01:20:50] Caller 11:  
-My buddy says, " What was that?" And I thought Grim Reaper in my mind, and he said it out loud, and I looked at him with a straight face. I can't believe I had a straight face, Art. I said, " Yeah, it was."
+My buddy says, "What was that?" And I thought Grim Reaper in my mind, and he said it out loud, and I looked at him with a straight face. I can't believe I had a straight face, Art. I said, "Yeah, it was."
 
 [01:20:59] Art Bell:  
 Yeah. Well, you know what? It's time to pull over, stop the car, take the keys out, and take a taxi home.
@@ -1431,7 +1431,7 @@ Well, they they had already had some experience apparently with ghosts in the pa
 We're going to have to hold it right there, sir.
 
 [01:25:53] Caller 12:  
-And she and she said, " Mommy, he's hungry," and she identified it again and just pointed to the room.
+And she and she said, "Mommy, he's hungry," and she identified it again and just pointed to the room.
 
 [01:25:59] Art Bell:  
 Hungry.
@@ -1467,7 +1467,7 @@ And I know this girl didn't know a word of Portuguese. She's, you know. Anyway,
 Yes.
 
 [01:27:56] Caller 13:  
-As soon as he came through the door, this pattern that had repeated itself five or six times changed to a different pattern of another five, six, seven, eight letters, whatever it was, and kept doing that over and over again until he happened to just wander over during the course of his conversation towards the person who was writing down the letters as we called them out. What it had been writing before he came in the room was, " Can you read me in Portuguese?"
+As soon as he came through the door, this pattern that had repeated itself five or six times changed to a different pattern of another five, six, seven, eight letters, whatever it was, and kept doing that over and over again until he happened to just wander over during the course of his conversation towards the person who was writing down the letters as we called them out. What it had been writing before he came in the room was, "Can you read me in Portuguese?"
 
 [01:28:26] Art Bell:  
 Oh God, really?
@@ -1547,7 +1547,7 @@ I mean, it was extremely difficult to get this window up, and so we decided we w
 Yes.
 
 [01:31:11] Caller 14:  
-And so someone said, " Well, let's see if we can call up Lucifer."
+And so someone said, "Well, let's see if we can call up Lucifer."
 
 [01:31:18] Art Bell:  
 Oh, good choice.
@@ -1658,7 +1658,7 @@ I hear this music, kind of like organ, real kind of slow organ music, real soft.
 Yes.
 
 [01:35:27] Caller 15:  
-Somebody says, " Did you come to view the body?" I said, " No, I didn't."
+Somebody says, "Did you come to view the body?" I said, "No, I didn't."
 
 [01:35:36] Art Bell:  
 So you walked in. You walked into a mortuary.
@@ -1712,13 +1712,13 @@ Yeah.
 And so I said, you can't even. I just need numbers. He says, I never was very good with numbers. Okay, so I think okay, I'm not going to make fun of somebody if they aren't good with numbers. Maybe he's got dyslexia and he doesn't want to embarrass himself.
 
 [01:38:06] Caller 15:  
-Huh. So I said, okay. Could you just come to the door and and? I mean, he told me a bunch of stuff about his family, and he only talked for quite a while because it was cold out there, and I waited till I got warm. And I said, " Can you just like take me to the door? Because I can't remember where it is now. We've wandered around in here so long. Could you just tell me what you see across the street? Maybe I could figure out where I am."
+Huh. So I said, okay. Could you just come to the door and and? I mean, he told me a bunch of stuff about his family, and he only talked for quite a while because it was cold out there, and I waited till I got warm. And I said, "Can you just like take me to the door? Because I can't remember where it is now. We've wandered around in here so long. Could you just tell me what you see across the street? Maybe I could figure out where I am."
 
 [01:38:27] Art Bell:  
 Right. Sure.
 
 [01:38:28] Caller 15:  
-Oh, so he says, " Okay," and he he gives me he he walks by me. I can feel him walking up to me, and he says, " Oh, you have such a beautiful shepherd. I love shepherds." And I say, " Thank you." And she wags her tail. And he he comes up by me, and I said, " Can I take your arm?" And he says, " Most definitely." So I get his arm, and it's a it's a suit, but it doesn't have it has those cords on it. You know those braided cords.
+Oh, so he says, "Okay," and he he gives me he he walks by me. I can feel him walking up to me, and he says, "Oh, you have such a beautiful shepherd. I love shepherds." And I say, "Thank you." And she wags her tail. And he he comes up by me, and I said, "Can I take your arm?" And he says, "Most definitely." So I get his arm, and it's a it's a suit, but it doesn't have it has those cords on it. You know those braided cords.
 
 [01:38:52] Art Bell:  
 Yes.
@@ -1895,10 +1895,10 @@ Looked pretty similar.
 Oh, you see, you've already seen that.
 
 [01:44:19] Caller 16:  
-Mm-hmm. That's pretty amazing. But ever since then, I totally believed him because I asked him. I go, " What did it look like?"
+Mm-hmm. That's pretty amazing. But ever since then, I totally believed him because I asked him. I go, "What did it look like?"
 
 [01:44:26] Art Bell:  
-Hey, as they say, seeing, sir, is believing. We've got a break here at the top of the hour. I'm Art Bell, and this is Ghost to Ghost AM. And we're getting some real butts. Old saying goes, " Don't touch that dial."
+Hey, as they say, seeing, sir, is believing. We've got a break here at the top of the hour. I'm Art Bell, and this is Ghost to Ghost AM. And we're getting some real butts. Old saying goes, "Don't touch that dial."
 
 [01:44:48] Unknown Speaker 18:  
 So you're thinking
@@ -1931,7 +1931,7 @@ Oh God, that's impossible. I mean, that's just impossible.
 Read it again.
 
 [01:45:56] Caller 17:  
-Okay. Antichrist on the road to or from your home. Boom, boom. Then it says, " Dig deep holes to hide your spirit."
+Okay. Antichrist on the road to or from your home. Boom, boom. Then it says, "Dig deep holes to hide your spirit."
 
 [01:46:09] Art Bell:  
 Give me another one.
@@ -2054,7 +2054,7 @@ Sure.
 And over time, his mom always worried about leaving him there, and he told her, even at a very young age, not to worry because there was always a lady that came and sang to him and rubbed his forehead when he went to sleep at night when his mother wasn't there.
 
 [01:50:59] Caller 18 (Valerie):  
-And as he got older, he would tell his mother that it was his guardian angel. A couple of years ago, they were doing a class project. One of his older brothers was doing a class project, looking through family photos for a family tree. And in the box of photos, Brian picked out this picture and asked his mother how he got the picture of this woman. And she asked him why, and he said, " Well, because this is the lady who sits with me in the hospital." And she she looked at the picture, and it was Brian's great grandmother who had passed away before he was even born.
+And as he got older, he would tell his mother that it was his guardian angel. A couple of years ago, they were doing a class project. One of his older brothers was doing a class project, looking through family photos for a family tree. And in the box of photos, Brian picked out this picture and asked his mother how he got the picture of this woman. And she asked him why, and he said, "Well, because this is the lady who sits with me in the hospital." And she she looked at the picture, and it was Brian's great grandmother who had passed away before he was even born.
 
 [01:51:35] Art Bell:  
 Yikes!
@@ -2261,13 +2261,13 @@ So I move into this house, and I kept getting the feeling of a presence there, a
 Right.
 
 [01:59:50] Caller 20:  
-And I was freaking out. And I said, " Okay, get a hold of yourself." And I had gone into certain studies to deal with this sensitivity that I had, and I said confront it because that which you can't confront can own you.
+And I was freaking out. And I said, "Okay, get a hold of yourself." And I had gone into certain studies to deal with this sensitivity that I had, and I said confront it because that which you can't confront can own you.
 
 [02:00:10] Art Bell:  
 And so
 
 [02:00:11] Caller 20:  
-I did, and I said, " Who are you, and what are you doing here?"
+I did, and I said, "Who are you, and what are you doing here?"
 
 [02:00:16] Art Bell:  
 And
@@ -2291,7 +2291,7 @@ I don't
 Want to oh
 
 [02:00:33] Caller 20:  
-Get into all that. But what happened? What confirmed it was there was a neighbor down the street, and I said, " Do you? Did anyone ever live in this neighborhood?" I had to be careful. I couldn't say, " Look, I communicated with a ghost." They'd lock me up, and so I said, " Was there ever anyone in this neighborhood?" And I described this person, and she said, " Oh yes, that person lived in this house," and told me exactly what that person told me happened to them.
+Get into all that. But what happened? What confirmed it was there was a neighbor down the street, and I said, "Do you? Did anyone ever live in this neighborhood?" I had to be careful. I couldn't say, "Look, I communicated with a ghost." They'd lock me up, and so I said, "Was there ever anyone in this neighborhood?" And I described this person, and she said, "Oh yes, that person lived in this house," and told me exactly what that person told me happened to them.
 
 [02:01:04] Art Bell:  
 All right. Well, see, okay, for you, for that lady, sure, not scared. That wouldn't work for me. If it was confirmed for me that I was communicating in whatever manner with somebody who had passed away, I would not take it lightly. Listen, there's something that I've got to get on the air here before we're done. At the beginning of the program, I told you that we would take or accept ghost photographs from many of you in the audience. Which, by the way, we are. If you have a really good ghost photograph, send it to `webmaster@artbell.com`, and we have been receiving them during the course of the program. However, Keith has been really, really busy, so we are, and of course, the website has been swamped. So he has not had an opportunity to get them up until now. However, as I speak to you, the photographs sent in by many of you out there are going to begin appearing on the website, and I'm sure by later today, there will be a whole parcel of them up there for you to judge. However, again, I say to you, if you want to see one of the freakiest things you've ever seen, you've got to get to my website and see the photograph of the the Democrats' debate. Gore and Bradley, clearly between the two of them, and you can ascribe it to stars and stripes and shadows and lights and whatever all else you want to ascribe it to. It's not the the image of somebody's Photoshop. It may simply be an accident of all of the above. but I'll be damned if there is not a really, really evil-looking face between the two of them. You may consider it a Rorschach test, if you wish. You may consider it a sign, if you wish. You may consider it whatever you want. You, you, however, cannot look at that and say it is nothing, for it is something. One of the more interesting things to happen in years, a very contemporary thing, which I thought went along very well with this morning's program, which has been an absolute classic. terms of ghost programs. Definitely been one of the best. Listen, we are woefully out of time. East of the Rockies, you're on the air. We've got just about no time left. Are you there?
@@ -2321,7 +2321,7 @@ Yeah.
 Unless you can tell it in ten seconds.
 
 [02:04:10] Caller 21:  
-Back in seventy one, another kid and I were on a Ouija board, and it spelled out D E V I L twice. This kid said, " Oh man, his his spirit guide is just going nuts." And old Indian, he closed up the board and just just walked out.
+Back in seventy one, another kid and I were on a Ouija board, and it spelled out D E V I L twice. This kid said, "Oh man, his his spirit guide is just going nuts." And old Indian, he closed up the board and just just walked out.
 
 [02:04:24] Art Bell:  
 Tell them all good night, sir.

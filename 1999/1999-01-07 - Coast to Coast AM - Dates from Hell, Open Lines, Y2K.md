@@ -130,7 +130,7 @@ I'm not going to go.
 All right, angry fan.
 
 [00:22:21] Caller 2 (Bob):  
-Across the aisle from us, the whole season was two other season ticket holders, two women, two lesbians, and one day I couldn't show up to the game. One night, my friend brought a girlfriend, and in those two seats, they had given their tickets to two friends. And he told me we were looking for wives, and he told me that there were two gorgeous women in those seats. And so I said, " Well, did you set us up a double date?" He said, " No, I couldn't. I was with a date." So the next game, the two lesbians were back, and I told him I was going to set us up a date, and he didn't believe me. So I went over and talked to them.
+Across the aisle from us, the whole season was two other season ticket holders, two women, two lesbians, and one day I couldn't show up to the game. One night, my friend brought a girlfriend, and in those two seats, they had given their tickets to two friends. And he told me we were looking for wives, and he told me that there were two gorgeous women in those seats. And so I said, "Well, did you set us up a double date?" He said, "No, I couldn't. I was with a date." So the next game, the two lesbians were back, and I told him I was going to set us up a date, and he didn't believe me. So I went over and talked to them.
 
 [00:23:01] Art Bell:  
 Yeah,
@@ -271,7 +271,7 @@ I see. So it would be a manned affair.
 Yeah.
 
 [00:27:43] Art Bell:  
-Actually, that's kind of an intriguing idea. Thank you. At first blush, it sounds crazy, but why, really? Think about what the man said. He said, " You get a spacecraft out there, far enough, just the right distance between the Earth and the Sun, some number of moon lengths from the Earth, and you literally, at that point, filter all light that would be moving toward the Earth in the way you desired, and that that really actually might work." What do I know? I'm just a talk show host, but it might work. It's just one of those things that I don't think I would trust. Really don't think I would trust it. Could that be done? Is there any physicist in the audience who could tell me if that would actually be possible? It does seem like it would be possible. On the date from hell line, you're on the air.
+Actually, that's kind of an intriguing idea. Thank you. At first blush, it sounds crazy, but why, really? Think about what the man said. He said, "You get a spacecraft out there, far enough, just the right distance between the Earth and the Sun, some number of moon lengths from the Earth, and you literally, at that point, filter all light that would be moving toward the Earth in the way you desired, and that that really actually might work." What do I know? I'm just a talk show host, but it might work. It's just one of those things that I don't think I would trust. Really don't think I would trust it. Could that be done? Is there any physicist in the audience who could tell me if that would actually be possible? It does seem like it would be possible. On the date from hell line, you're on the air.
 
 [00:28:44] Caller 4:  
 Hello, is this Art Bell?
@@ -1591,7 +1591,7 @@ You mean where I have my? It's still there, by the way. I'm giving the press eve
 Well, I'm sure you're going to continue to be monitored, Mr. Bell. Thank you very much.
 
 [01:16:31] Art Bell:  
-You're welcome. Have a good morning. So who cares? You know, I mean, that's the bottom line of that. Who cares? Cult awareness groups say, " I know what I've got. I know what's coming this year. I know already. I know." And so I've decided I'm going to help the press in every way I can. They want to paint me this way. Let them paint me this way. Use that photograph with your stories. It'll really impress your readers. It's very catchy, you know, very catchy. The only effect that I was unable to get in the photograph, I might try another. I couldn't get my eyes wide enough. You know, any good real cult leader has to have wide, psychotically wide open eyes. East of the Rockies, you're on the air. Hello.
+You're welcome. Have a good morning. So who cares? You know, I mean, that's the bottom line of that. Who cares? Cult awareness groups say, "I know what I've got. I know what's coming this year. I know already. I know." And so I've decided I'm going to help the press in every way I can. They want to paint me this way. Let them paint me this way. Use that photograph with your stories. It'll really impress your readers. It's very catchy, you know, very catchy. The only effect that I was unable to get in the photograph, I might try another. I couldn't get my eyes wide enough. You know, any good real cult leader has to have wide, psychotically wide open eyes. East of the Rockies, you're on the air. Hello.
 
 [01:17:21] Caller 20:  
 Oh, hello. Is this Art?
@@ -1777,19 +1777,19 @@ And a policeman pulled up behind the pickup.
 Of course.
 
 [01:26:32] Caller 21:  
-And I thinking, you know, thinking quick, said, " Well, let's tell him we're fighting and that's the reason we pulled over." And so I pretend I'm crying, and the policeman walks up to the window and, you know, " Have you been drinking?" And
+And I thinking, you know, thinking quick, said, "Well, let's tell him we're fighting and that's the reason we pulled over." And so I pretend I'm crying, and the policeman walks up to the window and, you know, "Have you been drinking?" And
 
 [01:26:45] Art Bell:  
 You mean you guys cooked this story up just while you saw patrol car come?
 
 [01:26:48] Caller 21:  
-Yes, yes. And I told, you know, I act like I'm crying and just take me home. I can't take this anymore. And my boyfriend is, you know, no, we haven't been drinking. And he says, " Well, what are these beer cans doing here on the side of the pickup?" And my boyfriend says, " Well, they were here when we pulled up." And he says, " Well, I smell beer on your breath? Step out of the pickup."
+Yes, yes. And I told, you know, I act like I'm crying and just take me home. I can't take this anymore. And my boyfriend is, you know, no, we haven't been drinking. And he says, "Well, what are these beer cans doing here on the side of the pickup?" And my boyfriend says, "Well, they were here when we pulled up." And he says, "Well, I smell beer on your breath? Step out of the pickup."
 
 [01:27:10] Art Bell:  
 Of course.
 
 [01:27:12] Caller 21:  
-So he has to step out of the pickup in his underwear and get his shorts off the tailgate of the pickup. And so then, of course, our story looks that much more unbelievable. We're fighting with his pants off, so. He was a nice enough policeman. Just says he took one look at me and, " How old is she?" And dumped the beer out and take her home.
+So he has to step out of the pickup in his underwear and get his shorts off the tailgate of the pickup. And so then, of course, our story looks that much more unbelievable. We're fighting with his pants off, so. He was a nice enough policeman. Just says he took one look at me and, "How old is she?" And dumped the beer out and take her home.
 
 [01:27:36] Art Bell:  
 So. And that was it.
@@ -1903,7 +1903,7 @@ And we get out and. We stand in line, and finally the maître d' comes and takes
 Yeah, like where'd you find this one?
 
 [01:32:17] Caller 23 (Phyllis):  
-Right. So I'm standing there with my hands on my hips and thinking, " Are you crazy?"
+Right. So I'm standing there with my hands on my hips and thinking, "Are you crazy?"
 
 [01:32:25] Art Bell:  
 Well, that was.
@@ -2089,7 +2089,7 @@ Yeah, Kathy in Roswell.
 Okay, Kathy.
 
 [01:37:45] Caller 25 (Kathy):  
-Yeah, okay. I had a friend that was a scout leader with me, and she was divorced for many years. And she called me one day and said, " I'm really worried about my ex-husband. He seems to be depressed. He has never remarried, and I wonder if you'd go out with him because he just needs somebody to talk to."
+Yeah, okay. I had a friend that was a scout leader with me, and she was divorced for many years. And she called me one day and said, "I'm really worried about my ex-husband. He seems to be depressed. He has never remarried, and I wonder if you'd go out with him because he just needs somebody to talk to."
 
 [01:38:04] Art Bell:  
 She was trying to fix you up with her ex-husband because he was depressed.
@@ -2101,19 +2101,19 @@ Yeah, she said he needs somebody to talk to, and you've helped a lot of people.
 But I mean, that doesn't that sort of start the alarm bells ringing right away? Depressed ex-husband.
 
 [01:38:22] Caller 25 (Kathy):  
-Well, I didn't think too much about it because when I had a lot of friends that knew divorced people, and they would call me and say, " So and so just got divorced. Would you go out with them? Because they're just kind of, you know, out of the loop, and they need somebody." So I would. I felt like you know, a halfway house for like divorced people.
+Well, I didn't think too much about it because when I had a lot of friends that knew divorced people, and they would call me and say, "So and so just got divorced. Would you go out with them? Because they're just kind of, you know, out of the loop, and they need somebody." So I would. I felt like you know, a halfway house for like divorced people.
 
 [01:38:43] Art Bell:  
 I see.
 
 [01:38:45] Caller 25 (Kathy):  
-Yes. So anyway, I said, " Well, sure. I'll talk to him. We'll go out." So he calls, and we set up a dinner date. We he picks me up, and we drive all the way across town.
+Yes. So anyway, I said, "Well, sure. I'll talk to him. We'll go out." So he calls, and we set up a dinner date. We he picks me up, and we drive all the way across town.
 
 [01:38:58] Art Bell:  
 Right.
 
 [01:38:58] Caller 25 (Kathy):  
-And he's like, " There's a restaurant out here I want to take you to." Well, he said, no, no, it's on the other side of town. So we go, we drive all the way. Atlanta's a big city.
+And he's like, "There's a restaurant out here I want to take you to." Well, he said, no, no, it's on the other side of town. So we go, we drive all the way. Atlanta's a big city.
 
 [01:39:06] Art Bell:  
 Yes, it is.
@@ -2125,7 +2125,7 @@ Okay, because we're in the suburb of Atlanta. So we drive. Then he goes back the
 Hello, are we getting close?
 
 [01:39:26] Caller 25 (Kathy):  
-And so finally we get to this place, and they had things squid and octopus and weird things. And I didn't want to eat it, so he cuts it up in little tiny bits, and he starts forcing me to eat it with his fork, like almost pushing it into my mouth. And I'm like, " No, really, I don't care for it." And he's like, " Eat it." And this is a huge guy, like six, seven, huge. I mean,
+And so finally we get to this place, and they had things squid and octopus and weird things. And I didn't want to eat it, so he cuts it up in little tiny bits, and he starts forcing me to eat it with his fork, like almost pushing it into my mouth. And I'm like, "No, really, I don't care for it." And he's like, "Eat it." And this is a huge guy, like six, seven, huge. I mean,
 
 [01:39:53] Art Bell:  
 He forced you to eat.
@@ -2164,7 +2164,7 @@ Hi.
 Yeah, hi. So here you are, headed out to the woods.
 
 [01:43:37] Caller 25 (Kathy):  
-Yeah, and we go way back in the woods, and there's this big house back there. And he said, " Come on, I got a chessboard." And I said, " Well, I got to call the kids, so I think okay, I'll go in, I'll call home." And anyway, we get in there. There's no chessboard. He, I'm like, " Who lives here?" And he said, " These people travel; they're gone all the time. They let me live in the basement."
+Yeah, and we go way back in the woods, and there's this big house back there. And he said, "Come on, I got a chessboard." And I said, "Well, I got to call the kids, so I think okay, I'll go in, I'll call home." And anyway, we get in there. There's no chessboard. He, I'm like, "Who lives here?" And he said, "These people travel; they're gone all the time. They let me live in the basement."
 
 [01:44:01] Art Bell:  
 Oh, how sick! Oh man, this is Freddy Krueger.
@@ -2176,7 +2176,7 @@ Okay.
 Yeah.
 
 [01:44:08] Caller 25 (Kathy):  
-And like everything's locked up, so you can't go upstairs. And he says, " You can't call. You can't call." And he pulls like a kitchen chair into the middle of the room, and he says, " Sit down." And in the meantime, he gets a bottle of vodka.
+And like everything's locked up, so you can't go upstairs. And he says, "You can't call. You can't call." And he pulls like a kitchen chair into the middle of the room, and he says, "Sit down." And in the meantime, he gets a bottle of vodka.
 
 [01:44:24] Art Bell:  
 Oh man! Oh man!
@@ -2194,7 +2194,7 @@ You shouldn't break eye contact with him. So I'm trying to think of all this stu
 Oh, man!
 
 [01:44:51] Caller 25 (Kathy):  
-And he's behind me. He's got huge hands. He puts these-like I said-he's huge, like six, seven, and big and built and buff. And he puts his hands around my neck and he says, " Do you want to die?" And so I just stay calm because I know I shouldn't show fear or intimidation to this person because they're on a control a power trip. So I'm like, " Not tonight." And I said, " Really? I've got to get home. They're going to be wondering." And he said, " I can make it stop. I can make the pain go away. Do you want to die?"
+And he's behind me. He's got huge hands. He puts these-like I said-he's huge, like six, seven, and big and built and buff. And he puts his hands around my neck and he says, "Do you want to die?" And so I just stay calm because I know I shouldn't show fear or intimidation to this person because they're on a control a power trip. So I'm like, "Not tonight." And I said, "Really? I've got to get home. They're going to be wondering." And he said, "I can make it stop. I can make the pain go away. Do you want to die?"
 
 [01:45:24] Art Bell:  
 Oh man!
@@ -2212,7 +2212,7 @@ All night.
 My God, woman, you've been kidnapped.
 
 [01:45:33] Caller 25 (Kathy):  
-Yeah. So hours go by and he won't let me out of the chair. And I see a picture of his daughter. His daughter was in my scout troop. And I take her picture and I hold her picture so he has eye contact with the picture, and I keep talking about his daughter because that seems to be his one link with reality, maybe his only link. So I said, " I need to go to the bathroom." So I go in the bathroom, and he stands in the doorway, and he said, " Don't shut the door." And he stands there. Then I come back. He says, " Sit in the chair." So I sit in the chair. It starts all over again. I mean, hours, and he keeps drinking, and he gets another bottle, and he's drinking, and then he lays down on the bed, and he says, " Stay there." So I think finally he's gone to sleep. He's sleeping, and I'll sneak out. And every time I move, he's like, " Boom!" Awake, and he says, " Sit in the chair." Oh well, what am I? You know, I mean, I have. There's nothing I can do. So this goes on. I sit in this.
+Yeah. So hours go by and he won't let me out of the chair. And I see a picture of his daughter. His daughter was in my scout troop. And I take her picture and I hold her picture so he has eye contact with the picture, and I keep talking about his daughter because that seems to be his one link with reality, maybe his only link. So I said, "I need to go to the bathroom." So I go in the bathroom, and he stands in the doorway, and he said, "Don't shut the door." And he stands there. Then I come back. He says, "Sit in the chair." So I sit in the chair. It starts all over again. I mean, hours, and he keeps drinking, and he gets another bottle, and he's drinking, and then he lays down on the bed, and he says, "Stay there." So I think finally he's gone to sleep. He's sleeping, and I'll sneak out. And every time I move, he's like, "Boom!" Awake, and he says, "Sit in the chair." Oh well, what am I? You know, I mean, I have. There's nothing I can do. So this goes on. I sit in this.
 
 [01:46:31] Art Bell:  
 How old were you?
@@ -2224,19 +2224,19 @@ I was about thirty-eight.
 Thirty-eight. All right.
 
 [01:46:38] Caller 25 (Kathy):  
-And so I sit in the chair all night, and in the morning, he never-he appears to be asleep, but obviously he's never asleep because if I move, he's right on top of it, and he says, " Don't get up, don't move."
+And so I sit in the chair all night, and in the morning, he never-he appears to be asleep, but obviously he's never asleep because if I move, he's right on top of it, and he says, "Don't get up, don't move."
 
 [01:46:52] Art Bell:  
 Yeah.
 
 [01:46:52] Caller 25 (Kathy):  
-And so he says, " You can lay down next to me or sit in the chair."
+And so he says, "You can lay down next to me or sit in the chair."
 
 [01:46:56] Art Bell:  
 So you stay in the chair.
 
 [01:46:58] Caller 25 (Kathy):  
-And so I said, " Can I go to the bathroom again?" He's like, " I'll go with you." You know. Very bizarre. So in the morning, about ten o'clock, he gets up and he's got a station wagon, and he starts throwing all this camping gear in it, and I said, " they're really going to be worried. I mean, they're scared. I haven't come home all night. I have got to get home. I've got to call." And I was extremely calm with him. And so he said, no, we're going fishing. We're going up in the mountains. And I said, no, I don't think so. And I talked to him for a while. And I finally did get home around noon the next day. And I said, they're going to have the police out.
+And so I said, "Can I go to the bathroom again?" He's like, "I'll go with you." You know. Very bizarre. So in the morning, about ten o'clock, he gets up and he's got a station wagon, and he starts throwing all this camping gear in it, and I said, " they're really going to be worried. I mean, they're scared. I haven't come home all night. I have got to get home. I've got to call." And I was extremely calm with him. And so he said, no, we're going fishing. We're going up in the mountains. And I said, no, I don't think so. And I talked to him for a while. And I finally did get home around noon the next day. And I said, they're going to have the police out.
 
 [01:47:40] Art Bell:  
 Yeah.
@@ -2302,7 +2302,7 @@ And they sent him back. This is the mentality.
 They sent him back?
 
 [01:49:31] Caller 25 (Kathy):  
-They sent him back because he was a minor. That's how long ago he was older. And I ran into him in this club, and that I was with his ex-wife, and she had remarried. And she said, " Oh, when they see each other, there's going to be a fight." And these are two big guys. One looks like a linebacker.
+They sent him back because he was a minor. That's how long ago he was older. And I ran into him in this club, and that I was with his ex-wife, and she had remarried. And she said, "Oh, when they see each other, there's going to be a fight." And these are two big guys. One looks like a linebacker.
 
 [01:49:48] Art Bell:  
 Now excuse me one second. What were you doing with this guy's ex-wife? You shouldn't have had another thing to do with her ever.
@@ -2488,7 +2488,7 @@ Don't touch that door. Whatever you do, don't go to that door.
 Yeah, that's right. They go right there.
 
 [01:56:21] Caller 27 (Kathy):  
-Better believe it. Well, I was an idiot too because I had a, I had I was it was 1971 and I had three, three dates from hell in one month. But I'll get to the one that's easy to tell. A girlfriend set me up. She says, " Look, I don't want to go to this house at this party. I want you to be double date with me." Well, I don't even know who the hell I'm dating here, you know?
+Better believe it. Well, I was an idiot too because I had a, I had I was it was 1971 and I had three, three dates from hell in one month. But I'll get to the one that's easy to tell. A girlfriend set me up. She says, "Look, I don't want to go to this house at this party. I want you to be double date with me." Well, I don't even know who the hell I'm dating here, you know?
 
 [01:56:47] Art Bell:  
 Sure.
@@ -2530,19 +2530,19 @@ I have nothing in common with this guy.
 Yeah, right.
 
 [01:57:37] Caller 27 (Kathy):  
-I don't even like the same kind of music, and I'm I guess I was being a little nasty towards him. I said I gotta. I told my girlfriend I think I have to get ready to go. I'm only there an hour, and I getting all ready to go. And he splits. He goes, which we think is into the bathroom. And she says, " Well, why don't you just say goodbye to so and so?" I, you know, I says, " Well, I'll wait till he gets out of the bathroom." He comes out of the bathroom wearing a robe, a big chenille robe, you know. And then he sits down in this big chair, and he starts. He says, " Well, I just want to tell everybody something that's been on my mind." And then he stands up, now, Art. He stands up and drops the robe, and he's bare. You know what?
+I don't even like the same kind of music, and I'm I guess I was being a little nasty towards him. I said I gotta. I told my girlfriend I think I have to get ready to go. I'm only there an hour, and I getting all ready to go. And he splits. He goes, which we think is into the bathroom. And she says, "Well, why don't you just say goodbye to so and so?" I, you know, I says, "Well, I'll wait till he gets out of the bathroom." He comes out of the bathroom wearing a robe, a big chenille robe, you know. And then he sits down in this big chair, and he starts. He says, "Well, I just want to tell everybody something that's been on my mind." And then he stands up, now, Art. He stands up and drops the robe, and he's bare. You know what?
 
 [01:58:25] Art Bell:  
 Yeah, totally.
 
 [01:58:26] Caller 27 (Kathy):  
-And around his waist, he has a six shooter, and then he grabs a hold of the six shooter, and he shoots two into the ceiling, and he says, " I'm in the mood to make some love." I'm not kidding. He gets up, he starts, and he goes, " And it's you, Kathy. It's you I want." And he starts aiming the gun, and he's drunk as hell, and he starts aiming the gun. Bang! And he misses me. Bang!
+And around his waist, he has a six shooter, and then he grabs a hold of the six shooter, and he shoots two into the ceiling, and he says, "I'm in the mood to make some love." I'm not kidding. He gets up, he starts, and he goes, "And it's you, Kathy. It's you I want." And he starts aiming the gun, and he's drunk as hell, and he starts aiming the gun. Bang! And he misses me. Bang!
 
 [01:58:56] Art Bell:  
 He shoots at you?
 
 [01:58:58] Caller 27 (Kathy):  
-Art, he was blowing this thing. He forget about it. I took off. I ran out the back door, and Art, I must have run four to six blocks. I never looked back. The next, I got across the street, across the highway. I heard shots. The next day, I asked my girlfriend, " Did everybody get out of there?" And she says, " Yeah, we finally. Some of the guys finally got him, and they tripped him after he ran around the grounds for like three or four times. And they hit him over the head with a bottle."
+Art, he was blowing this thing. He forget about it. I took off. I ran out the back door, and Art, I must have run four to six blocks. I never looked back. The next, I got across the street, across the highway. I heard shots. The next day, I asked my girlfriend, "Did everybody get out of there?" And she says, "Yeah, we finally. Some of the guys finally got him, and they tripped him after he ran around the grounds for like three or four times. And they hit him over the head with a bottle."
 
 [01:59:35] Art Bell:  
 You know what? This really isn't funny. Unbelievable.
@@ -2605,7 +2605,7 @@ Kathy, thank you.
 Thank you, Art.
 
 [02:00:38] Art Bell:  
-That's a close contest with the last call I had. My gosh. Walks out with a bathrobe and rips the robe and says, " I'm in the mood for love," and starts shooting. Really, all this makes you just feel like going down and asking somebody for a date, doesn't it? The world is full of Freddy Kruegers now, or something. East of the Rockies, you're on the air. Hello.
+That's a close contest with the last call I had. My gosh. Walks out with a bathrobe and rips the robe and says, "I'm in the mood for love," and starts shooting. Really, all this makes you just feel like going down and asking somebody for a date, doesn't it? The world is full of Freddy Kruegers now, or something. East of the Rockies, you're on the air. Hello.
 
 [02:01:12] Caller 28 (Ray):  
 Hello.
@@ -2632,7 +2632,7 @@ And I have what I would call a pre-date from hell.
 A predate tale. Really?
 
 [02:01:24] Caller 28 (Ray):  
-Well, it's an incident that happened to me in Manhattan. I was working for a large real estate firm, and I went over one day to cash my check at the bank, and forgotten that I was smoking a cigarette, so when I got into the bank and it was a nicely polished floor, marble floor, I was looking for an ashtray and I couldn't find one, and so I just cut the cigarette. And the lady in front of me in the line had a mink coat on, long beautiful hair, very attractive, and she turned to me and said, " Would you mind putting out that cigarette?" I said, " No," but I just can't find a place right now to put it out. So the line progressed. She went ahead and did her business, and then I went up to the teller and I did mine. And out of the corner of my eye, I saw her standing there,
+Well, it's an incident that happened to me in Manhattan. I was working for a large real estate firm, and I went over one day to cash my check at the bank, and forgotten that I was smoking a cigarette, so when I got into the bank and it was a nicely polished floor, marble floor, I was looking for an ashtray and I couldn't find one, and so I just cut the cigarette. And the lady in front of me in the line had a mink coat on, long beautiful hair, very attractive, and she turned to me and said, "Would you mind putting out that cigarette?" I said, "No," but I just can't find a place right now to put it out. So the line progressed. She went ahead and did her business, and then I went up to the teller and I did mine. And out of the corner of my eye, I saw her standing there,
 
 [02:02:06] Art Bell:  
 Yeah,
@@ -2677,7 +2677,7 @@ Stay right there.
 You know, I really have got to tell you, when you do open lines and you don't screen calls. This is what usually happens. It's just beyond belief that I would get two calls of the nature that I got in the last hour. I mean, think about it a little bit. What are the odds? Words to this are great. Really just about describes every woman on the face of the earth. We'll be right back. Anyway, we were in the middle of a story here.
 
 [02:06:40] Caller 28 (Ray):  
-Yeah. So anyway, at this point, she's screaming now, and I'm saying to myself, " Here we are in this bank, and before we know it, the police are going to come."
+Yeah. So anyway, at this point, she's screaming now, and I'm saying to myself, "Here we are in this bank, and before we know it, the police are going to come."
 
 [02:06:52] Art Bell:  
 Sure,
@@ -2746,7 +2746,7 @@ Oh god! Horrid little story, but I appreciate it. Thank you.
 Yeah, I'll take care.
 
 [02:09:47] Art Bell:  
-What does that remind me of? I saw a movie. Remember the movie where? What was the name of that movie? She was. She finally ended up clubbing the guy's legs so he couldn't leave. Here's another one. This is from Michael in San Diego, and I won't identify Michael more than because listen to what he says here. I'm going to read it except for one word that I've got to modify. All right. Boy, Art, do I have a date from hell story for you, and it's all your fault. It's recent too. Six months ago, I go out on a date with this 33-year-old woman who's a playwright, we go to bed on the first date. All seems sensual and good. I have a hard time sleeping. She seems to be sound asleep. I get up, turn her radio on. It's about one o'clock in the morning, and turn to KOGO 600. Richard Hoagland was on. I don't remember what he was saying. Not 15 minutes later, she wakes up, goes to the bathroom, and returns with evil on her face. Says, " Why are you listening to Art Bell?" I say, " I like his show." She says, " My ex-husband was an Art Bell freak." She said, " He'd never come to bed or pay attention to me or make love to me until Art Bell was over at 4:00 a.m." She cried, " I effing hate Art Bell." Then she kicked me out. Wouldn't return any calls. Jeez, Art Richard, thanks. One hundred percent true, Mike. I don't know what to say about that one. This you know, when I asked for date from hell stories, I imagined humor, but I'm getting real date from hell stories. You just, you never know. You just never know. Wild card line, you're on the air.
+What does that remind me of? I saw a movie. Remember the movie where? What was the name of that movie? She was. She finally ended up clubbing the guy's legs so he couldn't leave. Here's another one. This is from Michael in San Diego, and I won't identify Michael more than because listen to what he says here. I'm going to read it except for one word that I've got to modify. All right. Boy, Art, do I have a date from hell story for you, and it's all your fault. It's recent too. Six months ago, I go out on a date with this 33-year-old woman who's a playwright, we go to bed on the first date. All seems sensual and good. I have a hard time sleeping. She seems to be sound asleep. I get up, turn her radio on. It's about one o'clock in the morning, and turn to KOGO 600. Richard Hoagland was on. I don't remember what he was saying. Not 15 minutes later, she wakes up, goes to the bathroom, and returns with evil on her face. Says, "Why are you listening to Art Bell?" I say, "I like his show." She says, "My ex-husband was an Art Bell freak." She said, "He'd never come to bed or pay attention to me or make love to me until Art Bell was over at 4:00 a.m." She cried, "I effing hate Art Bell." Then she kicked me out. Wouldn't return any calls. Jeez, Art Richard, thanks. One hundred percent true, Mike. I don't know what to say about that one. This you know, when I asked for date from hell stories, I imagined humor, but I'm getting real date from hell stories. You just, you never know. You just never know. Wild card line, you're on the air.
 
 [02:12:10] Caller 29 (Mike):  
 Hi, Art.
@@ -2863,16 +2863,16 @@ And we're trying to just flag someone down to give us a jump. Finally,
 Yeah, people are really going to stop with blood all over the place.
 
 [02:15:50] Caller 30 (Mike):  
-Yeah, like you know, my friend said, " Hey, Mike, maybe you should just pretend that you were just mugged. Maybe we would, you know, get some help." But finally, these girls and these cute girls in a Jeep came by,
+Yeah, like you know, my friend said, "Hey, Mike, maybe you should just pretend that you were just mugged. Maybe we would, you know, get some help." But finally, these girls and these cute girls in a Jeep came by,
 
 [02:16:03] Art Bell:  
 Yeah,
 
 [02:16:04] Caller 30 (Mike):  
-And they saw us, and you know, we waved at them, and then they just kind of looked at us funny and kept driving. And they apparently went around the block, and they finally stopped and gave us a jump. And they said, " Oh, you know, we weren't going to stop, but we figured, hey, you know, everyone needs some karma in the bank." So you know, good karma for these wonderful girls who gave us a jump. So finally the evening ended, but it felt as if it was never going to.
+And they saw us, and you know, we waved at them, and then they just kind of looked at us funny and kept driving. And they apparently went around the block, and they finally stopped and gave us a jump. And they said, "Oh, you know, we weren't going to stop, but we figured, hey, you know, everyone needs some karma in the bank." So you know, good karma for these wonderful girls who gave us a jump. So finally the evening ended, but it felt as if it was never going to.
 
 [02:16:38] Art Bell:  
-I hear you. Well, that's a moderately intriguing story. At least the girls got some karma. Don't know what you got. Interesting fax. Ah, Art. I recall you're speaking about the crime problem in South Africa a few months back. Well, earlier tonight I watched the Fox Files episode concerning this. Apparently, the farmers in South Africa are the victims of terrible crimes. Farmers arm themselves when they simply work in their fields. Farmers' wives have to train and carry handguns in order to go for a simple walk. The police are reporting that most of these terrible crimes are being committed by former farm employees. Not only are these criminals robbing, but they are murdering farmers and their families as well, simply because of hatred, according to reports. Jeff in North Carolina. I cannot add enough emphasis. I was in South Africa, as you know, not long ago, and in Johannesburg, and then I was north of Johannesburg near the Kruger Park, and then I was in Cape Town, and Johannesburg is a truly, truly frightening place, where people are machine gunning each other. Where, you know, you really cannot imagine how bad it is. In America, we would consider it beyond anarchy. I mean, it was-it's the Mad Max scenario. And Africa is one scary place right now. And I'll tell you why it's happening. It's basically happening because Nelson Mandela will not institute control. Now, as you know, apartheid ended. Nelson Mandela is the president of South Africa, and he's a well-intentioned man. But because he is afraid politically that if he were to clamp down, he would look like the previous regime, he's reacting in exactly the opposite way, and not clamping down on anything. And the result is beyond anarchy. I mean, it is a truly frightening place. And I recommend to any of you who are even considering a trip to Africa to consider very hard before you go. Now, this will change eventually, as all things do. But right now, I'm telling you right now that Africa is one scary, crime-ridden, dangerous place to be, and that doesn't apply necessarily to all parts of Africa, but South Africa right now is in big trouble, crime-wise. Big trouble. They have people on the streets there. The beggars on the streets solicit money by wearing signs. All of them now, not just some. All of them that say, " I don't do crime." You know, it's like, " Give me money, 'cause I don't do crime. I'm one of the few that don't do crime." And they're right. They are one of the few that don't do crime. Everybody else does. First-time caller line. You're on the air. Hi.
+I hear you. Well, that's a moderately intriguing story. At least the girls got some karma. Don't know what you got. Interesting fax. Ah, Art. I recall you're speaking about the crime problem in South Africa a few months back. Well, earlier tonight I watched the Fox Files episode concerning this. Apparently, the farmers in South Africa are the victims of terrible crimes. Farmers arm themselves when they simply work in their fields. Farmers' wives have to train and carry handguns in order to go for a simple walk. The police are reporting that most of these terrible crimes are being committed by former farm employees. Not only are these criminals robbing, but they are murdering farmers and their families as well, simply because of hatred, according to reports. Jeff in North Carolina. I cannot add enough emphasis. I was in South Africa, as you know, not long ago, and in Johannesburg, and then I was north of Johannesburg near the Kruger Park, and then I was in Cape Town, and Johannesburg is a truly, truly frightening place, where people are machine gunning each other. Where, you know, you really cannot imagine how bad it is. In America, we would consider it beyond anarchy. I mean, it was-it's the Mad Max scenario. And Africa is one scary place right now. And I'll tell you why it's happening. It's basically happening because Nelson Mandela will not institute control. Now, as you know, apartheid ended. Nelson Mandela is the president of South Africa, and he's a well-intentioned man. But because he is afraid politically that if he were to clamp down, he would look like the previous regime, he's reacting in exactly the opposite way, and not clamping down on anything. And the result is beyond anarchy. I mean, it is a truly frightening place. And I recommend to any of you who are even considering a trip to Africa to consider very hard before you go. Now, this will change eventually, as all things do. But right now, I'm telling you right now that Africa is one scary, crime-ridden, dangerous place to be, and that doesn't apply necessarily to all parts of Africa, but South Africa right now is in big trouble, crime-wise. Big trouble. They have people on the streets there. The beggars on the streets solicit money by wearing signs. All of them now, not just some. All of them that say, "I don't do crime." You know, it's like, "Give me money, 'cause I don't do crime. I'm one of the few that don't do crime." And they're right. They are one of the few that don't do crime. Everybody else does. First-time caller line. You're on the air. Hi.
 
 [02:20:14] Caller 31 (Kaya):  
 Hi, is this Art Bell?
@@ -2959,7 +2959,7 @@ So then the thing was is that he kept telling me that he there was something tha
 Show you, yeah. So such an original line.
 
 [02:23:11] Caller 31 (Kaya):  
-So so we get in there into his room, and he starts unbuttoning his shirt, and I start getting sort of nervous. And he says, " Don't worry, I'm not going to touch you." And so he says-
+So so we get in there into his room, and he starts unbuttoning his shirt, and I start getting sort of nervous. And he says, "Don't worry, I'm not going to touch you." And so he says-
 
 [02:23:31] Art Bell:  
 Wait a minute, the tension is too much for me. We're at a break point. Can you do it after the break?
@@ -2968,7 +2968,7 @@ Wait a minute, the tension is too much for me. We're at a break point. Can you d
 Sure, I'd love to.
 
 [02:23:38] Art Bell:  
-All right, good, good, good. I've got to hear the rest of this. Rarely do I get to talk to a centerfold for the second most popular men's magazine. This has really been some night. I'm Art Bell, and this is Coast to Coast AM. As the old saying goes, " Don't touch that dial."
+All right, good, good, good. I've got to hear the rest of this. Rarely do I get to talk to a centerfold for the second most popular men's magazine. This has really been some night. I'm Art Bell, and this is Coast to Coast AM. As the old saying goes, "Don't touch that dial."
 
 [02:26:01] Art Bell:  
 Good morning, everybody from the high desert where it's about forty five degrees out there right now. Actually, rather moderate. That's plus Fahrenheit forty five degrees. All right. I want you to listen to me very, very carefully now. All right. I'm about to tell you of two things that you should have for whatever may come this way. One of them is storable food, and I it's been I've been waiting and waiting and waiting and waiting to be able to tell you about this. No, you know what? I've got a young lady on the line who's on a cellular, and she's a centerfold, and you don't keep centerfolds waiting. So I will tell you about all of this after we go back to her, because I'm really curious. So get out your pen and pencil and give you time to get that all together. Are you still there?
@@ -3067,7 +3067,7 @@ Right.
 And they're like, we, you know, we honestly we don't know. I don't show any checks being bounced back. I go, well, you know, they have them in their hands, and they're coming from you. So I'm kind of thinking maybe this is another Y2K glitch.
 
 [02:30:40] Art Bell:  
-At this point, I'm calling somebody back who's got one of these insufficient address stamps on my check, and I'm going to cart it down in my bank and say, " What the hell's this?"
+At this point, I'm calling somebody back who's got one of these insufficient address stamps on my check, and I'm going to cart it down in my bank and say, "What the hell's this?"
 
 [02:30:50] Caller 32 (Dave):  
 Well, what I'm going to do is these people are obviously I'm in San Jose, they're down in Laguna Beach, but what I'll have to do tomorrow is maybe it's on their bank side or something, but I've never even heard of that before, so I'll check into it obviously tomorrow. And I was wondering on something else: Have you noticed that after we bombed Iraq, I was, and this was in December, in a four-week period of time, you had, you know, remember when the Russians, you know, protested against it?
@@ -3076,7 +3076,7 @@ Well, what I'm going to do is these people are obviously I'm in San Jose, they'r
 Yes.
 
 [02:31:18] Caller 32 (Dave):  
-Everybody was like, " Yeah, big deal." The Russians.
+Everybody was like, "Yeah, big deal." The Russians.
 
 [02:31:20] Art Bell:  
 Yeah.
@@ -3178,7 +3178,7 @@ Yeah. No, this is in Manhattan, Times Square.
 Manhattan. All right.
 
 [02:34:47] Caller 34 (Joe):  
-Okay. So I'm 17 years old. I'm high on acid, and we're cruising around Times Square, and I see this girl. She's a big girl, right? So you know, she's you know she says, " Hey, honey, you looking for a date?" I'm like, " Yeah, I'm looking for a date." So she jumps in the car.
+Okay. So I'm 17 years old. I'm high on acid, and we're cruising around Times Square, and I see this girl. She's a big girl, right? So you know, she's you know she says, "Hey, honey, you looking for a date?" I'm like, "Yeah, I'm looking for a date." So she jumps in the car.
 
 [02:35:02] Art Bell:  
 Well, and she's actually solicited you.
@@ -3340,7 +3340,7 @@ Well, I did not. I was passenger, but yeah, my driver did, and he freaked out wh
 Who freaked out? Your date, right?
 
 [02:39:44] Caller 35 (Cindy Lou):  
-He did. He ran him over, and then he panicked and floored it, and I was screaming, " Go back!" So.
+He did. He ran him over, and then he panicked and floored it, and I was screaming, "Go back!" So.
 
 [02:39:49] Art Bell:  
 I mean, did he run him over solid?
@@ -3364,7 +3364,7 @@ International van, which the motor was like between the seats, so it was like on
 Yeah.
 
 [02:40:05] Caller 35 (Cindy Lou):  
-But we went on up about two or three car lengths, and I was, you know, he was trying to get away, scream, he was freaking out, and I was screaming, " Go back!"
+But we went on up about two or three car lengths, and I was, you know, he was trying to get away, scream, he was freaking out, and I was screaming, "Go back!"
 
 [02:40:14] Art Bell:  
 Yeah.
@@ -3514,7 +3514,7 @@ So so I'm but I'm you know my hands are on the dashboard, thinking I'm going to 
 Yeah.
 
 [02:44:51] Caller 36:  
-And says to me, " You have noticeable effect on me." And I look at his lap briefly.
+And says to me, "You have noticeable effect on me." And I look at his lap briefly.
 
 [02:44:58] Art Bell:  
 I get the picture more than I want to get the picture. Well, folks, this has been open lines, unscreened, obviously talk radio. That's the way it goes. Tomorrow night we're going to have a whole raft of guests, and don't forget we're going to be taping Dreamland between one and four o'clock with Stanton Friedman later today. For now, that's it. That's enough. Good night.

@@ -95,7 +95,7 @@ Sure. Sure.
 And have you ever tried to clean three hundred glasses by hand? No dishwasher. This is all done by hand.
 
 [00:10:52] Malachi Martin:  
-And in the middle of that labor, it was a labor. The a young novice, like me, but a second year man, came in and said, " Brother Martin, you need it outside in the garden." So, usefully, I went outside in the garden, and I was given a hoe. And the paths were grown with moss, and I was ordered to clean paths. in the middle of that, Brother Walsh, the master of works, the other novice, came and said, " Brother Martin, what are you doing here?" I said, " I'm hoeing the moss." He said, " Didn't I tell you to clean the glasses this morning?" I got my first reaction was, " Yes, but."
+And in the middle of that labor, it was a labor. The a young novice, like me, but a second year man, came in and said, "Brother Martin, you need it outside in the garden." So, usefully, I went outside in the garden, and I was given a hoe. And the paths were grown with moss, and I was ordered to clean paths. in the middle of that, Brother Walsh, the master of works, the other novice, came and said, "Brother Martin, what are you doing here?" I said, "I'm hoeing the moss." He said, "Didn't I tell you to clean the glasses this morning?" I got my first reaction was, "Yes, but."
 
 [00:11:33] Art Bell:  
 Yes,
@@ -107,7 +107,7 @@ But.
 That was a mistake. Yes.
 
 [00:11:36] Malachi Martin:  
-Because they wanted to get you to the point. They said, " Jump out that window!" You didn't say how high it was. You jumped.
+Because they wanted to get you to the point. They said, "Jump out that window!" You didn't say how high it was. You jumped.
 
 [00:11:42] Art Bell:  
 You just jumped.
@@ -164,10 +164,10 @@ But there are other allied languages that are useful, like Pharaonic Egyptian an
 For
 
 [00:16:37] Malachi Martin:  
-Three years. And then they said, " Okay, now you must do theology." So they gave me four years theology in Belgium, where there was nothing but theology, morning, noon, and night, in an international house. And then they said, " After that, okay, now you must get a doctorate in Semitic languages, Oriental art, and history." And then they gave me four years at that. And at that point, then they said, " All right, you are now posted to the Vatican to teach there as a philosopher, as a professor."
+Three years. And then they said, "Okay, now you must do theology." So they gave me four years theology in Belgium, where there was nothing but theology, morning, noon, and night, in an international house. And then they said, "After that, okay, now you must get a doctorate in Semitic languages, Oriental art, and history." And then they gave me four years at that. And at that point, then they said, "All right, you are now posted to the Vatican to teach there as a philosopher, as a professor."
 
 [00:17:09] Art Bell:  
-Father, were you at some point? I mean, obviously there are so many Jesuits, and somebody at some point must have looked at you or put their hand on you and said, " You have a special path to follow, even within the church," and and started you down that particular path.
+Father, were you at some point? I mean, obviously there are so many Jesuits, and somebody at some point must have looked at you or put their hand on you and said, "You have a special path to follow, even within the church," and and started you down that particular path.
 
 [00:17:28] Malachi Martin:  
 Yes, you see, every month in the old system, it's changed now at the Jesuits, but in the old system, every month the superior, the local superior, sent in a speculum, what they call a speculum. Speculum is the Latin for mirror. It's a report on Brother X, Brother Martin, Brother Kelly, Brother or whoever he is. Each one, and those are put together according as you advance year after year within the order, and at the end of it all, they call you in and say, " Listen, this is what people have been saying about you all along. we the decisions in your regard were made on account of these facts, and they were counterposed every superior had said about you, and it's that accumulation of facts, that profile, what we now call a profile, we didn't call it a profile then, we called it a speculum, a mirror of the man. That is what inclines them to mark you out as useful, and because their use of you was always made in view of your talents. There were some men with me who were brilliant mathematicians, but couldn't say bonjour; they couldn't learn a language.
@@ -281,7 +281,7 @@ Since 1970.
 Eight hundred percent since 1970. Eight hundred percent.
 
 [00:25:22] Malachi Martin:  
-And then we have new phenomena that we never met that time. For instance, we now have a series of twenty-somethings and thirty-somethings, mainly men, but some women, but mainly young men, successful men in brokerage, in medicine, in science, in architecture, in politics, who come and say, " Look, Father, I wanted such and such a thing. I wanted a job. I wanted a salary. I wanted a position in this university. I wanted that lady, that woman." And I, finally, in my desperation, I made a pact with the devil, and I got what I wanted. But now he won't let me go. Please help me. We never had that before. That's a very new phenomenon, and they're all twenty-somethings and thirty-somethings.
+And then we have new phenomena that we never met that time. For instance, we now have a series of twenty-somethings and thirty-somethings, mainly men, but some women, but mainly young men, successful men in brokerage, in medicine, in science, in architecture, in politics, who come and say, "Look, Father, I wanted such and such a thing. I wanted a job. I wanted a salary. I wanted a position in this university. I wanted that lady, that woman." And I, finally, in my desperation, I made a pact with the devil, and I got what I wanted. But now he won't let me go. Please help me. We never had that before. That's a very new phenomenon, and they're all twenty-somethings and thirty-somethings.
 
 [00:26:07] Art Bell:  
 Well, maybe we've so. In other words, put simply, we've got a lot more people making bad deals.
@@ -347,13 +347,13 @@ He hates the fact that you represent the power of Christ, because you're only op
 It's you command it.
 
 [00:32:18] Malachi Martin:  
-You command it, and everything must be in the form of a command. The demon says, " Who are you? Why should I do anything you say? Tell me your name, please."
+You command it, and everything must be in the form of a command. The demon says, "Who are you? Why should I do anything you say? Tell me your name, please."
 
 [00:32:28] Art Bell:  
 Is it possible that an exorcist can lose?
 
 [00:32:31] Malachi Martin:  
-Yes, and that's a dreadful sight, because then they have to, by severe methods, penance and fasting, and prayer. They've got to shake loose the demonic influence. Remember, in the Gospels, there's this Christ picture of the man who, who from whom devils were expelled, and they say, " Well, where are we going to go?" And they say, " Well, let's get seven more devils and go back and invest this man all over again." So
+Yes, and that's a dreadful sight, because then they have to, by severe methods, penance and fasting, and prayer. They've got to shake loose the demonic influence. Remember, in the Gospels, there's this Christ picture of the man who, who from whom devils were expelled, and they say, "Well, where are we going to go?" And they say, "Well, let's get seven more devils and go back and invest this man all over again." So
 
 [00:33:06] Art Bell:  
 Then, a an exorcist who would lose might himself be
@@ -371,7 +371,7 @@ Never. I've seen it happen, and it's too much for the human frame. Because the i
 Well, then, how and who chooses those who would perform an exorcism, Father?
 
 [00:33:40] Malachi Martin:  
-Well, once upon a time, when in the Catholic Church, the science of exorcism, the skill, the exercise of exorcism, was something passed on very carefully from generation to generation. Within each diocese, there was a school of thought. An old exorcist would talk with the bishop and say, " Well, I know young Father so and so, and he seems to have the character and the disposition to pick up where I leave off, and he will train this young man over years."
+Well, once upon a time, when in the Catholic Church, the science of exorcism, the skill, the exercise of exorcism, was something passed on very carefully from generation to generation. Within each diocese, there was a school of thought. An old exorcist would talk with the bishop and say, "Well, I know young Father so and so, and he seems to have the character and the disposition to pick up where I leave off, and he will train this young man over years."
 
 [00:34:20] Art Bell:  
 All right, Father, I'm going to ask you. I'll tell you what. I want to get through this. Go ahead and remove our little experiment and remove it, and we're just going to try to have to ask you to, if possible, stay away from the phone by about a couple of inches. And when you do, everything's just fine.
@@ -407,7 +407,7 @@ A loss of faith, faith. Our body politic, the Roman Catholic organization as an 
 And after all of these hundreds and hundreds and hundreds of years, how can that be, and why is that?
 
 [00:35:43] Malachi Martin:  
-Well, that is the prime question being asked today. And Catholics will say when they study it, they will say, " Well, God is not giving the grace, His grace, His favor. It is an entity, a thing He gives." called grace. It helps you to overcome temptation. It helps you to be good. It helps you to help your fellow man and to do your duty. If he withdraws that grace, and it's a supernatural entity, it's a supernatural ability. If he withdraws that from you because you're unworthy of it, then my friend, you can't act virtuously. You fall. And the terrible thing is that once you lose that faith, once you lose that grace, you don't get it back automatically by saying, " Help me." You don't.
+Well, that is the prime question being asked today. And Catholics will say when they study it, they will say, "Well, God is not giving the grace, His grace, His favor. It is an entity, a thing He gives." called grace. It helps you to overcome temptation. It helps you to be good. It helps you to help your fellow man and to do your duty. If he withdraws that grace, and it's a supernatural entity, it's a supernatural ability. If he withdraws that from you because you're unworthy of it, then my friend, you can't act virtuously. You fall. And the terrible thing is that once you lose that faith, once you lose that grace, you don't get it back automatically by saying, "Help me." You don't.
 
 [00:36:32] Art Bell:  
 Well, Father, if this is happening to the church, yes, and if the need for exorcisms has arisen eight hundred percent,
@@ -527,7 +527,7 @@ You know, you give them something you can't get back, and you don't want it back
 Well, then, Father, how have you remained so alive through seventy plus years?
 
 [00:47:26] Malachi Martin:  
-Well, it must be the grace of God. It must be my destiny. I think God has people He picks out and says, " Okay, you clean up the muck," and you do it, and you get the grace to do so.
+Well, it must be the grace of God. It must be my destiny. I think God has people He picks out and says, "Okay, you clean up the muck," and you do it, and you get the grace to do so.
 
 [00:47:37] Art Bell:  
 At any rate, you said this one occurred in the northeast.
@@ -551,7 +551,7 @@ A year and a half in relays, we did it.
 Where is the subject during this year and a half? I
 
 [00:49:10] Malachi Martin:  
-Mean, well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it it was session after session, and then he would relapse into normalcy and say, " What? What have I been doing to you, people?" And we just say, " Well, this is what's happening." And his mother and father and his brother would explain to him. But the the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
+Mean, well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
 
 [00:50:00] Art Bell:  
 Their function.
@@ -611,7 +611,7 @@ They endeavour to to demonstrate that on the silver screen is very difficult bec
 Yes.
 
 [00:52:56] Malachi Martin:  
-And you know the name, and he said, " Well, then, why are you torturing this young man? Why are you twisting his lips and filling his mind?" And then there follows a stream of language which no nobody would permit to be said on the air.
+And you know the name, and he said, "Well, then, why are you torturing this young man? Why are you twisting his lips and filling his mind?" And then there follows a stream of language which no nobody would permit to be said on the air.
 
 [00:53:14] Art Bell:  
 Yes.
@@ -668,7 +668,7 @@ Sure.
 Can be known by the demon, and God can wipe it out. and only God can. There is a story about that marvelous saint who went to was assigned to a convent in France in the 1700s because there was a nun there saying she had visions of Jesus, and his name was Claude de La Colombière, a Jesuit, and he spoke with this young nun, Margaret Mary, and he said, she said, well, Jesus told me to spread this devotion, a particular type of devotion to him, and he said, well, the next time Jesus comes to see you, nun, sister, ask him to tell you the last mortal sin I committed.
 
 [00:56:04] Malachi Martin:  
-It was a test. So he went away and he only visited the convent once a month, and when he came back the next month, he heard the confession of all the nuns, and then this sister Margaret Mary came in, and she he heard her confession and absolved. Then he said to her, " Did you Jesus come?" She said, " Yes." He said, " Did you ask him the question, ' What was my last mortal sin' to prove to me that it was Him and you are not been deceived by the devil?" She said, " Yes, I did ask him, but he said he has forgotten it because he has forgiven the sin, and he always forgives, he always forgets what he forgives."
+It was a test. So he went away and he only visited the convent once a month, and when he came back the next month, he heard the confession of all the nuns, and then this sister Margaret Mary came in, and she he heard her confession and absolved. Then he said to her, "Did you Jesus come?" She said, "Yes." He said, "Did you ask him the question, ' What was my last mortal sin' to prove to me that it was Him and you are not been deceived by the devil?" She said, "Yes, I did ask him, but he said he has forgotten it because he has forgiven the sin, and he always forgives, he always forgets what he forgives."
 
 [00:56:35] Art Bell:  
 How did he accept that answer?
@@ -728,7 +728,7 @@ And very evil. I mean, even the sense that he wants you dead. You have this. You
 Unfortunately, nearly on a daily basis. All right.
 
 [00:59:23] Malachi Martin:  
-Well, and so have I in the last seventy-six years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally. Yes. What does that mean? It means they have some influence on your will and your mind. And people often say, " Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
+Well, and so have I in the last seventy-six years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally. Yes. What does that mean? It means they have some influence on your will and your mind. And people often say, "Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
 
 [01:00:05] Art Bell:  
 During the course of an exorcism of the kind you talked about, is it is it directly encountering this evil demon, or is it half that and half psychology and half sort of a a brainwashing of the the victim of this evil entity? Or how do you approach it?
@@ -836,10 +836,10 @@ And the symptoms-they're all gone.
 They're all gone. Complete. The demon has departed. And the the psychologist we've had present registers everything: heartbeat and pulse and everything else. And they say there's a dramatic change in all those things that takes place at that moment of resolution. But it's chiefly what always struck them was this sudden transformation of the person from being an ugly, distorted, misshapen face and tortured, and with filthy language and sometimes filthy smells and filthy cold atmosphere or stinky hot atmosphere, all suddenly over. like as if the storm was over and the sun was rising, and in an upland scene, and God is in heaven and all is right with the world. To use the words of Robert Browning.
 
 [01:08:25] Art Bell:  
-All right, Father, let us move then to the why. I'm sure that any person so possessed, at some point, would ask you or the exorcist, " Why me?"
+All right, Father, let us move then to the why. I'm sure that any person so possessed, at some point, would ask you or the exorcist, "Why me?"
 
 [01:08:36] Malachi Martin:  
-Well, " Why me?" is one question. " Why ever anybody at all?" is something else. And why? What did the demon get out of it? And why do they want to leave once they're there? First of all, " Why me?" We tried our, we did our best over a period of years, and with all the data at our disposal, we had a very good database, as we say nowadays in our computer language. to create a profile of the possessable person.
+Well, "Why me?" is one question. "Why ever anybody at all?" is something else. And why? What did the demon get out of it? And why do they want to leave once they're there? First of all, "Why me?" We tried our, we did our best over a period of years, and with all the data at our disposal, we had a very good database, as we say nowadays in our computer language. to create a profile of the possessable person.
 
 [01:09:04] Art Bell:  
 Ah. I mean,
@@ -881,13 +881,13 @@ It always occurs through invitation. Now, by the way, Art, there's more than one
 You were a smoker.
 
 [01:12:35] Malachi Martin:  
-I was a smoker, and I was addicted, and I said yes to it. It's like I had a marriage case a few years ago where they were breaking up, but they were engaged and were supposed to get married, and they came to me because they they were breaking up, and I knew them, I knew both their families, and the confrontation went something like this. He said, " Well, I didn't ask to fall in love with you," and she said, " No, John, I'm sorry. You did, you did everything. You carried me on my first date, and you kissed me on the cheek, and you held my hand, and you went to bed with me. You did everything to fall in love with me."
+I was a smoker, and I was addicted, and I said yes to it. It's like I had a marriage case a few years ago where they were breaking up, but they were engaged and were supposed to get married, and they came to me because they they were breaking up, and I knew them, I knew both their families, and the confrontation went something like this. He said, "Well, I didn't ask to fall in love with you," and she said, "No, John, I'm sorry. You did, you did everything. You carried me on my first date, and you kissed me on the cheek, and you held my hand, and you went to bed with me. You did everything to fall in love with me."
 
 [01:13:17] Art Bell:  
 Huh?
 
 [01:13:17] Malachi Martin:  
-He said, " You said yes to me, and now you want to reneg on that yes." and she needs compensation or something. What she wanted, I forget the details of it. Well, I prefer not to recount them in public, but the point is that the saying " yes" is a very, very easy thing to do. To drink, to cocaine, to to to illicit love, to illicit love. We say yes in various ways. You haven't got to say " yes," you know. It's very easy. So, same way, I find, for instance, that if I get using a Ouija board, I get answers, and I follow those answers and I profit by it. It helps me. Or I find that if I have a say answers certain people in a coven, and they don't call it a coven, but they're very nice people, and but they do consult the spirits, and I find I get consolation from it and encouragement, and and I slowly enter into a compact. I never say I will make a pact with you, but de facto I do. I come to depend on it. I am saying yes all the time.
+He said, "You said yes to me, and now you want to reneg on that yes." and she needs compensation or something. What she wanted, I forget the details of it. Well, I prefer not to recount them in public, but the point is that the saying " yes" is a very, very easy thing to do. To drink, to cocaine, to to to illicit love, to illicit love. We say yes in various ways. You haven't got to say " yes," you know. It's very easy. So, same way, I find, for instance, that if I get using a Ouija board, I get answers, and I follow those answers and I profit by it. It helps me. Or I find that if I have a say answers certain people in a coven, and they don't call it a coven, but they're very nice people, and but they do consult the spirits, and I find I get consolation from it and encouragement, and and I slowly enter into a compact. I never say I will make a pact with you, but de facto I do. I come to depend on it. I am saying yes all the time.
 
 [01:14:24] Art Bell:  
 Father, may I ask you about this? If you were not a Catholic priest,
@@ -953,7 +953,7 @@ Of course, there are. But once you get, once you come in contact with the source
 To
 
 [01:17:29] Malachi Martin:  
-Search and ask, because you know it's like the rich young man in the Gospels that he came to Jesus and said, " Look, I've observed the commandments all my life, Jewish commandments, the Torah, and the six hundred and thirteen precepts. What else need I do?" And Jesus looked on him and loved him. The Gospel says, and said, " Okay, sell what you have, give it to the poor, and come follow me." And the young man went away sad because he had many possessions. and it's a mirror of what does happen with a lot of people. They see what they should do, but they can't give up that particular thing they love. They can't renounce what is bad in their lives, what is repellent, and therefore they can't accept his grace.
+Search and ask, because you know it's like the rich young man in the Gospels that he came to Jesus and said, "Look, I've observed the commandments all my life, Jewish commandments, the Torah, and the six hundred and thirteen precepts. What else need I do?" And Jesus looked on him and loved him. The Gospel says, and said, "Okay, sell what you have, give it to the poor, and come follow me." And the young man went away sad because he had many possessions. and it's a mirror of what does happen with a lot of people. They see what they should do, but they can't give up that particular thing they love. They can't renounce what is bad in their lives, what is repellent, and therefore they can't accept his grace.
 
 [01:18:20] Art Bell:  
 Father, we talked about something last time that has left a chill down my spine.
@@ -968,7 +968,7 @@ Maybe for personal reasons, I don't even know. Yeah. You, you, you have said the
 Yes, that's right.
 
 [01:18:35] Art Bell:  
-They have said, " Give me, I don't know, success or love or whatever," and they've made this pact. And now, I think you're right. I think there are millions of people walking around like that. These are people, not possessed as we have discussed with a traditional possession.
+They have said, "Give me, I don't know, success or love or whatever," and they've made this pact. And now, I think you're right. I think there are millions of people walking around like that. These are people, not possessed as we have discussed with a traditional possession.
 
 [01:18:55] Malachi Martin:  
 No,
@@ -1151,7 +1151,7 @@ No mistaking whatever. You won't necessarily begin to believe in God on this acc
 Would this be an event, Father, that the scientists would be able to explain for the spiritually nervous? Explain away. They would say, well, yes,
 
 [01:32:59] Malachi Martin:  
-They will. Like in 1938. There was this peculiar, this peculiar display of lights, which we now know was not. At that time, the scientist said, " Oh, this is Aurora Borealis," and of course, we now know it wasn't Aurora Borealis. And by the way, that night, that night in August 1938, Hitler, Adolf Hitler himself, was in the Wolf's Lair at Bertha's Garden, this secret hideaway he had. He was there with his chief people, Göring and Goebbels, and Himmler, and their aides, and they watched this phenomenon of lights, brilliant lights. And you know what Hitler said? He said, " Gentlemen, this means we now go to bloodshed." Hitherto, by that time, by the way, he had taken Czechoslovakia and Austria, and the Sudetenland, and he was well on his way to be a powerful figure. And he hadn't shed really blood; no German blood had been really shed. But this time, looking at this, this man instinctually, who was possessed, by the way, he said, " Now, this is the time that we have to shed blood, gentlemen."
+They will. Like in 1938. There was this peculiar, this peculiar display of lights, which we now know was not. At that time, the scientist said, "Oh, this is Aurora Borealis," and of course, we now know it wasn't Aurora Borealis. And by the way, that night, that night in August 1938, Hitler, Adolf Hitler himself, was in the Wolf's Lair at Bertha's Garden, this secret hideaway he had. He was there with his chief people, Göring and Goebbels, and Himmler, and their aides, and they watched this phenomenon of lights, brilliant lights. And you know what Hitler said? He said, "Gentlemen, this means we now go to bloodshed." Hitherto, by that time, by the way, he had taken Czechoslovakia and Austria, and the Sudetenland, and he was well on his way to be a powerful figure. And he hadn't shed really blood; no German blood had been really shed. But this time, looking at this, this man instinctually, who was possessed, by the way, he said, "Now, this is the time that we have to shed blood, gentlemen."
 
 [01:34:13] Art Bell:  
 Was that a sign of the beginning of the final solution?
@@ -1187,13 +1187,13 @@ And that's the reference to the Green Bomb experiments. That's right. Father, wh
 Well, I'll tell you, it's a question of usage. Art, the soul is this: that we're not merely flesh and blood; that we're not merely matter, dimensional matter, sensible and tactile and olfactory.
 
 [01:37:26] Malachi Martin:  
-But there's something else. We are something else in addition to that. it's the old story of the British cartoon in Punch, you know. I adore your body, and she says, " Well, what about my soul?"
+But there's something else. We are something else in addition to that. it's the old story of the British cartoon in Punch, you know. I adore your body, and she says, "Well, what about my soul?"
 
 [01:37:39] Unknown Speaker 3:  
 It's
 
 [01:37:39] Malachi Martin:  
-No thing in Punch magazine. Yes, but that's the so it's generally it's the idea that I am more than my mere flesh and blood. Spirit, we use it's talking again about soul, but it's talking about soul as a thinking, willing, and remembering faculty. The soul has three main faculties. They're called, by the way, the Trinitarian faculties, and one is thinking to reason, which is so human, and one is willing, formally saying, " I will do this, I won't do that," and then the faculty of remembering, recalling, because those three are trinitarian powers. They call them because they resemble the Father, Son, and the Holy Ghost, and the Holy Spirit. I'm getting old-fashioned. I'm still old-fashioned about the Holy Ghost.
+No thing in Punch magazine. Yes, but that's the so it's generally it's the idea that I am more than my mere flesh and blood. Spirit, we use it's talking again about soul, but it's talking about soul as a thinking, willing, and remembering faculty. The soul has three main faculties. They're called, by the way, the Trinitarian faculties, and one is thinking to reason, which is so human, and one is willing, formally saying, "I will do this, I won't do that," and then the faculty of remembering, recalling, because those three are trinitarian powers. They call them because they resemble the Father, Son, and the Holy Ghost, and the Holy Spirit. I'm getting old-fashioned. I'm still old-fashioned about the Holy Ghost.
 
 [01:38:30] Art Bell:  
 Quite right.
@@ -1331,7 +1331,7 @@ Yes, the Antichrist is alive, not active as the Antichrist. He cannot die in the
 All right, maybe this following question will will help. Please ask Father Martin exactly: What are demons? Are they the spirits of deceased evil men now prodigies of Satan, or are they created by Satan? How are they in effect born, or do they come to be?
 
 [01:56:09] Malachi Martin:  
-The belief, the Christian fundamental Christian belief, is as follows. God decided to create this world, this cosmos of planets and stars, and of Earth in particular. And he decided that he would create on that particular planet, this small little planet, by the way, he decided to create a race of men and women that would have bodies that were mortal and would have spirits that were eternal and immortal. Now, the nature of God in Christian theology is such that he simply doesn't himself do things directly. He does it through agents, through emissaries, he always acts with secondary causes, as they say. A primary cause, such as God, acts through secondary causes. Now he decided to confide the direction and the care and the running of this complicated universe of ours, this complicated earth of ours. He decided to confide that to a special series of beings he would create, namely angels, and they were created too, but they had no bodies, only souls, and of course will and intellect and memory and imagination of an intellectual kind, and they would have care and direction of this human race. but there was one outstanding fact about this human race that he let the angels know about, namely that he himself would allow his son to become a member of the human race, and therefore that the angels would have to adore somebody with a body, who was human, who was mortal, and one particular angel, the chief angel, whose name in scripture is given as Lucifer, son of the dawn, said, " No, I haven't got a mortal body. I'm not limited in age like this godlet. I will not serve," and he revolted, and there was therefore the war, which God allowed again, because God, there's a mystery about God, Art, and it's why He permits certain things to take place.
+The belief, the Christian fundamental Christian belief, is as follows. God decided to create this world, this cosmos of planets and stars, and of Earth in particular. And he decided that he would create on that particular planet, this small little planet, by the way, he decided to create a race of men and women that would have bodies that were mortal and would have spirits that were eternal and immortal. Now, the nature of God in Christian theology is such that he simply doesn't himself do things directly. He does it through agents, through emissaries, he always acts with secondary causes, as they say. A primary cause, such as God, acts through secondary causes. Now he decided to confide the direction and the care and the running of this complicated universe of ours, this complicated earth of ours. He decided to confide that to a special series of beings he would create, namely angels, and they were created too, but they had no bodies, only souls, and of course will and intellect and memory and imagination of an intellectual kind, and they would have care and direction of this human race. but there was one outstanding fact about this human race that he let the angels know about, namely that he himself would allow his son to become a member of the human race, and therefore that the angels would have to adore somebody with a body, who was human, who was mortal, and one particular angel, the chief angel, whose name in scripture is given as Lucifer, son of the dawn, said, "No, I haven't got a mortal body. I'm not limited in age like this godlet. I will not serve," and he revolted, and there was therefore the war, which God allowed again, because God, there's a mystery about God, Art, and it's why He permits certain things to take place.
 
 [01:58:41] Art Bell:  
 Yes,
@@ -1367,7 +1367,7 @@ Our our God, he values that utterly free choice.
 So then, our God may have ego, may wish to be worshipped in that manner, but we may not, and certainly you, as a Catholic priest, may not. For for that would be a sin. That
 
 [02:02:54] Malachi Martin:  
-Would be a sin on my part. But you see, the the the awful truth, A W E, not A W F U L, but A W E full. The awful truth, the awesome truth, is that God owes nothing to nobody. And by the way, He has pets. He has. There's a French writer, Paul Claudel, who wrote a a thing about a play about Christopher Columbus. And there's one phrase he used: " Dieu a des choux choux." God has pets. By the way, art so so do I. I have favorites. There's certain people I want to be with, other people I don't want to be with.
+Would be a sin on my part. But you see, the the the awful truth, A W E, not A W F U L, but A W E full. The awful truth, the awesome truth, is that God owes nothing to nobody. And by the way, He has pets. He has. There's a French writer, Paul Claudel, who wrote a a thing about a play about Christopher Columbus. And there's one phrase he used: "Dieu a des choux choux." God has pets. By the way, art so so do I. I have favorites. There's certain people I want to be with, other people I don't want to be with.
 
 [02:03:30] Art Bell:  
 Sure.
@@ -1391,7 +1391,7 @@ I don't like this polio. I don't like this fallen womb. I don't like this cancer
 That's right.
 
 [02:05:12] Malachi Martin:  
-And somebody says, " I love you," and it's not because you've got a beautiful body, or much money in the bank, or a rich family, or whatever, whatever. But simply, you know, I just like you. I like you. You know, this thing called love, freely chosen,
+And somebody says, "I love you," and it's not because you've got a beautiful body, or much money in the bank, or a rich family, or whatever, whatever. But simply, you know, I just like you. I like you. You know, this thing called love, freely chosen,
 
 [02:05:27] Art Bell:  
 Given. Yes.
@@ -1448,7 +1448,7 @@ Bell is taking calls on the
 Wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:10:06] Art Bell:  
-Once again, here I am, and we really are going to begin taking your calls here in a moment for the Exorcist, Father Malachi Martin. There's really nobody else that I know of like him anywhere. Did you know that in America, twenty to thirty percent of all the people who would want a cell phone can't get one because they don't have. You need to make the right decision. And here in a moment. And here in a moment. Human power, you turn it for thirty seconds faster than they can be produced. So there's going to be a shortage shortly. The number to call in the morning at nine o'clock to order one or seven thirty Monday morning is one eight. And by the way, that includes delivery to your house. 1-800-522-8863. There really are some things, you know, that you ought not put off any longer. If you follow me, that's 1-800-522-8863. The C Crane Company. Are you making too many trips to the bathroom? you are, you're not alone. These days, millions of men are suffering from it. Now, to Father Malachi Martin, Father, I have a very specific question for you. I suppose it's going to end up sounding like a book plug, but I've written a book that's going to be coming out Monday. Oh, lovely! Tell me the name of it. It's called *The Quickening*. The Quickening. Tell me about it. Quickening. All right, I shall. Here, here we go. This is sort of a culmination. It's something that poured out of me, or had to come out of me. I've been a talk show host doing this radio show in its present incarnation for about 13 years, and I have found that in every every single human area of endeavor, socially, economically, politically, the weather, earth changes, our ecology, which is going absolutely crackers. In every area of human endeavor, things are moving faster exponentially. That's right. And I began to talk about it on the radio, and finally I gave it a name, and I called it the quickening. And everybody was asking me, " Well, what do you mean? What do you mean, the quickening?" Yes, yes. And I've answered it a million times. Finally, I sat down and I wrote a book, Father. I'm just a talk show host. I documented what I mean by the quickening. I think rather well in this book that's coming out. Don't call yet, folks. It's not here yet. And by the way, who's the publisher? Paper Chase Press. Paper Chase Press. I'll get you a copy.
+Once again, here I am, and we really are going to begin taking your calls here in a moment for the Exorcist, Father Malachi Martin. There's really nobody else that I know of like him anywhere. Did you know that in America, twenty to thirty percent of all the people who would want a cell phone can't get one because they don't have. You need to make the right decision. And here in a moment. And here in a moment. Human power, you turn it for thirty seconds faster than they can be produced. So there's going to be a shortage shortly. The number to call in the morning at nine o'clock to order one or seven thirty Monday morning is one eight. And by the way, that includes delivery to your house. 1-800-522-8863. There really are some things, you know, that you ought not put off any longer. If you follow me, that's 1-800-522-8863. The C Crane Company. Are you making too many trips to the bathroom? you are, you're not alone. These days, millions of men are suffering from it. Now, to Father Malachi Martin, Father, I have a very specific question for you. I suppose it's going to end up sounding like a book plug, but I've written a book that's going to be coming out Monday. Oh, lovely! Tell me the name of it. It's called *The Quickening*. The Quickening. Tell me about it. Quickening. All right, I shall. Here, here we go. This is sort of a culmination. It's something that poured out of me, or had to come out of me. I've been a talk show host doing this radio show in its present incarnation for about 13 years, and I have found that in every every single human area of endeavor, socially, economically, politically, the weather, earth changes, our ecology, which is going absolutely crackers. In every area of human endeavor, things are moving faster exponentially. That's right. And I began to talk about it on the radio, and finally I gave it a name, and I called it the quickening. And everybody was asking me, "Well, what do you mean? What do you mean, the quickening?" Yes, yes. And I've answered it a million times. Finally, I sat down and I wrote a book, Father. I'm just a talk show host. I documented what I mean by the quickening. I think rather well in this book that's coming out. Don't call yet, folks. It's not here yet. And by the way, who's the publisher? Paper Chase Press. Paper Chase Press. I'll get you a copy.
 
 [02:12:52] Malachi Martin:  
 No, I want to buy it because I'm an author.
@@ -1466,7 +1466,7 @@ I don't want to give out. Father, I'll give it to you privately. I don't want to
 You're a prophet in your own right, without knowing it. Art. You are really because I have shared that view long before I ever got to know you at all, and I am convinced of it from the evidence emerging from exorcisms and from what the spirits are telling us. Demonic, demoniacal though they may be.
 
 [02:13:55] Art Bell:  
-Well, again, it said, " We shall. No man shall know the time." But, but I've got this feeling that it's coming nigh. I mean, I. It is coming nigh.
+Well, again, it said, "We shall. No man shall know the time." But, but I've got this feeling that it's coming nigh. I mean, I. It is coming nigh.
 
 [02:14:02] Malachi Martin:  
 There's no doubt about that. The quickening. I'm going to not steal, but adopt your phrase immediately. We're in the quickening. There's no doubt about that.
@@ -1526,7 +1526,7 @@ She just knows, and mothers have it sometimes for their children, and fathers fo
 So this middle area is is is neither good nor evil, but perhaps has most things both.
 
 [02:18:06] Malachi Martin:  
-Yes, it is. It's utilized by the demons, and if I can be attracted to that plateau, and exercise those gifts, if I have some of them, and a lot of us have remnants of these in our in our beings, I can be deceived. I can be taken over. And that's why channeling and remote viewing is so dangerous, or things like the Ouija board or transcendental meditation. Why? Because you open up your mind and soul. You say, " Come in, whoever you are. Come in and talk to me."
+Yes, it is. It's utilized by the demons, and if I can be attracted to that plateau, and exercise those gifts, if I have some of them, and a lot of us have remnants of these in our in our beings, I can be deceived. I can be taken over. And that's why channeling and remote viewing is so dangerous, or things like the Ouija board or transcendental meditation. Why? Because you open up your mind and soul. You say, "Come in, whoever you are. Come in and talk to me."
 
 [02:18:42] Art Bell:  
 Yeah, and when you've got an open door, you never know who might walk through.
@@ -1616,7 +1616,7 @@ Sounds like you may have read " Wind Swept House," and
 The answer is absolutely yes. You're right. Lucifer can and does. And I said to Art at an earlier exchange this morning that politicking prelates. of any kind are abhorrent to God and have nothing really to do with the salvation of Jesus. I agree with you, sir.
 
 [02:21:11] Art Bell:  
-Father, I've got an article here entitled " Two Eminent Churchmen Agree."
+Father, I've got an article here entitled "Two Eminent Churchmen Agree."
 
 [02:21:18] Malachi Martin:  
 Yes.
@@ -1841,10 +1841,10 @@ Chief. I'll tell you something, Arthur. I'm sure you can echo this. I had a very
 Sure.
 
 [02:30:39] Malachi Martin:  
-I learned what anger was, what patience was, what compassion was, what sorrow was, what What purity was? What good behavior was? What politeness was? What humanness was? From I imitated everything I saw, and that's where I really learned it. So first thing is example, the example you give your children, and number two, there is formal instruction. I was shocked a few weeks ago when I went up to say mass in Long Island, and before mass, as I was vesting, putting on my vestments, several people came up and said, " Will I hear that confession?" Which I did, and some of them were young, eighteen teenagers, eighteen-year-olds, and the old people. There was no difficulty. You give them a penance, they could say the prayers, make an act of contrition. The young people didn't know the act of contrition, didn't know how to say " I'm sorry" to God, and didn't know that they couldn't recite the Hail Mary or the Our Father. Now tell me, come on, you know if you don't instruct people in prayer, how are they going to pray? So it's instruction with primarily example, and then there's one more thing out which we have lost completely: the consciousness of what we can do as parents. A father or a mother has, according to Christian tradition and Catholic tradition, has the power of giving a blessing to their children. Literally a blessing. It's not quite the blessing a priest gives, but it's a more powerful because it's the blessing of a father or a mother.
+I learned what anger was, what patience was, what compassion was, what sorrow was, what What purity was? What good behavior was? What politeness was? What humanness was? From I imitated everything I saw, and that's where I really learned it. So first thing is example, the example you give your children, and number two, there is formal instruction. I was shocked a few weeks ago when I went up to say mass in Long Island, and before mass, as I was vesting, putting on my vestments, several people came up and said, "Will I hear that confession?" Which I did, and some of them were young, eighteen teenagers, eighteen-year-olds, and the old people. There was no difficulty. You give them a penance, they could say the prayers, make an act of contrition. The young people didn't know the act of contrition, didn't know how to say "I'm sorry" to God, and didn't know that they couldn't recite the Hail Mary or the Our Father. Now tell me, come on, you know if you don't instruct people in prayer, how are they going to pray? So it's instruction with primarily example, and then there's one more thing out which we have lost completely: the consciousness of what we can do as parents. A father or a mother has, according to Christian tradition and Catholic tradition, has the power of giving a blessing to their children. Literally a blessing. It's not quite the blessing a priest gives, but it's a more powerful because it's the blessing of a father or a mother.
 
 [02:32:12] Malachi Martin:  
-And how do you do? You make the sign of the cross in the far with your thumb, and say, " I bless you. I give you my blessing as your mother. I give you my blessing as your father." And on top of all that, there is this privilege of parents that Christian parents they can ask God for special favors for their children, and God will grant it to a parent when He won't grant it to other people. Why? Because of the parents' position.
+And how do you do? You make the sign of the cross in the far with your thumb, and say, "I bless you. I give you my blessing as your mother. I give you my blessing as your father." And on top of all that, there is this privilege of parents that Christian parents they can ask God for special favors for their children, and God will grant it to a parent when He won't grant it to other people. Why? Because of the parents' position.
 
 [02:32:40] Art Bell:  
 That's really something.
@@ -2027,7 +2027,7 @@ Bishops, priests, chapels, nuns, schools that do not come within the scope of th
 Well, I'm having it just hearing that.
 
 [02:42:02] Malachi Martin:  
-No, don't, don't. It's consoling. In fact, these are good people who decided that, like Mary Magdalene, they had taken away the body of the Lord and they couldn't find it, and they wanted valid priests to say valid masses and administer valid sacraments, and they don't want some person organizing them with enneagrams or promoting remote viewing in their sermons or advocating completely pornographic sex ed for their children in the schools. Somebody said, " No, we won't do that. We'll have our own homeschooling. We'll have our own chapels."
+No, don't, don't. It's consoling. In fact, these are good people who decided that, like Mary Magdalene, they had taken away the body of the Lord and they couldn't find it, and they wanted valid priests to say valid masses and administer valid sacraments, and they don't want some person organizing them with enneagrams or promoting remote viewing in their sermons or advocating completely pornographic sex ed for their children in the schools. Somebody said, "No, we won't do that. We'll have our own homeschooling. We'll have our own chapels."
 
 [02:42:40] Art Bell:  
 So, are we close to a day then when everything is upside down and inside out, including including the church. That's the quickening.
@@ -2756,7 +2756,7 @@ I the Church has not spoken on that then.
 Yeah.
 
 [03:13:10] Malachi Martin:  
-And you see, I must have some authentic voice saying to me, " Now, looky, this is good. This is bad. We don't know about this, you know." And that the Church has not spoken about those other things.
+And you see, I must have some authentic voice saying to me, "Now, looky, this is good. This is bad. We don't know about this, you know." And that the Church has not spoken about those other things.
 
 [03:13:22] Caller 13 (Shane):  
 Yeah.
@@ -2987,7 +2987,7 @@ Okay. but what it says is goes along the line of what Ed Dames said about us bei
 And
 
 [03:17:26] Caller 15 (Mike):  
-So it starts off. It was from a weekly, or you know, like a weekly paper, entertainment paper, and it was there one week and didn't show up the next. And it's from 1993. Anyways, starts off: " Our present civilization is about to be recycled, spaded under."
+So it starts off. It was from a weekly, or you know, like a weekly paper, entertainment paper, and it was there one week and didn't show up the next. And it's from 1993. Anyways, starts off: "Our present civilization is about to be recycled, spaded under."
 
 [03:17:42] Art Bell:  
 Well, that sounds just like the Heaven's Gate stuff.

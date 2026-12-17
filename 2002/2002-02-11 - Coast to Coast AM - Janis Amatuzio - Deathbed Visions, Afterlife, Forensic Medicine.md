@@ -391,7 +391,7 @@ Boy, that is warm. Yeah. That area.
 Yes.
 
 [00:41:59] Art Bell:  
-Is that an unfair phrase? I said " speaker for the dead." I once read a book. It's one of my favorite books called " Speaker for the Dead." Doesn't relate exactly to forensic anything, but it just works so well. It seems to me for what you do.
+Is that an unfair phrase? I said " speaker for the dead." I once read a book. It's one of my favorite books called "Speaker for the Dead." Doesn't relate exactly to forensic anything, but it just works so well. It seems to me for what you do.
 
 [00:42:14] Janis Amatuzio:  
 That's an excellent way to put it. We really do speak for the dead, and that's an old phrase. They say because the dead can no longer speak for themselves, but I think the importance is who we speak to, and we have to speak to law enforcement, to physicians, to the county attorneys, but most of all to the families.
@@ -454,7 +454,7 @@ You know, they're always these death investigators are always so much more attra
 I don't think that we understand, or at least the general public, a great deal about the process of death itself. It's something most people cringe about and don't want to talk about. And I would imagine that I mean when you bring up what you do in social circles, how does that go over? Sometimes not as well as you hope, I suppose.
 
 [00:47:09] Janis Amatuzio:  
-Well, sometimes it's an absolute conversation stopper. And of course, though there's this incredible fascination with death, and what we do is so public that many times people say, " Oh, so you handled such and such a case," and I'll say, " Yes, I did," but you know, I can't really talk about it-not the specifics of it. But the comment I get most frequently is, " How do you do that work? How do you do that work and not get depressed about it?"
+Well, sometimes it's an absolute conversation stopper. And of course, though there's this incredible fascination with death, and what we do is so public that many times people say, "Oh, so you handled such and such a case," and I'll say, "Yes, I did," but you know, I can't really talk about it-not the specifics of it. But the comment I get most frequently is, "How do you do that work? How do you do that work and not get depressed about it?"
 
 [00:47:40] Art Bell:  
 Okay, can I ask that? Yeah. How?
@@ -610,13 +610,13 @@ Our office investigates deaths, and back in 1995, I had a case that was really o
 Wow.
 
 [01:04:33] Janis Amatuzio:  
-She was stunned, and she said that Greg appeared distraught. And she did what she always did for him; she comforted him, and she said, " What's wrong?" And he said, " I'm so upset that I've caused my family such distress." And then suddenly, he was gone.
+She was stunned, and she said that Greg appeared distraught. And she did what she always did for him; she comforted him, and she said, "What's wrong?" And he said, "I'm so upset that I've caused my family such distress." And then suddenly, he was gone.
 
 [01:04:55] Art Bell:  
 Oh my God!
 
 [01:04:56] Janis Amatuzio:  
-But three nights later, Sheila and Sheila didn't do anything; didn't call anyone. She said her bedroom filled with a gentle light. There was a presence. She woke up, and Gregory was standing by the bed, and this time he was calm. He was clear, and he said to her, " Would you tell my mother that I am fine, that I love her, and I am with Vernie now?" Now, you know, I'm talking to the mother, and I said, " She said, Doctor, what do you think this means?" And I said, " Well, who is Vernie?" You know, because I got to tell you, as I'm writing this down, the hairs are standing up on my arms.
+But three nights later, Sheila and Sheila didn't do anything; didn't call anyone. She said her bedroom filled with a gentle light. There was a presence. She woke up, and Gregory was standing by the bed, and this time he was calm. He was clear, and he said to her, "Would you tell my mother that I am fine, that I love her, and I am with Vernie now?" Now, you know, I'm talking to the mother, and I said, "She said, Doctor, what do you think this means?" And I said, "Well, who is Vernie?" You know, because I got to tell you, as I'm writing this down, the hairs are standing up on my arms.
 
 [01:05:39] Art Bell:  
 Sure.
@@ -634,13 +634,13 @@ And she says, " Well, Vernie is my mother." And she said, " My mother died two y
 Oh boy.
 
 [01:06:11] Janis Amatuzio:  
-And she says, " Doctor, what do you think this means?" And you know, I'm real well aware that I am an appointed county official, and if I start doing dream interpretation, I won't have a job for very long. And I said, " Well, Mrs. Barry," said, " What do you think this means?"
+And she says, "Doctor, what do you think this means?" And you know, I'm real well aware that I am an appointed county official, and if I start doing dream interpretation, I won't have a job for very long. And I said, "Well, Mrs. Barry," said, "What do you think this means?"
 
 [01:06:29] Art Bell:  
 A good answer.
 
 [01:06:30] Janis Amatuzio:  
-That is the most important thing. Is what this means to you? And she said, " Well, to tell you the truth, doctor, at first I didn't know, but now I am very peaceful. It's given me hope." She said, " I know that we will meet again soon." And she said, " As a matter of fact, she says my husband and I put on his gravestone the words, ' We will meet again one fine day.'"
+That is the most important thing. Is what this means to you? And she said, "Well, to tell you the truth, doctor, at first I didn't know, but now I am very peaceful. It's given me hope." She said, "I know that we will meet again soon." And she said, "As a matter of fact, she says my husband and I put on his gravestone the words, ' We will meet again one fine day.'"
 
 [01:06:57] Art Bell:  
 Oh, that's great. Oh, my.
@@ -726,7 +726,7 @@ Let me tell you the rest of this. She says she was overwhelmed, and she said, yo
 Of course.
 
 [01:15:48] Janis Amatuzio:  
-She said, " As far-fetched as this is," she said, " Doctor." He then laid down in bed next to me, wrapped his arms around me. I felt the weight of his body and the warmth of his body, and I slept soundly and contentedly for the first time since his death.
+She said, "As far-fetched as this is," she said, "Doctor." He then laid down in bed next to me, wrapped his arms around me. I felt the weight of his body and the warmth of his body, and I slept soundly and contentedly for the first time since his death.
 
 [01:16:08] Art Bell:  
 Wow.
@@ -846,7 +846,7 @@ I will. I will.
 All right. You have other stories. A man who died following some sort of procedure on his chest.
 
 [01:26:23] Janis Amatuzio:  
-Yes. Yes. I have. I have an interesting story, and I, you know, you and I, and I'm sure so many of your listeners agree that these stories aren't new. But whenever we can hear how it applies to living, I think that's probably one of the most valuable lessons we can learn from these. And I have a story that I heard, you know, first person, when I was an intern, some twenty some years ago, that was quite astonishing to me because of what this man had learned, this was during the time when I was on 36 hours and off 12, and on 36 off 12, as many interns are. I was internal medicine at the time, and I got called about 2:30 in the morning to restart a intravenous catheter in a man. And I remember how very tired I was at 2:30 in the morning, having been up all day. You know, I said to the nurse, "Oh, would you just hot pack his arm and call me back in a half hour?" And of course, that's the quickest half hour. The nurse came in the room, not only awakened me but turned the light on and said, "Get up now and go start that IV." So I did. You know, the nurses give you orders and you follow. And so I remember going down the hall, and there's a certain intimacy to 3:00 a.m. It was on a ward where each room had two beds, and his bed was the closest to the hall. The curtain was drawn. There was a little light, and I remember looking in on him. And this man was so swollen that my heart sank. The only thing bright about him were his eyes, and his left arm was hot packed. And I pulled the dressings off, and I began to palpate for a vein. And as I was palpating intently, I have to tell you, I wasn't my usual perky, chatty self. I was much quieter, and this man looked at me and he said, " I'm so sorry you had to get up." And I said, " That's okay. You know, it's my job." And a few moments went by, and he said, " You know, Doc, I died once." Now this was 1977. This was before any of the movies, any you know Melvin Morse's books, any of that. And I thought to myself, " Oh, I've got a wild one here. I've got a live wire. I don't know what this means, but I said, ' Yeah, sure, you did.'" And he says, " You don't believe me, do you?" And I said, " I'm really not sure what to make of that statement." And he said, " Well, let me tell you." And he proceeded to tell me this astonishing story. When he had had a filter put in his inferior vena cava because of all the blood clots in his legs that kept going to his lungs, the surgery was long. It was intensive, and after the surgery, he was wheeled into the post-anesthesia recovery room. And he said he can remember the nurse squeezing his shoulder and trying to awaken him, and that he had trouble coming to. And he said the next thing that happened was that he says, " Doc, I left my body." And I remember going, " Yeah, right. How did you do that?" And he said, " Right to the top of my head."
+Yes. Yes. I have. I have an interesting story, and I, you know, you and I, and I'm sure so many of your listeners agree that these stories aren't new. But whenever we can hear how it applies to living, I think that's probably one of the most valuable lessons we can learn from these. And I have a story that I heard, you know, first person, when I was an intern, some twenty some years ago, that was quite astonishing to me because of what this man had learned, this was during the time when I was on 36 hours and off 12, and on 36 off 12, as many interns are. I was internal medicine at the time, and I got called about 2:30 in the morning to restart a intravenous catheter in a man. And I remember how very tired I was at 2:30 in the morning, having been up all day. You know, I said to the nurse, "Oh, would you just hot pack his arm and call me back in a half hour?" And of course, that's the quickest half hour. The nurse came in the room, not only awakened me but turned the light on and said, "Get up now and go start that IV." So I did. You know, the nurses give you orders and you follow. And so I remember going down the hall, and there's a certain intimacy to 3:00 a.m. It was on a ward where each room had two beds, and his bed was the closest to the hall. The curtain was drawn. There was a little light, and I remember looking in on him. And this man was so swollen that my heart sank. The only thing bright about him were his eyes, and his left arm was hot packed. And I pulled the dressings off, and I began to palpate for a vein. And as I was palpating intently, I have to tell you, I wasn't my usual perky, chatty self. I was much quieter, and this man looked at me and he said, "I'm so sorry you had to get up." And I said, "That's okay. You know, it's my job." And a few moments went by, and he said, "You know, Doc, I died once." Now this was 1977. This was before any of the movies, any you know Melvin Morse's books, any of that. And I thought to myself, "Oh, I've got a wild one here. I've got a live wire. I don't know what this means, but I said, ' Yeah, sure, you did.'" And he says, "You don't believe me, do you?" And I said, "I'm really not sure what to make of that statement." And he said, "Well, let me tell you." And he proceeded to tell me this astonishing story. When he had had a filter put in his inferior vena cava because of all the blood clots in his legs that kept going to his lungs, the surgery was long. It was intensive, and after the surgery, he was wheeled into the post-anesthesia recovery room. And he said he can remember the nurse squeezing his shoulder and trying to awaken him, and that he had trouble coming to. And he said the next thing that happened was that he says, "Doc, I left my body." And I remember going, "Yeah, right. How did you do that?" And he said, "Right to the top of my head."
 
 [01:29:50] Art Bell:  
 Oh, really? Really?
@@ -882,7 +882,7 @@ Yes, it changes the whole way of thinking. I mean, maybe life is perfectly safe,
 By all means.
 
 [01:32:16] Janis Amatuzio:  
-Said, when the two of them got so frustrated they couldn't communicate with any of those who were resuscitating them, he said, " You know, we just decided to leave." And I said to him, " And how did you do that?" I said, " Did you go through the door?" And he said, " No, doc. We went through the wall." And I said, " And how did you do that?" He said, " Doc, we thought our way through."
+Said, when the two of them got so frustrated they couldn't communicate with any of those who were resuscitating them, he said, "You know, we just decided to leave." And I said to him, "And how did you do that?" I said, "Did you go through the door?" And he said, "No, doc. We went through the wall." And I said, "And how did you do that?" He said, "Doc, we thought our way through."
 
 [01:32:36] Art Bell:  
 Whoa.
@@ -894,7 +894,7 @@ He says, " I was in the waiting room and I could feel all of the love that the p
 That I couldn't stay.
 
 [01:34:17] Janis Amatuzio:  
-That I couldn't stay. He said, " The other guy," and I said, " Yes." He said, " The other guy. He got to go on, and I had to come back."
+That I couldn't stay. He said, "The other guy," and I said, "Yes." He said, "The other guy. He got to go on, and I had to come back."
 
 [01:34:29] Art Bell:  
 Does he remember how this? Maybe there aren't words you can put to it, but I mean, was there? Was it in some way related to him, or?
@@ -960,7 +960,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 It is indeed, and you should know who you're listening to if you're joining us late. Dr. Janis Amatuzio, who is a forensic medicine type person, M.E. actually, has developed many courses and topics like death investigation, forensic nursing, forensic medicine, and mortuary science. Dr. Amatuzio serves as coroner and regional resource for multiple counties in Minnesota and Wisconsin. She's a heavyweight in her field, and she's got some very interesting views. Dr. Amatuzio's book is "Forever Ours," a forensic pathologist's perspective on immortality and living. And, Doctor, how is this being greeted by your colleagues as matter of interest?
 
 [01:40:05] Janis Amatuzio:  
-Well, that's quite interesting. Most of my colleagues have accepted it pretty well, particularly the physicians here at the hospital and several other of the forensic pathologists. But I have had two rather different reactions. One of them was a very good friend of mine, a coroner in another county. And when I had lunch with him the other day. He said, " Oh, Janis." He said, " Thank you for the beautiful book and the inscription in it." But he says, " You know, I don't believe a word of it." Oh, I said, " Really? What do you think?" And he said, " Well, I think when we die, we're all roadkill."
+Well, that's quite interesting. Most of my colleagues have accepted it pretty well, particularly the physicians here at the hospital and several other of the forensic pathologists. But I have had two rather different reactions. One of them was a very good friend of mine, a coroner in another county. And when I had lunch with him the other day. He said, "Oh, Janis." He said, "Thank you for the beautiful book and the inscription in it." But he says, "You know, I don't believe a word of it." Oh, I said, "Really? What do you think?" And he said, "Well, I think when we die, we're all roadkill."
 
 [01:40:44] Art Bell:  
 Huh.
@@ -1070,7 +1070,7 @@ I had a sheriff in a rural county when I was meeting with him after we had a eld
 Drowned.
 
 [01:52:48] Janis Amatuzio:  
-Yes. And I wondered what really happened. And the county attorney leaned over and said, " Well, you grew up on Clearwater Lake, didn't you?" The sheriff said, " Yes, my brother and I spent every waking moment of the summer swimming there."
+Yes. And I wondered what really happened. And the county attorney leaned over and said, "Well, you grew up on Clearwater Lake, didn't you?" The sheriff said, "Yes, my brother and I spent every waking moment of the summer swimming there."
 
 [01:53:00] Art Bell:  
 Huh.
@@ -1082,7 +1082,7 @@ He said there was a lifeguard tower. It had four legs, and each of the legs was 
 Wow!
 
 [01:54:46] Janis Amatuzio:  
-He said, " I wondered if things were just so stunningly vivid and bright there that everything here seemed a little dull." And then he turned to me and he said, " You know, Doc, I know you're the coroner. I know you see death every day, and it bothers lots of folks. But I'm not afraid of death after what happened." He said, " Dying, that's easy. It's living that counts."
+He said, "I wondered if things were just so stunningly vivid and bright there that everything here seemed a little dull." And then he turned to me and he said, "You know, Doc, I know you're the coroner. I know you see death every day, and it bothers lots of folks. But I'm not afraid of death after what happened." He said, "Dying, that's easy. It's living that counts."
 
 [01:55:09] Art Bell:  
 And it's living that's hard.
@@ -1112,13 +1112,13 @@ Yeah, yeah,
 The creator. But there is some sort of continuation that seems to occur.
 
 [01:56:38] Janis Amatuzio:  
-It's so overwhelming, and it's so common. I just two weeks ago spoke with a woman. Her 38-year-old husband had died. He was an alcoholic, had alcoholic liver disease and hepatitis B, and he wouldn't stop drinking. And here he was, you know, dying, and I called to tell her the results of the autopsy and toxicology tests. And when I had finished talking with her, she said, " Doc, can I tell you something?" It doesn't happen that often, but I said, " Go ahead." And she said, " You know, I was in bed with him when he died, and just before he died, he looked up at the ceiling and he said, ' Do you see that light?'" And she said, " No." And she said, he said, " Wow, it's beautiful." He said, " Lori, I have no pain. I have found what no drug would ever do for me. This is what I have waited for all my life."
+It's so overwhelming, and it's so common. I just two weeks ago spoke with a woman. Her 38-year-old husband had died. He was an alcoholic, had alcoholic liver disease and hepatitis B, and he wouldn't stop drinking. And here he was, you know, dying, and I called to tell her the results of the autopsy and toxicology tests. And when I had finished talking with her, she said, "Doc, can I tell you something?" It doesn't happen that often, but I said, "Go ahead." And she said, "You know, I was in bed with him when he died, and just before he died, he looked up at the ceiling and he said, ' Do you see that light?'" And she said, "No." And she said, he said, "Wow, it's beautiful." He said, "Lori, I have no pain. I have found what no drug would ever do for me. This is what I have waited for all my life."
 
 [01:57:42] Art Bell:  
 Then he died.
 
 [01:57:43] Janis Amatuzio:  
-And he died with his eyes wide open, and I listened, and she said, " What do you think?" And I said, " Well, what does this mean to you?" And she, interestingly, said. She paused a minute and she composed herself and took a moment to pull it together, and she said, " Doctor, I've always believed in God and heaven before, but now I know, I have no doubt, and I will love Him forever for that."
+And he died with his eyes wide open, and I listened, and she said, "What do you think?" And I said, "Well, what does this mean to you?" And she, interestingly, said. She paused a minute and she composed herself and took a moment to pull it together, and she said, "Doctor, I've always believed in God and heaven before, but now I know, I have no doubt, and I will love Him forever for that."
 
 [01:58:15] Art Bell:  
 Something, Doctor. Hold on. When we get back, I'll tell you what. During the break, if you can read some of that study, if you have an opportunity to, and maybe we can get your comments on it when we get back. Stay right there. My guest is an M.E. She's Dr. Janis Amatuzio. She's got a book you might want to read it after hearing all of this. Miracles. That's a separate and also very interesting topic, isn't it? Her book, once again, is Forever Ours: A Forensic Pathologist's Perspective on Immortality and Living. And there's a link, of course, from my website. I presume `Amazon.com` and all the usual places. From the High Desert. I'm Art Bell. When we get back, we'll go to the phone.

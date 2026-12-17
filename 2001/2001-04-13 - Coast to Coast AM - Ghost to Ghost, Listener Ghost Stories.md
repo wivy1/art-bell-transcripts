@@ -37,7 +37,7 @@ Every summer I go and I live in a tent in a campground. One night I'm sitting th
 Yeah, a lot of men Texas look like that.
 
 [00:09:34] Caller 1:  
-He had two stickers on the fender skirts. One said America, land of the free, as long as you do what you're told. The other one had a. The other one had a picture of Mount Rushmore, and a picture of Reagan smiling with a tooth that was sparkling, and said, " Don't believe any of them." Anyways, we're sitting there talking. I gave the guy supper.
+He had two stickers on the fender skirts. One said America, land of the free, as long as you do what you're told. The other one had a. The other one had a picture of Mount Rushmore, and a picture of Reagan smiling with a tooth that was sparkling, and said, "Don't believe any of them." Anyways, we're sitting there talking. I gave the guy supper.
 
 [00:09:57] Art Bell:  
 If you're going to give me this kind of detail all the way through, we don't have enough show to do this.
@@ -85,7 +85,7 @@ And
 Generally, yes. And they were up against the wall usually.
 
 [00:12:24] Caller 2:  
-Well, anyway, these two people looked kind of. They were dressed in white clothes. And they were just a few feet in front of me. And all of a sudden, I heard this voice out of nowhere. It says, " Only fools pay." And I was just looking around, and there was nobody there that said that.
+Well, anyway, these two people looked kind of. They were dressed in white clothes. And they were just a few feet in front of me. And all of a sudden, I heard this voice out of nowhere. It says, "Only fools pay." And I was just looking around, and there was nobody there that said that.
 
 [00:12:43] Art Bell:  
 And maybe it was a voice in your own head.
@@ -130,7 +130,7 @@ I don't suppose when you sold that house that you disclosed to this happy little
 Well, at the time I wasn't old enough to have that kind of contact to give that information, but
 
 [00:15:33] Art Bell:  
-You mean you didn't say, " Mommy, Daddy, you've got to tell them."
+You mean you didn't say, "Mommy, Daddy, you've got to tell them."
 
 [00:15:36] Caller 3 (Frank):  
 Well, actually, I have a grandmother who was babysitting that that evening, and she does remember me running out of my room screaming, but yeah.
@@ -412,7 +412,7 @@ Yeah.
 But if Jesus does that really drive these things away, or is it just the command. You're a command. Your mental command to be gone.
 
 [00:32:19] Caller 7 (Anita):  
-Yeah, but before that, my husband had seen a big figure in our doorway of the bedroom. He just saw the form of it, and this was like probably a couple months before my experience. And then it went away. And then a couple nights later, he woke up and it was right in his face. And he goes, " What do you want?" And it says, " I want you." And he just laid there. He was just frozen. And then I woke up too, and he was just drenched in sweat.
+Yeah, but before that, my husband had seen a big figure in our doorway of the bedroom. He just saw the form of it, and this was like probably a couple months before my experience. And then it went away. And then a couple nights later, he woke up and it was right in his face. And he goes, "What do you want?" And it says, "I want you." And he just laid there. He was just frozen. And then I woke up too, and he was just drenched in sweat.
 
 [00:32:51] Art Bell:  
 My God, you mean you both saw him, or you when you woke you saw him drenched in sweat, huh?
@@ -493,7 +493,7 @@ And so, what in the world do you suppose happened to it when it burned?
 I don't know. That's what I've always wondered. That's had me puzzled because you know we were having so many weird things happen here, and then all of a sudden, it's gone.
 
 [00:35:43] Art Bell:  
-Well, a lot of people in the audience scoff at this kind of thing, and they say, " Ah, baloney, stories, made up stories." Not made up, is it?
+Well, a lot of people in the audience scoff at this kind of thing, and they say, "Ah, baloney, stories, made up stories." Not made up, is it?
 
 [00:35:51] Caller 7 (Anita):  
 No, no, none of it.
@@ -526,7 +526,7 @@ I certainly do, sir.
 Let her in.
 
 [00:36:38] Caller 8:  
-I have. Okay. So, I was in my house in Plymouth, New Hampshire, where I actually rented the apartment above an accounting office, and at one night at about ten o'clock at night, all of a sudden I heard some loud noise, which sounded like somebody was down there slamming one of the doors. Then I heard what sounded like somebody going into a file cabinet and just ripping through the files, like you could just hear papers flying through. Yep. And then, and I was scared. I said, " Well, I'm," I yelled down to it. I said, " Who's down there?" And I said, " I have a gun up here." And no response. Just started tearing through them even more. So I went and I called the local police. They showed up in three minutes. The noise stopped pretty much right as they showed up. I went out and, you know greeted them and they were like, well, what's going on? And they went and they checked all the doors to make sure nobody had broken in. And then you know, sure enough, they said, oh, there's nobody in there. They shine their lights in there, whatever, and they left. Well, the next morning, or later that night, I heard nothing more. But then you know, the next morning, the accountant came in and said, I went down there and said to her, this was my landlord. I said, you know, I thought I have to tell you, I called the police last night. I thought someone had broken in and been going through your files. She was like, well, nothing's out of order. And she's like, that's really weird because I couldn't tell. It felt like somebody was holding the door when I tried to come in this morning.
+I have. Okay. So, I was in my house in Plymouth, New Hampshire, where I actually rented the apartment above an accounting office, and at one night at about ten o'clock at night, all of a sudden I heard some loud noise, which sounded like somebody was down there slamming one of the doors. Then I heard what sounded like somebody going into a file cabinet and just ripping through the files, like you could just hear papers flying through. Yep. And then, and I was scared. I said, "Well, I'm," I yelled down to it. I said, "Who's down there?" And I said, "I have a gun up here." And no response. Just started tearing through them even more. So I went and I called the local police. They showed up in three minutes. The noise stopped pretty much right as they showed up. I went out and, you know greeted them and they were like, well, what's going on? And they went and they checked all the doors to make sure nobody had broken in. And then you know, sure enough, they said, oh, there's nobody in there. They shine their lights in there, whatever, and they left. Well, the next morning, or later that night, I heard nothing more. But then you know, the next morning, the accountant came in and said, I went down there and said to her, this was my landlord. I said, you know, I thought I have to tell you, I called the police last night. I thought someone had broken in and been going through your files. She was like, well, nothing's out of order. And she's like, that's really weird because I couldn't tell. It felt like somebody was holding the door when I tried to come in this morning.
 
 [00:38:16] Art Bell:  
 Oh, really?
@@ -748,19 +748,19 @@ New York. This is Russ. This is my first time call, and I have something that ha
 Okay.
 
 [00:50:39] Caller 10 (Russ):  
-And what happened was I was running around the house after my sister. My sister was eight. I was four, and I couldn't catch up to her, and she ran down the basement stairs. I ran down there after her, and she's running around the basement and she's laughing, and I'm trying to catch up to her, and as I was trying to get her. The basement-I saw the basement door open, and so I-I said, " Down the heck with it!" You know, and I ran up the basement steps to go outside. And when I got to the top of the steps, I noticed my sister was in the backyard playing, and I looked down the stairs and I said, " Well, she's out there playing. Then who's laughing downstairs?" But you know, at four years old, you know, who really-you know-thinks of anything scary?
+And what happened was I was running around the house after my sister. My sister was eight. I was four, and I couldn't catch up to her, and she ran down the basement stairs. I ran down there after her, and she's running around the basement and she's laughing, and I'm trying to catch up to her, and as I was trying to get her. The basement-I saw the basement door open, and so I-I said, "Down the heck with it!" You know, and I ran up the basement steps to go outside. And when I got to the top of the steps, I noticed my sister was in the backyard playing, and I looked down the stairs and I said, "Well, she's out there playing. Then who's laughing downstairs?" But you know, at four years old, you know, who really-you know-thinks of anything scary?
 
 [00:51:27] Art Bell:  
 Yeah, of course not. You don't.
 
 [00:51:29] Caller 10 (Russ):  
-You know, so then I just went outside and I-I continued to play. That was the first thing that happened. And as I got older, my father would yell up the stairs at me and wake me up around two o'clock in the morning and say, " What are you doing up there? Get to sleep." So I said, " You just woke me up." So,
+You know, so then I just went outside and I-I continued to play. That was the first thing that happened. And as I got older, my father would yell up the stairs at me and wake me up around two o'clock in the morning and say, "What are you doing up there? Get to sleep." So I said, "You just woke me up." So,
 
 [00:51:54] Art Bell:  
 So something was going on around.
 
 [00:51:55] Caller 10 (Russ):  
-He said he heard walking around. He says, " You're walking around up there." I says, " I'm not walking around." I says, " You just woke me up." So now years go by, and I'm in the kitchen, and he's in bed sleeping, and my brother is upstairs sleeping now in that room, and I heard walking around, and I went by the stairs and I says, " Jimmy, what are you doing? What are you doing?" You know, so I went upstairs, and my brother was sound asleep, so I got a chill one up my back, and I says, " Geez, this is what my father's been hearing all these years, you know."
+He said he heard walking around. He says, "You're walking around up there." I says, "I'm not walking around." I says, "You just woke me up." So now years go by, and I'm in the kitchen, and he's in bed sleeping, and my brother is upstairs sleeping now in that room, and I heard walking around, and I went by the stairs and I says, "Jimmy, what are you doing? What are you doing?" You know, so I went upstairs, and my brother was sound asleep, so I got a chill one up my back, and I says, "Geez, this is what my father's been hearing all these years, you know."
 
 [00:52:31] Art Bell:  
 There you are.
@@ -772,13 +772,13 @@ And so that's been going on for you know that happened that that went on for qui
 Have you ever seen anything?
 
 [00:52:41] Caller 10 (Russ):  
-Yes, I did. Yes, I did. Scared the hell out of me too. I was around 15, I would think. And we had a whole we had company over the house. It was a party for some reason. I don't know what it was, but anyway, there was a lot of people in the house. And I was coming out of the bathroom, and directly across from the bathroom is my mother's bedroom, you know, my parents' bedroom. And so as a you know as I opened the door to come out, I saw a woman standing in the bedroom at the edge of the bed in a long white gown. I couldn't make the face out, but she was. It was. It was just beautiful. That's all I can remember. It was just beautiful. And I went into the kitchen and I said to my mother, I says, " Who's the lady inside in the bedroom with a long white gown on?"
+Yes, I did. Yes, I did. Scared the hell out of me too. I was around 15, I would think. And we had a whole we had company over the house. It was a party for some reason. I don't know what it was, but anyway, there was a lot of people in the house. And I was coming out of the bathroom, and directly across from the bathroom is my mother's bedroom, you know, my parents' bedroom. And so as a you know as I opened the door to come out, I saw a woman standing in the bedroom at the edge of the bed in a long white gown. I couldn't make the face out, but she was. It was. It was just beautiful. That's all I can remember. It was just beautiful. And I went into the kitchen and I said to my mother, I says, "Who's the lady inside in the bedroom with a long white gown on?"
 
 [00:53:34] Art Bell:  
 This and sometimes could be a really bad thing to go tell mom.
 
 [00:53:38] Caller 10 (Russ):  
-Well, well, she. Anyway, yeah, yeah. Well, she said, " I know what you're saying, the bride and all that stuff." But no, yeah. She says, " No, there's nobody here, and there's no one in the house with a long white gown on." So I says, " I'm telling you, there's someone in your bedroom. There, she's standing there at the edge of the bed, and she's looking out towards the hallway." And so we went in there, and of course there was nobody in there. And I, and from that point, whenever every whenever I went past her door, I would never look in. Thank you. But you know, because I did not want to see that woman again. Then there was one time where I came home from work pretty late, and I walked in the house, and I it was dark, and I said Ma, I said you home? Because I heard the TV on in the den, and she always kept the lights out. She just kept the den lights on, and sure, you know, with the TV on. So she goes, I'm home. So I thought okay, I walked inside, and I walked in the den, and there was no damn TV on, and there was nobody home. So I flew out the door. I mean, I got these chills that went crazy. I just like shot out that door. Then I was sleeping.
+Well, well, she. Anyway, yeah, yeah. Well, she said, "I know what you're saying, the bride and all that stuff." But no, yeah. She says, "No, there's nobody here, and there's no one in the house with a long white gown on." So I says, "I'm telling you, there's someone in your bedroom. There, she's standing there at the edge of the bed, and she's looking out towards the hallway." And so we went in there, and of course there was nobody in there. And I, and from that point, whenever every whenever I went past her door, I would never look in. Thank you. But you know, because I did not want to see that woman again. Then there was one time where I came home from work pretty late, and I walked in the house, and I it was dark, and I said Ma, I said you home? Because I heard the TV on in the den, and she always kept the lights out. She just kept the den lights on, and sure, you know, with the TV on. So she goes, I'm home. So I thought okay, I walked inside, and I walked in the den, and there was no damn TV on, and there was nobody home. So I flew out the door. I mean, I got these chills that went crazy. I just like shot out that door. Then I was sleeping.
 
 [00:54:54] Art Bell:  
 And we don't have a lot of time now, so.
@@ -790,7 +790,7 @@ Okay. All right. I was sleeping in my room and the whole light was on. This was 
 Oh, we know what they are. And we know what they are.
 
 [00:55:26] Caller 10 (Russ):  
-Yeah, well, I'm going to tell you something, Art. They were standing outside my door, and then I couldn't believe what I was seeing. I said, " I'm fully awake here." You know, I was rubbing my eyes. I said, " What the heck is that?" And I looked over again, and now they were in the door. They were about a foot inside the door. So I just laid down straight. I could not believe what I was seeing. I just wouldn't, you know, I just would not believe that there was something in the room. And with that, something grabbed my feet, and I shot up through the covers, and I went for the light, and I put it on, and there was nothing in the room.
+Yeah, well, I'm going to tell you something, Art. They were standing outside my door, and then I couldn't believe what I was seeing. I said, "I'm fully awake here." You know, I was rubbing my eyes. I said, "What the heck is that?" And I looked over again, and now they were in the door. They were about a foot inside the door. So I just laid down straight. I could not believe what I was seeing. I just wouldn't, you know, I just would not believe that there was something in the room. And with that, something grabbed my feet, and I shot up through the covers, and I went for the light, and I put it on, and there was nothing in the room.
 
 [00:56:02] Art Bell:  
 Yeah, physically grabbing your feet. Something grabbed my. Now that would scare the hell out of you. I agree with you. Thank you very much. Bad enough to see things, hear things, walking about, and then see things, but the line is drawn at the grabbing of the feet. If something physically yanks on you, that means it's strong enough to have manifested itself physically in this world, and if it wants you, it's going to have you. East of the Rockies, you're on the air.
@@ -871,7 +871,7 @@ You mean that we're giving you messages on the Ouija board?
 Yeah, for real.
 
 [01:02:48] Art Bell:  
-Now let me guess. The Ouija board probably said, " How muddy the water is gray."
+Now let me guess. The Ouija board probably said, "How muddy the water is gray."
 
 [01:02:54] Caller 12 (JD):  
 No, that was Art Bell on East and West in the Rockies. No, that. No, they were four years old and seven, and the four-year-old absolutely despised me. He didn't even know how to spell. He knew how to say like a few curse words.
@@ -880,7 +880,7 @@ No, that was Art Bell on East and West in the Rockies. No, that. No, they were f
 I gotcha.
 
 [01:03:11] Caller 12 (JD):  
-But anyway, moving on. This four-year-I mean, really-despised me, and my you know hair was standing up by my arms. I was like, I don't like this. This is weird. So there were these two boys, and they, the older one who was seven years old, explained that they, when somebody lived there about 12 years ago, they were not supposed to be hanging out there. But there was a very high wall on the other side of the pool, and they went, and the little four-year-old fell, and the seven year old jumped in to save him, and the four year old dragged him under. They both drowned. So they told us this on the Ouija board. So the next day, the girl's sister came over to the house to hang out by the pool, and we were all out by the pool. She wasn't going to tell her dad either. And she said, " Hey Amy, did you know that two little boys drowned in this pool, and that's why it stood vacant for so long?" And we looked at each other. We didn't. I mean, we didn't tell her. So then here, I've never broken a bone in my body ever once, and I still haven't to this day. But the dad, all of a sudden, the next day, comes home from his you know London trip, days early. It's like he went there and turned around, and he shows up and found me there, and we were up in his master bedroom. Just you know, it was not pretty. Anyway, threw me out. But I was going out, and I ran out the back, and I was like in underwear and a T-shirt, and I went, oh no, no, no, no, the Ouija board, the Ouija board. If he finds the Ouija board, it was under the bed, so I ran back up and I got the Ouija board, and as I was running out, something tripped me. I mean, there was nothing there. I was running down the, but I broke my foot, and I've never broken anything, but I know that little brat, that little four year old, had tripped me. I mean, it was a panic situation. No, this is really real.
+But anyway, moving on. This four-year-I mean, really-despised me, and my you know hair was standing up by my arms. I was like, I don't like this. This is weird. So there were these two boys, and they, the older one who was seven years old, explained that they, when somebody lived there about 12 years ago, they were not supposed to be hanging out there. But there was a very high wall on the other side of the pool, and they went, and the little four-year-old fell, and the seven year old jumped in to save him, and the four year old dragged him under. They both drowned. So they told us this on the Ouija board. So the next day, the girl's sister came over to the house to hang out by the pool, and we were all out by the pool. She wasn't going to tell her dad either. And she said, "Hey Amy, did you know that two little boys drowned in this pool, and that's why it stood vacant for so long?" And we looked at each other. We didn't. I mean, we didn't tell her. So then here, I've never broken a bone in my body ever once, and I still haven't to this day. But the dad, all of a sudden, the next day, comes home from his you know London trip, days early. It's like he went there and turned around, and he shows up and found me there, and we were up in his master bedroom. Just you know, it was not pretty. Anyway, threw me out. But I was going out, and I ran out the back, and I was like in underwear and a T-shirt, and I went, oh no, no, no, no, the Ouija board, the Ouija board. If he finds the Ouija board, it was under the bed, so I ran back up and I got the Ouija board, and as I was running out, something tripped me. I mean, there was nothing there. I was running down the, but I broke my foot, and I've never broken anything, but I know that little brat, that little four year old, had tripped me. I mean, it was a panic situation. No, this is really real.
 
 [01:05:16] Art Bell:  
 Ah. Yeah, well, it's ghost night.
@@ -1090,7 +1090,7 @@ Okay. And before I get started, this is a good ghost story about my brother. I w
 All right. So you. So you are.
 
 [01:16:02] Caller 15:  
-Okay. My brother died a real violent death, and we were at his funeral, and he always told us that he'd believe in astral travel and out of body experience and practiced all that. And he told us he would find a way to tell us. So we're at the funeral home, and we're in a little room where there's a Coke machine and vending machines, and my brother Bill says, " Okay, Howard, if you're there, let us know." The lights in the room start flickering. The Coke machine flickers. Goes on about five or six minutes and stops. We talk to the guy who works there, and he says that's never happened before. He's never had any kind of problems like that in a funeral home. So we were thinking, okay, that might be a coincidence. We're leaving after the funeral, and he had an old pickup truck that was rust bucket, and we had worked on the radio on it for a long time, over a year, trying to get it to work.
+Okay. My brother died a real violent death, and we were at his funeral, and he always told us that he'd believe in astral travel and out of body experience and practiced all that. And he told us he would find a way to tell us. So we're at the funeral home, and we're in a little room where there's a Coke machine and vending machines, and my brother Bill says, "Okay, Howard, if you're there, let us know." The lights in the room start flickering. The Coke machine flickers. Goes on about five or six minutes and stops. We talk to the guy who works there, and he says that's never happened before. He's never had any kind of problems like that in a funeral home. So we were thinking, okay, that might be a coincidence. We're leaving after the funeral, and he had an old pickup truck that was rust bucket, and we had worked on the radio on it for a long time, over a year, trying to get it to work.
 
 [01:16:49] Art Bell:  
 Right.
@@ -1150,7 +1150,7 @@ And I forgot all about it. So when we got the film back, there's this giant whit
 Yes,
 
 [01:20:16] Caller 16:  
-And it was just-it was really overwhelming. And then I went and I showed this picture to a friend, and she said, " I never believed you about your ghost until I went and visited a friend who went to Santa Barbara and I walked to that graveyard." She said, " I-I just had to get out of there. It was-I was panicking."
+And it was just-it was really overwhelming. And then I went and I showed this picture to a friend, and she said, "I never believed you about your ghost until I went and visited a friend who went to Santa Barbara and I walked to that graveyard." She said, "I-I just had to get out of there. It was-I was panicking."
 
 [01:20:32] Art Bell:  
 Well, see now, there's another aspect. Thank you of all this that bothers me, and that is graveyards. Again, I'm-I'm going to say this, and I don't know how you all want to be disposed of when your time on Earth is gone, but graveyards don't sound too good to me. I mean, in terms of where I think I would like to go when my time comes, I'm leaning toward the ash idea. This graveyard thing-I don't know. Don't want to think that there's any consciousness left, and if there is, that it's stuck anywhere near a graveyard, because that wouldn't be a good place to spend a lot of after time. We're going to have our, by the way, our electronic voice phenomena people on again soon. They record voices in graveyards. So you see what I mean. Think about your own final disposal. Do you really, really want to be down six for at least part of the day. East of the Rockies, you're on the air. Hi.
@@ -1330,7 +1330,7 @@ Yes, it was just like I said. It was just a brief flash in my mind.
 Kind of like, listen very carefully. Maybe like a little piece of that, maybe.
 
 [01:30:27] Caller 19:  
-Oh, that brings chills to me because it was very similar to what I, saw and heard and felt. Anyways, I kind of turned to my left and I saw something flash out of the corner of my eye, and you know that really frightened me. And I turned to the right and kind of swung my feet out of bed, and I saw a figure move from our bathroom into the doorway, and I turned immediately looked to the doorway and saw a figure move. While that frightened me, I jumped out of bed, stood in the doorway, and I saw a figure running down the hallway. And at first, I thought this was my wife's son, but like I said, I trust my senses. I knew something wasn't wrong or wasn't right. So I go to my wife and push her off the bed and scream out, " There's somebody in the house! There's somebody in the house! Do something, honey!" I start running down the hallway, thinking that someone's trying to harm our children.
+Oh, that brings chills to me because it was very similar to what I, saw and heard and felt. Anyways, I kind of turned to my left and I saw something flash out of the corner of my eye, and you know that really frightened me. And I turned to the right and kind of swung my feet out of bed, and I saw a figure move from our bathroom into the doorway, and I turned immediately looked to the doorway and saw a figure move. While that frightened me, I jumped out of bed, stood in the doorway, and I saw a figure running down the hallway. And at first, I thought this was my wife's son, but like I said, I trust my senses. I knew something wasn't wrong or wasn't right. So I go to my wife and push her off the bed and scream out, "There's somebody in the house! There's somebody in the house! Do something, honey!" I start running down the hallway, thinking that someone's trying to harm our children.
 
 [01:31:17] Art Bell:  
 Sure.
@@ -1348,7 +1348,7 @@ And when I got in the hallway, a figure-a small figure, about the size of my son
 That's the one time you might do that-run in after something like that. If it ran into your child's room, you probably going after it.
 
 [01:31:51] Caller 19:  
-That's right. Well, the kicker this part is-is like I said, that kind of that made me believe. But after this happened, my wife came out and said, " You know, what did you see? What did you see?" And then she started getting scared, and she said, " Hold on, hold on." And it was like she was praying for a minute. She said, " Hold on," and then she calmed down and said, " Okay, it's gone." I said, " What is gone?" She says, " It," and I said, "What is?" She explained to me, to a T, the person I saw.
+That's right. Well, the kicker this part is-is like I said, that kind of that made me believe. But after this happened, my wife came out and said, "You know, what did you see? What did you see?" And then she started getting scared, and she said, "Hold on, hold on." And it was like she was praying for a minute. She said, "Hold on," and then she calmed down and said, "Okay, it's gone." I said, "What is gone?" She says, "It," and I said, "What is?" She explained to me, to a T, the person I saw.
 
 [01:32:20] Art Bell:  
 Well, I, okay, thank you. I don't dismiss that. I don't dismiss certainly the fact that prayer can make whatever it is go away. But I don't know that that means that. You know, we always. I think we think that that means it's erased. You know, whatever it was is now erased, as far as we're concerned, because it's gone. May not mean that at all. That thing is still somewhere. I mean, you just you didn't erase it, did you? Well, some of you would think so, or release it would be. Would maybe that'd be the word you'd use? Release it. All you know is it's gone, right? You don't know gone to where. You know gone. Nevertheless, a tactic. If it works, it works. Wildcard line, you're on the air.
@@ -1447,7 +1447,7 @@ Well, that figures. I mean, after all, with what you do. By the way, I'm going t
 Yeah, I saw that.
 
 [01:39:55] Art Bell:  
-So, yeah, that's very typical of what you're going to get involved in if you go traipsing and looking, trying to look this stuff up. Eventually, you're going to find it. I mean, if you go, if you really want to find it, and there are a lot of people who write to me and say, " Hey, how do I find a ghost? I'd like to experience this." Well, fine. There's lots of places you can go. You can go hang around graveyards if you want to. If you're real serious about it, sure, hang around graveyards. Listen to stories. There are houses and hotels that are haunted. There are many places you can go if you're really serious about it. But think real hard before you make your decision. Think really hard, because you might not like what you find. First time caller line, you're on the air. Hi. Hi.
+So, yeah, that's very typical of what you're going to get involved in if you go traipsing and looking, trying to look this stuff up. Eventually, you're going to find it. I mean, if you go, if you really want to find it, and there are a lot of people who write to me and say, "Hey, how do I find a ghost? I'd like to experience this." Well, fine. There's lots of places you can go. You can go hang around graveyards if you want to. If you're real serious about it, sure, hang around graveyards. Listen to stories. There are houses and hotels that are haunted. There are many places you can go if you're really serious about it. But think real hard before you make your decision. Think really hard, because you might not like what you find. First time caller line, you're on the air. Hi. Hi.
 
 [01:40:46] Caller 22 (Leonard):  
 This is Leonard in Seattle, listening to you on KOMO.
@@ -1480,7 +1480,7 @@ In all, I think something like 50, 55 people just murdered brutally in this one 
 Oh, I can indeed.
 
 [01:42:23] Caller 22 (Leonard):  
-So one Saturday afternoon, me and some of my buddies had had a couple of beers, and we were thinking, " Oh, what kind of trouble can we get into?" We thought we'd go and hey, let's go look at that old house, investigate it, see what we can see.
+So one Saturday afternoon, me and some of my buddies had had a couple of beers, and we were thinking, "Oh, what kind of trouble can we get into?" We thought we'd go and hey, let's go look at that old house, investigate it, see what we can see.
 
 [01:42:38] Art Bell:  
 Let's go catch some ghosts, Bubba.
@@ -1708,13 +1708,13 @@ I'm in skiing events, but I'm a twin. My parents died when my brother and I were
 Oh.
 
 [01:53:04] Caller 25:  
-And put his arms, put his arm around my shoulder, and he-and it's my grandfather, and he says, " Daniel's alive." Daniel's alive. And Daniel's my brother.
+And put his arms, put his arm around my shoulder, and he-and it's my grandfather, and he says, "Daniel's alive." Daniel's alive. And Daniel's my brother.
 
 [01:53:16] Art Bell:  
 I've got you. Yes.
 
 [01:53:17] Caller 25:  
-And I mean, I just froze. I didn't know what to think. And I sort of, the next day, I had convinced myself that, you know, I'm convincing myself that this is happening. Or, and I tried to blow it off. That night, I was sitting in my grandfather's den on the couch, and I can, I get a feeling, and I look over. I was just eating by myself, and I look over the door. My grandfather's there, and he says, " Daniel's alive, and he's trapped." And you got and you gotta go get him. And
+And I mean, I just froze. I didn't know what to think. And I sort of, the next day, I had convinced myself that, you know, I'm convincing myself that this is happening. Or, and I tried to blow it off. That night, I was sitting in my grandfather's den on the couch, and I can, I get a feeling, and I look over. I was just eating by myself, and I look over the door. My grandfather's there, and he says, "Daniel's alive, and he's trapped." And you got and you gotta go get him. And
 
 [01:54:02] Art Bell:  
 He's trapped.
@@ -1798,7 +1798,7 @@ All right. Remember the scene about the red eyes through the window?
 Yes.
 
 [01:58:56] Caller 26:  
-Okay. Out of that whole darn movie, that's the only thing that scared the you know what out of me. And anyhow, during my school years, going to college, I always thought there was a presence in my room and this kind of thing. And people say, " Well, you're just dreaming." Well, okay, but why is it when I wake up, it's always right at 3:15 in the morning, you know, just like in the movie. And I thought, nah, it's no big deal. Well, this went on and on, and like every other night, I'd always wake up right on the dot, and I had one of those illuminated clocks, 3:15 in the morning.
+Okay. Out of that whole darn movie, that's the only thing that scared the you know what out of me. And anyhow, during my school years, going to college, I always thought there was a presence in my room and this kind of thing. And people say, "Well, you're just dreaming." Well, okay, but why is it when I wake up, it's always right at 3:15 in the morning, you know, just like in the movie. And I thought, nah, it's no big deal. Well, this went on and on, and like every other night, I'd always wake up right on the dot, and I had one of those illuminated clocks, 3:15 in the morning.
 
 [01:59:27] Art Bell:  
 Yes.
@@ -1858,7 +1858,7 @@ I know. This is supposed to be a ghost story. Guess what? Look at the clock.
 I could have guessed.
 
 [02:00:39] Caller 26:  
-And oh, maybe a month or two later. Not the running or the chasing, but I'm laying in my bed, and yes, most people say, " Oh, you just fell asleep." Well, I'm staring at my door, and excuse me, my closet door. Like you were saying, you don't like your open door closet, right? And I don't know if I was hallucinating. I wasn't drunk, wasn't doing drugs, but I'm going to sleep. I thought, and boom, there's the eyes, just like that.
+And oh, maybe a month or two later. Not the running or the chasing, but I'm laying in my bed, and yes, most people say, "Oh, you just fell asleep." Well, I'm staring at my door, and excuse me, my closet door. Like you were saying, you don't like your open door closet, right? And I don't know if I was hallucinating. I wasn't drunk, wasn't doing drugs, but I'm going to sleep. I thought, and boom, there's the eyes, just like that.
 
 [02:01:04] Art Bell:  
 In the closet.
@@ -1900,7 +1900,7 @@ I have a ghost experience that changed my life.
 Oh well, they usually do. Go right. Go right ahead.
 
 [02:01:54] Caller 27:  
-I took a job as a custodian at a research center in the country, and my first night, this guy-he had a DUI, so he couldn't drive. He wanted me to take him home, and I said, " Yeah, I would." And we wound up coming home this back way, and he said that he didn't want me to go down this certain street, you know, for fear of ghosts or whatever.
+I took a job as a custodian at a research center in the country, and my first night, this guy-he had a DUI, so he couldn't drive. He wanted me to take him home, and I said, "Yeah, I would." And we wound up coming home this back way, and he said that he didn't want me to go down this certain street, you know, for fear of ghosts or whatever.
 
 [02:02:15] Art Bell:  
 Sure.
@@ -1924,7 +1924,7 @@ And it didn't signal. Then it put on its signal abruptly, and I was at the stopl
 Yes.
 
 [02:02:49] Caller 27:  
-And I got goosebumps. I started shivering, and my friend is just talking to me. He's holding a conversation because we just met each other, and I can't go. I'm stuck at the wheel, and I'm just looking at this car, and then finally, for some reason, I started inching out, and the car started inching out too, and I was just trembling, and he was talking to me, and he looked, and in this black car is this woman with this grotesque wrinkled face, just staring at me. Old woman, I mean, just looked dead. And I looked at my friend, and I go, " What an ugly woman!" And he goes, " What are you talking about?" I go, " Don't you see that car right there?" And he goes, " I don't see anything. What are you talking about?" And I just kept going. I go, " Do you see me trembling?" And he goes, " No, I don't see anything." Okay, well this is the first night. The second night, I decided to go down there to try this again. We got on same road, same night. It's about three in the morning, something like that. We're driving down.
+And I got goosebumps. I started shivering, and my friend is just talking to me. He's holding a conversation because we just met each other, and I can't go. I'm stuck at the wheel, and I'm just looking at this car, and then finally, for some reason, I started inching out, and the car started inching out too, and I was just trembling, and he was talking to me, and he looked, and in this black car is this woman with this grotesque wrinkled face, just staring at me. Old woman, I mean, just looked dead. And I looked at my friend, and I go, "What an ugly woman!" And he goes, "What are you talking about?" I go, "Don't you see that car right there?" And he goes, "I don't see anything. What are you talking about?" And I just kept going. I go, "Do you see me trembling?" And he goes, "No, I don't see anything." Okay, well this is the first night. The second night, I decided to go down there to try this again. We got on same road, same night. It's about three in the morning, something like that. We're driving down.
 
 [02:03:45] Art Bell:  
 Why would you wait a minute? Why would you possibly go back to the same place again after something that terrifying? Why would you go back?
@@ -1978,7 +1978,7 @@ We all start laughing hysterically, and all of a sudden, there's not three of us
 Oh, really?
 
 [02:07:07] Caller 28:  
-Yeah, and we look in this guy's. He's dressed just kind of like us, you know, hiking boots, blue jeans, a down-filled jacket. But his eyes look like the eyes of a, you know, an animal caught in somebody's headlights. Yeah. And so my buddy Paul goes, " I know the look." Right, my buddy Paul goes, " Who the are you?"
+Yeah, and we look in this guy's. He's dressed just kind of like us, you know, hiking boots, blue jeans, a down-filled jacket. But his eyes look like the eyes of a, you know, an animal caught in somebody's headlights. Yeah. And so my buddy Paul goes, "I know the look." Right, my buddy Paul goes, "Who the are you?"
 
 [02:07:26] Art Bell:  
 Yes.
@@ -2182,13 +2182,13 @@ Yeah.
 Great. Let's end it this way. All right.
 
 [02:14:15] Caller 31:  
-I was living with a girlfriend of mine at the time, and this one house is a single wide with the patches made on it and everything. And every once in a while, her four-year-old daughter at the time would come up and say, " There's a man in my closet." I go back there and look, nothing there.
+I was living with a girlfriend of mine at the time, and this one house is a single wide with the patches made on it and everything. And every once in a while, her four-year-old daughter at the time would come up and say, "There's a man in my closet." I go back there and look, nothing there.
 
 [02:14:30] Art Bell:  
 Closet.
 
 [02:14:31] Caller 31:  
-And then every time I'd hear voices standing by the front door, or somebody'd hear voices standing in the back room, and we'd go outside, nothing, dark, can't see anything. Get a flashlight, don't see nothing. Right. I'd call her on the phone when I was out on the road, and she'd say, " Hold on a minute, somebody's in the bathroom." Then she'd say, " I just heard a toilet flush. I'm the only one in the house." Because her kids would be over at her mom's at the time or something, or the weird things like that would happen all the time. And we'd parked one night about a block away from the house, and we just watched the house, and we just saw shadows moving inside the house. There was, you see, the lights from the next door neighbor shining through the windows, and you just see shadows roaming back and forth across the house. And it was like, ooh, needless to say, we didn't stay there very long. We ended up moving to another house across town.
+And then every time I'd hear voices standing by the front door, or somebody'd hear voices standing in the back room, and we'd go outside, nothing, dark, can't see anything. Get a flashlight, don't see nothing. Right. I'd call her on the phone when I was out on the road, and she'd say, "Hold on a minute, somebody's in the bathroom." Then she'd say, "I just heard a toilet flush. I'm the only one in the house." Because her kids would be over at her mom's at the time or something, or the weird things like that would happen all the time. And we'd parked one night about a block away from the house, and we just watched the house, and we just saw shadows moving inside the house. There was, you see, the lights from the next door neighbor shining through the windows, and you just see shadows roaming back and forth across the house. And it was like, ooh, needless to say, we didn't stay there very long. We ended up moving to another house across town.
 
 [02:15:19] Art Bell:  
 You know, let me tell you something. There are haunted houses. I really haven't said this before, but there are haunted houses here in Pahrump, Nevada. In fact, there are references to them on the World Wide Web.

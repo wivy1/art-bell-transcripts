@@ -147,7 +147,7 @@ Well, then you always have to convert, though.
 For what? I mean, you obviously know this even better than I do, since you're a ham and all that.
 
 [00:18:34] Art Bell:  
-Yes, but then you still have to make the conversion. I appreciate your suggestions, sir, and I understand to convert all your clocks to Greenwich Mean Time. Fine idea, but that means, of course, that you have to consistently convert. When somebody says, " Look, I'll be down there at one o'clock," you've got to do the GMT conversion and learn to read your clock that way. No, no, that's a band-aid on a bullet wound. We need to return to the sanity of one time across the nation. One, but one time. That's all we need. If they want to have different time zones, fine, have them. I realize the necessity of it for the sun sets in different areas at different times. So fine, fine, fine. Keep your time zones. But damn it, stop this switch twice a year. First time caller line, you're on the air. Hello.
+Yes, but then you still have to make the conversion. I appreciate your suggestions, sir, and I understand to convert all your clocks to Greenwich Mean Time. Fine idea, but that means, of course, that you have to consistently convert. When somebody says, "Look, I'll be down there at one o'clock," you've got to do the GMT conversion and learn to read your clock that way. No, no, that's a band-aid on a bullet wound. We need to return to the sanity of one time across the nation. One, but one time. That's all we need. If they want to have different time zones, fine, have them. I realize the necessity of it for the sun sets in different areas at different times. So fine, fine, fine. Keep your time zones. But damn it, stop this switch twice a year. First time caller line, you're on the air. Hello.
 
 [00:19:29] Caller 5:  
 Art Art Bell, an honor to actually speak to you.
@@ -227,7 +227,7 @@ And so the last report was good.
 Excellent. All right. Thank you.
 
 [00:26:08] Art Bell:  
-You're very welcome, and bless your heart for agreeing with me on that. What possible reason do we have? Well, if somebody's going to call up and say, " Well, because art it makes everybody check their smoke detectors," well, so what? So what? Let's have National Smoke Detector Day then. Do away with the damn time change, and we'll have National Smoke Detector Day. Check your battery in your smoke detector today. The radio and TV can say right. But there's no need to go around and change every clock. No need whatsoever. We're grown-up people. We can handle the same time all the time. The National Bureau of Standards, the same time all the time. WWV, where every second counts. East of the Rockies, you're on the air. Hello.
+You're very welcome, and bless your heart for agreeing with me on that. What possible reason do we have? Well, if somebody's going to call up and say, "Well, because art it makes everybody check their smoke detectors," well, so what? So what? Let's have National Smoke Detector Day then. Do away with the damn time change, and we'll have National Smoke Detector Day. Check your battery in your smoke detector today. The radio and TV can say right. But there's no need to go around and change every clock. No need whatsoever. We're grown-up people. We can handle the same time all the time. The National Bureau of Standards, the same time all the time. WWV, where every second counts. East of the Rockies, you're on the air. Hello.
 
 [00:26:59] Caller 7 (Pat):  
 Good morning, Art.
@@ -257,7 +257,7 @@ Yes, and I think that it's just my opinion. They would benefit the incumbent. Wh
 I think the same
 
 [00:27:42] Art Bell:  
-Because the Americans are a stubborn, angry group of people, and if somebody says, " Well, if you do this, then we're going to get you," then we're going to do that. That's just our nature, and so I, yeah, I think it'll help the president.
+Because the Americans are a stubborn, angry group of people, and if somebody says, "Well, if you do this, then we're going to get you," then we're going to do that. That's just our nature, and so I, yeah, I think it'll help the president.
 
 [00:27:55] Caller 7 (Pat):  
 You'd have to wonder. Maybe they'll wait until after the inauguration and test the new man.
@@ -599,7 +599,7 @@ Oh.
 And at that time I was about eighteen, and I went and slept on my parents' floor.
 
 [00:40:00] Art Bell:  
-Yeah, I was going to say I bet you were screaming, " Mommy!" All right, sir. Thank you very much. If you know that would do it, all right. I mean, the one refuge that we all know we have against monsters and things that hide in the closet would be our covers, and if we don't have our covers, we have nothing, right? Our covers are our it's our little house of protection. Nothing can violate that. And to hear the footsteps is bad enough. You throw the covers over your head and then gone. That would do it. Wildcard line, you're on the air. Hello.
+Yeah, I was going to say I bet you were screaming, "Mommy!" All right, sir. Thank you very much. If you know that would do it, all right. I mean, the one refuge that we all know we have against monsters and things that hide in the closet would be our covers, and if we don't have our covers, we have nothing, right? Our covers are our it's our little house of protection. Nothing can violate that. And to hear the footsteps is bad enough. You throw the covers over your head and then gone. That would do it. Wildcard line, you're on the air. Hello.
 
 [00:40:36] Caller 14 (Al):  
 How you doing, Art?
@@ -776,7 +776,7 @@ And they claimed that this entity was actually helping them build this machine. 
 No.
 
 [00:52:05] Brendan Cook:  
-Dr. George Meek had actually gone from that, taken the information he had got from this entity through this machine, and ended up writing a book. I believe it was called " The Ghost of Twenty Eight Megahertz." I think that's what it was called.
+Dr. George Meek had actually gone from that, taken the information he had got from this entity through this machine, and ended up writing a book. I believe it was called "The Ghost of Twenty Eight Megahertz." I think that's what it was called.
 
 [00:52:19] Art Bell:  
 Twenty-eight megahertz.
@@ -935,7 +935,7 @@ No, no, we don't. See, that's very worrisome.
 It's really really non-existent.
 
 [00:58:12] Brendan Cook:  
-We did, I believe, one of the tracks we have tonight is a man in a prison screaming, " Oh God!"
+We did, I believe, one of the tracks we have tonight is a man in a prison screaming, "Oh God!"
 
 [00:58:17] Art Bell:  
 Oh, I'm going to talk about prisons and graveyards. Stand by a moment. We've got to do our break, or we're going to forget. So here we go. All right, so no references to God, no references to Jesus, no no very few references to heaven or hell, dark or cold. We got that quite a bit, but no particular religious slant to it all, which would be worrisome for many, and maybe even cause them to discount what they hear. And then here's where I want to go. I you know, you two are consistently going to graveyards, prisons, other cheery little cribs, all kinds of cheery little locations, and yet at the same time, you've tried to sell me on the point that you can get EVPs virtually anywhere, which is interesting, but you keep going back to these places. Why?
@@ -1112,13 +1112,13 @@ Anomalies captured on film. I mean things like that. And in this clip, that it a
 Right.
 
 [01:11:21] Brendan Cook:  
-And I'm walking in there, and then you'll hear this woman say, " Are you alone?" And I'm walking down these stairs as she's saying that, and then I say to Barbara, " It's acting weird."
+And I'm walking in there, and then you'll hear this woman say, "Are you alone?" And I'm walking down these stairs as she's saying that, and then I say to Barbara, "It's acting weird."
 
 [01:11:32] Art Bell:  
 Okay.
 
 [01:11:32] Brendan Cook:  
-So I mean, it's just such a weird context of this woman asking me, " Am I alone?"
+So I mean, it's just such a weird context of this woman asking me, "Am I alone?"
 
 [01:11:38] Art Bell:  
 Here it is.
@@ -1130,7 +1130,7 @@ Are you alone?
 It's acting weird.
 
 [01:11:52] Art Bell:  
-Wow. Are you alone? Are you alone? Well, there's nothing. You know, that's absolutely clear. While there are some of them that are perhaps difficult to understand, there's nothing hard to understand about that. That voice asks, " Are you alone?" Now, is it your impression, Brendan, that that was addressed to you?
+Wow. Are you alone? Are you alone? Well, there's nothing. You know, that's absolutely clear. While there are some of them that are perhaps difficult to understand, there's nothing hard to understand about that. That voice asks, "Are you alone?" Now, is it your impression, Brendan, that that was addressed to you?
 
 [01:12:17] Brendan Cook:  
 Yeah, yeah, I would think so. But I think that's mainly just because I was there and I know, you know, how it was set up in the context of how it happened. I would think that it was directed towards me, but at the same time, it may have been, you know, like some of these other EVP recordings where it has absolutely nothing to do with what we're doing at the time.
@@ -1187,7 +1187,7 @@ Yeah.
 All right, number two.
 
 [01:15:36] Barbara McBeath:  
-All right. This was in the same brewery lodge, and we were in the living room area, and you're going to hear me say, if you can speak, will you speak so I can hear you? And it sounds like a child's voice saying, " Mother."
+All right. This was in the same brewery lodge, and we were in the living room area, and you're going to hear me say, if you can speak, will you speak so I can hear you? And it sounds like a child's voice saying, "Mother."
 
 [01:15:54] Art Bell:  
 Oh, the children. Here we go.
@@ -1196,7 +1196,7 @@ Oh, the children. Here we go.
 If you can speak, will you speak so I can hear you?
 
 [01:16:06] Art Bell:  
-Yeah. No question about that. That's a child's voice. One more time. Listen very carefully. It say it is saying, " Mother."
+Yeah. No question about that. That's a child's voice. One more time. Listen very carefully. It say it is saying, "Mother."
 
 [01:16:12] Barbara McBeath (recording):  
 If you can speak, will you speak so I can hear you?
@@ -1226,7 +1226,7 @@ Well, I mean, look, the normal line of thought is a child, pretty innocent. Adul
 Yes, it is disturbing. I can't get a handle on it, and I don't know why. There's so many.
 
 [01:17:42] Brendan Cook:  
-I mean, it is, and you know, I think the worst one, and this was the one that really set me back. The worst child EVP that we recorded was recorded by Jenny, and it was of a young girl saying, " Help me find my dad," and it was just you could tell how confused this girl sounded and how sad she sounded that you know it's like she had passed on and she was expecting to see her father but she he wasn't there and now she didn't know what to do.
+I mean, it is, and you know, I think the worst one, and this was the one that really set me back. The worst child EVP that we recorded was recorded by Jenny, and it was of a young girl saying, "Help me find my dad," and it was just you could tell how confused this girl sounded and how sad she sounded that you know it's like she had passed on and she was expecting to see her father but she he wasn't there and now she didn't know what to do.
 
 [01:18:14] Art Bell:  
 Hasn't all of this caused you to reflect on your own mortality and what you have to look forward to on the other side? If you know, I mean, it can't help but shape that.
@@ -1265,13 +1265,13 @@ And they didn't sound as distraught as the other ones have.
 All right, let's squeeze number three in here for top of the hour.
 
 [01:22:15] Brendan Cook:  
-All right. Now this was also at the Gold Hill Hotel, and this was in the upstairs section where the bedrooms were actually at. And you're going to hear Barbara on this say, " If there's someone here, will you make your presence known to us?" And this is pretty standard with the things we say when we're out investigating.
+All right. Now this was also at the Gold Hill Hotel, and this was in the upstairs section where the bedrooms were actually at. And you're going to hear Barbara on this say, "If there's someone here, will you make your presence known to us?" And this is pretty standard with the things we say when we're out investigating.
 
 [01:22:33] Art Bell:  
 Sure,
 
 [01:22:34] Brendan Cook:  
-And then you're going to hear a child say, " Help me!"
+And then you're going to hear a child say, "Help me!"
 
 [01:22:37] Art Bell:  
 Oh, really? Here we go.
@@ -1342,7 +1342,7 @@ Yes.
 All right. What have we here?
 
 [01:29:47] Barbara McBeath:  
-On this one, you're going to hear Jenny say, " Why did they call it the Brewery Lodge? Did they brew beer here?" And after she says that, you're going to hear a man. He kind of sounds a little hostile. He says, " What about it?"
+On this one, you're going to hear Jenny say, "Why did they call it the Brewery Lodge? Did they brew beer here?" And after she says that, you're going to hear a man. He kind of sounds a little hostile. He says, "What about it?"
 
 [01:30:06] Art Bell:  
 Really? All right. Let's see what we get from the tone of voice here.
@@ -1438,7 +1438,7 @@ Uh huh.
 So I mean, just to kind of get a recorder in every section of the prison, you pretty much have to do that.
 
 [01:35:19] Art Bell:  
-Well, I know how it goes. I mean, I just know how it goes. It's like Barbara goes, " Jenny, are you there?" Nothing, no, Jenny. Jenny, are you there? Jenny. And then all you hear is the sound of large teeth crunching on flesh. That's how most of the movies go. Jenny's history. Speaking of Jenny, she's involved in this, isn't she?
+Well, I know how it goes. I mean, I just know how it goes. It's like Barbara goes, "Jenny, are you there?" Nothing, no, Jenny. Jenny, are you there? Jenny. And then all you hear is the sound of large teeth crunching on flesh. That's how most of the movies go. Jenny's history. Speaking of Jenny, she's involved in this, isn't she?
 
 [01:35:44] Barbara McBeath:  
 Yes.
@@ -1498,7 +1498,7 @@ Yes.
 Oh. All right. We're not. I'm not going to sugarcoat it. This is just freaky stuff. All right. Next one.
 
 [01:39:28] Barbara McBeath:  
-Okay. In this next one, me and my husband Roger, we were walking into the solitary confinement area, and Roger recorded this voice. It was an area that they used to call Siberia. Because it was very cold, there you know, no heat, stone building, and a lot of people died down in here after being put in the solitary confinement, they'd freeze to death. But you're going to hear a voice say, " Hello, Siberia," and then you're going to hear Roger say, " There's something down here."
+Okay. In this next one, me and my husband Roger, we were walking into the solitary confinement area, and Roger recorded this voice. It was an area that they used to call Siberia. Because it was very cold, there you know, no heat, stone building, and a lot of people died down in here after being put in the solitary confinement, they'd freeze to death. But you're going to hear a voice say, "Hello, Siberia," and then you're going to hear Roger say, "There's something down here."
 
 [01:40:08] Art Bell:  
 My God! All right, let's see if that's what we hear. Yes, yes, that's exactly what it is. It's hello, Siberia. Implication being that a prisoner who was in this area or died in this area, called Siberia within the prison, is still there. It. There are distinctive syllables to that that are hard to mistake. Hello, Siberia.
@@ -1687,7 +1687,7 @@ Well, I'll tell you this: if we ever write a book, we'll write it, but we won't 
 All right, look, we've been lagging behind, so let's move on. We're still in the prison. What's coming up?
 
 [01:53:48] Brendan Cook:  
-All right. Now, this one, this was also recorded in Deer Lodge Prison. This was in the maximum security section with Barry and myself, and we were going into the section of the prison, which is one of the most haunted sections of the prison. And we were walking around, you know, doing our control check and all that. And we walked into the cell, and you're going to hear the cell door opening. And this was one of, I believe, there was nine security cells in this area. And you hear the cell door squeaking open. And then, if you get to listen closely on this, but you're going to hear a guy say, " Help! I'm in here." And then Barry says, " Is anybody in here?"
+All right. Now, this one, this was also recorded in Deer Lodge Prison. This was in the maximum security section with Barry and myself, and we were going into the section of the prison, which is one of the most haunted sections of the prison. And we were walking around, you know, doing our control check and all that. And we walked into the cell, and you're going to hear the cell door opening. And this was one of, I believe, there was nine security cells in this area. And you hear the cell door squeaking open. And then, if you get to listen closely on this, but you're going to hear a guy say, "Help! I'm in here." And then Barry says, "Is anybody in here?"
 
 [01:54:32] Art Bell:  
 Ah, oh, here we go.
@@ -1726,7 +1726,7 @@ Well, the problem with that is these cells were rotated, so a prisoner would sta
 God. All right. Number eight.
 
 [01:57:16] Barbara McBeath:  
-On this one, you're going to hear. Well, I think it was Brendan that recorded this voice, and this was in the solitary confinement area that they called Siberia. And you're going to hear Barry ask, " Any ghosts that are there? Did the guards kill you, or did you kill yourself?" And the response is, " I almost had the key."
+On this one, you're going to hear. Well, I think it was Brendan that recorded this voice, and this was in the solitary confinement area that they called Siberia. And you're going to hear Barry ask, "Any ghosts that are there? Did the guards kill you, or did you kill yourself?" And the response is, "I almost had the key."
 
 [01:57:45] Art Bell:  
 Oh really? All right, here we go.
@@ -1774,7 +1774,7 @@ Well, this one, this was recorded in the maximum security section. Also, it was 
 When there's a living human present.
 
 [01:59:58] Brendan Cook:  
-Exactly, and it's almost like the voice, the EVP, is using R sounds to create its own voice, so to speak. And you know, very rarely do we ever get anything like this when there's nobody around. But this is one of the rare occasions. And what you're going to hear is a man screaming, " Oh God!"
+Exactly, and it's almost like the voice, the EVP, is using R sounds to create its own voice, so to speak. And you know, very rarely do we ever get anything like this when there's nobody around. But this is one of the rare occasions. And what you're going to hear is a man screaming, "Oh God!"
 
 [02:00:19] Art Bell:  
 I was almost going to stop you just to see if that's what people hear, but let's listen. Oh, brother. Well, at least that's a reference to God. I don't know the one. It's the one that I was looking for. In fact, it doesn't sound like it. It doesn't sound like, oh God, does it? Not that way at all. Yeah, the wrong kind of oh God, but it's oh God for sure, and that sounds torture. Is there a female? You think so?
@@ -1795,7 +1795,7 @@ Oh. Oh, all right. Well, female or male, it and whatever it said, it had despera
 Yes.
 
 [02:01:37] Art Bell:  
-Lots of desperation. You know, I don't blame people for tuning out. I mean, Ramona just she said, " That's it." I mean, that child wanted God to take it away, and so could-
+Lots of desperation. You know, I don't blame people for tuning out. I mean, Ramona just she said, "That's it." I mean, that child wanted God to take it away, and so could-
 
 [02:01:57] Barbara McBeath:  
 Voices themselves are very disturbing.
@@ -1807,7 +1807,7 @@ Could we be hearing purgatory?
 Well, it would be in the mind of the person.
 
 [02:02:06] Brendan Cook:  
-Well, you know, I think in the case of that last clip, the person screaming, " Oh God!"
+Well, you know, I think in the case of that last clip, the person screaming, "Oh God!"
 
 [02:02:12] Art Bell:  
 Yes,
@@ -1873,13 +1873,13 @@ It's really eye opening, and I just to see the thing was built back in the 1800s
 Yes.
 
 [02:04:24] Barbara McBeath:  
-But you're going to hear Brendan talking to the prison director this clip, and you will hear her ask the question, " What did you do with it?" And she was referring to a CD that he had made for the prison.
+But you're going to hear Brendan talking to the prison director this clip, and you will hear her ask the question, "What did you do with it?" And she was referring to a CD that he had made for the prison.
 
 [02:04:41] Art Bell:  
 Okay.
 
 [02:04:41] Barbara McBeath:  
-And Brendan responds that he still got it because he makes backups of all of them. Right. And then this voice comes in and says, " I have to go now. I'm dead."
+And Brendan responds that he still got it because he makes backups of all of them. Right. And then this voice comes in and says, "I have to go now. I'm dead."
 
 [02:04:55] Art Bell:  
 All right. Here we go.
@@ -1906,7 +1906,7 @@ I still got it. I make backups of all of them.
 So troubling. That is so troubling. I have to go now. I'm dead. Have you all ever had any other references to time or the passage of time, or anything that that would give us an idea that they feel a sense of time or a lack of it, a complete lack of it?
 
 [02:07:05] Brendan Cook:  
-You know, not that I can think of. Not really, not like that. No. I mean, we've had evidence of you know in voices that addictions seem to carry over. I recall one voice that says, " Ah, I can't smoke."
+You know, not that I can think of. Not really, not like that. No. I mean, we've had evidence of you know in voices that addictions seem to carry over. I recall one voice that says, "Ah, I can't smoke."
 
 [02:07:23] Art Bell:  
 Oh no!
@@ -1927,7 +1927,7 @@ Yeah, world coming to is right. All right, you guys, hold on. We're at the top o
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:10:45] Art Bell:  
-Perhaps a little humor here. We've got this cat. You've seen pictures of him plenty of times. Named Yeti, and boy, is he a smart cat. He's just really, you know, you can see his little brain ticking away. And so I went in there. I was joking around with him in Ramona's hobby room, which is next to mine, during this last break. And I bent my head down, got down on my hands and knees, put my face in his bowl of science diet pellets, and I looked up at him, and he looked at me like, " What the hell?" It wasn't enough, so I went back. I put my face back in, and I took a science diet pellet on my tongue, and I ate it. By the way, they're not bad. They're not good, but they're not really bad. And boy, did I get a look! I mean, if I'd had a camera, you'd have a picture right now worth a million dollars. His little face screwed up, and it was like, " Whoa, I've never seen a human do that before." I wonder if the I mean that was for young cats. I wonder if the pellets for the older cats have a different taste. Anyway, welcome back, you two. We'll continue to scare people to death. A good question from somebody named Shay in Sacramento. Ever had a ghost identify themselves by a name, first last name, anything like that, identification of any kind?
+Perhaps a little humor here. We've got this cat. You've seen pictures of him plenty of times. Named Yeti, and boy, is he a smart cat. He's just really, you know, you can see his little brain ticking away. And so I went in there. I was joking around with him in Ramona's hobby room, which is next to mine, during this last break. And I bent my head down, got down on my hands and knees, put my face in his bowl of science diet pellets, and I looked up at him, and he looked at me like, "What the hell?" It wasn't enough, so I went back. I put my face back in, and I took a science diet pellet on my tongue, and I ate it. By the way, they're not bad. They're not good, but they're not really bad. And boy, did I get a look! I mean, if I'd had a camera, you'd have a picture right now worth a million dollars. His little face screwed up, and it was like, "Whoa, I've never seen a human do that before." I wonder if the I mean that was for young cats. I wonder if the pellets for the older cats have a different taste. Anyway, welcome back, you two. We'll continue to scare people to death. A good question from somebody named Shay in Sacramento. Ever had a ghost identify themselves by a name, first last name, anything like that, identification of any kind?
 
 [02:12:15] Brendan Cook:  
 Oh yeah, yes,
@@ -1936,7 +1936,7 @@ Oh yeah, yes,
 Really. Really?
 
 [02:12:17] Brendan Cook:  
-Had one say, " I'm Lewis," and another one said, " Arthur."
+Had one say, "I'm Lewis," and another one said, "Arthur."
 
 [02:12:25] Art Bell:  
 Arthur.
@@ -1960,13 +1960,13 @@ Actually, we did find a headstone there in the cemetery that we recorded that
 Alma Berg, I remember the name. Okay, we've got to move here. We've been slow. Eleven.
 
 [02:12:53] Brendan Cook:  
-All right. Now this was recorded in the courtyard of the Rawlins prison. And on this clip, I was asking the prison director that was walking around with us if the inmates were ever tortured here, because we found that a lot of the prisons we've been to that the inmates were tortured, you know, frequently when back in the day when it was a territorial prison. And you're going to hear her say, " We know that there was a dungeon here." And then she asks us, " Have you guys ever read the diary we sell called Sweet Smell of Sagebrush?" And then I'm going to say no. And then she continues saying, " Well, the sweet smell of sagebrush is Stanley Hudson, and he was here." And at this point, you're going to hear the beginning of two screams, and it sounds like it's in the background and it's behind her talking.
+All right. Now this was recorded in the courtyard of the Rawlins prison. And on this clip, I was asking the prison director that was walking around with us if the inmates were ever tortured here, because we found that a lot of the prisons we've been to that the inmates were tortured, you know, frequently when back in the day when it was a territorial prison. And you're going to hear her say, "We know that there was a dungeon here." And then she asks us, "Have you guys ever read the diary we sell called Sweet Smell of Sagebrush?" And then I'm going to say no. And then she continues saying, "Well, the sweet smell of sagebrush is Stanley Hudson, and he was here." And at this point, you're going to hear the beginning of two screams, and it sounds like it's in the background and it's behind her talking.
 
 [02:13:45] Art Bell:  
 Huh.
 
 [02:13:46] Brendan Cook:  
-And then she finishes up and says, " So we know that there was a dungeon here."
+And then she finishes up and says, "So we know that there was a dungeon here."
 
 [02:13:50] Art Bell:  
 Oh my goodness. Does that happen frequently, by the way, that an EVP occurs while somebody else is speaking?
@@ -2020,7 +2020,7 @@ Oh yes.
 Yeah. Ah, all right. I guess we move on. God, that was awful. What do you have next?
 
 [02:15:58] Barbara McBeath:  
-This next one, it was, this one was taped pretty close to the screaming one. They were still walking out through the courtyard of the prison, and you're going to hear, well, the prison director was talking to Barry and Brendan about how the inmates had been handled after they died, and she, you're going to hear her explain that. She says we also know that they were shipping bodies off to medical schools to use as cadavers, and then this strange voice comes in and says, " Yeah, we're warm."
+This next one, it was, this one was taped pretty close to the screaming one. They were still walking out through the courtyard of the prison, and you're going to hear, well, the prison director was talking to Barry and Brendan about how the inmates had been handled after they died, and she, you're going to hear her explain that. She says we also know that they were shipping bodies off to medical schools to use as cadavers, and then this strange voice comes in and says, "Yeah, we're warm."
 
 [02:16:33] Art Bell:  
 Oh, God! Here we go.
@@ -2044,7 +2044,7 @@ We also know that they were shipping bodies off to medical schools to use as cad
 Oh, that's awful! Oh, God, that's awful. You go into, you know, I'm kind of surprised, frankly, that when you go into a lot of these facilities, you know, prisons and the other places, you get morticians' homes, I know that sort of thing, museums. I'm frankly surprised that you're able to get permission. I mean, wouldn't a lot of people consider this to be pretty negative publicity?
 
 [02:17:39] Brendan Cook:  
-Yeah, you'd be surprised how many people actually say, " Yeah, you can come in," because we do acknowledge something's happening here, but they don't want the name of the location mentioned. As far as the Rawlins Prison and Deer Lodge Prison, it is well known around the towns, both Rawlins and Deer Lodge, that these places are haunted, so they really don't have anything to hide. But you know, we'll go to hotels, and the hotel won't want the name mentioned.
+Yeah, you'd be surprised how many people actually say, "Yeah, you can come in," because we do acknowledge something's happening here, but they don't want the name of the location mentioned. As far as the Rawlins Prison and Deer Lodge Prison, it is well known around the towns, both Rawlins and Deer Lodge, that these places are haunted, so they really don't have anything to hide. But you know, we'll go to hotels, and the hotel won't want the name mentioned.
 
 [02:18:08] Art Bell:  
 I would certainly think not. Yes.
@@ -2203,7 +2203,7 @@ That's easy. `Ghostpix.com`. Now, if somebody like the lady that we just heard i
 Oh yeah, yeah. You can go on there and actually individually email each member of the site. You can also send a collective email to just the webmaster, and then from there gets forwarded to every other member of the site.
 
 [02:25:47] Art Bell:  
-Also, how many pleas for help do you get? I mean, do you get calls from people in Missouri or something saying, " Look, we're haunted. We'll pay your plane fare. Get out here and help us."
+Also, how many pleas for help do you get? I mean, do you get calls from people in Missouri or something saying, "Look, we're haunted. We'll pay your plane fare. Get out here and help us."
 
 [02:25:58] Brendan Cook:  
 Oh yeah, yeah. I mean, we get calls from all over the country. I mean, we get calls or emails from London to you know ask us to investigate their apartment that they're living in. So I mean, it's something that I think people when they see our site and they see what we present, they suddenly become more comfortable with the fact of talking about the experiences that they've had.
@@ -2242,13 +2242,13 @@ Yes, we have.
 Do you think with any success?
 
 [02:27:41] Brendan Cook:  
-I think the only way we can really gauge that is by the fact that we haven't recorded that spirit's voice since. There was a time I recall that we got a voice saying " Help me."
+I think the only way we can really gauge that is by the fact that we haven't recorded that spirit's voice since. There was a time I recall that we got a voice saying "Help me."
 
 [02:27:54] Art Bell:  
 Yes.
 
 [02:27:54] Brendan Cook:  
-And after we heard it, we went back to the location and said, " We heard you on our tape. You wanted help. What can we do to help you?"
+And after we heard it, we went back to the location and said, "We heard you on our tape. You wanted help. What can we do to help you?"
 
 [02:28:01] Art Bell:  
 Huh.
@@ -2332,7 +2332,7 @@ All right. Now this was recorded in another private residence. And what you're g
 Mm-hmm.
 
 [02:34:17] Brendan Cook:  
-And then you're going to hear a young boy say, " I was sick."
+And then you're going to hear a young boy say, "I was sick."
 
 [02:34:20] Art Bell:  
 Really?
@@ -2347,7 +2347,7 @@ Here we go. That's a little difficult to make out, but I think the word " sick" 
 A little bit, yes.
 
 [02:35:18] Art Bell:  
-So I'm not sure. You know, suppose I were to suggest something else. Suppose I were to suggest that the voice is saying, " Have a seat." Now listen to it. Maybe not.
+So I'm not sure. You know, suppose I were to suggest something else. Suppose I were to suggest that the voice is saying, "Have a seat." Now listen to it. Maybe not.
 
 [02:35:46] Barbara McBeath:  
 Yeah,
@@ -2362,7 +2362,7 @@ Yes,
 Yes.
 
 [02:36:06] Barbara McBeath:  
-He had been experiencing quite a bit of activity in his house. It was quite unnerving to him and his wife. And me and Brendan were down in the basement of the home. And you're going to hear me ask, " Can you tell me who you are?" My name is Barbara, and this is Brendan. And after this, you're going to hear a small child say, " I'm three." And then Brendan asks, " How old are you?"
+He had been experiencing quite a bit of activity in his house. It was quite unnerving to him and his wife. And me and Brendan were down in the basement of the home. And you're going to hear me ask, "Can you tell me who you are?" My name is Barbara, and this is Brendan. And after this, you're going to hear a small child say, "I'm three." And then Brendan asks, "How old are you?"
 
 [02:36:43] Art Bell:  
 Huh? So many times the answer comes before the question. That's really weird. Here you go.
@@ -2395,7 +2395,7 @@ How old are you?
 God, that's good. That's so good. That's so clear. That's so worrisome. Yeah, I'm three. What would a three-year-old be doing stuck anywhere? All right, next one.
 
 [02:38:02] Brendan Cook:  
-All right. Now this was also recorded at the mortician's house. It was actually recorded outside. I was going outside to get some more equipment from the car, and you'll hear the wind blowing and all that. And then this woman's voice says, " Please run."
+All right. Now this was also recorded at the mortician's house. It was actually recorded outside. I was going outside to get some more equipment from the car, and you'll hear the wind blowing and all that. And then this woman's voice says, "Please run."
 
 [02:38:19] Art Bell:  
 Huh? I, you know, I guess it's a good thing you can't hear these in real time, huh?
@@ -2404,7 +2404,7 @@ Huh? I, you know, I guess it's a good thing you can't hear these in real time, h
 I don't know. If anything, if we heard them in real time, we may stay longer just because we know there is something there.
 
 [02:38:31] Art Bell:  
-Yeah, maybe me, I'd run. Here we go. Oh. Yeah, please run. A woman's voice, no question about it. Please run. You can hear it's outside too. Listen. You know, the other thing is, there are people say, " Well, you're picking up part of a TV or radio broadcast somehow or another." You know, obviously, that's not part of any TV or radio broadcast. That's just somebody saying something.
+Yeah, maybe me, I'd run. Here we go. Oh. Yeah, please run. A woman's voice, no question about it. Please run. You can hear it's outside too. Listen. You know, the other thing is, there are people say, "Well, you're picking up part of a TV or radio broadcast somehow or another." You know, obviously, that's not part of any TV or radio broadcast. That's just somebody saying something.
 
 [02:39:19] Barbara McBeath:  
 Oh yeah, radio sounds exactly like radio.
@@ -2440,7 +2440,7 @@ If you're doing it on tape, if you're doing it on a hard drive, and again, what 
 It's the RCA 8011B. Yeah, the RCA 8011B.
 
 [02:40:51] Art Bell:  
-8011B, RCA. All right. I just wanted to get that out. So you know, if you doubt this, if you want to do your own investigation, folks, you can do it. You can either get that gear, or you can use even a cassette recorder, as Barbara does, and you can prove to yourself that it works. And I've had all these emails over the years saying, " Oh God, I laughed at this, or I thought it was baloney," and in other words, and then I went out and tried it, and then people are sending me EVPs. So I'm sure there are people out there sending you EVPs.
+8011B, RCA. All right. I just wanted to get that out. So you know, if you doubt this, if you want to do your own investigation, folks, you can do it. You can either get that gear, or you can use even a cassette recorder, as Barbara does, and you can prove to yourself that it works. And I've had all these emails over the years saying, "Oh God, I laughed at this, or I thought it was baloney," and in other words, and then I went out and tried it, and then people are sending me EVPs. So I'm sure there are people out there sending you EVPs.
 
 [02:41:23] Brendan Cook:  
 Oh yeah, yeah, of course.
@@ -2449,10 +2449,10 @@ Oh yeah, yeah, of course.
 Number, what would it be? Eighteen.
 
 [02:41:28] Barbara McBeath:  
-Yes. In this one, this is still at the mortician's home, and I was setting up equipment on the stairway, and you're going to hear me call out and say, " Right there," and Roger answers, " Yeah," and I say, " Okay," and then there's this creepiest voice. I can't tell if it's female or male. It says, "Tell your friend to run."
+Yes. In this one, this is still at the mortician's home, and I was setting up equipment on the stairway, and you're going to hear me call out and say, "Right there," and Roger answers, "Yeah," and I say, "Okay," and then there's this creepiest voice. I can't tell if it's female or male. It says, "Tell your friend to run."
 
 [02:42:46] Brendan Cook:  
-Well, you know, if you couple that with the last voice that says " Please run," yes, and that was actually both recorded on the same night. Kind of makes you wonder what was going on in that house.
+Well, you know, if you couple that with the last voice that says "Please run," yes, and that was actually both recorded on the same night. Kind of makes you wonder what was going on in that house.
 
 [02:42:57] Art Bell:  
 It sure does. Were you able to make any sense of that at all?
@@ -2509,7 +2509,7 @@ That's really the only video I could think that somebody might call disturbing.
 Well, I mean, to a lot of people, seeing an apparition or hearing an apparition's voice is disturbing. I don't care what it says; they're just not used to it. I mean, you two are used to going after and hearing these sorts of things. Most people aren't. All right. Yes, number nineteen.
 
 [02:44:50] Brendan Cook:  
-All right. Now this one. This was at a business in Evanston, Wyoming, and the employees that were in this that were working in this business late at night, would hear people walking around the floor. That, that, you know, they'd go search for them and wouldn't find anybody. They actually one night heard somebody knocking all the merchandise off shelves, and they went to go see, you know, where this mess had come from and clean it up. And there was nothing out of place. But what you're going to hear in this clip is the one of the bosses of this business is saying, " Well, you don't really need me to stay, though, do you? Or do you want me to stay?" And he's asking us basically, " Do we want them to stay around while we do the investigation?" And it sounds like this kid says, " Please stay here." And it's very syllabic, and it almost reminds me of when you hear somebody who's deaf When they try and talk, that's what it sounds like.
+All right. Now this one. This was at a business in Evanston, Wyoming, and the employees that were in this that were working in this business late at night, would hear people walking around the floor. That, that, you know, they'd go search for them and wouldn't find anybody. They actually one night heard somebody knocking all the merchandise off shelves, and they went to go see, you know, where this mess had come from and clean it up. And there was nothing out of place. But what you're going to hear in this clip is the one of the bosses of this business is saying, "Well, you don't really need me to stay, though, do you? Or do you want me to stay?" And he's asking us basically, "Do we want them to stay around while we do the investigation?" And it sounds like this kid says, "Please stay here." And it's very syllabic, and it almost reminds me of when you hear somebody who's deaf When they try and talk, that's what it sounds like.
 
 [02:45:48] Art Bell:  
 All right, I think most people are familiar with that. Here you go.
@@ -2545,7 +2545,7 @@ It is. I mean, you can't really correlate it to any one specific level for a cer
 Okay. All right. The last one, number twenty.
 
 [02:48:19] Barbara McBeath:  
-This was recorded in a cemetery, and I was talking to the other GIS members about a previous investigation that we had been on, and you're going to hear me say, and I walked into the kitchen and said, " Is there anything, or is there something that we can do to help you?" And this voice was recorded that says, " They followed you."
+This was recorded in a cemetery, and I was talking to the other GIS members about a previous investigation that we had been on, and you're going to hear me say, and I walked into the kitchen and said, "Is there anything, or is there something that we can do to help you?" And this voice was recorded that says, "They followed you."
 
 [02:48:44] Art Bell:  
 Okay. Here you go.
