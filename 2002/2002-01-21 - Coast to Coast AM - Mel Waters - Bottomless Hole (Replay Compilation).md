@@ -8,7 +8,7 @@
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:01:31] Art Bell:  
-Well, all right. I have got Mel on the line. No thanks for all the Mel imitators on the special Mel line. I finally picked up the phone during the newscast and called Mel's number and he was just coming in. So I've got Mel on the line. Mel is the guy with the never-ending hole, and we're going to ask him about it here in a moment. I have read that fax now twice on the air, and I've got a lot of follow-up faxes. Here's one entitled "Yet Another Mystery Hole in Eastern Washington." Art, you'll love this. It was sent to me a couple days ago by email, and it's all about another one on the Indian Reservation in Colville, where there is another mystery hole. Anyway, we'll get to that. Well, all right. Now to Eastern Washington. I guess this is Eastern Washington. Mel, are you there?
+Well, all right. I have got Mel on the line. No thanks to all the Mel imitators on the special Mel line. I finally picked up the phone during the newscast and called Mel's number and he was just coming in. So I've got Mel on the line. Mel is the guy with the never-ending hole, and we're going to ask him about it here in a moment. I have read that fax now twice on the air, and I've got a lot of follow-up faxes. Here's one entitled "Yet Another Mystery Hole in Eastern Washington." Art, you'll love this. It was sent to me a couple days ago by email, and it's all about another one on the Indian Reservation in Colville, where there is another mystery hole. Anyway, we'll get to that. Well, all right. Now to Eastern Washington. I guess this is Eastern Washington. Mel, are you there?
 
 [00:02:24] Mel Waters:  
 Yes, I am.
@@ -374,7 +374,7 @@ All right, because I just might be missing something. West of the Rockies, you'r
 Hello.
 
 [00:15:34] Art Bell:  
-Hello. Do you have any questions for Mel? Hello. Okay. Well, I guess that guy gave up. West of the Rockies. You're on the air with Mel. Hello.
+Hello. Do you have any questions for Mel? Hello. Okay. Well, I guess that guy gave up. East of the Rockies. You're on the air with Mel. Hello.
 
 [00:15:48] Caller 1:  
 Hello. Oh, you got a guest now.
@@ -674,7 +674,7 @@ Well, I mean,
 Wait, wait. This is the first public announcement of the hole.
 
 [00:22:39] Mel Waters:  
-As far as I know, there's no newspaper accounts of it. You know, not in the Daily Record or in the
+As far as I know, there's no newspaper accounts of it. You know, not in the Daily Record or in the Herald.
 
 [00:22:45] Art Bell:  
 Well, there will be now. There will be now.
@@ -2679,7 +2679,7 @@ And basically, I was just curious about this hole on my property. Is you know, a
 Well, we were picking yours. It's the damnedest story I ever heard. Let's radio. You have time. Let's tell a lot of the audience. You know, would not have been around then, and would not have ever heard this story. And I've never heard one like it in my life. So, if you would,
 
 [01:58:18] Mel Waters:  
-Oh sure, I'll recap.
+Oh sure, I'll recap for you.
 
 [01:58:22] Art Bell:  
 Especially after all these years, it'll be good to see if your story now fits your story then.
