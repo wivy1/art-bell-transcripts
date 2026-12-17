@@ -140,7 +140,7 @@ And I want to know why the government is holding the 911 recordings back because
 I suppose it's all, quote, part of the investigation, right? Now the criminal investigation, end quote. But you know, who knows? I agree with you. I don't see why we can't get to hear these things. It doesn't seem like it would compromise an investigation. Listen, I got to run. Thank you. Take care. I'm Art Bell. This is Coast to Coast AM.
 
 [00:19:44] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:36] Art Bell:  
 It is indeed. God, it's good to be here. You may have noticed that I make music more a part of what I do than a lot of other talk show hosts do, and that's because I love music. That's really the only reason I absolutely love it. Anyway, good morning. Open lines continue in a moment. Stay right where you are.
@@ -815,7 +815,7 @@ Then it's less likely that we're around because there's by the Copernican princi
 One fortieth, professor, hold it on that note. We're at the bottom bar, and we'll be right back. Stay right there.
 
 [00:58:16] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach out at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach out on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:05] Art Bell:  
 That probably has something to do with time travel, doesn't it? Good morning, Professor J. Richard Gott, Princeton professor. Asked about that, and I'm pinning you down so hard, is because I frequently interview Professor Kaku, and I'm sure you're aware of Professor Kaku. And he has the theory that there are different classes of civilizations: Type Zero, Type One, Type Two, Type Three, varying from you know caveman at the bottom of the scale to nearly a god at the top of the scale.
@@ -1577,7 +1577,7 @@ Sure.
 Stay right where you are. We will be right back. Coast to Coast AM in the nighttime.
 
 [01:59:40] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach out at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach out on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:17] Art Bell:  
 Those are the numbers, according to the professor, Professor Gott. Yesterday's gone, all right. You can't go back. You might be able to go to tomorrow, but that would have to be from the day after tomorrow. Yesterday's gone, and it's not coming back. But the professor is in a moment.
