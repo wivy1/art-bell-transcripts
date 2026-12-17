@@ -1169,10 +1169,10 @@ I can't make that one out. I'm being honest with you. As easy, let me try again.
 We do.
 
 [01:18:34] Barbara McBeath:  
-We do. We debate back and forth on what we hear. And
+We do. We debate back and forth on what we hear.
 
 [01:18:38] Art Bell:  
-How many of them are really hard calls, as opposed to you know everybody sitting around the table and you play it. Everybody immediately agrees on what they just heard.
+How many of them are really hard calls, as opposed to you know everybody sitting around the table and you play it, and everybody immediately agrees on what they just heard?
 
 [01:18:49] Brendan Cook:  
 Well, quite a few of them, actually. Very rarely do we actually record a voice where every single member listens to it and says, "Oh, that has to be what it's saying." I mean, a lot of times we record very, very clear voices, but it's still hard to discern what's being said.
