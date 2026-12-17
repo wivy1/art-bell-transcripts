@@ -1762,7 +1762,13 @@ Well, it always seems to happen that way, doesn't it?
 Yeah. Okay, I'll get off and let you get back to Area 51.
 
 [01:32:59] Art Bell:  
-All right. I appreciate your call, sir. Thank you. Thank you. Take care. We're not just doing that; we're doing a lot of things. West of the Rockies, you're on the air. Open lines.
+All right. I appreciate your call, sir. Thank you.
+
+[01:33:01] Caller 24 (Steve):  
+Thank you.
+
+[01:33:01] Art Bell:  
+Take care. We're not just doing that; we're doing a lot of things. West of the Rockies, you're on the air. Open lines.
 
 [01:33:07] Caller 25:  
 Hi, Art. How you doing?
