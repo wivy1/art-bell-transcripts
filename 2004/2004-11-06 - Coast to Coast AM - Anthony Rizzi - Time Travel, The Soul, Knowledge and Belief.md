@@ -61,7 +61,7 @@ It's enough to interest the Air Force, so- and something has apparently caught t
 [00:20:47] Art Bell:  
 Apparently, $7.5 million to study psychic quantum teleportation. Beam us all up, Scotty. What a world, huh? From the high desert in the middle of the night, I'm Art Bell.
 
-[00:23:02] Ross Mitchell:  
+[00:23:02] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:43] Art Bell:  
@@ -661,7 +661,7 @@ Not even light can get out. Now there's some quantum qualifications to that, but
 [01:04:04] Art Bell:  
 All right, professor, hold it right there. There is a very interesting picture of a black hole actually at the `coasttocoastam.com` website. You might want to take a look at it and the animation of what it does to a sun is absolutely fascinating. It just sort of changes the orbit, grabs it back, turns it to gas, and then absorbs it. It's pretty weird, but that's what we deal in here, isn't it? I'm Art Bell.
 
-[01:06:19] Ross Mitchell:  
+[01:06:19] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:00] Art Bell:  
@@ -967,7 +967,7 @@ The glass. That's not either of those things because if it was one of those, the
 [01:24:33] Art Bell:  
 All right, hold it right there. I'm absolutely going to understand this one before we're done. How that simple realization makes the leap, but I guess he's here to make the leap for us. Professor Anthony Rizzi is my guest. From the high desert in the middle of the night. I'm Art Bell.
 
-[01:26:57] Ross Mitchell:  
+[01:26:57] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:39] Art Bell:  
@@ -1303,10 +1303,10 @@ Yes, because of what we know is here, we have to say there must be a God, or oth
 [01:45:31] Art Bell:  
 Absolutely fascinating. This is going to provoke a little thought on my part. No question about it. All right, Doctor, hold on, we'll be right back. Doctor Anthony Rizzi is my guest. He's a very conservative theoretical physicist, in some ways, but in others, I don't see how you could not call it a leap of faith. Well, maybe if you'd made it, you know, past chapter eight, you could put substance to it as above the leap of faith. But for me, I'm still on one of those early chapters. We'll be right back.
 
-[01:46:07] Ross Mitchell:  
-Find out more about tonight's guest. Log on to `coasttocoastam.com`.
+[01:46:07] Ross Mitchell (recording):  
+To find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[01:47:59] Ross Mitchell:  
+[01:47:59] Ross Mitchell (recording):  
 Want to take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:48] Art Bell:  
@@ -1570,13 +1570,13 @@ Yeah. Yes.
 [02:07:07] Art Bell:  
 I just read that at Heathrow in London, they now X-ray you. They X-ray you right down to your privates. So there are some strange things going on. Hold on, Professor. From the high desert in the middle of the night with a theoretical conservative physicist, I'm Art Bell.
 
-[02:07:34] Ross Mitchell:  
+[02:07:34] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
 [02:09:12] Art Bell:  
 All right, I want everybody out there to listen very carefully now, because we're actually dispersing the numbers at this very moment that will enable you to ask Dr. Anthony Rizzi a question. Here they come.
 
-[02:09:25] Ross Mitchell:  
+[02:09:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:06] Art Bell:  
@@ -1804,7 +1804,7 @@ No, we haven't done that yet. That's the sources that we're trying to quantify, 
 [02:28:42] Art Bell:  
 Absolutely fascinating. All right, hold on, professor. Professor Anthony Rizzi is my guest. He wrote a book, by the way, called The Science Before Science: A Guide to Thinking in the 21st Century. We'll tell you more about the book and how you can grab one and begin to understand some of the concepts you've been hearing about tonight. In the middle of that darkness we talk so much about. This is Coast to Coast AM. I'm Art Bell.
 
-[02:30:21] Ross Mitchell:  
+[02:30:21] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:31:03] Art Bell:  
