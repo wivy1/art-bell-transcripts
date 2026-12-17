@@ -1325,10 +1325,10 @@ All right, east of the Rockies, you're on the air with Dr. Barbie. Hi.
 How you doing, Art?
 
 [02:00:48] Art Bell:  
-All right, sir. I
+All right, sir.
 
 [02:00:50] Caller 14:  
-Got two things for you. Today, I was with the Michael Reagan, and he gave you a compliment.
+I got two things for you. Today, I was with the Michael Reagan, and he gave you a compliment.
 
 [02:00:56] Art Bell:  
 He did.
