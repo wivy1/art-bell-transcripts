@@ -5,7 +5,7 @@
 **Topics:** Out-of-Body Experiences, UFOs  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case is, wherever you are in the world. This is Midnight in the Desert. I'm Art Bell. Welcome to the program. This program is free to all. We appreciate those of you who join the Time Travelers and then are able to download programs anytime they want. Send me messages on the ever-present Wormhole and so forth. Rules of the show are simple: only two of them, no bad language, only one call per show, no bad language, one call per show. That's it. Now, I like to thank people at the beginning of the show, so here we go. Telos for the great sound. Joe Talbot, here in Pahrump, thank you. Keith Rowland, my webmaster, of course. Dr. J, my producer. All of you. Now, the BellGab website. A lot of friends up there. They are a little wicked, a little lovable, little both, a little rough, but you know if that's how you like it. Then we also have something called People Who Love Art Bell, and I want to thank them, MJ Stan. It seems I never mentioned them, and I think one of the reasons is because of the name. You know, People Who Love Art Bell. I mean, really. And there is a new one called `MidnightInDesert.com`, and they follow the show, and they are a milder bunch. I think both of those are listed up on the site. Now, I think that's all the sites. The StreamGuys, of course, they carry the big heavy load to get to you. `LV.net`. They provide the back and forth internet that gets me on the air. And Peter Eberhardt, of course, my sales guy, up way up north in Alaska. I think that's it.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case is, wherever you are in the world. This is Midnight in the Desert. I'm Art Bell. Welcome to the program. This program is free to all. We appreciate those of you who join the Time Travelers and then are able to download programs anytime they want. Send me messages on the ever-present Wormhole and so forth. Rules of the show are simple: only two of them, no bad language, only one call per show, no bad language, one call per show. That's it. Now, I like to thank people at the beginning of the show, so here we go. Telos for the great sound. Joe Talbot, here in Pahrump, thank you. Keith Rowland, my webmaster, of course. Dr. J, my producer. All of you. Now, the BellGab website. A lot of friends up there. They are a little wicked, a little lovable, a little both, a little rough, but you know if that's how you like it. Then we also have something called People Who Love Art Bell, and I want to thank them, MJ Stan. It seems I never mentioned them, and I think one of the reasons is because of the name. You know, People Who Love Art Bell. I mean, really. And there is a new one called `midnightindesert.com`, and they follow the show, and they are a milder bunch. I think both of those are listed up on the site. Now, I think that's all the sites. The StreamGuys, of course, they carry the big heavy load to get to you. `lv.net`. They provide the back and forth internet that gets me on the air. And Peter Eberhardt, of course, my sales guy, up way up north in Alaska. I think that's it.
 
 All right, I've got a few things that I want to say. One, it looks like they found it. 370. A U.S. official says air safety investigators have a, and this is in quotes, "high degree of confidence" that a photo of aircraft debris found in the Indian Ocean near Réunion, as a matter of fact, or on Réunion, washed up, is of a wing component unique to the Boeing 777.
 
@@ -17,9 +17,9 @@ And then there's no way I can let Cecil go without comment. Cecil the lion. It's
 
 And then there's one final item, and then we'll break. And that is, I discussed this the other day. I brought it up. It's the cube. I don't know why I'm stuck on the cube, but I'm stuck on the cube. And I asked Keith to bring it to the top of the website, which he did. But then he thought I was done with it, and I was just going to discard the cube like it was nothing. And so he eliminated it from the website. And I called him today and said, Keith, where's the cube? I thought you were done with it. No, I'm far from done with the cube, and I'm going to discuss this with our guest coming up. No, I'm not done with the cube. I would like you all to go there and look at it if you get a chance. These are still photographs taken, I might add, by many people. That's really important. Taken by many people. So please go take a look at it. And I think this is something serious. Maybe I'm wrong. Maybe I'm fooled. Maybe I am a fool. But it's being discarded by much of the UFO community. Why? Because well, it's a cube, and I think that is a tragic, serious mistake on the part of ufology. Now, maybe it's some cube balloon or something. I don't know, but it's really odd. It doesn't belong. It certainly doesn't belong popping out of a cloud.
 
-Here's my thinking. Who are we to say that a UFO has got to look like a flying saucer? I mean, isn't it just silly to say that? For all we know, UFOs are invisible, or UFOs are cubes, or something else that doesn't make sense. I think this cube is extremely mysterious, real because many people got photographs in different from different locations, and it started me thinking. Well, ufology seems to be sort of dismissing this, and I think it's because it's not a saucer. How could we possibly know how they think? How could we even guess what they might build? Isn't that rather what's right word? Egotistical of us, or Earth-centered of us, or human-centered of us to be doing? I think there's something really there, and because it doesn't look like what we imagine, doesn't mean it isn't worth our attention. Go to `artbell.com`. You'll see it at the top, and you can hear the comments of the people.
+Here's my thinking. Who are we to say that a UFO has got to look like a flying saucer? I mean, isn't it just silly to say that? For all we know, UFOs are invisible, or UFOs are cubes, or something else that doesn't make sense. I think this cube is extremely mysterious, real because many people got photographs in different from different locations, and it started me thinking. Well, ufology seems to be sort of dismissing this, and I think it's because it's not a saucer. How could we possibly know how they think? How could we even guess what they might build? Isn't that rather what's the right word? Egotistical of us, or Earth-centered of us, or human-centered of us to be doing? I think there's something really there, and because it doesn't look like what we imagine, doesn't mean it isn't worth our attention. Go to `artbell.com`. You'll see it at the top, and you can hear the comments of the people.
 
-Well, all right. Coming up, Preston Dennett began investigating UFOs and the paranormal. Tonight we're not going to concentrate so much on UFOs. We'll a little cube talk at the beginning, and then out of body, and maybe some ghosts. Anyway, he started all this back in '86 when he discovered that his family, friends, co-workers were having dramatic and unexplained encounters. Since then, he's interviewed hundreds of witnesses, investigated a wide variety of paranormal phenomena. He is a field investigator for the MUFON UFO Network, a ghost hunter, a paranormal researcher, the author of 17 books and 100 articles. Wow, been all over the place. Radio shows, TV shows, History Channel's Deep Sea UFOs, UFO Hunters. His research has been on presented, for example, by the LA Times, LA Daily News, Dallas Morning News. You get the idea. All over the place. He's taught various classes on paranormal subjects and lectures across the U.S. He currently lives in Reseda, California, and he'll tell you all about his website. He will be here in a few moments.
+Well, all right. Coming up, Preston Dennett began investigating UFOs and the paranormal. Tonight we're not going to concentrate so much on UFOs. Well, a little cube talk at the beginning, and then out of body, and maybe some ghosts. Anyway, he started all this back in '86 when he discovered that his family, friends, co-workers were having dramatic and unexplained encounters. Since then, he's interviewed hundreds of witnesses, investigated a wide variety of paranormal phenomena. He is a field investigator for the MUFON UFO Network, a ghost hunter, a paranormal researcher, the author of 17 books and 100 articles. Wow, been all over the place. Radio shows, TV shows, History Channel's Deep Sea UFOs, UFO Hunters. His research has been on presented, for example, by the LA Times, LA Daily News, Dallas Morning News. You get the idea. All over the place. He's taught various classes on paranormal subjects and lectures across the U.S. He currently lives in Reseda, California, and he'll tell you all about his website. He will be here in a few moments.
 
 [00:13:28] Ross Mitchell:  
 The clock strikes twelve and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
@@ -94,7 +94,7 @@ Yeah. You know what I like about the photograph actually is you can see this thi
 Oh, yes.
 
 [00:16:24] Preston Dennett:  
-As if it's you know interdimensional coming into our
+As if it's you know interdimensional and coming into our
 
 [00:16:27] Art Bell:  
 Yes.
@@ -196,7 +196,7 @@ It's part of the universe. There's a source there. There's something really wond
 So, are you sure enough of the goodness of the light to say, "John's all wet, go to the light, go towards the light"?
 
 [00:21:27] Preston Dennett:  
-Yeah. I think that you're going to be fine. You know, what? What? I would say when you're at that point, you know, make the decision then. This is not something you don't want to do. I mean, if you're uncomfortable with it,
+Yeah. I think that you're going to be fine. You know, what? What? I would say when you're at that point, you know, make the decision then. This is not something you don't want to do. I mean, if you're uncomfortable with it, you can turn away.
 
 [00:21:41] Art Bell:  
 See this. This has driven me nuts ever since. I mean, you make the wrong choice, and there's no going back.
@@ -211,7 +211,7 @@ All right. All right. All right. All right. Did you hear what I read at the begi
 Yes. Yes, I heard it. I'm like, ah.
 
 [00:22:13] Art Bell:  
-Yeah. This is a problem. So it's real. In other words, I've said jokingly a few times, you know, nasty on this side, nasty on that side. You think some truth to that?
+Yeah. This is a problem. So it's real. In other words, I've said jokingly a few times, you know, nasty on this side, nasty on that side. Do you think some truth to that?
 
 [00:22:25] Preston Dennett:  
 Oh yeah. There's kind of levels of vibration, and if you are vibrating, you know, with low-level emotions like lust or anger or greed or all of this kind of stuff, violence. You're not going to be able to move up to the, you know, the higher realms where it vibrates much faster. It's much more beautiful. You have many more, what I would call, I guess, supernatural powers. This sort of thing.
@@ -268,7 +268,7 @@ Oh, yeah.
 Gee, I can't forget mine. It was so profound that I can't forget it. There are various tricks, aren't there, to getting out of your body? Let's go there. I have heard it said that, for example, feeling paralyzed, and hearing a buzzing sound is very frequently something that precedes a possible OBE. Is it true?
 
 [00:24:56] Preston Dennett:  
-Right. That's called the vibratory state, and that means you're ready. You're actually feeling the higher vibration of the next dimension, which is what that is. So you're ready to go. It's basically just a process of relaxing to get to that plane.
+Right. That's called the vibratory state, and that means you're ready. You're actually feeling the higher vibration of the next dimension, which is what that is. So you're ready to go. It's basically just a process of relaxing until you get to that point.
 
 [00:25:11] Art Bell:  
 Okay. I've been there. I can't get past it. It's too scary.
@@ -379,7 +379,7 @@ Yeah. Right.
 How cool is that?
 
 [00:29:44] Preston Dennett:  
-But you can reach a point, you know, where you don't actually feel any of this if you're vibrating a really high frequency. But normally, when a person pops out, you know, they're still pretty low frequency, and they're trying to just orient themselves. And you try and walk through a wall, and you might bounce off of it, which has happened to me many times. You know, it took me a little bit to learn how to do it.
+But you can reach a point, you know, where you don't actually feel any of this if you're vibrating at a really high frequency. But normally, when a person pops out, you know, they're still pretty low frequency, and they're trying to just orient themselves. And you try and walk through a wall, and you might bounce off of it, which has happened to me many times. You know, it took me a little bit to learn how to do it.
 
 [00:30:01] Art Bell:  
 Well, see, that's what I'm worried about. Failure at walking through walls probably has some consequences, especially if you're really sure of yourself and you just go strutting right up to it, boom.
@@ -445,7 +445,7 @@ Right.
 If not, can you hear them?
 
 [00:34:25] Preston Dennett:  
-Well, let me think about that. You know, I don't think I've been able to do that. I'd have to, you know, I don't think so. There's been, no, there has been a couple of cases. Yeah, I was once, you know, went to San Diego. I have a friend who lives down in San Diego. Thought, you know, this is a far way to go. I'll try that.
+Well, let me think about that. You know, I don't think I've been able to do that. I'd have to, you know, I don't think so. There's been, no, there has been a couple of cases. Yeah, I was once, you know, went to San Diego. I have a friend who lives down in San Diego. I thought, you know, this is a far way to go. I'll try that.
 
 [00:34:45] Art Bell:  
 Okay.
@@ -514,10 +514,10 @@ I'm going to pin you to the wall here. You know, you said there's no real danger
 Right. I can definitely speak to that. There is one case, you know, supposedly, where something like that presumably did happen, but you know, it was only one. It's kind of what I would call an outlier. And one person did tell me that they had a similar experience.
 
 [00:38:26] Art Bell:  
-Friend of mine says it only takes one white crow to prove there's white crows.
+A friend of mine says it only takes one white crow to prove there's white crows.
 
 [00:38:31] Preston Dennett:  
-It's these are statistically insignificant, though. Well, when you look at the hundreds and hundreds and hundreds of cases of people are doing this, there are just very small residue.
+It's these are statistically insignificant, though. Well, when you look at the hundreds and hundreds and hundreds of cases of people who are doing this, there are just very small residue.
 
 [00:38:42] Art Bell:  
 Flying is safer, I know.
@@ -559,7 +559,7 @@ I recently, you know, tried to go to one of these healing temples and was succes
 Now you're saying there are temples on the other side where you can go to be healed?
 
 [00:40:41] Preston Dennett:  
-Right. I've read about them several times. You know, people have, you hear different kind of explanations and descriptions. I would say, and I'm like, well, this is something I want to do. You know, I'm going to put this on my list, and I did it. I popped out of body and I, you know, made the command, sort of made the intent known, and at that point you're pulled off through the other side or up into the sky. Really, I was 50 feet up above my house, and then boom, go through this weird barrier, I guess you would call it, and you're on the other side.
+Right. I've read about them several times. You know, people have, you hear different kind of explanations and descriptions. I would say, and I'm like, well, this is something I want to do. You know, I'm going to put this on my list, and I did it. I popped out of body and I, you know, made the command, sort of made the intent known, and at that point you're pulled off through the other side or up into the sky. Really, I was 50 feet up above my house, and then boom, you go through this weird barrier, I guess you would call it, and you're on the other side.
 
 [00:41:11] Art Bell:  
 Wow.
@@ -577,13 +577,13 @@ Exactly. Well, what you do? Anyone can do this. You just meditate on this subjec
 If I can just get past the fear, I mean it really is scary, Preston, because you do go through that thing where there's a humming sound, and you may go through getting feeling paralyzed. These are frightening things to happen to a person before you get to something better. They really are scary.
 
 [00:42:38] Preston Dennett:  
-Oh yeah, it can get very loud. It can feel like an electric shock and feel like you're standing next to a jet engine.
+Oh yeah, and it can get very loud. It can feel like an electric shock and feel like you're standing next to a jet engine.
 
 [00:42:43] Art Bell:  
 That- Well, see. That's what I mean.
 
 [00:42:46] Preston Dennett:  
-But you know, that's as bad as it gets. And then pop you out, and boy, is it worth it? And there's just so many things you can do. You can learn about your past lives, for instance. You can visit deceased loved ones.
+But you know, that's as bad as it gets. And then pop, you're out, and boy, is it worth it? And there's just so many things you can do. You can learn about your past lives, for instance. You can visit deceased loved ones.
 
 [00:43:00] Art Bell:  
 And so, by the way, slow up, slow up. Past lives, past lives. My goodness, Preston. So you believe in reincarnation?
@@ -634,7 +634,7 @@ You know, you're like a travel agent for the other side.
 Oh, it's amazing! I can't ask people enough to just try this. You know, if you still have fear, here's one really good way of doing it: is you think of someone you love who's already on the other side, and you can create a love bridge. And pretty much everyone has at least one person they know who's you know passed away. And what you do is you just concentrate on that person that night and say, you know, I want to see you. I want you to take me on a tour to the other side. I want to see how it's going. Let's connect. And it will happen if you, you know, you might take a couple of meditations, but often it'll happen on the first night if you're really into it.
 
 [00:45:19] Art Bell:  
-Well, I know a lot of people who have medical problems take off to Bangkok in Thailand, get them taken care of, come home with extra money. That's one kind of travel for your health, and you're talking about an entirely different one, which is just so much harder for me. I can never get past that buzz. Just never get past. Well, this is, of course, Midnight in the Desert. I'm Art Bell.
+Well, I know a lot of people who have medical problems take off to Bangkok in Thailand, get them taken care of, come home with extra money. That's one kind of travel for your health, and you're talking about an entirely different one, which is just so much harder for me. I can never get past that buzz. Just never get past it. Well, this is, of course, Midnight in the Desert. I'm Art Bell.
 
 [00:47:07] Ross Mitchell:  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
@@ -805,7 +805,7 @@ It certainly touched a nerve, you know, because there's, as I said, a lot of gho
 Right.
 
 [00:54:30] Preston Dennett:  
-That's sort of you know got her. She's like, yeah, really, and I'm like, yeah, you know, I'll take you to your mommy, and I'm just you know winging it because I didn't know what to say. She was a poor little girl. I felt terrible.
+That's sort of you know got her. And she's like, yeah, really, and I'm like, yeah, you know, I'll take you to your mommy, and I'm just you know winging it because I didn't know what to say. She was a poor little girl. I felt terrible.
 
 [00:54:42] Art Bell:  
 That's what every bad guy going after a poor little girl says, "I'm going to take you to your mommy."
@@ -883,7 +883,7 @@ Right.
 Probably not work out real well for you.
 
 [00:58:51] Preston Dennett:  
-No, I wasn't happy about it, but I you know I started having dreams about her, that were very powerful, and I just had, I was convinced she was visiting me. Even I knew it was impossible, so it was very confusing. I picked up some books on dreams, which led to lucid dreaming.
+No, I wasn't happy about it, but I you know I started having dreams about her, that were very powerful, and I just had, I was convinced she was visiting me. Even though I knew it was impossible, so it was very confusing. I picked up some books on dreams, which led to lucid dreaming.
 
 [00:59:07] Art Bell:  
 Okay. See, that causes me to ask a very important question: How do you know, Preston, that these are not just either really good or in some cases really bad dreams?
@@ -928,7 +928,7 @@ Well, we can't. You know, I don't know. All I can tell you is that the evidence 
 Ah. Well, you know, I will give you this. It seems to me that most people have a positive experience. I just always meditated on that. People do die in their sleep, and no, the cord never snaps. Well, not for those who live. Excuse me. So mostly, it's a good deal, folks. Give it a try. And so now, describe if you would, Preston, how it actually is done. When you get to that magic little place, and you feel yourself slipping towards sleep, and instead of sleeping, you want to leave your body. What's the key?
 
 [01:05:13] Preston Dennett:  
-Right. Well, the way to slip to that magical place is you relax to the point where you start to feel one of several sensations. Now, this could be numbness, this could be lightness, or even a feeling of heaviness. You want to get to that place where you're not, you don't even know where your arms and legs are. You're lying there in bed, like, where are my arms and legs? You want to get really relaxed. I mean, profoundly relaxed. Sometimes takes me, you know, 20 minutes. And if you start feeling this vibration, this is excellent news. And yes, it can get very loud. In fact, you can hear all kinds of noises, even you know, swearing and growling, and furniture moving, engine noises, people's voices.
+Right. Well, the way to slip to that magical place is you relax to the point where you start to feel one of several sensations. Now, this could be numbness, this could be lightness, or even a feeling of heaviness. You want to get to that place where you're not, you don't even know where your arms and legs are. You're lying there in bed, like, where are my arms and legs? You want to get really relaxed. I mean, profoundly relaxed. Sometimes it takes me, you know, 20 minutes. And if you start feeling this vibration, this is excellent news. And yes, it can get very loud. In fact, you can hear all kinds of noises, even you know, swearing and growling, and furniture moving, engine noises, people's voices.
 
 [01:06:01] Art Bell:  
 You're hearing all this in this middle period.
@@ -955,7 +955,7 @@ I bet a lot of people think that.
 This is and I looked at my body. I'm like, well, this is awful. You know, I feel really bad. And I dived back into it. And I woke up instantly. And I thought, oh my god, you know, I just did it. And I was super excited.
 
 [01:07:12] Art Bell:  
-Without danger, without apparent danger in that. So you've done this so many times that you've had these occasional, very occasional. What would you say, one percent negative?
+Without danger, without apparent danger in that. So you've done this so many times that you've had these occasional, very occasional. What would you say, 1% negative?
 
 [01:07:26] Preston Dennett:  
 Yeah, that sounds about right. Maybe even a little less. There was one time I did come up to this giant wall, and I couldn't break through it. And finally, I was able to break through it. So that was a little disconcerting, but I just broke through it.
@@ -976,7 +976,7 @@ Right.
 That says so much. I mean, if you can do that, then my goodness, Preston, you really are in the place where the light is, in the place where you'll ultimately go. Otherwise, how can you see those who have passed?
 
 [01:08:17] Preston Dennett:  
-Oh, Art! I have to tell you, the first time I, you know, I went doing this because I wanted to see my mother. You know, the first time I actually went awake and did this and saw was the most amazing reunion I have ever had with anybody. You know, now I've done this several times. You know, I've known a number of people who've died, and I've all pretty much every time I'll go and visit them.
+Oh, Art! I have to tell you, the first time I, you know, I went doing this because I wanted to see my mother. You know, the first time I actually went awake and did this and saw her was the most amazing reunion I have ever had with anybody. You know, now I've done this several times. You know, I've known a number of people who've died, and I've all pretty much every time I'll go and visit them.
 
 [01:08:38] Art Bell:  
 Wow!
@@ -1273,7 +1273,7 @@ The funny thing about it is, I was in a room where there were lots of like littl
 Ooh.
 
 [01:28:29] Caller 3 (Trina):  
-Covered the room. The entire room was covered with these little hands, but one huge gray hand came out from the middle and grabbed my leg. But I was paralyzed, so I couldn't get away from it, and it was the scariest thing I have ever experienced in my life.
+They covered the room. The entire room was covered with these little hands, but one huge gray hand came out from the middle and grabbed my leg. But I was paralyzed, so I couldn't get away from it, and it was the scariest thing I have ever experienced in my life.
 
 [01:28:50] Art Bell:  
 Okay, Trina, did it snap you back to your body?
@@ -1291,7 +1291,7 @@ That was the scariest part about it.
 Preston, something like that could scare you so much that you would never ever try it again. Yes.
 
 [01:29:14] Preston Dennett:  
-Yeah, that's true. I think, but if you read the books about it, you'll see that there's some amazing things that this can do for you, and there are ways to protect yourself. You can do white light meditations, and as you get good at this sort of thing is not a problem at all. Automatically pop out in very high realms.
+Yeah, that's true. I think, but if you read the books about it, you'll see that there's some amazing things that this can do for you, and there are ways to protect yourself. You can do white light meditations, and as you get good at this sort of thing is not a problem at all. They automatically pop out in very high realms.
 
 [01:29:34] Art Bell:  
 Giant gray hands, giant gray hands, they're a problem for me, and obviously for Deanna. Are you, Triana?
@@ -1363,7 +1363,7 @@ It absolutely is, and you can grow spiritually leaps and bounds by doing this ki
 Not to mention the clinic.
 
 [01:31:36] Preston Dennett:  
-And here's another thing that we haven't even talked about. This wakens up your psychic abilities so profoundly that I mean, I was coming home with dreams that were coming true on the pretty much daily basis, and it translated into waking clairvoyance. And I've had so many, you know, really profound psychic experiences as a result of doing this.
+And here's another thing that we haven't even talked about. This wakens up your psychic abilities so profoundly that I mean, I was coming home with dreams that were coming true on a pretty much daily basis, and it translated into waking clairvoyance. And I've had so many, you know, really profound psychic experiences as a result of doing this.
 
 [01:31:58] Art Bell:  
 Well, okay. I mean, those are encouraging words. Here's somebody called Trisomy 21. Are you there?
@@ -1552,13 +1552,13 @@ I've tried. I can't do it.
 Okay, well, maybe it's well that you can't because you can't go through walls. Any advice on going through walls, Preston?
 
 [01:36:35] Preston Dennett:  
-Yeah, well, I know what he's saying. You know, I've actually reached this at a point. You know, I was unable to do it for a year. I'm like, well, is this ability gone for me? Because there's a couple of cases out there where people did it for a while and then, boom, they couldn't do it, and they had like a one last visitation or with a spirit who said, you know, you're done because you've learned all you need to learn, or you're not at that level, or various messages like this.
+Yeah, well, I know what he's saying. You know, I've actually reached this at a point. You know, I was unable to do it for a year. I'm like, well, is this ability gone from me? Because there's a couple of cases out there where people did it for a while and then, boom, they couldn't do it, and they had like a one last visitation or with a spirit who said, you know, you're done because you've learned all you need to learn, or you're not at that level, or various messages like this.
 
 [01:36:58] Art Bell:  
 No, he needs to try the wall again.
 
 [01:37:01] Preston Dennett:  
-Yeah, I think that if you continue to do various exercises, read the literature, try the different ways of doing it will come back to you.
+Yeah, I think that if you continue to do various exercises, read the literature, try the different ways of doing it, it will come back to you.
 
 [01:37:10] Art Bell:  
 Absolutely. Caller, are you still there?
@@ -1612,7 +1612,7 @@ That's right. I am actually, yeah.
 Good. I'm glad you're there, Luke. Where are you, by the way?
 
 [01:40:47] Caller 6 (Luke):  
-I'm from Australia. I'm actually about 100 k's away from Melbourne and Geelong.
+I'm from Australia. I'm actually about 100 k's away from Melbourne, in Geelong.
 
 [01:40:53] Art Bell:  
 Down under.
@@ -1642,7 +1642,7 @@ Oh, sort of. I had an experience that was more like going into myself. I was sor
 So you wait a minute. Let me get it straight. You were you exited your body, and you were your young self.
 
 [01:42:33] Caller 6 (Luke):  
-Yeah, it was just so bizarre. It was like I was young again. I was seeing myself as a ten-year-old. I mean, I'm 26 now. This probably happened maybe eight or nine months ago, but it was so bizarre, and I actually felt young again. I sort of felt my mind slow down to how it had when I was you know that age. I was thinking about things that I hadn't thought about for many many years.
+Yeah, it was just so bizarre. It was like I was young again. I was seeing myself as a 10-year-old. I mean, I'm 26 now. This probably happened maybe eight or nine months ago, but it was so bizarre, and I actually felt young again. I sort of felt my mind slow down to how it had when I was you know that age. I was thinking about things that I hadn't thought about for many many years.
 
 [01:43:01] Art Bell:  
 Wow,
@@ -1660,7 +1660,7 @@ Yeah, I know exactly what you're talking about, Luke. What's really interesting 
 I think it's so cool. I mean, just to feel that young again, to remember what it felt like, that'd be awesome.
 
 [01:43:44] Caller 6 (Luke):  
-Yeah, it was fantastic. I mean, I suppose that was something I've been sort of processing, I guess, a little bit as well. And maybe subconsciously it came on. I'm not really sure. It was just really bizarre. I've had a few other times when I've sort of felt myself going back into that sort of place, but the age difference wasn't there. But it always seems like I'm going in on myself, not traveling out elsewhere. I'm unfortunately didn't catch the first half of the program, but it sort of sounded like you were talking a lot about almost like astral travel.
+Yeah, it was fantastic. I mean, I suppose that was something I've been sort of processing, I guess, a little bit as well. And maybe subconsciously it came on. I'm not really sure. It was just really bizarre. I've had a few other times when I've sort of felt myself going back into that sort of place, but the age difference wasn't there. But it always seems like I'm going in on myself, not traveling out elsewhere. I unfortunately didn't catch the first half of the program, but it sort of sounded like you were talking a lot about almost like astral travel.
 
 [01:44:22] Art Bell:  
 Yes.
@@ -1759,7 +1759,7 @@ All right. Well, good luck with it, and I hope it works. This is a lot to take i
 Hello. Can you hear me?
 
 [01:49:25] Art Bell:  
-Oh, sure. Feels fine.
+Oh, sure. Just fine.
 
 [01:49:27] Caller 8 (Nick):  
 Hey, Art, longtime listener. I'm glad you're back. Real quick, I just had a question for Mr. Preston. Has he ever confused or I don't know how to put it another way, out of body experiences with lucid dreaming? Because I know that as a kid, I used to practice lucid dreaming a lot. Went on message boards reading about lucid dreaming, and I feel like a lot of what he's saying reminds me of lucid dreaming.
@@ -1786,7 +1786,7 @@ It's hard to describe.
 Sure, it is. All of this is hard for words. Caller, thank you.
 
 [01:52:25] Caller 8 (Nick):  
-Yeah, no problem. And I'd like to give a quick shout out to Richard Hoagland. Looking forward to his show after this. I'm really enjoying it, and just remember to think of the suicides.
+Yeah, no problem. And I'd just like to give a quick shout out to Richard Hoagland. Looking forward to his show after this. I'm really enjoying it, and just remember to think of the suicides.
 
 [01:52:35] Art Bell:  
 Coming up at midnight. All right. So sometimes I get into this state, Preston, where I think that I have not slept all night, and frankly, I haven't slept all night. But I have been in that little tiny gray area we were talking about, in and out of it, in and out of it, so much that I lose track of reality. I lose track of reality. That's the only way to put it. And I might have a dream that appears to be or seems to be so real and so quick, and I'm just like in and out of this, in and out of this. If I can't sleep, it's most of our dreams occur, I'm told, in that area between sleep and wakefulness. Is that true?
@@ -1864,7 +1864,7 @@ Oh, your first show I listened to was the night Chuck Harder. You were talking a
 Wow, man, that was a long time ago. Sure, I remember.
 
 [01:58:12] Caller 9:  
-Long time ago, but I had my father had passed away, and my mother was an invalid, and my sister lived with her, and she used to go to work really early in the morning, and I used to get up and drive over to my mother's, and what I found out was it was interrupted sleep was causing it, but I had you had Albert Taylor on one night.
+A long time ago, but I had my father had passed away, and my mother was an invalid, and my sister lived with her, and she used to go to work really early in the morning, and I used to get up and drive over to my mother's, and what I found out was it was interrupted sleep was causing it, but I had you had Albert Taylor on one night.
 
 [01:58:34] Art Bell:  
 That's right,
@@ -1948,7 +1948,7 @@ And as you breathe, and I just make like it's coming up my feet, up my legs, and
 Right.
 
 [02:01:52] Caller 9:  
-But then the other thing that helps also for me is thinking about where you. I think it was Albert Taylor might have said it, but thinking about where you are in your body, and it's like you know two inches behind your eyes or whatever you know, and when you think about that, it's you get to where you don't feel your arms and legs anymore. You're just so relaxed, but that's usually when you hear the roaring sound or the people talking to you or what. I mean, it's very strange, but once anymore, I haven't had one in quite a while. But I noticed when I was doing it, I got to where I could have them pretty much every night if I wanted to. But it drains you something terrible. I mean, if you do it back to back a couple of nights, oh, you feel like you've been hit by a truck. I mean, and then what happens? You get so tired, you just when you go to sleep, you just won't have one. But what did it for me was the interrupted sleep, and I didn't know what it was. And like say going over to my mother's in the mornings there, and then laying back down to get another hour or two of sleep. And when I first had it, I didn't know whether to go to like the hospital or what because that vibration feeling like, and you just feel like you're going to die. You know, it's very unsettling. But like I had that several times, and I had no idea what it was. But then I heard Albert on your show talking about it, and he was saying about oh, you have to just go with it, and it's scary to do. But the first time I did it, well,
+But then the other thing that helps also for me is thinking about where you. I think it was Albert Taylor might have said it, but thinking about where you are in your body, and it's like you know two inches behind your eyes or whatever you know, and when you think about that, it's you get to where you don't feel your arms and legs anymore. You're just so relaxed, but that's usually when you hear the roaring sound or the people talking to you or what. I mean, it's very strange, but once anymore, I haven't had one in quite a while. But I noticed when I was doing it, I got to where I could have them pretty much every night if I wanted to. But it drains you something terrible. I mean, if you do it back to back a couple of nights, oh, you feel like you've been hit by a truck. I mean, and then what happens? You get so tired, you just when you go to sleep, you just won't have one. But what did it for me was the interrupted sleep, and I didn't know what it was. And like I say, going over to my mother's in the mornings there, and then laying back down to get another hour or two of sleep. And when I first had it, I didn't know whether to go to like the hospital or what because that vibration feeling like, and you just feel like you're going to die. You know, it's very unsettling. But like I had that several times, and I had no idea what it was. But then I heard Albert on your show talking about it, and he was saying about oh, you have to just go with it, and it's scary to do. But the first time I did it, well,
 
 [02:03:25] Art Bell:  
 It's easy to say. It's easy to say, but it's not so easy to actually do if you're afraid.
@@ -1996,7 +1996,7 @@ I think it was Albert Taylor had mentioned about your higher self,
 Right?
 
 [02:05:41] Caller 9:  
-And I've requested that one time, and well, actually more than once, but it's-I've never-it just-it's like an inverted tornado over the top of you, just swirling, and it's the most intense euphoria you've ever could imagine, and it just-it gets so intense it just bangs you right back in your body. That I've never gone beyond that.
+And I've requested that one time, and well, actually more than once, but it's-I've never-it just-it's like an inverted tornado over the top of you, it's just swirling, and it's the most intense euphoria you've ever could imagine, and it just-it gets so intense it just bangs you right back in your body. That I've never gone beyond that.
 
 [02:06:04] Art Bell:  
 All right, well that is the safety return and this is where we have to safely depart. I'm Art Bell. This is Midnight.
@@ -2012,7 +2012,7 @@ The city of Berkeley, California, passed a law that goes into effect next month,
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:11:41] Art Bell:  
-And my own news guy took a shot at me. Not really. Something about cell phones. Anyway, Preston Dennett is my guest. We're discussing OBEs, and oh boy, are we ever! And he's done such a fabulous job that I really wanted to say, hey Preston, what would you like to promote? Your website? You have books? It was a good opportunity to tell people how to get, I don't know, hints on how to do OBEs. I'm sure you have lots of written stuff. You must. You know so much about it.
+And my own news guy took a shot at me. Not really. Something about cell phones. Anyway, Preston Dennett is my guest. We're discussing OBEs, and oh boy, are we ever! And he's done such a fabulous job that I really wanted to say, hey Preston, what would you like to promote? Your website? Do you have books? It was a good opportunity to tell people how to get, I don't know, hints on how to do OBEs. I'm sure you have lots of written stuff. You must. You know so much about it.
 
 [02:12:18] Preston Dennett:  
 Yeah, I do actually have a book out. It's called Out-of-Body Exploring: A Beginner's Approach, and you can learn more about it on my website. And if you just Google my name, Preston Dennett, it'll take you right to my website, the actual website address.
@@ -2090,7 +2090,7 @@ No, you can't. I mean, to kick them out of their own body or another person's bo
 Well, you mentioned you- Yeah, you mentioned you can't move things that your hand just goes right through it or that you can walk through walls. So presumably you could walk into a person.
 
 [02:15:55] Preston Dennett:  
-Right. Well, that you can walk. Yeah, had people walk through me standing in front of them and it's very disconcerting.
+Right. Well, that you can walk. Yeah, I've had people walk through me standing in front of them and it's very disconcerting.
 
 [02:16:02] Art Bell:  
 Right. Right. Disconcerting, put mildly.
@@ -2156,13 +2156,13 @@ Welcome back from everybody. I'm sure you're sorely missed. And I'm actually sho
 Okay.
 
 [02:17:44] Caller 11:  
-I was I had an OBE, I guess what you're talking about. I was in college and going through a pretty tough time. I really wasn't ready for the experience, and I had a I guess what you'd say is a peak experience where I was doing a drawing and it was art school. I was doing a drawing in the studio. It was late at night, and I guess I kind of felt like I had a pillar of light coming from the heavens. Felt like I was really connected to everything, but then I had an anxiety attack, I guess. So went home that night, and my dad picked me up from the hospital. And mind you, no no drugs here. I'm not a drug user.
+I was I had an OBE, I guess what you're talking about. I was in college and I was going through a pretty tough time. I really wasn't ready for the experience, and I had a I guess what you'd say is a peak experience where I was doing a drawing and it was art school. I was doing a drawing in the studio. It was late at night, and I guess I kind of felt like I had a pillar of light coming from the heavens. Felt like I was really connected to everything, but then I had an anxiety attack, I guess. So I went home that night, and my dad picked me up from the hospital. And mind you, no no drugs here. I'm not a drug user.
 
 [02:18:25] Art Bell:  
 No, but drugs is a very good question. We'll ask that.
 
 [02:18:28] Caller 11:  
-Yeah, nothing like that, Art. Even back in my college days, I was pretty straight guy. Now, what happened is I went to sleep and had what the sleep paralysis, and shortly thereafter, I saw the roof of my bedroom, the stucco on the roof, and it looked like the room was bathed in a kind of an like a street lamplight. Now I don't, I missed the earlier part of the conversation, but I don't know if that's common.
+Yeah, nothing like that, Art. Even back in my college days, I was a pretty straight guy. Now, what happened is I went to sleep and had what the sleep paralysis, and shortly thereafter, I saw the roof of my bedroom, the stucco on the roof, and it looked like the room was bathed in a kind of an like a street lamplight. Now I don't, I missed the earlier part of the conversation, but I don't know if that's common.
 
 [02:19:01] Art Bell:  
 Now, Preston, is that is there anything common about that?
@@ -2279,7 +2279,7 @@ Yeah, yeah, yeah. But if you get it wrong, the knees hurt. If you get it wrong, 
 Right.
 
 [02:24:34] Caller 12 (Andy):  
-Yes, honestly, it felt real to me. It felt like I could do it at the moment, and when I did try it didn't end up really well for me. But-
+Yes, honestly, it felt real to me. It felt like I could do it at the moment, and when I did try it, it didn't end up really well for me. But-
 
 [02:24:46] Art Bell:  
 Okay, so there you go.
