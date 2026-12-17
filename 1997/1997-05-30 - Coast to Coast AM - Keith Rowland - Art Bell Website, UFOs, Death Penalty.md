@@ -719,16 +719,16 @@ All right, I want to ask your opinion on something because we're both hams, and 
 Yes, I was very impressed with it. I've looked at it at the local stores down here and went into the store and called up our Web page and it looked rather good, and I was real impressed. It was very, very easy to use and fairly fast. Yeah. And I really liked the way it looked.
 
 [00:53:13] Art Bell:  
-Yeah. I mean, before, of course, I advertise anything. They sent it to me, so I've got Web TV here, and gosh, it's using a 33.6 modem. It connects incredibly quickly. It allows me real audio, so you can listen to archive shows, that kind of thing, and it's really all there. Now, obviously, you do get more with a computer, with storage, but Web TV is extremely impressive.
+Yeah. I mean, before, of course, I advertised anything, they sent it to me, so I've got Web TV here, and gosh, it's using a 33.6 modem. It connects incredibly quickly. It allows me real audio, so you can listen to archive shows, that kind of thing, and it's really all there. Now, obviously, you do get more with a computer, with storage, but Web TV is extremely impressive.
 
 [00:53:40] Keith Rowland:  
 Mm-hmm. And you know, even as a secondary access to the net, it would still be worthwhile to have it, even if you had a computer. That's right. It does work. It does work very well. The pictures come up nice. The all the links get highlighted in a square box. You sequence down. You know exactly where you're going. Yeah. You click a button. When you click on the images, it automatically centers them up on the screen. I think they've done a real nice job with it.
 
 [00:54:02] Art Bell:  
-So do I. Very impressed. And for somebody who's not into computers, and that takes a little while. There's a real love hate relationship between computers and human beings. At least for me, web TV is so simple.
+So do I. I'm very impressed. And for somebody who's not into computers, and that takes a little while. There's a real love hate relationship between computers and human beings. At least for me, web TV is so simple.
 
 [00:54:18] Keith Rowland:  
-I think what it'll do is it get people involved in the net to the point where they're going to save their pennies and buy a real computer in the end.
+I think what it'll do is it'll get people involved in the net to the point where they're going to save their pennies and buy a real computer in the end.
 
 [00:54:24] Art Bell:  
 Think so?
@@ -737,7 +737,7 @@ Think so?
 Yeah, I think you know it'll get them online cheap enough and get them used to it, and they'll like it. And then if they want more capabilities, they'll upgrade it. I'm sure.
 
 [00:54:35] Art Bell:  
-For a lot of people, it may be enough because I mean, there's on the one I market, for example, there's a printer port, and you can be able to attach a color printer to it. And
+For a lot of people, it may be enough because I mean, there's on the one I market, for example, there's a printer port, and you're going to be able to attach a color printer to it. And
 
 [00:54:44] Keith Rowland:  
 Yeah, that's very nice being able to print it because I don't think you can save any of the files, but you can go to a web page and print it out on paper. That's what a lot of people do. I should know. I had a lot of complaints about printing on our web page, if you recall.
@@ -875,7 +875,7 @@ That's about right. There are plenty of other places on the internet that you ca
 Put simply, we're trying to make it a reflection of what we do on the program, pretty much.
 
 [01:10:44] Keith Rowland:  
-Sure. Now a lot of people will say, "Well, Art, let's anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseum. That's right. Topic. That's right. There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
+Sure. Now a lot of people will say, "Well, Art lets anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseum. That's right. Topic. That's right. There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
 
 [01:11:05] Art Bell:  
 Yeah, that's it. Good. Wildcard line, you're on the air with Keith Rowland. Where are you calling from, please?
@@ -1037,7 +1037,7 @@ Yeah, very good.
 Boy, it's wonderful to get through. I can't hardly believe that. All right, I'm listening, and I hear about this web TV concern. I'm interested in the applications of this. What do you call the real talk? The
 
 [01:18:52] Art Bell:  
-Web TV, or at least when I am marketing, gives you real audio. Real audio.
+Web TV, or at least the one I am marketing, gives you real audio. Real audio.
 
 [01:18:59] Caller 17:  
 Real audio.
@@ -1316,7 +1316,7 @@ Ah, it's a matter of just cleaning some projects off the table here and doing so
 All right.
 
 [01:27:44] Keith Rowland:  
-What we need is a piece of software that will run on Art's Windows 95 machine that will just snap an image, grab an image, and save it to a GIF file or a JPEG, and upload it to a site through FTP or some kind of a connection to our website, and just have it sit there and, like, every 30 seconds, grab an image and upload it, grab an image and upload it. And then what we'll do on the website is have a page that, when you go to it will grab the latest image and display it on your screen. And then if you want an update, you click it again, and you'll get an update. You click it again, you get an update. And that is the best way to save bandwidth because a lot of these technologies, you can get nice, wonderful streaming audio like those internet cams that come out there, and you click on them, and you got this continuous data feed of video, and that's wonderful when you've only got three or four people going to a particular site and looking at a camera. But as you know, with the popularity of our website, when we say we have real live video on the site, and twenty thousand people go to the site to look at it, it's just going to suck all the bandwidth out of the internet.
+What we need is a piece of software that will run on Art's Windows 95 machine that will just snap an image, grab an image, and save it to a GIF file or a JPEG, and upload it to a site through FTP or some kind of a connection to our website, and just have it sit there and, like, every 30 seconds, grab an image and upload it, grab an image and upload it. And then what we'll do on the website is have a page that, when you go to it, it will grab the latest image and display it on your screen. And then if you want an update, you click it again, and you'll get an update. You click it again, you get an update. And that is the best way to save bandwidth because a lot of these technologies, you can get nice, wonderful streaming audio like those internet cams that come out there, and you click on them, and you got this continuous data feed of video, and that's wonderful when you've only got three or four people going to a particular site and looking at a camera. But as you know, with the popularity of our website, when we say we have real live video on the site, and twenty thousand people go to the site to look at it, it's just going to suck all the bandwidth out of the internet.
 
 [01:28:47] Art Bell:  
 Boom.
@@ -1361,7 +1361,7 @@ No, well, it's a steep learning curve. There's no question about that. In fact, 
 There are some good software programs out there that are what's called WYSIWYG, where you can just come up with a screen and you can drop an image on it and write some text and move things around and draw some boxes and things like that, and it'll automatically generate the HTML for you, and then you can upload it to a site. So it is getting easier and easier because the software is getting better and better. The tricky part is having that software create HTML that works with all of the browsers, and we still have the little war going on between Microsoft and Netscape, and there's still some incompatibilities between them. So things get tricky when you try to do a website that's compatible with the most amount of people. You have to watch all the little details, and some of these editors might not handle it that well. And so, the lower level you go in writing HTML, the more compatibility you can get. But you can put up a web page with a fairly simple program and get it published. It may not be all that complicated, but it can be done, and it's not going to be any more complex than calling up a nice word processor and you know typing stuff in.
 
 [01:31:56] Art Bell:  
-Well, that's good. The other thing is, we are always staying on the very cutting edge. I like to think on this program and on the website. So, you know, we're always exploring new territory, and sometimes things go right, and sometimes they don't. It's the way life is. East of the Rockies, you're on the air with Keith Rowland. Hi.
+Well, that's good. The other thing is, we are always staying on the very cutting edge. I like to think on this program and on the website. So, you know, we're always exploring new territory, and sometimes things go right, and sometimes they don't. That's the way life is. East of the Rockies, you're on the air with Keith Rowland. Hi.
 
 [01:32:14] Caller 25:  
 Yes, I have two questions. With the Netscape browser, can you, with the Web TV, use PointCast Network to get a constant, consistent download of news, sports, and weather items with the Web TV?
@@ -1475,7 +1475,7 @@ Yeah, it's it runs amok.
 Well, Keith, I want to thank you publicly for all you do because you're there. You know, it's a kind of a symbiotic relationship between the radio program and the website, and that's only possible because of your constant, unrelenting attention. So that when we get something, we can instantly get it up there for zillions of people to see, and I really do want to thank you for that.
 
 [01:38:03] Keith Rowland:  
-Well, you're very welcome. It's a pleasure to do it, and it's a pleasure to work with you. I think we get along just fine, and it's been real real nice being able to do that, and does work together real well on the radio.
+Well, you're very welcome. It's a pleasure to do it, and it's a pleasure to work with you. I think we get along just fine, and it's been real real nice being able to do that, and it does work together real well on the radio.
 
 [01:38:15] Art Bell:  
 You for coming and answering many questions that many have been answering, asking.
