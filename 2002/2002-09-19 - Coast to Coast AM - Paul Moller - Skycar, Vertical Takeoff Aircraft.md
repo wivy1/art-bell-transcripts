@@ -83,7 +83,7 @@ Hi, Art. This is Jeff in Indiana. I'm listening to you on XM Satellite Radio.
 Ah, yes, sir.
 
 [00:29:12] Caller 2 (Jeff):  
-And I want to pass on greetings and salutations from one of your many, many chat rooms, it's down that and it's the real Art Bell chat room. We all just wanted to say hi to you.
+And I want to pass on greetings and salutations from one of your many, many chat rooms, it's DALnet and it's the real Art Bell chat room. We all just wanted to say hi to you.
 
 [00:29:20] Art Bell:  
 Okay, thank you.
