@@ -10,7 +10,7 @@ I want to thank Telos, Joe Talbot, who made this kind of audio possible on the n
 
 When I first began doing talk radio, a long, long time ago, I did political talk radio. Now, I could not hope or even pray for a more interesting political time. It was interesting long ago, but this program began because I got bored as hell with politics. Way back when, just simply had enough, and that's that was the birth of the whole show. Way back when people don't know that about me, but it's true. Some of you know, right? So it's so interesting right now. You know, it's like I watch every day. We may say, oh, it's bad, interesting bad, but I think it's really interesting. Good. My God, so much has happened since we last talked. It's hard for me to know where to begin. I and before I do, and I'm gonna do it.
 
-Politics is open season tonight. I want to note since I've been on, there's been this discovery, and it is the completion of Einstein's symphony, if you will. Gravity waves. Oh God, that's a big one. It's a Nobel Prize likely discovery. What are gravity waves? Well, they were only theorized by Einstein. Now, we know gravity waves are kind of like radio waves. They propagate kind of like radio, the speed of light. Radio goes very nearly the speed of light, and gravity waves at the speed of light. Now, they have just barely detected them because of the dance and finally the embrace of two black holes. Unfortunately for us, I guess the black holes, well they became attracted, frankly, and then, like the egg and the sperm, they merged. And as they merged, this immense gravity wave was sent out, and we have now picked it up. And as I mentioned, it kind of completes the Einstein symphony.
+Politics is open season tonight. I want to note since I've been on, there's been this discovery, and it is the completion of Einstein's symphony, if you will. Gravity waves. Oh God, that's a big one. It's a Nobel Prize likely discovery. What are gravity waves? Well, they were only theorized by Einstein. Now, we know gravity waves are kind of like radio waves. They propagate kind of like radio, the speed of light. Radio goes very nearly the speed of light, and gravity waves at the speed of light. Now, they have just barely detected them because of the dance and finally the embrace of two black holes. Fortunately for us, I guess the black holes, well they became attracted, frankly, and then, like the egg and the sperm, they merged. And as they merged, this immense gravity wave was sent out, and we have now picked it up. And as I mentioned, it kind of completes the Einstein symphony.
 
 Now, other than the obvious, you know, a couple of black holes merging would mean big stuff, big things happening, right? Normally, and that is the case here. But let's look down the line a little bit with gravity waves. They're produced by objects with mass at some level, right? Even you produce a gravity wave when you move around somehow or another. Not that we can detect it right now, but you have mass, and so yes, you emit a very tiny gravity wave. The Earth, a bigger one. Other objects, big ones.
 
@@ -156,7 +156,7 @@ Yeah.
 I think Trump will probably take Florida, but Ohio is a little far north. I think there's a lot of liberal Democrats going on up there.
 
 [00:29:09] Art Bell:  
-Well, there are, sir. But all right, thank you very much. Let me tell you something. What isn't getting much publicity because I don't think that CNN would want to talk about it. Yeah, I do watch CNN. Is the fact that lots and lots of Democrats are coming across. Call them Reagan Democrats, call them whatever you want. They are so interested in Trump that they're coming across and registering and voting for him. So, what his ceiling is, I'm not sure. But you know, they're always talking about ceiling. Yeah, you cannot possibly go past 35 percent. Well, yeah, of course you can. If a lot of Democrats walk across, get grab Republican ballots and vote for him, sure he can. Lot of that going on, and now whether that whether all this bodes well for him or he sinks like a rock after what happened, for example, tonight. If CNN is able to pin this on Trump personally, and they were trying, man, oh man, were they trying? Yeah, but he made a comment about somebody getting socked, so he's bringing all this on. Well, no, MoveOn.org did this. I mean, that's just the truth. Okay, it was intended. Phone line, you're on the air. Hello.
+Well, there are, sir. But all right, thank you very much. Let me tell you something. What isn't getting much publicity because I don't think that CNN would want to talk about it. Yeah, I do watch CNN. Is the fact that lots and lots of Democrats are coming across. Call them Reagan Democrats, call them whatever you want. They are so interested in Trump that they're coming across and registering and voting for him. So, what his ceiling is, I'm not sure. But you know, they're always talking about ceiling. Yeah, you cannot possibly go past 35 percent. Well, yeah, of course you can. If a lot of Democrats walk across, get grab Republican ballots and vote for him, sure he can. There's a lot of that going on, and now whether that whether all this bodes well for him or he sinks like a rock after what happened, for example, tonight. If CNN is able to pin this on Trump personally, and they were trying, man, oh man, were they trying? Yeah, but he made a comment about somebody getting socked, so he's bringing all this on. Well, no, MoveOn.org did this. I mean, that's just the truth. Okay, it was intended. Phone line, you're on the air. Hello.
 
 [00:30:39] Caller 3 (Tom):  
 Well, hi, Art. This is Tom in Los Angeles.
@@ -1213,7 +1213,7 @@ Yes, I waited years for that.
 Well, appreciate the effort to actually make it through and say that, but say something of substance.
 
 [01:29:47] Caller 17:  
-Okay, something of substance. Like you, I am a very, very into time travel, and I enjoyed when you come back The show you did was Madman Marcum.
+Okay, something of substance. Like you, I am a very, very into time travel, and I enjoyed when you come back, the show you did with Madman Marcum.
 
 [01:30:02] Art Bell:  
 Oh yes, yes. All my life I have been intrigued by the concept of time travel. Have you seen the movie Frequency?
@@ -1383,7 +1383,7 @@ Bingo, boy, are you asking the right one? I want to take it further than that. R
 And here's what I want to ask. So I said I was going to take it a little further. This is a rough question. If we get up to the, you know, we actually get to the point where the convention is here, nobody has quite enough delegates to be the nominee, and then the Republican Party decides to, through some weird rule change. I'm not talking about votes now. I'm talking about some weird rule change to steal the election from Trump. What do you think that would bring about?
 
 [01:39:10] Caller 20 (Stephen):  
-I think they'll all. I think a huge chunk, like 40 percent of the Republican Party, will sit the election out, and they'll lose all the Senate races, not only the presidency, but all the Senate and House races. And I think it could be an absolute disaster, and I don't see how it cannot happen at this point. I mean, it seems like they're on a path to exactly that, and nobody has a solution to stop it. And they, I think, they know too that Trump can't possibly win a general, so they don't really.
+I think they'll all. I think a huge chunk, like 40 percent of the Republican Party, will sit the election out, and they'll lose all the Senate races, not only the presidency, but all the Senate and House races. And I think it could be an absolute disaster, and I don't see how it cannot happen at this point. I mean, it seems like they're on a path to exactly that, and nobody has a solution to stop it. And they, I think, they know too that Trump can't possibly win a general, so they don't really know.
 
 [01:39:41] Art Bell:  
 I'm not convinced of that at all.
@@ -1810,7 +1810,7 @@ A middle wing ultra moderate was that correct?
 Yes.
 
 [02:04:55] Art Bell:  
-A middle wing ultra.
+A middle wing ultra moderate.
 
 [02:04:57] Caller 26 (Bruce):  
 I made that up myself.
@@ -1873,7 +1873,7 @@ Well, the whole thing was I don't think he believed that he was going to go this
 Boy, what a surprise there, huh?
 
 [02:07:15] Caller 27:  
-Well, again, Jesus says, and you know, hold that Bible, but we make it a point to lie about it.
+Well, again, Jesus saves, and you know, hold that Bible, but we make it a point to lie about it.
 
 Secondly, Donald, as far as Trump is concerned, I don't know whether he is the chemo or the cancer for the Republican Party. You know, I'm a West Coast liberal elitist Democrat. I mean, I absolutely think this is hilarious to watch this. But the whole thing to it is, is that he's got what they say he's got piles of which you might say F-U money, and he can literally say F-U if he wanted to. Ah, but he's in a situation where this is fomentation of 20 years of listening to that gasbag Limbaugh and then getting on you know all rip.
 
@@ -1904,7 +1904,7 @@ Well, he's always been a windsock, but he's always been able to have his pulse o
 And don't forget that created that which begot the tea baggers. The tea baggers were going to go out, we're going to go to Washington D.C. and clean house. They've done nothing.
 
 [02:09:43] Art Bell:  
-Well, they did really was fill up my email with spam. I got so much spam from the tea baggers. Jeez, I'm talking hundreds and hundreds and hundreds of pieces of spam. It made it easy to get rid of. You know, everything from the Tea Party, all at once, delete. They just send out endless, endless emails.
+All they did really was fill up my email with spam. I got so much spam from the tea baggers. Jeez, I'm talking hundreds and hundreds and hundreds of pieces of spam. It made it easy to get rid of. You know, everything from the Tea Party, all at once, delete. They just send out endless, endless emails.
 
 Has Rush really gone over to Trump? Was that man right? I would have to say that I am very surprised, very surprised if that's true. Somebody else, please come along and either confirm that or deny, if you wouldn't mind. I really would like to know, and I haven't, I've not been listening to Rush. I have no idea what his position on this is. Skype brings you upon the air? Hello.
 
@@ -2197,7 +2197,7 @@ Why? Well, I just want to say another thing. It's very interesting that it's Mar
 Okay.
 
 [02:24:19] Caller 31:  
-And that's why I had to call. Ah, because you were on the air a year after in his timeline that World War III started, and it's just amazing to me that you're talking about Trump and politics right now because I think this is very important because the year 2000 he tried warning us that the election was going to be rigged, and this is what's happening right now. And people in Michigan didn't let it happen. In Ohio, Illinois, and Wisconsin need to follow suit and not allow our elections to be stolen. And that's really all I really need to say about that.
+And that's why I had to call, Art, because you were on the air a year after in his timeline that World War III started, and it's just amazing to me that you're talking about Trump and politics right now because I think this is very important because the year 2000 he tried warning us that the election was going to be rigged, and this is what's happening right now. And people in Michigan didn't let it happen. In Ohio, Illinois, and Wisconsin need to follow suit and not allow our elections to be stolen. And that's really all I really need to say about that.
 
 [02:24:51] Art Bell:  
 Well, there's one more thing you need to say.
