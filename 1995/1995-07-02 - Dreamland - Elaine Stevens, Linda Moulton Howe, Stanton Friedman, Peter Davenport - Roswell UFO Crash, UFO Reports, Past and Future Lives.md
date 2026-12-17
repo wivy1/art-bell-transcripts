@@ -153,7 +153,7 @@ All right, I actually that one I want to hear about. All right, hold on, stay ri
 [00:20:22] Unknown Speaker 1:  
 Quit the talking and start talking. Call now and get in on the conversation on Talk One O Two.
 
-[00:20:29] Ross Mitchell:  
+[00:20:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:21:08] Art Bell:  
@@ -767,7 +767,7 @@ And that something special and shiny and bright, something we do well, an abilit
 [01:01:30] Art Bell:  
 But Elaine, that's more like a genetic memory than it is a consciousness. On that note, we've got a break here at the bottom of the hour, and we will come back to that point because I think it's a pretty important one. If you're concerned about a continuation of consciousness, at least I guess that's a bit better than the the switch in the off position. We'll be right back.
 
-[01:02:15] Ross Mitchell:  
+[01:02:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:02:39] Art Bell:  
@@ -1051,7 +1051,7 @@ In a Los Angeles suburb, police say a postal worker with an otherwise spotless r
 [01:19:30] Unknown Speaker 3:  
 Ed Dorchuk.
 
-[01:19:42] Ross Mitchell:  
+[01:19:42] Ross Mitchell (recording):  
 From the kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:20:13] Art Bell:  
