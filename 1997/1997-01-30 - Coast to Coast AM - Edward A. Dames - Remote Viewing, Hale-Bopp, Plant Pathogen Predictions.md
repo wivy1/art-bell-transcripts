@@ -110,7 +110,7 @@ All right, hold it right there, Ed. We'll be right back to you. Bottom of the ho
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:02] Art Bell:  
-Once again, here I am. Psi Tech's Ed Dames, Major Ed Dames is my guest. We've got a lot of ground to cover. We're doing the required basics, and we'll get down to it shortly. Many of you have no idea that our Senate has a bill, second time round in the Senate, that would require Treasury to issue a new money, eradicating, getting rid of our precious greenback and installing two new monies. One would be a multicolor. Well, both multicolored, really. One to use inside the U.S. and one out. The possibility of a domestic devaluation of currency lurking in the in in the. Well, what should I say? I should remote view this and no, but I think that you don't need to be a remote viewer to see that we're headed toward an economic crisis of great magnitude. As every dollar that would go for anybody's favorite social program will, in fact, soon be going to the to service the interest on our national debt. That's a true statement. The number to call to get a copy of this Senate bill for those who really want to know, and it's free and there's no obligation, is one eight hundred eight seven seven nine seven nine nine. That's one eight hundred eight seven seven nine seven nine nine. Back now to Major Ed Dames. Ed,
+Once again, here I am. Psi Tech's Ed Dames, Major Ed Dames is my guest. We've got a lot of ground to cover. We're doing the required basics, and we'll get down to it shortly. Many of you have no idea that our Senate has a bill, second time round in the Senate, that would require Treasury to issue a new money, eradicating, getting rid of our precious greenback and installing two new monies. One would be a multicolor. Well, both multicolored, really. One to use inside the U.S. and one out. The possibility of a domestic devaluation of currency lurking in the in in the. Well, what should I say? I should remote view this and no, but I think that you don't need to be a remote viewer to see that we're headed toward an economic crisis of great magnitude. As every dollar that would go for anybody's favorite social program will, in fact, soon be going to the to service the interest on our national debt. That's a true statement. The number to call to get a copy of this Senate bill for those who really want to know, and it's free and there's no obligation, is 1-800-877-9799. That's 1-800-877-9799. Back now to Major Ed Dames. Ed,
 
 [00:20:45] Ed Dames:  
 Hi. Let me. I've been informed in no uncertain terms that I read our website address wrong. Our new website address is `www.trv-sytec.com`. `SciTech.com`.
@@ -440,7 +440,7 @@ I think it's a very exciting thing. It's a little bit scary, but it's exciting. 
 All right. What is the eight hundred number?
 
 [00:47:44] Ed Dames:  
-It's one eight hundred five five six zero three nine one. They they there's a course descriptions on that on that, and they can order it or they could order through the our website or they can write my company in Beverly Hills. Pictures.
+It's 1-800-556-0391. They they there's a course descriptions on that on that, and they can order it or they could order through the our website or they can write my company in Beverly Hills. Pictures.
 
 [00:48:02] Art Bell:  
 All right, and again, Ed has a new website. You can get to it through mine, of course. There's a link up there right now. Or Ed, you've got the Ed address straightened out now, right?
@@ -455,7 +455,7 @@ To the website. Give it again.
 It's `www.trv-siitech.com`. All right. And Psi Tech is P S I T E C H.
 
 [00:48:27] Art Bell:  
-All right, and the 800 number is one eight hundred five five six zero three nine one. By the way, are there any time things on that? Can they call anytime or during? Anytime. Anytime. All right. Now, the entire Courtney Brown affair. has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
+All right, and the 800 number is 1-800-556-0391. By the way, are there any time things on that? Can they call anytime or during? Anytime. Anytime. All right. Now, the entire Courtney Brown affair. has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
 
 [00:49:02] Ed Dames:  
 Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we we developed as a military tool and what I employ in my company operations. Courtney Brown, as as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's there's an analogy here. I I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
@@ -2178,7 +2178,7 @@ That's for for description and for people who want to order the home study cours
 All right. What is it?
 
 [02:47:39] Ed Dames:  
-It's one eight hundred five five six zero three nine one.
+It's 1-800-556-0391.
 
 [02:47:46] Art Bell:  
 Well, I've had you on the show. I don't know four, five, six times, whatever it is. People have always asked, " Can I take your course?" Your answer has always been, " No, we're full." And so this is the first time that I know of that you have ever offered anything, and it's the big one. It's a home study course,
@@ -2725,7 +2725,7 @@ And I mean, actually, be with them during these times because those are the type
 Yeah, yeah. I mean, I'm not personally concerned about surviving myself. I've escaped death on at least fifteen occasions that I know of, and had the privilege of drowning. And when I realized that I was drowning, panic just hit, and I thought, " Wow, this is really interesting. You know, what a fascinating state to be in. However, in this panic, I can't be aware of anything else,
 
 [03:22:35] Art Bell:  
-Ma'am. We are so short on time. I I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call one eight hundred five five six zero three nine one. Correct.
+Ma'am. We are so short on time. I I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391. Correct.
 
 [03:22:52] Ed Dames:  
 Technical remote viewing home study course.
