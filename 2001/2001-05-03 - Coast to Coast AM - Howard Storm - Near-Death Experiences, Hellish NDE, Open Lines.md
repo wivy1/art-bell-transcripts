@@ -374,7 +374,7 @@ Take care, my friend. We're going to hell next.
 The Reverend Howard Storm is up and coming. He's back in Kentucky. He's Reverend for the Zion United Church of Christ. I will tell you more about him in a moment, but basically, he went to hell. He was an atheist, and he went to hell. And you just don't get to hear very many descriptions of what hell is like, ever. I don't think we ever have, not really. Well, he says he's got one.
 
 [00:45:32] Art Bell:  
-Well, in a way, I've been waiting to do this interview for a long time, maybe all my life. I've never had anybody describe hell to me, and that's what Reverend Storm says he can do. Again, he is reverend for the Zion United Church of Christ in Norwood, Ohio. He has a BFA from San Francisco Art Institute in 1969, an MA from the University of California at Berkeley in 1970, MFA, University of California, Berkeley, '72, MDiv, United Theological Seminary, 1992. So that was the MFA in '72 and the theological seminary in '92. Ordination, June 14th of '92, United Church of Christ. Was employed by the Northern Kentucky University as a professor of art, 1972 to '92. So has a long career, coordinator or chairperson of art department for seven and one-half years, and then the Zion United Church of Christ pastoring from 1992 to present. He's made all kinds of television appearances and radio, I would presume. He was an art professor and an atheist. And welcome, Reverend.
+Well, in a way, I've been waiting to do this interview for a long time, maybe all my life. I've never had anybody describe hell to me, and that's what Reverend Storm says he can do. Again, he is reverend for the Zion United Church of Christ in Norwood, Ohio. He has a BFA from San Francisco Art Institute in 1969, an MA from the University of California at Berkeley in 1970, MFA, University of California, Berkeley, '72; MDiv, United Theological Seminary, 1992. So that was the MFA in '72 and the theological seminary in '92. Ordination, June 14th of '92, United Church of Christ. Was employed by the Northern Kentucky University as a professor of art, 1972 to '92. So has a long career, coordinator or chairperson of art department for seven and one-half years, and then the Zion United Church of Christ pastoring from 1992 to present. He's made all kinds of television appearances, and radio, I would presume. He was an art professor and an atheist. And welcome, Reverend.
 
 [00:46:59] Howard Storm:  
 Thank you.
@@ -407,7 +407,7 @@ I found it boring.
 Right. Right.
 
 [00:47:50] Howard Storm:  
-And silly, and then I just as I went to college and stuff, came to realize at the time from that point of view that I was being deceived that there was no afterlife, there was no heaven or hell, there was no God, and the stories in the Bible were all-
+And silly, and then I just as I went to college and stuff, came to realize at the time from that point of view that I was being deceived that there was no afterlife, there was no heaven or hell, there was no God, and the stories in the Bible were all false.
 
 [00:48:09] Art Bell:  
 Stories.
@@ -419,7 +419,7 @@ Yeah, just stories. I mean, and that the reality was the scientific truth of the
 Which I guess you were endeavoring to do, huh?
 
 [00:48:30] Howard Storm:  
-Yes. So I was in San Francisco in the- from '67 to '72, in the Bay Area. That seemed to be like the right place to be at the right time.
+Yes. So I was in San Francisco in the... from '67 to '72, in the Bay Area. That seemed to be like the right place to be at the right time.
 
 [00:48:40] Art Bell:  
 Oh, it was.
@@ -1247,7 +1247,7 @@ That would do it. That would do it. And so, in a long process, then you entered 
 Well, first I went- first I discovered church and was in church for a while and thought that church was made up of a bunch of fumbling ordinary human beings, but they were pursuing something really worthwhile. And over a period of years, decided I really wanted to be a part of that. You know,
 
 [02:07:32] Art Bell:  
-Well. What- and then you wrote a book about it.
+Well, what... and then you wrote a book about it.
 
 [02:07:35] Howard Storm:  
 Yeah, last year a publisher from England called me out of the clear blue sky and asked me to write a book, so I did. It was kind of fun.
@@ -1259,7 +1259,7 @@ What an incredible story! Absolutely an astounding story, and I've never heard a
 That's great! I didn't know that.
 
 [02:08:09] Art Bell:  
-Oh well, I just took a look myself. It's very well reviewed, Reverend. So listen. Thank you for being here tonight. Thank you for telling the story. And as I told you, I'm getting reactions on the computer, wild reactions in every direction. I imagine we're going to get that on the phone too. So, bless you and thank you for being here tonight, sir.
+Oh well, I just took a look myself. It's very well reviewed, Reverend. So listen, thank you for being here tonight. Thank you for telling the story. And as I told you, I'm getting reactions on the computer, wild reactions in every direction. I imagine we're going to get that on the phone too. So, bless you and thank you for being here tonight, sir.
 
 [02:08:31] Howard Storm:  
 Thank you, Arthur. It was a real pleasure talking with you.
