@@ -20,7 +20,7 @@ Nice talking to you.
 And to you.
 
 [00:22:12] Caller 1 (Greg):  
-Well, I'm sure enjoyed your shows for all over these years.
+Well, I'm sure I enjoyed your shows for all over these years.
 
 [00:22:16] Art Bell:  
 Thank you.
