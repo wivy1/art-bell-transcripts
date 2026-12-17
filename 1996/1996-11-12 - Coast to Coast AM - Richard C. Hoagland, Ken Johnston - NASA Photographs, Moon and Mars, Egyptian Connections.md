@@ -339,7 +339,7 @@ Dana, I want to thank you, and we're at the top of the hour. We're going to take
 Thank you, Art.
 
 [00:37:52] Art Bell:  
-Take care. That's Dana, somebody who joined Richard at the Cape. There'll be more. I'm Art Bell, and this is CBZ. To our guests, Richard C. Hoagland and Ken Johnston. Ken's in Seattle. Richard is in Manhattan. Richard.
+Take care. That's Dana, somebody who joined Richard at the Cape. There'll be more. I'm Art Bell, and this is CBC. To our guests, Richard C. Hoagland and Ken Johnston. Ken's in Seattle. Richard is in Manhattan. Richard.
 
 [00:38:10] Richard C. Hoagland:  
 Yes, sir.
@@ -772,9 +772,10 @@ Now this is really weird because you come home lauded as the human species heroe
 [01:34:22] Art Bell:  
 Isn't this interesting? It is interesting. Listen, Richard, we're near the top of the hour, and so I need to determine if we want to hold Ken on or let poor fellow go to bed here. Well, your choice. Collect.
 
-[01:34:33] Ken Johnston:  
-Does any wrap up, Bob? Ken.
+[01:34:32] Richard C. Hoagland:  
+You've got any wrap-up thoughts, Ken?
 
+[01:34:33] Ken Johnston:  
 Well, only to say is that I said in the beginning that the Masons have always worked to enlighten mankind and to hang on to information. And as Richard was pointing out, that we really convinced believe that that Kennedy's plan was to get this information, either some of it from the moon and certainly eventually what we're going to see around the Giza Plateau, and it would be made public. Now we think they got thwarted. Although I'm now able to believe that I think we've taken it back over again. Then the good guys are in charge again. Let's hope so.
 
 [01:35:05] Art Bell:  
@@ -1152,7 +1153,7 @@ Well, no, I don't know actually whether the piece ever ran. I I I have a copy of
 When he said no more. Exactly. All right, east of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello. Going once, twice, gone. West of the Rockies, you're on the air with Richard C. Hoagland. Hello. Yes,
 
 [01:56:02] Caller 8:  
-Arthur. Yeah. I have a question for Richard. are you? May we talk about this? Is it? I this is on Dreamland with the doctor I was on. Mentioning possibly something just calling from my part KABC. I'm sorry. Was it that possibly my county is saying something about you know UFOs and kind of all that?
+Arthur. Yeah. I have a question for Richard. are you? May we talk about this? Is it? I this is on Dreamland with the doctor I was on. Mentioning possibly something just calling from my part KABC. I'm sorry. Was it that possibly Clinton might come on the air saying something about you know UFOs and kind of all that?
 
 [01:56:25] Art Bell:  
 All right.
