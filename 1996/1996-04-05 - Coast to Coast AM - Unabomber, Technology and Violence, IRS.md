@@ -1920,8 +1920,11 @@ Okay.
 [02:02:00] Caller 31:  
 And I wanted to say one more thing to my friends in the background listening. Why don't you say hello to Phil and
 
+[02:02:12] Caller 31:  
+Phil and? Hello.
+
 [02:02:12] Unknown Speaker 8:  
-Phil and? Hello. That's
+That's
 
 [02:02:13] Art Bell:  
 That's his name. Phil and Phil and Phil Oh, Phil and Tony. Yeah,
