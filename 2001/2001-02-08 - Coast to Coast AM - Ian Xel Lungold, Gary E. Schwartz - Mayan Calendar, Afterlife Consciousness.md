@@ -236,7 +236,7 @@ Here we go. Now each of these nine levels has thirteen sections. It starts with 
 Okay.
 
 [00:17:27] Ian Xel Lungold:  
-Or excuse me, the first cell of life, one point six, one point two six billion years ago, one and a quarter billion years ago. Then the next cycle, called the mammalian cycle, was 820 million years long, and it was its product in the last part of it was the first animal, some 850 million years ago. Then we come into the familiar cycle. Now the familiar cycle was a consciousness that was earned or evolved to by the first anthropoids, the monkeys. We went from that into a two million yard long cycle called the tribal cycle, and this is when the first humans appeared and formed tribes. After that was the cultural cycle. The cultural cycle has been running for a hundred and two thousand years, and this was actually in the seventh day of that we got to where we were moved into the national cycle, which was when written language was invented, as well as the first nation, Egypt, and things like bronze were invented right during that period of time. That's a 5,125-year-long cycle. The planetary cycle, which we have just moved out of, was 256 years long. This was the period of industrialism, starting in 1775.
+Or excuse me, the first cell of life, one point six, one point two six billion years ago, one and a quarter billion years ago. Then the next cycle, called the mammalian cycle, was 820 million years long, and it was its product in the last part of it was the first animal, some 850 million years ago. Then we come into the familial cycle. Now the familial cycle was a consciousness that was earned or evolved to by the first anthropoids, the monkeys. We went from that into a 2 million-year-long cycle called the tribal cycle, and this is when the first humans appeared and formed tribes. After that was the cultural cycle. The cultural cycle has been running for a hundred and two thousand years, and this was actually in the seventh day of that we got to where we were moved into the national cycle, which was when written language was invented, as well as the first nation, Egypt, and things like bronze were invented right during that period of time. That's a 5,125-year-long cycle. The planetary cycle, which we have just moved out of, was 256 years long. This was the period of industrialism, starting in 1775.
 
 [00:19:09] Art Bell:  
 Certainly was, yes.
@@ -629,10 +629,10 @@ Absolutely.
 We're experiencing these things all around us. We see the miracles outside of ourselves easier than we see what's happening inside. But the fact is, unless our consciousness was keeping pace with these developments, we would not even see them, let alone be able to apply the technology.
 
 [00:40:07] Art Bell:  
-Well, I'm really looking forward to telepathy. That's going to be very interesting. And I and
+Well, I'm really looking forward to telepathy. That's going to be very interesting.
 
 [00:40:13] Ian Xel Lungold:  
-Telekinesis.
+And telekinesis.
 
 [00:40:14] Art Bell:  
 And telekinesis.
@@ -1205,7 +1205,7 @@ So it was at that moment that Linda and I said, "Wait a second. This woman may b
 Well, you're already pretty far along that trail.
 
 [01:33:49] Gary E. Schwartz:  
-Absolutely, but not in terms of what a scientist.
+Absolutely, but not in terms of what a scientist wants to do.
 
 [01:33:52] Art Bell:  
 I understand. Yes.
@@ -2753,7 +2753,7 @@ Okay,
 Doctor, you had answered part of my question about the UFOs, but how about cross-species, who, say, are animals or pets and things.
 
 [03:29:28] Gary E. Schwartz:  
-Oh boy, that's a wonderful, wonderful.
+Oh boy, that's a wonderful, wonderful question.
 
 [03:29:31] Art Bell:  
 It sure is.
