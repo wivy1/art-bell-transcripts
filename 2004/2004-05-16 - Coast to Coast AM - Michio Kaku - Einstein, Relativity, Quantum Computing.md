@@ -367,10 +367,10 @@ Oh my God!
 [00:41:56] Art Bell:  
 We got to wipe this out. This petri dish has got to be clean. And listen, I gotta go. Okay, all right. Thank you. You too. Take care. All right. Coming up in the next hour, Dr. Michio Kaku, truly one of the greatest theoretical physicists in the world. It will be quite a treat, believe me. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[00:42:24] Ross Mitchell:  
-Subscribe to After Dark. Call toll free 1-888-727-5505.
+[00:42:24] Ross Mitchell (recording):  
+Subscribe to After Dark. Call toll free 1-888-727-5505. 1-888-727-5505.
 
-[00:44:23] Ross Mitchell:  
+[00:44:23] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:07] Art Bell:  
@@ -610,7 +610,7 @@ Yeah, time travel into the future is allowed by Einstein's theory of 1905. So th
 [01:03:57] Art Bell:  
 All right, hold it right there, professor. We've got a break here at the bottom of the hour. We'll be right back. Professor Michio Kaku is my guest.
 
-[01:05:11] Ross Mitchell:  
+[01:05:11] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:57] Art Bell:  
@@ -829,7 +829,7 @@ As long as people are educated and participate in the marketplace of ideas. Unfo
 [01:25:14] Art Bell:  
 All right, professor. Hold on. Stay right there. One of the greatest minds in the world, Dr. Michio Kaku. He's incredible, absolutely incredible, and he is the next Carl Sagan. He absolutely is a man who can explain things that others would certainly confuse you with rhetoric. He doesn't.
 
-[01:26:30] Ross Mitchell:  
+[01:26:30] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:41] Art Bell:  
@@ -1073,7 +1073,7 @@ That's right. The smart truck, the smart soldier-they were all mentally retarded
 [02:07:52] Art Bell:  
 All right, Professor, hold it right there. I wonder if we can create more Einsteins. What do you think? We're going to open the phone lines shortly and allow you to ask any question you want of Dr. Kaku in the middle of the night, which is exactly where we do our best work. This is Coast to Coast AM. I'm Art Bell.
 
-[02:09:42] Ross Mitchell:  
+[02:09:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:33] Art Bell:  
@@ -1259,7 +1259,7 @@ Yeah, I wouldn't be surprised. With all the arrows indicating that there are the
 [02:29:59] Art Bell:  
 Hold it right there. We'll be right back from the high desert in the middle of the night. What a brilliant mind, Dr. Michio Kaku. I'm Art Bell.
 
-[02:31:13] Ross Mitchell:  
+[02:31:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:55] Art Bell:  
