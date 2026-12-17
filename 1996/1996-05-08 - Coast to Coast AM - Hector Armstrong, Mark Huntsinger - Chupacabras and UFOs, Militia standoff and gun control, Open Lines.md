@@ -950,7 +950,13 @@ And I don't want to see one of these things. I don't want to meet one of them. I
 Turn tail.
 
 [01:13:23] Art Bell:  
-Yeah, you've got it. Turn tail is right. All right. Thank you very much for the call. But I'm just not surprised. A new animal, an old animal, an animal from down under, and I'm not talking about Australia. I don't know. Something's here though, knocking at the door. East of the Rockies, you're on the air. Hello. I'm Mr. Bell. Mr. Caller.
+Yeah, you've got it. Turn tail is right. All right. Thank you very much for the call. But I'm just not surprised. A new animal, an old animal, an animal from down under, and I'm not talking about Australia. I don't know. Something's here though, knocking at the door. East of the Rockies, you're on the air. Hello.
+
+[01:13:45] Caller 9 (Leonard):  
+I'm Mr. Bell.
+
+[01:13:46] Art Bell:  
+Mr. Caller.
 
 [01:13:47] Caller 9 (Leonard):  
 How you doing?
@@ -962,16 +968,16 @@ I'm doing.
 This is Leonard from San Antonio, Nuevo Mexico, calling you.
 
 [01:13:52] Art Bell:  
-Bear County, right?
+Bexar County, right?
 
 [01:13:53] Caller 9 (Leonard):  
-Yes, sir. B X A R, but it's pronounced B E A
+Yes, sir. B E X A R, but it's pronounced B E A R.
 
 [01:13:57] Art Bell:  
-R. I finally got that. Believe me, I made that mistake once, and I got ten thousand faxes from Bear County.
+I finally got that. Believe me, I made that mistake once, and I got 10,000 faxes from Bexar County.
 
 [01:14:02] Caller 9 (Leonard):  
-I've been trying for a couple hours now to get a hold of you. A little footnote on the,
+I've been trying for a couple hours now to get a hold of you. A little footnote on the Chupacabra.
 
 [01:14:09] Art Bell:  
 Yes.
@@ -1004,10 +1010,10 @@ Oh, so you're not in San Antonio now?
 Well, I'm from all over the United States.
 
 [01:14:53] Art Bell:  
-Where are you
+Where are you now?
 
 [01:14:53] Caller 9 (Leonard):  
-Now? I'm in Amarillo.
+I'm in Amarillo.
 
 [01:14:55] Art Bell:  
 Amarillo. Yes, sir. Okay. Well. All right. Thank you very much. Yes, there are. I can tell you. I was asking because I already knew. There are a lot of stories running now about Chupacabra in San Antonio. And if you look at a map, if you look carefully at a map and look where San Antonio is, it's no big surprise. Look at Mexico, look at San Antonio, and look at the southern U.S. border and California. And I don't know about this. All the reports we're getting right now from Oregon, but it makes sense that it would be hitting in the border areas first. And bear in mind, there is a story from Mexico City. It was on Mexican television Network, showing a man who had been unfortunately attacked by a chupacabra. So it's getting it's getting fairly serious. East of the Rockies, you're on the air. Hello.
