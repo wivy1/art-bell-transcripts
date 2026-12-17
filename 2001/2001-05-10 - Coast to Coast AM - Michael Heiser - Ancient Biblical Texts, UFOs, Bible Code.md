@@ -629,7 +629,7 @@ Well, gee, is it possible we've got it all wrong? That's what Mike Heiser basica
 Well, I really have a lot of respect for the work of Jacques Vallee in this regard. You know, I'm not denying the physicality, okay, of what is seen, even you know, even to the point of the craft and the beings and all that sort of thing. For your listeners, if they've ever read Passport to Magonia, there's really nothing new in what we're seeing here. What we've seen, you know, for centuries. So, on the one hand, and this is where again Christians and Jewish people get mad at me too, because they tend to think, well, these are all, you know, demons and they're non-physical and they're just apparition-like and blah blah blah blah blah.
 
 [01:07:11] Art Bell:  
-I'm going to go back on something I said. Back away from your phone just a little bit for me, and believe we're not popping peas.
+I'm going to go back on something I said. Back away from your phone just a little bit for me, and we'll see if we're not popping P's.
 
 [01:07:17] Michael Heiser:  
 Okay, but you know, I don't deny the physicality of it at all. Just because I prefer the trans-dimensional, inter-dimensional view that he's articulated for these things does not rule out physicality. You know, Dr. Greer's conference for somebody like me was, you know, kind of just like you that oh, this is interesting, that fascinating. It's wonderful to hear you know these people you know say what they do, so on and so forth. But there's nothing that what of what they said that can't be fit into what I call the Watcher paradigm that The Facade articulates. That is, yeah, we've seen these things, we've seen beings, we've seen craft, but the key question is, what are they? Okay, yeah, they could be from you know some other planet, and you might you know actually have physical propulsion systems and so on and so forth that go over great distances, but you can also, a la Jacques Vallee, have manifestations of something that are interdimensional or extra-dimensional.
@@ -1214,13 +1214,13 @@ It's a hard. It's the rice capital of America. It's a little hick town, but it p
 Okay. Very good.
 
 [02:09:31] Caller 5 (Mike):  
-Okay, Mike. I read the Bible Code, Michael Heiser's book.
+Okay, Mike. I read The Bible Code, Michael Drosnin's book.
 
 [02:09:36] Michael Heiser:  
 Right.
 
 [02:09:37] Caller 5 (Mike):  
-And I went through the codes, and I came the conclusion of the book, as I recall, and I want you to agree because you read the book several times, I'm sure. Correct. Correct. You did. Right. Book several times. Okay. The thesis on that book, the main code, the main code that was explained through their research, was the phrase, "The Bible Code will save." Correct.
+And I went through the codes, and I came to the conclusion of the book, as I recall, and I want you to agree with me because you read the book several times, I'm sure. Correct. Correct. You did. Right. Book several times. Okay. The thesis on that book, the main code, the main code that was explained through their research, was the phrase, "The Bible Code will save." Correct.
 
 [02:10:01] Michael Heiser:  
 Yeah. Yeah.
@@ -1280,7 +1280,7 @@ Yeah, but you're saying why? Why do you need what you've just quoted from the Bi
 Okay, what did you learn from the Bible Code?
 
 [02:11:42] Caller 5 (Mike):  
-The Bible Code itself. I mean, you read that; it's impossible for that to be a coincidence. And it you know evidently it came from God's law. It has to be
+The Bible Code itself. I mean, you read that; it's impossible for that to be a coincidence. And it you know evidently it came from God's law. It has to be real.
 
 [02:11:50] Art Bell:  
 All right. Let's deal with that question or that statement. It's impossible for it to be a coincidence.
@@ -1346,7 +1346,7 @@ Pardon me.
 What do the two have to do with each other?
 
 [02:16:23] Caller 7:  
-What do the two have to?
+What do the two have to do?
 
 [02:16:24] Art Bell:  
 Well, yes, chemtrails and dinosaurs.
@@ -1373,10 +1373,10 @@ And I actually I'm actually closer to him. I think that Genesis 1:1 doesn't actu
 All right, west of the Rockies, you're on the air with Mike Heiser.
 
 [02:19:48] Caller 8:  
-Hi, Art. I'm really glad that you didn't sluff this off on Ian. I like the way you're handling this too. I have a couple of questions. Three of them.
+Hi, Art. I'm really glad that you didn't slough this off on Ian. I like the way you're handling this too. I have a couple of questions. Three of them.
 
 [02:20:00] Art Bell:  
-I wait a minute. I did not sluff anything off. I was dying. I had a near death experience with a flu. I want to keep that straight. All right, go ahead.
+I wait a minute. I did not slough anything off. I was dying. I had a near death experience with a flu. I want to keep that straight. All right, go ahead.
 
 [02:20:11] Caller 8:  
 First of all, I was. I really I recognize just by the way he's talking that Mike Heiser is a scholar in Hebrew. I just started learning Hebrew myself, and but the first question is why do you think that the Trinity is a found is a foundational belief for Christianity?
