@@ -1694,9 +1694,7 @@ Yeah, I know they they wouldn't want to hear that.
 No, they wouldn't want to hear that. Emperor Constantine got rid of reincarnation, at the urging of his third wife, who couldn't handle. She was a very vicious, nasty woman, and she couldn't handle the thought that she might have to come back, as a lower life form because she was so mean and cruel. So she talked him, into removing reincarnation, from the doctrines. And of course, you remember Emperor Constantine is the man who put Christianity on the map.
 
 [01:45:28] Art Bell:  
-How
-
-Comfortable could she have been doing that, personally? In other words, certainly she might fool some other people down line, but she had to know herself that she was just using her wiles to get this done. It ain't the truth, so.
+How comfortable could she have been doing that, personally? In other words, certainly she might fool some other people down line, but she had to know herself that she was just using her wiles to get this done. It ain't the truth, so.
 
 [01:45:44] Katia Romanoff:  
 Right. Perhaps she felt she had an ego complex that she felt she really was forming this rising star religion. And she thought, well, maybe, maybe if I help form these doctrines, that's the way it's really going to be. In her fear of her own ego,
