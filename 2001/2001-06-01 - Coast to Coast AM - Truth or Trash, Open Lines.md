@@ -3562,7 +3562,7 @@ Good evening.
 This is Ruth from Duluth.
 
 [02:17:02] Art Bell:  
-Ruth from Duluth. How you doing, Ruth?
+Ruth from Duluth. How are you doing, Ruth?
 
 [02:17:03] Caller 76 (Ruth):  
 I'm doing just fine. Minnesota. You know, there's a Duluth, Georgia.
@@ -3607,25 +3607,25 @@ Yes.
 All its life.
 
 [02:17:36] Caller 76 (Ruth):  
-All its life. Well, I don't know what all its life. We bought it from some friends of ours. We heard some mooing in the pasture. We didn't have cows. We had goats and chickens and cats and dogs, and so we went out in the pasture and our little brown goat. Who and the other goats were white, Sam and her Samon, and this brown goat was not being accepted by these other goats, and she was very forlorn. And we went out in the pasture and didn't see any cows. We looked around, and all of a sudden, this little brown goat came up to us and mooed. So we called the people. Well, we're not guessing anymore, are we?
+All its life? Well, I don't know about all its life. We bought it from some friends of ours. We heard some mooing in the pasture. We didn't have cows. We had goats and chickens and cats and dogs, and so we went out in the pasture and our little brown goat. Who and the other goats were white, Sam and her Samon, and this brown goat was not being accepted by these other goats, and she was very forlorn. And we went out in the pasture and didn't see any cows. We looked around, and all of a sudden, this little brown goat came up to us and mooed. So we called the people. Well, we're not guessing anymore, are we?
 
 [02:18:17] Art Bell:  
-No, I.
+No, I...
 
 [02:18:18] Caller 76 (Ruth):  
-This is true. Yeah,
+This is true.
 
 [02:18:19] Art Bell:  
-I was going to say I don't know why I believe this, but I think I believe it.
+Yeah, I was going to say, I don't know why I believe this, but I think I believe it.
 
 [02:18:23] Caller 76 (Ruth):  
-And you know what we found out? We called the people that we got it from. We said we have this really weird story, and you're going to think we're absolutely crazy.
+And you know what we found out? We called the people that we got it from. We said, "We have this really weird story, and you're going to think we're absolutely crazy."
 
 [02:18:31] Art Bell:  
 Yeah.
 
 [02:18:32] Caller 76 (Ruth):  
-And we said your goat that you gave us moos, and they said, "Oh, of course." We said, "Excuse me." When the goat was little, her mama died. Her mother died, and they had cows, and the cows raised that goat, and that's what that goat heard.
+And we said, "Your goat that you gave us moos," and they said, "Oh, of course." We said, "Excuse me." When the goat was little, her mama died. Her mother died, and they had cows, and the cows raised that goat, and that's what that goat heard.
 
 [02:18:49] Art Bell:  
 And so it mooed. It learned to moo.
