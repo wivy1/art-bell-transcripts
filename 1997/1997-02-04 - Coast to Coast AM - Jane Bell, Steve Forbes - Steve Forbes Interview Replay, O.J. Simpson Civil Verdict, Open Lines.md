@@ -976,7 +976,7 @@ All right, take care. Coming up, Ma Bell. That's actually my mom. Coming up next
 [01:05:40] Unknown Speaker 3:  
 This is CBC. This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:05:50] Art Bell:  
+[01:05:50] Art Bell (recording):  
 Hi, this is Art Bell. You know, if I knew what was coming next, I don't think it would be nearly so much fun. I do a program called Coast to Coast AM, and it's right here throughout the nighttime, late night hours. So if you can't sleep, or you don't want to sleep, or you just would like to join us for sort of an all night party, be here. CBC, Chancellor Broadcasting Company. For the strange and unusual, it's *Dreamland* with Art Bell. What do we discuss on *Dreamland*? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
 [01:07:13] Ross Mitchell:  
