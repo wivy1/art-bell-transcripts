@@ -2540,7 +2540,10 @@ I'm dying to make a comment here, but not while a good father is around. Listen,
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages.
 
 [02:39:26] Art Bell:  
-Well, good morning, and thank you, Zecharia Sitchin, for Father Charles L. Moore, who is my guest right now. And I imagine a giant disturbance in the force. I can almost close my eyes and visualize it. Father Moore will be right back. Okay, here we go. And I wouldn't- Father, Are you there?
+Well, good morning, and thank you, Zecharia Sitchin, for Father Charles L. Moore, who is my guest right now. And I imagine a giant disturbance in the force. I can almost close my eyes and visualize it. Father Moore will be right back.
+
+[02:39:50] Art Bell:  
+Okay, here we go. And I wouldn't- Father, Are you there?
 
 [02:39:54] Charles L. Moore:  
 Yes, I am here.
