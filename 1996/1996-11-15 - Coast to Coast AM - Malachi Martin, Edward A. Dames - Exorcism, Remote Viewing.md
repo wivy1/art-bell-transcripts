@@ -2404,7 +2404,7 @@ Okay. Okay. You spoke of Satan and Lucifer on the show last time as two differen
 [02:42:16] Malachi Martin:  
 Actually, the difference is this. By the way, if you're sitting in a room with your family, how many people in your family? Five. Yes, there are five. Okay, there are five people in your family, and if you're all sitting in a room, I say to you, how many people are in this room? You say one, two, three, four, five, six. You count the bodies, isn't that right?
 
-[02:42:36] Unknown Speaker 12:  
+[02:42:36] Caller 13 (Joe):  
 Right.
 
 [02:42:36] Malachi Martin:  
