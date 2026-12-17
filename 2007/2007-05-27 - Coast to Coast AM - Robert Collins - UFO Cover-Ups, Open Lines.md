@@ -624,7 +624,7 @@ The big, the famous one.
 Oh yes.
 
 [00:52:27] Robert Collins:  
-And he just he showed it to me, and he said, "Do you know anything about this?" And I just looked at the document. I said, "This is news to me." And he said, "He couldn't let me have copies of it." And so that's how everything got started. And I went back to Dayton, Ohio, and he went back to wherever he was doing. And then the phone calls, and we're talking about thousands and thousands of hours of phone calls. And then we had the meetings all the way from starting in the fall of 1986, and that's when I met Jaime at Ernie's house, Ernie Kellerstrass's house, and we had Hal Puthoff and John Alexander and a number of other people there, and we had a big powwow about this. And Ernie then explained everything he knew about the subject to us in the living room. And
+And he just he showed it to me, and he said, "Do you know anything about this?" And I just looked at the document, and I said, "This is news to me." And he said, "He couldn't let me have copies of it." And so that's how everything got started. And I went back to Dayton, Ohio, and he went back to wherever he was doing. And then the phone calls, and we're talking about thousands and thousands of hours of phone calls. And then we had the meetings all the way from starting in the fall of 1986, and that's when I met Jaime at Ernie's house, Ernie Kellerstrass's house, and we had Hal Puthoff and John Alexander and a number of other people there, and we had a big powwow about this. And Ernie then explained everything he knew about the subject to us in the living room. And
 
 [00:53:23] Art Bell:  
 Can you relate?
@@ -1338,7 +1338,7 @@ I didn't him. I didn't go that far down, you know, looking for a response to the
 Yeah. Well, the thing is, I'm on the fence on the issue. So if you know, just if I can hear like an argument, you know, the discounting all these numbers and stuff like that, and also the expert you had on a few weeks ago said that the artificial carbon dioxide in the air was makes up a fourth of the total carbon dioxide, and expert from yesterday said half. So it's just kind of confusing.
 
 [01:34:23] Art Bell:  
-Yep. It's something that I think is incredibly important and potentially will affect our lives, even our lives. It could come that soon. I thought the statement that I read to you earlier this evening was pretty important stuff. And if we get that kind of sea level rise, I think there's no question about the fact that places like old Manhattan, for example, are going to be in a very, very great deal of trouble. And this makes it a gigantic topic. Now, I haven't made any absolute decisions on it. The people who are pro global warming think that it's settled science. That's what they're calling it now. That there's really no point in debating the issue anymore. It's happening. They say, Doctor Hansen, who's head of NASA's Goddard Institute, is saying essentially, it's going to happen, and we better get our heads out from wherever they are right now and begin doing something about it, or we'll be wading in the water pretty soon. East of the Rockies, you're on the air. Hello.
+Yep. It's something that I think is incredibly important and potentially will affect our lives, even our lives. It could come that soon. I thought the statement that I read to you earlier this evening was pretty important stuff. And if we get that kind of sea level rise, I think there's no question about the fact that places like old Manhattan, for example, are going to be in a very, very great deal of trouble. And this makes it a gigantic topic. Now, I haven't made any absolute decisions on it. The people who are pro global warming think that it's settled science. That's what they're calling it now. That there's really no point in debating the issue anymore. It's happening. They say, Doctor Hansen, who's head of NASA's Goddard Institute, is saying essentially, it's going to happen, and we better get our heads out from wherever they are right now and begin doing something about it, or we're going to be wading in the water pretty soon. East of the Rockies, you're on the air. Hello.
 
 [01:35:34] Caller 15:  
 Yeah. So I was wondering if you saw the Science Channel presentation where after 2001, when they grounded the airplanes for three days, there were some scientists in California where they were doing a phenomenon called I forgot what it's called, but the way it is now, the daytime temperatures are cooler and the nighttime temperatures are warmer.
@@ -1827,7 +1827,7 @@ Well, there was a question by a caller on reverse engineering.
 I see.
 
 [02:03:55] Caller 26:  
-Yes, and there's been this very old question about the Great Pyramid, and why scientists have never been able to discover how those ancient builders definitively built the Great Pyramid, which it's about the hugest structure that you could see, and it's right there, and it was built. So it seems to me that it's possible that they know. the Great Pyramid was built, but they don't want us to know because it may involve free energy.
+Yes, and there's been this very old question about the Great Pyramid, and why scientists have never been able to discover how those ancient builders definitively built the Great Pyramid, which it's about the hugest structure that you could see, and it's right there, and it was built. So it seems to me that it's possible that they know how the Great Pyramid was built, but they don't want us to know because it may involve free energy.
 
 [02:04:40] Art Bell:  
 Well, it may. I, you know, the best theory I've heard for how the Great Pyramid was constructed is that the top areas were built. I've been to the Great Pyramids. I've been to all the pyramids, every single one of them, and there is a possibility that the lower sections were the large blocks, which you know you can see as you go there, and the top sections were actually poured. Think about it. Wildcard line, you're on the air. Hello.
@@ -1887,7 +1887,7 @@ Usually, orbs are only photographed, not seen with the naked eye.
 Mm-hmm. It's strange. You see one, and then two might pop up, and then you see another, and three might pop up.
 
 [02:07:18] Art Bell:  
-I, I kind of thank you. I've not made up my mind about orbs, whether they're a photographic anomaly or whether there's something actually to it. There have been a few times that it's crossed my mind that these orbs actually could be souls, and I know that's pretty far out, but it's a reasonable guess. And then, of course, a lot of it's actually photographic anomaly as well. Using flash, east of the Rockies, you're on the air. Hi.
+I, I kind of thank you. I've not made up my mind about orbs, whether they're a photographic anomaly or whether there's something actually to it. There have been a few times that it's crossed my mind that these orbs actually could be souls, and I know that's pretty far out, but it's a reasonable guess. And then, of course, a lot of it's actually a photographic anomaly as well. Using flash, east of the Rockies, you're on the air. Hi.
 
 [02:07:49] Caller 28 (John):  
 Yes, sir. This is John from Buffalo, New York.
@@ -2034,7 +2034,7 @@ Oh, this is Sean from Northeast Massachusetts.
 Yes, John.
 
 [02:11:52] Caller 30 (Sean):  
-Hi, I just want to tell you a quick story. I want your opinion on something. My friend's uncle is in the government. He's recently retired, and I'm not going to say his name or anything. He spoke to Mr. Gore, Mr. Al Gore, about his movie that came out recently. I'm sure you've seen. And Mr. Gore talked about how the government censored parts of his movie, and it came up in conversation about the parts that were censored. And I want your opinion on something. You know, I'm not an expert on any of this, and maybe it's come up on previous show. I'm not sure. What came up was that parts of global warming came from what we actually exhale, and it's not, you know, the main. It's not the main reason for it, but the reason why it was censored was because we were found as the U.S. not be a main contributor to our global warming, but it's actually India, you know, the China, all the highly concentrated, you know, with people are. And I wasn't, you know, I'm not quite sure as to why that would come up and why they'd be censored. But you know, I want your opinion on that.
+Hi, I just want to tell you a quick story. I want your opinion on something. My friend's uncle is in the government. He's recently retired, and I'm not going to say his name or anything. He spoke to Mr. Gore, Mr. Al Gore, about his movie that came out recently. I'm sure you've seen. And Mr. Gore talked about how the government censored parts of his movie, and it came up in conversation about the parts that were censored. And I want your opinion on something. You know, I'm not an expert on any of this, and maybe it's come up on previous show. I'm not sure. What came up was that parts of global warming came from what we actually exhale, and it's not, you know, the main. It's not the main reason for it, but the reason why it was censored was because we were found as the U.S. not be a main contributor to our global warming, but it's actually India, you know, the China, all the highly concentrated, you know, with people are. And I wasn't, you know, I'm not quite sure as to why that would come up and why that would be censored. But you know, I want your opinion on that.
 
 [02:13:10] Art Bell:  
 Well, my opinion is that I hadn't heard it and I can't confirm it. However, in terms of the numbers of people inhaling and exhaling, I think we have a problem. In other words, we have too many people on the planet. It's not that we don't have enough land; it's that the natural resources that are on the planet, I think, have a limit in terms of the number of people that can be supported. What are we now? About six billion? Due to be nine billion soon? That's a lot of people, and that's a lot of resources. So, at some point, I think the world has got to figure out a way to limit its own numbers. Wildcard line, you're on the air. Hello.
@@ -2202,7 +2202,7 @@ Oh, hello! You caught me by surprise. I was calling about two different things, 
 Yes.
 
 [02:21:35] Caller 35 (Sandra):  
-Well, one thing is, you know, we hear Ed Dames talking frequently about Mad Max scenarios, about the possibility of something happening in the future that could cause that.
+Well, one thing is that, you know, we hear Ed Dames talking frequently about Mad Max scenarios, about the possibility of something happening in the future that could cause that.
 
 [02:21:45] Art Bell:  
 Right?
@@ -2298,19 +2298,19 @@ Art.
 Yes.
 
 [02:28:03] Caller 37:  
-Well, just wanted to tell you one thing that I've been listening to you for a really long time, and just listening to all the things that you've had to deal with in your life, I've been really proud of just the way you've handled everything and still be on the air and not have lost your mind.
+Well, just wanted to tell you one thing that I've been listening to you for a really long time, and just listening to all the things that you've had to deal with in your life, I've been really proud of just the way you've handled everything and to still be on the air and not have lost your mind.
 
 [02:28:19] Art Bell:  
 Thank you.
 
 [02:28:20] Caller 37:  
-And for two, I've always been so interested in the different variety of people you put on your show to give us all real look at where we really stand.
+And for two, I've always been so interested in the different variety of people you put on your show to give us all a real look at where we really stand.
 
 [02:28:32] Art Bell:  
 Boy, we really have had a variety, haven't we?
 
 [02:28:35] Caller 37:  
-Oh, are you? You know, from the old days, and just dealing with a lot of sci-fi to things that are just actually happening, and now to find you know nanotechnologies coming through the woodwork and all these new levels of where we're going and where we're headed, and it's just you know for you guys to really put us in a reality check of where we really stand, you know, in terms of the cosmos, and not even being that little flake of sawdust. We're nothing, and so many people put so many things into such big a big way. When reality, it's such a small little answer that is going to save us all. In my, in my utmost feelings of listening to the show, it's just we are just we've got to come together. It's just there's so many wonderful things that are going on around us, but there also is a heavy level of you know just being put in a literally, you know, censored society that we are just being held captive.
+Oh, are you? You know, from the old days, and just dealing with a lot of sci-fi to things that are just actually happening, and now to find you know nanotechnologies coming through the woodwork and all these new levels of where we're going and where we're headed, and it's just you know for you guys to really put us in a reality check of where we really stand, you know, in terms of the cosmos, and not even being that little flake of sawdust. We're nothing, and so many people put so many things into such big a big way when in reality, it's such a small little answer that is going to save us all. In my, in my utmost feelings of listening to the show, it's just we are just we've got to come together. It's just there's so many wonderful things that are going on around us, but there also is a heavy level of you know just being put in a literally, you know, censored society that we are just being held captive.
 
 [02:29:46] Art Bell:  
 Well, there is something to that. We are becoming kind of a censored society compared to what I once saw. I do see a lot of that going on. I do see a lot of censorship. The world is in the middle of change. There have been a number of people taken off the air recently. Now, I'm not going to sit here and get into a discussion of the right and the wrong of what they said. And a lot of times, it was certainly disagreeable. But there has been an awful lot of that lately. People actually getting taken off the air. First time caller line, you're on the air. Hi. Hello.
