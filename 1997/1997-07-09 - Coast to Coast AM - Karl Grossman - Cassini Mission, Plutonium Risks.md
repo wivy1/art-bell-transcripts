@@ -1838,7 +1838,7 @@ I can't pick up on the normal Rochester station.
 No, we did change to another station. I think they're 1280 on the dial. 1280.
 
 [02:09:59] Caller 19:  
-Yep. Okay. One of the best investments I ever made was a select antenna, Art.
+Yep. Okay. One of the best investments I ever made was a Select-A-Tenna, Art.
 
 [02:10:02] Art Bell:  
 Oh, tell people how well that works.
@@ -1853,7 +1853,7 @@ Right.
 Oh, it's a great product, Art. Talk to you soon.
 
 [02:10:18] Art Bell:  
-All right, take care. He's using a select antenna, and at night, the select antenna will cut fading. You know that in-out stuff by about 90 percent. It's a remarkable product. Remarkable. It was actually invented for navigation, and then one day somebody discovered the remarkable effect it had on receiving broadcast. So it's one of those fortuitous accidents. That's how most things are invented. First time caller line, you're on the air. Hi,
+All right, take care. He's using a Select-A-Tenna, and at night, the Select-A-Tenna will cut fading. You know that in-out stuff by about 90 percent. It's a remarkable product. Remarkable. It was actually invented for navigation, and then one day somebody discovered the remarkable effect it had on receiving broadcast. So it's one of those fortuitous accidents. That's how most things are invented. First time caller line, you're on the air. Hi,
 
 [02:10:52] Caller 20:  
 Mr. Bell.
