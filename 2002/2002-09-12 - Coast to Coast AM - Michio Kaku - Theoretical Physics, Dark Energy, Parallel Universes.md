@@ -577,7 +577,7 @@ Right. The sun will basically become a piece of cinder, nuclear cinder. It'll be
 [01:02:06] Art Bell:  
 You know, such an incredible concept, Professor. Hold on a moment. We're at the bottom of the hour. It's just all going to go away. I mean, that much we know. It's all gonna just vanish. Think about that during the break. We'll be right back.
 
-[01:03:47] Ross Mitchell:  
+[01:03:47] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:23] Art Bell:  
