@@ -409,7 +409,7 @@ Libya hopes to reopen relations with us, the West, and begin to sign lucrative o
 
 Now listen to me. On the 28th, I shall be here, filling in for George. Actually, on the 26th, and then the 28th, and then the following Sunday, of course, the 31st, I'll be here. And this is very important. On the 28th, and then on Sunday, the 31st, as we begin the new year, I will do the traditional thing that we have done now for well over a decade, and I will take predictions for two nights. Whatever all else we're doing, for two nights, I will take predictions on the air for the year 2004. You're only allowed to make one prediction, so I want you to consider it very carefully. We want our hit rate to go up. Now, the only way that can happen is if you really make a shot at doing this right, and that means relaxing your mind, sit back, tune out the world, and try and open your mind to some event that's going to occur in the year 2004. And after you've made that serious attempt, I'll only take one prediction from you during those two nights. You call me, I'll number them, and we'll see how your paranormal level checks out at the end of the year. It's an awful lot of fun. The 28th and then the 31st from the High Desert in the middle of the night, doing what we do here. This is Coast to Coast AM. That's right, don't touch that dial.
 
-[00:22:39] Ross Mitchell:  
+[00:22:39] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:21] Art Bell:  
@@ -961,8 +961,8 @@ Sure thing.
 [00:41:49] Art Bell:  
 Take care. And the club really is growing. There's something going on out there. Ron Fink is coming up after the break, and we're going to talk about robots. That's what he's right in the middle of. Robots. I wonder how many of you got to see the Sony robot, the incredibly articulating Sony robots. Well, we'll ask about that a whole lot more because he's involved. Ron is involved in robotics. From the high desert, in the middle of the night, man, get up there and take a look at that saucer sitting on the ground somewhere out there outside Sedona. I'm sure there's a really good explanation for this. Probably.
 
-[00:43:49] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[00:43:49] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:44:30] Art Bell:  
 It is indeed. I don't think anybody knows what that saucer is. Let me read you some of the responses I'm getting. Fast blasted to me, Jack in Tucson. These are all in a row in Tucson, Arizona. Says, "Hey, Art, the saucer-like object outside Sedona is actually a storage container for cattle feed." Nice try, French fry. Cheers, Jack. Or Ray in Doraville, Georgia. "I know for sure the photo of the saucer is a cover to an airplane wheel. The cover looks bigger than it really is. It's from an old biplane. My dad worked with him." Then Ray in Doraville. That same Ray, I guess. Sorry, same message. Don says Renton, Washington. They are DS8. This came out on a recent sci-fi special, so everybody thinks it's everything, and nobody knows for sure. Apparently, what it is, lots of good guesses though. It'll be interesting as time goes on to see if it's a Photoshop special or who knows. But I mean, there it is, out in the middle of nowhere. Have your own go at it. Be my guest.
@@ -1427,7 +1427,7 @@ We don't have that answer yet. We're working on it.
 [01:03:04] Art Bell:  
 These are things that you're. Well, that's really something to even contemplate. That's really something. All right, hold on. DARPA, huh, yeah, what is DARPA? Absolutely nothing. Just weapons and food. Did I say weapons? Medicine and food, right? Absolutely. We'll be right back.
 
-[01:03:32] Ross Mitchell:  
+[01:03:32] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:04:47] Art Bell:  
@@ -1973,7 +1973,7 @@ It's gonna be a blast.
 [01:24:48] Art Bell:  
 Ron "Mad Max" Fink, hold on, we'll get right back to you. Yeah. Oh, that sounds like it'd be fun to watch, doesn't it? Cutting through the countryside, destroying everything in its path. It's Autobot. Hit the red button, Ron, and let's rock.
 
-[01:26:56] Ross Mitchell:  
+[01:26:56] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:37] Art Bell:  
@@ -2375,8 +2375,8 @@ Or in a canyon, a narrow canyon, and so there will be lots of places where GPS w
 [01:46:11] Art Bell:  
 You know, that's asking a lot, particularly being out of GPS range. This is really something. Okay, well, robots, and they're getting ready for one that they're going to put in a race eventually. DARPA wants is an autonomous vehicle. What they want it for, I guess, we'll have to leave to your imagination. From the high desert, you're listening to Coast to Coast AM roaring itself through a dark Sunday night, Monday morning. I'm Art Bell.
 
-[01:48:00] Ross Mitchell:  
-Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:48:00] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:42] Art Bell:  
 Indeed, and I'm sorry, I couldn't resist. Well, all right. Here's the thing, Ron. Most of the time, my wife and I drive a little Geo Metro around town. You know, gets great gas mileage, little car, and it's just a great little car, and that's what we drive. But I must tell you, Ron, I have in my garage my Firebird Trans Am. See, so every now and then, Ron, I take it out and have fun. You know what I mean?
@@ -2801,7 +2801,7 @@ And I can understand completely why he was.
 [02:07:14] Art Bell:  
 Apparently, you can because you sound concerned. I don't know if I should use the word frightened, not frightened by sentience, short of having the compassion. Oh, hold on, Ron. We'll be right back. Ron "Mad Max" Fink is my guest. We're talking robotics, and oh, we really are. This is fun. We'll get to the phones in the next hour. Good evening. Good morning. I'm Art Bell.
 
-[02:07:42] Ross Mitchell:  
+[02:07:42] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now. Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:10:03] Art Bell:  
@@ -3115,7 +3115,7 @@ There you go.
 [02:28:51] Art Bell:  
 It's where things go wrong with cars almost supernaturally. All right, hold on, Ron.
 
-[02:29:33] Ross Mitchell:  
+[02:29:33] Ross Mitchell (recording):  
 The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:30:23] Art Bell:  
