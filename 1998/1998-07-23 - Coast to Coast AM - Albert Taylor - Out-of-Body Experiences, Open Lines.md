@@ -335,10 +335,10 @@ Yes.
 I mean, there's nothing.
 
 [00:28:55] Art Bell:  
-Oh, wait, wait, wait! A Russian? Probably didn't do a Russian program,
+Oh, wait, wait, wait! A Russian? Probably didn't do a Russian program last night.
 
 [00:28:57] Caller 6:  
-Listener. Well, the big mirror there, but nothing.
+Well, the big mirror there, but nothing.
 
 [00:29:03] Art Bell:  
 Yeah. Oh, I see. Yes.
@@ -509,12 +509,12 @@ Yes. And
 When he was a child, he came up with a construction called the Penrose triangle.
 
 [00:35:54] Art Bell:  
-The Penrose triangle. The
+The Penrose triangle.
 
 [00:35:56] Caller 9 (Eric):  
-Penrose triangle. Yes.
+The Penrose triangle. Yes.
 
-[00:35:57] Art Bell:  
+[00:35:57] Caller 9 (Eric):  
 Okay. And
 
 [00:35:58] Caller 9 (Eric):  
