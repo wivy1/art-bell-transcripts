@@ -41,7 +41,7 @@ Ah yes.
 You know, but then when he came into the room, he was this sweet cherub, elfish Hungarian.
 
 [00:06:42] Art Bell:  
-Elfish? You mean like Wizard von?
+Elfish? You mean like Wizard of Oz?
 
 [00:06:45] Arnold Leibovit:  
 Like yeah, I mean he's like this little, you know, you know he was just hello, my name is George Pal, you know, and I was like, I was just blown away, and of course sitting on his coffee table was a book, The Films of George Pal, and the sitting and right looking right on my in front of me was the War Machine from War of the Worlds.
@@ -233,7 +233,7 @@ Well,
 He may even be listening.
 
 [00:22:30] Art Bell:  
-He may even be Steven, call me. Anyway, listen back to the movie itself. I'm so excited about it. When you were doing this film, what what do you feel like was the most fun?
+He may even be listening. Steven, call me. Anyway, listen back to the movie itself. I'm so excited about it. When you were doing this film, what what do you feel like was the most fun?
 
 [00:22:47] Arnold Leibovit:  
 Talking to you, Art.
@@ -293,7 +293,7 @@ It could be.
 You know, but as science believes time travel to be real, and if you pick up a copy of Popular Science this month, there's a whole article. It's on the front page of Popular Science. It says, "Time Travel: Science Says It Isn’t Fiction. But When?"
 
 [00:27:40] Art Bell:  
-Ah, that's exactly correct. I you know I interview some of the best minds world, theoretical physicists on this question, and they suggested will indeed be possible. It will be possible.
+Ah, that's exactly correct. I you know I interview some of the best minds in the world, theoretical physicists on this question, and they suggested will indeed be possible. It will be possible.
 
 [00:27:52] Arnold Leibovit:  
 And that, and that's where that's where you and I, and that's that's where the paradox or the dilemma comes in the ethical question of time travel, because people are writing letters. I'm getting emails from people, and there's things all over the internet. Message boards are filled with this, and the question is, where would you go if you could time travel? Where, what, where would you go? And everyone has an answer for that. Sure, you do.
@@ -611,7 +611,7 @@ And you know what was strange? In 1966, think how long ago this was. In the jour
 Oh yes, indeed. Sure.
 
 [00:49:54] Paul Pearsall:  
-It's not one of these far-out things, and it's one of the problems in me doing the research in this area is that wherever there's gold, there's counterfeiters, and some of these weird stories and weird things start to dominate when the real science is is strange enough and hard hard enough to accept. Because in 1966, at UCLA, scientists able to transfer memories from one organism to another by transferring the RNA. What they did is typical kind of boring science, I guess. But they took 400 little tiny worms, divided them into two groups. One they conditioned to respond to light and then move toward food.
+It's not one of these far-out things, and it's one of the problems in me doing the research in this area is that wherever there's gold, there's counterfeiters, and some of these weird stories and weird things start to dominate when the real science is is strange enough and hard hard enough to accept. Because in 1966, at UCLA, scientists were able to transfer memories from one organism to another by transferring the RNA. What they did is typical kind of boring science, I guess. But they took 400 little tiny worms, divided them into two groups. One they conditioned to respond to light and then move toward food.
 
 [00:50:33] Art Bell:  
 Right.
@@ -749,7 +749,7 @@ It's a continuation, and from a Hawaiian point, they have a word called lōkahi.
 Well, I know, but it's the only way we're ever really going to understand more about the nature of ourselves, the real nature of ourselves, there's just not enough people looking at these questions.
 
 [00:59:23] Paul Pearsall:  
-That's right. That's why I'm so appreciative to have the time to share this because it's just not been. You have to understand, Art. I published this book, Heart's Code, in 1998. Only this year have they come from the BBC, from Germany, from Spain, from Russia, to talk to me, because I think now we're. You know, when you publish enough data, even if there's stories, sometimes a lot of stories told with care and collected carefully become legitimate data worthy of listening.
+That's right. That's why I'm so appreciative to have the time to share this because it's just not been. You have to understand, Art. I published this book, Heart's Code, in 1998. Only this year have they come from the BBC, from Germany, from Spain, from Russia, to talk to me, because I think now we're. You know, when you publish enough data, even if there's stories, sometimes a lot of stories told with care and collected carefully become legitimate data worthy of listening to.
 
 [00:59:49] Art Bell:  
 And I'm going to tell you something. As somebody who does a nightly talk show, I'm a little disappointed in some ways in the American media because what I'm finding, and of course I deal with stories, you know, that are out on the edge of every field. Right. I'm finding that I'm getting more interesting current data from the BBC than I am from American major outlets of a similar size. I mean, it's not even a close call. They're all over a lot of stories, and it just I'm kind of sorry I have to go to the BBC to get these things. I wish I could be getting them from CBS and NBC. And
@@ -779,7 +779,7 @@ Well, I'm afraid we can talk. That's be a whole other show. The status of medici
 That's comforting.
 
 [01:01:47] Paul Pearsall:  
-And the other thing that makes me-and I'm going to get some trouble tonight with my doctor colleagues-but who among us doesn't know that person who has violated every health rule and been a health reprobate their whole life and lived forever practically, and the person who followed every health rule?
+And the other thing that makes me-and I'm going to get some trouble tonight with some of my doctor colleagues-but who among us doesn't know that person who has violated every health rule and been a health reprobate their whole life and lived forever practically, and the person who followed every health rule?
 
 [01:02:04] Art Bell:  
 I'm hoping for that, by the way.
@@ -788,13 +788,13 @@ I'm hoping for that, by the way.
 Me too.
 
 [01:02:08] Paul Pearsall:  
-Yeah, I don't want to diagnose me with stage 4 cancer. I never smoked. I don't swear. I think I'm a nice guy. I do everything to aloha and caring, and I thought, and they misdiagnosed my cancer miserably. So I think what happened in medicine, and certainly it offers many miracles and modern things to do, but it tends not to be a blended medicine that looks into the things that you and I will examine tonight.
+Yeah, I said, I know when they diagnosed me with stage 4 cancer. I never smoked. I don't swear. I think I'm a nice guy. I do everything to aloha and caring, and I thought, and they misdiagnosed my cancer miserably. So I think what happened in medicine, and certainly it offers many miracles and modern things to do, but it tends not to be a blended medicine that looks into the things that you and I will examine tonight.
 
 [01:02:35] Art Bell:  
 I I do I I guess I do want to ask you about being diagnosed with the stage four cancer and for being who you are, being a doctor yourself. Hold on, doctor, we're at the bottom of the hour. You can only you know it's hard to imagine how a doctor who would fully understand the implications of a diagnosis of stage four cancer would take the news. Probably not very well. I or perhaps I should broaden it and say that most doctors would not accept that news very well at all. Perhaps not even as well as the average person. I don't know. We'll ask. Anyway, Doctor Paul Pearsall is my guest, and we are going to be telling you some fascinating stories. And by the end of the night, you'll believe something you did not believe before. I'm Art Bell. This is Coast to Coast AM.
 
 [01:05:09] Art Bell:  
-Certainly, as my guest is Dr. Paul Pearsall. We're talking about some incredibly interesting things that you probably didn't know about yourself. I certainly didn't know about myself. I didn't know all that about the heart, did you? But there's so much more to tell. We'll be right back to tell it. Tell you a very quick little story. I was a medic in the Air Force, and and of course as a result I worked in a hospital. And I worked in one in Amarillo, Texas. And one day a girlfriend of mine. This was when I was 20 years old. I said, " What's this on your shoulder blade? You know, it's a big lump on my shoulder blade. Some not you wouldn't notice, right? Your bed partner certainly would. And I said, " Oh my God, I don't know." I went in, and of course I knew the doctors because I worked with them every day, and they knew me. And so I went into this doctor, a captain whose name I will not mention, for his sake. And I said, " Take a look at this, doc." And he said, " Oh my," he said, " We're going to have to go get that right away." Well, turned out it was a great-it was really big, a big tumor. It was a big, nasty old tumor, and they-you know-they took it out and sent it, sent it off for the pathology. And in those days, you had to wait. It took-I forgot two or three days, you know. And at the end of that time, he-oh, he was so somber. He called me into his office, you know, took me off duty, and called me into his office and sat me down and looked me in the face and there was this long silence and he said well you got about six months." So I went totally ashen I turned utterly ashen white and and he took about a two second take of just sitting there and then totally cracked up and fell on the floor and ha ha ha funniest thing he he couldn't stop laughing he was on the floor for five minutes while my color slowly returned and so for a few seconds Dr Pearsall I was I was there and so then what's it like for a physician to to be diagnosed with stage 4?
+Certainly, as my guest is Dr. Paul Pearsall. We're talking about some incredibly interesting things that you probably didn't know about yourself. I certainly didn't know about myself. I didn't know all that about the heart, did you? But there's so much more to tell. We'll be right back to tell it. Tell you a very quick little story. I was a medic in the Air Force, and and of course as a result I worked in a hospital. And I worked in one in Amarillo, Texas. And one day a girlfriend of mine. This was when I was 20 years old. I said, " What's this on your shoulder blade? You know, it's a big lump on my shoulder blade. Something you wouldn't notice, right? Your bed partner certainly would. And I said, " Oh my God, I don't know." I went in, and of course I knew the doctors because I worked with them every day, and they knew me. And so I went into this doctor, a captain whose name I will not mention, for his sake. And I said, " Take a look at this, doc." And he said, " Oh my," he said, " We're going to have to go get that right away." Well, turned out it was a great-it was really big, a big tumor. It was a big, nasty old tumor, and they-you know-they took it out and sent it, sent it off for the pathology. And in those days, you had to wait. It took-I forgot two or three days, you know. And at the end of that time, he-oh, he was so somber. He called me into his office, you know, took me off duty, and called me into his office and sat me down and looked me in the face and there was this long silence and he said well you got about six months." So I went totally ashen I turned utterly ashen white and and he took about a two second take of just sitting there and then totally cracked up and fell on the floor and ha ha ha funniest thing he he couldn't stop laughing he was on the floor for five minutes while my color slowly returned and so for a few seconds Dr Pearsall I was I was there and so then what's it like for a physician to to be diagnosed with stage 4?
 
 [01:07:33] Paul Pearsall:  
 Well, you know, doctors are are no different than anyone else when it comes to these types of things. What was interesting and pertinent to what we're discussing tonight, Art, is that I wasn't shocked when they told me I had cancer.
