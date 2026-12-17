@@ -206,10 +206,10 @@ And
 Wonder one wonders what might be behind it. Number one, number two, I am a Christian.
 
 [00:25:16] Art Bell:  
-Now, so am
+Now, so am I.
 
 [00:25:16] Whitley Strieber:  
-I. I am a very deeply faithful Christian, which is one of the reasons I am so against this stuff because it is it smirches Christianity. It is the exact opposite.
+I am a very deeply faithful Christian, which is one of the reasons I am so against this stuff because it is it smirches Christianity. It is the exact opposite.
 
 [00:25:29] Art Bell:  
 It's an extreme of Christianity,
