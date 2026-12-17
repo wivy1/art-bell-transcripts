@@ -14,7 +14,7 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8
 Wow. Under the category of Ask and Ye Shall Receive, the man who took the video, Carl, the one that I just sent you up there to see, the one that I told you is pretty close to close encounters of the third kind. This incredible craft, this nighttime video of this craft. I've got Carl's telephone number and I actually have Carl on the line. Thank you, Keith Rowland. It got emailed right away, so I'm coming up in a moment. The man who took this amazing video, Carl. Well, all right. Again, the video I've got up on my website right now is so kick-ass. I mean, it's just unbelievable. You don't get many of this quality ever, ever. And it's in it's under What's New, Video UFO at Night. It says, and here's the man who took the video. How's that for karma? His name is Carl. Carl, welcome to the program.
 
 [00:21:37] Carl Lynch:  
-Thank you very much. All right, glad to be here.
+Thank you very much, Art. Glad to be here.
 
 [00:21:39] Art Bell:  
 Where are you anyway, Carl?
