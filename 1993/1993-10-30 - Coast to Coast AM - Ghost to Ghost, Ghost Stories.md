@@ -384,7 +384,19 @@ Well, if it does punch holes in the spirit, that's a big hole.
 They tried to get my girlfriend to babysit out there, house sit rather. And when she found out about the house, she didn't want to go. And so there's some sensible information for your listeners too.
 
 [00:47:05] Art Bell:  
-I appreciate it. I appreciate it, sir. And I appreciate the call. Thank you. Okay. Right. Bye. You know, you ask yourself that question: Would you go into a haunted house if you knew it was haunted? If the story was that it was haunted, and there were spirits lingering there, would you go in? Top of the morning. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
+I appreciate it. I appreciate it, sir. And I appreciate the call. Thank you.
+
+[00:47:09] Caller 6:  
+Okay.
+
+[00:47:09] Art Bell:  
+Bye.
+
+[00:47:10] Caller 6:  
+Right.
+
+[00:47:10] Art Bell:  
+Bye. You know, you ask yourself that question: Would you go into a haunted house if you knew it was haunted? If the story was that it was haunted, and there were spirits lingering there, would you go in? Top of the morning. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [00:47:27] Caller 7:  
 Hi, Art. Salt Lake City.
