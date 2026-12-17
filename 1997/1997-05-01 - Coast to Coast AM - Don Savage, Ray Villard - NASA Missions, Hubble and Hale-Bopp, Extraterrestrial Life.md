@@ -1177,10 +1177,10 @@ Dumb rock. Okay, I'm not sure that's fair. Listen, I've got a break. Can you hol
 Yes.
 
 [02:29:27] Art Bell:  
-Yes. All right, stand by. We'll bring you back right after the break. This
+Yes. All right, stand by. We'll bring you back right after the break. This is CBC.
 
 [02:30:03] Ross Mitchell:  
-Bell is taking calls on the wild card line at 702-727-1295. That's seven one two nine five. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:31:01] Art Bell:  
 This is Coast to Coast AM, proving on a nightly basis there is more to life than politics. I'm Art Bell, and in a moment we'll continue with open lines. As a matter of fact, when you're talking about life, she's singing about probably the most important part of it right now. That's love. We'll be right back. In today's world of shaky currencies, that's 1-800-557-4627. You've got nothing to lose but the fat. Well, all right, back we go. Thank you for holding on. You're back on the air again.
