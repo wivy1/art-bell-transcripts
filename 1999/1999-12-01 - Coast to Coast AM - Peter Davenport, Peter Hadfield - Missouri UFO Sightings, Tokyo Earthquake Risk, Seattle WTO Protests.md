@@ -1829,7 +1829,7 @@ Please. All right, stay right there. We'll be right back. When we come back, I'v
 Yeah, it's only going to be about an hour or so.
 
 [02:55:40] Ross Mitchell:  
-Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. Post time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. Post time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:56:28] Art Bell:  
 This is a fairly rare record, actually. [unclear: my friends up them yeah it's only going to be about a second or]
