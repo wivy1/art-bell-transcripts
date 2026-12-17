@@ -2395,7 +2395,7 @@ Courtney's book-I think the first part of the book was is pretty is fairly accur
 [03:06:13] Art Bell:  
 All right. Okay.
 
-[03:06:13] Unknown Speaker 7:  
+[03:06:13] Caller 24:  
 Thank you.
 
 [03:06:14] Art Bell:  
