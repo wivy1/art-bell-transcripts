@@ -586,7 +586,7 @@ About three months after the initial taping, which would make it May or June of 
 [01:16:56] Art Bell:  
 Everybody who watches the program should bear in mind what they have heard this morning from the both of you as they watch that program.
 
-[01:17:03] Unknown Speaker 5:  
+[01:17:03] Art Bell:  
 I would hope so.
 
 [01:17:05] Art Bell:  
@@ -633,7 +633,7 @@ I would just say totally dishonest.
 [01:19:39] Art Bell:  
 Good enough. I want to thank you both for both being honest and being here at what must be nearly four o'clock in the morning, just about four o'clock in the morning in New York.
 
-[01:19:48] Unknown Speaker 6:  
+[01:19:48] Unknown Speaker 5:  
 It is.
 
 [01:19:49] John:  
@@ -1211,7 +1211,7 @@ And is it dash between? Slow that down a little.
 [02:02:21] Charles Watson:  
 Dot com c o m, and on there will be one. It's got some examples of our newsletter. It's got some seismowatch with Seismo-Fax Alert. It tells a little bit about what seismowatch is all about. It's kind of it's very in the beginning stage under construction
 
-[02:02:38] Unknown Speaker 7:  
+[02:02:38] Unknown Speaker 6:  
 As between.
 
 [02:02:39] Art Bell:  
@@ -1305,7 +1305,7 @@ Oh yeah, but you know if you're in the mechanical area, like in in downtown Los 
 [02:08:15] Art Bell:  
 One of my deepest, darkest fears is something we'll talk a little bit about when we come back. I always have this horrible, horrible fear of the earth opening up and swallowing me up. I mean, that's in the movies, but of course, nothing like that in real life can happen. Hey, Bob. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
-[02:08:35] Unknown Speaker 8:  
+[02:08:35] Unknown Speaker 7:  
 WTAZ, Morton-Peoria.
 
 [02:09:00] Art Bell:  
@@ -1628,10 +1628,10 @@ Oh, then I'll talk to him the following day, and it's yeah, the birds are singin
 [02:24:46] Art Bell:  
 Yeah. Well, I I'm like that myself, and I'm sure you are. I mean, you have days when the world's crashing in on you, and then you have days when things are clicking and the birds are singing, as you say, and all the rest of it. Even though you've gone through this, the mind softens, the memory. I guess. All right, Charles, hold on. We'll be right back to you for the final half hour. My guest, a consulting geologist named Charles Watson from Reno. I'm Art Bell, and this, as usual, is the unexpected. We'll be right back.
 
-[02:25:23] Unknown Speaker 7:  
+[02:25:23] Unknown Speaker 6:  
 I can't be.
 
-[02:25:31] Unknown Speaker 8:  
+[02:25:31] Unknown Speaker 7:  
 It's like having the Internet on the radio. Peoria's Talk Radio, News Talk 102.3 WTAZ.
 
 [02:31:20] Ross Mitchell:  
