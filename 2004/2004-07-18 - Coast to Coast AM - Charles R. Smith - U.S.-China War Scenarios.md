@@ -5,7 +5,7 @@
 **Topic:** U.S.-China War Scenarios  
 
 [00:00:27] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever the time zone you're in indicates right now. It's coast to coast AM time, actually. All those time zones covered like a great big blanket by this show. And we're gonna have fun tonight. Open lines, first hour. Anything you want to talk about? Fair game. Unscreened, unpredictable. Definitely unpredictable. Open lines. Now, next hour, we're gonna talk to Charles Smith. Charles Smith is gonna be fun to talk to. You know, he's what is he? He's a leading expert on cyber technology and its implications for war, terrorism, and privacy. And then he's worked with all the spooks. His character in real life sounds like Tom Clancy or something. So you know, this is gonna be fun. Definitely gonna be fun. He's worked in top secret stuff for the military and for a lot of people, and so naturally, we'll pry everything out of them we can, and then you always hope you get a couple of nuggets. Oops, I forgot about that. My God, I signed my family over. I forgot. Oh no, what now? But you hardly ever get that. But we'll have fun. Now, looking around the world, the usual good news: militants sacked and burned Palestinian government offices Sunday, the latest sign of growing anger over Yasser Arafat's decision to reach into his old guard and choose a loyalist relative as his new security chief. Nepotism. So they're not happy about that over there, obviously. Rejecting a recommendation now. Oh, what a surprise! The CIA director, acting director actually, has rejected the idea of an overall agency which would control his budget and his agency, and have oversight over the whole schmear. He doesn't like the idea at all. He said, "We don't need it. We're better since 9/11, and we don't need it." I knew he wasn't going to like that. A U.S. airstrike, apparently authorized, get this, authorized by the interim prime minister of Iraq, hit purported trenches and fighting positions in Fallujah. So now, when there's a U.S. airstrike against insurgents. It's authorized by the Iraqi government. A wildfire jumped lines dug by firefighters. This is bad. Spread out of control Sunday in northern LA County, forcing hundreds more families to flee their homes. Just take off, residents. More than 600 homes near Santa Clarita were ordered to evacuate as the fire grew to more than 4,200 acres. You can't imagine the terror when you see a wall of fire coming toward you. You just can't imagine. A spokesperson, a person for California Governor Arnold Schwarzenegger, said the governor would not apologize for calling lawmakers "girly men," despite criticisms from Democrats that the remark was well sexist and homophobic too, Schwarzenegger dished out the insult at a rally Saturday as he claimed Democrats were delaying the budget by catering to special interests. In a moment, the is it wackier news or is it just a continuation of the mainstream news? Well, anyway, in a moment. So I'm not really sure. Is this mainstream news? It comes from Whitley Strieber's Unknown Country, but you know it really came from one of some other publication. Extreme weather continues to strike without warning around the world, and global warming is front page news now in many countries. But you wouldn't know that here in the U.S., would you? In the U.S., we have to rely on our local weather reports and have no way of knowing really that our bizarre, unseasonable weather is actually being repeated all around the world. You only know that if you do a lot of reading. There are major floods in areas around the world, and Europe, which had a killing heat wave last summer, now has winter in July. Southeast Asia, the Philippines, Taiwan, southern China, India, the city of Edmonton in Alberta, Canada, Japan, and New Jersey, how's that, have all experienced extraordinary flooding within the last two weeks. Last week, Edmonton, Alberta experienced a once-in-200-years type storm. They say with 45 inches of rain and hail that buried parts of that city under tons of ice. I don't know if you saw some of the photographs from there, but it was incredible. 13 July was a rather ominous day for flooding. A ferocious thunderstorm, similar in violence to the Edmonton one, swept across Shanghai. You wouldn't have heard about that though, killing seven, sinking a cargo ship. In Southeast Asia, the worst monsoon flooding in memory has killed thousands and left over five million people homeless across India, Bangladesh, and Nepal. A typhoon has killed at least 50 in the Philippines and Taiwan and left a quarter of a million homeless. Also on the same day, the 13th, there was a 17-inch downpour in northwestern Japan, killing at least five. Again, the rains were sudden, intense. The flooding intense overcame people in low-lying areas and areas that had never experienced these kinds of floods previously. On the same day, more than a foot of rain fell in a few hours in New Jersey. The flooding was so vast that, as in Edmonton, people had to flee their cars to escape rising water. The flood zone extended into Pennsylvania and Maryland. Meanwhile, Europeans from Oslo to Budapest are having snowball fights in July. Europeans feared a repeat of last year's killer heat wave, and southern Europe has indeed experienced some intense heat. But most Europeans have had temperatures at about half of what they were last year. In the UK, people are turning on their central heating now. Elliot Frisby of the Visit Britain Tourism Board says, " We don't sell Britain as a sun, sea, and sand destination." End quote. Swedish ice cream maker might as well laugh a little. Ingemar Folksen is laying workers off. Danish ice cream maker Lensfører says sales are 10 to 15 percent below normal, and on and on and on and on. You know the bottom line here is that you just don't hear about this. Unless you know to get beyond your local weather report requires digging on short wave, listening to you know BBC type reports, that sort of thing, and then you get the big picture. Yes, the weather is weird, but not just where you are, all over the world. Let me repeat for the thicker headed out there. This has meaning. This all means something, folks. Mission plan to deflect asteroid. European Space Agency officials said they plan to mount a mission to smash into a space rock. The idea being to deflect it and study its structure. This is all according to `space.com`. The Don Quixote mission, as officials are calling it, using the traditional Spanish spelling, would help scientists figure out how to deflect and destroy any dangerous asteroid in the future that might be discovered to be on a collision course, for example, with Earth. The mission would involve two spacecraft. If you've ever wondered how they would do this? You know, if a rock was coming this way, they say in this case Sancho and Hidalgo would be on different trajectories. One toward the asteroid, about 550 yards in diameter, rock the size that would cause permanent and serious damage across very widespread area and absolute destruction at the local level wherever it would hit. Sancho, you see, would arrive and orbit the asteroid for several months. It would deploy some penetrating probes to form a seismic network on the asteroid to examine its structure before and after its sister craft arrives. Hidalgo, you see, would come ripping along and smash into the asteroid at about 22,370 miles an hour. That would have a definite impact. Sancho would observe from a safe distance, and then study changes in the asteroid's orbit, rotation, and structure caused by Hidalgo's impact. In other words, it'll stand off and watch the show, and hopefully transmit it back to Earth. And I've always had this sad, sinking feeling. You know that after smashing into a rock that was not on a collision course with Earth, somehow the unintended consequences would read something like this. Regretfully, scientists today are informing the peoples of the Earth that an experiment intended to try and deflect a rock from Earth, even though it wasn't on a path toward Earth, has had unintended consequences, and it's now headed toward what's left of it. But it's well that they're doing this work, and who knows, one day Earth may indeed need an effort of this sort. In the past, we've been powerless to deflect a rock that might, well, kill many of us and provide some sort of jump in evolution or something, or maybe a total extinction. Who knows? But it's good that they're doing things, you know, that would mitigate the circumstances if a rock should be coming in our way. East of the Rockies, you are on the air. Hello.
+From the High Desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever the time zone you're in indicates right now. It's Coast to Coast AM time, actually. All those time zones covered like a great big blanket by this show. And we're gonna have fun tonight. Open lines, first hour. Anything you want to talk about? Fair game. Unscreened, unpredictable. Definitely unpredictable. Open lines. Now, next hour, we're gonna talk to Charles Smith. Charles Smith is gonna be fun to talk to. You know, he's what is he? He's a leading expert on cyber technology and its implications for war, terrorism, and privacy. And then he's worked with all the spooks. His character in real life sounds like Tom Clancy or something. So you know, this is gonna be fun. Definitely gonna be fun. He's worked in top secret stuff for the military and for a lot of people, and so naturally, we'll pry everything out of them we can, and then you always hope you get a couple of nuggets. Oops, I forgot about that. My God, I signed my family over. I forgot. Oh no, what now? But you hardly ever get that. But we'll have fun. Now, looking around the world, the usual good news: militants sacked and burned Palestinian government offices Sunday, the latest sign of growing anger over Yasser Arafat's decision to reach into his old guard and choose a loyalist relative as his new security chief. Nepotism. So they're not happy about that over there, obviously. Rejecting a recommendation now. Oh, what a surprise! The CIA director, acting director actually, has rejected the idea of an overall agency which would control his budget and his agency, and have oversight over the whole schmear. He doesn't like the idea at all. He said, "We don't need it. We're better since 9/11, and we don't need it." I knew he wasn't going to like that. A U.S. airstrike, apparently authorized, get this, authorized by the interim prime minister of Iraq, hit purported trenches and fighting positions in Fallujah. So now, when there's a U.S. airstrike against insurgents. It's authorized by the Iraqi government. A wildfire jumped lines dug by firefighters. This is bad. Spread out of control Sunday in northern LA County, forcing hundreds more families to flee their homes. Just take off, residents. More than 600 homes near Santa Clarita were ordered to evacuate as the fire grew to more than 4,200 acres. You can't imagine the terror when you see a wall of fire coming toward you. You just can't imagine. A spokesperson, a person for California Governor Arnold Schwarzenegger, said the governor would not apologize for calling lawmakers "girly men," despite criticisms from Democrats that the remark was well sexist and homophobic too, Schwarzenegger dished out the insult at a rally Saturday as he claimed Democrats were delaying the budget by catering to special interests. In a moment, the is it wackier news or is it just a continuation of the mainstream news? Well, anyway, in a moment. So I'm not really sure. Is this mainstream news? It comes from Whitley Strieber's Unknown Country, but you know it really came from one of some other publication. Extreme weather continues to strike without warning around the world, and global warming is front page news now in many countries. But you wouldn't know that here in the U.S., would you? In the U.S., we have to rely on our local weather reports and have no way of knowing really that our bizarre, unseasonable weather is actually being repeated all around the world. You only know that if you do a lot of reading. There are major floods in areas around the world, and Europe, which had a killing heat wave last summer, now has winter in July. Southeast Asia, the Philippines, Taiwan, southern China, India, the city of Edmonton in Alberta, Canada, Japan, and New Jersey, how's that, have all experienced extraordinary flooding within the last two weeks. Last week, Edmonton, Alberta experienced a once-in-200-years type storm. They say with 45 inches of rain and hail that buried parts of that city under tons of ice. I don't know if you saw some of the photographs from there, but it was incredible. 13 July was a rather ominous day for flooding. A ferocious thunderstorm, similar in violence to the Edmonton one, swept across Shanghai. You wouldn't have heard about that though, killing seven, sinking a cargo ship. In Southeast Asia, the worst monsoon flooding in memory has killed thousands and left over five million people homeless across India, Bangladesh, and Nepal. A typhoon has killed at least 50 in the Philippines and Taiwan and left a quarter of a million homeless. Also on the same day, the 13th, there was a 17-inch downpour in northwestern Japan, killing at least five. Again, the rains were sudden, intense. The flooding intense overcame people in low-lying areas and areas that had never experienced these kinds of floods previously. On the same day, more than a foot of rain fell in a few hours in New Jersey. The flooding was so vast that, as in Edmonton, people had to flee their cars to escape rising water. The flood zone extended into Pennsylvania and Maryland. Meanwhile, Europeans from Oslo to Budapest are having snowball fights in July. Europeans feared a repeat of last year's killer heat wave, and southern Europe has indeed experienced some intense heat. But most Europeans have had temperatures at about half of what they were last year. In the UK, people are turning on their central heating now. Elliot Frisby of the VisitBritain tourism board says, "We don't sell Britain as a sun, sea, and sand destination." End quote. Swedish ice cream maker might as well laugh a little. Ingemar Folksen is laying workers off. Danish ice cream maker Lensfører says sales are 10 to 15 percent below normal, and on and on and on and on. You know the bottom line here is that you just don't hear about this. Unless you know to get beyond your local weather report requires digging on shortwave, listening to, you know, BBC-type reports, that sort of thing, and then you get the big picture. Yes, the weather is weird, but not just where you are, all over the world. Let me repeat for the thicker headed out there. This has meaning. This all means something, folks. Mission plan to deflect asteroid. European Space Agency officials said they plan to mount a mission to smash into a space rock. The idea being to deflect it and study its structure. This is all according to `space.com`. The Don Quixote mission, as officials are calling it, using the traditional Spanish spelling, would help scientists figure out how to deflect and destroy any dangerous asteroid in the future that might be discovered to be on a collision course, for example, with Earth. The mission would involve two spacecraft. If you've ever wondered how they would do this? You know, if a rock was coming this way, they say in this case Sancho and Hidalgo would be on different trajectories. One toward the asteroid, about 550 yards in diameter, rock the size that would cause permanent and serious damage across very widespread area and absolute destruction at the local level wherever it would hit. Sancho, you see, would arrive and orbit the asteroid for several months. It would deploy some penetrating probes to form a seismic network on the asteroid to examine its structure before and after its sister craft arrives. Hidalgo, you see, would come ripping along and smash into the asteroid at about 22,370 miles an hour. That would have a definite impact. Sancho would observe from a safe distance, and then study changes in the asteroid's orbit, rotation, and structure caused by Hidalgo's impact. In other words, it'll stand off and watch the show, and hopefully transmit it back to Earth. And I've always had this sad, sinking feeling. You know that after smashing into a rock that was not on a collision course with Earth, somehow the unintended consequences would read something like this. Regretfully, scientists today are informing the peoples of the Earth that an experiment intended to try and deflect a rock from Earth, even though it wasn't on a path toward Earth, has had unintended consequences, and it's now headed toward what's left of it. But it's well that they're doing this work, and who knows, one day Earth may indeed need an effort of this sort. In the past, we've been powerless to deflect a rock that might, well, kill many of us and provide some sort of jump in evolution or something, or maybe a total extinction. Who knows? But it's good that they're doing things, you know, that would mitigate the circumstances if a rock should be coming in our way. East of the Rockies, you are on the air. Hello.
 
 [00:11:19] Caller 1 (Tom):  
 Now this is a time of quickening.
@@ -14,13 +14,13 @@ Now this is a time of quickening.
 Ah, it certainly is, isn't it?
 
 [00:11:25] Caller 1 (Tom):  
-Oh, well, anyways, my name's Tom. I'm coming from Peterborough, which is in Ontario, just sort of near Toronto there, and my town got hit pretty hard by a big flood.
+Oh, well, anyways, my name's Tom. I'm calling from Peterborough, which is in Ontario, just sort of near Toronto there, and my town got hit pretty hard by a big flood.
 
 [00:11:37] Art Bell:  
 Oh, yes.
 
 [00:11:38] Caller 1 (Tom):  
-The porch on well, the patio, I suppose, on this one restaurant floating down the street.
+The porch on- well, the patio, I suppose, on this one restaurant floating down the street.
 
 [00:11:44] Art Bell:  
 Yeah. Well, what I'm trying to point out to the audience, sir, is that although, for example, what happened in your neighborhood definitely was reported here, that's about as far as it goes, and we don't hear about the rest of the world. And I'm trying to point out the weather is going bananas everywhere, not just where you are and where I am.
@@ -32,7 +32,7 @@ Oh yeah, it's insane. Well, anyways, I'm pretty interested in politics. I guess 
 Oh, sure, sure. Before I did this program, sir, I did nothing but politics.
 
 [00:12:23] Caller 1 (Tom):  
-That right. How about that? Well, you've good discussions in that area. Now, anyways, personally, I don't like to get bogged down in any one belief. I like to hear what different people have to say. So I was wondering if I could ask you a question about civil libertarianism.
+That right. How about that? Well, you have good discussions in that area. Now, anyways, personally, I don't like to get bogged down in any one belief. I like to hear what different people have to say. So I was wondering if I could ask you a question about civil libertarianism.
 
 [00:12:41] Art Bell:  
 Sure.
@@ -62,13 +62,13 @@ Yes. Hi. How are you this evening?
 I'm just fine.
 
 [00:14:08] Caller 2:  
-First time caller, long time listener.
+First-time caller, longtime listener.
 
 [00:14:11] Art Bell:  
 All right. Where are you?
 
 [00:14:12] Caller 2:  
-From Lake Tahoe, California, on KOWL.
+I'm calling from Lake Tahoe, California, on KOWL.
 
 [00:14:17] Art Bell:  
 And you sure had plenty of your own grief recently, didn't you, up in that area?
@@ -137,7 +137,7 @@ All right.
 As I'm shooting these photos, I captured a UFO.
 
 [00:17:13] Art Bell:  
-Good. All right. Now here is what you do. Post haste. This was a digital camera, right?
+Good. All right. Now here is what you do. Posthaste. This was a digital camera, right?
 
 [00:17:19] Caller 2:  
 Digital camera, yes.
@@ -170,7 +170,7 @@ Yeah. Since you're going to have Charles Smith, not I guess probably one of the 
 Yeah, yeah, you bet your bottom dollar. We're going to talk to him about that. Bob Bigelow is a friend of mine.
 
 [00:19:25] Caller 3 (Wade):  
-Yes, and I wrote since his article.
+Yes, and I sent you the article.
 
 [00:19:27] Art Bell:  
 And I know that he's got an aerospace company up and going, and he's got some real serious projects underway. Bob Bigelow doesn't kid around. Yeah, he's the real McCoy. So sure, we're going to talk about it.
@@ -206,10 +206,10 @@ All right. Thanks a lot, Art. Have a good evening.
 You too. All right. So we're gonna do open lines to the top of the hour, and then indeed we're going to talk to Charles Smith, and we will ask him about the Bigelow Project. That's headlined, incidentally. If you want to read a little bit about it on the `coasttocoastam.com` website right now.
 
 [00:22:24] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:24] Art Bell:  
-Well, Israel in Mercedes, Texas, wants to know what's the picture in the webcam. The picture in the webcam, Israel, is my home or part of it anyway. That's where I live out here in the middle of the desert. And Robert in Port Orchard, Washington, follows up with, "Hey, Art, your webcam has revealed that you have a crop circle formation in your yard. Love the view. Hope they haven't beamed you up before airtime." Well, obviously they have not. And it's not really a crop circle. It's an effort at what you do out here in the desert, instead of growing a lawn like people where you know who live in places where lawns grow, they don't grow in the desert unless you grow them yourself, and we have chosen not to. So that is what we have done instead, and it's made out of pure rock. By the way, that webcam picture is one of the ones I took hanging out the door of a helicopter. Actually, hanging out where there was no door. It's the only way you get a good, clean picture. Now, the idea there is that we live in the desert. Now you can see we have a few pine trees, but aside from that, when you live in the desert, you ought not grow grass. I mean, that's not what the desert is all about. Yes, it can be done, but it's changing the native environment. And so instead, we decorated with rocks. First time caller line, you are on the air. Hello.
+Well, Israel in Mercedes, Texas, wants to know what's the picture in the webcam. The picture in the webcam, Israel, is my home or part of it anyway. That's where I live out here in the middle of the desert. And Robert in Port Orchard, Washington, follows up with, "Hey, Art, your webcam has revealed that you have a crop circle formation in your yard. Love the view. Hope they haven't beamed you up before airtime." Well, obviously they have not. And it's not really a crop circle. It's an effort at what you do out here in the desert, instead of growing a lawn like people where you know who live in places where lawns grow, they don't grow in the desert unless you grow them yourself, and we have chosen not to. So that is what we have done instead, and it's made out of pure rock. By the way, that webcam picture is one of the ones I took hanging out the door of a helicopter. Actually, hanging out where there was no door. It's the only way you get a good, clean picture. Now, the idea there is that we live in the desert. Now you can see we have a few pine trees, but aside from that, when you live in the desert, you ought not grow grass. I mean, that's not what the desert is all about. Yes, it can be done, but it's changing the native environment. And so instead, we decorated with rocks. First-time caller line, you are on the air. Hello.
 
 [00:25:03] Caller 4 (Jay):  
 Hello.
@@ -224,7 +224,7 @@ Mr. Bell.
 Well, that would be me. Yes.
 
 [00:25:12] Caller 4 (Jay):  
-Hi, this is Jay. And you've interviewed many fascinating people, and I just like your takes on two things. If I could get it.
+Hi, this is Jay. And you've interviewed many fascinating people, and I'd just like your take on two things, if I could get it.
 
 [00:25:20] Art Bell:  
 You could try.
@@ -263,16 +263,16 @@ Absolutely true.
 And we're going to survive it.
 
 [00:26:34] Art Bell:  
-Well, I'm sure the dinosaurs probably said that sort of thing to themselves too. Look how big we are! What the hell could bother us? We tower over even the trees. Kaboom!
+Well, I'm sure the dinosaurs probably said that sort of thing to themselves too. "Look how big we are! What the hell could bother us? We tower over even the trees." Kaboom!
 
 [00:26:47] Caller 5 (James):  
-Well, well, that was an asteroid, wasn't it? I heard you talking about asteroid earlier,
+Well, well, that was an asteroid, wasn't it? I heard you talking about asteroid earlier.
 
 [00:26:52] Art Bell:  
-But I'm sure they had that attitude, though. Right? Wouldn't they?
+But I'm sure they had that attitude, though. Right?
 
 [00:26:56] Caller 5 (James):  
-I got your idea, but a climate change it's come slowly, and we'll be able to handle it.
+Wouldn't they? I got your idea, but climate change, it comes slowly, and we'll be able to handle it.
 
 [00:27:02] Art Bell:  
 Well, hopefully you're right. The indications are, sir, that the rapidity of the climate change is increasing exponentially. It's getting pretty bad, and we, what you're right about one thing, we'll survive it. But we need to start making adjustments in view of how quickly it's changing, and that means adjustments in where we grow things and recognize what's happening so that we can keep feeding people. That's really important.
@@ -293,28 +293,28 @@ Yo, Brett.
 I just wanted to call about the remote viewing last night and the experience that I had while studying the martial arts, and I study a style called Ling Kong Jin. I called you last night about it, and what it has to do with it's kind of a Tai Chi. And what happened was while I was meditating, I found myself outside of my body and walking around in my house, but I could still see myself standing there. And I was wondering what you thought, whether that could have been a remote viewing.
 
 [00:28:51] Art Bell:  
-No, you had an out of body experience, right?
+No, you had an out-of-body experience.
 
 [00:28:54] Caller 6 (Brett):  
-And it kind of freaked me out, and I really haven't been practicing the art since.
+Right. And it kind of freaked me out, and I really haven't been practicing the art since.
 
 [00:28:59] Art Bell:  
-Well, these are the doors that we open when you meditate. You put yourself in a receptive state for that sort of thing, and an out of body and OBE is absolutely one of the things that might happen to you in that state. Now, I've had a number of guests on OBEs, and they all insist it's quite harmful, harmless. Excuse me, harmless. Yes, they insist it's harmless, and you might do well to read one of their books or listen to a show on that subject because they claim you can control it and get very comfortable with it and enjoy it.
+Well, these are the doors that we open when you meditate. You put yourself in a receptive state for that sort of thing, and an out-of-body, an OBE, is absolutely one of the things that might happen to you in that state. Now, I've had a number of guests on OBEs, and they all insist it's quite harmful. Harmless, excuse me. Harmless. Yes, they insist it's harmless, and you might do well to read one of their books or listen to a show on that subject because they claim you can control it and get very comfortable with it and enjoy it.
 
 [00:29:35] Caller 6 (Brett):  
-Well, I've been having like why I started studying this was because of the psychokinetic energies that that were able to transfer through our bodies, and you know I've had really good results with moving paper, moving. I even moved a golf ball across the table, but without touching it. You know, I mean, I was probably you moved away from it.
+Well, I've been having- like, why I started studying this was because of the psychokinetic energies that we're able to transfer through our bodies, and, you know, I've had really good results with moving paper, moving- I even moved a golf ball across the table, but without touching it. You know, I mean, I was probably you moved away from it.
 
 [00:29:58] Art Bell:  
-You moved a golf ball.
+You moved a golf ball?
 
 [00:29:59] Caller 6 (Brett):  
 Yes, sir. I moved a golf ball across a glass table. My mom was freaking out. She was. I was.
 
 [00:30:05] Art Bell:  
-Well, you have a very bright future. I would say.
+Well, you have a very bright future, I would say.
 
 [00:30:10] Caller 6 (Brett):  
-Well, I and I'd only been studying that form for like three months, and that people are going, "Man, you're getting some really good results." And I can really tune with that. I think.
+Well, I- and I'd only been studying that form for like three months, and that people are going, "Man, you're getting some really good results." And I can really tune with that. I think.
 
 [00:30:19] Art Bell:  
 Can you do it anytime you want?
@@ -338,7 +338,7 @@ Welcome from Northwest Montana.
 Uh huh.
 
 [00:32:05] Caller 7:  
-Long time listener, though.
+Longtime listener, though.
 
 [00:32:06] Art Bell:  
 Yes, ma'am.
@@ -356,7 +356,7 @@ I'm sitting here just thinking how nice it is to live in rural America. You know
 No, probably New York, Washington, the usual targets.
 
 [00:32:24] Caller 7:  
-You know, I know it's kind of.
+You know, I know it's kind of-
 
 [00:32:26] Art Bell:  
 Sometimes Las Vegas. I worry about that. It's just sixty-five miles from me, and they, you know, the terrorists absolutely hate Las Vegas. I mean, it's the. It's
@@ -374,7 +374,7 @@ You know, but I do laugh about it because I, it's like you know, I can't get a S
 Huh.
 
 [00:32:52] Caller 7:  
-But just on the yeah, the gentleman that was just talking about telekinesis.
+But just on the- yeah, the gentleman that was just talking about telekinesis.
 
 [00:32:57] Art Bell:  
 Yes.
@@ -386,7 +386,7 @@ I am three-quarters Scot, and it runs in our family. What does? Tell our nieces.
 Yes.
 
 [00:33:15] Caller 7:  
-I usually get four out of six right, but it's like five seconds before they're drawn. I can never get it when it's soon enough to go to the ticket booth and get a ticket.
+I usually get 4 out of 6 right, but it's like five seconds before they're drawn. I can never get it when it's soon enough to go to the ticket booth and get a ticket.
 
 [00:33:23] Art Bell:  
 Well, yeah, when you're standing in the store about to get the ticket, that's time for the talent to emerge.
@@ -446,16 +446,16 @@ Hello there. If the solar mass ejections cannot go through five feet of dirt, bu
 Well, now I'm not sure that's fair. Right now our shields are doing just spiffy. I mean, they do get compressed a little when they get hit by a CME, but they rebound like a rubber ball. So so far so good. You know, this is just one of those things where it could happen if we had a tremendous number just battering it again and again and again. We're not there right now, so don't sweat it.
 
 [00:36:07] Caller 9 (Olin):  
-Well, I'm sure glad to hear that. Yeah. Because a year or so ago, the sun reversed its magnetic field, and I was thinking that if our magnetic was
+Well, I'm sure glad to hear that. Yeah. Because a year or so ago, the sun reversed its magnetic field, and I was thinking that if our magnetic was-
 
 [00:36:19] Art Bell:  
 Actually more than a year.
 
 [00:36:21] Caller 9 (Olin):  
-Oh well, a couple years ago. But if we're if our magnetic field is getting blown away now, the sun might induce a reverse field if ours gets destroyed.
+Oh, well, a couple years ago. But if we're- if our magnetic field is getting blown away now, the sun might induce a reverse field if ours gets destroyed.
 
 [00:36:33] Art Bell:  
-Well, I don't know about that either. Although, again, you know, the article last night and you know from last week certainly was interesting, indicating that our magnetic field is in the process and is accelerating toward a change. That's pretty wild, and I'm not sure we really understand what would happen if we got a polar flip. You know, if it went quickly, I don't know. You hear stories, 300 mile an hour winds, this, that, but we don't really know for sure because we've never recorded it happening. First time caller line, you're on the air.
+Well, I don't know about that either. Although, again, you know, the article last night and you know from last week certainly was interesting, indicating that our magnetic field is in the process and is accelerating toward a change. That's pretty wild, and I'm not sure we really understand what would happen if we got a polar flip. You know, if it went quickly, I don't know. You hear stories, 300 mile an hour winds, this, that, but we don't really know for sure because we've never recorded it happening. First-time caller line, you're on the air.
 
 [00:37:12] Caller 10:  
 Hi there.
@@ -506,10 +506,10 @@ The sort of things that are going on right now.
 Well, you can almost hear the seals popping, my dear.
 
 [00:38:21] Caller 10:  
-Well, that would be a joyful day for me. Really?
+Well, that would be a joyful day for me.
 
 [00:38:25] Art Bell:  
-I understand that it would be for you, but for a lot of other people, it would not. I understand. I really do. Those who have the faith, but can you imagine that? I guess for a fully integrated, fully believing fundamentalist Christian, it would be joyful, but there would be some pretty horrific things going down, and I guess she'd be jumping up and down, going, "Yes, this is it." Wildcard line, you're on the air. Hello.
+Really? I understand that it would be for you, but for a lot of other people, it would not. I understand. I really do. Those who have the faith, but can you imagine that? I guess for a fully integrated, fully believing fundamentalist Christian, it would be joyful, but there would be some pretty horrific things going down, and I guess she'd be jumping up and down, going, "Yes, this is it." Wildcard line, you're on the air. Hello.
 
 [00:38:58] Caller 11 (Barbara):  
 Hi, Art. This is Barbara calling you. Hearing you, I should say.
@@ -524,7 +524,7 @@ On 95.1.
 Oh, oh, you're in Pahrump. Thank you very much, KNYE. You're in Pahrump.
 
 [00:39:07] Caller 11 (Barbara):  
-I am. Listen, I wonder, you made reference last night to an email you had from one of your fellow hammers out here.
+I am. Listen, I wonder- you made reference last night to an email you had from one of your fellow hammers out here.
 
 [00:39:17] Art Bell:  
 Not hammers, Barbara. Not hammers.
@@ -599,10 +599,10 @@ Yes.
 We're done within two, three hours, and we don't go back till five, six o'clock at night. You know, to take care of everything else we have to do.
 
 [00:41:34] Art Bell:  
-But by the way, tell everybody since you're listening to KNYE 95.1 here in Pahrump, the radio station. It's the only. Is it cool to have this so clear in FM? It isn't wonderful.
+But by the way, tell everybody, since you're listening to KNYE 95.1 here in Pahrump, the radio station. It's the only- Is it cool to have this so clear in FM?
 
 [00:41:48] Caller 11 (Barbara):  
-Yeah, you are the only station we can clearly get out here. Yeah, you know we love our desert and all that stuff. Wild weather though we're having.
+It's wonderful. Yeah, you are the only station we can clearly get out here. Yeah, you know, we love our desert and all that stuff. Wild weather, though, we're having.
 
 [00:41:57] Art Bell:  
 Yes.
@@ -611,7 +611,7 @@ Yes.
 And tell me, call me crazy, but isn't it getting a lot more humid out here?
 
 [00:42:02] Art Bell:  
-Well, we're in the yes, but no, I know
+Well, we're in the- yes, but no, I know-
 
 [00:42:04] Caller 11 (Barbara):  
 Monsoons.
@@ -620,10 +620,10 @@ Monsoons.
 I know that. Actually, that's fairly normal. I got to run, Barb, but yes, monsoon season is here. Sort of, it kind of came and then sort of went, and it'll be back again. I'm sure. All right, when we get back in a moment or ten, Charles Smith will be here, and it's going to be a fun interview. Believe me, he's worked for all the spooks with the spooks, and we've got a lot of questions. Charles Smith, right after the news.
 
 [00:43:01] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:45] Art Bell:  
-And there's nothing actually even remotely like it in the nighttime. This program is whatever it is. It's many things, but it certainly is different. Coming up, Charles Smith, cyber war columnist Charles R. Smith is one of America's leading experts on cyber technology and its implications for war, terrorism, privacy, and every way technology interacts with our lives. He is an exclusive columnist for `Newsmax.com`. Don't you love Newsmax? As its cyber war expert, that's pretty good, and is currently president and CEO of SoftWar, that would be his own consulting company. Very Mars-like here, a lot of war. Mr. Smith's life sounds, in fact, like a character in a Tom Clancy novel. I love Clancy's work. He received a U.S. government top secret clearance as a top-level computer engineer for EDS. There, he was assigned to work with the U.S. Army on logistic projects during the Cold War. He currently provides security software for medical information services and hospitals, encryption software for secure email, direct communications, electronic commerce, and internet website services. During the past ten years, Smith has also become a noted investigative journalist. So, he's right in the middle of all this. This should be a fun interview coming right up. Interesting, Charles. I'm noting because I get these little computer messages from listeners that your website is already jamming up and slowing down and becoming nearly impassable. Welcome to the program.
+And there's nothing actually even remotely like it in the nighttime. This program is whatever it is. It's many things, but it certainly is different. Coming up, Charles Smith, cyber war columnist Charles R. Smith is one of America's leading experts on cyber technology and its implications for war, terrorism, privacy, and every way technology interacts with our lives. He is an exclusive columnist for `newsmax.com`. Don't you love Newsmax? As its cyber war expert, that's pretty good, and is currently president and CEO of SoftWar, that would be his own consulting company. Very Mars-like here, a lot of war. Mr. Smith's life sounds, in fact, like a character in a Tom Clancy novel. I love Clancy's work. He received a U.S. government top secret clearance as a top-level computer engineer for EDS. There, he was assigned to work with the U.S. Army on logistic projects during the Cold War. He currently provides security software for medical information services and hospitals, encryption software for secure email, direct communications, electronic commerce, and internet website services. During the past ten years, Smith has also become a noted investigative journalist. So, he's right in the middle of all this. This should be a fun interview coming right up. Interesting, Charles. I'm noting because I get these little computer messages from listeners that your website is already jamming up and slowing down and becoming nearly impassable. Welcome to the program.
 
 [00:46:44] Charles R. Smith:  
 Yeah, I've already experienced that myself.
@@ -770,7 +770,7 @@ Yeah, and in fact, the last three U.S. government reports that have been issued,
 Ah, the EMP pulse weapon. All right, Charles, hold on. We're at the bottom of the hour. We'll be right back. Pretty heavy stuff we're into. Always a surprise, but that's what this program is all about. I'm Art Bell.
 
 [01:05:25] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:06] Art Bell:  
 Well, I'll tell you what, this is almost like Ed Dames times two. Charles Smith, my guest tonight, but no less scary. Not by any means. We're discussing China, its threat, its intentions, and I suppose a possible future. We'll get right back to it. Okay, back with Charles Smith. This is really serious stuff. So, Charles, there are a lot of countries with nuclear capability, China would be probably number three, I would think, in the world, and they certainly have the ability to destroy many of our cities, kill millions of our people. But of course, that would be a full-blown nuclear war. We would retaliate en masse, and I would think they couldn't think of it in any other way as suicidal. So even if you know the old "we can lose ten to your one" thing, we could still make it totally suicidal for them. We could destroy China so it would be unlivable for generations to come. What about the MAD scenario, mutual assured destruction? I mean that it should have some effect on the Chinese.
@@ -962,7 +962,7 @@ It certainly would, but you know, again, as I pointed out, there's the knee-jerk
 Yes, but once they take out Los Angeles, you couldn't for one second imagine they're not prepared. In fact, if probably in progress and ready to take out many more cities, so you would just hit them with all you had, and you'd probably want them to know that as doctrine. Hold on, Charles, we're coming toward the top of the hour. Well, this is rough stuff indeed. So I guess I'll serve out my usual warning. This is rough stuff. If you can't handle it, turn the radio off. I'm Art Bell.
 
 [01:26:43] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, the Wildcard line is area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:20] Art Bell:  
 Well, we've really gotten ourselves into it this time, haven't we? Charles Smith is my guest, and we've been discussing exactly that war, possibility of war with China. Or if you listen to Charles, perhaps the probability of war with China. We'll be right back. Once again, Charles Smith, a rough customer. Hey, Charles, welcome back. Thank you, Charles. What makes you think that we would defend Taiwan if it came down to it? I mean, from not that I'm looking at things as the Chinese. Well, yes, I am. I'm trying for a second to look at things as the Chinese do. They feel that they have a historical claim to Taiwan. They feel Taiwan should be in their sphere of influence. From their point of view, you can see how they and why they feel about Taiwan the way they do. I'm not sure we'd defend it. Are you?
@@ -1175,10 +1175,10 @@ Yes.
 One of the reasons why they produced that study and the speculation is from those who are China watchers is if Kim Jong Il and his government suddenly collapse, the Chinese can step in and go all the way to the border, claiming this as part of their own original motherland.
 
 [01:46:37] Art Bell:  
-All right, hold it right there, Charles. We're at the bottom of the hour. Scary stuff indeed, because we all know the weapons are out there. But you know, when you're discussing the will to use them, then that's something else altogether. And it sure sounds like they have the will. From the high desert in the middle of the night, when we do things like this, you're listening to Coast to Coast AM.
+All right, hold it right there, Charles. We're at the bottom of the hour. Scary stuff indeed, because we all know the weapons are out there. But you know, when you're discussing the will to use them, then that's something else altogether. And it sure sounds like they have the will. From the High Desert in the middle of the night, when we do things like this, you're listening to Coast to Coast AM.
 
 [01:48:17] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:48:59] Art Bell:  
 You ever find yourself missing the Cold War? You know, back in the days when it was Russia and the United States, and we had the overwhelming ability to totally and utterly destroy each other, and that was really the end of that. And that did end that in the end. They went broke trying to keep up. Well, I don't know. Now, I mean, we all long for the day when that would be over. Now it's over. We're in that day now, but are we happy to be there? Are we in a better place than we were then? It sure doesn't sound like it. Once again, Charles Smith. Charles, I wonder. Let's see. You've got your website up. Certainly, you haven't written a book, so
@@ -1346,7 +1346,7 @@ If they don't use them quickly, they will become duds.
 All right, hold it right there. When we get back, we're going to open the phone lines. Boy, this has been some rough stuff. My guest is Charles Smith, and well, you can hear what we're talking about. If you have questions, that's why we're here.
 
 [02:10:11] Ross Mitchell:  
-775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:48] Art Bell:  
 My guest is Charles Smith, and he's talking about doctrine in which a war can be fought, maybe even a nuclear war in a limited way. And I'll tell you, man, that gives me the heebie jeebies. Except for the Steves out there, Steve fast-blasts me from a location he refuses to admit, and says I'd thank anybody who takes out L.A. What a well, I can't say that in the air. Anyway, he says it's not a nice place. He thinks people would agree with him. No, that's just not true, Steve. Most people disagree with you, and most people would turn China into glass. That's the majority of them. I'm getting. We'll be right back. Well, I always want to give a you know, guests are not paid to come on here, so I always want to give them a chance to plug their book, and it's not a book not yet born, right, Charles? Charles?
@@ -1514,7 +1514,7 @@ Now there are other points. For example, our troops in the Philippines, all righ
 But we just closed a big, you know, most of our bases there. Hold tight, Charles. We're at the bottom of the hour. There does seem always an appropriate time for a song like this, and this is definitely that. I'm Art Bell. Good morning.
 
 [02:31:34] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:16] Art Bell:  
 Charles Smith is the second war gamer that I've interviewed, and I'll tell you something: war gamers are scary people. We'll get right back to it. I suppose it's something that you've got to do, Charles. You've got to consider various ways that wars can be fought, and I understand that that's necessary. But it's very chilling for most people like myself to listen to it because it's almost like, oh, I don't know. It's almost like you're saying, yeah, it can be done. Here's how we do it. No, it doesn't have to be total suicide for everybody. It can just be, you know, a few million here and there, and we'll work it out. It's just a chilling thing to listen to. Charles.
@@ -1703,7 +1703,7 @@ I've noticed a big TV campaign recently running on national TV: a come back to r
 Yeah, and once again, I'm reminded of the propaganda from the late 1930s. And you know, let's take a tour of the Ruhr and remember the Sudetenland, and you know, it's so wonderful here in Prague. In a way, Taiwan is like Danzig in 1938. It's that final stepping point. We won it. And again, as you pointed out, the Chinese are very adept at their propaganda machine, portraying themselves as a benevolent, single culture nation. They are not, by any means, either a single culture, nor are they benevolent. It's an empire, much like the Soviet Union, with lots of ethnic minorities, and some of them totaling in the hundreds of millions that would very much like to get out from under Beijing.
 
 [02:49:19] Art Bell:  
-Have you managed to travel through any of communist China trails?
+Have you managed to travel through any of Communist China, Charles?
 
 [02:49:22] Charles R. Smith:  
 No, I am unwelcome.
@@ -1727,4 +1727,4 @@ Well, I'm willing to accept that. I wish we had more time. We don't. It has been
 I appreciate it. Thank you.
 
 [02:50:44] Art Bell:  
-Our time is up. Thank you. Thanks a million. In fact, it was fascinating. Here's Crystal with a far softer goodbye song. I'm Art Bell from the high desert. Indeed, have a good week.
+Our time is up. Thank you. Thanks a million. In fact, it was fascinating. Here's Crystal with a far softer goodbye song. I'm Art Bell from the High Desert. Indeed, have a good week.
