@@ -148,7 +148,7 @@ When did you turn the corner from being frightened of it, which certainly would 
 [00:13:34] Gordon-Michael Scallion:  
 I wish I could say that there was a point where I actually made that conscious decision, based on a whole bunch of, you know, rationale and just the good warm feelings. But what happened was that two men appeared at my door one day. I was living in a very secluded place. No one knew where I was, not even my family, and my family did not know until recently. In fact, after all these years of what I do, the only reason they knew it is because I was on national television, and then they they found out that way.
 
-And so these two men came to the door, and they said they knew who I was. They knew about my experience. They knew about my losing my voice. There were things that I hadn't told anybody. And and one person said, "Look at my friend here is, is ill and he's dying," and he says, "And we don't know what to do about it. But we were told that you could," and I, I, I kept saying, "Well, who told you?" I said, "I, you know, how do you know this?" And I, and I, I said, "I can't do any of these things," and and after about probably a good half an hour of this kind of conversation going back and forth, the man finally said to me, he says, look at, he says, if you just hold on to his hand, he says, and just allow things to flow through you, he says, you'll be able to help him, and and and finally, I think he literally badgered me into it.
+And so these two men came to the door, and they said they knew who I was. They knew about my experience. They knew about my losing my voice. There were things that I hadn't told anybody. And and one person said, "Look at my friend here is, is ill and he's dying," and he says, "And we don't know what to do about it. But we were told that you could," and I, I, I kept saying, "Well, who told you?" I said, "I, you know, how do you know this?" And I, and I, I said, "I can't do any of these things," and and after about probably a good half an hour of this kind of conversation going back and forth, the man finally said to me, he says, look at, he says, if you just hold on to his hand, he says, and just allow things to flow through you, he says, you'll be able to help him, and finally, I think he literally badgered me into it.
 
 I finally made the statement. I said, "Look at," I said, "I can't help you." I said, "I don't know first thing about any of this." I said, "I'm, I'm really going through a hard time right now." He said, "Well, what do you see? Just what do you see, quick?" And I remember I said, "I see mercury poisoning." And then they both looked at each other, and he said, "Well, tell me what else you see." And then I told him, I said, "Well, I see men in white jackets, kind of working in some kind of a laboratory. And I see, I see that the equipment looks very old, like it was in the '30s and '40s and '50s. It looks like, you know, an old time period." And then I, I said I also see it affecting liver, and and then all of a sudden I started saying medical names that I absolutely did not know. I remember one of the words was the the parasympathetic system, and I just started babbling on.
 
@@ -176,7 +176,7 @@ We're going to move quickly in earth changes. Do you still retain the ability to
 [00:18:05] Gordon-Michael Scallion:  
 It was it was diagnostics. I was kind of like a giant X-ray machine. I could I could diagnose what was going on and and give corrective remedies for it.
 
-So some part of my my my super consciousness had this knowledge from some place. And but as far as the as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had I had shook their hand or something. But that is not something that that I consciously am aware of.
+So some part of my super consciousness had this knowledge from some place. And but as far as the as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had I had shook their hand or something. But that is not something that that I consciously am aware of.
 
 [00:18:41] Art Bell:  
 Yes. So you don't you don't claim it?
@@ -198,7 +198,7 @@ No, I haven't.
 No.
 
 [00:20:03] Gordon-Michael Scallion:  
-Very selfishly, there isn't a night that goes by when I when I don't say a prayer that I wish that I I would see something different. I mean, there's so many positive things in the world, and and I really, you know, given my druthers, I would I would focus a lot on on on the positives, on the positive, and and in particular in children, which is a -
+Very selfishly, there isn't a night that goes by when I when I don't say a prayer that I wish that I I would see something different. I mean, there's so many positive things in the world, and and I really, you know, given my druthers, I would I would focus a lot on the positives, on the positive, and and in particular in children, which is a -
 
 [00:20:25] Art Bell:  
 Right, Gordon, and I, I understand. We've got a break right here. We'll be right back.
@@ -290,7 +290,7 @@ They they come one of three ways. One is that it'll it'll it'll occur in a dream
 
 The other way is I see it as I see it consciously. It'll just snap into my mind wherever I happen to be, and it's kind of like watching three television screens. There's usually three three visions showing some aspects of the same scene.
 
-So, for example, I might be watching a scene that's on a beach, and the second scene might be more colorful, and I might see waves coming in, and and then in the third scene I might see waves and wind and and and everything. You know.
+So, for example, I might be watching a scene that's on a beach, and the second scene might be more colorful, and I might see waves coming in, and and then in the third scene I might see waves and wind and everything. You know.
 
 So, what I've learned is that these three visions are are three aspects of the same prediction, and the one that's the most colorful out of the three is usually the one that I pay attention to. I think what it's shown me is that that not everything is a reality that will necessarily happen - is the potential of a reality happening.
 
@@ -316,7 +316,7 @@ I've had to literally train myself to be able to shut them off because after the
 
 So what happens is the visions are still running, and I kind of see through them. It's kind of like I just I fix my eyes and kind of a stare glaze, and I'm able to see right through the vision and then focus on something far, farther away.
 
-Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I I can even see periphery vision of these of these trees. So I've learned to to to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
+Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I I can even see periphery vision of these of these trees. So I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
 
 [00:30:58] Art Bell:  
 As though it's not finished. It's gonna, it's gonna play to you either now or later.
@@ -346,7 +346,7 @@ Occasionally, what will happen is that I'll if it's something very very importan
 Sure.
 
 [00:32:56] Gordon-Michael Scallion:  
-You know, sometimes I'll actually hear a voice, an inner voice in my head that that that will, in fact, on the the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the about the vision. Wait for it to occur three times and hope I have enough information.
+You know, sometimes I'll actually hear a voice, an inner voice in my head that will, in fact, on the the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the about the vision. Wait for it to occur three times and hope I have enough information.
 
 [00:33:38] Art Bell:  
 All right, now comes one of those predictions that I warned everybody about. This is a shocker, and with the with the Richter scale reading of the earthquake in Japan in mind, tell us what you're predicting for the Palm Springs area.
@@ -370,7 +370,7 @@ What we also need to know is that with with probably most of your listeners and 
 Sure.
 
 [00:34:32] Gordon-Michael Scallion:  
-And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the the the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of of an impact.
+And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of of an impact.
 
 I really believe the we're not talking about the San Andreas fault now flipping. I don't I don't see it as as that at all. What I actually see happening is the the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
 
@@ -400,7 +400,7 @@ There's triggers that that there's like three triggers, and the triggers that I 
 Gordon, what's the range of damage? Can you tell us about that at all? The extent range.
 
 [00:38:43] Gordon-Michael Scallion:  
-I'm not sure that I even understand what I see. I can I can only describe what the what the what the the vision that's indelibly marked in my my brain because this particular quake of the the the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
+I'm not sure that I even understand what I see. I can I can only describe what the what the what the the vision that's indelibly marked in my my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
 
 So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
@@ -408,7 +408,7 @@ So the the one that I've been watching, or this this Palm Springs area quake, ri
 Glitter.
 
 [00:40:08] Gordon-Michael Scallion:  
-And then when the vision repeated itself, I realized that what we were looking at was was ten to fifteen feet of glass in the street. So the buildings themselves, the windows had all popped out and had fallen down to the pavement, and literally had filled up and covered cars. What had happened is that that whole area had almost become isolated, like Santa Barbara was kind of like an island. So, part of California had become flooded. So, when the thing had cracked, coastal water had rushed in and filled it. So, the the the actual terrain itself had shifted and dropped. To... to a good portion of California, or at least that good portion of that portion of California, had lost its its land and had become reclaimed by the sea.
+And then when the vision repeated itself, I realized that what we were looking at was was ten to fifteen feet of glass in the street. So the buildings themselves, the windows had all popped out and had fallen down to the pavement, and literally had filled up and covered cars. What had happened is that that whole area had almost become isolated, like Santa Barbara was kind of like an island. So, part of California had become flooded. So, when the thing had cracked, coastal water had rushed in and filled it. So, the actual terrain itself had shifted and dropped. To... to a good portion of California, or at least that good portion of that portion of California, had lost its its land and had become reclaimed by the sea.
 
 [00:40:59] Art Bell:  
 Holy mackerel, Gordon! We've reached the top of the hour, and maybe it is well that we have. What a moment! Stay right where you are. We'll be right back to you. We're going to do some news and a couple of things. We'll be right back to you. You're listening to Gordon-Michael Scallion. I'm Art Bell. The program is called Dreamland. We'll be back.
@@ -460,7 +460,7 @@ The warning there was that there would be a quake to the south or and southwest 
 Right.
 
 [00:45:03] Gordon-Michael Scallion:  
-My sense is is that I expected that to go off last year, the last quarter of last year. In fact, I had... I, I thought that the visions were getting so bright that I I figured that we were very close. The visions haven't changed, so I still see that there was a small quake there in that region of around in the four range, but the seven has not occurred. So I carried that forward to '95. I still see that as as as something to watch out for. When that happens, it's going to blow out to the southwest part of the volcano, and it will it will put Seattle under ash.
+My sense is is that I expected that to go off last year, the last quarter of last year. In fact, I had... I, I thought that the visions were getting so bright that I I figured that we were very close. The visions haven't changed, so I still see that there was a small quake there in that region of around in the four range, but the seven has not occurred. So I carried that forward to '95. I still see that as something to watch out for. When that happens, it's going to blow out to the southwest part of the volcano, and it will it will put Seattle under ash.
 
 [00:45:39] Art Bell:  
 Moving east, you have predicted... Brace yourselves, everybody. On the New Madrid fault or New Madrid vault in the '95-'96 span to be hit by a magnitude 9.0 earthquake plus or minus 0.5, yes?
@@ -476,7 +476,7 @@ I see. I see thirteen colonies, not thirteen states seceding. But I see when I l
 
 This happens and is created because of two factors. One is that the the United States can't, and even now it can't, handle the debt service that it has. Every time one of these natural disasters occurs, it's another ten or twenty billion dollars. You can't get insurance in many places now, in the West Coast, and this is going to just get worse. So I see as part of part of that, and also part of the fact that earthquakes have just caused such a condition that states have to band together and they become colonies.
 
-We still have a a presidential figure, but the colonies are independent, and we move more to different there's a new commodities exchanges that's not in New York City anymore, and and and colonies actually barter between each other through this exchange more for for real goods, which is silver, gold, or or commodities of one one form or another.
+We still have a a presidential figure, but the colonies are independent, and we move more to different there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for for real goods, which is silver, gold, or or commodities of one one form or another.
 
 [00:48:16] Art Bell:  
 Precious metals, yes.
@@ -563,7 +563,7 @@ The some of the things that that I'm saying are, you know, people will will hear
 I guess I'm asking, representing that group, and asking.
 
 [00:56:42] Gordon-Michael Scallion:  
-I think that the most important thing that people can do is is pretty much what your show is about. It's learning to to trust that inner part of us that has answers for all these things that is able to sort out truth from from fiction and and and and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
+I think that the most important thing that people can do is is pretty much what your show is about. It's learning to to trust that inner part of us that has answers for all these things that is able to sort out truth from from fiction and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
 
 I can tell you things like get get an emergency preparedness kit, which I think everybody should do anyways. Our family, all of our family here, we have one in each of our cars, so we have enough for for three days if we got ourselves isolated. We have a lot of things put away, emergency rations, generators. You can do all of that stuff, and I've done it, and then I then I forgot about it.
 
@@ -853,7 +853,7 @@ Yes,
 [01:26:14] Michael Lindemann:  
 Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
 
-On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can that we can corroborate going back close to a billion years in terms of what we know about the the the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
+On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can that we can corroborate going back close to a billion years in terms of what we know about the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
 
 [01:28:17] Art Bell:  
 All right. Having said that, Michael, I'm telling you I don't get nervous that easily, particularly about this kind of thing. But with what just occurred in Japan and a long trail of recent earthquakes, something is going on.
