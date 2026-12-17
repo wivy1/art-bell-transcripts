@@ -629,7 +629,7 @@ I don't. I don't think you can. No, I don't think they have that ability. I wish
 Because I'd be able to rip it and put it on an MP3 player and listen to it during the day.
 
 [00:39:32] Art Bell:  
-Your choices are to record it on a recorder, uh-huh, or to subscribe to listen to it live on the net. But so you're not you want to do that anyway. So that's not going to help you out. Your best shot is to record it and take it with you the next day. If they'll let you play something like this on the day shift, they'll probably run you back to nights if you play mine.
+Your choices are to record it on a recorder, uh-huh, or to subscribe to listen to it live on the net. But so you're not going to want to do that anyway. So that's not going to help you out. Your best shot is to record it and take it with you the next day. If they'll let you play something like this on the day shift, they'll probably run you back to nights if you play mine.
 
 [00:39:51] Caller 10 (Andrew):  
 I want to be able to put it on an MP3 player.
@@ -686,7 +686,7 @@ Yeah, you know that's kind of interesting. Earlier today, I was watching a video
 Yeah, my first band, the very first band that I had before the Animals, we had two Africans in the band playing trumpet and saxophone. One is deceased a few years back. One's still alive and kicking. And we communicate with each other now and again, and they were from Ghana, and they were probably the first Africans to show up in my hometown. And they moved up to Newcastle from Manchester, which is a bigger city, bigger, much bigger than Newcastle. It's like the second biggest city in England.
 
 [00:48:24] Art Bell:  
-That must been a lot of influence on you then, musically, a lot of influence on you.
+That must have been a lot of influence on you then, musically, a lot of influence on you.
 
 [00:48:27] Eric Burdon:  
 Well, yeah, I would follow them down to Manchester and get into a full blown ghetto situation where you know where everybody was from Africa. They were all Africans or West Indians, and they had nearly influence on me. My first girlfriend was African too.
@@ -1250,7 +1250,7 @@ Hitler was a failed artist.
 Yeah, that's right. When you see Charlie today, he still looks like I don't know. I've seen interviews with Charlie, and he looks like the most evil. It's like the most evil thing I've ever seen my whole life. You look and listen to him, and it'll send chills down your back just listening to him.
 
 [01:39:41] Eric Burdon:  
-Well, one can forget the threat that came from that camp against the against everybody against, but particularly against the Beatles because, you know, they must have got the feeling that if they ever performed again live, that somebody might be out there with a gun.
+Well, one can't forget the threat that came from that camp against the against everybody against, but particularly against the Beatles because, you know, they must have got the feeling that if they ever performed again live, that somebody might be out there with a gun.
 
 [01:40:01] Art Bell:  
 You think that somebody was
