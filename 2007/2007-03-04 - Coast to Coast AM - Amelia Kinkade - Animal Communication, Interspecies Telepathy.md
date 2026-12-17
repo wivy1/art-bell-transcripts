@@ -105,7 +105,13 @@ So I've had decades now of close-in living with cats, and I'm convinced of many 
 
 Amelia Kinkade is one of the top 100 psychics in America, and has been so named, and really claims that she can talk to animals. Now I've got my own feelings about that. I think it is indeed possible to speak with animals, certainly to communicate with them. I do it on a kind of a regular basis, probably not to the degree that she does. So it's going to be a very interesting night. How many of the rest of you think that animals have souls? That animals are every bit as sentient as we are, as conscious as we are? We'll be right back.
 
-Well, all right. Remember, when I answer the phone, turn your radio off right away, or you'll sound confused on the air. And I know you don't want that because you're going to be X number of seconds behind real time. It's a sort of time travel, so that if something is said that's well not airable, we push a little button and you disappear. And speaking of that, the more interesting you are, the more time you're going to get on the air. So try and make it a good call. You're on the wildcard line. You're on the air. Good morning. It's good static.
+Well, all right. Remember, when I answer the phone, turn your radio off right away, or you'll sound confused on the air. And I know you don't want that because you're going to be X number of seconds behind real time. It's a sort of time travel, so that if something is said that's well not airable, we push a little button and you disappear. And speaking of that, the more interesting you are, the more time you're going to get on the air. So try and make it a good call. You're on the wildcard line. You're on the air.
+
+[00:22:57] Caller 2 (Harry):  
+Good morning.
+
+[00:22:59] Art Bell:  
+It's good static.
 
 [00:23:01] Caller 2 (Harry):  
 Hello.
