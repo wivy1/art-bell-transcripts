@@ -2964,7 +2964,7 @@ Well, if you're disappointed, sir, I'd be glad to put you on hold and take a cou
 [02:37:10] Caller 22:  
 No, I'm ready. I'm in Southern California.
 
-[02:37:12] Art Bell:  
+[02:37:12] Steven Gibbs:  
 Go ahead.
 
 [02:37:14] Caller 22:  
