@@ -1240,7 +1240,7 @@ All right, that's all I had to say. I won't monopolize the time.
 [01:22:59] Art Bell:  
 All right, thank you very much. Take care. Yes, I generate electricity here, and so I actually went and I checked into it. And believe me, that is the deal. Now, in California, I'm told it's a little different, and in California, they probably have to pay you what you pay them, which seems to me to be fair. Or maybe I've got it all wrong. Maybe, as a supplier of electricity, it's only fair that they don't have to pay. From their point of view, I'm sure they don't have to pay me more than they pay other suppliers of electricity. But perhaps to them that would seem unfair. From my point of view, I ought to be able to sell it at the same rate I buy it for. But I don't know. Just it's one of those things. We really don't have time to take another call. I want to remind you that our time traveler line is open for those of you who have actually traveled in time. The real McCoy at area code 775-727-1222. That's the number 775-727-1222. If you have traveled in time. In the meantime, we'll break here at the top of the hour and come back and continue with all of this. Open lines, otherwise anything want to talk about? Fair game on any other line, just that one single line. Hold it open, folks. For those who have actually traveled the halls of time. And come back.
 
-[01:25:55] Ross Mitchell:  
+[01:25:55] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:40] Art Bell:  
@@ -1630,7 +1630,7 @@ Okay, yes.
 [01:45:10] Art Bell:  
 We'll make time for your story. I wonder if that has to do with time travel. Good morning, everybody. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:47:13] Ross Mitchell:  
+[01:47:13] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [01:47:23] Art Bell:  
@@ -2020,7 +2020,7 @@ Yeah.
 [02:06:41] Art Bell:  
 All right, I think you're dead on, wormwood. Dead on in more ways than one. That which will poison so much of the world. Yeah, that's probably what they're looking for. Well, it's open lines, folks. Anything goes. From the high desert in the middle of the night. I'm Art Bell.
 
-[02:08:45] Ross Mitchell:  
+[02:08:45] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:09:30] Art Bell:  
