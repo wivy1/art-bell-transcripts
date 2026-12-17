@@ -2124,11 +2124,8 @@ All right. Well, well, wait a minute. Say hi to your aunt.
 [02:02:31] Caller 13 (David):  
 Hi, Aunt Susie.
 
-[02:02:32] Art Bell:  
-If you're listening, I
-
 [02:02:32] Caller 13 (David):  
-Love you.
+If you're listening, I love you.
 
 [02:02:33] Art Bell:  
 All right. Stay the hell out of my closet, believe me. That would not be a safe astral journey for you at all. Well, from the radio program that will do anything at all, we'll be back and do more of it. Open lines. Anything you want to talk about is fair game. I'm Art Bell, and
