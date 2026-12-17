@@ -4288,18 +4288,16 @@ I say that this year you're going to become the king of the herb-infused, flavor
 I want to taste it. I was listening the other night.
 
 [04:42:12] Art Bell:  
-It is the most pizza punch. is the most incredible. I wouldn't eat pizza without that in a million years. As a matter of fact, my wife has to make more. She can't keep me in this stuff.
+It is the most pizza punch. It is the most incredible. I wouldn't eat pizza without that in a million years. As a matter of fact, my wife has to make more. She can't keep me in this stuff.
 
 [04:42:21] Caller 35:  
-Well, you know, I know you won't give the recipe away. That I wish you would because I'm dying to try
+Well, you know, I know you won't give the recipe away, but I wish you would because I'm dying to try it.
 
 [04:42:26] Art Bell:  
-It.
-
-I'll tell you what I'll do. I'll have some made up, and we'll send it out to selected listeners and get their opinion. Okay,
+I'll tell you what I'll do. I'll have some made up, and we'll send it out to selected listeners and get their opinion.
 
 [04:42:34] Caller 35:  
-That sounds great. Also, I'm sorry, Miss Gordon, earlier. I was the guy called on the Wester Rockies at the end.
+Okay, that sounds great. Also, I'm sorry I missed Gordon earlier. I was the guy called on the West of the Rockies at the end.
 
 [04:42:39] Art Bell:  
 Yes.
@@ -4317,15 +4315,16 @@ Yeah. What was it that Danyan said? Something about changing the Earth's magneti
 You mean Gordon?
 
 [04:42:56] Caller 35:  
-No,
-
-You remember Danyan? Last time he was on, he
-
-[04:42:58] Caller 35:  
-Talked about that.
+No, you remember Danyan? Last time he was on, he talked about that.
 
 [04:42:59] Art Bell:  
-Yes. Well, a lot of people are talking about that. Oh, yes. That there is a magnetic shift imminent. There's one that's going to occur. And by the way, what Gordon had to say earlier tonight resonated with what Ed Dames has been saying now for about a year and a half with regard to the sun. It was really close.
+Yes. Well, a lot of people are talking about that.
+
+[04:43:01] Caller 35:  
+Oh, yes.
+
+[04:43:02] Art Bell:  
+That there is a magnetic shift imminent. There's one that's going to occur. And by the way, what Gordon had to say earlier tonight resonated with what Ed Dames has been saying now for about a year and a half with regard to the sun. It was really close.
 
 [04:43:19] Caller 35:  
 We know they're all. Everybody sounded alike. That's what's starting to get scary. Oh,
@@ -4343,7 +4342,7 @@ You getting all those songs right?
 Well, I'm 43, and you shouldn't have got me on that one. I should have known the Herman version. Hey, you have a happy New Year, Art.
 
 [04:43:33] Art Bell:  
-All right, see you later. Bye bye. Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around you, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
+All right, see you later. Bye bye. Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around to, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
 
 [04:44:01] Unknown Speaker 45:  
 There's no way.
@@ -4429,46 +4428,37 @@ Well, it inspired me anyway. I'd also like to say, Ramona sounds like she's havi
 She is.
 
 [04:46:00] Caller 37:  
-God bless her heart. And and the other thing is, my dog just now just sounds funny, but my dog has predicted that Central California is going to have a earthquake. How did he do that? I
+God bless her heart. And and the other thing is, my dog just, now, this sounds funny, but my dog has predicted that Central California is going to have a earthquake.
 
 [04:46:17] Art Bell:  
-Mean, was it sort of
+How did he do that? I mean, was it sort of like a six-point earthquake?
 
 [04:46:22] Caller 37:  
-Like a six point earthquake? Well, no, I can't say exactly what point it's going to be, but she just freaks out. She did last and she did it again tonight. Okay,
+Well, no, I can't say exactly what point it's going to be, but she just freaks out. She did it last time, and she did it again tonight.
 
 [04:46:35] Art Bell:  
-A dog predicts
-
-[04:46:38] Caller 37:  
-Earthquakes.
+Okay, a dog predicts earthquakes.
 
 [04:46:39] Art Bell:  
 I mean, when? How soon?
 
 [04:46:43] Caller 37:  
-Within the next few weeks. And I and I predict you will be the king of the next big pizza chain across the United States. And the other thing is, if you would have run an ABBA
+Within the next few weeks. And I and I predict you will be the king of the next big pizza chain across the United States. And the other thing is, if you would have run an ABBA CD,
 
 [04:46:59] Art Bell:  
-CD, yeah,
+Yeah.
 
 [04:46:59] Caller 37:  
 I probably still couldn't have got it, but I really would like to hear the clip.
 
 [04:47:05] Art Bell:  
-Well, that'd be a giveaway. I mean, you can't you can't run one group and then you get a groupie of that group who just names them right off, and there goes my hundred. What kind of deal is that? Well,
+Well, that'd be a giveaway. I mean, you can't you can't run one group and then you get a groupie of that group who just names them right off, and there goes my hundred. What kind of deal is that?
 
 [04:47:15] Caller 37:  
-It's kind of a
-
-[04:47:15] Art Bell:  
-Sure
-
-[04:47:15] Caller 37:  
-Bet.
+Well, it's kind of a sure bet.
 
 [04:47:17] Art Bell:  
-Yeah, for you,
+Yeah, for you.
 
 [04:47:18] Caller 37:  
 Art. I want you to have a very merry New Year.
@@ -4495,7 +4485,13 @@ Oh,
 I got. I actually got through.
 
 [04:47:28] Art Bell:  
-Yeah. Well, let's see. Where are you? Canada. Canada. Well, that's why you got through because we're trying to hold this line open for people elsewhere. But go ahead. Where? Where in Canada?
+Yeah. Well, let's see. Where are you?
+
+[04:47:31] Caller 38:  
+Canada.
+
+[04:47:31] Art Bell:  
+Canada. Well, that's why you got through because we're trying to hold this line open for people elsewhere. But go ahead. Where? Where in Canada?
 
 [04:47:37] Caller 38:  
 Oh, sweet. I'm from Calgary.
@@ -4534,10 +4530,10 @@ I just thought I'd tell you he he did really terribly. He
 He did.
 
 [04:48:00] Caller 38:  
-He he was the worst singer
+He he was the worst singer ever.
 
 [04:48:02] Art Bell:  
-Ever. Why?
+Why?
 
 [04:48:03] Caller 38:  
 Well, he I don't know he was stoned or something.
@@ -4546,10 +4542,10 @@ Well, he I don't know he was stoned or something.
 Oh well, maybe maybe he was just celebrating the new year.
 
 [04:48:09] Caller 38:  
-Maybe he was a little early,
+Maybe he was a little early, I guess.
 
 [04:48:13] Art Bell:  
-I guess. Well, even look, even in Las Vegas right now, some of our television anchors we have observed are weaving around a little bit.
+Well, even look, even in Las Vegas right now, some of our television anchors we have observed are weaving around a little bit.
 
 [04:48:22] Caller 38:  
 Huh.
@@ -4569,7 +4565,7 @@ Right.
 [04:48:31] Art Bell:  
 Yeah. Yeah. So. We know their names. Yeah, we know their. We have their names. I weave too, but I'm on radio, so it doesn't count. I gotta go, hon.
 
-[04:48:41] Unknown Speaker 23:  
+[04:48:41] Caller 38:  
 Right.
 
 [04:48:41] Art Bell:  
