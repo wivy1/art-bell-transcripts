@@ -83,7 +83,7 @@ Yes, indeed, that is exactly what happened. There was a tremendous controversy B
 [00:17:14] Art Bell:  
 All right, Doctor, hold it right there, and we'll come back and have more time to get in this into this in great deal detail. So if you really want to understand what's going on with cold fusion, keep it right where it is. I'm Art Bell, and this is CBC.
 
-[00:17:58] Ross Mitchell:  
+[00:17:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:23] Art Bell:  
@@ -225,7 +225,7 @@ And they use these people as judges.
 [00:37:30] Art Bell:  
 All right, Doctor. Relax for a few moments. We've got quite a bit to do, and we'll get back to this in a big way. You know, if what you're hearing is true, it's about enough to reduce a strong person to tears. Is that what our country is all about these days? I hope not, and I am afraid so. From the high desert, this is CBC.
 
-[00:38:34] Ross Mitchell:  
+[00:38:34] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:38:57] Art Bell:  
@@ -629,7 +629,7 @@ And grants.
 [01:17:19] Art Bell:  
 All right, doctor, hold on. You've got plenty of time. Relax. We'll come back, and when we do, we'll go to the phones. Thank you. So in other words, here is a process, ladies and gentlemen, that will allow virtual free energy. And by the way, as sort of a side benefit, will give us an opportunity to get rid of some of that awful poisonous stuff that otherwise we're going to have to store for hundreds of thousands of years. Do you understand the implications of what you're hearing? This is CBC.
 
-[01:18:26] Ross Mitchell:  
+[01:18:26] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:18:48] Art Bell:  
