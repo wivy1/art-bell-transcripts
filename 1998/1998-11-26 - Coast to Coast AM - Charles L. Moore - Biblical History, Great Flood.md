@@ -166,7 +166,7 @@ But people like me don't have even the funds to get some of this stuff. I only h
 You know what? You're actually in better shape than a lot of people who have a good income.
 
 [00:16:24] Caller 2 (Joe):  
-No, I'm not.
+No, I'm not better.
 
 [00:16:25] Art Bell:  
 Yes, you are because they've got their head in the sand.
@@ -274,13 +274,13 @@ And I haven't exhausted everything on the dial. I want to stay tuned to your pro
 Yes, I know there is no other radio like it. Period. You're lucky because you know what they're selling out, and we've got to wait for the next batch to come that are produced, unfortunately, and they're being grabbed up so quickly now that the word has spread like wildfire about the radio, and they're going.
 
 [00:22:36] Caller 4 (Arnie):  
-I was thankful. I received mine in one week, which is fast from California to Canada. It has to come through customs and a few things, and-
+I was thankful. I received mine in one week, which is fast from California to Canada. It has to come through customs and a few things.
 
 [00:22:45] Art Bell:  
 That's right.
 
 [00:22:45] Caller 4 (Arnie):  
-Very happy with the service. We here in Canada, one reason I called you, had another major Y2K announcement. As you know, maybe a month ago, the Canadian military had announced nationally that all the troops would be on standby in case we needed them on that December 31st. Our national police force, the RCMP, have all been notified too. There's nobody getting any days off from December 31st up till possibly March of year 2000.
+And I'm very happy with the service. We here in Canada, one reason I called you, had another major Y2K announcement. As you know, maybe a month ago, the Canadian military had announced nationally that all the troops would be on standby in case we needed them on that December 31st. Our national police force, the RCMP, have all been notified too. There's nobody getting any days off from December 31st up till possibly March of year 2000.
 
 [00:23:15] Art Bell:  
 Are you ready? Are you ready? Let's say that Y2K brings with it half of what we think it might. The power goes out, water stops because they can't pump. Are you ready?
