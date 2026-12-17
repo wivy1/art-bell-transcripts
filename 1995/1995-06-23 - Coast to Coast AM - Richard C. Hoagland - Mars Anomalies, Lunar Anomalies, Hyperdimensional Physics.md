@@ -313,7 +313,7 @@ Exactly, the predictive quality of a unified theory, which says that if this is 
 [00:19:04] Art Bell:  
 I can accept that. Is there a way? Well, I'll tell you what. We're going to take a break here, but when we come back, I would like to ask you if there is a way in the real world that you can take what you know to be true mathematically and in some way reach out and prove it. Stay right there, Richard C. Hoagland. Richard C. Hoagland is my guest. The subject will be Mars, and then yes, a lot of new information about the moon. You're listening to the CBC Radio Network.
 
-[00:20:04] Ross Mitchell:  
+[00:20:04] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:28] Art Bell:  
@@ -1004,7 +1004,7 @@ And up until McDaniel, you know, assiduously did his work, all we could do was s
 [00:57:46] Art Bell:  
 All right, hold it right there. It's good cliffhanger, actually. So I like cliffhangers. Hold it right there. Richard C. Hoagland is my guest. We are discussing now the Mars mission, still ahead, the big stuff, the new stuff, the pictures, the new ones of the moon. Wait till you hear about that. Stay right where you are.
 
-[00:58:38] Ross Mitchell:  
+[00:58:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:01] Art Bell:  
@@ -1269,7 +1269,7 @@ Oh no, no, the whole telescope was designed with all of those things. That was n
 [01:17:38] Art Bell:  
 All right. Hold hold that thought. When we come back, it's Hubble trouble. And Richard C. Hoagland is my guest. We're talking about Mars, the Moon, and the moment. Hubble. We'll be right back. You're listening to the CBC Radio Network.
 
-[01:18:20] Ross Mitchell:  
+[01:18:20] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:18:41] Art Bell:  
@@ -1632,7 +1632,7 @@ How many people commit suicide with large handguns in roadside rest?
 [01:37:13] Art Bell:  
 All right, gotta go. Hold on.
 
-[01:37:29] Ross Mitchell:  
+[01:37:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:37:51] Art Bell:  
@@ -2121,7 +2121,7 @@ Okay.
 [01:54:48] Art Bell:  
 All right, Richard C. Hoagland. Richard C. Hoagland indeed is here. And we're going to move on now, as you can quickly tell, to the moon. Coming up next on CBC.
 
-[01:55:26] Ross Mitchell:  
+[01:55:26] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild-card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:55:49] Art Bell:  
