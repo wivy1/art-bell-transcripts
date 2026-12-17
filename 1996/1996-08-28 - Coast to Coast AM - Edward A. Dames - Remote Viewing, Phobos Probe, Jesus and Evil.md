@@ -4,7 +4,7 @@
 **Guest:** Edward A. Dames  
 **Topics:** Remote Viewing, Phobos Probe, Jesus and Evil  
 
-[00:00:01] Ross Mitchell:  
+[00:00:01] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:00:11] Art Bell:  
@@ -373,7 +373,7 @@ Those things are primal. Yes, those are our trainees are taught to do that in da
 [00:36:40] Art Bell:  
 All right, Major, hold tight, relax. We'll be right back to you. Major Ed Dames is my guest. This is CBC.
 
-[00:38:33] Ross Mitchell:  
+[00:38:33] Ross Mitchell (recording):  
 CBC Radio Network.
 
 [00:38:39] Art Bell:  
@@ -1543,7 +1543,7 @@ That high tech technology is right around the corner. The massive disruptions ar
 [02:12:40] Art Bell:  
 Okay.
 
-[02:12:45] Ross Mitchell:  
+[02:12:45] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [02:12:53] Art Bell:  
