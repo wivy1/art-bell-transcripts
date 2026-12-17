@@ -379,7 +379,7 @@ Thank you.
 [00:41:52] Art Bell:  
 Take care. That was all right. Now there's probably I don't know ten or twelve different things that you can write down that he just said, and we'll hold him to them. But in the past, Sean's been pretty good. Listen, we're going to take a break, and when we come back on the other side, prepare yourself for one of the greatest minds in the world, that of Dr. Michio Kaku. In the middle of the night, you're listening to Coast to Coast AM.
 
-[00:43:51] Ross Mitchell:  
+[00:43:51] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:26] Art Bell:  
@@ -559,7 +559,7 @@ And it'll hit a big freeze. That's another result of the WMAP satellite. We're h
 [01:03:33] Art Bell:  
 A big freeze. That's a good place. But hold up, hold it right there, professor. We're at the bottom of the hour. The big freeze. That's a really worrisome thing to talk about, big freeze, but we will. My guest is Dr. Michio Kaku, and this is Coast to Coast AM.
 
-[01:04:29] Ross Mitchell:  
+[01:04:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:45] Art Bell:  
@@ -865,7 +865,7 @@ And so, and now we have these satellites. We have these satellites in orbit, and
 [01:24:35] Art Bell:  
 Well, science is working so quickly that there's always something new for you to talk to us about when you get on the program. I mean, just literally, always something new to worry about. New discovery. Have new to worry about. That's right. All right, doctor, hold on. Professor Michio Kaku is our guest. Lots and lots to talk about as the night wears on and moving through it, we are Coast to Coast AM.
 
-[01:24:58] Ross Mitchell:  
+[01:24:58] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:53] Art Bell:  
@@ -1147,7 +1147,7 @@ That is multi-g forces, and it's quite uncomfortable to sit in the chair of an a
 [01:46:04] Art Bell:  
 But oh, that ride! And then we could even talk about coming back down. I wonder if that'd be different. All right, professor, hold on. We're at the bottom of the hour. My guest is Professor Michio Kaku, one of the best minds in theoretical physics in the world, really. Anyway, moving through the night time, isn't this fascinating stuff? Isn't it? This is Coast to Coast AM. Stay right there.
 
-[01:46:33] Ross Mitchell:  
+[01:46:33] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:33] Art Bell:  
@@ -1531,7 +1531,7 @@ Not very good.
 [02:08:05] Art Bell:  
 Professor, hold on. Coming up on the top of the hour, we'll take a brief break and be right back with Professor Michio Kaku from the High Desert, moving through the night like a freight train. This is Coast to Coast AM and I'm Art Bell.
 
-[02:09:43] Ross Mitchell:  
+[02:09:43] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:10:20] Art Bell:  
@@ -1819,10 +1819,10 @@ So this is a natural phenomenon. Nature has created the ability for stem cells t
 [02:29:24] Art Bell:  
 It's true. Stand by, professor. It's true. My cat will eat a little tail. It wiggles away. My cat has a little lunch, and everybody's happy. But yeah, it wiggles away, and it grows a new tail. Maybe we'll be able to do that one day. I'm Art Bell.
 
-[02:29:46] Ross Mitchell:  
+[02:29:46] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
-[02:31:27] Ross Mitchell:  
+[02:31:27] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:32:03] Art Bell:  
