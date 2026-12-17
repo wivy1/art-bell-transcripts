@@ -5,7 +5,7 @@
 **Topics:** Solar Flares, Mir Space Station  
 
 [00:00:02] Art Bell:  
-Eight hundred four four seven seven nine one one. All right, overlooking Manhattan, here is Richard C. Hoagland. Hi, Richard.
+800-447-7911. All right, overlooking Manhattan, here is Richard C. Hoagland. Hi, Richard.
 
 [00:00:10] Richard C. Hoagland:  
 Good morning, Art.
