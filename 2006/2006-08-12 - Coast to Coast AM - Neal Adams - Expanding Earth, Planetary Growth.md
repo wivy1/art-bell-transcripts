@@ -140,7 +140,7 @@ Okay, thanks.
 You're very welcome. That was an easy one. Yes, I find it important to still have that, as she put it, ambiance around me as I do the program. I'm not sure why, but that's the very first thing I did. We ordered mini blinds for the entire condo, then put in some very dark. Matter you know what? I took a photograph, or I actually I had Airyn take a photograph of me sitting in my work position here, just prior to the beginning of the program, I had forgotten to do that, so I did that, and I will rush in during the top of this next hour, process the photograph if I'm able to that quickly, and send it up to the net so you can actually see where I am. You can see at least a portion of the small room from which I broadcast. On the first-time caller line, you are on the air. Hello.
 
 [00:28:12] Caller 4 (Ryan):  
-Hello, this is Ryan from Dayton.
+Hello. All right, this is Ryan from Dayton.
 
 [00:28:14] Art Bell:  
 From where?
