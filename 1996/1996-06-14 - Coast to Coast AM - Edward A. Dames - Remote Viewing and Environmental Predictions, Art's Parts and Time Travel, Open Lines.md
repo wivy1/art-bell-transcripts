@@ -681,11 +681,8 @@ Key phrase is survival. We we need to be able to plan for survival. Food growing
 [01:18:22] Art Bell:  
 So rather than worrying about storing food up and having a big cache of food, as people would be tempted to do, you're more inclined to advise people to devise devise safe and new ways to grow that food because you're going to have to last a long time.
 
-[01:18:37] Unknown Speaker 2:  
-Yes,
-
-[01:18:38] Edward A. Dames:  
-As communities and as governments, responsible governments. Yes, that's what I'm suggesting. But that that's based upon a technology that taxpayers paid for, which is still very, very unknown, and in some circles construed construed to be the occult. So this is a this is a hard sell on my part. It's much easier for us to find Unabombers and things like that and convince people that it's real than it is to try to sell doom and gloom.
+[01:18:37] Edward A. Dames:  
+Yes, as communities and as governments, responsible governments. Yes, that's what I'm suggesting. But that that's based upon a technology that taxpayers paid for, which is still very, very unknown, and in some circles construed construed to be the occult. So this is a this is a hard sell on my part. It's much easier for us to find Unabombers and things like that and convince people that it's real than it is to try to sell doom and gloom.
 
 [01:19:08] Art Bell:  
 Well, I would think the people that know your track record, the people that you worked with, listening to this, their eyes must be getting wide and their heart beat must be quickening.
@@ -944,7 +941,7 @@ There is a broken chain of custody in tracking one's personality essence, if you
 [01:41:03] Art Bell:  
 It is. Major, hold on, we're at the bottom of the hour. Stay right there. PSI TECH, Major Ed Dames.
 
-[01:41:18] Unknown Speaker 3:  
+[01:41:18] Unknown Speaker 2:  
 Yo, hey yo.
 
 [01:41:58] Art Bell:  
@@ -1547,13 +1544,13 @@ Bill Clinton can beat Bill Clinton.
 [02:18:02] Caller 3 (Charlie):  
 Let me ask you a question. If you don't think Bob Dole can beat Bill Clinton, then why the heck do you want to damage this president, knowing that you got to live with him for another four years? This
 
-[02:18:11] Unknown Speaker 4:  
+[02:18:11] Unknown Speaker 3:  
 President,
 
 [02:18:13] Art Bell:  
 Look, I could not possibly do so well as what Mr. Clinton is doing himself right now. This is, this is, self-inflicted.
 
-[02:18:22] Unknown Speaker 5:  
+[02:18:22] Unknown Speaker 4:  
 Yeah.
 
 [02:18:23] Caller 3 (Charlie):  
@@ -2063,7 +2060,7 @@ Michael Reagan. Maybe maybe there's some cosmic justice.
 [02:38:42] Caller 12:  
 Well, you know, it's kind of a character for that station. I'm not going to mention which one, but I was really surprised because some guy was talking to I think George Putnam and mentioned you know he said that so and so he didn't use a polite term. He said on that other station.
 
-[02:38:59] Unknown Speaker 6:  
+[02:38:59] Unknown Speaker 5:  
 Yeah. it
 
 [02:39:00] Caller 12:  
