@@ -533,7 +533,7 @@ Yeah, but isn't that kind of what they're best at? Is reinventing the wheel? The
 Very, very good, sir.
 
 [00:30:56] Caller 8 (Jim):  
-Thank you. All right, glad you're back.
+Thank you. Art, glad you're back.
 
 [00:31:00] Art Bell:  
 Take care. Take care. That's what they're best at: reinventing the wheel, taking the design for the wheel, improving it, and then marketing the hell out of it. And usually, we end up buying it. Wildcard line, you're on the air. Good morning.
