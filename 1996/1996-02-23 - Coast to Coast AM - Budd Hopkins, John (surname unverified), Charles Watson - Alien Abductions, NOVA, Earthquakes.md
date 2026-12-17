@@ -326,10 +326,10 @@ Wait a minute, they say it's fungus here.
 They said it's fungus without ever having looked at anything. In other words, it is fungus. in the same way that an abduction recollection is a false memory. For the reason that UFOs don't exist, therefore they can't land, and therefore they can't do anything to the ground, and therefore any memory of such a landing or an experience is has to be false because they, in their infinite wisdom and in their wisdom and their intense belief system know that such things can't happen. They declined to look at any of the evidence I had to look at the photographs, to have the photographs studied, or to have anybody come and look at any of the wounds on any of the abductees or learn anything about it. They simply proclaimed them no evidence. Well, they proclaimed them to be nothing more than the everyday bumps and bruises one might expect to get.
 
 [00:51:26] Unknown Speaker 2:  
-Yeah, I
+Yeah.
 
 [00:51:28] Budd Hopkins:  
-Had a a woman who was a a writer for rather cheap little magazine, but a debunker looked at one of these slides that I had, and it had it has fifty five, I believe, perfect circles arranged in a grid-like pattern with a large curving, perfectly symmetrical curve around each side enclosing it. It's about two and a half inches across. It ended up on the tip of the buttock, really, high up, of a woman who had an abduction experience in Costa Rica. And this woman proclaimed it an everyday, normal kind of bruise. Which, as I always said, made me wonder what this woman has on her panty while all this is said. But she looked at the picture. picture. But the point is, they did. They declined to look at anything, to bring anybody around to study the scars, to look at any of the medical records. They simply proclaimed. that there is no evidence. Now, what Dr. Pritchard was talking about, and which I explained to them at the beginning, as I said, we have every single solitary type of evidence one could possibly want to support the reality of these abduction experiences except one type of evidence, and I said, we do not have an object that could be taken into a laboratory, and this is what Dr. Pritchard was talking about, we do not have an object that all of science would look at and say, this could not have originated on Earth. In other words, we do not have a piece of the UFO. think the government's got them, but we don't. We don't have an object that can be absolutely tested to as non-earthly in its origin. But we have every other single solitary kind of evidence.
+I had a woman who was a writer for a rather cheap little magazine, but a debunker looked at one of these slides that I had, and it had it has 55, I believe, perfect circles arranged in a grid-like pattern with a large curving, perfectly symmetrical curve around each side enclosing it. It's about two and a half inches across. It ended up on the tip of the buttock, really, high up, of a woman who had an abduction experience in Costa Rica. And this woman proclaimed it an everyday, normal kind of bruise. Which, as I always said, made me wonder what this woman has on her panty while all this is said. But she looked at the picture. But the point is, they did. They declined to look at anything, to bring anybody around to study the scars, to look at any of the medical records. They simply proclaimed that there is no evidence. Now, what Dr. Pritchard was talking about, and which I explained to them at the beginning, as I said, we have every single solitary type of evidence one could possibly want to support the reality of these abduction experiences except one type of evidence, and I said, we do not have an object that could be taken into a laboratory, and this is what Dr. Pritchard was talking about, we do not have an object that all of science would look at and say, this could not have originated on Earth. In other words, we do not have a piece of the UFO. think the government's got them, but we don't. We don't have an object that can be absolutely tested to as non-earthly in its origin. But we have every other single solitary kind of evidence.
 
 [00:53:17] Art Bell:  
 Well, let's discuss with someone lesser evidence that they mentioned here. They say that you claim that you have x-rays showing an implant. Now, surely they came to you and said, let us have the x-rays.
@@ -389,25 +389,22 @@ Isn't it?
 And Raytheon and Merck.
 
 [00:59:02] Art Bell:  
-I hope for our listeners that when you watch this program, that you may want to write in something. some kind of protest to that's WGBS. uh um that's wgbh in boston uh we can uh give you an address here uh john do you have the nova address handy
+I hope for our listeners that when you watch this program, that you may want to write in something. Some kind of protest to- that's WGBS. Uh, um, that's WGBH in Boston. Uh, we can, uh, give you an address here. Uh, John, do you have the NOVA address handy?
 
 [00:59:22] John:  
-Yes right here in the letterhead
+Yes, right here in the letterhead.
 
 [00:59:24] John:  
-Uh-huh uh it's wgbh science unit 125 western avenue that's in boston
+Uh-huh, uh, it's WGBH Science Unit, 125 Western Avenue. That's in Boston, Massachusetts. And the zip code is 02134.
 
-[00:59:40] Art Bell:  
-One more
-
-[00:59:45] Art Bell:  
-Half hour.
+[00:59:50] Art Bell:  
+All right, if you hold on, we'll do one more half hour.
 
 [00:59:53] Art Bell:  
-Budd Hopkins is my guest with John, both in New York, responding to a program that's going to run, a NOVA program, this next week. You're listening to the CBC Radio Network. I'm informed one's just joining us this morning. It is KLBI in Laramie, Wyoming. And we got late word of this after we were actually on the air. Manager Russ James, thank you, and PD there, Jake Sherlock, thank you. It is twelve ten a.m. in Laramie as we continue to blanket city after city across America. Now back to Budd Hopkins and John, both in New York, and Budd, I've got a fax here. It says I've always thought of Carl Sagan as being a brilliant man of limited scope. He's always denied the possibility of UFO contact, even though he admits the possibility of life on other planets is very high and i've often thought Sagan himself might be an alien seriously could this nova program be disinformation created because of the very real alien autopsy films which has the whole world above
+Budd Hopkins is my guest with John, both in New York, responding to a program that's going to run, a NOVA program, this next week. You're listening to the CBC Radio Network. I'm informed one's just joining us this morning. It is KLBI in Laramie, Wyoming. And we got late word of this after we were actually on the air. Manager Russ Jenks, thank you, and PD there, Jake Sherlock, thank you. It is twelve ten a.m. in Laramie as we continue to blanket city after city across America. Now back to Budd Hopkins and John, both in New York, and Budd, I've got a fax here. It says, “I've always thought of Carl Sagan as being a brilliant man of limited scope. He's always denied the possibility of UFO contact, even though he admits the possibility of life on other planets is very high, and I've often thought Sagan himself might be an alien. Seriously, could this NOVA program be disinformation created because of the very real alien autopsy film, which has the whole world abuzz?”
 
 [01:00:58] Budd Hopkins:  
-Well of course i suppose anything's possible i'd rather not speculate on that because i have my doubts about the validity of the alien autopsy film itself but this is a very important important thing I want to bring up here. I understand that what you were reading was a statement that came in on the fax from NOVA, is that correct?
+Well, of course, I suppose anything's possible. I'd rather not speculate on that because I have my doubts about the validity of the alien autopsy film itself. But this is a very important important thing I want to bring up here. I understand that what you were reading was a statement that came in on the fax from NOVA, is that correct?
 
 [01:01:18] Art Bell:  
 Well, it's from NOVA and it came from the internet. It didn't come directly from Nova, but from a listener.
@@ -538,8 +535,8 @@ And to John, I'm really intrigued. I've never experienced anything like what you
 [01:12:26] John:  
 Yes, sure. It's. I would imagine it's the same kind of a thing for a rape victim to come forward, or you know something similar. Is that the only thing I could compare it to? And as far as dealing with friends and family coming forward publicly, kind of put an end to my choice to as to who I talk, I talked to or told about it, or who I didn't. I'm kind of out there now. I have nothing to hide. I use my real name. I don't hide behind dots or anything.
 
-[01:12:56] Unknown Speaker 2:  
-You you appeared without a screen or anything on Nova, John.
+[01:12:56] Art Bell:  
+You appeared without a screen or anything on NOVA, John?
 
 [01:13:00] John:  
 No, sir. I mean, although I was born and raised in the city, my parents are both country folks, and one thing that they taught me from the day I was born was about the importance of honesty and telling the truth, and that's all I'm trying to do.
@@ -590,22 +587,22 @@ About three months after the initial taping, which would make it May or June of 
 Everybody who watches the program should bear in mind what they have heard this morning from the both of you as they watch that program.
 
 [01:17:03] Unknown Speaker 5:  
-I I would help.
+I would hope so.
 
 [01:17:05] Art Bell:  
-So it's either science or it's not science. It's either science or it's opinion. And I always thought Nova was in the science. the science business. Where did I? I guess until now. All right.
+It's either science or it's not science. It's either science or it's opinion. And I always thought Nova was in the science business. Where did I? I guess until now. All right.
 
 [01:17:19] John:  
 Before we go off the air, I really want to thank you on the air for giving us an opportunity to tell our side. It's a heck of a lot more than NOVA did.
 
 [01:17:29] Art Bell:  
-Well, I want to give you two the opportunity to once again give out the address where people can write in protest of what's about to happen. Okay, that's WGBH Science Unit
+Well, I want to give you two the opportunity to once again give out the address where people can write in protest of what's about to happen.
 
 [01:17:39] John:  
-One Two Five Western Avenue. That's Boston, Massachusetts, and the zip code is zero two one three four.
+Okay, that's WGBH Science Unit, 125 Western Avenue. That's Boston, Massachusetts, and the zip code is 02134.
 
 [01:17:45] Art Bell:  
-And I guess all you both would ask is that the the people have heard this program, and and then will view the Nova program, render an honest opinion to them, one way or the other. Well, I want to thank you both for being on.
+And I guess all you both would ask is that the people who have heard this program, and then will view the NOVA program, render an honest opinion to them, one way or the other. Well, I want to thank you both for being on.
 
 And Budd, you've got a book coming out called Witnessed. When is that going to be out?
 
@@ -621,14 +618,14 @@ And as Nova said, it will give rise to more false memories. Trying to do a littl
 [01:19:22] Art Bell:  
 All right, look. You both have had a chance to see the show we haven’t yet seen. In a word, how would you describe that show?
 
-[01:19:32] Unknown Speaker 6:  
-How do you give your word? My word! How about Sam? All
+[01:19:32] Budd Hopkins:  
+How do you give your word?
 
-[01:19:36] Unknown Speaker 2:  
-Right,
+[01:19:34] John:  
+My word! How about sham?
 
 [01:19:37] Art Bell:  
-Budd.
+All right, Budd.
 
 [01:19:37] Budd Hopkins:  
 I would just say totally dishonest.
@@ -636,16 +633,16 @@ I would just say totally dishonest.
 [01:19:39] Art Bell:  
 Good enough. I want to thank you both for both being honest and being here at what must be nearly four o'clock in the morning, just about four o'clock in the morning in New York.
 
-[01:19:48] Unknown Speaker 7:  
+[01:19:48] Unknown Speaker 6:  
 It is.
 
 [01:19:49] John:  
 Thank you, Art.
 
 [01:19:50] Art Bell:  
-Thank you, we appreciate your time. From the High Desert. Good night to you, Budd Hopkins and John. And there it is. We preview what's...  As I'm informed, ones just joining us this morning.
+Thank you, we appreciate your time. From the High Desert. Good night to you, Budd Hopkins and John. And there it is. We preview what's coming up on NOVA, question mark, next week. I'm Art Bell. There's more. It's Friday night, Saturday morning. Stay right where you are.
 
-It is KLDI in Laramie.  “I'm so glad to have Mr. Watson on.” This is from Phoenix, Arizona. “I've been receiving the Seismo-Watch for two years now, and I've got to tell you, it's the most well done, concise, easy to read, and reference quake activity of any publication I've ever seen. The Seismo-Watch is an excellent publication, very reasonably priced for the amount of accurate information on the subject. I'm very proud to receive it and share it with others. Many people become less apathetic about the subject of earthquakes after reviewing a couple of these newsletters, in which they can see the activity increasing. The publication is a most sobering awakening for many of the unlearned on the subject of seismic activity. If it weren't for this great newsletter, we would never know about most of the earthquakes because the media seems to be burying these events further and further. When they do report them, unless there is massive death and casualty of property loss, they gloss over them as though they don't matter. Thank you, Charles, for Seismo-Watch. And you, Art, for having this kind of guest on your program.” A consulting geologist, Charles Watson. Charles, that was a lot of wait. Too are you there?
+As I'm informed, one's just joining us this morning. It is KLDI in Laramie.  “I'm so glad to have Mr. Watson on.” This is from Phoenix, Arizona. “I've been receiving the Seismo-Watch for two years now, and I've got to tell you, it's the most well done, concise, easy to read, and reference quake activity of any publication I've ever seen. The Seismo-Watch is an excellent publication, very reasonably priced for the amount of accurate information on the subject. I'm very proud to receive it and share it with others. Many people become less apathetic about the subject of earthquakes after reviewing a couple of these newsletters, in which they can see the activity increasing. The publication is a most sobering awakening for many of the unlearned on the subject of seismic activity. If it weren't for this great newsletter, we would never know about most of the earthquakes because the media seems to be burying these events further and further. When they do report them, unless there is massive death and casualty of property loss, they gloss over them as though they don't matter. Thank you, Charles, for Seismo-Watch. And you, Art, for having this kind of guest on your program.” A consulting geologist, Charles Watson. Charles, that was a lot of wait. Too are you there?
 
 [01:21:39] Charles Watson:  
 Yeah, I'm still here.
@@ -826,7 +823,7 @@ No. Oh, seriously, not. No. There, there have been more earthquakes in 1995, mag
 All right. Look, I'm holding you over, but I want you to give out the number-the number where people could order seismo fax alert bulletins or your newsletter. Right? Plug it. Do it.
 
 [01:33:54] Charles Watson:  
-Yeah. Well, the the the number is one eight hundred eight five two two nine six zero. That's just a small message phone. So I know it's going to be inundated any moment.
+Yeah. Well, the number is 1-800-852-2960. That's just a small message phone. So I know it's going to be inundated any moment.
 
 [01:34:08] Art Bell:  
 Yes, it is.
@@ -838,7 +835,7 @@ You can also write.
 No, no. Give me the number again.
 
 [01:34:12] Charles Watson:  
-Okay, it's one eight hundred eight five two two nine six zero.
+Okay, it's 1-800-852-2960.
 
 [01:34:16] Art Bell:  
 All right, and and on what would you what what do you want from people there?
@@ -1214,7 +1211,7 @@ And is it dash between? Slow that down a little.
 [02:02:21] Charles Watson:  
 Dot com c o m, and on there will be one. It's got some examples of our newsletter. It's got some seismowatch with Seismo-Fax Alert. It tells a little bit about what seismowatch is all about. It's kind of it's very in the beginning stage under construction
 
-[02:02:38] Unknown Speaker 8:  
+[02:02:38] Unknown Speaker 7:  
 As between.
 
 [02:02:39] Art Bell:  
@@ -1242,10 +1239,10 @@ Volume four, number three. All right. And they can also get a free example of Se
 Yeah, and in that, what there is, there's an order form to get that. If you want, if you want to get a complete subscription, there's also the listing of 1995 earthquakes. I squished them down pretty small in order to get all in one page. But it's but there's a complete listing. They're separated by month and as a total, you know, by month, and for the you know April, August, right, and October were the the big months. Right.
 
 [02:03:51] Art Bell:  
-What's it? What's the? What's the
+What's it? What's the? What's the number?
 
 [02:03:54] Charles Watson:  
-Number? The telephone number is one eight hundred eight five two two nine six zero. And I got to tell you, it's awfully busy right now. So if if all the people are calling and they're getting a busy signal, you might want to wait until an off time like tomorrow or something, and and give it a go.
+The telephone number is 1-800-852-2960. And I got to tell you, it's awfully busy right now. So if all the people are calling and they're getting a busy signal, you might want to wait until an off time like tomorrow or something, and give it a go.
 
 [02:04:12] Art Bell:  
 Yeah, wait till you see what you're getting into.
@@ -1308,7 +1305,7 @@ Oh yeah, but you know if you're in the mechanical area, like in in downtown Los 
 [02:08:15] Art Bell:  
 One of my deepest, darkest fears is something we'll talk a little bit about when we come back. I always have this horrible, horrible fear of the earth opening up and swallowing me up. I mean, that's in the movies, but of course, nothing like that in real life can happen. Hey, Bob. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
-[02:08:35] Unknown Speaker 9:  
+[02:08:35] Unknown Speaker 8:  
 WTAZ, Morton-Peoria.
 
 [02:09:00] Art Bell:  
@@ -1530,7 +1527,7 @@ I, I wanted to get the phone number. Also, I had a question about if there's a t
 All right. Let's, let's Let's let's hit them in order. The phone number.
 
 [02:19:32] Charles Watson:  
-Oh, you want the phone number? The phone number is one eight hundred eight five two two nine six zero, and it's just a single line message phone.
+Oh, you want the phone number? The phone number is 1-800-852-2960, and it's just a single line message phone.
 
 [02:19:43] Art Bell:  
 All right. Give it again. One eight hundred. One eight hundred. Eight five two. Eight Five two. Two
@@ -1631,10 +1628,10 @@ Oh, then I'll talk to him the following day, and it's yeah, the birds are singin
 [02:24:46] Art Bell:  
 Yeah. Well, I I'm like that myself, and I'm sure you are. I mean, you have days when the world's crashing in on you, and then you have days when things are clicking and the birds are singing, as you say, and all the rest of it. Even though you've gone through this, the mind softens, the memory. I guess. All right, Charles, hold on. We'll be right back to you for the final half hour. My guest, a consulting geologist named Charles Watson from Reno. I'm Art Bell, and this, as usual, is the unexpected. We'll be right back.
 
-[02:25:23] Unknown Speaker 8:  
+[02:25:23] Unknown Speaker 7:  
 I can't be.
 
-[02:25:31] Unknown Speaker 9:  
+[02:25:31] Unknown Speaker 8:  
 It's like having the Internet on the radio. Peoria's Talk Radio, News Talk 102.3 WTAZ.
 
 [02:31:20] Ross Mitchell:  
