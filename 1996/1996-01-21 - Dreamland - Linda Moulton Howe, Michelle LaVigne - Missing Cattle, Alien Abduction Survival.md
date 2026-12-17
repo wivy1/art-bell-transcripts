@@ -948,7 +948,7 @@ Far as the gender makeup goes, yes, I've taught classes with mixed genders in th
 [01:04:33] Art Bell:  
 Okay.
 
-[01:04:34] Unknown Speaker 3:  
+[01:04:34] Michelle LaVigne:  
 I've
 
 [01:04:35] Michelle LaVigne:  
@@ -1296,7 +1296,7 @@ Huh. Is impregnation always? Do you think an antiseptic sort of medical procedur
 [01:25:44] Michelle LaVigne:  
 Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
-[01:26:03] Unknown Speaker 4:  
+[01:26:03] Unknown Speaker 3:  
 Naked
 
 [01:26:04] Art Bell:  
