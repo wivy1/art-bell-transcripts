@@ -746,7 +746,7 @@ What do you say to people who say she's just making all this up?
 I don't say anything to them. You know, I'm not trying to, you know, I'm not trying to convince them of anything. I'm just telling them how I have to live here with these creatures, and it's been like this ever since we moved here.
 
 [01:08:36] Art Bell:  
-I really appreciate your candor on Skype. I think it's Scott. Hello, Scott.
+I really appreciate your candor. On Skype, I think it's Scott. Hello, Scott.
 
 [01:08:41] Caller 1 (Scott):  
 Hi, Art. How? Hi, Elaine. How are you?
