@@ -433,7 +433,7 @@ Well, I don't know how much we're going to see in the middle of Isidis Planitia 
 [00:20:45] Art Bell:  
 You'd think he'd work on bombs and stuff, you know, with a name like Nukem. All right, hold on, Richard. We'll be right back. So we all going to Mars. We all, the Europeans and the United States, and it's all going to happen right around Christmas. Wouldn't that be a great date for some great discovery? Christmas, or would it be such a great date? From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
-[00:21:44] Ross Mitchell:  
+[00:21:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. Talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:59] Art Bell:  
@@ -1396,7 +1396,7 @@ In this three-dimensional world, and like you said, they're not in the time that
 [01:24:51] Art Bell:  
 That's right. And hold tell you what, hold on, we're at the top of the hour, and that's a great place to hang everybody up. That is to say, what the future might hold for all of us. From the high desert, this is Coast to Coast AM in the nighttime with James Van Praagh. I'm Art Bell.
 
-[01:26:14] Ross Mitchell:  
+[01:26:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:25] Art Bell:  
@@ -1696,8 +1696,8 @@ Oh, good, good question. Okay,
 [01:46:17] Art Bell:  
 I'll hold it, hold it, hold it, hold it. Also, a good place to break. That's a very good question, isn't it? We'll pick it up after the bottom part of the hour break. I'm Art Bell. This is Coast-
 
-[01:46:37] Ross Mitchell:  
-More about tonight's guest. Log on to `coasttocoastam.com`. Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:46:37] Ross Mitchell (recording):  
+To find out more about tonight's guest, log on to `coasttocoastam.com`. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:42] Art Bell:  
 Only things that you would talk about in the middle of the night. Well, actually, that's not true. You could talk about them during the day. It just wouldn't have quite the same impact, would it? Because you don't have time to think of things like this during the day. Our immortal souls, where we're going, whether we're going anywhere at all. James Van Praagh, a world celebrated and known psychic, is my guest, and he will be right back. Well, all right. Once again, James Van Praagh. And James, all right. So you believe firmly in reincarnation, and the question was, after somebody has reincarnated, can you still communicate with the soul of that person that has reincarnated? And if so, what does that say about the nature of souls and death and all the rest of it?
@@ -2032,7 +2032,7 @@ And walked right up this man and jumped on him. And I explained, I told him that
 [02:08:02] Art Bell:  
 All right, we're at the top of the hour. Hold it right there. James Van Praagh is my guest, and I'm going to open the phone lines coming up in the next hour. And if you have a question for James, remember we're not doing personal readings. Aside from that, that's what you want to ask about all of this. Here we are.
 
-[02:09:54] Ross Mitchell:  
+[02:09:54] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:10:40] Art Bell:  
