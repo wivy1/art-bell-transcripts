@@ -1749,31 +1749,31 @@ Well, I already knew. Thank you, John, in Portland, that it was kind of a gray a
 [02:46:40] Art Bell:  
 Wildcard line, you're on the air. Hello.
 
-[02:46:43] Caller 25 (Charlie):  
+[02:46:43] Caller 25 (Charlie Liberal):  
 Yeah, Charlie, liberal in California.
 
 [02:46:45] Art Bell:  
 Yo ho.
 
-[02:46:45] Caller 25 (Charlie):  
+[02:46:45] Caller 25 (Charlie Liberal):  
 As far as the Unabomber, first of all, if we catch him, you know, he's got to probably get the death penalty. That goes without saying. He probably should. But I can understand his point from certain viewpoint. I believe that if you look at some of these multinational corporations and conservatives who want to bend over backwards to kiss their heinie, let them do anything they want to do, and have absolutely no controls over them whatsoever.
 
 [02:47:11] Art Bell:  
 I mean, it's like he almost complained about the military-industrial complex, huh, Charlie?
 
-[02:47:15] Caller 25 (Charlie):  
+[02:47:15] Caller 25 (Charlie Liberal):  
 Well, that's a that was a problem too. That problem, by the way, was brought up by a Republican named Eisenhower.
 
 [02:47:22] Art Bell:  
 He said, "Beware of."
 
-[02:47:24] Caller 25 (Charlie):  
+[02:47:24] Caller 25 (Charlie Liberal):  
 So I have I have no problem with that, but again, it shows you where conservatism is going. They basically want no controls on business whatsoever, as far as pollution, as far as I think if you look at-
 
 [02:47:34] Art Bell:  
 Well, do you think the Unabomber, since you mentioned it, do you think the Unabomber is a conservative, Charlie, or a liberal?
 
-[02:47:40] Caller 25 (Charlie):  
+[02:47:40] Caller 25 (Charlie Liberal):  
 No, I think he's a very far right. I think he's a very far left liberal. Interesting thing.
 
 [02:47:45] Art Bell:  
@@ -1782,7 +1782,7 @@ Oh wait, wait a minute! Hold it! Hold it! You said you think he is a very far le
 [02:47:50] Art Bell:  
 Huh. I just wanted to be sure I heard that correctly.
 
-[02:47:52] Caller 25 (Charlie):  
+[02:47:52] Caller 25 (Charlie Liberal):  
 Actually, if you look, if you look at it's very interesting. You know, you look at the very extreme liberals; they're all very intelligent. Whereas the extreme right wingers, you know, you got guys like McVeigh, whose IQ is probably below sea level, says I think it says a lot about political philosophies.
 
 Let me say lastly on this base closing thing, if it was up to you know, if it were up to me, I'd close every base in the United States almost except for maybe one or two or something like that.
@@ -1790,13 +1790,13 @@ Let me say lastly on this base closing thing, if it was up to you know, if it we
 [02:48:16] Art Bell:  
 Sure, you would.
 
-[02:48:17] Caller 25 (Charlie):  
+[02:48:17] Caller 25 (Charlie Liberal):  
 Yes, I think other than other than farm subsidies, it may be corporate welfare. I think military-industrial complex, now that you mentioned it, is one of the biggest welfare programs.
 
 [02:48:30] Art Bell:  
 So tell me, Charlie, now the president is in a bit of a pickle here, and what do you think he ought to do? Should he go and close it, and just the consequences in California be damned?
 
-[02:48:42] Caller 25 (Charlie):  
+[02:48:42] Caller 25 (Charlie Liberal):  
 Well, the politically correct thing to do would be to keep it open, and, but the, the morally correct thing to do would be simply to, to - you know something? You could close all these military bases and use that money, because if you're going to use -
 
 I'll tell you what. If I were to call your show and say, "You know what? We need some make-work programs like like Franklin Roosevelt had just putting people to work and just paying them money," if I called and said that, you'd be the first person to disagree with me and yet a lot of these unnecessary bases that's exactly what that is, exactly what it is. And so if you're going to do that, why not just take the money and say-
@@ -1804,7 +1804,7 @@ I'll tell you what. If I were to call your show and say, "You know what? We need
 [02:49:17] Art Bell:  
 All right, so then - all right, all right, you've drawn it out. Well then, will the president do the political thing or the morally correct thing, Charles, in your opinion?
 
-[02:49:25] Caller 25 (Charlie):  
+[02:49:25] Caller 25 (Charlie Liberal):  
 I think, well, he didn't get where he was today being - there's a lot of - being morally correct. There's a lot of morally correct guys that are sitting on their butt unemployed right now.
 
 [02:49:35] Art Bell:  
