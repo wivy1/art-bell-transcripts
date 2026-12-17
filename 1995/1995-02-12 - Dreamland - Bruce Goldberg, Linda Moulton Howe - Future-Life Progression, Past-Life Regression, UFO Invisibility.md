@@ -564,7 +564,7 @@ Dreamland.
 [00:55:09] Art Bell:  
 All right, we're about to open the phone lines, so listen carefully.
 
-[00:55:17] Ross Mitchell:  
+[00:55:17] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:55:50] Art Bell:  
@@ -1164,7 +1164,7 @@ What I what I have been more more acquainted with with some of my more recent pa
 [01:32:49] Art Bell:  
 All right, we got to hold it right there. Hold it right there. Doctor Bruce Goldberg is my guest. This is CBC.
 
-[01:33:14] Ross Mitchell:  
+[01:33:14] Ross Mitchell (recording):  
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
 
 [01:33:22] Art Bell:  
