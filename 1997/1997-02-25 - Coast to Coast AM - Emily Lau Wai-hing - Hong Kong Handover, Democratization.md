@@ -23,7 +23,7 @@ Since September of 1991, and that's the year that that was the first time that w
 Oh yes, indeed. Well, I visited your beautiful city, and I came away, Emily, with many impressions of a very very vibrant, alive, a capitalist jewel of a city where the people were very very happy, and but a little bit worried. And then I travelled into Canton, China, up to Canton, and there I found that people were not so happy. People were seemed to be afraid. They were surprised to see Americans. They would come running out of their stores just to see Americans. So I had many very strange impressions of Communist China, and one of them was it scared me. I had never seen so many factories, so much business going on, so many trucks going back and forth. And now in July, Hong Kong is going to revert to China, and I guess there's some trouble on the horizon. China apparently has voted down some laws that were supposed to stay in place, human rights-type laws. What what happened on Sunday?
 
 [00:04:36] Emily Lau Wai-hing:  
-Well, on Sunday, the National People's Congress, and that is the Chinese Parliament, decided to repeal certain provisions in Hong Kong laws. Some of those are colonial laws, which of course should cease to be enforced at the end of June anyway. But others relate to human rights, very fundamental, basic human rights like the freedom of demonstration, the freedom of association, freedom of assembly, and so on. And because they think that we are too free, and their excuse is that these rights are in breach of the Basic Law, which will be our mini constitution in July, and that was of course promulgated by the National People's Congress in 1990. So the long and short of it is that the people are concerned. We are afraid that we will lose our freedoms.
+Well, on Sunday, the National People's Congress, and that is the Chinese Parliament, decided to repeal certain provisions in Hong Kong laws. Some of those are colonial laws, which of course should cease to be in force at the end of June anyway. But others relate to human rights, very fundamental, basic human rights like the freedom of demonstration, the freedom of association, freedom of assembly, and so on. And because they think that we are too free, and their excuse is that these rights are in breach of the Basic Law, which will be our mini constitution in July, and that was of course promulgated by the National People's Congress in 1990. So the long and short of it is that the people are concerned. We are afraid that we will lose our freedoms.
 
 [00:05:35] Art Bell:  
 How many people have left Hong Kong in the last several years, Emily? Do you know?
@@ -65,7 +65,7 @@ So there are many clocks.
 Yes, I see. Emily, what you're very outspoken. What do you think is going to happen to you in July when the change occurs? What will you suddenly just be out of office, or what will your position be?
 
 [00:08:23] Emily Lau Wai-hing:  
-Yes, you're right. I will be out of office on July 1st, and so will all members of the pro democracy lobby because we have refused to take part in this farce called selection to the provisional legislature. We don't want to have anything to do with that. We want proper elections. The Chinese have said there is no time for election, so they have handpicked a provisional legislature, and 20 26 of us will have nothing to do it. So we will all be out of a job.
+Yes, you're right. I will be out of office on July 1st, and so will all members of the pro democracy lobby because we have refused to take part in this farce called selection to the provisional legislature. We don't want to have anything to do with that. We want proper elections. The Chinese have said there is no time for election, so they have handpicked a provisional legislature, and 20 26 of us will have nothing to do with it. So we will all be out of a job.
 
 [00:08:58] Art Bell:  
 The United States is is a great force in the world, or at least we always have been, and I'm sure that many there look to the United States for some guidance, some help. What are you? What signals are the pro-democracy groups getting officially from the United States?
@@ -376,7 +376,7 @@ So I mean, yes, people have said that. They say, yeah, if you all come out, you 
 All right.
 
 [00:49:52] Emily Lau Wai-hing:  
-Even I said cynical Emily Lau said China does listen, not to me, but China listens to the rich and the powerful.
+Even I, cynical Emily Lau, said China does listen, not to me, but China listens to the rich and the powerful.
 
 [00:50:01] Art Bell:  
 Ah, that is true. That is true.
@@ -1730,10 +1730,7 @@ Maybe if we had a little beeping sound that would come on when when they started
 Teeth off.
 
 [02:39:45] Art Bell:  
-Yeah, that's
-
-[02:39:45] Caller 21 (Arnie):  
-That's a thought.
+Yeah, that's a thought.
 
 [02:39:46] Caller 21 (Arnie):  
 That would settle that thing with Mel and Courtney Brown and some of the others.
