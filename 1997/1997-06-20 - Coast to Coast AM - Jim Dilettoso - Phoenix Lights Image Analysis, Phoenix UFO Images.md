@@ -184,7 +184,7 @@ Well, I think it's a fair way to do it when you're trying to tell a story to the
 [00:18:53] Art Bell:  
 All right, Jim, hold tight. We'll be right back to you. Bottom of the hour. This is CBC.
 
-[00:19:29] Ross Mitchell:  
+[00:19:29] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:59] Art Bell:  
@@ -331,7 +331,7 @@ Okay, I think I've got the picture. No pun intended. Jim, hold on. We're going t
 [00:38:06] KSTP Station ID:  
 The talk station, AM 1500 KSTP.
 
-[00:38:34] Ross Mitchell:  
+[00:38:34] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:38:55] Art Bell:  
