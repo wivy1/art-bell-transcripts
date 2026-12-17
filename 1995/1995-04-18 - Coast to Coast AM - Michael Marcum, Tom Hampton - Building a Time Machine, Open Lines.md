@@ -1295,7 +1295,7 @@ Yes, sir.
 [00:49:38] Art Bell:  
 Well, I'll be darned.
 
-[00:49:40] Unknown Speaker 2:  
+[00:49:40] Michael Marcum:  
 Wow.
 
 [00:49:41] Art Bell:  
@@ -1406,7 +1406,7 @@ When I made the microwave?
 [00:54:14] Caller 2 (Tom Hampton):  
 Yeah.
 
-[00:54:14] Unknown Speaker 3:  
+[00:54:14] Unknown Speaker 2:  
 Ah.
 
 [00:54:16] Art Bell:  
@@ -1507,10 +1507,10 @@ Yeah.
 [00:56:00] Caller 3:  
 Yeah. First off, I think I'd like to party with you, dude.
 
-[00:56:03] Unknown Speaker 4:  
+[00:56:03] Unknown Speaker 3:  
 Oh,
 
-[00:56:04] Unknown Speaker 5:  
+[00:56:04] Unknown Speaker 4:  
 I,
 
 [00:56:06] Caller 3:  
@@ -1522,7 +1522,7 @@ It really, it really is true, and with the comment of the physicist here in the 
 [00:56:27] Caller 3:  
 Right, because anything's possible unless it's already been proven physically not to be possible. But just a couple comments and then one question. One, I hope you're taking and leaving very good note because, you know, you may send yourself into the wild blue yonder,
 
-[00:56:43] Unknown Speaker 6:  
+[00:56:43] Unknown Speaker 5:  
 Yeah,
 
 [00:56:44] Caller 3:  
@@ -1536,7 +1536,7 @@ Yeah, that's what I'm worried about right now.
 [00:57:16] Caller 3:  
 Yeah, I would just move carefully before you make any decision or any step because I've got, you know, some government experience, and just, you know, just take a very careful step. Don't ever jump into anything.
 
-[00:57:26] Unknown Speaker 7:  
+[00:57:26] Unknown Speaker 6:  
 Yeah.
 
 [00:57:28] Caller 3:  
@@ -1748,7 +1748,7 @@ Well, that's like - well, before my laser burn up, that's pretty much just - I d
 [01:09:53] Art Bell:  
 I'll say this much, Michael. All kidding aside, you know, I think that if I had done what you've done, and I'm the kind of person likely to do that, I disassembled all my mom's appliances when I was about eight or nine years old.
 
-[01:10:05] Unknown Speaker 8:  
+[01:10:05] Unknown Speaker 7:  
 Yeah.
 
 [01:10:05] Art Bell:  
@@ -1853,7 +1853,7 @@ Ah, I'm trying to get in touch with that guy.
 [01:13:17] Art Bell:  
 I can get in touch with Mr. Bielek, and what I'm telling you, though, is we did a program with him in which he gave the exact technical details, the RF field and the electrical field that they, that they used, the intensities, the power, the whole thing.
 
-[01:13:33] Unknown Speaker 9:  
+[01:13:33] Unknown Speaker 8:  
 Yeah.
 
 [01:13:33] Art Bell:  
@@ -1891,7 +1891,7 @@ Well, he, he - I'm not sure exactly what he asked. He just said that he asked th
 [01:14:30] Art Bell:  
 All right. Well, I'm not exactly sure how to respond to it. Do you remember the original question, Michael? Something about the high voltage. Yeah. I'm, I'm not sure. We went through it, and Michael explained how he built the first transformer.
 
-[01:14:45] Unknown Speaker 4:  
+[01:14:45] Unknown Speaker 3:  
 Yeah.
 
 [01:14:45] Art Bell:  
@@ -2762,7 +2762,7 @@ Oh, yes.
 [01:58:37] Caller 22:  
 And you know, I notice a lot. I drive by there every evening after I leave work. And one thing I notice is from the University of Oregon, I think it is.
 
-[01:58:46] Unknown Speaker 4:  
+[01:58:46] Unknown Speaker 3:  
 Yeah.
 
 [01:58:47] Caller 22:  
@@ -3595,7 +3595,7 @@ Did you sign?
 [02:37:58] Caller 32:  
 Did you?
 
-[02:37:58] Unknown Speaker 10:  
+[02:37:58] Unknown Speaker 9:  
 Yes.
 
 [02:37:59] Art Bell:  
