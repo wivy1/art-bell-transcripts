@@ -5,10 +5,10 @@
 **Topics:** Antarctica, Mars, Psychic Healing  
 
 [00:00:31] Art Bell:  
-From the high desert in the Great American Southwest. I bid you all good evening, good morning, good afternoon, whatever time of day it may be, wherever you are across this great land of ours, from the Rock. That would be the island of Guam in the west, I guess. Eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Good morning. Well, see, there I go again, always wanting to say good morning. Anyway, it's great to be here, whatever time of day it is. Lots of good news, and I want to thank all of you out there as we blazed through the WTAM Weakest Link contest. Just watched the Weakest Link again today, and God, I love that show. I love that woman. She'd actually be a fun interview on the phone. Who she's me. Anyway, the results are in. This, I'll read this from the WTAM website. The results are in from the latest cyber vote, with the largest vote in WTAM cyber history. Check this out, folks: 68,624 votes. Art Bell was voted as the strongest link on the big one. That's what they call themselves, and they are indeed the big one, WTAM. A quote: "We used WTAM as an example of the new game show that premiered on NBC." And Rush Limbaugh, Dr. Laura, Kim Hylek, Dr. Natasha, Mike Trivisonno. I can't say his name. Trevesono maybe, Kevin Keen, Bill Wills, John Webster, Casey Coleman, Paul Harvey, and finally Rick Gilmour, were voted off as the weakest links, in the order that they are listed. It was enormous, 68,624 votes, Rick Gilmour with 89 percent, myself with 11 percent. The left last left standing, I guess, and so thanks to you all, thanks to WTAM, and by the way, Rick Gilmour is not an evil force with evil minions. He's actually a real nice guy, who does a local show on WTAM, and I understand it is very popular indeed, hence the fact that he was the second last standing. So that was a lot of fun last night. That was an awful lot of fun last night. And who knows? Maybe other stations will deem to do the same sort of contest. A lot of fun. Every now and then, you've got to give TV a little bit of credit. They come up with some good ideas. Well, as I told you, I will continue to keep you informed of the latest ratings as they come in, covering a two-month segment of my return from February through, I guess, the beginning of April. In Seattle, we just got those today. KOMO Radio, of course. We've just gone wild. We went from a 6.1 AQH to a 13.3. That would be a 118 percent increase. 25-54 from a 3.1 to a 7 share. That would be a 125.6. It looks like increase. That's a big, big increase. Following Cleveland, WTAM back to number one in both categories, just flat out number one. Seattle, of course, also flat out number one, both categories. Denver, Colorado, a 100. Let's see, 12+, 131.6% increase. These are big. 25-54, 183.3% increase. These are absolutely monstrous. San Diego KOGO Radio, number one across the board again. Just flat across the board, number one. 12+, 69.2% increase, and so forth and so on. So, I've got a lot of reasons to be thanking all of you tonight, being voted the strongest link by that incredible margin in the contest, and of course the ratings. Thank you, thank you all. And we will continue to do whatever it is that we do. In a moment coming up is Richard C. Hoagland. We're going to try and get yet another update on what's going on in the Arctic. As though anybody really knows exactly what's going on in the Antarctic. It's been this has really been some story, hasn't it? Really an amazing story. What's going on down there? So all of that directly ahead, and then in the next hour, Alan Mesher.
+From the high desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, whatever time of day it may be, wherever you are across this great land of ours, from the Rock. That would be the island of Guam in the west, I guess. Eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Good morning. Well, see, there I go again, always wanting to say good morning. Anyway, it's great to be here, whatever time of day it is. Lots of good news, and I want to thank all of you out there as we blazed through the WTAM Weakest Link contest. Just watched The Weakest Link again today, and God, I love that show. I love that woman. She'd actually be a fun interview on the phone. Whew, she's mean. Anyway, the results are in. This- I'll read this from the WTAM website. The results are in from the latest cyber vote, with the largest vote in WTAM cyber history. Check this out, folks: 68,624 votes. Art Bell was voted as the strongest link on the Big One. That's what they call themselves, and they are indeed the Big One, WTAM. A quote: "We used WTAM as an example of the new game show that premiered on NBC." And Rush Limbaugh, Dr. Laura, Kim Mihalik, Dr. Natasha, Mike Trivisonno- I can't say his name, Trevesono maybe- Kevin Keane, Bill Wills, John Webster, Casey Coleman, Paul Harvey, and finally Rick Gilmour were voted off as the weakest links, in the order that they are listed. It was enormous, 68,624 votes, Rick Gilmour with 89%, myself with 11%. The left- last left standing, I guess, and so thanks to you all, thanks to WTAM, and by the way, Rick Gilmour is not an evil force with evil minions. He's actually a real nice guy, who does a local show on WTAM, and I understand it is very popular indeed, hence the fact that he was the second last standing. So that was a lot of fun last night. That was an awful lot of fun last night. And who knows? Maybe other stations will deem to do the same sort of contest. A lot of fun. Every now and then, you've got to give TV a little bit of credit. They come up with some good ideas. Well, as I told you, I will continue to keep you informed of the latest ratings as they come in, covering a two-month segment of my return from February through, I guess, the beginning of April. In Seattle, we just got those today. KOMO Radio, of course. We've just gone wild. We went from a 6.1 AQH to a 13.3. That would be a 118% increase. 25-54 from a 3.1 to a 7 share. That would be a 125.6, it looks like, increase. That's a big, big increase. Following Cleveland, WTAM back to number one in both categories, just flat out number one. Seattle, of course, also flat out number one, both categories. Denver, Colorado, a 100- Let's see, 12+, 131.6% increase. These are big. 25-54, 183.3% increase. These are absolutely monstrous. San Diego, KOGO Radio, number one across the board again. Just flat across the board, number one. 12+, 69.2% increase, and so forth and so on. So, I've got a lot of reasons to be thanking all of you tonight, being voted the strongest link by that incredible margin in the contest, and of course the ratings. Thank you, thank you all. And we will continue to do whatever it is that we do. In a moment coming up is Richard C. Hoagland. We're going to try and get yet another update on what's going on in the Antarctic, as though anybody really knows exactly what's going on in the Antarctic. It's been- this has really been some story, hasn't it? Really an amazing story. What's going on down there? So all of that directly ahead, and then in the next hour, Alan Mesher.
 
 [00:06:09] Art Bell:  
-All right, the man who was such a big part of the incredible recent Pax TV special all about Mars. Boy, was he good too! Richard C. Hoagland, Richard, welcome back.
+All right, the man who was such a big part of the incredible recent PAX TV special all about Mars. Boy, was he good too! Richard C. Hoagland, Richard, welcome back.
 
 [00:06:23] Richard C. Hoagland:  
 Welcome back.
@@ -29,10 +29,10 @@ The 27th of May.
 May 27th.
 
 [00:06:43] Richard C. Hoagland:  
-Yeah, Pax apparently had three weeks of other programming that normally they would rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars." We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery. I understand even the Pax people are having trouble fulfilling orders. So just you know, now a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong day on the calendar. They were out walking the dog.
+Yeah, PAX apparently had three weeks of other programming that normally they would rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars?" We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery. I understand even the PAX people are having trouble fulfilling orders. So just, you know. Now, a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong day on the calendar. They were out walking the dog.
 
 [00:07:23] Art Bell:  
-Ah, boy,
+Ah, boy.
 
 [00:07:24] Richard C. Hoagland:  
 It's amazing. So they've all said, "How can we get a tape?" You go to Enterprise and log on to the site there, and you can order a tape.
@@ -41,13 +41,13 @@ It's amazing. So they've all said, "How can we get a tape?" You go to Enterprise
 All right. Well,
 
 [00:07:33] Richard C. Hoagland:  
-And one other thing. Yes. You know, you say my special. I did help write the script. They asked me a lot of questions. We put a lot of people in front of them to interview, but there were a huge team of people at Grizzly Adams Productions and at Pax who actually put this thing together hands on. And I must say that I have been interviewed countless times over the years. It's been like a generation, Art. Twenty years I've been doing this.
+And one other thing. Yes. You know, you say "my special." I did help write the script. They asked me a lot of questions. We put a lot of people in front of them to interview, but there were a huge team of people at Grizzly Adams Productions and at PAX who actually put this thing together hands-on. And I must say that I have been interviewed countless times over the years. It's been like a generation, Art. 20 years I've been doing this.
 
 [00:07:55] Art Bell:  
 Yes.
 
 [00:07:56] Richard C. Hoagland:  
-This is probably the best package. It's probably the best in one hour. It's like remember the old Carson routine. Everything you ever want to know about Mars and Cydonia and all that.
+This is probably the best package. It's probably the best in one hour. It's like, remember the old Carson routine? "Everything you ever want to know about Mars and Cydonia" and all that?
 
 [00:08:09] Art Bell:  
 Sure.
@@ -59,46 +59,46 @@ This is it. And you've been following what we've been doing closely. Would you s
 I would, yes.
 
 [00:08:16] Richard C. Hoagland:  
-It even gets into the nineteen point five in a very interesting way.
+It even gets into the 19.5 in a very interesting way.
 
 [00:08:21] Art Bell:  
-As a matter of fact, I brought that up, having been educated visually. I heard it. I heard it
+As a matter of fact, I brought that up, having been educated visually.
 
 [00:08:26] Richard C. Hoagland:  
-Last night.
+I heard it. I heard it last night.
 
 [00:08:27] Art Bell:  
 Yeah, there you are. The visual, finally understanding. You know, you talk numbers and people's eyes start rolling, but when you see it applied visually, Richard, exactly, there's a big impact.
 
 [00:08:39] Richard C. Hoagland:  
-Well, remember what Gene Roddenberry told me many, many, many years ago when I brought him all this in the flush of first finding what we might be dealing with, and I spent like hours at Paramount. We went to lunch in the commissary, and I mean, I know Gene for years; we're very good friends. We did a lot of neat stuff together, and you know, here's the guy who created Star Trek, you know, which of course is one of the reasons why we call this the Enterprise Mission in his honor.
+Well, remember what Gene Roddenberry told me many, many, many years ago when I brought him all this in the flush of first finding what we might be dealing with, and I spent like hours at Paramount. We went to lunch in the commissary, and I mean, I'd known Gene for years; we were very good friends. We did a lot of neat stuff together, and you know, here's the guy who created Star Trek, you know, which of course is one of the reasons why we call this the Enterprise Mission in his honor.
 
 [00:09:02] Art Bell:  
-Yes,
+Yes.
 
 [00:09:03] Richard C. Hoagland:  
-And he looked at me with the photos spread out all over his office floor, and he says, "But Dick, I mean, this is not like-" What, 15 years ago, something like that. He says, "But Dick, if this is real, it would be on television." So as a Friday night, Gene, you know, wherever you are, it's on TV. Yes, it's real.
+And he looked at me with the photos spread out all over his office floor, and he says, "But Dick, I mean, this is not like-" What, 15 years ago, something like that. He says, "But Dick, if this is real, it would be on television." So as of Friday night, Gene, you know, wherever you are, it's on TV. Yes, it's real.
 
 [00:09:22] Art Bell:  
-All right, very good. Now, Richard, update everybody wants to know. Well, what about the Antarctic? What's going on now?
+All right, very good. Now, Richard, update. Everybody wants to know, well, what about the Antarctic? What's going on now?
 
 [00:09:30] Richard C. Hoagland:  
 Well, we're kind of in a holding pattern, as you know, because I called you. We got some very interesting communication today from sources that we frankly don't even want to talk about because it's somewhat sensitive, and we have sent a response back, kind of a test to see whether this is legit.
 
 [00:09:48] Art Bell:  
-Yes,
+Yes.
 
 [00:09:48] Richard C. Hoagland:  
 And we will report later in the week what we get. One of the things that this source has reported, if I can call up my emails here, is that there appears to have been four people on that rescue flight who were not exactly being rescued.
 
 [00:10:08] Art Bell:  
-Four of eleven.
+Four of 11.
 
 [00:10:09] Richard C. Hoagland:  
-Four out of the eleven, and this source, which is as I said placed in a position to know, says categorically that those four either quit or were fired.
+Four out of the 11, and this source, which is, as I said, placed in a position to know, says categorically that those four either quit or were fired.
 
 [00:10:21] Art Bell:  
-Well, I told you my sources were saying there was a big brawl down, big fistfight down there. So, I, you know, I have no idea what the truth is anymore about this, and we may never know.
+Well, I told you my sources were saying there was a big brawl down there, big fistfight down there. So, I, you know, I have no idea what the truth is anymore about this, and we may never know.
 
 [00:10:32] Richard C. Hoagland:  
 Well, as we did get last week from a source that we can quote, which is Frank Carsey, who was the director of the JPL Vostok Europa drilling project. You know, the drilling into Vostok.
@@ -113,19 +113,19 @@ As prep for drilling, ultimately someday into the oceans of Europa.
 Yes.
 
 [00:10:48] Richard C. Hoagland:  
-He said on the record that for the last several decades, the National Security Agency, you know, the deepest, darkest, blackest agency, you know, had been
+He said on the record that for the last several decades, the National Security Agency, you know, the deepest, darkest, blackest agency, you know, had been-
 
 [00:10:59] Art Bell:  
-In the white the whitest place in the world.
+In the white- the whitest place in the world.
 
 [00:11:01] Richard C. Hoagland:  
-I've been in the whitest place in the world doing what? You know, as I said to Mike Bara the other day, what have they been doing? You know, getting microdots off penguins.
+Had been in the whitest place in the world doing what? You know, as I said to Mike Bara the other day, what have they been doing? You know, getting microdots off penguins?
 
 [00:11:08] Art Bell:  
-I know it is. I mean, why would you take an NSA asset, and I think that's what they call them, and put this person in or persons in the Antarctic, where they would have to suffer through a long, boring, dark winter for what?
+I know it is. I mean, why would you take an NSA asset, and I think that's what they call them, and put this person, or persons, in the Antarctic, where they would have to suffer through a long, boring, dark winter for what?
 
 [00:11:25] Richard C. Hoagland:  
-Exactly. Now we have also posted on Enterprise tonight another update, which is the Europa aspect of this story. Because remember, the whole Lake Vostok gambit was really supposed to be a test bed for drilling through the ice safely, sterilizing the probe as it went, so you didn't get forward or back contamination. As a prep, as a kind of a rerun, not rerun, a simulation of drilling through the ice on the little moon of Jupiter called Europa that I predicted 20 years ago would have life in it if it existed. And finding out what's there.
+Exactly. Now we have also posted on Enterprise tonight another update, which is the Europa aspect of this story. Because remember, the whole Lake Vostok gambit was really supposed to be a test bed for drilling through the ice safely, sterilizing the probe as it went, so you didn't get forward or back contamination. As a prep, as a kind of a rerun- not rerun- a simulation of drilling through the ice on the little moon of Jupiter called Europa that I predicted 20 years ago would have life in it if it existed. And finding out what's there.
 
 [00:12:01] Art Bell:  
 As a matter of curiosity, Richard, the current progress of our space program in mind, what year would you think we're going to be getting to Europa?
@@ -143,7 +143,7 @@ Well, but this all happened sudden. This all has come to a shuddering halt in th
 I remember that. Yes.
 
 [00:12:32] Richard C. Hoagland:  
-That was nixed. Then there was a lot of public outcry from this program, and NASA instituted a longer term plan to actually put an orbiter in orbit around Europa, using radar to you know send signals down through the ice to measure the thickness and you know the temperature of the ocean down there and get kind of conditions for the possibility that life might exist. But in order to finally know, you got to land, you got to drill, and you got to put a probe down.
+That was nixed. Then there was a lot of public outcry, some of it from this program, and NASA instituted a longer-term plan to actually put an orbiter in orbit around Europa, using radar to, you know, send signals down through the ice to measure the thickness and, you know, the temperature of the ocean down there and get kind of conditions for the possibility that life might exist. But in order to finally know, you got to land, you got to drill, and you got to put a probe down.
 
 [00:13:01] Art Bell:  
 Right.
@@ -155,7 +155,7 @@ All of that has been completely halted. The last update on the Europa Orbiter wa
 Right.
 
 [00:13:20] Richard C. Hoagland:  
-So we are in limbo, and the cessation of the JPL drilling project in Vostok is in keeping with the idea that as one of our sources told us, and this is a NASA source that does not want to be identified under any circumstances, they said in terms of knowing what's under Europa's ice, you're not going to know in your lifetime. Now this is very serious because when you put all these dots together, it says that the whole Europa gambit for Vostok was a blind. It was a misleading direction. That in fact the Vostok stuff is about what's under Vostok, and that when that survey came out on January 18th, this remarkable magnetic anomaly, the NASA grants to JPL for the Europa Vostok probe ceased. All activity was progressing, you know, from '96 forward to get into that lake and find out what's there as a test bed for Europa, that stops.
+So we are in limbo, and the cessation of the JPL drilling project in Vostok is in keeping with the idea that as one of our sources told us, and this is a NASA source that does not want to be identified under any circumstances, they said, "In terms of knowing what's under Europa's ice, you're not going to know in your lifetime." Now this is very serious because when you put all these dots together, it says that the whole Europa gambit for Vostok was a blind. It was a misleading direction. That in fact the Vostok stuff is about what's under Vostok, and that when that survey came out on January 18th of this remarkable magnetic anomaly, the NASA grants to JPL for the Europa Vostok probe ceased. All activity that was progressing, you know, from '96 forward to get into that lake and find out what's there as a test bed for Europa, that stopped.
 
 [00:14:18] Art Bell:  
 Well, maybe they don't really want to know what's below Vostok any more than they want to know what's below Europa.
@@ -164,7 +164,13 @@ Well, maybe they don't really want to know what's below Vostok any more than the
 Or maybe they already do, and that brings us back to the NSA.
 
 [00:14:26] Art Bell:  
-Well, that's what I meant by they don't want to know. That's because if you've got a secret project which has gone ahead and done what they really wanted to do, you don't need to spend all this money up front and in public pretending you're going to do something. You know, it's really good having known you and been friends for as long as we are now. I can actually think like you.
+Well, that's what I meant by "they don't want to know." That's what I'm saying.
+
+[00:14:29] Richard C. Hoagland:  
+Well, because if you've got a secret project which has gone ahead and done what they really want it to do, you don't need to spend all this money up front and in public pretending you're going to do something.
+
+[00:14:38] Art Bell:  
+You know, it's really good having known you and been friends for as long as we are now. I can actually think like you.
 
 [00:14:44] Richard C. Hoagland:  
 Is that a good thing or a bad thing?
@@ -173,25 +179,25 @@ Is that a good thing or a bad thing?
 I don't know. It's just a thing.
 
 [00:14:49] Richard C. Hoagland:  
-Well, you know, it's like this Tito thing. Probably when we come back after the break, oh
+Well, you know, it's like this Tito thing. Probably when we come back after the break-
 
 [00:14:53] Art Bell:  
-Tito, no, let's talk about Tito now, Richard. If I had $40 million or $30 million. I would take twenty, as Tito did, and go for a ride.
+Oh, Tito. No, let's talk about Tito now, Richard. If I had $40 million or $30 million, I would take 20, as Tito did, and go for a ride.
 
 [00:15:07] Richard C. Hoagland:  
-Hell, Art, if you had 21 million, you'd take twenty and go.
+Hell, Art, if you had $21 million, you'd take 20 and go.
 
 [00:15:10] Art Bell:  
-Exactly. Because
+Exactly. Because-
 
 [00:15:12] Richard C. Hoagland:  
 You would make it up.
 
 [00:15:13] Art Bell:  
-I mean, how? Yeah, how much? Well, forget the back end. If I didn't make one penny from it, I would go because how much money can anybody? This is a basic philosophy of mine, anyway, Richard. How much money can anybody spend in a lifetime? This chase after money is really overrated, and so to have that happen in your lifetime, versus the government and your relatives fighting over whatever's left, I say go for it. Let's take a ride. And he did, and good for him. But there's more to the story.
+I mean, how? Yeah, how much? Well, forget the back end. If I didn't make one penny from it, I would go because how much money can anybody- this is a basic philosophy of mine, anyway, Richard- how much money can anybody spend in a lifetime? This chase after money is really overrated, and so to have that happen in your lifetime, versus the government and your relatives fighting over whatever's left, I say go for it. Let's take a ride. And he did, and good for him. But there's more to the story, isn't it?
 
 [00:15:44] Richard C. Hoagland:  
-There is so much more to the story. First of all, if you look at the news reports, it makes it sound like this guy is some wimpy billionaire who made a lot of money, you know, playing the stock market, has too much time on his hands, is bored stiff, and said, "Oh, I'm going to go and you know go up to space." Not true at all. It turns out that Dennis Tito has a remarkable pedigree. He was at the same age that I was called on to advise Cronkite at CBS.
+There is so much more to the story. First of all, if you look at the news reports, it makes it sound like this guy is some wimpy billionaire who made a lot of money, you know, playing the stock market, has too much time on his hands, is bored stiff, and said, "Oh, I'm going to go and, you know, go up to space." Not true at all. It turns out that Dennis Tito has a remarkable pedigree. He was at the same age that I was called on to advise Cronkite at CBS.
 
 [00:16:13] Art Bell:  
 Yes.
@@ -200,10 +206,10 @@ Yes.
 He was writing mission profiles and flight directory scenarios for our earliest missions to Mars.
 
 [00:16:23] Art Bell:  
-So he's a man. Yeah, he had a dream.
+So he's a man who- yeah, he had a dream.
 
 [00:16:26] Richard C. Hoagland:  
-He actually designed the trajectories for Mariner 4, which was the first American flyby of Mars, a few days ago, we understand from one of his colleagues, he actually asked JPL for the plans for that spacecraft so he could have a duplicate built for his office. He also was part of a three-man team with a guy named Burke and Norm Haynes, who I know at JPL, that designed in one afternoon on a blackboard the successful rescue mission for Mariner 9, which was the first successful orbiting of Mars by a spacecraft, namely the U.S. Mariner 9, back in 1971. So this guy is a JPL brother, if you will.
+He actually designed the trajectories for Mariner 4, which was the first American flyby of Mars. A few days ago, we understand from one of his colleagues, he actually asked JPL for the plans for that spacecraft so he could have a duplicate built for his office. He also was part of a three-man team with a guy named Burke and Norm Haynes, who I know at JPL, that designed in one afternoon on a blackboard the successful rescue mission for Mariner 9, which was the first successful orbiting of Mars by a spacecraft, namely the U.S. Mariner 9, back in 1971. So this guy is a JPL brother, if you will.
 
 [00:17:06] Art Bell:  
 Sure.
@@ -212,7 +218,7 @@ Sure.
 And what's astonishing is to see how this American citizen, who has made his pile on Wall Street, he was very successful. He used his engineering analytical techniques to basically psych out how the market works and make money.
 
 [00:17:19] Art Bell:  
-Had to go to the Russians to buy in.
+He had to go to the Russians to buy in.
 
 [00:17:21] Richard C. Hoagland:  
 He goes to the Russians. He's paying his $20 million to the Russians who are putting it into the space station to make the NASA station a success. So the money is not going into somebody's burger joints in Leningrad.
@@ -221,10 +227,10 @@ He goes to the Russians. He's paying his $20 million to the Russians who are put
 I know, but why did an American with the bucks have to go to Russia as a number one question?
 
 [00:17:38] Richard C. Hoagland:  
-So bizarre because it's like the Russians are teaching us about enterprise and capitalism and entrepreneurship.
+It's so bizarre because it's like the Russians are teaching us about enterprise and capitalism and entrepreneurship.
 
 [00:17:46] Art Bell:  
-Yes,
+Yes.
 
 [00:17:46] Richard C. Hoagland:  
 There's something wrong with this picture, everybody.
@@ -233,31 +239,31 @@ There's something wrong with this picture, everybody.
 Something really wrong.
 
 [00:17:49] Richard C. Hoagland:  
-And when Goldin was asked yesterday, you know, what he thought of Tito, yes, reporters say he was practically frothing. He talked about him as. In fact, I got a piece of tape. He was talking about him. Is this you know rich bored billionaire had nothing better to do with his money? The political spin is out to basically make this guy into some kind of frivolous bad guy, and he's exactly the opposite. You know when you see his sons there in well, look.
+And when Goldin was asked yesterday, you know, what he thought of Tito, yes, reporters say he was practically frothing. He talked about him as- in fact, I've got a piece of tape- he was talking about him as this, you know, rich, bored billionaire who had nothing better to do with his money. The political spin is out to basically make this guy into some kind of frivolous bad guy, and he's exactly the opposite. You know, when you see his sons there in North America-
 
 [00:18:18] Art Bell:  
-The ultimate question is what's wrong with NASA? Why are they so against somebody going to space who's got the money to pay their fare? What's the deal? What's the big deal? Why should they be upset? Why shouldn't we be proud as Americans to take our own into space? Why to see an American go by his way in Russia? It's embarrassing.
+Well, look. The ultimate question is, what's wrong with NASA? Why are they so against somebody going to space who's got the money to pay their fare? What's the deal? What's the big deal? Why should they be upset? Why shouldn't we be proud as Americans to take our own into space? Why to see an American go buy his way in Russia? It's embarrassing.
 
 [00:18:38] Richard C. Hoagland:  
-Well, you know when you look at what the astronauts are doing and what Goldin says that the space station should be doing, oh research and all that. No, space should be democratized. Yes, they should be open to everybody. Yes, what this is revealing, and we'll get into it more detail after the half hour, is that NASA really doesn't want to open and democratize space, and they're doing everything they can to keep us from gaining access. We have had plans, you know, when I say we, those of us that have been interested in space for the betterment of all mankind for like twenty, thirty years. Yes, we've had plans for mining operations, you know, utilizing resources from asteroids, putting solar power satellites up there. That the private space community has had zillions of plans, and nothing except for communication satellites has ever come to fruition.
+Well, you know when you look at what the astronauts are doing and what Goldin says that the space station should be doing- oh, research and all that. No, space should be democratized. Yes, space should be open to everybody. Yes, what this is revealing, and we'll get into it in more detail after the half hour, is that NASA really doesn't want to open and democratize space, and they're doing everything they can to keep us from gaining access. We have had plans, you know, when I say we, those of us that have been interested in space for the betterment of all mankind for like 20, 30 years. Yes, we've had plans for mining operations, you know, utilizing resources from asteroids, putting solar power satellites up there. That the private space community has had zillions of plans, and nothing except for communication satellites has ever come to fruition.
 
 [00:19:28] Art Bell:  
 All right. Well, the big question is why, and we'll ask that when we get back. It's the bottom of the hour. I'm Art Bell. Good morning, evening, afternoon.
 
 [00:21:43] Art Bell:  
-Hell yes! That's what Tito did. That's what he's doing right now. And can you blame him? I certainly don't. But the big question is why? Why would he have to go to the Russians? Why would an American with money have to go to the Russians to get a ride on the International Space Station, to which I believe we are the largest contributor? It's a really, really, really good question. By the way, remember the rumor last night there had been ET contact by SETI. There have been reports and rumors on the internet by certain irresponsible parties that a SETI detection has been made at the Parkes Radio Telescope in Australia. Well, actually, this all evolved apparently from a publicity stunt by two students involved in a Science Week festival in Geneva, Switzerland. There has been no detection by Parkes, or by the SETI Australia experiment, which runs in tandem with other radio astronomy at this telescope. So there you have it, folks. A Science Week festival in Geneva. Oh, by the way, if you go to my website and you on the left hand side you'll see Library there, and the first item is News and Web Links. You click on that, scroll down a little bit, to where it says Related Websites and Interesting News, and there is a website. There's a link to a website called How to Build an H Bomb. That's right, how to build an H bomb, and I believe they may actually give instructions there on how to do it. But a lot of it is pretty funny. It begins. Making and owning an H bomb is the kind of challenge real Americans seek. Who wants to be a passive victim of nuclear war when, with just a little effort, you can be an active participant? Bomb shelters are for losers. Who wants to huddle together underground eating canned? Winners want to push the button themselves. Make your own H bomb is a big step in nuclear assertiveness training. It's called taking charge. We're sure you'll enjoy the risks and the heady thrill of playing nuclear chicken. Anyway, it then goes on to say exactly how you would build your own H bomb, and then of course at the bottom it will give you the various uses that one might have for such a valuable possession. Richard C. Hoagland, back in a moment.
+Hell yes! That's what Tito did. That's what he's doing right now. And can you blame him? I certainly don't. But the big question is why? Why would he have to go to the Russians? Why would an American with money have to go to the Russians to get a ride on the International Space Station, to which I believe we are the largest contributor? It's a really, really, really good question. By the way, remember the rumor last night there had been ET contact by SETI? There have been reports and rumors on the internet by certain irresponsible parties that a SETI detection has been made at the Parkes Radio Telescope in Australia. Well, actually, this all evolved apparently from a publicity stunt by two students involved in a Science Week festival in Geneva, Switzerland. There has been no detection by Parkes, or by the SETI Australia experiment, which runs in tandem with other radio astronomy at this telescope. So there you have it, folks. A Science Week festival in Geneva. Oh, by the way, if you go to my website and you- on the left-hand side you'll see Library there, and the first item is News and Web Links. You click on that, scroll down a little bit, to where it says Related Websites and Interesting News, and there is a website. There's a link to a website called How to Build an H Bomb. That's right, how to build an H bomb, and I believe they may actually give instructions there on how to do it. But a lot of it is pretty funny. It begins. Making and owning an H bomb is the kind of challenge real Americans seek. Who wants to be a passive victim of nuclear war when, with just a little effort, you can be an active participant? Bomb shelters are for losers. Who wants to huddle together underground eating canned? Winners want to push the button themselves. Make your own H bomb is a big step in nuclear assertiveness training. It's called taking charge. We're sure you'll enjoy the risks and the heady thrill of playing nuclear chicken. Anyway, it then goes on to say exactly how you would build your own H bomb, and then of course at the bottom it will give you the various uses that one might have for such a valuable possession. Richard C. Hoagland, back in a moment.
 
 [00:24:44] Art Bell:  
 Once again, from the mountains of New Mexico, here is Richard C. Hoagland, and now we get to the why part. Tito gets to take a ride, but has to go to the Russians. Well,
 
 [00:24:54] Richard C. Hoagland:  
-Originally he was trying to get to Mir. There was a corporation called MirCorp out of Holland that was trying to raise cash for the Russians, who are cash strapped.
+Originally he was trying to get to Mir. There was a corporation called MirCorp out of Holland that was trying to raise cash for the Russians, who are cash-strapped.
 
 [00:25:03] Art Bell:  
 Right.
 
 [00:25:04] Richard C. Hoagland:  
-And they basically presented this idea because Tito wanted to go. Well, you know, go to Mir and spend $20 million for the Russian program, and you can go.
+And they basically presented this idea because Tito wanted to go. "Well, you know, go to Mir and spend $20 million for the Russian program, and you can go."
 
 [00:25:13] Art Bell:  
 Yeah, but Mir is now at the bottom of the ocean with bacteria growing all over.
@@ -278,7 +284,7 @@ Oh no, Goldin's all right, isn't he?
 No, Goldin did not want him to go at all.
 
 [00:25:35] Art Bell:  
-I know, but he said over his dead body. I mean, he is all right.
+I know, but he said "over his dead body." I mean, he is all right?
 
 [00:25:39] Richard C. Hoagland:  
 He is all right tonight. He's okay.
@@ -287,10 +293,10 @@ He is all right tonight. He's okay.
 All right.
 
 [00:25:40] Richard C. Hoagland:  
-Now I've got a letter here, which is posted on `space.com`, from Senator Chris Bond, who is the current chairman of the Senate Committee, Senate Appropriations Committee, that oversees the NASA budget. And you know, this really is a political problem. So if enough people out there are a little irritated by Mr. Bond's reaction to an American citizen paying his own way into space, maybe you ought to drop him a letter or an email. This is what he sent to Dan Goldin on my birthday, on April 25th. As a matter of fact, Dear Mr. Administrator, please be advised that I am very disappointed by NASA's apparent capitulation to Russia in allowing Mr. Dennis Tito an opportunity to visit the International Space Station as a paying tourist. As you may know, my staff has been assured on several occasions by NASA that the type of visit proposed by Mr. Tito to the ISS would not be allowed. This, consequently, further undermines the already shaky credibility of the ISS program. Moreover, I love this part, Art. Moreover, this trip demeans the overall purpose of the ISS as a world-class laboratory in Earth orbit where astronauts can live and conduct research. Now, if that isn't an elitist reaction coming from a Republican, boys and girls. You know where's free enterprise? Where's entrepreneurship? Where's the celebration of American pioneering spirit? I think Dennis Tito is maybe more important than Neil Armstrong tonight, because what he has done is to break the tourist barrier. He has basically, with the help of his Russian colleagues and friends, said to NASA, "Nyet, you're not keeping me off the space station that I'm paying for."
+Now I've got a letter here, which is posted on `space.com`, from Senator Chris Bond, who is the current chairman of the Senate Committee, Senate Appropriations Committee, that oversees the NASA budget. And you know, this really is a political problem. So if enough people out there are a little irritated by Mr. Bond's reaction to an American citizen paying his own way into space, maybe you ought to drop him a letter or an email. This is what he sent to Dan Goldin on my birthday, on April 25th, as a matter of fact. "Dear Mr. Administrator, please be advised that I am very disappointed by NASA's apparent capitulation to Russia in allowing Mr. Dennis Tito an opportunity to visit the International Space Station as a paying tourist. As you may know, my staff has been assured on several occasions by NASA that the type of visit proposed by Mr. Tito to the ISS would not be allowed. This, consequently, further undermines the already shaky credibility of the ISS program. Moreover-" I love this part, Art. "Moreover, this trip demeans the overall purpose of the ISS as a world-class laboratory in Earth orbit where astronauts can live and conduct research." Now, if that isn't an elitist reaction coming from a Republican, boys and girls- you know, where's free enterprise? Where's entrepreneurship? Where's the celebration of American pioneering spirit? I think Dennis Tito is maybe more important than Neil Armstrong tonight, because what he has done is to break the tourist barrier. He has basically, with the help of his Russian colleagues and friends, said to NASA, "Nyet, you're not keeping me off the space station that I'm paying for."
 
 [00:27:23] Art Bell:  
-I heard, by the way, they made him sign a paper saying if you break anything, you got to pay for it. Did they really do that?
+I heard, by the way, they made him sign a paper saying, "If you break anything, you got to pay for it." Did they really do that?
 
 [00:27:29] Richard C. Hoagland:  
 Yes, they did. And they also said that he could only be allowed into the U.S. parts of the station if he was escorted. Now the current commander is a Russian. Remember they changed out the first crew headed by Shepherd, who was our guy.
@@ -299,7 +305,7 @@ Yes, they did. And they also said that he could only be allowed into the U.S. pa
 Yes.
 
 [00:27:45] Richard C. Hoagland:  
-And now a Russian is commanding the station, and he basically told Goldin, hell, he can go anywhere he wants to. And in the first few hours, apparently, he's been in every nook and cranny. The U.S. astronauts have treated him very civilly and graciously. You know, there is there's a difference between politics in orbit, where your life depends on your comrades and your colleagues and your fellow you know cosmonauts and astronauts, and what's going on in Washington. But this brings up some very curious things that happened just before Dennis Tito was launched, which was on Saturday morning at about 1:37 Mountain Time, our time.
+And now a Russian is commanding the station, and he basically told Goldin, "Hell, he can go anywhere he wants to." And in the first few hours, apparently, he's been in every nook and cranny. The U.S. astronauts have treated him very civilly and graciously. You know, there is- there's a difference between politics in orbit, where your life depends on your comrades and your colleagues and your fellow, you know, cosmonauts and astronauts, and what's going on in Washington. But this brings up some very curious things that happened just before Dennis Tito was launched, which was on Saturday morning at about 1:37 Mountain Time, our time.
 
 [00:28:21] Art Bell:  
 Yes.
@@ -314,16 +320,16 @@ That's amazing.
 Simultaneously.
 
 [00:28:41] Art Bell:  
-That is amazing because you know even here, Richard, where I'm, I've got a computer here next to me, and then I've got one behind me, and I have others in the house. But these two, I've had a computer failure, but never have I had any two computers go down at once. And these are just your common variety, loaded with Microsoft stuff type computers.
+That is amazing because, you know, even here, Richard, where I'm- I've got a computer here next to me, and then I've got one behind me, and I have others in the house. But these two, I've had a computer failure, but never have I had any two computers go down at once. And these are just your common variety, loaded with Microsoft stuff type computers.
 
 [00:29:01] Richard C. Hoagland:  
 They had all the computers go down.
 
 [00:29:03] Art Bell:  
-Uh huh. Amazing.
+Uh-huh. Amazing.
 
 [00:29:03] Richard C. Hoagland:  
-They had all the systems that are connected and linked to those computers, commanded by them, go down. Amazing. Which includes this is curious the S-band and Ku-band television transmissions.
+They had all the systems that are connected and linked to those computers, commanded by them, go down. Amazing. Which includes- this is curious- the live S-band and Ku-band television transmissions.
 
 [00:29:18] Art Bell:  
 Oh, gee!
@@ -341,7 +347,7 @@ It's only through the Russians.
 I'll be damned.
 
 [00:29:42] Richard C. Hoagland:  
-The Americans, the we're as wide open as space in the sky, and we have never hidden anything. They're not letting you see what this guy is, an American citizen. Any interviews that he is going to undergo through our networks have to come
+The Americans, the "we're as wide open as space in the sky, and we have never hidden anything"- they're not letting you see what this guy is, an American citizen. Any interviews that he is going to undergo through our networks have to come-
 
 [00:29:56] Art Bell:  
 From the Russians.
@@ -353,13 +359,13 @@ Have to go through the Russians. You know, there's something wrong with this pic
 Yeah, there sure is.
 
 [00:30:02] Richard C. Hoagland:  
-So let me get back to my Mr. You know my conspiratorial take on things.
+So let me get back to my Mr.- you know, my conspiratorial take on things.
 
 [00:30:06] Art Bell:  
 Of course.
 
 [00:30:07] Richard C. Hoagland:  
-Why would all of the computers crash? Because what happened when the computers all crashed? The Endeavour was you know docked. It was tied up you know in one day.
+Why would all of the computers crash? Because what happened when the computers all crashed? The Endeavour was, you know, docked. It was tied up you know in one day.
 
 [00:30:17] Art Bell:  
 Well, maybe Mr. Tito is computer literate.
@@ -368,7 +374,7 @@ Well, maybe Mr. Tito is computer literate.
 Well, he is very computer literate because he was a JPL rocket engineer. Remember?
 
 [00:30:26] Art Bell:  
-Yes. Oh yes, I was.
+Yes. Oh yes, I was going to say that.
 
 [00:30:27] Richard C. Hoagland:  
 So what they did is they wiped all the hard drives.
@@ -383,37 +389,37 @@ Pay attention carefully, everybody. And they uploaded all new software. So nothi
 Or nothing they don't want there.
 
 [00:30:45] Richard C. Hoagland:  
-That they don't want Mr. Tito to see. Now, what do you suppose we're doing upstairs, our NASA? That an American citizen. Remember, this is a guy who is worth what? About a billion.
+That they don't want Mr. Tito to see. Now, what do you suppose we're doing upstairs, our NASA, that an American citizen- remember, this is a guy who is worth what? About a billion.
 
 [00:30:58] Art Bell:  
 I don't know what he's worth.
 
 [00:30:59] Richard C. Hoagland:  
-You know how much money he pays in taxes.
+You know how much money he pays in taxes?
 
 [00:31:01] Art Bell:  
 A lot.
 
 [00:31:02] Richard C. Hoagland:  
-Proportionately, this man has a lot more right than you and I are to be up there because he's paying for it, and he's paying double because he paid the Russians, and they're putting their money back into their modules and their equipment and their experiments on the space station. So, what is it that they don't want an American citizen who is not controlled by them to find out?
+Proportionately, this man has a lot more right than you and I, Art, to be up there because he's paying for it, and he's paying double because he paid the Russians, and they're putting their money back into their modules and their equipment and their experiments on the space station. So, what is it that they don't want an American citizen who is not controlled by them to find out?
 
 [00:31:26] Art Bell:  
 Yeah, I know.
 
 [00:31:27] Richard C. Hoagland:  
-To find out, I know. I want
+To find out, I know. I want-
 
 [00:31:29] Art Bell:  
 Open question.
 
 [00:31:30] Richard C. Hoagland:  
-Minutes or Nightline or MSNBC or my friends over at CNN or somebody in the mainstream media to basically start asking the question: Why does an American citizen have to go to Moscow to get to space?
+60 Minutes or Nightline or MSNBC or my friends over at CNN or somebody in the mainstream media to basically start asking the question: Why does an American citizen have to go to Moscow to get to space?
 
 [00:31:43] Art Bell:  
 They're not going to do that. You know why they're not going to do that? Because they want to be invited to NASA press conferences, and if they ask the wrong question, you and I both know the invite doesn't go out. They get left out. I mean, that's the kind of pressure that is brought to bear on the press. People don't understand how that works.
 
 [00:31:59] Richard C. Hoagland:  
-Well, the good news is that the Russians now have the bit in their teeth, and the head of their program said a couple days ago that they're going to be advertising for other Dennis Titos. And you know who is kind of making noises like he wants to go next?
+Well, the good news is that the Russians now have the bit in their teeth, and the head of their program said a couple days ago that they're going to be advertising for other Dennis Titos. And do you know who is kind of making noises like he wants to go next?
 
 [00:32:13] Art Bell:  
 Who?
@@ -440,13 +446,13 @@ Well, if it keeps up, they're going to have to build Mir II.
 Well, the Russians have said they're not going to build Mir II now. That it would be duplicative of their work.
 
 [00:32:48] Art Bell:  
-I know, but if it keeps up, if it keeps up like this, this dispute, they're going to have to end up building it.
+I know, but if it keeps up like this, this dispute, they're going to have to end up building it.
 
 [00:32:53] Richard C. Hoagland:  
-Well, there is a plan. Now, get this. Leonard David, my old friend, was on MacNeil-Lehrer tonight, or you know, Lehrer-MacNeil is doing other things, and he said that there is a plan by a private company called Spacehab to build an actual module, like a wing for the space station.
+Well, there is a plan. Now, get this. Leonard David, my old friend, was on MacNeil-Lehrer tonight, or, you know, Lehrer. MacNeil is doing other things, and he said that there is a plan by a private company called Spacehab to build an actual module, like a wing for the space station.
 
 [00:33:14] Art Bell:  
-Yes,
+Yes.
 
 [00:33:15] Richard C. Hoagland:  
 That would be used to basically have dorms and hotel rooms and kitchens and whatever that would house tourists, so that you could segregate them off and they would have their own little playpen.
@@ -473,10 +479,10 @@ Yes, it has a little ring to it, doesn't it?
 Yes, yes, of course.
 
 [00:33:40] Richard C. Hoagland:  
-Now he says it may fly as early as 2003. Apparently, there is some serious interest in doing this because the Russians now realize that there are enough rich people who can afford this. There's always that third seat on the Soyuz. Pretty yeah, but pretty much,
+Now he says it may fly as early as 2003. Apparently, there is some serious interest in doing this because the Russians now realize that there are enough rich people who can afford this. There's always that third seat on the Soyuz. Pretty-
 
 [00:33:55] Art Bell:  
-Pretty much they're all over here though.
+Yeah, but pretty much- pretty much they're all over here, though.
 
 [00:33:57] Richard C. Hoagland:  
 Well, but they just have to take a plane flight to Moscow, and there's a ticket to space.
@@ -485,31 +491,31 @@ Well, but they just have to take a plane flight to Moscow, and there's a ticket 
 Sure.
 
 [00:34:02] Richard C. Hoagland:  
-And I mean, there's lots of people that we know that would love to go, who have the money, and you know, Cameron is only one of a long legion. So it's going to be interesting to see how this plays out. But what it's done is, of course, finally opened the door. This guy is the first ordinary guy not sanctioned by our space agency. So the fact that all the computers crashed and they were trying to restrict him to basically one little room is is bizarre.
+And I mean, there's lots of people that we know that would love to go, who have the money, and you know, Cameron is only one of a long legion. So it's going to be interesting to see how this plays out. But what it's done is, of course, finally opened the door. This guy is the first ordinary guy not sanctioned by our space agency. So the fact that all the computers crashed and they were trying to restrict him to basically one little room is bizarre.
 
 [00:34:29] Art Bell:  
-Well, Richard, here's.
+Well, Richard, here's-
 
 [00:34:30] Richard C. Hoagland:  
 This is so un-American.
 
 [00:34:32] Art Bell:  
-If I put on my own Hoagland hat, then I think look, Tito was computer literate. I was actually being facetious a while ago, and if there's some software in there designed to be running programs, that they don't want him to know about, a crash would be really convenient. Once they figured out they couldn't keep Tito away,
+If I put on my own Hoagland hat, then I think, look, Tito was computer literate. I was actually being facetious a while ago, and if there's some software in there designed to be running programs that they don't want him to know about, a crash would be really convenient. Once they figured out they couldn't keep Tito away.
 
 [00:34:54] Richard C. Hoagland:  
-It happened right after the launch was sanctioned. Now here's something else that ever remember my alignments.
+It happened right after the launch was sanctioned. Now here's something else that ever- remember my alignments?
 
 [00:34:59] Art Bell:  
 Yes.
 
 [00:35:00] Richard C. Hoagland:  
-Remember the mystical magical alignments and all this.
+Remember the mystical magical alignments and all this?
 
 [00:35:02] Art Bell:  
 Yes.
 
 [00:35:03] Richard C. Hoagland:  
-That launch had to take place on Saturday morning. Remember how they were keeping Endeavour attached, and they said you might have to wait. Why don't you delay your launch, Russians? And the Russians said, Ah, ah, we're going to launch absolutely at 1:37 Mountain Time. Right, it actually was 7:37 Greenwich. I ran the numbers tonight just for you and a friend of mine, David Livingston, in California, and when they launched from Baikonur, which is really Tyuratam, it Sirius, which of course is what the station is named after, Isis was at nineteen three point three three three three three three degrees. And I have a feeling that's involved. I have a feeling the political reaction by Goldin is because Tito is an unwanted guest in whatever is going on upstairs this week. Now I had another communication from a deep throat source that's been very reliable in the last couple of years.
+That launch had to take place on Saturday morning. Remember how they were keeping Endeavour attached, and they said, "You might have to wait. Why don't you delay your launch, Russians?" And the Russians said, "Uh-uh, we're going to launch absolutely at 1:37 Mountain Time." Right, it actually was 7:37 Greenwich. I ran the numbers tonight just for you and a friend of mine, David Livingston, in California, and when they launched from Baikonur, which is really Tyuratam, it- Sirius, which of course is what the station is named after, Isis was at nineteen three point three three three three three three degrees. And I have a feeling that's involved. I have a feeling the political reaction by Goldin is because Tito is an unwanted guest in whatever is going on upstairs this week. Now I had another communication from a Deep Throat source that's been very reliable in the last couple of years.
 
 [00:36:02] Art Bell:  
 Yes.
@@ -533,19 +539,19 @@ Okay.
 Anyway, listen. Time grows short. I know there are some other things you want to get to.
 
 [00:36:44] Richard C. Hoagland:  
-Well, there was one rather sad note, and that is on Saturday night. Apparently, Vince DiPietro, who used to be a friend of mine, said some rather nasty and unseemly things on your air, on the guest host's time. And I simply want to say to everybody who wondered about that, it's completely absurd. It's all absolutely silly. He's making the accusation that I have done nothing original, that I've stolen his research, that I've palmed it off as my own. And all I want to do is point out very gently to Mr. DiPietro and any of the people who would believe this that if they simply open Monuments, you know, my seminal work on the last twenty years of my investigation of this and the chronology of the investigation of everybody else, they will find literally dozens upon dozens of references to DiPietro, to Molenaar, and to all the pioneers that have got us to where we can put together a coherent television show. I would also,
+Well, there was one rather sad note, and that is on Saturday night, apparently, Vince DiPietro, who used to be a friend of mine, said some rather nasty and unseemly things on your air, on the guest host's time. And I simply want to say to everybody who wondered about that, it's completely absurd. It's all absolutely silly. He's making the accusation that I have done nothing original, that I've stolen his research, that I've palmed it off as my own. And all I want to do is point out very gently to Mr. DiPietro and any of the people who would believe this that if they simply open Monuments, you know, my seminal work on the last 20 years of my investigation of this and the chronology of the investigation of everybody else, they will find literally dozens upon dozens of references to DiPietro, to Molenaar, and to all the pioneers that have got us to where we can put together a coherent television show. I would also,
 
 [00:37:39] Art Bell:  
-I was going to say, I was going to say also he was included in the Pax TV special as well.
+I was going to say also he was included in the PAX TV special as well.
 
 [00:37:45] Richard C. Hoagland:  
 Absolutely.
 
 [00:37:45] Art Bell:  
-So
+So-
 
 [00:37:46] Richard C. Hoagland:  
-And in the new foreword to my 2001 edition of Monuments, which I just finished writing a couple of days ago, it's now gone to the printer. DiPietro and Molenaar are fully credited with a remarkable idea twenty some years ago, which the latest 2001 image that Malin gave us has confirmed, which is the eyeball in the left-hand eye socket of the face on Mars. So for him to go around and do this sour grapes number, frankly, it's getting tedious. It's not true, and I want everyone who would even think that it could be true to simply go and refer to the record. The record shows it is completely and totally false.
+And in the new foreword to my 2001 edition of Monuments, which I just finished writing a couple of days ago, it's now gone to the printer. DiPietro and Molenaar are fully credited with a remarkable idea 20-some years ago, which the latest 2001 image that Malin gave us has confirmed, which is the eyeball in the left-hand eye socket of the face on Mars. So for him to go around and do this sour grapes number, frankly, it's getting tedious. It's not true, and I want everyone who would even think that it could be true to simply go and refer to the record. The record shows it is completely and totally false.
 
 [00:38:23] Art Bell:  
 It's in your book, and your book was written how long ago?
@@ -557,19 +563,19 @@ It's in your book, and your book was written how long ago?
 '86.
 
 [00:38:28] Richard C. Hoagland:  
-Speaking of them, we have about a hundred left of the old version. If you want to sign a copy,
+Speaking of them, we have about 100 left of the old version. If you want a signed copy-
 
 [00:38:34] Art Bell:  
-The original,
+The original?
 
 [00:38:35] Richard C. Hoagland:  
-The original, all right. Before the two thousand one edition, which has some very interesting surprises, I spent a lot of time on it.
+The original, all right. Before the 2001 edition, which has some very interesting surprises, I spent a lot of time on it.
 
 [00:38:41] Art Bell:  
 I know, but originals are cool.
 
 [00:38:43] Richard C. Hoagland:  
-The originals are cool. I will sign them. The number again is on our website. You go to 800-350-4639, and there's about a hundred of them left. So it's first come, first serve for the Art Bell audience.
+The originals are cool. I will sign them. The number again is on our website. You go to 800-350-4639, and there's about 100 of them left. So it's first come, first serve for the Art Bell audience.
 
 [00:38:58] Art Bell:  
 Give that number again. Nobody ever gets a number first time.
@@ -581,7 +587,7 @@ Give that number again. Nobody ever gets a number first time.
 Okay.
 
 [00:39:07] Richard C. Hoagland:  
-For the Pax tape, and I'll sign the book, and we'll look forward to an extraordinary new year because 2001, there are things happening, both in space and here on Earth.
+For the PAX tape, and I'll sign the book, and we'll look forward to an extraordinary new year because 2001, there are things happening, both in space and here on Earth.
 
 [00:39:19] Art Bell:  
 There sure are. All right, and whatever comes of this story in the Antarctic, something is really rotten.
@@ -611,7 +617,13 @@ On April 19th, it turned around and took its only picture of Earth as it departe
 Yes.
 
 [00:39:50] Richard C. Hoagland:  
-Guess what it imaged on the Earth. The Antarctic.
+Guess what it imaged on the Earth?
+
+[00:39:54] Art Bell:  
+Um.
+
+[00:39:56] Richard C. Hoagland:  
+The Antarctic.
 
 [00:39:58] Art Bell:  
 You're kidding.
@@ -641,28 +653,28 @@ I just think that if our model is correct, that the NSA has been down there for 
 Yes.
 
 [00:40:26] Richard C. Hoagland:  
-Thirteen thousand years ago.
+13,000 years ago.
 
 [00:40:27] Art Bell:  
 Yes.
 
 [00:40:28] Richard C. Hoagland:  
-It would be the NSA, which we would be in charge of keeping the secret and finding out what they all mean. I mean, who else? You know, the biggest, deepest, blackest agency we have going.
+It would be the NSA, which would be in charge of keeping the secret and finding out what they all mean. I mean, who else? You know, the biggest, deepest, blackest agency we have going.
 
 [00:40:40] Art Bell:  
 Well,
 
 [00:40:41] Richard C. Hoagland:  
-In a future update, we're going to lim out now that this is all kind of coming out. Some of the other strangenesses about Antarctic research, going back to even before World War II.
+In a future update, we're going to lim out now that this is all kind of coming out, some of the other strangenesses about Antarctic research, going back to even before World War II.
 
 [00:40:53] Art Bell:  
-You know, it just bums me out, Richard, that the most important questions for mankind, aside from the presence of a god, would be: Who
+You know, it just bums me out, Richard, that the most important questions for mankind, aside from the presence of a god, would be: Who-
 
 [00:41:03] Richard C. Hoagland:  
 Are we?
 
 [00:41:03] Art Bell:  
-Who are we? What are we doing in this? What are we doing here? Why are we here? Were there others before us? Are we the first? All of these questions, the most important questions for mankind, are the ones that they seem hell bent on, if they are discovering them, keeping them from us.
+Who are we? What are we doing in this? What are we doing here? Why are we here? Were there others before us? Are we the first? All of these questions, the most important questions for mankind, are the ones that they seem hell-bent on, if they are discovering them, keeping them from us.
 
 [00:41:19] Richard C. Hoagland:  
 'Twas ever thus. But everybody out there can help change it, and that's what your program is doing, Art.
@@ -683,7 +695,7 @@ Later, my friend.
 Ah, good night. From the mountains of New Mexico, that is Richard C. Hoagland. I'm Art Bell, and coming up next is Alan Mesher. Tighten seatbelts and prepare.
 
 [00:43:51] Art Bell:  
-For those of you joining us this hour, thank you very much. It's done. It's all done. The results are in from the latest cyber vote on WTAM's weakest link contest. In the largest vote in WTAM cyber history, 68,624 of you, by a margin of roughly 89 to 11 percent. Rick took the walk of shame, though it isn't really the walk of shame at all. Rick Gilmour is actually a proud walk, for he is one of the most popular hosts on WTAM. But Art Bell was indeed voted the strongest link on the big one, after eleven others in front of me, I guess, went. So there you have it. That's kind of cool, and I wanted to thank you all for your votes. I promised a what was it? Saucer in every pot, or something or another. I'll do what I can. Coming up shortly is Alan Mesher, a highly gifted writer, healer, energy master. For more than 25 years, this dynamic healer has helped thousands of people heal unresolved emotional issues, taking them to their next level of success and well-being. He's also helped a large and significant clientele overcome serious challenges to their physical health. He's written a book called The T Zone, and people have called it the best book they've ever read on the subject of transformation. Previously, he was a publisher of the well-read Yoga Journal. He hosted a radio talk show himself entitled Adventures in Consciousness on KEST Radio in San Francisco and KLBJ Radio in Austin, Texas. His work has been featured in the San Francisco Examiner, Philadelphia Inquirer, on and on. Universities. He currently lives in L.A. He's going to be an interesting interview, and he's coming up next. Stay right there.
+For those of you joining us this hour, thank you very much. It's done. It's all done. The results are in from the latest cyber vote on WTAM's Weakest Link contest. In the largest vote in WTAM cyber history, 68,624 of you, by a margin of roughly 89% to 11%. Rick took the walk of shame, though it isn't really the walk of shame at all. Rick Gilmour is actually a proud walk, for he is one of the most popular hosts on WTAM. But Art Bell was indeed voted the strongest link on the Big One, after eleven others in front of me, I guess, went. So there you have it. That's kind of cool, and I wanted to thank you all for your votes. I promised a- what was it?- saucer in every pot, or something or another. I'll do what I can. Coming up shortly is Alan Mesher, a highly gifted writer, healer, energy master. For more than 25 years, this dynamic healer has helped thousands of people heal unresolved emotional issues, taking them to their next level of success and well-being. He's also helped a large and significant clientele overcome serious challenges to their physical health. He's written a book called The T Zone, and people have called it the best book they've ever read on the subject of transformation. Previously, he was a publisher of the well-read Yoga Journal. He hosted a radio talk show himself entitled Adventures in Consciousness on KEST Radio in San Francisco and KLBJ Radio in Austin, Texas. His work has been featured in the San Francisco Examiner, Philadelphia Inquirer, on and on. Universities. He currently lives in L.A. He's going to be an interesting interview, and he's coming up next. Stay right there.
 
 [00:46:17] Art Bell:  
 And here is oh no, wait, just one more item before we go to Alan Mesher, and that is for those who joined at this hour. This you don't want to miss before the guys in suits come and make us take it down. I found a pretty neat website thanks to somebody who emailed it to me today. And if you'll go to our website `www.artbell.com`, go to News and Web Links. It's in the Library section, News and Web Links. Go there and just scroll down to the second section. We have a link to a website called How to Build an H Bomb. Now, from what I can see, briefly glancing over this website, there's a lot of humor in here, of course. But I think. Now I'm not sure. Some of you scientists can tell me. Let's see. Step one: getting the ingredients. It seems to me that they actually do more or less a few precautions. They've got a good section here, more or less, describing you how to build your own H bomb. Yeah, step two, assembling the bomb. Now that you've acquired the enriched uranium, all that's left to do is assemble your A bomb. Go find a couple of stainless steel salad bowls. Why they're serious. So you see, they'll probably make us take this down. Stainless steel salad bowls. A word to the wise about wastes. Going first class, it says here. If you're like us, you're feeling the economic pinch, and you're going to want to make your bomb as inexpensively as possible. This thing is all right. And then putting your H bomb together, and part three, what to do with your bomb? Let's see, use your bomb at home. Is it for you? Let's be honest, the H bomb isn't for everyone. Frankly, there are people who just can't handle it. They break out in hives at the very mention of megadeath fallout and/or radiation sickness. The following quiz will help you find out whether you have what it takes for home H bomb ownership. If you answer yes to six or more of these questions, then you're emotionally eligible to join the nuclear club. And on and on. So they'll probably make us take it down. You're going to want to see it before it gets ripped down by the men in black. Here is Alan Mesher. Hi, Alan.
