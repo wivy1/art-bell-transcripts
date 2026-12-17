@@ -697,10 +697,10 @@ Now that would be scary.
 Yeah. Well, you know, this is what got me. I was listening to you, Art, and here you are conducting a tour to Jerusalem. That's right. And you're telling me this is scary.
 
 [01:12:43] Art Bell:  
-Well. think that's kind of
+Well.
 
 [01:12:48] Albert Taylor:  
-Fun.
+I think that's kind of fun.
 
 [01:12:48] Art Bell:  
 I'm an adventurous person, but I've not yet tried it. O B E. Well,
