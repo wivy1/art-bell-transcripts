@@ -38,13 +38,13 @@ Our Cousin Brucie. 77 WABC. Remember that?
 Well, I'm not sure about that one.
 
 [00:05:03] Art Bell:  
-It's ingrained in my brain. Anyway, welcome to the program. You are. I've asked you this before the program. I'll ask you again. A futurist. Is it fair to categorize you as a futurist,
+It's ingrained in my brain. Anyway, welcome to the program. You are... I asked you this before the program. I'll ask you again. A futurist. Is it fair to categorize you as a futurist,
 
 [00:05:16] Barbara Marx Hubbard:  
-Yes, yes, that's right. You know, well, for me, futurism is a just an awareness that what we do now affects the future. So you want to start thinking, what kind of future do you want, and what acts do you need now to get there? So it's a basic human consciousness, really.
+Yes, yes, that's right. You know, well, for me, futurism is just an awareness that what we do now affects the future. So you want to start thinking, what kind of future do you want, and what acts do you need now to get there? So it's a basic human consciousness, really.
 
 [00:05:35] Art Bell:  
-Right, makes sense to me. So far, we're right on track. Now, how you are basically optimistic? Is that correct?
+Right, makes sense to me. So far, we're right on track. Now, you are basically optimistic. Is that correct?
 
 [00:05:45] Barbara Marx Hubbard:  
 You know, I call myself a potentialist, not an optimist. An optimist thinks things will inevitably get better.
@@ -677,7 +677,7 @@ And he was there, and he and I got to shake hands with him. I was so awed I coul
 Well, he was like a Santa Claus. You know, he gave away so many toys, and he was a self-made man. He was a poor boy in Brooklyn, and he made his way, you know, like a Horatio Alger. And I'm the oldest of nine children, so I had advantage of being with a father who had that gut-level hope and strength. And he imbued me with hope. And when we asked him what religion were we, he said, "You're an American. Do your best."
 
 [01:04:51] Art Bell:  
-I can, and you certainly are. Hold on one moment. When we come back, we're going to open the phone lines, and so I hope you'll have a question. Lots of people lined up, so you must.
+And you certainly are. Hold on one moment. When we come back, we're going to open the phone lines, and so I hope you'll have a question. Lots of people lined up, so you must.
 
 [01:05:15] Ross Mitchell:  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
@@ -1094,7 +1094,13 @@ Well, I know that there's also the need for you know two incomes in a family, an
 Well, well said, West of the Rockies. You're on the air with Barbara Marx Hubbard. Hi.
 
 [01:31:28] Caller 7 (Heather):  
-Hello, my name's Heather, and I'm actually called in when you were talking with Gregg Braden, which is kind of what led me into this call.
+Hello, my name's Heather, and I'm here in Vancouver, B.C.
+
+[01:31:33] Art Bell:  
+Hi, Heather.
+
+[01:31:33] Caller 7 (Heather):  
+Hi. I actually called in when you were talking with Gregg Braden, which is kind of what led me into this call.
 
 [01:31:38] Art Bell:  
 Yes.
