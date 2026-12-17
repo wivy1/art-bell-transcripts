@@ -865,7 +865,7 @@ Oh,
 [01:40:35] Lyn Buchanan:  
 And actually, over a period of of time, of several meetings, sort of struck up a very good relationship there. However, there's no proof of that. I never got feedback on it because, of course, we never knew anything about the project or if there was a project or who the remote viewers were for China and so forth. Would it be your view there?
 
-[01:41:03] Unknown Speaker 8:  
+[01:41:03] Art Bell:  
 Right.
 
 [01:41:04] Art Bell:  
@@ -904,7 +904,7 @@ Wouldn't either.
 [01:44:04] Paul H. Smith:  
 All
 
-[01:44:04] Unknown Speaker 9:  
+[01:44:04] Unknown Speaker 8:  
 Right. Well, then
 
 [01:44:05] Art Bell:  
@@ -985,7 +985,7 @@ I I will add to that. This is Joe. One one of the one of the normal procedures f
 [01:53:03] Paul H. Smith:  
 Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think treason is too strong a term here. Treason implies that you're providing Damaging information to a known enemy. Ed didn't do that. He was, you know, in the various venues in which he released whatever information he did. He was, and perhaps you know, I don't know what his motivation was, but he didn't intend for that information necessarily to be used by an enemy or or or someone who wished to harm the United States. You know, of course, by releasing it publicly, you lose control of that information, and you don't know what use it will be put to. But that still doesn't constitute treason.
 
-[01:53:49] Unknown Speaker 10:  
+[01:53:49] Unknown Speaker 9:  
 In the
 
 [01:53:49] Lyn Buchanan:  
@@ -1548,7 +1548,7 @@ Yes. There are some things that people always ask about. You know, have you remo
 [02:41:18] Art Bell:  
 Personally, I think there'd be a lot more joy in remote viewing Marilyn Monroe's life. Right.
 
-[02:41:23] Unknown Speaker 11:  
+[02:41:23] Unknown Speaker 10:  
 Wildcard.
 
 [02:41:25] Lyn Buchanan:  
@@ -1596,7 +1596,7 @@ Damn! I hate that. I, you know, even though you feel the results will be differe
 [02:43:55] Lyn Buchanan:  
 It is to me too. In fact, one of the questions that I have on that subdirectory of your page, someone asked me about it, and I said that if it shows up on the internet, then these what's called open source intelligence gatherers-they gather intelligence from newspapers, magazines, the internet, and so on. They have search engines, and if I speak about this on the internet, I know that by the next morning, if I have said the word "Hussein," Arab country stuff like this, then that winds up in an intelligence database in a foreign country.
 
-[02:44:43] Unknown Speaker 12:  
+[02:44:43] Unknown Speaker 11:  
 Really?
 
 [02:44:44] Lyn Buchanan:  
