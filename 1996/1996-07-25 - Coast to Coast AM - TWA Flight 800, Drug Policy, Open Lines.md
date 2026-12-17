@@ -1191,10 +1191,10 @@ Well, one thing. After he mentioned his results on remote viewing regarding the 
 Well, how much of the program did you hear?
 
 [01:17:30] Caller 17:  
-I hear it on WODT. In in New Orleans.
+I hear it on WODT in New Orleans.
 
 [01:17:34] Art Bell:  
-So how much of the program did did you hear?
+So how much of the program did you hear?
 
 [01:17:37] Caller 17:  
 I heard it until five o'clock.
