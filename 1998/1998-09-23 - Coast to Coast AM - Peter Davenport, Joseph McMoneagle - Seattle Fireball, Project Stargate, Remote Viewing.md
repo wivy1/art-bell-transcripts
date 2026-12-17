@@ -183,7 +183,7 @@ Oh, I interviewed Robert - Bob before he died. Just before he died. Good. It's a
 [00:20:42] Art Bell:  
 It's a wild ride tonight. Come on along.
 
-[00:20:44] Ross Mitchell:  
+[00:20:44] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:21:28] Art Bell:  
@@ -468,7 +468,7 @@ Well, actually, what I mean by that is, in the context in which I understand tim
 [00:41:11] Art Bell:  
 Uh huh. All right. We'll pick up on the whole question of time when we come back. Top of the hour, so soon. And yes, we will open phones for you to talk to Joe. Joe McMoneagle, remote viewer 001, is my guest. He's a heavyweight. If you want, if you're curious about remote viewing, don't touch that dial.
 
-[00:42:02] Ross Mitchell:  
+[00:42:02] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:42:40] Art Bell:  
@@ -660,7 +660,7 @@ They normally don't bend. They usually shatter under pressure.
 [01:01:12] Art Bell:  
 Joe, hold on. We'll obviously pick up on that when we get back. Off into a whole different world, huh, folks? What a night. I'm Art Bell. This is Coast to Coast AM.
 
-[01:01:58] Ross Mitchell:  
+[01:01:58] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:02:41] Art Bell:  
@@ -894,7 +894,7 @@ Well, you can put it in a context that's more positive. For instance, if you're 
 [01:21:29] Art Bell:  
 Well, right. Hold on, Joe. We're at the top of the hour. Yeah, it's all part of the same intent, but inevitably, then there are destructive weather things that have occurred in areas that we've concentrated on, and believe me, we get email and we get letters saying, "Look what you did." I'm Art Bell and this is Coast to Coast AM.
 
-[01:22:27] Ross Mitchell:  
+[01:22:27] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:23:09] Art Bell:  
@@ -1539,13 +1539,13 @@ That's correct. And the way they found that out was using coordinates. But using
 [02:16:24] Art Bell:  
 All right. Very important. We're coming right back to it as we round the half-hour mark. I'm Art Bell. This is Coast to Coast AM with Joe McMoneagle.
 
-[02:17:50] Ross Mitchell:  
+[02:17:50] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:18:34] Art Bell:  
 Well, I'll tell you something that should have been remote viewed, and there is a very strange story going on in my little town of Pahrump. Very strange indeed. Let me just read you what the Daily Telegraph had to say, all right? Los Angeles: Police are investigating the death of a former Las Vegas casino boss after three men were arrested in the desert digging up a vault containing, check this out, folks, $26 million worth of silver belonging to him. He's Ted Binion, who until very recently owned Binion's Horseshoe, the site of the annual World Series of Poker. He was found dead at his home in what they think might be an accidental drug overdose, but they don't know. Police are questioning his girlfriend. Binion's treasure, and this is going to blow your mind, was in a reinforced concrete vault, 4.5 meters below ground, right here in the middle of town, next to a grocery store in Pahrump. $26 million worth of silver. It came right up out of the ground in the middle of Pahrump the other day. What can I say, folks? I live in a very, very strange place.
 
-[02:20:37] Ross Mitchell:  
+[02:20:37] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:20:42] Art Bell:  
