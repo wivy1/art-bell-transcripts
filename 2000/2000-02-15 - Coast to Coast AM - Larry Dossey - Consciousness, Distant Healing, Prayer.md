@@ -977,7 +977,7 @@ Yes. When I
 All right, I'll tell you what. Hold that story. We're right at the bottom of another hour. Time passes very quickly when you have an interesting topic. Biofeedback. We'll explore that in a moment.
 
 [01:38:52] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:39:26] Art Bell:  
 That would be me, and my guest is Doctor Larry Dossey. He'll be right back. Once again, here is Doctor Larry Dossey. Doctor, welcome back.
