@@ -1005,10 +1005,10 @@ I'm just saying I think I've got the gist of what you're saying, and I there are
 Hey, Art, how you doing? It's a honor to speak to you.
 
 [02:11:46] Art Bell:  
-Glad to have you,
+Glad to have you.
 
 [02:11:47] Caller 11 (Ron):  
-Art. You're familiar with the prophecies of the children of Fatima, Portugal?
+Art, you're familiar with the prophecies of the children of Fatima, Portugal?
 
 [02:11:53] Art Bell:  
 I am. Yes.
