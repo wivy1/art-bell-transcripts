@@ -125,7 +125,7 @@ Unless you're talking about a private plane, but the cases that Haines was deali
 Right?
 
 [00:17:14] Leslie Kean:  
-So you've got the copilot and you've got a flight engineer that are all up there, and they all see it. So that's another very, very, you know, valuable thing about this information that they can provide us is that there's- they're multi-witness sightings, and they are in a position to provide great data. And it's just a tragedy that they've been so ridiculed and humiliated over the years that they don't provide- they don't report these things.
+So you've got the copilot and you've got a flight engineer that are all up there, and they all see it. So that's another very, very, you know, valuable thing about this information that they can provide us is that there's... they're multi-witness sightings, and they are in a position to provide great data. And it's just a tragedy that they've been so ridiculed and humiliated over the years that they don't provide- they don't report these things.
 
 [00:17:36] Art Bell:  
 As you researched the story, was- I've always wondered about this, Leslie, and I- you may not have been able to find out, but I've always wondered of the sightings that take place on U.S. commercial aircraft, I wonder what percentage actually get reported?
@@ -143,7 +143,7 @@ But he, you know, he said he couldn't say for sure. He's interviewed, you know, 
 That tells you clearly-
 
 [00:18:15] Leslie Kean:  
-An estimate and a guess on his part.
+But that's an estimate and a guess on his part.
 
 [00:18:17] Art Bell:  
 Yeah, that tells you the magnitude of the pressure, though, that obviously would be on these commercial pilots not to report one of those.
@@ -161,10 +161,10 @@ Well, it just came out yesterday in the *Providence Journal*, which is the paper
 Right.
 
 [00:18:43] Leslie Kean:  
-And the website, if people want to go and read it, is `www.projo.com`. That's `p-r-o-j-o.com`, and you just click on "Commentary", and you'll see the story in there. It's also going to be coming out in the *San Francisco Examiner*.
+And the website, if people want to go and read it, is `www.projo.com`. That's `p-r-o-j-o.com`, and you just click on "Commentary", and you'll see the story in there. It's also going to be coming out in the *San Francisco Examiner* next week.
 
 [00:19:01] Art Bell:  
-Oh, really? Next week. Next week.
+Oh, really? Next week.
 
 [00:19:03] Leslie Kean:  
 On Tuesday, which is, you know, a daily here in San Francisco, and I've got it some other places, which I hope will pick it up as well.
@@ -173,10 +173,10 @@ On Tuesday, which is, you know, a daily here in San Francisco, and I've got it s
 And you never know, the wire services.
 
 [00:19:15] Leslie Kean:  
-Hopefully, it'll go out on the wire services. If any listeners want it to get- be picked up by their newspaper, they can see- give them a call and see if they'll run it.
+Hopefully, it'll go out on the wire services. If any listeners want it to get... be picked up by their newspaper, they can see... give them a call and see if they'll run it.
 
 [00:19:22] Art Bell:  
-All right. I'll tell you what. I'd like to hold you over just a little bit past the bottom of the hour, if you're able to do that. Right. You know that we've got Steven Greer coming up next hour. You know Steven?
+All right. I'll tell you what. I'd like to hold you over just a little bit past the bottom of the hour, if you're able to do that. All right. You know that we've got Steven Greer coming up next hour. You know Steven?
 
 [00:19:35] Leslie Kean:  
 I certainly do, and I've actually referenced a witness in my story who's coming forward as one of Steven's witnesses next week. Oh. Who will be talking about one of the cases that I do write about in the story.
@@ -257,7 +257,7 @@ I didn't run across that one. Oh, that sounds fascinating to me. I'd like to kno
 Jaime Maussan would be the person to talk to, and he can fill you in. But they actually had some collisions in Mexico. So anyway, I was kind of speculating myself about the angle of attack with this story, and my feeling is that though it- we can't seem to get them to realize it's a national security issue, or they won't admit it, or it isn't because they know, whatever the case may be, this would seem to be a different angle of attack. If you're talking about regular old airline safety, is this sort of another way to get where you want to go?
 
 [00:30:52] Leslie Kean:  
-Yes, I think it's another way to force recognition of the reality of the phenomena. I mean, that's one reason why, as somebody that believes that the reality of the phenomena should be officially recognized, when I saw this study, I thought, "Here is something that is going to require response," because, you know, the data in this study is so legitimate. It does deal with an issue of aviation safety, which is of a concern to everybody, and you know it's going to have to be acknowledged and responded to. And for that reason, I thought it was very significant and needed to be presented into- in the press. And we'll see. So far, there hasn't been much response to this report, but you know, and it's the report. By the way, if people want to look at this study by Richard Haines, they can go to `www.narcap.org`. NARCAP is N-A-R-C-A-P. It stands for the National Aviation Reporting Center on Anomalous Phenomena, and it's a fascinating thing to read. And I recommend people doing that.
+Yes, I think it's another way to force recognition of the reality of the phenomena. I mean, that's one reason why, as somebody that believes that the reality of the phenomena should be officially recognized, when I saw this study, I thought, "Here is something that is going to require response," because, you know, the data in this study is so legitimate. It does deal with an issue of aviation safety, which is of a concern to everybody, and you know it's going to have to be acknowledged and responded to. And for that reason, I thought it was very significant and needed to be presented into... in the press. And we'll see. So far, there hasn't been much response to this report, but you know, and it's the report. By the way, if people want to look at this study by Richard Haines, they can go to `www.narcap.org`. NARCAP is N-A-R-C-A-P. It stands for the National Aviation Reporting Center on Anomalous Phenomena, and it's a fascinating thing to read. And I recommend people doing that.
 
 [00:31:51] Art Bell:  
 All right. Well, bless your heart. I hope your story goes national. It's probably pretty good timing. A story like this has a better shot on the weekends than it does the week. So, if it's going to go national, probably this weekend would be the time. So, if there's any AP, UPI-type people listening, they could go to the link, your link, and consider the story as is, huh?
