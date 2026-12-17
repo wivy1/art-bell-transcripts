@@ -1265,7 +1265,7 @@ In fact, I have to say I love that idea. I'd love to meet these individuals. I'd
 [01:48:33] Art Bell:  
 Might be arranged, Professor. Hold tight.
 
-[01:50:26] Ross Mitchell:  
+[01:50:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:07] Art Bell:  
@@ -1448,7 +1448,7 @@ All right, hold it right there. Well, something is though. Something is pushing 
 [02:11:59] Art Bell:  
 Good morning, everybody. We're about to start taking calls for Professor Brian Greene. Based on the material you've heard this evening, if you have a question, well, here's how you do it:
 
-[02:12:30] Ross Mitchell:  
+[02:12:30] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:12] Art Bell:  
@@ -1703,7 +1703,7 @@ Yeah, absolutely, and this has been documented certainly in you know weather sys
 [02:32:13] Art Bell:  
 Well, I hope it is all that ordered. Professor Brian Greene is my guest. Good morning in the darkness, which is where we operate most of the time. This is Coast to Coast AM, and I'm Art Bell.
 
-[02:34:10] Ross Mitchell:  
+[02:34:10] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:51] Art Bell:  
