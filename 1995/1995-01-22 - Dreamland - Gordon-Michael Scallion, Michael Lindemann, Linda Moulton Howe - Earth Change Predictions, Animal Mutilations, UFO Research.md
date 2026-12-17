@@ -204,7 +204,7 @@ Very selfishly, there isn't a night that goes by when I when I don't say a praye
 [00:20:25] Art Bell:  
 Right, Gordon, and I, I understand. We've got a break right here. We'll be right back.
 
-[00:20:52] Ross Mitchell:  
+[00:20:52] Ross Mitchell (recording):  
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
 
 [00:20:58] Art Bell:  
@@ -414,7 +414,7 @@ And then when the vision repeated itself, I realized that what we were looking a
 [00:40:59] Art Bell:  
 Holy mackerel, Gordon! We've reached the top of the hour, and maybe it is well that we have. What a moment! Stay right where you are. We'll be right back to you. We're going to do some news and a couple of things. We'll be right back to you. You're listening to Gordon-Michael Scallion. I'm Art Bell. The program is called Dreamland. We'll be back.
 
-[00:42:11] Ross Mitchell:  
+[00:42:11] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:42:25] Art Bell:  
@@ -635,7 +635,7 @@ Okay. Good evening.
 [01:02:47] Art Bell:  
 Take care. Well, there's a lot for you all to think about, Gordon-Michael Scallion, and I guess I have no comments on the predictions made. Are they really not needed, are they? Good evening. I'm Art Bell, and this is Dreamland. We'll be back.
 
-[01:03:22] Ross Mitchell:  
+[01:03:22] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:03:46] Art Bell:  
@@ -803,7 +803,7 @@ For example, this book called "The Fire Officer's Guide to Disaster Control" is 
 [01:23:32] Art Bell:  
 God, I bet he took a flash fire of criticism, Michael. We're at the top of the hour, so relax, get get another cup of coffee or whatever it is you're you're drinking, and we'll be back to you in just very few moments. Michael Lindemann is my guest from the 2020 Group. This is Dreamland.
 
-[01:24:08] Ross Mitchell:  
+[01:24:08] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:24:39] Art Bell:  
