@@ -20,7 +20,7 @@ Yes. Okay, this is Mike in New York.
 Yes, Mike.
 
 [00:15:42] Caller 1 (Mike):  
-Okay, first thing I wanted to make a comment, Art, about the Egyptian program and how much any comparison has been done to the pyramids in, like, Central and South America, and then also.
+Okay, the first thing I wanted to make a comment, Art, about the Egyptian program and how much any comparison has been done to the pyramids in, like, Central and South America, and then also.
 
 [00:15:55] Art Bell:  
 Well, the Egyptian program-I don't think compared at all to Central and South America. I saw the project program on Egypt.
@@ -443,7 +443,7 @@ All right, let's get it straight again. You saw a black line,
 Yeah,
 
 [00:35:32] Art Bell:  
-Which indicated to you that somebody-of course, Egyptians thousands of years ago-you wouldn't be referring to them. You mean very recently?
+Which indicated to you that somebody-of course, the Egyptians thousands of years ago-you wouldn't be referring to them. You mean very recently?
 
 [00:35:40] Caller 8:  
 Yeah, looked like a fresh black line going up to that wall.
@@ -860,7 +860,7 @@ So, you two, I take it, assume that that meant whoever it was wanted to speak wi
 Yes. And actually, I think you'll see that farther down the line as we play more of these voices from this house, that this child is almost longing for parents, maybe.
 
 [00:59:17] Art Bell:  
-Boy, that brings us right back to that place we always get to in this program, and yes, that is that. You know, we all try and imagine what happens to us when we pass on, and there are terrible tragedies where children pass on, of course. You know, at a very young age, and if what you all pick up on these tapes is real and it's the truth, then that would seem to indicate that on the other side you are what you are when you pass. If you are a child, you are a child. If you are a grumpy old man, then you're a grumpy old man on the other side, and that just doesn't fit in with a lot people's image of what heaven would be?
+Boy, that brings us right back to that place we always get to in this program, and yes, that is that. You know, we all try and imagine what happens to us when we pass on, and there are terrible tragedies where children pass on, of course. You know, at a very young age, and if what you all pick up on these tapes is real and it's the truth, then that would seem to indicate that on the other side you are what you are when you pass. If you are a child, you are a child. If you are a grumpy old man, then you're a grumpy old man on the other side, and that just doesn't fit in with a lot of people's image of what heaven would be?
 
 [01:00:00] Brendan Cook:  
 That's correct. I mean, we don't believe that you change at all once you've passed on.
@@ -944,13 +944,13 @@ Yeah, well, and they're actually from the same house.
 From the same house.
 
 [01:05:07] Brendan Cook:  
-Yeah, this house was extremely active, and a lot of it, and you'll hear this in the recordings, seems to be the kid. I mean, you'll hear the kid. They've seen the kid. We've seen the kid being there. When we first pulled up into the driveway, the first night we went and conducted the preliminary investigation, the two owners of the house were sitting out on the driveway, and they wouldn't even go in their house. And as soon as we pulled in, we saw they had. It's like it's a three-story home, no, a two-story home. And up on the second story, there's two sets of windows. And we had just pulled in, and I looked up and saw something walk across the window. It was almost like a shadow. And I immediately asked the owner, "Is anybody inside the house?" And he said, "No, no one's inside the house. We're sitting out here waiting for you."
+Yeah, this house was extremely active, and a lot of it, and you'll hear this in the recordings, seems to be the kid. I mean, you'll hear the kid. They've seen the kid. We've seen the kid being there. When we first pulled up into the driveway, the first night we went and conducted a preliminary investigation, the two owners of the house were sitting out on the driveway, and they wouldn't even go in their house. And as soon as we pulled in, we saw they had. It's like it's a three-story home, no, a two-story home. And up on the second story, there's two sets of windows. And we had just pulled in, and I looked up and saw something walk across the window. It was almost like a shadow. And I immediately asked the owner, "Is anybody inside the house?" And he said, "No, no one's inside the house. We're sitting out here waiting for you."
 
 [01:05:59] Art Bell:  
 And.
 
 [01:06:00] Brendan Cook:  
-I asked, "Well, is there a ceiling fan maybe that you know was spinning around that might have caused that shadow?" He said, "No, there's no ceiling fan in that room." So, and I think all of us saw it. All four members of the GIS that were there and the two owners of the house all saw this in the window.
+I asked, "Well, is there a ceiling fan maybe that you know was spinning around that might have caused that shadow?" And he said, "No, there's no ceiling fan in that room." So, and I think all of us saw it. All four members of the GIS that were there and the two owners of the house all saw this in the window.
 
 [01:06:17] Art Bell:  
 Has this caused the man who I don't want to name, and I hope you won't, has this caused the man, the undertaker, to rethink what he's doing for a living?
@@ -1205,7 +1205,7 @@ Yeah, I asked him that when he called.
 And what we'll do is a few voices down here. Voice number 8. We'll get into that a little bit more because it kind of goes along with the story of the voice.
 
 [01:19:49] Art Bell:  
-How is this man handling this? I mean, you know, it would be bad enough to think that you're haunted to the degree you'd pick up a phone and call somebody like GIS. But then to hear what GIS records in your home, that would be over the top totally. I mean, if you lived in that home, it's easy enough to sit out here in the audience and you know rationalize this away. But if you were the guy who had called you, and then you heard this, and I presume you played all these for him, right?
+How is this man handling this? I mean, you know, it would be bad enough to think that you're haunted to the degree you'd pick up a phone and call somebody like GIS. But then to hear what GIS records in your home, that would be over the top totally. I mean, if you lived in that home, it's easy enough to sit out here in the audience and you know rationalize this away. But if you were the guy who had called you, and then you heard this, and I presume you've played all these for him, right?
 
 [01:20:20] Barbara McBeath:  
 No, we have not played these for him yet.
@@ -1361,7 +1361,7 @@ They're probably. I guess they're aware that they suddenly have a means to commu
 It would seem that way, but there's some voices where we don't hear anything from them again. And obviously, we mentioned this before. We're trying to utilize that real-time recorder that you kept bringing up to us.
 
 [01:30:35] Art Bell:  
-Well, sure. Are you experimenting with that? And what we're talking about here, folks, is you could have a recorder where you'd have a record head, and then you'd have a playback head active, and you would actually hear in real time what was being said to you, rather than having to take the recorder or the hard drive back and playback and pick all of this out hours later. You'd have the ability to be truly interactive with the entity because you'd hear the entity voice within a second or two or three or four of when it was said. So you could then respond and start to become interactive. That was the concept that I gave you all. Somebody provided you with some kind of machine, right?
+Well, sure. Are you experimenting with that? And what we're talking about here, folks, is you could have a recorder where you'd have a record head, and then you'd have a playback head active, and you would actually hear in real time what was being said to you, rather than having to take the recorder or the hard drive back and play it back and pick all of this out hours later. You'd have the ability to be truly interactive with the entity because you'd hear the entity voice within a second or two or three or four of when it was said. So you could then respond and start to become interactive. That was the concept that I gave you all. Somebody provided you with some kind of machine, right?
 
 [01:31:18] Brendan Cook:  
 That's correct. A man named Christopher Helms has built us. Well, initially he built us two real-time recorders, and you know we played some voices from them on the last show we did with you, and there were a couple bugs that need to be worked out with tape delay and background hiss and things like that. We're actually working on our fifth model right now, and you know, just testing it. It is so much clearer than the previous models.
@@ -1841,7 +1841,7 @@ Yes, you did.
 An older woman. Okay. We just need to keep moving. We have so many, and we've been talking so much. Number 13.
 
 [01:53:54] Barbara McBeath:  
-This was recorded up in Idaho at an old school that's now a museum, you'll hear the gentleman that brought us there saying, "There's a lot of neat history behind the building." And we were walking along the side of the building outside, but there was a voice that told us to get out.
+This was recorded up in Idaho at an old school that's now a museum, and you'll hear the gentleman that brought us there saying, "There's a lot of neat history behind the building." And we were walking along the side of the building outside, but there was a voice that told us to get out.
 
 [01:54:16] Art Bell:  
 Get out, get oh really get out. All right, let's listen.
@@ -2123,7 +2123,7 @@ The time or yeah, I guess it's just human beings who attach the darkness and wit
 You know there's less noise happening
 
 [02:09:38] Art Bell:  
-Of the unknown, but somebody on the other side they don't know day from night, do they?
+Of the unknown, but to somebody on the other side they don't know day from night, do they?
 
 [02:09:42] Barbara McBeath:  
 No, if they're there, they're there. You know and you know there is less noise at nighttime. You know, there's not as much traffic. There's not you're not having to be bothered by other people in the cemetery at nighttime. But other than that, you can still record EVP during the day.
@@ -2132,7 +2132,7 @@ No, if they're there, they're there. You know and you know there is less noise a
 All right, number 17.
 
 [02:10:03] Barbara McBeath:  
-This one was recorded by Roger at Parco Hotel, and you'll hear Barry say he was talking to me, and he says, "Remember that you said they used to make them smell nice." He was talking about potpourri. Use potpourri for fragrance, you know, to in the olden days.
+This one was recorded by Roger at Parco Hotel, and you'll hear Barry say he was talking to me, and he says, "Remember that you said they used to make them smell nice." He was talking about potpourri. He used potpourri for fragrance, you know, to in the olden days.
 
 [02:10:26] Art Bell:  
 Yes.
@@ -2252,7 +2252,7 @@ I see. So at least he didn't have to travel all that far.
 No.
 
 [02:13:52] Art Bell:  
-This is going to make a big difference in the future programs that the quality, the programs that we do. You realize that, of course.
+This is going to make a big difference in the future programs, the quality of the programs that we do. You realize that, of course.
 
 [02:13:58] Brendan Cook:  
 Oh, definitely, I realized that the first when I was putting the CD together.
