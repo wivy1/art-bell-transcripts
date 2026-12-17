@@ -271,7 +271,7 @@ Oh, I'm sorry. I didn't mean to drive you nuts.
 Yeah, see, you were listening to like 30 seconds in the past. So what you and I say right now will not appear in people's ears until perhaps as much as 30 seconds later. Kind of time travel.
 
 [00:21:32] Caller 3:  
-Is that awesome?
+Isn't that awesome?
 
 [00:21:37] Art Bell:  
 Fairly awesome. Anyway, you're here now, so surely you had something on your mind when you dialed.
@@ -958,7 +958,7 @@ Hello, Art.
 Hi.
 
 [00:56:20] Caller 11 (Michelle):  
-Hopefully, it's not too loud. I am sitting outside on the patio at McDonald's, getting a late lunch. On my way to go take a Christmas present for my mom to the post office.
+Hopefully, it's not too loud. I am sitting outside on the patio at McDonald's, getting a late lunch. On my way to go take a Christmas present from my mom to the post office.
 
 [00:56:31] Art Bell:  
 McDonald's in Tokyo, right?
@@ -1455,7 +1455,7 @@ No, no,
 Yes, yes. Well, that was one.
 
 [01:17:16] Caller 15:  
-Okay, it may have been. I, but the one that I was involved with is I sent you a fax real quick because I could never get on my telephone line. Could never call you.
+Okay, it may have been. I, but the one that I was involved with is I sent you a fax real quick because I could never get on my telephone line. I could never call you.
 
 [01:17:27] Art Bell:  
 Right.
@@ -1883,7 +1883,7 @@ But I mean, here's like a kind of a third option where, like, maybe our first co
 Right?
 
 [01:40:02] Caller 21:  
-And then you know, it's like when we, as humans, I think it's easy to process aliens, especially if they're not really physically here and they're just out there. But what I always get curious is like, if it's actually a radio signal or we actually intercepted some sort of communication, and then begin to actually have real communications in whatever form that could be. Like, I wonder what who would there be like a consensus of all the countries, or would it be just Americans? And then, you know, once we get further, you know, invested communicating with these aliens, we saw their, you know, culture. I mean, right now, at least in America, there's so much like cultural upheaval.
+And then you know, it's like when we, as humans, I think it's easy to process aliens, especially if they're not really physically here and they're just out there. But what I always get curious is like, if that was actually a radio signal where we actually intercepted some sort of communication, and then began to actually have real communications in whatever form that could be. Like, I wonder what who would there be like a consensus of all the countries, or would it be just Americans? And then, you know, once we get further, you know, invested communicating with these aliens, we saw their, you know, culture. I mean, right now, at least in America, there's so much like cultural upheaval.
 
 [01:40:46] Art Bell:  
 Right. Well, you know what? This is so much overused, sir. But I do think this. I think that if it was a verified alien signal, that it would bring the world together to some great degree.
@@ -1895,7 +1895,7 @@ Really?
 Yeah, I do. I really do. So
 
 [01:41:00] Caller 21:  
-I don't. I think we're still in the. I don't think we're paranoid against aliens. I think we're paranoid against other countries because any communication that we have with aliens, where it's radio, who's going to control that? And then you have, you know, all the. I mean, I know we have supposed and supposed allies around the world, but that's, you know, they're tentative at best. If some deal can be struck with, you know, an outside force with technology that will give another country the edge.
+I don't know. I think we're still in this. I don't think we're paranoid against aliens. I think we're paranoid against other countries because any communication that we have with aliens, where it's radio, who's going to control that? And then you have, you know, all the. I mean, I know we have supposed and supposed allies around the world, but that's, you know, they're tentative at best. If some deal can be struck with, you know, an outside force with technology that will give another country the edge.
 
 [01:41:31] Art Bell:  
 Well, okay, think about this. Think about how horrible it would be if we did get in communication with aliens, and all they wanted to do was speak to Putin.
@@ -1919,7 +1919,7 @@ Yeah, I'm-
 Still there?
 
 [01:42:14] Caller 21:  
-Oh yeah, yeah. I thought you were saying something, but no. I would just like I would just think that what I what I'm really interested in is if we see a culture that is maybe has superior technology, but we do not like their culture or the way they handle themselves on their own planet. I would be surprised if there wouldn't be some pressure to cease communications if we don't like the way in which their culture acts on their own planet. Maybe like there's, you know, two distinct gender groups, like a male and a female, and one is like, you know, like a really.
+Oh yeah, yeah. I thought you were saying something, but no. I would just like I would just think that what I'm really interested in is if we see a culture that maybe has superior technology, but we do not like their culture or the way they handle themselves on their own planet. I would be surprised if there wouldn't be some pressure to cease communications if we don't like the way in which their culture acts on their own planet. Maybe like there's, you know, two distinct gender groups, like a male and a female, and one is like, you know, like a really.
 
 [01:42:54] Art Bell:  
 You know, that's a pretty interesting question. What if we got in touch with an alien race, and it was nothing but males, or nothing but females?
@@ -3019,7 +3019,7 @@ Hi. I'm trying to get a friend of mine named Rick.
 No, no, don't give me whole names.
 
 [02:19:35] Caller 54:  
-No, no. All right. Well, he studied with Jane Roberts of the Seth material, and hopefully, we'll get in contact with you. He's he'll make a great guest. He's been teaching the material for.
+No, no. All right. Well, he studied with Jane Roberts of the Seth material, and hopefully, he'll get in contact with you. He's he'll make a great guest. He's been teaching the material for.
 
 [02:19:47] Art Bell:  
 Okay, well, get hold of my producer, and that's a way to do that. You're on the air. Hello.
