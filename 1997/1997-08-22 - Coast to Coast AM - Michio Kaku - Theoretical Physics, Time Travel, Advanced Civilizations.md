@@ -1533,7 +1533,7 @@ Well, I've interviewed you know physicists from IBM. They're friends of mine, an
 It would also be invented probably along with a replicator.
 
 [02:50:00] Michio Kaku:  
-Yeah. Right. However, you know, Larry Krauss, who wrote the book " The Physics of Star Trek," you know, he's a friend of mine, and he and I both agree that the transporter we haven't got a clue really. With warp drive, we have a theory. You know. You just need that lithium crystals and ten to the nineteen billion electron volts. But with transporters, we don't even know how to start with a transporter. It seems so simple, right? You see it on television every night, right?
+Yeah. Right. However, you know, Larry Krauss, who wrote the book " The Physics of Star Trek," you know, he's a friend of mine, and he and I both agree that the transporter we haven't got a clue really. With warp drive, we have a theory. You know. You just need dilithium crystals and ten to the nineteen billion electron volts. But with transporters, we don't even know how to start with a transporter. It seems so simple, right? You see it on television every night, right?
 
 [02:50:27] Art Bell:  
 Oh yes, reruns.
