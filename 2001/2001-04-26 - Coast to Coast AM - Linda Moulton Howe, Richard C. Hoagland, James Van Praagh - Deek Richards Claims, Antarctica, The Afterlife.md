@@ -206,7 +206,7 @@ And stay up late. More later.
 Later, indeed. That's Linda Moulton Howe, and oh my, my, my! When you think about all of this, and we'll sort of chronicle it here in a moment for you. Kent tells second lie, and caves in immediately. Second time, first time JPL. Second time, and there's more to tell. There's a lot more to tell about this, and there's a lot to wonder about it. Is he really DIA? Is he really an official disinformation agent? Maybe. We're going to update Antarctica in a moment.
 
 [00:20:48] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:21:14] Art Bell:  
 It is indeed, and we're going to sort through a little more of the infamous Deek story slash Kent slash now's happened twice story in a moment, and then we're going to update you on what's going on in the Antarctica, and that is such a big mystery. It's a gigantic mystery, and it's just getting thicker and thicker and thicker. Stay right there.
