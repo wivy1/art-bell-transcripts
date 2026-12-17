@@ -940,7 +940,7 @@ I'm sorry to be the bearer of bad tidings.
 [01:17:36] Art Bell:  
 Well, that's catastrophic tidings, actually. We haven't even got to the catastrophic tidings. Stay there on the phone because I want to examine your telephone a little bit and or redial the telephone number. We're getting a lot of clicks and crunches and bald, bald. I don't know if I'm in for that. But the souls have voted already, so it's too late. No hair, sex, but no hair. I don't know. I was hoping for better. The IQ of 400, that sounds good, huh? But bald.
 
-[01:19:29] Ross Mitchell:  
+[01:19:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:20:20] Art Bell:  
