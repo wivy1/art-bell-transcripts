@@ -74,7 +74,7 @@ Well, I mean, on the microcosm, one could say they see a lot of it. But we could
 So you think ninety-five percent of Christians are just hovering?
 
 [00:08:27] Patch Adams:  
-Right. I mean, one, they don't give themselves a personal benefit. If a person truly surrenders to Christ, they need never suffer. I'm speaking not as a Christian, but as an understander of the texts and meeting a few faithful people that that if one is full of their faith, it covers their suffering, so they won't suffer. They won't want the Lord is my shepherd; I shall not want. And so, by wanting, they obviously are not shepherded, and we are a society of wanting. So, one of the benefits of having a faith, and some would suggest, certainly Dostoevsky did, that that if people didn't, if God didn't exist, humans would have created God for that purpose to try to give them meaning in some way.
+Right. I mean, one, they don't give themselves a personal benefit. If a person truly surrenders to Christ, they need never suffer. I'm speaking not as a Christian, but as an understander of the texts and meeting a few faithful people that that if one is full of their faith, it covers their suffering, so they won't suffer. They won't want. "The Lord is my shepherd; I shall not want." And so, by wanting, they obviously are not shepherded, and we are a society of wanting. So, one of the benefits of having a faith, and some would suggest, certainly Dostoevsky did, that that if people didn't, if God didn't exist, humans would have created God for that purpose to try to give them meaning in some way.
 
 [00:09:24] Art Bell:  
 That's right,
@@ -137,7 +137,7 @@ That's right. That's right.
 And I was one of those people. I was a happy-go-lucky, playful kid until those two years. Then the last hospitalization, I changed my life forever. I looked around. I didn't see a staff any happier than the patients.
 
 [00:14:10] Art Bell:  
-When it came on, when this came on to you, I mean, you were pretty much lucky, and then boom. Is it like a big curtain coming down in your life? Do you have any
+When it came on, when this came on to you, I mean, you were pretty much happy-go-lucky, and then boom. Is it like a big curtain coming down in your life? Do you have any
 
 [00:14:21] Patch Adams:  
 Long enough ago to where I mostly philosophize about it than have a fully clear memory? I was a happy go lucky nerd kid. My father died. We were uprooted, came back to America, and the hate and the racism it was everywhere. People being denied eating at food counters and going to the bathroom and drinking fountains. It was inexcusable.
@@ -170,7 +170,7 @@ It's just that the media and the attention that the '60s had is that it looked l
 Are there really movements going on all the time? What's going on right now?
 
 [00:17:20] Patch Adams:  
-Oh, damn! I mean, there are countless movements.
+Oh, damn! I mean, there are countless movements going on.
 
 [00:17:22] Art Bell:  
 Yes, but that would have the equivalent.
@@ -185,7 +185,7 @@ That's right. I've interviewed them.
 Yeah, she's a good friend, and
 
 [00:17:41] Art Bell:  
-You know Julia Butterfly.
+You know Julia Butterfly?
 
 [00:17:42] Patch Adams:  
 Oh, yeah, she were buddies, and so the environment is a huge thing that that is different now than when we grew up.
@@ -254,7 +254,7 @@ I'm going to get to that.
 I know you are.
 
 [00:24:20] Patch Adams:  
-I was never that we didn't want have people think that they owed something. We're a political act to recreate community, and we cannot conceive of a community that won't take care of its people, not out of responsibility and guilt, but out of the ecstatic experience of a sense of belonging. In that same vein, we've never had anything to do with third-party reimbursement, Medicaid, Medicare, Blue Cross. We never heard anyone say anything good about them, so we didn't want to have anything to do with them. We also have a lot of control over the way care is delivered. We also have never carried malpractice insurance. When you carry malpractice insurance, you're telling your patients, "I'm afraid of you and I don't trust you," so you live your professional career in fear and mistrust. We are the politics of vulnerability, so we did not have people sign waivers. We decided not to be frightened. We also have been the only hospital to fully integrate all the healing arts, so that straight medicine as well as all of complementary medicine was always welcome. As a family doctor, my initial interviews with patients were three or four hours long, and in spending that kind of time with patients, we found that practically no one was healthy, if we defined health as a happy, vibrant, exuberant life. And so that it very quickly behooved us to really look at the whole person, to start looking at a person and saying, look, people want to learn how to make friends. They want to learn how to love life. They want to learn how to be full of wonder and curiosity and passion and hope. They want their sense of humor back. And that these were medical issues, and that's why from our very beginning we integrated medicine with performing arts and crafts and agriculture and nature, education, recreation, social service. That this was all part of the package of being a doctor and a hospital in a community. We did this for twelve years. No one gave us a single donation in that whole time. In fact, our staff had to work outside jobs to pay to practice medicine, which is what I've done for 30 years. Is pay to practice medicine.
+I was never that we didn't want have people think that they owed something. We were a political act to recreate community, and we cannot conceive of a community that won't take care of its people, not out of responsibility and guilt, but out of the ecstatic experience of a sense of belonging. In that same vein, we've never had anything to do with third-party reimbursement, Medicaid, Medicare, Blue Cross. We never heard anyone say anything good about them, so we didn't want to have anything to do with them. We also have a lot of control over the way care is delivered. We also have never carried malpractice insurance. When you carry malpractice insurance, you're telling your patients, "I'm afraid of you and I don't trust you," so you live your professional career in fear and mistrust. We are the politics of vulnerability, so we did not have people sign waivers. We decided not to be frightened. We also have been the only hospital to fully integrate all the healing arts, so that straight medicine as well as all of complementary medicine was always welcome. As a family doctor, my initial interviews with patients were three or four hours long, and in spending that kind of time with patients, we found that practically no one was healthy, if we defined health as a happy, vibrant, exuberant life. And so that it very quickly behooved us to really look at the whole person, to start looking at a person and saying, look, people want to learn how to make friends. They want to learn how to love life. They want to learn how to be full of wonder and curiosity and passion and hope. They want their sense of humor back. And that these were medical issues, and that's why from our very beginning we integrated medicine with performing arts and arts and crafts and agriculture and nature, education, recreation, social service. That this was all part of the package of being a doctor and a hospital in a community. We did this for twelve years. No one gave us a single donation in that whole time. In fact, our staff had to work outside jobs to pay to practice medicine, which is what I've done for 30 years. Is pay to practice medicine.
 
 [00:26:25] Art Bell:  
 What was the traditional medical community's, and I mean local to you at that time, reaction to what you were doing? I mean,
@@ -296,7 +296,7 @@ Well, I mean the figures are there. People debate five or more percent one way o
 All right. Let's talk about malpractice for a second. Let's say we want to get rid of the concept of malpractice. How do you get rid of then, or how do you address incompetence?
 
 [00:29:48] Patch Adams:  
-Well, you think slapping a lawsuit on somebody's going to get them to stop being incompetent? Well, it's such an absurdous thing. Most lawsuits have nothing to do with competence.
+Well, you think slapping a lawsuit on somebody's going to get them to stop being incompetent? Well, it's such an absurdist thing. Most lawsuits have nothing to do with competence.
 
 [00:29:58] Art Bell:  
 No, but I mean, how do you root out truly incompetent doctors? What method do you use?
@@ -410,7 +410,7 @@ Well, maybe we have them at the cost of not having low-income housing.
 Well, maybe
 
 [00:35:28] Patch Adams:  
-The implication that we have so often now with money and what it's spent on is that we only have so much money, and that what it's that we are in a real dilemma if that's the case. Because would you rather have say three children who need liver, lung transplants or have low-income housing for fifteen families? It's very easy decision for me if it's an either or.
+The implication that we have so often now with money and what it's spent on is that we only have so much money, and that what it's that we are in a real dilemma if that's the case. Because would you rather have say three children who need liver, lung transplants or have low-income housing for fifteen families? It's a very easy decision for me if it's an either-or.
 
 [00:36:01] Art Bell:  
 Is it really easy for you?
