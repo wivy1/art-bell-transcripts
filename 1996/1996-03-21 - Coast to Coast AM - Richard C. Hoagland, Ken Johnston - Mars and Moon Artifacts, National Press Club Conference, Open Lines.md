@@ -36,11 +36,8 @@ I am looking at the Capitol Dome of the United States Capitol, in the in the cen
 [00:05:13] Art Bell:  
 Wow.
 
-[00:05:14] Unknown Speaker 1:  
-We
-
 [00:05:14] Richard C. Hoagland:  
-Had we had I had a live conversation with a producer afterward. They were so excited by the photographs. They were so entranced by the analysis. They were so in tune with the historical aspect of what we are proposing and what has to happen now. And in this country, it's as if it did not happen. And we're the ones that spent guys twenty billion dollars to go to the moon.
+We had, we had, I had a live conversation with a producer afterward. They were so excited by the photographs. They were so entranced by the analysis. They were so in tune with the historical aspect of what we are proposing and what has to happen now. And in this country, it's as if it did not happen. And we're the ones that spent guys twenty billion dollars to go to the moon.
 
 [00:05:39] Art Bell:  
 Oh, you're absolutely right. Now,
@@ -169,7 +166,7 @@ Particularly that panorama, the one where you can see the intense geometric haze
 Sure.
 
 [00:15:18] Richard C. Hoagland:  
-And that order has been delayed and delayed and delayed and delayed and finally three days ago, we I had Carrie call the the head of the lab here at NSSDC, and he had sworn that this had gone out by FedEx a week ago, and he went to another office and found it sitting on someone's desk.
+And that order has been delayed and delayed and delayed and delayed and finally three days ago, we I had Kerry call the the head of the lab here at NSSDC, and he had sworn that this had gone out by FedEx a week ago, and he went to another office and found it sitting on someone's desk.
 
 [00:15:37] Art Bell:  
 Ah.
@@ -217,7 +214,7 @@ The more and more I've been exposed to looking at the data and realizing, actual
 Himself. Ken, I'm going to ask you to hold it there. We're breaking here at the bottom of the hour, and we'll pick this back up out of the bottom of the hour. A contractor for NASA, actually, with all the data and photo documentation. A supervisor, Ken Johnston, and Richard C. Hoagland. Back in a moment.
 
 [00:21:57] Art Bell:  
-Sure is, and I have with me Richard C. Hoagland, who was a science advisor to Walter Cronkite. I did some work for NASA, and for a long time has been an advocate that there's much more on the Moon and Mars than we've been told. With him tonight is Ken Johnston, who was a contractor taking care of. Actually, it was NASA's data and photo documentation supervisor by contract. And in other words, he's the guy who got all the photos, and he's with us. Back in a moment.
+Sure is, and I have with me Richard C. Hoagland, who was a science advisor to Walter Cronkite, did some work for NASA, and for a long time has been an advocate that there's much more on the Moon and Mars than we've been told. With him tonight is Ken Johnston, who was a contractor taking care of. Actually, it was NASA's data and photo documentation supervisor by contract. And in other words, he's the guy who got all the photos, and he's with us. Back in a moment.
 
 [00:23:04] Art Bell:  
 Back now to Richard C. Hoagland and Ken Johnston. Ken, you were you were in the middle of something, so please continue.
@@ -225,8 +222,8 @@ Back now to Richard C. Hoagland and Ken Johnston. Ken, you were you were in the 
 [00:23:13] Ken Johnston:  
 Well, I was just explaining you about whether or not I think you asked us whether we had seen any unusual features in the pictures.
 
-[00:23:20] Unknown Speaker 1:  
-Right,
+[00:23:20] Art Bell:  
+Right.
 
 [00:23:20] Ken Johnston:  
 And the answer is yes, we did. You have to understand that I had these pictures, my own personal set that I kept for myself, which was about a thousand pictures inside of a plastic where I could flip through them. Occasionally, someone would show some interest, and I'd flip through them. And you know, good old soldiers, we looked at them, we saw what we were told we were going to see. But when Richard and his team came over and we took a serious look at it and got up some loupes, it was amazing the things that they had seen in some of those eighth and tenth generations that just stood out blatantly right on the pictures that I had.
@@ -378,7 +375,7 @@ They would be the copies right off the first generation positive transparencies 
 [00:35:41] Richard C. Hoagland:  
 Now, see, this is a very important piece of information. When when when NASA sent the Apollo crews to the moon, for some reason, and we have our suspicions, but we don't have a memo describing why, there wasn't any negative film sent. In other words, they didn't send a a roll of film that, when you bring it back and develop it, you get a negative from which you can make a paper print.
 
-[00:36:04] Unknown Speaker 1:  
+[00:36:04] Art Bell:  
 Right.
 
 [00:36:05] Richard C. Hoagland:  
@@ -411,11 +408,8 @@ Richard.
 [00:37:23] Richard C. Hoagland:  
 Well, if you take a a reversal film and you expose it, if the if if the moon was as advertised, all right. Even if you stop the the if you open the lens wide, and you had a time exposure of let's say several seconds, the sky should still be absolutely black. A vacuum is a vacuum is a vacuum.
 
-[00:37:43] Unknown Speaker 1:  
-There's
-
 [00:37:43] Richard C. Hoagland:  
-Supposed to be no air on the moon, you know, except for maybe light scattered in the lens from the surface or the spacesuits, which would cause a kind of a graying out. You know, that sky should be beautiful, velvet black, as black as the blackest night you can imagine.
+There's supposed to be no air on the moon, you know, except for maybe light scattered in the lens from the surface or the spacesuits, which would cause a kind of a graying out. You know, that sky should be beautiful, velvet black, as black as the blackest night you can imagine.
 
 [00:37:57] Art Bell:  
 Yes.
@@ -442,13 +436,7 @@ That's true.
 No air to suspend. Anyway, so we put these photos under the optical scanner and use the computer algorithms that we've been working with now for several years, and the most amazing geometric patterns come out of this haze, because what the computer is able to do, because it's sensing gray levels and light levels below the human ability to detect. Sure. You know light steps.
 
 [00:39:22] Art Bell:  
-Sure.
-
-[00:39:22] Unknown Speaker 2:  
-Oh,
-
-[00:39:22] Art Bell:  
-Sure.
+Sure. Oh, sure.
 
 [00:39:23] Richard C. Hoagland:  
 It is. It you know the technology is better than the natural human eye. That's what technology does. It amplifies human senses. So what we're doing is we're simply amplifying information that's already there and making it blatant. Whereas if you look at the print, you can barely see that there's something out of place. Now
@@ -616,30 +604,30 @@ On Apollo 12, from Ken's archive, we have photographs of Pete Conrad looking at 
 All right, Ken. You were a NASA data and photo documentation supervisor, or under contract to do that for NASA. Do you have you seen these same things that Richard is now talking about?
 
 [00:53:52] Ken Johnston:  
-Yes, I have. In fact, that-that's what I was saying when they first came over to my house, and we just got a normal. I guess what were those about five or ten power little
+Yes, I have. In fact, that-that's what I was saying when they first came over to my house, and we just got a normal. I guess, what were those, about five or ten power little loupe?
 
 [00:54:01] Richard C. Hoagland:  
-Yeah we had little photographic loupes
+Yeah, we had little photographic loupes
 
 [00:54:04] Ken Johnston:  
 That
 
 [00:54:04] Richard C. Hoagland:  
-That Kerry carries around
+That Kerry carries around.
 
 [00:54:06] Ken Johnston:  
-Right and you you could actually see some of these right there in fact that my wife discovered one of the first ones and that that set us all off kind of like an Easter egg hunt almost
+Right, and you, you could actually see some of these right there. In fact, my wife discovered one of the first ones, and that, that set us all off, kind of like an Easter egg hunt almost.
 
 [00:54:17] Richard C. Hoagland:  
-There's something else all right
+There's something else, Art. All right?
 
-[00:54:18] Unknown Speaker 3:  
-Yes
+[00:54:18] Art Bell:  
+Yes? Yes?
 
 [00:54:20] Richard C. Hoagland:  
-Yes two years ago when Alan Bean and it's interesting that Alan Bean has has been picked you know obviously he's been picked because we cited him at the press conference this morning is one of the guys that we've got photographs up standing in front of these things we also have the lunar module parked right in front of one of these step tiered buttresses which is identical to the same kind of buttressing we see on the Apollo 14 data 122 miles away but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
+Two years ago, when Alan Bean, and it's interesting that Alan Bean has, has been picked, you know, obviously he's been picked because we cited him at the press conference this morning as one of the guys that we've got photographs of standing in front of these things. We also have the lunar module parked right in front of one of these step-tiered buttresses, which is identical to the same kind of buttressing we see on the Apollo 14 data, 122 miles away, but at a greater distance. In other words, we got convergent data on two different data sets: the NASA film and the prints that Ken, you know, put away in the archive. And they're two different sources, and they're showing us the same stuff. That's called science. But let me get back to Bean. All right?
 
-[00:54:59] Unknown Speaker 4:  
+[00:54:59] Art Bell:  
 Sure.
 
 [00:55:00] Richard C. Hoagland:  
@@ -691,16 +679,16 @@ Can I go in on that one?
 Yeah, you may. Sure.
 
 [00:58:25] Ken Johnston:  
-Okay. The same thing is that we discussed how to present this this material, and because it's kind of a progressive process because when you first look at it you say oh well that's the moon I mean we've been looking at the moon for thousands of years
+Okay. The same thing is that we discussed how to present this this material, and because it's kind of a progressive process, because when you first look at it, you say, oh, well, that's the moon. I mean, we've been looking at the moon for thousands of years
 
 [00:58:37] Unknown Speaker 1:  
-Yes
+Yes.
 
 [00:58:38] Ken Johnston:  
-And seeing it and we wanted to present it in such a way to building up to a climax to show this the the item blasted which so blatant so we we were in a process of getting there and then we got cut short. Oh
+And seeing it, and we wanted to present it in such a way to building up to a climax to show this, the the items of glass, which were so blatant. So we, we were in a process of getting there, and then we got cut short.
 
 [00:58:50] Art Bell:  
-Brother.
+Oh, brother!
 
 [00:58:50] Richard C. Hoagland:  
 We also were building credibility. Remember we're making an extraordinary claim and I wanted to put forward people like Marvin Czarnik
@@ -757,7 +745,7 @@ Okay,
 Is the effect this information would have on the present scientific and religious paradigms. I think it would wreak havoc. I know you think everybody's ready. They're not. I wish you could have been around to get some of the calls I've had from devout Christians who would be horrendously challenged and shaken if your information was validated? Now, that's a lot of people in America, Richard.
 
 [01:00:54] Richard C. Hoagland:  
-So you're basically saying there's a political reason to keep it quiet.
+So you're basically saying there's a political reason to keep it quiet?
 
 [01:00:57] Art Bell:  
 That's right. Of course I am.
@@ -766,10 +754,10 @@ That's right. Of course I am.
 Okay. I mean, but we have to get this out on the table. You know, people say to me, you know, why wouldn't NASA make this public? Wouldn't this be a gold card for NASA? Wouldn't it unleash the space program? And what you have just said is one of the most important, salient pieces of analysis, which is the motivation. In other words, Brookings is alive and well. We have not grown up, according to this. We really would be devastated. There would be tremendous systemic changes, which certain people in positions of power have simply decided we are not going to allow. Period. End of discussion.
 
 [01:01:38] Art Bell:  
-All
+All right.
 
 [01:01:38] Richard C. Hoagland:  
-Right. Which is why it's a giggle item at the end of the evening news.
+Which is why it's a giggle item at the end of the evening news.
 
 [01:01:41] Art Bell:  
 Yeah. All right. Look, you've got these Russian pictures. They you didn't get a chance to show them at the press conference because now I understand you got caught out of time. You had to clear the area. But what about getting them up on my internet site?
@@ -786,14 +774,14 @@ Yeah.
 [01:02:06] Art Bell:  
 Well, I mean, will there be? Will there also be some sort of, if nothing else, condensed transcript?
 
-[01:02:13] Unknown Speaker 1:  
+[01:02:13] Richard C. Hoagland:  
 Yes.
 
 [01:02:14] Art Bell:  
-Of what occurred at the press conference, and you can get that on the website as well. All
+Of what occurred at the press conference, and you can get that on the website as well?
 
 [01:02:18] Richard C. Hoagland:  
-Right.
+All right.
 
 [01:02:19] Art Bell:  
 All right. Good. Now, Ken, you've got your neck out a couple of miles or more here, and how much consideration did you give to going public before you did?
@@ -822,17 +810,11 @@ That's very good. I'm surprised you got it that quick.
 [01:07:07] Richard C. Hoagland:  
 Susan was very good.
 
-[01:07:09] Art Bell:  
-The
-
-[01:07:09] Unknown Speaker 5:  
-Evidence
-
-[01:07:10] Richard C. Hoagland:  
-From Susan Karaban. She's editor of Martian Horizons, who was typing furiously during the whole conference and experiencing a baptism of fire in the IRC chat. That's
+[01:07:09] Richard C. Hoagland:  
+Let's hear it for Susan Karaban. She's editor of Martian Horizons, who was typing furiously during the whole conference and experiencing a baptism of fire in the IRC chat.
 
 [01:07:22] Art Bell:  
-What I heard. Baptism of fire. Okay, again, describing viewing one of the films taken by the astronauts on Apollo footage with plumage that was removed from that film within 24 hours, tell us about that, please.
+That's what I heard. Baptism of fire. Okay, again, describing viewing one of the films taken by the astronauts on Apollo footage with plumage that was removed from that film within 24 hours, tell us about that, please.
 
 [01:07:36] Ken Johnston:  
 Well, on that particular case, this was Apollo 14, and after we had received the film right after the astronauts returned to Earth, it had been processed in the NASA photo lab. It was my responsibility to put together a private viewing for the chief astronomer, that was Dr. Thornton Page, and his associate and contributing scientist. I took the film over and set it up into what's called a sequence camera. It's kind of like one of the gun cameras they use in the military, where you can stop, freeze frame, go forward, back up, and zoom in. And we were viewing the Apollo 14 footage coming around the back side of the Moon as we were approaching a large crater. Due to sun angle, on the front side, we would be looking at probably more of a crescent. At that point, on the back side, then the shadows and the craters were covering about half the crater. This particular large crater showed a cluster of about five or six lights down inside the rim, and this this column or plume or outgassing or something coming up above the rim of the crater, where we could see that. At that point, Doctor Page had me stop and freeze and back up and go back and forth several times. And each time, he paused a second, looking at that. He finally turned to his associates and says, " Well, isn't that interesting?" And they all chuckled and laughed. And Doctor Page says, " Continue." Well, I finished up that viewing. I was told to check it back into NASA bonded storage in the photo lab.
@@ -919,21 +901,15 @@ So how do you react to that, Ken?
 As I was saying, does that mean I'm going out on that limb a little bit further?
 
 [01:14:08] Art Bell:  
-It sounds like it. And while while we're there, Ken, I want to get back to this. Would you like to make a plea for others like yourself, others that were involved in the program, to come
+It sounds like it. And while while we're there, Ken, I want to get back to this. Would you like to make a plea for others like yourself, others that were involved in the program, to come forward?
 
 [01:14:20] Ken Johnston:  
-Forward. I was going to say before we broke, a lot of us had the Apollo operations handbooks for the command modules, lunar modules. We've had the schematics, the drawings, the blueprints. I saved a lot of that stuff and put them in boxes, hoping to write my memoirs later on in life. And I know there are a lot of people like myself out there that that have things that, for one reason or another, they decided to pigeon away in that hole. And if if we could start a public repository for this data that that isn't controlled by any agency or government or anything like that, I think it'd be a great opportunity. That's why I I put my data and material with it's now called the Enterprise Mission Group. So I'm
-
-[01:14:59] Richard C. Hoagland:  
-Hoping that others
-
-[01:15:00] Ken Johnston:  
-Will come forward
+I was going to say before we broke, a lot of us had the Apollo operations handbooks for the command modules, lunar modules. We've had the schematics, the drawings, the blueprints. I saved a lot of that stuff and put them in boxes, hoping to write my memoirs later on in life. And I know there are a lot of people like myself out there that that have things that, for one reason or another, they decided to pigeon away in that hole. And if if we could start a public repository for this data that that isn't controlled by any agency or government or anything like that, I think it'd be a great opportunity. That's why I I put my data and material with it's now called the Enterprise Mission Group. So I'm hoping that others will come forward and do the same thing.
 
 [01:15:01] Richard C. Hoagland:  
-And do the same thing. All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
+All right, I want to make an announcement. We we announced at the Press Club that we have changed the name of the Mars Mission to the Enterprise Mission.
 
-[01:15:09] Unknown Speaker 6:  
+[01:15:09] Art Bell:  
 All right.
 
 [01:15:10] Richard C. Hoagland:  
@@ -975,11 +951,8 @@ Matter of fact, he did, yes.
 [01:16:45] Richard C. Hoagland:  
 And I tried to get from C-SPAN. You know, C-SPAN is becoming my pain in the, you know what?
 
-[01:16:50] Unknown Speaker 1:  
-We
-
 [01:16:50] Richard C. Hoagland:  
-Tried to get the tape because I wanted to run that tape to to demonstrate in the in the idiom of the day, the presidential race, to these reporters that in fact even the candidates, at least one of them, the bright guy in the in the in the group, realizes there's something wrong at NASA, that it's business as usual when you're exploring something which is anything but usual.
+We tried to get the tape because I wanted to run that tape to to demonstrate in the in the idiom of the day, the presidential race, to these reporters that in fact even the candidates, at least one of them, the bright guy in the in the in the group, realizes there's something wrong at NASA, that it's business as usual when you're exploring something which is anything but usual.
 
 [01:17:13] Art Bell:  
 Indeed. Well, I think NASA feels a pain, or not NASA, but C-SPAN feels a pain in about the same location with your name on it.
@@ -987,26 +960,23 @@ Indeed. Well, I think NASA feels a pain, or not NASA, but C-SPAN feels a pain in
 [01:17:21] Richard C. Hoagland:  
 Anyway, so taking a cue from Alan Keyes, I realized that what the Star Trek community had done many years ago, when they overrode NASA's insistence on calling the first space shuttle Constitution,
 
-[01:17:34] Unknown Speaker 2:  
-And
-
-[01:17:35] Richard C. Hoagland:  
-Wrote four hundred thousand letters, which I must admit I was, you know, responsible for engineering, to the White House to President Ford at that time, to get him to override Jim Fletcher at NASA and to call it Enterprise. Succeeded. The democratic aspect of grassroots America, real citizens voting with their, you know, feet for a space program that was worthy of the name demanded of the White House and got from a President of the United States the first space shuttle of the fleet named
+[01:17:34] Richard C. Hoagland:  
+And wrote 400,000 letters, which I must admit I was, you know, responsible for engineering, to the White House to President Ford at that time, to get him to override Jim Fletcher at NASA and to call it Enterprise. Succeeded. The democratic aspect of grassroots America, real citizens voting with their, you know, feet for a space program that was worthy of the name demanded of the White House and got from a President of the United States the first space shuttle of the fleet named
 
 [01:18:07] Art Bell:  
-Enterprise. And so appropriate it is that you
+Enterprise. And so appropriate it is that you changed the name.
 
 [01:18:10] Richard C. Hoagland:  
-Changed the name. So we decided this morning we're going to call this institution we're framing around a real space program to boldly go where someone apparently has gone before.
+So we decided this morning we're going to call this institution we're framing around a real space program to boldly go where someone apparently has gone before.
 
 [01:18:21] Art Bell:  
 That's great. All right, the Enterprise Mission. On behalf of Ken, Richard, if somebody else out there with artifacts and more than memories stored away wants and photographs and photographs, whatever wants to get hold of you and is willing to come forward, how do they do it?
 
 [01:18:43] Richard C. Hoagland:  
-They fax us at two zero one two seven one, one seven zero three, or they can leave a message with the Art Bell website. That's
+They fax us at 201-271-1703, or they can leave a message with the Art Bell website.
 
 [01:18:52] Art Bell:  
-True,
+That's true.
 
 [01:18:54] Richard C. Hoagland:  
 Which is rapidly becoming the Enterprise Mission, you know, Starbase One. we're going to make some further arrangements for setting up our own website, but in in in the interim, you're a very interesting way station on the road to the future, Art.
@@ -1039,13 +1009,10 @@ Well, no, they got to see a lot. They just didn't get to see everything.
 And this is part of the.
 
 [01:20:13] Richard C. Hoagland:  
-This is part of the
-
-[01:20:13] Unknown Speaker 7:  
-Evidence. Yes,
+This is part of the everything.
 
 [01:20:14] Art Bell:  
-I forgot you.
+Yes, I've got you.
 
 [01:20:15] Richard C. Hoagland:  
 Yes.
