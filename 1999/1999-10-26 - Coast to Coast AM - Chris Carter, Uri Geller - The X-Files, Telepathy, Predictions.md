@@ -408,7 +408,7 @@ Thanks, I appreciate it.
 [00:37:26] Art Bell:  
 Take care. We'll do it again. That's Chris Carter. The X-Files, Chris Carter, Harsh Realm gone after three weeks. I'd say that's harsh. And again, this is not directed at Fox. It's directed at all of the networks. Since when does any program, any program, catch on in the first three weeks? Don't touch that dial.
 
-[00:38:14] Ross Mitchell:  
+[00:38:14] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:39:24] Art Bell:  
@@ -564,7 +564,7 @@ Yeah, and you know, a few years ago, this might come as a surprise to you, but I
 [00:56:23] Art Bell:  
 All right, Uri, hold it right there. We'll be right back. We've got plenty of time, lots of ground to cover. Uri Geller is my guest. Interesting. We'll be right back. I'm Art Bell.
 
-[00:57:39] Ross Mitchell:  
+[00:57:39] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:58:14] Art Bell:  
@@ -842,7 +842,7 @@ It's a fascinating book and the other book is not mine. It's an unauthorized bio
 [01:16:48] Art Bell:  
 All right, hold it right there. So an unauthorized biography that's kind of okay. Uri Geller is my guest. Get your clocks, your battery operated appliances, and spoons, and be back here. We'll be right back.
 
-[01:17:14] Ross Mitchell:  
+[01:17:14] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:18:19] Art Bell:  
@@ -1162,7 +1162,7 @@ I have to be neutral. I helped England. Now I'm going to help Scotland. It's fun
 [01:35:12] Art Bell:  
 You really could get in trouble for that kind of thing, or hold it right there. The rest of the world's very sensitive about their soccer, really sensitive. I'm Art Bell. This is Coast to Coast AM.
 
-[01:36:52] Ross Mitchell:  
+[01:36:52] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:37:27] Art Bell:  
@@ -1423,8 +1423,8 @@ Oh, I'll tell you what, because I've admired you, I'm going to stay with you for
 [01:54:56] Art Bell:  
 Done. Uri, stay right there. Uri Geller is my guest. I'm Art Bell from the High Desert, the Great American Southwest, where it's finally beginning to cool off a little bit. This is Coast to Coast AM.
 
-[01:56:29] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[01:56:29] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:57:03] Art Bell:  
 Hey, don't you know you are on a ride, and it's what you make of it that counts. Uri Geller is here with us this night, and he'll be right back. Oh, I almost interrupted my infamous stinger. I can't do that. Listen, I am trying at the last moment to see if I can get the attention of Jane Seymour, who of course was in Somewhere in Time, as you know. I'm going to the Somewhere in Time reunion at Mackinac Island in Michigan. It's going to be some a plane flight. You ought to check the weather forecast for the Northwest. There is the mother of all storms coming in, so I don't know what's going to happen. We'll see. But I thought it'd be real kick to get Jane Seymour on the air and just talk to her a few minutes about Somewhere in Time. It's such a very special, special movie for me. So if you have any influence with Jane Seymour, I'm making my back channel calls already. But any of you have any influence with her, I'd sure love to have her here tomorrow night for a few minutes. All right, back to Uri Geller.
@@ -1648,7 +1648,7 @@ And it would identify itself as Spectra, as Rhombus. It was so strange. I had ve
 [02:13:57] Art Bell:  
 Uri, Uri, hold it right there. Okay, we'll be right back.
 
-[02:14:51] Ross Mitchell:  
+[02:14:51] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:15:25] Art Bell:  
