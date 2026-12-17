@@ -161,7 +161,7 @@ But people began to ask me, " How am I doing spiritually, Sylvia?" Which really 
 Is there a way to read their degree of spirituality, how far they have come, and whether they have many more trips to make back to Earth?
 
 [00:14:59] Sylvia Browne:  
-Absolutely. For instance, and you don't have to, you know, but this gives me a lot of information on you. Is for instance, this is your last time around, and even if you are not aware of what that means, it gives me a lot of information. Is that you really have searched in this life? You've thought out. I don't mean just because of being on the show. You've always been that way. The experiencing what's around the next corner, what causes that to happen, what makes that happen. See, that's also a good sign that the person is. Well, it's very much like Christ said, " Seek and ye shall find, and knock and it shall be open to you." A gnostic person, G-N-O means, you know, the reasoning, the determination to find, to seek. You're pretty assured then that not only the person is on their last life, but the fact that they've completed, they're going to graduate, and I think they're in a fury almost to find out everything they can find out. It's sort of like the last year of school when you run to your counselor and say, " Please, have I taken everything?" and they say, " No, you've got physics and chemistry." So, damn it, but you do it anyway.
+Absolutely. For instance, and you don't have to, you know, but this gives me a lot of information on you. Is for instance, this is your last time around, and even if you are not aware of what that means, it gives me a lot of information. Is that you really have searched in this life? You've thought out. I don't mean just because of being on the show. You've always been that way. The experiencing what's around the next corner, what causes that to happen, what makes that happen. See, that's also a good sign that the person is. Well, it's very much like Christ said, " Seek and ye shall find, and knock and it shall be open to you." A gnostic person, G-N-O-S-T-I-C, means, you know, the reasoning, the determination to find, to seek. You're pretty assured then that not only the person is on their last life, but the fact that they've completed, they're going to graduate, and I think they're in a fury almost to find out everything they can find out. It's sort of like the last year of school when you run to your counselor and say, " Please, have I taken everything?" and they say, " No, you've got physics and chemistry." So, damn it, but you do it anyway.
 
 [00:16:18] Art Bell:  
 Sylvia, when you said it's your last time round, did you mean me?
@@ -1145,7 +1145,7 @@ Yeah. So it's not really something you can explain.
 No, and Art, don't you find it amazing that we could be great musicians, we could be great singers, we could have ability to be great artists? Nobody questions that, but then you start talking about something that has to do with the mind, and everybody says, " Oh God, that's crazy."
 
 [01:36:43] Art Bell:  
-That's right. Yes, I do. The Other Side and Back again, Your book. How long has it been out, Sylvia?
+That's right. Yes, I do. *The Other Side and Back* again, your book. How long has it been out, Sylvia?
 
 [01:36:49] Sylvia Browne:  
 It just came out the second and it hit number one.
