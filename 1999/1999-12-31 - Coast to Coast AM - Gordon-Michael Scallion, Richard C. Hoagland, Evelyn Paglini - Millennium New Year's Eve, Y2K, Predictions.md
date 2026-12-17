@@ -3754,28 +3754,31 @@ Yeah. Yeah,
 They would. You're right. You want to make a prediction?
 
 [04:32:22] Caller 30 (Jeff):  
-I can't really think of anything. I think that there's something going to go on with Russia within the next ninety days, but I don't know what it's
+I can't really think of anything. I think that there's something going to go on with Russia within the next ninety days, but I don't know what it's going to be.
 
 [04:32:31] Art Bell:  
-Going to be. Well, probably nothing very good. All right. Thanks for the call. Take care. Wildcard line, you're on the air, hon.
+Well, probably nothing very good. All right. Thanks for the call. Take care. Wildcard line, you're on the air, hon.
 
 [04:32:38] Caller 31:  
 Hi. I just wanted to take the challenge.
 
 [04:32:42] Art Bell:  
-You really think you could do it? No.
+You really think you could do it?
+
+[04:32:43] Caller 31:  
+No.
 
 [04:32:45] Caller 31:  
-Well then. But I would try. Are you good? I'm
+Well then. But I would try.
+
+[04:32:47] Art Bell:  
+Are you good?
 
 [04:32:49] Caller 31:  
-Not terribly good, but I'm not bad.
+I'm not terribly good, but I'm not bad.
 
 [04:32:54] Caller 31:  
-Does
-
-[04:32:55] Caller 31:  
-That make sense?
+Does that make sense?
 
 [04:32:56] Art Bell:  
 Well, I don't know whether it does or not. I mean, how old are you?
@@ -3784,10 +3787,10 @@ Well, I don't know whether it does or not. I mean, how old are you?
 I'm fifty, just turned fifty.
 
 [04:33:01] Art Bell:  
-Well, you might be able to do it. All right, what's the hack? Here we go. You ready?
+Well, you might be able to do it. All right, what the heck? Here we go. You ready?
 
-[04:33:07] Unknown Speaker 45:  
-Huh.
+[04:33:07] Caller 31:  
+Uh-huh.
 
 [04:33:07] Art Bell:  
 You miss one, you're out.
@@ -3796,16 +3799,25 @@ You miss one, you're out.
 Okay.
 
 [04:33:09] Art Bell:  
-All right, here we go. You only get a few bars, see of each one. Okay. Okay. Here it comes.
+All right, here we go. You only get a few bars, see, of each one.
 
-[04:33:21] Caller 31:  
-Got
+[04:33:13] Caller 31:  
+Okay.
+
+[04:33:14] Art Bell:  
+Okay. Here it comes.
+
+[04:33:21] Art Bell:  
+Got it?
+
+[04:33:23] Caller 31:  
+Yeah.
 
 [04:33:24] Art Bell:  
-It? Yeah. Yeah. Well. No,
+Yeah. Well.
 
 [04:33:24] Caller 31:  
-I have no idea.
+No, I have no idea.
 
 [04:33:26] Art Bell:  
 No idea. All right. Well, others will now have an idea, so they now have probably two, because a lot of other people will have that one. I mean, it wasn't that hard.
@@ -3874,50 +3886,103 @@ See you later. Well. See, she didn't even make it past the first one. My hundred
 Hey Art. Hey. All right, I think I can take the challenge. I'm 27 years old, but I've got a pretty good idea of music.
 
 [04:34:37] Art Bell:  
-Well. All right. Fine. Here we go. And I'm. This is going to seem very repetitive, but. That's American Woman. Okay. Fine.
+Well. All right. Fine. Here we go. And I'm. This is going to seem very repetitive, but.
 
-[04:34:49] Unknown Speaker 46:  
-Good vibrations.
+[04:34:46] Caller 32:  
+That's American Woman.
+
+[04:34:47] Art Bell:  
+Okay. Fine.
+
+[04:34:49] Caller 32:  
+Good Vibrations.
 
 [04:34:52] Art Bell:  
-What is it? Good vibrations. Good vibrations. Oh no, California Girls. All right. All right. Is that your final answer? California Girls. All right. That's right. That's right. That's right. All right. Here we go again. Hey Tripper. Day Tripper. The Beatles. Your right. That's your final answer, right? Yeah. All one's got you, huh? Oh man, you're gonna be sick.
+What is it?
 
-[04:35:24] Unknown Speaker 9:  
-Yeah,
+[04:34:54] Caller 32:  
+Good Vibrations.
+
+[04:34:55] Art Bell:  
+Good Vibrations?
+
+[04:34:56] Caller 32:  
+Oh no, California Girls.
+
+[04:34:58] Art Bell:  
+All right. All right. Is that your final answer?
+
+[04:35:01] Caller 32:  
+California Girls.
+
+[04:35:01] Art Bell:  
+All right. That's right. That's right. That's right. All right. Here we go again.
+
+[04:35:06] Caller 32:  
+Hey Tripper.
+
+[04:35:07] Art Bell:  
+Day Tripper. The Beatles. You're right. That's your final answer, right?
+
+[04:35:11] Caller 32:  
+Yeah.
+
+[04:35:11] Art Bell:  
+All right.
+
+[04:35:16] Caller 32:  
+Oh, man.
+
+[04:35:18] Art Bell:  
+That one's got you, huh? Oh man, you're gonna be sick.
+
+[04:35:24] Caller 32:  
+Yeah, I know.
 
 [04:35:29] Art Bell:  
-I know. Oh man, don't let that buzzer sound.
+Oh man, don't let that buzzer sound.
 
-[04:35:32] Unknown Speaker 47:  
+[04:35:32] Caller 32:  
 Mom, all I can say is it was good talking to you. I've been trying to get through for a million years.
 
 [04:35:36] Art Bell:  
-Well, now I'm going to really make you sick because that's the one that I played going into the last. It's called Working My Way Back to You by the Four Seasons. Oh! I even named it, and that's the one you blew. I know. Well, what can I say? All right, thanks, thanks, thanks for the call. All
+Well, now I'm going to really make you sick because that's the one that I played going into the last. It's called Working My Way Back to You by the Four Seasons. Oh! I even named it, and that's the one you blew.
 
-[04:35:52] Unknown Speaker 9:  
-Right,
+[04:35:49] Caller 32:  
+I know. Well, what can I say?
 
-[04:35:53] Unknown Speaker 48:  
-Bye.
+[04:35:50] Art Bell:  
+All right, thanks, thanks, thanks for the call.
+
+[04:35:52] Caller 32:  
+All right, bye.
 
 [04:35:53] Art Bell:  
-Take care. Now you have one, two, three, four, five. No four. You have four of them. So I'm gonna I'm not gonna let you have those. I'm going to start at number five. If somebody else wants the challenge, on the international line, you're on the air. Hello. Hi, Earth.
+Take care. Now you have one, two, three, four, five. No four. You have four of them. So I'm gonna I'm not gonna let you have those. I'm going to start at number five. If somebody else wants the challenge, on the international line, you're on the air. Hello.
 
-[04:36:17] Caller 33:  
+[04:36:13] Caller 33:  
+Hi, Art.
+
+[04:36:14] Art Bell:  
 Yes.
 
+[04:36:17] Caller 33:  
 Yes. I'm just wondering if you checked your email yesterday, or if you did.
 
-[04:36:25] Art Bell:  
-If I checked my email when? Yesterday.
+[04:36:22] Art Bell:  
+If I checked my email when?
 
-[04:36:27] Caller 33:  
+[04:36:24] Caller 33:  
+Yesterday.
+
+[04:36:25] Art Bell:  
 Yeah, sure I did.
 
-Yeah.
+[04:36:27] Caller 33:  
+Yeah. I sent you an email, the youngest listener.
 
 [04:36:31] Art Bell:  
-I sent you an email, the youngest listener. What? Yeah. I yes, I saw your email.
+What? Yeah. I yes, I saw your email.
 
 [04:36:34] Caller 33:  
 Yeah. What did you think?
@@ -3926,16 +3991,13 @@ Yeah. What did you think?
 I thought it was it's still there. I mean, I haven't cleared it out yet. your young it said your youngest listener.
 
 [04:36:41] Caller 33:  
-Yeah, I started listening when
+Yeah, I started listening when I was ten.
 
 [04:36:43] Art Bell:  
-I was ten. Yes. Yeah, I
+Yes.
 
 [04:36:44] Caller 33:  
-Got
-
-[04:36:45] Caller 33:  
-Hooked on your program.
+Yeah, I got hooked on your program.
 
 [04:36:46] Art Bell:  
 And now you are how old?
@@ -3943,10 +4005,8 @@ And now you are how old?
 [04:36:48] Caller 33:  
 Thirteen.
 
-Do you
-
 [04:36:49] Art Bell:  
-Want to make a prediction? It's your one opportunity.
+Do you want to make a prediction? It's your one opportunity.
 
 [04:36:54] Caller 33:  
 Okay, what number will it be?
@@ -3954,29 +4014,20 @@ Okay, what number will it be?
 [04:36:56] Art Bell:  
 Sixty-two.
 
-[04:36:56] Unknown Speaker 49:  
-Sixty-two.
+[04:36:56] Caller 33:  
+Sixty-two?
 
 [04:36:57] Art Bell:  
 Yep.
 
 [04:36:58] Caller 33:  
-That you're going to be
-
-[04:36:59] Caller 33:  
-In the hospital or
-
-[04:37:01] Caller 33:  
-A brush near death or something.
+That you're going to be in the hospital or a brush near death or something.
 
 [04:37:03] Art Bell:  
 That I'm what?
 
 [04:37:04] Caller 33:  
-You're going to be in
-
-[04:37:05] Caller 33:  
-The hospital.
+You're going to be in the hospital.
 
 [04:37:06] Art Bell:  
 I'm going to be in the hospital.
@@ -3988,18 +4039,13 @@ Yes.
 Why?
 
 [04:37:10] Caller 33:  
-I don't know.
+I don't know. I had a dream last night.
 
 [04:37:14] Art Bell:  
-That
+Really?
 
 [04:37:15] Caller 33:  
-I had a dream last night. Really?
-
-That that you were in a hospital
-
-[04:37:16] Caller 33:  
-Bed.
+That you were in a hospital bed.
 
 [04:37:17] Art Bell:  
 I was sick, huh?
@@ -4299,7 +4345,7 @@ Well, I'm 43, and you shouldn't have got me on that one. I should have known the
 [04:43:33] Art Bell:  
 All right, see you later. Bye bye. Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around you, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
 
-[04:44:01] Unknown Speaker 50:  
+[04:44:01] Unknown Speaker 45:  
 There's no way.
 
 [04:44:03] Art Bell:  
@@ -4343,7 +4389,7 @@ Brother! All it takes is one person.
 [04:44:41] Art Bell:  
 Yeah, apparently so. I take it that no bomb has been found. It's just somebody wanted apparently to ruin the the night.
 
-[04:44:48] Unknown Speaker 51:  
+[04:44:48] Unknown Speaker 46:  
 Ah,
 
 [04:44:48] Caller 36:  
@@ -4532,7 +4578,7 @@ All right.
 [04:48:42] Art Bell:  
 See you later.
 
-[04:48:45] Unknown Speaker 52:  
+[04:48:45] Unknown Speaker 47:  
 We're going to be running up on the year 2000 in Anchorage, Fairbanks...
 
 [04:48:49] Art Bell:  
@@ -4541,13 +4587,13 @@ Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just 
 [04:49:24] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[04:49:25] Unknown Speaker 53:  
+[04:49:25] Unknown Speaker 48:  
 How much longer are you going to wait?
 
 [04:49:29] David Dow:  
 C B S News. I'm David Dow in Los Angeles. The big light show is over, but the celebration goes on. With a flick of a ceremonial switch, Mayor Richard Riordan and talk show host Jay Leno lit up the famous Hollywood sign in blinking Technicolor. The show was viewed on big screens by crowds from the Los Angeles Harbor to the San Fernando Valley, and here at the Paramount Studios at a black tie gala. The first real rain of the season held down crowds somewhat and caused some power outages in the city, but none of the outages was thought to be Y2K related. I'm David Dow in Los Angeles with more on the nation's celebration. Here's Terry Anderson in Anchorage, Alaska.
 
-[04:50:10] Unknown Speaker 54:  
+[04:50:10] Unknown Speaker 49:  
 Finally, it's Alaska's turn to ring in the year 2000. One of the last places on earth to do so. After a night of indoor cultural events ranging from Middle Eastern belly dancing to Native Eskimo drumming, thousands of people are gathered now outside on the streets of Anchorage for the fireworks display near town square. It's minus five degrees here, so the dress code is parka, hat, warm boots, and gloves. For CBS News, this is Carrie Anderson live in Anchorage town square. Now with more New Year's festivities, we go to Seattle and Patty Lane of the affiliate KIRO.
 
 [04:50:42] Patty Lane:  
@@ -4643,7 +4689,7 @@ Many police around.
 [04:59:16] Art Bell:  
 I see. So you you you're comfortable with the protection of all the police?
 
-[04:59:20] Unknown Speaker 55:  
+[04:59:20] Unknown Speaker 50:  
 Well,
 
 [04:59:22] Caller 39:  
@@ -4706,7 +4752,7 @@ All right, I got you. Well, God bless. Thank you, and take care. Law fireworks. 
 [05:01:29] Art Bell:  
 I got my fortunes. Oh, you're scaring me here. He's exactly right.
 
-[05:01:39] Unknown Speaker 56:  
+[05:01:39] Unknown Speaker 51:  
 All right. Oh no!
 
 [05:01:43] Art Bell:  
@@ -4837,7 +4883,7 @@ All right. Listening
 [05:06:30] Art Bell:  
 To it over the phone might make it a little harder, but it might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right.
 
-[05:06:36] Unknown Speaker 57:  
+[05:06:36] Unknown Speaker 52:  
 Okay, here we go. Ricky Nelson traveling in.
 
 [05:06:42] Art Bell:  
@@ -5044,7 +5090,7 @@ So yeah, hit me with your rhythm
 [05:22:23] Art Bell:  
 Stick. All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All
 
-[05:22:36] Unknown Speaker 58:  
+[05:22:36] Unknown Speaker 53:  
 Right. Sway's with a. Okay, that's
 
 [05:22:40] Caller 45 (Tom):  
@@ -5086,7 +5132,7 @@ It's a group called the Kalin Twins, and the name of the song is When and You Lo
 [05:24:09] Caller 45 (Tom):  
 I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
 
-[05:24:14] Unknown Speaker 59:  
+[05:24:14] Unknown Speaker 54:  
 Oh
 
 [05:24:14] Art Bell:  
@@ -5245,7 +5291,7 @@ Not real happy. You got to admit
 [05:28:30] Art Bell:  
 Good. The guy's good, right? All right. Well, you you get to take his name and address and write write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 60:  
+[05:28:40] Unknown Speaker 55:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -5254,7 +5300,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost a hundred dollars.
 
-[05:29:04] Unknown Speaker 61:  
+[05:29:04] Unknown Speaker 56:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5559,7 +5605,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 [05:49:21] Art Bell:  
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
-[05:49:37] Unknown Speaker 62:  
+[05:49:37] Unknown Speaker 57:  
 Oh,
 
 [05:49:38] Caller 48 (Chris):  
@@ -5640,7 +5686,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 63:  
+[05:57:06] Unknown Speaker 58:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
@@ -5649,7 +5695,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 64:  
+[05:59:03] Unknown Speaker 59:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
@@ -5787,7 +5833,7 @@ I predict for the population of Pahrump to increase thirty thousand more.
 [06:04:00] Art Bell:  
 Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
 
-[06:04:19] Unknown Speaker 65:  
+[06:04:19] Unknown Speaker 60:  
 Yeah.
 
 [06:04:21] Art Bell:  
@@ -5859,7 +5905,7 @@ Sure. You
 [06:07:25] Art Bell:  
 Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
 
-[06:07:37] Unknown Speaker 66:  
+[06:07:37] Unknown Speaker 61:  
 Oh
 
 [06:07:37] Art Bell:  
@@ -6138,13 +6184,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 67:  
+[06:18:23] Unknown Speaker 62:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 67:  
+[06:18:27] Unknown Speaker 62:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  
