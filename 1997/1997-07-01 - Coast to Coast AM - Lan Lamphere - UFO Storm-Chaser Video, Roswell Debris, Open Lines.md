@@ -551,10 +551,10 @@ Sure, damn. Sure.
 And we was just you know goofing around, looking with our binoculars and everything.
 
 [00:33:23] Art Bell:  
-Yeah. And
+Yeah.
 
 [00:33:23] Caller 8 (Rod):  
-I want to know if anybody else seen the little lights that was in the east and in the west sky. They were multicolored. They were not stars because they would fall and move back up and like move to the right and then right back to their original point, and they stayed there.
+And I want to know if anybody else seen the little lights that was in the east and in the west sky. They were multicolored. They were not stars because they would fall and move back up and like move to the right and then right back to their original point, and they stayed there.
 
 [00:33:41] Art Bell:  
 Yeah, that's an optical illusion that occurs. Okay. Were seeing a star, and it happens frequently with Venus. It is misreported as moving. If you sit and stare at Venus, a very bright star, particularly when it's on the low to the horizon and there is a lot of atmosphere between you and outer space, Venus, as you stare at it, will actually begin to move up, down, sideways. Really, it's a bizarre optical illusion. But I do believe firmly what you were seeing were stars. I have no way of knowing that for sure. I'm just telling you that phenomenon does exist west of the Rockies. You're on the air. Hi. Hello. Hello. Turn off your radio.
@@ -916,10 +916,10 @@ Hello.
 It's a TVA phone. I'm talking to you.
 
 [01:11:12] Art Bell:  
-It's who? Yes, Bill. Okay,
+It's who? Yes, Bill.
 
 [01:11:16] Caller 18 (Bill):  
-I happen to own land real close to where Mel's Hole supposedly is. Yes. And it is very unique. But that you saw the thing they did on Strange Universe, right? I was part of it.
+Okay, I happen to own land real close to where Mel's Hole supposedly is. Yes. And it is very unique. But that you saw the thing they did on Strange Universe, right? I was part of it.
 
 [01:11:35] Art Bell:  
 I know you were part of it, but you saw yes, I saw the white trailer there. Yes.
