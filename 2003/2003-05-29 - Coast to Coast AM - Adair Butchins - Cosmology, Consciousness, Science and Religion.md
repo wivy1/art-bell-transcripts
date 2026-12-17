@@ -28,7 +28,7 @@ I've got another little item that I would like to read you about the war. As you
 So anyway, a couple of other items, and we'll get phone lines open. I've got a very interesting guest coming next hour. Adair Butchins is his name, all the way from Great Britain. Assuming we can establish telephone connections, and we're going to be talking about one of my favorite topics: consciousness. Consciousness. Are you conscious right now? Well, you are. But do you know what that is? Can you define it? Probably not. Maybe like foreign though, and a Supreme Court justice, you know it when you see it, right?
 
 [00:22:21] Ross Mitchell:  
-Coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:06] Art Bell:  
 Yes, that would be me. Howdy, everybody. In a moment, we're going to take some calls, open lines, anything goes kind of calls, but I've got just a quick little thing on SARS. An additional item on SARS backs up what I said a moment ago. *Lancet* in Britain. This is where this came from. *The Lancet*, very well respected journal in Britain, says we quote: " We detected large quantities of viable microorganisms in samples of stratospheric air at an altitude of 41 kilometers. We collected the samples in specially designed sterile cryosamplers carried aboard a balloon launched from the Indian Space Research Organisation/Tata Institute Balloon Facility in Hyderabad, India, on January 21st, 2001. Now listen. Although the recovered biomaterial contained many microorganisms, as assessed with standard microbiological tests. We were able to culture only two, both similar to known terrestrial species. Our findings lend support then to the view that microbial material is falling from space. In a Darwinian sense, it's highly evolved, with an evolutionary history closely related to life that exists on Earth."
@@ -345,11 +345,8 @@ Thank you, sir.
 [00:41:35] Art Bell:  
 Take care. You send it to me. I'll look sure. And he's right. You know me and aviation. I had so much fun. I mean, that aerial photograph you see of the antennas one that I took in a helicopter and was so cool. They took the door off the helicopter. I said, "Come on, let's rock," and I'm leaning out the door with my digital camera and just having a blast. I do absolutely. He said the helicopter pilot, Captain Vic said, "Aren't you afraid? Aren't you afraid of doing that?" I said, "No, not at all. Why should I be afraid? I've you know, hung out of helicopters before." He's over there shaking his head. No big deal. I do. I love. If I could fly, if God had given us wings, I don't think I'd ever be on the ground. Yes, indeed. The history of aviation. I'm Art Bell. Stand right where you are.
 
-[00:42:27] Unknown Speaker 1:  
-You time for questions as she locks up your arms and hers, and you follow.
-
 [00:43:56] Ross Mitchell:  
-Coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:44:41] Art Bell:  
 Hey there, there is a moth in this room, dive bombing me. This is a big desert moth, and I don't know how he got in here, but he should know. I'm told you can make deals with insects. That if you keep dive bombing me, I'm going to bring my cat Yeti in here, who will eat you. Good. Now he's just crawling along up there. Live and let live. One more dive bombing, and it's Yeti. All right, this is going to be very interesting. We're going all the way across the ocean now, and we're going to speak with somebody named Adair Butchins. And I hope I'm not butchering Mr. Butchins' name. A former Merchant Navy officer and bomber command navigator, Adair Butchins obtained a DPhil in astrophysics from Oxford University before working at the University of London Observatory at Mill Hill, where, get this, he wrote the software for the Tycho project carried on the Hipparcos, I think, satellite of the European Space Agency. He also spent some time in industry as principal engineer in the Advanced Systems Study Group at Racal Avionics. He returned to lecture in aeronautics at London Guildhall University. Now he's retired. He's been an avid student of religion and philosophy all his life. His book, *The Numinous Legacy*, contains a wide-ranging and well-considered series of reflections on the big questions of human existence, relating scientific views on cosmology, life, and consciousness. Aha! Right down our alley, consciousness-the conundrums of existence, ancient philosophy and both Eastern and Western religious viewpoints. It gives a thoughtful yet concise exposition of this range of important issues, presented in an open and dispassionate manner. So we reach all the way across the ocean to-I'm not really sure where. Adair, welcome to the program.
@@ -384,7 +381,7 @@ Yes, but not all Christians are offended. The Quakers and the Anabaptists seem t
 [00:48:50] Art Bell:  
 Believe me, Adair, I've interviewed a large number of them. I'm also getting rusty because I've got to do my commercial set. So hold on, Adair. We'll pull you right back. Let me do this lest I forget. We'll be right back. They're very picky about these commercials. You actually have commercial,
 
-[00:49:18] Unknown Speaker 2:  
+[00:49:18] Unknown Speaker 1:  
 Commercial.
 
 [00:49:19] Art Bell:  
@@ -483,7 +480,7 @@ Is that fair?
 [00:55:04] Adair Butchins:  
 Well, yes, but I must explain that the expansion that the universe is undergoing expansion, it will eventually collapse.
 
-[00:55:15] Unknown Speaker 3:  
+[00:55:15] Unknown Speaker 2:  
 Ah,
 
 [00:55:15] Adair Butchins:  
@@ -571,7 +568,7 @@ And then there are the initial conditions.
 But but again, but but going back to where you said that it's so common, at least numerically, it's going to be common as to be mediocre. I'm getting lost a little bit, so we'll take a break here and we'll come back. And I get lost easily. We'll try and make some sense out of this. We're a great mediocrity, but then there's a God. It does seem like who made us? He made us mediocre. He wouldn't have done that to us, would he? Or maybe his creation of life is just sort of a thing he does, you know, every other day or so. Another Earth, boom, over there. Another planet, boom, life. We'll be right back.
 
 [01:04:02] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:05:36] Art Bell:  
 Actually, George is taking a couple of well-deserved days off. He's been working his tail end off. I can tell you, a lot of people think that doing four-hour radio program is hey, nothing to it. You just jump on there and do four hours of radio. Not quite. There's a fair amount of preparation, thought goes into it, even though it might not sound like it when you're doing it. There is. It's a lot of work. He's done a lot of it and definitely deserves the time off. We'll get back to Adair Butchins in just a moment. First, this confused. That's what I am. Adair Butchins is my guest, all the way from London. And at the beginning of the program, he seemed to be making the case that you know we are what there is. That's all there is, folks. We're fairly common, even mediocre, and life is fairly common, mediocre, and there's probably quite a bit of it out there. And then he hits me with, but then the case for the maker. There's a case for God. There is a case for God amongst all of this seemingly contradictory theory. I'm tempted to ask you, Adair, what your religious preferences are, but you know what? I'd rather just listen to you and try to figure it out myself. And I haven't yet. That's pretty interesting. I can't figure out where you're coming from. But you say there's a case for the Maker, a case for God.
@@ -738,7 +735,7 @@ Yes. Do you now see in the world collectively disorder on the increase?
 [01:20:50] Adair Butchins:  
 Well, in the universe, particularly, and I say just just the world and the whole universe.
 
-[01:20:55] Unknown Speaker 2:  
+[01:20:55] Unknown Speaker 1:  
 Yeah.
 
 [01:20:55] Adair Butchins:  
@@ -801,11 +798,8 @@ Scientifically, right? Just hang on a minute. What happens is that this was a po
 [01:23:38] Art Bell:  
 All right, hold that. Hold that. No, we have to. We have a continuous occurrence of the need to take a break. So we'll come right back to this. We're talking about the steady state universe theory that everything has always been and always will be. It's all the same, and it's always been that way forever.
 
-[01:23:59] Unknown Speaker 1:  
-It used to be
-
 [01:25:14] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code seven seven five seven five seven two seven twelve ninety five. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:00] Art Bell:  
 That sounds so strange. Adair Butchins is my guest from London, England, where I understand it's in the eighties. The sun is out and it's a new day, as it just has begun to be here on the west coast of America. I'm Art Bell. Great to be here. We've been talking in the last hour, kind of in circles, getting alternative theories about how it perhaps all began or didn't, and whether somebody had a hand in it or didn't. With sort of equal presentations on both sides, I don't know. Maybe God just said, "Lights, camera, action." Well, that'd be the modern-day interpretation. Actually, it was 'Let there be light' or something like that, right? By the way, my current mystery of the universe is this antenna that I built. I would really appreciate your going to the website and perusing it a little bit, at least photographs, and you'll see the magnitude of what I'm talking about. What we built here, this incredible thing. And I would like to know why it appears to be defying laws of physics in a couple of areas with regard to gain by about 20 dB, totally defying the law of physics. And then of course there is that stray voltage that seems to be coming from the ether, that could mean a lot of things. It really is interesting. Again, with AC and DC components. What I'm really looking for is somebody into physics of antennas, incidentally, to be able to explain this to me. And then of course everybody else as well. Incidentally, tomorrow night we're going to do open lines. Now I don't know what form of open lines we're going to do. I haven't figured it out yet. So I'm open for suggestions, as I used to be, you know. If you have got some thought about the way you'd like to see open lines develop for Friday night, Saturday morning, tomorrow's show, you let me know. My email address remains as always: Art Bell at mindspring dot com. That's A R T B E L L, lowercase at mindspring dot com. Once again, here from London is Adair, and we're talking about the steady state universe theory, virtually suggesting that everything's always been here, always will be here. There was no beginning, there will be no end. It's just always been and always will be, right?
@@ -1020,7 +1014,7 @@ No, because the whole of evolution depends upon cruelty and agony, really, doesn
 Oh, they're you know they're going to think you're a real heretic, you know, and they really are. Listen, hold on, we're at break point here. That's all right. They can think that of you. They thought that of many of my guests. That's all right. Good morning. I'm Art Bell, here for George, who's taken a couple of days off. He can use them. We'll be right back.
 
 [01:46:35] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call eight hundred. Ring the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call eight hundred. Ring the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:47:16] Art Bell:  
 I think I'm beginning to get this. Very interesting interview. Almost a, almost a presenter of theories for and against the concept of God and creation. That's really what we're talking about here. We're talking about ancillary things as well, but they all relate back to that. So I'm pretty sure that's what we're talking about. Whether or not there really is a, should I use the word conscious God? No, a creator that is involved in our everyday lives in any way at all, or perhaps not at all. And I think that's really the center of what we're talking about. We'll get right back to it. Stay right there.
@@ -1214,10 +1208,10 @@ Should it come by again, which you say it will in 2041, and the world, based on 
 No, no, I think there'll be a lot of excitement, and there'll be great headlines everywhere, and I think your program will probably come on the air.
 
 [02:04:34] Art Bell:  
-Yeah, one of the first, no doubt. Adair, hold on, please. We're at a break here at the top there. When we come back, we'll talk a little bit about time, as it relates to all this. Time,
+Yeah, one of the first, no doubt. Adair, hold on, please. We're at a break here at the top there. When we come back, we'll talk a little bit about time, as it relates to all this.
 
 [02:06:24] Ross Mitchell:  
-To coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222, east of the Rockies call 800-825-5033, and west of the Rockies call 800-618-8255. International callers may reach Art by calling the AT and T international operator and dialing toll free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:07:09] Art Bell:  
 An angel's kiss in spring, not in Adair Butchins' universe, not in the summer or the fall or the winter or any other time either. No angels' kiss. Anyway, we're going to turn the phone lines over to you in a moment, and this should be very interesting. So if you'll just stay right where you are.
@@ -1488,11 +1482,8 @@ You're talking about free will now.
 [02:28:43] Caller 7:  
 No, no, I'm not talking about free will. I'm talking about specific saying this is going to happen and willing it to happen.
 
-[02:28:51] Unknown Speaker 4:  
-Yeah,
-
-[02:28:52] Art Bell:  
-She's talking about exactly the same thing I was talking about earlier, Adair. That is,
+[02:28:51] Art Bell:  
+Yeah, she's talking about exactly the same thing I was talking about earlier, Adair. That is,
 
 [02:28:56] Adair Butchins:  
 Oh yes,
@@ -1594,9 +1585,9 @@ Which is rather strange, because presumably God made these diseases in the first
 Well, that was Adair's analogy, folks, not mine. And he's across the sea, where you can't get to him now, anyway. East of the Rockies, you're on the air with Adair Butchins. Lo.
 
 [02:34:19] Caller 9:  
-Oh, oh, great show, Art. I really appreciate it. Three quick questions for your guest, but first, I have an idea for a line tomorrow night. How about reserving a amateur astronomer line.
+Oh, oh, great show, Art. I really appreciate it. Three quick questions for your guest, but first, I have an idea for a line tomorrow night. How about reserving an amateur astronomer line?
 
-[02:34:32] Unknown Speaker 1:  
+[02:34:32] Unknown Speaker 3:  
 Ah, Planet X! I see it. It's coming. It's coming.
 
 [02:34:35] Art Bell:  
