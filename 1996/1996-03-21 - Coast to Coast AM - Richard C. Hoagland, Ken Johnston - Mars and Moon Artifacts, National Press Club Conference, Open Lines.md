@@ -1755,10 +1755,10 @@ You know, I'm seeing a couple of patterns here. One is ones are really interesti
 Yes, I did see that.
 
 [02:21:10] Caller 11 (Pete):  
-Now you had these these creatures in the moon, these selenites, who are spookily resemble the the creatures that Whitley Strieber has on his Communion book. They
+Now you had these these creatures in the moon, these Selenites, who are spookily resemble the the creatures that Whitley Strieber has on his Communion book.
 
 [02:21:24] Art Bell:  
-Probably ought to be called Moonies.
+They probably ought to be called Moonies.
 
 [02:21:25] Caller 11 (Pete):  
 Yeah, and they had they had craters. They were living in craters in the moon that were covered with glass. And it's kind of like is is life imitating art now? You know, a kind of patterning seems to be showing up here. You have H. G. Wells writing a story almost a hundred years ago, and now we're discovering all sorts of strange things going on.
@@ -1767,13 +1767,13 @@ Yeah, and they had they had craters. They were living in craters in the moon tha
 Yep.
 
 [02:21:49] Caller 11 (Pete):  
-And another thing, there was another story-a cataclysm. Labelitz. I'm wondering, Art, if you're not going to be canonized one day before you leave this earth, Saint Arthur the First, perhaps?
+And another thing, there was another story, A Canticle for Leibowitz. I'm wondering, Art, if you're not going to be canonized one day before you leave this earth, Saint Arthur the First, perhaps?
 
 [02:22:02] Art Bell:  
 Oh come on!
 
 [02:22:03] Caller 11 (Pete):  
-And if you if you are, I want to bid for your thumb as a relic. I'm you know using it any longer. So
+And if you if you are, I want to bid for your thumb as a relic. I'm, you know, you're not using it any longer. So
 
 [02:22:10] Art Bell:  
 A pickled thumb. All right, sir. Yeah, thank you. That's great. Canonized, pickled thumb, put on display somewhere. I have not had luck with this hand. I have just not had luck with this hand. But it figures. I mean, it's my right hand. It's the one I use. And if it's not a thumb, then it's a cat. This cat really got me. I mean, you you guys have no idea. It's like I I'll count them for you. One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen total puncture marks. Punctures, serious, deep punctures. Thirteen of them. Now you would think that I would be willing to quit after half that number, but it happened in a flash. It's like I grabbed the cat. He turned around and sunk his teeth in. And how stupid is it? Three seconds later, you know, I realized I had been bitten. But three seconds later, he's trying to get away because of course I dropped him when he bit me. Normal human reaction. I grabbed him again. He bit me again. Now that's stupid. First time caller line. You're on the air. Hi.
