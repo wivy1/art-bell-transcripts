@@ -1349,7 +1349,7 @@ All right, hold it right there. We'll be right back after the top of the hour. L
 Top of the morning, everybody. Richard Perez, who is editor in chief and publisher of Home Power Magazine, is here, and we're talking about real ways that you can save energy and money. And if we didn't do a program like this with the environment around us today, we would be only part of the problem. As far as I'm concerned, not part of the solution. If you want to be part of the solution and you want to save money, then you will keep listening.
 
 [01:30:49] Art Bell:  
-Once again, the guy who was doing it long before it became popular, or I might add, profitable, to do what you can do today with regard to home power. The editor, in fact, in chief and publisher of Home Power magazine is here, Richard Perez. Richard, welcome back.
+Once again, the guy who was doing it long before it became popular, or I might add, profitable, to do what you can do today with regard to home power. The editor, in fact, editor-in-chief and publisher of *Home Power* magazine is here, Richard Perez. Richard, welcome back.
 
 [01:31:09] Richard Perez:  
 Thank you, Art.
@@ -1367,10 +1367,10 @@ Bi-monthly. It covers in its pages all of the things and so many more things tha
 That's correct.
 
 [01:31:30] Art Bell:  
-Okay, how much is your magazine? It's
+Okay, how much is your magazine?
 
 [01:31:33] Richard Perez:  
-$22.50 a year via subscription, or you can go to our website and download the whole thing for free.
+It's $22.50 a year via subscription, or you can go to our website and download the whole thing for free.
 
 [01:31:40] Art Bell:  
 You're kidding?
@@ -1379,7 +1379,7 @@ You're kidding?
 No.
 
 [01:31:42] Art Bell:  
-$22.50 per year, or you can go to your website and download the whole thing for free.
+$22.50 per year. Or you can go to your website and download the whole thing for free?
 
 [01:31:51] Richard Perez:  
 That's right. No printing, no postage, no paper on the internet.
@@ -1403,16 +1403,16 @@ Which really, if you're getting this magazine, is something you would want anywa
 That's exactly right. That's what our readers tell us.
 
 [01:32:43] Art Bell:  
-So, actually, in the downloaded version, you wouldn't get the ads.
+So, actually, in the downloaded version, you wouldn't get the ads?
 
 [01:32:48] Richard Perez:  
-You get that just. It looks just like the print version. Every page, every ad, full color.
+You get that just- it looks just like the print version. Every page, every ad, full color.
 
 [01:32:53] Art Bell:  
-All right, so you get the whole thing. Well, that's incredible. You know that you would offer it for free on the internet. That's you just jumped up in credibility about 110 percent. Everybody's opinion. I'm sure, that's astounding. Well, good. But I hope you make money anyway.
+All right, so you get the whole thing. Well, that's incredible. You know that you would offer it for free on the internet. That's- you just jumped up in credibility about 110% in everybody's opinion, I'm sure. That's astounding. Well, good. But I hope you make money anyway.
 
 [01:33:09] Richard Perez:  
-Oh, we are. We're doing quite well behind it. It's folks are interested and they have been for years, and so things are growing. And the magazine is it's a user's technical journal. Most of our articles that we don't write in house are written by our readers. It's how I did it, and the articles are not lightweight. They contain a load table, in other words, every appliance in the system and how much it consumes. They contain a cost table, every component in the system and how much it costs, and they contain a full line schematic of every piece of hardware in the system and how it's wired up.
+Oh, we are. We're doing quite well behind it. It's- folks are interested, and they have been for years, and so things are growing. And the magazine is- it's a user's technical journal. Most of our articles that we don't write in house are written by our readers. It's how I did it, and the articles are not lightweight. They contain a load table, in other words, every appliance in the system and how much it consumes. They contain a cost table, every component in the system and how much it costs, and they contain a full line schematic of every piece of hardware in the system and how it's wired up.
 
 [01:33:44] Art Bell:  
 Wow. All right. So that's a very valuable resource. If they want to order your magazine, for those who don't have the internet, can't download the whole thing. Do you have a number?
