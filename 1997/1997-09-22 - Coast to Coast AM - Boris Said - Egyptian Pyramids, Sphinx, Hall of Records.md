@@ -1568,7 +1568,7 @@ I got two questions. One referring to the recently discovered Japanese pyramids,
 Well, that's- I certainly wouldn't say no to that. My friend Richard Hoagland believes very strongly in this, and he's put forward some extraordinary material. If you're asking me for a personal belief, yeah, I believe that's going to happen. Okay, doesn't come from some educational background, but my gut instinct is that there's something to what Richard says.
 
 [02:28:51] Caller 10:  
-Okay, interesting. And one more: What's with the low-key information distribution on the pyramids just recently discovered off the coast of Japan? Oh yes, information on that I'd appreciate.
+Okay, interesting. And one more: What's with the low-key information distribution on the pyramids just recently discovered off the coast of Japan? Oh yes, if you have any information on that, I'd appreciate it.
 
 [02:29:03] Art Bell:  
 All right, indeed, off the coast of Japan, actually near Okinawa, the Ryukyu Islands, they have discovered underground pyramids.
