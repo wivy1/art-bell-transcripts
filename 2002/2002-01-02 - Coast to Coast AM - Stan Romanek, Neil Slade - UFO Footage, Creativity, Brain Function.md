@@ -1076,7 +1076,7 @@ Really? Did you mention my name?
 No, I'm sorry, I didn't mention my name.
 
 [00:59:00] Art Bell:  
-It's good thing it wouldn't gotten you anywhere.
+It's a good thing it wouldn't have gotten you anywhere.
 
 [00:59:04] Neil Slade:  
 Well, I was shocked.
@@ -1181,7 +1181,7 @@ Yeah, you know, I'm not putting them down. Don't get me wrong.
 No, no, but they're like they are trying so hard. They are the enthusiasts.
 
 [01:08:54] Neil Slade:  
-But who sees the UFO? The one guy who's just removed, doesn't care one way or the other. In fact, is kind of skeptical of it. He's driving down the street, and this thing is fifty feet away from him, and he gets it on videotape, right? And then it happens again and again and again. And when I talk to him about it, he said, "You know, this is getting scary. Even I don't necessarily want to see these things, right? But I am seeing them."
+But who sees the UFO? The one guy who's just removed, who doesn't care one way or the other. In fact, is kind of skeptical of it. He's driving down the street, and this thing is fifty feet away from him, and he gets it on videotape, right? And then it happens again and again and again. And when I talk to him about it, he said, "You know, this is getting scary. Even I don't necessarily want to see these things, right? But I am seeing them."
 
 [01:09:30] Art Bell:  
 All right. So obviously, you're leading toward thinking that Stan is a conduit.
@@ -1196,7 +1196,7 @@ Right.
 I said if you can click your amygdala forward and click on your frontal lobes, then you'll start making.
 
 [01:10:25] Art Bell:  
-And all of this stuff can happen. Let's give everybody the 101 on the amygdala. Either side of your head. It's on either side of your brain, meaning either side of your head. Sort of, it's the frontal lobe region, that area we believe responsible for higher thought processes or brain function. Right.
+And all of this stuff can happen. Let's give everybody the 101 on the amygdala. The amygdala is on either side of your head. It's on either side of your brain, meaning either side of your head. Sort of, it's the frontal lobe region, that area we believe responsible for higher thought processes or brain function. Right.
 
 [01:10:46] Neil Slade:  
 The frontal lobe is the one third front part of your brain. It's the most advanced part of your brain, and it's the biggest part of your brain.
@@ -1397,7 +1397,7 @@ Yes, absolutely. It's you know there's a big wide variance in the responses that
 Yes.
 
 [01:23:02] Neil Slade:  
-Other people, well, you know, they're in a different place. They may either be very comfortable where they're at, so relatively speaking, there's not that big of a change to make between being, say, as this girl was, very upset, right, and finding that place, just the relief of that made a huge difference to her emotional state. Whereas, you know, if you're comfortable and things are going pretty good, and you click, you know, the changes are going to be more subtle and they're going to be accumulative. So you can't expect a very wide variation. Another thing also, when you start to deal with brain self control, is that there's many subconscious and unconscious elements at work. And I, for example, when I first started working at the Brain Lab, it took me a long period of time to discover and remove the unconscious blockages, the traumat, the repressed traumatic memories that were blocking this energy from going forward. This one young girl, for example, may have had very few blockages on an unconscious level, and so for her, when she focused the energy on the specific points of the brain, she was able to just kind of fully flow into it.
+Other people, well, you know, they're in a different place. They may either be very comfortable where they're at, so relatively speaking, there's not that big of a change to make between being, say, as this girl was, very upset, right, and finding that place, just the relief of that may have made a huge difference to her emotional state. Whereas, you know, if you're comfortable and things are going pretty good, and you click, you know, the changes are going to be more subtle and they're going to be accumulative. So you can't expect a very wide variation. Another thing also, when you start to deal with brain self control, is that there's many subconscious and unconscious elements at work. And I, for example, when I first started working at the Brain Lab, it took me a long period of time to discover and remove the unconscious blockages, the traumat, the repressed traumatic memories that were blocking this energy from going forward. This one young girl, for example, may have had very few blockages on an unconscious level, and so for her, when she focused the energy on the specific points of the brain, she was able to just kind of fully flow into it.
 
 [01:24:23] Art Bell:  
 Neil, scientists have studied yogis, as you know, who can you know control their heart rate. They can control all kinds of really interesting, previously thought to be uncontrollable things with their brains. Well documented, right?
@@ -1448,7 +1448,7 @@ So you want Randi's million?
 Well, you know, if Randi was really serious about that, he should have given away this million thirty years ago. From the data that I've uncovered, there have been proofs, and I mean scientific laboratory proofs of exactly the kind of paranormal things he so commonly dismisses. Oh, for decades!
 
 [01:27:48] Art Bell:  
-Just before we proceed, I was asking about the yogis, and then I really did want to ask you about everything you're telling us. Have you had the opportunity to have anybody in some sort of brain scan or MRI or some scientific, hard scientific evidence of brain function actually beginning in or increasing in a certain area of the brain with your techniques? Have you good scientific evidence of that sort?
+Just before we proceed, I was asking you about the yogis, and then I really did want to ask you about everything you're telling us. Have you had the opportunity to have anybody in some sort of brain scan or MRI or some scientific, hard scientific evidence of brain function actually beginning in or increasing in a certain area of the brain with your techniques? Have you good scientific evidence of that sort?
 
 [01:28:27] Neil Slade:  
 Much of what I talk about is already supported by the foundation findings. Although what sounds to many people as outrageous claims in terms of increasing blood flow in certain areas of the brain, most of this is already a lot of this is already documented in terms of amygdala clicking, causing
@@ -1529,7 +1529,7 @@ And so he said, "Okay, I'm going to go to sleep for 25 minutes and then wake up 
 Yes.
 
 [01:35:13] Neil Slade:  
-They were all talking about this and that and blah blah blah blah blah blah. He wakes up, and he told them exactly what everyone in the room was talking about. The entire.
+They were all talking about this and that and blah blah blah blah blah blah. He wakes up, and he told them exactly what everyone in the room was talking about the entire time.
 
 [01:35:25] Art Bell:  
 There you are. It's exactly, well, not exactly, but obviously related to what I'm talking.
@@ -1640,7 +1640,7 @@ You begin to experience a substitute world, not much different from the dream wo
 Right?
 
 [01:47:58] Neil Slade:  
-Then it comes from- Now, Swami Rama, for example, as part of his training as a yogi, what his discipline requires is that they do exactly that. They isolate themselves for a long period of time, in which they do not have any contact with other people. Food, in his case, he spent 11 months in a cave.
+Then it comes from within. Now, Swami Rama, for example, as part of his training as a yogi, what his discipline requires is that they do exactly that. They isolate themselves for a long period of time, in which they do not have any contact with other people. Food, in his case, he spent 11 months in a cave.
 
 [01:48:33] Art Bell:  
 In a cave.
@@ -1982,7 +1982,7 @@ Absolutely. No.
 That was the basis of the question. I think that's the answer. Wildcard line, you're on the air with Neil Slade. Hello.
 
 [02:17:44] Caller 2:  
-Hi Neil. I was wondering the mechanism for this event that had happened in my lifetime. We might be getting close to a break. I don't know. I have time to go through it, but I was in Milwaukee at the time, going to school, and we were studying interior design, and as I was reading through this book sitting on my bed, okay, in a in an apartment, there was a dresser on the left hand side of me, and the door to my room was on the right hand side, and there was a hallway that led to the door on the outside, down this hallway behind me. Okay, the mechanism I'm talking about was, I'm focusing on this book, and I'm getting so excited about reading something that had everything to do with the dream I had, a reoccurring dream I had when I was seven, you know, something having to do with a castle and you know interior design stuff that was exciting me about fifteen. Really quick,
+Hi Neil. I was wondering the mechanism for this event that had happened in my lifetime. We might be getting close to a break. I don't know if I have time to go through it, but I was in Milwaukee at the time, going to school, and we were studying interior design, and as I was reading through this book sitting on my bed, okay, in a in an apartment, there was a dresser on the left hand side of me, and the door to my room was on the right hand side, and there was a hallway that led to the door on the outside, down this hallway behind me. Okay, the mechanism I'm talking about was, I'm focusing on this book, and I'm getting so excited about reading something that had everything to do with the dream I had, a reoccurring dream I had when I was seven, you know, something having to do with a castle and you know interior design stuff that was exciting me about fifteen. Really quick,
 
 [02:18:42] Art Bell:  
 Hon. Really quick.
@@ -1997,7 +1997,7 @@ Oh, hold on! Whoa! Hold it! Hold it! Hold it! We'll hold you on the line. That e
 All right.
 
 [02:19:04] Art Bell:  
-Stay right there. You too, Neil. I'm Art Bell from the High Desert. This is Coast to Coast AM. I really would like to see something fly across the room. Wouldn't you? We'll be right back. All right. Once again, Neil Slade, and because what this lady said at the very end, I really got to explore this a little bit. You said a pack of cigarettes flew across the room.
+Stay right there. You too, Neil. I'm Art Bell from the High Desert. This is Coast to Coast AM. I really would like to see something fly across the room. Wouldn't you? We'll be right back. All right. Once again, Neil Slade, and because of what this lady said at the very end, I really got to explore this a little bit. You said a pack of cigarettes flew across the room.
 
 [02:19:39] Caller 2:  
 Yes, and it seems whenever I have an uncontrolled telekinesis, things happen to me. Things happen on the left side, as if my right brain had something to do with it. I don't know. All I'm saying is-
@@ -2156,7 +2156,7 @@ I think it's kind of an unanswerable question in a way. And you know what I was 
 Right.
 
 [02:30:22] Neil Slade:  
-How do we know that that flower exists or does not exist outside the brain? We really don't. So it's kind of like saying, well, someone feels as though they are talking to God.
+How do we know that that flower exists or does not exist outside the brain? We really don't. So it's kind of like saying, well, if someone feels as though they are talking to God.
 
 [02:30:37] Art Bell:  
 Right.
