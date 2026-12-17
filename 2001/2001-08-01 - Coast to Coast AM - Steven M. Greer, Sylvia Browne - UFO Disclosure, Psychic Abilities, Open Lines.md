@@ -365,7 +365,7 @@ Well, if you've ever noticed anyone who has an analytical thinking mind, which y
 I don't know. I analyze things to death, Sylvia.
 
 [00:48:56] Sylvia Browne:  
-I know you do. But when would you get a chance to have that opening? Let's say, let's call it for lack of a better word.
+I know you do. But when would you get a chance to have that opening, let's say? Let's call it, for lack of a better word.
 
 [00:49:05] Art Bell:  
 That's a good point. That's a really good point.
@@ -377,10 +377,10 @@ You know, as at night, you wouldn't have it during the day. Your mind's too busy
 Huh. I guess that might be true. And then when you relax, I guess your subconscious absolutely just lets everything in, and away you go.
 
 [00:49:24] Sylvia Browne:  
-Well, I think it's the whole idea of alpha state. You know, I mean, whether you're in theta, delta, alpha, doesn't make any difference. At least the powers that be say, you know, Art Mind's quiet now. Let's push it in. It's the only time it is quiet.
+Well, I think it's the whole idea of alpha state. You know, I mean, whether you're in theta, delta, alpha, it doesn't make any difference. At least the powers that be say, you know, Art Mind's quiet now. Let's push it in. It's the only time it is quiet.
 
 [00:49:38] Art Bell:  
-Sylvia, are you on a some kind of a microphone or something?
+Sylvia, are you on some kind of a microphone or something?
 
 [00:49:43] Sylvia Browne:  
 I'm on a headset.
@@ -413,16 +413,16 @@ Okay, good.
 It is better. Yes. Okay. Well, I guess a lot of people probably have these prophetic sort of dreams and they don't pay any attention to them. Wouldn't you think?
 
 [00:50:11] Sylvia Browne:  
-Absolutely, and you see prophetic dreams as you well know, because you've had them, are very sequential. They're not gibberish. We all have these, what I call, you know, sort of maniacal, idiotic, dumping dreams.
+Absolutely, and you see, prophetic dreams, as you well know because you've had them, are very sequential. They're not gibberish. We all have these, what I call, you know, sort of maniacal, idiotic, dumping dreams.
 
 [00:50:28] Art Bell:  
 Oh yeah, I have lots of those.
 
 [00:50:30] Sylvia Browne:  
-You know, that's a relief dream.
+You know, that's a release dream.
 
 [00:50:32] Art Bell:  
-No, I know when I know the difference when I've had something that relates specifically to my life or someone or something around me. Then I know it's a kind of a prophetic dream, or at least I guess I've learned. No, let me rephrase that. I've learned over a period of time to recognize the difference.
+No, I know when... I know the difference. When I've had something that relates specifically to my life or someone or something around me. Then I know it's a kind of a prophetic dream, or at least I guess I've learned. No, let me rephrase that. I've learned over a period of time to recognize the difference.
 
 [00:50:49] Sylvia Browne:  
 You bet. You know why? Because, Art, it comes sequentially. It's too realistic for it to be all jumbled up.
