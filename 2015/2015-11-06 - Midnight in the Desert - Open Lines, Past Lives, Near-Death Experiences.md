@@ -1052,7 +1052,7 @@ I went. I spent a lot of time in the Navy when I was quite young, and I was on t
 Okay,
 
 [00:56:03] Caller 15 (Tony):  
-And it would be you know in the middle of the ocean, and it was unbelievable. The sleep was very, very heavy, and I would have some truly amazing dreams, and I used to dream over and over again about being up in a balcony in a building on a second floor, in the balcony painting a portrait of a woman. And obviously it was, you know, at one of the old country towns, small village. And it would wake me up. It was so strong. And what would happen would I'd be looking out onto the town square. Obviously the building was right on the town square, and there was a fountain in the middle, and a light would start. It would start small and then to get real, real bright till it blinded me. And I was painting at the time a portrait of a woman.
+And it would be you know in the middle of the ocean, and it was unbelievable. The sleep was very, very heavy, and I would have some truly amazing dreams, and I used to dream over and over again about being up in a balcony in a building on a second floor, in the balcony painting a portrait of a woman. And obviously it was, you know, at one of the old country towns, small village. And it would wake me up. It was so strong. And what would happen would I'd be looking out onto the town square. Obviously the building was right on the town square, and there was a fountain in the middle, and a light would start. It would start small, and it would get real, real bright till it blinded me. And I was painting at the time a portrait of a woman.
 
 [00:57:02] Art Bell:  
 Okay, we have limited time here, so let's rush.
@@ -1085,7 +1085,7 @@ Okay,
 So I was convinced.
 
 [00:58:30] Art Bell:  
-Okay, so that that was like the second piece of proof you needed to decide you had indeed been there at a prior time. Yeah. Okay, I get it. I'm not sure how I would handle that either. If you saw something absolutely that you had dreamt about, or that was from a prior life, never had been to that location, geographic location before, ever, ever, ever, and yet there it was. So, do you think this proves reincarnation? It's an interesting question. I've got a lot of people who have put messages speaking of well, Roger, for example, aren't past lives bunk? Hebrews 9:27, 27. It's appointed unto men once to die, but after this, excuse me, after this, the judgment, and that would be the view of many, many people. It offends their religious sensibilities, right? So think about that a little bit. If reincarnation were real, well, it can't be right. Not according to the Bible. We die, but once, then we get judged, it has to be that way. So this kind of talk is from a heretic. On my first-time caller line, you are on the air.
+Okay, so that that was like the second piece of proof you needed to decide you had indeed been there at a prior time. Yeah. Okay, I get it. I'm not sure how I would handle that either. If you saw something absolutely that you had dreamt about, or that was from a prior life, never had been to that location, geographic location before, ever, ever, ever, and yet there it was. So, do you think this proves reincarnation? It's an interesting question. I've got a lot of people who have put messages. Speaking of, well, Roger, for example: "Aren't past lives bunk?" Hebrews 9:27, 27. It's appointed unto men once to die, but after this, excuse me, after this, the judgment, and that would be the view of many, many people. It offends their religious sensibilities, right? So think about that a little bit. If reincarnation were real, well, it can't be right. Not according to the Bible. We die, but once, then we get judged, it has to be that way. So this kind of talk is from a heretic. On my first-time caller line, you are on the air.
 
 [01:00:14] Caller 16 (Rich):  
 Art Bell.
@@ -1884,7 +1884,7 @@ With little robots.
 Yes.
 
 [01:40:43] Caller 27 (Millie):  
-And they didn't know what it was for. Well, okay. I am pretty good at doing OBEs. I can do them awake, not all the time, but if I get, it's like your guest said last night that you can't be the driver and look at the scenery at the same time.
+And they didn't know what it was for. Well, okay. I am pretty good at doing OBEs. I can get them awake, not all the time, but if I get, it's like your guest said last night that you can't be the driver and look at the scenery at the same time.
 
 [01:40:58] Art Bell:  
 Makes sense. That's right.
@@ -1896,7 +1896,7 @@ So so yeah. So sometimes I have trouble, but that day I had no problem. I'm I OB
 It's beginning to sound like a Star Wars bar.
 
 [01:41:42] Caller 27 (Millie):  
-Almost like yeah. There was straw stirring around on the floor, and the strangest thing when they all see me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
+Almost like yeah. There was straw stirring around on the floor, and the strangest thing when they all seen me, they started singing, "Hail, hail, the gang's all here," and I just, Now in my mind, you know, they kind of told me. You know, I wanted to know what it was. I went around and was kind of like, I don't remember. It was a long time ago, and I was kind of talking to some of them, and they said that they're me. And I just kind of at one point.
 
 [01:42:18] Art Bell:  
 In other words, this was like an entire group of people. Wait, wait a minute! People who have actually been you in prior lives greeting you.
