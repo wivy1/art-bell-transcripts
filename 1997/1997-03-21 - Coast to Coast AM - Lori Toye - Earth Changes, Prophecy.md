@@ -1949,16 +1949,22 @@ Thank you.
 The Earth is such a sensitive system.
 
 [02:43:51] Art Bell:  
-Yeah. West of the Rockies, you're on the air with Lori Toye. Good morning. Good morning. Where are you, sir?
+Yeah. West of the Rockies, you're on the air with Lori Toye. Good morning.
+
+[02:43:55] Caller 20:  
+Good morning.
+
+[02:43:56] Art Bell:  
+Where are you, sir?
 
 [02:43:58] Caller 20:  
 Fairbanks, Alaska.
 
 [02:43:59] Art Bell:  
-Fairbanks,
+Fairbanks, way up there.
 
 [02:44:00] Caller 20:  
-Way up there. Yep. Okay. You're going to take a cruise up here pretty quick. That's a fact. Sounds like a nice trip. Art, I got a question for you.
+Yep. Okay. You're going to take a cruise up here pretty quick. That's a fact. Sounds like a nice trip. Art, I got a question for you.
 
 [02:44:10] Art Bell:  
 All right.
