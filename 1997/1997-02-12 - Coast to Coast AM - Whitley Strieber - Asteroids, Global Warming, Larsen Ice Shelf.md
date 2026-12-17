@@ -5,7 +5,7 @@
 **Topics:** Asteroids, Global Warming, Larsen Ice Shelf  
 
 [00:00:28] Art Bell:  
-From the High Desert in the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many time zones. From the Tahitian and Hawaiian island chains eastward to the Caribbean and the U.S. Virgin Islands, south into South America and north the pole, worldwide on the internet. This is Coast to Coast AM. Top of the morning, everybody. I'm Art Bell, and we are going to be speaking shortly with Whitley Strieber. The really, there should be no introduction necessary for Whitley. You know him by *Communion*. You know him by *The Secret School*, or will shortly his brand new book. Millions of millions and millions of books worldwide sold, and he's going to be here this morning talking about two things of great concern to many people. One of them, the possibility of an asteroid strike on Earth, punctuated by an NBC movie coming out. I believe this coming Sunday and Monday in tandem, and so much concern, so much sudden concern about the possibility of an asteroid striking Earth, as we find more and more of them that are crossing our orbit. We're also going to talk about the breakup of the Larsen Ice Shelf in the Antarctic. That's right, it's breaking up. What does it mean? Well, we'll try and find that out. So all of that coming up in a moment. By the way, I'd like to welcome WOMP AM in Bellaire, Ohio. Welcome, covering the Wheeling, West Virginia market, twelve ninety on the dial, and about affiliate number three hundred and twenty-seven, I would think, as we continue to grow like a wild weed. Now down to Texas, San Antonio way, and the famous Whitley Strieber. Whitley, welcome back.
+From the High Desert in the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many time zones. From the Tahitian and Hawaiian island chains eastward to the Caribbean and the U.S. Virgin Islands, south into South America and north to the Pole, worldwide on the internet. This is Coast to Coast AM. Top of the morning, everybody. I'm Art Bell, and we are going to be speaking shortly with Whitley Strieber. Really, there should be no introduction necessary for Whitley. You know him by *Communion*. You know him by *The Secret School*, or will shortly, his brand new book. Millions of millions and millions of books worldwide sold, and he's going to be here this morning talking about two things of great concern to many people. One of them, the possibility of an asteroid strike on Earth, punctuated by an NBC movie coming out. I believe this coming Sunday and Monday in tandem, and so much concern, so much sudden concern about the possibility of an asteroid striking Earth, as we find more and more of them that are crossing our orbit. We're also going to talk about the breakup of the Larsen Ice Shelf in the Antarctic. That's right, it's breaking up. What does it mean? Well, we'll try and find that out. So all of that coming up in a moment. By the way, I'd like to welcome WOMP-AM in Bellaire, Ohio. Welcome, covering the Wheeling, West Virginia market, 1290 on the dial, and about affiliate number 327, I would think, as we continue to grow like a wild weed. Now down to Texas, San Antonio way, and the famous Whitley Strieber. Whitley, welcome back.
 
 [00:02:26] Whitley Strieber:  
 Glad to be back, Art.
@@ -20,7 +20,7 @@ Right.
 One is the seemingly-I'll use that word cautiously-increasing probability that an asteroid may strike Earth. Now, I guess the first question I would have for you, Whitley, is why do you think that there is a sudden concern? I'm 51 years old. You're near my age. We haven't had an asteroid strike yet, and yet suddenly here's an NBC movie about an asteroid. Everybody's talking about it. The EBS system is concerned about it. Everybody's worried about an asteroid striking Earth. Why the sudden concern?
 
 [00:03:11] Whitley Strieber:  
-Well, I've been doing a little bit of detective work because the question is this: Has somebody discovered that there are? Are we coming into an area where there are more? There's more space debris than before, or is it simply that that new technologies are enabling us to look more closely at the sky?
+Well, I've been doing a little bit of detective work because the question is this: Has somebody discovered that there are? Are we coming into an area where there are more? There's more space debris than before, or is it simply that new technologies are enabling us to look more closely at the sky?
 
 [00:03:36] Art Bell:  
 Or could it be both?
@@ -32,49 +32,49 @@ Well, it could be both. But the the actual truth is that the technologies that w
 It's not new. Now, so then, what is new? Our concern, or are we actually, as you pointed out, moving into an area, and we do move. Everything is moving. Where there's simply thousands of years ago, where there was many strikes, there were many strikes on the Earth, the Moon. I mean, look at the Moon; it's a mess. Are we moving back into this? And if we are, could it be that suddenly there will be many Earth-crossing asteroids that we ought to worry about?
 
 [00:04:42] Whitley Strieber:  
-Well, in 1992, *Newsweek* did a big story on comets and and asteroids and things striking there. An issue called Doomsday Science.
+Well, in 1992, *Newsweek* did a big story on comets and asteroids and things striking there. An issue called Doomsday Science.
 
 [00:04:55] Art Bell:  
 Exactly.
 
 [00:04:56] Whitley Strieber:  
-And they said at that time that there is no threat from any known comet or asteroid in the next 200 years.
-
-[00:05:08] Whitley Strieber:  
-That's what they said in 1992.
+And they said at that time that there is no threat from any known comet or asteroid in the next 200 years. That's what they said in 1992.
 
 [00:05:10] Art Bell:  
 Are they saying that now?
 
 [00:05:12] Whitley Strieber:  
-No, no, no. Precisely the opposite. we have had just in the past three or four years, and bear in mind that this started some time before we began to gear up to to watch for these things. First of all, quite a number of new comets began to appear, among them Hyakutake and the infamous Hale-Bopp. And in addition to that, we had objects like Chiron pass quite close to the Earth. Then, in 1995, we had a small object pass within 60,000 miles of the Earth. In 1996, there were two; the most notable of which was 1996 JA1, which was large enough to have ended civilization, it wouldn't have extincted life on Earth, but human civilization would not have survived this impact. It would have been too large. It was discovered four days before it passed so close to the Earth, 270,000 miles away, that its orbit was actually perturbed a little bit by Earth's gravity.
+No, no, no. Precisely the opposite. We have had just in the past three or four years, and bear in mind that this started some time before we began to gear up to watch for these things. First of all, quite a number of new comets began to appear, among them Hyakutake and the infamous Hale-Bopp. And in addition to that, we had objects like Chiron pass quite close to the Earth. Then, in 1995, we had a small object pass within 60,000 miles of the Earth. In 1996, there were two; the most notable of which was 1996 JA1, which was large enough to have ended civilization. It wouldn't have extincted life on Earth, but human civilization would not have survived this impact. It would have been too large. It was discovered four days before it passed so close to the Earth, 270,000 miles away, that its orbit was actually perturbed a little bit by Earth's gravity.
 
 [00:06:25] Art Bell:  
-So, in other words, the next time around, it's going to be in a slightly different place with respect to where it crosses Earth's orbit. Correct.
+So, in other words, the next time around, it's going to be in a slightly different place with respect to where it crosses Earth's orbit, correct?
 
 [00:06:33] Whitley Strieber:  
-Well, yeah, but it won't be back for a long time, and it's not the ones that we've already seen aren't the problem. It's the ones we haven't seen. The ones we haven't seen.
+Well, yeah, but it won't be back for a long time, and it's not the ones that we've already seen aren't the problem. It's the ones we haven't seen.
+
+[00:06:40] Art Bell:  
+The ones we haven't seen.
 
 [00:06:41] Whitley Strieber:  
 Absolutely.
 
 [00:06:41] Art Bell:  
-The other thing that has worried me, Whitley, and maybe you can comment on this. I recall the Associated Press reporting, typically a couple of years ago. Well, Earth had a close encounter with an asteroid day before yesterday. That was probably
+The other thing that has worried me, Whitley, and maybe you can comment on this. I recall the Associated Press reporting, typically a couple of years ago. "Well, Earth had a close encounter with an asteroid day before yesterday."
 
 [00:06:59] Whitley Strieber:  
-JA1.
+That was probably JA1.
 
 [00:07:00] Art Bell:  
 There you are. So they discovered that after it had passed. Now, had it hit, we never would have known a thing, or I suppose heard a thing, except maybe a crack of thunder, and that would have been the end of it.
 
 [00:07:11] Whitley Strieber:  
-Well, something something larger than a few hundred feet across passes the Earth almost once a week at this point.
+Well, something larger than a few hundred feet across passes the Earth almost once a week at this point.
 
 [00:07:18] Art Bell:  
-Once a week.
+Once a week?
 
 [00:07:19] Whitley Strieber:  
-Yes, about forty or fifty objects a year of significant size. Most of these objects, if they hit the atmosphere, would blow up in the upper atmosphere and and and and not harm us. If it's a nickel iron meteor, it could be dangerous. It could it could come all the way down to the surface.
+Yes, about 40 or 50 objects a year of significant size. Most of these objects, if they hit the atmosphere, would blow up in the upper atmosphere and not harm us. If it's a nickel-iron meteor, it could be dangerous. It could come all the way down to the surface.
 
 [00:07:39] Art Bell:  
 Well, comets are easy to track because they're big, dirty snowballs.
@@ -92,22 +92,22 @@ Right.
 These dark rocks that are out there, which may have been what is the history of an asteroid? Whitley, was it once a comet that has had all the outside material burned off?
 
 [00:08:04] Whitley Strieber:  
-Well, the solar system is a real complicated place, and it has got a cloud of comets in very far in the outer solar system, some of which occasionally will come into a into an orbit that traverses the near solar system. Such these are the ones we see closer in between Mars and Jupiter. There is a group of asteroids, a large area of asteroids, which some have theorized are the remains of a planet that broke up in prehistoric times because of for whatever reason. Others have other ideas about what may have caused this asteroid belt, but it's there. And again, some sometimes objects come into this belt from into the into an orbit close to the inner planets, such as Earth. However, there's also the possibility that there are larger clouds of debris that are orbiting in such big orbits that we're unaware of them, and this is what concerns me. That we may be moving into an area that is dirtier than than areas that we've experienced in the recent past. And so, in
+Well, the solar system is a real complicated place, and it has got a cloud of comets very far in the outer solar system, some of which occasionally will come into an orbit that traverses the near solar system. Such- these are the ones we see. Closer in, between Mars and Jupiter, there is a group of asteroids, a large area of asteroids, which some have theorized are the remains of a planet that broke up in prehistoric times because of for whatever reason. Others have other ideas about what may have caused this asteroid belt, but it's there. And again, sometimes objects come into this belt from- into an orbit close to the inner planets, such as Earth. However, there's also the possibility that there are larger clouds of debris that are orbiting in such big orbits that we're unaware of them, and this is what concerns me. That we may be moving into an area that is dirtier than areas that we've experienced in the recent past.
 
 [00:09:29] Art Bell:  
-Other words, it is actually possible that one day an asteroid would hit, and that would be but only the beginning. In other words, there could be several successive hits.
+And so, in other words, it is actually possible that one day an asteroid would hit, and that would be but only the beginning. In other words, there could be several successive hits.
 
 [00:09:41] Whitley Strieber:  
 Well, let's let's run down first of all a few things about how this takes place. There are two ways that that something would impact the Earth. Well, there are really three. The first one is a direct head-on impact, where the object is perpendicular to the surface and comes directly down. An object like that, there would be absolutely no warning. It could be traveling at fifty thousand miles an hour, and it would just be like a gigantic atomic bomb.
 
 [00:10:11] Art Bell:  
-We wouldn't even see it.
+We wouldn't even see it?
 
 [00:10:13] Whitley Strieber:  
-Oh, we'd see it, but not not very not not before it had it detonated.
+Oh, we'd see it, but not very- not before it had detonated.
 
 [00:10:21] Art Bell:  
-Oh,
+Oh.
 
 [00:10:21] Whitley Strieber:  
 Well, that's the outcome of the strike.
@@ -122,7 +122,7 @@ Someone might see the outcome of the strike if they were far enough away.
 So it is true then. The one that might get you is the one that you might not see.
 
 [00:10:33] Whitley Strieber:  
-Oh, absolutely. There are two other possibilities. The more usual case is an object that will that will come in at an angle and plane across the planet's atmosphere. There was one in, I believe, August of 1972, which was photographed and filmed all across the the Northwestern United States. Quite a large object that that planed through the atmosphere in broad daylight, creating a very bright display. It was it was it would have been a very dangerous if it had been a perpendicular strike. But since it moved through the atmosphere the way it did. It simply burned itself up.
+Oh, absolutely. There are two other possibilities. The more usual case is an object that will come in at an angle and plane across the planet's atmosphere. There was one in, I believe, August of 1972, which was photographed and filmed all across the Northwestern United States. Quite a large object that planed through the atmosphere in broad daylight, creating a very bright display. It was- it would have been very dangerous if it had been a perpendicular strike. But since it moved through the atmosphere the way it did, it simply burned itself up.
 
 [00:11:17] Art Bell:  
 What would happen, Whitley, if something, one of these planet-sized killers, say a mile in size, were to plane through the atmosphere? Is there not some thinking that there was once an atmosphere on Mars, and that what may have killed the atmosphere on Mars might have been something exactly like that? It might not have hit Mars, or it may have, but it could have planed through the atmosphere, literally destroying the atmosphere as it went.
@@ -140,34 +140,31 @@ They're going on all the time.
 Matter of fact, last night we had quite a meteor shower, and we had quite a show out here in the desert.
 
 [00:12:23] Whitley Strieber:  
-Well, you know the the National UFO Reporting Center, Peter Davenport's organization, and Peter called me the other day and said that there was just an exceptional number of meteors being reported worldwide, and that they were orange fireballs with green tails, which is one one type of meteoric pattern, but the interesting thing about these is that they're incoming from all different directions of the compass, meaning it's not an organized shower.
+Well, you know the National UFO Reporting Center, Peter Davenport's organization, and Peter called me the other day and said that there was just an exceptional number of meteors being reported worldwide, and that they were orange fireballs with green tails, which is one type of meteoric pattern, but the interesting thing about these is that they're incoming from all different directions of the compass, meaning it's not an organized shower.
 
 [00:12:56] Art Bell:  
 So we're in a period of high activity.
 
 [00:12:58] Whitley Strieber:  
-We are apparently yes, in a period of high. Let's go. Let's let's run down the third. We didn't talk about the third.
+We are apparently, yes, in a period of high activity. Let's go- let's run down the third. We didn't talk about the third-
 
 [00:13:04] Art Bell:  
 All right.
 
 [00:13:05] Whitley Strieber:  
-Type of strike, which is this is similar to the to the object that hit Jupiter a few years ago. Oh
+Type of strike, which is this is similar to the object that hit Jupiter a few years ago.
 
 [00:13:13] Art Bell:  
-Yes.
+Oh, yes.
 
 [00:13:14] Whitley Strieber:  
-Which which just as it as it it came into the proximity of Jupiter, it went into a degrading orbit around the planet, and then disintegrated into a string of of objects, and then impacted the planet series, Shoemaker Levy nine, I believe. Yeah, exactly. And that is the the kind of of thing that's more likely to happen. A an object called an Arjuna, which will follow the planet's orbit and be be captured by the gravity and go into a degrading orbit. And you would have plenty of warning of that, in the sense that you know the object would be very visible for a period of weeks or days as it came slowly closer and closer and closer. And we
+Which just as it came into the proximity of Jupiter, it went into a degrading orbit around the planet, and then disintegrated into a string of objects, and then impacted the planet in series. Shoemaker-Levy 9, I believe. Yeah, exactly. And that is the kind of thing that's more likely to happen. An object called an Arjuna, which will follow the planet's orbit and be captured by the gravity and go into a degrading orbit. And you would have plenty of warning of that, in the sense that you know the object would be very visible for a period of weeks or days as it came slowly closer and closer and closer. And we-
 
 [00:14:07] Art Bell:  
-Imagine imagine the social implications.
+Imagine the social implications of that.
 
 [00:14:09] Whitley Strieber:  
-Oh,
-
-[00:14:10] Whitley Strieber:  
-It would be hard. That would be a very very difficult time for mankind, especially if we had no way of of deflecting it, the danger being that if you hit it with missiles, you may break it up and make the situation worse, not better.
+Oh, it would be hard. That would be a very, very difficult time for mankind, especially if we had no way of of deflecting it, the danger being that if you hit it with missiles, you may break it up and make the situation worse, not better.
 
 [00:14:25] Art Bell:  
 Then I imagine the range would be from party to pray.
@@ -176,13 +173,10 @@ Then I imagine the range would be from party to pray.
 Yes, that's right.
 
 [00:14:31] Art Bell:  
-I wonder how the human animal would react under such circumstances. That that would certainly be the range. I wonder if you'd have more partiers or people out there praying.
+I wonder how the human animal would react under such circumstances. That would certainly be the range. I wonder if you'd have more partiers or people out there praying.
 
 [00:14:40] Whitley Strieber:  
-I think it would depend on how close it got.
-
-[00:14:42] Whitley Strieber:  
-Well, the closer it got, the more prayers there would be.
+I think it would depend on how close it got. Well, the closer it got, the more prayers there would be.
 
 [00:14:46] Art Bell:  
 No doubt, kind of like an Ash Wednesday conversion.
@@ -194,22 +188,19 @@ Yes. Well, today is Ash Wednesday.
 Yes.
 
 [00:14:54] Whitley Strieber:  
-There are the types of collisions that are are that are the most common are objects that are that are about thirty feet or so across. They are. This is an object that's the equivalent of about fifty thousand tons of TNT, and most of them do not reach the surface. This is the kind of thing you see on an ordinary basis. You might have seen a few of those in your life. The one you saw the other night could have been something along these lines.
+There are the types of collisions that are the most common are objects that are about 30 feet or so across. They are. This is an object that's the equivalent of about 50,000 tons of TNT, and most of them do not reach the surface. This is the kind of thing you see on an ordinary basis. You might have seen a few of those in your life. The one you saw the other night could have been something along these lines.
 
 [00:15:31] Art Bell:  
-Well, you remember the one about a month ago, Whitley? It was a giant green fireball widely reported along the west coast and in the southwest as well,
-
-[00:15:45] Art Bell:  
-And it is believed that it did in fact impact on the Earth, and I believe that NASA is offering a five thousand dollar reward for anybody who manages to get a hunk of this.
+Well, you remember the one about a month ago, Whitley? It was a giant green fireball widely reported along the west coast and in the southwest as well, and it is believed that it did in fact impact on the Earth, and I believe that NASA is offering a $5,000 reward for anybody who manages to get a hunk of this.
 
 [00:15:57] Whitley Strieber:  
-Actually, it's a low price. If if you do find it, you should very definitely put it up for the highest bidder. You'll get more than five thousand.
+Actually, it's a low price. If you do find it, you should very definitely put it up for the highest bidder. You'll get more than $5,000.
 
 [00:16:05] Art Bell:  
 I'm sure you would. So it's out there somewhere.
 
 [00:16:09] Whitley Strieber:  
-There will be other institutions willing to pay more. Believe me,
+There will be other institutions willing to pay more. Believe me.
 
 [00:16:13] Art Bell:  
 Including the Strieber Foundation, no doubt.
@@ -218,16 +209,16 @@ Including the Strieber Foundation, no doubt.
 No, no, I wouldn't be interested. But I think there are a lot of universities that would be eager to get their hands on it.
 
 [00:16:20] Art Bell:  
-Uh huh,
+Uh-huh.
 
 [00:16:20] Whitley Strieber:  
 And would have a better, a bigger budget than NASA does. That's just a guess.
 
 [00:16:23] Art Bell:  
-It is also thought that comets and or asteroids might be the the the seeders of life that they may in fact carry the basic building blocks of life from one part of the cosmos to another. Do you think that might be so?
+It is also thought that comets and/or asteroids might be the seeders of life, that they may in fact carry the basic building blocks of life from one part of the cosmos to another. Do you think that might be so?
 
 [00:16:43] Whitley Strieber:  
-Well, I think it's a distinct possibility. I think I think we're learning that the universe is is interlinked in all kinds of extraordinary ways. And if the Mars rock that we have does indeed have tiny particles of life on it, it could be, for example, that there has been there has been we're going to go to Mars and find life forms that are familiar to us here because of the fact that the two planets have been trading bits of we're trading bits of debris so often in the distant past that they in effect seeded each other.
+Well, I think it's a distinct possibility. I think we're learning that the universe is interlinked in all kinds of extraordinary ways. And if the Mars rock that we have does indeed have tiny particles of life on it, it could be, for example, that there has been- we're going to go to Mars and find life forms that are familiar to us here because of the fact that the two planets have been trading bits of debris so often in the distant past that they in effect seeded each other.
 
 [00:17:24] Whitley Strieber:  
 It's a very interesting story about the Venus flytrap. I believe that is an unusual plant that lives in a small valley. I think only in one place in the world in in in Rhode Island or somewhere some unlikely spot like that that is so genetically different from everything else on the planet that it's been theorized it may be have been I mean just sort of jokingly theorized that it may it may have been something that dropped in a came via a meteor. I think that the that movie that was made about the man-eating plant that was made eventually into a musical was based on that idea when that story was current in the newspapers.
@@ -236,15 +227,10 @@ It's a very interesting story about the Venus flytrap. I believe that is an unus
 Whitley, we had something a planet killer, a killer asteroid, something a mile in size or bigger that would literally wipe out mankind.
 
 [00:18:24] Whitley Strieber:  
-Oh,
-
-We don't.
-
-[00:18:25] Art Bell:  
-Well, yeah,
+Oh, we don't. Well, yeah, that could happen.
 
 [00:18:27] Art Bell:  
-That could happen. Yeah, I'm saying if if we had noticed that such an asteroid was headed to Earth, probably as they're going to depict in this NBC movie coming up, would you think that we would be better off knowing that it was coming, having some warning, or would mankind subjectively be better off not knowing, just having it happen?
+Yeah, I'm saying if we had noticed that such an asteroid was headed to Earth, probably as they're going to depict in this NBC movie coming up, would you think that we would be better off knowing that it was coming, having some warning, or would mankind subjectively be better off not knowing, just having it happen?
 
 [00:18:52] Whitley Strieber:  
 You mean if it was literally was the end of the world?
@@ -256,61 +242,58 @@ That's right.
 Well, personally, from a personal basis, I would want to know.
 
 [00:18:59] Art Bell:  
-You would want to know,
+You would want to know?
 
 [00:19:00] Whitley Strieber:  
-Although I think that it there might be it's very it's impossible to predict what the average individual would do. I do know this that when there is a great catastrophe, people tend to to band together. That the kind of wild mayhem that is sort of predicted conventionally in the movies and so forth doesn't happen. But the problem is, it also crossed. I thought about this a lot. I was at work at one point on a novel about this very subject, and I thought to myself, what would I really do? Are there things that I might want to just do? In other words, could I go wild under those circumstances? And the answer is, frankly, yes. I'd still want the warning, but I think that that it would cross every mind on the planet that hey, I've got ten days or a month or three months, and after that, it's over.
+Although I think that it- there might be- it's very- it's impossible to predict what the average individual would do. I do know this, that when there is a great catastrophe, people tend to band together. That the kind of wild mayhem that is sort of predicted conventionally in the movies and so forth doesn't happen. But the problem is, it also crossed. I thought about this a lot. I was at work at one point on a novel about this very subject, and I thought to myself, what would I really do? Are there things that I might want to just do? In other words, could I go wild under those circumstances? And the answer is, frankly, yes. I'd still want the warning, but I think that it would cross every mind on the planet that hey, I've got 10 days or a month or three months, and after that, it's over.
 
 [00:19:59] Art Bell:  
 I'll tell you a very very interesting story that one of my listeners told me about how the credit card companies would handle it if one of those killer asteroids were headed for the Earth, because she actually picked up the phone and called the credit card company, and they gave her an answer, and it was kind of intriguing. I'll tell you about it when we come back from the break. Whitley Strieber is my guest.
 
 [00:22:00] Art Bell:  
-From the High Desert. Good morning, everybody. My guest is Whitley Strieber. We're discussing the possibility, or perhaps the probability, or the inevitability that eventually something, a big hard rock, generally called an asteroid, is going to strike Earth. Are we moving into an area where where there are more of them? Where when it becomes more likely, Whitley says perhaps so. And Whitley, I want to tell you a story, if I might. One time, we did a sort of a speculative show about asteroids some number of years ago, and a lady on our behalf the next day called one of the major credit card companies. I won't name it. She wanted to know what their attitude would be if we had several days or even weeks of warning of a major asteroid, life-ending asteroid, hitting the Earth. And the credit card company, to their benefit, took it seriously, and they went to the management. And the management called the lady back and said, " Well, I guess our attitude would be we'd let everybody run their cards up as much as they wanted, based on the following: if the asteroid hit, it would end all life, so everything would be academic. Who cares? But on the at least outside probability, the asteroid would not hit. They would then have a great deal of money coming from the American public who had been on a giant binge.
+From the High Desert. Good morning, everybody. My guest is Whitley Strieber. We're discussing the possibility, or perhaps the probability, or the inevitability that eventually something, a big hard rock, generally called an asteroid, is going to strike Earth. Are we moving into an area where there are more of them? Where- when it becomes more likely? Whitley says perhaps so. And Whitley, I want to tell you a story, if I might. One time, we did a sort of a speculative show about asteroids, this was some number of years ago, and a lady on our behalf the next day called one of the major credit card companies. I won't name it. She wanted to know what their attitude would be if we had several days or even weeks of warning of a major asteroid, life-ending asteroid, hitting the Earth. And the credit card company, to their benefit, took it seriously, and they went to the management. And the management called the lady back and said, "Well, I guess our attitude would be we'd let everybody run their cards up as much as they wanted," based on the following: if the asteroid hit, it would end all life, so everything would be academic. Who cares? But on the at least outside probability, the asteroid would not hit, they would then have a great deal of money coming from the American public who had been on a giant binge.
 
 [00:23:30] Whitley Strieber:  
-In in many ways, the asteroid missing under those circumstances would be the second greatest catastrophe in human history. Yes, certainly. It would. There would be a hangover, I think, to end all hangovers at that point.
+In many ways, the asteroid missing under those circumstances would be the second greatest catastrophe in human history. Yes, certainly it would. There would be a hangover, I think, to end all hangovers at that point.
 
 [00:23:45] Art Bell:  
 Lots of regrets, lots of broken marriages. I can consider all kinds of possibilities, and I'm sure that would all occur. I'm very interested in what human behavior would be like given a week or two, or even a month of warning. Of course, our military would be out there doing the best they could. Yes.
 
 [00:24:05] Whitley Strieber:  
-Well,
-
-[00:24:06] Whitley Strieber:  
-Maybe they wouldn't.
+Well, maybe they wouldn't.
 
 [00:24:07] Art Bell:  
 Maybe they wouldn't.
 
 [00:24:08] Whitley Strieber:  
-I think the the the longer the warning, the the the more probably bizarre behavior and less panic there would be because I think people would try to be very hard to accommodate one another's last wishes.
+I think the longer the warning, the more probably bizarre behavior and less panic there would be because I think people would try to be very hard to accommodate one another's last wishes.
 
 [00:24:22] Art Bell:  
-Last wishes. But a lot of last wishes would accommodate things generally not socially acceptable. Acceptable when we've got a lot more time.
+Last wishes. But a lot of last wishes would accommodate things generally not socially acceptable when we've got a lot more time.
 
 [00:24:32] Whitley Strieber:  
-I think a lot of us would be doing things that weren't that weren't socially acceptable. I think that society would change very profoundly under those circumstances, and that that we would probably find Out whole new things about each other and about mankind that we had not known before, and would take that to dreams.
+I think a lot of us would be doing things that weren't socially acceptable. I think that society would change very profoundly under those circumstances, and that we would probably find out whole new things about each other and about mankind that we had not known before, and would take that to our graves as well.
 
 [00:24:52] Art Bell:  
-Now, now crossing into your field for a moment, you have had encounters with people from elsewhere. You've had encounters with ETs. What do you call them, Whitley?
+Now, crossing into your field for a moment, you have had encounters with people from elsewhere. You've had encounters with ETs. What do you call them, Whitley?
 
 [00:25:02] Whitley Strieber:  
-I just call them visitors. I'm never able to prove what they were, Art. I'm quite certain at this point that they aren't human beings in any conventional framework that we understand that word. But I just I don't know what they are. I mean, I've never been where they came from, so I can't tell you.
+I just call them visitors. I've never been able to prove what they were, Art. I'm quite certain at this point that they aren't human beings in any conventional framework that we understand that word. But I just I don't know what they are. I mean, I've never been where they came from, so I can't tell you.
 
 [00:25:20] Art Bell:  
-Is it possible, Whitley? At least fifty percent possible. I've always considered that they would be benign, friendly, and that if something of that catastrophic sort were about to occur, that these beings would step in, and and that would be a great time for them to help us, wouldn't it?
+Is it possible, Whitley? At least 50% possible. I've always considered that they would be benign, friendly, and that if something of that catastrophic sort were about to occur, that these beings would step in, and that would be a great time for them to help us, wouldn't it?
 
 [00:25:42] Whitley Strieber:  
-Well, there's one way of looking at histories that suggests that from time to time they have stepped in to to human life. It might be that that that that that that would happen. It might be that well, for example, there are plenty of asteroids out there large enough to eliminate all life on Earth completely, totally eliminated. In all of the billions of years that there has been life on Earth, that has has never happened.
+Well, there's one way of looking at histories that suggests that from time to time they have stepped in to human life. It might be that that would happen. It might be that well, for example, there are plenty of asteroids out there large enough to eliminate all life on Earth completely, totally eliminate it. In all of the billions of years that there has been life on Earth, that has never happened.
 
 [00:26:16] Art Bell:  
 The opposite is also true, Whitley. If they're not so friendly, it certainly would be easy for them to direct one of these great dark rocks coursing through space in our direction and end life. Just a simple little orbit change-that's all it would take.
 
 [00:26:36] Whitley Strieber:  
-But then again, you know, you think that that that throughout the history of the planet, there's every evidence that this that this when it's happened, it's happened kind of at random. When I was working on *The Secret School*, one of the one of the most interesting things that happened was memories of a series of visions that were that suggested that impacts were central to the whole process of evolution on Earth, because what in the past has happened when they've occurred is that afterwards, instead of you'd think that that after one of these tremendous disasters, when life was just almost totally wiped out, that what would come next would be things building up from the failure level and simple creatures starting all over again from scratch. That's not how it works.
+But then again, you know, you think that throughout the history of the planet, there's every evidence that this- when it's happened, it's happened kind of at random. When I was working on *The Secret School*, one of the most interesting things that happened was memories of a series of visions that were that suggested that impacts were central to the whole process of evolution on Earth, because what in the past has happened when they've occurred is that afterwards, instead of you'd think that after one of these tremendous disasters, when life was just almost totally wiped out, that what would come next would be things building up from the failure level and simple creatures starting all over again from scratch. That's not how it works.
 
 [00:27:29] Art Bell:  
-Crawling out of the ocean again. You know the prophets. When you look at the prophets like Lori Toye and others, it is their view that when this asteroid hits, sadly, I'm sitting here, I think in in southern Nevada, at according to the prophets, Ground Zero.
+Crawling out of the ocean again. You know the prophets. When you look at the prophets like Lori Toye and others, it is their view that when this asteroid hits, sadly, I'm sitting here, I think, in Pahrump, in southern Nevada, at- according to the prophets, Ground Zero.
 
 [00:27:47] Whitley Strieber:  
 What really?
@@ -322,24 +305,25 @@ Oh yes, oh yes. Southern Nevada is supposed to be the place, and generally, if y
 That's right. It does indeed. Yeah, there's something about Las Vegas that seems to invite that.
 
 [00:28:03] Art Bell:  
-Well, there's where the that's the religious angle, because I think a lot of people feel that if any any place deserves to get wiped out, Whitley, it's sinful Las Vegas and and Southern Nevada.
+Well, there's where the that's the religious angle, because I think a lot of people feel that if any place deserves to get wiped out, Whitley, it's sinful Las Vegas and Southern Nevada.
 
 [00:28:16] Whitley Strieber:  
 I don't know how we ended up getting fun and sin mixed up together. But well, I always thought that sin was supposed to be something evil. I mean, if you killed somebody, that was sin. But it's kind of bled over, and if you have fun, it's also a Why is that?
 
 [00:28:30] Art Bell:  
-Well, I don't know. Most things that are fun are sinful. That's what they say. According according to the religious, there's absolutely no question about it. Yeah, and if the asteroid were coming, coming, there'd be a lot of fun and a lot of sin going on.
+Well, I don't know. Most things that are fun are sinful.
+
+[00:28:34] Whitley Strieber:  
+That's what they say.
+
+[00:28:36] Art Bell:  
+According to the religious, there's absolutely no question about it. Yeah, and if the asteroid were coming, there'd be a lot of fun and a lot of sin going on.
 
 [00:28:45] Whitley Strieber:  
-Yeah, I might try to do some things in Las Vegas that I would not never otherwise attempt if if I knew there was an asteroid coming. It's true.
-
-[00:28:54] Whitley Strieber:  
-Well,
-
-I mean, I might I might take some some some some pretty heavy odds. Why not?
+Yeah, I might try to do some things in Las Vegas that I would not never otherwise attempt if I knew there was an asteroid coming. It's true. Well, I mean, I might take some pretty heavy odds. Why not?
 
 [00:29:00] Art Bell:  
-Ah, now there's another interesting question, and that is how the Las Vegas oddsmakers would approach this entire thing. I'm sure they'd take bets on it, Whitley. I'm sure they would. And with regard to large bets made on sporting events. I suppose their attitude would be much like their credit companies. What the hell?
+Ah, now there's another interesting question, and that is how the Las Vegas oddsmakers would approach this entire thing. I'm sure they'd take bets on it, Whitley. I'm sure they would. And with regard to large bets made on sporting events, I suppose their attitude would be much like the credit companies. What the hell?
 
 [00:29:19] Whitley Strieber:  
 But you know, I think that that most people would become very concerned about themselves and their immediate surroundings, the people around them. They would want to enact what was left of their lives in whatever particular way. I don't think, for example, you'd find policemen staying on the job or the military remaining organized or anything like that. I don't think companies would remain organized. I think there would be a whole different people' perspective would shift very rapidly.
@@ -348,57 +332,51 @@ But you know, I think that that most people would become very concerned about th
 It's a good point.
 
 [00:29:51] Whitley Strieber:  
-Yeah, absolutely. I don't think you'd see that. I don't think those institutions, like I don't think Las Vegas would continue because there'd be no there'd be no dealers around. I mean, who would be who would be working under those circumstances? Who would want?
+Yeah, absolutely. I don't think you'd see that. I don't think those institutions, like I don't think Las Vegas would continue because there'd be no dealers around. I mean, who would be working under those circumstances? Who would want?
 
 [00:30:02] Art Bell:  
-Well,
-
-[00:30:03] Art Bell:  
-You know, it's funny you say that, Whitley. But as a matter of fact, Las Vegas casinos with floods and earthquakes, and even civil disruption. When there was a giant crowd after the big riots in L.A., there were riots going on as well in Las Vegas. And as the crowds approached downtown Las Vegas, the rioting crowds-trust me, Whitley-people were in there pulling the pulling the the handles on the machines, and everything went on roughly as normal. It's the one thing that seems to not be disturbed at all. It's strange. It's a strange psychology. At any rate, Whitley, I think it is important to understand. have you personally come to the conclusion that we are coming into an area of space that is littered, if that's the right word, with more of these giant objects?
+Well, you know, it's funny you say that, Whitley. But as a matter of fact, Las Vegas casinos with floods and earthquakes, and even civil disruption. When there was a giant crowd after the big riots in L.A., there were riots going on as well in Las Vegas. And as the crowds approached downtown Las Vegas, the rioting crowds-trust me, Whitley-people were in there pulling the pulling the the handles on the machines, and everything went on roughly as normal. It's the one thing that seems to not be disturbed at all. It's strange. It's a strange psychology. At any rate, Whitley, I think it is important to understand. have you personally come to the conclusion that we are coming into an area of space that is littered, if that's the right word, with more of these giant objects?
 
 [00:30:59] Whitley Strieber:  
-Well, there's a possibility that that's the case, and I come at this from a totally different perspective. In the sense that the one of the things that that I look at is the following: approximately 12,000 years ago, about halfway, exactly halfway around the zodiac from now, there something happened to this planet. I don't say that there was an impact because I can't say that for certain. But something happened to this planet, something that changed things fundamentally, and they've stayed changed. I'll tell you what I mean. The northern Arctic, from Siberia through Alaska, for example, is full of the frozen remains of mammoths and other large animals, not particularly fast-moving animals, that got caught in some kind of very, very sudden change. These animals are found routinely with food still in their mouths, with grasses and things in their stomachs that have not grown in that area since the day they died, they find frozen trees. Like they found once in Alaska, in the North Slope of Alaska, an apple tree frozen in bloom.
+Well, there's a possibility that that's the case, and I come at this from a totally different perspective. In the sense that the one of the things that I look at is the following: approximately 12,000 years ago, about halfway, exactly halfway around the zodiac from now, there something happened to this planet. I don't say that there was an impact because I can't say that for certain. But something happened to this planet, something that changed things fundamentally, and they've stayed changed. I'll tell you what I mean. The northern Arctic, from Siberia through Alaska, for example, is full of the frozen remains of mammoths and other large animals, not particularly fast-moving animals, that got caught in some kind of very, very sudden change. These animals are found routinely with food still in their mouths, with grasses and things in their stomachs that have not grown in that area since the day they died. They find frozen trees. Like they found once in Alaska, in the North Slope of Alaska, an apple tree frozen in bloom.
 
 [00:32:27] Art Bell:  
-Frozen in bloom. So something occurred on a fine June day,
+Frozen in bloom.
 
 [00:32:31] Whitley Strieber:  
-12,000 years ago. Something incredible happened to this earth. We don't know yet what it was. There's all kinds of theories about it, ranging from a theory that was that was held by by by Einstein and believed in. It was Charles Hapgood's theory that the that the crust of the earth sometimes can be made to shift very suddenly. This is this was the theory that he promulgated in 1958, and that Einstein agreed with. But subsequently, scientists have felt that the equatorial bulge makes the crust much tighter than that, so it couldn't really do that. They're not sure, but the fact remains that we have from that era also dating all of these flood myths. There is a an ancient South American text called the *Popol Vuh* that describes a day in which the sun shot like a comet down into the southern sky. So
+So something occurred on a fine June day, 12,000 years ago. Something incredible happened to this earth. We don't know yet what it was. There's all kinds of theories about it, ranging from a theory that was held by Einstein and believed in. It was Charles Hapgood's theory that the crust of the earth sometimes can be made to shift very suddenly. This is this was the theory that he promulgated in 1958, and that Einstein agreed with. But subsequently, scientists have felt that the equatorial bulge makes the crust much tighter than that, so it couldn't really do that. They're not sure, but the fact remains that we have from that era also dating all of these flood myths. There is an ancient South American text called the *Popol Vuh* that describes a day in which the sun shot like a comet down into the southern sky.
 
 [00:33:37] Art Bell:  
-It may be that one fine June day, with everything blooming and life seeming to have a no end and being beautiful, that it would suddenly, without warning, simply end.
+So it may be that one fine June day, with everything blooming and life seeming to have no end and being beautiful, that it would suddenly, without warning, simply end.
 
 [00:33:51] Whitley Strieber:  
-Yes.
-
-[00:33:52] Whitley Strieber:  
-Now, yeah, exactly. Well, what happened then was it didn't end, but it certainly changed. It was a it was a major catastrophe, and incidentally, that since then the planet has been in decline in terms of the number of different species on it. Ever since, the the the extinctions have never stopped.
+Yes. Now, yeah, exactly. Well, what happened then was it didn't end, but it certainly changed. It was a major catastrophe, and incidentally, that since then the planet has been in decline in terms of the number of different species on it. Ever since, the extinctions have never stopped.
 
 [00:34:18] Art Bell:  
 Well, I think that it is my contention, as you know, and you may want to address this, that we are in decline. Period. Socially, economically, politically, in every single area of human endeavor, Whitley, we are in decline. Things are rapidly heating up. They're changing. Yeah, moving toward. Oh, I don't know something.
 
 [00:34:39] Whitley Strieber:  
-Well, look at the situation we're in right now. We're the planet is filling up with human beings, and at the same time, the economies of many parts of the world are getting much more complex. People are getting richer. That's in South America, in Asia, all over the world. In ten, inside of ten years, if only the prosperous, the middle class, the upper class in China get automobiles, that will mean that there will be one million new cars in China that aren't being used in China that are not being used in China right now, and at some point something basic in the system is going to stop working. It's going to give.
+Well, look at the situation we're in right now. We're- the planet is filling up with human beings, and at the same time, the economies of many parts of the world are getting much more complex. People are getting richer. That's in South America, in Asia, all over the world. In 10, inside of 10 years, if only the prosperous, the middle class, the upper class in China get automobiles, that will mean that there will be one million new cars in China that aren't being used in China that are not being used in China right now, and at some point something basic in the system is going to stop working. It's going to give.
 
 [00:35:30] Art Bell:  
-Oh,
+Oh, absolutely.
 
 [00:35:30] Whitley Strieber:  
-Absolutely. It's going to give. I don't know what it'll be. It will give.
+It's going to give. I don't know what it'll be. It will give.
 
 [00:35:33] Art Bell:  
 These third world nations, what we talk about as the third world now, want what we have, and long before they're going to be able to get it, the Earth is not going to be able to sustain the change. As a matter of fact, what we have right now industrially is straining it. If the entire world were operating at the pace we are right now, well, it won't happen.
 
 [00:35:54] Whitley Strieber:  
-Oh, and I was getting back to the to this this other thing. The the fact is that we don't really know what the zodiac is. We do know this: it's a calendar which which measures a 26,000 year cycle, divided up into 12 2,140 year segments, which are the which are the the various houses of the zodiac. We know also that the event that I was just describing happened approximately halfway down the zodiac from now. Does is the zodiac a a calendar made by somebody who's who was so utterly destroyed by whatever happened back then that we have only the most shadowy memory of their existence in the legends of things like Atlantis. That was intended as a warning about some kind of a cycle, is that why the the transition from Pisces to Aquarius is one of the most dramatic ones in the zodiac and and predicts more change? In other words, you go from a water sign to an air sign at this point. Now, there's only one other place in the zodiac where there is so dramatic a change, and that's 12,000 years ago. The other the other end of it was it intended to warn us that the same dramatic change could happen now because we're there's a 12 some kind of a 12,000 year cycle involving a very dirty area of space.
+Oh, and I was getting back to the- to this other thing. The fact is that we don't really know what the zodiac is. We do know this: it's a calendar which measures a 26,000-year cycle, divided up into twelve 2,140-year segments, which are the various houses of the zodiac. We know also that the event that I was just describing happened approximately halfway down the zodiac from now. Does- is the zodiac a calendar made by somebody who's- who was so utterly destroyed by whatever happened back then that we have only the most shadowy memory of their existence in the legends of things like Atlantis that was intended as a warning about some kind of a cycle? Is that why the transition from Pisces to Aquarius is one of the most dramatic ones in the zodiac and predicts more change? In other words, you go from a water sign to an air sign at this point. Now, there's only one other place in the zodiac where there is so dramatic a change, and that's 12,000 years ago, the other end of it. Was it intended to warn us that the same dramatic change could happen now because we're- there's a 12- some kind of a 12,000-year cycle involving a very dirty area of space?
 
 [00:37:25] Art Bell:  
-In other words, we're right back at that point now. So if that is true, here we are
+In other words, we're right back at that point now. So if that is true, here we are.
 
 [00:37:29] Whitley Strieber:  
-Exactly, and and unfortunately, is it because we're better able to detect these objects that we're seeing more of them, or are there more out there? We just don't know the answer to that question. We we know that in 1992, science obviously thought that we would not have a chance of being being impacted by any objects in 200 years. Now they seem to be flying past every few days.
+Exactly, and unfortunately, is it because we're better able to detect these objects that we're seeing more of them, or are there more out there? We just don't know the answer to that question. We know that in 1992, science obviously thought that we would not have a chance of being impacted by any objects in 200 years. Now they seem to be flying past every few days.
 
-Well, that's a bit of an exaggeration. I mean, we're they're flying. There there are significant objects appearing every every few months. Really, I guess that that would be accurate to say. All right, we are observing new significant objects every few months.
+Well, that's a bit of an exaggeration. I mean, we're- they're flying. There are significant objects appearing every few months. Really, I guess that would be accurate to say. All right, we are observing new significant objects every few months.
 
 [00:38:14] Art Bell:  
 All right, hang tight for a second, Whitley. We'll be right back to you.
