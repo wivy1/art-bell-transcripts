@@ -34,7 +34,7 @@ All right. Well, sometimes you swerve for fun. I've done that.
 Well, and you know, kids dorking around in a car-it's bound to happen.
 
 [00:16:16] Art Bell:  
-I still do it as an adult. You know, I'll press the gas and let go, and press the gas and let go, and I'll say, " Oh my god, our car is dying." My wife will look at me like, " Not again."
+I still do it as an adult. You know, I'll press the gas and let go, and press the gas and let go, and I'll say, "Oh my god, our car is dying." My wife will look at me like, "Not again."
 
 [00:16:25] Caller 1 (Tim):  
 You don't still have that Geo Metro, do you?
@@ -148,7 +148,7 @@ Beady shining red eyes and dive bombing at you and chasing you while you're driv
 Well, he could probably sense we were up to no good, so I take some solace with that.
 
 [00:20:40] Art Bell:  
-Maybe with its beady red eyes, it looked down, saw the beers, and thought, " Man, these guys are going to get in such trouble. Here, let me just scare the you know what out of them."
+Maybe with its beady red eyes, it looked down, saw the beers, and thought, "Man, these guys are going to get in such trouble. Here, let me just scare the you know what out of them."
 
 [00:20:50] Caller 1 (Tim):  
 Well, either that, or maybe he wanted them for himself.
@@ -319,7 +319,7 @@ It happened about five years ago, and during my sleep, I had been diagnosed with
 Oh yeah.
 
 [00:28:29] Caller 3 (Dave):  
-I was back on the East Coast, and during my dream, it's I'm on a jet, and I'm looking out. There's no one on the jet. It's pure white outside the windows, like you might see if you're above the clouds. And I could actually see out the cockpit. That was open, and I went to get up, and a voice said, " Sit down, Dave." And I sat down, and the next thing it appears is that we just landed somewhere.
+I was back on the East Coast, and during my dream, it's I'm on a jet, and I'm looking out. There's no one on the jet. It's pure white outside the windows, like you might see if you're above the clouds. And I could actually see out the cockpit. That was open, and I went to get up, and a voice said, "Sit down, Dave." And I sat down, and the next thing it appears is that we just landed somewhere.
 
 [00:28:59] Art Bell:  
 I just I'm just a little bit confused. You said
@@ -355,7 +355,7 @@ Jet was moving, and the normal sounds you might hear seemed to be there, but not
 Right.
 
 [00:29:26] Caller 3 (Dave):  
-And then when I saw the side, you know, the door open, I got up again, and they said, " Dave, it's not your time." And I woke up, and I had never felt the feeling of complete relaxation, complete at peace. It was indescribable. I would love to experience that feeling again, but not if it's what I thought it was. Which later, talking with a few people, said you probably died and came back. It wasn't your time.
+And then when I saw the side, you know, the door open, I got up again, and they said, "Dave, it's not your time." And I woke up, and I had never felt the feeling of complete relaxation, complete at peace. It was indescribable. I would love to experience that feeling again, but not if it's what I thought it was. Which later, talking with a few people, said you probably died and came back. It wasn't your time.
 
 [00:29:59] Art Bell:  
 Yes. Well. People with that problem, of course, can stop breathing and then spontaneously begin again, or because somebody up above said it's not your time, start your breathing. Anyway, very cool story. I wouldn't be so calm and collected when I looked up through the cockpit and saw no pilots. I would be really concerned at that point. I appreciate your call, sir.
@@ -637,7 +637,7 @@ It's kind of like. Yeah, it's really interesting. Basically, they took like twen
 Well, I don't know that they can do that because we have free speech, sir.
 
 [00:43:59] Caller 7:  
-Yeah, I know. That's why I was like, " How who is she going to throw in jail first?" I mean, we just had you know all this anti-police rhetoric from the Black Lives Matter crew. Nothing was done, but when we were just attacked on our soil by radicalized Muslims.
+Yeah, I know. That's why I was like, "How who is she going to throw in jail first?" I mean, we just had you know all this anti-police rhetoric from the Black Lives Matter crew. Nothing was done, but when we were just attacked on our soil by radicalized Muslims.
 
 [00:44:14] Art Bell:  
 Yes,
@@ -673,7 +673,7 @@ No, I did. I just turned it off.
 Bless you. And let that be a lesson to all: do not call with speaker phone. Sounds terrible. But now you sound great.
 
 [00:47:01] Caller 8:  
-Oh, wonderful! Hey, it's my birthday, my 59th birthday, and my husband said, " Call Art tonight and tell him your story."
+Oh, wonderful! Hey, it's my birthday, my 59th birthday, and my husband said, "Call Art tonight and tell him your story."
 
 [00:47:11] Art Bell:  
 Okay. All right. It's also John Lear's 73rd birthday, so you two share that. So, what is your story?
@@ -685,7 +685,7 @@ Well, I'm from Michigan originally, and now live in New Mexico. But when we were
 Mm-hmm.
 
 [00:47:30] Caller 8:  
-So my mom always used to tell us kids, " If we didn't behave. You know, this monster would come and get us. Go to bed, be quiet." So we decided, you know, let's go to bed. All of us kids. There were six of us, and we were poor, so we all slept in this big room, giant room together. And my oldest sister, there's six kids, so she's she goes up to shut the curtains this night. And I can already tell the story because it's hard. I've never told the story publicly to too many people. So, because I always thought people aren't going to believe this, so I watched my sister. The rest of us were just kind of watching her walk up to the window to close the curtains. As she puts her hands up to the curtains to draw the curtains closed, we saw what we thought was the devil, and it was just the scariest thing we could have ever imagined that we would ever see.
+So my mom always used to tell us kids, "If we didn't behave. You know, this monster would come and get us. Go to bed, be quiet." So we decided, you know, let's go to bed. All of us kids. There were six of us, and we were poor, so we all slept in this big room, giant room together. And my oldest sister, there's six kids, so she's she goes up to shut the curtains this night. And I can already tell the story because it's hard. I've never told the story publicly to too many people. So, because I always thought people aren't going to believe this, so I watched my sister. The rest of us were just kind of watching her walk up to the window to close the curtains. As she puts her hands up to the curtains to draw the curtains closed, we saw what we thought was the devil, and it was just the scariest thing we could have ever imagined that we would ever see.
 
 [00:48:20] Art Bell:  
 Well, what describe it? What did it look like?
@@ -823,7 +823,7 @@ Oh yeah. The priest. I went with the priest. This was my first time where I actu
 No, there you have it. You watch, you learn, you do.
 
 [00:53:23] Caller 9 (Wolfman Mike):  
-Okay, but the real story and everyone wants to hear is about the fireflies. And one time when I was at the farm, it's a tobacco farm on Fort on Lake Erie, and I was walking. Excuse me, I was walking down the path towards an old graveyard. I went past it. I was these fireflies are following me around, and this has happened to me before. And I bring a staff with me out there because there is woods and stuff. So I was walking with a staff, and kind of like Moses, I noticed the fireflies were really building up in one area, so I went over there, and I banged staff on the ground. I said, " Show yourself, spirit of nature."
+Okay, but the real story and everyone wants to hear is about the fireflies. And one time when I was at the farm, it's a tobacco farm on Fort on Lake Erie, and I was walking. Excuse me, I was walking down the path towards an old graveyard. I went past it. I was these fireflies are following me around, and this has happened to me before. And I bring a staff with me out there because there is woods and stuff. So I was walking with a staff, and kind of like Moses, I noticed the fireflies were really building up in one area, so I went over there, and I banged staff on the ground. I said, "Show yourself, spirit of nature."
 
 [00:54:09] Art Bell:  
 Show yourself.
@@ -889,31 +889,31 @@ But I did have an experience, and I can't explain it.
 Okay.
 
 [00:56:41] Caller 10 (Jason):  
-Basically, I'm an armored car guard, and we do ATM machines occasionally. Besides, you know, regular store stuff. And me and my partner one day walked into a bank. We knew nobody was in there because the premise alarm was set. When we came in, it went off, and we had to disarm it. And I went to go do the ATMs. My partner had to use the restroom, which was upstairs on the second floor. And I told him, " Go ahead, I'll go do the ATMs." Next thing I know, I hear Jay get over here quick. I go running upstairs, and he's got his gun drawn at the door of the bathroom. And I'm like, " What's going on?" And he's like, " There's someone in the bathroom, and he won't identify himself." So I'm like, " That's impossible. We disarmed the premise alarm." So he's like, " I'm telling you, there was banging on the door." So I'm like, " Are you sure it wasn't just like plumbing or something?" And he's like, " No." And next thing I know, I see the door literally jumping on its hinges, and I hear bang, bang, bang, and I'm like, then I draw my weapon and point it at the door, and I'm like, whoever's in there, identify yourself. Are you cleaning person? What's going on? Yeah, because occasionally get cleaning people in the bank.
+Basically, I'm an armored car guard, and we do ATM machines occasionally. Besides, you know, regular store stuff. And me and my partner one day walked into a bank. We knew nobody was in there because the premise alarm was set. When we came in, it went off, and we had to disarm it. And I went to go do the ATMs. My partner had to use the restroom, which was upstairs on the second floor. And I told him, "Go ahead, I'll go do the ATMs." Next thing I know, I hear Jay get over here quick. I go running upstairs, and he's got his gun drawn at the door of the bathroom. And I'm like, "What's going on?" And he's like, "There's someone in the bathroom, and he won't identify himself." So I'm like, "That's impossible. We disarmed the premise alarm." So he's like, "I'm telling you, there was banging on the door." So I'm like, "Are you sure it wasn't just like plumbing or something?" And he's like, "No." And next thing I know, I see the door literally jumping on its hinges, and I hear bang, bang, bang, and I'm like, then I draw my weapon and point it at the door, and I'm like, whoever's in there, identify yourself. Are you cleaning person? What's going on? Yeah, because occasionally get cleaning people in the bank.
 
 [00:57:57] Art Bell:  
 Right.
 
 [00:57:57] Caller 10 (Jason):  
-And nothing. Next thing I know, bang, bang, bang again, and you can literally see the door like shaking on its hinges. So my partner keeps his gun at the door. I go downstairs, I call the police. The police come, I let them in, and they're telling me what's going on, and I'm like, look, the bathroom's locked. Somebody's in there. They won't come out. They won't identify themselves. So they're like, you know, banging on the door, and they're like, whoever's in there, come out, and nobody comes out. You know, nobody does nothing. So you know, they're like, " Are you sure someone's in there?" And we're like, " A hundred percent sure." You know, they were banging the door so hard it was shaking on the hinges.
+And nothing. Next thing I know, bang, bang, bang again, and you can literally see the door like shaking on its hinges. So my partner keeps his gun at the door. I go downstairs, I call the police. The police come, I let them in, and they're telling me what's going on, and I'm like, look, the bathroom's locked. Somebody's in there. They won't come out. They won't identify themselves. So they're like, you know, banging on the door, and they're like, whoever's in there, come out, and nobody comes out. You know, nobody does nothing. So you know, they're like, "Are you sure someone's in there?" And we're like, "A hundred percent sure." You know, they were banging the door so hard it was shaking on the hinges.
 
 [00:58:42] Art Bell:  
 Right.
 
 [00:58:42] Caller 10 (Jason):  
-So I could see the cops looking at me like I'm crazy, and I'm like, " I'm telling you, somebody's in there. The door's locked. These bathrooms are never locked."
+So I could see the cops looking at me like I'm crazy, and I'm like, "I'm telling you, somebody's in there. The door's locked. These bathrooms are never locked."
 
 [00:58:50] Art Bell:  
 Right.
 
 [00:58:50] Caller 10 (Jason):  
-And he's like, " Somebody probably just you know key locked it," and I'm like, " I'm telling you, these bathrooms are always open. They know we come in there and use them."
+And he's like, "Somebody probably just you know key locked it," and I'm like, "I'm telling you, these bathrooms are always open. They know we come in there and use them."
 
 [00:58:59] Art Bell:  
 Right.
 
 [00:58:59] Caller 10 (Jason):  
-So they're like, " Well, we got to get permission from the bank to break the door down." So they get permission from the bank to break the door down.
+So they're like, "Well, we got to get permission from the bank to break the door down." So they get permission from the bank to break the door down.
 
 [00:59:07] Art Bell:  
 Ooh.
@@ -1114,7 +1114,7 @@ Uh-huh.
 And here's my take. When you look at child support, child protective services, divorce court, bunkered down bureaucratic institutions, which we're now seeing, it could be the Taliban realized that there's so much discontent and unhappy Americans and trouble. When you look at those institutions the IRS and parking meter, they may be looking to tap new recruits by attacking those things, and the foundation for that reasoning would be we get very little news out of what they actually do over there when they take over. But I heard somewhere they take out the government employees first; they convert them. So does this make you see where I'm coming from here? How could you be angry if you had to pay child support for 20 years, or your wife took your house, or the IRS took your? If you never engaged these people, then you're living in an alternate awareness. But those people who've had engagements, they're very bitter. I'm talking very bitter, and I just wonder because they chose such a specific crowd. In my opinion, it was a terrorist act.
 
 [01:08:20] Art Bell:  
-Oh, clearly, yes. At this point, I think yes, it was. ISIS inspired is my best guess. That's what I said Wednesday, and it would appear as though that certainly is what it was. Everybody wrote to me and said, " Oh, no, no, no, no, Art, this was nothing but a workplace thing." We've had so many of. No, I said, probably ISIS inspired, if not directed, but inspired. And I'm scared to death. There will be more of it. I'm sorry to say, there will be people who are so disenfranchised, one way or the other, as that caller said, it's coming. No, correction, it's here. Outside the country, you're on the air, Larry. Hello.
+Oh, clearly, yes. At this point, I think yes, it was. ISIS inspired is my best guess. That's what I said Wednesday, and it would appear as though that certainly is what it was. Everybody wrote to me and said, "Oh, no, no, no, no, Art, this was nothing but a workplace thing." We've had so many of. No, I said, probably ISIS inspired, if not directed, but inspired. And I'm scared to death. There will be more of it. I'm sorry to say, there will be people who are so disenfranchised, one way or the other, as that caller said, it's coming. No, correction, it's here. Outside the country, you're on the air, Larry. Hello.
 
 [01:09:07] Caller 13 (Larry):  
 Hello.
@@ -1234,7 +1234,7 @@ Actually, they heard radio traffic. If you recall. Listen, Larry, Larry, Larry. 
 Dark Matter Network News. This is Amy Martin. According to a retired NASA climate scientist, instead of just watching for rising sea levels, we might also need to look out for flying rocks. In a recent observation, the scientist was in the Bahamas with another geologist studying two mysterious boulders. The boulders weigh approximately a thousand tons, sit around 22 feet high, and how they got there still remains a mystery. But the two scientists have an idea. They say that with the age difference of the rocks versus their surrounding terrain, the boulders could have just been tossed out of the sea due to recent global temperature changes. In his hypothetical scenario, a catastrophic global superstorm could have deposited the rocks some 118,000 years ago, when the global temperature was warmer and ocean water levels changed rapidly. As colder waters from collapsing polar ice caps meet warmer waters in the tropics, this could set off a chain of events to cause underwater landslides. These landslides, coupled with larger waves, could have been enough to have deposited the rocks where they stand today. Read more about this fascinating story on `mysteriousuniverse.com`. First time in history, astronomers have detected magnetic fields just outside the event horizon of the black hole at the center of our own Milky Way galaxy. Using the Event Horizon Telescope project, a collection of space telescopes from around the world, scientists were able to finally witness what had only been speculated before by astrophysicists. Rather than a black hole being much like a giant vacuum, they're more like cosmic engines at the center of galaxies, which convert energy from infalling matter into intense radiation. If the black hole is spinning, it can generate strong jets which can blast across thousands of light years and shape whole galaxies. With this research, scientists just confirmed that these engines are indeed powered by intense magnetic fields. Read more about this study at `phys.org`. Footage of a bizarre creature in a British cemetery has emerged. According to the Express, the footage, which was captured around 10 years ago, claims to have spotted the humanoid-looking creature years after filming. In the video, the camera pans slowly around the cemetery. Upon slower replay, it reveals a large-headed, grayish-brown creature with large eye sockets and very long, thin arms. It peeks out from behind a headstone and then hides. What are we seeing here? Could it be a puppet, someone in costume, or perhaps a cemetery-haunting cryptid? Take a look for yourself over on express.co.uk. Have a strange story or a news tip? Email `amy@artbell.com`. This has been Amy Martin with Dark Matter Network News.
 
 [01:15:59] Art Bell:  
-All right. Well, I've teased this long enough. Here it is. It's my light bulb, 65 watts. I'm guessing. I swear to you, it says 700 lumens, and it says hungry at the top. Looks like an average light bulb. Now, I did watch the. And by the way, if I was calling him Tony Robbins, it was only because I probably was thinking that Tony would be telling me how it would improve my life to eat light bulb. Todd Robbins was our guy, and Wednesday he ate a light bulb on the air, and I thought, well, you know, if he can do it, let me study that video. I can probably do it too. Don't any of you do it because it requires intense study. I bet I watched that video fifteen times. So, you know, what you've got to do is bite it just above, according to the video, and I can see the metal part, you know, where the glass is. So that's probably where I'm going to start with just one giant bite and see what happens. Let me wash this down with a little Pahrump well water. Pure potato chips. So did you fall for it or not? I'm sure everybody will sit out there and say, " Not a chance! I didn't fall for it." Somebody had to fall for it. Sounded pretty good to me. Still have my light bulb. Don't eat light bulbs. Sorry, I just couldn't resist. Let's go to Benton, Arkansas, I think, or something. Hello,
+All right. Well, I've teased this long enough. Here it is. It's my light bulb, 65 watts. I'm guessing. I swear to you, it says 700 lumens, and it says hungry at the top. Looks like an average light bulb. Now, I did watch the. And by the way, if I was calling him Tony Robbins, it was only because I probably was thinking that Tony would be telling me how it would improve my life to eat light bulb. Todd Robbins was our guy, and Wednesday he ate a light bulb on the air, and I thought, well, you know, if he can do it, let me study that video. I can probably do it too. Don't any of you do it because it requires intense study. I bet I watched that video fifteen times. So, you know, what you've got to do is bite it just above, according to the video, and I can see the metal part, you know, where the glass is. So that's probably where I'm going to start with just one giant bite and see what happens. Let me wash this down with a little Pahrump well water. Pure potato chips. So did you fall for it or not? I'm sure everybody will sit out there and say, "Not a chance! I didn't fall for it." Somebody had to fall for it. Sounded pretty good to me. Still have my light bulb. Don't eat light bulbs. Sorry, I just couldn't resist. Let's go to Benton, Arkansas, I think, or something. Hello,
 
 [01:18:08] Caller 14 (Joseph):  
 Yeah, it's Benton. This is Joseph in Benton. How you doing, Art?
@@ -1288,7 +1288,7 @@ Okay, I don't not so much crazy visions. I start thinking
 Chaotic,
 
 [01:20:03] Art Bell:  
-Kind of chaotic, crazy thoughts. And I sometimes I'll wake up a little bit and I'll say to myself, " Wow, I was just about to go to sleep, and-" that's how I know I'm actually going to sleep. I start thinking these random nutty thoughts.
+Kind of chaotic, crazy thoughts. And I sometimes I'll wake up a little bit and I'll say to myself, "Wow, I was just about to go to sleep, and-" that's how I know I'm actually going to sleep. I start thinking these random nutty thoughts.
 
 [01:20:20] Caller 14 (Joseph):  
 Well, it got so bad when I was a kid that I don't know what happened. I think someone helped me because I had a vision of me, just a brief moment vision of me laying on a table with these-I guess they're greys. I don't know what they are around me for like a brief second. I'll never forget it. And I woke up because I was used to fighting my sleep because I was afraid to fall asleep too. I mean, just full of anxiety. And I wouldn't even-I would stare at the wall, but I saw a shadow go across my window of some really lanky legs, like two pair of them. Oh, I haven't seen anything my whole life. I know that was real. I kind of feel like maybe somebody came along, you know, that from maybe I don't know another dimension to. I don't know, do something to me where I would quit doing that, you know, because it was getting real bad. My dad almost had to go see a shrink.
@@ -1639,7 +1639,7 @@ So we went to the grocery store, and we were in the dairy aisle, and I was looki
 Wow!
 
 [01:37:33] Caller 17:  
-So she's starting to get really hysterical. So finally, I'm like, I gotta get her out of here. So I start walking her past the registers, and she is like crying hysterically. I'm like starting to get embarrassed, but I get her to the car. I look back because she keeps crying. As soon as we got there, she just let out a big cry and said, " He's still looking at me and all this." And I turn around, and this gives me chills. I saw this. It was a guy. He was he couldn't have been five foot tall, but he had the most grotesque face I had ever seen in my life, and but he had the these I don't know I guess I would.
+So she's starting to get really hysterical. So finally, I'm like, I gotta get her out of here. So I start walking her past the registers, and she is like crying hysterically. I'm like starting to get embarrassed, but I get her to the car. I look back because she keeps crying. As soon as we got there, she just let out a big cry and said, "He's still looking at me and all this." And I turn around, and this gives me chills. I saw this. It was a guy. He was he couldn't have been five foot tall, but he had the most grotesque face I had ever seen in my life, and but he had the these I don't know I guess I would.
 
 [01:38:17] Art Bell:  
 This is when you're in the car with your aunt. Is that correct?
@@ -1669,7 +1669,7 @@ She was so scared.
 Your aunt? After you help her out? Oh my goodness! Then she leaves you in the parking lot with this grotesque, horrible thing.
 
 [01:38:53] Caller 17:  
-Well, that's the thing. I look back at her because I had to have turned white. You know what I mean? Because I turned right back around because I'm so scared, and when I turn back, it is gone. And so I was-I sat there thinking, " There's no way this could have just happened. There's no way." I'm thinking, like maybe it's PTSD, blah blah blah. But she saw this. You know what I mean? She's the one who got all scared at this. So I couldn't even get a hold of her.
+Well, that's the thing. I look back at her because I had to have turned white. You know what I mean? Because I turned right back around because I'm so scared, and when I turn back, it is gone. And so I was-I sat there thinking, "There's no way this could have just happened. There's no way." I'm thinking, like maybe it's PTSD, blah blah blah. But she saw this. You know what I mean? She's the one who got all scared at this. So I couldn't even get a hold of her.
 
 [01:39:18] Art Bell:  
 So scared, she squeaked.
@@ -1771,7 +1771,7 @@ Did they break into their houses?
 And the media-that's not fair. They didn't break into that house. This guy who owns the building invited them in. It was-I wonder what has become of him, though. I mean, a black SUV whisked him up and took him away.
 
 [01:43:44] Caller 19:  
-Yeah, that's interesting. Well, the reason I'm calling was-I was wondering if you've heard a song called " The Bottomless Hole" by a band called the Handsome Family.
+Yeah, that's interesting. Well, the reason I'm calling was-I was wondering if you've heard a song called "The Bottomless Hole" by a band called the Handsome Family.
 
 [01:43:54] Art Bell:  
 Can't say I have.
@@ -1867,7 +1867,7 @@ Because it was a what?
 I said, like light bulbs, eating light bulbs.
 
 [01:46:14] Caller 20 (Fontaine):  
-Yeah, like light bulbs, and you had me going the whole time. I was like flinching, going, " Oh, no, no, no, no!" But anyway,
+Yeah, like light bulbs, and you had me going the whole time. I was like flinching, going, "Oh, no, no, no, no!" But anyway,
 
 [01:46:20] Art Bell:  
 That first bite was pretty good, huh? Sounded good.
@@ -1885,7 +1885,7 @@ Anyway, okay.
 Yes.
 
 [01:46:29] Caller 20 (Fontaine):  
-So back to the story. Okay, so there, I had been doing these practices, and I had gone to bed that evening, and I was laying in my bed on my side, facing the doorway, and I was in that kind of relaxed place, kind of in between waking and sleep. And I suddenly perceives a being at my door, and I was told immediately, " Do not open your eyes, or you will lose your mind. Be still, do not move." And I did not let the fear of it override my reason, so I complied. The being approached my bed and started working on my body, leaning over me, and I could see through my eyelids. I could see that it was hooded.
+So back to the story. Okay, so there, I had been doing these practices, and I had gone to bed that evening, and I was laying in my bed on my side, facing the doorway, and I was in that kind of relaxed place, kind of in between waking and sleep. And I suddenly perceives a being at my door, and I was told immediately, "Do not open your eyes, or you will lose your mind. Be still, do not move." And I did not let the fear of it override my reason, so I complied. The being approached my bed and started working on my body, leaning over me, and I could see through my eyelids. I could see that it was hooded.
 
 [01:47:15] Art Bell:  
 Do you mean, working on your body?
@@ -2095,7 +2095,7 @@ Hi. I have an experience with out of world being. I guess you could call it.
 Okay.
 
 [01:56:32] Caller 23 (Cynthia):  
-I had a house guest, and I came out of the bathroom. She had put my coffee carafe in the microwave, and I yelled, " Get that out of there!" And she screamed. And I thought I had scared her, and then she said, " There's a man. There was a man standing over there." And I said, " Did he have blond hair and white clothes?" She said, " Yes." I said, " Oh, that's my guardian angel."
+I had a house guest, and I came out of the bathroom. She had put my coffee carafe in the microwave, and I yelled, "Get that out of there!" And she screamed. And I thought I had scared her, and then she said, "There's a man. There was a man standing over there." And I said, "Did he have blond hair and white clothes?" She said, "Yes." I said, "Oh, that's my guardian angel."
 
 [01:56:58] Art Bell:  
 Okay, and that was indeed a guardian angel.
@@ -2173,7 +2173,7 @@ Yes. But when I reach for the light, it didn't feel like the light was just dimm
 Right. Wow.
 
 [02:00:19] Caller 18 (Larry):  
-So I tried to speak, and slowly I didn't have to think about it; just came out of my mouth. I said, " The Lord is holy." It was like, " Oh, had to get it out." And immediately, this dimensional presence it flattened, like looking at an ink blot on under a microscope between the two pieces of glass, and it slid away. It didn't go through the wall. It slid away from my being able to see it, and I jumped out of bed. And I didn't have any fear. I would have thought if someone told me this was going to happen, I'd be terrified.
+So I tried to speak, and slowly I didn't have to think about it; just came out of my mouth. I said, "The Lord is holy." It was like, "Oh, had to get it out." And immediately, this dimensional presence it flattened, like looking at an ink blot on under a microscope between the two pieces of glass, and it slid away. It didn't go through the wall. It slid away from my being able to see it, and I jumped out of bed. And I didn't have any fear. I would have thought if someone told me this was going to happen, I'd be terrified.
 
 [02:00:56] Art Bell:  
 So saying the Lord is holy saved you.
@@ -2188,10 +2188,10 @@ All right, well, you obviously are
 About that name.
 
 [02:01:12] Art Bell:  
-Yeah, you obviously are right on board. Now, I've never met anybody who, at a moment like that, yelled something like " Mickey Mouse is real."
+Yeah, you obviously are right on board. Now, I've never met anybody who, at a moment like that, yelled something like "Mickey Mouse is real."
 
 [02:01:23] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. The Supreme Court has halted the development of a 30-meter telescope project in Hawaii. For now, building is on hold as the permit has been rescinded. The project must wait until a public hearing is conducted, which will allow Hawaiian native protesters to be heard. Mauna Kea, the highest point in Hawaii, is seen by some as a sacred home to deities, and some claim it should only be used for religious ceremonies. A California resident reports seeing a bizarre creature in a field following a sonic boom. According to MUFON report number 71925, the person was sitting in a field painting when they heard two sonic booms. After the second boom, they had decided to investigate with camera in hand. The following is their narrative. It jumped out of the bush, snarling and sniffing. I snapped a photo and forgot to turn off the sound. It heard the noise, went to investigate, but it got around thirty feet away and didn't notice me. Out of fear, I was ready to turn back and get out of there, but the curiosity got to me. I knew of a local sewer that I thought I could have tried to take shelter at, so I brought a flashlight and got my camera. After what seemed about two hundred yards of walking, I heard footsteps other than mine. I turned off the flashlight and yelled, " I have a knife and I'm not afraid to use it." Then I heard a roar and growl come from the end of the tunnel. I froze in fear and dropped my flashlight as it rolled back and forth, flickering on and off. I waited for it to stop moving. I stood there next to the thing that I saw that haunted me. It was a human reptile creature staring at me with eyes that reflected the light of the flashlight. I quickly started running until I was about a mile away from the area. I never went back, but for what I know, it could still be hiding in the sewers, waiting. They also warn: for those who read this, be warned. It can still be out there in the Elk Grove sewer system, waiting for its next prey. Heed my advice and don't be a hero. According to Cryptozoology News, a retired electrical contractor has submitted a narrative of his encounter with an alleged Bigfoot creature. The man told the blog site that he was fishing by himself in South Carolina when he had the experience. "It was just starting to get dark," he said. "I decided I had better leave because I had no lights, and I knew my wife would be getting worried about me." As he was packing up for the day, he noticed the creature behind a bush about seventy-five yards away from his location. He continues, " The bush was approximately five feet high, and then this thing stands up from behind the bush and looks right at me." He then goes on to describe the creature as being covered with brownish-black hair, eight feet tall, and having the face like a worn leather couch. This has been Amy Martin with Dark Matter Network News.
+Dark Matter Network News. This is Amy Martin. The Supreme Court has halted the development of a 30-meter telescope project in Hawaii. For now, building is on hold as the permit has been rescinded. The project must wait until a public hearing is conducted, which will allow Hawaiian native protesters to be heard. Mauna Kea, the highest point in Hawaii, is seen by some as a sacred home to deities, and some claim it should only be used for religious ceremonies. A California resident reports seeing a bizarre creature in a field following a sonic boom. According to MUFON report number 71925, the person was sitting in a field painting when they heard two sonic booms. After the second boom, they had decided to investigate with camera in hand. The following is their narrative. It jumped out of the bush, snarling and sniffing. I snapped a photo and forgot to turn off the sound. It heard the noise, went to investigate, but it got around thirty feet away and didn't notice me. Out of fear, I was ready to turn back and get out of there, but the curiosity got to me. I knew of a local sewer that I thought I could have tried to take shelter at, so I brought a flashlight and got my camera. After what seemed about two hundred yards of walking, I heard footsteps other than mine. I turned off the flashlight and yelled, "I have a knife and I'm not afraid to use it." Then I heard a roar and growl come from the end of the tunnel. I froze in fear and dropped my flashlight as it rolled back and forth, flickering on and off. I waited for it to stop moving. I stood there next to the thing that I saw that haunted me. It was a human reptile creature staring at me with eyes that reflected the light of the flashlight. I quickly started running until I was about a mile away from the area. I never went back, but for what I know, it could still be hiding in the sewers, waiting. They also warn: for those who read this, be warned. It can still be out there in the Elk Grove sewer system, waiting for its next prey. Heed my advice and don't be a hero. According to Cryptozoology News, a retired electrical contractor has submitted a narrative of his encounter with an alleged Bigfoot creature. The man told the blog site that he was fishing by himself in South Carolina when he had the experience. "It was just starting to get dark," he said. "I decided I had better leave because I had no lights, and I knew my wife would be getting worried about me." As he was packing up for the day, he noticed the creature behind a bush about seventy-five yards away from his location. He continues, "The bush was approximately five feet high, and then this thing stands up from behind the bush and looks right at me." He then goes on to describe the creature as being covered with brownish-black hair, eight feet tall, and having the face like a worn leather couch. This has been Amy Martin with Dark Matter Network News.
 
 [02:04:21] Art Bell:  
 About ten minutes before the end of the show, we're going to begin doing what I call fast blast. And here's the way it's going to work: We're going to do it tonight only on the telephone, telephone lines only. Therefore, prepare to jot down a number. I'm going to give them out here in a second. And when I answer the phone, I'm going to say you're on the air, and that's all I'm going to say. And you're going to hear a little ding sound. Then you're going to hear me say I'm on the air. Don't say how are you, Art. Don't say hi, Art. Just give me one sentence that's meaningful. All right. Don't say anything bad because if you do, I will push the button on you, and then your sentence will not be heard by anybody. Do not give out a website because we're not allowing websites to be given out any more because of people who give out triple X websites. I don't want anybody misled into well, heaven knows what, right? So those are the rules. One sentence. Say your sentence, whatever it is. Don't say hi, Art. Don't say how are you, Art. Don't even say Roswells. Nothing. Just give me your sentence. One sentence. I'm going to give you about ten seconds, and I'm going to move on to the next call. Now, all of that said, here are the numbers. The public number is area code 952-225-5278. Are you getting this? 952-225-5278. Keep dialing because we're going to move so fast that you know once we begin, you'll get through. Then also, you can use area code 575-208-7787. That is presently our creature line. Area code 575-208-7787. And finally, the first time caller line is also available at area code 775-285-5800. One more time, 775-285-5800. And we're about ten or fifteen minutes away from that point. And when we get there, we're just going to go through lines like there's no tomorrow. Let's go to Denver and say, yo, you're on the air.
@@ -2203,13 +2203,13 @@ Hi, Art. I've never been on a radio show before, so I'm real nervous.
 Oh well, just relax. Take a deep breath.
 
 [02:06:54] Caller 24:  
-Okay, okay. I swear to you, this whole story's true. Okay. When I was a little kid, I was probably six or seven, so this would have been '76, '77. We lived in you know my family's house, and we had just moved there a couple of years before that. I had friends and family that came over, and when we were kids, we would stay up late and we would watch things on TV. And several people saw this. My two of my cousins saw it. Several of my friends. Several of my sister's friends. My sister. When you were sitting on the couch in the den, you could see through the kitchen to the hallway that went down to the bedrooms, and we would see this white figure walk past that doorway, and that's all it would ever do. And when me and my sister were asleep at night or going to sleep at night, occasionally we would see it walk past, and it never did anything but that. And it was just this white figure, like the shape of a man, but it had no features. So one night, I'm laying in bed, and I used to be just terrified of the dark, just terrified of the dark, and I'm laying in bed, and I would wake up at night, and I would call my dad for a glass of water, and I didn't really care if I got a glass of water or not. I was just scared. So I call my dad, and I'm like sitting up in the bed, and I'm like, " Daddy, Daddy," and the white thing walks past the door and stops, and it had never done that before, and it turns around and it looks at me, and I'm not at all scared. Okay, I should have been. If I saw this thing today, I would be terrified.
+Okay, okay. I swear to you, this whole story's true. Okay. When I was a little kid, I was probably six or seven, so this would have been '76, '77. We lived in you know my family's house, and we had just moved there a couple of years before that. I had friends and family that came over, and when we were kids, we would stay up late and we would watch things on TV. And several people saw this. My two of my cousins saw it. Several of my friends. Several of my sister's friends. My sister. When you were sitting on the couch in the den, you could see through the kitchen to the hallway that went down to the bedrooms, and we would see this white figure walk past that doorway, and that's all it would ever do. And when me and my sister were asleep at night or going to sleep at night, occasionally we would see it walk past, and it never did anything but that. And it was just this white figure, like the shape of a man, but it had no features. So one night, I'm laying in bed, and I used to be just terrified of the dark, just terrified of the dark, and I'm laying in bed, and I would wake up at night, and I would call my dad for a glass of water, and I didn't really care if I got a glass of water or not. I was just scared. So I call my dad, and I'm like sitting up in the bed, and I'm like, "Daddy, Daddy," and the white thing walks past the door and stops, and it had never done that before, and it turns around and it looks at me, and I'm not at all scared. Okay, I should have been. If I saw this thing today, I would be terrified.
 
 [02:08:51] Art Bell:  
 Okay, we're almost out of time here.
 
 [02:08:53] Caller 24:  
-Okay, okay, okay. I'm sorry. I'm sorry. It said, " What do you want?" And I said, " Oh, I want my daddy." And he said, " Why?" And I said, "Because I want a glass of water." And he said, and then he started talking to me, and I don't remember what he said. And then the next thing I know, I'm screaming, and my dad comes down the hall with a shotgun, and then my mom is in the room with me, crying her eyes out, hugging me. And the best way I can describe it is it glowed. It was white and it had a glow to it, and it almost looked like the texture of like when you look at the moon. And my parents would never talk about it. And ten years on, ten years ago, before my dad died, I asked him about that night, and he told me the rest of the story. And I don't know if we got time for that or not, but
+Okay, okay, okay. I'm sorry. I'm sorry. It said, "What do you want?" And I said, "Oh, I want my daddy." And he said, "Why?" And I said, "Because I want a glass of water." And he said, and then he started talking to me, and I don't remember what he said. And then the next thing I know, I'm screaming, and my dad comes down the hall with a shotgun, and then my mom is in the room with me, crying her eyes out, hugging me. And the best way I can describe it is it glowed. It was white and it had a glow to it, and it almost looked like the texture of like when you look at the moon. And my parents would never talk about it. And ten years on, ten years ago, before my dad died, I asked him about that night, and he told me the rest of the story. And I don't know if we got time for that or not, but
 
 [02:09:42] Art Bell:  
 Actually, we don't. It's got to be real fast. What? What was it?
@@ -2437,7 +2437,7 @@ Hello, Art. You need to have John Cusack as a guest.
 John Cusack, look into it. All right. Thank you. You're on the air. Hello.
 
 [02:16:19] Caller 54:  
-Watch the free online video titled " We Need to Talk About Sandy Hook."
+Watch the free online video titled "We Need to Talk About Sandy Hook."
 
 [02:16:25] Art Bell:  
 Okay. Thank you. You're on the air. Hello.

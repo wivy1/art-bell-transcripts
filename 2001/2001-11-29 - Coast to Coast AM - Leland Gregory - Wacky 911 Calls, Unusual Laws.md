@@ -35,7 +35,7 @@ One-hit wonder. Hold On to What You Got. That was great record, boy.
 Oh man, what absolutely great! I love your bumper music. Absolutely the best.
 
 [00:13:06] Art Bell:  
-So do I. I only wish I knew the titles. Really. All right, sir. Thank you. Right. Okay. Well, hey, Hold On, just Hold On, not Hold On to What You Got. That was perhaps where I was making my mistake looking for a reference. I understand songs. You know, I hear from people all the time with reference to my own bumper music, and I just play what I like. You know, I sort of when I hear a song I like, I add it to my bumper music and it drives people out there crazy. And a lot of times they say, " Why is that? Who does it? I've got to know." And most times I don't know myself, so I really can't answer. I had to know that. West of the Rockies, you're on the air.
+So do I. I only wish I knew the titles. Really. All right, sir. Thank you. Right. Okay. Well, hey, Hold On, just Hold On, not Hold On to What You Got. That was perhaps where I was making my mistake looking for a reference. I understand songs. You know, I hear from people all the time with reference to my own bumper music, and I just play what I like. You know, I sort of when I hear a song I like, I add it to my bumper music and it drives people out there crazy. And a lot of times they say, "Why is that? Who does it? I've got to know." And most times I don't know myself, so I really can't answer. I had to know that. West of the Rockies, you're on the air.
 
 [00:13:47] Caller 2:  
 Hi. Art Bell, how are you?
@@ -167,7 +167,7 @@ Many have said that.
 And he said the primary weapon of the opposition to God was deception. Would it not follow that there would be opposition forces giving messages to mankind that were in direct contradiction to the messages given by the Spirit of God Himself?
 
 [00:18:27] Art Bell:  
-Sure. And only you can exercise your discernment and decide which is which, and that's what I allow you to do on this program. You see, I allow you to exercise your own discernment. I present information that's pretty much out on the edge. I know that it's what I enjoy doing. It's what I do, and then it's up to you to discern. You know, and you can sit there and say, " Ooh, what a bunch of BS," or you can embrace it as a truth that you believe. First time caller line, you are on the air.
+Sure. And only you can exercise your discernment and decide which is which, and that's what I allow you to do on this program. You see, I allow you to exercise your own discernment. I present information that's pretty much out on the edge. I know that it's what I enjoy doing. It's what I do, and then it's up to you to discern. You know, and you can sit there and say, "Ooh, what a bunch of BS," or you can embrace it as a truth that you believe. First time caller line, you are on the air.
 
 [00:18:59] Caller 4:  
 Hello, Mr. Bell.
@@ -428,7 +428,7 @@ You're right,
 And that would probably be the case with the human beings.
 
 [00:26:35] Art Bell:  
-Oh, I asked that the other night. I said, " Who's going to take care of the monsters?"
+Oh, I asked that the other night. I said, "Who's going to take care of the monsters?"
 
 [00:26:39] Caller 6:  
 Well, I think that they had to kill the other the sheep.
@@ -653,7 +653,7 @@ About 22 years ago, my wife and I bought an older house, and I created a small b
 Right.
 
 [00:35:44] Caller 10:  
-And it had a window that was visible when the door was open. You can see right into the room and right to the window. And it was a small room, so just opposite the door was where the bed was and a little dresser and an old toy chest. One night, about 2:30 in the morning, my daughter called to me, and she said, " Daddy, Daddy, Daddy," and I said, " Come here." And she said, " I can't. There's someone in the doorway." So I just leaned out of the bed onto the with my arm on the floor and looked out, and I could see her window, and there was nobody in the doorway. And I said, " Come in to me. Come to the bedroom." And she said, " I can't." She said, " There's a very, very tall man in the doorway, and he's shaking his finger at me. No." So I said, " Well, you tell him what we've always discussed that you have to come to me." So I watched her step out in front of the light of the window, and when she went to the doorway, she squeezed past, and she said, " Excuse me." She came running in and jumped in the bed with my wife and I said, " What was that all about?" And she said, " There was a man bigger than you, with yellow eyes, who was standing there staring at me."
+And it had a window that was visible when the door was open. You can see right into the room and right to the window. And it was a small room, so just opposite the door was where the bed was and a little dresser and an old toy chest. One night, about 2:30 in the morning, my daughter called to me, and she said, "Daddy, Daddy, Daddy," and I said, "Come here." And she said, "I can't. There's someone in the doorway." So I just leaned out of the bed onto the with my arm on the floor and looked out, and I could see her window, and there was nobody in the doorway. And I said, "Come in to me. Come to the bedroom." And she said, "I can't." She said, "There's a very, very tall man in the doorway, and he's shaking his finger at me. No." So I said, "Well, you tell him what we've always discussed that you have to come to me." So I watched her step out in front of the light of the window, and when she went to the doorway, she squeezed past, and she said, "Excuse me." She came running in and jumped in the bed with my wife and I said, "What was that all about?" And she said, "There was a man bigger than you, with yellow eyes, who was standing there staring at me."
 
 [00:36:52] Art Bell:  
 Oh, brother, yellow eyes, huh?
@@ -871,7 +871,7 @@ I'm sure they used it in his trial.
 I'm sure they did.
 
 [00:46:43] Leland Gregory:  
-And speaking of trials, there was one guy who showed up for his court appearance in a very nice suit, and he's standing there in front of the judge, and you know he was arrested on a account of home burglary. So when they brought the man up whose home he burglarized, the guy said, " That's my suit." And everyone thought it looked a little odd because the suit was two sizes too big. The man was wearing two.
+And speaking of trials, there was one guy who showed up for his court appearance in a very nice suit, and he's standing there in front of the judge, and you know he was arrested on a account of home burglary. So when they brought the man up whose home he burglarized, the guy said, "That's my suit." And everyone thought it looked a little odd because the suit was two sizes too big. The man was wearing two.
 
 [00:47:11] Art Bell:  
 He shows up to court in the stolen
@@ -1003,7 +1003,7 @@ I was in the makeup chair. I just had my makeup put on and my hair done. I was a
 Wow.
 
 [00:52:01] Leland Gregory:  
-And someone ran into the makeup room and said, " Turn the channel." And they turned the channel, and we thought, " What a terrible, what a bad accident."
+And someone ran into the makeup room and said, "Turn the channel." And they turned the channel, and we thought, "What a terrible, what a bad accident."
 
 [00:52:12] Art Bell:  
 Yeah, sure.
@@ -1087,7 +1087,7 @@ Communication.
 Sure.
 
 [00:55:04] Leland Gregory:  
-I turn around and there's a taxi cab right in front of me, and so I jumped in the car, and I told the guy the address. I was going up to 65th, and I told him the address. And about two minutes later, after driving, he said, " I'm sorry. What was the address again?"
+I turn around and there's a taxi cab right in front of me, and so I jumped in the car, and I told the guy the address. I was going up to 65th, and I told him the address. And about two minutes later, after driving, he said, "I'm sorry. What was the address again?"
 
 [00:55:24] Art Bell:  
 Yeah.
@@ -1129,7 +1129,7 @@ Go right now, because I thought this is the end of the end.
 Yeah.
 
 [00:56:06] Leland Gregory:  
-You know, because I was since I was right there in the center of it all, and she was so far away, she didn't have that feeling. But we lived fairly close to the airport, and I thought, you know, my mind was just saying, " Go somewhere safe."
+You know, because I was since I was right there in the center of it all, and she was so far away, she didn't have that feeling. But we lived fairly close to the airport, and I thought, you know, my mind was just saying, "Go somewhere safe."
 
 [00:56:19] Art Bell:  
 Many people made out of here. Many people made decisions like that. Believe me.
@@ -1183,7 +1183,7 @@ Yeah, and America, you know, just think about it. We our whole society is based 
 It finally came back. That's right. Yeah. All right. Hold on. We'll be right back.
 
 [01:00:14] Art Bell:  
-Well, I knew that because just the numbers were similar-the date 911 and the title of his book and the title of his CD with 911. I knew it was going to be a big problem. I had no idea he was sitting in the studio ready to go on network television about all of this when it actually occurred down the street. My God! Then I suppose as the days went on, Leland, you probably were you know practicing saying stuff like, " Hey, would you like fries with that burger?"
+Well, I knew that because just the numbers were similar-the date 911 and the title of his book and the title of his CD with 911. I knew it was going to be a big problem. I had no idea he was sitting in the studio ready to go on network television about all of this when it actually occurred down the street. My God! Then I suppose as the days went on, Leland, you probably were you know practicing saying stuff like, "Hey, would you like fries with that burger?"
 
 [01:00:42] Leland Gregory:  
 Oh yeah.
@@ -1258,13 +1258,13 @@ Right.
 That's really true.
 
 [01:04:13] Leland Gregory:  
-I've had a lot of calls where the first thing they said is, " Do you have time to talk?"
+I've had a lot of calls where the first thing they said is, "Do you have time to talk?"
 
 [01:04:18] Art Bell:  
 Yeah. You know, and you're trying to perform a community service, and so you don't really want to just blow people off. You have to do so politely, but you know, you kind of, you know, there are people in your community, and so you kind of try to help them a little bit, right? And you do what you can.
 
 [01:04:34] Leland Gregory:  
-I've got a lot of calls where the caller will call in, and the first thing the dispatcher says is, " Hi, Evelyn."
+I've got a lot of calls where the caller will call in, and the first thing the dispatcher says is, "Hi, Evelyn."
 
 [01:04:39] Art Bell:  
 Yeah, that's right.
@@ -1300,13 +1300,13 @@ She just wanted to make sure it was not against the law. She wouldn't want her s
 Yeah, then there's problems. Oh, brother!
 
 [01:06:26] Leland Gregory:  
-But yeah, I've had calls like that from other people saying, " Is it okay for a man to dress like a woman at work?" You know, they'll call 911. They'll say something's wrong with my penis. Do you know suggestions?
+But yeah, I've had calls like that from other people saying, "Is it okay for a man to dress like a woman at work?" You know, they'll call 911. They'll say something's wrong with my penis. Do you know suggestions?
 
 [01:06:38] Art Bell:  
 No.
 
 [01:06:39] Leland Gregory:  
-Oh yeah, really bizarre stuff. I had one of my favorite calls from the new book, which is What's the Number for 911 Again? Is a guy calls, and the operator says 911. What's your emergency? He said, " You got to help me. I've been shot." And she said, " I'm sorry. You said you were shot." He said, " Yeah, I've been shot. I've been shot." She said, " Now calm down. Tell me how many times were you shot?" He said, " Oh, this is the first time."
+Oh yeah, really bizarre stuff. I had one of my favorite calls from the new book, which is What's the Number for 911 Again? Is a guy calls, and the operator says 911. What's your emergency? He said, "You got to help me. I've been shot." And she said, "I'm sorry. You said you were shot." He said, "Yeah, I've been shot. I've been shot." She said, "Now calm down. Tell me how many times were you shot?" He said, "Oh, this is the first time."
 
 [01:07:06] Art Bell:  
 All right, this is going to be. I'm going back here for a second.
@@ -1372,7 +1372,7 @@ But so we, the new CD, Wacky 911 Again, is uncensored. It has numerous uncensore
 All right.
 
 [01:10:43] Leland Gregory:  
-So when you order, please order with caution. We don't want anyone saying, " Here, Grandma."
+So when you order, please order with caution. We don't want anyone saying, "Here, Grandma."
 
 [01:10:50] Art Bell:  
 All right. Well, let's get it out. How do they order this uncensored? A lot of people are going to want the uncensored one. How do they get that?
@@ -1456,7 +1456,7 @@ And although the term beater brush sounds nice, it isn't. And so he had to call 
 Oh yeah, right. Sure. Actually, you know, at a critical time like that for the person making the call, it would be a close call between bleeding to death and making the call.
 
 [01:14:56] Leland Gregory:  
-There was a call like that, which there was a man, a person was walking by the house and they heard someone screaming from inside and moaning, and they yelled in, " Do you need, you know, are you okay? Yeah, I'm fine. I'm fine. Ow, ow. Now, are you okay? Yeah, I'm fine. Ow." And they said, " Look, I'm going to call the emer, you know, call the ambulance." No, don't, don't, don't. And they called anyway. And what happened was they found the man. He somehow had his unit stuck in the drain of the sink.
+There was a call like that, which there was a man, a person was walking by the house and they heard someone screaming from inside and moaning, and they yelled in, "Do you need, you know, are you okay? Yeah, I'm fine. I'm fine. Ow, ow. Now, are you okay? Yeah, I'm fine. Ow." And they said, "Look, I'm going to call the emer, you know, call the ambulance." No, don't, don't, don't. And they called anyway. And what happened was they found the man. He somehow had his unit stuck in the drain of the sink.
 
 [01:15:28] Art Bell:  
 What?
@@ -1606,7 +1606,7 @@ Telling you.
 Oh my God!
 
 [01:25:58] Leland Gregory:  
-You may think would be to put the cat to sleep, but she said, " I love that." But the funniest thing is that last line. Why don't you go fly a kite with a hole in it? What a cruel, cruel thing to say to another human being.
+You may think would be to put the cat to sleep, but she said, "I love that." But the funniest thing is that last line. Why don't you go fly a kite with a hole in it? What a cruel, cruel thing to say to another human being.
 
 [01:26:10] Art Bell:  
 That lady just really lost it. No. I again, no wonder that cat's probably hiding in a closet somewhere, and I don't blame it.
@@ -1888,7 +1888,7 @@ And the deer kicked out the back window of his car.
 I see. Actually, you know, I some people think these are put-ons, right? And I've heard that from a number, but I've also read a number of legitimate Associated Press and UPI stories about this. This really did and has happened. People think these animals are dead, and they say load them in the car for some good venison. And about halfway home, they're not dead, and they're also not happy. So it really does happen.
 
 [01:45:28] Leland Gregory:  
-Yeah, here I remember I heard a story. Are actually a friend of my friend of mine, a guy I know. They were at the beach, and they saw a scorpion laying on a rock. And the scorpion, of course, wasn't moving, and they thought, " Oh, cool, scorpion's dead. Let's take it home." And of course the scorpion was simply sunning himself. So they pick him up and they put him in a bag and they put him in the van and they're driving around, and of course the scorpion wakes up because it's not getting any more sun.
+Yeah, here I remember I heard a story. Are actually a friend of my friend of mine, a guy I know. They were at the beach, and they saw a scorpion laying on a rock. And the scorpion, of course, wasn't moving, and they thought, "Oh, cool, scorpion's dead. Let's take it home." And of course the scorpion was simply sunning himself. So they pick him up and they put him in a bag and they put him in the van and they're driving around, and of course the scorpion wakes up because it's not getting any more sun.
 
 [01:46:00] Art Bell:  
 Right, right.
@@ -1972,7 +1972,7 @@ Yeah. And then the other lady calls. A different neighbor calls, and complains a
 That somebody's cooking.
 
 [01:50:16] Leland Gregory:  
-Some of their neighbor is cooking. She said something smells weird. She said, " What do you think it smells like?" A person
+Some of their neighbor is cooking. She said something smells weird. She said, "What do you think it smells like?" A person
 
 [01:50:24] Art Bell:  
 Being cooked.
@@ -2044,19 +2044,19 @@ Communications can help you. This is an emergency. Okay. So could you tell me wh
 It sounded like he went ahead and tried to try to point out,
 
 [01:53:07] Leland Gregory:  
-Yeah, and he probably did. There's a lot of calls, like you said, if they have time, and you know they'll say they'll look around and see what time it is. We had so many people call for things like that during the big earthquakes in California. Had a huge series of people calling, saying, " When's the next earthquake?"
+Yeah, and he probably did. There's a lot of calls, like you said, if they have time, and you know they'll say they'll look around and see what time it is. We had so many people call for things like that during the big earthquakes in California. Had a huge series of people calling, saying, "When's the next earthquake?"
 
 [01:53:28] Art Bell:  
 When is the next?
 
 [01:53:29] Leland Gregory:  
-When is the next earthquake? We had one guy that called every five minutes, saying, " When's the next earthquake going to happen?" She said, " Sir, we don't have that kind of information." He'd call back. You guys have got to know. You're the 911 center, right? Yeah. Well, you got to know when's the next earthquake. She said, " Sir, we really don't know. We really can't tell when the next earthquake's going to be." He kept calling back. Finally, the operator said, " He said, ' When's the next earthquake?'" She said, " It's going to be in five minutes. Hold on."
+When is the next earthquake? We had one guy that called every five minutes, saying, "When's the next earthquake going to happen?" She said, "Sir, we don't have that kind of information." He'd call back. You guys have got to know. You're the 911 center, right? Yeah. Well, you got to know when's the next earthquake. She said, "Sir, we really don't know. We really can't tell when the next earthquake's going to be." He kept calling back. Finally, the operator said, "He said, ' When's the next earthquake?'" She said, "It's going to be in five minutes. Hold on."
 
 [01:53:57] Art Bell:  
 You a village.
 
 [01:54:04] Leland Gregory:  
-Yeah, it does. There was one call that I really liked. It's in the book that unfortunately I couldn't get on the audio. There's a lot of them that are in the book. What's the Number for 911 Again? And of course the first one that I never could get the audio for. But there was a call where an elderly lady called 911, and the operator said 911. What's your emergency? She said, you know, honey, I hate to bother you, but I'm an invalid, and my home health care nurse hasn't shown up today, and I can't move. Do you think you could send a man over and help turn me in the bed so I don't get bed sores? And the operator said, well, certainly, ma'am. You know, we understand. We'll send someone out to take care of you. Could you tell me how long you've been bedridden? And the woman got very angry and said, " Excuse me." She said, " I just need to know how long you've been bedridden, ma'am." And the lady said, " Well, if you must know, not in 20 years since my husband was alive." So you think it's going to be a heartwarming story, but not when I'm involved.
+Yeah, it does. There was one call that I really liked. It's in the book that unfortunately I couldn't get on the audio. There's a lot of them that are in the book. What's the Number for 911 Again? And of course the first one that I never could get the audio for. But there was a call where an elderly lady called 911, and the operator said 911. What's your emergency? She said, you know, honey, I hate to bother you, but I'm an invalid, and my home health care nurse hasn't shown up today, and I can't move. Do you think you could send a man over and help turn me in the bed so I don't get bed sores? And the operator said, well, certainly, ma'am. You know, we understand. We'll send someone out to take care of you. Could you tell me how long you've been bedridden? And the woman got very angry and said, "Excuse me." She said, "I just need to know how long you've been bedridden, ma'am." And the lady said, "Well, if you must know, not in 20 years since my husband was alive." So you think it's going to be a heartwarming story, but not when I'm involved.
 
 [01:55:07] Art Bell:  
 Oh my goodness! You must-I think we said it earlier-but you must have an awful lot of Deep Throat-type people who feed you this stuff, right?

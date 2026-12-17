@@ -82,13 +82,13 @@ Well, I can tell you this: I remember having my wisdom teeth taken out, and they
 I had that too.
 
 [00:08:43] Art Bell:  
-Did you? And when I was lying there, and they put the needle in my arm, and all of a sudden it was like I was on a different planet. I said, " Wow, what was that?" He said, " Oh, I'm just clearing the needle." He said, " Are you ready?" I said, " Sure." He pushed the needle in, and I went. That was it. I was gone. I woke up later with all kinds of cotton in my mouth and my wisdom teeth gone. But for one second, when he just cleared that little needle, it was like somebody whacked me with a brick. I mean, I was in some other dimension somewhere. And he laughed. The doctor laughed. Said, " You like that, huh?" Well, wait till you see what this does?
+Did you? And when I was lying there, and they put the needle in my arm, and all of a sudden it was like I was on a different planet. I said, "Wow, what was that?" He said, "Oh, I'm just clearing the needle." He said, "Are you ready?" I said, "Sure." He pushed the needle in, and I went. That was it. I was gone. I woke up later with all kinds of cotton in my mouth and my wisdom teeth gone. But for one second, when he just cleared that little needle, it was like somebody whacked me with a brick. I mean, I was in some other dimension somewhere. And he laughed. The doctor laughed. Said, "You like that, huh?" Well, wait till you see what this does?
 
 [00:09:30] Tricia McGill:  
-Well, guess what happened to me, Art. I had my wisdom teeth pulled when I was a teenager, and I remember coming out of it, and I heard somebody whimpering. And I thought to myself, " How disgusting!" I mean, this is probably a grown person, and they can't even handle getting their teeth pulled. That's pretty pathetic. And then, as I came to, it was me that was in the fetal position crying. Bizarre! I'll never forget that. Here I was, really disgusted with whoever it was that was whimpering.
+Well, guess what happened to me, Art. I had my wisdom teeth pulled when I was a teenager, and I remember coming out of it, and I heard somebody whimpering. And I thought to myself, "How disgusting!" I mean, this is probably a grown person, and they can't even handle getting their teeth pulled. That's pretty pathetic. And then, as I came to, it was me that was in the fetal position crying. Bizarre! I'll never forget that. Here I was, really disgusted with whoever it was that was whimpering.
 
 [00:10:01] Art Bell:  
-Well, these drugs, even that drug, and I asked the nurse. I said, " Is it really true about sodium pentothal? I mean, is it really the truth drug?" And she said, " Well, actually, yes. I could have asked you anything." Is that true?
+Well, these drugs, even that drug, and I asked the nurse. I said, "Is it really true about sodium pentothal? I mean, is it really the truth drug?" And she said, "Well, actually, yes. I could have asked you anything." Is that true?
 
 [00:10:18] Jeffrey Long:  
 Medically speaking, yes. It's actually been used. Its nickname, as you know, full well, Art, is Truth Serum.
@@ -760,7 +760,7 @@ Yes, I was still seeing, and I was still aware, completely aware of myself. Do y
 Yes. I mean. Yes. You said obviously without feet. Now you're not walking. Were you able to intentionally produce motion? Could you move yourself in a direction?
 
 [00:47:53] Sarah:  
-Yes. Well, it happened that at I was as I was gazing in this tunnel, going, " Okay." Now I'm here, and now I'm a blue star. Two little other blue stars appeared on either side of me, and they pushed me into the tunnel. So then I started moving, kind of floating into the tunnel, and that all seemed very normal at the time. I know it sounds fantastic, but
+Yes. Well, it happened that at I was as I was gazing in this tunnel, going, "Okay." Now I'm here, and now I'm a blue star. Two little other blue stars appeared on either side of me, and they pushed me into the tunnel. So then I started moving, kind of floating into the tunnel, and that all seemed very normal at the time. I know it sounds fantastic, but
 
 [00:48:23] Art Bell:  
 To say now I know, but to you at that time that it was just what was happening and normal.
@@ -1108,7 +1108,7 @@ Okay, anyway, it was luminescent. Everything was lit from within, and sparkling,
 Oh.
 
 [01:05:44] Sarah:  
-And a voice, kind of almost as if I touched a doorbell, a voice said, " You do not have the information to enter this world." And I was terribly disappointed, but I thought, okay, well, what can I do? You know, I can't go any further. In fact, I remember I kind of tried to push through this transparent covering over this world.
+And a voice, kind of almost as if I touched a doorbell, a voice said, "You do not have the information to enter this world." And I was terribly disappointed, but I thought, okay, well, what can I do? You know, I can't go any further. In fact, I remember I kind of tried to push through this transparent covering over this world.
 
 [01:06:07] Art Bell:  
 Right.
@@ -1162,7 +1162,7 @@ Yes, it was. It was definitely a learning state and a healing state at the same 
 Okay.
 
 [01:08:55] Sarah:  
-No matter what was happening, even in the state of utter joy and bliss, I was in utter joy and bliss, and yet the joy and bliss was also outside me, and happening around me. And at one point, to be perfectly honest with you, it got kind of dull. And so I decided that I was going to leave this place of joy and bliss. And so I said to the light, " I said, I'm leaving." And the light said, " Great." And I thought, " Okay."
+No matter what was happening, even in the state of utter joy and bliss, I was in utter joy and bliss, and yet the joy and bliss was also outside me, and happening around me. And at one point, to be perfectly honest with you, it got kind of dull. And so I decided that I was going to leave this place of joy and bliss. And so I said to the light, "I said, I'm leaving." And the light said, "Great." And I thought, "Okay."
 
 [01:09:25] Art Bell:  
 You know, so far I'm right with you because the feeling of eternal joy and bliss would, after a while, I suppose, sort of.
@@ -1189,7 +1189,7 @@ So the light-
 Very wonderful.
 
 [01:09:58] Art Bell:  
-The light said, " Great."
+The light said, "Great."
 
 [01:09:59] Sarah:  
 Yeah. So, and I had an idea that it doesn't matter on a personal level, you know. If I, it didn't matter if I was there or if I wasn't there. This light was always going to be in eternal joy and bliss.
@@ -1198,7 +1198,7 @@ Yeah. So, and I had an idea that it doesn't matter on a personal level, you know
 You were welcome to come. Welcome to go.
 
 [01:10:13] Sarah:  
-Exactly. And so that was just wonderful. So, and then, you know, and I remember thinking, " Well, okay, well, all right, well, I'm leaving now." And I kind of went rather quickly back down the tunnel, and I paused. Is kind of now we're kind of near the end of this here.
+Exactly. And so that was just wonderful. So, and then, you know, and I remember thinking, "Well, okay, well, all right, well, I'm leaving now." And I kind of went rather quickly back down the tunnel, and I paused. Is kind of now we're kind of near the end of this here.
 
 [01:10:32] Art Bell:  
 Okay.
@@ -1210,7 +1210,7 @@ This is my last little experience. But there was a doorway near the end of the t
 Right.
 
 [01:11:14] Sarah:  
-And I kind of hovered on this doorway, and another little being came up and started talking to me about what my options were at this point. And through the opening of the doorway, I could hear voices that were saying, " Come back, Sarah. You know, what about Zane, which is my son's name?" And I got very annoyed with them because I thought, " Why are they bothering me about my son? Of course, I'm aware that I'm going to be returning to my son and my body." But I could hear them kind of clamoring through the doorway. And so I spoke with this little other being at this doorway, and we were talking. And suddenly, it was kind of like the doorbell with the other world, where a voice said, " If you pass through this door, you can't come back." And I thought, okay, well, I really don't want to go out there right now. And so I plopped myself back through the door where I came, and suddenly I was back in my body, and I was in a really brightly lit hospital bed, and there were all these tubes sticking into me, and I had a respirator in my face, and my body was humming with power. It was just full of electricity, but I couldn't move it at all because at that point I was pretty much completely paralyzed. And yet also, you know, I was full of joy. I had no fear of death. I had all this wonderful truth about myself, and I couldn't move, and I couldn't communicate it to anyone, at all.
+And I kind of hovered on this doorway, and another little being came up and started talking to me about what my options were at this point. And through the opening of the doorway, I could hear voices that were saying, "Come back, Sarah. You know, what about Zane, which is my son's name?" And I got very annoyed with them because I thought, "Why are they bothering me about my son? Of course, I'm aware that I'm going to be returning to my son and my body." But I could hear them kind of clamoring through the doorway. And so I spoke with this little other being at this doorway, and we were talking. And suddenly, it was kind of like the doorbell with the other world, where a voice said, "If you pass through this door, you can't come back." And I thought, okay, well, I really don't want to go out there right now. And so I plopped myself back through the door where I came, and suddenly I was back in my body, and I was in a really brightly lit hospital bed, and there were all these tubes sticking into me, and I had a respirator in my face, and my body was humming with power. It was just full of electricity, but I couldn't move it at all because at that point I was pretty much completely paralyzed. And yet also, you know, I was full of joy. I had no fear of death. I had all this wonderful truth about myself, and I couldn't move, and I couldn't communicate it to anyone, at all.
 
 [01:12:49] Art Bell:  
 You could you couldn't even write then?
@@ -1447,7 +1447,7 @@ Okay. Okay. Let me start at the very beginning here, and this is going to take a
 We are.
 
 [01:27:20] Jeffrey Long:  
-All right. It was probably oh, ten years ago. I was married with my first wife, and at that time I knew that she'd had some psychic abilities. I knew that she had some information in dreams, and as a person who'd been raised in a scientific family, I really kind of poo-pooed the idea. I said, " There's no way. You know, how can you have these kind of psychic abilities or information in dreams that can't really be measured in any scientific way?" And I kind of believed her, but yet I didn't in another way. In any way, it kind of continued that way until my ex-wife was pregnant with her first child. At that time, things changed. The very first time that I noticed something was very much different from how it had been was when I woke up one night from a dream, and at the time of this dream, I dreamed about Buffalo nickels. You may not know about Buffalo nickels, or a lot of people don't, but they were minted between 1913 and 1938, and it's been decades, Art, since they've been in circulation. But when I woke with this dream of this sense about Buffalo nickels, there was a very unusual sensation I had upon awakening that I had never had before, and I woke up and I said, " Geez, what is this funny sensation? And what does this mean about Buffalo Nickels?" I was confused. I had no idea. I'd never encountered this. I wrestled with it for a while and just couldn't figure it out. But Art, two days later, I was standing in line at a cafeteria, ready to buy some lunch, and I looked down into the coin box at the line I was paying for my food for, and lo and behold, there were eight Buffalo Nickels. And the cashier said, " You know, funniest thing, the person a few ahead of you paid for their food with these Buffalo Nickels." I had. I don't know if you've ever encountered anything like that in your life, but I was just in awe. Instantly, upon seeing those Buffalo Nickels, I recalled that dream that I'd had several days before, and I said something. Something is absolutely incredible going on here.
+All right. It was probably oh, ten years ago. I was married with my first wife, and at that time I knew that she'd had some psychic abilities. I knew that she had some information in dreams, and as a person who'd been raised in a scientific family, I really kind of poo-pooed the idea. I said, "There's no way. You know, how can you have these kind of psychic abilities or information in dreams that can't really be measured in any scientific way?" And I kind of believed her, but yet I didn't in another way. In any way, it kind of continued that way until my ex-wife was pregnant with her first child. At that time, things changed. The very first time that I noticed something was very much different from how it had been was when I woke up one night from a dream, and at the time of this dream, I dreamed about Buffalo nickels. You may not know about Buffalo nickels, or a lot of people don't, but they were minted between 1913 and 1938, and it's been decades, Art, since they've been in circulation. But when I woke with this dream of this sense about Buffalo nickels, there was a very unusual sensation I had upon awakening that I had never had before, and I woke up and I said, "Geez, what is this funny sensation? And what does this mean about Buffalo Nickels?" I was confused. I had no idea. I'd never encountered this. I wrestled with it for a while and just couldn't figure it out. But Art, two days later, I was standing in line at a cafeteria, ready to buy some lunch, and I looked down into the coin box at the line I was paying for my food for, and lo and behold, there were eight Buffalo Nickels. And the cashier said, "You know, funniest thing, the person a few ahead of you paid for their food with these Buffalo Nickels." I had. I don't know if you've ever encountered anything like that in your life, but I was just in awe. Instantly, upon seeing those Buffalo Nickels, I recalled that dream that I'd had several days before, and I said something. Something is absolutely incredible going on here.
 
 [01:29:21] Art Bell:  
 Indeed.
@@ -1465,7 +1465,7 @@ Oh, you better believe it.
 Unbelievable synchronicity.
 
 [01:29:43] Jeffrey Long:  
-And you know what? That was just a very, very beginning shot. Things were to get even more interesting beyond that. Following that, while my ex-wife was pregnant with the first child that we were to have, I had a number of these kind of dreams, which were associated with this sensation upon awakening, which I can't really describe, except it's kind of a sensation that this is real, this is valid, kind of a tingling feeling, and it was always associated with dreams that would come true. Another one of the real dramatic kind of hits, if you will, is I woke up and I said, " Hey, I sensed this number," and I had this vision of a number, and it was circled in ink and had kind of a little curly Q around it. And when I woke up, I said, " Aha! There's absolutely no way this can be true. What's this about this number with a circle around it and a little curly Q? I've got it now. There's no way that could be make you know make any sense in the real world." Well, that very day, I was going up. I was in my residency training at that time, and I went up into the locker room the very next day to do a surgical procedure. And while I was up in the locker room, I said, " Geez, I remember that number that had a circle around it. What if that's a locker number?" So, said, went to the very corner of the locker room and where I'd never been before. This is not something that ever had any prior chance to observe. But off in a corner of the locker room that I'd never been before, I sought out that locker number that I saw in my dream that had the circle with a curly Q around it.
+And you know what? That was just a very, very beginning shot. Things were to get even more interesting beyond that. Following that, while my ex-wife was pregnant with the first child that we were to have, I had a number of these kind of dreams, which were associated with this sensation upon awakening, which I can't really describe, except it's kind of a sensation that this is real, this is valid, kind of a tingling feeling, and it was always associated with dreams that would come true. Another one of the real dramatic kind of hits, if you will, is I woke up and I said, "Hey, I sensed this number," and I had this vision of a number, and it was circled in ink and had kind of a little curly Q around it. And when I woke up, I said, "Aha! There's absolutely no way this can be true. What's this about this number with a circle around it and a little curly Q? I've got it now. There's no way that could be make you know make any sense in the real world." Well, that very day, I was going up. I was in my residency training at that time, and I went up into the locker room the very next day to do a surgical procedure. And while I was up in the locker room, I said, "Geez, I remember that number that had a circle around it. What if that's a locker number?" So, said, went to the very corner of the locker room and where I'd never been before. This is not something that ever had any prior chance to observe. But off in a corner of the locker room that I'd never been before, I sought out that locker number that I saw in my dream that had the circle with a curly Q around it.
 
 [01:31:11] Art Bell:  
 Right.
@@ -1477,13 +1477,13 @@ And to my absolute awe, I saw that number on that locker with a circle around it
 So this was intensifying.
 
 [01:31:41] Jeffrey Long:  
-Oh, it was intensifying. It was incredible. And there actually I have notes on these dreams and this happened again and again and again. The same kind of sensation upon awakening, and invariably what I had visualized or perceived would come about happened. Okay, the only thing that I was a little confused about at the time is that twice upon awakening I had this very strong sensation that this was going to be true, that this was going to be real, but it was associated with the dream of a baby boy. And don't forget, my ex was pregnant with our first child, and so I said, " Gee, this has happened twice. Clearly, this means that we're going to have a baby boy." So at the end of all this, my ex delivered, and we were expecting a baby boy. And guess what, Art? It was a baby girl.
+Oh, it was intensifying. It was incredible. And there actually I have notes on these dreams and this happened again and again and again. The same kind of sensation upon awakening, and invariably what I had visualized or perceived would come about happened. Okay, the only thing that I was a little confused about at the time is that twice upon awakening I had this very strong sensation that this was going to be true, that this was going to be real, but it was associated with the dream of a baby boy. And don't forget, my ex was pregnant with our first child, and so I said, "Gee, this has happened twice. Clearly, this means that we're going to have a baby boy." So at the end of all this, my ex delivered, and we were expecting a baby boy. And guess what, Art? It was a baby girl.
 
 [01:32:31] Art Bell:  
 A baby girl.
 
 [01:32:32] Jeffrey Long:  
-Yeah. Now I was shocked at the time, and I said, " This is the very first time that I've had this very strong, distinct sensation that the dream was going to be true, and it came out something different." But then, you know, a day or two later, I thought, " Hey, this is only the first child." And Art, indeed, I have a beautiful, wonderful child, my firstborn, who is a girl, Alicia. But Art, the next two children I had were boys.
+Yeah. Now I was shocked at the time, and I said, "This is the very first time that I've had this very strong, distinct sensation that the dream was going to be true, and it came out something different." But then, you know, a day or two later, I thought, "Hey, this is only the first child." And Art, indeed, I have a beautiful, wonderful child, my firstborn, who is a girl, Alicia. But Art, the next two children I had were boys.
 
 [01:33:00] Art Bell:  
 Boys,
@@ -1708,7 +1708,7 @@ And I was in a very, I flew to a very familiar place to me in the canyon, and I 
 Kind of like the place Sarah described.
 
 [01:51:52] Caller 2:  
-Yeah, I mean, I was utterly so aware of everything, but also aware that I kind of panicked because I, you know, I felt like okay, I'm in trouble here. Something's not right. And then I felt this incredible feeling of velocity, like I was, you know, traveling through some kind of tunnel at a very high speed, which you know was very scary. But it ended with a crushing sensation. I feel like I was being squeezed into my body. I laid there for you know quite a few minutes, and eventually I like moved a finger, you know, to make sure that I was, know back where I should be, and as I was regaining consciousness, or as I was getting my bearings, I got up and you know the bed was all wet and everything. I got up and said, " What the heck happened?" And it's what she describes sounded a lot like what happened to me without the without seeing anything. I didn't see anything, but yet I could feel everything. It was just complete utter darkness. It's really hard to describe to put in words.
+Yeah, I mean, I was utterly so aware of everything, but also aware that I kind of panicked because I, you know, I felt like okay, I'm in trouble here. Something's not right. And then I felt this incredible feeling of velocity, like I was, you know, traveling through some kind of tunnel at a very high speed, which you know was very scary. But it ended with a crushing sensation. I feel like I was being squeezed into my body. I laid there for you know quite a few minutes, and eventually I like moved a finger, you know, to make sure that I was, know back where I should be, and as I was regaining consciousness, or as I was getting my bearings, I got up and you know the bed was all wet and everything. I got up and said, "What the heck happened?" And it's what she describes sounded a lot like what happened to me without the without seeing anything. I didn't see anything, but yet I could feel everything. It was just complete utter darkness. It's really hard to describe to put in words.
 
 [01:53:01] Art Bell:  
 Well, I know that I know it's hard to describe. It is hard to put in words. I believe me, I understand that.
@@ -1717,7 +1717,7 @@ Well, I know that I know it's hard to describe. It is hard to put in words. I be
 You know, Art, a real classic word used to describe these experiences and is ineffable, and the word means you simply can't put the experience in words, and that's so typical of what the barriers are of people trying to describe the rather profound experiences they've been through.
 
 [01:53:24] Caller 2:  
-I mean, I was wondering if maybe I had, see, I wasn't at home. I had been working late that night, and I actually slept, went upstairs where I was working, and slept on a cot in a sleeping bag. And you know, I mean, because I wasn't at home, I wasn't in my bed, you know, and it was just, you know, I just got up and paced around and said, " What the heck just happened to me? Did I lose consciousness? Was I suffocating in the sleeping bag, or you know, was I having sleep apnea?" You- I said, I don't know if it was a actual NDE or OBE gone terribly bad, because I really don't know that that much about it.
+I mean, I was wondering if maybe I had, see, I wasn't at home. I had been working late that night, and I actually slept, went upstairs where I was working, and slept on a cot in a sleeping bag. And you know, I mean, because I wasn't at home, I wasn't in my bed, you know, and it was just, you know, I just got up and paced around and said, "What the heck just happened to me? Did I lose consciousness? Was I suffocating in the sleeping bag, or you know, was I having sleep apnea?" You- I said, I don't know if it was a actual NDE or OBE gone terribly bad, because I really don't know that that much about it.
 
 [01:54:11] Art Bell:  
 Believe me, I understand, and I want to thank you for the call. And I'm going to pause for a specific reason here for a moment. We'll be right back. With Y2K looming ever nearer every day, many many experts are advising it to be a great time to have some gold on hand for your personal protection. Gold is an ideal hedge against a falling stock market should it do that because it moves generally in the direction opposite to the market. Gold is a great bargain right now. It's selling at less than 40% of its previous high. For over five thousand years, gold has been the financial measure of wealth. Certainly, gold will always be a safe haven. Countries, central banks, all hold gold for financial protection. Why not? You- my friends at David Hall's North American Trading, are suggesting that now is an ideal time to move some of your assets into gold, and I agree. As a service to my listeners, David Hall's North American Trading will now sell you gold bullion at their actual cost. They're doing this because they hope to sell you other products in the future. I said at cost. Call today 1-800-359-4255. Truly a great deal. Write the number down 1-800-359-4255. Well, all right. I was trying to get through to somebody that sent me a very, very interesting email, and I'm going to read it to you. I'm going to try to get through to them here at the top of the hour. I didn't manage it because I couldn't get a line, you two. But here it is. I listened to Sarah about her experience while she was in. Let me see. Let me bring back up everybody. Do we have everybody here?
@@ -1920,13 +1920,13 @@ And I looked up at the clock, and it said 4:15. And all of a sudden, I felt like
 Yeah.
 
 [02:05:21] Caller 3 (Jan):  
-And so I kept saying, " Oh God, please, don't let me die." Because I had a 13 year old boy, you know, son, back in Greensboro, and I said, " I can't die now. He needs me. I've got to take care of it." I kept begging, " Please, I can't go now. Don't take me." And I kept, still kept trying to move something, and I couldn't. And I heard this voice, and it was a very, it was very irritated. You know, it was an irritable voice, rather gruff with me. And I think he called me dummy. I think
+And so I kept saying, "Oh God, please, don't let me die." Because I had a 13 year old boy, you know, son, back in Greensboro, and I said, "I can't die now. He needs me. I've got to take care of it." I kept begging, "Please, I can't go now. Don't take me." And I kept, still kept trying to move something, and I couldn't. And I heard this voice, and it was a very, it was very irritated. You know, it was an irritable voice, rather gruff with me. And I think he called me dummy. I think
 
 [02:05:49] Art Bell:  
 Dummy?
 
 [02:05:50] Caller 3 (Jan):  
-I do remember him being a little rude. He said, " Dummy, you've got your brain. Use it." And I started thinking, and kept saying, I kept thinking and thinking to the doctor. You know, don't give up. I'm here. Just keep trying, keep trying. I'm here. And I don't know what happened. You know, blank, blank, blank. And then the same thing happened again. Time passed. The same identical thing happened again. Except it wasn't so bad, because I knew if I'd have to think like I did before, it wasn't the panic that I'd felt before. And the only thing I remember at all was I heard a voice saying, " Her nose is too small. We're going to have to go down her throat." And the next thing I remember is I came to in this room. This is a part that was not, but it's part of it. It was important. I came to in this room and I knew I was on a respirator. I could hear it, and I looked over and my husband was sitting on the bed. And I looked in his eyes and the look was, " Why didn't you die? That I wouldn't have this problem anymore." And I turned my head and faced the wall. Time I went out again and time passed again, and I looked up at this big clock in this room and it said four o'clock, which meant 24 hours. And the old doctor was standing by me, and he was smiling at me and he said, " Jan, you don't know what you put me through." And I said, " Doctor, I don't feel all that great myself." And this doctor, and I found out you know later, was a Seventh-day Adventist, and he and his wife had knelt beside my bed all night long, praying for me.
+I do remember him being a little rude. He said, "Dummy, you've got your brain. Use it." And I started thinking, and kept saying, I kept thinking and thinking to the doctor. You know, don't give up. I'm here. Just keep trying, keep trying. I'm here. And I don't know what happened. You know, blank, blank, blank. And then the same thing happened again. Time passed. The same identical thing happened again. Except it wasn't so bad, because I knew if I'd have to think like I did before, it wasn't the panic that I'd felt before. And the only thing I remember at all was I heard a voice saying, "Her nose is too small. We're going to have to go down her throat." And the next thing I remember is I came to in this room. This is a part that was not, but it's part of it. It was important. I came to in this room and I knew I was on a respirator. I could hear it, and I looked over and my husband was sitting on the bed. And I looked in his eyes and the look was, "Why didn't you die? That I wouldn't have this problem anymore." And I turned my head and faced the wall. Time I went out again and time passed again, and I looked up at this big clock in this room and it said four o'clock, which meant 24 hours. And the old doctor was standing by me, and he was smiling at me and he said, "Jan, you don't know what you put me through." And I said, "Doctor, I don't feel all that great myself." And this doctor, and I found out you know later, was a Seventh-day Adventist, and he and his wife had knelt beside my bed all night long, praying for me.
 
 [02:07:32] Art Bell:  
 All right, I appreciate that story, There you are. That sure is a negative one.
@@ -2207,7 +2207,7 @@ It's okay.
 Take your time.
 
 [02:28:56] Caller 5:  
-Anyways, this man and this woman that walked up to me and told me not to be afraid, walk through the gate because you must go beyond, you know, beyond that right there, so you can hear the words that you need to hear. And next thing I know, I was like being beckoned. It was like being pulled in, you know what I'm saying there? And you hear a voice, like you know, I heard this voice, and I said, " Sir, here I am." You know what I mean. I faced the opening, and it's like my fear left me, and I walked through it. And the minute that I walked through it, I seen these giant columns that I couldn't even see the tops of, and it had writing all over it and everything like that. And each column on each side of the walkway had like giant squares. I mean, big, humongous, giant squares. And I knew that in my heart that was where people would stand or whatever it was. And down this long hallway or this corridor, because the building didn't have no roof on it or nothing like that, I seen these steps and I seen a big chair up there, and I was still being beckoned toward it, so I started walking down these cobble these not stones but they're like they were stones but they were put in certain positions. It was almost like a winding, type thing.
+Anyways, this man and this woman that walked up to me and told me not to be afraid, walk through the gate because you must go beyond, you know, beyond that right there, so you can hear the words that you need to hear. And next thing I know, I was like being beckoned. It was like being pulled in, you know what I'm saying there? And you hear a voice, like you know, I heard this voice, and I said, "Sir, here I am." You know what I mean. I faced the opening, and it's like my fear left me, and I walked through it. And the minute that I walked through it, I seen these giant columns that I couldn't even see the tops of, and it had writing all over it and everything like that. And each column on each side of the walkway had like giant squares. I mean, big, humongous, giant squares. And I knew that in my heart that was where people would stand or whatever it was. And down this long hallway or this corridor, because the building didn't have no roof on it or nothing like that, I seen these steps and I seen a big chair up there, and I was still being beckoned toward it, so I started walking down these cobble these not stones but they're like they were stones but they were put in certain positions. It was almost like a winding, type thing.
 
 [02:30:03] Tricia McGill:  
 Okay. Uh huh.
@@ -2237,7 +2237,7 @@ Seven thunders. They would call the seven thunders and the Seven Thunders were a
 Yeah, I know about that.
 
 [02:31:37] Caller 5:  
-And they were both masculine, and they were both feminine. You know what I mean? They would speak. One spoke, and next thing I know, when the center spoke and asked me what I was doing here, and I said, " Sir, I have no idea of what I'm doing here." And he said, " You have a purpose." And I said, " What purpose could I have?"
+And they were both masculine, and they were both feminine. You know what I mean? They would speak. One spoke, and next thing I know, when the center spoke and asked me what I was doing here, and I said, "Sir, I have no idea of what I'm doing here." And he said, "You have a purpose." And I said, "What purpose could I have?"
 
 [02:31:53] Tricia McGill:  
 You didn't know you had a purpose.
@@ -2249,7 +2249,7 @@ No,
 They did.
 
 [02:31:55] Caller 5:  
-I had no idea because you know I did not know, but I had no idea. And he said, " Well, this is the beginning of the purpose." And when he spoke, and the Seven Thunders spoke, was like something came out of the screen and picked me up off the platform because I was all dirty. Next thing I know, I've got white clothes on.
+I had no idea because you know I did not know, but I had no idea. And he said, "Well, this is the beginning of the purpose." And when he spoke, and the Seven Thunders spoke, was like something came out of the screen and picked me up off the platform because I was all dirty. Next thing I know, I've got white clothes on.
 
 [02:32:13] Tricia McGill:  
 Mm-hmm.
@@ -2381,7 +2381,7 @@ Yes. Yeah.
 Shock.
 
 [02:35:04] Caller 6:  
-And it was just so shocking that you know I was like, where's the pain? Where's this pain? And I there was nobody around. The supervisor was way up on the hill, and I'm thinking, I'm laying here, I can't move, I can't move at all. And so I laid there for a few minutes, kind of consciously trying to catch my breath and trying to figure out what the heck happened. And before I know it, I just kind of like faded out like a TV. And for a second there, I seen lights around me flashing, and I don't know if they were angels or what, but they came down and they said, " Just calm down, calm down, we'll get you help."
+And it was just so shocking that you know I was like, where's the pain? Where's this pain? And I there was nobody around. The supervisor was way up on the hill, and I'm thinking, I'm laying here, I can't move, I can't move at all. And so I laid there for a few minutes, kind of consciously trying to catch my breath and trying to figure out what the heck happened. And before I know it, I just kind of like faded out like a TV. And for a second there, I seen lights around me flashing, and I don't know if they were angels or what, but they came down and they said, "Just calm down, calm down, we'll get you help."
 
 [02:35:49] Tricia McGill:  
 Oh, good.
@@ -2399,7 +2399,7 @@ And through the whole thing, these angels, entities, or whatever they were, they
 Mm-hmm.
 
 [02:36:07] Caller 6:  
-Saying, " There's no pain," and blood is just everywhere, and I'm just laying here wondering.
+Saying, "There's no pain," and blood is just everywhere, and I'm just laying here wondering.
 
 [02:36:14] Tricia McGill:  
 You were a light. You were seeing light beings, much the same.

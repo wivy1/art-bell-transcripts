@@ -100,13 +100,13 @@ You know, he said that he'd been doing some research on the net, and he had foun
 Well, actually, it's Dark Matter, but you know,
 
 [00:15:19] Ronnie Rennae Foster:  
-Yeah, it's Dark Matter. I think that he still used your name since it's a famous name. He said he saw that we were going to be guests on your show, and I was saying, " Yeah, we're real happy about it." And he said, " Well, you know, we can't have you doing our show if you're going to be doing his show because it's the same material, and it's just not, and it's close. You know, it's in close proximity to it." And I said, well, Tommy, you know, we're not doing your show till the end of the month, and we're talking about something different.
+Yeah, it's Dark Matter. I think that he still used your name since it's a famous name. He said he saw that we were going to be guests on your show, and I was saying, "Yeah, we're real happy about it." And he said, "Well, you know, we can't have you doing our show if you're going to be doing his show because it's the same material, and it's just not, and it's close. You know, it's in close proximity to it." And I said, well, Tommy, you know, we're not doing your show till the end of the month, and we're talking about something different.
 
 [00:15:59] Art Bell:  
 Right. Right.
 
 [00:16:00] Ronnie Rennae Foster:  
-And it's something we're not going to be even talking about. Although now we can, we're going to talk about pet ghosts. I said I don't see what the problem is, and he said, " Well, you know, it's a competitive type thing." And he tried to give me some examples that made no sense to me. And he said, " You." He goes, " Well, you can't do both shows."
+And it's something we're not going to be even talking about. Although now we can, we're going to talk about pet ghosts. I said I don't see what the problem is, and he said, "Well, you know, it's a competitive type thing." And he tried to give me some examples that made no sense to me. And he said, "You." He goes, "Well, you can't do both shows."
 
 [00:16:24] Art Bell:  
 In other words, he was saying, in essence, to you, cancel Art Bell.
@@ -142,7 +142,7 @@ Let your thoughts take a quantum leap straight to the input sensor of Dark Matte
 All right, back now are Ronnie and Laura Ghostbuster gals, and we're going to. I hope you've had an opportunity to go to `artbell.com` and watch that video. Actually, see the NASA UFO, which is NASA took a picture of a UFO. So that, and of course the elevator video in its entirety, I think is one of the most chilling things I've ever seen in my whole life. I got the heebie jeebies. I guess it was after reading this and then watching that video, and so I would very much appreciate both of you commenting on. I don't know. I thought she was being influenced by something very external-a ghost, maybe, some sort of something. What do you gals think?
 
 [00:22:12] Ronnie Rennae Foster:  
-Well, I do agree that the video is very disturbing, and you know, even as a ghostbuster, the first thing I try to do is find a rational explanation. I try to stay away from ghosts as an answer, and as I tried to do that, my angels told me, " There are some ghosts at play here." As I watched it, for some reason, the word serial killer came to my mind. I wasn't sure why and what was going on, and it wasn't until after that I learned that there were a couple serial killers that stayed at that hotel that it started to make sense. But here's what I believe did not happen. Okay, I do not think a ghost killed her and picked her up and took her through all those gates and brought her up to the tower and dropped her in there. I don't think it was a ghost. Now that being said, because one of the hits I got was it's somebody that worked at the hotel, okay. But then I looked at that and went, " Oh, something's not quite right there." So what I determined, and this is just from my own perspective, was that there was a ghost, okay, and it was the ghost of a serial killer, which then brought that into play, that was influencing a physical human being that worked there, in a way, a possession, okay, and the reason that he targeted Elisa was that she reminded him of a prostitute that had crossed him a long time ago.
+Well, I do agree that the video is very disturbing, and you know, even as a ghostbuster, the first thing I try to do is find a rational explanation. I try to stay away from ghosts as an answer, and as I tried to do that, my angels told me, "There are some ghosts at play here." As I watched it, for some reason, the word serial killer came to my mind. I wasn't sure why and what was going on, and it wasn't until after that I learned that there were a couple serial killers that stayed at that hotel that it started to make sense. But here's what I believe did not happen. Okay, I do not think a ghost killed her and picked her up and took her through all those gates and brought her up to the tower and dropped her in there. I don't think it was a ghost. Now that being said, because one of the hits I got was it's somebody that worked at the hotel, okay. But then I looked at that and went, "Oh, something's not quite right there." So what I determined, and this is just from my own perspective, was that there was a ghost, okay, and it was the ghost of a serial killer, which then brought that into play, that was influencing a physical human being that worked there, in a way, a possession, okay, and the reason that he targeted Elisa was that she reminded him of a prostitute that had crossed him a long time ago.
 
 [00:24:11] Art Bell:  
 Wow.
@@ -400,7 +400,7 @@ The veils are thinner as well.
 Exactly. So more people are seeing crazy stuff that they didn't see ten years ago.
 
 [00:38:58] Art Bell:  
-Well, I'll say this: we've had a spate of crimes in recent years that's been accelerating or quickening, if you will. That when you hear about the crime, you shake your head. I mean, there was a time when people, you know, committed crimes like robbing banks because that's where the money is. I mean, they had motive. But in recent years, we've had so many crimes where you just go, " What the hell?" He walked into a school and started shooting a bunch of people. Why, you know, just headshakers? I call them.
+Well, I'll say this: we've had a spate of crimes in recent years that's been accelerating or quickening, if you will. That when you hear about the crime, you shake your head. I mean, there was a time when people, you know, committed crimes like robbing banks because that's where the money is. I mean, they had motive. But in recent years, we've had so many crimes where you just go, "What the hell?" He walked into a school and started shooting a bunch of people. Why, you know, just headshakers? I call them.
 
 [00:39:32] Ronnie Rennae Foster:  
 Yes, I agree with you. A lot of them recently, just killing for no no apparent reason other than to kill to see what it's like.
@@ -455,7 +455,7 @@ Yes.
 Just one more question, by the way, about this booking deal. Did they offer to rebook you on the show at a later date?
 
 [00:47:10] Ronnie Rennae Foster:  
-You know, I was hoping that they would, since we've had a history with them, and I called Tom and left a message that's virtually said, we're doing the Art Bell show, the Dark Matter show. But maybe we could do another show with you guys in November, December, because ghosts are not around just at Halloween; they're everywhere all the time. So I didn't hear anything back, nothing, nothing, and that's what was so disappointing. If he had said, " Well, you can't do this October show; we'll book you some other time," I wouldn't have been so hurt by it.
+You know, I was hoping that they would, since we've had a history with them, and I called Tom and left a message that's virtually said, we're doing the Art Bell show, the Dark Matter show. But maybe we could do another show with you guys in November, December, because ghosts are not around just at Halloween; they're everywhere all the time. So I didn't hear anything back, nothing, nothing, and that's what was so disappointing. If he had said, "Well, you can't do this October show; we'll book you some other time," I wouldn't have been so hurt by it.
 
 [00:47:55] Art Bell:  
 I'm sorry, ladies. I'm really sorry that happened. There's no need for it.
@@ -476,10 +476,10 @@ Right, right.
 She was beside herself. She was in so much fear.
 
 [00:49:56] Art Bell:  
-All right, one one more thing, Deborah Ann. This is writes. I can get messages while I'm on the air through something called the wormhole. If they go to my website, they can send a message. It appears here, and one has just appeared from Deborah. I won't give her last name, but she says, and I join her in this. By the way, she says, when I watched the Lam video, there appears to be an energy field in the elevator. It is stronger when the door is closed. Now, maybe it's just a lighting effect, or but I saw it too. At the time, I said, " Oh God, look at that in the dark!" And I don't know what it was, but he's she's right. It was stronger when the door was closed. What was that?
+All right, one one more thing, Deborah Ann. This is writes. I can get messages while I'm on the air through something called the wormhole. If they go to my website, they can send a message. It appears here, and one has just appeared from Deborah. I won't give her last name, but she says, and I join her in this. By the way, she says, when I watched the Lam video, there appears to be an energy field in the elevator. It is stronger when the door is closed. Now, maybe it's just a lighting effect, or but I saw it too. At the time, I said, "Oh God, look at that in the dark!" And I don't know what it was, but he's she's right. It was stronger when the door was closed. What was that?
 
 [00:50:39] Ronnie Rennae Foster:  
-I saw it also, and I would just thought it might be the video because I looked at that and went, " What the heck is that?" But then I thought, well, the video itself is so grainy, and so I wasn't sure, and I just didn't really look at it.
+I saw it also, and I would just thought it might be the video because I looked at that and went, "What the heck is that?" But then I thought, well, the video itself is so grainy, and so I wasn't sure, and I just didn't really look at it.
 
 [00:50:53] Art Bell:  
 Yeah, but it was kind of like the middle of the elevator went into a special kind of darkening of its own, if you will. In other words, it didn't evenly darken when the door shut, which is what you would expect, I think. There was sort of a, I don't know how to describe it, a circular darkness that took over in the middle of the elevator.
@@ -491,7 +491,7 @@ There was definitely energy there. Again, I and I saw it because it's very visua
 And we were detecting a portal in that hotel, but the portal was not in the elevator shaft. It was and it could move. It sometimes portals will phase in and phase out, but it wasn't. I don't feel that it was in the elevator per se, but I feel like what Ronnie said when you're dealing with all this very interesting electromagnetic energy, it can make real changes with video equipment. We know that.
 
 [00:52:18] Art Bell:  
-Sure, I know. You know, it's something that I saw, and I said to myself, " Yeah, that might just be an artifact," but I noticed it, and then I got this message. Somebody else noticed, and you noticed it. So if all of us are noticing this, then maybe there is something to it. It's a good time, I guess, to ask, what have you come across a demon, and what do you what you think a demon is? It seems to go right with what we're talking about, or it might.
+Sure, I know. You know, it's something that I saw, and I said to myself, "Yeah, that might just be an artifact," but I noticed it, and then I got this message. Somebody else noticed, and you noticed it. So if all of us are noticing this, then maybe there is something to it. It's a good time, I guess, to ask, what have you come across a demon, and what do you what you think a demon is? It seems to go right with what we're talking about, or it might.
 
 [00:52:50] Ronnie Rennae Foster:  
 Yeah, that real dark, dark, dark energy, and so far in our ghost bustings, we have not come across what the Bible might call a demon, but we have come across very, very, very dark, dark entities, and it goes back to that ass-soul thing, you know, if they're very controlling, And they're egocentric, and they want that power and control. And they're so attached to that power and control, they take it with them to the other side. And one case where we were called in, and you might be familiar with this, Art. It was the Amargosa Hotel and Opera House.
@@ -500,7 +500,7 @@ Yeah, that real dark, dark, dark energy, and so far in our ghost bustings, we ha
 Oh, I'm just a few miles from Amargosa.
 
 [00:53:42] Ronnie Rennae Foster:  
-You know, lucky you. We know that because we did a TV show in Pahrump. It was called Out There, and they took us over to the hotel. We called it Hotel California. It was one of the most haunted places we'd ever seen in our entire life, and there were a lot of entities there, but one, not only controlled the people, and he would push people down, and he would cause accidents, and he would do terrible things. But he also controlled all the other ghosts, so very tyrannical. And when we were taking a little tour in the back, where it was really dark and closed in, and it was pretty spooky, we walked into this room, and I heard as loud as can be in my ear, " Get out!"
+You know, lucky you. We know that because we did a TV show in Pahrump. It was called Out There, and they took us over to the hotel. We called it Hotel California. It was one of the most haunted places we'd ever seen in our entire life, and there were a lot of entities there, but one, not only controlled the people, and he would push people down, and he would cause accidents, and he would do terrible things. But he also controlled all the other ghosts, so very tyrannical. And when we were taking a little tour in the back, where it was really dark and closed in, and it was pretty spooky, we walked into this room, and I heard as loud as can be in my ear, "Get out!"
 
 [00:54:37] Art Bell:  
 Oh wow! Oh, you know I've got a group that does EVPs, and I have heard an EVP say exactly that, yeah. And it's pretty chilling. It's - So again, this yeah, this goes back to people being. I want to be very specific. Ass souls is what you're saying, right? We want to be careful here. I have a rule on this program about language. I don't allow, even though you know, SiriusXM. You can do it. I don't allow bad language. And that's about as bad as gets. Ass souls.
@@ -599,7 +599,7 @@ So I instinctively, and I didn't know you could do this, but this ghost was just
 Rotting.
 
 [00:59:53] Laura Lee Mistycah:  
-Really, it was real, and we all smelled it. It's not just like something one of us smelled. So I put my hand toward where this was and kind of lowered it and said, " Night, night. You're going to sleep." And he was ranting and raving, and then pretty soon he was like anesthetized, and the smell went away. And so he's like falling asleep on the floor of this egg. And now this is all etheric, right? We don't have like an actual egg out there, but it's all etheric. And so he's like asleep, so that we can start doing our work.
+Really, it was real, and we all smelled it. It's not just like something one of us smelled. So I put my hand toward where this was and kind of lowered it and said, "Night, night. You're going to sleep." And he was ranting and raving, and then pretty soon he was like anesthetized, and the smell went away. And so he's like falling asleep on the floor of this egg. And now this is all etheric, right? We don't have like an actual egg out there, but it's all etheric. And so he's like asleep, so that we can start doing our work.
 
 [01:00:27] Art Bell:  
 Yes, but not everything that you experienced was etheric. In other words, when you actually have smells and you have tangible evidence,
@@ -614,7 +614,7 @@ Yeah.
 So so what was happening?
 
 [01:00:46] Laura Lee Mistycah:  
-No, I'm trying to remember because this has been like ten years or twelve. This was like in 2001 or something. It was a long time ago. So part of us were in a circle out under the full moon, right? Classic. And all of a sudden, because I had thought several times, I said, " You know, Ronnie, people say, ' Have you ever seen a ghost?'" And I'm like, " Not really." But when we were at the Amargosa, all of a sudden, from behind, they had like an old gas station that wasn't used anymore. This guy was kind of lurking around there and acting really funny. I thought, " Who is that weird guy?" And then all of a sudden, he starts making a beeline over toward our circle. Now, now, who's going to do that? I mean, you know, we're obviously doing some kind of a ceremony, and he just makes a beeline over and starts yelling and talking about just incidental things that you know. Hey, how are you doing? What's going on here? So the woman that was the manager of the hotel, she said, " I'm going to go take care of him. It's Eduardo. You guys do not break the circle. Do not stop doing what you're doing." So she goes and says, " Oh, hi, Eduardo. Let me take in. We'll get you a cup of coffee." And she's talking to him, and we're like, " Okay, foo. We're glad that that disturbance is over, and we carry on." Well, the interesting thing is, one of the members of our group was sitting in front of the hotel, just kind of watching everything. He didn't want to be a part of this because it kind of scared him.
+No, I'm trying to remember because this has been like ten years or twelve. This was like in 2001 or something. It was a long time ago. So part of us were in a circle out under the full moon, right? Classic. And all of a sudden, because I had thought several times, I said, "You know, Ronnie, people say, ' Have you ever seen a ghost?'" And I'm like, "Not really." But when we were at the Amargosa, all of a sudden, from behind, they had like an old gas station that wasn't used anymore. This guy was kind of lurking around there and acting really funny. I thought, "Who is that weird guy?" And then all of a sudden, he starts making a beeline over toward our circle. Now, now, who's going to do that? I mean, you know, we're obviously doing some kind of a ceremony, and he just makes a beeline over and starts yelling and talking about just incidental things that you know. Hey, how are you doing? What's going on here? So the woman that was the manager of the hotel, she said, "I'm going to go take care of him. It's Eduardo. You guys do not break the circle. Do not stop doing what you're doing." So she goes and says, "Oh, hi, Eduardo. Let me take in. We'll get you a cup of coffee." And she's talking to him, and we're like, "Okay, foo. We're glad that that disturbance is over, and we carry on." Well, the interesting thing is, one of the members of our group was sitting in front of the hotel, just kind of watching everything. He didn't want to be a part of this because it kind of scared him.
 
 [01:02:24] Art Bell:  
 So how many members of your group are there?
@@ -635,7 +635,7 @@ What?
 If that or four?
 
 [01:02:45] Laura Lee Mistycah:  
-Yeah, yeah, yeah. So, so he, so the guy that was sitting in front of the hotel, yeah, here comes Kathy, and she's like talking, and he says, " What are you doing?" And she says, " Oh, I'm going to get Eduardo here a cup of coffee." And he says, " You're going to do what with who?" And she says, " Eduardo." And there was nobody there. He disappeared. And in fact, to the fellow that was sitting in front of the hotel, he never saw him. He was not there. And to us, we saw him as tangible and as 3D as you can get. We heard him. He wasn't he was not a ghost. This guy was not a ghost. In fact, Kathy knew him. He was somebody that she had met before. So we have seen somebody that wasn't a ghost then just disappear. And apparently, this kind of thing happened a lot at the Amargosa and things that happened there.
+Yeah, yeah, yeah. So, so he, so the guy that was sitting in front of the hotel, yeah, here comes Kathy, and she's like talking, and he says, "What are you doing?" And she says, "Oh, I'm going to get Eduardo here a cup of coffee." And he says, "You're going to do what with who?" And she says, "Eduardo." And there was nobody there. He disappeared. And in fact, to the fellow that was sitting in front of the hotel, he never saw him. He was not there. And to us, we saw him as tangible and as 3D as you can get. We heard him. He wasn't he was not a ghost. This guy was not a ghost. In fact, Kathy knew him. He was somebody that she had met before. So we have seen somebody that wasn't a ghost then just disappear. And apparently, this kind of thing happened a lot at the Amargosa and things that happened there.
 
 [01:03:47] Art Bell:  
 There is a long history, yes.
@@ -647,7 +647,7 @@ There is a long history, and somehow it's connected to the military base that's 
 Yes. So going back to our demon that's in the egg. So
 
 [01:04:09] Laura Lee Mistycah:  
-So we're in this circle, and then one of the girls says, " I've got to go in and get the ghosts out." And so she goes back to the hotel, and then Ronnie said, " I'm going to go with her." Okay,
+So we're in this circle, and then one of the girls says, "I've got to go in and get the ghosts out." And so she goes back to the hotel, and then Ronnie said, "I'm going to go with her." Okay,
 
 [01:04:22] Art Bell:  
 I've got to stop you and ask you a question. You know, for a lot of people out there, their BS meter is going really high.
@@ -656,7 +656,7 @@ I've got to stop you and ask you a question. You know, for a lot of people out t
 Yep, yep.
 
 [01:04:28] Art Bell:  
-And they're saying, " Oh come on, a ghost nobody can see except you gals. An egg nobody can see except you gals." I would offer up the smell that you talked about as something tangible, but they're going, ' Oh come on, this all could be made up.'
+And they're saying, "Oh come on, a ghost nobody can see except you gals. An egg nobody can see except you gals." I would offer up the smell that you talked about as something tangible, but they're going, ' Oh come on, this all could be made up.'
 
 [01:04:45] Ronnie Rennae Foster:  
 It could,
@@ -686,7 +686,7 @@ We're you're going to drive them right over to the peg, huh?
 Oh yeah, and we're and we don't, you know, we're used to that because we do a lot of things within our mind and our thinking because we know how important thoughts really are, and creativity and imagination. If you imagine it, so.
 
 [01:05:20] Art Bell:  
-Oh, listen! I can guarantee you, a lot of people out there are saying they know exactly what you're talking about, and a lot of you know. And then there's the other crowd that's saying, " Oh, come on."
+Oh, listen! I can guarantee you, a lot of people out there are saying they know exactly what you're talking about, and a lot of you know. And then there's the other crowd that's saying, "Oh, come on."
 
 [01:05:31] Ronnie Rennae Foster:  
 I love that crowd, though, Art. I love that crowd, and if they would read our book, they would realize that all the stories that we tell in there are the God's honest truth, and after we ghostbust, things change. See,
@@ -752,7 +752,7 @@ I had. Yeah. And she stopped and then she turned around and she wouldn't go in. 
 This was so weird. So we're sending the ghost through, and there's a man. Dan, you know, we see them with our third eye, obviously not with our physical eyes.
 
 [01:12:14] Art Bell:  
-That's. I think that's a hard time that everybody has with this. You're seeing these things with eyes that you all have, and other people don't, and that's what's causing them to say, " Oh, come on, you know, this has got to be baloney," because they don't see, ladies, what you see,
+That's. I think that's a hard time that everybody has with this. You're seeing these things with eyes that you all have, and other people don't, and that's what's causing them to say, "Oh, come on, you know, this has got to be baloney," because they don't see, ladies, what you see,
 
 [01:12:33] Ronnie Rennae Foster:  
 And they don't understand. But they can if they wanted to.
@@ -767,7 +767,7 @@ I don't believe you're born with it, Art. In fact, I was not born with it. I bel
 All right.
 
 [01:13:16] Ronnie Rennae Foster:  
-Well, but it can be done. It absolutely can be done. And so this male ghost, a young handsome man, and I could see their clothes. Their clothes were from about oh early 1900s. He didn't want to go in the portal, and I said, " What's wrong?" He says, " Oh, I'm waiting for my love. I want my love to come with me." And I knew that there was nobody else there, and I just assured him. I just said, " Look, you know, if you go through the portal, I guarantee you, you'll find her somewhere there." Well, it was. I didn't know this was going on with Laura Lee that there was a female ghost waiting at the end of that portal to go in. We had no idea this was going on until afterwards. So he crossed, and then all of a sudden, she went in, and they met up, and they went through. But apparently, these people died. It was almost like a tent city out there. That's why there were so many ghosts. There was kind of like a flu that went by.
+Well, but it can be done. It absolutely can be done. And so this male ghost, a young handsome man, and I could see their clothes. Their clothes were from about oh early 1900s. He didn't want to go in the portal, and I said, "What's wrong?" He says, "Oh, I'm waiting for my love. I want my love to come with me." And I knew that there was nobody else there, and I just assured him. I just said, "Look, you know, if you go through the portal, I guarantee you, you'll find her somewhere there." Well, it was. I didn't know this was going on with Laura Lee that there was a female ghost waiting at the end of that portal to go in. We had no idea this was going on until afterwards. So he crossed, and then all of a sudden, she went in, and they met up, and they went through. But apparently, these people died. It was almost like a tent city out there. That's why there were so many ghosts. There was kind of like a flu that went by.
 
 [01:14:17] Art Bell:  
 Yeah, I've been hearing about this for years and years, so I know it's so.
@@ -779,7 +779,7 @@ Ah,
 I know it's so.
 
 [01:14:23] Ronnie Rennae Foster:  
-There you go. See, and I did not know. I had no history of this whatsoever. And we find a lot of times when we do ghost bustings, we don't know any history. We come up with this information, and then people find us the facts. They say, " Look, this really happened."
+There you go. See, and I did not know. I had no history of this whatsoever. And we find a lot of times when we do ghost bustings, we don't know any history. We come up with this information, and then people find us the facts. They say, "Look, this really happened."
 
 [01:14:37] Art Bell:  
 Listen, around these parts, they've been talking about Amargosa forever. So,
@@ -860,7 +860,7 @@ No, no. So we smelled that. It was a high vibrational thing. So that also told u
 Is that how it began for you? I mean, it just started.
 
 [01:20:25] Ronnie Rennae Foster:  
-Yeah, I think the first time was when I was taking my EMT class, and I was riding with my professor, who was a paramedic for the fire department, and we got a call that said, " Oh, gunshot wound to the head," and we went there, and my job was to do what's called bagging. I had to bag him, you know, to breathe for him with this ambu bag, and he was dead. But he, we were trying to keep his organs alive.
+Yeah, I think the first time was when I was taking my EMT class, and I was riding with my professor, who was a paramedic for the fire department, and we got a call that said, "Oh, gunshot wound to the head," and we went there, and my job was to do what's called bagging. I had to bag him, you know, to breathe for him with this ambu bag, and he was dead. But he, we were trying to keep his organs alive.
 
 [01:20:57] Art Bell:  
 Right.
@@ -902,7 +902,7 @@ It didn't hurt though. You could just feel the pressure of it.
 Dentist.
 
 [01:23:30] Ronnie Rennae Foster:  
-But you know what the key thing was. Ten years later, I'm in my bathroom brushing my hair, getting ready to go out, and a friend of mine comes to me, and I had heard that he had died three days before, and I was very close with this man, and I'm like, whoa, what are you doing here? He's going, I don't know, and I kind of said, well, you're dead, and he said, I am not, because they don't know. They really don't know they're dead, and so I didn't know what to do. I was like, " Well, yeah, y'all are. I am not." And so, in a kind of panic mode, really, I mean, I just didn't know what to do. I called for the angels because that was my first experience of working with angels. I had told I was told I had a connection. I really wasn't sure what that meant, but I just reached out with my mind and said, " Help!" And all of a sudden, three angels appeared, and a tunnel appeared, and that was when Paul, my friend, realized that he was actually dead. Like, whoa! You could see that resignation. You know, his shoulders kind of went down. It's like, oh, and he went with them.
+But you know what the key thing was. Ten years later, I'm in my bathroom brushing my hair, getting ready to go out, and a friend of mine comes to me, and I had heard that he had died three days before, and I was very close with this man, and I'm like, whoa, what are you doing here? He's going, I don't know, and I kind of said, well, you're dead, and he said, I am not, because they don't know. They really don't know they're dead, and so I didn't know what to do. I was like, "Well, yeah, y'all are. I am not." And so, in a kind of panic mode, really, I mean, I just didn't know what to do. I called for the angels because that was my first experience of working with angels. I had told I was told I had a connection. I really wasn't sure what that meant, but I just reached out with my mind and said, "Help!" And all of a sudden, three angels appeared, and a tunnel appeared, and that was when Paul, my friend, realized that he was actually dead. Like, whoa! You could see that resignation. You know, his shoulders kind of went down. It's like, oh, and he went with them.
 
 [01:24:44] Art Bell:  
 Up your day, no doubt about it.
@@ -926,7 +926,7 @@ I think you have. And now you're interviewing us.
 I am indeed.
 
 [01:25:20] Ronnie Rennae Foster:  
-So that's good. But James, I told James that story, and James was the one that said, " Yes, it really did happen. You did a very good job," and he confirmed it for me, and that's what turned me around to start believing in myself. And Laura Lee had a totally different story, how she got started.
+So that's good. But James, I told James that story, and James was the one that said, "Yes, it really did happen. You did a very good job," and he confirmed it for me, and that's what turned me around to start believing in myself. And Laura Lee had a totally different story, how she got started.
 
 [01:25:44] Art Bell:  
 It is fascinating how you got started, and I can understand how that would occur. And then once it happens, it's kind of like a door opening.
@@ -1121,7 +1121,7 @@ You know, I work a lot with first wave indigos. I don't know if you've ever hear
 Yes, I have.
 
 [01:41:28] Laura Lee Mistycah:  
-Okay, and I wrote a book called " Living in an Indigo House," and one of my websites is to support first wave indigos, and these kids are extremely psychic. I call them real live X-Men.
+Okay, and I wrote a book called "Living in an Indigo House," and one of my websites is to support first wave indigos, and these kids are extremely psychic. I call them real live X-Men.
 
 [01:41:46] Art Bell:  
 Well, for the sake of the audience, define. Okay, an indigo.
@@ -1265,7 +1265,7 @@ We have.
 I think most people agree with that. That's what it is-a spirit. But spirit, and
 
 [01:50:21] Ronnie Rennae Foster:  
-It has. We have a light body. We actually we don't have a physical form, but there is a light body. And the way I know that, this I'll just kind of tell a really quick story. But I was doing a reading for a friend of mine, and a spirit guide came through, and he was talking really, really fast in my ear, and I'm like going, " Slow down." So he said he had just been to guide school. It's like, yeah. So I'm like, your audience, yeah, right, guide school. You know, that's the number one rule in guide school. Anyway, I found out is don't talk so fast. And again, I found out from James Van Praagh there is one. So he proceeded to tell me that when a person that they're guiding beats themselves up, tears themselves down, and really is hard on themselves, that it hurts their spirit guides. And of course, I said, " Yeah, right. You don't even have a body. How can it hurt you?" This was way back in those days. And so he showed me how he had this light body, and then those negative thoughts about themselves. You know, the people that they love, that they're guiding, that they're helping, and they're having such you know the physical persons having such negative thoughts, it impinges upon their light body. They actually can feel a pressure that's uncomfortable to them. So light bodies, and then what we have found is on the other side there are many different levels of places that people go, depending on the level of evolution of their soul. We've seen I've seen people fishing with a little cabin. I've seen people going to the halls of knowledge and going to school. I've seen people shopping. I mean, you know, it's crazy, crazy things. But depending on the level of where you are and what you choose to create on that other side, you have that opportunity to do that. But I have not seen an alien. I'm sorry.
+It has. We have a light body. We actually we don't have a physical form, but there is a light body. And the way I know that, this I'll just kind of tell a really quick story. But I was doing a reading for a friend of mine, and a spirit guide came through, and he was talking really, really fast in my ear, and I'm like going, "Slow down." So he said he had just been to guide school. It's like, yeah. So I'm like, your audience, yeah, right, guide school. You know, that's the number one rule in guide school. Anyway, I found out is don't talk so fast. And again, I found out from James Van Praagh there is one. So he proceeded to tell me that when a person that they're guiding beats themselves up, tears themselves down, and really is hard on themselves, that it hurts their spirit guides. And of course, I said, "Yeah, right. You don't even have a body. How can it hurt you?" This was way back in those days. And so he showed me how he had this light body, and then those negative thoughts about themselves. You know, the people that they love, that they're guiding, that they're helping, and they're having such you know the physical persons having such negative thoughts, it impinges upon their light body. They actually can feel a pressure that's uncomfortable to them. So light bodies, and then what we have found is on the other side there are many different levels of places that people go, depending on the level of evolution of their soul. We've seen I've seen people fishing with a little cabin. I've seen people going to the halls of knowledge and going to school. I've seen people shopping. I mean, you know, it's crazy, crazy things. But depending on the level of where you are and what you choose to create on that other side, you have that opportunity to do that. But I have not seen an alien. I'm sorry.
 
 [01:52:28] Art Bell:  
 Well, you're the ones that mentioned aliens, not me.
@@ -1352,7 +1352,7 @@ Yes,
 And you know exactly what I'm talking about, don't you?
 
 [01:55:25] Art Bell:  
-I do, but not everybody does. And if they're just you know tuning in, perhaps tuning in, they might not. They're going to rock back and say, " Hey, what happened to our show?" I thought you said no bad language.
+I do, but not everybody does. And if they're just you know tuning in, perhaps tuning in, they might not. They're going to rock back and say, "Hey, what happened to our show?" I thought you said no bad language.
 
 [01:55:34] Laura Lee Mistycah:  
 It's really degrading with those ghostbusters.
@@ -1682,7 +1682,7 @@ Thank you.
 I've got two quick questions. One is, you always hear about these haunted places that have children, and I hate to think that children don't get a free pass to the other side. So, what do you say about that?
 
 [02:16:56] Ronnie Rennae Foster:  
-Yeah. All right. Well, they don't get a pass to the other side in all cases. One of the first child ghosts I came across was a young boy about four years old, and it was at the Glover Mansion. And what happened was he was always told not to play by the windows, the upper floor windows, and he didn't listen, and so he actually fell out the window and died. And because he was, his last thought was, " Mummy and Daddy won't love me anymore," and I could see him so clearly. He had little knickers on and a white shirt and suspenders, and the thought, " Mummy and Daddy won't love me anymore," is what kept him stuck because he did something wrong and he was guilty. And what I had to do for him was, I called his parents back. I mean, what better way to help the child cross? And his parents came back and brought him through the tunnel, and he stopped to say goodbye. A lot of ghosts just go, but he was so cute because he turned and he said thank you. It's like wow, wow. So yeah, sometimes go children that die in extreme situations like fire or suddenly can sometimes get stuck.
+Yeah. All right. Well, they don't get a pass to the other side in all cases. One of the first child ghosts I came across was a young boy about four years old, and it was at the Glover Mansion. And what happened was he was always told not to play by the windows, the upper floor windows, and he didn't listen, and so he actually fell out the window and died. And because he was, his last thought was, "Mummy and Daddy won't love me anymore," and I could see him so clearly. He had little knickers on and a white shirt and suspenders, and the thought, "Mummy and Daddy won't love me anymore," is what kept him stuck because he did something wrong and he was guilty. And what I had to do for him was, I called his parents back. I mean, what better way to help the child cross? And his parents came back and brought him through the tunnel, and he stopped to say goodbye. A lot of ghosts just go, but he was so cute because he turned and he said thank you. It's like wow, wow. So yeah, sometimes go children that die in extreme situations like fire or suddenly can sometimes get stuck.
 
 [02:18:17] Caller 5 (Keith):  
 Okay, and my second question is, if you guys don't believe in demons, then what are these things that priests are driving out of people?
@@ -2485,7 +2485,7 @@ Aloha, Art, and Mega Roswells to you. And I'm calling in to ask these gals a que
 They're kind of like they're swimming.
 
 [03:15:01] Caller 21 (Sarah):  
-Yeah, you know how a manta ray will just glide through the water. Well, that's kind of what they do. I don't feel any hostile energy, and I often will say, " What do you want?" But I'm not getting any answers, or maybe I'm not really listening. I don't know.
+Yeah, you know how a manta ray will just glide through the water. Well, that's kind of what they do. I don't feel any hostile energy, and I often will say, "What do you want?" But I'm not getting any answers, or maybe I'm not really listening. I don't know.
 
 [03:15:25] Ronnie Rennae Foster:  
 Well, okay, so I used to have the same thing happen with dolphins and sometimes whales because I'm connected with both of them and have you know have seen them you know in the wild and had telepathic communication. And what I'm sensing is it's the same thing for you with these manta rays because they're very intelligent creatures. I swam with them in the Grand Cayman. They're phenomenal. They're gentle. They're lovely, but they're in trouble just like all the ocean creatures. We're you know I don't want to get on my soapbox, but we're polluting the ocean terribly.

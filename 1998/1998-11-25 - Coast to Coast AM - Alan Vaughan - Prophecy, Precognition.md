@@ -586,7 +586,7 @@ And more of a subterfuge. There is, you know, that they're about a philosophy th
 I understand. All right, we've got a break here, and you know, when genetics when the genetics are all finally unraveled, this is going to become possible. Here she is, Crystal.
 
 [00:44:41] Art Bell:  
-Well, good evening. If it's morning, then happy Thanksgiving, everybody. I'm Art Bell, and this is Coast to Coast AM live on Thanksgiving. All right, what a show I have coming up for you, Doctor Alan Vaughan. Actually, the only living person profiled in the new book *Visions of Nostradamus and Other Prophets*, the only living person profiled in there. Everybody else has already passed on. The chapter devoted to Dr. Vaughan, entitled " The Most Successful Predictor," chronicles Vaughan's 20 years of work with the Central Premonitions Registry. I'm familiar with that. As a matter of fact, an organization run by a New York Times staffer from 1968 through ' 88. Out of 3,500 people from 28 countries who registered predictions, he was judged as having the greatest number of detailed predictions come true. Vaughan's accuracy has been proven time and time again. A skeptical newsman, Henry Chase, analyzed all psychic predictions from many psychics published in the National Enquirer in 1969. Found that Vaughan was 54% accurate, compared to the runner-up who managed only 10% accuracy. Vaughan's predictions include, well, so many things: the Watergate scandal, the record-breaking deadly floods brought by Hurricane Agnes in ' 72. The most accurate psychic first came to prominence in 1968 while doing a research project in prophetic dreaming at a German parapsychology institute, Vaughan saw in a dream that Robert Kennedy would be assassinated. On May 25th, in fact, that's May 25th, he wrote a dream researcher, Dr. Stanley Krippner, to pass on a warning to Kennedy. Unfortunately, the letter was received June 5th, the day before the assassination. Still, too late, I guess. Another detailed prediction published in Fate magazine in ' 93 recently was fulfilled in Russia, when Mr. Primakov became premier, taking over the task of managing the Russian economy. It's quite a task, perhaps impossible. Vaughan's prediction: a man named Yevgeny, Yevgeny Primakov, will take over managing the Russian economy. Now, Dr. Vaughan is sharing his secrets in his own brand new book, " Doorways to Higher Consciousness." And this book teaches people how to contact higher spiritual guidance and gain the gifts of spirit, such as prophecy and healing. The book is based on Vaughan's 30 years of experience of teaching over 10,000 people how to develop their spiritual and psychic abilities. So, in a moment, we're going to be speaking with Dr. Vaughan. Stay right where you are.
+Well, good evening. If it's morning, then happy Thanksgiving, everybody. I'm Art Bell, and this is Coast to Coast AM live on Thanksgiving. All right, what a show I have coming up for you, Doctor Alan Vaughan. Actually, the only living person profiled in the new book *Visions of Nostradamus and Other Prophets*, the only living person profiled in there. Everybody else has already passed on. The chapter devoted to Dr. Vaughan, entitled "The Most Successful Predictor," chronicles Vaughan's 20 years of work with the Central Premonitions Registry. I'm familiar with that. As a matter of fact, an organization run by a New York Times staffer from 1968 through ' 88. Out of 3,500 people from 28 countries who registered predictions, he was judged as having the greatest number of detailed predictions come true. Vaughan's accuracy has been proven time and time again. A skeptical newsman, Henry Chase, analyzed all psychic predictions from many psychics published in the National Enquirer in 1969. Found that Vaughan was 54% accurate, compared to the runner-up who managed only 10% accuracy. Vaughan's predictions include, well, so many things: the Watergate scandal, the record-breaking deadly floods brought by Hurricane Agnes in ' 72. The most accurate psychic first came to prominence in 1968 while doing a research project in prophetic dreaming at a German parapsychology institute, Vaughan saw in a dream that Robert Kennedy would be assassinated. On May 25th, in fact, that's May 25th, he wrote a dream researcher, Dr. Stanley Krippner, to pass on a warning to Kennedy. Unfortunately, the letter was received June 5th, the day before the assassination. Still, too late, I guess. Another detailed prediction published in Fate magazine in ' 93 recently was fulfilled in Russia, when Mr. Primakov became premier, taking over the task of managing the Russian economy. It's quite a task, perhaps impossible. Vaughan's prediction: a man named Yevgeny, Yevgeny Primakov, will take over managing the Russian economy. Now, Dr. Vaughan is sharing his secrets in his own brand new book, "Doorways to Higher Consciousness." And this book teaches people how to contact higher spiritual guidance and gain the gifts of spirit, such as prophecy and healing. The book is based on Vaughan's 30 years of experience of teaching over 10,000 people how to develop their spiritual and psychic abilities. So, in a moment, we're going to be speaking with Dr. Vaughan. Stay right where you are.
 
 [00:49:29] Art Bell:  
 All right, now comes Dr. Alan Vaughan. Dr. Vaughan, how does it feel to be the only living person profiled in a book about Nostradamus?
@@ -634,22 +634,22 @@ So I began to investigate. You know, if this is really true, and especially prec
 Really?
 
 [00:51:07] Alan Vaughan:  
-And we just had a subway strike there in New York, and she asked me, " Well, what's the next thing that's going to hit New York?" And the message that came on the board was a blizzard, and then it gave the exact dates for the beginning and end of the blizzard, which came a few months later, and was the worst blizzard in eighty years.
+And we just had a subway strike there in New York, and she asked me, "Well, what's the next thing that's going to hit New York?" And the message that came on the board was a blizzard, and then it gave the exact dates for the beginning and end of the blizzard, which came a few months later, and was the worst blizzard in eighty years.
 
 [00:51:26] Art Bell:  
 At this point, you were not recording your.
 
 [00:51:28] Alan Vaughan:  
-No, no, I was just astonished. I thought, " How on earth is that possible?" And then I began to research the topic and was introduced to Eileen Garrett, who was a medium and the founder of the Parapsychology Foundation in New York. She invited me to use her library, and I did. And then one day she invited me to lunch and said, " Well, how are you doing?" I said, " Well, I've run out of books. I've got to find people now who can do this." And so she gave me a grant to go to Europe to consult with mediums, particularly to see if they could predict the future. And also, I studied in Germany about prophetic dreams.
+No, no, I was just astonished. I thought, "How on earth is that possible?" And then I began to research the topic and was introduced to Eileen Garrett, who was a medium and the founder of the Parapsychology Foundation in New York. She invited me to use her library, and I did. And then one day she invited me to lunch and said, "Well, how are you doing?" I said, "Well, I've run out of books. I've got to find people now who can do this." And so she gave me a grant to go to Europe to consult with mediums, particularly to see if they could predict the future. And also, I studied in Germany about prophetic dreams.
 
 [00:52:11] Art Bell:  
-Now you're documented at 54% accuracy, and a lot of people might sit out there and say, " Huh, 54%-just over half. Big deal." But what they're not thinking about is
+Now you're documented at 54% accuracy, and a lot of people might sit out there and say, "Huh, 54%-just over half. Big deal." But what they're not thinking about is
 
 [00:52:21] Alan Vaughan:  
 Well, these are detailed predictions.
 
 [00:52:22] Art Bell:  
-Yeah, what they're not thinking about is this is not like saying, " Will it be black or will it be white?" That's your choice. This is a detailed prediction of a future event, and that's very, very different.
+Yeah, what they're not thinking about is this is not like saying, "Will it be black or will it be white?" That's your choice. This is a detailed prediction of a future event, and that's very, very different.
 
 [00:52:33] Alan Vaughan:  
 Well, actually, the average I think is going up a bit because one of the predictions I made back in 1969 during the Cold War was that the United States and Russia would join together their space programs, and that just happened.
@@ -736,7 +736,7 @@ Oh yes,
 Harvard. And they virtually keel hauled him, and he, by the skin of his teeth, held on to his job.
 
 [00:55:18] Alan Vaughan:  
-Yeah, I think the president of Harvard, as I recall, said, " Well, this is really an issue of academic freedom." And so that saved the day. But you know, if that Lynch Committee had had their way, it would have been the beginning of the Black Ages, the Dark Ages again.
+Yeah, I think the president of Harvard, as I recall, said, "Well, this is really an issue of academic freedom." And so that saved the day. But you know, if that Lynch Committee had had their way, it would have been the beginning of the Black Ages, the Dark Ages again.
 
 [00:55:35] Art Bell:  
 Well, I have interviewed many prophets. I have interviewed Gordon-Michael Scallion. I have. Do you know of Gordon?
@@ -775,7 +775,7 @@ Ah,
 Because people have free will and they're forever changing things.
 
 [00:57:25] Art Bell:  
-Well, Gordon-Michael, one of the more interesting people that I've interviewed on the subject, would describe his predictive ability this way. He would say, " I could see three. You could think of it this way: three TV screens, and of those three, one would be perhaps brighter, sharper, more contrast, even in color, compared to the other two, which were there, much less likely to occur." And he would look at the brightest one and say, "That's what I think is going to happen," but it's not set in stone, and human will could change it.
+Well, Gordon-Michael, one of the more interesting people that I've interviewed on the subject, would describe his predictive ability this way. He would say, "I could see three. You could think of it this way: three TV screens, and of those three, one would be perhaps brighter, sharper, more contrast, even in color, compared to the other two, which were there, much less likely to occur." And he would look at the brightest one and say, "That's what I think is going to happen," but it's not set in stone, and human will could change it.
 
 [00:58:06] Alan Vaughan:  
 Yeah, well, I think he's correct in that. Of course, people perceive these images somewhat differently. I sometimes will see pictures in my mind. Sometimes I'll hear things like when I five years ago when I was somebody asked me about Russia and what's going to happen leader of Russia, and I saw that a picture of a riot. But I heard, oh, it's going to be in October. There's going to be, there're going to be riots, and that's in fact what happened. And then the name Yevgeny came to me, and I had studied Russian years ago, so as such an uncommon name, I knew that's got to be right. And he's going to be taking over for Yeltsin, and now this has happened.
@@ -877,7 +877,7 @@ Right, back now to Dr. Alan Vaughan. And Dr. Vaughan, I, at the risk of boring m
 Okay.
 
 [01:09:16] Art Bell:  
-I've been in radio all my adult life, and even prior to being an adult, I was in radio. I've always been in radio, and this was when I was in Santa Barbara. I lived once in Santa Barbara. Worked for KDB at that time, a radio station in Santa Barbara, and I lived in a garden type apartment, and I would come home pretty much banker's hours and in the evening and watch the news. Anybody in my business has got to watch the news. So I'd watch the evening news religiously. Now, my apartment had a sliding glass door that looked out on the street, and for safety's sake, I would park my car on the street directly in front of my sliding glass door, and the curtain was drawn. And I had come home one night to was sitting there watching the news, and all of a sudden, the only way I can describe this is it came at me in strong waves, kind of like ocean waves, you know, cresting and breaking over your head. It was so strong, the feeling was somebody's about to hit your car. And here I am in the middle of the news, and I said something I can't. I said, oh shoot! Actually, I said something else, but it was so strong and compelling that I got up and I went over and I opened the curtain. I looked out. There's my car and everything's cool, and I say, boy, that was dumb, and I go back to the news and I sit down. And as soon as I sit down, here it comes again. Just wave after wave after wave, so strong. This time I said something even stronger, which I won't even. I won't go there, and I got back up and I went over to the pulled the curtain aside, opened the sliding door, and I looked at my car. It's okay, and as I was standing there looking at my car, trying to be sure it was all in one piece, feeling stupid, here comes this guy down the sidewalk, walks down the sidewalk, gets into the car in front of mine, puts it in reverse, and slams into my car while I'm watching. Now, it freaked me out so badly that I fell to my knees. I literally fell to my knees in some kind of shock. But I collected myself enough to get up and yell out, " I, hey, I saw that." He said, " I'm stopping. I'm stopping." But that, I mean, there was no question about that. That was a case of precognition. I have never had it previously. I've never had it since. I don't know what brought it on. I wouldn't know how to repeat it. But there you are.
+I've been in radio all my adult life, and even prior to being an adult, I was in radio. I've always been in radio, and this was when I was in Santa Barbara. I lived once in Santa Barbara. Worked for KDB at that time, a radio station in Santa Barbara, and I lived in a garden type apartment, and I would come home pretty much banker's hours and in the evening and watch the news. Anybody in my business has got to watch the news. So I'd watch the evening news religiously. Now, my apartment had a sliding glass door that looked out on the street, and for safety's sake, I would park my car on the street directly in front of my sliding glass door, and the curtain was drawn. And I had come home one night to was sitting there watching the news, and all of a sudden, the only way I can describe this is it came at me in strong waves, kind of like ocean waves, you know, cresting and breaking over your head. It was so strong, the feeling was somebody's about to hit your car. And here I am in the middle of the news, and I said something I can't. I said, oh shoot! Actually, I said something else, but it was so strong and compelling that I got up and I went over and I opened the curtain. I looked out. There's my car and everything's cool, and I say, boy, that was dumb, and I go back to the news and I sit down. And as soon as I sit down, here it comes again. Just wave after wave after wave, so strong. This time I said something even stronger, which I won't even. I won't go there, and I got back up and I went over to the pulled the curtain aside, opened the sliding door, and I looked at my car. It's okay, and as I was standing there looking at my car, trying to be sure it was all in one piece, feeling stupid, here comes this guy down the sidewalk, walks down the sidewalk, gets into the car in front of mine, puts it in reverse, and slams into my car while I'm watching. Now, it freaked me out so badly that I fell to my knees. I literally fell to my knees in some kind of shock. But I collected myself enough to get up and yell out, "I, hey, I saw that." He said, "I'm stopping. I'm stopping." But that, I mean, there was no question about that. That was a case of precognition. I have never had it previously. I've never had it since. I don't know what brought it on. I wouldn't know how to repeat it. But there you are.
 
 [01:12:09] Alan Vaughan:  
 Well, it's certainly an excellent example of spontaneous premonition. But you sense that coming as energy waves, right?
@@ -1033,7 +1033,7 @@ Well, I have again. Neil Slade came on. It all began with this cloud busting thi
 Yeah.
 
 [01:21:23] Art Bell:  
-You go out and you concentrate on one cloud and you try literally with your mind to punch a hole in it. And I had a million emails and faxes of people who tried it and said, " Oh my God, it worked! I was able to sit there and concentrate and virtually pick out a cloud and punch a hole in it." That is what I guess.
+You go out and you concentrate on one cloud and you try literally with your mind to punch a hole in it. And I had a million emails and faxes of people who tried it and said, "Oh my God, it worked! I was able to sit there and concentrate and virtually pick out a cloud and punch a hole in it." That is what I guess.
 
 [01:21:45] Alan Vaughan:  
 I've heard that story so many times myself. I think there must be something to it.
@@ -1054,7 +1054,7 @@ Well, I think there. It depends on what you're trying to do. I think that that f
 Well, weather modifications,
 
 [01:23:42] Alan Vaughan:  
-Yeah, but with a group of people, there's no one person who takes responsibility. I'll have to say that I cannot think of experimental situations in the laboratory, experiments in the laboratory that have really done much in this area. You know, there's the tradition in spiritualism. I write about in my book Doorways to Higher Consciousness, where a group of people who sit regularly over years are able to build up the energy so that entities can materialize from another dimension, and you know everybody can see them. But you know, you get people on a bus and ask them, " Would you please, you know, materialize some entity?" Nothing's going to happen. And so it seems that like it takes a lot of mental discipline to do this. And in the process of learning that mentalism or that that discipline, one also learns how to harmonize with the universe.
+Yeah, but with a group of people, there's no one person who takes responsibility. I'll have to say that I cannot think of experimental situations in the laboratory, experiments in the laboratory that have really done much in this area. You know, there's the tradition in spiritualism. I write about in my book Doorways to Higher Consciousness, where a group of people who sit regularly over years are able to build up the energy so that entities can materialize from another dimension, and you know everybody can see them. But you know, you get people on a bus and ask them, "Would you please, you know, materialize some entity?" Nothing's going to happen. And so it seems that like it takes a lot of mental discipline to do this. And in the process of learning that mentalism or that that discipline, one also learns how to harmonize with the universe.
 
 [01:24:50] Art Bell:  
 All right, doctor.
@@ -1126,19 +1126,19 @@ You know, Jeffrey's group, and it happened when the news media started talking a
 Yes.
 
 [01:33:06] Alan Vaughan:  
-And a friend next day, a friend asked me about this, and I got this tremendous feeling in my solar plexus, and I said, " No, he's not going to be impeached. He's not going to resign." And furthermore, Ken Starr is going to be compared with Joseph McCarthy, and a witch hunt that backfires.
+And a friend next day, a friend asked me about this, and I got this tremendous feeling in my solar plexus, and I said, "No, he's not going to be impeached. He's not going to resign." And furthermore, Ken Starr is going to be compared with Joseph McCarthy, and a witch hunt that backfires.
 
 [01:33:27] Art Bell:  
 Well, that is exactly what's been happening.
 
 [01:33:29] Alan Vaughan:  
-And you know, recently the Los Angeles Times did a story called " Sexual McCarthyism." Alan Dershowitz, the Harvard law scholar, wrote a book just out called " Sexual McCarthyism" about Ken Starr and Clinton.
+And you know, recently the Los Angeles Times did a story called "Sexual McCarthyism." Alan Dershowitz, the Harvard law scholar, wrote a book just out called "Sexual McCarthyism" about Ken Starr and Clinton.
 
 [01:33:45] Art Bell:  
 Well, you sure hit that one on the nose. I had another prophet on the program who said that, who obviously missed this one, said that I think President Clinton would be like a man falling off a cliff, hitting each outcropping as he fell. That doesn't seem to be the way it's turning out at all.
 
 [01:34:03] Alan Vaughan:  
-No, it's interesting. You know, Ken Starr was interviewed tonight by Diane Sawyer. He looked a little uncomfortable when she was asking some of those questions, like, " Can I interview you about your sex life?" But Diane,
+No, it's interesting. You know, Ken Starr was interviewed tonight by Diane Sawyer. He looked a little uncomfortable when she was asking some of those questions, like, "Can I interview you about your sex life?" But Diane,
 
 [01:34:18] Art Bell:  
 I didn't see that.
@@ -1150,7 +1150,7 @@ Oh, it's priceless.
 Must have been priceless.
 
 [01:34:24] Alan Vaughan:  
-A wonderful expression. But at any rate, you know, this is coming to a head very soon in Congress. The experts are now saying, " Well, gee, the Republicans haven't got the votes to push an impeachment through, so maybe they'll settle for something else."
+A wonderful expression. But at any rate, you know, this is coming to a head very soon in Congress. The experts are now saying, "Well, gee, the Republicans haven't got the votes to push an impeachment through, so maybe they'll settle for something else."
 
 [01:34:39] Art Bell:  
 Well,
@@ -1168,7 +1168,7 @@ She got more money out of it than anybody. Probably the wages of sin aren't they
 So you have that one on the record, and that one appears.
 
 [01:35:12] Alan Vaughan:  
-Yeah, now there's one published in my book, Doorways to Higher Consciousness. This came out this year. You know the chapter on prophecy. It first began in 1986 when I had a client here in Los Angeles who asked me, " When will there be a really big earthquake?"
+Yeah, now there's one published in my book, Doorways to Higher Consciousness. This came out this year. You know the chapter on prophecy. It first began in 1986 when I had a client here in Los Angeles who asked me, "When will there be a really big earthquake?"
 
 [01:35:31] Art Bell:  
 The big one.
@@ -1216,13 +1216,13 @@ Yeah, so I mean, I don't feel there's a need to panic about it, but now as to th
 So you're getting out of Dodge.
 
 [01:37:27] Alan Vaughan:  
-Well, I mean, this was arranged by the Inner Voyage people. It might be happening then, though a friend who talks with my spirit guide, Li Sung, says that Li Sung talked to one of his advisors. He said, " Oh no, it's going to happen in December. December nineteenth or something." So we'll see. I'm actually going to wait until December next month and then take another look at this whole thing to see what details I can.
+Well, I mean, this was arranged by the Inner Voyage people. It might be happening then, though a friend who talks with my spirit guide, Li Sung, says that Li Sung talked to one of his advisors. He said, "Oh no, it's going to happen in December. December nineteenth or something." So we'll see. I'm actually going to wait until December next month and then take another look at this whole thing to see what details I can.
 
 [01:37:59] Art Bell:  
 When you say take another look, do you go into a state of meditation to achieve that?
 
 [01:38:03] Alan Vaughan:  
-Well, yeah, it's a state of heightened consciousness in which I. One of my favorite techniques is merging consciousness with another person and kind of read their future, because it's hard to do it myself. And so the thing that they'll pay attention to, then I can bring to pretty accurately. And of course, there's another measure as well. If people in Southern California start having dreams about a major earthquake, then we can be fairly certain it's coming close. And this has been documented. Oh, there was a in 1967 there was a coal tip in the town of little town of Aberfan in Wales came down and buried the schoolhouse. All those kids were killed, but there were a number of people who had premonitions of this, mostly in dreams, including one kid who died, who told his mother the night before, " I saw something black coming down over the schoolhouse." She says, " Never mind, just go off to school." You know. But at any rate, this we seem to operate, especially in our dreams, to detect any possible dangers. It's part of our hereditary evolutionary skills.
+Well, yeah, it's a state of heightened consciousness in which I. One of my favorite techniques is merging consciousness with another person and kind of read their future, because it's hard to do it myself. And so the thing that they'll pay attention to, then I can bring to pretty accurately. And of course, there's another measure as well. If people in Southern California start having dreams about a major earthquake, then we can be fairly certain it's coming close. And this has been documented. Oh, there was a in 1967 there was a coal tip in the town of little town of Aberfan in Wales came down and buried the schoolhouse. All those kids were killed, but there were a number of people who had premonitions of this, mostly in dreams, including one kid who died, who told his mother the night before, "I saw something black coming down over the schoolhouse." She says, "Never mind, just go off to school." You know. But at any rate, this we seem to operate, especially in our dreams, to detect any possible dangers. It's part of our hereditary evolutionary skills.
 
 [01:39:28] Art Bell:  
 I always ask people like yourself whether you think that we have always had this ability. In fact, whether long ago, when we were more spiritual, closer to the earth, this ability was more pronounced and or whether in the process of evolution, if that's what you believe, we are increasingly becoming more psychic.
@@ -1234,10 +1234,10 @@ Well, I mean, there hasn't been any serious evolution, you know, biologically fo
 Yes,
 
 [01:40:12] Alan Vaughan:  
-I think indicates a very ancient origin. And my theory about it is that the people, our ancestors, who had dreams about being attacked by a tiger and woke up and ran or you know climbed in a tree or something, they're the ones who survived when the tiger attacked, the people who said, " Oh, it's just a dream," they were the ones that got eaten.
+I think indicates a very ancient origin. And my theory about it is that the people, our ancestors, who had dreams about being attacked by a tiger and woke up and ran or you know climbed in a tree or something, they're the ones who survived when the tiger attacked, the people who said, "Oh, it's just a dream," they were the ones that got eaten.
 
 [01:40:36] Art Bell:  
-Funny thing about dreams is, though, even in Los Angeles, large as the area is, a lot of people might have dreams about an earthquake, and they'd wake up in the morning and say, " Damn, what a nightmare!" No, thank you. And you know, by the time they've had their second cup of coffee, they've already forgotten about it. So
+Funny thing about dreams is, though, even in Los Angeles, large as the area is, a lot of people might have dreams about an earthquake, and they'd wake up in the morning and say, "Damn, what a nightmare!" No, thank you. And you know, by the time they've had their second cup of coffee, they've already forgotten about it. So
 
 [01:40:53] Alan Vaughan:  
 There are some people though who do maintain a tiny, tiny percentage dream diaries. I work with a group here in Santa Monica. We meet every other Tuesday. It's part of the Intuition Network's InReaching Intuition local groups, and so we keep track of our dreams and we share them and discuss them. And of course, there's the Association for the Study of Dreams. It's all over the world now, and so there are people who do monitor dreams. But it's still a very small, tiny thing. But you know, it's especially people who have a track record, have a history of premonitions and dreams, or other ways too. When they begin to feel nervous, when they begin to have dreams of something in their own life being affected by earthquakes, that's the time to listen very carefully.
@@ -1330,7 +1330,7 @@ Yeah. Well,
 Let's see if we can prove it.
 
 [01:45:22] Alan Vaughan:  
-I recall now some scientists, earthquake scientists, felt confident finally that oh, if a certain area earthquake would repeat every 16 years, so they said, " Oh, yeah." They cleared out the area. Nothing happened.
+I recall now some scientists, earthquake scientists, felt confident finally that oh, if a certain area earthquake would repeat every 16 years, so they said, "Oh, yeah." They cleared out the area. Nothing happened.
 
 [01:45:38] Art Bell:  
 Nothing happened,
@@ -1390,7 +1390,7 @@ Oh yeah, well, in January, a client of mine asked me about the market, and I sai
 I see.
 
 [01:52:26] Alan Vaughan:  
-Yeah, somebody sent me a paper, of these stock report things, it said, dated I think in December. They said, " Oh yeah, the Dow is going down to 5,800." Well, it just hit 9,300 now.
+Yeah, somebody sent me a paper, of these stock report things, it said, dated I think in December. They said, "Oh yeah, the Dow is going down to 5,800." Well, it just hit 9,300 now.
 
 [01:52:41] Art Bell:  
 Yes, it did.
@@ -1507,7 +1507,7 @@ But the control will come from an external source.
 Yeah, people may not be aware of it. Why wouldn't say the control? Well, it's a new technology. I call it alien mind technology. We already have the latent powers; they're just going to be awakening what we already have within us, but don't use.
 
 [01:58:52] Art Bell:  
-Let me read you something I got, if I might. It is entitled " What Would Happen If the Magnetic Field of the Earth Suddenly Changed?" If the magnetic field of the Earth suddenly changed, and this does, science knows, happen naturally every 250,000 years or so, the consequences would be fascinating for life. We can see from the fossil record that the past field changes had no significant effect on living organisms. This is most curious because the field reversal, north magnetic pole shifting to Antarctica and the south magnetic pole shifting to the Arctic region in the northern hemisphere, one might expect the field to go to zero strength for a century or so. This would allow cosmic rays to freely penetrate the Earth's surface, causing mutations. We also know from studies of the sun's magnetic dynamo that this phenomenon can change abruptly, as it did during the quote Little Ice Age end quote on the Earth a few hundred years ago. There were no sunspots. Repeat, no sunspots observed on the sun for fifty years or so. Then, rather abruptly, the familiar eleven-year cycle began over the course of a few decades. So, a lot of people feel that what we know or think of, or science thinks of, as ongoing and a very slow evolution of humankind is not, in fact, that at all. That it occurs very rapidly when there is a sudden eruption from the sun and the Earth is irradiated, and there are mutations which we now think of as evolution. Does that sound reasonable?
+Let me read you something I got, if I might. It is entitled "What Would Happen If the Magnetic Field of the Earth Suddenly Changed?" If the magnetic field of the Earth suddenly changed, and this does, science knows, happen naturally every 250,000 years or so, the consequences would be fascinating for life. We can see from the fossil record that the past field changes had no significant effect on living organisms. This is most curious because the field reversal, north magnetic pole shifting to Antarctica and the south magnetic pole shifting to the Arctic region in the northern hemisphere, one might expect the field to go to zero strength for a century or so. This would allow cosmic rays to freely penetrate the Earth's surface, causing mutations. We also know from studies of the sun's magnetic dynamo that this phenomenon can change abruptly, as it did during the quote Little Ice Age end quote on the Earth a few hundred years ago. There were no sunspots. Repeat, no sunspots observed on the sun for fifty years or so. Then, rather abruptly, the familiar eleven-year cycle began over the course of a few decades. So, a lot of people feel that what we know or think of, or science thinks of, as ongoing and a very slow evolution of humankind is not, in fact, that at all. That it occurs very rapidly when there is a sudden eruption from the sun and the Earth is irradiated, and there are mutations which we now think of as evolution. Does that sound reasonable?
 
 [02:00:42] Alan Vaughan:  
 That's very intriguing.
@@ -1564,7 +1564,7 @@ Yes, I think that we'll be able to combat them, to limit them, to stop them from
 So then, you too believe that we virtually create our own realities.
 
 [02:04:42] Alan Vaughan:  
-Absolutely, and I think it's not just a metaphor. I believe I wrote about this in my book, " Incredible Coincidence: The Baffling World of Synchronicity."
+Absolutely, and I think it's not just a metaphor. I believe I wrote about this in my book, "Incredible Coincidence: The Baffling World of Synchronicity."
 
 [02:04:50] Art Bell:  
 How many books have you written?
@@ -1582,7 +1582,7 @@ But that one's still in print, Ballantine. But I presented a you know basic theo
 Yes, indeed.
 
 [02:05:30] Alan Vaughan:  
-They found that when people were trying to use psychokinesis, trying to influence a computer, that each individual would have his own what they call a signature. I had called it a mindprint. You know, so you could look at the data and say, " Oh yeah, Susie did this one."
+They found that when people were trying to use psychokinesis, trying to influence a computer, that each individual would have his own what they call a signature. I had called it a mindprint. You know, so you could look at the data and say, "Oh yeah, Susie did this one."
 
 [02:05:50] Art Bell:  
 That's right.
@@ -1612,7 +1612,7 @@ They've they in Austria early this year. They did an experiment in teleportation
 You know, IBM is working on it too.
 
 [02:07:01] Alan Vaughan:  
-But when I give a lecture on this sort of thing, I ask people, " Have you ever had such an experience?" And it's interesting that will say, " Well, I never wanted to talk about this before because people would think I'm nuts." But then, you know, they describe something. A friend of mine, for instance, was being interviewed on a radio show by a skeptic. She's an intuitive and also a PhD, and she got so flustered that that pendant around her neck vanished, and her husband was looking for it. Another a woman friend was looking for it, and it stayed vanished for about five minutes, and then boom, it was back. You know, it's not the sort of thing you tell people at a scientific meeting to gain their confidence.
+But when I give a lecture on this sort of thing, I ask people, "Have you ever had such an experience?" And it's interesting that will say, "Well, I never wanted to talk about this before because people would think I'm nuts." But then, you know, they describe something. A friend of mine, for instance, was being interviewed on a radio show by a skeptic. She's an intuitive and also a PhD, and she got so flustered that that pendant around her neck vanished, and her husband was looking for it. Another a woman friend was looking for it, and it stayed vanished for about five minutes, and then boom, it was back. You know, it's not the sort of thing you tell people at a scientific meeting to gain their confidence.
 
 [02:07:48] Art Bell:  
 No, it's true,
@@ -1642,7 +1642,7 @@ Well, I can recall I once I gave a lecture at a school in the Bay Area high scho
 Yes.
 
 [02:09:20] Alan Vaughan:  
-And after the lecture, it was late, and my wife and I were she was driving. I don't drive. It was after midnight. We're going back to our hotel, and for no particular reason, I said, " Oh, let's turn left here," although the light was green. And suddenly, through that intersection, a car came about 50 miles an hour. And if we'd been in that intersection, we I wouldn't be talking to you. I was sense of relief. I said, " Oh, there was my accident, and it happened in the you know about ten minutes after."
+And after the lecture, it was late, and my wife and I were she was driving. I don't drive. It was after midnight. We're going back to our hotel, and for no particular reason, I said, "Oh, let's turn left here," although the light was green. And suddenly, through that intersection, a car came about 50 miles an hour. And if we'd been in that intersection, we I wouldn't be talking to you. I was sense of relief. I said, "Oh, there was my accident, and it happened in the you know about ten minutes after."
 
 [02:09:53] Art Bell:  
 Again, that brings up an awful lot of questions about the nature of time. Very quickly, time travel will it be possible eventually? Yes or no?
@@ -1666,7 +1666,7 @@ Yes, well, if you understand that our reality, as we perceive it, the solid, con
 Yes. Yes.
 
 [02:15:25] Alan Vaughan:  
-That is often a good way to kind of tune in to the right era, and it's like watching a movie in your head, say of the past, and you can describe many details. Some people will have dreams about this. Now, when it comes to going into the future. Again, we can do that through dreams, but we can also do it in our waking state. An exercise that I often do with people is to take them into the future and then look back and see how they got there. For instance, oh, you know, I had a babysitter. I was living in San Francisco. She had a PhD in theater, but she was out of work. And I said, " All right, I'm going to take you into the future. You know, a year in the future. Are you looking back? What are you doing?" And she said, " Oh, oh, I've got a grant from a foundation. I'm teaching kids how to act." And this strange look came over her face. She said, " I never thought of that." And so, she applied for a grant at a foundation, got it, and started teaching kids theater. This can be a very practical kind of time travel.
+That is often a good way to kind of tune in to the right era, and it's like watching a movie in your head, say of the past, and you can describe many details. Some people will have dreams about this. Now, when it comes to going into the future. Again, we can do that through dreams, but we can also do it in our waking state. An exercise that I often do with people is to take them into the future and then look back and see how they got there. For instance, oh, you know, I had a babysitter. I was living in San Francisco. She had a PhD in theater, but she was out of work. And I said, "All right, I'm going to take you into the future. You know, a year in the future. Are you looking back? What are you doing?" And she said, "Oh, oh, I've got a grant from a foundation. I'm teaching kids how to act." And this strange look came over her face. She said, "I never thought of that." And so, she applied for a grant at a foundation, got it, and started teaching kids theater. This can be a very practical kind of time travel.
 
 [02:16:42] Art Bell:  
 Friend of mine, by the way, harkening back to dream diaries.
@@ -1696,7 +1696,7 @@ Oh, he's had dreams about Cleveland.
 No, he's had dreams about Santa Monica.
 
 [02:17:15] Alan Vaughan:  
-Oh, oh, oh! I see. Well, well, you know it's interesting because, although I've been here just over a year in the Santa Monica area, when I was a kid, about eight years old, I had this repeating dream about some fantasy magical land, and there was it was by the ocean, and there was a big Ferris wheel, and a merry-go-round, and it was wonderful. And then when I moved to Santa Monica, I looked, I went down to the pier, and I looked at the Ferris wheel, I looked at the merry-go-round, I thought, " Oh, I'm finally here in my magical land." So I was dreaming about events, you know, over 50 years in the future, so I think everyone is capable of this kind of time travel, and that we, I think, we're restricted only by our thoughts about reality. We kind of put a straitjacket on ourselves, and we're brought up that way. It's not nice to time travel, you know, because it. Well, when we're kids, you know, the teachers want us to pay attention to the schoolwork and so on. We can't do that if we're daydreaming about being in the future or being in the past or whatever. But we're able to do this. No, though I expect your question was: Will we have an apparatus that anybody could step into without any mental training at all.
+Oh, oh, oh! I see. Well, well, you know it's interesting because, although I've been here just over a year in the Santa Monica area, when I was a kid, about eight years old, I had this repeating dream about some fantasy magical land, and there was it was by the ocean, and there was a big Ferris wheel, and a merry-go-round, and it was wonderful. And then when I moved to Santa Monica, I looked, I went down to the pier, and I looked at the Ferris wheel, I looked at the merry-go-round, I thought, "Oh, I'm finally here in my magical land." So I was dreaming about events, you know, over 50 years in the future, so I think everyone is capable of this kind of time travel, and that we, I think, we're restricted only by our thoughts about reality. We kind of put a straitjacket on ourselves, and we're brought up that way. It's not nice to time travel, you know, because it. Well, when we're kids, you know, the teachers want us to pay attention to the schoolwork and so on. We can't do that if we're daydreaming about being in the future or being in the past or whatever. But we're able to do this. No, though I expect your question was: Will we have an apparatus that anybody could step into without any mental training at all.
 
 [02:18:48] Art Bell:  
 Do you imagine that?
@@ -1741,7 +1741,7 @@ Aha! Aha! Finally, somebody who says that. I have interviewed. I can't tell you 
 Oh, I heard you tell it. I think the good story.
 
 [02:20:25] Art Bell:  
-Good, good, good. I'm glad I don't have to retell it. But almost inevitably, every guest who comes on the program, I will ask, " Look, isn't it? Isn't there some danger?" And they all inevitably say, " Oh no, no, no danger."
+Good, good, good. I'm glad I don't have to retell it. But almost inevitably, every guest who comes on the program, I will ask, "Look, isn't it? Isn't there some danger?" And they all inevitably say, "Oh no, no, no danger."
 
 [02:20:43] Alan Vaughan:  
 Well, I recall when I first got interested in that phenomenon, oh many years ago, and I talked with three people who, one after the other, now I didn't know each other, who'd had their out of body experiences during dreams and all three of them said that there were these dark entities that were trying to get into their body.
@@ -1816,7 +1816,7 @@ Oh, I see. It must be from an expert on Satanism. I have no idea.
 Could be. Do you hear that frequently?
 
 [02:24:14] Alan Vaughan:  
-Well, I have, yeah. Very, very often, people who are in fundamentalist groups, their cults, only know what their leader tells them, and they haven't done any research themselves. And but if you read Saint Paul's letters to the Corinthians, he talks about at great length the value of prophecy and urges every Christian to learn how to prophesy, he feels of the gifts of spirit. Now, of course, I write about this in my book, my new book, " Doorways to Higher Consciousness," published by Celest Press. But it's as if we're dedicated to St. Paul's view that by learning to prophesy, we can ennoble people. That was the practice in the early Christian Church, and every member of the group was expected to do this. And it's exactly what we call doing a psychic reading today. I mean, he makes it very clear. But there was a second purpose, and that was to convince the skeptics. He would he said, " Well, you can look into the dark secrets of the skeptics and reveal it, and they'll recoil in fear and know that you are in touch with God, that you are channeling the Holy Spirit." Oh, for people who purport to be Christians and deny the precepts of the founder of Christianity, I suggest that they're in total ignorance.
+Well, I have, yeah. Very, very often, people who are in fundamentalist groups, their cults, only know what their leader tells them, and they haven't done any research themselves. And but if you read Saint Paul's letters to the Corinthians, he talks about at great length the value of prophecy and urges every Christian to learn how to prophesy, he feels of the gifts of spirit. Now, of course, I write about this in my book, my new book, "Doorways to Higher Consciousness," published by Celest Press. But it's as if we're dedicated to St. Paul's view that by learning to prophesy, we can ennoble people. That was the practice in the early Christian Church, and every member of the group was expected to do this. And it's exactly what we call doing a psychic reading today. I mean, he makes it very clear. But there was a second purpose, and that was to convince the skeptics. He would he said, "Well, you can look into the dark secrets of the skeptics and reveal it, and they'll recoil in fear and know that you are in touch with God, that you are channeling the Holy Spirit." Oh, for people who purport to be Christians and deny the precepts of the founder of Christianity, I suggest that they're in total ignorance.
 
 [02:25:53] Art Bell:  
 Ah, you believe in God, the Big G?
@@ -2254,7 +2254,7 @@ Oh well, I burned that Ouija board. I do not urge. I urge people not to touch th
 They scare the hell out of me.
 
 [02:52:28] Alan Vaughan:  
-I got possessed by a spirit later, and the spirit stayed in my head for about 24 hours. Just scared the hell out of me. For one thing, I didn't believe in spirits. I didn't know what to do, and finally, my higher self made contact with me and gave me the message. Each of us has a spirit while living. To meddle with the spirits of the dead can lead to possession. And as soon as that was said, I wrote it out, and I felt this incredible energy rising up my body, and it came up to my head and it pushed this possessing entity out of my head, and I could feel the energy rising above my head though. And the person who was with me said, " Oh, your face was so white a moment ago, and now it's so flushed and ruddy, you know, healthy looking," and this experience of extreme well-being came over me. I never felt so good before.
+I got possessed by a spirit later, and the spirit stayed in my head for about 24 hours. Just scared the hell out of me. For one thing, I didn't believe in spirits. I didn't know what to do, and finally, my higher self made contact with me and gave me the message. Each of us has a spirit while living. To meddle with the spirits of the dead can lead to possession. And as soon as that was said, I wrote it out, and I felt this incredible energy rising up my body, and it came up to my head and it pushed this possessing entity out of my head, and I could feel the energy rising above my head though. And the person who was with me said, "Oh, your face was so white a moment ago, and now it's so flushed and ruddy, you know, healthy looking," and this experience of extreme well-being came over me. I never felt so good before.
 
 [02:53:23] Art Bell:  
 Do you believe?

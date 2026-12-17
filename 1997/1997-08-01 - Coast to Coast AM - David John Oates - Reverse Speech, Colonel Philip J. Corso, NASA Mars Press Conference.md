@@ -107,7 +107,7 @@ Correct. Yeah. You know, people need to understand too. I think as you know, whe
 Let me ask you this: you're absolutely right. Back backwards, the Beatles did it. We all know, and a lot of it was actually intentional. How did that aha moment occur for you? And now I can understand how you stumbled into it, but exactly how did you stumble into it? What was the first reversal that really wasn't some intentional back backmasking that you heard, where you sort of stumbled into it?
 
 [00:12:11] David John Oates:  
-Oh well, probably the very first. Well, the very first curiosity moment was my famous example of Neil Armstrong walking on the moon. And I will never forget that because I was actually running a tape backwards. It was a compilation of radio broadcasts over the last fifty years, and there was little snippets here and there. And so I really, and I was running the tape backwards from the beginning, from the end to the beginning. And so I had no idea what was on the forward. And then I suddenly heard amongst the gibberish this very clear phrase: " Man will spacewalk." And I immediately flipped the tape and heard Neil Armstrong walking on the moon, and I'll I will never forget that moment. It was really quite an eye opener.
+Oh well, probably the very first. Well, the very first curiosity moment was my famous example of Neil Armstrong walking on the moon. And I will never forget that because I was actually running a tape backwards. It was a compilation of radio broadcasts over the last fifty years, and there was little snippets here and there. And so I really, and I was running the tape backwards from the beginning, from the end to the beginning. And so I had no idea what was on the forward. And then I suddenly heard amongst the gibberish this very clear phrase: "Man will spacewalk." And I immediately flipped the tape and heard Neil Armstrong walking on the moon, and I'll I will never forget that moment. It was really quite an eye opener.
 
 [00:12:55] Art Bell:  
 So that's actually the first one you ever found.
@@ -152,7 +152,7 @@ You were. I see.
 It was the husband and the wife and myself.
 
 [00:14:56] Art Bell:  
-Ah, huh. And so you had been recording, fooling around, just recording the conversation, and you played some of it back, and you found something that said, " Can you repeat what it said?"
+Ah, huh. And so you had been recording, fooling around, just recording the conversation, and you played some of it back, and you found something that said, "Can you repeat what it said?"
 
 [00:15:07] David John Oates:  
 I, you know what, I can't actually remember. I, you use the famous four-letter word. It was very obvious, and actually, and I've made a. I was telling some of my friends about it the other day, and just commenting on reversals, and I've actually got a reversal here that talks about this specific incident. Really? Yeah, it's not the actual reversal I use, but it talks about this incident. So let me play that now, if I.
@@ -518,7 +518,7 @@ Okay, let's run it again. I can hear very what. Again. Yeah, just in the backgro
 All right. And there's one more.
 
 [00:40:14] David John Oates:  
-One more. Okay, this is one that my one of my students found fairly recently, and I love this one. This is a this is this has come to my reg. This is on my regular playlist now. This is a kid with a dirty diaper, and dad's bringing him the diaper. Here, Ben. I got a diaper for you. Diaper. Yeah. And yeah, when the kid does a diaper, he says, " Help me out." Help me out. Help me out.
+One more. Okay, this is one that my one of my students found fairly recently, and I love this one. This is a this is this has come to my reg. This is on my regular playlist now. This is a kid with a dirty diaper, and dad's bringing him the diaper. Here, Ben. I got a diaper for you. Diaper. Yeah. And yeah, when the kid does a diaper, he says, "Help me out." Help me out. Help me out.
 
 [00:40:46] Art Bell:  
 Oh, that's great, David.
@@ -536,7 +536,7 @@ Yeah, yeah. They're all you know. They all have that. They all have that same on
 If you have any more children, let's get it in now. We've got about a minute or so.
 
 [00:41:20] David John Oates:  
-Okay, this is an Australian example. It's two kids playing, and the one of the one child notices an inoculation mark on the other kid's arm and says, " Do you have an injection?". He has injection, but what to do? Much better. And backwards, she says, "I hated them. I hated them. I hated them." And that's a very clear example, you know, and just a natural reaction for a young child to have. I don't like these injections. Please don't give them to me.
+Okay, this is an Australian example. It's two kids playing, and the one of the one child notices an inoculation mark on the other kid's arm and says, "Do you have an injection?". He has injection, but what to do? Much better. And backwards, she says, "I hated them. I hated them. I hated them." And that's a very clear example, you know, and just a natural reaction for a young child to have. I don't like these injections. Please don't give them to me.
 
 [00:41:56] Art Bell:  
 Of course, David. I've got to ask why sort of ethereal sound? This, you know, you can take two tapes and you can phase them together, and you can get a sound that is very much approximates that. What do you think we've got going on
@@ -590,7 +590,7 @@ And that is why reverse speech begins before forward speech.
 All right. So if you have any more children or any more cool infants.
 
 [00:50:28] David John Oates:  
-Well, yeah. Look, I've got a couple I want to play. Let's just play this one first. You're singing now, baby. No, we are going to sing. And that's just a mum and child chatting away. And backwards, the child says, " Our mummies sweet." Our mummies sweet.
+Well, yeah. Look, I've got a couple I want to play. Let's just play this one first. You're singing now, baby. No, we are going to sing. And that's just a mum and child chatting away. And backwards, the child says, "Our mummies sweet." Our mummies sweet.
 
 [00:50:46] Art Bell:  
 Aww.
@@ -620,7 +620,7 @@ And this is my daughter when she was six, and she had run away from home suppose
 I'm not sure.
 
 [00:51:58] David John Oates:  
-Okay, let me. Well, it says, " Daddy never knew."
+Okay, let me. Well, it says, "Daddy never knew."
 
 [00:52:05] Art Bell:  
 Now I hear it. Oh, now it's clear as a bell, David. All right, so we've got to talk about this.
@@ -629,7 +629,7 @@ Now I hear it. Oh, now it's clear as a bell, David. All right, so we've got to t
 Yes.
 
 [00:52:15] Art Bell:  
-People will frequently say, " Unless David tells us what it is, we won't hear it."
+People will frequently say, "Unless David tells us what it is, we won't hear it."
 
 [00:52:21] David John Oates:  
 Yes.
@@ -802,7 +802,7 @@ Okay, very diplomatic. The reversal occurs in this forward section.
 A gracious goodbye to an outgoing administration.
 
 [01:02:08] David John Oates:  
-And backwards he says, " You're fired."
+And backwards he says, "You're fired."
 
 [01:02:13] Unknown Speaker 1 (recording):  
 You're fired. You're fired.
@@ -850,19 +850,19 @@ That's very clear. Now, let's try it one last time at regular reverse speed. Lie
 Lie to you. Okay. I don't take any money from anyone. This is the fun, Billie. This is the fun, Billie. This is the fun, Billie. I mean, you know, you tell me that's not there. I mean, you know, I mean, and what you've got to do is you've got to follow this through and listen for the vowels, listen for the con, consonants, count out the syllables, check it all out. Does it linguistically meet the requirements that that phrase should sound? All right. If it does, document it.
 
 [01:04:27] Art Bell:  
-Yes, and one more thing, David, hang tight. Any of you can try this at home. In other words, there's no magic here. You can do this with a computer. You can do it with a tape recorder. Try it yourself. And I've had hundreds of faxes from people who said, " Well, I didn't believe it, but I began to try it myself. My ears suddenly came alive, and it's as real can be." That's been the majority of the audience that's responded. More reverse speech, Colonel Corso, coming up.
+Yes, and one more thing, David, hang tight. Any of you can try this at home. In other words, there's no magic here. You can do this with a computer. You can do it with a tape recorder. Try it yourself. And I've had hundreds of faxes from people who said, "Well, I didn't believe it, but I began to try it myself. My ears suddenly came alive, and it's as real can be." That's been the majority of the audience that's responded. More reverse speech, Colonel Corso, coming up.
 
 [01:07:00] Art Bell:  
 Well, finally, somebody with a little compassion. Art, on behalf of my Panasonic fax machine, I extend its deepest sympathy on your recent loss. The relationship I have with my fax is only exceeded by my attachment to one of my boats, which best can be described as mechanical mania of the highest vesselized order. Truly indescribable symbiotic interaction that is platonic, but nevertheless compelling. So, in memorial to your once viable, reliable HP 950, a contribution has been made in its name to the International Society for the Prevention of Overload and Other Abuse of Facsimile Devices, the Swedish Division. Thank you for so much understanding, Darrell in Los Angeles. Nobody but you could truly understand the significance and the size of my loss. Back to David Oates and reverse speech, Colonel Corso. Just about straight ahead.
 
 [01:09:40] Art Bell:  
-The man who runs the Arizona chapter, actually the Phoenix chapter of the Art Bell Club, Barry Young, KFYI, and a wonderful job he does down there too. Apparently, has had comments on reverse speech because I just got this fax over my new but yet unloved machine. It says, " Hey Art, last week on the Doctor Science show, Barry Young explained that reverse speech is just the mind trying to make order out of chaos. In essence, he said it's all just the imagination." Please ask David how often supposed people of science-that's in quotes-have this denial reaction. David.
+The man who runs the Arizona chapter, actually the Phoenix chapter of the Art Bell Club, Barry Young, KFYI, and a wonderful job he does down there too. Apparently, has had comments on reverse speech because I just got this fax over my new but yet unloved machine. It says, "Hey Art, last week on the Doctor Science show, Barry Young explained that reverse speech is just the mind trying to make order out of chaos. In essence, he said it's all just the imagination." Please ask David how often supposed people of science-that's in quotes-have this denial reaction. David.
 
 [01:10:30] David John Oates:  
-Yes, sir. Well, I'd say that more often than not, unfortunately, many people will immediately dismiss it. And the sad part about all of that is that I've never come across anyone who has dismissed it yet who has not done some serious looking at it. And all that one has to do is to run a tape in reverse, and within, I guarantee, within thirty minutes, you will find something that will make you radically change your mind. And I can think of a classic example about this. We get phone calls to our office all the time. People who find reversals. And one man said he went to his friend's house, and the friend had the machine. He was explaining what reverse speech was, and he picked up the tape player and said, " This is a load of rubbish. What is this all about?" Or words to that effect. And he played it back, and the very first thing he heard was, " I'm so cynical." And he said, " I wasn't cynical after that."
+Yes, sir. Well, I'd say that more often than not, unfortunately, many people will immediately dismiss it. And the sad part about all of that is that I've never come across anyone who has dismissed it yet who has not done some serious looking at it. And all that one has to do is to run a tape in reverse, and within, I guarantee, within thirty minutes, you will find something that will make you radically change your mind. And I can think of a classic example about this. We get phone calls to our office all the time. People who find reversals. And one man said he went to his friend's house, and the friend had the machine. He was explaining what reverse speech was, and he picked up the tape player and said, "This is a load of rubbish. What is this all about?" Or words to that effect. And he played it back, and the very first thing he heard was, "I'm so cynical." And he said, "I wasn't cynical after that."
 
 [01:11:32] Art Bell:  
-All right, somebody send me tapes. I want to reverse Doctor Young, and it says, " P.S. here, P.S. art us is from Rob in Phoenix." He said, " P.S. today on the Doctor Science Show, the face on Mars was revealed to be your face."
+All right, somebody send me tapes. I want to reverse Doctor Young, and it says, "P.S. here, P.S. art us is from Rob in Phoenix." He said, "P.S. today on the Doctor Science Show, the face on Mars was revealed to be your face."
 
 [01:11:50] David John Oates:  
 Well, that explains it. Of course it does. Who else would it be but Art Bell? Yeah. Okay, and you know, I'd like to just quickly state I had the pleasure of speaking at the Art Bell Chat Club in Los Angeles the other Friday night.
@@ -895,7 +895,7 @@ And that's exactly what his reversals are: very simple, very direct, very much t
 I had an instruction book where I made the notes and my report that I gave to the general next morning.
 
 [01:15:29] David John Oates:  
-Okay, he's talking. You know, he was speaks for itself, and then backwards he says, " Sworn the general."
+Okay, he's talking. You know, he was speaks for itself, and then backwards he says, "Sworn the general."
 
 [01:15:35] Philip J. Corso (recording):  
 The general.
@@ -982,7 +982,7 @@ Now this reversal was extremely interesting because it connects back to reversal
 Of course.
 
 [01:18:27] David John Oates:  
-Yeah, this reversal said, " See, it's your friends," and it's exactly the same, almost identical reversal I found on Victor's. They are our friends. Yeah, your friends.
+Yeah, this reversal said, "See, it's your friends," and it's exactly the same, almost identical reversal I found on Victor's. They are our friends. Yeah, your friends.
 
 [01:18:39] Art Bell:  
 Yeah, your friends.
@@ -1015,10 +1015,10 @@ Yes, it does.
 Yeah, and a lot of his reversals are very simple. There's really no need for an explanation. This one, this is an amusing one. This one here had me laughing. He was talking about his relationship with General Trudeau.
 
 [01:20:28] Philip J. Corso (recording):  
-Oh boy. Later on, he used to joke a lot when he come into my office and he say, " Where's Corso's junk file? Where's nut file? Because the items are actually on my desk and they look like I picked them out of a wastepaper or something."
+Oh boy. Later on, he used to joke a lot when he come into my office and he say, "Where's Corso's junk file? Where's nut file? Because the items are actually on my desk and they look like I picked them out of a wastepaper or something."
 
 [01:20:42] David John Oates:  
-And he's just reminiscing. Sure. Backwards, he says, " I set him off once in a while."
+And he's just reminiscing. Sure. Backwards, he says, "I set him off once in a while."
 
 [01:20:49] Philip J. Corso (recording):  
 I'll set him off once in a while.
@@ -1123,7 +1123,7 @@ Project Rainbow was von Neumann's, John von Neumann's project,
 And the back was. He says Neumann knows it all. Neumann knows it all. Neumann knows it all. Very clear.
 
 [01:25:26] Art Bell:  
-You know, I David, I'm sorry. I get so astounded that I sometimes walk on the second version because I'm sitting here going, " Oh my God, I can't stop myself." Please give it, give us that again, forward and reverse.
+You know, I David, I'm sorry. I get so astounded that I sometimes walk on the second version because I'm sitting here going, "Oh my God, I can't stop myself." Please give it, give us that again, forward and reverse.
 
 [01:25:40] David John Oates:  
 And these things are so clear.
@@ -1150,7 +1150,7 @@ Okay. Yeah. True. A cup of coffee. I can't do it. I'm sorry. Okay, let me get fo
 Ah, there you go, folks. All right, thank you very much, David. Relax. You've done a wonderful job. We will continue with Colonel Corso. Oh my! Ah, that was quite congruous. And when he tries to lie to you don't hear what he tells you to hear, do you? But when he tells you what's really there, you hear it, don't you? Any comments?
 
 [01:28:42] Art Bell:  
-We've got David John Oates, Mister Reverse Speech, with us, the founding father of reverse speech. And what are we doing right now? We're doing reversals on Colonel Philip J. Corso. And what are we getting? Nothing but the absolute truth. Congruent all the way down the line. They are absolutely remarkable. As you heard when he was here live, he sounded like he was telling the truth. Well, guess what? He was. Now, what does that mean? Well, considering the content of what he said, I would say it means quite a bit, wouldn't you? You bet. Anyway, good morning. There is a new UFO picture on the website for you to look at. I don't, you know, I don't send up just any UFO photos. I send up the really good ones, and generally, I send up ones that I have scanned myself. In other words, what I'm telling you is I have the original photograph. This one appeared over Ringgold, Georgia, wherever that is, and some might suggest it would look like a kite, and that would be the only possible explanation. But I believe, with regard to the distance, it obviously is from the photographer, and there is plenty of reference foliage to establish that this object is much too big to be a kite. And I don't think it is easily explained. One other thing about this object: there is substance to the forefront of it. If you look carefully, now some of you no doubt will go down to the pixel level and try and figure this out. But it's a damn good picture, and it's up on the website right now. A sad event in my life is shadowing everything that's happening this morning, and that, of course, is the death of my favorite fax machine in all the world, my Hewlett Packard 950, resting its dead carcass on my rug in the living room at the moment. It was so sad, and so many of you now have since. Well, for example, Art, your loyal listeners feel deeply for you at this time of need. I think, however, the healing process should begin with your telling us about the new machine. I can't do that yet. Take it slowly, he says. Dan in New Orleans, don't rush into it. Just take a deep breath and let it go. Come on, Art. It's important to take this first step. We're all behind you. Good luck, Dan in New Orleans. Then I have an official. I'll hold this one up when I get a chance. Certificate of non-operation. This is to certify that on the first of August in the year 1997, the HP fax machine who owned the human known as Art Bell passed away and went to electronic appliance heaven. It is signed by Janet Reno and Billy Boy, and there is an official seal here, courtesy of Pastor Bradley. And then let's see a new fax. Also from Ken in Colorado says, " Hey Art, Monday, August 4, 1997 is the deadline for station program directors and general managers to submit their votes for the Marconi Award. Good luck and Godspeed." I suppose I should make a campaign promise for all those station PDs and GMs who vote for me. I promise us a special station promo for you all. And I'll have to review what else I can do as time goes on. Anyway, David will be back in a moment, and we will continue with Colonel Corso.
+We've got David John Oates, Mister Reverse Speech, with us, the founding father of reverse speech. And what are we doing right now? We're doing reversals on Colonel Philip J. Corso. And what are we getting? Nothing but the absolute truth. Congruent all the way down the line. They are absolutely remarkable. As you heard when he was here live, he sounded like he was telling the truth. Well, guess what? He was. Now, what does that mean? Well, considering the content of what he said, I would say it means quite a bit, wouldn't you? You bet. Anyway, good morning. There is a new UFO picture on the website for you to look at. I don't, you know, I don't send up just any UFO photos. I send up the really good ones, and generally, I send up ones that I have scanned myself. In other words, what I'm telling you is I have the original photograph. This one appeared over Ringgold, Georgia, wherever that is, and some might suggest it would look like a kite, and that would be the only possible explanation. But I believe, with regard to the distance, it obviously is from the photographer, and there is plenty of reference foliage to establish that this object is much too big to be a kite. And I don't think it is easily explained. One other thing about this object: there is substance to the forefront of it. If you look carefully, now some of you no doubt will go down to the pixel level and try and figure this out. But it's a damn good picture, and it's up on the website right now. A sad event in my life is shadowing everything that's happening this morning, and that, of course, is the death of my favorite fax machine in all the world, my Hewlett Packard 950, resting its dead carcass on my rug in the living room at the moment. It was so sad, and so many of you now have since. Well, for example, Art, your loyal listeners feel deeply for you at this time of need. I think, however, the healing process should begin with your telling us about the new machine. I can't do that yet. Take it slowly, he says. Dan in New Orleans, don't rush into it. Just take a deep breath and let it go. Come on, Art. It's important to take this first step. We're all behind you. Good luck, Dan in New Orleans. Then I have an official. I'll hold this one up when I get a chance. Certificate of non-operation. This is to certify that on the first of August in the year 1997, the HP fax machine who owned the human known as Art Bell passed away and went to electronic appliance heaven. It is signed by Janet Reno and Billy Boy, and there is an official seal here, courtesy of Pastor Bradley. And then let's see a new fax. Also from Ken in Colorado says, "Hey Art, Monday, August 4, 1997 is the deadline for station program directors and general managers to submit their votes for the Marconi Award. Good luck and Godspeed." I suppose I should make a campaign promise for all those station PDs and GMs who vote for me. I promise us a special station promo for you all. And I'll have to review what else I can do as time goes on. Anyway, David will be back in a moment, and we will continue with Colonel Corso.
 
 [01:35:41] Art Bell:  
 Well, all right, back now to David John Oates, and again the reversals you are going to hear now are those of Colonel Philip J. Corso, an 82-year-old man who was in the White House, actually had a file cabinet full of crash debris from Roswell, which he infused into the American industrial machine, producing a lot of what we use today, a lot of the current technology we use today. That is, in a nutshell, his story. He sounded like he was telling the truth when he was on my program, and according to what we have discovered thus far with David Oates, the truth is exactly what we got. Right?
@@ -1237,7 +1237,7 @@ Well, I don't think we'll wreak the court for a while. But anyway, this next one
 Well, we weren't, and maybe I have some intuition not to fund this and start it because we really weren't not in permission to exploit this and develop it.
 
 [01:42:24] David John Oates:  
-Okay, and the reversal simply says, " Dr. Gratzin said not for fun." I'd like to know who Dr. Gratzin is, and it's talks, you know, some advisor. I think they probably had. Dr. Gratzin said not for fun.
+Okay, and the reversal simply says, "Dr. Gratzin said not for fun." I'd like to know who Dr. Gratzin is, and it's talks, you know, some advisor. I think they probably had. Dr. Gratzin said not for fun.
 
 [01:42:38] Art Bell:  
 Dr. Gratzin said not for fun.
@@ -1255,7 +1255,7 @@ I don't know what it means either.
 Doctor, is it Gratzin?
 
 [01:42:48] David John Oates:  
-I think it's Gratzin. I listened to it several times. Let me do it again. Do it again. Just run it again now. Lucky Gratzin said, " Not for fun."
+I think it's Gratzin. I listened to it several times. Let me do it again. Do it again. Just run it again now. Lucky Gratzin said, "Not for fun."
 
 [01:42:56] Art Bell:  
 That's very.
@@ -1378,7 +1378,7 @@ Yeah. Okay. Here we have another one. He's talking about he's some of the work t
 Now I discussed the same problem with all my German scientists. They claim that the Russians did get some German scientists, but not of the caliber that we had.
 
 [01:47:02] David John Oates:  
-And reversal. I think he's repeating an old story from the past. It says, " Said NASA might damage."
+And reversal. I think he's repeating an old story from the past. It says, "Said NASA might damage."
 
 [01:47:10] Philip J. Corso (recording):  
 Says NASA might damage. Says NASA might damage.
@@ -1447,7 +1447,7 @@ Well, it's quite an impressive work. This discovery of reverse speech. This is q
 When did you meet David? How long has the association been?
 
 [01:53:52] Caller 1 (Dennis Gersten):  
-I have met David about six months ago, and discovered that he lives in basically my own backyard. And I basically tracked him down, found his website on the internet. Didn't know where in the country he was. Discovered he was right here. Called him up immediately and said, " Hey, we've got to meet."
+I have met David about six months ago, and discovered that he lives in basically my own backyard. And I basically tracked him down, found his website on the internet. Didn't know where in the country he was. Discovered he was right here. Called him up immediately and said, "Hey, we've got to meet."
 
 [01:54:12] Art Bell:  
 Well, I've got David's pot turned down now, so he can't say anything. You actually have nominated him for the Nobel Prize.
@@ -1525,13 +1525,13 @@ Yes, it's absolutely for me essential to find out what the quote broken metaphor
 Yes.
 
 [02:00:44] Caller 1 (Dennis Gersten):  
-And at the end of the session, I got out my little yak back and told him about reverse speech and said, " Say something." And he spoke into it and he said, " I just want to make this decision with peace of mind." And then I played it backwards and my ears are getting tuned to reversals.
+And at the end of the session, I got out my little yak back and told him about reverse speech and said, "Say something." And he spoke into it and he said, "I just want to make this decision with peace of mind." And then I played it backwards and my ears are getting tuned to reversals.
 
 [02:01:01] Art Bell:  
 Yes.
 
 [02:01:01] Caller 1 (Dennis Gersten):  
-And I quickly heard the reversal was, " Resist this if you must know, and you must know exactly." Now what it meant and it was clear, the guy needed 100% certainty. I said, " Well, there it is. Nothing in life is certain. You cannot have 100% certainty. You will never know exactly. That's the issue you're dealing with."
+And I quickly heard the reversal was, "Resist this if you must know, and you must know exactly." Now what it meant and it was clear, the guy needed 100% certainty. I said, "Well, there it is. Nothing in life is certain. You cannot have 100% certainty. You will never know exactly. That's the issue you're dealing with."
 
 [02:01:27] Art Bell:  
 Oh, that's incredible.
@@ -1759,7 +1759,7 @@ Oh yes, I did. And we're going to start with this conference now. Is he's talkin
 There have been no computer resets that plagued us earlier in the mission, and there have been no significant communication problems that also we had some difficulties with earlier.
 
 [02:14:53] David John Oates:  
-This is an amusing reversal to start off with. The simple says, " Make your fingers sore." I imagine him typing on the keyboard, trying to correct all these problems. Made your fingers sore. Made your fingers sore.
+This is an amusing reversal to start off with. The simple says, "Make your fingers sore." I imagine him typing on the keyboard, trying to correct all these problems. Made your fingers sore. Made your fingers sore.
 
 [02:15:04] Art Bell:  
 Yeah, yeah, they were doing a lot of that.
@@ -1921,7 +1921,7 @@ Oh, that was all on the same.
 Oh, I see. It was a further reversal.
 
 [02:22:36] David John Oates:  
-Correct. There was actually three reversals altogether. Let me run them together. I've got to play the third one yet too. The alpha searched the hill and they shake the loose dirt. The alpha searched the hill and they shake the loose dirt. And the next one says, " With our seeds in it." With our seeds in it. With our seeds in it. And the next one says, " Off from the view." Off from the view. Off from the view. Okay.
+Correct. There was actually three reversals altogether. Let me run them together. I've got to play the third one yet too. The alpha searched the hill and they shake the loose dirt. The alpha searched the hill and they shake the loose dirt. And the next one says, "With our seeds in it." With our seeds in it. With our seeds in it. And the next one says, "Off from the view." Off from the view. Off from the view. Okay.
 
 [02:23:03] Art Bell:  
 Not quite as clear on the last one.
@@ -1957,10 +1957,10 @@ It's near. Let's reverse the plan.
 It's the first. What's the first? I know. No, Richard Hoagland will have something to say on that. And these next couple reversals, the last I'll play on this. And these. This is my present for Richard. This is Dan Goldin.
 
 [02:24:51] Dan Goldin (recording):  
-And a young man, Kirk, good old, came up to me and said, " Dan, we can't be on the internet because we're going to get too many hits."
+And a young man, Kirk, good old, came up to me and said, "Dan, we can't be on the internet because we're going to get too many hits."
 
 [02:25:03] David John Oates:  
-This one is just really speaks for itself. It says, " Now we thank you, made this name." Thanking the gods for putting him on the net, I guess. Now you thank you, made this name. Now you thank you, made this name. There you go.
+This one is just really speaks for itself. It says, "Now we thank you, made this name." Thanking the gods for putting him on the net, I guess. Now you thank you, made this name. Now you thank you, made this name. There you go.
 
 [02:25:20] Art Bell:  
 Very clear. Very clear.
@@ -2065,7 +2065,7 @@ We will look at that. Sure. Okay. This is a reversal that got me into a lot of t
 Oh, we've had people in this country do that.
 
 [02:29:46] David John Oates:  
-Oh, I absolutely know. So he ran on the platform that he'd given up all his illicit life lifestyle. So a reporter comes to him and says, " Well, how do you plan to celebrate now, Mister Hawke?"
+Oh, I absolutely know. So he ran on the platform that he'd given up all his illicit life lifestyle. So a reporter comes to him and says, "Well, how do you plan to celebrate now, Mister Hawke?"
 
 [02:29:58] Unknown Speaker 5 (recording):  
 What do you celebrate? What do you celebrate? What is celebration like now? Oh, several cups of tea.
@@ -2077,13 +2077,13 @@ A bit of sarcasm there.
 Aussie sarcasm, yes.
 
 [02:30:12] David John Oates:  
-And he says back, " Was used to smoke the best marijuana."
+And he says back, "Was used to smoke the best marijuana."
 
 [02:30:18] Unknown Speaker 5:  
 Used to smoke the best marijuana. It's Thursday.
 
 [02:30:23] David John Oates:  
-And actually, I actually had a phone call a couple weeks after that from one of his associates that said, " Well, that's exactly what used to happen."
+And actually, I actually had a phone call a couple weeks after that from one of his associates that said, "Well, that's exactly what used to happen."
 
 [02:30:33] Art Bell:  
 Well, you know, you really need to play that for the Australian version of 60 Minutes.
@@ -2128,7 +2128,7 @@ Oh, absolutely correct. That is quite so. Actually, I've got one that's borderli
 All right, let's do that. We're at a perfect break point to do that, so we can make a quick career saving move here, and we'll be right back. David Oates, David John Oates, Mr. Reverse Speech, is my guest, and I will preview this one, not for you, but for the sake of my own career.
 
 [02:34:12] Art Bell:  
-My, my, my! Remember when I told you I thought I had a pretty good picture of a UFO? The one I scan, the one that's on my website right now from Ringgold, Georgia, and I said I didn't know where Ringgold, Georgia was. Well, listen to this, folks. Dear Mister Bell, Ringgold is in northern Georgia, just south of Chattanooga, Tennessee. This is only one in a series of well-documented sightings across our state. Signed, William Lester, State Section Director, Clayton, Henry, Newton Counties, Georgia. Move on. So apparently, I've got the real McCoy in my hands. You might want to take a good look. I've got that up there right now for your perusal. When I got it, I said, " Look at this. This is not your normal UFO photograph." David Oates is my guest. We'll get back to him in a moment.
+My, my, my! Remember when I told you I thought I had a pretty good picture of a UFO? The one I scan, the one that's on my website right now from Ringgold, Georgia, and I said I didn't know where Ringgold, Georgia was. Well, listen to this, folks. Dear Mister Bell, Ringgold is in northern Georgia, just south of Chattanooga, Tennessee. This is only one in a series of well-documented sightings across our state. Signed, William Lester, State Section Director, Clayton, Henry, Newton Counties, Georgia. Move on. So apparently, I've got the real McCoy in my hands. You might want to take a good look. I've got that up there right now for your perusal. When I got it, I said, "Look at this. This is not your normal UFO photograph." David Oates is my guest. We'll get back to him in a moment.
 
 [02:35:42] Art Bell:  
 Now, David, are you there?
@@ -2337,7 +2337,7 @@ I'm in the office, and my secretary suddenly rushes in. I know it is. Accepting 
 I'm sure.
 
 [02:44:36] David John Oates:  
-And backwards, she says, " The house is on fire. Our house is on fire." I mean, exactly the same backwards as it is forward.
+And backwards, she says, "The house is on fire. Our house is on fire." I mean, exactly the same backwards as it is forward.
 
 [02:44:48] Art Bell:  
 And you know, it also had the ethereal sound to it again.
@@ -2351,10 +2351,10 @@ So okay, let me just move on down the list here, and oh look, here's one of my h
 There still has not been a single solitary shred of evidence of anything dishonest that I have done in my public life, not only as governor or not as governor and as president,
 
 [02:46:28] David John Oates:  
-And backwards he says denied the habits, and I said, " Dangya." And I say, " Dangya." And I say, " Dangya." It actually could be " Dangya."
+And backwards he says denied the habits, and I said, "Dangya." And I say, "Dangya." And I say, "Dangya." It actually could be " Dangya."
 
 [02:46:41] Art Bell:  
-I'd say, " Dang." Yeah, I go. And probably in Arkansas, they say " Dang."
+I'd say, "Dang." Yeah, I go. And probably in Arkansas, they say "Dang."
 
 [02:46:47] David John Oates:  
 I'm sure you're probably correct, and that's an accent type of thing, you know.
@@ -2513,7 +2513,7 @@ Start at $165, and the top one is $225. I need to say that I have tried many dif
 No, don't sell junk.
 
 [02:51:54] David John Oates:  
-No, I'm not selling junk. And then my book, I think, is essential. Reverse Speech: Voices from the Unconscious. It goes right into the theories that I've developed to explain this. It gets a lot into the therapeutic side of it. Covers a lot of the technical tests that I have covered. There's another book I've just finished writing called " It's Only a Metaphor." That's still in manuscript form, but we are selling that now. That's actually an autobiographical account of my discovery and the struggles and trials I went through. It's a very long book. Actually, I've never even talked about on the air before, but that's available in manuscript form only. There's tapes and videos, and of course our correspondence course, where you can actually learn this and study it as a career.
+No, I'm not selling junk. And then my book, I think, is essential. Reverse Speech: Voices from the Unconscious. It goes right into the theories that I've developed to explain this. It gets a lot into the therapeutic side of it. Covers a lot of the technical tests that I have covered. There's another book I've just finished writing called "It's Only a Metaphor." That's still in manuscript form, but we are selling that now. That's actually an autobiographical account of my discovery and the struggles and trials I went through. It's a very long book. Actually, I've never even talked about on the air before, but that's available in manuscript form only. There's tapes and videos, and of course our correspondence course, where you can actually learn this and study it as a career.
 
 [02:52:43] Art Bell:  
 And one quick question.
