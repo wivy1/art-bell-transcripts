@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Extreme Weather, Mel's Hole  
 
 [00:00:27] Art Bell:  
-From the high desert and the great American Southwest, I do all good evening or a good morning, as the case might be, across all these many time zones, from the Hawaiian and the Asian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, wherever the pole is these days, and worldwide on the internet. This is Goat's Goat's AM. Good morning, everybody. I'm Art Bell. Well, I had an extremely frustrating day today. I'm sure you're familiar with those kinds of days, and I haven't yet decided whether I'm going to tell you about it, but I probably will. Still, sort of mulling it over, how I want to, how I want to react to this. Don, I'm going to just sort of think about it and probably tell you about it next hour. The Ohio River is on the rampage. Evacuations ordered along the raging Ohio Tuesday. National Guard involved called in to fill sandbags, and the rising water from storms that have now left 50 people, 50 dead. The president was on talking about the weird weather himself, beginning to sound like he didn't quite understand why we're having so many weird weather disasters. All of a sudden, he took a aerial tour over areas of Arkansas flattened. It looked like Armageddon by 14 tornadoes over the weekend, and he seemed, even the president seemed somewhat puzzled by the the number of weather tragedies that are beginning to occur. And what I am personally afraid of and anticipate is that this is only the beginning. I'm not sure when it will dawn on anybody in officialdom that the weather, for whatever the reason you want to imagine-environmental or behavioral or creator-related or the Russians with little machines or you know whatever you want to believe about the weather changes-the fact of the matter is, I think it's going to dawn on officialdom soon that in fact the changes are occurring. So you may want to comment on that. At least I clearly see them, anticipated them, felt them, and am not surprised by them. But a lot of people are. The president seemed kind of surprised by the number of disasters we've had lately. Predictably, by a vote, the Republican-controlled but insufficiently obviously controlled Senate rejected a proposed balanced budget amendment to the U.S. Constitution. So that, and that's one reason I haven't done a lot on that because I knew exactly where that vote was going. So that is no surprise. Preteenage marijuana use in the United States has doubled, doubled from about let me see, 230,000 children in '95 to get this, 460,000 in 1996, still recalling the prisoner the other day who wrote me this really interesting letter, which suggested that he was a prisoner in the the war on crime, and therefore should be accorded was a POW and should be accorded all of the privileges that would normally be accorded a prisoner of war versus a regular prisoner. So he's a prisoner of the war on crime. Violent extremist groups have grown in number and violence since Oklahoma City two years ago. There is an organization that monitors hate crime activity in the U.S. The Clan Watch Project of the Southern Poverty Law Center said at least 858 so-called patriot groups were active in 50 U.S. states last year, including 380 armed militias. The figures represent a 6% rise in the number of groups identified in 1994-95. So the level of frustration out there is obviously growing. I want to remind the audience this Friday night, excuse me, Thursday night, Friday morning, we'll have Ed Ames here along with Kathy Kramer. Then Friday night, Saturday morning, I am pleased to announce, Alan Hale, co-discoverer of Hale-Bopp the comet. Have you seen the comet yet? Woo! It is bright, it is impressive, and to the naked eye, it is becoming quite a sight. It's really worth losing a little bit of sleep over. About an hour before sun comes up in the morning, hour and a half maybe. Go out and take a look. Look east, and then just a bit north. At about thirty or forty degrees in the sky, and there she'll be, looking like a big, bright, fuzzy star. Only it's not. It's a comet, a bigger one, and it is going to continue to brighten. And I spoke with Alan Hale earlier today, and he said that he's got pretty good hopes for the way it's going right now because it looks like it is going to continue to brighten. This will be the comet of a lifetime. 
+From the high desert and the great American Southwest, I bid you all good evening or a good morning, as the case might be, across all these many time zones, from the Hawaiian and the Asian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, wherever the pole is these days, and worldwide on the internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell. Well, I had an extremely frustrating day today. I'm sure you're familiar with those kinds of days, and I haven't yet decided whether I'm going to tell you about it, but I probably will. Still, sort of mulling it over, how I want to, how I want to react to this. Don, I'm going to just sort of think about it and probably tell you about it next hour. The Ohio River is on the rampage. Evacuations ordered along the raging Ohio Tuesday. National Guard involved called in to fill sandbags, and the rising water from storms that have now left 50 people, 50 dead. The president was on talking about the weird weather himself, beginning to sound like he didn't quite understand why we're having so many weird weather disasters. All of a sudden, he took a aerial tour over areas of Arkansas flattened. It looked like Armageddon by 14 tornadoes over the weekend, and he seemed, even the president seemed somewhat puzzled by the the number of weather tragedies that are beginning to occur. And what I am personally afraid of and anticipate is that this is only the beginning. I'm not sure when it will dawn on anybody in officialdom that the weather, for whatever the reason you want to imagine-environmental or behavioral or creator-related or the Russians with little machines or you know whatever you want to believe about the weather changes-the fact of the matter is, I think it's going to dawn on officialdom soon that in fact the changes are occurring. So you may want to comment on that. At least I clearly see them, anticipated them, felt them, and am not surprised by them. But a lot of people are. The president seemed kind of surprised by the number of disasters we've had lately. Predictably, by a vote, the Republican-controlled but insufficiently obviously controlled Senate rejected a proposed balanced budget amendment to the U.S. Constitution. So that, and that's one reason I haven't done a lot on that because I knew exactly where that vote was going. So that is no surprise. Preteenage marijuana use in the United States has doubled, doubled from about let me see, 230,000 children in '95 to get this, 460,000 in 1996, still recalling the prisoner the other day who wrote me this really interesting letter, which suggested that he was a prisoner in the the war on crime, and therefore should be accorded was a POW and should be accorded all of the privileges that would normally be accorded a prisoner of war versus a regular prisoner. So he's a prisoner of the war on crime. Violent extremist groups have grown in number and violence since Oklahoma City two years ago. There is an organization that monitors hate crime activity in the U.S. The Clan Watch Project of the Southern Poverty Law Center said at least 858 so-called patriot groups were active in 50 U.S. states last year, including 380 armed militias. The figures represent a 6% rise in the number of groups identified in 1994-95. So the level of frustration out there is obviously growing. I want to remind the audience this Friday night, excuse me, Thursday night, Friday morning, we'll have Ed Dames here along with Kathy Kramer. Then Friday night, Saturday morning, I am pleased to announce, Alan Hale, co-discoverer of Hale-Bopp the comet. Have you seen the comet yet? Woo! It is bright, it is impressive, and to the naked eye, it is becoming quite a sight. It's really worth losing a little bit of sleep over. About an hour before sun comes up in the morning, hour and a half maybe. Go out and take a look. Look east, and then just a bit north. At about thirty or forty degrees in the sky, and there she'll be, looking like a big, bright, fuzzy star. Only it's not. It's a comet, a bigger one, and it is going to continue to brighten. And I spoke with Alan Hale earlier today, and he said that he's got pretty good hopes for the way it's going right now because it looks like it is going to continue to brighten. This will be the comet of a lifetime. 
 
 And then various communications like this one from Joe. Art, I may be alone in advocating the cloning of our species. He says I believe it must be done immediately to take it out of the regulatory sphere of the federal government, it must be done by entrepreneurs. If the federal government is ever allowed to control this technology, it will be two steps forward for socialism. With the decision to clone or not to clone in the right privacy envelope, the sexual revolution will necessarily be reasoned anew. Thoughtful, responsible people will make the right decision. Well, that's an interesting point of view. As you know, the president the other day put at least a temporary total ban on any U.S. government money being used to clone any humans, and asked private industry not to do it. Well, too late. It's going to be done. It's probably already been done. 
 
@@ -284,16 +284,16 @@ Serious crack.
 Yeah. I was thinking if you knew anybody that would trade like the meteor for like one of those Tickle Me Elmo dolls.
 
 [00:19:23] Art Bell:  
-You want a Tickle Me Elmo? Yeah, that seems like that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you could find thousand dollars, and you could you could tickle yourself to death for five grand. So, I don't know. You decide. Tickle me, old dog. From the high desert, this is CBC.
+You want a Tickle Me Elmo? Yeah, that seems like that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for five grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
 
 [00:19:57] Unknown Speaker 2:  
-This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:14] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:59] Art Bell:  
-See, it's all it takes is music like this to put me back in a better mood. I really had a very frustrating day, and now I have a caller who says he's got a meteorite in a swimming pool, and will trade it for a tickle me Elmo doll. I think he's got other rocks as well, not in his pool. This administration, Art has consistently advocated abortion of every kind. Clinton today said that he morally and spiritually opposed cloning. In both cases, it's an opposition to the creation of life, and in the case of abortion, it's literally advocating the destruction of human life. That's something to wonder about, isn't it? Caller has a factor, rather has a point. Charlie in Houston, thanks, Charlie. First time caller line, you're on the air. Hi.
+See, it's all it takes is music like this to put me back in a better mood. I really had a very frustrating day, and now I have a caller who says he's got a meteorite in a swimming pool, and will trade it for a Tickle Me Elmo doll. I think he's got other rocks as well, not in his pool. This administration, Art has consistently advocated abortion of every kind. Clinton today said that he morally and spiritually opposed cloning. In both cases, it's an opposition to the creation of life, and in the case of abortion, it's literally advocating the destruction of human life. That's something to wonder about, isn't it? Caller has a factor, rather has a point. Charlie in Houston, thanks, Charlie. First time caller line, you're on the air. Hi.
 
 [00:21:55] Caller 4 (Mark):  
 Hi, Art. This is Mark from Nashville, Tennessee.
@@ -371,7 +371,7 @@ Oh. Yeah, I might do it. Of course, running open line talk radio here is kind of
 Ah, pretty close.
 
 [00:24:31] Art Bell:  
-Pretty close. I mean, did you hear the guy with the? He was doing so well. The meteorite in the pool. I mean, I was ready to offer him something for the meteorite, and then he offers to trade it for a tickle me Elmo doll.
+Pretty close. I mean, did you hear the guy with the? He was doing so well. The meteorite in the pool. I mean, I was ready to offer him something for the meteorite, and then he offers to trade it for a Tickle Me Elmo doll.
 
 [00:24:43] Caller 5:  
 Yeah, I think he's been watching too much TV.
@@ -410,31 +410,31 @@ All right. You ever heard of that before?
 No.
 
 [00:25:08] Caller 6 (Michael):  
-Hey, gee, it's been such a long time since I've talked to you. there's a few things I want to run by you. You know, are you aware that many of the people that come on your show, I could go and look at like a New Age bookstore listing, they're all there.
+Hey, gee, it's been such a long time since I've talked to you. There's a few things I want to run by you. You know, are you aware that many of the people that come on your show, I could go and look at like a New Age bookstore listing, they're all there.
 
 [00:25:22] Art Bell:  
 Oh yeah.
 
 [00:25:23] Caller 6 (Michael):  
-Okay. are you aware that you've had some really serious-minded guests on, like Stan Deyo and Norio Hayakawa?
+Okay. Are you aware that you've had some really serious-minded guests on, like Stan Deyo and Norio Hayakawa?
 
 [00:25:30] Art Bell:  
-Had people of all disciplines, you know, mainstream, blacked out, weird,
+I've had people of all disciplines, you know, mainstream, whacked out, weird.
 
 [00:25:36] Caller 6 (Michael):  
-Six, Christian, and most of them make more sense than anybody. And let me explain. You had. Well, wait a minute, that
+Well, I've been keeping up, and you've had about six Christians, and most of them make more sense than anybody. And let me explain. You had. Well, wait a minute, that
 
 [00:25:45] Art Bell:  
 Craig Roberts. Wait a minute. That translates to, I agree with them, so they're better guests.
 
-[00:25:52] Unknown Speaker 3:  
-Excuse me.
+[00:25:52] Caller 6 (Michael):  
+Excuse me?
 
 [00:25:53] Art Bell:  
-I said that translates to, I agree with them, so they're better guests. In other words, what you said was the Christians you've had on have made more sense than anybody else, and what you're really saying is, I like them because I agreed with
+I said that translates to, I agree with them, so they're better guests. In other words, what you said was the Christians you've had on have made more sense than anybody else, and what you're really saying is, I like them because I agreed with them.
 
 [00:26:07] Caller 6 (Michael):  
-Them. Well, I I really enjoyed the exploration of of many other topics other than the New Age movement over and over and over again. Have you ever heard of Texe Marrs in his newsletter, Flashpoint?
+Well, I really enjoyed the exploration of many other topics other than the New Age movement over and over and over again. Have you ever heard of Texe Marrs and his newsletter, Flashpoint?
 
 [00:26:18] Art Bell:  
 Texe Marrs.
@@ -536,7 +536,7 @@ Hey, I heard you talking earlier this evening about Hale-Bopp.
 Yes.
 
 [00:29:10] Caller 7 (Patrick):  
-And we're at the Planetarium here. That you might want to know that you can see it in the evening now as well.
+And I worked at the planetarium here. I thought you just might want to know that you can see it in the evening now as well.
 
 [00:29:16] Art Bell:  
 I understand that beginning now, low on the horizon, it is visible in the evening. How does it look?
@@ -548,13 +548,13 @@ Well, it's certainly a lot better in the morning sky. It's a lot darker then, an
 When will that substantially change? In other words, when will it get fairly high in the evening sky after dark?
 
 [00:29:40] Caller 7 (Patrick):  
-Well, each day now in the evening it'll be getting higher, and the morning it's getting lower. So the morning has sort of reached its peak, and now it's going to start to go down, still getting brighter, of course. But in the evening it'll be getting higher and higher until just you know by happy coincidence, about the time when it's supposed to be at its brightest towards the end of the month, that's when it'll be highest in the northwestern
+Well, each day now in the evening it'll be getting higher, and the morning it's getting lower. So the morning has sort of reached its peak, and now it's going to start to go down, still getting brighter, of course. But in the evening it'll be getting higher and higher until just you know by happy coincidence, about the time when it's supposed to be at its brightest towards the end of the month, that's when it'll be highest in the northwestern sky.
 
 [00:29:59] Art Bell:  
 Give me your best guess. How much better do you think it will get? It's already doggone good.
 
 [00:30:08] Caller 7 (Patrick):  
-Oh yeah, matter of fact, I was taking pictures of it tonight that we're going to be using in the commentary and show us. I might give them a plug there.
+Oh yeah, matter of fact, I was taking pictures of it tonight that we're going to be using in the planetarium show, if I might give them a plug there.
 
 [00:30:14] Art Bell:  
 Sure.
@@ -566,25 +566,25 @@ That it's already got a very beautiful double tail on it, very easy to see. Now,
 Well, look, I'm out in the country and I saw it. Even I said, "That's it." This is much brighter than Hyakutake.
 
 [00:30:34] Caller 7 (Patrick):  
-Definitely brighter. And as a matter of fact, on the hilltop homepage, I just noticed two days ago they're talking about the possibility of a negative one magnitude, which, putting in lay terms, means basically that could be among the three brightest comets of all all time.
+Definitely brighter. And as a matter of fact, on the Hale-Bopp homepage, I just noticed two days ago they're talking about the possibility of a negative one magnitude, which, putting in lay terms, means basically that could be among the three brightest comets of all time.
 
 [00:30:48] Art Bell:  
 All time, I bet you it's going to be the brightest in our lifetimes.
 
 [00:30:52] Caller 7 (Patrick):  
-It well, so far, of course, we had West in seventy five. It was a bit brighter than this one is now, but this one's gaining so rapidly.
+It well, so far, of course, we had West in '75. It was a bit brighter than this one is now, but this one's gaining so rapidly.
 
 [00:30:59] Art Bell:  
 So rapidly, I'm really trying to encourage people to lose a little bit of sleep, get up and take a look. It's worth losing the sleep over.
 
 [00:31:09] Caller 7 (Patrick):  
-It is now, but of course, we're hoping that towards the end of the month. Don't worry about losing sleep. Just get off work a little early, head out into the desert, head up into the mountains, or whatever. You've got to get away from the city. That's I mean, all of the comet watch parties, for example, we're doing here during the serious time, is going to be out of the city. Check with your local astronomy club or possibly planetarium. find out where these things are going because they are happening all over the world, literally. I'm seeing news of them, but you just have to look at your local institution to find out where. All
+It is now, but of course, we're hoping that towards the end of the month. Don't worry about losing sleep. Just get off work a little early, head out into the desert, head up into the mountains, or whatever. You've got to get away from the city. That's I mean, all of the comet watch parties, for example, we're doing here during the serious time, is going to be out of the city. Check with your local astronomy club or possibly planetarium. Find out where these things are going because they are happening all over the world, literally. I'm seeing news of them, but you just have to look at your local institution to find out where.
 
 [00:31:37] Art Bell:  
-Right. Well, to spike it all, I'm going to have Alan Hale on Friday night.
+All right. Well, to spike it all, I'm going to have Alan Hale on Friday night.
 
 [00:31:42] Caller 7 (Patrick):  
-I'll be with me.
+I'll be listening.
 
 [00:31:43] Art Bell:  
 All right, my friend. Thank you. All right, west of the Rockies, you're on the air. Hi.
@@ -596,10 +596,10 @@ Hello, Art.
 Hello.
 
 [00:31:48] Caller 8:  
-Hello, how come Volcano Hawaii?
+Hello. I'm from Volcano, Hawaii.
 
 [00:31:51] Art Bell:  
-Volcano Hawaii. Yes, sir.
+Volcano, Hawaii. Yes, sir.
 
 [00:31:53] Caller 8:  
 You're talking about Loihi.
@@ -620,13 +620,13 @@ So Hilo would be H-I-L-O. It would be Hilo, Hilo.
 Loihi. Oh, that's cool. All right. So that's going to be the new Hawaiian island when it breaks water.
 
 [00:32:14] Caller 8:  
-Right. means long and narrow, and that's the shape of it.
+Right. Loihi means long and narrow, and that's the shape of it.
 
 [00:32:20] Art Bell:  
 Huh.
 
 [00:32:21] Caller 8:  
-The water there-I'm-I'm going to be off by a few feet, but I'm not a scientist. The water there is about eleven thousand feet deep, and it is about three thousand feet below the surface of the earth. So it's a pretty big abyss below the surface of the ocean.
+The water there-I'm going to be off by a few feet, but I'm not a scientist. The water there is about 11,000 feet deep, and it is about 3,000 feet below the surface of the earth. So it's a pretty big abyss below the surface of the ocean.
 
 [00:32:38] Art Bell:  
 So it's got a couple of weeks to go yet before.
@@ -638,19 +638,19 @@ Well, the guesses are a hundred fifty to a hundred thousand years.
 Oh, really?
 
 [00:32:46] Caller 8:  
-The shortest I've ever heard is ten thousand years.
+The shortest I've ever heard is 10,000 years.
 
 [00:32:50] Art Bell:  
 On the other hand, you know, either way, you might not even be a state then.
 
 [00:32:57] Caller 8:  
-Well, that's true too. We might not even be a
+Well, that's true too. We might not even be a country.
 
 [00:33:00] Art Bell:  
 That's exactly right. I mean, we're only 200 plus little years old. We're very young, very young.
 
 [00:33:08] Caller 8:  
-Right. The thing about the island, though, is when it broaches the surface, it's going to turn the seawater into hydrolic acid, which is going to kill everything on this island.
+Right. The thing about the island, though, is when it broaches the surface, it's going to turn the seawater into hydraulic acid, which is going to kill everything on this island.
 
 [00:33:19] Art Bell:  
 Oh. That's not good.
@@ -659,28 +659,28 @@ Oh. That's not good.
 No. So let's hope that it's 100,000 years away.
 
 [00:33:26] Art Bell:  
-Okay. Okay. Luigi. But
+Okay. Okay. Loihi.
 
 [00:33:28] Caller 8:  
-Those those strange things on the bottom.
+But those strange things on the bottom?
 
 [00:33:30] Art Bell:  
 Ah, yeah, the fish with four legs. Now, what's
 
 [00:33:33] Caller 8:  
-That all? I'll tell you. We we've seen videos up here. We saw maybe the preview of what you'll see, and there's some stuff down there that is really scary looking and living right in there, the hot water, like 160 degrees or something.
+That all? I'll tell you. We've seen videos up here. We saw maybe the preview of what you'll see, and there's some stuff down there that is really scary looking and living right in there, the hot water, like 160 degrees or something.
 
 [00:33:46] Art Bell:  
 Right.
 
 [00:33:47] Caller 8:  
-And it's the same sort of life forms they're finding on the black smokers in the ocean and you know on the volcanic on the East Atlantic Ridge. And that's that's some strange life form.
+And it's the same sort of life forms they're finding on the black smokers in the ocean and you know on the volcanic on the East Atlantic Ridge. And that's some strange life form.
 
 [00:34:00] Art Bell:  
-And where is it? You are.
+And where is it you are?
 
 [00:34:02] Caller 8:  
-Well, I'm in Volcano. Which is where. The island itself is about 20 miles off the coast of of the Big Island, so it'd be about 40 air miles from where I am.
+Well, I'm in Volcano. Which is where. The island itself is about 20 miles off the coast of the Big Island, so it'd be about 40 air miles from where I am.
 
 [00:34:13] Art Bell:  
 Now you know. I don't think that I've seen you on a map. I'm going to have to look you up. So in other words, your island is named Volcano.
@@ -713,7 +713,7 @@ Well, I really appreciate the information, and if anything crawls ashore-or mayb
 Oh, I'll call you right away.
 
 [00:35:13] Art Bell:  
-All right. Yeah. All right. Take care, Loie. That will be the new Hawaiian island one day. But there's a lot of volcanic action going on under there, and it apparently is spawning some pretty weird creatures. And I know you think this sounds like my usual stuff, and it is. But they've got photographs of four-legged fish down near this new island, and they've got video, so we'll see. Wildcard line, you're on the air. Hi.
+All right. Yeah. All right. Take care. Loihi. That will be the new Hawaiian island one day. But there's a lot of volcanic action going on under there, and it apparently is spawning some pretty weird creatures. And I know you think this sounds like my usual stuff, and it is. But they've got photographs of four-legged fish down near this new island, and they've got video, so we'll see. Wildcard line, you're on the air. Hi.
 
 [00:35:45] Caller 9 (James):  
 Hi.
@@ -728,7 +728,7 @@ Oh my goodness, I didn't expect to get through at all.
 Well, then why were you calling?
 
 [00:35:51] Caller 9 (James):  
-In hopes to get.
+In hopes to get through.
 
 [00:35:53] Art Bell:  
 All right.
@@ -737,10 +737,10 @@ All right.
 Miracles do happen. Yes. My name's James. Calling from Port Huron.
 
 [00:36:00] Art Bell:  
-All
+All right.
 
 [00:36:01] Caller 9 (James):  
-Right, Michigan.
+Michigan.
 
 [00:36:02] Art Bell:  
 Yes, sir.
@@ -770,28 +770,31 @@ Not surprised. I do enjoy your show. Sometimes I'm asleep when it comes on becau
 Really.
 
 [00:37:02] Caller 9 (James):  
-In terms of like you'll be driving from point A to point B, and it seems like you get there quicker. And literally, the same song will be on the radio, and you'll have covered a distance of twenty or thirty miles.
+In terms of like you'll be driving from point A to point B, and it seems like you get there quicker. And literally, the same song will be on the radio, and you'll have covered a distance of 20 or 30 miles.
 
 [00:37:14] Art Bell:  
-Give me give me an example.
+Give me an example.
 
 [00:37:16] Caller 9 (James):  
-Okay, there's there's a spot out on Interstate 94 here. It runs for there's pretty much nothing on it, and it'll be this stretch runs about about thirty-five miles,
-
-[00:37:31] Art Bell:  
-And
+Okay, there's a spot out on Interstate 94 here. It runs for there's pretty much nothing on it, and it'll be this stretch runs about 35 miles.
 
 [00:37:31] Caller 9 (James):  
-You'll pass this one point, and the song will be on the radio. And then before you know it, you're fifteen, twenty, twenty-five miles down the road, and the same song is on the radio.
+And you'll pass this one point, and the song will be on the radio. And then before you know it, you're 15, 20, 25 miles down the road, and the same song is on the radio.
 
 [00:37:41] Art Bell:  
-Well, it may not be that you're actually going faster, but maybe, maybe, maybe you're missing time. Missing time. Has that occurred to you?
+Well, it may not be that you're actually going faster, but maybe, maybe, maybe you're missing time.
+
+[00:37:48] Caller 9 (James):  
+Missing time.
+
+[00:37:49] Art Bell:  
+Has that occurred to you?
 
 [00:37:51] Caller 9 (James):  
-That that thought has. That that. And and with our company, we I've talked to other drivers about it, and they say they've experienced the same thing. And there's certain spots in in the U.S. where this happens. I've heard about spots out in like. There's one one
+That thought has. That that. And with our company, we I've talked to other drivers about it, and they say they've experienced the same thing. And there's certain spots in the U.S. where this happens. I've heard about spots out in like.
 
 [00:38:06] Art Bell:  
-One other thing you might want to worry about.
+There's one other thing you might want to worry about.
 
 [00:38:09] Art Bell:  
 And that is that during that time that's gone, you were asleep.
@@ -802,11 +805,11 @@ No.
 [00:38:15] Art Bell:  
 No,
 
-[00:38:15] Unknown Speaker 4:  
+[00:38:15] Unknown Speaker 3:  
 No.
 
 [00:38:16] Caller 9 (James):  
-I, I, I don't want to entertain that. Believe me, I'm conscious of the song on the radio.
+I don't want to entertain that. Believe me, I'm conscious of the song on the radio.
 
 [00:38:25] Art Bell:  
 Yes.
@@ -841,14 +844,14 @@ Thank you.
 [00:39:05] Art Bell:  
 Thank you very much. All right, we're going to break here at the top of the hour. You're listening to the CBC Radio Network, American Style.
 
-[00:39:28] Unknown Speaker 5:  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[00:39:28] Unknown Speaker 4:  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:40:29] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:04] Art Bell:  
-That it is top of the morning, everybody. It is great to be here. Open lines all night long. Anything you want to talk about is absolutely fair game. Anything. Aloha, art the proper pronunciation of our new island here in the islands is Loaiki. That's as close as I can get, anyway. And he says, "Is it true that your wife is from Ewa Beach, Hawaii?" Kevin, yes, Kevin in Honolulu. It is true. Born in Ewa Beach, indeed. And I understand that I have many, many, many relatives in Ewa Beach. And one of these days, we're going to go to Hawaii, and I'm going to meet the family. And I understand that takes a lot of doing, according to my wife. All right, Thursday night, Friday morning, Ed Dames and Kathy Kramer are going to be on the program Friday night, Saturday morning. Mark it down now. Alan Hale, co-discoverer of the comet Hale-Bopp, is going to be here. And if you have not yet seen Hale-Bopp, I implore you, I implore you, wake up about an hour to an hour and a half before sunrise. Go out and look to the east on a clear night, and then a little bit to the north, and 30 or 40 degrees above the horizon, and there will be one of the most spectacular things you are ever going to see in your whole life. It is that good. You don't want to miss it. It's there now every morning. pick a clear morning and go take a look. You may not ever see another comet that bright. West of the Rockies, you're on the air, huh?
+That it is. Top of the morning, everybody. It is great to be here. Open lines all night long. Anything you want to talk about is absolutely fair game. Anything. Aloha, Art. The proper pronunciation of our new island here in the islands is Loaiki. That's as close as I can get, anyway. And he says, "Is it true that your wife is from Ewa Beach, Hawaii?" Kevin, yes, Kevin in Honolulu. It is true. Born in Ewa Beach, indeed. And I understand that I have many, many, many relatives in Ewa Beach. And one of these days, we're going to go to Hawaii, and I'm going to meet the family. And I understand that takes a lot of doing, according to my wife. All right, Thursday night, Friday morning, Ed Dames and Kathy Kramer are going to be on the program. Friday night, Saturday morning, mark it down now. Alan Hale, co-discoverer of the comet Hale-Bopp, is going to be here. And if you have not yet seen Hale-Bopp, I implore you, I implore you, wake up about an hour to an hour and a half before sunrise. Go out and look to the east on a clear night, and then a little bit to the north, and 30 or 40 degrees above the horizon, and there will be one of the most spectacular things you are ever going to see in your whole life. It is that good. You don't want to miss it. It's there now every morning. Pick a clear morning and go take a look. You may not ever see another comet that bright. West of the Rockies, you're on the air, huh?
 
 [00:42:55] Caller 10:  
 Ah, Mr. Bell.
@@ -1100,16 +1103,16 @@ So, so in other words, his swimming. But well, of course, when he got to the bus
 Right. I got a few things for you. What size is your binoculars? I want. I'm curious.
 
 [00:52:53] Art Bell:  
-I think they're. I think they're eight by forty. I'd have to go look.
+I think they're. I think they're 8x40. I'd have to go look.
 
 [00:53:00] Caller 16 (Mark):  
-I got them twelve by eights, and you're talking about some field of view.
+I've got some 12x80s, and you're talking about some field of view.
 
 [00:53:04] Art Bell:  
 Right.
 
 [00:53:04] Caller 16 (Mark):  
-Okay. Here's my comment. I'd like to officially go on record as challenging Alan Hale and Brian Martin. In fact, that Hale-Bopp was named before.
+Okay. Here's my comment. I'd like to officially go on record as challenging Alan Hale and Brian Marsden. In fact, that Hale-Bopp was named before.
 
 [00:53:15] Art Bell:  
 Well, you can call and challenge him Friday morning when he's on.
@@ -1125,7 +1128,7 @@ Well, they argue about that.
 In other words, the argument was that Hale-Bopp began to outgas too early. That when a comet comes through or has been by many times, a lot of the most the loosest material quickly burns away very early, and this was the case with Hale-Bopp when it was way out beyond the orbit of Venus. It was already bright as can be, outgassing like crazy, without an apparent sufficient amount of energy from the sun that far out to be causing that, and that would indicate a lot of very very loose material on the comet.
 
 [00:54:12] Caller 16 (Mark):  
-Now you read that they went back to ' 93 and found Hale-Bopp and some plates, photo plates, and that would put it at least at 12 AU's out back in '93. And if you look at the yes, I've the model for comets that's too far out to see a comet.
+Now you read that they went back to '93 and found Hale-Bopp and some plates, photo plates, and that would put it at least at 12 AUs out back in '93. And if you look at the yes, I've the model for comets that's too far out to see a comet.
 
 [00:54:31] Art Bell:  
 Yeah, I've heard this, and I
@@ -1140,34 +1143,34 @@ I agree with you, and I will ask Alan Hale about that, and I hope you will call 
 I hope so, sir.
 
 [00:54:41] Art Bell:  
-All right, thank you. The caller is correct that. That there are many who believe that Hale-Bopp was found on plates dating way back. Now that doesn't mean it was discovered. It means that after the recent discovery of Hale-Bopp, I believe they then went back and looked at old plates and found it. First time caller line, you're on the air. Hello, Ron.
+All right, thank you. The caller is correct. That there are many who believe that Hale-Bopp was found on plates dating way back. Now that doesn't mean it was discovered. It means that after the recent discovery of Hale-Bopp, I believe they then went back and looked at old plates and found it. First time caller line, you're on the air. Hello, Ron.
 
-[00:55:09] Caller 17:  
+[00:55:09] Caller 17 (Ron):  
 I wanted to tell you about. I think it was in July of 1995. I was awake in our apartment. My wife was in front of me. The TV was on, and the next moment, all of a sudden, I'm not sure if it's out of body or what. I found myself standing in the driveway of my father's house, California.
 
 [00:55:35] Art Bell:  
 Wow!
 
-[00:55:36] Caller 17:  
+[00:55:36] Caller 17 (Ron):  
 And up in the sky was, from my point of view, there was-I could see at least six, seven dozen UFOs. They were hovering. There were also small balls of light zipping around, all around me and up in the air.
 
 [00:55:55] Art Bell:  
 What program were you watching at the time?
 
-[00:55:57] Caller 17:  
+[00:55:57] Caller 17 (Ron):  
 I don't really have any idea. It wasn't anything to do with this.
 
-[00:56:03] Caller 17:  
-This is something that came just totally out of the blue. And but when this happened, there was a feeling, emotions, and all of just like like people have talked about with the near death experiences of just togetherness and oneness, you know, complete love, and it also all of a sudden flashed my mind and everything that this was a memory. You know, it was like how could I have forgotten this? This was, you know, something I don't know.
+[00:56:03] Caller 17 (Ron):  
+This is something that came just totally out of the blue. And but when this happened, there was a feeling, emotions, and all of just like people have talked about with the near-death experiences of just togetherness and oneness, you know, complete love, and it also all of a sudden flashed to my mind and everything that this was a memory. You know, it was like how could I have forgotten this? This was, you know, something I don't know.
 
 [00:56:39] Art Bell:  
 Well, you might want to contact somebody about regressive hypnotherapy and see if you can nail it down.
 
-[00:56:46] Caller 17:  
+[00:56:46] Caller 17 (Ron):  
 Well, that's something I was thinking about, but that costs money, and I'm not a rich man.
 
 [00:56:50] Art Bell:  
-Well, it does, but you know, it's a pretty interesting case. So you might contact people, you know, like the guests that I have on Dreamland. Some of them do that kind of work pro bono, and do a little regressive hypnotherapy and see if you can dredge out what really occurred west of the Rockies. You're on the air. Hi.
+Well, it does, but you know, it's a pretty interesting case. So you might contact people, you know, like the guests that I have on Dreamland. Some of them do that kind of work pro bono, and do a little regressive hypnotherapy and see if you can dredge out what really occurred. West of the Rockies, you're on the air. Hi.
 
 [00:57:09] Caller 18 (James):  
 Hi. Hello. Bell.
@@ -1206,7 +1209,7 @@ No. Well, that makes it to be possibly where I am. Okay. And the other, well, it
 Yes.
 
 [00:57:43] Caller 18 (James):  
-I've been listening for maybe almost a year, and well, I've heard a lot of things, and I've been a skeptic for quite a while, actually. And just recently, have I been actually getting my eyes open? And I came across something that I read a while back, and it said, "For every man who has a rational explanation for a myth, he is completely void of all understanding." And that would be just about it. That would. Bruce,
+I've been listening for maybe almost a year, and well, I've heard a lot of things, and I've been a skeptic for quite a while, actually. And just recently have I been actually getting my eyes open. And I came across something that I read a while back, and it said, "For every man who has a rational explanation for a myth, he is completely void of all understanding." And that would be just about it. That would. Bruce,
 
 [00:58:16] Art Bell:  
 Say it again. For every man who has a rational explanation for what?
@@ -1265,17 +1268,17 @@ Yes, but the organization that that pulled the stats
 [01:00:00] Art Bell:  
 Yeah. Okay. I've already got you. I've got a a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
 
-[01:00:32] Unknown Speaker 6:  
-This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+[01:00:32] Unknown Speaker 5:  
+This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:00:44] Art Bell:  
-This is Art Bell, host of Coast to Coast AM. We focus on unscreened callers and interview people covering areas most talk show hosts wouldn't touch with a forty-foot pole. So if you're ready for something very out of the ordinary, well then be here for Coast to Coast AM with me, Art Bell. It's the hottest show of its kind on radio. It examines two areas of human experience at the edge, two questions that demand a hearing: Is there life after death, and are we alone in the universe? I'm Art Bell. The program
+This is Art Bell, host of Coast to Coast AM. We focus on unscreened callers and interview people covering areas most talk show hosts wouldn't touch with a forty-foot pole. So if you're ready for something very out of the ordinary, well then be here for Coast to Coast AM with me, Art Bell. It's the hottest show of its kind on radio. It examines two areas of human experience at the edge, two questions that demand a hearing: Is there life after death, and are we alone in the universe? I'm Art Bell. The program is Dreamland.
 
 [01:01:29] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:35] Art Bell:  
-Good morning. I'll tell you what. You better grab a pen or a pencil, because our Alaska cruise, I am told, is already beginning to sell out. The special price offered for the cruise I'm about to tell you about is going to go up in mid March. that is the middle of this month, and that is very soon. today is March 5th already. Yikes! See, think of that word yikes. Look, August 23rd, we are going on the vacation of a lifetime. We are going on the wildest Alaskan tour you've ever been on, and I would like to invite you to come along. But you cannot wait. These things happen so quickly. It's the way it works, I guess, in the cruise business. I don't know. Anyway, third week in August specifically, August 23rd, we all meet in Vancouver, British Columbia, and I would like to urge you to arrive a little bit earlier because Vancouver is a beautiful city. There we board a brand new princess ship, the Dawn, the Dawn Princess. Do you like that name? And by the way, they're going to be filming a television episode. I'll tell you more about that on this cruise. I'm told. At any rate, we'll board the Dawn Princess and sail through the famed Inside Passage to Katmai, Juno, historic Skagway. Then we sail straight up to the base of the towering ice fields in Glacier Bay National Park and the majestic College Fiord. Now, most Alaska cruises do that. I mean, it is spectacular, absolutely spectacular. I'm really looking forward to this because you know almost everywhere we're stopping. It's a big cruise. I'm on the air, and so you know I'll be meeting people. It'd be fun. Anyway, it doesn't stop there. You see, when the ship gets to Seward, Alaska, then we all head into Anchorage and board the Princess Cruises luxurious Ultra Dome railcars. And somebody in Alaska will call us and tell us about these. They really are special. And travel on the Alaska Railroad to Denali National Park. Then we continue on by rail through some of the most amazing, amazing country you have ever seen in your life to Fairbanks, way up north. Take a look at the map. You see where Fairbanks is. Now they will send you a full-color, beautiful brochure on this trip, but you must call immediately. You must call. Let me say it again, immediately, because obviously by the time you get the brochure and the middle of the month comes and the price goes up, we'll still be booking after that, but the price is going to go up and it may book out. It's booking very quickly. I talked to him a few hours ago to Paul Niskanen. So take down the number I'm going to give you now and call it in the morning without fail. At eight o'clock in the morning, Pacific time. If you are east of the Rockies, call 1-800-633-2732. That's 1-800-633-2732. If you're west of the Rockies, 1-800-848-7120. That's 1-800-848-7120. Everything is paid for: the hotels, the rail cars, the cruise, the whole smear, all put together. So call in the morning and get the brochure on the way, or it'll be too late. Back to my caller on the wild card line. You're back on the air.
+Good morning. I'll tell you what. You better grab a pen or a pencil, because our Alaska cruise, I am told, is already beginning to sell out. The special price offered for the cruise I'm about to tell you about is going to go up in mid-March. That is the middle of this month, and that is very soon. Today is March 5th already. Yikes! See, think of that word yikes. Look, August 23rd, we are going on the vacation of a lifetime. We are going on the wildest Alaskan tour you've ever been on, and I would like to invite you to come along. But you cannot wait. These things happen so quickly. It's the way it works, I guess, in the cruise business. I don't know. Anyway, third week in August specifically, August 23rd, we all meet in Vancouver, British Columbia, and I would like to urge you to arrive a little bit earlier because Vancouver is a beautiful city. There we board a brand-new Princess ship, the Dawn, the Dawn Princess. Do you like that name? And by the way, they're going to be filming a television episode. I'll tell you more about that on this cruise. I'm told. At any rate, we'll board the Dawn Princess and sail through the famed Inside Passage to Ketchikan, Juneau, historic Skagway. Then we sail straight up to the base of the towering ice fields in Glacier Bay National Park and the majestic College Fiord. Now, most Alaska cruises do that. I mean, it is spectacular, absolutely spectacular. I'm really looking forward to this because you know almost everywhere we're stopping. It's a big cruise. I'm on the air, and so you know I'll be meeting people. It'd be fun. Anyway, it doesn't stop there. You see, when the ship gets to Seward, Alaska, then we all head into Anchorage and board the Princess Cruises luxurious Ultra Dome railcars. And somebody in Alaska will call us and tell us about these. They really are special. And travel on the Alaska Railroad to Denali National Park. Then we continue on by rail through some of the most amazing, amazing country you have ever seen in your life to Fairbanks, way up north. Take a look at the map. You see where Fairbanks is. Now they will send you a full-color, beautiful brochure on this trip, but you must call immediately. You must call. Let me say it again, immediately, because obviously by the time you get the brochure and the middle of the month comes and the price goes up, we'll still be booking after that, but the price is going to go up and it may book out. It's booking very quickly. I talked to him a few hours ago to Paul Niskanen. So take down the number I'm going to give you now and call it in the morning without fail. At eight o'clock in the morning, Pacific time. If you are east of the Rockies, call 1-800-633-2732. That's 1-800-633-2732. If you're west of the Rockies, 1-800-848-7120. That's 1-800-848-7120. Everything is paid for: the hotels, the rail cars, the cruise, the whole smear, all put together. So call in the morning and get the brochure on the way, or it'll be too late. Back to my caller on the wild card line. You're back on the air.
 
 [01:06:43] Caller 19 (Michael):  
 How do you do? And I think it's a really complex thing, and I don't think we really give it the credit or the credence that it deserves, because it's involving a whole lot of years of people getting to this point of desperation to be needing to use something.
@@ -1472,16 +1475,16 @@ Yes.
 And I am going over to turn off my radio. Mel's hole. The reason that all the stuff probably disappeared is when they pulled their string back up, they found it was soaked for the vast majority of its length.
 
 [01:23:36] Art Bell:  
-Well, actually, no. That is totally incorrect. Mel dropped a package of lifesavers thousands of feet into the hole.
+Well, actually, no. That is totally incorrect. Mel dropped a package of Life Savers thousands of feet into the hole.
 
-[01:23:46] Unknown Speaker 7:  
+[01:23:46] Caller 25:  
 Mm-hmm.
 
 [01:23:46] Art Bell:  
-Retrieved them, and lifesavers, of course, if they were to encounter water, right, would melt, and the lifesavers came up perfectly dry.
+Retrieved them, and Life Savers, of course, if they were to encounter water, right, would melt, and the Life Savers came up perfectly dry.
 
 [01:23:58] Caller 25:  
-He dropped a package of lifesavers into the hole.
+He dropped a package of Life Savers into the hole.
 
 [01:24:01] Art Bell:  
 Well, attached to a, yeah.
@@ -1514,31 +1517,28 @@ I want more than that. I want to go up there and gaze into Mel's hole.
 How much? How much string did he say he dropped down the hole?
 
 [01:24:51] Art Bell:  
-Eighty thousand feet of monofilament line.
+80,000 feet of monofilament line.
 
 [01:24:54] Caller 25:  
-Twelve miles or fourteen miles?
+12 miles or 14 miles?
 
 [01:24:57] Art Bell:  
 Somewhere in there, yeah.
 
 [01:24:58] Caller 25:  
-I just, I, I can't, I can't believe found a hole that deep. That's
+I just, I can't, I can't believe he found a hole that deep.
 
 [01:25:03] Art Bell:  
-Some kind of hole. Well, there's nothing natural about it, of course. That is why Mel's hole was such a big story, and an interesting story. And if I ever find out where Mel's hole is, I will go up there and try and take a look myself. Wouldn't you?
+That's some kind of hole. Well, there's nothing natural about it, of course. That is why Mel's hole was such a big story, and an interesting story. And if I ever find out where Mel's hole is, I will go up there and try and take a look myself. Wouldn't you?
 
-[01:25:21] Caller 25:  
-This is the American
+[01:25:21] Art Bell:  
+This is the American CBC Radio Network.
 
-[01:25:23] Art Bell:  
-CBC Radio Network.
-
-[01:25:42] Unknown Speaker 8:  
-Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[01:25:42] Unknown Speaker 6:  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:26:56] Ross Mitchell:  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 this is the CBC Radio Network.
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:27:17] Art Bell:  
 It is good morning and this comes under the category of here we go again.
@@ -1595,13 +1595,13 @@ Whoever's looking for that, I, I mean, I ask your callers to look at it and see 
 Yeah, there was no word of that.
 
 [01:31:56] Caller 26:  
-But I I got on the phone with the Texas Parks and Wildlife today.
+But I got on the phone with the Texas Parks and Wildlife today.
 
-[01:32:01] Unknown Speaker 9:  
+[01:32:01] Art Bell:  
 Yes.
 
 [01:32:02] Caller 26:  
-And I basically said, hypothetically speaking, if I trapped one of these things, would you guys be the ones interested in it? And what he said, well, yeah. As a matter of fact, that's we would probably come ask any questions undoubtedly.
+And I basically said, hypothetically speaking, if I trapped one of these things, would you guys be the ones interested in it? And what he said, well, yeah. As a matter of fact, that's we would probably come asking you questions, undoubtedly.
 
 [01:32:16] Art Bell:  
 Really?
@@ -2029,7 +2029,7 @@ You're part of the new world order. No, it's you that will be losing your freedo
 [01:44:38] Caller 31:  
 You're not sincere on the air anymore.
 
-[01:44:40] Unknown Speaker 10:  
+[01:44:40] Unknown Speaker 7:  
 All
 
 [01:44:41] Art Bell:  
@@ -2045,16 +2045,16 @@ Now. I'm going to be part of the new world
 Order.
 
 [01:44:47] Art Bell:  
-Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be right back. This is C B C.
+Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be right back. This is CBC.
 
-[01:45:05] Unknown Speaker 11:  
-This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+[01:45:05] Unknown Speaker 8:  
+This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:45:16] Ross Mitchell:  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:46:00] Art Bell:  
-Well, here we go again. Here's a fax from Tom in Lancaster, California. Art, I heard the radio program you're talking about with respect to the Trilateral Commission. The show was last night, three four ninety seven on KXNT, Las Vegas, on the Lou Epstein show, and it was stated as fact, heard directly from your mouth by Lou's guest, a female whose name I cannot remember. However, she claims to be an investigative reporter, formerly with Media Bypass, and now with a Huntington Beach-based magazine called Investigative Reporter. The implication was that you could no longer be trusted, that you were overjoyed at receiving the invitation, and that you would immediately accept or have accepted, and are now an agent of the new world order and the one world government. Seventy threes, Tom Lancaster. Then I sold out. How much do you think I got? How much do you think they paid me to join? I mean, you've got to you've got to imagine I'm becoming a fairly big media force here, and we all know the Trilateral Commission doesn't mess with the little guys. They only come to the big media outlets, right? And I believe you know if you look at the chart, I think Peter Jennings is a member, isn't he? Tom Brokaw may be the only non-member of a big network. So I mean, what is your guess out there? Did they pay me a thousand dollars? Was I cheap? Did I sell out cheap? Did I get twenty-five thousand, fifty, a hundred thousand? Well, I'm on. Let's see, three hundred and thirty-two affiliates now. I ought to be worth quite a bit of money. Five reasons to declare war on Canada aren't one. Now they plan to invade us, and they can't afford to. So we'd win a country. We'd go into debt rebuilding. Two. They're close, so it would be an affordable war. Three. No bugs to deal with. You fight in the winter. Four. We could get France to help out too. Their economy needs a war as badly as we do. And five. More room, plus energy to utilize for HAARP. That's Mike and his five good reasons to declare war on Canada. We do. We need a good war. West of the Rockies, you're on the air. Hello.
+Well, here we go again. Here's a fax from Tom in Lancaster, California. Art, I heard the radio program you're talking about with respect to the Trilateral Commission. The show was last night, 3/4/97 on KXNT, Las Vegas, on the Lou Epton show, and it was stated as fact, heard directly from your mouth by Lou's guest, a female whose name I cannot remember. However, she claims to be an investigative reporter, formerly with Media Bypass, and now with a Huntington Beach-based magazine called Investigative Reporter. The implication was that you could no longer be trusted, that you were overjoyed at receiving the invitation, and that you would immediately accept or have accepted, and are now an agent of the new world order and the one world government. 73s, Tom, Lancaster. Then I sold out. How much do you think I got? How much do you think they paid me to join? I mean, you've got to you've got to imagine I'm becoming a fairly big media force here, and we all know the Trilateral Commission doesn't mess with the little guys. They only come to the big media outlets, right? And I believe you know if you look at the chart, I think Peter Jennings is a member, isn't he? Tom Brokaw may be the only non-member of a big network. So I mean, what is your guess out there? Did they pay me $1,000? Was I cheap? Did I sell out cheap? Did I get $25,000, $50,000, $100,000? Well, I'm on. Let's see, 332 affiliates now. I ought to be worth quite a bit of money. Five reasons to declare war on Canada aren't one. Now they plan to invade us, and they can't afford to. So we'd win a country. We'd go into debt rebuilding. Two. They're close, so it would be an affordable war. Three. No bugs to deal with. You fight in the winter. Four. We could get France to help out too. Their economy needs a war as badly as we do. And five. More room, plus energy to utilize for HAARP. That's Mike and his five good reasons to declare war on Canada. We do. We need a good war. West of the Rockies, you're on the air. Hello.
 
 [01:48:40] Caller 32:  
 Yeah, this is [unclear: Hopter] in Fairbanks, Alaska.
@@ -2062,11 +2062,8 @@ Yeah, this is [unclear: Hopter] in Fairbanks, Alaska.
 [01:48:44] Art Bell:  
 Way up north.
 
-[01:48:45] Unknown Speaker 12:  
-Yep.
-
 [01:48:45] Caller 32:  
-That was a good thing you had on about the kids getting messed over because of the economy and the prices of cars being so high.
+Yep. That was a good thing you had on about the kids getting messed over because of the economy and the prices of cars being so high.
 
 [01:48:57] Art Bell:  
 I didn't say anything about the price of cars.
@@ -2680,11 +2677,11 @@ Thanks, sir.
 [02:06:53] Art Bell:  
 Right, thank you. From a member. We'll be right back. Here's a little song about the devil. That's right, is.
 
-[02:07:51] Unknown Speaker 13:  
-You’re listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
+[02:07:51] Unknown Speaker 9:  
+You’re listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:08:59] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:09:27] Art Bell:  
 Oh, this is too cool. I've got something that it says. Don't please don't read this over the air, but so I won't put your name on the air. Comes from the state of Washington. So the rumor of my being in the Trilateral Commission has now actually allegation has made it all the way to Washington, and I'm going to read it on the air anyway, but I won't give your name. Art, I have been informed that the source of the trilateral allegation is Karen Lee Bixman. She is either a reporter for or possibly editor of a national newsletter called The Investigative Reporter. Supposedly, this comes from a cable splice document, whatever the hell that is, and is supposed to be linked to an authentic Pentagon debriefing and plan intended to destroy any organizing efforts of the growing American Patriot movement. Apparently, Ms. Bigsman has a government document referring to the planting of disinformation through the radio, and as I understand it, your name's mentioned in this government document. So there you have it, ladies and gentlemen. Current source of the rumor, or no? It's not a rumor; it's an allegation. She said I am a member of it. God, I want to see this document. Get it to me, and I'll put it on the internet. East of the Rockies, you're on the air. Hello. Yes.
@@ -2884,40 +2881,40 @@ So you could merge as a family.
 Mm-hmm.
 
 [02:15:19] Art Bell:  
-It'll it'll happen.
+It'll happen.
 
-[02:15:20] Unknown Speaker 14:  
+[02:15:20] Caller 44:  
 Mm-hmm.
 
 [02:15:21] Art Bell:  
 It'll happen.
 
 [02:15:22] Caller 44:  
-Well,
+Well, how?
 
 [02:15:26] Art Bell:  
-How? Well, not so long as you have the double twin beds. And listen.
+Well, not so long as you have the double twin beds. And listen.
 
 [02:15:31] Caller 44:  
 Oh, I'm sorry.
 
 [02:15:31] Art Bell:  
-It will happen. You will find the right person. That person is out there. I don't know how it will happen. I I can't. You know, I'm not good enough to make those kinds of predictions. But
+It will happen. You will find the right person. That person is out there. I don't know how it will happen. I can't. You know, I'm not good enough to make those kinds of predictions. But
 
 [02:15:42] Caller 44:  
 Well, if you think you see him, you can show him my picture. Okay. Because I trust your judgment, because you picked this for me.
 
 [02:15:52] Art Bell:  
-I sure did. Thank you, dear. As a matter of fact, to demonstrate to you and Miss Bittman, I hope you're listening, to demonstrate my newly found power as a member of the Trilateral Commission. The day before yesterday, I called the Las Vegas Sun. It's a very mainstream newspaper, and demanded that they run a big story on me. So, if you doubt my power, and you're in Las Vegas, check this morning's Sun newspaper. You'll see a demonstration of my power. International line, you're on the air. Good morning.
+I sure did. Thank you, dear. As a matter of fact, to demonstrate to you and Miss Bixman, I hope you're listening, to demonstrate my newly found power as a member of the Trilateral Commission. The day before yesterday, I called the Las Vegas Sun. It's a very mainstream newspaper, and demanded that they run a big story on me. So, if you doubt my power, and you're in Las Vegas, check this morning's Sun newspaper. You'll see a demonstration of my power. International line, you're on the air. Good morning.
 
 [02:16:36] Caller 45:  
 Good morning, Art. I'm calling from CHED Country in Edmonton, Alberta.
 
 [02:16:39] Art Bell:  
-That's C H E D,
+That's C-H-E-D, indeed.
 
 [02:16:42] Caller 45:  
-Indeed. Yes, sir. How warm to get out get up there in this time of year?
+Yes, sir. How warm does it get out there at this time of year?
 
 [02:16:47] Art Bell:  
 Well, what time? You got to specify a time of day.
@@ -3257,13 +3254,13 @@ I get so many of these sorts of things that I just can't hold on to them all the
 Please send me a copy of that. I think it's because there's so many cat lovers and cat haters out there.
 
 [02:26:44] Art Bell:  
-That's true. Thank you very much for the call. And my cat Comet, by the way, Comet Report, is doing so well. Comet now spends 80 percent of his time out with the rest of us, as opposed to being under the bed, it used to be the other way around. You would only come out when people went to sleep. Now, Comet comes out and is becoming a social cat. I mean, not completely social, mind you. He has yet to intentionally come up and rub up against me, but that day is coming. That day is coming, and I can pick him up and I can cuddle him. It's a really weird thing. I can pick Comet up and cuddle him, but he doesn't like sitting on laps. But boy, if you cuddle him, he'll start to purr. Ooh, Comet is my wild cat, and when I say wild, we're talking ten on a scale of ten, this cat was get me near a human, and I'm going to bite him and scratch him and die if I have to stay, you know, that kind of wild. So that's a long way. We've come a long way. It's been about what nine or ten months. Breaking here at the bottom of the hour. I'm your trilateral guy at CBC. This
+That's true. Thank you very much for the call. And my cat Comet, by the way, Comet Report, is doing so well. Comet now spends 80% of his time out with the rest of us, as opposed to being under the bed, it used to be the other way around. You would only come out when people went to sleep. Now, Comet comes out and is becoming a social cat. I mean, not completely social, mind you. He has yet to intentionally come up and rub up against me, but that day is coming. That day is coming, and I can pick him up and I can cuddle him. It's a really weird thing. I can pick Comet up and cuddle him, but he doesn't like sitting on laps. But boy, if you cuddle him, he'll start to purr. Ooh, Comet is my wild cat, and when I say wild, we're talking 10 on a scale of 10. This cat was get me near a human, and I'm going to bite him and scratch him and die if I have to stay, you know, that kind of wild. So that's a long way. We've come a long way. It's been about what nine or ten months. Breaking here at the bottom of the hour. I'm your trilateral guy at CBC.
 
-[02:28:18] Unknown Speaker 15:  
-Is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+[02:28:18] Unknown Speaker 10:  
+This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:28:53] Ross Mitchell:  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. Seven zero two seven two seven one two two Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:29:17] Art Bell:  
 Here I am once again, Mister Trilateral. You know what I've got? I've got plans. I've got the actual maps of where all the concentration camps are going to be located. You ought to see it. Looks like a rose garden or something. So many pins in the map. It's where we're going to take the uncooperative out there and retrain them, or ensure they never see the light of day. They'll be delivered there by black helicopter and trained by those that will report me and those like me. So there you are, Bixman. Take that and run with it. East over the Rockies, you are on the air.
@@ -3390,7 +3387,7 @@ Talk
 [02:32:58] Art Bell:  
 About dumb.
 
-[02:33:00] Unknown Speaker 16:  
+[02:33:00] Unknown Speaker 11:  
 Dumb.
 
 [02:33:02] Caller 51:  
@@ -3517,19 +3514,19 @@ You think so?
 Yeah.
 
 [02:35:26] Art Bell:  
-Well, I think there are more risks involved in in in terrestrial production of of that sort than there would be in the astral plane.
+Well, I think there are more risks involved in terrestrial production of that sort than there would be in the astral plane.
 
 [02:35:37] Caller 52 (Stephen):  
-That's true. And then the the trucker tonight who said he has lost time and had the same song.
+That's true. And then the trucker tonight who said he has lost time and had the same song.
 
-[02:35:44] Unknown Speaker 17:  
+[02:35:44] Art Bell:  
 Yep.
 
 [02:35:44] Caller 52 (Stephen):  
-He's probably listening to Alice's Restaurant Massacree or
+He's probably listening to Alice's Restaurant Massacree or In-A-Gadda-Da-Vida.
 
 [02:35:52] Art Bell:  
-In-A-Gadda-Da-Vida. 18 minutes, right, for In-A-Gadda-Da-Vida? Yeah. Well, that's that's a good thought. Thank you very much. They don't make long songs the way they used to. Remember Miss American Pie? That's another good one. During my years as a disc jockey, and I did have those years, see, there were there were a couple of good Beatles ones too. There were some really long songs during which you could perform all sorts of things. West of the Rockies, you're on the air, huh? Baba Booey. Baba Booey. Baba Booey to you. Is that it? That's the only problem with Howard Stern fans. They're general lexicon doesn't go beyond baba buoy, and required to say more than that, they seem to get stuck. A wild card line, you're on the air.
+18 minutes, right, for In-A-Gadda-Da-Vida? Yeah. Well, that's a good thought. Thank you very much. They don't make long songs the way they used to. Remember Miss American Pie? That's another good one. During my years as a disc jockey, and I did have those years, see, there were a couple of good Beatles ones too. There were some really long songs during which you could perform all sorts of things. West of the Rockies, you're on the air, huh? Baba Booey. Baba Booey. Baba Booey to you. Is that it? That's the only problem with Howard Stern fans. Their general lexicon doesn't go beyond Baba Booey, and required to say more than that, they seem to get stuck. A wild card line, you're on the air.
 
 [02:36:56] Caller 53:  
 Hi, Art. Hello. Good morning. I've got a Karen Lee Bixman newsletter if you want to get her on your show. She's actually usually very informative, very very well versed and studied most of her subjects. I was surprised to see your name in her.
@@ -3604,22 +3601,22 @@ Well, I had to search all over the nation here a couple of years ago.
 Yeah.
 
 [02:39:26] Caller 54 (Whispers with Wind):  
-Listen, I just wanted to let let the perfect Ken know that I heard a soulmate call. Was a month or two ago. She said goodnight, and I heard it. And Whispers with Wind is there.
+Listen, I just wanted to let the Perfect Ten know that I heard a soulmate call. Was a month or two ago. She said goodnight, and I heard it. And Whispers with Wind is there.
 
 [02:39:36] Art Bell:  
-Whispers. They
+Whispers?
 
 [02:39:37] Caller 54 (Whispers with Wind):  
-Never meet each other, but.
+They never meet each other, but.
 
 [02:39:39] Art Bell:  
 Whisper. Wait a minute. Whispers with Wind.
 
 [02:39:42] Caller 54 (Whispers with Wind):  
-Yeah, that's I'm
+Yeah, that's... I'm part Cherokee.
 
 [02:39:43] Art Bell:  
-Fort Cherokee. Uh huh. And so you too feel you heard your soulmate.
+Uh huh. And so you too feel you heard your soulmate?
 
 [02:39:48] Caller 54 (Whispers with Wind):  
 I believe I heard it when she said it then, and that we were made in heaven.
@@ -3637,13 +3634,13 @@ So you're a god.
 I'm a son of God.
 
 [02:40:08] Art Bell:  
-You're this. You're the son of God. A son of God. A son of God. A god or the god. I think we all are. So God is within it all, and so your your godliness is in that sense.
+You're this. You're the son of God. A son of God. A son of God. A god or the god. I think we all are. So God is within it all, and so your godliness is in that sense.
 
-[02:40:24] Unknown Speaker 18:  
+[02:40:24] Caller 54 (Whispers with Wind):  
 Sure.
 
 [02:40:24] Art Bell:  
-I got you. All right, Whispers with Wind. Thank you very much for the call and. the dating service will continue west of the Rockies. You're on the air. Hello.
+I got you. All right, Whispers with Wind. Thank you very much for the call. And the dating service will continue. West of the Rockies, you're on the air. Hello.
 
 [02:40:35] Caller 55:  
 Hello.
@@ -3670,10 +3667,10 @@ Okay, it's delayed on this radio. We know that. Yeah,
 That's why you have to turn it off.
 
 [02:40:54] Caller 55:  
-Okay. What's up? This is my first time listening to yourself. I was just calling. I'm in San Diego. I just moved out here, man. How
+Okay. What's up? This is my first time listening to your show. I was just calling. I'm in San Diego. I just moved out here, man.
 
 [02:41:03] Art Bell:  
-Do you like it?
+How do you like it?
 
 [02:41:05] Caller 55:  
 It's pretty cool. It's pretty cool.
@@ -3691,10 +3688,10 @@ Why did you move from Cincinnati to San Diego?
 For the weather. Definitely.
 
 [02:41:15] Art Bell:  
-It's a good answer. First time callers, area 702-727-1222. Call the wild card line, area 702-727-1295. excellent. All right, thank you very much for the call, and do not ever, ever call me again. Crazy people used to the Rockies. You're on the air. Hello. Hello,
+It's a good answer. First time callers, area 702-727-1222. Call the wild card line, area 702-727-1295. Excellent. All right, thank you very much for the call, and do not ever, ever call me again. Crazy people. East of the Rockies, you're on the air. Hello.
 
 [02:41:41] Caller 56 (Steve):  
-Art. Steve from South Dakota.
+Hello, Art. Steve from South Dakota.
 
 [02:41:42] Art Bell:  
 Hello, Steve.
@@ -3706,13 +3703,13 @@ How are you tonight?
 Well, you're listening, aren't you?
 
 [02:41:46] Caller 56 (Steve):  
-Oh yes, I am. I went outside a little while ago and saw Hale-Bopp through my binoculars. Boy, is really something else.
+Oh yes, I am. I went outside a little while ago and saw Hale-Bopp through my binoculars. Boy, it is really something else.
 
 [02:41:53] Art Bell:  
 It's getting brighter and brighter and brighter.
 
 [02:41:57] Caller 56 (Steve):  
-Have you had your scope out to see it yet? know it has you know quite a tail on it right now.
+Have you had your scope out to see it yet? You know, it has, you know, quite a tail on it right now.
 
 [02:42:05] Art Bell:  
 Yes, I actually think it's better observed with binoculars.
@@ -3921,17 +3918,17 @@ Well, you're wonderful, Art, and thanks for your, your keeping me awake all nigh
 [02:47:32] Art Bell:  
 All right, my friend. Take care, and report immediately to the John Birch Society. All right. Well, we're going to pause here. And again, if you want proof of my power in my recent trilateral association, check out the Las Vegas Sun newspaper. I ordered them to print an article. You'll see it.
 
-[02:48:10] Unknown Speaker 19:  
+[02:48:10] Unknown Speaker 12:  
 This is CBC.
 
-[02:48:30] Unknown Speaker 20:  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
+[02:48:30] Unknown Speaker 13:  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:49:48] Ross Mitchell:  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:50:10] Art Bell:  
-That's exactly what it is. Good morning, everybody. I'm Art Bell. All right, somebody has sent me this this Bixman business, and it is Fruitcake City, man. Absolute Fruitcake City. I'll tell you more about it. This is unbelievable. Absolutely unbelievable. Serious Fruitcake City, west of the Rockies. You're on the air. Hello.
+That's exactly what it is. Good morning, everybody. I'm Art Bell. All right, somebody has sent me this this Bixman business, and it is Fruitcake City, man. Absolute Fruitcake City. I'll tell you more about it. This is unbelievable. Absolutely unbelievable. Serious Fruitcake City. West of the Rockies, you're on the air. Hello.
 
 [02:50:39] Caller 59 (Catherine):  
 Good morning, Art. How are you?
@@ -4011,11 +4008,11 @@ Oh, I gotta write this down.
 [02:52:25] Art Bell:  
 Yep. Her name is Maria Muldaur, and you know what? She's gonna be out in Boulder City.
 
-[02:52:30] Unknown Speaker 21:  
+[02:52:30] Caller 60 (Jan):  
 Really?
 
 [02:52:31] Art Bell:  
-Yeah. I found out in the next few days. Sometimes she's going to be out in Boulder City. Let's be absolutely certain we know what we're talking about here. All right. Here it is.
+Yeah. I found out in the next few days sometime she's going to be out in Boulder City. Let's be absolutely certain we know what we're talking about here. All right. Here it is.
 
 [02:52:44] Art Bell:  
 Could that be it?
@@ -4026,20 +4023,20 @@ That's it.
 [02:52:45] Art Bell:  
 Uh huh. That's Maria Muldaur.
 
-[02:52:47] Unknown Speaker 22:  
+[02:52:47] Unknown Speaker 14:  
 What a classic.
 
 [02:52:48] Art Bell:  
-Oh man, she's a classy lady too. Although every time someone says my name to her, she she keeps saying Art Bell. Where where's my money? My money. You're playing my song. Where's my money, Art Bell? Do you
+Oh man, she's a classy lady too. Although every time someone says my name to her, she keeps saying, "Art Bell, where's my money? My money. You're playing my song. Where's my money, Art Bell?"
 
 [02:53:02] Caller 60 (Jan):  
-Have the name of that?
+Do you have the name of that?
 
 [02:53:05] Art Bell:  
 It's called Midnight at the Oasis.
 
 [02:53:09] Caller 60 (Jan):  
-Great. Hey, one more thing. I sent you a tape of band called Dead Can Dance. Did you get that?
+Great. Hey, one more thing. I sent you a tape of a band called Dead Can Dance. Did you get that?
 
 [02:53:16] Art Bell:  
 Of a band called what?
@@ -4545,7 +4542,7 @@ It's cold, about sixteen to twenty degrees below zero. And as we speak, I'm look
 [03:04:08] Caller 66:  
 Ah,
 
-[03:04:08] Unknown Speaker 23:  
+[03:04:08] Unknown Speaker 15:  
 Yeah. What?
 
 [03:04:08] Caller 66:  
@@ -4661,14 +4658,14 @@ Figures.
 [03:06:55] Caller 67 (David):  
 One more thing.
 
-[03:06:56] Unknown Speaker 24:  
+[03:06:56] Art Bell:  
 Mm-hmm.
 
 [03:06:56] Caller 67 (David):  
-About last time Richard Hoagland was on, he was talking about the T-Rex that they found the DNA
+About last time Richard Hoagland was on, he was talking about the T-Rex that they found the DNA in.
 
 [03:07:03] Art Bell:  
-In. Right.
+Right.
 
 [03:07:04] Caller 67 (David):  
 That's not the one that the government seized. There's another one they found a few months earlier in Montana.
@@ -4734,13 +4731,13 @@ Well.
 But I've seen a drawing of it, and it looks sort of like the down you'd see on a baby chick or something like that.
 
 [03:08:34] Art Bell:  
-Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous. Came
+Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous.
 
-[03:09:27] Unknown Speaker 25:  
-This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+[03:09:27] Unknown Speaker 16:  
+This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's seven o two seven two seven one two nine five. First time callers can reach Art Bell at seven o two seven two seven one two two two. Seven o two seven two seven one two two two. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:10:32] Art Bell:  
 She is classy, very classy, isn't
@@ -4751,7 +4748,7 @@ She? You don't have to answer. There's no need
 [03:10:44] Art Bell:  
 To see. Coming to Boulder City
 
-[03:10:46] Unknown Speaker 26:  
+[03:10:46] Unknown Speaker 17:  
 Too. I'll see your belly dance, dancer, and you can be my.
 
 [03:10:53] Art Bell:  
@@ -4904,7 +4901,7 @@ Okay.
 [03:16:15] Art Bell:  
 All right, thank you. Of course, I would love to get them, but. I really, really worry when it's you know a one of a kind thing, and you're sending it, and you want to get it back. That please don't do that. You know, I never thought of that. Go out and buy a scanner, scan the stuff, and take the scanner back the next day.
 
-[03:16:34] Unknown Speaker 27:  
+[03:16:34] Unknown Speaker 18:  
 No.
 
 [03:16:35] Art Bell:  
