@@ -914,19 +914,19 @@ Well, I guess I can. They have thus far prevented nuclear warfare, which is good
 Yeah, it's not going to happen.
 
 [01:25:09] Art Bell:  
-Pole shift will not
+Pole shift will not happen.
 
 [01:25:10] R. Scott Lemriel:  
-Happen. The Seres, no. One of the things the Seres have done, really, they've suspended the polar flips of this planet permanently.
+The Seres, no. One of the things the Seres have done, really, they've suspended the polar flips of this planet permanently.
 
 [01:25:17] Art Bell:  
 Really,
 
 [01:25:18] R. Scott Lemriel:  
-Really, and they have the technology and the ability to do it. And there are spiritual beings beyond them that are their mentors that are in harmony with this. So you know, the reason the polls flip psychically has to goes back in galactic history in our solar system, but that can be stopped, and they have the ability to do
+Really, and they have the technology and the ability to do it. And there are spiritual beings beyond them that are their mentors that are in harmony with this. So you know, the reason the poles flip psychically has to goes back in galactic history in our solar system, but that can be stopped, and they have the ability to do that.
 
 [01:25:39] Art Bell:  
-That. And you're saying they have stopped it. And why are they doing all this for us?
+And you're saying they have stopped it. And why are they doing all this for us?
 
 [01:25:44] R. Scott Lemriel:  
 Well, they're preparing people to go through a transformation, and that transformation is simply one of recalling who they are, how they got here, and who they really, what their real destiny really is as beings. That's a big thing to do that on a planet like this. I'll go back a little bit in planetary history about the way tyrant extraterrestrial races work, particularly one I know of, and the mentors behind them that controlled them that were defeated and sent back into the peril dimension they came from and locked there. They can't come back. So what's been running now for half a million years is an automatic, subconscious terrorizing program in the reptilian race and other races that were left in them. And the only way you could have, before a few years ago, that you could have prevented this or stopped it is to go to war and defeat them again. The problem with that approach is very simple: when they come to a planet under treaty and establish some diplomatic ties here, which they're allowed to do, they always bring a particular one device. I
