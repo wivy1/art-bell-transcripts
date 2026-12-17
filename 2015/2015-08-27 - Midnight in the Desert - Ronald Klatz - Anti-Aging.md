@@ -22,7 +22,7 @@ Sure, Art. But I have more than just purple and yellow.
 Just kidding. Anyway, you know there are so many. I'm sorry, but fraudulent things going on in the world of anti-aging medicine that I you know I want to go out of my way for people to know.
 
 [00:07:37] Ronald Klatz:  
-Let's be fair, Art. Let's say there's.
+Well, let's be fair, Art. Let's say there's.
 
 [00:07:38] Art Bell:  
 I'm being fair.
@@ -58,7 +58,7 @@ Dangerous things, yeah.
 With heat. You know.
 
 [00:08:51] Ronald Klatz:  
-Anyway, so we created myself and a handful of other physicians created the American Academy of Anti-Aging Medicine. Again, different from anti-aging marketing. Now, just such a good term that the marketers glommed onto it, and you know, a lot of vitamins have been sold, and a lot of other products have been sold, and I can't disagree with you. You know, some of them are fairly worthless, but a lot of them are not, and so you know. But again, you know, anti-aging medicine is what the doctors do, and that's pretty good. That's pretty strong, straightforward scientific stuff. At least the doctors of the American Academy of Anti-Aging Medicine, and we're now in 120 countries around the world, and associated with a bunch of major medical universities, and offering advanced degrees and master levels, and even PhD level degrees. So I mean, anti-aging medicine is a little bit different than anti-aging marketing, but I agree with you. You got to be careful with anti-aging marketing because it's so easy to make claims.
+Anyway, so we created myself and a handful of other physicians created the American Academy of Anti-Aging Medicine. Again, different from anti-aging marketing. Now, it's just such a good term that the marketers glommed onto it, and you know, a lot of vitamins have been sold, and a lot of other products have been sold, and I can't disagree with you. You know, some of them are fairly worthless, but a lot of them are not, and so you know. But again, you know, anti-aging medicine is what the doctors do, and that's pretty good. That's pretty strong, straightforward scientific stuff. At least the doctors of the American Academy of Anti-Aging Medicine, and we're now in 120 countries around the world, and associated with a bunch of major medical universities, and offering advanced degrees and master levels, and even PhD level degrees. So I mean, anti-aging medicine is a little bit different than anti-aging marketing, but I agree with you. You've got to be careful with anti-aging marketing because it's so easy to make claims.
 
 [00:09:52] Art Bell:  
 Okay, well I get a lot of spam every day, and I guarantee you, four or five of them are about how to arrest aging now. Guaranteed. Guaranteed.
@@ -148,10 +148,10 @@ Can I ask a question?
 Sure.
 
 [00:13:21] Ronald Klatz:  
-How do I get to be the apologist for the conventional medicine establishment? I'm on the other side of the coin.
+How did I get to be the apologist for the conventional medicine establishment? I'm on the other side of the coin.
 
 [00:13:30] Art Bell:  
-You're just a doctor, and so I'm taking it out on you. I took it out. By the way, I took it out on my own doctor, and he said, " Yeah, I agree with you." You know, so it's
+You're just a doctor, and so I'm taking it out on you. I took it out. By the way, I took it out on my own doctor, and he said, "Yeah, I agree with you." You know, so it's
 
 [00:13:42] Ronald Klatz:  
 We're the answer. Art, the anti-aging doctors, the anti-aging doctors, the guys who are part of the new paradigm of healthcare. We're part of the answer, not part of the problem. I'm, you know, I'm. You're 100% right. The system is broken. The system is broken beyond repair.
@@ -172,13 +172,13 @@ Well, I won't tell you about my situation. Well, yes, I will. Okay, I'm a physic
 Yes.
 
 [00:14:34] Ronald Klatz:  
-I'm.
+I'm...
 
 [00:14:35] Art Bell:  
 Well, I mean, I don't know that for sure.
 
 [00:14:37] Ronald Klatz:  
-Not that old. Well, just take my word for it.
+I'm not that old. Well, just take my word for it.
 
 [00:14:39] Art Bell:  
 Okay.
@@ -190,19 +190,19 @@ You know, I'm a doctor. Do say take my word for it.
 Okay. I'm a doctor. Trust me.
 
 [00:14:46] Ronald Klatz:  
-Yeah, exactly. So you know, I'm paying about $1,000 a month for health care just for me, not for my family, just for me. Now, I had to go to see a doctor the other day, you know, a colleague, if you will, because I had a sore throat and I was very concerned because I had a little nodule in my throat. I said, " Well, it's not supposed to be there." I just wanted to take a look at it with a little scope he has. It takes them all of five minutes at most.
+Yeah, exactly. So you know, I'm paying about $1,000 a month for health care just for me, not for my family, just for me. Now, I had to go to see a doctor the other day, you know, a colleague, if you will, because I had a sore throat and I was very concerned because I had a little nodule in my throat. I said, "Well, it's not supposed to be there." I just wanted to take a look at it with a little scope he has. It takes them all of five minutes at most.
 
 [00:15:15] Art Bell:  
 Professional courtesy?
 
 [00:15:16] Ronald Klatz:  
-I. That's what I was expecting, frankly, when I walked in the door. But oh no, oh no, they can't do that. They have to call my insurance company. My insurance company has it tells them they have to charge me the minimum, you know, the whatever it is. They take a percentage or whatever, and I'm in there for it should have been less than five minutes, but I was in there for all of maybe about twelve minutes. I looked at my watch because for eight of those twelve minutes he had to write a medical record. He had to make notes because he's not allowed to see me without making notes. Now, even though most of the time he spent looking at the notes, making the notes, playing with the computer, he only spent two minutes really looking down my throat and saying, " Ah, it's nothing. Don't worry, it'll go away. Just you know, use an acid. You'll be fine. A little reflux, you'll be fine. Don't worry about."
+I. That's what I was expecting, frankly, when I walked in the door. But oh no, oh no, they can't do that. They have to call my insurance company. My insurance company has it tells them they have to charge me the minimum, you know, the whatever it is. They take a percentage or whatever, and I'm in there for it should have been less than five minutes, but I was in there for all of maybe about twelve minutes. I looked at my watch because for eight of those twelve minutes he had to write a medical record. He had to make notes because he's not allowed to see me without making notes. Now, even though most of the time he spent looking at the notes, making the notes, playing with the computer, he only spent two minutes really looking down my throat and saying, "Ah, it's nothing. Don't worry, it'll go away. Just you know, use an acid. You'll be fine. A little reflux, you'll be fine. Don't worry about it."
 
 [00:16:12] Art Bell:  
-You're lucky your insurance company didn't see the word nodule and go, " Gonna have to cancel this guy."
+You're lucky your insurance company didn't see the word nodule and go, "Gonna have to cancel this guy."
 
 [00:16:19] Ronald Klatz:  
-Okay, in spite of the fact I had the best health insurance that you can buy.
+Okay, in spite of the fact that I had the best health insurance that you can buy.
 
 [00:16:23] Art Bell:  
 Yeah,
@@ -294,7 +294,7 @@ Doctor, hold tight. We'll be right back.
 [00:24:15] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Has an entrance to what some are calling an alien base been found? A large underwater opening was found on the Malibu, California coast, located at Point Dume. The discovery was announced in 2014 on the Dark Matter Radio Network and was made using Google Earth by Maxwell, Dale Romero and Jimmy Church. Researchers and UFO buffs alike have been searching for it for the past 40 years. The site has been a focus within the UFO community as a proposed hotspot for flying objects. The pillars, which are thought to be support beams, are more than 600 feet tall underwater, and the entrance is at a depth of 2,000 feet below the water's surface. A paper published in 2009 by the United States Geological Survey was shown to the Huffington Post, and scientists who have been studying this area refer to it as Sycamore Knoll. David Schwartz, a geologist with the USGS, says this is interpreted as a thrust fault, meaning one side of the crust moves up over the other, and what we're looking at is interpreted as being the surface expression of this Dume thrust, which is part of a large fault system in Southern California. Still, speculations regarding the strange underwater area continue to draw attention by some to this day, and many UFO enthusiasts can't help but to wonder if it's simply a natural occurrence or if it could be related to the sightings in that area.
 
-NASA is determined to probe our neighboring celestial bodies in the hopes to find alien microbial life within 20 to 30 years, according to NASA scientist Ellen Stofan. Back in April of this year at the Solar System and Beyond panel conference in Washington, for the scientists, the most interesting places to look for life are other worlds which fall within the galactic habitable zones around stars similar to our own. The researchers at NASA are primarily looking for rocky planets that may contain water. Scientists estimate that the search for life is about one generation away from making that discovery, and NASA has many new projects currently in the works. You really should take a look at these new photos on `DarkMatterNews.com`.
+NASA is determined to probe our neighboring celestial bodies in the hopes to find alien microbial life within 20 to 30 years, according to NASA scientist Ellen Stofan. Back in April of this year at the Solar System and Beyond panel conference in Washington, for the scientists, the most interesting places to look for life are other worlds which fall within the galactic habitable zones around stars similar to our own. The researchers at NASA are primarily looking for rocky planets that may contain water. Scientists estimate that the search for life is about one generation away from making that discovery, and NASA has many new projects currently in the works. You really should take a look at these new photos on `darkmatternews.com`.
 
 This poor woman, medical doctors in Sichuan, a province in southwest China, recently diagnosed an 87-year-old Chinese woman who had a large extruding from her head with a condition known as cornu cutaneum or cutaneous horns. Seven years ago, Liang noticed something on her head which looked like a black mole at the time, but didn't think anything of it. Two years later, it turned into something much more, and she began to have cause for concern. The woman's son thought the Chinese medicine would cure the problem, but unfortunately, that didn't work. Her son says now the horn is painful and prevents her from sleeping, and bleeds from time to time. Now measuring just over five inches, the elderly woman's family thinks that the surgical procedure to remove it may not be the best option at this point due to her age. Currently, the doctors are seeking alternative options to get rid of the horn for good.
 
@@ -307,7 +307,7 @@ And what you're going to about to hear, as soon as we begin talking about anti-a
 Oh well, thank you, Art.
 
 [00:28:45] Art Bell:  
-All right. So, a listener has a comment, and then we'll launch. But really, this is relevant. It's John, and he said, " Art, I remember from one of the old interviews that you did with Dr. Klatz that he said something like, ' If you can hold out for another thirty years, then the technology for infinite life extension will be here.'" Now, that might have been.
+All right. So, a listener has a comment, and then we'll launch. But really, this is relevant. It's John, and he said, "Art, I remember from one of the old interviews that you did with Dr. Klatz that he said something like, ' If you can hold out for another thirty years, then the technology for infinite life extension will be here.'" Now, that might have been.
 
 [00:29:12] Ronald Klatz:  
 I don't think I said infinite life extension.
@@ -325,7 +325,7 @@ Right, right, right. Yeah.
 Well,
 
 [00:29:21] Art Bell:  
-He says, " I wonder, are we still on track?"
+He says, "I wonder, are we still on track?"
 
 [00:29:24] Ronald Klatz:  
 Oh yeah, yeah. We're going faster than I ever thought we would. Right now, okay. Let me back up for a second. When I said that, that was about nineteen. I think the last time we did a show together, you and I, was 1998, somewhere around there.
@@ -550,7 +550,7 @@ And his you know hindquarters, he was getting arthritis.
 Got it.
 
 [00:38:47] Ronald Klatz:  
-And he couldn't move around too fast, and people would chide me. They'd say, " Hey, Dr. Klatz, now, you always talk about preventive medicine. You always talk about you know longevity and all this stuff. You know how come your dog's growing old?" And I said, well, that's what dogs do, you know. He's an old dog, and they said, well, that's no good, and they bugged me, and to the point where I said, well, you know, maybe I'll try some of this stuff on my dog.
+And he couldn't move around too fast, and people would chide me. They'd say, "Hey, Dr. Klatz, now, you always talk about preventive medicine. You always talk about you know longevity and all this stuff. You know how come your dog's growing old?" And I said, well, that's what dogs do, you know. He's an old dog, and they said, well, that's no good, and they bugged me, and to the point where I said, well, you know, maybe I'll try some of this stuff on my dog.
 
 [00:39:12] Art Bell:  
 So you experimented on your dog.
@@ -715,7 +715,7 @@ Okay, all right.
 It's really pretty exciting.
 
 [00:46:58] Art Bell:  
-New listener, she thinks, " Art, you seem off tonight? You're angry." No, no, Holly, I'm not. You are a new listener, and I'm glad to have you. But I'm not at all angry. In fact, I'm in a superb mood. I just I'm not the wuss of a talk show host that you're probably used to listening to, Holly, and I have strong opinions. I have a very dry sense of humor, and you'll eventually get used to me. Doctor Klatz, welcome back.
+New listener, she thinks, "Art, you seem off tonight? You're angry." No, no, Holly, I'm not. You are a new listener, and I'm glad to have you. But I'm not at all angry. In fact, I'm in a superb mood. I just I'm not the wuss of a talk show host that you're probably used to listening to, Holly, and I have strong opinions. I have a very dry sense of humor, and you'll eventually get used to me. Doctor Klatz, welcome back.
 
 [00:47:24] Ronald Klatz:  
 Well, thank you, Art. Can I mention our website?
@@ -730,13 +730,13 @@ You sure?
 Yeah, of course you can.
 
 [00:47:30] Ronald Klatz:  
-You know, everything I'm talking about between my dog Lex and hormone replacement therapy and some of the costs of these therapies and you know probably everything that we're going to talk about, right? But you know, most things are online at `worldhealth.net`. `Worldhealth.net`, and that's the official website of the American Academy of Anti-Aging Medicine. We have 26,000 physician members in 120 countries around the world, and if you go to `worldhealth.net`, there's a free newsletter that's called Longevity Magazine, and every week we go through about 400 journals, just pulling the articles that have to do with improving the quality and the quantity of the human lifespan, or improving, you know, human performance, whether it be you know sports performance or memory or the prevention of cancer. I mean, it's really useful stuff, and people love it. It's award-winning, and you can sign up for it for free, only if they're your listener, Art.
+You know, everything I'm talking about between my dog Lex and hormone replacement therapy and some of the costs of these therapies and you know probably everything that we're going to talk about, right? But you know, most things are online at `worldhealth.net`. `worldhealth.net`, and that's the official website of the American Academy of Anti-Aging Medicine. We have 26,000 physician members in 120 countries around the world, and if you go to `worldhealth.net`, there's a free newsletter that's called Longevity Magazine, and every week we go through about 400 journals, just pulling the articles that have to do with improving the quality and the quantity of the human lifespan, or improving, you know, human performance, whether it be you know sports performance or memory or the prevention of cancer. I mean, it's really useful stuff, and people love it. It's award-winning, and you can sign up for it for free, only if they're your listener, Art.
 
 [00:48:34] Art Bell:  
 Now that's a pretty good deal.
 
 [00:48:35] Ronald Klatz:  
-It is. But they sign up for it for free at `WorldHealth.net`, and it's
+It is. But they can sign up for it for free at `worldhealth.net`, and it's
 
 [00:48:43] Art Bell:  
 How will you know?
@@ -763,7 +763,7 @@ Yeah. If they're not, don't even give them another minute. All right. So, back.
 Thank you.
 
 [00:49:03] Art Bell:  
-You bet. Back for one second, Lex the Wonder Dog. Did you do anything for Lex during the course of your experiment that you could not legally do to a person today? Yeah. Think hard. That's a hard question.
+You bet. Back for one second to Lex the Wonder Dog. Did you do anything for Lex during the course of your experiment that you could not legally do to a person today? Yeah. Think hard. That's a hard question.
 
 [00:49:24] Ronald Klatz:  
 Let me think. There probably was not.
@@ -886,7 +886,7 @@ The belief is that we're going to be able to use stem cells to repair every orga
 Wow, that's quite a claim.
 
 [00:56:19] Ronald Klatz:  
-Yeah, because what you have is you have the basic building blocks of the cells of your body. That's what stem cells are. These are the things you know. When you cut yourself, what happens? The body forms a scar. It forms a scab, and it sends out chemical messengers. And in the chemical messengers, it says, " Hey, come fix this torn tissue."
+Yeah, because what you have is you have the basic building blocks of the cells of your body. That's what stem cells are. These are the things you know. When you cut yourself, what happens? The body forms a scar. It forms a scab, and it sends out chemical messengers. And in the chemical messengers, it says, "Hey, come fix this torn tissue."
 
 [00:56:42] Art Bell:  
 Right.
@@ -973,7 +973,7 @@ All right. So even if we could be kept alive through your the other medicines th
 Well, no, they don't cease to exist. They just the end pieces again. They're the end piece of the chromosome, and they get shorter and shorter and shorter. And they and as these and as the telomeres become shorter, they expose certain areas of DNA that lead to age related changes in the body. But they don't disappear entirely.
 
 [01:02:18] Art Bell:  
-All right, hold tight. I think I want to know more about that. I picture this little frayed telomere. A lot of questions, according to what I'm seeing on the Wormhole. So, how do we sound strange if you don't explain it? Right, the Wormhole is. People who are Time Traveler members have two privileges. One, they can go back and listen old shows anytime they want. And two, they can use Wormhole, which means you can send me a message as we do the program. So when I refer to it, that's what I'm talking about, Doctor. Welcome back. When we were talking about telomeres, and I was picturing them as these, I don't know, little sticks frayed on the end. No?
+All right, hold tight. I think I want to know more about that. I picture this little frayed telomere. A lot of questions, according to what I'm seeing on the Wormhole. So, how do we sound strange if you don't explain it? Right, the Wormhole is. People who are Time Traveler members have two privileges. One, they can go back and listen to old shows anytime they want. And two, they can use the Wormhole, which means you can send me a message as we do the program. So when I refer to it, that's what I'm talking about, Doctor. Welcome back. When we were talking about telomeres, and I was picturing them as these, I don't know, little sticks frayed on the end. No?
 
 [01:03:04] Ronald Klatz:  
 More like shoelaces.
@@ -1084,14 +1084,14 @@ The talk is among the insurance companies for women, girls who are born today, s
 120 years old. Wow. Okay, Doctor. Hold tight. My God, I remember, and I'm sure many of you do that one day. You know, you go into the bathroom, and you're going to be a nice day today. And you look and my God, there's a gray hair. What do you do? You don't talk about anti-aging, you pull the sucker out. I'm Art Bell, and this is Midnight in the Desert. Please remain where you are.
 
 [01:10:38] Leo Ashcraft:  
-Dark Matter News. I'm Leo Ashcraft. Well, maybe the mystery of the Black Knight UFO has been solved by a YouTube novice in just 11 minutes. Well, the narrator even apologized for his amateur presentation, but after an 11-minute do-it-yourself filming attempt, YouTube user NUA appears to have successfully debunked the 1998 photographs of the so-called Black Knight satellite. His video presents photographic evidence from UFO conspiracists who claim they had further proof of the mysterious alien satellite. But alien researchers have been calling the myth one of the most convincing pieces of evidence for the existence of intelligent extraterrestrial life for the past 17 years, while some claim it has orbited Earth for at least 13,000 years. But NUA says different. In his video titled " Black Knight Satellite UFO Documentary: Truth Exposed" (2015), he claims to conclusively prove the Black Knight, as photographed in 1998 in NASA images, was nothing more than a satellite thermal blanket lost by the crew of the Endeavour space shuttle as they worked on the developing International Space Station. And in fact, after releasing the pictures in 1998, NASA said it was a thermal blanket, but it did not stop a wave of conspiracies branding it a huge cover-up. The legend of the alien satellite seems to have been retrospectively dated back to 1899 when Nikola Tesla announced he was picking up radio waves from space, prompting people to suggest something alien was out there.
+Dark Matter News. I'm Leo Ashcraft. Well, maybe the mystery of the Black Knight UFO has been solved by a YouTube novice in just 11 minutes. Well, the narrator even apologized for his amateur presentation, but after an 11-minute do-it-yourself filming attempt, YouTube user NUA appears to have successfully debunked the 1998 photographs of the so-called Black Knight satellite. His video presents photographic evidence from UFO conspiracists who claim they had further proof of the mysterious alien satellite. But alien researchers have been calling the myth one of the most convincing pieces of evidence for the existence of intelligent extraterrestrial life for the past 17 years, while some claim it has orbited Earth for at least 13,000 years. But NUA says different. In his video titled "Black Knight Satellite UFO Documentary: Truth Exposed" (2015), he claims to conclusively prove the Black Knight, as photographed in 1998 in NASA images, was nothing more than a satellite thermal blanket lost by the crew of the Endeavour space shuttle as they worked on the developing International Space Station. And in fact, after releasing the pictures in 1998, NASA said it was a thermal blanket, but it did not stop a wave of conspiracists branding it a huge cover-up. The legend of the alien satellite seems to have been retrospectively dated back to 1899 when Nikola Tesla announced he was picking up radio waves from space, prompting people to suggest something alien was out there.
 
 A moment caught on video as a ghost is moving a chair across the floor of a haunted house in front of a stunned paranormal investigator, ghost hunters who captured the footage while probing unusual goings on at the property said the sight left them gobsmacked. The spooky footage shows the moment a chair was apparently moved by a ghost across the floor of a haunted house. The investigators said it is strong evidence of the existence of ghostly spirits.
 
-A giant ancient monolith has been discovered off of Sicily's coast, and it may be up to 10,000 years old. A 130-foot stone monolith has been discovered in the sea off of the Italian coast, researchers say is at least 9,500 years old, but carbon dating says it may even be older. The find was made during a high-resolution mapping survey of the seafloor off the coast of Sicily. The stone is in 131 feet of water, at about 37 miles south of the Italian island. The regularly shaped stone is about 39 feet long and is estimated to weigh 15 tons. It has three 24-inch holes, two in its sides and a third one at one end that passes completely through from one side to the other. While the model's original function remains a mystery, while its original function remains a mystery, one guess made by the researchers is that it may have been used as a lighthouse, with the hole in the end holding a torch as a beacon. While the researchers have dated the model's age to approximately 9,500 BP, because at the time the region was inundated by the sea, and due to the dramatic rise in global sea levels that followed the end of the last ice age. But radiocarbon dating results from encrusted seashell deposits on the stone have dated it back to approximately 40,000 BCE. Of course, this could simply mean that the original stone was taken from the sea by the monolith crafters, but this does suggest that its construction could be much older. This find, along with other sites such as in Göbekli Tepe in Turkey, indicate that our ancestors were far more capable technologically than what is commonly accepted by mainstream science. The researchers address this in their publication, " The Monolith Found," supporting this technological capability, stating it was made of a single large block, it required a cutting, extraction, transportation, and installation, which undoubtedly reveals important technical skills and great engineering. So that belief that our ancestors lacked the knowledge, skill, and technology to exploit marine resources or make sea crossings is progressively being abandoned. I'm Leo Ashcraft for Dark Matter News.
+A giant ancient monolith has been discovered off of Sicily's coast, and it may be up to 10,000 years old. A 130-foot stone monolith has been discovered in the sea off of the Italian coast, researchers say is at least 9,500 years old, but carbon dating says it may even be older. The find was made during a high-resolution mapping survey of the seafloor off the coast of Sicily. The stone is in 131 feet of water, at about 37 miles south of the Italian island. The regularly shaped stone is about 39 feet long and is estimated to weigh 15 tons. It has three 24-inch holes, two in its sides and a third one at one end that passes completely through from one side to the other. While the model's original function remains a mystery, while its original function remains a mystery, one guess made by the researchers is that it may have been used as a lighthouse, with the hole in the end holding a torch as a beacon. While the researchers have dated the model's age to approximately 9,500 BP, because at the time the region was inundated by the sea, and due to the dramatic rise in global sea levels that followed the end of the last ice age. But radiocarbon dating results from encrusted seashell deposits on the stone have dated it back to approximately 40,000 BCE. Of course, this could simply mean that the original stone was taken from the sea by the monolith crafters, but this does suggest that its construction could be much older. This find, along with other sites such as in Göbekli Tepe in Turkey, indicate that our ancestors were far more capable technologically than what is commonly accepted by mainstream science. The researchers addressed this in their publication, "The Monolith Found," supporting this technological capability, stating it was made of a single large block, it required a cutting, extraction, transportation, and installation, which undoubtedly reveals important technical skills and great engineering. So that belief that our ancestors lacked the knowledge, skill, and technology to exploit marine resources or make sea crossings is progressively being abandoned. I'm Leo Ashcraft for Dark Matter News.
 
 [01:14:36] Art Bell:  
-If you want to come on the phone, it's area code 952-225-5278. That's 952-225-5278. If you want to come on Skype, go ahead and groan. I'm going to give out the instructions because a lot of people don't know. If you have a smartphone of virtually any description, download Skype. It's free, right? Skype is free. And then when you get it, become familiar with it, and add us to your contacts. Now, how do you do that? Well, it's simple. On Skype, you just hit the little plus sign. You know, like add a contact. And if you're in North America, you put in MITD51. That's as in Midnight in the Desert. MITD51. If you're outside North America, in the rest of the world, and we cover it all, same deal. Just hit the little plus sign. Add MITD55. That's MITD55 five five in the rest of the world, and you can call us for free. And when you're on a smartphone, you'll sound like a million dollars. And by the way, if you're listening on your smartphone, yes, there is a solution. If you're listening, just hit pause on what you're listening to when the phone call goes through. So it all works, and we're going to be using that a lot tomorrow night when we play a game called. Well, you want to know? Go to my Facebook site. Going to be a lot of fun. All right, back now to Doctor Klatz. A couple of other really important questions I want to get out.
+If you want to come on the phone, it's area code 952-225-5278. That's 952-225-5278. If you want to come on Skype, go ahead and groan. I'm going to give out the instructions because a lot of people don't know. If you have a smartphone of virtually any description, download Skype. It's free, right? Skype is free. And then when you get it, become familiar with it, and add us to your contacts. Now, how do you do that? Well, it's simple. On Skype, you just hit the little plus sign. You know, like add a contact. And if you're in North America, you put in MITD51. That's as in Midnight in the Desert. MITD51. If you're outside North America, in the rest of the world, and we cover it all, same deal. Just hit the little plus sign. Add MITD55. That's MITD55 five five in the rest of the world, and you can call us for free. And when you're on a smartphone, you'll sound like a million dollars. And by the way, if you're listening on your smartphone, yes, there is a solution. If you're listening, just hit pause on what you're listening to when the phone call goes through. So it all works, and we're going to be using that a lot tomorrow night when we play a game called. Well, you want to know? Go to my Facebook site. It's going to be a lot of fun. All right, back now to Doctor Klatz. A couple of other really important questions I want to get out.
 
 [01:16:19] Ronald Klatz:  
 Well, let me just finish my answer.
@@ -1391,7 +1391,7 @@ Not only that, but our jails, doctor, are filled to the bursting point with many
 Well, then we'd have room for the illegal aliens.
 
 [01:32:58] Art Bell:  
-Oh my! Well, all right. I did promise everybody that they could try and call in and ask a question or two. You're a very honest, frank, open doctor. I appreciate that. Your website, if you guys want to know more, by the way, is `immortalitynow.net`. That's `immortalitynow.net`. Now it's a little bit misleading, or maybe I guess I should say hopeful. We're not going to get immortality now.
+Oh my! Well, all right. Listen, I did promise everybody that they could try and call in and ask a question or two. You're a very honest, frank, open doctor. I appreciate that. Your website, if you guys want to know more, by the way, is `immortalitynow.net`. That's `immortalitynow.net`. Now it's a little bit misleading, or maybe I guess I should say hopeful. We're not going to get immortality now.
 
 [01:33:27] Ronald Klatz:  
 Well, it depends on what you consider immortality. All right, I'm not looking to be Methuselah at 969 years of age, but if I get to be 150, we're all, you know,
@@ -1433,7 +1433,7 @@ I have. In order to activate the THC, you need to heat it. It's very interesting
 But if you juice it, you don't have that problem, which is the reason why I do it. Now, my question for you is this: lifestyle diseases. So the number two, one and two killers in the U.S. still are overnutrition, eating too much, and smoking. So now, in order to live to all these ages, one hundred twenty, whatever, you're going to have to stop smoking and eating too much, and then do everything else. Am I correct or no?
 
 [01:35:29] Ronald Klatz:  
-Well, you know, there are some people who have smoked a long time and lived to prodigious old age. You know, there's a lot of people who are in their nineties who've smoked their whole life.
+Well, you know, there are some people who have smoked a long time and lived to a prodigious old age. You know, there's a lot of people who are in their nineties who've smoked their whole life.
 
 [01:35:38] Art Bell:  
 True.
@@ -1529,7 +1529,7 @@ Yes, I wanted to get his views on ketogenic diets, intermittent fasting, and the
 All right, doctor.
 
 [01:39:29] Ronald Klatz:  
-I can't argue with the caller. I think that the American so many of these societies are based in science is thirty years old. They don't look at the latest technology. They don't look at the latest breakthroughs. They don't look at latest research, and they're dogmatic, and they have an opinion, and they won't change it for almost anything. There is a lot of data to support, you know, various types of diets, including the ketogenic diet. Ketogenic diet is very good for a lot of different problems, including neurological problems. By the way, ketogenic is being advanced for people with Alzheimer's and neurodegenerative disease, as well as other problems, because the ketogenic diet has many benefits in stimulating tissue repair and in using an alternative energy system within the body. Our bodies run on not just glucose, but on ketones as well. With regard to fasting, intermittent fasting,
+I can't argue with the caller. I think that the American so many of these societies are based in science is thirty years old. They don't look at the latest technology. They don't look at the latest breakthroughs. They don't look at the latest research, and they're dogmatic, and they have an opinion, and they won't change it for almost anything. There is a lot of data to support, you know, various types of diets, including the ketogenic diet. Ketogenic diet is very good for a lot of different problems, including neurological problems. By the way, ketogenic is being advanced for people with Alzheimer's and neurodegenerative disease, as well as other problems, because the ketogenic diet has many benefits in stimulating tissue repair and in using an alternative energy system within the body. Our bodies run on not just glucose, but on ketones as well. With regard to fasting, intermittent fasting,
 
 [01:40:41] Art Bell:  
 Yes,
@@ -1571,7 +1571,7 @@ I've never made a call till now.
 Okay,
 
 [01:42:00] Caller 4 (Anthony):  
-Just sorry I found you too fascinating to interrupt. But anyways, yeah, I have a real quick question. I hope this isn't out of line, but you were talking about smoking marijuana.
+I'm just sorry I found you too fascinating to interrupt. But anyways, yeah, I have a real quick question. I hope this isn't out of line, but you were talking about smoking marijuana.
 
 [01:42:15] Art Bell:  
 Yes,
@@ -1589,7 +1589,7 @@ Out of body experience.
 Oh, I see. That wasn't a problem. That was cool.
 
 [01:42:35] Caller 4 (Anthony):  
-Well, no, no, I didn't mean problem. I meant to help.
+Well, no, no, I didn't mean problem. I meant to help you.
 
 [01:42:37] Art Bell:  
 Anyway, go ahead, sir. We don't only have so much time.
@@ -1742,7 +1742,7 @@ All right. All right.
 Well, what you have is you have a big question mark, and the big question mark is GMO foods. And if you're you know if you're into taking care of the most important machine you have, and that's not your car, and it's not your airplane or your boat or your telephone or your cell phone. It's your body. If you're into taking care of your body, then you want to take you want to be very conservative, and so you should be very cautious about what you put into it, whether it be a new drug, or whether it be a new form of food, or whether it be clean fuel or clean air or clean water. And so I recommend very, very strongly if you're going to have if you have the potential for an extra you know fifteen, twenty, thirty years of youthful productive lifespan, don't blow it on something that could potentially be dangerous.
 
 [01:50:13] Art Bell:  
-All right, that was kind of an answer. I understand that you want to stay away from anything strictly problematic in some sort of legal way, but it was a really good attempt. From the high desert and the great American Southwest. This is Midnight in the Desert. My guest is Doctor Klatz. Very interesting questions coming, and here it is again. And I think you just got your answer to it. Really, it's "Hi, Art. Would you please ask Doctor Klatz if he thinks the rise in autoimmune diseases is due to GMO foods?" So his answer was, " Be careful." Right, Doctor Klatz. Is that it?
+All right, that was kind of an answer. I understand that you want to stay away from anything strictly problematic in some sort of legal way, but it was a really good attempt. From the high desert and the great American Southwest. This is Midnight in the Desert. My guest is Doctor Klatz. Very interesting questions coming, and here it is again. And I think you just got your answer to it. Really, it's "Hi, Art. Would you please ask Doctor Klatz if he thinks the rise in autoimmune diseases is due to GMO foods?" So his answer was, "Be careful." Right, Doctor Klatz. Is that it?
 
 [01:51:00] Ronald Klatz:  
 Yes, that's the most I can say right now, Art. Just be careful.
@@ -1808,7 +1808,7 @@ That's like the end of the world.
 It's getting there.
 
 [01:53:02] Art Bell:  
-One in two. That's the end of the world. World couldn't support that.
+One in two. That's the end of the world. The world couldn't support that.
 
 [01:53:07] Ronald Klatz:  
 No.
@@ -1902,7 +1902,7 @@ It's a popular sci-fi plot: Earth sets up colonies on Mars. Mars colonies grow, 
 Someone has spotted a water monster in Fairview, Oregon. A 23-year-old believes an unknown creature is lurking the waters of the Columbia River. Taylor E. Bagley, computer technician at Multnomah County, said on Monday he was fishing from a boat ramp dock at the Chinook Landing Marine Park when he and two other people pointed out the oddity on August 19th. He said it happened around 10 p.m. that evening, saying he first thought it was a log or a sea otter at first, until it began moving. He said it drifted slowly about fifty yards away, and then it began to sway a bit. And there were several sections on the top side submerged. The unidentified animal, he says, had a black and white striped, long fins on the back. While the sighting only lasted about a minute, he said it left him with a creepy feeling and goosebumps. Chinook Landing Marine Park is a 67-acre area mainly dedicated to boating activities. In late July, a Texas woman said she had encountered a similar creature while on a boat on the Sabine River. She said she and her husband were fishing from a boat, and she'd encountered the creature swimming by her side. While the sighting only lasted a few seconds, she was able to spot some of the physical features of the creature: a long, spiky tail, the size of a tree trunk in diameter, had come out of the water. She said it had a single row of spiny, spike things that went along the whole length of the tail. And when she saw it, she immediately thought of an image of a dragon or a dinosaur. Two humps of the tail moving in and out of the water as it slowly went under the water, making very little splash. And then in February, a woman from Hardin County, Texas, had an encounter with a similar creature that her grandparents had reportedly experienced while crossing the Sabine River from Louisiana into Texas. The report also included 20 additional families that were witnesses to this alleged reptilian sighting. The being was described as something that looked like a dragon. The animal had reportedly come out of the water, scaring the horses that were traveling with the families. I'm Leo Ashcraft for Dark Matter News.
 
 [02:01:33] Art Bell:  
-I want to add, Dr. Klatz is not selling anything. You're not listening to an infomercial or any baloney or junk like that. This is just the state of the art, and we actually branched off into many, many, many different areas. Some of which he can talk about, and some of which wisely he does not talk about. And I don't blame him. I understand the implications. Scott, you're on the air with Dr. Klatz. Yo.
+I want to add, Dr. Klatz is not selling anything. You're not listening to an infomercial or any baloney or junk like that. This is just the state of the art, and we actually have branched off into many, many, many different areas. Some of which he can talk about, and some of which wisely he does not talk about. And I don't blame him. I understand the implications. Scott, you're on the air with Dr. Klatz. Yo.
 
 [02:02:01] Caller 8 (Scott):  
 Yeah. Good morning, Art.
@@ -2085,7 +2085,7 @@ Sure.
 Thank you.
 
 [02:10:27] Ronald Klatz:  
-Well, you know, a lot of this again goes back to energy medicine. Goes back to stimulating the cells of the bodies, stimulating the nervous system of the body in very subtle ways. And we don't understand much of that in the West. You know, the Chinese seem to have a better understanding of energy medicine than we do because of their long history and you know acceptance of acupuncture. But clearly, this stuff does work, and clearly, this stuff does have a benefit. And there, you know, for people who are interested in this, you know, excuse me if I hawk my website, but `WorldHealth.net`. There's probably about a hundred papers online that are free for you to talk about these various aspects of energy medicine, and whether it be photonic energy, which is light, or whether it be microcurrent, or whether it be ultrasound, or whether it be magnetic nerve stimulation. This is a whole new area of medicine that will come into its own within the next ten, fifteen years, because we're just beginning to start looking at these energy technologies in a meaningful way. And when we do, we will find miraculous, miraculous results, just as you've experienced with red LED for pain.
+Well, you know, a lot of this again goes back to energy medicine. Goes back to stimulating the cells of the bodies, stimulating the nervous system of the body in very subtle ways. And we don't understand much of that in the West. You know, the Chinese seem to have a better understanding of energy medicine than we do because of their long history and you know acceptance of acupuncture. But clearly, this stuff does work, and clearly, this stuff does have a benefit. And there, you know, for people who are interested in this, you know, excuse me if I hawk my website, but `worldhealth.net`. There's probably about a hundred papers online that are free for you to talk about these various aspects of energy medicine, and whether it be photonic energy, which is light, or whether it be microcurrent, or whether it be ultrasound, or whether it be magnetic nerve stimulation. This is a whole new area of medicine that will come into its own within the next ten, fifteen years, because we're just beginning to start looking at these energy technologies in a meaningful way. And when we do, we will find miraculous, miraculous results, just as you've experienced with red LED for pain.
 
 [02:11:54] Art Bell:  
 Amazing stuff. Yeah. Okay, Mac on Skype. You're on the air.
@@ -2103,7 +2103,7 @@ Is that better right there?
 Yes, it is.
 
 [02:12:12] Caller 11 (Mac):  
-All right, thank you. Two questions. I will try to make quick. My first question is: you're talking earlier about GMOs and marijuana, and it seems to me that there's a possibility that some of the marijuana that is sold in the marijuana stores today has been taken from its actual natural state, like possibly chemically grown. Is that a possibility? And number two,
+All right, thank you. I have two questions. I will try to make quick. My first question is: you're talking earlier about GMOs and marijuana, and it seems to me that there's a possibility that some of the marijuana that is sold in the marijuana stores today has been taken from its actual natural state, like possibly chemically grown. Is that a possibility? And number two,
 
 [02:12:45] Art Bell:  
 They definitely you know bred stronger and stronger and stronger. There's no doubt about that, and they've bred for specific treat medical treatment as well.
@@ -2178,7 +2178,7 @@ May I?
 Go for it.
 
 [02:17:12] Ronald Klatz:  
-Okay. Well, the American Academy of Anti-Aging Medicine is the world's largest preventive medicine society. We have 26,000 members, physician members of the academy. We've trained over 150,000 doctors in 120 countries around the world, and we're a nonprofit organization. And we're here specifically for the purpose of advancing the state of the art of preventive medicine and to train physicians in that technology. And so, if you're looking for an anti-aging program, find a doctor who's a member of the academy, and you can find them online at `www.worldhealth.net`. `Worldhealth.net`. We have a free newsletter that I'll send to all of your listeners if they go online and sign up for it. It's right there on the homepage at `WorldHealth.net`, and there's even a forum that they can leave questions, and doctors will answer their questions for them online. So a lot of benefits, and it's all free. And that's because we're nonprofit organization. We're out there just to you know advance the science and help the public.
+Okay. Well, the American Academy of Anti-Aging Medicine is the world's largest preventive medicine society. We have 26,000 members, physician members of the academy. We've trained over 150,000 doctors in 120 countries around the world, and we're a nonprofit organization. And we're here specifically for the purpose of advancing the state of the art of preventive medicine and to train physicians in that technology. And so, if you're looking for an anti-aging program, find a doctor who's a member of the academy, and you can find them online at `www.worldhealth.net`. `worldhealth.net`. We have a free newsletter that I'll send to all of your listeners if they go online and sign up for it. It's right there on the homepage at `worldhealth.net`, and there's even a forum that they can leave questions, and doctors will answer their questions for them online. So a lot of benefits, and it's all free. And that's because we're nonprofit organization. We're out there just to you know advance the science and help the public.
 
 [02:18:20] Art Bell:  
 Way to go, doctor! It's been a pleasure having you on the air.
