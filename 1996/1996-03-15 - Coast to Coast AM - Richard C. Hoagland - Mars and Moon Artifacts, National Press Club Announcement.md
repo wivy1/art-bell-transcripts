@@ -49,10 +49,10 @@ Yeah.
 We got to stop meeting like this.
 
 [00:08:00] Art Bell:  
-Nine a.m. March
+9 a.m. March 21st.
 
 [00:08:01] Richard C. Hoagland:  
-21st. March 21st. Right at the National Press Club. There is our our release on on your website, which is two pages. In the release, there is referenced a rather remarkable and now soon to be classic New York Times article, which we will describe.
+March 21st. Right at the National Press Club. There is our release on your website, which is two pages. In the release, there is referenced a rather remarkable and now soon to be classic New York Times article, which we will describe.
 
 [00:08:19] Art Bell:  
 Is the article actually up there?
@@ -73,25 +73,25 @@ All right.
 Mankind is warned to prepare for discovery of life in space. Brookings Institution report says Earth civilization might topple if faced by a race of superior beings.
 
 [00:08:51] Richard C. Hoagland:  
-Dateline Washington, December fourteenth, UPI. Discovery of life on other worlds could cause Earth civilization to collapse. a federal report said today, and then there is about eight or nine column inches, including a very telling paragraph. Evidence of such existence, quote, "might also be found in artifacts left on the moon or other planets," it, the report said. So this is up now in living black and white, including next to it. There's an ad for men's Santa socks, one dollar, merriest one dollar Christmas gift in town. This this is hearkening back to the good old days, the 1960s.
+Dateline Washington, December fourteenth, UPI. Discovery of life on other worlds could cause Earth civilization to collapse, a federal report said today. And then there is about eight or nine column inches, including a very telling paragraph. Evidence of such existence, quote, "might also be found in artifacts left on the moon or other planets," it, the report said. So this is up now in living black and white, including next to it. There's an ad for men's Santa socks, $1, merriest $1 Christmas gift in town. This is hearkening back to the good old days, the 1960s.
 
 [00:09:37] Art Bell:  
-So let's get this straight. There was a story in 1960, New
+So let's get this straight. There was a story in 1960, New York Times,
 
 [00:09:41] Richard C. Hoagland:  
-York
+Yep.
 
 [00:09:41] Art Bell:  
-Times, yep, and it said that evidence of existence might be found on other planets or the moon,
+And it said that evidence of existence might be found on other planets or the moon,
 
 [00:09:50] Richard C. Hoagland:  
 Or the moon artifacts on the moon. And then it said, you know, this of course is paraphrasing this famous government report. The Brookings Institution was commissioned by NASA in 1959. They spent a year looking into what NASA might find in the out years, as they say. They then came back with a report in 1960, which the New York Times got a copy of and published as a headline. And then all reference to this report or to the possibility of artifacts in the solar system by a young NASA literally vanished from not only the consciousness of the New York Times, which I'll go into in a minute, but also from the rest of the federal government, and the rest of the media, and apparently the rest of the governments of the world and human consciousness.
 
 [00:10:37] Art Bell:  
-All right. How do we know this is a legitimate New York Times article? How
+All right. How do we know this is a legitimate New York Times article? How can we?
 
 [00:10:42] Richard C. Hoagland:  
-Well? Let me let me let me tell you. This came to me from one of our researchers. The the clue that this actually existed came to me from one of the former NASA aerospace employees who is going to be standing up with us at the press club on Thursday. I had asked all our participants, which include scientists and engineers and photographic experts and geologists and and construction people. I mean, we have a large panoply of experts who are going to be standing there in front of the press for two hours, going through this remarkable data.
+Well, let me tell you. This came to me from one of our researchers. The clue that this actually existed came to me from one of the former NASA aerospace employees who is going to be standing up with us at the press club on Thursday. I had asked all our participants, which include scientists and engineers and photographic experts and geologists and and construction people. I mean, we have a large panoply of experts who are going to be standing there in front of the press for two hours, going through this remarkable data.
 
 [00:11:15] Art Bell:  
 All right, and one of those people, Richard. Hold it, just before the show tonight, I asked you if there's a headline to what's coming. What would that headline be? And you said, " Experts to testify on 30 years of cover-up." Is that about?
@@ -115,22 +115,22 @@ We have NASA photographs of astronauts amid the ruins on the moon. Furthermore, 
 Holy mackerel!
 
 [00:12:04] Richard C. Hoagland:  
-This is as as the as the science editor for Popular Mechanics said to me today when he made his date to come and see all these. He said, " Hogan," he said, " This is the is the event of the millennium if you've got the goods." And we do.
+This is as the science editor for Popular Mechanics said to me today when he made his date to come and see all these. He said, "Hoagland," he said, "This is the event of the millennium if you've got the goods." And we do.
 
 [00:12:18] Art Bell:  
-And you do, might I ask, because everybody's going to Richard, are any of these photographs yet up on the internet?
+And you do. Might I ask, because everybody's going to, Richard, are any of these photographs yet up on the internet?
 
 [00:12:27] Richard C. Hoagland:  
-No, there is one photo which I sent to Keith Rowland this evening, which is a comparative stereo panel. It's a left right panel. It is from frame forty eight twenty two, which is this famous Apollo ten frame that we've been discussing since my presentation at Ohio State in ' 94, it is of a mile-sized object, looking something like a Grecian temple, made of glass, glittering in the sunlight, brilliantly reflecting sunlight from a variety of facets to it, hanging about nine miles above Sinus Medii, which is the central bay in the center part of the Moon. Photographed on, in May of 1969 by one of two astronauts, either Tom Stafford or Gene Cernan. We don't know who actually was wielding the camera yet. They were photographing it out the window of the Lunar Module, which was testing the lunar landing parameters for the eventually successful Apollo 11, which followed in July of that year. we originally got this photograph from one of my inside sources at the Goddard Space Flight Center, and found that it had this incredibly remarkable, intensely geometric, intensely artificial-looking thing, pinioned above the moon surface against a relatively dark background. We spent a lot of time looking for corroboration. After Ohio State, I basically gave people, you know, through the internet, through through frames that had been grabbed, license to try to get additional corroborating data from NASA. I told them how to order the frames from Houston, how to order them from NSSDC, which is the National Space Science Data Center. A few weeks later, a young student named Alex Cook, who lives in the northwest, called me very excited. He said, " Mr. Hoagland, he said I've ordered 4822 and I've got it, and it looks like it has the castle on it." So I asked him to FedEx it to me. He did. We made large blowups, and not only is it a duplicate, it's another 4822. It's a different 4822. It's not the same picture. It's another frame given the same frame number by NASA, but it is a different version of the castle, and it turned out to be our first stereo pair. So now we have two frames taken at slightly different times, a few seconds apart, slightly different geometric angles because you're moving in orbit around the moon at one mile, about a mile and a half per second.
+No, there is one photo which I sent to Keith Rowland this evening, which is a comparative stereo panel. It's a left right panel. It is from frame 4822, which is this famous Apollo 10 frame that we've been discussing since my presentation at Ohio State in '94, it is of a mile-sized object, looking something like a Grecian temple, made of glass, glittering in the sunlight, brilliantly reflecting sunlight from a variety of facets to it, hanging about nine miles above Sinus Medii, which is the central bay in the center part of the Moon. Photographed on, in May of 1969 by one of two astronauts, either Tom Stafford or Gene Cernan. We don't know who actually was wielding the camera yet. They were photographing it out the window of the Lunar Module, which was testing the lunar landing parameters for the eventually successful Apollo 11, which followed in July of that year. we originally got this photograph from one of my inside sources at the Goddard Space Flight Center, and found that it had this incredibly remarkable, intensely geometric, intensely artificial-looking thing, pinioned above the moon surface against a relatively dark background. We spent a lot of time looking for corroboration. After Ohio State, I basically gave people, you know, through the internet, through through frames that had been grabbed, license to try to get additional corroborating data from NASA. I told them how to order the frames from Houston, how to order them from NSSDC, which is the National Space Science Data Center. A few weeks later, a young student named Alex Cook, who lives in the northwest, called me very excited. He said, " Mr. Hoagland, he said I've ordered 4822 and I've got it, and it looks like it has the castle on it." So I asked him to FedEx it to me. He did. We made large blowups, and not only is it a duplicate, it's another 4822. It's a different 4822. It's not the same picture. It's another frame given the same frame number by NASA, but it is a different version of the castle, and it turned out to be our first stereo pair. So now we have two frames taken at slightly different times, a few seconds apart, slightly different geometric angles because you're moving in orbit around the moon at one mile, about a mile and a half per second.
 
 [00:15:07] Art Bell:  
-Let me understand how does how does it get assigned the number forty eight twenty two? In other words, how can there be more than, or should there be more than one?
+Let me understand. How does it get assigned the number 4822? In other words, how can there be more than, or should there be more than one?
 
 [00:15:15] Richard C. Hoagland:  
-There should
+There should not.
 
 [00:15:15] Art Bell:  
-Not. There should not.
+There should not.
 
 [00:15:16] Richard C. Hoagland:  
 There should not. These are supposed to be frames on a roll of film on magazines of film and Hasselblad cameras that are documented when the film goes up with the astronauts. It comes back down. There's supposed to be exactly as many frames taken by the astronauts when they come home from the moon as when they went to the moon.
@@ -148,16 +148,16 @@ All right.
 With appropriate captions, I uploaded it to Keith Rowland this afternoon. It is sitting there, attached with a little graphic to our press release vis a vis the press club briefing next to next Thursday, and people can, you know, I'll get these dates straight eventually. People can, you know,
 
 [00:16:18] Art Bell:  
-Download it. People can download it, I guess. They can download
+Download it. People can download it, I guess.
 
 [00:16:20] Richard C. Hoagland:  
-It.
+They can download it, yeah.
 
 [00:16:21] Art Bell:  
-Yeah. Oh man, it makes me want to be at my computer right now getting. Now
+Oh man, it makes me want to be at my computer right now getting it.
 
 [00:16:24] Richard C. Hoagland:  
-What you do is, since it's enough resolution, you can really zoom in and see there is corresponding detail. but what's important for people to note on frame number two, the one on the right, the Cook frame, is that in the time between the photo on the left and the one on the right, something happened. Something intervened between the spacecraft window and the lunar surface, and wherever this thing is hanging, about nine miles above the moon. So it looks on the second picture like you're looking through wavy shower glass. You're looking through some kind of geometric obstruction. In fact, this is the little cubical construction elements of the Sinus Medii lunar dome that we have been discussing.
+Now, what you do is, since it's enough resolution, you can really zoom in and see there is corresponding detail. But what's important for people to note on frame number two, the one on the right, the Cook frame, is that in the time between the photo on the left and the one on the right, something happened. Something intervened between the spacecraft window and the lunar surface, and wherever this thing is hanging, about nine miles above the moon. So it looks on the second picture like you're looking through wavy shower glass. You're looking through some kind of geometric obstruction. In fact, this is the little cubical construction elements of the Sinus Medii lunar dome that we have been discussing.
 
 [00:17:07] Art Bell:  
 So you believe they shot that second photograph? Actually-
@@ -265,7 +265,7 @@ These are people who were at NASA, who were part of the the Apollo experience, w
 Oh, that's entirely proper, I think. But
 
 [00:23:21] Richard C. Hoagland:  
-They are-they are-you know-they are making very serious, how should I say, career decisions here, which could impact their families, you know, their their their their future employment, their standing in the community. It takes a lot of courage to stand up and basically say that the people you have worked with have not been telling the American people the truth. And we must be very careful in in how we discuss this this morning because it is not our intention to assail NASA or the federal government or any of the decision makers for decisions that have been made in the past, if you go back and you look at the Brookings report, as reported by the New York Times,
+They are-they are-you know-they are making very serious, how should I say, career decisions here, which could impact their families, you know, their future employment, their standing in the community. It takes a lot of courage to stand up and basically say that the people you have worked with have not been telling the American people the truth. And we must be very careful in how we discuss this this morning because it is not our intention to assail NASA or the federal government or any of the decision makers for decisions that have been made in the past, if you go back and you look at the Brookings report, as reported by the New York Times,
 
 [00:24:07] Art Bell:  
 Then it's understandable. If
@@ -328,10 +328,10 @@ Well, at some angles, reflectivity certainly.
 You mean refractivity?
 
 [00:29:02] Art Bell:  
-Refractivity. All right. The way
+Refractivity. All right.
 
 [00:29:04] Richard C. Hoagland:  
-It bends light.
+The way it bends light.
 
 [00:29:05] Art Bell:  
 Right, and the way the sun hits it, and we're sure.
@@ -358,13 +358,13 @@ Okay,
 That has been what tipped us off that what we're looking at is glass-like. Notice I say glass-like because we don't really have a sample of this stuff. Although I must say that about half the weight of the Apollo samples returned by the astronauts was glass. All right, if you make very high-tech stuff out of glass, it's no longer the kind of glass that you and I would drink out of, or you know, look through in our in our windows. All right, and what we think this stuff on the moon is made of is not ordinary window glass, but a pretty sophisticated variety of glass. But it's a kissing cousin because it's going to be made of silicon and oxygen, just like ordinary glass. It will have other properties and probably another crystalline structure.
 
 [00:30:26] Art Bell:  
-Why
+Why-
 
 [00:30:27] Richard C. Hoagland:  
-Geometric molecular
+Geometric molecular structure.
 
 [00:30:28] Art Bell:  
-Structure, Richard? Why would people build on the moon out of glass? What would be the reasons?
+Richard, why would people build on the moon out of glass? What would be the reasons?
 
 [00:30:34] Richard C. Hoagland:  
 It's the most abundant, cheapest stuff available. 60% of the crustal materials of the Earth, the Moon, Mars, and all the silicate planets for which we have any knowledge is glass, silicon and oxygen. That makes up 60% of the crust of the solid planets on which people can walk on.
@@ -379,10 +379,10 @@ With or without spacesuit. So if you're going to build, all right, the idea is y
 All right, Richard, I want you to sit back and listen to something that is my bond, so I must ask. Let me get this done. Fax arrives. Says Art, save this for tomorrow. You promised on the air to ask tomorrow's guest about this. I actually got to speak to you on the air, and we made a deal. You agreed to ask tomorrow's guest a question, and I agreed to listen. I believe one's word is one's bond, so I will be true to my word. Hope you'll do the same. Also, hope you'll do so fairly early in the program, KTRH cuts you off at four. Not I. Not I think on Saturday. At any rate, I know you get a lot of calls, so I'll remind you of the question. I did exaggerate. I said I read 17 papers. I counted. I only read 12 plus a few weeklies. If your guest wishes to dispute my claim that every published viewing time is dependent on the Terminator, you may cite the Houston Chronicle, Dallas Morning News, Victoria Texas Advocate, Chicago Tribune, L.A. Times, New York Times, San Antonio Express News, Fort Worth Star Telegram, Wall Street Journal, New York Times, Christian Science Monitor, and Washington Post. None of these papers have reported a viewing time between 8 a.m. This is now for the tethered satellite, 8 a.m. and 8 p.m. If the satellite is glowing all by itself, let me see it two hours after sunset or two hours before sunrise. Your guest is blowing smoke. I listen to your show, so I'm usually up late. I know where to look for the satellite, and I've looked. I can't see it after 6 p.m. or before 5 a.m. I dare your guests to tell us that the Christian Science Monitor and the Wall Street Journal are involved in some kind of media cover-up. The fact is, the satellite glows because of the sun. The question: If the satellite is glowing all by itself, then why are all of the viewing times dependent on the Terminator? Why can't I see it at midnight or 10 p.m. or 2 a.m.? You and your guest keep emphasizing how small the cable is. If that is truly a factor, then why can I see the satellite at all? Art, your response gave me a new faith in you. I hope it's not misplaced. Demand an answer, as promised. I'll be listening. So there you are, Richard, on the tethered satellite. He laid it out. What do you say about that?
 
 [00:35:47] Richard C. Hoagland:  
-Oh well, first of all, it's a very intelligent question. All right. All
+Oh well, first of all, it's a very intelligent question. All right.
 
 [00:35:51] Art Bell:  
-Right.
+All right.
 
 [00:35:52] Richard C. Hoagland:  
 And there is a equally intelligent answer. How much time we got?
@@ -415,7 +415,7 @@ Okay. We then have a thirteen mile, one tenth inch copper wire, all right, cover
 Right.
 
 [00:36:42] Richard C. Hoagland:  
-Dangling straight down toward the center of the Earth, moving at 17,000 plus miles an hour, around the Earth every 90 minutes. All right, this thing is developing rather remarkable electrical properties. We won't even get into what's causing that for the time being. All right, what is happening is that it is charging. It is, it is, it is, it is, it is creating a charge along that long conductor, wrapped in a and an insulator. Right,
+Dangling straight down toward the center of the Earth, moving at 17,000 plus miles an hour, around the Earth every 90 minutes. All right, this thing is developing rather remarkable electrical properties. We won't even get into what's causing that for the time being. All right, what is happening is that it is charging. It is creating a charge along that long conductor, wrapped in a and an insulator. Right,
 
 [00:37:09] Art Bell:  
 Right.
@@ -576,25 +576,22 @@ It must be.
 What's going on at the end of the antenna that's not going along anywhere along the 13 miles?
 
 [00:51:38] Art Bell:  
-Well, at any at the end of any long wire, there's a a very high voltage, current point.
-
-[00:51:44] Unknown Speaker 1:  
-Oh,
+Well, at any at the end of any long wire, there's a very high voltage, current point.
 
 [00:51:44] Richard C. Hoagland:  
-You're really you're really getting warm here. All right, say the obvious.
+Oh, you're really getting warm here. All right, say the obvious.
 
 [00:51:50] Art Bell:  
-Well, I'm not sure I can. It's a
+Well, I'm not sure I can.
 
 [00:51:52] Richard C. Hoagland:  
-Bare wire.
+It's a bare wire.
 
 [00:51:54] Art Bell:  
-Yeah, the
+Yeah.
 
 [00:51:55] Richard C. Hoagland:  
-Thing is insulated for 13 miles, and the only place where there's a bare wire sticking out is at the damn end of it.
+The whole thing is insulated for 13 miles, and the only place where there's a bare wire sticking out is at the damn end of it.
 
 [00:52:00] Art Bell:  
 Well, it probably burned the insulation off.
@@ -630,10 +627,10 @@ Releases. There are three of them that we've released on three successive days.
 Releases, excuse me, the-
 
 [00:53:03] Art Bell:  
-The New York Times article of Thursday, December fifteenth, is it 1960? Mankind warned for to prepare for discovery of life in space that civilization would collapse if
+The New York Times article of Thursday, December fifteenth, is it 1960? Mankind warned for to prepare for discovery of life in space that civilization would collapse.
 
 [00:53:16] Richard C. Hoagland:  
-We found it.
+If we found it.
 
 [00:53:17] Art Bell:  
 Yes, and Richard's contention is that, based on this and the study that generated this story, that we've had to cover it up all of this time, and now it's time for that to come to an end.
@@ -642,7 +639,7 @@ Yes, and Richard's contention is that, based on this and the study that generate
 Okay, this is looking good now.
 
 [00:53:37] Art Bell:  
-All right, good. And here's a fax for you, Richard: If Richard has the evidence he claims he has, then I predict two things will happen. One, will be a release that discredits him, and the second is he will be stopped from presenting the facts at all. And so, which one of those things do you consider more likely? I mean, you're on the air. You're blowing this all over the place now, so you're not stopped yet. What about somebody stepping forward to throw away sort of a to do to do to you what they did to Pat Buchanan, in essence?
+All right, good. And here's a fax for you, Richard: "If Richard has the evidence he claims he has, then I predict two things will happen. One will be a release that discredits him, and the second is he will be stopped from presenting the facts at all." And so, which one of those things do you consider more likely? I mean, you're on the air. You're blowing this all over the place now, so you're not stopped yet. What about somebody stepping forward to throw away sort of a to do to do to you what they did to Pat Buchanan, in essence?
 
 [00:54:16] Richard C. Hoagland:  
 Oh, I'm sure they will try. All right, but remember, this is a cascade effect where there's one or two honest people. There's a lot more who know what's been going on, and the stakes here are non-trivial. You know, if we are correct, then there's a whole series of technological advances, discoveries, fundamental scientific breakthroughs, insights, technological applications, economic implications across the board that are in the hands of a few and kept from the many because when those samples came home from Apollo, if we are correct, the astronauts brought home physical samples of stunning technology. If nothing else, materials which were not made on this Earth by human civilization, and somebody somewhere in the black budget has analyzed this stuff and are producing things for war, things for the Defense Department based on this technology. That, if it was in the private sector, if it was made publicly available, if it was accessible to the general economic, you know, day-to-day life of the world economy, would have a radical, positive, short and long-term economic influence on everyone on this planet, and they should frankly be a bit upset that it's in the hands of a few and they don't have access to it.
@@ -651,16 +648,16 @@ Oh, I'm sure they will try. All right, but remember, this is a cascade effect wh
 Should I expect somebody with national security claims to be shutting down my web page?
 
 [00:55:41] Richard C. Hoagland:  
-Well, the problem is that this data is public domain through NASA through the Space Act. I had a couple of reporters this afternoon ask me a very cogent question. They they got to the essence of it. All right, they said, Hoagland, if you're right, then there has to be a presidential finding allowing NASA to classify this.
+Well, the problem is that this data is public domain through NASA through the Space Act. I had a couple of reporters this afternoon ask me a very cogent question. They got to the essence of it. All right, they said, "Hoagland, if you're right, then there has to be a presidential finding allowing NASA to classify this."
 
-[00:56:00] Unknown Speaker 2:  
+[00:56:00] Art Bell:  
 Correct.
 
 [00:56:01] Richard C. Hoagland:  
-Absolutely correct. So what we have to demand is if anybody shows up, art they show you the classification order?
+And they're absolutely correct. So what we have to demand is if anybody shows up, Art, they show you the classification order.
 
 [00:56:09] Art Bell:  
-Well, they wouldn't come to me. They'd come to my web page, people, or the Internet. I don't know how they'd get it done, but. all right. This, dear Art, think of what the Brookings study is intimating. In other words, that we humans are such big egotists that the knowledge of civilizations other than our own is simply too big for us to handle. Wow, Frank KABC in LA.
+Well, they wouldn't come to me. They'd come to my web page, people, or the Internet. I don't know how they'd get it done, but. All right. This: "Dear Art, think of what the Brookings study is intimating. In other words, that we humans are such big egotists that the knowledge of civilizations other than our own is simply too big for us to handle." Wow. Frank, KABC in LA.
 
 [00:56:31] Richard C. Hoagland:  
 Yeah, well, that's absolutely true. That's exactly what they they thought of it, and that's what they still think, and that's why we can't let them get away with it any longer. And that's why these folks that are willing to stand up there with us, who remember, are inside NASA people who worked hand in glove with the crews, the astronauts, the flight directors, who were responsible for data, for dissemination of data to scientists around the world, who handled the photographs, who were told to destroy these photographs, and because their conscience was so pained.
@@ -732,16 +729,16 @@ He's got it.
 Give me five minutes, he says.
 
 [01:03:31] Art Bell:  
-And in five minutes, it'll be up on the web. This is the latest photograph. Tell
+And in five minutes, it'll be up on the web. This is the latest photograph. Tell people.
 
 [01:03:36] Richard C. Hoagland:  
-People. This is a color GIF file.
+This is a color GIF file.
 
 [01:03:38] Art Bell:  
 Right.
 
 [01:03:38] Richard C. Hoagland:  
-It is a frame grab from a video sent to me by FedEx, two-day delivery from Hawaii. it has the Hawaiian logo of the TV station in the bottom left-hand corner. There is a beautiful purple circle around the tethered satellite in the middle of the screen. There is a 13-mile-long glowing string against the night sky with two little brilliant stars at the top and the bottom. The top star of the tether is the satellite itself, this five-foot, 1,100-pound sphere. The bottom star is a mystery because there's nothing on the bottom of the tether, guys. It's just a naked piece of wire where it tore loose from the shuttle on Sunday night on February. What is it, 25th?
+It is a frame grab from a video sent to me by FedEx, two-day delivery from Hawaii. It has the Hawaiian logo of the TV station in the bottom left-hand corner. There is a beautiful purple circle around the tethered satellite in the middle of the screen. There is a 13-mile-long glowing string against the night sky with two little brilliant stars at the top and the bottom. The top star of the tether is the satellite itself, this five-foot, 1,100-pound sphere. The bottom star is a mystery because there's nothing on the bottom of the tether, guys. It's just a naked piece of wire where it tore loose from the shuttle on Sunday night on February. What is it, 25th?
 
 [01:04:22] Art Bell:  
 Richard, could it be that that bottom portion, which was frayed as it broke away, is having different refractive properties?
@@ -783,13 +780,13 @@ Only for you, Art.
 Thank you.
 
 [01:05:24] Richard C. Hoagland:  
-I would. Actually,
+I would.
 
 [01:05:25] Art Bell:  
-We are going to do it again during your press
+Actually, we are going to do it again during your press conference.
 
 [01:05:27] Richard C. Hoagland:  
-Conference. Sure, we are. Yes, we are going to broadcast via the internet live from the press club on Thursday morning, the 21st, beginning at 9 a.m. If you log onto Art's website, there will be a running commentary. You know, one of these Dateline things, Washington, 9:05 a.m. Such as presenting,
+Sure, we are. Yes, we are going to broadcast via the internet live from the press club on Thursday morning, the 21st, beginning at 9 a.m. If you log onto Art's website, there will be a running commentary. You know, one of these Dateline things, Washington, 9:05 a.m. Such as presenting,
 
 [01:05:46] Art Bell:  
 Right?
@@ -960,7 +957,7 @@ We are actively talking to C-SPAN. We are actively talking to CNN right now, and
 Oh, no kidding!
 
 [01:13:29] Richard C. Hoagland:  
-Now I specifically wanted to do this program, not only because I'm a fan of Greta Greta Van Susteren.
+Now I specifically wanted to do this program, not only because I'm a fan of Greta Van Susteren.
 
 [01:13:35] Art Bell:  
 I am too,
@@ -1020,13 +1017,10 @@ And that is if the administrator of NASA deems data or technology to be relevant
 Yep.
 
 [01:15:34] Richard C. Hoagland:  
-At which point he has to go to the President of the United States in the law, and there has to be a finding by the President. There has to be a document, a piece of paper,
-
-[01:15:45] Art Bell:  
-To make
+At which point he has to go to the President of the United States in the law, and there has to be a finding by the President. There has to be a document, a piece of paper to make it all legal.
 
 [01:15:46] Richard C. Hoagland:  
-It all legal. Now here's the catch-22. If NASA is pressed by by legal scholars and lawyers and whatever that I hope to be talking to on that Thursday afternoon, to show them this piece of paper whereby they were able to withhold photographs of structures on the moon, then obviously we got them. If they're doing this, they could never have gotten a piece of paper because if the paper ever came out, it would be tantamount to admitting there were structures on the moon.
+Now here's the catch-22. If NASA is pressed by legal scholars and lawyers and whatever that I hope to be talking to on that Thursday afternoon, to show them this piece of paper whereby they were able to withhold photographs of structures on the moon, then obviously we got them. If they're doing this, they could never have gotten a piece of paper because if the paper ever came out, it would be tantamount to admitting there were structures on the moon.
 
 [01:16:13] Art Bell:  
 Of course.
@@ -1071,7 +1065,7 @@ Once again, here I am. Richard C. Hoagland is my guest, and I've got something s
 
 I'm Art Bell. Good to be here. Last-minute people are all over the place. The only book signing I'm ever going to do is going to be today, in about a little less than 11 hours from right now, in Portland, Oregon. Come join us, Oregon Convention Center, at 12 noon. There will be books available, one-time event T-shirts, I think. There'll be a little jazz ensemble there. No charge. It's free. Come on in and see me, and and I'll sign a book for you and a photograph. And by the way, they've got that very special photograph. It'll be a one-time deal because all the others are gone, and I'll be signing all those in gold pen for as long as my gold pens last. Anyway, that's it, folks. Today, Saturday, the Oregon Convention Center at high noon. Hope to see you there from wherever you're coming from.
 
-Now, this is typical. Art, so many people are going to your web page. It's taking almost two minutes to get in and to get anything even longer. Or this, Art thought you might be interested to know your website is swamped. I finally got in, but couldn't get any downloads. There's simply too much traffic right now. Not surprising. Try later, Bruce in Bothell, Washington. Good show. So the man who manages my webpage is Keith Rowland, down I believe in Arizona, and I thought I'd bring him on for just one second. Keith, I I know, are you there, Keith?
+Now, this is typical. "Art, so many people are going to your web page. It's taking almost two minutes to get in and to get anything even longer." Or this: "Art, thought you might be interested to know your website is swamped. I finally got in, but couldn't get any downloads. There's simply too much traffic right now." Not surprising. Try later, Bruce in Bothell, Washington. Good show. So the man who manages my webpage is Keith Rowland, down I believe in Arizona, and I thought I'd bring him on for just one second. Keith, I I know, are you there, Keith?
 
 [01:21:55] Keith Rowland:  
 Yes, good morning.
@@ -1086,7 +1080,7 @@ Well, you're very welcome, sir.
 Keith, normally, as a matter of of course, our webpage or my webpage takes on average about what fifty thousand hits a day.
 
 [01:22:12] Keith Rowland:  
-Yeah, lately because of the real audio and the video and software, it's been very popular, and we've been hitting about fifty fifty thousand hits a day, and we're getting about twelve to fifteen thousand different users per week that visit the site.
+Yeah, lately because of the RealAudio and the video and software, it's been very popular, and we've been hitting about 50,000 hits a day, and we're getting about 12,000 to 15,000 different users per week that visit the site.
 
 [01:22:25] Art Bell:  
 So, right, what do you suppose is happening right now because people are saying the website is suddenly slowed to a crawl.
@@ -1113,7 +1107,7 @@ All right, first name. If your first name begins with the first half of the alph
 Well, the the the second is just fine. Most of the browsers today will allow you to just type in the www, will automatically put the HTTP in front of it. So, a lot of cases you don't even have to do that. But anybody that's been around long enough knows that when you go to a web page, you need to put that in front of it. So, either way, you're doing fine the way you're announcing it.
 
 [01:24:14] Art Bell:  
-All right, and I assume the the real audio sites are also getting a good workout.
+All right, and I assume the RealAudio sites are also getting a good workout.
 
 [01:24:19] Keith Rowland:  
 I would imagine that people are going there to to hit either one of the two. If one of them's busy, they can certainly try the other one, and it's been working out real well as far as I know.
@@ -1215,16 +1209,16 @@ No, apparently
 Stars were were not the limit.
 
 [01:32:54] Art Bell:  
-I know. Apparently, the problem was we saw something nobody had ever seen before. Yeah, we freaked
+I know. Apparently, the problem was we saw something nobody had ever seen before.
 
 [01:32:58] Richard C. Hoagland:  
-Out, and the policy people said, " Holy Bill
+Yeah, we freaked out, and the policy people said, "Holy fill in the blank."
 
 [01:33:02] Art Bell:  
-In the blank."
+Yep.
 
 [01:33:03] Richard C. Hoagland:  
-Yep. This is exactly what Brookings warned us against. Oh my God! The New York Times told us we're going to destroy civilization, and so they sat on it and they took great pains to construct a mechanism so they could release a version of the data publicly that passes casual inspection. But they did not release the really interesting information, and it's only by the grace of God and technology that we are now able to, with a few honest men and women from the inside, retrace the steps and figure out what really happened, and to demonstrate what we really retrieved from the Apollo program. And we're going to present that Thursday morning, March twenty-one at nine a.m.
+This is exactly what Brookings warned us against. Oh my God! The New York Times told us we're going to destroy civilization, and so they sat on it and they took great pains to construct a mechanism so they could release a version of the data publicly that passes casual inspection. But they did not release the really interesting information, and it's only by the grace of God and technology that we are now able to, with a few honest men and women from the inside, retrace the steps and figure out what really happened, and to demonstrate what we really retrieved from the Apollo program. And we're going to present that Thursday morning, March twenty-one at nine a.m.
 
 [01:33:44] Art Bell:  
 What do you think will happen to these people after they stand and tell what they're going to tell?
@@ -1238,23 +1232,23 @@ Right.
 [01:33:59] Richard C. Hoagland:  
 If anything were to happen, if anybody were to try to shut this down, if anybody really starts making noises that these people, you know, are not who they claim to be and are not telling the truth, then a lot of people in Washington and the press corps who are kind of ho hum, bored, bored, bored, oh, cynical, cynical, cynical.
 
-[01:34:15] Unknown Speaker 3:  
+[01:34:15] Unknown Speaker 1:  
 Yeah.
 
 [01:34:16] Richard C. Hoagland:  
 They'll suddenly see it in a venue they can understand, and a lot more attention we focused on this than I'm sure some people would like tonight. So we basically have them between the rock and the proverbial hard place.
 
 [01:34:28] Art Bell:  
-All right. Look, I've got this article in front of me from the New York Times, Thursday, December fifteenth. It's on the internet. They can get it, Richard. I've got to bring you back to this again. I want an answer to this. You said, "
+All right. Look, I've got this article in front of me from the New York Times, Thursday, December fifteenth. It's on the internet. They can get it, Richard. I've got to bring you back to this again. I want an answer to this. You said-
 
 [01:34:44] Richard C. Hoagland:  
-Well, let me finish the story." Then,
+Well, let me finish the story then.
 
 [01:34:46] Art Bell:  
-Well, then
+Well, then please do.
 
 [01:34:46] Richard C. Hoagland:  
-Please do. If Apollo was designed to go and bring home the bacon, and if there were folks within the government-not only our government, perhaps you know the Soviet government, the West German government, the English-I can't imagine this is a secret that we only know. Then, obviously, on every question, there are two sides. There's folks that probably felt that even going to the moon and bringing this stuff home for a few would be risking everything.
+If Apollo was designed to go and bring home the bacon, and if there were folks within the government-not only our government, perhaps you know the Soviet government, the West German government, the English-I can't imagine this is a secret that we only know. Then, obviously, on every question, there are two sides. There's folks that probably felt that even going to the moon and bringing this stuff home for a few would be risking everything.
 
 [01:35:16] Art Bell:  
 Well, sure it would.
@@ -1269,10 +1263,10 @@ My God.
 It is my speculation. I want to very clearly frame this. It is my speculation
 
 [01:35:41] Art Bell:  
-That Apollo that there
+That Apollo-
 
 [01:35:42] Richard C. Hoagland:  
-Is a reasonable probability that Apollo thirteen was sabotaged. That was deliberately designed to kill those astronauts, to publicly humiliate NASA, to basically make the American people freak out at heroic men dying so horribly, strangling for lack of oxygen halfway between Earth and Moon. If that had succeeded, if Apollo thirteen had failed, if if Jim Lovell and his comrades had died that way on national television, with Walter covering it, you know me and Jules Bergman and all the others who were following the the space program and reporting blow by blow at that point, then the whole space program would have collapsed. We would have stopped going anywhere. There would have been no further missions to the Moon. There would have been no missions to Mars, no missions to the outer planets. NASA would have folded its tents. We would have all come home, and the secret would have been perfectly safe forever. So it's the NASA that they built so well that we owe the fact that we know, because all the honest folks who worked day and night against all odds and saved Jim Lovell and Fred Haise and Jack Swigert and brought them safely home, as memorialized in Ron Howard's brilliant movie, those honest people, Gene Kranz on down, they deserve our incredible accolades because without them, we would not know what brilliant, priceless treasure Apollo really found on the moon and brought back to Earth.
+That there is a reasonable probability that Apollo 13 was sabotaged. That was deliberately designed to kill those astronauts, to publicly humiliate NASA, to basically make the American people freak out at heroic men dying so horribly, strangling for lack of oxygen halfway between Earth and Moon. If that had succeeded, if Apollo thirteen had failed, if if Jim Lovell and his comrades had died that way on national television, with Walter covering it, you know me and Jules Bergman and all the others who were following the the space program and reporting blow by blow at that point, then the whole space program would have collapsed. We would have stopped going anywhere. There would have been no further missions to the Moon. There would have been no missions to Mars, no missions to the outer planets. NASA would have folded its tents. We would have all come home, and the secret would have been perfectly safe forever. So it's the NASA that they built so well that we owe the fact that we know, because all the honest folks who worked day and night against all odds and saved Jim Lovell and Fred Haise and Jack Swigert and brought them safely home, as memorialized in Ron Howard's brilliant movie, those honest people, Gene Kranz on down, they deserve our incredible accolades because without them, we would not know what brilliant, priceless treasure Apollo really found on the moon and brought back to Earth.
 
 [01:37:17] Art Bell:  
 That's that's quite an allegation. That's quite an allegation. All right. When we come back from this break, Richard, please, I want to know about this New York Times story, okay? Because it's something in hand. It's something I've got in my hand, and I want to know why it is that somehow these files, or files actually covering a number of years from the New York Times back then, apparently, apparently are not available or missing. This appears to be the real thing. Is it? We'll ask Richard C. Hoagland when we come back. Absolutely, an incredible story. You're listening to the CBC Radio Network. I'm Art Bell from the High Desert in Portland, Oregon. Later today.
@@ -1346,7 +1340,7 @@ That's what they're there for. I asked Rowana. I said, " Find me this copy of th
 Okay.
 
 [01:44:25] Richard C. Hoagland:  
-So she called them. She called people she knew, and she said, " Get out of the archives and get me the December fifteenth issue, nineteen sixty." She called me back a couple hours later. She says, " Dick, they don't have it." I said, " What?" She says, " No, no, they they they don't have it." She says, " In fact, they're missing from December back to May of sixty." I said, " What? Why don't they have it?" I mean, I'm an archivist. I work for the preeminent newspaper of the world. I'm sitting there with nothing to do all day but make sure I've got an archive.
+So she called them. She called people she knew, and she said, "Get out of the archives and get me the December fifteenth issue, nineteen sixty." She called me back a couple hours later. She says, "Dick, they don't have it." I said, "What?" She says, "No, no, they don't have it." She says, "In fact, they're missing from December back to May of sixty." I said, "What? Why don't they have it?" I mean, I'm an archivist. I work for the preeminent newspaper of the world. I'm sitting there with nothing to do all day but make sure I've got an archive.
 
 [01:44:57] Art Bell:  
 Five months of the New York Times gone.
@@ -1370,10 +1364,10 @@ Who are quietly working with this project. I call one of them, who has been very
 And so that's how you got it.
 
 [01:45:54] Richard C. Hoagland:  
-So he then faxed it to me. It was in pretty bad condition because it's a microfiche from 1960. Of
+So he then faxed it to me. It was in pretty bad condition because it's a microfiche from 1960.
 
 [01:46:01] Art Bell:  
-Course.
+Of course.
 
 [01:46:02] Richard C. Hoagland:  
 So I had to put it on the computer and basically take out some noise. But what you see is basically what came from Washington, up on your board from the Senate Library Archive Microfiche Files of the New York Times for December 15, 1960.
@@ -1387,10 +1381,10 @@ They will claim they don't have it.
 So what you need to do is call other libraries. Okay, now I find it kind of curious. The New York Times has not, in what is it, 1996, in 36 years, replenished this issue.
 
 [01:46:40] Art Bell:  
-Unbelievable. Yes. It's
+Unbelievable. Yes.
 
 [01:46:42] Richard C. Hoagland:  
-Kind of now. The story gets even weirder. We are in discussion through a another friend of mine with the publisher of the New York Times, Arthur Sulzberger himself.
+It's kind of curious. Now, the story gets even weirder. We are in discussion through a another friend of mine with the publisher of the New York Times, Arthur Sulzberger himself.
 
 [01:46:52] Art Bell:  
 Yes, sir.
@@ -1405,16 +1399,16 @@ Well,
 Furthermore, we're not finished yet.
 
 [01:47:55] Art Bell:  
-Yeah, I'd have to. Furthermore, he
+Yeah, I'd have to.
 
 [01:47:57] Richard C. Hoagland:  
-Said, " I really don't think I'm going to send anybody." the press conference?
+Furthermore, he said, "I really don't think I'm going to send anybody to the press conference."
 
 [01:48:02] Art Bell:  
 Really?
 
 [01:48:03] Richard C. Hoagland:  
-Now, what I said through to him back through my friend was, " Well, Arthur, are you part of the problem or part of the solution? If you don't send someone, even to see us fall flat at Arkester, because we can't come forth on any of the data or evidence or people. Remember, we're talking about insiders, NASA insiders, who claim that this is what's been going on.
+Now, what I said through to him back through my friend was, "Well, Arthur, are you part of the problem or part of the solution? If you don't send someone, even to see us fall flat at our keister, because we can't come forth on any of the data or evidence or people." Remember, we're talking about insiders, NASA insiders, who claim that this is what's been going on.
 
 [01:48:25] Art Bell:  
 Of course.
@@ -1456,7 +1450,7 @@ And I basically, you know, I sent him the facts. I want him to come to the press
 Right.
 
 [01:49:25] Richard C. Hoagland:  
-His immediate reaction as a reporter was, " Holy hell, that stinks to high heavens.
+His immediate reaction as a reporter was, "Holy hell, that stinks to high heavens."
 
 [01:49:30] Art Bell:  
 Yeah.
@@ -1506,19 +1500,19 @@ Okay, what you do is you call up your local media, newspaper, radio, television,
 That's true.
 
 [01:53:25] Richard C. Hoagland:  
-And you give them the `www.artbell.com`. `www.artbell.com`. Okay. And you give them
+And you give them the `www.artbell.com`.
 
 [01:53:28] Art Bell:  
-That address, and you'll give it
+`www.artbell.com`.
 
 [01:53:29] Richard C. Hoagland:  
-To them again, and they can log on and download the press release, and then go from there.
+Okay. And you give them that address, and you'll give it to them again, and they can log on and download the press release, and then go from there.
 
 [01:53:39] Art Bell:  
-All right. Hey, Art, ask Hoagland about the properties of glass made in zero gravity. Is it not true that glass made in zero gravity is stronger than steel?
+All right. "Hey, Art, ask Hoagland about the properties of glass made in zero gravity. Is it not true that glass made in zero gravity is stronger than steel?"
 
 [01:53:51] Richard C. Hoagland:  
-It's not the zero gravity. It's the vacuum. On Earth, water attacks glass in a way that weakens it radically. what Blankie and others at Los Alamos discovered in their simulations for lunar basing studies for NASA was that if you create glass in a vacuum and then you coat it so that when you put an oxygen atmosphere and water vapor inside to contain people,
+It's not the zero gravity. It's the vacuum. On Earth, water attacks glass in a way that weakens it radically. What Blacic and others at Los Alamos discovered in their simulations for lunar basing studies for NASA was that if you create glass in a vacuum and then you coat it so that when you put an oxygen atmosphere and water vapor inside to contain people,
 
 [01:54:15] Art Bell:  
 Yes,
@@ -1526,11 +1520,11 @@ Yes,
 [01:54:16] Richard C. Hoagland:  
 That can't get to the glass. That that the simple fact of producing in a vacuum without water makes it about as strong as steel. Now, if you do other things to it, all right, other than just ordinary you know glass, it can be even stronger than steel. So you know you're at the beginning of a learning curve here.
 
-[01:54:35] Caller 1:  
-All right,
+[01:54:35] Art Bell:  
+All right.
 
 [01:54:35] Richard C. Hoagland:  
-Now let me tell you one of the interesting things. We got a call from Popular Mechanics this morning. They're coming, and when I started laying out the model, which is that this stuff is made of glass and all that, and it's stronger than steel on the moon, et cetera. The guy said, " Oh, he says we're doing a feature on building bridges out of glass here on Earth."
+Now let me tell you one of the interesting things. We got a call from Popular Mechanics this morning. They're coming, and when I started laying out the model, which is that this stuff is made of glass and all that, and it's stronger than steel on the moon, et cetera. The guy said, "Oh," he says, "we're doing a feature on building bridges out of glass here on Earth."
 
 [01:54:52] Art Bell:  
 Ha ha ha ha!
@@ -1637,7 +1631,7 @@ Well, Faint heart never won fair maiden.
 [02:06:40] Art Bell:  
 All right, look, I want to take a couple calls. A lot of people want to talk to you. It's only fair. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
-[02:06:46] Caller 2:  
+[02:06:46] Caller 1:  
 How you doing, sir?
 
 [02:06:47] Art Bell:  
@@ -1645,13 +1639,13 @@ Richard Hoagland. Where are you?
 
 Where are you, sir?
 
-[02:06:50] Caller 2:  
+[02:06:50] Caller 1:  
 I'm from Mohawk Valley.
 
 [02:06:52] Art Bell:  
 All right.
 
-[02:06:52] Caller 2:  
+[02:06:52] Caller 1:  
 Mister Hoagland. Mm-hmm. Are any high-ranking members of the scientific community going to be invited to this press conference? Like Dr. Carl Sagan?
 
 [02:07:02] Richard C. Hoagland:  
@@ -1693,11 +1687,8 @@ Well, you may be overrating it by some, Richard. I mean, the people listening to
 [02:08:47] Richard C. Hoagland:  
 No, but culture is always advanced by the most interesting, the most serious, the most entrepreneurial.
 
-[02:08:54] Unknown Speaker 4:  
-No,
-
 [02:08:54] Art Bell:  
-It's true.
+No, it's true.
 
 [02:08:55] Richard C. Hoagland:  
 The best.
@@ -1711,29 +1702,29 @@ Stuck in the
 [02:08:59] Art Bell:  
 Richard, west of the Rockies. You're on the air with Richard C. Hoagland.
 
-[02:09:03] Caller 3:  
+[02:09:03] Caller 2:  
 Hi, Art, how you doing?
 
 [02:09:04] Art Bell:  
 Okay, where are you?
 
-[02:09:05] Caller 3:  
+[02:09:05] Caller 2:  
 I am in L. A.
 
 [02:09:07] Art Bell:  
 Okay.
 
-[02:09:08] Caller 3:  
+[02:09:08] Caller 2:  
 Got a question for you, Richard. any of the astronauts that were privy to any of this information with the murals and and any of the other evidence, are any of them willing to come forward, or you know, did they see the information in a light that where they could actually step up and be credible people?
 
 [02:09:31] Art Bell:  
 Good question. I know Armstrong has made statements that should curl your hair a little bit. Other than that, Richard.
 
 [02:09:38] Richard C. Hoagland:  
-Well, this now gets into a delicate area. You have to understand the astronauts when they joined the program, they joined from the military services. Now, when you are a military officer, that's
+Well, this now gets into a delicate area. You have to understand the astronauts when they joined the program, they joined from the military services. Now, when you are a military officer,
 
 [02:09:50] Art Bell:  
-True.
+That's true.
 
 [02:09:51] Richard C. Hoagland:  
 All right, you sign an oath.
@@ -1774,13 +1765,13 @@ You try to communicate between the lines, and you're hoping the cavalry will com
 [02:11:29] Art Bell:  
 You're a prisoner in the so. So we have Captain Hoagland.
 
-[02:11:38] Caller 4:  
+[02:11:38] Caller 3:  
 I'd like to ask Richard. So what he's saying is somebody went up to the moon and found the Rosetta Stone.
 
 [02:11:45] Art Bell:  
 Yeah, yeah, I think that's what he's saying. Where are you, by the way?
 
-[02:11:49] Caller 4:  
+[02:11:49] Caller 3:  
 I'm east of the Rockies. I'm south of Cheyenne, about 50 miles.
 
 [02:11:53] Art Bell:  
@@ -1792,31 +1783,31 @@ An exquisite, beautiful way of saying it. I'm going to steal that line on Thursd
 [02:12:01] Art Bell:  
 Well, I'm sure he'll be honored. West of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hello there. No, you're not. Wildcard line, you're on the air. Turn your radio off, please.
 
-[02:12:13] Caller 5:  
+[02:12:13] Caller 4:  
 I got it.
 
 [02:12:14] Art Bell:  
 All right, good.
 
-[02:12:14] Caller 5:  
+[02:12:14] Caller 4:  
 Thanks a lot, Art.
 
 [02:12:16] Art Bell:  
 Where are you?
 
-[02:12:17] Caller 5:  
+[02:12:17] Caller 4:  
 Anchorage, Alaska.
 
 [02:12:18] Art Bell:  
 All right.
 
-[02:12:19] Caller 5:  
+[02:12:19] Caller 4:  
 Okay, Richard, I had the opportunity of listening to your show back in October on Art's program, and since then I've been glued to the radio whenever I hear Art saying that he's going to have Richard C. Hoagland on the air.
 
 [02:12:32] Richard C. Hoagland:  
 By the way, I should say hello to all my newfound friends in Alaska who worked with us on the tethered satellite.
 
-[02:12:36] Caller 5:  
+[02:12:36] Caller 4:  
 Matter of fact, I know Nick Begich, and I've talked with him personally a few times, and it's quite interesting. I sure did like the theory that you put forth with the satellite and HAARP. I firmly believe in what you said.
 
 [02:12:51] Richard C. Hoagland:  
@@ -1825,7 +1816,7 @@ Okay.
 [02:12:52] Richard C. Hoagland:  
 Anyway, let me thank Jan Eller who sent me a fax this evening, and yes, I want to. I want her to keep sending us stuff because we need to know what's going on with HAARP.
 
-[02:13:00] Caller 5:  
+[02:13:00] Caller 4:  
 Yeah. The question regarding what you have mentioned before with the Mars missions and and things that have been observed on Mars, it's conceivable, I would say, that maybe our past civilizations have gone further and beyond and have come back. And was there any correlation or things that were similar, and with what you found in Mars photographs, and what has been reported to have been found on the Moon.
 
 [02:13:36] Richard C. Hoagland:  
@@ -1853,16 +1844,16 @@ You see, there's a lot of bright people in this country who were not willing to 
 The number
 
 [02:14:34] Richard C. Hoagland:  
-Two zero one two seven one one seven zero three.
+201-271-1703.
 
 [02:14:39] Art Bell:  
-That's that's the Mars mission fax number.
+That's the Mars Mission fax number.
 
 [02:14:40] Art Bell:  
-All right, and and give it again.
+All right, and give it again.
 
 [02:14:42] Richard C. Hoagland:  
-Two zero one two seven one one seven zero three.
+201-271-1703.
 
 [02:14:47] Art Bell:  
 All right. On that note, hold on. We're going to do another half hour, and I'm going to lay heavily on the phone lines. So, if you'd like to speak with Richard C. Hoagland, this would be, I guess, your last opportunity prior to the March 21st news conference that I believe is going to rock a bunch of people, you've been listening. I don't know how you can see it any differently. So there you are, Richard C. Hoagland. Back in a moment. I will be getting on an airplane, going to Portland, Oregon, in now just a matter of a few hours, and I hope to see you there. It's the only book signing I'm ever going to do. The Oregon Convention Center, big twin towers. You can't miss them in Portland, and it's going to be a lot of fun. So, you know, around midday or so, you're going to sleep in after a show like this. Come on over, and let's get together. Oregon Convention Center, High Noon, Portland. Be there. Back now to Richard C. Hoagland and your questions. Richard, are you there?
@@ -1874,13 +1865,13 @@ Yeah, let me say something. I just got a very important fax, and I want to bring
 Go ahead.
 
 [02:16:07] Richard C. Hoagland:  
-If you want to know what to do, the single most important thing you can do, other than call your local media, is call C-SPAN. I just got a fax here from a Dr. Bob White, who apparently is at Northern Arizona University. He says, Richard, will any of the cable channels be covering the news conference? i.e., C-SPAN.
+If you want to know what to do, the single most important thing you can do, other than call your local media, is call C-SPAN. I just got a fax here from a Dr. Bob White, who apparently is at Northern Arizona University. He says, "Richard, will any of the cable channels be covering the news conference, i.e., C-SPAN?"
 
 [02:16:27] Art Bell:  
 Sure.
 
 [02:16:27] Richard C. Hoagland:  
-What time is it scheduled to begin? I'd like to tape it for my students who are on spring break. C-SPAN is on the fence. They need to hear from their constituents that this is important. They can come and tape it and delay broadcast. They don't have to broadcast it live. It has to go in the daybook. Has to be put on the schedule.
+"What time is it scheduled to begin? I'd like to tape it for my students who are on spring break." C-SPAN is on the fence. They need to hear from their constituents that this is important. They can come and tape it and delay broadcast. They don't have to broadcast it live. It has to go in the daybook. Has to be put on the schedule.
 
 [02:16:47] Art Bell:  
 Sure.
@@ -1892,7 +1883,7 @@ I would prefer they cover it live because it's pretty interesting. It's NASA. It
 All right, how do we do that? Is there a number?
 
 [02:17:41] Richard C. Hoagland:  
-Simply call. All right, call Washington D.C. I don't have the number handy. Just ask the operators. You know, it's two zero two five five five one two one two. Ask information for C-SPAN. And once you get the C-SPAN number and their fax number, simply call them or fax them and say, " Cover the Mars mission lunar press briefing at the press club, August twenty one nine a.m. They've already got our releases. They we have papered them with releases, so they know about it.
+Simply call. All right, call Washington D.C. I don't have the number handy. Just ask the operators. You know, it's 202-555-1212. Ask information for C-SPAN. And once you get the C-SPAN number and their fax number, simply call them or fax them and say, "Cover the Mars Mission lunar press briefing at the press club, August 21, 9 a.m." They've already got our releases. They we have papered them with releases, so they know about it.
 
 [02:18:07] Art Bell:  
 All right. Well, that's a way people can really help.
@@ -1909,26 +1900,29 @@ And they will get to see it.
 [02:18:16] Art Bell:  
 Yeah. All right. Good. Good suggestion. I hope everybody does it. Let's move to the lines. I promised. Wildcard line. You're on the air with Richard C. Hoagland in New York. Hello.
 
-[02:18:26] Caller 6:  
+[02:18:26] Caller 5:  
 Good morning.
 
 [02:18:26] Art Bell:  
 Where are you, sir?
 
-[02:18:28] Caller 6:  
+[02:18:28] Caller 5:  
 Vallejo, California.
 
 [02:18:29] Art Bell:  
 All right.
 
-[02:18:30] Caller 6:  
-I'm calling to ask Richard. Years ago, in my when I was in the Navy, one of my roommates told me that NASA had a black. What would you call it? A black project. Yes. title of which. Oh goodness! That excites me. I've been wanting to ask this question for long.
+[02:18:30] Caller 5:  
+I'm calling to ask Richard. Years ago, in my when I was in the Navy, one of my roommates told me that NASA had a black. What would you call it? A black project. Yes. The title of which, oh goodness! It escapes me. I've been wanting to ask this question so long.
 
 [02:18:53] Art Bell:  
-Now
+Now you've lost.
 
-[02:18:53] Caller 6:  
-You've lost. Project Blue Flame. Has Richard ever run across anything of that nature? Is that name familiar to you?
+[02:18:53] Caller 5:  
+Project Blue Flame. Has Richard ever run across anything of that nature?
+
+[02:19:00] Art Bell:  
+Is that name familiar to you, Richard?
 
 [02:19:02] Richard C. Hoagland:  
 No, it's not. But that doesn't mean anything. I mean, they can change these names like they change their shirts.
@@ -1945,7 +1939,7 @@ All right.
 [02:19:07] Richard C. Hoagland:  
 The whole idea of code names is to keep it secret.
 
-[02:19:10] Unknown Speaker 5:  
+[02:19:10] Unknown Speaker 2:  
 Naturally.
 
 [02:19:10] Richard C. Hoagland:  
@@ -1954,31 +1948,31 @@ Prevent you from finding out.
 [02:19:12] Art Bell:  
 East of the Rockies, you're on with Richard C. Hoagland. Where are you, please?
 
-[02:19:16] Caller 7:  
+[02:19:16] Caller 6:  
 Houston, Texas.
 
 [02:19:16] Art Bell:  
 All right.
 
-[02:19:17] Caller 7:  
+[02:19:17] Caller 6:  
 Yes, I had a question about. I have two questions actually.
 
 [02:19:21] Art Bell:  
 All right.
 
-[02:19:21] Caller 7:  
+[02:19:21] Caller 6:  
 One was that has he found any connection with the UFO phenomenon, with any landings on the moon or your Mars thing, and my second question was: if you the pictures of of the astronauts on the moon, could you tell what astronauts they were?
 
 [02:19:48] Richard C. Hoagland:  
 Yes, are giving out names and missions, all of that.
 
-[02:19:54] Caller 7:  
+[02:19:54] Caller 6:  
 Oh, really?
 
 [02:19:55] Richard C. Hoagland:  
 Yes.
 
-[02:19:56] Caller 7:  
+[02:19:56] Caller 6:  
 Oh, can you comment about the UFO phenomenon? If there's any connection between what you found.
 
 [02:20:01] Richard C. Hoagland:  
@@ -1990,7 +1984,7 @@ Yes.
 [02:20:11] Richard C. Hoagland:  
 What I think is going on here is if if if there are extraterrestrial vehicles from some place currently visiting planet Earth, if you find evidence in your own backyard in the solar system of an extraordinary panoply of ruins built by someone, then it is plausible to imagine that maybe, just maybe, those ruins were built by a previous human civilization.
 
-[02:20:41] Caller 7:  
+[02:20:41] Caller 6:  
 Sure.
 
 [02:20:42] Richard C. Hoagland:  
@@ -2006,13 +2000,13 @@ Could it be for lack of ethics, respect for natural law, science too concerned w
 They want to keep doing their dumb things without
 
 [02:21:40] Richard C. Hoagland:  
-For short term gain and long term. You know, it's like if it's not on my watch, if it's after I'm gone, who cares? I'll get mine while the getting is good. Now that may sound a bit arrogant. Oh my gosh, does that sound arrogant? It also sounds like history, doesn't it? It
+For short term gain and long term. You know, it's like if it's not on my watch, if it's after I'm gone, who cares? I'll get mine while the getting is good. Now that may sound a bit arrogant. Oh my gosh, does that sound arrogant? It also sounds like history, doesn't it?
 
 [02:21:54] Art Bell:  
-Sure does. West
+It sure does. West-
 
 [02:21:55] Richard C. Hoagland:  
-To the democracy function. That's what all this technology in the hands of ordinary folks has got to do. That's why Art doing your show tonight, prior to this thing, is most important.
+It's up to the democracy function. That's what all this technology in the hands of ordinary folks has got to do. That's why Art doing your show tonight, prior to this thing, is most important.
 
 [02:22:07] Art Bell:  
 I understand.
@@ -2023,61 +2017,61 @@ Why getting people to sign on your web page and see this data, to spread it arou
 [02:22:24] Art Bell:  
 All right, west of the Rockies, your turn with Richard C. Hoagland. Where are you, please?
 
-[02:22:29] Caller 8:  
+[02:22:29] Caller 7:  
 I'm in Longview, Washington.
 
 [02:22:31] Art Bell:  
 All right, welcome.
 
-[02:22:32] Caller 8:  
+[02:22:32] Caller 7:  
 Hi, I have a kind of a multi-part question here. Beginning with watching one of your first videos, Richard, you had mentioned there's a possible correlation between the Hebrew language and I think effects or shadow effects thrown by the tetrahedron pyramids.
 
 [02:22:51] Richard C. Hoagland:  
 This is the work of Stan Tenen at the Meru Foundation.
 
-[02:22:54] Caller 8:  
+[02:22:54] Caller 7:  
 Okay, I had earlier, I think it was on I don't know Discovery Channel or something, had seen a deal on the Hebrew language having a each letter having a a numerical equivalent and the words having like an equation. I was wondering if anyone has found any correlation between your hyperdimensional physics and some of these equations, and and
 
 [02:23:19] Richard C. Hoagland:  
 The short answer is yes, stunning correlations.
 
-[02:23:22] Caller 8:  
+[02:23:22] Caller 7:  
 Wow, now that'd be something I'd be interested in. Secondly,
 
 [02:23:26] Richard C. Hoagland:  
 Tenen and I are going to do a video together, and we're going to lay this out with you know some pretty sexy graphics and production values and all that.
 
-[02:23:35] Caller 8:  
+[02:23:35] Caller 7:  
 Oh,
 
 [02:23:36] Richard C. Hoagland:  
 There is so much information here to be processed and verified that we we are looking long down the road from what we can talk about publicly.
 
-[02:23:44] Caller 8:  
+[02:23:44] Caller 7:  
 Right, I understand.
 
 [02:23:45] Richard C. Hoagland:  
 But your but your question is very appropriately timed because it's now time to bring these together: the Hebrew language, the letter forms, as well as the sacred forms of the Greek alphabet and the Arabic alphabet, to name three, all appear be derived from the same mathematical equation, which generates a shadowgram, which generates the letters. All right, and when you look at that shadowgram from different directions, different geometric angles, it looks different. That's what gives you the different letter shapes. It looks as if these ancient sacred texts that talk about the origin of everything are written in a language crafted out of the very mathematics that describes everything. And somebody did that by design.
 
-[02:24:39] Caller 8:  
+[02:24:39] Caller 7:  
 That wouldn't make sense. I had seen a a show about a guy who went into a a cave for a while and and it changed his his internal clock and his I happened to just be thinking about it and looked at the the timing his clock changed to and it was actually correlated to a very closely to a Martian day I thought that was kind of interesting
 
 [02:24:59] Richard C. Hoagland:  
 Yeah the human circadian rhythm which is the natural biological clock right when you when you put when you isolate people from day night cycles their clock tends to drift so that it's closer to twenty five hours
 
-[02:25:11] Caller 8:  
+[02:25:11] Caller 7:  
 Which is closer to the Martian
 
 [02:25:12] Richard C. Hoagland:  
 Which is the Martian day
 
-[02:25:13] Caller 8:  
+[02:25:13] Caller 7:  
 That's fascinating curious yeah how
 
 [02:25:15] Richard C. Hoagland:  
 Does a human animal a human organism evolved on planet Earth happen to have a biological clock that's equivalent to the Martian spin rate and
 
-[02:25:22] Caller 8:  
+[02:25:22] Caller 7:  
 I happened to notice that too secondly
 
 [02:25:25] Richard C. Hoagland:  
@@ -2093,10 +2087,10 @@ No, we're not. Any paper that puts itself up all the news that's fit to print wh
 You do want him to come to this, don't you?
 
 [02:25:52] Richard C. Hoagland:  
-I
+I want him.
 
 [02:25:52] Art Bell:  
-Want him. You better lighten up a little.
+You better lighten up a little.
 
 [02:25:55] Richard C. Hoagland:  
 I want him to cover the news.
@@ -2104,7 +2098,7 @@ I want him to cover the news.
 [02:25:56] Art Bell:  
 All right, this caller has something else, sir.
 
-[02:25:59] Caller 8:  
+[02:25:59] Caller 7:  
 Okay, the last two things are really quick here. One of the preeminent people in in physics today, being Stephen Hawking, I would would like to know if anyone has gotten him any information on your hyperdimensional physics, because I think he could probably really do a great deal in this, knowing his interests. And finally, I recall on the news, and I had another friend that remembered this. The day that the Russian Mars satellite came up missing, they had a picture of the last thing the Russian Mars satellite saw, and it was an object coming toward it. Now, I don't recall exactly what it was, but I recall the news person saying that it was a cylindrical object about a mile long. Now, that could be given the you know being in space, hard to tell things. And I'm wondering if if you happen to remember that.
 
 [02:26:48] Art Bell:  
@@ -2230,13 +2224,13 @@ Yes, we are. Oh,
 What a shame.
 
 [02:33:41] Art Bell:  
-Yes. So March 21st, National Press Club, everybody, please try and get coverage of this event as best you can. Call C-SPAN. Call
+Yes. So March 21st, National Press Club, everybody, please try and get coverage of this event as best you can. Call C-SPAN.
 
 [02:33:51] Richard C. Hoagland:  
-C-SPAN. That's
+Call C-SPAN. That's the most important phone call.
 
 [02:33:51] Art Bell:  
-The most important phone call. Fax C-SPAN. Whatever you can do, and let's get this information out to the rest of the American public. Richard, as always, it has been a very distinct pleasure. It's been a wild night, and I thank you, my friend, and I wish you luck.
+Fax C-SPAN. Whatever you can do, and let's get this information out to the rest of the American public. Richard, as always, it has been a very distinct pleasure. It's been a wild night, and I thank you, my friend, and I wish you luck.
 
 [02:34:07] Richard C. Hoagland:  
 And we will see you on the internet.
