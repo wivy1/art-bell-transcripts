@@ -1207,7 +1207,7 @@ Don't come to these workshops unless you're you really want to learn this becaus
 You know what? I've heard that from many of your students, Ed. I've actually had yeah Wayne Green. I've had emails from all kinds of people who have been to your workshops and they've got nothing but really good things to say. I'll sure give you that. I've had a lot of those kind of emails, Ed. So all right. So phone number for the workshops.
 
 [01:54:59] Edward A. Dames:  
-Yeah, if you want to enroll, it's toll-free one eight six six six zero seven eight four three nine.
+Yeah, if you want to enroll, it's toll-free 1-866-607-8439.
 
 [01:55:08] Art Bell:  
 And what cities should be on the alert here?
@@ -1222,7 +1222,7 @@ I know you've been threatening to do that for years.
 Well, I'm starting now with this kit, the ESP kit for young people. In fact, if you look at the cover, art, you have to go through a website that says there's a policeman with a whistle. It says warning, information may be disturbing to some adults. No one under 12 years, no one over 12 years of age may enter this website without you know that kind of thing. Adults must be accompanied by kids. And then you'll see the cover art for the August release of Mind Dazzle Kids Kit. Or if they can go to `remoteviewing2003.com` and get links to the enrollment and to the kids kit.
 
 [01:56:13] Art Bell:  
-All right, but particularly if you're in one of those cities, the number to call is one eight six six six zero seven eight four three nine.
+All right, but particularly if you're in one of those cities, the number to call is 1-866-607-8439.
 
 [01:56:23] Edward A. Dames:  
 Right, Seattle, Las Vegas, San Diego.
@@ -2180,7 +2180,7 @@ Yeah, we can do things like that. We can look at near term or qualify our search
 All right. Listen, show's ending, so you're going to be in a few cities coming up, and what's the phone number again for information?
 
 [02:50:18] Edward A. Dames:  
-Our workshops are toll free one eight six six six zero seven eight four three nine, or go to `remoteviewing2003.com` and tell your kids `readyourparentsmind.com` and `readyourteachersmind.com`. Watch those sites.
+Our workshops are toll free 1-866-607-8439, or go to `remoteviewing2003.com` and tell your kids `readyourparentsmind.com` and `readyourteachersmind.com`. Watch those sites.
 
 [02:50:35] Art Bell:  
 I wonder who picked the title of that one. `readyourteachersmind.com`. All right, Ed, it's been a pleasure as always, and when I'm back next, well, who knows? We'll talk again for sure.
