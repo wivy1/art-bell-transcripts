@@ -78,13 +78,13 @@ And he read every one of those books, and we sat at the table, and he asked ques
 So you knew what you were dealing with.
 
 [00:12:20] Caller 1 (Ronald):  
-Yes, I knew who I was dealing with because I figured it out right off the bat. Okay. I walked up to him, and I had my nose about 18 inches from my ears, and I says, Mister, what planet are you from?
+Yes, I knew who I was dealing with because I figured it out right off the bat. Okay. I walked up to him, and I had my nose about 18 inches from his, and I says, Mister, what planet are you from?
 
 [00:12:37] Art Bell:  
 He answered, the Pleiades.
 
 [00:12:38] Caller 1 (Ronald):  
-And he says, How did you know? And I says, Well, there is nobody could walk up on me standing here on this loose gravel, without me hearing them.
+And he says, "How did you know?" And I says, "Well, there is nobody could walk up on me standing here on this loose gravel, without me hearing them."
 
 [00:12:48] Art Bell:  
 All right. In the interest of time, what I'm honestly trying to determine-I think you heard me open up the show. You know, I'm going to have two different, very divergent guests-one tonight, one tomorrow night-and they believe very different things. And
@@ -96,10 +96,10 @@ I- Here's what I know for a fact. I'll stake my life on these people. In this re
 That's a good kind of guest.
 
 [00:13:21] Caller 1 (Ronald):  
-And he sat across the table from me while I was eating. I felt real bad because I couldn't get him to eat nothing. He says, "I have no need." But he would ask me questions, and when I'd come home in the evening, why he'd be sitting there with all these books with markers put in them about things he wanted to talk about. And you know,
+And he sat across the table from me while I was eating. I felt real bad because I couldn't get him to eat nothing. He says, "I have no need." But he would ask me questions, and when I'd come home in the evening, why he'd be sitting there with all these books with markers put in them about things he wanted to talk about.
 
 [00:13:44] Art Bell:  
-I mean, that really does sound like an information gathering trip.
+And you know, I mean, that really does sound like an information gathering trip.
 
 [00:13:48] Caller 1 (Ronald):  
 He claimed to be the third officer of a starship under the command of the creator's direction.
@@ -123,7 +123,7 @@ Well, it certainly makes sense. I mean, anybody with the technology to get here 
 I know what he told me. He says, for an example, in our large ship, the one that he's officer on, he says we can travel to the farthest most star that you have ever seen with your most powerful telescopes in 15 minutes of your time after we leave your gravity field.
 
 [00:15:01] Art Bell:  
-All right. Well, listen. I appreciate your call. That would be about fifteen, a billion light years. Fifteen. That's how far our telescopes can see. They can see to the beginning of time. You know, if all of this about the Big Bang is true, kaboom! Right. Everything began to move outward. Well, the outwardmost object now that we can see is at about the beginning or the you know or the first little item that when kaboom, and that'd be fifteen and one half billion light years. That would be, of course, you know, the distance that you could travel if you were traveling actually at the speed of light. No trivial matter. In one year, so that's a 15.5 billion light years, unimaginable. East of the Rockies, you're on the air. Hello.
+All right. Well, listen. I appreciate your call. That would be about 15 billion light years. Fifteen. That's how far our telescopes can see. They can see to the beginning of time. You know, if all of this about the Big Bang is true, kaboom! Right. Everything began to move outward. Well, the outwardmost object now that we can see is at about the beginning or the you know or the first little item that went kaboom, and that'd be 15.5 billion light years. That would be, of course, you know, the distance that you could travel if you were traveling actually at the speed of light. No trivial matter. In one year, so that's a 15.5 billion light years, unimaginable. East of the Rockies, you're on the air. Hello.
 
 [00:15:57] Caller 2 (Don):  
 Yeah, this is Don.
@@ -162,7 +162,7 @@ Excuse me.
 Telepathy, it's called.
 
 [00:16:49] Caller 2 (Don):  
-Yeah, and so I got this idea on my head that the radio said there was a skeleton loose.
+Yeah, and so I got this idea in my head that the radio said there was a skeleton loose.
 
 [00:16:55] Art Bell:  
 A what loose?
@@ -264,10 +264,10 @@ And after that, I had what post-traumatic stress disorder for a couple years. I 
 Well, you see, it's a. I mean, a lot of people consider it a violation, like when there's a rape, you know, of a woman. I mean, it's a violation of everything that is you,
 
 [00:20:16] Caller 2 (Don):  
-It is. And all those years, I didn't know what was going on, and people didn't talk about abductions. I didn't know if it was me or if there were days to just what was going on. And like I said, when I read Communion, there's a picture of what I seen when I was five years old. And it
+It is. And all those years, I didn't know what was going on, and people didn't talk about abductions. I didn't know if it was me or if there were days to just what was going on. And like I said, when I read Communion, there's a picture of what I seen when I was five years old.
 
 [00:20:31] Art Bell:  
-All clicked for you.
+And it all clicked for you.
 
 [00:20:33] Caller 2 (Don):  
 Oh yeah.
@@ -285,7 +285,7 @@ All right. Thank you very much. Well, how about that? All right. Two calls, and 
 Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:23:18] Art Bell:  
-Those are the lines, and don't despair if you don't get through. We're going to do this topic. That is to say, only those of you who have had actual physical contact with alien beings claim that. Art calls. Everybody else should sit back, relax, and enjoy the program. In the next hour, and then for the following two hours, we're going to have a Dr. Steven Greer here, and of course he thinks they're rather friendly and that we're fools for shooting at them. And if they are, we would be, you must admit. And then tomorrow night, Dr. David Jacobs, two very different points of view on what it is that mankind is facing. So in between, we'll take calls from you. Now we'll have Doctor Greer for two hours, and then in the final hour, we will continue to do exactly this: take these exact calls. So don't despair if you don't get through. There'll be an opportunity in the last hour of the show, and then perhaps tomorrow night as well in the open line segment. Stay right where you are. Once again to the phones, and once again we continue to take calls only from those who claim actual physical contact with alien beings. You're on the air on the first time caller line. Hello.
+Those are the lines, and don't despair if you don't get through. We're going to do this topic. That is to say, only those of you who have had actual physical contact with alien beings, claim that, are to call. Everybody else should sit back, relax, and enjoy the program. In the next hour, and then for the following two hours, we're going to have a Dr. Steven Greer here, and of course he thinks they're rather friendly and that we're fools for shooting at them. And if they are, we would be, you must admit. And then tomorrow night, Dr. David Jacobs, two very different points of view on what it is that mankind is facing. So in between, we'll take calls from you. Now we'll have Doctor Greer for two hours, and then in the final hour, we will continue to do exactly this: take these exact calls. So don't despair if you don't get through. There'll be an opportunity in the last hour of the show, and then perhaps tomorrow night as well in the open line segment. Stay right where you are. Once again to the phones, and once again we continue to take calls only from those who claim actual physical contact with alien beings. You're on the air on the first time caller line. Hello.
 
 [00:24:40] Caller 3:  
 Hello, Art.
@@ -456,10 +456,10 @@ I am in Ogden, Utah.
 Ogden. All right. Have you had actual physical contact with alien beings?
 
 [00:33:46] Caller 6:  
-I have. I don't know if it's a. It was an alien being, but it was a creature. I have to tell you this, because I was like 17 years old, and I was walking home on a full moon, and I came to a, an intersection, and there were the gutters that go down, from both sides of the street, that go down into the sewer, and there were, now they're covered, but there's a grate over them. But at that time, they weren't. They were open. So
+I have. I don't know if it's a. It was an alien being, but it was a creature. I have to tell you this, because I was like 17 years old, and I was walking home on a full moon, and I came to a, an intersection, and there were the gutters that go down, from both sides of the street, that go down into the sewer, and there were, now they're covered, but there's a grate over them. But at that time, they weren't. They were open.
 
 [00:34:30] Art Bell:  
-What did you do? Fall in?
+So what did you do? Fall in?
 
 [00:34:32] Caller 6:  
 Negative. I heard something in the
@@ -516,10 +516,10 @@ That was in the gutter.
 Yeah, great.
 
 [00:35:58] Caller 6:  
-And a
+And-
 
 [00:35:59] Art Bell:  
-Sewer alien.
+A sewer alien.
 
 [00:36:00] Caller 6:  
 Yeah, he was.
@@ -567,10 +567,10 @@ Friend or foe, sir?
 I think he was friendly.
 
 [00:37:40] Art Bell:  
-Yeah. Friendly. Yeah,
+Yeah. Friendly.
 
 [00:37:42] Caller 6:  
-I do. I think that he was in a lot of trouble.
+Yeah, I do. I think that he was in a lot of trouble.
 
 [00:37:46] Art Bell:  
 Well, all right. Look, I appreciate your call, but your mama should have taught you not to grab at anything that comes up out of a sewer, no matter what. And I hope you washed. First time caller line, you're on the air. Hello.
@@ -594,7 +594,7 @@ This is Lorraine from Santa Rosa.
 Yes, ma'am.
 
 [00:38:06] Caller 7 (Lorraine):  
-And I just had a very interesting experience. First of all, tell you that I didn't think that the experience I had was a very friendly one. It was very invasive. I was about eight, nine years old, and I was awoken in the middle of the night, and I just remember sitting up and looking out my window, which was over my bed.
+And I just had a very interesting experience. First of all, I'll tell you that I didn't think that the experience I had was a very friendly one. It was very invasive. I was about eight, nine years old, and I was awoken in the middle of the night, and I just remember sitting up and looking out my window, which was over my bed.
 
 [00:38:27] Art Bell:  
 Right.
@@ -630,16 +630,16 @@ Yeah, well, and these beings too-they I don't know if they you could call them g
 But there were similarities to how greys are described or photos you've seen.
 
 [00:40:15] Caller 7 (Lorraine):  
-Large eyes. They didn't have ears. They had like holes in their you know very large heads. Yeah, and kind of just slits for mouths, and they didn't really have a nose. It was just kind of a very strange you know, what scared me was when I got older and the book Communion came out. I just had a very-it's like all everything came to me when I saw the cover on that book. I said, "Oh my God!"
+They had large eyes. They didn't have ears. They had like holes in their you know very large heads. Yeah, and kind of just slits for mouths, and they didn't really have a nose. It was just kind of a very strange you know, what scared me was when I got older and the book Communion came out. I just had a very-it's like all everything came to me when I saw the cover on that book. I said, "Oh my God!"
 
 [00:40:39] Art Bell:  
-Well, you know what, though, a lot of people say that you're the second caller in this hour to refer to Communion and the identity they felt with Communion. Is that when you knew this happened to you, or no?
+Well, you know what, though, a lot of people say that. You're the second caller in this hour to refer to Communion and the identity they felt with Communion. Is that when you knew this happened to you, or no?
 
 [00:40:52] Caller 7 (Lorraine):  
 I always thought that it was just a nightmare.
 
 [00:40:55] Art Bell:  
-Okay, I just want to be sure that the book Communion itself didn't plant some psychological.
+Okay, I just want to be sure that the book Communion itself didn't plant some psychological seed.
 
 [00:41:00] Caller 7 (Lorraine):  
 Absolutely not.
@@ -815,10 +815,10 @@ Do you see any signs of that occurring? I mean, for all the hope that people lik
 I agree. Yes, it is. You do think that it was like that prior to 9/11, and has only gotten worse. However, I will say that there are competing views within the current administration on this, and again, I have some personal knowledge of this. And I had a meeting earlier this year with one of W's friends about this issue and about the whole disclosure effort. And there's some sympathy there. Now, one of my concerns is that any disclosure that could be forthcoming from the U.S. government could be again spun in the direction of another threat that we need to all become, you know, hiding in our bunkers and spending trillions of dollars in weapons. I think that this is a trajectory that some of the retrograde factions that may surround the current administration would like to see happen. And what we have to hope for is that there are some higher angels there that will guide us to a path of greater wisdom than that.
 
 [01:11:39] Art Bell:  
-Perhaps, but the power would be seem to be on the side of secrecy at this point.
+Perhaps, but the power would seem to be on the side of secrecy.
 
 [01:11:45] Steven M. Greer:  
-Yes, and however, it's ironic. You know, it took Bill Clinton to put through some things to reform the welfare situation. It took Nixon, a staunch anti-communist, to go to China because if a Democrat had done it, people would have howled.
+At this point, yes. And however, it's ironic. You know, it took Bill Clinton to put through some things to reform the welfare situation. It took Nixon, a staunch anti-communist, to go to China because if a Democrat had done it, people would have howled.
 
 [01:12:01] Art Bell:  
 That is true.
@@ -920,7 +920,7 @@ Well, because the people passing those laws are not educated on these issues, an
 Oh yeah.
 
 [01:23:28] Steven M. Greer:  
-Right now we get something like 57 percent or 55 percent of our oil from overseas, and it makes us a very vulnerable country.
+Right now we get something like 57% or 55% of our oil from overseas, and it makes us a very vulnerable country.
 
 [01:23:36] Art Bell:  
 Not to mention the fact, but apparently it's also a national security imperative that we hide this wonderful information we have about those who are visiting and the technology they have brought.
@@ -953,7 +953,7 @@ Good luck, Doctor. And thank you very much for being here. And I really mean goo
 Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:00] Art Bell:  
-Certainly, as promised, you just heard a very strong, strident point of view that of Doctor Steven Greer, that they really are okay, that those visiting us really are not malevolent, that if they were, why they'd squish us. Not quite that simple, the way he put it, but generally that was certainly the tone of what he said. I think you would agree. And tomorrow night we'll get the opposite point of view from Doctor David Jacobs, who thinks they are in fact a threat, and he said so in the book he wrote called "The Threat." Daniel in New York City. Hello, Daniel says, "Art, to be abducted, to lose your freedom and free will, is not the work of benevolent beings." And I would lean toward tending to agree with that, but I can't tell you that I know the answer. So what we're doing this night, the balance of this night, the next couple of hours, is all of my phone lines are open, but only to those of you who have actually had physical contact with alien beings, or what you consider to be alien beings. And toward that end, I'm certainly going to ask all of you whether you think that they are friend or foe. I mean, that is what it's going to. Whatever your story might be, that's what the question is going to boil down to. Whether you think this is a good thing for humanity or a big threat to humanity?
+Certainly, as promised, you just heard a very strong, strident point of view that of Doctor Steven Greer, that they really are okay, that those visiting us really are not malevolent, that if they were, why they'd squish us. Not quite that simple, the way he put it, but generally that was certainly the tone of what he said. I think you would agree. And tomorrow night we'll get the opposite point of view from Doctor David Jacobs, who thinks they are in fact a threat, and he said so in the book he wrote called "The Threat." Daniel in New York City, hello, Daniel, says, "Art, to be abducted, to lose your freedom and free will, is not the work of benevolent beings." And I would lean toward tending to agree with that, but I can't tell you that I know the answer. So what we're doing this night, the balance of this night, the next couple of hours, is all of my phone lines are open, but only to those of you who have actually had physical contact with alien beings, or what you consider to be alien beings. And toward that end, I'm certainly going to ask all of you whether you think that they are friend or foe. I mean, that is what it's going to. Whatever your story might be, that's what the question is going to boil down to. Whether you think this is a good thing for humanity or a big threat to humanity?
 
 All right, here we go into the world of open lines, and I want to stress one more time for those of you listening: the only calls that we're taking on all of the lines here are calls from people who have actually had physical contact with alien beings. Everybody else, take the night off, rest. You can dial on another night. You will live to dial on another night. Because who better to ask than the experiencers what it is that we're all facing? The rest of us don't have that kind of first-hand experience, do we? So let's listen to those who claim to have. First-time caller line, you're on the air. Hello.
 
@@ -994,7 +994,7 @@ But especially in 1974, and gosh, I've got so much to tell you. I've got to be.
 Why? I think. But yeah, boil it down as best you can. What in that period of time happened? I mean, when you say contact, what do you mean?
 
 [01:30:07] Caller 8:  
-All right, I had a most unusual opportunity to meet a group of people that were working out of a major record company in Hollywood when I was a professional musician.
+All right, I had a most unusual opportunity to meet a group of people that were working out of a major record company in Hollywood when I was a professional musician, which I am now anyway.
 
 [01:30:18] Art Bell:  
 Well, this may come as a surprise to you or not, but strange as they are, they're not aliens. They're just record company people.
@@ -1078,10 +1078,10 @@ Well, I have had encounters since I was about five years old, but during the mid
 And what was the substance?
 
 [01:35:07] Caller 9:  
-Well, this is really interesting, Art. Basically, they were telling me about all the nuclear power in the world and where we were headed, and I really found this most interesting because if what they were saying was true, we have already had World War III. Because back then they were saying it was going to happen within the next eight years, it didn't.
+Well, this is really interesting, Art. Basically, they were telling me about all the nuclear power in the world and where we were headed, and I really found this most interesting because if what they were saying was true, we have already had World War III. Because back then they were saying it was going to happen within the next eight years.
 
 [01:35:31] Art Bell:  
-At least in this timeline, it didn't seem to
+It didn't. At least in this timeline, it didn't seem to be.
 
 [01:35:34] Caller 9:  
 Really.
@@ -1183,13 +1183,13 @@ No, that was the end of the call. I had to do it. Were you actually on the air?
 Ah, no.
 
 [01:41:00] Art Bell:  
-No, you weren't on. Okay, well, you're on the air now. So. Okay.
+No, you weren't on the air. Okay, well, you're on the air now. So-
 
 [01:41:04] Caller 11 (Jerry):  
-About the air. Okay, I would not really tell where I'm from because that's going to be a very touchy subject. They are
+Okay. I'm on the air. Okay, I would not really tell where I'm from because that's going to be a very touchy subject.
 
 [01:41:11] Art Bell:  
-That serious, huh?
+They are that serious, huh?
 
 [01:41:12] Caller 11 (Jerry):  
 Yeah.
@@ -1228,13 +1228,13 @@ And then also on encounters, they showed that they're starting to mutilate human
 I've heard the stories. Yes.
 
 [01:41:48] Caller 11 (Jerry):  
-Okay. I had contact because there's a thing called walk in, and that's where either through astral projection or whatever it is, they walk into your body without your consent.
+Okay. I had contact because there's a thing called walk-in, and that's where either through astral projection or whatever it is, they walk into your body without your consent.
 
 [01:42:01] Art Bell:  
-I've heard of it.
+I've heard of it, yes.
 
 [01:42:02] Caller 11 (Jerry):  
-Yes, and that happened to me, and I didn't want it to happen, but it did. And that's number one. Number two, I had contact with an alien. It was a woman. It was the gray type, and they told me different things. They also, I asked them if they knew about your show, and they were very cold towards it. They says, you know, in a cold snotty way, "Yes, we know about the Art Bell show.
+And that happened to me, and I didn't want it to happen, but it did. And that's number one. Number two, I had contact with an alien. It was a woman. It was the gray type, and they told me different things. They also, I asked them if they knew about your show, and they were very cold towards it. They says, you know, in a cold snotty way, "Yes, we know about the Art Bell show."
 
 [01:42:29] Art Bell:  
 Yeah,
@@ -1243,7 +1243,7 @@ Yeah,
 Because you're exposing things.
 
 [01:42:30] Art Bell:  
-Yeah, the presence of mind to actually ask that.
+You have the presence of mind to actually ask that.
 
 [01:42:33] Caller 11 (Jerry):  
 And so I says, well, what do you think about that show? And it was a she, and she says, well, you can't believe everything you hear on that show.
@@ -1294,7 +1294,7 @@ That visits the Pentagon. Well, I have met in the past. I saw Suebi a year ago. 
 Right?
 
 [01:43:33] Caller 11 (Jerry):  
-And he knew he was 21 years old. He knew everything about my encounters. Very, oh well, somewhat better you than me, real snotty attitude. And then they have an attitude towards humans, which I gathered through all three of these. Like we're their property, and they have no respect for. And also, I get the impression that not so much with the one that infiltrated the Mormon Church, but the other two, like they really don't respect our God. And that would explain why they have sex with us, which, you know, technically, when they're having sex with people that are married, or even if they're not married, that's fornication or adultery.
+And he knew he was 21 years old. He knew everything about my encounters. Very, "Oh well, so what? Better you than me," real snotty attitude. And then they have an attitude towards humans, which I gathered through all three of these. Like we're their property, and they have no respect for. And also, I get the impression that not so much with the one that infiltrated the Mormon Church, but the other two, like they really don't respect our God. And that would explain why they have sex with us, which, you know, technically, when they're having sex with people that are married, or even if they're not married, that's fornication or adultery.
 
 [01:44:16] Art Bell:  
 It is. Are you claiming that one had sex with you?
@@ -1318,7 +1318,13 @@ Yeah, that's true. And then let's get back to the one about the Mormon Church.
 Very quickly, yes. So that's very shocking, I.
 
 [01:44:40] Caller 11 (Jerry):  
-Ah, you go on the website on your computer, and you get in that, and you'll find out. You put in the word alien, UFO, alien, and Mormon, and LDS, Mormon Church, and you'll see that there's several.
+Ah, you go on the website on your computer, and you get in that, and you'll find out. You put in the word alien, UFO.
+
+[01:44:48] Art Bell:  
+Alien and Mormon.
+
+[01:44:49] Caller 11 (Jerry):  
+And LDS, Mormon Church, and you'll see that there's several books.
 
 [01:44:51] Art Bell:  
 You get a million hits back, huh?
@@ -1362,10 +1368,10 @@ Hi. Well, this my encounters began when I was probably six or seven. I remember 
 Holy mackerel. You woke. In other words, you're saying you woke up in midair.
 
 [01:49:48] Caller 12 (Karen):  
-Yes. And
+Yes.
 
 [01:49:50] Art Bell:  
-Like in one of those Road Runner cartoons, there you were hovering. Down you went.
+And like in one of those Road Runner cartoons, there you were hovering. Down you went.
 
 [01:49:58] Caller 12 (Karen):  
 I didn't know what was happening, and it really frightened me as a child.
@@ -1416,7 +1422,7 @@ Yeah, they said when I was 36, something. You know, they didn't say something ba
 Out of the back of a U-matic, you know. I went to Sony school for U-matics, and I never saw anything fly out of one-at least, not living.
 
 [01:52:44] Caller 12 (Karen):  
-Well, no, they were-you know-they were in my life, and they were probably just checking out the equipment I was working with. I don't know. But the computers go off or down around me quite a bit. I've always considered high electromagnets. I don't know what it is.
+Well, no, they were-you know-they were in my life, and they were probably just checking out the equipment I was working with. I don't know. But the computers go off or down around me quite a bit. I've always considered it high electromagnetism. I don't know what it is.
 
 [01:53:01] Art Bell:  
 All right. Well, again.
@@ -1512,7 +1518,7 @@ Well, I'm not sure. That's why I want to know, and I want you to help me, and I 
 Oh, oh, yes, yes, yes, yes, the circle within a circle. Right, right.
 
 [01:55:39] Caller 13:  
-That goes around and around
+That goes around and around.
 
 [01:55:40] Art Bell:  
 Yeah, little spiral, actually.
@@ -1527,7 +1533,7 @@ You sound very emotional.
 Well, because I need answers.
 
 [01:56:19] Art Bell:  
-Does you need answers?
+Because you need answers?
 
 [01:56:21] Caller 13:  
 And she said, you stand there for a minute. You look around, and you felt safe, and then you go play.
@@ -1563,7 +1569,7 @@ Do you think you were implanted with something,
 Art, I don't know.
 
 [01:57:02] Art Bell:  
-Maybe you're on. I remember the Bruce Willis movie Unbreakable. Do you think you're unbreakable? Can't get sick. Can't get hurt.
+Maybe you're unbreakable. Remember the Bruce Willis movie Unbreakable? Do you think you're unbreakable? Can't get sick. Can't get hurt.
 
 [01:57:10] Caller 13:  
 I don't know, but I want to tell you this, Art. There's been many times in my life that someone has tried to take my life.
@@ -1635,10 +1641,10 @@ Well, why do you even think they're in your life? I, what I'm trying to do is de
 Yeah, it is. And the thing is, though, is that it's like everything in life. Though there's a good and there's a bad, and it's the same thing in their realm too.
 
 [02:00:57] Art Bell:  
-You think others have said that perhaps it's a battle for our souls. That
+You think others have said that perhaps it's a battle for our souls?
 
 [02:01:02] Caller 14:  
-I really do believe that one of us wants us to get wants us to get to the next level, the battle for our souls. Because I know in the way I think, I'm always thinking about 30 different things at the same time. You know, I'm an IT professional, but I'm thinking about my family. I'm thinking how the world's going. I'm, you know, I'm concerned about what people think in general about everybody else. And I notice people that have a tendency to think that way seem to get affected more by aliens. But that's my perception. Now the other thing too is there's some aliens that are just like bad people. You know, they just are out there. They don't want you to get ahead. They're jealous of your emotions, of the ability to love, or the ability to think ahead. I don't know, but I feel like they're trying to create what we have because they don't have it. And I think it's the soul, basically.
+I really do believe that. One of us wants us to get to the next level, the battle for our souls. Because I know in the way I think, I'm always thinking about 30 different things at the same time. You know, I'm an IT professional, but I'm thinking about my family. I'm thinking how the world's going. I'm, you know, I'm concerned about what people think in general about everybody else. And I notice people that have a tendency to think that way seem to get affected more by aliens. But that's my perception. Now the other thing too is there's some aliens that are just like bad people. You know, they just are out there. They don't want you to get ahead. They're jealous of your emotions, of the ability to love, or the ability to think ahead. I don't know, but I feel like they're trying to create what we have because they don't have it. And I think it's the soul, basically.
 
 [02:01:55] Art Bell:  
 All right, I appreciate your call. There's somebody who thinks actually the human emotion of jealousy is at play in one of these groups. That's a new one. I don't think that I've heard that word used associated with alien behavior ever before. Jealousy. First-time caller line, you're on the air. Hello.
@@ -1701,7 +1707,7 @@ Yeah, sure. Well, you know who put that thought there? I mean, the big question 
 That I don't know. When I looked at the clock again, it had only been like three, two, three, four minutes. Nothing long. I only I've had this happen twice, and I hope to God it never happens again because it scared me to death. I was wide awake.
 
 [02:04:43] Art Bell:  
-Well, I mean, on balance, do you have the feeling and sense that it was a good thing that happened to you or a bad thing?
+Well, I mean, on balance, do you have the feeling and sense that it was a good thing that happened to you or a bad thing that happened to you?
 
 [02:04:50] Caller 15:  
 I would say a bad thing. I wouldn't want that again. I didn't enjoy that. I didn't enjoy that sound. I didn't enjoy the feeling that I was flying off my bed.
@@ -1734,16 +1740,16 @@ Worm lady.
 And I just, you know, that's one weird story.
 
 [02:05:33] Caller 15:  
-Yeah, but it's true. And I was wide awake. I don't do drugs. I don't smoke. And I was scared spitless. I truly.
+Yeah, but it's true. And I was wide awake. I don't do drugs. I don't smoke. And I was scared spitless. I truly scared out of my wits.
 
 [02:05:41] Art Bell:  
 That was spitless, right? That that was spitless. You said right?
 
 [02:05:44] Caller 15:  
-Yes,
+Yes, spitless.
 
 [02:05:44] Art Bell:  
-Spitless. Spitless.
+Spitless.
 
 [02:05:47] Caller 15:  
 That's what I said.
@@ -1773,7 +1779,7 @@ Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. 
 Ah, they could really do it, can't they? Three sisters from Spain. Ah, some very pleasant aliens, and I think they're probably not dangerous. We'll be right back. Once again, into the night and the unknown we go. And what we're doing is, in case you're just catching up with us in the middle of the night here, we're taking calls from people who have had actual physical encounters with alien beings. Those are the only calls we're taking. So that's not you. Just sit back, relax, and listen. And here we go. First time caller line, you are on the air. Good evening, morning, whatever.
 
 [02:09:27] Caller 16 (Pam):  
-Hi, my name is Pam, and I had had contact with five of the Greys. I had a partner at the time that had lots of experience from the time of childhood, and I'm real, real curious. And so, in my mind, I kind of invited them into my life.
+Hi, my name is Pam, and I had had contact with five of the Greys. I had a partner at the time that had lots of experience from the time of childhood, and I'm real, real curious. And so, in my mind's eye, I kind of invited them into my life.
 
 [02:09:50] Art Bell:  
 Well, really, really.
@@ -1917,7 +1923,7 @@ Okay. And the next thing, they're real. They're like light people. You know what
 Yeah.
 
 [02:16:00] Caller 17:  
-And the next thing, I was aboard, and I know that they I know that they did some sort of examinations on me.
+And the next thing, I was aboard, and I know that they did some sort of examinations on me.
 
 [02:16:08] Art Bell:  
 They took you on board a craft.
@@ -1986,7 +1992,7 @@ All right. Well, there's no way I wouldn't even bother to ask. I mean, going to 
 I don't know about dentistry, but for me, it's been that way.
 
 [02:19:41] Art Bell:  
-There's no way that can be considered a positive experience, in my mind, and obviously not in his as well. I'd say we're running about a half and a half. East of the Rockies, you're on the air. Hello.
+There's no way that can be considered a positive experience. Not in my mind, and obviously not in his as well. I'd say we're running about a half and a half. East of the Rockies, you're on the air. Hello.
 
 [02:19:52] Caller 18:  
 This is Bell?
@@ -2019,7 +2025,7 @@ Yeah, I just felt the love.
 Felt love, yes.
 
 [02:20:54] Caller 18:  
-But when I started to go to the bathroom, there was another little fellow, the same size as the little fella that came to my that came to my bed in the corner, like he was afraid of me. So I got out of the bathroom and came back, and we went through the ceiling. I got up and the next morning, and I looked to see if there were any windows open, any doors open, or anything. And it we went through the ceiling.
+But when I started to go to the bathroom, there was another little fellow, the same size as the little fella that came to my bed in the corner, like he was afraid of me. So I got out of the bathroom and came back, and we went through the ceiling. I got up and the next morning, and I looked to see if there were any windows open, any doors open, or anything. And it we went through the ceiling.
 
 [02:21:29] Art Bell:  
 What was it like going through the ceiling? Did you feel anything?
@@ -2034,10 +2040,16 @@ Passed right sailed right through it, huh?
 Yeah, and then I find myself like walking to this huge thing, but before they came to me in the night, I went out in the yard in the daytime, and this huge UFO was in the backyard, about 15 feet up above my trailer, and I could have touched them. So I started waving at them, and I went to get my Polaroid camera to take pictures of the
 
 [02:22:06] Art Bell:  
-Waving and like a friendly wave.
+Waving in like a friendly way?
 
 [02:22:08] Caller 18:  
-Yeah, I was waving at the little fellows. Yeah, how you doing? Yeah, how you doing?
+Yeah, I was waving at the little fellows. Yeah,
+
+[02:22:10] Art Bell:  
+How you doing?
+
+[02:22:10] Caller 18:  
+Yeah, how you doing?
 
 [02:22:11] Art Bell:  
 Like that.
@@ -2049,7 +2061,7 @@ Yeah, I was waving at them.
 Let me get the Polaroid. So you ran for your Polaroid.
 
 [02:22:16] Caller 18:  
-Yeah, so I went in the in my trailer to get the Polaroid to take a picture of this huge UFO that was right up above my trailer in the backyard.
+Yeah, so I went in my trailer to get the Polaroid to take a picture of this huge UFO that was right up above my trailer in the backyard.
 
 [02:22:25] Art Bell:  
 Diggity. So you've got a picture you can send me then.
@@ -2076,13 +2088,10 @@ You mean the air conditioner on the ship, or you mean your air conditioner?
 My window air conditioner.
 
 [02:22:42] Art Bell:  
-Your window air.
+Your window air conditioner.
 
 [02:22:42] Caller 18:  
-That picture came out, but that's all.
-
-[02:22:45] Caller 18:  
-Not the UFO at all.
+That picture came out, but that's all. Not the UFO at all.
 
 [02:22:47] Art Bell:  
 Right, just your air conditioner.
@@ -2115,7 +2124,7 @@ Were these provided to you by those on the craft, or did you did they come with 
 They just showed up and they took me on the side like a
 
 [02:23:54] Art Bell:  
-Like escorts
+Like escorts?
 
 [02:23:55] Caller 18:  
 Like a little indention, and it had like a podium like a minister's podium.
@@ -2148,7 +2157,7 @@ But the shoe, the point of the boot of the Louisiana on that map,
 Yes,
 
 [02:24:34] Caller 18:  
-Was cut off, and that's been years ago. So I said, "Well, Louisiana, we're losing out of some of the ground around the waters and all. So this is a map that was years ahead. But anyway, so they knew.
+Was cut off, and that's been years ago. So I said, "Well, Louisiana, we're losing some of the ground around the waters and all." So this is a map that was years ahead. But anyway, so they knew.
 
 [02:24:55] Art Bell:  
 You believe that there's doom coming for Louisiana?
@@ -2157,7 +2166,7 @@ You believe that there's doom coming for Louisiana?
 Yeah, yeah. They were
 
 [02:25:02] Art Bell:  
-Already the boot part of Louisiana.
+Or at least that was the boot part of Louisiana.
 
 [02:25:04] Caller 18:  
 Yeah, the boot part was gone.
@@ -2247,7 +2256,7 @@ Yes. All right. That's all I wanted to know. He felt love. The little ones and t
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:28:47] Art Bell:  
-Ah, open lines, truly a portal into a different world. Wouldn't you admit? That's wonderful. We'll get back to it in a moment. Stay right where you are. Now, don't forget, tonight. Technically, tonight, Dr. David Jacobs is going to be here, and Dr. Jacobs is very welcome interview because he's a very different kind of interview. Almost inevitably, all the guests I've had, at least 97 percent, have, on balance, thought that these visitors have nothing but our best intentions in mind. I mean that really is the common view, particularly of those you would have on as expert guests of one sort or another. And Dr. Jacobs is the very first to come along and say the exact opposite. His book is " The Threat." He now has a new book. I'm sure we'll talk of that as well. But I think that point of view, when you get down to the serious sticks and stones of this, is should be considered by all of you, no matter how you feel about the experience you had. You need to imagine that there's a possibility you're being lied to, tricked, or otherwise deceived. West of the Rockies, you are on the air. Hello.
+Ah, open lines, truly a portal into a different world. Wouldn't you admit? That's wonderful. We'll get back to it in a moment. Stay right where you are. Now, don't forget, tonight. Technically, tonight, Dr. David Jacobs is going to be here, and Dr. Jacobs is very welcome interview because he's a very different kind of interview. Almost inevitably, all the guests I've had, at least 97%, have, on balance, thought that these visitors have nothing but our best intentions in mind. I mean that really is the common view, particularly of those you would have on as expert guests of one sort or another. And Dr. Jacobs is the very first to come along and say the exact opposite. His book is " The Threat." He now has a new book. I'm sure we'll talk of that as well. But I think that point of view, when you get down to the serious sticks and stones of this, is should be considered by all of you, no matter how you feel about the experience you had. You need to imagine that there's a possibility you're being lied to, tricked, or otherwise deceived. West of the Rockies, you are on the air. Hello.
 
 [02:30:05] Caller 19 (Howard):  
 Hello.
@@ -2331,7 +2340,7 @@ Yes, Reuben.
 Long-time listener. Glad to get through to you. I am MUFON field investigator, authorized by John Schuessler.
 
 [02:33:27] Art Bell:  
-You're a MUFON investigator,
+You're a MUFON investigator, aren't you?
 
 [02:33:29] Caller 20 (Reuben):  
 Yes, sir. Yes. And I've been interested in this field for some years, and what really interested me in 1991, I had a really a remarkable encounter that caught my attention here in Southern Utah.
@@ -2349,7 +2358,7 @@ And did you have some sort of encounter with these?
 Yes. Yes, sir.
 
 [02:34:14] Art Bell:  
-Well, what sort?
+Well, what sort of encounter?
 
 [02:34:15] Caller 20 (Reuben):  
 And I was marveling at what might have happened, and there seemed to be a little time warp, but there was a lady appeared, and a very beautiful lady, and she got in the hot water with me, and she was there smiling at me for a few minutes, maybe ten minutes. It's hard to know, and with much compassion and very beautiful.
@@ -2406,7 +2415,7 @@ No, like a hundred.
 A hundred.
 
 [02:36:03] Caller 21:  
-She had a stature. She was five eight, five nine. Walked straight, proud, as if she was a princess, and somebody had just told her the world was just hers.
+She had a stature. She was 5'8", 5'9". Walked straight, proud, as if she was a princess, and somebody had just told her the world was just hers.
 
 [02:36:14] Art Bell:  
 So good, so good. She couldn't have been a human woman.
@@ -2430,7 +2439,7 @@ But we thought, you know, being young men, we thought we could see through it, b
 Yeah, yeah, yeah.
 
 [02:36:41] Caller 21:  
-All right. Now we weren't the only ones that saw she stopped traffic in both directions. Guys were getting out of cars.
+All right. Now we weren't the only ones that saw her. She stopped traffic in both directions. Guys were getting out of cars.
 
 [02:36:49] Art Bell:  
 Well, all right, great. How do you? What leads you to believe that she really wasn't a human woman? Other than
@@ -2571,7 +2580,7 @@ Well, it's already enough to get you a trip to Leavenworth. I mean, if they coul
 Hi, Mr. Bell. I do. I've listened to your show since that night, and I'm sure you've probably heard the wild, far-out story for which I've heard quite a few tonight, but I can assure you, this is the truth, and I wouldn't be risking my freedom if the public didn't have a right to know this.
 
 [02:42:10] Art Bell:  
-All right, one of the core question that I've been trying to answer through the night. You can take a crack at it too. I mean, it really is a doggone important question. Whatever these things are, wherever they're from, and for whatever reason they're here, I need to know, want to know whether you think you have a strong sense that they're benign or malevolent, or what do you think they are? What are their intentions toward us? Nothing is more important.
+All right, one of the core question that I've been trying to answer through the night. You can take a crack at it too. I mean, it really is a doggone important question. Whatever these things are, wherever they're from, and for whatever reason they're here, I need to know, want to know whether you think you have a strong sense that they're benign or malevolent, or what do you think they are? What are their intentions toward us? Nothing is more important than that.
 
 [02:42:39] Caller 22:  
 Well, to be strictly honest with you, the feeling I got was very ominous, very dark, foreboding.
@@ -2625,16 +2634,16 @@ You saw something three weeks ago.
 Yeah, something three weeks ago. I was in my backyard, and I was bent over to mess around in the garden. And what gave me idea to call somebody was called earlier about a pig-looking object or whatever.
 
 [02:44:31] Art Bell:  
-Yeah, yeah, that came out of a sewer with a sort of a human face. It was an ugly-sounding little creature. That struck a bell with you.
+Yeah, yeah, that came out of a sewer with a sort of a human face. It was an ugly-sounding little creature. That struck a bell with you?
 
 [02:44:40] Caller 24:  
 Yes, yes.
 
 [02:44:41] Art Bell:  
-Because why? You
+Because why? You-
 
 [02:44:42] Ross Mitchell:  
-Western Rockies call toll-free 1-800-618-8255.
+West of the Rockies, call toll-free 1-800-618-8255.
 
 [02:44:48] Art Bell:  
 Interesting. Wildcard line, you're on the air. Hello.
@@ -2694,7 +2703,7 @@ Yeah, but
 It does to some people seem like our president wants war to the degree that he is looking for any sort of pretext to begin it.
 
 [02:46:27] Caller 25:  
-Yeah, that's right. They have a lot of people been monitoring that that area because something crashed in that general vicinity a while back.
+Yeah, that's right. They have a lot of people who have been monitoring that area because something crashed in that general vicinity a while back.
 
 [02:46:33] Art Bell:  
 How sure of this are you?
