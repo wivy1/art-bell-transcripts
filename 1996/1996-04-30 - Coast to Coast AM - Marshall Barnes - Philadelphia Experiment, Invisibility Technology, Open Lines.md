@@ -1375,10 +1375,10 @@ I'm not. Look, I'm not necessarily. Thank you, sir. I'm not necessarily doubting
 Oh, hi, Art. Don't have too much time, I guess, but this is Ed in Sunland, California.
 
 [01:39:51] Art Bell:  
-Hi,
+Hi, Ed.
 
 [01:39:52] Caller 17 (Ed):  
-Ed. Yeah, I was very interested in the Philadelphia experiment, and I didn't hear all of it, but you mentioned something about Tesla giving a warning about.
+Yeah, I was very interested in the Philadelphia Experiment, and I didn't hear all of it, but you mentioned something about Tesla giving a warning about.
 
 [01:40:02] Art Bell:  
 Well, the story goes, the one Al Bielek tells and others, that Tesla participated in the early stages of the Philadelphia experiment, and then at some point he began to realize the biological hazards to the people involved and began to warn them, "No, don't do it."
@@ -1390,10 +1390,10 @@ By the way, how could we contact Marshall Barnes? His name?
 Well, he didn't. I didn't ask. I should have asked.
 
 [01:40:28] Caller 17 (Ed):  
-Well, I suppose we could contact you, and then it would get to him. That's
+Well, I suppose we could contact you, and then it would get to him.
 
 [01:40:32] Art Bell:  
-True. Yes.
+That's true. Yes.
 
 [01:40:32] Caller 17 (Ed):  
 Yeah, and one thing that has nothing to do with the topic of the Philadelphia Experiment, but you were mentioning about the goat sucker. Yes. Yeah, a while back I this is thirty years ago, so I read a book something called the Mothmen.
