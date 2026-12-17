@@ -273,16 +273,16 @@ Absolutely. I live out in San Francisco. You can't miss it.
 Yeah. Okay. Great. Well, all right. First of all, did NBC get it all right, or did they get any of it wrong?
 
 [00:47:47] Patrick Combs:  
-NBC got it all right. I think they did a really fantastic job with the story. They they have a limited amount of time, so they can really hardly tell you the truth in this unbelievable odyssey that's happened. And the thing that's really visibly absent from their story is the fact that that I have a legal claim to that money three different ways. I mean, I heard you saying in the introduction, you're not sure that that they that they have a claim back to the money, despite the fact that they want
+NBC got it all right. I think they did a really fantastic job with the story. They they have a limited amount of time, so they can really hardly tell you the truth in this unbelievable odyssey that's happened. And the thing that's really visibly absent from their story is the fact that that I have a legal claim to that money three different ways. I mean, I heard you saying in the introduction, you're not sure that that they that they have a claim back to the money, despite the fact that they want it.
 
 [00:48:16] Art Bell:  
-It. Yeah, I'm really not legally. You know, I'm not an attorney, and and
+Yeah, I'm really not. Legally, you know, I'm not an attorney, and and
 
 [00:48:19] Patrick Combs:  
-I'm not either. But but let me tell you what I you know they did. I I got a cashier's check when when they insisted that it had legally become mine. A teller did, you know, but it was you know they said by law the check can no longer come back because it's been your in your account so long. Huh. So I got a cashier's check. Well, then I began to wonder, you know, maybe the teller didn't know the law. So I I ended up in a law library reading law books for the first time on bank checks. And I was reading the definitive law book, and it was in there that I learned I have a legal right to the money three different ways. And you
+I'm not either. But but let me tell you what I you know they did. I I got a cashier's check when when they insisted that it had legally become mine. A teller did, you know, but it was you know they said by law the check can no longer come back because it's been your in your account so long. Huh. So I got a cashier's check. Well, then I began to wonder, you know, maybe the teller didn't know the law. So I I ended up in a law library reading law books for the first time on bank checks. And I was reading the definitive law book, and it was in there that I learned I have a legal right to the money three different ways.
 
 [00:48:54] Art Bell:  
-Going to get a lawyer?
+Are you going to get a lawyer?
 
 [00:48:56] Patrick Combs:  
 No, I'm not. I don't have a plan for getting a lawyer right now.
