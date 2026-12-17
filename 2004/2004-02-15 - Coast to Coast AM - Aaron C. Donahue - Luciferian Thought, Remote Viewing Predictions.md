@@ -662,7 +662,7 @@ Do you know you actually sound somewhat like him? Your speech pattern is very re
 Yes, he is. And he's like I say, one of the greatest. I feel he is the greatest remote viewing instructor living today. This man knows more about remote viewing than anybody. Period.
 
 [00:49:56] Art Bell:  
-He actually really had. What he said about you is, you're going to have a good show. He's going to be good. So he's. I don't know. He's still got some. I guess he's got some warm feelings somewhere for you.
+He actually really had, but what he said about you is, you're going to have a good show. He's going to be good. So he's. I don't know. He's still got some. I guess he's got some warm feelings somewhere for you.
 
 [00:50:09] Aaron C. Donahue:  
 He's a great fellow. I don't have anything against Ed Dames. There are many rumors out there, and they're derived from this sort of dichotomous thing between Christianity and the Luciferian.
@@ -1270,7 +1270,7 @@ Subscribe to After Dark. Call toll free 1-888-727-5505.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:12] Art Bell:  
-You know, I wonder how many of you can feel it, whether you agree or disagree. I know many of you disagree with Aaron Donahue with regard to what he said about the Earth, its capacity, where we're going, and the possibility-a sort of a nervous little tic at the back of your mind, telling you that something is profoundly wrong. How many of you can feel that? It's always conceivable that there could be yet even a small portion of the audience that we've not yet managed to offend. So, let's go after them. With regard to the new world order and a one-world government, and all the conspiracies and all the rest that goes along with that, Aaron, you say you welcome it. You enthusiastically welcome it. I think.
+You know, I wonder how many of you can feel it, whether you agree or disagree, and I know many of you disagree with Aaron Donahue with regard to what he said about the Earth, its capacity, where we're going, and the possibility-a sort of a nervous little tic at the back of your mind, telling you that something is profoundly wrong. How many of you can feel that? It's always conceivable that there could be yet even a small portion of the audience that we've not yet managed to offend. So, let's go after them. With regard to the new world order and a one-world government, and all the conspiracies and all the rest that goes along with that, Aaron, you say you welcome it. You enthusiastically welcome it. I think.
 
 [01:51:17] Aaron C. Donahue:  
 Yes.
@@ -1483,7 +1483,7 @@ Okay.
 Well,
 
 [02:08:31] Art Bell:  
-It'll be interesting. Maybe, maybe not. Interesting, it will be. You can bet on that. All right, stay right there. Oh boy. Coming up, that's what we're going to do. We're going to open the phone lines. My guest is Aaron Donahue, and isn't he odd? Indeed. I mean, so much of it is well, maybe almost blasphemous, right, from your point of view. But then, on the other hand, there's these moments of lucid intellectual concern.
+It'll be interesting. Maybe, maybe not. Interesting, it will be. You can bet on that. All right, stay right there. Oh boy. Coming up, that's what we're going to do. We're going to open the phone lines. My guest is Aaron Donahue, and isn't he odd? Indeed. I mean, so much of it is well, maybe almost blasphemous, right, from your point of view. But then, on the other hand, there's these, these moments of lucid intellectual concern.
 
 [02:09:24] Ross Mitchell:  
 Do
@@ -1495,7 +1495,7 @@ Advertisers still?
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:05] Art Bell:  
-You could be listening to the theme song of the new world order and the one world government. If you ever stopped and really listened to the words. It could be their theme. I want to remind everybody: the very core of this program is bring information to the fore that you don't hear elsewhere for your consideration, rejection, amusement, whatever it may be. The very reason for the existence of a program of this sort is to air material that you just won't hear anywhere else, and that's certainly Aaron Donahue. Aaron, welcome back.
+You could be listening to the theme song of the new world order and the one world government. If you ever stopped and really listened to the words. It could be their theme. I want to remind everybody: the very core of this program is to bring information to the fore that you don't hear elsewhere for your consideration, rejection, amusement, whatever it may be. The very reason for the existence of a program of this sort is to air material that you just won't hear anywhere else, and that's certainly Aaron Donahue. Aaron, welcome back.
 
 [02:11:54] Aaron C. Donahue:  
 Thank you.
@@ -1585,7 +1585,7 @@ They're necessary, especially the camps.
 Especially the camps.
 
 [02:14:55] Aaron C. Donahue:  
-Yes, in fact, the vast majority people are going to resist at first.
+Yes, in fact, the vast majority of people are going to resist at first.
 
 [02:14:59] Art Bell:  
 Yes,
@@ -1726,7 +1726,7 @@ Well, we don't die if the earth dies, okay? But there is not reincarnation. This
 So it is a collective.
 
 [02:21:08] Aaron C. Donahue:  
-Yes, it's an information system. It's another way that the universe and all other universes gather and store information. We have galaxies long burned out; they're gone, but the information will be there forever. Information never goes away, and this is another example of it. But if you become a ghost, your your past life, you don't have a future. You don't have lips to talk, and I have to laugh at these people claim they can talk to the dead. That's a load. That is simply not true. You don't talk to the dead. You're you're talking to a VCR machine of a of a recorded past life, and it's not alive.
+Yes, it's an information system. It's another way that the universe and all other universes gather and store information. We have galaxies long burned out; they're gone, but the information will be there forever. Information never goes away, and this is another example of it. But if you become a ghost, your your past life, you don't have a future. You don't have lips to talk, and I have to laugh at these people who claim they can talk to the dead. That's a load. That is simply not true. You don't talk to the dead. You're you're talking to a VCR machine of a of a recorded past life, and it's not alive.
 
 [02:21:45] Art Bell:  
 Yeah, it could be.
@@ -1885,7 +1885,7 @@ Which I have no idea what the name of it is, but I listen to you on my computer,
 All right.
 
 [02:28:09] Caller 16 (Zoe):  
-And I really do believe a lot of what Aaron has to say. I used to be a Christian, and in the Bible it mentions a lot of things that Aaron had mentioned about being marked and things like that.
+And I really do believe a lot of what Aaron has to say. I used to be a Christian, and in the Bible it mentions a lot of the things that Aaron had mentioned about being marked and things like that.
 
 [02:28:27] Art Bell:  
 All of this really is true. I mean, it tracks in an eerie kind of way, and if you swapped a few words, you could be a preacher.
