@@ -2033,10 +2033,10 @@ Yes.
 Is this the Art Bell program?
 
 [02:15:03] Art Bell:  
-That it is. Okay,
+That it is.
 
 [02:15:04] Caller 18:  
-Am I? I'm not on the air.
+Okay. Am I? I'm not on the air.
 
 [02:15:06] Art Bell:  
 Do the wild thing at 775-727-1295.
