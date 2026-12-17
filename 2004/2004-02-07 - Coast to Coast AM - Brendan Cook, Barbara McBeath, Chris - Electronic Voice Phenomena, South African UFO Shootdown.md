@@ -548,7 +548,7 @@ Yeah, we're still definitely like family.
 Well, okay. Were you two the founding members? Or
 
 [00:32:51] Barbara McBeath:  
-No, no. There was the four of four members at the beginning when we met, we just clicked, and then about a year and a half later, we met Barry, and he was always interested in it, and we were very compatible with him. And
+No, no. There was the four members at the beginning when we met, we just clicked, and then about a year and a half later, we met Barry, and he was always interested in it, and we were very compatible with him. And
 
 [00:33:15] Art Bell:  
 Okay, are others always trying to join your group now?
@@ -751,11 +751,11 @@ We were in a northern Utah cemetery, and the we believe that this voice might be
 [00:45:35] Art Bell:  
 Here we go.
 
-[00:45:35] EVP Recording:  
-Get it? Okay,
+[00:45:35] Brendan Cook (recording):  
+Get it?
 
 [00:45:56] Art Bell:  
-That sounds like a young female voice to me.
+Okay, that sounds like a young female voice to me.
 
 [00:45:59] Barbara McBeath:  
 Yes.
@@ -823,7 +823,7 @@ And after this, it sounds like almost a younger voice saying, "It's Daddy's car.
 [00:50:24] Art Bell:  
 Oh. All right, here we go.
 
-[00:50:26] EVP Recording:  
+[00:50:26] Jenny (recording):  
 No one told me we came here. There's trucks parked up there. He just had his car on the whole time.
 
 [00:50:47] Art Bell:  
@@ -847,7 +847,7 @@ If it is his child, he would obviously the child would be staying there because 
 [00:51:41] Art Bell:  
 Yeah, well, it's a good point. Listen one more time.
 
-[00:51:44] EVP Recording:  
+[00:51:44] Jenny (recording):  
 One time I truck parked up there, and he just had his car on the whole time.
 
 [00:51:58] Art Bell:  
@@ -892,8 +892,11 @@ All right. Well, while we were in a cemetery, Barbara was talking to the rest of
 [00:55:49] Art Bell:  
 They followed. They followed you. All right, here we go.
 
+[00:55:53] Barbara McBeath (recording):  
+And I walked in the kitchen. I said, "Is there something that we can do to help you?"
+
 [00:55:53] EVP Recording:  
-And I walked in the kitchen. I said, "Is there something that we can do to help you?" They followed you. They followed you.
+They followed you. They followed you.
 
 [00:56:07] Art Bell:  
 Okay. See, that would way creep me out. They followed you. That was an unmistakable voice, and it very clearly said they followed you.
@@ -934,11 +937,14 @@ Yes.
 [00:56:55] Art Bell:  
 Here it is again.
 
+[00:56:56] Barbara McBeath (recording):  
+And I walked in the kitchen. I said, "Is there something that we can do to help you?"
+
 [00:56:56] EVP Recording:  
-And I walk in the kitchen. I said, "Is there something that we can do to help you?"
+He followed you. He followed you. He followed you.
 
 [00:57:10] Art Bell:  
-He followed you. He followed you. He followed you. I followed you. Were there repercussions following that admission?
+I followed you. Were there repercussions following that admission?
 
 [00:57:18] Barbara McBeath:  
 No, not really. I don't take them as repercussions on events that we experienced. My husband does, but
@@ -997,13 +1003,13 @@ Do you know what? We have no idea what it says. And here's another one. If anyon
 [00:59:54] Art Bell:  
 Okay, here we go.
 
-[00:59:55] EVP Recording:  
-Here comes going.
+[00:59:55] Jenny (recording):  
+Here comes somebody else.
 
 [01:00:17] Art Bell:  
 That's going to be very very hard for somebody. But perhaps some sort of Indian language.
 
-[01:00:25] EVP Recording:  
+[01:00:25] Jenny (recording):  
 Well, here comes somebody else.
 
 [01:00:27] Art Bell:  
@@ -1043,7 +1049,7 @@ All right. Well, then people should know it's not just y'all. This is going on a
 Subscribe to the After Dark Newsletter and reserve your free CD of Art Bell and the late Father Malachi Martin. 888-727-5505. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:04:17] Art Bell:  
-Brendan Cook and Barbara McBeath, the GIS, the Ghost Investigators Society, are here. They do recordings from the other side, mostly graveyards, prisons, that sort of thing. By their choice, that's where they go, and they definitely get them. We've had a couple of Indian voices, and I can't make heads or tails of it. But maybe one of you out there will. In the meantime, we're about to get into some voices that you will be able to understand. Voices not from this side. I think it's very important that all of you know. Over the years, we have encouraged the audience to do this themselves, to take tape recorders or then later some sort of digital recording device into cemeteries, into different areas where you think there might be a presence, and try it yourself. And I've got to tell you, personal, honest observation here, that I don't know. You know, there's millions of you out there, right? So a portion of one percent is going to do it. You know, they're going to try it themselves. And I'm telling you, I have had over the years hundreds and hundreds of emails from people who have tried it and it worked. They got EVPs and scared the hell out of themselves. And I'm sure that you two get emails just like that, don't you?
+Brendan Cook and Barbara McBeath, the GIS, the Ghost Investigators Society, are here. They do recordings from the other side, mostly graveyards, prisons, that sort of thing. By their choice, that's where they go, and they definitely get them. We've had a couple of Indian voices, and I can't make heads or tails of it. But maybe one of you out there will. In the meantime, we're about to get into some voices that you will be able to understand. Voices not from this side. I think it's very important that all of you know. Over the years, we have encouraged the audience to do this themselves, to take tape recorders or then later some sort of digital recording device into cemeteries, into different areas where you think there might be a presence, and try it yourself. And I've got to tell you, personal, honest observation here, that I don't know. You know, there's millions of you out there, right? So a portion of 1% is going to do it. You know, they're going to try it themselves. And I'm telling you, I have had over the years hundreds and hundreds of emails from people who have tried it and it worked. They got EVPs and scared the hell out of themselves. And I'm sure that you two get emails just like that, don't you?
 
 [01:05:50] Brendan Cook:  
 Oh, of course, yes. In fact, the last voice we're going to play on your show tonight is a voice that was sent in from a lady who had started doing this, trying to prove us wrong.
@@ -1181,7 +1187,7 @@ But other than that, I mean, we don't slow them down. We don't do anything like 
 One more time.
 
 [01:10:30] Barbara McBeath (recording):  
-I might want to put up on the stairs.
+I might want to put it up on the stairs.
 
 [01:10:30] EVP Recording:  
 Oh well.
@@ -1216,7 +1222,7 @@ Lori pet the echoplasm. All right. Let's see if we hear that.
 [01:12:27] Brendan Cook (recording):  
 That was weird.
 
-[01:12:27] EVP Recording:  
+[01:12:27] Unknown Speaker 1 (recording):  
 Yeah.
 
 [01:12:27] Brendan Cook (recording):  
@@ -1252,13 +1258,13 @@ How interesting! One more time with feeling.
 [01:13:25] Brendan Cook (recording):  
 That was weird.
 
-[01:13:25] EVP Recording:  
+[01:13:25] Unknown Speaker 1 (recording):  
 Yeah.
 
 [01:13:25] Brendan Cook (recording):  
 That would have just gone out suddenly. You didn't touch it, right?
 
-[01:13:25] EVP Recording:  
+[01:13:25] Unknown Speaker 1 (recording):  
 Uh huh.
 
 [01:13:25] Brendan Cook (recording):  
@@ -1424,10 +1430,10 @@ Oh yes.
 In fact, how much of that is there? Bad language.
 
 [01:23:14] Brendan Cook:  
-You know, I'm actually surprised that we haven't received more than we have. I wouldn't say it's more than ten percent.
+You know, I'm actually surprised that we haven't received more than we have. I wouldn't say it's more than 10%.
 
 [01:23:24] Art Bell:  
-Ten percent, bad language.
+10%, bad language.
 
 [01:23:26] Barbara McBeath:  
 I don't even think it's that much.
@@ -1490,7 +1496,7 @@ And I went in there, and as after she says this, as I'm walking away into that r
 All right, here we go.
 
 [01:29:28] Barbara McBeath (recording):  
-Go in that room and see what kind of lead we pick up in that office that we use in the hall.
+Go in that room and see what kind of reading you pick up in that office at the end of the hall.
 
 [01:29:38] Art Bell:  
 In a sort of a in-between land, when we're ghosts, and not necessarily a pleasant reward, it is. Then to hear children there is just doesn't seem right. And
@@ -1508,7 +1514,7 @@ And we never allow children to be at an investigation with us.
 Well, I can fully understand that. One more time.
 
 [01:30:09] Barbara McBeath (recording):  
-Go in that room and see what kind of lead we pick up in that office that's in the hall.
+Go in that room and see what kind of reading you pick up in that office that's in the hall.
 
 [01:30:09] EVP Recording:  
 Hey, buddy.
@@ -1579,7 +1585,7 @@ This one, Brendan was down in the basement at the far end of the of a mausoleum,
 [01:33:36] Art Bell:  
 All right, let's take a listen.
 
-[01:33:38] EVP Recording:  
+[01:33:38] Brendan Cook (recording):  
 Roger, Roger.
 
 [01:34:01] Art Bell:  
@@ -1600,7 +1606,7 @@ And you can hear that in a lot of the voices we present on the website and on yo
 [01:34:53] Art Bell:  
 Interesting analogy. It really is. Okay, I'm going to listen to this one more time because I really couldn't make out. I need help. Let's try it again.
 
-[01:35:14] EVP Recording:  
+[01:35:14] Brendan Cook (recording):  
 Roger.
 
 [01:35:23] Art Bell:  
@@ -1612,7 +1618,7 @@ She's pausing between each word.
 [01:35:33] Art Bell:  
 Yeah, the help part at the very end. I all of a sudden I could start hearing that. Isn't that interesting? One last time, listen to the help at the end.
 
-[01:35:44] EVP Recording:  
+[01:35:44] Brendan Cook (recording):  
 Roger.
 
 [01:35:48] Art Bell:  
@@ -1739,7 +1745,7 @@ There's obviously laws still to learn about that we have no concept of.
 What percentage of the EVPs do one of you go? Oh my God, did you hear that? Or something like that, where you actually did hear a portion of it.
 
 [01:43:58] Brendan Cook:  
-It's very very rare. I would. There's been the occasions, but maybe one or two percent would be it.
+It's very very rare. I would. There's been the occasions, but maybe 1 or 2% would be it.
 
 [01:44:06] Art Bell:  
 Is it as rare as seeing a spirit? Yes. Yes. Fascinating. All right. Well. All right. Hold it right there. We're at the top of the hour. From the high desert in the middle of the night, the Ghost Investigating Society, GIS, is right here.
@@ -1813,13 +1819,13 @@ I want it.
 [01:50:53] Art Bell:  
 Oh, I want it. Okay, let's listen.
 
-[01:50:54] EVP Recording:  
-Yeah, I like that
+[01:50:54] Barbara McBeath (recording):  
+Yeah, I like that flashlight.
 
 [01:51:06] Art Bell:  
 God! I don't know why I'm laughing. All right, now to me, as I listen to that, the I want it at the end is very clear. I'm not sure about right on, but maybe. But the rest of it is very clear to me. One more time.
 
-[01:51:33] EVP Recording:  
+[01:51:33] Barbara McBeath (recording):  
 Yeah, I like that flashlight.
 
 [01:51:51] Art Bell:  
@@ -1843,8 +1849,11 @@ All right. Well, once again, this was recorded in the mausoleum, and you're goin
 [01:53:13] Art Bell:  
 A man's voice. All right.
 
+[01:53:20] Jenny (recording):  
+What was that? What was that? Sounds like a kid.
+
 [01:53:20] EVP Recording:  
-What was that? What was that? Sounds like a kid. Very painful. Very painful. Very painful.
+Very painful. Very painful. Very painful.
 
 [01:53:35] Art Bell:  
 That sounds like a woman's voice to me.
@@ -1855,8 +1864,11 @@ Really?
 [01:53:38] Art Bell:  
 Yes. Yeah, it does sound like very painful. I get that, but it sounds like a woman's voice. Here you go.
 
+[01:53:46] Jenny (recording):  
+What was that? What was that? Sounds like a kid.
+
 [01:53:46] EVP Recording:  
-What was that? What was that? Sounds like a kid. Very painful. Very painful.
+Very painful. Very painful.
 
 [01:54:00] Art Bell:  
 Doesn't that sound feminine? I don't know. It sounds feminine to me. Very painful. No question about it.
@@ -1921,11 +1933,20 @@ But when I played it for everybody else, they all heard the same thing, and it w
 [01:58:09] Art Bell:  
 Well, let's see how strong the power of your suggestion is. Colton, get back here is what you're listening for.
 
+[01:58:25] Unknown Speaker 2 (recording):  
+Can you come out and talk to us, please?
+
 [01:58:25] EVP Recording:  
-Come on, Colton, please. Colton.
+Colton.
 
 [01:58:27] Art Bell:  
-Yeah. In my mind, no question about it. Perhaps I was suitably introduced to what I was about to hear, but it sounds like exactly like Colton. Get back here! Come out and talk to us, please. All right, sure. I'll go along with that. Colton, get back here. So, did that? I mean, Colton is not exactly a common name.
+Yeah. In my mind, no question about it. Perhaps I was suitably introduced to what I was about to hear, but it sounds like exactly like Colton. Get back here!
+
+[01:58:45] Unknown Speaker 2 (recording):  
+Come out and talk to us, please.
+
+[01:59:03] Art Bell:  
+All right, sure. I'll go along with that. Colton, get back here. So, did that? I mean, Colton is not exactly a common name.
 
 [01:59:10] Barbara McBeath:  
 No, it isn't.
@@ -1975,8 +1996,11 @@ Huh. And this man, he was incarcerated in this prison for, I believe it was a ye
 [02:01:58] Art Bell:  
 Well, let's let everybody make their own judgments. Here you go.
 
+[02:02:01] Barbara McBeath (recording):  
+I mean, every time he'd go to a different location, he was known by a different name at this prison from other prisons that he was at, and every prison he was incarcerated in, he escaped from.
+
 [02:02:01] EVP Recording:  
-I mean, every time he'd go to a different location, he was known by a different name at this prison from other prisons that he was at, and every prison he was incarcerated in, he escaped
+Oh, yes.
 
 [02:02:24] Art Bell:  
 Now that sounds like a voice from that prison, clearly saying, "Oh yes," as though he recognized exactly what you had just said. I mean, it was just a yes. That seems like a direct response, absolute direct response to what you said, doesn't it?
@@ -1987,8 +2011,8 @@ Yes.
 [02:02:42] Art Bell:  
 Oh yes. You might say. Here we go.
 
-[02:02:47] EVP Recording:  
-I mean, every time he goes to a different location, he is known by a different name at this prison from other prisons that he was at, and every time he was being consolated
+[02:02:47] Barbara McBeath (recording):  
+I mean, every time he goes to a different location, he is known by a different name at this prison from other prisons that he was at, and every prison he was incarcerated in, he escaped from.
 
 [02:03:15] Art Bell:  
 Yeah, you know, it would imply, of course, that the prisoners remain in the area that had imprisoned them in life, and they remain there.
@@ -2128,7 +2152,7 @@ That had worked there, and she says he probably did what they deserved. He proba
 [02:13:26] Art Bell:  
 Oh, here we go.
 
-[02:13:28] EVP Recording:  
+[02:13:28] Jenny (recording):  
 He probably did what they deserved, I gave what they deserved.
 
 [02:13:47] Art Bell:  
@@ -2149,7 +2173,7 @@ And I think especially in the solitary confinement area, in the maximum security
 [02:14:08] Art Bell:  
 Ah, once again.
 
-[02:14:10] EVP Recording:  
+[02:14:10] Jenny (recording):  
 He probably did what they deserved. I gave what they deserved.
 
 [02:14:29] Art Bell:  
@@ -2180,7 +2204,13 @@ And she recorded this voice in a cemetery, and you're going to hear the voice co
 Haha. Okay. Here we go.
 
 [02:15:20] EVP Recording:  
-Thomas. But I did hear you. Thomas.
+Thomas.
+
+[02:15:20] Edie Dopple (recording):  
+But I did hear you.
+
+[02:15:20] EVP Recording:  
+Thomas.
 
 [02:15:30] Art Bell:  
 Thomas. Thomas. I mean, quite clearly, Thomas. Okay, that's about as much of one night of this as I can handle anyway. It just it puts you in a mood. I'll tell you what, it really does. First time caller line. You're on the air with the GIS. Hi there.
@@ -2249,7 +2279,7 @@ Oh, now that's a good guess. We'll have to find out what his son's name is.
 Yeah, or whoever son was that lived there before, whoever little ghost boy is.
 
 [02:18:03] Art Bell:  
-Yeah, that's another good question. How often do you all do research when you get a name or something, or a place or something where you can go to living witnesses and say, " Hey, does this have meaning from somebody who was here or whatever?"
+Yeah, that's another good question. How often do you all do research when you get a name or something, or a place or something where you can go to living witnesses and say, "Hey, does this have meaning from somebody who was here or whatever?"
 
 [02:18:16] Brendan Cook:  
 Oh, any time that we can do that, we do we do. The house itself that that was a it's a brand new home. He built the home there. There was no home ever standing there before. But Evans, that's we'll have to ask him if that's his son's name.
@@ -2456,7 +2486,7 @@ Well, wouldn't that be a something that would tend to pollute any possible EVP y
 Yes. Because a lot of the time you could get a skipping signal, just little pieces of conversation or a talk show breaking in.
 
 [02:26:49] Art Bell:  
-Yeah, I mean, absolutely, that would be the kind of pollution you'd avoid at ten thousand percent. And I know that's what you all do is avoid that.
+Yeah, I mean, absolutely, that would be the kind of pollution you'd avoid at 10,000%. And I know that's what you all do is avoid that.
 
 [02:26:55] Brendan Cook:  
 Yeah, and what he's referring to is when EVP research and some people still do this, when it first started, there was a theory that you needed some sort of white noise in the background to help ghosts produce noise.
@@ -2465,10 +2495,10 @@ Yeah, and what he's referring to is when EVP research and some people still do t
 Yes.
 
 [02:27:11] Brendan Cook:  
-That since they didn't have their own vocal cords, they had to use some ambient noise and produce a sound and
+That since they didn't have their own vocal cords, they had to use some ambient noise and produce a sound.
 
 [02:27:17] Art Bell:  
-Sort of modulate it. Yeah.
+And sort of modulate it. Yeah.
 
 [02:27:18] Brendan Cook:  
 Exactly. And so, I think that's what he's referring to.
