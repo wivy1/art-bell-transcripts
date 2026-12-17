@@ -24,7 +24,7 @@ And here in the desert, as I've been telling you, well, I don't know, over the l
 The U.S. military, going to love this. Is funding development of a weapon that delivers a bout of excruciating pain from up to two kilometers away. Now you see, they're going to use this. Oh, for example, when there's a riot or something, it's meant to leave the victim unharmed. But pain researchers are angry as hell because it was their work at you know coming up with something that would control pain that has instead been used to develop a weapon, and they fear the technology will be used for torture. Let's see. "I am deeply concerned about the ethical aspects of this research," said Andrew Rice, a consultant in pain medicine at Chelsea and Westminster Hospital in London, in the UK. " Even if the use of temporary severe pain can be justified as a restraining measure, which I do believe it can, the long-term physical and psychological effects are unknown." So, what it boils down to is, these men have done research on a way to treat people in terrible, uncontrollable pain. They've come up with something or another that will treat this pain. It's a wonderful thing, but like most things that have, you know, one really good side, I'm sure somebody in the military said, " Whoa, ho, pain, huh? Look at that! Now we know what causes absolutely uncontrollable pain, and we can project it like a ray gun." So, of course, the military got immediately interested. They, what do they do? The military breaks things, kills people, and now inflicts pain. So, they took the idea. And but you see, the other argument to be made for this is it's better to you know make somebody feel a lot of pain than to have to put a slug through their forehead. So, there's two ways of thinking about this. These non-lethal methods of controlling crowds and people are much better than lethal ones. But still, in all, if you were the researcher doing the thing on the pain and they turned it into that, you might be pretty ticked off, as I am this morning for a few reasons that you're about to find out. We'll be right back.
 
 [00:23:13] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
 Myths and conspiracy theories-that's what we're about to get into-and heavily at that. Stay right there. Tell you what, let's start out easily in the myth and conspiracy side of things, shall we? This would be an easy one, really. You know, for a lot of years now, I've listened to people talk about the fact that we never went to the moon. A lot of people think we never went to the moon, right? They have prevailed upon us for a very long time. Wayne Green was one of those people, and there were many others, people who just thought we never went to the moon. Man never did it. Well, a European spacecraft now orbiting the moon could turn out to be a kind of a time machine, in a way, as it photographs old landing sites of Soviet robotic probes and, of course, areas where American Apollo crews sat down and even explored. New imagery of old Apollo touchdown spots from the European Space Agency's SMART-1 probe might just put to rest conspiratorial thoughts that the U.S. astronauts didn't go the distance and scuff up the lunar landscape. They're going to prove it. They're going to take pictures of it. Fringe theorists have said that images of the waving flag. Oh, you remember that one, right? On a moon with no atmosphere and other oddities, show that NASA never really went to the moon at all. No serious scientist or spaceflight historian doubts the success of the Apollo program, but we are observing some of the landing sites for calibration and ground truth purposes. That's what he said. What does that mean? Let's think about that statement. We're observing some of the landing sites for calibration. That I get calibration. In other words, geographically where these spots are and ground truth purposes. That was the chief scientist of the ESA science Program ground truth purposes. That means to perhaps reveal to those who have been chattering in our ear with these conspiracy theories all these years that they're whack, and we really did land on the moon. I certainly think we landed on the moon.
@@ -100,7 +100,7 @@ Okay.
 All right. Do that, and that'll help me remember. All right, coming up in a moment. You'll just stay right where you are. It's going to get pretty rough around here. Ben Chertoff is coming up. He's the top dog in this category for a magazine that I've always enjoyed, Popular Mechanics. And we're going to talk about 9/11 from a scientific perspective. We'll be right back.
 
 [00:44:59] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:40] Art Bell:  
 Oh baby, here they come. Darren in Lansing, Michigan writes, "Hey Art, you're really brilliant to insult your listeners, aren't you? Keep calling those of us names who believe September 11th was a U.S. government operation. Insulting your listeners is a sure way to keep folks tuning in." Oh, nonsense, Darren! That's nothing but a few out there with IQs approaching that of a, I don't know, an eggplant or something. And if they're gone, it won't be a substantive part of the audience at all. We'll be right back. All right, here we go. As research editor for Popular Mechanics, Benjamin Chertoff is responsible for upholding journalistic standards for the magazine, as well as ensuring all the stories in Popular Mechanics are reported completely and accurately. He is the senior reporter for the magazine's special March feature, "9/11: Debunking the Myths," managing a team of dogged and intrepid professional researchers and reporters. Before he joined Popular Mechanics in the summer of 2004, Ben worked as a freelance reporter and researcher for a number of large circulation magazines and publications, most notably, rather, Men's Journal, where he specialized in verifying and bolstering reportage from the early days of the Iraq War. In addition to his reporting, Ben has written extensively about health and science news, as well as general interest features and profiles. And where I feel we should begin is with this article. And so, what I'm going to do, Ben, is I'm going to read it, and then on the air, and then let you respond to it before we even get started. All right?
@@ -285,7 +285,7 @@ So hogwash. No, no, no missile under there. No pod with high explosives, or I do
 Exactly, exactly. And we also talked to experts at Boeing and at. We talked to a bunch of military and aviation experts about the possibility of even putting a pod on an airplane.
 
 [01:03:03] Art Bell:  
-Yes,
+Yes.
 
 [01:03:03] Ben Chertoff:  
 Right there, and the consensus was: Why would you want to do that? And B, it would be a real pain to do that, and you'd have to re-engineer the plane. I mean, I think one of our experts had said, you know, it's not just like you know throwing a suitcase in the trunk. You have to; these planes are very light. They're very highly engineered, and to hang something heavy off the bottom of the plane would take an enormous amount of restructuring of the actual wing.
@@ -312,7 +312,7 @@ Exactly.
 If such an order really went out. All right, hold it right there, Ben. We'll be right back. It's bottom of the hour. Ben Chertoff is my guest, and we're discussing 9/11. Ben is from Popular Mechanics. They would be the people who would know how to look into this. So if you want to ignore this evidence, you do so at your own peril. We'll discuss each and every one of these sixteen, probably more, before the night is done. Keep your dial right there.
 
 [01:07:00] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:42] Art Bell:  
 Tonight. Ben Chertoff is here from Popular Mechanics, and he's talking about the science of the collapse of the buildings in New York and the Pentagon as well, and a whole lot of other things that are involved in the I don't know the crazy claims out there. We'll get back to them one by one in a moment. You know, a lot of these are technical claims made, and we're going to deal with those. But you know, to me, it's embarrassing that the second biggest claim would be no stand down order that our military had been virtually told to keep all the planes on the ground and not challenge people who are about to blow up our buildings. But nevertheless, there it is: no stand down order. Deal with that one, Ben.
@@ -369,7 +369,7 @@ Okay.
 And there were. I mean, think about when you think about it in the pre-September 11th mindset. Why would you have more on alert?
 
 [01:14:01] Art Bell:  
-No,
+No.
 
 [01:14:01] Ben Chertoff:  
 I mean, there's what they would do is oftentimes during the Cold War intercept Soviet bombers. Those were from bases mostly up in Canada, but there was no need to have more, or there was no perceived need to have more than 14.
@@ -522,7 +522,7 @@ Great.
 Good. All right. Hold it right there. From the high desert, my guest is Ben Chertoff from Popular Mechanics magazine. They would indeed be the right people to go to the engineers, the stress guys, the people who construct buildings, scientists who can look at the evidence, video people and picture people who can see if that pod really was there. And when we come back, one of the central parts of what the conspiracy people are saying is that that steel just could not have melted. It simply could not have melted, and it should have been standing after that jet fuel burned. When we come back.
 
 [01:27:43] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:58] Art Bell:  
 It is. You know what I really should have done is done tonight, just purely with Ben, and then tomorrow night taking calls for Ben because it's going to be that big. I know that we're never going to have time to get everything and get calls too, but we're going to try. So stay put. Some of the conspiracy loonies really ought to have to read this the way they demand that we read their and watch their DVDs and so forth. Popular Mechanics. My guest is Ben Chertoff. Ben, we're going to have to hurry through some of this. We need a lot more hours, and even if I had them, we still wouldn't be even. Believe me, with the number of hours devoted to the other side on Coast. Nevertheless, let's hit some high points. Jet fuel not hot enough to melt steel. They make lots of noise about that one.
@@ -531,7 +531,7 @@ It is. You know what I really should have done is done tonight, just purely with
 Yeah, that's the big one. That's everywhere, and that was on that full-page ad that we saw that really set this whole thing in motion. Well, it turns out that that's true. Jet fuel doesn't necessarily burn hot enough to melt steel, but the point is, steel doesn't need to melt to have a collapse like we saw on September 11th.
 
 [01:30:18] Art Bell:  
-Oh,
+Oh.
 
 [01:30:19] Ben Chertoff:  
 Yeah, and as you actually get into the engineering of steel, you learn that it's a very interesting building material. We talked to numerous firefighters and engineers on this. One who is a deputy chief of the New York City Fire Department, and he mentioned to us he actually wrote the book " Collapse of Burning Buildings."
@@ -780,7 +780,7 @@ Yeah,
 Hold tight. We're at the bottom of the hour.
 
 [01:50:34] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:51:16] Art Bell:  
 Indeed, so my guest is Ben Chertoff. He's here explaining 9/11 from the point of view of a Popular Mechanics investigative article, a very serious one, who went scientists and stress engineers and those kinds of people about the claims made by conspiracy theorists about what brought down those buildings. Once again, Ben Chertoff from Popular Mechanics. Ben, the obvious thing to do would be to go to the Lieutenant Colonel and ask him if he shot down the plane, right?
@@ -789,7 +789,7 @@ Indeed, so my guest is Ben Chertoff. He's here explaining 9/11 from the point of
 Exactly.
 
 [01:52:02] Art Bell:  
-Well,
+Well -
 
 [01:52:03] Ben Chertoff:  
 So that's what we did, and the answer was absolutely not. Nobody from the 119th got anywhere near Flight 93. What happened was he Rick Gibney flew out to Bozeman, Montana, where Ed Jacoby was. He flew out in a modified two-seat F-16B, landed out in Bozeman. They gave Mr. Jacoby a quick brush up on how to use the ejection seat, gave him a flight suit and a spare helmet, and after some about an hour of instruction, they both hopped in the F-16, and then flew cross country and landed in New York, so that he could come and run the relief effort at the World Trade Center site. So yeah, he wasn't anywhere near Flight 93.
@@ -807,7 +807,7 @@ How many of them were like the stuff that I was reading?
 I would say, in the initial blast of emails, and this is before the story was out, and I think this is before many people had actually read it. Most of them were pretty negative and pretty mean. And the irony was, a lot of them threw back the same stuff that we had just gone through and debunked. I mean,
 
 [01:54:30] Art Bell:  
-Yes,
+Yes.
 
 [01:54:31] Ben Chertoff:  
 We get these emails from people who would say, "Well, you know, what about jet fuel? It doesn't burn hot enough to melt steel." And you know, you'd sit and kind of slap.
@@ -891,7 +891,7 @@ Well, I wish I could agree with you, but looking at other things that perhaps ar
 Yeah, that one's still there.
 
 [02:03:56] Art Bell:  
-Lots of people who don't think we ever went to the moon. Let me go to the phones. I really do want to let the audience ask their questions. I think it's important, so let's do it. First time caller line, you're on the air with Ben Chertoff. Hi.
+Lots of people who don't think we ever went to the moon. Let me go to the phones. I really do want to let the audience ask their questions. I think it's important, so let's do it. First-time caller line, you're on the air with Ben Chertoff. Hi.
 
 [02:04:10] Caller 2:  
 Hello.
@@ -945,13 +945,13 @@ Yeah,
 You can do a pretty good job of splicing together somebody's voice and making a conversation, but you can always tell when it's faked, and especially a loved one.
 
 [02:05:49] Art Bell:  
-Right,
+Right.
 
 [02:05:50] Ben Chertoff:  
 That would be really tough.
 
 [02:05:51] Caller 2:  
-Right,
+Right.
 
 [02:05:52] Art Bell:  
 All right, sir.
@@ -1029,7 +1029,7 @@ Yeah, and it's sort of the echo chamber of this.
 I know. I know. You know. Ben, hold on. We're at the top of the hour. We'll be right back. Ben Chertoff is my guest from the High Desert in the middle of the night. I'm Art Bell.
 
 [02:12:16] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:57] Art Bell:  
 It is. Ben Chertoff is here from Popular Mechanics magazine, which did an in depth examination of sixteen of the most prevalent claims of the conspiracy people about 9/11, the inside job people, and dealt with them scientifically. I'm not sure it matters to a lot of people, but they did. You can either read the article yourself or look into it yourself. But there's been a very great deal of research done. Now that may not matter to a lot of people like Frank in Tampa, Florida, whose message I'll have for you in a moment. Are you? We're just never going to get to it all, but Ben, there were some claims made. I think it was on the Alex Jones site that showed a seismic print of what he claimed would show explosives were going off in the buildings, right? And I think that you put up the entire graph, which proved that that was not the case. Is that correct?
@@ -1068,7 +1068,7 @@ That's why I asked you about how long this is going to go on. I think forever. F
 It's amazing the liar argument. I mean, are they calling everyone we spoke to liars? I guess we couldn't find one person who gave any of these theories any thought whatsoever. I mean, it's just categorically the opposite. I mean, are they all liars?
 
 [02:17:46] Art Bell:  
-First time caller line. You're on the air with Ben Chertoff. Hello.
+First-time caller line. You're on the air with Ben Chertoff. Hello.
 
 [02:17:50] Caller 4:  
 Hi, Art. I was just actually I just sent you an email in regard to two pictures from United Airlines pictures. I'm a pilot, by the way. I've been flying for 11 years, and I've taken these pictures at about 38,000 feet. And these aircraft passed over me about a thousand feet above me, and I snapped two pictures. Actually, I snapped a few more, but just to kind of get the picture and show you what it looks like, the two stripes that people claim that they were missiles and these aircrafts were carrying missiles. I mean, it clearly shows that they were not missiles. You know, you could clearly see the paint themes on these aircraft. United always paints their aircraft like that, and the reason to that is because underneath the aircraft, we have usually antennas that are VHF and UHF, and I'm sure you're aware of that, and those antennas cannot be painted.
@@ -1281,7 +1281,7 @@ Yeah, part of the plane, part of the fuselage, and part of the wing. And of cour
 Thank God, indeed. All right, we are at the bottom of the hour, Ben. So hold tight. We've got another thirty minutes to go. Ben Chertoff is my guest from Popular Mechanics magazine, which took sixteen of the most popular, prominent conspiratorial views and went to the scientists and the structural engineers and checked them out. And they simply didn't check out. From the High Desert, I'm Art Bell.
 
 [02:34:28] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:09] Art Bell:  
 It is indeed. Good morning, everybody. From Popular Mechanics, Ben Chertoff is here, and we'll get to as many of you as we can. Stand by. Oh my God, Ben! I think that somebody calling himself Big Wave Dave from Portland, Maine, has come up with one that's going to put you right back where you belong.
@@ -1362,7 +1362,7 @@ Of course.
 Yeah-onto the train tracks to commit suicide, and then had second thoughts.
 
 [02:39:14] Art Bell:  
-Yes,
+Yes.
 
 [02:39:14] Ben Chertoff:  
 That investigation was immediately handed over to the FBI because it was a criminal investigation, and I mean that's just how it works. And you know, there's nothing fishy going on, but unfortunately, for people who are convinced that there's something not true out there, and require all the evidence, and I really think for some of these diehard conspiracy theories, it doesn't matter how much evidence you show them.
@@ -1476,7 +1476,7 @@ Well, I'm not sure that everybody should trust the government. We should keep a 
 Exactly, and but that is a question that does need to be addressed. You know, as far as you know, that part of the process, why people are like this, and you yourself had a remarkable experience seeing some kind of a triangle craft.
 
 [02:48:43] Art Bell:  
-Yes,
+Yes.
 
 [02:48:43] Caller 11:  
 You know, and we have the agenda that the UFO agenda, of course, and our government's not talking about. And we have the agenda, the chemtrails. Our government.
@@ -1494,7 +1494,7 @@ All right. That's another show, sir. I appreciate your call. Thank you very much
 Hello. Is this me?
 
 [02:49:21] Art Bell:  
-Well,
+Well -
 
 [02:49:21] Caller 12 (Dick):  
 I'm one of the conspira- I'm one of the conspirators.
