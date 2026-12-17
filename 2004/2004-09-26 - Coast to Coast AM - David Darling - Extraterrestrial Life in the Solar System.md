@@ -781,7 +781,7 @@ I used to have a telescope when I was a kid, but I haven't had one for many year
 So you would call yourself then a what? A theoretical astronomer?
 
 [00:47:41] David Darling:  
-Yeah, yeah. And I kind of like to look at the big picture. You know, that's why I didn't go into research in a big way. That I like to kind of float around and look at the big questions and even get into philosophical issues, as you know from my books. So in research, you tend to focus on a very narrow little area and you get super expert on that, and I don't really have the patience for that. I like to sort of zoom out and see the whole deal, you know. So that's really why I like to write about it.
+Yeah, yeah. And I kind of like to look at the big picture. You know, that's why I didn't go into research in a big way, is that I like to kind of float around and look at the big questions and even get into philosophical issues, as you know from my books. So in research, you tend to focus on a very narrow little area and you get super expert on that, and I don't really have the patience for that. I like to sort of zoom out and see the whole deal, you know. So that's really why I like to write about it.
 
 [00:48:10] Art Bell:  
 All right. Well, how would most hardcore behind the telescope astronomers regard what you do?
@@ -877,7 +877,7 @@ Well, we have actually sent a few more recently. That there's a transmitter in t
 Oh
 
 [00:53:57] David Darling:  
-Number of signals and. I've got details about my website. I can give you later.
+Number of signals and I've got details of that on my website that I can give you later.
 
 [00:54:03] Art Bell:  
 Oh, just tell me as much as you can now. See, I have no idea that was going on. You're saying from the Ukraine, they've been transmitting signals that are intended to be picked up by other life, if it's out there.
@@ -916,7 +916,7 @@ Well, Doctor, you know, really in the past, I had heard that we humans here on E
 Yeah.
 
 [00:55:58] Art Bell:  
-So when did that fall apart? Apparently, when the Ukrainians began transmitting, he hadn't heard about that.
+So when did that fall apart? Apparently, when the Ukrainians began transmitting, see, I hadn't heard about that.
 
 [00:56:04] David Darling:  
 There were one or two. There were one or two scientists who really kicked up a fuss. I think Martin Ryle, who was a British astronomer, really got upset. He thought, well, let's not draw attention to ourselves. Here we are, poor, weak humans. You know, all these guys are going to be way ahead of us, and they're just going to beat up on us, basically. Which I think is not a very good argument, frankly. Who's going to cross hundreds of light years just to, you know, grab hold of a little planet?
@@ -943,7 +943,7 @@ Targeting something that maybe we wouldn't hear within a lifetime, but within a 
 Do you have any idea what the Ukrainians transmitted?
 
 [00:57:26] David Darling:  
-I guess it was a fairly complex message. I don't know the exact structure of it. You know, let me get back to you later in the show on the details. I'm still a little. You know, I don't carry that information right at the front of my mind.
+I guess it was a fairly complex message. I don't know the exact structure of it. You know, let me get back to you later in the show on the details because I'm still a little. You know, I don't carry that information right at the front of my mind.
 
 [00:57:37] Art Bell:  
 Hopefully, not how to construct hydrogen bombs or you know whatever. Oh,
@@ -1003,7 +1003,7 @@ And that was a really far out title you know and I think maybe the headline writ
 Perhaps so, but there I believe the article quoted two separate sources of detection of the signal, right?
 
 [00:59:40] David Darling:  
-Yeah, well what they do of course is again it's the Arecibo telescope that's used to pick up this data. It's you know it's always panning the sky, and some of the data from that is then processed by you know zillions of home computers all around the world have signed up for it.
+Yeah, well what they do of course is again it's the Arecibo telescope that's used to pick up this data. It's you know it's always panning the sky, and some of the data from that is then processed by you know zillions of home computers all around the world that have signed up for it.
 
 [00:59:58] Art Bell:  
 Yes.
@@ -1045,7 +1045,7 @@ They... Well, you can never disprove a negative. You know, I mean, the thing is,
 Well, one thing I noted about the story, David, was that it broke. I mean, it was all the way back in February of two thousand and three, and then was just now reported, what, two, three weeks ago, right?
 
 [01:02:06] David Darling:  
-Yeah. Well, he was the reporter was picking through the data, and you know, it kind of noticed that there's been this repeat signal, and then got excited about it and produced the story, without really consulting, you know, the scientists involved in the project.
+Yeah. Well, he was the reporter was picking through the data, and you know, he kind of noticed that there's been this repeat signal, and then got excited about it and produced the story, without really consulting, you know, the scientists involved in the project.
 
 [01:02:22] Art Bell:  
 So wait a minute now. The reporter noticed the reporter was going over the raw data and noticed the same signal repeating himself.
@@ -1069,7 +1069,7 @@ It's not you know you're not looking through you know thousands of pages of data
 Well, do you know if they're back avidly searching to try and get yet another repeat or what?
 
 [01:02:52] David Darling:  
-Well, yeah, I've heard they're going to go back. I mean, I don't know whether they have the capability to just you know zoom on it right away. Arecibo is one of the. dug into the ground. It's like a bowl in the ground basically. It's a natural crater, so you can't just point it wherever you want.
+Well, yeah, I've heard they're going to go back. I mean, I don't know whether they have the capability to just you know zoom on it right away. Arecibo is one of the, you know, it's dug into the ground. It's like a bowl in the ground basically. It's a natural crater, so you can't just point it wherever you want.
 
 [01:03:08] Art Bell:  
 That's quite true. They only have so much latitude by moving the receive section out at the end of the dish around the feed point.
@@ -1129,7 +1129,7 @@ No, no, I you know the sort of equipment that we're developing now, and extended
 Well, very good point.
 
 [01:09:17] Art Bell:  
-Yeah, I suppose then if there really is federation out there somewhere, somebody's at a control point, and he go, he sees something, goes, " Damn, there's another planet. Look at that. "
+Yeah, I suppose then if there really is a federation out there somewhere, somebody's at a control point, and he go, he sees something, goes, " Damn, there's another planet. Look at that. "
 
 [01:09:25] David Darling:  
 Exactly.
