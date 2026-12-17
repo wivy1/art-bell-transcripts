@@ -229,8 +229,11 @@ Hello.
 [00:27:57] Art Bell:  
 Hello.
 
-[00:27:58] Unknown Speaker 1:  
-Yes. Yes.
+[00:27:58] Caller 6 (Joe):  
+Yes.
+
+[00:27:58] Art Bell:  
+Yes.
 
 [00:28:00] Caller 6 (Joe):  
 This is Joe.
@@ -832,7 +835,7 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 [01:06:43] Art Bell:  
 That's what we do: run with the night, play with the shadows. That's Coast to Coast AM, all right. Doctor Jeffrey Long, who's a radiation oncologist, doctor is with us, and coming up in a moment, Vicki Noratuk, somebody he met in the work he does, which is with near death experiencers. It's bound to be quite a story. Stay right there.
 
-[01:07:12] Unknown Speaker 2:  
+[01:07:12] Unknown Speaker 1:  
 Would you like?
 
 [01:07:23] Art Bell:  
@@ -1213,7 +1216,7 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 [01:28:31] Art Bell:  
 It is an amazing night underway. Doctor Jeffrey Long, who's a radiation oncologist, has brought us Vicki Noratuk, blind since birth. She's never seen a thing until she died. At least died for about four minutes, and we're right in the middle of listening to what occurred during that period of time. Stay right there. Once again, Doctor Jeffrey Long and Vicki Noratuk, you two, welcome back.
 
-[01:29:17] Unknown Speaker 3:  
+[01:29:17] Unknown Speaker 2:  
 Thank you,
 
 [01:29:18] Art Bell:  
@@ -2101,7 +2104,7 @@ Right.
 [02:39:46] Caller 14 (Sharon):  
 And in the recovery room, I was out of my body, up in the corner, watching them work on my body.
 
-[02:39:58] Unknown Speaker 4:  
+[02:39:58] Unknown Speaker 3:  
 Wow!
 
 [02:39:59] Caller 14 (Sharon):  
