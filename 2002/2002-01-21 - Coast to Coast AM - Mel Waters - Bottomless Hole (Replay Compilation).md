@@ -395,7 +395,7 @@ Mel.
 Yes, Mel.
 
 [00:16:00] Caller 2:  
-Oh oh, Mel Mel Mel. I wanted to talk to Art. On the wrong line.
+Oh oh, Mel Mel Mel. I wanted to talk to Art. I'm on the wrong line.
 
 [00:16:05] Art Bell:  
 Yeah, you are.
@@ -443,7 +443,7 @@ Right. It's 36,000 feet deep.
 So this is well, certainly over double that already.
 
 [00:16:47] Caller 3 (Dave):  
-Right, and it also says undermining that with current technology we can only go down about 1,600 feet.
+Right, and it also says under mining that with current technology we can only go down about 1,600 feet.
 
 [00:16:55] Mel Waters:  
 Wow! Wow! That's great. That is great.
@@ -455,7 +455,10 @@ So you've got something here that already qualifies for Guinness.
 That is wonderful. Oh gosh, I like that. That's great. Did you said 1,600 feet?
 
 [00:17:14] Caller 3 (Dave):  
-That's what they said. Yeah, 1,640 feet. It says with current technology is about wow.
+That's what they said. Yeah, 1,640 feet. It says with current technology is about
+
+[00:17:18] Mel Waters:  
+Wow.
 
 [00:17:18] Art Bell:  
 All right, all right. Thank you very much for that information. So already, we now learn that you may have a Guinness qualifying hole there. No question about it.
@@ -482,7 +485,7 @@ At least not while you're still alive.
 No. No. Yeah. Then I will. You know. But I mean, you know, for the time being, no.
 
 [00:17:52] Art Bell:  
-I understand. All right. East of the Rockies, you're on the air with the Mel.
+I understand. All right. East of the Rockies, you're on the air with Mel.
 
 [00:17:54] Mel Waters:  
 What if the rope broke? Yeah.
