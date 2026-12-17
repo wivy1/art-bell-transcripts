@@ -2723,7 +2723,7 @@ Appear across the sky.
 Yes, and they do that, as in really disappearing to our point of view, anyway. Yeah, you're right. Very good thought, sir.
 
 [02:40:46] Caller 27 (Mark):  
-Yeah. And just on a side note, there's a movie called Happy Accidents. It's about time traveling with Marisa Tomei. Might want to check that out.
+Yeah. And just on a side note, there's a movie called Happy Accidents. It's about time traveling with Marisa Tomei. You might want to check that out.
 
 [02:40:56] Art Bell:  
 Any movie connected to time travel, I guarantee I will check out. Thank you.
@@ -2735,7 +2735,7 @@ Thank you.
 Take care. West of the Rockies, you're on the air. Good morning. Hello.
 
 [02:41:05] Caller 28 (Jay):  
-Jay in Magalia, California.
+This is Jay in Magalia, California.
 
 [02:41:08] Art Bell:  
 Hello, Jay.
@@ -2747,7 +2747,7 @@ Hey.
 What's up?
 
 [02:41:09] Caller 28 (Jay):  
-Good to hear your friendly voice again.
+It's good to hear your friendly voice again.
 
 [02:41:11] Art Bell:  
 Wow, thank you.
