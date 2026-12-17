@@ -98,10 +98,10 @@ Well, Christianity plays no small part either.
 Well, I don't know where it comes from. I mean, I wouldn't just blame the churches on this.
 
 [00:17:02] Art Bell:  
-Oh, I'm not.
+Oh, I'm not. I'm just saying.
 
 [00:17:03] John Mack:  
-I'm just saying. Science has its part. The whole culture has collaborated in so reducing our notions of reality to the three dimensional world that we don't even have the sensory apparatus anymore to perceive the existence of entities of this sort, which are perceived easily by indigenous people who haven't been so restricted by the culture.
+Science has its part. The whole culture has collaborated in so reducing our notions of reality to the three dimensional world that we don't even have the sensory apparatus anymore to perceive the existence of entities of this sort, which are perceived easily by indigenous people who haven't been so restricted by the culture.
 
 [00:17:28] Art Bell:  
 Well, if I were to tell you that, and I just did at the beginning of the program, I'm having these thousands and thousands of emails about seeing entities, dark shadows that people are calling the shadow people, ghosts. People call them ghosts. People call them aliens. People call them almost everything. Actually, even ghosts of animals and all. But people are suddenly seeing more, professor.
@@ -266,7 +266,7 @@ So, there is not any suggestion that these are the films like Independence Day. 
 Well, Doctor Jacobs did, however, allow for the fact they may not be friendly.
 
 [00:48:37] John Mack:  
-That's what I'm saying. In other words, that they may not be friendly. But I mean, he's. I think his position is rather extreme in that respect, and I don't say that they're good good good guys or bad guys. I don't see it that way. Some of the experiences are traumatic, and some are transformative in a positive way. It depends a lot on the consciousness of the person having the experience. In any event, the fact is that something's going on here, and it's not malevolent in the way we are when we make war upon each other or upon the environment. And I can't see that. And I think people, if prepared appropriately, or just simply told this is what's going on, they kind of know it anyway, you know. And if it was presented in a truthful, honest, way. I think the people are much, much more ready for this than alarmists would have us think.
+That's what I'm saying. In other words, that they may not be friendly. But I mean, he's. I think his position is rather extreme in that respect, and I don't say that they're good good good guys or bad guys. I don't see it that way. Some of the experiences are traumatic, and some are transformative in a positive way. It depends a lot on the consciousness of the person having the experience. In any event, the fact is that something's going on here, and it's not malevolent in the way we are when we make war upon each other or upon the environment. And I can't see that. And I think people, if prepared appropriately, or just simply told this is what's going on, they kind of know it anyway, you know. And if it was presented in a truthful, honest, balanced way. I think the people are much, much more ready for this than alarmists would have us think.
 
 [00:49:38] Art Bell:  
 All right. Back to the trial concept for a second. Three retired federal judges. They'd be a tough sell. I get little computer messages. Bob in Austin, Texas says, "Professor Mack, a court will want empirical evidence. Do you have it?"
@@ -326,7 +326,7 @@ You know, I'm going to be in big trouble at home if I don't tell people if they'
 Well, of course.
 
 [00:58:16] John Mack:  
-Can I give an address? If people want to write to us, they can write to us at PEER, that you mentioned, the Program for Extraordinary Experience Research, P-E-E-R, at P.O. Box 398080 or if they have emailed to write to us to get they can get the book you mentioned, Passport to the Cosmos, and other information about our work by at our website `www.peermack.org`, p-e-e-r-m-a-c-k dot org.
+Can I give an address? If people want to write to us, they can write to us at PEER, that you mentioned, the Program for Extraordinary Experience Research, P-E-E-R, at P.O. Box 398080 or if they have email to write to us to get they can get the book you mentioned, Passport to the Cosmos, and other information about our work by at our website `www.peermack.org`, p-e-e-r-m-a-c-k dot org.
 
 [00:58:48] Art Bell:  
 Yeah, we've got a link up now on my website.
