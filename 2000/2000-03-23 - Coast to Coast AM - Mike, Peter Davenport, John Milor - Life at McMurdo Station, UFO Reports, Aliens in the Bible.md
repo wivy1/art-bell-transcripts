@@ -2504,7 +2504,13 @@ It's never been mentioned on your show.
 I've had every pitch that has ever been thrown, sir. Yeah. But I do appreciate the toss. I listen. We're out of time. Program is over. So tell everybody out there all across the world good night.
 
 [02:45:12] Caller 11 (Starwalker):  
-Have a fantastic millennium and leave well.
+Have a fantastic millennium and sleep well. Take care.
 
 [02:45:16] Art Bell:  
-Take care, take care, my friend. Good night. Okay, that's it. Again, I remind you. Next week, I'm not going to be here Tuesday, Wednesday, Thursday. I'm going to be here Wednesday, Thursday, Friday. Good night.
+Take care, my friend.
+
+[02:45:17] Caller 11 (Starwalker):  
+Good night.
+
+[02:45:18] Art Bell:  
+Okay, that's it. Again, I remind you. Next week, I'm not going to be here Tuesday, Wednesday, Thursday. I'm going to be here Wednesday, Thursday, Friday. Good night.
