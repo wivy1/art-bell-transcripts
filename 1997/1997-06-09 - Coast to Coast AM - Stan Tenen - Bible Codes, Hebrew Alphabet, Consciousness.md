@@ -641,7 +641,7 @@ This is a jaw dropper. When I first tell people, they don't really believe. You 
 Stan, hold it right there. This is CBC.
 
 [01:19:33] Ross Mitchell:  
-...of Nye, Coast to Coast AM continues with Art Bell.
+From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:19:38] Art Bell:  
 Back now to Massachusetts, where it's late, and Stan Tenen. Stan, here's somebody apparently agreeing with you. Right on. No yogi will impart secret methods to an immoral man. Any attempt at meditation at this level by the unethical leads to insanity.
