@@ -352,7 +352,7 @@ Yeah, and I might say too that in many cases we're talking about two different t
 [00:41:41] Art Bell:  
 All right, gentlemen, we're at the top of the hour and we're going to break. When we come back, what I would like to ask you about is Europa. There was a Nightline program not long ago in which several of your fellow NASA people were on Nightline, virtually jumping up and down about the possibility of life life on Europa, and now we find that there is not to be a mission. So we will ask you about that when we come back. Don Savage and Ray Villard from NASA are my guests. I'm Art Bell, and from the High Desert, this is CBZ. It doesn't.
 
-[00:42:27] Ross Mitchell:  
+[00:42:27] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:53] Art Bell:  
@@ -774,7 +774,7 @@ Well, it's going to take us a number of years. We're working with the Air Force,
 [01:43:26] Art Bell:  
 All right, I've got to stop you right there. I'm sorry. Clock says I've got to stop. Bottom of the hour, we'll be right back with Don Savage and Ray Villard from NASA. I'm Art Bell, and this is CBC.
 
-[01:44:07] Ross Mitchell:  
+[01:44:07] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:44:31] Art Bell:  
@@ -948,8 +948,8 @@ Okay, thank you, Art. Take care.
 [02:04:35] Art Bell:  
 That's Don Savage and Ray Villard, both from NASA. And I hope that some of your questions, most of your questions, were answered. You know, I'm just a talk show host, so I came up with the ones that I thought you would be interested in. We will follow up and invite them back and ask them more questions. Perhaps have a debate. Stay tuned. I've got some news for you. Following the news, this is CBZ.
 
-[02:11:01] Ross Mitchell:  
-Free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+[02:11:01] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:11:21] Art Bell:  
 It absolutely is, and I've got a couple of announcements for you. One is tomorrow night, Henselin, Richard Hoagland, and the Doctor Van Flandern, who are going to be here, no doubt, with some comments on what was heard tonight. That's tomorrow night, right here, beginning of the program. Also, I am working on, presently working on. It's probably the better part of thirty days away, three weeks, four weeks, something like that. But the elusive Victor, who is the fellow who supplied the videotape of the alleged interview with an alien from Area 51. Victor has agreed apparently to appear on this program only for one hour. His voice will be masked, but he will appear and answer questions about that video. In addition, there will be another photograph supplied. This one showing, you may recall, the something or another coming from the alien's mouth and doctors in attendance. So, in addition to the photograph we've got on the website, for the very first time anywhere, you will see a photograph from later on in that video that has been revealed yet in no other place. So we will have an exclusive for that coming up. All right, we're going to go to open phone lines here in a moment, and I'm sure you've got comments of all sorts, and so you'll be able to make them unscreened, unexpected, strange, but wonderful talk radio just ahead. The Vtech 900 Indio telephone is just now GMX six nine on Sunday, May fourth. One of the most spectacular movie events of the year
