@@ -730,7 +730,7 @@ Every night. Well, recently, I think last week it skipped one night, and and may
 [00:37:22] Art Bell:  
 Probably doesn't make much difference to you because you've got to assume it's there if it's if it's there every other night.
 
-[00:37:27] Unknown Speaker 2:  
+[00:37:27] Lawrence Notts:  
 Yeah.
 
 [00:37:28] Lawrence Notts:  
@@ -814,7 +814,7 @@ So in other words, it's not just Indian land. There's Indian. It's Indian burial
 [00:46:33] Lawrence Notts:  
 Yeah.
 
-[00:46:35] Unknown Speaker 3:  
+[00:46:35] Unknown Speaker 2:  
 Oh,
 
 [00:46:36] Lawrence Notts:  
@@ -1108,7 +1108,7 @@ That's fine. I can. Your friend said it was mostly boring until it happened. So.
 [00:59:14] Lawrence Notts:  
 Yeah.
 
-[00:59:14] Unknown Speaker 4:  
+[00:59:14] Art Bell:  
 Yeah,
 
 [00:59:16] Art Bell:  
@@ -1417,7 +1417,7 @@ Good, hold on. Stay right there, and we will be right back. And I'll recount tha
 [01:20:59] Unknown Speaker 1:  
 Him?
 
-[01:21:35] Unknown Speaker 5:  
+[01:21:35] Unknown Speaker 3:  
 We'll be right back.
 
 [01:23:02] Art Bell:  
@@ -1546,7 +1546,7 @@ No, I'm not. I'm not happy. No.
 [01:33:28] Lauri Quinn Loewenberg:  
 Are they literal or
 
-[01:33:29] Unknown Speaker 6:  
+[01:33:29] Unknown Speaker 4:  
 On
 
 [01:33:29] Art Bell:  
@@ -1789,7 +1789,7 @@ Yes. May I ask you how many instances of what I have just described to you you'v
 [01:49:05] Katia Romanoff:  
 It's neither rare nor common. Somewhere in in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought,
 
-[01:49:28] Unknown Speaker 7:  
+[01:49:28] Unknown Speaker 5:  
 Wow.
 
 [01:49:28] Art Bell:  
@@ -2050,7 +2050,7 @@ Hi. I have an answer for the guy who has the force on the on the land of the bur
 [02:13:56] Art Bell:  
 Native American.
 
-[02:13:57] Unknown Speaker 8:  
+[02:13:57] Unknown Speaker 6:  
 Yes.
 
 [02:13:57] Caller 1:  
@@ -2188,7 +2188,7 @@ Yeah.
 [02:18:31] Caller 2 (Missing Learjet Tim):  
 Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
 
-[02:18:47] Unknown Speaker 9:  
+[02:18:47] Unknown Speaker 7:  
 Yeah.
 
 [02:18:48] Caller 2 (Missing Learjet Tim):  
@@ -2278,7 +2278,7 @@ And the road and everything. And I go, okay, I'm all set.
 [02:27:43] Caller 3 (Wolfe):  
 And then he says, okay, yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go.
 
-[02:28:03] Unknown Speaker 10:  
+[02:28:03] Unknown Speaker 8:  
 Okay. All right.
 
 [02:28:06] Art Bell:  
