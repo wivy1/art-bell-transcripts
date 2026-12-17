@@ -5,10 +5,16 @@
 **Topics:** Human Genome, Ancient Astronauts, Near-Death Experiences  
 
 [00:00:04] Art Bell:  
-Moment, a man who needs no introduction. He is known and studied worldwide. He is a legend in his own time. Zecharia Sitchin, who, by the way, has some breaking news and exclusive for us tonight that he'll be telling us about. As I speak to you, the desert devil winds are blowing. It's forty miles per hour plus out there. The winds are howling across the desert. So, think about that wherever you are. You probably have better weather than we do. I would like to welcome a new affiliate once again. KRKY, yet another one in Dillon, Colorado. 930 on the dial. KRKY, Dillon, Colorado, 930 on the dial. Hello there, M R Murray. He's GM/PD there. Thank you. Thank you very much. Nice to be on the air in Dillon. You have no idea what you're in for. You're about to find out. Remember, stations, we do prefeeds three hours prior to the start of the live show. We do three hours of prefeeds from the previous night. Well, going all the way back east where it's late. We've only got an hour with Zecharia Sitchin, so you know who he is. The world knows who he is. You know about what he thinks about the Anunnaki, and I think you know that he does all this. And this is why people listen to Zecharia, not because he pulls his information from the cosmic behind, but because he pulls his information from ancient knowledge, ancient writings, so what he has to say really counts. I suggest you listen very closely, Zecharia. Welcome to the program.
+Moment, a man who needs no introduction. He is known and studied worldwide. He is a legend in his own time. Zecharia Sitchin, who, by the way, has some breaking news, an exclusive for us tonight that he'll be telling us about. As I speak to you, the desert devil winds are blowing. It's 40 miles per hour plus out there. The winds are howling across the desert. So, think about that wherever you are. You probably have better weather than we do. I would like to welcome a new affiliate once again. KRKY, yet another one in Dillon, Colorado. 930 on the dial. KRKY, Dillon, Colorado, 930 on the dial. Hello there, M.R. Murray. He's GM/PD there. Thank you. Thank you very much. Nice to be on the air in Dillon. You have no idea what you're in for. You're about to find out. Remember, stations, we do prefeeds three hours prior to the start of the live show. We do three hours of prefeeds from the previous night. Well, going all the way back east where it's late. We've only got an hour with Zecharia Sitchin, so you know who he is. The world knows who he is. You know about what he thinks about the Anunnaki, and I think you know that he does all this. And this is why people listen to Zecharia, not because he pulls his information from the cosmic behind, but because he pulls his information from ancient knowledge, ancient writings, so what he has to say really counts. I suggest you listen very closely. Zecharia, welcome to the program.
 
 [00:01:48] Zecharia Sitchin:  
-Good morning. Good morning to you. Good to be on the program again with you.
+Good morning.
+
+[00:01:50] Art Bell:  
+Good morning to you.
+
+[00:01:51] Zecharia Sitchin:  
+It's good to be on the program again with you.
 
 [00:01:54] Art Bell:  
 Yes, it's been a long time, hasn't it?
@@ -44,22 +50,22 @@ Yes.
 That should be quite something. That's pretty close.
 
 [00:04:57] Zecharia Sitchin:  
-Yes, it is. Yes. And according to those tales, that planet coming from some other solar system in the cosmos, brought into ours and transmitted to what we call the planet Earth, the seed of life that we nowadays call DNA. Now that happened billions of years ago, about 450,000 years ago. Intelligent beings from that planet traveled in space, arrived on our planet in search of gold. At some point, needing assistance, needing manpower, jumped the gun on evolution and took the hominids who had already evolved on Earth and combining their genes with those of the hominids, brought about some 300,000 years ago us Homo sapiens. This is the essence of the story.
+Yes, it is. Yes. And according to those tales, that planet coming from some other solar system in the cosmos, brought into ours and transmitted to what we call the planet Earth, the seed of life that we nowadays call DNA. Now that happened billions of years ago. About 450,000 years ago, intelligent beings from that planet traveled in space, arrived on our planet in search of gold. At some point, needing assistance, needing manpower, jumped the gun on evolution and took the hominids who had already evolved on Earth and combining their genes with those of the hominids, brought about, some 300,000 years ago, us Homo sapiens. This is the essence of the story.
 
 [00:06:00] Art Bell:  
-We were created to mine gold. For
+We were created to mine gold. For-
 
 [00:06:03] Zecharia Sitchin:  
-Mine gold, but in time they gave us civilization, and if you check it, you see that the stages of our advancement happen about six hundred years.
+Mine gold, but in time they gave us civilization, and if you check it, you see that the stages of our advancement happen about 600 years.
 
 [00:06:16] Art Bell:  
-No, I wonder. I wonder if that accounts, Zecharia, for why when we touch gold and feel gold and think about gold, especially if you just touch it, put gold in your hand, you're feeling something more than just something valuable. There's something I don't know. There's something about gold.
+Now, I wonder. I wonder if that accounts, Zecharia, for why when we touch gold and feel gold and think about gold, especially if you just touch it, put gold in your hand, you're feeling something more than just something valuable. There's something I don't know. There's something about gold.
 
 [00:06:34] Zecharia Sitchin:  
 Well, this infatuation with gold is really inexplicable unless you accept the ancient tale. The people in the Americas referred to gold as the tears of the gods, and so on. Now, against that background, Art, here I am sitting a few weeks ago, and reading the two parallel reports by the two teams that have deciphered the human genome.
 
 [00:07:08] Art Bell:  
-They just deciphered the genome. Yeah, that's been
+They just deciphered the genome. Yeah, that's been-
 
 [00:07:10] Zecharia Sitchin:  
 That's been weeks ago.
@@ -68,61 +74,55 @@ That's been weeks ago.
 I did. They did it way ahead of time. They said, "Wow, we really got done fast, much faster."
 
 [00:07:16] Zecharia Sitchin:  
-Well, we welcome that, of course. And they said that the human genome has about 30,000 genes, has about three billion letters of the DNA alphabet, but they are lumped into effective genes only about 30,000.
+Well, we welcome that, of course. And they said that the human genome has about 30,000 genes, has about 3 billion letters of the DNA alphabet, but they are lumped into effective genes only about 30,000.
 
 [00:07:37] Art Bell:  
 And they thought there were a whole lot more, didn't they?
 
 [00:07:40] Zecharia Sitchin:  
-They did, but they did thousand is I It, but 30,000. This is pretty complex. Then they found out two things: one that was highlighted in all the headlines, and one that you found hidden only and discovered only when you read the reports very carefully. The major finding was that the findings are humbling, because they discovered that we are no different from chimpanzees by no more than one percent of the genes. In other words,
+They did, but they did thousand is I It, but 30,000. This is pretty complex. Then they found out two things: one that was highlighted in all the headlines, and one that you found hidden only and discovered only when you read the reports very carefully. The major finding was that the findings are humbling, because they discovered that we are no different from chimpanzees by no more than 1% of the genes. In other words-
 
 [00:08:50] Art Bell:  
 Awfully close.
 
 [00:08:51] Zecharia Sitchin:  
-We have 30,000, so about 300 of them make the difference between us and chimpanzees. We have barely twice as many genes as the fruit fly, or some worm, etc. Twice
+We have 30,000, so about 300 of them make the difference between us and chimpanzees. We have barely twice as many genes as the fruit fly, or some worm, etc.
 
 [00:09:07] Art Bell:  
-As many as a worm,
+Twice as many as a worm?
 
 [00:09:08] Zecharia Sitchin:  
-About twice, yes. And that they found and they really traced how the DNA that somehow arrived on Earth and more they say through some a comet, some something from outer space brought it, which is corroboration of the ancient tale. And then how it grew through bacteria and invertebrates like a tree of life, showing how we arrived with all the things we are proud of.
+About twice, yes. And that they found and they really traced how the DNA that somehow arrived on Earth, and more and more they say through some- a comet, something from outer space brought it, which is corroboration of the ancient tale. And then how it grew through bacteria and invertebrates and vertebrates like a tree of life, showing how we arrived with all the things we are proud of.
 
 [00:09:44] Art Bell:  
 So then bacteria then had some job in the formulation of our present genetic structure.
 
 [00:09:53] Zecharia Sitchin:  
-Right, present genetic structure. Now, now here comes the sleeper. They found out that as they trace this genetic development on Earth from the lowly bacteria to intelligent human beings, there are 223 precisely genes that cannot be accounted for through this progression from some bacteria to invertebrates to vertebrates, and none other than the science editor of Newsweek referred to those genes as alien genes.
+Right, present genetic structure. Now here comes the sleeper, Art. They found out that as they trace this genetic development on Earth from the lowly bacteria to intelligent human beings, there are 223, precisely, genes that cannot be accounted for through this progression from some bacteria to invertebrates to vertebrates, and none other than the science editor of Newsweek referred to those genes as "alien genes."
 
 [00:10:37] Art Bell:  
-Alien genes. Alien genes. Okay, so that's
+Alien genes?
 
 [00:10:40] Zecharia Sitchin:  
-In Newsweek.
+Alien genes. Okay, so that's in Newsweek.
 
 [00:10:41] Art Bell:  
-So now they've completed the whole genetic. It was amazing they did it so quickly in mid February. This is really important for the audience to understand. Yeah, it took a few years, not as many as they thought. So we're simpler than they thought. And then after everything is said and done, there's 223 genes that that
+So now they've completed the whole genetic- it was amazing they did it so quickly in mid-February. This is really important for the audience to understand. Yeah, it took a few years, not as many as they thought. So we're simpler than they thought. And then after everything is said and done, there's 223 genes that-
 
 [00:11:01] Zecharia Sitchin:  
-Cannot be accounted for through the
-
-[00:11:03] Art Bell:  
-Evolutionary
-
-[00:11:04] Zecharia Sitchin:  
-Process. And when I read that that word alien genes, I said to myself, I'd better contact that that science editor and everybody else, and the way to do that was to put the story on my website, which people, by the way, are welcome to look up. It's `sitchin.com`.
+Cannot be accounted for through the evolutionary process. And when I read that word, "alien genes," I said to myself, "I'd better contact that science editor and everybody else," and the way to do that was to put the story on my website, which people, by the way, are welcome to look up. It's `sitchin.com`.
 
 [00:11:26] Art Bell:  
 Yeah, we've got a link.
 
 [00:11:27] Zecharia Sitchin:  
-And I said, and I called it the case of Adam's alien genes. Now, if you ask those scientific groups how did we get those mysterious or unexplained genes, they say, well, at some point maybe a group of bacteria gave it to us.
+And I said- and I called it "The Case of Adam's Alien Genes." Now, if you ask those scientific groups, "How did we get those mysterious or unexplained genes?" they say, "Well, at some point maybe a group of bacteria gave it to us."
 
 [00:11:51] Art Bell:  
 In other words, they don't know.
 
 [00:11:53] Zecharia Sitchin:  
-Well, the Bible says that at some point the group the entity divine beings that the Bible calls Elohim, which is a plural word in Hebrew, should be translated gods, but usually translated God, with a capital G. That they talked to each other and said, "Let us fashion the Adam in our image and after our likeness."
+Well, the Bible says that at some point the group, the entity, the divine beings that the Bible calls Elohim, which is a plural word in Hebrew, should be translated "gods," but usually translated "God," with a capital G, that they talked to each other and said, "Let us fashion the Adam in our image and after our likeness."
 
 [00:12:23] Art Bell:  
 That's right.
@@ -134,76 +134,76 @@ Now, if the difference between us and chimpanzees is caused by bacteria, then yo
 Well, some would say, perhaps, Zecharia, that those bacteria were directed by the hand of God.
 
 [00:12:54] Zecharia Sitchin:  
-Okay, okay. So now we get to what I really want to. I don't know if it's shocking or not, but here it is. On April 8, which is what about eleven days ago, the New York Times carried an article on its front page, headlined "Evolutionists Battle New Theory on Creation." And the article said that the so-called creationists, who you know disagree with pure evolution, are up to some new tricks. First of all, they are not those Bible belt guys, because they are all scientists. And what they say is, well, yes, there was evolution, but at some point, somebody interfered, and this, whether the intelligent designer, right?
+Okay, okay. So now we get to what I really want to- I don't know if it's shocking or not, but here it is. On April 8, which is, what, about 11 days ago, the New York Times carried an article on its front page, headlined "Evolutionists Battle New Theory on Creation." And the article said that the so-called creationists, who, you know, disagree with pure evolution, are up to some new tricks. First of all, they are not those Bible Belt guys, because they are all scientists. And what they say is, well, yes, there was evolution, but at some point, somebody interfered, and this whoever, the intelligent designer, right?
 
 [00:14:04] Art Bell:  
 Uh huh.
 
 [00:14:05] Zecharia Sitchin:  
-And the whole new theory, but which the those who believe in evolution complain because now it's scientists who say that is called the intelligent design theory. Now, listen carefully, please. The fifth paragraph in the New York Times, and I'm reading from my copy, which is late city edition of April 8, says as follows: This designer, you know, the intelligent designer, may be much like the biblical God, with the capital G. Proponents say, but they are open to other explanations, such as the proposition that life was seeded by a meteorite from elsewhere in the cosmos, or the New Age philosophy universe is suffused with a mysterious but inanimate life force. Now, the same story was carried on the web, the New York Times, and must be the original early version. I have that in front of me as well. Antopeh, fifth paragraph in the website says as follows: This designer may be much like the biblical god proponents said, but they are open to other explanations, such as the proposition that life was seeded by a meteorite from elsewhere in the cosmos, possibly involving extraterrestrial intelligence, or the New Age philosophy that the universe is infused by mysterious. Now, did you catch the difference?
+And the whole new theory about which those who believe in evolution complain because now it's scientists who say that, is called the intelligent design theory. Now, listen carefully, please. The fifth paragraph in the New York Times, and I'm reading from my copy, which is Late City Edition of April 8, says as follows: "This designer," you know, the intelligent designer, "may be much like the biblical God," with the capital G, "proponents say, but they are open to other explanations, such as the proposition that life was seeded by a meteorite from elsewhere in the cosmos, or the New Age philosophy that the universe is suffused with a mysterious but inanimate life force." Now, the same story was carried on the web, the New York Times, and must be the original early version. I have that in front of me as well. Antopeh, fifth paragraph in the website says as follows: "This designer may be much like the biblical God, proponents said, but they are open to other explanations, such as the proposition that life was seeded by a meteorite from elsewhere in the cosmos, possibly involving extraterrestrial intelligence, or the New Age philosophy that the universe is suffused by a mysterious-" Now, did you catch the difference?
 
 [00:15:57] Art Bell:  
 Oh yes, of course I did.
 
 [00:15:59] Zecharia Sitchin:  
-Words possibly involving extraterrestrial intelligence.
+The words "possibly involving extraterrestrial intelligence"-
 
 [00:16:04] Art Bell:  
 Yes, of course.
 
 [00:16:05] Zecharia Sitchin:  
-Were excised by whoever in the late city edition of the New York Times.
+Were excised by whoever in the Late City Edition of the New York Times.
 
 [00:16:15] Art Bell:  
 Who would you imagine applied the pressure that made those words disappear, Zecharia?
 
 [00:16:23] Zecharia Sitchin:  
-I well, frankly, I have no idea. I have no idea, but I think you know. Sometimes they say that one has to read between the lines, but in this case, one one has to read the lines.
+I- well, frankly, I have no idea. I have no idea, but I think, you know, sometimes they say that one has to read between the lines, but in this case, one has to read the lines.
 
 [00:16:37] Art Bell:  
-Oh yes, well, or try to imagine the missing lines. That's a riot. That's an absolute. So
+Oh yes, well, or try to imagine the missing lines. That's a riot. That's an absolute- so-
 
 [00:16:46] Zecharia Sitchin:  
-Well, now now I. This is the first time, by the way, I mentioned it to anybody.
+Well, now I- this is the first time, by the way, I mentioned it to anybody.
 
 [00:16:51] Art Bell:  
-Well, now Zecharia,
+Well, now, Zecharia-
 
 [00:16:52] Zecharia Sitchin:  
 I'm letting you and your listeners have this story.
 
 [00:16:57] Art Bell:  
-Zecharia, it is a scoop, and you know though, we have to say, let's think. What are the odds that? Oh, you know, it was just a typo. In other words, somehow in that that printing, it got mixed up and forgot that sentence.
+Zecharia, it is a scoop, and, you know, though, we have to say, let's think. What are the odds that, "Oh, you know, it was just a typo"? In other words, somehow in that printing, it got mixed up and forgot that sentence.
 
 [00:17:17] Zecharia Sitchin:  
 I didn't know that you're so generous.
 
 [00:17:20] Art Bell:  
-I'm not. I'm sort of. I'm trying to. I'm trying to get the listeners out there to understand how unlikely it is that that incredibly important sentence would simply just be there in the first place and then disappear in second place. We can imagine all kinds of things about who got behind its disappearance. That's amazing. Absolutely amazing. So I'm sure.
+I'm not. I'm sort of- I'm trying to get the listeners out there to understand how unlikely it is that that incredibly important sentence would simply just be there in the first place and then disappear in the second place. We can imagine all kinds of things about who got behind its disappearance. That's amazing. Absolutely amazing. So I'm sure you're smiling.
 
 [00:17:46] Zecharia Sitchin:  
-Well, whoever excised it is is another matter. The point is that in the original version of this article on the front page of the New York Times, they whoever wrote it and whoever accepted it in its original version, actually accepted everything that I say the Sumerians said 6,000 years ago.
+Well, whoever excised it is another matter. The point is that in the original version of this article on the front page of the New York Times, they- whoever wrote it and whoever accepted it in its original version, actually accepted everything that I say the Sumerians said 6,000 years ago.
 
 [00:18:12] Art Bell:  
 Oh, of course.
 
 [00:18:13] Zecharia Sitchin:  
-And to me, this is so exciting and sensational that that you know I really don't sleep nights at because I'm so so so overwhelmed by all these discoveries. Now this is in genetics. Now a day before the New York Times article, there is an article in a magazine called Science News reporting the findings of a French observatory that has been working, by the way, to my knowledge, I've tried to contact them from time to time about the search for what they call Planet X, meaning the tenth and the unknown.
+And to me, this is so exciting and sensational that, you know, I really don't sleep nights at- because I'm so, so, so overwhelmed by all these discoveries. Now this is in genetics. Now, a day before the New York Times article, there is an article in a magazine called Science News reporting the findings of a French observatory that has been working, by the way, to my knowledge, I've tried to contact them from time to time about the search for what they call Planet X, meaning the tenth and the unknown.
 
 [00:18:56] Art Bell:  
-Yes,
+Yes.
 
 [00:18:57] Zecharia Sitchin:  
-And they say here's the opening paragraph in that report: far, far beyond the solar system's nine known planets, a body as massive as Mars may once have been part of our system, and it might still be there.
+And they say, here's the opening paragraph in that report: "Far, far beyond the solar system's nine known planets, a body as massive as Mars may once have been part of our system, and it might still be there."
 
 [00:19:16] Art Bell:  
-Ah, you know, I read the same story. Ah, you are. Yes, I know. I read exactly the same story, and when I read it, I thought of you. Actually, they say that might still be there. Absolutely fascinating, Zecharia. We're at the bottom of the hour, so hold on. That's plenty to digest for one segment. Oh my! So our genetic makeup is all recorded, duly recorded. Now they're done. But there's these genes that they can't account. These alien genes is what they're calling them. And then there's that alien exorcism in the New York Times. Oh my! I'm sure Zecharia's smiling. I'm Art Bell. This is Coast to Coast AM.
+Ah, you know, I read the same story. Ah, you are. Yes, I know. I read exactly the same story, and when I read it, I thought of you. Actually, they say that, "Might still be there." Absolutely fascinating, Zecharia. We're at the bottom of the hour, so hold on. That's plenty to digest for one segment. Oh my! So our genetic makeup is all recorded, duly recorded. Now they're done. But there's these genes that they can't account. These alien genes is what they're calling them. And then there's that alien exorcism in the New York Times. Oh my! I'm sure Zecharia's smiling. I'm Art Bell. This is Coast to Coast AM.
 
 [00:20:17] Ross Mitchell:  
-A ride. The line is open at 1-775-727-1295, and to reach out on the toll free international line, call your AT&T operator. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? The wildcard line is open at 1-775-727-1295, and to reach out on the toll free international line, call your AT&T operator. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:20:33] Art Bell:  
-I don't know if you understand the significance of what you just heard, but I'd call a friend and have him listen to a replay, and I'd certainly be in tune for the next half hour. Then comes Dannion Brinkley. I'm Art Bell. Or then you go to my website as always, `www.artbell.com`. Go to tonight's guest info, and you can go to Zecharia's website. You can read about everything he just told you and a whole lot more, so that you might understand why he's so excited right now. Since science is beginning to underline what he thinks with regard to our origins, no small matter, our origins, right? So science is now underlining everything he's saying, and I'm sure put a big smile on his face, right?
+I don't know if you understand the significance of what you just heard, but I'd call a friend and have him listen to a replay, and I'd certainly be in tune for the next half hour. Then comes Dannion Brinkley. I'm Art Bell. Or then you go to my website, as always, `www.artbell.com`. Go to tonight's guest info, and you can go to Zecharia's website. You can read about everything he just told you and a whole lot more, so that you might understand why he's so excited right now. Since science is beginning to underline what he thinks with regard to our origins, no small matter, our origins, right? So science is now underlining everything he's saying, and I'm sure put a big smile on his face, right?
 
 [00:21:20] Zecharia Sitchin:  
 You asking me? What I'm telling you?
@@ -212,10 +212,10 @@ You asking me? What I'm telling you?
 I can hear the smile. That's good enough, and you don't get that very often on radio.
 
 [00:21:28] Zecharia Sitchin:  
-People say that I never, whenever they want take a picture of me at my lectures or seminars, they say you never smile.
+People say that I never- whenever they want to take a picture of me at my lectures or seminars, they say, "You never smile."
 
 [00:21:37] Art Bell:  
-Also, the next time someone wants
+Oh, so the next time someone wants-
 
 [00:21:39] Zecharia Sitchin:  
 Now I'm smiling.
@@ -227,16 +227,16 @@ The next time you want a good picture of Zecharia, you bring a copy of the New Y
 That's a good idea.
 
 [00:21:48] Art Bell:  
-What do you think, Zecharia? That would happen if the Anunnaki came back? What would there be in their intention be for us now?
+What do you think, Zecharia, that would happen if the Anunnaki came back? What would their intention be for us now?
 
 [00:22:01] Zecharia Sitchin:  
-Well, this is I of course pondered that question many times. Now, not only if they come, when they come, etc. Now we have to go back to because I keep telling people who come to hear me. And by the way, if I may say this, Art, on my website, any forthcoming lectures or seminars will be listed so people can look it up, or they can write to me at my P.O. Box 577, New York, New York 10185.
+Well, this is- I, of course, pondered that question many times. Now, not only if they come, when they come, etc. Now we have to go back to- because I keep telling people who come to hear me. And by the way, if I may say this, Art, on my website, any forthcoming lectures or seminars will be listed so people can look it up, or they can write to me at my P.O. Box 577, New York, New York 10185.
 
 [00:22:39] Art Bell:  
 Wait, wait, wait, wait! That's too fast.
 
 [00:22:41] Zecharia Sitchin:  
-New York's 577.
+P.O. Box 577.
 
 [00:22:44] Art Bell:  
 Right.
@@ -263,55 +263,55 @@ I would imagine a lot of people would write to you, just to have a letter from y
 That's fine. Thank you. I think if people take the time, if they read my books and think about them and take the time to write a letter to me, and I'll write a letter to respond.
 
 [00:23:19] Art Bell:  
-Well,
+Well-
 
 [00:23:21] Zecharia Sitchin:  
-So I really believe, and I keep stressing that that the past is the future. You know, though my writings are rooted really in the Old Testament, but I'm familiar with the New Testament, and especially the Book of Revelation, which repeats what the Hebrew prophets said that the first things shall be the last things, and the last things are the first things. Alpha.
+So I really believe, and I keep stressing that the past is the future. You know, though my writings are rooted really in the Old Testament, but I'm familiar with the New Testament, and especially the Book of Revelation, which repeats what the Hebrew prophets said, that the first things shall be the last things, and the last things are the first things. Alpha.
 
 [00:23:51] Art Bell:  
 What is that? What do you think that means?
 
 [00:23:53] Zecharia Sitchin:  
-That means that things are cyclical, and what happened in the past will be repeated, and what we know is that in one instance, and that was the great flood, the deluge. According to the Bible, God decided that mankind did not turn out right, was evil, was whatever, and said, "We will use the opportunity of this deluge that the earth will be flooded to wipe mankind off the face of the earth." And then eight verses later, it says that the same God said, "Well, let me save mankind by telling a guy called Noah to build the ark and to take with him this and do this and do that and so that life on Earth and mankind will not perish."
+That means that things are cyclical, and what happened in the past will be repeated, and what we know is that in one instance, and that was the Great Flood, the Deluge, according to the Bible, God decided that mankind did not turn out right, was evil, was whatever, and said, "We will use the opportunity of this deluge that the earth will be flooded to wipe mankind off the face of the earth." And then, eight verses later, it says that the same God said, "Well, let me save mankind by telling a guy called Noah to build the ark and to take with him this and do this and do that and so that life on Earth and mankind will not perish."
 
 [00:24:50] Art Bell:  
-Yes, except that of course there was no admittance to two Nephilim on under the ark.
+Yes, except that, of course, there was no admittance to two Nephilim onto the ark.
 
 [00:24:58] Zecharia Sitchin:  
-Well, so so the more detailed tales of the Sumerians on which this biblical tale is based say that there were two two leaders. One was named Enlil, meaning Lord of the Command, who was the strict one, and one was Enki, Lord of Earth, who was the chief scientist and was involved in that very genetic engineering which we discussed in the first part of this program. And each time the strict one said mankind is no good, it didn't turn out right. They proliferate too much. They are evil, etc., etc. And I think you will agree with me that especially in the last century there was enough evil to justify mankind's being punished. The other one, Enki, said no, no, no. These are they're really us. He said, you know, they are our genes. We intermarried with them. Many of their offspring are us. We cannot destroy them. Now, who is the leader now? If it's Enlil, I'm serious.
+Well, so the more detailed tales of the Sumerians on which this biblical tale is based say that there were two leaders. One was named Enlil, meaning Lord of the Command, who was the strict one, and one was Enki, Lord of Earth, who was the chief scientist and was involved in that very genetic engineering which we discussed in the first part of this program. And each time the strict one said, "Mankind is no good, it didn't turn out right. They proliferate too much. They are evil," etc., etc. And I think you will agree with me that especially in the last century there was enough evil to justify mankind's being punished. The other one, Enki, said, "No, no, no. These are- they're really us." He said, "You know, they are our genes. We intermarried with them. Many of their offspring are us. We cannot destroy them." Now, who is the leader now? If it's Enlil, I'm serious.
 
 [00:26:17] Art Bell:  
 I know you're serious, and you're talking about if they come back.
 
 [00:26:21] Zecharia Sitchin:  
-Yes, if he is the leader, and he leads the group that that you know pays us the next visit, and he may say, I told you so, I told you so. They are evil. They are no good. Let's be done with them. If it's Enki, he may say, Well, you know, some are bad, some are good, but after all, they are our creations. We are responsible for creating them. We gave them civilization. If they know how to use nuclear weapons, we taught them because we used we the Anunnaki used nuclear weapons in the fights between us around four thousand years ago, so so now mankind also knows how to do it. So I really don't know who the leader is, and it may go either way.
+Yes, if he is the leader, and he leads the group that, you know, pays us the next visit, and he may say, "I told you so. I told you so. They are evil. They are no good. Let's be done with them." If it's Enki, he may say, "Well, you know, some are bad, some are good, but after all, they are our creations. We are responsible for creating them. We gave them civilization." If they know how to use nuclear weapons, we taught them because we used- we, the Anunnaki, used nuclear weapons in the fights between us around 4,000 years ago, so now mankind also knows how to do it. So I really don't know who the leader is, and it may go either way.
 
 [00:27:14] Art Bell:  
-You know, Zecharia, it's a little like being a Palestinian and watching for the next Israeli election, huh? Understand? Another word.
+You know, Zecharia, it's a little like being a Palestinian and watching for the next Israeli election, huh? Understand what I mean?
 
 [00:27:25] Zecharia Sitchin:  
-Yes, I see. So you got it. You can think of many examples, but who knows? I really don't.
+Yes, I see. So you got it. In other words, you can think of many examples, but who knows? I really don't.
 
 [00:27:32] Art Bell:  
-That's particularly good one, though. And of course, Palestinians right now are finding out the last election was probably the guys who would have erased Earth. Anyway,
+That's a particularly good one, though. And of course, Palestinians right now are finding out the last election was probably the guys who would have erased Earth. Anyway-
 
 [00:27:44] Zecharia Sitchin:  
-Well, that's what. Without getting into politics, they didn't take the best offer that was given to them.
+Well, that's what- without getting into politics, they didn't take the best offer that was given to them.
 
 [00:27:51] Art Bell:  
-So anyway, that yes, but the point is, we have to. One wouldn't one safely, maybe not safely, but could one presume that there has been a continuing spiritual evolution for even the Anunnaki, politically and socially, in all this time, and as we are evolving spiritually, and that perhaps they would be kind to us.
+So anyway, that- yes, but the point is, we have to- one- wouldn't one safely, maybe not safely, but could one presume that there has been a continuing spiritual evolution for even the Anunnaki, politically and socially, in all this time, and as we are evolving spiritually, and that perhaps they would be kind to us?
 
 [00:28:21] Zecharia Sitchin:  
-Could be well, you know, if you really trace, as you know, from that very first book that was really the cornerstone, The 12th Planet. There are eight by now. The latest being the Cosmic Code, which really deals with the encoded messages in the biblical text. And I point out there that that the way we run on our computer digitally is the way the code is in the Bible, because the letters are really representing numbers. So there is definitely been an evolution among them too. First of all, because those who were here represented several generations. There were those who originally just came from their planet, and many went back. Some stayed. Then they had children and offspring. Then there was the intermarriage before the deluge. Then there were other so-called demigods. The second book that I wrote, The Stairway to Heaven, deals with the search for immortality. The so-called demigods, be it Sumerian or Egyptian, believed that they are entitled to the longevity of the so-called gods with a small G. So there were many. They were not uniform. You're quite right in pointing that out.
+Could be. Well, you know, if you really trace, as you know, from that very first book that was really the cornerstone, The 12th Planet. There are eight by now. The latest being The Cosmic Code, which really deals with the encoded messages in the biblical text. And I point out there that that the way we run our computer digitally is the way the code is in the Bible, because the letters are really representing numbers. So there is definitely been an evolution among them too. First of all, because those who were here represented several generations. There were those who originally just came from their planet, and many went back. Some stayed. Then they had children and offspring. Then there was the intermarriage before the deluge. Then there were other so-called demigods. The second book that I wrote, The Stairway to Heaven, deals with the search for immortality. The so-called demigods, be it Sumerian or Egyptian, believed that they are entitled to the longevity of the so-called gods with a small G. So there were many. They were not uniform. You're quite right in pointing that out.
 
 [00:29:57] Art Bell:  
-Zecharia, wouldn't this be an important consideration now that we have unraveled the human genome. Wouldn't it be a sort of a race to see if we could begin manipulating our own genetic code before the Anunnaki return?
+Zecharia, wouldn't this be an important consideration? Now that we have unraveled the human genome, wouldn't it be a sort of a race to see if we could begin manipulating our own genetic code before the Anunnaki return?
 
 [00:30:16] Zecharia Sitchin:  
 Well, first of all, I want to say that as far as cloning is concerned, that what we can do, we will do. No, no, no, Lord, nobody will stop us.
 
 [00:30:29] Art Bell:  
-Yeah, but forget clones for a second. Think about just manipulation of our genetic. In other words, if we were originally designed by the Anunnaki as gold miners, and they would have designed our genetics so that we weren't as smart as we might be, we use 10 percent of our brain, I'm told. So if we're able to manipulate our own genetic code, by the time they get back, we could be well a whole new species. And then, we could meet them on their own ground.
+Yeah, but forget clones for a second. Think about just manipulation of our genetic- in other words, if we were originally designed by the Anunnaki as gold miners, and they would have designed our genetics so that we weren't as smart as we might be, we use 10% of our brain, I'm told. So if we're able to manipulate our own genetic code, by the time they get back, we could be, well, a whole new species. And then, we could meet them on their own ground.
 
 [00:30:59] Zecharia Sitchin:  
 Well, aren't we trying to do that already by trying to get to Mars? And each time we get frustrated there.
@@ -320,13 +320,13 @@ Well, aren't we trying to do that already by trying to get to Mars? And each tim
 Well, we have a new mission on the way now. You know.
 
 [00:31:10] Zecharia Sitchin:  
-Yeah, I know. Well, it will take us about two three years to get there. But Mars is really the best example to point to and to discuss the issue that you just raised, because there is absolutely clear, photographic and other evidence that there are remains of artificial structures on Mars.
+Yeah, I know. Well, it will take us about two, three years to get there. But Mars is really the best example to point to and to discuss the issue that you just raised, because there is absolutely clear, photographic and other evidence that there are remains of artificial structures on Mars.
 
 [00:31:37] Art Bell:  
 Oh, you have seen the new photographs.
 
 [00:31:40] Zecharia Sitchin:  
-Yeah, I've seen the new photographs. And
+Yeah, I've seen the new photographs. And-
 
 [00:31:43] Art Bell:  
 Have you been hearing what Sir Arthur Clarke has been saying?
@@ -338,16 +338,16 @@ Yes.
 Uh huh.
 
 [00:31:48] Zecharia Sitchin:  
-And Tom Van Flandern and others. And the Mars not only had a little water, had actual seas and lakes, and had an atmosphere and was habitable.
+And Tom Van Flandern and others. And Mars not only had a little water, had actual seas and lakes, and had an atmosphere and was habitable.
 
 [00:32:06] Art Bell:  
 That's right.
 
 [00:32:07] Zecharia Sitchin:  
-And the question is, you know, even those like Arthur Clarke or Tom Van Flandern and others, who you know, who are on the establishment side of the fence, say, look, these are not artificial structures. This is these are not natural structures. These are artificial. These are man-made, etc. They all stop at some threshold, and the question is: so if they are not natural, who
+And the question is, you know, even those like Arthur Clarke or Tom Van Flandern and others, who, you know, who are on the establishment side of the fence, say, "Look, these are not artificial structures. This is- these are not natural structures. These are artificial. These are man-made," etc. They all stop at some threshold, and the question is: so if they are not natural, who-
 
 [00:32:45] Art Bell:  
-Who
+Who-
 
 [00:32:47] Zecharia Sitchin:  
 Built them? Who erected them?
@@ -356,7 +356,7 @@ Built them? Who erected them?
 Yes, of course.
 
 [00:32:50] Zecharia Sitchin:  
-And everyone, and this goes to the same article in the New York Times. Everyone, when they see the word extraterrestrial, they get frightened.
+And everyone, and this goes to the same article in the New York Times. Everyone, when they see the word "extraterrestrial," they get frightened.
 
 [00:33:02] Art Bell:  
 Yes.
@@ -368,19 +368,19 @@ Why?
 Well, I don't know. But here's an even better question: If we really do go to Mars, or our next probe finds evidence, absolute evidence of life, large life, as Sir Arthur Clarke said, perhaps even old life. It doesn't matter. It's going to be very important news. And will it get into the same New York Times that removed a sentence about aliens? In other words, would we be told?
 
 [00:33:38] Zecharia Sitchin:  
-Well, you and I know that that so much is already known and is not being told. I've tried to, for example, in my book Genesis Revisited, I discuss the existence that time hardly known now. Maybe more people know about it. That after some discoveries made in 1983, and the meetings between President Reagan and Gorbachev, a international commission was established under the U.S. State Department, but including representatives from all major powers. And its mission, as expressed in a document called the Declaration of Principles, was how. Delay for 48 hours the news that a contact has been made with an alien intelligence?
+Well, you and I know that so much is already known and is not being told. I've tried to- for example, in my book Genesis Revisited, I discuss the existence, at that time hardly known, now maybe more people know about it, that after some discoveries made in 1983, and the meetings between President Reagan and Gorbachev, an international commission was established under the U.S. State Department, but including representatives from all major powers. And its mission, as expressed in a document called the Declaration of Principles, was how to delay for 48 hours the news that a contact has been made with an alien intelligence.
 
 [00:34:40] Art Bell:  
 48 hours.
 
 [00:34:41] Zecharia Sitchin:  
-Now, you know, if you ask, you know, the officials, them, and they say, "Is there another intelligence in the universe?" They say, "Well, probably yes, but you know, with so many billions of stars and planets and galaxies and all that, but this is light years away. You know, the chance of communication is is nil. Now, if this is so, what is the point in delaying the news for 48 hours?
+Now, you know, if you ask, you know, the officials, them, and they say, "Is there another intelligence in the universe?" They say, "Well, probably yes, but you know, with so many billions of stars and planets and galaxies and all that, but this is light years away. You know, the chance of communication is nil." Now, if this is so, what is the point in delaying the news for 48 hours?
 
 [00:35:13] Art Bell:  
-That's a very good point, and I'm
+That's a very good point, and I'm trying to-
 
 [00:35:16] Zecharia Sitchin:  
-Trying to. And I give in my book Genesis Revisited the text of that summary document signed by all those concerned a few years ago.
+And I give in my book Genesis Revisited the text of that summary document signed by all those concerned a few years ago.
 
 [00:35:27] Art Bell:  
 Gee, what would you do with 48 hours if you had it? Anyway, I can't think what you would do. Maybe you'd get the military out in the streets. I don't know. That'd be about the best you could do.
@@ -404,28 +404,28 @@ Well, you might have to. I mean, the only way is really to treat it as a joke, r
 48 hours. I've interviewed the people who run SETI many times, and they have always denied that there would be any delay at all. And I've gone round and round and round with them about that. Listen, I want to ask you, Zecharia, before we run out of time, did you pick up the telephone and call up the New York Times and say, "Hey, guys, what happened to that sentence?"
 
 [00:36:45] Zecharia Sitchin:  
-No,
+No.
 
 [00:36:46] Art Bell:  
 You didn't.
 
 [00:36:47] Zecharia Sitchin:  
-No, first of all, I'll tell you that when I saw that when I read it for the first time, when I read the release, you know, release on their website was the first thing I read,
+No, first of all, I'll tell you the truth. When I saw that- when I read it for the first time, when I read the release, you know, release on their website was the first thing I read.
 
 [00:37:03] Art Bell:  
 Right?
 
 [00:37:04] Zecharia Sitchin:  
-And I saw this extraterrestrial, and I thought, this is a wow, wow, wow, you know, on the front page of the New York Times,
+And I saw this "extraterrestrial," and I thought, "This is a wow, wow, wow," you know, on the front page of the New York Times.
 
 [00:37:11] Art Bell:  
 Yeah.
 
 [00:37:12] Zecharia Sitchin:  
-And then others called me and said, "Hey, did you see that?" They say maybe it's even an extraterrestrial intelligence that is the so called the great designer, etc., etc. And then before, when I eventually the papers the document I mean there's so much more to talk about so I have to do it another time all the papers and this including the front page and I'm looking for that sentence and I don't see it to myself what did I imagine it what about all those who called me about it and then I read word for word comparing paragraph five and I see that on my front page the city late city edition it just continues as if those words possibly involving extraterrestrial intelligence were never in the text so this revelation came to me as I was preparing for this interview with you tonight.
+And then others called me and said, "Hey, did you see that?" They say maybe it's even an extraterrestrial intelligence that is the so-called, the great designer, etc., etc. And then before, when I arranged the papers, the document- I mean, there's so much more to talk about, so I'm going to have to do it another time. All the papers in this, including the front page, and I'm looking for that sentence and I don't see it. To myself, "What, did I imagine it? What about all those who called me about it?" And then I read word for word, comparing paragraph five, and I see that on my front page, the city- Late City Edition, it just continues as if those words "possibly involving extraterrestrial intelligence" were never in the text. So this revelation came to me as I was preparing for this interview with you tonight.
 
 [00:38:23] Art Bell:  
-That passed, huh? My. Well, so they even had time to call them up. I then will you do that?
+That passed, huh? My. Well, so they haven't had time to call them up. I- then will you do that?
 
 [00:38:31] Zecharia Sitchin:  
 I don't think I'll call them up. No.
@@ -437,10 +437,10 @@ Well, well, some of my listeners will.
 That's up to them. But I suggest that they look up the New York Times website from April 8, 2001.
 
 [00:38:48] Art Bell:  
-Yes,
+Yes, and then compare it to the-
 
 [00:38:48] Zecharia Sitchin:  
-And then compare it to the and then compare paragraph five to the latest. But some people who called me had a version of the New York Times which had that those you know, crucial words.
+And then compare paragraph five to the latest. But some people who called me had a version of the New York Times which had that- those, you know, crucial words.
 
 [00:39:02] Art Bell:  
 So it was between editions that these words just somehow disappeared.
@@ -458,7 +458,7 @@ Maybe there'd be a correction.
 Well, at the very least, if you don't call, I guarantee you, a lot of my listeners will. Zecharia Sitchin, as always, it is an incredible pleasure to have you here. And every time you're here for one hour, I always say, "Hey, Zecharia, how come I always only get one hour?" And you always say, "Oh, Art, next time we'll have more time."
 
 [00:39:43] Zecharia Sitchin:  
-Well, you know, there is the time difference. Yeah. It's already two a.m. in New York.
+Well, you know, there is the time difference. Yeah. It's already 2 a.m. in New York.
 
 [00:39:50] Art Bell:  
 Well, say the words anyway.
@@ -467,10 +467,10 @@ Well, say the words anyway.
 And I'm not as young as you are.
 
 [00:39:54] Art Bell:  
-I know, but say the words anyway. Say sometime Art will do a longer show.
+I know, but say the words anyway. Say, "Sometime, Art, we'll do a longer show."
 
 [00:39:59] Zecharia Sitchin:  
-Sometime Art will do a longer show.
+Sometime, Art, we'll do a longer show.
 
 [00:40:01] Art Bell:  
 Good night.
@@ -482,10 +482,16 @@ Good night.
 Good night, Zecharia. Well, that was something. That was really something, folks. We invite you to do your own comparison with regard to what the New York Times did. As always, think for yourself. I'm Art Bell. This is Coast to Coast.
 
 [00:40:39] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:44] Art Bell:  
-If for any reason at all you missed the last hour with Zecharia Sitchin, find a computer and go listen to it. That's all I can say about Zecharia Sitchin. It was an incredible hour, and we've got incredible hours coming up. You're about to speak with a man. Listen to a man who was dead. You talk about NDEs. Dannion Brinkley was dead for 20 minutes, 20 minutes, and he had incredible, incredible experiences. He acquired incredible powers that I know personally to be absolutely real, even annoying at times, but real. And everything that happened to him is real. We're going to tell Dannion's story because I know a lot of you may never have heard it. Maybe the person longest dead in the way he was killed to come back, and he's got a lot to say about it. Dannion Brinkley, coming up next. Now that sound is most appropriate on every program, but perhaps never more appropriate than as I bring on Dannion Brinkley, Dan. Hi.
+If for any reason at all you missed the last hour with Zecharia Sitchin, find a computer and go listen to it. That's all I can say about Zecharia Sitchin. It was an incredible hour, and we've got incredible hours coming up. You're about to speak with a man. Listen to a man who was dead. You talk about NDEs. Dannion Brinkley was dead for 20 minutes.
+
+[00:42:16] Ross Mitchell:  
+Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+
+[00:43:21] Art Bell:  
+20 minutes, and he had incredible, incredible experiences. He acquired incredible powers that I know personally to be absolutely real, even annoying at times, but real. And everything that happened to him is real. We're going to tell Dannion's story because I know a lot of you may never have heard it. Maybe the person longest dead in the way he was killed to come back, and he's got a lot to say about it. Dannion Brinkley, coming up next. Now, that sound is most appropriate on every program, but perhaps never more appropriate than as I bring on Dannion Brinkley. Dan, hi.
 
 [00:44:17] Dannion Brinkley:  
 Hi, Art.
@@ -503,10 +509,10 @@ Wasn't that something with Zecharia?
 You know, Zecharia and I both travel with abas and visions. So through the years, I've had a chance to sit and listen to him, and to see the thrill about how Zecharia has looked at this through the years, and to have that kind of endorsement, and it makes more sense than anything else we've ever heard.
 
 [00:44:41] Art Bell:  
-I just got a fast blast from David in Berkeley, California, who just went and checked what Zecharia said, and he says, I just checked the New York Times story, and they did have the all important words "extraterrestrial intelligence exorcised." So already the listeners are checking, and it's true.
+I just got a fast blast from David in Berkeley, California, who just went and checked what Zecharia said, and he says, "I just checked the New York Times story, and they did have the all-important words 'extraterrestrial intelligence' exorcised." So already the listeners are checking, and it's true.
 
 [00:45:01] Dannion Brinkley:  
-But the whole joy of just listening to Zecharia, the analogy that you made of the Palestinians and the Israelis was absolutely brilliant, politically also. Oh, to compliment you on that, Art, and now, but we left out when that final 3,600-year period is coming into play, this planet that they're searching for, and if it's the same as he was talking, like the Mayan calendar, then it fits into a lot of the stuff that we're in the boxes of knowledge.
+But the whole joy of just listening to Zecharia, the analogy that you made of the Palestinians and the Israelis was absolutely brilliant, politically also. Oh, to compliment you on that, Art, and now, but we left out when that final 3,600-year period is coming into play, this planet that they're searching for, and if it's the same as he was talking, like the Mayan calendar, then it fits into a lot of the stuff that were in the boxes of knowledge.
 
 [00:45:30] Art Bell:  
 The box. Oh, we'll get to the boxes of knowledge. That's kind of rushing the story a little, but yeah, you're right. Of course. Where are you now? Are you at home?
@@ -524,7 +530,7 @@ You've been here since 1757.
 You mean like your family tree?
 
 [00:45:55] Dannion Brinkley:  
-Yeah, this house we built. This house we bought this land in 1757. Built the house in 1804.
+Yeah, this house. We built this house. We bought this land in 1757. Built the house in 1804.
 
 [00:46:02] Art Bell:  
 The whole area is so, I don't know, early America beautiful. I mean, it's just a beautiful place where you live, and so very different than where I am here in the desert.
@@ -533,7 +539,13 @@ The whole area is so, I don't know, early America beautiful. I mean, it's just a
 Oh yeah, and the wind's not blowing. It's like 80 degrees here.
 
 [00:46:15] Art Bell:  
-It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right. Well, lightning. Yeah. Yeah. Well. Hey, did you like? Did you like my little? Or maybe you didn't like. I don't know. When you hear that sound, does that have a sort of a mental effect on you?
+It's 80 there? Uh-huh. We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right.
+
+[00:46:23] Dannion Brinkley:  
+When it's not lightning.
+
+[00:46:25] Art Bell:  
+Yeah. Yeah. Well, hey, did you like my little- or maybe you didn't like it? I don't know. When you hear that sound, does that have a sort of a mental effect on you?
 
 [00:46:38] Dannion Brinkley:  
 Absolutely, it does.
@@ -560,16 +572,16 @@ Eric Roberts.
 Eric Roberts played you in the movie. Yeah.
 
 [00:47:03] Dannion Brinkley:  
-Yeah. And if you see it, if you can get a copy of it in Japanese, this was on the Fox Television Network, Art, and it went probably into 70 countries. It's seen by 100 million people all over the world, and someone sent me a copy of it dubbed in Japanese, and it is-it's really good to watch me speak in Japanese.
+Yeah. And if you see it, if you can get a copy of it in Japanese, this was on the Fox Television Network, Art, and it went probably into 70 countries. It's seen by 100 million people all over the world, and someone sent me a copy of it dubbed in Japanese, and it's really good to watch me speak in Japanese.
 
 [00:47:24] Art Bell:  
-Well, for most people, Dan, the thrill wouldn't be there. They, you know, they'd want to hear the story, and the story is really interesting. I mean, here you are, grown up in a real small southern town, and you were-well, anyway, the movie certainly made you. Who was
+Well, for most people, Dan, the thrill wouldn't be there. They, you know, they'd want to hear the story, and the story is really interesting. I mean, here you are, growing up in a real small Southern town, and you were- well, anyway, the movie certainly made you-
 
 [00:47:42] Dannion Brinkley:  
-I, Art?
+Who was I, Art?
 
 [00:47:43] Art Bell:  
-You were. Without the town bully.
+You were the town bully.
 
 [00:47:45] Dannion Brinkley:  
 Absolutely.
@@ -587,10 +599,10 @@ The biggest, baddest.
 Tried to be.
 
 [00:47:51] Art Bell:  
-Well, I mean, if his portrayal was even half accurate. Nowhere
+Well, I mean, if his portrayal was even half accurate-
 
 [00:47:56] Dannion Brinkley:  
-Near.
+Nowhere near.
 
 [00:47:57] Art Bell:  
 You were a miserable lump.
@@ -602,25 +614,25 @@ Ah, yeah, a complete jerk. I mean, you grow up in South Carolina. You know, we'r
 Don't be blaming it on South Carolina.
 
 [00:48:08] Dannion Brinkley:  
-Well, but you got it. You roll back 50 years, and in 50 years, you know, you grew up and down here 50 years ago, 1950. I'm 50 years old, and after and this took place 25 years, and in the years before that, you know, down here in the Deep South, the Bible Belt, everybody goes to hell down here, Art, and you never really get a religious kind of perspective that opens up a spiritual place. So sometimes you either fall for it and you're an evil sinner, or sometimes you begin to just really look at the aspects of what religion is. And I never could find too much to it. I tried to understand it earlier, but what I understand is you could talk to them for a few minutes, and hope they're going to do right, or you could knock the fire out of them and see to it that they did right. And I developed this from the time I was in the third or fourth or fifth grade. You know, I'm six foot four, weigh 240 pounds, and I learned how to fight. And the way I got attention and the way I had people to pay attention to me was that I was a tough guy. You know, I grew up all the way through that. I grew up in. By the time I played fourteen and fifteen, I played sports, and I really loved to knock the fire out of people and listen to the radio show the next morning.
+Well, but you got it. You roll back 50 years, and in 50 years, you know, you grew up and down here 50 years ago, 1950. I'm 50 years old, and after- and this took place 25 years, and in the years before that, you know, down here in the Deep South, the Bible Belt, everybody goes to hell down here, Art, and you never really get a religious kind of perspective that opens up a spiritual place. So sometimes you either fall for it and you're an evil sinner, or sometimes you begin to just really look at the aspects of what religion is. And I never could find too much to it. I tried to understand it earlier, but what I understand is you could talk to them for a few minutes, and hope they're going to do right, or you could knock the fire out of them and see to it that they did right. And I developed this from the time I was in the third or fourth or fifth grade. You know, I'm six foot four, weigh 240 pounds, and I learned how to fight. And the way I got attention and the way I had people to pay attention to me was that I was a tough guy. You know, I grew up all the way through that. I grew up in- by the time I played 14 and 15, I played sports, and I really loved to knock the fire out of people and listen to the radio show the next morning.
 
 [00:49:22] Art Bell:  
-Yeah, I'm told actually that people in your town will still tell stories about what a lout you were.
+Yeah, I'm told, actually, that people in your town will still tell stories about what a lout you were.
 
 [00:49:27] Dannion Brinkley:  
 You've been here and heard them.
 
 [00:49:29] Art Bell:  
-Yeah, well, I know,
+Yeah, well, I know.
 
 [00:49:31] Dannion Brinkley:  
-You know, but it's I can't help that this is who I was and what I try to bring to the table is in point, you know, being fifty years old like so many baby boomers. Here's just one story, and I started out with no idea about any of this stuff. I wouldn't, you know, you are interesting, Art Bell, but people talking about near death experiences down here, and no one had ever spoken about it, and Art and you didn't exist in the world of what you now talk about, and Raymond Moody hadn't written the book and Life After Life, which is now in its 25th year, 1975. I found out sports, and then I found out ballroom brawling, and then I discovered the Marine Corps, where you could, you know, they even taught you how to shoot people.
+You know, but it's- I can't help that. This is who I was. And what I try to bring to the table is in point, you know, being 50 years old, like so many baby boomers. Here's just one story, and I started out with no idea about any of this stuff. I wouldn't, you know, you are interesting, Art Bell, but people talking about near death experiences down here, and no one had ever spoken about it, and, Art, and you didn't exist in the world of what you now talk about, and Raymond Moody hadn't written the book Life After Life, which is now in its 25th year, 1975. I found out sports, and then I found out ballroom brawling, and then I discovered the Marine Corps, where you could, you know, they even taught you how to shoot people.
 
 [00:50:11] Art Bell:  
-Yeah,
+Yeah.
 
 [00:50:12] Dannion Brinkley:  
-And to get that same release,
+And to get that same release.
 
 [00:50:14] Art Bell:  
 And you did?
@@ -635,13 +647,13 @@ I mean, did some pretty dark stuff in the service, didn't you?
 Well, after out of the service, I mean, the service was only a training ground to bring you into whatever kind of program that they were working with at that time.
 
 [00:50:29] Art Bell:  
-Well, it's made you. It made you more proficient.
+Well, it's made you- it made you more proficient.
 
 [00:50:32] Dannion Brinkley:  
 Oh yeah, it gave and it gave me the thrill of a precision of executing where I would overpower an enemy at six hundred yards.
 
 [00:50:41] Art Bell:  
-Yeah,
+Yeah.
 
 [00:50:42] Dannion Brinkley:  
 You know, it was a wonderful, wonderful thing when the 700 Remington with a 3.9 scope replaced, especially a Douglas board barrel replaced the M1D, and sometimes you used a 1903A4 Springfield as a sniper, but the 700 Remington with that 3.9 Redfield scope brought in a whole new era. How much damage you could do at 800 yards.
@@ -650,7 +662,7 @@ You know, it was a wonderful, wonderful thing when the 700 Remington with a 3.9 
 At 50 years old, not that I want to bring us forward very long, just for a moment though. But at 50 years old, knowing what you did, how often do you reflect, and do you feel guilt? Do you have remorse for all of that now?
 
 [00:51:25] Dannion Brinkley:  
-Jesus Christ, yes. I have to have remorse. You know, my basic personality, all these near death experiences just tend to bend it a little. You know, I still have the basic personality, but all right, you couldn't have done what I did. You can't go back and look at it, even without the near death experiences. As I've matured, you can't go back and not, no matter what you've been through, and see some of the things you did. Because I was a, God have mercy. I mean, I did some things knowing when we get through what happened in the near death experience. But I did some stuff that you know, it was horrible. But it didn't really matter, or was not too bad because of my intent. You know what I was really doing it for. I protected, but you know, in the course of doing that, like anything that does with war or just base of aggressive testosterone or anger or frustration with loss of friends or companions, you did some pretty horrible stuff.
+Jesus Christ, yes. I have to have remorse. You know, my basic personality, all these near death experiences just tend to bend it a little. You know, I still have the basic personality, but all right, you couldn't have done what I did. You can't go back and look at it, even without the near death experiences. As I've matured, you can't go back and not, no matter what you've been through, and see some of the things you did. Because I was a- God have mercy. I mean, I did some things knowing when we get through what happened in the near death experience. But I did some stuff that, you know, it was horrible. But it didn't really matter, or was not too bad because of my intent. You know, what I was really doing it for, protecting. But, you know, in the course of doing that, like anything that does with war or just basic aggressive testosterone or anger or frustration with the loss of friends or companions, you did some pretty horrible stuff.
 
 [00:52:19] Art Bell:  
 Yeah.
@@ -671,7 +683,7 @@ Well, you start.
 I would have never made it back.
 
 [00:52:42] Art Bell:  
-Yeah, but I mean, no matter what happens to you begin to reflect on your life and the things that you've done that you're sorry for, and it's just a you know kind of a natural process, I guess, as you get older, you begin to do that. But in your case, you had a lot of help. All right, you had a massive NDE. Tell people when and how. Tell that story, please.
+Yeah, but I mean, no matter what happens to you, you begin to reflect on your life and the things that you've done that you're sorry for, and it's just a, you know, kind of a natural process, I guess, as you get older, you begin to do that. But in your case, you had a lot of help. All right, you had a massive NDE. Tell people when and how. Tell that story, please.
 
 [00:53:04] Dannion Brinkley:  
 Well, when it all began, you're talking about a Type A personality, tough guy. I mean, and built his whole life on how much he thought he could intimidate people, and his religion was, you know, whatever anybody hired me to do at that particular time in my life.
@@ -692,7 +704,7 @@ And I was sitting talking on the telephone one evening in 1975, and I was hit in
 Hit straight on the head.
 
 [00:53:41] Dannion Brinkley:  
-Yeah, came straight, followed the phone line down and hit me straight just above the, just above where the phone receiver was. It went down my neck, then hit my neck, went down my spine, welded the nails of the heels of my shoes to the floor.
+Yeah, it came straight, followed the phone line down and hit me straight just above where the phone receiver was. It went down my neck, then hit my neck, went down my spine, welded the nails of the heels of my shoes to the floor.
 
 [00:53:56] Art Bell:  
 Welded the nails. Nails. Welded the nails right to the floor.
@@ -710,19 +722,19 @@ Well, they estimated that it was 180,000 volts that had passed through that line
 Well, there were enough amperes. If it welded after going through your body, if it welded nails to the floor nails or to the floor,
 
 [00:54:35] Dannion Brinkley:  
-Yeah,
+Yeah.
 
 [00:54:36] Art Bell:  
 Then there was plenty of amperage there because that's exactly what it takes to do that is amperage.
 
 [00:54:41] Dannion Brinkley:  
-Exactly. It burned all the hair off my you know off my body. You know that story. It burnt the sides of my neck. It put this pattern across my skin.
+Exactly. It burned all the hair off my, you know, off my body. You know that story. It burnt the sides of my neck. It put this pattern across my skin.
 
 [00:54:49] Art Bell:  
-Yeah, hair actually, hair doesn't still does not grow on you, does it?
+Yeah, hair, actually, hair doesn't- still does not grow on you, does it?
 
 [00:54:53] Dannion Brinkley:  
-Well, I have maybe, you know, in the last six years, I've grown a little hair, but I hadn't have hair on me for years and years and years. It burnt all the follicles. It burnt moved across my skin. It was like electrolysis. It just moved across my skin and then entered. It went all the way down my spine and moved across my skin and burnt the hair off. And then, not the, but only on a small patch on the side of my head. And then it burnt my beard. I had a little beard. It burnt the whole side of the beard off. And then almost all the other hair. But you know, all of a sudden, I go from a place of never even dealing with anything like this to this kind of explosion and the severe, horrendous pain that comes with that. You know, one thing that I can say about the last twenty-five years of my life is I've learned to understand pain. If I was the one who inflicted it, and it was the way, and it was the way to have to balance the fact of the pain that I inflicted, remorse or no remorse, I have definitely, through the course of the last twenty-five years, had some severe pain inflicted on me. I mean, the last place we were when we saw each other was the third near-death experience. So that's another story.
+Well, I have maybe, you know, in the last six years, I've grown a little hair, but I didn't have hair on me for years and years and years. It burnt all the follicles. It burnt- moved across my skin. It was like electrolysis. It just moved across my skin and then entered. It went all the way down my spine and moved across my skin and burnt the hair off. And then, not the- but only on a small patch on the side of my head. And then it burnt my beard. I had a little beard. It burnt the whole side of the beard off. And then almost all the other hair. But you know, all of a sudden, I go from a place of never even dealing with anything like this to this kind of explosion and the severe, horrendous pain that comes with that. You know, one thing that I can say about the last 25 years of my life is I've learned to understand pain. If I was the one who inflicted it, and it was the way to have to balance the fact of the pain that I inflicted, remorse or no remorse, I have definitely, through the course of the last 25 years, had some severe pain inflicted on me. I mean, the last place we were when we saw each other was the third near-death experience. So that's another story.
 
 [00:56:04] Art Bell:  
 That's another story. Let's stay with this one for now.
@@ -734,7 +746,7 @@ So the point was that after this lightning strike and being suspended in the air
 Well, somebody who discovered you?
 
 [00:56:19] Dannion Brinkley:  
-My wife, Sandy. She was standing in the kitchen preparing dinner, and she heard the lightning bolt. And she stepped in the hallway and yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for forty years, he came over because he heard the phone go dead and he heard the thunder.
+My wife, Sandy. She was standing in the kitchen preparing dinner, and she heard the lightning bolt. And she stepped in the hallway and yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for 40 years, he came over because he heard the phone go dead and he heard the thunder.
 
 [00:56:38] Art Bell:  
 Yep.
@@ -755,37 +767,43 @@ Yeah.
 And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out. Not only burning from the inside and out, I could not move. I couldn't see. The lightning had put a ball of fire that went around the room. It burnt my eyes so bad, and here I am, Art.
 
 [00:57:09] Art Bell:  
-I've seen this happen to cartoon characters. You know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous. And it stopped you. Oh. In other words, they found you. They called. What they do?
+I've seen this happen to cartoon characters. You know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous. And it stopped you. Oh. In other words, they found you. They called. What'd they do?
 
 [00:57:24] Dannion Brinkley:  
 Went next door and called the paramedics.
 
 [00:57:25] Art Bell:  
-Called the paramedics. Paramedics. How long did it take them from the time they called? Do you think?
+Called the paramedics. The paramedics, how long did it take them from the time they called, do you think?
 
 [00:57:34] Dannion Brinkley:  
 When you add it all up, from the time I was struck by lightning, which is at 7:05,
 
 [00:57:38] Art Bell:  
-Right,
+Right.
 
 [00:57:39] Dannion Brinkley:  
-To the time they got me to the hospital, which is sometime around 8:30, there is about an hour and fifteen or twenty minutes in there. What I always tell people was dead for 28 minutes, Art, because there is. I could have been dead fifty minutes.
+To the time they got me to the hospital, which is sometime around 8:30, there is about an hour and 15 or 20 minutes in there. What I always tell people was dead for 28 minutes, Art, because there is- I could have been dead 50 minutes.
 
 [00:57:57] Art Bell:  
-You could have been, but I mean, you can document that man. I can document. We're talking about vital signs.
+You could have been, but I mean, you can document that, man.
+
+[00:57:59] Dannion Brinkley:  
+I can document that.
+
+[00:58:00] Art Bell:  
+We're talking about vital signs.
 
 [00:58:01] Dannion Brinkley:  
-The eleven minutes and the seventeen minutes and the eleven minutes with one breath in between those can be documented. You know, there's seventeen minutes, but it could be thirty.
+The 11 minutes and the 17 minutes and the 11 minutes with one breath in between those can be documented. You know, there's 17 minutes, but it could be 30.
 
 [00:58:13] Art Bell:  
 That's a long damn time to be dead.
 
 [00:58:16] Dannion Brinkley:  
-Tell me, tell me,
+Tell me, tell me.
 
 [00:58:16] Art Bell:  
-Long time to be dead. So
+Long time to be dead. So-
 
 [00:58:18] Dannion Brinkley:  
 And listen, dead for 28 minutes, completely paralyzed for six days, partially paralyzed for seven months. Took me two years to learn to walk and feed myself, and I lost more than 52 pounds. Not just a walk in the park.
@@ -794,13 +812,13 @@ And listen, dead for 28 minutes, completely paralyzed for six days, partially pa
 No, not a walk in the park.
 
 [00:58:31] Dannion Brinkley:  
-You know, I'm just knocking you down and getting up and writing the book and telling the story.
+You know, not just knocking you down and getting up and writing the book and telling the story on a TV show.
 
 [00:58:35] Art Bell:  
-No, yeah, I know. TV show. I know, dying. It's dying.
+No, yeah, I know. I know, dying. It's dying.
 
 [00:58:38] Dannion Brinkley:  
-Lost everything, and what I went through in the course of understanding what people go through in the nation of in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, my that wasn't a near death experience. That was a death. A death experience.
+Lost everything, and what I went through in the course of understanding what people go through in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, my- that wasn't a near death experience. That was a death. A death experience.
 
 [00:59:04] Art Bell:  
 Now, slow up for a second, Dan. There was a lady who had a tumor in her brain, and 60 Minutes did a piece on it. It was the most amazing thing you ever saw, actually, it was a bulging blood vessel, is what it was, and there was no way they could operate on her because to do so would have killed her.
@@ -809,10 +827,16 @@ Now, slow up for a second, Dan. There was a lady who had a tumor in her brain, a
 I had three of those.
 
 [00:59:25] Art Bell:  
-So the only way they could figure to operate on her was to drain all of her blood, which allowed this thing that could have burst to deflate, and they reduced her body temperature. They somehow, she was dead. I mean, she was dead. Everything gone, dead. Good night. She was dead. No vital signs. Nothing. They did the entire operation on her brain, fixed it, closed up, put her blood back in her body at an appropriate temperature, and revived her. Now she was gone for nigh on to forty some odd minutes. Then, and at the end of the 60 Minutes piece, they said, "You know, I guess wondering about the whole life thing. Where was she? Where was she for that forty some odd minutes?" Whatever it was, and that's one hell of a question. Where was she? In your case, 28 minutes. Where were you?
+So the only way they could figure to operate on her was to drain all of her blood, which allowed this thing that could have burst to deflate, and they reduced her body temperature. They somehow- she was dead.
+
+[00:59:41] Dannion Brinkley:  
+I mean, she was dead.
+
+[00:59:43] Art Bell:  
+Everything gone, dead. Good night. She was dead. No vital signs. Nothing. They did the entire operation on her brain, fixed it, closed up, put her blood back in her body at an appropriate temperature, and revived her. Now she was gone for nigh on to 40-some-odd minutes, Dan, and at the end of the 60 Minutes piece, they said, "You know, I guess wondering about the whole life thing. Where was she? Where was she for that 40-some-odd minutes?" Whatever it was, and that's one hell of a question. Where was she? In your case, 28 minutes. Where were you?
 
 [01:00:34] Dannion Brinkley:  
-I was lifting out of my body. I went from intense pain, Art, really intense pain, and not really knowing what to do with it, and not being able to move, to all of a sudden floating above myself, and in this blue gray period.
+I was lifting out of my body. I went from intense pain, Art, really intense pain, and not really knowing what to do with it, and not being able to move, to all of a sudden floating above myself, and in this blue-gray period.
 
 [01:00:48] Art Bell:  
 Well, the intense pain, Dan, had to be while you still had some form of consciousness. You had some form for a very short time, obviously.
@@ -824,13 +848,13 @@ Oh, probably six or seven minutes.
 Six or seven? You believe it was that long?
 
 [01:01:02] Dannion Brinkley:  
-I believe that pain. Well, you know, you when you measure pain, it comes. You measure it in nanoseconds, millions of a second, and pain that intense. But I can, when you break it down to those moments, I can go back and remember pain so severe, and then the shift out. I shifted out into the blue gray place. And then I came back into the body. I came back into the body, and this was when Sandy was across me, pounding me on my chest.
+I believe that pain. Well, you know, when you measure pain, it comes. You measure it in nanoseconds, millions of a second, and pain that intense. But I can, when you break it down to those moments, I can go back and remember pain so severe, and then the shift out. I shifted out into the blue-gray place. And then I came back into the body. I came back into the body, and this was when Sandy was across me, pounding me on my chest.
 
 [01:01:33] Art Bell:  
 All right, hold, hold, hold that, and repeat it when we get back. We're going to a break here. It's the bottom of the hour. My guest is Dannion Brinkley. Most of the world knows Dan. If not, keep listening, and you will soon. Saved by the Light, a New York Times bestseller, and many books since. And he's got a lot of things going on now too. And we'll get to all of that. But first, I want you to get the rest of the story about what happened to Dannion. I'm Art Bell. This is Coast to Coast AM. Good morning.
 
 [01:03:11] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:03:46] Art Bell:  
 Try and imagine for a moment being struck directly by lightning, knowing and having six or seven minutes to know that you're in incredible pain and dying, and then out you go. And the next thing you know, somebody's pounding on your chest and you're becoming conscious again. But you know you're still probably a dead person. Somebody's just pounding on your chest. Well, that's where we were with Dan, Dannion Brinkley, and that's where we'll pick up in a moment.
@@ -839,13 +863,13 @@ Try and imagine for a moment being struck directly by lightning, knowing and hav
 Wanna take a ride?
 
 [01:04:25] Art Bell:  
-Already been there, already done that. Time for this. And my big mouth. I started to say that's an inspirational commercial, and I had forgotten that there were more to come. It actually is, though. The way they did that is really cute. All right, now away from cute and back to really, really, extremely serious. And so, Dan, you had several minutes, probably, to think about. I don't know how conscious you were during that period of pain. That six, seven
+Already been there, already done that. Time for this. And my big mouth. I started to say that's an inspirational commercial, and I had forgotten that there were more to come. It actually is, though. The way they did that is really cute. All right, now, away from cute and back to really, really, extremely serious. And so, Dan, you had several minutes, probably, to think about- I don't know how conscious you were during that period of pain. That six, seven-
 
 [01:04:58] Dannion Brinkley:  
 Enormous pain, Art, enormous pain.
 
 [01:05:00] Art Bell:  
-Anything? Were you able to be conscious of anything at all, other than you know the pain and what had just happened to you? In other words, was your consciousness rolling anywhere else? Like, hey, I'm dying.
+Anything? Were you able to be conscious of anything at all, other than, you know, the pain and what had just happened to you? In other words, was your consciousness rolling anywhere else? Like, hey, I'm dying.
 
 [01:05:13] Dannion Brinkley:  
 No, it was trying to analyze the situation. Whenever I thought it was an incoming one on one or 155 millimeter or a mortar. You know, when you hear an incoming, you never think about being struck by lightning.
@@ -854,25 +878,25 @@ No, it was trying to analyze the situation. Whenever I thought it was an incomin
 Yeah, that's right. Sure, you wouldn't think about it.
 
 [01:05:26] Dannion Brinkley:  
-No, right. My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out whether C4 plastique, what kind of weapons grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a shogrenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't. I'm just in that blue gray place, the place that now after the third near death experience, I know a ton of more things about it now.
+No, right. My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out whether C4 plastique, what kind of weapons grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a shogrenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't. I'm just in that blue-gray place, the place that now after the third near death experience, I know a ton of more things about it now.
 
 [01:06:09] Art Bell:  
-So then you weren't viewing your own body. You weren't viewing
+So then you weren't viewing your own body. You weren't viewing the-
 
 [01:06:11] Dannion Brinkley:  
-The. I don't know where it was. Blue gray, dark, and it had this tingling sensation like static electricity.
+I don't know where it was. Blue-gray, dark, and it had this tingling sensation like static electricity.
 
 [01:06:19] Art Bell:  
 Was it like you were floating?
 
 [01:06:20] Dannion Brinkley:  
-Oh yes, absolutely floating. I mean, totally a total different point. Then all of a sudden, I opened my eyes and Sandy straddled across me. And she must have she cleared my air passages because she just finished like a week and a half before that, or two weeks before that, a course in resuscitation.
+Oh yes, absolutely floating. I mean, totally a total different point. Then all of a sudden, I opened my eyes and Sandy straddled across me. And she must have- she cleared my air passages because she just finished like a week and a half before that, or two weeks before that, a course in resuscitation.
 
 [01:06:41] Art Bell:  
 Lucky for you.
 
 [01:06:41] Dannion Brinkley:  
-Oh, you know, all there are no accidents, and so she cleared the passage. She's 105 pounds, and when she raised her, I opened my eyes, and I'm back on fire, from that calm, safe place. I'm back on fire. I can't see, and her hands are gripping, and she's coming down to hit me on my chest again.
+Oh, you know, all- there are no accidents, and so she cleared the passage. She's 105 pounds, and when she raised her- I opened my eyes, and I'm back on fire, from that calm, safe place. I'm back on fire. I can't see, and her hands are gripped, and she's coming down to hit me on my chest again.
 
 [01:07:00] Art Bell:  
 Yeah.
@@ -881,16 +905,16 @@ Yeah.
 She must have already done it, and when I saw her hands coming, I'm trying to move, Art. I'm trying to protect. I didn't know what she was doing, and I didn't know what had happened.
 
 [01:07:11] Art Bell:  
-Again, that makes sense. I who would during a resistance.
+Again, that makes sense. I- who would during a resistance?
 
 [01:07:13] Dannion Brinkley:  
-And I, oh God, you know, you're just trying to. Yep.
+And I, oh God, you know, you're just trying to- yep.
 
 [01:07:17] Art Bell:  
 Yep. Yep.
 
 [01:07:17] Dannion Brinkley:  
-Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that was the end of all that life stuff. All of a sudden, I'm back in that blue gray place, and I'm floating, and I roll over like a like rolling over or changing perspective is a better term. And I see her frantically working on me. I see myself. Tommy gets there. I didn't know what auras were then, Art. I never heard of aura, and I wouldn't have given a crap what an aura was.
+Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that was the end of all that life stuff. All of a sudden, I'm back in that blue-gray place, and I'm floating, and I roll over, like a- like rolling over or changing perspective is a better term. And I see her frantically working on me. I see myself. Tommy gets there. I didn't know what auras were then, Art. I never heard of aura, and I wouldn't have given a crap what an aura was.
 
 [01:07:48] Art Bell:  
 Yeah, I want to understand this though. Here you are now, out again of your body after getting whacked, and you didn't feel it so obviously. You were gone again, but yes. Were you? You were in the room above the room. You were observing this from what sort of vantage point?
@@ -920,49 +944,49 @@ I can see both of them. I didn't. As I was watching Tommy and Sandy work on me, 
 Right.
 
 [01:09:11] Dannion Brinkley:  
-I mean everybody, the NIH is using aura studies.
+I mean, everybody, the NIH is using aura studies.
 
 [01:09:15] Art Bell:  
 Sure.
 
 [01:09:15] Dannion Brinkley:  
-And that Russian guy, I just saw a report on a guy who is taking aura measurements with a Kirlian camera that is being built into Russian fighter plane.
+And that Russian guy, I just saw a report on a guy who is taking aura measurements with a Kirlian camera that is being built into Russian fighter planes.
 
 [01:09:26] Art Bell:  
 Oh, I know that, but back then, of course, no aura talk.
 
 [01:09:30] Dannion Brinkley:  
-Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and you know mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art, when you looked at it from that point, and the energy bodies that like there were two of them. There were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion. Wow, that always just amazed me.
+Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and, you know, mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art, when you looked at it from that point, and the energy bodies, that- like, there were two of them. There were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion. Wow, that always just amazed me.
 
 [01:10:25] Art Bell:  
-Yeah, that's really interesting
+Yeah, that's really interesting-
 
 [01:10:26] Dannion Brinkley:  
 Because everything is connected in an energy field. Like we float in this.
 
 [01:10:31] Art Bell:  
-Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, "Wow, look at me, look at them, I'm lying there, and look at them, and what's happened?" I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking about it, watching,
+Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, "Wow, look at me, look at them, I'm lying there, and look at them, and what's happened?" I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking about it, watching?
 
 [01:10:56] Dannion Brinkley:  
-Just detached observation. Where I was comfortable and safe, and remember, my mind said, "If I wasn't on fire and burning,
+Just detached observation. Where I was, I was comfortable and safe, and remember, my mind said, "If I wasn't on fire and burning-"
 
 [01:11:03] Art Bell:  
-And in pain, yeah,
+And in pain, yeah.
 
 [01:11:04] Dannion Brinkley:  
-And I'm in a place where I can see all this stuff, it's a better place to be." Yeah, who cares? I didn't even think about I was dead until I got to the panoramic life review. I never knew I was dead. I had no background. This experience-I mean, I was a reality-based person. I'm that today.
+"And I'm in a place where I can see all this stuff, it's a better place to be." Yeah, who cares? I didn't even think about I was dead until I got to the panoramic life review. I never knew I was dead. I had no background. This experience- I mean, I was a reality-based person. I'm that today.
 
 [01:11:20] Art Bell:  
 All right. So, did you remain there until the emergency crew arrived, or what?
 
 [01:11:25] Dannion Brinkley:  
-Yeah, I stayed. I kept watching them. They had the thing happened so fast because the station, the emergency paramedic station, was not there. Wasn't very far from the house. You know, it took them ten minutes, eight minutes. They were on their way there. I watched this, but where I was, the place that I was, the place that I was what so amazing. I was comfortable. I knew this place. This place was a part of me, and I was a part of it. When I never, when I looked down at myself, and I didn't have an energy field around me like they did and the plants did. The moment the paramedics got there, and their energy fields, they weren't as brilliant, beautiful colors. They weren't like pastels, and they were calm because it was. Now I realized it was just a job for them. They were doing their job, but they had these three bodies do with these eight different colors, and they were reacting to the emotions and all the all of this. It was only until they started moving me toward the ambulance that I decided to look at me. And I looked down at my hand, my right hand, and spread my right hand out to look at it. And as I looked at it, it was energy. It was color. It had form to it. When I like would relax my thoughts, that hand would move from a hand as we would look at our hand. Like if you put a piece of beautiful silk, dyed beautiful colored silk over your hand, it went from a hand to where it blended into this blue gray place. I never lost consciousness, but I became like a mystical rainbow as opposed to a dense light body. And I took a look at that because I was kind of peeved because I didn't have a body as beautiful as they all had. Well, you know that's that that part that's irritating. And so as I looked at that, I was pissed off. I mean, I was angry about it. And I'm trying to get a grip on all of this, and it's all brand new to me. But there was a safety factor, Art, a place of comfort and safety. Through all of that, I knew this place. We all know this place. This is the way we leave this world. I mean, after three of these now, but right now, this is how we leave this world. This is the structure, and these are how the bodies are. Because I'm now two more since that one over the next 25 years.
+Yeah, I stayed. I kept watching them. They had- the thing happened so fast because the station, the emergency paramedic station, was not there- wasn't very far from the house. You know, it took them 10 minutes, 8 minutes. They were on their way there. I watched this, but where I was, the place that I was was what's so amazing. I was comfortable. I knew this place. This place was a part of me, and I was a part of it. When I never- when I looked down at myself, and I didn't have an energy field around me like they did and the plants did. The moment the paramedics got there, and their energy fields, they weren't as brilliant, beautiful colors. They weren't like pastels, and they were calm because it was. Now I realized it was just a job for them. They were doing their job, but they had these three bodies too with these eight different colors, and they were reacting to the emotions and all of this. It was only until they started moving me toward the ambulance that I decided to look at me. And I looked down at my hand, my right hand, and spread my right hand out to look at it. And as I looked at it, it was energy. It was color. It had form to it. When I, like, would relax my thoughts, that hand would move from a hand as we would look at our hand. Like if you put a piece of beautiful silk, dyed beautiful colored silk over your hand, it went from a hand to where it blended into this blue-gray place. I never lost consciousness, but I became like a mystical rainbow as opposed to a dense light body. And I took a look at that because I was kind of peeved because I didn't have a body as beautiful as they all had. Well, you know, that's that part that's irritating to you. And so as I looked at that, I was pissed off. I mean, I was angry about it. And I'm trying to get a grip on all of this, and it's all brand new to me. But there was a safety factor, Art, a place of comfort and safety. Through all of that, I knew this place. We all know this place. This is the way we leave this world. I mean, after three of these now, but right now, this is how we leave this world. This is the structure, and these are how the bodies are. Because I'm now two more since that one over the next 25 years.
 
 [01:13:57] Art Bell:  
-I know, but was there, Dan? Was there? Sorry to interrupt. A consciousness that, in other words, at that moment that you looked at your hand, your ethereal hand or whatever it was, and you actually did see it, but it sort of blended in. At some, I want to try to understand. Whether you had good conscious, cognitive thoughts or whether it was still sort of all. Oh, I don't know.
+I know, but was there, Dan? Was there, sorry to interrupt, a consciousness that, in other words, at that moment that you looked at your hand, your ethereal hand or whatever it was, and you actually did see it, but it sort of blended in. At some- I want to try to understand whether you had good conscious, cognitive thoughts or whether it was still sort of all. Oh, I don't know.
 
 [01:14:26] Dannion Brinkley:  
-It was a little confusing, Art. Don't in those early minutes. Don't let anybody, you know, even the great Wonder Wizard Dannion. You know, it was some confusing stuff.
+It was a little confusing, Art. Don't- in those early minutes. Don't let anybody, you know, even the great Wonder Wizard Dannion. You know, it was some confusing stuff.
 
 [01:14:39] Art Bell:  
 Yeah, okay.
@@ -974,7 +998,7 @@ You know, you're trying to get a grip on it.
 Yep.
 
 [01:14:42] Dannion Brinkley:  
-And I, I'm reality based, Art. You know, I'm not light. You know, this stuff was real, and I'm trying to grip it. You're talking about an hour and sure. You're talking about 28 minutes of an existence, but over a course of like months, having to lie in that bed and wet my pants and not be able to walk. Have to think about this stuff. When I came back, Art. I mean, I'm gonna run ahead. But when I came back, think about still 1975, still Aiken, South Carolina, still Raymond's books not out, still never heard of it. But the most real thing that's ever happened to me, all the way up to from combat, the most real thing that had ever happened to me in my life was this event. All right. I'm trying to get a grip on it, but as the moments passed, and the awareness, and I would say, if after a few moments, I don't know the time frame because the place that you're floating in, Art, and the world that's below you, the time space differentium shifts and changes to a whole another dimension. What may have taken minutes from the perspective, or seconds from the perspective, from the physical that with the that body to the place where I was could have been it could have been nanoseconds or it could have been months, depending on what I looked at.
+And I'm reality-based, Art. You know, I'm not light. You know, this stuff was real, and I'm trying to grip it. You're talking about an hour and sure. You're talking about 28 minutes of an existence, but over a course of like months, having to lie in that bed and wet my pants and not be able to walk. Have to think about this stuff. When I came back, Art. I mean, I'm gonna run ahead. But when I came back, think about still 1975, still Aiken, South Carolina, still Raymond's book's not out, still never heard of it. But the most real thing that's ever happened to me, all the way up to from combat, the most real thing that had ever happened to me in my life was this event. All right. I'm trying to get a grip on it, but as the moments passed, and the awareness, and I would say, if after a few moments, I don't know the time frame because the place that you're floating in, Art, and the world that's below you, the time-space differentium shifts and changes to a whole 'nother dimension. What may have taken minutes from the perspective, or seconds from the perspective, from the physical, that body to the place where I was could have been- it could have been nanoseconds or it could have been months, depending on what I looked at.
 
 [01:16:06] Art Bell:  
 When you think, yeah, when you think back on that time, do you think it was months compared to the physical reality going on below you?
@@ -983,13 +1007,13 @@ When you think, yeah, when you think back on that time, do you think it was mont
 Oh, what I could see, comprehend, and understand.
 
 [01:16:18] Art Bell:  
-Yeah,
+Yeah.
 
 [01:16:19] Dannion Brinkley:  
-I could understand what in that physical life it would have taken me three years to figure out what I knew in only minutes about the life of the physical world that we now live in, and over the next 28 minutes, I could comprehend centuries. You know, I could comprehend and understand things and how they developed. And once the boxes of knowledge came into play, you know. Okay.
+I could understand what in that physical life it would have taken me three years to figure out what I knew in only minutes about the life of the physical world that we now live in, and over the next 28 minutes, I could comprehend centuries. You know, I could comprehend and understand things and how they developed. And once the boxes of knowledge came into play, you know.
 
 [01:16:45] Art Bell:  
-Then I want to understand as much as I can about that 28 minutes, and obviously you became more aware and aware and aware as more time went on.
+Okay, then I want to understand as much as I can about that 28 minutes, and obviously you became more aware and aware and aware as more time went on.
 
 [01:16:56] Dannion Brinkley:  
 Yeah.
@@ -1001,40 +1025,40 @@ Which I guess indicates that when you talk to people about NDEs who have just ha
 Right. I mean, you know, it's become what made Dannion the legend is I have a good memory, and I was trying to figure out what the hang this was, and how to survive it, you know how to survive it even on the other side, Art. It was you know it was always to come back and build centers. You know this has always been the mission. Why I keep coming back? You know it goes. It's not just an event where I come back and I'm lost and I don't know what I'm supposed to do and all that. But it's always been to understand these things.
 
 [01:17:42] Art Bell:  
-Well, take me from this blue gray sort of foggy place and looking at your hand. I mean, then what?
+Well, take me from this blue-gray sort of foggy place and looking at your hand. I mean, then what?
 
 [01:17:48] Dannion Brinkley:  
-It's not foggy now. It's clear. I'm a part of something and it's a part of me and it's quite obvious to me that this is the realm that is me. Now watch how funny this is in words in English. This is a place that is me, and yet I am still separate, and I still have my identity, and I'm still Dannion Brinkley. I'm thinking like Dannion Brinkley, but by the time that the paramedics start loading me in the ambulance, I'm 10,000 times more aware as Dannion Brinkley's consciousness than I ever was any day I've ever lived, even greater than I have lived now and than I've been through them. Because when I come back here, it most of the stuff you cannot fit it into a conscious understanding, but over there I could think, I could study the writing in the because when they loaded me in the ambulance, I'm studying the guy who's working on me, pumping me, sticking needles all in me, talking on his headset. I'm looking at the shelves of all the medicines and the drawers and the labels of the drawers. I'm listening to his thoughts. I'm listening to the driver's thoughts. I'm paying. I can see and conceive of what's going on because it was raining by then, and I could see how light and raindrops would, when the water, when the light would pass through the raindrops, and I was in this myriad of places. But I could hear everything. I could see what people were doing. I saw a lot
+It's not foggy now. It's clear. I'm a part of something and it's a part of me and it's quite obvious to me that this is the realm that is me. Now watch how funny this is in words in English. This is a place that is me, and yet I am still separate, and I still have my identity, and I'm still Dannion Brinkley. I'm thinking like Dannion Brinkley, but by the time that the paramedics start loading me in the ambulance, I'm 10,000 times more aware as Dannion Brinkley's consciousness than I ever was any day I've ever lived, even greater than I have lived now and than I've been through them. Because when I come back here, it most of the stuff you cannot fit it into a conscious understanding, but over there I could think, I could study the writing in the because when they loaded me in the ambulance, I'm studying the guy who's working on me, pumping me, sticking needles all in me, talking on his headset. I'm looking at the shelves of all the medicines and the drawers and the labels of the drawers. I'm listening to his thoughts. I'm listening to the driver's thoughts. I'm paying- I can see and conceive of what's going on because it was raining by then, and I could see how light and raindrops would, when the water, when the light would pass through the raindrops, and I was in this myriad of places. But I could hear everything. I could see what people were doing.
 
 [01:19:08] Art Bell:  
-Of awareness, and you were, and even cars that you shouldn't have been able to see.
+That's a lot of awareness. And you were- and even cars that you shouldn't have been able to see.
 
 [01:19:13] Dannion Brinkley:  
-Yeah,
+Yeah, got by me.
 
 [01:19:13] Art Bell:  
-Guided body. So you stayed with your body.
+So you stayed with your body.
 
 [01:19:17] Dannion Brinkley:  
-Yeah, I stayed with my body all the way till it had to bend. I don't know how long, but I can remember him saying, "He's gone. He's gone." And you know, I it caught my mind. It made me stop because, you know, from the place I look at it now, the stiff was there, the guy that was working on me was there, and I was there, and I couldn't figure out who had gone where. The three of us were still here.
+Yeah, I stayed with my body all the way till it had to be, I don't know how long, but I can remember him saying, "He's gone. He's gone." And, you know, it caught my mind. It made me stop because, you know, from the place I look at it now, the stiff was there, the guy that was working on me was there, and I was there, and I couldn't figure out who had gone where. The three of us were still here.
 
 [01:19:43] Art Bell:  
 Yeah.
 
 [01:19:43] Dannion Brinkley:  
-Now this is where my mind. Then I hear these chimes. I hear these tones, these frequencies, or this tone elevation, and it was like a series of chimes. And then this darkness, it begins to form. It wasn't blue gray anymore. It was. It's like gold dust or silver dust spread in something like as the light turns, it sparkles or like in the discos we used to have that light at the top where it color all the room and the light would shine on it.
+Now this is where my mind- then I hear these chimes. I hear these tones, these frequencies, or this tone elevation, and it was like a series of chimes. And then this darkness, it begins to form. It wasn't blue-gray anymore. It was. It's like gold dust or silver dust spread in something like as the light turns, it sparkles or like in the discos we used to have that light at the top where it'd color all the room and the light would shine on it.
 
 [01:20:13] Art Bell:  
-Yeah, this was right after they said he's gone, and I take it at that point, you weren't seeing yourself or your consciousness of the ambulance and everything you talked about and cars near it and all the rest of it, that faded. That was gone.
+Yeah, this was right after they said, "He's gone," and I take it at that point, you weren't seeing yourself or your consciousness of the ambulance and everything you talked about and cars near it and all the rest of it, that faded. That was gone.
 
 [01:20:27] Dannion Brinkley:  
 That was gone.
 
 [01:20:28] Art Bell:  
-Gone. All right. Then
+Gone. All right. Then-
 
 [01:20:28] Dannion Brinkley:  
-I'm in a darker place, but it was moving whether I was moving or not. It had a rotation about it,
+I'm in a darker place, but it was moving whether I was moving or not. It had a rotation about it.
 
 [01:20:36] Art Bell:  
 Okay.
@@ -1055,13 +1079,13 @@ So was it?
 Okay.
 
 [01:21:19] Art Bell:  
-Sorry to be pickier, but I'm just I want to understand. Was it dark all around, and then the tunnel was darker, or is it dark on?
+Sorry to be pickier, but I'm just- I want to understand. Was it dark all around, and then the tunnel was darker, or is it dark on?
 
 [01:21:27] Dannion Brinkley:  
-It wasn't dark. It was blue gray. It had a beautiful hue to it. This the place that I was. It had a beautiful the first place lifting out of my body, and in that time frame, which you know we're like fifty or sixty minutes.
+It wasn't dark. It was blue-gray. It had a beautiful hue to it, the place that I was. It had a beautiful- the first place lifting out of my body, and in that time frame, which, you know, we're like 50 or 60 minutes.
 
 [01:21:41] Art Bell:  
-Right, but the tunnel itself was darker.
+Right, but the tunnel itself was darker?
 
 [01:21:44] Dannion Brinkley:  
 It was darker. It completely enveloped me, and I, for the first time, felt an energy pulling me. You know, in the blue, in the place that I was floating, there was no breeze or anything. It was like I existed within this framework. I was a part of it, and it was like being more buoyant than you know, floating on water, but like floating in the air, like just skydiving and just floating. And then this tunnel enveloped me, and there was a force that was moving, and like how a tide does in the ocean, you know, you get pulled along by the tide.
@@ -1070,7 +1094,7 @@ It was darker. It completely enveloped me, and I, for the first time, felt an en
 Sure.
 
 [01:22:17] Dannion Brinkley:  
-It began to pull me, and as it began to pull me, it pulled me down this tunnel, and it didn't matter where I wanted to go or not. It was, I was now a part of this process of going down this tunnel, but I was comfortable with it. I was not. I mean, I want everybody to know because this is what's going to happen to them.
+It began to pull me, and as it began to pull me, it pulled me down this tunnel, and it didn't matter where I wanted to go or not. It was, I was now a part of this process of going down this tunnel, but I was comfortable with it. I was not- I mean, I want everybody to know because this is what's going to happen to them.
 
 [01:22:36] Art Bell:  
 Pretty interesting because you know, based on a lot of people's beliefs, if they were, you know, they perceived that they might be dead, and they were getting pulled down a dark tunnel, they might not think that they were necessarily headed in the right direction. But obviously, you were calm and comfortable with what was happening to you. Listen, we're at the top of the hour here already, so hold on, Dan.
@@ -1085,46 +1109,46 @@ It's a good place to pick up. I'm Art Bell.
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:27] Art Bell:  
-You know, not very many people come back, and I mean physical life after being gone for as long as 28 minutes. That's what Dannion Brinkley said. Somebody fast blasts to me. Hey Art, where can I get what he's smoking? Well, you, sir, are a fool. Everything that happened to Dannion, certainly in the physical, is extremely well documented. And so you, sir, don't know what you're talking about. I really think most people are very curious about what happens to them when they die. The man you're listening to tonight has a really good clue for you. I suggest you keep listening. Once again, here's Dannion Brinkley. Dan, all right, you're at the stage where you're being pulled into, or pushed into, or guided into.
+You know, not very many people come back, and I mean physical life after being gone for as long as 28 minutes. That's what Dannion Brinkley said. Somebody Fast Blasts to me, "Hey, Art, where can I get what he's smoking?" Well, you, sir, are a fool. Everything that happened to Dannion, certainly in the physical, is extremely well documented. And so you, sir, don't know what you're talking about. I really think most people are very curious about what happens to them when they die. The man you're listening to tonight has a really good clue for you. I suggest you keep listening. Once again, here's Dannion Brinkley. Dan, all right, you're at the stage where you're being pulled into, or pushed into, or guided into.
 
 [01:26:28] Dannion Brinkley:  
-No, being pulled into,
+No, being pulled into-
 
 [01:26:29] Art Bell:  
-Pulled into a tunnel.
+Pulled into a dark tunnel.
 
 [01:26:30] Dannion Brinkley:  
-The guy who, what was he, super blasted you or called you about? He wanted some what I was smoking.
+The guy who, what was he, super blasted you or called you about? He wanted some of what I was smoking.
 
 [01:26:35] Art Bell:  
-Yeah, don't worry about him. They're all
+Yeah, don't worry about him. They're all-
 
 [01:26:36] Dannion Brinkley:  
-No. I would. I did. You know, I just
+No. I would. I did.
 
 [01:26:38] Art Bell:  
-Pulled that out, Dan. Most
+You know, I just pulled that out, Dan.
 
 [01:26:40] Dannion Brinkley:  
-All of them to know that I think just like him. You know.
+I want him to know that I think just like him. You know.
 
 [01:26:44] Art Bell:  
 Well, look, most of the comments are absolutely positive. I pull out the negative ones on purpose.
 
 [01:26:49] Dannion Brinkley:  
-I wanted to compliment on him because he helps me remind me of myself. You ought to keep listening because one day, you know, he's going to die.
+I wanted to compliment on him because he helps me remind me of myself.
 
 [01:26:58] Art Bell:  
-Anyway, point is, you were being pulled into this.
+You ought to keep listening because one day, you know, he's going to die. Anyway, point is, you were being pulled into this.
 
 [01:27:02] Dannion Brinkley:  
-Yeah, you come and you know remember, and I've done this three times now. You don't let people know that, but I've done this three times.
+Yeah, you come and, you know, remember, and I've done this three times now. You don't let people know that, but I've done this three times.
 
 [01:27:09] Art Bell:  
-We'll let people know about.
+We'll let people know about it.
 
 [01:27:10] Dannion Brinkley:  
-And as I came down this tunnel, it was like peeling away, Dannion's, the personality that was Dannion Brinkley, and I don't know how to say that, but that there was a greater me moving down this tunnel. Each the more I moved down it, and then when I saw the light, at the tunnel, that sense of true safety, the thing that we always say, and like when people say I can see the light at the tunnel, and you think it came from trains, well I understand that many a way, many a night people have, told the story, and that's where that came from. But when I saw the light and I got to the end of the tunnel, it was as though I was arriving home and I had never seen this place, but I was home, and I was less Dannion Brinkley. I did not think using his method. I knew Dannion Brinkley really, really well, Art, because he had to be efficient.
+And as I came down this tunnel, it was like peeling away Dannion's- the personality that was Dannion Brinkley, and I don't know how to say that, but that there was a greater me moving down this tunnel. Each- the more I moved down it, and then when I saw the light at the tunnel, that sense of true safety, the thing that we always say, and like when people say, "I can see the light at the tunnel," and you think it came from trains, well I understand that many a way, many a night people have told the story, and that's where that came from. But when I saw the light and I got to the end of the tunnel, it was as though I was arriving home and I had never seen this place, but I was home, and I was less Dannion Brinkley. I did not think using his methods. I knew Dannion Brinkley really, really well, Art, because he had to be efficient.
 
 [01:28:05] Art Bell:  
 Then how do you describe yourself at that point?
@@ -1148,7 +1172,7 @@ Everybody has. And they will operate within that as the refinement of their iden
 No, I'm with you.
 
 [01:28:49] Dannion Brinkley:  
-And if I came into the end this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this. My nosy self is more interested than just going along with it. I have to. So that's important to me.
+And as I came into this tunnel, I was more aware. You know, because I'm thinking, I'm trying to understand this. My nosy self is more interested than just going along with it. I have to. So that's important to me.
 
 [01:29:02] Art Bell:  
 So there's something of you left.
@@ -1160,25 +1184,31 @@ Yeah, that identity of Dannion Brinkley was the most skeptical, cynical. Still, 
 Yeah, no, I understand.
 
 [01:29:22] Dannion Brinkley:  
-So I enter this place and I'm looking around, and I'm feeling all kinds of different things. People have always tried to, you know, I've looked for years, Art, to find a word to describe what over there is like. And the best English word is sensual. It's hard when you say it when you go to looking at the context. Everybody applies to that word when you look it up in an unabridged dictionary. It's the best definition that I know of. It was sensations, and it was a control sensation and a wonderment and
+So I enter this place and I'm looking around, and I'm feeling all kinds of different things. People have always tried to, you know, I've looked for years, Art, to find a word to describe what over there is like. And the best English word is "sensual." It's hard when you say it when you go to looking at the context everybody applies to that word when you look it up in an unabridged dictionary. It's the best definition that I know of. It was sensations, and it was a control sensation and a wonderment and-
 
 [01:29:56] Art Bell:  
 Sensual, euphoric. How far? Euphoria, past euphoria.
 
 [01:30:02] Dannion Brinkley:  
-Yeah, ecstasy. You know, and you know, a sustained ecstasy. You know, not something out of context. Everybody, I'm not. Nothing but take it out of context. Nothing around you, but white light. The light had hue to it. It would be silvery. It had a almost a sky blue hue to it. Like, but it was white. But it was like sky blue, a cloudless sky. But the part of it was living. It wasn't inanimate. It was like a fog or a mist, but you knew it was living, and it was a form of yourself. I knew that all that I saw, I was, it, and it was me. And this is when I began to come, what I would say, come into a place of acceptance of whatever this was. And until that time, I would, there was a part of me that was fighting this. I didn't, you know, but it was still comfortable. It was still safe, and it was still wonderment, and it was fighting me, but it was still doing that. When this being appeared, as though it molded itself.
+Yeah, ecstasy. You know, and you know, a sustained ecstasy. You know, not something out of context. Everybody, I'm not. Nothing but take it out of context.
+
+[01:30:11] Art Bell:  
+Nothing around you but white light?
+
+[01:30:14] Dannion Brinkley:  
+The light had hue to it. It would be silvery. It had a almost a sky-blue hue to it. Like, but it was white. But it was like sky blue, a cloudless sky. But the part of it was living. It wasn't inanimate. It was like a fog or a mist, but you knew it was living, and it was a form of yourself. I knew that all that I saw, I was it, and it was me. And this is when I began to come, what I would say, come into a place of acceptance of whatever this was. And until that time, I would- there was a part of me that was fighting this. I didn't, you know, but it was still comfortable. It was still safe, and it was still wonderment, and it was fighting me, but it was still doing that. When this being appeared, as though it molded itself.
 
 [01:31:06] Art Bell:  
-All right, now let me stop you right there. Brian asks, Art, I beg you, I really do, please, if Dannion can, please have him describe the physical appearance of the beings that he saw, including the ones that presented the boxes. But this first encounter, Dannion, what did this look like?
+All right, now let me stop you right there. Brian asks, "Art, I beg you, I really do, please, if Dannion can, please have him describe the physical appearance of the beings that he saw, including the ones that presented the boxes." But this first encounter, Dannion, what did this look like?
 
 [01:31:30] Dannion Brinkley:  
 It molded itself out of the mist. I mean, out of that area, it like took shape, and then the feeling that I felt was a place like judgment, but it wasn't. And I always say this: Art, you know, if your dad caught you doing something when you're seven or eight years old,
 
 [01:31:50] Art Bell:  
-I remember that
+I remember that-
 
 [01:31:51] Dannion Brinkley:  
-You're going to take a whipping for.
+You're going to take a whipping for it.
 
 [01:31:52] Art Bell:  
 Oh yeah.
@@ -1190,7 +1220,7 @@ But if Granddaddy caught you, or Grandmother caught you, you're still going to h
 Yeah.
 
 [01:32:11] Dannion Brinkley:  
-All right. Now this was the place that I. This is me as honest as I know how to be. All was the place where I felt, and as this being came closer to me, I have, after 25 years, I have heard every description of this being, and after seeing this being three times in the last 25 years, everybody says Buddha, Krishna, God. This being is moving, living energy, as though you could look at love. You could take love as we feel it in our hearts and our minds for something,
+All right. Now this was the place that I- this is me as honest as I know how to be. All was the place where I felt, and as this being came closer to me, I have, after 25 years, I have heard every description of this being, and after seeing this being three times in the last 25 years, everybody says Buddha, Krishna, God. This being is moving, living energy, as though you could look at love. You could take love as we feel it in our hearts and our minds for something,
 
 [01:32:43] Art Bell:  
 But we can't picture love. But you can't. I mean, we understand the emotion, love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms,
@@ -1202,10 +1232,10 @@ Yeah. When you see your baby walk for the first step,
 That's an emotion.
 
 [01:33:06] Dannion Brinkley:  
-Well, but I'm still it's a description. It's a way that a person can feel because it is an emotion. Or the day that your parents that or your peers are the most proud of you.
+Well, but I'm still- it's a description. It's a way that a person can feel because it is an emotion. Or the day that your parents or your peers are the most proud of you.
 
 [01:33:16] Art Bell:  
-Okay. Well, all of that is like the grand maybe the grandest moments of life.
+Okay. Well, all of that is like the grand- maybe the grandest moments of life.
 
 [01:33:21] Dannion Brinkley:  
 Yeah.
@@ -1220,28 +1250,28 @@ Well, it's just like that.
 But still, there was a presence there that had some kind of physical form.
 
 [01:33:30] Dannion Brinkley:  
-Yeah. The it was it molded itself. It looked like a hologram made of color. It looked like a body.
+Yeah. The- it was- it molded itself. It looked like a hologram made of color. It looked like a body. A body of a being.
 
 [01:33:37] Art Bell:  
-A body. Of a being. Of a being. A human being.
+Of a being. A human being?
 
 [01:33:39] Dannion Brinkley:  
 That was made. No. No. No.
 
 [01:33:41] Art Bell:  
-Not human like then.
+Not human-like, then?
 
 [01:33:42] Dannion Brinkley:  
-No. No. It was human like. It was like I was at that point. There's that I was still there. There was the human life, but there is no physical form that we look at on Earth unless we look at a hologram and like and a Tesla coil reacting, and we put a little psychedelic black light color in there.
+No. No. It was human-like. It was like I was at that point. There's that I was still there. There was the human life, but there is no physical form that we look at on Earth unless we look at a hologram and, like, and a Tesla coil reacting, and we put a little psychedelic black light color in there.
 
 [01:34:02] Art Bell:  
 Okay, all right, we might have an idea.
 
 [01:34:04] Dannion Brinkley:  
-I'm pretty sure that the guy Luke Skywalker, that guy up at Skywalker Ranch, George Lucas could figure out how. If I could sit down with him, I could figure out how to describe that being.
+I'm pretty sure that the guy Luke Skywalker, that guy up at Skywalker Ranch, George Lucas, could figure out how. If I could sit down with him, I could figure out how to describe that being.
 
 [01:34:15] Art Bell:  
-Okay,
+Okay.
 
 [01:34:15] Dannion Brinkley:  
 What Dreams May Come from with Robin Williams gives a pretty good way. Just thin it.
@@ -1250,13 +1280,13 @@ What Dreams May Come from with Robin Williams gives a pretty good way. Just thin
 No, you finally did it. I think I've got it.
 
 [01:34:24] Dannion Brinkley:  
-Okay. But what I realize now is who that being is. People call it God and Krishna and Jehovah and Jesus and you know everybody that's had one of these experiences has a name for this being and what's your and
+Okay. But what I realize now is who that being is. People call it God and Krishna and Jehovah and Jesus, and, you know, everybody that's had one of these experiences has a name for this being.
 
 [01:34:37] Art Bell:  
-What's yours?
+And what's yours?
 
 [01:34:39] Dannion Brinkley:  
-I believe it's me. I believe that that part of me. I part. I believe that there's a part of us that never leaves over there. It never makes the journey here, and I believe that because in the course of three of these things, we are spiritual beings.
+I believe it's me. I believe that that part of me- I believe that there's a part of us that never leaves over there. It never makes the journey here, and I believe that because in the course of three of these things, we are spiritual beings.
 
 [01:34:53] Art Bell:  
 You mean like your soul's root?
@@ -1283,7 +1313,7 @@ No, I can buy that. All right.
 And so as I watched it, and I'm looking at it, another one of those freedoms, and this being gave me a sense of that I was not alone. That I personally, as Dannion Brinkley, was not alone, just as I am as a person, I was not alone.
 
 [01:36:03] Art Bell:  
-Okay,
+Okay.
 
 [01:36:03] Dannion Brinkley:  
 And then I began to feel every feeling that I had ever felt. I mean, every emotion, every feeling, and little things. And then it would build itself into a psychology or a pattern of my behavior. Then all of a sudden, I had a 360 degree panoramic life review, holographic, from the day I was born to the day I died. I did not know I was dead and had never put that into play through all this experience until I saw the lightning strike, which was the last part of the panoramic life review.
@@ -1292,7 +1322,7 @@ And then I began to feel every feeling that I had ever felt. I mean, every emoti
 So you went all the way through your whole life. I remember you telling me that, and you just said it again that you felt everything, every emotion that you imprinted on others came back, and you.
 
 [01:36:50] Dannion Brinkley:  
-I watched it from a. I felt it 360 degree as I watched it. I watched it from a second place personality, like we two as friends look at each other, and I can't make you do anything, like you can't make me do anything. But I, as a friend, can stick by, love, and support, just like we do each other. You watch it from that second person point of view, and then you literally, at the same time, become every person that you've ever encountered, and you will feel the direct results of those interactions.
+I watched it from a- I felt it 360 degrees as I watched it. I watched it from a second place personality, like we two as friends look at each other, and I can't make you do anything, like you can't make me do anything. But I, as a friend, can stick by, love, and support, just like we do each other. You watch it from that second-person point of view, and then you literally, at the same time, become every person that you've ever encountered, and you will feel the direct results of those interactions.
 
 [01:37:22] Art Bell:  
 That's pretty brutal.
