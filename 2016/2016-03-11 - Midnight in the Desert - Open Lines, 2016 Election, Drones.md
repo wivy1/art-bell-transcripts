@@ -8,7 +8,7 @@ From the high deserts and the great American Southwest, I bid you all good eveni
 
 I want to thank Telos, Joe Talbot, who made this kind of audio possible on the net. It's astounding. Evil Rowland, my webmaster Keith, Heather Wade, who was the producer, now is sort of it. LV.net. In the case of me, they get the internet here. Get me, you. TuneIn Radio. Whom am I forgetting? Airyn and Asia. At home. I'm going to get in trouble tonight. Sure as heck, I'm going to get in trouble. But you know, I don't care.
 
-When I first began doing talk radio, a long, long time ago, I did political talk radio. Now, I could not hope or even pray for a more interesting political time. It was interesting long ago, but this program began because I got bored as hell with politics. Way back when, just simply had enough, and that's that was the birth of the whole show. Way back when people don't know that about me, but it's true. Some of you know, right? So it's so interesting right now. You know, it's like I watch every day. We may say, oh, it's bad, interesting bad, but I think it's really interesting. Good. My God, so much has happened since we last talked. It's hard for where to begin. I and before I do, and I'm gonna do it.
+When I first began doing talk radio, a long, long time ago, I did political talk radio. Now, I could not hope or even pray for a more interesting political time. It was interesting long ago, but this program began because I got bored as hell with politics. Way back when, just simply had enough, and that's that was the birth of the whole show. Way back when people don't know that about me, but it's true. Some of you know, right? So it's so interesting right now. You know, it's like I watch every day. We may say, oh, it's bad, interesting bad, but I think it's really interesting. Good. My God, so much has happened since we last talked. It's hard for me to know where to begin. I and before I do, and I'm gonna do it.
 
 Politics is open season tonight. I want to note since I've been on, there's been this discovery, and it is the completion of Einstein's symphony, if you will. Gravity waves. Oh God, that's a big one. It's a Nobel Prize likely discovery. What are gravity waves? Well, they were only theorized by Einstein. Now, we know gravity waves are kind of like radio waves. They propagate kind of like radio, the speed of light. Radio goes very nearly the speed of light, and gravity waves at the speed of light. Now, they have just barely detected them because of the dance and finally the embrace of two black holes. Unfortunately for us, I guess the black holes, well they became attracted, frankly, and then, like the egg and the sperm, they merged. And as they merged, this immense gravity wave was sent out, and we have now picked it up. And as I mentioned, it kind of completes the Einstein symphony.
 
@@ -419,7 +419,7 @@ Oh, I've been good.
 Where are you?
 
 [00:49:47] Caller 6:  
-I'm for you.
+I've got a ham joke for you.
 
 [00:49:48] Art Bell:  
 Uh huh.
@@ -1045,10 +1045,10 @@ I did. I didn't think it did any good to do that, but I did go on Periscope. I h
 Yeah. Ah, the good old days. Anyway, is that it? Anything else?
 
 [01:17:50] Caller 13 (Crypto Lord):  
-Ah, one last question. I keep forgetting to ask you when I've called up in the past. Whatever happened to the Trans Am? Do you still have your Trans Am,
+Ah, one last question. I keep forgetting to ask you when I've called up in the past. Whatever happened to the Trans Am? Do you still have your Trans Am?
 
 [01:17:59] Art Bell:  
-Tim, right? I do.
+Damn right I do.
 
 [01:18:02] Caller 13 (Crypto Lord):  
 All right. Isn't it a '98?
@@ -1072,10 +1072,10 @@ Yeah, I wouldn't eat either one of them actually.
 But anyway, I'd like to welcome you back. It's great to hear your voice again.
 
 [01:19:29] Art Bell:  
-It's good hear you. Thank you.
+It's good to hear you. Thank you.
 
 [01:19:30] Caller 14 (Johnny Webb):  
-We got us to you, Keith and Heather. Great top show you're doing. But the questions I've got for you, if you've got a couple of minutes, I'd like to ask your opinion on a couple of things. Now, today on the news, I saw that Newt Gingrich, the former congressman, he claims that Donald Trump don't have the backing of the big club. And I was wondering, is that a Bilderberg Club, a Club of Rome, or the Illuminati Club? I'm thinking because I remember George Carlin.
+My regards to you, Keith and Heather. Great top show you're doing. But the questions I've got for you, if you've got a couple of minutes, I'd like to ask your opinion on a couple of things. Now, today on the news, I saw that Newt Gingrich, the former congressman, he claims that Donald Trump don't have the backing of the big club. And I was wondering, is that a Bilderberg Club, a Club of Rome, or the Illuminati Club? I'm thinking because I remember George Carlin.
 
 [01:19:57] Art Bell:  
 I don't think he's got the backing of any big clubs, really. Maybe a golf club.
