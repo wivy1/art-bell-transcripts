@@ -1108,7 +1108,7 @@ Right.
 [01:00:17] George Ure:  
 When you have a big depression like the 30s, you you repudiate a lot of debt, and since the 30s we've been compounding debt, and at some point debt has to roll over.
 
-[01:00:28] Unknown Speaker 5:  
+[01:00:28] George Ure:  
 Yes.
 
 [01:00:28] George Ure:  
