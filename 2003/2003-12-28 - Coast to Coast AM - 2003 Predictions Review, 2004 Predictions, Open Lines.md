@@ -160,10 +160,10 @@ No, no, no. I got that. Yours.
 Oh, Dave. I'm
 
 [00:12:41] Art Bell:  
-Dave. All right, Dave. Well,
+Dave. All right, Dave.
 
 [00:12:42] Caller 3 (Dave):  
-I have a good prediction.
+Well, I have a good prediction.
 
 [00:12:44] Art Bell:  
 You do?
@@ -1369,7 +1369,7 @@ Not too much. I just like to say thanks and nice to meet you and everything. And
 That's not. That's come on. That's not. That's not lighthearted at all.
 
 [01:12:25] Caller 20 (John):  
-Well, it's lighthearted that the Red Sox win. It's
+Well, it's lighthearted that the Red Sox win it.
 
 [01:12:27] Art Bell:  
 Well, the Red Sox win. I'll put that down. Right.
