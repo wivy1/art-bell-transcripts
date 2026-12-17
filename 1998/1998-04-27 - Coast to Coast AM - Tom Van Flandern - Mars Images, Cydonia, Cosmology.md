@@ -259,4 +259,4 @@ I don't see how any honest person could not be interested in this, doctor. Thank
 Thank you.
 
 [00:41:20] Art Bell:  
-Take care. That's Professor Tom Van Flandern. So there you are. If you have not seen the photographs yet, you're welcome to go up and take a look at `www.artbell.com`. In this case, just go down to the name Doctor Tom Van Flandern and take a look, see what you think. It takes a little looking, but it's there. It depends on, I guess, your mindset as you look from the high desert. Finally, still, I'm Art Bell. This is Coast to Coast AM.
+Take care. That's Professor Tom Van Flandern. So there you are. If you have not seen the photographs yet, you're welcome to go up and take a look at `www.artbell.com`. In this case, just go down to the name Doctor Tom Van Flandern and take a look, see what you think. It takes a little looking, but it's there. It depends on, I guess, your mindset as you look. From the high desert, finally, still, I'm Art Bell. This is Coast to Coast AM.
