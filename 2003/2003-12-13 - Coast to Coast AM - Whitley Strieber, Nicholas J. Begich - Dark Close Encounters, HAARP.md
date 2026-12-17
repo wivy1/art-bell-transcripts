@@ -196,7 +196,7 @@ Sure, and so try to initiate contact.
 [00:18:40] Whitley Strieber:  
 And I did, and it was effective. But let me tell you, this is the next year now. By this time, I've gone and I've learned to sit in a certain place in the woods, and I've had what seems to be mental communication with them, although I'm not sure I'm really could be playing with myself as far as I know. I don't know. One morning, I'm awakened by what sounded like a shofar, maybe you know, a horn blowing. It's a sound anyway, and I had this had been kind of pre-planned, and I thought to myself, my God, this is happening. It's not in my head, so I had prepared. I had a heavy robe, I had heavy slippers. It was dead of winter. Threw them on and started to go down to the meeting place that we had arranged in my mental meanderings in the sitting out in the woods in the night meditating. Halfway down there, I can see into the little clearing beyond the woods, the snow. There are people standing there, short dark figures. I can see them through the trees, and beyond them a gray mass. And I hear a noise. A big machine is down there, and I think, Oh my goodness, this is for real. I walk a little bit farther, and then I hear something that made my blood run cold. A voice in my head, like I was wearing earphones, saying, "Come on, come on!
 
-[00:20:16] Art Bell:  
+[00:20:16] Art Bell (recording):  
 East of the Rockies, call toll free 1-800-825-5033.
 
 [00:20:22] Whitley Strieber:  
