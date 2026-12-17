@@ -5,7 +5,7 @@
 **Topic:** Reverse Speech  
 
 [00:00:09] Ross Mitchell:  
-From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CVC Radio Network.
+From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:00:37] Art Bell:  
 With regard to Iraq, somebody sent me something a little earlier today that I thought was rather catchy. And I would like to try and play it for you. Let's see if this works.
