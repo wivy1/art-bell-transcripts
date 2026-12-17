@@ -1757,4 +1757,10 @@ And I wish you and, very especially Elisabeth, all the very best. And I hope it 
 Thank you for the opportunity.
 
 [02:45:33] Art Bell:  
-Good night. Good night. Well, tonight you all had another piece of proof. I really didn't expect to be presenting it to you tonight, but I found out about Elisabeth just shortly before your time. It was nothing the doctors suggested to me. I can assure you, I received a phone call from another individual, and so what happened tonight was spontaneous. And the report we got back from the doctor was amazing, but it didn't actually amaze me because I know it's true. From the High Desert, I'm Art Bell. Good night.
+Good night.
+
+[02:45:34] Russell Targ:  
+Good night.
+
+[02:45:36] Art Bell:  
+Well, tonight you all had another piece of proof. I really didn't expect to be presenting it to you tonight, but I found out about Elisabeth just shortly before your time. It was nothing the doctors suggested to me. I can assure you, I received a phone call from another individual, and so what happened tonight was spontaneous. And the report we got back from the doctor was amazing, but it didn't actually amaze me because I know it's true. From the High Desert, I'm Art Bell. Good night.
