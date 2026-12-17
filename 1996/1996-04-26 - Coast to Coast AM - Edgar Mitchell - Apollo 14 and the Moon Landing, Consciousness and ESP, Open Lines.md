@@ -840,7 +840,7 @@ Well, good morning, Art.
 It is it is really an honor to have you on the show.
 
 [00:49:19] Edgar Mitchell:  
-Well, thank you. Pleased to be here.
+Well, thank you. I'm pleased to be here.
 
 [00:49:20] Art Bell:  
 Good. I've got a million questions, which probably are dumb. Everybody asks astronauts these questions, but I've got to do it because I've never heard the answers.
@@ -1055,7 +1055,7 @@ That chance could have produced that result.
 That result. That's incredible.
 
 [01:04:19] Edgar Mitchell:  
-Yeah, it was very. It was quite in keeping with what scientists had found in the laboratory for thirty years or more.
+Yeah, it was very significant. It was quite in keeping with what scientists had found in the laboratory for thirty years or more.
 
 [01:04:26] Art Bell:  
 Did NASA know you were going to do that?
@@ -1112,7 +1112,7 @@ Richard C. Hoagland claims that there are great glass structures on the moon, an
 Well, I will refer the kindest thing that can be said is what the Washington Post said: green cheese and bologna. It simply is not true. Simply not true. That's pseudoscience. It's just nonsense. Alan Bean, I think, give a quick comment, a proper comment. I happened to be out of pocket at the time this press conference took place a month ago. But Alan Bean's comment is absolutely correct. Had we discovered such a thing, we would have been totally delighted to reveal it to the public. And he was also, tongue-in-cheek, said, "I would have loved to have gone to collect the Nobel Prize for for having such a discovery." No, there simply was nothing like that.
 
 [01:08:50] Art Bell:  
-All right, doctors, stay right there. Take a break. It'll be about four or five minutes. We'll be back with more. Apollo 14 astronaut Dr. Edgar Mitchell is our guest, and he's written a book. Get a pencil, get a paper, because he's going to offer you an opportunity to get an autographed copy of his book, dedicated autographed copy. You'll never get that chance again. We'll be right back.
+All right, Doctor, stay right there. Take a break. It'll be about four or five minutes. We'll be back with more. Apollo 14 astronaut Dr. Edgar Mitchell is our guest, and he's written a book. Get a pencil, get a paper, because he's going to offer you an opportunity to get an autographed copy of his book, dedicated autographed copy. You'll never get that chance again. We'll be right back.
 
 [01:09:54] Ross Mitchell:  
 On the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -1223,7 +1223,7 @@ There was none.
 In other words, you guys would just get on the mic and say, "Hey, hey, Houston, guess what?"
 
 [01:26:50] Edgar Mitchell:  
-Yeah, exactly. Because the official position at that point in history, it cannot happen. This doesn't exist. So it even discussed. Had it happened, it would have been exactly that. Hey, guys, Houston, look what! Guess what happened?
+Yeah, exactly. Because the official position at that point in history, it cannot happen. This doesn't exist. So it wasn't even discussed. Had it happened, it would have been exactly that. Hey, guys, Houston, look what! Guess what happened?
 
 [01:27:06] Art Bell:  
 Really?
@@ -1325,7 +1325,7 @@ Oh, it's Robert Watts as a producer.
 Oh.
 
 [01:31:16] Edgar Mitchell:  
-One of the producers, he does a marvelous job. Also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this, some of this work around what's coming out of this this new approach to to science and to mystical approaches.
+One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this, some of this work around what's coming out of this this new approach to to science and to mystical approaches.
 
 [01:31:38] Art Bell:  
 Well, there there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May seventh, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
@@ -1406,7 +1406,7 @@ Yeah, and that's quite true.
 Well, that implies that implies a knowledge, though, that he has, that he can't quite fully, or is not willing to quite fully articulate. Sort of a tease.
 
 [01:41:58] Edgar Mitchell:  
-It's probably more not quite able to articulate. I have had exactly that same problem of trying to explain what is the ineffable, and that that has always been the problem between science and our mystical experience. Science wants things precise, well defined, and with exquisite precision. But most of our human experience doesn't have that precision. It has. It's what we feel. It is our reaction to an environment, and there aren't words to properly describe it. If it were, then it wouldn't be such a experience.
+It's probably more not quite able to articulate. I have had exactly that same problem of trying to explain what is the ineffable, and that that has always been the problem between science and our mystical experience. Science wants things precise, well defined, and with exquisite precision. But most of our human experience doesn't have that precision. It has. It's what we feel. It is our reaction to an environment, and there aren't words to properly describe it. If it were, then it wouldn't be such a mystical experience.
 
 [01:42:45] Art Bell:  
 All right. Well, you you have had the ultimate physical experience, the science experience of going to the moon. Do you think the ultimate answers that man seeks are going to be found in the hard sciences, or do you think that we will have to turn inward to find those answers?
@@ -1772,7 +1772,7 @@ Well, I don't know whether we shouldn't be there. I think we have to understand 
 Fascinating, Doctor. I have held you now for two hours. I have one hour of the program left, and if you are up to it, I would hold you, or if you wish to rush off to breakfast, I know it's about six o'clock in the morning there.
 
 [02:16:01] Edgar Mitchell:  
-Well, let me get a refinish my teacup, and I'll stay with you a little bit if you like, because I enjoyed talking with.
+Well, let me replenish my teacup, and I'll stay with you a little bit if you like, because I'm enjoying talking with everybody.
 
 [02:16:07] Art Bell:  
 Absolutely excellent. All right, please go right ahead and do that. In the meantime, I'll begin to tell everybody how to get your book once again.
@@ -1817,7 +1817,7 @@ Very good. On the first-time caller line, you're on the air with Dr. Edgar Mitch
 Hello. Hi. To both of you, it's a great honor to speak to you, Dr. Mitchell. And I had a question. What was the most unexpected event that occurred during the Apollo 14 mission?
 
 [02:24:35] Edgar Mitchell:  
-Well, two two things on the lunar surface. It was the difficulty of our navigation on presumably relatively flat surface, finding out it wasn't so flat after all, and in general, it was this perception of Earth from space which was overwhelming to many of us of seeing this awesome planet we call Earth and getting this new perspective that we're talking about the epiphany, the insight, the wow, the aha. That that to me was the unexpected overwhelming.
+Well, two two things on the lunar surface. It was the difficulty of our navigation on a presumably relatively flat surface, finding out it wasn't so flat after all, and in general, it was this perception of Earth from space which was overwhelming to many of us of seeing this awesome planet we call Earth and getting this new perspective that we're talking about the epiphany, the insight, the wow, the aha. That that to me was the unexpected overwhelming.
 
 [02:25:16] Caller 19:  
 Did it seem surrealistic to you? Like, am I really here?
@@ -1997,10 +1997,10 @@ Mm-hmm.
 We were slated to do the Apollo 13 flight, and NASA headquarters suggested that since Alan had not been in training for some time, he ought to take a little more time to train, and negotiated a crew switch with Jim Lovell's crew, which was then Apollo 14. So they we switched crews and switched missions. They got the bad bird, and we got the good one, and that was kind of the break of the draw.
 
 [02:38:12] Art Bell:  
-Still, you must. What were you doing when 13 was doing
+Still, you must. What were you doing when 13?
 
 [02:38:15] Edgar Mitchell:  
-Exactly if you saw Apollo 13, I was doing exactly in the lunar module, what Ken Mattingly was doing in the command module, learning how to fly that beast as a lifeboat, low power, no power, manually. It's kind of like learning to take your sailboat on the open seas, or let's say your dinghy on the open seas, and turn it into a lifeboat to bring the major craft home.
+Well, I was doing exactly, if you saw Apollo 13, I was doing exactly in the lunar module, what Ken Mattingly was doing in the command module, learning how to fly that beast as a lifeboat, low power, no power, manually. It's kind of like learning to take your sailboat on the open seas, or let's say your dinghy on the open seas, and turn it into a lifeboat to bring the major craft home.
 
 [02:38:43] Art Bell:  
 Was it as frantic as depicted in Apollo 13?
