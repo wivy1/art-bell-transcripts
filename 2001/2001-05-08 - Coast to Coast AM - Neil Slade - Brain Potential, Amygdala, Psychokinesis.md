@@ -1394,7 +1394,7 @@ We're now up to five brain books.
 Five brain books.
 
 [02:08:17] Neil Slade:  
-And if you're just ordering your first brain book from me, and this all comes from 35 years of research started by T.D.A. Lingo in 1957, who looked for methods by which ordinary persons could find, could do fun and easy and very quick exercises that would supercharge their creative intelligence, pleasure, and paranormal abilities. Right. And so over the since 1989, I've been working on a series of books that takes all of that research plus all the data that I've been getting over the past 10 years from people. You know, the first book came out, and people wrote back and contact me, say, "Well, I did this and it worked, and I did this and it didn't work." So the next book evolved, and we and we've learned over the years what works and what doesn't work. So we've got a series of books. First book to get is called "The Frontal Lobes Supercharge," and has all the basic brain self-control information, and people will understand how their brain works and learn how they can click on the most advanced.
+And if you're just ordering your first brain book from me, and this all comes from 35 years of research started by T.D.A. Lingo in 1957, who looked for methods by which ordinary persons could find, could do fun and easy and very quick exercises that would supercharge their creative intelligence, pleasure, and paranormal abilities. Right. And so over the since 1989, I've been working on a series of books that takes all of that research plus all the data that I've been getting over the past 10 years from people. You know, the first book came out, and people wrote back and contacted me, say, "Well, I did this and it worked, and I did this and it didn't work." So the next book evolved, and we and we've learned over the years what works and what doesn't work. So we've got a series of books. First book to get is called "The Frontal Lobes Supercharge," and has all the basic brain self-control information, and people will understand how their brain works and learn how they can click on the most advanced.
 
 [02:09:29] Art Bell:  
 This will actually teach them, right?
@@ -1424,7 +1424,7 @@ I guess so. That's what my brain said to charge for this book. We try to keep it
 All right.
 
 [02:10:53] Neil Slade:  
-And then people can get a whole set of they can get all the books and all the music and it's cheaper that way. Or they just get one. Or they just get the ones that they want.
+And then people can get a whole set of they can get all the books and all the music and it's cheaper that way. Or they can just get one. Or they can just get the ones that they want.
 
 [02:11:03] Art Bell:  
 All right. And so how do they do that?
@@ -1625,7 +1625,7 @@ Makes sense.
 Then you twinkle, twinkle, and a week later you can play a really simple piece, and in a month you're playing little Mozart, and in a couple years you're playing Beethoven sonatas, and then you're going out on the road and you're out and done, you know what I mean? So it's a cumulative, it's an accumulative thing. But the way you get started is just with the amygdala clicking, and just try it, you know, without, you know, just try it for a couple days, and I tell you, the reports I get from people saying, "Man, something's happening. I'm, and I don't understand why, but you know, ever since I started doing this clicking-"
 
 [02:23:42] Art Bell:  
-Listen, we're at the bottom of the hour. Soon we're going to take some phone calls, but I've got to tell everybody out there this was no joke. You know, I'll kid around sometimes on some things. Somebody named Moose in Buffalo says, "Come on, Art, is this a joke?" No, Moose. This is not a joke. This is real, Moose. It's real. I get these fast blasts. I don't know that we'll ever be able to properly explain this for Moose, but hang in there, Moose, and keep listening, keep tickling, and even you, Moose, well, you never know. You know, I'm really got to admit that that was strange. At the exact second that he said tickle it and moved the switch forward, I was really working with it. I had my eyes closed. I was doing exactly as he said, and of all those hours and all those seconds when this thing, the squelch, could have broken on the VHF radio, it chooses that second to break. Now that is really, really, really weird. And that radio has been on all during this evening's program preparation, and all through the program, I kept it on. I didn't realize I had. I should have. I was kind of dumb actually, but it was quiet, so I just didn't think about it. And in that instant, it broke squelch, as if some sort of energy suddenly was heard and took it over the threshold of the squelch. That was really, really, really weird. All right, back to Neil Slade, and we're going to begin to take some calls. If that's okay by you.
+Listen, we're at the bottom of the hour. Soon we're going to take some phone calls, but I've got to tell everybody out there this was no joke. You know, I'll kid around sometimes on some things. Somebody named Moose in Buffalo says, "Come on, Art, is this a joke?" No, Moose. This is not a joke. This is real, Moose. It's real. I get these fast blasts. I don't know that we'll ever be able to properly explain this for Moose, but hang in there, Moose, and keep listening, keep tickling, and even you, Moose, well, you never know. You know, I'm really got to admit that that was strange. At the exact second that he said tickle it and moved the switch forward, I was really working with it. I had my eyes closed. I was doing exactly as he said, and of all those hours and all those seconds when this thing, the squelch, could have broken on the VHF radio, it chooses that second to break. Now that is really, really, really weird. And that radio has been on all during this evening's program preparation, and all through the program, I kept it on. I didn't realize I had. I shouldn't have. It was kind of dumb, actually, but it was quiet, so I just didn't think about it. And in that instant, it broke squelch, as if some sort of energy suddenly was heard and took it over the threshold of the squelch. That was really, really, really weird. All right, back to Neil Slade, and we're going to begin to take some calls. If that's okay by you.
 
 [02:25:30] Neil Slade:  
 That's okay by me. You know, I have to mention too. We have a doctor with three medical degrees in Cleveland who is now going to begin research that will document the changes in the brain, as observed by brain scanning machines when people do this amygdala clicking thing. I'm always hearing from psychologists and doctors and social people and educators who are who have read the books and who understand, and they're using you know all the different amygdala clicking techniques presented. So you know, well I know
@@ -1751,7 +1751,7 @@ There's a couple ideas that come to mind. One is very often when we need somethi
 That's never happened to me. Every time I look down when I forget my watch, and I do it all the time, it's a reflex when you wear a watch to look at it. My wrist has always been empty. My watch has never appeared. It's always where I left it by the bed.
 
 [02:35:41] Neil Slade:  
-I understand what you're saying, and here's the thing: when I noticed my watch was missing because I got downstairs and my neighbor was coming down his stairs at the same time, and I believe he remarked to me what time was it, and that's when I looked at my wrist and I said, "Oh, I well, I don't have my watch, so I know I didn't have my watch on my wrist until I got further down the street, close to the lesson.
+I understand what you're saying, and here's the thing: when I noticed my watch was missing because I got downstairs and my neighbor was coming down his stairs at the same time, and I believe he remarked to me what time was it, and that's when I looked at my wrist and I said, "Oh, I- well, I don't have my watch." So I know I didn't have my watch on my wrist until I got further down the street, close to the lesson.
 
 [02:36:07] Art Bell:  
 Pretty advanced stuff, Neil.
@@ -1781,7 +1781,7 @@ You brought up an interesting point a little bit earlier when you were talking a
 We've got the video. Have you seen it?
 
 [02:36:41] Caller 7 (Charlie):  
-Oh no, I have it. I have access to a computer. But
+Oh no, I haven't. I don't have access to a computer. But-
 
 [02:36:44] Neil Slade:  
 Go to your library.
@@ -1790,7 +1790,7 @@ Go to your library.
 Yeah,
 
 [02:36:45] Neil Slade:  
-You don't want to miss.
+You don't want to miss it.
 
 [02:36:46] Art Bell:  
 Yeah, you really don't want to miss this one.
