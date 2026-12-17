@@ -1700,7 +1700,7 @@ Hey, I was I was thinking that maybe these these frogs are evolving into the chu
 [01:53:03] Art Bell:  
 Well, you know what you say has actually some value. They're not evolving into chupacabras, but if there are deformed frogs, then why should we not believe there are chupas?
 
-[01:53:17] Unknown Speaker 10:  
+[01:53:17] Caller 23:  
 That's right.
 
 [01:53:18] Art Bell:  
@@ -1727,7 +1727,7 @@ God, scared me. Yeah, I'm in Houston, Texas here, and we have a problem here tha
 [01:53:46] Art Bell:  
 Yes, sir.
 
-[01:53:47] Unknown Speaker 11:  
+[01:53:47] Unknown Speaker 10:  
 Now.
 
 [01:53:47] Caller 24:  
@@ -2096,7 +2096,7 @@ Dan Quayle has matured a great deal.
 [02:11:55] Caller 29:  
 Yeah, I think he would have done really good, and not only that, Americans shouldn't be surprised that economy's doing really good and everything like that. That's
 
-[02:12:03] Unknown Speaker 12:  
+[02:12:03] Unknown Speaker 11:  
 Right.
 
 [02:12:03] Caller 29:  
@@ -2459,7 +2459,7 @@ Sorry. Number one, always number one.
 [02:26:43] Caller 34:  
 And then I remembered something that my dad had told me about. Now they live back in Northern Indiana, and if there's ever an expert on fishing, it's my dad.
 
-[02:26:52] Unknown Speaker 13:  
+[02:26:52] Unknown Speaker 12:  
 Mm-hmm.
 
 [02:26:54] Caller 34:  
@@ -2780,7 +2780,7 @@ It's the revenge of the frogs.
 [02:39:35] Caller 39:  
 No, not the revenge of frogs. No, no, no,
 
-[02:39:38] Unknown Speaker 14:  
+[02:39:38] Unknown Speaker 13:  
 No, no.
 
 [02:39:38] Art Bell:  
