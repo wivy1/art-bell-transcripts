@@ -305,13 +305,13 @@ Okay. Well, let's see.
 The headline is "Verdants' bags are packed."
 
 [00:25:38] Phillip H. Krapf:  
-Yeah, right. That that was on the book's website, the website that my publishers set up, and it says, and this was May thirtieth, I believe, or is there thirty days in September? May thirty-one days in May, I think there are.
+Yeah, right. That that was on the book's website, the website that my publisher set up, and it says, and this was May thirtieth, I believe, or is there thirty days in September? May thirty-one days in May, I think there are.
 
 [00:25:54] Art Bell:  
 Right.
 
 [00:25:55] Phillip H. Krapf:  
-Yeah, I think it was dated at anyway at end of May. It says several days ago I received word that the moment any faction on Earth, be it a government, be it a government or other geopolitical, social, or special interest group, uses a nuclear device as a weapon against any perceived enemy, the verdants will be leaving the environs of Earth. There is great concern among the extraterrestrials that long-running conflicts, mostly most notably in the Middle East and on the Indian subcontinent, have escalated to the point in recent months where the likelihood of the use of nuclear weapons by one or more of the combatants has become a very distinct and disastrous possibility. If and this is in quotes here, if the nuclear virus is unleashed, it will be beyond the ability of anyone to contain, and likely will spread across the face of the Earth like a pestilence of unimaginable horror and proportions. The statement from the verdants says, and then continuing quoting. At that point, we will consider the human race a lost cause and not worth monitoring any longer. In the hopes of one day nurturing it so that it could take its place among the intergalactic community of enlightened beings, it will be time for us to move on and leave the species to play out its destiny, which is not very bright at the moment. The statement continued, and that's the end of the quote there. And then the last paragraph says the statement came to me directly from an official representative of the Verdants, not from a human intermediary, and has been sanctioned by the Intergalactic Federation of Sovereign Planets. And I was given authorization to release it immediately.
+Yeah, I think it was dated at anyway at the end of May. It says several days ago I received word that the moment any faction on Earth, be it a government, be it a government or other geopolitical, social, or special interest group, uses a nuclear device as a weapon against any perceived enemy, the verdants will be leaving the environs of Earth. There is great concern among the extraterrestrials that long-running conflicts, mostly most notably in the Middle East and on the Indian subcontinent, have escalated to the point in recent months where the likelihood of the use of nuclear weapons by one or more of the combatants has become a very distinct and disastrous possibility. If and this is in quotes here, if the nuclear virus is unleashed, it will be beyond the ability of anyone to contain, and likely will spread across the face of the Earth like a pestilence of unimaginable horror and proportions. The statement from the verdants says, and then continuing quoting. At that point, we will consider the human race a lost cause and not worth monitoring any longer. In the hopes of one day nurturing it so that it could take its place among the intergalactic community of enlightened beings, it will be time for us to move on and leave the species to play out its destiny, which is not very bright at the moment. The statement continued, and that's the end of the quote there. And then the last paragraph says the statement came to me directly from an official representative of the Verdants, not from a human intermediary, and has been sanctioned by the Intergalactic Federation of Sovereign Planets. And I was given authorization to release it immediately.
 
 [00:27:40] Art Bell:  
 That's exactly as I read it.
@@ -413,7 +413,7 @@ I don't think there's any. I don't think there's any any doubt about that. And a
 Oh, really?
 
 [00:35:29] Phillip H. Krapf:  
-Oh, yeah. From and I don't remember. I was talking to my publisher the other day. We were discussing this, and I said I don't remember if I put it in the book. I know I had it in my notes, but we had a discussion on this one time where they take a a real, real long view of people's religions. They have great respect for people's religions, and they themselves are religious, and they. not get involved in make any judgments whatsoever on how people worship, and I think if I remember the discussion, that one of the reasons they don't interfere is that they feel that God has a plan for every species, and that they they don't know what that plan is. They don't know what God's plan is. Let's say for the humans, whether we're supposed to, you know.
+Oh, yeah. From and I don't remember. I was talking to my publisher the other day. We were discussing this, and I said I don't remember if I put it in the book. I know I had it in my notes, but we had a discussion on this one time where they take a a real, real long view of people's religions. They have great respect for people's religions, and they themselves are religious, and they do not get involved in make any judgments whatsoever on how people worship, and I think if I remember the discussion, that one of the reasons they don't interfere is that they feel that God has a plan for every species, and that they they don't know what that plan is. They don't know what God's plan is. Let's say for the humans, whether we're supposed to, you know.
 
 [00:36:33] Art Bell:  
 You cannot imagine how interesting that is. You're suggesting they they believe in a creative force.
@@ -1267,7 +1267,7 @@ KFI, the monster of the west.
 Yeah, they sure are. Except when you get out in Canyon Country.
 
 [01:29:38] Art Bell:  
-Listen, I'm telling you though, that six forty signal, that clear signal, is the damnedest thing. They are stronger here where I am than any other station on the dial, on the AM dial. They are the strongest station on the AM dial, and I'm out here not far from Death Valley. Wow. That's big signal.
+Oh, listen, I'm telling you though, that six forty signal, that clear signal, is the damnedest thing. They are stronger here where I am than any other station on the dial, on the AM dial. They are the strongest station on the AM dial, and I'm out here not far from Death Valley. Wow. That's big signal.
 
 [01:30:01] Caller 7 (John):  
 Yeah, it sure is. And another thing, I'd just like to say to you too. I I work out here in Hollywood, and you've certainly kept me company on a lot of all nighters I've been on. So I just want to say thanks.
@@ -1474,7 +1474,7 @@ I heard that. Yeah, that this doctor did did help Howard. I heard that.
 Well, I wasn't able to get to New York, Art, but I got his book, Healing Back Pain. I read about half of it, and I swear to God, in three days, my back pain was a thing of the past.
 
 [01:40:02] Art Bell:  
-Well, I'll give it a try. I have a copy of that, folks. Sir, now that you mention it, I have a copy. Thank you very much. Someone sent it to me. I haven't gotten to it yet, but I I've been to some of the best sports doctors in Los Angeles in the world. You know, take care of the NFL players and that sort of thing. So I kind of know what the story is with my back, but I'll read anyway. You are
+Well, I'll give it a try. I have a copy of that book. Sir, now that you mention it, I have a copy. Thank you very much. Someone sent it to me. I haven't gotten to it yet, but I I've been to some of the best sports doctors in Los Angeles in the world. You know, take care of the NFL players and that sort of thing. So I kind of know what the story is with my back, but I'll read anyway. You are
 
 [01:41:03] Art Bell:  
 Our love is alive, and so it begins. And you know, I think I like this because I think basically I feel that love is probably, truthfully, the most important, powerful human emotion that exists, and there's a lot more to it than we understand right now. We'll be right back if you'll be so kind as to stay planted. Let us step back into the night. First-time caller line, you're on the air. Hello.
