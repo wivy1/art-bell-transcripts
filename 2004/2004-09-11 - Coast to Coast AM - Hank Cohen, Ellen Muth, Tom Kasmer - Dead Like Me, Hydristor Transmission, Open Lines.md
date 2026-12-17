@@ -1052,7 +1052,7 @@ God, it's an incredible program. I love it. I absolutely love it. So you've been
 [01:12:20] Caller 1 (Bob):  
 Yes.
 
-[01:12:20] Unknown Speaker 10:  
+[01:12:20] Caller 1 (Bob):  
 Yeah.
 
 [01:12:21] Caller 1 (Bob):  
