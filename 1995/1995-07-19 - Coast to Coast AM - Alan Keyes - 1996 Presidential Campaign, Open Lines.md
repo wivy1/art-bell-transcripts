@@ -1957,7 +1957,7 @@ I'm calling from near Santa Rosa, California, where you also have a station. But
 Well, look, thanks for the report. And if you have something quick to say, go ahead. But I was really kind of, I guess I was hoping to get mainly people up there in Utah hearing it for the first time. And of course, there you are at one of our regular affiliates. Yeah.
 
 [02:24:30] Caller 18:  
-Well, I pick you up on about twelve or thirteen different stations from here. Yeah, I have an old ATS eight hundred three that I use.
+Well, I pick you up on about 12 or 13 different stations from here. Yeah, I have an old ATS-803 that I use.
 
 [02:24:40] Art Bell:  
 Hey, that's a great radio.
