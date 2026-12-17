@@ -897,10 +897,10 @@ It is incredible, and I'm about to post all this information on my website about
 All right. Well, you're being heard. Believe me. Now, she wrote a book. Diana's authored a book called Jet Smart. In it, there are all kinds of tips, like the ones you heard in the in the first hour. Practical things like how to sneak into first class. Practical things like how not to get sick on an airliner, and I guess all kinds of tips on airliners. Where can they get your book?
 
 [01:02:02] Diana Fairechild:  
-They can call one eight hundred five two four eight four seven seven, and they'll have. If they mention Art Bell, they can have a significant discount. It's normally fifteen dollars would post it to be ten dollars for anybody that says Art Bell in the next forty-eight hours.
+They can call 1-800-524-8477, and they'll have. If they mention Art Bell, they can have a significant discount. It's normally fifteen dollars would post it to be ten dollars for anybody that says Art Bell in the next forty-eight hours.
 
 [01:02:20] Art Bell:  
-You're kidding! Boy, they cook that one up fast. One eight hundred five two four eight four seven seven. If you mention my name, a recent survivor of a near air disaster, then you get five dollars off,
+You're kidding! Boy, they cook that one up fast. 1-800-524-8477. If you mention my name, a recent survivor of a near air disaster, then you get five dollars off,
 
 [01:02:36] Diana Fairechild:  
 Huh? Or they can go into their local bookstore, Borders and Barnes and Noble, and a lot of bookstores are stocking it.
@@ -1363,13 +1363,13 @@ Jet Smart, and hundreds of tips in there on where to sit, how to avoid getting s
 Oh, absolutely, Art.
 
 [01:24:43] Art Bell:  
-And and for everybody else, if you want, it's one eight hundred five two four eight four seven seven. If you call that number, you'll get an autographed copy.
+And and for everybody else, if you want, it's 1-800-524-8477. If you call that number, you'll get an autographed copy.
 
 [01:24:54] Diana Fairechild:  
 That's right, autograph discounted copy.
 
 [01:24:56] Art Bell:  
-Discount. That's right, ten bucks instead of fifteen. One eight hundred five two four eight four seven seven. And her website is available through mine right now at `www.artbell.com`. So go take a look at her website, get her book, Diana. Thank you.
+Discount. That's right, ten bucks instead of fifteen. 1-800-524-8477. And her website is available through mine right now at `www.artbell.com`. So go take a look at her website, get her book, Diana. Thank you.
 
 [01:25:12] Diana Fairechild:  
 It was a pleasure. All right, thank you very much.
