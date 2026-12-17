@@ -1058,22 +1058,22 @@ Oof!
 And I'm telling you, your mind becomes so sharp, and your voice becomes so fine. And your ears become-you you hear things that so so much better, and your eyes, you see the leaves are more brilliantly. They look like they did when you were five years old, and things, everything changes, and when you go into a fast, and we recorded that album while we were taking while we were fasting, and he came in and woke me up after five days of being awake, you know, with him and doing this fast and everything. I'd laid down for thirty minutes. If you've ever been up for a long time and laid down for thirty minutes, you're really tired.
 
 [01:52:26] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:52:26] Merle Haggard:  
-That's the moment you're just about to go under. He woke me up. Out in the bus, I had this parking lot out there. He said, well, I found this song on this Emmylou Harris record called Pancho and Lefty. He said, I think it would be a hit. And he said, I think we ought to cut it. And I said, boy, I think you're right. He said, well, I've got the band in there right now. I said, well, it's 4.30. And I said, I can't even see what you've got written down there. And I said, I'll put my part on in the morning. He said, no. He said, I want you to do it live with me. I said, you're serious? He said, yeah. He said, get up. Come in here. So I got up and went in there, and they had the band-all some of the greatest players in that room, and they kicked this song off, and handed me these lyrics written on the back of a paper sack, and said, "Sing these, sing this, sing these lines," and they hung this melody to me, and we did it one time through, and that was it, and I went back and went to bed, and about a month later, it was number one, and that's an incredible story.
+That's the moment you're just about to go under. He woke me up. Out in the bus, I had this parking lot out there. He said, "Well, I found this song on this Emmylou Harris record called 'Pancho and Lefty.'" He said, "I think it would be a hit." And he said, "I think we ought to cut it." And I said, "Boy, I think you're right." He said, "Well, I've got the band in there right now." I said, "Well, it's 4:30." And I said, "I can't even see what you've got written down there." And I said, "I'll put my part on in the morning." He said, "No." He said, "I want you to do it live with me." I said, "You're serious?" He said, "Yeah." He said, "Get up. Come in here." So I got up and went in there, and they had the band-all some of the greatest players in that room, and they kicked this song off, and handed me these lyrics written on the back of a paper sack, and said, "Sing these, sing this, sing these lines," and they hung this melody to me, and we did it one time through, and that was it, and I went back and went to bed, and about a month later, it was number one, and that's an incredible story.
 
 [01:53:41] Art Bell:  
-That is an incredible.
+That is an incredible story.
 
 [01:53:49] Merle Haggard:  
-With something I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. Can you think of his name?
+It was something. I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. Can you think of his name?
 
 [01:54:11] Art Bell:  
 Well, anyway, it's a grand.
 
 [01:54:13] Merle Haggard:  
-Towns Van Zandt. Townes Van Zandt wrote the song. Huh. And incredible song. I mean, it sold a million quick. You know, it was one of those instant hits.
+Townes Van Zandt. Townes Van Zandt wrote the song. Huh. And incredible song. I mean, it sold a million quick. You know, it was one of those instant hits.
 
 [01:54:23] Art Bell:  
 Yeah, creativity comes in these great bursts, and for a while you just can't do anything wrong. Everything you do will turn out right, and it can go the other way too.
