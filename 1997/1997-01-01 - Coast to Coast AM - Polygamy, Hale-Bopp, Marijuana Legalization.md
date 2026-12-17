@@ -639,16 +639,13 @@ Because of the Mormons.
 Correct. Correct. A similar trick was used by the cotton industry to get cannabis made illegal, but I'm not aware of the timeframe of that.
 
 [00:47:52] Art Bell:  
-Well, do you see any way that that is a constitutional law? Not
+Well, do you see any way that that is a constitutional law?
 
 [00:47:56] Caller 11 (Robert):  
-At all. Not
+Not at all.
 
 [00:47:57] Art Bell:  
-At
-
-[00:47:57] Caller 11 (Robert):  
-All.
+Not at all.
 
 [00:47:59] Art Bell:  
 So, somebody could challenge it.
