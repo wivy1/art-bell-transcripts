@@ -289,9 +289,7 @@ How
 About this? How about this scenario? How about like Gene Roddenberry, for instance, and a lot of other writers and stuff that are out there? Could could it possibly be that these people were kind of like preempting us a little bit for what is for actually what is going to happen in this world? I mean, you know,
 
 [00:29:53] Art Bell:  
-You
-
-Mean science fiction writers preparing us for what is coming?
+You mean science fiction writers preparing us for what is coming?
 
 [00:29:58] Caller 6 (Les):  
 Yeah, to the extent of where you know, letting us know, you know, the the awakening, so to speak, that this is really can happen, and it is happening. I mean, I firmly believe we've already been visited, and I mean, good grief, we're not the only planet out there that has life on it, you know. And I just thought all these people that are writing all these great shows that are out there should be like letting the public know, in in in their own way, of what really is going to happen someday here. I mean, I get a feeling with all the stuff that's happening in the world and and everything that some of this stuff is really true, you know. And I just thought it would lay it on the public out there and just think about it, you know, the the Area 51 and all the kind of stuff, you know. Well,
@@ -714,9 +712,7 @@ However, however, yeah, all of my mail. We opened mail for several hours today, 
 Well, I, you know, sort of hope you get it. I thought that you might be interested in seeing it. But before I, you know, you know, you know, sent this to you, I got to thinking of of a little picture in my mind. You know, you are the king of you know talk radio,
 
 [00:50:34] Caller 12 (Steve):  
-And
-
-I am sort of you know, like imagine you sitting on a throne,
+And I am sort of you know, like imagine you sitting on a throne,
 
 [00:50:39] Art Bell:  
 And
@@ -788,9 +784,7 @@ Okay, I'm.
 It's got to
 
 [00:55:57] Art Bell:  
-Be
-
-Me.
+Be me.
 
 [00:55:57] Caller 14:  
 I'm calling in regards to the.
@@ -4059,9 +4053,7 @@ Does. Why not you?
 But I predict that there's not going to be any major earthquakes in California. I mean, back in ' 92 we had a possible major ground displacement, a possible crack in the continental shelf, and I don't think that there's much more that you know that can be done. But I would, I would just recommend. I think that Mother Nature's in charge, and there's not a lot you can do about it. And and I've got a lot more trust in natural phenomena such as rainbows. I've got a lot more faith in rainbows than I do in conjectures, because I know a lot of people at Caltech, and they were packing their bags and getting all their survival gear, and oh, we're going to have a whole bunch of stuff. I believe in rainbows. Yeah, and they were wrong. They were absolutely wrong. And it's easy to make conject predictions. Right. But but when you have to make the call, do we evacuate? Do we move people, or do they stay? Do we create a panic? Do we do this? Do we do that? And you have to be exactly right in your decision.
 
 [02:40:38] Caller 52 (Mike):  
-You
-
-Know, it's not something that you can just you know call in and then walk away from.
+You know, it's not something that you can just you know call in and then walk away from.
 
 [02:40:42] Art Bell:  
 Well, that's right.
@@ -4073,16 +4065,16 @@ And I just think that I have a lot more faith in rainbows and Mother Nature and 
 Well, people, you know, people are always going to make those kind of predictions, and I think people take them in stride. I mean, people have been predicting California earthquakes for long as I've been alive.
 
 [02:41:04] Caller 52 (Mike):  
-But I have learned, as far as earthquakes are concerned, that there are actually two different types of earthquakes. There are those that go up and down, and back
+But I have learned, as far as earthquakes are concerned, that there are actually two different types of earthquakes. There are those that go up and down, and back and forth.
 
 [02:41:14] Art Bell:  
-And forth. That's right.
+That's right.
 
 [02:41:15] Caller 52 (Mike):  
-And there, you know, and I think there's a. I don't know if we got hit by a jackhammer or what, but you know, it's kind of. I just have a lot of faith in rainbows because I mean. All
+And there, you know, and I think there's a. I don't know if we got hit by a jackhammer or what, but you know, it's kind of. I just have a lot of faith in rainbows because I mean.
 
 [02:41:28] Art Bell:  
-Right, sir. I've got it. I think you need not repeat it again. I believe in rainbows too. I've seen them. I've seen them. Happens a lot when it rains and the sun's out. West of the Rockies, you're on the air. Hello there. No, you're not. East, east, east of the Rockies, you're on the air.
+All right, sir. I've got it. I think you need not repeat it again. I believe in rainbows too. I've seen them. I've seen them. Happens a lot when it rains and the sun's out. West of the Rockies, you're on the air. Hello there. No, you're not. East, east, east of the Rockies, you're on the air.
 
 [02:41:47] Caller 53 (Mike):  
 Well, good morning, Mr. Bell.
@@ -4100,39 +4092,37 @@ Ah, my birthplace.
 Your birthplace.
 
 [02:41:59] Art Bell:  
-Yes, sir
+Yes, sir.
 
 [02:42:00] Caller 53 (Mike):  
-Another Tar Heel
+Another Tar Heel.
 
 [02:42:02] Caller 53 (Mike):  
-And
-
-I would like to say happy new year from Toby Missy Callista and Spot Toby is currently fifteen pounds of tuxedo cat sitting in my lap
+And I would like to say Happy New Year from Toby, Missy, Callista, and Spot. Toby is currently 15 pounds of tuxedo cat sitting in my lap.
 
 [02:42:13] Art Bell:  
-Is Spot a dog
+Is Spot a dog?
 
 [02:42:15] Caller 53 (Mike):  
-No Spot is a pure white female kitten with one black spot directly between her ears
+No, Spot is a pure white female kitten with one black spot directly between her ears.
 
 [02:42:23] Art Bell:  
-I guess you can name a cat Spot it's a little it's sort of heresy but
+I guess you can name a cat Spot. It's a little, it's sort of heresy, but...
 
 [02:42:27] Caller 53 (Mike):  
-Well I mean if Data could do it on Star Trek why can't I
+Well, I mean, if Data could do it on Star Trek, why can't I?
 
 [02:42:30] Art Bell:  
-Yeah that's right
+Yeah, that's right.
 
 [02:42:31] Caller 53 (Mike):  
-I have just got through I wanted to make a comment on a fax that you read at the very beginning of your show tonight about the states' rights
+I have just got through. I wanted to make a comment on a fax that you read at the very beginning of your show tonight about the states' rights.
 
 [02:42:43] Art Bell:  
-Oh yes and
+Oh, yes.
 
 [02:42:45] Caller 53 (Mike):  
-There has been talk here in the South, as unusual as this may sound. You know, Bill Clinton, basically, with his attack on the tobacco-producing states geographically, recreated the Confederacy. But you know, the as I listened to your predictions the other night, several civil wars throughout the world were predicted. I'm beginning to wonder if we're not about to see a revolution, civil war, whatever you want to call it, here in America.
+And there has been talk here in the South, as unusual as this may sound. You know, Bill Clinton, basically, with his attack on the tobacco-producing states geographically, recreated the Confederacy. But you know, the as I listened to your predictions the other night, several civil wars throughout the world were predicted. I'm beginning to wonder if we're not about to see a revolution, civil war, whatever you want to call it, here in America.
 
 [02:43:24] Art Bell:  
 Think so?
