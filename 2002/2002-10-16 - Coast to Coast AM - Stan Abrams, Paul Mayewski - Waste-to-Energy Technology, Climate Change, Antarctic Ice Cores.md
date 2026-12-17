@@ -1526,10 +1526,10 @@ Very impressive. Wow.
 Yes, and so I was wondering if you were familiar with James Kepler Davis at all.
 
 [02:45:31] Paul Mayewski:  
-No, I'm not. I certainly know about Davis Strait. Okay.
+No, I'm not. I certainly know about Davis Strait.
 
 [02:45:34] Caller 5 (Nicole):  
-Well, he was a rear admiral, and he died about 15 years ago at the age of 100.
+Okay. Well, he was a rear admiral, and he died about 15 years ago at the age of 100.
 
 [02:45:40] Paul Mayewski:  
 Wow.
@@ -1538,16 +1538,19 @@ Wow.
 And, anyways, it's just funny. I thought I would call because he used to have a cocktail on holidays and talk about discovering the North Pole and how that was kind of a fantasy of his. So I really admire what you're doing and I know how unique it is. And so I just thought that I would.
 
 [02:46:03] Art Bell:  
-We appreciate your call. Okay.
+We appreciate your call.
 
-[02:46:05] Caller 5 (Nicole):  
+[02:46:04] Caller 5 (Nicole):  
+Okay.
+
+[02:46:05] Paul Mayewski:  
 Thank you.
 
 [02:46:05] Art Bell:  
-Take care. Let's just keep moving. Wildcard line, you're on the air with Doctor Mayewski. Hi.
+Take care. Let's just keep moving. Wildcard line, you're on the air with Doctor Mayewski.
 
 [02:46:11] Caller 6:  
-Hello. Is this me? I forgot which line I called on.
+Hi. Hello. Is this me? I forgot which line I called on.
 
 [02:46:14] Art Bell:  
 Well, only you would know that for certain. Okay. Sounds like you. Yes.
