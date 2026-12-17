@@ -2022,7 +2022,7 @@ Ah, gee, is that mind reading or is that mind controlling?
 We don't know. We don't know the direction of the causality. Did the group cause that pattern, or did this person have the idea and give it to the group, or is it, you know, parallel universes? It's happening simultaneously. I don't know, but it's another interesting phenomenon that happens around these formations.
 
 [02:43:13] Art Bell:  
-All right, doctor, I didn't notice what I would classify as a great deal of love professionally between you and, say, Michael Glickman, and probably quite a bit of the crop circle investigative community in general. Would you think that to be true? Not just of Michael Glickman, but of a lot of the mainstream, ha ha ha, mainstream. I say, researchers into crop circles At odds with them at the moment?
+All right, doctor, I didn't notice what I would classify as a great deal of love professionally between you and, say, Michael Glickman, and probably quite a bit of the crop circle investigative community in general. Would you think that to be true? Not just of Michael Glickman, but of a lot of the mainstream, ha ha ha, mainstream. I say, researchers into crop circles? At odds with them at the moment?
 
 [02:43:43] Simeon Hein:  
 I don't feel at odds with them. I feel that we're all entitled to look at the information and come to our own conclusions.
