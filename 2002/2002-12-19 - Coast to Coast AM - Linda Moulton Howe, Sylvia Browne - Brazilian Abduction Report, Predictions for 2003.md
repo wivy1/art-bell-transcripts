@@ -685,7 +685,7 @@ And the poles are melting. What do you think that's going to be? I mean, we're g
 [01:01:08] Art Bell:  
 Hold it right there. We're at the bottom of the hour. Really, this kind of sings or says exactly what she was talking about. When you see the bird they're talking about through the gray polluted skies, you'll know. Good morning. I'm Art Bell.
 
-[01:02:25] Ross Mitchell:  
+[01:02:25] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:05] Art Bell:  
