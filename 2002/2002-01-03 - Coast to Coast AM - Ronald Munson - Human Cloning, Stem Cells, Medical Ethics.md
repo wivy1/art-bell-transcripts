@@ -443,7 +443,7 @@ Even KEX in Portland, I believe, has stereo.
 AM stereo.
 
 [00:32:43] Caller 5 (Don):  
-Yes. So I mean, you're opening up a whole new.
+Yes. So I mean, you're opening up a whole new market.
 
 [00:32:48] Art Bell:  
 Oh, I'll bet I'm opening up all kinds of things.
