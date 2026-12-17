@@ -305,7 +305,7 @@ Turn the radio off, please.
 Passing the order on.
 
 [00:33:59] Caller 6:  
-Oh wow. Well, I have a couple of questions. Well, number one, I will not be shy on this. I will say, you know, at one point I had an abortion. At another time, I said to the aliens, I said, " Come and take this baby away from me," and they did. And they did, and then that was a second child. But then I ended up having twins.
+Oh wow. Well, I have a couple of questions. Well, number one, I will not be shy on this. I will say, you know, at one point I had an abortion. At another time, I said to the aliens, I said, "Come and take this baby away from me," and they did. And they did, and then that was a second child. But then I ended up having twins.
 
 [00:34:25] Art Bell:  
 Wait, wait, wait, who took the child away?
@@ -410,7 +410,7 @@ Then I take it the demo I did a little while ago on XM was very clear.
 Oh yes, it was a clear and definite the difference between the two of them.
 
 [00:37:39] Art Bell:  
-There you are. All right. Thank you very very much, and take care. It's true. The makers of this new game Prey contacted me, and I said, " Sure, you know it sounds like fun." At this point in my career, I just take on projects that are, you know, sound like they're going to be fun. And I've never been in a. Well, actually, I have been featured in a video game, I think, but my voice has never been in one, so that'll be new. West of the Rockies, you're on the air. Hi.
+There you are. All right. Thank you very very much, and take care. It's true. The makers of this new game Prey contacted me, and I said, "Sure, you know it sounds like fun." At this point in my career, I just take on projects that are, you know, sound like they're going to be fun. And I've never been in a. Well, actually, I have been featured in a video game, I think, but my voice has never been in one, so that'll be new. West of the Rockies, you're on the air. Hi.
 
 [00:38:04] Caller 8:  
 Hi.
@@ -467,7 +467,7 @@ Yes.
 How do you?
 
 [00:38:54] Caller 9 (Keith):  
-Yep, it happened about. I remember my dad kept telling me, " Grandpa's dead," and I kept saying no. And I go to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream was like twenty after four in the morning. And I got go to school in the morning. Tell my mom about it. And probably just ten minutes later, phone rang. And my mom took it, went to the bathroom, and came out. Said Keith, your dad wants to talk to you. My parents were divorced.
+Yep, it happened about. I remember my dad kept telling me, "Grandpa's dead," and I kept saying no. And I go to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream was like twenty after four in the morning. And I got go to school in the morning. Tell my mom about it. And probably just ten minutes later, phone rang. And my mom took it, went to the bathroom, and came out. Said Keith, your dad wants to talk to you. My parents were divorced.
 
 [00:39:22] Art Bell:  
 Okay, well, I think there and then he told you. I think there's absolutely no question that the human mind does receive these kinds of messages in the form of a dream or even in a waking state. I think there's no question about it. At least none in my mind. The only question remaining in my mind, and it'll probably forever be there is what's over on the other side of this physical existence. But the fact that we have increased abilities that we don't yet understand in our brains, I think, is almost simply without question. The living human brain, without question, has qualities that I think will not know about for decades or perhaps a hundred years yet. First time caller line, you're on the air. Hi.
@@ -632,7 +632,7 @@ Well, it wasn't in the junk DNA. What I began looking at, Art, coming from the p
 I would have to agree. It does make sense.
 
 [00:54:19] Gregg Braden:  
-Sure, this and this is in the late 1980s. We did not know about DNA then. Certainly, what we know now. I was working in the defense industry in an area of software development that we call pattern recognition. And the first time I saw human DNA come across the sequences come across my computer screen, I look at and I said, " Wow! I don't know what it says, but there are definitely patterns there. This is not a random sequence." And that led me on the search.
+Sure, this and this is in the late 1980s. We did not know about DNA then. Certainly, what we know now. I was working in the defense industry in an area of software development that we call pattern recognition. And the first time I saw human DNA come across the sequences come across my computer screen, I look at and I said, "Wow! I don't know what it says, but there are definitely patterns there. This is not a random sequence." And that led me on the search.
 
 [00:54:46] Art Bell:  
 All right, I wonder if we're headed toward something like the Bible code.
@@ -686,10 +686,10 @@ Precisely, precisely.
 Whew.
 
 [00:57:35] Gregg Braden:  
-And the again, going back into the my time in the aerospace industry, I didn't understand then what I now understand about DNA, and I began looking for this message the way I was trained as a scientist to look in the world around me. Art, and it was fascinating. It led me on a journey into the temples and the tombs of Egypt, and the monasteries and the highlands in Central China, all through South America, Bolivia, Peru, the shamanic traditions, all through the desert Southwest and India and Nepal, looking as a scientist for the clues. And all the clues simply said, " Stop looking out here. You're not going to find the answer to who you are in the world around you." They all said, " Look within," and I began to take that clue literally. And when I did, following the instructions that were left in a 4,000-year-old Hebrew text, marrying that with the best science of our time, that's how this translation came about.
+And the again, going back into the my time in the aerospace industry, I didn't understand then what I now understand about DNA, and I began looking for this message the way I was trained as a scientist to look in the world around me. Art, and it was fascinating. It led me on a journey into the temples and the tombs of Egypt, and the monasteries and the highlands in Central China, all through South America, Bolivia, Peru, the shamanic traditions, all through the desert Southwest and India and Nepal, looking as a scientist for the clues. And all the clues simply said, "Stop looking out here. You're not going to find the answer to who you are in the world around you." They all said, "Look within," and I began to take that clue literally. And when I did, following the instructions that were left in a 4,000-year-old Hebrew text, marrying that with the best science of our time, that's how this translation came about.
 
 [00:58:32] Art Bell:  
-All right, you're educated to look for patterns. When you looked at our DNA, what did you roughly see that made you say, " Yikes, there is a pattern there"?
+All right, you're educated to look for patterns. When you looked at our DNA, what did you roughly see that made you say, "Yikes, there is a pattern there"?
 
 [00:58:43] Gregg Braden:  
 Repetitive sequences, precisely the same repetitive sequences coming up again and again and again, separated by vast distances of other stuff that I still don't recognize. It's all about language. If for the purposes of our conversation tonight, if our listeners, if we can begin to think, when we talk about cells, we typically think of cells as these spherical capsules of this sticky, gooey protoplasmic stuff.
@@ -851,7 +851,7 @@ Well, which statement?
 Well, that all languages,
 
 [01:14:16] Gregg Braden:  
-Sure they're documented. That's how I have yet to see from cuneiform to Egyptian hieroglyphs to Phoenician to Hebrew and Greek and Latin, even English. I have yet to see, and there are books that document. People have spent entire lifetimes researching and documenting these mystical or hidden number equivalents for the ancient alphabets. There is a book, a couple of books out there. One is entitled " The Eastern Mysteries," another one, " The Western Mysteries," by a gentleman, David Allen Hulse, that has documented a number of these as well as others. There are other books out there. So the and this tradition was very openly acknowledged and used prior to the advent of Western science about 400 years ago, and in the West we began to negate those numeric values. In the West, people didn't in other cultures, in other traditions, they still use them very actively today. And there are rules, very precise rules. In the second century A.D., there was a list of 32 rules that describe precisely how these numbers may be used, so that they're not haphazard. So that there is a precision. There is a science to using the numbers in ancient alphabets.
+Sure they're documented. That's how I have yet to see from cuneiform to Egyptian hieroglyphs to Phoenician to Hebrew and Greek and Latin, even English. I have yet to see, and there are books that document. People have spent entire lifetimes researching and documenting these mystical or hidden number equivalents for the ancient alphabets. There is a book, a couple of books out there. One is entitled "The Eastern Mysteries," another one, "The Western Mysteries," by a gentleman, David Allen Hulse, that has documented a number of these as well as others. There are other books out there. So the and this tradition was very openly acknowledged and used prior to the advent of Western science about 400 years ago, and in the West we began to negate those numeric values. In the West, people didn't in other cultures, in other traditions, they still use them very actively today. And there are rules, very precise rules. In the second century A.D., there was a list of 32 rules that describe precisely how these numbers may be used, so that they're not haphazard. So that there is a precision. There is a science to using the numbers in ancient alphabets.
 
 [01:15:35] Art Bell:  
 And that comes from what text?
@@ -899,7 +899,7 @@ Well, it depends if it says something else. If the message, if the code works th
 Yes.
 
 [01:18:44] Gregg Braden:  
-And you didn't want to disturb them to do it. If you could look into the introduction into the cells of all life, and you could read God eternal within the body, and you say, " Oh, well, that's the way our DNA reads," then it says that we do in fact share a common heritage. If we end up finding some sort of microorganism in another world, and it doesn't read the same, or the code is different, we'll have to see what that code says to know.
+And you didn't want to disturb them to do it. If you could look into the introduction into the cells of all life, and you could read God eternal within the body, and you say, "Oh, well, that's the way our DNA reads," then it says that we do in fact share a common heritage. If we end up finding some sort of microorganism in another world, and it doesn't read the same, or the code is different, we'll have to see what that code says to know.
 
 [01:19:11] Art Bell:  
 Fascinating, but again, you're telling me that this message, God eternal within the body, was sequenced one after the other. It wasn't every fourth or fifth pick, but it was sequenced all together in convertible numbers to words.
@@ -920,7 +920,7 @@ I saw it. Yes.
 Genetic sequence of someone in our future. Those bases that make up all life. It is a combination. Those bases are literally made of the words " God within the body," " God eternal within the body." So as we're as we are looking at the way that DNA is sequenced, we're looking. It's not that the message is hidden in the DNA; it's that the DNA literally is the message. We are made of these different sequences of God within the body, at this uppermost level.
 
 [01:20:25] Art Bell:  
-Well, if that if the pattern is that apparent that when you sat and looked at the DNA, you said, " My God, there is a I see a pattern."
+Well, if that if the pattern is that apparent that when you sat and looked at the DNA, you said, "My God, there is a I see a pattern."
 
 [01:20:34] Gregg Braden:  
 Right.
@@ -1145,7 +1145,7 @@ Yeah, we're just following numbers. We're linking the numbers when we convert
 Exactly
 
 [01:40:43] Gregg Braden:  
-DNA into numbers, and we match those numbers with the numbers of the ancient alphabets. We plug in letters where the numbers used to be, and say, " Tell me what this says." This is what it says.
+DNA into numbers, and we match those numbers with the numbers of the ancient alphabets. We plug in letters where the numbers used to be, and say, "Tell me what this says." This is what it says.
 
 [01:40:54] Art Bell:  
 So then why not see a link to both written and spoken languages? Wouldn't it be almost a natural thing?
@@ -1163,7 +1163,7 @@ Carl Sagan, before he died in 1996, he was testifying before the Senate. With re
 Right?
 
 [01:42:06] Gregg Braden:  
-They ask him. They said, " Dr. Sagan, why should we fund this project? Although it's interesting, of what good is it really if we found a signal from somewhere in space telling us we're part of a greater existence?" And Sagan, he said, even if we didn't find the signal, he said, the search itself, he said, is a cohesive experience, bridging the differences for the whole of the human condition. Just looking, if we ever found anything, if the search were fruitful, it could strengthen the bonds that join all human and other beings on the planet. Is what Dr. Sagan said in a very real sense. We haven't found a signal from space. We found a message embedded into life itself, and I my sense is that as we go deeper into the message, and once we understand really the implications of what this all is all about, it's not that it changes the world, right? It gives us a reason. It's a place to begin. It gives us a reason.
+They ask him. They said, "Dr. Sagan, why should we fund this project? Although it's interesting, of what good is it really if we found a signal from somewhere in space telling us we're part of a greater existence?" And Sagan, he said, even if we didn't find the signal, he said, the search itself, he said, is a cohesive experience, bridging the differences for the whole of the human condition. Just looking, if we ever found anything, if the search were fruitful, it could strengthen the bonds that join all human and other beings on the planet. Is what Dr. Sagan said in a very real sense. We haven't found a signal from space. We found a message embedded into life itself, and I my sense is that as we go deeper into the message, and once we understand really the implications of what this all is all about, it's not that it changes the world, right? It gives us a reason. It's a place to begin. It gives us a reason.
 
 [01:43:03] Art Bell:  
 Well, it would no, it would change the world. If the world suddenly realized that there was an unambiguous, real message in our own DNA that there is God eternal, reads the same within our body. If that message really existed, that certainly would change the world.
@@ -1289,7 +1289,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It is. My guest is Gregg Braden, and I must admit, I find this absolutely fascinating. The whole concept is fascinating. If the methodology is sound, and so far it would seem to be, and the message is really there in our DNA, that message being God or eternal God eternal within the body, then that would seem so clear and nearly so universal that its acceptance, underline that word very important, would change the world.
 
 [01:52:47] Art Bell:  
-This may not be a good analogy, but there are some people who, if asked to look at a cloud formation, they'll look up and they'll say, " I see a woman with big breasts." And then another cloud formation will eventually come, and you'll say, " Look up, and what do you see in that one?" Well, I see a woman with even bigger breasts? So it may not be the proper way to approach this, but you're sure, Gregg, that you're not just seeing what you want to see or finding what you want to find. In other words, that you found some way to find what you want to find.
+This may not be a good analogy, but there are some people who, if asked to look at a cloud formation, they'll look up and they'll say, "I see a woman with big breasts." And then another cloud formation will eventually come, and you'll say, "Look up, and what do you see in that one?" Well, I see a woman with even bigger breasts? So it may not be the proper way to approach this, but you're sure, Gregg, that you're not just seeing what you want to see or finding what you want to find. In other words, that you found some way to find what you want to find.
 
 [01:53:27] Gregg Braden:  
 Well, I wonder where these clouds are. We're looking at. What we've done? I've had to be very clear. That's one of the reasons we did the translation in '01. I didn't publish until '04, just to be very certain, because I recognized the implications and also the responsibility that comes from saying to audiences all over the world: there's a message in the cells of your body.
@@ -1400,7 +1400,7 @@ It's the only thing that we know right now. And the question is, if something li
 Well, wasn't it Einstein who said he didn't know about the third world war, but the fourth would be fought with sticks and stones and sticks and stones.
 
 [02:03:29] Gregg Braden:  
-Yeah, a growing number of scientists now are looking, including Nobel Prize-winning scientists, are looking at whatever it is that happened in the plains of Rajasthan, and they're saying, wait a minute, is it possible that some form of atomic energy has been in our world before? And if so, it behooves us to look at this and see and understand what happened. It was so interesting. People in India know about this. People in this country who were born in India say, " Oh, yeah, you know, people talk about it all the time." It's just something that hasn't been. I don't know why it hasn't made the front page of archaeological journals, you know, all over the world. But and it's not the only place where you find things like this. But this is one that is it is relatively recent.
+Yeah, a growing number of scientists now are looking, including Nobel Prize-winning scientists, are looking at whatever it is that happened in the plains of Rajasthan, and they're saying, wait a minute, is it possible that some form of atomic energy has been in our world before? And if so, it behooves us to look at this and see and understand what happened. It was so interesting. People in India know about this. People in this country who were born in India say, "Oh, yeah, you know, people talk about it all the time." It's just something that hasn't been. I don't know why it hasn't made the front page of archaeological journals, you know, all over the world. But and it's not the only place where you find things like this. But this is one that is it is relatively recent.
 
 [02:04:13] Art Bell:  
 All right. As you were putting your book together, they discovered the Dead Sea Scrolls, right?
@@ -1466,7 +1466,7 @@ No, the math is so simple, Art. That's the simplest part right now. It's in reth
 And I believe you said that every known language can, when written, can be converted to meaningful numbers.
 
 [02:10:53] Gregg Braden:  
-I have yet to see a language. I was surprised. This is one of the places when I was writing the book. I it came to a screeching halt, and I said, " Hey, I never knew that." And I took some time to investigate and speak to the linguists who have dedicated their lives to researching what are called the mystical or the hidden or the secret number codes of alphabets, and every alphabet has one.
+I have yet to see a language. I was surprised. This is one of the places when I was writing the book. I it came to a screeching halt, and I said, "Hey, I never knew that." And I took some time to investigate and speak to the linguists who have dedicated their lives to researching what are called the mystical or the hidden or the secret number codes of alphabets, and every alphabet has one.
 
 [02:11:15] Art Bell:  
 All right, I think we've laid this out sufficiently well. What I'd like to do is allow the audience at you coming up. All right?
@@ -1481,7 +1481,7 @@ It'll be fascinating to see what they have to say. Gregg Braden is my guest. He'
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:14:11] Art Bell:  
-Good morning, everybody. Patrick in Lafayette, Louisiana says, " Hey, Art, I thought the Bible code was amazing, but this takes the cake. If this is completely true, this DNA code will change people. It'll make people that don't believe in God believe. This code can change the world, connect people." Patrick, Lafayette, Louisiana. I suppose if everybody bought it, if everybody believed it, if everybody understood it, it would, in fact, do that. We'll be right back.
+Good morning, everybody. Patrick in Lafayette, Louisiana says, "Hey, Art, I thought the Bible code was amazing, but this takes the cake. If this is completely true, this DNA code will change people. It'll make people that don't believe in God believe. This code can change the world, connect people." Patrick, Lafayette, Louisiana. I suppose if everybody bought it, if everybody believed it, if everybody understood it, it would, in fact, do that. We'll be right back.
 
 [02:14:59] Art Bell:  
 Well, I'll tell you, it would indeed change the world, wouldn't it? But you see, we have these people, that these fanatics who believe what they believe, and they are so very dedicated to their belief. And the fact that we don't share it with them, that they're willing to kill themselves and take us with them, I wonder if there's any way, Gregg, that you can envision this message could be taken to those who wish us such ill.
@@ -1637,7 +1637,7 @@ And the best way to do this, I had people ask me to do it as a very technical wh
 But it would conclusively point to intelligent design.
 
 [02:22:30] Gregg Braden:  
-And this is when we go back into Darwin's work. So many people like to quote Darwin as being in favor of his own theories, and in fact, in his book Origin of Species, he questions his own theories. He said, " Even I believe that the complexity of life is almost too great to have come purely from natural selection." And he uses the example of an eye, where he says to assume that the eye arose purely by natural selection. His term is absurd. He said, " There's something else going on." Darwin said that himself. So people like to quote Darwin to support their theories of evolution, when in fact Darwin was very open when he said, " There's probably something else going on." Francis Crick says the same thing.
+And this is when we go back into Darwin's work. So many people like to quote Darwin as being in favor of his own theories, and in fact, in his book Origin of Species, he questions his own theories. He said, "Even I believe that the complexity of life is almost too great to have come purely from natural selection." And he uses the example of an eye, where he says to assume that the eye arose purely by natural selection. His term is absurd. He said, "There's something else going on." Darwin said that himself. So people like to quote Darwin to support their theories of evolution, when in fact Darwin was very open when he said, "There's probably something else going on." Francis Crick says the same thing.
 
 [02:23:16] Art Bell:  
 All right. Now we have decoded our genetic mystery, and we are now on the edge of tampering with our genetic mystery. And if, in fact, it is as you suggest, written by our designer, then our tampering with that message-well, I don't know. It just would seem inadvisable. The caller used the word blasphemy.
@@ -1646,7 +1646,7 @@ All right. Now we have decoded our genetic mystery, and we are now on the edge o
 What will be interesting, Art, is when we can actually take the entire code as it becomes translated to text, and when we go about splicing a piece here or splicing a piece there to see what it actually says to the text, I think we'll have the answer to what we're asking. But the flip side of this is what the military medical personnel were asking me. They're saying, can we take tissue, convert that tissue that the DNA in that tissue into a sequence so the tissue can actually tell us what it's expressing, what the cancer is saying or what the Down syndrome is saying to us. And if we are artificially doing this, then we're going to be able to answer our own question. We're going to see what sentence we're writing back to our bodies, and if it makes sense to do that or not.
 
 [02:24:33] Art Bell:  
-So maybe they'll take the cancer out, examine it, take the code, apply it, and it'll say something like, " I told you not to smoke."
+So maybe they'll take the cancer out, examine it, take the code, apply it, and it'll say something like, "I told you not to smoke."
 
 [02:24:41] Gregg Braden:  
 Well, the you know the implications. I mean, we can intuit what our bodies are saying, and we can read the chemical codes of what our bodies are saying. But I mean, think if we could actually communicate with diseased tissue through the language of English or whatever language we convert it into, so that we can actually have a two way conversation with our bodies. I mean, the implications are just mind boggling.
@@ -1712,7 +1712,7 @@ And did you were you aware of that?
 Well, certainly.
 
 [02:27:00] Caller 15 (Olwen):  
-Well, I thought maybe you might be. But the other thing I wanted to ask you about, you know, first of all, I will say this, and I think you'll agree with me: God reveals, and God reveals in His time what we need to know, and He's revealing God. And I think what you're doing is wonderful. And I wanted to ask you something about Genesis 1 and 2, where God says He created He male and she female in His own image, and then in Genesis 2 He forms from the male and female, and they're separate there. But then He says, " The man shall leave his family and cleave to his wife, and they shall be as one."
+Well, I thought maybe you might be. But the other thing I wanted to ask you about, you know, first of all, I will say this, and I think you'll agree with me: God reveals, and God reveals in His time what we need to know, and He's revealing God. And I think what you're doing is wonderful. And I wanted to ask you something about Genesis 1 and 2, where God says He created He male and she female in His own image, and then in Genesis 2 He forms from the male and female, and they're separate there. But then He says, "The man shall leave his family and cleave to his wife, and they shall be as one."
 
 [02:27:36] Art Bell:  
 Ma'am, I don't think Gregg Braden is a biblical expert.
@@ -2078,7 +2078,7 @@ A heart within a heart. God within our bodies. All sort of the same thing.
 Yeah. By the way, I'm a Catholic, and we sing lots of. We have many hymns to Yahweh. By the way.
 
 [02:53:14] Gregg Braden:  
-Well, you do. You find almost universally, and again, Art, comes back. Many listeners may be familiar with Heinrich Schliemann, the amateur archaeologist, the 19th century. He read the book, The Iliad, that was believed to be fictional. He simply said, " What if these are literal instructions to an ancient civilization?" He followed them step by step, and he found and excavated the ancient city of Troy. My question is, could the same thing be possible? All the texts that say, " If you want to know who you are, look within, seek within, and you shall find," Sefer Yetzirah tells a step by step how to do that. My question was, what if we take it literally? Where will it lead us? And where it led us is God eternal within the body. Thus far, we'll see where it goes.
+Well, you do. You find almost universally, and again, Art, comes back. Many listeners may be familiar with Heinrich Schliemann, the amateur archaeologist, the 19th century. He read the book, The Iliad, that was believed to be fictional. He simply said, "What if these are literal instructions to an ancient civilization?" He followed them step by step, and he found and excavated the ancient city of Troy. My question is, could the same thing be possible? All the texts that say, "If you want to know who you are, look within, seek within, and you shall find," Sefer Yetzirah tells a step by step how to do that. My question was, what if we take it literally? Where will it lead us? And where it led us is God eternal within the body. Thus far, we'll see where it goes.
 
 [02:53:54] Art Bell:  
 And I'm going to be fascinated to see where it goes. All right, Gregg, your book, The God Code: The Secret of Our Past, the Promise of Our Future is available. I assume, in all the usual places, `Amazon.com` and so forth.

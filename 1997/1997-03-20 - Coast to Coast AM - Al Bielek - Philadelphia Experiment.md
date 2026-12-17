@@ -505,7 +505,7 @@ Right.
 For how long?
 
 [00:32:36] Al Bielek:  
-Well, from that point on, September 1940. Shortly after that, they moved a battleship into the back or classified section of the Philadelphia Navy Yard and told Tesla, " Well, as Roosevelt said, I'm giving you a real ship to make invisible. Now, if you can make this invisible, you can make anything invisible."
+Well, from that point on, September 1940. Shortly after that, they moved a battleship into the back or classified section of the Philadelphia Navy Yard and told Tesla, "Well, as Roosevelt said, I'm giving you a real ship to make invisible. Now, if you can make this invisible, you can make anything invisible."
 
 [00:32:53] Al Bielek:  
 So obviously, they had to upscale the equipment, the power, and they weren't allowed to make major renovations on the battleship, which created a problem because the equipment became much larger and more cumbersome, and they had to mount either all of it on the deck of the ship or find some way to enclose it on the ship. Because they were dealing with two large alternators, they were dealing with four coils, they were dealing with RF equipment, and all of this had to be put on the ship someplace. And
@@ -541,13 +541,13 @@ So into drydock it goes in 1941 in October in Pearl Harbor.
 And that's when you were just coming back from sea.
 
 [00:36:18] Al Bielek:  
-That's correct, and we took leave off to San Francisco, and on Jan, sorry, December 5th, we were scheduled to return to Pearl Harbor, and as we were about to board the plane at the Naval Air Station in San Francisco at Alameda, we were stopped, told our orders were canceled, and we were to go upstairs in the naval building and speak with an officer up there. It turned out to be Hal Bowen Sr., who was then head of the Office of Naval Engineering, he told us that we were not going back to Pearl Harbor. Our orders were canceled because he had reason to believe the Japanese were going to attack Pearl Harbor within forty-eight to seventy-two hours, and they didn't want us there. He said, " You will take off some more leave time until the end of your tour with the Pennsylvania, then you'll go back in January to the Institute. This will be nothing but hard work." So he says, " Have fun in the meantime," and we did.
+That's correct, and we took leave off to San Francisco, and on Jan, sorry, December 5th, we were scheduled to return to Pearl Harbor, and as we were about to board the plane at the Naval Air Station in San Francisco at Alameda, we were stopped, told our orders were canceled, and we were to go upstairs in the naval building and speak with an officer up there. It turned out to be Hal Bowen Sr., who was then head of the Office of Naval Engineering, he told us that we were not going back to Pearl Harbor. Our orders were canceled because he had reason to believe the Japanese were going to attack Pearl Harbor within forty-eight to seventy-two hours, and they didn't want us there. He said, "You will take off some more leave time until the end of your tour with the Pennsylvania, then you'll go back in January to the Institute. This will be nothing but hard work." So he says, "Have fun in the meantime," and we did.
 
 [00:37:08] Art Bell:  
 I'm sure you did.
 
 [00:37:09] Al Bielek:  
-Oh yes, we certainly did in San Francisco. So we return January forty-two. The preparations are nearly complete for the test of the battleship, and Tesla is almost beside himself because he knew with the power levels that we're going to use that there would be a severe personnel problem. He went back to the Navy and says, " I need more time to solve this problem." Says, " I'm sure it can be solved, but it needs some additional work." And
+Oh yes, we certainly did in San Francisco. So we return January forty-two. The preparations are nearly complete for the test of the battleship, and Tesla is almost beside himself because he knew with the power levels that we're going to use that there would be a severe personnel problem. He went back to the Navy and says, "I need more time to solve this problem." Says, "I'm sure it can be solved, but it needs some additional work." And
 
 [00:37:38] Art Bell:  
 Okay, so Tesla was concerned about the biological effects of of these various fields, the interacting fields, or what was he mostly concerned about? Do you know?
@@ -616,7 +616,7 @@ No, it was not the Eldridge.
 This was the battleship.
 
 [00:40:22] Art Bell:  
-The battleship, and he sabotaged that, and it didn't work, and so he turned around and said to the Navy, " Sorry." it was a good try, but we didn't make it.
+The battleship, and he sabotaged that, and it didn't work, and so he turned around and said to the Navy, "Sorry." it was a good try, but we didn't make it.
 
 [00:40:33] Al Bielek:  
 Right, and I have other things I can do, and I feel I should leave at this point. And there's a very good man who can take over, Doctor John von Neumann.
@@ -946,7 +946,7 @@ Yes, they were hospitalized and they were treated. There was a man, an officer w
 Sure,
 
 [01:05:16] Al Bielek:  
-And the aftermath from test two. But be that as it may, yes, they were treated, and of course the Navy said to Doctor von Neumann, " Not to worry, we have another crew for you," because they had a selected experimental crew. They've gone throughout the Navy to get these volunteers, about thirty-three enlisted men and ten officers.
+And the aftermath from test two. But be that as it may, yes, they were treated, and of course the Navy said to Doctor von Neumann, "Not to worry, we have another crew for you," because they had a selected experimental crew. They've gone throughout the Navy to get these volunteers, about thirty-three enlisted men and ten officers.
 
 [01:05:36] Art Bell:  
 I guess then these men were listed as casualties of war.
@@ -958,13 +958,13 @@ Exactly, it was a war on, and they were listed as casualties of war. Now none of
 All right. Well, after the first test, obviously at this point, von Neumann knows There's severe biological danger, so he begins to tinker a little bit, trying to figure out how, I guess, to achieve the effect without without hurting people. What does he try to do?
 
 [01:06:12] Al Bielek:  
-Well, I don't think he had any specific approach in mind at that point. He went to the Navy and says, " I need time to study this problem and to find a solution." He says, " We have a very serious problem." The Navy did not give any answer for about a week, and then they come back to him, to us, to everyone, and say, " You have a drop dead test date of the 12th of August, 1943. Complete the test by then, or forget it." Well, we never could figure out where that came from and why this drop that date. This was an engineering test, so to speak.
+Well, I don't think he had any specific approach in mind at that point. He went to the Navy and says, "I need time to study this problem and to find a solution." He says, "We have a very serious problem." The Navy did not give any answer for about a week, and then they come back to him, to us, to everyone, and say, "You have a drop dead test date of the 12th of August, 1943. Complete the test by then, or forget it." Well, we never could figure out where that came from and why this drop that date. This was an engineering test, so to speak.
 
 [01:06:48] Art Bell:  
 Sure.
 
 [01:06:48] Al Bielek:  
-And I asked Hal Bowen Sr., I knew quite well at that time. I said, " Where did this come from?" He said, " Well, I'll see what I can find out." Came from Admiral King, who was then CNO, Chief of Naval Operations, who meant, which meant that he was in charge of the general operations of the entire fleet throughout the entire theaters of war. Now, why would a man in his position be concerned about an engineering test? It made no sense to us. I've only much later found out what it was all about, and that would take perhaps more time, even than three hours. But in any case, we were stuck with that test date, so we worked around the clock.
+And I asked Hal Bowen Sr., I knew quite well at that time. I said, "Where did this come from?" He said, "Well, I'll see what I can find out." Came from Admiral King, who was then CNO, Chief of Naval Operations, who meant, which meant that he was in charge of the general operations of the entire fleet throughout the entire theaters of war. Now, why would a man in his position be concerned about an engineering test? It made no sense to us. I've only much later found out what it was all about, and that would take perhaps more time, even than three hours. But in any case, we were stuck with that test date, so we worked around the clock.
 
 [01:07:28] Art Bell:  
 Can I ask about your thinking at that time. von Neumann obviously knew about the biological damage. Yes. I guess you knew. You shut off the equipment.
@@ -1078,7 +1078,7 @@ Mm-hmm. Okay.
 And so I can imagine three. My God, three thousand six L sixes.
 
 [01:16:27] Al Bielek:  
-Yeah, they generated a little heat and a lot of light. The first thing we noticed is the light was no longer even. It was sort of flickering at a slow rate. It was changing illumination level. He said, " What the blazes is this?"
+Yeah, they generated a little heat and a lot of light. The first thing we noticed is the light was no longer even. It was sort of flickering at a slow rate. It was changing illumination level. He said, "What the blazes is this?"
 
 [01:16:40] Art Bell:  
 Now, what light are you talking about?
@@ -1114,7 +1114,7 @@ A lot of current.
 So you began to notice this glow, and then an arc.
 
 [01:17:32] Al Bielek:  
-Some kind of a strange arc over which now we can define as more or less an etheric type of energy arc over. It was not electrical, but it appeared at first to be electrical, and there was no electrical equipment capable of generating such high voltage in the control room. Well, with this going on, we turned to the radio, and of course we got nothing but hiss and static. We had no way of knowing at that point that we were no longer sitting in the harbor, but we couldn't get anyone on the radio, so we said, " Well, this thing is getting worse."
+Some kind of a strange arc over which now we can define as more or less an etheric type of energy arc over. It was not electrical, but it appeared at first to be electrical, and there was no electrical equipment capable of generating such high voltage in the control room. Well, with this going on, we turned to the radio, and of course we got nothing but hiss and static. We had no way of knowing at that point that we were no longer sitting in the harbor, but we couldn't get anyone on the radio, so we said, "Well, this thing is getting worse."
 
 [01:18:03] Art Bell:  
 Did you have instructions, by the way, if anything goes wrong?
@@ -1225,7 +1225,7 @@ God, that's right.
 And then suddenly, MPs come out of some place and grab us and escort us to a building. The doors are open for us. We go in the building, and we're pushed down an elevator along with the MPs. We get down several levels, and the elevator door opens, and we look and we see military personnel. We see all kinds of strange equipment. We see one elderly civilian walking towards us. Elderly civilian.
 
 [01:21:55] Al Bielek:  
-Yes, with almost no hair on him, white hair. He introduces himself to us and says, " Gentlemen, I've been waiting for you. I'm Dr. John von Neumann." So we look at him and says, " You're who?"
+Yes, with almost no hair on him, white hair. He introduces himself to us and says, "Gentlemen, I've been waiting for you. I'm Dr. John von Neumann." So we look at him and says, "You're who?"
 
 [01:22:07] Art Bell:  
 Right.
@@ -1404,7 +1404,7 @@ Right, we did not understand it at that time.
 So what did they do? Sit you in a chair?
 
 [01:34:07] Al Bielek:  
-Or no, we were set up. They turned equipment on. The tunnel appeared out of nowhere as in a wall, and said, " Well, you just walk into that, and you'll wind up back on the Eldridge." And we did.
+Or no, we were set up. They turned equipment on. The tunnel appeared out of nowhere as in a wall, and said, "Well, you just walk into that, and you'll wind up back on the Eldridge." And we did.
 
 [01:34:19] Art Bell:  
 And you did. And so there you were back on the Eldridge. Where did you end up on the Eldridge?
@@ -1434,7 +1434,7 @@ Yes.
 How long?
 
 [01:35:17] Al Bielek:  
-They depended on how thoroughly they were buried in the steel. The two in the deck were faced down, and the body was virtually full length in the steel. They didn't live more than two minutes, if that. Jim, who was had his head and shoulders out, lived a little longer. I went over and tried to. He was crying. I went over and tried to comfort him. Duncan took one look at this, and everything else, and he headed for the rail. The fields were still around the ship. You still couldn't see the harbor. He jumped overboard and wound up back in the future in nineteen seventy nineteen eighty two or eighty three. We don't know where, but back at Montauk. And to make a long story short, he essentially died there, but before he did, they transferred his soul into another body because they had complete control over time and time communication. They went back to Father and said, " Get busy and make another son. We can't allow him to die, and he is dying." So Duncan was reborn into another body in 1951. That's another little separate story in itself. We've been able to prove this under hypnosis as to what exactly happened.
+They depended on how thoroughly they were buried in the steel. The two in the deck were faced down, and the body was virtually full length in the steel. They didn't live more than two minutes, if that. Jim, who was had his head and shoulders out, lived a little longer. I went over and tried to. He was crying. I went over and tried to comfort him. Duncan took one look at this, and everything else, and he headed for the rail. The fields were still around the ship. You still couldn't see the harbor. He jumped overboard and wound up back in the future in nineteen seventy nineteen eighty two or eighty three. We don't know where, but back at Montauk. And to make a long story short, he essentially died there, but before he did, they transferred his soul into another body because they had complete control over time and time communication. They went back to Father and said, "Get busy and make another son. We can't allow him to die, and he is dying." So Duncan was reborn into another body in 1951. That's another little separate story in itself. We've been able to prove this under hypnosis as to what exactly happened.
 
 [01:36:26] Art Bell:  
 You know, Al, when I first heard this long ago, I thought it sounded hokey, loony, hokey, all of that. But you know, in recent months-and I mean months-there's been talk of a soul catcher. which is virtually the ability to take the mind of a person and download it to another mind or another body, and as we all know, cloning is now possible.
@@ -1500,13 +1500,13 @@ Ah, totally at that time, out of twenty-five, there was about twenty who lived. 
 Eighteen.
 
 [01:38:59] Al Bielek:  
-And eventually, of course, full quarantine was applied to all of us. Those who were insane went to the funny farms and essentially never came out alive. They died there. And others who were not ill were still under quarantine. I was under quarantine, but not ill. And eventually, I got von Neumann, Dr. von Neumann, to arrange a marriage ceremony for myself and my girlfriend. And a son was born in February of ' 44. In any case, I remained with the Navy. They decided after all of this they didn't believe me. Von Neumann, of course, made the decision. He says, " Well, what you say is very interesting, but I don't really believe it. You have to prove it." I said, " Oh, just how am I going to do that?" He says, " I'll build a time machine." I said, " It's hardly any different technology than what we've already been using."
+And eventually, of course, full quarantine was applied to all of us. Those who were insane went to the funny farms and essentially never came out alive. They died there. And others who were not ill were still under quarantine. I was under quarantine, but not ill. And eventually, I got von Neumann, Dr. von Neumann, to arrange a marriage ceremony for myself and my girlfriend. And a son was born in February of ' 44. In any case, I remained with the Navy. They decided after all of this they didn't believe me. Von Neumann, of course, made the decision. He says, "Well, what you say is very interesting, but I don't really believe it. You have to prove it." I said, "Oh, just how am I going to do that?" He says, "I'll build a time machine." I said, "It's hardly any different technology than what we've already been using."
 
 [01:39:52] Art Bell:  
 Exactly.
 
 [01:39:52] Al Bielek:  
-And I said, " You're going to go back to the future, and you're going to bring back proof for me." Well, I do not know how he calibrated it, but I did go back several times, and finally I came back. The final piece de resistance for him was a Life magazine. What specific issue I don't recall. Why it was of importance to him, I don't know.
+And I said, "You're going to go back to the future, and you're going to bring back proof for me." Well, I do not know how he calibrated it, but I did go back several times, and finally I came back. The final piece de resistance for him was a Life magazine. What specific issue I don't recall. Why it was of importance to him, I don't know.
 
 [01:40:12] Art Bell:  
 Can you tell me any about about that time travel that you did? It was by then refined. In what way did it differ than what you had done? The sort of blunder blunderbuss experiment you did with the Eldridge.
@@ -1536,7 +1536,7 @@ I'm still here.
 This is some kind of story, Al. How do people? How do you find that people normally react?
 
 [01:43:24] Al Bielek:  
-Well, when I first started presenting my story and without some of the details I have now, back in 1989, there was a great deal of skepticism. Though I did get press coverage in Phoenix, Arizona, at that time, out of an audience of 200, about three people raised their hands, and I asked the question, " How many have heard of the Philadelphia Experiment?"
+Well, when I first started presenting my story and without some of the details I have now, back in 1989, there was a great deal of skepticism. Though I did get press coverage in Phoenix, Arizona, at that time, out of an audience of 200, about three people raised their hands, and I asked the question, "How many have heard of the Philadelphia Experiment?"
 
 [01:43:43] Al Bielek:  
 Today, it's the reverse. About three people out of an audience of two or three hundred have not heard about it. There's been a mass education process that's going on for years, and today there is little skepticism except for some of the details. At that time, many people were skeptical of the entire project. And for that matter, I might say in the scientific community, I still have a number of detractors who don't believe it, or at least that's their official line.
@@ -1617,7 +1617,7 @@ Well, they did me in. That was the excuse for getting rid of me. There were two 
 Still operational. Yes,
 
 [01:50:55] Al Bielek:  
-And I was time transferred to nineteen eighty-three, whereupon Peterful von Neumann, who at that point was only a consultant, said, " I don't like what they're going to do to you, but they're going to totally strip you of your memory, as Edward Cameron, and they're going to age regress you and dump you back in another family in the past and hope you never remember any part of it." So they couldn't kill me because of my involvement in the time loop problems. Along with the same story is true for Duncan, and it turns out it's also true for Preston Nichols and some other people. If you've been heavily involved in time travel and time loops, you have to be kept alive until you're past the time period where you were involved, or at least past the twenty-year limit after the Philadelphia Experiment, which means August twelfth, two thousand three. You have to be kept alive.
+And I was time transferred to nineteen eighty-three, whereupon Peterful von Neumann, who at that point was only a consultant, said, "I don't like what they're going to do to you, but they're going to totally strip you of your memory, as Edward Cameron, and they're going to age regress you and dump you back in another family in the past and hope you never remember any part of it." So they couldn't kill me because of my involvement in the time loop problems. Along with the same story is true for Duncan, and it turns out it's also true for Preston Nichols and some other people. If you've been heavily involved in time travel and time loops, you have to be kept alive until you're past the time period where you were involved, or at least past the twenty-year limit after the Philadelphia Experiment, which means August twelfth, two thousand three. You have to be kept alive.
 
 [01:51:45] Art Bell:  
 So you're fairly you're fairly confident you'll live until then,

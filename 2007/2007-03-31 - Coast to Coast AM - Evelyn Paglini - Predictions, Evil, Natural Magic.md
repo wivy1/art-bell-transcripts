@@ -148,7 +148,7 @@ And I don't know anything personally about the bees, but I subscribe to a paper 
 I thought you were going to tell me it was a Sacramento Bee. Sorry.
 
 [00:20:38] Caller 5:  
-No, no. That yes, that'd be cute. No, but there was an article in the February 21st paper, and it's called " Mysterious Bee Deaths Strike the Central Valley."
+No, no. That yes, that'd be cute. No, but there was an article in the February 21st paper, and it's called "Mysterious Bee Deaths Strike the Central Valley."
 
 [00:20:49] Art Bell:  
 Right.
@@ -232,7 +232,7 @@ No, let me tell you what happened.
 Please.
 
 [00:27:09] Caller 7:  
-So I'm looking at this thing and I'm thinking, okay, maybe I'm just seeing an outline or something through the trees because you know it just went away. Well, I was going to school at the time, and the teacher there, we started talking about, oh, UFOs. He brought up the subject, and I had never been on the internet, but I told him that I thought I had seen something one time, and he says, " Well, describe what you've seen," and I told him what I'm telling you.
+So I'm looking at this thing and I'm thinking, okay, maybe I'm just seeing an outline or something through the trees because you know it just went away. Well, I was going to school at the time, and the teacher there, we started talking about, oh, UFOs. He brought up the subject, and I had never been on the internet, but I told him that I thought I had seen something one time, and he says, "Well, describe what you've seen," and I told him what I'm telling you.
 
 [00:27:44] Art Bell:  
 Yeah, we don't have a lot of time here, sir.
@@ -322,7 +322,7 @@ Hello, Art. How are you doing tonight?
 I'm well, sir.
 
 [00:31:01] Caller 10 (Paul):  
-All right, I want to tell you something that happened here about a little over a year ago. My mother and I were driving home. It was in the summertime. We were heading east, and the moon-you know-you can see the moon as it's coming up, and the sun was behind us. Excuse me. My mother said, " Paul, what is that?" And I said, " Well, mother, it's the moon." And she said, " Oh." She said that reminds me of something that I saw when I was a little girl. And my mother at the time was 81. And I said, " What was that?" And she said, " I was outside playing, and at the time they lived in Hobart, Oklahoma." And she said, " I saw this light, and it was coming across the field." And I asked my mom and dad, " I said, what is that?" And she said, " They said, well, honey, I don't know." And we're driving along, and she said under her breath, "You know that thing was triangle shaped," and I said, " Mother, how come you have never said anything about that before?" And she says, " Well, I don't know. I've never thought of it until I saw that moon in the sky," and I thought, you know, that was so weird because, Art, that would have had to been in 1929 or 1930.
+All right, I want to tell you something that happened here about a little over a year ago. My mother and I were driving home. It was in the summertime. We were heading east, and the moon-you know-you can see the moon as it's coming up, and the sun was behind us. Excuse me. My mother said, "Paul, what is that?" And I said, "Well, mother, it's the moon." And she said, "Oh." She said that reminds me of something that I saw when I was a little girl. And my mother at the time was 81. And I said, "What was that?" And she said, "I was outside playing, and at the time they lived in Hobart, Oklahoma." And she said, "I saw this light, and it was coming across the field." And I asked my mom and dad, "I said, what is that?" And she said, "They said, well, honey, I don't know." And we're driving along, and she said under her breath, "You know that thing was triangle shaped," and I said, "Mother, how come you have never said anything about that before?" And she says, "Well, I don't know. I've never thought of it until I saw that moon in the sky," and I thought, you know, that was so weird because, Art, that would have had to been in 1929 or 1930.
 
 [00:32:41] Art Bell:  
 Yes, very interesting because of course I've had triangle a very very close encounter with a triangle. We've had a gazillion triangle reports from all over the world, but these have all been more or less modern, and that would have been at a time when there could not possibly, possibly, have been a secret U.S. or any other country program flying a triangle that did not use conventional propulsion and flew in ways that aircraft can't fly. So, yes, that would have been well before it was remotely possible. It could have been something else that we always try to put it off on. Wildcard line, you're on the air. Hello.
@@ -585,7 +585,7 @@ Okay, Evelyn. I, you know, this is scary stuff. It really is. It really is scary
 Huh?
 
 [00:54:47] Art Bell:  
-When we get back, Evelyn. I guess. Think for a moment how you would advise people to be on the lookout for this happening to them. Because as I say, I don't think it's the kind of thing the average person is going to recognize as happening to them at all. And we've all got to be aware. From the high desert and the great American Southwest. I'm Art Bell. My guest is Evelyn Paglini, and we're talking about well, actually, about good and evil, the year of fire by the hand of man. Evelyn Paglini's calling it. She called the hurricane. She called the floods when we had them, and now she's saying, " Here it comes, the year of fire, and it'll be by our hand." We'll be right back. All right, Evelyn, I have a question for you, and that is, if this is going on, if evil is on that much of an increase all around us, should a person, would you advise a person actually get into magic as almost a prophylactic against what is otherwise all around us? Would that help?
+When we get back, Evelyn. I guess. Think for a moment how you would advise people to be on the lookout for this happening to them. Because as I say, I don't think it's the kind of thing the average person is going to recognize as happening to them at all. And we've all got to be aware. From the high desert and the great American Southwest. I'm Art Bell. My guest is Evelyn Paglini, and we're talking about well, actually, about good and evil, the year of fire by the hand of man. Evelyn Paglini's calling it. She called the hurricane. She called the floods when we had them, and now she's saying, "Here it comes, the year of fire, and it'll be by our hand." We'll be right back. All right, Evelyn, I have a question for you, and that is, if this is going on, if evil is on that much of an increase all around us, should a person, would you advise a person actually get into magic as almost a prophylactic against what is otherwise all around us? Would that help?
 
 [00:55:56] Evelyn Paglini:  
 Very definitely, yes. Only because you cannot practice magic without touching the divine power within you and the divine power of God.
@@ -597,7 +597,7 @@ And how do you respond to those people?
 Fortifying yourself against evil.
 
 [00:56:08] Art Bell:  
-Okay, but how do you respond, Evelyn, to those people who inevitably say, " Look, magic, perhaps it's real, but it's opening doors that you don't want opened, and who knows what's going to walk through?" How do you protect yourself against something bad?
+Okay, but how do you respond, Evelyn, to those people who inevitably say, "Look, magic, perhaps it's real, but it's opening doors that you don't want opened, and who knows what's going to walk through?" How do you protect yourself against something bad?
 
 [00:56:23] Evelyn Paglini:  
 Well, because you're going to be trained in how to do that, how to put up a shield of protection, how to fortify yourself, how to call in angels, how to call in those forces and vibrations that can assist you and to protect you. But even though you're not into magic, there's people that have their, let's say, their intuition, okay, their psi abilities being, let's say, increased. Those people they can tell by the process of their mind if they start to tend to lean toward more lustful things than they ever have before, or coveting things they never did before, or wanting to control people and manipulate people, then they realize that what they're doing is being seduced by evil entities and forces.
@@ -645,7 +645,7 @@ What's it like? I mean, it's got to be frightening to step over that line, and y
 It is always frightening. It is very, very draining, and you must fortify yourself well in advance before you take on something like that. Most of the time, I am dealing with individuals who are not really formidable practitioners, and so therefore my energy level is capable of handling it. But when I am up against another practitioner, and that practitioner is also utilizing the kind of ceremonial or ritualistic magic that I am into, then yes, Art, there are times that I really do have to worry because naturally I am a human being, and my energies can be drained, and I never know if I'm going to, you know, meet a person that is going to best me.
 
 [01:02:22] Art Bell:  
-Well, you know, Evelyn, inevitably, when we do these programs later in the program, we'll open lines as we always do, and we'll get calls from people who will say, " Look, I'm under attack. I know I'm under attack." Well, maybe sometimes they aren't. Maybe sometimes they're not. Maybe sometimes they're just putting it together, and they've had a string of bad luck, and they think they're under attack. But other people really are under attack. And how much of a chance does an individual who doesn't know a thing about magic have, except that they're being hurt, they're under some kind of attack by somebody who knows what they're doing?
+Well, you know, Evelyn, inevitably, when we do these programs later in the program, we'll open lines as we always do, and we'll get calls from people who will say, "Look, I'm under attack. I know I'm under attack." Well, maybe sometimes they aren't. Maybe sometimes they're not. Maybe sometimes they're just putting it together, and they've had a string of bad luck, and they think they're under attack. But other people really are under attack. And how much of a chance does an individual who doesn't know a thing about magic have, except that they're being hurt, they're under some kind of attack by somebody who knows what they're doing?
 
 [01:02:56] Evelyn Paglini:  
 There, if they have a very good, strong faith, okay. And I don't care what the tradition is. They can call upon Jesus Christ. They can call upon the gods that they believe in in order to gain some assistance, maybe some relief. But if they are up against someone who is really under psychic attack, or a practitioner who has placed a curse or a spell on them, then they need another person who knows what to do in order to break that spell, in order to destroy that curse. Otherwise, they are in for it.
@@ -915,7 +915,7 @@ Divine.
 That's usually on. It's like a plastic on casters, where there is a pencil that is placed in the middle, the hand rests upon the casters, and automatic writing or automatic drawing is done, and is usually being done by the communication of spirits or through spirits.
 
 [01:22:49] Art Bell:  
-I've got to tell you a story, Evelyn, very quickly about Ramona that I'm-I don't think you ever heard, and I'm pretty darn sure the audience never heard. Many years ago, fifteen, sixteen years ago, when we decided we were going to move to Pahrump, we came out looking for property, Evelyn, and I'm a ham radio operator, so I like you know high up places, and we took a look at this property just off Highway 160, and boy, it was incredible. It overlooked all of Pahrump, and I said, " This has got to be it. This has got to be it." It's a look at this view, and so we did negotiation for that property. And in the process of that negotiation, we wondered about water, and Ramona got out a dowsing. She made a dowsing rod, and she found a place. This was a very rocky area, kind of way high up. It was a rocky area, and we made she made this X way down in the lower left hand area of this property, and she said, " There's where the water is." And anyway, it turned out it was in Clark County, and there were all kinds of regulations and stuff. When we ended up not getting the property, well, years went by, and the property didn't develop for the same reasons that I didn't get it. But then something changed. It turned out that it could develop. Well, of course, being on the highway, we would pass it every day, coming and going to Las Vegas and such. And we watched them drill for water when they were developing this property, this piece, single piece of property. Twice they drilled and missed. They didn't get it. And finally, when they did get it, my God, Evelyn, it was exactly. Ramona had drawn an X in the ground, and it was exactly where she had put the X. That's where they drilled, and finally, had hit water.
+I've got to tell you a story, Evelyn, very quickly about Ramona that I'm-I don't think you ever heard, and I'm pretty darn sure the audience never heard. Many years ago, fifteen, sixteen years ago, when we decided we were going to move to Pahrump, we came out looking for property, Evelyn, and I'm a ham radio operator, so I like you know high up places, and we took a look at this property just off Highway 160, and boy, it was incredible. It overlooked all of Pahrump, and I said, "This has got to be it. This has got to be it." It's a look at this view, and so we did negotiation for that property. And in the process of that negotiation, we wondered about water, and Ramona got out a dowsing. She made a dowsing rod, and she found a place. This was a very rocky area, kind of way high up. It was a rocky area, and we made she made this X way down in the lower left hand area of this property, and she said, "There's where the water is." And anyway, it turned out it was in Clark County, and there were all kinds of regulations and stuff. When we ended up not getting the property, well, years went by, and the property didn't develop for the same reasons that I didn't get it. But then something changed. It turned out that it could develop. Well, of course, being on the highway, we would pass it every day, coming and going to Las Vegas and such. And we watched them drill for water when they were developing this property, this piece, single piece of property. Twice they drilled and missed. They didn't get it. And finally, when they did get it, my God, Evelyn, it was exactly. Ramona had drawn an X in the ground, and it was exactly where she had put the X. That's where they drilled, and finally, had hit water.
 
 [01:24:45] Evelyn Paglini:  
 Isn't that fantastic? And it shows that dowsing works.
@@ -933,7 +933,7 @@ Well, I'll never forget it. It's amazing, and it does work. And so, for people w
 Yes, I feel that there is a fight between good and evil, and that's why I'd like to level the playing field by getting more and more people in touch with nature and the elements, in tune with what they are feeling, as far as their intuition, as far as premonitions that they are feeling and getting, and so once they start listening and keeping a journal, as I said, it gives permission for the mind to give them more, and they're going to need it with what's coming down the pike. This way, they know when to move, they know when to make a change. It will save their life.
 
 [01:26:37] Art Bell:  
-Wow, and maybe the lives of many others. So to begin to get into this, I mean, even if somebody is, and there are many, many very religious people in my audience, Evelyn, and they hesitate, you know, on this type of thing. You mentioned the word magic, natural magic, whatever you want to call it to make it sound better. If you use the word magic in it, the religious folks are going to be saying, " Oh no, I'll stay a thousand miles away from that." And so, how do you address them?
+Wow, and maybe the lives of many others. So to begin to get into this, I mean, even if somebody is, and there are many, many very religious people in my audience, Evelyn, and they hesitate, you know, on this type of thing. You mentioned the word magic, natural magic, whatever you want to call it to make it sound better. If you use the word magic in it, the religious folks are going to be saying, "Oh no, I'll stay a thousand miles away from that." And so, how do you address them?
 
 [01:27:08] Evelyn Paglini:  
 The only thing I can say is, it is nature, it is the elements, and that which has been given to us by God for us to use as tools to assist us in growing and developing. And so, therefore, they must pursue it. They're the ones that are going to see the results. They're not going to be joining a group or a society or a coven, or they're going to be subjugated, or they're going to have to be putting up with a high priest or a high priestess. These are solitary practitioners who are going to learn to get the edge on their future? That is going to give them a change for the better in their life, to change their family and their friends for the better, and so they have control of it.
@@ -1329,7 +1329,7 @@ That's why you're marked, honey. In other words, that's one that they will watch
 Okay, I've seen lots of ghosts and stuff, you know, too.
 
 [02:01:03] Art Bell:  
-Okay, well there you are. You just confirmed what she said. I wonder, Evelyn, how many people? I mean, that lady, for example, said, " Look, the Grim Reaper grabbed me." Well, something grabbed her, and you know, she kind of put together. I think it was a Grim Reaper, but it could have been anything, right?
+Okay, well there you are. You just confirmed what she said. I wonder, Evelyn, how many people? I mean, that lady, for example, said, "Look, the Grim Reaper grabbed me." Well, something grabbed her, and you know, she kind of put together. I think it was a Grim Reaper, but it could have been anything, right?
 
 [02:01:21] Evelyn Paglini:  
 That's correct. It was an entity, a being that had found her and tapped into her sensitivity. There are people out there that have clairvoyance, clairaudience, and that are highly sensitive, and there are beings that are attracted to them, and some of them will touch them, mark them, so to speak, so that they watch their development, and if they start to lean toward, let's say, the dark side, naturally the seduction begins.
@@ -1455,7 +1455,7 @@ Hi.
 Hi, you're on with Evelyn, huh?
 
 [02:07:56] Caller 19 (Sheree):  
-And I was staying at a house one night at a friend's home, and I woke up and I was just felt pure terror. And floating in the room was this thing that was probably about six foot tall and about four foot wide, and it was thin and it was translucent, and it was like black with white spots. And I was just terrified. Eight years later, I was living in a home and I had two small children at the time, and I felt evil coming to the house. And it was there daily. It got to the point that after a few months, that I told my husband we had to move, and things came to a point. One day, I finally got angry, and I confronted this thing. I just started yelling and said, " Either leave my, either attack me or get out of my home and leave my children alone." The same thing appeared in front of me. What was that?
+And I was staying at a house one night at a friend's home, and I woke up and I was just felt pure terror. And floating in the room was this thing that was probably about six foot tall and about four foot wide, and it was thin and it was translucent, and it was like black with white spots. And I was just terrified. Eight years later, I was living in a home and I had two small children at the time, and I felt evil coming to the house. And it was there daily. It got to the point that after a few months, that I told my husband we had to move, and things came to a point. One day, I finally got angry, and I confronted this thing. I just started yelling and said, "Either leave my, either attack me or get out of my home and leave my children alone." The same thing appeared in front of me. What was that?
 
 [02:08:44] Evelyn Paglini:  
 Well, that was probably an entity or a low energy spirit that was trying to gain intimidation and control over you and your children by confrontation. That is what is necessary, and by calling upon like Jesus Christ or any belief that you have, will dissipate it.
@@ -1515,7 +1515,7 @@ Maybe I don't know that I'm the right person because
 Well how would other people be able to reach them? They're going to be calling the media. Who's going to be listening?
 
 [02:12:36] Art Bell:  
-I don't know. I mean, if I were to go to the authorities and say, " Look, I do this radio talk show about these kinds of topics, and I've had all these calls saying something or another about fires," and
+I don't know. I mean, if I were to go to the authorities and say, "Look, I do this radio talk show about these kinds of topics, and I've had all these calls saying something or another about fires," and
 
 [02:12:49] Evelyn Paglini:  
 So they'll be more aware, forewarned is forearmed.
@@ -1656,7 +1656,7 @@ Hello. Thank you very much. You had asked people to call in who had had any kind
 Yes, please.
 
 [02:20:44] Caller 24 (Stephanie):  
-So, I wanted to tell you that I have been having these very vivid dreams, and there's not very much to them, but I can see vividly in my head for about the last six months, and I've told people about this, and they're like, " Oh, you're just being paranoid. You know nothing's going to happen. It can't possibly be that bad." But I've had in conjunction with the month of August to September. I don't know why I'm feeling that. I don't quite understand it because that's not the time that a fire would really naturally occur. But I just
+So, I wanted to tell you that I have been having these very vivid dreams, and there's not very much to them, but I can see vividly in my head for about the last six months, and I've told people about this, and they're like, "Oh, you're just being paranoid. You know nothing's going to happen. It can't possibly be that bad." But I've had in conjunction with the month of August to September. I don't know why I'm feeling that. I don't quite understand it because that's not the time that a fire would really naturally occur. But I just
 
 [02:21:22] Art Bell:  
 No, actually, I think that it is.
@@ -1758,7 +1758,7 @@ Okay. What I'm going to talk about, I seen like a ghost, but basically, it had b
 And you wanted to know what it was?
 
 [02:25:36] Caller 26 (Jerome):  
-There was like no sound whatsoever. I got up in the morning. I told my mother that I'm not going to school because I'm like not feeling good. And she said, " Okay, just go back to bed." My mom, like babysit like a bunch of kids, and they were screaming, you know, whole nine yards. At this point or whatever, I turn around and I said, " Okay, I'm going back to sleep." And you know, like these kids were like screaming, you know, and you know, no problem.
+There was like no sound whatsoever. I got up in the morning. I told my mother that I'm not going to school because I'm like not feeling good. And she said, "Okay, just go back to bed." My mom, like babysit like a bunch of kids, and they were screaming, you know, whole nine yards. At this point or whatever, I turn around and I said, "Okay, I'm going back to sleep." And you know, like these kids were like screaming, you know, and you know, no problem.
 
 [02:26:18] Art Bell:  
 And your point is?
@@ -1794,7 +1794,7 @@ Yeah, I mean, my room was like right by the living room, and you know she used t
 Okay,
 
 [02:28:11] Caller 26 (Jerome):  
-I told my mother. I said, " You know what?"
+I told my mother. I said, "You know what?"
 
 [02:28:14] Art Bell:  
 I'm failing to get your point. Evelyn, did you get something out of that? I didn't.

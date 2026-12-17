@@ -5,7 +5,7 @@
 **Topic:** Reverse Speech  
 
 [00:00:00] Art Bell:  
-All right, Dan Rather announced, and I guess it is true. If Dan says that, it must be true, right? That the rotation of the Earth actually is slowing down due to the effects of El Nino. Now I don't know what any of this means. The Earth's rotation is slowing down. Excuse me. That's what they say. It's slowing down. And I honestly don't know what it means. I've got a fax here from Richard C. Hoagland who says, " Art, the rotation slowdown is not El Nino. It is directly due to hyperdimensional physics. Of course, it is. We'll explain during our segment later this morning." Okay. Well, it's occurring as El Nino is occurring, and then I also want to know if anybody can explain what it means that the Earth is slowing down. That's really weird, really, really weird. The other item is, and I'll leave it up there for about another half hour. I have received in today's mail the Stephen Gibbs time machine, the coils, the a giant electromagnets, the machine itself. I've got it all. The only question is now, oh, what to do? To try it, and already I get feedback here. Don't do it. You have an obligation not to use the time machine till after the cruise, especially since I just found out my mother and sister have signed on to go. That's one side of it. The other side is that it was that was from Elaine, and she's in Canada. Yeah, please take Ontario, Montreal. And then this art, please try the time machine. Let's do it while you're on the air with the studio cam on, so you can describe to us what you're doing and what you're feeling, and we can see you. It'll make for great radio. From David, the opera singer in Las Vegas. So on the heels of all this news about NASA and JPL, suddenly, and I'm telling you, I'm telling you, you can believe it. You are the ones who got that done. Now, what it means? It's like they're slowing down. Who knows? All right, just a brief intro. I have to do this, and I know it's tiresome to those of you who know David Oates so well. But David John Oates discovered reverse speech. He is the father of reverse speech. It is a process, a very simple process in which you simply tape somebody speaking, as I am now speaking, and then you reverse it and you look for relevant, coherent words and/or sentences in reverse, and these are from the other side of your brain and they definitely reflect the truth. That is what David says. If somebody is lying, it will be apparent they are lying in reverse. If they are telling the truth, they will be whatever they say in reverse will also come out the same way, and the truth is revealed. David has done all his life speech research. He has a bit of a speech impediment, although lately it seems like it's been going away to me, and that started him into the research of speech and led to this whole thing. He has been suggested to be nominated for a Nobel Prize for reverse speech. Here is David John Oates. David, welcome.
+All right, Dan Rather announced, and I guess it is true. If Dan says that, it must be true, right? That the rotation of the Earth actually is slowing down due to the effects of El Nino. Now I don't know what any of this means. The Earth's rotation is slowing down. Excuse me. That's what they say. It's slowing down. And I honestly don't know what it means. I've got a fax here from Richard C. Hoagland who says, "Art, the rotation slowdown is not El Nino. It is directly due to hyperdimensional physics. Of course, it is. We'll explain during our segment later this morning." Okay. Well, it's occurring as El Nino is occurring, and then I also want to know if anybody can explain what it means that the Earth is slowing down. That's really weird, really, really weird. The other item is, and I'll leave it up there for about another half hour. I have received in today's mail the Stephen Gibbs time machine, the coils, the a giant electromagnets, the machine itself. I've got it all. The only question is now, oh, what to do? To try it, and already I get feedback here. Don't do it. You have an obligation not to use the time machine till after the cruise, especially since I just found out my mother and sister have signed on to go. That's one side of it. The other side is that it was that was from Elaine, and she's in Canada. Yeah, please take Ontario, Montreal. And then this art, please try the time machine. Let's do it while you're on the air with the studio cam on, so you can describe to us what you're doing and what you're feeling, and we can see you. It'll make for great radio. From David, the opera singer in Las Vegas. So on the heels of all this news about NASA and JPL, suddenly, and I'm telling you, I'm telling you, you can believe it. You are the ones who got that done. Now, what it means? It's like they're slowing down. Who knows? All right, just a brief intro. I have to do this, and I know it's tiresome to those of you who know David Oates so well. But David John Oates discovered reverse speech. He is the father of reverse speech. It is a process, a very simple process in which you simply tape somebody speaking, as I am now speaking, and then you reverse it and you look for relevant, coherent words and/or sentences in reverse, and these are from the other side of your brain and they definitely reflect the truth. That is what David says. If somebody is lying, it will be apparent they are lying in reverse. If they are telling the truth, they will be whatever they say in reverse will also come out the same way, and the truth is revealed. David has done all his life speech research. He has a bit of a speech impediment, although lately it seems like it's been going away to me, and that started him into the research of speech and led to this whole thing. He has been suggested to be nominated for a Nobel Prize for reverse speech. Here is David John Oates. David, welcome.
 
 [00:03:46] David John Oates:  
 Thank you very much for having me back again, Art.
@@ -14,7 +14,7 @@ Thank you very much for having me back again, Art.
 I know that people should understand how much work you have to do to prepare for a night like tonight, when you're going to do Kathleen Willey, Dr. Malin, Major Ed Dames. How many hours go would go into?
 
 [00:03:59] David John Oates:  
-Well, well, this particular one was monumental because Ed Dames was the four hours of solid talk, probably, or at least a hundred hours working. I did this one gradually over a period of three weeks, and I was very intense in the last week as the show time came up. But at least a hundred hours. It's I mean, it sounds fairly simple just run a tape backwards and hear these phrases, but it's nowhere near that simple. They're very quick and sharp. It takes a lot of fine tuning of your ears and patience to find them. Then I'm very strict about which ones I document. I would say probably only about thirty or forty percent of the reversals I actually document ever make it to air or to my website. I go through them one by one, checking off the syllable count and the consonant and the vowel sounds. Sometimes when I do a broadcast, people will email me and say, " Well, David, you missed this, this, this reversal or that reversal." But the fact is, I did find it. I just didn't think it was good enough to.
+Well, well, this particular one was monumental because Ed Dames was the four hours of solid talk, probably, or at least a hundred hours working. I did this one gradually over a period of three weeks, and I was very intense in the last week as the show time came up. But at least a hundred hours. It's I mean, it sounds fairly simple just run a tape backwards and hear these phrases, but it's nowhere near that simple. They're very quick and sharp. It takes a lot of fine tuning of your ears and patience to find them. Then I'm very strict about which ones I document. I would say probably only about thirty or forty percent of the reversals I actually document ever make it to air or to my website. I go through them one by one, checking off the syllable count and the consonant and the vowel sounds. Sometimes when I do a broadcast, people will email me and say, "Well, David, you missed this, this, this reversal or that reversal." But the fact is, I did find it. I just didn't think it was good enough to.
 
 [00:05:03] Art Bell:  
 All right, let. I'll tell you what. You know the fellow who wanted to challenge you, David?
@@ -110,7 +110,7 @@ Yeah, then let's run that forwards and backwards. Here it is forwards. That's on
 Several police officers are rushing up the hill at this time. Stand by. Just a moment, please. Something has happened in the motorcade. Route. Stand by, please. Franklin ...in the motorcade, stand by please. Parkland Hospital, there has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound.
 
 [00:10:35] David John Oates:  
-Okay, you run this in reverse, and right at the point where he realizes the shooting has occurred, you can hear the very clear phrase: " He shot bad. Hold it. Try and look up." And that's straight backwards. And just an exceptionally clear reversal, I think. And here it is forward. And backwards. Very clear, extremely clear. Now, let me throw you another one on speech, and then we'll move on to kids. I'm often asked, okay, so this is here. What good is it? I mean, how can this benefit me? And I'm actually quite amazed when I hear that question because the opportunity to look inside your own mind and to see what is really going on is really quite exciting. And it helps me personally quite a lot in my own everyday life. I use this every single day. I use it with my clients. I have a therapy practice in San Diego. With what it does for the therapeutic process is just amazing. It allows us direct access in. And this is a reversal that really illustrates how reverse speech can be used. And this is one of my own clients in my own office. And we're talking about the session we did last week, and he's telling me, David, you went and found the reversal that fit my situation.
+Okay, you run this in reverse, and right at the point where he realizes the shooting has occurred, you can hear the very clear phrase: "He shot bad. Hold it. Try and look up." And that's straight backwards. And just an exceptionally clear reversal, I think. And here it is forward. And backwards. Very clear, extremely clear. Now, let me throw you another one on speech, and then we'll move on to kids. I'm often asked, okay, so this is here. What good is it? I mean, how can this benefit me? And I'm actually quite amazed when I hear that question because the opportunity to look inside your own mind and to see what is really going on is really quite exciting. And it helps me personally quite a lot in my own everyday life. I use this every single day. I use it with my clients. I have a therapy practice in San Diego. With what it does for the therapeutic process is just amazing. It allows us direct access in. And this is a reversal that really illustrates how reverse speech can be used. And this is one of my own clients in my own office. And we're talking about the session we did last week, and he's telling me, David, you went and found the reversal that fit my situation.
 
 [00:12:03] Oates's Client:  
 And you found it.
@@ -428,7 +428,7 @@ Well, I was ready. I was going to play it in succession. Okay, here we go. This 
 Yes, I can see.
 
 [00:25:05] Caller 1 (Ken):  
-Okay, here we go. Here we go. Okay, well, what we're thinking of as aliens are they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim Okay, now if you play it backwards, it is so clear and you can't miss it. There were four reversals in there. Okay, and I'll play only one of them. I'll play one of them. Here in reverse, he says, " I hear me milk it, and now I add it." Here we go. Huh? Okay, here we go. Did you hear that?
+Okay, here we go. Here we go. Okay, well, what we're thinking of as aliens are they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim Okay, now if you play it backwards, it is so clear and you can't miss it. There were four reversals in there. Okay, and I'll play only one of them. I'll play one of them. Here in reverse, he says, "I hear me milk it, and now I add it." Here we go. Huh? Okay, here we go. Did you hear that?
 
 [00:25:59] Art Bell:  
 I sort of heard it, but it wasn't clear to me.
@@ -452,7 +452,7 @@ Okay. All right. Well, let me pull up this one immediately. This is right at the
 They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
 [00:26:45] David John Oates:  
-And then the reverse here says, " Feel the heat."
+And then the reverse here says, "Feel the heat."
 
 [00:26:47] Caller 1 (Ken):  
 Heat. No, it doesn't. Okay. Heat. Hey, Dave. Yeah. Dave. No, no, no, it isn't. It's not. It's not. Feel the heat and is what did it? Okay, it's not feel the heat. Not hear the eight. This is exactly. No, it's heal the feet. It's heal the feet. Matter of fact, if you play the feet.
@@ -521,13 +521,13 @@ That's controversial. That's iffy. That's hard. That's not too easy. But the one
 Yeah.
 
 [00:29:00] Caller 1 (Ken):  
-Okay. The in what it really says, and I can't play all of it on the air. I had to with the because it had profanity. It says it's all BS. Heal the feet. Throw me a loop. Fell with it. away from me, and I'm going to play it for you, and I'm going to let you listen. I'm just going to start where it says " Heal the feet." Okay.
+Okay. The in what it really says, and I can't play all of it on the air. I had to with the because it had profanity. It says it's all BS. Heal the feet. Throw me a loop. Fell with it. away from me, and I'm going to play it for you, and I'm going to let you listen. I'm just going to start where it says "Heal the feet." Okay.
 
 [00:29:19] Art Bell:  
 Well, now wait a minute. You just said it had profanity in it.
 
 [00:29:22] Caller 1 (Ken):  
-Well, I said I'm going to start where it says " Heal the feet." I'm going to get rid of the BS.
+Well, I said I'm going to start where it says "Heal the feet." I'm going to get rid of the BS.
 
 [00:29:25] Art Bell:  
 I see. Okay,
@@ -737,7 +737,7 @@ Sure.
 Huh. Okay. I would have thought that was fairly straightforward. If
 
 [00:41:09] Art Bell:  
-She said something like " It's my turn for revenge," that would be quite direct, but it is somewhat metaphoric, yeah.
+She said something like "It's my turn for revenge," that would be quite direct, but it is somewhat metaphoric, yeah.
 
 [00:41:19] David John Oates:  
 Okay. Well, maybe I've been doing this so long; I'm so used to the metaphors and think of them as normal. So here we have. Let's move on to the next one.
@@ -773,10 +773,10 @@ It was clear anyway.
 Okay, and then in this one here, she's talking about walking down the hallway,
 
 [00:42:20] Kathleen Willey:  
-And we started walking back down the hall towards the Oval Office, and he said, " Why don't you come in here into my study? We can talk better in here."
+And we started walking back down the hall towards the Oval Office, and he said, "Why don't you come in here into my study? We can talk better in here."
 
 [00:42:32] David John Oates:  
-And backwards, she says, " They've seen us. They're full of eyes. In other words, people have you know they've been watched as they walk down. People are spying them with great care. I suspect."
+And backwards, she says, "They've seen us. They're full of eyes. In other words, people have you know they've been watched as they walk down. People are spying them with great care. I suspect."
 
 [00:42:44] Kathleen Willey:  
 That's him. That's all of all of you. That's him. That's all of all of you.
@@ -803,7 +803,7 @@ Yes. The real meat of this whole broadcast tonight. And here she is talking abou
 I stood and leaned. I was leaning against the door jam. He was in the office. We were standing facing each other, and I told him what had happened.
 
 [00:43:24] David John Oates:  
-And here she says, " You're lusting yourself. You're natural." And I think she's referring to Bill Clinton here, standing in the office.
+And here she says, "You're lusting yourself. You're natural." And I think she's referring to Bill Clinton here, standing in the office.
 
 [00:43:33] Kathleen Willey:  
 Everybody loves me, loves me, natural. Everybody loves me, loves me, natural.
@@ -878,7 +878,7 @@ That's really strange because I would never. In other words, my subconscious min
 Well, you go and think about some of your dreams. You think of dreams and surrealist daydreams that we have sometimes. The unconscious thinks and processes in a completely different fashion to the conscious mind. And part of my theory is that it thinks and functions in pictures and images or metaphor and archetype. Carl Jung, well known European psychologist, spent his whole life studying the metaphors of the unconscious mind, claiming that that on the unconscious world, which is 90% of all consciousness, we are thinking in a completely different fashion than conscious mind. And what reverse speech I believe is doing it is seeing these unconscious pictures and translating them to words.
 
 [00:46:35] Art Bell:  
-I just think it's harder for the public to understand the relevance when it's metaphoric. When you hear Neil Armstrong say, " Man, here, man will spacewalk in reverse," that is so clear and so relevant to what is being said forward that there's no question about it. But when we get off into these other areas, anyway, continue.
+I just think it's harder for the public to understand the relevance when it's metaphoric. When you hear Neil Armstrong say, "Man, here, man will spacewalk in reverse," that is so clear and so relevant to what is being said forward that there's no question about it. But when we get off into these other areas, anyway, continue.
 
 [00:46:55] David John Oates:  
 Well, what continue with the metaphor discussion?
@@ -893,7 +893,7 @@ Okay. Well, let's look at the one on Hillary Clinton. You know, and maybe we cou
 You know, initially when this first started, and I would be accused of something, or my husband would be accused of something, I would be really upset.
 
 [00:47:22] David John Oates:  
-Now this one says, " Evil lips are hammering it." Evil lips are hammering it. Evil lips are hammering it. And once more, evil lips are hammering it.
+Now this one says, "Evil lips are hammering it." Evil lips are hammering it. Evil lips are hammering it. And once more, evil lips are hammering it.
 
 [00:47:30] Art Bell:  
 Very clear.
@@ -1219,7 +1219,7 @@ Okay, let me stop here for a second. In forward speech, he's talking about he's 
 Right.
 
 [01:25:58] Richard C. Hoagland:  
-In reverse, his unconscious subconscious is saying, " Gonna meet your new father in the light." The face on Mars to Mike Malin represents the father, the godhead, Osiris, etc. There is a consistent theme here going back 30 years, which we've proven with the computer, this Osiris, Sirius, Isis business that we find over and over and over again. What we're finding in the reversals, which of course, when I started looking at the computer constellation configurations, I had no idea we'd ever have this kind of data available. We find that in their in their deepest, innermost emotions and feelings and needs, these priests, this priesthood, this inner elect, select sect, is carrying out what they deem to be a religious ritual of pursuing the godhead with our money and keeping us, the unwashed, the profane, the ones that are not in the in crowd, from knowing what they're doing,
+In reverse, his unconscious subconscious is saying, "Gonna meet your new father in the light." The face on Mars to Mike Malin represents the father, the godhead, Osiris, etc. There is a consistent theme here going back 30 years, which we've proven with the computer, this Osiris, Sirius, Isis business that we find over and over and over again. What we're finding in the reversals, which of course, when I started looking at the computer constellation configurations, I had no idea we'd ever have this kind of data available. We find that in their in their deepest, innermost emotions and feelings and needs, these priests, this priesthood, this inner elect, select sect, is carrying out what they deem to be a religious ritual of pursuing the godhead with our money and keeping us, the unwashed, the profane, the ones that are not in the in crowd, from knowing what they're doing,
 
 [01:27:00] Art Bell:  
 Richard. Hold it, everybody. David, does your analysis of these metaphors agree with that?
@@ -1402,7 +1402,7 @@ Okay.
 I am not. I do not know what satellite seven means completely. I do believe that going to meet your new father in the light. Another reversal going to play now is referring to a spiritual mission. I clearly whatever satellite seven is, there is a lie. The key word is lie and deception.
 
 [01:37:16] Richard C. Hoagland:  
-Well, Art, it is interestingly coincidental that the seventh mission to Mars was Mars Observer, the one where I had four JPL engineers call me after our press conference and tell me it was not dead, it was alive and well, and NASA had taken it stealth. So now, in 1998, Malin says backwards, " Here's the lie with Satellite Seven," which segues into the next reversal, which is remarkable in what it tells us the real agenda is.
+Well, Art, it is interestingly coincidental that the seventh mission to Mars was Mars Observer, the one where I had four JPL engineers call me after our press conference and tell me it was not dead, it was alive and well, and NASA had taken it stealth. So now, in 1998, Malin says backwards, "Here's the lie with Satellite Seven," which segues into the next reversal, which is remarkable in what it tells us the real agenda is.
 
 [01:37:46] David John Oates:  
 Okay, let's move on.
@@ -1714,7 +1714,7 @@ Very common theme throughout his entire session. He must have used the word warn
 Sure. Actually, PSI TECH is working on it now. But we did not have that capability in 1991. If we did, we would have used it. Obviously, that would be a nifty tool. But we didn't have
 
 [01:52:44] David John Oates:  
-That. He's actually talking about psychokinesis, the ability to not only remote view but to also affect as well. And he's saying, " Forward, you know, we didn't have that ability back then, but we're working on it now." In reverse, we have an extremely clear reversal that says, " Defend that naval weapon." You cannot leave the weapon.
+That. He's actually talking about psychokinesis, the ability to not only remote view but to also affect as well. And he's saying, "Forward, you know, we didn't have that ability back then, but we're working on it now." In reverse, we have an extremely clear reversal that says, "Defend that naval weapon." You cannot leave the weapon.
 
 [01:53:04] Ed Dames:  
 You cannot leave the weapon. You cannot leave the weapon. Okay.
@@ -2002,7 +2002,7 @@ Now here we have another reference to Navy. You remember the reversal before? De
 Correct.
 
 [02:06:16] David John Oates:  
-He's talking about the event in 1999. Here he says, " Navy will seal the river." Navy will seal the river at night. Navy will seal the river at night. And there it is.
+He's talking about the event in 1999. Here he says, "Navy will seal the river." Navy will seal the river at night. Navy will seal the river at night. And there it is.
 
 [02:06:29] Ed Dames:  
 Navy will seal the river at night.
@@ -2173,7 +2173,7 @@ Okay. So we're just looking at some very straightforward, simple reversals here.
 There are sanctuaries, evidently, that are places where that will be less affected by the Mad Max scenario. I've talked about these before too.
 
 [02:15:57] David John Oates:  
-And backwards, he says, " Damn the love," or it could be " Damn the love." I was hearing this one both ways. They have to sell. In other words, get out. You know, forget your attachment. Move, sell, get to a safe place. Damn the love. They have to sell.
+And backwards, he says, "Damn the love," or it could be " Damn the love." I was hearing this one both ways. They have to sell. In other words, get out. You know, forget your attachment. Move, sell, get to a safe place. Damn the love. They have to sell.
 
 [02:16:14] Ed Dames:  
 Damn the. That's the help. Damn the. That's the help. Damn the. That's the help. Okay. Yes.
@@ -2197,7 +2197,7 @@ Well, it'd be interesting. Sorry.
 Yeah, it'd be interesting to ask Ed Dames what he thinks that means. But again, that that sounds somewhat metaphoric to me.
 
 [02:17:18] David John Oates:  
-Well, okay, I just I kind of thought it just meant exactly that. We're sort of thrown into this world, and we wake up crying and go, " Oh my gosh, where are we?"
+Well, okay, I just I kind of thought it just meant exactly that. We're sort of thrown into this world, and we wake up crying and go, "Oh my gosh, where are we?"
 
 [02:17:28] Art Bell:  
 Yeah, but see that that again, that seems to me to be an interpretation, David. Go ahead and give out your information. I know you want to give out information to people on your new what are they called?
@@ -2280,7 +2280,7 @@ Yeah, but on the other side of the coin, David says that very emotional moments 
 Well, they well if they are if your forward speeches like when he was saying the fire the house is on fire, he said that clearly. But when persons crying, they're kind of you know their voice jumps up and down.
 
 [02:24:34] Art Bell:  
-Yeah, it's true. All right, thank you very much. It's true. Again, I'm just. I guess I'm just saying that. In the early shows that we did with David, the reversals were not metaphoric at all, and they were clear. They were easy to understand, and they related directly to what was being said forward. For example, the Cydonia reversal. Yes, oh, I love that one. You bet I did. It was very clear to me, and it demonstrated, I guess, to an invite that reverse speech that there really is something to it. But when you get down to these interpretive statements, I think people are more easily able to say, " What a bunch of BS," and just mentally reject it. That's all I'm saying. East of the Rockies, you're on the air.
+Yeah, it's true. All right, thank you very much. It's true. Again, I'm just. I guess I'm just saying that. In the early shows that we did with David, the reversals were not metaphoric at all, and they were clear. They were easy to understand, and they related directly to what was being said forward. For example, the Cydonia reversal. Yes, oh, I love that one. You bet I did. It was very clear to me, and it demonstrated, I guess, to an invite that reverse speech that there really is something to it. But when you get down to these interpretive statements, I think people are more easily able to say, "What a bunch of BS," and just mentally reject it. That's all I'm saying. East of the Rockies, you're on the air.
 
 [02:25:28] Caller 3 (John):  
 Hi, Art. How are you today?
@@ -2502,7 +2502,7 @@ What or what it means?
 Definitely, definitely not what it means because that's out of. I think that's out of the job description.
 
 [02:36:20] Art Bell:  
-All right, thank you from Boston. I tend to agree with that. Now, if David does not tell us what we are about to hear, most of us will not hear it. The critics of reverse speech will say, " Well, then that means there's nothing to it." No, it doesn't. No, it does not. The ear takes quite a while to calibrate itself to be able to hear reverse speech. I know that's true. I was a dispatcher for a 911 system, and before they would ever let me sit there and do my job by myself, I spent six weeks with headphones on, just listening to the rapid traffic, radio traffic, before I was able to hear it, and that was all in forward speech, by the way. And there was a requirement that everybody who was going to do that job would do it because your ear simply wasn't calibrated; you could not hear what was being said. After about, well, I don't know, six weeks, maybe into the third or fourth week, all of a sudden the light bulb went on and you began to hear it. So I don't have a problem with David telling us what we are going to hear. Otherwise, it would not work at all. Or very rarely, I do have a problem, as the young lady from Boston said, with being told what the interpretation is of a metaphoric statement, which, in my opinion, to the general public, shouldn't be played anyway. West of the Rockies, you're on the air.
+All right, thank you from Boston. I tend to agree with that. Now, if David does not tell us what we are about to hear, most of us will not hear it. The critics of reverse speech will say, "Well, then that means there's nothing to it." No, it doesn't. No, it does not. The ear takes quite a while to calibrate itself to be able to hear reverse speech. I know that's true. I was a dispatcher for a 911 system, and before they would ever let me sit there and do my job by myself, I spent six weeks with headphones on, just listening to the rapid traffic, radio traffic, before I was able to hear it, and that was all in forward speech, by the way. And there was a requirement that everybody who was going to do that job would do it because your ear simply wasn't calibrated; you could not hear what was being said. After about, well, I don't know, six weeks, maybe into the third or fourth week, all of a sudden the light bulb went on and you began to hear it. So I don't have a problem with David telling us what we are going to hear. Otherwise, it would not work at all. Or very rarely, I do have a problem, as the young lady from Boston said, with being told what the interpretation is of a metaphoric statement, which, in my opinion, to the general public, shouldn't be played anyway. West of the Rockies, you're on the air.
 
 [02:37:53] Caller 8:  
 Yeah. Is anybody doing a follow up about that religious leader who, the phony guy, recently with the Taiwanese?
@@ -2517,7 +2517,7 @@ Well, you know, notice how he retracted. First, he said something about they can
 I think he did say something like that, didn't he?
 
 [02:38:16] Caller 8:  
-Yeah, and then he said, " Well, I don't want you to storm me if I'm wrong." And then it didn't show up. And then he says, " Well, if he didn't show up, this is not."
+Yeah, and then he said, "Well, I don't want you to storm me if I'm wrong." And then it didn't show up. And then he says, "Well, if he didn't show up, this is not."
 
 [02:38:24] Art Bell:  
 Well, I do notice that the press conference he gave was not near a rock quarry.
@@ -2526,7 +2526,7 @@ Well, I do notice that the press conference he gave was not near a rock quarry.
 Yeah, sure, but I wonder if he's going to pay all the members that left California to go there.
 
 [02:38:39] Art Bell:  
-Probably not. I mean, they probably did it voluntarily. I well, he didn't tell them that's where it's going to happen and all that. They guess they want to go, huh? Well, if somebody said, " Come to Texas with me, and we will watch God on Channel 18," and you fork over your life savings or a lot of your money, and you go to Texas to see God on Channel 18. Do you deserve what you get?
+Probably not. I mean, they probably did it voluntarily. I well, he didn't tell them that's where it's going to happen and all that. They guess they want to go, huh? Well, if somebody said, "Come to Texas with me, and we will watch God on Channel 18," and you fork over your life savings or a lot of your money, and you go to Texas to see God on Channel 18. Do you deserve what you get?
 
 [02:39:05] Caller 8:  
 Well, it was a small group or something like that from California originally, wasn't it? Would they have a branch in California?

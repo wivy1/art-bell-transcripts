@@ -722,7 +722,7 @@ Well, it certainly is true. We have killer bees here now.
 Oh yeah, this has been. This was two years ago. But the fact I was so, I had no idea what I was messing with. And when you look at the dynamics of their capacity to kill by overwhelming numbers and be right there, and then I was. But the point is that I sprayed something with this bee, and he stood there and hovered. I reached out with the can, tapped him. He fell to the ground, got up, flew off, and then it came back. And then I got in my van, and they tried to come in the window.
 
 [00:51:20] Art Bell:  
-Well, you know what I think, sir. I think you've been assimilated. I mean, do you find, for example, when you get near a fragrant flower, that you reach down with your nose and you smell it and sort of say, " Boy, that looks good."
+Well, you know what I think, sir. I think you've been assimilated. I mean, do you find, for example, when you get near a fragrant flower, that you reach down with your nose and you smell it and sort of say, "Boy, that looks good."
 
 [00:51:38] Caller 9:  
 Art, I'm trying. This one, I can tell you this: that the bees, I have. Now, now, hold on second. I have several bees. Okay, what happened was several encounters were made, but they finally lashed out at me, stung me, drove me to the van. I'm driving down the street. They hit me two times in the back of the neck. I'm trying to roll up the window. This was like a scouting party, like a beach landing special ops team.
@@ -851,7 +851,7 @@ Oh, sounds like a great job. Hey, you know, years ago, my dad got stuck out at m
 Yes.
 
 [00:56:38] Caller 11:  
-And he's come up here. He doesn't really get up and around that excited, you know. But he said, " Hey, you're the first guy that called," and he described this UFO thing. He said, " That's the same thing I saw out there." You know, and that was years and years ago. You know, and anyways, that's the story. But
+And he's come up here. He doesn't really get up and around that excited, you know. But he said, "Hey, you're the first guy that called," and he described this UFO thing. He said, "That's the same thing I saw out there." You know, and that was years and years ago. You know, and anyways, that's the story. But
 
 [00:57:00] Art Bell:  
 So he saw a UFO.
@@ -1217,25 +1217,25 @@ All right. The hash oil is in a bottle cap on the lid to the glove box, which wa
 Gotcha.
 
 [01:13:55] Caller 17:  
-And I was starting to sweat, and he says, " Why don't you step out the car?" So I did, and he has me dump it out on the ground, and then has me crush it into the pavement there with my shoe. You know.
+And I was starting to sweat, and he says, "Why don't you step out the car?" So I did, and he has me dump it out on the ground, and then has me crush it into the pavement there with my shoe. You know.
 
 [01:14:07] Art Bell:  
 Good sign, actually.
 
 [01:14:08] Caller 17:  
-Yeah. Yes, and he says, " Well, do you have anything else?" Well, I got a pipe, and I handed him that. And I didn't know if the other guys had anything or not. And he says, " Do you mind if I look around?" And I says, " Well, no, not really. Yeah, I didn't know nothing back then."
+Yeah. Yes, and he says, "Well, do you have anything else?" Well, I got a pipe, and I handed him that. And I didn't know if the other guys had anything or not. And he says, "Do you mind if I look around?" And I says, "Well, no, not really. Yeah, I didn't know nothing back then."
 
 [01:14:25] Art Bell:  
 At this point, your stomach is sinking. I'm sure.
 
 [01:14:28] Caller 17:  
-Oh yes, yeah. I'm just waiting for the irons to get clapped on and stuff. But I understand. He digs through the car. He asks the other fellows there, " Do you guys have it?" No, I no. Just what he had there. He was just sharing. And he digs through the car. He doesn't get the other guys out. And he reaches in and he's rooting around in my glove box. And he gets back out, and he's talking to me there, and he hands me back my license.
+Oh yes, yeah. I'm just waiting for the irons to get clapped on and stuff. But I understand. He digs through the car. He asks the other fellows there, "Do you guys have it?" No, I no. Just what he had there. He was just sharing. And he digs through the car. He doesn't get the other guys out. And he reaches in and he's rooting around in my glove box. And he gets back out, and he's talking to me there, and he hands me back my license.
 
 [01:14:58] Art Bell:  
 Yes.
 
 [01:14:58] Caller 17:  
-And he says, " All right, well, you're good to go." And it's the first time I see that bottle cap of hash oil stuck on his cufflink.
+And he says, "All right, well, you're good to go." And it's the first time I see that bottle cap of hash oil stuck on his cufflink.
 
 [01:15:06] Art Bell:  
 Oh God!
@@ -1403,7 +1403,7 @@ Well, I discovered that I could do this, and I telepathically call them down, an
 Okay, teach me how to do it. How do you do it?
 
 [01:21:51] Caller 19 (Robert):  
-Well, what I do is I look up in the sky and I telepathically call. Mine. I tell them, " Yeah, I do."
+Well, what I do is I look up in the sky and I telepathically call. Mine. I tell them, "Yeah, I do."
 
 [01:21:58] Art Bell:  
 I see.
@@ -1481,7 +1481,7 @@ Yes.
 Right.
 
 [01:24:07] Caller 20 (Jack):  
-I said, " Are you sure he's in the house?" And she says, " He's getting ready to go." And I finally decided to walk into the master bathroom.
+I said, "Are you sure he's in the house?" And she says, "He's getting ready to go." And I finally decided to walk into the master bathroom.
 
 [01:24:15] Art Bell:  
 Yes.
@@ -1595,13 +1595,13 @@ Well, when I moved there, I was watching a DVD on their DVD player, and I was si
 What?
 
 [01:28:48] Caller 21 (Matt):  
-I was sitting there, and I heard something say in a whispering, deep kind of whisper voice, saying, " I'm sitting here," and that made me like kind of sit up. And I had one of those moments where I had a lump in my throat, and you can't speak, kind of deal. Like you're that scared.
+I was sitting there, and I heard something say in a whispering, deep kind of whisper voice, saying, "I'm sitting here," and that made me like kind of sit up. And I had one of those moments where I had a lump in my throat, and you can't speak, kind of deal. Like you're that scared.
 
 [01:29:11] Art Bell:  
 Yes. Yes, we can all relate.
 
 [01:29:13] Caller 21 (Matt):  
-You're that scared. The person next to me said to me, " Oh my God, what was that?" And then they said back to me. They said, " I heard some something scared," and I said, " Yeah, I was like, I'm sitting here. They kind of heard it as well."
+You're that scared. The person next to me said to me, "Oh my God, what was that?" And then they said back to me. They said, "I heard some something scared," and I said, "Yeah, I was like, I'm sitting here. They kind of heard it as well."
 
 [01:29:34] Art Bell:  
 Okay, that's your story.
@@ -1613,7 +1613,7 @@ No, no, no. It gets even further into it, and I can go into it like for about th
 Thirty seconds. Twenty nine.
 
 [01:29:48] Caller 21 (Matt):  
-Okay, here. So I'm sitting there, and nothing's happening. And my brother comes home one night, and my sister is working over the Kodak area over there in Windsor, and she comes back and says, " Hey, we've heard that this area is actually kind of a big haunting area."
+Okay, here. So I'm sitting there, and nothing's happening. And my brother comes home one night, and my sister is working over the Kodak area over there in Windsor, and she comes back and says, "Hey, we've heard that this area is actually kind of a big haunting area."
 
 [01:30:12] Art Bell:  
 Ten seconds, sir.
@@ -2060,7 +2060,7 @@ I was not actually there, but I talked to a few people that were there.
 I saw a lot of demonstrators.
 
 [01:53:39] Caller 25:  
-Yes. Yeah, there was absolutely, and that was kind of the issue, but my thing is, what happened to me in this? When you were saying, " Scott, see, I've never told anybody this outright."
+Yes. Yeah, there was absolutely, and that was kind of the issue, but my thing is, what happened to me in this? When you were saying, "Scott, see, I've never told anybody this outright."
 
 [01:53:54] Art Bell:  
 Well, tell us now.
@@ -2288,7 +2288,7 @@ Yes, I did at speeds in excess of 100 miles an hour in an industrial park.
 So it was bobbling right along.
 
 [02:01:58] Caller 28 (Randy):  
-And it was moving. It was going across, and I was racing faster. And the thought crossed my mind: you know, I'm actually chasing one of these things. This might not turn out too good. So I kept going. I got closer and closer and faster. Finally, I made a left turn and I said, " I got you now." And I headed down this one road. And as I got up underneath it, I could see quite plainly on the side of it, Fujifilm.
+And it was moving. It was going across, and I was racing faster. And the thought crossed my mind: you know, I'm actually chasing one of these things. This might not turn out too good. So I kept going. I got closer and closer and faster. Finally, I made a left turn and I said, "I got you now." And I headed down this one road. And as I got up underneath it, I could see quite plainly on the side of it, Fujifilm.
 
 [02:02:27] Art Bell:  
 So, what you were seeing obviously was some sort of dirigible.
@@ -2330,7 +2330,7 @@ Thing, I was just really curious. Do you send that directly from you, or do you 
 Well, it goes to a it goes from a primary server, is all I'm going to say, directly to XDS, so they get a superb signal.
 
 [02:03:31] Caller 29 (Michael):  
-Oh, fantastic! Well, I guess my sort of scot-free story-it's nothing amazing like some of these others-but I was a kid, and you know, doing some prank calling, and the people called back all irate, and I happened to be the one that answered the phone, and I just changed my voice and said, " I tried to tell my kids over and over not to do that. I will not talk to them again. I'm really, really sorry."
+Oh, fantastic! Well, I guess my sort of scot-free story-it's nothing amazing like some of these others-but I was a kid, and you know, doing some prank calling, and the people called back all irate, and I happened to be the one that answered the phone, and I just changed my voice and said, "I tried to tell my kids over and over not to do that. I will not talk to them again. I'm really, really sorry."
 
 [02:03:54] Art Bell:  
 And it worked.
@@ -2570,7 +2570,7 @@ But the funny thing about George Bush is, the first time I ever called into a ra
 Right.
 
 [02:12:59] Caller 31 (Michelle):  
-And I was maybe seven years old, I think, and I called into a local radio station and gave my opinion on the political viewpoints, and the commentator said, " Your opinion is better than everyone else has called in so far."
+And I was maybe seven years old, I think, and I called into a local radio station and gave my opinion on the political viewpoints, and the commentator said, "Your opinion is better than everyone else has called in so far."
 
 [02:13:13] Art Bell:  
 And so you've been calling talk shows ever since.
@@ -2726,19 +2726,19 @@ I mean, it was just like having teeth like we do, but just ten times bigger.
 I got you.
 
 [02:19:27] Caller 34 (Adriana):  
-Yeah, yeah. I saw him again when I was 15, and my dad walked up the stairs, and he said that he saw it watching me. And I mean, I was sitting right there, and I didn't see him, so I didn't quite understand how my dad could see him, but I couldn't. And he asked me, he was like, " Hey, you know what? Can you describe to me again what you saw when you were younger?" And I described it.
+Yeah, yeah. I saw him again when I was 15, and my dad walked up the stairs, and he said that he saw it watching me. And I mean, I was sitting right there, and I didn't see him, so I didn't quite understand how my dad could see him, but I couldn't. And he asked me, he was like, "Hey, you know what? Can you describe to me again what you saw when you were younger?" And I described it.
 
 [02:19:47] Art Bell:  
 Yes.
 
 [02:19:48] Caller 34 (Adriana):  
-And he said, " I just saw that watching you from around the corner, but it wasn't blue; it was black." And that, I mean, from my understanding, black a black figure is not good whatsoever. And so I asked him, you know, well, what happened when he when you saw him? And he said that he darted off into my bedroom.
+And he said, "I just saw that watching you from around the corner, but it wasn't blue; it was black." And that, I mean, from my understanding, black a black figure is not good whatsoever. And so I asked him, you know, well, what happened when he when you saw him? And he said that he darted off into my bedroom.
 
 [02:20:06] Art Bell:  
 Freaky.
 
 [02:20:07] Caller 34 (Adriana):  
-And then last year, I was 21 years old, and I went on a paranormal investigation, and there's a sensitive on the team who actually picked up on him, and he started freaking out, and he stopped the investigation and went and talked to me outside. And he was like, " Have you ever used a Ouija board?" And I was like, " No, why?" And he said, " Well, you have some kind of attachment that's here with you tonight, and he's very angry." He actually thought he was a demon, because you know the sensitive could pick up on him, and he didn't like that because he wasn't used to it, and he came out him like Lucifer himself. And I thought that's pretty scary because I've always lived me, but he never did anything to harm me, you know.
+And then last year, I was 21 years old, and I went on a paranormal investigation, and there's a sensitive on the team who actually picked up on him, and he started freaking out, and he stopped the investigation and went and talked to me outside. And he was like, "Have you ever used a Ouija board?" And I was like, "No, why?" And he said, "Well, you have some kind of attachment that's here with you tonight, and he's very angry." He actually thought he was a demon, because you know the sensitive could pick up on him, and he didn't like that because he wasn't used to it, and he came out him like Lucifer himself. And I thought that's pretty scary because I've always lived me, but he never did anything to harm me, you know.
 
 [02:20:46] Art Bell:  
 Well, how old are you now?
