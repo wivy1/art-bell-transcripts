@@ -2027,7 +2027,19 @@ I might find something tomorrow, but right now, if it was big, I would have seen
 West of the Rockies. You're on.
 
 [02:20:27] Caller 18 (Steve Oak):  
-Hello, Art. Hi. And hello, Aaron. Hello. Hi. This is Steve Oak calling from the Portland Metro area.
+Hello, Art.
+
+[02:20:28] Art Bell:  
+Hi.
+
+[02:20:28] Caller 18 (Steve Oak):  
+And hello, Aaron.
+
+[02:20:30] Aaron C. Donahue:  
+Hello.
+
+[02:20:30] Caller 18 (Steve Oak):  
+Hi. This is Steve Oak calling from the Portland Metro area.
 
 [02:20:34] Aaron C. Donahue:  
 Hi, Steve.
