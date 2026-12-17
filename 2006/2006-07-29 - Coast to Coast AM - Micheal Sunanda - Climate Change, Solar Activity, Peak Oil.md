@@ -895,7 +895,7 @@ Square mentality. All right, east of the Rockies, you're on the air with Micheal
 [01:57:27] Caller 14 (Shara):  
 Hi, this is Shara. I'm from Minneapolis, and I just wanted - nice to talk to you. Nice to hear your voice again.
 
-[01:57:35] Unknown Speaker 2:  
+[01:57:35] Caller 14 (Shara):  
 All right.
 
 [01:57:35] Caller 14 (Shara):  
