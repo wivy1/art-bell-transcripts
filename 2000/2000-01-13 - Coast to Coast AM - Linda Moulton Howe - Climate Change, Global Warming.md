@@ -250,9 +250,7 @@ Impregnated.
 Impregnated, and these aliens-let's assume that they had good intentions. If they were aliens, in fact, were simply trying to create a better human being, one who was more honest, more forthright, you know, more solid being.
 
 [00:31:18] Caller 2 (Larry):  
-So
-
-They wanted a woman who was absolutely pure in spirit and and in the physical, not in a moral sense.
+So they wanted a woman who was absolutely pure in spirit and and in the physical, not in a moral sense.
 
 [00:31:25] Art Bell:  
 But well, if that's the best that alien DNA technology can do, then we're doomed. Absolutely doomed. I mean, look at our own president, for example. I mean, you're talking about DNA improvements to get ethical, moral, well-behaved people. That's what they've done for us with their DNA manipulation.
