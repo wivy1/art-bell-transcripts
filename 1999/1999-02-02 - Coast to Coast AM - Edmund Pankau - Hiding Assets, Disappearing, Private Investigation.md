@@ -1348,7 +1348,7 @@ We can talk about that.
 All right, good. We will talk about that. Is about Papa. He's a Rolling Stone. It's gone.
 
 [01:18:40] Ross Mitchell:  
-The Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:19:22] Art Bell:  
 It sure is. Edmund Pankau is here, and he can tell you how to disappear, take your assets, or the assets and simply disappear. He knows because he tracked people down. Who did that? And now he's written a book telling you how you can do it, get away with it. I guess. Back to Ed Pankau in just a moment.
