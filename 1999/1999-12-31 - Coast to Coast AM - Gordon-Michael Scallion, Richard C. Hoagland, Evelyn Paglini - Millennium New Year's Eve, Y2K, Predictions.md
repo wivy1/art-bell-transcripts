@@ -1913,54 +1913,112 @@ Well, just how everything is going right now, man. Just look at it. China, us gi
 All this,
 
 [03:24:02] Art Bell:  
-Man. Well, the Panama Canal, wrenching as it was to give it up, it went smoothly. China is going to have some sort of contract to run it. I don't much like that. I'm a little concerned about Mr. Yeltsin, you know, chucking it in right at the the millennium. So, all right, I'll put you down. That's clear. World War Three on the international line. You're on the air. Hello,
+Man. Well, the Panama Canal, wrenching as it was to give it up, it went smoothly. China is going to have some sort of contract to run it. I don't much like that. I'm a little concerned about Mr. Yeltsin, you know, chucking it in right at the the millennium. So, all right, I'll put you down. That's clear. World War Three. On the international line, you're on the air. Hello.
 
 [03:24:26] Caller 10:  
-Hello, Art. Hi, how you doing tonight?
+Hello, Art.
+
+[03:24:26] Art Bell:  
+Hi.
+
+[03:24:26] Caller 10:  
+How you doing tonight?
 
 [03:24:27] Art Bell:  
 Pretty good. Where are you?
 
 [03:24:29] Caller 10:  
-I don't know. I heard sort of half the announcement of I'm calling from Saskatchewan.
+I don't know. I heard sort of half the announcement of I'm calling from Saskatchewan. I hope that's far enough.
 
 [03:24:37] Art Bell:  
-I hope that's far enough. Well, I was kind of trying to hold the international line open for beyond, but but I'll take your call. Oh
+Well, I was kind of trying to hold the international line open for beyond, but but I'll take your call.
 
 [03:24:43] Caller 10:  
-Well, thank you. calling from Saskatoon.
+Oh, well, thank you.
 
-Saskatoon. Yes, we had no problems up there, and
+[03:24:44] Art Bell:  
+You're welcome.
+
+[03:24:44] Caller 10:  
+Calling from Saskatoon.
+
+[03:24:46] Art Bell:  
+Saskatoon.
+
+[03:24:47] Caller 10:  
+Yes, we had no problems up there, and everything seems to be going off without anything.
 
 [03:24:51] Art Bell:  
-Everything seems to be going off without. Can you say Saskatoon, Saskatchewan, three times fast?
+Can you say Saskatoon, Saskatchewan, three times fast?
 
-[03:24:55] Unknown Speaker 32:  
-Yeah,
+[03:24:55] Caller 10:  
+Yeah, I can.
+
+[03:24:56] Art Bell:  
+Let me hear it.
 
 [03:24:56] Caller 10:  
-I can't. Let me hear it. Saskatoon, Saskatchewan. Saskatoon, Saskatchewan.
+Saskatoon, Saskatchewan. Saskatoon, Saskatchewan. Saskatoon, Saskatchewan.
 
 [03:25:02] Art Bell:  
-Saskatoon, Saskatchewan. All right, fine. Did I pass? I couldn't do it. Yeah, you passed that one, but now I've got one you can't do. I bet. What's that? It's even easier. And you're going to fall all over yourself. You ready? Okay. I want it three times fast. All righty.
+All right, fine.
+
+[03:25:03] Caller 10:  
+Did I pass?
+
+[03:25:04] Art Bell:  
+I couldn't do it. Yeah, you passed that one, but now I've got one you can't do. I bet. What's that? It's even easier. And you're going to fall all over yourself. You ready?
+
+[03:25:12] Caller 10:  
+Okay.
+
+[03:25:13] Art Bell:  
+I want it three times fast.
+
+[03:25:14] Caller 10:  
+All righty.
 
 [03:25:16] Caller 10:  
 Unique New York. Unique New York. Unique New York.
 
 [03:25:24] Art Bell:  
-Well, anyway, you got your own country right. Excellent. All right, number forty-nine. If you
+Well, anyway, you got your own country right. Excellent. All right, number forty-nine. If you want to make a prediction.
 
 [03:25:28] Caller 10:  
-Want to make a prediction, sure
+I sure do.
 
 [03:25:30] Art Bell:  
-Do. Okay.
+Okay.
 
 [03:25:31] Caller 10:  
-I didn't hear the earlier part of the show because our person up here doesn't carry it. But I'm going to say there's going to be a nuclear exchange between Pakistan and India this year. Yeah, that's possible. Well, I would say that's probably probable. In fact, you know, there's so much tension there right now with this last little hijacking incident. I would say it's a
+I didn't hear the earlier part of the show because our person up here doesn't carry it. But I'm going to say there's going to be a nuclear exchange between Pakistan and India this year.
+
+[03:25:42] Art Bell:  
+Yeah, that's possible.
+
+[03:25:44] Caller 10:  
+Well, I would say that's probably probable. In fact, you know, there's so much tension there right now with this last little hijacking incident. I would say it's a powder keg waiting to happen.
 
 [03:25:55] Art Bell:  
-Powder keg waiting to happen. I got you. I don't like it, but I got you. All right, you're down. What number was I again? Number forty-nine. Ask what? All right. Thank you very much, sir. Thank you for the call, and I would just ask that the Canadians free up the international line so that the the Israelis and the Japanes and the Malaysias and Australians and so forth can get through, because there are a lot of you I know to the north in Canada. You can use the other lines, incidentally. International line, you're on the air.
+I got you. I don't like it, but I got you. All right, you're down.
+
+[03:26:00] Caller 10:  
+What number was I again?
+
+[03:26:01] Art Bell:  
+Number forty-nine.
+
+[03:26:03] Caller 10:  
+Excellent.
+
+[03:26:03] Art Bell:  
+All right.
+
+[03:26:04] Caller 10:  
+Thank you very much, sir.
+
+[03:26:05] Art Bell:  
+Thank you for the call, and I would just ask that the Canadians free up the international line so that the the Israelis and the Japanes and the Malaysias and Australians and so forth can get through, because there are a lot of you I know to the north in Canada. You can use the other lines, incidentally. International line, you're on the air.
 
 [03:26:26] Caller 11:  
 Hello. Art, sorry to call you. I'm calling you from Canada, but if you're keeping an eye on CNN, they just came through with a report out of the Pentagon that they're having some Y2K problems on at the Pentagon with their military intelligence system. That just came on the air about five minutes ago.
@@ -1969,7 +2027,13 @@ Hello. Art, sorry to call you. I'm calling you from Canada, but if you're keepin
 Their military intelligence system?
 
 [03:26:43] Caller 11:  
-Correct. And Bernard Shaw, I think that's his name. Yes, yes, Bernard Shaw. Who's who's on the CNN? Asked the reporter from the Pentagon. Don't you think it's by the rod for this sort of thing to appear? And they couldn't give any response. But I just wanted to warn you to let you know that that just happened right now. They didn't specify what was going on, but Bernard, do that. It's strange that this is happening tonight, and given last night with with our President Yeltsin resigning, coincidentally, and now this strange report.
+Correct. And Bernard Shaw, I think that's his name.
+
+[03:26:47] Art Bell:  
+Yes, yes, Bernard Shaw.
+
+[03:26:49] Caller 11:  
+Who's who's on the CNN, asked the reporter from the Pentagon, "Don't you think it's rather odd for this sort of thing to appear?" And they couldn't give any response. But I just wanted to warn you to let you know that that just happened right now. They didn't specify what was going on, but Bernard, do that. It's strange that this is happening tonight, and given last night with with our President Yeltsin resigning, coincidentally, and now this strange report.
 
 [03:27:12] Art Bell:  
 Yeah.
@@ -2005,13 +2069,25 @@ Yep.
 And I just called first to wish you a happy new year. I've been listening for a long time.
 
 [03:28:32] Art Bell:  
-Thank you, and
+Thank you.
 
 [03:28:32] Caller 12:  
-I appreciate the show. Okay, and I have a prediction for you.
+And I appreciate the show.
+
+[03:28:34] Art Bell:  
+Okay.
+
+[03:28:34] Caller 12:  
+And I have a prediction for you.
 
 [03:28:36] Art Bell:  
-It will be rounded number fifty. Okay. What is it?
+It will be rounded number fifty.
+
+[03:28:39] Caller 12:  
+Okay.
+
+[03:28:40] Art Bell:  
+What is it?
 
 [03:28:41] Caller 12:  
 The prediction is that during the upcoming year, wars are going to break out in certain Middle East countries, and the United States, like they usually do, is going to try to come in to make peace. But that's just going to cause more problems, and there's going to be turmoil around the world.
@@ -2020,13 +2096,31 @@ The prediction is that during the upcoming year, wars are going to break out in 
 But it probably will be settled. At least I hope so.
 
 [03:29:00] Art Bell:  
-So wars in the Middle East, huh? Yeah. Okay. I appreciate your call, sir, and I hope you're wrong.
+So wars in the Middle East, huh?
+
+[03:29:02] Caller 12:  
+Yeah.
+
+[03:29:04] Art Bell:  
+Okay. I appreciate your call, sir, and I hope you're wrong.
 
 [03:29:08] Caller 12:  
 I hope so too.
 
 [03:29:09] Art Bell:  
-That wouldn't be something we would want on the Middle East. We heard from Israel a bit earlier. You're on the air. Hello. Hello there. Hello. Hello. Yes, hello there. Hello, is it Art? Yes, this is Art. Where are you calling from?
+That wouldn't be something we would want on the Middle East. We heard from Israel a bit earlier. International line, you're on the air. Hello. Hello there. Hello.
+
+[03:29:21] Caller 13:  
+Hello.
+
+[03:29:22] Art Bell:  
+Yes, hello there.
+
+[03:29:23] Caller 13:  
+Hello, is it Art?
+
+[03:29:25] Art Bell:  
+Yes, this is Art. Where are you calling from?
 
 [03:29:27] Caller 13:  
 I'm calling from Melbourne, Australia.
@@ -2034,62 +2128,50 @@ I'm calling from Melbourne, Australia.
 [03:29:30] Art Bell:  
 Melbourne, Australia. Well, well, well, well. The the new millennium has been in place down in Melbourne for quite a while now.
 
-[03:29:40] Unknown Speaker 33:  
+[03:29:40] Caller 13:  
 It is quarter past six in the evening.
 
 [03:29:44] Art Bell:  
 Quarter past six in the evening. All right. Well, listen. What kind of reports are you getting locally in Australia? How are things going down there? Is everything smooth?
 
 [03:29:53] Caller 13:  
-Everything is Y two okay. Y
+Everything is Y2OK.
 
 [03:29:56] Art Bell:  
-Two okay. Everything everything here was Y Y2 okay until a few minutes ago, and we got a kind of a worrisome report about the Pentagon. Maybe it's nothing.
+Y2OK. Everything everything here was Y Y2OK until a few minutes ago, and we got a kind of a worrisome report about the Pentagon. Maybe it's nothing.
 
 [03:30:05] Caller 13:  
 I just saw that on CNN.
 
 [03:30:07] Art Bell:  
-Oh, you did. Yeah. Doesn't it strike you strange? There goes the ball I see on CNN hitting the Discover card again. Doesn't it strike you as strange that the Pentagon would be the one reporting problems?
+Oh, you did.
 
-[03:30:20] Unknown Speaker 24:  
-Oh, it does. It seems a
+[03:30:09] Caller 13:  
+Yeah.
 
-[03:30:21] Caller 13:  
-Little strange, but I guess I think they just said it was some type of communication problems. I think that they
+[03:30:09] Art Bell:  
+Doesn't it strike you strange? There goes the ball I see on CNN hitting the Discover card again. Doesn't it strike you as strange that the Pentagon would be the one reporting problems?
 
-[03:30:27] Gordon-Michael Scallion:  
-Said it was. They said temporary communication. Yeah, but what kind of problems, Michael? Boris,
+[03:30:20] Caller 13:  
+Oh, it does. It seems a little strange, but I guess I think they just said it was some type of communication problems. I think that they said it was. They said temporary communication.
 
-[03:30:31] Unknown Speaker 24:  
-Boris, are you there? Boris, Boris, what is it? Boris, what is it? It
+[03:30:29] Art Bell:  
+Yeah, but what kind of problems, Michael? Boris, Boris, are you there? Boris, Boris, what is it? Boris, what is it?
 
 [03:30:36] Caller 13:  
-Could be anything. It
-
-[03:30:38] Unknown Speaker 24:  
-Could be anything. But I
-
-[03:30:40] Caller 13:  
-Just wanted to tell you, I've been a big fan. I've been listening via the internet for a couple of months now, keep up the good work. I just love your show.
+It could be anything. It could be anything. But I just wanted to tell you, I've been a big fan. I've been listening via the internet for a couple of months now, keep up the good work. I just love your show.
 
 [03:30:47] Art Bell:  
 All right, my friend. Thank you.
 
 [03:30:48] Caller 13:  
-Thank you very much. Happy New Year. Good day, mate.
+Thank you very much. Happy New Year.
 
 [03:30:52] Art Bell:  
-That's Melbourne, Australia, where it's what six at night and well into the end of the New
-
-[03:30:57] Unknown Speaker 24:  
-Year. Can't hear you, Boris.
+Good day, mate. That's Melbourne, Australia, where it's what six at night and well into the end of the New Year. Can't hear you, Boris.
 
 [03:31:06] Art Bell:  
-Speak up. What did you say? Is in the air. First time qualifying. You're on the air.
-
-[03:31:10] Caller 14 (Mitch):  
-Hello.
+Speak up. What did you say is in the air? First-time caller line, you're on the air. Hello.
 
 [03:31:11] Caller 14 (Mitch):  
 Yeah. Hi. This is Mitch from Columbus, Ohio.
@@ -2098,34 +2180,37 @@ Yeah. Hi. This is Mitch from Columbus, Ohio.
 Hi, Mitch. How you doing?
 
 [03:31:14] Caller 14 (Mitch):  
-Good. I just wanted to call and let you know that at 12:02 Eastern Time, we lost power here on the west side of Columbus. What? And
+Good. I just wanted to call and let you know that at 12:02 Eastern Time, we lost power here on the west side of Columbus.
+
+[03:31:22] Art Bell:  
+What?
 
 [03:31:24] Caller 14 (Mitch):  
-Yeah, and it was reported on the news that it was not Y2K reliant the
+And yeah, and it was reported on the news that it was not Y2K reliant or Y2K related.
 
 [03:31:30] Art Bell:  
-Whole the whole west side of Columbus, Ohio.
+The whole the whole west side of Columbus, Ohio?
 
-[03:31:34] Unknown Speaker 34:  
-Yes, and it wasn't Y two K
+[03:31:34] Caller 14 (Mitch):  
+Yes.
 
 [03:31:35] Art Bell:  
-Related.
+And it wasn't Y2K related?
 
 [03:31:35] Caller 14 (Mitch):  
-No, they said it was just an equipment
+No, they said it was just an equipment problem.
 
 [03:31:39] Art Bell:  
-Problem. Do you do you personally believe that? No, no, no.
+Do you do you personally believe that?
 
-[03:31:43] Caller 14 (Mitch):  
-But the power has come back on, so they fixed whatever it
+[03:31:41] Caller 14 (Mitch):  
+No, no, no. But the power has come back on, so they fixed whatever it...
 
 [03:31:45] Art Bell:  
-Whatever whatever it was. They either worked around it or whatever. I wonder how many other areas of the country had sort of failures like that. I
+Whatever whatever it was. They either worked around it or whatever. I wonder how many other areas of the country had sort of failures like that.
 
 [03:31:54] Caller 14 (Mitch):  
-Don't know, but they they got it back on. It was on for about an hour, then it went off for a couple minutes, and then they got it back on again.
+I don't know, but they they got it back on. It was on for about an hour, then it went off for a couple minutes, and then they got it back on again.
 
 [03:32:03] Art Bell:  
 Huh.
@@ -2143,58 +2228,109 @@ Yeah.
 Well, do you want to make a prediction for the year?
 
 [03:32:10] Caller 14 (Mitch):  
-Well, I predict that our power will go off again a
+Well, I predict that our power will go off again a few more times.
 
 [03:32:14] Art Bell:  
-Few put down power problems.
+We'll just put down power problems.
 
 [03:32:18] Caller 14 (Mitch):  
 Okay.
 
 [03:32:18] Art Bell:  
-All right. Thank you. Thank you very much for the call. Take care, Columbus. But it's not Y2K related. Yeah, it occurred at twelve o' two, but it's not Y2K related. Now, here is something that I do wonder: how much are we really hearing about? How much are we really hearing about? Do I imagine that our media might hold back from us? No, not our media. They wouldn't do that, would they? Sure, they would. You bet they would. I don't know that they're doing that. I mean, it's been it's been pretty good up until now. But anybody out there who thinks that the Y2K problematic time is over because we've raced around the world without serious problems so far, you're wrong. When the world goes back to work again, we're going to get another little bit of a jolt, and we're going to find out a whole lot more. We'll see. There's somebody on CNN with a Hollywood sign. At least it's still lit up for now. Lester the Rockies, you're on the air. Hello. Is this Arp? Yes, it is. Extinguish your radio, please. Okay, just a moment. Holding on for that. Wherever it is you are, you should have that radio can do that right away. Okay. Hey. All right. Where are you?
+All right. Thank you. Thank you very much for the call. Take care, Columbus. But it's not Y2K related. Yeah, it occurred at twelve o' two, but it's not Y2K related. Now, here is something that I do wonder: how much are we really hearing about? How much are we really hearing about? Do I imagine that our media might hold back from us? No, not our media. They wouldn't do that, would they? Sure, they would. You bet they would. I don't know that they're doing that. I mean, it's been it's been pretty good up until now. But anybody out there who thinks that the Y2K problematic time is over because we've raced around the world without serious problems so far, you're wrong. When the world goes back to work again, we're going to get another little bit of a jolt, and we're going to find out a whole lot more. We'll see. There's somebody on CNN with a Hollywood sign. At least it's still lit up for now. Lester the Rockies, you're on the air. Hello.
+
+[03:33:34] Caller 15 (Brother Billy):  
+Is this Art?
+
+[03:33:35] Art Bell:  
+Yes, it is. Extinguish your radio, please.
+
+[03:33:37] Caller 15 (Brother Billy):  
+Okay, just a moment.
+
+[03:33:39] Art Bell:  
+Holding on for that. Wherever it is you are, you should have that radio close so you can do that right away.
+
+[03:33:46] Caller 15 (Brother Billy):  
+Okay. Hey.
+
+[03:33:47] Art Bell:  
+All right. Where are you?
 
 [03:33:48] Caller 15 (Brother Billy):  
 This is Brother Billy from Seaside, Oregon.
 
 [03:33:52] Art Bell:  
-Our power just blinked here. Yes.
+Our power just blinked here.
+
+[03:33:54] Caller 15 (Brother Billy):  
+Yes.
 
 [03:33:54] Art Bell:  
 Hi, Brother Billy. How you doing?
 
 [03:33:55] Caller 15 (Brother Billy):  
-Good. I was calling to let you know that everything seems to be okay so far. Of course, we haven't hit midnight
+Good. I was calling to let you know that everything seems to be okay so far. Of course, we haven't hit midnight yet.
 
 [03:34:03] Art Bell:  
-Yet. That's right. We haven't. Did you hear the guy from Columbus?
+That's right.
+
+[03:34:03] Caller 15 (Brother Billy):  
+We haven't.
+
+[03:34:05] Art Bell:  
+Did you hear the guy from Columbus?
 
 [03:34:07] Caller 15 (Brother Billy):  
 Yes, I did.
 
 [03:34:08] Art Bell:  
-He said the whole part of Columbus lost power at twelve oh two, and they immediately said it's not Y two K related. Oh, it's
+He said the whole part of Columbus lost power at twelve oh two, and they immediately said it's not Y two K related.
 
 [03:34:13] Caller 15 (Brother Billy):  
-Just
-
-[03:34:13] Art Bell:  
-A coincidence.
-
-[03:34:14] Caller 15 (Brother Billy):  
-I
+Oh, it's just a coincidence.
 
 [03:34:17] Caller 15 (Brother Billy):  
-Do have a prediction I want to give you, but first I want to say I would really like to have you bring on a couple of guests, Sir Lawrence Gardner. Familiar? Sir Lawrence Gardner? Yes. I should know that name, but I don't. He's the genealogist, I guess you would say, for the 33
+I do have a prediction I want to give you, but first I want to say I would really like to have you bring on a couple of guests, Sir Laurence Gardner. Familiar?
+
+[03:34:28] Art Bell:  
+Sir Laurence Gardner?
+
+[03:34:30] Caller 15 (Brother Billy):  
+Yes.
+
+[03:34:31] Art Bell:  
+I should know that name, but I don't.
+
+[03:34:33] Caller 15 (Brother Billy):  
+He's the genealogist, I guess you would say, for the 33 royal families.
 
 [03:34:40] Art Bell:  
-Royal families. Oh,
+Oh, really?
 
 [03:34:41] Caller 15 (Brother Billy):  
-Really? Yes. Okay. And I would suggest him and David Hudson. Oh. Okay. All right. Okay. Anyway, the prediction would be that everything being somewhat okay for Y2K, not the big problems that everyone assumed, the economy is going to pretty much soar initially. We're going to see the stock market go up, might even reach fifteen thousand. And then, of course, course, it has to correct itself. What goes up must go
+Yes.
+
+[03:34:42] Art Bell:  
+Okay.
+
+[03:34:43] Caller 15 (Brother Billy):  
+And I would suggest him and David Hudson.
+
+[03:34:47] Art Bell:  
+Oh. Okay. All right.
+
+[03:34:49] Caller 15 (Brother Billy):  
+Okay. Anyway, the prediction would be that everything being somewhat okay for Y2K, not the big problems that everyone assumed, the economy is going to pretty much soar initially. We're going to see the stock market go up, might even reach fifteen thousand. And then, of course, course, it has to correct itself. What goes up must go down.
 
 [03:35:20] Art Bell:  
-Down. So a market rise and then a correction. Yeah. How much of a correction?
+So a market rise and then a correction.
+
+[03:35:23] Caller 15 (Brother Billy):  
+Yeah.
+
+[03:35:24] Art Bell:  
+How much of a correction?
 
 [03:35:26] Caller 15 (Brother Billy):  
 I don't think it'll be as as bad as it was in the depression, but I think you'll see a considerable drop.
@@ -2203,15 +2339,12 @@ I don't think it'll be as as bad as it was in the depression, but I think you'll
 Okay, gotcha.
 
 [03:35:34] Caller 15 (Brother Billy):  
-Possibly fifteen thousand is what
+Possibly fifteen thousand is what it'll go up to.
 
 [03:35:37] Art Bell:  
-It'll go up to. Well, that would really be something, wouldn't it? Fifteen thousand. All right. Thank you very much for the call, and
+Well, that would really be something, wouldn't it? Fifteen thousand. All right. Thank you very much for the call, and we'll be right back.
 
-[03:35:45] Unknown Speaker 35:  
-We'll be right back.
-
-[03:35:50] Unknown Speaker 36:  
+[03:35:50] Unknown Speaker 32:  
 We get a lot of letters from customers about prems and PMS. Here's one from Debbie of California.
 
 [03:35:59] Art Bell:  
@@ -2288,7 +2421,7 @@ You taught it to me too Exactly what you do And now you love me too.
 [03:40:17] Unknown Speaker 26:  
 AM 840 KXNT. Look back on your childhood.
 
-[03:40:25] Unknown Speaker 37:  
+[03:40:25] Unknown Speaker 33:  
 Do I want? Will I want?
 
 [03:40:28] Art Bell:  
@@ -2340,10 +2473,10 @@ Very much so. I feel that this winter and spring, the weather severity is going 
 You probably mean as the Antarctic continues to melt.
 
 [03:45:23] Evelyn Paglini:  
-That's
+That's right.
 
 [03:45:25] Art Bell:  
-Right. All of a sudden, one day they'll look out across the ice and they'll be at the top of a building, a skyscraper.
+All of a sudden, one day they'll look out across the ice and they'll be at the top of a building, a skyscraper.
 
 [03:45:32] Evelyn Paglini:  
 Yeah, absolutely. I wish you know. Normally, the Year of the Dragon can be very fortunate, but I'm feeling more chaotic. I'm feeling people are going to come out and assert themselves, but in a negative, not in a positive way. so I'm very worried about this year. Nothing is going to be in concrete. It will shift in the in an instant. One day will be phenomenal, and we'll be very optimistic. And then you're going to get hit with a thunderbolt.
@@ -2351,29 +2484,26 @@ Yeah, absolutely. I wish you know. Normally, the Year of the Dragon can be very 
 [03:45:58] Art Bell:  
 Come on, right out of nowhere.
 
-[03:45:59] Unknown Speaker 38:  
-Out of nowhere.
-
 [03:45:59] Evelyn Paglini:  
-So that's why I'm saying strap yourself in.
+Out of nowhere. So that's why I'm saying strap yourself in.
 
 [03:46:03] Art Bell:  
-Well, I I have some of the same feeling, but you know, as I watched TV earlier tonight, everything was going so smoothly around the world. Oh
+Well, I I have some of the same feeling, but you know, as I watched TV earlier tonight, everything was going so smoothly around the world.
 
 [03:46:12] Evelyn Paglini:  
-Yes.
+Oh, yes.
 
 [03:46:13] Art Bell:  
-And to some degree, still is. It felt hopeful. Oh,
+And to some degree, still is. It felt hopeful.
 
 [03:46:17] Evelyn Paglini:  
-I want to be optimistic. I think it's wonderful to see the entire world all at once shake hands to the year
+Oh, I want to be optimistic. I think it's wonderful to see the entire world all at once shake hands to the year 2000.
 
 [03:46:25] Art Bell:  
-2000\. Well, I guess that's going to happen, but maybe it's like we're fighters shake hands. You just
+Well, I guess that's going to happen, but maybe it's like where fighters shake hands. You just... just before.
 
 [03:46:31] Evelyn Paglini:  
-Just before. Just before you come out sparring, yeah. That's what I'm really worried about. I'm going to say again, the year of the dragon, fire is going to breed, and the double zero snake eyes.
+Just before you come out sparring, yeah. That's what I'm really worried about. I'm going to say again, the year of the dragon, fire is going to breed, and the double zero snake eyes.
 
 [03:46:42] Art Bell:  
 Well, I want to thank you for all you have done for me and my family.
@@ -2403,10 +2533,10 @@ Why was I so worried about Y2K? Now there's a thousand cans of tuna fish standin
 Feel
 
 [03:49:24] Dana Ray Band (recording):  
-Like such an asteroid's my only prayer, Lord. Please send one down, otherwise they'll hang my picture up all over town. The media the people up. I hope they're happy now. I quit my job a week ago. Even called my boss a cow. My bridge is burned. My goose is cooked. I'm screwed in every way. It's true, my world ended on New Year's Day. Why was I so worried about Y2K? There was a flaw in my theory. My logic went astray. My one chance for adventure. There's no dragons left to slay. I wasn't the only April Fool on New Year's Day. I don't know. Why was I so worried about Y2K? The world never really changes. And now there's hell to pay. The repo man will take my army surplus tank away. I'm changing my identity. Got no aces left to buddy, want to buy a barely used bazooka? That
+Like such an asteroid's my only prayer, Lord. Please send one down, otherwise they'll hang my picture up all over town. The media the people up. I hope they're happy now. I quit my job a week ago. Even called my boss a cow. My bridge is burned. My goose is cooked. I'm screwed in every way. It's true, my world ended on New Year's Day. Why was I so worried about Y2K? There was a flaw in my theory. My logic went astray. My one chance for adventure. There's no dragons left to slay. I wasn't the only April Fool on New Year's Day. I don't know. Why was I so worried about Y2K? The world never really changes. And now there's hell to pay. The repo man will take my army surplus tank away. I'm changing my identity. Got no aces left to buddy, want to buy a barely used bazooka?
 
 [03:50:33] Art Bell:  
-Is the Dana Ray Band, and that is their " After the Fact" song. Of course, they they sang a very different tune, so to speak, during this last year, which we played any number of times, and that is their New Year's Day retraction. West of the Rockies, you're on the air. Hello.
+That is the Dana Ray Band, and that is their "After the Fact" song. Of course, they they sang a very different tune, so to speak, during this last year, which we played any number of times, and that is their New Year's Day retraction. West of the Rockies, you're on the air. Hello.
 
 [03:50:52] Caller 17 (Robert):  
 Hi. How you doing, Art?
@@ -2597,7 +2727,7 @@ Aha. Well, who do you think you've reached? Oh, I have no idea. guess for me. Ta
 [03:56:50] Unknown Speaker 6:  
 No
 
-[03:56:50] Unknown Speaker 39:  
+[03:56:50] Unknown Speaker 34:  
 Thanks.
 
 [03:56:50] Art Bell:  
@@ -2783,25 +2913,25 @@ Happy New Year.
 [04:02:03] Art Bell:  
 I'm Art Bell. And
 
-[04:02:10] Unknown Speaker 40:  
+[04:02:10] Unknown Speaker 35:  
 Ramona Bell. My love, my love, my love.
 
-[04:02:14] Unknown Speaker 41:  
+[04:02:14] Unknown Speaker 36:  
 AM 840 KXNT.
 
-[04:02:41] Unknown Speaker 41:  
+[04:02:41] Unknown Speaker 36:  
 We bring you the best local news. We bring you...
 
-[04:02:44] Unknown Speaker 42:  
+[04:02:44] Unknown Speaker 37:  
 Hollywood sign is lit up in multiple colors.
 
-[04:02:48] Unknown Speaker 43:  
+[04:02:48] Unknown Speaker 38:  
 It is the Hollywood sign as never seen before in this city, lit up by lasers and lights, and the cheering of people here at the Paramount Studios in Hollywood and across the city at civic celebrations all over this far-flung city, Hollywood in Technicolor, lit up, dotted with color and lasers, as this city has never seen it before. The new millennium has reached Hollywood with New Year's festivities on the Las Vegas Strip. Here's Steve Futterman in Las Vegas.
 
 [04:03:33] Steve Futterman:  
 While they're celebrating here as well on the Las Vegas Strip, you may hear the crowd in the background. The Las Vegas Strip has been shut down for several hours as tens of thousands of people gathered here, and one of the final seconds were being counted down, you could hear the crowd chanting five, four, three, two, one. Some fireworks went off, but just a celebration going on here in Las Vegas. Now, last year there were some disturbances after the new year began. So far, though, police say there have been no problems. There have also been no computer problems, major computer problems that is, anywhere throughout the world.
 
-[04:04:07] Unknown Speaker 44:  
+[04:04:07] Unknown Speaker 39:  
 Let's get the latest from the Y2K desk and CBS News correspondent Barry Bagnato.
 
 [04:04:12] Barry Bagnato:  
@@ -2810,7 +2940,7 @@ The crisis that wasn't. That's what Y2K has turned out to be, at least so far. S
 [04:04:32] John Koskinen:  
 I will not be surprised, and I don't think anybody should be surprised if we start to see problems reported in the next three or four days in some of those countries with their operating systems.
 
-[04:04:41] Unknown Speaker 44:  
+[04:04:41] Unknown Speaker 39:  
 Live now from New York's New Year's hotspot, Times Square. Here's CBS News correspondent Dan Raviv.
 
 [04:04:46] Dan Raviv:  
@@ -2819,37 +2949,37 @@ All went well three hours ago when the multicolored ball made of almost 700 halo
 [04:05:00] Unknown Speaker 24:  
 We drove down from Canada, ten-hour drive to get here, so we're in here for long haul.
 
-[04:05:05] Unknown Speaker 45:  
+[04:05:05] Unknown Speaker 40:  
 What's it been like?
 
 [04:05:06] Unknown Speaker 24:  
 What's it been like? Well, it's kind of crushing in from the back here. It's a little tight squeeze. That's all, but it's a lot of fun. Yeah, chase the animal. It's worth it. Definitely worth it because it's the millennium.
 
-[04:05:16] Unknown Speaker 45:  
+[04:05:16] Unknown Speaker 40:  
 Once in a lifetime. Similar story in Washington D.C. where President Clinton, his wife Hillary, and daughter Chelsea joined over a hundred thousand people enjoying fireworks. The
 
-[04:05:26] Unknown Speaker 46:  
+[04:05:26] Unknown Speaker 41:  
 Sky above Washington's stark white landmarks, the Lincoln Memorial and the Washington Monument, looks like a giant sparkler.
 
-[04:05:34] Unknown Speaker 47:  
+[04:05:34] Unknown Speaker 42:  
 Streams of blue and gold fireworks and red, white,
 
-[04:05:37] Unknown Speaker 46:  
+[04:05:37] Unknown Speaker 41:  
 And blue laser beams are filling the first
 
-[04:05:40] Unknown Speaker 45:  
+[04:05:40] Unknown Speaker 40:  
 Morning of the year 2000. That's White House correspondent Peter Maer from Times Square. This is CBS News.
 
 [04:06:02] Sam Litzinger:  
 It's all over peacefully in the Kansas City suburb of Olathe. A female suspect who'd been holding several people hostage inside a bank has surrendered.
 
-[04:06:15] Unknown Speaker 48:  
+[04:06:15] Unknown Speaker 43:  
 She was taken into custody. There was a weapon involved. No one was injured. Police Lieutenant Joe Pruitt. We just believe it's a bank robbery gone bad.
 
 [04:06:22] Sam Litzinger:  
 Authorities plan to charge the woman in a few hours. Speaking to a huge crowd of young people in St. Peter's Square in Rome, Pope John Paul the Second has summed up the century that's now coming to an end. What suffering, what dramatic events, but also what incredible achievements. They've been pretty busy at a help hotline in Pittsburgh, taking calls from kids who were worried about Y two K. They Officials say many children don't quite know what all the fuss is about. One seven-year-old boy called to say he was afraid to go outside because he was worried terrorists were coming. The counselor reassured him. I'm Sam Litzinger, CBS News.
 
-[04:07:02] Unknown Speaker 49:  
+[04:07:02] Unknown Speaker 44:  
 Nonsense.
 
 [04:07:29] Unknown Speaker 24:  
@@ -2867,19 +2997,19 @@ It certainly is, and it is here. The year two thousand. Well, we made it here on
 [04:09:12] Art Bell:  
 Check out the photo on my webcam right now. It's kind of cute. I think that I'm going to leave it up there. Other than that, the streaming video continues, and I might add, I've got this little guy, this little fuzzy animal, and when you squeeze his right hand, I don't know if you're going to be able to hear this or not. I'm going to try it. You squeeze this little, this little. I don't exactly know what he is. He's a millennium creature watch this. Listen to this. It's not gonna do it. Not gonna do it.
 
-[04:09:55] Unknown Speaker 50 (recording):  
+[04:09:55] Unknown Speaker 45 (recording):  
 Eight, nine, eight, seven, six, five, four, three, two, one. Welcome to the year two thousand.
 
 [04:10:15] Art Bell:  
 All of this from a little, a little tickle wiggle, whatever in the world it is, emanating from his belly. Here, take him away. Oh my God, he's going to do it again. Happy 2000. Happy 2000.
 
-[04:10:38] Unknown Speaker 51:  
+[04:10:38] Unknown Speaker 46:  
 Now I will inform everyone that we are making our own time capsule of all this millennium stuff.
 
 [04:10:44] Art Bell:  
 And we're going to bury it really deep.
 
-[04:10:45] Unknown Speaker 51:  
+[04:10:45] Unknown Speaker 46:  
 Bury it really, really, really. All
 
 [04:10:50] Art Bell:  
@@ -3196,7 +3326,7 @@ Oh, Milli Vanilli, yes.
 [04:21:41] Caller 27:  
 Yes. Oh, one of them
 
-[04:21:43] Unknown Speaker 52:  
+[04:21:43] Unknown Speaker 47:  
 Overdosed or something and he died, and so my prediction will be that aliens will bring him back on the fifth of September next year, and they'll do a reunion tour. Really? Yeah.
 
 [04:21:53] Caller 27:  
@@ -3268,7 +3398,7 @@ They were they were supervising.
 [04:23:08] Caller 28:  
 Yeah, I think so. Yeah, I think they were bored. I really think that they expected more, you know, to be going on in the world, and nothing was going on, so they went. Hey, you guys, this guy's got a flat tire. Let's, like, all go over there. They did.
 
-[04:23:21] Unknown Speaker 53:  
+[04:23:21] Unknown Speaker 48:  
 Oh my God, a flat tire. Code, code three.
 
 [04:23:24] Caller 28:  
@@ -3283,7 +3413,7 @@ Fourth of July. Why do you make me? I'm not going to write that down. I'm not a
 [04:23:49] Caller 28:  
 Prediction. It's a
 
-[04:23:50] Unknown Speaker 54:  
+[04:23:50] Unknown Speaker 49:  
 Sure
 
 [04:23:50] Art Bell:  
@@ -3400,13 +3530,13 @@ Four Seasons! I would have guessed that.
 [04:27:15] Art Bell:  
 Is that your final answer Damien?
 
-[04:27:18] Unknown Speaker 55:  
+[04:27:18] Unknown Speaker 50:  
 Goodbye
 
 [04:27:43] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[04:27:46] Unknown Speaker 56:  
+[04:27:46] Unknown Speaker 51:  
 Look back on your.
 
 [04:28:31] Art Bell:  
@@ -3517,7 +3647,7 @@ I'm fifty, just turned fifty.
 [04:33:01] Art Bell:  
 Well, you might be able to do it. All right, what's the hack? Here we go. You ready?
 
-[04:33:07] Unknown Speaker 57:  
+[04:33:07] Unknown Speaker 52:  
 Huh.
 
 [04:33:07] Art Bell:  
@@ -3607,7 +3737,7 @@ Hey Art. Hey. All right, I think I can take the challenge. I'm 27 years old, but
 [04:34:37] Art Bell:  
 Well. All right. Fine. Here we go. And I'm. This is going to seem very repetitive, but. That's American Woman. Okay. Fine.
 
-[04:34:49] Unknown Speaker 58:  
+[04:34:49] Unknown Speaker 53:  
 Good vibrations.
 
 [04:34:52] Art Bell:  
@@ -3619,7 +3749,7 @@ Yeah,
 [04:35:29] Art Bell:  
 I know. Oh man, don't let that buzzer sound.
 
-[04:35:32] Unknown Speaker 59:  
+[04:35:32] Unknown Speaker 54:  
 Mom, all I can say is it was good talking to you. I've been trying to get through for a million years.
 
 [04:35:36] Art Bell:  
@@ -3628,7 +3758,7 @@ Well, now I'm going to really make you sick because that's the one that I played
 [04:35:52] Unknown Speaker 9:  
 Right,
 
-[04:35:53] Unknown Speaker 60:  
+[04:35:53] Unknown Speaker 55:  
 Bye.
 
 [04:35:53] Art Bell:  
@@ -3685,7 +3815,7 @@ Okay, what number will it be?
 [04:36:56] Art Bell:  
 Sixty-two.
 
-[04:36:56] Unknown Speaker 61:  
+[04:36:56] Unknown Speaker 56:  
 Sixty-two.
 
 [04:36:57] Art Bell:  
@@ -4012,7 +4142,7 @@ Well, I'm 43, and you shouldn't have got me on that one. I should have known the
 [04:43:33] Art Bell:  
 All right, see you later. Bye bye. Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around you, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
 
-[04:44:01] Unknown Speaker 62:  
+[04:44:01] Unknown Speaker 57:  
 There's no way.
 
 [04:44:03] Art Bell:  
@@ -4056,7 +4186,7 @@ Brother! All it takes is one person.
 [04:44:41] Art Bell:  
 Yeah, apparently so. I take it that no bomb has been found. It's just somebody wanted apparently to ruin the the night.
 
-[04:44:48] Unknown Speaker 63:  
+[04:44:48] Unknown Speaker 58:  
 Ah,
 
 [04:44:48] Caller 36:  
@@ -4245,7 +4375,7 @@ All right.
 [04:48:42] Art Bell:  
 See you later.
 
-[04:48:45] Unknown Speaker 64:  
+[04:48:45] Unknown Speaker 59:  
 We're going to be running up on the year 2000 in Anchorage, Fairbanks...
 
 [04:48:49] Art Bell:  
@@ -4254,13 +4384,13 @@ Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just 
 [04:49:24] Unknown Speaker 1:  
 AM 840 KXNT.
 
-[04:49:25] Unknown Speaker 65:  
+[04:49:25] Unknown Speaker 60:  
 How much longer are you going to wait?
 
 [04:49:29] David Dow:  
 C B S News. I'm David Dow in Los Angeles. The big light show is over, but the celebration goes on. With a flick of a ceremonial switch, Mayor Richard Riordan and talk show host Jay Leno lit up the famous Hollywood sign in blinking Technicolor. The show was viewed on big screens by crowds from the Los Angeles Harbor to the San Fernando Valley, and here at the Paramount Studios at a black tie gala. The first real rain of the season held down crowds somewhat and caused some power outages in the city, but none of the outages was thought to be Y2K related. I'm David Dow in Los Angeles with more on the nation's celebration. Here's Terry Anderson in Anchorage, Alaska.
 
-[04:50:10] Unknown Speaker 66:  
+[04:50:10] Unknown Speaker 61:  
 Finally, it's Alaska's turn to ring in the year 2000. One of the last places on earth to do so. After a night of indoor cultural events ranging from Middle Eastern belly dancing to Native Eskimo drumming, thousands of people are gathered now outside on the streets of Anchorage for the fireworks display near town square. It's minus five degrees here, so the dress code is parka, hat, warm boots, and gloves. For CBS News, this is Carrie Anderson live in Anchorage town square. Now with more New Year's festivities, we go to Seattle and Patty Lane of the affiliate KIRO.
 
 [04:50:42] Patty Lane:  
@@ -4275,7 +4405,7 @@ Welcome to the new year in a big way in Washington D.C. Fireworks, music, huge c
 [04:52:29] Sam Litzinger:  
 Some the rich and famous, and some of the not so rich and famous, are welcoming in the new year in Acapulco, Mexico. CBS News reporter Adrienne Bard. The
 
-[04:52:37] Unknown Speaker 67:  
+[04:52:37] Unknown Speaker 62:  
 Fireworks are exploding over Acapulco's bay, and tens of thousands of people are lining the beaches watching the show. There are dozens of boats with their mastheads lit up floating along in the bay, and on the hillside at private parties like this one in the Palos Rices neighborhood, people are dancing, hugging, and wishing each other a feliz año nuevo, happy new year.
 
 [04:53:00] Sam Litzinger:  
@@ -4356,7 +4486,7 @@ Many police around.
 [04:59:16] Art Bell:  
 I see. So you you you're comfortable with the protection of all the police?
 
-[04:59:20] Unknown Speaker 68:  
+[04:59:20] Unknown Speaker 63:  
 Well,
 
 [04:59:22] Caller 39:  
@@ -4419,7 +4549,7 @@ All right, I got you. Well, God bless. Thank you, and take care. Law fireworks. 
 [05:01:29] Art Bell:  
 I got my fortunes. Oh, you're scaring me here. He's exactly right.
 
-[05:01:39] Unknown Speaker 69:  
+[05:01:39] Unknown Speaker 64:  
 All right. Oh no!
 
 [05:01:43] Art Bell:  
@@ -4550,7 +4680,7 @@ All right. Listening
 [05:06:30] Art Bell:  
 To it over the phone might make it a little harder, but it might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right.
 
-[05:06:36] Unknown Speaker 70:  
+[05:06:36] Unknown Speaker 65:  
 Okay, here we go. Ricky Nelson traveling in.
 
 [05:06:42] Art Bell:  
@@ -4757,7 +4887,7 @@ So yeah, hit me with your rhythm
 [05:22:23] Art Bell:  
 Stick. All right. Here it comes. Listen very carefully. Oh, that's Blueway by Joe Kennedy. Oh boy, you said that awful fast. Every tone do I have to get? That worries me. All
 
-[05:22:36] Unknown Speaker 71:  
+[05:22:36] Unknown Speaker 66:  
 Right. Sway's with a. Okay, that's
 
 [05:22:40] Caller 45 (Tom):  
@@ -4799,7 +4929,7 @@ It's a group called the Kalin Twins, and the name of the song is When and You Lo
 [05:24:09] Caller 45 (Tom):  
 I want to ask you one last thing. Was did you ever heard that one last kiss version by Pearl Jam?
 
-[05:24:14] Unknown Speaker 72:  
+[05:24:14] Unknown Speaker 67:  
 Oh
 
 [05:24:14] Art Bell:  
@@ -4958,7 +5088,7 @@ Not real happy. You got to admit
 [05:28:30] Art Bell:  
 Good. The guy's good, right? All right. Well, you you get to take his name and address and write write out the check. I can't believe it. In the last minute here.
 
-[05:28:40] Unknown Speaker 73:  
+[05:28:40] Unknown Speaker 68:  
 For my contest, I'd be [unclear: crap] right now.
 
 [05:28:45] Art Bell:  
@@ -4967,7 +5097,7 @@ I can't believe that guy. He was really too good. Honolulu, Honolulu. Yes, comin
 [05:28:54] Art Bell:  
 And down in the Tahitian Islands. Coming up. All right. Well, I don't feel like saying anything else. I just lost a hundred dollars.
 
-[05:29:04] Unknown Speaker 74:  
+[05:29:04] Unknown Speaker 69:  
 That's the best contest you'll ever have.
 
 [05:29:06] Art Bell:  
@@ -5272,7 +5402,7 @@ Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it 
 [05:49:21] Art Bell:  
 Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
-[05:49:37] Unknown Speaker 75:  
+[05:49:37] Unknown Speaker 70:  
 Oh,
 
 [05:49:38] Caller 48 (Chris):  
@@ -5353,7 +5483,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 76:  
+[05:57:06] Unknown Speaker 71:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell:  
@@ -5362,7 +5492,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 77:  
+[05:59:03] Unknown Speaker 72:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
@@ -5500,7 +5630,7 @@ I predict for the population of Pahrump to increase thirty thousand more.
 [06:04:00] Art Bell:  
 Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
 
-[06:04:19] Unknown Speaker 78:  
+[06:04:19] Unknown Speaker 73:  
 Yeah.
 
 [06:04:21] Art Bell:  
@@ -5572,7 +5702,7 @@ Sure. You
 [06:07:25] Art Bell:  
 Know, so I was very honored. Sure thing. And I, I'm pleased that he has such good taste as to listen to the same radio as I do. Oh, that's kind. But I did not know it was in that magazine.
 
-[06:07:37] Unknown Speaker 79:  
+[06:07:37] Unknown Speaker 74:  
 Oh
 
 [06:07:37] Art Bell:  
@@ -5851,13 +5981,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 80:  
+[06:18:23] Unknown Speaker 75:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 80:  
+[06:18:27] Unknown Speaker 75:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  
