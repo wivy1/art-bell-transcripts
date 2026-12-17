@@ -5,7 +5,7 @@
 **Topics:** Face on Mars, Cydonia, Mars Observer  
 
 [00:00:00] Unknown Speaker 1:  
-Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
+[To contact the Bigelow Foundation during the work week, call] Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:19] Art Bell:  
 Good evening, everybody. Welcome to another edition of Area 2000. Sunday eight o'clock is when it happens. I'm Art Bell in behalf of the Bigelow Foundation that makes this program possible. And I think you're going to find it indeed a fascinating one this morning.
