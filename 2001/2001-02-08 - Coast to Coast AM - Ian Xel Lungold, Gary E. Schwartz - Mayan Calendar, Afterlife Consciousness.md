@@ -989,7 +989,7 @@ Yes, and this was put into what was called a Hewlett-Packard spectrum analyzer t
 Any particular frequency range?
 
 [01:15:11] Gary E. Schwartz:  
-Well, we were seeing it actually in the very highest frequencies. I mean, literally up in the 90 to 100 k, you know, thousand hertz range. However, I looked at all that data. We did many experiments because remember we were doing this on the side. We were doing, you know, we had our regular careers and we were doing it. So this was on the side. But what it all it did was all these early studies did was suggested that something might be possible, and it wasn't really until we began our mediumship research that we began to get the kinds of you know jaw-dropping findings that turned out to be.
+Well, we were seeing it actually in the very highest frequencies. I mean, literally up in the 90 to 100 k, you know, thousand hertz range. However, I looked at all that data. We did many experiments because remember we were doing this on the side. We were doing, you know, we had our regular careers and we were doing it. So this was on the side. But what it- all it did was- all these early studies did was suggested that something might be possible, and it wasn't really until we began our mediumship research that we began to get the kinds of you know jaw-dropping findings that turned out to be.
 
 [01:15:46] Art Bell:  
 All right, we'll get to those. Let me try what I thought might have been a flaw.
@@ -1004,28 +1004,28 @@ Ah, you talked about systemic memory, and of course, the big question for all hu
 Right.
 
 [01:16:10] Art Bell:  
-Right. In other words, so are we? You sure? I believe the energy continues. Does it continue in a form that we would call consciousness? Right. That's the big question.
+Right? In other words, so are we- sure, I believe the energy continues, but does it continue in a form that we would call consciousness? Right. That's the big question.
 
 [01:16:22] Gary E. Schwartz:  
-Big question. In fact, the very when Linda and I in 1993, when I took that walk with Linda, which was actually on the beach, and I told her this theory, her number one question to me was my father's energy quote dead?
+Big question. In fact, the very- when Linda and I in 1993, when I took that walk with Linda, which was actually on the beach, and I told her this theory, her number one question to me was, "Was my father's energy, quote, dead?"
 
 [01:16:35] Art Bell:  
 Yes.
 
 [01:16:35] Gary E. Schwartz:  
-Just an echo.
+Just an echo?
 
 [01:16:36] Art Bell:  
 Right.
 
 [01:16:37] Gary E. Schwartz:  
-Or was it actually as living and as conscious?
+Or was it actually as living and as conscious-
 
 [01:16:40] Art Bell:  
 Precisely.
 
 [01:16:41] Gary E. Schwartz:  
-As he was.
+As he was?
 
 [01:16:42] Art Bell:  
 Precisely.
@@ -1040,16 +1040,16 @@ Meaning?
 Meaning that literally, the cellular membranes and literally the even the skin that we have, all of that energy and information is as preserved as everything else. So that which enabled us to have integrity and circulate as an internal feedback loop to begin with, does not disappear. That's why, by the way, you could see my naked image in space because it, in fact, maintained not just its static form, but all the structural components of what made it a form to begin with.
 
 [01:18:06] Art Bell:  
-But you haven't explained to me-I don't think you have yet-how consciousness, as we understand it, right.
+But you haven't explained to me- I don't think you have yet- how consciousness, as we understand it-
 
 [01:18:11] Gary E. Schwartz:  
-So now the really, really big question.
+Right. So now the really, really big question-
 
 [01:18:13] Art Bell:  
 Yeah, that's the big one.
 
 [01:18:14] Gary E. Schwartz:  
-Is where does consciousness come from to begin with? Now here's what let me tell you what Linda said. What Linda said was, is that the explanation of the origin of consciousness itself is you know one of the two truly great mysteries. And we you know we can have we can talk about this for hours. But what the feedback loop does is that the feedback loop allows a system to be conscious of itself, because remember what A is doing is receiving a history of itself as perceived and revised by B, that's what A is doing in the system. So therefore, I become conscious of myself in part by sending my energy out and then having it come back reflected to me. That's what's called self-consciousness.
+Is where does consciousness come from to begin with? Now here's what- let me tell you what Linda said. What Linda said was, is that the explanation of the origin of consciousness itself is you know one of the two truly great mysteries. And we you know we can have we can talk about this for hours. But what the feedback loop does is that the feedback loop allows a system to be conscious of itself, because remember what A is doing is receiving a history of itself as perceived and revised by B, that's what A is doing in the system. So therefore, I become conscious of myself in part by sending my energy out and then having it come back reflected to me. That's what's called self-consciousness.
 
 [01:18:59] Art Bell:  
 Okay.
