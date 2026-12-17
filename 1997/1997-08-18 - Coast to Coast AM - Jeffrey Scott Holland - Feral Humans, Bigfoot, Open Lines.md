@@ -15,7 +15,7 @@ The Mir space station more trouble. The Mir space station for a period of time h
 
 At any rate, let me quickly give you my schedule. I know this much. I'm going to be in Juneau, Alaska, Tuesday, August 26, Juneau, Alaska. Tuesday, August 26, in Skagway. Wednesday, the 27th. Wednesday, the 27th. I will be in Seward, Alaska, by nine o'clock in the morning. I think August 30, and then in Anchorage, Alaska, at about twelve thirty or so in the afternoon on August 30, and I will do an interview on KENI. I'm going to go down to the KENI studios and do an interview, and I'm looking forward to seeing Anchorage. It's too long a time, and I'm very much looking forward to seeing it. So my wife and I will be in those places, and I'll try and repeat that here toward the end of the week. All kinds of stuff for you this morning, including Darwin Award candidates, new Darwin Award candidates. I want to find out about an Oregon potato blight. There's something very serious going on up in Oregon. I do believe with regard to the potatoes. And of course, that's a serious crop up there. So there's a blight. Anyway, we're going to take a break here at the bottom of the hour. We'll be right back. Open lines coming up next. I'm Art Bell. This is CBC.
 
-[00:19:53] Ross Mitchell:  
+[00:19:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:20:18] Art Bell:  
