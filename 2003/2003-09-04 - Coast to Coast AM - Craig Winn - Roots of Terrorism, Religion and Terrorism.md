@@ -44,301 +44,301 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 [00:23:56] Art Bell:  
 All right, that's better. Now you know the numbers. Space agency says asteroid might strike Earth in 2014. United Kingdom government agency responsible for identifying potentially hazardous asteroids is warned of a possible collision coming March 12, 2014. What you going to be doing that day, folks? The Near Earth Object Centre says that an asteroid measuring 1.2 kilometers, that's three quarters of a mile across, is approaching at about 20 miles a second. Is coming our way. It is one tenth the size of the asteroid thought by some to have wiped out the dinosaurs 65 million years ago. Now, is there a big chance? Well, they're classifying this right now as a with a rating of one on the Torino scale. That's very bad. But the actual odds are 909,000 to one that it will squish us, so there you have it. But that's one we're going to keep our eyes on. This is a young lady named Métisse, English, French, and African.
 
-[00:24:56] Caller 1:  
-Alright,
+[00:24:56] Art Bell:  
+All right.
 
 [00:25:18] Art Bell:  
 Let us go to the phones and see what's out there on this night. Not to forget, tomorrow night is open lines. Anything you want to talk about is fair game, and I'm always willing to entertain suggestions for a specific line of some sort, which, as you know, I love doing. In the meantime, shall we rock? Hi there, West of the Rockies. You're on the air. Good, good evening, morning, whatever.
 
-[00:25:41] Caller 2 (Steve):  
+[00:25:41] Caller 1 (Steve):  
 Good evening, Steve in Phoenix.
 
 [00:25:43] Art Bell:  
 Yeah, Steve.
 
-[00:25:44] Caller 2 (Steve):  
+[00:25:44] Caller 1 (Steve):  
 I'd like to talk about the East Coast blackout and the Phoenix pipeline break and tie it all together with one word into a conspiracy theory.
 
 [00:25:52] Art Bell:  
 Yeah. In other words, you think you feel you can tie the the break in the gas line in Phoenix to the outage in on the East. Okay. Yeah, that'd be interesting. Go ahead. Let's hear it.
 
-[00:26:03] Caller 2 (Steve):  
+[00:26:03] Caller 1 (Steve):  
 Okay. Dr. Sky was down here in Phoenix talking on the radio, and he pointed out that not only did the East Coast blackout, Canada blacked out, but simultaneously Along the 40 our 45th Northern latitude line, Spain blacked out, France blacked out, and the nation of Georgia also blacked out simultaneously.
 
 [00:26:25] Art Bell:  
 All right, now how do you tie that to the?
 
-[00:26:29] Caller 2 (Steve):  
+[00:26:29] Caller 1 (Steve):  
 Well, this means that the science advisors for the president are either completely incompetent and denying that it's a solar event, or the president is playing this off for his energy bill.
 
 [00:26:40] Art Bell:  
 Well, we have been having an unprecedented attack from the sun. I mean, there's no question. A lot of G4 type storms, and those threaten power lines, and nobody's even mentioning that. So that's been going on.
 
-[00:26:53] Caller 2 (Steve):  
+[00:26:53] Caller 1 (Steve):  
 Right, and Dr. Sky headed up on his website for five days prior to the blackout to look for the blackout and to prepare for a cascade event, so it would not shut down the East Coast.
 
 [00:27:02] Art Bell:  
 Maybe we ought to talk to Doctor Sky. All right. Well, now, how do you tie this into Phoenix?
 
-[00:27:06] Caller 2 (Steve):  
+[00:27:06] Caller 1 (Steve):  
 In Phoenix, we had a pipeline running from Tucson into Phoenix that provided thirty percent of our fuel, one hundred thousand barrels of fuel a day, are used in the Phoenix area. It only provided thirty percent of that fuel. When the pipeline broke, they immediately got the truck lines moving and bringing in the fuel through alternate sources. And according to the local news reports, they were bringing in one hundred and eighty thousand barrels of fuel a day. But yet, the price of gas jumped to four dollars a gallon.
 
 [00:27:36] Art Bell:  
 Oh, sure. Well, they raise it. You know, if the sun comes up at an odd angle, they raise the price on gasoline. So, I mean, but what does that have to do with the East Coast?
 
-[00:27:44] Caller 2 (Steve):  
+[00:27:44] Caller 1 (Steve):  
 Well, the first thing that happened was the administration. The secretary for fossil fuels stepped up on the radio and says that this is going to affect the AC and electrical power grids across the country because of all of the energy produced by fossil fuels. And we're sitting right here on top of Palo Verde nuclear power plant.
 
 [00:28:03] Art Bell:  
 I don't know how that goes to Con Ed though. I mean, that's not their energy source.
 
-[00:28:08] Caller 2 (Steve):  
+[00:28:08] Caller 1 (Steve):  
 Right, but this is a local Phoenix problem. It's a broken pipeline. But anyway, the only solution he had for this was to declare that gasoline should be brought in under the utilities. That it should be made a utility, and the whole thing ties in together. If you simply mention Halliburton to come in and handle rebuilding the entire infrastructure of the utility grid. for hundreds and hundreds of trillions of dollars of kickbacks.
 
 [00:28:35] Art Bell:  
 Okay, well, I I don't know that I can make that case, or that that anybody can. I appreciate your attempt, but I don't see the connection, frankly, at all. However, that is not to say that I don't see conspiracies in the energy field because I do. They will raise the price of gasoline just for any cause at all, sometimes no cause whatsoever. They'll just raise the price of gas. If a holiday is coming, it's automatic. They raise the price of gas. If they get up in the morning on the wrong side of the bed, they raise the price of gas, and we are at their mercy. Everybody always talks about let's boycott them. How are you going to do that? You got to get to work, right? You might cut out a little excess driving in order to put a little pressure on, but that's all it's going to be is a little bit of pressure. Bottom line, you still have to get work, right? First time caller line, you're on the air. Cheerio.
 
-[00:29:29] Caller 3:  
+[00:29:29] Caller 2:  
 Hello. Hi. I was going to talk to you about the plane that went down in Pennsylvania after the nine and eleven attacks, or during the 9/11 attacks.
 
 [00:29:38] Art Bell:  
 The plane that went down there, yes,
 
-[00:29:40] Caller 3:  
+[00:29:40] Caller 2:  
 Huh. Yeah.
 
 [00:29:41] Art Bell:  
 The one where the passengers took it down, right?
 
-[00:29:43] Caller 3:  
+[00:29:43] Caller 2:  
 That's correct. Yeah. You had. I remember before you retired, you had talked about how the plane had two debris fields, and it wasn't talked about much in the media.
 
 [00:29:54] Art Bell:  
 Yes.
 
-[00:29:56] Caller 3:  
+[00:29:56] Caller 2:  
 I went to a training class. I'm working law enforcement, and a specialist came in that works out of the D.C. area, and he said the reason that happened, there were two debris fields, was because of wind shear. The tail section of the plane broke off because of the angle of descent.
 
 [00:30:10] Art Bell:  
 Could be.
 
-[00:30:11] Caller 3:  
+[00:30:11] Caller 2:  
 Yeah. Well, that was that was from somebody that did an investigation on it. So I just wanted to pass that on to you.
 
 [00:30:17] Art Bell:  
 Well, I appreciate that. Thank you very much. I thought the the real story there, no matter how many debris fields there were, was that American citizens who are frequently maligned as not caring, American citizens who are frequently maligned as unpatriotic and uncaring and not willing to get involved, you know, allows allowing somebody to be raped without dialing nine one one. In this case, when they knew they were dead, and they did know they were dead. They made a group decision to take that airplane into the ground instead of allowing it to go and probably plow into the White House or wherever it was headed. So I thought that said a lot, a whole lot about Americans, any specific group of Americans, the Americans on that particular flight. It was an incredibly heroic act. Wildcard line, you're on the air. Hello.
 
-[00:31:10] Caller 4 (Ken):  
+[00:31:10] Caller 3 (Ken):  
 Hi, Art.
 
 [00:31:11] Art Bell:  
 Hello.
 
-[00:31:12] Caller 4 (Ken):  
+[00:31:12] Caller 3 (Ken):  
 Oh, it's good to talk to you again. This is Ken. Tell your wife I said hi. The guy you met at the gas station in Searchlight.
 
 [00:31:19] Art Bell:  
 You mean? Oh, you mean when we were in our RV? That's correct. And I, I stopped in search. I think I, I may have been peeling the the various high velocity insect casualties off my windshield at the time.
 
-[00:31:35] Caller 4 (Ken):  
+[00:31:35] Caller 3 (Ken):  
 Yeah, that's correct. That was me. You could be a long haul trucker, man. You did good that night. Unfortunately, I beat you to the rest area and took your parking spot.
 
 [00:31:43] Art Bell:  
 I don't know how you guys. I really don't know how you guys, you truckers, can do it. I don't have the slightest idea. I mean, I went through blizzards of bugs. I had more bugs on the front of my RV. It was so bad you hardly see the front of the thing. And I, how do you handle that out on the road?
 
-[00:32:01] Caller 4 (Ken):  
+[00:32:01] Caller 3 (Ken):  
 Oh, you got to just stop as often as we can and just knock them off. That's all. I carry that bug juice inside my water reservoir, and it does a great job on knocking them off. It get pretty thick around that time of the year. Yeah. In America, you can tell when you see Art Bell on the road. Believe me, you can tell when you see his RV.
 
 [00:32:21] Art Bell:  
 It's true. He recognized me as I was.
 
-[00:32:24] Caller 4 (Ken):  
+[00:32:24] Caller 3 (Ken):  
 I'm not going to give it away. I swear, Art. That's how I knew it was you for sure. I say, who would have an RV like this? No one else but Art Bell.
 
 [00:32:33] Art Bell:  
 Well, it does have an unusual top to it, doesn't it?
 
-[00:32:37] Caller 4 (Ken):  
+[00:32:37] Caller 3 (Ken):  
 It really does.
 
 [00:32:38] Art Bell:  
 I, I, people stop me, you know, and they, people, in fact, have almost crashed into me trying to figure out what it is I've got on my roof. Of course, it's a gigantic antenna, but, but we've had almost several crashes. All right, sir. Thank you very, very much for the call and reminding me. I met that gentleman at a at a station where I was debugging the front of the the vehicle. Oh man, I'm telling you, blizzards of bugs, little tiny black bugs, great big juicy orange bugs. They came in every color, and they, you know, if you don't get them off right away, then they harden onto your windshield and onto the front of your RV to the point where you'll never get them off. Where it will take you at the very least hours to get them off. It is the worst part of long haul driving, in my opinion. East of the Rockies, you're on the air. Hello.
 
-[00:33:29] Caller 5:  
+[00:33:29] Caller 4:  
 Hello.
 
 [00:33:29] Art Bell:  
 Hello.
 
-[00:33:30] Caller 5:  
+[00:33:30] Caller 4:  
 Hey.
 
 [00:33:31] Art Bell:  
 Hey.
 
-[00:33:32] Caller 5:  
+[00:33:32] Caller 4:  
 I was interested in the scientist genius named Tesla. I think.
 
 [00:33:38] Art Bell:  
 I'm Nikola Tesla. Yes.
 
-[00:33:39] Caller 5:  
+[00:33:39] Caller 4:  
 Yes. Now I heard something about him actually making wire, like wireless electricity that would like go from like antennas.
 
 [00:33:50] Art Bell:  
 Yes, those are the claims that he made. That he would be able to pluck energy virtually out of the out of the air with antennas. Yes, and that it could be transferred that way. That we don't need wires and poles and all that stuff to get electricity from A to B to C. That we can just send it through the air. Yes.
 
-[00:34:11] Caller 5:  
+[00:34:11] Caller 4:  
 And another question about Tesla. I heard that he was working on an experiment way over on the other side of the Earth, and like I don't know the exact story, but somehow like there was an explosion in Siberia in 1912, I think it was.
 
 [00:34:29] Art Bell:  
 Tunguska. Yes.
 
-[00:34:30] Caller 5:  
+[00:34:30] Caller 4:  
 Yeah. So, do you think he had anything to do with that, with his experiment that he was working on?
 
 [00:34:36] Art Bell:  
 No. Thank you. Not to the best of my knowledge. No. Tunguska was a big old rock coming in, something like that. But Nikola Tesla, of course, is a fascinating individual, and I didn't really give you any updates on my antenna. I have this monstrous antenna out there, and since we last spoke, I decided well the ground out here wasn't very good. You know, we have we live in the desert, and gosh, in the desert we have what we call poufder, and it's not a very good ground. And so I went out and purchased one thousand feet of this four foot wide mesh know, wire welded wire mesh, and then I put this wire all the way around 1,000 feet of the antenna, and I connected it to my water well, which goes down 160 feet into the water. I connected it to about 15 ground rods to my tower ground, to my radio station ground here, and everything. And so I've got this monstrous man-made grounding system underneath my antenna right now. And yesterday, after the storm, the afternoon storm yesterday had cleared away. I went out to do some work on my antenna, and I took a moment to, in doing so, I had to disconnect it from the special grounding arrangement I've I've put in there to, you know, to stop all this electricity that I don't want in here, that mysteriously appears on my antenna. Well, of course, in the process of doing that, I miscalculated as usual and got the wire between myself and ground, and I took one hell of a jolt. Oh my gracious, did I take a jolt? Now we had what I would call debris clouds overhead at the time. It wasn't an active storm or even anything electrical, just debris clouds. But that's all it took, and there was enough voltage on that antenna so that after I got myself up off the ground, after getting knocked on my keister, I held one side of the antenna near ground, and I got a good half-inch blue spark jumping to ground. And so, you know, Mr. Tesla may have been absolutely correct. There is an awful lot of something coming from somewhere, and as you know, when Nikola Tesla died, they rushed right in and took all his stuff and took it away, and they have sequestered it and done who knows what with it. But yeah, he thought he could pluck energy right from the from the air. West of the Rockies, you're on the air. Hello. Yes. Yes, sir. Hi.
 
-[00:37:11] Caller 6:  
+[00:37:11] Caller 5:  
 Hi.
 
 [00:37:11] Art Bell:  
 Where where are you?
 
-[00:37:13] Caller 6:  
+[00:37:13] Caller 5:  
 I'm in Spokane.
 
 [00:37:14] Art Bell:  
 Okay, welcome.
 
-[00:37:15] Caller 6:  
+[00:37:15] Caller 5:  
 Haven't heard. Pardon?
 
 [00:37:16] Art Bell:  
 I said welcome.
 
-[00:37:17] Caller 6:  
+[00:37:17] Caller 5:  
 Oh, update on the chemtrails in Spokane, Washington, about three weeks ago.
 
 [00:37:22] Art Bell:  
 Update on what? Turn your radio off. That's going to confuse you.
 
-[00:37:28] Caller 6:  
+[00:37:28] Caller 5:  
 Oh yes, that's a cardinal
 
 [00:37:30] Art Bell:  
 Yeah, Cardinals. Yes,
 
-[00:37:32] Caller 6:  
+[00:37:32] Caller 5:  
 Three weeks ago in Spokane, Washington, there was 2021 heavy light curling trails about.
 
 [00:37:39] Art Bell:  
 Oh, you said chemtrails? Is that what you're saying?
 
-[00:37:43] Caller 6:  
+[00:37:43] Caller 5:  
 That's what it seemed to be. Yeah. There were oily slick, little donut circles way up in the sky, and very untraceable. I know previously I haven't heard anything updated, but someone was going to go up and take a sample of that.
 
 [00:37:57] Art Bell:  
 Yes, that's true, and I don't know what the current state of all that is, but I will say this: that you know, I don't think anybody anymore questions a profound change occurring in our weather, right?
 
-[00:38:09] Caller 6:  
+[00:38:09] Caller 5:  
 Not one way or the other, necessarily. No.
 
 [00:38:12] Art Bell:  
 Well, but there is a change occurring. I mean, worldwide, there's an obvious change. And now, maybe somebody in Washington, thick as they tend to be, has recognized the fact that something is changing, and maybe they're trying to do something about it. Now, see, that's an optimistic look at what chemtrails might be.
 
-[00:38:28] Caller 6:  
+[00:38:28] Caller 5:  
 Protection for the people. Well,
 
 [00:38:30] Art Bell:  
 Yeah, something like that, or the government trying to protect us, or something or another. But it's either that, or they're testing something, or I mean, what do you think it might be?
 
-[00:38:40] Caller 6:  
+[00:38:40] Caller 5:  
 Well, a lot of people have symptoms like a flu-like symptom. However, they don't really feel that bad. It just comes and goes after two or three days after this occurs.
 
 [00:38:52] Art Bell:  
 Well, you don't think our own government would do spray something that would make us sick intentionally, do you?
 
-[00:38:58] Caller 6:  
+[00:38:58] Caller 5:  
 I'm not sure. it is interesting how it's coincidence or what have you. There, it's quite interesting.
 
 [00:39:07] Art Bell:  
 All right. Well, thank you very much for the call. I I don't know what chemtrails are. They contain, when analyzed, some very interesting materials. Most specifically, aluminum. I think it was aluminum, right? Yes. And what would they? Why would they be spraying something with aluminum in it? If in fact they are doing it. So I'm not caught up on the chemtrail story, but I have no no further idea of what they are now than I did when I did the programs on the subject. East of the Rockies, you're on the air. Cheerio.
 
-[00:39:41] Caller 7:  
+[00:39:41] Caller 6:  
 Hi.
 
 [00:39:42] Art Bell:  
 Hello there.
 
-[00:39:43] Caller 7:  
+[00:39:43] Caller 6:  
 How are you?
 
 [00:39:44] Art Bell:  
 I'm okay. How are you?
 
-[00:39:47] Caller 7:  
+[00:39:47] Caller 6:  
 I'm great.
 
 [00:39:48] Art Bell:  
 Turn your radio.
 
-[00:39:50] Caller 7:  
+[00:39:50] Caller 6:  
 I just did. I just did. I hit it off, and I I want to tell you I'm invalid. I've been in a wheelchair for ten years. I used to work at the Billy Mine in Death Valley.
 
 [00:40:04] Art Bell:  
 You did?
 
-[00:40:05] Caller 7:  
+[00:40:05] Caller 6:  
 Yes, right up right above Furnace Creek.
 
 [00:40:08] Art Bell:  
 Oh yes, Death Valley is probably the closest actual place to where I am, other than being in Pahrump, Nevada. Death Valley is closest.
 
-[00:40:17] Caller 7:  
+[00:40:17] Caller 6:  
 Indubitably, we had to go. The only place to shop was Vegas, and we had to. If anybody had any brains, we had to drive through Pahrump.
 
 [00:40:27] Art Bell:  
 Yes, well, you see, now all of that has changed. Were you to come back to this area now, you would notice an incredible change in this little town. There was nothing more than a little dust spot originally. Pahrump now boasts our own Walmart. We have a Walmart here in Pahrump. We have really grown up. Pahrump is blossoming and going absolutely berserk. And so now, one who previously would have to go to Las Vegas for his shopping from Death Valley-how anybody could ever live in that place! Do you know what the temperatures are like in Death Valley? Typically, on a on a typical summer day, temperatures are, say, 126 degrees, 130 degrees in Death Valley. West of the Rockies, you're on the air. Hello.
 
-[00:41:15] Caller 8:  
+[00:41:15] Caller 7:  
 Hi.
 
 [00:41:16] Art Bell:  
 Hi.
 
-[00:41:16] Caller 8:  
+[00:41:16] Caller 7:  
 I wanted to just tell about a meteorite I saw tonight on the way home from work, or something that looked like a meteorite around eight twenty-five this this evening in Sacramento, California.
 
 [00:41:29] Art Bell:  
 Well, was there any reason to believe it was other than a meteorite?
 
-[00:41:33] Caller 8:  
+[00:41:33] Caller 7:  
 No. I just didn't know what it was for sure.
 
 [00:41:35] Art Bell:  
 Well, then it was a meteorite. When when they come down, you're supposed to wish upon them.
 
-[00:41:40] Caller 8:  
+[00:41:40] Caller 7:  
 Okay.
 
 [00:41:40] Art Bell:  
 A falling star, right?
 
-[00:41:42] Caller 8:  
+[00:41:42] Caller 7:  
 Yeah, but it was pretty big, and it came down real close to the earth before it burned out. I thought it was going to land before it burned out.
 
 [00:41:50] Art Bell:  
 Well, maybe it wasn't a meteorite. Maybe it maybe it had pods.
 
-[00:41:56] Caller 8:  
+[00:41:56] Caller 7:  
 I don't know.
 
 [00:41:58] Art Bell:  
 Well, anyway, make a wish. All right.
 
-[00:42:00] Caller 8:  
+[00:42:00] Caller 7:  
 All right, it's good hearing your voice.
 
 [00:42:01] Art Bell:  
@@ -1411,13 +1411,13 @@ All right, look, I'm going to open up the phone lines. I'm going to let some peo
 [02:12:35] Art Bell:  
 Hi there.
 
-[02:12:35] Caller 9:  
+[02:12:35] Caller 8:  
 Pleasure. Can you hear me?
 
 [02:12:36] Art Bell:  
 Oh, just fine.
 
-[02:12:37] Caller 9:  
+[02:12:37] Caller 8:  
 Okay, I just want to do a quick recap by mail. I'll take as little time as possible to to explain to you why we're in Iraq, we need to go back to Operation Northwoods. Are you familiar with Operation Northwoods?
 
 [02:12:53] Art Bell:  
@@ -1426,61 +1426,61 @@ Correct.
 [02:12:53] Craig Winn:  
 No.
 
-[02:12:54] Caller 9:  
+[02:12:54] Caller 8:  
 Yeah. You are.
 
 [02:12:54] Craig Winn:  
 I'm not familiar with. No.
 
-[02:12:55] Caller 9:  
+[02:12:55] Caller 8:  
 Okay. Operation Northwoods was released by the Freedom of Information Act. It was during the Kennedy administration when Lemnitzer, who was the chief of, you know, general staff, whatever, had this plan to create terrorism. Excuse me, terrorism within America to blame on the Cubans, and it entails. And you can get it. It's Freedom of Information.
 
 [02:13:18] Art Bell:  
 To to to what to what? Excuse me, dear. To what end to create terrorism in America for for what?
 
-[02:13:23] Caller 9:  
+[02:13:23] Caller 8:  
 He was hijacking airplanes. He wanted to hijack airplanes to crash into buildings
 
 [02:13:27] Art Bell:  
 To
 
-[02:13:27] Caller 9:  
+[02:13:27] Caller 8:  
 Build fear amongst the Americans so that they would be happy-not happy is the word-but frightened enough to invade Cuba, because Cuba was then the enemy. Kennedy vetoed that idea. They also wanted to sabotage Glenn. I'll get his name on John Glenn's orbit around the Earth. So that's Operation Northwoods. It was resurrected by the neocons, and the reason being that that Iraq was so high on the agenda. First of all, they went into Afghanistan. Now, Karzai was with.
 
 [02:14:02] Art Bell:  
 First-time callers, area code seven seven five seven two seven one two two two. Blow up here a little bit. Okay, I
 
-[02:14:09] Caller 9:  
+[02:14:09] Caller 8:  
 Just don't want to take too much time.
 
 [02:14:11] Art Bell:  
 Right. What I want you to do is to get to the core of what you're trying to say?
 
-[02:14:15] Caller 9:  
+[02:14:15] Caller 8:  
 Okay. The core of this is that you asked your guest what speech would have been made. I have an idea for that, but not to take up too much time. I will just give you the facts that I have researched, and they are facts; they've been verified.
 
 [02:14:29] Art Bell:  
 Yes, but nevertheless, my dear, why don't you? Since we've got you, what would you, as president, have suggested we do versus what the president did?
 
-[02:14:37] Caller 9:  
+[02:14:37] Caller 8:  
 In terms when he faced the nation the first time.
 
 [02:14:40] Art Bell:  
 That's correct. Yes.
 
-[02:14:41] Caller 9:  
+[02:14:41] Caller 8:  
 I would have stood in front of my American people, and I would have said, " We have been dealt a very heavy blow, and we are grieving the loss of innocent people."
 
 [02:14:54] Art Bell:  
 I think he did say that.
 
-[02:14:56] Caller 9:  
+[02:14:56] Caller 8:  
 Well, I, my, my text that I have of it was it was a little bit more on
 
 [02:15:00] Art Bell:  
 More more or less. More more or less, he said that. What what would you have recommended as a remedy? Is what I'm trying to get to here. Versus to
 
-[02:15:09] Caller 9:  
+[02:15:09] Caller 8:  
 Admit the reason for the reason it happened. Now to get back to what your guest was saying, Osama bin Laden was a member of the CIA. He's also very close to the Bush family. Salam.
 
 [02:15:20] Art Bell:  
@@ -1504,43 +1504,43 @@ No, I've I've asked the terrorists themselves why they kill us, and I've spent t
 [02:17:01] Art Bell:  
 Appreciate that. East of the Rockies, you're on the air with Craig Winn. Good morning.
 
-[02:17:05] Caller 10 (Michael):  
+[02:17:05] Caller 9 (Michael):  
 Good morning. This is Michael in Norfolk, Virginia.
 
 [02:17:08] Art Bell:  
 Hello, Michael.
 
-[02:17:09] Caller 10 (Michael):  
+[02:17:09] Caller 9 (Michael):  
 I've been listening to Craig all night. I heard him the last time he was on this show with George Noory, I recorded the program and listened to it maybe a half dozen times. And the reason I did is because I think he offers the best obfuscation of anybody I've ever seen in the world. I mean, he is so brilliant at leading us down the wrong path. It's very difficult to penetrate.
 
 [02:17:40] Art Bell:  
 In what manner is he doing that?
 
-[02:17:43] Caller 10 (Michael):  
+[02:17:43] Caller 9 (Michael):  
 It's very difficult to penetrate his his argument. The problem is this: religion is the bottom line. We need a world forum that will settle the issue of religion once and for all.
 
 [02:18:02] Art Bell:  
 Well, yeah, but wait, just one moment.
 
-[02:18:04] Caller 10 (Michael):  
+[02:18:04] Caller 9 (Michael):  
 Yeah,
 
 [02:18:05] Art Bell:  
 That's an interesting idea which I've actually considered before. It really is an interesting idea. But when you have a religion which basically says all others of not of our religion are are not to be met with and accommodated, but killed. Now, when you have one group with that sort of attitude, that prevents the kind of summit that you'd like to put on.
 
-[02:18:28] Caller 10 (Michael):  
+[02:18:28] Caller 9 (Michael):  
 No, actually, I I am convinced from my own contact with radical fundamentalists that you can entice them into a debate forum on the pride that they have in their God an Elijah-type situation where he challenged the prophets of Baal, they will come to such a reasonable forum of debate and discussion to let the God who is God prove it and show that He is so.
 
 [02:19:06] Art Bell:  
 But since when do you negotiate with infidels?
 
-[02:19:10] Caller 10 (Michael):  
+[02:19:10] Caller 9 (Michael):  
 Well,
 
 [02:19:11] Art Bell:  
 Maybe you could point me to the Quran where it says that.
 
-[02:19:14] Caller 10 (Michael):  
+[02:19:14] Caller 9 (Michael):  
 Well,
 
 [02:19:14] Craig Winn:  
@@ -1549,31 +1549,31 @@ I can point you to the Quran where it says, "Don't do that."
 [02:19:17] Art Bell:  
 Yeah.
 
-[02:19:17] Caller 10 (Michael):  
+[02:19:17] Caller 9 (Michael):  
 Well, look.
 
 [02:19:19] Art Bell:  
 Well, that's important, caller. I mean, come on, that's important. You're you're suggesting something which I thought was interesting, but these people don't negotiate; they they kill.
 
-[02:19:27] Caller 10 (Michael):  
+[02:19:27] Caller 9 (Michael):  
 They do negotiate. I I know friends who negotiate with them in this manner. Christian friends who do it this way, women who will not even wear sleeves on their dresses for their own husbands in the United States will go into Palestine dressing the way their women dress in order to be able to make a statement for peace for their Christian peace movement.
 
 [02:19:57] Art Bell:  
 But what does that have to do with the price of tea in Palestine?
 
-[02:19:59] Caller 10 (Michael):  
+[02:19:59] Caller 9 (Michael):  
 They embrace no. They embrace any gesture of of moral and cultural acceptance.
 
 [02:20:09] Art Bell:  
 Okay, fine. But you see, Craig admits that a good ninety or ninety-five percent would be of the persuasion you're discussing. We're talking about, you know, a small percentage of fundamentalists who have, I will use the word, interpreted the Koran in in a way that suggests that infidels should simply be killed. Those are the folks that I'm talking about, caller.
 
-[02:20:32] Caller 10 (Michael):  
+[02:20:32] Caller 9 (Michael):  
 Well, actually, the people, the 19 hijackers, when you read their diaries,
 
 [02:20:37] Art Bell:  
 Yes,
 
-[02:20:37] Caller 10 (Michael):  
+[02:20:37] Caller 9 (Michael):  
 Were more concerned about how our women dress than anything else.
 
 [02:20:42] Art Bell:  
@@ -1609,19 +1609,19 @@ At that. With killed.
 [02:22:45] Art Bell:  
 Oh, with Craig Winn. Hello.
 
-[02:22:47] Caller 11:  
+[02:22:47] Caller 10:  
 West of the Rockies?
 
 [02:22:48] Art Bell:  
 Yeah, it's you.
 
-[02:22:49] Caller 11:  
+[02:22:49] Caller 10:  
 Yeah, Craig. Last time I heard your interview, it was it was sobering and also courageous as a to go through this. I I have a couple quick points. You know, I don't think that you know, I think you're kind of hard on George Bush. I don't think that he could have said anything about their religion without alienating the whole world and not allowing us to to to go in there in the first place, he
 
 [02:23:16] Art Bell:  
 Does have a point there.
 
-[02:23:17] Caller 11:  
+[02:23:17] Caller 10:  
 Also, I don't think circling an oil field is going to help. It's going to also alienate the whole world and make, especially whenever they're already part of the United Nations and considered a sovereign nation, not a private fiefdom or kingdom. And also,
 
 [02:23:35] Art Bell:  
@@ -1642,7 +1642,7 @@ They're right.
 [02:24:24] Craig Winn:  
 Well, it is, but it's all about oil for only one reason, not for the reasons they think. It's all about oil only to keep the money, only to keep the oil money from manufacturing terrorists. Listen, we're yeah, it's
 
-[02:24:34] Caller 11:  
+[02:24:34] Caller 10:  
 Too far. You know, Saddam Hussein supported terrorists in in Palestine. You said they're all part of the same group. Okay, I think they got problems. Obviously, they're not getting enough because they need to get it after they die. I mean, they can be re-educated somehow. Your solution, I appreciate. It's not going to work, unfortunately, but I appreciate what you're doing. Thank you.
 
 [02:24:52] Craig Winn:  
@@ -1675,43 +1675,43 @@ That's correct, and we're going to pay for our own funeral, and we're going to d
 [02:25:42] Art Bell:  
 Okay, first time caller line, you're on the air with Craig Winn. Hello. Hello there.
 
-[02:25:48] Caller 12:  
+[02:25:48] Caller 11:  
 Yes.
 
 [02:25:49] Art Bell:  
 Yes, sir. You're on the air.
 
-[02:25:51] Caller 12:  
+[02:25:51] Caller 11:  
 Revolving around what you said, Craig. Most of it is true. There's a lot of half truths or not filled in. What you said about Adolf Hitler is correct. Most of the jihad's, they have their books. Someone implanted wrong information for them to control the world. They're not stupid. You know, the Ottoman Empire is a continuation of Istanbul and and Constantinople.
 
 [02:26:16] Art Bell:  
 What what what did Craig say that you could just call a half truth? A lot of what he said was half truth. You said
 
-[02:26:23] Caller 12:  
+[02:26:23] Caller 11:  
 There are a lot of things he's saying about the jihad. They're fanatical. All they all they dream about is a paradise.
 
 [02:26:33] Art Bell:  
 Yeah.
 
-[02:26:33] Caller 12:  
+[02:26:33] Caller 11:  
 You know, centered around money.
 
 [02:26:35] Art Bell:  
 Well, so then what did he said that he said that? Yeah, I agree. Then how's it a half truth?
 
-[02:26:41] Caller 12:  
+[02:26:41] Caller 11:  
 Well, there's a lot. Well, our eyes deceive our ears and our mouths. No, there are three different divisions.
 
 [02:26:48] Art Bell:  
 No, I I don't know. You said he John
 
-[02:26:51] Caller 12:  
+[02:26:51] Caller 11:  
 Wayne.
 
 [02:26:51] Art Bell:  
 John Wayne.
 
-[02:26:52] Caller 12:  
+[02:26:52] Caller 11:  
 John Wayne. Listen to this. Otto I mean Otto Preminger and Sammy Davis Jr. are in my dreams tonight. they woke me up. You know, from the afterworld.
 
 [02:27:03] Art Bell:  
@@ -1774,49 +1774,49 @@ Well, I'm positive. In fact, you are an extremely enlightened man. In fact, if t
 [02:36:07] Art Bell:  
 Well, let's see who Sammy Davis shook awake now. First time caller line, you're on the air. Hello.
 
-[02:36:13] Caller 13:  
+[02:36:13] Caller 12:  
 Hi.
 
 [02:36:14] Art Bell:  
 Hi.
 
-[02:36:14] Caller 13:  
+[02:36:14] Caller 12:  
 All right.
 
 [02:36:15] Art Bell:  
 Yes.
 
-[02:36:15] Caller 13:  
+[02:36:15] Caller 12:  
 Welcome back.
 
 [02:36:16] Art Bell:  
 Well, thank you.
 
-[02:36:17] Caller 13:  
+[02:36:17] Caller 12:  
 We've missed you.
 
 [02:36:18] Art Bell:  
 Thank you.
 
-[02:36:18] Caller 13:  
+[02:36:18] Caller 12:  
 And wouldn't you know, you'd have a wonderful program on tonight. And I just want to congratulate this, Mr. Winn. What was the name of his book again? That's going to be coming up.
 
 [02:36:28] Craig Winn:  
 Oh, *Prophet of Doom* is the book I've written after *Tea with Terrorists*. *Tea with Terrorists* is a voyage of discovery that takes you right through the meetings I had with with Al Qaeda and the like, and takes you through the voyage of discovery literally that I went on in a novel form, so that there's a story that takes you right through the learning experience, if you will. And *Prophet of Doom* is is quite a tome. It's all five of the Islamic holy books put together with a running commentary.
 
-[02:36:55] Caller 13:  
+[02:36:55] Caller 12:  
 Wonderful. Well, I want I wanted to say a friend of mine is reading a book called *Treason*, and I think you probably know about that one.
 
 [02:37:02] Craig Winn:  
 Yes.
 
-[02:37:02] Caller 13:  
+[02:37:02] Caller 12:  
 It's very Ann Coulter, is it?
 
 [02:37:04] Craig Winn:  
 Yes.
 
-[02:37:05] Caller 13:  
+[02:37:05] Caller 12:  
 Yeah. But what I'm concerned about is I think the press is very controlled. I know we're not getting the news correctly.
 
 [02:37:12] Craig Winn:  
@@ -1873,19 +1873,19 @@ In *Tea with Terrorists* and again in *Prophet of Doom*, I don't ever say this i
 [02:39:44] Art Bell:  
 Yeah, good enough. And what they said, all right. Wildcard line, you're on the air with Craig Winn. Good morning.
 
-[02:39:49] Caller 14:  
+[02:39:49] Caller 13:  
 Hi, Art. Hi, Craig.
 
 [02:39:51] Craig Winn:  
 Hi.
 
-[02:39:53] Caller 14:  
+[02:39:53] Caller 13:  
 Would we both, all three of us, agree that the most accurate book of prophecy would be the Bible?
 
 [02:39:58] Craig Winn:  
 Absolutely.
 
-[02:39:59] Caller 14:  
+[02:39:59] Caller 13:  
 Okay, and and the Muslims do believe in Christ, and that he will return. No,
 
 [02:40:05] Craig Winn:  
@@ -1894,31 +1894,31 @@ No, no, no, no, no. You had to be really careful there. I,
 [02:40:07] Art Bell:  
 I'm
 
-[02:40:08] Caller 14:  
+[02:40:08] Caller 13:  
 Not even sure they believe that Christ was a great.
 
 [02:40:10] Art Bell:  
 Hold on, ma'am. I just, I want to specify one thing. I, I don't, ma'am. Listen to me. I don't know if I, if I buy, if I agree with that. So please don't include me, but proceed with the conversation.
 
-[02:40:20] Caller 14:  
+[02:40:20] Caller 13:  
 Oh, all right, all right. I'm just saying that that the Koran, they have a belief in Christ. Christ was a great prophet, and that he will return.
 
 [02:40:31] Art Bell:  
 Yes,
 
-[02:40:31] Caller 14:  
+[02:40:31] Caller 13:  
 But he was no more special. But yet, he's the only one who returns.
 
 [02:40:34] Craig Winn:  
 No, he doesn't. They don't believe he's going to return.
 
-[02:40:37] Caller 14:  
+[02:40:37] Caller 13:  
 Okay, a friend of mine did tell me that he will return.
 
 [02:40:41] Craig Winn:  
 No, they have Christ. He's first, they alamize him. They Christ is destroyed in the in the Quran, literally destroy him, and they destroy the Gospels. They destroy his message. They say he was not crucified, and yet they say he was resurrected. It's a it's the most odd thing in the world. And they say that that Christ himself has devised a plot against all of those who called him the Messiah, and that he will personally judge and punish all of those who called him the Messiah.
 
-[02:41:10] Caller 14:  
+[02:41:10] Caller 13:  
 Oh, interesting. Yeah, but I do find the Quran very hypocritical because they they they they say that they follow Christ's teachings, but
 
 [02:41:18] Unknown Speaker 9:  
@@ -1927,7 +1927,7 @@ Yes,
 [02:41:18] Craig Winn:  
 They don't. There's not a single one of Christ's teachings in the Quran. Not a single one of his teachings are in the Quran. Not one.
 
-[02:41:24] Caller 14:  
+[02:41:24] Caller 13:  
 The Bible itself says that there's going to be a false prophet in the end days. It'll turn one third of the heads on the earth.
 
 [02:41:31] Art Bell:  
@@ -1969,25 +1969,25 @@ Yes, I can hear him, Art.
 [02:43:59] Art Bell:  
 Go ahead.
 
-[02:43:59] Caller 15:  
+[02:43:59] Caller 14:  
 Can you hear me?
 
 [02:44:00] Art Bell:  
 Yes, I've got you.
 
-[02:44:01] Caller 15:  
+[02:44:01] Caller 14:  
 Craig, words that you or Dr. Bob Maury said that a billion dollars would be spent out of Saudi Arabia and the United States to spread the Muslim religion, and this is two ways: by building mosques and educating prisoners in the United States, prisoners to be disciples, and if that is the case, how will the millions of illegal immigrants in the United States play a role in terrorizing the United States? And what role are they doing in federal penitentiaries? Is it the militant Muslims that they're educating, or which branch?
 
 [02:44:36] Craig Winn:  
 Well, eighty percent of mosques in America are funded by and staffed by the Fahd family foundations. Which the Quran that I read from the on jihad is a quotation out of that. The reason they go into to prisons is they find a very ideal audience. The Quran says that booty is lawful and good, and it says that killing non-Muslims is good. And so, if thievery is good and killing is is good, and you get babes in in paradise if if you die, and you get to keep the booty if you live. You know, Islam is a pretty seductive religion if you're going into a prison.
 
-[02:45:10] Caller 15:  
+[02:45:10] Caller 14:  
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
 
 [02:45:17] Craig Winn:  
 Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a in a grand act of martyrdom.
 
-[02:45:56] Caller 15:  
+[02:45:56] Caller 14:  
 What is this fourth political reason you mentioned? My radio faded out while ago. The main reason we went the political reason.
 
 [02:46:03] Art Bell:  
