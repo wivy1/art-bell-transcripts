@@ -2796,22 +2796,22 @@ Where are you?
 I'm in Milwaukee, Wisconsin. I just got through. I run Chicago every night. It's 23 below here.
 
 [02:06:36] Art Bell:  
-Mmm. It
+Mmm.
 
 [02:06:38] Caller 35:  
-Is cold, Art.
+It is cold, Art.
 
 [02:06:39] Art Bell:  
-Well, it's about 45 degrees here now. Well,
+Well, it's about 45 degrees here now.
 
 [02:06:43] Caller 35:  
-They said it's 65 with the 65 below with the windchill here.
+Well, they said it's 65 with the 65 below with the windchill here.
 
 [02:06:47] Art Bell:  
-Oh
+Oh, brother!
 
 [02:06:47] Caller 35:  
-Brother! So it's cold all over.
+So it's cold all over.
 
 [02:06:50] Art Bell:  
 Hey, are you going to go out and throw some hot water up into the air and see if it freezes?
