@@ -204,7 +204,7 @@ Why is it that this first release of something that purports to be sixteen milli
 [00:27:50] Art Bell:  
 It is. All right. Well, we've got to go, but I want to thank both of you for the update. And without having been at MUFON, you have given us the best word picture we could possibly have obtained. Thank you.
 
-[00:28:02] Unknown Speaker 1:  
+[00:28:02] George Wingfield:  
 Thank you very much.
 
 [00:28:03] Linda Moulton Howe:  
@@ -225,7 +225,7 @@ All right, I will play it again.
 [00:28:27] Art Bell:  
 Thank you both, and and good night.
 
-[00:28:29] Unknown Speaker 2:  
+[00:28:29] Unknown Speaker 1:  
 Thank you. Thank you, Art.
 
 [00:28:30] Art Bell:  
@@ -399,7 +399,7 @@ Well, I don't. I'm not certain whether he really saw an object or not. I I think
 [00:53:04] Art Bell:  
 All right, let's play it. Let's let the audience decide for themselves. It is an odd beeping sound. The audio level was very low. I hope you'll be able to hear it. Here is the sound.
 
-[00:53:16] Unknown Speaker 3 (recording):  
+[00:53:16] Unknown Speaker 2 (recording):  
 Again, the the object is quite close by. The compass is steady.
 
 [00:53:49] Art Bell:  
@@ -575,7 +575,7 @@ My address is P. O. Box eight one nine, Philomath, Oregon, and that spells P H I
 [01:08:55] Art Bell:  
 All right, well that ought to do it. Good luck. I hope you like being on the phone. I hope I can get them to leave. East of the Rockies, you're on the air with Greg Long.
 
-[01:09:04] Unknown Speaker 4:  
+[01:09:04] Unknown Speaker 3:  
 Hi.
 
 [01:09:05] Caller 3:  
@@ -714,7 +714,7 @@ Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of A
 
 Don't forget our bulletin board number, area code seven zero two seven two seven one seven zero nine. Twenty four hours a day.
 
-[01:19:57] Unknown Speaker 5:  
+[01:19:57] Unknown Speaker 4:  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [Bumper music]
@@ -839,7 +839,7 @@ Back in the late fifties, down around Carthage, Joplin, Missouri, they had some 
 [01:33:04] Greg Long:  
 Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or or simply distance and are are being resolved with the human eye as balls of light. So there are some explanations for these things.
 
-[01:33:26] Unknown Speaker 6:  
+[01:33:26] Unknown Speaker 5:  
 That might not explain everything. Excuse me. That might not explain everything, but
 
 [01:33:31] Greg Long:  
@@ -941,7 +941,7 @@ Divine. Divine, real for me. Real, you mean?
 [01:43:26] Greg Long:  
 Well, you
 
-[01:43:27] Unknown Speaker 7:  
+[01:43:27] Unknown Speaker 6:  
 Mean
 
 [01:43:27] Art Bell:  
