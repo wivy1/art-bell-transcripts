@@ -232,8 +232,8 @@ Hold that thought for a moment because I've got to get something on the air. Dan
 [00:17:42] Unknown Speaker 1:  
 The station that launched a broadcasting empire, fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis, 1500
 
-[00:17:59] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
+[00:17:59] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now here again is Art.
 
 [00:18:45] Art Bell:  
 Once again, here I am, but the pain. All right. Usually, when Dannion is here, I hog his time, and I'm going to do that through the top of the hour. But next hour, I am going to allow you to ask Dannion questions. Now, there was a new tomb uncovered, Dannion.
@@ -412,7 +412,7 @@ You got it.
 [00:37:32] Art Bell:  
 Yeah, I know. Dannion, hold on. We're at the top of the hour, as I promised. When we come back, I'm going to open the phone lines, and you can ask Dannion anything you like. Dannion Brinkley is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM, the talk station, AM 1500 KSTP.
 
-[00:38:32] Ross Mitchell:  
+[00:38:32] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at one five zero three three, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is coast to coast AM with Art Bell. Now again, here's Art.
 
 [00:39:30] Art Bell:  
@@ -691,7 +691,7 @@ Yeah, we have to keep that in context.
 [00:57:41] Art Bell:  
 All right, Dannion, hold on. We're at the bottom of the hour. We'll break here and come back with more of your calls for Dannion Brinkley. I'm Art Bell. As the saying goes... don't touch that dial.
 
-[00:57:56] Ross Mitchell:  
+[00:57:56] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:59:11] Art Bell:  
