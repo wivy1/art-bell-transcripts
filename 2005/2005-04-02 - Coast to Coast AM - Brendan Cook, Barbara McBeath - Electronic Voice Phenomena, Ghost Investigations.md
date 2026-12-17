@@ -1843,13 +1843,13 @@ Not to worry about those little voices that I'm a I'm going to kill you bastards
 Well, they're just I mean, all they are they're threats, but they they actually I mean, they don't do anything.
 
 [02:23:31] Art Bell:  
-Doesn't mean a thing. I
+Doesn't mean a thing.
 
 [02:23:34] Brendan Cook:  
-Mean, the only thing I can think of ever happening that was physically, you know, physically maybe endangered us was Barbara had a bolt thrown at her, but it wasn't even hard enough to hurt
+I mean, the only thing I can think of ever happening that was physically, you know, physically maybe endangered us was Barbara had a bolt thrown at her, but it wasn't even hard enough to hurt her.
 
 [02:23:44] Art Bell:  
-Her. Okay. Number twelve.
+Okay. Number twelve.
 
 [02:23:49] Barbara McBeath:  
 All right. In this one, you're going to hear me say, "Please come and talk with us."
@@ -1866,17 +1866,20 @@ Okay. This another child.
 [02:24:01] Art Bell:  
 Oh, again! All right.
 
-[02:24:04] Unknown Speaker 4 (recording):  
-Please come and talk with us. Be careful. Be careful.
+[02:24:04] Barbara McBeath (recording):  
+Please come and talk with us.
 
 [02:24:10] Unknown Speaker 5 (recording):  
-Be
+Be careful. Be careful. Be careful.
 
 [02:24:13] Unknown Speaker 12:  
-Careful. Again.
+Again.
 
-[02:24:19] Unknown Speaker 4 (recording):  
-Please come and talk with us. Be careful. Be careful. Be careful.
+[02:24:19] Barbara McBeath (recording):  
+Please come and talk with us.
+
+[02:24:23] Unknown Speaker 5 (recording):  
+Be careful. Be careful. Be careful.
 
 [02:24:34] Art Bell:  
 I heard something like thumping or making a noise in with that. Yeah,
