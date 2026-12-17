@@ -2186,7 +2186,13 @@ I see. Could I can only imagine the problem though with having ten thousand ten-
 Well, well, yeah, that's probably not even the big problem. You have to lash them all together electronically too, you know, electrically, if you will, to sure add up all the signals. But you know, you could do that. You said unlimited budget, so I didn't make it easy, but you could also build. There are other kinds of antennas that are made out of little tiny pieces, so they're kind of omnidirectional. They're pointing in all directions at once, and you just sort of cover your backyard with these things, and then use computers to connect them all together, and then sort of steer them electronically the way the military sometimes does with radar. And that way, you might be able to look at the whole sky at once, and that would be really very good for SETI.
 
 [02:42:23] Art Bell:  
-West of the Rockies, you're on the air with Seth and Art. Good morning. Hello. Hello.
+West of the Rockies, you're on the air with Seth and Art. Good morning.
+
+[02:42:27] Caller 13 (Lynette):  
+Hello.
+
+[02:42:28] Art Bell:  
+Hello.
 
 [02:42:28] Caller 13 (Lynette):  
 I've been waiting a long time.
