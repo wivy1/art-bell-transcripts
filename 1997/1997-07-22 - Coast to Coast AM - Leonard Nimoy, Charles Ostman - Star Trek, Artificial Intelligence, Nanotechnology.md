@@ -83,7 +83,7 @@ That's right.
 Well, I guess you've really already answered this, but with respect to your answer on contact. But otherwise, other television programs, movies, and so forth, has anything come close to the genre of Star Trek?
 
 [00:07:05] Leonard Nimoy:  
-Well, an interesting question. I saw some a few episodes of Outer Limits that I thought were very interesting. I think X Files has a great kind of internal life going on. Yes. It has a certain kind of style and it has an attitude. It has an attitude, and I think that's very important. I think Babylon 5 has an attitude that that works at times. That's pretty much it as far as I'm concerned. So I mean, in my you know in my range of experience,
+Well, what an interesting question. I saw some a few episodes of Outer Limits that I thought were very interesting. I think X Files has a great kind of internal life going on. Yes. It has a certain kind of style and it has an attitude. It has an attitude, and I think that's very important. I think Babylon 5 has an attitude that that works at times. That's pretty much it as far as I'm concerned. So I mean, in my you know in my range of experience,
 
 [00:07:42] Art Bell:  
 A very trivial question, but important to me nevertheless. In the early episodes, many years actually of Star Trek, the women, the ensigns, all had these wonderful uniforms that in later years changed to pants. Who did that?
@@ -125,10 +125,10 @@ It was ambiguous enough that that a writer could pick up that idea and
 Remember there might be another.
 
 [00:11:50] Leonard Nimoy:  
-Yeah, exactly. If there's another movie, if there's another movie, don't forget me. Right.
+Yeah, exactly. If there's another movie, if there's another movie, don't forget me.
 
 [00:11:57] Art Bell:  
-*In Search Of...* A lot of people wrote and asked me to ask you about *In Search Of...*, whether you ever might pick that up again.
+Right. *In Search Of...* A lot of people wrote and asked me to ask you about *In Search Of...*, whether you ever might pick that up again.
 
 [00:12:05] Leonard Nimoy:  
 Well, I tell you, In Search of was a pleasant surprise to me. Again, I thought maybe two or three seasons would be the stretch of the show. We did seven years, and we did 144 episodes, and I think it became sort of the model and the granddaddy of a lot of the reality based searching shows that are on the air now. In fact, for the last couple of years, I've been narrating a show called Ancient Mysteries, which has its own similarities to In Search of. I haven't heard any word about In Search of being resurrected, but it's not a bad idea.
@@ -191,7 +191,7 @@ Well, music has always been a love of mine, and when we were doing the Star Trek
 And then a question I asked you just before the program, the one I did ask you is, how do you get a life? I mean, how do you? You're so busy, so many demands on your time, and I'm one of them right now. How do you make time for a life?
 
 [00:18:55] Leonard Nimoy:  
-Well, first let me say this: When I came to California, I was 18 years old. I left Boston, came to California to be an actor. For the first 15 years that I spent working and building a career, I was always wanting more opportunity. I was always struggling to get more work. When it all came together for me, and Star Trek started, and I haven't been out of work since. And then, particularly when I had a couple of hits directing movies, and all of that came together, suddenly you're right. What happens to you, as you know, is that there's a tremendous amount of pressure builds up, to do this, do that, and people would be happy to keep you busy 24 hours a day.
+Well, first let me say this: When I came to California, I was 18 years old. I left Boston, came to California to be an actor. For the first 15 years that I spent working at building a career, I was always wanting more opportunity. I was always struggling to get more work. When it all came together for me, and Star Trek started, and I haven't been out of work since. And then, particularly when I had a couple of hits directing movies, and all of that came together, suddenly you're right. What happens to you, as you know, is that there's a tremendous amount of pressure builds up, to do this, do that, and people would be happy to keep you busy 24 hours a day.
 
 [00:19:39] Art Bell:  
 Right.
@@ -344,7 +344,7 @@ All right.
 Well, I just wanted to thank you for your show, and I know you get a lot of heat, and we just love you, Art.
 
 [00:31:36] Art Bell:  
-And hey, look, Heat is my middle name. Thank you very much for the call. Yeah, it is the truth. Yeah, I get all kinds of trouble all the time. But my attitude is, oh well, I get in trouble because people don't understand my sense of humor. I get in trouble for the subjects I cover. I get in trouble for the way I cover them, and ah, you know, life is short, and I'm going to keep doing it my way. We'll see what happens. First time caller line, you're on the air. Good morning.
+And hey, look, Heat is my middle name. Thank you very much for the call. Yeah, it is the truth. Yeah, I get in all kinds of trouble all the time. But my attitude is, oh well, I get in trouble because people don't understand my sense of humor. I get in trouble for the subjects I cover. I get in trouble for the way I cover them, and ah, you know, life is short, and I'm going to keep doing it my way. We'll see what happens. First time caller line, you're on the air. Good morning.
 
 [00:32:12] Caller 2:  
 Yes, Art Bell.
@@ -512,7 +512,7 @@ Well, people, you know, people are constantly reinventing the wheel.
 Exactly, it turns out that that there's a lot of other people working in the same field.
 
 [00:40:36] Art Bell:  
-Oh, you bet there are. And by the way, we're going to be on the air in Puerto Rico very soon. Now, listen, I've got a split because we've got news coming up at the top of the hour.
+Oh, you bet there are. And by the way, we're going to be on the air in Puerto Rico very soon. Now, listen, I've got to split because we've got news coming up at the top of the hour.
 
 [00:40:44] Caller 4 (Dave):  
 Okay.
@@ -734,7 +734,7 @@ Yeah, yeah, of course.
 And he wants to talk about that.
 
 [00:56:07] Art Bell:  
-All right. And so we shall. Thank you very much for the call. As a matter of fact, I got that fax earlier today, and then one time prior, and. Morning, Morl. Yeah, I guess fan of the show. And I loved him on. Apparently, he would like to talk about exactly the kind of stuff that we talk about here. Tomorrow night, you're not going to want to miss. I told you that I was working on some. A rather unusual surprises for the week, and one of them is going to be tomorrow night. Doctor John Alexander. And now retired Colonel Philip Corso. Will be my guests. And Colonel Corso's book, The Day After Roswell. Is in on the bestseller list, we believe at about number twelve. Oh, we did a Dreamland interview with him, and you will not come away from tomorrow night's session with the same point of view as you have now, and the same doubts that you have now. A period. There is no way to really be in denial about what the Colonel has to say, and so I would suggest with an open mind, you enter our realm at ten o'clock Pacific, adjusted to time zones across this great land and beyond, and listen to Colonel Corso. You just won't be the same afterwards. First time caller line, you're on the air. Hi.
+All right. And so we shall. Thank you very much for the call. As a matter of fact, I got that fax earlier today, and then one time prior, and good morning, Merle. Yeah, he's, I guess, a fan of the show. And I'd love to have him on. Apparently, he would like to talk about exactly the kind of stuff that we talk about here. Tomorrow night, you're not going to want to miss. I told you that I was working on some. A rather unusual surprises for the week, and one of them is going to be tomorrow night. Doctor John Alexander. And now retired Colonel Philip Corso. Will be my guests. And Colonel Corso's book, The Day After Roswell. Is in on the bestseller list, we believe at about number twelve. Oh, we did a Dreamland interview with him, and you will not come away from tomorrow night's session with the same point of view as you have now, and the same doubts that you have now. A period. There is no way to really be in denial about what the Colonel has to say, and so I would suggest with an open mind, you enter our realm at ten o'clock Pacific, adjusted to time zones across this great land and beyond, and listen to Colonel Corso. You just won't be the same afterwards. First time caller line, you're on the air. Hi.
 
 [00:57:47] Caller 7 (Gary):  
 Hi, Art. This Gary calling from Chicago.
@@ -941,7 +941,7 @@ What was it?
 You put it out. You said, "What if you got up in the morning and you dressed and showered, went downstairs, and the sun didn't come out?" Right, and that actually happened in 1780.
 
 [01:07:03] Art Bell:  
-Well, I think there would be worldwide pandemonium. I think people would go berserk.
+Well, on May the 19th. I think there would be worldwide pandemonium. I think people would go berserk.
 
 [01:07:10] Caller 9:  
 Some of your people called in and says, "Well, that's great. I wouldn't have to go to work today." And some folks said it scared the hell out of me. And
