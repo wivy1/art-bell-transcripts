@@ -1901,7 +1901,7 @@ Hi there, Art. This is Cheyenne in the city of the falling angels.
 Yes.
 
 [03:19:41] Caller 12 (Cheyenne):  
-My family moved to Roswell in the 70s, and I lived there in the 80s. I walked the medicine path and apprenticed as a healer with the Native Americans. As such, I was adopted by the Chicano and the Native American. I was shown a side of Roswell that a lot of whites aren't privileged to see. I think it's information that's necessary to anyone who is doing any kind of research with Roswell, and it's as difficult to accept as the Tuskegee experiment. I know I'm going to sound like a looney tune, but that's what your show was about, right? The power there in Roswell is controlled by a very few families. Includes the Roswell Daily Record. I was very concerned when you started your research with Art's parts. I was afraid that you'd stray into the wrong spot and you'd lose Art's parts.
+My family moved to Roswell in the 70s, and I lived there in the 80s. I walked the medicine path and apprenticed as a healer with the Native Americans. As such, I was adopted by the Chicano and the Native American. I was shown a side of Roswell that a lot of whites aren't privileged to see. I think it's information that's necessary to anyone who is doing any kind of research with Roswell, and it's as difficult to accept as the Tuskegee experiment. I know I'm going to sound like a looney tune, but that's what your show was about, right? The power there in Roswell is controlled by a very few families. Includes the Roswell Daily Record. I was very concerned when you started your research with Art's Parts. I was afraid that you'd stray into the wrong spot and you'd lose Art's Parts.
 
 [03:20:25] Art Bell:  
 No.
