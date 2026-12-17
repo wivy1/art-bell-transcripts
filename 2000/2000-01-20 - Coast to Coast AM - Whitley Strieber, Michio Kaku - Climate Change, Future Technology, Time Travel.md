@@ -85,7 +85,7 @@ What a future!
 Also, your clothes will be intelligent too. You know, and when you go to the bathroom, your toilet will be intelligent and will monitor all your bodily fluids and tell you that you eat too much, you have too much salt and too much sugar in your diet. Your own toilet will tell you this. Now, isn't the future great?
 
 [00:13:22] Art Bell:  
-No, not necessarily. I get lectured every time I go to the doctor, and I'm not sure I want to be lectured every time go to take a poop,
+No, not necessarily. I get lectured every time I go to the doctor, and I'm not sure I want to be lectured every time I go to take a poop,
 
 [00:13:31] Michio Kaku:  
 But also your toilet will tell you if you are harboring cancer cells, maybe a decade before a tumor forms.
@@ -314,7 +314,7 @@ And that's why prosperity, wealth, industrial activity, all that is going to be 
 And there will be many that will be poor; those that don't have, in other words, in some ways, the gap between the haves and have-nots is going to be very sharp, isn't it?
 
 [00:27:50] Michio Kaku:  
-Well, yes and no. You see, I talked to the economists at MIT. They told me that capitalism itself is beginning to change. Adam Smith thought that wealth was based on natural resources, so if you had coffee beans and tin and copper, well, it was
+Well, yes and no. You see, when I talked to the economists at MIT, they told me that capitalism itself is beginning to change. Adam Smith thought that wealth was based on natural resources, so if you had coffee beans and tin and copper, well, it was
 
 [00:28:05] Art Bell:  
 At once it was.
@@ -550,7 +550,7 @@ That's what we dreamed about in the fifties and sixties, right? Today we've got 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:07] Art Bell:  
-It's more than a brave new world we're talking about, isn't it, Doctor Michio Kaku, Professor Kaku? he is my guest tonight. One of the best minds, really, in the country right now. A man who can break it down so you can understand it. We're talking about longevity. We'll get back to that moment. Once again, Professor Kaku and Professor, if this really does occur, if we can, for example, double or triple our lifespan, or even stop it and reverse it, is that a good thing?
+It's more than a brave new world we're talking about, isn't it, Doctor Michio Kaku, Professor Kaku? he is my guest tonight. One of the best minds, really, in the country right now. A man who can break it down so you can understand it. We're talking about longevity. We'll get back to that in a moment. Once again, Professor Kaku and Professor, if this really does occur, if we can, for example, double or triple our lifespan, or even stop it and reverse it, is that a good thing?
 
 [00:44:42] Michio Kaku:  
 Well, I think it's a good thing because I think the human potential can be fully realized. You realize that the population of Europe is collapsing right now. People just aren't having kids in Europe anymore. It takes 2.1 children to be have a constant population, and the birth rate in large parts of Europe are down to about 1.7, 1.5. But I think if people live longer, okay, they can have fewer children, live longer, and still have a have a stable population.
@@ -984,7 +984,7 @@ Yeah.
 And large parts of Alaska are beginning to thaw out.
 
 [01:15:58] Art Bell:  
-Yes, I talked to Alaskans. They tell me that. Now, all of this together, along with what's going on the Antarctic. I mean, when you look at the world, there's ice at the top, ice at the bottom. This ice seems to be going away. This is going to have a big effect on us, isn't it?
+Yes, I talked to Alaskans. They tell me that. Now, all of this together, along with what's going on in the Antarctic. I mean, when you look at the world, there's ice at the top, ice at the bottom. This ice seems to be going away. This is going to have a big effect on us, isn't it?
 
 [01:16:11] Michio Kaku:  
 That's right. In fact, the sea level is already beginning to rise because simply ocean water warming expands. You know, you all know that things expand when they get warm.
@@ -1171,7 +1171,7 @@ Oh yeah,
 You cannot mass produce software programmers. That's why in the future there are going to be tremendous job opportunities for people who program these machines. Machines cannot write software. They're not creative. They can't. They don't understand the human experience. They don't have common sense. That is the single most important problem facing us that we take for granted. We take for granted that machines have common sense. Machines don't have any common sense at all. They're adding machines, and we have to program these adding machines to simulate human functions. So you're absolutely right. We'll mass produce chips by the ton, but you cannot mass produce software programmers. So there'll always be a job for people like you.
 
 [01:31:06] Caller 1 (Clay):  
-Well, that's good to hear. Instead of being an internet programmer.
+Well, that's good to hear, especially being an internet programmer.
 
 [01:31:09] Art Bell:  
 Good news for you, sir.
@@ -1438,7 +1438,7 @@ That's what I'm saying. Commercially viable.
 Right. And that means that within 20, 30 years, we're going to see a dramatic increase in the price of oil as the price to reclaim oil starts to skyrocket. At that point, there's going to be a massive disruption of industry. That's why I say that we should gradually begin to wean ourselves away from the internal combustion engine now, so that 20, 30 years down the line, we don't have this massive disruption as we have fuel prices beginning to soar through the roof. And that's why I think that we have to gradually make the transition to the fuel cell car, the electric car, wind power, solar power, for self-interest, because we are going to have a disruption as we gradually run out of oil.
 
 [01:53:01] Art Bell:  
-I absolutely agree with that. But the problem is we have these massive mega corporations that are retrieving, distributing the oil, and you know they have the gold, and those people have the gold rule.
+I absolutely agree with that. But the problem is we have these massive mega corporations that are retrieving, distributing the oil, and you know they have the gold, and those people who have the gold rule.
 
 [01:53:19] Michio Kaku:  
 That's right. Which means that we will probably face a catastrophic planetary crisis before the governments of the world wake up and say to themselves, "Oh my God, I didn't realize it was that bad." So we're going to play it very close to the edge. Humanity has always lived very close to the edge. Humanity as a whole never moves unless they see crisis staring at them in the face, and that's what's going to happen. 
@@ -1475,10 +1475,10 @@ Then if you don't want to use, don't give it out.
 Right. So the AOL address is fine.
 
 [01:55:11] Art Bell:  
-Okay. And
+Okay, everybody.
 
 [01:55:11] Michio Kaku:  
-I have a web page address.
+And I have a web page address.
 
 [01:55:12] Art Bell:  
 All right.
@@ -1551,7 +1551,7 @@ And it means that unless we can convince the American people to fund our machine
 Because nobody understands, and what they don't understand, they're not going to support.
 
 [02:00:08] Michio Kaku:  
-That's right, and it's sad because you know science is the seed corn of prosperity. We're eating our seed corn. We're eating our future. If we cut the science budget, in fact, that's one of the reasons why the United States is the preeminent scientific power in the world today, because money has been spent on science during the Cold War. But now that the Cold War is over, there is a question mark as to whether we can sustain that scientific superiority, because other nations, of course, they have scientists too, and there's going to be a competition, and that's why we have to make sure that scientists kept vibrant and funded and alive in this country, or else we're not going to have the prosperity that we're accustomed to.
+That's right, and it's sad because you know science is the seed corn of prosperity. We're eating our seed corn. We're eating our future. If we cut the science budget, in fact, that's one of the reasons why the United States is the preeminent scientific power in the world today, because money has been spent on science during the Cold War. But now that the Cold War is over, there is a question mark as to whether we can sustain that scientific superiority, because other nations, of course, they have scientists too, and there's going to be a competition, and that's why we have to make sure that science is kept vibrant and funded and alive in this country, or else we're not going to have the prosperity that we're accustomed to.
 
 [02:00:49] Art Bell:  
 Well, that's a minor problem compared to the scientists that constructed the nuclear devices for Russia right now, who are trying to figure out how to feed their families.
