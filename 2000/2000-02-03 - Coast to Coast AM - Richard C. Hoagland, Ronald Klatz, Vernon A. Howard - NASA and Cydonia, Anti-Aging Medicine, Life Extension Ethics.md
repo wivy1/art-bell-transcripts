@@ -530,7 +530,13 @@ How long do you want to live? How old would you like to be if you could choose n
 
 All right, I don't want to take forever reading very long backgrounds. Suffice to say, Dr. Klatz is recognized as a leading authority in the new clinical science of anti-aging medicine. He has pioneered the exploration of new therapies for the treatment and prevention of age-related disease. President, founder of the American Academy of Anti-Aging Medicine, a scientific medical society which is exploring advances in biotechnology and preventative healthcare. Dr. Klatz oversees educational programs for more than eight thousand other doctors and scientists from fifty-five different countries. So this man obviously knows what he's talking about. He's been on the show before. 
 
-Coming tonight with him is Dr. Vernon A. Howard, who's got a doctorate in the philosophy of science, and has a special interest in the role of values in science? So you can see why he's going to be here tonight. Experience also in the arts, education, and social sciences. He is the author of eight books and many articles on a variety of topics, including learning and performance in the arts and in sport. Since 1996, he has been education special advisor to the American Academy of Anti-Aging Medicine, and you can imagine why. Gentlemen, welcome to the program. Thank you. Since this is not television, and we cannot pan back and forth, so the audience knows who they're listening to, Dr. Klatz. say something.
+Coming tonight with him is Dr. Vernon A. Howard, who's got a doctorate in the philosophy of science, and has a special interest in the role of values in science? So you can see why he's going to be here tonight. Experience also in the arts, education, and social sciences. He is the author of eight books and many articles on a variety of topics, including learning and performance in the arts and in sport. Since 1996, he has been education special advisor to the American Academy of Anti-Aging Medicine, and you can imagine why. Gentlemen, welcome to the program.
+
+[00:44:05] Ronald Klatz:  
+Thank you.
+
+[00:44:07] Art Bell:  
+Since this is not television, and we cannot pan back and forth, so the audience knows who they're listening to, Dr. Klatz. say something.
 
 [00:44:17] Ronald Klatz:  
 Hi, Dr. Klatz. Here, it's good to be on your show again, Art. It's always a pleasure.
