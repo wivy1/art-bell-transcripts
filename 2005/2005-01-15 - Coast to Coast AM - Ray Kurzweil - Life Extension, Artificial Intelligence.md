@@ -21,7 +21,7 @@ And then, of course, there is this, which definitely has captured my attention a
 Now, you know, scientists think that comets are made up mainly of ice, right? But they're not absolutely positive. Who really knows what they're made up of? Are they iron, steel, solid ice, loosely packed snow? Who knows? And so there are people out there who have called me and have talked to me in recent days, and I certainly don't think that this will occur. But you hit something this hard, and you know we saw so many movies, right? Like Deep Impact and everything. Remember Deep Impact, where something was coming at Earth, and we had to stop it, or we all went by the way of the dinosaurs. Well, I must admit that a number of people in the last few days have called me, sort of panicky, saying, "What the hell are we doing? You know, we're liable to hit this thing and break it up, and something then could head toward Earth. Something we couldn't stop." Now, I don't think that's very likely, and I think that's a very outside scenario. But people seem worried about it. They don't like what we're doing, hitting this thing so hard, kaboom! And I guess it's good science. It'll be an explosion equal to 4.4 tons of TNT. Oh, it's not too bad, you know. The probe, of course, is going to be annihilated. They suggest it will create a 14-story-deep crater, and we're just going to blow the hell out of this thing. Now it's pretty big. They're actually saying here the fireworks should provoke plenty of oohs and ahs on Earth, except the scientists, of course. They're going to be-they just-they really don't know what's going to happen. And I'm sure that the science is solid, and whatever they think will happen will happen, and they'll get little pieces that they can analyze or whatever. But there might be a little reason for concern, a little reason for worry. I don't know. So I've sort of told everybody who's been calling me. I, you know, I wouldn't get too exercised about it. It'll probably be all right. But it is quite an endeavor. Boy, I'll tell you, science just does leap out there, doesn't it? And sometimes some of the things-I mean, look at the propagation, for example, I've complained so much about this on 75 meters in the ham band for the last two or three months. I'm telling you, something unnatural is going on. Yes, I know. We, by the way, we just had a giant X-class sun flare, hours, just a few hours before I have come on the air here tonight, and people will say it's that, but you know it's not. These conditions, these propagation conditions we've been having, are certainly unaccounted for. There is nothing that's happening on the sun, save for at this very moment, that would cause that sort of thing, and it's been going on for months. Something is wrong with the ionosphere. Something is profoundly wrong with the ionosphere. Ham radio operators are beginning all to say it. You know things like, well, I've been a ham operator for 50 years and I've never seen anything like this. I don't have quite 50 years under my belt yet, but I've never seen anything else like this. And you gotta wonder if it might be HAARP.
 
 [00:23:22] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:04] Art Bell:  
 And it's going to be one rocking weekend. How y'all doing this evening? In a moment, we will sort of once again get started. We're going to open lines, by the way, for the next segment. So if you've got something to say, those were the numbers.
@@ -201,7 +201,7 @@ With, were you referring to Willie Nelson or both?
 To have Willie Nelson and the UFOs.
 
 [00:31:51] Art Bell:  
-Oh, and UFOs? To invite UFOs here? Huh? No, I don't think so. Just like remote viewing and whatever all else. No, I don't think so. I had a very close encounter, as close as I ever care to have. If you've had a silent, anti-gravitic type vehicle pass a hundred feet over your head, that's all you need. Trust me, that's all you need. First time caller line, you're on the air. Hi.
+Oh, and UFOs? To invite UFOs here? Huh? No, I don't think so. Just like remote viewing and whatever all else. No, I don't think so. I had a very close encounter, as close as I ever care to have. If you've had a silent, anti-gravitic type vehicle pass 100 feet over your head, that's all you need. Trust me, that's all you need. First-time caller line, you're on the air. Hi.
 
 [00:32:23] Caller 4:  
 Hi there, and greetings to you and the listening audience. Thank you.
@@ -216,7 +216,7 @@ I'm in Southern Manitoba, Canada.
 Wow, and calling for the first time ever?
 
 [00:32:34] Caller 4:  
-Well, no, actually, it's not the first time. I happened to get through on the first time caller line.
+Well, no, actually, it's not the first time. I happened to get through on the first-time caller line.
 
 [00:32:38] Art Bell:  
 Oh no, dear. That's a violation of all that is sacred.
@@ -231,7 +231,7 @@ I can't.
 I have so much stuff. I got.
 
 [00:32:47] Art Bell:  
-Well, I know, but your stuff is going to have to come in on a different line. This is a sacred thing. That's the first time caller line. That's for people who have never called before. And if so, if you call that line, having called before, you are now preventing somebody who has never called the show from calling. That is a sacred no-no. Wildcard line, you're on the air. Hello.
+Well, I know, but your stuff is going to have to come in on a different line. This is a sacred thing. That's the first-time caller line. That's for people who have never called before. And if so, if you call that line, having called before, you are now preventing somebody who has never called the show from calling. That is a sacred no-no. Wildcard line, you're on the air. Hello.
 
 [00:33:10] Caller 5:  
 Hello, Art.
@@ -429,10 +429,10 @@ You think it's going to be aliens?
 Yeah, I think it's like some other beings because I believe in God. I believe in another source, you know, and I believe that we had come from, you know, we was brought here by someone else. So the beings that made us, I believe, they're going to come back and destroy the world because in the begin- in the Bible, it says -
 
 [00:41:15] Art Bell:  
-You mean they're going to come back? That you said the beings that made us-they are going. They're going to come back.
+You mean they're going to come back? That you said the beings that made us - they are going. They're going to come back.
 
 [00:41:19] Caller 9 (Karina):  
-Yeah, because I think
+Yeah, because I think -
 
 [00:41:20] Art Bell:  
 They're going to look down at what we have done, and they're going to be - well, let's keep it for the family - extremely disappointed.
@@ -444,7 +444,7 @@ Well, I think they're angry with how us beings is running the world. You know, l
 Oh.
 
 [00:41:41] Caller 9 (Karina):  
-Like it's like things that's going on. How they're destroying the earth. And
+Like it's like things that's going on. How they're destroying the earth. And -
 
 [00:41:46] Art Bell:  
 So these aliens are going to be anti-Bush aliens.
@@ -468,13 +468,13 @@ I'm actually saying that the beings that made us made humans.
 Yeah, I got it.
 
 [00:42:22] Caller 9 (Karina):  
-Upset with how the things is, and right now,
+Upset with how the things is, and right now -
 
 [00:42:25] Art Bell:  
 Yes.
 
 [00:42:25] Caller 9 (Karina):  
-I live in New York, and right now the way the president is running our country,
+I live in New York, and right now the way the president is running our country -
 
 [00:42:30] Art Bell:  
 Yeah, see?
@@ -492,7 +492,7 @@ Okay.
 All right. Thank you very much. Have a good morning. All right, we're going to take a break here at the top of the hour, and then we're going to talk to Ray Kurzweil. It's going to be a very interesting interview. We're going to be talking about artificial intelligence and robotics and a lot of very cool things. I just saw I, Robot, and if you haven't seen that movie yet, trust me, the effects in I, Robot are over the top.
 
 [00:44:40] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
 About to jump straight into the abyss. This is going to be fascinating. Ray Kurzweil is an inventor, entrepreneur, author, and futurist. He has successfully founded and then developed nine businesses in OCR, music synthesis, speech recognition, reading technology, virtual reality, financial investments, cybernetic art, and other areas of artificial intelligence. Now, Ray was inducted in 2002 into the National Inventors Hall of Fame. He received the $500,000 Lemelson-MIT Prize. My gosh, and the 1999 National Medal of Technology from President Clinton, amongst scores of other national and international awards. Kurzweil is a widely sought speaker. Has given keynote presentations at many leading venues. His presentations to diverse audiences combine wit and keen insight into contemporary issues of technology, its impact on society. His lectures often include appearances by Ramona, Ramona, yet his virtual female alter ego, and of course the name of my wife, and other engaging demonstrations of cutting edge technologies that Kurzweil and his teams have developed. It promises to be a whale of a night. Stay right there.
@@ -534,7 +534,7 @@ If it pans out. Now, the only reason I say that is because, again, returning to 
 Not a promise from me, actually.
 
 [00:49:30] Art Bell:  
-Well,
+Well -
 
 [00:49:31] Ray Kurzweil:  
 I mean, there are a lot of bad predictions about the future, and you can find embarrassing predictions that go back many decades and even centuries. But it's important to have a sound methodology for anticipating the technological trends. I mean, in your book, The Quickening, which came out in 1997, you talked about how technology was accelerating -
@@ -693,7 +693,7 @@ There are many genes that play a role in disease. There are genes that play a ro
 So, for now, you pursue it all. I wonder. We've got to take a break here with the bottom of the hour. I wonder if there is, though, the possibility in the near future of that magic bullet, that one moment when a genetic scientist actually manages to turn off the aging process, literally just turn off the aging process, and that's it, baby. You don't get any older. Think how that would change the world, and that could happen in your lifetime.
 
 [01:06:32] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:13] Art Bell:  
 And Ray Kurzweil. His book, along with Dr. Terry Grossman, is Fantastic Voyage: Live Long Enough to Live Forever, and that's what they mean: live long enough to live forever. And as the song says, your tomorrows get here very quickly. So it's something to consider. How about you? Want to live forever?
@@ -702,7 +702,7 @@ And Ray Kurzweil. His book, along with Dr. Terry Grossman, is Fantastic Voyage: 
 All right, Ray. I understand that your book reasonably illustrates to a person how to get to the point where something, some big breakthrough, may occur. How to live long enough to get to that point. But -
 
 [01:08:01] Ray Kurzweil:  
-Right, I mean the subtitle I think is instructive: live long enough
+Right, I mean the subtitle, I think, is instructive: Live Long Enough -
 
 [01:08:05] Art Bell:  
 To live forever.
@@ -726,7 +726,7 @@ And then that'll be a bridge to the third bridge of the nanotechnology revolutio
 Right, but could it come too soon? And I'm - by that I mean, is society, the world, ready for that kind of incredible leap of technology?
 
 [01:09:37] Ray Kurzweil:  
-I don't think it's going to come too soon. I mean, I think it's going to come, you know, in a couple of decades, and that's why it's very important, particularly people our age in their forties, fifties, sixties, seventies, to really be aggressive in taking care of our health, so that we'll be in good shape when these things happen. We'll have other developments that will enable us to provide for a larger population. Nanotechnology, artificial intelligence; these developments will provide for very substantial economic growth.
+I don't think it's going to come too soon. I mean, I think it's going to come, you know, in a couple of decades, and that's why it's very important, particularly people our age in their 40s, 50s, 60s, 70s, to really be aggressive in taking care of our health, so that we'll be in good shape when these things happen. We'll have other developments that will enable us to provide for a larger population. Nanotechnology, artificial intelligence; these developments will provide for very substantial economic growth.
 
 [01:10:11] Art Bell:  
 Ray, could get to the point where somebody who just barely makes it, let's say, and they're 90 years old, and along comes a magic bullet. Would they then probably be frozen at 90, or would regression be possible?
@@ -816,7 +816,7 @@ I think you will see these - this type of research continue.
 I'm sure we will. But specifically with the lines that are banned, how much are we missing out on? How much of a jump might the Chinese, for example, be getting on the United States by having no such prohibitions?
 
 [01:19:13] Ray Kurzweil:  
-I think it's a legitimate issue. I mean, there are overseas the research is continuing at a faster pace in the United States.
+I think it's a legitimate issue. I mean, there are - overseas, the research is continuing at a faster pace than the United States.
 
 [01:19:22] Art Bell:  
 Exactly.
@@ -834,7 +834,7 @@ I think you know, a key issue is the one I got back to, I referred to before, th
 What kind of attitude did you get back? Vibes?
 
 [01:20:20] Ray Kurzweil:  
-Everybody was interested, but
+Everybody was interested, but -
 
 [01:20:22] Art Bell:  
 No?
@@ -885,7 +885,7 @@ All right, you talk a lot about technology, and I want to talk about artificial 
 Well, right now we're in the era of what I call narrow AI. We have hundreds of systems that are as good as people for narrow tasks like detecting credit card fraud or diagnosing an electrocardiogram or blood cell images or flying an airplane, landing an airplane, making financial investment decisions-I mean, I could list a hundred things which people used to do, and which computers now routinely do at - actually at better, equal, or better performance to humans. My date for when computers will have the full range of human intelligence, in which you could interview like you're interviewing me, and really be convinced that you're dealing with a human-like intelligence, which is the Turing test. That's 2029. By that time, we'll have computers that equal or exceed the basic computational capacity of the human brain. We will have completed the reverse engineering of the brain. Because one thing we'll have nanobots, nano robots that can go inside the capillaries of the brain and scan the brain from inside. We'll actually understand the principles of operation of how the brain works.
 
 [01:25:37] Art Bell:  
-You're telling me
+You're telling me -
 
 [01:25:38] Ray Kurzweil:  
 We'll be able to apply that to these very powerful computers.
@@ -906,7 +906,7 @@ And I'm sorry, what year would that be by again?
 2029\. All right, hold tight. We're at the top of the hour. By 2029, I wonder if I'll make it to my first machine interview. Oh, that'd be so cool, wouldn't it? And now, well, he doesn't have a name, but he'll be fascinating for the next three hours. I give you R32, or something I don't know. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:27:44] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:47] Art Bell:  
 In the dark, that's where we do business this night with Ray Kurzweil, and he co-authored a book with another guest we've had on called Dr. Terry Grossman, called Fantastic Voyage. And they mean what they say: live longer, live long enough actually to live forever, live long enough to live forever. Now, human beings are traditionally not interested in things that are going to occur long after they're gone. But listen carefully. What they're saying is, you don't have to be gone if you don't want to be. There are ways, even now, to begin the process to slow that down, and if you do enough, to then bring it to a complete halt in your lifetime.
@@ -960,16 +960,16 @@ Oh boy!
 And it's not going to be a clear distinction. In fact, our you know biological people like you and I are going to become in large measure, non-biological, also.
 
 [01:33:03] Art Bell:  
-So,
+So -
 
 [01:33:03] Ray Kurzweil:  
-So it's not
+So it's not -
 
 [01:33:05] Art Bell:  
 It's not going to be humans against machines. It's going to be the humans are the machines.
 
 [01:33:09] Ray Kurzweil:  
-Right, and we're already enhancing our experiences through our machines. I mean, talk to
+Right, and we're already enhancing our experiences through our machines. I mean, I talked to -
 
 [01:33:14] Art Bell:  
 To a degree.
@@ -1032,19 +1032,19 @@ New ones.
 The next generation of computers, and it only takes you know a few months to do that. Major paradigm shifts like the World Wide Web, which have really transformed things, only took a few years to come into being.
 
 [01:37:22] Art Bell:  
-Ah, I you know I don't know how I feel about what you're describing as possible future where man will take as an evolutionary step a sort of, I don't know, a mating with machines, and it will seem natural. But I can tell you right now, Ray. For example, you're being heard, you know, throughout the entire nation, but just fine, right on through the Bible Belt, Ray. And there's a whole bunch of people there that would have a lot to say about some of the things you've talked about. For example, chips, implanted chips, that sort of thing. They have incredible. I can tell you right now. You give out your email address if you have the cojones to do that, and you'll get some email, and you'll see what I mean. I mean,
+Ah, I you know I don't know how I feel about what you're describing as possible future where man will take as an evolutionary step a sort of, I don't know, a mating with machines, and it will seem natural. But I can tell you right now, Ray. For example, you're being heard, you know, throughout the entire nation, but just fine, right on through the Bible Belt, Ray. And there's a whole bunch of people there that would have a lot to say about some of the things you've talked about. For example, chips, implanted chips, that sort of thing. They have incredible. I can tell you right now. You give out your email address if you have the cojones to do that, and you'll get some email, and you'll see what I mean. I mean -
 
 [01:38:10] Ray Kurzweil:  
 I've been actually, I've dialogued with people from many different kinds of backgrounds, and there actually is not religious opposition or opposition from conservative religious folks, for example, to this FDA implant for people with Parkinson's disease.
 
 [01:38:32] Art Bell:  
-And there is
+And there is -
 
 [01:38:33] Ray Kurzweil:  
-There isn't really opposition to providing
+There isn't really opposition to providing -
 
 [01:38:37] Art Bell:  
-You're saying among those who have
+You're saying among those who have -
 
 [01:38:38] Ray Kurzweil:  
 Brain implants for people who through stroke are paralyzed and can't control their environment.
@@ -1149,7 +1149,7 @@ You know, early on before they've really manifested themselves as disease.
 All right, Ray, we're at the bottom of the hour. Hold on. Ray Kurzweil is my guest. We're going to open the lines. Let you ask questions here shortly. Any of these areas would work fine: artificial intelligence, longevity, which apparently is directly ahead of us. That's really incredible. Can you imagine living long enough? Living long enough to live forever? Would you want to live forever? I think it's an important question.
 
 [01:49:35] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:16] Art Bell:  
 You know me; I'm kind of geeky, so I don't think it's a, I don't know, evil thing or a wicked thing at all. Even turning man ultimately into a man machine might be okay. But I know a lot of people out there think it's wicked indeed. They see these chips and they attach numbers to them, like three sixes. A lot of people like that. Wonder if that might be you. We're going to open the lines for Ray Kurzweil in a moment.
@@ -1188,7 +1188,7 @@ Well, much sooner than that. I mean, by the 2030s, I think, the non-biological p
 And you think it will be as valuable as intellectually and in every other way we can measure?
 
 [01:54:05] Ray Kurzweil:  
-Including emotionally. I mean that these are - we should really come up with a new word because these are not any kind of machine that we've ever met. But that's really the key message. We talk about that some extent in Fantastic Voyage in the Third Bridge. I mean that's what we're really trying to get to-to this era of nanotechnology and artificial intelligence, where we'll have these very powerful technologies. I mean, enabling us to radically extend our longevity is just one implication. We're also going to greatly be able to expand our experiences, for example, through full immersion virtual reality, and also expand our intelligence.
+Including emotionally. I mean that these are - we should really come up with a new word because these are not any kind of machine that we've ever met. But that's really the key message. We talk about that some extent in Fantastic Voyage in the Third Bridge. I mean that's what we're really trying to get to - to this era of nanotechnology and artificial intelligence, where we'll have these very powerful technologies. I mean, enabling us to radically extend our longevity is just one implication. We're also going to greatly be able to expand our experiences, for example, through full immersion virtual reality, and also expand our intelligence.
 
 [01:54:45] Art Bell:  
 Well, again, Ray, how would we protect against a greater intelligence than ourselves deciding that we're indulging self-destructive behavior, and then changing that?
@@ -1362,7 +1362,7 @@ Well, sure, we'll be able to expand human intelligence. I mean, right now we do 
 All right, Ray, hold it right there. We're at the top of the hour. I once heard when you could turn brown eyes blue, then you'd be able to cure AIDS, and that was all wrapped up in the genetic world, I believe.
 
 [02:11:15] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:57] Art Bell:  
 Maybe the big robotic revolution isn't going to happen. Not exactly the way we thought it might in science fiction. Maybe, as Ray Kurzweil is suggesting, I believe we are simply going to take a natural evolutionary leap with machines. We're going to join together with machines, and they will be as human, I guess, as we are in a way. I mean, they will be part of us, so they will be the evolved human being, and that all of this will be a natural, if not inevitable, process ahead of us. I can assure you, though, not everybody agrees with that concept.
@@ -1407,7 +1407,13 @@ That actually has shown not to be consistent with life extension. May actually d
 Support. Okay, that's interesting. Yeah, very interesting.
 
 [02:15:38] Ray Kurzweil:  
-In general, this is not that expensive. But you know, if you have a serious problem, let's say your cholesterol is very high, then you would want to take action, and there are supplements, in fact, that we describe on `rayandterry.com` that can lower your cholesterol. Again, these are not that expensive, and the cost of not doing these things is far higher.
+In general, this is not that expensive. But you know, if you have a serious problem, let's say your cholesterol is very high, then you would want to take action.
+
+[02:15:48] Art Bell:  
+Right.
+
+[02:15:49] Ray Kurzweil:  
+And there are supplements, in fact, that we describe on `rayandterry.com` that can lower your cholesterol. Again, these are not that expensive, and the cost of not doing these things is far higher.
 
 [02:16:02] Art Bell:  
 Can they? Can these supplements do as much as going to a physician and getting? Now, there are a certain number of drugs that are FDA approved now, right, Ray? That will lower your cholesterol.
@@ -1590,7 +1596,7 @@ And they haven't destroyed the effectiveness of it. And we live with both the pr
 Even though - okay, let's - right, nuclear weapons. That's definitely a category. But that aside for a moment, you referred to the fact that I've written a book or two or four actually, and one of them I'm very concerned about, Ray, and that is, if you look at the environmental state of the world, I'm actually far more concerned about that than you know an irrational act of destruction. But you can't rule that out. I'm concerned about I don't know the melting of the North Pole and the changes that are going on right now on our globe. I'm very concerned about that. That's part of the race, you know.
 
 [02:27:20] Ray Kurzweil:  
-All of that is sort of industrial-era pollution. This third stage that we talk about in Fantastic Voyage, nanotechnology, will actually enable us to reverse a lot of that. For example, we'll be able to create solar panels that can actually create all of the energy we need. If we converted 0.07% of the sunlight that falls on the Earth, we could meet all of our energy needs. We can't do that today because solar panels are heavy, expensive, and inefficient. Nanotechnology will enable us to create very inexpensive, very efficient
+All of that is sort of industrial-era pollution. This third stage that we talk about in Fantastic Voyage, nanotechnology, will actually enable us to reverse a lot of that. For example, we'll be able to create solar panels that can actually create all of the energy we need. If we converted 0.07% of the sunlight that falls on the Earth, we could meet all of our energy needs. We can't do that today because solar panels are heavy, expensive, and inefficient. Nanotechnology will enable us to create very inexpensive, very efficient -
 
 [02:27:55] Art Bell:  
 Solar panels.
@@ -1602,7 +1608,7 @@ Solar panels. We will be able to store the energy in nano-engineered fuel cells,
 And Ray, do you think this will occur?
 
 [02:28:13] Ray Kurzweil:  
-And also, nanotechnology can reverse the pollution inside our bodies
+And also, nanotechnology can reverse the pollution inside our bodies.
 
 [02:28:17] Art Bell:  
 Quickly enough? Oh, we have many people saying we are now at peak oil. That may or may not be, but there is going to come a time when we're not going to be able to get as much oil, or the price of it is going to be prohibitive. That's where we're headed. And so, do you see nanotechnology arriving in time to prevent an otherwise catastrophic strike on the economy and more?
@@ -1614,19 +1620,19 @@ Well, we may be past peak oil in terms of very inexpensive access to oil. I mean
 Oh yes.
 
 [02:28:55] Ray Kurzweil:  
-And there's many different types, and it's a long discussion. But you know, there are types that are you know a hundred times greater than the oil we've been using, but they're more expensive to get at, like shale oil and so on. So energy may - energy from fossil fuels will get more expensive gradually, possibly over the next decade or so, but that's actually going to create more pressure to accelerate these new technologies that are renewable.
+And there's many different types, and it's a long discussion. But you know, there are types that are you know, 100 times greater than the oil we've been using, but they're more expensive to get at, like shale oil and so on. So energy may - energy from fossil fuels will get more expensive gradually, possibly over the next decade or so, but that's actually going to create more pressure to accelerate these new technologies that are renewable.
 
 [02:29:24] Art Bell:  
 Well, that's what I'm asking. Do you see them coming along in time?
 
 [02:29:29] Ray Kurzweil:  
-I think so. I mean, we may have some short-term economic pressures because I really see the golden era of nanotechnology-based energy, also nanotechnology in the body that we talk about in Fantastic Voyage. Nanotechnology for manufacturing is probably - is the 2020s. So we do have to, you know, use some other technologies like fossil fuels in the meantime. There are some technologies there as well that will enable us to access some of these more plentiful technologies. For example, coal can be converted into energy without pollution, and there's some demonstration plants to do exactly that. You know, we need to invest more in these new technologies, which I think will you know have very substantial payoff.
+I think so. I mean, we may have some short-term economic pressures because I really see the golden era of nanotechnology-based energy, also nanotechnology in the body that we talk about in Fantastic Voyage. Nanotechnology for manufacturing is probably - is the 2020s. So we do have to, you know, use some other technologies like fossil fuels in the meantime. There are some new technologies there as well that will enable us to access some of these more plentiful technologies. For example, coal can be converted into energy without pollution, and there's some demonstration plants to do exactly that. You know, we need to invest more in these new technologies, which I think will you know have very substantial payoff.
 
 [02:30:18] Art Bell:  
 But it's such a race, Ray. I mean, the Chinese now and the rest of the world rightfully want the kind of comforts and technological level that we have here in the U.S., and they're quickly moving in that direction. The problem is, of course, that with that they're you know running into all of the things that we have, like emissions from vehicles and all the rest of it. So it is indeed a race, and it's going to be interesting to see how that race turns out. Anyway, hold tight, Ray. We're at the bottom of the hour. Ray Kurzweil is my guest, and we're talking about where technology is taking us, and it's really an interesting place, according to Ray. Depending on how you feel about it, it's not a world where robots run everything and do everything for us, like many of us imagined. Not that world, but a world instead where the machines and mankind, in a very natural kind of way, merge, and that is our evolution. Evolution is in our hands. Think about that. We will be our own gods.
 
 [02:33:22] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:15] Art Bell:  
 It is good morning, and here is a kind of an interesting question: Are the designs of nature optimal? Are the designs of nature optimal? Isn't nature perfect? Nature is given to us by God, right? Many believe that, and is it not perfect? Every leaf, detailed beyond imagination, everything just right for the human race to be here. Isn't nature absolutely optimal? Well, in a way, what Ray Kurzweil is saying is no. I think we will ask in a moment.
@@ -1695,7 +1701,7 @@ When we have these very powerful new -
 Yes, but assuming the worst, perhaps it sounds as though you might make the decision not to do that personally.
 
 [02:39:01] Ray Kurzweil:  
-Well, I really would leave it to people's own
+Well, I really would leave it to people's own -
 
 [02:39:04] Art Bell:  
 Understood.
@@ -1779,7 +1785,7 @@ There you are there. Okay.
 I recently read an article about how AIDS - there could be a cure for AIDS on the horizon within the next couple of years, and my grandfather wrote a story a couple of years back, a novel about how AIDS - there was a group within the Catholic Church that were conspiring to eliminate AIDS researching doctors to hold back the vaccine because it was God's way of eliminating the gays. What types of groups do you think are there like this out there?
 
 [02:45:36] Art Bell:  
-Yeah. Okay. Without commenting on that specific allegation,
+Yeah. Okay. Without commenting on that specific allegation -
 
 [02:45:40] Ray Kurzweil:  
 Well, I -
@@ -1788,7 +1794,7 @@ Well, I -
 Ray, surely he's right about one thing: there will be radical groups as these new technologies unfold that will be truly radically opposed to their implementation. And so, how do you comment on that? How do you feel about that?
 
 [02:45:59] Ray Kurzweil:  
-I mean, we have a long history of medical progress, and we've
+I mean, we have a long history of medical progress, and we've -
 
 [02:46:05] Art Bell:  
 And controversy.
@@ -1809,7 +1815,7 @@ Are we devoting sufficient resources right now to that effort, in your opinion?
 Well, we should be devoting more, and I've, you know, I've given testimony to Congress on that. We're actually fairly close to developing some very powerful tools against viral diseases. A side effect of that, a side benefit of doing this, would be making tremendous progress in general against viral diseases. So I think we should accelerate that because it is a race, as you pointed out.
 
 [02:48:26] Art Bell:  
-Okay. First time caller line, you're on the air with Ray Kurzweil. Hello.
+Okay. First-time caller line, you're on the air with Ray Kurzweil. Hello.
 
 [02:48:30] Caller 17:  
 Yes. How you doing?
@@ -1833,7 +1839,7 @@ If you, you know, read our book Fantastic Voyage, you'll find we actually descri
 Now, out of curiosity, these dietary changes that you talk about and the nutritional supplements that you talk about, are they palatable or is the kind of life that you've got to lead nearly a cloistered life? I mean, are you suddenly eating?
 
 [02:50:39] Ray Kurzweil:  
-Actually, it's a very moderate program. This is not radically low carb. It's not radically low fat. We talk about healthy carbs like vegetables, legumes, beans, lentils, and avoiding you know sugars and simple starches. We talk about healthy fats like fish, olive oil, nuts, omega-3 fats and avoiding unhealthy fats like trans fatty acids, excessive saturated fat. So it's really a balanced program. I mean, I love to eat and I eat a lot, and I still remain slim because I eat the right foods and I eat a very diverse diet. And we really provide principles here. We don't say, okay, this is what you're going to have for breakfast on Wednesday, because people have different tastes, different cuisines, and food. It does play a very important part in our lives and our ceremonies and in our satisfaction every day. So we provide a set of you know guidelines and really understanding of the role that nutrition plays in health. And
+Actually, it's a very moderate program. This is not radically low carb. It's not radically low fat. We talk about healthy carbs like vegetables, legumes, beans, lentils, and avoiding you know sugars and simple starches. We talk about healthy fats like fish, olive oil, nuts, omega-3 fats and avoiding unhealthy fats like trans fatty acids, excessive saturated fat. So it's really a balanced program. I mean, I love to eat and I eat a lot, and I still remain slim because I eat the right foods and I eat a very diverse diet. And we really provide principles here. We don't say, okay, this is what you're going to have for breakfast on Wednesday, because people have different tastes, different cuisines, and food. It does play a very important part in our lives and our ceremonies and in our satisfaction every day. So we provide a set of you know guidelines and really understanding of the role that nutrition plays in health. And -
 
 [02:51:42] Art Bell:  
 Okay, Ray, we're at the -
