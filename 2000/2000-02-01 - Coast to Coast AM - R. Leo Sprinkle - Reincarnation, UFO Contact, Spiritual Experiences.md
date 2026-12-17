@@ -1051,7 +1051,7 @@ Yeah, but I've never seen one like this.
 [01:46:07] Art Bell:  
 Ah, the monster is
 
-[01:46:09] Unknown Speaker 5:  
+[01:46:09] Art Bell:  
 Availed.
 
 [01:46:09] R. Leo Sprinkle:  
@@ -1218,7 +1218,7 @@ Yeah, it's getting better. Although years ago, people would say that they were t
 [01:57:14] Art Bell:  
 Feasible,
 
-[01:57:15] Unknown Speaker 6:  
+[01:57:15] Unknown Speaker 5:  
 Huh?
 
 [01:57:16] Art Bell:  
