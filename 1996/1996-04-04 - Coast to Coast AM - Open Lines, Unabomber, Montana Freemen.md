@@ -1237,46 +1237,46 @@ That's right. Well, that was it, Art.
 Okay, thank you very much for the call, and have a good morning. Sure, you've got to know what you're looking at. It really is quite true, and I must tell you, I've had a lot of responses exactly like that. Who first say, "What a bunch of absolute hyped-up baloney," but then they go and they more carefully look at the photographs, particularly the Russians-on photographs, and they say, "Now wait a minute, wait a minute, that shouldn't be there," and that's what, of course, Richard Hoagland has been saying, and why I've had and retained so much interest in the work he's doing. West of the Rockies, you're on the air. Good morning.
 
 [01:56:08] Caller 22 (Ed):  
-Oh, hi, Art. This is the dreaded Ed in Finland, California.
+Oh, hi, Art. This is the dreaded Ed in Sunland, California.
 
 [01:56:12] Art Bell:  
 Yes, sir.
 
 [01:56:13] Caller 22 (Ed):  
-Yeah, about that comet, I don't want to start rumors or anything, but it seems very strange that when HARP is beaming energies out in the space, I wonder if it could be picking up and reflecting the energies back to Earth.
+Yeah, about that comet, I don't want to start rumors or anything, but it seems very strange that when HAARP is beaming energies out into space, I wonder if it could be picking up and reflecting the energies back to Earth.
 
 [01:56:28] Art Bell:  
-I don't believe that HARP is doing anything in the X-ray range.
+I don't believe that HAARP is doing anything in the X-ray range.
 
 [01:56:34] Caller 22 (Ed):  
 How are X-rays produced? Is that like fusion energy or something like that, or?
 
 [01:56:39] Art Bell:  
-Well, just like when you go to the dentist and get an X-ray, those that that's energy in the X, what's called the X band.
+Well, just like when you go to the dentist and get an X-ray, those that that's energy in the X, what's called the X-band.
 
 [01:56:45] Caller 22 (Ed):  
 Mm-hmm. And it's.
 
 [01:56:46] Art Bell:  
-And how it would be produced by a, as I say, I'm not a physicist. How it would be produced by the passing of a comet utterly escapes me, and we have had many comets that have passed without ever detecting anything like X rays? It's really bizarre.
+And how it would be produced by a comet, as I say, I'm not a physicist. How it would be produced by the passing of a comet utterly escapes me, and we have had many comets that have passed without ever detecting anything like X-rays. It's really bizarre.
 
 [01:57:02] Caller 22 (Ed):  
-Let me ask one thing about where you live. You live in Parump?
+Let me ask one thing about where you live. You live in Pahrump?
 
 [01:57:05] Art Bell:  
 Yes.
 
 [01:57:06] Caller 22 (Ed):  
-Okay. Do you know what it means? Are you called Parumpians there, or what? I'm always. I'm curious. It sounds like a Native American name.
+Okay. Do you know what it means? Are you called Pahrumpians there, or what? I'm always. I'm curious. It sounds like a Native American name.
 
 [01:57:14] Art Bell:  
 It is, and it means big water.
 
 [01:57:17] Caller 22 (Ed):  
-Okay. All right. So anyway, maybe the comet is the. I'll give us X rays, and that's something else to be concerned about.
+Okay. All right. So anyway, maybe the comet is the. I'll give us X-rays, and that's something else to be concerned about.
 
 [01:57:27] Art Bell:  
-Thank you very much for the call. I'm not sure whether it's a reason to be concerned. It certainly is something to investigate and wonder about. X rays. X rays. X rays. X rays. There would have to be. I mean, that represents a very significant amount of energy at a great distance. And I'm sitting here, sort of absorbing this information. Apparently, as I also absorb some X-rays and trying to figure it out. And so, anybody out there who can help me out with this? Why would a comet emit X-rays? How would a comet emit X-rays? Where would the energy come from in the passage of a comet to create X-rays? Fascinating. East of the Rockies, you're on the air. Hello.
+Thank you very much for the call. I'm not sure whether it's a reason to be concerned. It certainly is something to investigate and wonder about. X-rays. X-rays. X-rays. X-rays. There would have to be. I mean, that represents a very significant amount of energy at a great distance. And I'm sitting here, sort of absorbing this information. Apparently, as I also absorb some X-rays and trying to figure it out. And so, anybody out there who can help me out with this? Why would a comet emit X-rays? How would a comet emit X-rays? Where would the energy come from in the passage of a comet to create X-rays? Fascinating. East of the Rockies, you're on the air. Hello.
 
 [01:58:28] Caller 23 (Jack):  
 Yes, Jack in Charleston, South Carolina.
