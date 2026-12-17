@@ -36,7 +36,7 @@ Hi, Matt.
 I've just been watching the miniseries Taken on video.
 
 [00:19:55] Art Bell:  
-Oh, Taken. Yes, I too bought the DVD set and watched Taken, and I've got to say, and I'm going to say that Dakota Fanning did the acting job of a little child's lifetime. I had never seen anything like that in my whole life. God, it was incredible.
+Oh, Taken. Yes, I too bought the DVD set and watched Taken, and I've got to say, I've got to say, and I'm going to say that Dakota Fanning did the acting job of a little child's lifetime. I had never seen anything like that in my whole life. God, it was incredible.
 
 [00:20:20] Caller 1 (Matt):  
 Yeah, it's. I was wondering, are you going to have anything on Richard C. Hoagland in the future?
@@ -126,7 +126,7 @@ I know. I - listen. I went out recently and bought a Sony HD camera.
 Mm-hmm.
 
 [00:23:01] Art Bell:  
-And so let me tell you how much I'm waiting for Blu-ray. In other words, right now I'm storing this on the mini tapes.
+And so let me tell you, let me tell you how much I'm waiting for Blu-ray. In other words, right now I'm storing this on the mini tapes.
 
 [00:23:10] Caller 2:  
 Oh yeah, MiniDV, right?
@@ -1529,7 +1529,7 @@ Right.
 I would take it that your view on why Brazil has lots of flex vehicles and we have very few leads right up to the top. Yes.
 
 [01:42:21] Howard Bloom:  
-Well, not necessarily. I don't think there's necessarily conspiratorial thing going on here. But
+Well, not necessarily. I don't think there's necessarily a conspiratorial thing going on here. But
 
 [01:42:26] Art Bell:  
 I didn't say that.
@@ -1864,7 +1864,7 @@ Who do you think ultimately will make the decision-the hardcore decision? Will i
 Private industry thing.
 
 [02:00:38] Art Bell:  
-Is money going to drive the whole thing? In other words, once price of energy goes up to a certain point, it's all automatic.
+Is money going to drive the whole thing? In other words, once the price of energy goes up to a certain point, it's all automatic.
 
 [02:00:44] Howard Bloom:  
 It's money, and it's idealism because as I said, it's a tidal wave. There are hundreds of companies involved with this. Richard Branson has started a company called Virgin Fuels.
@@ -2323,7 +2323,7 @@ Right.
 American awareness is going to jump up several levels. I can promise you that.
 
 [02:20:23] Howard Bloom:  
-Well, there's a tricky thing there, and that's a whole different subject for another time. But there have been 144 mass extinctions on this planet long before there were human beings, and long before we were turning out carbon dioxide. And the lesson of that is we have to become adaptable, change no matter what, because nature's going to throw it at us if we don't throw it at ourselves.
+Well, there's a tricky thing there, and that's a whole different subject for another time. But there have been 144 mass extinctions on this planet long before there were human beings, and long before we were turning out carbon dioxide. And the lesson of that is we have to become adaptable to change no matter what, because nature's going to throw it at us if we don't throw it at ourselves.
 
 [02:20:42] Art Bell:  
 Well, nature has begun to throw it at us, Howard. It is just a matter of when people stop buying the well. It's just a freakish peak of all peaks and valleys. There is a real weather change going on, Howard,
@@ -2374,7 +2374,7 @@ Border situation. America's great strength in the world. Look, we all know that 
 I really would be hard pressed to argue with that. I really do agree with that, and I know there's a big, angry movement right now with regard to the borders, but what you say has great merit, and I don't think that a nation can afford to just sort of stick its head into the sand. And if it does, then others will race right by it.
 
 [02:23:31] Howard Bloom:  
-Well, the last time that people tried sticking their heads in the sand in a big way was about 600 A.D. And you know what happened as a result? Something called the Dark Ages, and it was horrible. Half of the population of Europe died because everybody decided to be enclosed and safe.
+Well, the last time that people tried sticking their heads in the sand in a big way was about 600 A.D. And do you know what happened as a result? Something called the Dark Ages, and it was horrible. Half of the population of Europe died because everybody decided to be enclosed and safe.
 
 [02:23:50] Art Bell:  
 Well, remember the bird flu. First-time caller line, you're on the air with Howard Bloom. Hello.
@@ -2506,7 +2506,7 @@ Well, about two weeks ago, when I discovered that this is an avalanche about to 
 Yeah, we're almost out of time.
 
 [02:29:31] Howard Bloom:  
-Yeah, in so many different directions, it's pulling people together and pulling together a coalition of all of these hundreds of companies that are involved, so we can push this through like crazy.
+Yeah, in so many different directions, it's pulling people together and pulling together a coalition, a coalition of all of these hundreds of companies that are involved, so we can push this through like crazy.
 
 [02:29:41] Art Bell:  
 All right, caller, a yes or no answer. Your business model that you wrote up -
