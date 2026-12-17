@@ -1465,7 +1465,7 @@ He sure has.
 [01:28:35] Jane Bell:  
 I don't think I'm in that category. Category.
 
-[01:28:38] Unknown Speaker 4:  
+[01:28:38] Caller 9 (Tim):  
 Well,
 
 [01:28:39] Caller 9 (Tim):  
@@ -1928,13 +1928,13 @@ How are you? Hi.
 [01:41:35] Caller 19:  
 I'm calling from Springfield, Illinois, home of a balmy negative 22 degrees.
 
-[01:41:38] Unknown Speaker 5:  
+[01:41:38] Jane Bell:  
 Oh my goodness.
 
 [01:41:40] Caller 19:  
 I'm going to put on shorts and a tank top. Two questions for you if I could.
 
-[01:41:46] Unknown Speaker 6:  
+[01:41:46] Unknown Speaker 4:  
 Sure.
 
 [01:41:47] Caller 19:  
@@ -2057,7 +2057,7 @@ Hi, Charlie.
 [01:45:43] Caller 21 (Charlie the Terrible):  
 Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing: I don't understand. What kind of an egomaniac, knuckle-dragger would bring his mother on a radio talk show? I mean, but anyway, let me ask. Let me ask you a question here.
 
-[01:46:02] Unknown Speaker 7:  
+[01:46:02] Unknown Speaker 5:  
 Sure.
 
 [01:46:03] Caller 21 (Charlie the Terrible):  
@@ -2081,7 +2081,7 @@ Right. This is actually a reunion of what?
 [01:46:44] Jane Bell:  
 About ten or twelve years, something like that.
 
-[01:46:46] Unknown Speaker 8:  
+[01:46:46] Unknown Speaker 6:  
 Right.
 
 [01:46:46] Jane Bell:  
@@ -2351,7 +2351,7 @@ She's a wonderful cook. I mean, really.
 [01:55:12] Caller 28 (Ken):  
 I know it's a it's a question that's pretty far out, but it's one of those things where you know how it is though. Mother's always important, no matter what, right? Oh,
 
-[01:55:24] Unknown Speaker 9:  
+[01:55:24] Unknown Speaker 7:  
 Well,
 
 [01:55:25] Caller 28 (Ken):  
@@ -2368,7 +2368,7 @@ Oh well, you sure said it, and you can take that one to the bank. All right, tha
 
 Okay, I'm Art Bell, and I'm with my mom. It's first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
 
-[01:55:54] Unknown Speaker 10:  
+[01:55:54] Unknown Speaker 8:  
 Listen.
 
 [01:56:05] Art Bell:  
@@ -2900,7 +2900,7 @@ Yeah, I kind of notice that.
 [02:09:35] Art Bell:  
 Yeah, it it really is true. Actually, they are they are seasoning. Sometimes they're like some of the red peppers that I grew out here. You bite. Thank you very much for the call.
 
-[02:09:50] Unknown Speaker 11:  
+[02:09:50] Unknown Speaker 9:  
 Yeah.
 
 [02:09:51] Art Bell:  
@@ -3956,7 +3956,7 @@ I think that's a woman.
 [02:41:22] Art Bell:  
 Listen, that radio's got to go off or we're. Oh, turn it off.
 
-[02:41:28] Unknown Speaker 12:  
+[02:41:28] Unknown Speaker 10:  
 Okay. Well.
 
 [02:41:31] Caller 54 (Gloria):  
