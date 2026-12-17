@@ -11,7 +11,7 @@ Is going to be here on the internet, and then in the second hour, I'm really goi
 Hi, Art. It's a pleasure to be back.
 
 [00:02:25] Art Bell:  
-Good to have you. They call you the old man of the internet. You know, I've had a number of emails lately, Lauren, that refer to me as a legend of radio, and
+Good to have you. They call you the old man of the internet. You know, I've had a number of emails lately, Lauren, that refer to me as a legend of radio, and -
 
 [00:02:37] Lauren Weinstein:  
 Yeah, I think we need to get these euphemisms fixed.
@@ -38,7 +38,7 @@ There actually are. The whole point really is that there are people who are real
 Well, let's look at it a little bit. Now we have blogs. I notice, you know, Fox News, CNN, they're starting to read the blogs. They're reporting them as news. So the internet is beginning to be where it's really happening. Now, here's a question for you, Lauren. If somebody slanders somebody else or commits libel, is it more difficult these days or now easier for it to become actionable if it occurred on the internet?
 
 [00:04:23] Lauren Weinstein:  
-Well, the interesting part of that question is, can you find the person who committed the act or the you know the supposedly
+Well, the interesting part of that question is, can you find the person who committed the act or the, you know, the supposedly -
 
 [00:04:34] Art Bell:  
 For the sake of this argument, let's say we can.
@@ -110,7 +110,7 @@ Here's the other hand of this. It's very important that attempts to prevent pira
 That prohibit it.
 
 [00:08:13] Lauren Weinstein:  
-Well, there have been
+Well, there have been proposals.
 
 [00:08:15] Art Bell:  
 Well, why is that not fair? Why is that not fair? I mean, why is it not fair for the artists and those who represent them to try and make deals with the distributors of machines that copy this stuff to prohibit it? That would seem kind of like a fair thing to do on their side.
@@ -143,7 +143,7 @@ Right.
 So they do accelerated testing, which attempts to simulate being around for all those years. And it's starting to turn out, both for CDs and DVDs, that depending on a lot of factors, how they're stored, the humidity, the temperature, all kinds of things like that, they can deteriorate. So people feel well, they not only should they have a right to be able to back up that material, but they should have a right to watch it on more than one TV in their house. For example, once they figure they've bought it, they should be able to maybe watch it on their television or watch it on their digital computer system and watch it on that screen. And most of these copy protection systems that have been proposed would prevent that. In some cases, they would even have locked the DVD to a particular player. So you can see that it's you can it's all this stuff seems easy at the start, but once you get into the detail, devil in the details, right?
 
 [00:11:00] Art Bell:  
-Yeah, I get it. But I just got so much sympathy for the people who pour their lives into the creativity that are these things, and they have some right to be compensated for that and not to be ripped off. I mean, it's an-
+Yeah, I get it. But I just got so much sympathy for the people who pour their lives into the creativity that are these things, and they have some right to be compensated for that and not to be ripped off. I mean, it's an -
 
 [00:11:14] Lauren Weinstein:  
 Yeah.
@@ -164,13 +164,13 @@ You can drive away consumers if you try. If consumers start to feel that they're
 Okay, let's for a second move away from the movies and DVDs, and let's go back to music for a second. There has been a big drive now to allow downloading of music at a very reasonable fee, like you know, I don't know, $0.90 a song or $0.99, whatever it is. That's really reasonable, and is it working?
 
 [00:12:27] Lauren Weinstein:  
-To some degree, it is, but as with everything else, there's a lot of interesting corporate interplay involved. So, for example, while Apple iTunes, which is the eight hundred pound gorilla in that space,
+To some degree, it is, but as with everything else, there's a lot of interesting corporate interplay involved. So, for example, while Apple iTunes, which is the 800-pound gorilla in that space,
 
 [00:12:43] Art Bell:  
 Right.
 
 [00:12:43] Lauren Weinstein:  
-Charges a flat ninety nine cents for basically all music. They are under a lot of pressure to change that pricing scheme by the by many of the record labels who want them to charge more. And Apple is concerned. Well, if we charge too much more, then this model will start to fall apart and then back to people trying to do it with piracy again.
+Charges a flat $0.99 for basically all music. They are under a lot of pressure to change that pricing scheme by the by many of the record labels who want them to charge more. And Apple is concerned. Well, if we charge too much more, then this model will start to fall apart and then back to people trying to do it with piracy again.
 
 [00:13:05] Art Bell:  
 Exactly. I was just wondering how far we had come in putting a dent in piracy by making it so reasonable.
@@ -203,7 +203,7 @@ Yeah.
 People are going to move back toward the illegal side again. It's also changing some other aspects, like when you can buy songs a la carte, it kind of threatens certain aspects of the whole album.
 
 [00:14:53] Art Bell:  
-Well, the reason I wanted to separate the music and the movies is because in with the music, I think they can come up with and maintain a model that will, you know, move people, most people, away from piracy, or enough people away. In the case of a motion picture, they're so damn expensive that I don't think they're going to get a model that's going to prevent piracy. Even though, I must say, I know people who have downloaded movies, and it's a pain in the butt. It's long. It takes tremendous amount amounts bandwidth, and then you got to put it all together. It's not even worth it from my point of view. I mean, twenty bucks for a DVD or whatever. Who cares from my point of view? But still, many will do it.
+Well, the reason I wanted to separate the music and the movies is because in with the music, I think they can come up with and maintain a model that will, you know, move people, most people, away from piracy, or enough people away. In the case of a motion picture, they're so damn expensive that I don't think they're going to get a model that's going to prevent piracy. Even though, I must say, I know people who have downloaded movies, and it's a pain in the butt. It's long. It takes tremendous amount amounts bandwidth, and then you got to put it all together. It's not even worth it from my point of view. I mean, 20 bucks for a DVD or whatever. Who cares from my point of view? But still, many will do it.
 
 [00:15:32] Lauren Weinstein:  
 Right, and but from the industry standpoint, I think there's a realization that's only sort of a temporary condition because the real difference between music and movies, in terms of how hard it is to download it or to make an illegal copy is just the number of bits. Otherwise, it's the same stuff. And as people do have faster broadband connections, as they have bigger and bigger hard disks, we're going to reach a point in the very near future for those who haven't reached it already, where it'll be just as easy to download a movie in, say, you know, a year or two, as it was to download a CD a year ago.
@@ -254,7 +254,7 @@ These studios are kind of taking sides on it, and some of them are trying to hed
 Yeah, I'm watching the battle. What do you think?
 
 [00:19:34] Lauren Weinstein:  
-I well, it's I think it may end up being driven by hardware availability. So, like the Xbox that Microsoft put out is probably going to drive some of this.
+I - well, it's - I think it may end up being driven by hardware availability. So, like the Xbox that Microsoft put out is probably going to drive some of this.
 
 [00:19:46] Art Bell:  
 So does that mean Sony wins?
@@ -281,7 +281,7 @@ Oh yeah.
 Well, how much you want to spend?
 
 [00:21:07] Art Bell:  
-Well-
+Well -
 
 [00:21:08] Lauren Weinstein:  
 The first ones are going to be, as always, those things are going to be really expensive.
@@ -296,7 +296,7 @@ Probably within the next year or two.
 Oh baby.
 
 [00:21:18] Lauren Weinstein:  
-But they're going to be they're going to be expensive.
+But they're going to be expensive.
 
 [00:21:20] Art Bell:  
 Well, of course they're going to be expensive.
@@ -314,7 +314,7 @@ A true conundrum.
 Oh man, big one. What do you think?
 
 [00:22:03] Lauren Weinstein:  
-Well, I think, like most other things, it's a matter of balance. You need to balance the competing issues in a way that makes sense, without going too far off in one direction or another. If you if you're if you go too far in one way, you're not going to catch the bad guys. Perhaps.
+Well, I think, like most other things, it's a matter of balance. You need to balance the competing issues in a way that makes sense, without going too far off in one direction or another. If you go too far in one way, you're not going to catch the bad guys. Perhaps.
 
 [00:22:21] Art Bell:  
 Yeah.
@@ -350,13 +350,13 @@ And primarily, I think the view is from Congress certainly that if there was app
 But it's getting so damn complicated and convoluted with the technology involved that I don't know how the people assigned oversee do their job.
 
 [00:23:48] Lauren Weinstein:  
-Well, well, the technology can help to solve those problems, just like it creates them in some cases. Remember, you don't always oversight doesn't necessarily mean real time.
+Well, well, the technology can help to solve those problems, just like it creates them in some cases. Remember, you don't always - oversight doesn't necessarily mean real time.
 
 [00:24:00] Art Bell:  
-You mean the minutia of monitoring what they're doing, right?
+You mean the minutiae of monitoring what they're doing.
 
 [00:24:04] Lauren Weinstein:  
-And in a lot of cases, what oversight means is having appropriate reporting so that you can judge to what extent what's been going on was proper and didn't go too far.
+Right. And in a lot of cases, what oversight means is having appropriate reporting so that you can judge to what extent what's been going on was proper and didn't go too far.
 
 [00:24:15] Art Bell:  
 Yeah, oversight also has to look at whether the reporting is even accurate.
@@ -452,16 +452,16 @@ I did it again. But seriously, I mean it's real. Right now, there's a big contro
 Really?
 
 [00:33:07] Lauren Weinstein:  
-Yeah. There's actually a video of that on the `Vortex.com` site.
+Yeah. There's actually a video of that on the `vortex.com` site.
 
 [00:33:10] Art Bell:  
-Really? Oh, that'd be worth seeing. That's `Vortex.com`. Right.
+Really? Oh, that'd be worth seeing. That's `vortex.com`.
 
 [00:33:15] Lauren Weinstein:  
-And I had a real, real pleasant time there, and we talked about all these kinds of internet issues. And I tried to make the point that it's not enough to not do evil. Google has a saying that don't be evil. And I think they really try to do that. But the problem is that once you start getting the business concerns tied in there, it can be very difficult to determine what's evil and what's not. Their argument is well, giving people access to information in China, at least to a certain extent, is better than them not having any at all.
+Right. And I had a real, real pleasant time there, and we talked about all these kinds of internet issues. And I tried to make the point that it's not enough to not do evil. Google has a saying that don't be evil. And I think they really try to do that. But the problem is that once you start getting the business concerns tied in there, it can be very difficult to determine what's evil and what's not. Their argument is well, giving people access to information in China, at least to a certain extent, is better than them not having any at all.
 
 [00:33:48] Art Bell:  
-I and that's kind of the way the U.S. government also looks at China in many different contexts. And I sort of agree with that. I mean, we're going to slide China slowly in the direction of democracy, and I think that certainly is happening on the capitalist side of things, if not politically yet. There's even movement politically, really.
+I - and that's kind of the way the U.S. government also looks at China in many different contexts. And I sort of agree with that. I mean, we're going to slide China slowly in the direction of democracy, and I think that certainly is happening on the capitalist side of things, if not politically yet. There's even movement politically, really.
 
 [00:34:09] Lauren Weinstein:  
 So it's a valid argument. On the other hand, at some point, many observers say you have to take an ethical stand because in a lot of cases, what's happened with China is people have been jailed for long periods of time because they say things that to most of the Western world would be completely reasonable things to say. So there is concern when companies get too far into bed in these situations. Like I said, it's not black and white. These are complicated situations. I personally think that Google went too far in this case with actually setting up a Chinese Google that obeys what the Chinese say.
@@ -470,7 +470,7 @@ So it's a valid argument. On the other hand, at some point, many observers say y
 Yeah.
 
 [00:34:50] Lauren Weinstein:  
-On the other hand,
+On the other hand -
 
 [00:34:52] Art Bell:  
 It was probably that or Google gone.
@@ -581,7 +581,7 @@ Okay. I read in your book that your husband was a skeptic. In fact, he really di
 That's absolutely correct. Was absolutely positive there was no afterlife.
 
 [00:41:53] Art Bell:  
-Oh, oh, that's different. Absolutely positive. Now, how did he get? Can you explain to me how he could have been absolutely positive?
+Oh, oh, that's different. Absolutely positive. Now, how did he get - Can you explain to me how he could have been absolutely positive?
 
 [00:42:04] Dianne Arcangel:  
 I cannot explain it to you. He just was sure. However, he was the biggest supporter of my work from everyone I knew. He supported it more than anyone because he saw the difference in believing and in not believing.
@@ -647,7 +647,7 @@ Well, that too is interesting. You're injecting sort of the possibility that con
 I see. I don't know. I don't know how long. I believe some people reincarnate. However, it doesn't seem that everyone does. This is. I'll tell you. We are so much just on the cutting edge of trying to understand what afterlife encounters are, what survival is, what consciousness is. I mean, we're just now beginning to understand the brain. Well, the mind is so much. Oh, it's fast in comparison.
 
 [00:45:40] Art Bell:  
-Boy, I'm with you on that. We're moving into areas of consciousness research and all the rest of it that are probably going to meet up with-I don't know what scientists are talking about with regard to other dimensions and all sorts of things. It's like the whole world is ahead of us and open in this area, and it's and finally we're beginning to move into it and investigate it, and it's sort of coming out of the closet a little bit. So there are some exciting things happening. Do you imagine, Dianne, that one day communication with consciousness not encased in a physical body will be possible?
+Boy, I'm with you on that. We're moving into areas of consciousness research and all the rest of it that are probably going to meet up with - I don't know what scientists are talking about with regard to other dimensions and all sorts of things. It's like the whole world is ahead of us and open in this area, and it's and finally we're beginning to move into it and investigate it, and it's sort of coming out of the closet a little bit. So there are some exciting things happening. Do you imagine, Dianne, that one day communication with consciousness not encased in a physical body will be possible?
 
 [00:46:22] Dianne Arcangel:  
 I don't know. I would like to think that it is. And when we say we're just at this cutting edge, an example of that is that I did a five-year international study. Now, I had heard about afterlife encounters and how healing they were and how comforting they were, but when I said I want to know specifically how comforting, what do they do? How does it help with the grief? I turned to my colleagues in the paranormal field, in the psychology field, and bereavement. We looked through all the literature, and not one study had ever been done that focused on specifically are they comforting? How do they help grief? That's why I turned and began doing my study.
@@ -680,7 +680,7 @@ The witness then proves that later. I'll give you an example. In my book, Beverl
 My God.
 
 [00:48:20] Dianne Arcangel:  
-They went inside, sat down in her living room. They began telling her the problem was that Tommy was murdered, but then his body was transported. They said, " No crime scene, no witnesses, no suspects." Said, " There's nothing we can do. This will probably be a cold case." Well, Beverly began crying, of course, and saying, " Tommy, Tommy, who would do this to you?" She said, " Overhead, the chandelier in her living room shuddered and vibrated so violently that the police, at one time, stopped her. They were afraid that a fire was going to break out. They continued. All right, still, like I said, no, no suspects, nothing they could do. Cold case. The day after the funeral, Beverly's relatives were still there. She called the police department. They said, ' We're sorry. There's just not anything we can do. We don't have any kind of crime scene. Nothing.' That morning, Tommy came to his mother, said, ' Mom, Mom, hurry! Wake up! Wake up! You'll find my blood in the snow at Washington and St. James Place. But you've got to go right now. It's going to melt. Chris Beverly went running down the stairs. Her family thought she was crazy with grief, but she insisted. They drove to the exact site where Tommy said his blood would be found in the snow, and there it was melting exactly like he said.
+They went inside, sat down in her living room. They began telling her the problem was that Tommy was murdered, but then his body was transported. They said, "No crime scene, no witnesses, no suspects." Said, "There's nothing we can do. This will probably be a cold case." Well, Beverly began crying, of course, and saying, "Tommy, Tommy, who would do this to you?" She said overhead, the chandelier in her living room shuddered and vibrated so violently that the police, at one time, stopped her. They were afraid that a fire was going to break out. They continued. All right, still, like I said, no, no suspects, nothing they could do. Cold case. The day after the funeral, Beverly's relatives were still there. She called the police department. They said, ' We're sorry. There's just not anything we can do. We don't have any kind of crime scene. Nothing.' That morning, Tommy came to his mother, said, ' Mom, Mom, hurry! Wake up! Wake up! You'll find my blood in the snow at Washington and St. James Place. But you've got to go right now. It's going to melt. Chris Beverly went running down the stairs. Her family thought she was crazy with grief, but she insisted. They drove to the exact site where Tommy said his blood would be found in the snow, and there it was melting exactly like he said.
 
 [00:49:46] Art Bell:  
 Wow.
@@ -716,10 +716,10 @@ And that's just a quick overview of her story. Just, I mean, it went on and on a
 All right, here's something I want to ask you about. There are Buddhists, for example, who believe that if a loved one dies, that you have some number of days, maybe twenty, twenty-one days, in order to concentrate hard on this person and invite their spirit into you. And the reason I'm mentioning this is because there are many who think that when somebody passes, that their spirit is more connected to Earth, you know, for a some period of time, some relatively short period of time before they move on more reasonably. Do you believe that?
 
 [00:52:45] Dianne Arcangel:  
-Well, there's part of that and part of that I don't. I do not believe that there are Earth-bound spirits, and that strictly comes from my research. In over my ten thousand case studies, I have never had one report of an apparition who was Earth-bound, who was stuck here.
+Well, there's part of that and part of that I don't. I do not believe that there are Earth-bound spirits, and that strictly comes from my research. In over my 10,000 case studies, I have never had one report of an apparition who was Earth-bound, who was stuck here.
 
 [00:53:05] Art Bell:  
-Well, okay, but now
+Well, okay, but now -
 
 [00:53:07] Dianne Arcangel:  
 What you're saying is different. You're saying they're inviting them in.
@@ -758,10 +758,10 @@ It is up.
 So what? What about traditional biblical hell and the trip down?
 
 [00:54:38] Dianne Arcangel:  
-You know, in here again, it's just in my case studies of over ten thousand, I have never found anything negative, anything hellacious, anything other than positive, love, light, healing. In fact, I had a call this afternoon. Somebody found from your website called me and said, "How can I get in touch with my mom? I've just begged, I've pleaded, I've tried everything I can to get her to come in and see me." But you know what? They're so used to love, light, peace, and joy, they won't come down to anything that's what they consider grasping or clinging. They're not used to that. They're only used to positive, love, light, peace.
+You know, in here again, it's just in my case studies of over 10,000, I have never found anything negative, anything hellacious, anything other than positive, love, light, healing. In fact, I had a call this afternoon. Somebody found from your website called me and said, "How can I get in touch with my mom? I've just begged, I've pleaded, I've tried everything I can to get her to come in and see me." But you know what? They're so used to love, light, peace, and joy, they won't come down to anything that's what they consider grasping or clinging. They're not used to that. They're only used to positive, love, light, peace, and joy.
 
 [00:55:25] Art Bell:  
-Okay, so you conclude then from ten thousand studies that there is no hell.
+Okay, so you conclude then from 10,000 studies that there is no hell.
 
 [00:55:32] Dianne Arcangel:  
 I have not found a hell.
@@ -797,7 +797,7 @@ I've interviewed him.
 Sure, he's a biologist from London. He joined me. We just want to stamp out this cycle
 
 [00:58:23] Art Bell:  
-And replace it with-
+And replace it with -
 
 [00:58:25] Dianne Arcangel:  
 Replace it with the truth. The truth is, afterlife encounters are normal; they're healthy, and if the public can just understand that, we can change world view. Then everyone can talk about them openly, honestly, because the fact is they bring healing to everyone, not just the bereaved.
@@ -836,7 +836,7 @@ Sure, break down the wall, get the money. Well, Charles said, Yeah, I can't do s
 Stay good and close to the phone for me. Okay. So, yeah, this is impressive stuff. Something that only the person who had passed away could possibly know, and a secret they held, like where money's stored or stashed or something. Yeah.
 
 [01:01:04] Dianne Arcangel:  
-Right, and I mean, and, Art, I had probably I don't know, maybe two hundred cases in my files with money hidden in the rafters, hidden in the basement, hidden in jars. But what attracted me to this account was number one, Murphy. I mean, he wore overalls that were holey and shirts that were just-you would never dream he had a dime. So I went over and talked to Charles, interviewed him and his wife. Now Jean, his wife, said Charles would not have ever told anybody about this. Never.
+Right, and I mean, and, Art, I had probably I don't know, maybe 200 cases in my files with money hidden in the rafters, hidden in the basement, hidden in jars. But what attracted me to this account was number one, Murphy. I mean, he wore old overalls that were holey and shirts that were just-you would never dream he had a dime. So I went over and talked to Charles, interviewed him and his wife. Now Jean, his wife, said Charles would not have ever told anybody about this. Never.
 
 [01:01:41] Art Bell:  
 I can believe that, sure.
@@ -851,7 +851,7 @@ All right. Now, did Murphy know him?
 Murphy had been his boss at one time. Charles went over and would just help him around the store.
 
 [01:01:58] Art Bell:  
-All right. So there was a relationship. There was a-
+All right. So there was a relationship. There was a -
 
 [01:02:02] Dianne Arcangel:  
 Relationship.
@@ -890,7 +890,7 @@ It is later identified.
 Okay.
 
 [01:04:03] Dianne Arcangel:  
-Let me think. Okay, one example is also in the book, and this again is a very quick synopsis. Debbie Fancher is a high school teacher here in Houston. She called me one morning, told me that she was having this dream of this young girl, beautiful, beautiful young girl, a teenager, and the teenager kept saying, " Tell my dad not to feel guilty. Be sure and go tell my dad not to feel guilty. Debbie said, " The problem is, I don't think it's a dream, and have a horrible, horrible feeling it's an apparition. But I don't know who this girl is." Debbie and I talked back and forth, back and forth. Finally, she said, " The only teenager that she knew had even been sick was her high school principal's daughter. But he was brand new to the school. She knew nothing about him except." Somebody mentioned that his daughter was sick. She had some type of infection, but no big deal. Debbie said, " I said, well, can you go back to school and don't ask if the daughter died, but can you say how is the principal's daughter doing?"
+Let me think. Okay, one example is also in the book, and this again is a very quick synopsis. Debbie Fancher is a high school teacher here in Houston. She called me one morning, told me that she was having this dream of this young girl, beautiful, beautiful young girl, a teenager, and the teenager kept saying, "Tell my dad not to feel guilty. Be sure and go tell my dad not to feel guilty." Debbie said, "The problem is, I don't think it's a dream, and I have a horrible, horrible feeling it's an apparition. But I don't know who this girl is." Debbie and I talked back and forth, back and forth. Finally, she said the only teenager that she knew had even been sick was her high school principal's daughter. But he was brand new to the school. She knew nothing about him except somebody mentioned that his daughter was sick. She had some type of infection, but no big deal. Debbie said - I said, "Well, can you go back to school and don't ask if the daughter died, but can you say, 'How is the principal's daughter doing?'"
 
 [01:05:10] Art Bell:  
 Sure.
@@ -944,7 +944,7 @@ Was resuscitated, brought back.
 Okay, that definitely qualifies.
 
 [01:09:26] Dianne Arcangel:  
-So-
+So -
 
 [01:09:26] Art Bell:  
 I'm not sure how can you come back from that, knowing that you physically did die, and you had an experience that you could probably relate to us. I'm sure in great detail, which included talking to God. I mean that would seem fairly strong evidence that would give you quite a bit of faith regarding afterlife.
@@ -1095,7 +1095,7 @@ And you know, that makes me wonder, Dianne, how many people like this lady who w
 You would be amazed at how many there are out there. Art, we have them in our program. Of course, we're totally confidential. No names are released, and we have a number in our program. They do not want to be known. They do not want their name released in the public to the media anywhere.
 
 [01:29:42] Art Bell:  
-Right,
+Right.
 
 [01:29:42] Dianne Arcangel:  
 But yet they want to help with the research so we can understand more. Why are they getting these messages? How are they coming across? What's going on the other side? So many questions we have that they can answer.
@@ -1146,7 +1146,7 @@ He brought in people, the top researchers in every area of survival, was the top
 I'm very very well aware of that. I chewed up this whole half hour, Dianne. Hold tight. One thing more that I want to get in here because I think it's important and relevant, and Dianne can certainly comment on it. Dianne Arcangel is my guest. She has worked with the best in this field in the world, really, including just over the hill here in Las Vegas, the best in the world. You know, NIDS and on and on, Kübler-Ross, on and on, just the best. So you're hearing the real McCoy here. There is one other occurrence, so I'll just toss it in. It's very quick, and I always liked a cold house-not cool, but at least down to 68 degrees, particularly when I work and, as in being on the air here, if you can call that work. And Ramona would always complain that it's too damn cold. She didn't like cold at all. You got to remember, she was born in Hawaii, raised in Southern California, so she didn't like the cold. But I always had to have it cool, and enjoyed the cool. Always, just a way of life with me. And within a few days of her passing, on two separate occasions, I began to get these horrible, deep chills. Now, maybe it's just a physical manifestation of grieving. I have no idea. But I, when I say horrible deep chills, I mean I went in and pumped the heat in this house up to about seventy-five or six degrees, which for me is almost intolerably warm. And I was still get this. I was I had two instances in which such a deep chill came to me that the only thing that relieved it was going in and turning on the shower, hot water, and getting in the shower and just letting it beat on my head and just standing in the shower or sitting in the shower and letting hot water beat on me until these chills would leave. Now, is it possible that it was just you know a part of the grieving process? Of course it is. Is it possible that Ramona was close, and I was feeling what many people have felt when there are spirits close to them? And I think, of course, it's possible. I mean, I'm telling you, Dianne, that's so impossible for me because I'm always wanting it a little bit cooler. Is just it's never happened to me before, and this was this occurred twice within the first week of her passing, Dianne.
 
 [01:35:03] Dianne Arcangel:  
-All right. Let me ask you this: Did you get a sense, or any, I would say even beyond a shadow of a doubt, that she was there? Or
+All right. Let me ask you this: Did you get a sense, or any, I would say even beyond a shadow of a doubt, that she was there? Or -
 
 [01:35:15] Art Bell:  
 I had a very strong sense she was there. Yes, I didn't see any apparition, I didn't get any message, but I had an extremely strong feeling that she was there.
@@ -1176,7 +1176,7 @@ Did you by any chance?
 You know, I don't. I don't know that I noticed that. I was so freaked out, to be honest with you. I as I said, I just turned on the shower and went in there until and made it hot. It was, but I had a very very strong sense that she was here, and you know, so that brings me back again to this. When somebody has just passed, is there appears to be a greater likelihood that they will make an attempt at contact? That it's very desperate to them to make contact, and there's sort of a window when they can, and then maybe they can't later. Or do you not believe that?
 
 [01:37:26] Dianne Arcangel:  
-I don't believe that, and again, it goes back to my research and what I found is in doing the first study that I did, which was a five-year international study, which over three thousand people submitted their surveys to me. What I recognized was a pattern. Art, some of these encounters had taken place forty, fifty years ago, and yet they were still rated on the highest scale for comfort, and the people said they remembered them as if they happened yesterday.
+I don't believe that, and again, it goes back to my research and what I found is in doing the first study that I did, which was a five-year international study, which over 3,000 people submitted their surveys to me. What I recognized was a pattern. Art, some of these encounters had taken place 40, 50 years ago, and yet they were still rated on the highest scale for comfort, and the people said they remembered them as if they happened yesterday.
 
 [01:37:59] Art Bell:  
 Okay.
@@ -1197,7 +1197,7 @@ Yeah, absolutely.
 And I really am just so glad that you did take something to kind of take the edge off.
 
 [01:39:57] Art Bell:  
-The funny-
+The funny -
 
 [01:39:57] Dianne Arcangel:  
 I believe that. I mean, if we can make it beyond that point, great.
@@ -1278,7 +1278,7 @@ Yes.
 And it's very much ghost-like. And we've had many discussions about. Well, is this a current, contemporary kind of thing where there's actual responses to things being said, or is it sort of like a big tape loop, and sort of the psychic energy that's left over from whoever was there? I mean, you would be shocked. For example, they go into a prison and they, you know, they hear very violent, terrible things from these entities or whatever they are. And so, I kind of, I'm with you. I think that it's some sort of leftover, or it seems like some sort of leftover energy.
 
 [01:45:52] Dianne Arcangel:  
-Well, and I'll tell you a really good person to talk to about this. He has some just oh great stories is Loyd Auerbach. If you interviewed Lloyd,
+Well, and I'll tell you a really good person to talk to about this. He has some just oh great stories is Loyd Auerbach. Have you interviewed Loyd?
 
 [01:46:04] Art Bell:  
 I will see what I can do.
@@ -1308,13 +1308,13 @@ It covers over it basically. It's it. It would be for instance if you come into 
 The old energy. You keep saying Geiger counter. Do you really mean?
 
 [01:47:58] Dianne Arcangel:  
-It's not really a Geiger.
+It's not really a Geiger counter.
 
 [01:48:00] Art Bell:  
 What is it really?
 
 [01:48:01] Dianne Arcangel:  
-It's a meter. It's oh it's a long name. I can't think of it right now. But there are these.
+It's a meter. It's oh it's a long name. I can't think of it right now. But there are these meters.
 
 [01:48:08] Art Bell:  
 Do you know what it's measuring?
@@ -1341,7 +1341,7 @@ You do? Huh. I found, my God, that was interesting stuff. I listened to some tap
 Well, there again, I wrote in my book.
 
 [01:49:37] Art Bell:  
-Oh, we're at a break here. Okay, hold on just a moment. Dianne Arcangel is here, and her book is " Afterlife Encounters: Ordinary People, Extraordinary Experiences." Life After Loss. And it's a pretty good size book. I would heartily recommend to any of you who really are curious about this, since it deals in hard evidence, and I know that these are the major questions most of us. One, it certainly it would classify as in the top three things that anybody would want to know should they have an audience with God and be able to ask a question. Though I suppose the audience itself would answer the question, wouldn't? All right, Dianne, welcome back.
+Oh, we're at a break here. Okay, hold on just a moment. Dianne Arcangel is here, and her book is "Afterlife Encounters: Ordinary People, Extraordinary Experiences." Life After Loss. And it's a pretty good-sized book. I would heartily recommend to any of you who really are curious about this, since it deals in hard evidence, and I know that these are the major questions most of us. One, it certainly it would classify as in the top three things that anybody would want to know should they have an audience with God and be able to ask a question. Though I suppose the audience itself would answer the question, wouldn't it? All right, Dianne, welcome back.
 
 [01:50:41] Dianne Arcangel:  
 Thank you, Art.
@@ -1404,7 +1404,7 @@ No, we just.
 Why don't we take a shot at it?
 
 [01:53:13] Dianne Arcangel:  
-All right. It's... We brought in some... we meaning Dean Radin was there at the time.
+All right. It's... We brought in some... We meaning Dean Radin was there at the time.
 
 [01:53:20] Art Bell:  
 I know Dean very well.
@@ -1536,7 +1536,7 @@ I wrote about. And you, as you know, there's a long list of how we refer to them
 Right.
 
 [01:59:29] Dianne Arcangel:  
-I went out and I did research with who the people at the time or the reported top researchers in the field. I couldn't find anything. What they were doing is they were recording off of a C band radio, playing it backward, and then interpreting what they heard as a spirit talking. Do you remember back in the Beatles? I believe the album was called the White Album.
+I went out and I did research with who the people at the time were the reported top researchers in the field. I couldn't find anything. What they were doing is they were recording off of a C-band radio, playing it backward, and then interpreting what they heard as a spirit talking. Do you remember back in the Beatles? I believe the album was called the White Album.
 
 [01:59:56] Art Bell:  
 Of course.
@@ -1614,13 +1614,13 @@ Because what's driven me now is that there were so many comments in the media ab
 And the result?
 
 [02:05:12] Dianne Arcangel:  
-So that's why I developed this five-year international afterlife encounter survey. The results were astounding. Ninety-eight percent of the people who took this survey scored their afterlife encounters on a scale from eight to ten. Ninety-eight percent.
+So that's why I developed this five-year international afterlife encounter survey. The results were astounding. 98% of the people who took this survey scored their afterlife encounters on a scale from 8 to 10. 98%.
 
 [02:05:32] Art Bell:  
 That's amazing.
 
 [02:05:34] Dianne Arcangel:  
-Ah, and some, as I spoke earlier in the evening,
+Ah, and some, as I spoke earlier in the evening -
 
 [02:05:38] Art Bell:  
 That is amazing.
@@ -1632,10 +1632,10 @@ Some had been fifty to sixty years since their account occurred, and they still 
 That was a group of how many?
 
 [02:05:51] Dianne Arcangel:  
-Actually, three thousand took the survey, but I could only use, I believe, it was some nine hundred and something people because this is something that I found. If anyone out there is listening and is going to do a survey, it was on the internet. It was quite a lengthy survey of 24 questions, some in two and three parts. What some of the respondents did is they began scoring, but then they were so excited that they skipped down and would write their questions, or they would write about their encounters. So those anything that was not totally filled out, I couldn't use.
+Actually, 3,000 took the survey, but I could only use, I believe, it was some nine hundred and something people because this is something that I found. If anyone out there is listening and is going to do a survey, it was on the internet. It was quite a lengthy survey of 24 questions, some in two and three parts. What some of the respondents did is they began scoring, but then they were so excited that they skipped down and would write their questions, or they would write about their encounters. So those anything that was not totally filled out, I couldn't use.
 
 [02:06:27] Art Bell:  
-Got it. You really do fascinate me because you really have held to some pretty strict standards of investigation and statement, particularly the investigation part. You've really- a very straight course on this, and that makes your book very interesting. Of course.
+Got it. You really do fascinate me because you really have held to some pretty strict standards of investigation and statement, particularly the investigation part. You've really taken a very straight course on this, and that makes your book very interesting. Of course.
 
 [02:06:52] Dianne Arcangel:  
 Thank you.
@@ -1659,7 +1659,7 @@ Oh yes, you will. And when you see it, just go and rent it or something. Think o
 Thank you, Art.
 
 [02:08:37] Art Bell:  
-And here come some questions. And by the way, your book. I oh, let me plug that. Your book. Can where can we get your book? `Amazon.com`, the usual. What?
+And here come some questions. And by the way, your book. I oh, let me plug that. Your book. Can where can we get your book? `amazon.com`, the usual. What?
 
 [02:08:48] Dianne Arcangel:  
 The usual. It's in most bookstores such as Barnes & Noble, Borders. It's also available through the publisher Hampton Roads.
@@ -1671,7 +1671,7 @@ Okay. All right. Some authors occasionally say, "Well, if you want to order it d
 Unfortunately, I don't have any here to autograph.
 
 [02:09:11] Art Bell:  
-Okay. All right. Here comes some questions. First time caller line. You're on the air with Dianne Arcangel. Hi.
+Okay. All right. Here comes some questions. First-time caller line. You're on the air with Dianne Arcangel. Hi.
 
 [02:09:18] Caller 1 (Pat):  
 Hi.
@@ -1683,7 +1683,7 @@ No, no, no, no. Listen, I'm sorry. I can't include your last name. I had to zap 
 That's fine. I'm sorry.
 
 [02:09:26] Art Bell:  
-Your first name is-
+Your first name is -
 
 [02:09:28] Caller 1 (Pat):  
 Pat.
@@ -1710,7 +1710,7 @@ Worked in this area with you in the past, so it was in the realm of dreams, but 
 All right, that's exactly the kind of thing I guess she wants. That are things that are verifiable. And on that score, then, Dianne, if somebody has something that is absolutely verifiable, how would they get hold of you? Do you have email? You want to do that?
 
 [02:10:21] Dianne Arcangel:  
-Probably the best thing is through my website. It is `Afterlife-Encounters.com`. If they have any trouble with that, they can reach me through `AfterlifeEncounters.com`.
+Probably the best thing is through my website. It is `afterlife-encounters.com`. If they have any trouble with that, they can reach me through `afterlifeencounters.com`.
 
 [02:10:37] Art Bell:  
 Okay, so on these websites, there's email contact for you.
@@ -1770,7 +1770,7 @@ Yes. Dianne.
 Uh huh. Hi, Bill.
 
 [02:14:28] Caller 3 (Bill):  
-Hi, I'm original from North Carolina, so we don't need an interpreter. I attended Duke University when J.B. Rhine and Louisa Rhine were there. He coined the term ESP.
+Hi, I'm originally from North Carolina, so we don't need an interpreter. I attended Duke University when J.B. Rhine and Louisa Rhine were there. He coined the term ESP.
 
 [02:14:40] Dianne Arcangel:  
 Yes.
@@ -1794,7 +1794,7 @@ And there's the new book. The new book's now by Dr. David Hawkins.
 Right.
 
 [02:15:00] Caller 3 (Bill):  
-Truth versus false. The I, and the new one is Truth vs. Falsehood. You can use kinesiology testing to test anything. So you don't have to pay all those pieces of green piece of paper for testing machines. And on one show, Art, someone said that guy in Honolulu. If your wife was from Hawaii,
+Truth versus false. The I, and the new one is Truth vs. Falsehood. You can use kinesiology testing to test anything. So you don't have to pay all those pieces of green pieces of paper for testing machines. And on one show, Art, someone said that guy in Honolulu. If your wife was from Hawaii,
 
 [02:15:24] Art Bell:  
 Ah, my wife was born at Ewa Beach, Hawaii. Yes.
@@ -1836,7 +1836,7 @@ Well, that is an interesting question, isn't it? In other words, if the original
 I would ask disturbing in what way? What's disturbing about them to you?
 
 [02:17:52] Art Bell:  
-I don't think she wanted to answer that. I she's gone, but I really don't think she wanted to get it in details about that.
+I don't think she wanted to answer that. I - she's gone, but I really don't think she wanted to get any details about them.
 
 [02:17:57] Dianne Arcangel:  
 Okay. Yeah, I would have to know more information in order to help her.
@@ -1857,7 +1857,7 @@ Hello. I'm calling from Canada, and I'm impressed with your scientific rigor. I 
 Well, maybe, maybe, sir, and maybe not. I mean, if you're listening to the results of the research, maybe that line is not so absolute. In other words, you could hear in his voice, Dianne, that he had dogma that there is that separation, and any evidence of that line being crossed just can't be true.
 
 [02:19:45] Dianne Arcangel:  
-And some people believe that we should not cross that line. Not only could it not be true, but we just, as I was saying earlier in the evening,
+And some people believe that we should not cross that line. Not only could it not be true, but we just, as I was saying earlier in the evening -
 
 [02:19:53] Art Bell:  
 The world view, right?
@@ -1869,25 +1869,25 @@ The worlds don't collide. They have theirs, we have ours, and we don't cross tha
 But you are crossing it, sort of.
 
 [02:20:05] Dianne Arcangel:  
-Yes, I am. I've opened the door. I have been propelled through that door,
+Yes, I am. I've opened the door. I have been propelled through that door.
 
 [02:20:09] Art Bell:  
-And you clearly feel that well, there is a building mass of research in this area now. Is it going to continue to accelerate? Do you believe?
+And you clearly feel that well, there is a building mass of research in this area now. Is it going to continue to accelerate, do you believe?
 
 [02:20:21] Dianne Arcangel:  
 I believe it will accelerate greatly, Art, simply because, like my study, we have never focused on. All right. So, what does this mean? We have these encounters. What difference does it make? Now we're finding out through my study, it makes a tremendous difference.
 
 [02:20:42] Art Bell:  
-Yeah. First time caller line. You're on the air with Dianne Arcangel. Hello.
+Yeah. First-time caller line. You're on the air with Dianne Arcangel. Hello.
 
 [02:20:47] Caller 6:  
 Hello.
 
 [02:20:48] Art Bell:  
-Yes. Hello. Again. We'd rather not. All we want.
+Yes. Hello. Again. We'd rather not. All we want to do -
 
 [02:20:52] Caller 6:  
-It's not a last name. It's my. It's my. It's two names. First and middle. I go by my two names.
+It's not a last name. It's my - it's two names. First and middle. I go by my two names.
 
 [02:20:59] Art Bell:  
 Got it. Yeah, got it.
@@ -1902,10 +1902,10 @@ All right, well, we don't have a lot of time, so you're going to have to lay it 
 Okay, my sister gets visitings from people that die on a regular basis. There is, I mean, absolutely, positively, the truth. And the weird thing is so does my daughter, and my daughter is 30. My sister is forty-eight or whatever. I mean, I could go into like about a hundred stories.
 
 [02:21:50] Art Bell:  
-No, you-
+No, you -
 
 [02:21:50] Caller 6:  
-Could, but I-I mean, I could, but I don't have time. But I mean, I don't-I don't know what-I don't know where to begin exactly. And what you know, if you-you know, ask me questions.
+Could, but I mean, I could, but I don't have time. But I mean, I don't know what - I don't know where to begin exactly. And what, you know, if you, you know, ask me questions.
 
 [02:22:02] Art Bell:  
 I can. No, that's right. I don't have to. I can clearly hear the intense excitement in your voice. So Dianne, there's somebody who is a true believer and very very excited. I take it that you probably back away a little bit from that, or have to in what you do.
@@ -1926,7 +1926,13 @@ Do you take these people under your wing and help them in any way?
 Well, I receive somewhere between two and three hundred emails every day. There's only so much I can do, but I try to do what I can. Either if I can't guide them, I try to put them in the hands or direct them towards someone who can.
 
 [02:23:01] Art Bell:  
-Well, you're about to get more email than that, so I know. Get ready, wildcard line. You're on the air with Dianne Arcangel. Hello.
+Well, you're about to get more email than that, so -
+
+[02:23:04] Dianne Arcangel:  
+I know.
+
+[02:23:04] Art Bell:  
+Get ready. Wildcard line. You're on the air with Dianne Arcangel. Hello.
 
 [02:23:09] Caller 7 (Jared):  
 Hi. How's it going?
@@ -1983,7 +1989,7 @@ Right. Study the two differences, and you will see that somewhere along the way 
 Yeah, there would seem to be. All right, give me. You know, we're running out of time. Give me your website again, please.
 
 [02:26:14] Dianne Arcangel:  
-`Afterlife-Encounters.com`, or else just plain `AfterlifeEncounters.com` with no dash.
+`afterlife-encounters.com`, or else just plain `afterlifeencounters.com` with no dash.
 
 [02:26:25] Art Bell:  
 Good enough. Expect a great deal of mail.
