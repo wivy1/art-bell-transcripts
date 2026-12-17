@@ -573,7 +573,7 @@ At one point, they showed on camera quite a clear shot of an implant that was re
 Silica, sand.
 
 [00:58:44] Art Bell:  
-Silica, silica. And it was kind of. What what what did you make of that?
+Silica, silica. And it was kind of. What did you make of that?
 
 [00:58:50] John Lear:  
 Well, who knows? Maybe maybe it's tracking equipment, very sophisticated tracking equipment. Maybe it's something that was infinitely more complex. But once it's taken out and viewed, it dissolves into silica. I certainly don't know.
@@ -1309,7 +1309,7 @@ Well, let me tell you.
 I'm not properly asking. In other words, why why do God and UFOs and the aliens have to be mutually exclusive?
 
 [01:38:27] John Lear:  
-They don't. But let me tell you a story that that that Bob Lazar told me. Once we're talking about the universe and the ramifications of it all, and he's telling me about the theory that the universe expands until it can't go any further, and then it starts contracting, and time reverses, and everything comes down to its original size, less than an atom size, and then starts spreading out the other direction.
+They don't. But let me tell you a story that Bob Lazar told me. Once we're talking about the universe and the ramifications of it all, and he's telling me about the theory that the universe expands until it can't go any further, and then it starts contracting, and time reverses, and everything comes down to its original size, less than an atom size, and then starts spreading out the other direction.
 
 Whereas things only exist that travel faster than speed of light, and so we came to the conclusion.
 
