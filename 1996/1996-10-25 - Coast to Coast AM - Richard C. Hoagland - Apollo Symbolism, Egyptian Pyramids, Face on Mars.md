@@ -1646,19 +1646,19 @@ You can't do that.
 Well,
 
 [01:48:43] Richard C. Hoagland:  
-You must simply look at the pattern. and then ask second level questions. But if you stop in the middle of the road and say, "Oh, I'm not going to buy that's part of the pattern," all right. Anyway, I don't know whether it means anything. I'm just hoping that somebody out there knows something that we don't know, and they'll be able to fill in more of the dots.
+You must simply look at the pattern and then ask second-level questions. But if you stop in the middle of the road and say, "Oh, I'm not going to buy that's part of the pattern," all right. Anyway, I don't know whether it means anything. I'm just hoping that somebody out there knows something that we don't know, and they'll be able to fill in more of the dots.
 
 [01:49:04] Art Bell:  
-My second level question is, and I really would like conjecture, since you don't have an answer, and I I respect that. What can you imagine? I'll be careful how I ask it. What What can you imagine? Careful
+My second-level question is, and I really would like conjecture, since you don't have an answer, and I respect that. What can you imagine? I'll be careful how I ask it. What can you imagine -
 
 [01:49:18] Richard C. Hoagland:  
-What you ask for.
+Careful what you ask for.
 
 [01:49:19] Art Bell:  
-That this entire dance that we're doing to this ancient tune is leading toward.
+That this entire dance that we're doing to this ancient tune is leading toward?
 
 [01:49:26] Richard C. Hoagland:  
-Oh well, let me let me all right. Before I answer that, let me let me let me give you the piasta resistance. Guess? No, I won't do it that way. We've obviously now calculated this same geometry in this incredible celestial alignment precision for Giza, for the Sirius doorway, the Sirius shaft.
+Oh well, let me - all right. Before I answer that, let me give you the pièce de résistance. Guess? No, I won't do it that way. We've obviously now calculated this same geometry in this incredible celestial alignment precision for Giza, for the Sirius doorway, the Sirius shaft.
 
 [01:49:47] Art Bell:  
 Yes, sir.
@@ -1676,22 +1676,16 @@ Do you know where that spacecraft is headed?
 Where?
 
 [01:50:06] Richard C. Hoagland:  
-Sirius.
-
-[01:50:07] Art Bell:  
-Now
-
-[01:50:09] Richard C. Hoagland:  
-That means, of course, the entire Voyager encounter of Neptune had to be pre-designed to head the damn thing towards Sirius? Science, be damned. I mean, this eventually begins to touch the average American's pocketbook, or scientists, or priorities. Well,
+Sirius. Now that means, of course, the entire Voyager encounter of Neptune had to be pre-designed to head the damn thing towards Sirius? Science, be damned. I mean, this eventually begins to touch the average American's pocketbook, or scientists, or priorities.
 
 [01:50:26] Art Bell:  
-It's been touching our pocketbook right along.
+Well, it's been touching our pocketbook right along.
 
 [01:50:29] Richard C. Hoagland:  
 Exactly. In other words, if they're not doing what they claim they're doing with our money, what the hell are they doing, and why don't we know about it, and who's in charge, and who's in control, and who's setting this up, and for what reason? Those are all questions to which I don't have answers yet.
 
 [01:50:43] Art Bell:  
-Well, try my second level conjecture question.
+Well, try my second-level conjecture question.
 
 [01:50:45] Richard C. Hoagland:  
 All right, let me get back to Giza, and then we'll answer that. I'll try to. So we've set up the computer to run the opening of the doorway in the pyramid.
@@ -1703,25 +1697,22 @@ Right.
 Guess when they're going to open it.
 
 [01:50:58] Art Bell:  
-Probably July twentieth.
+Probably July 20.
 
 [01:51:00] Richard C. Hoagland:  
-No, remember things are processing and orbiting. It doesn't repeat like that.
+No, remember things are precessing and orbiting. It doesn't repeat like that.
 
 [01:51:04] Art Bell:  
-You had me stuck on July twentieth. Yeah, yeah. Don't,
+You had me stuck on July 20. Yeah, yeah. Don't,
 
 [01:51:06] Richard C. Hoagland:  
-Don't. You know, that's the anchored date, but it's for the geometry, not for the date. The date is important, but only to establish the pattern. No, it turns out that the the exact time to open the secret Sirius chamber is December fifth of nineteen ninety six. At which point the geometry over tranquility repeats precisely what it did that afternoon on July twentieth.
+Don't. You know, that's the anchored date, but it's for the geometry, not for the date. The date is important, but only to establish the pattern. No, it turns out that the exact time to open the secret Sirius chamber is December 5 of 1996. At which point the geometry over Tranquility repeats precisely what it did that afternoon on July 20.
 
 [01:51:34] Art Bell:  
-So you're going to predict that they're going to open this December fifth, nineteen ninety six
-
-[01:51:39] Richard C. Hoagland:  
-Public
+So you're going to predict that they're going to open this December 5, 1996.
 
 [01:51:39] Art Bell:  
-Opening,
+Public opening?
 
 [01:51:40] Richard C. Hoagland:  
 Huh?
