@@ -581,7 +581,7 @@ Question.
 [01:05:33] Art Bell:  
 I think he's asking about remote viewing. Is that correct?
 
-[01:05:37] Unknown Speaker 4:  
+[01:05:37] Caller 2 (Bob):  
 Yeah.
 
 [01:05:38] Art Bell:  
@@ -590,19 +590,19 @@ Yeah, he's wondering if you've got any information or contact numbers.
 [01:05:41] Dr. Brian O'Leary:  
 Off the cuff, no. My books do go into it, and I do have a bibliography and a set of references in all of my books, my trilogy of books, and I do talk about remote viewing in there. Besides that, I think that I would check in with people like Ingo Swann.
 
-[01:05:58] Unknown Speaker 4:  
+[01:05:58] Caller 2 (Bob):  
 Okay.
 
 [01:05:59] Art Bell:  
 All right. Your second?
 
-[01:06:00] Unknown Speaker 4:  
+[01:06:00] Caller 2 (Bob):  
 One more question, if it's okay.
 
 [01:06:03] Art Bell:  
 Yeah, go ahead.
 
-[01:06:03] Unknown Speaker 4:  
+[01:06:03] Caller 2 (Bob):  
 Okay. And I listen to your program a lot. First of all, you got excellent taste in music. And a couple years ago, maybe about ten years ago, I I wrote a letter to NASA telling them that I have discovered a solar system, and between the Milky Way and Andromeda, and I told them what was there, how many planets were in that solar system, and five years later, that they write to me and tell me that they have found them.
 
 [01:06:39] Art Bell:  
