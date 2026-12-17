@@ -47,10 +47,10 @@ Yes, in 1949, a buddy and I saw flying saucer over the University of Colorado in
 Good way to ruin an academic career.
 
 [00:06:19] R. Leo Sprinkle:  
-Went through a period of kind of a mild depression because of the change that I knew was happening in my views about science and reality. And then in 1956, my wife and I had a sighting, and so after that, I thought, okay, I'm slow, but I'm able to recognize that after two sightings, something is going on that can't be explained through the conventional views. And so that's when I began to read, and then when I remember
+Went through a period of kind of a mild depression because of the change that I knew was happening in my views about science and reality. And then in 1956, my wife and I had a sighting, and so after that, I thought, okay, I'm slow, but I'm able to recognize that after two sightings, something is going on that can't be explained through the conventional views. And so that's when I began to read, and then when I finished...
 
 [00:06:46] Art Bell:  
-Much of that first? Well, I know you do. Of the one you and your wife had, what did you see?
+Do you remember much of that first? Well, I know you do. Of the one you and your wife had, what did you see?
 
 [00:06:51] R. Leo Sprinkle:  
 In the 56 sighting, we were returning from Denver, looking over the valley of Boulder, Colorado, and the sun had set and the sky was beginning to darken. And we saw what we thought was an evening star, a planet, over the Flatirons, the Rocky Mountain foothills. But it began to move, and so I stopped the car. We watched. My wife, Marilyn, remembers it as moving back and forth like a pendulum. I remembered it more of a falling leaf kind of pattern. And as we watched, as we got out and looked at it, we saw that it now was below the flat irons, not above, and so it wouldn't be a planet or a star. No. And yet it was the helicopter. We couldn't hear any sound and no airplane, and so it was a strange object or light that hovered and then moved, hovered, moved. If it were over the town, as I imagined, to be about the size of a helicopter. If it were against the foothills, it'd be huge, like the university building. Whatever it was, puzzled and fascinated me, and I thought that people around-I could see car lights turning on down below. I could hear car horns. I thought there must be other people who were witnessing what we were seeing.
@@ -380,7 +380,7 @@ Yes. are lots of people who are doing interesting work along this line, and that
 Enjoy your own
 
 [00:44:40] R. Leo Sprinkle:  
-Funeral. Yeah, enjoy your own funeral. He he wrote an earlier book called " After What Happens," after after life. Is he after death? What happens or something like that? He has models of the various levels of consciousness and the what both religion seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
+Funeral. Yeah, enjoy your own funeral. He he wrote an earlier book called " After What Happens," after after life. Is he after death? What happens or something like that? He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
 
 [00:45:31] Art Bell:  
 God, I love the title of that book. Enjoy your own funeral. Enjoy your own funeral. Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
@@ -1567,10 +1567,10 @@ I don't know. It just it just seems that way to me, and and it seems that you kn
 Yes. Yes. Yes. Oh, all of that's true, but. the other way to think about it is the only reason there's so much talk about this, so much interest in this, it attracts people, i.e., ratings, i.e., sponsors, blah blah blah. In other words, the reason it succeeds is because so many people are interested in it, and the more people that get interested in it, the more people begin to have experiences. So
 
 [02:16:10] Caller 13:  
-Doesn't that almost support my theory that that if you're interested in it, if you're open
+Doesn't that almost support my theory that that if you're interested in it, if you're open to it, that you create it?
 
 [02:16:15] Art Bell:  
-To it, that you create it? No, not necessarily. We're talking about its occurrence or its experience by a person. You're suggesting it's all within the mind. I'm saying, well, the process to get there may be within mind, but it may be as real as I said in the dreamland, open as the air you breathe.
+No, not necessarily. We're talking about its occurrence or its experience by a person. You're suggesting it's all within the mind. I'm saying, well, the process to get there may be within mind, but it may be as real as I said in the dreamland, open as the air you breathe.
 
 [02:16:38] Caller 13:  
 You see, I hope it is, and I'm and I'm open to it. It just you know nothing's presented itself, and I and I guess I just you know I wish these aliens would just come come down and just come on, let's get it over with.
@@ -2142,7 +2142,7 @@ Well, he just seemed. Well, his when his dad was president, just it just seemed 
 Well, you know, I didn't like the last part of the, and not too many people like the last part of the Bush presidency, and so yeah, I I look at it may simply be his resemblance to his father. I don't know, but I look at him and I'm telling you, I'm telling you, I get the creeps.
 
 [02:38:36] Caller 23:  
-Yeah, what it's this whole money thing. You know, he's got all this money and and the Iraq War. You know, you know, one minute we're on the Iraq side, another minute we're against him, and you know the Vietnam War thing and everything
+Yeah, what it's this whole money thing. You know, he's got all this money and and the Iraq War. You know, you know, one minute we're on the Iraq side, another minute we're against him, and you know the Vietnam War thing and everything else.
 
 [02:38:53] Art Bell:  
-Else. No, I'm with you, and I I it's probably unfair because I can't exactly identify why I feel the way I do, but I look at George and he's just a creep. He smiles and it sends little chills down my spine. But maybe he's a wonderful, wonderful person. I just can't help but relay that feeling to you. Plus, I like McCain, so there you are. Even though I'm basically a libertarian, I find a great deal of basic honesty in McCain. That's it for tonight. Good night.
+No, I'm with you, and I I it's probably unfair because I can't exactly identify why I feel the way I do, but I look at George and he's just a creep. He smiles and it sends little chills down my spine. But maybe he's a wonderful, wonderful person. I just can't help but relay that feeling to you. Plus, I like McCain, so there you are. Even though I'm basically a libertarian, I find a great deal of basic honesty in McCain. That's it for tonight. Good night.
