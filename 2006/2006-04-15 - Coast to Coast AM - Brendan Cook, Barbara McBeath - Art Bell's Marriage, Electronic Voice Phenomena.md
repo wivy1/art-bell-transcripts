@@ -2775,7 +2775,7 @@ That's correct.
 [02:27:29] Art Bell:  
 Okay, folks. Again, it's been an honor to have you on the program. I really buy into all this, and you have a good night.
 
-[02:27:36] Unknown Speaker 12:  
+[02:27:36] Barbara McBeath:  
 Thank you. Thank you.
 
 [02:27:37] Art Bell:  
