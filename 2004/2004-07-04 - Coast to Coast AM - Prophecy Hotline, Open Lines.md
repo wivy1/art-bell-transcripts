@@ -1047,7 +1047,7 @@ And I hate to even say it because it's really a bad one.
 [01:14:56] Art Bell:  
 Well, listen, it'll be right in line tonight.
 
-[01:14:59] Ross Mitchell:  
+[01:14:59] Ross Mitchell (recording):  
 East of the Rockies, call toll free 1-800-825-5033.
 
 [01:15:05] Art Bell:  
