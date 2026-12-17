@@ -39,7 +39,7 @@ You're very welcome. You're very welcome indeed. Did you hear that little articl
 I certainly did.
 
 [00:08:45] Art Bell:  
-Okay, good. What are they going to call this ten years from now when they look back, assuming that there's you know we haven't totally melted and there's something to reflect with? What are they going to call this? Do you suppose?
+Okay, good. What are they going to call this 10 years from now when they look back, assuming that there's you know we haven't totally melted and there's something to reflect with? What are they going to call this? Do you suppose?
 
 [00:08:59] Gerald Celente:  
 Well, they called it the Panic of '07, as you read, and what we wrote in our Trends Journal just one year ago, almost it was December 17th, actually.
@@ -66,13 +66,13 @@ Well, we're calling it the collapse of '09. First the panic, and then the collap
 When we first heard about this, the average person, anyway, on the street, Gerald, we began hearing that there were a lot of big men locked in rooms dispensing advice about financial Armageddon. That unless they coughed up whatever it is, $750 billion or more, it would be the end of the economic world. People said the oxygen was gone from the room. I mean, it was so serious. You privy to any of what went on at all, Gerald?
 
 [00:11:06] Gerald Celente:  
-No, we're not. But the reality, though, Art, when you're just looking at this whole area called credit swap derivatives - they're talking in the neighborhood of worldwide about $353 trillion. And how could anybody put their mind around that? So when you put 700 billion into it, that's nothing - it's a drop in the bucket. So what they're really, what we believe is going on, and what did go on back in October when this was pushed through the $700 billion bailout, which immediately went to 850 billion with all the pork added onto it, is really- it was just a stopgap measure. The fear; it was strong and real among Bernanke and Paulson and the others. But we saw it more as a means for the Treasury Secretary to gain more, where the Treasury Czar, as we now call him, to gain more and more power. So it was more of a power play in so many different ways than a bailout play.
+No, we're not. But the reality, though, Art, when you're just looking at this whole area called credit swap derivatives - they're talking in the neighborhood of worldwide about $353 trillion. And how could anybody put their mind around that? So when you put $700 billion into it, that's nothing - it's a drop in the bucket. So what they're really, what we believe is going on, and what did go on back in October when this was pushed through the $700 billion bailout, which immediately went to $850 billion with all the pork added onto it, is really- it was just a stopgap measure. The fear; it was strong and real among Bernanke and Paulson and the others. But we saw it more as a means for the Treasury Secretary to gain more, or the Treasury Czar, as we now call him, to gain more and more power. So it was more of a power play in so many different ways than a bailout play.
 
 [00:12:25] Art Bell:  
-Well, it was a lame duck, though. Really, I mean, it was all coming to an end along with the Bush administration. So I guess it could be a power play, but it was power play for power that would be passed on to the new Treasury Secretary, about to just appointed, I think.
+Well, he was a lame duck, though. Really, I mean, it was all coming to an end along with the Bush administration. So I guess it could be a power play, but it was power play for power that would be passed on to the new Treasury Secretary, about to just appointed, I think.
 
 [00:12:39] Gerald Celente:  
-And where is the Treasury Secretary coming from? He's coming from the Federal Reserve, and it's the same. It's the same crew going in and going out. Larry Summers, of course, the Obama's chief financial advisor, was a you know former U.S. Treasury secretary under Clinton, and one of the architects, along with Robert Rubin - Rubin, of course, another Goldman Sachs colleague as Henry Paulson is, who were the architects behind the destruction of the Glass-Steagall Act, which was put in place during the Great Depression to prohibit banks from becoming the banksters that they've become, and not to become brokers and get the insurance business. And Larry Summers and Geithner - Geithner, of course, also a protege of Robert Rubin, were also instrumental in destroying the regulations that now allow the derivatives and all these so-called exotic securities. They allowed them to be traded.
+And where is the Treasury Secretary coming from? He's coming from the Federal Reserve, and it's the same. It's the same crew going in and going out. Larry Summers, of course, the Obama's chief financial advisor, was a you know former U.S. Treasury secretary under Clinton, and one of the architects, along with Robert Rubin - Rubin, of course, another Goldman Sachs colleague as Henry Paulson is, who were the architects behind the destruction of the Glass-Steagall Act, which was put in place during the Great Depression to prohibit banks from becoming the banksters that they've become, and not to become brokers and get in the insurance business. And Larry Summers and Geithner - Geithner, of course, also a protégé of Robert Rubin, were also instrumental in destroying the regulations that now allow the derivatives and all these so-called exotic securities. They allowed them to be traded.
 
 [00:13:44] Art Bell:  
 Do any of these guys really understand what's going on here? I know that's an impertinent question because I certainly don't understand. But I watch Paulson every time he gets up and speaks, the market crashes by a hundred, if not hundreds, of points. I watch everybody involved. Even our president looks like he's befuddled by the whole thing. Nobody in power really seems to grasp exactly what's going on or what to do about it.
@@ -144,7 +144,7 @@ Now you look what's going on in Wall Street. They're emptying out office buildin
 Worse than the home real estate collapse?
 
 [00:18:38] Gerald Celente:  
-It's leveraged way far beyond what a home- homeowner leverages the home on these big developments, these huge office towers. They're built with virtually no money down. For instance, when you build a mall, they're built. They're based upon a developer going to a bank and saying, "Listen, I have all these leases from these triple A retail outlets," and the bank loans them money on that on the basis of those loan guarantee rent.
+It's leveraged way far beyond what a home- homeowner leverages the home on these big developments, these huge office towers. They're built with virtually no money down. For instance, when you build a mall, they're built. They're based upon a developer going to a bank and saying, "Listen, I have all these leases from these triple A retail outlets," and the bank loans them money on that on the basis of those loan guarantee rent guarantees.
 
 [00:19:13] Art Bell:  
 Gerald, why isn't that already happening? Why isn't that happening concurrent with the home mortgage collapse?
@@ -159,7 +159,7 @@ Credit default swaps are insurance-like contracts. They promise to cover losses 
 
 Except that it doesn't. Banks and insurance companies are regulated. The credit swaps market is not. As a result, contracts can be traded or swapped from investor to investor without anybody overseeing the trades to ensure the buyer has the resources to cover the losses if the security defaults. The instruments can be bought and sold from both ends: the insured and the insurer. Gerald Celente, right back.
 
-Gerald, my wife is from the Philippines, a fairly recent immigrant, actually, and I, you know, I'm every day from the moment I wake up. I hit the shower. I'm listening to Fox Financial in the shower, and I get out and I sit on the couch and I watch Fox Financial right on through the very volatile last hour of trading. And so, she's exposed to a very great deal of this because I'm fascinated by it all. And the other day she asked me, "Well, the United States is a very rich country. Where's all the money going to go? In other words, are you going to just we going to wake up one day and we're all going to be poor? Everybody's going to be suddenly poor. Where will all the money go? And I actually struggled with answering that, Gerald. Where will all the money go?
+Gerald, my wife is from the Philippines, a fairly recent immigrant, actually, and I, you know, I'm every day from the moment I wake up. I hit the shower. I'm listening to Fox Financial in the shower, and I get out and I sit on the couch and I watch Fox Financial right on through the very volatile last hour of trading. And so, she's exposed to a very great deal of this because I'm fascinated by it all. And the other day she asked me, "Well, the United States is a very rich country. Where's all the money going to go?" In other words, are you going to just we going to wake up one day and we're all going to be poor? Everybody's going to be suddenly poor. Where will all the money go? And I actually struggled with answering that, Gerald. Where will all the money go?
 
 [00:22:35] Gerald Celente:  
 Well, the money is still around. It's just becoming cheaper. It's the value of it. It's worth less. Here's a story that just moved over the AP wire 13 minutes ago, the headline reads: Asian markets mixed after Japan rate cut.
@@ -173,7 +173,7 @@ Cheap money. Trouble is that nobody can get a loan.
 No one could get a loan, and this cheap money, these fiat currencies, as I mentioned earlier, this is a global crisis. So what we're having, Art, is a typical depression scenario, and that is the yes, commodity prices, oil is falling across the board. Things are cheaper to buy, but the purchasing power is also going to go down along with it.
 
 [00:23:46] Art Bell:  
-By the way, as long as you're on oil, for just a second, I noticed that OPEC huffed and puffed and said they were going to blow away two million barrels a day in production, and oil went from I don't know forty something or another down to about 36.5 bucks or something like that. It just crazy. Oil is just falling, falling, falling. Where's it going? What's happening?
+By the way, as long as you're on oil, for just a second, I noticed that OPEC huffed and puffed and said they were going to blow away 2 million barrels a day in production, and oil went from I don't know $40-something or another down to about $36.50 or something like that. It just crazy. Oil is just falling, falling, falling. Where's it going? What's happening?
 
 [00:24:13] Gerald Celente:  
 This is it. We're in a global depression. That's what's coming next after the collapse. Look, it took them a year to admit that we were in a recession in 2008.
@@ -196,7 +196,7 @@ Current events form future trends. Following the collapse, then following the gr
 
 I tell a story, and I'll really abbreviate it. It was in 1992. John Connally, the former governor of Texas, and the man, of course, who took the bullet in the back, that was meant for John F. Kennedy. He was sitting in front of him. He had asked to see me, meet me in 1992. This is a week before the 1992 presidential elections, and he had read one of my first books, and I had predicted in that book that there would be a new third party, and someone like Ross Perot would be the kind of candidate. For some reason, I put Perot's name in there. So he, we ended up going to the book depository, the Texas schoolbook depository. The fellow who arranged this, John J. Hooker, had arranged for John Connally and his wife Nellie, and myself and two other people to go there, and we're parked out in front of the book depository, and it's Connally's, by the way, the first time back since the assassination, and he told the story what happened that day.
 
-And on the way back, I looked at him, and his hands had these terrible purple splotches on them, and I knew he was a dying man because my father, may his soul rest in peace, died of asbestos poisoning, and they had Connally. He was on these heavy doses of prednisone for his pulmonary fibrosis that eventually killed him eight months later. And as we're walking back into the Anatole Hotel, he looked at me, stopped, and he said, "You know, I read your book. He said it's a fine piece of work, and I know your heart's in the right place, but you don't have a clue what's going on, and neither do the American people, because if they did, it'd be a revolution in this country.
+And on the way back, I looked at him, and his hands had these terrible purple splotches on them, and I knew he was a dying man because my father, may his soul rest in peace, died of asbestos poisoning, and they had Connally. He was on these heavy doses of prednisone for his pulmonary fibrosis that eventually killed him eight months later. And as we're walking back into the Anatole Hotel, he looked at me, stopped, and he said, "You know, I read your book." He said, "It's a fine piece of work, and I know your heart's in the right place, but you don't have a clue what's going on, and neither do the American people, because if they did, it'd be a revolution in this country."
 
 And this was coming from the horse's mouth. This was the man that was a Treasury Secretary under Nixon. You know, he was an insider of insiders. And I had been around long enough by that time to, you know, become a political atheist, as I call myself. And I wondered when it would happen and if it would happen. And now, to me, it's not a matter of if; it's a matter of when. And the matter of when is we're in the initial stages of it.
 
@@ -280,7 +280,7 @@ You know these secessionist movements that they talk about. You could look at th
 So you think it'll be that kind of revolution, a secessionist where California is its own country, and perhaps other small fiefdoms will emerge and secede from the United States? Is that what you see?
 
 [00:39:36] Gerald Celente:  
-We could most definitely. And again, when you look at the like, take a country like Norway, New Zealand, where they have four and a half million people, five million people, yeah, we could see it happening.
+We could most definitely. And again, when you look at the like, take a country like Norway, New Zealand, where they have 4.5 million people, 5 million people, yeah, we could see it happening.
 
 [00:39:50] Art Bell:  
 Oh my God! All right, I wish we had more time. I really do. I will have you back for a full program in the future. But that's scary stuff, Gerald Celente. Thank you for being on the program and come back soon. Take care, my friend. All right, coming up in the next- boy, secessionist- Catherine Austin Fitts coming next.
@@ -343,9 +343,6 @@ I think it's a possibility. I don't think it's the most likely scenario for 2009
 [00:43:58] Art Bell:  
 Good.
 
-[00:43:59] Catherine Austin Fitts:  
-I
-
 [00:44:01] Catherine Austin Fitts:  
 I'm a believer. The I think the highest or the highest probability scenario that we're going to see in 2009 is a continuation of what I call the slow burn, and the slow burn is really a managed economy, where most you know the economy is defined by insiders and outsiders, and the insiders constantly subsidize the machinery by draining the outsiders. But it's a slow and steady process. It's a little bit like the frog in the water that slowly moves to a boil. So you'll see rising expenses, falling income, and shrinking assets, but in a very managed process. And as long as the federal government can and central bank can print money and get people around the world to continue to hold treasuries, we're just going to see that continue.
 
@@ -379,7 +376,7 @@ What black budget?
 Yes.
 
 [00:49:58] Catherine Austin Fitts:  
-Well, what's financing all those crazy, crazy spaceships at Area 51? I mean, the problem. It's very interesting because my, you know, my passion for many years has been how do we create wonderful communities and neighborhoods. My neighbor. I grew up in West Philadelphia, about a block away from where Chubby Checker's mother lived. You remember Chubby Checker?
+Well, what's financing all those crazy, crazy spaceships at Area 51? I mean, the problem. It's very interesting because my, you know, my passion for many years has been how do we create wonderful communities and neighborhoods. My neighbor. I grew up in West Philadelphia, about a block away from where Chubby Checker's mother lived. Do you remember Chubby Checker?
 
 [00:50:21] Art Bell:  
 I lived in Media, Pennsylvania. You know that.
@@ -424,13 +421,13 @@ Well, I don't think it was liquidity that it's one of two things. Is likely. It'
 So that's one possibility. The other possibility is economic warfare, and that is they're playing this game. As cash was diminished, there's more and more fighting behind the scenes between various institutions who are keeping this complex game going because remember this is a complex game to keep going, particularly in this kind of environment, and one party pulls the plug on another party. So my question is, is this- you know, is this a war between factions? Because as the bubble dies down, remember all the factions running the covert side of the financial system are going to start competing in the game of musical chairs as the chairs get pulled.
 
 [00:55:59] Art Bell:  
-Okay, they say there's $50 billion ultimately involved in this. Could be more, who knows? But if I understand the whole Ponzi scheme set up correctly, it works until you finally don't have the money to liquidity to meet demands, which no doubt were big during these very difficult times, you know, people were trying to cover this and that, and they asked for their money, and finally he couldn't provide it. I think that scenario's right more likely,
+Okay, they say there's $50 billion ultimately involved in this. Could be more, who knows? But if I understand the whole Ponzi scheme set up correctly, it works until you finally don't have the money to liquidity to meet demands, which no doubt were big during these very difficult times, you know, people were trying to cover this and that, and they asked for their money, and finally he couldn't provide it. I think that scenario is a bit more likely.
 
 [00:56:27] Catherine Austin Fitts:  
 Except for this, and here's why. Here's my big question mark: the Federal Reserve has lent trillions of dollars, trillions of dollars. I mean, right now Bloomberg has a lawsuit against the Fed because they won't disclose collateral on $2 trillion. And
 
 [00:56:46] Art Bell:  
-We have so does Fox - Fox Financial also is suing,
+We have- So does Fox. Fox Financial also is suing.
 
 [00:56:50] Catherine Austin Fitts:  
 Right? So we have trillions of dollars, and the Fed has made it clear. You know, we now have a Fed funds rate at 0%, and we have anecdotal information to suggest that the banks are lending to whoever the powers that be say please lend to. So when it comes to printing money, there's an infinite amount of money ready to cover whatever player who really needs it, who's on the inside. So this guy, so in that construct, remember, the $700 billion bailout is over on the administration side. Over on the central bank side, there appears to be an infinite amount of money to deal with whatever problems want to be kept going. And so, if you look at the amount of money that it would have taken for the Fed to ensure that J.P. Morgan or whoever the Madoff bankers are provide to keep the game going, it's there. So the question is, you know, AIG is being protected, but Lehman and Madoff are being thrown overboard. Why?
@@ -442,7 +439,7 @@ Well, I'm not sure that I put Madoff in the same category, knowing what we know 
 Well, if you look at his operation, that this was an operation that had significant institutional support. It had to have had tremendous institutional support for many years.
 
 [00:58:24] Art Bell:  
-Boy, they're sure not painting it that way. I mean, they're painting it, you know: It was just Madoff and maybe somebody else. I mean, it couldn't have been Madoff, and you know, his own computer and sending out the reports every month just doesn't work.
+Boy, they're sure not painting it that way. I mean, they're painting it, you know: It was just Madoff and maybe somebody else. I mean, it couldn't have been Madoff, and you know, his own computer and sending out the reports every month. It just doesn't work.
 
 [00:58:39] Catherine Austin Fitts:  
 Well, I'll give you an example. In 1993, do you remember the First American Bank? It was the Clark Clifford and the husband of Wonder Woman.
@@ -451,7 +448,7 @@ Well, I'll give you an example. In 1993, do you remember the First American Bank
 Yes, I do.
 
 [00:58:50] Catherine Austin Fitts:  
-Okay, so you had this huge financial scandal, and these guys had engineered the you know the Middle Eastern guys to come in and the money from the Emirates to buy up this bank, and you know all the shenanigans. Well, the bank got put in receivership, and the trust the bankruptcy courts appointed Harry Albright as the trustee, and Harry asked me if I would. He needed people on the board, so would I come on the board? And I'm sitting out in a house in McLean, Virginia. And Harry sends out a Brink's truck with case after case of document. I mean, thousands of pages of legal documents, sort of documenting what this is all about, and to be described later.
+Okay, so you had this huge financial scandal, and these guys had engineered the you know the Middle Eastern guys to come in and the money from the Emirates to buy up this bank, and you know all the shenanigans. Well, the bank got put in receivership, and the trust the bankruptcy courts appointed Harry Albright as the trustee, and Harry asked me if I would come. He needed people on the board, so would I come on the board? And I'm sitting out in a house in McLean, Virginia. And Harry sends out a Brink's truck with case after case of document. I mean, thousands of pages of legal documents, sort of documenting what this is all about, and to be described later.
 
 [00:59:40] Art Bell:  
 All right, very good, ladies and gentlemen. This is going to be- it's going to be a difficult show. Catherine Austin Fitts is my guest. She's been very much on the inside. We're talking about the financial road ahead, and to say it's bumpy is to probably grossly understated. From the high desert, the white high desert where it's snowing. I'm Art Bell.
@@ -461,15 +458,15 @@ My guest is Catherine Austin Fitts, and to be sure, she was an insider. We're ta
 Well, all right, Catherine. I think we have the Brink's truck rounding the corner to your driveway or something.
 
 [01:01:08] Catherine Austin Fitts:  
-Anyway, so I took a weekend. I'm a speed reader, and I read thousands of pages of documents. And the story behind First American, Art, involved tremendous amounts of banks buying other banks, large amounts of money moving around in domestic and international wire transfers through the banking system, all sorts of different transactions and corporate changes that required a whole variety of FDIC or Federal Reserve or administration approvals. And what you finally realized after you read the whole history of this thing over a ten-year period, that there's no way these two guys could have engineered any of this without you know a wide segment of the government and the banking system wanting it to happen. So the idea that they were off on their own was ridiculous. They were just you know they were part of a fabric of the economy and that had very high-level support. Had to have had support from the White House, from Treasury, from the Federal Reserve. Had to have extraordinary air cover to do what they were doing.
+Anyway, so I took a weekend. I'm a speed reader, and I read thousands of pages of documents. And the story behind First American, Art, involved tremendous amounts of banks buying other banks, large amounts of money moving around in domestic and international wire transfers through the banking system, all sorts of different transactions and corporate changes that required a whole variety of FDIC or Federal Reserve or administration approvals. And what you finally realized after you read the whole history of this thing over a 10-year period, that there's no way these two guys could have engineered any of this without you know a wide segment of the government and the banking system wanting it to happen. So the idea that they were off on their own was ridiculous. They were just you know they were part of a fabric of the economy and that had very high-level support. Had to have had support from the White House, from Treasury, from the Federal Reserve. Had to have extraordinary air cover to do what they were doing.
 
 [01:02:22] Art Bell:  
 And you are suggesting there was similar cover for Madoff.
 
 [01:02:26] Catherine Austin Fitts:  
-I don't see how Madoff could have, because in my experience, there is enormous competition over every dime of money throughout the whole economy. So I'll give you an example. When I was at Dillon, Read, we had a head of capital markets, wonderful guy named Dick Bianco, who would huge guy, about you know three hundred, two hundred and fifty, three hundred pounds, and the theory of markets says that in a perfect market, there's no profit because it's competed away. So anytime somebody made any money in a way that was unexpected. Dick would come roaring out of his office and say, "Tell me why I'm so lucky. What's going on that you should be so brilliant as to make profit? What am I missing here?" So, and he had the account sitting right next to him, and it was because profit in that sense was an anomaly, and so he would dig in, and that's the kind of and that was for you know if a trader was up $100,000 for that hour, that question would come out.
+I don't see how Madoff could have, because in my experience, there is enormous competition over every dime of money throughout the whole economy. So I'll give you an example. When I was at Dillon, Read, we had a head of capital markets, wonderful guy named Dick Bianco, who would- huge guy, about, you know, 300, 250, 300 pounds, and the theory of markets says that in a perfect market, there's no profit because it's competed away. So anytime somebody made any money in a way that was unexpected. Dick would come roaring out of his office and say, "Tell me why I'm so lucky. What's going on that you should be so brilliant as to make profit? What am I missing here?" So, and he had the account sitting right next to him, and it was because profit in that sense was an anomaly, and so he would dig in, and that's the kind of and that was for you know if a trader was up $100,000 for that hour, that question would come out.
 
-Now this is a guy who's swinging around billions. So, but he's regulated until 2006. He was a broker-dealer. After that, he was a broker-dealer and investment advisor. Advisor- I started and ran a broker-dealer in Washington that was absolutely tiny, nowhere near 50 billion swinging around, and we were constantly audited and picked over, you know, and had had people into our books in many ways at different times. Then you've got the IRS, so he's got people preparing his taxes. But then over a 20-year period, you're going to have the IRS looking into your business and asking questions if there's discrepancies between what people are reporting in bank accounts.
+Now this is a guy who's swinging around billions. So, but he's regulated until 2006. He was a broker-dealer. After that, he was a broker-dealer and investment advisor. Advisor- I started and ran a broker-dealer in Washington that was absolutely tiny, nowhere near $50 billion swinging around, and we were constantly audited and picked over, you know, and had had people into our books in many ways at different times. Then you've got the IRS, so he's got people preparing his taxes. But then over a 20-year period, you're going to have the IRS looking into your business and asking questions if there's discrepancies between what people are reporting in bank accounts.
 
 And finally, and most importantly, we have a rule in our society called "Know Thy Customer," and there's no way that this guy can operate without there being tremendous discrepancies between all sorts of reports and what's going on in his bank, and there's no way his bank is not going to notice because anybody who has a steady and continuous performance in highly volatile markets is very noticeable and unusual, and the word gets around.
 
@@ -492,7 +489,7 @@ That's true.
 There's not a significant discrepancy across institutional lines.
 
 [01:06:17] Art Bell:  
-So then you are suggesting there had to be institutional support for the alleged fraud that was perpetrated over an incredibly long period of time with a very great deal of money, 50 billion or better.
+So then you are suggesting there had to be institutional support for the alleged fraud that was perpetrated over an incredibly long period of time with a very great deal of money, $50 billion or better.
 
 [01:06:29] Catherine Austin Fitts:  
 I can't come up with an hypothesis which would explain this other than institutional complicity. Let me give you an example. So if we were just going to say, okay, we'll come up with a movie plot as to how this might happen, the you know it was funny when the papers came out. Somebody grilled me and said, "What could explain this? What could explain this?" The only thing I can think of that would explain it is a combination of PROMIS software and the intelligence agencies supporting this kind of operation, because PROMIS software was literally a tool that could be used to promote, you know, many years of insider trading that would produce consistent returns. But of course, any player who would support you with PROMIS software on something like this would want the principal to finance you know other operations. So, you know, but that's the kind of you know if we wanted to hypothesize or just engage in conjecture about what could be going on here, I just, given the magnitude of the money and the time period, I don't see how you explain the story without significant support from whoever the large banks involved were, and ultimately the sort of intelligence and enforcement bureaucracy that has jurisdiction in these areas.
@@ -504,10 +501,10 @@ How, Catherine, does this unwind without those institutional names becoming publ
 You know, I don't know. It's hard to say without somebody took a whack, you know I can't see the game, but I know there's a game going on. I think what's going on is economic warfare, and as the cash flows shrink and sort of the market the bubble deflates, you're having chairs pulled in the game of musical chairs, and somebody's taken a whack at somebody else, and of course the question is who took the whack, and what's going on behind the scenes, and we you know we just don't have enough information.
 
 [01:08:47] Art Bell:  
-All right, okay, and another question is, is this a solitary anomaly, or is this just the very beginning? Are there? I mean, you've got to imagine. First of all, you can't imagine $50 billion scheme like this happening, but then once the unimaginable has occurred, you have to then I suppose imagine there could be others.
+All right, okay, and another question is, is this a solitary anomaly, or is this just the very beginning? Are there? I mean, you've got to imagine. First of all, you can't imagine a $50 billion scheme like this happening, but then once the unimaginable has occurred, you have to then I suppose imagine there could be others.
 
 [01:09:10] Catherine Austin Fitts:  
-Oh, I can imagine a $50 billion scheme in a scheme of the financial fraud that we're dealing with. Fifty billion is small. So now of course the other question what we've seen in other financial frauds when a situation implodes, you know, fraud is taken from other areas and piled in. So there was speculation, for example, in the Barings collapse that the real trading problem was much smaller. But once the implosion happened, everybody decided to move, you know, consolidate other frauds in and take advantage of the situation, so if you look at the again, I go back to the number one problem right now in terms of the debt overhang and sort of getting through the shakeout and getting back to a healthy state in the economy, is the amount of collateral fraud and debt fraud within the governmental structure in the United States, and if it's going on here, it could be going on elsewhere.
+Oh, I can imagine a $50 billion scheme. In the scheme of the financial fraud that we're dealing with, $50 billion is small. So now of course the other question what we've seen in other financial frauds when a situation implodes, you know, fraud is taken from other areas and piled in. So there was speculation, for example, in the Barings collapse that the real trading problem was much smaller. But once the implosion happened, everybody decided to move, you know, consolidate other frauds in and take advantage of the situation, so if you look at the again, I go back to the number one problem right now in terms of the debt overhang and sort of getting through the shakeout and getting back to a healthy state in the economy, is the amount of collateral fraud and debt fraud within the governmental structure in the United States, and if it's going on here, it could be going on elsewhere.
 
 [01:10:12] Art Bell:  
 I'm sure it is. Certainly, Europe is coming apart right now, and they're having very similar problems. They sort of a lot of the Europeans, particularly the socialist Europeans, laughed pretty hard at the beginning of all this, and I don't hear any laughter any longer.
@@ -516,7 +513,7 @@ I'm sure it is. Certainly, Europe is coming apart right now, and they're having 
 No.
 
 [01:10:33] Art Bell:  
-And then of course there's the OPEC nations and they really laughed it up for a little while and they're of course not laughing all now. I think oil closed somewhere around $36.50 somewhere in there.
+And then of course there's the OPEC nations and they really laughed it up for a little while and they're of course not laughing at all now. I think oil closed somewhere around $36.50 somewhere in there.
 
 [01:10:47] Catherine Austin Fitts:  
 Well, you know, part of the problem, Art, is an economy, a financial system works on trust.
@@ -556,7 +553,7 @@ And these were the evolved.
 These are the evolved people. Believe it or not, that was 2000. In 2007, I was up talking to the Bioneers Conference in Alaska, and asked a group of 200 people dedicated to sustainable economies and localizing and lots of good stuff. The same question, and Art, 50% would push the red button. And for the first time in my life, I was just doing a conference in Hohenwald, Tennessee, where we were talking about reengineering the economy in a community was called financial permaculture. 100% of the audience would push the red button, but that was the first time that I was with a group of people where there was more than an 80% consensus. Now, remember, in politics in America, traditionally, it takes about an 80% consensus to bring about a real shift.
 
 [01:16:34] Art Bell:  
-Right
+Right.
 
 [01:16:34] Catherine Austin Fitts:  
 Now, the Obama administration is going to walk into the White House, and the political advisors are going to say, "Okay, you've been elected. What everybody in America now wants is their check. They want their government contract. They want their housing program. They want their community development grant. They want their agricultural subsidies. They want an increase in their Medicare payments." And what the Secretary of the Treasury and the economic advisors are going to say is, "Well, you need to do whatever the banks tell you to do to get that money."
@@ -637,7 +634,7 @@ And so, you know, and let's go to small business. If we took half the money we s
 Now everybody's getting their credit pulled.
 
 [01:24:20] Catherine Austin Fitts:  
-Right, and so, but everybody's getting their credit pulled because we're shipping our money to Wall Street, and it's not coming back. But we're the ones who are shipping it there. I've told the story on Coast to Coast before about I live in a small farming community in Tennessee, and I was sitting with a group of women one day, and I realized that the two women on my left were financing a large New York bank. One was financing them through CDs, and the other through buying stock in their 401(k). And they were getting about 4% on their money. And the person my right had financed their business with their credit card from the same New York bank. And after they had done it, the bank had jacked the rate up to 23%. So two women were sending their money over a thousand miles away and earning 4%, and a third very close friend was borrowing their money back at 23%. Now, why do we need a bank over a thousand miles away to get in between the three of us?
+Right, and so, but everybody's getting their credit pulled because we're shipping our money to Wall Street, and it's not coming back. But we're the ones who are shipping it there. I've told the story on Coast to Coast before about I live in a small farming community in Tennessee, and I was sitting with a group of women one day, and I realized that the two women on my left were financing a large New York bank. One was financing them through CDs, and the other through buying stock in their 401(k). And they were getting about 4% on their money. And the person on my right had financed their business with their credit card from the same New York bank. And after they had done it, the bank had jacked the rate up to 23%. So two women were sending their money over 1,000 miles away and earning 4%, and a third very close friend was borrowing their money back at 23%. Now, why do we need a bank over 1,000 miles away to get in between the three of us?
 
 [01:25:24] Art Bell:  
 Well, you don't.
@@ -690,7 +687,7 @@ Well, yeah, but know and trust friends of Madoff, friends of friends, and then i
 Well, I you know
 
 [01:28:25] Art Bell:  
-I hate to do this to you, but I mean really
+I hate to do this to you, but I mean really-
 
 [01:28:27] Catherine Austin Fitts:  
 No, no, no, I understand that, but I don't think people were putting money with Madoff without really knowing where their money was going.
@@ -854,7 +851,7 @@ Well, you can watch the dollar for that, and the dollar is beginning to show exa
 Right, and the in fact the way it's held, its price has been quite amazing up until very very recently.
 
 [01:40:57] Art Bell:  
-So I would take it. The reason for that is the flight to what people have thought of as safety around the world. In other words, money has been flowing into the U.S. from God knows where, everywhere I suppose. If you're a Russian oil guys sitting on a bunch of money, you don't care if you get zero. You're just going to store it, you know, in treasury notes or something until things get better.
+So I would take it. The reason for that is the flight to what people have thought of as safety around the world. In other words, money has been flowing into the U.S. from God knows where, everywhere I suppose. If you're a Russian oil guy sitting on a bunch of money, you don't care if you get zero. You're just going to store it, you know, in treasury notes or something until things get better.
 
 [01:41:25] Catherine Austin Fitts:  
 My guess is that it's really interventions.
@@ -898,7 +895,7 @@ Okay. And if you were in the market, you're not in the market now, are you?
 Personally, I have. I'm part of something called a Solari Circle, which is a kind of investment club. And my Solari Circle has some money in the stock market, in the equity markets, but it's a small amount. As far as me personally, no. All my money's in real businesses.
 
 [01:45:43] Art Bell:  
-So. What would you say to the person who's got the 401(k), they've seen it fall what, roughly, probably on average 30-40%, something like that. They're still at this point, you know, they've seen the recent sort of small rally, they're seeing it hang right around, I think, around 8500s, wherever it is right now, and they're tempted to just sort of hold on, as opposed to you know getting out and confirming their losses. At this point, they're holding on. How would you advise them?
+So. What would you say to the person who's got the 401(k), they've seen it fall what, roughly, probably on average 30-40%, something like that. They're still at this point, you know, they've seen the recent sort of small rally, they're seeing it hang right around, I think, around 8,500, wherever it is right now, and they're tempted to just sort of hold on, as opposed to you know getting out and confirming their losses. At this point, they're holding on. How would you advise them?
 
 [01:46:20] Catherine Austin Fitts:  
 Well, every person's different, so I'm loath to give you know to recommend broadly, but between now and I want to see where this shakeout comes out. I, the way I call it, is right now I'm a big chicken, and I think that we're not looking at a market, we're looking at an economic warfare battleground, and unless you can afford intelligence agencies, and the kind of capacity you need to play in an economic warfare battleground,
@@ -968,7 +965,7 @@ You're an optimist.
 Yes, I am. But remember, I'm an optimist. I don't know how much you know about how it was that I got out of being an insider.
 
 [01:56:14] Art Bell:  
-Tell me about
+Tell me about it.
 
 [01:56:15] Catherine Austin Fitts:  
 Well, I went through a process of my company was acting as lead financial advisor to the Department of Housing and Urban Development, and essentially I was part of a group of people who were running a government relatively cleanly and stood in the way of the housing bubble, so they had to go. So you had a phony baloney scandal. It pushed the honest people out. It stopped a lot of the internal controls or things that would have prevented a bubble from taking place. And as a result, I ended up in a process where I lived through 18 audits and investigations, 12 years of litigation and sort of the cleanup of litigation. And in the process, I learned a great deal about how control is engineered on a very centralized basis, and how things really work covertly. Because to kind of get out of the mess, I had to look deeply. You know, I had to live through the physical harassment, learn how it was being engineered, et cetera, et cetera.
@@ -1037,7 +1034,7 @@ The other thing is I don't see. I certainly don't see violent revolution happeni
 No, you're right, Catherine. Here's Richard in Las Vegas. You're on the air with Catherine. Good morning.
 
 [02:08:36] Caller 2 (Richard):  
-Ah, good morning. Good morning, Art. God bless you and your family in this upcoming New Year. I wish you both, all of you, the best. Same for you, Catherine. And I appreciate you taking my call, Art. You're making my night not so spiffy. I have a couple of points, and then just a couple quick questions.
+Ah, good morning. Good morning, Art. God bless you and your family in this upcoming New Year. I wish you both, all of you, the best. Same for you, Catherine. And I appreciate you taking my call, Art. You're making my night not so spiffy. I have a couple of points, and then just a couple of quick questions.
 
 [02:09:00] Art Bell:  
 Go ahead.
@@ -1183,7 +1180,7 @@ Thanks for taking my call.
 Sure.
 
 [02:21:34] Caller 5 (Jim):  
-Yeah, I'm in a bit of a powder keg situation. I have a building here in Tacoma that I'm putting on the market, and you know I've identified a buyer, and it's just it's mind boggling and frustrating. He's qualified, and the bank is almost- they won't release the money. They won't. They won't finance him. It's almost like things have changed overnight. From where they were, you know, loose and juicy with financing everybody, to now they're on the other end of the extreme, where they're just not kicking out the assets, and it's really putting things into perspective. You know, I don't know if it's going to change after the inauguration, or if you have some inside information about that. But it just doesn't seem right.
+Yeah, I'm in a bit of a powder keg situation. I have a building here in Tacoma that I'm putting on the market, and you know I've identified a buyer, and it's just it's mind boggling and frustrating. He's qualified, and the bank is almost- they won't release the money. They won't. They won't finance him. It's almost like things have changed overnight. From where they were, you know, loose and goosey with financing everybody, to now they're on the other end of the extreme, where they're just not kicking out the assets, and it's really putting things into perspective. You know, I don't know if it's going to change after the inauguration, or if you have some inside information about that. But it just doesn't seem right.
 
 [02:22:18] Art Bell:  
 Okay, Catherine, what do you know about the beginning movements again of the credit markets? Is it going to start moving again, or you know, as he put it, are they just going to hold on to it no matter what somebody's credit score? The banks are just going to hold on to the money; they're not going to let it go.
@@ -1237,10 +1234,10 @@ Okay. A couple of quick questions. One is, how much, how widely can the common l
 Okay.
 
 [02:29:05] Catherine Austin Fitts:  
-Well, my guess is the Canadian economy is much stronger than the American economy. You have huge natural resources, fewer people, more cultural cohesion. Whether the Canadian banking system is the strongest in the world, certainly there are a lot of market commentators that say that. I'm not an expert. I would say that the financial system globally is so interconnected that the weaknesses that we've seen in other places, including the United States, could very dramatically impact the Canadian financial system. So I'm not sure that anybody completely gets out of the problem. Common law
+Well, my guess is the Canadian economy is much stronger than the American economy. You have huge natural resources, fewer people, more cultural cohesion. Whether the Canadian banking system is the strongest in the world, certainly there are a lot of market commentators that say that. I'm not an expert. I would say that the financial system globally is so interconnected that the weaknesses that we've seen in other places, including the United States, could very dramatically impact the Canadian financial system. So I'm not sure that anybody completely gets out of the problem.
 
 [02:29:52] Caller 7 (Al):  
-Right of offset.
+Common law right of offset?
 
 [02:29:53] Catherine Austin Fitts:  
 Common law right of offset. This is kind of one of my bugaboos because the common law right of offset was used was asserted by the Department of Justice in the litigation that I was involved in with the federal government. So it's something I've gotten deeply into. I'm not an attorney, but my guess is that the common law right of offset could be used in literally any circumstance where debt has been originated with material omissions in disclosure or what I would call fraudulent inducement. But of course, what you can do is ultimately what you can succeed in asserting with creditors, or what the courts will support. And we're at the beginning of that being battled out in the courts, if it ever is. I hope it is. But my guess is yes. Common law right of offset could be offset in many different situations where there has been significant fraud or criminal behavior in the creation of an obligation, whether debt or taxes.
