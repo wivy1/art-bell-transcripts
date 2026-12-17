@@ -20,7 +20,7 @@ I'm not going to do a long introduction because they know you.
 If they don't know us by now, they'll never know us.
 
 [00:06:29] Art Bell:  
-Yeah, something like that. Anyway, I saw your special. I thought it was fantastic. Everybody should know. They put off the second or the replay of it, and I think that's good. Until when?
+Yeah, something like that. Anyway, I saw your special. I thought it was fantastic. Everybody should know they put off the second, or the replay of it, and I think that's good. Until when?
 
 [00:06:40] Richard C. Hoagland:  
 The 27th of May.
@@ -29,7 +29,7 @@ The 27th of May.
 May 27th.
 
 [00:06:43] Richard C. Hoagland:  
-Yeah, PAX apparently had three weeks of other programming that normally they would rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars?" We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery. I understand even the PAX people are having trouble fulfilling orders. So just, you know. Now, a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong day on the calendar. They were out walking the dog.
+Yeah, PAX apparently had three weeks of other programming that normally they would rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars?" We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery, I understand. Even the PAX people are having trouble fulfilling orders. So just, you know. Now, a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong date on the calendar. They were out walking the dog.
 
 [00:07:23] Art Bell:  
 Ah, boy.
@@ -68,7 +68,7 @@ As a matter of fact, I brought that up, having been educated visually.
 I heard it. I heard it last night.
 
 [00:08:27] Art Bell:  
-Yeah, there you are. The visual, finally understanding. You know, you talk numbers and people's eyes start rolling, but when you see it applied visually, Richard, exactly, there's a big impact.
+Yeah, there you are. The visual. Finally, understanding. You know, you talk numbers and people's eyes start rolling, but when you see it applied visually, Richard, exactly, there's a big impact.
 
 [00:08:39] Richard C. Hoagland:  
 Well, remember what Gene Roddenberry told me many, many, many years ago when I brought him all this in the flush of first finding what we might be dealing with, and I spent like hours at Paramount. We went to lunch in the commissary, and I mean, I'd known Gene for years; we were very good friends. We did a lot of neat stuff together, and you know, here's the guy who created Star Trek, you know, which of course is one of the reasons why we call this the Enterprise Mission in his honor.
@@ -77,7 +77,7 @@ Well, remember what Gene Roddenberry told me many, many, many years ago when I b
 Yes.
 
 [00:09:03] Richard C. Hoagland:  
-And he looked at me with the photos spread out all over his office floor, and he says, "But Dick, I mean, this is not like-" What, 15 years ago, something like that. He says, "But Dick, if this is real, it would be on television." So as of Friday night, Gene, you know, wherever you are, it's on TV. Yes, it's real.
+And he looked at me with the photos spread out all over his office floor, and he says, "But Dick, I mean, this is not like..." What, 15 years ago, something like that? He says, "But Dick, if this is real, it would be on television." So as of Friday night, Gene, you know, wherever you are, it's on TV. Yes, it's real.
 
 [00:09:22] Art Bell:  
 All right, very good. Now, Richard, update. Everybody wants to know, well, what about the Antarctic? What's going on now?
