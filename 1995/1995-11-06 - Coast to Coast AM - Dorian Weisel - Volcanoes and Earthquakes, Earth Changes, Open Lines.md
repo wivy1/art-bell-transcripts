@@ -382,31 +382,31 @@ It was it was if it was more like if you'll come to my side,
 Yes,
 
 [00:20:38] Caller 4 (Jeff):  
-You will be prosperous, because it was at a time in my life. I'm a physician. It was at a time in my life when I was trying to get into medical school, and everything was all all hope and and and in the future, but you know, nothing was really happening.
+You will be prosperous, because it was at a time in my life. I'm a physician. It was at a time in my life when I was trying to get into medical school, and everything was all hope and in the future, but you know, nothing was really happening.
 
 [00:20:54] Art Bell:  
-So he he knew that you needed something, and you might have been at a moment of weakness.
+So he knew that you needed something, and you might have been at a moment of weakness.
 
 [00:20:59] Caller 4 (Jeff):  
 Absolutely, I was at a weak point.
 
 [00:21:00] Art Bell:  
-Look, I am I am at a weak point, mine. I've got to take a break. You want to hold on?
+Look, I am at a weak point in mine. I've got to take a break. You want to hold on?
 
 [00:21:05] Caller 4 (Jeff):  
 Oh please!
 
 [00:21:06] Art Bell:  
-All right, we'll hold you through the break. I'll get through medical school, kid. Just sign right here. No big deal. We'll be right back.
+All right, we'll hold you through the break. "I'll get you through medical school, kid. Just sign right here. No big deal." We'll be right back.
 
 [00:22:37] Art Bell:  
-What, American, cynical? Ha! Here's a fax that just came in, dear Art. At least his meaning Rabin's body. At least his body wasn't found in the park with a phony suicide note. Back to my caller, Doctor. It is correct.
+What, American, cynical? Ha! Here's a fax that just came in: "Dear Art. At least his," meaning Rabin's body. "At least his body wasn't found in the park with a phony suicide note." Back to my caller. Doctor, it is, correct?
 
 [00:22:57] Caller 4 (Jeff):  
-Yes, this Jeff from Memphis, WMC.
+Yes, this is Jeff from Memphis, WMC.
 
 [00:22:59] Art Bell:  
-Oh, okay, Jeff. And you are-you are now a physician, full-fledged.
+Oh, okay, Jeff. And you are-you are now a physician, full-fledged?
 
 [00:23:03] Caller 4 (Jeff):  
 Yes, sir. I've been in private practice for almost four years now.
