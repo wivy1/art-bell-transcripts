@@ -3202,13 +3202,13 @@ Trash, huh?
 Yes.
 
 [02:06:14] Art Bell:  
-Okay, it's three and one. You've trashed him, Vic. They have trashed you by a vote of three to one. You've been trashed.
+Okay, it's three and one. You've trashed him. Vic, they have trashed you. By a vote of three to one, you've been trashed.
 
 [02:06:23] Caller 70 (Vic):  
-Well, the one lady was absolutely right. The first part of it was correct, but the last part was not true. He nailed it right on the head.
+Well, the one lady was absolutely right. The first part of it was correct, but the last part was not true. She nailed it right on the head.
 
 [02:06:30] Art Bell:  
-So the ring part was not true.
+So the ring part was not true?
 
 [02:06:32] Caller 70 (Vic):  
 The ring part was not true.
@@ -3238,7 +3238,7 @@ Mainly quarters. Well, how much total cash in your early career do you think you
 I don't know, maybe a couple of bucks.
 
 [02:07:01] Art Bell:  
-Couple of dollars. Small.
+A couple of dollars? Small.
 
 [02:07:04] Caller 70 (Vic):  
 I ate a lot of nickels. I ate a lot of nickels, Art.
@@ -3274,10 +3274,10 @@ All right, where are you?
 I'm in Las Vegas.
 
 [02:07:35] Art Bell:  
-What's your
+What's your...
 
 [02:07:36] Caller 75 (Uther):  
-Name is Uther.
+My name is Uther.
 
 [02:07:37] Art Bell:  
 Luther. Yeah. Or Luther.
@@ -3292,13 +3292,13 @@ Uther.
 Yeah, like Arthur's father. U-T-H-E-R.
 
 [02:07:44] Art Bell:  
-Yeah, I've got it, Uther. All right. Unusual name. Yeah.
+Yeah, I've got it, Uther. All right. Unusual name.
 
 [02:07:48] Caller 75 (Uther):  
-Weird parents.
+Yeah. Weird parents.
 
 [02:07:49] Art Bell:  
-How'd you do with school in school with that?
+How'd you do with school... in school with that?
 
 [02:07:52] Caller 75 (Uther):  
 Kids are mean.
