@@ -19,7 +19,7 @@ This is kind of an interesting fact from one of my listeners. Art, scientists ha
 
 Somebody sent me the history of masonry, otherwise known as the doctors who wear the aprons. In medieval times, masonry was also known as the brotherhood or the craft. Freemasonry evolved from the craft guilds of stone masons, hence the name. In 1717, you can see, these societies have been around a long time. The foundation of the United Grand Lodge of the Ancient Free and Accepted Masons of England, the oldest body in masonry, arrives in 1733. The first American lodge was established in Boston. In 1791, the first performance of Mozart's opera, The Magic Flute, outrages Vienna's Freemasons by allegedly revealing some of their secrets. In 1888, Jack the Ripper murders five prostitutes in the East End of London. In his book, The Brotherhood. Granada, 1983. Stephen Knight claimed the killings were committed by three Freemasons in order to prevent the prostitutes revealing the fact that Prince Edward had secretly married and fathered a child by a Roman Catholic commoner. Oh, could it be true? In 1952, Prince Philip joins the Navy Lodge 2612. He was a reluctant Mason and had to be persuaded to join by George VI. In 1967, in a ceremony at the Royal Albert Hall, in order to mark the 250th anniversary of the Grand Lodge. The Duke of Kent is installed as Grand Master. See, these secret societies have secret grand names too, like Grand Master. In 1982, God's Banker, that's God's Banker, Roberto Calvi, a leading Mason, is found hanged beneath Blackfriars Bridge in London. Oh my! Why do you think that happened? Some famous Masons you may not have known about: Mozart, Boswell, Oscar Wilde, Franklin Roosevelt, Ernest Borgnine, Buzz Aldrin. The Masonic symbols include square, compass, plumb line, and level. White leather aprons, ritual colors of blue and gold. So there you have a brief history of what little we know about Masons. But you see, it's not just the Masons. It's an entire range of secret societies. Some of them that would make the Masons look like pikers, you know, in comparison. And why is that? I'll tell you why. Because we don't know about them because they're secret. Where can you find out about them? Only here, and only tonight. So, if you belong to a secret order of some kind, and you want to tell us or tantalize us with just a little of the information about your organization, its goals, its desires, its passions, its rituals, then this is your night. Tomorrow may not be your day, but it is your night. Secret societies. Come on, we're ready for you. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:20:15] Ross Mitchell:  
+[00:20:15] Ross Mitchell (recording):  
 Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:20:55] Art Bell:  
@@ -471,7 +471,7 @@ I don't believe so.
 [00:37:41] Art Bell:  
 All right, well, listen. I've got to go. Am I in some doubt?
 
-[00:39:00] Ross Mitchell:  
+[00:39:00] Ross Mitchell (recording):  
 Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from our Kingdom of Nye.
 
 [00:40:09] Art Bell:  
@@ -1462,8 +1462,8 @@ You take care. All right. This should test your memory a little bit. Don't touch
 [01:19:20] Art Bell:  
 Better listen carefully. All this came from a secret society. Our future laid out for us.
 
-[01:20:15] Ross Mitchell:  
-Callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
+[01:20:15] Ross Mitchell (recording):  
+First time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:20:25] Art Bell:  
 I rather lean toward the tearing down and starting again part. Good morning, everybody. I'm Art Bell. We're talking about secret societies. 9595? Oh, I don't think so. I'm pretty curious right now about 2000, and it's almost here. By the way, we're working on a replacement for that noise that I'm playing for some stations out there who have to have it. So we're working on a silent stealth replacement for it. Now it'll be a little while, but we're going to get it done. We are working hard. God, I love secrets. I really love secrets. So that's what I want to hear tonight: secrets. People who are willing to blab, maybe blab and run. I don't know. Anyway, we'll kind of intersperse that with some regular phone traffic like this. East of the Rockies, you're on the air. Hello.
@@ -2110,7 +2110,7 @@ Yes. In fact, like I said, I'm the one that originally invented it, so it's a re
 [01:36:39] Art Bell:  
 Well, I certainly want one, but I don't I just don't have any advice give you. Listen, all I can say is stay tuned.
 
-[01:38:37] Ross Mitchell:  
+[01:38:37] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. That's the Kingdom of Nye, N-Y-E. That Nye.
 
 [01:39:24] Art Bell:  
@@ -2620,8 +2620,8 @@ Thank you, Art.
 [01:58:14] Art Bell:  
 Take care. All right, we break right here. Secret societies and open lines all night long. This is Coast to Coast AM.
 
-[01:59:51] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[01:59:51] Ross Mitchell (recording):  
+Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:00:24] Art Bell:  
 Certainly is. Good morning, everybody. It's great to be here. We're talking about secret societies and whatever else you want to talk about. Open lines, and we may well do exactly the same. Well, not exactly the same thing. Tomorrow night in the first hour, we are going to have Linda Moulton Howe here, and I'm sure you're aware somebody has poisoned, it would appear, about 20,000 endangered birds. It's the damnedest story you've ever heard. She's got the lowdown on it tomorrow night. The first hour. After that, who knows? Chances of quitting actually would improve if I were strapped to a chair, and fed intravenously. First time caller line, you're on the air. Hi.
@@ -3106,7 +3106,7 @@ Okay.
 [02:16:32] Art Bell:  
 All right. I'm kind of hung up on this song too, and this instrument, whatever it Anybody know who's singing this? It's a trick question now. Answer is. He's the same guy who sang the song going into the break. Same guy. Do you have it? Andy Williams.
 
-[02:18:52] Ross Mitchell:  
+[02:18:52] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at 1-775-727-1295. That's 1-775-727-1295. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:19:10] Art Bell:  
@@ -3538,7 +3538,7 @@ Absolutely, that also explains some of the extraterrestrials that we're beginnin
 [02:36:25] Art Bell:  
 All right, Mister Love, I'm out of time. Got to run. Sorry. Run like the wind. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:37:27] Ross Mitchell:  
+[02:37:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator, and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:38:25] Art Bell:  
@@ -4039,7 +4039,7 @@ Absolutely. This is very important.
 [02:56:58] Art Bell:  
 All right. Good. Well, this is for maybe a steel helmet.
 
-[02:58:14] Ross Mitchell:  
+[02:58:14] Ross Mitchell (recording):  
 Art Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:59:06] Art Bell:  
