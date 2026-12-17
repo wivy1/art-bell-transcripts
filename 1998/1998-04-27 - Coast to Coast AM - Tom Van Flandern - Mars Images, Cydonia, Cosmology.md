@@ -4,7 +4,7 @@
 **Guest:** Tom Van Flandern  
 **Topics:** Mars Images, Cydonia, Cosmology  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 Seven twelve twenty-two. Now here again is Art.
 
 [00:00:03] Art Bell:  
@@ -136,7 +136,7 @@ The talk station, AM 1500 KSTP. 1500 KSTP.
 [00:21:01] Art Bell (recording):  
 For the Twin Cities and beyond, I'm Art Bell, live on AM 1500 KSTP.
 
-[00:21:27] Ross Mitchell:  
+[00:21:27] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
 
 [00:21:35] Art Bell:  
