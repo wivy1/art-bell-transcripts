@@ -95,10 +95,7 @@ Yes, yes.
 I can only suggest to him that if it is just a comet, then I would, I would find it hard to explain how a nobody like myself could make predictions about the comet, and they come to fruition. Now, maybe I am the luckiest man on the face of this earth.
 
 [00:21:09] Art Bell:  
-Well, listen, I can tell you what Dr. Hale would say. He would say, "You're getting a white tail and a blue tail because it's burning two different substances as it, you know, as it nears the sun." Hold on a moment, Robert. Robert Morning Sky, Hopi Apache, nobody. He'll be back with us. He is not nobody. This is
-
-[00:21:40] Unknown Speaker 1:  
-CBC.
+Well, listen, I can tell you what Dr. Hale would say. He would say, "You're getting a white tail and a blue tail because it's burning two different substances as it, you know, as it nears the sun." Hold on a moment, Robert. Robert Morning Sky, Hopi Apache, nobody. He'll be back with us. He is not nobody. This is CBC.
 
 [00:22:11] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -121,19 +118,19 @@ Nangaso
 [00:26:10] Robert Morning Sky:  
 Hu. Okay, Nangaso Hu. Now this kachina figure, and very quickly let me let your audience know that cachinas do not represent gods. They are not cachina dolls, the misnomer that's used in the tourist market today. They are representations of figures that we see, and by we I mean the Hopi. We see them in nature everywhere. The wind has a cachina, the bear, the eagle, everything has a spirit, a breath, an essence.
 
-[00:26:40] Unknown Speaker 2:  
+[00:26:40] Unknown Speaker 1:  
 Right.
 
 [00:26:40] Robert Morning Sky:  
 And this is the cachina. Now there are families of cachinas. There are animal cachinas, there are bird cachinas, there are star cachinas. In other words, several cachinas that represent the spirit of various different stars.
 
-[00:26:56] Unknown Speaker 2:  
+[00:26:56] Unknown Speaker 1:  
 Okay.
 
 [00:26:57] Robert Morning Sky:  
 Years ago, I was presenting a lecture at one of the universities here in Arizona, I was presenting the stories, the mythology, the legends, the cosmology behind these figures, and it was specifically geared towards the family of Star Kachinas. I had, for example, a figure known as Iwiro, who is known as he has a black and white face. Sohu, who has a yellow face, and then there were several different Star Kachinas. And as I was explaining each one, the audience, again not versed in the Hopi names and in the cosmology, they said, "Well, which one of the Star Kachinas are you talking about? Is that the yellow paws starcucina? Is that the black and white paws starcucina?" And the figure even back then that I was talking about is Nangasuhu, who represents a long-tailed star. As a matter of fact, the longest-tailed star in all of the starcucina family. He is remarkable because one, he has a blue face with an enormous four-pointed star right emblazoned on the front of the face of the cucina. The the headdress that this cucina wears is astounding. It's enormous. It's like those war bonnets that you see in the old movies, and it trails all the way down to the floor. Nangasuhu is properly referred to in the Hopi world as the Chasing Star or even the Meteor Cachina. However, in the lecture, I pointed to this Cachina as a what I was suggesting at that time, as I am now, a participant in prophecies, and I referred to him as the Blue Pause Star Cachina. Ah, I've got you. Okay. I came on your program, and I have to say that in my excitement to talk about the prophecies, I did not afford the audience an opportunity, the explanation, and I referred to this as the Blue Star Cachina. I've been doing this for 30 years now. I have to tell you, when I presented this lecture, actually it was about 25 years ago.
 
-[00:29:18] Unknown Speaker 2:  
+[00:29:18] Unknown Speaker 1:  
 Right.
 
 [00:29:18] Robert Morning Sky:  
@@ -475,7 +472,7 @@ They're referring to a remote viewer named Ed Dames, who believes a plant pathog
 [01:23:44] Robert Morning Sky:  
 Right. I've got to say that in in that regard, in some of the claims that I have heard about the comet, I I find nothing in the prophecy to support it. I see nothing either in the astronomy magazines, any of the data that's coming in from the contacts we have, you know, with astronomers or with Hubble, I don't find anything to support that. However, the prophecy does not rule that out. My understanding of the plant pathogen scenario, the let me allow me to use the word crop dusting effect, does not permit you to isolate those who have the good heart, those that you don't want to exterminate. There's no way to protect them in that scenario. So I don't see that happening. I don't see that as part of prophecy. That that one's just a little too far out for me. All right. Now, in regards to the first part, can I be very specific.
 
-[01:24:45] Unknown Speaker 2:  
+[01:24:45] Unknown Speaker 1:  
 Yeah,
 
 [01:24:45] Robert Morning Sky:  
@@ -529,7 +526,7 @@ Oh no, that's well said. That's a good answer. All right, one more. Art, please 
 [01:30:05] Robert Morning Sky:  
 Absolutely, yes. I started to touch on it. Thank you very much for reminding me. Back a few years ago, there was a white calf, white buffalo calf, that was born. Other white buffalo calves had been born, but what was significant about this one was one. It was prophesized that the beginning of the transformation, the beginning of the end of this time, would be signaled by the arrival of a female white buffalo calf. Now, many elders did go, and many elders paid their respect. But I will, I am willing to wager that there were many elders who were standing there looking at the calf, wondering when will the second one appear. Again, I go back to the the explanation that the beginning sign must appear in pairs.
 
-[01:30:56] Unknown Speaker 2:  
+[01:30:56] Unknown Speaker 1:  
 Right.
 
 [01:30:56] Robert Morning Sky:  
@@ -577,11 +574,8 @@ Well, Hale-Bopp should not have been that bright or apparent at that time. Howev
 [01:33:58] Robert Morning Sky:  
 Okay, thank you. And I'm familiar with the magazine and can't actually recommend it. In regards, number one, to the lady's question, was this? I'm sorry, I may have missed it. Was this a year ago that this blob appeared?
 
-[01:34:13] Unknown Speaker 3:  
-Right,
-
-[01:34:14] Art Bell:  
-Exactly right.
+[01:34:13] Art Bell:  
+Right, exactly right.
 
 [01:34:15] Robert Morning Sky:  
 If it occurred a year ago, then it was very likely the comet Hyakutake that she spotted. So that's that's probably the case, especially if it was during this time frame. In regards to the question, why do I not make appearances any longer?
@@ -654,9 +648,6 @@ Sir. Okay. So anyway, she has brought me back to my my roots, which my father wa
 
 [01:39:13] Art Bell:  
 All right. Well, that certainly coincides with what everybody seems to be saying. And Robert, I respect you, but you're one person. But I listen to many people, and it's beginning to really bother me that these many people, you included, are all saying just about the same thing. And if people out there wish to ignore it, then, in my opinion, they are the ones who are liable to end up to be oven scrapings.
-
-[01:39:44] Unknown Speaker 4:  
-We're.
 
 [01:39:44] Art Bell:  
 We're at the bottom of the hour, and we will be right back with Robert Morning Sky.
@@ -940,11 +931,8 @@ It from the eyes of outside, you know.
 [01:57:38] Art Bell:  
 I think I understand. Yes, here in the desert, I get some email and faxes from people in the cities, Robert, and they can't see this comet. Or if they can, they barely perceive it, and they can't begin to understand the way it looks here, or perhaps where you are. I don't know, but here, where the skies are dead clear and the Milky Way extends from one horizon to the other, the comet is so spectacular that I can't find words to properly express it.
 
-[01:58:17] Unknown Speaker 5:  
-Exactly,
-
-[01:58:18] Robert Morning Sky:  
-And and and I think that is the sadness of civilization. And I invite people to look up what the word " sophisticate" means in the dictionary. I mean, really look it up. But I think if one looks at the comet, and you have to understand that what we're looking at is, as I understand, the last estimate, the diameter of this thing is about 25 miles. Now that's correct. For for me, that's approximately the size of the city of Phoenix. It is approximately 123 million miles away. Now, as I understand it, right now the comet Hale-Bopp is approximately twice as far as Mars. Now the other night we were looking at at the Mars body, and it was reflecting light.
+[01:58:17] Robert Morning Sky:  
+Exactly. And I think that is the sadness of civilization. And I invite people to look up what the word " sophisticate" means in the dictionary. I mean, really look it up. But I think if one looks at the comet, and you have to understand that what we're looking at is, as I understand, the last estimate, the diameter of this thing is about 25 miles. Now that's correct. For for me, that's approximately the size of the city of Phoenix. It is approximately 123 million miles away. Now, as I understand it, right now the comet Hale-Bopp is approximately twice as far as Mars. Now the other night we were looking at at the Mars body, and it was reflecting light.
 
 [01:59:03] Art Bell:  
 Right.
@@ -967,11 +955,8 @@ Oh yes, sir. Thank you. I'm just enjoying myself. Thank you very much for the op
 [01:59:30] Art Bell:  
 Robert Morning Sky will be right back. I'm Art Bell, and you're listening to the Independent CBC Radio Network. Sorry, I can't resist that. We'll be right back.
 
-[01:59:59] Unknown Speaker 2:  
-Call
-
 [02:00:44] Ross Mitchell:  
-Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:06] Art Bell:  
 Well, it is. I was trying to give some poor fellow in Miami the place where he could listen fourteen hundred on the dial in Miami, WFTL, and so we double bumped our way back. All right, here we are once again. By the way, if you want to get a copy of the program you're hearing tonight with Robert Morning Sky or any other guest appearance that we have had, you can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. This will be a four hour program. Repeating, this will be a four hour program. 1-800-917-4278. Here once again is Robert Morning Sky. Hi Robert.
@@ -1034,10 +1019,7 @@ All right, any specific question?
 Yes, Robert. When I met with you at the conference, we discussed certain things about alien visitations and alien civilizations, which have contact with our world, whether or not the normal human beings realize it.
 
 [02:03:48] Robert Morning Sky:  
-Yes, that's correct, and I have to tell you that that and thank you because one of the difficulties that this prophecy presents us, and so far it appears to be remarkably accurate. It does warn us that prior to the arrival of the purifier, prior to the arrival of the older brother, that there will be additional entities, other star beings that will appear. Now, please understand what I am trying to present you as a word of caution. This is not about doom and gloom. I am not personifying all extraterrestrials and star beings in this regard. But the prophecy is very clear. We will be visited by star beings who do not have the best for us in their minds. And let me let me give you this example. I am Native American, and I'm very proud of that. But a few hundred years ago, there were Native Americans who, in their world, saw these extraordinary floating ships in the water in these great waters. These were unidentified floating objects,
-
-[02:05:02] Unknown Speaker 2:  
-Right?
+Yes, that's correct, and I have to tell you that that and thank you because one of the difficulties that this prophecy presents us, and so far it appears to be remarkably accurate. It does warn us that prior to the arrival of the purifier, prior to the arrival of the older brother, that there will be additional entities, other star beings that will appear. Now, please understand what I am trying to present you as a word of caution. This is not about doom and gloom. I am not personifying all extraterrestrials and star beings in this regard. But the prophecy is very clear. We will be visited by star beings who do not have the best for us in their minds. And let me let me give you this example. I am Native American, and I'm very proud of that. But a few hundred years ago, there were Native Americans who, in their world, saw these extraordinary floating ships in the water in these great waters. These were unidentified floating objects, right?
 
 [02:05:03] Art Bell:  
 Yes.
@@ -1177,7 +1159,7 @@ You know, I would. Again, comes the answer. Any questions for Robert?
 [02:17:52] Caller 13:  
 Well, I was just wondering, in regards to the pyramids, it seems to me like most religion really begins and ends with the pyramids, and I was wondering if he has any comments about that.
 
-[02:18:06] Unknown Speaker 6:  
+[02:18:06] Unknown Speaker 2:  
 Okay.
 
 [02:18:08] Robert Morning Sky:  
@@ -1192,11 +1174,8 @@ Yes,
 [02:18:28] Art Bell:  
 Thank you. Stay right where you are. We'll be right back. This is CBC.
 
-[02:18:44] Unknown Speaker 7:  
-Art
-
 [02:19:10] Ross Mitchell:  
-Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:47] Art Bell:  
 Would I like a pointer, sisters? Ha ha! A poster. What a silly question. I love them, as you know. Good morning, everybody, and welcome in. My guest is Robert Morning Sky, Native American, Hopi and Apache. If you have a question, now's a good time to come. If you'd like to get a copy of the program, we can arrange it. Twenty-four hours a day. This one will be a four-hour program. Call 1-800-917-4278. That's 1-800-917-4278. If you would like to join me in a chat room, all you've got to do is get onto America Online right now. Go up and hit the go to thing and keyword and enter Art Bell A R T B E L L. And when you get there, click on the Grassy Knoll chat room and we'll see you in there. They're talking about the program in there. That's the Grassy Knoll chat room on AOL. All right, back now to Robert Morning Sky. Robert, you there?
@@ -1347,7 +1326,7 @@ So, are you saying that none of your prophecies? Because I'm sorry, but we do no
 [02:29:07] Robert Morning Sky:  
 In my prophecies, I've released a book in which I describe the Hopi prophecies and others.
 
-[02:29:13] Unknown Speaker 2:  
+[02:29:13] Unknown Speaker 1:  
 Huh.
 
 [02:29:13] Robert Morning Sky:  
@@ -1581,14 +1560,11 @@ Well, you labeled me as such last night because I tried to tell you about a thre
 [02:43:07] Art Bell:  
 I thought you were a postal worker for a minute.
 
-[02:43:09] Unknown Speaker 8:  
-No,
-
-[02:43:10] Caller 21 (Machine Gun John):  
-But if you're a fair man, like you say you are, I
+[02:43:09] Caller 21 (Machine Gun John):  
+No, but if you're a fair man, like you say you are...
 
 [02:43:14] Art Bell:  
-Never said I was fair.
+I never said I was fair.
 
 [02:43:15] Caller 21 (Machine Gun John):  
 Well, when a person has a biblical vision, maybe it's worthy to take note of it because you know you're letting people that do tend to go New Age, you're letting Indians or whatever have their say. Did
@@ -2028,7 +2004,7 @@ Okay. I think I could confirm what Sean David Morton was saying about the alien 
 [03:04:11] Art Bell:  
 Ah, you know what? You're not the only one. Since he was on the air, and since that photograph has been on my website, I have had a cascade of people saying, you know, including Linda Moulton Howe. She'll mention it next week. We talked privately.
 
-[03:04:26] Unknown Speaker 9:  
+[03:04:26] Unknown Speaker 3:  
 Huh.
 
 [03:04:26] Art Bell:  
@@ -2119,13 +2095,10 @@ Now at five fifteen, I went to go make a sandwich. When I came back at five thir
 Well, then I missed it.
 
 [03:08:09] Caller 31:  
-Well, I guess so.
-
-[03:08:11] Unknown Speaker 10:  
-But I wonder what that
+Well, I guess so. But I wonder what that thing was.
 
 [03:08:11] Art Bell:  
-Thing was. Well, let's see if we can get some other reports. All right. Okay. Because a lot of people are watching Hale-Bopp right now. So, if anybody can confirm what that man said or the other man, come ahead. West of the Rockies, you're on the air. Hi. Hello.
+Well, let's see if we can get some other reports. All right. Okay. Because a lot of people are watching Hale-Bopp right now. So, if anybody can confirm what that man said or the other man, come ahead. West of the Rockies, you're on the air. Hi. Hello.
 
 [03:08:28] Caller 32:  
 Hello, Art Bell. Yes. Well, Mr. Bell, glad to be on the show. Yeah, I was listening to your show Sunday night. I believe it was a replay.
@@ -2283,7 +2256,7 @@ Before they became finite and invisible.
 [03:13:23] Caller 34 (Mike):  
 Yeah, but to you, they it would appear to to move just like light. It would still move at at that speed away from you. That's one of the interesting properties of light, though.
 
-[03:13:33] Unknown Speaker 11:  
+[03:13:33] Unknown Speaker 4:  
 All
 
 [03:13:33] Caller 34 (Mike):  
