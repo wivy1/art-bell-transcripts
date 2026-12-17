@@ -2158,7 +2158,7 @@ Yeah, we'll keep us posted.
 All right. Well, believe me, we will. This is the program that stays on top of weird stories, no matter how weird they may be. I worry I'm going to get a call from him from in the pokey somewhere. But he did say, coming down to giving the money back or going to the pokey, he would definitely give the money back. That remains to be seen. Wildcard line, you're on the air.
 
 [02:30:03] Caller 25:  
-KQMS, Southern California.
+KQMS, Redding, California.
 
 [02:30:04] Art Bell:  
 Well, good morning to you.
