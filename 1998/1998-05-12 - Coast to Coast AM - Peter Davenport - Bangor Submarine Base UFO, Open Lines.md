@@ -2069,7 +2069,7 @@ Yeah, I'll see what I can do. I, you know, it's in other words, it's on a CD.
 I can give you my address off the air if you want it or whatever.
 
 [02:08:16] Art Bell:  
-Here's my problem. If I do that, if I say yes, then I'll get a million goods. I
+Here's my problem. If I do that, if I say yes, then I'll get a million goods.
 
 [02:08:20] Caller 21 (Sue):  
 I know it. I know it. I know it.
@@ -2093,7 +2093,13 @@ How's that? All right.
 I will do that.
 
 [02:08:29] Art Bell:  
-All right. Thank you. Thank you. Take care. It's the only copy of it that I know of. East of the Rockies, you're on the air. Hello.
+All right. Thank you.
+
+[02:08:29] Caller 21 (Sue):  
+Thank you. Take care.
+
+[02:08:30] Art Bell:  
+It's the only copy of it that I know of. East of the Rockies, you're on the air. Hello.
 
 [02:08:37] Caller 22 (Marco):  
 Thank you. How you doing? This is Marco calling you from Houston.
