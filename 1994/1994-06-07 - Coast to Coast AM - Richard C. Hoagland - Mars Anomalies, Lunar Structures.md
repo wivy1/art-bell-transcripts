@@ -1129,7 +1129,7 @@ Yes. Now, obviously, there's a lot of work for us to do, both at the level of sc
 [01:03:39] Art Bell:  
 All right, Richard, hold it right there. Thank you. That's a good place to hold it. As a matter of fact, well, if this doesn't keep you riveted, check your pulse. You're probably not really here.
 
-[01:03:58] Ross Mitchell:  
+[01:03:58] Ross Mitchell (recording):  
 We're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:04:04] Art Bell:  
@@ -1537,7 +1537,7 @@ The trend curve is in the right direction, Art. This is an idea whose time has c
 [01:23:34] Art Bell:  
 All right, Richard, hold on. We're going to open up the phone lines next hour. Stay right where you are. Richard C. Hoagland is my guest, author of the Monuments of Mars, and now with some startling information on the moon, and we'll get the phone lines open into this next hour. So get your dialing finger ready. This is CBC.
 
-[01:23:55] Ross Mitchell:  
+[01:23:55] Ross Mitchell (recording):  
 This is Coast to Coast AM on the CBC Radio Network.
 
 [01:23:58] Art Bell:  
