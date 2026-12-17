@@ -503,7 +503,7 @@ Yeah, Art Bell.
 Yes, sir.
 
 [00:56:49] Caller 8:  
-Yes, I've been listening to you exactly here this week. It's great to have you on the air, and I really want to thank you for having a national wide audience like this, where everybody can get their point across and everything.
+Yes, I've been listening to you exactly here this week. It's great to have you on the air, and I really want to thank you for having a nationwide audience like this, where everybody can get their point across and everything.
 
 [00:57:01] Art Bell:  
 Well, if we can manage this, you know, the best minds at AT and T, they gave us a call yesterday, and they said they're putting their heavy hitters, the biggest execs, the biggest software people, the biggest engineers, to work on trying to create the first truly international 800 line for us.
@@ -1025,7 +1025,7 @@ Okay.
 At this level, we're our. It could be a thousand times, or ten thousand times, or a hundred thousand times the speed that we can think at this level. We speak, we think when we're become spiritual. That's why when people have death experiences or near death experiences, they see their entire life pass before their eyes. This is the quickening. It's the realization and the seeing of your entire life passing before your eyes. Now, in the religious context, the rebirth, the death, and the rebirth through all the different religious.
 
 [01:32:46] Art Bell:  
-All right, sir, we've got to hold it there. I think such an event would be cruel indeed. Having written a book which made me go and revisit much of my life anyway, was cruel enough to take me through it again would be totally unfair. But I suppose it will occur. Maybe they'll have my book up there, you know. Wouldn't that be something if I if I got up to the pearly gates and they sat me down and there, sitting on the desk, was a copy of my book. Ah, boy. By the way, you can still get my book, folks. It's called *The Art of Talk*. And I'm going to even have to dig to get the number. I haven't even mentioned it in a few days since the signing. Boy, that book signing in Portland that was unbelievable. Thousands and thousands of people. But the the book is and will continue to be available if I can find the the number here. Oh, here's high flight. Somebody sent me high flight. Oh, I have slipped the surly bonds of earth and danced the skies on laughter's silvered wings. Sunward I've climbed and joined the tumbling mirth of sun-split clouds and done a hundred things you have not dreamed of. Wielded and soared and swung high in the sunlit silence. Hovering there, I've chased the shouting wind along and flung my eager craft through footless halls of air. Up, up the long, delirious, burning blue, I've topped the wind-swept heights with easy grace. Where never lark or even eagle flew, and while with silent lifting mind I've trod the high, untroubled sanctity of space. Put my, put out my hand and touch the face of God. Isn't that great? That's high flight. If you want a copy of my book, I can take off this page about the book signing. It's done. You can still get a copy of my book in hardback, which is the only way you're ever going to be able to get it, or the audio version is out, out as they say, and I think you'll really enjoy it. It's had very good reviews. The number to call is 1-800-864-7991. Now, here's the only promise I will make. I'm not going to do another book signing. That was my only one. However, should I meet you, a chance encounter somewhere, I would of course sign your book for you. I would never refuse that. So, if you want to get a copy of the book, the number to call is 1-800-864-7991. That's 1-800-864-7991. West of the Rockies, you're on the air. Hello. Hello there.
+All right, sir, we've got to hold it there. I think such an event would be cruel indeed. Having written a book which made me go and revisit much of my life anyway, was cruel enough to take me through it again would be totally unfair. But I suppose it will occur. Maybe they'll have my book up there, you know. Wouldn't that be something if I if I got up to the pearly gates and they sat me down and there, sitting on the desk, was a copy of my book. Ah, boy. By the way, you can still get my book, folks. It's called *The Art of Talk*. And I'm going to even have to dig to get the number. I haven't even mentioned it in a few days since the signing. Boy, that book signing in Portland that was unbelievable. Thousands and thousands of people. But the the book is and will continue to be available if I can find the the number here. Oh, here's high flight. Somebody sent me high flight. Oh, I have slipped the surly bonds of earth and danced the skies on laughter's silvered wings. Sunward I've climbed and joined the tumbling mirth of sun-split clouds and done a hundred things you have not dreamed of. Wielded and soared and swung high in the sunlit silence. Hovering there, I've chased the shouting wind along and flung my eager craft through footless halls of air. Up, up the long, delirious, burning blue, I've topped the wind-swept heights with easy grace. Where never lark or even eagle flew, and while with silent lifting mind I've trod the high, untroubled sanctity of space. Put my, put out my hand and touched the face of God. Isn't that great? That's high flight. If you want a copy of my book, I can take off this page about the book signing. It's done. You can still get a copy of my book in hardback, which is the only way you're ever going to be able to get it, or the audio version is out, out as they say, and I think you'll really enjoy it. It's had very good reviews. The number to call is 1-800-864-7991. Now, here's the only promise I will make. I'm not going to do another book signing. That was my only one. However, should I meet you, a chance encounter somewhere, I would of course sign your book for you. I would never refuse that. So, if you want to get a copy of the book, the number to call is 1-800-864-7991. That's 1-800-864-7991. West of the Rockies, you're on the air. Hello. Hello there.
 
 [01:36:00] Caller 17:  
 Yes, Art.
@@ -1195,7 +1195,7 @@ Well, I've got an excuse now because it's spring break. I can stay as long as I 
 Oh, okay. Well, I'm glad to have you.
 
 [01:39:54] Caller 19 (Mike):  
-Wow. Okay. Well, let me. Okay, let's see. Well, I see. I want to say that I've learned more from your show in the two months that I've been listening than ten years of public education.
+Wow. Okay. Well, let me. Okay, let's see. Well, let's see. I want to say that I've learned more from your show in the two months that I've been listening than ten years of public education.
 
 [01:40:09] Art Bell:  
 Wow. Now it's my turn to say wow.
@@ -1279,13 +1279,13 @@ Okay, she'll she'll know what I'm talking about.
 In other words, it will then lead you into my web page.
 
 [01:42:34] Caller 20:  
-Okay, just just punching Art Bell, and it'll and it'll find itself.
+Okay, just just punch in Art Bell, and it'll and it'll find itself?
 
 [01:42:39] Art Bell:  
 Yes, sort of. Mm-hmm.
 
 [01:42:40] Caller 20:  
-Okay, I'm computer ignorant, so maybe I should learn up against someday.
+Okay, I'm computer ignorant, so maybe I should learn what I'm up against someday.
 
 [01:42:46] Art Bell:  
 Well, go find your friend and have your friend teach you.
@@ -1940,7 +1940,7 @@ Yeah, there you are.
 All righty. Have a good night.
 
 [02:13:00] Art Bell:  
-Right. Take care. And don't forget, everybody, that the press conference is going to be carried on my IRC chat channel. They're going to try and actually sit down there and type it in live as it occurs. Moreover, you're going to be able to ask questions. How you ask? Do I get to the IRC chat channel? You go to my web page. It will tell you all about it there. Easiest way. I can't explain it all here. Go to my web page. It is www dot That's `www.artbell.com`. You'll be instructed, and it'll begin in about three hours. Wildcard line, you're on the air.
+Right. Take care. And don't forget, everybody, that the press conference is going to be carried on my IRC chat channel. They're going to try and actually sit down there and type it in live as it occurs. Moreover, you're going to be able to ask questions. How, you ask, do I get to the IRC chat channel? You go to my web page. It will tell you all about it there. Easiest way. I can't explain it all here. Go to my web page. It is www dot That's `www.artbell.com`. You'll be instructed, and it'll begin in about three hours. Wildcard line, you're on the air.
 
 [02:13:45] Caller 32 (Bill):  
 Hi, Art. Bill from Youngstown, Ohio.
@@ -2381,7 +2381,7 @@ I sent a fax about. I meant to word it as a what if, and it was about a show tha
 Yes.
 
 [02:26:43] Caller 36 (Chris):  
-Okay. It was called Time, and it was written by Dave Clark of the Dave Clark Five, and from his bio, he wrote. He wrote it for many years, worked on, developed it, and it had many big stars in it: Lawrence, Sir Laurence Olivier,
+Okay. It was called Time, and it was written by Dave Clark of the Dave Clark Five, and from his bio, he wrote. He wrote it for many years, worked on it, developed it, and it had many big stars in it: Lawrence, Sir Laurence Olivier,
 
 [02:26:57] Art Bell:  
 Right,
