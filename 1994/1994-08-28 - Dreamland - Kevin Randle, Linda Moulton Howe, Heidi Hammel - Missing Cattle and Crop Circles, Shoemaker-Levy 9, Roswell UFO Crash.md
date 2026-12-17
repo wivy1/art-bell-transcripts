@@ -1680,10 +1680,10 @@ That that is absolutely remarkable, and for all the people who huffed and puffed
 It was on last
 
 [01:57:31] Art Bell:  
-Tuesday. Last Tuesday, they found. And I
+Tuesday. Last Tuesday, they found.
 
 [01:57:32] Caller 25 (Kim):  
-Confirm that that was on because I saw it as well. Yeah. It was fascinating.
+And I confirm that that was on because I saw it as well. Yeah. It was fascinating.
 
 [01:57:36] Art Bell:  
 Well, well, well. All right, and you had a question.
