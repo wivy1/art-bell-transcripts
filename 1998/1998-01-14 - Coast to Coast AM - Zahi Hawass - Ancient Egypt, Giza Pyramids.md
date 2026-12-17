@@ -296,13 +296,13 @@ Okay, now I will tell you exactly that I believe in this coming May in this deba
 Yes, sir.
 
 [00:22:46] Zahi Hawass:  
-And this tunnel was. We would like to reopen it again because we'd like this is cutting exactly in the middle of the Sphinx, and I believe when we open it, we can really understand exactly what's underneath the Sphinx.
+And this tunnel was. We would like to reopen it again because we'd like this is cutting exactly the middle of the Sphinx, and I believe when we open it, we can really understand exactly what's underneath the Sphinx.
 
 [00:23:03] Art Bell:  
 I saw some video of you standing right at that opening, saying that yes, you were going to open it and investigate.
 
 [00:23:13] Zahi Hawass:  
-No, that is another we opened. This tunnel, about I believe about nine years ago, and that tunnel is located on the tail of the Sphinx and goes inside the butt of the Sphinx, about forty-five feet.
+No, that is another tunnel that we opened. This tunnel, about I believe about nine years ago, and that tunnel is located on the tail of the Sphinx and goes inside the butt of the Sphinx, about forty-five feet.
 
 [00:23:28] Art Bell:  
 Right.
@@ -476,7 +476,7 @@ That's really not true. I did not do that at all. What is happened that when we 
 Doctor, do you know how the pyramids were built?
 
 [00:39:33] Zahi Hawass:  
-We. We do. I mean, this is what we will tell the people, of course. And when you are there, we do for the first time discovered around the pyramids evidence to show how the pyramid was built. You know, you remember, when I, when we left our office, and we, you saw the people restoring the tombs.
+We. We do. I mean, this is what we will tell the people, of course. And when you are there, we do for the first time discovered around the pyramids evidence to show how the pyramid was built. You know, you remember, Art, when I, when we left our office, and we, you saw the people restoring the tombs.
 
 [00:39:53] Art Bell:  
 Yes.
@@ -494,7 +494,7 @@ And how they move the stones.
 Yes, it was amazing.
 
 [00:39:59] Zahi Hawass:  
-And that's exactly what the ancient Egyptian did. But we discovered, in my excavations on the south of the Great Pyramid, I found evidence of the ramp that the Egyptian used to transport the stones. And that is very important discovery, and it existed just on the south west corner, south west of the Great Pyramid.
+And that's exactly what the ancient Egyptians did. But we discovered, in my excavations on the south of the Great Pyramid, I found evidence of the ramp that the Egyptians used to transport the stones. And that is very important discovery, and it existed just on the south west corner, south west of the Great Pyramid.
 
 [00:40:23] Art Bell:  
 Well, nobody understands how these stones could have been lifted at the higher points of the pyramid. Nobody, you?
