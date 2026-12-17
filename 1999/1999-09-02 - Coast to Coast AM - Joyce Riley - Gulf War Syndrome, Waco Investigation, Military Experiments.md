@@ -1760,7 +1760,7 @@ Well, here you are.
 [02:51:46] Caller 19:  
 Oh, good. So,
 
-[02:51:48] Ross Mitchell:  
+[02:51:48] Ross Mitchell (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:51:53] Caller 19:  
