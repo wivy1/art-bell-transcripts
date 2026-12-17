@@ -2832,7 +2832,10 @@ Thank you.
 Okay. Good night, you two.
 
 [02:35:25] Barbara McBeath:  
-Good night, Art. Good night.
+Good night, Art.
+
+[02:35:26] Brendan Cook:  
+Good night.
 
 [02:35:26] Art Bell:  
 All right. There you have it, folks. That's it for this night. Now, listen carefully. Ghost to Ghost, as you know, is coming up very quickly on the 31st, and we're going to do open lines. We tried screened last time. This time, we'll go open lines, which means that you all should have your story ready. You should, of course, be prepared to turn your radio down. And if you would like to send in a ghost story, I'm going to take some of the better ones that you submit and read them on the air. Simply send them to Art Bell, A-R-T-B-E-L-L, at MindSpring, M-I-N-D-S-P-R-I-N-G dot com, or `artbell@aol.com`. And with that, it's been a wonderful night, and we'll see you, I guess, the next time around. In the meantime, there is a picture, as I mentioned, of Asia up. If you go to the `coasttocoastam.com` website, I'm sure it'll be up, oh, until the very early morning or perhaps through the day tomorrow. I don't, I'm not.
