@@ -5,7 +5,7 @@
 **Topics:** Remote Viewing Predictions, World War III, Planet X  
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest, I bid you all evening, morning, afternoon, whatever the case may be, and whatever time zone you reside in. So prolifically out there, we cover all of you and all of those time zones. This is a program called Coast to Coast AM. I'm Art Bell, weekend version. How you doing? I am great. Well, in an hour, Major Ed Dames got an email from somebody here. Last couple times that Major Dames was on your program, he predicted that the next economic malaise will come due to an avian-born illness, sort of like SARS. Well, guess what? There is a SARS bird-like flu infecting chickens all over the Far East, and just today on the Drudge Report, there is a headline about the bird flu surfacing in Delaware. True enough, all true enough, and yes, he did say that. In fact, let me give you a little preview of some of the things that Ed has decided he would like to talk about. How's that? World War Three. He says it's really close. An alien life forms continued telepresence on Earth. Now that's kind of interesting. I wonder what he means. An alien life forms telepresence on Earth. Said he is looking in the wrong place, in the wrong way. He says Earth's most intelligent non-human life form. You'll never guess. He says very intelligent. Does not like to cuddle. Wonder what that could be. The strange odd object on the surface of Mars. Oh yes, I want to talk about that anyway. The photo. He says that for him, when he wrote this, was a work in progress, and he may have it complete for us tonight. Ghosts. He's got something to say about ghosts and looming catastrophes of all sorts, crop failures, overlapping even the problem of the avian-born disease. That was, by the way, for your reference, mentioned in his October 12th, 2000 appearance, 2003 appearance on this program. Just in case you're keeping track. Now the photograph, the Mars photograph. Yes, well, I'm looking at it right now. Of course, it's on the website `coasttocoastam.com`, and you know it purports to be in the excited eyes of the person seeing it, perhaps a UFO. I don't know. It could be dust. It could be a flake of dust. It could be a little dust on the camera. It could be a pixel missing, and any of the above, or it could be the mothership at 20 miles. I have no idea. Could be any of the above, but there's not enough evidence beyond a speck there to go beyond that kind of speculation. If you blow it up, it's kind of square, like a pixel, like it might be gone. They've had problems like that before. So I don't know, or dust. I mean, why not? There's no one to wipe it off up there, as far as I know. I have an outside camera and I keep it covered all the time, except when I'm, you know, trying to take night shots of the stars, something like that. Then I uncover it. That's it, though. Rest of the time, it stays covered because of guess what? Dust. We're out here in the desert. We get a lot of it, and it looks just like that. Potentially. Actually, you know what? It doesn't. Speck of dust actually doesn't look like that. Speck of dust actually wouldn't be seen because it would be out of focus. It would appear more as sort of just a, as well, everything wouldn't look quite, quite right because it would be that much closer to the lens. So probably not dust. Maybe it is a mothership. John Kerry coasted to victory in the Maine caucuses Sunday, wrapping up a three-state weekend sweep that pushed the Democratic frontrunner closer to that party's nomination. And it was, of course, a an awfully big disappointment for some. Howard Dean, for example, who, well, it just didn't work out right for Howard Dean, did it? President Bush went on the Sunday morning talk shows and denied that he marched America into war under false pretenses. Said the U.S. led invasion was necessary because Saddam Hussein could have developed a nuclear weapon. Quote, "I don't think America can stand by and hope for the best." End quote. President said. Bush suggested Saddam may have destroyed or perhaps spirited out of the country the banned weapons. Maybe, but on the other hand, if you're about to have a war, you'd probably want to use them. After an outbreak of avian influenza was discovered at a Delaware farm, state authorities have tested several nearby facilities, but have not released the results. Scientists will not release the results of a first round of tests until a second round is complete. That worries me. And this one dropped in my lap. More than 10,000 birds died mysteriously in eastern China's Jiangsu province, dropping like rain from the sky, according to state media. There on Thursday, farmers and other witnesses in a little village in Taizhou city saw flocks of bramble finch suddenly fall from the sky on Tuesday. This was in the Beijing Youth Daily. Most of the birds were dead when they hit the ground. Some were injured. The birds look like sparrows. They're small in size. Officials from the local center for disease prevention and control rushed to that scene. Samples from the birds were taken to a lab in nearby Nanjing city for testing to determine the cause of their in flight for the most part, death. So that, you know, I mean, they'll look at contamination problems of, you know, in their food or water or the environment. But with all the bird news going around, that's pretty damn weird, if you ask me. This is so that you know, I'm not making these things up. The following is from the BBC. The finding of a parrot with an almost unparalleled power to communicate with people. Listen, please, closely to this story. This is unparalleled power to communicate with people has brought scientists up short. The bird, a native African grey called N'kisi, has a vocabulary of 950 words and shows signs of a sense of humor. He invents his own words and phrases. If he's confronted with this is so important, he makes up his own words and phrases. If he's confronted with novel ideas, with which his existing repertoire cannot cope, just like a child, a human child would do. N'kisi's remarkable abilities, which are said to include ready for this telepathy, are featured in the latest BBC Wildlife Magazine. N'kisi is believed to be one of the most advanced users of human language in the animal world. About now, here's a fact that will surprise you. About 100 words are needed for half of all reading in English. Did you know that only 100 words are needed for half of all the reading we do in English? So if N'kisi could read, he'd be able to cope with a wide range of material. Polished wordsmith, he uses words. Listen to me, in context with past, present, and future tenses, and is often inventive. One N'kisi-ism was "flied" for "flew," and another "pretty smell medicine" to describe the aromatherapy oils used by his owner, an artist based in New York. When he first met Dr. Jane Goodall, this is going to rock you back. The renowned chimpanzee expert, after seeing her in a picture with apes, N'kisi said, "Got a chimp." He appears to fancy himself as a humorist. When another parrot hung upside down from its perch, he commented, "You got to put this bird on the camera." Down from its perch, he commented, "You got to put this bird on the camera." Dr. Goodall says N'kisi's verbal fireworks are a quote outstanding example of interspecies communication. In an experiment, the bird and his owner were put in separate rooms and filmed as the artist opened random envelopes containing picture cards. Analysis showing the parrot had used appropriate keywords three times more often than could possibly be likely by chance. Now, this is so. If you want to find this, the BBC is publishing this, and it's incredible. I mean, what does this say about a bird, a bird that can think in past tense, current tense, future tense. What does that imply? A sense of humor. What does that imply? In a bird. What does that mean? The ability to communicate at this level in sentences. What does that mean about the animals that we have all around us? Well, last night the African general. By the way, if you didn't hear that interview, you really, really, really have to go back to the archives and listen to the interview of the African general last night. Who he claims he is the man who ordered the shootdown of the UFO over South Africa that Bob Lazar he suggests later saw with a dent in it toward the back of the hangar. Well, here's an interesting little ditty for you. The following from the Associated Press. Does it get any better? Russian and American scientists say they have created two new super heavy elements that will reside at the extreme end of chemistry's periodic table of elements. Now, I'm going to stop reading here. You remember element 115? Think back. How many of you remember? Element 115 was the fuel that- described as powering the alien spacecraft. That's what element 115 was. Now resuming this story, just a few atoms of the newly discovered elements 113 and 115 existed for split seconds after being created in a particle accelerator. They represent unusual forms of matter with properties that go well beyond those of the 92 elements that occur naturally on Earth. Super heavies, as they're so called, may be abundantly generated by supernova explosions in stars. Perhaps they were fused during the fiery moments that signaled the dawn of the universe itself. But here on the ground, such tiny amounts of super heavies formed in atom smashers probably will never find an everyday use. And I'm going to jump ahead a little in the article. In the experiments, researchers fired a rare isotope of calcium at a target made from americium. The new element 115 was created on occasions when the nuclei of the calcium and the americium fused. In the artificial environments of the cyclotron, atoms of element 115 now labeled brace yourself, unobtainium. I swear to God, it's true. Unobtainium, in what was it? This latest journey to the center of the Earth movie. Damn it! What was the name of that movie? Anyway, the element that was used in the machine to drill into the core, the core, yes, The Core. Thank you. Echoes in the background, and you hear the door closing. That's Ramona. The Core. In The Core, the fuel used to drill into the core, the center of the Earth, was unobtainium. Anyway, this is real science. They've done it. They have one element. They have a brand new element, 115, and they're calling it unobtainium. I'm laughing because of the collision, the incredible collision of science fiction and science almost every day. Americium, that's it. That's how you pronounce it. Actually, named after America, I guess. Americium. So when you take the nuclei of calcium and americium and they're fused, boom! You have unobtainium and element 115. Element 115. I mean, just doesn't it blow you away a little bit that what was science fiction or said to be truth, but not believed. So long ago now. Yeah, I mean here it is. Unobtainium. Ha! All right, open lines. Let's do open lines in the next hour. Of course, Major Ed Dames, and on the first time caller line, you are on the air. Hello.
+From the high desert and the great American Southwest, I bid you all evening, morning, afternoon, whatever the case may be, and whatever time zone you reside in. So prolifically out there, we cover all of you and all of those time zones. This is a program called Coast to Coast AM. I'm Art Bell, weekend version. How you doing? I am great. Well, in an hour, Major Ed Dames got an email from somebody here. Last couple times that Major Dames was on your program, he predicted that the next economic malaise will come due to an avian-born illness, sort of like SARS. Well, guess what? There is a SARS bird-like flu infecting chickens all over the Far East, and just today on the Drudge Report, there is a headline about the bird flu surfacing in Delaware. True enough, all true enough, and yes, he did say that. In fact, let me give you a little preview of some of the things that Ed has decided he would like to talk about. How's that? World War Three. He says it's really close. An alien life forms continued telepresence on Earth. Now that's kind of interesting. I wonder what he means. An alien life forms telepresence on Earth. Said he is looking in the wrong place, in the wrong way. He says Earth's most intelligent non-human life form. You'll never guess. He says very intelligent. Does not like to cuddle. Wonder what that could be. The strange odd object on the surface of Mars. Oh yes, I want to talk about that anyway. The photo. He says that for him, when he wrote this, was a work in progress, and he may have it complete for us tonight. Ghosts. He's got something to say about ghosts and looming catastrophes of all sorts, crop failures, overlapping even the problem of the avian-born disease. That was, by the way, for your reference, mentioned in his October 12th, 2000 appearance, 2003 appearance on this program. Just in case you're keeping track. Now the photograph, the Mars photograph. Yes, well, I'm looking at it right now. Of course, it's on the website `coasttocoastam.com`, and you know it purports to be in the excited eyes of the person seeing it, perhaps a UFO. I don't know. It could be dust. It could be a flake of dust. It could be a little dust on the camera. It could be a pixel missing, and any of the above, or it could be the mothership at 20 miles. I have no idea. Could be any of the above, but there's not enough evidence beyond a speck there to go beyond that kind of speculation. If you blow it up, it's kind of square, like a pixel, like it might be gone. They've had problems like that before. So I don't know, or dust. I mean, why not? There's no one to wipe it off up there, as far as I know. I have an outside camera and I keep it covered all the time, except when I'm, you know, trying to take night shots of the stars, something like that. Then I uncover it. That's it, though. Rest of the time, it stays covered because of guess what? Dust. We're out here in the desert. We get a lot of it, and it looks just like that. Potentially. Actually, you know what? It doesn't. Speck of dust actually doesn't look like that. Speck of dust actually wouldn't be seen because it would be out of focus. It would appear more as sort of just a, as well, everything wouldn't look quite, quite right because it would be that much closer to the lens. So probably not dust. Maybe it is a mothership. John Kerry coasted to victory in the Maine caucuses Sunday, wrapping up a three-state weekend sweep that pushed the Democratic frontrunner closer to that party's nomination. And it was, of course, a an awfully big disappointment for some. Howard Dean, for example, who, well, it just didn't work out right for Howard Dean, did it? President Bush went on the Sunday morning talk shows and denied that he marched America into war under false pretenses. Said the U.S. led invasion was necessary because Saddam Hussein could have developed a nuclear weapon. Quote, "I don't think America can stand by and hope for the best." End quote. President said. Bush suggested Saddam may have destroyed or perhaps spirited out of the country the banned weapons. Maybe, but on the other hand, if you're about to have a war, you'd probably want to use them. After an outbreak of avian influenza was discovered at a Delaware farm, state authorities have tested several nearby facilities, but have not released the results. Scientists will not release the results of a first round of tests until a second round is complete. That worries me. And this one dropped in my lap. More than 10,000 birds died mysteriously in eastern China's Jiangsu province, dropping like rain from the sky, according to state media. There on Thursday, farmers and other witnesses in a little village in Taizhou city saw flocks of bramble finch suddenly fall from the sky on Tuesday. This was in the Beijing Youth Daily. Most of the birds were dead when they hit the ground. Some were injured. The birds look like sparrows. They're small in size. Officials from the local center for disease prevention and control rushed to that scene. Samples from the birds were taken to a lab in nearby Nanjing city for testing to determine the cause of their in flight for the most part, death. So that, you know, I mean, they'll look at contamination problems of, you know, in their food or water or the environment. But with all the bird news going around, that's pretty damn weird, if you ask me. This is so that you know, I'm not making these things up. The following is from the BBC. The finding of a parrot with an almost unparalleled power to communicate with people. Listen, please, closely to this story. This is unparalleled power to communicate with people has brought scientists up short. The bird, a native African grey called N'kisi, has a vocabulary of 950 words and shows signs of a sense of humor. He invents his own words and phrases. If he's confronted with- this is so important, he makes up his own words and phrases. If he's confronted with novel ideas, with which his existing repertoire cannot cope, just like a child, a human child would do. N'kisi's remarkable abilities, which are said to include, ready for this, telepathy, are featured in the latest BBC Wildlife Magazine. N'kisi is believed to be one of the most advanced users of human language in the animal world. About- now, here's a fact that will surprise you. About 100 words are needed for half of all reading in English. Did you know that only 100 words are needed for half of all the reading we do in English? So if N'kisi could read, he'd be able to cope with a wide range of material. Polished wordsmith, he uses words. Listen to me, in context with past, present, and future tenses, and is often inventive. One N'kisi-ism was "flied" for "flew," and another "pretty smell medicine" to describe the aromatherapy oils used by his owner, an artist based in New York. When he first met Dr. Jane Goodall, this is going to rock you back. The renowned chimpanzee expert, after seeing her in a picture with apes, N'kisi said, "Got a chimp?" He appears to fancy himself as a humorist. When another parrot hung upside down from its perch, he commented, "You got to put this bird on the camera." Down from its perch, he commented, "You got to put this bird on the camera." Dr. Goodall says N'kisi's verbal fireworks are a, quote, "outstanding example of interspecies communication." In an experiment, the bird and his owner were put in separate rooms and filmed as the artist opened random envelopes containing picture cards. Analysis showing the parrot had used appropriate keywords three times more often than could possibly be likely by chance. Now, this is so. If you want to find this, the BBC is publishing this, and it's incredible. I mean, what does this say about a bird, a bird that can think in past tense, current tense, future tense. What does that imply? A sense of humor. What does that imply? In a bird. What does that mean? The ability to communicate at this level in sentences. What does that mean about the animals that we have all around us? Well, last night the African general. By the way, if you didn't hear that interview, you really, really, really have to go back to the archives and listen to the interview of the African general last night. Who he claims he is the man who ordered the shootdown of the UFO over South Africa that Bob Lazar he suggests later saw with a dent in it toward the back of the hangar. Well, here's an interesting little ditty for you. The following from the Associated Press. Does it get any better? Russian and American scientists say they have created two new super heavy elements that will reside at the extreme end of chemistry's periodic table of elements. Now, I'm going to stop reading here. You remember element 115? Think back. How many of you remember? Element 115 was the fuel that- described as powering the alien spacecraft. That's what element 115 was. Now resuming this story, just a few atoms of the newly discovered elements 113 and 115 existed for split seconds after being created in a particle accelerator. They represent unusual forms of matter with properties that go well beyond those of the 92 elements that occur naturally on Earth. Super heavies, as they're so called, may be abundantly generated by supernova explosions in stars. Perhaps they were fused during the fiery moments that signaled the dawn of the universe itself. But here on the ground, such tiny amounts of super heavies formed in atom smashers probably will never find an everyday use. And I'm going to jump ahead a little in the article. In the experiments, researchers fired a rare isotope of calcium at a target made from americium. The new element 115 was created on occasions when the nuclei of the calcium and the americium fused. In the artificial environments of the cyclotron, atoms of element 115 now labeled brace yourself, unobtainium. I swear to God, it's true. Unobtainium, in what was it? This latest journey to the center of the Earth movie. Damn it! What was the name of that movie? Anyway, the element that was used in the machine to drill into the core, the core, yes, The Core. Thank you. Echoes in the background, and you hear the door closing. That's Ramona. The Core. In The Core, the fuel used to drill into the core, the center of the Earth, was unobtainium. Anyway, this is real science. They've done it. They have one element. They have a brand new element, 115, and they're calling it unobtainium. I'm laughing because of the collision, the incredible collision of science fiction and science almost every day. Americium, that's it. That's how you pronounce it. Actually, named after America, I guess. Americium. So when you take the nuclei of calcium and americium and they're fused, boom! You have unobtainium and element 115. Element 115. I mean, just doesn't it blow you away a little bit that what was science fiction or said to be truth, but not believed. So long ago now. Yeah, I mean here it is. Unobtainium. Ha! All right, open lines. Let's do open lines in the next hour. Of course, Major Ed Dames, and on the first-time caller line, you are on the air. Hello.
 
 [00:15:21] Caller 1 (Steve):  
 Hello, Art. Hi. This is Steve in Indianapolis, listening on WIBC 1070.
@@ -38,7 +38,7 @@ Yeah. Is that have you heard of that before?
 Ah, you're damn right. Yes, I have. I've had some friends and other calls and emails, and people have had time slips. I had a couple of young ladies on here not long ago who thought they had one. I guess they didn't, or they actually insist they did. But yeah, I've heard a lot about this kind of thing. So maybe a time slip, sir. Any other physical effects or anything different other than that?
 
 [00:16:50] Caller 1 (Steve):  
-No, it was just
+No, it was just-
 
 [00:16:51] Art Bell:  
 Okay. Then you had a time slip, and I know they happen. I don't know why they happen. They just happen. And by the way, that brings me back to the very first thing you said when you got on the phone. You thanked me for being a great man. Well, I'm not a great man. I'm a talk show host. There are many great men, but I've done being a talk show host doesn't qualify you as that. Not a great man. I'm just a talk show host. Wildcard line, you're on the air. Hello. Hello. Hello. Yes, you are there.
@@ -86,7 +86,7 @@ He said '82.
 That's right.
 
 [00:18:41] Caller 2 (Jim):  
-At that time, all these.
+At that time, all these-
 
 [00:18:43] Art Bell:  
 But the diesel would.
@@ -104,7 +104,7 @@ To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com
 Right, listen very carefully. Here come the numbers.
 
 [00:22:34] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call a wild card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:16] Art Bell:  
 It is indeed. Good evening. We're in the middle of open lines. Anything you want to talk about is fair game. So if it's interesting, riveting, we're ready for you. Coming up in a moment. Stay right there. Well, all right. Let's rock. Open lines promised. Open lines right here. East of the Rockies, you're on the air. Hi. Hello. Going once. Gone. West of the Rockies, you're on the air. Hi.
@@ -131,7 +131,7 @@ I got okay. Yeah, it was an experimental laser because that's all they had in th
 Okay, and the second question is your second guests, the ones that recorded the dead.
 
 [00:24:52] Art Bell:  
-Yes,
+Yes.
 
 [00:24:52] Caller 3:  
 You know, several years ago there used to be all this controversy about backward masking on record albums and people playing records backwards to hear messages. I'm just wondering-
@@ -140,7 +140,7 @@ You know, several years ago there used to be all this controversy about backward
 Dead and all that kind of thing.
 
 [00:25:03] Caller 3:  
-Right. Yeah. I was just wondering if they had ever done that with their tapes, played any of them backwards, or sped them up, or slow them down to see if they were getting messages both forward and reverse.
+Right. Yeah. I was just wondering if they had ever done that with their tapes, played any of them backwards, or sped them up, or slowed them down to see if they were getting messages both forward and reverse.
 
 [00:25:13] Art Bell:  
 Well, my first observation would be it's hard enough to hear them going one way.
@@ -149,7 +149,7 @@ Well, my first observation would be it's hard enough to hear them going one way.
 Right.
 
 [00:25:18] Art Bell:  
-But you have a point, and reverse speech is and always has been an intriguing pseudo science.
+But you have a point, and reverse speech is and always has been an intriguing pseudoscience.
 
 [00:25:27] Caller 3:  
 Right, especially those that they thought were Indian Native American languages.
@@ -161,7 +161,7 @@ It'd be worth a try. I mean, they could you know it's a lot to tackle. I mean, t
 Thanks, Art.
 
 [00:25:44] Art Bell:  
-All right, you're very welcome, and thank you for calling. A wild card line. You're on the air. Hi.
+All right, you're very welcome, and thank you for calling. Wildcard line, you're on the air. Hi.
 
 [00:25:49] Caller 4 (Blair):  
 Hi, Art. This is Blair in Sedona.
@@ -185,13 +185,13 @@ You know, I think it was the fear of remote influencing. That's my belief. You k
 Ah, but that's fear versus love. And if you were in a love state, you know, I guess we are sort of like our bodies or and minds are like a life support system, and they have these software programs, you know, mental software programs, you know, either you know the radio, TV, the whatever. And I sort of looked at it as sort of a threat to the status quo that wants to have secrecy just to keep themselves in power, just as simple as that.
 
 [00:27:19] Art Bell:  
-Well, that's because that's exactly what they do. The government trades, its stock and trade is secrecy, my friend.
+Well, that's because that's exactly what they do. The government trades, its stock-in-trade is secrecy, my friend.
 
 [00:27:26] Caller 4 (Blair):  
-Well,
+Well-
 
 [00:27:26] Art Bell:  
-Okay, so you know anybody could read minds would scare the heck out of them.
+Okay, so you know anybody who could read minds would scare the heck out of them.
 
 [00:27:31] Caller 4 (Blair):  
 Yeah, I guess we'd have to have. I guess Ingo Swann said something about coherency. He said, you know, when you talk about the power of prayer or super consciousness and the things that change the future, it has to be coherent.
@@ -230,13 +230,13 @@ Hello.
 Hi.
 
 [00:30:20] Caller 5 (DJ):  
-Hey, all right. Yes. All right, this is DJ in San Antonio with WOAI.
+Hey, Art. Yes. Art, this is DJ in San Antonio with WOAI.
 
 [00:30:26] Art Bell:  
 WOAI, the Great Monster on 1200 in San Antonio, one of the world's strongest radio stations.
 
 [00:30:32] Caller 5 (DJ):  
-Yes, it is. It definitely is. I'm not a long-time listener. Just my wife got me involved with you, and since that happened, I can't put you down. I mean, it's a great show, and I'm just glad that you're back on the weekends, but anyway, I was calling the mention about the fact that doing an interview with President Bush and Tim Russert, that Tim asked him about Skull and Bones, and he would just refuse the answer. Yeah, and I thought you didn't want to talk about
+Yes, it is. It definitely is. I'm not a long-time listener. Just my wife got me involved with you, and since that happened, I can't put you down. I mean, it's a great show, and I'm just glad that you're back on the weekends, but anyway, I was calling the mention about the fact that doing an interview with President Bush and Tim Russert, that Tim asked him about Skull and Bones, and he would just refuse to answer. Yeah, and I thought you didn't want to talk about-
 
 [00:30:57] Art Bell:  
 Yeah, including his military record, for example.
@@ -284,7 +284,7 @@ Hi, Art. Hi. I just want Bruce from calling from Toronto.
 Toronto. Ah, yes.
 
 [00:34:06] Caller 7 (Bruce):  
-Yes, the land of the frozen chosen. Frozen chosen. Yeah, I don't know what we've been chosen for, but I guess it's the defreeze.
+Yes, the land of the frozen chosen. Frozen chosen. Yeah, I don't know what we've been chosen for, but I guess it's the deep freeze.
 
 [00:34:15] Art Bell:  
 That's cool, though.
@@ -326,7 +326,7 @@ And stuck him in his freezer.
 Doctor Reed.
 
 [00:35:38] Caller 7 (Bruce):  
-Yeah. Whatever happened to him anyway? Did you ever like? I haven't heard anything about him. And
+Yeah. Whatever happened to him anyway? Did you ever like? I haven't heard anything about him. And-
 
 [00:35:43] Art Bell:  
 Okay. Well, then to catch you up, there are those who say it's all big fraud. That Doctor Reed and somebody else are up. I can't remember, like in the Seattle area or in the somewhere in Washington, and they think it's a big fraud. I thought the story was superb myself. I thought the pictures were pretty convincing, but maybe the whole thing's untrue. See, that's the whole point of this program, and it goes, it kind of goes to what you said earlier. You see, this is a we just do it kind of show. There are occasions where we have very planned guests, but otherwise, folks, just like I pick your call up, unscreened calls means unscreened calls. Boom, you're on the air, and what you hear is for your edification, with the always repeated warning: what you hear may not be true. The person on the other end may be lying. It could be the truth right down the line, or it could be a hoax. There's no way to know, and I, you're adults, right? You can make your own judgments. And so that's the kind of program this is, and it's the only kind of its category, as far as I know. There's nothing else like this in the world. Is there? West of the Rockies, you're on the air. Hi.
@@ -356,7 +356,7 @@ It bothers me. Yeah, it bothers me. I think about it a lot. But you know, Ed Dam
 You don't.
 
 [00:37:40] Caller 8 (Greg):  
-And you know,
+And you know-
 
 [00:37:41] Art Bell:  
 No, you don't.
@@ -368,7 +368,7 @@ Yeah, he says a lot of suspect things. And yeah,
 I know. But you remember when he talked about the avian flu coming?
 
 [00:37:48] Caller 8 (Greg):  
-Yeah,
+Yeah.
 
 [00:37:49] Art Bell:  
 The bird thing. Boom.
@@ -422,7 +422,7 @@ The other thing is, my mom has been doing some really weird stuff lately. She's 
 Yes.
 
 [00:41:11] Caller 9:  
-So I,
+So I-
 
 [00:41:11] Art Bell:  
 You gotta wonder, did she have some sort of precognitive, you know, experience suggesting she was about to hurt herself. Yeah, I don't know, or is it just mom listening to what mom says?
@@ -437,22 +437,22 @@ Sure.
 She knew something was the matter when she saw that blaze over that hill. So we started packing and we left.
 
 [00:41:39] Art Bell:  
-And well, that's usually a key to hey, we're in trouble there when you see the entire hillside on fire behind your orange or something against the night sky. That's even the most primitive creatures know what that means. But humans do have precognitive experiences, and maybe even parrots. I thought this story from the BBC about N'kisi, the parrot, was outstanding. I mean, a parrot who thinks in the past, the present, and the future can construct sentences, if not small paragraphs, and responds, and has a sense of humor. Now, think about what that means. If birds, and they're not exactly the top or the mammal chain, right? Have that sort of intelligence, or is it just that one parrot?
+And well, that's usually a key to hey, we're in trouble there when you see the entire hillside on fire behind you, orange or something against the night sky. That's even the most primitive creatures know what that means. But humans do have precognitive experiences, and maybe even parrots. I thought this story from the BBC about N'kisi, the parrot, was outstanding. I mean, a parrot who thinks in the past, the present, and the future can construct sentences, if not small paragraphs, and responds, and has a sense of humor. Now, think about what that means. If birds, and they're not exactly the top or the mammal chain, right? Have that sort of intelligence, or is it just that one parrot?
 
 [00:42:38] Art Bell:  
-Get that stupid, stinking human hand off me!
+"Get that stupid, stinking human hand off me!"
 
 [00:42:45] Art Bell:  
 Maybe one day, huh? Coming up in a moment, Major Ed Dames.
 
 [00:43:29] Ross Mitchell:  
-The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:35] Art Bell:  
 And this is a warning that I want to give you, kind of a standard warning. The material that you're about to hear is remote viewing. Major Ed Dames is about to be my guest. He was in the military's remote viewing program, so CIA's actually. He took a different path than many of the remote viewers that came from that program. Major Dames looks at some of the darker possibilities for the human race. There's no question about that, and so they call him Doctor Doom, affectionately, of course. Even the other remote viewers. So the material that you're about to hear is it's troublesome. There's no doubt about it. It's troubling and troublesome, and could keep you awake. And the cry ought not be heard by children. So good bed. Gonna be in bed by now anyway. They've got school tomorrow or something, don't they? The world's foremost remote viewing teacher, Edward A. Dames, Major U.S. Army retired, is a decorated military intelligence officer and an original member of the U.S. Army Prototype Remote Viewing Training Program, he served as the Training and Operations Officer for the Defense Intelligence Agency's Psychic Intelligence Collection Unit. Currently serves as Executive Director for the Matrix Intelligence Agency, a private consulting group. Ed is a technical consultant for the feature film Suspect Zero, and plays the role, by the way, of an FBI remote viewing instructor in the movie, as well. Coming up in a moment, Major Ed Dames. By the way, just a quick what may be a programming moment. I don't know. As many of you know, I'm a ham operator, and I'm in the middle of this project to put up this monstrous antenna, maybe the biggest of its kind in the world. It's a double loop, which will end up being about 2,200 feet long, about 4,400 feet of wire, with 14 towers at 70 feet, 75 feet actually, and 68. In other words, a really big time major project, and we've been getting ready for this for a long time. So, depending on the winds, toward the middle of the week, I'll know more about this. It looks as though it's going to be very windy here tomorrow and the next day, and maybe even the next day and on. So, if the wicked desert winds blow, obviously this project will not happen. But should it suddenly get very calm around Friday and Saturday, I may not be here next weekend. I may call the network and say I need a weekend off to accomplish this because very large equipment will come out here and we'll have a monstrous project. So I don't know. Right now I'm just telling you if I'm not here next weekend, that will be what I'm doing. So it's all dependent on the weather. Right now, as advertised, here is Major Ed Dames from somewhere out in the Pacific. Right, Ed?
 
 [00:47:52] Edward A. Dames:  
-Ah, got it, Jim.
+Ah, got a chimp?
 
 [00:47:54] Art Bell:  
 You heard that story.
@@ -479,10 +479,10 @@ Got to put a hit on the bird.
 Well, you know, I've studied ethology since I was a young man. Ethology is the study of the innate behavior of animals. It was the path not taken for me, and so I was familiar with African greys and their massive capacity for vocabulary of 3,000 words, but I had never seen anything like this.
 
 [00:48:53] Art Bell:  
-What about the part about a humorist ad where another parrot hangs upside down and this bird looks at it and says, "Hey, you got to put this bird on camera."
+What about the part about a humorist, Ed, where another parrot hangs upside down and this bird looks at it and says, "Hey, you got to put this bird on camera"?
 
 [00:49:02] Edward A. Dames:  
-Well, in terms of cognitive ability, again, I had never seen anything like this in the animal world, which got me thinking about intelligence and our anthropocentric universe. We look at everything through mankind's eyes. What does what? How does intelligence present itself? How does it manifest in other life forms? So I decided to use my skills to check out paracognito. Here, I was I went looking and searching the matrix for most intelligent non-human life form on Earth, present time.
+Well, in terms of cognitive ability, again, I had never seen anything like this in the animal world, which got me thinking about intelligence and our anthropocentric universe. We look at everything through mankind's eyes. What does what? How does intelligence present itself? How does it manifest in other life forms? So I decided to use my skills to check out paracognito. Here, I was- I went looking and searching the matrix for the most intelligent non-human life form on Earth, present time.
 
 [00:49:34] Art Bell:  
 Yes.
@@ -608,7 +608,7 @@ I was so fascinated with it. The BBC reported on this bird that lives in New Yor
 I've been on this trek for a while now. I know this sounds stupid, Ed, but my wife and I have four cats, and I tell you things I know about these cats, Ed. They have emotion. They have individual, distinct, absolute personalities. They have moments of sulking, extreme happiness. They experience a gigantic range of emotions. I mean, the things that I see in these animals, more and more in recent years, I've been reassessing the way I feel about animals. Period. I'm serious about this, really serious. And you can see some pretty bright intellect in those eyes. And as human beings, it may well be that we should begin reassessing how we deal with the rest of the animal kingdom, huh?
 
 [00:56:07] Edward A. Dames:  
-I have to agree. In fact, one of the reasons I bring this topic up and I'm discussing is I want to set the stage for something else that I've discovered on the planet and that we're investigating at MIA, at the Matrix intelligence level, something very even more interesting than this. That is an alien form of intelligence. This, the giant squid, the species that I uncovered, is certainly not alien. It's an alien life form, but it belongs here on Earth with us. The other thing that I'm going to talk about, the life form, is strictly alien.
+I have to agree. In fact, one of the reasons I bring this topic up and I'm discussing is I want to set the stage for something else that I've discovered on the planet and that we're investigating at MIA, at the Matrix Intelligence Agency level, something very even more interesting than this. That is an alien form of intelligence. This, the giant squid, the species that I uncovered, is certainly not alien. It's an alien life form, but it belongs here on Earth with us. The other thing that I'm going to talk about, the life form, is strictly alien.
 
 [00:56:46] Art Bell:  
 And I'd kind of like to know at Matrix, how you can take the time to do the kind of things that, frankly, on this program, you know, we love. I mean, we love this kind of stuff, but I would think that the real meat and money in remote viewing would be, oh, working for corporations and probably pretty boring stuff like that compared to this kind of stuff.
@@ -638,7 +638,7 @@ It's a whole lot.
 It's a really good answer.
 
 [00:58:13] Edward A. Dames:  
-Fascinating field too, and I am an educator. That's how I make my living. So I teach. I teach workshops. Canadians are pounding at my door right now because I haven't been up there, so doing workshops in Canada as well.
+Fascinating field too, and I am an educator. That's how I make my living. So I teach. I teach workshops. Canadians are pounding at my door right now because I haven't been up there, so I'll do some workshops in Canada as well.
 
 [00:58:26] Art Bell:  
 You know, I asked the other remote viewers about you. You know, you're the wild child, and so I always ask, and they are respectful of you.
@@ -650,7 +650,7 @@ Well, they all work for me.
 Yeah, they're very respectful of you, and they just say, well, you know, it's a path you chose, and it's like, I guess that's it. It's a path you chose. I thank you for it because it is really interesting. I mean, this is fascinating material. There's no question about it. Is there going to come a time when human beings are going to reassess their relationship with animals, and I wonder how far away that is.
 
 [00:59:01] Edward A. Dames:  
-It will come when I think it's going to take contact with an alien race to do that. Huh? Possibly, possibly. Not ironically, because we have intelligent creatures here that we're unaware of, as I mentioned, will probably want to deal with something from the stars. Never know. A good example as a bird watcher, I'm pretty familiar with bird watching history. There are a couple of species, European species of birds, that went unnoticed until James Audubon found them in the New World in America. And sure enough, they had always been living in the old world. They were just never noticed because no one noticed them. It's very much like people asking Ed, how come? Why is it that this skill called remote viewing has taken so long to come about? It's simply because we've been dealing, we've limited our minds. We've limited the way that we think.
+It will come when I think it's going to take contact with an alien race to do that. Huh? Possibly, possibly. Not ironically, because we have intelligent creatures here that we're unaware of, as I mentioned, will probably want to deal with something from the stars. Never know. A good example as a birdwatcher, I'm pretty familiar with birdwatching history. There are a couple of species, European species of birds, that went unnoticed until James Audubon found them in the New World in America. And sure enough, they had always been living in the old world. They were just never noticed because no one noticed them. It's very much like people asking me, "Ed, how come? Why is it that this skill called remote viewing has taken so long to come about?" It's simply because we've been dealing, we've limited our minds. We've limited the way that we think.
 
 [01:00:02] Art Bell:  
 Question for you: With remote viewing, could you go back now and view these giant squid, Ed, and discern from that remote viewing what they have concluded about big metal ships?
@@ -698,10 +698,10 @@ Well, I'll talk about ghosts later on.
 Well, that would be one of them right there. All right, Ed, hold on. Major Ed Dames. And I, by the way, something I've noted about all the emails I get on the negative emails I get on Doctor Doom, the people who hate Major Ed Dames are more than likely the people who would never miss one word that man ever says. They're here like glue when he's here. And I'm listening, and I know why. From the high desert, this is Coast to Coast AM.
 
 [01:05:20] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
-How you doing out there in the middle of the night? The weekend rages forth with Coast to Coast AM. Major Ed Dames, nicknamed Doctor Doom, is my guest, and he'll be right back. By the way, if your radio station doesn't carry both weekend nights, Saturday and Sunday, in their completeness, you need to call them up. Say, hey, what's up with that? Because there's some pretty good stuff here on the weekends, both nights. Back now to Major Ed Dames and Ed, there, there's a raging little pixel person controversy going on right now. As you know, on the Coast to Coast AM website, we have a photograph. In fact, for my own edification, let me bring back up here of what appears to be an object in the sky of Mars taken by the rover, and it is, it's an interesting picture. It, it's a real interesting picture, Ed. I mean, it could be a speck of dust, I suppose. I did see it. Yeah, or it could be the mothership, or it could be. Could be anything at all, but it does look suspicious out there. Maybe a pixel. I mean, what is it, Ed? I know you looked. So.
+How you doing out there in the middle of the night? The weekend rages forth with Coast to Coast AM. Major Ed Dames, nicknamed Doctor Doom, is my guest, and he'll be right back. By the way, if your radio station doesn't carry both weekend nights, Saturday and Sunday, in their completeness, you need to call them up. Say, "Hey, what's up with that?" Because there's some pretty good stuff here on the weekends, both nights. Back now to Major Ed Dames and Ed, there, there's a raging little pixel person controversy going on right now. As you know, on the Coast to Coast AM website, we have a photograph. In fact, for my own edification, let me bring back up here of what appears to be an object in the sky of Mars taken by the rover, and it is, it's an interesting picture. It, it's a real interesting picture, Ed. I mean, it could be a speck of dust, I suppose. I did see it. Yeah, or it could be the mothership, or it could be. Could be anything at all, but it does look suspicious out there. Maybe a pixel. I mean, what is it, Ed? I know you looked. So.
 
 [01:07:37] Edward A. Dames:  
 No, no, I didn't look at that one. What I looked at, what I used remote viewing to investigate, was that thing that has the two projections from it, the Opportunity photograph that's sitting atop the Martian surface.
@@ -749,13 +749,13 @@ Okay, that makes sense. All right, then listen to me.
 Mhm.
 
 [01:08:52] Art Bell:  
-I don't know how long it takes, but I would like a quick reading. I mean, there's an object right now. It was I think, brought up on the show Friday by George. It's can you go to Coast? You got there in Paradise. You have the web, right?
+I don't know how long it takes, but I would like a quick reading. I mean, there's an object right now. It was I think, brought up on the show Friday by George. It's- can you go to Coast to Coast? You got there in Paradise. You have the web, right?
 
 [01:09:08] Edward A. Dames:  
 Yeah, I like I say, I did see that image on the Coast to Coast website.
 
 [01:09:13] Art Bell:  
-Did you see the blow up of it too?
+Did you see the blowup of it too?
 
 [01:09:14] Edward A. Dames:  
 Yes, I did.
@@ -764,7 +764,7 @@ Yes, I did.
 And is there any way that you could give some fairly quick attention to what the hell that is?
 
 [01:09:21] Edward A. Dames:  
-Yeah, at the break, I'll need probably eight to ten minutes.
+Yeah, at the break, I'll need probably 8 to 10 minutes.
 
 [01:09:25] Art Bell:  
 Top of the hour, yeah. Top of the hour. Would you take just a real initial quick look? I rarely ask that, but I really would like to know about this.
@@ -782,7 +782,7 @@ That'll do?
 That'll do.
 
 [01:09:49] Edward A. Dames:  
-Yeah,
+Yeah.
 
 [01:09:50] Art Bell:  
 That'll do. Be sure you look at the blowup. All right.
@@ -800,10 +800,10 @@ I just kind of figured it was a piece of dust or something like that.
 Well, I did probably a something wrong. You know, a pixel. There could be a million.
 
 [01:10:03] Edward A. Dames:  
-Spurious radiation and
+Spurious radiation and the- and the equipment.
 
 [01:10:04] Art Bell:  
-The and the equipment. Something. Yeah, yeah, yeah. Yeah, could be. But I still want to know. All right. I you know I'm not sure where to jump here. This is also catastrophic that it's hard to know which one to lay first. However, why don't we begin at the beginning? I mean, World War Three, a nuclear world war. It says the eve of destruction is not far away.
+Something. Yeah, yeah, yeah. Yeah, could be. But I still want to know. All right. I you know I'm not sure where to jump here. This is also catastrophic that it's hard to know which one to lay first. However, why don't we begin at the beginning? I mean, World War Three, a nuclear world war. It says the eve of destruction is not far away.
 
 [01:10:28] Edward A. Dames:  
 Well, let me get that out of the way.
@@ -833,7 +833,7 @@ Oh God! It one of the few stations up and running. That's great. Is anybody out 
 Yeah, there will be people out there.
 
 [01:11:26] Art Bell:  
-Great,
+Great.
 
 [01:11:27] Edward A. Dames:  
 But they'll be running HF and high frequency.
@@ -893,13 +893,13 @@ That's correct.
 So when you get something that's usual, death is usual. So when you have an unusual event, it's even people are even more in denial of that. And yet, what was the what were the odds of the sun doing an X31 flare?
 
 [01:15:19] Art Bell:  
-Yeah,
+Yeah.
 
 [01:15:20] Edward A. Dames:  
 I told you that would happen. The sun's about to go on a rampage.
 
 [01:15:23] Art Bell:  
-Well, and it definitely did. I mean, you have been right about a lot of things, but may be wrong about some. But I'll tell you something, man. I'll tell you, there's people out there really hate your guts, and they are glued to this radio right now. Those people who hate you, I made brief mention of this. They leap on every word you say, and they're not- they're not even a little bit confused about you at all. They hate you. They hate you, and with a passion. And it's because you bring really bad news, and so you're a bad messenger, bad Ed.
+Well, and it definitely did. I mean, you have been right about a lot of things, but may be wrong about some. But I'll tell you something, man. I'll tell you, there's people out there who really hate your guts, and they are glued to this radio right now. Those people who hate you, I made brief mention of this. They leap on every word you say, and they're not- they're not even a little bit confused about you at all. They hate you. They hate you, and with a passion. And it's because you bring really bad news, and so you're a bad messenger, bad Ed.
 
 [01:16:06] Edward A. Dames:  
 Well, let me throw some gasoline on that fire.
@@ -959,7 +959,7 @@ But it's like so many things began to happen at once, Ed.
 It's what I call a confluence of events. Yes, a confluence of events, an ending in this geophysics, this big geophysical show, where the Earth tilts and there's a whole bunch of inundation, just like the inundations that took out those cities that are now 2,200 feet under water off the coast of Cuba and other places.
 
 [01:19:29] Art Bell:  
-All let's go back to Nibiru or Planet X or whatever people want to call it these days. This is indeed a planet that comes by on a regular basis, eleven, thirteen thousand years, whatever it is, and how much stock do you put in the fact that she's coming around the bend?
+All let's go back to Nibiru or Planet X or whatever people want to call it these days. This is indeed a planet that comes by on a regular basis, 11,000, 13,000 years, whatever it is, and how much stock do you put in the fact that she's coming around the bend?
 
 [01:19:50] Edward A. Dames:  
 I have been in denial about this. I have not wanted to believe what all of the expert remote viewers that I have trained, as well as myself, have sketched and described as what's coming around the bend.
@@ -1010,10 +1010,10 @@ They'll. It won't just be an underestimation of mass. It'll be. It'll catch them
 You think though that we'll have 30 to 90 days of real, unmistakable. It's too close to suppress. Kind of notice.
 
 [01:22:34] Edward A. Dames:  
-Even if they suppress it, and they'll be about a week where all of us are going to see this thing in the sky, right coming right streaking by. We're going to see it. We're going to see it, and then we're going to see the effects on the planet electromagnetically in the atmosphere. Those effects will be pretty serious.
+Even if they suppress it, and there'll be about a week where all of us are going to see this thing in the sky, right coming right streaking by. We're going to see it. We're going to see it, and then we're going to see the effects on the planet electromagnetically in the atmosphere. Those effects will be pretty serious.
 
 [01:22:57] Art Bell:  
-What can you describe what you saw as the effects? I mean, is it like a light show? Is it
+What can you describe what you saw as the effects? I mean, is it like a light show? Is it-
 
 [01:23:05] Edward A. Dames:  
 Yes. There's a huge light show, and there's geophysical phenomena that are present in this event, concomitant with this event, that are unprecedented, nothing like this has ever been seen before.
@@ -1022,7 +1022,7 @@ Yes. There's a huge light show, and there's geophysical phenomena that are prese
 What-
 
 [01:23:18] Edward A. Dames:  
-One of the reasons why, as a remote viewer, had such a difficult time coming to grips with the physics.
+One of the reasons why, as a remote viewer, I've had such a difficult time coming to grips with the physics.
 
 [01:23:26] Art Bell:  
 What percentage of the human population survives it?
@@ -1052,7 +1052,7 @@ I don't think you are though. I think I have a feeling that you're not. You're g
 Pahrump, anybody out there? Pahrump, Pahrump calling. Is there anybody left? Pahrump calling. I hope not. Major Ed Dames is my guest in the middle of the night. This is what we do on Coast to Coast AM. Listen to it, decipher, decide for yourself. We'll be right back.
 
 [01:26:59] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:47] Art Bell:  
 Hey y'all, Ramona just handed me what I consider to be breaking news. That's me, but I guess it is actually just breaking now on CNN from Canada, Reuters. This is a statement by the Canadian Environment Minister David Anderson. Canada just released. You can go check it out on CNN. Here's the headline: Ottawa, global warming poses a greater long-term threat to humanity than terrorism because it could force hundreds of millions from their homes and trigger an economic catastrophe. That's from the Canadian Environment Minister David Anderson. If you want to read the story yourself, it's on CNN at this hour. I swear, sometimes science fiction and reality and it all seems mixed up together to me. How about you? Oh well, all right. Let me read something from Mike in Perrysburg, Ohio, who says, "Art, I don't care what the hell it is. Tell Ed to give us a one freaking piece of good news for Pete's sake." Sheesh! Oh sure, you get to live. Best, Mike. Mike would like one piece of good news.
@@ -1301,16 +1301,16 @@ All right, all right, okay, fine. So we're going to do a plug here, Ed. So you'r
 It's well the advanced one is two days. That's the one I'm inviting you to. The basic one is in March 27th and 28th.
 
 [01:45:20] Art Bell:  
-Okay. All right,
+Okay. All right.
 
 [01:45:21] Edward A. Dames:  
-And go to `remoteviewing2004.com` get more information on that. That's my one of my websites, or you can look at the phone number at the there as well.
+And go to `remoteviewing2004.com` and get more information on that. That's my- one of my websites, or you can look at the phone number at the- there as well.
 
 [01:45:34] Art Bell:  
 I think that it would be fascinating, absolutely fascinating, and I'm sure that a lot of people would like to go to this. So through your website they find out, or do you have a phone number or what?
 
 [01:45:44] Edward A. Dames:  
-Both. They can go to remoteviewing2004 dot com,
+Both. They can go to `remoteviewing2004.com`.
 
 [01:45:47] Art Bell:  
 Right?
@@ -1328,28 +1328,28 @@ Yeah, that was a tape that was done from the remote viewing colloquium that I di
 Okay, do you have a phone number?
 
 [01:46:06] Edward A. Dames:  
-Phone number is one eight six six.
+Phone number is 1-866.
 
 [01:46:09] Art Bell:  
-One eight six six.
+1-866.
 
 [01:46:10] Edward A. Dames:  
-Six zero seven.
+607.
 
 [01:46:11] Art Bell:  
-Six zero seven.
+607.
 
 [01:46:13] Edward A. Dames:  
-Eight four three nine.
+8439.
 
 [01:46:14] Art Bell:  
-Eight four three nine. How much is this affair?
+8439. How much is this affair?
 
 [01:46:17] Edward A. Dames:  
-If you want the first day of the first workshop is $149,
+If you want the first day of the first workshop is $149, and that's cheap.
 
 [01:46:21] Art Bell:  
-And that's cheap. Yeah. It is. And the second day?
+Yeah. It is. And the second day?
 
 [01:46:25] Edward A. Dames:  
 Second day is $149.
@@ -1358,16 +1358,16 @@ Second day is $149.
 All right. So that's March 27th and- And you come away from that with a crude or at least some ability to remote view. Is that? Oh, you bet, huh?
 
 [01:46:37] Edward A. Dames:  
-Yeah. The thing that I looked at on break was.
+Yeah. The thing that I looked at on break was-
 
 [01:46:41] Art Bell:  
 Well, hold on. Yeah. Okay. Now you can hold on because we're at a break point here. Did I do that intentionally? Well, sort of. That's called the hook. Want to know what that thing is in the Martian sky? Well, you'll just have to hold on. From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Nothing else in the airways even remotely like it.
 
 [01:48:39] Ross Mitchell:  
-With Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:21] Art Bell:  
-Catch feel it. Those drums are like I don't know. It's like they're in your soul or something. Good morning. I'm Art Bell. This is Coast to Coast AM. My guest is Major Ed Dames, affectionately known by many as Doctor Doom, and not so affectionately by others. All right, let's have it. The object in the sky in that Mars picture, yeah, I know it's a very fast look you took, but what?
+Can't you feel it? Those drums are like, I don't know. It's like they're in your soul or something. Good morning. I'm Art Bell. This is Coast to Coast AM. My guest is Major Ed Dames, affectionately known by many as Doctor Doom, and not so affectionately by others. All right, let's have it. The object in the sky in that Mars picture, yeah, I know it's a very fast look you took, but what?
 
 [01:49:53] Edward A. Dames:  
 It's not in the sky, or?
@@ -1451,7 +1451,7 @@ Right.
 Well, for a spy, I mean that's great if you could be out of body and you could pass through walls. You sit there at a Soviet Defense Council meeting or any place you want.
 
 [01:54:23] Art Bell:  
-Yep,
+Yep.
 
 [01:54:24] Edward A. Dames:  
 The Sumitomo Bank Board meeting or whatever. It just it was hard. It did happen, but it wasn't on call. So, what do you think an out person out of body looks like to someone on the receiving end?
@@ -1460,7 +1460,7 @@ The Sumitomo Bank Board meeting or whatever. It just it was hard. It did happen,
 You tell me.
 
 [01:54:42] Edward A. Dames:  
-You well, it looks like a little globe. If you catch it on camera, there actually is a there's an let's call it an energy. I hesitate. I'm loathe to use that word.
+You well, it looks like a little globe. If you catch it on camera, there actually is a there's an let's call it an energy. I hesitate. I'm loath to use that word.
 
 [01:54:52] Art Bell:  
 What about the word orb? Would you use the word orb?
@@ -1472,7 +1472,7 @@ Yeah, I would use.
 You would? Oh, you would? Oh my.
 
 [01:54:58] Edward A. Dames:  
-Yeah, I would use the word orb. Orbs aren't should not be thrown in with these ghosts. With the ideas of ghosts, don't mix them up with the ghost phenomenon, which we'll talk about momentarily. All right.
+Yeah, I would use the word orb. Orbs aren't- should not be thrown in with these ghosts. With the ideas of ghosts, don't mix them up with the ghost phenomenon, which we'll talk about momentarily. All right.
 
 [01:55:10] Art Bell:  
 Yes. Okay.
@@ -1571,7 +1571,7 @@ You certainly the thing I will say of you is you have stuck by the things that y
 There've been a few. The first one I ever made was as a commercial company for a big oil company. They were looking to see what would go down in the Gulf War, if the Gulf War would happen at the time. This was we're talking 1991 now. My team, a lot of the original military team members, they all worked for me then. Paul Smith, Lyn Buchanan, yes, they were employees. We were sketching a mushroom cloud, and we thought it was a tactical nuclear weapon, and I put that in my report. And in fact, it was a fuel air explosive, a U.S. fuel air explosive, a Daisy Cutter. That was the first mistake I made, and there have been some others. One of the big ones was with a child, where we thought the child was dead and we were looking for the child's body. And when you go into the matrix, the collective unconscious, the way that we do with a search term, if you specify body, the way that that term is adjudicated by the collective unconscious is a dead body. So that person, we were all forward in time when the person was dead, and we assumed that the child was dead and the child was not dead. So we were actually remoting the person at the time when they were dead, which was not what we wanted. So that was a wrong call.
 
 [02:04:29] Art Bell:  
-Okay,
+Okay.
 
 [02:04:30] Edward A. Dames:  
 A bad one.
@@ -1604,16 +1604,16 @@ All of them, because it's it all relies on those on that three-part process, you
 So then, through this, the mistakes and the correct calls. What percentage of correct calls do you claim now?
 
 [02:06:25] Edward A. Dames:  
-It's still around 80 percent, the same way it was when Ingo Swann developed the original protocols.
+It's still around 80%, the same way it was when Ingo Swann developed the original protocols.
 
 [02:06:32] Art Bell:  
-But 80 percent is so good.
+But 80% is so good.
 
 [02:06:36] Edward A. Dames:  
-As a team, we can get higher always. As individuals, we'll always be at least 80 percent first shot, at least 80 percent. It's good, and it can be better, but it takes much, much more work to get above that 90 percent mark.
+As a team, we can get higher always. As individuals, we'll always be at least 80% first shot, at least 80%. It's good, and it can be better, but it takes much, much more work to get above that 90% mark.
 
 [02:06:55] Art Bell:  
-But it's even at 80 percent, Ed. It's so good that how could they not use you and others like you?
+But it's even at 80%, Ed. It's so good that how could they not use you and others like you?
 
 [02:07:03] Edward A. Dames:  
 How could they not? Well, we are used. I turn down a lot of work, Art.
@@ -1646,16 +1646,16 @@ Will do.
 All right. Good. And then we will open the phone lines for Major Ed Dames. And when we do that, why, there's just no telling what we may get. I would ask that everybody out there be respectful at least, and a disagreement is just spiffy. If you want to come on and say, "Look, you know what? I think it's a bunch of baloney," then be my guest. But do deliver it respectfully, if possible. Keep it at some sort of decent level of discourse. In the middle of the night, you are listening to some very concerning things coming from Major Ed Dames. I'm Art Bell.
 
 [02:09:52] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:33] Art Bell:  
 Ought to be a raucous hour, actually. Hey, somebody wanted some good news. Well, I found it. Report as just breaking on Drudge. Report: Al Qaeda has obtained tactical nuclear explosives. How's that for a little good news? Actually, a little dark humor there. Yeah, it is really a story on Drudge. The good news, and there is a little good news. Halfway down, it says the report has not been confirmed, but they're saying that Al Qaeda has had a tactical nuclear weapons for a while now. Yeah, the news just gets better and better, doesn't it? So you can check that out on Matt's page if you wish. So many interesting things break in the middle of the night. Have you noticed that? Things from you know Europe and Asia and you know they just break in the middle of the night here. News all over the world. Okay, Ed, we have returned.
 
 [02:11:37] Edward A. Dames:  
-Things that go bump in the-
+Things that go bump in the night.
 
 [02:11:38] Art Bell:  
-Things that go and boy, they do go bump in the night, baby. I all right. I we're going to get to ghosts in a minute, but before we do, I received a call during the break from Richard C. Hoagland. I haven't heard from Richard C. Hoagland since I said the word rocks. But anyway, he called during this last break. I didn't speak to him. Ramona did, and I think he has not called me because, you know, since the rovers have been down, Ed, we've been getting a lot of high-resolution photographs, and I've been looking very carefully at them. And while I've seen interesting shapes, and I have, I, all I can see is rocks, just rocks. So I figured Richard hasn't even bothered to call me, and because of I've said that, and so, and I still say that I see rocks. But Richard called and asked if you would take a look at what the rover is seeing in those pictures on Mars, and give us a reading of whether they're what they are.
+Things that go- and boy, they do go bump in the night, baby. I all right. I we're going to get to ghosts in a minute, but before we do, I received a call during the break from Richard C. Hoagland. I haven't heard from Richard C. Hoagland since I said the word rocks. But anyway, he called during this last break. I didn't speak to him. Ramona did, and I think he has not called me because, you know, since the rovers have been down, Ed, we've been getting a lot of high-resolution photographs, and I've been looking very carefully at them. And while I've seen interesting shapes, and I have, I, all I can see is rocks, just rocks. So I figured Richard hasn't even bothered to call me, and because of I've said that, and so, and I still say that I see rocks. But Richard called and asked if you would take a look at what the rover is seeing in those pictures on Mars, and give us a reading of whether they're what they are.
 
 [02:12:52] Edward A. Dames:  
 Now, now I did that for that thing that I call the silicate. Is that what Richard is referring to?
@@ -1676,7 +1676,7 @@ Well, maybe that Hewlett-Packard commercial is true.
 So, would you, on the serious side, would you, if you have not yet done so? Be willing to look at that and basically tell us if you believe there are any artifacts other than natural things that we have seen thus far.
 
 [02:13:41] Edward A. Dames:  
-Yes, sir. I can set that up and check it out at that advance workshop.
+Yes, sir. I can set that up and check it out at that advanced workshop.
 
 [02:13:47] Art Bell:  
 All right. Then on his behalf, I make that request.
@@ -1712,10 +1712,10 @@ No, no, no. Souls are that your souls are being the souls are harvested from thi
 Then what is a ghost?
 
 [02:14:56] Edward A. Dames:  
-A ghost is just a vestigial, a residual recording, a mind recording, if you will, a pattern. Every ideas
+A ghost is just a vestigial, a residual recording, a mind recording, if you will, a pattern. Every ideas-
 
 [02:15:06] Art Bell:  
-Of what was
+Of what was.
 
 [02:15:08] Edward A. Dames:  
 Of what was. Yeah, all ideas, all energies, all forms, all are all patterns of information. These are all recorded in mind and think of a mind field.
@@ -1733,7 +1733,7 @@ Well, well, but okay.
 The-
 
 [02:15:35] Art Bell:  
-You know the keys are in the trunk of Uncle Jack's you know attic or something whatever you know something like that's contemporary
+You know, "The keys are in the trunk of Uncle Jack's, you know, attic," or something, whatever. You know, something like that's contemporary.
 
 [02:15:42] Edward A. Dames:  
 That is either remote viewing, or actually being a psychic, or it is something you don't want to deal with. It's not a ghost.
@@ -1769,13 +1769,13 @@ And all these reports of very strong hauntings, surely not all of them are charl
 No, absolutely. I'm saying they're real. So saying they're absolutely real. But it's not some. But there's something that is not aware that you're there right now.
 
 [02:17:55] Art Bell:  
-Okay, but there's but there appears an intent, and that takes consciousness.
+Okay, but there's- but there appears an intent, and that takes consciousness.
 
 [02:18:01] Edward A. Dames:  
 No, appears intent, but it's a pattern that's repeated over and over and over again, just like a record or a software program that you run over and over again.
 
 [02:18:12] Art Bell:  
-Yes,
+Yes.
 
 [02:18:13] Edward A. Dames:  
 It doesn't know what it's doing because it's not conscious at all. If you cut the head off a chicken, you still have all the rest of the wiring and the neurological connections, right?
@@ -1811,16 +1811,16 @@ Okay, prepare yourself. Wildcard line, you're on the air with Ed Dames. Hello.
 Yes, Ed Dames. You never disappoint. You live up to your nickname. You've done it again.
 
 [02:18:57] Art Bell:  
-All he always does.
+Oh, he always does.
 
 [02:18:57] Caller 10:  
-Well, I wish he disappoints sometime, but either way-
+Well, I wish he'd disappoint sometimes, but either way-
 
 [02:19:01] Art Bell:  
 Love, hate, he always delivers.
 
 [02:19:03] Caller 10:  
-Okay, I hope you will be as candid in addressing the statement you made that when you were on last time, nothing was said about it. The time before that, about the beginning of fall, when you were going off the show, you said you wanted to share with Art's audience something you never thought you would share about a life form living inside the Earth that was probably one of the principal causes of many of our problems. Missing people had spaceships. Are you willing to flesh up to that in a statement and elaborate on it, or what?
+Okay, I hope you will be as candid in addressing the statement you made that when you were on last time, nothing was said about it. The time before that, about the beginning of fall, when you were going off the show, you said you wanted to share with Art's audience something you never thought you would share about a life form living inside the Earth that was probably one of the principal causes of many of our problems. Missing people had spaceships. Are you willing to fess up to that in a statement and elaborate on it, or what?
 
 [02:19:30] Edward A. Dames:  
 Lifeform living within the Earth would not be something that I said.
@@ -1874,16 +1874,16 @@ Right.
 Do animals have souls? Have you ever looked?
 
 [02:20:51] Edward A. Dames:  
-They don't. Yes. They don't. Except with a few exceptions, they have something like one. That see, if you can think of, let's say,
+They don't. Yes. They don't. Except with a few exceptions, they have something like one. That- let's see, if you can think of, let's say,
 
 [02:21:00] Art Bell:  
 I don't know if I believe that.
 
 [02:21:02] Edward A. Dames:  
-Yeah, let's say you've got. If you think of the Earth as just a bunch of bubbles, life forms as bubbles, okay, and some of the bubbles, Lee pop up and take off, right?
+Yeah, let's say you've got. If you think of the Earth as just a bunch of bubbles, life forms as bubbles, okay, and some of the bubbles leave, pop up and take off, right?
 
 [02:21:15] Art Bell:  
-Yeah,
+Yeah.
 
 [02:21:15] Edward A. Dames:  
 Don't forget about species.
@@ -1901,7 +1901,7 @@ Well, that's kind of a strange answer. I mean, they sort of have souls. I mean, 
 They have spirits which are different than souls.
 
 [02:21:45] Art Bell:  
-The spirit is different than a soul. All right. I guess I've I can sort of well no I can't understand that. In what would define the difference?
+The spirit is different than a soul. All right. I guess I've- I can sort of- well, no, I can't understand that. In what way? Define the difference.
 
 [02:21:55] Edward A. Dames:  
 Hard to define. Let's see if I could use an analogy here. Yeah, maybe. In a radio transmitter, let's say you can have a piece of electrical equipment that does not give off RF energy, but it's very much alive, electricity flowing through it.
@@ -1931,10 +1931,10 @@ Oh, that's fascinating.
 Just made that up.
 
 [02:22:37] Art Bell:  
-That's did you really?
+That's- did you really?
 
 [02:22:39] Edward A. Dames:  
-Yeah, I couldn't think of any other way to do that. But I mean, that's what I'm.
+Yeah, I couldn't think of any other way to do that. But I mean, that's what I'm saying.
 
 [02:22:41] Art Bell:  
 You laid one out that you knew I'd probably understand. All right, very good. West of the Rockies, you're on the air with Major Ed Dames. Hello.
@@ -1946,7 +1946,7 @@ Hello, this is Anthony in Fairbanks.
 Hey there.
 
 [02:22:51] Caller 12 (Anthony):  
-Yes, I had a question, actually two questions. They're both I wanted follow ups and a couple of things that Mr. Dames has mentioned before.
+Yes, I had a question, actually two questions. They're both I wanted follow-ups and a couple of things that Mr. Dames has mentioned before.
 
 [02:22:57] Art Bell:  
 All right.
@@ -2036,31 +2036,31 @@ What is referred to as reincarnation?
 Yeah, but it's not here, Art. It's not on this planet.
 
 [02:26:56] Art Bell:  
-Many have said that
+Many have said that.
 
 [02:26:57] Edward A. Dames:  
 It isn't on this planet.
 
 [02:27:00] Art Bell:  
-Fascinating. Let's see if we have time. First time caller line, you're on the air with Ed Dames. Hello.
+Fascinating. Let's see if we have time. First-time caller line, you're on the air with Ed Dames. Hello.
 
 [02:27:05] Caller 13:  
-Yes, I actually had some ghost story sort of that I would like to talk about and see.
+Yes, I actually had some ghost stories, sort of, that I would like to talk about and see.
 
 [02:27:11] Art Bell:  
 Well, we're not taking ghost stories right now, caller. I appreciate it, but what we're doing is instead talking broadly about what a ghost is, and I guess more like what it isn't, right, Ed?
 
 [02:27:25] Edward A. Dames:  
-Yeah, I have to point one thing out. There's so many mysteries about the mind, so many levels of consciousness that still remain a mystery. There are ghosts of living people. Are it's a rare phenomenon.
+Yeah, I have to point one thing out. There's so many mysteries about the mind, so many levels of consciousness that still remain a mystery. There are ghosts of living people. Are- it's a rare phenomenon.
 
 [02:27:37] Art Bell:  
-So they are, and they aren't ghosts. In other words, they're not the active consciousness and soul of what was. They're not that, but
+So they are, and they aren't ghosts. In other words, they're not the active consciousness and soul of what was. They're not that, but-
 
 [02:27:47] Edward A. Dames:  
 It's a level of mind that we do not normally deal with. We're totally oblivious to this other level of mind. The conscious awareness that we have right now, you and I talking and processing information, it's just a tip of the iceberg. As many of us know, this iceberg goes way down, and there are levels of consciousness that we just don't normally or probably ever access, but that are still there, and that's what's generating these ghost images of living people at that level.
 
 [02:28:16] Art Bell:  
-You understand that many people who do believe in ghosts will, in a way, have their heart broken by this because
+You understand that many people who do believe in ghosts will, in a way, have their heart broken by this because-
 
 [02:28:25] Edward A. Dames:  
 I've broken a lot of hearts in my time, and I have mine broken as well.
@@ -2081,19 +2081,19 @@ No, I've gone all the way, but I've been too chicken to look at it. I did it for
 So then, as a remote viewer, you sort of snuck up, almost you feel to the event, but then couldn't go over that threshold, or what?
 
 [02:29:12] Edward A. Dames:  
-I just didn't want to. You know, Rayford has his limits.
+I just didn't want to. You know, bravery has its limits.
 
 [02:29:17] Art Bell:  
 So that was one of your limits, huh?
 
 [02:29:20] Edward A. Dames:  
-I think so. I who wants to know that? I mean, I don't want to know that.
+I think so. I- who wants to know that? I mean, I don't want to know that.
 
 [02:29:24] Art Bell:  
 Let it be a surprise, right? Yeah. Okay. Hold on, Ed. Bottom of the hour, coming right up. Can you tell I like this piece of music? Used on a television program called Dead Like Me, which is coming back pretty soon, I think in June, and you've got to catch it. It's on Showtime. I'm Art Bell.
 
 [02:31:05] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:47] Art Bell:  
 Love them or hate them, and that's what people do. One thing's for sure, Ed Dames is really one of a kind. Major Ed Dames, right back in a moment. Well, certainly for all you do, Ed, and for all you do on this program, it is worth giving you a plug. I want to give you a plug, and I know you've got a what is it? A conference coming up in Las Vegas.
@@ -2111,7 +2111,7 @@ Look at the light course the next day if you decide to stay.
 If you decide you really want to rock with this. Right.
 
 [02:32:43] Edward A. Dames:  
-And or if you want to if you want to order the tape of that colloquium I did in Las Vegas called `arealiensreal.com`. Those all the order information can be found on my website or you can call that number that I gave you.
+And- or if you want to order the tape of that colloquium I did in Las Vegas called `arealiensreal.com`. Those- all the order information can be found on my website or you can call that number that I gave you.
 
 [02:32:55] Art Bell:  
 Which is 1-866-607-8439. See, I wrote it down.
@@ -2138,7 +2138,7 @@ What are the effects of having more and more and more remote viewers? Is there a
 Oh, years ago I noticed the so called hundredth monkey effect happening, where it looked like I was getting stupider, and because it took me so long to learn remote viewing, and my students were learning it faster. In fact, it is that it is indeed that what Rupert Sheldrake has said that when something gets going in terms of the morphogenetic field, it really gets going and picks up speed.
 
 [02:34:02] Art Bell:  
-All right, back to the phones we go. First time caller line, you're on the air with Major Ed Dames. Good morning.
+All right, back to the phones we go. First-time caller line, you're on the air with Major Ed Dames. Good morning.
 
 [02:34:09] Caller 14 (Gloria):  
 Hi, Art. Hi. My name is Gloria. I'm in Seattle.
@@ -2180,7 +2180,7 @@ Yes.
 And you'd become very disoriented and dizzy, but the memories would be intact because those are chemical connections; those are biochemical connections.
 
 [02:35:16] Art Bell:  
-Would that produce, perhaps, add some sort of evolutionary leap?
+Would that produce, perhaps, Ed, some sort of evolutionary leap?
 
 [02:35:23] Edward A. Dames:  
 No, I think it would produce a lot of headaches.
@@ -2189,7 +2189,7 @@ No, I think it would produce a lot of headaches.
 A lot of headaches, huh? But nothing positive out on the other side.
 
 [02:35:30] Edward A. Dames:  
-I don't know, Art. It's just it's a whole lot bigger than anything I know of, or it's big, and I don't know what it would do, and probably would be able to figure it out.
+I don't know, Art. It's just- it's a whole lot bigger than anything I know of, or it's big, and I don't know what it would do, and probably wouldn't be able to figure it out.
 
 [02:35:40] Art Bell:  
 Okay, wildcard line. You're on the air with Major Ed Dames. Hi.
@@ -2222,7 +2222,7 @@ Oh, okay.
 And I was wondering if it's coming around, is there a way to stop it?
 
 [02:36:01] Art Bell:  
-Yeah. Well, I asked the same sort of question earlier, and the basic answer to that, Ed, is
+Yeah. Well, I asked the same sort of question earlier, and the basic answer to that, Ed, is-
 
 [02:36:06] Edward A. Dames:  
 No, no, no. It's just one of those cyclic things. There's cycles. I mean, there's cycles and there's epicycles and there's phenomena and epiphenomena, and we're part of all.
@@ -2237,7 +2237,7 @@ Oh, absolutely, absolutely. We've seen as remote viewers technologies that are a
 By the way, do you actually see a federation?
 
 [02:36:59] Edward A. Dames:  
-Yes,
+Yes.
 
 [02:36:59] Art Bell:  
 You really do. Yeah, a consortium of maybe what thousands, millions of planets. Who knows?
@@ -2264,19 +2264,19 @@ East of the Rockies, you're on the air with Major Ed Dames. Hi.
 Hello, Art.
 
 [02:37:49] Art Bell:  
-Hello,
+Hello.
 
 [02:37:50] Caller 16:  
-Ed, I was wanting to ask you. I was listening to one of the shows on the EVPs, and the guy doing the recording was walking down some steps in the dark, and he tripped, and he went down the steps, and you know, after the crash of the noise of falling, a woman asking a record would come through the recorder, asking if he was okay.
+Ed, I was wanting to ask you. I was listening to one of the shows on the EVPs, and the guy doing the recording was walking down some steps in the dark, and he tripped, and he went down the steps, and you know, after the crash of the noise of him falling, a woman asking a record would come through the recorder, asking if he was okay.
 
 [02:38:11] Art Bell:  
 Which to you, sir, means what?
 
 [02:38:13] Caller 16:  
-That it was responding directly to this call.
+That it was responding directly to his fall.
 
 [02:38:16] Art Bell:  
-Yeah. Okay. That's you know that you're right. That's exactly what I asked Ed earlier. It seems Ed.
+Yeah. Okay. That's you know that you're right. That's exactly what I asked Ed earlier. It seems, Ed-
 
 [02:38:23] Edward A. Dames:  
 That's mind at work. Mind responding. The mind pattern is still there. You know these software programs where they try to trick you into thinking there's a human on the other end.
@@ -2402,7 +2402,7 @@ Yeah, and I'll be at the front of that line. I'm a burger guy.
 Yeah, I know you are.
 
 [02:42:25] Art Bell:  
-I want to hear this. All right, first time caller line. You're on the air with Major Ed Dames. Hello.
+I want to hear this. All right, first-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [02:42:31] Caller 19:  
 Hey, how you doing, Art?
@@ -2471,7 +2471,7 @@ Okay. An experience happened to me that the closest thing I have ever heard to e
 All right. What happened?
 
 [02:45:38] Caller 20:  
-First off, state this. You know, I was I'm most of my life Christian, so this was not a Christian event, which then told me that there are things like remote viewing. I'm very familiar with being persuaded by.
+First, I'll state this. You know, I was- I'm most of my life Christian, so this was not a Christian event, which then told me that there are things like remote viewing. I'm very familiar with being persuaded by Christianity.
 
 [02:45:49] Art Bell:  
 Okay, well, what did happen?
@@ -2522,7 +2522,7 @@ Okay. Am I on?
 Yeah.
 
 [02:48:38] Caller 22:  
-Okay. I have a question about the giant squid that Ed talked about, but
+Okay. I have a question about the giant squid that Ed talked about, but-
 
 [02:48:47] Art Bell:  
 All right. What is the question?
@@ -2531,7 +2531,7 @@ All right. What is the question?
 The question is, there's a phosphorus phosphorescent pigment that is found in minerals and also in some animals like lightning bugs and right, yeah, luciferase. Yeah, do squids have that same quality?
 
 [02:49:07] Art Bell:  
-Okay,
+Okay.
 
 [02:49:07] Edward A. Dames:  
 They have more than that. Yeah, they have luciferase and other things, but most of luciferase.
@@ -2549,7 +2549,7 @@ Yes, and you're sure of one thing that the squid we're talking about are really 
 I'm positive, just positive. Yeah, and you don't want to run into it either because it's intelligent and it's very formidable.
 
 [02:49:39] Art Bell:  
-As a as an enemy.
+As a- as an enemy.
 
 [02:49:42] Edward A. Dames:  
 No, just as it's as an animal, as a creature.
