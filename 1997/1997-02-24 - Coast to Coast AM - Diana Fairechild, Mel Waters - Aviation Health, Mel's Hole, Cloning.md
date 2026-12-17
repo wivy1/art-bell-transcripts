@@ -681,10 +681,10 @@ Right. Are there different pressures allowed? Do you know Diana or no?
 I think you'd need to ask a military pilot.
 
 [00:51:05] Caller 1 (Chris):  
-Because you you said that it was eight thousand feet.
+Because you said that it was 8,000 feet.
 
 [00:51:08] Diana Fairechild:  
-Yeah, commercial aircraft are regulated that the cabin interior pressure cannot go over eight thousand feet.
+Yeah, commercial aircraft are regulated that the cabin interior pressure cannot go over 8,000 feet.
 
 [00:51:16] Art Bell:  
 And I would presume, caller, that when there were, for example, I flew military, but it was you know a chartered commercial aircraft. So I would imagine commercial standards would prevail on MAC aircraft. As she points out, you'd have to ask a MAC pilot. Right.
@@ -693,7 +693,7 @@ And I would presume, caller, that when there were, for example, I flew military,
 Yeah, I did a lot of MAC flying. Actually, at the end of the Vietnam War, we used to take
 
 [00:51:40] Art Bell:  
-Exactly
+Exactly.
 
 [00:51:40] Diana Fairechild:  
 The R&R trip.
@@ -708,7 +708,7 @@ Oh, I see.
 That's why. That's why I question it.
 
 [00:51:57] Diana Fairechild:  
-Oh, I see. Well, ear problems. You know, pilots tell me that when you're flying and you have a history of ear problems or you have a cold, that it would be good to notify them that they may be pressurized more delicately than than you know manually instead of automatically.
+Oh, I see. Well, ear problems. You know, pilots tell me that when you're flying and you have a history of ear problems or you have a cold, that it would be good to notify them that they may be pressurized more delicately than, you know, manually instead of automatically.
 
 [00:52:18] Art Bell:  
 Well, the other thing I said earlier that I want to stress again is, it seems to me that the airlines, you know, I hate to be the enforcer of regulation because there's so much regulation already, but somebody ought to screen passengers who are sick, and keep them off flights. Offer them a later flight. Offer them some other alternative. But if they're sneezing, coughing, hacking, if they've got the flu or something more serious, for God's sakes, keep them off airplanes and save the rest of us. Or is that a violation of somebody's civil rights?
@@ -716,8 +716,8 @@ Well, the other thing I said earlier that I want to stress again is, it seems to
 [00:52:51] Diana Fairechild:  
 You know, I have a little story about this. I was on a New Zealand flight one night, which I think is about eight hours from Honolulu, where I was based. And about four or five hours into the flight, I had a severe sore throat just come on me.
 
-[00:53:08] Art Bell:  
-And I know you mentioned earlier that you had a seven days before. Did you say seven days before you came down with?
+[00:53:08] Diana Fairechild:  
+And I know you mentioned earlier that you had a seven days before. Did you say seven days before you came down with that?
 
 [00:53:14] Art Bell:  
 Seven days, yes.
@@ -729,10 +729,10 @@ But and that's a you know a normal incubation time, what they say, from being in
 Oh, that's scary! Scary.
 
 [00:53:43] Diana Fairechild:  
-Yeah, I ran up to the cockpit and I said, " There's something wrong. Four of us, you know, out of this small area, are sick, and I don't know about the rest of the plane." And the captain said to me, " Actually, we have a very sick child on board, and we normally don't carry people who are so sick, but we were personally petitioned, and they asked the captain for permission, and he said okay.
+Yeah, I ran up to the cockpit and I said, "There's something wrong. Four of us, you know, out of this small area, are sick, and I don't know about the rest of the plane." And the captain said to me, "Actually, we have a very sick child on board, and we normally don't carry people who are so sick, but we were personally petitioned," and they asked the captain for permission, and he said okay.
 
 [00:54:09] Art Bell:  
-Ah. Oh my, I. I guess maybe there's too much prerogative for a captain in that in that category. After all, captains are good at flying airplanes, but they're not physicians.
+Ah. Oh my, I guess maybe there's too much prerogative for a captain in that category. After all, captains are good at flying airplanes, but they're not physicians.
 
 [00:54:24] Diana Fairechild:  
 That's right.
@@ -741,7 +741,7 @@ That's right.
 And
 
 [00:54:26] Diana Fairechild:  
-Ultimately, it's up to us to to know that all of these things exist, and then what we can do, to take care of ourselves.
+Ultimately, it's up to us to know that all of these things exist, and then what we can do, to take care of ourselves.
 
 [00:54:33] Art Bell:  
 Well, I like the oxygen bottle idea. We'll get back to that. Wildcard line, you're on the air with Diana Fairechild on Kauai. Hello.
@@ -759,10 +759,10 @@ I'm in Florida.
 Florida, okay.
 
 [00:54:47] Caller 2:  
-Well, this is kind of a freak thing that happened to me. I was flying from New Orleans to Miami, and I don't even know what happened. I couldn't breathe, and my mind sort of went blank, and something told me to to do something like immediately about what was happening.
+Well, this is kind of a freak thing that happened to me. I was flying from New Orleans to Miami, and I don't even know what happened. I couldn't breathe, and my mind sort of went blank, and something told me to do something like immediately about what was happening.
 
 [00:55:06] Art Bell:  
-Sure,
+Sure.
 
 [00:55:06] Caller 2:  
 Got up, I saw a stewardess and started to walk towards her, and that's the last thing I remember.
@@ -783,7 +783,7 @@ I found out that I was having a severe reaction to something on the plane. It, m
 Oh my!
 
 [00:55:39] Caller 2:  
-And they gave me an adrenaline shot to get my heart working. There was no one else. They just happened to be a doctor on the plane. No, the stewardesses did not know how to deal with this situation.
+And they gave me an adrenaline shot to get my heart working. There was no one else. It just happened to be a doctor on the plane. No, the stewardesses did not know how to deal with this situation.
 
 [00:55:50] Diana Fairechild:  
 Right.
@@ -813,13 +813,13 @@ No, I was the only one.
 You were the only one.
 
 [00:56:08] Caller 2:  
-Only one. But here's the thing. First of all, I the the guy told me after the flight that that they had they were radioing to get the plane turned around to land it, and he told me that they never would have landed the plane before I was dead if he hadn't been on that flight.
+Only one. But here's the thing. First of all, I- the guy told me after the flight that they had- they were radioing to get the plane turned around to land it, and he told me that they never would have landed the plane before I was dead if he hadn't been on that flight.
 
 [00:56:28] Art Bell:  
-Yikes! In in your years of flying, Diana, did you ever have heart attacks, people in acute distress, other than the situation you just described?
+Yikes! In your years of flying, Diana, did you ever have heart attacks, people in acute distress, other than the situation you just described?
 
 [00:56:41] Diana Fairechild:  
-It's actually quite common, you know, that that people get very very ill.
+It's actually quite common, you know, that people get very, very ill.
 
 [00:56:47] Art Bell:  
 Quite common.
@@ -840,16 +840,16 @@ No.
 He cut his throat in the first class bathroom with a with a little penknife. And I guess the first suicide like that in a plane. And it said that the flight attendant, you know, just found him because he was in for a long time. And I thought to myself, well, she's really aware that she would have the time to to remember who went in and when, because you've seen everybody's Seen how much the flight attendants are running around.
 
 [00:57:48] Art Bell:  
-Ah, yeah, they're very very busy, and even more so on relatively short flights. For example, when you fly fly from Los Angeles to Las Vegas, it's about a one hour flight, and they barely have time to get the cart up and down, and throw a sack peanuts at you and whatever, and then you're on the way down again. So they're really flying on those flights. I notice on the long haul flights, they they do have some periods where they can sit, and you see the stewards sit down and rest occasionally.
+Ah, yeah, they're very, very busy, and even more so on relatively short flights. For example, when you fly from Los Angeles to Las Vegas, it's about a one-hour flight, and they barely have time to get the cart up and down, and throw a sack peanuts at you and whatever, and then you're on the way down again. So they're really flying on those flights. I notice on the long-haul flights, they do have some periods where they can sit, and you see the stewards sit down and rest occasionally.
 
 [00:58:18] Diana Fairechild:  
-Those are you know mandated rests on duty days of over fourteen hours.
+Those are you know mandated rests on duty days of over 14 hours.
 
 [00:58:23] Art Bell:  
 Ah.
 
 [00:58:24] Diana Fairechild:  
-You know when you're but you report to the airport two hours before takeoff, of course, and and you don't get off immediately. You've got customs and everything. And so when you're on duty, you know, forty double digits, you know, twelve, thirteen, fourteen, sixteen, eighteen hours. You're on duty. You you have to have a break. No one could stand up that long.
+You know when you're- but you report to the airport two hours before takeoff, of course, and you don't get off immediately. You've got customs and everything. And so when you're on duty, you know, forty double digits, you know, 12, 13, 14, 16, 18 hours. You're on duty. You have to have a break. No one could stand up that long.
 
 [00:58:44] Art Bell:  
 What are the statistics regarding stewardesses? I won't ask about pilots because they have the rare air, apparently. But stewardesses getting sick. There must be somebody must keep statistics.
@@ -864,7 +864,7 @@ Attributed to what do you think?
 Radiation.
 
 [00:59:40] Art Bell:  
-Radiation
+Radiation?
 
 [00:59:41] Diana Fairechild:  
 And all the other things that are going on.
@@ -891,49 +891,49 @@ Well, I tried to get workers' comp benefits, and the Hawaii court seems to prefe
 On what basis?
 
 [01:00:52] Diana Fairechild:  
-They didn't give a basis. They just wrote a memorandum decision. So they they first accepted to hear it, and then they kept it over two years, and then they denied a hearing. They wouldn't give me a hearing, and they wouldn't give me a decision.
+They didn't give a basis. They just wrote a memorandum decision. So they first accepted to hear it, and then they kept it over two years, and then they denied a hearing. They wouldn't give me a hearing, and they wouldn't give me a decision.
 
 [01:01:06] Art Bell:  
 That's incredible.
 
 [01:01:07] Diana Fairechild:  
-It is incredible, and I'm about to post all this information on my website about the legal things because my attorney wants to take it to the U.S. Supreme Court, but you can't really get heard by them unless you have a national interest, and that's why I'm really appreciative for the opportunity. opportunity to tell your listeners that I'm trying to get heard, you know.
+It is incredible, and I'm about to post all this information on my website about the legal things because my attorney wants to take it to the U.S. Supreme Court, but you can't really get heard by them unless you have a national interest, and that's why I'm really appreciative for the opportunity to tell your listeners that I'm trying to get heard, you know.
 
 [01:01:38] Art Bell:  
-All right. Well, you're being heard. Believe me. Now, she wrote a book. Diana's authored a book called Jet Smart. In it, there are all kinds of tips, like the ones you heard in the in the first hour. Practical things like how to sneak into first class. Practical things like how not to get sick on an airliner, and I guess all kinds of tips on airliners. Where can they get your book?
+All right. Well, you're being heard. Believe me. Now, she wrote a book. Diana's authored a book called Jet Smart. In it, there are all kinds of tips, like the ones you heard in the first hour. Practical things like how to sneak into first class. Practical things like how not to get sick on an airliner, and I guess all kinds of tips on airliners. Where can they get your book?
 
 [01:02:02] Diana Fairechild:  
-They can call 1-800-524-8477, and they'll have. If they mention Art Bell, they can have a significant discount. It's normally fifteen dollars would post it to be ten dollars for anybody that says Art Bell in the next forty-eight hours.
+They can call 1-800-524-8477, and they'll have- If they mention Art Bell, they can have a significant discount. It's normally $15 with postage. It would be $10 for anybody that says Art Bell in the next 48 hours.
 
 [01:02:20] Art Bell:  
-You're kidding! Boy, they cook that one up fast. 1-800-524-8477. If you mention my name, a recent survivor of a near air disaster, then you get five dollars off,
+You're kidding! Boy, they cook that one up fast. 1-800-524-8477. If you mention my name, a recent survivor of a near-air disaster, then you get $5 off, huh?
 
 [01:02:36] Diana Fairechild:  
-Huh? Or they can go into their local bookstore, Borders and Barnes and Noble, and a lot of bookstores are stocking it.
+Or they can go into their local bookstore, Borders and Barnes and Noble, and a lot of bookstores are stocking it.
 
 [01:02:45] Art Bell:  
 I am, and they'll pay full price.
 
 [01:02:47] Diana Fairechild:  
-Yes, but they won't have to pay shipping. But then, if they get it with the eight hundred number, they'll get an autographed copy.
+Yes, but they won't have to pay shipping. But then, if they get it with the 800 number, they'll get an autographed copy.
 
 [01:02:54] Art Bell:  
-Oh, they will. Well, that makes it a kind of a hard choice. Not at all, really. All right, Diana, hold on. We'll be back to you in thirty more minutes. All right.
+Oh, they will? Well, that makes it a kind of a hard choice. Not at all, really. All right, Diana, hold on. We'll be back to you in 30 more minutes. All right?
 
 [01:03:04] Diana Fairechild:  
 Okay, thank you.
 
 [01:03:05] Art Bell:  
-Stay right there. Diana Fairechild is my guest. She was a stew for over twenty years. Now she's telling all. We'll be right back.
+Stay right there. Diana Fairechild is my guest. She was a stew for over 20 years. Now she's telling all. We'll be right back.
 
 [01:04:56] Art Bell:  
-Wait till you hear about the call I just got. He wouldn't go on the air, but I'm gonna I'm gonna paraphrase what he said as best I can. Another captain, and I'll tell you all about it in a moment.
+Wait till you hear about the call I just got. He wouldn't go on the air, but I'm gonna paraphrase what he said as best I can. Another captain, and I'll tell you all about it in a moment.
 
 [01:05:38] Art Bell:  
-All right, an airlines stew for over 20 years for Pan Am and United. Here once again is Diana Fairechild. Diana, I I just had a call from a pilot, another pilot, but he wouldn't come on the air. I'll tell you what he said. He said, "Boy, is she a dingbat. She's a complainer. I've dealt with stews like her for years and years and years and years. They're all the same," he said. I said, "Well, come on on the air. You would say that right to her face. Oh no, I don't want to go on the air." And I said, "Come on. You're going to say it. Say it to her." He wouldn't, but he said, "He said almost every stew he knows is just like you." What do you say to that?
+All right, an airline stew for over 20 years for Pan Am and United. Here once again is Diana Fairechild. Diana, I just had a call from a pilot, another pilot, but he wouldn't come on the air. I'll tell you what he said. He said, "Boy, is she a dingbat. She's a complainer. I've dealt with stews like her for years and years and years and years. They're all the same," he said. I said, "Well, come on on the air. You would say that right to her face." "Oh no, I don't want to go on the air." And I said, "Come on. You're going to say it. Say it to her." He wouldn't, but he said almost every stew he knows is just like you. What do you say to that?
 
 [01:06:16] Diana Fairechild:  
-Well, it's interesting because I've met a lot of really nice people on the internet, and one of them is the pilot that helps me figure things out sometimes when I don't know cockpit things. But he wants to remain anonymous,
+Well, it's interesting because I've met a lot of really nice people on the internet, and one of them is the pilot that helps me figure things out sometimes when I don't know cockpit things. But he wants to remain anonymous.
 
 [01:06:28] Art Bell:  
 Naturally.
@@ -974,22 +974,22 @@ Hi, Diana.
 Hi.
 
 [01:08:06] Caller 4:  
-I have a question. It seems like every time I get on a plane, I my my main problem is the methane problem. It seems like every time I get off a plane, I have severe brain damage. It would seem if I could get proof of this, I could sue the living ball puke out of those airlines. Do you agree with that? And I got another quick question.
+I have a question. It seems like every time I get on a plane, I- my main problem is the methane problem. It seems like every time I get off a plane, I have severe brain damage. It would seem if I could get proof of this, I could sue the living ball puke out of those airlines. Do you agree with that? And I got another quick question.
 
 [01:08:26] Art Bell:  
-Methane. Methane as a problem, Diana.
+Methane? Methane as a problem, Diana?
 
 [01:08:31] Diana Fairechild:  
-I don't know about methane. I I know that there's a lot of toxic chemicals. In particular, there's chemicals from fuel exhaust and off gassing of cabin furnishings and things like that. But not methane. I don't know. Okay. All right. I I have a report in my files that that somebody it's on the internet and somebody showed me where it was, and I downloaded it. I don't have it in front of me, but names all the gases and chemicals and things that were found in the air.
+I don't know about methane. I know that there's a lot of toxic chemicals. In particular, there's chemicals from fuel exhaust and off-gassing of cabin furnishings and things like that. But not methane. I don't know. Okay. All right. I have a report in my files that somebody- it's on the internet and somebody showed me where it was, and I downloaded it. I don't have it in front of me, but it names all the gases and chemicals and things that were found in the air.
 
 [01:09:08] Art Bell:  
 All right. I was on recently going to Mexico. Seven five seven. I I got really lucky or unlucky, I guess, Diana. And I was just you know looking into the back of the engine. Yeah, that's where I was sitting, right, a window seat. At literally looking at the back of the engine, and I almost choked to death before we took off on the smell of kerosene. I mean, it was really strong, really really strong.
 
 [01:09:34] Diana Fairechild:  
-Yes, jet
+Yes, jet fuel smell.
 
 [01:09:35] Art Bell:  
-Fuel smell. Jet fuel smell. Yeah, kerosene. I presume they use kerosene for jet. Whatever it is.
+Jet fuel smell. Yeah, kerosene. I presume they use kerosene for jet. Whatever it is.
 
 [01:09:40] Diana Fairechild:  
 Yeah.
@@ -1007,7 +1007,7 @@ Oh,
 That's right. All those toxic chemicals.
 
 [01:10:13] Art Bell:  
-That's right, because you're literally in the in the wash of the last plane that took off, aren't you?
+That's right, because you're literally in the wash of the last plane that took off, aren't you?
 
 [01:10:19] Diana Fairechild:  
 Yes, you're in a queue usually.
@@ -1027,10 +1027,10 @@ Sure. No, but this was clearly the smell of jet fuel.
 Of your own engine.
 
 [01:10:35] Art Bell:  
-Yeah. Absolutely. Absolutely. And
+Yeah. Absolutely. Absolutely.
 
 [01:10:38] Diana Fairechild:  
-A lot of them now. A lot of the airlines. You see, before they used to have, really prepare the cabin. You know, have the auxiliary power unit, the ground air conditioning on for hours before passengers would load. And now that's another cutback where they just kind of put it on at the last minute, so the plane really isn't all that fresh when you get on. And then they don't use all the air conditioning because they're using all the engine power for takeoff. So during that time, from the time that the plane disengages the umbilical of the air conditioning, the auxiliary power unit, which is usually either a private truck or inside the terminal itself in the newer airport. From once it disengages from that until you're up in the air, there's really not much fresh air.
+And a lot of them now. A lot of the airlines. You see, before they used to have, really prepare the cabin. You know, have the auxiliary power unit, the ground air conditioning on for hours before passengers would load. And now that's another cutback where they just kind of put it on at the last minute, so the plane really isn't all that fresh when you get on. And then they don't use all the air conditioning because they're using all the engine power for takeoff. So during that time, from the time that the plane disengages the umbilical of the air conditioning, the auxiliary power unit, which is usually either a private truck or inside the terminal itself in the newer airport. From once it disengages from that until you're up in the air, there's really not much fresh air.
 
 [01:11:31] Art Bell:  
 Wildcard line, you're on the air with Diana Fairechild on Kauai. Hello.
@@ -1045,13 +1045,13 @@ All right, where are you?
 Also, I have another question.
 
 [01:11:46] Art Bell:  
-All right, where where are you located?
+All right, where are you located?
 
 [01:11:49] Caller 5 (Charlotte):  
-In California,
+In California.
 
 [01:11:50] Art Bell:  
-California,
+California.
 
 [01:11:50] Caller 5 (Charlotte):  
 Northern California, around San Francisco.
@@ -1060,16 +1060,13 @@ Northern California, around San Francisco.
 Okay.
 
 [01:11:53] Caller 5 (Charlotte):  
-Now I have a question about the pilots and their ability to put the air traffic control on the headset when you are in a two seven three seven or five seven, and is it really their choice to put it on? And I requested from a flight attendant, I would want to hear on air traffic between San Fran and Chicago, and between Chicago, Chicago and San Fran. And I understand with United because the cabin attendants are not part of the union that there can be a little bit of animosity between the cabin attendants and the pilots.
+Now I have a question about the pilots and their ability to put the air traffic control on the headset when you are in a 2-7, 3-7 or 5-7, and is it really their choice to put it on? And I requested from a flight attendant, I would want to hear on air traffic between San Fran and Chicago, and between Chicago and San Fran. And I understand with United because the cabin attendants are not part of the union that there can be a little bit of animosity between the cabin attendants and the pilots.
 
 [01:12:42] Art Bell:  
 Boy, I'm sure hearing a lot of it tonight. Believe me.
 
 [01:12:44] Diana Fairechild:  
-Well,
-
-[01:12:47] Diana Fairechild:  
-There is, you know, there is animosity from day one.
+Well, there is, you know, there is animosity from day one.
 
 [01:12:51] Art Bell:  
 There really.
@@ -1078,10 +1075,10 @@ There really.
 Yeah.
 
 [01:12:53] Art Bell:  
-I would think you'd all be part of a team. I mean, I always heard that you you you folks ended up on the laps of pilots and stuff. Not true, huh?
+I would think you'd all be part of a team. I mean, I always heard that you folks ended up on the laps of pilots and stuff. Not true, huh?
 
 [01:13:02] Diana Fairechild:  
-Once the seven forty seven came in in in the early seventies, that was the end of that. But before that, when we had the smaller planes, we were a little bit closer.
+Once the 747 came in, in the early '70s, that was the end of that. But before that, when we had the smaller planes, we were a little bit closer.
 
 [01:13:15] Art Bell:  
 So when the bigger planes came along, there was sort of a separation.
@@ -1111,7 +1108,7 @@ Minneapolis.
 Minneapolis. All right. So, yeah, a good question.
 
 [01:14:07] Diana Fairechild:  
-I think every kind of special handling, whether you're carrying a guitar or you need a vegetarian meal, or you're exceptionally tall, you're a wide body. Every type of special handling needs just to take a little extra time and try and have a rapport with somebody at the airline. Whether you try and make friends with the person you're making a reservation with, or or when you finally get to the airport and you try and you know really connect with the person who's checking you in. I mean, they're so busy looking at the computer, often they hardly even have time to look up. But if there's some way to connect with these people, and I personally feel that just a small little gift, I'm always giving my book out, and it's just such a little thing, but people appreciate it so much. And it's just a little thing, you know, you could give somebody for a favor, you know, not a bribe kind of thing, but just a little thing, a scarf, or I don't know, just have travel with a few little things, and and just say, you know, I have this special need, and I don't know where the best seat for me is on board, but you know, my guitar has been broken. I'm a professional player. I I have to have it there. Can you please help me and figure out how to do this? You know,
+I think every kind of special handling, whether you're carrying a guitar or you need a vegetarian meal, or you're exceptionally tall, you're a wide body. Every type of special handling needs just to take a little extra time and try and have a rapport with somebody at the airline. Whether you try and make friends with the person you're making a reservation with, or when you finally get to the airport and you try and you know really connect with the person who's checking you in. I mean, they're so busy looking at the computer, often they hardly even have time to look up. But if there's some way to connect with these people, and I personally feel that just a small little gift, I'm always giving my book out, and it's just such a little thing, but people appreciate it so much. And it's just a little thing, you know, you could give somebody for a favor, you know, not a bribe kind of thing, but just a little thing, a scarf, or I don't know, just have travel with a few little things, and just say, you know, I have this special need, and I don't know where the best seat for me is on board, but you know, my guitar has been broken. I'm a professional player. I have to have it there. Can you please help me and figure out how to do this? You know,
 
 [01:15:25] Art Bell:  
 The human touch, in other words.
@@ -1129,16 +1126,16 @@ Hi, this is Daryl in San Clemente.
 Hi, Daryl.
 
 [01:15:36] Caller 7 (Daryl):  
-How you doing? hi, Diana.
+How you doing? Hi, Diana.
 
 [01:15:38] Diana Fairechild:  
 Hi, Daryl.
 
 [01:15:39] Caller 7 (Daryl):  
-Thanks for being here. It's about time something like I got on this thing. I'm calling about actually something that happened to my girlfriend, she flew back east over the winter to see her family, and on the flight back from Chicago, they had sprayed the plane with a de-icing agent, and they said you'll notice a little bit of smell for a while, but it'll go away, and it never did. It was overpowering, not only when they boarded, but for well, well, well into the flight, and not only her, but her and her son both were really they were bedridden for three days.
+Thanks for being here. It's about time. I feel like I got on this thing. I'm calling about actually something that happened to my girlfriend. She flew back east over the winter to see her family, and on the flight back from Chicago, they had sprayed the plane with a de-icing agent, and they said, "You'll notice a little bit of smell for a while, but it'll go away," and it never did. It was overpowering, not only when they boarded, but for well, well, well into the flight, and not only her, but her and her son both were really- they were bedridden for three days.
 
 [01:16:08] Diana Fairechild:  
-Yes,
+Yes.
 
 [01:16:09] Caller 7 (Daryl):  
 They're you know, thrown to all that they could hardly breathe.
@@ -1146,8 +1143,11 @@ They're you know, thrown to all that they could hardly breathe.
 [01:16:12] Diana Fairechild:  
 Yeah, I heard that recently. Actually, I was reading about that de-icing and that it's a very toxic chemical in the cabin.
 
+[01:16:18] Art Bell:  
+Really?
+
 [01:16:18] Caller 7 (Daryl):  
-Really? Yeah, and it was it was bad. Yeah, for a long time. And Michael, back to that caller who had allergic reaction to me, but that's what what happened to him.
+Yeah, and it was bad. Yeah, for a long time. It might go back to that caller who had allergic reaction, maybe that's what happened to him.
 
 [01:16:25] Diana Fairechild:  
 Yeah.
@@ -1189,7 +1189,7 @@ And if enough people do that, maybe they'll do something about the damn air.
 It's got to change the tide.
 
 [01:17:20] Art Bell:  
-Something does because I, I really, I'm, I'm more upset about this than you can know.
+Something does because I really, I'm more upset about this than you can know.
 
 [01:17:25] Diana Fairechild:  
 I have a consumer activist coalition called Fair Air.
@@ -1204,13 +1204,13 @@ Yeah.
 Really?
 
 [01:17:31] Diana Fairechild:  
-And I'm fighting for this, and you know, anybody that wants to get in and and help, that would be great.
+And I'm fighting for this, and you know, anybody that wants to get in and help, that would be great.
 
 [01:17:38] Art Bell:  
-How do they help? How do they get to be part?
+How do they help? How do they get to be part of this?
 
 [01:17:41] Diana Fairechild:  
-Well, we can have twenty-five dollars, which would include, you know, newsletter and information, and also opportunities to travel with me. I sometimes travel with people who are on their fear of flying graduation trips.
+Well, we can have $25, which would include, you know, newsletter and information, and also opportunities to travel with me. I sometimes travel with people who are on their fear of flying graduation trips.
 
 [01:17:53] Art Bell:  
 Ah.
@@ -1228,19 +1228,19 @@ No.
 Never crashed.
 
 [01:18:01] Art Bell:  
-So it's not worth spending a lot of time worrying about, really, is it? Or, or, or is it?
+So it's not worth spending a lot of time worrying about, really, is it? Or is it?
 
 [01:18:08] Diana Fairechild:  
 No, I don't think so. I think you know we just really need to inform ourselves and then decide that we're going to take care of ourselves.
 
 [01:18:18] Art Bell:  
-All right, here comes here comes a totally off the wall question. But again, I know people on the inside of some big aircraft companies, and so this is really off the wall, Diana. Have you ever heard of ghosts on aircraft?
+All right, here comes a totally off-the-wall question. But again, I know people on the inside of some big aircraft companies, and so this is really off the wall, Diana. Have you ever heard of ghosts on aircraft?
 
 [01:18:37] Diana Fairechild:  
 No.
 
 [01:18:37] Art Bell:  
-Never. There are a couple of famous cases of spirits of of a crash crew, a crew that have died in in crashes that have visited aircraft. I just thought I would ask.
+Never. There are a couple of famous cases of spirits of a crash crew, a crew that have died in crashes that have visited aircraft. I just thought I would ask.
 
 [01:18:53] Diana Fairechild:  
 Oh, that's interesting.
@@ -1285,7 +1285,7 @@ I think that she's she's pretty close to target on a lot of what she's saying. T
 Captain, do you get a bonus if you save fuel?
 
 [01:20:43] Caller 8:  
-We used to years ago, but that went away when when our management changed about what five or six years ago. But you know now,
+We used to years ago, but that went away when our management changed about what five or six years ago. But you know now,
 
 [01:20:55] Art Bell:  
 You can't smoke up there in the cockpit.
@@ -1294,7 +1294,7 @@ You can't smoke up there in the cockpit.
 No, no, not at all. And that's you know it's because it's such a closed-in area.
 
 [01:21:03] Art Bell:  
-Is that is that all airlines or just yours?
+Is that all airlines or just yours?
 
 [01:21:06] Caller 8:  
 It's just ours.
@@ -1303,10 +1303,10 @@ It's just ours.
 I see.
 
 [01:21:08] Caller 8:  
-I mean, it's up to each individual airline. The unions get together, the guys in the union, and have a vote, and they they talk to their management and arrange it. That's what we did at ours.
+I mean, it's up to each individual airline. The unions get together, the guys in the union, and have a vote, and they talk to their management and arrange it. That's what we did at ours.
 
 [01:21:17] Art Bell:  
-So then, more airlines than not do allow the the the pilot to smoke if he's a smoker.
+So then, more airlines than not do allow the pilot to smoke if he's a smoker.
 
 [01:21:23] Caller 8:  
 Most pilots don't smoke anymore.
@@ -1318,10 +1318,10 @@ Well, go ahead, Diana.
 Oh, I I remember that at some point, if one of the pilots, the first officer, the captain, goes to the lavatory, the other one has to automatically go on oxygen. Is that at fourteen thousand or ten thousand?
 
 [01:21:40] Caller 8:  
-It's at twenty-five thousand feet or above.
+It's at 25,000 feet or above.
 
 [01:21:43] Diana Fairechild:  
-Twenty-five thousand. I see outside altitude.
+25,000. I see, outside altitude.
 
 [01:21:45] Caller 8:  
 Outside altitude. That's correct.
@@ -1330,7 +1330,7 @@ Outside altitude. That's correct.
 Doesn't matter about the interior altitude.
 
 [01:21:49] Caller 8:  
-Right. Now, another thing that you were talking about, Art, was getting sick a lot. I've written the FAA about the radiation problem that that Diana has mentioned. The radiation starts at about ten thousand feet. You're getting high energy neutrons down to about ten thousand feet. I've carried I carried a Geiger counter for years to show people on on my airplane, the crew members, what was happening. And at about eighteen thousand feet, the Geiger counter comes off, you know, real low level, just clicking every now and then. And by the time you're up to twenty-eight thousand feet, it's really popping along. And by the time you're at thirty-five thousand feet. It's pegged.
+Right. Now, another thing that you were talking about, Art, was getting sick a lot. I've written the FAA about the radiation problem that Diana has mentioned. The radiation starts at about 10,000 feet. You're getting high-energy neutrons down to about 10,000 feet. I've carried- I carried a Geiger counter for years to show people on my airplane, the crew members, what was happening. And at about 18,000 feet, the Geiger counter comes off, you know, real low level, just clicking every now and then. And by the time you're up to 28,000 feet, it's really popping along. And by the time you're at 35,000 feet, it's pegged.
 
 [01:22:31] Art Bell:  
 Really?
@@ -1369,25 +1369,25 @@ Jet Smart, and hundreds of tips in there on where to sit, how to avoid getting s
 Oh, absolutely, Art.
 
 [01:24:43] Art Bell:  
-And and for everybody else, if you want, it's 1-800-524-8477. If you call that number, you'll get an autographed copy.
+And for everybody else, if you want, it's 1-800-524-8477. If you call that number, you'll get an autographed copy.
 
 [01:24:54] Diana Fairechild:  
 That's right, autograph discounted copy.
 
 [01:24:56] Art Bell:  
-Discount. That's right, ten bucks instead of fifteen. 1-800-524-8477. And her website is available through mine right now at `www.artbell.com`. So go take a look at her website, get her book, Diana. Thank you.
+Discount. That's right, $10 instead of $15. 1-800-524-8477. And her website is available through mine right now at `www.artbell.com`. So go take a look at her website, get her book. Diana, thank you.
 
 [01:25:12] Diana Fairechild:  
-It was a pleasure. All right, thank you very much.
+It was a pleasure, Art. Thank you very much.
 
 [01:25:15] Art Bell:  
-And take care in beautiful Hawaii.
+And take care in beautiful Kauai.
 
 [01:25:18] Diana Fairechild:  
 Thank you very much.
 
 [01:25:18] Art Bell:  
-Nice place to retire. That's Diana Fairechild, twenty plus years with the airlines, and now you know why you get sick when you fly. I'm still not over the captain up there smoking a cigarette. I can't believe it.
+Nice place to retire. That's Diana Fairechild, 20-plus years with the airlines, and now you know why you get sick when you fly. I'm still not over the captain up there smoking a cigarette. I can't believe it.
 
 [01:27:43] Art Bell:  
 Hey, hey, hey, you're about to get an update on Mel's hole. We'll tell you all about that moment.
