@@ -259,10 +259,10 @@ Michael, we don't have a screener. When you hear my voice, you're on the air. Th
 I should have known that. I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. it it really hits me every day, and that and I see it in people's lives. You know, it's like I see it like I see it in the way people live their lives. You know.
 
 [00:35:14] Art Bell:  
-What like what? I mean, what are you talking about
+What like what? I mean, what are you talking about exactly?
 
 [00:35:16] Caller 4 (Michael):  
-Exactly? Because, like, I have friend. I'm a musician, okay.
+Because, like, I have friend. I'm a musician, okay.
 
 [00:35:20] Art Bell:  
 Okay.
@@ -340,10 +340,10 @@ It's the I believe it was in Revelations by Brad Steiger. The walk-in was a star
 See. I see.
 
 [00:38:12] Caller 5:  
-Yeah, when a person died or came close to
+Yeah, when a person died or came close to death.
 
 [00:38:14] Art Bell:  
-Death. Yes.
+Yes.
 
 [00:38:15] Caller 5:  
 Yeah, like they say, Christ may have been a walkin'. I'm not sure. I don't know.
@@ -1047,10 +1047,10 @@ Yeah, well I have a feeling that if she goes, she probably protests enough where
 Think about it. All right, thank you very much for the the call and the wish. The thing about Jane Fonda and all the Jane Fondas out there right now is that they have had a role reversal. In other words, you recall Jane on the AK-47 up in North Vietnam. Remember that shot where she was actually on an AK-47, like she was going to shoot down American aircraft. That was really something. But now we've got a president ordering American men into harm's way. And I don't know about you, but I haven't heard one word yet from Jane Fonda, or is it Jane Fonda Turner? East of the Rockies, you're on the air. Hi.
 
 [01:18:30] Caller 16:  
-Yeah, Art. Yes. Did you hear about what Clinton did when he signed the accords over in Madrid about giving away intellectual property rights by the year 2000? There'll be no tariffs on the transfer of intellectual property from the United States into foreign countries. Now, my interpretation of that is that all royalties on patents and copyrights at the year 2000 will become null and void. Is that your interpretation of
+Yeah, Art. Yes. Did you hear about what Clinton did when he signed the accords over in Madrid about giving away intellectual property rights by the year 2000? There'll be no tariffs on the transfer of intellectual property from the United States into foreign countries. Now, my interpretation of that is that all royalties on patents and copyrights at the year 2000 will become null and void. Is that your interpretation of that?
 
 [01:19:06] Art Bell:  
-That? Well, I don't see how he can do that. We're having a big fight with China with regard to intellectual rights right now, and the GATT treaty that was signed protects intellectual copyrights and so forth. So I can't imagine how he could do that.
+Well, I don't see how he can do that. We're having a big fight with China with regard to intellectual rights right now, and the GATT treaty that was signed protects intellectual copyrights and so forth. So I can't imagine how he could do that.
 
 [01:19:25] Caller 16:  
 Well, he just did it, and in my opinion, if I'm interpreting this thing correctly, and I hope I'm not, if my interpretation is correctly I think the transfer of money will be in maybe in the trillions, not in the billions, in the trillions. You know, I I can't conceive the way it's worded. I can't figure out what they're trying to say. Did you read it?
@@ -2485,10 +2485,10 @@ Hey, I heard you calling for a weather report from Alaska.
 Oh yes, you're in Alaska.
 
 [02:23:06] Caller 33:  
-Yeah, I'm here in
+Yeah, I'm here in Anchorage.
 
 [02:23:06] Art Bell:  
-Anchorage. Anchorage, and how cold is it?
+Anchorage, and how cold is it?
 
 [02:23:10] Caller 33:  
 Well, over here on the east side, it's about 22 below right now. That's without the wind.
