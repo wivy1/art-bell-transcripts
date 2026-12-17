@@ -272,10 +272,10 @@ Yes.
 Yeah, I'm going to be in that as well.
 
 [00:40:23] Ralph Sarchie:  
-Irish. I yes yes yes I know that and I spoke to Marty Stalker and actually, the day before he was coming out to interview you, I had called him and I says, " Hey, you need to find Art Bell and speak to him." And he says, " We're interviewing him tomorrow." So you know, I know Marty did his homework. Oh,
+Irish. I yes yes yes I know that and I spoke to Marty Stalker and actually, the day before he was coming out to interview you, I had called him and I says, " Hey, you need to find Art Bell and speak to him." And he says, " We're interviewing him tomorrow." So you know, I know Marty did his homework.
 
 [00:40:46] Art Bell:  
-He did his homework. Trust me, he did it. His questions definitely proved that. Anyway, again, could it be we're we are closing in on the end times? I mean, as you look around the world, not just the U.S. but the world, there's just plain evil out there. I mean, you look at these ISIS people, the ones that might have just brought down this airliner, and the very center of their ideology, the very center of what they want, Ralph, is the end times.
+Oh, he did his homework. Trust me, he did it. His questions definitely proved that. Anyway, again, could it be we're we are closing in on the end times? I mean, as you look around the world, not just the U.S. but the world, there's just plain evil out there. I mean, you look at these ISIS people, the ones that might have just brought down this airliner, and the very center of their ideology, the very center of what they want, Ralph, is the end times.
 
 [00:41:22] Ralph Sarchie:  
 Well, they want to dominate the world. We know that, and you know, we know that human nature-we we're designed to be free. We're not designed to be plebs or told what to do, told what to think, told what to feel, told what to eat, told how to dress, told when to pray, told who to pray to. Correct. You get the point. That destroys people's humanity, and the only thing that could come out of that is not good, and when I look at the apostle the apocalypse according to Saint John, which is the book of Revelations, that's right. I look at what I listen to what the prophecies have made by the doctors and the saints of the church, the great visionaries, the holy people who were privy to certain information that we are not privy to because we're not holy enough. All of these things they lead to where we're headed. They're at the end of the at the end of the path, but in the same vein, you know, if everything was written in stone, then I don't believe that Jesus would send his mother down like in the Fatima apparitions, Our Lady of La Salette, Our Lady of Guadalupe. These, if it was written in stone, then why would he send his mother here to tell us we can change all of that? And if we just did certain things, we would receive special graces where we would avert a lot of the things that we as men and we as human beings are pushing on ourselves because it's not God that's doing it; it's us that's doing it, not Him.
@@ -674,7 +674,7 @@ I'm sorry.
 That's better.
 
 [01:25:14] Caller 2:  
-I have a question for you, as well as one for Ralph. Is that all right?
+I have a question for you, Art, as well as one for Ralph. Is that all right?
 
 [01:25:20] Art Bell:  
 Sure.
@@ -1232,16 +1232,16 @@ Thank you, Art.
 There are still mysteries, I guess, for me to discover, Ralph. All right, here's a fellow who tried to get on twice, and I told him, you know, he didn't answer both times. You're on the air now, so speak.
 
 [02:08:50] Caller 14:  
-Art Bell, yes, my hero. Thank you so much for letting me be on the.
+Art Bell, yes, my hero. Thank you so much for letting me be on the air.
 
 [02:08:54] Art Bell:  
 What happened the first two times?
 
 [02:08:56] Caller 14:  
-I have like four devices going at once. I have earphones going into a, okay. I
+I have like four devices going at once. I have earphones going into the-
 
 [02:09:03] Art Bell:  
-Don't need to know. You know how to get on now the right way, right?
+Okay, I don't need to know. You know how to get on now the right way, right?
 
 [02:09:07] Caller 14:  
 Yes, sir.
@@ -1565,10 +1565,10 @@ The ghost of Ronald Reagan.
 Well, this is the ghost of Ronald Reagan, and as a matter of fact, I was listening, and earlier you said this woman began speaking a foreign language she didn't understand. I concluded from this information that if Hillary Clinton should suddenly begin to speak the truth, we'd know she's possessed, since honesty's a language that is completely foreign to her.
 
 [02:25:00] Art Bell:  
-You know, God bless you for ending the show on a really, really high note like that, Ralph. Absolutely love it. It's been a pleasure. It's been a pleasure having you on, buddy. Thank you very much. We'll do it again one time. I'd love
+You know, God bless you for ending the show on a really, really high note like that, Ralph. Absolutely love it. It's been a pleasure. It's been a pleasure having you on, buddy. Thank you very much. We'll do it again one time.
 
 [02:25:16] Ralph Sarchie:  
-That. Thank you all. You have a good night.
+I'd love that. Thank you all. You have a good night.
 
 [02:25:17] Art Bell:  
 Good night, my friend. Everybody. Good night. It's. I'm going to end this with a true puzzle myself. I'm not kidding you. I had two priests on. They were torn up one side and down another, and they had essentially the same views as Ralph Sarchie and Father Malachi Martin. So I'm going to go home and scratch my head for a while on this. From the High Desert to all 25 time zones out there. Good night.
