@@ -912,13 +912,13 @@ Okay,
 [00:59:11] David John Oates:  
 And this is actually not Bill speaking. This is someone announcing the inauguration. I want you to notice very carefully about how he talks about the outgoing president George Bush. Okay.
 
-[00:59:23] Unknown Speaker 7:  
+[00:59:23] Unknown Speaker 6:  
 Sure.
 
 [00:59:25] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration and warmly welcomes in a new one as William Jefferson Clinton takes office as the forty-second president of the United States.
 
-[00:59:48] Unknown Speaker 8:  
+[00:59:48] Unknown Speaker 7:  
 Okay.
 
 [00:59:49] David John Oates:  
@@ -928,21 +928,15 @@ Just want to run one small clip of that forward again. Listen to the nice, eloqu
 A gracious goodbye to an outgoing administration.
 
 [01:00:03] David John Oates:  
-And backwards he says, you're fired. Oh
+And backwards he says, you're fired. Oh my God.
 
-[01:00:06] Unknown Speaker 1:  
-My
-
-[01:00:08] David John Oates:  
-God.
-
-[01:00:13] Unknown Speaker 3 (recording):  
+[01:00:13] Wendell Ford (reversed recording):  
 You're fired.
 
 [01:00:14] David John Oates:  
-So Let me run that forwards and backwards again, okay?
+So let me run that forwards and backwards again, okay?
 
-[01:00:18] Unknown Speaker 1:  
+[01:00:18] Art Bell:  
 Yes.
 
 [01:00:19] David John Oates:  
@@ -951,7 +945,7 @@ Yeah, and I've got a little bit of processing on this one. This is the only exam
 [01:00:31] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration.
 
-[01:00:31] Unknown Speaker 11 (recording):  
+[01:00:31] Wendell Ford (reversed recording):  
 You're fired.
 
 [01:00:44] David John Oates:  
@@ -964,22 +958,22 @@ No, no, that's absolutely true.
 Yeah,
 
 [01:00:58] Art Bell:  
-And and and the incoming administration that that was almost like the Neil Armstrong one small step for
+And the incoming administration that was almost like the Neil Armstrong one small step for man.
 
 [01:01:04] David John Oates:  
-Man. Absolutely correct. I've got listen, you know, I've got things that the Jay Leno show and Saturday Night Live would eat up. These things are so hilarious. Sometimes they have you rolling in rolling in the aisles. So we're back on to Bill Clinton again, okay?
+Absolutely correct. I've got listen, you know, I've got things that the Jay Leno show and Saturday Night Live would eat up. These things are so hilarious. Sometimes they have you rolling in the aisles. So we're back on to Bill Clinton again, okay?
 
 [01:01:22] Art Bell:  
-Ah, sure, and and we will give equal time. We've got Bob Dole here somewhere, I'm sure. Yes,
+Ah, sure, and we will give equal time. We've got Bob Dole here somewhere, I'm sure.
 
 [01:01:26] David John Oates:  
-Right. Well, look, I'll do two more on Clinton, and then we'll move on to Bob Dole.
+Yes, right. Well, look, I'll do two more on Clinton, and then we'll move on to Bob Dole.
 
 [01:01:29] Art Bell:  
-Oh, good. All Fine.
+Oh, good. All right, fine.
 
 [01:01:30] David John Oates:  
-Now I need to stress, you know, it's very it's the America's populist. Well, actually, the world's popular pastime to knock our politicians, and there's certainly reversals on Bill Clinton that call for some serious questioning. But he's not all that bad. In point of fact, I've noticed in the last year his reversals have have shifted, and he's actually got a fair bit of passion for his job now, which really wasn't there when he first came into office. Okay, so I want to present the good side as well.
+Now I need to stress, you know, it's very it's the America's popular, well, actually, the world's popular pastime to knock our politicians, and there's certainly reversals on Bill Clinton that call for some serious questioning. But he's not all that bad. In point of fact, I've noticed in the last year his reversals have shifted, and he's actually got a fair bit of passion for his job now, which really wasn't there when he first came into office. Okay, so I want to present the good side as well.
 
 [01:02:01] Art Bell:  
 The good side of Bill.
@@ -987,17 +981,23 @@ The good side of Bill.
 [01:02:02] David John Oates:  
 Okay, so here he is. Here he is talking about America. I don't know. I think I might have played this one last time, but this is talking about an American plane of a shot down over Cuba. Okay.
 
-[01:02:12] Unknown Speaker 7:  
+[01:02:12] Unknown Speaker 6:  
 Yes. All charter air travel from the United States to Cuba will be suspended indefinitely.
 
 [01:02:20] David John Oates:  
-And back what he says, denounce this evil.
+And backwards he says, denounce this evil.
 
-[01:02:23] Unknown Speaker 2:  
-Denounce this evil. Oh yes. Denounce this evil. Denounce this evil. Well,
+[01:02:23] Bill Clinton (reversed recording):  
+Denounce this evil.
+
+[01:02:25] Art Bell:  
+Oh yes.
+
+[01:02:25] Bill Clinton (reversed recording):  
+Denounce this evil. Denounce this evil.
 
 [01:02:30] Art Bell:  
-Clearly, clearly,
+Well, clearly, clearly,
 
 [01:02:32] David John Oates:  
 Okay,
@@ -1006,7 +1006,7 @@ Okay,
 Clearly, David, clearly, he really meant that.
 
 [01:02:35] David John Oates:  
-He really meant that. Yes, he really did. He really did. And there is, you know, Bill Clinton is is some parts of him are are extremely con con con congruent. You know, he really does care for the care for the nation.
+He really meant that. Yes, he really did. He really did. And there is, you know, Bill Clinton is some parts of him are extremely congruent. You know, he really does care for the nation.
 
 [01:02:51] Art Bell:  
 Yes, yes, yes.
@@ -1014,7 +1014,7 @@ Yes, yes, yes.
 [01:02:52] David John Oates:  
 Okay. Now here he is. Here he is on the election campaign trail. I think this was this week or last week as well. I've been doing a lot of recordings lately, and he's stirring up the crowd. Okay.
 
-[01:03:05] Unknown Speaker 7:  
+[01:03:05] Art Bell:  
 Sure.
 
 [01:03:05] Bill Clinton (recording):  
@@ -1029,18 +1029,18 @@ I can see your soul.
 I can see your soul.
 
 [01:03:26] Art Bell:  
-Oh, that that that that was, you know, the the the regular speed reverse was the best.
+Oh, that was, you know, the regular speed reverse was the best.
 
 [01:03:32] David John Oates:  
-Okay. Do you want me to run that back at Reg again? Please. You know, you know what it is, Art. Of course, you're getting you're getting an ear for it too. I mean, you've heard this for two hours of previous week, and now we're onto our second hour. Now
+Okay. Do you want me to run that back at Reg again? Please. You know, you know what it is, Art. Of course, you're getting an ear for it too. I mean, you've heard this for two hours the previous week, and now we're onto our second hour. Now
 
 [01:03:45] Art Bell:  
 That's true.
 
 [01:03:46] David John Oates:  
-And I find, you know, when I first run these to people, they don't hear them the first time, and I've got to slow them down. But once you get an ear for them, you normally can hear them for a shot. You know, I can run a tape backwards now, and I can pull out the reversals just just as like like like it was forwards.
+And I find, you know, when I first run these to people, they don't hear them the first time, and I've got to slow them down. But once you get an ear for them, you normally can hear them for a shot. You know, I can run a tape backwards now, and I can pull out the reversals just as like it was forwards.
 
-[01:04:02] Unknown Speaker 1:  
+[01:04:02] Art Bell:  
 All right.
 
 [01:04:03] David John Oates:  
@@ -1049,91 +1049,82 @@ But it takes new students a while to get to that stage. So let me run that again
 [01:04:07] Art Bell:  
 Please.
 
-[01:04:08] David John Oates:  
-I can see your soul. There we go.
+[01:04:08] Bill Clinton (reversed recording):  
+I can see your soul.
 
 [01:04:11] Art Bell:  
-Yeah, no no doubt about it.
+There we go. Yeah, no doubt about it.
 
 [01:04:13] David John Oates:  
 Yeah, I can see your soul. Okay, so let's move. It's only fair to give equal time here. So let's move on to Bob Dole, and after that, I want to look at I want to play a reversal on Robert Tilton, the well the infamous evangelist from Dallas.
 
-[01:04:28] Unknown Speaker 9:  
-Oh
+[01:04:28] Art Bell:  
+Oh yes, oh yes, all right.
 
 [01:04:28] David John Oates:  
-Yes, oh yes, all right. Yeah. So no one escapes the scrutiny of reverse speech. Okay. So we're going to do two or three. Let's do. I've got about four reversals here in a row on Dole. All right. The first one is a very congruent reversal. I think I played this last week. This is when he resigns from the Senate.
+Yeah. So no one escapes the scrutiny of reverse speech. Okay. So we're going to do two or three. Let's do. I've got about four reversals here in a row on Dole. All right. The first one is a very congruent reversal. I think I played this last week. This is when he resigns from the Senate.
 
 [01:04:47] Art Bell:  
 That's right.
 
 [01:04:47] David John Oates:  
-Yeah, and you can you can you can hear the passion in his voice forward.
+Yeah, and you can hear the passion in his voice forward.
 
-[01:04:52] Bob Dole (recorded):  
+[01:04:52] Bob Dole (recording):  
 You cannot lay claim to the office you hold. It lays claim to you. Your obligation is to bring to it the gifts you can of labor and honesty, and then to depart with grace.
 
 [01:05:04] David John Oates:  
-And he's speaking quite genuine forward, as the speech reversal says. It's an honor. It's
+And he's speaking quite genuine forward, as the speech reversal says. It's an honor.
 
-[01:05:11] Unknown Speaker 5:  
-An honor. It's an honor. an honor. That was clear at any speed.
+[01:05:11] Bob Dole (reversed recording):  
+It's an honor. It's an honor. An honor.
+
+[01:05:17] Art Bell:  
+That was clear at any speed.
 
 [01:05:19] David John Oates:  
 That one's very clear. Yeah.
 
 [01:05:21] Art Bell:  
-And that that was the moment when he was resigning from the Senate, and you know that was heartfelt. That had to be heartfelt. It was all his life's work.
+And that was the moment when he was resigning from the Senate, and you know that was heartfelt. That had to be heartfelt. It was all his life's work.
 
 [01:05:27] David John Oates:  
-Absolutely. Okay. Now the next one. He's talking about some of the bad press he's getting. You know, talking about the he didn't get particularly good press at one stage, and well, some people might say he's still not. Well, that's
+Absolutely. Okay. Now the next one. He's talking about some of the bad press he's getting. You know, talking about the he didn't get particularly good press at one stage, and well, some people might say he's still not.
 
 [01:05:41] Art Bell:  
-Right. He's had a rough go of it.
+Well, that's right. He's had a rough go of it.
 
 [01:05:43] David John Oates:  
 Yeah, he really has. And so here he is, forward saying, you know, this this doesn't bode bode for me because now I can move forward. Okay. So here we go.
 
-[01:05:56] Bob Dole (recorded):  
+[01:05:56] Bob Dole (recording):  
 The press does not lean our way, and many Beltway pundits confidently dismiss my chances of victory. I do not find this disheartening. I do not find it discouraging. For this is where I touch the ground.
 
 [01:06:11] David John Oates:  
-Okay, now backwards we hear a slightly different story, and he says in reverse, "Those jerks have they now finally done him?" Here we go, three speed.
+Okay, now backwards we hear a slightly different story, and he says in reverse, "Those jerks have they now finally done him?" Here we go, three speeds.
 
-[01:06:25] Unknown Speaker 6 (recording):  
-The jerks have been now finally done Him.
+[01:06:25] Bob Dole (reversed recording):  
+The jerks have been now finally done him. The jerks have been now finally done him. The jerks have been now finally done him.
 
-[01:06:29] Unknown Speaker 3 (recording):  
-The jerks have been now finally done him. The jerks have been now finally done him.
-
-[01:06:37] Unknown Speaker 1:  
-And
-
-[01:06:38] Unknown Speaker 2:  
-That's quite
-
-[01:06:39] David John Oates:  
-Cute too. Revealing how he
-
-[01:06:40] Art Bell:  
-How he really feels
+[01:06:37] Art Bell:  
+And that's quite cute too. Revealing how he really feels about that.
 
 [01:06:41] David John Oates:  
-About that. That's how he really feels. Actually, let let's play that one again. Forwards, forwards, forwards, and backwards. All right, sure. And notice the complementarity. I want to stress the actual theory. Reverse speech versus the forwards and the reverse directly relate to each other.
+That's how he really feels. Actually, let's play that one again. Forwards, forwards, forwards, and backwards. All right, sure. And notice the complementarity. I want to stress the actual theory of reverse speech, which is the forwards and the reverse directly relate to each other.
 
-[01:06:56] Unknown Speaker 1:  
+[01:06:56] Art Bell:  
 Sure.
 
 [01:06:56] David John Oates:  
 Here is forwards and backwards.
 
-[01:06:58] Bob Dole (recorded):  
-The press does not lean our way, and many beltway pundits confidently dismiss my chances of victory. I do not find this disheartening. I do not find it discouraging. So this is where I touch the ground.
+[01:06:58] Bob Dole (recording):  
+The press does not lean our way, and many Beltway pundits confidently dismiss my chances of victory. I do not find this disheartening. I do not find it discouraging. For this is where I touch the ground.
 
 [01:07:12] David John Oates:  
 Now backwards.
 
-[01:07:15] Unknown Speaker 6 (recording):  
+[01:07:15] Bob Dole (reversed recording):  
 The jerks have been out. I'm down here.
 
 [01:07:17] David John Oates:  
@@ -1152,10 +1143,10 @@ The forward portion of that speech that you played.
 Yes.
 
 [01:07:27] Art Bell:  
-Was in actual length of time quite a bit longer than the reverse portion. Oh,
+Was in actual length of time quite a bit longer than the reverse portion.
 
 [01:07:31] David John Oates:  
-Okay. I know what you're saying.
+Oh, okay. I know what you're saying.
 
 [01:07:32] Art Bell:  
 And so, what actual portion did you? If you were to give me only the the the equivalent amount forward and the equivalent amount backward.
@@ -1163,14 +1154,14 @@ And so, what actual portion did you? If you were to give me only the the the equ
 [01:07:41] David John Oates:  
 Okay. What I'm doing now is I'm actually on my computer. I'm reversing the entire track. Okay. So I'll run the whole track, but it takes a little bit time for my computer to process this.
 
-[01:07:51] Unknown Speaker 2:  
+[01:07:51] Art Bell:  
 All right.
 
 [01:07:51] David John Oates:  
-And you'll actually hear the reversal amongst the gibberish. See, when I when I when I play these for air, I've actually isolated the reversal.
+And you'll actually hear the reversal amongst the gibberish. See, when I play these for air, I've actually isolated the reversal.
 
 [01:08:00] Art Bell:  
-I understand. Isolated the reversal. I wanted that to be clear to the the audience because they're sitting out there saying, "Now, wait a minute. The reversal is very short compared to the forward."
+I understand. Isolated the reversal. I wanted that to be clear to the audience because they're sitting out there saying, "Now, wait a minute. The reversal is very short compared to the forward."
 
 [01:08:08] David John Oates:  
 Correct. Correct. I play the entire forward so you can get the context, and my computer's still reversing this track. It's one of the reasons why computers are a little bit difficult to find. I mean, you can find them quite easily, but they're very time-consuming.
@@ -1179,36 +1170,33 @@ Correct. Correct. I play the entire forward so you can get the context, and my c
 Yes.
 
 [01:08:22] David John Oates:  
-So it's still.
-
-[01:08:23] Unknown Speaker 10:  
-Do you
+So it's still…
 
 [01:08:23] Art Bell:  
-Generally still
+Do you generally…
 
 [01:08:24] David John Oates:  
-Clicking over?
+Still clicking over?
 
 [01:08:25] Art Bell:  
 Right, David. Do you generally do your reversal work with a reverse tape recorder and then go to computer?
 
 [01:08:33] David John Oates:  
-Correct. I find all my examples on tape first, and then I transfer them to computer for public for public play.
+Correct. I find all my examples on tape first, and then I transfer them to computer for public play.
 
 [01:08:40] Art Bell:  
 I've got you.
 
 [01:08:41] David John Oates:  
-Yeah. What I used to do when I did my lectures and radio interviews a few years ago, before I had the luxury of computers, I I had them all in separate tape tapes, and I had the you know I'd have all these fifty or sixty tapes, and it was very time-consuming. Well,
+Yeah. What I used to do when I did my lectures and radio interviews a few years ago, before I had the luxury of computers, I had them all in separate tapes, and I had the you know I'd have all these fifty or sixty tapes, and it was very time-consuming.
 
 [01:08:55] Art Bell:  
-Then the advent of the computer, particularly the faster computers, was important for you.
+Well, then the advent of the computer, particularly the faster computers, was important for you.
 
 [01:09:01] David John Oates:  
-Oh, extremely important! It streamlines my entire operation down, and now it's just a matter of ringing up a wave file. It makes my it makes my presentations a lot smoother.
+Oh, extremely important! It streamlines my entire operation down, and now it's just a matter of ringing up a WAV file. It makes my presentations a lot smoother.
 
-[01:09:11] Unknown Speaker 7:  
+[01:09:11] Art Bell:  
 Sure.
 
 [01:09:11] David John Oates:  
@@ -1218,22 +1206,22 @@ Yeah. So here we go. I'll play this whole soundtrack backwards.
 All right.
 
 [01:09:15] David John Oates:  
-Okay. And you'll hear the reversal mixed into Mark the gibberish.
+Okay. And you'll hear the reversal mixed in amongst the gibberish.
 
 [01:09:18] Art Bell:  
-And what? Wait a minute. What is it? He says again.
+And what? Wait a minute. What is it he says again?
 
-[01:09:20] David John Oates:  
-I
+[01:09:20] Bob Dole (reversed recording):  
+I just shut down the system. The jerks are sitting out, sounding down here. The jerks are sitting out, sounding down. It's good, but it's nasty. I'm sensitive.
 
-[01:09:21] Unknown Speaker 5:  
-Just shut down the system. The jerks are sitting out, sounding down here. The jerks are sitting out, sounding down. It's good, but it's nasty. I'm sensitive. Okay.
+[01:09:30] Unknown Speaker 5:  
+Okay.
 
 [01:09:30] Art Bell:  
-Oh no, that that was very clear. I I caught it very easily.
+Oh no, that was very clear. I caught it very easily.
 
 [01:09:33] David John Oates:  
-Yeah. And and and yeah, I keep on saying, time and time again, I'm amazed people haven't found this stuff before. And if you let me run that backwards again, and notice the slight pause in the gibberish. There, there's a break in the gibberish just before the reversal occurs. There's a break after, and you'll hear how the gibberish has this monotone, tense sound, and then the reversal has this completely different tone.
+Yeah. And yeah, I keep on saying, time and time again, I'm amazed people haven't found this stuff before. And if you let me run that backwards again, and notice the slight pause in the gibberish. There, there's a break in the gibberish just before the reversal occurs. There's a break after, and you'll hear how the gibberish has this monotone, tense sound, and then the reversal has this completely different tone.
 
 [01:09:58] Art Bell:  
 Okay.
@@ -1241,14 +1229,20 @@ Okay.
 [01:09:59] David John Oates:  
 Okay. So run it back again.
 
-[01:10:02] Unknown Speaker 6 (recording):  
-My arm gets stuck down over the center. The jerk is in now. Slowly down here. The jerk is in
+[01:10:02] Bob Dole (reversed recording):  
+My arm gets stuck down over the center. The jerk is in now. Slowly down here. The jerk is in now. Slowly up. You're good with the snatch, don't you?
 
 [01:10:12] Art Bell:  
-Now. Slowly up. You're good with the snatch, don't you? Yeah. That was very clear, and you're right. There was a pause, and then there it was.
+Yeah. That was very clear, and you're right. There was a pause, and then there it was.
 
 [01:10:17] David John Oates:  
-That's exactly right. I'm glad you did that. That's normally how they appear. So you know, if you ever, if you're listening to your favorite politician and you hear that characteristic pause, you know that there's a reversal being delivered right there, and now my computer's locked up again while I'm reversing the file back again, so it won't play it forwards backwards. And then come I bring this example up. Okay.
+That's exactly right.
+
+[01:10:18] Art Bell:  
+I'm glad you did that.
+
+[01:10:20] David John Oates:  
+That's normally how they appear. So you know, if you ever, if you're listening to your favorite politician and you hear that characteristic pause, you know that there's a reversal being delivered right there, and now my computer's locked up again while I'm reversing the file back again, so I won't play it forwards, backwards next time I bring this example up. Okay.
 
 [01:10:41] Art Bell:  
 Okay.
@@ -1257,28 +1251,28 @@ Okay.
 So. I
 
 [01:10:46] Art Bell:  
-Probably have some more Bob Dole. We need to give Bob Dole equal equal time.
+Probably have some more Bob Dole. We need to give Bob Dole equal time.
 
 [01:10:49] David John Oates:  
-Yeah, I've Just. There's a little bit of a lock mode right now while it's reprocessing the sound. So for the affiliates who've joined in, let me just let me just restate my theory once again. I while we're waiting for my computer to get ready.
+Yeah, I've just. There's a little bit of a lock mode right now while it's reprocessing the sound. So for the affiliates who've joined in, let me just restate my theory once again while we're waiting for my computer to get ready.
 
 [01:11:01] Art Bell:  
 All right.
 
 [01:11:02] David John Oates:  
-My entire theory is that the process of spoken communication is twofold, as the human brain is is constructing the sounds of speech. It's constructing it in such a way that two messages are communicated simultaneously. One is forward, which is as you're hearing me speak now, and the other one is is is in reverse from the unconscious mind. Now this is actually a communication process. We are all receiving the reversals from others all the time, and we normally recognise these messages as intuition, that gut sense or feeling that there's more going on than what than what meets the eye.
+My entire theory is that the process of spoken communication is twofold, as the human brain is constructing the sounds of speech. It's constructing it in such a way that two messages are communicated simultaneously. One is forward, which is as you're hearing me speak now, and the other one is is is in reverse from the unconscious mind. Now this is actually a communication process. We are all receiving the reversals from others all the time, and we normally recognise these messages as intuition, that gut sense or feeling that there's more going on than what meets the eye.
 
 [01:11:40] Art Bell:  
 Sure.
 
 [01:11:40] David John Oates:  
-Okay. So here, and I'm just learning up another example now, and this is this is Bob Dole commenting commenting on Bill Clinton's tax policy.
+Okay. So here, and I'm just loading up another example now, and this is Bob Dole commenting on Bill Clinton's tax policy.
 
 [01:11:51] Bob Dole (recording):  
 Now we have a Republican Congress, but we have a president who's vetoed balanced budgets and submitted budgets with deficits as far as the eye can see.
 
 [01:12:00] David John Oates:  
-And backwards he says the the guys off his head, which is probably how a lot of people feel.
+And backwards he says the guy's off his head, which is probably how a lot of people feel.
 
 [01:12:05] Bob Dole (reversed recording):  
 Look out, he's off his head.
@@ -1297,7 +1291,7 @@ And if you want me to, I can reverse this track too.
 No, that's all right. I you know I bet that's exactly how he feels too.
 
 [01:12:22] David John Oates:  
-I'm sure that's exactly how he feels. Let me let me just run another one on Dole with a similar sentiment to that. It's actually from the same speech, so he he's got these things running, and we're loading it up now. And here we are, forward.
+I'm sure that's exactly how he feels. Let me just run another one on Dole with a similar sentiment to that. It's actually from the same speech, so he's got these things running, and we're loading it up now. And here we are, forward.
 
 [01:12:39] Bob Dole (recording):  
 Bill Clinton says that he and his party, and I use a quote. He said, "We are unalterably opposed to," to our tax relief program. Frankly, I didn't think there was such a thing as a Clinton position that couldn't be altered.
@@ -1311,32 +1305,32 @@ Ah.
 [01:13:11] Art Bell:  
 He needs his lesson real good. He needs his lesson real good.
 
-[01:13:13] Unknown Speaker 11:  
-There
+[01:13:13] Art Bell:  
+There we go.
 
 [01:13:13] David John Oates:  
-We go. He needs his lesson real good. It's definitely reverse speech at a whole different field of politics. It really does, you know. For the first time ever, the people now have a way to find out what our politicians are really thinking. No need for expensive lie detectors any anymore. That we don't have. That we don't have access to is just simply a matter of running a tape backwards.
+He needs his lesson real good. See, doesn't reverse speech add a whole different field to politics? It really does, you know. For the first time ever, the people now have a way to find out what our politicians are really thinking. No need for expensive lie detectors anymore that we don't have access to. It's just simply a matter of running a tape backwards.
 
 [01:13:40] Art Bell:  
 David, David. Yes. There are some people that can beat lie detectors because they are congenital liars. In other words, they almost, they probably believe their own lies. Yeah. There now, Bill Clinton has been accused of being that kind of a person, or the kind of a person who will say to the people exactly what they want to hear, and at the moment he says it, he believes it.
 
 [01:14:06] David John Oates:  
-You cannot escape reverse speech. You reverse speech is completely unconscious. No matter if you even believe your own lies, reversals will communicate the truth. You see, the lies are just coming from the conscious mind, and and that's only five percent of the of the human human mind, and the ninety five percent that we don't have access to is what is speaking in reverse. They're
+You cannot escape reverse speech. Reverse speech is completely unconscious. No matter if you even believe your own lies, reversals will communicate the truth. You see, the lies are just coming from the conscious mind, and that's only 5% of the human mind, and the 95% that we don't have access to is what is speaking in reverse.
 
 [01:14:30] Art Bell:  
-Going to get you.
+They're going to get you.
 
 [01:14:31] David John Oates:  
 Well, in my thirteen years of work, I've never ever found that someone can trick or deceive reverse speech. I've tried myself many times. You know, I've tried to lie as congruently as I can, and I put myself into into into hypnotic trance and completely program my mind to believe what I'm saying. You cannot deceive reverse speech.
 
 [01:14:54] Art Bell:  
-But but if you at the time you're saying it believe it yourself, And again, I use the example of somebody who can beat a lie detector. If you believe it yourself, isn't it going to come out affirming what you've said, or are you telling me no matter what?
+But if you at the time you're saying it believe it yourself, and again, I use the example of somebody who can beat a lie detector. If you believe it yourself, isn't it going to come out affirming what you've said, or are you telling me no matter what?
 
 [01:15:11] David John Oates:  
 No matter what, no matter what, no matter what, you will get the truth in reverse.
 
 [01:15:16] Art Bell:  
-Well, that's terribly dangerous, David. Dangerous, dangerous. I mean, if the the world is going to have to begin telling the truth,
+Well, that's terribly dangerous, David. Dangerous, dangerous. I mean, if the world is going to have to begin telling the truth,
 
 [01:15:25] David John Oates:  
 Absolutely,
@@ -1345,13 +1339,13 @@ Absolutely,
 Or be subject to David John Oates revealing what the truth is.
 
 [01:15:30] David John Oates:  
-Well, not just David John Oates, but all the people out there now who now know that this is real. It's not just me. I'm putting the message out for for everyone. You know, now obviously I'm the fan of the technology, but. but this technology is available for for all.
+Well, not just David John Oates, but all the people out there now who now know that this is real. It's not just me. I'm putting the message out for everyone. You know, now obviously I'm the fan of the technology, but this technology is available for all.
 
 [01:15:49] Art Bell:  
-I know, but this would be the end of of politics as we know it.
+I know, but this would be the end of politics as we know it.
 
 [01:15:54] David John Oates:  
-It would be the end of a lot of things as we know it. You know, a lot of a lot of a lot of end time prophecies talk about the last days coming. A environmental shockwave.
+It would be the end of a lot of things as we know it. You know, a lot of end time prophecies talk about the last days coming. A environmental shockwave.
 
 [01:16:05] Art Bell:  
 All right, we'll get to that. Stay right where you are. Rest. We'll be right back. This is CBC. I'm Art Bell. Stay right there.
@@ -1369,16 +1363,13 @@ Okay.
 And oh, I know, I know. Give us a few, if you wouldn't mind, a few O.J. Simpsons.
 
 [01:16:43] David John Oates:  
-Ah, yes. Okay. You know what? I've got a slight problem with O.J. I'm, I'm, I'm. Well, no, not on radio. Don't. I've actually signed an exclusive television broadcast agreement for O.J. Simpson. Okay. All right. Well, there shortly. But now let me. But that's only for television. So let me just let me just play a couple.
+Ah, yes. Okay. You know what? I've got a slight problem with O.J. I'm. Well, no, not on radio, I don't. I've actually signed an exclusive television broadcast agreement for O.J. Simpson. Okay. All right. Well, there shortly. But now let me. But that's only for television. So let me just play a couple.
 
-[01:17:03] Unknown Speaker 12:  
-Okay.
-
-[01:17:03] Unknown Speaker 1:  
-Okay. Okay. Okay.
+[01:17:03] Art Bell:  
+Okay. Okay. Good.
 
 [01:17:05] David John Oates:  
-Right. The first one I'm playing. I want you to listen very carefully to what he's saying forward. Now, in light of the implications of reverse speech, that from now on, all we have to do to find out what someone is thinking and feeling is to run a tape recording of speech backwards and watch listen very carefully what OJ is saying forward.
+Okay. Right. The first one I'm playing. I want you to listen very carefully to what he's saying forward. Now, in light of the implications of reverse speech, that from now on, all we have to do to find out what someone is thinking and feeling is to run a tape recording of speech backwards and I want you to listen very carefully to what OJ is saying forward.
 
 [01:17:24] O. J. Simpson (recording):  
 The worst thing you can have that you can ever have is have your argument tape. I I would say anybody out there that's married that's in a relationship, just turn a tape recorder on the next time you have an argument and play it back. You will not believe that was you.
@@ -1386,7 +1377,7 @@ The worst thing you can have that you can ever have is have your argument tape. 
 [01:17:38] David John Oates:  
 I just want to Isolate one section forwards again.
 
-[01:17:40] Unknown Speaker 1:  
+[01:17:40] Art Bell:  
 All right.
 
 [01:17:41] O. J. Simpson (recording):  
@@ -1431,7 +1422,7 @@ And backwards we hear what he really said to her, which is "Damn your lust, neve
 [01:19:37] Unknown Speaker 2:  
 Daniel lust never see lovers. God, that's clear. Daniel lust never see lovers. Daniel
 
-[01:19:47] Unknown Speaker 13:  
+[01:19:47] Unknown Speaker 8:  
 Lust
 
 [01:19:47] Art Bell:  
@@ -1632,7 +1623,7 @@ Gotcha.
 [01:26:28] David John Oates:  
 Okay, so here's another client talking about Wolf, and this is all in the same file, so I'm playing it two together. And this man has finished session work with me. He's gone through all the trances, and he's talked about a new direction he has in his life. So I'll run it forward first.
 
-[01:26:47] Unknown Speaker 14 (recording):  
+[01:26:47] Unknown Speaker 9 (recording):  
 Just to implement the program that I've got in my mind. I mean, I can see it. I can actually see it working. You know, and all the things that I read say that it deserves the people.
 
 [01:27:01] David John Oates:  
@@ -1806,7 +1797,7 @@ I can see that clearly, and you were very kind to me. All right, brother, stay r
 [01:32:59] David John Oates:  
 Clear, quite clear. And let me run it backwards again. And this time, I've actually spliced the soundtrack and inserted the speech reversal. And you'll actually hear me finish my uncompleted sentence. And your R before I had a chance to complete it, she chips in and responds because she she's actually responding to the speech reversal. Okay. Here we go. How
 
-[01:33:24] Unknown Speaker 15:  
+[01:33:24] Unknown Speaker 10:  
 Long have you been since I
 
 [01:33:27] David John Oates:  
