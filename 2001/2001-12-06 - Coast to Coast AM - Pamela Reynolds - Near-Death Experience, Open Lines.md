@@ -299,13 +299,13 @@ It's bizarre.
 Yeah.
 
 [00:25:57] Caller 6 (Brandi):  
-I don't like it. The reason I called you, I was having fits. I saw the neatest program that went off just before your show came on on, TLC.
+I don't like it. The reason I called you, I was having fits. I saw the neatest program that went off just before your show came on, on TLC.
 
 [00:26:10] Art Bell:  
 Right.
 
 [00:26:11] Caller 6 (Brandi):  
-And it was called Atlantis in the Andes.
+And it was called *Atlantis in the Andes*.
 
 [00:26:14] Art Bell:  
 In the Andes, huh?
@@ -323,13 +323,13 @@ Well.
 Well, yeah.
 
 [00:26:24] Caller 6 (Brandi):  
-Well, the way that they had it, I'm kind of. I'm gonna have to buy this man's book. It's on my Christmas list now. If anybody's listening, it's on my Christmas. But he's a cartographer.
+Well, the way that they had it, I'm kind of... I'm gonna have to buy this man's book. It's on my Christmas list now. If anybody's listening, it's on my Christmas list. But he's a cartographer.
 
 [00:26:34] Art Bell:  
 Yes.
 
 [00:26:35] Caller 6 (Brandi):  
-And he used his knowledge and maps and everything to kind of correlate what would fit with the description of Atlantis. You know, and he decided on. The he went with the plain, the rectangular plain, that that is referred to the big rectangular plain, and but it's higher than the sea level, and then there's mountains on the other end of that, and he's putting that in Bolivia, okay. And this was what really got me was the name Atlantis. He's broken it down into two Native American words. One is Mayan, and I didn't catch the other one, but one is Atl, which is water, and Antis, which is copper.
+And he used his knowledge and maps and everything to kind of correlate what would fit with the description of Atlantis. You know, and he decided on... the... he went with the plain, the rectangular plain that, that is referred to, the big rectangular plain, and... but it's higher than the sea level, and then there's mountains on the other end of that, and he's putting that in Bolivia, okay. And this was what really got me was the name Atlantis. He's broken it down into two Native American words. One is Mayan, and I didn't catch the other one. But one is Atl, which is water, and Antis, which is copper.
 
 [00:27:24] Art Bell:  
 I thought atoll was island.
@@ -347,7 +347,7 @@ Atl, all right. Okay. And another thing that really led him over to South Americ
 Right.
 
 [00:27:43] Caller 6 (Brandi):  
-The only place where that is is in South America. And he went through all this stuff, and the they have a.
+The only place where that is is in South America. And he went through all this stuff, and the... they have a...
 
 [00:27:52] Art Bell:  
 Well, then maybe it's not so surprising if you just follow across from South or Central America into the Caribbean. Just move a little. That they're making this find.
