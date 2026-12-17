@@ -1710,7 +1710,7 @@ Military weather control. The Indiana Hum. Planet X. Earth changes. Underground 
 Starry
 
 [02:01:20] Ross Mitchell:  
-Eight eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Eight eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:49] Art Bell:  
 Dannion Brinkley has had three, either death or near death experiences. I was with him for the third. I got a call from Georgia and we'll tell you all about it. They said that Dannion's dying and was going to die. Doctor said he was going to die. Dannion himself talked to me and said, " Well, I guess you better come see me because I think this is it." And I did. I went to went to see him, South Carolina, and that's a whole story into itself, which we won't tell in detail. But believe it, I saw it, and I've seen a lot more. I know about Dannion Brinkley. Dannion
@@ -3006,7 +3006,7 @@ Eight
 Two
 
 [03:29:09] Ross Mitchell:  
-Five five zero three three. First time callers may reach Art at area code seven two seven twelve twenty two, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Five five zero three three. First time callers may reach Art at area code seven two seven twelve twenty two, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [03:29:35] Art Bell:  
 You know there really is something to music, something more. I don't know. There's something about music. That's why I play it. I love it. It's part of my soul. And I expect part of yours too.
