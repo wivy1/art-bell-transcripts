@@ -155,7 +155,7 @@ Yeah, and that's 100% vegetable fuel.
 Yes, correct.
 
 [00:27:09] Art Bell:  
-All right, look, here's what you better do. If you would please send an email to me, I'm easy to get hold of, and I'm very interested in all of this, of course. I want to know. Maybe there is a way I can help. I'll do what I can. Get me an email. I'm Art Bell at `aol.com` or artbell at `mindspring.com`. That's a r t b e l at `aol.com` or artbell at `mindspring.com`, and I'll see what I can do. I mean, if it's if it's a legitimate replacement and it's easy to do and doesn't take away from our food crops, then I say by all means, West of the Rockies, you're on the air. Hi,
+All right, look, here's what you better do. If you would please send an email to me, I'm easy to get hold of, and I'm very interested in all of this, of course. I want to know. Maybe there is a way I can help. I'll do what I can. Get me an email. I'm Art Bell at `aol.com` or artbell at `mindspring.com`. That's A-R-T-B-E-L-L at `aol.com` or artbell at `mindspring.com`, and I'll see what I can do. I mean, if it's if it's a legitimate replacement and it's easy to do and doesn't take away from our food crops, then I say by all means, West of the Rockies, you're on the air. Hi,
 
 [00:27:45] Caller 2:  
 Hi, Art. How are you doing?
