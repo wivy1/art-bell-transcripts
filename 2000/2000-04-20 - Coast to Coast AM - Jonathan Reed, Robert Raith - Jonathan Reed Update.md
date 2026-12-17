@@ -229,7 +229,7 @@ And a lot of this evidence is absolutely undeniable.
 [00:18:13] Art Bell:  
 Well, the photographs are what they are, and I've got to tell you, after all this time, nary one person. There have been a lot of complaints, but nobody has shot a hole in it. Nobody has shot a hole in it. So we'll finish up this story and tell you what's new coming up next. My guest is Dr. Jonathan Reed from Parts Unknown, and Robert Raith from the high desert. I'm Art Bell.
 
-[00:19:30] Ross Mitchell:  
+[00:19:30] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:15] Art Bell:  
