@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 we've got this barnacle encrusted wing part, which Boeing is saying, "Yep, part of a 777, really could only be part of that 777 because it's the only one that's crashed out there." Can they trace it back and see where it really went down if it went down on the line that they have, that curved line? I don't know. That's a reach, I think, for modeling. Anyway, they also picked up a suitcase today-a suitcase that belonged to perhaps somebody on that ill-fated flight. The mainstream thinking and the mainstream talking head people, what I should say, still think that it was a man-done deal, and it probably was. It made an awful lot of turns. NBC ran a very interesting article on China: 700 successful cyber attacks on the U.S. this last year. Maybe we should get hold of Anonymous. I do have that contact, you know. And they should fight China. They could probably do it. I'm not sure how the NSA is doing, but maybe my friends at Anonymous really could make a difference. And one other story, and then we'll get to our guest, who's going to be really something, Dr. Dvorak. He, well, I'll get to that in a moment. A swarm of UFOs, and this is on Art Bell too, `ArtBell.com`. A swarm of UFOs have been caught on camera by many, many, many in Japan's port city of Osaka. The footage, which has been viewed by about 9,000 people now, so it's pretty young. You know, it's released on a Japanese YouTube channel as well. Spherical objects glowing white can be seen flying across the sky in the low-quality video. I'm sorry about that. And some users have speculated they are evidence of ET life. Well, who knows? But the Japanese UFO sighting seems eerily similar to one in London, where concert goers there witnessed a bright group of lights overhead in Hyde Park. You know, so these are mass sightings. I mean, it's not like one or two people. This is many, many, many people seeing all this. Coming up in a moment, Dr. John Dvorak. He received his Ph.D. in planetary geophysics from the California Institute of Technology in Pasadena. That was followed by working for the U.S. Geological Survey on earthquakes and volcanoes, including the 1980 eruption of Mount St. Helens, other eruptions in Hawaii, Alaska, Italy, Central America, and Indonesia. They get big ones. Currently, Dr. Dvorak operates one of the largest telescopes at the summit of Mauna Kea in Hawaii. Hope I got that right. His professional interests include the question of scientific evidence for life beyond planet Earth, and whether the multiverse exists. So this is going to be a lot of fun. So coming up in a moment, Doctor Dvorak, stay right where you are. You're listening to Midnight in the Desert, and this Midnight in the Desert is filled with lightning, electricity, and lots of storms out there. So you never know.
 
-[00:08:07] Ross Mitchell:  
+[00:08:07] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:08:22] Art Bell:  
@@ -740,7 +740,7 @@ Come on, men and women, Sky-
 [00:53:36] Art Bell:  
 Oh, that got cut off, didn't it? Let's try it again.
 
-[00:53:41] Ross Mitchell:  
+[00:53:41] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now here's Art.
 
 [00:53:49] Art Bell:  
@@ -986,7 +986,7 @@ Yes, it's a combination. It's the magnetic field. It's on the passage of the sei
 [01:07:13] Art Bell:  
 Absolutely fascinating stuff. Hold tight, we'll go ahead and get this out of the way. This break, Dr. Dvorak is my guest, and we're going to be talking of some really fascinating stuff. Already done it, but I'm telling you, there's a lot coming up. Yeah, what's down there? Center of the earth, right?
 
-[01:09:06] Ross Mitchell:  
+[01:09:06] Ross Mitchell (recording):  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:09:19] Art Bell:  
