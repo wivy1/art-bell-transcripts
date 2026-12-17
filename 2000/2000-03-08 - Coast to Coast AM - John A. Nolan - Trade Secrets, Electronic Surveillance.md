@@ -1021,7 +1021,7 @@ Is that if you may not be, but
 [01:08:42] John A. Nolan:  
 I am, she may not. As a matter of fact, that's that's why she's sleeping upstairs.
 
-[01:08:46] Unknown Speaker 3:  
+[01:08:46] Art Bell:  
 These
 
 [01:08:47] Art Bell:  
@@ -1324,7 +1324,7 @@ There. I fail. I tear it in as many pieces as I can with my hand, and that's it.
 [01:26:56] John A. Nolan:  
 Well, you know, most people when they go to tear something up that's got some importance. They tear it into quarters and then throw it into the trash can.
 
-[01:27:03] Unknown Speaker 4:  
+[01:27:03] Unknown Speaker 3:  
 Yeah.
 
 [01:27:03] John A. Nolan:  
@@ -1405,7 +1405,7 @@ Yes, but is there any place in the world to equal the intelligence agency with r
 [01:29:48] John A. Nolan:  
 Well, you know that's that's really a tough, very that's a very tough and a very good question, Art. People who do intelligence work. expected on one hand to do some of the most difficult and I won't be dramatic by saying most dangerous stuff, but challenging intellectually challenging and many times physically challenging, spiritually challenging as well in many respects.
 
-[01:30:23] Unknown Speaker 5:  
+[01:30:23] Unknown Speaker 4:  
 Yeah,
 
 [01:30:23] John A. Nolan:  
@@ -1543,7 +1543,7 @@ That's really, really, really interesting because we were talking about the diff
 [01:38:10] John A. Nolan:  
 Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a as a British as part of the Great Britain as part of Great Britain. The the whole nature of their their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the that the Brits operate things, even to the to the level of taxation to the much to the great dismay of many of my Canadian friends who hate the
 
-[01:38:48] Unknown Speaker 6:  
+[01:38:48] Unknown Speaker 5:  
 Yeah.
 
 [01:38:48] Art Bell:  
@@ -1639,7 +1639,7 @@ How free is the society if the government is afraid of its own people?
 [01:42:58] Caller 8 (Dago Dave):  
 Right.
 
-[01:42:58] Unknown Speaker 7:  
+[01:42:58] Unknown Speaker 6:  
 Yep. Yep.
 
 [01:42:59] John A. Nolan:  
