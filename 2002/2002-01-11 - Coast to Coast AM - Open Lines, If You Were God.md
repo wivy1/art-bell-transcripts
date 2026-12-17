@@ -67,7 +67,7 @@ If you were now, the question is: If you were God, what would you do differently
 If I were God, I would be one, hell in perfect God.
 
 [00:16:03] Art Bell:  
-Well, but I didn't ask that. I don't care. Perfect, imperfect, upside down, inside out. What would you do differently? That's the question.
+Well, but I didn't ask that. I don't care. Would you be perfect, imperfect, upside down, inside out? What would you do differently? That's the question.
 
 [00:16:13] Caller 2:  
 In other words, I wouldn't be able to do nothing better than the God is what.
@@ -649,7 +649,7 @@ And yet, those things must be here for a reason.
 I just would get tired of ketchup soup.
 
 [00:39:44] Art Bell:  
-Inside joke here in Pahrump. All right, thank you, dear.
+It's an inside joke here in Pahrump. All right, thank you, dear.
 
 [00:39:51] Caller 12 (Loella):  
 Okay.
@@ -664,7 +664,7 @@ This is a giganously good song, no question about it. By the way, this coming we
 Once again, away we go. First-time caller line, you're on the air. Hi.
 
 [00:44:27] Caller 13:  
-Hello, again, sir. I apologize for being on the telephone. I'm in the courtyard of one of those huge, monstrous cement buildings, so I'm sure I probably sound awful on this.
+Hello, again, sir. I apologize for being on the cell phone. I'm in the courtyard of one of those huge, monstrous cement buildings, so I'm sure I probably sound awful on this.
 
 [00:44:34] Art Bell:  
 Well, you sound a little godlike, like you're coming through a dimension. But that's all right. That's rather interesting. Where are you?
@@ -802,7 +802,7 @@ Thanks for taking my call.
 You're very welcome. Thank you for making it.
 
 [00:49:40] Caller 15:  
-My, I would make people have magic powers, you know, kind of like our imaginary genie or you know, Bewitched or something like that, you know. And but they could only do good with it though.
+My, I would make people have magic powers, you know, kind of like I Dream of Jeannie or you know, Bewitched or something like that, you know. And but they could only do good with it though.
 
 [00:49:52] Art Bell:  
 No, but you know, you good with it.
@@ -1618,7 +1618,7 @@ Great. It's very simple. I would have never let man create religion because it's
 I mean, I have no argument with that. It is.
 
 [01:27:52] Caller 29 (Jamal):  
-I mean, basically, I put myself inside a man. You don't have to go outside of yourself to find me in religion, but I allowed that to happen because there are those that don't have faith and don't. They are having problems more within finding me.
+I mean, basically, I put myself inside a man. You don't have to go outside of yourself to find me in religion, but I allowed that to happen because there are those that don't have faith and don't, they're having problems going within finding me.
 
 [01:28:07] Art Bell:  
 As a matter of curiosity, though, how would you, as God, prevent this? You know, the free will part. No, you would. You would have to make a qualification to the free will provision.
@@ -1648,7 +1648,7 @@ Maurice from Honolulu.
 Yes, sir.
 
 [01:29:36] Caller 30 (Maurice):  
-This may sound frivolous, but if I were God, I'd chuck this world up as a experiment gone wrong. Find myself a new God in Eden. Create a new Adam and Eve, but the difference would be their plumbing.
+This may sound frivolous, but if I were God, I'd chuck this world up as a experiment gone wrong. Find myself a new Garden of Eden. Create a new Adam and Eve, but the difference would be their plumbing.
 
 [01:29:55] Art Bell:  
 Oh.
@@ -2668,7 +2668,7 @@ Yeah. Why would God need a big ego where everybody has to worship him and always
 Well, ask this of yourself: Would God be more interested in those who had blind faith, as you pointed out, or those who constantly question? Where do you think His attention would be?
 
 [02:15:43] Caller 46 (Alan):  
-Well, I think it'd deal with a lot of problems. Everybody would know he was there.
+Well, I think it'd do away with a lot of problems. Everybody would know he was there.
 
 [02:15:46] Art Bell:  
 No, but what I'm saying is, wouldn't God, by nature, pay more attention to those who didn't have blind faith? Because you know, the blind faith ones, you don't need to pay attention to them. They're already part of the flock.
