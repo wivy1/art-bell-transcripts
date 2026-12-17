@@ -181,7 +181,7 @@ Well, let me make one correction. The STS forty video was also with a camera in 
 [00:19:18] Art Bell:  
 All right, hold that description. We're at the bottom of the hour. I knew this was going to be quick, and we'll come back and get into whatever trouble you deem we should get into. We're going to try and talk about Egypt. I know that one will get us in trouble. Richard C. Hoagland is my guest tonight, and there's a lot coming up. I'm Art Bell, and from the High Desert, this is the American Independent CBC Radio Network.
 
-[00:19:55] Ross Mitchell:  
+[00:19:55] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:38] Art Bell:  
@@ -790,7 +790,7 @@ That will be a program, if we're able to do it, that will rock the foundations o
 [01:02:39] Richard C. Hoagland:  
 Well, if this prediction that I'm going to lay out tonight comes to pass, an awful lot of people are going to ask how the heck did we know? I hope they do that. I hope they examine carefully what we're going to put on the web in terms of the evidence, in terms of the overwhelming, compelling evidence that this almost like an act of God has to happen.
 
-[01:03:26] Ross Mitchell:  
+[01:03:26] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:03:30] Art Bell:  
@@ -1511,7 +1511,7 @@ That's called radio.
 [01:59:15] Art Bell:  
 Called radio. That's called radio. Well, it was worth it. It was worth the wait to get here. This is an incredible prediction. All right, stay where you are. When we come back, we'll talk about this. I'm Art Bell, and you're listening to CBC.
 
-[01:59:59] Ross Mitchell:  
+[01:59:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:44] Art Bell:  
