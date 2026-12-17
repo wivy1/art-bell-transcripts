@@ -2030,10 +2030,10 @@ Hi.
 Hi. Turn your radio off right away.
 
 [02:02:48] Caller 10:  
-It's off.
+It's off. It's off now.
 
 [02:02:49] Art Bell:  
-It's off now. Okay.
+Okay.
 
 [02:02:50] Caller 10:  
 How are you doing?
@@ -2087,7 +2087,7 @@ Hello.
 Pleased to meet you. Boy, I've been listening to you for quite a while. Back when you were under 40 affiliates, back- I was listening to you on KOGO back in ninety-whatever-four.
 
 [02:05:47] Art Bell:  
-Yeah, you know, funny thing. After hearing myself do the interview with Sarah, I don't sound any different.
+Yeah, you know, it's a funny thing. After hearing myself do the interview with Sarah, I don't sound any different.
 
 [02:05:53] Caller 11:  
 No, you don't. I don't. Just as interesting, though. See, I've got a Truth or Trash story for you.
