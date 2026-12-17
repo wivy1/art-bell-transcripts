@@ -16,7 +16,7 @@ Looking at the national news very quickly, there's a lot of backlash, and so the
 Dr. Michio Kaku is a theoretical physicist, best-selling author, popularizer of science. He's the co-founder of string field theory, a branch of string theory, and continues Einstein's search to unite the four fundamental forces of nature into one unified theory that may end up, if I recall, perhaps not being any longer than your thumb. That would unite that would bring together everything. I suppose if that happened, if it really happened, then we would have an Avatar kind of place where everything is connected. Anyway, Dr. Michio Kaku, Professor Kaku, coming up in a moment. Professor Kaku, welcome back to Coast to Coast AM.
 
 [00:09:23] Michio Kaku:  
-Art, glad to be on again after all these years. Glad to hear from you.
+Art, glad to be on again after all these years. Glad to be with you.
 
 [00:09:27] Art Bell:  
 It is great to have you, and I would like to note that my wife, who is as you know Filipino, without any word from me, about an hour ago as we were eating breakfast. It is a different time over here. Mentioned to me, "Oh, I saw Dr. Kaku on the Science Fiction Channel." That's my Filipino wife. So you know, several years ago, you may recall or maybe not. I mentioned to you that I thought you were well on your way or were on your way to becoming the next Carl Sagan. You remember that?
