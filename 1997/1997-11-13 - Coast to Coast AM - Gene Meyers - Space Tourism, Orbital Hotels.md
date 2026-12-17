@@ -91,7 +91,7 @@ Yes, that's right. That is right. And so it would be kind of in line with what t
 [00:18:56] Art Bell:  
 And I'm beginning to get what you're talking about here. All right, stand by, Gene. We're at the bottom of the hour. Gene Meyers is my guest, and we're going to talk about why you would want to go up and be a tourist in orbit. And that's pretty interesting stuff. Coming up next.
 
-[00:19:57] Ross Mitchell:  
+[00:19:57] Ross Mitchell (recording):  
 Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:20:15] Art Bell:  
@@ -253,7 +253,7 @@ Yes. You could transfer the people, the tourists, to the station and an off stat
 [00:41:44] Art Bell:  
 Oh, what an incredible idea! Absolutely incredible. No wonder you wanted to get on and spread the word. Thanks. No, this is amazing, Gene, and we haven't even started on the fun part yet. Gene Meyers is my guest. Can you imagine booking a tour as you would a cruise into orbit, or maybe one that would go to the moon and back? Practical, cheap, and it sounds like an awful lot of fun. This is Coast to Coast AM. Tonight's at nine on AM 1500 KSTP.
 
-[00:43:28] Ross Mitchell:  
+[00:43:28] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:43:45] Art Bell:  
@@ -478,7 +478,7 @@ That's going to drop the cost for the customers, you know, the actual clients. R
 [01:01:20] Art Bell:  
 Oh, a few hundred. Hey, listen, you can barely stay in Paris in a decent hotel for a few hundred dollars a day. Oh my! All right, hold on, Gene. Gene Meyers is my guest, and he and well, you can hear what he's talking about. What do you think, folks? So far, sound like fun, or is that a drastic understatement? Is it something that could become reality? You bet. This is Coast to Coast AM.
 
-[01:02:17] Ross Mitchell:  
+[01:02:17] Ross Mitchell (recording):  
 To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:02:31] Art Bell:  
@@ -862,7 +862,7 @@ Exactly right. Those things, the satellites, cost five to ten million each. So t
 [01:40:47] Art Bell:  
 All right. Well, now back to the tourist side of things for a moment. I just went on a cruise to the Med. We had one night when we got into thirty foot waves. Now, even a big cruise ship, big Holland America Beautiful cruise ship, in thirty foot waves, it begins to rock and roll a little bit. Right. And all of a sudden, people were not in the theater. They were not in the showroom. They were not on any of the main decks with the entertainment. Everybody was getting sick, and so you could walk through the ship, and it was literally empty because they were all in their room, turning purple. Now the reason I bring that up is because in space, in zero g, not that I've ever been there, but I'm told that you have the feeling that you are falling, right? And so there would be the possibility of space sickness, and I would imagine space sickness like sea sickness. Once it begins, you would have a very very hard time stopping it. So that's what I want to address when we come back, and then I'm going over the lines. There'd have to be space fart bags, but wait a minute, you could go out to the end where there'd be gravity, couldn't you? This is Coast to Coast AM. My guest is Gene Meyers, and he will be right back.
 
-[01:43:12] Ross Mitchell:  
+[01:43:12] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:43:49] Art Bell:  
@@ -1174,7 +1174,7 @@ Sure, I can give a number here where I can be reached. I live well. I run the of
 [02:03:23] Art Bell:  
 All right. Good. Then we'll do that next hour, and we'll really, honestly, folks, dive into the phones. I promise next hour. Gene Meyers is my guest. His project, Space Islands. We'll be right
 
-[02:03:45] Ross Mitchell:  
+[02:03:45] Ross Mitchell (recording):  
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:04:31] Art Bell:  
@@ -1753,7 +1753,7 @@ It's tough. I know my brother and his wife finally gave it up here a couple mont
 [03:03:24] Art Bell:  
 All right. A little more to go, Gene, and we're all done. Gene Meyers is my guest, and he will be right back from the High Desert. This is Coast to Coast AM.
 
-[03:04:48] Ross Mitchell:  
+[03:04:48] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:05:16] Art Bell:  
