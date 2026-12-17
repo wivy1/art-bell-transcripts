@@ -308,7 +308,7 @@ This is Desert Chad.
 Hi, Chad. Where in the desert, pray tell, are you?
 
 [00:18:24] Caller 4 (Desert Chad):  
-Actually, I was. I'm the former operator of Mojave Desert phone booth.
+Actually, I was. I'm the former operator of the Mojave Desert phone booth.
 
 [00:18:28] Art Bell:  
 I chatted. Oh my God! This man went out into the middle of the desert. This guy went out into the middle of the desert to a phone booth that hardly anybody in the world knew existed, and made a call to me from it. And as a consequence of that call, I believe the phone company, doing what the phone company does when they have something like this, went out and took the booth away. They did, yeah.
@@ -401,7 +401,7 @@ Thanks, brother. Take care. From the high desert in the middle of the night, whe
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:58] Art Bell:  
-It is. I love this song. You know, it's occasionally used on a new series called Dead Like Me, which I am totally in love with. Dead Like Me is pretty twisted, but then again, so am I. I'm Art Bell, and we're doing I don't know kind of reports tonight on the way to Dr. Greer at the top of the hour. So in a moment we continue with you. Did as you listen yourself as I played that threat that Dr. Greer got on the telephone with regard to what he does, telling him to basically shut up or else. I mean, how would you react if you got something like that on your phone? Would it shut you down? Would it make you angry? What would you do if you got something like that on your phone. Doing what Dr. Greer does, what would your reaction to it be? I know Dr. Greer, and it's going to be to plow forward. But for some reason, he considered that one, I guess, important enough to include with his visit this evening. First-time caller line, you're on the air. Hello.
+It is. I love this song. You know, it's occasionally used on a new series called Dead Like Me, which I am totally in love with. Dead Like Me is pretty twisted, but then again, so am I. I'm Art Bell, and we're doing I don't know, kind of exciting reports tonight on the way to Dr. Greer at the top of the hour. So in a moment we continue with you. Did as you listen yourself as I played that threat that Dr. Greer got on the telephone with regard to what he does, telling him to basically shut up or else. I mean, how would you react if you got something like that on your phone? Would it shut you down? Would it make you angry? What would you do if you got something like that on your phone. Doing what Dr. Greer does, what would your reaction to it be? I know Dr. Greer, and it's going to be to plow forward. But for some reason, he considered that one, I guess, important enough to include with his visit this evening. First-time caller line, you're on the air. Hello.
 
 [00:24:19] Caller 5:  
 Hi.
@@ -440,7 +440,7 @@ It was about third grade, and me and my friends, neighborhood people, were just 
 Ah.
 
 [00:24:44] Caller 5:  
-And like a UFO, like a circular thing with whole bunch of lights on it, was like about not very far. Like you could like see it, probably looking up, probably about a hundred feet in the air.
+And like a UFO, like a circular thing with a whole bunch of lights on it, was like about not very far. Like you could like see it, probably looking up, probably about a hundred feet in the air.
 
 [00:24:56] Art Bell:  
 How many total of you were waiting for the bus when you saw this?
@@ -482,7 +482,7 @@ Yeah.
 Okay. Now describe it as best you can.
 
 [00:25:24] Caller 5:  
-It was like circular lights around the border of it, and it had like a light coming out of it, like a flashlight thing, looking around, and like kind of just went up and kind of like disappeared in a way.
+It was like circular lights around the border of it, and it had like a light coming out of it, like a flashlight thing, looking around, and like it kind of just went up and kind of like disappeared in a way.
 
 [00:25:38] Art Bell:  
 Well, there you are, folks. Out of the mouths of babes, I guess. How do you feel about it now?
@@ -800,7 +800,7 @@ I know. I apologize.
 That's quite all right, sir.
 
 [00:36:18] Caller 10 (Philip):  
-And I have an encounter story that I think that you'll find fascinating. My name's Philip. I'm calling from Los Angeles, but I grew up in Amarillo, Texas, which I understand your old stomping ground.
+And I have an encounter story that I think that you'll find fascinating. My name's Philip. I'm calling from Los Angeles, but I grew up in Amarillo, Texas, which I understand is your old stomping ground.
 
 [00:36:27] Art Bell:  
 I spent 18 months at Amarillo Air Force Base. There you are.
@@ -1355,7 +1355,7 @@ Do you believe that the energy source that our government knows about possesses 
 I think it's not that simple. I think that if you look all the way back to the '20s with the work of T. Townsend Brown, if you look at some of the work that was reported that the genius Tesla, Nikola Tesla had done, that there were some amazing breakthroughs. Even if you go back to the time of Faraday actually and read some of the early work that was done there, that where there was this ability to perturb what we now call the quantum vacuum or the zero point energy field and get this enormous amount of energy from the space around an electromagnetic device. I think that this work was actually being developed by humans, I think it was then greatly potentiated. Frankly, by our discovery and retrieval of extraterrestrial vehicles back in the '30s and '40s.
 
 [01:25:41] Art Bell:  
-All right, hold it right there, and that's kind of where we'll pick up because I thought that's what you believed. And if it is, then we have a very great deal to talk about, indeed. In other words, what would happen with that kind of disclosure? And oh, ladies and gentlemen, a great deal would happen. I'm Art Bell.
+All right, hold it right there, and that's kind of where we'll pick up because I thought that that's what you believed. And if it is, then we have a very great deal to talk about, indeed. In other words, what would happen with that kind of disclosure? And oh, ladies and gentlemen, a great deal would happen. I'm Art Bell.
 
 [01:26:59] Ross Mitchell:  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1372,7 +1372,7 @@ Yes, I think this. You know, remember this is 2004, not 1954.
 So true.
 
 [01:31:08] Steven M. Greer:  
-Fifty years later, forty years later, thirty years later, there are very few people who don't believe that there's potential for life in the universe. I think the numbers are up 60, 70 percent. In some polls, the majority of Americans believe UFOs are real and the government's lying. I know more than the number of people who voted for any recent past U.S. president. So the point I make is this: there's this sort of patriarchal condescension that the masses can't take it. When in reality, that's only cover for them keeping it secret for completely old-fashioned reasons.
+Fifty years later, forty years later, thirty years later, there are very few people who don't believe that there's the potential for life in the universe. I think the numbers are up 60, 70 percent. In some polls, the majority of Americans believe UFOs are real and the government's lying. I know more than the number of people who voted for any recent past U.S. president. So the point I make is this: there's this sort of patriarchal condescension that the masses can't take it. When in reality, that's only cover for them keeping it secret for completely old-fashioned reasons.
 
 [01:31:44] Art Bell:  
 Well, look, though, I talk to people like you know the head of SETI who says two things. One, look, Art. If we get a signal from you know 90 or 100 light years away, I think that information would be absorbed quite readily by the American people. There'd be lots of debate and shock and surprise and happiness and sadness and all of that. But we'd absorb it because they're 90 or 100 million light years away. That's one scenario. Another scenario is they decide to land.
@@ -1545,7 +1545,7 @@ And you gave it all up.
 I gave it all up.
 
 [01:47:00] Art Bell:  
-Hold on, we'll pick up right. That's a good place to pick up. Dr. Steven Greer, who indeed was an emergency room physician, quite a career to chuck away to pursue ufology, if that's what that this really is, and I guess it is, it's ufology. But it's all becoming about energy, their energy, our energy, the energy. Probably the energy would be more correct. From the high desert, midst of the night, I'm Art Bell.
+Hold on, we'll pick up right. That's a good place to pick up. Dr. Steven Greer, who indeed was an emergency room physician, quite a career to chuck away to pursue ufology, if that's what that this really is, and I guess it is, it's ufology. But it's all becoming about energy, their energy, our energy, the energy. Probably the energy would be more correct. From the high desert in the midst of the night, I'm Art Bell.
 
 [01:49:16] Ross Mitchell:  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1846,7 +1846,7 @@ All right, hold it right there. We're at the bottom of the hour, and we'll be ri
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies. Call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:37] Art Bell:  
-Like the bat and other nocturnals, that's where we operate here in the nighttime. When one consider, can consider such things as we're considering tonight. Difficult as it may be, I know for some of you, Doctor Steven Greer is here, and what he has to say is very sobering. Top of the darkness to you. Listen, if you want to get hold of me, it's easy. One of two ways: `artbell@mindspring.com`. That's all lowercase, of course. artbell, a-r-t-b-e-l-l, @`mindspring.com`, or `artbell@aol.com`. Both of those will arrive at the appropriate location, and I will do what I can to read them. And also for my guest, Doctor Greer, if people want to get hold of you, people want to learn more. People maybe, I don't know, maybe they want to join the effort. They want to help. They have information to give you. How do they get hold of you?
+Like the bat and other nocturnals, that's where we operate here in the nighttime. When one consider, can consider such things as we're considering tonight. Difficult as it may be, I know for some of you, Doctor Steven Greer is here, and what he has to say is very sobering. Top of the darkness to you. Listen, if you want to get a hold of me, it's easy. One of two ways: `artbell@mindspring.com`. That's all lowercase, of course. artbell, a-r-t-b-e-l-l, @`mindspring.com`, or `artbell@aol.com`. Both of those will arrive at the appropriate location, and I will do what I can to read them. And also for my guest, Doctor Greer, if people want to get hold of you, people want to learn more. People maybe, I don't know, maybe they want to join the effort. They want to help. They have information to give you. How do they get hold of you?
 
 [02:33:47] Steven M. Greer:  
 Well, I think that they can get hold of me best through `disclosureproject.org`, which is our website. That's all one word: `disclosureproject.org`. And I would particularly encourage any of these military witnesses who want to come forward to contact me, as well as any of the people who may have knowledge of these energy and propulsion systems that they can demonstrate. Because we are poised to bring these out to the public, and would like to do so over the next year or two, if at all possible. And we're open to people doing that. We have another website for the energy company, which is `SEASPower.com`, S-E-A-S-P-O-W-E-R dot com, and they can people with the energy and propulsion systems who want to have us evaluate them for them? It can contact us there.
