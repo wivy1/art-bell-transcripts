@@ -2099,7 +2099,7 @@ Yes. Uh huh. They would be on the east side of Mount Adams is where they were se
 All right. What is ECETI?
 
 [01:38:11] James Gilliland:  
-Now, ECETI is- what it stands for is Enlightened Contact with Extraterrestrials.
+Now, ECETI is... what it stands for is Enlightened Contact with Extraterrestrials.
 
 [01:38:16] Art Bell:  
 Sounds like CSETI, only ECETI.
@@ -2150,7 +2150,7 @@ All right, tell me what's available to be seen on your website.
 On our website, we have just a load of information there. We have all kinds of photos that have been taken by UFO investigators and guests. The photos were all taken by other people, and there was a reason for that. And I- and this is- this extends this out further. But in telepathic contact that I've had for quite a while with these beings, they told me they didn't want me to try to prove that these pictures are real. So it leaves me out of the loop. I don't have to prove it because I have the people that took the pictures and their testimony to back up the events.
 
 [01:42:25] Art Bell:  
-But for some reason, I'm being taken. Let me be sure I'm in the right place here. I'm being taken to something called Self Mastery Earth Institute.
+But for some reason, I'm being taken... let me be sure I'm in the right place here. I'm being taken to something called Self Mastery Earth Institute.
 
 [01:42:35] James Gilliland:  
 Yeah, we'll click on the UFO where it says "Photos."
@@ -2159,7 +2159,7 @@ Yeah, we'll click on the UFO where it says "Photos."
 Ah, "UFOs and Full Contact Photos and Video Clips." All right.
 
 [01:42:43] James Gilliland:  
-Video clips.
+All right, video clips.
 
 [01:42:44] Art Bell:  
 Photos and video clips. All right, I see it. I'm on my way.
@@ -2348,7 +2348,7 @@ Ah, you've got enough though. Hold on, if you would please, James Gilliland is m
 Well, I hate to be the bearer of a self-fulfilling prophecy, but I've got to find out. I'm having a terrible time getting on James' site. My guest is James Gilliland, a ufologist, and he's got a lot of photographs and moving video up there that we all want you to see. But I'm having trouble getting on the site, so give it a try. How do you get there? Everybody's asking. How do you get there? Go to my site, `www.artbell.com`. Click on tonight's guest info. You'll see the name right away, James Gilliland. Go down to website, www. It looks like `cazekiel.org`. That's what you want to click on, and then if you would be so kind, you go of course to the videos. You go to the photos and video clips section and see how you do, and if you would be so kind, report back to me on Fast Blast, and let me know whether you're getting through or not. I said it may be a self-fulfilling prophecy. Sending you there to check may cause it to stop utterly, but it was pretty well stopped for me anyway. So, if it's just me, then I want to know that. If it's all of you, then I want to know that, so that we can make some adjustments in the future, if not right now. Anyway, we've got the sound of an extraterrestrial craft on a CD. I've never heard it. We'll all listen together. Coming right up.
 
 [01:53:35] Art Bell:  
-James, welcome back. I've got good news and medium news. The good news is one person I see out of 10 here that I've got on my screen right now did get through. Watched, he says a 31-meg MPEG file, and he says, "Wowzers." That's Dick in Cottage Grove, Oregon. So he saw some video.
+James, welcome back. I've got good news and medium news. The good news is one person I see out of 10 here that I've got on my screen right now did get through, watched, he says, a 31-meg MPEG file, and he says, "Wowzers." That's Dick in Cottage Grove, Oregon. So he saw some video.
 
 [01:53:54] James Gilliland:  
 Okay.
@@ -2360,7 +2360,7 @@ Most of the other people, though, are saying things like, "The site is slow. It'
 Well, we know that a million and a half of your listeners have computers. That's for sure.
 
 [01:54:17] Art Bell:  
-Yeah, that's right. All right, so they're trying to get to what they can get to. All right, so I've got this CD, and by the way, it looks like it has- I'm trying to determine how many tracks are actually on. I guess just one. All right, describe to me where you were when you recorded this, and the circumstances around whatever is on here.
+Yeah, that's right. All right, so they're trying to get to what they can get to. All right, so I've got this CD, and by the way, it looks like it has... I'm trying to determine how many tracks are actually on. I guess just one. All right, describe to me where you were when you recorded this, and the circumstances around whatever is on here.
 
 [01:54:40] James Gilliland:  
 Okay, this particular sound was recorded actually by a friend of mine by the name of Choi, who was very involved with us here, and he was a student at Portland State University, and he came up here and made telepathic contact with them, and he was a kung fu master, chi kung master, totally fearless, very tapped in, studied all the Eastern schools, and when he made contact with these beings, he sat there and cried for half an hour, and he said, "This is the strongest energies he's ever felt, you know, anywhere." And his first meeting with them, when they came in and flew over real low, he had a $7,000 video camera with him, and it just sat there hanging at his side, and I told him, I said, "You think you're ready, but you're not ready yet."
