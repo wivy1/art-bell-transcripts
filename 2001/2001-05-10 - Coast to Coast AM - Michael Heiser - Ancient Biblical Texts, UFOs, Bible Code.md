@@ -440,7 +440,7 @@ Well, it was a lot of fun.
 What area did the two of you concentrate for the most part on?
 
 [00:45:26] Michael Heiser:  
-Well, we pretty much discussed the book, The Facade.
+Well, we pretty much discussed the book, *The Façade*.
 
 [00:45:31] Art Bell:  
 Right.
@@ -455,7 +455,7 @@ Thanks.
 Thanks. And really, it really influenced my thinking in a lot of ways. So I just wanted you to know that.
 
 [00:46:08] Art Bell:  
-Thank you. What is what? Why the name The Facade?
+Thank you. What is... what... why the name *The Façade*?
 
 [00:46:12] Michael Heiser:  
 Well, The Facade, of course, speaks of cover, artificiality, deception, and the initial thesis of the book, the initial question that the book seeks to answer, is what would the impact be if there was a genuine unveiling of intelligent extraterrestrial life. What would the impact be on specifically mainstream Western religious communities like Christianity and Judaism?
@@ -1319,13 +1319,13 @@ The Bible Code Myth.
 Yes.
 
 [02:13:39] Michael Heiser:  
-Do you mean how I how did I come up with the idea for it?
+Do you mean how I... how did I come up with the idea for it?
 
 [02:13:42] Caller 6:  
 Ah, yeah.
 
 [02:13:43] Michael Heiser:  
-Well, basically, it was having to spend hundreds of hours doing textual criticism in graduate school. I mean, when I came across the Bible Code book, you know, the initial book, and you know, read the thesis of what was going on. I mean, I've done textual criticism. Okay, I know that the every letter sequence that is required for the Bible Code is a demonstrable myth. I mean, we can't because we're not omniscient. Okay, I'm just not convinced of my own omniscience that I could look at all the manuscripts in the world, and all the varying spellings, and the fact that the letters have changed, and you know their shape, and scribes make mistakes. There are places. I have this on the website where the scribes put little dots above letters, and the dots were to signify the fact. And the rabbis talk about this, that these letters should be erased. And all the examples I have in here are from the Torah, the most sacred portion of the Hebrew Bible. By the way, if you add all the letters up that they put dots on in the Torah, it's 42 letters. You're over halfway to the magic 77. You know, it just doesn't account for this. I mean, these are the scribes. These are the ones who gave their lives, generation after generation, and they did a phenomenal job. Scribes had the entire text of the Hebrew Bible, the whole thing memorized, and we know that because of the they didn't have concordances like we do today. They left us notes that tell us by virtue of how their notes were supposed to be used and what they said in them that they had the entire thing memorized. I mean, these guys were good, but every once in a while they'd come across a letter that they said, you know, the guy who copied this thing that I'm sitting down here, you know, looking at now, he made a mistake. We're human. A fly got in his way, got distracted, maybe he had an itch or something, you know, he got something in his eye and he made a mistake, and so they put a little dot over it. We don't want to remove it because it might be sacred. There is some chance I get I guess, so I'm going to put a little dot over it, but I'm telling you that this should probably be erased. You count those up, you get 42 of them, just in the Torah. The Bible Code does not account for this, and I and I'm aware of this kind of thing because I've had to do textual criticism. So that's what birthed the book.
+Well, basically, it was having to spend hundreds of hours doing textual criticism in graduate school. I mean, when I came across the Bible Code book, you know, the initial book, and you know, read the thesis of what was going on. I mean, I've done textual criticism. Okay, I know that the every letter sequence that is required for the Bible Code is a demonstrable myth. I mean, we can't because we're not omniscient. Okay, I'm just not convinced of my own omniscience that I could look at all the manuscripts in the world, and all the varying spellings, and the fact that the letters have changed, and you know their shape, and scribes make mistakes. There are places, I have this on the website, where the scribes put little dots above letters. And the dots were to signify the fact, and the rabbis talk about this, that these letters should be erased. And all the examples I have in here are from the Torah, the most sacred portion of the Hebrew Bible. By the way, if you add all the letters up that they put dots on in the Torah, it's 42 letters. You're over halfway to the magic 77. You know, it just doesn't account for this. I mean, these are the scribes. These are the ones who gave their lives, generation after generation, and they did a phenomenal job. Scribes had the entire text of the Hebrew Bible, the whole thing memorized, and we know that because of the... they didn't have concordances like we do today. They left us notes that tell us, by virtue of how their notes were supposed to be used and what they said in them, that they had the entire thing memorized. I mean, these guys were good, but every once in a while they'd come across a letter that they said, you know, the guy who copied this thing that I'm sitting down here, you know, looking at now, he made a mistake. We're human. A fly got in his way. He got distracted. Maybe he had an itch or something, you know, he got something in his eye and he made a mistake, and so they put a little dot over it. We don't want to remove it because it might be sacred. There is some chance I get I guess, so I'm going to put a little dot over it, but I'm telling you that this should probably be erased. You count those up, you get 42 of them, just in the Torah. The Bible Code does not account for this, and I and I'm aware of this kind of thing because I've had to do textual criticism. So that's what birthed the book.
 
 [02:16:01] Art Bell:  
 Okay, there you are, east of the Rockies. You're on the air with Michael Heiser. Hi.
