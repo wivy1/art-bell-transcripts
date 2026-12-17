@@ -785,7 +785,7 @@ Boy!
 [01:20:20] Art Bell:  
 Oh, is that ever a good idea? We're at the bottom of the hour, so hang tight. We'll come back and talk about exactly that. My guest is Dr. Brian O'Leary, astronaut scientist. He'll be back with this. At least you mentioned Buzz Aldrin. You got to speak to some astronauts. You were at least within the program. There must have been a time when you guys went out and had a few martinis, if not eight. And was there ever a time that one of them, who had been there, told you anything about seeing things that they would not otherwise talk about? are you there? Oh, the doctor seems not to be there. Well, it's an interesting point to have lost him, isn't it? Doctor, are you there? Well, as usual, it looks like we've lost the doctor. So we're going to have to try to get him back on the line. Be patient, everybody. This is a fairly normal occurrence. Every now and then, the phone company simply dumps us, and I don't know what causes that. I have no way of knowing what causes that, but we'll try to get him back. Usually, it's when we're ready to talk about something very critical like this. Makes one
 
-[01:21:44] Unknown Speaker 5:  
+[01:21:44] Art Bell:  
 A
 
 [01:21:44] Art Bell:  
@@ -797,7 +797,7 @@ Yes, I am. All right. I'm glad to be back.
 [01:22:14] Art Bell:  
 Yeah, I'm glad to. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got sit down and have a few martinis or ten together. Did they ever?
 
-[01:22:36] Unknown Speaker 6:  
+[01:22:36] Unknown Speaker 5:  
 Well,
 
 [01:22:37] Dr. Brian O'Leary:  
