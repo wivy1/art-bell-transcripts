@@ -18,7 +18,7 @@ Vietnam's biggest city. Following up on something I've been trying to stay with 
 Here's a story just to the north of me, entitled "Canadian Geese Falling Out of the Sky in Oregon." Now, these things are very, very important to pay attention to, folks. When geese start falling out of the sky like that, you've got to pay attention. Geese are literally falling from the sky in and around Keizer, and wildlife experts don't have a clue why. About 150 Canada geese were found dead Friday at a private pond off Wheatland Road, owned by Morse Brothers Rock Products in rural Marion County. Thirty or so of the dead birds were discovered three months ago near Strats Lake, a private lake in Keizer. Wildlife officials said that in recent weeks, large numbers of dead geese also have been found in Mammoth and McMinnville. They don't know if the incidents are related. There are a number of possibilities here, including avian cholera. So those of you up in Oregon are going to want to keep a very sharp eye on this. And when birds start falling out of the sky, yes, it could be pollution or some other environmental factor, or it could be something far more dangerous. More in a moment.
 
 [00:14:56] Art Bell:  
-All right. The following tidbit. Obviously, you could not get through the balance of the weekend without having this with you, to I don't know discuss in mixed company or something. Would you pay to see a monkey's backside? Hope not. Monkeys will though, and I guess that's okay. Though it sounds awfully close to the sort of thing that lands guys in jail here in the human realm. This is also from `LiveScience.com`. A new study seems to have found that male monkeys will give up their juice rewards in order to ogle pictures of females - female monkey bottoms. Now, the way the experiment was set up, the act is akin to paying for the images, say the researchers, the rhesus monkeys also splurged, it seems, on photos of top dog counterparts, the high-ranking primates. Maybe that's like you or me buying People magazine. In other words, I don't know the monkey of the year or something. The research, which will see, you can get money to research anything. The research, which will be detailed in the March issue of Current Biology, gets even more interesting. You see, the scientists actually had to pay these guys, the monkeys, in the form of extra juice to get them to look at images of lower-ranking monkeys. Curiously, the monkeys in the test hadn't had any direct physical contact with the monkeys in the photo, so they didn't have personal experience with who was hot and who was not. So somehow they are getting this information by observation, seeing other individuals interact, said Michael Platt of the Duke University Medical Center. Next, Platt and his colleagues want to see how people will perform in a similar experiment. Ha ha ha! Well, we already know people pay to see other bottoms, right? This is all over the internet, so we know people do it. What's the deal here? And so then, and we even know that they buy People Magazine, right? So the interesting, beautiful people, we look at them just. And so monkeys do exactly the same thing. Whether it's an attractive monkey bottom, or it's a prestigious monkey toward the higher part of the monkey food chain, they will pay. I mean that's quite remarkable when you think about it, isn't it? So they simply established, you know, a regimen of reward and whatever. I guess reward and payment juice becomes the realm, the coin of the realm, and either they paid to see a bottom, or they're paid to look at something they normally wouldn't even give a glance. West of the Rockies, you're on the air. Hello.
+All right. The following tidbit. Obviously, you could not get through the balance of the weekend without having this with you, to I don't know discuss in mixed company or something. Would you pay to see a monkey's backside? Hope not. Monkeys will though, and I guess that's okay. Though it sounds awfully close to the sort of thing that lands guys in jail here in the human realm. This is also from `livescience.com`. A new study seems to have found that male monkeys will give up their juice rewards in order to ogle pictures of females - female monkey bottoms. Now, the way the experiment was set up, the act is akin to paying for the images, say the researchers, the rhesus monkeys also splurged, it seems, on photos of top dog counterparts, the high-ranking primates. Maybe that's like you or me buying People magazine. In other words, I don't know the monkey of the year or something. The research, which will see, you can get money to research anything. The research, which will be detailed in the March issue of Current Biology, gets even more interesting. You see, the scientists actually had to pay these guys, the monkeys, in the form of extra juice to get them to look at images of lower-ranking monkeys. Curiously, the monkeys in the test hadn't had any direct physical contact with the monkeys in the photo, so they didn't have personal experience with who was hot and who was not. So somehow they are getting this information by observation, seeing other individuals interact, said Michael Platt of the Duke University Medical Center. Next, Platt and his colleagues want to see how people will perform in a similar experiment. Ha ha ha! Well, we already know people pay to see other bottoms, right? This is all over the internet, so we know people do it. What's the deal here? And so then, and we even know that they buy People Magazine, right? So the interesting, beautiful people, we look at them just. And so monkeys do exactly the same thing. Whether it's an attractive monkey bottom, or it's a prestigious monkey toward the higher part of the monkey food chain, they will pay. I mean that's quite remarkable when you think about it, isn't it? So they simply established, you know, a regimen of reward and whatever. I guess reward and payment juice becomes the realm, the coin of the realm, and either they paid to see a bottom, or they're paid to look at something they normally wouldn't even give a glance. West of the Rockies, you're on the air. Hello.
 
 [00:18:08] Caller 1 (Bill Geddes):  
 Yes, my name is Bill Geddes.
@@ -57,7 +57,7 @@ And one of the things that they talked about was an invention called HAARP, whic
 Yes, good old HAARP.
 
 [00:18:43] Caller 1 (Bill Geddes):  
-Yeah. And the main topic of the program was controlling the weather, and basically they showed the guy that was hired by how this guy I don't I can't remember the scientist name.
+Yeah. And the main topic of the program was controlling the weather, and basically they showed the guy that was hired by how this guy I don't - I can't remember the scientist's name.
 
 [00:18:59] Art Bell:  
 You may recall the Air Force uses the slogan actually "Owning the weather."
@@ -78,7 +78,7 @@ You mean? Are you suggesting they would turn it into some sort of energy? They w
 Right, transferring the energy.
 
 [00:19:47] Art Bell:  
-Okay, you know that that actually makes some sense. Thank you very much. It makes a lot of sense. And think about it for a moment. It's kind of like the idea of putting a satellite in orbit and beaming down by microwave the results of many a solar collectors, and that's eminently something we can do. I mean, it's well within the realm of the science that we know. So why not? Indeed, why not? Extract natural gas from the ground, if you can find it, and well, HAARP probably helps with that, right? Underground bunkers, tunnels, and who knows, oil, gas, and everything else too. At any rate, they find it, they bring it up, they turn it into energy, and then they beam it somewhere. Instead of actually having to transport the natural gas, they simply convert it into another form of energy, and either transport it with some a normal terrestrial route, or they do something rather exotic like beaming it on, beaming it to a satellite and back to Earth somewhere. Who knows? First time caller line, you're on the air. Hi.
+Okay, you know that that actually makes some sense. Thank you very much. It makes a lot of sense. And think about it for a moment. It's kind of like the idea of putting a satellite in orbit and beaming down by microwave the results of many a solar collectors, and that's eminently something we can do. I mean, it's well within the realm of the science that we know. So why not? Indeed, why not? Extract natural gas from the ground, if you can find it, and well, HAARP probably helps with that, right? Underground bunkers, tunnels, and who knows, oil, gas, and everything else too. At any rate, they find it, they bring it up, they turn it into energy, and then they beam it somewhere. Instead of actually having to transport the natural gas, they simply convert it into another form of energy, and either transport it with some a normal terrestrial route, or they do something rather exotic like beaming it on, beaming it to a satellite and back to Earth somewhere. Who knows? First-time caller line, you're on the air. Hi.
 
 [00:20:56] Caller 2 (Tim):  
 Hey, Art. My name's Tim. I'm calling from Mobile, Alabama.
@@ -129,28 +129,28 @@ Sure.
 I'll think about that during the break. How we could force the government into disclosure? We'll be right back.
 
 [00:22:53] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:33] Art Bell:  
 Like this music gets my blood going. I once got to introduce the Grass Roots and the Guess Who on stage up in Anchorage, Alaska. It was a blast. Anyway, good evening, everybody, or morning, whatever the case may be. I'm Art Bell, and this is Coast to Coast AM. Reminding you, tomorrow night, open lines as well, and I'm giving you a unique opportunity tonight. Lets me sift through the chaff a little bit, so to speak, to be honest with you. And here it is. Here's my idea. If you have something that absolutely, positively, absolutely must get on the air tomorrow night because it is such a compelling, interesting story, then you need to email me in the next 24 hours with a very short synopsis, enough to tempt me, and your phone number. And then we'll turn the tables, and I'll call you. So you would send such a constructed email to Art Bell at `aol.com` or Art Bell at `mindspring.com`. Art Bell at `aol.com` or Art Bell at `mindspring.com`. We will review them, pull what looks really good, and who knows? You may absolutely, positively be on the air tomorrow night. Maybe.
 
 [00:25:08] Art Bell:  
-Kirsty in Bono, Arkansas says, "Hey Art, what in the world have you got on your webcam?" At first, I thought it was a black pug on steroids advertising Milk-Bone dog chews, but it's not. What in God's name is it? Well, we don't know. It has been said to be a chupacabra, and as I said, with the illustration about it of Matthew in Tulsa, Oklahoma, it is-it's just I thought kind of cute. That is indeed the original submitted picture of a chupacabra, somewhat altered-not the picture itself, but the rest of it with the Milk-Bones and all the rest of that. I like the little caption on the bottom: "New bloodier flavor." Chupacabras are goat suckers. That's what that means in Spanish: goat sucker. And they plunge two very sharp, needle-like front teeth into the neck of the goat and drain all of its blood. And for a while in the southwest part of the U.S. and of course South America, Central America, the chupacabra was pretty wild stuff. Haven't had any recent reports, but to answer your question, Kirsty, chupa, chupacabra, chupa for short. First time caller line, you're on the air. Hello.
+Kirsty in Bono, Arkansas says, "Hey Art, what in the world have you got on your webcam? At first, I thought it was a black pug on steroids advertising Milk-Bone dog chews, but it's not. What in God's name is it?" Well, we don't know. It has been said to be a chupacabra, and as I said, with the illustration about it of Matthew in Tulsa, Oklahoma, it is- it's just, I thought, kind of cute. That is indeed the original submitted picture of a chupacabra, somewhat altered-not the picture itself, but the rest of it with the Milk-Bones and all the rest of that. I like the little caption on the bottom: "New bloodier flavor." Chupacabras are goat suckers. That's what that means in Spanish: goat sucker. And they plunge two very sharp, needle-like front teeth into the neck of the goat and drain all of its blood. And for a while in the southwest part of the U.S. and of course South America, Central America, the chupacabra was pretty wild stuff. Haven't had any recent reports, but to answer your question, Kirsty, chupa, chupacabra, chupa for short. First-time caller line, you're on the air. Hello.
 
 [00:26:34] Caller 2 (Tim):  
-Ah yes, Art. What I was wanting to know is I was wanting to get know what you thought about the government may be forced into.
+Ah yes, Art. What I was wanting to know is I was wanting to know what you thought about the government may be forced into -
 
 [00:26:42] Art Bell:  
 Oh, that's right.
 
 [00:26:43] Caller 2 (Tim):  
-Some type of disclosure.
+Some type of disclosure -
 
 [00:26:45] Art Bell:  
 Yes.
 
 [00:26:45] Caller 2 (Tim):  
-Commercialization of space flight. You got like SpaceShipOne and the Space Island Group who have got plans to go up in the next few years. They've got to record the same things that've been recorded on the STS missions and ask questions.
+From the commercialization of space flight. You got like SpaceShipOne and the Space Island Group who have got plans to go up in the next few years. They've got to record the same things that've been recorded on the STS missions and ask questions.
 
 [00:26:59] Art Bell:  
 Well, yes. If those things are really going on, then we could expect, I would think, the truth from such a private mission. However, I don't know that you know. I mean, we're going to see things perhaps flitting about in orbit or just outside the orbit of the U.S. or the U.S. the world. But still, that's not the same as going to the moon or going elsewhere. I would like something a private. Wouldn't you love to have a private spaceship go to the moon?
@@ -183,7 +183,7 @@ Why?
 Maybe one house would be fine, but when you start getting millions of houses powered by this, you'd have to ask what would happen to the Earth's magnetic field. And I thank you, Art, for the time, and I'll hang up and listen to you.
 
 [00:28:10] Art Bell:  
-All right, sir. Thank you. Well, I don't know. I think the monkey wrench in the free energy thing is that it's not real. That's the monkey wrench. If somebody would once show me even so much as a overunity gain toy, just a little toy, something that would scoot across floor and make me go, "Wow, look at that! It goes forever. It's perpetual motion. It's free energy." I would be jumping up and down, as many others would be. But I've never seen. I've heard a lot of talk. Talk is cheap. Toys, even little demo toys, apparently are not. So I remain open. Do not send me diagrams. Do not send me ideas. Send me something that demonstrates actual overunity, and I will lead the parade. I will get out front, and I will broadcast your name from here to wherever. I know I'm being a little facetious, but I've been, you know, I've just been - I don't - deluged with claims over the years, and that's all they've ever been of free energy. So I sort of toss out this challenge to anybody who thinks they've got an overunity anything. Get me an actual example of it, and I'm sure you will become very rich indeed. Wildcard line, you are on the air.
+All right, sir. Thank you. Well, I don't know. I think the monkey wrench in the free energy thing is that it's not real. That's the monkey wrench. If somebody would once show me even so much as a overunity gain toy, just a little toy, something that would scoot across floor and make me go, "Wow, look at that! It goes forever. It's perpetual motion. It's free energy." I would be jumping up and down, as many others would be. But I've never seen. I've heard a lot of talk. Talk is cheap. Toys, even little demo toys, apparently are not. So I remain open. Do not send me diagrams. Do not send me ideas. Send me something that demonstrates actual overunity, and I will lead the parade. I will get out front, and I will broadcast your name from here to wherever. I know I'm being a little facetious, but I've been, you know, I've just been - I don't know - deluged with claims over the years, and that's all they've ever been of free energy. So I sort of toss out this challenge to anybody who thinks they've got an overunity anything. Get me an actual example of it, and I'm sure you will become very rich indeed. Wildcard line, you are on the air.
 
 [00:29:38] Caller 3:  
 Thank you.
@@ -321,7 +321,7 @@ I can live on that one. I don't drink. I don't even like alcohol, so that's easy
 Number two, if you have more than three speeding tickets in a year, you're unsafe.
 
 [00:33:23] Art Bell:  
-Really? Unsafe at any speed. Unsafe at any speed is the way you phrase.
+Really? Unsafe at any speed. Unsafe at any speed is the way you would phrase it.
 
 [00:33:28] Caller 4 (Andy):  
 You're- you're unsafe getting that many tickets, so you're a high risk. Or-
@@ -438,7 +438,7 @@ Yes, I'm calling from Central Manitoba in Canada.
 Wow. Okay.
 
 [00:38:34] Caller 6:  
-And I get your channel just very once in a while. I can pick you up, but I do listen to you when I get the opportunity.
+And I get your channel just every once in a while. I can pick you up, but I do listen to you when I get the opportunity.
 
 [00:38:41] Art Bell:  
 Uh huh.
@@ -519,7 +519,7 @@ Oh, I'm so glad you did. You know, somebody sent me a fast blast a little while 
 Well, and you know he uses the same Streamlink service to listen on the internet that you do. It's the same login page for the password, so you could really make a mistake. You know, he on his website he has a clip posted that apparently is of you on your show, like saying how much you like him. So is that really you?
 
 [00:41:45] Art Bell:  
-Oh, absolutely. I think.
+Oh, absolutely. I think -
 
 [00:41:46] Caller 7 (Jim):  
 Oh, great.
@@ -543,7 +543,7 @@ Why would you want to do that?
 Oh, just it's just kind of cool. You know, it's been like eight years. It's been it was so long ago when you let somebody. You know, I know it's kind of stupid. I agree, but it's been such a long time. I'd be like a throwback.
 
 [00:42:19] Art Bell:  
-Well, it's almost passé. But
+Well, it's almost passé. But -
 
 [00:42:24] Caller 7 (Jim):  
 Well, that's true.
@@ -570,7 +570,7 @@ Okay, great. And then tell us about the Levitron. But here it is. Thanks, man. Y
 Goodbye. So there you have it-the first in well nearly eight years-a medical bong hit right here on Coast to Coast AM. My God! And you ask why we fear open lines? Coming tomorrow night. Don't forget, get that email to me, Art Bell at AOL dot com or Art Bell Mindspring dot com. Charles Seife is coming up. We're going to talk about all kinds of interesting way out type things, other dimensions, and what have you. If you'll just stay right where you are, I'm Art Bell in the darkness, which is where we do our best work.
 
 [00:45:00] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:42] Art Bell:  
 It is. Good morning, everybody. Coming now, Charles Seife. That's S E I F E, but pronounced Seife, I believe. Charles Seife is a writer for Science Magazine, where he covers physics and cosmology. He is the author of Zero: The Biography of a Dangerous Idea, and Alpha and Omega: The Search for the Beginning and End of the Universe. Prior to his involvement with science journalism, he was a mathematician. He received his undergraduate degree from Princeton, an MS from the Yale Mathematics Department. In addition, Charles attended Columbia Journalism School and is a member of the National Association of Science Writers. Charles Seife in a moment.
@@ -630,13 +630,13 @@ Yes.
 That is blowing the universe apart. It looks like we are living at precisely the moment where dark energy takes over, where it begins to dominate over gravity, and instead of slowing down this expansion, where the expansion gets tardier and tardier, it turns out that this dark energy is making the universe expand ever faster. It was a totally unexpected finding, just as unexpected as if you had tossed a ball into air and found it zooming higher and higher into the sky, rather than coming back to Earth.
 
 [00:50:35] Art Bell:  
-This is very upsetting. The universe losing it, in effect, just getting out there at the end of the stretch of the rubber band, and well,
+This is very upsetting. The universe losing it, in effect, just getting out there at the end of the stretch of the rubber band, and well -
 
 [00:50:45] Charles Seife:  
-Well, it's it. We the universe ends either way-a big crunch. Everything would have to get hotter and hotter. The stars would come closer together, and the sky would glow hot at night, and that would be a death to life as surely as this ever increasing expansion, where everything gets colder and colder, and the stars we count one by one.
+Well, it's it. We - the universe ends either way. A big crunch. Everything would have to get hotter and hotter. The stars would come closer together, and the sky would glow hot at night, and that would be a death to life as surely as this ever-increasing expansion, where everything gets colder and colder, and the stars wink out one by one.
 
 [00:51:09] Art Bell:  
-That's the current general conventional wisdom, right? That it everything will, but there was something you said that really upset me. I was willing to accept the it'll get gradually colder and colder and colder, and everything farther away until there's nothing left in the night sky except that very near by us, everything else gone. But that would be so far in the distant future. And what you said was kind of upsetting. We're at a moment where the universe might be losing it, or kind of a special. See, I didn't think there was going to be like a throwing a switch kind of deal.
+That's the current general conventional wisdom, right? That it - everything will, but there was something you said that really upset me. I was willing to accept the it'll get gradually colder and colder and colder, and everything farther away until there's nothing left in the night sky except that very near by us, everything else gone. But that would be so far in the distant future. And what you said was kind of upsetting. We're at a moment where the universe might be losing it, or kind of a special. See, I didn't think there was going to be like a throwing a switch kind of deal.
 
 [00:51:41] Charles Seife:  
 It's not so sudden. I mean, these changes take place over billions of years, but we are apparently at what's called an inflection point, where things do change. It's not like flicking a switch. Although there is a theory that came out in the past couple of years, I believe it was Marc Kamionkowski and a bunch of other physicists who came up with the idea of a big rip.
@@ -654,7 +654,7 @@ Doesn't sound good either.
 That at some point it's possible that if dark energy has certain properties, it dominates so much that it tears everything apart. First, galaxies fly apart. Then, solar systems fly apart. Then, planets. Then the stars, and then even the atoms.
 
 [00:52:24] Art Bell:  
-When you say fly apart,
+When you say fly apart?
 
 [00:52:27] Charles Seife:  
 They're held together by forces. Solar systems and galaxies are held together by gravity. Atoms are held together by what's called the strong force. But if dark energy grows stronger and stronger and stronger, the repulsive action of dark energy might be stronger than gravity and even the strong force.
@@ -786,7 +786,7 @@ Oh, they would.
 For those who aren't familiar, zero-point energy has to do with the fact that at every point in space, even in the deepest vacuum, particles and antiparticles are being created and destroyed. And if you set up an experiment in the right way, you can actually cause those particles to move things around. In 1996, experimenters at the University of Washington showed that this zero-point energy, this force of nothing, essentially, could move metal plates.
 
 [01:01:09] Art Bell:  
-That's really a misnomer, though. It's not a force of nothing, is it? It is a there can't be a force of nothing.
+That's really a misnomer, though. It's not a force of nothing, is it? It is a - there can't be a force of nothing.
 
 [01:01:17] Charles Seife:  
 Well, it's a force you can't get rid of it. It's even in the deepest vacuum, you pump out every particle in a box.
@@ -864,19 +864,25 @@ Son of a gun. Oh, oh, and the patent office hasn't either.
 Nope.
 
 [01:04:53] Art Bell:  
-Gee, now there's some people who would probably argue with that, and they'll send all kinds of. Have you examined all the patents claiming?
+Gee, now there's some people who would probably argue with that, and they'll send all kinds of - Have you examined all the patents claiming?
 
 [01:05:00] Charles Seife:  
-I have looked at some of them, yes. And not a one. Not a one. There's a couple of claims that they say they do, but they don't have working devices.
+I have looked at some of them, yes.
+
+[01:05:01] Art Bell:  
+And not a one?
+
+[01:05:02] Charles Seife:  
+Not a one. There's a couple of claims that they say they do, but they don't have working devices.
 
 [01:05:10] Art Bell:  
 Hold it right there, Charles. In the nighttime, this is Coast to Coast AM.
 
 [01:06:45] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:27] Art Bell:  
-We're doomed. I always knew it. We're doomed. Absolutely. One day we're going to wake up, and it... Well, we're not going to wake up. One day, everything-us, the planet, the trees, the birds-everything, like that, gone, just like it was never here. That's something to try and wrap your mind around. The way it may end one day, when dark energy makes its final snappy push, and that's it, baby-we're gone.
+We're doomed. I always knew it. We're doomed. Absolutely. One day we're going to wake up, and it... Well, we're not going to wake up. One day, everything-us, the planet, the trees, the birds-everything, like that, gone, just like it was never here. That's something to try and wrap your mind around. The way it may end one day, when dark energy makes its final snappy push, and that's it, baby - we're gone.
 
 [01:08:17] Art Bell:  
 Charles Seife is my guest, well credentialed indeed to be speaking of these matters, and inevitably you get this kind of response. Here is something from my computer, directly from my computer, from Milton in Columbia, South Carolina. Art, ask him about Tom Bearden's patents. 803-331-8059. Charles, have you examined the patents of Tom Bearden and some others?
@@ -885,10 +891,10 @@ Charles Seife is my guest, well credentialed indeed to be speaking of these matt
 The name rings a bell, and I think I did a number of years ago. I think he was one of the people who was attending this controversial DOE conference a number of years ago, but I can't say I remember that patent in particular.
 
 [01:08:59] Art Bell:  
-But generally, you've studied these patents and find
+But generally, you've studied these patents and find -
 
 [01:09:02] Charles Seife:  
-Yes that they usually have a flaw that they will make claims and nominally the patent office has a rule that if you have a overunity device you have to provide a working model.
+Yes, that they usually have a flaw that they will make claims and nominally the patent office has a rule that if you have an overunity device you have to provide a working model.
 
 [01:09:18] Art Bell:  
 I like that.
@@ -897,7 +903,7 @@ I like that.
 But it seems not to have been followed strictly all the time, and a couple slip in.
 
 [01:09:26] Art Bell:  
-Oh,
+Oh.
 
 [01:09:27] Charles Seife:  
 So yeah, it's like you. I'll believe it when I see it, and there's some pretty powerful physical laws that say it's not going to happen.
@@ -963,7 +969,7 @@ All of a sudden, it just-
 Nobody can grasp that. There cannot be nothing.
 
 [01:16:33] Charles Seife:  
-Well,
+Well -
 
 [01:16:34] Art Bell:  
 That in itself is something.
@@ -1050,7 +1056,7 @@ And the other.
 And the other was that these you have these pre-existing world sheets, membranes smacking into each other. That's the ekpyrotic universe.
 
 [01:20:58] Art Bell:  
-Okay. Then we go back to this. I think I read it just before you came on. This thing where Gary asks, "Are there why are dimensions extra? Did the universe only come equipped with standard options when it was created? In other words, three dimensions?"
+Okay. Then we go back to this. I think I read it just before you came on. This thing where Gary asks, "Are there - why are dimensions extra? Did the universe only come equipped with standard options when it was created? In other words, three dimensions?"
 
 [01:21:16] Charles Seife:  
 Well, it's if you look around your room, you can stick your arm out in three mutually exclusive directions. You can stick it out front, back, left, right, or up, down.
@@ -1083,7 +1089,7 @@ It's very, very difficult. Mathematicians have some angles in. They have some wa
 Well, it's almost sound. It almost sounds ridiculous. Different levels of infinity. How could that possibly be? The moment you get to a level of infinity, that's it.
 
 [01:24:29] Charles Seife:  
-Well, there are in fact infinities bigger than other infinities, bigger than other infinities, and there's an infinity of infinities. He mathematically proved it. This is incontrovertible fact. So long as you believe the axioms of mathematics, this is true. The difference between the number line one, two, three, four, five, six, all the natural numbers. That's one level of infinity. All those numbers are infinite. But if you take the full real line, all the decimal numbers, all the irrational numbers, pi, square root of two, add those, that's a higher level of infinity than just one, two, three, four, five, six, seven, eight, nine. It's really hard to grasp, but it's all true. And once you've worked with it for a while, it's almost as if there's no other way it could be. It makes perfect sense. And in fact,
+Well, there are in fact infinities bigger than other infinities, bigger than other infinities, and there's an infinity of infinities. He mathematically proved it. This is incontrovertible fact. So long as you believe the axioms of mathematics, this is true. The difference between the number line one, two, three, four, five, six, all the natural numbers. That's one level of infinity. All those numbers are infinite. But if you take the full real line, all the decimal numbers, all the irrational numbers, pi, square root of two, add those, that's a higher level of infinity than just one, two, three, four, five, six, seven, eight, nine. It's really hard to grasp, but it's all true. And once you've worked with it for a while, it's almost as if there's no other way it could be. It makes perfect sense. And in fact -
 
 [01:25:25] Art Bell:  
 It makes perfect sense? So you're saying a mathematician can get so comfortable with the concept that, as you put it, it makes perfect sense because it certainly doesn't to me.
@@ -1095,13 +1101,13 @@ Yes, it's actually not too difficult. It's you just need a few minutes with some
 Be a good book title, Exploring Infinity.
 
 [01:26:00] Charles Seife:  
-Yes, and there was last year, I think David Foster Wallace, the famed novelist, wrote a book about infinity. Also, there's lots of people who are very interested in it, and scientists are interested in it too because infinities crop up in their equations all the time, usually causes problems.
+Yes, and there was last year, I think David Foster Wallace, the famed novelist, wrote a book about infinity. Also, there's lots of people who are very interested in it, and scientists are interested in it too because infinities crop up in their equations all the time. It usually causes problems.
 
 [01:26:20] Art Bell:  
 Well, I suppose if they stop to actually think about it, which you're suggesting they really don't, they just accept the numbers and they become satisfied from the math angle, and they don't contemplate the other problems associated with it. Hold on, Charles, we're at the top of the hour. Charles Seife is my guest, and we're talking about things that, well, it's a little difficult to get your mind wrapped around some of them, like infinity. During the break, let's have everybody think as much as they're able about infinity-something with no end ever. Unlike our universe, apparently, which, well, could be at a turning point.
 
 [01:28:53] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:34] Art Bell:  
 In the presence of Charles Seife this night, and Charles and I are going to have quite a conversation in a moment because you know, over the years, many years now, I have interviewed some of the best minds in America, best scientific minds certainly, mathematicians, people like Charles, and of course Michio, and many more. Over the years, and there's one thing I found, and that is that when you really pin these guys down, and I mean, you really pin them down. They don't believe in God. They don't believe in God. That's all. The theoretical physicists, the mathematicians, the astronomers, the scientists in general don't believe in God. Some will, when asked the question, of course, sort of hedge around a little bit and allowing for at least the possibility of it. I think more to satisfy some listeners than because of their own belief. But by and large, it's true. Most scientists don't believe in God. And you know, when you get things like the Big Bang and all that was coming from that which is so small it can't even scientifically yet be detected. I mean, that's quite a story. You know, quite a fish story. Even with all the evidence of the energy and all the rest of it, it's quite a story. This big bang and this infinity that we're asked to consider, something that goes on forever. All of this is quite a bit to consider, and still at the same time be able to reject the concept of a god, a controlling entity, a creation force, a creation force to be able to reject that. Now, in a moment, we'll ask about that. Remember the movie Contact with Jodie Foster, Charles?
@@ -1248,7 +1254,7 @@ So we're always told, yes, but I think the whole concept of HAARP is like a very
 Yes, and I remember some of the early reports. I remember reading a very funny article talking about how HAARP was causing caribou to walk backwards.
 
 [01:40:54] Art Bell:  
-Yeah, well,
+Yeah, well -
 
 [01:40:56] Charles Seife:  
 It was. I tend not to believe that, but it's just whenever you have a shroud of secrecy around a project, you always get a lot more worries than are necessary, even though there might be some worries to them. Like the there was a project, I think, in the Midwest somewhere to signal submarines, and they would have a low-frequency signal that submarines could hear out in the ocean. Again, I'm only dimly remembering this, but some people thought that this was responsible for the Taos Hum and had other much more sinister purposes than they actually were for.
@@ -1287,7 +1293,7 @@ They've observed it. They've in NIST in Colorado, I believe, a number of years a
 IBM did something with light or something. I can't recall.
 
 [01:43:12] Charles Seife:  
-IBM, I think, did a teleportation thing not so long.
+IBM, I think, did a teleportation thing not so long ago.
 
 [01:43:15] Art Bell:  
 That's it. Well, that's essentially for an instant, at least. It doesn't mean the object is here and there.
@@ -1311,7 +1317,7 @@ And David Deutsch thinks that by positing parallel universes, you can explain al
 Why doesn't this explain telepathy or something like that? In other words, a thought simultaneously occurring to two minds on opposite sides of the planet, just as an example.
 
 [01:44:35] Charles Seife:  
-Well, in fact, a number of people are trying to figure out whether entanglement is related to telepathy. There is a foundation in Switzerland made created by banker Marcel Odier, and the Odier Foundation funded a number of really good experiments, really good scientific experiments that went in peer review journals, having to do with teleportation and entanglement.
+Well, in fact, a number of people are trying to figure out whether entanglement is related to telepathy. There is a foundation in Switzerland made created by banker Marcel Odier, and the Odier Foundation funded a number of really good experiments, really good scientific experiments that went in peer-reviewed journals, having to do with teleportation and entanglement.
 
 [01:45:00] Art Bell:  
 All right. Even more fascinating one might be that experiment. The experiments going on now at Princeton.
@@ -1359,7 +1365,7 @@ That's a big problem because science always relies upon transparency and repeata
 Well, I'm sure it'll go to that, but I mean, what they have done is absolutely astounding. It really is astounding. There was another recent one, I believe, just prior to the tsunami, and of course, the interesting thing is the time involved. The fact that this, if it's real, this seems to be registering prior to the events, which means there's something traveling in the fourth dimension. I think. Hold on, we're at the bottom of the hour already. Charles Seife is my guest. I'm Art Bell.
 
 [01:50:19] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:00] Art Bell:  
 Good morning, everybody. Charles Seife is my guest, and by the way, yes, he has a book, Alpha. Actually, a couple of them, Alpha and Omega: The Search for the Beginning and End of the Universe, as well as Zero. That's a good title for a book. Zero: The Biography of a Dangerous Idea. Indeed, dangerous. We'll be right back. I don't know. When you start talking about things like quantum entanglement and the fourth dimension, perhaps being time. Then it seems to me that if there is something to what they appear to be discovering at Princeton, that all fits in quite comfortably.
@@ -1404,10 +1410,10 @@ Well, okay. So, can our telescopes have our telescopes broken the 15 billion yea
 Well, actually, this cosmic background radiation, which comes from all parts of the universe, is like a cage of fire. It's really is the earliest light that we see from the era of the Big Bang.
 
 [01:54:55] Art Bell:  
-So wait a minute. I need to understand this. You're saying there is something beyond that 15 billion year mark. There is radiation. There's
+So wait a minute. I need to understand this. You're saying there is something beyond that 15 billion year mark. There is radiation. There's -
 
 [01:55:04] Charles Seife:  
-There is radiation that 13.7 billion years ago is when the Big Bang was, and about 300,000 to 400,000 years after that, for the for those 300,000 to 400,000 years, the universe was a seething ball of plasma that was just glowing, and that glow is what the cosmic background radiation is. After about 370,000 years after the Big Bang, the plasma cooled, condensed, and that light flowed free, and in all directions of the sky, the entire universe was this ball of glowing plasma, and from every point in the universe.
+There is radiation that 13.7 billion years ago is when the Big Bang was, and about 300,000 to 400,000 years after that, for those 300,000 to 400,000 years, the universe was a seething ball of plasma that was just glowing, and that glow is what the cosmic background radiation is. After about 370,000 years after the Big Bang, the plasma cooled, condensed, and that light flowed free, and in all directions of the sky, the entire universe was this ball of glowing plasma, and from every point in the universe.
 
 [01:55:46] Art Bell:  
 You mean almost like somebody said, "Let there be light."
@@ -1416,7 +1422,7 @@ You mean almost like somebody said, "Let there be light."
 Exactly. It really is almost like a creation moment. All of a sudden, bang!
 
 [01:55:54] Art Bell:  
-Life, a creation moment.
+Light flows free.
 
 [01:55:56] Charles Seife:  
 Yeah. Pardon me. And so, the best you can do with standard telescopes is see back to about 370,000 years after the Big Bang.
@@ -1431,7 +1437,7 @@ No.
 No?
 
 [01:56:15] Charles Seife:  
-Other than these spots, these overdensities and underdensities. There's no,
+Other than these spots, these overdensities and underdensities. There's no -
 
 [01:56:20] Art Bell:  
 But basically just empty space.
@@ -1497,7 +1503,7 @@ I don't think so. Actually, I think there are some absolute geniuses working the
 Very interesting.
 
 [02:03:49] Charles Seife:  
-May not be the same person who both. But in fact, there were mathematicians like Poincaré who are poking around the edges of what Einstein finally discovered.
+It may not be the same person who did both. But in fact, there were mathematicians like Poincaré who are poking around the edges of what Einstein finally discovered.
 
 [02:04:00] Art Bell:  
 Do we have anybody today that you're aware of who is getting close to the theory of everything-that one equation?
@@ -1593,7 +1599,7 @@ Well, dark matter is going to be part of a unifying theorem, and in fact, the ca
 All right, hold it right there. We're at the top of the hour. Charles Seife is my guest, and when we come back, it's going to be up to all of you. This is the kind of guy who you can look at straight in the eye and ask, "How high is the sky?" and he'll proffer an answer. So it should be interesting. Lots of questions. Lots and lots of questions. I'm sure you've got them. You know the numbers. Here we are.
 
 [02:12:28] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:09] Art Bell:  
 Infinity rocks, and so does Charles Seife, and he'll be back in just a moment with all of you and your questions, and I'm sure they rock too. Charles, before I forget, you're such a gracious guest. Some guests get on here and all they do is plug their book for three hours. What was in my book? My book. Consult my book. You haven't done that. That's good. But you do have books, and I do want you to plug them. So, which is the newer of the two? They never tell me here.
@@ -1608,7 +1614,7 @@ The Search for the Beginning and End of the Universe. Right.
 Yes, and that's actually most of the discussion we've had tonight.
 
 [02:14:04] Art Bell:  
-And that's available. I would assume `Amazon.com` and those kind of places.
+And that's available. I would assume `amazon.com` and those kind of places.
 
 [02:14:08] Charles Seife:  
 And better outlets everywhere.
@@ -1716,7 +1722,7 @@ How would it have shaped up in size with the LHC?
 It was bigger than the LHC, and in fact, we would have been getting the first results about now. We would have we would pretty much know right now the particle for dark matter. It's really a shame on some levels. There was I think it came to a vote the same day that the International Space Station came to a vote.
 
 [02:18:42] Art Bell:  
-Okay,
+Okay.
 
 [02:18:42] Charles Seife:  
 The ISS survived, and the SSC died.
@@ -1794,7 +1800,7 @@ Well, and infinity is actually a place where they collide the most. In fact, not
 Yes, indeed.
 
 [02:22:02] Charles Seife:  
-So, Eastern religions, Hinduism in particular, and Buddhism don't have the same problem with infinity and with nothingness. And so, I believe that those cultures were able to embrace zero and use it considerably earlier than the West did. So
+So, Eastern religions, Hinduism in particular, and Buddhism don't have the same problem with infinity and with nothingness. And so, I believe that those cultures were able to embrace zero and use it considerably earlier than the West did. So -
 
 [02:22:23] Art Bell:  
 That's fascinating. It really is fascinating, folks. Listen to what he just said: that the Eastern religions had much less difficulty with the concept of zero, with the concept of infinity, and so they moved forward while we hit sort of a wall in many cases. Is that about right?
@@ -1839,7 +1845,7 @@ That is very possible, and in fact, some variants of what we referred to earlier
 Well, isn't that interesting? You know, there are so many people out there who would say something about his many houses.
 
 [02:25:06] Charles Seife:  
-Ah,
+Ah.
 
 [02:25:07] Art Bell:  
 Uh huh, uh huh.
@@ -1851,7 +1857,7 @@ Yes. Well, there's an infinity of them.
 East of the Rockies, you're on the air with Charles Seife. Hi.
 
 [02:25:16] Caller 10 (Tim):  
-Hi, Art. How are you? Tim in St. Louis?
+Hi, Art. How are you? Tim in St. Louis.
 
 [02:25:18] Art Bell:  
 Yes, sir.
@@ -1890,7 +1896,7 @@ I think that's a no.
 No? And he doesn't believe in...
 
 [02:27:31] Art Bell:  
-Well, I don't want to answer for you, Charles, but you essentially did acknowledge earlier
+Well, I don't want to answer for you, Charles, but you essentially did acknowledge earlier -
 
 [02:27:36] Charles Seife:  
 That's correct. I do not believe.
@@ -1905,7 +1911,7 @@ No, I do not.
 So explain why there's all these different nationalities. If we, if it was a Big Bang, wouldn't we just be all one type of person?
 
 [02:27:49] Charles Seife:  
-Okay, not necessarily. It's just as the galaxy, every galaxy is different. The as the Big Bang happens, the quantum fluctuations cause very minute differences in different places, and as the universe expanded, those differences caused great differences in galaxies and galaxy clusters, and that's why the Milky Way galaxy doesn't look like a galaxy many billions of years away. So, if there's differences on that level, there can certainly be differences on levels of organisms and peoples and nations and languages. As the Earth evolves, those differences can evolve also. Things might start off from one organism and branch out into many different types.
+Okay, not necessarily. It's just as the galaxy, every galaxy is different. The - as the Big Bang happens, the quantum fluctuations cause very minute differences in different places, and as the universe expanded, those differences caused great differences in galaxies and galaxy clusters, and that's why the Milky Way galaxy doesn't look like a galaxy many billions of years away. So, if there's differences on that level, there can certainly be differences on levels of organisms and peoples and nations and languages. As the Earth evolves, those differences can evolve also. Things might start off from one organism and branch out into many different types.
 
 [02:28:42] Art Bell:  
 Charles, what do you say to those people who say, "Well, the proof is all around me. The proof of God, that is, Charles. My gosh, look at it. Everything on this Earth is exactly the way it needs to be for man to flourish, and much of it on very tiny margins, indeed. Of you know, different temperatures, for example, and why certain species will just die and go away, and so everything has to be just so exactly perfect for man to be here, and it is that exactly perfect."
@@ -1923,7 +1929,7 @@ It does. It does because if things are too perfect, then you have to ask why did
 Yes, you do.
 
 [02:29:32] Charles Seife:  
-And the mechanism that many scientists have used to explain this is something called the anthropic principle. It's not entirely satisfying, but it basically says that things are the way they are. They have to. The universe can sustain life because if they weren't that way,
+And the mechanism that many scientists have used to explain this is something called the anthropic principle. It's not entirely satisfying, but it basically says that things are the way they are. They have to. The universe can sustain life because if they weren't that way -
 
 [02:29:52] Art Bell:  
 We wouldn't be here.
@@ -1935,7 +1941,7 @@ We wouldn't be here to wonder about it. In the same way, like the very fact of y
 Yes, but it was a real warrior that was me that made it.
 
 [02:30:16] Charles Seife:  
-Yes, but do you need to explain why that one of a hundred million reached that egg? It just did, and it happened to be you, Art Bell. And had that not been that one sperm that hit your that egg, I wouldn't be sitting here chatting with Art Bell, and I might be chatting with another talk host wondering about similar things and wondering why it's not Artina Bellina somewhere. So it you always have to condition your thoughts upon the precondition that you're already here, wondering about these things. Again, it's not very satisfying.
+Yes, but do you need to explain why that one of a hundred million reached that egg? It just did, and it happened to be you, Art Bell. And had that not been that one sperm that hit your - that egg, I wouldn't be sitting here chatting with Art Bell, and I might be chatting with another talk host wondering about similar things and wondering why it's not Artina Bellina somewhere. So it you always have to condition your thoughts upon the precondition that you're already here, wondering about these things. Again, it's not very satisfying.
 
 [02:30:58] Art Bell:  
 No, it's not satisfying at all.
@@ -1953,7 +1959,7 @@ Yes, it could. Absolutely, it could just be a monumental coincidence, and that w
 Fascinating stuff. All right, what I want you to do is hold tight. We're once again at the bottom of the hour. Charles Seife is my guest, and he wrote "Alpha and Omega: The Search for the Beginning and End of the Universe." Zero: The Biography of a Dangerous Idea. And I knew it, boy, I knew it. My me as a sperm, I was like a Navy SEAL. You know, I stormed ashore, and I created. That was me. We'll be right back.
 
 [02:34:07] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:49] Art Bell:  
 It is good morning, everybody. And while all lines ring off the hook here for Charles Seife, I want to remind you tomorrow night we have four open air hours. And what I'm suggesting this night is that those of you who have something that you absolutely, positively must get on the air because your story is so provocative, so dramatic, so engrossing that it just has to make it on to air, then you can email me with a short, very short, little sort of a encapsulation of what you're going to say or want to say, and include your phone number. Send that to Art Bell at `aol.com` or Art Bell. That's A R T B E L L at `mindspring.com`. And if you have intrigued me, then in all likelihood, you will be on the air tomorrow night. And now, once again, here's Charles Seife. Welcome back, Charles.
@@ -1986,7 +1992,7 @@ So LHC isn't going to do that trick.
 No, no, it is not. So it could be that we have a consistent theory, but are unable to test it, and that would be an end of science in some sense. Because if you have this theory and can't test it, it becomes philosophy.
 
 [02:37:26] Art Bell:  
-First time caller line, you're on the air with Charles Seife. Hi.
+First-time caller line, you're on the air with Charles Seife. Hi.
 
 [02:37:30] Caller 12:  
 Hello, Art. Hello, Charles.
@@ -2106,7 +2112,7 @@ Well, the second part of the thing about the relativity is that it doesn't matte
 Well, I think his point was as measured from Earth only, or would the measurements as made on Jupiter be different?
 
 [02:43:13] Charles Seife:  
-It would be exactly the same. That's what's so interesting about the speed of light in relativity. No matter how you're moving, no matter what you're doing,
+It would be exactly the same. That's what's so interesting about the speed of light in relativity. No matter how you're moving, no matter what you're doing -
 
 [02:43:22] Art Bell:  
 It's a constant.
@@ -2154,7 +2160,7 @@ What it does is you take all these probabilities and multiply them together. And
 So you tend to believe there is probably not other intelligent life out there.
 
 [02:45:53] Charles Seife:  
-I think there might be. I suspect that the probability of our ever encountering one of these intelligence civilizations is pretty slim. But I'm agnostic about it. I mean, I'd love to see it. I would absolutely love to see it.
+I think there might be. I suspect that the probability of our ever encountering one of these intelligent civilizations is pretty slim. But I'm agnostic about it. I mean, I'd love to see it. I would absolutely love to see it.
 
 [02:46:06] Art Bell:  
 Would it surprise you?
@@ -2196,7 +2202,7 @@ Well, it could, but I just I think that too often, I think that people like what
 And so your question is?
 
 [02:47:54] Caller 15:  
-Well, I it's not really a question. It's just a comment that you know I think that too often we just hear too many people saying, you know, there is no God because he can't be proven scientifically. And I
+Well, I it's not really a question. It's just a comment that you know I think that too often we just hear too many people saying, you know, there is no God because he can't be proven scientifically. And I -
 
 [02:48:08] Art Bell:  
 Well, and your response to that is?
@@ -2250,7 +2256,7 @@ Is that what he finally said? It doesn't matter.
 Yeah, all velocities are created equal.
 
 [02:50:47] Art Bell:  
-First time caller line, you're on the air with Charles Seife. Good morning.
+First-time caller line, you're on the air with Charles Seife. Good morning.
 
 [02:50:52] Caller 17:  
 Hi. How you doing?
@@ -2274,7 +2280,7 @@ Right. So, I mean, do they have ideas on you know how they could accomplish this
 All right. Let's go with that. In other words, could man ever, in your opinion, travel at or greater than the speed of light?
 
 [02:51:28] Charles Seife:  
-There is a theoretical possibility that could happen. You might have heard of things called wormholes. These are
+There is a theoretical possibility that could happen. You might have heard of things called wormholes. These are -
 
 [02:51:36] Art Bell:  
 Back to Contact, right?
@@ -2310,7 +2316,7 @@ Well, I had a blast.
 All right, then we will do it again, my friend. Thank you.
 
 [02:53:35] Charles Seife:  
-Well, thank you,
+Well, thank you.
 
 [02:53:36] Art Bell:  
 And good night.
