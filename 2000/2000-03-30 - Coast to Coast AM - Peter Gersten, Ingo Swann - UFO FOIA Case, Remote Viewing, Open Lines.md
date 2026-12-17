@@ -265,7 +265,7 @@ Oh, that's really interesting. Well, that was a self-serving term. You know, the
 [00:19:18] Art Bell:  
 Ah, interesting. Peter, hold on. Bottom of the hour. We'll be right back. Peter Gersten, our nation's only UFO attorney, is here, and we'll delve into this a little further. The spirit of FOIA. I like that. The spirit. I wonder what the spirit of FOIA really is. I'm Art Bell, and we'll be right
 
-[00:20:34] Ross Mitchell:  
+[00:20:34] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
 
 [00:21:05] Art Bell:  
@@ -1765,7 +1765,7 @@ Yes, it is.
 [02:16:11] Art Bell:  
 Yeah. Ingo, hold on. We're at the bottom of the hour. We'll be right back. Ingo Swann is my guest. Good morning from the high desert. This is Coast to Coast AM.
 
-[02:17:15] Ross Mitchell:  
+[02:17:15] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:17:51] Art Bell:  
