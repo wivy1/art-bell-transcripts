@@ -1832,10 +1832,10 @@ You wouldn't lust to be the first or or the person known. I would be
 Absolutely be curious about Area 51 and be interested, but not to the point where I would break the law to find out. But many years ago, that was different. That was a different Kevin. I certainly would have just because I would be so curious, and it would outweigh the fear.
 
 [02:15:15] Art Bell:  
-How old are you
+How old are you now?
 
 [02:15:16] Kevin Mitnick:  
-Now? Forty-one.
+Forty-one.
 
 [02:15:17] Art Bell:  
 Forty-one. So you're becoming progressively conservative.
