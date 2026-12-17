@@ -297,8 +297,8 @@ Peace worldwide tomorrow.
 [00:42:05] Art Bell:  
 Ah, peace. All right. Well, sure. There's nothing wrong with that. But that too is a pretty tall order. Peace, that is to say, a very tall order. All right. Coming up in a moment is a very, very, very bright guy. His name is Sir Charles Shults III, and he really is a fascinating guy. He's made some discoveries about some photographs that NASA ostensibly re, well, released recently, and it's his contention that they might not be all they're cracked up to be. From the high desert, I'm Art Bell.
 
-[00:44:25] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:44:25] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:07] Art Bell:  
 Oh, it's very interesting, isn't it? When we begin getting that many calls, just in an open line session, one hour on the price of gasoline and energy, and worry about the whole thing. That means the public is beginning to wake up a little bit. Louise in Grover Beach, California, fast blasts me the following. She says, "Hey Art, we need an energy X Prize." Well, hey Louise, that's a pretty good idea, an energy X Prize. Perhaps ten million dollars coughed up by somebody who would come up with a provable free energy source, or if not free energy, then close enough as to change the likely outcome if we run out of oil, which it appears we're in the process of doing. Yeah, we could use a little race like that, kind of like the space race, huh? Only here on Earth, with our own hides at stake. Sounds like a good idea to me. Coming up in a moment is Sir Charles Shults III. Sir Charles Shults worked at Martin Marietta Aerospace for ten years on weapon systems and computer-based automated test equipment. He wrote the nuclear EMP test software for the Pershing II missile system. Worked on Patriot, the Copperhead Tank Killer, and Advanced Attack Helicopters Systems. Wow, he has performed research under grant on nuclear fusion. Was knighted and received a long-term grant for his present research in robotics and artificial intelligence. One of my favorite topics. He has written many technical publications, magazines, articles on space, astronomy, the atmosphere, space resource development. In addition, Sir Charles has also appeared on several TV and radio programs. This being definitely one of them. In a moment, he'll be here. Sir Charles Shults has been on the program previously. He's a brilliant fellow, and if you'll go to `coasttocoastam.com` and click on his name, you will then be escorted electronically to his website, where among other things, you will see pictures taken on Mars of what amount to sand dollars. They are sand dollars. I think it's almost well, I guess not irrefutable, but it appears very close to irrefutable evidence. And he may say he may use that word. I don't know that there was life on Mars. The discovery of life that had been on Mars, without nearly any question. I suppose there's always a little question when you're not actually there. But aside from that, the photographic evidence appears to be almost airtight. Sir Charles, welcome back to the program.
@@ -489,7 +489,7 @@ Well, I don't know, and they have not yet admitted that the geysers are there, a
 [01:03:59] Art Bell:  
 All right, hold tight, Sir Charles Shults is my guest. Recent water activity, geysers. Let's think about that. Why would NASA want to hide that? To the degree they'd actually change photographs. That's the allegation made by Sir Charles Shults. He's my guest. This is going to be a very, very interesting morning if you don't touch that dial.
 
-[01:05:54] Ross Mitchell:  
+[01:05:54] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:35] Art Bell:  
@@ -711,7 +711,7 @@ Yes, he basically said more or less that the government had alien hardware stash
 [01:25:35] Art Bell:  
 Yeah, one of the men who walked upon the moon is saying that, and the astronauts are saying a lot more too if you listen very carefully. Even Neil Armstrong has said things intended to get the real thinkers out there energized and really thinking. From the high desert, in the midst of the darkness, I'm Art Bell.
 
-[01:26:34] Ross Mitchell:  
+[01:26:34] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:36] Art Bell:  
@@ -1254,7 +1254,7 @@ Once that was accomplished, and they didn't see that there was any particular di
 [02:08:13] Art Bell:  
 Well, you're certainly right about this generation being very space centric. I mean, space everything, video games, movies, the whole culture, and yet the reality of what's happening, other than this recent incredible move by Burt Rutan and company, everything else has sort of been sitting in place or rotting in place, if you will, with respect to our effort to get to space. I don't know. It's a mystery to me. I'm Art Bell.
 
-[02:10:14] Ross Mitchell:  
+[02:10:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:55] Art Bell:  
@@ -1527,7 +1527,7 @@ And he felt that it could explain some of the odd things we observe in the weath
 [02:29:50] Art Bell:  
 Wow, absolutely fascinating all the way around. Well, if you're ever getting in the mood to, oh I don't know, find out what's going on over here at my little antenna farm, you'd certainly be welcome. And anybody else, I guess, who would have the appropriate test gear. The whole thing is absolutely fascinating, and it's real. It's just that I don't know what it means. Sir Charles Shults III is my guest. If you have questions for him, that's why we're here.
 
-[02:31:27] Ross Mitchell:  
+[02:31:27] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:10] Art Bell:  
