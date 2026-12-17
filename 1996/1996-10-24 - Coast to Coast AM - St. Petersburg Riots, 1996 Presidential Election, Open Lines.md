@@ -1549,10 +1549,10 @@ Hi, Denise.
 Hi there. Well, I'm a former research immunologist, and talking about you know these mutant frogs or whatever, and I really think they probably know what's causing it. I mean, there's a list of they're called for tetradomor terogens that mutate, you know, like fetal tissue and things like that. And there's like a whole category of these chemicals that you can take water and soil samples and pop it in a little gas chromatograph and figure out what the concentration is. And you know, frogs are pretty simple.
 
 [01:25:55] Art Bell:  
-So you think they already know? I
+So you think they already know?
 
 [01:25:57] Caller 24 (Denise):  
-Think I think.
+I think, I think.
 
 [01:25:57] Art Bell:  
 And they're withholding the information so we all freak out and go Mad Max.
