@@ -2661,7 +2661,7 @@ But a lot of our
 More Severely by God.
 
 [02:33:16] Art Bell:  
-All right. Well, I don't. I don't see that's judgment based on skin color, lady. Whites will be judged more harshly. Huh? One sentence out of her mouth, nobody's going to be judged on skin color, and then the next sentence is whites are going to be judged more harshly. This lady is out of the left hand world somewhere. First time, do the wild thing. It's seven zero two seven two seven one two nine five. Don't give me your. You're not allowed to use last names on the air. That's number one.
+All right. Well, I don't. I don't see that's judgment based on skin color, lady. Whites will be judged more harshly. Huh? One sentence out of her mouth, nobody's going to be judged on skin color, and then the next sentence is whites are going to be judged more harshly. This lady is out of the left hand world somewhere. First time, do the wild thing. It's 702-727-1295. Don't give me your. You're not allowed to use last names on the air. That's number one.
 
 [02:33:49] Caller 43 (Wesley):  
 Oh, okay. I'm sorry.
