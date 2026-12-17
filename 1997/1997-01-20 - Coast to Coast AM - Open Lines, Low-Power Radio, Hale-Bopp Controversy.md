@@ -1711,7 +1711,7 @@ Thank you, dear.
 Thank you.
 
 [01:42:38] Art Bell:  
-See you later, Hollywood. I didn't think it was that clear yet, nor that close. To be that shockingly bright, but do the wild thing at seven zero two seven two seven one two nine five. Well, no, Gene, you're not allowed to use your last name on the air, dear.
+See you later, Hollywood. I didn't think it was that clear yet, nor that close. To be that shockingly bright, but do the wild thing at 702-727-1295. Well, no, Gene, you're not allowed to use your last name on the air, dear.
 
 [01:43:01] Caller 23 (Gene):  
 Oh,
