@@ -1316,19 +1316,13 @@ We'll pass on. Okay, that's what I said. How bold do you want me to get?
 Well, see, that would have him full of one of the seven deadly sins on radio. So yeah,
 
 [01:20:57] David John Oates:  
-Right. And but it's we can make a very interesting point in that, though, because
-
-[01:21:04] Art Bell:  
-Reverse
-
-[01:21:04] David John Oates:  
-Speech is not polite.
+Right. And but it's we can make a very interesting point in that, though, because reverse speech is not polite.
 
 [01:21:06] Art Bell:  
 I understand, and I wouldn't expect it to be. In fact, it'd be it'd reveal, I'm sure, constantly the monsters from the id.
 
 [01:21:14] David John Oates:  
-Oh, absolutely. This this this can get pretty scary. I've had people in office in my in my office who has seen their reversals, and they have been petrified. You know, I I I actually just won a lawsuit. I had a client sue me after after she saw her reversals, and I won the suit. But nonetheless, it it brings out the whole. It brings this. This is a very scary thing because essentially you are probing the depths of the unconscious mind and seeing your worst night night nightmares.
+Oh, absolutely. This can get pretty scary. I've had people in my office who has seen their reversals, and they have been petrified. You know, I actually just won a lawsuit. I had a client sue me after she saw her reversals, and I won the suit. But nonetheless, it brings out the whole. It brings this. This is a very scary thing because essentially you are probing the depths of the unconscious mind and seeing your worst nightmares.
 
 [01:21:54] Art Bell:  
 So, well, do you find that people, when confronted with your playback of their reverse speech, respond usually with great anger?
@@ -1337,67 +1331,52 @@ So, well, do you find that people, when confronted with your playback of their r
 When I first began to do this, anger was the was intense. I have since learned how to present it in a way that doesn't spark anger. But I've had some pretty scary things. I've got bullet holes in the old wall in the walls of walls of my old house in Texas.
 
 [01:22:24] Art Bell:  
-See, I wasn't kidding. I I told you the the politicians will have you killed.
+See, I wasn't kidding. I told you the politicians will have you killed.
 
 [01:22:29] David John Oates:  
 Thanks, Art. I really like speaking to you.
 
 [01:22:32] Art Bell:  
-Well, I mean, there just is no escape for them, and if the truth is to be revealed, they they're out of the game.
+Well, I mean, there just is no escape for them, and if the truth is to be revealed, they're out of the game.
 
 [01:22:41] David John Oates:  
-Well, the fact is, this technology is out there now. People know about it, and my greatest, my fondest dream is that people around the country will begin to play tape backwards. We have reversing machines here. If anyone's interested, but the way this technology is going to go is that there is a massive worm of support because this is so real, and and the United States and indeed the entire world needs this so badly. We have gone so far off track, you know, we are lying and stealing and cheating, and it's just become such a part of life
-
-[01:23:21] Art Bell:  
-That
-
-[01:23:22] David John Oates:  
-We have to come back to the way of truth. We have to get on it. There's no other way.
+Well, the fact is, this technology is out there now. People know about it, and my greatest, my fondest dream is that people around the country will begin to play tape backwards. We have reversing machines here. If anyone's interested, but the way this technology is going to go is that there is a massive worm of support because this is so real, and and the United States and indeed the entire world needs this so badly. We have gone so far off track, you know, we are lying and stealing and cheating, and it's just become such a part of life that we have to come back to the way of truth. We have to get on it. There's no other way.
 
 [01:23:27] Art Bell:  
 Well, this would do it.
 
 [01:23:28] David John Oates:  
-Yeah, and this is this is a technology that that is so simple that anyone can do it. You don't need to be a brain scientist. All you need to do is to buy a tape and spend a quite some time learning how to do it. I mean, I would love for there to be a debate on TV. We've got the presidential debate coming coming up now. Let's let's put these guys to the test.
+Yeah, and this is a technology that is so simple that anyone can do it. You don't need to be a brain scientist. All you need to do is to buy a tape and spend a quite some time learning how to do it. I mean, I would love for there to be a debate on TV. We've got the presidential debate coming up now. Let's put these guys to the test.
 
 [01:23:55] Art Bell:  
-All right. Well, what are you
-
-[01:23:56] David John Oates:  
-Saying?
-
-[01:23:56] Art Bell:  
-Let's indeed get our audience involved, and there are many, many, many, many out there with computers who can reverse speech easily. I can do it here, and so we will begin to have our audience collect examples. And
+All right. Well, what are you saying? Let's indeed get our audience involved, and there are many, many, many, many out there with computers who can reverse speech easily. I can do it here, and so we will begin to have our audience collect examples.
 
 [01:24:08] David John Oates:  
-Let me give you some pointers on how to find it, too.
-
-[01:24:11] David John Oates:  
-All
+And let me give you some pointers on how to find it, too.
 
 [01:24:11] Art Bell:  
-Right, okay, all right, okay, yes.
+All right, okay, all right, okay, yes.
 
 [01:24:14] David John Oates:  
-Oh, do you want do you want do you want
+Oh, do you want me to do that now?
 
 [01:24:16] Art Bell:  
-Me to do that now? Yeah.
+Yeah.
 
 [01:24:17] David John Oates:  
-Oh, okay, right. Very simply, a few pointers you need to watch out for. For start, it's very easy to imagine into the give give speech. I have five checkpoints that all my students must follow.
+Oh, okay, right. Very simply, a few pointers you need to watch out for. For a start, it's very easy to imagine into the gibberish. I have five checkpoints that all my students must follow.
 
 [01:24:30] Art Bell:  
 And they are.
 
 [01:24:30] David John Oates:  
-And they are. For start, is the syllable count correct? Are you hearing five sill five or six syllables? Does it match up with what you think it is?
+And they are. For a start, is the syllable count correct? Are you hearing five or six syllables? Does it match up with what you think it is?
 
 [01:24:41] Art Bell:  
 Right.
 
 [01:24:41] David John Oates:  
-Are the consonant and vowel sounds clear and precise? okay. Is it an O? Is it an E? Is it an U? Are the beginnings and endings of words clear? Now, most genuine reversals will be separated from the gibberish at least by a quarter to a half a second. You can hear a gap, just a little faint gap, before the reversal begins and before the reversal starts. Now, the real key trick, though, is this: is that is that there is a distinct tonal shift in the backward tape before the reversal appears. You will hear this monotone type sounds backwards, and then the tonality shifts quite dramatically, and it becomes very sing-song, and the reversals themselves have a very unique sing-song tone to them.
+Are the consonant and vowel sounds clear and precise? Okay. Is it an O? Is it an E? Is it an U? Are the beginnings and endings of words clear? Now, most genuine reversals will be separated from the gibberish at least by a quarter to a half a second. You can hear a gap, just a little faint gap, before the reversal begins and before the reversal starts. Now, the real key trick, though, is this: is that there is a distinct tonal shift in the backward tape before the reversal appears. You will hear this monotone type sounds backwards, and then the tonality shifts quite dramatically, and it becomes very sing-song, and the reversals themselves have a very unique sing-song tone to them.
 
 [01:25:35] Art Bell:  
 I heard that in many of them, yeah.
@@ -1457,10 +1436,10 @@ Thank you very much.
 It has been a distinct pleasure, David John Oates, and we will be right back.
 
 [01:27:42] Art Bell:  
-All right, well, good morning. David John Oates has been my guest for the last two hours. I'm sure there's going to be reaction. My fax machine is burning up. For example, Art, my first reaction to David's research was that statistically, in anybody's normal speech, there would exist a probability that if played backwards, there'd be audible sounds to be heard. What sold me that reverse speech may be legitimate science is that young children have reverse speech first. What is the statistical probability that reverse speech would be more linguistic or audible and more detectable to the pediatric mind? Probability must be very high. Or this, dear art, I'm Chris from Normal, Illinois, and I was suspicious of David's speech reversal, so I tried it myself. I searched the net for a wave of the moonwalk. I found one on the Apollo 11 homepage. I figured it was high quality, non-tampered with, so went into my Wave Studio software and played it in reverse. There is no doubt this is the real thing. Now let's determine what it exactly means, from Chris. So it's been an interesting two hours, and sometimes it is our job here to expose you to things you have not been exposed to before. That's what we just did. We'll see how the reaction sets in. If you want to know more about reverse speech, David's website is now available through ours. So as usual, if you go to my website, you'll see right at the top of the the very first item there will be a link to David's website. There you can hear many more examples of what you heard in the last two hours. My website is www.artbell.com. www.artbell.com. No space in there. A R T B E L L. Art Bell. All right. Let's look at a little bit of the news, and then we will do open lines for the remainder of the evening. the House has overturned the president's veto of a bill that would outlaw a certain abortion procedure, the awful one. The vote was 285 to 137. Now, it's called a partial birth abortion, and it's horrible. It now goes to the Senate, and there the odds are the votes do not exist to turn it around. So the president is going to have his way. The Pentagon, incredibly, is notifying 5,000 more Americans that indeed they now have information. They were exposed to chemical agents in Iraq, and a lot of vets are really damn angry about this. They have a right to be. For years and years and years, our government denied that this happened. Denied it again and again and again. There were no exposures. The all those chemical alarms that went off out there-they were false alarms, the Pentagon said. And now all of a sudden, it's so anymore. Now, either they got-they just got new information. If you want to believe that, I'd. They covered it up. You tell me what you believe. The head of our CIA, besides having to contend with his web page being tampered with, boy did they hack the CIA web page so badly the CIA pulled their web page down in complete embarrassment. While the CIA head was sitting in front of Congress, saying in essence, Saddam Hussein, since the strike, is stronger than ever before, more in control of Iraq than ever before. and more of a danger to his neighbors than ever before. So, in other words, the mission that could not be discerned, the objective that wasn't, has resulted in more power for Saddam and a splintering of the coalition that opposed him. A very, very interesting story about Korea. Not running on a lot of the wire services. Why I don't know. NBC Television ran it though. There is really something going on in Korea. A North Korean submarine ran aground in South Korea. It was abandoned. They showed photographs of it on NBC. I mean, just sitting there, sloshing around in in the ocean. Those who were on board of those who were on board, and they were heavily armed commandos. Eleven are dead, thought to have committed suicide. When it was obvious their mission was floundering along with their submarine, they committed suicide. Seven more have since been hunted down and killed by the South Koreans. One was captured alive, and you could actually hear him being tortured on NBC. They poured four bottles of Korean liquor down his mouth, trying to get him to talk about his mission. You could hear him screaming as they did this. Our Pentagon believes what's going on is one of three things: either it was an act of terrorism, a big one, or it was a destabilizing effort, you know, trying to destabilize the South Korean government, or the worst fear of all, it is a pre-invasion. The Pentagon has said, and I will quote: prior to an invasion, quote covert agent landings would be used, perhaps before the opening artillery fire. Snipers would be assassinating, kidnapping, and interrogating key personnel, or hinder allied operations and lower morale. So, the Pentagon is considering this may be a pre-invasion move by the North. The U.S. immediately issued a warning to North Korea, saying the U.S. will in fact defend South Korea. So I don't know where this came from, right out of nowhere, but a submarine with commandos, heavily armed commandos on board, which eleven commit suicide, seven are murdered, and one is tortured on American national TV. And the Pentagon is saying it may be a pre-invasion. Holy mackerel! And while the U.S. is giving assurances that we would go back and fight for South Korea, I have always wondered at moments like this whether, in fact, we would. Whether you would fight to defend South Korea? The military will do, in fact, what it is ordered to do. So I guess I'm talking more to those of you who are not yet in the military. I'm well aware the military will do it. They will do as they are ordered to do. but would the American people support another war in Korea? I don't know about that. Well, as I told you last night, it did occur. The Clinton administration has now scrapped plans for the first manned mission to Mars early in the next century. They're not going to do it. This is a major reversal. We are not going to Mars with man. It is reasonable to ask why, is it not? Art, here's the facts on it. If any, is it any surprise the government within the government has put the kabosh on the Mars trip? There is no longer a cover-up in my eyes. Now it's simply a situation where the existing powers are saying, via their actions, yeah, we know all about it-Von Mars, Sidonia, Roswell, alien abductions-but we're not going to tell you the details. Deal with it. What are you going to do about it? Who are you going to cry to? Nobody. So just sit there and take it. And that may be a bit of the kind of attitude that we're looking at. You know who I spoke to earlier today? Denise Marcel. She sent me a fax. Major Marcel's granddaughter. You know, you really ought to interview my dad, Jesse Marcel Jr. doctor, actually is a doctor, and so I'm going to pursue an interview with Doctor Marcel. He is the young boy who, as a young boy, put his hands on the crashed Roswell materials, and I've got a contact number for him, so I am going to certainly pursue that. The shuttle has retrieved Shannon Lucid. She'll come home, possibly facing disorientation, less bone, about eleven and a half percent, twenty percent loss of muscle, possibly a shrunken heart. We'll have to learn how to walk on Earth again. Meanwhile, this is the old-it's an old sick joke. But in one of the rocket boosters that fell back to ground, they found inside, rattling around inside the rocket booster, a five-inch wrench. I'm not kidding-a five-inch wrench-and NASA said we really shouldn't be flying like this. Oh, kidding! I mean, an organization that is so meticulous in every other way, and wears clean suits in labs, and is so careful-a five-inch wrench inside one of the booster rockets. Holy mackerel! Way. Then NBC also did a story on global warming. And global warming, I've always been a little unsure of. I rather think this this ozone hole is real. The depletion of the ozone across our continent is also real. Global warming, I've never been as sure of. The World Wildlife Fund, though, says with regard to geese and songbirds that their entire existence may be threatened. Rising sea levels may wash away habitats for these animals, rising sea levels, changes in the start of seasons-in other words, when summer begins and fall and winter and so forth-are going to begin to confuse the migratory birds. And for example, here in North America alone, one half of the ducks could die as wetlands across America succumb to droughts. So you tell me, do you think this is real or something cooked up by the environmentalists to cause us to spend money and begin to cripple industry? Or do you believe it may be true, and we may be doing a dangerous thing with the industrialization that we presently have. I don't know. I don't know about global warming. I haven't made up my mind about it yet. Some days I think so, and other days not. At any rate, stay where you are. We'll be right back. Open lines coming up.
+All right, well, good morning. David John Oates has been my guest for the last two hours. I'm sure there's going to be a reaction. My fax machine is burning up. For example, "Art, my first reaction to David's research was that statistically, in anybody's normal speech, there would exist a probability that if played backwards, there'd be audible sounds to be heard. What sold me that reverse speech may be legitimate science is that young children have reverse speech first. What is the statistical probability that reverse speech would be more linguistic or audible and more detectable to the pediatric mind? Probability must be very high." Or this, "Dear Art, I'm Chris from Normal, Illinois, and I was suspicious of David's speech reversal, so I tried it myself. I searched the net for a WAV of the moonwalk. I found one on the Apollo 11 homepage. I figured it was high quality, non-tampered with, so went into my Wave Studio software and played it in reverse. There is no doubt this is the real thing. Now let's determine what it exactly means." From Chris. So it's been an interesting two hours, and sometimes it is our job here to expose you to things you have not been exposed to before. That's what we just did. We'll see how the reaction sets in. If you want to know more about reverse speech, David's website is now available through ours. So as usual, if you go to my website, you'll see right at the top of the very first item there will be a link to David's website. There you can hear many more examples of what you heard in the last two hours. My website is www.artbell.com. www.artbell.com. No space in there. A-R-T-B-E-L-L. Art Bell. All right. Let's look at a little bit of the news, and then we will do open lines for the remainder of the evening. The House has overturned the president's veto of a bill that would outlaw a certain abortion procedure, the awful one. The vote was 285 to 137. Now, it's called a partial-birth abortion, and it's horrible. It now goes to the Senate, and there the odds are the votes do not exist to turn it around. So the president is going to have his way. The Pentagon, incredibly, is notifying 5,000 more Americans that indeed they now have information. They were exposed to chemical agents in Iraq, and a lot of vets are really damn angry about this. They have a right to be. For years and years and years, our government denied that this happened. Denied it again and again and again. There were no exposures. The all those chemical alarms that went off out there-they were false alarms, the Pentagon said. And now all of a sudden, it's so anymore. Now, either they got-they just got new information. If you want to believe that, I'd. They covered it up. You tell me what you believe. The head of our CIA, besides having to contend with his web page being tampered with, boy did they hack the CIA web page so badly the CIA pulled their web page down in complete embarrassment. While the CIA head was sitting in front of Congress, saying in essence, Saddam Hussein, since the strike, is stronger than ever before, more in control of Iraq than ever before. and more of a danger to his neighbors than ever before. So, in other words, the mission that could not be discerned, the objective that wasn't, has resulted in more power for Saddam and a splintering of the coalition that opposed him. A very, very interesting story about Korea. Not running on a lot of the wire services. Why I don't know. NBC Television ran it though. There is really something going on in Korea. A North Korean submarine ran aground in South Korea. It was abandoned. They showed photographs of it on NBC. I mean, just sitting there, sloshing around in in the ocean. Those who were on board of those who were on board, and they were heavily armed commandos. Eleven are dead, thought to have committed suicide. When it was obvious their mission was floundering along with their submarine, they committed suicide. Seven more have since been hunted down and killed by the South Koreans. One was captured alive, and you could actually hear him being tortured on NBC. They poured four bottles of Korean liquor down his mouth, trying to get him to talk about his mission. You could hear him screaming as they did this. Our Pentagon believes what's going on is one of three things: either it was an act of terrorism, a big one, or it was a destabilizing effort, you know, trying to destabilize the South Korean government, or the worst fear of all, it is a pre-invasion. The Pentagon has said, and I will quote: prior to an invasion, quote covert agent landings would be used, perhaps before the opening artillery fire. Snipers would be assassinating, kidnapping, and interrogating key personnel, or hinder allied operations and lower morale. So, the Pentagon is considering this may be a pre-invasion move by the North. The U.S. immediately issued a warning to North Korea, saying the U.S. will in fact defend South Korea. So I don't know where this came from, right out of nowhere, but a submarine with commandos, heavily armed commandos on board, which eleven commit suicide, seven are murdered, and one is tortured on American national TV. And the Pentagon is saying it may be a pre-invasion. Holy mackerel! And while the U.S. is giving assurances that we would go back and fight for South Korea, I have always wondered at moments like this whether, in fact, we would. Whether you would fight to defend South Korea? The military will do, in fact, what it is ordered to do. So I guess I'm talking more to those of you who are not yet in the military. I'm well aware the military will do it. They will do as they are ordered to do. but would the American people support another war in Korea? I don't know about that. Well, as I told you last night, it did occur. The Clinton administration has now scrapped plans for the first manned mission to Mars early in the next century. They're not going to do it. This is a major reversal. We are not going to Mars with man. It is reasonable to ask why, is it not? Art, here's the facts on it. If any, is it any surprise the government within the government has put the kabosh on the Mars trip? There is no longer a cover-up in my eyes. Now it's simply a situation where the existing powers are saying, via their actions, yeah, we know all about it-Von Mars, Sidonia, Roswell, alien abductions-but we're not going to tell you the details. Deal with it. What are you going to do about it? Who are you going to cry to? Nobody. So just sit there and take it. And that may be a bit of the kind of attitude that we're looking at. You know who I spoke to earlier today? Denice Marcel. She sent me a fax. Major Marcel's granddaughter. "You know, you really ought to interview my dad, Jesse Marcel Jr." Doctor, actually, he's a doctor, and so I'm going to pursue an interview with Doctor Marcel. He is the young boy who, as a young boy, put his hands on the crashed Roswell materials, and I've got a contact number for him, so I am going to certainly pursue that. The shuttle has retrieved Shannon Lucid. She'll come home, possibly facing disorientation, less bone, about eleven and a half percent, twenty percent loss of muscle, possibly a shrunken heart. We'll have to learn how to walk on Earth again. Meanwhile, this is the old-it's an old sick joke. But in one of the rocket boosters that fell back to ground, they found inside, rattling around inside the rocket booster, a five-inch wrench. I'm not kidding-a five-inch wrench-and NASA said we really shouldn't be flying like this. Oh, kidding! I mean, an organization that is so meticulous in every other way, and wears clean suits in labs, and is so careful-a five-inch wrench inside one of the booster rockets. Holy mackerel! Way. Then NBC also did a story on global warming. And global warming, I've always been a little unsure of. I rather think this ozone hole is real. The depletion of the ozone across our continent is also real. Global warming, I've never been as sure of. The World Wildlife Fund, though, says with regard to geese and songbirds that their entire existence may be threatened. Rising sea levels may wash away habitats for these animals, rising sea levels, changes in the start of seasons-in other words, when summer begins and fall and winter and so forth-are going to begin to confuse the migratory birds. And for example, here in North America alone, one half of the ducks could die as wetlands across America succumb to droughts. So you tell me, do you think this is real or something cooked up by the environmentalists to cause us to spend money and begin to cripple industry? Or do you believe it may be true, and we may be doing a dangerous thing with the industrialization that we presently have? I don't know. I don't know about global warming. I haven't made up my mind about it yet. Some days I think so, and other days not. At any rate, stay where you are. We'll be right back. Open lines coming up.
 
 [01:41:22] Art Bell:  
-Right, it's going to be open lines for the the rest of the evening. There is one other thing that I think you should know. Zecharia Sitchin has expressed an interest in coming back on the program, so I am also pursuing that interview. I got a call from an associate of his, and so we are trying to set up an interview with Zecharia Sitchin. I cannot tell you when it will occur, or even for sure if, but I would say there's a pretty good chance. Wildcard line, you're on the air.
+All right, it's going to be open lines for the rest of the evening. There is one other thing that I think you should know. Zecharia Sitchin has expressed an interest in coming back on the program, so I am also pursuing that interview. I got a call from an associate of his, and so we are trying to set up an interview with Zecharia Sitchin. I cannot tell you when it will occur, or even for sure if, but I would say there's a pretty good chance. Wildcard line, you're on the air.
 
 [01:42:02] Caller 1 (Marty):  
 Hi, Art. This is Marty in Oakland.
@@ -1481,7 +1460,7 @@ And I was wondering, if I know that certain pest control companies use liquid ni
 Yes.
 
 [01:42:26] Caller 1 (Marty):  
-And they pump it into to the walls of a of a particular house.
+And they pump it into the walls of a particular house.
 
 [01:42:30] Art Bell:  
 Yes.
@@ -1493,7 +1472,7 @@ And I was what I was wondering is I, I wonder how it would work if you used, let
 Wait a minute, I think I'm with you here. And then you take the 440 volts incoming to your house, plug it into the wall, and your entire house takes off.
 
 [01:43:11] Caller 1 (Marty):  
-Oh no, I didn't I didn't want to do that. What I
+Oh no, I didn't want to do that. What I
 
 [01:43:14] Art Bell:  
 Too bad. It sounded good.
@@ -1520,7 +1499,7 @@ That's right.
 Good morning,
 
 [01:44:15] Art Bell:  
-Good morning. Where where are you?
+Good morning. Where are you?
 
 [01:44:18] Caller 2:  
 Rochester.
@@ -1541,7 +1520,7 @@ I still can't find the Mayo Clinic. Living here 15 years, but anyway, you know I
 Well, it's just more fun.
 
 [01:44:35] Caller 2:  
-Yeah, that's what I would say. The the one of the things I'd like to make I'll give you a complaint about your program. Sometimes you have a little bit of a screwball on your program. At the other times, though, you if it wasn't for you, I don't think I'd be voting for Harry Browne this year.
+Yeah, that's what I would say. One of the things I'd like to make I'll give you a complaint about your program. Sometimes you have a little bit of a screwball on your program. At the other times, though, you if it wasn't for you, I don't think I'd be voting for Harry Browne this year.
 
 [01:44:59] Art Bell:  
 Well, look. My program is literally different every night. I do an experiment with all kinds of different things, from the norm that you'll hear on political elsewhere, political talk shows elsewhere, to the unusual, and that's what I do. I mean, you can choose to listen or not. I just
