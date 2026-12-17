@@ -824,16 +824,16 @@ Right. Well, he wrote a book called Twenty Cases Suggestive of Reincarnation bac
 You're talking about free of charge?
 
 [01:39:11] Bruce Goldberg:  
-Free of charge. If they send, if they just call my 1-800 Karma for You number or 1-800-527-6248, I'll send them a packet with the materials that will detail this, and I'll send them a free exercise, a very simple self hypnotic exercise that will guide them out of the body safely with white light protection, allow them to do a little dimensional travel, a little astral voyaging, and allow them to come back nice and safe.
+Free of charge. If they send, if they just call my 1-800-KARMA-4-U number or 1-800-527-6248, I'll send them a packet with the materials that will detail this, and I'll send them a free exercise, a very simple self hypnotic exercise that will guide them out of the body safely with white light protection, allow them to do a little dimensional travel, a little astral voyaging, and allow them to come back nice and safe.
 
 [01:39:35] Art Bell:  
-And all right, well that's an irresistible offer actually. All right, Doctor, hold on. That's 1-800 Karma for You. Eight hundred Karma for you. It's free. Can't go wrong. I'm Art Bell. My guest is Dr. Bruce Goldberg from an area near Dreamland. This is Dreamland.
+And all right, well that's an irresistible offer actually. All right, Doctor, hold on. That's 1-800-KARMA-4-U. 800-KARMA-4-U. It's free. Can't go wrong. I'm Art Bell. My guest is Dr. Bruce Goldberg from an area near Dreamland. This is Dreamland.
 
 [01:40:01] Announcer:  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [01:40:05] Art Bell:  
-Once again here I am. Top of the morning. There I go again. Evening, and in some cases I suppose morning. At any rate, top of the day to you, whatever time it happens to be when you're hearing this. Dr. Bruce Goldberg. We'll be right back again. His number is one eight hundred Karma for you. The offer is free. He'll tell you about it again in a moment. All right, the offer you're making, Doctor, is so incredible that I want to have you repeat it. You're willing to send out for free to people what now?
+Once again here I am. Top of the morning. There I go again. Evening, and in some cases I suppose morning. At any rate, top of the day to you, whatever time it happens to be when you're hearing this. Dr. Bruce Goldberg. We'll be right back again. His number is 1-800-KARMA-4-U. The offer is free. He'll tell you about it again in a moment. All right, the offer you're making, Doctor, is so incredible that I want to have you repeat it. You're willing to send out for free to people what now?
 
 [01:40:39] Bruce Goldberg:  
 What I'm going to send them is a self-hypnotic exercise. This is an exercise where it will take them out of the body, preceded by white light protection, and it will give them instructions so they can enter into hyperspace and go into the astral plane, upper astral plane, or causal, mental, etheric, or even soul plane. And of course, with that, I'll send them a complete package which will give them details about some of the materials, some of the tapes or books that they want to read about, and written material to show them how to use it. Very simple, very explanatory, and for your listeners, it is the least I can do. They can call that number. They can also, by the way, if they're interested, they can email me at karma4u at `webtv.net`, and my website is also linked up to yours. They can just click on by my name on the homepage, or they can go to the previous page and look under G.
