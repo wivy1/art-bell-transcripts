@@ -1838,10 +1838,10 @@ Yeah, but once you're ready to cast aside the heterosexual relationship, or incl
 Precisely, I am intending to do that.
 
 [02:38:41] Art Bell:  
-Well, then what's the matter? What's the matter with two wives, two husbands? Why shouldn't they be entitled? Well, I'm not saying they would make that argument. Okay, I'm
+Well, then what's the matter? What's the matter with two wives, two husbands? Why shouldn't they be entitled? Well, I'm not saying they would make that argument. Okay.
 
 [02:38:50] Caller 22 (Mike):  
-Not saying necessarily that that should be illegal. I guess what I'm saying is I would treat a one-on-one relationship as something more special than other relationships, but the other is up for discussion. I guess is the way to put it.
+I'm not saying necessarily that that should be illegal. I guess what I'm saying is I would treat a one-on-one relationship as something more special than other relationships, but the other is up for discussion. I guess is the way to put it.
 
 [02:39:03] Art Bell:  
 Well,
