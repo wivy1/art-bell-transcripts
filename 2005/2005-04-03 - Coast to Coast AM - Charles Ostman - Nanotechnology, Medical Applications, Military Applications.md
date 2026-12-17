@@ -267,7 +267,7 @@ What
 What was Oscar? He's
 
 [00:25:47] Caller 5 (Alan):  
-Call. He was calling and saying that he was a devil and he was possessed in a body and he was calling and making this little weird voice that was very unconvincing and All these people are like, " Hey, that guy was really freaky," you know, giving him attention, and I just thought, you know, it was it was pathetic.
+Call. He was calling and saying that he was a devil and he was possessed in a body and he was calling and making this little weird voice that was very unconvincing and All these people are like, "Hey, that guy was really freaky," you know, giving him attention, and I just thought, you know, it was it was pathetic.
 
 [00:26:05] Art Bell:  
 Well,
@@ -447,7 +447,7 @@ Oh, okay.
 And if you go on Google and do a search for "Bush canceled space shuttle," you'll find the article come out number one.
 
 [00:35:20] Art Bell:  
-Poor Pat. Pat got hustled, and I got hustled too. Because to me, I would been angry too. I put, you know, he sent me this email, and it read like something that would just upset all of us. I put a big question mark there, saying, " You know, this might not be true, but God, I hope, hope it's not."
+Poor Pat. Pat got hustled, and I got hustled too. Because to me, I would been angry too. I put, you know, he sent me this email, and it read like something that would just upset all of us. I put a big question mark there, saying, "You know, this might not be true, but God, I hope, hope it's not."
 
 [00:35:37] Caller 10 (Brian):  
 Well, believe you me, when we saw it down here in Houston, our hearts all skipped a beat too.
@@ -771,7 +771,7 @@ Bother me. But but it is kind of a mixed bag, and we have to take a balanced app
 You mind?
 
 [01:01:37] Charles Ostman:  
-You remember when Craig Venter launched the company Celera? And for those that are not familiar, perhaps there was a when the Human Genome Project was ongoing. There was a huge battle between the NSF, headed by Francis Collins, and then the private version called Celera. And Francis Collins and Craig Venter were kind of like blood enemies at one point because Francis Collins said it was going to take billions of dollars and twelve years or whatever it was to get the human genome cracked, and Craig Venter said, " I'll do it in three years for half a billion." You know, so I mean, clearly this was kind of a direct challenge to the traditional sort of government way of doing things.
+You remember when Craig Venter launched the company Celera? And for those that are not familiar, perhaps there was a when the Human Genome Project was ongoing. There was a huge battle between the NSF, headed by Francis Collins, and then the private version called Celera. And Francis Collins and Craig Venter were kind of like blood enemies at one point because Francis Collins said it was going to take billions of dollars and twelve years or whatever it was to get the human genome cracked, and Craig Venter said, "I'll do it in three years for half a billion." You know, so I mean, clearly this was kind of a direct challenge to the traditional sort of government way of doing things.
 
 [01:02:09] Art Bell:  
 So does he have a patent on the human genome?
@@ -1467,7 +1467,7 @@ No, there is not that I know of. Look, I'm not a specialist, by the way, in biop
 I know.
 
 [01:47:14] Charles Ostman:  
-I'm not a conspiracy guy, but I say, looking at this from the surface, I go, " this is interesting." And if one were to take this a step further and say, " Well, why would somebody be organizing the murder or disposing of all these specialists?" It would be with this kind of objective in mind, in my opinion.
+I'm not a conspiracy guy, but I say, looking at this from the surface, I go, " this is interesting." And if one were to take this a step further and say, "Well, why would somebody be organizing the murder or disposing of all these specialists?" It would be with this kind of objective in mind, in my opinion.
 
 [01:47:31] Art Bell:  
 In other words, concern about this.
@@ -1683,13 +1683,13 @@ Well, and they're trying to sort this out. So let me give you an example as kind
 Well, aneurysm. He mentioned aneurysm. Okay, aneurysm. Good question.
 
 [02:01:17] Charles Ostman:  
-Well, I'm going to steer you towards one area of chemistry that might be sort of interesting. There's something called dendrimers, and these are large molecules which look like a large branching structure. That's why they're called dendrimers. But the reason they're interesting is because they can be packed up with lots of other materials inside them. They have an unbelievable capacity for holding other materials, and yet because of the chemistry involved, they're biologically friendly. So they look like a protein in a way, and in fact, you can coat the outside with very specific enzymes and prodrug materials so that you can go after something like an aneurysm or some other targeted region within the body and say, " Okay, go there and then do something interesting." So whether it's to open up a cell and stop it, like a cancer cell, or to change, say, blood flow in a certain region, or to modify the behavior of some physiological process, that's exactly what they're doing as we speak. In fact, there's a couple of companies who are now beginning to produce these dendrimer systems as a delivery mechanism for these kinds of problems,
+Well, I'm going to steer you towards one area of chemistry that might be sort of interesting. There's something called dendrimers, and these are large molecules which look like a large branching structure. That's why they're called dendrimers. But the reason they're interesting is because they can be packed up with lots of other materials inside them. They have an unbelievable capacity for holding other materials, and yet because of the chemistry involved, they're biologically friendly. So they look like a protein in a way, and in fact, you can coat the outside with very specific enzymes and prodrug materials so that you can go after something like an aneurysm or some other targeted region within the body and say, "Okay, go there and then do something interesting." So whether it's to open up a cell and stop it, like a cancer cell, or to change, say, blood flow in a certain region, or to modify the behavior of some physiological process, that's exactly what they're doing as we speak. In fact, there's a couple of companies who are now beginning to produce these dendrimer systems as a delivery mechanism for these kinds of problems,
 
 [02:02:18] Art Bell:  
 But still undetermined whether it's a machine and outside the purview of the FDA, or boy, what a what a mess that's going to be. It's not
 
 [02:02:30] Charles Ostman:  
-Exactly a mess, but it's a very strange new area of science. And I'll give you an example. One of the companies I happen to know quite well, they went to Australia because Australia said, " Well, we're not quite so finicky about how we're going to regulate this. We would like to see if this is even possible." So, as a kind of an end run around the somewhat slower process that we have here, they went to Australia so they could start human trials within about three or four years. Wow! Exactly, this is what's happening. In other words, the idea of medicine just being a chemical is quickly being replaced by sort of a combination of chemomechanical, I guess you might say, solutions.
+Exactly a mess, but it's a very strange new area of science. And I'll give you an example. One of the companies I happen to know quite well, they went to Australia because Australia said, "Well, we're not quite so finicky about how we're going to regulate this. We would like to see if this is even possible." So, as a kind of an end run around the somewhat slower process that we have here, they went to Australia so they could start human trials within about three or four years. Wow! Exactly, this is what's happening. In other words, the idea of medicine just being a chemical is quickly being replaced by sort of a combination of chemomechanical, I guess you might say, solutions.
 
 [02:03:07] Art Bell:  
 Chemomechanical-that's a good, good way to put it, I suppose. But so in countries where it's not quite so restricted, again, like China
@@ -1764,7 +1764,7 @@ So the story goes, and there were a lot of people who kind of theorized that, go
 Yes.
 
 [02:05:46] Charles Ostman:  
-A lot of them got a certain way into it, and then said, " Wait a minute, this stuff's too dangerous because we don't know what the end result could be."
+A lot of them got a certain way into it, and then said, "Wait a minute, this stuff's too dangerous because we don't know what the end result could be."
 
 [02:05:53] Art Bell:  
 Listen, you can go back and get the minutes of some congressional hearings, Charles. Yeah. I know you know this.
@@ -1997,7 +1997,7 @@ They
 Canceled the program. I
 
 [02:22:26] Art Bell:  
-Wonder why. Yes, I do too. Everybody, including myself, sat straight up, eyes wide open, when that happened, and said, " Oh my God!" But on the other side, as you point out, gosh, they canceled the program. They didn't give it another thought, publicly.
+Wonder why. Yes, I do too. Everybody, including myself, sat straight up, eyes wide open, when that happened, and said, "Oh my God!" But on the other side, as you point out, gosh, they canceled the program. They didn't give it another thought, publicly.
 
 [02:22:43] Charles Ostman:  
 Well, you know, Art, in your own experience with your giant thirteen tower array, or how many towers you have there, and you were getting all this voltage that you couldn't understand, I think you tapped into something interesting, and I would just let it hang at that. That there's a lot to be said for this yet to be publicly made available.
@@ -2297,7 +2297,7 @@ Oh, absolutely! In fact, the NNI, the National Nanotechnology Initiative, which 
 Well, I see it from another angle. In other words, students working on this in universities. Gosh, I remember an old TV show where a ninth grader built a perfect atomic bomb, minus the actual, you know, plutonium that would have to be in there. Otherwise, perfect. And and the comment at the time, kind of comical, was, you know, think what seniors can do.
 
 [02:38:43] Charles Ostman:  
-Well, actually, an atomic bomb is actually a fairly simple thing to make. It's just the parts are hard to get, but the concept's very simple. And again, this goes back to the very beginning of the show. I am not trying to, in a Polly-ish way, say, " Oh, there's nothing terrible with all this." I'm just saying that this is. We're here, just like you so crafty point out. So, what do we do as a as a species, as a sort of anthropological system? Do we decide to pretend it's not there? That's not going to work because the rest of the world is going to go ahead anyway.
+Well, actually, an atomic bomb is actually a fairly simple thing to make. It's just the parts are hard to get, but the concept's very simple. And again, this goes back to the very beginning of the show. I am not trying to, in a Polly-ish way, say, "Oh, there's nothing terrible with all this." I'm just saying that this is. We're here, just like you so crafty point out. So, what do we do as a as a species, as a sort of anthropological system? Do we decide to pretend it's not there? That's not going to work because the rest of the world is going to go ahead anyway.
 
 [02:39:10] Art Bell:  
 Right.
@@ -2407,7 +2407,7 @@ Well, if there was any way to create some kind of a maybe a combustible fluid or
 Okay. Well, we kind of covered that one already. Said it's not so necessarily directly able to produce a consumable energy matter, but with reference to the first question, now there is a good one.
 
 [02:43:38] Charles Ostman:  
-Well, actually, I have sort of a quasi answer, and I'll go as follows. Back in the mid seventies, when Carl Gustaf actually came to-he's the king of Sweden-actually came to Lawrence Laboratory and said, " Whatever cost, I'll spend the money, but I want you guys to invent a solution for this because they were concerned even then, and they were burying their nuclear waste in iron mines at the time." We said the best solution we have to date was borosilicate glass and making little sort of glass pellets, and they would encapsulate bits and pieces of spent fuel rods, and then put those inside of sealed drums. But even with the borosilicate glass, it still has a degrades over time, and so we were concerned about: Can we invent a better material? Well, theoretically, I think that would be a direction to go in. I don't know of any products where that's actually being done, but I think the theory is I wanted it worthy of consideration. Sure.
+Well, actually, I have sort of a quasi answer, and I'll go as follows. Back in the mid seventies, when Carl Gustaf actually came to-he's the king of Sweden-actually came to Lawrence Laboratory and said, "Whatever cost, I'll spend the money, but I want you guys to invent a solution for this because they were concerned even then, and they were burying their nuclear waste in iron mines at the time." We said the best solution we have to date was borosilicate glass and making little sort of glass pellets, and they would encapsulate bits and pieces of spent fuel rods, and then put those inside of sealed drums. But even with the borosilicate glass, it still has a degrades over time, and so we were concerned about: Can we invent a better material? Well, theoretically, I think that would be a direction to go in. I don't know of any products where that's actually being done, but I think the theory is I wanted it worthy of consideration. Sure.
 
 [02:44:23] Art Bell:  
 Okay. So nanotechnology that does make sense. I mean, it would make a stronger, harder, longer-lasting, self-repairing container, one where we we could be certain that a woman in high heels couldn't walk up and kick it and have a nuclear spill.

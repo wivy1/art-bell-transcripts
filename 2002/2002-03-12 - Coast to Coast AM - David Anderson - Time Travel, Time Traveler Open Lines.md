@@ -676,7 +676,7 @@ Were you actually okay? Let's put it this way: Were you actually seemingly actua
 Hold on a second. I know what you're going to say, Art. I know what you're going to say. Hold on, man. No, I mean this is what this is something that that happened in an instant. Well, what
 
 [00:27:31] Art Bell:  
-Happened in a moment? No, I understand that. But but look, there would be critics who would say, " You said you were driving illegal. You were doing a million hours. You shouldn't have done it. You had a brain spasm."
+Happened in a moment? No, I understand that. But but look, there would be critics who would say, "You said you were driving illegal. You were doing a million hours. You shouldn't have done it. You had a brain spasm."
 
 [00:27:44] Caller 4:  
 No, it wasn't a brain a brain spasm.
@@ -1012,7 +1012,7 @@ Yes,
 By kings, princesses, doctors, lawyers, common everyday people, and it could be very possible that these stories are not about time travelers from a distant world, but instead that they're from our own future. And you look at the sightings; many of the creatures that have many human characteristics. Maybe they're time travelers from our own planet, visiting us from years ahead in the future.
 
 [00:43:02] Art Bell:  
-Well, in my mind, if time travel ever can be, or or is going to be, then the obvious question-I forget who it was-some famous person said, " Well, then, where are the time travelers?" And the answer might be, " Gosh, we're taking pictures of them all the time." I've got a very startling recent UFO photograph. Things that blink in and blink out-they don't just always zoom away. Sometimes they virtually disappear. Who's to say these are not visitors from our own future?
+Well, in my mind, if time travel ever can be, or or is going to be, then the obvious question-I forget who it was-some famous person said, "Well, then, where are the time travelers?" And the answer might be, "Gosh, we're taking pictures of them all the time." I've got a very startling recent UFO photograph. Things that blink in and blink out-they don't just always zoom away. Sometimes they virtually disappear. Who's to say these are not visitors from our own future?
 
 [00:43:36] David Anderson:  
 Yeah, that's a very famous. It was called. It was by Stephen Hawking, the the British physicist. It was who called his chronology protection conjecture. If time travel is possible, where are they? Where are all the time travelers from the future? And he actually presented that almost as scientific evidence because of the lack of visitors. But you're right. Absolutely, there is much evidence that you know possibly you know these alien sightings are perhaps time travelers from our own distant future.
@@ -1084,7 +1084,7 @@ I knew it. I knew. I did. I must tell you, I did a program last night in which I
 No, I didn't.
 
 [00:47:55] Art Bell:  
-Okay, people who have had MRIs. You know what an MRI is, right? Incredibly large electromagnetic fields, and I started getting calls, doctor, from people saying, " You know, I saw things." Technicians who would say, " I saw things, entities, whatever you want to call them," and I've seen them for years working around MRI. And I would never talk to my my associates about this, and a couple did, and they were told, " Just shut up, keep your job," you know. But I've always thought that very large electromagnetic fields, since we're electromagnetic beings after all, might distort something in a near field and allow something to be seen. Now I realize that's pretty far out, but it it relates in a way to what you're doing because what you're doing also is electromagnetic. So does that sound so wild to you?
+Okay, people who have had MRIs. You know what an MRI is, right? Incredibly large electromagnetic fields, and I started getting calls, doctor, from people saying, "You know, I saw things." Technicians who would say, "I saw things, entities, whatever you want to call them," and I've seen them for years working around MRI. And I would never talk to my my associates about this, and a couple did, and they were told, "Just shut up, keep your job," you know. But I've always thought that very large electromagnetic fields, since we're electromagnetic beings after all, might distort something in a near field and allow something to be seen. Now I realize that's pretty far out, but it it relates in a way to what you're doing because what you're doing also is electromagnetic. So does that sound so wild to you?
 
 [00:48:55] David Anderson:  
 You know, it's difficult to say. Does it sound so wild? Maybe not. Maybe not. I mean, in our in our application, we use electromagnetics, but not necessarily in the same way that many people might expect us to say. I mean, our our generator is very similar. I guess what I'd call a a plasma generator, more of like a plasma generator that people be familiar with in a high energy physics experiment.
@@ -1159,7 +1159,7 @@ It is a fascinating question. What I'd certainly be glad to offer some insights,
 To give me your best, your best shot.
 
 [00:57:15] David Anderson:  
-Okay, well, you know, it obviously is a basic question to to our conversation. You know, what is it that clocks are measuring? They seem to measure this unseen medium we call time that continues on with a never stopping force, like that river that drags us along. We can't fight us fight it, moving us through life to death. In some ways, last time last time we spoke, I talked about two of my favorite quotes. One of them is a quote: " Time is the fire in which we burn." It maybe says a little bit. Maybe we don't want to understand what time is. Maybe that's one of the reasons why we can't answer it because it's so linked to our mortality.
+Okay, well, you know, it obviously is a basic question to to our conversation. You know, what is it that clocks are measuring? They seem to measure this unseen medium we call time that continues on with a never stopping force, like that river that drags us along. We can't fight us fight it, moving us through life to death. In some ways, last time last time we spoke, I talked about two of my favorite quotes. One of them is a quote: "Time is the fire in which we burn." It maybe says a little bit. Maybe we don't want to understand what time is. Maybe that's one of the reasons why we can't answer it because it's so linked to our mortality.
 
 [00:57:50] Art Bell:  
 No, I do want to know. I do want to know, and I want to even know about my own mortality and what may be beyond, if anything. And these two questions may coexist.
@@ -1201,10 +1201,10 @@ You're absolutely right. It's probably you know in that case there there is a me
 Well, with respect to gravity, I always thought we were held on the planet because of its mass only, but I'm told by people like Professor Kaku that no, we're actually here more because we're being pressed down on than we are held by the mass of Earth. So, you know, the experts are a little confused over this whole issue. They can't really. I've heard gravity defined in an awful lot of different ways by very knowledgeable people.
 
 [01:01:46] David Anderson:  
-You know, what's interesting when we talk about what is time? One of the most one one of the most interesting people you could talk about the views of Homer, Plato, Aristotle. But there was a philosopher, Saint Augustine, and he was the first one, and it was right around I think 400, the year 400. And he he he, the first one really to document introduce time as an illusion of our own mind. And what's interesting is when you look at what's happening in the new physics. in the world of quantum physics, and you look at some of the things that are coming out of the particle accelerators and supercolliders, they're more in tune with the views of the Navajo, the the ancient Buddhist Hindus and Taoists that treated time as an illusion. Matter of fact, if you talk to a somebody who's a master in the Buddhist religion, he'll look at you and he'll be confused as to why you think time moves. You know, they look at us and say, " Why do you think time moves? Time stays in its same place. The past, present, and future all exist at once. They're not separate."
+You know, what's interesting when we talk about what is time? One of the most one one of the most interesting people you could talk about the views of Homer, Plato, Aristotle. But there was a philosopher, Saint Augustine, and he was the first one, and it was right around I think 400, the year 400. And he he he, the first one really to document introduce time as an illusion of our own mind. And what's interesting is when you look at what's happening in the new physics. in the world of quantum physics, and you look at some of the things that are coming out of the particle accelerators and supercolliders, they're more in tune with the views of the Navajo, the the ancient Buddhist Hindus and Taoists that treated time as an illusion. Matter of fact, if you talk to a somebody who's a master in the Buddhist religion, he'll look at you and he'll be confused as to why you think time moves. You know, they look at us and say, "Why do you think time moves? Time stays in its same place. The past, present, and future all exist at once. They're not separate."
 
 [01:02:48] Art Bell:  
-I'm sure you've heard the expression, " Time is God's way of ensuring that everything doesn't happen at once."
+I'm sure you've heard the expression, "Time is God's way of ensuring that everything doesn't happen at once."
 
 [01:02:54] David Anderson:  
 Exactly. It's one of my favorite quotes.
@@ -2104,7 +2104,7 @@ Yes, there you'd be in the vacuum of space.
 Yeah, and many people apply that model to what we're doing. Understand what we're doing is is is is is completely different. What we have is is a contained field. We're adjusting time rates inside. We're not requiring movement through space to accomplish the time dilation, or we're not claiming to have a a the classical Wellsian time machine, if you say. But essentially, because we have a field and the time rate divergence is created inside of the field. Wherever that field moves, that object is still inside that field. It is still there.
 
 [02:12:52] Art Bell:  
-Very comforting. I mean, you just wouldn't want to pop out in a complete vacuum with enough time and breath to say, " Damn!" Not be it.
+Very comforting. I mean, you just wouldn't want to pop out in a complete vacuum with enough time and breath to say, "Damn!" Not be it.
 
 [02:13:00] David Anderson:  
 Exactly.

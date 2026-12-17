@@ -26,7 +26,7 @@ Sounds like business as usual to me.
 Well,
 
 [00:04:40] Richard C. Hoagland:  
-You know, over the last fifteen twenty years that I've been doing this, there have been times when people have pointed a finger at me and said, " Hoagland, you're a conspiracy theorist."
+You know, over the last fifteen twenty years that I've been doing this, there have been times when people have pointed a finger at me and said, "Hoagland, you're a conspiracy theorist."
 
 [00:04:51] Art Bell:  
 Well, you are. You're a paranoid. You think they're out to to get rid of you and your information and the research you and your colleagues have done.
@@ -110,7 +110,7 @@ You know where that story came from? I mean, just in case people think that's ap
 Sure.
 
 [00:07:50] Richard C. Hoagland:  
-And Webb, you know, beckoned Carl and Friedman to come over, meet with Rutenberg, who was with a very prestigious university, all very academia, very up and up. And as soon as Friedman saw what Tom wanted to show Sagan, he went over and sat in the back of the of the chamber, and Carl kept saying, " Come on over and take a look at these." That was interesting in and of itself, and Friedman refused. He would not look at the pictures. This is the guy whose website now is one of the major links on missions to Mars, which is the story, the NASA story of Cydonia. The ironies are veritably dripping from this thing.
+And Webb, you know, beckoned Carl and Friedman to come over, meet with Rutenberg, who was with a very prestigious university, all very academia, very up and up. And as soon as Friedman saw what Tom wanted to show Sagan, he went over and sat in the back of the of the chamber, and Carl kept saying, "Come on over and take a look at these." That was interesting in and of itself, and Friedman refused. He would not look at the pictures. This is the guy whose website now is one of the major links on missions to Mars, which is the story, the NASA story of Cydonia. The ironies are veritably dripping from this thing.
 
 [00:08:31] Art Bell:  
 Well, they really are. And my understanding is-and I could be wrong-but my understanding is that NASA was the agency consulted for the making of the movie. Yes.
@@ -146,7 +146,7 @@ At the end of this promo, lo and behold, a face on Mars emerges from the reddene
 Now,
 
 [00:09:35] Richard C. Hoagland:  
-So there's no doubt, unequivocally, boys and girls, this is a movie, a hundred and twenty million dollar movie, which by the way is very tetrahedral, about Cydonia, except no one picked up the phone and said to those of us who labored in the vineyards, " What do you think we ought to stick in this thing?" Since it's, of course, only fiction.
+So there's no doubt, unequivocally, boys and girls, this is a movie, a hundred and twenty million dollar movie, which by the way is very tetrahedral, about Cydonia, except no one picked up the phone and said to those of us who labored in the vineyards, "What do you think we ought to stick in this thing?" Since it's, of course, only fiction.
 
 [00:09:56] Art Bell:  
 Well, look, I can understand they might make a movie without consulting you. I I understand that, but I can't understand once the movie is made that those who are putting down links and references to people with respect to Cydonia and Mars, in particular, and Cydonia specifically, there's no way they could overlook your name unless they did so intentionally.
@@ -412,7 +412,7 @@ Yes.
 In full display with extraordinary arrogance, with jets and fighters and pursuit craft from Luke Air Force Base able to do nothing, not showing up on radar, but visually, you know, photographed and eyewitnessed by, as I said, tens of thousands of people. This is something that you can't easily sweep under the rug, and I have a feeling that we're going to get some nice surprises on Monday.
 
 [00:34:20] Art Bell:  
-Well, it's sure going to be interesting to see. I guess he could order the government to go back and conduct a more thorough search, which would give them then the opportunity to say, " Oh, oh, we didn't know that was there in file thirty-seven back there in aisle seventy, and we just happened to find this." And so here's the story.
+Well, it's sure going to be interesting to see. I guess he could order the government to go back and conduct a more thorough search, which would give them then the opportunity to say, "Oh, oh, we didn't know that was there in file thirty-seven back there in aisle seventy, and we just happened to find this." And so here's the story.
 
 [00:34:45] Richard C. Hoagland:  
 Well, look, in every legal case, which of course is built on on opposition, you know, foil and counterfoil.
@@ -493,7 +493,7 @@ From the missing Mars Polar Lander.
 That's right. Yes.
 
 [00:37:46] Richard C. Hoagland:  
-On Tuesday of this week, for those folks that don't get the New York Times out there in the hinterlands of America, William J. Broad, who is a hell of a science writer at the New York Times, wrote the following story under this headline: " Evidence Builds That Mars Lander Is Source of Mystery Signal." Now we don't have time. We got what two minutes left, so I guess I'll have to come back on and update you.
+On Tuesday of this week, for those folks that don't get the New York Times out there in the hinterlands of America, William J. Broad, who is a hell of a science writer at the New York Times, wrote the following story under this headline: "Evidence Builds That Mars Lander Is Source of Mystery Signal." Now we don't have time. We got what two minutes left, so I guess I'll have to come back on and update you.
 
 [00:38:09] Art Bell:  
 Hardly even that. But I mean, we'll be. I'll have you back on next week, obviously.
@@ -1016,7 +1016,7 @@ True.
 Because most people end up at what 65 years of age with nothing but.
 
 [01:26:42] Ronald Klatz:  
-Right. I mean, that's the reality. Versus, I I understand that, Art, but I'm just saying that it doesn't have to be the reality any more than the population explosion has to be the reality. These are social and political issues. We have the technology to stop the population explosion today. If the governments of this world and the political powers of this world were to desire it, with proper education, with people having a long-term plan, you know, when I was growing up, I'm sure as when you were growing up, you know, people were old by age thirty, and there was a common saying, " Don't trust anyone over thirty." This was during the time of Vietnam.
+Right. I mean, that's the reality. Versus, I I understand that, Art, but I'm just saying that it doesn't have to be the reality any more than the population explosion has to be the reality. These are social and political issues. We have the technology to stop the population explosion today. If the governments of this world and the political powers of this world were to desire it, with proper education, with people having a long-term plan, you know, when I was growing up, I'm sure as when you were growing up, you know, people were old by age thirty, and there was a common saying, "Don't trust anyone over thirty." This was during the time of Vietnam.
 
 [01:27:25] Art Bell:  
 I said it.
@@ -1309,7 +1309,7 @@ Isn't that what we've done in most of our history?
 Well, maybe some have done. I haven't.
 
 [01:51:26] Art Bell:  
-I mean, World War Two. Somebody said to us, " We don't like politics, so you're going to have to die."
+I mean, World War Two. Somebody said to us, "We don't like politics, so you're going to have to die."
 
 [01:51:31] Ronald Klatz:  
 Yeah. Well, I'm not arguing the point with you, Art. I mean, there. You know, if if it comes down to a political choice, our political leaders may make very nasty decisions, as they have in the past. But if you know, if I'm the guy who's in charge and has my finger on the, and it's my finger that's on the button, I'm going to let the genie out of the out of the lamp.
@@ -1387,7 +1387,7 @@ Oh yeah, and he's walking around. He looks like he's stealing stuff.
 Right, just shoving it in his jacket pocket.
 
 [01:56:32] Art Bell:  
-He walks right out the door, and the guard stops him like he's going to arrest him, and says, " Sir, you forgot your receipt." Well, the guy had a chip implanted, and it read it, charted, debited the card, and he just he didn't have to go to any checkout because there wasn't any checkout.
+He walks right out the door, and the guard stops him like he's going to arrest him, and says, "Sir, you forgot your receipt." Well, the guy had a chip implanted, and it read it, charted, debited the card, and he just he didn't have to go to any checkout because there wasn't any checkout.
 
 [01:56:48] Ronald Klatz:  
 That's right. As a matter of fact, that chip actually exists. It's called the Digital Angel, and that was just
@@ -1515,10 +1515,10 @@ Yes.
 One would have time to reflect. One would have time, in particular, I think, to reflect on the patterns of one's or the patterns of one's own life. And so I don't see in this an inherent threat to religiosity or spirituality. I do see a threat, piecemeal, as it were, vis-à-vis certain doctrines and cherished beliefs, particularly in the realm of of what we would commonly call metaphysics, you know, where you think you can properly draw a line between what is proper and right and natural, and what is improper and wrong and unnatural. And those are fierce distinctions in the minds of some people, and they tend to run in the face of of scientific procedure because they're not scientific concepts. And whenever religion and science get into conflict, except in the political way, it's religion that loses. I think the literal interpretation of religious doctrine is a misinterpretation of what religion really is all about. But I won't go into that.
 
 [02:08:21] Art Bell:  
-All right. Well, let's come back to the wallet for a second. Here's a fact, straightforward, from Louise. Thank you, Louise. It just says, " Kids can't wait now till their parents kick the bucket to get their money." Curious. That's probably true, isn't it?
+All right. Well, let's come back to the wallet for a second. Here's a fact, straightforward, from Louise. Thank you, Louise. It just says, "Kids can't wait now till their parents kick the bucket to get their money." Curious. That's probably true, isn't it?
 
 [02:08:40] Vernon A. Howard:  
-Well, there is that wonderful book out there. I forget who wrote it called " Die Broke," which advocates a different approach to personal finance.
+Well, there is that wonderful book out there. I forget who wrote it called "Die Broke," which advocates a different approach to personal finance.
 
 [02:08:48] Art Bell:  
 And then just one more before we go to the phones, and we'll go back to him. Art, we all felt that Ralph Nader was a bit of a nut on safety. Just wait until death by accident is virtually the only way anybody dies. People will be wearing a helmet and airbags when they go out to walk the dog. And speaking of dogs, will we see the 50-year-old dog, the 80-year-old cat someday? Or, with the way medical science works, Dr. Klatz, might we see them first?

@@ -413,7 +413,7 @@ I know. Particularly among people who have a vested interest in the in the game 
 Well, I mean, what do you think is going to happen to America? We are certainly in the middle of a you know a great global change. The Chinese are rising quickly. The Chinese are doing now to the Japanese what the Japanese did to us. I mean, looking at the economic picture around the world right now, just before we get on off into this other subject, where do you think we're headed?
 
 [00:53:08] Craig Winn:  
-I spoke a lot about that and and *In the Company of Good and Evil*. And what I suggested is that the way that our government has embraced business actually made business a foe in America. We have created a most unlevel playing field on behalf of foreign producers, particularly China. So, if you walk down the aisles of a Walmart, the majority of the products will say " Made in China" on the side. And so, it's a combination of the payment mechanism called the international letter of credit, and the mentality of our government and the way that it that no one in politics gets to politics by having been successful in business. They're usually lawyers, and therefore, almost every decision that they make is counterproductive to the engine of our economy. And we will continue, I believe, politically to throw sand in the cart of the productive engine of America until the cart can no longer be pulled.
+I spoke a lot about that and and *In the Company of Good and Evil*. And what I suggested is that the way that our government has embraced business actually made business a foe in America. We have created a most unlevel playing field on behalf of foreign producers, particularly China. So, if you walk down the aisles of a Walmart, the majority of the products will say "Made in China" on the side. And so, it's a combination of the payment mechanism called the international letter of credit, and the mentality of our government and the way that it that no one in politics gets to politics by having been successful in business. They're usually lawyers, and therefore, almost every decision that they make is counterproductive to the engine of our economy. And we will continue, I believe, politically to throw sand in the cart of the productive engine of America until the cart can no longer be pulled.
 
 [00:54:07] Art Bell:  
 Meaning that America will cease to become the economic power it has been and perhaps can be said is now. And
@@ -479,7 +479,7 @@ What happened was that the Palestinian Authority introduced me to a member of Fo
 Well, now were you ostensibly part of the media, or I mean, how were you representing yourself?
 
 [00:58:21] Craig Winn:  
-I represented myself as a as an author who wanted to tell the story about this this conflict of of international terrorism, and to understand the grievances from the perspective of those who were perpetrating the terror. So I told them the truth. Now I'm sure they didn't hear it that way. They probably heard, " Oh, here's another media guy, and I get a chance to tell my story." And Art, it's not difficult. It's not easy, but it's not impossible to meet with these guys. The difficult part is actually surviving the meeting. They,
+I represented myself as a as an author who wanted to tell the story about this this conflict of of international terrorism, and to understand the grievances from the perspective of those who were perpetrating the terror. So I told them the truth. Now I'm sure they didn't hear it that way. They probably heard, "Oh, here's another media guy, and I get a chance to tell my story." And Art, it's not difficult. It's not easy, but it's not impossible to meet with these guys. The difficult part is actually surviving the meeting. They,
 
 [00:58:59] Art Bell:  
 I was going to, attempt to
@@ -503,10 +503,10 @@ Yes.
 They do. They kidnap people and kill them on a somewhat regular basis. So what? I mean, you must have some some few moments of reflection before you did this, about the fact that you might die.
 
 [00:59:15] Craig Winn:  
-In fact, the last words that the Mossad agent, who I came to really respect a great deal, said to me as I as I turned towards the door of the van that I was in was, " If you lift the latch of that door and walk across that border, you're a dead man. If you're not on God's mission."
+In fact, the last words that the Mossad agent, who I came to really respect a great deal, said to me as I as I turned towards the door of the van that I was in was, "If you lift the latch of that door and walk across that border, you're a dead man. If you're not on God's mission."
 
 [00:59:36] Art Bell:  
-Huh. And so you didn't like make a decision to stay in the car. I mean, someone says you're a dead man, and somebody from the Mossad says you're a dead man, and most people would stay in the car and say, " Well, okay, I get your point."
+Huh. And so you didn't like make a decision to stay in the car. I mean, someone says you're a dead man, and somebody from the Mossad says you're a dead man, and most people would stay in the car and say, "Well, okay, I get your point."
 
 [00:59:48] Craig Winn:  
 Well, unless you really thought that you were called to do it. I felt that I was being called to do it, and so I I recognized that if Yahweh, who's the name of the God of the Bible, if if he genuinely wanted me to do this, he was not going to allow me to get killed before I had a chance to report back to the American people what I had learned. And if I was wrong, then so be it. I was willing to take that risk. Somebody doesn't take that kind of a risk. How are we ever going to know?
@@ -539,7 +539,7 @@ We drive for a better part of a half an hour.
 You're where? I mean, you're you're in Palestinian controlled territory. I assume.
 
 [01:01:15] Craig Winn:  
-Yes. Yeah. Once you cross the border, that's for the reason why the Mossad says, " Hey, we can't go with you. There is nothing."
+Yes. Yeah. Once you cross the border, that's for the reason why the Mossad says, "Hey, we can't go with you. There is nothing."
 
 [01:01:20] Art Bell:  
 And you did all of this with with no instructions nor support from the Mossad or CIA or any other government.
@@ -833,7 +833,7 @@ Well, had I been in his shoes, what I would have said is that that the prayer re
 All right,
 
 [01:30:17] Craig Winn:  
-And then I think the American people would have been patient enough if the President United States had said, " I'm going to read to you from these books, and I'm going to tell you why these guys are killing us." Now that does not mean that we need to go out and hate Muslims. Absolutely the opposite. In fact, we need to love Muslims. We've got to love Muslims enough to free them from this.
+And then I think the American people would have been patient enough if the President United States had said, "I'm going to read to you from these books, and I'm going to tell you why these guys are killing us." Now that does not mean that we need to go out and hate Muslims. Absolutely the opposite. In fact, we need to love Muslims. We've got to love Muslims enough to free them from this.
 
 [01:30:39] Art Bell:  
 Well, you've already qualified what you've said sufficiently. I think. I mean, if 95 percent understanding it in very fundamentalist way would walk away from it. Then, then you're not casting them all. No, but that's fine. Then I love it. Okay, so then, still, understand with the understanding you now have, Craig, how would you have us, should you be president, deal with this threat? What should we be doing versus what we have done?
@@ -857,7 +857,7 @@ And let me give you a great example. In 1924, Adolf Hitler wrote *Mein Kampf*.
 Yes.
 
 [01:31:25] Craig Winn:  
-He in *Mein Kampf*, he said, " I am establishing a religion." Most people don't know that, but *Mein Kampf* was written as a religion. Hitler was very upfront about it, and I'm going to use this religion to control my people and motivate them to martyrdom, so that they might terrorize all who oppose me, and that I might conquer the world. Took him a thousand pages to say it, but that's what he says over and over and over again in *Mein Kampf*. And yet, even though he wrote it in 1924, we appeased him all the way through 1938, giving him Czechoslovakia. Six months after we traded him land for peace, he started a war that led to the deaths of 55 million people.
+He in *Mein Kampf*, he said, "I am establishing a religion." Most people don't know that, but *Mein Kampf* was written as a religion. Hitler was very upfront about it, and I'm going to use this religion to control my people and motivate them to martyrdom, so that they might terrorize all who oppose me, and that I might conquer the world. Took him a thousand pages to say it, but that's what he says over and over and over again in *Mein Kampf*. And yet, even though he wrote it in 1924, we appeased him all the way through 1938, giving him Czechoslovakia. Six months after we traded him land for peace, he started a war that led to the deaths of 55 million people.
 
 [01:32:06] Art Bell:  
 Indeed.
@@ -1229,7 +1229,7 @@ Yeah, isn't a dirty bomb the most likely?
 Well, the dirty bomb is the easiest, and and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. It's, it's going to have cobalt-60 and strontium-90. It's what is going to be comprised of. That's the daughter.
 
 [01:59:27] Art Bell:  
-Folks, you better listen very carefully to this because he's right. The American public don't understand the implications of a real dirty bomb. Man, I have heard this played down in the American media as you wouldn't believe. When we were worried about it not too long ago, really worried about it, they huffed and they huffed and they said, " Oh, a dirty bomb would kill," you know, to be very localized, it wouldn't be a real problem. Tell them the truth, Craig.
+Folks, you better listen very carefully to this because he's right. The American public don't understand the implications of a real dirty bomb. Man, I have heard this played down in the American media as you wouldn't believe. When we were worried about it not too long ago, really worried about it, they huffed and they huffed and they said, "Oh, a dirty bomb would kill," you know, to be very localized, it wouldn't be a real problem. Tell them the truth, Craig.
 
 [01:59:51] Craig Winn:  
 Okay, this is this will be shocking. They're going to use the daughter products of a nuclear reactor. That's the reason why Iran has twenty of them, built by the French and the Russians. You've got to ask yourself a question: Why does a country that floats on oil and natural gas need atoms to boil water? That's all a nuclear reactor is: is a giant steam engine. And the reason is that the daughter products of of those the spent fuel rods, which are called daughter products, form two things that are extremely valuable to them. One is uranium-235, which can be then conditioned into the fuel for a fission bomb.
@@ -1469,7 +1469,7 @@ In terms when he faced the nation the first time.
 That's correct. Yes.
 
 [02:14:41] Caller 8:  
-I would have stood in front of my American people, and I would have said, " We have been dealt a very heavy blow, and we are grieving the loss of innocent people."
+I would have stood in front of my American people, and I would have said, "We have been dealt a very heavy blow, and we are grieving the loss of innocent people."
 
 [02:14:54] Art Bell:  
 I think he did say that.
@@ -1736,7 +1736,7 @@ Sure, am. You know, the after I wrote *Tea with Terrorists*, which almost everyt
 Makes sense. Yeah. And so I
 
 [02:33:37] Craig Winn:  
-Wrote a book called *Prophet of Doom* that I'll release here in probably another four or five weeks. It's in its final editing stage right now. That takes these these four books of Sunnah, these these collections of hadith, and puts them together with the Quran, reorders the Quran so it's in chronological order, infuses it with the context that it otherwise lacks, and explains it, just like the first translators of *Mein Kampf* said, " Here's what Hitler has to say." But every time he said something that was untrue, it held Hitler accountable. So I've actually taken all of these scriptures and put them together in one book.
+Wrote a book called *Prophet of Doom* that I'll release here in probably another four or five weeks. It's in its final editing stage right now. That takes these these four books of Sunnah, these these collections of hadith, and puts them together with the Quran, reorders the Quran so it's in chronological order, infuses it with the context that it otherwise lacks, and explains it, just like the first translators of *Mein Kampf* said, "Here's what Hitler has to say." But every time he said something that was untrue, it held Hitler accountable. So I've actually taken all of these scriptures and put them together in one book.
 
 [02:34:10] Art Bell:  
 There was another guy who did something just like this, you know, and he got put on a list, a hit list, actually. Aren't you all concerned about that?

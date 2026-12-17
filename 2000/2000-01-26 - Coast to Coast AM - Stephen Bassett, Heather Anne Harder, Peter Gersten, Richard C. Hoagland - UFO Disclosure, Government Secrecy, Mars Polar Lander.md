@@ -5,7 +5,7 @@
 **Topics:** UFO Disclosure, Government Secrecy, Mars Polar Lander  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. Westward from the Tahitian and Hawaiian Islands, eastward to the Caribbean and the U.S. Virgin Islands. Good morning, and on all the islands actually, we're heard on all the islands there. South into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Well, I thought the NBC Evening News was pretty interesting today. How about you? Those of you stuck in ice and sleet, and in some areas up to two feet of snow on the East Coast, as I said last night, they didn't see this one coming, and apparently they really didn't see it coming because NBC did a big story on sort of, hey, how did you guys, especially with your new gazillion dollar computer, miss this storm? And they showed the computer, and it looked like some sort of, oh I don't know, gigantic dark Cray-like monster of a computer. You could only see the outside of it really, and the weather guys were saying, well, must have been our models were wrong. They they they said our models da, and then next they said, " My audio's cutting out. What's going on here?" Next they said, " Well, maybe the input to the computer was wrong." And then finally they said, " Well, it's going to take us years to figure out actually what went wrong. We don't know." Now, meanwhile, a storm that was here in the in the Southwest is proceeding eastward at a rapid rate. It will be the next blizzard, they think. Now these are the same guys who didn't predict the last one, so I don't know what you should think back there. I guess you ought to just be ready. And anyway, NBC did a really big piece on it, and I thought it was kind of humorous. I'm sure a lot of people didn't think it was so humorous. The you know weather people probably didn't think it was so humorous.
+From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. Westward from the Tahitian and Hawaiian Islands, eastward to the Caribbean and the U.S. Virgin Islands. Good morning, and on all the islands actually, we're heard on all the islands there. South into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Well, I thought the NBC Evening News was pretty interesting today. How about you? Those of you stuck in ice and sleet, and in some areas up to two feet of snow on the East Coast, as I said last night, they didn't see this one coming, and apparently they really didn't see it coming because NBC did a big story on sort of, hey, how did you guys, especially with your new gazillion dollar computer, miss this storm? And they showed the computer, and it looked like some sort of, oh I don't know, gigantic dark Cray-like monster of a computer. You could only see the outside of it really, and the weather guys were saying, well, must have been our models were wrong. They they they said our models da, and then next they said, "My audio's cutting out. What's going on here?" Next they said, "Well, maybe the input to the computer was wrong." And then finally they said, "Well, it's going to take us years to figure out actually what went wrong. We don't know." Now, meanwhile, a storm that was here in the in the Southwest is proceeding eastward at a rapid rate. It will be the next blizzard, they think. Now these are the same guys who didn't predict the last one, so I don't know what you should think back there. I guess you ought to just be ready. And anyway, NBC did a really big piece on it, and I thought it was kind of humorous. I'm sure a lot of people didn't think it was so humorous. The you know weather people probably didn't think it was so humorous.
 
 [00:02:28] Art Bell:  
 I just got this fax just before airtime. I get so many like this, and I thought it was cute, so I thought I'd read it to you. It may relate to last night, "Dear Art. The weather is changing. I work at a ski resort called Schweitzer Mountain. We led the nation in snowfall this winter. However, our lifts are closed due to high winds. Now, last night, anyway, I was cooking a steak on my front porch. I went out to turn it over, and guess what? It was gone. Now, whatever took my steak walked on two feet and left deep tracks in the snow. By morning, however, they were covered with snow. This, now, this is a second time that they've taken my steak. I'm going to try to rig a camera, get a picture of whatever it is taking my steaks, so you can put it on your website." Signed nervously, yours, John. So maybe maybe we'll find out what's taking John's steaks. John, maybe you don't want to know what's taking your steaks. Maybe you ought to, you know, just take them out every now and then and put them on the grill they used to sacrifice virgins into a volcano every now and then, and you'll be Bigfoot-free.
@@ -143,7 +143,7 @@ Yes.
 And freezing temperatures.
 
 [00:19:12] Art Bell:  
-Mm-hmm. Well, the weather guys missed it entirely. They didn't know it was coming. They have this big new computer, and they said, " Oops." Anyway, how's the going in New Hampshire, Doctor?
+Mm-hmm. Well, the weather guys missed it entirely. They didn't know it was coming. They have this big new computer, and they said, "Oops." Anyway, how's the going in New Hampshire, Doctor?
 
 [00:19:22] Heather Anne Harder:  
 Well, it's exciting. Things are happening every day. In fact, we were on CNN this afternoon, so we're real excited about the the attention we're getting, and it's growing every day.
@@ -521,7 +521,7 @@ That's right. Let's focus now on McCain. Senator McCain is especially vulnerable
 I can guess. I know what it is. Okay.
 
 [01:02:57] Richard C. Hoagland:  
-Another way. You ask McCain. Yep. McCain was the senator, who was a sitting senator, still is from the state of Arizona. When Frances Barwood turned to him as a friend and a colleague, an elected official, and said, " John, please help me get to the bottom of the Phoenix lights controversy," and John McCain blew her off. He would not go to the Air Force. He wouldn't even make phone calls. He pretended it was a non-problem. And he's a Republican, and the head of the Republican National Committee there in Arizona actually stood up at a town meeting that she held when she was running for governor, or not not governor, but for Secretary of State, and admitted that he had seen this big two-mile-wide V-shaped thing with the lights.
+Another way. You ask McCain. Yep. McCain was the senator, who was a sitting senator, still is from the state of Arizona. When Frances Barwood turned to him as a friend and a colleague, an elected official, and said, "John, please help me get to the bottom of the Phoenix lights controversy," and John McCain blew her off. He would not go to the Air Force. He wouldn't even make phone calls. He pretended it was a non-problem. And he's a Republican, and the head of the Republican National Committee there in Arizona actually stood up at a town meeting that she held when she was running for governor, or not not governor, but for Secretary of State, and admitted that he had seen this big two-mile-wide V-shaped thing with the lights.
 
 [01:03:43] Art Bell:  
 Right,
@@ -829,7 +829,7 @@ All right, with all due respect to Joe, and it's a very good response to what we
 Sure.
 
 [01:34:08] Richard C. Hoagland:  
-Sure. The fact of the matter is that there is a trend, and the press are going to say, " Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education."
+Sure. The fact of the matter is that there is a trend, and the press are going to say, "Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education."
 
 [01:34:20] Art Bell:  
 It's even entertaining, and they'll like that.
@@ -1066,7 +1066,7 @@ No, no, no, no, no. At least of my problems. Believe me, for this, but you know,
 Yes.
 
 [01:54:12] Stephen Bassett:  
-A lot of them would say, " Well, we get some water." The correct answer to that question is, when the barn's on fire, the first thing you get is a bucket. The X-PPAC is intended to be a bucket. So far, people have put $1,700 in that bucket, and we greatly appreciate that they have done that. X-PPAC needs about $100,000 to really do some serious paradigm busting. If the public wants that to happen, then they'll fill that bucket up, and that's really what it's all about. But X-PPAC is going to have projects going on. It's going to be involved in the USBI. It's going to be certainly pressing this campaign issue and getting the the questions out there and in front of these candidates, and I think this is going to be a very very interesting year.
+A lot of them would say, "Well, we get some water." The correct answer to that question is, when the barn's on fire, the first thing you get is a bucket. The X-PPAC is intended to be a bucket. So far, people have put $1,700 in that bucket, and we greatly appreciate that they have done that. X-PPAC needs about $100,000 to really do some serious paradigm busting. If the public wants that to happen, then they'll fill that bucket up, and that's really what it's all about. But X-PPAC is going to have projects going on. It's going to be involved in the USBI. It's going to be certainly pressing this campaign issue and getting the the questions out there and in front of these candidates, and I think this is going to be a very very interesting year.
 
 [01:54:53] Art Bell:  
 Yeah, I think that's a fun project. I I will actually watch the debates in hopes of somebody out there doing the you know the right thing.
@@ -1284,7 +1284,7 @@ Exactly true.
 Not always true.
 
 [02:04:39] Richard C. Hoagland:  
-So I'm looking at this problem, and remember, we have been working quietly for weeks on what really happened to Mars Polar Lander, and it has been our model that they hit it like the others, and that they did it because they wanted to either not let us know what they were going to look at when they landed where they claimed, or more interestingly, that they in fact did not land Mars Polar Lander where they claimed they were going to. Remember how on the last show we had a questioner who called in and said, " Dick, what if they set it down somewhere else on Mars?"
+So I'm looking at this problem, and remember, we have been working quietly for weeks on what really happened to Mars Polar Lander, and it has been our model that they hit it like the others, and that they did it because they wanted to either not let us know what they were going to look at when they landed where they claimed, or more interestingly, that they in fact did not land Mars Polar Lander where they claimed they were going to. Remember how on the last show we had a questioner who called in and said, "Dick, what if they set it down somewhere else on Mars?"
 
 [02:05:07] Art Bell:  
 Oh, sure, sure,
@@ -1331,7 +1331,7 @@ Yeah, well, we have two links on our site and on your site. The first one is to 
 Oh yes,
 
 [02:08:55] Richard C. Hoagland:  
-In San Jose, which which really knows its stuff. And there's a gal who's interviewed us. Her name is Glenda Chu. She's a Mercury staff news writer. She has got one heck of an article, which is on our website, called " Signs of Life from Lander," which was posted this evening. Okay.
+In San Jose, which which really knows its stuff. And there's a gal who's interviewed us. Her name is Glenda Chu. She's a Mercury staff news writer. She has got one heck of an article, which is on our website, called "Signs of Life from Lander," which was posted this evening. Okay.
 
 [02:09:09] Art Bell:  
 Right.
@@ -2321,7 +2321,7 @@ You know, Art, with all due respect to you, you have an extraordinary reach. You
 So again, let me give my little caveat. When you call in, and I really mean this, or when you're in an audience and the screener comes to you and asks what you're going to ask, which they will, before you get on the air or as you're sitting there waiting to ask a question, tell them you want to talk about campaign finance reform. Tell them you want to talk about social security funds. Tell them you want to talk about a tax cut, health care, anything. Lie. Do what they do, and then when you get the microphone, ask the question you want to ask. Now I've never asked my audience to do this before, but I think it's a reasonable tactic to get to the truth.
 
 [03:03:05] Richard C. Hoagland:  
-Well, as Emily Dickinson, one of my favorite poets, used to say, she said, " Art tell all the truth, but tell it slant." And so, folks of coast to coast, just tell the truth when you get on the air, but slant it a bit so you can get on the air.
+Well, as Emily Dickinson, one of my favorite poets, used to say, she said, "Art tell all the truth, but tell it slant." And so, folks of coast to coast, just tell the truth when you get on the air, but slant it a bit so you can get on the air.
 
 [03:03:21] Art Bell:  
 That's right. You've got to get your foot in the door, and that will do it. Otherwise, trust me, if you give them this question up front, they'll slam the door on you, and you'll never get in. That's a little inside tip, and it's an honest one, Richard. As always, what a pleasure to have you on. Wild ideas, to be sure, but that's what you've always been about. So I wouldn't expect anything else. It's been a definite pleasure, Richard. You have a good night, and when you're ready with the rest of what's coming in a few days, you let me know.

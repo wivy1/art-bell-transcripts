@@ -206,7 +206,7 @@ Okay. Well, we'll talk about later some of the call. Now Wednesday, about three 
 Yes. Uh huh.
 
 [00:18:13] Caller 3:  
-Okay. At the time you went to a break and you were going to talk to this fella that out of Van Nuys, remember that he saw these lights behind the sun and all that. Oh yes. You went to the break, and then I turn on my CB radio. I'm a trucker, and I turn on the CB radio to see what's going on. And these two guys, they're saying, " What the hell is that?" And the other guy says, " What?" I says, " Well, that that ball of fire coming out of the sky." And you know, what's going on? You know, I'm trying to look at the mirrors and all these stuff. Now, when I was going north in Sanella, there was a CHP cap, so it's not just me.
+Okay. At the time you went to a break and you were going to talk to this fella that out of Van Nuys, remember that he saw these lights behind the sun and all that. Oh yes. You went to the break, and then I turn on my CB radio. I'm a trucker, and I turn on the CB radio to see what's going on. And these two guys, they're saying, "What the hell is that?" And the other guy says, "What?" I says, "Well, that that ball of fire coming out of the sky." And you know, what's going on? You know, I'm trying to look at the mirrors and all these stuff. Now, when I was going north in Sanella, there was a CHP cap, so it's not just me.
 
 [00:18:54] Art Bell:  
 Oh no! Look, these thank you. These objects, these things in our skies, are being seen by people all over the place, and it is becoming a daily occurrence. Isn't there something about things in our skies to watch for in the final days? Mm hmm. I believe there is. This is CBC.
@@ -215,7 +215,7 @@ Oh no! Look, these thank you. These objects, these things in our skies, are bein
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [00:20:22] Art Bell:  
-Well, once again, here I am. Now there was a widely seen UFO, unidentified flying object, all across Southern California. But we may have an explanation. The item now clarified by KGTV Channel Ten in San Diego. Art, Vandenberg Air Force Base launched a rocket this evening, and the gas was the sight seen by Southern Californians. So, thank you. That's from Chris. Thank you, Chris. Rocket gas, folks. It's rocket gas. Somebody writes, " Art, you should reconsider your stance on the death penalty." There have been more murders in the history of the world by governments than those committed by individuals. Well, be that as it may, I mean, there have been wars, yes, there have been terrible situations like Waco and Ruby Ridge. But does that make me think I should give up my support of the death penalty? That's what I say to you, sir. I say again, no. If somebody rapes, molests, kills, then they deserve to go away, and I firmly believe in that. Now, I having said that, I do not believe in torturing a person, in state torture, you know, dry sponges and electrocution and fires and that kind of baloney. No, I'm perfectly satisfied with giving them a shot and sending them on their sleepy way. No, and they'll be dealt with, or not, as the case may be, when they arrive at their destination, whichever. East of the Rockies, you're on the air. Hello.
+Well, once again, here I am. Now there was a widely seen UFO, unidentified flying object, all across Southern California. But we may have an explanation. The item now clarified by KGTV Channel Ten in San Diego. Art, Vandenberg Air Force Base launched a rocket this evening, and the gas was the sight seen by Southern Californians. So, thank you. That's from Chris. Thank you, Chris. Rocket gas, folks. It's rocket gas. Somebody writes, "Art, you should reconsider your stance on the death penalty." There have been more murders in the history of the world by governments than those committed by individuals. Well, be that as it may, I mean, there have been wars, yes, there have been terrible situations like Waco and Ruby Ridge. But does that make me think I should give up my support of the death penalty? That's what I say to you, sir. I say again, no. If somebody rapes, molests, kills, then they deserve to go away, and I firmly believe in that. Now, I having said that, I do not believe in torturing a person, in state torture, you know, dry sponges and electrocution and fires and that kind of baloney. No, I'm perfectly satisfied with giving them a shot and sending them on their sleepy way. No, and they'll be dealt with, or not, as the case may be, when they arrive at their destination, whichever. East of the Rockies, you're on the air. Hello.
 
 [00:22:32] Caller 4:  
 Hi, Art. A couple weeks back, you had a married couple online. They were down in Mexico looking at. Yes,
@@ -578,7 +578,7 @@ Yes, Art. I was just listening to your comment about the gentleman called somewh
 No, he was saying that all the murdering that's going on is all the white man's fault. All the blood is on the white man's hands. Ridiculous.
 
 [00:38:54] Caller 10 (Phil):  
-Well, I feel that maybe he jumped too far, and perhaps he made this jump without explaining himself. I've done some research and I've listened to your show quite often, and I really really do enjoy it. And you bring up so much subjects that that I can appreciate. I don't hear on the news, and I'm a little excited right now. I didn't expect to get on this quickly, but I feel that sometimes you I get aggravated when I feel some people don't get to be heard enough. And there was another instance where a lady called in. It was quite some time ago. She talked about the sky being green, a green tinge, and you said, " Oh, well, that's kind of like nonsensical." But I was reading,
+Well, I feel that maybe he jumped too far, and perhaps he made this jump without explaining himself. I've done some research and I've listened to your show quite often, and I really really do enjoy it. And you bring up so much subjects that that I can appreciate. I don't hear on the news, and I'm a little excited right now. I didn't expect to get on this quickly, but I feel that sometimes you I get aggravated when I feel some people don't get to be heard enough. And there was another instance where a lady called in. It was quite some time ago. She talked about the sky being green, a green tinge, and you said, "Oh, well, that's kind of like nonsensical." But I was reading,
 
 [00:39:41] Art Bell:  
 No, it isn't. Well, I mean, there are northern lights that regularly turn the sky to a green tint.
@@ -707,7 +707,7 @@ So a lot of people are there, and any little tiny thing you do is magnified, and
 So yes, I'm learning the power of the web page. It's reaching lots of people, and I have to be very careful of what we do and say. I like to post what's out there, and let people go and see what's there.
 
 [00:51:03] Art Bell:  
-Okay, we should tell everybody it has become so large the website that we had to finally install a search engine, and that is there. In other words, if you want to find something, this is really a good piece of advice to give because I get so much email saying, " Where is this? Where is that?" I look for it, I can't find it. There's a place on the website where you can go and just enter a word or two, and it will go find what you're after. Right?
+Okay, we should tell everybody it has become so large the website that we had to finally install a search engine, and that is there. In other words, if you want to find something, this is really a good piece of advice to give because I get so much email saying, "Where is this? Where is that?" I look for it, I can't find it. There's a place on the website where you can go and just enter a word or two, and it will go find what you're after. Right?
 
 [00:51:29] Keith Rowland:  
 That's correct. Right? Yeah, we have a lot of different pages. We broke it up into smaller chunks, and we tried to list an index of all of the pages on the home page. So if you scroll down the home page, you'll get an idea of all the different pages we have. But within each one of those pages, there's lots of material on them, and we you may not know which page I put something on after I've had it on the website for a little while. Because initially, when we get new things, we put them up in the top of the page, saying here's the new items, and so they're temporarily for the first week or so. You can go to the new stuff immediately by clicking on them, but after a while, they're not new anymore, and they find a permanent home on a page somewhere. And if you want to come back at another later time, you're not sure where it was. You can type in a couple words or phrases or something, and let it do the searching, and it will come back and give you a list of all of the pages that have those particular words on them, and give you the hot links to them. So then all you got to do is kind of look at the right one. It gives you a little sampling of the text that's on those pages, and then you can click the one that you think it is, and it'll take you right to the page.
@@ -821,7 +821,7 @@ And I really am thankful for what they do.
 It is very amazing that they can do what they do and provide that service for the people on the internet.
 
 [01:05:08] Art Bell:  
-Now, occasionally, with all technical things, and this is a brand new technology, they will, for some reason or another, miss a program or a part of a program or something, and when that happens, it's like the world comes crashing in on you. I know, and certainly on me, email wise. And they say, " How can you let this happen?"
+Now, occasionally, with all technical things, and this is a brand new technology, they will, for some reason or another, miss a program or a part of a program or something, and when that happens, it's like the world comes crashing in on you. I know, and certainly on me, email wise. And they say, "How can you let this happen?"
 
 [01:05:30] Keith Rowland:  
 Yeah. Well, there's a crew of people that work at AudioNet throughout the night that are in charge of taking care of the program. But from time to time, various glitches do occur. I'm sure people have had their computers hang and crash in the past themselves. So the same is true in you know big time internet servers. They do have their glitches from time to time too. And you know, occasionally somebody will either forget to throw the switch or a hard drive might crash or you know the hard drive fills up. Happened one time.
@@ -875,7 +875,7 @@ That's about right. There are plenty of other places on the internet that you ca
 Put simply, we're trying to make it a reflection of what we do on the program, pretty much.
 
 [01:10:44] Keith Rowland:  
-Sure. Now a lot of people will say, " Well, Art, let's anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseum. That's right. Topic. That's right. There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
+Sure. Now a lot of people will say, "Well, Art, let's anything go on the air, and then why don't you let anything go?" And I tell them that's correct. Nobody's going to get on the radio and just start personally cutting down somebody, or start throwing around swear words, or going ad nauseum. That's right. Topic. That's right. There is some filtering that goes on, and so it's just you know it's just simply mind your manners, and you're welcome.
 
 [01:11:05] Art Bell:  
 Yeah, that's it. Good. Wildcard line, you're on the air with Keith Rowland. Where are you calling from, please?
@@ -2423,7 +2423,7 @@ I'm okay. Who's going to be on Dreamland Sunday?
 Ah, Stanton Friedman.
 
 [02:34:17] Caller 52 (Mr. Negative):  
-All right. You know, I get sick of hearing these poor schlumps call up and ask you for phone numbers, and you say, " I don't know what they are."
+All right. You know, I get sick of hearing these poor schlumps call up and ask you for phone numbers, and you say, "I don't know what they are."
 
 [02:34:27] Art Bell:  
 Mm-hmm.
@@ -2441,7 +2441,7 @@ So I was watching Jim Bohannon on C-SPAN. Why? Do you ever hear him? Jim Bohanno
 Jim Bohannon. I've heard that name.
 
 [02:34:45] Caller 52 (Mr. Negative):  
-Here he comes on just before you. He's sitting there with a computer right in front of him, and someone calls up and says, " Hey, you had so and so on the show eight weeks ago. Can you give me their phone number?" And he presses a button on his computer, and oh yeah, here it is.
+Here he comes on just before you. He's sitting there with a computer right in front of him, and someone calls up and says, "Hey, you had so and so on the show eight weeks ago. Can you give me their phone number?" And he presses a button on his computer, and oh yeah, here it is.
 
 [02:35:02] Art Bell:  
 Yeah, I could construct a file and maintain all these numbers. I could do it, and I haven't done it yet. That's all. I've just one of those things I haven't gotten around to. Well, I mean, look, if a number is given out, and when we have a guest on, we usually give it out many times ad nauseum, and it's missed. Well, it's missed, and I-if I ever get around, you're right-I've got a computer sitting right next to me, and I could conceivably construct this sort of a file, so I may do it one day. I just haven't gotten around to it.
