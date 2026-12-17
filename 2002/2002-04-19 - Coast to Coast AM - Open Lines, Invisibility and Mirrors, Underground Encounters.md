@@ -218,7 +218,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 Five zero three three. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:29:43] Art Bell:  
-So let's let's give this a try. If anybody out there has any experience with invisibility, man, is that an interesting topic! Invisibility-there a lot of that going on out there. Actual invisibility. how many are out there, shall we? Things encountered under the ground in holes, deep holes, caves, whatever. Be very interested to any cavers out there of any stories. Just and of course mirrors and anybody with experience just like Sandy. What an experience with mirrors. We're going to hear more about that moment. Stay right where you are.
+So let's let's give this a try. If anybody out there has any experience with invisibility, man, is that an interesting topic! Invisibility-there a lot of that going on out there. Actual invisibility. Let's see how many are out there, shall we? Things encountered under the ground in holes, deep holes, caves, whatever. Be very interested to any cavers out there of any stories. Just and of course mirrors and anybody with experience just like Sandy. What an experience with mirrors. We're going to hear more about that moment. Stay right where you are.
 
 [00:32:29] Art Bell:  
 Now the more I hear from Sandy, the creepier. This really is creepy. I mean, can you imagine looking at yourself in the mirror and and and seeing yourself frozen? It's like you caught the mirror freezing you, and the moment that your mirror self realized that it wasn't mirroring you, it caught up with you. Which and that it sounds like that's exactly you were just sitting there admiring your extraordinary self, and that's what happened.
@@ -245,7 +245,7 @@ Oh, that's really creepy. Oh, that's very creepy.
 And then I popped out of this like trance-like state, and I had like ghost temple. I was like, whoa.
 
 [00:33:21] Art Bell:  
-That would that would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine? Turn around. There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first time caller line, you're on the air. Good morning.
+That would that would utterly totally do me in, Sandy. Thank you. I'm expecting we're going to hear that was Sandy in Chicago. We're going to hear probably more like that. That would be that would utterly completely creep me out. Can you imagine? Turn around. There you are, right? But the eyes are looking down or something, and then as you watch in the mirror, the eyes look-they come up to you. Ay ay ay. Incredible, absolutely incredible. That would that would do me. On the first time caller line, you're on the air. Good morning.
 
 [00:34:01] Caller 5 (Eric):  
 Yeah, this is Eric from St. Paul.
@@ -2082,7 +2082,7 @@ And then I started thinking about just trying to see it on my own.
 Yeah, but you see, if if if this is some little tunnel into infinity, infinity may traverse time, and it may well be that you were seeing yourself old.
 
 [02:17:53] Caller 26:  
-Yeah, it looked exactly like me, except with long, you know, same type hair I have, but with you know, it was gray and old and, but anyway, the rest of the story is that I started trying to do it on my own without it being an accident.
+Yeah, it looked exactly like me, except with long, you know, the same type of hair I have, but with you know, it was gray and old and, but anyway, the rest of the story is that I started trying to do it on my own without it being an accident.
 
 [02:18:09] Art Bell:  
 Right.
@@ -2452,7 +2452,7 @@ No, no, not at all. It was. It was just. It was it was just an event in my life,
 Holy mackerel!
 
 [02:36:56] Caller 28 (Jeremy):  
-So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in similar vein. It happened to my cousin. I'll make it quick. He he's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, "Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, "Get me out of here! Get me out of here!" And it completely freaked my cousin out.
+So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in a similar vein. It happened to my cousin. I'll make it quick. He he's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, "Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, "Get me out of here! Get me out of here!" And it completely freaked my cousin out.
 
 [02:37:58] Art Bell:  
 Yeah, I'm sure it did.
@@ -2500,7 +2500,7 @@ I think it was the electrical storm we had tonight.
 May. Oh, you had a pretty good. I heard there was quite a bit of action going on in the Midwest.
 
 [02:39:42] Caller 29 (Jenny):  
-Yeah, it was really beautiful, actually. Lit up the whole
+Yeah, it was really beautiful, actually. Lit up the whole sky.
 
 [02:39:45] Art Bell:  
 Huh. But
@@ -3819,7 +3819,7 @@ So the so the vision that I saw, or the reflection in the mirror at the time tha
 God, well, I've got to ask. I mean, how did you take all this? I mean, just in stride, or did the hairs on the back of your neck?
 
 [03:48:37] Caller 37:  
-Oh, it was actually very big. I began to cry, and I actually had a memory that I couldn't remember in the dream. The dream was very impactful when I had it, and it had a lot of meaning for me. But there was bits of it I couldn't remember, and there was a piece that came back.
+Oh, it was actually very big. I began to cry, and I actually had a memory that I couldn't remember in the dream. The dream was very impactful when I had it, and it had a lot of meaning for me. But there was bits of it I couldn't remember, and there was a piece that came back to me.
 
 [03:48:53] Art Bell:  
 Did you, at the time of the dream, understand, or only when you saw it in the mirror?
@@ -3837,7 +3837,7 @@ Well, well, you know, it might be really creepy, but at the same time, it was ve
 Do you would you want to see another vision of yourself, ah, say an equal distant time from now, or would you be afraid of that? I
 
 [03:49:53] Caller 37:  
-Don't think I would be afraid of that. I mean, I wasn't afraid of it at the time. Though, like I said, Art, at that time, I had no idea it was me. I felt connected to me. You also have to understand at the time I was blonde, and when I grew up until the age about twenty-six, I had long blonde hair, and then I cut off all my hair. And
+Don't think I would be afraid of that. I mean, I wasn't afraid of it at the time. Though, like I said, Art, at that time, I had no idea it was me. I felt connected to me. You also have to understand at the time I was blonde, and when I grew up until the age of about twenty-six, I had long blonde hair, and then I cut off all my hair. And
 
 [03:50:11] Art Bell:  
 Why do women do that?
