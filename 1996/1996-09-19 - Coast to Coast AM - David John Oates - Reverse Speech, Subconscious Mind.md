@@ -1985,7 +1985,7 @@ Sure.
 I'm just curious to know what came out when that baby said, "What's that?" To about the video recorder there.
 
 [02:06:23] Art Bell:  
-Okay, you've got it a little wrong. If you listen on the air, I'll repeat it for you. These were infants, and I believe it was a seven-month-old, his seven-month-old child, and because he is very interested in reverse speech, he was running around the house. He had twin girls, and recording, you know, baby babble, baby babble, and he was holding this tape recorder in front of his baby's pretty little baby face, and she uttered some baby babble, but reversed, reversed. It clearly was, what's that, in a child's voice? What's that? You know, obviously referring to the tape recorder being held in front of the child's face. It stood your hair right up on end. I guarantee. I really don't know what to tell you, except that of course our program is new in Canada, and they're sort of you know trying it out on you all to see how you like it, and so if you like it, why call them up and tell them? It sure would be nice if you would carry more of the program. If you hate it, call up and say, "Get that crazy man off our airwaves." West of the Rockies, you're on the air.
+Okay, you've got it a little wrong. If you listen on the air, I'll repeat it for you. These were infants, and I believe it was a seven-month-old, his seven-month-old child, and because he is very interested in reverse speech, he was running around the house. He had twin girls, and recording, you know, baby babble, baby babble, and he was holding this tape recorder in front of his baby's pretty little baby face, and she uttered some baby babble, but reversed, reversed, it clearly was, "What's that?" In a child's voice, "What's that?" You know, obviously referring to the tape recorder being held in front of the child's face. It stood your hair right up on end. I guarantee. I really don't know what to tell you, except that of course our program is new in Canada, and they're sort of you know trying it out on you all to see how you like it, and so if you like it, why, call them up and tell them, "It sure would be nice if you would carry more of the program." If you hate it, call up and say, "Get that crazy man off our airwaves." West of the Rockies, you're on the air.
 
 [02:07:43] Caller 9 (Dennis):  
 Hi, Art.
@@ -1997,7 +1997,7 @@ Yes, sir.
 Hi, this is Dennis from California.
 
 [02:07:47] Art Bell:  
-Hello,
+Hello.
 
 [02:07:47] Caller 9 (Dennis):  
 Los Angeles, to be exact.
@@ -2015,10 +2015,10 @@ Yes.
 Can you explain some of that? Because I thought I heard you talking about it a while back, and I didn't quite catch everything. What do you know about it?
 
 [02:08:05] Art Bell:  
-Well, only that it it it seems to be a state in which people awaken, or maybe they're in that sort of twilight between sleep and wakefulness, and they they're in a state where they cannot move, they can't budge a muscle. They even forcing themselves to try to move. They are virtually paralyzed.
+Well, only that it seems to be a state in which people awaken, or maybe they're in that sort of twilight between sleep and wakefulness, and they're in a state where they cannot move, they can't budge a muscle. They... Even forcing themselves to try to move, they are virtually paralyzed.
 
 [02:08:28] Caller 9 (Dennis):  
-Yes, that's that's something I suffer with probably about three times a month.
+Yes, that's something I suffer with probably about three times a month.
 
 [02:08:32] Art Bell:  
 It would be frightening.
@@ -2036,7 +2036,7 @@ Yeah. It also. I at first I thought it was like the beginnings of an outer body 
 Yeah. Do you think that you and when it occurs, you are fully conscious, or do you think you're in some sort of transitional state?
 
 [02:08:48] Caller 9 (Dennis):  
-Well, Art, I'll tell you, I I am fully conscious because sometimes my eyes will be like a quarter of the way open, and if I'm laying on my side, I can see things in my room. I can see the the window or the the television set or the the pictures on the wall.
+Well, Art, I'll tell you, I am fully conscious because sometimes my eyes will be like a quarter of the way open, and if I'm laying on my side, I can see things in my room. I can see the window or the television set or the pictures on the wall.
 
 [02:09:05] Art Bell:  
 That would be frightening.
@@ -2054,10 +2054,10 @@ It's a feeling of excessive acceleration. I felt like my feet were being propell
 So in other words, you felt that to if you had continued to let it go, something would have happened.
 
 [02:09:32] Caller 9 (Dennis):  
-Absolutely. And what I'm getting to is, it was the time where my eyes were actually a quarter open, and I could see my hand, and I was trying to move my fingers, trying to move my hand, couldn't do it, couldn't do it, and then I felt like I was moving.
+Absolutely. And what I'm getting to is, it was the time where my eyes were actually a quarter open, and I could see my hand, and I was trying to move my fingers, trying to move my hand, couldn't do it, couldn't do it, and then I felt like I was moving my hand.
 
 [02:09:45] Art Bell:  
-Listen, I I have a newscast. Would you like to hold on?
+Listen, I have a newscast. Would you like to hold on?
 
 [02:09:49] Caller 9 (Dennis):  
 Absolutely.
@@ -2081,25 +2081,22 @@ I'm in Los Angeles.
 Los Angeles, that's right. Okay, Dennis. This involves waking up in the middle of the night, or sort of waking up. We're not sure which, but generally awake. If you can see items in the room, not being able to move a muscle or even twitch your eye, I suppose. And it's a frightening, frightening feeling, and a lot of people have it. And you said something interesting that one night you decided to just sort of let it go.
 
 [02:12:00] Caller 9 (Dennis):  
-Right? Because a lot of times you fight it. Because of
+Right. Because a lot of times you fight it. Because...
 
 [02:12:03] Art Bell:  
-Course, because nobody nobody wants to be out of control. It's a terrible feeling,
+Of course, because nobody, nobody wants to be out of control. It's a terrible feeling.
 
 [02:12:07] Caller 9 (Dennis):  
-Right? So one one night I decided, okay, I'm just going to see where it goes. Because there's always some kind of a compelling feeling that there's something else that's going to happen.
+Right. So one night I decided, "Okay, I'm just going to see where it goes." Because there's always some kind of a compelling feeling that there's something else that's going to happen.
 
 [02:12:17] Art Bell:  
 Yep.
 
 [02:12:17] Caller 9 (Dennis):  
-So I went ahead and just relaxed and went with it, and there was a feeling of propulsion at an incredible rate from my head to my toes, and going, I guess would be to the west, is the way my bed with face. So it felt like I was being propelled. Okay. And once that stopped, there's a buzzing. When this all when the when the onset of this comes, there's a buzzing that the best I can describe it is from your, the top of your head to about the middle of your abdomen, and loud ringing in your ears.
+So I went ahead and just relaxed and went with it, and there was a feeling of propulsion at an incredible rate from my head to my toes, and going, I guess would be to the west, is the way my bed would face. So it felt like I was being propelled. Okay. And once that stopped, there's a buzzing. When this all when the onset of this comes, there's a buzzing that the best I can describe it is from your, the top of your head to about the middle of your abdomen, and loud ringing in your ears.
 
-[02:12:53] Art Bell:  
-And
-
-[02:12:55] Caller 9 (Dennis):  
-So as soon as the the propelling was done, that the buzzing sort of subsided, and I wanted I could see my hand because like I said, sometimes my eyes will be a little bit open.
+[02:12:53] Caller 9 (Dennis):  
+And so as soon as the propelling was done, that the buzzing sort of subsided, and I wanted... I could see my hand because like I said, sometimes my eyes will be a little bit open.
 
 [02:13:06] Art Bell:  
 Sure.
@@ -2123,10 +2120,10 @@ And I think that what this is is the onset to an outer body experience.
 It may be.
 
 [02:13:34] Caller 9 (Dennis):  
-Yeah, and and as this was happening, the buzzing in the in the abdomen and up to the head, the ears, the ringing, all that had increased as the arm was being extended. But you know, the physical arm was still there. Now I don't know how this sounds to some of your callers, you know, but with the array of to use
+Yeah, and as this was happening, the buzzing in the abdomen and up to the head, the ears, the ringing, all that had increased as the arm was being extended. But you know, the physical arm was still there. Now I don't know how this sounds to some of your callers, you know, but with the array of...
 
 [02:13:51] Art Bell:  
-An earlier caller's phrase, kooky, no doubt. Yeah, kooky. But this is real.
+To use an earlier caller's phrase, "kooky," no doubt. Yeah, kooky. But this is real.
 
 [02:13:56] Caller 9 (Dennis):  
 Yeah.
@@ -2141,7 +2138,7 @@ Yeah, and if there's anybody else, I'd love to hear their story.
 All right, well that's an interesting one, and I certainly appreciate you telling it. Thank you. That's a really strange, disconcerting thing, and I don't know that I could do what he did and let it go. I'm really not sure I could do that. I'm one of those control freak kind of people, and I don't like the feeling of being out of control. Not one bit. It's frightening for me.
 
 [02:14:53] Art Bell:  
-All right, well here's another comment on this reverse speech thing. Really grabbed people, Art. This is definitely real. David was correct in saying that reverse speech reveals what you are thinking. I experimented with my own speech, and I was flabbergasted when I found out that when I was talking about my current relationship with a woman that I believe I truly love, I said things in reverse that were not too pleasant. I said, " Right now, I just don't understand. I guess don't want to. Just got upset. Her relatives. Oh boy. Well, it was a very interesting program. We did a program on reverse speech in the first couple of hours of the show this morning, and it was fascinating. We had clips from the likes of Neil Armstrong and O.J. Simpson and all kinds of people, even some children, and those were absolutely astounding. West of the Rockies, you're on the air. Hi.
+All right, well here's another comment on this reverse speech thing. Really grabbed people. "Art, this is definitely real. David was correct in saying that reverse speech reveals what you are thinking. I experimented with my own speech, and I was flabbergasted when I found out that when I was talking about my current relationship with a woman that I believe I truly love, I said things in reverse that were not too pleasant. I said, 'Right now, I just don't understand. I guess don't want to. Just got upset. Her relatives.'" Oh boy. Well, it was a very interesting program. We did a program on reverse speech in the first couple of hours of the show this morning, and it was fascinating. We had clips from the likes of Neil Armstrong and O.J. Simpson and all kinds of people, even some children, and those were absolutely astounding. West of the Rockies, you're on the air. Hi.
 
 [02:15:57] Caller 10 (Bill):  
 Hello, this is Bill in Edmonton, Alberta.
@@ -2150,7 +2147,7 @@ Hello, this is Bill in Edmonton, Alberta.
 Hello, Bill.
 
 [02:16:01] Caller 10 (Bill):  
-I'm just calling to you to tell you that I took your advice on calling Ted on airing your entire program.
+I'm just calling to you to tell you that I took your advice on calling CHED on airing your entire program.
 
 [02:16:07] Art Bell:  
 Oh well, thank you.
@@ -2162,7 +2159,7 @@ And about sleeping paralysis, is it called?
 Yes.
 
 [02:16:12] Caller 10 (Bill):  
-I myself experienced it once in my life and only realized it tonight. I was totally relaxed, lying on my side in my sleep, but I was there, and I sunk through my bed, through my floor, into the basement. But I didn't struggle, and like your fact, someone that faxed you said, if you don't struggle and just relax, you can get up and start moving around. I did that. It was absolutely amazing when I think about it. This was what two years ago it happened.
+I myself experienced it once in my life and only realized it tonight. I was totally relaxed, lying on my side in my sleep, but I was there, and I sunk through my bed, through my floor, into the basement. But I didn't struggle, and like your fax, someone that faxed you said, "If you don't struggle and just relax, you can get up and start moving around." I did that. It was absolutely amazing when I think about it. This was what two years ago it happened.
 
 [02:16:43] Art Bell:  
 Well, maybe I'll think it over, and one of these days I'll muster up the courage. Should it ever occur again, to let it go. I'm just not the kind of person that can let that kind of thing go.
@@ -2171,13 +2168,19 @@ Well, maybe I'll think it over, and one of these days I'll muster up the courage
 Yeah, just have to relax. It is truly amazing.
 
 [02:16:55] Art Bell:  
-I appreciate the call, sir. Okay. And the word to C H E D. You know they're experimenting with us up there, and who knows what the Canadian people are going to think of us? Crazy Americanos.
+I appreciate the call, sir.
+
+[02:16:56] Caller 10 (Bill):  
+Okay.
+
+[02:16:57] Art Bell:  
+And the word to CHED. You know they're experimenting with us up there, and who knows what the Canadian people are going to think of us? Crazy Americanos.
 
 [02:17:09] Art Bell:  
-No
+No doubt.
 
 [02:17:10] Art Bell:  
-Doubt. Wildcard line, you're on the air.
+Wildcard line, you're on the air.
 
 [02:17:12] Caller 11:  
 No, I just want just sleep paralysis.
