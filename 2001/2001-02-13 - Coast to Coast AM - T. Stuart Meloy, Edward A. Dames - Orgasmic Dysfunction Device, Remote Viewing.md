@@ -1079,7 +1079,7 @@ That's exactly what I'm saying.
 Yeah. Okay. All right. Hold on, right there, Ed. We're at the top of the hour already. Angels. That's kind of an interesting topic. I guess they're
 
 [01:27:44] Ross Mitchell:  
-Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach us at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach us at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:28:21] Art Bell:  
 Can you imagine a world with no more secrets? Can you imagine something you can do with your mind that can literally just about maybe accepting other dimensions and angels go find out about anything. That's remote viewing. That's what we're talking about, and we've got the most controversial remote viewer in the world, Major Ed Dames. We'll get right back to it. All right. Now, don't ask me why I like it so much, but the Loch Ness monster, a ghost of a dinosaur, that one really makes sense, doesn't it? The Loch Ness monster is a ghost of a dinosaur. I'll not forget that soon. All right, Ed. Welcome back.
