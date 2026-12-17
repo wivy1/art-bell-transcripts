@@ -17,7 +17,7 @@ Then we've got the case of the USS Kitty Hawk. What is that? You know what the K
 
 Now, forget all that stuff except the star. That's very important. And let me tell you about what is coming up next. Deborah Moffitt is just a regular person, an experiencer behind the acclaimed books, A Deadly Haunting and Unwelcomed, which draw upon the frightening experiences she and her family endured at the hands of their unseen tormentor. Vastly intelligent and destructive, this demon wrought havoc in their lives and home, resulting in a daily battle to maintain their own sanity. After twenty-five years, Deborah decided to tell her story, detailing what went on in her family's home during the six-year nightmare in which this entity plagued them. For these six years, can you imagine living like that? Can you imagine it? For these six years, the Moffitt family was terrorized by a demon from the past, a demon that claimed that Lee Moffitt was promised to him as a sacrifice hundreds of years ago. The entity had come to collect. There were no safe havens. There was nowhere to run. The Moffitt family had only one option, as we would all have: survive. And so, in a moment, the Moffitt story-a true haunting.
 
-I can take it.  Mike in Massachusetts said, " Art, no one's perfect. I just want to let you know before people start scolding you, it's Tabby's star, not Abby's star." Yeah, I knew that, Mike. It was just a test, and you're the only one that passed. No, Mike, I'm lying. I did blow it, and it is Tabby's star. It happens. I'm sorry. Tabby's star. It's Tabetha, so Tabby. I don't know why I like the name Abby, but I do, and gets stuck in my head. So no, Tabby. Tabby's Star. God, that's an important story. All right, now to Deborah Moffitt, and you're just not going to believe what you're about to hear. Deborah, welcome to the program.
+I can take it.  Mike in Massachusetts said, "Art, no one's perfect. I just want to let you know before people start scolding you, it's Tabby's star, not Abby's star." Yeah, I knew that, Mike. It was just a test, and you're the only one that passed. No, Mike, I'm lying. I did blow it, and it is Tabby's star. It happens. I'm sorry. Tabby's star. It's Tabetha, so Tabby. I don't know why I like the name Abby, but I do, and gets stuck in my head. So no, Tabby. Tabby's Star. God, that's an important story. All right, now to Deborah Moffitt, and you're just not going to believe what you're about to hear. Deborah, welcome to the program.
 
 [00:16:43] Deborah Moffitt:  
 Thank you, Art. Thank you for having me on.
@@ -197,19 +197,19 @@ I don't know-
 You know what? There's so many things about this to this day that I still don't know.
 
 [00:23:26] Art Bell:  
-I'm glad you're saying I don't know. Listen, I really worry when somebody comes on the show with me, Deborah, and gives me an answer to everything I ask. When I hear somebody finally say, " I don't know," I love it.
+I'm glad you're saying I don't know. Listen, I really worry when somebody comes on the show with me, Deborah, and gives me an answer to everything I ask. When I hear somebody finally say, "I don't know," I love it.
 
 [00:23:42] Deborah Moffitt:  
 No, well, I just don't know.
 
 [00:23:42] Art Bell:  
-It gives credibility to the story. You know, usually you ask, you push hard enough, and somebody says, " Well, the demon told me one night when I had a deep sleep, you know, or something like that." In other words, they try to provide an answer to every single question you ask. And as an interviewer, I've learned that's not a good sign. So stand by, Debbie, and we'll get back to you.
+It gives credibility to the story. You know, usually you ask, you push hard enough, and somebody says, "Well, the demon told me one night when I had a deep sleep, you know, or something like that." In other words, they try to provide an answer to every single question you ask. And as an interviewer, I've learned that's not a good sign. So stand by, Debbie, and we'll get back to you.
 
 [00:24:07] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. A U.S. official briefed on the matter says U.S. intelligence agencies have assembled preliminary evidence that a bomb brought down the Russian airliner on Saturday, according to the Associated Press. The official says that intercepted communications played a role in the tentative conclusion that the Islamic State group's Sinai affiliate planted an explosive device on the plane. The official, who spoke on condition of anonymity, and others said that there have been no formal judgment rendered by the CIA or other intelligence agencies, and that forensic evidence from the blast site, including the airplane's black box, were still being analyzed. All Egypt-bound flights from Britain have been suspended, prompting the resignation and replacement of Sharm El-Sheikh Airport's chairman. Russia has said in a statement on Wednesday that the black box to the downed flight had been recovered, but had suffered serious damages. A California man complaining of a headache is lucky to be alive. The 26-year-old arrived at an emergency room complaining of a severe headache and nausea when he suddenly slipped into a coma. Doctors immediately went to work and exposed that a tapeworm had been living in the man's brain. The worm had formed a cyst in the student's brain, blocking fluids like a cork in a bottle, according to the young man's doctor. The doctor also said that another 30 minutes of that blockage, and he would have been dead. His doctor revealed that tapeworm eggs likely made it into the man's intestine from something else he had eaten. Eventually, the single larva might have made it into the man's brain. The U.S. Centers for Disease Control and Prevention said infection from pork tapeworms is a problem worldwide and is spread most easily in developing communities where pigs have access to human waste and where hygiene and sanitation are poor. Tapeworm larvae can cause cysts in the body and are common enough that the World Health Organization calls the problem the most frequent preventable cause of epilepsy worldwide. People can prevent contamination by proper washing of hands, washing and peeling raw fruits and vegetables before eating, and being careful about drinking only safe water while traveling. According to the New York Times, a new Star Trek series will be scheduled to debut by 2017. Following two successful recent box office runs of Star Trek in 2009 and 2013, the series could be boldly returning to CBS in just a little over a year. The show has enjoyed five different television series since its inception in 1966, as well as 12 movies, with two more scheduled for debut in 2016 and 2019. Alex Kurtzman, executive producer to the latest movies, will also produce the new series, though the storyline is said to be unrelated. This has been Amy Martin for Dark Matter Network News.
 
 [00:27:07] Art Bell:  
-Actually, Mike in Virginia said, " Are you planning on doing a prediction show this year?" Of course, Mike. It's a tradition. Has been. The only thing I don't have, of course, is last year's predictions to make bonks out of. So it'll be a very positive show, looking ahead only, or maybe two days of it. I don't know. And then you may have heard my remark prior to the break that I was hearing voices in my head. David, Yes, I was hearing voices, and I called Keith, who operates, you know, the board down there in Arizona. And I said, Keith, I'm hearing voices. Now, either they heard it on the air and will tell me, or you did it there. And he said, No, not me, not me. And then a moment passes. He said, Oh God, I left the mic on. And let me tell you, there's nothing more demonic than the Rowland voice in your ear. Demonic indeed. And since I'm on the subject of the wormhole and messages you can send, if you are a time traveler, you get to pick. By the way, we've got between seventy-five and somewhere like eighty shows now in the hopper. You can go back and you can listen to old shows. You can hear last night's show in the afternoon when you want to hear it, and you have access to the wormhole. You can send me messages about how I screw up, and so much more. All right. That said, yes, Rowland's voice is demonic indeed. Debbie, welcome back.
+Actually, Mike in Virginia said, "Are you planning on doing a prediction show this year?" Of course, Mike. It's a tradition. Has been. The only thing I don't have, of course, is last year's predictions to make bonks out of. So it'll be a very positive show, looking ahead only, or maybe two days of it. I don't know. And then you may have heard my remark prior to the break that I was hearing voices in my head. David, Yes, I was hearing voices, and I called Keith, who operates, you know, the board down there in Arizona. And I said, Keith, I'm hearing voices. Now, either they heard it on the air and will tell me, or you did it there. And he said, No, not me, not me. And then a moment passes. He said, Oh God, I left the mic on. And let me tell you, there's nothing more demonic than the Rowland voice in your ear. Demonic indeed. And since I'm on the subject of the wormhole and messages you can send, if you are a time traveler, you get to pick. By the way, we've got between seventy-five and somewhere like eighty shows now in the hopper. You can go back and you can listen to old shows. You can hear last night's show in the afternoon when you want to hear it, and you have access to the wormhole. You can send me messages about how I screw up, and so much more. All right. That said, yes, Rowland's voice is demonic indeed. Debbie, welcome back.
 
 [00:29:03] Deborah Moffitt:  
 Thank you.
@@ -398,7 +398,7 @@ Right? But at least you can see that person, and you can deal with them.
 True.
 
 [00:33:59] Deborah Moffitt:  
-We confronted him. He said, " I've never been in that room. I never touch it."
+We confronted him. He said, "I've never been in that room. I never touch it."
 
 [00:34:04] Art Bell:  
 I have a room like that in my house. There is nothing but very expensive, very complicated radios inside, and so nobody goes in there.
@@ -530,13 +530,13 @@ No, and this gentleman was all alone.
 Gotcha.
 
 [00:37:42] Deborah Moffitt:  
-So then, within a few weeks, the gentleman said, " I'm leaving."
+So then, within a few weeks, the gentleman said, "I'm leaving."
 
 [00:37:47] Art Bell:  
 Don't blame him.
 
 [00:37:47] Deborah Moffitt:  
-Didn't give us a reason why. Just said, " I'm going," and within he told us that on Friday, and by Sunday he was gone.
+Didn't give us a reason why. Just said, "I'm going," and within he told us that on Friday, and by Sunday he was gone.
 
 [00:37:53] Art Bell:  
 Okay, so I would guess that he was experiencing things over there, or tired of getting accused of doing things over there.
@@ -566,7 +566,7 @@ I looked at it, and then I looked back, and I looked again at it within like a b
 Oh, bad.
 
 [00:38:42] Deborah Moffitt:  
-My husband came out. I said, " You're not going to believe this," and he didn't. He said, " No, you didn't see it right to begin with. They were all turned backwards. Maybe this man had problems. He did these weird things. So just let it go." So I knew though what I saw.
+My husband came out. I said, "You're not going to believe this," and he didn't. He said, "No, you didn't see it right to begin with. They were all turned backwards. Maybe this man had problems. He did these weird things. So just let it go." So I knew though what I saw.
 
 [00:38:58] Art Bell:  
 Right. That's right. I understand. You know what you see, and what you see is what you saw.
@@ -584,7 +584,7 @@ He made plans to come back the next day to start cleaning. He kept the place pre
 Ay, yi, yi.
 
 [00:39:19] Deborah Moffitt:  
-And I just looked, and my husband said, " Oh, somebody must have came in the house," because he didn't. He wouldn't want to believe. He was so afraid of the paranormal. He wouldn't want to believe something paranormal was happening, so he would try to make excuses what was happening.
+And I just looked, and my husband said, "Oh, somebody must have came in the house," because he didn't. He wouldn't want to believe. He was so afraid of the paranormal. He wouldn't want to believe something paranormal was happening, so he would try to make excuses what was happening.
 
 [00:39:35] Art Bell:  
 Most normal people would.
@@ -608,7 +608,7 @@ Two completely opposite things. I looked at it as something. At the time, I wasn
 Right.
 
 [00:40:14] Deborah Moffitt:  
-I looked at this as something absolutely fascinating. Look what was happening! You know, it was like my mind was going in circles, trying to figure out what was going on. My husband's first instinct was, " Let's get out of here. Let's go. Let's hurry. Let's get out." But I wanted to just try to understand what was going on.
+I looked at this as something absolutely fascinating. Look what was happening! You know, it was like my mind was going in circles, trying to figure out what was going on. My husband's first instinct was, "Let's get out of here. Let's go. Let's hurry. Let's get out." But I wanted to just try to understand what was going on.
 
 [00:40:31] Art Bell:  
 You and I, Debbie, have different ideas of what's interesting, and by that I mean, for example, this star out there that could be aliens. That's interesting. A room full of furniture moving itself. I run like hell.
@@ -656,7 +656,7 @@ So the next month, we decided, oh, everything's back to normal now. Maybe this g
 Right.
 
 [00:42:29] Deborah Moffitt:  
-Now during this time, the neighbor on the other side that we rented out the grandmother's house had talked to my husband and said, " Did someone die in this house?" Which no one had, and my husband told him no, but he evidently had been playing with a Ouija board. And he said he contacted something on a Ouija board.
+Now during this time, the neighbor on the other side that we rented out the grandmother's house had talked to my husband and said, "Did someone die in this house?" Which no one had, and my husband told him no, but he evidently had been playing with a Ouija board. And he said he contacted something on a Ouija board.
 
 [00:42:49] Art Bell:  
 Oh, brother!
@@ -746,7 +746,7 @@ Yes.
 You did?
 
 [00:45:20] Deborah Moffitt:  
-My husband said, " You know, this house may be haunted," and they laughed. You know, it was like back then. It was like 1987. It wasn't like today when people are more open-minded and they understand more about what's really happening out there. Back then, it was more of a joke. This is a haunted house.
+My husband said, "You know, this house may be haunted," and they laughed. You know, it was like back then. It was like 1987. It wasn't like today when people are more open-minded and they understand more about what's really happening out there. Back then, it was more of a joke. This is a haunted house.
 
 [00:45:41] Art Bell:  
 Yeah.
@@ -758,7 +758,7 @@ So they moved in. It was a younger woman and an older gentleman. They weren't ma
 Oh.
 
 [00:45:58] Deborah Moffitt:  
-And then I see her in the front yard, and she's she looks like someone had beaten her up. And I confronted her. I said, " Are you okay? What happened?" And she told me that since they moved in the house,
+And then I see her in the front yard, and she's she looks like someone had beaten her up. And I confronted her. I said, "Are you okay? What happened?" And she told me that since they moved in the house,
 
 [00:46:08] Art Bell:  
 Hold it right there. Hold it. That's a great hold it right there. Hi, everybody. I'm Art Bell. This is Midnight in the Desert. I am interviewing Deborah Moffitt, and I want to give you a warning that what's coming up is going to be really frightening stuff. If you, well, if you have a weak heart, take care. Perhaps it's not for the kids. So the first part has been sort of, I don't know, light, kind of scary for me in a way, but not the heavy duty stuff that's coming. Here once again is Deborah Moffitt. Deborah, welcome back. So the neighbor was there, looking as though she'd been pummeled.
@@ -770,7 +770,7 @@ Right.
 And you asked her,
 
 [00:46:55] Deborah Moffitt:  
-And she said she told me ever since they moved into the house that her boyfriend had become hostile. She said she doesn't know she didn't know what had happened to him. I told her you know she had to get away from him. She said, " Don't worry, I can take care of myself." And that was the last time I ever saw her. Within a week, everything was quiet. But I didn't see Michelle. Another week went by, no Michelle. I saw him out in the front yard. I said, " How is Michelle? I haven't seen her in a while." He said, " Michelle left," and that was I thought Michelle left. That was the last I heard about it. Within the month, he moved out. He just said he had to leave. No problem. He just was leaving. We went up there to clean the house, and it was spotless. I mean, it was bleached. It was cleaned. There wasn't a bit of dust anywhere. The only thing missing was a rug. It was like a throw rug, big throw rug.
+And she said she told me ever since they moved into the house that her boyfriend had become hostile. She said she doesn't know she didn't know what had happened to him. I told her you know she had to get away from him. She said, "Don't worry, I can take care of myself." And that was the last time I ever saw her. Within a week, everything was quiet. But I didn't see Michelle. Another week went by, no Michelle. I saw him out in the front yard. I said, "How is Michelle? I haven't seen her in a while." He said, "Michelle left," and that was I thought Michelle left. That was the last I heard about it. Within the month, he moved out. He just said he had to leave. No problem. He just was leaving. We went up there to clean the house, and it was spotless. I mean, it was bleached. It was cleaned. There wasn't a bit of dust anywhere. The only thing missing was a rug. It was like a throw rug, big throw rug.
 
 [00:47:48] Art Bell:  
 Suspicious. Did anybody check out under the upside down trees? Dead trees.
@@ -782,7 +782,7 @@ No, we. So we decided we just locked it up. We didn't know at this. By this time
 Okay.
 
 [00:48:19] Deborah Moffitt:  
-After he left, about a week or so, maybe two weeks later, someone was knocking at that door. I was in the front yard. I yelled over, " He doesn't live there anymore." He asked me, " Well, do you know where he is?" I said, " No." He said, " Did you hear what happened to Michelle?" And I said, " No, I haven't heard anything about Michelle." He said, " They found Michelle beaten to death, wrapped in a rug in a landfill."
+After he left, about a week or so, maybe two weeks later, someone was knocking at that door. I was in the front yard. I yelled over, "He doesn't live there anymore." He asked me, "Well, do you know where he is?" I said, "No." He said, "Did you hear what happened to Michelle?" And I said, "No, I haven't heard anything about Michelle." He said, "They found Michelle beaten to death, wrapped in a rug in a landfill."
 
 [00:48:42] Art Bell:  
 Oh my God!
@@ -920,7 +920,7 @@ No, not really. But my mother-in-law said we need to go find out if one of us is
 Okay.
 
 [00:55:40] Deborah Moffitt:  
-So we went to the psychologist, explained the whole situation. He was dubious at first. The more we explained to him, the more he started to believe. Finally, he said, " I can't help you." He said, " You need to go to a parapsychologist, or you need to get in touch with a church or some kind of institution that studies this kind of things." I can't do anything to help you. So that was the first.
+So we went to the psychologist, explained the whole situation. He was dubious at first. The more we explained to him, the more he started to believe. Finally, he said, "I can't help you." He said, "You need to go to a parapsychologist, or you need to get in touch with a church or some kind of institution that studies this kind of things." I can't do anything to help you. So that was the first.
 
 [00:56:01] Art Bell:  
 Probably gave you a referral slip and a $200 bill.
@@ -932,16 +932,16 @@ Okay, it was a big bill. My mother-in-law contacted the local church. She had be
 Right.
 
 [00:56:26] Deborah Moffitt:  
-She contacted the church. The priest agreed to come to the house. He came to the house. It was an older gentleman. He walked in the house. He walked into the foyer and he wouldn't move from there. He was supposed to go through the whole house and bless the house. He said, " No, no, I don't have to. I can make. I can do it here." He took out his holy water and he made the sign of the cross in the hallway, and he said, " Okay, it's blessed." And my mother-in-law said, " Aren't you supposed to go to every room and do this?" He said, " No, no, this is good enough. I have to leave."
+She contacted the church. The priest agreed to come to the house. He came to the house. It was an older gentleman. He walked in the house. He walked into the foyer and he wouldn't move from there. He was supposed to go through the whole house and bless the house. He said, "No, no, I don't have to. I can make. I can do it here." He took out his holy water and he made the sign of the cross in the hallway, and he said, "Okay, it's blessed." And my mother-in-law said, "Aren't you supposed to go to every room and do this?" He said, "No, no, this is good enough. I have to leave."
 
 [00:56:58] Art Bell:  
 Huh.
 
 [00:56:59] Deborah Moffitt:  
-So then my mother-in-law decided she would try to explain to him what was going on, and he didn't want to hear it. He looked at me and said, " Ladies, when they get this age, they get a little crazy. I got to get out of here." And he just ran out of the house and jumped into his car.
+So then my mother-in-law decided she would try to explain to him what was going on, and he didn't want to hear it. He looked at me and said, "Ladies, when they get this age, they get a little crazy. I got to get out of here." And he just ran out of the house and jumped into his car.
 
 [00:57:16] Art Bell:  
-Huh. So the way you're telling the story, it sounds like he felt whatever it was either was lazy, or felt whatever it was, and said, " I'm out of here."
+Huh. So the way you're telling the story, it sounds like he felt whatever it was either was lazy, or felt whatever it was, and said, "I'm out of here."
 
 [00:57:28] Deborah Moffitt:  
 That's what I think it was because he looked frightened. It wasn't like you know he was too old to do it. It was just like he just wanted to leave. He wasn't comfortable.
@@ -1097,7 +1097,7 @@ Well, I'm impressed that there were four of you who, after immediately cleaning 
 It did. At that point, we knew it wasn't one of us, and no one else could get in there.
 
 [01:04:01] Art Bell:  
-All right. So usually, you know, when there's a button and it says " Don't press this button," everybody does. They press the button. So it didn't want you to go in the attic. And oh my God, there's a mouse crawling across my table. I'm serious. Excuse me for a moment.
+All right. So usually, you know, when there's a button and it says "Don't press this button," everybody does. They press the button. So it didn't want you to go in the attic. And oh my God, there's a mouse crawling across my table. I'm serious. Excuse me for a moment.
 
 [01:04:19] Deborah Moffitt:  
 Okay.
@@ -1172,13 +1172,13 @@ We tried everything. We called Loyd Auerbach. He was in charge. He had a paranor
 I know him. Yes.
 
 [01:08:05] Deborah Moffitt:  
-Yeah, he sent Chris Chacon out, and I remember Chris Chacon came out, and he had at that time I've never seen one before one of those meters, EMF meters or whatever it is. And he went through the house and he checked it with that and everything. And when he was done, he couldn't do anything. He said- I said, "Well, what is it? What's going on?" And he said to me, very, very nice gentleman, He said, " There's some things in this world you're never going to understand." And that was all they could do for us.
+Yeah, he sent Chris Chacon out, and I remember Chris Chacon came out, and he had at that time I've never seen one before one of those meters, EMF meters or whatever it is. And he went through the house and he checked it with that and everything. And when he was done, he couldn't do anything. He said- I said, "Well, what is it? What's going on?" And he said to me, very, very nice gentleman, He said, "There's some things in this world you're never going to understand." And that was all they could do for us.
 
 [01:08:33] Art Bell:  
 Did he get-
 
 [01:08:34] Deborah Moffitt:  
-Everyone that came. And we called, we went, we there was no one we didn't try. We tried magicians, we tried people that practice Wiccan. We tried, we went to Thelma Moss. She sent out Kerry Gaynor because she wasn't doing it at the time. He came to try to help us. No one could get rid of it. They would say, " We'll pray for you." We had religious people come out. We'll pray for you, but no one could help us.
+Everyone that came. And we called, we went, we there was no one we didn't try. We tried magicians, we tried people that practice Wiccan. We tried, we went to Thelma Moss. She sent out Kerry Gaynor because she wasn't doing it at the time. He came to try to help us. No one could get rid of it. They would say, "We'll pray for you." We had religious people come out. We'll pray for you, but no one could help us.
 
 [01:09:07] Art Bell:  
 Oh. Well. Okay. I'm lost. I mean, at this point, what does anybody do? You mentioned he had a meter. Did anything register on the meter?
@@ -1358,7 +1358,7 @@ So that's where it did all its writing, and it wouldn't write a little bit. It w
 Examples, please, of what it said.
 
 [01:21:45] Deborah Moffitt:  
-It would like I said at first, it would tell us what to do. How I got how it changed was like this. This was after like two years of going through this constant terror, especially with my mother-in-law, and it got to the point it was just too much. Then something happened. The entity locked her in the pantry. She got up to get some paper towels. It locked her in the pantry, and it did grab her by the throat and throttled her. Now, like I said, with its strength and its power, it could have killed her if it wanted to, but it didn't. But it did leave marks on her throat. At that time, it just got to the point where I felt so helpless because what can you do? I couldn't. I was trying to protect her the best I could, but how can you fight something you can't see? So I went into the mirror. At this time, I was very angry with the entity, and I confronted it. And I told it, " I said, listen, I'm going to treat you with respect. You'll treat me with respect. You're not to touch my child, my husband, or my mother-in-law, Lee." And I left the bathroom to see what it was going to say. A minute later, I walked back in, and it wrote on the mirror, " I will not touch the child. I will not touch your husband, but Lee belongs to me." That's when it told me when I asked it why. That's when it wrote the story of what happened in the past and why she belonged to him.
+It would like I said at first, it would tell us what to do. How I got how it changed was like this. This was after like two years of going through this constant terror, especially with my mother-in-law, and it got to the point it was just too much. Then something happened. The entity locked her in the pantry. She got up to get some paper towels. It locked her in the pantry, and it did grab her by the throat and throttled her. Now, like I said, with its strength and its power, it could have killed her if it wanted to, but it didn't. But it did leave marks on her throat. At that time, it just got to the point where I felt so helpless because what can you do? I couldn't. I was trying to protect her the best I could, but how can you fight something you can't see? So I went into the mirror. At this time, I was very angry with the entity, and I confronted it. And I told it, "I said, listen, I'm going to treat you with respect. You'll treat me with respect. You're not to touch my child, my husband, or my mother-in-law, Lee." And I left the bathroom to see what it was going to say. A minute later, I walked back in, and it wrote on the mirror, "I will not touch the child. I will not touch your husband, but Lee belongs to me." That's when it told me when I asked it why. That's when it wrote the story of what happened in the past and why she belonged to him.
 
 [01:23:07] Art Bell:  
 Well, wait a minute. It wrote the whole story.
@@ -1382,7 +1382,7 @@ Because I was so worried about everybody else and making sure they were safe, an
 Did you get any photographs of all this?
 
 [01:24:26] Deborah Moffitt:  
-This is you know this is funny. When it first started, we'd had one researcher come and he would say, " Now take pictures of everything that happens and document everything so that you can show the next researcher or you can show me what's happening."
+This is you know this is funny. When it first started, we'd had one researcher come and he would say, "Now take pictures of everything that happens and document everything so that you can show the next researcher or you can show me what's happening."
 
 [01:24:39] Art Bell:  
 Yes.
@@ -1412,7 +1412,7 @@ So we took- during this whole, like, six-year period. We must have taken a thous
 Okay.
 
 [01:25:04] Deborah Moffitt:  
-Right. But this is what would happen. The next researcher that would come would say to us, " Now you got to get rid of all these pictures. You got to get rid of all this documentation because you're keeping it here. You're acknowledging it and you're making it stay. So throw all this away." So it was a constant taking pictures, throwing them away, taking pictures, throwing them away. So luckily, my husband, who was a hoarder, he would not throw them all away. He had a box which I didn't know about until he died. He would take some of the pictures and he'd throw them all the time in the box. So I have like over 200 pictures, 250 pictures of the demon writing and the things that happened with the negatives. So I have a box full of those, but they're not all the pictures because we threw most of them away.
+Right. But this is what would happen. The next researcher that would come would say to us, "Now you got to get rid of all these pictures. You got to get rid of all this documentation because you're keeping it here. You're acknowledging it and you're making it stay. So throw all this away." So it was a constant taking pictures, throwing them away, taking pictures, throwing them away. So luckily, my husband, who was a hoarder, he would not throw them all away. He had a box which I didn't know about until he died. He would take some of the pictures and he'd throw them all the time in the box. So I have like over 200 pictures, 250 pictures of the demon writing and the things that happened with the negatives. So I have a box full of those, but they're not all the pictures because we threw most of them away.
 
 [01:25:48] Art Bell:  
 Yeah, but it would be enough.
@@ -1424,7 +1424,7 @@ Yeah,
 It would be enough.
 
 [01:25:51] Deborah Moffitt:  
-In the book, Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, " Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one never knew anything about it. Even my kids didn't know about it.
+In the book, Unwelcomed. That's why I actually wrote the second book because the second book actually I just wanted to show people the pictures. There's over 100 pictures in that book of what went on, and that's what's so fascinating. Even me who went through it. See, for 25 years we hid it because once it left, we decided we're not going to talk about it because people said, "Well, don't talk about it because you'll bring it back." So we didn't want it to come back. So we never, for 25 years, we made a vow. We never spoke to a person about it. No one never knew anything about it. Even my kids didn't know about it.
 
 [01:26:24] Art Bell:  
 You said you indicated that something strange happened. Well, go ahead. Your husband died.
@@ -1478,7 +1478,7 @@ So half the dog was on one side and half was on the other.
 Oh my God!
 
 [01:28:02] Deborah Moffitt:  
-And I just I could cry when I even think about it. Why we left that dog there. I remember saying, " Please let's take him. No, he'll be okay. One night we'll pick him up tomorrow," and he wasn't. It's so sad. She- it was just-
+And I just I could cry when I even think about it. Why we left that dog there. I remember saying, "Please let's take him. No, he'll be okay. One night we'll pick him up tomorrow," and he wasn't. It's so sad. She- it was just-
 
 [01:28:17] Art Bell:  
 All right, you did contact Ed and Lorraine Warren, right?
@@ -1502,7 +1502,7 @@ And so they said they would stop and try and see if they could help us. Ed Warre
 Okay, so the Warrens tried, but no luck.
 
 [01:29:36] Deborah Moffitt:  
-They came. She we all sat down. She said, " I'm going to walk through the house." She walked through the house. She came back down. She had she was rather pale, and I remember she looked at us and said, " This is the this demon is the most powerful ancient evil demon I have ever experienced." She said, " That this is bad." I remember turning to Ed and saying, " This is bad, Ed. This is really bad." Of course, my mother-in-law. I mean, my mother-in-law almost passed out when she heard this because that really scared her. They told us they didn't have any contacts in California, someone who could come and help us, other than them.
+They came. She we all sat down. She said, "I'm going to walk through the house." She walked through the house. She came back down. She had she was rather pale, and I remember she looked at us and said, "This is the this demon is the most powerful ancient evil demon I have ever experienced." She said, "That this is bad." I remember turning to Ed and saying, "This is bad, Ed. This is really bad." Of course, my mother-in-law. I mean, my mother-in-law almost passed out when she heard this because that really scared her. They told us they didn't have any contacts in California, someone who could come and help us, other than them.
 
 [01:30:11] Art Bell:  
 Right.
@@ -1526,7 +1526,7 @@ But you know, at the time, I think there was more than one thing in the house be
 Wow!
 
 [01:31:51] Deborah Moffitt:  
-And he kind of became something different than what he was, and he stood up and he walked towards Ed, and he dragged his one leg, and he went towards Ed, and when Ed saw him coming towards him, he got frightened, and he held up a little piece of wood he had, and he said, " This is a holy relic from the cross. You can't harm me." And my father-in-law, in a voice that was completely different than his, but his voice said, " I'm going to bite your hand off and take your hand and that wood and chew it up and spit it in your face." And then all of a sudden, my father-in-law turned around, walked back in the couch, sat down on the couch, and went back to normal.
+And he kind of became something different than what he was, and he stood up and he walked towards Ed, and he dragged his one leg, and he went towards Ed, and when Ed saw him coming towards him, he got frightened, and he held up a little piece of wood he had, and he said, "This is a holy relic from the cross. You can't harm me." And my father-in-law, in a voice that was completely different than his, but his voice said, "I'm going to bite your hand off and take your hand and that wood and chew it up and spit it in your face." And then all of a sudden, my father-in-law turned around, walked back in the couch, sat down on the couch, and went back to normal.
 
 [01:32:32] Art Bell:  
 This is a horror movie.
@@ -1574,7 +1574,7 @@ He loved to talk. I would go in and talk to him all the time. If I talked to him
 Now you're serious. Are you really serious about the rats just staring at you?
 
 [01:33:49] Deborah Moffitt:  
-I swear to you, they just would stare at you. They wouldn't run. They just look at you. And we'd have to back. I remember backing out of the pantry with Ma, and we say, " Oh my God!" And then you know, my father-in-law said, " Oh, don't worry." He said, " I'll go get rat poison." And Mister Entity wrote on the mirror, " If you get rat poison, not only the rats will get the poison."
+I swear to you, they just would stare at you. They wouldn't run. They just look at you. And we'd have to back. I remember backing out of the pantry with Ma, and we say, "Oh my God!" And then you know, my father-in-law said, "Oh, don't worry." He said, "I'll go get rat poison." And Mister Entity wrote on the mirror, "If you get rat poison, not only the rats will get the poison."
 
 [01:34:10] Art Bell:  
 Oh my God!
@@ -1601,7 +1601,7 @@ Yeah. So, you're freaking me out a little bit now. I so when we come back, I wan
 Oh, certainly, I'd enjoy it.
 
 [01:36:18] Art Bell:  
-All right. What a night this has been. And if she had not come to the story on the rats, I would have been probably. I'd be feeling a lot better right now. I'm telling you, I've never had anything like that happen in my life. You know, they run; they should be afraid of us, right? This guy was staring straight at me, and that must have gone on for ten to fifteen seconds or so before I turned around to get the camera. You know, iPhone 6 with the camera. Then he was gone. Shouldn't say he. I named her Abby, right? Ay, yi, yi. This is Midnight in the Desert. Well, okay. Cheers to the person who said, " Why don't we name that mouse Abby Normal?" Yeah, thanks a lot. All right, my guest is Staring Rats, Deborah Moffitt. So, if you have questions for her, and I can imagine you would, I certainly do, and incidentally, you can go to my website. Not only seeing a picture of where that mouse was, it's the little device with all the little white buttons. That's where the mouse was, and also you can see some pictures that Deborah took. So, for all those reasons, go to my website now and click on a picture of my guest Deborah Moffitt, and follow the links. Apparently, it'll take it'll go over to her website or maybe some pictures on my website. I'm not really sure. We're about to go to the phones, and I really do want your help in asking questions. This is a very, very long-term, significant haunting case or demon case, I guess a demon case, right? We'll talk more about that. Anyway, here's the talk. You're welcome to call now at area code 952-225-5278. That's area code 952-225-5278. You can reach us as well on Skype. North America is we are simply MITD51 Midnight in the Desert 51, MITD just the letters. It's not case sensitive. You can make it anything you want. MITD51. If you're outside of North America, it's MITD55 MITD55. Once again, here is Debbie. Okay, Debbie, this is such an incredible, incredible story in every way I can think of. You then called and you sort of gave us the story, Doctor Paglini, and a lot of people on this show have a lot of respect for Doctor Paglini, the late great Doctor Paglini.
+All right. What a night this has been. And if she had not come to the story on the rats, I would have been probably. I'd be feeling a lot better right now. I'm telling you, I've never had anything like that happen in my life. You know, they run; they should be afraid of us, right? This guy was staring straight at me, and that must have gone on for ten to fifteen seconds or so before I turned around to get the camera. You know, iPhone 6 with the camera. Then he was gone. Shouldn't say he. I named her Abby, right? Ay, yi, yi. This is Midnight in the Desert. Well, okay. Cheers to the person who said, "Why don't we name that mouse Abby Normal?" Yeah, thanks a lot. All right, my guest is Staring Rats, Deborah Moffitt. So, if you have questions for her, and I can imagine you would, I certainly do, and incidentally, you can go to my website. Not only seeing a picture of where that mouse was, it's the little device with all the little white buttons. That's where the mouse was, and also you can see some pictures that Deborah took. So, for all those reasons, go to my website now and click on a picture of my guest Deborah Moffitt, and follow the links. Apparently, it'll take it'll go over to her website or maybe some pictures on my website. I'm not really sure. We're about to go to the phones, and I really do want your help in asking questions. This is a very, very long-term, significant haunting case or demon case, I guess a demon case, right? We'll talk more about that. Anyway, here's the talk. You're welcome to call now at area code 952-225-5278. That's area code 952-225-5278. You can reach us as well on Skype. North America is we are simply MITD51 Midnight in the Desert 51, MITD just the letters. It's not case sensitive. You can make it anything you want. MITD51. If you're outside of North America, it's MITD55 MITD55. Once again, here is Debbie. Okay, Debbie, this is such an incredible, incredible story in every way I can think of. You then called and you sort of gave us the story, Doctor Paglini, and a lot of people on this show have a lot of respect for Doctor Paglini, the late great Doctor Paglini.
 
 [01:39:26] Deborah Moffitt:  
 Well, like I said, she was just awesome.
@@ -1628,7 +1628,7 @@ It is so amazing.
 Spear.
 
 [01:40:46] Deborah Moffitt:  
-That's something I still have today. One night, my father-in-law jumps out of bed, and he said, " Oh, like something had touched him," and it was like three in the morning. We go over to his bed, and in his bed, he picks up a spearhead. It's about oh seventeen inches long. It's made of iron, some type of metal. Looks like iron, and it's hand forged. It's really old. And Mister Entity writes on the mirror that he wants a blood sacrifice,
+That's something I still have today. One night, my father-in-law jumps out of bed, and he said, "Oh, like something had touched him," and it was like three in the morning. We go over to his bed, and in his bed, he picks up a spearhead. It's about oh seventeen inches long. It's made of iron, some type of metal. Looks like iron, and it's hand forged. It's really old. And Mister Entity writes on the mirror that he wants a blood sacrifice,
 
 [01:41:17] Art Bell:  
 And provides the spear,
@@ -1652,19 +1652,19 @@ Yeah. The gentleman there, we got to go in the back with all the tables, and the
 Really?
 
 [01:42:28] Deborah Moffitt:  
-And he said it looked like it was brand new. He couldn't understand it because it looked so new, like it was just made. And he said it wasn't for hunting. It wasn't for warfare because of the way it was sharpened. He could tell. He said this was a type of spearhead that's used for the shamans used for magical rituals. So, I remember when I came home and I asked Mr. Entity, " Where did you get this?" He said, " I got it from the Congo." But he told us it was a very special, special implement, and that it had to be used for the blood ritual.
+And he said it looked like it was brand new. He couldn't understand it because it looked so new, like it was just made. And he said it wasn't for hunting. It wasn't for warfare because of the way it was sharpened. He could tell. He said this was a type of spearhead that's used for the shamans used for magical rituals. So, I remember when I came home and I asked Mr. Entity, "Where did you get this?" He said, "I got it from the Congo." But he told us it was a very special, special implement, and that it had to be used for the blood ritual.
 
 [01:43:00] Art Bell:  
 This was a very conversational demon.
 
 [01:43:03] Deborah Moffitt:  
-It talked all the time. Matter of fact, I told it, " No, you're not." I actually said, " No, you're not getting a blood ritual. I'm not going to let it happen." And it got so upset, it blew out all the windows in the top floor.
+It talked all the time. Matter of fact, I told it, "No, you're not." I actually said, "No, you're not getting a blood ritual. I'm not going to let it happen." And it got so upset, it blew out all the windows in the top floor.
 
 [01:43:20] Art Bell:  
 Who did all the repairs?
 
 [01:43:22] Deborah Moffitt:  
-My father-in-law and myself. I mean, we had big tubs of plaster because he used to gouge in the wall. If you look at some of the pictures, you can see he used to just take something and gouge in the walls. That's why I was actually happy when he started writing on the mirror, because when he started writing on the mirror, he stopped gouging everything in the walls. I remember one of the researchers said to us, " Well, why are you letting him write on the mirror? Just take the soap away. Don't let him write on the mirror." And then I tried to explain to him, " Well, if he if we take the soap away, he destroys the house. It's best that he puts it on the mirror. We can wipe it off."
+My father-in-law and myself. I mean, we had big tubs of plaster because he used to gouge in the wall. If you look at some of the pictures, you can see he used to just take something and gouge in the walls. That's why I was actually happy when he started writing on the mirror, because when he started writing on the mirror, he stopped gouging everything in the walls. I remember one of the researchers said to us, "Well, why are you letting him write on the mirror? Just take the soap away. Don't let him write on the mirror." And then I tried to explain to him, "Well, if he if we take the soap away, he destroys the house. It's best that he puts it on the mirror. We can wipe it off."
 
 [01:43:59] Art Bell:  
 Right.
@@ -1766,15 +1766,15 @@ Right. Here's what happened, Doctor Paglini. Like I told you, she told us how po
 Yes.
 
 [01:46:42] Deborah Moffitt:  
-She said to me, she said, " Listen, the reason I can't get rid of this is because somebody in the house is giving it permission to stay. And if someone gives it permission to stay in the house, no one can get rid of it." She said, ' I'm not telling you I can get rid of it, even if that person leaves.' She said, ' But we have a better chance.' So she said, I said, "Well, who is it?" She said, "We'll find out tonight." She said, ' I'm going to do something.' She said, ' Tomorrow you call me and you let me know what happens tomorrow night.'
+She said to me, she said, "Listen, the reason I can't get rid of this is because somebody in the house is giving it permission to stay. And if someone gives it permission to stay in the house, no one can get rid of it." She said, ' I'm not telling you I can get rid of it, even if that person leaves.' She said, ' But we have a better chance.' So she said, I said, "Well, who is it?" She said, "We'll find out tonight." She said, ' I'm going to do something.' She said, ' Tomorrow you call me and you let me know what happens tomorrow night.'
 
 [01:47:11] Art Bell:  
 Yes.
 
 [01:47:12] Deborah Moffitt:  
-Okay. During the middle of the night, I think it was like 3:30 or so. My father-in-law jumps up in bed and he starts coughing like he can't breathe, just coughing and coughing, and shaking. And we thought we were going to have to call the ambulance because he wouldn't stop. Then, just like it started, he laid back down and went right back to sleep like nothing happened. So the next day, I told Doctor Paglini what happened, and she said he's the one that's giving it permission to stay in the house. And I found out the entity actually wrote to me and explained to me that my father-in-law, my father-in-law was a very not a very nice man, not a nice man at all, and he had got to the point he was sick of my mother-in-law, and so he was actually encouraging the entity to kill my mother-in-law. So when the entity explained this to me, I then not only did I have to protect her from the entity, but I had to protect her from her husband. And she was one of these old world Italian ladies. We would say to her, " Ma, you got to get rid of him. He's got to go, or we can't get rid of the entity." Oh no, no, it's not him. It's not him. We even sent him to a psychiatrist. Everything to try to find out if you know the hostility he had towards my mother-in-law. Nothing helped.
+Okay. During the middle of the night, I think it was like 3:30 or so. My father-in-law jumps up in bed and he starts coughing like he can't breathe, just coughing and coughing, and shaking. And we thought we were going to have to call the ambulance because he wouldn't stop. Then, just like it started, he laid back down and went right back to sleep like nothing happened. So the next day, I told Doctor Paglini what happened, and she said he's the one that's giving it permission to stay in the house. And I found out the entity actually wrote to me and explained to me that my father-in-law, my father-in-law was a very not a very nice man, not a nice man at all, and he had got to the point he was sick of my mother-in-law, and so he was actually encouraging the entity to kill my mother-in-law. So when the entity explained this to me, I then not only did I have to protect her from the entity, but I had to protect her from her husband. And she was one of these old world Italian ladies. We would say to her, "Ma, you got to get rid of him. He's got to go, or we can't get rid of the entity." Oh no, no, it's not him. It's not him. We even sent him to a psychiatrist. Everything to try to find out if you know the hostility he had towards my mother-in-law. Nothing helped.
 
-Finally, she made him move out. When he moved out, the entity didn't leave. The entity still stayed, but he became more communicative. He liked to talk even more when my father-in-law was gone. Once he, my father-in-law was gone, and I knew nothing was keeping him in the house, and Gary was still living with us at the time. I remember telling Mr. Entity, " You have to go now, Mr. Entity. No one's keeping you here, and you're not going to stay here." Gary was a researcher who was kind of down on his luck. He decided because the entity was so powerful that if he welcomed him into his life, maybe his life would be better. So Gary told me, he said, " I'm going to go in, and I'm going to tell Mr. Entity he can come with me. I'm leaving. I'm going to England. He can come with me." So I remember I went in and I told Mr. Entity, " All right, Mr. Entity, it's time for you to leave now. You have to go." Gary said, " You can go with him." And the entity wrote on the mirror, " I don't want to leave." And then he wrote, " I will not work with an inferior being. I will destroy him."
+Finally, she made him move out. When he moved out, the entity didn't leave. The entity still stayed, but he became more communicative. He liked to talk even more when my father-in-law was gone. Once he, my father-in-law was gone, and I knew nothing was keeping him in the house, and Gary was still living with us at the time. I remember telling Mr. Entity, "You have to go now, Mr. Entity. No one's keeping you here, and you're not going to stay here." Gary was a researcher who was kind of down on his luck. He decided because the entity was so powerful that if he welcomed him into his life, maybe his life would be better. So Gary told me, he said, "I'm going to go in, and I'm going to tell Mr. Entity he can come with me. I'm leaving. I'm going to England. He can come with me." So I remember I went in and I told Mr. Entity, "All right, Mr. Entity, it's time for you to leave now. You have to go." Gary said, "You can go with him." And the entity wrote on the mirror, "I don't want to leave." And then he wrote, "I will not work with an inferior being. I will destroy him."
 
 [01:49:33] Art Bell:  
 Okay, I'm going to go to some calls. You actually, this story did a pretty good job on me tonight. Hi there. I think Orleans, Ontario, maybe.
@@ -1846,7 +1846,7 @@ Yes.
 Hello. I just wanted to say Deborah's story. You've moved me, and we have a research group here, and we have gone through something very similar. We have found that it's the interaction between when the spirits or demons talk to you, and they after the person, someone does need to give permission, but also anyone else, anyone sensitive who can hear them. It's the interaction that seems to give them energy. The more you talk to them, the more they can affect you. There's so many people I found going through this now. I just wanted to let people know that. And the mouse thing that when I was first in a house, when I first started being able to hear, I didn't believe what I was hearing, and it's like they wanted to prove it. And a mouse, a big or a rat, walked up and stared at me. Exactly when Art started saying what had happened to him, chills just tore through my spine. They, this is like the fifth time I've heard this. The fact that it happened live to Art is just flabbergasting. And so that is, I'm very happy to hear that after that man left, after he was put out of the house, that the entity finally did leave. That at least I can tell some of the people here who are still suffering from that that there is hope. They just have to. I wish I knew how your person that helped you made him cough, so you could identify who in fact was giving permission. I would love to know how to do that. Is it a prayer? Is it a ritual? Or if you could elaborate on that, I would love it so much. Thank you.
 
 [01:53:21] Deborah Moffitt:  
-When Gary told him he could go with him, Mister Entity said, " No, I'm not going. I want to stay here." And all I did was say, " No, you're not staying here. You have to leave now. It's time for you to go." And he said, " I won't work with an inferior being." And this is so strange because for a demon, when he talked, he said. Then he wrote. I said, " Well, why won't you go with Gary?" He said he has no integrity. He has no word, and he gave like a list of things. And I thought, what a strange thing for a demon to demand from a person to leave with when he's a demon. Yet he expected the person that he left with to have like integrity. That was so strange.
+When Gary told him he could go with him, Mister Entity said, "No, I'm not going. I want to stay here." And all I did was say, "No, you're not staying here. You have to leave now. It's time for you to go." And he said, "I won't work with an inferior being." And this is so strange because for a demon, when he talked, he said. Then he wrote. I said, "Well, why won't you go with Gary?" He said he has no integrity. He has no word, and he gave like a list of things. And I thought, what a strange thing for a demon to demand from a person to leave with when he's a demon. Yet he expected the person that he left with to have like integrity. That was so strange.
 
 [01:54:01] Art Bell:  
 Yeah, this whole night is strange. Let's go on to our next caller. You're on the air with Deborah. Hi.
