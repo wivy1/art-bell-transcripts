@@ -605,13 +605,13 @@ Right. And you know, and I think, and this also goes back to investments again. 
 We may need them the way it's going.
 
 [01:45:26] Sean David Morton:  
-It is quite possible, though. I mean, you know, on the upside of that, that we're going to need foods that are going to grow in certainly more harsh and more severe environments in order to feed the world population over the next, for example, cash.
+It is quite possible, though. I mean, you know, on the upside of that, that we're going to need foods that are going to grow in certainly more harsh and more severe environments in order to feed the world population over the next, for example-
 
 [01:45:39] Art Bell:  
-We only got about 45 minutes here, but oh, by the way, let's stop. I want to give you a chance in that time remaining to plug your newsletter.
+Gosh, we only got about 45 minutes here, but oh, by the way, let's stop. I want to give you a chance in that time remaining to plug your newsletter.
 
 [01:45:49] Sean David Morton:  
-Oh, thank you, thank you, thank you. Yeah, my I have very fat cats, and unless I plug the newsletter, they don't get fed. So, yeah, we're actually running a special on the show tonight, just very briefly, and then we'll get back to it. Just for this program, we've actually opened up all the phone banks. We've done with a much larger company. They'll be standing by all weekend, and the newsletter is $60 for a 12-issue, one-year subscription. It's 16 pages. It's full color. I think it's one of the actually one of the best things out there. And actually, I think if they buy my newsletter and After Dark, you're pretty much set because I try to tell you what's going to happen in the future. And After Dark comes along. And by the way, I want to mention Lex Lonehood and Lisa Lyon, who are your editors and writers at After Dark. Thank you. Because they're top notch, and that magazine is great looking. And I really, really, very much appreciated the articles that they did this last month. So thank you, and also you know a shout out to them and some props for because they really do a great job month after month for you.
+Oh, thank you, thank you, thank you. Yeah, I have very fat cats, and unless I plug the newsletter, they don't get fed. So, yeah, we're actually running a special on the show tonight, just very briefly, and then we'll get back to it. Just for this program, we've actually opened up all the phone banks. We've done with a much larger company. They'll be standing by all weekend, and the newsletter is $60 for a 12-issue, one-year subscription. It's 16 pages. It's full color. I think it's one of the actually one of the best things out there. And actually, I think if they buy my newsletter and After Dark, you're pretty much set because I try to tell you what's going to happen in the future. And After Dark comes along. And by the way, I want to mention Lex Lonehood and Lisa Lyon, who are your editors and writers at After Dark. Thank you. Because they're top notch, and that magazine is great looking. And I really, really, very much appreciated the articles that they did this last month. So thank you, and also, you know, a shout-out to them and some props because they really do a great job month after month for you.
 
 [01:46:45] Art Bell:  
 But tonight's special on the Delphi Association.
@@ -653,7 +653,7 @@ We've broken a lot of banks lately. That's 888-4
 All right, you bet.
 
 [01:47:56] Sean David Morton:  
-Okay, getting back to I'm sorry, we were talking specifically about the weather this season, let me just project through this season. It'll be a particularly flat season, I think, for hurricanes. But the biggest thing is going to be the savagely cold winters with 70 below in places like Colorado and Wyoming and Montana, the places where you're seeing this now.
+Okay, getting back to- I'm sorry, we were talking specifically about the weather this season. Let me just project through this season. It'll be a particularly flat season, I think, for hurricanes. But the biggest thing is going to be the savagely cold winters with 70 below in places like Colorado and Wyoming and Montana, the places where you're seeing this now.
 
 [01:48:16] Art Bell:  
 Is the weather being managed?
