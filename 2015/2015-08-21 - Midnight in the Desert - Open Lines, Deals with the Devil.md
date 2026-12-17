@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Deals with the Devil  
 
 [00:00:00] Art Bell:  
-I want to take a moment because it's very, very important. If you have a smartphone, that's right. If you have a smartphone, it doesn't matter what kind. You know, Apple, Android. I'm not so sure about BlackBerry, but I think they probably work. Somebody should call with the BlackBerry so I find out. It's so easy to call us and sound like a million dollars. Now, what do I mean by that? Well, if you use Skype on a smartphone, oh my goodness, you really, really, really sound good. You sound like you're right here in the studio, and so what you say carries more authority, when you say- So, here's how you do it. You put Skype in your smartphone. That's you just go to the store and get Skype. And then once you get it, it is this simple. You go to add contact, not to where you dial a number, but to add a contact. There's a little plus sign in Skype, and you add me. And how do you do that? You, if you're in North America, America or Canada, you add me by putting in MITD51. That's Midnight in the Desert MITD. It's not case sensitive. 51, and then I'll be in your contact list, and you can press that and dial me free. Now worldwide, it works the same way. The difference is if you're outside of North America, you put in MITD55. Again, you go to add a contact. That's a little plus sign in Skype, and put in MITD55. Then I'll be in your contact list. You can press it, and away we go. All right.
+I want to take a moment because it's very, very important. If you have a smartphone, that's right. If you have a smartphone, it doesn't matter what kind. You know, Apple, Android. I'm not so sure about BlackBerry, but I think they probably work. Somebody should call with the BlackBerry so I find out. It's so easy to call us and sound like a million dollars. Now, what do I mean by that? Well, if you use Skype on a smartphone, oh my goodness, you really, really, really sound good. You sound like you're right here in the studio, and so what you say carries more authority, when you say it. So, here's how you do it. You put Skype in your smartphone. That's you just go to the store and get Skype. And then once you get it, it is this simple. You go to add contact, not to where you dial a number, but to add a contact. There's a little plus sign in Skype, and you add me. And how do you do that? You, if you're in North America, America or Canada, you add me by putting in MITD51. That's Midnight in the Desert MITD. It's not case sensitive. 51, and then I'll be in your contact list, and you can press that and dial me free. Now worldwide, it works the same way. The difference is if you're outside of North America, you put in MITD55. Again, you go to add a contact. That's a little plus sign in Skype, and put in MITD55. Then I'll be in your contact list. You can press it, and away we go. All right.
 
 Before we get started, this is going to be a crazy, crazy show tonight. This is very serious news. I think North Korea says it is all set for an all-out war against South Korea, beginning at 5:30 p.m. That'd be 2:30 here in the morning, the West Coast. This is a deadline that this idiot in North Korea has set for the South Koreans to stop broadcasting propaganda. They've got all these speakers set up, broadcasting all the propaganda into North Korea. North Korea is saying if they don't stop, if they don't dismantle the speakers by that time, it is war. I mean war. There's already been artillery exchange, that kind of thing. I think the North Koreans aimed at the speakers and missed. Doesn't say much for their smart weapons, huh? Anyway, they missed, and then South Korea fired a whole artillery barrage back at them, and now there is this deadline. And you know, this maniac in North Korea-you cannot tell if he's serious, but giving a time deadline sounds serious. The U.S. actually suspended the exercises it was doing for a period of time with South Korea because they consider it that serious. So, you know, it could be the same old baloney from North Korea, or it could be a war. Just after I get off the air, hard to say.
 
@@ -85,7 +85,7 @@ Yes, they do.
 Even if their stock took a giant hit today. By the way. So did everybody else.
 
 [00:11:15] Caller 2 (Shane):  
-Yeah, I saw that. They still make good stuff. I wanted to talk to you briefly. One of the most fascinating subjects I've come across in my life is Area 51. I can't read enough about it. And I heard you talking a couple weeks ago on the show about a caller that you had years ago.
+Yeah, I saw that. But they still make good stuff. I wanted to talk to you briefly. One of the most fascinating subjects I've come across in my life is Area 51. I can't read enough about it. And I heard you talking a couple weeks ago on the show about a caller that you had years ago.
 
 [00:11:32] Art Bell:  
 Oh yes,
@@ -97,7 +97,7 @@ Who flew an airplane in there, and I found it on YouTube. And I listened to that
 That's right.
 
 [00:11:37] Caller 2 (Shane):  
-I got to say, I think it's real.
+I've got to say, I think it's real.
 
 [00:11:41] Art Bell:  
 Oh, me too.
@@ -397,7 +397,7 @@ It's Lewis from. Well,
 You don't have to say where you're from, Lewis. You did make a deal with the devil, right?
 
 [00:22:37] Caller 5 (Lewis):  
-Did make a deal with the devil when I was younger. When I was around 21, I'm kind of embarrassed, but
+I did make a deal with the devil when I was younger. When I was around 21, I'm kind of embarrassed, but
 
 [00:22:46] Art Bell:  
 That's all right.
@@ -427,9 +427,9 @@ I was 21 years old, Art. 21. I'm embarrassed to say.
 No, no, no. It's all right. I understand. Sex is a very strong, I guess, compulsion would be the right word, and so you basically said, look, you give me all the women or whatever women I want, and I will give you my soul.
 
 [00:23:24] Leo Ashcraft:  
-Dark Matter News. I'm Leo Ashcraft. A man hiking near a local suicide spot in rural Queensland has snapped a picture of a shadowy figure that some claim is a ghost. The image posted to Toowoomba's Ghost Chasers Facebook page appears to show a bald man with a short beard wearing a red jumper standing among a stack of fallen branches. The group claims that a member who goes by Brock David was hiking in a national park near Goomburra in rural Queensland when he started to feel as if someone was watching him. The ghost hunting group said that while hikers frequent the area. It is a rare sight to see someone dressed in red in the middle of remote bushland. Take a look at the photos yourself and let us know what you think. Do you see a Bigfoot in red? `DarkMatterNews.com`.
+Dark Matter News. I'm Leo Ashcraft. A man hiking near a local suicide spot in rural Queensland has snapped a picture of a shadowy figure that some claim is a ghost. The image posted to Toowoomba's Ghost Chasers Facebook page appears to show a bald man with a short beard wearing a red jumper standing among a stack of fallen branches. The group claims that a member who goes by Brock David was hiking in a national park near Goomburra in rural Queensland when he started to feel as if someone was watching him. The ghost hunting group said that while hikers frequent the area. It is a rare sight to see someone dressed in red in the middle of remote bushland. Take a look at the photos yourself and let us know what you think. Do you see a Bigfoot in red? `darkmatternews.com`.
 
-A possible drunken spirit? Well, maybe. There's a bizarre security camera footage. It's floating on YouTube right now. It's of a ghost that's spotted wandering around an empty bar after closing time, apparently looking for its next drink. This eerie apparition appears to float past the table in the center of the camera's frame, where it hovers for a few seconds. And then, just a few moments later, the blurry object just disappears out of shot in one sudden movement. This spooky spirit was spotted at the Shaws Bay Hotel in New South Wales, Australia, and the managers of the bar decided to upload the video to their social media site to see what other viewers made of it. But while some Facebook viewers were impressed with the ghostly footage, others were not quite so convinced. So go ahead, take a look at it yourself, and let us know what side of the tracks you are on at `DarkMatterNews.com`.
+A possible drunken spirit? Well, maybe. There's a bizarre security camera footage. It's floating on YouTube right now. It's of a ghost that's spotted wandering around an empty bar after closing time, apparently looking for its next drink. This eerie apparition appears to float past the table in the center of the camera's frame, where it hovers for a few seconds. And then, just a few moments later, the blurry object just disappears out of shot in one sudden movement. This spooky spirit was spotted at the Shaws Bay Hotel in New South Wales, Australia, and the managers of the bar decided to upload the video to their social media site to see what other viewers made of it. But while some Facebook viewers were impressed with the ghostly footage, others were not quite so convinced. So go ahead, take a look at it yourself, and let us know what side of the tracks you are on at `darkmatternews.com`.
 
 Police are seeking clues to the whereabouts of a corpse of a 25-year-old woman stolen from a casket after her funeral at a San Antonio chapel last week. Mission Park Funeral Chapel is offering a $20,000 reward for information leading to those who took Julie Mott's body sometime between her August 15th funeral and the next day when her corpse was discovered to be missing.
 
@@ -649,7 +649,7 @@ Yeah, and the atmosphere of the Earth could have changed. Could change by then t
 That's evolution, is right.
 
 [00:35:48] Caller 7 (Tom):  
-Yeah. The also the experience I had was in a house I lived in when I was a teenager up in New York. I believe possibly had paranormal activity in it. The reason why I say that is, I remember one morning I was sleeping in my bed, and my dad was-he'd be getting up to go to work and everything. Normally he'd come in before he'd leave to say goodbye to me. Well, I was laying there and I heard him going in from out of his room to the kitchen and all that.
+Yeah. The also the experience I had was in a house I lived in when I was a teenager up in New York. I believe it possibly had paranormal activity in it. The reason why I say that is, I remember one morning I was sleeping in my bed, and my dad was-he'd be getting up to go to work and everything. Normally he'd come in before he'd leave to say goodbye to me. Well, I was laying there and I heard him going in from out of his room to the kitchen and all that.
 
 [00:36:12] Art Bell:  
 Right.
@@ -661,7 +661,7 @@ And the door-like I had my eyes closed, but the door to my-it seemed like the do
 Sure, sure.
 
 [00:36:25] Caller 7 (Tom):  
-Yeah, I got that sensation. I looked over at the door and I saw a shadowy figure of a man who I-I thought was my dad. Yeah. I didn't really see features of him, and it approached my bed, and here I was waiting for my dad to lean over and you know say something to me, and it was just like he-it was never there to begin with.
+Yeah, I got that sensation, and I looked over at the door and I saw a shadowy figure of a man who I-I thought was my dad. Yeah. I didn't really see features of him, and it approached my bed, and here I was waiting for my dad to lean over and you know say something to me, and it was just like he-it was never there to begin with.
 
 [00:36:45] Art Bell:  
 Shadow person. Shadow person.
@@ -691,7 +691,7 @@ And yeah, and then if you think about it, what would a little how would a little
 Well, that one's not so bad. An angel is good. Unlike when I go to this line and I meet somebody who has made a deal with the devil. Turn your device down. Devil dealer. Come on, turn it down.
 
 [00:38:11] Caller 8:  
-Really sorry about that, Mister Bell. I'm in the car. I'm actually driving.
+I'm really sorry about that, Mister Bell. I'm in the car. I'm actually driving.
 
 [00:38:15] Art Bell:  
 Okay.
@@ -745,7 +745,7 @@ Yes, well, that would be a great outcome for everybody. I just I had a question,
 Oh yes, yes, we have a great lineup of guests coming. But you know, I really can't talk about the guests coming because of reasons that I'm sure you understand.
 
 [00:40:12] Caller 9 (Matt):  
-Sure. And I was just curious. I've always been a real big fan of Neil deGrasse Tyson, and I know he's never been on your show. And I was wondering, is there a reason for that, or you have plans to maybe
+Sure. And I was just curious. I've always been a real big fan of Neil deGrasse Tyson, and I know he's never been on your show. And I was wondering, is there a reason for that, or do you have plans to maybe
 
 [00:40:21] Art Bell:  
 Yes? I have plans. Yes, but you know, I can't tell you when. But yes, he's coming.
@@ -754,7 +754,7 @@ Yes? I have plans. Yes, but you know, I can't tell you when. But yes, he's comin
 Well, sure. Great to have you back on Art, and thanks for taking my call.
 
 [00:40:35] Art Bell:  
-Right, thank you for making it. And again, if you have made a deal with the devil, then and while I appreciate your well wishes and everything, this is only if you made a deal with the devil. Otherwise, do not call this number. I mean, who knows? Think of it this way: the devil might be out there right now, and if he is, and he knows you call that is trying to call that line, he might assume you're a candidate for a deal, trying to put you off a little bit. So, if you made a deal with the devil, area code 575-208-7787 special number 575-208-7787, but only if you made a deal with the devil. That's all. All right, let's go to I don't know. Let's go up here and say hi. You're on the air.
+Right, thank you for making it. And again, if you have made a deal with the devil, then and while I appreciate your well wishes and everything, this is only if you made a deal with the devil. Otherwise, do not call this number. I mean, who knows? Think of it this way: the devil might be out there right now, and if he is, and he knows you call that is trying to call that line, he might assume you're a candidate for a deal, trying to put you off a little bit. So, if you made a deal with the devil, it's area code 575-208-7787 special number 575-208-7787, but only if you made a deal with the devil. That's all. All right, let's go to I don't know. Let's go up here and say hi. You're on the air.
 
 [00:41:34] Caller 10:  
 Hey Art, good to talk to you, buddy.
@@ -772,7 +772,7 @@ Man, I so don't get that. When I was in a break, I called one of the lines mysel
 Interesting.
 
 [00:41:55] Art Bell:  
-Yeah, very interesting. How could it be some lines and not other lines? I don't get that.
+Yeah, very interesting. How could it be on some lines and not other lines? I don't get that.
 
 [00:42:01] Caller 10:  
 Well, it's a bug. I'm sure you guys will figure it out sooner or later.
@@ -811,19 +811,19 @@ Yeah, I mean the first, the simplest way to see that there were some flaws in th
 Yes,
 
 [00:43:24] Caller 10:  
-And he defined it as the frequency of is the speed of light divided by the radius of the star, basically the circumference of the star, but it boils down to the radius of the star,
+And he defined it as the frequency of is the speed of light divided by the radius of the star, or basically the circumference of the star, but it boils down to the radius of the star,
 
 [00:43:34] Art Bell:  
 Right?
 
 [00:43:34] Caller 10:  
-You know, disregarding the factor of two pi. So the tones that you played for him, the one for Vega, it was a nice, beautiful tone, but it was a high pitch tone.
+You know, disregarding the factor of two pi. So the tones that you played for him, the one for Vega, it was a nice, beautiful tone, but it was a high-pitched tone.
 
 [00:43:46] Art Bell:  
 Right,
 
 [00:43:47] Caller 10:  
-Is a high pitch tone. Now he also, you also played a NASA measured tone of our sun.
+Is a high-pitched tone. Now he also, you also played a NASA measured tone of our sun.
 
 [00:43:53] Art Bell:  
 Yes,
@@ -874,7 +874,7 @@ Well, that'd be a non-starter.
 Want to know what he told me?
 
 [00:45:21] Art Bell:  
-He probably told you go to hell.
+He probably told you to go to hell.
 
 [00:45:26] Caller 11:  
 He told me to get the heaven out of hell.
@@ -1024,7 +1024,7 @@ I guess you heard that.
 I did. Thank you very much for the call. Take care. Oh my goodness. Let's go to Tim. Hello, Tim.
 
 [00:49:58] Caller 13 (Tim):  
-Oh right. Hey, good God! I can't believe that that girl was talking about no sex. Okay, early '90s listener. So for the Midnight Gambler, I would like to ask you: you take a request or would you rather hear a story?
+Oh right. Hey, good God! I can't believe that that girl was talking about no sex. Okay, early '90s listener. So for the Midnight Gambler, I would like to ask you: would you take a request or would you rather hear a story?
 
 [00:50:18] Art Bell:  
 Well, when you say request, what do you mean?
@@ -1213,7 +1213,7 @@ I'll tell you. Let me tell you how good the audio is. I can hear a dog barking w
 Yeah, and I keep telling that dog to be quiet. It keeps me up at night.
 
 [00:56:46] Art Bell:  
-No, really doesn't. You can make a deal.
+No, it really doesn't. You can make a deal.
 
 [00:56:48] Caller 15 (Jared):  
 Art?
@@ -1444,10 +1444,10 @@ I mean, I you know I prayed and prayed even to God, you know that just she would
 Yes,
 
 [01:01:38] Caller 16:  
-Yeah, went unanswered. I kind of lost faith, and yeah, I started praying. I suppose
+Yeah, went unanswered. I kind of lost faith, and yeah, I started praying.
 
 [01:01:47] Art Bell:  
-You were saying things like, "What kind of God wouldn't take her away?" Right.
+I suppose you were saying things like, "What kind of God wouldn't take her away?" Right.
 
 [01:01:51] Caller 16:  
 And I didn't mean like you know kill her. I just meant you know would our family be at peace?
@@ -1564,7 +1564,7 @@ I don't even want to think about that. Really,
 I wouldn't want to think about it either. I did a story. You know, it was a number of years ago. This would be such a good life lesson for you if I could possibly find it. See, I can actually stand up and walk around in the studio. You're hearing me just fine now, right?
 
 [01:04:51] Caller 16:  
-Yeah, I can hear loud and clear.
+Yeah, I can hear you loud and clear.
 
 [01:04:53] Art Bell:  
 Okay, cool. Let me see. Do I have time to do this? Yes, I do. So the Russians, many, many, many, many years ago, actually dug a hole deeper than mankind has ever gone before, and they dropped a microphone in. I've got a wire story to back this up that I can't read right now. It's in Siberia, actually, to be honest with you, they dug a hole and they lowered a microphone down into the hole. And here's what they heard. Just gave you a little piece of it there. Sounds crowded, huh?
@@ -1621,7 +1621,7 @@ Christopher Reeves, Jane Seymour. Man, what a movie!
 Yeah, I haven't seen that in a long time.
 
 [01:07:19] Art Bell:  
-I just there's something so utterly, incredibly romantic about the possibility of travel in time. I love it. I absolutely love it. Anyway, appreciate the call.
+I just there's something so utterly, incredibly romantic about the possibility of travel in time. I love it. I absolutely love it. Anyway, I appreciate the call.
 
 [01:07:32] Caller 17 (Jason):  
 Also, guest suggestion.
@@ -1736,7 +1736,7 @@ Exactly. Thanks, Art.
 Thank you very much, and take care. Bern, Switzerland. I can't be ignoring the rest of the world, and I tend to sort of do that. Sorry about that. If you're outside North America, and you want to call us, it's so easy. Just go to your smartphone, put in Skype, and then make like you're going to add, you know, a contact and add us MITD55. Outside the U.S. and Canada, MITD55, and then it'll be in your contact list. You can just hit it, and you can call us like Raymond has just done from somewhere or another. Hi, Raymond.
 
 [01:14:40] Caller 19 (Raymond):  
-Hi there. What is? I wanted to ask, what's your favorite subject?
+Hi there. What is? I just wanted to ask, what's your favorite subject?
 
 [01:14:45] Art Bell:  
 My favorite subject? You know, I have so many. It's really hard to say, but this devil thing does get me going. Maybe there is something there. Where are you calling from?
@@ -1778,10 +1778,10 @@ No, I've no made any deals with the devil. I wouldn't do that.
 I've talked to so many people today. Have you? Have you heard them? These people that made the deal?
 
 [01:15:30] Caller 19 (Raymond):  
-Nah, they don't know any people that have said to me again. I want to make a deal with the devil. Like
+Nah, they don't really know any people that have said to me again. I want to make a deal with the devil. Like
 
 [01:15:35] Art Bell:  
-Yes, well, many, many, many. I mean, this phone line hasn't stopped. I've only got one phone line for people have made deals with the devil, and it's ringing off the hook.
+Yes, well, many, many, many. I mean, this phone line hasn't stopped. I've only got one phone line for people who have made deals with the devil, and it's ringing off the hook.
 
 [01:15:45] Caller 19 (Raymond):  
 That's crazy, like
@@ -1790,7 +1790,7 @@ That's crazy, like
 Yeah.
 
 [01:15:47] Caller 19 (Raymond):  
-All these people have made deals with the devil, ken, because you dinnae know if you if you're going when you die if you're going to lose your soul.
+All these people that have made deals with the devil, ken, because you dinnae know if you if you're going when you die if you're going to lose your soul.
 
 [01:15:56] Art Bell:  
 Well, yeah, what I mean, I know, but people seem to be willing to do it for things like, well, women, sex,
@@ -2012,7 +2012,7 @@ And she actually told me that she lived in that house.
 And everything is fine.
 
 [01:24:18] Caller 23 (Mike):  
-Everything is fine now, but the weird thing is, is that when she lived there, because I asked her tonight, I go, "When you lived in that house, did you see anything weird?" She goes, "Yeah." She goes, "We could see Jesus in the wall in the paint, and everybody that come over could see Jesus in the paint too."
+Everything is fine now, but the weird thing is, is that when she lived there, because I asked her tonight, I go, "When you lived in that house, did you see anything weird?" And she goes, "Yeah." She goes, "We could see Jesus in the wall in the paint, and everybody that come over could see Jesus in the paint too."
 
 [01:24:37] Art Bell:  
 Well, maybe somebody had a picture of Jesus up and tried to paint over it and didn't succeed.
@@ -2021,7 +2021,7 @@ Well, maybe somebody had a picture of Jesus up and tried to paint over it and di
 I don't know. Maybe
 
 [01:24:44] Art Bell:  
-Either that or really was Jesus. Who knows?
+Either that or it really was Jesus. Who knows?
 
 [01:24:47] Caller 23 (Mike):  
 It could be. Well, hey, thanks for taking my call, and Roswells and Braps from BellGab.
@@ -2033,7 +2033,7 @@ Okay, BellGab. All right, BellGab is a site that follows this program to some de
 Art?
 
 [01:26:15] Art Bell:  
-Yes. Extinguish your instrument, please. By the way, while he's doing that, if anybody thinks they're going to call up and say a bad word on the air, it doesn't work. I've got a seven-second delay, so you're wasting your time. Okay, you all set? You got to turn it off. Mike,
+Yes. Extinguish your instrument, please. By the way, while he's doing that, if anybody thinks they're going to call up and say a bad word on the air, it doesn't work. I've got a seven-second delay, so you're wasting your time. Okay, you all set? You've got to turn it off. Mike,
 
 [01:26:36] Caller 24 (Michael):  
 Art, I'm trying to call you, but I'm hearing the other broadcast.
@@ -2777,7 +2777,7 @@ All right. Well, you know, you don't make a deal for nothing. So, I mean, what d
 Well, I wanted my dad back. Well, that didn't exactly happen.
 
 [01:51:39] Caller 30 (Michelle):  
-Oh. There's a show that's really popular in Japan about a bunch of alchemists, a couple kids that are alchemists that try to bring their mom back to life using alchemy, and which is the one thing you're absolutely prohibited from doing is trying to bring someone back to life. And it ends up, you know, ruining their life and putting them on a journey to try and fix everything. His actually, his brother gets turned into a suit of armor because his soul gets disconnected from his body, and they really messed up their lives trying to do that. And so, just kind of reminded me of that. But that's scary stuff. That's the one thing trying to bring someone back from the dead, man.
+Oh. There's a show that's really popular in Japan about a bunch of alchemists, a couple kids that are alchemists that try to bring their mom back to life using alchemy, and which is the one thing you're absolutely prohibited from doing is trying to bring someone back to life. And it ends up, you know, ruining their life and putting them on a journey to try and fix everything. His actually, his brother gets turned into a suit of armor because his soul gets disconnected from his body, and they really messed up their lives trying to do that. And so, it just kind of reminded me of that. But that's scary stuff. That's the one thing trying to bring someone back from the dead, man.
 
 [01:52:25] Art Bell:  
 Yeah.
@@ -2810,7 +2810,7 @@ All right. Well, it sounds insane, Michelle. Thank you, and thanks for helping w
 Well. I, you know, I just live life. It doesn't. I don't look at all the negative things that happen and think that that's the reason, you know. But I do, you know. It does go through my mind here and there. Of you know, am I cursed? I ended up dating a coworker of mine, and well, his son's name was Damien, and his name was Byron. And the thing about it was, is it was. I didn't know that he was considered a Satanist. He told me he did not believe in, you know, Satan and all this. But I went over to his house, and he had, you know, all sorts of Satanist books and a few other weird.
 
 [01:53:54] Art Bell:  
-All right, listen. I've got a break. I've got a break. I got a break here.
+All right, listen. I've got a break. I've got a break. I've got a break here.
 
 [01:53:57] Caller 31:  
 Okay.
@@ -2827,7 +2827,7 @@ You're very welcome.
 [01:54:01] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. The first rainfall to wash over Tianjin since a series of blasts struck a warehouse in the Binhai District last week has sparked a new wave of concern as an unidentified white foam has appeared on the city streets. And as the South China Morning Post reports, some have claimed that the rain had burned their skin and lips, which would be consistent with the text message purported to have emanated from the American Embassy, which, by the way, immediately denied its authenticity, advising workers to avoid all contact between their skin and the rain. As the rain progressed, an unusual white foam emerged on roads near the blast site. A journalist reported feeling burns on the lips and arms after being exposed to the rain. As for the official explanation for why the streets in Tianjin are now running white, and what might very well be an extremely toxic cyanide-laced foam, Tianjin's environmental monitoring center says it's a normal phenomenon when rain falls, and similar things have occurred before. And if that explanation wasn't enough for you, consider this: there has been a massive fish die-off some six kilometers away from the blast site. A separate investigation is underway, but the government says no cyanide was detected in sample water. But clearly, after the massive blast in Tianjin, something is causing the white foam on the streets, burning of the skin, and massive quantities of fish dying in the sea. You know, we could use your news tips, strange stories of paranormal or weird news. Send it to us on our tip line at `darkmatternews.com`.
 
-Inspired partially by science fiction, NASA scientists are seriously considering space elevators as a mass transit system for the next century. Does this sound like a sci-fi channel or a chapter out of Arthur C. Clarke's Fountains of Paradise? Well, it is a real possibility-a space elevator that researchers are considering as a far-out space transportation system for the next century. David Smitherman of NASA's Marshall's Advanced Projects Office has compiled plans for such an elevator that could turn science fiction into reality. His publication, Space Elevators: An Advanced Earth-Space Infrastructure to the New Millennium is based on findings from a space infrastructure conference held at the Marshall Space Flight Center. The workshop included scientists and engineers from government and industry representing various fields such as structures, space tethers, materials, and Earth-space environments. A space elevator is essentially a long cable extending from our planet's surface into space, with its center of mass at a geostationary Earth orbit, 35,786 kilometers in altitude. Electromagnetic vehicles traveling along the cable could serve as a mass transportation system for moving people, payloads, and power between Earth and space. The current plans call for a base tower approximately 50 kilometers tall. The cable would be tethered to the top to keep the cable structure from tumbling to Earth. It would be attached to a large counterbalance mass beyond geostationary orbit, perhaps an asteroid moved into place for that purpose. Four to six elevator tracks would extend up the sides of the tower and cable structure, going to platforms at different levels. These tracks would allow electromagnetic vehicles to travel at speeds reaching thousands of kilometers per hour. During a speech he once gave, someone in the audience asked Arthur C. Clarke when the space elevator would become a reality. Clarke answered, "Probably about 50 years after everybody quits laughing." He's got a point. Once you stop dismissing something as unattainable, then you start working on its development. Now, considering this article on science.`nasa.gov` was written some sixteen years ago. I guess the laughing has not stopped yet, but when it does, this is going to be an exciting development. I'm Leo Ashcraft for Dark Matter News.
+Inspired partially by science fiction, NASA scientists are seriously considering space elevators as a mass transit system for the next century. Does this sound like a sci-fi channel or a chapter out of Arthur C. Clarke's Fountains of Paradise? Well, it is a real possibility-a space elevator that researchers are considering as a far-out space transportation system for the next century. David Smitherman of NASA's Marshall's Advanced Projects Office has compiled plans for such an elevator that could turn science fiction into reality. His publication, Space Elevators: An Advanced Earth-Space Infrastructure to the New Millennium is based on findings from a space infrastructure conference held at the Marshall Space Flight Center. The workshop included scientists and engineers from government and industry representing various fields such as structures, space tethers, materials, and Earth-space environments. A space elevator is essentially a long cable extending from our planet's surface into space, with its center of mass at a geostationary Earth orbit, 35,786 kilometers in altitude. Electromagnetic vehicles traveling along the cable could serve as a mass transportation system for moving people, payloads, and power between Earth and space. The current plans call for a base tower approximately 50 kilometers tall. The cable would be tethered to the top to keep the cable structure from tumbling to Earth. It would be attached to a large counterbalance mass beyond geostationary orbit, perhaps an asteroid moved into place for that purpose. Four to six elevator tracks would extend up the sides of the tower and cable structure, going to platforms at different levels. These tracks would allow electromagnetic vehicles to travel at speeds reaching thousands of kilometers per hour. During a speech he once gave, someone in the audience asked Arthur C. Clarke when the space elevator would become a reality. Clarke answered, "Probably about 50 years after everybody quits laughing." He's got a point. Once you stop dismissing something as unattainable, then you start working on its development. Now, considering this article on `science.nasa.gov` was written some sixteen years ago. I guess the laughing has not stopped yet, but when it does, this is going to be an exciting development. I'm Leo Ashcraft for Dark Matter News.
 
 [01:58:00] Art Bell:  
 Yes, if you've made, as so many have tonight, a deal with the devil, then you're going to want to call us at the following number: 575-208-7787. That's the number. You never know. Admitting what you've done, confessing, as it were, might help. I doubt it, but it might. Area code 575-208-7787. And my, it's been a busy line. M J P, it's your turn. Hello.
@@ -2905,7 +2905,7 @@ Oh, you know, some sometimes it's a bigger thing than others. You know, it could
 And I hope you went for like a nice US SUV or something. I you didn't do it for a small car, compact, right?
 
 [02:01:42] Caller 33:  
-Oh no, no, not really a hybrid guy. See, I'm actually I'm like six four, so I'm too tall to fit into anything but an SUV, really.
+Oh no, no, I'm not really a hybrid guy. See, I'm actually I'm like six four, so I'm too tall to fit into anything but an SUV, really.
 
 [02:01:50] Art Bell:  
 There you go.
@@ -3162,121 +3162,121 @@ All right.
 [02:09:44] Art Bell:  
 All right. See you later. Ay yi yi. Part of a pope's soul. Hello there. You're.
 
-[02:09:54] Caller 36 (Cheryl):  
+[02:09:54] Caller 36:  
 Hello.
 
 [02:09:55] Art Bell:  
 Yes, hello.
 
-[02:09:56] Caller 36 (Cheryl):  
+[02:09:56] Caller 36:  
 Hi, I'm sorry. Let me take you off speaker.
 
 [02:09:58] Art Bell:  
 Yes, thank you.
 
-[02:10:01] Caller 36 (Cheryl):  
+[02:10:01] Caller 36:  
 Sorry about that. Hi.
 
 [02:10:02] Art Bell:  
 Hi.
 
-[02:10:05] Caller 36 (Cheryl):  
+[02:10:05] Caller 36:  
 I had a question for you. I haven't sold my soul to the devil. I was curious.
 
 [02:10:11] Art Bell:  
 Do you want to make a deal? Do you want to make a deal now?
 
-[02:10:14] Caller 36 (Cheryl):  
+[02:10:14] Caller 36:  
 No, I have no interest in making a deal. I think I have had plenty of sex. Just being a Catholic.
 
 [02:10:21] Art Bell:  
-A Catholic entitles you to a lot of sex.
+A Catholic entitles you to a lot of sex?
 
-[02:10:24] Caller 36 (Cheryl):  
-Well, I don't know. That's from what I've heard. The other callers selling their souls.
+[02:10:24] Caller 36:  
+Well, I don't know. That's from what I've heard of the other callers selling their souls.
 
 [02:10:28] Art Bell:  
 Actually, there are stories about Catholic girls. You know that, of course.
 
-[02:10:32] Caller 36 (Cheryl):  
-This is Cheryl, but the reason for my call is I wanted to know. Down the street from you is the Amargosa Opera House. Have you spent any time there?
+[02:10:32] Caller 36:  
+This is true. But the reason for my call is I wanted to know. Down the street from you is the Amargosa Opera House. Have you spent any time there?
 
 [02:10:42] Art Bell:  
 You mean as in a lot of time? No, I've been there and by it many times, and I know the story of you know it was purchased for that woman. Yeah, it's an amazing romantic story.
 
-[02:10:55] Caller 36 (Cheryl):  
+[02:10:55] Caller 36:  
 It is, but it's really haunted too.
 
 [02:10:58] Art Bell:  
 I have heard that. Yes.
 
-[02:11:01] Caller 36 (Cheryl):  
+[02:11:01] Caller 36:  
 It. Yeah. It's. I was just curious if you had ever been there because it's right down the street. I stayed there a couple of times.
 
 [02:11:07] Art Bell:  
 And.
 
-[02:11:08] Caller 36 (Cheryl):  
+[02:11:08] Caller 36:  
 And I couldn't get a good night's sleep there. I won't stay there anymore because all night long I had something waking me up.
 
 [02:11:17] Art Bell:  
 Like what?
 
-[02:11:18] Caller 36 (Cheryl):  
+[02:11:18] Caller 36:  
 There, I don't know what it was. It was patting my bed all night, and I would try to ignore it, and then it would shake the bed harder.
 
 [02:11:27] Art Bell:  
 It was
 
-[02:11:28] Caller 36 (Cheryl):  
+[02:11:28] Caller 36:  
 And
 
 [02:11:28] Art Bell:  
 Patting your bed. I mean, like
 
-[02:11:30] Caller 36 (Cheryl):  
+[02:11:30] Caller 36:  
 Yeah,
 
 [02:11:30] Art Bell:  
 Patting, patting it.
 
-[02:11:31] Caller 36 (Cheryl):  
+[02:11:31] Caller 36:  
 You like patting it, like yeah, like patting the bottom of my bed, like trying to wake me up.
 
 [02:11:36] Art Bell:  
 Good heavens!
 
-[02:11:38] Caller 36 (Cheryl):  
+[02:11:38] Caller 36:  
 And then it was kind of like gentle, whatever it was, was gently pushing my face.
 
 [02:11:43] Art Bell:  
 Oh my god! You know, I really have to ask. I mean, how does anybody sleep in a bed that something is patting, and then their face is touched, and then you are going to try to tell me you went back to sleep?
 
-[02:11:58] Caller 36 (Cheryl):  
+[02:11:58] Caller 36:  
 No, well, yeah, I tried. Well, I thought, you know, it's funny. I was half asleep. My girlfriend, a friend of mine, was in that. We had two double beds, and she was in there, and she had some strange experiences that night as well. And I was, in being half asleep, I was just thinking, well, maybe if I ignore it, it'll go away. And it didn't. It was just it bothered both of us all night.
 
 [02:12:22] Art Bell:  
 Just sounds like a place I'd like to stay. Gee.
 
-[02:12:25] Caller 36 (Cheryl):  
+[02:12:25] Caller 36:  
 Yeah. Well, you know, it's funny because I know it's right down the street from you, and I thought you should go check that place out, or at least investigate it a little more, because there's all kinds of crazy stuff happening. Yeah.
 
 [02:12:35] Art Bell:  
 Well, Area 51 is just down the street too, and the consequences are probably about the same.
 
-[02:12:41] Caller 36 (Cheryl):  
+[02:12:41] Caller 36:  
 No, the government won't shoot you or whatever the threats are.
 
 [02:12:45] Art Bell:  
 Oh yes, they will.
 
-[02:12:48] Caller 36 (Cheryl):  
+[02:12:48] Caller 36:  
 No, not in Amargosa, I mean.
 
 [02:12:49] Art Bell:  
 Oh, oh, not out there, but Area 51, guaranteed.
 
-[02:12:52] Caller 36 (Cheryl):  
+[02:12:52] Caller 36:  
 Yeah.
 
 [02:12:53] Art Bell:  
