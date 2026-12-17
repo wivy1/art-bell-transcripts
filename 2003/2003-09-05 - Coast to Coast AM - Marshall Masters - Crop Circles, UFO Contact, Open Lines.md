@@ -262,7 +262,7 @@ You're going to be talking in things that people can grasp. You're going to be t
 [00:20:20] Art Bell:  
 But if somebody sends me a message and the only message is believe, oh my, what am I to believe? We'll be right back.
 
-[00:22:37] Ross Mitchell:  
+[00:22:37] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:22] Art Bell:  
@@ -469,7 +469,7 @@ Thank you.
 [00:41:14] Art Bell:  
 Have a good night. All right, there you have it. Somebody who thinks that's it. Messages are over, done with. Now we're on our own for whatever's coming. And September 6th will be an interesting day to watch and monitor. Anyway, I'm Art Bell, and we'll be right back.
 
-[00:42:55] Ross Mitchell:  
+[00:42:55] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:43:04] Art Bell:  
@@ -853,7 +853,7 @@ No, it wasn't. No, it wasn't Stevie that was on my mind. It was a different woma
 [01:02:30] Art Bell:  
 Well, listen, I'm afraid. I'm afraid this torch has got to go out. I appreciate the whatever it was you just gave us. What do you think? Was that a real contact story, folks?
 
-[01:04:00] Ross Mitchell:  
+[01:04:00] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:04:44] Art Bell:  
@@ -1242,7 +1242,7 @@ Yes. Okay. The thing is that I'll cut it short. I was at the edge of this cliff.
 [01:24:03] Art Bell:  
 Well, maybe, maybe, maybe, sir, I gotta go. But that that may have been a prophetic dream. You imagine looking out and seeing as far as the eye can see, nothing but millions of UFOs, the entire Earth being invaded. The entire Earth. That many of them. Wouldn't be time to do anything, would there? We'll be right back.
 
-[01:26:14] Ross Mitchell:  
+[01:26:14] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:59] Art Bell:  
@@ -1692,7 +1692,7 @@ Believe in the energy that was sent by the comet. It increased the energy of the
 [01:43:55] Art Bell:  
 Well, there are many, the Hopi, and obviously you, and many others who give comets a great deal of credence. The Hopi, of course, believe that the that comets are the harbinger of very large change. That they will announce change, and then they will bring change. And in fact, science would pretty much back that up with regard to comets. Comets certainly have brought change. In fact, others would even argue that comets have brought life. That the ice particles, or rather the what's contained within the ice particles, is what distributes life, kind of like a cosmic Johnny Appleseed. That comets go blazing through empty space, space occasionally coming upon a planet suitable for life, and that as they re-enter that planet, that planet's atmosphere, they distribute the seeds of life. so there are many many people who attach a great deal of significance to comets, perhaps not without reason, either. All right, well we're talking about some pretty interesting things. Sounds like contact night. Anyway, you're welcome to join us. You know the numbers. I'm Art Bell in for George Noory on this early Saturday morning.
 
-[01:47:08] Ross Mitchell:  
+[01:47:08] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:47:53] Art Bell:  
@@ -2057,7 +2057,7 @@ Yes, I sure can.
 [02:06:40] Art Bell:  
 Oh, actually, we're paying for the call, so we can afford for you to hold on. So stay right where you are, and we'll come back to you. We've got to take a break here for news at the top of the hour. Yeah, I guess this is Contact Night.
 
-[02:08:43] Ross Mitchell:  
+[02:08:43] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:09:28] Art Bell:  
@@ -2483,7 +2483,7 @@ I don't know.
 [02:27:26] Art Bell:  
 All right. Thank you for the call.
 
-[02:29:05] Ross Mitchell:  
+[02:29:05] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:29:50] Art Bell:  
