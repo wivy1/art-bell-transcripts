@@ -37,7 +37,7 @@ Code 775-727-1295. The first time caller line is area code 775-727-1222. To talk
 [00:23:34] Art Bell:  
 There's a great big full moon hanging over the Nevada Southern Nevada desert tonight. It's just the right night for talk radio. We'll get to it in a moment.
 
-At first, it was unclear what was going on at the Arctic, but now, in a dramatic rescue mission, 12 stranded Russian scientists have been plucked from an Arctic research station all but crushed by a freak wall of ice, according to Russian media. Russian helicopters had battled freezing conditions deep beyond the Arctic Circle Saturday to reach the drifting Russian meteorological research station, North Pole 32. According to an Interfax report, the mission to save our people can be considered successful. We have on board our helicopter all 12 explorers and two dogs. Rescuers first landed an Mi-8 helicopter to establish coordinates before evacuating researchers from the station on board a naval transport, Mi-26 in temperatures of get this minus 39 degrees Celsius, about minus 38 Fahrenheit. Deputy Parliament Speaker removed a polar explorer who took part in the rescue. Said that the men, for the men, it would be a festive return to what they call International Women's Day in Russia, big holiday there. What happened is the windswept outpost was almost completely destroyed when a 10-meter or 30-foot-high wall of ice reared up from the surrounding ice floe and then collapsed on top of the base Wednesday. Authorities immediately launched a rescue mission, but progress was hampered by vast distances and freezing conditions, this ice just literally came right up out of nowhere and crushed 90% of the station. Boom, like that. And so these poor guys and dogs were huddled with about five days left of their rations. And the Russian station at the Arctic is now history. It's gone. And that's quite a remarkable story indeed. But all souls rescued. First time caller line, you're on the air. Good morning.
+At first, it was unclear what was going on at the Arctic, but now, in a dramatic rescue mission, 12 stranded Russian scientists have been plucked from an Arctic research station all but crushed by a freak wall of ice, according to Russian media. Russian helicopters had battled freezing conditions deep beyond the Arctic Circle Saturday to reach the drifting Russian meteorological research station, North Pole 32. According to an Interfax report, the mission to save our people can be considered successful. We have on board our helicopter all 12 explorers and two dogs. Rescuers first landed an Mi-8 helicopter to establish coordinates before evacuating researchers from the station on board a naval transport, Mi-26 in temperatures of get this minus 39 degrees Celsius, about minus 38 Fahrenheit. Deputy Parliament Speaker removed a polar explorer who took part in the rescue. Said that the men, for the men, it would be a festive return to what they call International Women's Day in Russia, a big holiday there. What happened is the windswept outpost was almost completely destroyed when a 10-meter or 30-foot-high wall of ice reared up from the surrounding ice floe and then collapsed on top of the base Wednesday. Authorities immediately launched a rescue mission, but progress was hampered by vast distances and freezing conditions, this ice just literally came right up out of nowhere and crushed 90% of the station. Boom, like that. And so these poor guys and dogs were huddled with about five days left of their rations. And the Russian station at the Arctic is now history. It's gone. And that's quite a remarkable story indeed. But all souls rescued. First time caller line, you're on the air. Good morning.
 
 [00:26:06] Caller 1:  
 Yeah, hi, Art.
@@ -124,7 +124,7 @@ I have a friend that lives out in the woods, out here in Smithfield. You know, i
 Right.
 
 [00:28:56] Caller 2:  
-And he built the garage fairly close to it, a two-story garage, and even during the construction, one of the workmen's level got stuck to the side of the the building on some nails, and when he touched it, he got a shock from it. Yep. So, but what I wanted to tell you though is this garage It's always had after it was done up in the attic part of it, which he uses for storage, has all kinds of strange happenings up there, lights and kinds of things. In fact, one of his sons said that he's seen a woman up there one time.
+And he built the garage fairly close to it, a two-story garage, and even during the construction, one of the workmen's level got stuck to the side of the the building on some nails, and when he touched it, he got a shock from it. Yep. So, but what I wanted to tell you though is this garage It's always had after it was done up in the attic part of it, which he uses for storage, has all kinds of strange happenings up there, lights and all kinds of things. In fact, one of his sons said that he's seen a woman up there one time.
 
 [00:29:29] Art Bell:  
 Really?
@@ -274,13 +274,13 @@ Good to talk to you again. This is Mike in Fontana.
 Hello, Mike.
 
 [00:36:58] Caller 6 (Mike):  
-And I'm listening to you on KFI out of L.A.
+And I'm listening to you on KFI out of L.A. for stimulating talk radio.
 
 [00:37:01] Art Bell:  
-More stimulating talk radio. The monster in Los Angeles. Yes. Yeah,
+The monster in Los Angeles. Yes, indeed.
 
 [00:37:06] Caller 6 (Mike):  
-And it don't get any more stimulating than your show, buddy. I'll tell you that.
+Yeah, and it don't get any more stimulating than your show, buddy. I'll tell you that.
 
 [00:37:10] Art Bell:  
 Yeah, thank you.
@@ -334,7 +334,7 @@ What I wanted to ask you was, your guest tonight is going to be talking about gl
 That's right.
 
 [00:38:31] Caller 7:  
-The people of Southeast Louisiana, with our coastal erosion problem, we're very concerned about it as well. As you know, they're washing us away. I'm sure you realize.
+The people of Southeast Louisiana, with our coastal erosion problem, we're very concerned about it as well. As you know, they're washing us away. I'm sure you realize that.
 
 [00:38:39] Art Bell:  
 Well, with good reason. I mean, a lot of New Orleans is under-I mean, below sea level, right?
@@ -436,7 +436,7 @@ All right, thank you very much. I appreciate the suggestion and the research wil
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:07] Art Bell:  
-It is, and the national press has been just really full of it in a volume sense. That is to say, words on the climate, stories on the climate, the latest being from NASA. Before that, Fortune Magazine, the statements by Woods Hole. It just goes on and on and on. Five or six really major scientific articles recently on the possibility of abrupt climate change. Jim Motavalli is the editor of the E, of E: The Environmental Magazine, largest independent ecology journal. He is a frequent contributor to the New York Times. Was author of three books: Feeling the Heat, that's his latest. I've got a copy here. Dispatches from the Front Lines of Climate Change, Breaking Gridlock: Moving Toward Transportation that Works, and Forward Drive: The Race to Build Clean Cars for the Future. He is a regular columnist for several environmental and outdoor-oriented publications, and his reporting on population issues won him a Global Media Award from the Population Institute. In a moment, we'll talk about all of these stories and whether it's really gonna, it really might happen. Whether it's total bull. And I know an awful lot of people out there will fast blast me and say the whole global warming thing is nothing but bull. So we'll try and find out what the truth is. Coming up. So all right, here is Jim Motavalli. I hope I hope I'm pronouncing that close to correctly, Jim.
+It is, and the national press has been just really full of it in a volume sense. That is to say, words on the climate, stories on the climate, the latest being from NASA. Before that, Fortune Magazine, the statements by Woods Hole. It just goes on and on and on. Five or six really major scientific articles recently on the possibility of abrupt climate change. Jim Motavalli is the editor of the E, of E: The Environmental Magazine, largest independent ecology journal. He is a frequent contributor to the New York Times. He was author of three books: Feeling the Heat, that's his latest. I've got a copy here. Dispatches from the Front Lines of Climate Change, Breaking Gridlock: Moving Toward Transportation that Works, and Forward Drive: The Race to Build Clean Cars for the Future. He is a regular columnist for several environmental and outdoor-oriented publications, and his reporting on population issues won him a Global Media Award from the Population Institute. In a moment, we'll talk about all of these stories and whether it's really gonna, it really might happen. Whether it's total bull. And I know an awful lot of people out there will fast blast me and say the whole global warming thing is nothing but bull. So we'll try and find out what the truth is. Coming up. So all right, here is Jim Motavalli. I hope I hope I'm pronouncing that close to correctly, Jim.
 
 [00:46:51] Jim Motavalli:  
 Yes, you certainly are, Art.
@@ -547,7 +547,7 @@ Goes up and down, and it's very evenly up and down. But if you if you see it on 
 Sure.
 
 [00:54:25] Jim Motavalli:  
-Through through gas bubbles that are held in this ice, and we've been able to do that, so we have a pretty good idea of what the climate was over 400,000 years. And there has never been upward spike like we're seeing now.
+Through through gas bubbles that are held in this ice, and we've been able to do that, so we have a pretty good idea of what the climate was over 400,000 years. And there has never been an upward spike like we're seeing now.
 
 [00:54:39] Art Bell:  
 Okay, so so you're saying you believe that firmly, man's hand does or is playing a big part in what's beginning to happen now.
@@ -667,10 +667,10 @@ Well, that of course is true, and I guess that's the way the world works, isn't 
 I'm pretty convinced. I think you can see pretty close correlations between carbon dioxide levels and rising temperature.
 
 [01:04:00] Art Bell:  
-And you're saying, and what are you referring to when you say you can look at the chart and the spike since man began burning fossil fuels and it goes straight up, unlike any other?
+And you're saying, and what are you referring to when you say you can look at the chart and the spike since man began burning fossil fuels and it goes straight up, unlike any other piece of material?
 
 [01:04:10] Jim Motavalli:  
-Well, you can see the rise in temperature is closely correlates with the rise in carbon dioxide emissions in the atmosphere.
+Well, you can see the rise in temperature closely correlates with the rise in carbon dioxide emissions in the atmosphere.
 
 [01:04:19] Art Bell:  
 What publication could I view that in?
@@ -1292,7 +1292,7 @@ I wonder if that's what we've done, you know, break the chain. Cynthia in Newbur
 Well, I can understand why presidents are worried about the economic effect of global warming.
 
 [01:52:03] Jim Motavalli:  
-Certainly, it it has the potential to be catastrophic. But it has the potential to be catastrophic, whether we do something about it or even if we don't. And I think the long-term effects, if we don't do anything, are much greater than the economic disruption if we start taking action now. And people like Lester Brown of the Worldwatch Institute have outlined how many of sustainable changes we could make actually have net economic positives. I think we should be looking at solar power. I think we should be looking at wind power. I think we should be looking at a hydrogen energy economy fueled by these technologies.
+Certainly, it it has the potential to be catastrophic. But it has the potential to be catastrophic, whether we do something about it or even if we don't. And I think the long-term effects, if we don't do anything, are much greater than the economic disruption if we start taking action now. And people like Lester Brown of the Worldwatch Institute have outlined how many of the sustainable changes we could make actually have net economic positives. I think we should be looking at solar power. I think we should be looking at wind power. I think we should be looking at a hydrogen energy economy fueled by these technologies.
 
 [01:52:46] Art Bell:  
 But we're not.
@@ -1457,7 +1457,7 @@ Yes,
 And we receive press releases from many different sources, from varied as the BBC to Science and Nature magazine and just news agencies, all kinds of different things. And there seem to be a lot of reports, not connected to each other, indicating that changes in the climate were underway. Now, most of the previous books that had been written on climate change are debating the science, and the science is very complex. There's many different factors, and the books have charts and arrows and circles and graphs, and they get the average person can't really follow them. That's why one of the reasons that climate change hasn't really impacted on the public consciousness very much. So I began to see that there might be an article for E in visiting parts of the world where the climate was already changing. So at that time, with a grant from the Goldman Foundation, we were able to send reporters all over the world to China, to India, to Fiji.
 
 [02:03:39] Art Bell:  
-Yeah, that's pretty big undertaking.
+Yeah, that's a pretty big undertaking.
 
 [02:03:41] Jim Motavalli:  
 Yeah, it was. So we did that and produced an article for E Magazine in 2000, and then it seemed to me that this was too big a topic. And of course, the reports continued after we'd done the article, and I began to think that we could turn it into a book. Also, I thought we really should illustrate this as much as possible.
@@ -1928,7 +1928,7 @@ I'm not quite sure how he means that. Yes, we are burning up our our rainforests
 I know the astronauts are always commenting on it.
 
 [02:42:00] Jim Motavalli:  
-And I think what we're doing there is incredibly inefficient. Farmers are burning rainforest to create livestock habitat, and unfortunately, rainforest makes very bad livestock grazing land.
+Yeah, and I think what we're doing there is incredibly inefficient. Farmers are burning rainforest to create livestock habitat, and unfortunately, rainforest makes very bad livestock grazing land.
 
 [02:42:15] Art Bell:  
 Or even agricultural land. Right. My understanding is it's very good for maybe a crop or two, and then it's no good at all, and they've got to move on and burn down more rainforest and shift where they plant.
