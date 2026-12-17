@@ -1846,7 +1846,7 @@ And you know, I think if you've been a ham forever and ever, like I have, back i
 Yes,
 
 [01:58:58] Caller 24:  
-I've helped out after a disaster. We have the tornadoes here in Oklahoma City area, and after the May third, nineteen ninety nine tornadoes, I spent a couple of weeks helping the Red Cross do radio communication. Huh. But we, you know, we just we think about you know what would I do to get up an antenna? What bend? What I need an antenna for?
+I've helped out after a disaster. We have the tornadoes here in Oklahoma City area, and after the May third, nineteen ninety nine tornadoes, I spent a couple of weeks helping the Red Cross do radio communication. Huh. But we, you know, we just we think about you know what would I do to get up an antenna? What band would I need an antenna up for?
 
 [01:59:23] Art Bell:  
 Oh,
@@ -1936,7 +1936,7 @@ You'd see about twenty people in the back of one truck. But Art, I had another s
 Sure,
 
 [02:03:11] Caller 25 (Jerry):  
-You know mine real quick. This one is is kind of a scary story.
+You don't mind real quick? This one is is kind of a scary story.
 
 [02:03:15] Art Bell:  
 Okay, well we're coming up on a break here, so
@@ -1957,7 +1957,7 @@ You would scare everybody. It
 Is a good one, and it is true.
 
 [02:03:32] Art Bell:  
-A good one, and it's true. Well, you can't beat that. All right, then you are certified as a holdovers. Stay right where you are. We'll be right back. I expect big things from you, sir. Jerry, your name is. We'll get back to you after the break from the High Desert. This is Midnight in the Desert.
+A good one, and it's true. Well, you can't beat that. All right, then you are certified as a holdover. Stay right where you are. We'll be right back. I expect big things from you, sir. Jerry, your name is. We'll get back to you after the break from the High Desert. This is Midnight in the Desert.
 
 [02:03:52] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. What are the odds? A Massachusetts woman has reportedly won $1 million on a scratch-off lottery ticket. But that's not all. The woman is said to have won $1 million previously on a scratch-off ticket at the very same store in 1996. If that wasn't enough, in the past, she said she once won $20,000 from the same supermarket. Her secret: the three-time lottery winner says she spends $20 a week on tickets. A Utah man is facing jail time for phoning in a fake bomb threat to a hospital because he was mad that he wasn't able to attend his child's birth, according to the Huffington Post. Michael Morlong was indicted Wednesday and faces up to 10 years in prison if convicted. Morlong was out of state while his child was born in September. Enraged, he decided to phone in the fake bomb threat to a hospital in Richfield, Utah, causing evacuation and lockdown of the building. A nurse told police that Morlong was extremely upset that the mother was giving birth while he was in Idaho. Morlong is currently in custody in Idaho for an unrelated crime. After a thorough cleaning, Seattle's Pike Place Market chewing gum wall has reportedly returned. Visitors continue to participate in the sticky tradition by spelling out colorful messages, leaving notes and other mementos of their presence. The old gum wall, featuring millions of pieces, was steam cleaned for the first time in 20 years early November. The operation removed over 2,300 pounds of gum and took 130 hours to complete. Strange lights are being reported over skies in Dover, in the U.K. The objects, including a circular disc-shaped one floating in Dover skies, have appeared for two nights in a row this week. The lights have also been linked to other unidentified objects reported over Dover in early November, including one in which lights were said to have appeared in illuminated triangular and egg-like shapes. According to one local eyewitness, I was astonished by the lights that I saw. It was not fireworks nor planes. This has changed my mind completely about the universe. Another eyewitness noted, When I looked up, I couldn't believe it. I kept looking at it. It would go away and come back. I was scared to look at it directly on the camera. What do you think? Take a look at these lights for yourself over on Dover-Express.co.uk. Have a strange story or a news tip? Email Amy at artbell dot com. This has been Amy Martin for Dark Matter Network News.
@@ -2200,7 +2200,7 @@ Just fine. Real quick now, something.
 Yeah, I'm. I'm feeling a little sluggish because I had to take my medication due to my recent time travel missions.
 
 [02:20:19] Art Bell:  
-Oh well, you're going to have to call me back under the show and tell me all about it. Hello, you're on the air in Ketchikan, Alaska.
+Oh well, you're going to have to call me back on another show and tell me all about it. Hello, you're on the air in Ketchikan, Alaska.
 
 [02:20:27] Caller 35:  
 Forced immunization. Senate bill just passed a bill making veterans mandatory for forced immunizations. Have you heard of that one?
