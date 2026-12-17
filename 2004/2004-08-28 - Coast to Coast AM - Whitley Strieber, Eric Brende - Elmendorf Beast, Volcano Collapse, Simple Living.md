@@ -253,7 +253,7 @@ Not if.
 What do you do? Get a snorkel.
 
 [00:26:13] Art Bell:  
-Not if, but when. Right. In other words, this baby has let go any number of times in the past. But now we have this precipitous western part, and if it goes into the ocean, you know, I looked up La Palma on the web, and it showed a picture from space, and I was thinking, La Palma has this small little place, Whitley.
+Not if, but when. Right. In other words, this baby has let go any number of times in the past. But now we have this precipitous western part, and if it goes into the ocean, you know, I looked up La Palma on the web, and it showed a picture from space, and I was thinking of La Palma as this small little place, Whitley.
 
 [00:26:32] Whitley Strieber:  
 Yeah.
@@ -499,7 +499,7 @@ Well, actually, if you had seen me in my early days where I grew up at Topeka, K
 Well, we could debate that. That's not the purpose of the program. The purpose of the program is to find out why a man, seemingly obliviously happy doing what you just described, would even consider chucking it all. I mean, what influence caused you to even begin thinking about this?
 
 [00:52:19] Eric Brende:  
-Well, as I grew older, got into my middle and later teens, I think I did start to become disillusioned, and although I can't really pinpoint an exact date, it might have been possibly the time my father went out and got one of the first word processors ever made. And of course, the idea of this was to save the time and trouble of writing and make it a lot faster and easier.
+Well, as I grew older and got into my middle and later teens, I think I did start to become disillusioned, and although I can't really pinpoint an exact date, it might have been possibly the time my father went out and got one of the first word processors ever made. And of course, the idea of this was to save the time and trouble of writing and make it a lot faster and easier.
 
 [00:52:46] Art Bell:  
 Of course.
@@ -853,7 +853,7 @@ Well, no, I have to say, I mean, I might fantasize about it, but I don't think t
 Cataclysmic. But if a few people do it, that'd be all right. What is it in the Mennonites' religion that mandates to them, apparently, that they live in this manner?
 
 [01:23:26] Eric Brende:  
-Very good question. Well, as I mentioned, the Mennonites are part of the larger Anabaptist movement that dates back to the early 1500s, and there is a couple of things that go together to make them predisposed to less technology. One is that, unlike other Protestant religions, they place a real premium on community interaction, and they always have in their theology, the salvation of an individual is partly dependent on the salvation on the efforts of the group. I mean, you're partly accountable for your neighbor's salvation. So they became very sensitive, especially modern times, to technologies that undermine the cohesion of their communities, such as the automobile, which spreads people out and dilutes the quality of your interaction with your next door neighbor.
+Very good question. Well, as I mentioned, the Mennonites are part of the larger Anabaptist movement that dates back to the early 1500s, and there is a couple of things that go together to make them predisposed to less technology. One is that, unlike other Protestant religions, they place a real premium on community interaction, and they always have in their theology, the salvation of an individual is partly dependent on the salvation on the efforts of the group. I mean, you're partly accountable for your neighbor's salvation. So they became very sensitive, especially in modern times, to technologies that undermined the cohesion of their communities, such as the automobile, which spreads people out and dilutes the quality of your interaction with your next door neighbor.
 
 [01:24:30] Art Bell:  
 Why couldn't you argue that the automobile allows more interaction among individuals that otherwise geographically would be prevented from interacting?
@@ -883,7 +883,7 @@ A modern observer might say, "Oh, this is antediluvian." These are the stereotyp
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:05] Art Bell:  
-It is and Eric Brende. And by the way, how much more technological can you? I tell you what, I got so interested in what Eric was saying that I blew right through the last break. I mean, I'm just absolutely fascinated with this because I'm struggling, really struggling, to get it, and I don't exactly get it yet. I mean, why would anybody, throw away everything that's modern-the internet, television, radio, even electricity, light? I mean, all the very basic things that we use to live today, just totally toss them and start a completely different lifestyle. And maybe I've got one answer to that myself. Anyway, back to Eric Brende and all of this in a moment. Absolutely fascinating. I really mean that.
+It is and Eric Brende. And by the way, how much more technological can you? I tell you what, I got so interested in what Eric was saying that I blew right through the last break. I mean, I'm just absolutely fascinated with this because I'm struggling, really struggling, to get it, and I don't exactly get it yet. I mean, why would anybody, anybody throw away everything that's modern-the internet, television, radio, even electricity, light? I mean, all the very basic things that we use to live today, just totally toss them and start a completely different lifestyle. And maybe I've got one answer to that myself. Anyway, back to Eric Brende and all of this in a moment. Absolutely fascinating. I really mean that.
 
 And you would have to understand the lifestyle that I lead. I mean, I am absolutely 100% admittedly immersed in technology. In fact, tomorrow night, I just can't wait to tell you about something that's going on in the ham bands. These mysterious, long-delayed echoes that cannot possibly be because radio goes at the speed of light, so you can't have an echo that comes back to you 20 seconds later. It's impossible. But let me tell you, it's happening, and so I'm dying to tell you about that. That you know, that's the kind of thing I'm immersed in, right? And my wife, well, Ramona spends a lot of time these days watching her favorite reality TV series on the net, streaming video, Big Brother, and so we're just so deeply involved in the technological world that you might as well cut off our right arm if you took all that away from us. And so I just, you know, you went into a world that I can't even comprehend, Eric. Listen, would you? What would you say are the three key inventions of the last century that have radically impacted America?
 
@@ -1643,7 +1643,7 @@ Yes.
 So...
 
 [02:20:41] Caller 2:  
-The other things I had let go with TV and a lot of other things though, like TV entertainment, computer, net, you know, things that go along with technology that your guest has been speaking about.
+The other things I had to let go with TV and a lot of other things though, like TV entertainment, computer, net, you know, things that go along with technology that your guest has been speaking about.
 
 [02:20:55] Art Bell:  
 Well, how are you faring without those things?
@@ -1790,7 +1790,7 @@ Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, is Coast to Coast AM with Art Bell.
 
 [02:33:47] Art Bell:  
-Ah, does it get any better than this song? It's the Minimites for sure. The Minimites. We'll get it straight. Anyway, what an incredible, well, what an incredible program, really. Eric Brende is my guest. He's written a book. You can get a copy of it, and I'm just about to tell you how to do that again. So, get a pencil and paper if you would, please. No matter. I wonder if it's fair say that leaving this lifestyle, as Eric led it, would lead automatically, or maybe even it would be preceded by a very large turn among anybody to oh I don't know religious embracing some very deep religious belief, some very personal, very strong belief that all of this is the way human beings should be living, and that what we're doing in society right now, particularly American society, is so out of balance. Is that so, Eric?
+Ah, does it get any better than this song? It's the Minimites for sure. The Minimites. We'll get it straight. Anyway, what an incredible, well, what an incredible program, really. Eric Brende is my guest. He's written a book. You can get a copy of it, and I'm just about to tell you how to do that again. So, get a pencil and paper if you would, please. No matter. I wonder if it's fair to say that leading this lifestyle, as Eric led it, would lead automatically, or maybe even it would be preceded by a very large turn among anybody to oh I don't know religious embracing some very deep religious belief, some very personal, very strong belief that all of this is the way human beings should be living, and that what we're doing in society right now, particularly American society, is so out of balance. Is that so, Eric?
 
 [02:35:16] Eric Brende:  
 Well, I do think there is a natural compatibility between religion and living less technologically, because in both cases you're pursuing a goal that's intangible. And so there's a natural affinity. A person conceivably could go without a lot of technology for other reasons, you know, for humanitarian reasons or for ecological reasons. So it doesn't have to be, but there is a natural compatibility between the two things.
@@ -1847,7 +1847,7 @@ Yeah. It's. I don't really like having it, but I'm trying it out with the cell p
 Huh? And how's the rickshaw business in St. Louis?
 
 [02:37:35] Eric Brende:  
-Actually, surprisingly good. Downtown St. Louis has a lot of restaurants and hotels. There's a lot of conventions, and there's two major sports stadiums for the Rams and the Cardinals.
+Actually, surprisingly good. Downtown St. Louis has a lot of restaurants and hotels, and there's a lot of conventions, and there's two major sports stadiums for the Rams and the Cardinals.
 
 [02:37:47] Art Bell:  
 Oh, indeed.
@@ -2063,7 +2063,7 @@ Then that person would be, you know, asked to repent of that. It's a religious t
 That would be a sin. Put another way, that would be a sin
 
 [02:50:47] Eric Brende:  
-For them in who are the core members of the group. And that's I mentioned that in my book that perhaps I wouldn't put it that way. That's one of the reasons why we wouldn't have ever joined the group formally because we don't put it in terms of sin to use or not use a certain kind of technology, and that's where we might have differed with them. Our luckily, our landlord who rented us the house we were in was an affiliate of the community, but he was not a member. And for that very reason, he was a little bit reluctant to tie those two things together.
+For them in who are the core members of the group. And that's I mentioned that in my book that perhaps I wouldn't put it that way. That's one of the reasons why we wouldn't have ever joined the group formally because we don't put it in terms of sin to use or not use a certain kind of technology, and that's where we might have differed with them. Our luckily, our landlord who rented us the house that we were in was an affiliate of the community, but he was not a member. And for that very reason, he was a little bit reluctant to tie those two things together.
 
 [02:51:30] Art Bell:  
 Well, you know, we're about done here. We're running out of time, but I must say this has been incredible, an amazing. I detected the same thing, you know, that the audience did through the interview, and that is that you're absolutely Sincere, both in what you believe now and what you did then, and so that's going to make it a really interesting book for a lot of people. And you just wouldn't believe-I don't believe how many people are fast blasting me on a computer, mind you. That oh, you know, I've been thinking about that, and that kind of lifestyle actually appeals to me, and I'd like to know more. And therefore, I think your book probably will sell.
