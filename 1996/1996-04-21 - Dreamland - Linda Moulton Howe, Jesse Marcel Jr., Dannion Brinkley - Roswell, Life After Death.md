@@ -4,7 +4,7 @@
 **Guests:** Linda Moulton Howe, Jesse Marcel Jr., Dannion Brinkley  
 **Topics:** Roswell, Life After Death  
 
-[00:01:16] Art Bell:  
+[00:01:16] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
 [00:01:37] Art Bell:  
