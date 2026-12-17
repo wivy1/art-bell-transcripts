@@ -223,7 +223,7 @@ And I think that's what this is all about.
 [00:17:47] Art Bell:  
 All right, Whitley, Vicky, hold on a moment. We'll be right back to you. Once you've had your own experience, then you go from being objective to becoming an advocate because you've seen, you've been there, you know. I'm Art Bell. This is Coast to Coast AM.
 
-[00:18:45] Ross Mitchell:  
+[00:18:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
 
 [00:18:54] Art Bell:  
@@ -478,7 +478,7 @@ I'm coming back, Art.
 [00:38:03] Art Bell:  
 All right. Wait for it. All right. Thank you. Thank you both, and good night. There you have it. You want to see the photograph in question? It's on the website right now at `www.artbell.com`. That's the high desert that will answer. This is Coast to Coast AM.
 
-[00:39:12] Ross Mitchell:  
+[00:39:12] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:39:18] Art Bell:  
@@ -628,7 +628,7 @@ Yes, sir.
 [00:58:28] Art Bell:  
 In other words, all right, Derrel, hold on. We'll be right back to you. Derrel Sims is my guest. This is Coast to Coast AM.
 
-[00:59:31] Ross Mitchell:  
+[00:59:31] Ross Mitchell (recording):  
 From the Kingdom of Nye. Now, once again, here's Art Bell.
 
 [00:59:36] Art Bell:  
@@ -850,7 +850,7 @@ Same. It was. It's called the mass abduction event of 1992. It's one of my. It's
 [01:16:08] Art Bell:  
 Oh, that, folks, is the sound of a broken telephone line. These things occasionally occur. Interestingly, these things more frequently occur when we have a guest talking of the kinds of things you're hearing right now. Quite remarkable, I would say. So we'll pick up Derrel on the other side of the news at the top of the hour. Very suspicious.       Now, updating you on a story with regard to the Canadian who has won a gold medal and has been disqualified for the use, or let me rephrase that, disqualified for testing positive for the use of marijuana, or marijuana present in his system. We're finding now that the claim is that it was secondhand smoke, that he was in the presence of some people that were smoking marijuana. But you know, again, I want to say, why would marijuana, just as a matter of interest, pharmaceutically, why would marijuana be considered a disqualifier for a gold medal? Most people, I think, in medicine regard marijuana as kind of a lazy drug that people kind of get laid back. Certainly, it's not regarded as an athletic stimulant or a stimulant for the body. So it seems to me that Canada is really getting screwed here. I was not aware that the that a positive test for marijuana would disqualify one for a gold medal, but apparently that has occurred. One more item I would like to urge everybody, to get to my website asap. See the photograph we put up there last hour. It is a photograph of an object, an unambiguously clear object, in Pensacola, Florida. In addition, we've got the Mexican photographs up there, showing a craft passing behind a high-rise building in Mexico City. Now we are discussing, when we get him back here in a moment, if we get him back with Derrel Sims, the reality of what's going on, what these creatures are, who they are, who they aren't, what they're doing to people, and what we can expect. That's all coming up as we continue with Coast to Coast AM from the High Desert. That's exactly what this is. I'm Art Bell. Don't touch that dial.
 
-[01:20:39] Ross Mitchell:  
+[01:20:39] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:21:03] Art Bell:  
@@ -1129,7 +1129,7 @@ I don't see what the
 [01:38:28] Art Bell:  
 Counterintelligence. I don't either. I don't either. But I would be very concerned that their mental capabilities are dealing with her mental state would be better than your ability to. My my my! I can see how you really get in trouble. All right, stay right where you are. Derrel Sims is my guest. This is Coast to Coast AM.
 
-[01:39:31] Ross Mitchell:  
+[01:39:31] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [01:39:46] Art Bell:  
@@ -1399,8 +1399,8 @@ No, she overheard it on the craft. Is that was her interpretation? Well, she doe
 [01:58:56] Art Bell:  
 Yeah, you seem to keep an awful lot of this very close to the vest. All right, Derrel, hold on. When we get back, we are going to take phone calls from a physician in the audience. Art, I hope that all out there, including M.D.s, psychiatrists, at all and psychologists are listening very carefully, and there is more involved here than a contacts that are transformative and designed to raise our consciousness. This is serious business, and it deserves the skills and serious evaluation that Derrel Sims and others of his caliber offer. Serious business indeed. Can you imagine sending a message to them? It's something I've wondered about for years. When we get back, we are going to open the phone lines. Derrel Sims is an expert in abduction and hard evidence. If you want or have something to say to him, now's the time. This is Coast to Coast AM.
 
-[02:00:46] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+[02:00:46] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:30] Art Bell:  
 It is, and here I am again. Derrel Sims is my guest, and I'll tell you the kind of responses I'm getting on the phone. I screened the first few calls, which we do when we have a guest. I said, "Do you have a question for Derrel Sims?" First response was, "I sure as hell do." So I guess we've got something coming up here. Derrel Sims, a guy off into some pretty frightening areas, with regard to ETs, very frightening areas, actually. Here he is once again. Derrel, are you there?
@@ -1648,7 +1648,7 @@ Sure thing.
 [02:19:54] Art Bell:  
 All right, stand by. Very interesting. Closed with what target? With what results? All right, we're going to take a break here at the bottom of the hour. Derrel Sims is my guest. The topic by now should be obvious. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:20:40] Ross Mitchell:  
+[02:20:40] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:20:57] Art Bell:  
@@ -1888,7 +1888,7 @@ Just one.
 [02:40:29] Art Bell:  
 I tell you what, hold on. We're at the top of the hour again. Derrel Sims is my guest. You want to know about Derrel Sims? Go up to my website, click on his name, and take a look at his top secret clearance. Now converted to secret. Just so you know who you're listening to. I'm Art Bell. This is Coast to Coast AM.
 
-[02:41:33] Ross Mitchell:  
+[02:41:33] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:42:12] Art Bell:  
@@ -2182,7 +2182,7 @@ I guess I want to tell you what happened to me. About four years ago, I had an e
 [02:59:58] Art Bell:  
 All right, caller, you want to hold on for moment. We are at the bottom of the hour. We'll be right back. This is Coast to Coast AM.
 
-[03:01:00] Ross Mitchell:  
+[03:01:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. From outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [03:01:44] Art Bell:  
