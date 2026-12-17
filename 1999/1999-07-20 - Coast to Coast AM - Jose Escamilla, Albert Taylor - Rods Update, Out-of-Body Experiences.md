@@ -268,7 +268,7 @@ Right.
 That we can't. So if those parameters, meaning temperature and oxygen content and things like that began to shift. It becomes thinner. Then, of course, a lot of people are- What's going to happen is it won't be a you know catastrophic and happen overnight, but people will slowly start dying of certain illnesses, especially cancer, when the ozone layer begins to deplete and things like that. And the population will be reduced. Now, whatever happened to the dinosaurs, that's kind of the same thing that happened to them. Their population was gradually reduced until extinction. I don't know if there's a point of no return. I would hope that we haven't gotten there yet.
 
 [00:41:04] Art Bell:  
-Well, I would hope that it's not an endless chain of repetitive life and extinction in life. And I just I want to think of myself as something more than somebody's future WD-40, you know?
+Well, I would hope that it's not an endless chain of repetitive life and extinction and life. And I just I want to think of myself as something more than somebody's future WD-40, you know?
 
 [00:41:18] Albert Taylor:  
 Yeah, I wonder about that too. Is this just the ebb and flow of this particular, you know, dirt ball floating in space, where life forms come up, become very civilized and advanced, and then sometime somehow either destroy themselves or destroy the planet till the planet no longer supports them, and then the planet goes back into a recovery mode.
@@ -319,7 +319,7 @@ Right. Yeah. I know, I have no reason to steer it in either direction. Just havi
 I hear you. When I-
 
 [00:48:00] Albert Taylor:  
-I actually did training of astronauts at Johnson Space Center, so that's the perspective.
+I actually did training of astronauts at Johnson Space Center, so I have a good perspective.
 
 [00:48:05] Art Bell:  
 Well, one of those astronauts is Edgar Mitchell, Apollo 14, right? And I've interviewed Edgar a number of times.
@@ -556,7 +556,7 @@ But you know, some nights you go to sleep, and you don't even dream. It's just v
 Well, you don't remember.
 
 [01:02:24] Art Bell:  
-Well, you don't remember. All right. So to you, when you wake up, your conscious mind, you have just had velvet blackness, right? Other nights, you have dreams or vivid experiences.
+Well, you don't remember. All right. So to you, when you wake up to your conscious mind, you have just had velvet blackness, right? Other nights, you have dreams or vivid experiences.
 
 [01:02:34] Albert Taylor:  
 Right.
@@ -610,7 +610,7 @@ Then who's to say that the rocket ships, the hardware, the big heavy energy boos
 Well, we're talking about the majority of the population are not going to be able to retrieve this kind of data, and the majority of the population are not going to be able to remote view and do things like that. So it is the way to go until we make some kind of shift where the majority of the people have this capability. Then, to tell you the truth, having to gain the information physically will cease to be as important. But right now, it is very important because the majority of us are very physical beings and haven't- our talents haven't blossomed yet regarding this.
 
 [01:08:55] Art Bell:  
-Well, that I understand. That I understand. But I mean, if soul travel is everything you say it is, well, frankly, with what we know right now, and what Einstein has taught us, we are not going to go to other suns and other systems. We can't do that. It will take too long. Soul travel-
+Well, that I understand. That I understand. But I mean, if soul travel is everything you say it is, then, well, frankly, with what we know right now, and what Einstein has taught us, we are not going to go to other suns and other systems. We can't do that. It will take too long. Soul travel-
 
 [01:09:15] Albert Taylor:  
 Yeah.
@@ -841,7 +841,7 @@ Well, I get that question a lot.
 Good, you've got it now.
 
 [01:22:53] Albert Taylor:  
-The one thing I say is is that, and I don't want to generalize. Say this is going to happen to everybody, but I can tell you this: in my life, it has changed my perspective on everyday occurrences. It has changed my perspective on how I relate to other people. I have more peace and well-being and satisfaction in my life that I ever dreamed. And even in the face of adversity, I've had some really tragic things happen to me since you and I have been speaking. I mean, a year ago, my son, who is a Marine, had a horrible car accident and broke his neck and is now in a wheelchair, paralyzed. And for a while, he was on a respirator, and we thought we were going to lose him. And all of that. And through that adversity, I had a spiritual light at the end of the tunnel that helped me make it through. And I would say that I'm glad that I had these out-of-body experiences and this change in my life.
+The one thing I say is is that, and I don't want to generalize. Say this is going to happen to everybody, but I can tell you this: in my life, it has changed my perspective on everyday occurrences. It has changed my perspective on how I relate to other people. I have more peace and well-being and satisfaction in my life than I ever dreamed. And even in the face of adversity, I've had some really tragic things happen to me since you and I have been speaking. I mean, a year ago, my son, who is a Marine, had a horrible car accident and broke his neck and is now in a wheelchair, paralyzed. And for a while, he was on a respirator, and we thought we were going to lose him. And all of that. And through that adversity, I had a spiritual light at the end of the tunnel that helped me make it through. And I would say that I'm glad that I had these out-of-body experiences and this change in my life.
 
 [01:23:47] Art Bell:  
 In other words, it helped you. It helped you handle that.
@@ -1495,7 +1495,7 @@ First-time caller line, you're on the air with Al Taylor. Hi.
 Hello. Hello. I'm listening to you on 1510 KGA out of Spokane.
 
 [01:53:59] Art Bell:  
-Yes, ma'am. They can hear that radio station up at the North Pole.
+Yes, ma'am. Do you hear that radio station up at the North Pole?
 
 [01:54:03] Caller 4:  
 Well, yeah. I'm basically right below the Canadian border.
@@ -1675,7 +1675,7 @@ I'm in Kent, Ohio. I'm listening to you off of WTAM in Cleveland. Can you hear m
 The monster at the lake. Yes.
 
 [01:59:57] Caller 5 (Lady Pythia):  
-Okay. I'm hold- I'm disabled, so I'm- I've got my headset on and holding the mic up a little bit closer.
+Okay. I'm hold- I'm disabled, so I'm- I've got my headset on. I'm holding the mic up a little bit closer.
 
 [02:00:03] Art Bell:  
 Right, that's much better.
@@ -1999,7 +1999,7 @@ Yep. Heaven on Earth.
 Isn't that right?
 
 [02:19:24] Albert Taylor:  
-Yeah, definitely. It would be a wonderful place for all of us. We, the thing is, is that we in the physical plane, I believe have come up with reasons to separate ourselves from our fellow man, be it whatever you see in your, whatever your eyes tell you, whatever you hear, whatever. But the reality of the situation is that we aren't separate, and that we all are of similar substance and origin. And if the quicker we can realize that, the better we're, the easier and the quicker we're going to get along, and the better and the more prosperous I believe we're going to be.
+Yeah, definitely. It would be a wonderful place for all of us. We, the thing is, is that we in the physical plane, I believe have come up with reasons to separate ourselves from our fellow man, be it whatever you see in your, whatever your eyes tell you, whatever you hear, or whatever. But the reality of the situation is that we aren't separate, and that we all are of similar substance and origin. And if the quicker we can realize that, the better we're, the easier and the quicker we're going to get along, and the better and the more prosperous I believe we're going to be.
 
 [02:19:57] Caller 9:  
 Ascension of some sort, I would say.
@@ -2113,7 +2113,7 @@ How you doing?
 I'm good.
 
 [02:22:33] Caller 11 (John):  
-Yeah, I started listening to you a couple hours ago, and when I was a kid, I- seems to me, anyway, I remembered it, and then I you know you forget after a while, but when I was a kid, I used to do that all the time, and well, some kids went off, and I you know I sat by a tree and I went over and listened to what they were saying, and later I started telling what they were saying, and my sister freaked. We was real religious. It was "Oh, the devil's in you." So I quit doing it.
+Yeah, I started listening to you a couple hours ago, and when I was a kid, I- seems to me, anyway, I remembered it, and then I you know you forget after a while, but when I was a kid, I used to do that all the time, and well, some kids went off, and I you know I sat by a tree and I went over and listened to what they were saying, and later I started telling them what they were saying, and my sister freaked. We was real religious. It was "Oh, the devil's in you." So I quit doing it.
 
 [02:23:01] Albert Taylor:  
 Mm-hmm.
@@ -2461,7 +2461,7 @@ Which was about a year ago. We had martinis together. Well, he taught me how to 
 Fascinating.
 
 [02:39:43] Caller 14:  
-Which comforted her, but seems that I don't know if I'm just not remembering.
+Which comforted her, but it seems that I don't know if I'm just not remembering.
 
 [02:39:52] Albert Taylor:  
 Well,
