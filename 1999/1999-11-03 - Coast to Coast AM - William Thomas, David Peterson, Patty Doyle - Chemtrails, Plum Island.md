@@ -890,9 +890,7 @@ I now have some documentation to back up that kind of speculation. And if so, th
 That doesn't surprise me one bit. East of the Rockies, you're on the air with William Thomas.
 
 [01:33:49] Caller 3:  
-Good
-
-Morning.
+Good morning.
 
 [01:33:50] Art Bell:  
 Morning to you.
