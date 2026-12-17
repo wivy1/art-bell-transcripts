@@ -1394,13 +1394,13 @@ Right now. All right. Let's see if it is saying right now.
 Right now.
 
 [01:14:15] Art Bell:  
-I clearly hear right now. Now isn't that strange? You weren't sure of that one. I wasn't sure of Holly, but right now that's as clear as a bell.
+I clearly hear "right now." Now, isn't that strange? You weren't sure of that one. I wasn't sure of "Holly," but "right now," that's as clear as a bell.
 
 [01:14:28] Brendan Cook:  
-And that's really kind of the trick of EVP. Some things that sound so clear to some people will just people other people can't hear it.
+And that's really kind of the trick of EVP. Some things that sound so clear to some people, well, just people... other people can't hear it.
 
 [01:14:38] Art Bell:  
-Some are so clearly voices. Others are they have a strange,
+Some are so clearly voices. Others are... they have a strange...
 
 [01:14:45] Barbara McBeath:  
 Very strange quality to them.
@@ -1415,10 +1415,10 @@ Yes, I've always related it to it sounding like someone speaking underwater. I t
 Well, eventually, cell phones that sound very much at times like these voices will also improve and get clearer, so we can all have hope. What comes next?
 
 [01:15:23] Brendan Cook:  
-Well, this next one, let's see here. Okay, Roger will say Barbara's husband. Roger will say, "What's up there?" And you'll hear this voice just say, "Shut up."
+Well, this next one, let's see here. Okay, Roger will say... Barbara's husband, Roger, will say, "What's up there?" And you'll hear this voice just say, "Shut up."
 
 [01:15:37] Art Bell:  
-Shut up. Really?
+"Shut up." Really?
 
 [01:15:39] Brendan Cook:  
 Yep.
@@ -1430,7 +1430,7 @@ Shut up. All right, here we go. All right, here's what I want. I want to hear th
 No, it isn't.
 
 [01:16:11] Art Bell:  
-I listened very carefully. I thought, boy, you know that sounds like the exact same voice, but it's not. Now, shut up. That would seem to be a rude, a rude thing to say.
+I listened very carefully. I thought, "Boy, you know, that sounds like the exact same voice," but it's not. Now, "shut up," that would seem to be a rude, a rude thing to say.
 
 [01:16:25] Barbara McBeath:  
 Yes, and we don't talk like that.
