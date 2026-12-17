@@ -17,7 +17,7 @@ That's it. You listen very closely. Some of the words are pretty cool. It should
 That's right, friend of mine. Jim Watkins put this together. Listen carefully. Celebrates it pretty well, huh? Can you hear my I like this bumper music? Yeah, you probably can. I want you to listen to the phone numbers coming up very carefully because we're about to do open lines, and the numbers are a little different here on the weekend. So, listen carefully.
 
 [00:22:44] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:26] Art Bell:  
 It is the Associated Press reports of following from Juneau, Alaska, a bird beak deformity first recorded among black-capped chickadees near Anchorage is now being increasingly seen in crows all along Southeast Alaska, broadening an already mysterious phenomenon. Black-capped chickadees, northwestern crows, and 27 other species of birds in Alaska have been reported with beaks up to three times their normal length. The deformity often strikes mature birds and reduces their ability to feed and preen effectively. "In many birds, the deformity leads to death," said Colleen Handel, a wildlife biologist with the U.S. Geological Survey's Alaska Science Center in Anchorage. "We don't know what's causing the problem." She's been looking at it now for five years. Doesn't have the slightest idea what's going on with the birds. Nor do I. But I can tell you this: There's going to be more and more of this. More trouble with the foliage, with animals, with frogs, with other. Well, I call them parakeets. You know, like the ones you take into the mine to be sure that you know parakeets keel over right when the air is too noxious for humans to breathe, and they give us a little warning. So what you're hearing right now is like the noise coming from a parakeet. As advertised, let's do it. Open lines. Wildcard line. You are first on the air. Good evening, morning, something. Hello.
@@ -32,7 +32,7 @@ Yes, you're on it.
 Earlier, you were mentioning Harry Browne and
 
 [00:25:21] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:25:22] Caller 1:  
 And us being a warlike people.
@@ -128,7 +128,7 @@ Oh, we have very large now
 Number problems above all of it.
 
 [00:29:33] Art Bell:  
-Yeah,
+Yeah.
 
 [00:29:33] Caller 2:  
 Our troops are there. We'll settle how they got there later.
@@ -194,7 +194,7 @@ No, you're missing it. It's not Loreena McKennitt. You're talking about the one 
 No, no, no, no, no. You haven't played this one for. It's been like maybe a year ago. You used to play it quite often.
 
 [00:32:05] Art Bell:  
-Now you have me confused. I've got quite a bit by Loreena McKennitt, but not nothing that I am aware of that was connected with a TV show. The only one I play that was connected with a TV show was Boomba by Metisse, and that was
+Now you have me confused. I've got quite a bit by Loreena McKennitt, but not nothing that I am aware of that was connected with a TV show. The only one I play that was connected with a TV show was Boomba by Metisse, and that was-
 
 [00:32:19] Caller 3:  
 Yeah, no, that's the one you just did. No, that's. Yeah. Loreena, okay, thank you anyway.
@@ -230,7 +230,7 @@ Oh.
 I woke up. I like I usually fall asleep listening to every night, and I woke up this morning and I heard the strangest thing and. My heart started racing. I sat there. I listened for the for a whole hour for the news to come around again to make sure I hadn't heard something wrong, but I didn't hear it again all day. And I figured it would have been huge news.
 
 [00:33:05] Art Bell:  
-Well,
+Well-
 
 [00:33:05] Caller 4:  
 Wasn't as it was when you retired. But it was there was a gun battle, and you were killed in a gun battle.
@@ -242,7 +242,7 @@ I was?
 Yes, and it specifically was one where you were. It just said you were killed in a gun battle in which your son was injured, and there is a news story that has been circulating about the Al Qaeda guy who was a Canadian, and his sons were, and they were in Afghanistan, and he was shot and he was killed, and his son was paralyzed, and he just came back to Canada because they have a one-time-only thing where they can use where they can come back to Canada, as we have a right to return no matter who you are or who you're connected with, but that gave me quite a fright today, and I was just nervous. I listened to the radio all day, and when you finally came on at twelve, I just had a huge sigh of relief. And I don't know whether that was just
 
 [00:33:59] Art Bell:  
-Well, imagine how relieved I am. All right, sir. Thank you very much. Take care. No, no, no gun battles. One never knows. First time caller line. You're on the air.
+Well, imagine how relieved I am. All right, sir. Thank you very much. Take care. No, no, no gun battles. One never knows. First-time caller line. You're on the air.
 
 [00:34:11] Caller 5 (Rich):  
 Hello. Hello. Is this Art?
@@ -263,7 +263,7 @@ Yeah. Yes, sir.
 Okay. Extinguish your radio.
 
 [00:34:24] Caller 5 (Rich):  
-I turned it down low, but I
+I turned it down low, but I-
 
 [00:34:25] Art Bell:  
 Now turn it off, all the way off.
@@ -287,7 +287,7 @@ Okay. You this so called this bumper music that you play?
 Well, yes.
 
 [00:34:43] Caller 5 (Rich):  
-I would like to know the person that sings you a few nights ago. You played this song. It's called Over the Rainbow.
+I would like to know the person that sings- you- a few nights ago, you played this song. It's called Over the Rainbow.
 
 [00:34:52] Art Bell:  
 Oh no, and that wasn't me. And so I'm not going to be able to help you out. That would have been George. And what you want to do? What you want to do is call during the week, sir, and speak with one of the producers, and they will be able to tell you all about it. I don't play that, so I'm sorry I can't help you. East or wildcard line, you're on the air. Hello.
@@ -332,7 +332,7 @@ Yes, I do.
 Greenish purple lightning.
 
 [00:35:57] Art Bell:  
-I know exactly what you mean. I looked at it when- Oh my God! Somebody down there is getting slammed.
+I know exactly what you mean. I looked at it and went, "Oh my God! Somebody down there is getting slammed."
 
 [00:36:03] Caller 6:  
 Oh boy, it is. It was. It was. It was. Well, one thing on the methane that they were talking about on Mars.
@@ -356,7 +356,7 @@ Right. Well, that's, you know, that's where
 And they're in water.
 
 [00:36:34] Art Bell:  
-The methane there comes from life. Comes from life. And
+The methane there comes from life. Comes from life. And-
 
 [00:36:38] Caller 6:  
 I and I've just on a secondary thought. You know, a long time ago, you know, you can go religious or whatever. You know, what if the planets got reconfigured by a blast of a star, and let's say instead of Earth, Mars, and Venus, it was Mars and then Earth. Well, what if the life on Mars, if it is there, even if it's not this worm or whatever it could be, gets reimplanted by us going back to Mars? I wonder if that would accelerate it.
@@ -398,7 +398,7 @@ Because that's what we are. I mean, we are, after all, interested in our own wel
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
 [00:44:12] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:53] Art Bell:  
 Ah, the inevitability of it all. Larry of Los Angeles, California, tenderly writes, "Let's all just greet hate America and get it over with, huh? Odd how all the calls reflect one viewpoint. Who screens them? Okay, an hour of Bush bashing is a whole program to go this way." Oh, Larry, you're so full of methane. How could you possibly? And yet I knew they would have interpreted my remarks as anti-American. They're not. I love America. I've been all around the world, Larry. This is the best nation on the face of the earth. You have more relative freedom here than you do anywhere else in the world. You have more of an ability to express your point of view than anywhere else in the world. This best country in the world by far. So I never said that. And as far as screening calls, no one screens them. I just pick them up. Had you called, Larry, you would have known that. I never screen calls. And as for an hour of Bush bashing, no, indeed not. Wrong again, Larry. Wasn't that at all? I said we're a warlike people. America is a warlike nation, and that just makes us like the rest of the world. That's all. That's not a bash. In fact, we do what's in our best interest. And I was arguing that in our best interest, we would have or should have, perhaps, based on reality, attacked Korea, not Iraq, Larry. There is nobody that comes on this program more loved and hated than Major Ed Dames. Major Dames is the world's foremost remote viewing teacher. Edward A. Dames, Major U.S. Army, retired now, is a decorated military intelligence officer, an original member of the U.S. Army prototype remote viewing training program, served as the training and operations officer for the Defense Intelligence Agency's psychic intelligence or PSIINT collection unit, and currently serves as executive director for the Matrix Intelligence Agency, a private consulting group. Ed is a technical consultant for the feature film *Suspect Zero*, plays the role of an FBI remote viewing instructor in the movie as well. As I said, there's nobody more loved nor hated on this program than Ed Dames. He's been appearing with me for years. And two of the things that we discussed earlier tonight: the North Korean brink of nuclear war headline, and of course the day from London. The day the sun nearly shut down the Earth. It happened in November, and we now have learned that it was the biggest spit of the sun, of our sun, in all measurement, in all the time, short as that may be cosmically, that we've been even measuring what the sun does, and it definitely qualifies as what Major Ed Dames called the shot across the bow that we could expect before the kill shot. There can't be any argument about it. I read you this entire article. The magnitude of what the sun did, it was the shot across the bow, was it not, Ed?
@@ -416,7 +416,7 @@ I'm home in Maui at the moment. Although your Canadian listeners will be happy t
 Oh, really?
 
 [00:48:35] Edward A. Dames:  
-And that'll be the first there. I've got one in Maui next month too, and that's my first in the islands here at home. Usually I teach away from
+And that'll be the first there. I've got one in Maui next month too, and that's my first in the islands here at home. Usually I teach away from home.
 
 [00:48:46] Art Bell:  
 Yes. Why did you move to Hawaii, Ed?
@@ -446,7 +446,7 @@ Strolling.
 Yes. All right. Well, look. I just in the first hour of the program, and I know you didn't hear because our time for the program is offset there in Hawaii. I spent a lot of time talking about several things. Of course, the current war situation, but also the day the sun nearly shut down Earth. Clearly, the shot across the bow. I guess you know this is kind of reverse of the way we normally do things. Remote viewing. I mean, most of my audience is by now they know what remote viewing is, but I suppose we have this responsibility. A remote viewer is a trained, disciplined psychic, really.
 
 [00:50:19] Edward A. Dames:  
-I think that's what we do is we turn that innate ability that we all really have into a skill. That didn't come easy. It came at a price of about two decades and twenty million dollars worth of research to find out how to do that accurately, how to turn one's unconscious attention to any idea, any idea whatsoever, lock onto it, and to produce information about that idea, whether it's a person, place, thing, or event, accurate information. Now the things that we're talking about mostly tonight are predictive intelligence, very valuable to military intelligence. But when I retired, I turned my attention towards civilian scenarios rather than military.
+I think that's what we do is we turn that innate ability that we all really have into a skill. That didn't come easy. It came at a price of about two decades and $20 million worth of research to find out how to do that accurately, how to turn one's unconscious attention to any idea, any idea whatsoever, lock onto it, and to produce information about that idea, whether it's a person, place, thing, or event, accurate information. Now the things that we're talking about mostly tonight are predictive intelligence, very valuable to military intelligence. But when I retired, I turned my attention towards civilian scenarios rather than military.
 
 [00:51:09] Art Bell:  
 Boy, you sure did. You actually turned your attention toward things that a lot of the general public really does want to know about. And so, you know, you're very different than most of the other remote viewers. And I think I've interviewed just about every single one of them, Ed. And they all mention you, and they all nobody really has a bad word to say about you. By the way, Ed, the other remote viewers are generally quite respectful.
@@ -632,7 +632,7 @@ Art, how will it affect your life right there in Pahrump? I say that things aren
 Hold tight, hold tight, Ed. We're at the bottom of the hour and we'll be right back.
 
 [01:05:02] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:42] Art Bell:  
 And this is seriously disturbing stuff. So be warned. If you're easily disturbed, and a lot of people are out there, you turn this off. I mean that this is really disturbing stuff, and you've got to- I don't know, you've got to take it or leave it or digest it, or maybe it'll make you think, which is good. But whatever, it's pretty disturbing. So be warned. Speaking of seriously disturbing, Ed, just not to sidetrack you, but Priscilla from Edmonton, Canada, writes, "Hey, Art, please ask Ed about Aaron Donahue. I interviewed him, you know." She goes on, "That guy was seriously disturbing."
@@ -644,10 +644,10 @@ Aaron was a former student of mine. Is a former student of mine, and he essentia
 He is, he's very interesting, very disturbing, as she said, very disturbing. And actually, he spoke highly of you, Ed.
 
 [01:07:01] Edward A. Dames:  
-No, I'm aware of that. I'm just saying he's made some choices that I just can't. Yeah,
+No, I'm aware of that. I'm just saying he's made some choices that I just can't understand. Yeah.
 
 [01:07:06] Art Bell:  
-Yeah, he's aware of that. He is, he's over there on the kind of the dark side. I mean, most people would say you're kind of on the dark side, Ed. But I mean, for
+Yeah, he's aware of that. He is, he's over there on the kind of the dark side. I mean, most people would say you're kind of on the dark side, Ed. But I mean, for-
 
 [01:07:16] Edward A. Dames:  
 We all have a dark and a light side.
@@ -683,7 +683,7 @@ That was a yes.
 That was a yes.
 
 [01:09:50] Art Bell:  
-The best you can do: thirty years, forty years, fifty years, ten years, twenty years. What? Just your best shot. I know.
+The best you can do: 30 years, 40 years, 50 years, 10 years, 20 years. What? Just your best shot. I know.
 
 [01:09:59] Edward A. Dames:  
 I'm going to give you my best shot.
@@ -692,7 +692,7 @@ I'm going to give you my best shot.
 I appreciate it, and I know it's not easy. Timelines are set, missed, and so forth.
 
 [01:10:06] Edward A. Dames:  
-No, we narrow it down. That was, in fact, I don't have to do too much more of this geophysical prediction stuff because we worked so hard to nail something. What we wanted to see was, instead of the event out on the horizon, which is so complex, it deals with the sun. And remember, I used to call this a discontinuity in human humankind's.
+No, we narrowed it down. That was, in fact, I don't have to do too much more of this geophysical prediction stuff because we worked so hard to nail something. What we wanted to see was, instead of the event out on the horizon, which is so complex, it deals with the sun. And remember, I used to call this a discontinuity in human humankind's.
 
 [01:10:28] Art Bell:  
 Yes.
@@ -794,7 +794,7 @@ But this is really rapid now, and then the Earth starts to wobble. The wobble is
 Well, whether you believe it's man's hand or nature's hand, doesn't matter. There was a story the other day suggesting global warming has now begun to feed upon itself, which means that it's going to worsen at a far more rapid pace than previously considered. At least that's one great theory that it's begun to feed on itself. Those are the kinds of stories I'm seeing right now.
 
 [01:19:56] Edward A. Dames:  
-Well, the heat engine is- I mean, the Sun is our engine, our star. That's our engine, and the heat, the heating, is the primary source, and not the ocean currents and the Humboldt currents. The heating of the atmosphere is the primary engine that drives these huge tornadoes. Now the one I looked at the other day as a remote view it was so huge. I mean it was gargantuan and it was so destructive. And we're going to see a lot of those. So I would encourage people you know pull out their copies of The Coming Global Superstorm and thumb through them again.
+Well, the heat engine is- I mean, the Sun is our engine, our star. That's our engine, and the heat, the heating, is the primary source, and not the ocean currents and the Humboldt currents. The heating of the atmosphere is the primary engine that drives these huge tornadoes. Now the one I looked at the other day as a remote viewer was so huge. I mean it was gargantuan and it was so destructive. And we're going to see a lot of those. So I would encourage people you know pull out their copies of The Coming Global Superstorm and thumb through them again.
 
 [01:20:35] Art Bell:  
 All right. Well, you mentioned the shuttle occurrence and that can't happen for at least a while yet. Can is there any measurement between that time and the other one is close into it that close or how close?
@@ -836,7 +836,7 @@ Yeah, there's a couple more things I want to add to this list.
 Underground.
 
 [01:22:04] Edward A. Dames:  
-Okay. Water. You have to have supply of fresh water. It's imperative. Food is, you know, food is a given. The places that you need to be, hopefully, I mean, we don't know in terms of this wobble what kind of wave action we're looking at on Earth. It's just too complex, but to be on the safe if one wanted to be on the safe side, you would either have to be either far inland, or very high, or both. There's 3,000 feet above sea level, or very far inland, for instance. Okay. Another very interesting thing: if you own a large sailboat, yes, that's okay too, because
+Okay. Water. You have to have supply of fresh water. It's imperative. Food is, you know, food is a given. The places that you need to be, hopefully, I mean, we don't know in terms of this wobble what kind of wave action we're looking at on Earth. It's just too complex, but to be on the safe side, if one wanted to be on the safe side, you would either have to be either far inland, or very high, or both. There's 3,000 feet above sea level, or very far inland, for instance. Okay. Another very interesting thing: if you own a large sailboat, yes, that's okay too, because
 
 [01:22:53] Art Bell:  
 I shouldn't laugh.
@@ -845,16 +845,16 @@ I shouldn't laugh.
 No, really, it's a strange thing, but large sailboats, you know, with very heavy keels,
 
 [01:22:59] Art Bell:  
-Yes,
+Yes.
 
 [01:23:00] Edward A. Dames:  
-If they flip over, they pop, they right themselves, and a regular boat doesn't. So that's good, but the damaging thing in the even after the Earth settles back down and reestablishes an equilibrium with a new pole star. Actually, I did a video on this where I detail it. It's called The Killshot, and it's a CD that we put out. If any you don't need to get that CD if you're listening to this.
+If they flip over, they pop, they right themselves, and a regular boat doesn't. So that's good, but the damaging thing in the even after the Earth settles back down and reestablishes an equilibrium with a new pole star. Actually, I did a video on this where I detail it. It's called The Killshot, and it's a CD that we put out. If any you don't need to get that CD if you're listening to this show.
 
 [01:23:30] Art Bell:  
-It is a CD called The Killshot.
+It is a CD called The Killshot?
 
 [01:23:32] Edward A. Dames:  
-Yeah, yeah. Where I
+Yeah, yeah. Where I-
 
 [01:23:33] Art Bell:  
 No kidding. When did you put all this together?
@@ -869,7 +869,7 @@ When did you put the CD together?
 Doing it now. It's actually being filmed now.
 
 [01:23:46] Art Bell:  
-Well, be darned.
+Well, I'll be darned.
 
 [01:23:47] Edward A. Dames:  
 Yeah, but your listeners don't need that CD. It's for other than Art Bell listeners who that's what it's for. Because I cover most of all I do on the CD is I show you with models and other things, where the new pole stars may be, that kind of stuff. Point is, once the Earth reestablishes equilibrium, axis pointing somewhere else now. All right, that's still not good enough. You're still in trouble because there's going to be so many broken nuclear reactors. Radiation clouds will be everywhere.
@@ -884,7 +884,7 @@ Breeder reactors will be broken. Nobody's going to be tending them. So that's a 
 Okay, Ed. Hold on. Well, and that, folks, was the good news. We're going to get to the rough stuff here shortly. God, of course, kidding. That was awful, absolutely awful. My guest is Major Ed Dames, and the worry of it all is that, yes, for what misses he has had, he's had an awful lot of really big hits in my estimation. The biggest recent one being the shot across the bow.
 
 [01:26:42] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:23] Art Bell:  
 In any given show, whenever does with Ed Dames, there is always an appropriate place to play this particular piece of bumper music. In fact, you could use it probably in two or three places. Major Ed Dames is my guest. Warned, be warned, this is difficult, disturbing material. Cutting right to the heart of the matter, we're talking about a kill shot from the sun, which actually is a series of shots from the sun, perhaps much like the one in November, only Earth-bound. The result of which would be any number of things, including a couple of billion dead on Earth, the beginning of a wobble of the planet itself, 300 mile per hour winds. I mean, just all. So I'm getting a million computer questions. Some of them very relevant. Most people wanting to know about their area, but you know, some interesting questions like, Hey Ed, what about the U.S. sub fleet? You know, the Sea Boomers and Fast Attackers and all that sort of thing that we've got prowling the seas. What happens to those doing, you know, with 2,000-foot-high waves?
@@ -899,7 +899,7 @@ Yes, it would do that.
 It's the it's one after another after another in conjunction with this passing space body. Those two things together, that synergistic effect of those two things together, one the passing space body could trigger the solar flares. I don't know, but they happen together. That's one of the reasons it took remote viewers so long to unravel what's going on there. We could not separate one from another.
 
 [01:29:50] Art Bell:  
-Well, when we have a close commentary, when comets pass close to the sun or even hit the sun, it does seem to produce a disturbance on the sun. There's been some correlation of that, and what you're seeing, would you dub it Planet X?
+Well, when we have a close cometary- when comets pass close to the sun or even hit the sun, it does seem to produce a disturbance on the sun. There's been some correlation of that, and what you're seeing, would you dub it Planet X?
 
 [01:30:07] Edward A. Dames:  
 I would, I absolutely would.
@@ -1046,16 +1046,16 @@ A few weeks. I've talked to NOAA folks, and they've done some back-of-the-envelo
 Yes, how did you approach NOAA with this? What did you say? Did you say, in the event of a wobble of the Earth or a magnetic pole reversal? I mean, what were you putting to them?
 
 [01:39:41] Edward A. Dames:  
-This was years ago when I was a spymaster. Yes. I had some scientists I was working with, and I approached no, this one of the scientists who was helping me out. Obviously, I can't mention any names, and I said, "Look, this is unit." I'm. He was aware of the remote viewing unit, the psi spy unit, the military psi spy unit. I said, "We're looking at a pole shift of approximately twelve degrees." We actually did you know did some remote viewing, twelve degree pole shift. If the Earth suddenly shifted twelve degrees, what would be the effects on wind and water? And that's how those calculations came about. Now winds would pick up after about two days.
+This was years ago when I was a spymaster. Yes. I had some scientists I was working with, and I approached NOAA. This one of the scientists who was helping me out. Obviously, I can't mention any names, and I said, "Look, this is unit." I'm. He was aware of the remote viewing unit, the psi spy unit, the military psi spy unit. I said, "We're looking at a pole shift of approximately 12 degrees." We actually did you know did some remote viewing, 12-degree pole shift. If the Earth suddenly shifted 12 degrees, what would be the effects on wind and water? And that's how those calculations came about. Now winds would pick up after about two days.
 
 [01:40:26] Art Bell:  
-And let me try and be straight about this, okay? I mean, our pole now wanders a few degrees at least every now and then. As presently, on the magnetic north pole is on its way toward Alaska, I believe it's migrating. Or I'm sorry, Russia, Russia. It'll end up in Russia or something like that. It's wandering now. So what are you talking about? Twelve degree? You talking about- talking about the Earth itself?
+And let me try and be straight about this, okay? I mean, our pole now wanders a few degrees at least every now and then. As presently, on the magnetic north pole is on its way toward Alaska, I believe it's migrating. Or I'm sorry, Russia, Russia. It'll end up in Russia or something like that. It's wandering now. So what are you talking about? 12-degree? You talking about- talking about the Earth itself?
 
 [01:40:48] Edward A. Dames:  
 Yeah, I'm talking about the Earth's axis. Oh, not a precession. That's fifty, a hundred thousand years. Not that one.
 
 [01:40:54] Art Bell:  
-So you're talking about a twelve degree wobble?
+So you're talking about a 12-degree wobble?
 
 [01:40:56] Edward A. Dames:  
 Yeah.
@@ -1067,7 +1067,7 @@ Really bad.
 Right. I actually demonstrate this in the Killshot CD with a gyroscope. You know.
 
 [01:41:06] Art Bell:  
-Got you. All right. So a twelve degree wobble, and that's what you asked NOAA about. What would the effects be in this? And they came back to you with this 250-mile-an-hour, 300-mile thing.
+Got you. All right. So a 12-degree wobble, and that's what you asked NOAA about. What would the effects be in this? And they came back to you with this 250-mile-an-hour, 300-mile thing.
 
 [01:41:16] Edward A. Dames:  
 No, it was actually because of the coefficient of friction between the Earth's mantle and the land and the air. So that so it's so loose, it's so light, it'll take about a couple of days for all the energy to be transmitted into the atmosphere. That's when the winds will begin to pick up. So after several days, they'll begin to pick up the 200 miles an hour and then 300 miles an hour. Not all over the globe, but in belts, and that will be sustained for several days before it starts to die back down. So I'm talking about being in a whole protected area like a subway or a basement for up to two weeks.
@@ -1079,7 +1079,7 @@ That's quite a while. Now, let me note for the audience that what Ed is saying n
 Well, I don't understand the geophysics, and I'm not certain about the dynamics, but I am telling you right now, after that particular event where space shuttle was forced down because of a meteor shower,
 
 [01:43:05] Art Bell:  
-Yes,
+Yes.
 
 [01:43:06] Edward A. Dames:  
 Very very soon. I'm not talking years, but very soon afterwards, months perhaps, will these events begin to transpire? I stand by that. Took a lot of work to establish that. Took a whole lot of work.
@@ -1088,7 +1088,7 @@ Very very soon. I'm not talking years, but very soon afterwards, months perhaps,
 How much work? How long have you been working on this?
 
 [01:43:27] Edward A. Dames:  
-I mean, if you think about the- periodically over the years, but in the last year, a whole lot, a whole lot, with a whole lot of people, of viewers.
+I mean, if you think about the- periodically over the years, but in the last year, a whole lot, a whole lot, with a whole lot of people, a lot of viewers.
 
 [01:43:39] Art Bell:  
 Well, I certainly recall when you began talking about the discontinuity, and you've just sort of recently made it add up to this. When I say recently, it seems to me I heard hints of this maybe in the last two shows we did, Ed.
@@ -1115,7 +1115,7 @@ All right, let me try this question. Remember, I said people have been taking pi
 I don't know. I'd have to ask some of my astronomer friends, and I have.
 
 [01:45:53] Art Bell:  
-I mean, a planet is going to be something relatively dark, and it's not going to be seen until it gets very close. We have to look hard for our own planets right here in the system, right? So
+I mean, a planet is going to be something relatively dark, and it's not going to be seen until it gets very close. We have to look hard for our own planets right here in the system, right? So-
 
 [01:46:03] Edward A. Dames:  
 Yeah, I don't know what the albedo would be, and theoretically, they have to be you know something that would be close enough to the sun to reflect light, and it's dark to begin with. You know, we might not see it until pretty close.
@@ -1124,10 +1124,10 @@ Yeah, I don't know what the albedo would be, and theoretically, they have to be 
 Three months. That would be a very interesting three months in human history, or should I be saying that will be a very three, a very very interesting three months in human history? I guess I should say will be, depending on how you feel about Ed Dames, love him or hate him, he's quite the messenger, isn't he? From the high desert in the middle of the night, which is exactly where we do what we do. This is Coast to Coast AM.
 
 [01:47:55] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:36] Art Bell:  
-Yeah, you're going to wonder. I certainly do. If you had information of the sort that Ed has, how what kind of process would you go through before you decided that you were going to tell the world about it? I mean, basically, it scares the you know what out of everybody. So you'd have to think real hard before you release this information. I think we'll ask about that. I mean, even if our own government knew that there was an object out there headed to Earth that would cause, you know, potentially, okay, fine, a wobble, mass death, billions of people dying, that sort of thing. I know this sounds like heresy to some people who believe that everybody should know everything, but at some point, really, there's an argument, fair one, I think, that can be made for not telling when something like that was going to happen, because the obvious would occur. There would be looting. There would be the Mad Max scenario. There would be people dying who didn't need to die. Many of them, even billions of them, perhaps, panicked over such an event. So even I think, and our own government would have would take pause before making such a thing public. And you are making this public. And I wonder what kind of process you went through mentally before deciding to say something like this and really lay it out like this.
+Yeah, you're going to wonder. I certainly do. If you had information of the sort that Ed has, how what kind of process would you go through before you decided that you were going to tell the world about it? I mean, basically, it scares the you know what out of everybody. So you'd have to think real hard before you release this information. I think we'll ask about that. I mean, even if our own government knew that there was an object out there headed to Earth that would cause, you know, potentially, okay, fine, a wobble, mass death, billions of people dying, that sort of thing. I know this sounds like heresy to some people who believe that everybody should know everything, but at some point, really, there's an argument, fair one, I think, that can be made for not telling when something like that was going to happen, because the obvious would occur. There would be looting. There would be the Mad Max scenario. There would be people dying who didn't need to die. Many of them, even billions of them, perhaps, panicked over such an event. So even I think, Ed, our own government would have- would take pause before making such a thing public. And you are making this public. And I wonder what kind of process you went through mentally before deciding to say something like this and really lay it out like this.
 
 [01:50:13] Edward A. Dames:  
 It was no process at all. It's just truth. Pure.
@@ -1232,7 +1232,7 @@ You know, that's a good point. It is a good point. Really, really good point. Ex
 What?
 
 [01:55:22] Edward A. Dames:  
-I don't think that I don't think that scientists, and I don't think that the leadership in most countries would suggest how bad this is going to be, or even know how bad it's going to be, and so they would not give the order to cool the reactors down. That's the problem.
+I don't think that scientists, and I don't think that the leadership in most countries would suggest how bad this is going to be, or even know how bad it's going to be, and so they would not give the order to cool the reactors down. That's the problem.
 
 [01:55:43] Art Bell:  
 Patrick in Lakewood, California, asks an obvious question: "Art, I'm poor. I live in an apartment. He's in a city. How do I get underground? There aren't any underground structures here. Am I dead because I'm poor?" What's the real answer to that, Ed? What is the real answer to that? I mean, are the poor going to, as they always seem to, disproportionately perish?
@@ -1241,7 +1241,7 @@ Patrick in Lakewood, California, asks an obvious question: "Art, I'm poor. I liv
 Not in America necessarily, but the poor in lesser developed countries are probably going to perish pretty fast because of infrastructure breakdown. Our infrastructure will come back up faster, and there'll be more of it left over. That's not true in other countries. You know, when it rains heavily in Tijuana, all those cardboard houses, you know, are gone. Yes, so people have no homes.
 
 [01:56:36] Art Bell:  
-Yes,
+Yes.
 
 [01:56:36] Edward A. Dames:  
 What I mean by infrastructures.
@@ -1328,13 +1328,13 @@ Yeah, he is.
 So there's lots of good links for people to go read, huh?
 
 [02:02:08] Edward A. Dames:  
-Yeah, there are. You can either go to my web my central website `remoteviewing2004.com` anytime, or you can go to yours, or you can dial a toll free number and buy any of those things, or sign up for my workshops.
+Yeah, there are. You can either go to my web my central website `remoteviewing2004.com` anytime, or you can go to yours, or you can dial a toll-free number and buy any of those things, or sign up for my workshops.
 
 [02:02:20] Art Bell:  
 Well, happy to give you plugs. The latest CD. When is this going to be? Is this now available?
 
 [02:02:27] Edward A. Dames:  
-The Killshot will be available in a month, and that's a small, inexpensive CD. It just covers everything we covered tonight, and with the actual remote viewing sessions and examples, and then the new streamlined remote viewing home study course. That's a four pack CD. That'll be out in two months, and that's worthwhile for those you who don't want to learn it in person at one of my workshops.
+The Killshot will be available in a month, and that's a small, inexpensive CD. It just covers everything we covered tonight, and with the actual remote viewing sessions and examples, and then the new streamlined remote viewing home study course. That's a four-pack CD. That'll be out in two months, and that's worthwhile for those of you who don't want to learn it in person at one of my workshops.
 
 [02:02:55] Edward A. Dames:  
 Do you want an order line?
@@ -1343,7 +1343,7 @@ Do you want an order line?
 Yeah, go right ahead, Ed.
 
 [02:02:59] Edward A. Dames:  
-Okay, for to sign up for a workshop, I teach these personally, and or to order any of the educational products that I that I've created is the order line is 1-866-607-8439. That's a toll free number.
+Okay, for to sign up for a workshop, I teach these personally, and or to order any of the educational products that I that I've created is the order line is 1-866-607-8439. That's a toll-free number.
 
 [02:03:19] Art Bell:  
 Okay, I think I got it. That's 866-607-8439.
@@ -1451,7 +1451,7 @@ Right. Yeah. But there is, there will be, and I stand by this. And even the mili
 And you see them to be a benign or even I'm not well benign. You see them as benign.
 
 [02:06:52] Edward A. Dames:  
-Well, yeah, they well they're pretty much our brothers. They look the same. They're a little bit they're a little bit different in terms of features. They look a little bit more sturdier or rugged than we were. That's the way I would describe them. Their features a little bit more chiseled, but for all intents and purposes, they look like us Homo sapiens.
+Well, yeah, they well they're pretty much our brothers. They look the same. They're a little bit different in terms of features. They look a little bit more sturdier or rugged than we were. That's the way I would describe them. Their features a little bit more chiseled, but for all intents and purposes, they look like us Homo sapiens.
 
 [02:07:14] Art Bell:  
 Fascinating. And then they are going to become a large percentage of our of the totality of our population. They're going to be that much among us, as it were.
@@ -1466,7 +1466,7 @@ It's actually good to hear you occasionally say you have no idea. All right, hol
 Subscribe to the After Dark newsletter and reserve your free CD of Art Bell and the late Father Malachi Martin. 888-727-5505.
 
 [02:09:16] Ross Mitchell:  
-Talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:09:58] Art Bell:  
 Well, nobody ever said this show would carry the fare that most of them do out there, and we don't. My guest tonight is Major Ed Dames. The message has been a sobering one indeed. Alan from Saskatchewan says, "Why don't you ask your guest how he thinks his views mesh with Bible prophecy concerning the Book of Revelation?" Thanks, Alan. That's a good question, isn't it? I mean, a lot of what Ed says certainly is what kind of feels like it's biblical in proportion, certainly. So we will ask about that. Why not, Ed? It does seem biblical in proportion, and so it's a pretty reasonable question in a lot of ways, isn't it? How do you mesh these views, your views, your knowing what you know, with what's in the Bible? Have you ever taken a look at that?
@@ -1475,13 +1475,13 @@ Well, nobody ever said this show would carry the fare that most of them do out t
 No, I have not, and I can't mesh them. So, you know, I don't- I wouldn't know where to stick this one or these next global catastrophes in terms of Revelation. Where do they go? The Tribulation, the Third Horseman of the Apocalypse. Where I don't know, I just don't know. It's kind of messy. That book was a lot of human minds were involved in that book. Lots of folks, lots of hands went on that book too.
 
 [02:11:30] Art Bell:  
-Yes,
+Yes.
 
 [02:11:30] Edward A. Dames:  
-That means lots of egos, lots of personal analysis. Whenever the mind of man gets involved in something, it's going to get it's going to get obfuscated to a certain degree here. And what we're talking about is discipline, rigor, and mind control. That's what we're talking about here as much as possible. So I can't speak for all of the authors of the Bible.
+That means lots of egos, lots of personal analysis. Whenever the mind of man gets involved in something, it's going to get obfuscated to a certain degree here. And what we're talking about is discipline, rigor, and mind control. That's what we're talking about here as much as possible. So I can't speak for all of the authors of the Bible.
 
 [02:11:52] Art Bell:  
-Okay, let's risk it and go out there and see what's out there for you, Ed. First time caller line. You're on the air with Major Ed Dames and Art Bell. Hi.
+Okay, let's risk it and go out there and see what's out there for you, Ed. First-time caller line. You're on the air with Major Ed Dames and Art Bell. Hi.
 
 [02:12:03] Caller 8 (Eric):  
 Hey there, Art and Ed. It's Eric calling out of KTSM 690 in El Paso.
@@ -1556,7 +1556,7 @@ Well, you were talking about tribulation. Now, if it starts 2005, there is suppo
 I don't remember that one.
 
 [02:16:41] Caller 9:  
-This came from the Holy Hill, and
+This came from the Holy Hill, and-
 
 [02:16:43] Edward A. Dames:  
 I don't know what the Holy Hill is. I know Jesus Christ is, but I don't know who the Holy Hill is.
@@ -1586,7 +1586,7 @@ Yeah, yeah, Fatima,
 I understand. So she's referring to something like that. I mean, some personal experience, obviously. She, so I mean, look.
 
 [02:17:29] Edward A. Dames:  
-No, I just want to make. I just wanted to make one point clear that almost all of us, if not all of us, have heard of Jesus Christ. Not all of us have heard of the Holy or Medjugorje,
+No, I just want to make. I just wanted to make one point clear that almost all of us, if not all of us, have heard of Jesus Christ. Not all of us have heard of the Holy Hill or Medjugorje.
 
 [02:17:42] Art Bell:  
 Absolutely, of course, correct. But still, the whole concept that somewhere the Bible, what is written in the Bible, if it is truly prophetic, and what you are saying, may mesh, or it might even be logical that they would mesh. I haven't done the study. I don't know, but it seems.
@@ -1604,16 +1604,16 @@ You bet. It's exactly like that. That's what I'm saying. And so when you have a 
 Yes, what Ed's saying is that what he's seeing is not a maybe. It's not a maybe anymore at all. I mean, the confidence level of what you've said tonight is how high, Ed?
 
 [02:18:47] Edward A. Dames:  
-The likelihood, as far as I, as a professional, no purer and an analyst, that's all that I'm saying from my point of view. From that point of view, the likelihood of what is going to happen described tonight is a hundred percent. Otherwise, I wouldn't be describing it.
+The likelihood, as far as I, as a professional, no purer and an analyst, that's all that I'm saying from my point of view. From that point of view, the likelihood of what is going to happen described tonight is 100%. Otherwise, I wouldn't be describing it.
 
 [02:19:03] Art Bell:  
 How many have you worked on this?
 
 [02:19:05] Edward A. Dames:  
-About eight people in the last six months, and about oh twenty in the last eight years.
+About eight people in the last six months, and about, oh, 20 in the last eight years.
 
 [02:19:11] Art Bell:  
-Can I ask another question? Of those eight, or of those twenty, Ed, what kind of effect did it have on their lives?
+Can I ask another question? Of those eight, or of those 20, Ed, what kind of effect did it have on their lives?
 
 [02:19:23] Edward A. Dames:  
 Denial.
@@ -1637,7 +1637,7 @@ Well, Ed, if the remote viewers who actually worked this problem with you are in
 Not in terms of the results are in terms of the acceptance.
 
 [02:20:19] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [02:20:20] Edward A. Dames:  
 That's what I'm saying.
@@ -1700,7 +1700,7 @@ If you're not fried or drowned, yes.
 If you're not fried or drowned, otherwise, underground place to be in two weeks is the probable amount of time you're going to have to be there.
 
 [02:24:55] Edward A. Dames:  
-Right. Correct. Yeah. Because the winds are just too hot, and that doesn't include all of Earth. That includes some zones that we don't, we can't nail down.
+Right. Correct. Yeah. Because the winds are just too high, and that doesn't include all of Earth. That includes some zones that we don't, we can't nail down.
 
 [02:25:06] Art Bell:  
 All right. West of the Rockies, you're on the air with Major Ed Dames. Hello.
@@ -1715,7 +1715,7 @@ Welcome.
 And I wanted to lend a little astrophysical support to the event that Mr. Dames is describing. If you study the Milky Way Galaxy that is, you'd know that the sun travels along our spiral arm where we reside.
 
 [02:25:37] Art Bell:  
-Yes,
+Yes.
 
 [02:25:38] Caller 11 (Michael):  
 In a spiral, it goes above and below the plane.
@@ -1727,7 +1727,7 @@ That's right.
 Every 65 million years, we cross the plane. Now there are several events happening at the same time. Of course, there are other cyclic events that just so happen to be happening at the same time.
 
 [02:25:59] Art Bell:  
-Anyway, your point being,
+Anyway, your point being?
 
 [02:26:01] Caller 11 (Michael):  
 We are we entered the galactic plane beginning last year. We'll be moving through the galactic plane, and probably peak center will be eight years from now, and the in terms of the sun, the problems we're having now with the activity are being caused by the gravitational effects in the plane. Also, the objects that the two teams I know are working on now that we're watching approach these large bodies are in the spiral arm. They're very large.
@@ -1736,7 +1736,7 @@ We are we entered the galactic plane beginning last year. We'll be moving throug
 Okay, well, it does make sense that as we spiral with the sun, we do enter this area where there would be a greater danger, I suppose, of objects as in planets or things or whatever that could encounter Earth. I guess that is reasonable, Ed.
 
 [02:27:09] Edward A. Dames:  
-It just I think it's reasonable, but I mean the odds of being alive at a point that every 65 million years. I mean even that's a stretch. That's all I'm saying. I can see it's hard enough for me to accept being around at these 11,500-12,000 years cycle. How many generations is that? Ninety or something like that.
+It just I think it's reasonable, but I mean the odds of being alive at a point that every 65 million years. I mean even that's a stretch. That's all I'm saying. I can see it's hard enough for me to accept being around at these 11,500-12,000 years cycle. How many generations is that? 90 or something like that.
 
 [02:27:32] Art Bell:  
 A lot.
@@ -1790,7 +1790,7 @@ Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 This is Coast to Coast AM. Major Ed Dames is here.
 
 [02:30:52] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:43] Art Bell:  
 Ah, can you believe it? It actually does kind of fit, and I like it on top of that. How y'all doing? I'm Art Bell, middle of the night. Yeah, that's right. Not far from Area 51. And this is Coast to Coast AM at Dames. We'll be right back. Ah, you know, I bet Ed is going to want to respond to this himself. Hey, Ed, Susan in Salt Lake City, Utah says, "If the solar flare across the bow happened last November. Well, then how come Ed is telling us now and not last November?" Number one, Ed did tell us. Number two, Ed predicted that long before, not just in the previous month, but long, long time prior to. In fact, there were a couple of extremely large solar flares, and I asked Ed on various shows, "Ed, was that it?" And you said, "No." Remember that, Ed?
@@ -1805,7 +1805,7 @@ Yeah, you a couple times. You said, "No, that wasn't it. It's coming." But anywa
 The show is archived. In fact, the best place to listen to is the October show. When I said the sun's about to go on a rampage.
 
 [02:33:03] Art Bell:  
-Yeah, it's fact. I mean, if you doubt it, go back and listen. It's as simple as that. Go back and listen. First time caller line. You're on the air with Major Ed Dames. Hello.
+Yeah, it's fact. I mean, if you doubt it, go back and listen. It's as simple as that. Go back and listen. First-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [02:33:13] Caller 13 (Jimmy):  
 Hello.
@@ -1880,10 +1880,10 @@ Yes, good morning, Art.
 Good morning, sir.
 
 [02:36:17] Caller 15:  
-Yes, I just have a couple questions. I'm on run through real quickly for Ed. Ed, you've always been up front. The time frame, even for good remote viewers, that's always the hardest thing. But tonight, just to be clear, you're saying with you said 100% confidence that 2004 the strong storm start, and that's a hundred percent confidence you have in the time frame.
+Yes, I just have a couple of questions. I want to run through real quickly for Ed. Ed, you've always been up front. The time frame, even for good remote viewers, that's always the hardest thing. But tonight, just to be clear, you're saying with- you said 100% confidence that 2004, the strong storm start, and 2005, the strong earthquake start. That's 100% confidence you have in the time frame?
 
 [02:36:49] Edward A. Dames:  
-That's not what I said. What I said was I have a hundred. There's a hundred percent likelihood, as far as I'm concerned, from my perspective as a professional, that very shortly after that aforementioned event, this discontinuity, this grand conflagration, this tribulation, this cleansing will start.
+That's not what I said. What I said was I have a hundred. There's 100% likelihood, as far as I'm concerned, from my perspective as a professional, that very shortly after that aforementioned event, this discontinuity, this grand conflagration, this tribulation, this cleansing will start.
 
 [02:37:08] Art Bell:  
 Yeah, it is very important that we nail this down. So you're really not nailing it down, are you? Beyond a just give us the outline.
@@ -1961,7 +1961,7 @@ Yes, sir.
 CJOB 680 on the dial here. Just a couple of comments, and I'll hang up and leave this to you. This planet X or Nibiru or whatever is supposed to come by once every 3,600 or 3,700 years. It just seems to me that in biblical times, if they if there were previous civilizations,
 
 [02:40:08] Art Bell:  
-Where do you go? Where do you go? Are you still there?
+Where'd he go? Where'd he go? Are you still there?
 
 [02:40:11] Caller 17 (Brent):  
 Am I still here?
@@ -1970,7 +1970,7 @@ Am I still here?
 Oh, good, you are.
 
 [02:40:13] Caller 17 (Brent):  
-Okay, it just seems to me that two thousand years later, we're still talking about Jesus. Prior to that, sixteen hundred years or so, there may have been some previous civilization record of this planet coming through. I know the moon has gravitational pull on the Earth, with the tides and what have you. If this planet, which I've heard through your program, is about three to five times the size of Earth, comes by, would there not be a gravitational pull? If it came between the Earth and the Sun, would that not potentially draw that solar flare, potentially suck up molten from the volcanic surface of the Earth, causing the earthquakes, causing volcanic eruption, causing even a wobble of the entire Earth?
+Okay, it just seems to me that 2,000 years later, we're still talking about Jesus. Prior to that, 1,600 years or so, there may have been some previous civilization record of this planet coming through. I know the moon has gravitational pull on the Earth, with the tides and what have you. If this planet, which I've heard through your program, is about three to five times the size of Earth, comes by, would there not be a gravitational pull? If it came between the Earth and the Sun, would that not potentially draw that solar flare, potentially suck up molten from the volcanic surface of the Earth, causing the earthquakes, causing volcanic eruption, causing even a wobble of the entire Earth?
 
 [02:41:03] Art Bell:  
 I think that's what Ed's saying, isn't it, Ed? That this planetary body comes so close as to perturb the present state of the Earth.
@@ -1982,13 +1982,13 @@ Either number one that yes, the gravitational effects start the wobble, or two, 
 And you know, short of the wobble, as for the rest of it, rapid global climate change is so much a part of our history. It's like scientists worldwide are suddenly waking up to this fact. We're hearing it all over the place. Sudden climate change. Well, now all of a sudden, scientists are saying, "Well, yes, sure, it could happen. It's happened lots of times before, but it's just sort of dawning on the world's people that yeah, this kind of thing can occur."
 
 [02:42:12] Edward A. Dames:  
-We take a lot of things for granted. I mean, you know, we're only live for a relatively short period of time, so we assume that it's the same old, same old status quo, pro, anti, and that's why things look like precedent all the time, an X-45 solar flare, those kind of things.
+We take a lot of things for granted. I mean, you know, we're only alive for a relatively short period of time, so we assume that it's the same old, same old status quo, pro, anti, and that's why things look like precedent all the time, an X-45 solar flare, those kind of things.
 
 [02:42:27] Art Bell:  
 Well, you know, I suppose, Ed, that a person could try and take the attitude that being alive during a special time like this, catastrophic as it might be, would in some ways be an honor to live or attempt to live through such an event.
 
 [02:42:45] Edward A. Dames:  
-Or two thousand years ago.
+Or 2,000 years ago.
 
 [02:42:47] Art Bell:  
 Yeah, yeah,
@@ -2000,7 +2000,7 @@ That would have been an interesting time too.
 I'll say. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:42:53] Caller 18:  
-Yes, Ed, you're bit wanting to cure multiple sclerosis is very commendable. However, there are many who keep stating repeatedly that there is a cure of getting rid of the mercury vapor in the body. It destroys the myelin sheath around the nerves, they short out and cause all kinds of neurological diseases, etc. You know, the presidential cover-ups, assassinations, the other things, UFOs are not the biggest cover-ups. The ADA's cover-up of mercury vapor in the body, its damage, is the biggest cover-up of the first.
+Yes, Ed, your wanting to cure multiple sclerosis is very commendable. However, there are many who keep stating repeatedly that there is a cure of getting rid of the mercury vapor in the body. It destroys the myelin sheath around the nerves, they short out and cause all kinds of neurological diseases, etc. You know, the presidential cover-ups, assassinations, the other things, UFOs are not the biggest cover-ups. The ADA's cover-up of mercury vapor in the body, its damage, is the biggest cover-up of the first.
 
 [02:43:26] Edward A. Dames:  
 All right, sir, I'm going to find out. I'm going to find out and know in certain terms because it's one of the things that we do quite well, is that that kind of precision. We'll find out, you know, what whether that is or is not the case. By the way, you're getting a lot of callers from Winnipeg. Maybe I should be doing that workshop in Winnipeg instead of Edmonton.
@@ -2129,13 +2129,13 @@ And but like I say, I'm not a saint, and so I can do that. And I wish, just wish
 Nor do any of us, if what you say is true. Listen, I want to give you a plug again. I know you've got a CD coming out in about 30 days about the kill shot.
 
 [02:47:53] Edward A. Dames:  
-We got a whole set to a really streamlined, really neat learn remote viewing CDs too, so people can do this at home. Don't, they can't come to my workshop.
+We got a whole set to a really streamlined, really neat learn remote viewing CDs too, so people can do this at home that can't come to my workshop.
 
 [02:48:05] Art Bell:  
-So I definitely appreciate all you've told us tonight. You deserve the plug. The number for any of your materials would be a toll free number 866-607-8439. Once again, 866-607-8439, and they can
+So I definitely appreciate all you've told us tonight. You deserve the plug. The number for any of your materials would be a toll-free number 866-607-8439. Once again, 866-607-8439, and they can-
 
 [02:48:24] Edward A. Dames:  
-Always go to `remoteviewing2004.com`.
+You can always go to `remoteviewing2004.com`.
 
 [02:48:27] Art Bell:  
 Yeah, that number is good. When, Ed?
@@ -2168,13 +2168,13 @@ Oh my God! Yes, is it working?
 What frequency can I listen to you on? I'm a shortwave guy.
 
 [02:49:14] Art Bell:  
-All right. Why not? I typically hang out on the 75-meter band at around 3.840, 3840, lower sideband. So you can hear me there. The one thing that you've said, the only thing that you've said that I actually have liked over the last couple shows is that somehow or another me, and my antenna and shortwave station are going to be on the air through this or at some point what during it after it the
+All right. Why not? I typically hang out on the 75-meter band at around 3.840, 3840, lower sideband. So you can hear me there. The one thing that you've said, the only thing that you've said that I actually have liked over the last couple shows is that somehow or another me, and my antenna and shortwave station are going to be on the air through this or at some point, what, during it, after it?
 
 [02:49:41] Edward A. Dames:  
-Whole time
+The whole time.
 
 [02:49:42] Art Bell:  
-The whole time
+The whole time.
 
 [02:49:43] Edward A. Dames:  
 You'll be out for power- down. You'll be down for some power. You know, you have to use a generator, but power will come back up. I mean, the basic energetic stuff will be around, fossil fuels and those kind of things. It's just that the Earth will be in pieces. A hot time in the old town tonight.
