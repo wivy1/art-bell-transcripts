@@ -1270,7 +1270,7 @@ Hi, this is Dave from Collinsville, Illinois, calling on KSD.
 Yes, sir.
 
 [01:30:01] Caller 16 (Dave):  
-Hey, I'd like to add to that facts from St. Louis. Also, the police roadblocks at Forest Park.
+Hey, I'd like to add to that fax from St. Louis. Also, the police roadblocks at Forest Park.
 
 [01:30:08] Art Bell:  
 They've got roadblocks.
