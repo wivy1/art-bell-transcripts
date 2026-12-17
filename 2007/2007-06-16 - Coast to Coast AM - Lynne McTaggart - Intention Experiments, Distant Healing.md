@@ -959,10 +959,10 @@ At least that's a good controlled experiment. And you know, if necessary, we cou
 Okay. Well, we might just need. They may just need on your site and on my site a picture of Gary's lab. We could have the site. The only problem is it's not a problem of them seeing the Ecosphere. It's a problem of them having to stare at the same image at the same time. But we could work out all kinds of ways where, as I say, instead of having them come to the website, we can have the stuff go to them, so they just click on a on something, and the image gets downloaded down to their computer.
 
 [01:33:53] Art Bell:  
-Right, right, right. We can do that. Yeah,
+Right, right, right. We can do that.
 
 [01:33:55] Lynne McTaggart:  
-Sounds great.
+Yeah, sounds great.
 
 [01:33:56] Art Bell:  
 What is this retro intention? You're talking about, you're talking about, I guess, going back. In other words, projecting intention into the past.
@@ -1326,10 +1326,10 @@ Yeah.
 Mm-hmm. Mm-hmm. Found another study. I don't know about that one. I found a very interesting study in a place called Roseto in Pennsylvania. It was an Italian group of people, and they were all they all did all the wrong things. You know, they ate and they the wrong things, and they smoked and all this sort of stuff. But they had no heart disease, and they found it was because they had this very cohesive community, and you know, rich lived with poor. Nobody was jealous, and there was just this coherence in this town. And that when that kind of old school sort of love basically broke up with the next generation, they got the same heart attack rates as the rest of America.
 
 [02:08:56] Art Bell:  
-Isn't that something? Isn't that something? Yeah.
+Isn't that something? Isn't that something?
 
 [02:09:00] Lynne McTaggart:  
-So I thought that was really interesting. It was all about being, you know, all about sort of a coherence of an energy coherence, basically with the whole community. I did want to say something about this sort of mental rehearsal. What's interesting to me is that it seems in sport the brain is a little bit dumb, if you will. I mean, it's an amazing organism, but it can't distinguish between action and thought. And so they found in studies that when somebody has a mental rehearsal of something, that signals the same muscles in the body as if you were actually carrying out the sport itself. And so that's why these sports champions do this because it's like they lay down the tracks ahead of time. They lay down the neuronets ahead of time, and that their body works faster then when they're actually going through the sport.
+Yeah, so I thought that was really interesting. It was all about being, you know, all about sort of a coherence of an energy coherence, basically with the whole community. I did want to say something about this sort of mental rehearsal. What's interesting to me is that it seems in sport the brain is a little bit dumb, if you will. I mean, it's an amazing organism, but it can't distinguish between action and thought. And so they found in studies that when somebody has a mental rehearsal of something, that signals the same muscles in the body as if you were actually carrying out the sport itself. And so that's why these sports champions do this because it's like they lay down the tracks ahead of time. They lay down the neuronets ahead of time, and that their body works faster then when they're actually going through the sport.
 
 [02:09:57] Art Bell:  
 Make makes absolute sense to me, Bob in California. You're on with Lynne McTaggart. Good morning.
