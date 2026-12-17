@@ -1163,7 +1163,7 @@ Which would indicate there is some form of survival and some form of high tech s
 That's correct. Witness arts part.
 
 [01:58:59] Art Bell:  
-Yeah, arts parts. All right, Ed. What I would like to do is take about an hour, if you're willing, and I think we've covered an awful lot of territory, and allow the audience to begin asking you some questions. Would you be up for that?
+Yeah, Art's Parts. All right, Ed. What I would like to do is take about an hour, if you're willing, and I think we've covered an awful lot of territory, and allow the audience to begin asking you some questions. Would you be up for that?
 
 [01:59:16] Edward A. Dames:  
 I'd be glad to, as long as before your your show is finished, I can have about ten minutes to to really I specifically tell your listeners exactly which what survival food that I'm talking
