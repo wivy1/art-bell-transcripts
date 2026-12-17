@@ -413,7 +413,7 @@ You know, some pretty wild episodes. So I think there is some sort of connection
 Okay.
 
 [00:27:51] Art Bell:  
-So I go that far, but you know, you drew some cases where we launched on certain dates because of ritual connections and all the rest of it, and I don't know that I bought off on that. You asked, I'm telling.
+So I go that far, but you know, you drew some cases where we launched on certain dates because of ritual connections and all the rest of it, and I don't know that I bought off on that. You asked, I'm telling you.
 
 [00:28:05] Richard C. Hoagland:  
 No, no, I absolutely want you to tell it the way it is.
@@ -1211,7 +1211,7 @@ You just don't touch it as frequently, and because we're locked in a clock time,
 Yes.
 
 [01:18:30] Mary Pascarella:  
-The one thing that I did know about that house was it was not the original house. I used to be an artist, and I can, in my mind, blueprints will form, and I can, I kind of sense when something's real or not real, and the thing that I knew immediately, without having met Lee, was that this was a man that was protecting his children and his home. It had nothing. I don't even think he believed in us as psychic investors, investigators. I mean, not truly. I think his main concern was the amount of money that he invested in the home.
+The one thing that I did know about that house was that it was not the original house. I used to be an artist, and I can, in my mind, blueprints will form, and I can, I kind of sense when something's real or not real, and the thing that I knew immediately, without having met Lee, was that this was a man that was protecting his children and his home. It had nothing. I don't even think he believed in us as psychic investors, investigators. I mean, not truly. I think his main concern was the amount of money that he invested in the home.
 
 [01:19:10] Art Bell:  
 Of course.
@@ -1727,7 +1727,7 @@ And we never went to any of the classes. I mean, Kathy went out and bought the m
 Yeah, that's a curious thing. You did buy a number of things from the DeFeo estate from the house, right? Why did you do that? Just because it was a really good buy, or I mean, what was the reasoning?
 
 [01:53:22] George Lutz:  
-Well, let's start with we had two houses. Not both of us liked each other's furniture. We had garage sales at Kathy's house. We garage sales at my house.
+Well, let's start with we had two houses. Not both of us liked each other's furniture. We had garage sales at Kathy's house. We had garage sales at my house.
 
 [01:53:32] Art Bell:  
 Right.
@@ -2135,10 +2135,10 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 It is. George Lutz is my guest. He with his family lived the real Amityville horror. In a moment, we'll get back to him. If you have a question, that's what our phone lines are for. So it's now or never. I'm intensely curious about something, George. You contacted me, and you obviously then wanted to do this interview. I wonder why.
 
 [02:29:57] George Lutz:  
-You were going off the air, and I never have talked to you. You have the greatest respect around the country, around the world, about these kinds of things.
+You're going off the air, and I never have talked to you. You have the greatest respect around the country, around the world, about these kinds of things.
 
 [02:30:08] Art Bell:  
-Well, I surely appreciate you having contacted me.
+Well, I surely appreciate your having contacted me.
 
 [02:30:12] George Lutz:  
 And the there's another side to this, and you and I spoke of this. Yes. The part about Father Malachi Martin was very important to me. I haven't been able to verify it with your archives. It's just my inability to find the right program when he said that, and when he exposed it for what it was, and that wasn't very important to me. But also that over the years there have been some I don't know another way to put it, real loudmouth people about you know calling this a hoax, and it's not a hoax. And I've gotten to the point where I'm really tired of even hearing that.
