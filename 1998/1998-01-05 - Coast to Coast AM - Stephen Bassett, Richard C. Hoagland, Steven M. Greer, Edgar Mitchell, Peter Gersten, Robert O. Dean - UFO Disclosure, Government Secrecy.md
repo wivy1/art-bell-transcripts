@@ -1434,8 +1434,11 @@ All right,
 [03:18:00] Peter Gersten:  
 It's been a pleasure. I heard you were the cosmic commander of the radio waves. Is that true?
 
+[03:18:05] Stephen Bassett:  
+Sounds good.
+
 [03:18:06] Art Bell:  
-Sounds good. By default, perhaps yes.
+By default, perhaps yes.
 
 [03:18:09] Peter Gersten:  
 All right, you have a good night. Thank you.
