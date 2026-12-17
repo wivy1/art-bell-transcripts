@@ -2267,7 +2267,7 @@ Hi, Art. This is hi to you and your guests. This is Kyle. I just wanted to let y
 Yes.
 
 [02:42:25] Caller 4 (Kyle):  
-From the 1990s by William Den or Dennis William at Penguin Books, and they have a big section here listed under Tennessee on the John Bell Farm.
+From the 1990s by William Den or Dennis William Hauck at Penguin Books, and they have a big section here listed under Tennessee on the John Bell Farm.
 
 [02:42:34] Art Bell:  
 Yeah,
