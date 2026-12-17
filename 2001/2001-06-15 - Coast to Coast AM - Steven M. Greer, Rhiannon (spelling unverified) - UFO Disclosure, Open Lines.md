@@ -1880,13 +1880,13 @@ Yeah, and yeah, I just great show. Love some of the stories that people say love
 Well, they're not. But obviously, you've got to pick and choose in your own mind what you think is true. If only ten percent of what you hear is true, you know. As we were saying earlier, with respect to the number of craft that might be alien, right? That's still a pretty big story, eh?
 
 [02:34:52] Caller 19 (Matt):  
-Oh yeah, I mean they can't-they can't all be-they can't all be wrong, right?
+Oh yeah, I mean they can't... they can't all be... they can't all be wrong, right?
 
 [02:34:56] Art Bell:  
 Right.
 
 [02:34:57] Caller 19 (Matt):  
-So anyway, I just wanted to share a little story that I had. I live in like a just a rural you know neighborhood, and we got this real big park outside. It's you know real open field, like basketball courts and baseball diamonds and stuff.
+So anyway, I just wanted to share a little story that I had. I live in, like, a... just a rural, you know, neighborhood, and we got this real big park outside. It's, you know, a real open field, like basketball courts and baseball diamonds and stuff.
 
 [02:35:12] Art Bell:  
 Sure.
@@ -1901,7 +1901,7 @@ Yes,
 But too far to be like part of one craft.
 
 [02:35:40] Art Bell:  
-You know, were they parallel to each other or in some sort of okay?
+You know, were they parallel to each other or in some sort of... okay?
 
 [02:35:44] Caller 19 (Matt):  
 Yeah, it was like just a line,
@@ -1910,19 +1910,19 @@ Yeah, it was like just a line,
 Okay,
 
 [02:35:46] Caller 19 (Matt):  
-Straight line. But like I said, they were too far away to too far apart from each other to be like an airplane.
+Straight line. But like I said, they were too far away to... too far apart from each other to be like an airplane.
 
 [02:35:52] Art Bell:  
 Okay,
 
 [02:35:52] Caller 19 (Matt):  
-And we're looking at them, and you know, we're like, "Oh, that's kind of cool." You know, we're just watching them, and they keep getting closer to the house, and they keep getting. They're not coming down, but they're-they are very low to the ground, and they're coming at us from a you know from over the park, and we're watching and we're trying to figure out what they are. Couldn't figure it out, but they were really low, and there was like no sound. So you know we're kind of goofing around, you know, just joking around. Then they start getting really close, and now you know then the little twinge of thought gets in your mind, like hey, what if you know, what if this is really something? So we're watching them, we're watching them. We got the binoculars out, and we looked at them, and I don't know, they were really weird. They were like, they looked like military planes. I mean that nothing real science fiction like triangles or anything, but like regular, I don't know, almost like big bomber type planes. Really, really kind of creepy. I mean, you couldn't, you could not hear them. They were so low that you should have been able to hear something, you know.
+And we're looking at them, and you know, we're like, "Oh, that's kind of cool." You know, we're just watching them, and they keep getting closer to the house, and they keep getting... They're not coming down, but they're-they are very low to the ground, and they're coming at us from a you know from over the park, and we're watching and we're trying to figure out what they are. Couldn't figure it out, but they were really low, and there was like no sound. So you know we're kind of goofing around, you know, just joking around. Then they start getting really close, and now you know then the little twinge of thought gets in your mind, like hey, what if you know, what if this is really something? So we're watching them, we're watching them. We got the binoculars out, and we looked at them, and I don't know, they were really weird. They were like, they looked like military planes. I mean that nothing real science fiction like triangles or anything, but like regular, I don't know, almost like big bomber type planes. Really, really kind of creepy. I mean, you couldn't, you could not hear them. They were so low that you should have been able to hear something, you know.
 
 [02:36:54] Art Bell:  
 Well, absolutely.
 
 [02:36:55] Caller 19 (Matt):  
-Yeah, but they kept on coming, and we're just it's like wow, there's there was no sound, and it was kind, like I said, it was kind of scary because it's just a regular neighborhood, you know, and you know, there's no airbase or anything around us or anything, and we're just wondering like wow, we're you know how, what are these things and why are they flying over here, you know, and they just went by, you know, and I just saw them and it just oh no, it was kind of creepy, I just I don't know, it's pretty, it was just a kind of an interesting.
+Yeah, but they kept on coming, and we're just it's like wow, there's there was no sound, and it was kind, like I said, it was kind of scary because it's just a regular neighborhood, you know, and you know, there's no airbase or anything around us or anything, and we're just wondering like wow, we're you know how, what are these things and why are they flying over here, you know, and they just went by, you know, and I just saw them and it just oh no, it was kind of creepy, I just... I don't know, it's pretty... it was just kind of an interesting thing.
 
 [02:37:19] Art Bell:  
 No, welcome, welcome to the world of the unexplained. Thank you. What can I say? Thank you very much.
@@ -1931,7 +1931,7 @@ No, welcome, welcome to the world of the unexplained. Thank you. What can I say?
 All right, bye
 
 [02:37:24] Art Bell:  
-Bye. Take care. Well, yeah, welcome. Do you know that the majority of Americans have seen something that they cannot explain, and yes, ninety percent of it probably ultimately could be explained away. But it's just that nagging ten percent. East of the Rockies, you're on the air. Hi.
+Bye. Take care. Well, yeah, welcome. Do you know that the majority of Americans have seen something that they cannot explain? And yes, ninety percent of it probably ultimately could be explained away. But it's just that nagging ten percent. East of the Rockies, you're on the air. Hi.
 
 [02:37:48] Caller 20 (Lamont):  
 Hi, Art. Hello. It's Lamont again. I called you a while back before you went on retirement.
