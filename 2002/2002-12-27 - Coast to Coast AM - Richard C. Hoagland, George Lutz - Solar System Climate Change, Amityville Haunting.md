@@ -44,7 +44,7 @@ I'm sorry you feel bad.
 That's all right.
 
 [00:07:24] Richard C. Hoagland:  
-You know, it's bizarre. I was thinking all day after you called me and said you want to do something tonight, and thought, what the heck are we going to talk about?
+You know, it's bizarre. I was thinking all day after you called me and said you want to do something tonight, and I thought, what the heck are we going to talk about?
 
 [00:07:32] Art Bell:  
 Well, we're about you know, I mean, it's time is short.
