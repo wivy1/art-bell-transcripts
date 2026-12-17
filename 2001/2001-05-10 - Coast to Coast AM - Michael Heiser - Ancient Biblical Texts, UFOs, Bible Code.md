@@ -632,7 +632,7 @@ Well, I really have a lot of respect for the work of Jacques Vallee in this rega
 I'm going to go back on something I said. Back away from your phone just a little bit for me, and we'll see if we're not popping P's.
 
 [01:07:17] Michael Heiser:  
-Okay, but you know, I don't deny the physicality of it at all. Just because I prefer the trans-dimensional, inter-dimensional view that he's articulated for these things does not rule out physicality. You know, Dr. Greer's conference for somebody like me was, you know, kind of just like you that oh, this is interesting, that fascinating. It's wonderful to hear you know these people you know say what they do, so on and so forth. But there's nothing that what of what they said that can't be fit into what I call the Watcher paradigm that The Facade articulates. That is, yeah, we've seen these things, we've seen beings, we've seen craft, but the key question is, what are they? Okay, yeah, they could be from you know some other planet, and you might you know actually have physical propulsion systems and so on and so forth that go over great distances, but you can also, a la Jacques Vallee, have manifestations of something that are interdimensional or extra-dimensional.
+Okay, but you know, I don't deny the physicality of it at all. Just because I prefer the trans-dimensional, inter-dimensional view that he's articulated for these things does not rule out physicality. You know, Dr. Greer's conference for somebody like me was, you know, kind of just like you, that, oh, this is interesting and fascinating. It's wonderful to hear you know these people you know say what they do, so on and so forth. But there's nothing of what they said that can't be fit into what I call the Watcher paradigm that The Facade articulates. That is, yeah, we've seen these things, we've seen beings, we've seen craft, but the key question is, what are they? Okay, yeah, they could be from you know some other planet, and you might you know actually have physical propulsion systems and so on and so forth that go over great distances, but you can also, a la Jacques Vallee, have manifestations of something that are interdimensional or extra-dimensional.
 
 [01:08:22] Art Bell:  
 I agree.
@@ -650,10 +650,10 @@ Or both, yeah.
 I couldn't agree more. It could be either one or both, and I think a lot of people, particularly ones familiar with, so many guests on my program, suspect both.
 
 [01:08:40] Michael Heiser:  
-Yeah, yeah, and again, having listened to your show for so long, this is none of what you're saying is unfamiliar.
+Yeah, yeah, and again, having listened to your show for so long, this is... none of what you're saying is unfamiliar.
 
 [01:08:47] Art Bell:  
-But The Facade would seem to suggest that, you think it's really more one than the other. Is that fair?
+But The Facade would seem to suggest that you think it's really more one than the other. Is that fair?
 
 [01:08:54] Michael Heiser:  
 Yeah, yeah, I definitely prefer the inter. Again, the issue isn't how they get here, so much in The Facade. Although that's part of it, because I think if you go back and look at the ancient texts, you don't get what Sitchin and others have articulated. These, you know.
@@ -674,7 +674,7 @@ There are some huge logic problems with that. You're telling me that deep space 
 No, be harsh if you wish. Zecharia will be harsh too, so don't worry about it.
 
 [01:09:50] Michael Heiser:  
-No, that's just a that's a ridiculous translation. Again, if you want to, I can go through some specific examples. I don't want people to say he's just saying that.
+No, that's just a that's a ridiculous translation. Again, if you want to, I can go through some specific examples. I don't want people to say, "Oh, he's just saying that."
 
 [01:10:01] Art Bell:  
 Oh no! Go ahead.
@@ -692,7 +692,7 @@ Okay. If your listeners do go to the website, let's just take.
 No, no. As we do this, please, Mike, remember that only a percentage, maybe a lesser percentage of listeners have the ability to go to a website right now. So, bear everybody in mind when you do this.
 
 [01:10:22] Michael Heiser:  
-Okay. Well, let's take. Let's back up just a little bit, and I'll give you two. We'll go through two examples of errors that Sitchin makes. You know, Sitchin is kind of a conundrum to me because, as I read his material, it's evident that he knows something about the languages. I haven't really figured out what that is yet because he makes errors that a first-year student would make that are just wow. I mean, I can't believe that he actually says this. The first example I'll give you is about this Genesis 1:26 and 27. The plural Elohim, okay. On the website, if you scroll down and you come to the everything's laid out there nicely. If you go to the PDF file that has Elohim in it, what I have on that site is verses from the Hebrew Bible. I have I also have this stuff in Akkadian and Sumerian, where Elohim is used as a singular, it points to one individual. Genesis 1:1 is probably the easiest example. In the beginning, God created the heavens and the earth. Okay, we know it's singular because the verb is singular. You have a subject and a verb. This is just basic grammar.
+Okay. Well, let's take. Let's back up just a little bit, and I'll give you two. We'll go through two examples of errors that Sitchin makes. You know, Sitchin is kind of a conundrum to me because, as I read his material, it's evident that he knows something about the languages. I haven't really figured out what that is yet because he makes errors that a first-year student would make that are just wow. I mean, I can't believe that he actually says this. The first example I'll give you is about this Genesis 1:26 and 27. The plural Elohim, okay. On the website, if you scroll down and you come to the... everything's laid out there nicely. If you go to the PDF file that has Elohim in it, what I have on that site is verses from the Hebrew Bible. I have I also have this stuff in Akkadian and Sumerian, where Elohim is used as a singular, it points to one individual. Genesis 1:1 is probably the easiest example. "In the beginning, God created the heavens and the earth." Okay, we know it's singular because the verb is singular. You have a subject and a verb. This is just basic grammar.
 
 [01:11:31] Art Bell:  
 Sure.
