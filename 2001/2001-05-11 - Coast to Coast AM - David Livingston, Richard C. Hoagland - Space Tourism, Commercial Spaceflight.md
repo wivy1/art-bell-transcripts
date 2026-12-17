@@ -569,7 +569,7 @@ So, and the budget hearings are going on for NASA at the present time, and so yo
 By the way, had you heard the Russians talking about Mir 2?
 
 [01:04:16] David Livingston:  
-I have, but I've also heard that they're not going to do Mir 2, and I've also heard that there are private entities that want to do a truly private and a truly free enterprise space station, which the Russians would be part of, so I think there's a lot of rhetoric floating around, and it's right now it's probably too difficult to determine what's real and not real.
+I have, but I've also heard that they're not going to do Mir 2, and I've also heard that there are private entities that want to do a truly private and a truly free enterprise space station, which the Russians would be part of. So I think there's a lot of rhetoric floating around, and right now it's probably too difficult to determine what's real and not real.
 
 [01:04:39] Art Bell:  
 Doctor, I've talked to people with plans for hotels in space and things like that, made from the solid rocket boosters, all kinds of interesting plans I've heard about. People are proceeding with. What do you think is possible? What actually is within the realm of possibility? What could we do if we wanted to, or if they wanted to?
@@ -581,16 +581,16 @@ Well, first, I don't think using the external tanks of the shuttle is ever going
 Well, okay, I didn't really ask that. What I asked is, what is possible?
 
 [01:05:19] David Livingston:  
-Well, I think it is possible to for the private sector to build a space station like hotel or space station like business park that would be open to true free enterprise, free commerce in space, where people would utilize it just like they would use a business park here on Earth or a hotel here on Earth. If you look at the fuselage of a wide body jet, it's probably around sixty or seventy percent of the integrity needed to go into low Earth orbit.
+Well, I think it is possible to... for the private sector to build a space station-like hotel or space station-like business park that would be open to true free enterprise, free commerce in space, where people would utilize it just like they would use a business park here on Earth or a hotel here on Earth. If you look at the fuselage of a wide body jet, it's probably around sixty or seventy percent of the integrity needed to go into low Earth orbit.
 
 [01:05:50] Art Bell:  
 Really?
 
 [01:05:51] David Livingston:  
-And so that's one model that could be used. There are also inflatable structures that could possibly be used. Spacehab is a leading developer of these inflatable structures, and that's the real possibility.
+And so that's one model that could be used. There are also inflatable structures that could possibly be used. Spacehab is a leading developer of these inflatable structures, and that's a real possibility.
 
 [01:06:05] Art Bell:  
-Now let me go over that with you again. You said a commercial airliner, like a 747, say.
+Now let me go over that with you again. You said a commercial airliner, like a 747, say?
 
 [01:06:11] David Livingston:  
 Well, or a 757, any of the wide bodies, and any of them
@@ -605,7 +605,7 @@ Well, now I'm not an engineer, but that's what I understand from my engineering 
 Wow.
 
 [01:06:27] David Livingston:  
-So obviously there would have to be changes made, and things would have to be done to do that, and you'd have to be able to get it up into orbit and keep it in orbit, and then you would put them together like Tinkertoys. You would not necessarily have to spin these. So and one of the assets about being in space is that you're in zero gravity. That's really what people want to enjoy.
+So obviously there would have to be changes made, and things would have to be done to do that, and you'd have to be able to get it up into orbit and keep it in orbit, and then you would put them together like Tinkertoys. You would not necessarily have to spin these. So... and one of the assets about being in space is that you're in zero gravity. That's really what people want to enjoy.
 
 [01:06:50] Art Bell:  
 That's what Mr. Tito seemed to have fun with.
@@ -641,7 +641,7 @@ Right, and he's got the great cruise liner concept.
 That's right. How do you feel about that?
 
 [01:08:05] David Livingston:  
-Well, most of the people that I know in the space tourism community that are really out on the forefront pushing this use the model of cruise liners as the way this will happen, and they do not believe that it will actually come to be through the space community. It will come to be through the tourism community, and the cruise liners are the model for it because they take a certain amount of supplies with them, a certain amount of crew, a certain amount of passengers, and they're captive in an environment which is very similar to what's going to happen on the space hotel. And they provide activities and recreation, and sometimes they provide side trips, and sometimes they're in really weird places or adventure-like places, like going down to Antarctica, like on a Lindblad Explorer or something of that nature. And so the cruise ship model seems to be the kind of approach that makes the most sense for first-generation space tourism.
+Well, most of the people that I know in the space tourism community that are really out on the forefront pushing this use the model of cruise liners as the way this will happen. And they do not believe that it will actually come to be through the space community. It will come to be through the tourism community, and the cruise liners are the model for it because they take a certain amount of supplies with them, a certain amount of crew, a certain amount of passengers, and they're captive in an environment which is very similar to what's going to happen on the space hotel. And they provide activities and recreation, and sometimes they provide side trips, and sometimes they're in really weird places or adventure-like places, like going down to Antarctica, like on a Lindblad Explorer or something of that nature. And so the cruise ship model seems to be the kind of approach that makes the most sense for first-generation space tourism.
 
 [01:09:03] Art Bell:  
 Interesting. Okay. Well, I'll just let my audience know. Mr. Bigelow, Robert Bigelow, will be with us May 17th, Thursday, May 17th.
