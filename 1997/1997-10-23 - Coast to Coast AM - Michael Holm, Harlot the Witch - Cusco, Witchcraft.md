@@ -2264,7 +2264,7 @@ One last thing I want to say is, Hail Satan, great is his power. I understand th
 Well, good night, Harlot. Thank you for being here.
 
 [03:16:14] Harlot the Witch:  
-I'll take a warmer phone call if you will.
+I'll take one more phone call, if you will.
 
 [03:16:15] Art Bell:  
 No, we're about out of time here.
