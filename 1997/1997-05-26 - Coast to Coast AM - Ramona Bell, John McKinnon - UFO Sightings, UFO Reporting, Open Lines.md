@@ -2391,25 +2391,25 @@ And they and it took off, and they said, "You could hear them all over the whole
 [02:37:41] Art Bell:  
 Yeah, well, I think Ralph was poorly advised to be shooting at that thing. Please, folks, whatever it is you see in the skies, God, don't shoot at it. Don't shoot at them. Now there's a there are many ways of looking at this. Now if they shoot at you, that's self defense. But to begin shooting at objects that you don't know about in the sky strikes me as just plain damn foolish. And in behalf of the rest of the human race, I beseech you, please do not shoot at these things. See, there's another definite problem. Whatever in the hell they are, and either way you look at it, whether they are advanced military aircraft, ours, or they're from somewhere else, they've got to be pretty advanced to get here and be doing what they're doing. Shooting at them is ill advised, indeed. West of the Rockies, you're on the air. Hello.
 
-[02:38:40] Caller 38:  
+[02:38:40] Caller 38 (Italian Stallion):  
 Hey, the Italian Stallion. How you doing, Art?
 
 [02:38:43] Art Bell:  
 I'm fine.
 
-[02:38:44] Caller 38:  
+[02:38:44] Caller 38 (Italian Stallion):  
 I got something. I disagree with you on the new world order. You believe that it's not going to take place, and not in our lifetimes.
 
 [02:38:54] Art Bell:  
 That's right. Not in our lifetimes.
 
-[02:38:55] Caller 38:  
+[02:38:55] Caller 38 (Italian Stallion):  
 But believe it or not, it's unfolding right before you really can't tell what you know because it's unfolding in front of us. And I believe that.
 
 [02:39:09] Art Bell:  
 Well, what's your- Mr. Stallion, what is your evidence?
 
-[02:39:13] Caller 38:  
+[02:39:13] Caller 38 (Italian Stallion):  
 Well, my evidence is if you take one country, and Richard Holman's touched on the secret governments and stuff like that, and that is happening. But if you take one country and if they go or get out of hand, you watch and see the whole world will be on top of them in a minute.
 
 [02:39:34] Art Bell:  
