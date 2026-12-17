@@ -388,28 +388,34 @@ Back now to Texas and Whitley Strieber. Whitley, we've only got a couple of minu
 Yeah, something's going on down there. We do need to talk about that.
 
 [00:38:44] Art Bell:  
-And apparently, the the Larsen ice shelf,
+And apparently, the Larsen Ice Shelf-
 
 [00:38:49] Whitley Strieber:  
-Yes,
+Yes.
 
 [00:38:49] Art Bell:  
-Which is big, what greater than four thousand
+Which is big, what, greater than 4,000 square miles?
 
 [00:38:52] Whitley Strieber:  
-Four thousand six hundred square miles. That's big. Or it was. It's probably smaller now.
+4,600 square miles.
+
+[00:38:54] Art Bell:  
+That's big.
+
+[00:38:54] Whitley Strieber:  
+Or it was. It's probably smaller now.
 
 [00:38:56] Art Bell:  
 Is what? What is it doing, Whitley? Breaking up?
 
 [00:39:00] Whitley Strieber:  
-Well, the prediction is it is it is going to disintegrate quite soon.
+Well, the prediction is it is going to disintegrate quite soon.
 
 [00:39:04] Art Bell:  
 Disintegrate.
 
 [00:39:05] Whitley Strieber:  
-It shows every evidence of being in an advanced state of of of decline.
+It shows every evidence of being in an advanced state of decline.
 
 [00:39:10] Art Bell:  
 Now, just the one thing that you and I both have been struggling with is what this is going to mean.
@@ -418,34 +424,34 @@ Now, just the one thing that you and I both have been struggling with is what th
 Yes, I think I've got some information about that.
 
 [00:39:20] Art Bell:  
-All right, so we will talk about that. Now, a lot of people have talked about rising ocean levels and that kind of thing, and I think just from the Larsen ice shelf, there is not going to be a big problem in that area.
+All right, so we will talk about that. Now, a lot of people have talked about rising ocean levels and that kind of thing, and I think just from the Larsen Ice Shelf, there is not going to be a big problem in that area.
 
 [00:39:30] Whitley Strieber:  
 No, because this ice is already floating.
 
 [00:39:32] Art Bell:  
-But that
+But that-
 
 [00:39:33] Whitley Strieber:  
-That isn't the problem. Is not the in terms of of of rising sea levels, the problem is the ice sheets behind these ice shelves are held in place to an extent by the ice shelves, and when the ice shelf breaks up, then the sheet behind it that's over that's over the continental landmass is going to start calving directly into the sea, and that is going to cause a rise in sea levels.
+That isn't- the problem is not the- in terms of rising sea levels, the problem is the ice sheets behind these ice shelves are held in place to an extent by the ice shelves, and when the ice shelf breaks up, then the sheet behind it that's over the continental landmass is going to start calving directly into the sea, and that is going to cause a rise in sea levels.
 
 [00:40:03] Art Bell:  
 It also is an indicator that something very basic on Earth is changing.
 
 [00:40:10] Whitley Strieber:  
-Oh yes,
+Oh, yes.
 
 [00:40:10] Art Bell:  
 Now it may well be that we've gone through ice ages where there's a big buildup and where then it warms up again. I don't know. It may have come and gone in the past, but at the moment it appears to be going, and that's kind of like the frogs with the many legs. It's an indication that there is a big change of some kind on the way.
 
 [00:40:31] Whitley Strieber:  
-Well, there are very, very significant. The break up of this ice shelf is contrary to what seems to be out on the internet. It's a significant environmental event, and it has all kinds of implications with regard to the weather and and other things as well. But primarily, I mean, there are weather related implications here.
+Well, there are very, very significant. The breakup of this ice shelf is contrary to what seems to be out on the internet. It's a significant environmental event, and it has all kinds of implications with regard to the weather and other things as well. But primarily, I mean, there are weather-related implications here.
 
 [00:40:52] Art Bell:  
-And all right, I want to give everybody a chance as we go into the news and before we come back and really talk about this. I found a website that has photographs of the Larsen Ice Shelf and the changes that occurred. And this is gee, a couple of years old now. But if you want to go up there and take a look, my website, which also has access to Whitley's website, will get you, as you'll see there, to photographs of what we're about to talk about-the Larsen Ice Shelf-and so I would recommend you go on up there and take a look. It's one of the lead items, and it's what we're going to be talking about when we come back. So if you have a computer, point it toward my website, `www.artbell.com`, and as usual, we've got the the goods for you up there. And if you want to see what it looks like, I believe it's a United Kingdom website you're going to be linking to. You just click on that, and you'll go zooming across the ocean, and there, my friend, will be the Larsen Ice Shelf, and you will see changes that occurred up until a couple of years ago. Just wait until you hear what's going on now. From the High Desert, I'm Art Bell. My guest is Whitley Strieber.
+And all right, I want to give everybody a chance as we go into the news and before we come back and really talk about this. I found a website that has photographs of the Larsen Ice Shelf and the changes that occurred. And this is gee, a couple of years old now. But if you want to go up there and take a look, my website, which also has access to Whitley's website, will get you, as you'll see there, to photographs of what we're about to talk about-the Larsen Ice Shelf-and so I would recommend you go on up there and take a look. It's one of the lead items, and it's what we're going to be talking about when we come back. So if you have a computer, point it toward my website, `www.artbell.com`, and as usual, we've got the goods for you up there. And if you want to see what it looks like, I believe it's a United Kingdom website you're going to be linking to. You just click on that, and you'll go zooming across the ocean, and there, my friend, will be the Larsen Ice Shelf, and you will see changes that occurred up until a couple of years ago. Just wait until you hear what's going on now. From the High Desert, I'm Art Bell. My guest is Whitley Strieber.
 
 [00:43:22] Art Bell:  
-Top of the morning, Whitley Strieber is my guest, best-selling author, millions of books out there. *The Secret School* is his latest. we're talking about asteroids, and we're talking about the Larsen Ice Shelf, and we're going to touch on asteroids once again, then proceed into what's going on, and it's very serious in the Antarctic. And if you want to see what's going on, we've got a link on the webpage to a a location in England, Great Britain, which has photographs of the Larsen ice flow there, and it's quite amazing. You've got to get up, take a look. It's on my website www.artbell.com, and you can also link to Whitley's from there, Whitley's website. Well, all right, We're about, in fact, we'll go back to Whitley right now. Whitley Strieber near San Antonio, Texas. Whitley, before we completely leave the subject of asteroids, I've got several faxes, and maybe it'll clear things up for some of the general public that doesn't follow this. For example, Brian in Salt Lake City says, " Please ask Whitley why an asteroid hitting the Earth would create the same destructive power as fifty thousand tons of TNT." I thought these things were just big, dumb rocks.
+Top of the morning, Whitley Strieber is my guest, best-selling author, millions of books out there. *The Secret School* is his latest. We're talking about asteroids, and we're talking about the Larsen Ice Shelf, and we're going to touch on asteroids once again, then proceed into what's going on, and it's very serious in the Antarctic. And if you want to see what's going on, we've got a link on the webpage to a location in England, Great Britain, which has photographs of the Larsen ice flow there, and it's quite amazing. You've got to get up, take a look. It's on my website, `www.artbell.com`, and you can also link to Whitley's from there, Whitley's website. Well, all right. We're about, in fact, we'll go back to Whitley right now. Whitley Strieber near San Antonio, Texas. Whitley, before we completely leave the subject of asteroids, I've got several faxes, and maybe it'll clear things up for some of the general public that doesn't follow this. For example, Brian in Salt Lake City says, "Please ask Whitley why an asteroid hitting the Earth would create the same destructive power as 50,000 tons of TNT." I thought these things were just big, dumb rocks.
 
 [00:44:46] Whitley Strieber:  
 Well, that's actually a very small one. That's only thirty feet across. Well, what you're looking at is is something that that is moving at upwards, often, of fifty thousand miles an hour, and is solid rock or solid nickel or nickel iron, and some of them aren't, but many of them are. And that, for example, something three hundred feet across is would have the equivalent force of a twelve megaton explosion.
@@ -454,49 +460,43 @@ Well, that's actually a very small one. That's only thirty feet across. Well, wh
 Megaton.
 
 [00:45:24] Whitley Strieber:  
-Megaton, and would devastate an area of about sixty over a sixty miles away, seventy miles away. There would be there would be significant devastation.
+Megaton, and would devastate an area of about 60- over a- 60 miles away, 70 miles away. There would be significant devastation.
 
 [00:45:37] Art Bell:  
 Keeping the scales in mind, kilo is thousand, mega is million.
 
 [00:45:42] Whitley Strieber:  
-Yeah, yeah, it would be really extraordinary. It would be enough to completely destroy a city, or if it would be likely, it would hit in the in the ocean. It would create significant tidal waves in a near term area. In other words, any islands or coastlines nearby. And if it hit in a in a in a shallow area, then the waves would be significant.
+Yeah, yeah, it would be really extraordinary. It would be enough to completely destroy a city, or if it would be likely, it would hit in the ocean. It would create significant tidal waves in a near term area. In other words, any islands or coastlines nearby. And if it hit in a shallow area, then the waves would be significant.
 
 [00:46:09] Art Bell:  
 All right. Here's another one. It is my understanding, Whitley, that there are not any more Earth orbiting asteroids now than there ever were. We are simply spending more time looking for them now. Therefore, we're hearing more about them.
 
 [00:46:23] Whitley Strieber:  
-Well, that's that's very that could be true. There's no way to know that whether or not that's true at the present time. we do seem to be seeing more objects than we've seen in the past, though, especially with regard to comets. And comets being very visible, we are certainly recording the appearance of any number of new comets just presently. I don't think it's fair to conclude that there are more objects like asteroids and meteors out there now than there than there have been previously. But it's also true that there's no way to know for certain.
+Well, that's very- that could be true. There's no way to know that whether or not that's true at the present time. We do seem to be seeing more objects than we've seen in the past, though, especially with regard to comets. And comets being very visible, we are certainly recording the appearance of any number of new comets just presently. I don't think it's fair to conclude that there are more objects like asteroids and meteors out there now than there have been previously. But it's also true that there's no way to know for certain.
 
 [00:47:02] Art Bell:  
 All right, here's another good one, Art. I think Whitley will agree that there may be a quote conditioning end quote effort underway with regard to UFOs. Could this also be occurring with regard to a possible asteroid hit. NBC's two-part asteroid movie was preceded last week by three minutes to impact on the Discovery Channel. There is an upcoming NBC special titled "Asteroids: Deadly Impact" at the end of February. TBS will be hitting us with " Fire from the Sky" in March. And earlier tonight, CNN reported that scientists think that the meteor that killed the dinosaurs 65 million years ago might have actually hit off the coast of Florida. Is somebody trying to condition us for the possibility of a disaster that most of us can't even imagine, Louis?
 
 [00:47:50] Whitley Strieber:  
-Well, in addition to that, last month in the *Popular Science* cover story was about. Oh no, I'm sorry. It was about the ice. *The New Yorker* had a cover story about the possibility of of an impact as well. It's really on people's minds right now to an extraordinary degree. It's quite true, and it's funny the way it's happened like that. I know that when I there's a lot about it in my book too. I mean, I I I don't know why that would be. I'm certainly not part of any consciously part of any conditioning effort, and yet a good third of my book is about this subject. Why that would? I was even writing a novel, as I said earlier, about an impact, and I stopped because there seemed to be so much about it already that my novel would be all old hat. Okay,
+Well, in addition to that, last month in the *Popular Science* cover story was about. Oh no, I'm sorry. It was about the ice. *The New Yorker* had a cover story about the possibility of an impact as well. It's really on people's minds right now to an extraordinary degree. It's quite true, and it's funny the way it's happened like that. I know that when I there's a lot about it in my book too. I mean, I don't know why that would be. I'm certainly not part of any consciously part of any conditioning effort, and yet a good third of my book is about this subject. Why that would be? I was even writing a novel, as I said earlier, about an impact, and I stopped because there seemed to be so much about it already that my novel would be all old hat.
 
 [00:48:42] Art Bell:  
-Well,
-
-[00:48:42] Whitley Strieber:  
-You all right?
-
-[00:48:43] Art Bell:  
-You tell us it. You wrote about it. You wrote the book. Why did you write so much about it?
+Okay, well, all right. You tell us then. You wrote about it. You wrote the book. Why did you write so much about it?
 
 [00:48:48] Whitley Strieber:  
-I don't honestly know. I mean, it's a very strange thing, and I would be very interested to get a group of the people who have been. I mean, after all, some writers, all of these different things, must have started with writers and directors. That's where they always start. People decided to write about this or to make films about it, and so on. Everyone seems to have decided to do it at the same time. I don't feel like I was part of any any conditioning process. My guess is that the that none of the writers do, but somehow or another, we've all ended up doing this at the same time.
+I don't honestly know. I mean, it's a very strange thing, and I would be very interested to get a group of the people who have been. I mean, after all, some writers, all of these different things, must have started with writers and directors. That's where they always start. People decided to write about this or to make films about it, and so on. Everyone seems to have decided to do it at the same time. I don't feel like I was part of any conditioning process. My guess is that none of the writers do, but somehow or another, we've all ended up doing this at the same time.
 
 [00:49:26] Art Bell:  
-Yes. Well, it's not known until now, Whitley, but this has been nagging at me for a number of years, and for about the last eight months, I have been working nearly on a daily basis on a book that is going to be coming out in a couple of months called *The Quickening*. I finally decided to write the book, Whitley, and as first time.
+Yes. Well, it's not known until now, Whitley, but this has been nagging at me for a number of years, and for about the last eight months, I have been working nearly on a daily basis on a book that is going to be coming out in a couple of months called *The Quickening*. I finally decided to write the book, Whitley, and it's the first time.
 
 [00:49:45] Whitley Strieber:  
-Well, I'm glad you did, Art. I encouraged you to before, you know, and
+Well, I'm glad you did, Art. I encouraged you to before, you know, and-
 
 [00:49:49] Art Bell:  
 Glad. Well, I did. It's been a very, very, very great deal of work, but it nagged at me. It's something I had to do. I said I wasn't going to write another book, but this nagged at me so hard, it was in there and it had to get out, and so I started work on it. And it's a significant book in 330 or 40 pages. It's going to be a big book, and it documents what I think is going on. I still don't know where it's leading. Maybe it's leading to an asteroid hit. Maybe it's leading to a giant social disruption. Maybe it's leading to a virus that'll get let loose. But I just, I know in my gut, my heart, my head, that something's coming, Whitley.
 
 [00:50:31] Whitley Strieber:  
-It can't go on this way. It's, it's, we, we are in a society that can't prosper without expanding at a time when expansion is beginning to become impossible, and therefore things have got to change.
+It can't go on this way. It's- we are in a society that can't prosper without expanding at a time when expansion is beginning to become impossible, and therefore things have got to change.
 
 [00:50:44] Art Bell:  
 Sure.
@@ -508,64 +508,67 @@ There, and it is absolutely not going to be like this in 50 years, no matter wha
 Well, look, it's not just the media. I think you and I talked about this here. I may have mentioned it, but I got the following fax. Hi, Art. I was wondering if you've read the instructions that come with the new emergency broadcast system, or whatever they call it now. According to Carl Wiglesworth of WOAI in San Antonio, Texas, they give the reasons for having the emergency broadcast system as one, nuclear war, and two, impending asteroid collision with Earth. Does somebody know something we should all know?
 
 [00:52:55] Whitley Strieber:  
-Well, that's very interesting. I got that fax too, and tried to call Carl today and find out more about this. I missed him, unfortunately, on the phone. Previous, that would be a change, a major change in the in the emergency broadcast
+Well, that's very interesting. I got that fax too, and tried to call Carl today and find out more about this. I missed him, unfortunately, on the phone. Previous, that would be a change, a major change in the emergency broadcast-
 
 [00:53:13] Art Bell:  
-Certainly would
+Certainly would.
 
 [00:53:13] Whitley Strieber:  
-Protocols. If if that's case, because that that would be something new. On the one hand, on the other hand, you can always say that Edward Teller has been beating the drums since the early ' 90s for for developing some kind of screen to protect us from asteroids, and he suggests that we we develop an atomic bomb or a hydrogen bomb ten times more powerful than anything we have now. In other words, we keep him and all of his his people in the in the nuclear community and at work doing this. so it could be that the drum is sort of being beaten by people who want to who who are see their their their employment running out because the Cold War is ending and want to shift into some another area and they they see very truthfully that this is a useful area that they could shift their talents to and they try.
+Protocols, if that's the case, because that would be something new. On the one hand, on the other hand, you can always say that Edward Teller has been beating the drums since the early ' 90s for for developing some kind of screen to protect us from asteroids, and he suggests that we we develop an atomic bomb or a hydrogen bomb ten times more powerful than anything we have now. In other words, we keep him and all of his his people in the in the nuclear community and at work doing this. so it could be that the drum is sort of being beaten by people who want to who who are see their their their employment running out because the Cold War is ending and want to shift into some another area and they they see very truthfully that this is a useful area that they could shift their talents to and they try.
 
 [00:54:08] Art Bell:  
 Gee, in other words, a good reason to make bigger bombs.
 
 [00:54:11] Whitley Strieber:  
-Well, at the same time, I mean, it it wouldn't cost very much to to build a space guard system, and it it it it's something that, in all probability, would never be used. But if it if it did become necessary, we wish we had done it if we didn't have it.
+Well, at the same time, I mean, it wouldn't cost very much to build a space guard system, and it's something that, in all probability, would never be used. But if it did become necessary, we'd wish we had done it if we didn't have it.
 
 [00:54:31] Art Bell:  
-That's for sure. That's for sure. Well, it may not take an asteroid strike, and that brings us to the second topic. And again, go check my web page, folks. You want to see what the Larsen ice shelf looks like, looked like, it now looks like it looked like a couple of years ago. Photographs are up there. What in the world is going on? I've got an Associated Press article here that began the whole thing on the Larsen Ice Shelf, and it is not ambiguous, Whitley. They're saying they're saying it is breaking up. It is is going to completely collapse. Completely collapse.
+That's for sure. That's for sure. Well, it may not take an asteroid strike, and that brings us to the second topic. And again, go check my web page, folks. You want to see what the Larsen Ice Shelf looks like, looked like, it now looks like it looked like a couple of years ago. Photographs are up there. What in the world is going on? I've got an Associated Press article here that began the whole thing on the Larsen Ice Shelf, and it is not ambiguous, Whitley. They're saying it is breaking up. It is going to completely collapse. Completely collapse.
 
 [00:55:08] Whitley Strieber:  
-Well, one of the one of the world's leading glaciologists is Rudy Del Valle, the director of of geology for the Argentinean Antarctic Institute, and he is very familiar with the Antarctic ice. All this man does is study this ice, and he has made over the past couple of years a series of increasingly dire predictions about the ice, and has never been wrong. He is now predicting that the Larsen ice shelf is going to collapse within the next couple few years. Within two years, he says.
+Well, one of the world's leading glaciologists is Rudy Del Valle, the director of geology for the Argentinean Antarctic Institute, and he is very familiar with the Antarctic ice. All this man does is study this ice, and he has made over the past couple of years a series of increasingly dire predictions about the ice, and has never been wrong. He is now predicting that the Larsen Ice Shelf is going to collapse within the next couple few years. Within two years, he says.
 
 [00:55:49] Art Bell:  
 Two years.
 
 [00:55:50] Whitley Strieber:  
-Absolutely, and we will see this happen. What will its significance be? That's the question, and it was very interesting as I searched over the internet, as I'm sure you did, trying to get some answers to that question. It was not easy to do because nobody knows. Nobody
+Absolutely, and we will see this happen. What will its significance be? That's the question, and it was very interesting as I searched over the internet, as I'm sure you did, trying to get some answers to that question. It was not easy to do because nobody knows.
 
 [00:56:09] Art Bell:  
-Knows what will happen.
+Nobody knows what will happen.
 
 [00:56:11] Whitley Strieber:  
-Nobody knows what will happen. What what it will do is this. It will send millions of tons of fresh water into the Antarctic Sea. It is not, by the way, the largest ice shelf in the Arctic. The largest ice shelf is the Ross Ice Shelf, which is also not, incidentally, in very good condition. This particular, as ice shelves go, this is a smaller one.
+Nobody knows what will happen. What it will do is this. It will send millions of tons of fresh water into the Antarctic Sea. It is not, by the way, the largest ice shelf in the Antarctic. The largest ice shelf is the Ross Ice Shelf, which is also not, incidentally, in very good condition. This particular, as ice shelves go, this is a smaller one.
 
 [00:56:42] Art Bell:  
-Yeah, people are going to say, and inevitably, I'm going to get faxes, so I'll stop it before it begins. Look, this ice is primarily already underwater, in effect, or the main body of the ice is floating on water.
+Yeah, people are going to say, and inevitably, I'm going to get faxes, so I'll stop it before it begins. Look, this ice is primarily already underwater, in effect, or the main body of the ice is underwater.
+
+[00:56:53] Whitley Strieber:  
+It's floating on water.
 
 [00:56:54] Art Bell:  
-Is floating on water. Yeah. So there will be some additional water as that which is is above water now becomes part of the water that will add to it, but it's not going to be a great change, and and
+It's floating on water, yeah. So there will be some additional water as that which is above water now becomes part of the water that will add to it, but it's not going to be a great change, and-
 
 [00:57:06] Whitley Strieber:  
-And no, it isn't going to cause the sea levels to rise much, but if at all, and but but but it is going to mean the following. First of all, it is going to change the water temperature and the and the salinity of the Antarctic Ocean significantly. Whether or not it will communicate into the Northern Hemisphere remains to be seen. However, I did discover the following: the the dilution of the oceans is a very significant potential problem from this.
+And no, it isn't going to cause the sea levels to rise much, but- if at all, and- but it is going to mean the following. First of all, it is going to change the water temperature and the salinity of the Antarctic Ocean significantly. Whether or not it will communicate into the Northern Hemisphere remains to be seen. However, I did discover the following: the dilution of the oceans is a very significant potential problem from this.
 
 [00:57:50] Art Bell:  
-When you say dilution, you mean freshwater added
+When you say dilution, you mean freshwater added to the oceans?
 
 [00:57:52] Whitley Strieber:  
-As salt, adding of fresh water to the oceans, because the there is a mechanism that has been identified, probable mechanism, by which the oceans are periodically dramatically changed in in their salinity, apparently because of melting ice, and it had been thought in the past that these changes were slow; the process was slow, but it has been discovered that changes in the temperature of the planet of up to seven degrees Celsius occur routinely with over a three to four decade period, a thirty to forty year period. For example, if this diluted water is moved up by ocean currents into the North Atlantic, it could change the direction that the Gulf Stream flows in. And if that happened, it could really just very quickly transform Norway and England into climates that are similar to the climate of Greenland. That is the worst-case scenario. Nobody thinks that would happen, but nobody knows. The point is, we're-I think-playing with fire when we allow situations like this to occur because of currently because of of emissions, carbon dioxide emissions being made by man.
+Adding of fresh water to the oceans, because there is a mechanism that has been identified, probable mechanism, by which the oceans are periodically dramatically changed in their salinity, apparently because of melting ice, and it had been thought in the past that these changes were slow; the process was slow, but it has been discovered that changes in the temperature of the planet of up to 7 degrees Celsius occur routinely over a 3- to 4-decade period, a 30- to 40-year period. For example, if this diluted water is moved up by ocean currents into the North Atlantic, it could change the direction that the Gulf Stream flows in. And if that happened, it could really just very quickly transform Norway and England into climates that are similar to the climate of Greenland. That is the worst-case scenario. Nobody thinks that would happen, but nobody knows. The point is, we're-I think-playing with fire when we allow situations like this to occur because of- apparently because of emissions, carbon dioxide emissions being made by man.
 
 [00:59:36] Art Bell:  
 Well, I was about to say, how do we stop?
 
 [00:59:37] Whitley Strieber:  
-Well, we have been. There have been any number of of attempts to stop. The 130 nations got together in Berlin in in April of 1995 to to discuss limiting carbon dioxide emissions to prevent catastrophes like this, they did nothing. The the Maldives Islands and some of the other the Comoros Islands, I believe it was, begged the other nations to do something about this because these countries are in danger of disappearing. They're in danger of being completely inundated. In this, this, the president of the Maldives went and, I mean, his country's highest point is ten feet above sea level, so you can see why he's concerned.
+Well, we have been. There have been any number of attempts to stop. The 130 nations got together in Berlin in April of 1995 to discuss limiting carbon dioxide emissions to prevent catastrophes like this. They did nothing. The Maldives Islands and some of the other the Comoros Islands, I believe it was, begged the other nations to do something about this because these countries are in danger of disappearing. They're in danger of being completely inundated in this. The president of the Maldives went and, I mean, his country's highest point is 10 feet above sea level, so you can see why he's concerned.
 
 [01:00:34] Art Bell:  
-Of course,
+Of course.
 
 [01:00:35] Whitley Strieber:  
-And there has been very little response. There was an Earth Summit conference in Rio in 1992, there was just it's just not going to happen.
+And there has been very little response. There was an Earth Summit conference in Rio in 1992. There was just- it's just not going to happen.
 
 [01:00:53] Art Bell:  
 You know, interestingly, Whitley, there was there is presently a new regulation being contemplated by the EPA that would shut down lawnmowers and people out doing barbecues and all that sort of thing. In other words, really getting strict. But what they're saying is, look, we're not living up to the present regulations we have. There's absolutely no point in piling on new regulations that nobody's going to abide by anyway. It's ridiculous lawmaking, feel-good lawmaking, because we're not going to change. And if we're not going to change, then what's coming is inevitable, isn't it?
@@ -577,10 +580,7 @@ If snow melts and things like the collapse of the of the of this ice shelf cause
 Well, heaven knows we're not seeing any climate change, are we?
 
 [01:02:21] Whitley Strieber:  
-No.
-
-[01:02:22] Whitley Strieber:  
-I'm sitting down here in San Antonio on a cold, rainy day. It's. I think that we had we had one of the coldest days in history today in San Antonio. And incidentally, the reason probably that these extremes are taking place. We're having 1996 was the hottest year on record. Now we're having one of the coldest winters on record.
+No. I'm sitting down here in San Antonio on a cold, rainy day. It's- I think that we had one of the coldest days in history today in San Antonio. And incidentally, the reason probably that these extremes are taking place. We're having 1996 was the hottest year on record. Now we're having one of the coldest winters on record.
 
 [01:02:44] Art Bell:  
 Extremes, Whitley. Lots of extremes.
@@ -592,7 +592,7 @@ Exactly.
 All right, hold tight right there. We're at the bottom of the hour. Shortly, we will get to the phone. Stay right where you are. Whitley Strieber is my guest. I'm Art Bell.
 
 [01:04:48] Art Bell:  
-Good morning. My guest is Whitley Strieber, and he'll be back in a moment. We are discussing all sorts of things, from asteroids to an ice shelf that is about to be destroyed. Something we should worry about? Part of the natural course of things, or something we're causing? I don't right, back now to Whitley Strieber. We will shortly begin to to take phone calls. Whitley, on top of the ice shelf, about to crack up, break off, and what then? I suppose melt. We've got additional ecological changes, like the frogs with many legs and eyes, where they're not being all kinds of awful things going on. And I'm not a tree hugger, Whitley. You know, I've always been pretty much a political conservative, economically and socially, to some degree. However, a number of years ago, I began to realize that a lot of the political rhetoric that was aimed at environmentalists was not scientifically motivated at all, but rather politically and economically motivated. And I began to regard it as a bunch of bunk, and I do today. And I tend toward believing, for example, the ozone depletion. There's no question about it, Whitley. We have had spacecraft up measuring the depletion.
+Good morning. My guest is Whitley Strieber, and he'll be back in a moment. We are discussing all sorts of things, from asteroids to an ice shelf that is about to be destroyed. Something we should worry about? Part of the natural course of things, or something we're causing? I don't- All right, back now to Whitley Strieber. We will shortly begin to take phone calls. Whitley, on top of the ice shelf, about to crack up, break off, and what then? I suppose melt. We've got additional ecological changes, like the frogs with many legs and eyes where there ought not to be and all kinds of awful things going on. And I'm not a tree hugger, Whitley. You know, I've always been pretty much a political conservative, economically and socially, to some degree. However, a number of years ago, I began to realize that a lot of the political rhetoric that was aimed at environmentalists was not scientifically motivated at all, but rather politically and economically motivated. And I began to regard it as a bunch of bunk, and I do today. And I tend toward believing, for example, the ozone depletion. There's no question about it, Whitley. We have had spacecraft up measuring the depletion.
 
 [01:06:26] Whitley Strieber:  
 Yeah, it's definitely there.
@@ -601,13 +601,13 @@ Yeah, it's definitely there.
 So the Russians. It's not a political thing. It's a real thing. How we handle it may be political, but it's really occurring.
 
 [01:06:37] Whitley Strieber:  
-Well, we're having. We're going to have to face the the consequences of a lot of things, and the real question is, with regard to all of these things, is how do we ensure that there's a world worth living in for our kids? That and given the fact that there are so many of us on the planet, that that even if every person on this planet was was an absolutely fanatical tree hugger, we would still, just because there are so many of us, be causing dramatic changes in the way nature functions, and some of those changes are not good for us. Ah, in this particular case, we're going to see what it means for this ice shelf to to to to collapse. It's not going to be the end of the world. It is going to do things that are not going to help us, and we're going to live with this. Hopefully, the other shelves, the bigger ones, like the Ross Ice Shelf, will will will not follow suit. Although I must add that they they show every evidence of being under tremendous stress as well.
+Well, we're having. We're going to have to face the consequences of a lot of things, and the real question is, with regard to all of these things, is how do we ensure that there's a world worth living in for our kids? That and given the fact that there are so many of us on the planet, that even if every person on this planet was an absolutely fanatical tree hugger, we would still, just because there are so many of us, be causing dramatic changes in the way nature functions, and some of those changes are not good for us. Ah, in this particular case, we're going to see what it means for this ice shelf to collapse. It's not going to be the end of the world. It is going to do things that are not going to help us, and we're going to live with this. Hopefully, the other shelves, the bigger ones, like the Ross Ice Shelf, will not follow suit. Although I must add that they show every evidence of being under tremendous stress as well.
 
 [01:07:54] Art Bell:  
 What if it does? What if literally all of the ice in the Antarctic over a number of years breaks off and melts? Then what?
 
 [01:08:04] Whitley Strieber:  
-Well, then you have if if the Antarctic became deiced, you would have a 200 foot increase in sea level worldwide.
+Well, then you have- if the Antarctic became deiced, you would have a 200-foot increase in sea level worldwide.
 
 [01:08:11] Art Bell:  
 200 feet?
@@ -619,18 +619,16 @@ Yeah, it would be disastrous in the extreme.
 So, in other words, the majority of our coastal areas, east and west, in this country.
 
 [01:08:21] Whitley Strieber:  
-The majority of them is not the word. All of them. They become
+The majority of them is not the word. All of them. They become-
 
 [01:08:25] Art Bell:  
 Everything. Everything would be underwater.
 
 [01:08:26] Whitley Strieber:  
-Yeah, yeah. You'd have a massive disaster. However, bear in mind that that's that that that some of that ice is 25 million years old and maybe even older. It's not likely to happen that way. However, we do know from the geologic and historical record that there are periods of time when there are sudden, dramatic changes on the planet, which we were talking about 12,000 years ago, which we do not really understand at all. We don't understand the mechanism of these changes. We know that that in the past, areas like England and Greenland have turned. I mean, England and Norway have turned into climates like Greenland in the matter of twenty or thirty years.
+Yeah, yeah. You'd have a massive disaster. However, bear in mind that some of that ice is 25 million years old and maybe even older. It's not likely to happen that way. However, we do know from the geologic and historical record that there are periods of time when there are sudden, dramatic changes on the planet, which we were talking about 12,000 years ago, which we do not really understand at all. We don't understand the mechanism of these changes. We know that in the past, areas like England and Greenland have turned. I mean, England and Norway have turned into climates like Greenland in a matter of 20 or 30 years. That has happened.
 
 [01:09:16] Art Bell:  
-That has happened.
-
-I want to ask you a really hard question. Almost all of this that is going on, that is man-made, if it is man-caused, is because there are so many of us trying to lead such an industrial, modern life. The answer, if there is one, to reversing that is to have far fewer people,
+I want to ask you a really hard question. Almost all of this that is going on, that is man-made, if it is man-caused, is because there are so many of us trying to lead such an industrial, modern life. The answer, if there is one, to reversing that is to have far fewer people-
 
 [01:09:40] Whitley Strieber:  
 Far fewer children. Yeah.
@@ -642,24 +640,22 @@ Now, there are various ways to reduce the population. Birth control being, I sup
 It will. Absolutely. Nature's going to do it if we don't do it. There's no question about that, I don't think, at this point.
 
 [01:10:24] Art Bell:  
-So then, if Whitley Strieber were the population control czar, and you could literally order anything to happen you wanted to order. What would you do?
+So then, if Whitley Strieber were the population control czar, and you could literally order anything to happen you wanted to order, what would you do?
 
 [01:10:35] Whitley Strieber:  
-I'd have to say one-child families,
+I'd have to say one-child families.
 
 [01:10:38] Art Bell:  
-Worldwide,
+Worldwide?
 
 [01:10:38] Whitley Strieber:  
-Worldwide. Yeah, and then in in two generations, we'd be we'd be out of the woods. You add to that thing, you know, it's little realized, but the human beings, the human species, has done a tremendous job of environmental conservation since the seventies. But that's why we don't have an oil crisis anymore, for example, because we are becoming much much more efficient. It's I wouldn't say that the that that our record is all that bad.
+Worldwide. Yeah, and then in two generations, we'd be out of the woods. You add to that thing, you know, it's little realized, but the human beings, the human species, has done a tremendous job of environmental conservation since the '70s. But that's why we don't have an oil crisis anymore, for example, because we are becoming much, much more efficient. It's- I wouldn't say that our record is all that bad.
 
 [01:11:11] Art Bell:  
-No, we actually we've done pretty well, Whitley. But take we have
+No, we actually we've done pretty well, Whitley. But take- we have-
 
 [01:11:14] Whitley Strieber:  
-Yeah, yeah,
-
-But not well enough because there's just too many of them.
+Yeah, yeah, but not well enough because there's just too many of them.
 
 [01:11:17] Art Bell:  
 Take a trip to Bangkok, for example.
@@ -689,13 +685,10 @@ Yes.
 And so, if it is true then that we are changing our climate from what we're putting in the air, as the third world tries to come to where we are, it's going to stop, Whitley.
 
 [01:12:12] Whitley Strieber:  
-It. That's correct. It will stop. It will not. We will not make it the way it's going right now. It has to change. And the probability is that we're going to see the the that nature will make those changes for us to some extent. I don't know how great that will be. Hopefully, we won't get into one of these situations where the whole system just snaps on us.
-
-[01:12:34] Whitley Strieber:  
-But that there will be a series of, let's put it this way, things like the Larsen Ice Shelf, which, if there was ever an early warning when this thing goes, that will be a very significant early warning. I think. I hope. Unfortunately, if it doesn't have any immediate effect on people's lives, they'll just. I'm afraid that they'll simply decide. Well, then I guess we don't need the Antarctic. It doesn't matter.
+It- that's correct. It will stop. It will not. We will not make it the way it's going right now. It has to change. And the probability is that we're going to see that nature will make those changes for us to some extent. I don't know how great that will be. Hopefully, we won't get into one of these situations where the whole system just snaps on us. But that there will be a series of, let's put it this way, things like the Larsen Ice Shelf, which, if there was ever an early warning when this thing goes, that will be a very significant early warning. I think. I hope. Unfortunately, if it doesn't have any immediate effect on people's lives, they'll just- I'm afraid that they'll simply decide, "Well, then I guess we don't need the Antarctic. It doesn't matter."
 
 [01:13:01] Art Bell:  
-Yeah, it's like people will say, "Well, so what?" Now there was a scientist. I think it was about a year ago who went to the Antarctic. I think you may have even mentioned his name, and he was saying all kinds. He was saying, "Oh my God, this is a tragedy. You should see what's occurring. The deep fissures. It's getting ready to go. The entire ice shelf is going to go." And people heard it and they went, "Wow," and then sort of forgot it.
+Yeah, it's like people will say, "Well, so what?" Now there was a scientist, I think it was about a year ago, who went to the Antarctic. I think you may have even mentioned his name, and he was saying all kinds. He was saying, "Oh my God, this is a tragedy. You should see what's occurring. The deep fissures. It's getting ready to go. The entire ice shelf is going to go." And people heard it and they went, "Wow," and then sort of forgot it.
 
 [01:13:27] Whitley Strieber:  
 I was down in Auckland, New Zealand, in 1989, and everyone in Auckland, the city, was complaining that the U.S. Air Force was using the the local airport so extensively day and night that that it was causing disruptions and a lot of noise, and they were protesting to the government about it. And I have had members of my family in the Air Force, and I had very little trouble finding out what was going on. And it turned out that they were doing supply missions to to bases in the Antarctic that were observing the ice. And the the situation with the Larsen Ice Shelf is only just. me, but it's the tip of the iceberg. There's a lot more wrong down there. There's, for example, we have to differentiate between ice shelves and ice sheets. The sheets are not now floating; they are on land. And one of the things that apparently happens to glaciers is that they get a material under them, between the glacier and the and the surface it's on. That's a kind of a almost like the consistency of a snow cone would be. You know, in other words, it's not it's not completely melted, and then the whole thing suddenly slides into the sea. And this is a this is can be a sudden process, and there's a substantial amount of evidence that that type of material is appearing under certain glaciers and and parts of the ice sheet in Antarctica. Now, if that happens, we're gonna we're gonna we're gonna feel it. I mean, that will be an environmental catastrophe that people will be able to feel because it will cause a change in sea levels. And you can have a situation very easily where something like that causes a change in sea levels of five or six inches, average worldwide. But then, when you have a storm surge, you'll find out that areas of the planet that have not flooded in living memory will be substantially flooded because of that that rise in sea level.
@@ -704,13 +697,13 @@ I was down in Auckland, New Zealand, in 1989, and everyone in Auckland, the city
 Is it possible that something can occur fairly rapidly? Because you know we're mortal beings.
 
 [01:15:50] Whitley Strieber:  
-There's no question about that. I don't think
+There's no question about that. I don't think-
 
 [01:15:51] Art Bell:  
 We're mortal beings, and unless we see rapid change in our lifetimes, something fairly dramatic.
 
 [01:15:57] Whitley Strieber:  
-Hopefully, it will be something dramatic, fairly dramatic, but not so dramatic that it kills a lot of people. That's what I'm hoping we will see enough to to sober us up and realize, make us realize that we have to start instead of just looking to the next year or two years or five years. We have to start planning for the next generation or the next few generations because mankind is. I mean, we're worth keeping. I think.
+Hopefully, it will be something dramatic, fairly dramatic, but not so dramatic that it kills a lot of people. That's what I'm hoping we will see enough to sober us up and realize, make us realize that we have to start instead of just looking to the next year or two years or five years. We have to start planning for the next generation or the next few generations because mankind is. I mean, we're worth keeping. I think.
 
 [01:16:26] Art Bell:  
 I hope so. We look at the the animal mutilations and that may seem like quite a jump, but let me give you what I think is the best theory regarding them. Linda Moulton Howe reports on them all the time: surgical cuts, reproductive organs taken out with surgical precision, and other parts of animals. Speculation: our military is doing it. I think that's baloney. They can get all the cows they need. They don't need to sneak into some farmer's field in the middle of the night. Best speculation about why it might be going on is that if there are others, they are doing this to environmentally monitor us.
@@ -731,61 +724,55 @@ Right.
 And obviously, somebody is looking for something, and it obviously-I agree with you completely. What a ridiculous thing for the military to go sneaking out in the middle of the night to do this when they could just buy the cattle now easily.
 
 [01:17:37] Art Bell:  
-Now there have
+Now there have-
 
 [01:17:38] Whitley Strieber:  
-They even have them donated by simply asking the ranchers and saying it's necessary for the national.
+Or even have them donated by simply asking the ranchers and saying it was necessary for the national-
 
 [01:17:42] Art Bell:  
 Now there have been reports, Whitley, of helicopters in these areas either responding to what's happening because there is something in the air, some object in the air, or we know about it and it's being done with our cooperation.
 
 [01:17:59] Whitley Strieber:  
-Well, I've had the impression for some time that there's a level of cooperation between the government and something else out there, but whatever that something else is, it's so secretive, and so unwilling to interrupt the flow of human life or human culture that it it may be monitoring us, but it's not helping us because it doesn't give us enough information about why it's monitoring us. If there's some kind of a problem, why don't they tell us what it is so we can try to correct it instead of sitting back and monitoring affairs and and leaving us in the dark about what the cattle mutilations are.
+Well, I've had the impression for some time that there's a level of cooperation between the government and something else out there, but whatever that something else is, it's so secretive, and so unwilling to interrupt the flow of human life or human culture that it may be monitoring us, but it's not helping us because it doesn't give us enough information about why it's monitoring us. If there's some kind of a problem, why don't they tell us what it is so we can try to correct it instead of sitting back and monitoring affairs and leaving us in the dark about what the cattle mutilations are?
 
 [01:18:37] Art Bell:  
 Boy, I wish I had those answers.
 
 [01:18:39] Whitley Strieber:  
-Yeah, my the greatest frustration of my life is having lived as I have for ten years, with the certain knowledge that something is happening that is extremely unusual in this area and shows every evidence of pointing towards some kind of critical environmental problem or problem with the human species or something that we don't understand and that it won't tell us.
+Yeah, my- the greatest frustration of my life is having lived as I have for 10 years, with the certain knowledge that something is happening that is extremely unusual in this area and shows every evidence of pointing towards some kind of critical environmental problem or problem with the human species or something that we don't understand and that it won't tell us.
 
 [01:19:08] Art Bell:  
-Well, then you can imagine two scenarios: one that they are our friends and they will step in at the appropriate moment when an asteroid threatens to end all life or when when we threaten to end it by our own actions, and they will step in and somehow assist us; or that they are simply waiting, using the old Star Trek non-intervention policy, knowing that we are about to destroy ourselves, monitoring cattle and so forth, so they might know when that will occur, and then once we're all gone, well, here lies this sterile planet, ready for occupation.
+Well, then you can imagine two scenarios: one that they are our friends and they will step in at the appropriate moment when an asteroid threatens to end all life or when we threaten to end it by our own actions, and they will step in and somehow assist us; or that they are simply waiting, using the old Star Trek non-intervention policy, knowing that we are about to destroy ourselves, monitoring cattle and so forth, so they might know when that will occur, and then once we're all gone, well, here lies this sterile planet, ready for occupation.
 
 [01:19:45] Whitley Strieber:  
-I think if they were going to step in to help us with regard to the population crisis, it would have happened a hundred years ago, and it didn't, and therefore, because we're past the point of no return on the population crisis, I don't think. I don't think any stepping in right now would help.
+I think if they were going to step in to help us with regard to the population crisis, it would have happened 100 years ago, and it didn't, and therefore, because we're past the point of no return on the population crisis, I don't think any stepping in right now would help.
 
 [01:20:03] Art Bell:  
-So if anybody if anybody did essentially come forward and say hi, I'm from Alpha Centauri and I'm here to help you, we should regard it as the government makes that statement.
+So if anybody did essentially come forward and say, "Hi, I'm from Alpha Centauri and I'm here to help you," we should regard it as the government makes that statement.
 
 [01:20:14] Whitley Strieber:  
-I wonder if it's. I wonder if how people would really respond to that. I was on a, when I was on my author tour for *The Secret School* last month. Which incidentally, to those who watch my website, it's the explanation as to why nothing has changed in a month. I have been very busy. I was put on a Christian broadcasting station.
+I wonder if it's- I wonder if how people would really respond to that. I was on a- when I was on my author tour for *The Secret School* last month, which, incidentally, to those who watch my website, it's the explanation as to why nothing has changed in a month. I have been very busy. I was put on a Christian broadcasting station.
 
 [01:20:34] Art Bell:  
 Oh yes.
 
 [01:20:35] Whitley Strieber:  
-And I was on a Nash. It was a Christian network of some kind. I don't know which one. And the amount of screaming, the the phone lines opened up like a like like like blasts from a shotgun.
+And I was on a national- it was a Christian network of some kind. I don't know which one. And the amount of screaming, the phone lines opened up like blasts from a shotgun.
 
 [01:20:51] Art Bell:  
 All at you, I'm sure.
 
 [01:20:52] Whitley Strieber:  
-Oh, there were people screaming that the that the broadcaster should be taken off the air for even having me on the station
+Oh, there were people screaming that the broadcaster should be taken off the air for even having me on the station.
 
 [01:21:00] Art Bell:  
 Is that so?
 
 [01:21:02] Whitley Strieber:  
-I mean the the fear and the hate, the fear that I was somehow or another in league with demons. It was just it was primitive. It was like going back to the Middle Ages.
-
-[01:21:13] Art Bell:  
-And
-
-[01:21:14] Whitley Strieber:  
-I'm telling you, if someone from Alpha Centauri showed up, there'd be a lot of people who would react to anything they said as being the word of of the devil and to be ignored and opposed at all costs.
+I mean, the fear and the hate, the fear that I was somehow or another in league with demons. It was just- it was primitive. It was like going back to the Middle Ages. And I'm telling you, if someone from Alpha Centauri showed up, there'd be a lot of people who would react to anything they said as being the word of the devil and to be ignored and opposed at all costs.
 
 [01:21:27] Art Bell:  
-Well, I'm I've always been certain, you know, like in the old Earth, *The Day the Earth Stood Still* when the the saucer came down and the door opened and the little whatever it is comes out.
+Well, I'm- I've always been certain, you know, like in the old Earth, *The Day the Earth Stood Still* when the saucer came down and the door opened and the little whatever it is comes out.
 
 [01:21:39] Whitley Strieber:  
 Who comes out?
@@ -797,28 +784,28 @@ Oh, they'd fill them full of so much lead, Whitley. You couldn't put enough mili
 On the other hand, everywhere I went on my author tour, there was one thing that was consistent: in crowd after crowd, as I gave lectures, they were all full of Art Bell fans. So we there's another side to the coin. I mean, and those people would listen; they would all listen.
 
 [01:22:13] Art Bell:  
-They would,
+They would.
 
 [01:22:14] Whitley Strieber:  
 Yeah.
 
 [01:22:14] Art Bell:  
-But we we are a minority. I'm sorry to say, we really are, and like
+But we are a minority. I'm sorry to say, we really are.
 
 [01:22:19] Whitley Strieber:  
-So a large minority.
+I think so, a large minority.
 
 [01:22:20] Art Bell:  
-Look, when I open my phone lines, even though we're not obviously not Christian oriented, you'll get some of the same thing: that what you're dealing with is the devil, and the doors you're opening are going to lead to our doom, and so you're sort of the leader of the pack, Whitley. That's the way some of the religious right definitely regards you. What do you say to them?
+And look, when I open my phone lines, even though we're not obviously not Christian oriented, you'll get some of the same thing: that what you're dealing with is the devil, and the doors you're opening are going to lead to our doom, and so you're sort of the leader of the pack, Whitley. That's the way some of the religious right definitely regards you. What do you say to them?
 
 [01:22:44] Whitley Strieber:  
-Well, that that the biblical paradigm came from a time when we knew mankind knew very little about the real size of the universe. Now we know more, and if God created only men, demons, and angels, then what is the explanation for all of the extra stuff that He created? Do you know that there are in the known universe there are in excess of ten billion stars for every human creature on this planet. And now, why would all of that be necessary, just to create this small little species on one planet?
+Well, that the biblical paradigm came from a time when we knew- mankind knew very little about the real size of the universe. Now we know more, and if God created only men, demons, and angels, then what is the explanation for all of the extra stuff that He created? Do you know that there are in the known universe there are in excess of 10 billion stars for every human creature on this planet? And now, why would all of that be necessary, just to create this small little species on one planet?
 
 [01:23:28] Art Bell:  
-Well, it's not. But we're very we're very egocentric, and we want to consider ourselves the center of the universe. And yet, if you look at the Earth, for example, with regard to its placement, we're in the suburbs out here. I mean, you you've got to look real hard to see where the Earth is compared to where most of the planetary action. Yes, we're in the serious suburbs, Whitley.
+Well, it's not. But we're very egocentric, and we want to consider ourselves the center of the universe. And yet, if you look at the Earth, for example, with regard to its placement, we're in the suburbs out here. I mean, you've got to look real hard to see where the Earth is compared to where most of the planetary action is. We're in the serious suburbs, Whitley.
 
 [01:23:50] Whitley Strieber:  
-We're rare. That that is quite clear from the fact that, for example, people we think of. Well, there must be billions and billions of Earth-like planets out there, and there probably are. But at the same time, in order for a planet like ours to to bear life, it has to have a moon in counter rotation around it. This is a a life-bearing machine.
+We're rare. That is quite clear from the fact that, for example, people we think of. Well, there must be billions and billions of Earth-like planets out there, and there probably are. But at the same time, in order for a planet like ours to bear life, it has to have a moon in counter-rotation around it. This is a life-bearing machine.
 
 [01:24:19] Art Bell:  
 All right, Whitley, hold it there. We're at the top of the hour. When we come back, we will open the phone lines. My guest is Whitley Strieber. Stay right where you are.
@@ -836,16 +823,16 @@ Good.
 So I don't I don't say that it's impossible, but at the moment we have never unleashed any unknown bacteria when we've taken those cores out from from very deep ice, so hopefully that won't happen.
 
 [01:27:49] Art Bell:  
-But they have found, have they not, Whitley, animals with, as you put it earlier, greenery still in their digestive systems.
+But they have found, have they not, Whitley, animals with, as you put it earlier, greenery still in their digestive systems?
 
 [01:27:57] Whitley Strieber:  
-Oh yes. Now that's a different story. There's, it's very clear that around 10,500 BC there was a an unusual event on this planet that that caused the the sudden freezing of areas that in what is now the the tundra in in Siberia and Alaska the that areas that have never subsequently been unfrozen and that were temperate when the freeze took place. Graham Hancock's book, *Fingerprints of the Gods*, goes into this in great detail. And a book by Rand and Rose Flem-Ath-I forget the title of the book-also discusses this. This whole subject of what happened back then, and their theory is that that the that something changed on whether it was an impact or what it was that caused it, that caused the planet to actually shift the the the crust of the Earth Earth to change position, to move about basically to to move south about two thousand miles, bringing all of the ice that had been under the North Pole to the South and taking the a big portion of the Antarctic continent under the South Pole and causing it to become covered with ice. And at that point, the ice that had been under the North Pole was now at about the latitude of Wisconsin and and Central Canada. All melted.
+Oh yes. Now that's a different story. There's, it's very clear that around 10,500 BC there was an unusual event on this planet that caused the sudden freezing of areas in what is now the tundra in Siberia and Alaska, areas that have never subsequently been unfrozen and that were temperate when the freeze took place. Graham Hancock's book, *Fingerprints of the Gods*, goes into this in great detail. And a book by Rand and Rose Flem-Ath, I forget the title of the book, also discusses this whole subject of what happened back then. And their theory is that something changed, whether it was an impact or what it was that caused it, that caused the planet to actually shift, the crust of the Earth to change position, to move about, basically to move south about 2,000 miles, bringing all of the ice that had been under the North Pole to the South and taking a big portion of the Antarctic continent under the South Pole and causing it to become covered with ice. And at that point, the ice that had been under the North Pole was now at about the latitude of Wisconsin and Central Canada all melted.
 
 [01:29:42] Art Bell:  
-Temperate, yeah,
+Temperate.
 
 [01:29:43] Whitley Strieber:  
-And and then remelted on the North Pole. The trouble is with this theory is that there doesn't seem to have been enough time. I mean, it seems like the remelting of the polar ice would have been much slower than that, and it would still be the process would still be going on, but something something happened back then that did kill a great number of animals in in that area. Absolutely, and left it permanently cold.
+Yeah. And then remelted on the North Pole. The trouble is with this theory is that there doesn't seem to have been enough time. I mean, it seems like the remelting of the polar ice would have been much slower than that, and it would still be- the process would still be going on, but something happened back then that did kill a great number of animals in that area, absolutely, and left it permanently cold.
 
 [01:30:13] Art Bell:  
 So it can happen very quickly. All right, to the phones we go. Let's see what we get. First time caller line, you're on the air with Whitley Strieber. Hello.
@@ -860,28 +847,28 @@ I thank you.
 I had one thing to say. A while back, I took a in vitro chemistry course, and on in there, the professor talked about that there's a basic formula in nature itself that nature, whether it's radioactivity or or bacteria in a petri dish, there's a basic curve, and it's I think he called it the bell curve, where things grow geometrically to a point and then they stop or they or they severely diminish and taper off, and this is true throughout the course of any kind of scientific study. I'm sure Whitley,
 
 [01:31:07] Whitley Strieber:  
-That's right. It is true, and and it tells us that there is going to be a mechanism that reduces the human population at some point when we trip that wire wherever
+That's right. It is true, and it tells us that there is going to be a mechanism that reduces the human population at some point when we trip that wire, wherever it is.
 
 [01:31:17] Caller 1:  
-It is. Yes, and one thing this professor said was that we are right there at that kind of point of no return, kind of diminishing return point where all of a sudden major changes come about. I mean, I'm talking like 15 to 25 years, and and that's what the professor said.
+Yes, and one thing this professor said was that we are right there at that kind of point of no return, kind of diminishing return point where all of a sudden major changes come about. I mean, I'm talking like 15 to 25 years, and that's what the professor said.
 
 [01:31:36] Art Bell:  
-Well, I happen to agree with your professor, and I bet Whitley does too. I'll tell you something. I think that it is our job to be spiritually enough aware enough to understand this, and we are the only intelligent, truly intelligent creatures on the face of the globe. And if we cannot correct it, then nature is going to take its course. Hey, Whitley?
+Well, I happen to agree with your professor, and I bet Whitley does too. I'll tell you something. I think that it is our job to be spiritually enough aware enough to understand this, and we are the only intelligent, truly intelligent creatures on the face of the globe. And if we cannot correct it, then nature is going to take its course. Eh, Whitley?
 
 [01:32:04] Whitley Strieber:  
-That's correct. I'm sure that's true. I feel that with the what's happening to the Larsen Ice Shelf, we're having an early warning of the way nature will take its course. You know, it was an interesting thing that I forgotten to mention earlier in the show that I wrote about in a book I published in 1988 called *Transformation*, the second of my books about close encounter.
+That's correct. I'm sure that's true. I feel that with what's happening to the Larsen Ice Shelf, we're having an early warning of the way nature will take its course. You know, it was an interesting thing that I forgot to mention earlier in the show that I wrote about in a book I published in 1988 called *Transformation*, the second of my books about close encounter.
 
 [01:32:28] Art Bell:  
 You sent me a copy of it.
 
 [01:32:29] Whitley Strieber:  
-Yeah, about the Fatima letter, the letter that was allegedly left by a letter of predictions that was opened by Pope John XXIII in 1960.
+Yeah, about the Fatima letter, the letter that was allegedly left by- a letter of predictions that was opened by Pope John XXIII in 1960.
 
 [01:32:42] Art Bell:  
 Right.
 
 [01:32:42] Whitley Strieber:  
-It was supposed to have been made public at the time. Was never made public. In fact, in 1987, the church denied that the letter had ever even existed. And yet, back in 1959 and 1960, there was great interest in in in its opening and plenty of news stories to the effect that it had been opened, and the decision was made not to release the contents. I heard in 1987 from a actually it was I thought it was a a man, but I subsequently remembered and looked in my old records more clearly. It was a woman who was connected with the church hierarchy, who had was in a position to know what the contents of the letter were, and told me that they had predicted the letter had predicted that there would be inundations and floods throughout the earth between starting in 1994, and that that the peak would begin to be reached in 1997. Interestingly enough, the the in the past couple of years, in 1995, for example, 46 million people worldwide experienced floods. There were so many floods on this planet, and and and if you look just in the past few months, in 1996, in the Pacific Northwest, there have been tremendous floods again. In and now we have this suggestion that the that the Antarctic could be becoming profoundly unstable. It might be that there's something in that prophecy.
+It was supposed to have been made public at the time. Was never made public. In fact, in 1987, the church denied that the letter had ever even existed. And yet, back in 1959 and 1960, there was great interest in its opening and plenty of news stories to the effect that it had been opened, and the decision was made not to release the contents. I heard in 1987 from a- actually it was- I thought it was a man, but I subsequently remembered and looked in my old records more clearly. It was a woman who was connected with the church hierarchy, who had- was in a position to know what the contents of the letter were, and told me that they had predicted- the letter had predicted that there would be inundations and floods throughout the earth between- starting in 1994, and that the peak would begin to be reached in 1997. Interestingly enough, in the past couple of years, in 1995, for example, 46 million people worldwide experienced floods. There were so many floods on this planet, and if you look just in the past few months, in 1996, in the Pacific Northwest, there have been tremendous floods again. In- and now we have this suggestion that the Antarctic could be becoming profoundly unstable. It might be that there's something in that prophecy.
 
 [01:34:27] Art Bell:  
 Well, I'm not a weatherman. I haven't studied it, but I know we're going to have a terrible hurricane season coming up, and I just know that. As I know, it's going to be a very and has been so far a very difficult winter, as you pointed out. Horrendous flooding in the Northwest, and in fact, worldwide. Some of the pictures from Europe are amazing. Were amazing photographs.
@@ -889,11 +876,8 @@ Well, I'm not a weatherman. I haven't studied it, but I know we're going to have
 [01:34:52] Whitley Strieber:  
 Absolutely terrible weather.
 
-[01:34:54] Whitley Strieber:  
-Yeah,
-
 [01:34:54] Art Bell:  
-I agree. All right, back to the phones. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hi,
+Yeah, I agree. All right, back to the phones. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [01:35:00] Caller 2 (Rick):  
 Art. This is Rick in Cleveland.
@@ -905,7 +889,7 @@ How you doing?
 Pretty good. I wanted to say hi to you both, you and Whitley from the Grassy Knoll here on AOL.
 
 [01:35:07] Art Bell:  
-All right,
+All right.
 
 [01:35:08] Caller 2 (Rick):  
 Calling from. I'm wondering, what do you think it would take to actually mount a real effort to stop one of these killer asteroids. I mean, how many weeks' notice do we need?
@@ -929,25 +913,25 @@ Wouldn't we irradiate all of that material? Some of which would still be pretty 
 We would. We could easily create a much worse situation doing that. That's correct. Quite correct.
 
 [01:37:09] Art Bell:  
-All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi,
+All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [01:37:13] Caller 3:  
 How you doing, Art?
 
 [01:37:14] Art Bell:  
-All right,
+All right.
 
 [01:37:15] Caller 3:  
-Whitley, you talking a while ago about the Christian program that said you was a Satanist because you was involved
-
-[01:37:27] Whitley Strieber:  
-With?
+Whitley, you talking a while ago about the Christian program that said you was a Satanist because you was involved with-
 
 [01:37:27] Art Bell:  
 Yes.
 
-[01:37:28] Caller 3:  
-Yes. Okay. They did the the the broadcaster didn't say that, but some of his listeners certainly did. Okay, well, see, I was formerly in the occult very seriously, and some of the things that I had involved with, I can say this that you know, with certain things that you're involved with, that a lot of people look at it like sacrifice and all that. That's there's that's part of Satanism.
+[01:37:28] Whitley Strieber:  
+Yes. Okay. They did- the broadcaster didn't say that, but some of his listeners certainly did.
+
+[01:37:34] Caller 3:  
+Okay, well, see, I was formerly in the occult very seriously, and some of the things that I had involved with, I can say this that you know, with certain things that you're involved with, that a lot of people look at it like sacrifice and all that. That's- there's- that's part of Satanism.
 
 [01:37:52] Art Bell:  
 Oh, Whitley, you haven't been sacrificing people, have you?
@@ -956,10 +940,10 @@ Oh, Whitley, you haven't been sacrificing people, have you?
 I haven't. I have no interest in that at all. I'm not.
 
 [01:37:57] Art Bell:  
-No,
+No.
 
 [01:37:58] Whitley Strieber:  
-I've never been involved.
+I've never been involved in that.
 
 [01:37:58] Art Bell:  
 All right, hey, caller. Judging from your accent, you're somewhere in the Bible Belt. Where are you?
@@ -971,79 +955,79 @@ Ohio.
 Ohio. Well, I don't know if Ohio is in the Bible Belt or not. You tell me.
 
 [01:38:09] Caller 3:  
-It's right in the southern tip of these forests between Kentucky and West Virginia.
+It's right in the southern tip on the borders between Kentucky and West Virginia.
 
 [01:38:13] Art Bell:  
-Well, what's your point about you were in the occult?
+Well, what's your point about it? You were in the occult.
 
-[01:38:16] Unknown Speaker 1:  
+[01:38:16] Caller 3:  
 Yeah.
 
 [01:38:16] Art Bell:  
 What does that got to do with?
 
 [01:38:18] Caller 3:  
-Okay, based on what they were saying, which I didn't get ear the program, so I don't. I'm not trying to say what they said about you because I don't see that you're a Satanist or anything. Because no, you know, just well once you've been in, you pretty much know what's going on with it. But on the other hand, the the occult, the word occult simply means mysterious or hidden.
+Okay, based on what they were saying, which I didn't get to hear the program, so I don't. I'm not trying to say what they said about you because I don't see that you're a Satanist or anything. Because no, you know, just well once you've been in, you pretty much know what's going on with it. But on the other hand, the occult, the word occult simply means mysterious or hidden.
 
 [01:38:43] Art Bell:  
 Yeah, that I know.
 
 [01:38:45] Caller 3:  
-Okay, the the hidden part of it. See, Satan doesn't want people to know exactly what he's doing. Okay, now how this gets into alien entities, I don't know if you've ever heard Ball, out of Texas. Okay, he's an archaeologist, and what he does is he he's got a lot of tapes and videos and stuff where he's actually come across, you know, some very interesting facts about which going to the Bible talks about the firmament around the heavens. Okay, and it's a two, it was a two-inch form of water that was what the firmament was, and the the occult side of it is from the point that you know when a when a person commits sin, art. I tell you something else too. I don't want to jump subject here, but
+Okay, the hidden part of it. See, Satan doesn't want people to know exactly what he's doing. Okay, now how this gets into alien entities, I don't know if you've ever heard of Dr. Carl Baugh, out of Texas. Okay, he's an archaeologist, and what he does is he's got a lot of tapes and videos and stuff where he's actually come across, you know, some very interesting facts about which going to the Bible talks about the firmament around the heavens. Okay, and it's a two, it was a two-inch form of water that was what the firmament was, and the occult side of it is from the point that you know when a person commits sin, Art- I'll tell you something else too. I don't want to jump the subject here, but-
 
 [01:39:48] Art Bell:  
-Well, I'm not. I'm not sure what you said in the first part, so don't jump to anything else until you explain to us what you're saying here.
+Well, I'm not sure what you said in the first part, so don't jump to anything else until you explain to us what you're saying here.
 
 [01:39:55] Caller 3:  
-Okay, here's what what comes down to. According to the Bible, which a lot of people in and out of, okay, the the point that Adam and Eve sinned. A lot of people look at that story as a symbolic story, but having been a former occultist, I know for a fact that Satan really hates the Bible message. All right, now there's a reason why.
+Okay, here's what it comes down to. According to the Bible, which a lot of people in and out of, okay, the point that Adam and Eve sinned. A lot of people look at that story as a symbolic story, but having been a former occultist, I know for a fact that Satan really hates the Bible message. All right, now there's a reason why.
 
 [01:40:20] Art Bell:  
-Are you are you a born again Christian, sir?
+Are you a born-again Christian, sir?
 
 [01:40:21] Caller 3:  
 I am now.
 
 [01:40:22] Art Bell:  
-I I sense that.
+I sense that.
 
 [01:40:24] Caller 3:  
-Okay, very very strong, and the reason why is because now, well, this is going to take me a long time. I don't want to take up much time, but
+Okay, very, very strong, and the reason why is because now, well, this is going to take me a long time. I don't want to take up much time, but-
 
 [01:40:33] Art Bell:  
-Well, you're not-you're not going to be able to because we're out of it. But Whitley, the thrust of that and the reason he was having a hard time saying what he was trying to say was because he was really saying you are. I mean, here's the man who wrote a book called *The Secret School*.
+Well, you're not going to be able to because we're out of it. But Whitley, the thrust of that and the reason he was having a hard time saying what he was trying to say was because he was really saying you are. I mean, here's the man who wrote a book called *The Secret School*.
 
 [01:40:51] Whitley Strieber:  
-Yes,
+Yes.
 
 [01:40:51] Art Bell:  
-And he was really trying to say and be-he was trying to be polite about it.
+And he was really trying to say and be- he was trying to be polite about it.
 
 [01:40:56] Whitley Strieber:  
 Be polite about it, yeah.
 
 [01:40:57] Art Bell:  
-That that you are dabbling in these areas.
+That you are dabbling in these areas.
 
 [01:41:01] Whitley Strieber:  
 Well, I don't know, Art. I hope I'm not.
 
 [01:41:04] Art Bell:  
-I know you've given thought-you've given thought to it, haven't you?
+I know you've given thought- you've given thought to it, haven't you?
 
 [01:41:07] Whitley Strieber:  
-Of course, I've given a great deal of thought to it. I mean, some of the some of the things, as I think I've said on this show before, that I have confronted in my in my close encounter experiences have seemed incredibly evil. I mean, I'll be best as plain as I can about that. On the other hand, there have been many aspects of it that have not seemed that way at all, and the net result of it is it all seems really different, but profoundly human in the sense that if you look at mankind, you don't you can't pick out people who are evil and people who are good. It's a mix. I mean, we're all in the gray area. We're good sometimes. Sometimes we do wrong. I mean, we just can't help it. And the close encounter experience reflects that. It's not a black or white deal at all? It's also in the gray area,
+Of course, I've given a great deal of thought to it. I mean, some of the things, as I think I've said on this show before, that I have confronted in my close encounter experiences have seemed incredibly evil. I mean, I'll be just as plain as I can about that. On the other hand, there have been many aspects of it that have not seemed that way at all, and the net result of it is it all seems really different, but profoundly human in the sense that if you look at mankind, you don't- you can't pick out people who are evil and people who are good. It's a mix. I mean, we're all in the gray area. We're good sometimes. Sometimes we do wrong. I mean, we just can't help it. And the close encounter experience reflects that. It's not a black or white deal at all. It's also in the gray area.
 
 [01:42:02] Art Bell:  
-Like most of life,
+Like most of life.
 
 [01:42:03] Whitley Strieber:  
 And like most of life, exactly. I wouldn't say that the biblical paradigm is impossible. I wouldn't discount it. I wouldn't discount anything, not before I really know what this close encounter experience is all about.
 
 [01:42:19] Art Bell:  
-I also don't discount it, Whitley, but I I'm loath to jump as so many fundamentalists seem to do to explaining anything that I cannot understand as of the devil.
+I also don't discount it, Whitley, but I'm loath to jump as so many fundamentalists seem to do to explaining anything that I cannot understand as of the devil.
 
 [01:42:33] Whitley Strieber:  
-Well, exactly. That was the other thing. If it's, I always ask people about that. I, you know, why wouldn't it be angelic? And why would you know? is a reason that in the Bible that when angels are depicted, they're fearsome and terrible, because they know the truth. And mankind, you know, Satanese says is is secretive, and we conceal our sins from ourselves. It could be that something that that looks terrifying to a sinner looks that way because it's good.
+Well, exactly. That was the other thing. If it's, I always ask people about that. I, you know, why wouldn't it be angelic? And why would- you know, there's a reason in the Bible that when angels are depicted, they're fearsome and terrible, because they know the truth. And mankind, you know, Satan says, is secretive, and we conceal our sins from ourselves. It could be that something that looks terrifying to a sinner looks that way because it's good.
 
 [01:43:12] Art Bell:  
 Yeah, it's a good point. West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
@@ -1061,19 +1045,16 @@ I'm in Seattle.
 Seattle, all right.
 
 [01:43:20] Caller 4:  
-And my question is, is that if a comet were to pass through the asteroid belts, whether it's within the planetary plane or not,
-
-[01:43:30] Art Bell:  
-Orbits, that kind of thing.
+And my question is, is that if a comet were to pass through the asteroid belt, whether it's within the planetary plane or not, perturbing orbits, that kind of thing.
 
 [01:43:32] Whitley Strieber:  
-It would certainly disturb a lot of asteroids and you know create a lot of Apollo asteroids. Comets, comets do pass through the asteroid belt routinely. I think, I think they all do.
+It would certainly disturb a lot of asteroids and you know create a lot of Apollo asteroids. Comets do pass through the asteroid belt routinely. I think they all do.
 
 [01:43:43] Art Bell:  
-Yes, and and and orbits are constantly getting perturbed a little bit. It only take one to get perturbed a little bit the wrong way and cross us, and a bad day at Black Rock. Listen, Whitley, hold on. We'll be right back. Bottom of the hour already from the High Desert. I'm Art Bell.
+Yes, and orbits are constantly getting perturbed a little bit. It'll only take one to get perturbed a little bit the wrong way and cross us, and a bad day at Black Rock. Listen, Whitley, hold on. We'll be right back. Bottom of the hour already from the High Desert. I'm Art Bell.
 
 [01:45:41] Art Bell:  
-My guest is Whitley Strieber, the guy from *The Secret School*. That's actually the title of his latest book. We'll get back to him in a moment. Well, all right. As the space shuttle grapples with Hubble to try and put in an upgrade, a very interesting occurrence, by the way, we are discussing all manner of things like asteroids, ones that might strike Earth, as will be depicted in the NBC movie coming up this Sunday and Monday, and the Larsen ice shelf in the Antarctic, which is about to crack and disintegrate and be no more, and the Ross ice Shelf, the big one, is not in that great shape either. So we're talking with Whitley Strieber back to the telephones, and we've got plenty of those first-time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
+My guest is Whitley Strieber, the guy from *The Secret School*. That's actually the title of his latest book. We'll get back to him in a moment. Well, all right. As the space shuttle grapples with Hubble to try and put in an upgrade, a very interesting occurrence, by the way, we are discussing all manner of things like asteroids, ones that might strike Earth, as will be depicted in the NBC movie coming up this Sunday and Monday, and the Larsen Ice Shelf in the Antarctic, which is about to crack and disintegrate and be no more, and the Ross Ice Shelf, the big one, is not in that great shape either. So we're talking with Whitley Strieber. Back to the telephones, and we've got plenty of those. First-time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
 
 [01:46:44] Caller 5:  
 Yeah, I'm. First of all, I have a question for you, Art.
@@ -1091,10 +1072,10 @@ Austin, Texas. Okay, yes, sir.
 Has this been possibly a topic for Major Ed Dames so far?
 
 [01:46:59] Art Bell:  
-Oh well, in a sense, yes. I mean,
+Oh well, in a sense, yes.
 
 [01:47:02] Caller 5:  
-Like this specific thing.
+I mean, like this specific thing.
 
 [01:47:03] Art Bell:  
 Not specifically, no.
@@ -1106,12 +1087,10 @@ Okay, he hasn't really investigated, or I.
 He's got a very great deal to say about the environment, and if you listen closely, not much of it is very different, really.
 
 [01:47:13] Caller 5:  
-Okay,
-
-And now to Whitley, is is it possible that I know you you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
+Okay. And now to Whitley, is it possible that I know you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
 
 [01:47:31] Whitley Strieber:  
-Oh yes, I think that's not possible, but it's probable. It's very likely because the you're talking. What's happening is that the the average temperature on the surface of the ice is rising, and that's it's not just rising on the Larsen Ice Shelf. It's rising on the whole Antarctic continent. And the the problem is that the we can sustain the loss of this relatively small four thousand six hundred square mile ice shelf with unknown but probably not disastrous environmental consequences.
+Oh yes, I think that's not possible, but it's probable. It's very likely because you're talking- what's happening is that the average temperature on the surface of the ice is rising, and that's it's not just rising on the Larsen Ice Shelf. It's rising on the whole Antarctic continent. And the problem is that we can sustain the loss of this relatively small 4,600-square-mile ice shelf with unknown but probably not disastrous environmental consequences.
 
 [01:48:10] Art Bell:  
 Small, but bearing in mind it's quite a bit bigger than, say, Rhode Island.
@@ -1123,46 +1102,49 @@ Well, it's bigger. It's as big as New England. I mean, it's big in that sense, b
 Right.
 
 [01:48:22] Whitley Strieber:  
-I mean, it's true that there could be it could turn out to be a trip an environmental tripwire and cause much more trouble than anyone expects. But the problem is that it is a symptom of a much bigger issue, and that these ice sheets that are attached to the continent itself are in danger of sliding into the sea. And if I think I misspoke myself earlier in the evening when I said that the melting of the of Antarctica would would inundate the would increase sea levels by two hundred feet, it's actually much larger than that. The melting of a third of the East Antarctic ice sheet would would would increase sea levels by one hundred and fifty feet. That was what that was. That's the correct statistic.
+I mean, it's true that there could be- it could turn out to be a trip- an environmental tripwire and cause much more trouble than anyone expects. But the problem is that it is a symptom of a much bigger issue, and that is that these ice sheets that are attached to the continent itself are in danger of sliding into the sea. And if I think I misspoke myself earlier in the evening when I said that the melting of the- of Antarctica would inundate the- would increase sea levels by 200 feet, it's actually much larger than that. The melting of a third of the East Antarctic ice sheet would increase sea levels by 150 feet. That was what that was. That's the correct statistic.
 
 [01:49:18] Art Bell:  
 Holy smokes!
 
 [01:49:20] Whitley Strieber:  
-And that's not the Larsen ice shelf is actually part of that area. And if if that does begin to to cave out into the sea, it's it's. I mean, the sheet begins to move into the sea. It's definitely going to be a big problem. I think it's really quite serious, and it's this is just a symptom. the The loss of the of the Larsen ice shelf means the Antarctic continent is in trouble, basically.
+And that's not- the Larsen Ice Shelf is actually part of that area. And if that does begin to calve out into the sea, it's- I mean, the sheet begins to move into the sea. It's definitely going to be a big problem. I think it's really quite serious, and it's this is just a symptom. The loss of the Larsen Ice Shelf means the Antarctic continent is in trouble, basically.
 
 [01:49:53] Art Bell:  
-Well, there's not a lot we can do, is there? I mean, you can say write your congressman, but it's going to happen, Whitley. It's not just the U.S. It's the world, and if we're having an effect, we're going to continue to have it. I'm not that naive. We're headed toward whatever is going to occur. So some people
+Well, there's not a lot we can do, is there? I mean, you can say write your congressman, but it's going to happen, Whitley. It's not just the U.S. It's the world, and if we're having an effect, we're going to continue to have it. I'm not that naive. We're headed toward whatever is going to occur. So some people might be tempted to say a change in human consciousness.
 
 [01:50:11] Whitley Strieber:  
-Might be tempted to say a change in human consciousness. I I, I wouldn't discount the mind of man yet. It's
+I wouldn't discount the mind of man yet.
 
 [01:50:18] Art Bell:  
-Very optimistic.
+It's very optimistic.
 
 [01:50:19] Whitley Strieber:  
-I am. I am fairly optimistic. I. I think that we're going to experience, we're going to experience more pressure, in the next fifty years than we ever have, in our history, because of the effect that we are having on our environment and because of all, kinds of other, factors. And we are going to respond to that, with an outburst of incredible creativity, because, as a species, I think on balance we want to live. And I mean, you. Right now, the the death wish of mankind is centered in, the continually the need to have an economy that is in continuous expansion, and we're changing that. We will not be in this kind of economy in fifty years. It will it will be different. There's no question in my mind about it.
+I am. I am fairly optimistic. I think that we're going to experience more pressure in the next 50 years than we ever have, in our history, because of the effect that we are having on our environment and because of all, kinds of other, factors. And we are going to respond to that, with an outburst of incredible creativity, because, as a species, I think on balance we want to live. And I mean, you. Right now, the the death wish of mankind is centered in, the continually the need to have an economy that is in continuous expansion, and we're changing that. We will not be in this kind of economy in 50 years. It will be different. There's no question in my mind about it.
 
 [01:51:15] Art Bell:  
-All right, Whitley. Wildcard Line, you're on the air with optimistic Whitley Strieber. Semi optimistic.
+All right, Whitley. Wildcard Line, you're on the air with optimistic Whitley Strieber.
+
+[01:51:20] Whitley Strieber:  
+Semi-optimistic.
 
 [01:51:21] Caller 6:  
-Hi, I heard an optimistic Whitley. It's a pleasure to talk to you. I have a two part question. Number one, Whitley, could you further elucidate on what you said earlier regarding your encounters, as far as you didn't know whether they were good or evil, or they were sometimes both, and would this, if I am by no means a fundamentalist, but if you take the postulate of the Bible, which is this war going on between these group, this this these sets of beings out there, would this have anything to do, perhaps, with? Might they have an interest in trying to change our consciousness or to stop that from happening? And does this make any sense with what you have observed from your own encounters?
+Hi, I heard an optimistic Whitley. It's a pleasure to talk to you. I have a two-part question. Number one, Whitley, could you further elucidate on what you said earlier regarding your encounters, as far as you didn't know whether they were good or evil, or they were sometimes both, and would this, if I am by no means a fundamentalist, but if you take the postulate of the Bible, which is this war going on between these group- these sets of beings out there, would this have anything to do, perhaps, with? Might they have an interest in trying to change our consciousness or to stop that from happening? And does this make any sense with what you have observed from your own encounters?
 
 [01:52:14] Whitley Strieber:  
-Okay, the answer, the short answer, is this: it does make a certain amount of sense. Truly, it does. There is an implication of some kind of a of a conflict almost about what to do about us. Well, to give you one simple example. There are UFO sightings and video made of UFOs every day all over the world. It's become a commonplace of life. Very little of it ends up on television. It's quite amazing what I get, though.
+Okay, the answer, the short answer, is this: it does make a certain amount of sense. Truly, it does. There is an implication of some kind of a conflict almost about what to do about us. Well, to give you one simple example. There are UFO sightings and video made of UFOs every day all over the world. It's become a commonplace of life. Very little of it ends up on television. It's quite amazing what I get, though.
 
 [01:52:47] Art Bell:  
-I wonder. I wonder why Whitley. Isn't that? I mean, because
+I wonder. I wonder why, Whitley.
 
 [01:52:51] Whitley Strieber:  
-We're in a culture of denial, and and I think it's it starts with the or it started back in the forties when the when the government elected to keep the the the whole business secret, and then the media latched onto that, and the intellectual community and the the educated people along with it, and there's now a commitment to that. That's an emotional commitment. It hasn't got anything to do with reality. I could prove, give me an hour on television, which I cannot, incidentally, get, and I could prove without question that UFOs are real. Absolutely, prove it.
+Isn't that- I mean, because we're in a culture of denial, and I think it's- it starts with the- or it started back in the '40s when the government elected to keep the whole business secret, and then the media latched onto that, and the intellectual community and the educated people along with it, and there's now a commitment to that. That's an emotional commitment. It hasn't got anything to do with reality. I could prove it. Give me an hour on television, which I cannot, incidentally, get, and I could prove without question that UFOs are real. Absolutely prove it.
 
 [01:53:32] Art Bell:  
-All right, but the
+All right.
 
 [01:53:33] Whitley Strieber:  
-Point I'm trying to make here is this: on the one hand, you have some part of this thing that is trying like heck, like like hell, to go public. On the other hand, you have the incredibly secretive side of it, which is the abductions and all of that.
+But the point I'm trying to make here is this: on the one hand, you have some part of this thing that is trying like heck, like hell, to go public. On the other hand, you have the incredibly secretive side of it, which is the abductions and all of that.
 
 [01:53:47] Art Bell:  
 Right?
@@ -1171,7 +1153,7 @@ Right?
 Are you looking at two different sets of aliens, or who are in conflict over what should be done here, or what are you looking at there? I don't know.
 
 [01:53:56] Art Bell:  
-I don't know. With respect to the word denial, Here's the facts, Art. The majority of the human race will react to a known impending mega catastrophe of any kind as follows. First, there will be massive denial. Then, as the reality builds to irrefutable proportions, overwhelming mass terror and panic. Unfortunately, most of us cannot even handle moderate change in existing paradigms, much less an event of this degree of magnitude. Darrell and Rancho Mirage agree.
+I don't know. With respect to the word denial, here's the facts, Art. The majority of the human race will react to a known impending mega catastrophe of any kind as follows. First, there will be massive denial. Then, as the reality builds to irrefutable proportions, overwhelming mass terror and panic. Unfortunately, most of us cannot even handle moderate change in existing paradigms, much less an event of this degree of magnitude. Darrell and Rancho Mirage agree.
 
 [01:54:30] Whitley Strieber:  
 I think he's right on the money. Although the, I think that the species would go through the same process that an individual goes through when they face their impending death, when they realize they're going to die, they get some terminal disease. The first thing is denial, and that would absolutely be how it started off. The second thing is a frantic effort to avoid it, and then there comes a surrender, a time of peace. I just went through this recently with a friend. The whole process, and that time of peace is a time of absolute miracles in a person's life as it comes to its conclusion.
@@ -1210,25 +1192,25 @@ I believe the title is *A State of Emergency*, and briefly, Sheen learns of the 
 Yes, I did know that.
 
 [01:57:42] Caller 7 (Peter):  
-Okay, and he has said that the messages of Fatima are more relevant now than they were when given. What is now what seventy plus years ago?
+Okay, and he has said that the messages of Fatima are more relevant now than they were when given. What is now, what, 70-plus years ago?
 
 [01:57:53] Whitley Strieber:  
-Yes,
+Yes.
 
 [01:57:54] Caller 7 (Peter):  
-And you're able to see if you go into the archives of *The New York Times* how they carried the story of the over seventy five thousand persons that witnessed the great miracle of the sun in October.
+And you're able to see if you go into the archives of *The New York Times* how they carried the story of the over 75,000 persons that witnessed the great miracle of the sun in October.
 
 [01:58:06] Whitley Strieber:  
-Oh yes, I've read those stories. I've even I even made it my business to do research into it at one point and thinking about writing a novel about it. And I met some people who were there who actually saw the incident, not the not the lady, but who were in the crowd of seventy five thousand. And in one case, I met a man who was thirty miles away had seen quite incredible things happening. So it was a remarkable, it was a truly amazing incident. I'll tell you another thing that's fascinating about it: an additional prediction was made in was revealed in 1923 to the effect that if the mankind saw an extraordinary light in the sky, that's part of the film. Well, that that would mean that the that the that the punishment there would be that there had been insufficient prayer and mankind had remained turned away from from from the good. That is to say, in a state of denial, and that there would be a war. Now, interestingly enough, in 1938, over Europe, there was such an unusual and extraordinary auroral display that was reported in newspapers worldwide. Subsequent to that, the the the series of events that led to World War II started just a few months later.
+Oh yes, I've read those stories. I've even- I even made it my business to do research into it at one point and thinking about writing a novel about it. And I met some people who were there who actually saw the incident, not the lady, but who were in the crowd of 75,000. And in one case, I met a man who was 30 miles away and had seen quite incredible things happening. So it was a remarkable, it was a truly amazing incident. I'll tell you another thing that's fascinating about it: an additional prediction was made in- was revealed in 1923 to the effect that if mankind saw an extraordinary light in the sky, that's part of the film. Well, that that would mean that the punishment there would be- that there had been insufficient prayer and mankind had remained turned away from the good. That is to say, in a state of denial, and that there would be a war. Now, interestingly enough, in 1938, over Europe, there was such an unusual and extraordinary auroral display that was reported in newspapers worldwide. Subsequent to that, the series of events that led to World War II started just a few months later.
 
 [01:59:40] Caller 7 (Peter):  
-The Atlas hit right afterwards. Right afterwards,
+The Atlas hit right afterwards. Right afterwards.
 
 [01:59:43] Whitley Strieber:  
 That's correct.
 
 [01:59:45] Caller 7 (Peter):  
-What I thought would be of interest, in light of the great discussion I've been listening to, is the following: We have through no one less than the Mother of Jesus Christ in those messages, to children who were, I believe, illiterate at the time, speaking to adults, courageously-if you know the story, Mr. Strieber-
+What I thought would be of interest, in light of the great discussion I've been listening to, is the following: We have through no one less than the Mother of Jesus Christ in those messages, to children who were, I believe, illiterate at the time, speaking to adults, courageously- if you know the story, Mr. Strieber-
 
 [02:00:11] Whitley Strieber:  
 You know, I certainly do-
@@ -1237,19 +1219,16 @@ You know, I certainly do-
 They were threatened with death, boiled in oil by the authorities in order to extract the messages. They withstood all of these threats and harassments and being disowned by their own loved ones. In at least one or two instances, there was heroic fortitude given from heaven, obviously working in those children. And I believe it only makes sense to take what they shared with us. It is our roadmap, as it were. And what is that? It is prayer, consecrating of oneself to the Virgin Mary's Immaculate Heart in order to be disposed to fulfill in each person's life that which God wants of them, and that will build the peace that she and this is very important, definitively stated will come. As you know, it was not a conditional promise. It was in the end, my Immaculate Heart will triumph, and there will be peace.
 
 [02:01:13] Art Bell:  
-All right, caller, thank you. Look, Whitley, here's what I want to say before you respond to that. Why Fatima? Why messages that are held in secret and read by popes, and the word has to leak out? If God wants us to know something really serious is going on. Well, why not make us all aware of it in in a way that God only God could?
+All right, caller, thank you. Look, Whitley, here's what I want to say before you respond to that. Why Fatima? Why messages that are held in secret and read by popes, and the word has to leak out? If God wants us to know something really serious is going on. Well, why not make us all aware of it in a way that God- only God could?
 
 [02:01:37] Whitley Strieber:  
-I agree completely. But but if mankind is here to make a choice, a free choice, then the the the question has to remain open. Well, otherwise we can't make a free choice.
+I agree completely. But if mankind is here to make a choice, a free choice, then the question has to remain open. Well, otherwise we can't make a free choice.
 
 [02:01:52] Art Bell:  
-Fine, then then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either you know, I'm giving you questions that I know you.
+Fine, then why Fatima? On the other side of the coin, why Fatima? In other words, why influence us at all if we are to be allowed to be our- the guides of our own destiny? Then why try and influence us with little hints hither and yon? Either you know, I'm giving you questions that I know you-
 
 [02:02:16] Whitley Strieber:  
-No, I agree with you completely.
-
-[02:02:18] Whitley Strieber:  
-I think that it's the same thing that happens in a in a in a when you have a life in the close encounter experience. You find yourself in a situation where you you always seem to learn the absolute minimum amount necessary to make you realize that that that that there is a way to do it that works. And I think that that the warnings that have that have been consistent, by the way, the from the Virgin, not only from Fatima but from dozens of of other apparitions, some of them equally well documented, have always been the same. That that that there must be a turning toward something. In other words, there must be prayer. And as he says, the dedication to the to the Blessed Virgin is is a part of that process. Certainly for some people. My response, by the way, to the to the issue of prayer is is this: that there's a very I was not interested in prayer before I had my started having close encounters, and I was driven to it by the fact that they were so overwhelming that there was just and so inexplicable. I was left with nothing else to do, and I mean I won't pretend be a person who has led a life of prayer, but I discovered something interesting about prayer: that if you let yourself, prayer becomes a a remarkable pleasure. It is not a chore at all if you open yourself to it. If you let it become a form of companionship, it's an amazing experience, absolutely amazing.
+No, I agree with you completely. I think that it's the same thing that happens in a- when you have a life in the close encounter experience. You find yourself in a situation where you always seem to learn the absolute minimum amount necessary to make you realize that there is a way to do it that works. And I think that the warnings that have been consistent, by the way, the from the Virgin, not only from Fatima but from dozens of other apparitions, some of them equally well documented, have always been the same. That there must be a turning toward something. In other words, there must be prayer. And as he says, the dedication to the Blessed Virgin is a part of that process. Certainly for some people. My response, by the way, to the issue of prayer is this: that there's a very- I was not interested in prayer before I had my- started having close encounters, and I was driven to it by the fact that they were so overwhelming that there was just and so inexplicable. I was left with nothing else to do, and I mean I won't pretend to be a person who has led a life of prayer, but I discovered something interesting about prayer: that if you let yourself, prayer becomes a remarkable pleasure. It is not a chore at all if you open yourself to it. If you let it become a form of companionship, it's an amazing experience, absolutely amazing.
 
 [02:04:10] Art Bell:  
 All right, Whitley, hold tight. The time just flies by, and Whitley's books, *Communion*, and so many others, the latest, *The Secret School*, available in bookstores nationwide. We will continue with Whitley in a moment.
