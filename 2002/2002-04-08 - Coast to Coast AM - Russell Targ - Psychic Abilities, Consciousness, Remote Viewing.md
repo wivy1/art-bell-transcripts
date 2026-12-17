@@ -575,7 +575,7 @@ Right.
 And in her published research, she's shown that the half receiving the prayers have much better outcome than the ones receiving no prayers.
 
 [00:58:17] Art Bell:  
-The results were incredible, actually. Those prayer tests just absolutely incredible. I mean, indisputable.
+The results were incredible, actually. Those prayer tests were just absolutely incredible. I mean, indisputable.
 
 [00:58:24] Russell Targ:  
 Very strong data. Published in prestigious medical journals.
@@ -857,7 +857,7 @@ Hold on, doctor. We'll be right back. I'm Art Bell, and this is Coast.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:00] Art Bell:  
-No, I really was not surprised by what the report we got from the doctor's daughter's room from two people. Not at all surprised. This may be the most powerful force in the entire universe. Thing is, we don't understand a lot about it yet. We really need to understand a whole lot more about what we're dealing with. A healing that seems a fairly safe avenue to pursue. But I'm telling you all, we're really into an area here that not too many of us know a whole lot about. We've got one person who does. He's on phone. He'll be right back. Well, as I said, doctor, this may be the most powerful force in the universe, in the world. I say the world, the universe, everywhere. It may be the single most powerful force in the end. I've contemplated that, and we know so very little about it. I mean, we your daughter, for example, and her studies and the other studies, and we know that it's real. We just we don't understand enough about it, and I worry about things like the law of unintended consequences. I've learned a lot about that one lately. Healing would be a fairly seem a fairly safer out to go, but if this is a power, then if it's like all other powers, it can be good. It can be used for good or perhaps some negative reason. Do you believe that to be true or untrue?
+No, I really was not surprised by what the report we got from the doctor's daughter's room from two people. Not at all surprised. This may be the most powerful force in the entire universe. Thing is, we don't understand a lot about it yet. We really need to understand a whole lot more about what we're dealing with. A healing that seems a fairly safe avenue to pursue. But I'm telling you all, we're really into an area here that not too many of us know a whole lot about. We've got one person who does. He's on phone. He'll be right back. Well, as I said, doctor, this may be the most powerful force in the universe, in the world. I say the world, the universe, everywhere. It may be the single most powerful force in the end. I've contemplated that, and we know so very little about it. I mean, we your daughter, for example, and her studies and the other studies, and we know that it's real. We just we don't understand enough about it, and I worry about things like the law of unintended consequences. I've learned a lot about that one lately. Healing would be a fairly seem a fairly safe route to go, but if this is a power, then if it's like all other powers, it can be good. It can be used for good or perhaps some negative reason. Do you believe that to be true or untrue?
 
 [01:26:32] Russell Targ:  
 Well, I think that with regard to the first thing you said, it's sensible to say that it's the most powerful force because it's a non-local force.
@@ -1196,7 +1196,7 @@ And he wrote a book that sold ten million copies because people are tremendously
 Ah, yes, indeed, a great hero. Well, I think that there were, I guess, in every war, there have been people incarcerated. Certainly in Vietnam, that was true for very long periods of time, isolated for very long periods of time. Inevitably, they came back with really, really interesting stories when you pinned them down about how they turned inward and how it saved them from otherwise a situation they could not have been saved from.
 
 [02:03:07] Russell Targ:  
-Yeah, the Russian writer Sharansky had a similar story. He wrote a book, his name I've forgotten, where he talked about being in the Gulag for a decade and came out a totally spiritual being, and is now living in Israel. But he was treated horribly and came out found in body and mind through what he had learned. He had been a Russian atheist, and he just learned to quiet his mind. And although his body was in a hole, his mind was in love.
+Yeah, the Russian writer Sharansky had a similar story. He wrote a book whose name I've forgotten, where he talked about being in the Gulag for a decade and came out a totally spiritual being, and is now living in Israel. But he was treated horribly and came out found in body and mind through what he had learned. He had been a Russian atheist, and he just learned to quiet his mind. And although his body was in a hole, his mind was in love.
 
 [02:03:41] Art Bell:  
 Yeah,
@@ -1646,7 +1646,25 @@ But the remote viewers in such a search for an individual would only be a portio
 That's right. You need to bring in many different. Remote viewing is a subset of psychic ability where you describe what's on your mental screen. There are many other things you can bring to bear.
 
 [02:42:17] Art Bell:  
-Otherwise, prayer. First time caller line, you're on the air with Dr. Targ. Hello. You talking to me? East of the Rockies, call toll-free 1-800-825-5033. No, I just had to... hold it, hold it. We're not allowed to give out last names on the air, so I had to. Oh, I'm sorry. I had to bleep that out. So give us your. I'm sorry. First name only.
+Otherwise, prayer. First time caller line, you're on the air with Dr. Targ.
+
+[02:42:21] Caller 15 (Bud):  
+Hello. You talking to me?
+
+[02:42:23] Art Bell:  
+East of the Rockies, call toll-free 1-800-825-5033. No, I just had to... hold it, hold it. We're not allowed to give out last names on the air, so I had to-
+
+[02:42:34] Caller 15 (Bud):  
+Oh, I'm sorry.
+
+[02:42:35] Art Bell:  
+I had to bleep that out. So give us your first name.
+
+[02:42:37] Caller 15 (Bud):  
+I'm sorry.
+
+[02:42:37] Art Bell:  
+First name only.
 
 [02:42:39] Caller 15 (Bud):  
 Okay, my name is Bud.
