@@ -1382,7 +1382,7 @@ And so again, these traits are starting to emerge, you know, in them as children
 [01:47:53] Art Bell:  
 All right, hold tight, Matthew. We're at the bottom of the hour. Oh, that's all ever so true, isn't it? From the high desert, in the middle of the night, I'm Art Bell. This is Coast to Coast AM, and you, my friend, are in the driver's seat.
 
-[01:48:10] Ross Mitchell:  
+[01:48:10] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [01:50:10] Ross Mitchell:  
@@ -1631,7 +1631,7 @@ And it's in their Time magazine article. And I said, take a phrase like that. Wh
 [02:09:27] Art Bell:  
 The very least that should have been in there is a reference to your work as a basis, you know, for what they were laying out. Absolutely. Hold on, top of the hour, we're going to go to the phones with Matthew Alper next.
 
-[02:09:44] Ross Mitchell:  
+[02:09:44] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.
 
 [02:11:51] Ross Mitchell:  
