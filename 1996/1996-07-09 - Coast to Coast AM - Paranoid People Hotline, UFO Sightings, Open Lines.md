@@ -2846,10 +2846,10 @@ Ah, well, this is West of the Rockies.
 Yes, it is.
 
 [02:08:39] Caller 37 (Ed):  
-Okay, ah, this is Ed in Finland, California,
+Okay, ah, this is Ed in Sunland, California.
 
 [02:08:43] Art Bell:  
-And Finland, California. Where is that?
+And Sunland, California. Where is that?
 
 [02:08:45] Caller 37 (Ed):  
 Ah, that's sort of between Glendale and the San Fernando Valley.
