@@ -83,7 +83,7 @@ Yeah.
 Okay.
 
 [00:10:58] Caller 2 (John):  
-Yeah. Anyway, he was in a car wreck, and there was two other grandchildren in the car with him, and there was one other grandchild that was hurt, but the one that was in the wreck, he got his belt went and tore ripped his aorta, and he only got about a little over half of his intestines left. But he told me a story without being without anybody saying anything to him about something that happened to him.
+Yeah. Anyway, he was in a car wreck, and there was two other grandchildren in the car with him, and there was one other grandchild that was hurt, but the one that was in the wreck, he got his seat belt went and tore- ripped his aorta, and he only got about a little over half of his intestines left. But he told me a story without anybody saying anything to him about something that happened to him.
 
 [00:11:31] Art Bell:  
 Which- what did he say?
@@ -353,7 +353,7 @@ And I mean, we've had experiences with them, and I tell you what, I hadn't thoug
 Fear, yeah, I understand. All right, well, listen, we've got a break here at the half hour. Open lines at the moment. I'm Art Bell, and coming up at the top of the hour, we've got Greg Bishop, and I believe, by the way, we've got a special prize, very prize, special witness for you coming up in tonight's show. You don't want to miss it.
 
 [00:23:10] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:51] Art Bell:  
 According to the India Daily, something wrong, an extreme disturbance in the Earth's core, and then, according to I believe it's Channel Nine News in Chicago, a foul and mysterious odor overhanging all of Chicago. Could there be a connection? Well, as I said at the top of the hour, Greg Bishop is going to be here, and he's going to be talking a whole lot about UFOs. And he is going to bring a surprise witness, a man who has never talked publicly before. Now, this might not happen, mind you. It might not happen, but I'm not even going to give his name right now. I want to be sure they want to give his name, that he wants to actually give his name. But as somebody who worked for the Air Force Office of Special Investigation, the OSI, and apparently specialized in disinformation, disinformation, this could potentially be very interesting. We shall see. Wildcard line, you're on the air. Hi.
@@ -452,7 +452,7 @@ Well, there would be a million things you could be disappointed in that they did
 And I had something else to say.
 
 [00:28:56] Art Bell:  
-Okay, but that that story alone, sir, would have consumed I don't know thirty minutes to even begin to tell it right.
+Okay, but that story alone, sir, would have consumed, I don't know, 30 minutes to even begin to tell it right.
 
 [00:29:02] Caller 10:  
 Yeah, I got something else to say. When you consider UFOs, I think we ought to consider them in the time frame that they happen. Like Roswell, you got to consider it in the day, 1948. Of course, they're going to lie about it. Of course, they're going to per se this myth, and they did a very good job, and that's why it was considered a myth.
@@ -542,7 +542,7 @@ Yeah.
 But I also wanted to point out that I believe it was in 2003, and MSNBC ran this program earlier in the week, probably because of the UFO: Seeing Is Believing on ABC. Bryant Gumbel did a very in-depth two-hour program on Roswell, and they gave a lot of different angles on Roswell and information from all sides, and left you, the viewer, to decide what you wanted to out of all that information. That's the best way to do it.
 
 [00:32:25] Art Bell:  
-Yeah, it's the best way to do it. I try and do the same thing here. In other words, I fully understand and represent to you that some of what you hear here is BS. There's no question about it. Some is not. Many times, what you hear on this program is reflected in headlines a week, a month, and a year later. Much of what you hear here, but on the other hand, some is BS, and you have to pick through it. I regard you as adults. You ought to be at this time of night, for the most part, and you can make your way through it and sort of accept what you will and reject what you will. First time caller line, you are on the air. Hello.
+Yeah, it's the best way to do it. I try and do the same thing here. In other words, I fully understand and represent to you that some of what you hear here is BS. There's no question about it. Some is not. Many times, what you hear on this program is reflected in headlines a week, a month, and a year later. Much of what you hear here, but on the other hand, some is BS, and you have to pick through it. I regard you as adults. You ought to be at this time of night, for the most part, and you can make your way through it and sort of accept what you will and reject what you will. First-time caller line, you are on the air. Hello.
 
 [00:33:03] Caller 12 (Louise):  
 Hello.
@@ -560,7 +560,7 @@ Yes, that would be me.
 I was holding for quite a while, but listen, it's a pleasure speaking with you. I called last week, and they gave me some shenanigan run around that you weren't there, but I heard you and I knew you were there, and I think they would just well. Anyway, that's irrelevant to the point.
 
 [00:33:23] Art Bell:  
-Well, you see,
+Well, you see -
 
 [00:33:24] Caller 12 (Louise):  
 I knew it was you, and that man told me it was some tomfoolery going on.
@@ -572,7 +572,7 @@ Oh my goodness, I don't know what man you're referring to. Now it could have bee
 I don't know, but I know it was you.
 
 [00:33:45] Art Bell:  
-Well, it’s me now. Anyway, the point is, it's
+Well, it’s me now. Anyway, the point is, it's -
 
 [00:33:47] Caller 12 (Louise):  
 Coast to Coast, Art Bell is the most. You're better than jam on my toast, Mr. Bell, because I just love you.
@@ -638,7 +638,7 @@ I see.
 I think that's nonsense.
 
 [00:35:42] Art Bell:  
-Well,
+Well -
 
 [00:35:42] Caller 12 (Louise):  
 They're going to penetrate us.
@@ -659,7 +659,7 @@ Hi, Art. This is Eric, truck driver cruising down I-90, and great state in Minne
 Yes, Eric.
 
 [00:36:09] Caller 13 (Eric):  
-Hey, I just wanted to let you know I'm from Northern California, and there's a mountain in Lake County, California. It's called Mount Konocti. Now, the weird thing about this mountain is it's an old, it's an extinct volcano. The strange thing is that they know it's hollow inside. Now, no one's been able to find the entrance to this volcano, and the thing that keeps my interest about this is that there was a couple scientists that were actually on this mountain looking for the entrance to it, and they had the permission of the owners of the land. Then all of a sudden, for no reason, they kicked them off the property, and they forbid anybody to look for the entrance to this mountain. And I thought it was kind of unusual.
+Hey, I just wanted to let you know I'm from Northern California, and there's a mountain in Lake County, California. It's called Mount Konocti. Now, the weird thing about this mountain is it's an old, it's an extinct volcano. The strange thing is that they know it's hollow inside. Now, no one's been able to find the entrance to this volcano, and the thing that piqued my interest about this is that there was a couple scientists that were actually on this mountain looking for the entrance to it, and they had the permission of the owners of the land. Then all of a sudden, for no reason, they kicked them off the property, and they forbid anybody to look for the entrance to this mountain. And I thought it was kind of unusual.
 
 [00:36:52] Art Bell:  
 Why do you think they might have done that?
@@ -830,10 +830,10 @@ All right. Listen, we don't have a lot of time. What's up?
 No, I was just my wide range of audience. You have great people. I was just curious as to your thoughts on cloning. I know mankind's been cloning themselves for millions of years.
 
 [00:43:05] Art Bell:  
-I know. Even right now, sir, you can get your cat cloned. What is it? What's the name of that guy? Well, anyway, it won't come to me. But for about fifty grand, or maybe even a discounted thirty grand now, I don't know, you can get your cat cloned-an exact, precise duplicate.
+I know. Even right now, sir, you can get your cat cloned. What is it? What's the name of that guy? Well, anyway, it won't come to me. But for about $50,000, or maybe even a discounted $30,000 now, I don't know, you can get your cat cloned - an exact, precise duplicate.
 
 [00:44:52] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:33] Art Bell:  
 Got a feeling that what you're going to hear tonight, ABC wouldn't dare put on the air. They wouldn't dare, or if they did, that would be the tenth show down the line. Tonight, Greg Bishop publishes and edits the Excluded Middle. It's a journal of UFOs, conspiracy, research, psychedelia, and new science. His reports, interviews, and features have appeared in several national publications. Greg has spoken publicly at various conferences and meetings, including most recently the first annual UFO Crash Retrieval Conference in Las Vegas and the Ancient Science and Modern Secrets Conference in December of 2004. He has also appeared on many radio and television and internet interview programs. For two years, he was host, engineer, and DJ for the Hungry Ghost, a radio show of interviews and music airing on Pirate FM station KBLT in Los Angeles. Pirate, huh? His current show, Radio. What is this, Misterioso? I guess can be heard on Sundays from 8 to 10 p.m. at `www.killradio.org`. That's another. I think that's another pirate operation. Matter of fact, we'll ask in a moment. Very interesting. In a moment, if you've never heard him on Coast to Coast AM, but you will in a moment. Greg Bishop, stay right there. By the way, about a million responses to my New Joisey caller, and that's the only way you're ever going to get that kind of caller message going out here, is open lines. You just simply take what comes. You don't screen it out. You don't edit it out because you never really know what you're going to get until you explore a little bit. So some of the more classic things that will ever happen on this kind of radio occur when you have truly open lines. Now, to my guest, Greg Bishop. This should be an interesting evening. Greg, welcome to the program.
@@ -863,7 +863,7 @@ KBLT went for I think three straight years until the FCC finally caught up with 
 Closed in, huh?
 
 [00:48:30] Greg Bishop:  
-Yeah, I know that you had a FM pirate, didn't you? When you were a teenager, I think.
+Yeah, I know that you had an FM pirate, didn't you? When you were a teenager, I think.
 
 [00:48:34] Art Bell:  
 Ah, actually, that was when I was in the United States Air Force, and the unfortunately, by the time I told that story, why the statute of limitations had long since expired, but yes, we did it. It was a long story, and it was a lot of fun. So there you are, Greg. You've been with the pirates, huh?
@@ -875,7 +875,7 @@ Yes. Yeah. It was quite interesting. I had a very late night show. I did intervi
 Oh, an offer she couldn't refuse.
 
 [00:49:22] Greg Bishop:  
-Yes, and she's written a book about it too, which is
+Yes, and she's written a book about it too, which is -
 
 [00:49:25] Art Bell:  
 Many people have. It's a remarkable thing. Uh huh. At any rate, you must have-I don't know-to be on pirate radio. It must mean that you had something to say that was not well, exactly mainstream, perhaps.
@@ -890,7 +890,7 @@ A total lack of responsibility.
 Yes, we never got called on anything. Really, it was-it was wonderful. That's kind of how kill radio is now because internet radio is pretty much the same thing.
 
 [00:50:05] Art Bell:  
-Well, I kind of-I follow the pirate community a little bit, so you know, I've always been interested. So
+Well, I kind of- I follow the pirate community a little bit, so you know, I've always been interested. So -
 
 [00:50:11] Greg Bishop:  
 I was surprised you knew that somebody was pirating our signal and sending it out in L.A. in the last-
@@ -980,7 +980,7 @@ And what Air Force? I'm sorry. What Air Force base?
 Kirtland Air Force Base.
 
 [00:54:24] Art Bell:  
-All right. Yes,
+All right. Yes.
 
 [00:54:25] Greg Bishop:  
 It's right- right borders Albuquerque.
@@ -1025,7 +1025,7 @@ Yeah, they walked out. I asked them, well, why would they do that? I mean, he sa
 Well, that would have been my initial guess, Greg. That it was something at Kirtland going on. I mean, hello, it's an Air Force base. Probably doing experimental things. Why wouldn't that be in Occam's razor? The very first conclusion anybody would come to?
 
 [00:58:05] Greg Bishop:  
-Well, because Bennewitz was, while he had this business, and he was very good at what he did, and he was a very good electrical physicist. A lot of people have said this. While he was, you know, very intelligent person, and
+Well, because Bennewitz was, while he had this business, and he was very good at what he did, and he was a very good electrical physicist. A lot of people have said this. While he was, you know, very intelligent person, and -
 
 [00:58:20] Art Bell:  
 He was claiming they were aliens.
@@ -1127,7 +1127,7 @@ His view and a few of the other researchers. Well, it's multifaceted. It seems l
 Hold on, Greg. We're at the bottom of the hour. My guest is Greg Bishop, and in very few moments, the man he was talking about, who I will not yet name, and we'll get down to cases in the nighttime. I'm Art Bell.
 
 [01:07:12] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:54] Art Bell:  
 It is this night with Greg Bishop and a kind of a surprise guest coming up in a moment. We'll sort of try to put what Greg is trying to say into some sort of logical order in a moment. Stay right there. Are you? Well, all right. Let's see if we can get to the bottom of what Greg is saying. His book is Project Beta. This might help. The Story of Paul Bennewitz, National Security, and the Creation of a Modern UFO Myth by Greg Bishop. All right, so Greg.
@@ -1139,7 +1139,7 @@ Yes.
 So that we can all understand what's going on here.
 
 [01:08:43] Greg Bishop:  
-You like me to summarize it?
+Would you like me to summarize it?
 
 [01:08:44] Art Bell:  
 If you could.
@@ -1160,7 +1160,7 @@ Was he of sound mind? I mean, you said he spent some time in a mental institutio
 No, he was single-minded that he thought there was an alien invasion imminent, and the government should do something about it.
 
 [01:09:55] Art Bell:  
-Yes,
+Yes.
 
 [01:09:56] Greg Bishop:  
 And the government did not try to dissuade him from this because they wanted to know intelligence specifically. They wanted to know what he knew, how he knew it, who he might be talking to, or who was listening to him, and what the you know how they could protect against that in the future. Because if you have somebody, just a regular citizen, albeit a fairly intelligent one, doing this, then just about anybody could, including who they were very concerned about, which was the Soviets at the time.
@@ -1277,13 +1277,13 @@ And-
 So here we've got a man who thought that there were aliens among us, as it were, and right in his backyard, and over the Air Force base that you were working for. And so, what did you tell him?
 
 [01:16:14] Richard Doty:  
-Well, we convinced him. We actually did. We had two. We had a two tier way of doing this. The first thing we did was we became very interested in everything he had. We wanted him to think that we were very very concerned with everything that he had. In fact, at some point later on, NSA became involved in this because they were extremely interested in some of the equipment that he had because he was actually tapping into a particular type of communications that he shouldn't been able to do. And so NSA wanted to know how did he do that?
+Well, we convinced him. We actually did. We had two. We had a two tier way of doing this. The first thing we did was we became very interested in everything he had. We wanted him to think that we were very, very concerned with everything that he had. In fact, at some point later on, NSA became involved in this because they were extremely interested in some of the equipment that he had because he was actually tapping into a particular type of communications that he shouldn't been able to do. And so NSA wanted to know how did he do that?
 
 [01:16:53] Art Bell:  
 Right.
 
 [01:16:54] Richard Doty:  
-So we became very very good friends, and that's one thing you do in counterintelligence: become friends with a person, you start vetting him, you start
+So we became very, very good friends, and that's one thing you do in counterintelligence: become friends with a person, you start vetting him, you start -
 
 [01:17:02] Art Bell:  
 Makes sense, yes.
@@ -1436,7 +1436,7 @@ Richard, how many other cases like Paul's were you involved in when you worked f
 Three.
 
 [01:25:43] Art Bell:  
-Three other-
+Three other cases?
 
 [01:25:44] Richard Doty:  
 Four total with Paul.
@@ -1481,10 +1481,10 @@ In six, in eighty, I believe it was '83, '84 timeframe.
 Yeah, she, Linda did a very good piece on cattle mutilations some years before that.
 
 [01:26:40] Art Bell:  
-Oh yeah. Well, listen. Let's take a break right here. You two, hold on. This will give somebody time to call Linda and say, Linda, you better turn on the radio. Disinformation. Do we really do that? Do you ever doubt it?
+Oh yeah. Well, listen. Let's take a break right here. You two, hold on. This will give somebody time to call Linda and say, "Linda, you better turn on the radio." Disinformation. Do we really do that? Do you ever doubt it?
 
 [01:28:45] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:26] Art Bell:  
 Welcome to the seedier side of ufology, folks. My guest is Greg Bishop, and he has brought with him Richard Doty, who was with the OSI Office of Special Investigation and apparently disinformation target number two to be discussed. He dropped the name Linda Moulton Howe a few moments ago, and of course we just can't let that go. So we'll be right back. Well, as I was saying, in the first hour, you just never know what you can run into on talk radio. It's just-it's one of those wild things. It's not like any other medium in the world. Here, we've run straight into a disinformation agent, and I want to make sure that I've got your name. I'm pronouncing your name correctly. Is it Richard Doty?
@@ -1514,7 +1514,7 @@ And we invited her to Kirtland. We showed her some information pertaining to UFO
 No kidding.
 
 [01:31:53] Richard Doty:  
-Tried to bring her and hook her on a hook, and she took it initially, and then we carried on a contact with her over a period of time. I'm meeting her at different locations and providing with some information.
+Tried to bring her and hook her on a hook, and she took it initially, and then we carried on a contact with her over a period of time, meeting her at different locations and providing her with some information.
 
 [01:32:08] Art Bell:  
 You were doing this on official orders?
@@ -1526,7 +1526,7 @@ No, yeah, official orders. Yes, absolutely.
 All right. Linda was indeed, I guess, about to do a special on cattle mutilation. She's been concentrating on that for years. So, what was it exactly you tried to sell her?
 
 [01:32:29] Richard Doty:  
-We tried to sell her that the promise that we were going to assist her and with information that we were going to actually provide her with some legitimate information for her special. And so, but what we were doing was delaying it. Now, we also had an operation. The government, not just I didn't have anything to do this other operation where with another entity on the East Coast, with one of the broadcasting companies, and they were doing something different there, which I'm not really privy to what they were doing there, but I
+We tried to sell her that the promise that we were going to assist her and with information that we were going to actually provide her with some legitimate information for her special. And so, but what we were doing was delaying it. Now, we also had an operation. The government, not just me - I didn't have anything to do with this other operation where with another entity on the East Coast, with one of the broadcasting companies, and they were doing something different there, which I'm not really privy to what they were doing there, but I -
 
 [01:33:11] Greg Bishop:  
 Was that with HBO, Rick?
@@ -1547,7 +1547,7 @@ Yeah, and HBO scrapped the special because she never got the film they thought w
 And that was somebody you knew, Richard.
 
 [01:33:39] Richard Doty:  
-Somebody I knew as far as
+Somebody I knew as far as -
 
 [01:33:41] Art Bell:  
 Feeding her that information.
@@ -1583,7 +1583,7 @@ Linda is aware of this. I mean, I have had a number of contacts with Linda Howe 
 Well, Richard, you must know a lot more about this. In other words, if you're trying to get Linda to delay release of a special about animal mutilations, maybe you can tell me something about animal mutilations. Or did your job not include the need to know that?
 
 [01:34:59] Richard Doty:  
-My job did not have anything to do with. Well, I didn't have the specific knowledge at that time to understand what the government was doing with cattle. Or, but
+My job did not have anything to do with. Well, I didn't have the specific knowledge at that time to understand what the government was doing with cattle. Or, but -
 
 [01:35:15] Art Bell:  
 Do you now?
@@ -1628,10 +1628,10 @@ They wanted people to think it was aliens.
 Aliens, yeah. Now I said I didn't know that at the time. I learned this later. I had nothing to do with that operation, so I had no firsthand knowledge then of that.
 
 [01:37:28] Art Bell:  
-So you see, you now believe, though, that the reports of cattle mutilations and all the rest of it are indeed true, but are indeed done by our government.
+So you see, do you now believe, though, that the reports of cattle mutilations and all the rest of it are indeed true, but are indeed done by our government?
 
 [01:37:38] Richard Doty:  
-Well, no. Well, initially, yes, because this operation, the government operation, ceased in 1982. It was from I think '70-something, '77, '78, until.
+Well, no. Well, initially, yes, because this operation, the government operation, ceased in 1982. It was from I think '70-something, '77, '78, until '82.
 
 [01:37:50] Art Bell:  
 But you're not in the government now, so you can't really know what they're doing.
@@ -1703,7 +1703,7 @@ Yes, I did.
 Okay, they said the whole Roswell thing was a myth. They reduced it to a myth.
 
 [01:41:06] Richard Doty:  
-Well, I tell you,
+Well, I tell you -
 
 [01:41:07] Art Bell:  
 Maybe they know. I mean, maybe they know, Richard, because maybe they cooked it up, huh?
@@ -1721,7 +1721,7 @@ It happened just like the myth said. Basically, is that an alien craft, spacecra
 And according to what you found out from your years in the Air Force, that's what you believe?
 
 [01:41:56] Richard Doty:  
-Yes, one of the things that happened to me in early seventy- 1979. I was briefed in to this counterintelligence program in order to run a disinformation program. You have to know the truth, and we were briefed in, and we were given a certain level of clearance that gave us access to the past history of Earth's visitation by extraterrestrials. But
+Yes, one of the things that happened to me in early seventy- 1979. I was briefed in to this counterintelligence program in order to run a disinformation program. You have to know the truth, and we were briefed in, and we were given a certain level of clearance that gave us access to the past history of Earth's visitation by extraterrestrials. But -
 
 [01:42:23] Art Bell:  
 That's why I asked you about the cows, the truth about the cows. How could you spread disinformation, your own words, without knowing the truth, which you said you didn't know?
@@ -1760,7 +1760,7 @@ Yes, early seventies.
 Early seventies. Early seventies. I'm sorry. Not. This was before Richard was in the Air Force.
 
 [01:43:48] Art Bell:  
-Yeah,
+Yeah.
 
 [01:43:49] Greg Bishop:  
 And strangely enough, to Walt Disney, I think in the fifties.
@@ -1781,7 +1781,7 @@ I'd say it was still widespread. I think that I listen to your show, Art. I mean
 Yeah, you're absolutely right, Richard. And I haven't yet figured out where to put you and Greg.
 
 [01:44:43] Greg Bishop:  
-That's a question I asked Richard very early on. You know, when they came in and vetted you on this information on UFOs and the government's involvement with them, how do you know they weren't disinforming you because you said you never saw an alien body or a
+That's a question I asked Richard very early on. You know, when they came in and vetted you on this information on UFOs and the government's involvement with them, how do you know they weren't disinforming you because you said you never saw an alien body or a -
 
 [01:44:58] Art Bell:  
 Well, That's an awfully good question. In fact, I would like to understand how that vetting went. Did they actually inform? How much did they tell you, Richard?
@@ -1811,7 +1811,7 @@ Well, I mean, I had no reason to doubt it. Why would they be feeding us that dis
 Well, Greg asked the same question just a minute ago. How do you know that what you were getting was a real McCoy? That you weren't being fed disinformation yourself? After all, your bosses were better at it than you.
 
 [01:46:08] Richard Doty:  
-That's clearly possible, but by other things that occurred later on, and some of the things that, if you want me to go into,
+That's clearly possible, but by other things that occurred later on, and some of the things that, if you want me to go into -
 
 [01:46:17] Art Bell:  
 I do. Yes, I do.
@@ -1823,7 +1823,7 @@ Well, well, we were briefed into it then. I mean, they showed us this. They gave
 You said some people couldn't handle it and they kind of dropped out.
 
 [01:46:30] Richard Doty:  
-Absolutely, there were a number of people that that dropped out of this program because they just couldn't handle it because of either a personality conflict or religious conflict or something else. But if you
+Absolutely, there were a number of people that dropped out of this program because they just couldn't handle it because of either a personality conflict or religious conflict or something else. But if you -
 
 [01:46:46] Art Bell:  
 If you signed your life away, what are you doing on the radio talking to a national audience about it?
@@ -1847,7 +1847,7 @@ Yeah, yeah.
 The fact that you had willfully disclosed government secrets and they should be investigated for?
 
 [01:48:02] Richard Doty:  
-Yeah, and anyways,
+Yeah, and anyways -
 
 [01:48:03] Art Bell:  
 Is that what Phil said?
@@ -1883,7 +1883,7 @@ Of course, they said no. We can't do that. And then they let me go. I mean, they
 All right, hold on. I'm not letting you go yet. Richard Doty is my guest, along with Greg Bishop, and I don't know. I think we're learning all kinds of things. But is it the double or triple twist? I don't know.
 
 [01:50:49] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:31] Art Bell:  
 And only on talk radio do you stumble into something like this. Greg Bishop and Richard Doty are my guests. Richard is a self admitted disinformation agent, or certainly was. I had a call during the break. Very interesting call during the break from none other than Ed Dames. And while he didn't want to go on the air, he affirmed that, oh yes, those lies are told, and those lies have little nuggets of truth that are expanded upon and then twisted, as any really good lie is. And the government does this to protect the programs that they have ongoing. He said, "What you're hearing is the truth." Just thought I'd let you know. Obviously fascinating stuff. My guests, Greg Bishop and Richard Doty. Richard and Greg, both of you, welcome back.
@@ -1949,13 +1949,13 @@ I was involved in this. Yes. Yeah. I was tasked with. Bill Moore was recruited b
 He was going around doing publicity for the Roswell Incident.
 
 [01:56:36] Richard Doty:  
-Right,
+Right.
 
 [01:56:37] Greg Bishop:  
 The book he wrote in '79.
 
 [01:56:38] Richard Doty:  
-Him and Berlitz, right? Anyways, I met Bill, and all my job was to just make contact with him, get some information, and tell him that I was a friend of the person in Washington, which we did, and then that was it. That as far as I went. But then I later was I became involved in this operation because Bill came back to me because he said, "Hey, I got some information here, and this information is bull." And he wanted me to check it. Well, the information that he'd gotten from Washington was, in fact, bull. But what I didn't know that it was given to him in a disinformation operation until I contacted headquarters, and then I found out that yeah, they were running him as an asset. They were feeding, like Greg said, they were feeding him with disinformation. But Bill was pretty smart.
+Him and Berlitz, right? Anyways, I met Bill, and all my job was to just make contact with him, get some information, and tell him that I was a friend of the person in Washington, which we did, and then that was it. That as far as I went. But then I later was I became involved in this operation because Bill came back to me because he said, "Hey, I got some information here, and this information is bull." And he wanted me to check it. Well, the information that he'd gotten from Washington was, in fact, bull. But what I didn't know that it was given to him in a disinformation operation until I contacted headquarters, and then I found out that yeah, they were running him as an asset. They were feeding him, like Greg said, they were feeding him with disinformation. But Bill was pretty smart.
 
 [01:57:30] Greg Bishop:  
 Yeah, this was a test. He brought it back, and the person he gave it to, I thought it was. He told me it was you and this DIA man, but maybe it wasn't. Anyway, he said that as soon as he said this is a load of BS, none of these people exist. DIA man said, "Good, you pass the test." What they wanted to do was find out, find somebody who wouldn't immediately go start spouting this big discovery to a bunch of ufologists. To check up on it first, be careful about what he said, be careful about what he did, and go about it as an investigator would to find out if something was true before they said anything about it.
@@ -2021,22 +2021,22 @@ Exactly, and what she did was she turned around and developed her own sources in
 What I am concerned about, though, is ufology is having a difficult enough time as it is keeping stories straight, and if the government is out there intentionally twisting them, and they've approached more high-level people in ufology than not, then you have to worry about the general credibility of a lot of the stories that you're told.
 
 [02:03:57] Richard Doty:  
-Well, that's why the government's doing it to lead the people astray. I mean, that's one reason, and that's why I don't support it anymore. I'm absolutely, you know, upset. Me, what happened to Paul? I mean, I went and talked to Paul about it, trying to convince him against my commander's orders. He's telling me, hey, he doesn't have a clearance. You can't go tell him it didn't happen. But he did anyways, because I was concerned about Paul, and I realized years later was you know it wasn't
+Well, that's why the government's doing it to lead the people astray. I mean, that's one reason, and that's why I don't support it anymore. I'm absolutely, you know, upset. Me, what happened to Paul? I mean, I went and talked to Paul about it, trying to convince him against my commander's orders. He's telling me, hey, he doesn't have a clearance. You can't go tell him it didn't happen. But he did anyways, because I was concerned about Paul, and I realized years later was you know it wasn't -
 
 [02:04:25] Art Bell:  
 You were concerned about his mental condition.
 
 [02:04:29] Richard Doty:  
-Yes,
+Yes.
 
 [02:04:29] Art Bell:  
 Right, and you had good cause to be.
 
 [02:04:32] Richard Doty:  
-Yes. And I'm sure there's a lot of ufologists, and I hear them on your show. I listen to yours and George's show. I hear people that are probably legitimate. That they have a lot of good information, and then they also suddenly bring up some information that is baloney. That I heard that was being spread.
+Yes. And I'm sure there's a lot of ufologists, and I hear them on your show. I listen to yours and George's show. I hear people that are probably legitimate. That they have a lot of good information, and then they all of a sudden bring up some information that is baloney. That I heard that was being spread.
 
 [02:04:58] Art Bell:  
-I was just about to ask that Richard
+I was just about to ask that, Richard.
 
 [02:04:59] Greg Bishop:  
 In the early '80s. Yeah.
@@ -2045,7 +2045,7 @@ In the early '80s. Yeah.
 Are there a lot of times when I'll have a guest on and they'll say something, and you'll say, "I know where that came from"?
 
 [02:05:08] Richard Doty:  
-Exactly. I absolutely many many many many times. And I hear awful information from some of your guests that was and probably still is highly highly classified, especially some of these reverse engineering operations that are the antimatter ones that started back in the seventies and eighties that I was involved with trying to protect, and some of these other high tech information operations that I hear on your show that I that I'm saying wow, this stuff is still classified, I thought, but these people know about it.
+Exactly. I absolutely many, many, many, many times. And I hear awful information from some of your guests that was and probably still is highly highly classified, especially some of these reverse engineering operations that are the antimatter ones that started back in the seventies and eighties that I was involved with trying to protect, and some of these other high tech information operations that I hear on your show that I'm saying, wow, this stuff is still classified, I thought, but these people know about it.
 
 [02:05:49] Greg Bishop:  
 Do you think that's dangerous?
@@ -2054,7 +2054,7 @@ Do you think that's dangerous?
 I think some of it is, but not as much as during the Cold War. We didn't want the Soviets to hear and know about some of you know our operations, and so we had a two front operation going. We had to protect, we had to disinform the ufologists and the people that had some of this information, and then we also had to disinform the Soviets. We had, I mean, we had that's why we had it wasn't just me doing this. There were hundreds of agents involved in this.
 
 [02:06:23] Art Bell:  
-Richard,
+Richard -
 
 [02:06:23] Greg Bishop:  
 Some of the Soviets pretended to be ufologists and tried to get up and vacuum up information that way as well.
@@ -2066,10 +2066,10 @@ Absolutely.
 Richard.
 
 [02:06:31] Richard Doty:  
-We ran an operation in Europe against the Soviets who was trying to. There was a number of Soviets that who were trying to portray themselves as UFO experts, and they were KGB, but they were trying to get into the UFO community,
+We ran an operation in Europe against the Soviets who was trying to. There was a number of Soviets that who were trying to portray themselves as UFO experts, and they were KGB, but they were trying to get into the UFO community.
 
 [02:06:46] Art Bell:  
-Why wouldn't you have been best friends with Phil Klass? Why wouldn't Phil Klass have just served to you know you could have fed him all kinds of things? I would think that
+Why wouldn't you have been best friends with Phil Klass? Why wouldn't Phil Klass have just served to you know you could have fed him all kinds of things? I would think that -
 
 [02:06:56] Richard Doty:  
 Because Phil Klass, in the time period that I was involved in the information and in the disinformation or the counterintelligence arena, I didn't know Phil Klass. I didn't meet him till afterwards, and then Phil Klass started spreading all these lies about me, saying I'd gotten trouble in Europe, I was court-martialed, all these things with absolutely no credibility. But what I found later was he was doing this at the direction of some government people trying to discredit me because I was going to go forth, but I decided not to because you've never heard me on a talk show. You haven't heard me on a lecture circuit.
@@ -2102,7 +2102,7 @@ It was real. We had an alien that was in captivity up until 1951. He was kept at
 Yeah, she mentioned it in her book.
 
 [02:08:35] Richard Doty:  
-Yeah,
+Yeah.
 
 [02:08:36] Art Bell:  
 You saw the film, so you saw the film. That means you saw the alien.
@@ -2156,7 +2156,7 @@ Sure.
 Good. Everybody, hold on. You don't get ones like this that often. From the high desert in the middle of the night, I'm Art Bell, and this, of course, is Coast to Coast AM.
 
 [02:11:59] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell? Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell? Call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:13] Art Bell:  
 And a pot of gold, it is too. It may be fool's gold, I don't know. But Greg Bishop and Richard Doty are here saying some absolutely incredible things, nothing short of incredible. That a very great deal of what you hear in ufology could be fed to the ufologists directly from the U.S. government. That's what Richard Doty did, and that's what may be going on right now. Rick, all the way down in Florida, would like me to ask the "why" question. He says the "why" question is: "Why is the government still holding back all this alien UFO info?" Either one of you want to try to answer that?
@@ -2168,7 +2168,7 @@ Well, I'm going to say that I think that they know what's going on, and they pro
 Yeah, a lot of the information is to protect the technology. There's some things that we got from them, from our visitors that we're trying to perfect, and that that has to be safeguarded. And I agree with that. But I don't agree that just the mere fact that we were visited should be held up. So, Rick in Florida, I agree that some of that should be released.
 
 [02:14:49] Art Bell:  
-But in that area, Richard, how do you get a little pregnant? I mean,
+But in that area, Richard, how do you get a little pregnant? I mean -
 
 [02:14:54] Richard Doty:  
 I know. Well, if they would have done, if the government would have done what they should have done back in the '50s, by the slow release of the information and conditioning the public, we wouldn't be we wouldn't have that problem today. But they didn't do that.
@@ -2177,7 +2177,7 @@ I know. Well, if they would have done, if the government would have done what th
 Why not?
 
 [02:15:13] Richard Doty:  
-I don't know. I wasn't around back then, and I just know that the I guess the governing body of this information decided that they kept putting it off, and at some point they kept lying, kept saying they didn't have it. They didn't have it. We don't have it. Yes, we do. No, no, no, we don't have it. That you know,
+I don't know. I wasn't around back then, and I just know that the I guess the governing body of this information decided that they kept putting it off, and at some point they kept lying, kept saying they didn't have it. They didn't have it. We don't have it. Yes, we do. No, no, no, we don't have it. That you know -
 
 [02:15:36] Greg Bishop:  
 There's people in power, and they like to stay in power, and part of that power is knowing something nobody else knows.
@@ -2195,7 +2195,7 @@ You're right.
 Right?
 
 [02:15:58] Richard Doty:  
-Absolutely. Yeah. Exactly. I was doing that. Absolutely. That was our job. I mean, there were, like I said, hundreds of agents that spanned out across the United States, and that's what our job was. To
+Absolutely. Yeah. Exactly. I was doing that. Absolutely. That was our job. I mean, there were, like I said, hundreds of agents that spanned out across the United States, and that's what our job was. To -
 
 [02:16:10] Greg Bishop:  
 But it wasn't to disinform people on UFOs because of the aliens. In your case, apparently it was because you were protecting things that were going on projects at Kirtland at the time.
@@ -2225,7 +2225,7 @@ Well, I was. I'm. I tried to explain that to you.
 Well, you did.
 
 [02:18:05] Richard Doty:  
-Government. The government is saying now that doesn't exist. That that is baloney. Even though I signed something. So what are they going to come back and try to prosecute me for telling for something that they're saying is baloney?
+Government. The government is saying now that doesn't exist. That is baloney. Even though I signed something. So what are they going to come back and try to prosecute me for telling for something that they're saying is baloney?
 
 [02:18:17] Greg Bishop:  
 Make them deny it. It's the old trick.
@@ -2294,19 +2294,19 @@ Yes.
 With clearances, I never read one bit of information about abductions, not one, in an official government document. Now, I heard a lot of I heard a lot from other people. I'm not a believer. I mean, I'm not a strong believer that the aliens are abducting us.
 
 [02:21:56] Art Bell:  
-But you did say though that our government came to an agreement with them that included.
+But you did say though that our government came to an agreement with them that included -
 
 [02:22:02] Richard Doty:  
-Yeah, that they could come and look at Earth and you know fly around Earth. I guess I don't I said I don't know what the.
+Yeah, that they could come and look at Earth and you know fly around Earth. I guess I don't - I said I don't know what that means.
 
 [02:22:07] Greg Bishop:  
-I think what he said was experiments, and that's
+I think what he said was experiments, and that's -
 
 [02:22:10] Art Bell:  
 Yes, you did say experiments.
 
 [02:22:11] Richard Doty:  
-Experiments, yeah, like
+Experiments, yeah, like -
 
 [02:22:12] Art Bell:  
 That's what set me off.
@@ -2342,19 +2342,19 @@ Well, I don't. I didn't know anything then. In fact, the person who told me was 
 Boy, you are so full of information, Richard. I've got to ask this. I guess I did earlier, but I've got to ask again, Richard. You were a disinformation specialist. How in God's name am I supposed to understand I'm hearing the truth from you now?
 
 [02:26:14] Richard Doty:  
-Well, I don't. I would have no reason whatsoever if I was, if I wanted to disinform you. Art, what I would do, was try to convince you that the extraterrestrial visitation was baloney, that everything that you ever heard was wrong. I can't do that because it's not true. I wouldn't do it. I have no reason now, after all these years, to do it. I wasn't proud of what I did. I mean, I did a job. I'm not proud of what I did then. I really not. I mean, I'm somewhat embarrassed at times about.
+Well, I don't. I would have no reason whatsoever if I was, if I wanted to disinform you. Art, what I would do, was try to convince you that the extraterrestrial visitation was baloney, that everything that you ever heard was wrong. I can't do that because it's not true. I wouldn't do it. I have no reason now, after all these years, to do it. I wasn't proud of what I did. I mean, I did a job. I'm not proud of what I did then. I really am not. I mean, I'm somewhat embarrassed at times about.
 
 [02:26:45] Art Bell:  
 But maybe you're proud of what you're doing now.
 
 [02:26:47] Richard Doty:  
-Well,
+Well -
 
 [02:26:47] Art Bell:  
 I don't know.
 
 [02:26:48] Richard Doty:  
-I'm truthful now. I'm forthwith-. I mean, I'm open now. Then more so than I've ever was in the past.
+I'm truthful now. I'm forthwith- I mean, I'm open now. Then more so than I've ever was in the past.
 
 [02:26:57] Art Bell:  
 What do you think, Greg? Should he be believed now?
@@ -2363,7 +2363,7 @@ What do you think, Greg? Should he be believed now?
 You know what? When people tell these, when they tell you these facts or stories or whatever they are, you have to go and check other places, talk to other people, see who repeats these stories, how long the stories hold up. That's how you get through disinformation. You can't just listen to it and then accept it and then go off with it. You have to sit with it for many years sometimes to figure out something's true or not. A lot of the things that Rick is saying have been verified by other people. Now you and I and probably most of the people listening have never seen, you know, an alien or never seen this book or the crystal that they talked about that people would look into any of this stuff. So you have to suspend your disbelief up to the, you know, as far the to the edge as you want to, and think of it probably more as a mental exercise before it's proven unequivocally to you, like it has been to Whitley Strieber and maybe Bob Dean and other researchers like that.
 
 [02:27:56] Art Bell:  
-All right,
+All right.
 
 [02:27:56] Greg Bishop:  
 It's a tricky thing.
@@ -2456,7 +2456,7 @@ Okay, Richard. You know, I admire Mr. Bell and this radio format because he seek
 That was mindless, soulless drone, right?
 
 [02:30:39] Caller 19 (Scott):  
-Indeed,
+Indeed.
 
 [02:30:40] Richard Doty:  
 I got it all.
@@ -2471,7 +2471,7 @@ Okay. And what I did.
 All right. All right. Let's hold it there. Mindless, soulless drone is, I think, something you might want to respond to.
 
 [02:30:52] Richard Doty:  
-Well, I no longer work for the government, and
+Well, I no longer work for the government, and -
 
 [02:30:56] Art Bell:  
 So you are no longer a mindless, soulless-
@@ -2519,7 +2519,7 @@ Okay.
 All right. Good. I'm Art Bell.
 
 [02:34:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:14] Art Bell:  
 It's just not every morning that you walk into a hornet's nest like this. Good morning, everybody. I'm Art Bell, and this, well, how could you be listening and not know, is Coast to Coast AM. Once again, Richard Doty and Greg Bishop, and I've got a question from Philip in Hampton, Virginia, who asks, "What was the crystal that he mentioned? Is it something in some way connected with Dan Burisch? And do you know anything about the Dan Burisch controversy at all, Richard, or either one of you, really?"
@@ -2630,7 +2630,7 @@ Hi, good evening, Art. Thanks for taking my call.
 It is quite an evening, yes.
 
 [02:40:15] Caller 22:  
-Yes, it is a keystone. If it's believable, I, you know, I'm not really too knowledgeable in this area, but I've been paying real close attention, and Richard, I, you know, Art, specifically asked you about the film of Roswell, and you specifically answered that you saw Roswell, and then you backslid on that, and you've done that a couple of times. So I'm
+Yes, it is a keystone. If it's believable, I, you know, I'm not really too knowledgeable in this area, but I've been paying real close attention, and Richard, I, you know, Art, specifically asked you about the film of Roswell, and you specifically answered that you saw Roswell, and then you backslid on that, and you've done that a couple of times. So I'm -
 
 [02:40:46] Art Bell:  
 In what way did he backslide?
@@ -2687,7 +2687,7 @@ All right. What color were they?
 I didn't catch all that. Something about a battleship?
 
 [02:43:05] Art Bell:  
-The color of UFOs. I don't know. It was kind of.
+The color of UFOs. I don't know. It was kind of -
 
 [02:43:08] Greg Bishop:  
 I think he was trying to figure out what color the aliens were, as his commanding officer in the Navy.
@@ -2714,7 +2714,7 @@ Oh, okay.
 See if you had knowledge of what color these things were.
 
 [02:43:28] Richard Doty:  
-I can't. I don't. I. I couldn't understand this question. So.
+I can't. I don't. I - I couldn't understand his question. So -
 
 [02:43:33] Art Bell:  
 What color were the UFOs?
@@ -2753,7 +2753,7 @@ Yes.
 And you know, I want to add for you, Greg, that you do have a book which is called Project Beta, and Project Beta is the story of what happened to Paul Bennewitz.
 
 [02:44:53] Greg Bishop:  
-Yes. In fact, most of the things we've been talking about tonight, except for a few exclusives from Richard here, are in the book. Probably about 90 percent of what we've been talking about are things that Richard told me when we had our talks when I was writing the book.
+Yes. In fact, most of the things we've been talking about tonight, except for a few exclusives from Richard here, are in the book. Probably about 90% of what we've been talking about are things that Richard told me when we had our talks when I was writing the book.
 
 [02:45:07] Art Bell:  
 Yeah, I've got a feeling we heard quite a few new things this morning.
@@ -2780,7 +2780,7 @@ All right, Tom. A question?
 Well, kind of not a question, more of a comment. I think the problem is that with people like Greg and anyone else who is searching for something in life, sometimes the obvious is just the obvious. Whether there be aliens or not aliens, whether it be technology or whatever it's coming from, and I think that when you so badly want to believe something, that sometimes you want to believe disinformation or believe the obvious facts.
 
 [02:45:47] Art Bell:  
-Absolutely,
+Absolutely.
 
 [02:45:48] Caller 24 (Tom):  
 And I think that's the problem sometimes. Whether there be aliens or not, it's just you have to be open minded and be willing to accept and be able to tell the truth from not the truth.
@@ -2810,7 +2810,7 @@ Exactly, but this is not a court, and disinformation works in ways that do not t
 You know. Let me say something about this. One of the things we did in the disinformation area was in counterespionage, where we recruited a person and we sent that person in to meet a Soviet agent and we controlled him and we fed him disinformation. We fed that our guy, phony information to give to the Soviets.
 
 [02:47:21] Art Bell:  
-Yeah,
+Yeah.
 
 [02:47:21] Richard Doty:  
 Well, that's now the Soviets. Now everybody's going to say, well, that's good disinformation.
@@ -2819,19 +2819,19 @@ Well, that's now the Soviets. Now everybody's going to say, well, that's good di
 That's great disinformation. That's right. That's right.
 
 [02:47:28] Richard Doty:  
-So,
+So -
 
 [02:47:28] Art Bell:  
 But when it involves people like Linda Moulton Howe and I guess Paul Bennewitz and a lot of other people that have been fed American citizens that have been fed this disinformation, don't go down as well.
 
 [02:47:40] Richard Doty:  
-Yeah, I agree with you a hundred percent. I wasn't proud, like I said, I wasn't proud of doing it. And
+Yeah, I agree with you 100%. I wasn't proud, like I said, I wasn't proud of doing it. And -
 
 [02:47:47] Art Bell:  
 On the other hand, everybody understands the need for national security, and it may be that the need is just as great here as it is in giving the Soviet Union disinformation. I'm just telling you how things go down PR-wise. East of the Rockies. You're on the air with Greg Bishop, Richard Doty.
 
 [02:48:05] Caller 25 (Tom):  
-Hello,
+Hello.
 
 [02:48:05] Art Bell:  
 And Art Bell.
@@ -2846,7 +2846,7 @@ Yes, Tom.
 I live in Northwest New Jersey.
 
 [02:48:11] Art Bell:  
-Okay,
+Okay.
 
 [02:48:12] Caller 25 (Tom):  
 And in 1981, I did hold a top secret clearance. And I just wanted to tell you that some of the things that he is saying is true.
@@ -2861,7 +2861,7 @@ Yes, I just want to let you know that some of the things that he is saying is tr
 Okay. All right. As I mentioned, Ed Dames called, Richard, said the same thing.
 
 [02:48:40] Richard Doty:  
-Yeah, I know it. I know
+Yeah, I know it. I know.
 
 [02:48:43] Art Bell:  
 That these things are done. These lies are dispensed, and it's in the name of real, honest-to-God national security projects.
@@ -2906,13 +2906,13 @@ No, no, no. He was not in my line of work. No.
 It's funny. I've always wondered about Phil.
 
 [02:52:24] Art Bell:  
-Well, so have I. But he told an extremely detailed, very convincing story,
+Well, so have I. But he told an extremely detailed, very convincing story.
 
 [02:52:32] Greg Bishop:  
 And he seemed very sincere.
 
 [02:52:34] Richard Doty:  
-Yeah,
+Yeah.
 
 [02:52:34] Art Bell:  
 That's right. Yeah, but then again, somebody who would have to be good at what they do. So it's a question that I guess had to be asked. But you're saying, Richard, that he was the real McCoy.
@@ -2927,16 +2927,16 @@ All right, we're about to have to end this program, so I need to ask you if ther
 I was going to tell you that. Well, basically, one of the operations that was successful involved airlines in Nevada that flew people to a certain location.
 
 [02:53:08] Art Bell:  
-Oh,
+Oh.
 
 [02:53:09] Richard Doty:  
 From one place to another.
 
 [02:53:10] Art Bell:  
-I know about that one. Yes,
+I know about that one. Yes.
 
 [02:53:11] Richard Doty:  
-And the second one was the Cash-Landrum, which
+And the second one was the Cash-Landrum, which -
 
 [02:53:14] Art Bell:  
 I know. Wait a minute. I know about that airline operation.
@@ -2954,7 +2954,7 @@ Well, I'm not going to go into details on this. It's kind of a long grind. I cou
 All right, Richard Doty, thank you very very much for being with us tonight. It was a shock and a surprise brought to me by Greg Bishop. Greg, thank you, and your book is on sale where?
 
 [02:53:45] Greg Bishop:  
-At `Amazon.com` and at just about any bookstore you'd care to go to. Project Beta is the title.
+At `amazon.com` and at just about any bookstore you'd care to go to. Project Beta is the title.
 
 [02:53:52] Art Bell:  
 Project Beta, gentlemen, thank you and good night.
