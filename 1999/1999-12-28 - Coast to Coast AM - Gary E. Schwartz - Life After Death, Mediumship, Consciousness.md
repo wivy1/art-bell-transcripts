@@ -716,10 +716,10 @@ Right.
 So, where do we go from there?
 
 [01:21:55] Gary E. Schwartz:  
-Well, before we go to the mediumship, I should tell you about how you translate this into actual serious science. And this has, of course, occurred later to us as we became more sophisticated in doing this kind of research. And here's again where the Pasteur had this wonderful phrase, where he said, "Great discoveries are accidents observed by prepared minds." Actually, that is true of
+Well, before we go to the mediumship, I should tell you about how you translate this into actual serious science. And this has, of course, occurred later to us as we became more sophisticated in doing this kind of research. And here's again where the Pasteur had this wonderful phrase, where he said, "Great discoveries are accidents observed by prepared minds."
 
 [01:22:22] Art Bell:  
-Most great discoveries.
+Actually, that is true of most great discoveries.
 
 [01:22:23] Gary E. Schwartz:  
 It really is true. And so, what happened was, of course, we were praying for accidents, to put it mildly, and we were prepared for them when they happened. So let me share with you another accident, which turned into actually a publishable paper that was just published in the journal called Advances in Mind-Body Medicine. Again, it starts with an accident. Linda's mother, her name is Elayne Russek. She visited us from Florida when we were conducting some of our mediumship research, and she went home, and to her surprise, discovered that this old digital clock that she had in her bedroom had become erratic. It was no longer keeping good time. And she called Linda, and she said, " Do you think it's possible that Henry, that's her husband, was possibly influencing the clock. Now, what Linda immediately did, based on our more current research, she said, " Well, gee, why don't we turn this into an experiment and invite, you know, our father's cooperation, collaboration?" You have to remember, Dr. Russek was a scientist; he published more than two hundred papers in the medical literature. Right. So, if anyone was going to practice science, it was quote dead. It's going to be Dr. Russek, particularly since he loved his family.
