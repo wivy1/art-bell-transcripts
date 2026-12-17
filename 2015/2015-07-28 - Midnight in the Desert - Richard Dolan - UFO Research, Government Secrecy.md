@@ -1300,13 +1300,13 @@ How you doing?
 Fine.
 
 [02:31:46] Caller 13 (Rob):  
-Question for Richard: Have you ever heard of a craft that looks like a cloud, a black cloud? I mean, it didn't really have a.
+Question for Richard: Have you ever heard of a craft that looks like a cloud, a black cloud? I mean, it didn't really have a-
 
 [02:31:57] Richard Dolan:  
 Well, there are cases of objects, you know, of people saying an object was disguised as a cloud or look move, you know, it moved, but it was it looked like a cloud, a black cloud. I don't know.
 
 [02:32:11] Caller 13 (Rob):  
-This was pretty distinct. I mean, I came out of my house the other day, and it was a beautiful blue sky. There was a couple of white billowy clouds, and all there was one black cloud, all by itself. And all the clouds were moving like towards Area 51, northeast, and this one went the opposite way and just left.
+This was pretty distinct. I mean, I came out of my house the other day, and it was a beautiful blue sky. There was a couple of white billowy clouds, and there was one black cloud, all by itself. And all the clouds were moving like towards Area 51, northeast, and this one went the opposite way and just left.
 
 [02:32:30] Richard Dolan:  
 Oh wow!
