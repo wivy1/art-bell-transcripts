@@ -1800,7 +1800,7 @@ That? I don't know that I am. This whole thing is driving me nuts. Maybe I am. I
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:44:05] Art Bell:  
-Top of the morning, everybody. Good to be here, and I want to let everybody know I have just gone into America Online, into the the Grassy Knoll chat area, and you're welcome to join us in there. It's the first time I've done it in a couple of weeks, I would guess. It's been about that long, hasn't it? So if you want to come into a chat area, I'll be watching. I can't obviously say very much while I'm on the air, but if you have America Online, what you can do is now very simple. Simply go onto America Online and go to keyword and enter Art Bell, A R T B E L L, no space in there, and it'll take you straight to the area where I'm located. Enter the Grassy Knoll, great name, huh? Chat room, and there I shall be, along with some other people that appear to be discussing how one might kill a chupacabra. So, if you want to get in on that, and you have a computer, just go onto America Online and enter keyword Art Bell, and away you go into the Grassy Knoll chat room. Or I guess you can click on that, and you'll be in there, and you'll find me in there. Wildcard line, you're on the air. Hello. Hello there. First time caller line, you're on the air.
+Top of the morning, everybody. Good to be here, and I want to let everybody know I have just gone into America Online, into the Grassy Knoll chat area, and you're welcome to join us in there. It's the first time I've done it in a couple of weeks, I would guess. It's been about that long, hasn't it? So if you want to come into a chat area, I'll be watching. I can't obviously say very much while I'm on the air, but if you have America Online, what you can do is now very simple. Simply go onto America Online and go to keyword and enter Art Bell, A R T B E L L, no space in there, and it'll take you straight to the area where I'm located. Enter the Grassy Knoll, great name, huh? Chat room, and there I shall be, along with some other people that appear to be discussing how one might kill a chupacabra. So, if you want to get in on that, and you have a computer, just go onto America Online and enter keyword Art Bell, and away you go into the Grassy Knoll chat room. Or I guess you can click on that, and you'll be in there, and you'll find me in there. Wildcard line, you're on the air. Hello. Hello there. First time caller line, you're on the air.
 
 [02:45:25] Caller 28 (Sherry):  
 Hi, Art.
@@ -2489,7 +2489,7 @@ All right. Well, good luck to you.
 Thanks a lot, Art.
 
 [03:15:56] Art Bell:  
-Take care. There's somebody in the grassy knoll chat room and on the wild card line. You're on the air.
+Take care. There's somebody in the Grassy Knoll chat room and on the wild card line. You're on the air.
 
 [03:16:02] Caller 44 (Rittmeister Gerhardt):  
 Good morning, Rittmeister Gerhardt, conservative in California. Oh, I can't wait to see how the slime life in the White House is going to try to squirm out of the way of Paula Jones's testimony. Whitewater is just the beginning of this guy's troubles.
