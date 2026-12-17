@@ -24,7 +24,7 @@ All right. The following tidbit. Obviously, you could not get through the balanc
 Yes, my name is Bill Geddes.
 
 [00:18:10] Art Bell:  
-Not last name. Never give a last name. That's very staunch rule here. So your name is Bill.
+Not last name. Never give a last name. That's a very staunch rule here. So your name is Bill.
 
 [00:18:17] Caller 1 (Bill Geddes):  
 Right.
@@ -183,7 +183,7 @@ Why?
 Maybe one house would be fine, but when you start getting millions of houses powered by this, you'd have to ask what would happen to the Earth's magnetic field. And I thank you, Art, for the time, and I'll hang up and listen to you.
 
 [00:28:10] Art Bell:  
-All right, sir. Thank you. Well, I don't know. I think the monkey wrench in the free energy thing is that it's not real. That's the monkey wrench. If somebody would once show me even so much as a overunity gain toy, just a little toy, something that would scoot across floor and make me go, "Wow, look at that! It goes forever. It's perpetual motion. It's free energy." I would be jumping up and down, as many others would be. But I've never seen. I've heard a lot of talk. Talk is cheap. Toys, even little demo toys, apparently are not. So I remain open. Do not send me diagrams. Do not send me ideas. Send me something that demonstrates actual overunity, and I will lead the parade. I will get out front, and I will broadcast your name from here to wherever. I know I'm being a little facetious, but I've been, you know, I've just been - I don't know - deluged with claims over the years, and that's all they've ever been of free energy. So I sort of toss out this challenge to anybody who thinks they've got an overunity anything. Get me an actual example of it, and I'm sure you will become very rich indeed. Wildcard line, you are on the air.
+All right, sir. Thank you. Well, I don't know. I think the monkey wrench in the free energy thing is that it's not real. That's the monkey wrench. If somebody would once show me even so much as a overunity gain toy, just a little toy, something that would scoot across the floor and make me go, "Wow, look at that! It goes forever. It's perpetual motion. It's free energy." I would be jumping up and down, as many others would be. But I've never seen. I've heard a lot of talk. Talk is cheap. Toys, even little demo toys, apparently are not. So I remain open. Do not send me diagrams. Do not send me ideas. Send me something that demonstrates actual overunity, and I will lead the parade. I will get out front, and I will broadcast your name from here to wherever. I know I'm being a little facetious, but I've been, you know, I've just been - I don't know - deluged with claims over the years, and that's all they've ever been of free energy. So I sort of toss out this challenge to anybody who thinks they've got an overunity anything. Get me an actual example of it, and I'm sure you will become very rich indeed. Wildcard line, you are on the air.
 
 [00:29:38] Caller 3:  
 Thank you.
@@ -627,7 +627,7 @@ Yes. In the past seven years, scientists have come up with evidence for a myster
 Yes.
 
 [00:50:05] Charles Seife:  
-That is blowing the universe apart. It looks like we are living at precisely the moment where dark energy takes over, where it begins to dominate over gravity, and instead of slowing down this expansion, where the expansion gets tardier and tardier, it turns out that this dark energy is making the universe expand ever faster. It was a totally unexpected finding, just as unexpected as if you had tossed a ball into air and found it zooming higher and higher into the sky, rather than coming back to Earth.
+That is blowing the universe apart. It looks like we are living at precisely the moment where dark energy takes over, where it begins to dominate over gravity, and instead of slowing down this expansion, where the expansion gets tardier and tardier, it turns out that this dark energy is making the universe expand ever faster. It was a totally unexpected finding, just as unexpected as if you had tossed a ball into the air and found it zooming higher and higher into the sky, rather than coming back to Earth.
 
 [00:50:35] Art Bell:  
 This is very upsetting. The universe losing it, in effect, just getting out there at the end of the stretch of the rubber band, and well -
@@ -693,7 +693,7 @@ Yes, well, science is always changing on some level. Part of the good thing abou
 Well, have we proven dark energy yet?
 
 [00:55:03] Charles Seife:  
-There are a number of actually direct consequences of dark energy that scientists have seen. The reason scientists believe in dark energy is they were led there by their nose. They didn't want to believe in it. In fact, it dropped out of one of Einstein's calculations. He early before Edwin Hubble in the 1920s discovered that the universe was expanding. Einstein realized that his equations led to an unstable universe, would either fly apart or collapse back. So, to fix the universe to make it stable, he added this cosmological constant, an extra term, a fudge factor, to stop this instability. It turns out when Hubble discovered that the universe was expanding, Einstein said, "Oh, what was I thinking? That was a mistake." And for decades, scientists saw this-the idea of a cosmological constant, this anti-gravity force.
+There are a number of actually direct consequences of dark energy that scientists have seen. The reason scientists believe in dark energy is they were led there by their nose. They didn't want to believe in it. In fact, it dropped out of one of Einstein's calculations. He early before Edwin Hubble in the 1920s discovered that the universe was expanding. Einstein realized that his equations led to an unstable universe. It would either fly apart or collapse back. So, to fix the universe to make it stable, he added this cosmological constant, an extra term, a fudge factor, to stop this instability. It turns out when Hubble discovered that the universe was expanding, Einstein said, "Oh, what was I thinking? That was a mistake." And for decades, scientists saw this-the idea of a cosmological constant, this anti-gravity force.
 
 [00:55:59] Art Bell:  
 But wait, Einstein wasn't alive when Hubble discovered that.
@@ -1041,7 +1041,7 @@ They're absolutely huge. They are, let's see, a supernova is what in terms of en
 Are we talking, perhaps, by the way, about the collision of black holes producing gamma ray bursts of that sort, or what are the best guesses?
 
 [01:20:00] Charles Seife:  
-That's a very good guess, or the creation of black holes in some fashion. It has to be an extraordinarily energetic event, and the collapse of matter into a black hole is energetic. All of a sudden, a star collapses, sets the universe rippling. That it creates gravitational waves that ripple throughout the universe. In fact, a spacecraft that should go up sometime next decade, if the budgets go right, would be able to detect that sort of collision. And at the same time, it releases gamma radiation, X-rays that are so bright that can be seen from half a universe away.
+That's a very good guess, or the creation of black holes in some fashion. It has to be an extraordinarily energetic event, and the collapse of matter into a black hole is energetic. All of a sudden, a star collapses, sets the universe rippling. That it creates gravitational waves that ripple throughout the universe. In fact, a spacecraft that should go up sometime in the next decade, if the budgets go right, would be able to detect that sort of collision. And at the same time, it releases gamma radiation, X-rays that are so bright that can be seen from half a universe away.
 
 [01:20:39] Art Bell:  
 So again, prior to the Big Bang, you're suggesting one alternative is there was nothing. Hard as that is to grasp.
@@ -1065,7 +1065,7 @@ Well, it's if you look around your room, you can stick your arm out in three mut
 Yes.
 
 [01:21:28] Charles Seife:  
-If an ordinary human being, if left to his own devices, you ask him how many dimensions there are. There's three. But mathematically, if you look at it a little more carefully, as Einstein did, he realized that time was not separable from these three dimensions. When you affect your movement through those three dimensions, you also affect your movement through time. So, in a sense, time is the fourth dimension, and scientists call this the three plus one universe because it has slightly different properties. That's an extra dimension in a sense because people don't think of it like the ordinary three dimensions. You have to intellectually get your head around it in a way that you don't have to with other three dimensions.
+If an ordinary human being, if left to his own devices, you ask him how many dimensions there are. There's three. But mathematically, if you look at it a little more carefully, as Einstein did, he realized that time was not separable from these three dimensions. When you affect your movement through those three dimensions, you also affect your movement through time. So, in a sense, time is the fourth dimension, and scientists call this the three plus one universe because it has slightly different properties. That's an extra dimension in a sense because people don't think of it like the ordinary three dimensions. You have to intellectually get your head around it in a way that you don't have to do with other three dimensions.
 
 [01:22:12] Art Bell:  
 So, you're moving your arm around the room, the air, the adjacent objects, everything you can see-all three dimensions. But you're actually also moving it through the fourth dimension, time. As you move your arm from here to there, you have used time.
@@ -1467,7 +1467,7 @@ Yeah, it would. It would be like all of a sudden you walk past a curtain of hot 
 Okay, here's the part. Here's the part I don't understand. You're explaining to me about a place, an area where there is nothing but gases and radiation, past what we know to be of solids, 13 billion year - light years away, but we don't really know that because our information is 13 billion years old.
 
 [01:58:40] Charles Seife:  
-That's true. The information is certainly incomplete, and it's stretched and distorted by time. However, there's some really good information out there. The cosmic background radiation we've talked about a bit, but there's also what you can do is in these voids where there was not enough material to form galaxies. There's still some of that primordial gas floating out there. It's no longer hot and no longer ionized, but it's there. And by looking at light that's shining through those voids, you can measure the proportions of hydrogen and helium and deuterium, and you look at those, and lo and behold, they're exactly what you'd expect, given the theories of the Big Bang and inflation and all the evolution of the universe from the first few microseconds to a couple of hundred thousand years. It is beautifully predicted by this theory. You look at the ratios of hydrogen to helium, helium to deuterium, and it matches your equations almost exactly. So it's again, you can't know for certain that you're right, but when your theory makes this prediction and finally have the equipment to verify that prediction and it comes out just right-
+That's true. The information is certainly incomplete, and it's stretched and distorted by time. However, there's some really good information out there. The cosmic background radiation we've talked about a bit, but there's also what you can do is in these voids where there was not enough material to form galaxies. There's still some of that primordial gas floating out there. It's no longer hot and no longer ionized, but it's there. And by looking at light that's shining through those voids, you can measure the proportions of hydrogen and helium and deuterium, and you look at those, and lo and behold, they're exactly what you'd expect, given the theories of the Big Bang and inflation and all the evolution of the universe from the first few microseconds to a couple of hundred thousand years. It is beautifully predicted by this theory. You look at the ratios of hydrogen to helium, helium to deuterium, and it matches your equations almost exactly. So it's again, you can't know for certain that you're right, but when your theory makes this prediction and you finally have the equipment to verify that prediction and it comes out just right-
 
 [01:59:57] Art Bell:  
 That's science.
@@ -1989,7 +1989,7 @@ Could be, maybe that theory works, but it could be that we will never be able to
 So LHC isn't going to do that trick.
 
 [02:37:10] Charles Seife:  
-No, no, it is not. So it could be that we have a consistent theory, but are unable to test it, and that would be an end of science in some sense. Because if you have this theory and can't test it, it becomes philosophy.
+No, no, it is not. So it could be that we have a consistent theory, but are unable to test it, and that would be an end of science in some sense. Because if you have this theory and you can't test it, it becomes philosophy.
 
 [02:37:26] Art Bell:  
 First-time caller line, you're on the air with Charles Seife. Hi.
@@ -2040,7 +2040,7 @@ Well, it's. I think a good analogy is imagine you're an ant trapped on a balloon
 You scientists are always making us ants on balloons or stuff. So I'm an ant on a balloon. I take a little piece of sand and I rub it back and forth until the balloon blows.
 
 [02:40:28] Charles Seife:  
-Well, if you were godlike ant who could stand outside, you'd say, "Oh, there's the center of the balloon." But if you're stuck on the balloon surface, you can never see that where that center is.
+Well, if you were a godlike ant who could stand outside, you'd say, "Oh, there's the center of the balloon." But if you're stuck on the balloon surface, you can never see that where that center is.
 
 [02:40:37] Art Bell:  
 Well, that's right. Unless you blow up the balloon.
@@ -2280,7 +2280,7 @@ Right. So, I mean, do they have ideas on you know how they could accomplish this
 All right. Let's go with that. In other words, could man ever, in your opinion, travel at or greater than the speed of light?
 
 [02:51:28] Charles Seife:  
-There is a theoretical possibility that could happen. You might have heard of things called wormholes. These are -
+There is a theoretical possibility that it could happen. You might have heard of things called wormholes. These are -
 
 [02:51:36] Art Bell:  
 Back to Contact, right?
