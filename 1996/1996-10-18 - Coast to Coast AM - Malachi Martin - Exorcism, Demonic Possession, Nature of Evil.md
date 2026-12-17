@@ -44,7 +44,7 @@ It's not funny. It's not interesting. That's I find that very curious. I really 
 Even more than the the the the movies with Alien, where monsters are popping out of people's bellies and all sorts of horrible things. Yes, and I think the reason is because I viewed the Exorcist as real.
 
 [00:09:43] Malachi Martin:  
-Yes, I think so, and it did touch on a chord-the existence of a demon, which could, on occasion, inhabit the body of some other human of some human being. I think that might be the element. And to set also that particular picture was set in in Washington, real lifetime Washington, you know, and you had real live-looking characters undergoing these horrible contortions and distortions. So I suppose it did. The fact is, art. The fact is that at the back of our consciousness, at the back of our consciousness, at least in-I was going to say in the West, but then I I know it's the same in India, the same in China, the same in Japan and in Latin America, at the back of our consciousness, there's always a fear of the evil one.
+Yes, I think so, and it did touch on a chord-the existence of a demon, which could, on occasion, inhabit the body of some other human of some human being. I think that might be the element. And to set also that particular picture was set in in Washington, real lifetime Washington, you know, and you had real live-looking characters undergoing these horrible contortions and distortions. So I suppose it did. The fact is, Art, the fact is that at the back of our consciousness, at the back of our consciousness, at least in-I was going to say in the West, but then I I know it's the same in India, the same in China, the same in Japan and in Latin America, at the back of our consciousness, there's always a fear of the evil one.
 
 [00:10:39] Art Bell:  
 Yes. Well, there may be a reason for that. The evil one. Now, let me start there by asking you: Is there a difference?
@@ -131,10 +131,10 @@ Of those that have gone past the medical doctor and the psychiatrists, yes. What
 My experience would say about eighty percent.
 
 [00:20:10] Art Bell:  
-Eighty
+Eighty percent?
 
 [00:20:11] Malachi Martin:  
-Percent. Eighty percent. Eighty percent.
+Eighty percent. Eighty percent.
 
 [00:20:13] Art Bell:  
 Then I would. Then I would also ask. You said examined by two psychiatrists who do not necessarily believe in God.
@@ -176,7 +176,7 @@ Oh, oh, yes, and the same demon can possess three people at the same time.
 Oh my!
 
 [00:22:20] Malachi Martin:  
-It all depends. The variation is tremendous, and nobody, see, art. This is a very dirty, unhealthy, inhuman, insolubrious, wicked, and unnatural process and event, and nobody should touch it with a barge pole except somebody trained, and even then to be very careful because it's highly dangerous. For instance, if you start any nonsense, real exorcism, and a lot of people don't know the difference between that and therapy, the difference between that and prayer, a healing prayer, deliverance prayer, as they call it. But if you start something like that and don't finish it, you're going to have trouble for the rest of your life.
+It all depends. The variation is tremendous, and nobody, see, Art. This is a very dirty, unhealthy, inhuman, insalubrious, wicked, and unnatural process and event, and nobody should touch it with a barge pole except somebody trained, and even then to be very careful because it's highly dangerous. For instance, if you start any nonsense, real exorcism, and a lot of people don't know the difference between that and therapy, the difference between that and prayer, a healing prayer, deliverance prayer, as they call it. But if you start something like that and don't finish it, you're going to have trouble for the rest of your life.
 
 [00:23:07] Art Bell:  
 Well, I was going to ask you about the danger to yourself, and I will do that when we come back, Doctor Martin. Stand by. We'll come back to you in a moment. We're at the bottom of the hour. My guest is Dr. Malachi Martin. For thirty years, he did exorcisms and was in the hierarchy of the Catholic Church. It's going to be a very interesting evening. I suggest you stay right where you are.
@@ -185,10 +185,10 @@ Well, I was going to ask you about the danger to yourself, and I will do that wh
 Once again, here I am. Good evening, good morning, whatever the case may be. My guest is Doctor Malachi Martin, and we'll get back to him in a moment. The After Dark newsletter has been reporting subjects that we talked about right here on the show, and just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log onto my website artbell.com. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server. Or call any time of the day or night, toll free 1-888-727-5505. That's 1-888-727-5505 for only thirty nine ninety five. You'll receive this four color magazine every month for a year. Subscribe right now and you'll get two free issues, fourteen for the price of twelve. Subscribe online at artbell.com or call right now 1-888-727-5505. That's 1-888-727-5505.
 
 [00:31:16] Art Bell:  
-Now to Doctor Malachi Martin. Doctor, are you there? Of
+Now to Doctor Malachi Martin. Doctor, are you there?
 
 [00:31:19] Malachi Martin:  
-Course, I am.
+Of course I am.
 
 [00:31:20] Art Bell:  
 Good, good.
@@ -200,15 +200,15 @@ Into everything, I'm fascinated.
 Doctor, is there now, or is there going to be an antichrist?
 
 [00:31:34] Malachi Martin:  
-There, whether there is now, is a question. There is going to be an antichrist, and I think the best thing we can do is talk about his public appearance. All
+There, whether there is now, is a question. There is going to be an antichrist, and I think the best thing we can do is talk about his public appearance.
 
 [00:31:48] Art Bell:  
-Right.
+All right.
 
 [00:31:48] Malachi Martin:  
 Because he may already be in existence. For me to say he is in existence would immediately provoke the questions: Where is he, and what is he doing? Yes. Now I want to avoid that.
 
-[00:31:59] Unknown Speaker 1:  
+[00:31:59] Art Bell:  
 Yes.
 
 [00:31:59] Malachi Martin:  
@@ -233,16 +233,13 @@ He will accept that.
 Yes, he will accept that. That will be those are the three marks of the Antichrist.
 
 [00:33:33] Art Bell:  
-Well, you've already done it to me. You're already giving me chills. I've been a talk show host, doctor, for about in this incarnation, thirteen years doing this program, and in the last several years, Doctor, I have begun to observe something that I just picked a word and I began to call it the quickening. And it's a
+Well, you've already done it to me. You're already giving me chills. I've been a talk show host, doctor, for about in this incarnation, thirteen years doing this program, and in the last several years, Doctor, I have begun to observe something that I just picked a word and I began to call it the quickening.
 
 [00:33:55] Malachi Martin:  
-Very good word, Doctor. It's a very it's a very discerning word. You you must speak from experience.
+And it's a very good word, Art. It's a very it's a very discerning word. You you must speak from experience.
 
 [00:34:02] Art Bell:  
-Well, you
-
-[00:34:03] Malachi Martin:  
-Must.
+Well, you must.
 
 [00:34:03] Art Bell:  
 I speak from watching the news of what man is doing by the day, Doctor. And by this quickening, I mean socially, I'm watching these horrible things happening. Yesterday is just an example. In Sacramento, a man was held up and killed his two children in front of his wife, and then in front of his wife, killed himself. This kind of senseless, mindless, unbelievable behavior socially,
@@ -256,11 +253,8 @@ I know it's not isolated politically, Doctor. I look around and I see no sense t
 [00:34:46] Malachi Martin:  
 We have lost our way. There's no doubt about that.
 
-[00:34:48] Art Bell:  
-Could
-
 [00:34:48] Malachi Martin:  
-I speak in something at this moment, Arch? Could I make a remark?
+Could I stick in something at this moment, Art? Could I make a remark?
 
 [00:34:52] Art Bell:  
 You may indeed.
@@ -293,7 +287,7 @@ The slowly boiling frog.
 That's right. I mean, the frogs. Thereby, there was one, the one example of a frog reported here in all our papers in in the in North America, of a frog with one eye in its head and the other in its mouth.
 
 [00:38:15] Art Bell:  
-Yes, I know
+Yes, I know.
 
 [00:38:16] Malachi Martin:  
 The distortion, the complete ruination of nature.
@@ -371,10 +365,10 @@ Yes,
 Help me!" The really the perfectly possessed we call them the perfectly possessed are those that completely at peace, and I've known several of the perfectly possessed, and I avoid them like the pest. And you you know them only by almost accidental means. Sometimes they're perfectly normal, by the way, and they've got great business property. They're married, they have children and wives, and they they put down responsible jobs. There's nothing nothing wrong there. Now and again, just now and again, it's as it were a veil is drawn aside, and you see somebody you don't know at all. You just don't know this person, this man, this woman, and there's a completely alien look, a completely alien attitude, and they breathe alienation, And you know then, if you if you have a nose for it, you know then that they're perfectly possessed, and there's nothing to be done about it. The first man I knew like that was called Beedham, John Beedham, and it was a frightening experience because I had known him for years.
 
 [00:45:15] Art Bell:  
-In other words, they're packed. Their deal, they are at they are at peace with and comfortable with
+In other words, their pact, their deal, they are at they are at peace with and comfortable with their deal.
 
 [00:45:22] Malachi Martin:  
-Their deal. That's right. That's right. And they have passed through the usual satanist rituals too, the three satanist rituals: the power of inflicting pain, the power of hating, and the power of burning fire. Fire is a is is part of the satanist and the luciferian Development, and they've passed through all those with flying colors.
+That's right. That's right. And they have passed through the usual satanist rituals too, the three satanist rituals: the power of inflicting pain, the power of hating, and the power of burning fire. Fire is a is is part of the satanist and the luciferian Development, and they've passed through all those with flying colors.
 
 [00:45:49] Art Bell:  
 Doctor, I want I want to circle back for a second. Sure. You scared me quite well. You said, and this was going to be a major question for you this morning. Yeah. I talked to you about the quickening.
@@ -386,19 +380,19 @@ Yeah.
 I didn't even get to all the facets. Yeah. To me, it's many, many things. But you said there was a huge increase. Yeah. In the number of possessions, and I was going to ask you that. To me, that just adds to the pile. That is true. There's more now.
 
 [00:46:16] Malachi Martin:  
-It's about since 1975, when I really started noticed exorcisms in the United States. It's about it's about 800 percent increase in frequency. Oh my. In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon of this art that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
+It's about since 1975, when I really started noticed exorcisms in the United States. It's about it's about 800 percent increase in frequency. Oh my. In frequency, and it's extraordinary. It's extraordinary. And the one part of the phenomenon is this, Art, that now, for the first time, exorcists and psychiatrists are working closely together. And I work with psychiatrists. I do the spiritual side of it, and they do the psychiatric end of it. There's always a psychiatric preparation and follow up on after an exorcism.
 
 [00:46:57] Art Bell:  
 You mentioned that one psychiatrist simply gave up psychiatry.
 
 [00:47:02] Malachi Martin:  
-Psychiatry. This I gave him a code name of Hammond. That's not his real name, but he was very, very skeptical about it all. And finally, I said, " Okay, doctor, look, you insist, but you must have some protection. He wasn't a Catholic, by the way, but he was a very honest, sincere man. I didn't mean, but he he was. And once he went through it, that was it. He would never touch another another possessed person. He would never touch psychiatry ever again. He went off and did something else. He was a qualified doctor and became an only MD. And found himself to that
+Psychiatry. This I gave him a code name of Hammond. That's not his real name, but he was very, very skeptical about it all. And finally, I said, " Okay, doctor, look, you insist, but you must have some protection. He wasn't a Catholic, by the way, but he was a very honest, sincere man. I didn't mean, but he he was. And once he went through it, that was it. He would never touch another another possessed person. He would never touch psychiatry ever again. He went off and did something else. He was a qualified doctor and became an only MD. Confined himself to that.
 
 [00:47:37] Art Bell:  
-Doctor. How frequently do you think psychiatrists who are treating patients, or what percentage of their patients, might indeed, instead of suffering psychiatric problems, be suffering some form
+Doctor, how frequently do you think psychiatrists who are treating patients, or what percentage of their patients, might indeed, instead of suffering psychiatric problems, be suffering some form of...
 
 [00:47:51] Malachi Martin:  
-Of well over fifty percent of the the cases I have observed. Well over fifty percent are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no sucker for them. There is no sucker or help for them at all.
+Well over fifty percent of the the cases I have observed. Well over fifty percent are really possessed by demons, and of course nothing can be done about it. They're diagnosed as schizophrenic, or as MPDs, or as whatever. And there's no succor for them. There is no succor or help for them at all.
 
 [00:48:13] Art Bell:  
 When you have done your job, and when we come back from the top of the hour, we'll talk about what an actual exorcism is like. I guess I want to know. But when you have done your job,
@@ -416,7 +410,7 @@ Yeah.
 Where does that demon go?
 
 [00:48:29] Malachi Martin:  
-Well, let me gently but firmly sort of put in a corrective there, art, from the point of view of an expert. They, the demon, has been deprived of a place, a location, a person, person, a person, a human person, in which to exercise power. Therefore, they're confined to what they were, they originally were, which is a hell, which is hell. They go back merely to suffering, because their suffering is intense and perpetual and non-stop. They have had a chance of exercising power outside of their tortures, and indeed, the evil they inflict is a way of their getting their own back in some way or other, even though it doesn't relieve their pain.
+Well, let me gently but firmly sort of put in a corrective there, Art, from the point of view of an expert. They, the demon, has been deprived of a place, a location, a person, person, a person, a human person, in which to exercise power. Therefore, they're confined to what they were, they originally were, which is a hell, which is hell. They go back merely to suffering, because their suffering is intense and perpetual and non-stop. They have had a chance of exercising power outside of their tortures, and indeed, the evil they inflict is a way of their getting their own back in some way or other, even though it doesn't relieve their pain.
 
 [00:49:26] Art Bell:  
 So they are punished for their failure.
@@ -428,7 +422,7 @@ That's right. They're punished, and that's why in the Gospels, for instance, you
 Yes.
 
 [00:49:41] Malachi Martin:  
-And he and they rushed over the precipice into the water and drowned themselves. They could possess something. There's a sort of relief, a temporary relief, in not being condemned purely and simply to suffer in hell. And therefore they want they want something to inhabit. And Christ himself said that, and Saint Paul says, and Saint Peter and a lot of things in the New Testament say that the devil goes around seeking whom he may devour, like a lion, whom he may possess. And I must tell you that the increase, the enormous increase, about eight hundred percent over what it used to be, in our small area, because it's only a small area we do, the northeast corner, and it is a huge increase. And here's one more thing to say, art, which may sort of provoke a whole stream of questions. Possession of the real diabolic kind is generational.
+And he and they rushed over the precipice into the water and drowned themselves. They could possess something. There's a sort of relief, a temporary relief, in not being condemned purely and simply to suffer in hell. And therefore they want they want something to inhabit. And Christ himself said that, and Saint Paul says, and Saint Peter and a lot of things in the New Testament say that the devil goes around seeking whom he may devour, like a lion, whom he may possess. And I must tell you that the increase, the enormous increase, about eight hundred percent over what it used to be, in our small area, because it's only a small area we do, the northeast corner, and it is a huge increase. And here's one more thing to say, Art, which may sort of provoke a whole stream of questions. Possession of the real diabolic kind is generational.
 
 [00:50:40] Art Bell:  
 Generational.
@@ -461,12 +455,12 @@ Yes. Yes. Let me explain that. It's not that that possession is passed on with s
 How how does a person how does a person know? Does a person know? Is in the in the mind or the soul of the possessed? Yes. Is there always knowledge of that possession?
 
 [01:07:49] Malachi Martin:  
-There is, but it can be limited knowledge, and can also be inhibited knowledge. Some of them can't even tell you about it. Some of them can. It it depends on the particular type of demon. There are many types of demons. Some of them are quite intelligent. Some of them are very stupid. Most of them are specialized in one thing and one thing only, and that's all they can do. And it's a reflection of some gift as angels, which they had, now distorted as demons. And in these matters, as in everything connected with it, go to the expert. Don't try and do it yourself. And then do not a big confusion out, which we should clear up for everybody. And it's this: there are many healers and deliverance experts, and many people will undergo lengthy prayers and incensings and various ceremonies. But the truth is this: the horrible truth is this, that if there is a demon in your life, and he dictates your behavior at least in one province of life, one area of life, he can only be expelled by direct confrontation, by somebody with authority to expel him. So when I say him, of course, spirits have no sex; they're not male or female. I just use him in the generic sense of the English word. But it's the confrontation. It's not a prayer. Chief, was it was a prayer to be very simple to get rid of
+There is, but it can be limited knowledge, and can also be inhibited knowledge. Some of them can't even tell you about it. Some of them can. It it depends on the particular type of demon. There are many types of demons. Some of them are quite intelligent. Some of them are very stupid. Most of them are specialized in one thing and one thing only, and that's all they can do. And it's a reflection of some gift as angels, which they had, now distorted as demons. And in these matters, as in everything connected with it, go to the expert. Don't try and do it yourself. And then do not a big confusion out, which we should clear up for everybody. And it's this: there are many healers and deliverance experts, and many people will undergo lengthy prayers and incensings and various ceremonies. But the truth is this: the horrible truth is this, that if there is a demon in your life, and he dictates your behavior at least in one province of life, one area of life, he can only be expelled by direct confrontation, by somebody with authority to expel him. So when I say him, of course, spirits have no sex; they're not male or female. I just use him in the generic sense of the English word. But it's the confrontation. It's not a prayer. Chief, was it was a prayer to be very simple to get rid of them.
 
 [01:09:28] Art Bell:  
-Them? All right, this is something I want to ask about, if I might, for a moment, Doctor.
+All right, this is something I want to ask about, if I might, for a moment, Doctor.
 
-[01:09:32] Unknown Speaker 2:  
+[01:09:32] Malachi Martin:  
 Sure, sure.
 
 [01:09:32] Art Bell:  
@@ -475,13 +469,13 @@ I had a call a couple of weeks ago from a woman who said that she had been in be
 And I pondered afterwards, if God hears our prayers, those silently forward, then why would God not hear a silent plea, a scream, as it were? Why must something like this be audibleized?
 
 [01:10:59] Malachi Martin:  
-There are mysteries about this entire situation, which we to which we have no answer. But there is there are laws. He has set up laws governing the existence of man and woman." and one of them is that audibilizing something does make a difference, and it can be as simple as this: that the you see the the attention that a demon requires of the possessed person or the person they're going to violate can be that that that possession can be distracted. Their will can be diverted. Their mind can be diverted from being, as it were, hypnotized, being held by some audible voice message from another normal human being. And God knows what grace of God that voice brings with them. But that it does happen that audibilization does have an influence. There's no doubt about it. There's no doubt about
+There are mysteries about this entire situation, which we to which we have no answer. But there is there are laws. He has set up laws governing the existence of man and woman." and one of them is that audibilizing something does make a difference, and it can be as simple as this: that the you see the the attention that a demon requires of the possessed person or the person they're going to violate can be that that that possession can be distracted. Their will can be diverted. Their mind can be diverted from being, as it were, hypnotized, being held by some audible voice message from another normal human being. And God knows what grace of God that voice brings with them. But that it does happen that audibilization does have an influence. There's no doubt about it. There's no doubt about it.
 
 [01:12:03] Art Bell:  
-It. And there's no specific answer as
+And there's no specific answer as to that.
 
 [01:12:05] Malachi Martin:  
-To no specific answer. And you know, art. Does the biggest problem is who is possessable? People are always asking me, "Am I liable to be possessed?" And we have tried to create a profile of the possessable person, but we have found that neither sex, nor education, nor colour, nor race, nor education, nor riches, nor poverty, nothing makes a difference. It's apparently to our mind, it's random, random choice. This is. I know very naughty people. Yes. Who are not a bit possessed, but just very naughty men and women. And then I know people who are not naughty at all, but lapse in one thing, and they do undergo possession.
+No specific answer. And you know, Art, the biggest problem is who is possessable? People are always asking me, "Am I liable to be possessed?" And we have tried to create a profile of the possessable person, but we have found that neither sex, nor education, nor colour, nor race, nor education, nor riches, nor poverty, nothing makes a difference. It's apparently to our mind, it's random, random choice. This is. I know very naughty people. Yes. Who are not a bit possessed, but just very naughty men and women. And then I know people who are not naughty at all, but lapse in one thing, and they do undergo possession.
 
 [01:12:43] Art Bell:  
 Knowing the nature of humans, if somebody has made in effect a pact with the devil, yes, yes, is it not more likely that those cases of possession would more frequently than not be the rich, the powerful, those who have attained great material success or wealth?
@@ -490,10 +484,10 @@ Knowing the nature of humans, if somebody has made in effect a pact with the dev
 You would think so, Art, but de facto, no, no. Poor people, people with very little social resonance, people occupying very obscure positions in the social ladder. Everybody is susceptible to some ambition, something they want, either for revenge or for self-satisfaction or for self-advancement. Yes, and everybody is liable.
 
 [01:13:30] Art Bell:  
-So, the pact could be something as simple as the wanting or the wishing of a mate or the attention of somebody of the opposite sex, or it. That's
+So, the pact could be something as simple as the wanting or the wishing of a mate or the attention of somebody of the opposite sex, or it...
 
 [01:13:40] Malachi Martin:  
-Right. To get married.
+That's right. To get married.
 
 [01:13:41] Art Bell:  
 To get married.
@@ -622,25 +616,25 @@ How? Let's see. What's the right word? What word am I looking for? In a generati
 Oh, yes. Yes. They they assign the child to their demon. They they're satisfied with that. The demon becomes what they call a familiar of theirs, and they give it a name. They call it Philip. They call it George. They call it John. They call it James. They call it Mary, whatever. And they assign the childhood. They teach the child to do obeisance to it, and they make the child participate in ceremonies, satanist ceremonies.
 
 [01:21:46] Art Bell:  
-Wow, there's a lot of that going on in America
+Wow, there's a lot of that going on in America today?
 
 [01:21:51] Malachi Martin:  
-Today. A lot. It's very hard to say a lot, but it goes on continually and sustainably in certain areas. Yes, and whether it's Boston or whether it's Montana or California or New Mexico, the place doesn't matter. The place doesn't matter. I must confess to you that there is a lot of very impressive generational cases are found or have been found. Not all, but a lot of such cases have been found amongst old American families,
+A lot. It's very hard to say a lot, but it goes on continually and sustainably in certain areas. Yes, and whether it's Boston or whether it's Montana or California or New Mexico, the place doesn't matter. The place doesn't matter. I must confess to you that there is a lot of very impressive generational cases are found or have been found. Not all, but a lot of such cases have been found amongst old American families.
 
 [01:22:33] Art Bell:  
-The old traditional yeah
+The old traditional...
 
 [01:22:36] Malachi Martin:  
-Yeah yeah yeah the
+Yeah, yeah, yeah, yeah.
 
 [01:22:37] Art Bell:  
-Old originally came over on the Mayflower kind of American
+The old originally came over on the Mayflower kind of American families.
 
 [01:22:40] Malachi Martin:  
-Families that sort of business yes that sort of business yes it's a murky story and has never been written up properly mainly because well it concerns family genealogies you know and it's hard to write that up and get it published and then what's the point but you come across generational possession and harassment possession too in such families such old old families whether they're Dutch Reformed or whether they're Puritan or whatever
+That sort of business, yes. That sort of business, yes. It's a murky story and has never been written up properly, mainly because, well, it concerns family genealogies, you know, and it's hard to write that up and get it published, and then what's the point? But you come across generational possession and harassment possession too in such families, such old old families, whether they're Dutch Reformed or whether they're Puritan or whatever.
 
 [01:23:08] Art Bell:  
-I suppose getting it in print one reason might be the the truth doctor all right I I meant to ask you about an actual exorcism. When we come back, go ahead and relax. We will do that then.
+I suppose getting it in print, one reason might be the the truth, Doctor. All right, I I meant to ask you about an actual exorcism. When we come back, go ahead and relax. We will do that then.
 
 [01:23:18] Malachi Martin:  
 Okay.
@@ -667,10 +661,7 @@ Well, my first exorcism was in Cairo, Egypt, and I was a young priest, and I was
 Yes.
 
 [01:32:37] Malachi Martin:  
-Because we lived on goat's cheese and black coffee when we were digging. One of the priests was telling me that he was engaged in exorcism, and his assistant has collapsed, which is not uncommon with young assistants because in your first exorcism, if you've never done it before. The impact is so great. Sometimes you become totally incontinent. It scares you. Scares you to
-
-[01:33:08] Art Bell:  
-The point where you can't move and can't speak and can't help.
+Because we lived on goat's cheese and black coffee when we were digging. One of the priests was telling me that he was engaged in exorcism, and his assistant has collapsed, which is not uncommon with young assistants because in your first exorcism, if you've never done it before. The impact is so great. Sometimes you become totally incontinent. It scares you. Scares you to the point where you can't move and can't speak and can't help.
 
 [01:33:10] Malachi Martin:  
 And everything, all the portals are loosened. You have diarrhoea. You vomit because it's so repellent. It's so shocking.
@@ -682,13 +673,13 @@ So it's not for the weak of heart.
 No, no, no, it's not. And I'll describe in a moment exactly what is the repellent part about it. But so I was asked to assist, so I did, and apparently my I was I had a very strong constitution, still have, and and I hadn't got that effect. It had a it had a disgusting effect. It always has. That was the first time. It was a very sticky exorcism. In general, if you want to understand what an exorcism is like and what's really the essence, the difficulty, the the horror, you must imagine, say, a common scene. It's a room. It's always within a room, within a house. It's in a room. There's none of walls, no nails, no pictures, nothing that can move. if the windows are there, they're barred, which shatters. You don't have glass around the place that can be shattered. All of this is prepared. All this is prepared, and we have the person in question is either violent or not. Most times, not violent to begin with, and there's either a bed, an iron bed, or a chair, or whatever. There's a you have no table, but people you have an exorcist with an assistant, and he has an assistant there. The assistant is a priest, and then he has several other people, usually men dressed in in clothes that can take a lot of hardware, and they carry everything in their hands. They have to have a candle, and they have to have holy water, and they have to have the priest's a prayer book, etc. Now, here's the point. I said before that people go and undergo a psychiatric examination, undergo a medical examination, and finally, people say, "Okay, let's try exorcism." And I said that within the first twenty minutes, you know it's a real case of possession, and then you're into it, and you can't withdraw, can't simply say, "Okay, boys, let's break up and see each other next Monday." You can't do that. Once you started, you've got to finish it,
 
 [01:35:31] Art Bell:  
-Or else what? Why
+Or else what? Why?
 
 [01:35:33] Malachi Martin:  
-You are pursued by that demon?
+Or else you are pursued by that demon.
 
 [01:35:37] Art Bell:  
-You are pursued. The exorcism.
+You are pursued. The exorcist.
 
 [01:35:39] Malachi Martin:  
 That's right, and everybody in that room has troubles, and the troubles can be can be extraordinary. I mean, I've seen assistants trying to hold somebody down and dropping the person and looking at each other because the the person, the possessed person, starts telling the telling one man the other man did to his wife.
@@ -714,11 +705,8 @@ Well, no, but they have died of heart attack. They've died of some form of of in
 [01:37:59] Art Bell:  
 Well, out a window or a heart attack, it's dead.
 
-[01:38:02] Unknown Speaker 3:  
-Oh,
-
 [01:38:02] Malachi Martin:  
-It's dead. But the point is that the experience is everybody in the room suddenly knows. You don't even look at each other. You know, especially if you've done exorcism before with the same team. You know, this is it. We're now in that presence. And the point is this: here's the point I want to drive home. It's a confrontation, not a series of prayers of pious wishes and of deliverance and healing invocations. No, no, no. This is a confrontation between the exorcist's will and the possessing demon or the harassing demon. And thereby, then there comes the conversation, because the exorcist has to find out the name, what the demon calls himself. We want to speak about himself. It's not himself or herself, as we all know. But anyway, what their name is, and the name is usually a reflection of their function, of what their their function is as an evil spirit, and you have to get them to admit that. There are certain rules. You never answer a question put to you by the possessed person. You're always fling a question back at them.
+Oh, it's dead. But the point is that the experience is everybody in the room suddenly knows. You don't even look at each other. You know, especially if you've done exorcism before with the same team. You know, this is it. We're now in that presence. And the point is this: here's the point I want to drive home. It's a confrontation, not a series of prayers of pious wishes and of deliverance and healing invocations. No, no, no. This is a confrontation between the exorcist's will and the possessing demon or the harassing demon. And thereby, then there comes the conversation, because the exorcist has to find out the name, what the demon calls himself. We want to speak about himself. It's not himself or herself, as we all know. But anyway, what their name is, and the name is usually a reflection of their function, of what their their function is as an evil spirit, and you have to get them to admit that. There are certain rules. You never answer a question put to you by the possessed person. You're always fling a question back at them.
 
 [01:39:12] Art Bell:  
 How do you know when you are speaking with that demon?
@@ -727,13 +715,7 @@ How do you know when you are speaking with that demon?
 It is impossible not to know it once the person starts talking. It is impossible not to know. You you know. Everybody in the room knows, and it's not a change of voice. Sometimes the voice is a big change in the voice. Sometimes it's a small change, but there's something. The manifestation of the spirit when it's cornered by an authorized exorcist is palpably clear, like the nose in your face. Everybody knows, and there's no deception about it, and it has this bone-chilling effect.
 
 [01:39:48] Art Bell:  
-So it's like
-
-[01:39:49] Malachi Martin:  
-A
-
-[01:39:49] Art Bell:  
-War.
+So it's like a war.
 
 [01:39:49] Malachi Martin:  
 It's a war. It's a war. Once it begins, it's a real confrontation, and this is where people make a mistake about treating with with evil spirits. If they think or suspect or know that they're being bothered, they attempt to take it on themselves, and you can't do it. You have no authority.
@@ -787,10 +769,10 @@ It is, yes,
 Because if it depends on how much you love God, and if you really love Him as Father, as Savior. as final end of everything, and as the beautifier and as the creator of nature, the creator of all beauty in our lives, it can expel fear. But if you nourish fear, fear can grow and not quantum quantitatively, but it can equal or surpass the amount of love you have in your heart, and then you're in danger because that fear is going to make you despair. That fear is going to make you timorous. That fear is going to make you vulnerable.
 
 [01:45:34] Art Bell:  
-Vulnerable. Love
+Vulnerable.
 
 [01:45:35] Malachi Martin:  
-Is the only thing that can cure it. Love is the only protection we have.
+Love is the only thing that can cure it. Love is the only protection we have.
 
 [01:45:40] Art Bell:  
 You mentioned there were priests who do not believe that people are possessed.
@@ -838,10 +820,10 @@ Under their circumstances, we must say we don't know. There's always the chance.
 Yes.
 
 [01:48:23] Malachi Martin:  
-But before his body hit the water, he had repented. There's always that. You never know. You just never know. I just wouldn't like to be in that position myself. Has
+But before his body hit the water, he had repented. There's always that. You never know. You just never know. I just wouldn't like to be in that position myself.
 
 [01:48:35] Art Bell:  
-That happened to you?
+Has that happened to you?
 
 [01:48:36] Malachi Martin:  
 Yes, it has happened to me. It has happened to me, and it's very distressing. And then I've been asked to go to see people who are possessed by their husband or their wife or their brother or sister, and come away empty-handed. Somebody told me to go to hell.
@@ -852,7 +834,7 @@ Literally.
 [01:48:59] Malachi Martin:  
 Literally.
 
-[01:48:59] Unknown Speaker 4:  
+[01:48:59] Unknown Speaker 1:  
 Literally.
 
 [01:49:00] Art Bell:  
@@ -862,10 +844,10 @@ Well, that would be one pretty good sign, wouldn't it? I mean, it's just not som
 It is very discouraging. Very discouraging, and they do it with great hate. Great hate.
 
 [01:49:12] Art Bell:  
-Well, as I say, wouldn't that be a very clear sign? It
+Well, as I say, wouldn't that be a very clear sign?
 
 [01:49:15] Malachi Martin:  
-Is. It is odd.
+It is. It is odd.
 
 [01:49:17] Art Bell:  
 And so, if you are told to go to hell to get out of here, I don't want anything to do with you. Which I can imagine more than not, you might be told. Then, then, what do you do?
@@ -874,7 +856,7 @@ And so, if you are told to go to hell to get out of here, I don't want anything 
 What? If you go away and you pray, but you see, for instance, if I go into the greengrocer and I find the milk he's supplying me is rotten, and I say, "Listen, this milk is smells highly," he says, "Listen, buddy, get the hell out of here." That's that's one way. That that merely means stop bothering me. But if somebody tells you, in the way that, it does happen now and again to an exorcist, please, go to hell. Because that's where I'm going. I want to be with the prince, and I'm quoting a, a certain case to you. Then it chills your bones, because you know you're up against somebody perfectly possessed, who just is waiting to die and go home, to his master.
 
 [01:50:12] Art Bell:  
-Have you ever wondered, doctor, about your own heart, about your own constitution, going into one of these.
+Have you ever wondered, doctor, about your own heart, about your own constitution, going into one of these?
 
 [01:50:19] Malachi Martin:  
 Yes, I have. Yes, I have, and my my my heart specialist has always warned me that that there's a danger there, and I know there is. There is, but you see, there's a. I mean, at the when you're over seventy, you know, the amount of good you can do in this world is limited because you're no longer twenty, twenty-five, thirty, and therefore whatever good you can do, you do if you're wise, because one day soon I'm going to take the high jump.
@@ -958,10 +940,10 @@ I know. I know. Well, that that's what happens with most of us. Our place of liv
 Now you say that a person who is truly possessed is aware of it and and has made a deal.
 
 [02:09:52] Malachi Martin:  
-Well, put it like this: Yes, with with conditions and restrictions. That's true of anybody who's possessed, partially possessed. Is it a straightforward
+Well, put it like this: Yes, with with conditions and restrictions. That's true of anybody who's possessed, partially possessed.
 
 [02:10:02] Caller 1 (Eva):  
-Deal?
+Is it a straightforward deal?
 
 [02:10:03] Malachi Martin:  
 What's that?
@@ -988,10 +970,10 @@ Huh. And it's also.
 Thank you very much for that.
 
 [02:10:31] Caller 1 (Eva):  
-Bit of a nightmare. I
+It's a bit of a nightmare.
 
 [02:10:33] Malachi Martin:  
-Know, Eva. Well, apart from anything else, I promise you that when I say mass this morning, which I shall after this broadcast, I'll give you a first intention in that mass.
+I know, Eva. Well, apart from anything else, I promise you that when I say mass this morning, which I shall after this broadcast, I'll give you a first intention in that mass.
 
 [02:10:44] Caller 1 (Eva):  
 There was a time when I would have just laughed at that, but I know, I know, I know. I have tremendous respect for it. For it now,
@@ -1008,7 +990,7 @@ Oh boy!
 [02:10:56] Caller 1 (Eva):  
 And my grandchildren. I, I'm afraid, to people people that I become attached to or involved with, and that does include my family.
 
-[02:11:13] Unknown Speaker 5:  
+[02:11:13] Unknown Speaker 2:  
 Yeah.
 
 [02:11:14] Caller 1 (Eva):  
@@ -1017,14 +999,11 @@ Bad things happen, and I'm really afraid to be around people. I mean, I'm thinki
 [02:11:28] Malachi Martin:  
 I know, I know, stuff happens.
 
-[02:11:31] Caller 1 (Eva):  
-Eva, I
-
-[02:11:33] Malachi Martin:  
-Know exactly what you're talking. Yeah, I know exactly what you're talking about, and my heart goes out to you. What does? What
+[02:11:31] Malachi Martin:  
+Eva, I know exactly what you're talking. Yeah, I know exactly what you're talking about, and my heart goes out to you.
 
 [02:11:40] Art Bell:  
-Can she do, Doctor?
+What does... What can she do, Doctor?
 
 [02:11:42] Malachi Martin:  
 She must find a good priest.
@@ -1057,25 +1036,19 @@ It was accurate.
 Yes, and I I didn't follow it up. I had it's really taken me close to a year too to to be comfortable with actually saying that.
 
 [02:12:32] Malachi Martin:  
-I know Eva. I would be wary if I were you of any freelancer in this whole matter.
+I know, Eva. I would be wary if I were you of any freelancer in this whole matter.
 
 [02:12:39] Caller 1 (Eva):  
-No, I'm
+No, I'm not.
 
 [02:12:40] Malachi Martin:  
-Not. It's terribly serious. You see, there's no doubt about it. A demon can have information about one without any reference to God at all, without any reference to our safety. I've
+It's terribly serious. You see, there's no doubt about it. A demon can have information about one without any reference to God at all, without any reference to our safety.
 
 [02:12:55] Caller 1 (Eva):  
-Already learned that.
+I've already learned that.
 
 [02:12:56] Malachi Martin:  
-Yeah, they can know things. You you need to be under the protection of of God,
-
-[02:13:04] Caller 1 (Eva):  
-And
-
-[02:13:05] Malachi Martin:  
-You need the authority of Christ to get rid of any harassing or obsessing angels in your life. Because you don't sound as if you're possessed, but you do sound harassed.
+Yeah, they can know things. You you need to be under the protection of of God, and you need the authority of Christ to get rid of any harassing or obsessing angels in your life. Because you don't sound as if you're possessed, but you do sound harassed.
 
 [02:13:16] Caller 1 (Eva):  
 Yes, sir.
@@ -1101,11 +1074,8 @@ Of course. Which which is good, to my point of view. Yes. You say, give give mys
 [02:13:43] Malachi Martin:  
 Yes.
 
-[02:13:44] Caller 1 (Eva):  
-Through an
-
-[02:13:45] Malachi Martin:  
-Exorcist.
+[02:13:44] Malachi Martin:  
+Through an exorcist.
 
 [02:13:46] Caller 1 (Eva):  
 That doesn't mean to accept Christ as a savior. It just means to acknowledge the authority that Christ would have in this matter.
@@ -1117,16 +1087,16 @@ That's right, Eva. But I must be frank with you. Once you admit Christ as having
 Well, He was a Jew.
 
 [02:14:14] Art Bell:  
-Eva, Emma, Emma, we are out of time, and we must go. But you, I think the upshot here is seek the advice of the Church of an
+Eva, Emma, Emma, we are out of time, and we must go. But you, I think the upshot here is seek the advice of the Church of an exorcist.
 
 [02:14:23] Caller 1 (Eva):  
-Exorcist. What I'm saying is that I don't, I don't eschew Yeshu. I, I just don't want to leave it on that note. I, I, I am not. I mean, this much I accept about about Christ the Man and and what a wonderful,
+What I'm saying is that I don't, I don't eschew Yeshu. I, I just don't want to leave it on that note. I, I, I am not. I mean, this much I accept about about Christ the Man and and what a wonderful,
 
 [02:14:35] Malachi Martin:  
-I know
+I know that.
 
 [02:14:36] Caller 1 (Eva):  
-That important man he was.
+Important man he was.
 
 [02:14:37] Malachi Martin:  
 Well, yes, you want to put it like that, but let's leave it at that, Emma. But I'll be praying for you. That's a promise.
@@ -1158,7 +1128,7 @@ That's right. They can. They can shame him, and they can weaken him. And for tha
 [02:17:56] Art Bell:  
 Is it possible, as in that movie, The Exorcist, that the demon can move from the possessed to the exorcist. Yes.
 
-[02:18:04] Unknown Speaker 6:  
+[02:18:04] Unknown Speaker 3:  
 Yes.
 
 [02:18:06] Malachi Martin:  
@@ -1192,19 +1162,10 @@ If, if, if in your life there is some imperative coming out of left field, not o
 Yes.
 
 [02:20:53] Malachi Martin:  
-You know. Yes. And you you you you channeled. The difficulty, art, is this. But if you do that,
+You know. Yes. And you you you you channeled. The difficulty, Art, is this. But if you do that, you are sitting duck.
 
-[02:21:01] Art Bell:  
-You are
-
-[02:21:01] Malachi Martin:  
-Sitting duck.
-
-[02:21:02] Art Bell:  
-You
-
-[02:21:03] Malachi Martin:  
-Open the door and say, "Come in." And the same thing with the Ouija board. And the same thing with many channeling activities.
+[02:21:02] Malachi Martin:  
+You open the door and say, "Come in." And the same thing with the Ouija board. And the same thing with many channeling activities.
 
 [02:21:13] Art Bell:  
 It is not necessarily the board itself; that's just cardboard. But when you use it in that manner, you're issuing an invitation.
@@ -1212,11 +1173,8 @@ It is not necessarily the board itself; that's just cardboard. But when you use 
 [02:21:21] Malachi Martin:  
 That's right, and you're saying, "The door is open. Please come in, whoever you are." You can't do that with impunity. You can't do that with impunity. And many a case we're dealing with today started with a simple thing as the Ouija board, used as a plaything, but it got serious.
 
-[02:21:38] Art Bell:  
-Then
-
-[02:21:39] Malachi Martin:  
-There are spiritual seances of the same kind, channeling, waiting for the spirits to talk. oh, they talk.
+[02:21:38] Malachi Martin:  
+Then there are spiritual seances of the same kind, channeling, waiting for the spirits to talk. Oh, they talk.
 
 [02:21:48] Art Bell:  
 Doctor, we talked about earlier the quickening. You talked about an increase in possession or exorcisms of eight hundred percent. Eight hundred percent. In how many? In what? In what span of time have we seen this increase?
@@ -1291,28 +1249,19 @@ And I was a seminarian at with the pre-mass attentions in L.A. for a while. But 
 Yes, I will briefly.
 
 [02:34:03] Caller 2:  
-And I wanted to just mention. I wanted to talk about how was a youth minister after getting out of seminary, and we were asked by the bishop to go to Ogden. We were told why the bishop wanted us to be in Ogden, and we did a retreat for 110 Hispanics, and dozens fell on the ground frothing, and I realized that I was not prepared for that, and so I fasted for about three days while we were doing that retreat, and no ills happened. But later on in in Oregon, I met somebody who was heavily involved in New Age and occult, yeah. And I got an inner word that says, "Get out of the room fast," and I was trapped. Between it was a real small room and crowded, and couldn't get out without making a scene. So I waited a couple minutes, and that night I had my first out of body experience. I was basically grabbed by a demon,
+And I wanted to just mention. I wanted to talk about how was a youth minister after getting out of seminary, and we were asked by the bishop to go to Ogden. We were told why the bishop wanted us to be in Ogden, and we did a retreat for 110 Hispanics, and dozens fell on the ground frothing, and I realized that I was not prepared for that, and so I fasted for about three days while we were doing that retreat, and no ills happened. But later on in in Oregon, I met somebody who was heavily involved in New Age and occult, yeah. And I got an inner word that says, "Get out of the room fast," and I was trapped. Between it was a real small room and crowded, and couldn't get out without making a scene. So I waited a couple minutes, and that night I had my first out of body experience. I was basically grabbed by a demon.
 
-[02:35:01] Malachi Martin:  
-And
-
-[02:35:02] Caller 2:  
-I've had occasional out of body experiences since then, and basically they are stopped by the name of Jesus.
+[02:35:01] Caller 2:  
+And I've had occasional out of body experiences since then, and basically they are stopped by the name of Jesus.
 
 [02:35:09] Malachi Martin:  
-That's right. The
-
-[02:35:11] Caller 2:  
-Only means at
-
-[02:35:11] Malachi Martin:  
-That stage, get free of it all as soon as possible.
+That's right. The only means at that stage, get free of it all as soon as possible.
 
 [02:35:14] Caller 2:  
 Yeah, those people are involved in out of body experiences. Say the name Jesus.
 
 [02:35:19] Art Bell:  
-Dangerous, doctor. Thank you for the call.
+Dangerous, Doctor? Thank you for the call.
 
 [02:35:23] Malachi Martin:  
 Very dangerous.
@@ -1333,7 +1282,7 @@ Yes, there's there's no doubt about it. There's going to be there are going to b
 Three days without sun.
 
 [02:35:57] Malachi Martin:  
-Three days without the natural light we used to art here, without that. But it's like everything else. When it takes place, they will endeavor to give it an astronomical, an astrological, an astronomical, and a geophysical explanation.
+Three days without the natural light we're used to, Art, yes. Without that. But it's like everything else. When it takes place, they will endeavor to give it an astronomical, an astrological, an astronomical, and a geophysical explanation.
 
 [02:36:15] Art Bell:  
 You know, so much of what you're saying this morning, my audience knows. You might not, because you're in Manhattan, where I presume that you've not been able to hear me.
@@ -1345,10 +1294,10 @@ Yes, I've heard everything you said tonight.
 Well, tonight, yes. But, Doctor, in just the past week, I, I, I don't know why. I asked the audience if, if one day you arose and the sun did not come up, what would you conclude? Uh huh. I just asked them that general question, and
 
 [02:36:47] Malachi Martin:  
-What was the answer? The
+What was the answer?
 
 [02:36:49] Art Bell:  
-Answer was many answers were flippant, yeah. But many answers were they would conclude that the end has begun or that a change is definitely upon us. Oh, it was just it's eerie to me that I even asked that question. I know, I know. All right, East of the Rockies, you're on the air with Doctor Malachi Martin. Where are you calling from, please?
+The answer was many answers were flippant, yeah. But many answers were they would conclude that the end has begun or that a change is definitely upon us. Oh, it was just it's eerie to me that I even asked that question. I know, I know. All right, East of the Rockies, you're on the air with Doctor Malachi Martin. Where are you calling from, please?
 
 [02:37:10] Caller 3:  
 From Fort Myers, Florida. How you doing, Doctor?
@@ -1398,13 +1347,13 @@ Yes, sir.
 [02:39:14] Caller 4:  
 I have two questions for. Is it Father Martin? Yes. I am, Art, I'm an attorney, and I've also been a Christian for right around 17 years. Yes. I've been studying demonology almost as long.
 
-[02:39:29] Unknown Speaker 7:  
+[02:39:29] Unknown Speaker 4:  
 Yes.
 
 [02:39:29] Caller 4:  
 And I have two questions for the father and a couple comments, if I could.
 
-[02:39:34] Unknown Speaker 7:  
+[02:39:34] Unknown Speaker 4:  
 Go.
 
 [02:39:34] Caller 4:  
@@ -1414,25 +1363,16 @@ First is, what is the? Well, let me preface this and say you have mentioned a co
 Christ.
 
 [02:39:51] Caller 4:  
-Okay. Yeah, you've been a little bit weak in referencing that, and I would go beyond. No, I didn't mean to be weak at all. Blood of Jesus is what. I
+Okay. Yeah, you've been a little bit weak in referencing that, and I would go beyond. No, I didn't mean to be weak at all. Blood of Jesus is what.
 
 [02:39:58] Malachi Martin:  
-Didn't mean
-
-[02:39:58] Caller 4:  
-To
-
-[02:39:58] Malachi Martin:  
-Be weak at all. It's Jesus
-
-[02:39:59] Caller 4:  
-Christ.
+I didn't mean to be weak at all. It's Jesus Christ.
 
 [02:40:00] Malachi Martin:  
 Okay,
 
 [02:40:02] Caller 4:  
-That's that's good. The second question is, I am denominationally speaking more of the Protestant tradition, and I would ask you, can a non-Catholic, without the pulpit authorisation, do exorcism?
+That's that's good. The second question is, I am denominationally speaking more of the Protestant tradition, and I would ask you, can a non-Catholic, without the Pope's authorisation, do exorcism?
 
 [02:40:15] Malachi Martin:  
 I've never come across one yet.
@@ -1441,40 +1381,34 @@ I've never come across one yet.
 Okay,
 
 [02:40:17] Malachi Martin:  
-But it may be. But I've never come across it yet. They they come to us, even though they remain Protestants, they remain Methodists, Lutherans, and Mormons, and whatever, or Jews, or Muslims, Buddhists, but they come
-
-[02:40:31] Caller 4:  
-To
-
-[02:40:32] Malachi Martin:  
-Us for exorcism.
+But it may be. But I've never come across it yet. They they come to us, even though they remain Protestants, they remain Methodists, Lutherans, and Mormons, and whatever, or Jews, or Muslims, Buddhists, but they come to us for exorcism.
 
 [02:40:33] Caller 4:  
-Okay. Well, I'd like to proffer that you're speaking to somebody who's done a number of exorcisms. Just
+Okay. Well, I'd like to proffer that you're speaking to somebody who's done a number of exorcisms. Just...
 
 [02:40:39] Malachi Martin:  
-Good
+Good.
 
 [02:40:40] Caller 4:  
-Through my life. I'm not a Catholic, and I don't have the Pope's authorization. But have they succeeded? Whose scriptures art for the benefit of your audience to support that?
+Through my life. I'm not a Catholic, and I don't have the Pope's authorization. But have they succeeded? Two scriptures, Art, for the benefit of your audience to support that?
 
 [02:40:48] Malachi Martin:  
 Have they succeeded?
 
 [02:40:51] Caller 4:  
-Is that okay if I do that art?
+Is that okay if I do that, Art?
 
 [02:40:53] Art Bell:  
 The question was, have they succeeded?
 
 [02:40:56] Caller 4:  
-Oh yes, yes. I ministered to a young lady last June. She had multiple nightmares every night. I mean, not just bad dreams, real nightmares. And we went through about oh two to three weeks of deliverance sessions and drove out twenty some demons. Many of them manifesting and speaking and telling us where they're from and
+Oh yes, yes. I ministered to a young lady last June. She had multiple nightmares every night. I mean, not just bad dreams, real nightmares. And we went through about oh two to three weeks of deliverance sessions and drove out twenty some demons. Many of them manifesting and speaking and telling us where they're from and...
 
 [02:41:17] Art Bell:  
-Doctor doctor is there a danger to what he is doing?
+Doctor, Doctor, is there a danger to what he is doing?
 
 [02:41:20] Malachi Martin:  
-Listen, in my book there is, but if he's protected, he's protected, and you may have some protection, sir, of which I do not know. It must ultimately come from Christ Jesus. In my book,
+Listen, in my book there is, but if he's protected, he's protected, and you may have some protection, sir, of which I do not know. It must ultimately come from Christ Jesus, in my book.
 
 [02:41:34] Caller 4:  
 That's what I affirm.
@@ -1483,28 +1417,22 @@ That's what I affirm.
 But if you have that protection, fine and dandy. God bless you. I'll pray for you.
 
 [02:41:41] Caller 4:  
-Thank you, Father. I
+Thank you, Father. I hope...
 
 [02:41:42] Malachi Martin:  
-Hope
-
-[02:41:42] Caller 4:  
-You
-
-[02:41:42] Malachi Martin:  
-Go right ahead.
+You go right ahead.
 
 [02:41:43] Caller 4:  
-You sounds like you you can't you can't
+You... Sounds like you...
 
 [02:41:45] Malachi Martin:  
-Expel these demons except in His name.
+You can't you can't expel these demons except in His name.
 
 [02:41:49] Caller 4:  
-That's that's affirming to hear you say that. I would like to just read two scriptures, Art. That are one of them is one of my favorite verses in this area. Another one that just
+That's that's affirming to hear you say that. I would like to just read two scriptures, Art, that are... One of them is one of my favorite verses in this area. Another one that just...
 
 [02:41:59] Art Bell:  
-I would prefer you don't do that. I thank you for the call, sir. But it is possible, then, doctor, that somebody, a lay person, could successfully do an exorcism.
+I would prefer you don't do that. I thank you for the call, sir. But it is possible, then, doctor, that somebody, a lay person, could successfully do an exorcism?
 
 [02:42:11] Malachi Martin:  
 That's right. He must therefore have been granted the authority of Christ Jesus. He must have been, and that's not impossible. It's not necessarily, absolutely metaphysically necessary. Come through a churchman, through an ecclesiastic. Normally, in my life, it always has. But if somebody else can do it directly with a gift from the Lord, more power to him.
@@ -1537,13 +1465,13 @@ Of course, Art. You and I know, as sensible men, it's very hazardous to to guess
 Doctor. With changes, Earth changes with things that will occur. It seems so unfair because when these changes begin, clearly those in third world nations, underdeveloped nations, will suffer and die at a disproportionate rate.
 
 [02:45:25] Malachi Martin:  
-I do not know that art for sure. I think that where things will be really bad will be in our overcrowded Western cities, our big cities, say Mexico City with thirty million, or Atlanta, or Los Angeles, or New York, or Chicago-the big urban settlements-I think there's where the real suffering will take place. Now, I think that the people living in Patagonia, the people living in Tasmania, the natives, as we call them, we're natives too, but we always refer to the others as the natives.
+I do not know that, Art, for sure. I think that where things will be really bad will be in our overcrowded Western cities, our big cities, say Mexico City with thirty million, or Atlanta, or Los Angeles, or New York, or Chicago-the big urban settlements-I think there's where the real suffering will take place. Now, I think that the people living in Patagonia, the people living in Tasmania, the natives, as we call them, we're natives too, but we always refer to the others as the natives.
 
 [02:46:04] Art Bell:  
 Yes,
 
 [02:46:05] Malachi Martin:  
-With our post-colonial mind, we still say that art, you know. And I remember always making my British friends uncomfortable by referring to them as native British, but there was no thing of the native British. Only the natives were only in Africa, but the British at that time, anyway. But the the the the the suffering may be more intense in what we call civilization. Maybe much more intense because we are more dependent. I mean, look, think what would happen to New York if the water supply is cut off and the electricity and the gas.
+With our post-colonial mind, we still say that, Art, you know. And I remember always making my British friends uncomfortable by referring to them as native British, but there was no thing of the native British. Only the natives were only in Africa, but the British at that time, anyway. But the the the the the suffering may be more intense in what we call civilization. Maybe much more intense because we are more dependent. I mean, look, think what would happen to New York if the water supply is cut off and the electricity and the gas.
 
 [02:46:37] Art Bell:  
 Oh yes, oh that's that's obvious, very clear. What has been your toughest, your hardest exorcism, as you look back?
@@ -1609,19 +1537,19 @@ Yeah, yeah. You you can't you can't give it to somebody else.
 You know, you give something which is of of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
 
 [02:50:28] Art Bell:  
-So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's it
+So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's...
 
 [02:50:37] Malachi Martin:  
-Is, and you know that if you if you were to get close to the present Pope, that's what strikes you about him at certain moments, the complete draining of his spirit. I remember I had to convey a message to him once he came home from a ten day tour of the Far East, and
+It is, and you know that if you if you were to get close to the present Pope, that's what strikes you about him at certain moments, the complete draining of his spirit. I remember I had to convey a message to him once he came home from a ten day tour of the Far East, and...
 
 [02:50:58] Art Bell:  
-Doctor doctor, we're the top of the hour. Are you constitutionally capable of another hour?
+Doctor, Doctor, we're at the top of the hour. Are you constitutionally capable of another hour?
 
 [02:51:04] Malachi Martin:  
 Yes.
 
 [02:51:05] Art Bell:  
-You are.
+You are?
 
 [02:51:06] Malachi Martin:  
 Of course, I am. Yes.
@@ -1639,16 +1567,16 @@ What I'm advertising here should be in every single American household. Christma
 This person accepted possession, and was possessed and infested, and the demonic power took over. I'd love to know what happened subsequently. There's no doubt about it. It's a genuine. Everything there is genuine, and this was copied from a book, but it's a genuine. They're genuine phenomena.
 
 [03:07:23] Art Bell:  
-These things really happen. Doors slam. They really
+These things really happen. Doors slam.
 
 [03:07:26] Malachi Martin:  
-Happen. They do. But you see, the point is this: that
+They really happen. They do. But you see, the point is this: that if you go to a doctor and tell him that, you know, he sends you to a shrink.
 
-[03:07:30] Caller 4:  
-If
+[03:07:35] Art Bell:  
+Sure.
 
-[03:07:31] Malachi Martin:  
-You go to a doctor and tell him that, you know, he sends you to a shrink. Sure. But it doesn't help to go to a shrink with these things at all, unless the shrink knows what he's talking about and sends you off to an exorcist. And apropos of that, remember the you got also got a letter or a fax from somebody asking you to dis this cease and desist from this conversation.
+[03:07:37] Malachi Martin:  
+But it doesn't help to go to a shrink with these things at all, unless the shrink knows what he's talking about and sends you off to an exorcist. And apropos of that, remember the you got also got a letter or a fax from somebody asking you to desist, cease and desist from this conversation?
 
 [03:07:53] Art Bell:  
 Correct.
@@ -1672,13 +1600,13 @@ Sixteen, and I have one at the present moment called "Windswept House," which is
 It's called Windswept House.
 
 [03:09:32] Malachi Martin:  
-That's right. Published by
+That's right. Published by Doubleday.
 
 [03:09:34] Art Bell:  
-Double Day. Double Day. So your books are generally available in bookstores. That's
+Doubleday. So your books are generally available in bookstores?
 
 [03:09:38] Malachi Martin:  
-Right. They are, or in paperback. This one is still not in paperback. It will be next year.
+That's right. They are, or in paperback. This one is still not in paperback. It will be next year.
 
 [03:09:43] Art Bell:  
 What What doctor are ghosts?
@@ -1693,19 +1621,13 @@ Yes, sir.
 Genuine ghosts are visitations by people already dead, who are allowed by God to visit the living for some reason or other, usually known to the person visited, but not admitted by them until they wake up. There are some cases where what we call ghosts is demonic infestation of a house, or a city, or a street. It does happen.
 
 [03:10:25] Art Bell:  
-Have you had occasion where you have exorcised a spirit or a ghost or whatever it is, from from a house,
+Have you had occasion where you have exorcised a spirit or a ghost or whatever it is, from from a house, from a structure?
 
 [03:10:33] Malachi Martin:  
-From
-
-[03:10:33] Art Bell:  
-A structure,
-
-[03:10:33] Malachi Martin:  
-In a house, yes, going from room to room, and expelling the demon. It must be done. I'll be doing that in December in in Washington, DC. You are
+In a house, yes, going from room to room, and expelling the demon. It must be done. I'll be doing that in December in in Washington, DC.
 
 [03:10:46] Art Bell:  
-In your seventies again. Again, I ask you, concern about yourself: Is there does there not come a time when physically you should refrain from doing this?
+You are in your seventies again. Again, I ask you, concern about yourself: Is there does there not come a time when physically you should refrain from doing this?
 
 [03:10:57] Malachi Martin:  
 Yes, and I have refrained to a large extent. It's nothing like the febrile activity of my forties and fifties and sixties. No, I haven't. Then I've had open heart surgery and two heart attacks. So you know, simply the nature of things has imposed a certain restraint on me.
@@ -1720,13 +1642,7 @@ One of them was.
 One of them was.
 
 [03:11:22] Malachi Martin:  
-Yes,
-
-[03:11:22] Art Bell:  
-The
-
-[03:11:22] Malachi Martin:  
-Bad one. But that's the price you pay, and art-you know-we're only here for a short time.
+Yes, the bad one. But that's the price you pay, and Art-you know-we're only here for a short time.
 
 [03:11:31] Art Bell:  
 It is true. It is true. All right, let's go back to the phones west of the Rockies. You're on the air with Doctor Malachi Martin. Hi, where are you, please?
@@ -1737,14 +1653,17 @@ I'm in Fairbanks, Alaska.
 [03:11:40] Art Bell:  
 Fairbanks, Alaska. Yes, sir.
 
-[03:11:42] Caller 5:  
-What's on your
-
 [03:11:42] Malachi Martin:  
-Mind, sir?
+What's on your mind, sir?
 
 [03:11:44] Caller 5:  
-Again, what's on your mind? I have a question for you. I used to be involved in magic before I was a Christian.
+Say again?
+
+[03:11:45] Malachi Martin:  
+What's on your mind?
+
+[03:11:46] Caller 5:  
+I have a question for you. I used to be involved in magic before I was a Christian.
 
 [03:11:51] Caller 5:  
 Huh. And summoning demons and all that kind of strange stuff.
@@ -1753,10 +1672,10 @@ Huh. And summoning demons and all that kind of strange stuff.
 Yes.
 
 [03:11:54] Caller 5:  
-The question I have for you, though, is now there's a person up here who is infested with them. Who's in touch
+The question I have for you, though, is now there's a person up here who is infested with them.
 
 [03:12:01] Malachi Martin:  
-With what?
+Who's in touch with what?
 
 [03:12:02] Caller 5:  
 Demons. I mean, you can you can actually see it because some of the stuff he does. Yes. And I was just wondering, as a Christian, should I even attempt to cast them out, or just leave them alone?
@@ -1764,17 +1683,8 @@ Demons. I mean, you can you can actually see it because some of the stuff he doe
 [03:12:12] Art Bell:  
 Oh, that's a good question.
 
-[03:12:14] Caller 5:  
-It is
-
-[03:12:15] Malachi Martin:  
-Unless you have special authority. Don't touch it with a bud. Don't touch it. Keep away from it. Protect yourself. Don't don't attempt
-
-[03:12:25] Caller 5:  
-To
-
-[03:12:25] Malachi Martin:  
-Deal with it.
+[03:12:14] Malachi Martin:  
+It is. Unless you have special authority. Don't touch it with a bud. Don't touch it. Keep away from it. Protect yourself. Don't don't attempt to deal with it.
 
 [03:12:26] Art Bell:  
 Is that is that clear enough for you, caller?
@@ -1825,10 +1735,10 @@ Okay, that's that's all I wanted to know about that. But...
 That's all I'm willing to say.
 
 [03:13:04] Caller 6 (Bill):  
-Yeah. Hey, Doctor Martin. Yeah, it's a pleasure and honor to speak with you, sir. Thanks very
+Yeah. Hey, Doctor Martin. Yeah, it's a pleasure and honor to speak with you, sir.
 
 [03:13:09] Malachi Martin:  
-Much.
+Thanks very much.
 
 [03:13:10] Caller 6 (Bill):  
 Yeah, thank you. I was listening to Art's show earlier, and I believe Sunday night you had a Dreamland thing where you had a séance. Is that correct, Art?
@@ -1843,10 +1753,10 @@ I recall. I believe a woman called in and said she heard a female voice in the b
 Yes,
 
 [03:13:43] Caller 6 (Bill):  
-But nonetheless, Doctor Martin, my question for you is just very simply: what is the the role of a séance in the in the act of demonic possession? And
+But nonetheless, Doctor Martin, my question for you is just very simply: what is the the role of a séance in the in the act of demonic possession? And...
 
 [03:13:52] Malachi Martin:  
-The role of the séance is chiefly this: it leads you open to invasion, because the essence of a séance is the sitting or standing or lying down. It depends on what physical posture they take, and trying to commune, to communicate, and to commune with the spirits, and that means. opening the channels of your mind and will. And if you do that, you're sitting duck.
+The role of the séance is chiefly this: it lays you open to invasion, because the essence of a séance is the sitting or standing or lying down. It depends on what physical posture they take, and trying to commune, to communicate, and to commune with the spirits, and that means opening the channels of your mind and will. And if you do that, you're sitting duck.
 
 [03:14:23] Art Bell:  
 A sitting duck. All right. First time caller line. You're on the air with Doctor Malachi Martin. Hello.
@@ -1864,10 +1774,10 @@ I have a question. My sister-in-law that lives with us is mentally retarded.
 Yes.
 
 [03:14:38] Caller 7 (Rita):  
-And I feel that sometimes what I see coming out of her is like a demonic thing. What happens is if you ask her who her friend is, you know, and you ask her in a certain way, she'll say, "My friend is Satan of the Black Mountain." And if my daughter knows how to get her going and just get crazy, and I just wonder sometimes if has
+And I feel that sometimes what I see coming out of her is like a demonic thing. What happens is if you ask her who her friend is, you know, and you ask her in a certain way, she'll say, "My friend is Satan of the Black Mountain." And if my daughter knows how to get her going and just get crazy, and I just wonder sometimes if...
 
 [03:15:09] Malachi Martin:  
-She always been like this?
+Has she always been like this?
 
 [03:15:11] Caller 7 (Rita):  
 Well, not from the start of my marriage to my husband. He told me he said she's evil, and she has evil ways about her.
@@ -1878,17 +1788,14 @@ Has she always been retarded?
 [03:15:21] Caller 7 (Rita):  
 As far as yes, as far as he knows, she was born that way, and she's got like the mentality of a five year old.
 
-[03:15:31] Unknown Speaker 8:  
-That's
-
-[03:15:32] Caller 7 (Rita):  
-What the doctors have said. Now I've seen her as normal as you and I. I mean, I don't know how you are, but I mean,
+[03:15:31] Caller 7 (Rita):  
+That's what the doctors have said. Now I've seen her as normal as you and I. I mean, I don't know how you are, but I mean,
 
 [03:15:38] Malachi Martin:  
-Yeah, you can presume her normal. Yeah, but
+Yeah, you can presume her normal.
 
 [03:15:43] Caller 7 (Rita):  
-She, she, see, my my daughter pretends to vomit, and she'll just go off.
+Yeah, but she, she, see, my my daughter pretends to vomit, and she'll just go off.
 
 [03:15:48] Malachi Martin:  
 Yeah,
@@ -1947,11 +1854,8 @@ And
 [03:17:32] Art Bell:  
 Is that is that most priests, doctor, or a majority of them?
 
-[03:17:36] Unknown Speaker 9:  
-Unfortunately,
-
-[03:17:37] Malachi Martin:  
-Today a majority, because you see now when they're training in seminaries, they're not given any formation whatever. They're given no formation, no theological formation, and no instruction. And then a lot of them, a lot of the professors in seminaries, a lot of the trainers, a lot of the bishops don't believe in the devil. And that's great PR for him, because it means, as you know, during the war, the successful spy was the one nobody knew was a spy.
+[03:17:36] Malachi Martin:  
+Unfortunately, today a majority, because you see now when they're training in seminaries, they're not given any formation whatever. They're given no formation, no theological formation, and no instruction. And then a lot of them, a lot of the professors in seminaries, a lot of the trainers, a lot of the bishops don't believe in the devil. And that's great PR for him, because it means, as you know, during the war, the successful spy was the one nobody knew was a spy.
 
 [03:18:08] Art Bell:  
 Well, how how can a dumb question from layman? How can a priest believe in the Almighty and not the other force? I mean, because
@@ -1999,25 +1903,22 @@ They're not afraid of anything else, and therefore they try and cover anything u
 What are your feelings about vows of celibacy?
 
 [03:21:07] Malachi Martin:  
-I'll tell you something. My experience as follows: whether as a chaplain in the U.S. Air Force, which I was, oh, or as as a parish priest, which I have functioned as, and as a priest now dealing with people, there is no doubt about it that a priest who is a celibate, a real celibate, not just a eunuch, you know, a
+I'll tell you something. My experience as follows: whether as a chaplain in the U.S. Air Force, which I was, oh, or as as a parish priest, which I have functioned as, and as a priest now dealing with people, there is no doubt about it that a priest who is a celibate, a real celibate, not just a eunuch, you know, a real celibate,
 
 [03:21:31] Art Bell:  
-Real celibate, yes,
+Yes.
 
 [03:21:32] Malachi Martin:  
 Many many who take the vow of celibacy are really eunuchs. Somebody has put a chastity belt on them and thrown away the key, and they're looking for the key, and sometimes they find it to be to be rude and lewd about it, but genuine celibacy makes you so specialized that people can confide in you,
 
-[03:21:52] Art Bell:  
-And
-
 [03:21:52] Malachi Martin:  
-They know you belong to them and them alone, and they they know you're not going home at night to your wife, and there's nothing wrong with that, but you're not sharing anything with anybody. Your heart, your heart belongs to Christ as a celibate. If you're truly a celibate, but celibacy is a very it's a gift, by the way, and it's a rare thing. The practice of celibacy. There are a lot of celibates who take that vow, but the practice of celibacy does make a man very special because he is uniquely devoted. And by the way, I don't know if you've found this out, but the biggest psychiatrists I know, the biggest surgeons, they're practically celibate.
+And they know you belong to them and them alone, and they they know you're not going home at night to your wife, and there's nothing wrong with that, but you're not sharing anything with anybody. Your heart, your heart belongs to Christ as a celibate. If you're truly a celibate, but celibacy is a very it's a gift, by the way, and it's a rare thing. The practice of celibacy. There are a lot of celibates who take that vow, but the practice of celibacy does make a man very special because he is uniquely devoted. And by the way, I don't know if you've found this out, but the biggest psychiatrists I know, the biggest surgeons, they're practically celibate.
 
 [03:22:31] Art Bell:  
-Yes, they really
+Yes.
 
 [03:22:32] Malachi Martin:  
-Are.
+They really are.
 
 [03:22:32] Art Bell:  
 But there's a price in that. Ah,
@@ -2043,14 +1944,17 @@ All right, I'm sort of sorting through the faxes and questions that I'm getting.
 [03:32:06] Malachi Martin:  
 Go to the local priest, bishop, and get an exorcist.
 
-[03:32:14] Malachi Martin:  
-An exorcist. Get an exorcist.
+[03:32:14] Art Bell:  
+An exorcist.
+
+[03:32:15] Malachi Martin:  
+Get an exorcist.
 
 [03:32:15] Art Bell:  
-Hard are they to find
+How hard are they to find today?
 
 [03:32:17] Malachi Martin:  
-Today? Not so difficult. In certain places they don't exist, but in other places they do. And the first place to go to is the diocese and chancery, or the local parish priest.
+Not so difficult. In certain places they don't exist, but in other places they do. And the first place to go to is the diocese and chancery, or the local parish priest.
 
 [03:32:28] Art Bell:  
 All right, good advice, Mr. Bell. This is Catherine from the Gulf Coast area of Texas. Would you please ask Father Martin this question? Father John O'Connor, not Cardinal John O'Connor, said because the energy loss from a true exorcist is so great that a Catholic exorcist lives only about fifteen years after he is deeply involved in this. He further says the hatred from the demon is so horrendous that it literally drains him. Yes.
@@ -2128,7 +2032,7 @@ Yes, to end all the trouble.
 Yes, many believe that the Ark of the Covenant is close.
 
 [03:35:23] Malachi Martin:  
-It may well, art. It may well be. As I say, I have a feeling that we will find the Ark of the Covenant. That God will allow us find it. But I have no, I have no archaeological reason for saying that.
+It may well, Art. It may well be. As I say, I have a feeling that we will find the Ark of the Covenant. That God will allow us find it. But I have no, I have no archaeological reason for saying that.
 
 [03:35:36] Art Bell:  
 All right. One more, and then we'll go back to the phones. Joseph in Seattle wants to know: Do you have any comment about the numerous sightings and encounters of, and with what are being called extraterrestrial beings and their relationship, if any, with demons, angels, and the quickening process?
@@ -2152,10 +2056,10 @@ No, it would not. Not the slightest way. It would expand my consciousness. For i
 Certainly was.
 
 [03:36:46] Malachi Martin:  
-It was a mind opener. I mean, it it it it it revolutionised the whole of Europe and the whole of the world, and they found it impossible to believe it at the beginning because they believed there were two headed men and giants and misshapen creatures outside Europe. They didn't know anything better. Then they suddenly found out that there were generations of people living outside of Europe that had lived and died for hundreds and hundreds of years. So revolutionised, and they didn't lose their faith. They they on on the contrary, they expanded it. I have an inkling. I don't know, but from the data so far assembled, I've a feeling that there's no there are no terrestrial there's no extraterrestrial life within our
+It was a mind opener. I mean, it it it it it revolutionised the whole of Europe and the whole of the world, and they found it impossible to believe it at the beginning because they believed there were two headed men and giants and misshapen creatures outside Europe. They didn't know anything better. Then they suddenly found out that there were generations of people living outside of Europe that had lived and died for hundreds and hundreds of years. So revolutionised, and they didn't lose their faith. They they on on the contrary, they expanded it. I have an inkling. I don't know, but from the data so far assembled, I've a feeling that there's no there are no terrestrial there's no extraterrestrial life within our galaxy.
 
 [03:37:33] Art Bell:  
-Galaxy-that may well be.
+That may well be.
 
 [03:37:34] Malachi Martin:  
 I think it's outside our galaxy.
@@ -2167,12 +2071,12 @@ That may well be,
 But that's only my own assessment. I'm not an astronomer.
 
 [03:37:41] Art Bell:  
-First-time caller line, you're on the air with Dr. Malachi Martin Hein.
+First-time caller line, you're on the air with Dr. Malachi Martin. Hi.
 
 [03:37:45] Caller 8:  
 Hello, Dr. Martin. Yes. Yes. About five years ago, I had a in a weak moment.
 
-[03:37:54] Unknown Speaker 8:  
+[03:37:54] Unknown Speaker 5:  
 Yes.
 
 [03:37:54] Caller 8:  
@@ -2182,69 +2086,48 @@ I had a suicide attempt. Yes. It seemed like there were forces in the house that
 Yes.
 
 [03:38:27] Caller 8:  
-And it seemed as though I was saved, but I've had nothing but bad luck since this time. Can you tell me? Well, if you have dabbled in the Ouija board
+And it seemed as though I was saved, but I've had nothing but bad luck since this time. Can you tell me?
 
 [03:38:44] Malachi Martin:  
-Seriously, and if you have dabbled in any, it's occult. There's no doubt about that. You're dealing with occult forces. Then you may have some attachments to you that you don't like, spiritual
-
-[03:38:59] Caller 8:  
-Attachments
-
-[03:39:01] Malachi Martin:  
-In your spirit, and you want to get rid of
+Well, if you have dabbled in the Ouija board seriously, and if you have dabbled in any, it's occult. There's no doubt about that. You're dealing with occult forces. Then you may have some attachments to you that you don't like, spiritual attachments in your spirit, and you want to get rid of them.
 
 [03:39:03] Caller 8:  
-Them. Yes, and you want to get a good priest who can get rid of them for you. It's very hard to get rid of them yourself, but a good priest can do that. I am not a. I'm not a Catholic, or
+Yes, and you want to get a good priest who can get rid of them for you. It's very hard to get rid of them yourself, but a good priest can do that. I am not a. I'm not a Catholic, or
 
 [03:39:20] Malachi Martin:  
 That doesn't matter.
 
 [03:39:21] Caller 8:  
-It doesn't matter.
+It doesn't matter?
 
 [03:39:22] Malachi Martin:  
-It doesn't matter. You're a human being, all right. You were redeemed by Christ, whether you like it or not,
-
-[03:39:28] Art Bell:  
-Whether
-
-[03:39:28] Malachi Martin:  
-You believe it or not.
+It doesn't matter. You're a human being, all right. You were redeemed by Christ, whether you like it or not, whether you believe it or not.
 
 [03:39:31] Art Bell:  
-So seek proper help. That's right, Doctor. The nature of suicide. Yes. What happens to a soul that commits suicide? Well,
+So seek proper help. That's right, Doctor. The nature of suicide. Yes. What happens to a soul that commits suicide?
 
-[03:39:43] Caller 8:  
-You know, it's called Satan's eighth sacrament,
+[03:39:43] Malachi Martin:  
+Well, you know, it's called Satan's eighth sacrament, suicide. There are seven satanic sacraments, apparently, but the suicide is the is the eighth one. The what happens is briefly this:
 
-[03:39:46] Malachi Martin:  
-Suicide. There are seven satanic sacraments, apparently, but the suicide is the is the eighth one. The what happens is briefly this:
+[03:40:03] Malachi Martin:  
+That by my own hand I cut myself off from leading a life according to God's will, who is the master of life and of death. And by doing that, I violate a fundamental commandment of His, which is "Do not kill yourself." It's a fundamental law in my nature.
 
-[03:40:03] Caller 8:  
-That by my own hand I cut myself off from leading a life according to God's will, who is the master of life and of death. And by doing that, I violate a fundamental commandment of His, which is " Do not kill yourself." It's a fundamental
-
-[03:40:26] Malachi Martin:  
-Law in my nature.
-
-[03:40:29] Caller 8:  
-I
-
-[03:40:31] Malachi Martin:  
-Thereby enter the grey area where I can never see the light again. I can never be with God. I can never have happiness,
-
-[03:40:42] Caller 8:  
-And I suffer the torment of being separated from the one thing that would have made me
-
-[03:40:47] Malachi Martin:  
-Happy, would have made me beatified me forever, God and His beauty and His truth and His heaven.
+[03:40:29] Malachi Martin:  
+I thereby enter the grey area where I can never see the light again. I can never be with God. I can never have happiness, and I suffer the torment of being separated from the one thing that would have made me happy, would have made me beatified me forever, God and His beauty and His truth and His heaven.
 
 [03:40:56] Art Bell:  
-What about what about those people that suffer physical maladies that are terminal and horrible and simply I know, I know, simply want out. And I I've thought about this and talked about it on the radio as it talks over many years. And my position was always sort of whose life is it anyway? I'll be in control of my own life. Nobody will tell me what to do. My wife told me, Doctor, don't do it. Even if you're suffering, you are meant to go through this. And if you don't go through it, something terrible is going to happen. So, and those words have rung in my ears for years.
+What about what about those people that suffer physical maladies that are terminal and horrible and simply...
+
+[03:41:04] Malachi Martin:  
+I know, I know.
+
+[03:41:05] Art Bell:  
+Simply want out? And I I've thought about this and talked about it on the radio as it talks over many years. And my position was always sort of whose life is it anyway? I'll be in control of my own life. Nobody will tell me what to do. My wife told me, Doctor, "Don't do it. Even if you're suffering, you are meant to go through this. And if you don't go through it, something terrible is going to happen." So, and those words have rung in my ears for years.
 
 [03:41:33] Malachi Martin:  
-I know, and they ring in my ears now that she's said them, and I won't forget them. They've been said to me on other occasions by other people for other reasons, for the same reasons. The I don't know. I really don't know, Artan. The whole of human history that I have read and talked about and inquired into, I don't know of any explanation justifying human suffering, except the sufferings of Jesus Christ on His cross. If I can identify with His sufferings, in spite of my cancer, in spite of my arthritis, in spite of my AIDS, if I have these things, if I can identify with His sufferings, I can merit.
+I know, and Art, they ring in my ears now that you've said them, and I won't forget them. They've been said to me on other occasions by other people for other reasons, for the same reasons. The I don't know. I really don't know, Art, in the whole of human history that I have read and talked about and inquired into, I don't know of any explanation justifying human suffering, except the sufferings of Jesus Christ on His cross. If I can identify with His sufferings, in spite of my cancer, in spite of my arthritis, in spite of my AIDS, if I have these things, if I can identify with His sufferings, I can merit.
 
-[03:42:20] Unknown Speaker 10:  
+[03:42:20] Art Bell:  
 Yes.
 
 [03:42:21] Malachi Martin:  
@@ -2287,19 +2170,19 @@ All right. Yeah.
 Okay. Thank you for the opportunity to speak with Dr. Malachi. I had a couple of questions, but for first, I was very concerned about something that you said. You, you had stated that something about the draining of your spirit. Yes, that's right. What? What? I didn't. I didn't really understand.
 
 [03:43:45] Art Bell:  
-All right, all right, all right. Let's let's try and explain that again. In the course of an exorcism, your spirit is drained, or a piece of you is lost forever. Is that about right? That's
+All right, all right, all right. Let's let's try and explain that again. In the course of an exorcism, your spirit is drained, or a piece of you is lost forever. Is that about right?
 
 [03:43:57] Malachi Martin:  
-About it. You give out something you can't get back. Otherwise, you don't. You're no good. You're not effective. It's like the love you give your child, or your wife, or your husband, or your country, or a cause. If you really give love, you don't get it back.
+That's about it. You give out something you can't get back. Otherwise, you don't. You're no good. You're not effective. It's like the love you give your child, or your wife, or your husband, or your country, or a cause. If you really give love, you don't get it back.
 
 [03:44:15] Art Bell:  
 Does that help you, caller?
 
 [03:44:17] Caller 9:  
-Well, I I just we can want to humbly say that that there is that one infinite spirit of love that is inexhaustible. That's right. That's right. My but but the question that I had, you know, in my studying of metaphysics, and I try to, I I do, stay within, you know, the the matrix of of Christian principles. Yes, yes. I you know, but I come to realize that throughout Christendom that there is much phenomena to be studied. You know, from the Appalachian people who handle serpents and drink poison in the name of Christ and Gnosticalia and the church of the Demons and these exorcisms and apparitions and so
+Well, I I just we can want to humbly say that that there is that one infinite spirit of love that is inexhaustible. That's right. That's right. My but but the question that I had, you know, in my studying of metaphysics, and I try to, I I do, stay within, you know, the the matrix of of Christian principles. Yes, yes. I you know, but I come to realize that throughout Christendom that there is much phenomena to be studied. You know, from the Appalachian people who handle serpents and drink poison in the name of Christ and Gnosticalia and the church of the Demons and these exorcisms and apparitions and...
 
 [03:45:09] Art Bell:  
-Your question is?
+So your question is?
 
 [03:45:10] Caller 9:  
 Well, I just wanted him to comment on that. And another question that I had was that, yes, is, is not the revelation, in your thinking, a prophecy of mass exorcism?
@@ -2341,13 +2224,7 @@ Yes, Thomas.
 It's an honor to speak to you, Father Martin.
 
 [03:46:13] Malachi Martin:  
-Thank you very
-
-[03:46:14] Caller 10 (Thomas):  
-Much for doing
-
-[03:46:14] Malachi Martin:  
-That.
+Thank you very much for doing that.
 
 [03:46:15] Caller 10 (Thomas):  
 Yes, I just finished reading. I just finished reading your book, *Hostage to the Devil*. Ah. And I thought it was one of the best books I've ever read. It was fascinating. And in one of the chapters, you spoke about a professor who was one of the leaders in parapsychic development and astral travel.
@@ -2383,7 +2260,7 @@ Oh yeah. Oh yeah.
 What is a person doing when when they remote view? It's not exactly an out of body or is it out of body and they are subject then to all kinds of things as you are when you open other doors with Ouija boards or whatever.
 
 [03:47:24] Malachi Martin:  
-I'll tell you what it is art really what is at stake and it's a very volatile. It's like nitroglycerin for the soul. It's this. There are latent powers in us all.
+I'll tell you what it is, Art, really what is at stake and it's a very volatile. It's like nitroglycerin for the soul. It's this. There are latent powers in us all.
 
 [03:47:39] Art Bell:  
 Yes, I believe that.
@@ -2410,10 +2287,10 @@ So do I.
 Yeah. But not for me. Thank you very much. I I'm a coward. I run. I really do. Art. I have nothing to do with it. I want to stay with the devils, not with the angels.
 
 [03:50:09] Art Bell:  
-You know, cir circling back. You again. I I can't get it out of my mind. There are these people who have comfortably made a deal and are living with this deal. Oh
+You know, cir circling back. You again. I I can't get it out of my mind. There are these people who have comfortably made a deal and are living with this deal.
 
 [03:50:17] Malachi Martin:  
-Yes, oh yes, and they they expect to go home to Satan.
+Oh yes, oh yes, and they they expect to go home to Satan.
 
 [03:50:21] Art Bell:  
 Oh yes, are there more and more of these people? You see them, you know them.
@@ -2422,7 +2299,7 @@ Oh yes, are there more and more of these people? You see them, you know them.
 More and more, there are more and more appearing to be there. Anyway, and it's very hard to get away from the impression that there are more disciples than there ever were before of Lucifer, Lucifer in particular, not much Satan,
 
 [03:50:42] Art Bell:  
-Lucifer. listen, Doctor, we are at the end of another hour.
+Lucifer. Listen, Doctor, we are at the end of another hour.
 
 [03:50:46] Malachi Martin:  
 Okay.
