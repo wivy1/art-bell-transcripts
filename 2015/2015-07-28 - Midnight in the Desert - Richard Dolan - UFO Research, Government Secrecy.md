@@ -108,7 +108,7 @@ No, unfortunately. What we do have is radar data, however, which was acquired by
 Yeah, yeah. Just disappeared.
 
 [00:21:55] Richard Dolan:  
-I mean, there are some good sightings they go on in this century, and there's many, many more. I think those are the two spectacular ones, probably in America, of the 21st century, off the top of my head. Oh, and then of course, let's not forget the O'Hare Airport sighting in 2006.
+I mean, there are some good sightings. They go on in this century, and there's many, many more. I think those are the two spectacular ones, probably in America, of the 21st century, off the top of my head. Oh, and then of course, let's not forget the O'Hare Airport sighting in 2006.
 
 [00:22:12] Art Bell:  
 Oh, yes. Oh, yes.
@@ -817,7 +817,7 @@ So it's interesting. I mean, you know, the thing about the ancient UFO connectio
 The Vatican has been saying interesting things, more sort of progressively more interesting things about the possibility of life elsewhere.
 
 [01:55:12] Richard Dolan:  
-I think they're covering their bets, honestly. I think the Vatican, look, they're a 2,000-year-old institution. I do think that they've had some secrets that they've acquired over the years, and maybe they are covering their bets. I do wonder.
+I think they're covering their bets on this. I think the Vatican, look, they're a 2,000-year-old institution. I do think that they've had some secrets that they've acquired over the years, and maybe they are covering their bets. I do wonder.
 
 [01:55:24] Art Bell:  
 Mike, you're on the air with Richard Dolan. Hi.
@@ -1231,7 +1231,7 @@ Another prediction. Listen, isn't anyone other than myself tired of the predicti
 Oh yeah,
 
 [02:25:34] Richard Dolan:  
-That didn't happen. You were supposed to have 51% positive karma, and then hey, you would ascend after December 21, 2012. There was nearly a 10-year buildup for that one. A lot of wasted energy and time. There was supposed to be the comet Elenin. This was promoted by Richard Hoagland, among other people, back in 2011. That was supposed to be Nibiru, also, if you recall. This is such an old theme, and I would have thought that the 2012 ascension would have put all of that to rest. But no, apparently people have to continue to make their predictions over imminent salvation from Galactic Space Brothers or what have you. Look, you know, I'm just reminded of P.T. Barnum. A sucker is born every minute. It just never seems to change. Look, predictions are not what we really need to be about. Okay, we need to really take a cold eye and look at the world around us. That includes the UFO situation. That includes a lot of other things, and deal with what we have to deal with, rather than waste our energies. And I really mean this. Maybe that's disinformation. All right. In other words, when you've got something really important going on, and people are continually being led down these fantasy paths that end up giving us nothing. They give us nothing at all.
+That didn't happen. You were supposed to have 51% positive karma, and then hey, you would ascend after December 21, 2012. There was nearly a 10-year buildup for that one. A lot of wasted energy and time. There was supposed to be the comet Elenin. This was promoted by Richard Hoagland, among other people, back in 2011. That was supposed to be Nibiru, also, if you recall. This is such an old theme, and I would have thought that the 2012 ascension would have put all of that to rest. But no, apparently people have to continue to make their predictions over imminent salvation from Galactic Space Brothers or what have you. Look, you know, I'm just reminded of P.T. Barnum. "A sucker is born every minute." It just never seems to change. Look, predictions are not what we really need to be about, okay? We need to really take a cold eye and look at the world around us. That includes the UFO situation. That includes a lot of other things, and deal with what we have to deal with, rather than waste our energies. And I really mean this. Maybe that's disinformation, all right? In other words, when you've got something really important going on, and people are continually being led down these fantasy paths that end up giving us nothing. They give us nothing at all.
 
 [02:26:53] Art Bell:  
 So of course, one of these days, one of these days, Richard, maybe they'll be right, and you know, there'll be nobody around to say I told you so.
