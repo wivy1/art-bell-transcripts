@@ -2794,7 +2794,7 @@ Keith. All right, Keith.
 I was on the show Who Wants to Be a Millionaire about a year ago.
 
 [01:57:05] Art Bell:  
-You were.
+You were?
 
 [01:57:06] Caller 64 (Keith):  
 I was quite nervous, but I did pretty good till the $8,000 question. I used two lifelines, the audience, and it was split 35-35. I phoned a friend, and I got it. I cruised up to the $32,000 level. No lifelines. I stumbled at the $125,000 question. That was a hard one. I knocked it down to 50-50. The last three went in order C, D, C. So using that, I just picked A, just point blank, and it was correct.
@@ -2809,10 +2809,10 @@ Yes. It just went C, D, C, and I just looked at it and went, "A."
 All right.
 
 [01:57:47] Caller 64 (Keith):  
-So now
+So now-
 
 [01:57:48] Art Bell:  
-You're at 125,000.
+You're at $125,000?
 
 [01:57:50] Caller 64 (Keith):  
 No, the $250,000 question.
@@ -2824,7 +2824,7 @@ Oh.
 I had right on the notes. *Do Androids Dream of Electric Sheep?* was based on what movie? *Blade Runner*. That was my favorite movie. I had a preview of the $500,000, but I just walked away. Here's the catch.
 
 [01:58:05] Art Bell:  
-You walked away with 250 grand.
+You walked away with 250 grand?
 
 [01:58:07] Caller 64 (Keith):  
 Yes. Here's the catch. I didn't receive a penny of it because I lied on my application and gave my friend's address.
@@ -2848,7 +2848,7 @@ And you're Canadian.
 Yep.
 
 [01:58:23] Art Bell:  
-And so on that basis, because you didn't tell the truth, they kept your money.
+And so on that basis, because you didn't tell the truth, they kept your money?
 
 [01:58:27] Caller 64 (Keith):  
 Yeah, technically, I wasn't allowed on the show. I just gave him, like I said, a friend's address. He's on vacation. The entire segment went unaired. They made like a lot of checks. They took photos of me. They looked in the past and present, and they got back to the address and found nothing matched at all. I won nothing.
@@ -2866,7 +2866,7 @@ You think it's true?
 Yeah.
 
 [01:59:26] Art Bell:  
-Okay, one for truth. Thank you very much, fellow Canadian. I guess. West of the Rockies, you're on the air. What do you think of Keith's story? No, you're not. First-time caller line, you're on the air. Hello.
+Okay, one for truth. Thank you very much, fellow Canadian, I guess. West of the Rockies, you're on the air. What do you think of Keith's story? No, you're not. First-time caller line, you're on the air. Hello.
 
 [01:59:40] Caller 66 (Jennifer):  
 Hello. Hi.
@@ -2878,7 +2878,7 @@ Hi. Yes, you're on the air. What is your name?
 My name is Jennifer. I say trash.
 
 [01:59:48] Art Bell:  
-You say trash.
+You say trash?
 
 [01:59:48] Caller 66 (Jennifer):  
 I say trash.
