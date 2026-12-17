@@ -587,16 +587,16 @@ Yes.
 And that is why reverse speech begins before forward speech.
 
 [00:50:24] Art Bell:  
-All right. So if you have any more children or any more cool infants.
+All right. So do you have any more children or any more cool infants?
 
 [00:50:28] David John Oates:  
-Well, yeah. Look, I've got a couple I want to play. Let's just play this one first. You're singing now, baby. No, we are going to sing. And that's just a mum and child chatting away. And backwards, the child says, "Our mummies sweet." Our mummies sweet.
+Well, yeah. Look, I've got a couple I want to play. Let's just play this one first. You're singing now, baby. No, we are going to sing. And that's just a mum and child chatting away. And backwards, the child says, "Our mummy's sweet." Our mummy's sweet.
 
 [00:50:46] Art Bell:  
 Aww.
 
 [00:50:46] David John Oates:  
-Our mummies sweet. Classic reversal.
+Our mummy's sweet. Classic reversal.
 
 [00:50:49] Art Bell:  
 Let's do it one more time.
@@ -605,7 +605,7 @@ Let's do it one more time.
 There we go.
 
 [00:50:53] Art Bell:  
-Mummies, our mummies sweet. There's no question about that.
+Mummies, our mummy's sweet. There's no question about that.
 
 [00:50:56] David John Oates:  
 None whatsoever. And let me do another one. This is getting on a little bit. This is actually at six years of age, but it's such an astoundingly clear reversal. I want to play it, and I want to see if you can pick this one out without me telling you. All right,
@@ -614,7 +614,7 @@ None whatsoever. And let me do another one. This is getting on a little bit. Thi
 All right, all right.
 
 [00:51:09] David John Oates:  
-And this is my daughter when she was six, and she had run away from home supposedly, but I'd followed her the whole time, so she was quite safe. I was following you and watching you. I was hiding behind the car, watching what you were doing. Where are you? I never knew that. Nice. I was being very sneaky. Okay, so you can tell by a tone of voice forward, she's up to something. I never knew that, and I'm going to run that section backwards twice. Instead, you can pick up, you know, at least one or two words. And do it again. What do you hear there?
+And this is my daughter when she was six, and she had run away from home supposedly, but I'd followed her the whole time, so she was quite safe. I was following you and watching you. I was hiding behind the car, watching what you were doing. Were you? I never knew that. No, because I was being very sneaky. Okay, so you can tell by her tone of voice forward, she's up to something. I never knew that, and I'm going to run that section backwards twice and see if you can pick up, you know, at least one or two words. And do it again. What do you hear there?
 
 [00:51:56] Art Bell:  
 I'm not sure.
