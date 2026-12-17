@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:49] Art Bell:  
-Top of the hour tonight, Matthew Alper, and of all the interviews I've ever done, I'm not been able to shake the one I've done with Matthew, and we'll do kind of a repeat and a lot more tonight. So, you've never heard him, and about the book he wrote called The God Part of the Brain. Then you stay right where you are, because once you hear it, I don't think you'll be able to shake it either. Let's do a little unscreened open line work, shall we? On the first-time caller line, you are on the air. Hi.
+Top of the hour tonight, Matthew Alper, and of all the interviews I've ever done, I've not been able to shake the one I've done with Matthew, and we'll do kind of a repeat and a lot more tonight. So if you've never heard him and about the book he wrote called The God Part of the Brain, then you stay right where you are, because once you hear it, I don't think you'll be able to shake it either. Let's do a little unscreened open line work, shall we? On the first-time caller line, you are on the air. Hi.
 
 [00:23:26] Caller 1 (Patrick):  
 Hello, Art.
@@ -985,7 +985,7 @@ Yes. Yes. Well, it's not a vestige because it's still with us, but it has become
 Trouble.
 
 [01:38:25] Matthew Alper:  
-One represents a mortal threat to their very belief system, because if you're if they're right, it means you're wrong, and you've been praying to some false god. You've been praying to thin air, to some comic book creation.
+One represents a mortal threat to their very belief system, because if you're- if they're right, it means you're wrong, and you've been praying to some false god. You've been praying to thin air, to some comic book creation.
 
 [01:38:36] Art Bell:  
 And so we have wars.
@@ -1333,7 +1333,7 @@ Mm-hmm.
 Okay, then here we go. First-time caller line. You are on the air with Matthew Alper. Hello.
 
 [02:12:41] Caller 7:  
-Yes, Mr. Alper, I would like your best explanation for the phenomenon of memes and or jokes, or there is a lengthy Google explanation.
+Yes, Mr. Alper, I would like your best explanation for the phenomenon of memes and or jokes. There is a lengthy Google explanation.
 
 [02:12:54] Art Bell:  
 But wait a minute, how does that form that question? So we can all get it. The meaning of jokes in what context, with regard to what he says?
