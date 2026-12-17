@@ -181,7 +181,7 @@ Well, I find that a little suspicious.
 I know. Well, they said it was under it's still under investigation, just in case anybody says anything more, basically about it, because and they have proof and all that stuff too.
 
 [00:26:52] Art Bell:  
-Okay, well, I wonder what proof they have. In the case of myself, as you know, I have a recording sent to me many years ago by a source claiming that it was the real McCoy, and I don't know. I don't know. Most of the people that we have as guests on the program would talk about the other side one way or the other. Don't believe there even is a hell. That the only hell there is is sort of a self-imposed thing. As you do a life review, and you are meant to feel the pain of those that you have inflicted pain on during your life, and that's as much of a hell as there really is. I'm told. So maybe it's not real, but no matter what, it sure is scary stuff, isn't it? West of the Rockies in California, Jacob. Hi.
+Okay, well, I wonder what proof they have. In the case of myself, as you know, I have a recording sent to me many years ago by a source claiming that it was the real McCoy, and I don't know. I don't know. Most of the people that we have as guests on the program who talk about the other side one way or the other don't believe there even is a hell. That the only hell there is is sort of a self-imposed thing. As you do a life review, and you are meant to feel the pain of those that you have inflicted pain on during your life, and that's as much of a hell as there really is. I'm told. So maybe it's not real, but no matter what, it sure is scary stuff, isn't it? West of the Rockies in California, Jacob. Hi.
 
 [00:27:47] Caller 4 (Jacob):  
 Hey, Art. I remember last week you were talking to a scientist about time travel and parallel universes.
@@ -280,7 +280,7 @@ Will do. Will do. Thanks for taking my call, Art.
 All right. Thanks for making it, Kathy. I absolutely agree with that, and I've been curious and suspicious. I'm sure those of you have heard the interviews I've done with the remote viewers, and over the years I've done many, many, many with just about every single known remote viewer out there, including Ingo Swann and you know the big ones in the field, and they all deny there's anything going on now. And I think that's suspicious. I'm not calling them liars. It may well be that somebody in one of the lettered agencies told them, "Look, we're going to allow you to admit so much publicly," and that's that. But you're going to have to deny adamantly that there's any ongoing program that we're done with it. I mean, look, just use simple human logic. On the one hand, every single one of them certifies that it works. You can find gas canisters, nuclear weapons, bad people. You can do all of that. They say, and it works. But oh no, we're not doing it anymore. Now, how much sense does that make? Let's travel east, way east. It would be Linda in Georgia. Hi.
 
 [00:36:52] Caller 7 (Linda):  
-Hello, Mister Bell. The reason I call, you know, while back you were mentioning this technology, you know, for making humans visible. Well, it occurred.
+Hello, Mister Bell. The reason I called, you know, a while back you were mentioning this technology, you know, for making humans visible. Well, it occurred to me.
 
 [00:37:05] Art Bell:  
 Invisible, yes.
@@ -316,7 +316,7 @@ I haven't thought of it.
 Oh come on!
 
 [00:37:50] Caller 7 (Linda):  
-I don't know. It's something I haven't really thought about.
+I don't know. It's something I haven't really thought about a lot.
 
 [00:37:53] Art Bell:  
 All right, you give it some thought.
@@ -352,7 +352,7 @@ Well, I live on Krakatoa time, so.
 All right, you are an extreme futurist. Now, how does an extreme futurist differ from your normal everyday run-of-the-mill futurist?
 
 [00:41:00] James Canton:  
-Well, the book is called The Extreme Future. I would say that I am a futurist that covers all ranges of forecasts. This particular book is, of course, about the extreme future, which does have within it a variety of extreme forecasts covering number of subjects. I assume we'll be talking about.
+Well, the book is called The Extreme Future. I would say that I am a futurist that covers all ranges of forecasts. This particular book is, of course, about the extreme future, which does have within it a variety of extreme forecasts covering a number of subjects I assume we'll be talking about.
 
 [00:41:18] Art Bell:  
 All right. Well, let's get to it. There sure is plenty to talk about. And let's begin with oil. Oil is, I guess, the reason we have wars, some wars now, and we'll have many, many more wars with regard to it in the future. There's a group of people out there, Doctor, who think that it's kind of like the you know, it's never going to end. That the oil wells are filling back up, and Mother Earth is replenishing the oil wells with oil, and therefore there is no such thing as peak oil, and we're not going to run out of oil. Do you want to dispense with that one now?
@@ -400,13 +400,13 @@ Absolutely, even more so. Now, Japan has a number of problems that they never re
 Mm-hmm. Ah, and you feel that it will remain so, even though so much manufacturing is going on in China, and we're the consumers of the great majority of that. You think we'll still maintain our position?
 
 [00:53:37] James Canton:  
-I again, there are danger signals that I report on in the book. We've done a number of studies which confirm some of the work that's been done, the National Science Foundation and other leading authorities, which would indicate, as we would agree, that unless the United States continues to kind of get over this anti-science phenomena and reinvest in advanced technology, reinvest in science, research and development, both at you know academics, private sector support, and of course research in government. Unless we reinvest at a higher level than we have been, then we could be at risk. Because again, you put these two things together, it's raising the innovation bar. Well, if you're going to do that, you've got to invest in technologies and pure science now to get the products. All of the major breakthroughs that have driven the world for the past twenty years have come out of investments led by the United States, if you will. You know, computing, the internet, certainly nanotechnology, materials. I was the first private sector advisor the National Nanotechnology Initiative when it was called the Interagency Working Group on Nano. Again, this has led to a very robust $10 billion marketplace, but also it's led to many countries investing in this. We, America, must lead on innovation and continue to be on the leading edge. And I talk about that in my book. It's very critically important. If we don't renew that investment, Art, we're going to be in trouble. We're going to be in trouble in terms of jobs, the economy, quality of life, and I think that
+I again, there are danger signals that I report on in the book. We've done a number of studies which confirm some of the work that's been done, the National Science Foundation and other leading authorities, which would indicate, as we would agree, that unless the United States continues to kind of get over this anti-science phenomena and reinvest in advanced technology, reinvest in science, research and development, both at you know academics, private sector support, and of course research in government. Unless we reinvest at a higher level than we have been, then we could be at risk. Because again, if you put these two things together, it's raising the innovation bar. Well, if you're going to do that, you've got to invest in technologies and pure science now to get the products. All of the major breakthroughs that have driven the world for the past twenty years have come out of investments led by the United States, if you will. You know, computing, the internet, certainly nanotechnology, materials. I was the first private sector advisor the National Nanotechnology Initiative when it was called the Interagency Working Group on Nano. Again, this has led to a very robust $10 billion marketplace, but also it's led to many countries investing in this. We, America, must lead on innovation and continue to be on the leading edge. And I talk about that in my book. It's very critically important. If we don't renew that investment, Art, we're going to be in trouble. We're going to be in trouble in terms of jobs, the economy, quality of life, and I think that -
 
 [00:55:13] Art Bell:  
 How soon?
 
 [00:55:14] James Canton:  
-Be difficult.
+That would be difficult.
 
 [00:55:15] Art Bell:  
 How soon?
@@ -943,7 +943,7 @@ Was it flying or was it walking?
 Pardon?
 
 [02:23:40] Art Bell:  
-Was it flying or was it?
+Was it flying or was it walking?
 
 [02:23:41] Caller 15 (John):  
 Oh yes, it was flying. It was flying above us.
