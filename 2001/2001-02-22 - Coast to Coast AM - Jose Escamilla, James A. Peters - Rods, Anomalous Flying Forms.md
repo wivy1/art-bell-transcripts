@@ -1514,7 +1514,7 @@ Well, James Peters has been the biggest asset that I've had, man, because he has
 Yeah, but how did you meet him?
 
 [01:39:54] Jose Escamilla:  
-He came in to investigate me back in '95 when he was with Colorado MUFON, assistant state director, and he sat with me literally and watched hundreds of hours of footage. And man, he had his eureka moment, and that's how I met him. And you know what? He's brought out so much stuff.
+He came in to investigate me back in '95 when he was with Colorado MUFON, the assistant state director, and he sat with me literally and watched hundreds of hours of footage. And man, he had his eureka moment, and that's how I met him. And you know what? He's brought out so much stuff.
 
 [01:40:09] Art Bell:  
 Can you put James on the phone with you? Do you have two phones there?
@@ -1526,7 +1526,7 @@ I can put him on. Yes, hold on.
 All right, have him pick up the phone.
 
 [01:40:16] Jose Escamilla:  
-I have him pick up the main phone.
+I'll have him pick up the main phone.
 
 [01:40:19] Art Bell:  
 James.
@@ -1541,16 +1541,16 @@ Hi, thank you, James. I read a little bit. I thought I had one bio here, but I h
 Yeah, until I moved out here to California last year. I was the assistant state director for quite a few years. You know, Michael Curta, and he became my friend, and through him and my association with MUFON through him, I joined, became an investigator, and then later on, eventually became the assistant state director.
 
 [01:40:57] Art Bell:  
-So, how do you hear about rods?
+So, how did you hear about rods?
 
 [01:40:59] James A. Peters:  
-Well, it was a kind of funny. It was Jose came up from New Mexico before he had moved to Colorado, and actually was presented a lecture for us for Colorado MUFON.
+Well, it was kind of funny. It was- Jose came up from New Mexico before he had moved to Colorado, and actually presented a lecture for us for Colorado MUFON.
 
 [01:41:09] Art Bell:  
 Uh huh.
 
 [01:41:09] James A. Peters:  
-And I wasn't able to attend that night because my daughter had a school function, and Galen Sharp, one of our section directors, bought the tape that Jose had at the time, which was on the Midway UFO sightings. And at the very end of the tape, he had a few clips of rods because it was kind of new, and he kind of stuck it on the end. And so Galen said, "Hey, tell me what you think of this." And so he puts the tape in the VCR, he fast forwards all the UFO stuff to the very end, and he goes, "What do you think of this?" Is and of course, you know, my reaction is what a lot of people do at first is you know you think insect or bug or something, but there was still something a little different about it. And it was well when Jose moved up, he attended one of our state meetings, and I found out that he not only moved to Colorado, but he moved to the same city that I lived in Lakewood, and was only about ten minutes away. So now it's irresistible. Yeah, I mean, with an opportunity like that, and it made it easy to be able to spend a lot of time and devote to it. So started out sitting down with Jose a couple nights a week on average, and usually for a couple hours at a time. And he was showing me a lot of the original footage that a lot of people, you know, there's just so much footage that it's hard to call it all out.
+And I wasn't able to attend that night because my daughter had a school function, and Galen Sharp, one of our section directors, bought the tape that Jose had at the time, which was on the Midway UFO sightings. And at the very end of the tape, he had a few clips of rods because it was kind of new, and he kind of stuck it on the end. And so Galen said, "Hey, tell me what you think of this." And so he puts the tape in the VCR. He fast-forwards all the UFO stuff to the very end, and he goes, "What do you think of this?" And of course, you know, my reaction is what a lot of people do at first is you know you think insect or bug or something, but there was still something a little different about it. And it was- well, when Jose moved up, he attended one of our state meetings, and I found out that he not only moved to Colorado, but he moved to the same city that I lived in Lakewood, and was only about ten minutes away. So now it's irresistible. Yeah, I mean, with an opportunity like that, and it made it easy to be able to spend a lot of time and devote to it. So started out sitting down with Jose a couple nights a week on average, and usually for a couple hours at a time. And he was showing me a lot of the original footage that a lot of people, you know, there's just so much footage that it's hard to call it all out.
 
 [01:42:25] Art Bell:  
 Yeah, in the beginning, the footage was fascinating. It was interesting, but it was not conclusive.
