@@ -604,7 +604,7 @@ We couldn't
 [00:29:00] Richard C. Hoagland:  
 Have that now.
 
-[00:29:00] Unknown Speaker 1:  
+[00:29:00] Art Bell:  
 No,
 
 [00:29:01] Art Bell:  
@@ -739,7 +739,7 @@ Go on and read the next sentence right after where you where you concluded.
 [00:34:13] Art Bell:  
 All right. Ah, let's move more. Bell brushes off critics who charge that his uncritical airing of such nonsense only promotes scientific illiteracy, and as in the case of Heaven's Gate, can actually have harmful consequences.
 
-[00:34:27] Unknown Speaker 2:  
+[00:34:27] Unknown Speaker 1:  
 Okay.
 
 [00:34:27] Richard C. Hoagland:  
