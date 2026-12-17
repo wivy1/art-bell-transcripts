@@ -2226,8 +2226,8 @@ Very important, yes.
 [01:17:10] Unknown Speaker 6:  
 Turn it off.
 
-[01:17:11] Art Bell:  
-Call the wildcard lines area seven o two seven two seven one two nine five.
+[01:17:11] Art Bell (recording):  
+Call the wildcard lines, area 702-727-1295.
 
 [01:17:16] Caller 10 (Tim):  
 Have a question for Matt.
