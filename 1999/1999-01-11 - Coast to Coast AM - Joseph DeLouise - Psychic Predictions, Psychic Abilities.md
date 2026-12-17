@@ -365,7 +365,7 @@ Good morning, Art. Let me turn you down over here, Bud.
 Yes, do that.
 
 [00:36:16] Caller 7 (Professor):  
-Hey, you got, Professor here in Columbus, Georgia. Good to talk to you again.
+Hey, you got the Professor here in Columbus, Georgia. Good to talk to you again.
 
 [00:36:18] Art Bell:  
 Yes, good to talk to you.
@@ -3010,7 +3010,7 @@ Right.
 People fall asleep with their radios on.
 
 [02:53:26] Joseph DeLouise:  
-Right. Now that what happens is when they fall asleep, they can't intellectualize that they're sleeping and their analyzer is sleeping. And so what happens a couple of weeks later, a couple of months later, they call you up and they tell you they were abducted. They're positive, and we have an abduction here. And if you put them under a lie detector, they can pass.
+Right. Now what happens is when they fall asleep, they can't intellectualize that they're sleeping and their analyzer is sleeping. And so what happens a couple of weeks later, a couple of months later, they call you up and they tell you they were abducted. They're positive, and we have an abduction here. And if you put them under a lie detector, they can pass.
 
 [02:53:48] Art Bell:  
 Oh yeah.
@@ -3022,13 +3022,13 @@ Sure, because they believe it. It's there.
 So, I guess that's where we'll leave it. You know, we're out of time, but Joseph, it really has been a giant pleasure having you on the program. And is there any way for people to contact you?
 
 [02:54:03] Joseph DeLouise:  
-Yeah, I'm looking. Well, let me put it this way, because I really don't like to give personal readings, but I do have a little pamphlet put together. It's called "It's All in Your Mind," and I can make a couple of hundred copies or whatever, and I can mail them out. If they send me a self, what is it, a
+Yeah, I'm looking. Well, let me put it this way, because I really don't like to give personal readings, but I do have a little pamphlet put together. It's called "It's All in Your Mind," and I can make a couple of hundred copies or whatever, and I can mail them out. If they send me a self, what is it, a self-addressed stamped envelope.
 
 [02:54:22] Art Bell:  
-Self-addressed stamped envelope? So, in other words, you're not asking for any money. Just send a self-addressed stamped envelope, right?
+So, in other words, you're not asking for any money. Just send a self-addressed stamped envelope.
 
 [02:54:26] Joseph DeLouise:  
-And make sure they put the new stamp on.
+Right. And make sure they put the new stamp on.
 
 [02:54:30] Art Bell:  
 Oh, the new thirty-three cent stamp.
@@ -3037,7 +3037,13 @@ Oh, the new thirty-three cent stamp.
 Right, and I'll be glad to insert it and put a couple of things.
 
 [02:54:36] Art Bell:  
-That's it. All right. Okay. All right, my friend. Thank you so much.
+That's it. All right.
+
+[02:54:37] Joseph DeLouise:  
+Okay.
+
+[02:54:38] Art Bell:  
+All right, my friend. Thank you so much.
 
 [02:54:39] Joseph DeLouise:  
 Sure. Thank you.
