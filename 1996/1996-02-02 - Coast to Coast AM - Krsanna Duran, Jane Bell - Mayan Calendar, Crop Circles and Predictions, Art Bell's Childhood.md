@@ -1562,7 +1562,7 @@ All right. All right. It's a good question. Was I?
 Well, he's always been interested in radio and a ham radio operator, as you know.
 
 [01:30:42] Art Bell:  
-I tore apart a bunch of your appliances tonight.
+I tore apart a bunch of your appliances, didn't I?
 
 [01:30:45] Jane Bell:  
 I? What did you say?
@@ -2452,7 +2452,7 @@ I'll try to get more regular.
 All right, I appreciate your call. Thank you very much. Wildcard line, you're on the air with Ma Bell. Hi.
 
 [01:57:29] Caller 30 (Jim):  
-You are. This is Jim calling from Houston.
+Yeah, Art. This is Jim calling from Houston.
 
 [01:57:31] Art Bell:  
 Houston, yes, Jim.
@@ -2996,8 +2996,11 @@ Did you say you were in the Marine Corps?
 [02:12:07] Caller 38 (Sarah):  
 Yes.
 
-[02:12:08] Jane Bell:  
-Well, at Parris Island. At Parris Island. Well, Parris Island was the. It wasn't that where the Marines went to boot camp.
+[02:12:08] Caller 38 (Sarah):  
+Well, at Parris Island.
+
+[02:12:12] Jane Bell:  
+At Parris Island. Well, Parris Island was the. It wasn't that where the Marines went to boot camp.
 
 [02:12:20] Caller 38 (Sarah):  
 Yes.
