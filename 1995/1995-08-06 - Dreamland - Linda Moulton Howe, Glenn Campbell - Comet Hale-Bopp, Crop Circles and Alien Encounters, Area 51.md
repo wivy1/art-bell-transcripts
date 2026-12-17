@@ -1348,7 +1348,7 @@ And you know, like all these things, I'm not there, so I can't really evaluate i
 [01:33:08] Art Bell:  
 That's exactly right. I generally tell people, oh yes, the green fireballs. They are delivering the pods to Earth. Glenn, hold on. We'll be right back to you. We're at the bottom of the hour. Glenn Campbell, the world's expert, I guess, on Area 51, short of anybody in the military, out here in civilian life.
 
-Don't forget, if you'd like to order our newsletter, you may do so 24 hours a day. It is busy. Please keep trying. Yes, the comet photo is going to be in there next issue. The number is 1-800-917-4278. One eight hundred nine one seven four two seven eight.
+Don't forget, if you'd like to order our newsletter, you may do so 24 hours a day. It is busy. Please keep trying. Yes, the comet photo is going to be in there next issue. The number is 1-800-917-4278. 1-800-917-4278.
 
 [01:33:54] Art Bell:  
 Mean and arbitrary to cut that lady off earlier, who was about to quote scripture, but that is one rule. I probably allow more discussion of religion than nearly any program on the air, but I do not allow quoting of scripture. For that, we rely on church and Sunday, or whatever day you choose, and that's fine. But we don't do that here. And the other rule is no bad language, and one call per program. Observing all those rules, we'll get along fine.
