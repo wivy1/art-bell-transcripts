@@ -1341,4 +1341,4 @@ I'll be looking forward to it. And if anybody misses me, catch me in Phoenix on 
 All right, that's it. Thank you very much, Robert. Robert Ghost Wolf, my guest. If you want a copy of this program, or you want to get our newsletter on deadline, it's 1-800-917-4278. 1-800-917-4278 from the High Desert. I'm Art Bell. Good night.
 
 [01:52:21] Announcer:  
-This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit is real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
+This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
