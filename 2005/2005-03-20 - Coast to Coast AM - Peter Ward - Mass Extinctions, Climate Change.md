@@ -1959,7 +1959,7 @@ It'll all miss you, so that's what you want to do.
 All right, stay right there, Peter. Yes, we are going to go to the phones when we get back with Peter Ward. Sometimes it's such a joy picking bumper music from the high desert. I'm Art Bell. This is Coast to Coast AM.
 
 [02:12:40] Ross Mitchell:  
-Take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:21] Art Bell:  
 It is your opportunity to get in and ask Peter Ward a question. Man, what a program! If you don't have questions, I just can't imagine why you wouldn't. Gotta love fast blast. Got a couple of those coming up for you. Actually, perhaps me and for Peter as well. In a moment. Once again, Peter Ward, whose new book is Gorgon, G O R G O N, and you should look for it, I suppose, on I don't know, in bookstores and probably `Amazon.com`, right?
