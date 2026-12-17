@@ -7,7 +7,7 @@
 [00:00:01] Art Bell:  
 From the Southeast Asian capital city of the Philippines, 7,107 islands in total. Manila. I'm Art Bell, and howdy do. This is Coast to Coast AM, whatever time zone you happen to be listening in. All 24 of them, and I think it is confirmed now. There are actually 24. It's kind of varied around a little bit. I'm more than honored to be escorting you through the balance of the weekend. It's going to be a very interesting night. It's an Ed Dames kind of night. People out there absolutely love to love and love to hate Ed Dames. It's kind of an odd mixture of emotions that everybody has about Ed Dames. You know, they call him Doctor Doom, and there's a good reason for that because he predicts a lot of doom-like things, doomish things. I suppose you could say that's really not a word, is it? Doomish. It ought to be though.
 
-Listen, the webcam photograph up there tonight is one of myself and Airyn, and that is Abydos, and we caught Abydos at a pretty good moment. So that's pretty neat webcam photograph. You might want to take a look. `coasttocoastam.com`, of course. And listen, I don't just put things up to put them up. When I put something up that I think is interesting, it really is interesting. And there was a gentleman who went to visit the Vatican. And while he was at the Vatican, he had a you know a camera rolling, a webcam, not webcam, but a video cam rolling. And there's no question about the fact that he caught a ghost in the Vatican. He caught a ghost in the Vatican. If it's not a ghost, I have no idea what it is, but it certainly looks good to me. I have not over the years posted a lot of these, but when I post them, they're pretty good. I want you to take a look at this, and I would like your analysis of what you think about this video. It's a Vatican City ghost, and it is right now on `coasttocoastam.com`. I looked at it earlier in the week, and I went, "Oh my God, this really does look like a ghost." So you let me know what you think.
+Listen, the webcam photograph up there tonight is one of myself and Airyn, and that is Abydos, and we caught Abydos at a pretty good moment. So that's a pretty neat webcam photograph. You might want to take a look. `coasttocoastam.com`, of course. And listen, I don't just put things up to put them up. When I put something up that I think is interesting, it really is interesting. And there was a gentleman who went to visit the Vatican. And while he was at the Vatican, he had a you know a camera rolling, a webcam, not a webcam, but a video cam rolling. And there's no question about the fact that he caught a ghost in the Vatican. He caught a ghost in the Vatican. If it's not a ghost, I have no idea what it is, but it certainly looks good to me. I have not over the years posted a lot of these, but when I post them, they're pretty good. I want you to take a look at this, and I would like your analysis of what you think about this video. It's a Vatican City ghost, and it is right now on `coasttocoastam.com`. I looked at it earlier in the week, and I went, "Oh my God, this really does look like a ghost." So you let me know what you think.
 
 Now, yesterday, I read an essay on the war on terrorism, which got a hell of a lot of response. Boy, did it get a lot of response! I am told that Major General Dr. Vernon Chong is indeed a real person. The essay was not written by him. It was something he apparently came across, then forwarded to an acquaintance via email, thereby attaching his name to it. And you know the internet inadvertently causing other recipients to erroneously assume he was its author. Who was, we don't know. Some attorney we think, and something called "A Letter to My Sons". So we're not sure, but it doesn't matter. It was the sentiment, the words, and the meaning that counted. So whoever did it, I agree.
 
@@ -244,7 +244,7 @@ Well -
 I mean I can almost imagine. I mean if you imagine the smell of cheddar cheese and you project it into some ice cream, I don't know if that seems right.
 
 [00:35:05] Caller 5 (Jim):  
-No, I would have thought that it would be about as bad as taco sauce in ice cream, but it really, really worked. I mean it's a rich dairy product. In a rich dairy product.
+No, I would have thought that it would be about as bad as taco sauce in ice cream, but it really, really worked. I mean, it's a rich dairy product in a rich dairy product.
 
 [00:35:19] Art Bell:  
 Uh huh. Yeah, I'm a gigantic fan of ice cream. And sitting watching television, watching a movie or something at night, inevitably I reach out and grab about a pint of ice cream and down it.
@@ -320,7 +320,7 @@ I'm very well indeed.
 I actually sat down and watched *Suspect Zero* again the other day. God, that's really a good movie.
 
 [00:44:27] Edward A. Dames:  
-I enjoyed that foray into the entertainment business very much. Although as an operations type, I'm a workaholic and love my job. But that was a lot of fun. I have to admit. I'm doing one more movie before I actually, if I can fit it in. I'm transitioning now to Ukraine, so I'll be in sort of a state of transient state for the next six months, like you were when you moved to the Philippines. But I have one more movie to fit in. I was asked to help out on the ESP Affair, which is sort of a psychic love story drama. So,
+I enjoyed that foray into the entertainment business very much. Although as an operations type, I'm a workaholic and love my job. But that was a lot of fun. I have to admit. I'm doing one more movie before I actually, if I can fit it in. I'm transitioning now to Ukraine, so I'll be in sort of a state of transient state for the next six months, like you were when you moved to the Philippines. But I have one more movie to fit in. I was asked to help out on *The ESP Affair*, which is sort of a psychic love story drama. So,
 
 [00:45:02] Art Bell:  
 A psychic love story drama.
@@ -731,7 +731,7 @@ There are some Israeli scientists, Ed, who think that the dinosaurs were not don
 It was something from a star, whether it was a gamma ray burster from the distant part of the galaxy or our sun. I am not sure.
 
 [01:45:46] Art Bell:  
-Do we have, Ed? I guess that's the question you really just can't answer yet. The answer is not long, but I mean, is it a few years yet, or?
+How long do we have, Ed? I guess that's the question you really just can't answer yet. The answer is not long, but I mean, is it a few years yet, or?
 
 [01:45:55] Edward A. Dames:  
 I think so. I think so. I think we have maybe a maybe six or seven, maybe a decade if we stretch it. Some of us, I mean, face it: for a lot of the citizens on our planet, life is already hell. Daily existing in something beyond hell, and sub-Saharan Africa, you can't describe a hell worse than what you read about in terms of what's going on there. There's no hell that's worse than that.
@@ -764,7 +764,7 @@ Well, already is, and to some respect, but that will get worse. In fact, one mis
 Really? I'll look forward to that meeting. If you really can set that up, he's in Hong Kong.
 
 [01:49:20] Edward A. Dames:  
-Yes, he's in Hong Kong. He's president of Rotary Club and the owner of the largest private hospital in Asia. Beautiful hospital.
+Yes, he's in Hong Kong. He's president of the Rotary Club and the owner of the largest private hospital in Asia. Beautiful hospital.
 
 [01:49:26] Art Bell:  
 Okay. Well, we're about an hour and a half hop from Hong Kong. As I mentioned, I'm going to take it here in the next few weeks. So,
@@ -1193,7 +1193,7 @@ Art.
 Yes.
 
 [02:21:37] Caller 16:  
-Yes. Good evening. It's a pleasure to speak to both you. I've not had the opportunity to speak with you. I spoke with George. I've been listening to you for ten years, and it's great to get on and speak with you. And also, Ed, I've also haven't had the pleasure, but I'm glad to be able to speak with you as well.
+Yes. Good evening. It's a pleasure to speak to both of you. I've not had the opportunity to speak with you. I spoke with George. I've been listening to you for ten years, and it's great to get on and speak with you. And also, Ed, I've also haven't had the pleasure, but I'm glad to be able to speak with you as well.
 
 [02:21:53] Edward A. Dames:  
 Pleasure's mine.
@@ -1310,7 +1310,7 @@ Well, actually, he's not here at the moment. But what were you going to ask?
 I wanted to know about the kill shot. What particular events might occur immediately before that, and what would the worst area of the world? Where would be the worst area to be for?
 
 [02:28:10] Art Bell:  
-All right. Well, let me help you out. Well, at least the first part of the question. I do know something about the cycle of the sun. I watch it very carefully because I'm a ham radio operator. So I can tell you that what you want to watch for are increasingly violent sun flares. Now there are a number of web. You go to the web and you can start looking at some of the pages that monitor the storms that are going on in the sun, how strong they are, all that kind of thing. Let's see, about two, three years ago, there was a storm, sir, that was so many times larger than the scientists thought the sun could ever. You know, it was it flattened the satellite instruments that they had up there to monitor this sort of thing. It was that big. So start monitoring the sun yourself. You can do that easily on the web. That's number one. So watch for the storms to get really out of control. Big. Without Ed being here, I think I can safely say that to you. So that would be my advice. And the what was the other question?
+All right. Well, let me help you out. Well, at least the first part of the question. I do know something about the cycle of the sun. I watch it very carefully because I'm a ham radio operator. So I can tell you that what you want to watch for are increasingly violent sun flares. Now there are a number of web. You can go to the web and you can start looking at some of the pages that monitor the storms that are going on in the sun, how strong they are, all that kind of thing. Let's see, about two or three years ago, there was a storm, sir, that was so many times larger than the scientists thought the sun could ever. You know, it was it flattened the satellite instruments that they had up there to monitor this sort of thing. It was that big. So start monitoring the sun yourself. You can do that easily on the web. That's number one. So watch for the storms to get really out of control. Big. Without Ed being here, I think I can safely say that to you. So that would be my advice. And the what was the other question?
 
 [02:29:10] Caller 20:  
 Where in the world will would be the worst place to be when these solar flares begin.
