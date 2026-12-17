@@ -2038,7 +2038,25 @@ Ah, of course.
 Okay, in Footfall, one of the things they did was they used a bunch of science fiction writers to assemble a threat team as to what the aliens would do if they weren't benevolent. Have you ever thought of having that kind of show?
 
 [03:06:23] Art Bell:  
-I should have Mr. Pournelle back on again. As a matter of fact, he wants to come back on, so I'm going to try and fit him in. How's that? Oh, that sounds excellent. Okay. All right. Thank you. You bet. Bye. First time calling the line, you're on the air. Hi. Hello. Going once. Going twice. gone like the wind. East of the Rockies, you're on the air. Hi.
+I should have Mr. Pournelle back on again. As a matter of fact, he wants to come back on, so I'm going to try and fit him in. How's that?
+
+[03:06:33] Caller 30:  
+Oh, that sounds excellent.
+
+[03:06:34] Art Bell:  
+Okay.
+
+[03:06:35] Caller 30:  
+All right. Thank you, Art.
+
+[03:06:36] Art Bell:  
+You bet.
+
+[03:06:36] Caller 30:  
+Bye.
+
+[03:06:37] Art Bell:  
+First time caller line, you're on the air. Hi. Hello. Going once. Going twice. gone like the wind. East of the Rockies, you're on the air. Hi.
 
 [03:06:50] Caller 31:  
 How you doing? I remember a couple hours back, you had some guy from New Jersey.
