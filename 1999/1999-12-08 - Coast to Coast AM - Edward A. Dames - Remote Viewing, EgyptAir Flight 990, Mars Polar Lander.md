@@ -32,13 +32,13 @@ Well,
 So people thought I stuck my neck out.
 
 [00:05:44] Art Bell:  
-I thought I thought you were, you know, I said to myself, " Man, he's really done it this time because they're going to bring up these black boxes in the next couple of days, and he's going to get blown right out of the water."
+I thought I thought you were, you know, I said to myself, "Man, he's really done it this time because they're going to bring up these black boxes in the next couple of days, and he's going to get blown right out of the water."
 
 [00:05:55] Edward A. Dames:  
 Now remember that that our company's reputation is on the line on something like Yeah, I guess it was me and the company, but it really wasn't a risk at all. Once you master technical remote viewing skills, you can trust the data enough to be able to do that and know that you're not taking a risk. That, and because of the crash of Egypt Air Flight 990, was only take intermediate skills in remote viewing. Many of the the tape trainees can could have done that, so it really was not a difficult problem to solve.
 
 [00:06:29] Art Bell:  
-Well, it sure did blow me away. I mean, when they came out with the news the next week after they they brought up those flight recorders, I went, " Oh my God!"
+Well, it sure did blow me away. I mean, when they came out with the news the next week after they they brought up those flight recorders, I went, "Oh my God!"
 
 [00:06:37] Edward A. Dames:  
 Yeah, I told you what they were bringing. When when the voice, the cockpit voice recorder is brought up, it will validate what I just said, you know,
@@ -365,7 +365,7 @@ Less than that, and less than the Trade Center.
 Yes, more of a more of a symbolic symbolic event. Ramadan starts Thursday, generally speaking, and Christmas this month, so.
 
 [00:42:03] Art Bell:  
-People are always saying, " Well, you know, you never give specifics." Well, actually, you have. It's just that, and I agree with you. This should not be put on the air. No, it's not responsible.
+People are always saying, "Well, you know, you never give specifics." Well, actually, you have. It's just that, and I agree with you. This should not be put on the air. No, it's not responsible.
 
 [00:42:13] Edward A. Dames:  
 But it will be. It does appear to employ rocket-propelled grenades, perhaps even Stingers, but it looks like RPGs and automatic weapons and a crossfire, an actual ambush zone.
@@ -683,7 +683,7 @@ It's supported by the universe.
 All right. Wildcard line. You're on the air with Major Ed Dames. Hi.
 
 [01:22:16] Caller 2:  
-Hi. Good morning, Ed. Excuse me. Earlier in the program, you mentioned about you remote viewed your death, and you looked back and you saw what could have been. Now, I want to. That hit me like a swift kick in the don't know if I'm tracking it correctly because what came to mind immediately to me was something out of scripture, and I'll paraphrase that said when Christ said, " The kingdom of heaven is spread upon the earth, but you can't see it." And is that? I have another question also, but is that sort of the thing we just, for some reason, can't see it? Am I totally off track here? And tangentially, yes, but but really no. Okay. And another thing too about the Russian Chinese, that you touched upon it, but I was wondering that to me since December '98, China and Russia have formed a the first time in history, at least as I know, a strategic alliance, and they're fully mobilized now under the pretext of Chechnya and Taiwan. And Yeltsin is that sick? He's going to China December the eighth. You think they're up to something? Whether or not they're up to
+Hi. Good morning, Ed. Excuse me. Earlier in the program, you mentioned about you remote viewed your death, and you looked back and you saw what could have been. Now, I want to. That hit me like a swift kick in the don't know if I'm tracking it correctly because what came to mind immediately to me was something out of scripture, and I'll paraphrase that said when Christ said, "The kingdom of heaven is spread upon the earth, but you can't see it." And is that? I have another question also, but is that sort of the thing we just, for some reason, can't see it? Am I totally off track here? And tangentially, yes, but but really no. Okay. And another thing too about the Russian Chinese, that you touched upon it, but I was wondering that to me since December '98, China and Russia have formed a the first time in history, at least as I know, a strategic alliance, and they're fully mobilized now under the pretext of Chechnya and Taiwan. And Yeltsin is that sick? He's going to China December the eighth. You think they're up to something? Whether or not they're up to
 
 [01:23:30] Edward A. Dames:  
 Something, that's just just as you might guess. Russia and China and prophecy. There's there's no need to say anything else.

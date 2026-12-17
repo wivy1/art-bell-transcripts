@@ -227,7 +227,7 @@ No, they all look the same to us. They're like cats in the dark. We can't tell t
 Yeah, but you've got to identify in some way, identify them.
 
 [00:16:29] Seth Shostak:  
-Well, what we do is we simply say, " Hey, look, here's a satellite coming over. What do we know about it? All we know about it is where it is on the dial. That's all we know." In fact,
+Well, what we do is we simply say, "Hey, look, here's a satellite coming over. What do we know about it? All we know about it is where it is on the dial. That's all we know." In fact,
 
 [00:16:39] Art Bell:  
 Yeah, but you have the orbital information of NOAA satellites. You have the orbital information of GPS satellites.
@@ -361,7 +361,7 @@ Yeah, that's true. That's true. It's the big sort of the sexy story out of SETI 
 Right?
 
 [00:25:11] Seth Shostak:  
-And you know, a lot of people come up to me and say, " Well, after 41 years, don't you get a little bit discouraged?" You know, that kind of thing. Well, we don't get discouraged because, in fact, the equipment just keeps getting better. And as I say, we now have a new telescope in the works that'll be coming online in four or five years, which I really think is going to do it for us, and you know we can talk about that.
+And you know, a lot of people come up to me and say, "Well, after 41 years, don't you get a little bit discouraged?" You know, that kind of thing. Well, we don't get discouraged because, in fact, the equipment just keeps getting better. And as I say, we now have a new telescope in the works that'll be coming online in four or five years, which I really think is going to do it for us, and you know we can talk about that.
 
 [00:25:32] Art Bell:  
 But what is optical SETI?
@@ -1203,7 +1203,7 @@ They did it in the movie GoldenEye. Although I have to tell you that I was told 
 And you guys suddenly got real busy.
 
 [01:22:55] Seth Shostak:  
-Yeah, and everybody got really busy. And these people were sort of standing around saying, " Hey, look, you said that we could come in and do these interviews." They said, " Well, actually, we got something going here right now."
+Yeah, and everybody got really busy. And these people were sort of standing around saying, "Hey, look, you said that we could come in and do these interviews." They said, "Well, actually, we got something going here right now."
 
 [01:23:02] Art Bell:  
 Yeah, did you ever see the old movie China Syndrome with Jane Fonda? I think it was.

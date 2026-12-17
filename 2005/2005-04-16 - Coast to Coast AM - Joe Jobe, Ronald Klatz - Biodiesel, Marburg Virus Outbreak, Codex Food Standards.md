@@ -718,7 +718,7 @@ And picked up the Sun Times,
 Okay,
 
 [01:14:14] Art Bell:  
-And the headline was, " Oh my God, Marburg in Chicago."
+And the headline was, "Oh my God, Marburg in Chicago."
 
 [01:14:19] Ronald Klatz:  
 Yes.
@@ -771,7 +771,7 @@ Day.
 Well, okay. Well, let's hope they don't spray it ever.
 
 [01:17:11] Art Bell:  
-Well, I I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, " Oh yeah, another outbreak in Africa. What else is new?"
+Well, I I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, "Oh yeah, another outbreak in Africa. What else is new?"
 
 [01:17:41] Ronald Klatz:  
 Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. Africa is probably a testbed, certainly a testbed for infectious disease. So could this be another example of it? Well, that's a good question, aren't?
@@ -1723,7 +1723,7 @@ Wildcard line, you're on the air with Dr. Klatz. Good morning.
 Good morning, Art. Hi, Dr. Klatz. I'm also from Chicago. My question to you is: Has there been any research done that you know of, as far as the Marburg virus having been possibly lab-created?
 
 [02:27:11] Art Bell:  
-Yeah, you know that's a really good question. I think there are. Let me ask this, Doctor: Are there ways of looking at a virus and saying, " Ho, that's man man's hand is obviously involved here," or can can it be ruled out?
+Yeah, you know that's a really good question. I think there are. Let me ask this, Doctor: Are there ways of looking at a virus and saying, "Ho, that's man man's hand is obviously involved here," or can can it be ruled out?
 
 [02:27:28] Ronald Klatz:  
 There are there are ways to sequence sequence tissues or sequence genetics in an organism and see how closely or not so closely those sequences occur in nature, and if there's a real aberration, you know, does this fit? There are ways of doing that, but again, it's outside of my area of expertise. I'm not involved in those types of forensics.
@@ -1822,7 +1822,7 @@ With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time 
 This music is so appropriate, isn't it? The material we're covering. On the one hand, the world stands at the juncture of a wonderful, wonderful advance in so many areas of medicine that might keep us alive forever. And at that exact moment, as we're at that precipice, we also face the extinction of mankind. It's incredible, both at once. Once again, Dr. Ronald Klatz, and he's absolutely earned the opportunity to plug the heck out of his website. If you want to read more, that's what his website is for. Doctor, hit it again.
 
 [02:35:52] Ronald Klatz:  
-Sure. I'd recommend that people sign up for our free biotech newsletter. It's on the homepage, right at the top. Free newsletter at sign up for the newsletter, we'll send you in the next newsletter from my book, " Infection Protection: A Free Chapter on How to Improve Your Immunity and How to Protect Yourself from Some of the Pathogens That Are Floating Around in Our Environment."
+Sure. I'd recommend that people sign up for our free biotech newsletter. It's on the homepage, right at the top. Free newsletter at sign up for the newsletter, we'll send you in the next newsletter from my book, "Infection Protection: A Free Chapter on How to Improve Your Immunity and How to Protect Yourself from Some of the Pathogens That Are Floating Around in Our Environment."
 
 [02:36:18] Art Bell:  
 Your newsletter is free, Doctor.

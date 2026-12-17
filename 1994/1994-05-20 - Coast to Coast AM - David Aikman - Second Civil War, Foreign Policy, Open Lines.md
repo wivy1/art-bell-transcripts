@@ -86,7 +86,7 @@ Well, most people here are fairly certain that he is going to renew it, but with
 Indeed.
 
 [00:07:08] David Aikman:  
-But I don't think he has any alternative realistically because once you fire that anti-MFN shot, you've got nothing left, and China says, " Okay, that's it, goodbye. We're not going to pay any attention to you anymore."
+But I don't think he has any alternative realistically because once you fire that anti-MFN shot, you've got nothing left, and China says, "Okay, that's it, goodbye. We're not going to pay any attention to you anymore."
 
 [00:07:23] Art Bell:  
 Well, it's perhaps some people would say it will be consistent with what the rest of his foreign policy has been to this point, what do you hear about before we get your book? I'm very curious. What do you hear about North Korea? What's the inside word?
@@ -395,7 +395,7 @@ My own personal view is that the phrase, which I know was specifically concocted
 Well, there are those who don't exactly make fun of it, but rather fear it because they think that we're moving squarely. Of course, we are already economically intertwined with the rest of the world. Right. And it follows, frankly, logically. I don't think in the short term, but in the long term, that we would move towards some political conglomeration and then ultimately some one world rule, and that's what everybody worries about.
 
 [00:32:57] David Aikman:  
-Well, yes, and I certainly would share those concerns too. I think a lot more than some of my colleagues, because if you had a one-world rule, a lot of the principles by which this country was founded would be thrown out of the window. You don't have to be a genius to look at the nearly 200 countries in the United Nations and see how they're run and say, " Thanks, I don't want to be part of that." So I certainly understand people's concerns, and I think one does need to be vigilant.
+Well, yes, and I certainly would share those concerns too. I think a lot more than some of my colleagues, because if you had a one-world rule, a lot of the principles by which this country was founded would be thrown out of the window. You don't have to be a genius to look at the nearly 200 countries in the United Nations and see how they're run and say, "Thanks, I don't want to be part of that." So I certainly understand people's concerns, and I think one does need to be vigilant.
 
 [00:33:30] Art Bell:  
 All right. On the wildcard line. Good evening. You're on the air with David Aikman.
@@ -504,7 +504,7 @@ Larry Nichols is the name I was trying to think of.
 Oh yeah, I think I've heard the name before. I mean, it cuts both ways. I think Americans should have every privilege of expressing political opinions about President Clinton or any other president, and then voting him or her out of office at the end of the term. But then they vote in somebody they may like a little more. But the other people, if they feel their own candidate was treated savagely, will respond in kind. And then what you have is a serious weakening of the prestige of the presidency as a whole. And I don't think most Americans would benefit from that at all.
 
 [00:43:11] Art Bell:  
-All right. On a related topic, I've got a Reuters news story in front of me this morning, which says is headlined: " Report says Clinton to seek immunity from sex lawsuit." Paula Jones, of course.
+All right. On a related topic, I've got a Reuters news story in front of me this morning, which says is headlined: "Report says Clinton to seek immunity from sex lawsuit." Paula Jones, of course.
 
 [00:43:24] David Aikman:  
 Right.
@@ -2478,7 +2478,7 @@ That's true. You know, and as far as I'm concerned about TV, anyway, you know, i
 So am I.
 
 [02:40:39] Caller 35 (Devon):  
-But you know, I'm going to hand them a copy of Huckleberry Finn and say, " Go to work on that." You know, there's not going to be a TV in my house.
+But you know, I'm going to hand them a copy of Huckleberry Finn and say, "Go to work on that." You know, there's not going to be a TV in my house.
 
 [02:40:45] Art Bell:  
 All right, thank you very much for the call. You see, I agree with that, and so I want to be clear about that. I don't care what adults want to watch; that's their business, and they understand fully what they're watching.

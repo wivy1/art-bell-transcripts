@@ -307,7 +307,7 @@ Okay.
 Okay.
 
 [00:22:15] Michio Kaku:  
-Now Einstein said, " Now wait a minute. This violates my theory, relativity." Said Einstein, " Nothing can go faster than the speed of light. This would be a disaster. The universe would collapse." Said Einstein. Well, this experiment was done at in Paris in the early 1960s, and sure enough, the world is non-local. Okay, now the question is: Can you send the Wall Street Journal this way? Can you send Morse code this way? Because of course, Morse code is did it it da da da did it it right. That's right.
+Now Einstein said, "Now wait a minute. This violates my theory, relativity." Said Einstein, "Nothing can go faster than the speed of light. This would be a disaster. The universe would collapse." Said Einstein. Well, this experiment was done at in Paris in the early 1960s, and sure enough, the world is non-local. Okay, now the question is: Can you send the Wall Street Journal this way? Can you send Morse code this way? Because of course, Morse code is did it it da da da did it it right. That's right.
 
 [00:22:46] Art Bell:  
 Yes.
@@ -385,7 +385,7 @@ Now that's Moore's law. You realize that the world's economy, the world's econom
 That's right.
 
 [00:26:31] Michio Kaku:  
-That's going to collapse. You might as well pull out your stocks because Silicon Valley could become a Rust Belt in 15-20 years. And if you visit Silicon Valley, then you may see a gentleman selling pencils on the street, and you'll say to yourself, " My God, that looks like Bill Gates."
+That's going to collapse. You might as well pull out your stocks because Silicon Valley could become a Rust Belt in 15-20 years. And if you visit Silicon Valley, then you may see a gentleman selling pencils on the street, and you'll say to yourself, "My God, that looks like Bill Gates."
 
 [00:26:47] Art Bell:  
 So it could be like the Pentium 8000, and that would be it.
@@ -571,7 +571,7 @@ We don't need these people." So I personally believe that we should put an Asimo
 Never harm human, right?
 
 [00:38:32] Michio Kaku:  
-That turns them off. That shuts their brains off. Once they start to say to themselves, " Well, who needs these these carbon units? Who who needs these flesh and blood units? We silicon quantum based units are superior." So I think we should put a chip in their brain to turn them off any time they start to entertain thoughts that perhaps they are, you know, the next stage of evolution. That we are like the Neanderthals to them, and that evolution means that we should give way to the next generation, which is them.
+That turns them off. That shuts their brains off. Once they start to say to themselves, "Well, who needs these these carbon units? Who who needs these flesh and blood units? We silicon quantum based units are superior." So I think we should put a chip in their brain to turn them off any time they start to entertain thoughts that perhaps they are, you know, the next stage of evolution. That we are like the Neanderthals to them, and that evolution means that we should give way to the next generation, which is them.
 
 [00:39:05] Art Bell:  
 That assumes that we are aware that they are beginning to entertain those thoughts.

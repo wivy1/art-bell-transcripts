@@ -1093,10 +1093,10 @@ Well, yeah, that's right. That was you. That's right. That's right. That's right
 Live fire exercises. Yeah, they're getting ready to go in. Sure.
 
 [01:20:04] Caller 20:  
-Well, my son is a in in one of those units in Germany. He told me last October that he was going to be going to Macedonia. He called me in April and said May 16th was the day they were going to Macedonia. I said, " Where are you going to be?" He says, " We're going to be about a hundred yards from the Bosnian border, on an outpost overlooking this whole thing."
+Well, my son is a in in one of those units in Germany. He told me last October that he was going to be going to Macedonia. He called me in April and said May 16th was the day they were going to Macedonia. I said, "Where are you going to be?" He says, "We're going to be about a hundred yards from the Bosnian border, on an outpost overlooking this whole thing."
 
 [01:20:24] Caller 20:  
-And I said, " You mean to tell me you're going to be out there where the bullets are flying?" He says, " Well, when his advance troops went in to set up the outposts, the Bosnians went into a heightened state of alert because they thought the United States was going to invade."
+And I said, "You mean to tell me you're going to be out there where the bullets are flying?" He says, "Well, when his advance troops went in to set up the outposts, the Bosnians went into a heightened state of alert because they thought the United States was going to invade."
 
 [01:20:38] Art Bell:  
 Yeah, your son is what's known as a tripwire.

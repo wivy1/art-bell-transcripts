@@ -186,7 +186,7 @@ It's getting very very strange this whole thing, and this paraphysical side, the
 Okay, Raymond, where from here? How does this line of investigation now proceed? If anything, it probably gets weirder. What method of continuing investigation do you see occurring?
 
 [00:33:44] Raymond E. Fowler:  
-Well, I'm hoping, I'm hoping that that people within UFO research know me and for some reason have some respect for me. Oh yes. They're going to think, you know, I've gone off the the deep end, or they're going to say, hey, he's right. We should start documenting some of this other stuff and see where it leads us to. And this is and this is science. You have your peers review your work and say, well, let's look at some of these reports and let's not ignore all of this stuff that's coming out and let's see if what he says has any merit to it. What I'm hoping it will be is a catalyst for the nuts and bolts hardware enthusiasts out there to say, " Hey, we're just looking at one part of this. Let's look at the other side too. Otherwise, we aren't looking at the whole phenomenon." It's like the blind men trying to describe an elephant. No one describes the tail. You know what I mean?
+Well, I'm hoping, I'm hoping that that people within UFO research know me and for some reason have some respect for me. Oh yes. They're going to think, you know, I've gone off the the deep end, or they're going to say, hey, he's right. We should start documenting some of this other stuff and see where it leads us to. And this is and this is science. You have your peers review your work and say, well, let's look at some of these reports and let's not ignore all of this stuff that's coming out and let's see if what he says has any merit to it. What I'm hoping it will be is a catalyst for the nuts and bolts hardware enthusiasts out there to say, "Hey, we're just looking at one part of this. Let's look at the other side too. Otherwise, we aren't looking at the whole phenomenon." It's like the blind men trying to describe an elephant. No one describes the tail. You know what I mean?
 
 [00:34:42] Art Bell:  
 Yes, of course. Yeah, you're very much out on the edge. On the fringe. Yeah, with the fringe. And as you say, your colleagues are at the moment silent. Do you think they are just absorbing what you have said, or afraid to comment on it? Period.
@@ -227,7 +227,7 @@ In Virginia. All right. Well, you certainly are the subject of many, many, many 
 Well, the very first conscious memory I had was of the 1967 encounter, and I was at home with my seven children. My mother and father were there with me, and suddenly the lights went out, and there was a reddish orange pulsating light in the backyard. It was coming through the pantry window, and as I said, there was silence, and beings entered my home, and from there we went into the living room, and there was an exchange of books. That was my first conscious recall of a UFO encounter.
 
 [00:39:12] Art Bell:  
-Was that fully conscious? In other words, you weren't saying, " I've got to pinch myself. Am I dreaming? Am I asleep?"
+Was that fully conscious? In other words, you weren't saying, "I've got to pinch myself. Am I dreaming? Am I asleep?"
 
 [00:39:18] Betty Andreasson Luca:  
 No, that was fully conscious.
@@ -430,7 +430,7 @@ I I have no idea. We spent a lot of time on that exact question Saturday morning
 And
 
 [00:59:38] Art Bell:  
-I have great compassion for those with AIDS. But I would have liked, you know, it's kind of like they gave us the story and they said, " Well, here's what we've done. Yes, there may be repercussions for mankind should a disease be transferred, but we think the risk is minimal." Well, I wish somebody had asked me before they did it.
+I have great compassion for those with AIDS. But I would have liked, you know, it's kind of like they gave us the story and they said, "Well, here's what we've done. Yes, there may be repercussions for mankind should a disease be transferred, but we think the risk is minimal." Well, I wish somebody had asked me before they did it.
 
 [00:59:57] Bob Luca:  
 Exactly. In the long run, we all pay for it one way or another.
@@ -520,7 +520,7 @@ Most definitely, and I believe that Christ is within every person that is born. 
 What sort of challenge did you go through mentally, Betty, trying to fit all this together-your devout Christianity with this experience that would seem for many to conflict with it?
 
 [01:06:38] Betty Andreasson Luca:  
-I had a very difficult time at first, especially because of family and friends they being Christian also, but it was happening to me. I had to face it, and as I said, it was difficult. And I, of course, went to the Word of God and looked upon Jesus' words that He said, " Greater things shalt thou do than I have done." And it's hard to imagine how we could have greater things happening to us than that. What our Lord has gone through. Also, a lot of the Christians feeling that this phenomena is demonistic. They must realize the opposite side is still there, which is the the angelic host. Sure. And both are at work for their master.
+I had a very difficult time at first, especially because of family and friends they being Christian also, but it was happening to me. I had to face it, and as I said, it was difficult. And I, of course, went to the Word of God and looked upon Jesus' words that He said, "Greater things shalt thou do than I have done." And it's hard to imagine how we could have greater things happening to us than that. What our Lord has gone through. Also, a lot of the Christians feeling that this phenomena is demonistic. They must realize the opposite side is still there, which is the the angelic host. Sure. And both are at work for their master.
 
 [01:07:28] Art Bell:  
 Without some trick in direction. Do you have any idea how long it will be before some catastrophic event sort of does a reset, the way you do when you push a reset button on your computer?
