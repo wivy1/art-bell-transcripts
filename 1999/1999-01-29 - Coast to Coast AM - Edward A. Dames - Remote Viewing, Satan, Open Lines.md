@@ -605,7 +605,7 @@ So, man's spiritual beliefs and they're reinforced by miracles and revelation, b
 Yeah.
 
 [01:35:47] Edward A. Dames:  
-The commander-in-chief's goal is to achieve total destruction of mankind, and the threat to that goal is the same as their greatest failure: faith, which is a very interesting thing. Men's faith is a threat to achieving that goal. They want to destroy that faith, and it's important to realize that these minds, when remote view them, it's an incredible thing. The minds of these two principles, unlike the minds of other angels, which are quite wonderful things to be around, these are no longer rational minds. These are warped and they're deranged, but they're very powerful and destructive. And it's to think of Adolf Hitler in the mind as an angel, as a dark angel, that kind of an idea. They're capable of influencing, and they're capable of amplifying the inherent base animal natures of men. They can feed the fires of hatred that they find. Remember now, angels can see your attitude and your intent. So can the devil. I saw a bumper sticker, ironically, a couple weeks ago, was very interesting. Bumper sticker said, " It read, ' The next time that the devil reminds you of your past, remind him of his future.'" I thought it was very funny. Me too.
+The commander-in-chief's goal is to achieve total destruction of mankind, and the threat to that goal is the same as their greatest failure: faith, which is a very interesting thing. Men's faith is a threat to achieving that goal. They want to destroy that faith, and it's important to realize that these minds, when remote view them, it's an incredible thing. The minds of these two principles, unlike the minds of other angels, which are quite wonderful things to be around, these are no longer rational minds. These are warped and they're deranged, but they're very powerful and destructive. And it's to think of Adolf Hitler in the mind as an angel, as a dark angel, that kind of an idea. They're capable of influencing, and they're capable of amplifying the inherent base animal natures of men. They can feed the fires of hatred that they find. Remember now, angels can see your attitude and your intent. So can the devil. I saw a bumper sticker, ironically, a couple weeks ago, was very interesting. Bumper sticker said, "It read, ' The next time that the devil reminds you of your past, remind him of his future.'" I thought it was very funny. Me too.
 
 [01:37:05] Art Bell:  
 That's pretty good.
@@ -1190,7 +1190,7 @@ At least one thing: knowledge of where they are and where they intend to meet yo
 They are.
 
 [02:48:42] Edward A. Dames:  
-They are wild ideas, but they could be very commonplace if we were, say, a hundred years or two hundred years in the future, or in another planet where people say, " Well, of course." But we can't outrun our culture and our society. This time, however, when everything breaks down, we can outrun whatever we want.
+They are wild ideas, but they could be very commonplace if we were, say, a hundred years or two hundred years in the future, or in another planet where people say, "Well, of course." But we can't outrun our culture and our society. This time, however, when everything breaks down, we can outrun whatever we want.
 
 [02:49:04] Art Bell:  
 Well, everything
@@ -1268,7 +1268,7 @@ Nothing. Why is that?
 But that's the answer to your question.
 
 [03:10:12] Art Bell:  
-No, I mean, she said, " Why is that? Why would I say nothing?" Yes, why would you say nothing if you actually could be heard?
+No, I mean, she said, "Why is that? Why would I say nothing?" Yes, why would you say nothing if you actually could be heard?
 
 [03:10:19] Edward A. Dames:  
 Because I could have no interest and nothing I could say would have an impact, and I have no desire to engage the enemy in discussion. Ah.
@@ -1352,10 +1352,10 @@ Can I? But I do not agree with you that the soul is a composite of mind and body
 All right. Next question.
 
 [03:13:17] Caller 2:  
-Well, it's like the first thing is like, " Let there be light," and then everything that you touch, see, whatever, it all dances to the speed of light. And I was told that the way the angels, they actually have to slow down in order to enter this material realm to show up. That's correct. When they go out, they speed up, and that you know your astral projection-that you're speeding yourself up, and therefore you can manifest elsewhere. And sometimes it's not a good idea.
+Well, it's like the first thing is like, "Let there be light," and then everything that you touch, see, whatever, it all dances to the speed of light. And I was told that the way the angels, they actually have to slow down in order to enter this material realm to show up. That's correct. When they go out, they speed up, and that you know your astral projection-that you're speeding yourself up, and therefore you can manifest elsewhere. And sometimes it's not a good idea.
 
 [03:13:59] Art Bell:  
-You know that she just said the line, " Let there be light," and I guess there was. And the only thing I would wonder is, I wonder if that was a real bright, white, cold light. Ed,
+You know that she just said the line, "Let there be light," and I guess there was. And the only thing I would wonder is, I wonder if that was a real bright, white, cold light. Ed,
 
 [03:14:20] Edward A. Dames:  
 I can't answer that question. And

@@ -569,7 +569,7 @@ And Richard, Richard, do you acknowledge that Paul Dore may not be the hoaxer as
 Absolutely. My whole point is that when we're dealing in this electronic virtual reality nonsense, nobody can be sure of anything anymore unless you sit down face to face.
 
 [00:27:52] Art Bell:  
-All right. I think, Paul, one second. That Richard's contention was, although he did say at one point that he was certain that you were the hoaxer, and that you should sue him if that's untrue. So both of you have made definitive statements that you have now backed away from. Richard says, " Well, maybe you're not the hoaxer," and Paul, you're now saying, " Richard may not be the hoaxer."
+All right. I think, Paul, one second. That Richard's contention was, although he did say at one point that he was certain that you were the hoaxer, and that you should sue him if that's untrue. So both of you have made definitive statements that you have now backed away from. Richard says, "Well, maybe you're not the hoaxer," and Paul, you're now saying, "Richard may not be the hoaxer."
 
 [00:28:18] Paul Dore:  
 Yeah, I don't believe he's the hoaxer, but I believe he's been in contact with the hoaxer, as I stated. The hoaxer, as I've said, who the hoaxer was, has got an email on his website says that is why I stated December the seventh. Now Richard has not answered.
@@ -2364,7 +2364,7 @@ We're going. We're not going anywhere very fast.
 We're going real fast.
 
 [01:49:37] Richard C. Hoagland:  
-My grandmother used to say, " This is kind of like a three-legged race for the calf."
+My grandmother used to say, "This is kind of like a three-legged race for the calf."
 
 [01:49:41] Robert A.M. Stephens:  
 No, it's not.
@@ -2688,7 +2688,7 @@ That's correct.
 And he wouldn't reveal that. And you said, "Well, then I'll talk to you tonight on Art Bell." Click.
 
 [02:04:38] Richard C. Hoagland:  
-That's right. I mean, look, there has got to be some civility. Somebody has to say, " No, they really have to." Your privacy has been assaulted. Mine has been assaulted. I have somehow, for some reason, wanted to keep a private life, what semblance I have left. I have been accused of hiding, of running, of being, you know, a pathological liar, just because people can't, you know, sit down at the computer and send me a note.
+That's right. I mean, look, there has got to be some civility. Somebody has to say, "No, they really have to." Your privacy has been assaulted. Mine has been assaulted. I have somehow, for some reason, wanted to keep a private life, what semblance I have left. I have been accused of hiding, of running, of being, you know, a pathological liar, just because people can't, you know, sit down at the computer and send me a note.
 
 [02:05:03] Art Bell:  
 But don't forget, also, a serious researcher.
@@ -2742,7 +2742,7 @@ The first one I remember, I guess, was back in April when Malin Space Science Sy
 Right?
 
 [02:09:01] Michael Bara:  
-And it was, I think it was a Tuesday, and I was working around the house. I'd been out jogging, and I came back and I sat down and I put on NASA Select, and I saw President Clinton at Houston with John Glenn and a bunch of other people. And I hadn't known he was going to be there. I called up Richard and I asked him if he was watching this, and he said, " Yeah." And we were, you know, talking about what he was doing there on the day they were going to release.
+And it was, I think it was a Tuesday, and I was working around the house. I'd been out jogging, and I came back and I sat down and I put on NASA Select, and I saw President Clinton at Houston with John Glenn and a bunch of other people. And I hadn't known he was going to be there. I called up Richard and I asked him if he was watching this, and he said, "Yeah." And we were, you know, talking about what he was doing there on the day they were going to release.
 
 [02:09:25] Art Bell:  
 You mean the president?

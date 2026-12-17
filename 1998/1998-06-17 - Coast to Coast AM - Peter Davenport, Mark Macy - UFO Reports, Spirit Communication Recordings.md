@@ -14,7 +14,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Good evening, Art, and thanks for having me on tonight. Sure. We have a rather interesting report, and I would like to emphasize that it's unconfirmed at this point. And I think part of the reason I'm so anxious to share this with your listeners tonight is we would like more information on this one. If there's anyone within earshot of us tonight who may have seen this event. It happened just about 45 minutes ago, out east of Los Angeles, and I think our rapid response to this one, Art, may have us ahead of the black helicopters and the men in black in this instance.
 
 [00:04:01] Art Bell:  
-But I tell you, let me tell you before you say it. Let me tell you a really interesting story. Earlier today, I had Newsweek magazine here. You know, they're here to do a story, and you know where I live here in Burbank. Yep. About three quarters of the way through the interview, all of a sudden I hear whop, whop, whop, whop, whop, whop, whop outside. I said, " Quick!" And we ran outside. Then the Newsweek fellow, actually the LA Editor chief in L.A. ran outside with me on my front lawn, what I call my front desert, I guess. And here's this gigantic black helicopter, probably no more than about 200 feet in the air, screaming toward Area 51 right across me. He said, " You know, I never would have believed it unless I'd seen it."
+But I tell you, let me tell you before you say it. Let me tell you a really interesting story. Earlier today, I had Newsweek magazine here. You know, they're here to do a story, and you know where I live here in Burbank. Yep. About three quarters of the way through the interview, all of a sudden I hear whop, whop, whop, whop, whop, whop, whop outside. I said, "Quick!" And we ran outside. Then the Newsweek fellow, actually the LA Editor chief in L.A. ran outside with me on my front lawn, what I call my front desert, I guess. And here's this gigantic black helicopter, probably no more than about 200 feet in the air, screaming toward Area 51 right across me. He said, "You know, I never would have believed it unless I'd seen it."
 
 [00:04:53] Peter Davenport:  
 And let me guess, he left his camera on the couch when he ran out, and he didn't get photographs.
@@ -278,7 +278,7 @@ And well, we were looking towards. See, we had graduation going on one of the hi
 Mm-hmm.
 
 [00:34:40] Caller 3 (Mike):  
-And then Lake Arrowhead was blowing off fireworks. And then we saw this thing, and we thought, " Wow, someone's putting on a big display for one of the high schools."
+And then Lake Arrowhead was blowing off fireworks. And then we saw this thing, and we thought, "Wow, someone's putting on a big display for one of the high schools."
 
 [00:34:48] Art Bell:  
 Mm-hmm.
@@ -1247,7 +1247,7 @@ He's pretending to be Konstantin Raudive, the fellow I mentioned earlier.
 Yes.
 
 [01:40:41] Mark Macy:  
-So, all he did was say in three very bizarre voices, " This is Constantine Raudive." It's not very easy to understand, but when I turned the tape recorder on, he was already through his first comment. So all you hear is Constantine Raudive, and you hear, " This is Constantine Raudive," in two very unstable voices. All right. Want to hear that?
+So, all he did was say in three very bizarre voices, "This is Constantine Raudive." It's not very easy to understand, but when I turned the tape recorder on, he was already through his first comment. So all you hear is Constantine Raudive, and you hear, "This is Constantine Raudive," in two very unstable voices. All right. Want to hear that?
 
 [01:41:03] Art Bell:  
 Yes, I do.

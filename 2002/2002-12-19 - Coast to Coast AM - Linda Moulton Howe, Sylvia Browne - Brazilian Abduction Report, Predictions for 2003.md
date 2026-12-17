@@ -986,7 +986,7 @@ You know, for years and years, I listened to people and did you know studied ast
 Yeah, yeah, yeah. So, so what kind of topography are we talking about?
 
 [01:28:53] Sylvia Browne:  
-We're talking about the topography that is exactly like this Earth, except it's not screwed up. I mean, the dolphins swim free. The you know the strange thing about it is the architecture seems to be very Romanesque. There's the Hall of Wisdom, the Hall of Justice. People talk about beautiful meadows. They constantly talk about the colors that they can't even describe, and then of course the scientists came in and said, " Well, that's deprivation of oxygen." Well, it can't be if you're an astral projection. It can't be if you're lying there breathing and seeing it as a death experience. And everybody comes up with the same going to the Hall of Wisdom, the Hall of Records. They see people milling around. They see music halls, lecture halls. Everyone sees whether they're Islamic or whether they're Buddhist or whatever. I've seen them all, and they all describe the same topography.
+We're talking about the topography that is exactly like this Earth, except it's not screwed up. I mean, the dolphins swim free. The you know the strange thing about it is the architecture seems to be very Romanesque. There's the Hall of Wisdom, the Hall of Justice. People talk about beautiful meadows. They constantly talk about the colors that they can't even describe, and then of course the scientists came in and said, "Well, that's deprivation of oxygen." Well, it can't be if you're an astral projection. It can't be if you're lying there breathing and seeing it as a death experience. And everybody comes up with the same going to the Hall of Wisdom, the Hall of Records. They see people milling around. They see music halls, lecture halls. Everyone sees whether they're Islamic or whether they're Buddhist or whatever. I've seen them all, and they all describe the same topography.
 
 [01:29:52] Art Bell:  
 Huh? Isn't that interesting? You mentioned that there will be changes in the California coastline,
@@ -1250,7 +1250,7 @@ No, when you have to have faith and you just hope. But when you really, really g
 Well, you can't discredit it, but you also cannot prove it.
 
 [01:50:04] Sylvia Browne:  
-Well, you know, you can't necessarily know that the Salk vaccine was good until the sugar cube was put under your tongue, either, and then it got rid of the illness. You see what I'm saying? The sugar cube by itself doesn't seem to be anything, but or the drops or the inoculations. But after a while, when it doesn't come anymore, you say, " Hey, you see what I mean? This has been proven."
+Well, you know, you can't necessarily know that the Salk vaccine was good until the sugar cube was put under your tongue, either, and then it got rid of the illness. You see what I'm saying? The sugar cube by itself doesn't seem to be anything, but or the drops or the inoculations. But after a while, when it doesn't come anymore, you say, "Hey, you see what I mean? This has been proven."
 
 [01:50:29] Art Bell:  
 Yeah, but it didn't come from the ether. It came from the mind of Jonas Salk.
@@ -1268,7 +1268,7 @@ It's over. But, you know, I'm finding more and more people. I started to tell yo
 Yeah, yeah. Well, that might be. Might be. All right.
 
 [01:51:34] Sylvia Browne:  
-But so many have wonderful guides and loved ones that watch over us. I mean, you know, you can't discredit the fact when I was standing in a room with a woman that was dying because I've seen so many death and dying, and she said Ruth's here, and everybody in the family said, " No, Ruth isn't here. She's in Colorado." She said, " I'm telling you, Ruth isn't." Of course, the woman died two hours later. The phone rang, and they said Ruth was dead. How do you explain that? I mean, and I could give you story after story, thousands of stories that make your hairs stand up on end. I mean, after a while, you've got to say, " Hey, come on, something's going on here."
+But so many have wonderful guides and loved ones that watch over us. I mean, you know, you can't discredit the fact when I was standing in a room with a woman that was dying because I've seen so many death and dying, and she said Ruth's here, and everybody in the family said, "No, Ruth isn't here. She's in Colorado." She said, "I'm telling you, Ruth isn't." Of course, the woman died two hours later. The phone rang, and they said Ruth was dead. How do you explain that? I mean, and I could give you story after story, thousands of stories that make your hairs stand up on end. I mean, after a while, you've got to say, "Hey, come on, something's going on here."
 
 [01:52:08] Art Bell:  
 You believe? Many believe it's impossible for any sensible person to walk outside and look into the night sky and not believe there are others. There must be others.

@@ -343,7 +343,7 @@ Well, I'll tell you, Al Bielek is now beginning to get older, and the Philadelph
 Okay, I wanted to mention something real quick to you here. You've been talking about this deal here recently about these hitchhikers that have been picked up by people, and then they've told them that Gabriel's about to blow the trumpet.
 
 [00:27:58] Art Bell:  
-That's right, and then they and then they disappear. Yeah, yeah, and you know it's a funny thing. I kind of laughed that one off, and then I talked to somebody up in Oregon, a friend of mine in Oregon, and he said, " Look, don't laugh this one off. We've got reports of it up here. The police up here have reports of it."
+That's right, and then they and then they disappear. Yeah, yeah, and you know it's a funny thing. I kind of laughed that one off, and then I talked to somebody up in Oregon, a friend of mine in Oregon, and he said, "Look, don't laugh this one off. We've got reports of it up here. The police up here have reports of it."
 
 [00:28:15] Caller 3:  
 Yeah, our pastor just recently talked to us about that, and one of the ministers in our church, his wife had this happen to her, and I believe that it's quite reliable. So I do believe that this is very very true. What I wanted to say to you, Art, you have mentioned on the radio several times. I've heard you. You have said that if you had some proof, you would be more of a believer than you are.
@@ -1278,7 +1278,7 @@ All right, that's a good place to hold it. Then we're now at the bottom of the h
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Good morning. Now once again, here's Art.
 
 [01:36:18] Art Bell:  
-Thank you. I'm so sorry to interrupt you, Ross. That's Ross Mitchell of KOH. My guest, my guest is Al Bielek from the Philadelphia Experiment, and just when we got to a critical moment on the on a discussion of the experiment, just as apparently he was saying, and then the battleship, we lost everything, picked it back up again, and now once again out to Atlanta, Georgia, and I wonder if they got us. I wonder if somebody was listening and said, " We don't want that story out." Click. It sure felt that way, and this is the way people begin to believe in conspiracies, don't you know? Al Bielek, are you there?
+Thank you. I'm so sorry to interrupt you, Ross. That's Ross Mitchell of KOH. My guest, my guest is Al Bielek from the Philadelphia Experiment, and just when we got to a critical moment on the on a discussion of the experiment, just as apparently he was saying, and then the battleship, we lost everything, picked it back up again, and now once again out to Atlanta, Georgia, and I wonder if they got us. I wonder if somebody was listening and said, "We don't want that story out." Click. It sure felt that way, and this is the way people begin to believe in conspiracies, don't you know? Al Bielek, are you there?
 
 [01:37:00] Al Bielek:  
 Yes, I'm here.
@@ -1537,7 +1537,7 @@ Back now to Atlanta, Georgia, and Al Bielek. Al, are you there? Ah, wait a minut
 Okay.
 
 [01:58:22] Art Bell:  
-Good. All right. So we're coming up now to the final experiment. But just before we get to that, I've already got a fax question here for you. Here, I'll read it to you just the way I got it. It's from Devon Rambo in Bakersfield, and he says, " A question: Are there any books I can go get about this? This is the weirdest, coolest science fiction or non-science fiction story I've ever heard, and I'd like to read about it. So, what about it? Where would he buy a book that would tell him about this?"
+Good. All right. So we're coming up now to the final experiment. But just before we get to that, I've already got a fax question here for you. Here, I'll read it to you just the way I got it. It's from Devon Rambo in Bakersfield, and he says, "A question: Are there any books I can go get about this? This is the weirdest, coolest science fiction or non-science fiction story I've ever heard, and I'd like to read about it. So, what about it? Where would he buy a book that would tell him about this?"
 
 [01:58:51] Al Bielek:  
 Well, the history of literature on the subject goes back quite a ways, but in terms of actual books, there was one entitled " Thin Air," published in 1978, which I believe is out of print, and told in a fictionalized form the story of the Philadelphia Experiment.
@@ -1628,7 +1628,7 @@ And Al, I've got to. I want to stop you for just a second because I want to ask 
 Sure.
 
 [02:05:08] Art Bell:  
-What do you say to people? I mean, you sound you sound lucid to me, Al, but there are people who will listen to this story and they will say, " You were really a candidate for the Philadelphia Loony Bin." And what do you say to these people?
+What do you say to people? I mean, you sound you sound lucid to me, Al, but there are people who will listen to this story and they will say, "You were really a candidate for the Philadelphia Loony Bin." And what do you say to these people?
 
 [02:05:24] Al Bielek:  
 Well, I can say is do your own research. If you don't believe me, that's your choice. I mean, I can't force anyone to believe the story. I know it's certain aspects of it are very difficult to accept, but there are people who know of these aspects of the experiment, namely the age regression research that was done from 1947 approximately onward at a research institute in Miami, Florida, which Howard Hughes himself bought.

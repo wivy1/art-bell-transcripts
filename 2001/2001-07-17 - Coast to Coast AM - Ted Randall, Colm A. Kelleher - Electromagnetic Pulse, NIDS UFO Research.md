@@ -14,7 +14,7 @@ Well, Art, you tell you, I don't, you know, I don't know. I wish I had the answe
 Well, again, remember well, I don't know when you lose so much of the radio station, that's not going to slip by you.
 
 [00:10:18] Ted Randall:  
-Well, no, what I'm talking about is the other odd things. In other words, we could have been so absorbed in just replacing equipment. What kind of tipped me off is on my way in, our station secretary Jennifer told me she says, " Well, you know, we found a dead bird in the back, and then she said there was two dead birds, and there was three dead birds."
+Well, no, what I'm talking about is the other odd things. In other words, we could have been so absorbed in just replacing equipment. What kind of tipped me off is on my way in, our station secretary Jennifer told me she says, "Well, you know, we found a dead bird in the back, and then she said there was two dead birds, and there was three dead birds."
 
 [00:10:41] Art Bell:  
 And dead birds. Now these are, and I've got pictures of these birds on my website, folks. At least a couple of photos. You really ought to take a look at them. These are small birds. These are not birds that would have gone across any power lines. They could. They're not big enough to have gone across power lines, as you will see obviously when you look at the photos. These birds are fried. Fried. Is that an accurate description?
@@ -170,7 +170,7 @@ Right. But then I would think the bird would lose its legs.
 Yeah, that would be a different story. And if lightning were to hit, then yes,
 
 [00:18:06] Ted Randall:  
-Birds don't sit on lines. These birds, I was told by someone who supposedly knows, don't light on lines, anyways. But because the type of bird they were, and I got an email from a fella basically that said, " What kind of idiots are you? You don't know what kind of birds you have in your area."
+Birds don't sit on lines. These birds, I was told by someone who supposedly knows, don't light on lines, anyways. But because the type of bird they were, and I got an email from a fella basically that said, "What kind of idiots are you? You don't know what kind of birds you have in your area."
 
 [00:18:22] Art Bell:  
 Well, somebody will look at the picture we've got up and they'll identify the bird. But it's a small bird.
@@ -335,7 +335,7 @@ And for some reason, the TVA decided to halt construction, and I've not really e
 Of course.
 
 [00:24:53] Ted Randall:  
-And when I took over as the general manager of the radio station, I was doing a little morning talk thing, and I was getting phone calls, and I would get people would call up, and they would say weird things like, the start was it was an elderly fellow that called me up. He's very rural, sound like a farmer, up in years, and he you know he started his conversation out with something like, " Well, they're just up to no good out there."
+And when I took over as the general manager of the radio station, I was doing a little morning talk thing, and I was getting phone calls, and I would get people would call up, and they would say weird things like, the start was it was an elderly fellow that called me up. He's very rural, sound like a farmer, up in years, and he you know he started his conversation out with something like, "Well, they're just up to no good out there."
 
 [00:25:19] Art Bell:  
 Up.
@@ -353,7 +353,7 @@ He said, "Well, I have I've got some beagles." He said, "I love beagles." He sai
 Really?
 
 [00:26:46] Ted Randall:  
-Really, and if you know, I mean, all of the you know, at first I mean we didn't know what to think. I mean, what do you think? I mean, you hear all these stories. I mean, you know, and I'm sitting back trying to piece it all together. So one afternoon, my son David and Matt, who are with me right here now, we took a ride out there. We just wanted to see what it would look like. I took a camera with me because there's a bunch of old army barracks-looking buildings, and they have an incubator going with supposedly with some businesses. And there are some businesses located out there that are on that property or adjacent to the property. And on the way out, there's a lot of hills. It's a very picturesque area. It would remind you of some pictures you might see of the countryside in Germany. I mean, it's really beautiful out through there. All of a sudden, here's the nose of a C-130 pop up over the top of a hill with its nose up in the air. And I turned to David. I said, " That thing just took off from someplace." I said, " Either that, or they were really low to the ground." Well, Fort Campbell, Kentucky, is not too far away from there, and we've been told that Fort Campbell will fly airplanes and helicopters to do maneuvers, you know, and turn around and come back. But there was just something really odd about this. When I saw it, it just looked to me as if it had just taken off. It had all the characteristics of an airplane taking off, you know,
+Really, and if you know, I mean, all of the you know, at first I mean we didn't know what to think. I mean, what do you think? I mean, you hear all these stories. I mean, you know, and I'm sitting back trying to piece it all together. So one afternoon, my son David and Matt, who are with me right here now, we took a ride out there. We just wanted to see what it would look like. I took a camera with me because there's a bunch of old army barracks-looking buildings, and they have an incubator going with supposedly with some businesses. And there are some businesses located out there that are on that property or adjacent to the property. And on the way out, there's a lot of hills. It's a very picturesque area. It would remind you of some pictures you might see of the countryside in Germany. I mean, it's really beautiful out through there. All of a sudden, here's the nose of a C-130 pop up over the top of a hill with its nose up in the air. And I turned to David. I said, "That thing just took off from someplace." I said, "Either that, or they were really low to the ground." Well, Fort Campbell, Kentucky, is not too far away from there, and we've been told that Fort Campbell will fly airplanes and helicopters to do maneuvers, you know, and turn around and come back. But there was just something really odd about this. When I saw it, it just looked to me as if it had just taken off. It had all the characteristics of an airplane taking off, you know,
 
 [00:28:01] Art Bell:  
 Sure, and climbing in power.
