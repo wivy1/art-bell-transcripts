@@ -2655,10 +2655,10 @@ Oh yes. How How new are you talking about?
 I've got Apurimac One and Two, and the second cut on Apurimac Two is just wonderful.
 
 [02:48:47] Art Bell:  
-Oh yes, I know. I play it all the time. Yeah,
+Oh yes, I know. I play it all the time.
 
 [02:48:51] Caller 34:  
-I know. But what what are their new albums like?
+Yeah, I know. But what what are their new albums like?
 
 [02:48:54] Art Bell:  
 Excellent. Are we? And and they've got another in the- it's going to be a trilogy that's going to deal with Native American music. I'm really looking forward to that. It'll be Apurimac Three.
@@ -2679,7 +2679,7 @@ Kenosha, Wisconsin. All right. The lip. The lip. Oh, the lip. What a what a grea
 I don't know. There might be.
 
 [02:49:22] Art Bell:  
-There's a There's a WLIP. So there ought to be a KLIP somewhere.
+There's a WLIP. So there ought to be a KLIP somewhere.
 
 [02:49:25] Caller 34:  
 All right, and your bumper music on your Friday night or Saturday?
