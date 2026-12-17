@@ -1265,7 +1265,7 @@ All right, well, we'll talk about those things and get calls coming up after the
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:06] Art Bell:  
-Once again, here I am. My guest is Wayne Green, editor in chief of Seventy Three Magazine, to Ham Magazine, And we're very, very glad to have him here this morning. Talks about all kinds of wild stuff, but stuff that actually works. That's the thing. Listen, once again, I want to thank everybody in the audience for making this program so number one in so many places. More surveys coming in, folks. Number one at WHAM in Rochester, New York. Number one at KOMO, KVI, Seattle. Number one in Portland, Oregon, at KEX. Number one in Detroit, Michigan. Number one in Los Angeles. That's right. This program has now, in this time slot, displaced the ever number one KFI in Los Angeles and KABC. KABC is number one. So I'm going to be popping the cork on some champagne this weekend and celebrating. It's all very good news. Thank you all. Back now to Wayne Green. Wayne, a few facts questions to dispose of quickly, if we can. Art and Wayne, how about Ebola? Isn't that a virus from Tamra in Los Angeles?
+Once again, here I am. My guest is Wayne Green, editor in chief of Seventy Three Magazine, to Ham Magazine, And we're very, very glad to have him here this morning. Talks about all kinds of wild stuff, but stuff that actually works. That's the thing. Listen, once again, I want to thank everybody in the audience for making this program so number one in so many places. More surveys coming in, folks. Number one at WHAM in Rochester, New York. Number one at KOMO, KVI, Seattle. Number one in Portland, Oregon, at KEX. Number one in Detroit, Michigan. Number one in Los Angeles. That's right. This program has now, in this time slot, displaced the ever number one KFI in Los Angeles and KABC. KABC is number one. So I'm going to be popping the cork on some champagne this weekend and celebrating. It's all very good news. Thank you all. Back now to Wayne Green. Wayne, a few fax questions to dispose of quickly, if we can. Art and Wayne, how about Ebola? Isn't that a virus? From Tamra in Los Angeles.
 
 [01:24:34] Wayne Green:  
 Yes, it is. And Bob Beck feels that if they would go over there with this unit, that that would be able to be cleaned up very quickly.
@@ -1283,10 +1283,10 @@ Wow. That's impressive.
 So I believe we're going to see, and I've talked to representatives of Dr. Patterson, and I believe that there will be a commercial unit on the market within a year, which will generate heat for a greenhouse or a small home.
 
 [01:25:27] Art Bell:  
-All right. Hi, Art Wayne. Many years ago, I sat in Wayne's Brooklyn, New York office, and talked about special calls. He said if vanity calls ever came to be, this is ham radio folks, he would change from W2NSD to simply W. Well, well, the FCC has now announced the opening of the vanity call sign program May 31st. Wayne, will you now file for W? Unfortunately,
+All right. Hi, Art Wayne. Many years ago, I sat in Wayne's Brooklyn, New York office, and talked about special calls. He said if vanity calls ever came to be, this is ham radio folks, he would change from W2NSD to simply W. Well, well, the FCC has now announced the opening of the vanity call sign program May 31st. Wayne, will you now file for W?
 
 [01:25:55] Wayne Green:  
-That is not one of the calls that they will permit. So the heck with them.
+Unfortunately, that is not one of the calls that they will permit. So the heck with them.
 
 [01:26:02] Art Bell:  
 So you're going to stick with W2NSD?
@@ -2434,13 +2434,13 @@ All right. I know. But
 Do read that book.
 
 [02:03:55] Art Bell:  
-All right. I know it's painful, Wayne, but I've got a whole stack of facts here saying, " Come on, get them to repeat the cold fusion experiment." We missed the first part of the show, so I'm sorry, but we're going to have to roll over it once more. Cold fusion at home, folks. Here's how you do it, Wayne Green.
+All right. I know it's painful, Wayne, but I've got a whole stack of faxes here saying, " Come on, get them to repeat the cold fusion experiment. We missed the first part of the show." So I'm sorry, but we're going to have to roll over it once more. Cold fusion at home, folks. Here's how you do it, Wayne Green.
 
 [02:04:12] Wayne Green:  
-Okay. Let's see now. You use potassium carbonate in water, and it doesn't make an awful lot of difference what your concentration is, and you have a couple of nickels which you hang into it, put some either solder on or clip leads onto them, but don't have anything but the nickel in the water, and you pass a current through it. And if you have a couple of batteries there, 24 to 30 volts or something like that, will generate enough current so that you can heat that water. You put a thermometer in the water and then a thermometer outside so that you can measure the difference in heat. And you will find after a few hours and maybe a couple of days, it depends on how fast the hydrogen from the liquid goes into the into the nickel, that heat will start being generated and the temperature of the liquid will go way up. And then you want to have a little stir in there to stir it, and that's a simple experiment that you can do on your all right. Well, we didn't quite
+Okay. Let's see now. You use potassium carbonate in water, and it doesn't make an awful lot of difference what your concentration is, and you have a couple of nickels which you hang into it, put some either solder on or clip leads onto them, but don't have anything but the nickel in the water, and you pass a current through it. And if you have a couple of batteries there, 24 to 30 volts or something like that, will generate enough current so that you can heat that water. You put a thermometer in the water and then a thermometer outside so that you can measure the difference in heat. And you will find after a few hours and maybe a couple of days, it depends on how fast the hydrogen from the liquid goes into the into the nickel, that heat will start being generated and the temperature of the liquid will go way up. And then you want to have a little stir in there to stir it, and that's a simple experiment that you can do on your kitchen table.
 
 [02:05:19] Art Bell:  
-Cover all the details. Now you can solder on to the two nickels,
+All right. Well, we didn't quite cover all the details. Now you can solder on to the two nickels,
 
 [02:05:23] Wayne Green:  
 Right?
@@ -3309,13 +3309,19 @@ Morning, Art. Good morning, Wayne.
 Yes, good morning. Where are you?
 
 [02:34:02] Caller 23 (Steve):  
-I'm in Baker, California, right now. I'm Steve from California. I actually live in Victorville. Okay. Truck driver.
+I'm in Baker, California, right now. I'm Steve from California. I actually live in Victorville.
+
+[02:34:07] Art Bell:  
+Okay.
+
+[02:34:07] Caller 23 (Steve):  
+Truck driver.
 
 [02:34:08] Art Bell:  
-All
+All right.
 
 [02:34:08] Caller 23 (Steve):  
-Right. My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Pahrump, and I'm having problems with the radio signal. What is the station to listen to it through there?
+My question, first of all, is for Art. Art, I'm about to head up through one twenty seven into Pahrump, and I'm having problems with the radio signal. What is the station to listen to it through there?
 
 [02:34:18] Art Bell:  
 Try eight forty KVEG in Las Vegas, or eight ninety from Utah. Okay. Either one of those, or one thousand from Seattle. Okay.
