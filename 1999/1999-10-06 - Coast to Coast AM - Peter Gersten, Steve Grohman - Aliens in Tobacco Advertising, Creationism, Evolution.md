@@ -869,10 +869,10 @@ Well, he didn't say it in that exact tone, but what he did say is he made the su
 I'm got you, but Steve, imagine this for a second, and we've been toying with this idea for the last couple of days: an alien lands on Earth, maybe on the south lawn of the White House. God help it! And it comes out, and in its hand is roughly a copy of our Bible. Your attitude would be what?
 
 [01:08:54] Steve Grohman:  
-Well, I don't know. I'd have to wait till that would happen, I think. But of course, it would depend. I mean, at first, I would probably assume it to be not true, not real, a hoax. Yes, and it wouldn't certainly be the first time that not necessarily in that issue, on that issue, but just the evolutionist in general have built up a lot of you know hopeful examples of things. But I
+Well, I don't know. I'd have to wait till that would happen, I think. But of course, it would depend. I mean, at first, I would probably assume it to be not true, not real, a hoax. Yes, and it wouldn't certainly be the first time that not necessarily in that issue, on that issue, but just the evolutionist in general have built up a lot of you know hopeful examples of things.
 
 [01:09:18] Art Bell:  
-Was I was giving you an example that I would think would please you. In other words, well, one small mistake. God may have created not just this world, but all that is, and that may mean other intelligent life who received God's word just the way we did. Isn't that possible for you to contemplate?
+But I was, I was giving you an example that I would think would please you. In other words, well, one small mistake. God may have created not just this world, but all that is, and that may mean other intelligent life who received God's word just the way we did. Isn't that possible for you to contemplate?
 
 [01:09:35] Steve Grohman:  
 Oh, I suppose it's always possible, but once again, it's a purely hypothetical thing at this point, and there's so much evidence that is concrete and that is solid, you know that verifies what the Bible says. That I just don't see that's really a.
@@ -1844,10 +1844,16 @@ Hello, Dean.
 Yeah, I called you. I sent you a letter a few months ago. I found a thing about that triangle thing you've seen.
 
 [02:05:09] Art Bell:  
-The triangle thing I've
+The triangle thing I've seen.
 
 [02:05:10] Caller 8 (Dean):  
-Seen. Yeah, that flying triangle. Yes. And I sent you like a printout of some website I found that had like they were selling a flying triangle. Did you ever get that?
+Yeah, that flying triangle.
+
+[02:05:12] Art Bell:  
+Yes.
+
+[02:05:13] Caller 8 (Dean):  
+And I sent you like a printout of some website I found that had like they were selling a flying triangle. Did you ever get that?
 
 [02:05:20] Art Bell:  
 No, I didn't. Because I'd like to buy one. Were they really expensive? Or
