@@ -4,7 +4,7 @@
 **Guest:** Graham Hancock  
 **Topics:** Mars, Ancient Egypt, Yonaguni  
 
-[00:00:40] Ross Mitchell:  
+[00:00:40] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:01:02] Art Bell:  
@@ -214,7 +214,7 @@ Sure.
 [00:40:31] Art Bell:  
 All right. When we come back, your opportunity with Graham Hancock. I'm Art Bell from the High Desert. This is Coast to Coast AM. Good morning, everybody. My guest is Graham Hancock, and he's going to be back in a moment. This hour, I'm going to give you an opportunity to ask him any question you wish about his works, his investigations, his books. Just a couple: Fingerprints of the Gods. Many of you have read that. The Message of the Sphinx. The Sign and the Seal. A new book coming on Mars shortly. At any rate, it's going to be your opportunity with Graham Hancock. Just one caution: I'm going to ask you to be short and to the point, because there is, of course, a transatlantic delay. So it would be best if you ask your question and then pause and allow him to answer that question. Otherwise, it gets kind of mixed up with the delay between here and Great Britain because he's with us live from Great Britain. So coming up shortly, Graham Hancock
 
-[00:42:10] Ross Mitchell:  
+[00:42:10] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies. Dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial their access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:42:54] Art Bell:  
