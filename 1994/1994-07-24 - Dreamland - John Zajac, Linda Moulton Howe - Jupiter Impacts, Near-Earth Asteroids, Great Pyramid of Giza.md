@@ -4,9 +4,10 @@
 **Guest:** John Zajac  
 **Topics:** Jupiter Impacts, Near-Earth Asteroids, Great Pyramid of Giza  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:28] Art Bell:  
 It absolutely is. Good evening, everybody. Sunday evening, another Dreamland. I'm Art Bell, and we'll have the usual lineup in that Linda Moulton Howe is here this evening. She'll be with us in a moment from Philadelphia, which she calls home, and then a bit of a different tack this morning, John Zajac, who is a physicist and author of The Delicate Balance, will be here, and he's got a bit of a different theory on the Great Pyramids. So we'll talk with him right after Linda Moulton Howe.
 
 At any rate, I think you'll find it a fascinating adventure into areas, as the billboarding said, where things are not so neatly or easily put into a box. And now all the way to Philadelphia and Linda Moulton Howe. Well, good evening, Linda. Are you there?
