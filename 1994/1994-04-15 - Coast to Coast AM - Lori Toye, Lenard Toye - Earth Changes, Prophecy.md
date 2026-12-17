@@ -647,7 +647,7 @@ All right, stay right there, Lori Toye from I Am America, and we'll talk more ab
 [00:46:23] Unknown Speaker 1:  
 You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. The wildcard direct lines are area code 702-727-1295. That number is 702-727-1295. And if you've never called the show, try the first time caller line at area code 702-727-1222. Anybody east of the Rocky Mountains can use the first time caller line at area code 702-727-1222. When your call is answered, please turn down your radio. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now enjoy coast to coast AM with Art Bell.
 
-[00:47:36] Ross Mitchell:  
+[00:47:36] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [00:47:44] Art Bell:  
@@ -1003,7 +1003,7 @@ But the Native Americans have always talked about all the vortexes on the planet
 [01:06:46] Art Bell:  
 All right, Lori, I'm going to ask you to hold on while we do another bottom of the hour thing here. Relax and we'll come right back to you. My guest is Lori Toye. We're talking about Earth changes as represented on a map called I Am America, and believe me, it should be called I Am What's Left of America. But Lori says it doesn't have to be. I'm Art Bell with Lori Toye, and we're talking about prophecy and America's future. We'll be back.
 
-[01:07:51] Ross Mitchell:  
+[01:07:51] Ross Mitchell (recording):  
 To talk with Art Bell, first-time callers dial 702-727-1222. 702-727-1222. This is Coast to Coast AM on the CBC Radio Network,
 
 [01:08:13] Art Bell:  
@@ -1799,7 +1799,7 @@ See, it works.
 [01:50:24] Art Bell:  
 Lori, can you hold on just a moment, please? We'll be right back to you. And here we are at the bottom of the hour. We'll do another thirty minutes with Lori Toye, and talk a little more about prophecy. And see what kind of level of tolerance we come up with in our final thirty minutes. Stay right where you are. This is Coast to Coast
 
-[01:50:59] Ross Mitchell:  
+[01:50:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:51:35] Art Bell:  
