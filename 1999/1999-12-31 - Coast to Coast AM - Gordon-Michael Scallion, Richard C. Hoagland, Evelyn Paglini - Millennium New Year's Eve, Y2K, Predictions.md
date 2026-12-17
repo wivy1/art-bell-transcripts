@@ -396,7 +396,7 @@ This is a way for Putin to show that he's a man of action, paying homage to the 
 [00:53:39] Sam Litzinger:  
 Bill Gasperini in Moscow. Sounds like some people in Asia were actually hoping there would be Y2K problems. They went to automatic teller machines today to see if maybe a computer glitch had put money into their bank accounts. No such luck, as far as we know. Everything seems to be working normally. I'm Sam Litzinger, CBS News.
 
-[00:54:44] Ross Mitchell:  
+[00:54:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:55:18] Art Bell:  
@@ -600,7 +600,7 @@ No doubt in my mind that they will go down. All right. The question is,
 [01:16:36] Art Bell:  
 How many? How many? Well, it won't take that many. As you point out, we lost one, and nationwide, all the credit card machines wouldn't work, and a lot of other things. I'm Art Bell. My guest is Gordon Michael Scallion, and we'll be right back. AMA forty.
 
-[01:17:37] Ross Mitchell:  
+[01:17:37] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:18:13] Art Bell:  
@@ -1001,7 +1001,7 @@ AM 840 KXNT
 [02:05:22] Art Bell:  
 I'll tell you what, there's a big party going on out there. You got to see New York and Washington, Atlanta. They're going absolutely bonkers with every reason to. It'll never happen to us again. Not the ones here now. We've just flipped the thousand-year mark on the East Coast. Congratulations to all of you who made it. Going to the phones with Gordon Michael Scallion next.
 
-[02:06:00] Ross Mitchell:  
+[02:06:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:06:36] Art Bell:  
@@ -1240,7 +1240,7 @@ I'm Dean DeVore with the exclusive AccuWeather forecast. Partly to mostly cloudy
 [02:31:18] Art Bell:  
 Now. Happy New Year, all across the middle U.S. The millennium is here. Good morning. I'm Art Bell, and this is Coast to Coast AM, and there's a big, big party going on out there. Let me tell you.
 
-[02:31:37] Ross Mitchell:  
+[02:31:37] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:32:11] Art Bell:  
@@ -1885,7 +1885,7 @@ It's full of pride, in a world made of steel, made of stone. When I hear the mus
 [03:20:34] Art Bell:  
 Good morning, everybody. Less than one hour now, and the millennium passes right over my head. There is a feeling out there, isn't there? Worldwide, across this country and across the whole world. It's going to be a wild one.
 
-[03:21:05] Ross Mitchell:  
+[03:21:05] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:21:44] Art Bell:  
@@ -2454,7 +2454,7 @@ Know what I like Chantilly lace and a pretty face And a pony's tail hanging down
 [03:40:44] Art Bell:  
 Boy, think about it. Our oldies are now really getting old.
 
-[03:40:49] Ross Mitchell:  
+[03:40:49] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:41:22] Art Bell:  
@@ -5401,7 +5401,7 @@ She's been right there. That would be Ramona.
 [05:36:33] Art Bell:  
 Anyway, that's the same Ramona, by the way, who just bopped me on the head for losing $100 to a very, very talented Bob Fetty of Denver, Colorado. Unbelievable! In a million years, I would not have imagined anybody could have nailed all of those, but he did it right down the line. Congratulations, Bob! I'll be writing out a check for $100 when I get off the air.
 
-[05:37:02] Ross Mitchell:  
+[05:37:02] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [05:37:45] Art Bell:  
