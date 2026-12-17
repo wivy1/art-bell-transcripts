@@ -1046,7 +1046,7 @@ Well, in a combination.
 All right, all right, hold it right there. We'll be right back. Bottom of the hour. I'm Art Bell.
 
 [01:45:37] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:10] Art Bell:  
 The world's most infamous hacker. That would be another way to phrase it. Kevin Mitnick is here, and he's a pretty animated guy. We'll see what else we can get as we continue. Stay right where you are. Once again, Kevin Mitnick. Kevin, this is Christmas time, just before Christmas, and everybody in the world tired of going to malls. I'm one of them. I hate it. I can't stand shopping. I'm not a born shopper. I was born to tinker and play, not shop. But you've got to do it. And a lot of people are ordering. You know what? I'm sitting here talking myself. Somehow I lost Kevin. I just looked down. The light's off. So I better hold my little speech, huh? Let me see. Where do I have the number? Hey, I wonder if we were hacked. Oh God. Yeah, I've got it here. All right, let me try and redial Kevin. I wonder if somebody decided that our conversation was going in places where it shouldn't go. That's interesting. I just found out I was talking to myself, and all of you, of course. Kevin, are you there?
@@ -1748,7 +1748,7 @@ Well, that's always a possibility.
 Hold on, Kevin Mitnick is my guest from the High Desert. I'm Art Bell, and this of course is Coast to Coast AM.
 
 [02:27:12] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:27:46] Art Bell:  
 My guest is Kevin Mitnick, who is not Hannibal Lecter, and he'll be back in a moment. Back now to Kevin Mitnick. Kevin, you know, I was only half joking, really, at the bottom of the hour. I said, "Why not throw up your hands, get a GS rating, and go to work for the government?" You said, "Well, maybe." That's a maybe, huh?
