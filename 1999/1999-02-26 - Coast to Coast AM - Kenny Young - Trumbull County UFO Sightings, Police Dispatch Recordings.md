@@ -7,7 +7,7 @@
 [00:00:27] Art Bell:  
 Good morning from the high desert. Kenny Young is coming right up. Boy, are you about to get a treat?
 
-[00:01:02] Ross Mitchell:  
+[00:01:02] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:01:53] Art Bell:  
@@ -319,7 +319,7 @@ December 14, '94.
 [00:20:08] Art Bell:  
 December 14 of 1994. All right, Kenny, hold on. We'll get right back to you. Now I think we're leading up to Kenny telling us that somebody in the 911 dispatch center sent him the tapes, but you never know. So we'll finish that up, and pretty soon we're going to get to playing these tapes for you-the entire, almost totally uncensored hour and some odd minutes. We'll be-
 
-[00:21:20] Ross Mitchell:  
+[00:21:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:21:57] Art Bell:  
@@ -799,7 +799,7 @@ Well, yeah, yeah. The inference, I guess, the theory goes that the there's a ref
 [00:41:34] Art Bell:  
 All right, listen, we're you can pick up on that story as we get back. Okay. But I'm sorry, twinkling in a certain way with the atmosphere just above Trumbull County. No, I don't think so. I don't think so. But you're gonna hear it all tonight. I'm Art Bell. This is Coast to Coast AM.
 
-[00:43:28] Ross Mitchell:  
+[00:43:28] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:44:18] Art Bell:  
@@ -1198,7 +1198,7 @@ We're going to hear some more descriptive details upcoming. That's also going to
 [00:57:18] Art Bell:  
 All right, Kenny, stay right there, ladies and gentlemen. You are listening to the real thing. This occurred in Trumbull County. What you're hearing is from the Trumbull County 911 center, provided for us by Kenny Young, who also got it for NBC. But of course, NBC was able only to air a very small portion of this. Then they brought this trotted this fellow out, who said it was a star. My foot! There will be explicit language ahead, as there already has been. If there are children in the room, you don't want them to hear it, then scuttle them out of the room. This is Coast to Coast AM.
 
-[00:58:45] Ross Mitchell:  
+[00:58:45] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:59:29] Art Bell:  
@@ -1750,7 +1750,7 @@ I've seen several stars and none of them has moved like that.
 [01:19:18] Art Bell:  
 All right. I'm sorry. We're woefully out of time here. We're going to break at the top of the hour and we will be right back. And it 'twas not a star. Hovering obstacles. This is Coast to Coast AM. Don't touch that dial.
 
-[01:20:45] Ross Mitchell:  
+[01:20:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:21:23] Art Bell:  
@@ -2812,7 +2812,7 @@ And we need to get more into the star explanation at this point too. After heari
 [01:59:34] Art Bell:  
 Very good. Stay right there, Kenny, as the unadulterated, a raw sound footage comes to you about what occurred in Trumbull County. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:00:35] Ross Mitchell:  
+[02:00:35] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:19] Art Bell:  
