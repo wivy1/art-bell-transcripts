@@ -1943,7 +1943,7 @@ Oh no, here we go. Well,
 I think I
 
 [02:30:12] Caller 21:  
-Started getting nervous.
+I already started getting nervous.
 
 [02:30:13] Art Bell:  
 So it's very interesting.
