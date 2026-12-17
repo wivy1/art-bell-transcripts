@@ -290,10 +290,10 @@ Yes,
 And forward went the hoax, the story, the book, and then eventually the movie.
 
 [00:32:08] Joel Martin:  
-Frankly, that's it. That's exactly right. They cooked it up, and the idea was they were going to split whatever came from a book because there was more money in a book than there was in calling Ronnie insane when in fact it was going to be almost impossible to prove that. So here's what happens: they make up this arrangement where they're going to have a
+Frankly, that's it. That's exactly right. They cooked it up, and the idea was they were going to split whatever came from a book because there was more money in a book than there was in calling Ronnie insane when in fact it was going to be almost impossible to prove that. So here's what happens: they make up this arrangement where they're going to have a handshake.
 
 [00:32:26] Art Bell:  
-Handshake. Was it a handshake deal?
+Was it a handshake deal?
 
 [00:32:29] Joel Martin:  
 Yeah, handshake.
