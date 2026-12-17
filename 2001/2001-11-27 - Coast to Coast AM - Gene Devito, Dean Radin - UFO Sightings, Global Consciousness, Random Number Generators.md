@@ -1163,7 +1163,7 @@ Well, you've described a software program where the randomness was not true rand
 Right.
 
 [01:18:14] Dean Radin:  
-In which case, the only time that you had to have an influence on this on the system was at the moment that you pressed the button to begin the run.
+In which case, the only time that you had to have an influence on the system was at the moment that you pressed the button to begin the run.
 
 [01:18:24] Art Bell:  
 Correct.
@@ -1208,13 +1208,13 @@ Yeah, it's gone. The company that was producing that is now involved in other th
 Okay.
 
 [01:21:19] Dean Radin:  
-And so I don't. I'm pretty sure that that program is no longer publicly available.
+And so I don't- I'm pretty sure that that program is no longer publicly available.
 
 [01:21:25] Art Bell:  
 All right. Well, maybe
 
 [01:21:26] Dean Radin:  
-It brings up an interesting question. What is? What do all after you whip up the audience into a great frenzy and everybody wants to do something? What do they do?
+It brings up an interesting question. What is- what do all- after you whip up the audience into a great frenzy and everybody wants to do something, what do they do?
 
 [01:21:36] Art Bell:  
 That's right.
@@ -1232,7 +1232,7 @@ So I decided to see whether we could use the web as a way of allowing people to 
 Mm-hmm.
 
 [01:22:08] Dean Radin:  
-So we've had a series of online psi tests going now for over a year. We've had 34,000 people try the test, maybe 35,000 now, and over six million individual trials.
+So we've had a series of online psi tests going now for over a year. We've had 34,000 people try the test, maybe 35,000 now, and over 6 million individual trials.
 
 [01:22:24] Art Bell:  
 Is that test still there?
@@ -1250,13 +1250,13 @@ Well, the last time this happened, it crashed the server.
 I see.
 
 [01:22:35] Dean Radin:  
-Because so many people responded, but this time they have been alerted, so the server shouldn't crash. The easy way to get there is, I'll give you three different ways. We've gotten the domain name called Got Psi. This is a play on the commercial Got Milk. So instead, it's Got Psi. `GotPsi.com`. That will redirect you to the actual experiments.
+Because so many people responded, but this time they have been alerted, so the server shouldn't crash. The easy way to get there is, I'll give you three different ways. We've gotten the domain name called Got Psi. This is a play on the commercial Got Milk. So instead, it's Got Psi. `gotpsi.com`. That will redirect you to the actual experiments.
 
 [01:23:01] Art Bell:  
-All right, Keith, I hope you're listening. `GotPsi.com`. We'll get that up right away. We've got several links up now, but we'll add that one.
+All right, Keith, I hope you're listening. `gotpsi.com`. We'll get that up right away. We've got several links up now, but we'll add that one.
 
 [01:23:08] Dean Radin:  
-The other ones, which I think the links are up, are the `BoundaryInstitute.org`.
+The other ones, which I think the links are up, are the `boundaryinstitute.org`.
 
 [01:23:12] Art Bell:  
 Yes.
@@ -1280,7 +1280,7 @@ Yeah. Well, that's why we basically, with almost no advertising, have continued 
 I'm sure.
 
 [01:24:02] Dean Radin:  
-By the way, from 106 countries, which is sort of interesting. The there are a number of other things going on in these tests. One of the primary reasons that we're interested, from a research point of view, is that there are a number of known correlates for psi performance. One of which, for example, is the global geomagnetic field. When the geomagnetic field changes, people's ability to do psi tasks and also their spontaneous reports of psychic experience seem to be modulated.
+By the way, from 106 countries, which is sort of interesting. There are a number of other things going on in these tests. One of the primary reasons that we're interested, from a research point of view, is that there are a number of known correlates for psi performance. One of which, for example, is the global geomagnetic field. When the geomagnetic field changes, people's ability to do psi tasks and also their spontaneous reports of psychic experience seem to be modulated.
 
 [01:24:37] Art Bell:  
 Isn't that interesting?
