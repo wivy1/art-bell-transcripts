@@ -314,7 +314,7 @@ Anyway, so yes, you and Whit are onto something. Not only is the global warming 
 All right, hold it right there, Richard. We're at the bottom of the hour. So the angular momentum of something sort of almost unseen out there is doing all of this, and it's getting warmer everywhere, from the high desert, I'm Art Bell.
 
 [00:22:14] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295 To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:22:49] Art Bell:  
 Top of the evening or morning or whatever, everybody. Richard C. Hoagland is here. Want to remind you, Tuesday is coming. Will be the last for me. During that program, we will extract from the Bell family vault the predictions you all made last year. We will take new ones for next year. And who knows if they invite me back, I'll review them with you and we'll take yet more. So this really isn't goodbye. Bear that in mind. It's just sort of au revoir, and I'll hand it over to George. And then from time to time, I will be back. So it's not really goodbye. It's just sort of a real serious hiatus. Stay right there, and we'll be right back. Once again, Richard C. Hoagland from the mountains of New Mexico. Richard, welcome back.
