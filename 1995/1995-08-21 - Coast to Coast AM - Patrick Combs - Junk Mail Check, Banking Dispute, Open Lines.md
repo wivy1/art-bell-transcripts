@@ -330,10 +330,10 @@ I'm
 Sure.
 
 [00:49:52] Patrick Combs:  
-So I call, and and the the third I tell the first two people that I'm going to give the money back as soon as I get back from my vacation. The third person was security officer, and he told me he's running the show and the way things go. And he first he asked me to return home right then and there to fly back home. Wait a
+So I call, and and the the third I tell the first two people that I'm going to give the money back as soon as I get back from my vacation. The third person was security officer, and he told me he's running the show and the way things go. And he first he asked me to return home right then and there to fly back home.
 
 [00:50:10] Art Bell:  
-Minute. At whose expense?
+Wait a minute. At whose expense?
 
 [00:50:12] Patrick Combs:  
 He didn't. He just said he said. Well, then can you fly back right now to open to give us that check?
@@ -1580,10 +1580,10 @@ Sure.
 But no, I think that the that the that the first caller who really laid into me definitely feels that way because because he he actually believes that I have nothing going on in my life and that I'm a loser and that this is the biggest event in my life. And the thing that I've actually kept track of for myself on a database since this exploded in the media is that my life is bigger than this incident.
 
 [01:57:11] Art Bell:  
-Are you
+Are you afraid?
 
 [01:57:11] Patrick Combs:  
-Afraid? This is an incident in my life. This didn't make my life.
+This is an incident in my life. This didn't make my life.
 
 [01:57:14] Art Bell:  
 Yeah, I'm wondering. Are you afraid that this incident will become, you know, sort of your footnote in history?
@@ -2014,13 +2014,13 @@ Do you have a fax machine?
 No.
 
 [02:24:37] Art Bell:  
-All right. Would you hold on the line for a moment,
+All right. Would you hold on the line for a moment, please?
 
 [02:24:39] Caller 23 (Herr Wilhelm):  
-Please? Well,
+Well, now let's.
 
 [02:24:40] Art Bell:  
-Now let's. We will continue, but I'm I want you to hold for a moment. All right.
+We will continue, but I'm I want you to hold for a moment. All right.
 
 [02:24:44] Caller 23 (Herr Wilhelm):  
 All right.
