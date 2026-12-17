@@ -4,7 +4,7 @@
 **Guest:** John Mack  
 **Topic:** Alien Abductions  
 
-[00:01:15] Ross Mitchell:  
+[00:01:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:01:46] Art Bell:  
@@ -136,7 +136,7 @@ Influenced anybody.
 [00:21:18] Art Bell:  
 Doctor, we've got to break off there, Harvard professor John Mack. Right back.
 
-[00:21:34] Ross Mitchell:  
+[00:21:34] Ross Mitchell (recording):  
 With Art Bell. To participate in the program, call toll-free, 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:21:56] Art Bell:  
