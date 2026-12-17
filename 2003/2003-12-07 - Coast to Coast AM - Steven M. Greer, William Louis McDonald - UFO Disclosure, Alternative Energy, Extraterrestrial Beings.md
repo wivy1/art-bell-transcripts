@@ -250,7 +250,7 @@ Good night.
 [00:42:36] Art Bell:  
 Yeah, hot stuff. All right. Lies on lies on lies that stretch from here to the moon.
 
-[00:44:21] Ross Mitchell:  
+[00:44:21] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:03] Art Bell:  
@@ -490,8 +490,8 @@ Yes, sir.
 [01:03:51] Art Bell:  
 Stay right there. Did he just call me sir? I think he did. Anyway, from the high desert, in the middle of the night, with the winds getting ready to howl across the desert, I'm Art Bell.
 
-[01:05:42] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:05:42] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:23] Art Bell:  
 I now refer you to the photographs on my website, on the website, on our website, the website `coasttocoastam.com`. When you get there, you'll see some EBE drawings. Now these are representations done by Mr. McDonald of extraterrestrial beings, EBEs. And there are about four different types, or maybe two different types, not four, I think. Four different types shown here, and I want you to get those pictures up on your screen if you can, because in a moment I'm going to ask Bill to describe everything he knows about the physical characteristics, the biology, anything he can tell us about these extraterrestrial beings. Stay right where you are. Once again, the pictures. We have a man here who has drawn them, and who, according to his own testimony so far, excuse me, information. This is not a courtroom. Has talked to us about extraterrestrial presence. Now I want to direct your attention to your own pictures here, Bill. With the forensic study you've done and the information you've gathered in interviews, everything else, what can you tell us about the beings that you've drawn here? How much detail can you give me on any and all types you know about?
@@ -730,7 +730,7 @@ There's an amphibious quality about these little beings and about the Roswell al
 [01:25:16] Art Bell:  
 All right, Bill. Hold that thought. We're at the top of the hour. We'll be right back. Bill McDonald is my guest. Check out these drawings.
 
-[01:27:05] Ross Mitchell:  
+[01:27:05] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:47] Art Bell:  
@@ -940,8 +940,8 @@ And that they were throwaways, like you know, worker bees out of a hive.
 [01:47:05] Art Bell:  
 Yeah, Bill, hold on a moment. We're at the bottom of the hour. Bill McDonald is here from the High Desert. I'm Art Bell.
 
-[01:48:39] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:48:39] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:19] Art Bell:  
 An interview this night with Bill McDonald. He's telling us all about them. Once again, Bill McDonald. Oh, by the way, I want to remind everybody out there. Actually, if you don't get all of Coast to Coast AM seven days a week at your radio station, then you might want to give them a call on Monday and inquire why the heck not. That said, Bill, welcome back. Listen, were those autopsy leaked results specific at all with regard to what you know, what kind of organs they had compared to ours? But tell us so much about perhaps what kind of atmosphere they came from and world they lived in.
@@ -1144,7 +1144,7 @@ Outstanding.
 [02:08:27] Art Bell:  
 Okay, that's coming up. Bill McDonald is my guest from the High Desert. This is Coast to Coast AM.
 
-[02:09:43] Ross Mitchell:  
+[02:09:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the wild card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:24] Art Bell:  
@@ -1468,8 +1468,8 @@ Right. As it ranges out, the amount of energy.
 [02:29:57] Art Bell:  
 Listen. Listen. Hold on. Let me hold it right. Both of you hold on. All right, we'll be right back. Bottom of the hour from the high desert, raging along in the middle of the night, as we love to do here. This is Coast to Coast AM.
 
-[02:31:40] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:31:40] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:21] Art Bell:  
 He certainly speaks with a great deal of self assurance about the information obtained through hundreds of interviews. His name is Bill McDonald, and he seems to know all about them, what they're like inside and out, their motives, and a lot more, and that's an awful lot. So, if you have a question, those were the phone numbers. In a moment, you're on. Once again, Bill McDonald and caller. Bill, do you recall the time this caller is talking about?
