@@ -1601,9 +1601,12 @@ No touch.
 It's going to be a certain individual, certain type of person to go in.
 
 [02:49:04] Art Bell:  
-All right. And on that note, I'll have to say thank you. And we will do one more hour coming up in some markets from the high desert. I'm Art Bell, and this is Coast to Coast AM. For the Twin Cities and beyond, I'm Art Bell live on AM 1500 KSTP.
+All right. And on that note, I'll have to say thank you. And we will do one more hour coming up in some markets from the high desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:50:03] Ross Mitchell:  
+[02:49:34] Art Bell (recording):  
+For the Twin Cities and beyond, I'm Art Bell live on AM 1500 KSTP.
+
+[02:49:51] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825, 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222, 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:50:28] Art Bell:  
