@@ -339,7 +339,7 @@ Yes, yes, and if you were to take them out of society, and of course the powers 
 And mayhem,
 
 [00:34:51] Jordan Maxwell:  
-They could do it. And this government is the most powerful entity on earth. And if they chose to take someone out of service, they could do it very easily. They got a hold of Adolf Hitler on the field of battle throughout the world 60 years ago when they were a lot less sophisticated than they are now. They were able to get a hold on the great evil empire of the Soviet Union. This country is able to get a hold on anybody at any time they please. They will send in the military and and and bring you back to this country any time they please. They are - this, this government that we live under is a very powerful entity.
+They could do it. And this government is the most powerful entity on earth. And if they chose to take someone out of service, they could do it very easily. They got a hold of Adolf Hitler on the field of battle throughout the world 60 years ago when they were a lot less sophisticated than they are now. They were able to get a hold on the great evil empire of the Soviet Union. This country is able to get a hold on anybody at any time they please. They will send in the military and bring you back to this country any time they please. They are - this, this government that we live under is a very powerful entity.
 
 Consequently, if if the violence continues, if the lawlessness continues, the drugs are coming in by the by the boatfuls. It's because someone I believe is looking the other way purposely, and I would go a step further and say that that there are that there is influence in our government to allow this kind of crime to go on because it's good for politics. I have heard judges talk about this.
 
@@ -376,7 +376,7 @@ The presumption being that mankind could not have, with technology at the time, 
 [00:38:35] Jordan Maxwell:  
 I, I tend to find that that's probably about right in my opinion. I think that the people who built the pyramid, the people who built that pyramid, if they were people at all, had cosmic companionship in their in their work. I mean, they said they did.
 
-All of the ancient cults and societies, all the way back to Babylon, I have always talked about the influence of the gods on on on their, you know, on their work.
+All of the ancient cults and societies, all the way back to Babylon, I have always talked about the influence of the gods on their, you know, on their work.
 
 [00:39:03] Art Bell:  
 And that secrets then were imparted that the Masons or Masonry today retains?
@@ -638,7 +638,7 @@ Well, it seems. It seems to me, and Jordan, you might want to comment on this. I
 [00:55:48] Jordan Maxwell:  
 Well, I, you know, my answer to that is I'm not saying that there is one overall, all-encompassing conspiratorial apparatus over the world. However, that is not foreign to Christianity because Christianity- all Christians will understand and remember that the Scripture says the whole world is lying in the power of the wicked one, that there is a demonic force behind the the governments in the in the world that we know today.
 
-The Apostle Paul, it was Paulinus' New Testament theology that said that we are at war, not with flesh and blood, but with principalities and and secret societies and powers behind the throne, spiritual entities. So the whole idea of secret societies and and and even one great order of of of secret society operating in the world is not foreign to Christianity.
+The Apostle Paul, it was Paulinus' New Testament theology that said that we are at war, not with flesh and blood, but with principalities and and secret societies and powers behind the throne, spiritual entities. So the whole idea of secret societies and even one great order of secret society operating in the world is not foreign to Christianity.
 
 So in the mere fact that in the old times in the Old Testament, every time angels appeared to to the prophets or to the people in the Bible, they always appeared in the form of men, and even in the New Testament theology, the Apostle Paul says to be hospitable to all men, for some have entertained angels unaware. The implication being is that you could be talking to an angel and don't even realize it.
 
@@ -1112,7 +1112,7 @@ Yes, Randy.
 [01:27:37] Caller 16 (Randy):  
 The comment I'd like to make: Jordan was the first person I have heard that had the same concerns I've had. I've got brother who's a assistant U.S. attorney, and I had an ex-stepbrother who was a federal judge.
 
-And the penal judicial system in America is such a disgrace. All the people that that that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That that that's the first time I heard anyone else making those sort of comments. I agree with you 100%. And totally agree. Okay, you- it's funny. My my stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
+And the penal judicial system in America is such a disgrace. All the people that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That's the first time I heard anyone else making those sort of comments. I agree with you 100%. And totally agree. Okay, you- it's funny. My my stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
 
 [01:28:41] Unknown Speaker 6:  
 Oh, I know.
