@@ -75,7 +75,7 @@ Well, you would think so, yes. Although I think they plugged up the hole, took t
 Yes. And then I actually had another question for you, a suggestion for your show. I was wondering if maybe, like on a Saturday or Sunday, you might be able to do Dreamland like you did back in the '90s.
 
 [00:12:19] Art Bell:  
-All right. Thank you very much. Dreamland, of course, has been turned over a long time ago to Whitley Strieber, my very good friend Whitley, and he continues the tradition streaming on the net. So that's his entire baby right now. Wildcard line, you're on the air. Hello.
+All right. Thank you very much. Dreamland, of course, has been turned over a long time ago to Whitley Strieber, my very good friend Whitley, and he continues the tradition of streaming on the net. So that's his entire baby right now. Wildcard line, you're on the air. Hello.
 
 [00:12:40] Caller 2 (Jim):  
 Oh hi. This is Jim from Cupertino, California.
@@ -99,7 +99,7 @@ What do you think your chances are?
 Personally, very good. I don't. You know, everybody else I know is a real liberal in this cause, and they all, you know, complain about the Bush court. And I don't believe that. I think the Supreme Court is pretty balanced, and you know, I just.
 
 [00:13:50] Art Bell:  
-I think you're right. I don't think it's the Bush court at all. And a funny thing happens to people when they get the Supreme Court. They forget all those who got them there, and properly so, I might add.
+I think you're right. I don't think it's the Bush court at all. And a funny thing happens to people when they get to the Supreme Court. They forget all those who got them there, and properly so, I might add.
 
 [00:14:02] Caller 2 (Jim):  
 True. And they tend to get more liberal as they get older, or as they get more, you know, further away from political concerns, like you're saying.
@@ -180,7 +180,7 @@ And he has a little whistle on it too. I understand he has a. You can cook a hot
 Well, see, these things are all interesting, but that's the road I was just down. Nobody ever brings anything, you know, over unity, flying saucers. Boy, I'm open for it all. I'm just a center. I mean, you could get to me, and if it's real, well, hell, you don't need me. But you know, I sort of tend to doubt some of these things until I get to see them.
 
 [00:19:37] Caller 4 (Andrea):  
-Ah, and by the way, do any of your listeners here in the U.S. Sinclair C5 electric vehicle? If you know what that is.
+Ah, and by the way, do any of your listeners here in the U.S. have a Sinclair C5 electric vehicle? If you know what that is.
 
 [00:19:46] Art Bell:  
 Ah, not specifically. What does it run on, batteries?
@@ -536,7 +536,7 @@ Almost a gunmetal chrome color.
 Got it. I had a sighting exactly like that.
 
 [00:35:59] Caller 9 (Pete):  
-The thing that you know I taking it all in, but the thing that actually I was amazed by was right when I was screaming. I was doing some work for my mom in her garden. I said, "Mom, Mom, you got to get out here and look." Well, the thing just went off quicker than anything I ever possibly think of any technology, and if we have it, well, I ended up calling up Peter Davenport, talking to him, and the U.S. Air Force base at STRATCOM, and the Colonel there or the administrator there or whoever I talked to was very, very interested. About five minute conversation with him, very candid, and it was just amazing.
+The thing that, you know, I was taking it all in, but the thing that actually I was amazed by was right when I was screaming. I was doing some work for my mom in her garden. I said, "Mom, Mom, you got to get out here and look." Well, the thing just went off quicker than anything I ever possibly think of any technology, and if we have it, well, I ended up calling up Peter Davenport, talking to him, and the U.S. Air Force base at STRATCOM, and the Colonel there or the administrator there or whoever I talked to was very, very interested. About five minute conversation with him, very candid, and it was just amazing.
 
 [00:36:40] Art Bell:  
 Well, you know, you people in Nebraska, I'll tell you. I wonder if you have ever had nightmares of like waking up one sunny morning, going outside, and seeing nothing but about a million ICBMs streaking toward space.
@@ -1448,7 +1448,7 @@ Well, and the issue you see that's important to for people to come to grips with
 Okay.
 
 [01:29:17] William A. Tiller:  
-Okay. And that's one point. Keep in mind. The second one is there is information entanglement between different places in three dimensional space. But if you've converted time into a fourth spatial dimension, as we do mathematically for relativity theory, then it turns out information entanglement occurs in time, both backwards and forwards.
+Okay. And that's one point to keep in mind. The second one is there is information entanglement between different places in three dimensional space. But if you've converted time into a fourth spatial dimension, as we do mathematically for relativity theory, then it turns out information entanglement occurs in time, both backwards and forwards.
 
 [01:29:49] Art Bell:  
 So information entanglement is not bound by time. Might be another way to put it.
@@ -2137,7 +2137,7 @@ Yeah. Well, the Ouija board thing is, is I think potentially dangerous because y
 Yes.
 
 [02:13:08] William A. Tiller:  
-And remarkable levels of accuracy over, you know, tens of thousands of readings. So the potential is there. All the answers seem to be available in the universe. You have to learn how to access them, which really means that you have to go within. You have to look, build your inner muscles, as distinct from the outer muscles, and you tune in to these other capabilities because they're present in the universe, and it is your subconscious that really accesses them for you, and the subconscious will feed you information that it gathers so long as you consider to be meaningful. In your case, you obviously consider it to be very meaningful and important for your life,
+And remarkable levels of accuracy over, you know, tens of thousands of readings. So the potential is there. All the answers seem to be available in the universe. You have to learn how to access them, which really means that you have to go within. You have to look, build your inner muscles, as distinct from the outer muscles, and you tune in to these other capabilities because they're present in the universe, and it is your subconscious that really accesses them for you, and the subconscious will feed you information that it gathers so long as you consider it to be meaningful. In your case, you obviously consider it to be very meaningful and important for your life,
 
 [02:14:00] Art Bell:  
 Life and death.
