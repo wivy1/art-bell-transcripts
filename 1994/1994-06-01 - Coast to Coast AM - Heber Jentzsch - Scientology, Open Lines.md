@@ -2780,7 +2780,7 @@ Well, I'll tell you. A lot of times, when I get off my live segment in about fif
 Okay, I ordered one of those radios that I guess is supposed to be one of the best. I guess it's two fifty-nine or
 
 [02:53:44] Art Bell:  
-254.95. Right, the 818CS. You're going to be really, really happy.
+$254.95. Right, the 818CS. You're going to be really, really happy.
 
 [02:53:49] Caller 36 (Rita):  
 Well, I hope it's not real complicated because I am the most uncomplicated mechanically inclined person.
