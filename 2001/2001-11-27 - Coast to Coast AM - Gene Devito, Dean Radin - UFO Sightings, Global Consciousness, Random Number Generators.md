@@ -725,25 +725,25 @@ I have a question.
 All right, where are you?
 
 [00:37:33] Caller 8:  
-I'm in actually, I'm in KSFO country. I'm in Punta San California.
+I'm in... actually, I'm in KSFO country. I'm in Punta San California.
 
 [00:37:37] Art Bell:  
 All right.
 
 [00:37:39] Caller 8:  
-Okay. The question is, do you think there's a connection somewhere between the shadow people and UFOs?
+Okay. My question is, do you think there's a connection somewhere between the shadow people and UFOs?
 
 [00:37:47] Art Bell:  
-I have no reason to suggest there is. I have no evidence that there is. On the other hand, I can't rule it out. So the answer to the question is, I have no even anecdotal evidence that there is a connection. And well, you know what? I'll even go out on a limb. I don't think there is. I think shadow people are some entity. They may even be ghosts, as Ed Dames has claimed, shadows of real ghosts. I think there's some sort of entities. I don't have any evidence they're extraterrestrial, though.
+I have no reason to suggest there is. I have no evidence that there is. On the other hand, I can't rule it out. So the answer to the question is, I have no even anecdotal evidence that there is a connection. And well, you know what? I'll even go out on a limb. I don't think there is. I think shadow people are some kind of entity. They may even be ghosts, as Ed Dames has claimed, shadows of real ghosts. I think there's some sort of entities. I don't have any evidence they're extraterrestrial, though.
 
 [00:38:23] Caller 8:  
-Okay. Well, the reason why I ask because I've noticed recently a lot of UFO sightings as well as reports of sightings or shadow people, and they seem to have grown in intensity almost at the exact same time. At least according to listening to your show.
+Okay. Well, the reason why I ask is I've noticed recently a lot of UFO sightings as well as reports of sightings of shadow people. And they seem to have grown in intensity almost at the exact same time. At least according to listening to your show.
 
 [00:38:39] Art Bell:  
 Well, you're going to hear a plethora of reports of both, and you may be connecting them in your mind. I'm not sure that I've heard any reports of UFO sightings directly connected to shadow people.
 
 [00:38:53] Caller 8:  
-Well, no, they're not directly connected. It just seems interesting, for a lack of better term, that they would be both rising at the same time.
+Well, no, they're not directly connected. It just seems interesting, for lack of a better term, that they would be both rising at the same time.
 
 [00:39:01] Art Bell:  
 Okay, well here's the best I can do. I have no evidence that it is not true.
@@ -758,7 +758,7 @@ All right.
 Thanks.
 
 [00:39:11] Art Bell:  
-Okay, thank you very much for your call and take care. Yeah, I have no evidence it's not true. There could be a connection, but on the other hand, I certainly have no evidence that it is true. However, both independently seem to be legitimate phenomena. If you want to see the picture of the triangle craft or whatever the hell it is, that was taken last night and just sent to us a couple of hours ago, now up on my website at `artbell.com`. It's under what's new. It's the first item. Take a look and let me know what you think. We did several brand experiments. In the next hour, we'll talk about them with Dean Radin.
+Okay, thank you very much for your call and take care. Yeah, I have no evidence it's not true. There could be a connection, but on the other hand, I certainly have no evidence that it is true. However, both independently seem to be legitimate phenomena. If you want to see the picture of the triangle craft or whatever the hell it is, that was taken last night and just sent to us a couple of hours ago, now up on my website at `artbell.com`. It's under "What's New." It's the first item. Take a look and let me know what you think. We did several brand experiments. In the next hour, we'll talk about them with Dean Radin.
 
 [00:40:21] Art Bell:  
 As you know, a number of years ago, I began some experiments. Quite a number of years ago now, we experimented with things like changing the weather, with healing people, yes, with causing rain where there was no rain in the forecast. We repeatedly achieved that. We began to do other experiments. We did a total of about nine experiments, and we did one recent one. There was actually quite a few years in between the last weather experiment and this most recent experiment that we did with regard to Rush Limbaugh. This whole process has kind of worried me, concerned me. I saw it work beyond any shadow of a doubt, and then all of a sudden, along came this graph, this Princeton graph, I believe it was, showing this absolutely remarkable, remarkable, a gigantic spike that began before the terrorist attack on September 11th, and then just went off the charts virtually when the attack occurred, and then continued for a period of time after the attack. Now, we're going to have Dean Radin on in a few moments. He'll explain to us what all of this means. I hope. Dr. Dean Radin is presently senior scientist at the Institute of Noetic Sciences in Petaluma, California, for over 20 years, he's conducted research on exceptional aspects of human consciousness, including psychic phenomena. He has held appointments at Princeton University, the University of Edinburgh, and the University of Nevada. Was a staff scientist at Bell Laboratories and Interval Research. Co-founded the Boundary Institute in Silicon Valley. Has spent a year now on what's known as the CIA's Stargate program. Oh, really? I didn't know that. Oh, wow! A formerly secret government project investigating psychic phenomena. A dean's formal education in music performance, electrical engineering, and psychology, B.S., University of Massachusetts, M.S. and Ph.D. at the University of Illinois, Champaign. Dean has given dozens of invited talks around the world for audiences such as the Cavendish Laboratory Physics at Cambridge University, the American Statistical Association, the Royal Society of Art in London, the Portuguese Medical Academy. Has published 180 scientific and popular articles, and an article he co-authored on the sixth sense for Psychology Today was recently nominated for the 2001 AAAS Science Journalism Award. Dean has received many other awards and grants. His research has been profiled in many, many magazines, including the New York Times Magazine. It appeared in dozens of international TV and radio programs. He's author of the award-winning book, Conscious Universe: The Scientific Truth of Psychic Phenomena, which is now in its fifth printing and available in English, French, Korean, and Chinese. Coming up in a moment, Dr. Dean Radin. Certainly a very impressive list of credentials. Here is Dean Radin, somebody I've wanted on the air for a long time. Dr. Radin. Welcome.
