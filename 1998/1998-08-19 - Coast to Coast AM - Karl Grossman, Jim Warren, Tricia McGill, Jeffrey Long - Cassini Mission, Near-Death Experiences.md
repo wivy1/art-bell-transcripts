@@ -934,7 +934,7 @@ Absolutely.
 [01:16:18] Art Bell:  
 All right, stay right there, everybody. We are going to break here at the top of the hour. I have two guests, Dr. Tricia McGill, who is a clinical psychologist, and Dr. Jeff Long, who is an oncologist, radiation oncologist, and we're discussing near-death experiences. The really controversial part of this discussion lays ahead. Stay right where you are.
 
-[01:17:15] Ross Mitchell:  
+[01:17:15] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:18:06] Art Bell:  
@@ -1435,7 +1435,7 @@ I immediately called him to see what he knew about some of the history, and he t
 [01:55:27] Art Bell:  
 Well, look, I'll tell you something. Look, I've interviewed Doctor Moody many times, and trust me, he's never mentioned drug X. The two of you. Hold on. We're in a break. We'll be back. Take a rest. This is Coast to Coast AM.
 
-[01:56:23] Ross Mitchell:  
+[01:56:23] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:57:00] Art Bell:  
@@ -1720,8 +1720,8 @@ But before you might have been skeptical, but now you are a firm believer in OBE
 [02:16:57] Art Bell:  
 But and I'll pick up on that after the break here. We're at the bottom of the hour. Stand by. We'll be right back.
 
-[02:17:15] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[02:17:15] Ross Mitchell (recording):  
+This is Coast to Coast AM with Art Bell. Now again, here's Art Bell.
 
 [02:17:28] Art Bell:  
 Once again, here I am. Good morning. We're going to begin taking calls shortly for Doctor Jeff Long and Doctor Tricia McGill. Now listen to me. Now listen to me very closely. When you call, even if you know what drug X is, don't name it. I repeat, do not name it. If you do, I'll blow you out of here like a bad wind. So that's the only caveat as I invite you to call in. Don't name this drug, even if you know what it is. I certainly didn't. All of this is new to me, and I've been interviewing people on NDEs for years, and I sure have never heard of it. But apparently, it's been around for years. So, with that caveat, we're going to shortly open the lines. I'm Art Bell, and this is Coast to Coast AM. You two are back on the air again. How you doing? You holding up okay?
@@ -2050,7 +2050,7 @@ Okay.
 [02:36:22] Art Bell:  
 All right. All right. Then both of you stand by. There are going to be many people out there who are going to want copies of this program. To get a copy of this program, I'm getting so many inquiries. Please call 1-800-917-4278. It's going to be a four hour program. Again, it's 1-800-917-4278. And when I say ride, you know, hey, want If you want to take a ride, I mean a real ride, I had a real sharp one, but boy, it was a real ride, believe me.
 
-[02:37:28] Ross Mitchell:  
+[02:37:28] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:38:38] Art Bell:  
