@@ -281,10 +281,10 @@ All right. So what's on your list, Richard, priority wise? What do you want phot
 Well, we wanted more stereo of Cydonia. We wanted the tunnels. Remember the glass tunnels I found.
 
 [00:24:27] Art Bell:  
-Is more stereo of Cydonia justified? In other words, are we still arguing about whether it's artificial or whether it's, you know, a constructed artifact? Well,
+Is more stereo of Cydonia justified? In other words, are we still arguing about whether it's artificial or whether it's, you know, a constructed artifact?
 
 [00:24:42] Richard C. Hoagland:  
-A number of people are. I mean, we aren't because we've got enormous amount of coverage of Cydonia, but there are some lighting angles and some geometry angles that would really help nail down some questions. The cliff, for instance, the tetrahedral pyramid over on the rim of that crater, the one that so that that's still
+Well, a number of people are. I mean, we aren't because we've got enormous amount of coverage of Cydonia, but there are some lighting angles and some geometry angles that would really help nail down some questions. The cliff, for instance, the tetrahedral pyramid over on the rim of that crater, the one that so that that's still
 
 [00:25:00] Art Bell:  
 The
