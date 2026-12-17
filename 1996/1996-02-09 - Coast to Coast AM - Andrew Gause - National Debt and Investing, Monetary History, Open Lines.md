@@ -448,7 +448,7 @@ These are the types of trades that you'll be able to take advantage of if you've
 You've got a number people can call.
 
 [00:36:28] Andrew Gause:  
-Oh sure. If you mention that you heard it on Art Bell's show, I'll send you four free booklets. Now they're entitled The Ravages of Inflation, Megaflation 2000, The Truth About Money, and Denominating Your Wealth. Now you can get these four booklets by calling me at one eight hundred four six eight, two six, four six. There are operators standing by. That's eight hundred four six eight, two six four six. And just mention that you heard it on Art Bell's show. All
+Oh sure. If you mention that you heard it on Art Bell's show, I'll send you four free booklets. Now they're entitled The Ravages of Inflation, Megaflation 2000, The Truth About Money, and Denominating Your Wealth. Now you can get these four booklets by calling me at 1-800-468-2646. There are operators standing by. That's 800-468-2646. And just mention that you heard it on Art Bell's show. All
 
 [00:36:56] Art Bell:  
 Right, that's excellent. Well, see now there there goes your phone. They. I want to know about the new money, and this is an area of your expertise.
@@ -1464,7 +1464,7 @@ Good point, and and you know it's funny that the the extremist militia guys are 
 All right, look, you've been a really good sport, and you've answered just about everything very directly. So I'm going to give you another chance to plug. You send out information to people, right?
 
 [01:43:52] Andrew Gause:  
-That's right. I send out four booklets that there are not glossy. They're just four, nothing but words. You know, no pictures. I lay it out the way I see it. And if after reading these four booklets you agree that what I say is correct, then you need to take the action that I recommend. There are many fine gold and silver brokers in this nation. One advertises right here on our show. Call a few, and and shop around and you know I hope that you'll eventually do business with me or my firm. But if you don't, as long as you're doing it, it doesn't matter where you got the information. So if you get the four booklets, you educate yourself. Mention you heard it on Art Bell's show and call me at one eight hundred four six eight two six four six.
+That's right. I send out four booklets that there are not glossy. They're just four, nothing but words. You know, no pictures. I lay it out the way I see it. And if after reading these four booklets you agree that what I say is correct, then you need to take the action that I recommend. There are many fine gold and silver brokers in this nation. One advertises right here on our show. Call a few, and and shop around and you know I hope that you'll eventually do business with me or my firm. But if you don't, as long as you're doing it, it doesn't matter where you got the information. So if you get the four booklets, you educate yourself. Mention you heard it on Art Bell's show and call me at 1-800-468-2646.
 
 [01:44:33] Art Bell:  
 Information is free, right?
@@ -1827,7 +1827,7 @@ Yes, it is. Time to get up.
 Ah, time you know. Well, thank you very, very much for being here this morning. Your phones are going to ring off the hook. The information you're sending out is free. Give them the number one last time.
 
 [01:57:50] Andrew Gause:  
-I would just urge patience, we'll get back to you. I promise. It takes us a little while, but you'll get those booklets. The number to call is one eight hundred four six eight two six four six, and just tell them Art Bell sent you.
+I would just urge patience, we'll get back to you. I promise. It takes us a little while, but you'll get those booklets. The number to call is 1-800-468-2646, and just tell them Art Bell sent you.
 
 [01:58:02] Art Bell:  
 Thank you very much, Andrew.
