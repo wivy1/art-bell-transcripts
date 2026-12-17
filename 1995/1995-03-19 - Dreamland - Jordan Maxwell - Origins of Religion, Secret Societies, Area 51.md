@@ -393,7 +393,7 @@ Well, I shouldn't be a bit surprised.
 [00:39:47] Art Bell:  
 All right, I want you to hold on for a second. I want to get the numbers out. We're about to open up the lines when we come back from the bottom of the hour break. So if you would like to call us, here are the phone numbers.
 
-First-time callers at area code 702, 271-222. I feel like I I ought to set up a line for Masons, past a certain degree. Wildcard lines, area code 702, 727-1295. Toll-free west of the Rockies, 1-800-618-8255. That's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. My guest is Jordan Maxwell. We're talking about ancient symbols and groups and mythology, and we'll be right back.
+First-time callers at area code 702, 271-222. I feel like I I ought to set up a line for Masons, past a certain degree. Wildcard lines, area code 702-727-1295. Toll-free west of the Rockies, 1-800-618-8255. That's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. My guest is Jordan Maxwell. We're talking about ancient symbols and groups and mythology, and we'll be right back.
 
 [00:40:59] Art Bell:  
 All right. Without pulling punches, Jordan, are you there?
