@@ -1031,4 +1031,4 @@ Good night, Graham.
 Good night, Art.
 
 [02:38:34] Art Bell:  
-I don't know how they did it. They said they didn't have a copy of it, but here it is, ladies and gentlemen. See you tomorrow night. I'm Art Bell in the High Desert.
+I don't know how they did it. They said they didn't have a copy of it, but here it is. Ladies and gentlemen, see you tomorrow night. I'm Art Bell in the High Desert.
