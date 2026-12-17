@@ -909,7 +909,7 @@ Yes. The name of the book.
 The name of the book is Angels Don't Play This HAARP. H-A-A-R-P. Where are you calling from, please?
 
 [02:26:07] Caller 10:  
-KTRA, Houston, Texas.
+KTRH, Houston, Texas.
 
 [02:26:08] Art Bell:  
 Houston. All right. Any questions?
