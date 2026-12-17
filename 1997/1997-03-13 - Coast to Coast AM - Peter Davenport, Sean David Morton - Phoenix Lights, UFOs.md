@@ -1595,7 +1595,7 @@ Okay.
 I am going to give you what I call the honors, which is simply tell them all good night.
 
 [03:05:58] Sean David Morton:  
-Well, good night. I'll in Seattle next week, and I'll see everybody in New York next month. Good night to Mitch and Gwen and Eric Bigenhell out there, and all my pals. Thanks a lot, and thank you, Art. Night all.
+Well, good night. I'll see everybody in Seattle next week, and I'll see everybody in New York next month. Good night to Mitch and Gwen and Eric Bigenhell out there, and all my pals. Thanks a lot, and thank you, Art. Night all.
 
 [03:06:09] Art Bell:  
 Night all. Thank you, Sean. That's it, everybody. To get a copy of this program one last time, please note the number 1-800-917-4278 from the High Desert. Good night, Cosmos.
