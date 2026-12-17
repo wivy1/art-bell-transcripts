@@ -365,7 +365,7 @@ Discovered that the planet Venus has a cometary tail.
 No, I did not know that.
 
 [00:34:08] Caller 8 (Michael):  
-Oh well, the only reason I'm aware of that is because up here in Portland, there was a conference on the theories of Emmanuel Velikovsky and planetary violence in human history.
+Oh well, the only reason I'm aware of that is because up here in Portland, there was a conference on the theories of Immanuel Velikovsky and planetary violence in human history.
 
 [00:34:19] Art Bell:  
 Mm-hmm.
@@ -377,7 +377,7 @@ And apparently there's electrical interaction now going on between Venus and the
 Smoke blowing in what wind?
 
 [00:34:57] Caller 8 (Michael):  
-No, no, I think. Space, yes, but I haven't heard any explanation from NASA about this because this was not something that they expected. But I don't know if you're familiar with the work of Emmanuel Velikovsky.
+No, no, I think. Space, yes, but I haven't heard any explanation from NASA about this because this was not something that they expected. But I don't know if you're familiar with the work of Immanuel Velikovsky.
 
 [00:35:11] Art Bell:  
 I am, yes, to some degree, yes.
