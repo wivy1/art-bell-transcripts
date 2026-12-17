@@ -11,7 +11,7 @@ From the high desert in the Great American Southwest, I bid you all good evening
 Yes, I'm here.
 
 [00:01:21] Art Bell:  
-Okay, you hear me? Okay.
+Okay, you hear me okay?
 
 [00:01:23] Mike Rogers:  
 Yeah.
@@ -93,7 +93,7 @@ You guys arrived okay at the worksite. Then worked all day, left the worksite ar
 Well, not quite dark. It was. It was getting dark. The sun had gone down, and it was darkening.
 
 [00:04:08] Art Bell:  
-Okay. Then you, on the way down, I guess, you both saw something, some sort of glow or fire in the sky. It, the way the movie made it look. I've seen fires at night, and it looked just like a fire in the distance, kind of lighting the horizon. Is that about right?
+Okay. Then you, on the way down, I guess, you both saw something, some sort of glow or fire in the sky. The way the movie made it look, I've seen fires at night, and it looked just like a fire in the distance, kind of lighting the horizon. Is that about right?
 
 [00:04:26] Travis Walton:  
 Well, we could see it through the trees, and you know, first we didn't know really what it was. We thought it might be a forest fire, but it was more of a golden color rather than a red color.
@@ -120,7 +120,7 @@ Well, it was puzzling, you know, because at first I was thinking fire, but then 
 And I guess we ought to identify exactly where this was. Where was your work site?
 
 [00:05:48] Travis Walton:  
-It was on the highest area up on the Mogollon Rim, forested region up in the mountains of Arizona.
+It was the highest area up on the Mogollon Rim, forested region up in the mountains of Arizona.
 
 [00:05:58] Art Bell:  
 Mm-hmm. And so you were at about what altitude? Do you think?
@@ -135,19 +135,19 @@ Seventy-five hundred feet.
 Seventy-five hundred. Oh, you were way up there then. All right. Then in the movie, as they always do in movies of this kind, this you know the radio started to go crazy. Is that also accurate?
 
 [00:06:21] Travis Walton:  
-Well, we didn't have a radio on at the time.
+Well, we didn't have a radio on at the time. Just-
 
 [00:06:28] Art Bell:  
-Just. So that's a little dramatic license they took then.
+So that's a little dramatic license they took then?
 
 [00:06:33] Travis Walton:  
 Yeah.
 
 [00:06:33] Art Bell:  
-Yeah. Okay. At any rate, did you guys head toward this, or did you just keep going down the road, and that took you closer to the? Yeah,
+Yeah. Okay. At any rate, did you guys head toward this, or did you just keep going down the road, and that took you closer to the?
 
 [00:06:43] Travis Walton:  
-That's the way it was. See, there was just no other way out of there, and we had no choice but to keep going in the direction we were going.
+Yeah, that's the way it was. See, there was just no other way out of there, and we had no choice but to keep going in the direction we were going.
 
 [00:06:50] Art Bell:  
 All right, and somebody yelled to stop the car. Was that you, Travis?
