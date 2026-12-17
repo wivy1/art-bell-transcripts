@@ -3740,10 +3740,10 @@ You would, huh?
 I hope. I hope so, anyway.
 
 [02:59:09] Art Bell:  
-Well,
+Well, it hasn't.
 
 [02:59:09] Caller 51 (Carl):  
-It hasn't been a little dry spell lately.
+It's been a little dry spell lately.
 
 [02:59:12] Art Bell:  
 I hate to tell you this, but it hasn't worked that way for me, so.
