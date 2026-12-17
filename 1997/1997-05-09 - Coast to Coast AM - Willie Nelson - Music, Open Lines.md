@@ -32,16 +32,16 @@ Yeah, I mean, I felt like it. People were coming up wanting my autograph, and so
 I might ask ask it a different way. When did the IRS figure out you were a star?
 
 [00:02:43] Willie Nelson:  
-Well, let me see. The it took fourteen years when they first decided that maybe they would check in and see how Willie was doing. They it was it took fourteen years from that date, before they finally decided, well, let's go in and and take, you know, what we can get. But at that point, they said I owed them thirty-two million dollars.
+Well, let me see. The it took 14 years when they first decided that maybe they would check in and see how Willie was doing. They it was it took 14 years from that date, before they finally decided, well, let's go in and and take, you know, what we can get. But at that point, they said I owed them $32 million.
 
 [00:03:12] Art Bell:  
-Yeah, thirty-two million dollars. Yeah, thirty-two million dollars.
+Yeah, $32 million. Yeah, $32 million.
 
 [00:03:15] Willie Nelson:  
 I just said real fast.
 
 [00:03:17] Art Bell:  
-Yeah, that's right. Thirty-two million dollars. Oh my God. what? Yeah, I saw the piece on 60 Minutes a few weeks ago.
+Yeah, that's right. $32 million. Oh my God. what? Yeah, I saw the piece on 60 Minutes a few weeks ago.
 
 [00:03:27] Willie Nelson:  
 Yeah,
