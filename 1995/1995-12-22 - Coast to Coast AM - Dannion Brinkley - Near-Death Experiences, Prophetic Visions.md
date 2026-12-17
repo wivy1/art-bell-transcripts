@@ -565,7 +565,7 @@ Believe it. I believe it.
 [01:16:02] Art Bell:  
 Now here's the here's the sixty-four-thousand-dollar question. With inflation, it's much more these days. And that is if, and you're not the only one saying it. So many are. Such a revelation is found. wouldn't it be wonderful? Well,
 
-[01:16:19] Unknown Speaker 6:  
+[01:16:19] Art Bell:  
 Yeah, but the question is, would those
 
 [01:16:30] Art Bell:  
