@@ -518,7 +518,13 @@ Wow. Well, you're right then. There's a lot more to tell. All right, let me see 
 All right, sir. And one thing, God bless you.
 
 [00:27:02] Art Bell:  
-Thank you. Good night. Take care. Good night, doctor. Doctor Jonathan Reed, with probably the most controversial contact case in years and years and years. Still on the move. That's got to be a rough life. First time caller line. You're on the air. Hi.
+Thank you. Good night.
+
+[00:27:03] Jonathan Reed:  
+Take care.
+
+[00:27:03] Art Bell:  
+Good night, doctor. Doctor Jonathan Reed, with probably the most controversial contact case in years and years and years. Still on the move. That's got to be a rough life. First time caller line. You're on the air. Hi.
 
 [00:27:20] Caller 3:  
 Hi, Art.
