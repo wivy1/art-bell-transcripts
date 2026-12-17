@@ -278,7 +278,13 @@ Yeah, I heard about that too.
 But did you? Well, imagine that occurring-all that methane at once getting into the atmosphere. That could certainly tip the balance if it already has not been. West of the Rockies, you're on the air. Good morning. Good morning. Yes, sir. Where are you? First time callers, area code 775-727-1222. Okay, well, I'm going to have to eliminate that. You're not allowed to use your last name on the air, folks. No last names, please. First time caller line, you're on the air.
 
 [00:35:48] Caller 7 (Rachel):  
-Hi. Hi. My name is Rachel. I'm calling from Tucson, and I have several points to make. You were talking about the frogs earlier, as if the problems with the mutations was not a problem anymore, and they certainly are still finding many frogs like that.
+Hi.
+
+[00:35:48] Art Bell:  
+Hi.
+
+[00:35:49] Caller 7 (Rachel):  
+My name is Rachel. I'm calling from Tucson, and I have several points to make. You were talking about the frogs earlier, as if the problems with the mutations was not a problem anymore, and they certainly are still finding many frogs like that.
 
 [00:36:07] Art Bell:  
 No, hon, I didn't say that at all. What I said,
