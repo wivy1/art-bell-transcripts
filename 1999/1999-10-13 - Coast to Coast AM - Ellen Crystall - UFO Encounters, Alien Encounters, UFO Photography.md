@@ -1471,8 +1471,8 @@ Okay, but basically, was the eye like that?
 [02:00:40] Ellen Crystall:  
 It wasn't tilted. It wasn't tilted up. It was
 
-[02:00:46] Art Bell:  
-More more horizontal.
+[02:00:46] Ellen Crystall:  
+more, more horizontal.
 
 [02:00:47] Ellen Crystall:  
 Right, right. But the yeah, the pupil was thin.
@@ -1763,10 +1763,10 @@ Well, I saw it. Well, I say go down because well, I say go down because I saw it
 Gotcha.
 
 [02:11:36] Ellen Crystall:  
-Now whether it actually touched the ground
+Now whether it actually touched the ground or was feet above it.
 
 [02:11:38] Art Bell:  
-Or was feet above it, I've got you.
+I've got you.
 
 [02:11:40] Ellen Crystall:  
 Yeah, you know, I don't know.
