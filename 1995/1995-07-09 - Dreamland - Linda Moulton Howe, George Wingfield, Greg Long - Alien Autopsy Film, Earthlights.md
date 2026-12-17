@@ -144,7 +144,7 @@ We all know that information is what it's all about. And for those of you who li
 
 All right, we've got a moment just before the bottom of the hour, and rather than go back to Seattle, I'll hold them through the break, and we'll go back to them and wrap this up. Let me take just one moment to again welcome our brand new affiliate, KSTP AM in Minneapolis-St. Paul, Minnesota. 50,000 big watts on 1500. Now, also we've got a bulletin board service up, and I wanted to let you know that we've got a lot of new stuff this weekend on the bulletin board. A lot of new goodies. So if you'd like to call our bulletin board, here is the number: area code 702-727-1709. Once again, the bulletin board service with all the materials from Dreamland and Coast at one, area code 702-727-1709. We'll be right back.
 
-[00:20:10] Ross Mitchell:  
+[00:20:10] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033.
 
 [00:20:30] Art Bell:  
@@ -719,7 +719,7 @@ Talk is cheap, so get your money's worth. We're Talk 102.
 
 [Bumper music]
 
-[01:22:03] Ross Mitchell:  
+[01:22:03] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [01:22:34] Art Bell:  
