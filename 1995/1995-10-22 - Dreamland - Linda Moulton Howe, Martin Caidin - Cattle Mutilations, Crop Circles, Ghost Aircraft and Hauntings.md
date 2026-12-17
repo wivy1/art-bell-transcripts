@@ -663,7 +663,7 @@ That's right.
 And once again, could you repeat your number for Ghosts in the Air?
 
 [01:08:37] Martin Caidin:  
-For the publisher, sure can. One eight hundred seven seven seven three four five four.
+For the publisher, sure can. 1-800-777-3454.
 
 [01:08:47] Caller 1:  
 Okay. Did you fly out in the Pacific during the war?
@@ -1320,7 +1320,7 @@ $20.
 $20. One and and give the number one more time. Everybody's asking.
 
 [02:00:07] Martin Caidin:  
-One, eight hundred, seven seven seven, three four, five four.
+1-800-777-3454.
 
 [02:00:15] Art Bell:  
 All right, there you are. All right, could you please ask Martin about all the many UFO sightings near and over Mexico City? Oh, this is true. He goes on. I read a report that a UFO hit the landing gear of an airliner while it was making its descent for landing at Mexico City. Very good show. He says, " Yes, I also heard that report." And hundreds of thousands of people have been seeing UFOs in Mexico. Martin, anything on that?
