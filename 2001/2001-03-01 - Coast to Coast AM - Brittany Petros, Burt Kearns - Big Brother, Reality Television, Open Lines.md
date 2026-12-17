@@ -5,7 +5,7 @@
 **Topics:** Big Brother, Reality Television, Open Lines  
 
 [00:00:20] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From Guam, the island of Guam, the Rock in the West, eastward to the U.S. Caribbean and the Virgin Islands. Actually, it's not all the U.S. Caribbean that part of it anyway. The Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Good morning. I'd like to welcome WBZT in Boynton Beach, Florida. I'd like to welcome WAJR FM in Salem, Clarksburg, West Virginia. And I'd like to welcome WMBA in Ambridge, Pennsylvania. Maybe Ambridge, Ambridge, Ambridge. Somebody will tell me. Anyway, 1460 on the dial. Welcome all three of you as we continue the drive toward 500 affiliates coming soon. Well, this is going to be an interesting, different kind of night. We're going to be interviewing one of our nation's great tabloid TV producers, reality TV producers. Who's written a book called Tabloid Baby. His name is Burt Kearns, and we'll do that in the next hour. In a few moments, this hour we are going to interview somebody that my wife and I fell in love with during a program that was very controversial, called Big Brother. I wonder how many of you remember Big Brother. Some of you will have seen it only on TV, and you probably thought one thing about the show, and others will have seen it on the net. My wife and I fell in love with the show, and we just sat and watched it on the net nearly 24 hours a day. That was when I had not much else to do, so we watched Big Brother, and we watched it on the net, and we saw just about every moment of it. And I just, my wife and I just fell in love with a little girl named Brittany Petros, the little pink-haired girl, the green-haired girl. She, little brunette. I, you know, she kind of changed a lot. Her hair changed a lot. And since we're going to talk about reality TV in the second hour, I thought it'd be very, very interesting to bring on one of its actual participants. Brittany was, as far as I'm concerned, the star of Big Brother, and the show kind of suffered after she left, and a little before she left. We'll talk about all of that. There is, by the way, I think a Big Brother two coming. It looks like CBS is talking about Big Brother two. So one of the actual participants in reality TV is going to be my guest in this first hour, I think you'll enjoy Brittany. She's really something. But first, and this is really important, something came in five minutes before broadcast time, and as usual, I sent it to Keith Rowland, who, doing the admirable, incredible job he always does, already has it on the website. It's the damnedest thing I ever saw.
+From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From Guam, the island of Guam, the Rock in the West, eastward to the U.S. Caribbean and the Virgin Islands. Actually, it's not all the U.S. Caribbean that part of it anyway. The Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Good morning. I'd like to welcome WBZT in Boynton Beach, Florida. I'd like to welcome WAJR FM in Salem, Clarksburg, West Virginia. And I'd like to welcome WMBA in Ambridge, Pennsylvania. Maybe Ambridge, Ambridge, Ambridge. Somebody will tell me. Anyway, 1460 on the dial. Welcome all three of you as we continue the drive toward 500 affiliates coming soon. Well, this is going to be an interesting, different kind of night. We're going to be interviewing one of our nation's great tabloid TV producers, reality TV producers. Who's written a book called Tabloid Baby. His name is Burt Kearns, and we'll do that in the next hour. In a few moments, this hour we are going to interview somebody that my wife and I fell in love with during a program that was very controversial, called Big Brother. I wonder how many of you remember Big Brother. Some of you will have seen it only on TV, and you probably thought one thing about the show, and others will have seen it on the net. My wife and I fell in love with the show, and we just sat and watched it on the net nearly 24 hours a day. That was when I had not much else to do, so we watched Big Brother, and we watched it on the net, and we saw just about every moment of it. And I just, my wife and I just fell in love with a little girl named Brittany Petros, the little pink-haired girl, the green-haired girl. She, little brunette. I, you know, she kind of changed a lot. Her hair changed a lot. And since we're going to talk about reality TV in the second hour, I thought it'd be very, very interesting to bring on one of its actual participants. Brittany was, as far as I'm concerned, the star of Big Brother, and the show kind of suffered after she left, and a little before she left. We'll talk about all of that. There is, by the way, I think a Big Brother 2 coming. It looks like CBS is talking about Big Brother 2. So one of the actual participants in reality TV is going to be my guest in this first hour, I think you'll enjoy Brittany. She's really something. But first, and this is really important, something came in five minutes before broadcast time, and as usual, I sent it to Keith Rowland, who, doing the admirable, incredible job he always does, already has it on the website. It's the damnedest thing I ever saw.
 
 "Dear Art, I'm a local truck driver in the Salt Lake City, Utah area. Today, March 1st, I was traveling north on Beck Street in Salt Lake City toward Woods Cross, and something seemed to flash through the upper part of my windshield. I looked up, and whatever was moving was no longer visible, but what remained was very strange. I have enclosed seven small pictures for your inspection. The one called Sky Ring Five shows telephone poles and the top front corner of a semi-trailer in the bottom left corner of the picture. These may give an idea of how far and how large this thing was. I'm no expert at such, but I estimate it was about three miles to the north of me. If you have any ideas about what this might be, I'd sure like to know. I apologize for the low resolution, but I use a cheap little digital camera when I'm in the truck, and this is the best it will provide." Actually, they're pretty good. And he has sent us photographs of what he calls a sky ring, and I think a sky ring is a really good description of, or as good as you can get. What in God's name is this, all of you out there? You help us decide. It's a UFO. It's definitely unidentified, and maybe you can help identify it. But it looks like exactly what he calls it. It looks like a sky ring. Anyway, sit right where you are. Brittany Petros coming up.
 
@@ -84,7 +84,7 @@ Yeah.
 And you fit that category. You're definitely really outgoing. And you were telling me though that there were there was a contestant in that final bit of time with you that was even more outgoing.
 
 [00:10:04] Brittany Petros:  
-Yeah, I was actually really tame. I mean, those of us that were picked to go in the house, we were not the most exciting people of the. They narrowed it down to 64 to go to LA for those final auditions. I mean, and there was one girl who was flashing people, and she didn't have underwear on. And there was
+Yeah, I was actually really tame. I mean, those of us that were picked to go in the house, we were not the most exciting people of the. They narrowed it down to 64 to go to LA for those final auditions. I mean, and there was one girl who was flashing people, and she didn't have underwear on. And there was-
 
 [00:10:22] Art Bell:  
 She was flashing people without underwear.
@@ -102,13 +102,13 @@ Yeah, I don't know. I mean, there were some nuts that were down there, and they,
 But wait, wait a minute, people were hooking up even then.
 
 [00:10:42] Brittany Petros:  
-Yeah, people were having sex in the hotel, and they got disqualified, obviously. But I'm like, wow, because they knew each other, and you know, we got down there, we were told that if we interacted with each other, we were automatically disqualified. And so
+Yeah, people were having sex in the hotel, and they got disqualified, obviously. But I'm like, wow, because they knew each other, and you know, we got down there, we were told that if we interacted with each other, we were automatically disqualified. And so-
 
 [00:10:57] Art Bell:  
 Some of them couldn't help themselves.
 
 [00:10:58] Brittany Petros:  
-Yeah, and so people were sneaking. I mean, there were some pretty crazy people, you know, and people that went to these final interviews and they were going out drinking and partying. And I mean, I was actually really mellow, and I was thinking, like, goodness, they're never going to pick, they're never going to pick me. And it was
+Yeah, and so people were sneaking. I mean, there were some pretty crazy people, you know, and people that went to these final interviews and they were going out drinking and partying. And I mean, I was actually really mellow, and I was thinking, like, goodness, they're never going to pick, they're never going to pick me. And it was-
 
 [00:11:14] Art Bell:  
 Well, surely at this point you knew a little something about Big Brother. I mean, once you got that close to selection, I'm sure that you did a little research on, for example, what happened in the Big Brother houses in Europe.
@@ -126,7 +126,7 @@ No, I really did not think this through before I went on it. I, it just, I reall
 What do you do? Settle your final affairs?
 
 [00:11:53] Brittany Petros:  
-Yeah, I mean, I own a duplex in Minnesota, and so I had to, you know, prepay bills for like the tenants and stuff, so their water won't get shut off, and I had to, I mean, I had a company car. I mean, I had a good job. I had, you know, get my company car serviced and get that turned back in, and I had, I was in pharmaceuticals, so I had a lot of drugs, you know, in my.
+Yeah, I mean, I own a duplex in Minnesota, and so I had to, you know, prepay bills for like the tenants and stuff, so their water won't get shut off, and I had to, I mean, I had a company car. I mean, I had a good job. I had, you know, get my company car serviced and get that turned back in, and I had, I was in pharmaceuticals, so I had a lot of drugs, you know, in my basement.
 
 [00:12:11] Art Bell:  
 Did you go to your company and say, can I just have a leave of absence and come back?
@@ -180,7 +180,7 @@ Yeah, I mean it. It definitely edited for the most interesting, not always the m
 They were right on that.
 
 [00:15:55] Brittany Petros:  
-Yeah. So I mean, they didn't show people praying and they didn't show people reading books and they didn't, you know what I mean. But please, it's a TV show. And
+Yeah. So I mean, they didn't show people praying and they didn't show people reading books and they didn't, you know what I mean. But please, it's a TV show. And-
 
 [00:16:05] Art Bell:  
 All right,
@@ -213,13 +213,13 @@ Poor little chicken. Oh.
 Yeah. Lucky.
 
 [00:16:30] Art Bell:  
-Lucky little chicken, I guess. Let me tell you something you might not know. On the web, it came down completely differently, Brittany. The chicken, of course, got its what neck,
+Lucky little chicken, I guess. Let me tell you something you might not know. On the web, it came down completely differently, Brittany. The chicken, of course, got its, what, neck-
 
 [00:16:44] Brittany Petros:  
-Uh-huh,
+Uh-huh.
 
 [00:16:45] Art Bell:  
-Cut or slashed on the chicken wire.
+Cut or slashed on the chicken wire?
 
 [00:16:48] Brittany Petros:  
 Yeah, got stuck in between a post and the wall.
@@ -267,7 +267,7 @@ You didn't know that, huh?
 No, I didn't know that at all.
 
 [00:18:01] Art Bell:  
-Anyway, the chicken I guess survived, and
+Anyway, the chicken I guess survived, and-
 
 [00:18:04] Brittany Petros:  
 I think it was the same chicken.
@@ -276,16 +276,16 @@ I think it was the same chicken.
 You, oh, you do think it was the same?
 
 [00:18:08] Brittany Petros:  
-Well, Eddie keeps saying it's a different chicken, and they fooled me. But I think
+Well, Eddie keeps saying it's a different chicken, and they fooled me. But I think-
 
 [00:18:12] Art Bell:  
 The old chicken bit the dust, and they substituted one, and who could ever know the difference?
 
 [00:18:17] Brittany Petros:  
-Yeah. Well, the one that we got back, his eye was all funny and was closed, and we had to give it medicine and stuff. So did you guys see that that we had to give?
+Yeah. Well, the one that we got back, his eye was all funny and was closed, and we had to give it medicine and stuff. So did you guys see that? That we had to give the eye drops?
 
 [00:18:26] Art Bell:  
-Yeah, we yes. Oh yes, yes, yes, yes.
+Yeah, we- yes. Oh yes, yes, yes, yes.
 
 [00:18:28] Brittany Petros:  
 I think it was the same one.
@@ -330,10 +330,10 @@ Yeah.
 And that it was like one camera. We'll get back to that in a moment. We're at the bottom of the hour, so stay right there, Brittany. Brittany Petros, who was a Big Brother house guest, is my guest right now, and we'll be right back.
 
 [00:21:47] Ross Mitchell:  
-Take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:22:22] Art Bell:  
-Well, she is certainly a dancing queen. What a cutie! She's Brittany Petros, and she was a house guest on Big Brother, CBS TV series Big Brother. There is Big Brother two coming. That's what we hear anyway. So we'll get back to Brittany and more of what went on in the house. Some of it behind the scenes in a moment. Once again from the Big Brother house, now free is Brittany Petros, who's in California, I think, right, Britt?
+Well, she is certainly a dancing queen. What a cutie! She's Brittany Petros, and she was a house guest on Big Brother, CBS TV series Big Brother. There is Big Brother 2 coming. That's what we hear anyway. So we'll get back to Brittany and more of what went on in the house. Some of it behind the scenes in a moment. Once again from the Big Brother house, now free is Brittany Petros, who's in California, I think, right, Britt?
 
 [00:22:52] Brittany Petros:  
 Yeah, I'm in L.A. now.
@@ -402,7 +402,7 @@ Well, after I got out, I found out that they had kind of already decided to pick
 Okay, so they didn't pick you because of that.
 
 [00:24:46] Brittany Petros:  
-No, I mean, where are you going to put it on an application? First of all, you know, extracurricular activities. I don't have intercourse. I mean, you know, I, what, you know, I didn't put that down anywhere. And really, like I said, it wasn't. It was just something offhanded that I did, and then what happened is when I got to the finals, they said that they were going to do an extensive physical exam and drug test, and you know, with have the private investigators and such, and they were very clearly said anything that you haven't told us, we're going to find out, and if we find out and you haven't told us, you're going to be disqualified.
+No, I mean, where are you going to put it on an application? First of all, you know, extracurricular activities. I don't have intercourse. I mean, you know, I, what, you know, I didn't put that down anywhere. And really, like I said, it wasn't. It was just something offhanded that I did, and then what happened is when I got to the finals, they said that they were going to do an extensive physical exam and drug test, and you know, with have the private investigators and such, and they were very clear. They said, "Anything that you haven't told us, we're going to find out, and if we find out and you haven't told us, you're going to be disqualified."
 
 [00:25:21] Art Bell:  
 I wonder how many people at that point turned around, walked away.
@@ -414,13 +414,13 @@ Yeah, oh, I'm sure a lot of people did, and so I, it was funny because they turn
 So, so they still they knew this then before the final final right?
 
 [00:25:47] Brittany Petros:  
-Yeah, but it was kind of like icing on the cake, I think, because they had already liked me, they'd already taken me, they'd already seen me on camera in my interviews, and then that just shocked everybody because I don't come off as a stereotypical virgin in someone's head because I don't.
+Yeah, but it was kind of like icing on the cake, I think, because they had already liked me, they'd already taken me, they'd already seen me on camera in my interviews, and then that just shocked everybody because I don't come off as a stereotypical virgin in someone's head because I don't know.
 
 [00:26:05] Art Bell:  
-I'm not exactly sure what a stereotypical virgin is, but
+I'm not exactly sure what a stereotypical virgin is, but-
 
 [00:26:08] Brittany Petros:  
-But you know you think of someone that's real timid or real you know
+But you know you think of someone that's real timid or real you know-
 
 [00:26:11] Art Bell:  
 Oh, no, that's not you.
@@ -456,7 +456,7 @@ Yeah.
 But that didn't exactly happen.
 
 [00:27:37] Brittany Petros:  
-Yeah, it did. It, you know, it didn't. So, I mean, I thought that was going to happen too, and we got out, and okay, just say it.
+Yeah, it did. It, you know, it didn't. So, I mean, I thought that was going to happen too, and we got out, and okay, I'll just say it.
 
 [00:27:47] Art Bell:  
 You were in love with him.
@@ -540,7 +540,7 @@ It's just, yeah.
 Yeah. All right. I'll just leave it there. Listen, why do you think the American public? This is what puzzled me, drove me absolutely nuts. The American public consistently voted out the most interesting, confrontational, people. It must have been driving CBS out of their minds. I mean, they put in a certain number of very confrontational people, and you all in the house nominated them, and the American public on a regular basis voted out the most interesting people. Why?
 
 [00:31:23] Brittany Petros:  
-Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that that comment. I mean, if somebody doesn't do anything, how can you not like them because they don't do anything? They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving, the meanest, because you're like, oh my God, I can't believe they're doing that.
+Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that comment. I mean, if somebody doesn't do anything, how can you not like them because they don't do anything? They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving, the meanest, because you're like, oh my God, I can't believe they're doing that.
 
 [00:32:25] Art Bell:  
 That's right. Interesting. All right. You remember Karen, right?
@@ -567,13 +567,13 @@ In that very first show where she began to talk about the troubles in her marria
 Yeah, yeah, yeah.
 
 [00:34:00] Art Bell:  
-Here's one for you. There is probably Big Brother two, on the way.
+Here's one for you. There is probably Big Brother 2, on the way.
 
 [00:34:04] Brittany Petros:  
 Yeah, I heard that there definitely is.
 
 [00:34:06] Art Bell:  
-Yeah, and I guess they're going to use a different company to produce it or produce it themselves. I have no idea, but for you, Brittany, the question is: if you were producing Big Brother two, had an opportunity to have input, how would you change the whole lash up?
+Yeah, and I guess they're going to use a different company to produce it or produce it themselves. I have no idea, but for you, Brittany, the question is: if you were producing Big Brother 2, had an opportunity to have input, how would you change the whole lash up?
 
 [00:34:24] Brittany Petros:  
 Well, one thing that I think would have solved a lot of problems was to let us see an episode once in a while, so we would get the gist that it was whole conversations that were being shown on TV. The big fear was editing, and I mean, we were so crazy in that house. We were thinking that they would, you know, chop up sentences and chop up days and like piece together things and make us say things that we never even remotely thought of saying. And so, and the more reserved we got, the more the Big Brother people tried to make us, you know, say things we didn't want to say. Like we'd have topics for discussion. You know, what do you dislike about your houseguest? Well, that just made us more withdrawn. I mean, it was a big fight. So I think the best way to get people to open up and be real is to get them to trust you, and the best way to get them to trust you is to let them see how they're being edited. And I think that would have made a world of difference. Like if I would have seen how I was edited, I think I probably would have voiced a few more opinions because I did bite my tongue a lot in that house. I mean, we all did. And at certain times, as you saw, I just couldn't, and I lost it.
@@ -627,7 +627,7 @@ Breaking the seal, yeah, which was a sort of a code phrase.
 Yes.
 
 [00:36:20] Art Bell:  
-Anyway, yeah. I believe me, I saw it all, Britt. What about the crisis? Now you referred to the attitudes of the houseguest Big Brother, and you're right. And eventually, it built up that there was became so much resentment against Big Brother. They thought you were being set up in a zillion different ways, and George talked you all into walking out.
+Anyway, yeah. Believe me, I saw it all, Britt. What about the crisis? Now you referred to the attitudes of the houseguest to Big Brother, and you're right. And eventually, it built up that there became so much resentment against Big Brother. They thought you were being set up in a zillion different ways, and George talked you all into walking out.
 
 [00:36:44] Brittany Petros:  
 Yeah, I was gone by this time.
@@ -660,7 +660,7 @@ I said you can for sure trust Curtis and Eddie, and I have questions about the r
 Uh-huh. Pretty strong message, actually.
 
 [00:38:06] Brittany Petros:  
-Yeah, and it was I was in a very difficult position because I had not yet seen the tapes. I hadn't had the benefit of being able to watch the live feeds. I mean, I left the show, went to New York, did a big press tour. I hadn't even seen the show. Seen out. I have all my friends and family. Everyone gave me their two cents, and for everybody you know that liked one house guest, somebody else hated them, and I couldn't get any information out of the behind the scenes people because they were all still working and they were supposed to be neutral. And it wasn't until the whole show was over and done, and all these freelance people went on to another job, then they started spilling the beans of stuff that they saw. So the general gist that I got was pretty much everybody thought Curtis and Eddie were trustworthy. And then I had, of course, my connection with Josh. So I was like, okay, those three.
+Yeah, and it was I was in a very difficult position because I had not yet seen the tapes. I hadn't had the benefit of being able to watch the live feeds. I mean, I left the show, went to New York, did a big press tour. I hadn't even seen the show being out. I have all my friends and family, everyone giving me their two cents, and for everybody you know that liked one house guest, somebody else hated them, and I couldn't get any information out of the behind the scenes people because they were all still working and they were supposed to be neutral. And it wasn't until the whole show was over and done, and all these freelance people went on to another job, then they started spilling the beans of stuff that they saw. So the general gist that I got was pretty much everybody thought Curtis and Eddie were trustworthy. And then I had, of course, my connection with Josh. So I was like, okay, those three.
 
 [00:39:07] Art Bell:  
 Were you upset with George? I know when you came out of the house, your mom said you were the most popular. George had you voted out, and described a little what was going on in his hometown. That got to you for a while because in the AOL interview, you were obviously pretty upset about that.
@@ -690,7 +690,7 @@ Josh mouthed the words "I love you" to me.
 Oh my God, really?
 
 [00:40:01] Brittany Petros:  
-And I was like, Oh my God, oh my God! And then I went to the door and he kissed my eyelids, and I went outside, and my mom was saying George's family. I was thinking in my head, Josh just told me he loved me. I was not. I didn't give two craps what my mom was saying. And then I went to the live show, and I'm trying to talk to Julie Chen, and I'm like, What just happened right there? And so it took me, you know, and it's crazy because you add to that the fact that I hadn't heard noise and everybody is clapping and talking and just there's there was so much background noise I couldn't even focus like I couldn't even think on think of anything and then my oh it was horrible.
+And I was like, Oh my God, oh my God! And then I went to the door and he kissed my eyelids, and I went outside, and my mom was saying George's family. I was thinking in my head, Josh just told me he loved me. I was not. I didn't give two craps what my mom was saying. And then I went to the live show, and I'm trying to talk to Julie Chen, and I'm like, What just happened right there? And so it took me, you know, and it's crazy because you add to that the fact that I hadn't heard noise and everybody is clapping and talking and just there's- there was so much background noise I couldn't even focus. Like I couldn't even think of anything and then my mom, oh, it was horrible.
 
 [00:40:45] Art Bell:  
 You were really in love with Josh, weren't you?
@@ -720,7 +720,7 @@ Mm-hmm. And actually, it was weird because I was really hurt and I didn't want t
 Hey Britt, I'm going to ask you to hold on for a few more minutes. I've got just a couple of more questions. All right, stay right there. We're at the top of the hour, and we'll bring Burt Kearns on shortly. But just a couple of more questions for Brittany Petros, houseguest on Big Brother. There's another Big Brother on the way, so we're told. From the High Desert, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:43:08] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:08] Art Bell:  
 Ah, Jenny was sweet. She'd always smile for the people she'd meet, and so does Brittany Petros. She was a house guest on Big Brother, the reality TV series Big Brother. We're about to have Burt Kearns on in a moment. He turned down the opportunity to be the producer of Big Brother, but boy, he knows a lot about reality TV, and that's what we're talking about. Just a couple more questions for Brittany Petros. I just couldn't leave it where it was last hour, Britt. A couple of more questions. I'd like your impressions of other reality TV. You know, like Survivor, for example, and The Mole, and some of the other ones that are running. What do you think about the whole craze?
@@ -786,13 +786,13 @@ Oh, thank you. Yeah, I would love to. Just I have a lot to say.
 Is there a way that people? How do people contact you now that you're not on the show?
 
 [00:46:52] Brittany Petros:  
-Oh well, I'm having an official website made. It's going to be through `CelebrityBoulevard.com`. Right now, it's the little one-page thing. It's called `www.brittsofficialsite.com`.
+Oh well, I'm having an official website made. It's going to be through `celebrityboulevard.com`. Right now, it's the little one-page thing. It's called `www.brittsofficialsite.com`.
 
 [00:47:04] Art Bell:  
 And they can probably email you from there.
 
 [00:47:06] Brittany Petros:  
-Yeah, they can email me from there. But it's going to they're hooking it up through the `CelebrityBoulevard.com`, and I think it's eventually going to become `BrittanyPetros.net`. So,
+Yeah, they can email me from there. But it's going to they're hooking it up through the `celebrityboulevard.com`, and I think it's eventually going to become `brittanypetros.net`. So,
 
 [00:47:15] Art Bell:  
 All right.
@@ -813,7 +813,7 @@ Good night.
 Okay. Good night.
 
 [00:47:24] Art Bell:  
-There you have it, folks. That's Brittany Petros. She's really something. I don't know if you got a chance to see her or not, on Big Brother, but she was something. All right. Coming up in a second, Burt Kearns, and you're going to find this absolutely fascinating. I'm sure you watch a lot of the shows that he's been involved in. Tell you all about it in a second. First, very quickly, for those of you who just joined the program this hour, we have a series of photographs taken by a truck driver in Salt Lake City, Utah, that defy explanation. They came in about five minutes before the show started. I got them to Keith Rowland as always, and he got them up on the website, boom, like that, by you know, at airtime. You can only call it a sky ring. That's what the trucker who took the pictures calls it, a sky ring. I have no idea what the hell this thing is, but I would like your help. It's on my website now, and these are some of the most amazing pictures you've ever seen. This thing has form. What could it possibly be? On my website, if you go to what's new, it'll say UFO in Salt Lake City. Follow the track, and there'll be seven photographs of this incredible thing. This, this, this really, really weird sky ring. And any help we can get from you would be appreciated. Obviously, taken from all the different angles. Well, you go be the judge yourself. Coming now, Burt Kearns. He's a veteran television producer, writer, journalist. Who's written the story of reality television in more ways than one. The author of the recent book Tabloid Baby, that's his baby, an uncensored history of tabloid television, is also the executive producer and creator of Court TV's The Secret History of the Other Hollywood, and The Secret History of Rock and Roll with Gene Simmons, documentary specials; producer and co-writer of the two-hour documentary "Death of a Beatle" for Court TV, producer and writer of one-hour episodes of the network's "Mugshots" series, including the recent "Puff Daddy," rapper under fire. He's also been a contributing producer to VH1 Confidential. This just goes on and on. Who killed John Lennon? Who killed Bob Marley? Is Tupac Shakur alive? Segments among others. Executive producer, creator, and writer of Hollywood "Animal Crusaders," a documentary special featuring John Travolta and Cher, for Discovery Channel's Animal Planet Network. Producer and developer of Miramax's "The Best Money Can Buy." Co-producer of the HBO documentary "Panic" with Kim Basinger. I get panic attacks as she does. Ripley's Believe It or Not!, a writer for Ripley's Believe It or Not!, writer of Fox's Bizarre World specials, producer and writer for the NBC primetime series *You Asked for It*. Remember that. It just goes on and on and on. Do you remember? Do you remember the one about animals, and When Animals Attack and all of that? I mean, his credentials go on and on and on. Eminently qualified to speak about reality TV. He's Burt Kearns. His book is a big one. It's a pretty hefty book, as a matter of fact. Mike Wallace of 60 Minutes said, "Sad, funny, undeniably authentic. Tabloid Baby tells the tale of what befell too much of mainstream television news over the past couple of decades as the bad drove out the good. That was Mike Wallace. Maury Povich said Burt was there for the birthing of tabloid. The birthing of tabloid. He became the heart of the genre, and now he's written the Bible, and the Bible is Tabloid Baby. And here is Burt Kearns. Burt, welcome.
+There you have it, folks. That's Brittany Petros. She's really something. I don't know if you got a chance to see her or not, on Big Brother, but she was something. All right. Coming up in a second, Burt Kearns, and you're going to find this absolutely fascinating. I'm sure you watch a lot of the shows that he's been involved in. Tell you all about it in a second. First, very quickly, for those of you who just joined the program this hour, we have a series of photographs taken by a truck driver in Salt Lake City, Utah, that defy explanation. They came in about five minutes before the show started. I got them to Keith Rowland as always, and he got them up on the website, boom, like that, by you know, at airtime. You can only call it a sky ring. That's what the trucker who took the pictures calls it, a sky ring. I have no idea what the hell this thing is, but I would like your help. It's on my website now, and these are some of the most amazing pictures you've ever seen. This thing has form. What could it possibly be? On my website, if you go to what's new, it'll say UFO in Salt Lake City. Follow the track, and there'll be seven photographs of this incredible thing. This, this, this really, really weird sky ring. And any help we can get from you would be appreciated. Obviously, taken from all the different angles. Well, you go be the judge yourself. Coming now, Burt Kearns. He's a veteran television producer, writer, journalist. Who's written the story of reality television in more ways than one. The author of the recent book Tabloid Baby, that's his baby, an uncensored history of tabloid television, is also the executive producer and creator of Court TV's The Secret History of the Other Hollywood, and The Secret History of Rock and Roll with Gene Simmons, documentary specials; producer and co-writer of the two-hour documentary "Death of a Beatle" for Court TV, producer and writer of one-hour episodes of the network's "Mugshots" series, including the recent "Puff Daddy," rapper under fire. He's also been a contributing producer to VH1 Confidential. This just goes on and on. Who killed John Lennon? Who killed Bob Marley? Is Tupac Shakur alive? Segments among others. Executive producer, creator, and writer of Hollywood "Animal Crusaders," a documentary special featuring John Travolta and Cher, for Discovery Channel's Animal Planet Network. Producer and developer of Miramax's "The Best Money Can Buy." Co-producer of the HBO documentary "Panic" with Kim Basinger. I get panic attacks as she does. Ripley's Believe It or Not!, a writer for Ripley's Believe It or Not!, writer of Fox's Bizarre World specials, producer and writer for the NBC primetime series *You Asked for It*. Remember that. It just goes on and on and on. Do you remember? Do you remember the one about animals, and When Animals Attack and all of that? I mean, his credentials go on and on and on. Eminently qualified to speak about reality TV. He's Burt Kearns. His book is a big one. It's a pretty hefty book, as a matter of fact. Mike Wallace of 60 Minutes said, "Sad, funny, undeniably authentic. Tabloid Baby tells the tale of what befell too much of mainstream television news over the past couple of decades as the bad drove out the good." That was Mike Wallace. Maury Povich said, "Burt was there for the birthing of tabloid. The birthing of tabloid. He became the heart of the genre, and now he's written the Bible," and the Bible is Tabloid Baby. And here is Burt Kearns. Burt, welcome.
 
 [00:51:26] Burt Kearns:  
 Oh, thanks for having me, Art.
@@ -882,7 +882,7 @@ Were I producing Big Brother, first of all, I would have begged them not to put 
 That's right.
 
 [00:54:42] Burt Kearns:  
-But
+But-
 
 [00:54:43] Art Bell:  
 I mean to be fair, the house guests were also nominating the most compelling characters, and then the audience was following through and voting them out.
@@ -924,13 +924,13 @@ Into the fire, yeah.
 Badly burned. I guess we're not going to find out until the CBS Morning Show how he fared, but it didn't look very good, did it?
 
 [00:57:17] Burt Kearns:  
-No, it didn't look good for his chances. Although rumors, you know, the survivor sites and CBS are very good at floating rumors. One rumor is that someone is going to be brought back to the show after being airlifted off the island. Originally, the rumor came out that that it was a young woman who had been bitten by a crocodile that they were that was taken off the out of the outback.
+No, it didn't look good for his chances. Although rumors, you know, the survivor sites and CBS are very good at floating rumors. One rumor is that someone is going to be brought back to the show after being airlifted off the island. Originally, the rumor came out that it was a young woman who had been bitten by a crocodile that they were that was taken off the out of the outback.
 
 [00:57:40] Art Bell:  
 That was an intentionally floated rumor, wasn't it?
 
 [00:57:42] Burt Kearns:  
-They do that, yeah, and it's and it has really stirred up talk about the show. It was one of the ingenious devices that they came up with in the first season when they were on that island. Is to come up, you know, is to plant their own rumors. And it's been
+They do that, yeah, and it's and it has really stirred up talk about the show. It was one of the ingenious devices that they came up with in the first season when they were on that island. Is to come up, you know, is to plant their own rumors. And it's been-
 
 [00:57:57] Art Bell:  
 It's been brilliantly done.
@@ -960,7 +960,7 @@ Certainly build that. It was another example of just how good Survivor was. Was 
 That's right.
 
 [00:58:52] Burt Kearns:  
-Just that music. That's right. There was nothing. You know, it was. I was surprised if I myself really touched and moved by the dramatics of it all. They know how to you know push the right buttons.
+Just that music. That's right. There was nothing. You know, it was. I was surprised to find myself really touched and moved by the dramatics of it all. They know how to you know push the right buttons.
 
 [00:59:03] Art Bell:  
 So obviously, there's going to be a Survivor three and four probably.
@@ -987,7 +987,7 @@ Ah, Current Affair,
 And went along for quite a wild ride as I watched you know television change with the tabloid television revolution. And it was quite a trip.
 
 [01:00:56] Art Bell:  
-What was a Current Affair like? I mean, I know what it's like from having watched it obviously on television, but I mean behind the scenes, what was it like to do behind the scenes?
+What was A Current Affair like? I mean, I know what it's like from having watched it obviously on television, but I mean behind the scenes, what was it like to do behind the scenes?
 
 [01:01:04] Burt Kearns:  
 A Current Affair was a it was like being in a wild uninhibited newsroom on Fleet Street, or something from another century. When A Current Affair started in 1986, it was started by Rupert Murdoch when he came from Australia, bought the Fox Television Network, and wanted to start up his own news magazine. He wanted a 60 Minutes of his own. Instead, he decided to do a 30 minutes. Called it A Current Affair. Stole the title from a very stodgy public affairs show that still airs in Australia. And instead of hiring the greatest minds of television or television news in America, he went to the bars of Sydney and pulled out his Australian newspaper journalist, threw him onto a plane, and said, "You've got a half hour a night of television to fill. Go ahead and fill it."
@@ -1008,7 +1008,7 @@ And the rules went out the door. That's for sure.
 All right, Burt, hold on. We're at the bottom of the hour. We'll take a break here and come back. Burt Kearns is my guest. His book is Tabloid Baby, and he is certainly uniquely qualified to write such a book. A Current Affair, huh? We'll talk more about that in a moment. And when the rules went out the window, and the rules, in fact, have gone out the window, of course, as you've watched TV morph over the last couple of years. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:03:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to call art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:53] Art Bell:  
 It is indeed, and boy, have we got a UFO for you on my website right now. Put up five minutes before airtime, sent by a trucker, and it's called a sky ring. That's what he calls it, and it's I couldn't do any better in describing it. You tell me what it is. It's all at `www.artbell.com`. Seven photographs up five minutes before airtime. Go take a look. Once again, back to reality TV and so much more. And Burt Kearns, our guest. Burt, welcome back.
@@ -1020,7 +1020,7 @@ Thanks, sir.
 Okay, we were talking about the rules being virtually thrown out, and that, in fact, is just about. If you look at the timeline, that's just about when it really did happen, isn't it?
 
 [01:05:38] Burt Kearns:  
-Yes. When tabloid television really took over the national news agenda in the early 1990s, things began to change. You know, there was a time when there was a real separation between the you know the church of network news and the state of America, and there was a real separation between news and entertainment, and those lines began to blur when tabloid TV came on the scene. Back in the late 1980s, you would get your local news at six o'clock. You'd get your network news around seven, and then at seven thirty, you tune in to A Current Affair to get the dessert, to get the fun stories.
+Yes. When tabloid television really took over the national news agenda in the early 1990s, things began to change. You know, there was a time when there was a real separation between the you know the church of network news and the state of America, and there was a real separation between news and entertainment, and those lines began to blur when tabloid TV came on the scene. Back in the late 1980s, you would get your local news at six o'clock. You'd get your network news around seven, and then at 7:30, you'd tune in to A Current Affair to get the dessert, to get the fun stories.
 
 [01:06:18] Art Bell:  
 Right.
@@ -1062,7 +1062,7 @@ How close to lying?
 Yeah, how close to lying? That's right. That's the question. In other words, how close in telling a salacious story of some sort or another, a lot of personalities have screamed bloody murder about the quote lies and end quote that were told about them. So, in telling the story, as you insert drama and license for drama, how close to actually lying have you seen it get?
 
 [01:10:16] Burt Kearns:  
-I found that that tabloid television, believe it or not, came the closest to getting to the truth because of the tabloid form. Tabloid TV was allowed to be biased. Tabloid TV was allowed to speak on behalf of a character or show a story through someone's eyes, and not pretend otherwise. I think that the lies come in the omission. I think the lies come in not telling certain stories. I never was involved in a story in tabloid television where we were lying.
+I found that tabloid television, believe it or not, came the closest to getting to the truth because of the tabloid form. Tabloid TV was allowed to be biased. Tabloid TV was allowed to speak on behalf of a character or show a story through someone's eyes, and not pretend otherwise. I think that the lies come in the omission. I think the lies come in not telling certain stories. I never was involved in a story in tabloid television where we were lying.
 
 [01:10:54] Art Bell:  
 Did you ever worry that you were misrepresenting the story in some way? Kinder word, misrepresenting, I guess.
@@ -1074,7 +1074,7 @@ I worried about it when I worked for the so-called mainstream news, because, and
 What about people's privacy? Now I know that you've got to get the story, and I know there's a lot of paparazzi running around out there and getting in people's faces, and sometimes getting their nose broken for the effort. How much of that sort of thing have you seen? You know, go get the go get me a good picture, and I don't care what you got to do, just get it.
 
 [01:12:05] Burt Kearns:  
-That that was the name of the game in the heyday of reality television when there were ten shows competing for the same story, a lot of money being thrown around to get those stories. Yes, it was no holds barred, and sometimes it did get ugly. Witnesses in criminal cases would be harassed. Witnesses in criminal cases would be paid. Going back to the William Kennedy Smith case, the star witness in the case sold her story to A Current Affair for $40,000, and her testimony proved to be worthless. Her testimony was thrown out of court, and the defendant was found not guilty.
+That was the name of the game in the heyday of reality television when there were ten shows competing for the same story, a lot of money being thrown around to get those stories. Yes, it was no holds barred, and sometimes it did get ugly. Witnesses in criminal cases would be harassed. Witnesses in criminal cases would be paid. Going back to the William Kennedy Smith case, the star witness in the case sold her story to A Current Affair for $40,000, and her testimony proved to be worthless. Her testimony was thrown out of court, and the defendant was found not guilty.
 
 [01:12:46] Art Bell:  
 Yeah, and in most cases, and I remember this as matter of fact during the O.J. trial. In most cases, if tabloid TV was able to get to a witness and get them to tell their story and pay them for it, that was the end of that testimony, right?
@@ -1089,7 +1089,7 @@ How many times did you come up against the wall with something like that, where 
 I left tabloid the world of tabloid television as it was around 1995, 1996, I was sitting in a parking lot in a van, on a very cold night in Denver, Colorado, outside an ice skating rink where there was a rock concert going on, and the star of the concert was Kato Kaelin, O.J. Simpson's houseguest, who knew a bit more than he was willing to tell on the witness stand about what went on the night his dear friend Nicole Simpson was slaughtered, and we in tabloid television, we in the media, had turned Kato Kaelin into a celebrity, and he was on a tour of shopping malls throughout America signing autographs for charity during the day and at night, making some money by appearing at rock concerts, and that's where I said things have gone a bit wrong here.
 
 [01:14:22] Art Bell:  
-Yeah, and
+Yeah, and-
 
 [01:14:24] Burt Kearns:  
 And it got to the point where today,
@@ -1143,10 +1143,10 @@ Yes.
 When I was offered the job for Big Brother, I got the call on a cell phone. I was standing across the street from the LAPD's Rampart Division headquarters,
 
 [01:17:07] Art Bell:  
-Right
+Right.
 
 [01:17:08] Burt Kearns:  
-Where the great police scandal of 2000 had broken out. The story of Rafael Perez, the rogue cop, Rafael Perez, you know, behind bars selling his, he's he basically you know trading testimony for his freedom, was also at the same time working you know on who's going to sell his book rights to, and who's going to play him in a movie. That's what lawyers do now, and you deal with lawyers, they are interested in you know they'll let you talk to their client if they can get a good deal for it. They're looking down the line for that movie of the week,
+Where the great police scandal of 2000 had broken out. The story of Rafael Perez, the rogue cop, Rafael Perez, you know, behind bars selling his, he's he basically you know trading testimony for his freedom, was also at the same time working you know on who he's going to sell his book rights to, and who's going to play him in a movie. That's what lawyers do now, and you deal with lawyers, they are interested in you know they'll let you talk to their client if they can get a good deal for it. They're looking down the line for that movie of the week,
 
 [01:17:43] Art Bell:  
 Brother.
@@ -1164,7 +1164,7 @@ It's a strange place that we've gotten to now.
 It is. Could the average person with average ethics and morality, average being the key word here. Walk into the kind of work environment you had in tabloid TV and survive a day.
 
 [01:18:06] Burt Kearns:  
-If that person had a very strong liver. This is an Australian culture we were dealing with, and it was a there was a lot of drinking going on. It was like the old front page atmosphere. It was a chance for young people to go as far as they could on their own moxie and their own skills. The people got a lot of chances to do a lot of things. One one thing that that the early days of tabloid TV and reality TV did was change the face of the people who were allowed to bring you stories. The reporters on the tabloid TV shows were not your blow dried anchor people or you know reporters that were off that assembly line, there were real people telling stories, because yes, average people did have a chance to get in there and tell stories. Yeah.
+If that person had a very strong liver. This is an Australian culture we were dealing with, and it was a there was a lot of drinking going on. It was like the old front page atmosphere. It was a chance for young people to go as far as they could on their own moxie and their own skills. The people got a lot of chances to do a lot of things. One thing that the early days of tabloid TV and reality TV did was change the face of the people who were allowed to bring you stories. The reporters on the tabloid TV shows were not your blow dried anchor people or you know reporters that were off that assembly line, there were real people telling stories, because yes, average people did have a chance to get in there and tell stories. Yeah.
 
 [01:18:56] Art Bell:  
 You worked on When Good Pets Go Bad, part two, I guess.
@@ -1185,7 +1185,7 @@ Yeah, that's right.
 And the cat got loose.
 
 [01:19:28] Art Bell:  
-Oh boy, did
+Oh boy, did it.
 
 [01:19:30] Burt Kearns:  
 Working on When Good Pets Go Bad 2, not even one. Producing the second episode was a real education for me as to where reality television was going. Tabloid television was gone by then. This was in 1999, and we had entered a new era of reality TV where reality was totally gone. Now these shows take videos that could be 20 years old. They add sound effects. They add a story. You may think that these tapes are new, but they've been around and circulating for years. And it's just you know reality used totally for entertainment.
@@ -1218,7 +1218,7 @@ Which was another interesting show, and actually, as we I joined it in its secon
 I think you all listen to me too.
 
 [01:21:40] Burt Kearns:  
-Well, yes. Well, the strange universe. We would run parts of your show. I remember the bottomless pit was a wonderful.
+Well, yes. Well, the Strange Universe. We would run parts of your show. I remember the bottomless pit was a wonderful show.
 
 [01:21:51] Art Bell:  
 That was Mel's Hole, actually.
@@ -1248,7 +1248,7 @@ Well, I always consider A Current Affair to be the glory days, the early days of
 Yeah, what does that say about? That's an incredible story. We'll pick it up right there. We're at the top of the hour. Stand by. Burt Kearns is my guest. We're talking about reality TV. I'm Art Bell, and this is Coast to Coast AM from the High Desert.
 
 [01:24:52] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:25:28] Art Bell:  
 Tell you what we're gonna do. We're gonna ask a few more questions of Burt Kearns, and then we're going to open the phone lines and let you ask any question you want. Somebody with this big a background in reality TV, I'm sure you've got a favorite show. But in a moment, we're going to ask about some of the new stuff. You know, The Mole, Boot Camp coming up, and the incredible Temptation Island. Good Lord, where is it going from there? In a moment, we're going to take your questions for Burt Kearns this hour. But first, I want there's a couple things I want actually, Burt.
@@ -1278,7 +1278,7 @@ Yes, they all decided to stay together. I believe one, at least one of them, pro
 Wow.
 
 [01:27:20] Burt Kearns:  
-Wow. That's also the way Fox likes to work. It gives you the most salacious stories and takes it to the edge, and then brings it wraps it up with a nice bow. But a show like that again was compelling television. They've already ordered up another season. They're finding another island. Temptation Island two. They're going to have this be a Temptation Island two, probably a three and a four.
+Wow. That's also the way Fox likes to work. It gives you the most salacious stories and takes it to the edge, and then brings it wraps it up with a nice bow. But a show like that again was compelling television. They've already ordered up another season. They're finding another island. Temptation Island 2. They're going to have this be a Temptation Island 2, probably a 3 and a 4.
 
 [01:27:41] Art Bell:  
 Really?
@@ -1359,7 +1359,7 @@ Ah, yes, they did get the question right, and I was not the answer. At any rate,
 Well, then it moves over to the internet, and you get what they have the show, Sex Survivor. It just gets wilder and wilder. I mean, the other thing that you have to look out for now is when is someone going to get seriously hurt? We saw what happened today on Survivor. Tonight on Survivor, it came.
 
 [01:31:05] Art Bell:  
-Well, that that man was seriously hurt. I mean, they showed the skin peeling off his hands. He obviously was badly burned.
+Well, that man was seriously hurt. I mean, they showed the skin peeling off his hands. He obviously was badly burned.
 
 [01:31:13] Burt Kearns:  
 Yes, it was hard to look at. They were they I thought they were tasteful in what they showed, but even then, it was much more than anything I expected to see on CBS. But then it goes to show that you know these are supposed to be game shows, and these are people who are really you know putting their lives on the line? I mean, there was trouble behind the scenes at Temptation Island. There was a hurricane that tore through that set.
@@ -1368,7 +1368,7 @@ Yes, it was hard to look at. They were they I thought they were tasteful in what
 Really,
 
 [01:31:36] Burt Kearns:  
-During the production of that, two people were killed. Two of the people who worked on the island, who ferried the contestants and the crew members back and forth, were killed in this hurricane that that struck. A lot of the crew members were stuck on this island.
+During the production of that, two people were killed. Two of the people who worked on the island, who ferried the contestants and the crew members back and forth, were killed in this hurricane that struck. A lot of the crew members were stuck on this island.
 
 [01:31:49] Art Bell:  
 I didn't see that report. Where did you get that?
@@ -1413,7 +1413,7 @@ That's right.
 They decided not to include that in the actual show. It probably showed up on the webcast.
 
 [01:33:03] Art Bell:  
-It did, it did. All of that showed up on the web. Although I'll tell you something. Occasionally, they would even censor the web. As I was telling Britt, when something got a little too hot to handle, especially when there was criticism of CBS, all of a sudden you were looking at the chicken cam, bunch of chickens walking around.
+It did, it did. All of that showed up on the web. Although I'll tell you something. Occasionally, they would even censor the web. As I was telling Britt, when something got a little too hot to handle, especially when there was criticism of CBS, all of a sudden you were looking at the chicken cam, a bunch of chickens walking around.
 
 [01:33:21] Burt Kearns:  
 When things got too hot.
@@ -1434,7 +1434,7 @@ And they showed it, and the ratings went through the roof in Holland.
 Why do you suppose European television is so much more open and will show these kinds of things, and we don't? Or are we headed there?
 
 [01:33:58] Burt Kearns:  
-Well, I think the morality in America is a bit different than it is in Europe. You know, as we all know, America is a bit hypocritical when it comes to sex. We have and a bit moralistic. We're kind of
+Well, I think the morality in America is a bit different than it is in Europe. You know, as we all know, America is a bit hypocritical when it comes to sex. We have and a bit moralistic. We're kind of-
 
 [01:34:11] Art Bell:  
 Kind of prudish, actually.
@@ -1482,7 +1482,7 @@ And that was a first.
 If that in fact had happened, would that have been shown?
 
 [01:36:40] Burt Kearns:  
-If that had happened, we would have been in a lot of trouble. But if someone, I don't think we would have allowed them to kill each other. I don't think we gave them the weapons to do that. I think they were in bathing suits. Took all the sharp objects. Yeah, we made sure there was just only mosquitoes there caused damage. But that's where. But that I think is a danger of where these shows might be headed next. As you see, they don't. The production companies that put these shows together are often not equipped to deal with the dangers. I mean, you look at even a show as silly as Who Wants to Marry a Multi-Millionaire.
+If that had happened, we would have been in a lot of trouble. But if someone, I don't think we would have allowed them to kill each other. I don't think we gave them the weapons to do that. I think they were in bathing suits. Took all the sharp objects. Yeah, we made sure there was just only mosquitoes there that caused damage. But that's where. But that I think is a danger of where these shows might be headed next. As you see, they don't. The production companies that put these shows together are often not equipped to deal with the dangers. I mean, you look at even a show as silly as Who Wants to Marry a Multi-Millionaire.
 
 [01:37:13] Art Bell:  
 Oh yes, glad you brought that one up.
@@ -1527,7 +1527,7 @@ I had my wife and I had an idea that we wanted to submit to Fox, and somebody ha
 No, that's a tremendous idea, and I know there have been haunted house type specials considered, and that's a great one.
 
 [01:40:20] Art Bell:  
-Yeah, it's a good one. If you actually went to a location where there really was an active haunting going on, obviously during the whole show, the people would have no way of knowing whether it was, say, Fox's special effects, or whether it was the real thing, and if you began with people in separate rooms, you sure as heck wouldn't end up with them in separate rooms. All right, listen. Let's take a few calls. First time caller line. You're on the air with Burt Kearns. Hello.
+Yeah, it's a good one. If you actually went to a location where there really was an active haunting going on, obviously during the whole show, the people would have no way of knowing whether it was, say, Fox's special effects, or whether it was the real thing, and if you began with people in separate rooms, you sure as heck wouldn't end up with them in separate rooms. All right, listen. Let's take a few calls. First-time caller line. You're on the air with Burt Kearns. Hello.
 
 [01:40:48] Caller 1 (Melissa):  
 Hi, Art. My name is Melissa. I'm calling from London.
@@ -1545,7 +1545,7 @@ That's a Canadian show.
 Yep, and it actually features live feed on the internet. Do you want the URL?
 
 [01:41:07] Art Bell:  
-The no, don't give it to me on the but it's we can find it.
+No, don't give it to me on the internet. We can find it.
 
 [01:41:10] Caller 1 (Melissa):  
 It's called the Lo-
@@ -1575,7 +1575,7 @@ That's just like Big Brother, then.
 Well, yeah, basically like Big Brother. I never actually saw Big Brother, so.
 
 [01:41:59] Art Bell:  
-Well, is this just the tension between them? Is that kind of what they focus on, or
+Well, is this just the tension between them? Is that kind of what they focus on, or-
 
 [01:42:04] Caller 1 (Melissa):  
 Not so much as the type of programming that they're doing? I mean, there is a nightly show weeknights on a channel here, but basically it shows them interviewing people. They get to go and interview rock stars, and they chat with people on their website. So there is a lot of contact with the outside world.
@@ -1641,7 +1641,7 @@ It's there.
 All right, hold on. My guest is Burt Kearns, and we're going to take another half hour of questions here about reality TV.
 
 [01:46:13] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:46:49] Art Bell:  
 It is. Good morning, everybody. We're talking about reality TV, and we're talking with Burt Kearns, who wrote a book called Tabloid Baby. That you're definitely going to, if you want the real behind the scenes look at everything that's gone on, Tabloid Baby has got it. Believe me. And of course, his website as well, which is linked from ours. You can check it out by going to `www.artbell.com`, the guest area, and the links will be right there for you. All right. Here's one that I've got to ask. I guess I don't mind admitting it. I'm hooked. My wife is hooked. She's got a compulsion about this kind of television. I don't know tabloid television, but reality TV. What we're calling reality TV now. Temptation Island, The Mole, especially Survivor, and on and on and on. You know, each one of them, we absolutely love them. We unabashedly admit it. I don't know what the hook is, but and actually, that's the question, Burt. What in the world is the hook that gets you into shows like this and just absolutely grabs you and holds you.
@@ -1662,7 +1662,7 @@ Well, there's something about it. There's something about it. I mean, we, I don'
 Sure, but Survivor is such a good show by any terms. I mean, it is produced, it is directed, it is edited, it is sculpted into compelling drama with you know with beats just as many beats as if you're watching the show Law & Order.
 
 [01:49:31] Art Bell:  
-Yeah, it's done so well. Yeah, yeah. I guess that's it. First time caller line, you're on the air with Burt Kearns. Good morning.
+Yeah, it's done so well. Yeah, yeah. I guess that's it. First-time caller line, you're on the air with Burt Kearns. Good morning.
 
 [01:49:39] Caller 2 (Ryan):  
 Hey, how's it going, Art?
@@ -1698,7 +1698,7 @@ So whatever is hot is hot.
 Yeah, in the way it was, what I write about in Tabloid Baby are is how it started when it was let's find the stories, let's go out into America and find stories that no one else is covering, and let's make them, you know, the story of the day for the nation. Whether it was the story of the teacher who hired her students to kill her husband, or the mechanic out on Long Island who was having an affair with a 16-year-old who would go on to shoot his wife, those are the stories that you would see on these tabloid shows and not see them anywhere else.
 
 [01:51:37] Art Bell:  
-Since they're so you know since they're so popular, Burt, and they depict that sort of story, isn't there of a negative bounce that has people eventually thinking that's this is what America is all about. That that we've become a tabloid nation.
+Since they're so you know since they're so popular, Burt, and they depict that sort of story, isn't there kind of a negative bounce that has people eventually thinking that's this is what America is all about. That we've become a tabloid nation.
 
 [01:51:57] Burt Kearns:  
 Well, I've got to tell you,
@@ -1830,7 +1830,7 @@ Oh, great! Yeah, that would be great. But the thing of it is, you know, I have t
 Yeah, you're talking about pure escapism, right?
 
 [01:56:27] Caller 4 (Panther Guy):  
-Yeah, yeah, yeah, exactly. And that's why I watch either TV or go to the movies is for pure escapism. But I have to ask Burt a question. You know, you're talking about these cop shows and the court shows. You know, like Judge Judy and these people. I mean, please give me a break. It would seem to me that real sitting a lawyer or judges would be offended by some of the things that these people get away with saying to these people. That real, true, dedicated policemen would get upset to see these other policemen on TV, and we all know we all you know most of us that understand our rights and the Constitution know that they there's times that they do things that if you know if the defendant said hey look at this they didn't do right here you know
+Yeah, yeah, yeah, exactly. And that's why I watch either TV or go to the movies is for pure escapism. But I have to ask Burt a question. You know, you're talking about these cop shows and the court shows. You know, like Judge Judy and these people. I mean, please give me a break. It would seem to me that real sitting a lawyer or judges would be offended by some of the things that these people get away with saying to these people. That real, true, dedicated policemen would get upset to see these other policemen on TV, and we all know we all you know most of us that understand our rights and the Constitution know that they there's times that they do things that if you know if the defendant said hey look at this they didn't do right here, you know.
 
 [01:57:15] Art Bell:  
 I feel exactly the opposite. In other words, a lot of times Judge Judy will say something to some defendant and I'll go, right on.
@@ -1866,7 +1866,7 @@ So it's great, and if you're from Nashville and you get a free plane ride to Los
 So it's a win-win. It's a total win-win situation.
 
 [01:58:48] Burt Kearns:  
-Yeah, it definitely is. But
+Yeah, it definitely is. But-
 
 [01:58:49] Art Bell:  
 People still walk out of there angry,
@@ -2037,7 +2037,7 @@ Is that me?
 That's you.
 
 [02:04:22] Caller 6:  
-Well, thou art Belle. I'm. I'm also interested in how the media seems to come up with stuff just before it occurs, and of course I always think about, you know, movies with the comets hitting the Earth and stuff. And then the next thing I hear, we're landing something on an asteroid. And it's-I don't know-it all seems to be rather linked somehow. But I don't-I don't know how to put it into words.
+Well, thou art Bell. I'm also interested in how the media seems to come up with stuff just before it occurs, and of course I always think about, you know, movies with the comets hitting the Earth and stuff. And then the next thing I hear, we're landing something on an asteroid. And it's-I don't know-it all seems to be rather linked somehow. But I don't-I don't know how to put it into words.
 
 [02:04:49] Art Bell:  
 Yeah, in other words, fiction preceding reality. But it's always been that way, hasn't it, Burt?
@@ -2055,13 +2055,13 @@ If you'll have me, I'd love to. I'd love to stay on.
 All right, then staying on, you are stay right where you are. Tabloid Baby is the book. Burt Kearns is the author. Check it out. It's on my website right now. I'm Art Bell from the High Desert. This is Coast to Coast AM, Reality Radio.
 
 [02:06:22] Ross Mitchell:  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:07:26] Art Bell:  
 It certainly is. We're talking about reality TV and tabloid TV with Burt Kearns, he's been there the whole time from the very beginning. He's written a book called Tabloid Baby, and it tells the whole story. Believe me, it really tells the whole story-the behind the scene stuff and the rough stuff that you might not expect would be told. He tells. So if you'd like to investigate Burt Kearns further, see about the book. Go to my website. There's a link right there. You can buy the book if you want as well. This is too good not to finish.
 
 [02:08:14] Art Bell:  
-Sounds like the crack of lightning and thunder over the Survivor people. Some of the rainstorms I've been going through lately. We're talking about reality television, and we're talking about tabloid television, and we're doing it with somebody who knows what he's talking about. Burt Kearns. Burt, welcome back.
+Sounds like the crack of lightning and thunder over the Survivor people. Some of the rainstorms they've been going through lately. We're talking about reality television, and we're talking about tabloid television, and we're doing it with somebody who knows what he's talking about. Burt Kearns. Burt, welcome back.
 
 [02:09:00] Burt Kearns:  
 Thanks, good to be back.
@@ -2079,7 +2079,7 @@ And so I'm really looking forward to it, remembering my misery. And believe it o
 That's great.
 
 [02:09:42] Art Bell:  
-Yeah, that's the truth. All right, we've got lots of people with questions, so here we go. First time caller line, you're on the air with Burt Kearns. Good morning.
+Yeah, that's the truth. All right, we've got lots of people with questions, so here we go. First-time caller line, you're on the air with Burt Kearns. Good morning.
 
 [02:09:51] Caller 7:  
 Hi, Burt. Hi, Art.
@@ -2127,7 +2127,7 @@ And what tabloid television did was bring back stories from America. You know, i
 And you think at some point, in other words, is it going to just keep going in a linear fashion, getting wilder and wilder, or is there going to be a turnaround point? And how far down the road is that?
 
 [02:13:51] Burt Kearns:  
-Well, I think the back there are always times of backlash. We've had that backlash before. We had that backlash against tabloid TV when you know when people started running away from the term tabloid, while at the same time embracing it. As the networks embraced it, they would say, you know, we're not tabloid. The same things that happen with reality shows here you're gonna reach the glut. You're gonna-they're gonna run out of compelling ideas. I mean, we have a few shows that are great television shows. There's a lot of imitators out there. A lot of them are titillating. A lot of them are darn good examples of television. But there's going to come come to the point where somebody's going to get hurt, or even worse in television terms, they're going to stop rating.
+Well, I think the back there are always times of backlash. We've had that backlash before. We had that backlash against tabloid TV when you know when people started running away from the term tabloid, while at the same time embracing it. As the networks embraced it, they would say, you know, we're not tabloid. The same things that happen with reality shows here you're gonna reach the glut. You're gonna-they're gonna run out of compelling ideas. I mean, we have a few shows that are great television shows. There's a lot of imitators out there. A lot of them are titillating. A lot of them are darn good examples of television. But there's going to come to the point where somebody's going to get hurt, or even worse in television terms, they're going to stop rating.
 
 [02:14:34] Art Bell:  
 Yeah, that's right. If the ratings go down, that's probably. If the ratings go up when somebody gets hurt, we're in trouble, aren't we?
@@ -2136,7 +2136,7 @@ Yeah, that's right. If the ratings go down, that's probably. If the ratings go u
 Right.
 
 [02:14:43] Art Bell:  
-Yeah, and
+Yeah, and-
 
 [02:14:44] Burt Kearns:  
 They. Although the ratings probably really went up for Survivor tonight.
@@ -2157,13 +2157,13 @@ Hello. Hi, I'm Dolores from KFAR, and.
 That's way up in Fairbanks, Alaska.
 
 [02:15:01] Caller 8 (Dolores):  
-Yes, it is, and I'm also the spokesperson for the American Refugee. Right, currently we're dealing with heart, but I do have something to say about this subject. As a person who doesn't get on the internet and lives a pretty secluded life, and I have a little bit different perspective, I think than what y'all have been talking about.
+Yes, it is, and I'm also the spokesperson for the American Refugee. Right, currently we're dealing with HAARP, but I do have something to say about this subject. As a person who doesn't get on the internet and lives a pretty secluded life, and I have a little bit different perspective, I think than what y'all have been talking about.
 
 [02:15:29] Art Bell:  
 What is yours?
 
 [02:15:30] Caller 8 (Dolores):  
-Well, the thing about it is, I can see where this kid end up being more abusive than what you've been talking about. I mean, the American public has like a craving to see people injured or hurt or murdered.
+Well, the thing about it is, I can see where this could end up being more abusive than what you've been talking about. I mean, the American public has like a craving to see people injured or hurt or murdered.
 
 [02:15:49] Art Bell:  
 Absolutely.
@@ -2196,7 +2196,7 @@ I guess he must be retired because I can't imagine he has any time left to actua
 You call him sheriff? That's right. Okay, I know who you mean.
 
 [02:16:40] Art Bell:  
-Yeah, and he's just everywhere now. Yeah. And these shows are full of. For an hour, you get car chases, police chases, and you see some of the most horrendous crashes where people are maimed, sometimes killed, and it's all done ostensibly. You know, we're getting the bad guys. But what's the real thing that they're selling? They're selling the car running off the road, going into a ditch, disintegrating, hitting a train, some giant explosion, people getting hurt. The ladies, right?
+Yeah, and he's just everywhere now. Yeah. And these shows are full of. For an hour, you get car chases, police chases, and you see some of the most horrendous crashes where people are maimed, sometimes killed, and it's all done ostensibly. You know, we're getting the bad guys. But what's the real thing that they're selling? They're selling the car running off the road, going into a ditch, disintegrating, hitting a train, some giant explosion, people getting hurt. The lady's right.
 
 [02:17:17] Burt Kearns:  
 Most definitely. And one thing these shows do is they desensitize you to the reality. These car crash shows, these chase shows, they add sound effects. They if you listen, every time there's a crash, it's the same clattering. It's the same sound every time a car hits.
@@ -2307,10 +2307,10 @@ I swear, I saw it. Yeah, and they actually confront them right there on camera a
 Oh my God!
 
 [02:22:02] Caller 10 (Scott):  
-Yep. So I just wondered if you'd heard anything. I couldn't find out what network it was on or anything.
+Yep. So I just wondered if you'd heard anything about it. I couldn't find out what network it was on or anything.
 
 [02:22:06] Burt Kearns:  
-I believe it's a syndicated show, and they're you know private. This is again, private investigators are able to sell that video they have for shows like that, and as well as their expertise.
+I believe it's a syndicated show, and they're, you know, private eye- this is again, private investigators are able to sell that video they have for shows like that, and as well as their expertise.
 
 [02:22:17] Caller 10 (Scott):  
 I just thought that was pretty crazy.
@@ -2367,13 +2367,13 @@ Well, isn't tabloid TV and reality TV always walking that fine line between the 
 It always was because we were always going for those stories that were right on the edge. We were going for the stories that had all those classic elements, stories that really you know came from the heart but aimed for the gut. And of course you're going to walk that edge because though that's where the drama is.
 
 [02:26:11] Art Bell:  
-Burt, were you ever in a situation where you had a story and the person was begging you for the sake of their lives and privacy, not to tell it.
+Burt, were you ever in a situation where you had a story and the person was begging you for the sake of their lives and privacy, not to tell it?
 
 [02:26:19] Burt Kearns:  
 Yes.
 
 [02:26:21] Art Bell:  
-And
+And?
 
 [02:26:21] Burt Kearns:  
 That in one case it was a gentleman who committed suicide when someone else ran the story.
@@ -2382,7 +2382,7 @@ That in one case it was a gentleman who committed suicide when someone else ran 
 All right, we'll find out about that in a moment. Stay right there. This seems appropriate to me. See what you think. Only in America. Actually, that's not true. It's in Europe too. It's all around the world right now. It's the craze. It's reality TV.
 
 [02:27:51] Ross Mitchell:  
-Ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:28] Art Bell:  
 It certainly is. We've got a whale of a set of photographs up on the web page for you right now. A trucker in Salt Lake City took them, and it sure looks like a portal in the sky to me. You tell me what you think. Anyway, Burt Kearns is here, and we're talking about tabloid television. His book, "Tabloid Baby," I love that name, "Tabloid Baby." You can link to it on the website right now, and you can take a look at those photos and do whatever else you want. It's all at `www.artbell.com`. Thank you once again. Here is Burt Kearns. Burt, welcome back.
@@ -2409,7 +2409,7 @@ Tonya Harding.
 Tonya Harding.
 
 [02:31:25] Art Bell:  
-Now there were some videos, and
+Now there were some videos, and-
 
 [02:31:27] Burt Kearns:  
 That and then that started something new. This bizarre era of notoriety and celebrity that we're in now, where criminals cash in on their notoriety with videotapes, with sex tapes. You look at Tonya Harding's husband. You know, sold their honeymoon. Their honeymoon video. I mean, that's quite a guy. Is enough that he sold himself to A Current Affair, sold his story there. But to do you know to do that, if you remember Divine Brown, the hooker in the Hugh Grant story, the actor who was arrested.
@@ -2454,7 +2454,7 @@ Unbelievable! Geez, yeah, I've been doing this for a while too, and there's a lo
 Oh, sure.
 
 [02:34:30] Art Bell:  
-Really, really. I mean, there are things that that you don't show. That's what I was asking at the in fact at the bottom of the hour that brings us back to that. That there was a moment when there was somebody who begged you not to show something. You had the story, you had the goods, but it would have destroyed them, and they begged you, and you did what?
+Really, really. I mean, there are things that you don't show. That's what I was asking at the in fact at the bottom of the hour that brings us back to that. That there was a moment when there was somebody who begged you not to show something. You had the story, you had the goods, but it would have destroyed them, and they begged you, and you did what?
 
 [02:34:51] Burt Kearns:  
 Well, in the I know for a fact in the case of the person from Ohio who had committed suicide after one of the shows ran, the tape our show was offered that, and we didn't want to air it because it was an example of making a victim out of the little guy, and you don't do that. It's different if you're celebrity who puts him, you know, who breaks the law, or embarrasses himself in a way that leads to criminal charges, as you know, as Rob Lowe did with the video he made with the underage girl at the Democratic convention, it's very different. You do take these on a case by case basis. Sometimes when you are in the heat of you know battle in a ratings period, you go too far, and that's well documented.
@@ -2487,7 +2487,7 @@ There's still a good market for that.
 But you know, it was kind of underground. It's getting to be mainstream now.
 
 [02:36:37] Caller 12 (Mike):  
-I know there's almost a cult following, and it's amazing how many people are still watching them. But my question for Burt is basically, you know, trying to figure out why reality TV is so successful. I can't help but think that you know Hollywood has done everything you can imagine, every kind of angle. They've told every story every kind of way, and you know, truth is actually you know stranger than fiction. And anybody that listens to Art's shows, they like the time knows that. I mean, you know, if you think about it, we can only be fooled so many times. We can only be see so many special effects, so many things. We know it's not real, and I think that's partially what's due to success. I just wonder how you feel about that, Burt.
+I know there's almost a cult following, and it's amazing how many people are still watching them. But my question for Burt is basically, you know, trying to figure out why reality TV is so successful. I can't help but think that you know Hollywood has done everything you can imagine, every kind of angle. They've told every story every kind of way, and you know, truth is actually you know stranger than fiction. And anybody that listens to Art's shows, they like the time knows that. I mean, you know, if you think about it, we can only be fooled so many times. We can only see so many special effects, so many things. We know it's not real, and I think that's partially what's due to success. I just wonder how you feel about that, Burt.
 
 [02:37:20] Burt Kearns:  
 Well, well, definitely. And some of these stories that are real, the stories that we choose to tell are the stories that contain all those classic elements of passion and revenge and lust and love and these it's funny a lot of the stories that first appeared on tabloid television went on to become films. There was a movie called American Beauty, which won the Best Picture award.
@@ -2502,7 +2502,7 @@ A few years ago, that was actually inspired by the Joey Buttafuoco Amy Fisher st
 Was it really?
 
 [02:37:52] Burt Kearns:  
-No, believe it or not, these stories do contain the elements. I mean, a tabloid story is very is a very classic story. I mean,
+No, believe it or not, these stories do contain the elements. I mean, a tabloid story is a very classic story. I mean,
 
 [02:38:01] Art Bell:  
 I didn't know that.
@@ -2622,7 +2622,7 @@ And I finally get to get control of the TV right around ten o'clock, and that's 
 Yes. Oh, Law & Order.
 
 [02:41:34] Burt Kearns:  
-But I'll tell you when I want to when I want to see my tabloid stories now, I'll turn on the Today Show. Ha ha ha ha ha ha. Because they cover those stories now. They cover them differently. They do them with live shots.
+But I'll tell you when I want to see my tabloid stories now, I'll turn on the Today Show. Ha ha ha ha ha ha. Because they cover those stories now. They cover them differently. They do them with live shots.
 
 [02:41:47] Art Bell:  
 I have comments about the Today Show that I'll refrain from making.
@@ -2631,7 +2631,7 @@ I have comments about the Today Show that I'll refrain from making.
 Yeah.
 
 [02:41:51] Art Bell:  
-Actually, they've been very good to me. But I did have one close encounter of the- Well, anyway, let's take another call. First time caller line. You're on the air with Burt Kearns.
+Actually, they've been very good to me. But I did have one close encounter of the- Well, anyway, let's take another call. First-time caller line. You're on the air with Burt Kearns.
 
 [02:42:00] Caller 14 (Andrew):  
 Hi, how you gentlemen doing?
@@ -2769,7 +2769,7 @@ That's a big book. You had a lot to talk about, didn't you?
 I had a lot to say, and it's a lot of it. It's a lot of bite-sized stories that you can pick up and pick up the book at any point, and it'll just drop you into another year in the last decade. And I did have a lot to say about my life and you know where it took me and how I wound up in tabloid television and what it did to me, and what it did to America, because I think my story is just you know a microcosm of a much larger one of what how tabloid television influenced our country and our society.
 
 [02:46:27] Art Bell:  
-It's a great book, Burt, and people can get it of course by going to my website and then going to `Amazon.com`. But I assume it's available in bookstores cross-country.
+It's a great book, Burt, and people can get it of course by going to my website and then going to `amazon.com`. But I assume it's available in bookstores across the country?
 
 [02:46:35] Burt Kearns:  
 It's available in bookstores and it's available through the website `tabloidbaby.com`, where you can get a great discount on it.
@@ -2796,7 +2796,7 @@ Good night, now. Good night, everyone.
 That's Burt Kearns, and this is a program I've been wanting to do since when I was in retirement. With so much time on my hands, my wife and I both dove into reality TV big time. We got the hook. You see the hook right there in our mouth. But we're having a lot of fun with it. All right, we'll come back and do an hour of open lines for those stations that get the final hour. And don't forget about these incredible new photographs on the website right now. `www.artbell.com`. A trucker in Salt Lake provided them, and they are wild.
 
 [02:47:59] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:49:13] Art Bell:  
 Tomorrow night, Sean David Morton, and of course his hit rate for predictions is astounding. Actually, a little scary. It's been a long time, but tomorrow night, Sean David Morton back again. Morning, everybody. This is going to be an open lines hour. There's lots and lots to talk about, so we'll get started in just a moment. Stay right where you are. All right, open lines directly ahead. Let's look quickly at what news there is. Ex-aides advised against Rich pardon. Well, that's the big news, the national news, the pardon by now ex-President of Rich and da. They advised against it. Oh well.
@@ -2831,7 +2831,7 @@ That's it, huh?
 Yeah, that's what I wanted.
 
 [02:53:19] Art Bell:  
-All right. Thank you. First time caller line, you're on the air. Hi.
+All right. Thank you. First-time caller line, you're on the air. Hi.
 
 [02:53:23] Caller 17 (Tanner):  
 Hello, Art.
@@ -2870,7 +2870,7 @@ Was Mel's Hole.
 Oh yes.
 
 [02:53:44] Caller 17 (Tanner):  
-And I'm just really curious to know if you've got any updates on that, or is there a follow up on that? Or
+And I'm just really curious to know if you've got any updates on that, or is there a follow up on that? Or-
 
 [02:53:51] Art Bell:  
 Well, before I left the air last spring, I did an interview with Mel, of Mel's Hole fame, and he gave us what was the follow-up to that point. Now, what's happened since then? I don't know because they've been running this man around like there's no tomorrow. And if they catch him, I guess there will be no tomorrow. But he's on the lam. He's on the run.
@@ -2882,7 +2882,7 @@ Is that right?
 Yep.
 
 [02:54:15] Caller 17 (Tanner):  
-Wow, interesting. So, is there any website on that, or is there any more that I can find out about that? Or
+Wow, interesting. So, is there any website on that, or is there any more that I can find out about that? Or-
 
 [02:54:22] Art Bell:  
 I would say listen right here. If you're going to hear anything about it, it'll probably be right here.
@@ -2900,7 +2900,7 @@ Oh, Art.
 Hello.
 
 [02:54:31] Caller 18:  
-Yeah, I tried to call you last night about
+Yeah, I tried to call you last night about-
 
 [02:54:33] Art Bell:  
 Your ghost story.
@@ -2924,7 +2924,7 @@ You know I'm a person who gets interested and I watch the live television shots.
 So do I. I you know I admit it,
 
 [02:54:57] Caller 18:  
-But I also get caught up into watching the human interest stories. You know, the stories that kind of tug at your heartstrings. You know, and I think I'm pretty much
+But I also get caught up into watching the human interest stories. You know, the stories that kind of tug at your heartstrings. You know, and I think I'm pretty much-
 
 [02:55:07] Art Bell:  
 Yeah. But you know that too is tragedy. I mean, it's human interest, but it's tragedy.
@@ -2945,7 +2945,7 @@ Yeah, but what percentage of human interest stories of the type you just describ
 Well, you know, I agree with you, and I agree with you with your guest on the last hour that there's a lot more of the negative that's coming out over the screen.
 
 [02:56:24] Art Bell:  
-That's because that's what people want. That's what creates the ratings, and ratings equal money. Believe me, and people complain about it all the time. Well, why do we get the good news? Well, because people don't want they don't watch the good news. They rarely watch the good news. Only if it's tied into some sort of tragedy will they watch it. You know, and I'm not blaming this on the people who produce television because that's what people want. You know, television is going to give people what they want. That's all determined by the bottom line, which is determined by ratings, which translates to money, and it's all a big circle. So that's what people want to watch. Now, I freely admit that, and so does my wife. We're both very, very interested in reality TV. Not well, yeah, actually, almost all of it. I was going to say not all of it, but we've even been watching the Island. I'm not talking about Survivor. You know the other Island. First time caller line, you're on the air. Hi.
+That's because that's what people want. That's what creates the ratings, and ratings equal money. Believe me, and people complain about it all the time. Well, why do we get the good news? Well, because people don't want they don't watch the good news. They rarely watch the good news. Only if it's tied into some sort of tragedy will they watch it. You know, and I'm not blaming this on the people who produce television because that's what people want. You know, television is going to give people what they want. That's all determined by the bottom line, which is determined by ratings, which translates to money, and it's all a big circle. So that's what people want to watch. Now, I freely admit that, and so does my wife. We're both very, very interested in reality TV. Not well, yeah, actually, almost all of it. I was going to say not all of it, but we've even been watching the Island. I'm not talking about Survivor. You know the other Island. First-time caller line, you're on the air. Hi.
 
 [02:57:35] Caller 19:  
 Hi, Art. How are you?
@@ -3008,7 +3008,7 @@ How you doing, Art?
 Fine.
 
 [02:59:26] Caller 20 (Mitch):  
-Hey. You had a couple on. It's been a while since you've had them on. That talked about energy efficient technologies.
+Hey. You had a couple on. It's been a while since you've had them on. That talked about energy-efficient technologies.
 
 [02:59:32] Art Bell:  
 Ah.
@@ -3044,7 +3044,7 @@ And so how's that working out for you?
 It's been working fine. We've been doing that for about a year now.
 
 [03:00:19] Caller 20 (Mitch):  
-So why don't you think that it's not heading into more mainstream right there, and more people are, especially with the way the energy crisis has been going here? And
+So why don't you think that it's not heading into more mainstream right there, and more people are, especially with the way the energy crisis has been going here? And-
 
 [03:00:25] Art Bell:  
 I couldn't agree more. And I would love to have some guests on the subject and talk to people about it. So the answer to your question is we're going to do it.
@@ -3068,7 +3068,7 @@ Oh,
 So I hope you understand.
 
 [03:01:18] Caller 20 (Mitch):  
-I can understand that, but yeah, I just that's a bell. I wanted to ask you about is you know I just you know the
+I can understand that, but yeah, I just that's a bell. I wanted to ask you about is you know I just you know the-
 
 [03:01:24] Art Bell:  
 No, we're going to do a show on it.
@@ -3242,7 +3242,7 @@ Oh yes. Oh, you sound different on the air. My name is Marcy, and I'm from San D
 Oh yes.
 
 [03:07:31] Caller 24 (Marcy):  
-And my mouth dropped open about a foot when they talked about the rotation that that could bend time because I had a strange thing that happened to me. I go to a club and I exercise, but I had been thinking a few years ago that I should start doing a little exercise at home. So I happened to pick up a book in the bookstore. It was called Fountain of Youth, and I thought, oh, I guess it's another book about supplements or vegetables. And when I started reading it made such huge claims for some exercises, and these exercises were pretty simple and similar to what I do at my gym. But the first exercise was they said you put your arms out straight and you whirl around to the left 21 times?
+And my mouth dropped open about a foot when they talked about the rotation that could bend time because I had a strange thing that happened to me. I go to a club and I exercise, but I had been thinking a few years ago that I should start doing a little exercise at home. So I happened to pick up a book in the bookstore. It was called Fountain of Youth, and I thought, oh, I guess it's another book about supplements or vegetables. And when I started reading it made such huge claims for some exercises, and these exercises were pretty simple and similar to what I do at my gym. But the first exercise was they said you put your arms out straight and you whirl around to the left 21 times?
 
 [03:08:21] Art Bell:  
 Now let me guess. You whirled around and you traveled in time, right?
@@ -3260,7 +3260,7 @@ Okay.
 All right. Stay right there.
 
 [03:09:47] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:10:22] Art Bell:  
 Well, good morning, everybody. I've been doing the show the last couple of nights with a temperature still running about a hundred degrees right now, a little better than a hundred degrees, and it's kind of interesting doing a radio program with the temperature. There's a certain sense of unreality that settles in on one as you try to do a show with the temperature. Puts you, it's a whole different reality, actually. I've never really endeavored to do this before. I've done it a couple times in my career, but the last couple nights I've just been going ahead and doing it, you know, with the temperature, and you see things a little differently with the temperature. All right, we've got another half hour ahead of on-screen calls. Whatever it is you want to talk about is fair game, and we were talking about talking to this nice lady about her exercise, and it called for twirling around how many times?
@@ -3317,7 +3317,7 @@ Yes, of course.
 All right, I just want to know that you love us. Okay, I'll let you go. Bye bye.
 
 [03:13:03] Art Bell:  
-You bet. Bye. Yeah, of course I missed it. Now this is interesting. I mean, there's a lady who's honestly telling us, and I believe her. Or maybe it's because she believes it, but she's twirling 21 times to the left, and she's getting rid of her gray hair. Well, that's enough to make you want to try it, huh? I couldn't twirl with these headphones on, or I'd give it a shot. You could hear me fall down. First time caller line, you're on the air.
+You bet. Bye. Yeah, of course I missed it. Now this is interesting. I mean, there's a lady who's honestly telling us, and I believe her. Or maybe it's because she believes it, but she's twirling 21 times to the left, and she's getting rid of her gray hair. Well, that's enough to make you want to try it, huh? I couldn't twirl with these headphones on, or I'd give it a shot. You could hear me fall down. First-time caller line, you're on the air.
 
 [03:13:29] Caller 25:  
 Good evening, Art, or good morning. Excuse me. Good morning. Got a question for you. When did you leave Amarillo?
@@ -3413,10 +3413,10 @@ Yeah, really, really had a rough day in Japan, didn't they?
 Well, what happened is that two days ago, they have now lost all the assets that they've accrued during the 1980s are now all gone. And I just got off. Well, it just ended a couple hours ago. The latest session. These guys are down like the 1220 level. It's just incredible. So I was just kind of wondering if you obviously you just answered it. You said yeah,
 
 [03:16:04] Art Bell:  
-Yeah, yeah. The answer is absolutely yes, and I'm following it very closely in our own Nasdaq. And
+Yeah, yeah. The answer is absolutely yes, and I'm following it very closely in our own Nasdaq. And-
 
 [03:16:09] Caller 26:  
-Oracle just came out with after hours trading today and said we're not going to make it. Their stocks just went down like four bucks right at that right at the moment they admitted. I think it could be a rough day tomorrow, but I don't see this thing being a soft landing at all. I you know this is effect. This is worldwide now.
+Oracle just came out with after-hours trading today and said we're not going to make it. Their stocks just went down like $4 right at that- right at the moment they admitted. I think it could be a rough day tomorrow, but I don't see this thing being a soft landing at all. I you know this is effect. This is worldwide now.
 
 [03:16:29] Art Bell:  
 Well,
@@ -3530,7 +3530,7 @@ My jaw. I didn't know my jaw could drop twice in one night.
 There you are, surprise, surprise. The website doesn't even know about that yet.
 
 [03:21:06] Caller 28 (Ziki):  
-If you, yeah, if you could get Christo in the future, you know, he's. I know a lot of people have called in over the past, you know, year or so, asking for that particular gentleman, and he was a. I mean, I bought the tape and of the archives, and he was just a fabulous guest. I thought he was very knowledgeable, and you know, when you have some time in the future, after some time goes by, you know, Chris Conrad, if you get him on the Rolodex, look him up.
+If you, yeah, if you could get Chris, though, in the future, you know, he's. I know a lot of people have called in over the past, you know, year or so, asking for that particular gentleman, and he was a. I mean, I bought the tape and of the archives, and he was just a fabulous guest. I thought he was very knowledgeable, and you know, when you have some time in the future, after some time goes by, you know, Chris Conrad, if you get him on the Rolodex, look him up.
 
 [03:21:29] Art Bell:  
 You got it.
@@ -3557,7 +3557,7 @@ Extinguish that radio.
 Okay. Yeah, I had a question about show you had on the a couple weeks back on, or actually a week back on the DMT.
 
 [03:22:13] Art Bell:  
-On what? On on what?
+On what? On what?
 
 [03:22:15] Caller 29:  
 On DMT, the drug.
@@ -3572,7 +3572,7 @@ Yeah, I know. And you're going to have Terence's brother on. That's amazing.
 Yes, it is. And actually, Dennis McKenna, while Terence was more or less the let's eat this and see what happens. Side of drugs, his brother, Dennis McKenna, who is more into the science of drugs, and he was down in the Amazon with Terence, and so he's got a lot he can tell us.
 
 [03:22:46] Caller 29:  
-Wow. Well, it's kind of like a left foot and a right foot there. Then
+Wow. Well, it's kind of like a left foot and a right foot there, then.
 
 [03:22:49] Art Bell:  
 That's right.
@@ -3581,7 +3581,7 @@ That's right.
 All right. Thanks for talking with you, Art. You have a great night.
 
 [03:22:53] Art Bell:  
-You too, sir. First time caller line. You're on the air. Hi.
+You too, sir. First-time caller line. You're on the air. Hi.
 
 [03:22:56] Caller 30:  
 Hi.
@@ -3677,7 +3677,7 @@ Yeah,
 And so it's kind of a it's good to get a flu vaccine in October.
 
 [03:25:36] Art Bell:  
-That's what
+That's what-
 
 [03:25:36] Caller 30:  
 I'm-
@@ -3746,7 +3746,7 @@ Okay. Because that's what I feel, and I don't. No, I just.
 You know what I did? I blindly devoted myself to what I loved, and it just came.
 
 [03:29:05] Caller 30:  
-Okay. All right. Well, see, I pay my bills being a nurse, and I basically moonlight doing everything else. But one day I'm going to be famous, Art. I don't know exactly what I'm going to do and how I'm going to get there, but
+Okay. All right. Well, see, I pay my bills being a nurse, and I basically moonlight doing everything else. But one day I'm going to be famous, Art. I don't know exactly what I'm going to do and how I'm going to get there, but-
 
 [03:29:17] Art Bell:  
 Well, you won't get there just by trying to chase fame, which, by the way, isn't so great to catch.
