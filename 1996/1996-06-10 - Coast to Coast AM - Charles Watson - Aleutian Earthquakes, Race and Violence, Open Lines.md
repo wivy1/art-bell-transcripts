@@ -1465,7 +1465,7 @@ Never been in one.
 [01:23:52] Art Bell:  
 Charles is.
 
-[01:23:53] Unknown Speaker 7:  
+[01:23:53] Caller 12:  
 Charles
 
 [01:23:53] Caller 12:  
@@ -1474,7 +1474,7 @@ Was laying in bed when that one hit St. Louis in '88, but it just kind of shook 
 [01:23:56] Art Bell:  
 Little bit. Charles is a very unusual person.
 
-[01:23:59] Unknown Speaker 8:  
+[01:23:59] Caller 12:  
 Oh,
 
 [01:23:59] Caller 12:  
@@ -2287,7 +2287,7 @@ Right. But at least they'll be able to do that to deduct the thing from charity.
 [02:03:20] Art Bell:  
 Well, I doubt they're going to get around to taxing churches at all, frankly, despite what you may have heard. Although, I think there is some constitutional basis for that argument. I don't want it to happen, but I consider it certainly possible. What a mess that would be.
 
-[02:04:29] Unknown Speaker 9:  
+[02:04:29] Unknown Speaker 7:  
 Up.
 
 [02:05:25] Art Bell:  
@@ -2665,7 +2665,7 @@ Yes,
 [02:19:43] Caller 32 (Scott):  
 And that was centered directly under underneath Coalinga, downtown Coalinga, and it was not something comparable in by any sense. I mean, no.
 
-[02:19:55] Unknown Speaker 10:  
+[02:19:55] Unknown Speaker 8:  
 Well,
 
 [02:19:56] Art Bell:  
@@ -2741,7 +2741,7 @@ But as a general rule, I believe that it is our life, your life, my life, and I 
 
 I've got more on this in a moment.
 
-[02:26:07] Unknown Speaker 11:  
+[02:26:07] Unknown Speaker 9:  
 Watson.
 
 [02:26:29] Art Bell:  
@@ -2822,7 +2822,7 @@ That's what he claims. Yes.
 [02:34:55] Caller 35 (Gary):  
 So would that make you a farmer or rancher?
 
-[02:34:57] Unknown Speaker 12:  
+[02:34:57] Unknown Speaker 10:  
 Ha ha.
 
 [02:34:58] Art Bell:  
@@ -2932,7 +2932,7 @@ Well, because
 [02:39:42] Caller 36:  
 We're afraid of the beef.
 
-[02:39:43] Unknown Speaker 13:  
+[02:39:43] Unknown Speaker 11:  
 Thank
 
 [02:39:45] Art Bell:  
