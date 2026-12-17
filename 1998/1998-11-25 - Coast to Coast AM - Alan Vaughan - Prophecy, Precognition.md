@@ -1210,13 +1210,13 @@ Or off the San Andreas Fault.
 That is the big one, all right.
 
 [01:37:02] Alan Vaughan:  
-Yeah, so I mean, I don't feel there's a need to panic about it, but now as to the exact date, I'm not sure. I felt initially it would be like in the early part of the year. Where coincidentally, I'm going to be going on this inter voyage, this Caribbean cruise, from February 28 through March the 7th.
+Yeah, so I mean, I don't feel there's a need to panic about it, but now as to the exact date, I'm not sure. I felt initially it would be like in the early part of the year. Where coincidentally, I'm going to be going on this Inner Voyage, this Caribbean cruise, from February 28 through March the 7th.
 
 [01:37:25] Art Bell:  
 So you're getting out of Dodge.
 
 [01:37:27] Alan Vaughan:  
-Well, I mean, this was arranged by the intervoyage people. It might be happening then, though a friend who talks with my spirit guide, Li Sung, says that Li Sung talked to one of his advisors. He said, " Oh no, it's going to happen in December. December nineteenth or something." So we'll see. I'm actually going to wait until December next month and then take another look at this whole thing to see what details I can.
+Well, I mean, this was arranged by the Inner Voyage people. It might be happening then, though a friend who talks with my spirit guide, Li Sung, says that Li Sung talked to one of his advisors. He said, " Oh no, it's going to happen in December. December nineteenth or something." So we'll see. I'm actually going to wait until December next month and then take another look at this whole thing to see what details I can.
 
 [01:37:59] Art Bell:  
 When you say take another look, do you go into a state of meditation to achieve that?
