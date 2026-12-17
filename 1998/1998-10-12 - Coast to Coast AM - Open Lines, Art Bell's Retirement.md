@@ -19,7 +19,7 @@ Hey, I just had one thing I wanted to put out to your listeners out there as a s
 I don't know.
 
 [00:00:39] Caller 1:  
-Old book by Colin Watson back in the '70s, but it's the best reference book for the whole thing you deal with, and the other thing, the guy you had on-
+Old book by Colin Wilson back in the '70s, but it's the best reference book for the whole thing you deal with, and the other thing, the guy you had on-
 
 [00:00:49] Art Bell:  
 You didn't name the book.
@@ -64,7 +64,7 @@ No.
 Okay. The Dancing Wu Li Masters. Now he, I believe, is a professor. Was a professor out at Berkeley. And this book, this was years ago. I read this. I haven't been in the subject matter for years. It's really - you brought me back to it. He sort of came to the conclusion. I don't believe he was actually a physics professor. But this is a layman's book on the concept that physics can today, even or at that point, proves that there not only is a fourth dimension, but that really anything is possible.
 
 [00:02:10] Art Bell:  
-All right. Well, I don't think there's been actual proof of it yet, and I think that the reference to other dimensions is generally made by people of the caliber of Dr. Michio Kaku, and it - you've got to remember - these are theoretical physicists, not that there is any specific proof, but that these are theories. And I'm not familiar with any absolute proof that there is such a thing as any dimension beyond the third. If you ask my personal point of view, I would have to say I believe there is. Well, for those of you who leave us at this hour, goodbye.
+All right. Well, I don't think there's been actual proof of it yet, and I think that the reference to other dimensions is generally made by people of the caliber of Dr. Michio Kaku. And yet you've got to remember, these are theoretical physicists, not that there is any specific proof, but that these are theories. And I'm not familiar with any absolute proof that there is such a thing as any dimension beyond the third. If you ask my personal point of view, I would have to say I believe there is. Well, for those of you who leave us at this hour, goodbye.
 
 [00:07:38] Ross Mitchell:  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -223,7 +223,7 @@ I don't remember it off my hand.
 Yeah, I don't. I don't either.
 
 [00:12:42] Caller 2:  
-But I'm - okay. Well-
+But I'm - okay. Well, I don't-
 
 [00:12:44] Art Bell:  
 I know he has a newsletter.
@@ -831,7 +831,7 @@ Two brief things earlier about the pizza boy with his little mind trick that he 
 Oh yeah.
 
 [00:51:15] Caller 9 (Stephen):  
-I wouldn't bring it up except for I see this all the time, and what it is is simply a trick of resetting the context on a person, where the idea is to draw you into the storyline or some aspect of it.
+I wouldn't bring it up except for I see this all the time, and what it is, is it's simply a trick of resetting the context on a person, where the idea is to draw you into the storyline or some aspect of it.
 
 [00:51:26] Art Bell:  
 Right, that's right.
