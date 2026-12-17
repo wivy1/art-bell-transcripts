@@ -2072,7 +2072,13 @@ Turn your radio off, please.
 Yes, I will.
 
 [02:41:06] Art Bell:  
-Okay. Please. Thank you. Hello. Hello. Yes.
+Okay. Please. Thank you.
+
+[02:41:11] Caller 27:  
+Hello? Hello?
+
+[02:41:13] Art Bell:  
+Yes.
 
 [02:41:13] Caller 27:  
 Am I speaking to Art Bell?
