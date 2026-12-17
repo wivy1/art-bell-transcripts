@@ -650,7 +650,7 @@ Yeah.
 [00:42:00] Art Bell:  
 All right. Let me give the East of the Rockies line, the only one that I have not given. In addition, let me repeat my World Wide Web address. A picture of the Roswell debris, or whatever it is, the alleged debris, is up there. A pretty good, high quality scan. The Richard Holman photos and so much more. It's simply on the web at www.artbell.com. That's www. artbell. No spaces in there. That's a r t b e l l. com. Take a look. It's all up there.
 
-Now, East of the Rockies. That is the only number not given out by our little number tape. It is 1-800-825-5033. That's one, eight hundred, eight two five five zero three three. My guest is Joy Gilbert, and Joy, if you're ready, here it comes. All right. All right. On the first time caller line, you're on the air with Joy Gilbert. Good evening. Hello. Hello. Turn your radio off. Call us toll free at 1-800-618-8255.
+Now, East of the Rockies. That is the only number not given out by our little number tape. It is 1-800-825-5033. That's 1-800-825-5033. My guest is Joy Gilbert, and Joy, if you're ready, here it comes. All right. All right. On the first time caller line, you're on the air with Joy Gilbert. Good evening. Hello. Hello. Turn your radio off. Call us toll free at 1-800-618-8255.
 
 [00:43:12] Art Bell:  
 No, no, no. Don't give us your last name, please.

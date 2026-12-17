@@ -1001,7 +1001,7 @@ Yeah.
 Correct.
 
 [01:20:59] Art Bell:  
-All right, listen, sir. I have got to run. I'm at the top of the hour. I appreciate your input. I will continue to hold this line open for Montana. That's one eight hundred six one eight eight two five five. I'm Art Bell.
+All right, listen, sir. I have got to run. I'm at the top of the hour. I appreciate your input. I will continue to hold this line open for Montana. That's 1-800-618-8255. I'm Art Bell.
 
 [01:21:49] Art Bell:  
 This is the music of Cusco. You know, it really reminds me. This piece, particularly called Montezuma, reminds me of the Moody Blues back in the days when they were accompanied by a full orchestra. Do you remember that? Ah, those were the days. West of the Rockies, you're on the air. Hello.

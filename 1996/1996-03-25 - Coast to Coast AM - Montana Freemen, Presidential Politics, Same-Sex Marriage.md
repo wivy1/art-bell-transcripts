@@ -389,7 +389,7 @@ That's me.
 Yeah. What is your your east or west of the Rockies line?
 
 [00:51:18] Art Bell:  
-It's one eight hundred six one eight eight two five five.
+It's 1-800-618-8255.
 
 [00:51:23] Caller 7:  
 Okay, I dialed six one five and I got a porn line.
