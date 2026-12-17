@@ -100,10 +100,10 @@ Yes, but you know, if you're in a car accident and you're in a lonely road and y
 Your
 
 [00:14:01] Michio Kaku:  
-Your clothes will locate
+Your clothes will locate your body.
 
 [00:14:03] Art Bell:  
-Your body. Your clothes will monitor your vitals.
+Your clothes will monitor your vitals?
 
 [00:14:05] Michio Kaku:  
 That's right. Your clothes will monitor your heartbeat, your pulse, and if you are unconscious, will automatically call the police and alert them to your location. Will locate your position of your body by global positioning satellites to within 20 feet.
