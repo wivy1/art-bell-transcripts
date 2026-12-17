@@ -1759,7 +1759,7 @@ Yeah, and also a couple weeks ago, you had somebody call and talk about supposed
 Yep.
 
 [01:29:06] Caller 26 (Tony):  
-Okay, I think I know where I could lend some credence to that. You you know how a gyro is circular or elliptical?
+Okay, I think I know where I could lend some credence to that. You know how a gyro is circular or elliptical?
 
 [01:29:15] Art Bell:  
 Ah, yes.
@@ -1777,10 +1777,10 @@ It shows the wings go in an oval direction.
 Right.
 
 [01:29:33] Caller 26 (Tony):  
-Okay. The these are oval gyros. They throw the weight in a instead of centralizing the weight in all equally different directions, it throws it in one direction, and thereby it it can counter gravity.
+Okay. These are oval gyros. They throw the weight in a instead of centralizing the weight in all equally different directions, it throws it in one direction, and thereby it can counter gravity.
 
 [01:29:53] Caller 26 (Tony):  
-Well, it's the most inexpensive anti gravity.
+Well, it's the most inexpensive anti-gravity.
 
 [01:29:58] Art Bell:  
 Well, yeah, but I mean, what are its uses? I mean, for example, could you put it in my Geo Metro?
@@ -1789,10 +1789,10 @@ Well, yeah, but I mean, what are its uses? I mean, for example, could you put it
 Well, you could put it in that guy's UFO. That's where is he?
 
 [01:30:07] Art Bell:  
-Well, if you could put it in Al's UFO, you could put a spaceship Al. You could put it in my Geo.
+Well, if you could put it in Al's UFO, you could put a- Spaceship Al. You could put it in my Geo.
 
 [01:30:11] Caller 26 (Tony):  
-Right. Well, you. Well, I don't know about your Geo because it's already equipped. But
+Right. Well, you. Well, I don't know about your Geo because it's already equipped. But-
 
 [01:30:16] Art Bell:  
 Yeah, but I mean, you pull the engine.
@@ -1804,7 +1804,7 @@ That's true, but it's still you. You'd have to, you know, you'd have to retrofit
 I'm willing to try. I mean, if you've got something that'll work.
 
 [01:30:28] Caller 26 (Tony):  
-Hey, if you want to read that prediction twenty-eight back over, it'll verify what.
+Hey, if you want to read that prediction 28 back over, it'll verify what-
 
 [01:30:35] Art Bell:  
 Too late, sir. It's sealed in the vault.
@@ -1819,7 +1819,7 @@ Right.
 I was the first one.
 
 [01:30:39] Art Bell:  
-All right. Thank you. It is true. There are there there's a whole bunch of asteroids out there. I'll tell you more about that. I read that last hour, and apparently they've they have changed their orbits. Some scientists are saying may be on Earth-crossing orbits. Now that doesn't mean they're going to hit Earth. It means if the Earth is in the wrong place at the right time, it could happen. You know, NBC's got a new movie called Asteroid. It's coming out in February. I'm getting a little sick of life imitating art. How about the rest of you? West of the Rockies, you're on the air. Hi.
+All right. Thank you. It is true. There's a whole bunch of asteroids out there. I'll tell you more about that. I read that last hour, and apparently they have changed their orbits. Some, scientists are saying, may be on Earth-crossing orbits. Now that doesn't mean they're going to hit Earth. It means if the Earth is in the wrong place at the right time, it could happen. You know, NBC's got a new movie called Asteroid. It's coming out in February. I'm getting a little sick of life imitating art. How about the rest of you? West of the Rockies, you're on the air. Hi.
 
 [01:31:26] Caller 27 (Dennis):  
 Hello.
@@ -1846,16 +1846,16 @@ Hi, Art.
 Hello.
 
 [01:31:44] Caller 28:  
-You can turn me off all you want, but I'm still here. Well,
+You can turn me off all you want, but I'm still here.
 
 [01:31:49] Art Bell:  
-That's that's true of me too. I mean, people turn me off all the time, but I'm still here.
+Well, that's true of me too. I mean, people turn me off all the time, but I'm still here.
 
 [01:31:53] Caller 28:  
-Right. So we're back where we began. Oh,
+Right. So we're back where we began.
 
 [01:31:58] Art Bell:  
-You were you called already, didn't you?
+Oh, you were- you called already, didn't you?
 
 [01:32:00] Caller 28:  
 Yes, I did.
@@ -1882,19 +1882,25 @@ He had a program that he had done, and he was talking about the flooding in Wash
 Yes.
 
 [01:32:30] Caller 29 (William):  
-And I kind of think this might be kind of falling into that format, kind of a preliminary of what that might be coming coming together there.
+And I kind of think this might be kind of falling into that format, kind of a preliminary of what that might be coming together there.
 
 [01:32:42] Art Bell:  
 Well, it could be. You're saying it may be one of his predictions coming true.
 
 [01:32:46] Caller 29 (William):  
-Well, very much so. Yeah. Okay. With Hale-Bopp coming around again, like it's supposed to, it could be like a preliminary coming in into it or leading up to it.
+Well, very much so. Yeah.
+
+[01:32:48] Art Bell:  
+Okay.
+
+[01:32:48] Caller 29 (William):  
+With Hale-Bopp coming around again, like it's supposed to, it could be like a preliminary coming into it or leading up to it.
 
 [01:32:55] Art Bell:  
 Could be.
 
 [01:32:57] Caller 29 (William):  
-So that's that's basically all I had to say about it.
+So that's basically all I had to say about it.
 
 [01:32:59] Art Bell:  
 All right. Basically, thank you and have a good morning. East of the Rockies, you're on the air.
@@ -1920,8 +1926,11 @@ Yes.
 [01:33:18] Caller 30 (Val):  
 And I'm hearing you on 1500 KSTP in Saint Paul, Minneapolis, Minnesota.
 
-[01:33:25] Art Bell:  
-Do the wild thing. It's 702-727-1295. That's all right. I had to eliminate it. You hit touch tones and we knock them out, sir.
+[01:33:25] Art Bell (recording):  
+Do the wild thing. It's 702-727-1295.
+
+[01:33:30] Art Bell:  
+That's all right. I had to eliminate it. You hit touch tones and we knock them out, sir.
 
 [01:33:34] Caller 30 (Val):  
 Yeah, I know. I just pressed the button by accident.
@@ -1930,43 +1939,85 @@ Yeah, I know. I just pressed the button by accident.
 Okay, don't do that.
 
 [01:33:37] Caller 30 (Val):  
-Okay. The question I want to ask you: Is there a radio station in my area of Winnipeg, Manitoba, that carries the whole program instead of like St. Paul goes to five thirty in the morning, and that's all. They don't go to six o'clock.
+Okay. The question I want to ask you: Is there a radio station in my area of Winnipeg, Manitoba, that carries the whole program instead of like St. Paul goes to 5:30 in the morning, and that's all. They don't go to six o'clock.
 
 [01:33:58] Art Bell:  
-You know, I really can't answer that offhand. Winnipeg, Manitoba. I I I just I can't answer that right now. Okay. I think there may be something up there, but I'm not sure what.
+You know, I really can't answer that offhand. Winnipeg, Manitoba. I just- I can't answer that right now. Okay. I think there may be something up there, but I'm not sure what.
 
 [01:34:16] Caller 30 (Val):  
-Okay, because like I'd just like to to hear the whole program. Like I hear it on Friday night, Saturday morning, the whole program. But I'm wondering now. I I I could make a prediction, but I know we have passed the prediction date, but I hope and predict that in March, between March and June, you'll have a short wave station that I can hear the whole program on. Anyways,
+Okay, because like I'd just like to hear the whole program. Like I hear it on Friday night, Saturday morning, the whole program. But I'm wondering now. I could make a prediction, but I know we have passed the prediction date, but I hope and predict that in March, between March and June, you'll have a shortwave station that I can hear the whole program on. Anyways,
 
 [01:34:39] Art Bell:  
-I wouldn't. I wouldn't bet on that. No. And there are a number of reasons for that. We were moving toward the idea of going on short wave, but frankly, technology has moved on, sir. And to get coverage in foreign lands, there are better ways to go about it. Okay. And we're moving toward that direction. Yes. You know, that's by satellite and direct satellite distribution and all that sort of thing. It's a more effective way of doing what we want to do.
+I wouldn't. I wouldn't bet on that.
+
+[01:34:43] Caller 30 (Val):  
+No?
+
+[01:34:43] Art Bell:  
+And there are a number of reasons for that. We were moving toward the idea of going on shortwave, but frankly, technology has moved on, sir. And to get coverage in foreign lands, there are better ways to go about it. Okay. And we're moving toward that direction.
+
+[01:35:00] Caller 30 (Val):  
+Yes.
+
+[01:35:01] Art Bell:  
+You know, that's by satellite and direct satellite distribution and all that sort of thing. It's a more effective way of doing what we want to do.
 
 [01:35:09] Caller 30 (Val):  
 Mm-hmm. Okay. Now the third question is: When are you going to have a station come to carry. Will there be a local station in the future in Winnipeg, Manitoba, to carry your entire program?
 
 [01:35:23] Art Bell:  
-Well, I'll tell you what you do. Okay. You you you figure out a good talk station, pick one in in Winnipeg, Manitoba area, and call them up and request them to call our network. Mm-hmm. That's the way to get that done, and I will be glad to give you that phone number. Would you like it?
+Well, I'll tell you what you do. Okay. You figure out a good talk station, pick one in Winnipeg, Manitoba area, and call them up and request them to call our network. Mm-hmm. That's the way to get that done, and I will be glad to give you that phone number. Would you like it?
 
 [01:35:42] Caller 30 (Val):  
 Yes, please.
 
 [01:35:43] Art Bell:  
-It's area code five four one. Yes. Six six four. Six six four. Eight eight two nine. Eight four two nine. Eight eight two nine. Yes. And you want to ask for somebody in the affiliate relations department. Okay.
+It's area code 541.
 
-[01:36:02] Caller 30 (Val):  
-Five one four. Is that five
-
-[01:36:03] Art Bell:  
-One? No, no, no, no. Five four one. Five four one. You dyslexic thing, you. Ah. Five four one six six four eight eight eight two nine.
-
-[01:36:12] Caller 30 (Val):  
+[01:35:47] Caller 30 (Val):  
 Yes.
 
+[01:35:47] Art Bell:  
+664.
+
+[01:35:49] Caller 30 (Val):  
+664.
+
+[01:35:50] Art Bell:  
+8829.
+
+[01:35:52] Caller 30 (Val):  
+8429.
+
+[01:35:53] Art Bell:  
+8829.
+
+[01:35:55] Caller 30 (Val):  
+Yes.
+
+[01:35:55] Art Bell:  
+And you want to ask for somebody in the affiliate relations department.
+
+[01:36:02] Caller 30 (Val):  
+Okay. 514. Is that five one?
+
+[01:36:03] Art Bell:  
+No, no, no, no. 541.
+
+[01:36:05] Caller 30 (Val):  
+541.
+
+[01:36:06] Art Bell:  
+You dyslexic thing, you. Ah. Five four one six six four eight eight eight two nine.
+
+[01:36:12] Caller 30 (Val):  
+Yes. All right. Okay. Thank you very much.
+
 [01:36:13] Art Bell:  
-All right. Okay. Thank you very much. You bet. Take care. And that's the way to get that done. A wild card line. You're on the air. Hi.
+You bet. Take care. And that's the way to get that done. A wild card line. You're on the air. Hi.
 
 [01:36:22] Caller 31:  
-Take you a message in California.
+KQMS, Redding, California.
 
 [01:36:24] Art Bell:  
 Oh, here she is.
@@ -2029,7 +2080,7 @@ And you know, you know how I got it.
 How?
 
 [01:37:39] Art Bell:  
-They saw my appearance on Dark Skies where I I played William Paley, and they liked it so much they invited me.
+They saw my appearance on Dark Skies where I played William Paley, and they liked it so much they invited me.
 
 [01:37:44] Caller 31:  
 Wow! And of course you joined.
@@ -2065,7 +2116,7 @@ Yeah.
 Hey, you know, if men can have more than one wife, or you know, possibly, I want women to have more than one husband.
 
 [01:38:17] Art Bell:  
-Oh well, it would it would be in this day of equal rights a given.
+Oh well, it would be in this day of equal rights a given.
 
 [01:38:21] Caller 31:  
 That's right. I'd send all mine out to work.
@@ -2107,7 +2158,7 @@ Very sad, actually.
 Yeah. Well, okay. Just so long as you know who's really wearing the pants in the world.
 
 [01:39:08] Art Bell:  
-Yeah. All right. Thanks. I I have known that for a long time. You can see it. Women giving each other a knowing nod, a little smile at the corner of the mouth, a quick wink of the eye when when they don't think men are watching. Oh no, I know. I know. I know, and they know that I know. It's actually very dangerous for me. East of the Rockies, you're on the air. Hello.
+Yeah. All right. Thanks. I have known that for a long time. You can see it. Women giving each other a knowing nod, a little smile at the corner of the mouth, a quick wink of the eye when they don't think men are watching. Oh no, I know. I know. I know, and they know that I know. It's actually very dangerous for me. East of the Rockies, you're on the air. Hello.
 
 [01:39:36] Caller 32 (Frank):  
 Yeah. This is Frank from Missouri.
@@ -2128,10 +2179,10 @@ Yeah, I was calling a couple three things there tonight. One, you had Joyce Rile
 That's correct.
 
 [01:39:53] Caller 32 (Frank):  
-And she had been talking about that Title Fifty in the U.S. Code Annotated.
+And she had been talking about that Title 50 in the U.S. Code Annotated.
 
 [01:39:58] Art Bell:  
-That's right. And and so we we dug it up and put it on the web page so everybody could see it.
+That's right. And so we dug it up and put it on the web page so everybody could see it.
 
 [01:40:04] Caller 32 (Frank):  
 Yeah, we were able to get it off your web page, but we did a little further research on it. Tried to get a hold of some of the universities that teach law.
@@ -2164,10 +2215,10 @@ Yeah, yeah. The other thing I was going to mention, you were talking about the m
 Yes.
 
 [01:40:38] Caller 32 (Frank):  
-And they had the reason that law came into effect in the United States was because of the Mormons. Back in the 1800s, when they first started up, they were taking multiple wives, and until that time, there was nobody
+And they had the reason that law came into effect in the United States was because of the Mormons. Back in the 1800s, when they first started up, they were taking multiple wives, and until that time, there was-
 
 [01:40:54] Art Bell:  
-Seems to really have it straight because some other guy called and said, "No, it's banks."
+Nobody seems to really have it straight because some other guy called and said, "No, it's banks."
 
 [01:40:59] Caller 32 (Frank):  
 Nah. It was the reason it came into effect was because they wanted to have some kind of a legal hold over the Mormons, and that's when it first came into effect in the United States.
@@ -2176,28 +2227,28 @@ Nah. It was the reason it came into effect was because they wanted to have some 
 Listen, since I'm joining the Trilateral Commission, what do you think that I should push for?
 
 [01:41:16] Caller 32 (Frank):  
-Oh, well, probably have the UN go ahead and just you know let their soldiers out of those bases around the United States. Now they're been cooped up for all this time. You know they need to get out and stretch a little bit.
+Oh, well, probably have the UN go ahead and just you know let their soldiers out of those bases around the United States. Now they've been cooped up for all this time. You know they need to get out and stretch a little bit.
 
 [01:41:27] Art Bell:  
-More R and R time for. Yeah, get
+More R and R time for-
 
 [01:41:29] Caller 32 (Frank):  
-Out and let you know, get some, get some, able to see some of the country. They've been cooped up on all those bases for so long. You know they need to get out.
+Yeah, get out and let you know, get some, able to see some of the country. They've been cooped up on all those bases for so long. You know they need to get out.
 
 [01:41:36] Art Bell:  
-So let's see a few of those blue helmets out out in the cities.
+So let's see a few of those blue helmets out in the cities.
 
 [01:41:39] Caller 32 (Frank):  
 Sure. Yeah.
 
 [01:41:40] Art Bell:  
-All right. Sounds like a good mission to me. Thank you. I'll bring it up at the next meet. Call us toll free at 1-800-618-8255. Robert, you've made the first mistake. You can't use your last name on the air.
+All right. Sounds like a good mission to me. Thank you. I'll bring it up at the next meeting. Call us toll free at 1-800-618-8255. Robert, you've made the first mistake. You can't use your last name on the air.
 
 [01:41:56] Caller 33 (Robert):  
 That is not my last name. This is just a different name.
 
 [01:41:59] Art Bell:  
-Well, I I can't put it on there anyway. Just give me a first name, Robert. Robert.
+Well, I can't put it on there anyway. Just give me a first name, Robert. Robert.
 
 [01:42:04] Caller 33 (Robert):  
 Robert.
@@ -2206,25 +2257,25 @@ Robert.
 All right.
 
 [01:42:06] Caller 33 (Robert):  
-I've been working and studying the the design of a an alien craft.
+I've been working and studying the design of an alien craft.
 
 [01:42:13] Art Bell:  
 Cool.
 
 [01:42:13] Caller 33 (Robert):  
-And I've understood it, and I'm understanding the the communications that they're sending.
+And I've understood it, and I'm understanding the communications that they're sending.
 
 [01:42:21] Art Bell:  
-Oh wait a wait a minute. Who's sending?
+Oh, wait a minute. Who's sending?
 
 [01:42:24] Caller 33 (Robert):  
-Well, the
+Well, the-
 
 [01:42:25] Art Bell:  
-Are you talking about the signal on nine forty?
+Are you talking about the signal on 940?
 
 [01:42:27] Caller 33 (Robert):  
-Yes, hellbot.
+Yes, Hale-Bopp.
 
 [01:42:28] Art Bell:  
 I see.
@@ -2242,10 +2293,10 @@ That way, it's.
 You know, it's like an alien's got to go scuffing across a floor with a rug on it, and then touch something to go further. No, that's primitive, man. Listen, do you want to hold on during the break here?
 
 [01:42:51] Caller 33 (Robert):  
-Sure,
+Sure.
 
 [01:42:52] Art Bell:  
-You do? All right, maybe we can stretch this out. I mean, you see, little Gray just shoving across the rug, touching the go bar, getting a shock, then going. We'll be back.
+You do? All right, maybe we can stretch this out. I mean, you see, little Gray just shuffling across the rug, touching the go bar, getting a shock, then going. We'll be back.
 
 [01:44:26] Art Bell:  
 Once again, here I am, top of the morning, everybody. It's great to be here. You know, let me tell you, I got a telescope for Christmas, and I have been salivating to use this telescope. And since Christmas, I have not had one. I mean, here I am in the desert, prime viewing country, and I have not had one day of clear skies with which to try and view even the moon. It's really depressing. I go out every few hours and I look at the sky, and it's totally cloudy out there. Totally, totally cloudy. So it's depressing. It was a plan. You'd think somebody who could get into the Trilateral Commission could get a clear night, but no. East of the Rockies, you're on the air. Hello.
@@ -2254,7 +2305,7 @@ Once again, here I am, top of the morning, everybody. It's great to be here. You
 Good morning, Art. How's the wifey?
 
 [01:45:26] Art Bell:  
-How's how's what?
+How's what?
 
 [01:45:28] Caller 34:  
 How's your wife?
@@ -2281,16 +2332,13 @@ And this has been what? Ten years ago? Five years ago?
 Oh, good five years at least, sure.
 
 [01:45:59] Caller 34:  
-Okay. I wanted to bring one last thing up, very important about these so-called carved in wood maps. at least two of them have at the upper end of the Nile, unbelievably carved an Ankh and the word Colona.
+Okay. I wanted to bring one last thing up, very important about these so-called carved in wood maps. At least two of them have at the upper end of the Nile, unbelievably carved an Ankh and the word Colona.
 
-[01:46:23] Art Bell:  
-But
-
-[01:46:25] Caller 34:  
-Very importantly, in having taken very excellent.
+[01:46:23] Caller 34:  
+But very importantly, in having taken very excellent-
 
 [01:46:29] Art Bell:  
-What is wait wait wait wait what does colona mean?
+What is- wait, wait, wait, wait. What does Colona mean?
 
 [01:46:32] Caller 34:  
 I'm going to get to that. Thank you for asking a question.
@@ -2302,19 +2350,19 @@ You're welcome.
 They have great photographers. By the way, these museums all over the world-they must get more funding. They've got fine people working on them.
 
 [01:46:48] Art Bell:  
-I'm sure they do. What does colona mean?
+I'm sure they do. What does Colona mean?
 
 [01:46:50] Caller 34:  
-Okay, the photographers taking real good photos have shown that there's a O and an N before the C or the K. In other words, onkolonat, which is a ancient Phoeno-Uralic-Ugric word, can be interpreted as channeling Canyon, the Ankh, very interesting. There's a lot more to be found.
+Okay, the photographers taking real good photos have shown that there's a O and an N before the C or the K. In other words, onkolonat, which is a ancient Finno-Uralic-Ugric word, can be interpreted as channeling Canyon, the Ankh, very interesting. There's a lot more to be found.
 
 [01:47:23] Art Bell:  
 Huh?
 
 [01:47:24] Caller 34:  
-Yeah, huh. Right. And if these so-called carved in wood maps actually come from very ancient times, you know that our numbering system was first found in caves in the Indus Valley in India about 600 before Christ. However, for some reason or other, at least one of these has carved the number three, two, three. Now that is the time of Ptolemy in Egypt.
+Yeah, huh. Right. And if these so-called carved in wood maps actually come from very ancient times, you know that our numbering system was first found in caves in the Indus Valley in India about 600 before Christ. However, for some reason or other, at least one of these has carved the number 323. Now that is the time of Ptolemy in Egypt.
 
 [01:48:01] Art Bell:  
-All right, sir. We're going to have to leave it there and get the next episode in the next call. Here, I thought it meant somebody else. First-time caller line. You're on the air.
+All right, sir. We're going to have to leave it there and get the next episode in the next call. Here, I thought it meant something else. First-time caller line. You're on the air.
 
 [01:48:12] Caller 35 (David):  
 Hi, Art. It's David from Kentucky.
@@ -2329,19 +2377,25 @@ How are you doing?
 I'm doing fine.
 
 [01:48:16] Caller 35 (David):  
-I love your show, man. Thank you. What was the guy talking about?
+I love your show, man.
+
+[01:48:17] Art Bell:  
+Thank you.
+
+[01:48:18] Caller 35 (David):  
+What was the guy talking about?
 
 [01:48:20] Art Bell:  
 I don't know. I think he knows, but I don't know.
 
 [01:48:24] Caller 35 (David):  
-Well, I got, I've got, I've got one question for you. I want to know what's your IQ?
+Well, I've got one question for you. I want to know what's your IQ?
 
 [01:48:30] Art Bell:  
-I well, it's. What
+I- well, it's- what do you think it is?
 
 [01:48:32] Caller 35 (David):  
-Do you think it is? Oh gosh, I don't know. I mean, you're very very intelligent person.
+Oh gosh, I don't know. I mean, you're a very, very intelligent person.
 
 [01:48:39] Art Bell:  
 So, warmer.
@@ -2353,16 +2407,16 @@ I guess the last time you probably checked it was
 Higher than the average room temperature.
 
 [01:48:48] Caller 35 (David):  
-Meaning of life?
+And what's the meaning of life?
 
 [01:48:50] Art Bell:  
 Ah, actually, I do know the answer to that. Women. The answer is women.
 
 [01:48:57] Caller 35 (David):  
-Well, only two good thoughts in this world, right? Women, and I guess money. And has that perfect ten? Has she ever sent you a picture of
+Well, only two good thoughts in this world, right? Women, and I guess money. And has that perfect Ten? Has she ever sent you a picture of her?
 
 [01:49:08] Art Bell:  
-Her? Oh yes.
+Oh yes.
 
 [01:49:11] Caller 35 (David):  
 And oh, she sounds great.
@@ -2380,7 +2434,7 @@ I asked her if I could put it on the web page. She said no.
 She looks as good as she sounds.
 
 [01:49:19] Art Bell:  
-Well, I'm. You know, I don't want to. I don't want to make a comment because it's. It is so. I. I have found that women, more than anything, are. You know, their looks. It's so subjective. I mean, so totally subjective. Well, anyway, you asked about the meaning of life, and that-that clearly is the meaning of life. Thank you. Women are the meaning of life. Now, if there were no women, it would not be worth living, would it? Think about that. I'm serious. Without women, life really, really would not be worth living, would it? So there you have it. All right. Moving on now, east of the Rockies, you're on the air. Hi. Hello.
+Well, I'm. You know, I don't want to. I don't want to make a comment because it's. It is so. I. I have found that women, more than anything, are. You know, their looks. It's so subjective. I mean, so totally subjective. Well, anyway, you asked about the meaning of life, and that clearly is the meaning of life. Thank you. Women are the meaning of life. Now, if there were no women, it would not be worth living, would it? Think about that. I'm serious. Without women, life really, really would not be worth living, would it? So there you have it. All right. Moving on now, east of the Rockies, you're on the air. Hi. Hello.
 
 [01:50:03] Caller 36:  
 Hello.
@@ -2446,7 +2500,7 @@ All about what, sir?
 On 940.
 
 [01:51:01] Art Bell:  
-A 940? You mean the Hail Mary signal?
+On 940? You mean the Hail Mary signal?
 
 [01:51:03] Caller 37:  
 Yeah. What exactly is that, sir?
@@ -2455,7 +2509,7 @@ Yeah. What exactly is that, sir?
 The Hail Mary signal.
 
 [01:51:06] Caller 37:  
-I can't. I found it.
+Okay, because I found it.
 
 [01:51:07] Art Bell:  
 940\.
@@ -2479,10 +2533,16 @@ Oh, has it been counting down for a long time? Has it reached zero yet and start
 No, well, no.
 
 [01:51:26] Caller 37:  
-Just that three
+Just that three hours ago.
 
 [01:51:26] Art Bell:  
-Hours ago. Did you see Independence Day, sir? yeah, I did. You did? Do you remember what happened when they got to zero?
+Did you see Independence Day, sir?
+
+[01:51:29] Caller 37:  
+Yeah, I did.
+
+[01:51:30] Art Bell:  
+You did? Do you remember what happened when they got to zero?
 
 [01:51:33] Caller 37:  
 Didn't the like the ship like?
@@ -2491,13 +2551,13 @@ Didn't the like the ship like?
 I beg your pardon?
 
 [01:51:36] Caller 37:  
-The the spaceship like blew everything up or something?
+The spaceship like blew everything up or something?
 
 [01:51:39] Art Bell:  
 Yes.
 
 [01:51:41] Caller 37:  
-So they haven't reached zero yet.
+So they haven't reached zero yet?
 
 [01:51:43] Art Bell:  
 No, I mean, is your city intact?
@@ -2536,10 +2596,10 @@ Not 940.
 Yeah, but where's it coming from? Who's putting out the signal?
 
 [01:52:09] Art Bell:  
-Well, I don't know. That's. I mean, that's a matter of for conjecture. There are those who faxed me and said it was Hail Mary.
+Well, I don't know. That's. I mean, that's a matter for conjecture. There are those who faxed me and said it was Hail Mary.
 
 [01:52:15] Caller 37:  
-Hail Mary.
+Hail Mary?
 
 [01:52:16] Art Bell:  
 Hail Mary.
@@ -2569,7 +2629,7 @@ Oh, pretty good. About yourself?
 Is that where the Gillette razor is manufactured?
 
 [01:52:39] Caller 38 (Wayne):  
-No,
+No.
 
 [01:52:40] Art Bell:  
 No, no. What is Gillette famous for?
@@ -2611,10 +2671,10 @@ Cool.
 How big is Gillette, Wyoming?
 
 [01:53:15] Caller 38 (Wayne):  
-Twenty thousand people.
+20,000 people.
 
 [01:53:17] Art Bell:  
-Twenty thousand-that's about the size of my town.
+20,000-that's about the size of my town.
 
 [01:53:19] Caller 38 (Wayne):  
 Yeah, I kind of like it that way.
@@ -2641,19 +2701,19 @@ Really?
 Relative freedom.
 
 [01:53:43] Caller 38 (Wayne):  
-I-I don't know. I think we're a little bit more free here.
+I don't know. I think we're a little bit more free here.
 
 [01:53:47] Art Bell:  
 Well, yeah. Prove it.
 
 [01:53:49] Caller 38 (Wayne):  
-Prove it.
+Prove it?
 
 [01:53:50] Art Bell:  
-Yeah. I don't know. Can you gamble in Gillette? Do you not legally? You don't have not legally. Well,
+Yeah. I don't know. Can you gamble in Gillette? Do you not legally? You don't have not legally.
 
 [01:53:57] Caller 38 (Wayne):  
-No.
+Well, no.
 
 [01:53:58] Art Bell:  
 Well, we can.
@@ -2685,7 +2745,7 @@ I don't know.
 [01:54:17] Art Bell:  
 Be honest here.
 
-[01:54:18] Art Bell:  
+[01:54:18] Caller 38 (Wayne):  
 About maybe a dozen.
 
 [01:54:20] Art Bell:  
@@ -2698,7 +2758,7 @@ How many?
 One.
 
 [01:54:24] Caller 38 (Wayne):  
-Just one big long street.
+Just one big long street?
 
 [01:54:26] Art Bell:  
 Just one traffic light.
@@ -2707,13 +2767,25 @@ Just one traffic light.
 Oh.
 
 [01:54:28] Art Bell:  
-Ah. So there you are, sir. You lose. Sorry. Plus, we have one other thing. What's that? We have county officials that move the feds out of out of the way with bulldozers here.
+Ah. So there you are, sir. You lose. Sorry. Plus, we have one other thing.
+
+[01:54:37] Caller 38 (Wayne):  
+What's that?
+
+[01:54:37] Art Bell:  
+We have county officials that move the feds out of the way with bulldozers here.
 
 [01:54:43] Caller 38 (Wayne):  
-Well, actually, we've got county officials that don't listen to anybody, and
+Well, actually, we've got county officials that don't listen to anybody, and-
 
 [01:54:47] Art Bell:  
-They don't even listen to their own constituents, right? No, no. All right. We really do have county officials that. In fact, there was a picture in the newspaper. West of the Rockies, you're on the air. Hello.
+They don't even listen to their own constituents, right?
+
+[01:54:50] Caller 38 (Wayne):  
+No, no.
+
+[01:54:52] Art Bell:  
+All right. We really do have county officials that. In fact, there was a picture in the newspaper. West of the Rockies, you're on the air. Hello.
 
 [01:55:02] Caller 39 (Tim):  
 We're having fun now, aren't we?
@@ -2749,7 +2821,7 @@ Oh.
 We were going to call you en masse and be the largest group that had ever called you while listening at the same time.
 
 [01:55:21] Art Bell:  
-The there's just one little hitch in that. We weren't live last night.
+There's just one little hitch in that. We weren't live last night.
 
 [01:55:27] Caller 39 (Tim):  
 I know. We figured that out real quick. Yeah. No, we planned ahead, but it didn't work out. So what we did was we watched the Strange Universe segment that you were on.
@@ -2779,7 +2851,7 @@ Well, sounds like fun.
 And I hear Whitley Strieber is coming to Denver, so hopefully we can get a group to go down and attend his book signing.
 
 [01:56:00] Art Bell:  
-Whitley is coming to Denver.
+Whitley is coming to Denver?
 
 [01:56:02] Caller 39 (Tim):  
 That's what I hear. He's going to have a book signing the 11th, which is the same day the chat club meets, January 11th. I see. The Saturday. So hopefully we'll get a large group down and support him and visit with him and be a great time.
@@ -2788,7 +2860,7 @@ That's what I hear. He's going to have a book signing the 11th, which is the sam
 All right.
 
 [01:56:18] Caller 39 (Tim):  
-Also, also, can you get Shirley MacLaine on as a guest this year?
+Also, can you get Shirley MacLaine on as a guest this year?
 
 [01:56:22] Art Bell:  
 I would love to get Shirley.
@@ -2809,10 +2881,10 @@ All right, my friend.
 Okay, Art. Have a good night.
 
 [01:56:37] Art Bell:  
-Thank you. Okay, let's see. East of the Rockies, you're on the air. Hi. Hello.
+Thank you. Okay, let's see. East of the Rockies, you're on the air. Hi.
 
 [01:56:45] Caller 40 (John):  
-This Art Bell.
+Hello, is this Art Bell?
 
 [01:56:46] Art Bell:  
 It is.
@@ -2836,34 +2908,34 @@ Mary Jane.
 Yes.
 
 [01:56:59] Caller 40 (John):  
-I I I grew up in Arizona, so you struck a real note with me. I think what I think people Arizona need to do. I'm kind of nervous. I've never been on radio before.
+I grew up in Arizona, so you struck a real note with me. I think what I think people of Arizona need to do. I'm kind of nervous. I've never been on radio before.
 
 [01:57:11] Art Bell:  
 Ah, relax.
 
 [01:57:13] Caller 40 (John):  
-Okay,
+Okay.
 
 [01:57:13] Art Bell:  
-Nothing to it.
+There's nothing to it.
 
 [01:57:14] Caller 40 (John):  
-What they need to do is they need to have like a confidence vote in the federal government. And
+What they need to do is they need to have like a confidence vote in the federal government. And-
 
 [01:57:24] Art Bell:  
-And if it's a no confidence vote, then what?
+And if it's a no-confidence vote, then what?
 
 [01:57:27] Caller 40 (John):  
-Then the state of Arizona
+Then the state of Arizona-
 
 [01:57:30] Art Bell:  
 Should secede.
 
 [01:57:32] Caller 40 (John):  
-Well, nah, this country don't need a civil war right
+Well, nah, this country don't need a civil war right now.
 
 [01:57:36] Art Bell:  
-Now. And that's what? What do you think? You know, I I've thought this to be one of the more interesting questions ever posed. Let's say that Arizona or California, or any other state, decided to secede, and papers were served on our President Clinton. And you're the adviser. You go to the president. Mr. President, I'm afraid this is serious. Arizona is very angry. Their legislature has just passed a measure to secede. Mr. President, what are your orders now? Would President Clinton order the federal troops in, Janet Reno's stormtroopers, to squash the Arizona legislature and any resistance in Arizona, or would the president, trying to avoid conflict, simply do nothing and allow it to occur?
+And that's what? What do you think? You know, I've thought this to be one of the more interesting questions ever posed. Let's say that Arizona or California, or any other state, decided to secede, and papers were served on our President Clinton. And you're the adviser. You go to the president. Mr. President, I'm afraid this is serious. Arizona is very angry. Their legislature has just passed a measure to secede. Mr. President, what are your orders now? Would President Clinton order the federal troops in, Janet Reno's stormtroopers, to squash the Arizona legislature and any resistance in Arizona, or would the president, trying to avoid conflict, simply do nothing and allow it to occur?
 
 [01:58:27] Caller 40 (John):  
 Well, I was thinking, What they ought to do, if the vote is no confidence, the state of Arizona should, like, enact a law, I guess, to say that any law enforcement authority at the federal level that they would not recognize that individual's authority to arrest or detain citizens of Arizona.
@@ -2881,7 +2953,7 @@ Well.
 Essentially, take the teeth out of the feds so they can't bite the people of Arizona anymore.
 
 [01:59:07] Art Bell:  
-Well, but you're dealing with people, sir, who make their own law. It really would be interesting to see what would occur. All right, I have entered now a different chat room. I have gone onto my web page. I have a web page. It's `www.artbell.com`, and I'm in a new chat room. We have chat rooms on the web page, and I am in the topical discussion chat room. So if any of you would like to join in, get on the internet, get to the Art Bell web page, `www.artbell.com`, scroll down until you get to the public chat rooms, and come on in to the topical chat room. For I am in there now, and we'll sort of we spent a little time in the AOL chat room this morning, an hour, hour and a half. Now I'm in this topical chat room, and I have never before entered. Well, one time before, and they didn't believe it was me. They didn't think it was me. So I finally said, " Okay," and I left. It was embarrassing. My own chat room. They wouldn't believe it was me, so I said, " Okay, goodbye." But now I have gone in there, and now I can affirm that I am the one that's in there. So if you have an opportunity to get up on the web, come on in. It's `www.artbell.com`, and you go into the public chat rooms, and you'll see the topical chat room listed. That's the one I'm in right now. line, you're on the air. Hi.
+Well, but you're dealing with people, sir, who make their own law. It really would be interesting to see what would occur. All right, I have entered now a different chat room. I have gone onto my web page. I have a web page. It's `www.artbell.com`, and I'm in a new chat room. We have chat rooms on the web page, and I am in the topical discussion chat room. So if any of you would like to join in, get on the internet, get to the Art Bell web page, `www.artbell.com`, scroll down until you get to the public chat rooms, and come on in to the topical chat room. For I am in there now, and we'll sort of we spent a little time in the AOL chat room this morning, an hour, hour and a half. Now I'm in this topical chat room, and I have never before entered. Well, one time before, and they didn't believe it was me. They didn't think it was me. So I finally said, " Okay," and I left. It was embarrassing. My own chat room. They wouldn't believe it was me, so I said, " Okay, goodbye." But now I have gone in there, and now I can affirm that I am the one that's in there. So if you have an opportunity to get up on the web, come on in. It's `www.artbell.com`, and you go into the public chat rooms, and you'll see the topical chat room listed. That's the one I'm in right now. Wild Card line, you're on the air. Hi.
 
 [02:00:47] Caller 41 (Carrie):  
 Good morning, Art. This is Carrie from Washington.
@@ -2893,13 +2965,13 @@ Hello, Carrie.
 Well, I was just going to ask you about what happened with the IRC thing, but you just answered that.
 
 [02:00:56] Art Bell:  
-Oh, it was it was some kind of victory. Let me tell you.
+Oh, it was some kind of victory. Let me tell you.
 
 [02:01:01] Caller 41 (Carrie):  
 I yeah, I was going to say how it war, but sounds like you won. So, no, the other thing was. And
 
 [02:01:08] Art Bell:  
-It wasn't me. It was you know these were people who I mean I barely know my way around IRC at all, but these people really knew what they were doing and they got together and it took about an hour hour and a half and they got it all turned around.
+It wasn't me. It was you know these were people who I mean I barely know my way around IRC at all, but these people really knew what they were doing and they got together and it took about an hour, hour and a half and they got it all turned around.
 
 [02:01:22] Caller 41 (Carrie):  
 Oh, that was quick.
@@ -2920,22 +2992,22 @@ Oh, okay. The other thing is, is you earlier you guys were talking about where s
 Yes.
 
 [02:01:40] Caller 41 (Carrie):  
-My opinion on that would be is that the Hawaiian natives would take it over because they want to secede from the union anyways. I know
+My opinion on that would be is that the Hawaiian natives would take it over because they want to secede from the union anyways.
 
 [02:01:49] Art Bell:  
-They do.
+I know they do, yeah.
 
 [02:01:50] Caller 41 (Carrie):  
-Yeah. So if anybody was to get that, they would. I
+So if anybody was to get that, they would.
 
 [02:01:53] Art Bell:  
-Know, but the way things have gone lately, the Japanese would sneak in, slam a flag down, and that would be that.
+I know, but the way things have gone lately, the Japanese would sneak in, slam a flag down, and that would be that.
 
 [02:01:59] Caller 41 (Carrie):  
-Well, they would try, but I don't think we. Actually,
+Well, they would try, but I don't think we'd have to do it.
 
 [02:02:01] Art Bell:  
-The truth the truth of the matter is that there are x number of miles of territorial water.
+Actually, the truth of the matter is that there are x number of miles of territorial water.
 
 [02:02:08] Caller 41 (Carrie):  
 Yeah.
@@ -2944,10 +3016,10 @@ Yeah.
 And anything that pops up in that area, I think would be nationalized immediately.
 
 [02:02:14] Caller 41 (Carrie):  
-Well, that's true. Because what is it-a 200-mile limit around whatever, whatever the states
+Well, that's true. Because what is it-a 200-mile limit around whatever the states are?
 
 [02:02:20] Art Bell:  
-Are? I'm not sure whether we've increased our limit to 200 miles or not.
+I'm not sure whether we've increased our limit to 200 miles or not.
 
 [02:02:25] Caller 41 (Carrie):  
 Oh, okay. Because I thought it was international waters were like 200 miles off of it.
@@ -2977,12 +3049,10 @@ Take care. What a great victory! Thank you all who helped. First-time caller lin
 Hi, Russ. This is Robert.
 
 [02:02:55] Art Bell:  
-Robert,
-
-Yes.
+Robert? Yes.
 
 [02:02:55] Caller 33 (Robert):  
-Getting disconnected from you. This is about the the static electricity.
+Getting disconnected from you. This is about the static electricity.
 
 [02:03:02] Art Bell:  
 Oh yes, what happened?
