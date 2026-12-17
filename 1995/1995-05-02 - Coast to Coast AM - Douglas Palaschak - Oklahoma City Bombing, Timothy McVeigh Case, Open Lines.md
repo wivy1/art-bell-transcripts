@@ -1983,7 +1983,7 @@ Hi. This is Leilani listening to KHVH.
 Yes, Leilani.
 
 [01:48:43] Caller 33 (Leilani):  
-You know, I I I feel really lost in this whole conversation, but I would like to ask a very simple question of your guest: is is he as a lawyer, is he doing this because he really believes in the justice system of innocent until proven guilty, or is he doing this as for the same reason that the O.J. Simpson lawyers seem to be piling on on O.J. Simpson's side for money and prestige and all the whole glamour and glory?
+You know, I feel really lost in this whole conversation, but I would like to ask a very simple question of your guest: is is he as a lawyer, is he doing this because he really believes in the justice system of innocent until proven guilty, or is he doing this as for the same reason that the O.J. Simpson lawyers seem to be piling on on O.J. Simpson's side for money and prestige and all the whole glamour and glory?
 
 [01:49:19] Douglas Palaschak:  
 I can answer that. I have no reason of knowing why Simpson's lawyers are doing what they're doing. Not that I disagree with anything. I'm not going to try and and read their minds. I can tell you where my thoughts are coming from.
@@ -2006,7 +2006,7 @@ Anything else, Leilani?
 [01:50:37] Caller 33 (Leilani):  
 Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a a lot of heavy psychology on the society that that we have today, and so I'm still curious where he stands on that that whole issue.
 
-Because, you know, we are in so much conflict nowadays between the the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and and and loving? We're kind of caught in the middle here, and so I I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
+Because, you know, we are in so much conflict nowadays between the the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
 
 [01:51:36] Art Bell:  
 Yeah, he made in the beginning maybe he'll want to go back on that one too, an argument that there was a morality to what was done.
@@ -2760,7 +2760,7 @@ Yeah, you question their. I mean, the president's advisers and his his intellige
 Of course, of course they are. It's unbelievable. So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?
 
 [02:54:58] Caller 48 (Dave):  
-As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and and tell them how I feel as a as a as a voting, sane, middle of the road American, and and call your show, I guess, and and and encourage other people to do the same.
+As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and and tell them how I feel as a as a as a voting, sane, middle of the road American, and and call your show, I guess, and encourage other people to do the same.
 
 [02:55:16] Art Bell:  
 Yeah.
@@ -2898,7 +2898,7 @@ I like your show very much. I happen to be a liberal, or so-called, and I think 
 No, that isn't why I think that I'm popular. I have never said- you've never heard me say that. I, if, if there's popularity to this program, sir, I think it's because it's an open forum for ideas. And and under underline the open part, I let anybody within you know certain legal bounds. I let anybody on the air.
 
 [03:00:21] Caller 50:  
-Yeah, well, I I think that that comes across that you're very reasonable and seemingly open to to to other people's concepts if they're reasonable. I don't think it's helpful for our country anymore to to really label each other so much liberal Democrat. In fact, you know, you were at once for Perot, I still voted for Perot, even though on a lot of other issues I call myself a liberal.
+Yeah, well, I I think that that comes across that you're very reasonable and seemingly open to other people's concepts if they're reasonable. I don't think it's helpful for our country anymore to to really label each other so much liberal Democrat. In fact, you know, you were at once for Perot, I still voted for Perot, even though on a lot of other issues I call myself a liberal.
 
 [03:00:52] Art Bell:  
 I voted for Perot.
@@ -2925,7 +2925,7 @@ I am generally a conservative person. I walk in lockstep with nobody, no party, 
 Yeah, I think that's what America has to do is is do deal more primarily with the issues, and if I could interject, maybe a different concept as far as renovating our political system, I would advocate participatory democracy rather than the old archaic representative democracy.
 
 [03:01:41] Art Bell:  
-All right, thank you. I my personal belief is that the kind of democracy you just talked about, in its purest form, and you seem to be preaching a purity there, is chaotic, anarchistic, even, or at the least, is a mobocracy. Another and I, I, I, you know, I like the system we have now. There are things wrong with it. You know, as Perot once said, it. You know, maybe it was an oversimplification. You might need to tinker under the hood a little bit. Remember that one. But it's not a bad system. Damn, it's the best one in the world, actually. And we don't have to rip it up and tear it down to to to rebuild what we think its its image ought to be.
+All right, thank you. I my personal belief is that the kind of democracy you just talked about, in its purest form, and you seem to be preaching a purity there, is chaotic, anarchistic, even, or at the least, is a mobocracy. Another and I, I, I, you know, I like the system we have now. There are things wrong with it. You know, as Perot once said, it. You know, maybe it was an oversimplification. You might need to tinker under the hood a little bit. Remember that one. But it's not a bad system. Damn, it's the best one in the world, actually. And we don't have to rip it up and tear it down to rebuild what we think its its image ought to be.
 
 The the very idea of America is that we have a structure that allows us to change from within, without having to resort resort to tearing it down and then trying to rise from the ashes like the phoenix. Damn it, we don't have to do that. But it looks like that's where we're headed. Think about it.
 
