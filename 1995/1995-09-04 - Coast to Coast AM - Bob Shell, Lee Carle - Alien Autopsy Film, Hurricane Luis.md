@@ -2125,11 +2125,14 @@ All right, I'm going to run through some of the rest of the news. This hurricane
 
 So, if you're in the U.S. Virgin Islands, anywhere in the Caribbean, please call me now at area code 702-727-1222. Everybody else, lay off, please. Caribbean only at area code 702-727-1222. Again, the Caribbean only at 702-727-1222. Hurricane Luis may be the biggest hurricane in fifty or sixty years. It has sustained winds of 140 miles an hour. It has gusts to 160. It may be building. It's bearing down on the Caribbean, and so let us go to the Caribbean. Hello there, sir. Welcome to the program. Would you turn your radio off for us, please?
 
-[02:08:26] Art Bell:  
-Turn the radio off. Turn the radio off. Yes. Okay.
+[02:08:26] Caller 17 (Roy):  
+Turn the radio off?
+
+[02:08:28] Art Bell:  
+Turn the radio off, yes.
 
 [02:08:29] Caller 17 (Roy):  
-One second.
+Okay, one second.
 
 [02:08:30] Art Bell:  
 All right. We're about to talk to the U.S. Caribbean, I think.
