@@ -728,37 +728,37 @@ Yeah, I, I told you I was going to send it. And also, I really enjoy the the upd
 [01:26:37] Art Bell:  
 Comet, such a. you know, it's to the point now, and I'll give you a little update. I'll give you a Comet update. Thank you. Comet is my wild cat, and man, he really is wild. But he's coming around slowly but surely. You know what I've discovered? He loves steak. So when I have steak at night, yes, I eat steak. I save always a piece now, and I break it into shredded into little parts, you know, and I've got to chase him around a little while. But here's how far it's come. I mean, we're talking a cat that went, you know, five feet into the air when it came out of anesthetic. We're talking a cat that ran into a wall so hard that it bloodied his little head. This was just when he came out of anesthetic. Now it's to the point. I do it. I do it very carefully, folks. But I I put the little shredded steak pieces in my hand, and I go up and Comet goes, sniffs them a few times, and declares me to be okay. And I put them down in front of him, and I'm now able to pet him, and you have no idea. I mean, if you knew how wild this cat was, you would understand how far I've come. I can pet him, and he will sit there and eat the steak and purr. Now, I've never tried to hold him again. I'm not that dumb. Dumb once, dumb twice, maybe, but dumb three times, you know. No. So, I'm really making progress with Comet, and I can pet him and pet him and pet him, and he'll finally. He he turns around, you know, and he looks at my hand, which is petting him, and he looks at it like, " You are you out of your mind touching me? You know, he's got that look on his face. Have you lost your mind? Do you want to lose more of your precious skin, but he doesn't do anything. He doesn't bite me, and I'm operating under we shall not bite the hand that feeds us. And he has not bitten me. In fact, I pet him every day now, two or three times. He still tends to run away when he sees me because he's unsure. But now he's to the point where he'll run just a little ways, and he'll stop and he'll watch me intently. Oh, he watches me just like a hawk. But he lets me pet him, and he purrs. And so we're on the way. That's the comet update for today. That's my my cat that was so named for a lot of reasons. One of them being the comet Hyakutake was screeching overhead at the time. By the way, there was a story on that comet indicating that it has a very ancient origin. Ran yesterday on ABC Evening News. I wonder if anybody happened to catch that. Well, this is going to affect me now for the rest of the day. The unexpected Major Dames's report. I wonder how it settled in on you. Wildcard line, you're on the air. Hello.
 
-[01:29:43] Caller 8 (Charlie):  
+[01:29:43] Caller 8 (Charlie Liberal):  
 Yeah, Charlie, liberal in California.
 
 [01:29:45] Art Bell:  
 Speaking of 300 mile an hour destructive winds.
 
-[01:29:48] Caller 8 (Charlie):  
+[01:29:48] Caller 8 (Charlie Liberal):  
 Yeah, right. Let me just say that I wanted to thank that black college for keeping this despicable, you know, the black Supreme Court Justice, what's his face? From speaking at at one of their forums. What's his face?
 
 [01:30:08] Art Bell:  
 We're talking about a Supreme Court Justice of the United States.
 
-[01:30:12] Caller 8 (Charlie):  
+[01:30:12] Caller 8 (Charlie Liberal):  
 Well, he's a lowlife. Anyway, but I think I think what what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
 
 [01:30:47] Art Bell:  
 Boy, are you wrong! Boy, is it the other way around! Boy, boy, are blacks across America beginning to realize what total damn frauds liberals are?
 
-[01:30:56] Caller 8 (Charlie):  
+[01:30:56] Caller 8 (Charlie Liberal):  
 No, I think what's happening is you look at the black middle class, amount of doctors, amount of lawyers that are in the black middle class right now. As a matter of fact, you had Rush Limbaugh making the argument for liberalism. He didn't even know he was doing it when he said that the reason that blacks aren't joining the military in the numbers that they that they used to is because the black middle class is expanding at an astounding rate.
 
 [01:31:18] Art Bell:  
 Well, it it is, but no thanks to liberalism.
 
-[01:31:21] Caller 8 (Charlie):  
+[01:31:21] Caller 8 (Charlie Liberal):  
 No, that's exactly thanks to liberalism because when you look at when you look at the professions that blacks have broken into in the last thirty years, especially the medical profession, I police officers. Those are due to those are due to a affirmative action, but they're also due to the fact that money has been thrown into the college sector where people can get loans.
 
 [01:31:41] Art Bell:  
 Charlie, in your in your mind, in your mind, Charlie, liberalism is compassion. Conservatism is racism, right?
 
-[01:31:50] Caller 8 (Charlie):  
+[01:31:50] Caller 8 (Charlie Liberal):  
 Well, I would say conservatism is intolerance, and intolerance and racism are very very closely related. Unfortunately, people people on that intolerant realm don't realize that they're dipping into into the racist mold, but unfortunately that does happen.
 
 [01:32:07] Art Bell:  
