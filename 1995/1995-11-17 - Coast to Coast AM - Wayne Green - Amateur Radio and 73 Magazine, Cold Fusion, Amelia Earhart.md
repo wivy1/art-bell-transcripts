@@ -780,7 +780,13 @@ At the request of the governor, and I told him at the time, said, " If you point
 And of course, nobody-I couldn't get people to even read the papers. The legislature. I'd sent them out to the legislature and the governor, and I'd say, " Well, now, did you read this?" Well, I haven't had time to read that yet. And so I finally got fed up and put all of my reports together and published them as a book. And I've been distributing that to anybody that wants to find out that there are some simple, inexpensive solutions to virtually all of our major problems in this country. And I call the book " We the People Declare War on Our Lousy Government." So there is a way to make Congress honest and stop being a bunch of crooks. There is a way to have the bureaus pare themselves down, and for any bureau in the country, any federal or state bureau, to cut itself in half within three years and do it cooperatively and enthusiastically,
 
 [00:52:33] Art Bell:  
-But you can't blame it all on the government, Wayne. In other words, I do. But you can't. In other words, in America we do have Chrysler. We've got GM. We've got a lot of other very large companies that, even though they pay their dues to the government, they have private money that could be invested, and they've got entrepreneurs and they've got people who ought to be financing this kind of work and are not. So why not?
+But you can't blame it all on the government, Wayne.
+
+[00:52:36] Wayne Green:  
+No, I do.
+
+[00:52:37] Art Bell:  
+But you can't. In other words, in America we do have Chrysler. We've got GM. We've got a lot of other very large companies that, even though they pay their dues to the government, they have private money that could be invested, and they've got entrepreneurs and they've got people who ought to be financing this kind of work and are not. So why not?
 
 [00:53:00] Wayne Green:  
 Well, of course, that comes down to the quarterly dividends. Yes, we have a lot of problems with large corporations. When I got into the music business, when the compact disc was invented, I said, " is so great that I believe that this is going to take over. And everybody said, " Oh no, come on! Everybody's got LP players; it'll never go anywhere."
@@ -827,10 +833,10 @@ Well, there's a nice book out by John Taylor Gatto, the prize-winning teacher in
 That's right.
 
 [00:56:25] Wayne Green:  
-And wonderful book. Matter of fact, I just put together a list of 49 books that I recommend people read, and I'm going to advertise that in my next issue of 73. I also have another booklet here of the editorials that I haven't had space to run yet in the magazine, and I've got a 32-page booklet, very tiny type, unpublished
+And wonderful book. Matter of fact, I just put together a list of 49 books that I recommend people read, and I'm going to advertise that in my next issue of 73. I also have another booklet here of the editorials that I haven't had space to run yet in the magazine, and I've got a 32-page booklet, very tiny type.
 
 [00:56:49] Art Bell:  
-Editorials by Wayne Green. That's almost like Beatles music never heard.
+Unpublished editorials by Wayne Green. That's almost like Beatles music never heard.
 
 [00:56:54] Wayne Green:  
 Well, I I run I run about four pages of very small type each month of my editorials, and I cover all kinds of things. I notice one here in this booklet on poisoning yourself, and of course I point out that we are poisoning ourselves regularly. We do it not only with nicotine and with drugs, but we do it with aspartame and, or otherwise known as NutraSweet. We do it with amalgam fillings in our teeth, which put mercury into our systems, which is a deadly poison. And we've had so many cases of multiple sclerosis and Alzheimer's that have been reversed by taking amalgam fillings out of teeth. We do it with.
@@ -996,10 +1002,10 @@ How about a general?
 But I do recommend, as I say, a number of books that people really ought to read to find out what's going on.
 
 [01:08:46] Art Bell:  
-All right. I want to open the lines and let people talk to you, Wayne. But first, I have
+All right. I want to open the lines and let people talk to you, Wayne. But first,
 
 [01:08:50] Wayne Green:  
-One more thing.
+I have one more thing.
 
 [01:08:51] Art Bell:  
 Yes.
@@ -1227,13 +1233,13 @@ Well, I found I had a copy. Somebody stole it, and I found another one just rece
 So, in other words, it's not easy.
 
 [01:22:27] Wayne Green:  
-No, it's by Boone D. Double O. E is the fellow's name that wrote it.
+No, it's by Boone, B, double O, N, E is the fellow's name that wrote it.
 
 [01:22:36] Art Bell:  
-So I'm. I can
+So I'm.
 
 [01:22:37] Wayne Green:  
-Give you. I can even give an ISBN number if you if you want it.
+I can give you. I can even give an ISBN number if you if you want it.
 
 [01:22:41] Art Bell:  
 Sure.
