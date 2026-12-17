@@ -1023,7 +1023,7 @@ Yeah, we do have it available. I can give a toll free if that's all right.
 It's all right.
 
 [02:02:45] Nicholas J. Begich:  
-All right. It's eight eight eight six nine zero one two seven seven, and the book is twenty one dollars.
+All right. It's 888-690-1277, and the book is twenty one dollars.
 
 [02:02:54] Art Bell:  
 Twenty one bucks, huh?
@@ -1173,13 +1173,13 @@ Good morning, everybody. Doctor Nick Begich is here, and we're on the line. So, 
 It's good to be back.
 
 [02:21:45] Art Bell:  
-All right, again, folks. The book is Earth Rising: The Revolution Toward a Thousand Years of Peace, but it's kind of a deceptive title. It's a great hope, but slightly deceptive in terms of what's actually in the book. What's in the book is every nightmare you've ever had, and a few you no doubt have not yet had. To get the book, you call one eight eight eight six nine zero one two seven seven, and you do that what during the day, Doctor?
+All right, again, folks. The book is Earth Rising: The Revolution Toward a Thousand Years of Peace, but it's kind of a deceptive title. It's a great hope, but slightly deceptive in terms of what's actually in the book. What's in the book is every nightmare you've ever had, and a few you no doubt have not yet had. To get the book, you call 1-888-690-1277, and you do that what during the day, Doctor?
 
 [02:22:18] Nicholas J. Begich:  
 Any time, twenty four hours. It's a it's up and running. All right. You can also go to our website, which is linked to yours tonight.
 
 [02:22:25] Art Bell:  
-Right, of course. We always do that. But the phone number for the book is the important one one eight eight eight six nine zero one two seven seven West of the Rockies. You're on the air with Doctor Nick Begich. Hello.
+Right, of course. We always do that. But the phone number for the book is the important one 1-888-690-1277 West of the Rockies. You're on the air with Doctor Nick Begich. Hello.
 
 [02:22:38] Caller 9 (Patrick):  
 Hey Art, how's it going? All right. Hey, this is Patrick from the Word Eyes to See, the band Word Eyes to See. The
