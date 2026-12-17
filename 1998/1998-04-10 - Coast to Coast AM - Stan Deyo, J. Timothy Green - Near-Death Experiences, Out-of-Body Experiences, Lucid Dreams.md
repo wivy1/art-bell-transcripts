@@ -134,10 +134,10 @@ Actually, El Nino did, in fact, slow the Earth's rotation. Yes.
 Okay. Well, you know, you had Gregg Braden on the show.
 
 [00:31:46] Art Bell:  
-That's right. And
+That's right.
 
 [00:31:47] Caller 1:  
-His book talks about that.
+And his book talks about that.
 
 [00:31:49] Art Bell:  
 Yes.
