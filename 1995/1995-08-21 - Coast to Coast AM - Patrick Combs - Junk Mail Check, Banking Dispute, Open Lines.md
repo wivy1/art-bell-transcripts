@@ -2423,9 +2423,7 @@ Question: Did you hear the the deal? Let me turn this lower. Did you hear the de
 Okay, turn your radio off.
 
 [02:39:49] Caller 27:  
-I
-
-Got it off.
+I got it off.
 
 [02:39:49] Art Bell:  
 All right, James Norman. No.
