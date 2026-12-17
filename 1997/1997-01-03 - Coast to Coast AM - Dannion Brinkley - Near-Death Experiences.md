@@ -354,7 +354,7 @@ If you believe all of that, which I myself don't discount it, I believe that the
 [00:46:14] Art Bell:  
 Or they'll say I'm an agnostic or something. Dannion, hold on. We're at the top of the hour. Relax. You've got several minutes. Grab some coffee. We'll be back to you. My guest is Dannion Brinkley. I'm Art Bell, and this is the American CBC Radio Network.
 
-[00:46:59] Ross Mitchell:  
+[00:46:59] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:47:21] Art Bell:  
@@ -723,7 +723,7 @@ But there's so many things that we're holding on to that has passed away already
 [01:32:50] Art Bell:  
 Yeah, there's a lot of people who are getting ready to deal with that exact problem, Dannion. Hold on, we'll be back to you after the break here at the top of the hour. So, if you would, everybody, stay exactly where you are while we resurrect a little bit of different bumper music. Here it comes. You're listening to the CBC Radio Network.
 
-[01:33:12] Ross Mitchell:  
+[01:33:12] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:34:05] Art Bell:  
@@ -1557,7 +1557,7 @@ And that it's been one of the most significantly changing the attitudes of those
 [02:19:23] Art Bell:  
 All right, Dannion, we've got a million people calling. Can you afford to stay around another hour and answer questions? Yes. Cool. All right, Dannion Brinkley is my guest, and he will be back in a moment or a few moments, actually, as we endeavor to find out what's going on in this world of ours, ever-changing, ever-surprising, too. I'm Art Bell, and from the high desert, still dry at this moment in the south, this is the American CBC Radio Network.
 
-[02:20:23] Ross Mitchell:  
+[02:20:23] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:20:45] Art Bell:  
@@ -2127,7 +2127,7 @@ And we have a chance to interplay, interreact within the formation of a whole ne
 [03:06:30] Art Bell:  
 Dannion, hold that thought. We'll be right back. This is CBC.
 
-[03:07:07] Ross Mitchell:  
+[03:07:07] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:07:28] Art Bell:  
