@@ -196,7 +196,7 @@ Hi, it's a pleasure to speak with you. First of all, I'd like to say that I know
 Thank you.
 
 [00:36:40] Caller 3:  
-Yes, sir. You also, I've been afraid to call in before. Actually, afraid-I don't know if that's the right word-but I've always thought about the Cray computer. You know, hey, should I call up Coast to Coast, or am I going to be listened to, or what? But I finally come to the realization-I really, really just don't care anymore. But anyway,
+Yes, sir. Thank you. Also, I've been afraid to call in before. Actually, afraid-I don't know if that's the right word-but I've always thought about the Cray computer. You know, hey, should I call up Coast to Coast, or am I going to be listened to, or what? But I finally come to the realization that I really, really just don't care anymore. But anyway,
 
 [00:37:00] Art Bell:  
 You actually do get there with all of this business. You just sort of assume after a while that you're being monitored, and so you know what the hell,
@@ -543,10 +543,10 @@ Well, many have a dim view of the UN, thinking it can't get much done. Looking a
 Yes. Now it could be done under the auspices of the United Nations. On the other hand, some of the world's great powers could simply come together and make a treaty on this. But I mean, to me, again, it's crazy that many nations may have a piece of the puzzle here. That if they actually got together and pooled all the data they have, and I mean, just to give you a statistic, I mean, the British Ministry of Defence, since our UFO project started in about 1950, we have 10,000 UFO reports. But they, you know, no one's ever made an attempt to kind of put the whole jigsaw together, as it were. So I think that is something that I would urge. I mean, just to go back to a point that you made before the break, when you were, I think, speculating, well, friend or foe. I think the answer is probably both. In my reason for saying that is, I think it's very unlikely that we share the cosmos with just one other civilization. I suspect there are many out there, and if I were a betting man, I would give you the safe answer, which is fifty-fifty. In other words, some will be friendly and some will be hostile.
 
 [01:25:06] Art Bell:  
-Well, right. I would tend to absolutely agree with you. So for there not to be a global plan, at least the world's great powers, some kind of global plan to respond to something like this is just absolutely insane. And to not imagine there could be life out there and that it might not be our friend is also crazy. So I don't know where we go with this, but it may be
+Well, you're right. I would tend to absolutely agree with you. So for there not to be a global plan, at least the world's great powers, some kind of global plan to respond to something like this is just absolutely insane. And to not imagine there could be life out there and that it might not be our friend is also crazy.
 
 [01:25:37] Nick Pope:  
-It may be something through the scientific community, but because of course in relation to the detection of a radio signal, there is the detection and declaration principle. So that's an example of where the scientific community has come together to make a protocol. Now you can have a debate that's not necessarily binding, but at least there's a model for something. There's a model that governments and the military could build on. I mean, it goes against all my training. My training is always that you have a contingency plan for everything, a standard operating procedure.
+So I don't know where we go with this, but it may be something through the scientific community because, of course in relation to the detection of a radio signal, there is the detection and declaration principle. So that's an example of where the scientific community has come together to make a protocol. Now you can have a debate that's not necessarily binding, but at least there's a model for something. There's a model that governments and the military could build on. I mean, it goes against all my training. My training is always that you have a contingency plan for everything, a standard operating procedure.
 
 [01:26:13] Art Bell:  
 All right. In all the years that here's a response from a listener, Lexi in Seattle says, "In defense of New Agers, at least some of us are abductees, and I doubt very much they regard aliens as warm and fuzzy." Well, actually, in fact, many abductees do regard them as warm and fuzzy, and I've had a number of people on the show saying, "Well, their memory, the memory of those many of those who have been abducted, is kind of a screen memory, and they have this memory that they had a good experience, but if you dig a little deeper, you find something else." Any comments?
@@ -606,7 +606,7 @@ Well, I've written some previous books, but of course, I had to be very careful 
 It very much sounds as though you do. I mean, one question I pose to you about well, if you were not bound by the secrecy, is there anything you could really tell us that would shock us? And basically, you gave us a yes. There really is
 
 [01:37:34] Nick Pope:  
-Without a qualified yes. It wasn't a sort of "we have a spaceship in a hangar somewhere." Yes, but it was a well. I could tell you some things which you'd find interesting, surprising, disturbing, whatever.
+Without a qualified yes. It wasn't a sort of "We have a spaceship in a hangar somewhere" yes, but it was a "Well, I could tell you some things which you'd find interesting, surprising, disturbing, whatever."
 
 [01:37:48] Art Bell:  
 Huh? And I would think then that if that's true in Britain, it's certainly true, or would be true for the United States as well.
@@ -1170,7 +1170,7 @@ People should be outside at night. They should be indoors.
 Indoors,
 
 [02:22:41] J.C.:  
-Safe, cats won the night.
+Safe. Cats roam the night.
 
 [02:22:44] Art Bell:  
 Well, listen, you got to be able to have lesbian Tupperware parties somewhere.
@@ -1191,7 +1191,7 @@ Now Edna didn't leave you for another woman, did she?
 No, she left me for apparently someone who rode a motorcycle, and now she's taken up with a truck driver.
 
 [02:23:16] Art Bell:  
-She's a truck driver.
+A truck driver.
 
 [02:23:17] J.C.:  
 She turned into a raving rabid hussy.
