@@ -80,10 +80,10 @@ Yes, in French, in ancient, in old French, it's literally "my threats."
 I see.
 
 [00:08:30] John Hogue:  
-And the the the message behind the mystical crypticness of that is that you don't. The point of making a threat is not to have it come true, is to actually wake up and say, "Oh, well, I, I don't want that to happen." I'm going to make you wrong, Mister Nostradamus.
+And the message behind the mystical crypticness of that is that you don't. The point of making a threat is not to have it come true, is to actually wake up and say, "Oh, well, I, I don't want that to happen." I'm going to make you wrong, Mister Nostradamus.
 
 [00:08:48] Art Bell:  
-Well, John, Tuesday excepted. If you look at the social trends in America with regard to crime and people driving babies into lakes and all the rest of that sort of thing. There are times when I'm not very encouraged about the future. Tuesday was, was encouraging to me, but it- that came from sort of combination of frustration, even anger. And and if you look at the social line as it progresses, I I think it's more in in in the down direction than the up direction. I guess I'm a pessimist in this area. How do you feel about it?
+Well, John, Tuesday excepted. If you look at the social trends in America with regard to crime and people driving babies into lakes and all the rest of that sort of thing. There are times when I'm not very encouraged about the future. Tuesday was, was encouraging to me, but it- that came from sort of combination of frustration, even anger. And and if you look at the social line as it progresses, I I think it's more in the down direction than the up direction. I guess I'm a pessimist in this area. How do you feel about it?
 
 [00:09:30] John Hogue:  
 Well, there is a collective vision from many different times and many different religious and prophetic disciplines, which indicate that we are in for about 30 years of chaos, but out of those 30 years of chaos, to steal a quote from Nietzsche, stars will be born, and one of those stars will be an entirely new way of looking at politics, an entire new way of looking at religion. The move from a nation-state point of view to a global state point of view. These are unstoppable.
@@ -975,7 +975,7 @@ But is it a completely a good thing, or is there an unconsciousness in it? Becau
 [02:16:48] Art Bell:  
 All right, or perhaps even a better example would be Bangladesh or one of those countries where people are, as a natural course, starving to death, literally dropping in the streets. We've had lots of recent examples of it. Seen all the pictures.
 
-I lived it. We go, we go running over there and feed them, and we feed them to the to the point that they're ready to multiply. They have very little else to do other than sex. It's a great enjoyment. They do lots of that, and and and so in the end, our action, really, if if if you get down and dirty about it, causes the extended suffering of many more.
+I lived it. We go, we go running over there and feed them, and we feed them to the to the point that they're ready to multiply. They have very little else to do other than sex. It's a great enjoyment. They do lots of that, and so in the end, our action, really, if you get down and dirty about it, causes the extended suffering of many more.
 
 [02:17:28] John Hogue:  
 Yes, you see, it's like we do things halfway, and and it's very much a symptom of unconscious reactions to things. Even even when people in their hearts and in their sincerity reach out to help, it's like we have there's because we are not fully conscious of the consequences of our responsibilities. It seems that we, in our good, there's a hidden curse, and sometimes in our evil actions there may be a hidden virtue.
@@ -1014,7 +1014,7 @@ All the religions seem to suffer from revision as the millennia pass by, and you
 The answer is, he needs to read your book.
 
 [02:20:52] John Hogue:  
-Well, the answer I would also say is that often people say, "Well, it says in Scripture this and that," and I often interrupt and say, "Oh, you mean Buddhist Scripture?" "No, no, I mean in scripture." And I go, "Oh, yo, you mean the, the Quran?" "No, no." And it's just like what I try to expose in my work is the the the kind of the blinders that every group have.
+Well, the answer I would also say is that often people say, "Well, it says in Scripture this and that," and I often interrupt and say, "Oh, you mean Buddhist Scripture?" "No, no, I mean in scripture." And I go, "Oh, yo, you mean the, the Quran?" "No, no." And it's just like what I try to expose in my work is the kind of the blinders that every group have.
 
 I mean, I've I've talked to the Hal Lindseys of of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
 
@@ -1512,7 +1512,7 @@ Well, I'm always concerned in- as we talk about TV, is- is the realm of the soun
 Well, it is, yes.
 
 [03:18:38] John Hogue:  
-And the difficulty is that in the last Ancient Prophecies I did, I I I was filmed for several hours talking about things, and I, like on this show, I-
+And the difficulty is that in the last Ancient Prophecies I did, I was filmed for several hours talking about things, and I, like on this show, I-
 
 [03:18:52] Art Bell:  
 And I, I, I'm sure you-
@@ -1615,7 +1615,7 @@ You don't anticipate it becoming even closer yet, do you?
 Well, well, yes, well, I- it's ambiguous. It's a little ambiguous. Now, maybe it's ambiguous because I live here. That's my prophetic bias. But I, my feeling is more towards the. If there's seismic activity, it's in relationship to Rainier or one of the big volcanoes up here having an episode, I would be more concerned if I lived in Tacoma.
 
 [03:33:09] Art Bell:  
-I don't suppose you would consider that to be the the the great final honor, that is to say, a a prophet's final moment going up in his own prophecy.
+I don't suppose you would consider that to be the great final honor, that is to say, a a prophet's final moment going up in his own prophecy.
 
 [03:33:21] John Hogue:  
 Well, it would serve me right. It would, it would be the final honor to my prejudice, and would no doubt if that were to happen to me, and would no doubt grant the wish of a number of callers this morning as well. I always feel like I make a million friends and a million enemies in every show.
