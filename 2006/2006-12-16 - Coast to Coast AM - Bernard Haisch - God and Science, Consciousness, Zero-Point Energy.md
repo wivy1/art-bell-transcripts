@@ -95,9 +95,7 @@ Ah, but it's awesome. That's awesome. That's what it's all about, man. So anyhow
 I'd be glad to give you the evolution of my opinion. My opinion originally was that we should not go into Iraq, very strongly. When it was being debated, when we were working our way up toward the second invasion of Iraq, I was very, very strongly against it. Now, once it happened, once our soldiers were in Iraq, and that includes now, I'm afraid my opinion did morph. I'm not happy we went in. Still not happy we went in, but we're there. Our soldiers, our citizens, our fellow citizens are there. They're fighting for their lives, for our lives, for our freedom. And so, my opinion is we need to figure out a way to win this damn war and get our butts out of there. That's my opinion. We're there. Let's get the job done, whatever it takes to get it done, to stabilize that government in some way. Yes, we'll end up with bases in Iraq. It's a strategic situation. We all know there are reasons we went over there that were above and beyond weapons of possible mass destruction. Hell, we went there for the oil. Let's admit it. We went there for strategic reasons. We need a base in the Middle East. We need a place to to station our troops and our supplies and our planes and so forth and so on. So we'll end up with permanent bases there for as long as there is a strategic reason to be there, and we've got to figure out a way to win. It it's not simple, and I won't suggest it's simple. And I won't even suggest that I have that plan to win because I don't. I don't know how we're going to do it, but I know we can't stand another loss like Vietnam. John in New York on the wild card line, you're on the air. Hello, John. Hello, John.
 
 [00:31:14] Art Bell:  
-Hello,
-
-John. John is going once.
+Hello, John. John is going once.
 
 [00:31:16] Caller 4 (John):  
 Oh, can you hear me now?
