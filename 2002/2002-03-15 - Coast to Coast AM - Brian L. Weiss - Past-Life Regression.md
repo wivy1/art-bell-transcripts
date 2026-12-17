@@ -260,7 +260,13 @@ Okay. Thank you. Thank you very much, Father Martin. We've got to rely on replay
 Hello.
 
 [00:37:37] Caller 5 (Daryl):  
-Hi, Art. Hi. My name's Daryl. I'm from Glendale, Arizona.
+Hi, Art.
+
+[00:37:38] Art Bell:  
+Hi.
+
+[00:37:38] Caller 5 (Daryl):  
+My name's Daryl. I'm from Glendale, Arizona.
 
 [00:37:41] Art Bell:  
 Yes.
