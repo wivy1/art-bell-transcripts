@@ -766,10 +766,10 @@ It is indeed.
 Okay. That night, I live on the East Coast, and I went to bed very late. Your show runs very late here.
 
 [00:41:33] Art Bell:  
-Yes, it-
+Yes, it is.
 
 [00:41:34] Caller 9 (Melanie):  
-And I yes, I went to bed between 4:30 and 5 o'clock that night or that morning, and I was very tired. I immediately went to bed, and I was my consciousness was alerted. There were there's a term there something you call shadow people on your website. I've never heard that term before, but I call I've always called them angels. I've had this to me before, and what you call shadow people were running across my bed into my bathroom, which was lit up. It wasn't bright.
+And I went to bed between 4:30 and 5 o'clock that night or that morning, and I was very tired. I immediately went to bed, and I was my consciousness was alerted. There were there's a term there something you call shadow people on your website. I've never heard that term before, but I call I've always called them angels. I've had this to me before, and what you call shadow people were running across my bed into my bathroom, which was lit up. It wasn't bright.
 
 [00:42:09] Art Bell:  
 Why would you presume they're angels if they're dark? Now, shadow people, as represented on my website, are of varying forms, but they're all dark. Were these things that you saw dark?
@@ -2410,7 +2410,7 @@ Yep, there you are.
 After it was over, he says, " Jack, what was that? What was it?" He had ice crystals in his hair. Holy smokes! So he said, " I was trying to scream. I was trying to scream, and nothing would come out. Not a thing."
 
 [02:05:12] Art Bell:  
-Did you after before you want, after this being had stopped you, and you saw it at work on your brother with the cats around, could you have gone forward at that point?
+Did you after before you went, after this being had stopped you, and you saw it at work on your brother with the cats around, could you have gone forward at that point?
 
 [02:05:25] Caller 27 (Jack):  
 No, I was frozen.
@@ -2953,7 +2953,7 @@ Slim to none. Exactly. The other story is my grandfather passed away. I grew up 
 Yes.
 
 [02:33:25] Caller 33 (Brian):  
-I looked. I seen him. I looked away. I thought, " Time to hit me like whoa." No. I look back, and he's gone. Of course. But the way I tie these two stories together is that just seeing what I have seen of there's been many other incidents where I've seen ghosts and different things happen. Tying it all together is giving me a great peace in knowing that there is some sort of afterlife. There is some sort of spiritual life.
+I looked. I seen him. I looked away. At that time, it hit me, like, whoa, no. I look back, and he's gone. Of course. But the way I tie these two stories together is that just seeing what I have seen of there's been many other incidents where I've seen ghosts and different things happen. Tying it all together is giving me a great peace in knowing that there is some sort of afterlife. There is some sort of spiritual life.
 
 [02:33:53] Art Bell:  
 That does seem to be the net effect of having seen these things. It kind of ties things together for you. Thank you. Thank you. West of the Rockies, you're on the air. We don't have a lot of time. Hi.
