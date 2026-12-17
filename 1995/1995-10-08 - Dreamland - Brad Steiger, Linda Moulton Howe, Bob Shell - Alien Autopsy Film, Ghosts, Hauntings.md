@@ -1197,7 +1197,7 @@ Have you seen images of crop circles that remind you of the shapes you saw?
 No, no. The only thing I've ever seen that reminds me, as I say, is these fractal geometric designs, fractal geometry.
 
 [01:31:54] Art Bell:  
-All right, here's one that was inevitable. Hi, Art, love the show. Calling my friends to let them know how to tune in. Now, please ask your guest who he believes Jesus was.
+All right, here's one that was inevitable. "Hi, Art, love the show. Calling my friends to let them know how to tune in. Now, please ask your guest who he believes Jesus was."
 
 [01:32:06] Brad Steiger:  
 Jesus is whomever you wish him to be, whomever you want him. This is a powerful. In his path, to me, Jesus is our photograph of God.
