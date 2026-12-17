@@ -528,10 +528,10 @@ Well, am I sure you turned it off?
 No, I will.
 
 [00:31:11] Art Bell:  
-Oh, I
+Oh, I see.
 
 [00:31:12] Caller 12:  
-See. Just a moment.
+Just a moment.
 
 [00:31:13] Art Bell:  
 All right. Yes.
@@ -1257,10 +1257,10 @@ That it releases like some kind of energy, and that's what's doing all the abduc
 Well, I don't think there's any any question about energy being released in an earthquake.
 
 [00:49:51] Caller 20:  
-Right. Well, he says that the electromagnetic energy makes them hallucinate. That
+Right. Well, he says that the electromagnetic energy makes them hallucinate that.
 
 [00:49:56] Art Bell:  
-Really.
+Really?
 
 [00:49:57] Caller 20:  
 Yeah. Now, when you get like Travis Walton, I would imagine that something like that happened, where you see a ship come down and it snags somebody. Well, there were there were how many?
@@ -1742,10 +1742,10 @@ He said you plug it in the wall.
 That's right.
 
 [01:09:31] Caller 25:  
-Okay. Now he said to find a grid, you got to find a grid point if you want to travel in time. That's
+Okay. Now he said to find a grid, you got to find a grid point if you want to travel in time.
 
 [01:09:35] Art Bell:  
-Right.
+That's right.
 
 [01:09:36] Caller 25:  
 Okay.
@@ -2064,13 +2064,13 @@ A singer with really twisted religious beliefs.
 Yeah. And another thing, your favorite movie is what, Prophecy?
 
 [01:24:26] Art Bell:  
-Mmm. All right, now that's going a little far. I, I
+Mmm. All right, now that's going a little far. I like.
 
 [01:24:29] Caller 30:  
-Like. Well, one of your favorites. I like.
+Well, one of your favorites.
 
 [01:24:31] Art Bell:  
-Yeah.
+I like, yeah.
 
 [01:24:32] Caller 30:  
 Okay. Well, there's a part two coming out.
@@ -2848,13 +2848,13 @@ You know, to be really cool, if you opened your hand and this really fiery thing
 You know what flew out?
 
 [01:57:20] Art Bell:  
-What
+What?
 
 [01:57:21] Caller 41 (Steve):  
-Fly?
+Fly.
 
 [01:57:22] Art Bell:  
-A fly.
+A fly?
 
 [01:57:23] Caller 41 (Steve):  
 Yeah, I, you know, I guess I grabbed a fly in midair while I was asleep. That's pretty good. That actually happened. I was with me when it happened. I like it. And the other thing.
@@ -2863,19 +2863,19 @@ Yeah, I, you know, I guess I grabbed a fly in midair while I was asleep. That's 
 Yes.
 
 [01:57:34] Caller 41 (Steve):  
-You know, much Saturn. I lost a brother this early January. And I just want everybody to know that, no matter how bad it is, you can always talk to somebody that you really love, or some. There's no matter how how bad it is, you can always talk to.
+You know, much sadder note. I lost a brother this early January. And I just want everybody to know that, no matter how bad it is, you can always talk to somebody that you really love, or some. There's no matter how bad it is, you can always talk to somebody.
 
 [01:57:58] Art Bell:  
 It's like they are still there.
 
 [01:58:00] Caller 41 (Steve):  
-Well, not just that. He just the way he left wasn't really, you know, cool. You know, he he he he left on his own, so to speak.
+Well, not just that. He just the way he left wasn't really, you know, cool. You know, he left on his own, so to speak.
 
 [01:58:10] Art Bell:  
-I'm not sure. There's a lot of cool ways to go.
+I'm not sure there's a lot of cool ways to go.
 
 [01:58:14] Caller 41 (Steve):  
-And I'm look I'm looking forward to Wayne Green again tomorrow night.
+And I'm looking forward to Wayne Green again tomorrow night.
 
 [01:58:19] Art Bell:  
 Tomorrow night. All right, sir. Thank you.
@@ -3358,16 +3358,22 @@ What I know has come out over the air, sir.
 Well, I'm talking about like, say, for instance, Mr. Brown has two or three hours worth of conversation with, with whoever that individual was that was supposed to have given him the pictures, and
 
 [02:21:22] Art Bell:  
-Oh, I was not privy to that
+Oh, I was not privy to that.
 
 [02:21:23] Caller 51:  
-Exactly. That's correct. And so, even when we listen to your programs, there can be hours and hours and hours of conversation that we would want to talk about, but you can only fit so much information in there.
+Exactly.
+
+[02:21:24] Art Bell:  
+That's correct.
+
+[02:21:25] Caller 51:  
+And so, even when we listen to your programs, there can be hours and hours and hours of conversation that we would want to talk about, but you can only fit so much information in there.
 
 [02:21:36] Art Bell:  
 Well, that's true, sir. Yeah,
 
 [02:21:37] Caller 51:  
-I choose to think that that Courtney Brown was very forthcoming and very honest about his description on the 14th, and I also choose to think that perhaps sometime in his life he had an experience where he had a bad experience where he thought it was necessary from now on that if anything like this comes up, I'm going to take the responsibility. Perhaps he had a bad thing happen to him, like you had happen to you in your youth when you had the chair pulled off from underneath of you. So you're not so inclined to believe in religious things.
+I choose to think that Courtney Brown was very forthcoming and very honest about his description on the 14th, and I also choose to think that perhaps sometime in his life he had an experience where he had a bad experience where he thought it was necessary from now on that if anything like this comes up, I'm going to take the responsibility. Perhaps he had a bad thing happen to him, like you had happen to you in your youth when you had the chair pulled off from underneath of you. So you're not so inclined to believe in religious things.
 
 [02:22:13] Art Bell:  
 That's not fair. That's not even true. I'm less inclined to get close to the mic.
@@ -3453,10 +3459,10 @@ No, I will make no prediction. I'm telling you that if there were remote viewing
 Look, I'm saying forget the remote viewing. You're saying you've got prediction of quakes.
 
 [02:26:14] Caller 52 (Kyle):  
-I'm saying we have done
+I'm saying we have done this.
 
 [02:26:16] Art Bell:  
-This. Well, then prove it.
+Well, then prove it.
 
 [02:26:19] Caller 52 (Kyle):  
 Prove it in what way? What you had for breakfast? A bagel and cream...
@@ -3750,7 +3756,7 @@ I agree. Yeah, I thought it was pretty.
 My program, for example, wouldn't be the same if it didn't get dark.
 
 [02:38:18] Caller 56 (Mark):  
-Exactly. The thing that's fascinating - they call Lucifer in the book, which is which was pretty interesting. I also sent you another email on the Mount Mount Graham telescope.
+Exactly. The thing that's fascinating - they call Lucifer in the book, which is which was pretty interesting. I also sent you another email on the Mount Graham telescope.
 
 [02:38:31] Art Bell:  
 Yes.
@@ -3759,22 +3765,22 @@ Yes.
 And how I said that I feel that they are going to align themselves up with the scientists and say that yes, it is evolution, and that we can see it also, and try to deceive the church.
 
 [02:38:46] Art Bell:  
-Well, the Pope. Well, the Pope's, sir. Thank you, has already made a statement saying that evolution is more than just a theory. Now, what does that imply to you? Evolution is more than a theory. It it gives weight to the argument for evolution. A lot of Catholics went.
-
-[02:39:06] Unknown Speaker 5:  
-Oh.
-
-[02:39:07] Art Bell:  
-When he said that. How can how can the Pope possibly be saying that? Well, he's speaking for himself. But at other times, when you talk to to Catholics about the Pope, every word he utters is the word. Right. West of the Rockies, you're on the air. Hello.
+Well, the Pope. Well, the Pope's, sir. Thank you, has already made a statement saying that evolution is more than just a theory. Now, what does that imply to you? Evolution is more than a theory. It gives weight to the argument for evolution. A lot of Catholics went, "Oh," when he said that. How can the Pope possibly be saying that? Well, he's speaking for himself. But at other times, when you talk to Catholics about the Pope, every word he utters is the word, right? West of the Rockies, you're on the air. Hello.
 
 [02:39:26] Caller 57:  
 Ah, Mr. Art Bell.
 
 [02:39:27] Art Bell:  
-That's me.
+That's me, all right.
 
 [02:39:27] Caller 57:  
-All right. Hey, do sir. Let me turn my radio off for a minute. That's good. 'Cause I can hear you on there. Sounds like you're talking to somebody else.
+Hey, do sir. Let me turn my radio off for a minute.
+
+[02:39:30] Art Bell:  
+That's good.
+
+[02:39:31] Caller 57:  
+'Cause I can hear you on there. Sounds like you're talking to somebody else.
 
 [02:39:34] Art Bell:  
 That's because you have your radio on.
@@ -3786,13 +3792,13 @@ Oh, really? Okay. Really. Is that delayed?
 Yes. Yes.
 
 [02:39:40] Caller 57:  
-I call you in on a subject I'll get to in a minute. But I had an interesting phone call. I dialed a one-digit wrong, and this lady comes on the phone as one of these exotic, you know, recordings and everything they give. One of these
+I call you in on a subject I'll get to in a minute. But I had an interesting phone call. I dialed a one-digit wrong, and this lady comes on the phone as one of these exotic, you know, recordings and everything they give.
 
 [02:40:03] Art Bell:  
-Sex lines, you mean?
+One of these sex lines, you mean?
 
 [02:40:04] Caller 57:  
-Pardon me.
+Pardon me?
 
 [02:40:05] Art Bell:  
 One of these sex lines?
@@ -3837,17 +3843,15 @@ Sir. All right. Well, now we're out of time. At the top of the hour here, so giv
 Oh no.
 
 [02:40:59] Art Bell:  
-Oh yes. All
+Oh yes.
 
 [02:41:01] Caller 57:  
-Right.
-
-Okay, I'll keep trying.
+All right. Okay, I'll keep trying.
 
 [02:41:02] Art Bell:  
 All right. Thanks. See you later.
 
-[02:41:06] Unknown Speaker 6:  
+[02:41:06] Unknown Speaker 5:  
 Art Bell.
 
 [02:41:11] Art Bell:  
@@ -4069,10 +4073,10 @@ Well, I hear you.
 Okay. Well, you see, the Fourteenth Amendment - they pretended like they were freeing the slaves, but what they did was they created a company and gave everyone an equal opportunity to join the company and get an employee ID number, i.e., social security number.
 
 [02:49:45] Art Bell:  
-I have a question for you. All
+I have a question for you.
 
 [02:49:46] Caller 61 (Thor):  
-Righty.
+All righty.
 
 [02:49:48] Art Bell:  
 You are presently speaking over several hundred radio stations,
@@ -4096,28 +4100,25 @@ Oh sure.
 Sure. Well, so it would appear.
 
 [02:50:04] Caller 61 (Thor):  
-What they did are excuse
+What they did are... Excuse me.
 
 [02:50:05] Art Bell:  
-Me. Okay. Let me finish.
+Okay. Let me finish.
 
 [02:50:07] Caller 61 (Thor):  
-All
+All right.
 
 [02:50:07] Art Bell:  
-Right. It would appear that your First Amendment privilege remains intact.
+It would appear that your First Amendment privilege remains intact.
 
 [02:50:12] Caller 61 (Thor):  
 It would appear so.
 
 [02:50:14] Art Bell:  
-So, it has not been invalidated.
+So, it has not been invalidated?
 
 [02:50:17] Caller 61 (Thor):  
-It would appear so. It would appear so, and everything is actually a great hallucination that they have created. You see, they've they've given everyone who is subject to the Fourteenth Amendment and the federal government of the United States, which is only supposed to have a ten-mile, you know, jurisdiction. Now, here's here's proof for you, Art. If you go into a courtroom for for say a violation of not wearing a seatbelt, and
-
-[02:50:40] Caller 61 (Thor):  
-You see the American flag up behind the judge,
+It would appear so. It would appear so, and everything is actually a great hallucination that they have created. You see, they've given everyone who is subject to the Fourteenth Amendment and the federal government of the United States, which is only supposed to have a ten-mile, you know, jurisdiction. Now, here's proof for you, Art. If you go into a courtroom for say a violation of not wearing a seatbelt, and you see the American flag up behind the judge,
 
 [02:50:43] Art Bell:  
 The fringe, right?
@@ -4248,10 +4249,10 @@ Ooh, I had to cut that out.
 Again,
 
 [02:58:22] Art Bell:  
-I'm not allowed to give you last name. No last name. Yes,
+I'm not allowed to give you last name. No last name.
 
 [02:58:26] Caller 63 (Rick):  
-I know.
+Yes, I know.
 
 [02:58:27] Art Bell:  
 Give us your first name. I see
@@ -4725,31 +4726,31 @@ No.
 No.
 
 [03:12:20] Caller 68 (Todd):  
-No, no, no. They they climbed and then then they they
+No, no, no. They climbed and then they floated.
 
 [03:12:26] Art Bell:  
-Floated.
+They floated?
 
 [03:12:27] Caller 68 (Todd):  
-They floated. Yeah. There was there was there was much need to climb, and they can float.
+Yeah. There was much need to climb, and they can float.
 
 [03:12:33] Art Bell:  
 Cool. So they floated. Then what?
 
 [03:12:38] Caller 68 (Todd):  
-Well, they they floated over to us, and started talking about about President Clinton, and they they were really really.
+Well, they floated over to us, and started talking about President Clinton, and they were really really.
 
 [03:12:52] Art Bell:  
-Did they mention Did they mention Chelsea?
+Did they mention Chelsea?
 
 [03:12:55] Caller 68 (Todd):  
-No, no, they were they
+No, no, they were...
 
 [03:12:56] Art Bell:  
-Were. Only the president.
+Only the president.
 
 [03:12:57] Caller 68 (Todd):  
-Only the president. Very concerned. I mean, I don't think they have news very often. Very concerned about the the zero tolerance plan.
+Only the president. Very concerned. I mean, I don't think they have news very often. Very concerned about the zero tolerance plan.
 
 [03:13:06] Art Bell:  
 The next four years.
