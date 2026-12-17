@@ -1806,187 +1806,181 @@ Okay, because I like that.
 [02:40:54] Art Bell:  
 So do I. Okay, take care. Wildcard line, you're on the air. Good morning.
 
-[02:41:01] Caller 24:  
+[02:41:01] Caller 24 (Ten):  
 KQMS, Redding, California.
 
 [02:41:02] Art Bell:  
 There she is.
 
-[02:41:03] Caller 24:  
+[02:41:03] Caller 24 (Ten):  
 Hey, oh thanks. At 2:30, did you go out and talk to Mona?
 
 [02:41:08] Art Bell:  
 I know.
 
-[02:41:09] Caller 24:  
+[02:41:09] Caller 24 (Ten):  
 Did you know what? I was at your house. This is so weird. You know, and you know what? You're wrinkling up your nose thinking about that fetus thing you read. Drinking orange juice, you and me, you and Mona, standing right by the table, and we were going, "Ew."
 
 [02:41:24] Art Bell:  
 Do you think that could be true?
 
-[02:41:25] Caller 24:  
+[02:41:25] Caller 24 (Ten):  
 I don't know, because then all of a sudden this weird sound happened, and I was back there going, "Oh, geez, I got to call him on the phone."
 
 [02:41:33] Art Bell:  
 I think it. I think it could happen. I think if one were
 
-[02:41:36] Caller 24:  
+[02:41:36] Caller 24 (Ten):  
 You drinking orange juice?
 
 [02:41:38] Art Bell:  
 No. No. If one twin developed inside another twin, it could occur, and then somehow that second twin could attach itself.
 
-[02:41:45] Caller 24:  
+[02:41:45] Caller 24 (Ten):  
 Who cares about that? I'm talking about astral projection.
 
 [02:41:50] Art Bell:  
 Huh?
 
-[02:41:50] Caller 24:  
+[02:41:50] Caller 24 (Ten):  
 That's possible. It's like I was right there.
 
 [02:41:53] Art Bell:  
 Well, you weren't though, because I didn't see her, and I wasn't drinking orange juice. So wrong.
 
-[02:41:58] Caller 24:  
+[02:41:58] Caller 24 (Ten):  
 Okay. Well, what if it happens later?
 
 [02:42:01] Art Bell:  
 Well then, you're a time traveling projectionist. I don't know how I did that. I don't know. I don't know that you've done it.
 
-[02:42:11] Caller 24:  
+[02:42:11] Caller 24 (Ten):  
 Me neither. That's really kind of hard to prove, huh? Except for though, I do know stuff that you eat. And you know what else I really hate? Is that I quit smoking and you didn't. Mmm. Yeah, I hate it. I'm like, ah, smoking. So you know, do you think I really could be the voice of a princess? You know what? I could own my own business and do that.
 
 [02:42:34] Art Bell:  
 A goddess, I thought, not princess. Well,
 
-[02:42:36] Caller 24:  
-Whatever. That that lady had a good idea. Because I know how to do that.
+[02:42:36] Caller 24 (Ten):  
+Whatever. That lady had a good idea. Because I know how to do that.
 
 [02:42:41] Art Bell:  
 Do you?
 
-[02:42:42] Caller 24:  
+[02:42:42] Caller 24 (Ten):  
 Well, you just talk.
 
 [02:42:46] Art Bell:  
 You just talk.
 
-[02:42:47] Caller 24:  
+[02:42:47] Caller 24 (Ten):  
 Well, yeah, I imagine I'm a quick learner, but I could own my own business.
 
 [02:42:52] Art Bell:  
 What would it be called?
 
-[02:42:54] Caller 24:  
-Voices in
-
-[02:42:55] Art Bell:  
-The night.
-
-[02:42:56] Caller 24:  
-You know, I could work at my house just like you do, because you always keep saying if you work for other people, you won't make money.
+[02:42:54] Caller 24 (Ten):  
+Voices in the Night. You know, I could work at my house just like you do, because you always keep saying if you work for other people, you won't make money.
 
 [02:43:06] Art Bell:  
 It's true. Well, no, you'll make money.
 
-[02:43:08] Caller 24:  
+[02:43:08] Caller 24 (Ten):  
 Well, yeah,
 
 [02:43:08] Art Bell:  
 But. But you'll never really get ahead.
 
-[02:43:10] Caller 24:  
+[02:43:10] Caller 24 (Ten):  
 You know, like I want to have a guy that comes to my house and tells me what to do with so much money that I have. You know, sometimes I get the impression that he's stealing from you.
 
 [02:43:19] Art Bell:  
 Who?
 
-[02:43:20] Caller 24:  
+[02:43:20] Caller 24 (Ten):  
 The guy that comes to your house to talk to you about your money.
 
 [02:43:23] Art Bell:  
 I have no such guy.
 
-[02:43:25] Caller 24:  
+[02:43:25] Caller 24 (Ten):  
 Okay, and also.
 
 [02:43:28] Art Bell:  
 It's a she.
 
-[02:43:29] Caller 24:  
+[02:43:29] Caller 24 (Ten):  
 Oh, it's a girl. Sorry.
 
 [02:43:32] Art Bell:  
 This is not your night.
 
-[02:43:35] Caller 24:  
+[02:43:35] Caller 24 (Ten):  
 So it's somebody.
 
 [02:43:36] Art Bell:  
 I mean, maybe if you get real lucky, I'll have a glass of orange juice when I get off.
 
-[02:43:40] Caller 24:  
+[02:43:40] Caller 24 (Ten):  
 If you do, you have to tell me.
 
 [02:43:43] Art Bell:  
 And then if you see. Yeah, but you've mentally suggested it to me now.
 
-[02:43:46] Caller 24:  
+[02:43:46] Caller 24 (Ten):  
 I know, but listen, like what if you see me, wave to me or something.
 
 [02:43:51] Art Bell:  
 You mean like if I look down in the OJ and there you are swimming around?
 
-[02:43:54] Caller 24:  
+[02:43:54] Caller 24 (Ten):  
 Next to Mona, we're all going ew. I was like oh, then I kind of like woke up. Isn't that strange?
 
 [02:44:02] Art Bell:  
 Yes.
 
-[02:44:02] Caller 24:  
+[02:44:02] Caller 24 (Ten):  
 You ever done it?
 
 [02:44:03] Art Bell:  
 No.
 
-[02:44:04] Caller 24:  
+[02:44:04] Caller 24 (Ten):  
 Why not?
 
 [02:44:06] Art Bell:  
 I just answered your question. I don't know. I haven't done it. You asked me, have I ever done it? No.
 
-[02:44:12] Caller 24:  
+[02:44:12] Caller 24 (Ten):  
 We ought to try it. You know why?
 
 [02:44:14] Art Bell:  
 Why?
 
-[02:44:14] Caller 24:  
+[02:44:14] Caller 24 (Ten):  
 Well, because it's like cheaper than regular travel. It's good for the earth.
 
 [02:44:20] Art Bell:  
 I travel enough as it is. I'm going to be going to Alaska and then Egypt and everything. So
 
-[02:44:24] Caller 24:  
+[02:44:24] Caller 24 (Ten):  
 I know. You think?
 
 [02:44:26] Art Bell:  
 Maybe when I stop doing these cruises, I'll give it a shot.
 
-[02:44:30] Caller 24:  
+[02:44:30] Caller 24 (Ten):  
 You're going to stop doing cruises?
 
 [02:44:32] Art Bell:  
 I said when I do. Well, everything has a life, right?
 
-[02:44:35] Caller 24:  
+[02:44:35] Caller 24 (Ten):  
 Are they going to let you on shore in Egypt? That's what I wanted to know, because I heard the.
 
 [02:44:39] Art Bell:  
 Well, I imagine they would let me on shore. The question is whether.
 
-[02:44:42] Caller 24:  
+[02:44:42] Caller 24 (Ten):  
 Chopping off of heads in the whole story.
 
 [02:44:44] Art Bell:  
