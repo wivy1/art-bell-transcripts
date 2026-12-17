@@ -1179,25 +1179,25 @@ How you doing? Bob from Philadelphia.
 Yes, yes. Hi, Bob.
 
 [01:26:42] Caller 5 (Bob):  
-Okay, this is not a real long story, but it's a little complicated. My father was a dentist. He purchased the house to put his practice in back in the early 1940s. I was born in 41. As a child, I went to the house while it was being renovated.
+Okay, this is not a real long story, but it's a little complicated. My father was a dentist. He purchased the house to put his practice in back in the early 1940s. I was born in '41. As a child, I went to the house while it was being renovated.
 
 [01:26:55] Art Bell:  
 Yes, sir.
 
 [01:26:56] Caller 5 (Bob):  
-And on the second floor is a three-story building. On the second floor, I felt really freezing cold, unusually cold considering the rest of the building wasn't you know wasn't chilly in any way. And I felt that I was being watched. Well, you know, my father said, "No, you know, you're just you know being silly, so forth and so on." I didn't start to actually live in the building until the 1960s, and I was brought up to be one of these people who you know did not in fact believe in any such thing as paranormal ghosts, any of that kind of thing.
+And on the second floor—it's a three-story building. On the second floor, I felt really freezing cold, unusually cold considering the rest of the building wasn't, you know, wasn't chilly in any way. And I felt that I was being watched. Well, you know, my father said, "No, you know, you're just you know being silly, so forth and so on." I didn't start to actually live in the building until the 1960s, and I was brought up to be one of these people who you know did not in fact believe in any such thing as paranormal ghosts, any of that kind of thing.
 
 [01:27:30] Art Bell:  
 I understand. Yes.
 
 [01:27:31] Caller 5 (Bob):  
-And the deal was is that I purchased the house in 1970. I got married, and my wife and I lived in this house. Anyway, my wife had said to me, "You know, you're talking to yourself. Why are you talking to yourself?" And I said, Oh, I said that's not me. She said, Well, why, you know, isn't it you? Who's doing the talking if it's not you? There's only two of us here,
+And the deal was is that I purchased the house in 1970. I got married, and my wife and I lived in this house. Anyway, my wife had said to me, "You know, you're talking to yourself. Why are you talking to yourself?" And I said, "Oh," I said, "that's not me." She said, "Well, why, you know, isn't it you? Who's doing the talking if it's not you? There's only two of us here."
 
 [01:27:51] Art Bell:  
 Right?
 
 [01:27:52] Caller 5 (Bob):  
-And I said, Well, I said, you know, turn on the water. I happened to be in the bathroom at the time, which is a pretty good sized room. I said, turn on the water in the sink, and she turned it on. I said, can you hear these voices better?
+And I said, "Well," I said, "you know, turn on the water." I happened to be in the bathroom at the time, which is a pretty good-sized room. I said, "Turn on the water in the sink," and she turned it on. I said, "Can you hear these voices better?"
 
 [01:28:03] Art Bell:  
 Yeah.
@@ -1212,7 +1212,7 @@ I built more Heathkits than I can tell you.
 Yes, I have a closet full of those myself.
 
 [01:28:50] Art Bell:  
-That was an electronics manufacturer, folks, of old ham gear and in fact they did audio, even television in Benton Harbor, Michigan, I believe. Right?
+That was an electronics manufacturer, folks, of old ham gear. In fact, they did audio, even television, in Benton Harbor, Michigan, I believe. Right?
 
 [01:29:01] Caller 5 (Bob):  
 That's right. That's exactly right. I had I built a little GR-104, you know, portable TV, and I built radios. And anyway, one of the things that I had done is I had purchased a bunch of kits that all had to do with security. There was, you know, ultrasonic detectors, you know, transducers. There were all kinds. It was a base unit, a phone dialer, a whole bunch of this stuff.
@@ -1293,7 +1293,7 @@ That's exactly what had happened. That was when I decided that you know probably
 I guess not.
 
 [01:33:10] Caller 5 (Bob):  
-Yeah, yeah. Actually, what it was more my wife's decision not to do.
+Yeah, yeah. Actually, what it was was more my wife's decision not to do.
 
 [01:33:14] Art Bell:  
 Did you get any photographs?
