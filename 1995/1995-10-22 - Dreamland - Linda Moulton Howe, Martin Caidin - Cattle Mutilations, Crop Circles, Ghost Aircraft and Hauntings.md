@@ -429,7 +429,7 @@ The less icy and more rocky it is, the more of it is likely to be found. But aga
 [00:44:13] Bob Hirshon (recording):  
 So you might find fragments of the meteorites that caused a crater. Just don't expect to be too impressed. And if you've got a science question, just dial 1-800-WHY-ISIT. We'll try to impress you with our answer. For the American Association for the Advancement of Science, I'm Bob Hirshon on the Mutual Broadcasting System.
 
-[00:44:32] Ross Mitchell:  
+[00:44:32] Ross Mitchell (recording):  
 This is Talk 102, WTAZ, Morton-Peoria, Central Illinois Talk Radio.
 
 [00:44:45] Jan Johnson:  
