@@ -1376,61 +1376,61 @@ Gurgle, gurgle. So there it is. That's Reuters news from London. The, the - it s
 [01:43:43] Art Bell:  
 An awful lot to talk about this morning. Before the bottom of the hour, just let's try one call. Wild card line, you're on the air. Good morning.
 
-[01:43:51] Caller 19 (Charlie):  
+[01:43:51] Caller 19 (Charlie Liberal):  
 Yeah, this is Charlie Liberal in California.
 
 [01:43:54] Art Bell:  
 Hallelujah.
 
-[01:43:55] Caller 19 (Charlie):  
+[01:43:55] Caller 19 (Charlie Liberal):  
 First of all, let me just say that I want to thank Bill Clinton for finally coming out and giving these religious Bible thumpers who are trying to take over a political party what for.
 
 [01:44:10] Art Bell:  
 Yeah, really let him have it, didn't he?
 
-[01:44:12] Caller 19 (Charlie):  
+[01:44:12] Caller 19 (Charlie Liberal):  
 Well, I think they're finally starting to realize that normal people out there are not going to stand for this, and I think, I think it was the thing, it was the thing with -
 
 [01:44:21] Art Bell:  
 You know what he did, Charles? He actually called Falwell - well, he said it was not a very Christian thing of him to do, and sort of saying -
 
-[01:44:31] Caller 19 (Charlie):  
+[01:44:31] Caller 19 (Charlie Liberal):  
 Falwell. Let's face it, Fal - the Reverend, and I use the term loosely.
 
 [01:44:35] Art Bell:  
 The Reverend.
 
-[01:44:35] Caller 19 (Charlie):  
+[01:44:35] Caller 19 (Charlie Liberal):  
 The Reverend Falwell. I mean, the guy's, the guy's a scuzz. The guy's a scuzz bucket. Those guys get on TV. They collect all this money. It's just like that fool who got on TV a couple years ago and said God was going to kill him if, if people didn't send in money to him. I mean, that's the level that these guys are at.
 
 [01:44:52] Art Bell:  
 Well, I follow you. I wouldn't call him a scuzz bucket. I think that, you know, don't you worry about being eternally damned, Charles?
 
-[01:44:59] Caller 19 (Charlie):  
+[01:44:59] Caller 19 (Charlie Liberal):  
 No, I was, I - when, when that guy did that, I was going to call into the, into his show and say, "I'm going to send the money to God and so he can hurry up and kill the guy." I mean, I could care less whether God killed him or not. But the guys, the, the - what Bill Clinton's basically saying is that these people have no right to, to involve themselves in politics to the level that they've done.
 
 [01:45:22] Art Bell:  
 And how about that, Rush Limbaugh?
 
-[01:45:24] Caller 19 (Charlie):  
+[01:45:24] Caller 19 (Charlie Liberal):  
 Rush, well, Rush Limbaugh, well, the man is politically extreme, and he spends - and he's, and he's got an open air three hours a day.
 
 [01:45:34] Art Bell:  
 Ah, yeah.
 
-[01:45:35] Caller 19 (Charlie):  
+[01:45:35] Caller 19 (Charlie Liberal):  
 Basically, attack and lie about Bill Clinton's record. And when you've got somebody lying about your record three hours a day, that's bound to distort every single thing that you're doing.
 
 [01:45:48] Art Bell:  
 And by God, it's got to be stopped. We need a little regulation.
 
-[01:45:52] Caller 19 (Charlie):  
+[01:45:52] Caller 19 (Charlie Liberal):  
 The man is making. The man is making.
 
 [01:45:54] Art Bell:  
 Hey, Charles, look, I'm at the bottom of the hour. Do you want to hold on?
 
-[01:45:57] Caller 19 (Charlie):  
+[01:45:57] Caller 19 (Charlie Liberal):  
 Yes, thank you.
 
 [01:45:57] Art Bell:  
@@ -1447,43 +1447,43 @@ Ooh, ooh, that's pretty severe stuff.
 
 Now back to one in sympathy with that kind of rhetoric. Charles, you're back on the air again.
 
-[01:49:17] Caller 19 (Charlie):  
+[01:49:17] Caller 19 (Charlie Liberal):  
 Well, you're damn right Bill Clinton should be upset. I think it'd be on the - it would be on the same level if I got a radio talk show and I constantly three hours a day was bombarding you. Art Bell was late paying his taxes. Art Bell is always late showing up to work.
 
 [01:49:32] Art Bell:  
 Charlie, Charlie, don't you really want to retain the right to do that though? I mean, one day you might want to go on the radio.
 
-[01:49:40] Caller 19 (Charlie):  
+[01:49:40] Caller 19 (Charlie Liberal):  
 Here's, here's what -
 
 [01:49:41] Art Bell:  
 Come on, Charlie, answer that.
 
-[01:49:42] Caller 19 (Charlie):  
+[01:49:42] Caller 19 (Charlie Liberal):  
 Well, I'm not saying that the, the, you know, the man -
 
 [01:49:45] Art Bell:  
 Well, what are you saying? What are you saying?
 
-[01:49:48] Caller 19 (Charlie):  
+[01:49:48] Caller 19 (Charlie Liberal):  
 That's the main thing. Let me give you a rare compliment. You know, it's - sure you distort Bill Clinton's record, and, and sure you're an extremist, and sure sometimes you don't know what you're talking about.
 
 [01:49:59] Art Bell:  
 Get to the damn compliment. Come on.
 
-[01:50:01] Caller 19 (Charlie):  
+[01:50:01] Caller 19 (Charlie Liberal):  
 At least, at least you don't spend ninety percent of your show bombarding Bill Clinton. You spend like forty percent of your show bombarding Bill Clinton, and sixty percent of your show talking about Martians building towers on the moon, but at least that's fifty-fifty. This guy basically should change his show from The Rush Limbaugh Show to the Attack Bill Clinton Show because that's all he does.
 
 [01:50:26] Art Bell:  
 Fine, bitch, bitch, bitch. All right, but listen, Charlie, if he can have, in other words, I guess we're saying he has a right to have the Attack Bill Clinton show if that's what he wants it to be, and, and you have a right to have an Attack Art Bell show if you want it to be that way. Now, Charlie, you don't want to lose that right, do you?
 
-[01:50:44] Caller 19 (Charlie):  
+[01:50:44] Caller 19 (Charlie Liberal):  
 No, but what Bill Clinton is saying is that it's, it's a right, but it's irresponsible, and there's a difference between giving people rights and just letting people do what the heck they want to do.
 
 [01:50:56] Art Bell:  
 All right,
 
-[01:50:56] Caller 19 (Charlie):  
+[01:50:56] Caller 19 (Charlie Liberal):  
 Well, that he's crossed. I think, Art - I think he's crossed over that line, and I think what Bill Clinton is saying is we need to push Rush Limbaugh back a little, and we absolutely must stop the religious right. And I think the people like yourself, well, you're an extremist, but I mean, normal people, even in the Republican Party, should fear the religious Bible thumpers from getting into the political ring.
 
 [01:51:23] Art Bell:  
