@@ -683,7 +683,7 @@ Yes, but obviously, as you go back farther and farther in time, there are fewer 
 Right, but then you've calibrated essentially anyway.
 
 [00:54:12] Paul Mayewski:  
-Yes, but to answer your question about 50,000 years, by the time you get back that far, there are fewer ways to calibrate, so there would be error on 50,000 years of perhaps one to two thousand years, perhaps a little bit more, perhaps not. However, if you looked at a chunk of ice that was five hundred years long, you could actually say that it was absolutely five hundred years long because we can count each one of the years in there. It may tend to float a little bit in time. If you go to the younger part of the record, the errors would be significantly smaller. Ten thousand years ago, the error might only be in very very good ice cores, a hundred or two hundred years.
+Yes, but to answer your question about 50,000 years, by the time you get back that far, there are fewer ways to calibrate, so there would be error on 50,000 years of perhaps 1,000 to 2,000 years, perhaps a little bit more, perhaps not. However, if you looked at a chunk of ice that was five hundred years long, you could actually say that it was absolutely five hundred years long because we can count each one of the years in there. It may tend to float a little bit in time. If you go to the younger part of the record, the errors would be significantly smaller. Ten thousand years ago, the error might only be in very very good ice cores, a hundred or two hundred years.
 
 [00:54:56] Art Bell:  
 How do you go to some of these places that it says you go to here? I mean, the Tibetan Plateau, the Himalayas. I mean, are you out there climbing mountains, or how? What do you do? Or does somebody else climb for you, or what?
@@ -776,7 +776,7 @@ Once again, the very highly credentialed Dr. Paul Mayewski. Doctor, I got an ema
 Well, it would certainly be operating at a much faster rate than the events that we're talking about. But we are talking about very dramatic changes in climate that are occurring in less than ten years and lasting several hundred years and going away in less than ten years. And these are such dramatic changes in climate that it would be the equivalent of, for example, on the east coast of or the northeast coast of the United States, going from a winter condition today of maybe two to three months to winters that lasted probably twelve months, and that would be a dramatic change in your life. It wouldn't necessarily freeze you in place, but it would be a dramatic change in your life.
 
 [01:09:18] Art Bell:  
-Nevertheless, where could this possibly fit in? Is this like the pyramids, just an eternal mystery, and the kind of study that you do? In other words, nobody knows, or is there any scientific explanation for what occurred?
+Nevertheless, where could this possibly fit in? Is this like the pyramids, just an eternal mystery in the kind of study that you do? In other words, nobody knows, or is there any scientific explanation for what occurred?
 
 [01:09:36] Paul Mayewski:  
 You're talking about for the woolly mammoth.
@@ -923,7 +923,7 @@ Yes.
 Is it a very young science as compared to what else we've been looking at scientifically now for those years we have looked scientifically? Are would the ice cores be a fairly young science still with a lot to be found out?
 
 [01:24:37] Paul Mayewski:  
-Yes, there's sort of a methodology more than anything else, and the first ice cores, the deep ice cores, were first ones were collected in the late 1960s, early 1970s. Our ability to be able to analyze these records and come up with the sorts of results that we're now publishing and is really was only available as of probably the middle 1980s or the early 1980s.
+Yes, there's sort of a methodology more than anything else, and the first ice cores, the deep ice cores, were first ones were collected in the late 1960s, early 1970s. Our ability to be able to analyze these records and come up with the sorts of results that we're now publishing really was only available as of probably the middle 1980s or the early 1980s.
 
 [01:25:02] Art Bell:  
 Aren't they coring at Lake Vostok?
