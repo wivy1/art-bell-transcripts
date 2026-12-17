@@ -2196,7 +2196,13 @@ I enjoyed it immensely. Since then I've had other surgeries and I'm cancer free 
 Well, I don't discount any of it. Thank you. It is entirely possible that what he says is exactly true, or perhaps it not. I don't know, but he did affect a very, very good interview. There was no question about it, and I think a lot of people were prepared to object strenuously to what he was going to say, and found it difficult to do because of the manner of his delivery, which reflects back to the previous caller. West of the Rockies, you're on the air.
 
 [02:56:01] Caller 18 (Dean):  
-Hello, Mr. Bell. Good evening. Good evening. My name is Dean. I'm calling from Vacaville, California.
+Hello, Mr. Bell. Good evening.
+
+[02:56:02] Art Bell:  
+Good evening.
+
+[02:56:03] Caller 18 (Dean):  
+My name is Dean. I'm calling from Vacaville, California.
 
 [02:56:06] Art Bell:  
 Vacaville, yes, sir.
