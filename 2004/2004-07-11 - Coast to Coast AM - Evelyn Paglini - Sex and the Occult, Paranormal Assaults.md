@@ -129,7 +129,7 @@ How you doing, sir?
 I'm doing okay.
 
 [00:28:56] Caller 3 (Stephen):  
-This is Stephen. Listen to me on WDAK in Columbus, Georgia.
+This is Stephen. Listen to you on WDAK in Columbus, Georgia.
 
 [00:29:00] Art Bell:  
 Yes, sir.
@@ -393,7 +393,7 @@ Boston, Michigan.
 Okay.
 
 [00:38:19] Caller 8 (Gerald):  
-Hey, I just like to say a comment on your movie.
+Hey, I'd just like to say I'd like to comment on your movie.
 
 [00:38:23] Art Bell:  
 Oh, The Day After Tomorrow.
@@ -420,7 +420,7 @@ I hear a panting dog.
 Oh yeah, that's my dog.
 
 [00:39:29] Art Bell:  
-Yeah well, either that you've got a pretty unusual brother or sister. Anyway, anything else?
+Yeah well, either that or you've got a pretty unusual brother or sister. Anyway, anything else?
 
 [00:39:36] Caller 8 (Gerald):  
 Yeah, I'd like to comment also since you talked about your cats, it seems that a lot of people are calling about dogs.
@@ -510,7 +510,7 @@ Well, I'm telling you, it's changing. I mean, it's obvious, and I think everybod
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [00:43:49] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:30] Art Bell:  
 I just took a one in a million photograph. You know, during the break, I went next door to see Ramona as I normally do. And we've got she's got a little hobby room in there, and you know, there's a single bed in there for visitors and that sort of thing. That's where her computer is, and she generally spends all her time when I'm on the air or and or otherwise on the radio. And ha, you'll never see this-not in a million years. To you, it might be nothing, but in our household, it's one in a million. I've got a wild cat named Comet. You can't take Comet's picture. You can't do it. I mean, this cat sees a camera come. He'll just take off a million miles an hour. But I tricked him. I did it. Here, I went into the bedroom, and here are all four of our cats lying on this bed. And so I snuck in, and I got the camera, and I whipped around the corner and took a picture. Of course, Comet's now under the bed, but it's the first time I've been able to get a photograph of all four of them together ever. And I whipped it down to the right size, sent it off to the website, and within minutes it should be up there for all of you to see. There are all four of our animals-an extremely rare picture which I snapped during the break and processed during the break and sent up to the internet during the break.
@@ -1770,7 +1770,7 @@ Incredible to me what music can do, just incredible. I'm Art Bell and this is Co
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:34] Art Bell:  
-Okay, it's your turn coming up with Dr. Evelyn Paglini, and just because we want to do it, we're asking those of you who have experienced a psychic sexual attack of this sort to call, and everybody else kind of sit back and listen because that's exactly where we're headed next. The fast blasts are coming in, millions of them. I'm never going to be able to get all of them, so I certainly apologize for that. Evelyn, if you're ready, we've got a lot of people on the phone.
+Okay, it's your turn coming up with Dr. Evelyn Paglini, and just because we want to do it, we're asking those of you who have experienced a psychic sexual attack of this sort to call, and everybody else kind of sit back and listen because that's exactly where we're headed next. The fast blasts are coming in, millions of them. I'm never going to be able to get to all of them, so I certainly apologize for that. Evelyn, if you're ready, we've got a lot of people on the phone.
 
 [02:12:13] Evelyn Paglini:  
 I'm ready.
@@ -2004,7 +2004,7 @@ Exactly.
 You got it.
 
 [02:20:46] Caller 13:  
-Exactly, and what really, and I had a lot of spiritual a lot of friends who were not necessarily in the occult, but very spiritually knowledgeable. And I had a friend of mine came over one day, and she told me she had this dream about me, and she said that she had seen me on a stage, and she had seen this black thing come up towards me, and it was entering me sexually, was penetrating me sexually, and I knew at the minute that she said that that there was that whatever was going on with me was really happening because we were very close, and I was terrified, and so I went to some other people who were very knowledgeable about this stuff, and they explained to me that you know that nothing could come into my realm if I didn't allow it to, and that I really needed to confront this thing and tell it to go away, and that it had no business coming near me. And so, for about a week, I did this every night. I would just stay awake and tell this thing leave me alone. And because I knew something was going on, and it stopped. And but I mean, I literally got out of my bed one night. I mean, I heard I could hear. I actually heard voices in my house calling my name. And I literally jumped out of my bed and told it to get the hell out of my house and to stay away from me. That I was, you know, go back to where you come because you're not welcome here. And it left. And I haven't been bothered with that kind of thing since.
+Exactly, and what really, and I had a lot of spiritual, I have a lot of friends who were not necessarily in the occult, but very spiritually knowledgeable. And I had a friend of mine came over one day, and she told me she had this dream about me, and she said that she had seen me on a stage, and she had seen this black thing come up towards me, and it was entering me sexually, was penetrating me sexually, and I knew at the minute that she said that that there was that whatever was going on with me was really happening because we were very close, and I was terrified, and so I went to some other people who were very knowledgeable about this stuff, and they explained to me that you know that nothing could come into my realm if I didn't allow it to, and that I really needed to confront this thing and tell it to go away, and that it had no business coming near me. And so, for about a week, I did this every night. I would just stay awake and tell this thing leave me alone. And because I knew something was going on, and it stopped. And but I mean, I literally got out of my bed one night. I mean, I heard I could hear. I actually heard voices in my house calling my name. And I literally jumped out of my bed and told it to get the hell out of my house and to stay away from me. That I was, you know, go back to where you come because you're not welcome here. And it left. And I haven't been bothered with that kind of thing since.
 
 [02:22:28] Art Bell:  
 All right, so that's just pure projection of willpower, Evelyn. Right?
