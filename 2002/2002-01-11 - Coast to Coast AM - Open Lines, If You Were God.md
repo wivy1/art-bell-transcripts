@@ -592,7 +592,7 @@ That's from the movie with George Burns and John Denver, Oh, God! They asked him
 Make the seeds smaller.
 
 [00:37:46] Caller 11:  
-Yeah, you said he made the seeds smaller.
+Yeah, you said he may have made the seeds smaller.
 
 [00:37:49] Art Bell:  
 Well, then this isn't original then. You had to steal this from a movie.
@@ -1513,7 +1513,7 @@ Yes.
 They carry you, and it's just wonderful.
 
 [01:20:44] Art Bell:  
-Well, that's why I do it. Give these affiliates credit.
+Well, that's the way to do it. Give these affiliates credit.
 
 [01:20:46] Caller 27 (Troy):  
 Little boy, you bet. Listen, I have my granddaughter here, staying up, who is 12. She's sleeping beside me. Her answer was, she would like to see everybody's questions about the universe answered.
@@ -2011,7 +2011,7 @@ Well, I mean, you know, I suppose in a roundabout way, you're saying everybody s
 But this person has, and I want to give a website has revealed.
 
 [01:49:14] Art Bell:  
-Oh no no no! We just undersee it now. That's another rule you break. We don't give websites. Besides, 37, 16, 5, and 1, and you damn well ought to know what that means. Wildcard line, you're on the air.
+Oh no no no! We just want to see it. Now, that's another rule you break. We don't give websites. Besides, 37, 16, 5, and 1, and you damn well ought to know what that means. Wildcard line, you're on the air.
 
 [01:49:30] Caller 36 (George):  
 Good evening, Art. It's a pleasure to talk to you today. I'm George from Queens. Talk, listen to you on WABC.
@@ -2161,7 +2161,7 @@ Exactly.
 Well, today a shark. The earthworm, and they have both sexes in one body. Know how much that would calm down a household. Not to have him and her fighting over stuff, and to take it one step further, I think I'd make everybody the same color. And I have no idea what color that could be-green, blue-I don't care.
 
 [01:55:03] Art Bell:  
-But my wife came in. My wife came in a little while ago and said polka dots. There you go. But then you know we'd find people with differently placed polka dots, and God help somebody who would be born with dashes, right? So you know, I'm sure we'd get around to it if we still wanted. But anyway, I appreciate your call.
+But my wife came in. My wife came in a little while ago and said polka dots. There you go. But then you know we'd find people with differently placed polka dots, and God help somebody who would be born with dashes, right? So you know, I'm sure we'd get around to it if we still want it. But anyway, I appreciate your call.
 
 [01:55:21] Caller 37 (Jim):  
 Okay, thanks, Art.
@@ -2290,7 +2290,7 @@ Yes, Dennis.
 Yes, sir.
 
 [01:59:06] Caller 40 (Dennis):  
-Thanks for bringing back Phaedra. I'd only heard that two or three times when I first came out.
+Thanks for bringing back Phaedra. I'd only heard that two or three times when it first came out.
 
 [01:59:13] Art Bell:  
 Yes.
