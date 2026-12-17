@@ -1829,7 +1829,7 @@ Mr. Steiger, you I think back in the '60s you wrote a book called Flying Saucers
 Yeah. Yeah. That's way back.
 
 [02:37:26] Caller 7:  
-Yes. A lot of some researchers still agree with that, like Bud Hopkins and Doctor David Jacobs.
+Yes. A lot of some researchers still agree with that, like Budd Hopkins and Doctor David Jacobs.
 
 [02:37:33] Art Bell:  
 That's right.
