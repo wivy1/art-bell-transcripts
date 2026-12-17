@@ -2580,7 +2580,7 @@ All right. That would be great. I'd love to do this.
 [02:01:26] Art Bell:  
 All right. Good.
 
-[02:01:28] Unknown Speaker 1:  
+[02:01:28] Caller 26:  
 Ask about is Johnny Gimble, and I have never heard a person that could make a violin swing in a Western band like he can when he's played with you.
 
 [02:01:42] Willie Nelson:  
@@ -2637,7 +2637,7 @@ Well, I think, yeah, I think people can they feel what you feel if you feel it d
 [02:03:13] Art Bell:  
 That that's exactly it. That's exactly it. Hold on, Willie. We're at the bottom of the hour. We'll be right back.
 
-[02:03:52] Unknown Speaker 2:  
+[02:03:52] Unknown Speaker 1:  
 I was selling timeshare there at the time. And I saw these buses, and I said, "Surely that's not." And I drove up, and sure enough, it was you. But they said that you were in Wilmington, some place, getting ready for a concert, and I really had a hard time believing that. I thought you were on the golf course somewhere, but they wouldn't tell us where.
 
 [02:04:08] Art Bell:  
