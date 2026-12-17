@@ -4,7 +4,7 @@
 **Guest:** Rob Riggs  
 **Topics:** Big Thicket Mysteries, Ghost Lights, Bigfoot  
 
-[00:01:02] Ross Mitchell:  
+[00:01:02] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:38] Art Bell:  
@@ -1318,7 +1318,7 @@ Yes, they understand this concept. And what they say is the world that we have l
 [01:23:14] Art Bell:  
 That's exactly what they told me. Hold on, we're at the top of the hour. That's exactly what they told me. For hours, I interviewed Hopi elders on this program. That's what it came down to. If you heard it. I am a night creature. But I do live in a structure. We'll be right back.
 
-[01:25:20] Ross Mitchell:  
+[01:25:20] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:55] Art Bell:  
