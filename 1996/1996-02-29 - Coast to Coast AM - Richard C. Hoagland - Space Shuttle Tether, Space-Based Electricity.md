@@ -8,19 +8,25 @@
 Back now to Richard C. Hoagland with this, an NBC update from Los Angeles. According to Tina, I think it's Tina, who sent this along. She says the space shuttle came within 50 feet of the satellite, according to NBC, and saw it floating in space dust. Still not close enough to get it though. The satellite, she says, according to NBC, is expected to enter Earth's atmosphere within three weeks and burned up. Richard, there's the latest.
 
 [00:00:29] Richard C. Hoagland:  
-Run that line again. They came within 50
+Run that line again. They came within 50 feet?
 
 [00:00:32] Art Bell:  
-Feet. That's what this says. Now it could be wrong. It's no,
+That's what this says. Now it could be wrong. It's-
 
 [00:00:35] Richard C. Hoagland:  
-That, that, that the orbits are totally wrong. There's no way that they could have, you know, come back around.
+No, that, that, that the orbits are totally wrong. There's no way that they could have, you know, come back around.
 
 [00:00:41] Art Bell:  
-Oh, you wouldn't think. I wouldn't have thought so either. Well, it's
+Oh, you wouldn't think. I wouldn't have thought so either.
 
 [00:00:44] Richard C. Hoagland:  
-Simple celestial mechanics. That, that, I mean, that can't be. It, it just doesn't make any sense. Right. See, all right. Let me let me start at the beginning on this. The reason this physics is important is because ultimately, the physics I'm talking about is a physics that allows you to intervene in the terrestrial environment in a meaningfully positive way, and and and effect change that will preserve the environment.
+Well, it's simple celestial mechanics. That, that, I mean,
+
+[00:00:47] Art Bell:  
+That can't be.
+
+[00:00:48] Richard C. Hoagland:  
+It, it just doesn't make any sense. Right. See, all right. Let me start at the beginning on this. The reason this physics is important is because ultimately, the physics I'm talking about is a physics that allows you to intervene in the terrestrial environment in a meaningfully positive way, and effect change that will preserve the environment.
 
 [00:01:10] Art Bell:  
 Okay, that's
@@ -32,16 +38,16 @@ Earthquake.
 Yeah, that's the end application.
 
 [00:01:13] Richard C. Hoagland:  
-The ionosphere, the
-
-[00:01:14] Art Bell:  
-Ozone
-
-[00:01:15] Richard C. Hoagland:  
-Layer, whatever.
+The ionosphere, the ozone layer, whatever.
 
 [00:01:15] Art Bell:  
-That's the end application. That's the end application. We'll get to that. But what the hell is it?
+That's the end application.
+
+[00:01:17] Richard C. Hoagland:  
+That's the end application.
+
+[00:01:18] Art Bell:  
+We'll get to that. But what the hell is it?
 
 [00:01:19] Richard C. Hoagland:  
 Well, hyperdimensional physics is actually a hundred years old in terms of the current terrestrial civilization. The founder of modern physics, James Clerk Maxwell, who was a physicist working in England about 150 years ago, a little over 100 years ago, who was a a brilliant and wide spectrum kind of person.
@@ -88,16 +94,16 @@ The essence of mathematics behind Maxwell's multidimensional reality is a vortic
 We could. I was just-I'm trying to get this explanation of what hyperdimensional physics is basically.
 
 [00:05:57] Richard C. Hoagland:  
-Well, the point is that it is a physics which is transcendent of three dimensions, you know, up, down, left, right, back, and forth - and
+Well, the point is that it is a physics which is transcendent of three dimensions.
 
 [00:06:04] Art Bell:  
-There are, are there not, certain points on Earth where these-I don't like to use the word a door, but where this energy may be tapped or manipulated-and more
+You know, up, down, left, right, back, and forth - and there are, are there not, certain points on Earth where these-I don't like to use the word a door, but where this energy may be tapped or manipulated-and
 
 [00:06:17] Richard C. Hoagland:  
-Efficiently,
+More efficiently.
 
 [00:06:18] Art Bell:  
-More efficiently-and these these points occur at a certain place on Earth, which is well,
+More efficiently-and these points occur at a certain place on Earth, which is well,
 
 [00:06:23] Richard C. Hoagland:  
 They occur on any planet or around any planet because it turns out that you can take the the physics of the world we know, electromagnetism, gravity, nuclear forces, and all that, and put them into these original Maxwell equations and mix them liberally with a few other mathematicians like Coxeter and others, that Bucky Fuller turns out to have been a big fan of, which you'll find in the references to *Monuments of Mars*. And if you stir properly and look at them with the right kind of glasses, you wind up with a set of predictions that say that certain bizarre events that are inexplicable by current physics are very neatly and adequately explained and predicted by a hyperdimensional, multidimensional, Maxwellian classical physical view of the world. When I say the world, I mean reality, which is from here to Alpha Centauri, here to Andromeda, here to the farthest galaxy we know.
@@ -109,10 +115,10 @@ All right, that will bring us then, because of time, to the satellite.
 Now, we're not tightly bounded by that hour, by the way, because I want to do this right.
 
 [00:07:31] Art Bell:  
-I see. This
+I see.
 
 [00:07:31] Richard C. Hoagland:  
-Is this is important.
+This is important.
 
 [00:07:33] Art Bell:  
 Uh huh. Well, then my right hand comes down by your word.
@@ -144,7 +150,7 @@ Yes, the whole thing is a carbon copy, and the reason is that that night Voyager
 So, but Voyager 2, of course, didn't have anything tethered; it was all by itself. But you're saying it entered a far greater, if you look at numbers,
 
 [00:11:15] Richard C. Hoagland:  
-Exactly. If you look at the numbers, the physical effects on an object in space are proportional to a quantity we call angular momentum. If I'm a little spacecraft flying by a massive, rapidly spinning planet like Saturn, or I'm a big spacecraft, 12 miles wide, you know, because that's really the the size spacecraft that NASA created the other night. Yes. Yes. And I'm moving at 17,000 miles an hour around a relatively tiny planet like the Earth, spinning much slower than Saturn. If you look at the numbers, the effects can be almost the same. And NASA, nobody has a clue as to what's going on.
+Exactly. If you look at the numbers, the physical effects on an object in space are proportional to a quantity we call angular momentum. If I'm a little spacecraft flying by a massive, rapidly spinning planet like Saturn, or I'm a big spacecraft, 12 miles wide, you know, because that's really the size spacecraft that NASA created the other night. Yes. Yes. And I'm moving at 17,000 miles an hour around a relatively tiny planet like the Earth, spinning much slower than Saturn. If you look at the numbers, the effects can be almost the same. And NASA, nobody has a clue as to what's going on.
 
 Now, there's all kinds of other little wonderful data points that I will get to, you know, later in our discussion. The bottom line is that you know if you don't learn the lessons of history, you are doomed to repeat them.
 
@@ -170,16 +176,19 @@ Those astronauts were terrified.
 Terrified, and they made they went out of their way to say we're not afraid.
 
 [00:12:56] Richard C. Hoagland:  
-Think about this, all right. How much time do we have before the next break? Enough. Okay. This is the the physical situation. Let's describe the mechanics of this for people who don't know anything about celestial mechanics. You have a shuttle, which is like an airplane, about the size of a DC-9.
+Think about this, all right. How much time do we have before the next break?
+
+[00:12:59] Art Bell:  
+Enough.
+
+[00:13:00] Richard C. Hoagland:  
+Okay. This is the physical situation. Let's describe the mechanics of this for people who don't know anything about celestial mechanics. You have a shuttle, which is like an airplane, about the size of a DC-9.
 
 [00:13:12] Art Bell:  
 Right.
 
-[00:13:12] Unknown Speaker 1:  
-All
-
 [00:13:12] Richard C. Hoagland:  
-Right. It's in orbit 185 miles around the Earth, slightly inclined to the equator, moving at about 18,000 miles per hour. All right.
+All right. It's in orbit 185 miles around the Earth, slightly inclined to the equator, moving at about 18,000 miles per hour. All right.
 
 [00:13:21] Art Bell:  
 Okay.
@@ -247,11 +256,8 @@ Correct.
 [00:16:17] Richard C. Hoagland:  
 Think of it as a separate object. It would want to move slower, and the shuttle wants to move faster.
 
-[00:16:22] Art Bell:  
-So these
-
 [00:16:23] Richard C. Hoagland:  
-Satellites, but they're connected by this wire, right?
+So these satellites, but they're connected by this wire, right?
 
 [00:16:25] Art Bell:  
 So the satellite would trail.
@@ -269,19 +275,19 @@ Right, and an acceleration on the tether satellite.
 Uh huh.
 
 [00:16:57] Richard C. Hoagland:  
-All right, because the the ratio is, I mean, what we're talking half a ton to 100 tons.
+All right, because the ratio is, I mean, what we're talking half a ton to 100 tons.
 
 [00:17:01] Art Bell:  
-So with mass and speed, I presume they can calculate the tension that should have been on that line, which
+So with mass and speed, I presume they can calculate the tension that should have been on that line.
 
 [00:17:06] Richard C. Hoagland:  
-Is about 24
+Which is about 24 pounds.
 
 [00:17:07] Art Bell:  
-Pounds.
+24 pounds.
 
 [00:17:08] Richard C. Hoagland:  
-24 pounds. So the the you know when if anybody's gone deep sea fishing, you know that you put a high pound test line, because if you get a shark or a tuna or whatever and it jumps, you don't want the line to break.
+So the, you know, when if anybody's gone deep sea fishing, you know that you put a high pound test line, because if you get a shark or a tuna or whatever and it jumps, you don't want the line to break.
 
 [00:17:21] Art Bell:  
 Right.
@@ -302,13 +308,10 @@ Right.
 You will see a narrowing down and narrow filaments of plastic.
 
 [00:18:32] Art Bell:  
-Kind of a taffy-like thing. Like a taffy,
+Kind of a taffy-like thing.
 
-[00:18:34] Unknown Speaker 2:  
-Exactly.
-
-[00:18:35] Richard C. Hoagland:  
-Like taffy, like that old English taffy used to get.
+[00:18:34] Richard C. Hoagland:  
+Like a taffy, exactly like taffy, like that old English taffy used to get.
 
 [00:18:37] Art Bell:  
 Sure.
@@ -325,8 +328,8 @@ Indicating strongly. Now this is only visual evidence. All right, we got no inst
 [00:19:12] Art Bell:  
 All right, hold it right there. We'll come right back. We're going to be adding stations, including San Francisco and some others. So we'll give them a brief update and continue with Richard C. Hoagland and the real story of what happened to that satellite. Interested? I'll bet you are. Stay right there. You're listening to the CBC Radio Network.
 
-[00:19:47] Unknown Speaker 3:  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code seven zero two seven twenty seven one two two two, and the wild card line is area code seven o two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[00:19:47] Unknown Speaker 1:  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:20:28] Ross Mitchell:  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -379,12 +382,12 @@ Spinning, yes, every 24 hours. The Earth is like a bar magnet. You can kind of m
 What did they, what did they expect?
 
 [00:28:00] Richard C. Hoagland:  
-They expected about thirty-five hundred volts. They expected about half an amp. You know these are standard terms. They expected about as much energy as would be would be used by a hair dryer. All right, a kind of a small hair dryer at that.
+They expected about 3,500 volts. They expected about half an amp. You know these are standard terms. They expected about as much energy as would be used by a hair dryer. All right, a kind of a small hair dryer at that.
 
-Now we are told that this experiment was designed to somehow demonstrate and prove and explore a practical means of generating electricity in space. Now I got to tell you, and DePalma will back me up, that it makes absolutely no sense at all to imagine putting out satellites and wires and all the snickety things that entails to generate less, less electricity than is used by your computer. I mean, several hundred watts is not, is nothing in space. Solar panels or nuclear power, whatever, is much more efficient and much less dangerous. And the reason that the shuttle can't go and get the satellite now and bring it home so we can find out what happened to it. Not enough
+Now we are told that this experiment was designed to somehow demonstrate and prove and explore a practical means of generating electricity in space. Now I got to tell you, and DePalma will back me up, that it makes absolutely no sense at all to imagine putting out satellites and wires and all the snickety things that entails to generate less, less electricity than is used by your computer. I mean, several hundred watts is not, is nothing in space. Solar panels or nuclear power, whatever, is much more efficient and much less dangerous. And the reason that the shuttle can't go and get the satellite now and bring it home so we can find out what happened to it.
 
 [00:29:02] Art Bell:  
-Fuel.
+Not enough fuel.
 
 [00:29:03] Richard C. Hoagland:  
 No, no, no. They're worried that if they got close to it, this wire would wrap itself around the shuttle, mummify it, and they basically couldn't get the payload bay doors closed and they couldn't come home.
@@ -410,13 +413,10 @@ Yeah, of course.
 Or an epileptic fit. But you see, this is exactly what happened to Voyager 2 that night, 15 years ago, in 1981.
 
 [00:30:42] Art Bell:  
-When it passed through
-
-[00:30:43] Unknown Speaker 4:  
-The
+When it passed through the Saturn.
 
 [00:30:43] Richard C. Hoagland:  
-Saturn. When it went through the ring plane of Saturn and the plasma wave experiment from Fred Scarf, dear departed Fred Scarf, who was one of the most lyrical and imaginative scientists in NASA. Worked for TRW, was the principal investigator on the plasma wave experiment. What he did was he would convert his his sensor readings into audio recordings, so you could hear them.
+When it went through the ring plane of Saturn and the plasma wave experiment from Fred Scarf, dear departed Fred Scarf, who was one of the most lyrical and imaginative scientists in NASA. Worked for TRW, was the principal investigator on the plasma wave experiment. What he did was he would convert his sensor readings into audio recordings, so you could hear them.
 
 [00:31:04] Art Bell:  
 Yes.
@@ -425,10 +425,10 @@ Yes.
 Let me read to you. You know, since we're skipping around, let me read to you from the official mission history published by NASA back in 1982, which is on your board, by the way. If people want to read all this stuff, you know, the description of what happened to the satellite, the physics, and everything, there are two releases that are going to be on, on, on our website and are all over the world on the on the internet. Simply use my name as a way to find them, or the Mars mission, or tethered satellite, or any combination of those key words.
 
 [00:31:35] Art Bell:  
-We have links between my web page and yours,
+We have links between my web page and yours, right?
 
 [00:31:38] Richard C. Hoagland:  
-Right? And you, yes, and you will find it. We actually uploaded these tonight. We had to go through AOL to your email, but you should be able to.
+And you, yes, and you will find it. We actually uploaded these tonight. We had to go through AOL to your email, but you should be able to.
 
 [00:31:45] Art Bell:  
 I'll get them and
@@ -440,7 +440,7 @@ I'll get them.
 Yeah.
 
 [00:31:47] Richard C. Hoagland:  
-Let me read to you from NASA's own history. August twenty sixth, nineteen eighty one. As the Voyager spacecraft reemerged from behind Saturn at 11:58 p.m. This is now fifteen years ago. Its radio signals were received at the Deep Space Network station in Australia, and transmitted directly to JPL. That's the NASA Jet Propulsion Laboratory in Pasadena. Mission managers, I'm still quoting from this official mission SP. The SP number, by the way, if you want to get this in your library and read about it,
+Let me read to you from NASA's own history. August 26, 1981. "As the Voyager spacecraft reemerged from behind Saturn at 11:58 p.m." This is now fifteen years ago. "Its radio signals were received at the Deep Space Network station in Australia, and transmitted directly to JPL." That's the NASA Jet Propulsion Laboratory in Pasadena. "Mission managers," I'm still quoting from this official mission SP. The SP number, by the way, if you want to get this in your library and read about it,
 
 [00:32:18] Art Bell:  
 Yes,
@@ -452,9 +452,9 @@ Is, let's see, where am I here? Where am I here? It is SP-451.
 Four five one.
 
 [00:32:31] Richard C. Hoagland:  
-Published in NASA headquarters in 1982, called *Voyages to Saturn* by Dr. David Morrison. It's the official NASA record of the Voyager missions. Anyway, reading from from Morrison, this is Morrison's own words. Mission managers and engineers watched the signal carefully to make sure all went well. Their initial delight at the reacquisition of signal from behind Saturn quickly turned to worry and despair. The telemetry signals. Remember, it takes you 45 minutes to get a radio signal back from Saturn, a billion miles away. The telemetry signals were not normal, and several instruments aboard the spacecraft showed unexplained and peculiar transmissions. Engineering data indicated that near ring plane crossing, the small control thrusters on the spacecraft had made several unprogrammed and unexpected firings. Worst of all, the scan platform, with its cameras and spectrometers, was not pointed where it was supposed to be. As more engineering data from Voyager accumulated, it became evident that the scan platform had frozen in its back and forth or azimuth motion. Unfortunately, it had stopped in a place where sensitive instruments could be damaged by sunlight.
+Published in NASA headquarters in 1982, called *Voyages to Saturn* by Dr. David Morrison. It's the official NASA record of the Voyager missions. Anyway, reading from Morrison, this is Morrison's own words. "Mission managers and engineers watched the signal carefully to make sure all went well. Their initial delight at the reacquisition of signal from behind Saturn quickly turned to worry and despair. The telemetry signals." Remember, it takes you 45 minutes to get a radio signal back from Saturn, a billion miles away. "The telemetry signals were not normal, and several instruments aboard the spacecraft showed unexplained and peculiar transmissions. Engineering data indicated that near ring plane crossing, the small control thrusters on the spacecraft had made several unprogrammed and unexpected firings. Worst of all, the scan platform, with its cameras and spectrometers, was not pointed where it was supposed to be. As more engineering data from Voyager accumulated, it became evident that the scan platform had frozen in its back and forth or azimuth motion. Unfortunately, it had stopped in a place where sensitive instruments could be damaged by sunlight.
 
-Thus, at about 2 a.m. on August 27, instructions were transmitted to move the scan platform to a safe position. By 6 a.m., it was apparent that the spacecraft had responded, and that the initial problems with the other systems had apparently repaired themselves, leaving only the scan platform to be dealt with.
+"Thus, at about 2 a.m. on August 27, instructions were transmitted to move the scan platform to a safe position. By 6 a.m., it was apparent that the spacecraft had responded, and that the initial problems with the other systems had apparently repaired themselves, leaving only the scan platform to be dealt with."
 
 [00:34:15] Art Bell:  
 Did they reboot the unit?
@@ -466,13 +466,13 @@ No,
 They didn't. No, because obviously the satellite took a hit, a spike. That.
 
 [00:34:21] Richard C. Hoagland:  
-Now let me continue. At 9 a.m., the critical playback from the onboard tape recorder began. But even after the tape recordings had been received, it was still not evident how the failure had occurred. Does this sound eerily familiar?
+Now let me continue. "At 9 a.m., the critical playback from the onboard tape recorder began. But even after the tape recordings had been received, it was still not evident how the failure had occurred." Does this sound eerily familiar?
 
 [00:34:34] Art Bell:  
 Sure.
 
 [00:34:35] Richard C. Hoagland:  
-It did not appear to be a discrete event associated with the ring plane, but rather a progressive degradation of the capability of the scan platform to move as directed. Notice now that Morrison is focused totally on the scan platform and seems to have forgotten all the other weirdnesses on the spacecraft.
+"It did not appear to be a discrete event associated with the ring plane, but rather a progressive degradation of the capability of the scan platform to move as directed." Notice now that Morrison is focused totally on the scan platform and seems to have forgotten all the other weirdnesses on the spacecraft.
 
 [00:34:54] Art Bell:  
 Right.
