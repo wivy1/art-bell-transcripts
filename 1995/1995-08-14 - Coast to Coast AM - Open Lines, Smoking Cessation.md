@@ -113,7 +113,7 @@ Yeah, this is Sean from Sacramento.
 Yes, sir.
 
 [00:25:52] Caller 2 (Sean):  
-A couple things. First of all, I think all KST listeners should call in, make sure we get Dreamland on.
+A couple things. First of all, I think all KSTE listeners should call in, make sure we get Dreamland on.
 
 [00:26:00] Art Bell:  
 Well, you do get it, don't you?
