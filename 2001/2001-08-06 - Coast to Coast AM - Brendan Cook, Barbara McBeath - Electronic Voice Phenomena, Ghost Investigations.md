@@ -1058,7 +1058,7 @@ Why do you think that the majority of the recordings that you do are so short? I
 Yeah, I believe it's because it takes a lot of energy for them to do this, and I think it's also something they learn. And I know Barbara, you know, thinks the same way. It's something that they end up learning, and I don't think a lot of them have the skills to do it. But it also takes a lot of energy for them to be able to put this onto the tape.
 
 [01:17:16] Art Bell:  
-Do you believe that they are able to hear you in full, unlike the way you're able to hear them? In other words, you only catch very brief snatches of what they're saying, and yet they seem to be responding many times to what you're doing or saying, which would imply that they are able to monitor you almost full time.
+Do you believe that they are able to hear you in full, unlike the way you're able to hear them? In other words, you only catch very brief snatches of what they're saying, and yet they seem to be responding many times to what you're doing or saying, which would imply that they are able to monitor you almost full-time?
 
 [01:17:37] Barbara McBeath:  
 I myself, I believe that they are fully aware of us most of the time.
@@ -1073,7 +1073,7 @@ Yeah, yeah, yeah. That's a good way of looking at it.
 All right, on to number six.
 
 [01:17:53] Barbara McBeath:  
-This one was recorded by GIS member Barry. We were in mausoleum, and there was just Barry and Roger and myself there, and we were down in the basement, and we all three of us heard what sounded like a woman scream, and you'll hear Barry say, "What was that?"
+This one was recorded by GIS member Barry. We were in a mausoleum, and there was just Barry and Roger and myself there. And we were down in the basement, and we all, all three of us, heard what sounded like a woman scream, and you'll hear Barry say, "What was that?"
 
 [01:18:18] Art Bell:  
 So you didn't get the. So, do you hear? Well, okay. Why ask?
@@ -1085,13 +1085,13 @@ What was that?
 Yeah, what was that indeed? One, one more time. Listen very closely to the very beginning that noise. Oh, that's weird. I'm not.
 
 [01:18:46] Barbara McBeath:  
-It almost sounds like it is saying something, but when we actually heard it at the time, it almost sounded like a woman scream. But it sounds like it is saying something, but I can't tell what it is.
+It almost sounds like it is saying something, but when we actually heard it at the time, it almost sounded like a woman's scream. But it sounds like it is saying something, but I can't tell what it is.
 
 [01:18:58] Art Bell:  
 Yeah, I can't tell what it is either. And screams would not be good. You don't. You know, scream implies things are not going so well on the other side.
 
 [01:19:11] Barbara McBeath:  
-You know, when you have something happen like that, unexpected, it takes you by surprise. You're not. It catches you off guard, and you don't have a second opportunity to hear it again. You know, at the time.
+You know, when you have something happen like that, unexpected, it takes you by surprise. You're not- it catches you off guard, and you don't have a second opportunity to hear it again, you know, at the time.
 
 [01:19:24] Art Bell:  
 Mm-hmm. Do y'all plan to keep doing this, or is there a point where you say we've we have proven? In other words, what are your goals? You've recorded so much from apparently the other side or from some place. What are your real goals? Are you going to continue doing this? And what do you hope to prove?
@@ -1100,7 +1100,7 @@ Mm-hmm. Do y'all plan to keep doing this, or is there a point where you say we'v
 You know, at least me personally, my goal is to educate people that this is really out there. This is a phenomenon that's actually happening. It's not something that Hollywood's made up. And ultimately, to get more people to go out and try this, and eventually, you know, make more people believe that this is something that's really out there and our consciousness does survive. It's not something we have to be scared of or terrified of.
 
 [01:20:10] Art Bell:  
-But I am scared of it, and I am terrified of it. And you know, there are also a lot of people say, "Look, what you're doing, is going to lead to an open door policy for things that you might not like walking through the door," and I'm sure that's been said to you as well, hasn't it?
+But I am scared of it, and I am terrified of it. And you know, there are also a lot of people who say, "Look, what you're doing is going to lead to an open door policy for things that you might not like walking through the door," and I'm sure that's been said to you as well, hasn't it?
 
 [01:20:25] Barbara McBeath:  
 Oh yes, and you know I, I've been involved with this sort of thing all my life. I've never been harmed. I it's something that fascinates me so much. I can't get enough of it. I plan on doing this until the day I die.
@@ -1109,13 +1109,13 @@ Oh yes, and you know I, I've been involved with this sort of thing all my life. 
 And we'll talk about that in a moment. I'm Art Bell. This is Coast to Coast AM with the Ghost Investigators Society.
 
 [01:21:40] Art Bell:  
-Good morning, everybody. We're investigating the Ghost Investigators Society and voices from beyond the grave. These are recorded on totally empty tapes, completely empty tapes, and then processed on a computer. And we'll ask about that in a moment, as well as what our investigators plan to do when they are gone. And as we all face mortality, and certainly they are no different, I'm sure they have plans. At least I would imagine they have plans themselves to try and get back with some sort of message. At any rate, we'll ask about all of that. Stay right where you are. Back now to the Ghost Investigators Society, represented in this case by my two guests, Barbara McBeath and Brendan Cook. You two, welcome back. Now, when you all pass away, have you ever? I'm sure in the hours that you while away in cemeteries and crematoriums and mausoleums, you've probably talked about your own mortality from time to time, haven't you?
+Good morning, everybody. We're investigating the Ghost Investigators Society and voices from beyond the grave. These are recorded on totally empty tapes, completely empty tapes, and then processed on a computer. And we'll ask about that in a moment, as well as what our investigators plan to do when they are gone. And as we all face mortality, and certainly they are no different, I'm sure they have plans. At least I would imagine they have plans themselves to try and get back with some sort of message. At any rate, we'll ask about all of that. Stay right where you are. Back now to the Ghost Investigators Society, represented in this case by my two guests, Barbara McBeath and Brendan Cook. You two, welcome back. Now, when you all pass away, have you ever- I'm sure in the hours that you while away in cemeteries and crematoriums and mausoleums, you've probably talked about your own mortality from time to time, haven't you?
 
 [01:23:03] Barbara McBeath:  
 Oh yes, we talk about it quite often. There's a lot of people that I know. I've told them if you feel somebody tap you on the shoulder and you turn around and nobody's there, it was me. You'll know I've croaked.
 
 [01:23:14] Art Bell:  
-Other words, you are going to actually try.
+So in other words, you are going to actually try.
 
 [01:23:18] Barbara McBeath:  
 I am going to try.
