@@ -1896,7 +1896,7 @@ John, you've got a psychic vampire. You've got a witch, and that's a pretty smal
 [01:40:52] Caller 6 (Cat):  
 San Francisco area, you've got a lot of people.
 
-[01:40:54] Unknown Speaker 13:  
+[01:40:54] Art Bell:  
 Well,
 
 [01:40:55] Art Bell:  
@@ -2506,7 +2506,7 @@ Oh, that song has knocked me out since I've heard it again. Yes. By the way, be 
 [02:15:01] Caller 12 (Dave):  
 It's about thirty feet away. Is it?
 
-[02:15:03] Unknown Speaker 14:  
+[02:15:03] Unknown Speaker 13:  
 I
 
 [02:15:04] Art Bell:  
@@ -2793,7 +2793,7 @@ Of belief. Yeah, no, I
 [02:28:27] Art Bell:  
 Understand.
 
-[02:28:27] Unknown Speaker 15:  
+[02:28:27] Unknown Speaker 14:  
 You know,
 
 [02:28:28] Caller 13 (Shane):  
@@ -3178,7 +3178,7 @@ Well, my father's Native American, and we had polk fish every year until I was l
 [02:49:29] Art Bell:  
 Fish that
 
-[02:49:30] Unknown Speaker 16:  
+[02:49:30] Unknown Speaker 15:  
 Has
 
 [02:49:34] Caller 19:  
