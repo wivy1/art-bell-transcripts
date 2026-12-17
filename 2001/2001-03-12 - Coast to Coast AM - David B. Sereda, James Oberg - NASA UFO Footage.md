@@ -70,7 +70,7 @@ Oh, geez, I'm interested in so many different kinds. One in particular I probabl
 No, man, I should. I've seen almost every movie of the genre. How would I miss that?
 
 [00:25:48] Caller 1 (Buddy):  
-I don't know, Art. It's a great show. It was redone. It was by it's done by Hammer Films. It was done in the I think the mid-'60s.
+I don't know, Art. It's a great show. It was redone. It was by... it's done by Hammer Films. It was done in the, I think, the mid-'60s.
 
 [00:25:55] Art Bell:  
 What was the concept?
@@ -82,7 +82,7 @@ It's about a group of men who discover they're digging a subway in London, and t
 Wait a minute, that's beginning to sound familiar.
 
 [00:26:20] Caller 1 (Buddy):  
-Yes, and then eventually ghosts come in, occults, and all this kind of stuff, and you wonder how in the world could they mix all this stuff together and make something cohesive and whole. But actually, it's a fantastic movie.
+Yes, and then eventually ghosts come in, occults, and all this kind of stuff, and you wonder, how in the world could they mix all this stuff together and make something cohesive and whole? But actually, it's a fantastic movie.
 
 [00:26:30] Art Bell:  
 Kind of, I kind of remember that.
@@ -94,13 +94,13 @@ Well, does insect people ring a bell?
 Yes, it does.
 
 [00:26:37] Caller 1 (Buddy):  
-Okay, then you've seen it. Yeah, great.
+Okay, then you've seen it. Yeah, great movie.
 
 [00:26:39] Art Bell:  
 Listen to me, if you're interested, don't you have you seen the ghost on my site yet?
 
 [00:26:44] Caller 1 (Buddy):  
-I don't have a computer, sorry. I have to go to the library, and I get there so often, my job keeps me away.
+I don't have a computer, Art, so I'd have to go to the library, and I get there so often, my job keeps me away.
 
 [00:26:50] Art Bell:  
 Well, we'll get it in the newsletter if you happen to get that. But this is incredible. I mean, if you can imagine something halfway materialized or dematerialized. And you can zoom in on this. I mean, you can download it, zoom in on it, and it holds together, and you can see this half being caught at zero. Anyway,
@@ -115,7 +115,7 @@ All right. Well, I will consider a show on movies.
 And music. Do one on music too. That would be pretty nice as well.
 
 [00:27:20] Art Bell:  
-Well, we talk about that a lot because of all the you know the background music that I play.
+Well, we talk about that a lot because of all the, you know, the bumper music that I play.
 
 [00:27:23] Caller 1 (Buddy):  
 Yeah, I know, but there's people out here that have. You should hear some of the things people want to talk to you about music about. I could talk your ear off about it.
@@ -124,7 +124,7 @@ Yeah, I know, but there's people out here that have. You should hear some of the
 All right, my friend.
 
 [00:27:31] Caller 1 (Buddy):  
-All right, have a good.
+All right. Have a good day.
 
 [00:27:32] Art Bell:  
 Thank you very much, and take care. West of the Rockies, you are on the air. Good morning.
@@ -199,7 +199,7 @@ Yes, I am.
 All right. Where is your truck?
 
 [00:29:47] Caller 4 (Steve):  
-I am in driving halfway through Nebraska. I'm Steve from Moline, Illinois.
+I am driving halfway through Nebraska. I'm Steve from Moline, Illinois.
 
 [00:29:52] Art Bell:  
 All right, Steve.
@@ -217,7 +217,7 @@ There is another song by Al Stewart that is excellent. One of your favorite subj
 All right, I'll be glad to check it out. But "Year of the Cat." There's something about that song that I can't quite figure out that has me entranced. I don't know what it is.
 
 [00:30:38] Caller 4 (Steve):  
-I agree with you, and I enjoy the song. I also have two cats at home, but that's beside the subject, but I really think you would love "Time Passages". I it has some of the same sound and qualities, and it has something that I don't know. It's kind of hypnotic. Maybe that was a secret.
+I agree with you, and I enjoy the song. I also have two cats at home, but that's beside the subject, but I really think you would love "Time Passages". I it has some of the same sound and qualities, and it has something that I don't know. It's kind of hypnotic. Maybe that was the secret.
 
 [00:31:03] Art Bell:  
 All right, all right.
