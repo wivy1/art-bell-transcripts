@@ -101,7 +101,7 @@ Oh, can you hear me now?
 I hear you now, John.
 
 [00:31:20] Caller 4 (John):  
-Okay, I know what happened there. I like to talk to you quickly about quitting smoking. Besides that, Nicorette gum. Did you ever try vitamin therapy now? Because like large quant not even herbs but large quantities of vitamin C, say Ester-C not ascorbic acid, has a calming effect.
+Okay, I don't know what happened there. I'd like to talk to you quickly about quitting smoking. Besides that, Nicorette gum. Did you ever try vitamin therapy now? Because like large quant not even herbs but large quantities of vitamin C, say Ester-C not ascorbic acid, has a calming effect.
 
 [00:31:38] Art Bell:  
 Right, I'm taking that. I'm taking vitamin E. I'm taking large quantities of of C. Yeah, I'm doing all that.
@@ -512,7 +512,13 @@ So I don't promote it among my professional colleagues.
 So, but still, there must have been some feedback. Somebody must have sent you an email saying, "Hey, what happened to you?"
 
 [01:39:14] Bernard Haisch:  
-No, you know I've got I've gotten nothing negative. Really, if you look at the Amazon dot com, you'll find that the reviews I've gotten from people are quite positive. I've got I've got essentially a five star review from the average of the twenty three, but I've gotten nothing negative from any colleagues of mine, which may just mean that they're totally oblivious to the fact I've written this book, which would be fine with me for a while anyway.
+No, you know I've got - I've gotten nothing negative.
+
+[01:39:17] Art Bell:  
+Really?
+
+[01:39:17] Bernard Haisch:  
+If you look at the Amazon dot com, you'll find that the reviews I've gotten from people are quite positive. I've got I've got essentially a five star review from the average of the twenty three, but I've gotten nothing negative from any colleagues of mine, which may just mean that they're totally oblivious to the fact I've written this book, which would be fine with me for a while anyway.
 
 [01:39:37] Art Bell:  
 Fascinating. Well, I can imagine it got five stars. The whole concept deserves five stars easily. right, well, let's talk a bit about your twist on on creation, science, and the best theoretical physicists. Why you talk to them, Doctor, and they they tell you one of several things, but one thing they all seem to agree on is that prior to the Big Bang, they don't know a damn thing, nothing, zero, zip, nothing. But they will tell you that some from something smaller, perhaps than a quark, came all that is. They just don't know how that happened. And oh, that's that's music. That means we're at break point. So when we get back, perhaps we can talk about that instant that nobody seems to understand at all. Would that be all right?
@@ -677,10 +683,10 @@ Well, you ask a tough question. Wish I had a good answer. I think that ultimatel
 Doctor, do you think it will be a slow evolutionary progress, or do you think there will be a moment an an epiphany, just some magic moment of realization?
 
 [02:05:32] Bernard Haisch:  
-Well, I think things do seem to have a sense of speeding up. I'm not talking about time speeding up, of course. I mean time's a steady thing in physics, but kind of a
+Well, I think things do seem to have a sense of speeding up. I'm not talking about time speeding up, of course. I mean time's a steady thing in physics.
 
 [02:05:40] Art Bell:  
-Quickening, if you will.
+But kind of a quickening, if you will?
 
 [02:05:41] Bernard Haisch:  
 Pardon me.
