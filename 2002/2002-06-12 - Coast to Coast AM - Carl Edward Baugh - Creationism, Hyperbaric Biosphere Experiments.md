@@ -22,7 +22,7 @@ Oh, by the way, on my website, I've got a couple of items of interest right now.
 [00:12:21] Art Bell:  
 Here is what I consider to be a very legit email that I just received, and if this gentleman would like to contact me and pursue the matter on the radio with me, I would very much enjoy that. If you do not wish to do that, I understand. On April fourteenth, two thousand two, he says I was operating a disc in a field near Hagerman, Idaho. I happened upon six dead calves. These calves do not belong to me, nor have I been able to locate any other rancher in the area who knew a thing about them. This is highly unusual, since everyone knows each other here in these parts. What is more unusual is that each animal had its skin removed from the hocks on the front legs down to the hocks on the hind legs. The sex organs were also removed, and there was no blood in or around any of these animals. I initially dismissed this as kids getting out of control until three men arrived in a white van without plates. The men asked me some questions. I had taken some photos, and one of them confiscated my film. They removed the animals, placing a white substance, which appeared to be some sort of bleach or lime mixture, and left. I called the State Department of Agriculture to complain, and he said they had no record of any such activity, and for me to stick to farming. Now I'm not some dim-witted or crazy old man. I know what I saw. Anyhow, I got on the internet and read about other incidents. I saw a picture of a guy examining a mutilated calf in Oregon, and he was the same guy I saw in my field. I've listened to your show at night, and you seem to know people involved in this sort of thing. Can you give me any idea what it's all about? I don't want my family involved in some crazy big deal, but I would like someone to tell me what might be going on here and why these men can come onto my outfit and leave without any proper papers. Now I'm going to withhold the man's name, but I am going to request, sir, that you contact me privately and that we proceed in an appropriate manner. And maybe it's that I should have you on the air. That's usually what I do. I would prefer really sharing it with everybody, and then if some investigators-and I know many of those-would like to pick up on this, they're welcome to take it from there. If he wants it, if not, I'll protect your privacy. You can just come on the air, or you can just-and I don't prefer this-talk to me privately because I just soon. I really like sharing with the audience whatever it is that's going on. In fact, I'll tell most of my guests: don't talk to me about the subject we're about to talk about now. Wait until we're on the air because I want to hear it when everybody else does. It's the only way I can react properly. In my opinion, is to hear it when you all hear it. 
 
-And then there's one more here. It's kind of interesting. Art. The other day, my wife and I went out for an ice cream. It's been warm here, and so we went to the local Dairy Queen drive-through. Stopped the au- auto in front of the drive-through and placed an order. I noticed there was nobody. There was nobody behind the wheel of the car in front of me. I was amazed, absolutely amazed, and I watched to see what would happen. Now, bear in mind, this is the car in front of the guy, right? So when the car's order was passed to the driver from the pickup window, I saw. Get this. I saw the bag go into the car. But then I watched as a driverless car Drove away. In other words, here he is at the Dairy Queen, right? And the car in front of him is, you know, ready to pick up the order, just sitting there waiting. And you're behind him, right? And he's seeing there's nobody there. There's nobody in the car. Next thing he's seeing, the bag is floating through the air and grabbed up by something in the car, lowered, and the car drives away. The driverless car just drove away. I asked my wife if she saw it, and she said, " Saw saw what?". I swear, Art, I'm not making any of this up. It was an invisible person. Well, we, you know, we have done some shows on invisibility, and it's a very, very, very interesting subject. More interesting than you know. Somebody last night mentioned the Inuit, and there's a very long article about scientists heeding Inuit warnings of climate change in Arctic, and it starts out like this. And so it has come to be, the elders say, a time when icebergs are melting, tides have changed, polar bears have thinned, and there is no meaning left in a ring around the moon. Scattered clouds blowing in a wind no longer speak to elders and hunters. Daily weather markers are becoming less predictable in the fragile Arctic as its climate changes. Inuit leaders and hunters who depend on the land say they are disturbed by what they are seeing, swept in by the changes that we're experiencing. Deformed fish, caribou with bad livers, baby seals left by their mothers to starve. Just the other year, a robin appeared where no robin had been ever seen before. There is no word for robin in the Inuit language. Elders say they're afraid of the changes. When I was a child, if there was a ring around the sun or the moon, it meant the change of weather in the next few days, better or worse. It was nature's message for the hunter. Said one native, he is walking on a thick layer of ice frozen over the Arctic waters. The hills behind him should still be covered in snow, but they're mostly bare now. As this winter ends, he says it has been warmer than past winters. The bald spots showing in the tundra are very disturbing. This native grew up in an igloo. Says there are more signs. Landsliding animals are in turmoil. The weather pattern has changed so much from my childhood. He says we have more accidents because the ice conditions change. We're living in one of the most unforgiving climates in the entire world, and it is becoming more dangerous every year. So you know that's something for you to think about. Well, anyway, half an hour of open lines coming up directly. I'm Art Bell.
+And then there's one more here. It's kind of interesting. Art. The other day, my wife and I went out for an ice cream. It's been warm here, and so we went to the local Dairy Queen drive-through. Stopped the au- auto in front of the drive-through and placed an order. I noticed there was nobody. There was nobody behind the wheel of the car in front of me. I was amazed, absolutely amazed, and I watched to see what would happen. Now, bear in mind, this is the car in front of the guy, right? So when the car's order was passed to the driver from the pickup window, I saw. Get this. I saw the bag go into the car. But then I watched as a driverless car Drove away. In other words, here he is at the Dairy Queen, right? And the car in front of him is, you know, ready to pick up the order, just sitting there waiting. And you're behind him, right? And he's seeing there's nobody there. There's nobody in the car. Next thing he's seeing, the bag is floating through the air and grabbed up by something in the car, lowered, and the car drives away. The driverless car just drove away. I asked my wife if she saw it, and she said, "Saw saw what?". I swear, Art, I'm not making any of this up. It was an invisible person. Well, we, you know, we have done some shows on invisibility, and it's a very, very, very interesting subject. More interesting than you know. Somebody last night mentioned the Inuit, and there's a very long article about scientists heeding Inuit warnings of climate change in Arctic, and it starts out like this. And so it has come to be, the elders say, a time when icebergs are melting, tides have changed, polar bears have thinned, and there is no meaning left in a ring around the moon. Scattered clouds blowing in a wind no longer speak to elders and hunters. Daily weather markers are becoming less predictable in the fragile Arctic as its climate changes. Inuit leaders and hunters who depend on the land say they are disturbed by what they are seeing, swept in by the changes that we're experiencing. Deformed fish, caribou with bad livers, baby seals left by their mothers to starve. Just the other year, a robin appeared where no robin had been ever seen before. There is no word for robin in the Inuit language. Elders say they're afraid of the changes. When I was a child, if there was a ring around the sun or the moon, it meant the change of weather in the next few days, better or worse. It was nature's message for the hunter. Said one native, he is walking on a thick layer of ice frozen over the Arctic waters. The hills behind him should still be covered in snow, but they're mostly bare now. As this winter ends, he says it has been warmer than past winters. The bald spots showing in the tundra are very disturbing. This native grew up in an igloo. Says there are more signs. Landsliding animals are in turmoil. The weather pattern has changed so much from my childhood. He says we have more accidents because the ice conditions change. We're living in one of the most unforgiving climates in the entire world, and it is becoming more dangerous every year. So you know that's something for you to think about. Well, anyway, half an hour of open lines coming up directly. I'm Art Bell.
 
 [00:21:49] Art Bell:  
 Bob in Fort Lauderdale, Fast Blast to me: “Hey, Art, Would you rather be able to fly or be invisible?” That's easy. Fly. Invisible? Eh. I can. I can see small possible advantages and things, but but Bob would fly. Oh, listen, build me those wings. Remember, we were talking with geneticist who said that might actually be able to build wings on a human being. Hey, put me down right at the top of the list. Boy, would I love to be able to fly. Maybe I was a bird in some previous incarnation, or maybe I'll be one in some future incarnation. If in fact that's what happens, I doubt Doctor Baugh, who's on in a little while, is going to think that's true at all.
@@ -76,10 +76,10 @@ Hi, where are you, sir?
 I am in San Antonio. W O X I.
 
 [00:27:06] Art Bell:  
-W O A I. That's
+W O A I.
 
 [00:27:08] Caller 2:  
-Correct. I'm sorry.
+That's correct. I'm sorry.
 
 [00:27:09] Art Bell:  
 I believe that's your 1200 on the dial. I'll tell you something. You know, like when you go down to Mazatlan or somewhere like that down in Mexico, and you get a good AM radio, which I always take. I used to take a lot of vacations down there. W O A I is like the only American thing just pounding in like a local station. Oh yeah, yeah, yeah.
@@ -157,10 +157,10 @@ And inside is an ad from NASA. They're looking for some people, just like me and
 Now,
 
 [00:30:06] Caller 3 (Willie):  
-Why would they need to do that? Well, I mean, for
+Why would they need to do that?
 
 [00:30:09] Art Bell:  
-That's a you know that's a tremendous point you're making. I'm not so sure that I'd do that though, but I'm sure there are a lot of people who will.
+Well, I mean, for sure. That's a you know that's a tremendous point you're making. I'm not so sure that I'd do that though, but I'm sure there are a lot of people who will.
 
 [00:30:18] Caller 3 (Willie):  
 Oh, I certainly wouldn't. I mean, I'd love to ride on the-love to ride on the centrifuge, but not for 22 hours straight and have them poking and prodding on me.
@@ -193,10 +193,10 @@ Same here. Well, I'll be interested to hear Hoagland comment on that next time h
 All right, and and now you're maintaining this is an ad in a paper down there.
 
 [00:31:03] Caller 3 (Willie):  
-It's in Astronomy
+It's in Astronomy Magazine.
 
 [00:31:04] Art Bell:  
-Magazine. In Astronomy Magazine. Would you do me a favor and if you're able to, well, if you're not, somebody will.
+In Astronomy Magazine. Would you do me a favor and if you're able to, well, if you're not, somebody will.
 
 [00:31:11] Caller 3 (Willie):  
 Right.
@@ -207,11 +207,8 @@ Scan it and send it to me. I want to see that.
 [00:31:14] Caller 3 (Willie):  
 I'm not. I'm not able to, but it's in the July issue, page 31. Can't miss it.
 
-[00:31:19] Art Bell:  
-They've
-
 [00:31:19] Caller 3 (Willie):  
-Got they've got their email addresses and the whole nine yards on there. So evidently they're serious about it.
+They've got their email addresses and the whole nine yards on there. So evidently they're serious about it.
 
 [00:31:23] Art Bell:  
 I appreciate the call, sir.
@@ -247,28 +244,25 @@ Well, I'm calling because I talked to you a couple days ago. I asked you if you 
 Oh, yes.
 
 [00:32:12] Caller 4 (Brian):  
-And the reason I asked about that was because I have since I've been listening to your show about the mid part of 1998. I have also been reading your book,
+And the reason I asked about that was because I have since I've been listening to your show about the mid part of 1998. I have also been reading the Urantia Book.
 
-[00:32:22] Art Bell:  
-And
-
-[00:32:24] Caller 4 (Brian):  
-I can't. I couldn't help but notice that there's a lot of similarities between your show and the book itself.
+[00:32:22] Caller 4 (Brian):  
+And I can't. I couldn't help but notice that there's a lot of similarities between your show and the book itself.
 
 [00:32:31] Art Bell:  
 I suppose that's true. Yes.
 
 [00:32:35] Caller 4 (Brian):  
-Although I don't know exactly what you thought of the book, or if you felt that if if it had any credence, or if it was baloney. But I
+Although I don't know exactly what you thought of the book, or if you felt that if if it had any credence, or if it was baloney.
 
 [00:32:46] Art Bell:  
-Thought, if you want to know the truth, I thought both. You know, some of it I thought baloney. Some of it I give some credence to.
+But I thought, if you want to know the truth, I thought both. You know, some of it I thought baloney. Some of it I give some credence to.
 
 [00:32:56] Caller 4 (Brian):  
 Well, the biggest question of all is: Do you believe what it says about its authors, that they are celestial beings that wrote the book and presented it to some people here?
 
 [00:33:07] Art Bell:  
-Okay. I the way I'm going to answer that is the way I'm going to answer, for example, what Nancy Lieder presented last night on the program. I don't know. I'm sorry. I honestly don't know. As Stanton Friedman would say, and we'll say next week in the debate, I'm sure. You know that goes in the gray box. I I just I don't know. What I do, what I try to do on this program is to get a guest on the air, and then allow them to you know make their best case. I try to help them highlight their best case. And that's because I want to hear their whole story. I really want to hear it. And because I present it, it would be presumptuous of anybody out there to think that I endorse it, unless I say so. Occasionally, I will do that. I'll say, " Oh, I absolutely believe that." Otherwise, you should assume that I, like you, I'm listening to it and absorbing it, and not necessarily believing it, but just sort of putting it in, you know, filing it away in a place where it's one of those things that I wonder about. People automatically assume I believe all this stuff. That's dangerously incorrect. I don't. I very much enjoy hearing about it. Some of what has happened to me on this program has led me to certain belief systems, but very little of it. With regard to mass consciousness, for example, I have definitely turned a corner on that one. The power of mass consciousness, I'm in awe of that, and I definitely believe that is absolutely real. But you know, when you're talking about Planet X, for example, and nine out of ten humans dying, and all the rest of it, I don't know. It's concerning, worrisome, but I don't necessarily believe it, nor do I necessarily disbelieve it. Wildcard line, you're on the air. Hello.
+Okay. I the way I'm going to answer that is the way I'm going to answer, for example, what Nancy Lieder presented last night on the program. I don't know. I'm sorry. I honestly don't know. As Stanton Friedman would say, and we'll say next week in the debate, I'm sure. You know that goes in the gray box. I I just I don't know. What I do, what I try to do on this program is to get a guest on the air, and then allow them to you know make their best case. I try to help them highlight their best case. And that's because I want to hear their whole story. I really want to hear it. And because I present it, it would be presumptuous of anybody out there to think that I endorse it, unless I say so. Occasionally, I will do that. I'll say, "Oh, I absolutely believe that." Otherwise, you should assume that I, like you, I'm listening to it and absorbing it, and not necessarily believing it, but just sort of putting it in, you know, filing it away in a place where it's one of those things that I wonder about. People automatically assume I believe all this stuff. That's dangerously incorrect. I don't. I very much enjoy hearing about it. Some of what has happened to me on this program has led me to certain belief systems, but very little of it. With regard to mass consciousness, for example, I have definitely turned a corner on that one. The power of mass consciousness, I'm in awe of that, and I definitely believe that is absolutely real. But you know, when you're talking about Planet X, for example, and nine out of ten humans dying, and all the rest of it, I don't know. It's concerning, worrisome, but I don't necessarily believe it, nor do I necessarily disbelieve it. Wildcard line, you're on the air. Hello.
 
 [00:35:10] Caller 5 (Raymond):  
 Yeah. Hi, Art. This is Raymond. I'm calling from Michigan.
@@ -301,7 +295,7 @@ And he didn't mention that.
 No, he didn't.
 
 [00:35:49] Caller 5 (Raymond):  
-If it was me, I would have said, " Hey, was anyone in that car?" You know.
+If it was me, I would have said, "Hey, was anyone in that car?" You know.
 
 [00:35:52] Art Bell:  
 Well, I mean, if you were some poor shmuck working at Dairy Queen and handed a bag out and an invisible hand grabbed it, you'd probably you'd probably want to be off for the rest of the day, wouldn't you?
@@ -442,13 +436,13 @@ WLAC, fif-
 Yes, sir. Fifty, fifty thousand watts, all over, everywhere.
 
 [00:40:40] Caller 8 (Mike):  
-Right. Hey, Art, I wanted to ask you something on on on this channel sometimes, and I don't know if it's coming from your end or our end, but and maybe some of the other people that are listening can call in and see if they do it. But there's an awful hum that comes in over the broadcast. It's not doing it right at this time. But last night I was listening. I've been listening to you for ten years.
+Right. Hey, Art, I wanted to ask you something on this channel sometimes, and I don't know if it's coming from your end or our end, but and maybe some of the other people that are listening can call in and see if they do it. But there's an awful hum that comes in over the broadcast. It's not doing it right at this time. But last night I was listening. I've been listening to you for ten years.
 
 [00:41:03] Art Bell:  
-Okay. Well, let me pass this on to you. Usually, it's on your end. Usually, a hum, not always, but ninety percent of the time at least, it's something local. It's some sort of AC hum being picked up by your radio by some device operating somewhere there.
+Okay. Well, let me pass this on to you. Usually, it's on your end. Usually, a hum, not always, but 90% of the time at least, it's something local. It's some sort of AC hum being picked up by your radio by some device operating somewhere there.
 
 [00:41:19] Caller 8 (Mike):  
-Okay. Well, I just I had talked with one other friend of mine that listens to you too that I introduced you to, or introduced him to your show, and he said the same thing. And he lives up in a little town called Lavern, not far from Nashville where I live.
+Okay. Well, I just I had talked with one other friend of mine that listens to you too that I introduced you to, or introduced him to your show, and he said the same thing. And he lives up in a little town called La Vergne, not far from Nashville where I live.
 
 [00:41:33] Art Bell:  
 All right. Well, my suggestion is begin turning off devices one at a time. If the hum finally doesn't go away when you get everything off, then it's probably on the station. I'm Art Bell. This is Coast.
@@ -1033,7 +1027,7 @@ Yes, very interesting. Let's explore that.
 Okay.
 
 [01:28:25] Carl Edward Baugh:  
-I received communication from Dr. David Otway Wray, Senior Academician, Academy of Sciences USSR. He also was at that time a member of four other academies of science in the Eastern Bloc countries. His specialty is quantum algebra. He saw or a satellite program I was doing on television, and he contacted me. He said, " I want you to be aware of the research that I've done." He took the parameters, the Einsteinian parameters, or all the physical parameters of the universe at our disposal, including the Einsteinian equations. Now, this is very important. In answer to that question, in the light of recent creation or the light of creation at all?
+I received communication from Dr. David Otway Wray, Senior Academician, Academy of Sciences USSR. He also was at that time a member of four other academies of science in the Eastern Bloc countries. His specialty is quantum algebra. He saw or a satellite program I was doing on television, and he contacted me. He said, "I want you to be aware of the research that I've done." He took the parameters, the Einsteinian parameters, or all the physical parameters of the universe at our disposal, including the Einsteinian equations. Now, this is very important. In answer to that question, in the light of recent creation or the light of creation at all?
 
 [01:29:09] Art Bell:  
 Okay, try to make it so the average person can understand. Now,
@@ -1059,10 +1053,10 @@ I don't know what I don't know what that means. Were things closer together?
 [01:30:05] Carl Edward Baugh:  
 Yes, closer together, more symphonic. In fact, what I saw when I was at NASA, I saw some of the hardware that now is in existence out in space, or now is placed in space. It was in existence at NASA headquarters in Greenbelt, Maryland, at that time. What Dr. Wray found was: so the further back in time we went, the more orchest. Further back in time he went in the calculations, the more orchestrated the entire universe became. 
 
-What NASA is now finding is a result of explosion. In fact, they admit on their website, things are decaying. Entropy, the second law of thermodynamics, is really being fulfilled. We have galaxies, but all that's
+What NASA is now finding is a result of explosion. In fact, they admit on their website, things are decaying. Entropy, the second law of thermodynamics, is really being fulfilled. We have galaxies.
 
 [01:30:46] Art Bell:  
-Consistent with the Big Bang, though.
+But all that's consistent with the Big Bang, though.
 
 [01:30:48] Carl Edward Baugh:  
 No, just the opposite. The Big Bang begins with chaos, and attempts to explain that out of chaos comes order. You never get the Reader's Digest published from an explosion in a print shop. You have to begin with information and orchestration. The explosion doesn't work.
@@ -1098,10 +1092,10 @@ Oh, you mean not in a linear.
 It's non-linear.
 
 [01:32:21] Art Bell:  
-Okay, well, but it would be. It would. It would be non-linear. If there was an explosion, when there's any explosion, even here on Earth, you have an explosion. Boom! Things nails. If it's a nail bomb, for example, the nails are traveling at an extreme speed in seconds with milliseconds after the explosion. But then they begin immediately decaying in speed and velocity. But
+Okay, well, but it would be. It would. It would be non-linear. If there was an explosion, when there's any explosion, even here on Earth, you have an explosion. Boom! Things nails. If it's a nail bomb, for example, the nails are traveling at an extreme speed in seconds with milliseconds after the explosion. But then they begin immediately decaying in speed and velocity.
 
 [01:32:45] Carl Edward Baugh:  
-What we find in the universe is just the opposite. The most distant objects are receding from us at an accelerating rate. So when you reverse this, put it back together, so we have not only the expansion of space fabric, but the dilation of time. Art. What this gives us is a scenario where, on planet Earth, and Earth is at or near the center of this universe because we have Dr. Margaret Geller of Harvard and NASA has demonstrated.
+But what we find in the universe is just the opposite. The most distant objects are receding from us at an accelerating rate. So when you reverse this, put it back together, so we have not only the expansion of space fabric, but the dilation of time. Art. What this gives us is a scenario where, on planet Earth, and Earth is at or near the center of this universe because we have Dr. Margaret Geller of Harvard and NASA has demonstrated.
 
 [01:33:19] Art Bell:  
 No, wait a minute! I've seen pictures, and Earth is way on the outskirts of the Milky Way galaxy.
@@ -1138,11 +1132,8 @@ Time is stretching.
 [01:35:07] Art Bell:  
 That's an easy way to put it so people can understand.
 
-[01:35:10] Unknown Speaker 7:  
-Yeah.
-
-[01:35:11] Carl Edward Baugh:  
-So they're probably are at the outer edges of galactic areas of the universe, fifteen billion years of time elapsed because the space fabric
+[01:35:10] Carl Edward Baugh:  
+Yeah. So there probably are at the outer edges of galactic areas of the universe, fifteen billion years of time elapsed because the space fabric
 
 [01:35:25] Art Bell:  
 Stretched,
@@ -1186,7 +1177,7 @@ And we have at the museum in safety deposit. We're building our permanent facili
 But they did.
 
 [01:38:52] Carl Edward Baugh:  
-But they did down to the rosette patterns and the dermal frills. Now the critics said, " Oh, these are stylized because they have dermal frills up their spinal column and they have rosette patterns on their skin." But in 1992, in Europe, a cache of dinosaurs was discovered, and they found an extension protruding up the spinal column. It's called a process, technically, up the spinal column of these sauropod dinosaurs to hold the dermal frills, and they also had skin impressions. We have some actual skin in safety deposit from Bolivia extended to us through official sources that has the rosette patterns in the dinosaur skin. These individuals had to actually see these creatures in relatively recent times. 
+But they did down to the rosette patterns and the dermal frills. Now the critics said, "Oh, these are stylized because they have dermal frills up their spinal column and they have rosette patterns on their skin." But in 1992, in Europe, a cache of dinosaurs was discovered, and they found an extension protruding up the spinal column. It's called a process, technically, up the spinal column of these sauropod dinosaurs to hold the dermal frills, and they also had skin impressions. We have some actual skin in safety deposit from Bolivia extended to us through official sources that has the rosette patterns in the dinosaur skin. These individuals had to actually see these creatures in relatively recent times. 
 
 Now, back to the Earth's magnetic field in the age of all this. Dr. Thomas Barnes, who died just a few months ago, at the time he did this research was head of physics department, University of Texas at El Paso. In 1829, Carl Gauss of Germany first began to measure the Earth's magnetic field, and after he died, others took over the job, and it's been measured. and The data that I'm going to relate to you are in the the records in Washington, D.C. in the geophysical records. So, the Earth's magnetic field has been examined since 1829. Doctor Thomas Barnes measured it and calculated that we are losing the field at an exponential rate, and every 1400 years we lose one half the energy. What this means to the practical layman is, 1400 years ago this field was twice as powerful as it is today. 1400 years before that, four times as powerful as it is today. 1400 years before that, eight times as powerful as it is today. Art, if we go back anything approaching 20,000 years ago, that field at this rate measured, and this is empirical science. Let's take the data, let it speak for itself. That field would have had the intensity of a magnetic star. Not only could molecules necessary for life not have held together, but many of the atoms necessary for living systems could not have held together in that context. So while we have a mindset of antiquity and extreme ages when we deal with the facts, we have recency in all of this. And on the universal scale, with the the expansion of the the stretching of the space fabric, the dilation of time, even those fifteen and a half billion years that are probably there in deep space got there because of the accelerated rate of the stretching of space fabric and the accelerated rate.
 
@@ -1218,7 +1209,7 @@ Yet, but again, that's speculation. So, in my opinion, it appears that the expan
 You know, doctor, to to and I and I understand what you're saying, but aren't you required to walk out on a shorter scientific plank than than the evolutionists to get where you need to go to try and prove that you know we've only been here six thousand years. I mean you're on a much shorter plank than they are, really.
 
 [01:44:20] Carl Edward Baugh:  
-Well, if these were all the data we had, it would be a shorter plank, and you're off into the deep blue. But there is a tremendous body of data. For instance, I published a book, " Against All Odds: Why Do Men Believe Evolution?" You mentioned that at the top of the program.
+Well, if these were all the data we had, it would be a shorter plank, and you're off into the deep blue. But there is a tremendous body of data. For instance, I published a book, "Against All Odds: Why Do Men Believe Evolution?" You mentioned that at the top of the program.
 
 [01:44:37] Art Bell:  
 Yes.
@@ -1232,7 +1223,7 @@ All right, I'm sorry. I've got to hold it here. We're at the bottom of the hour.
 [01:46:27] Unknown Speaker 1:  
 With that?
 
-[01:46:29] Unknown Speaker 8:  
+[01:46:29] Unknown Speaker 7:  
 I like
 
 [01:47:16] Art Bell:  
@@ -1260,10 +1251,10 @@ If it were possible for life to evolve, then you have stated a probability again
 It's not possible for life to evolve. Well, is it possible though that God plopped some down elsewhere, or is that ruled out?
 
 [01:51:16] Carl Edward Baugh:  
-He he said he concentrated his energy on planet Earth, and in fact, there is a new scientific study called equidistant letter sequencing. But
+He he said he concentrated his energy on planet Earth, and in fact, there is a new scientific study called equidistant letter sequencing.
 
 [01:51:29] Art Bell:  
-If that's true, though, Doctor, it's so sad you can hardly think about it. And in other words, if we are the only life in all of this, the only intelligent life, or even any kind of life in all of this,
+But if that's true, though, Doctor, it's so sad you can hardly think about it. And in other words, if we are the only life in all of this, the only intelligent life, or even any kind of life in all of this,
 
 [01:51:44] Carl Edward Baugh:  
 Well,
@@ -1284,10 +1275,10 @@ But now microbiologists are finding what's called irreducible complexity. Most o
 Okay, but it's okay. Let's say we go to Mars, which we're getting ready to do, I do believe, and we find at least microbial life. Is that how is that going to sit with you?
 
 [01:52:55] Carl Edward Baugh:  
-Okay, first of all, we have to find
+Okay, first of all, we have to find it.
 
 [01:52:56] Art Bell:  
-It. Okay, work with me. Let's say the ship is back. The guys get off. They decompress. They test what they brought back. Oh my God, microbial life at least.
+Okay, work with me. Let's say the ship is back. The guys get off. They decompress. They test what they brought back. Oh my God, microbial life at least.
 
 [01:53:08] Carl Edward Baugh:  
 Okay,
@@ -1365,10 +1356,10 @@ Okay, then it would take a very long time for the signals to get here.
 Yeah, but I'm simply quoting the scholars, a number of scholars themselves. In other words, there's controversy in the field. An entire book has been published by a major astrophysicist called Rare Earth, indicating the very thing we're talking about-that the elemental composition of planet Earth is unique. In everything we have found, there's no other planet like ours. Dealing with empirical science, empirical science is observation, deduction from observation.
 
 [01:56:57] Art Bell:  
-Yes, but deduction from observation, absolutely concludes the numbers really are on the sides side of many, many, many, many, many Earth-like planets, but
+Yes, but deduction from observation, absolutely concludes the numbers really are on the sides side of many, many, many, many, many Earth-like planets.
 
 [01:57:09] Carl Edward Baugh:  
-There never has been found one outside planet Earth.
+But there never has been found one outside planet Earth.
 
 [01:57:12] Art Bell:  
 Well, not yet, but we're just now discovering planets around suns.
@@ -1481,7 +1472,7 @@ He wasn't using much of it at that time. But it was there for him to use. All tw
 [02:06:33] Art Bell:  
 Too bad our our bodies are not. Doctor, hold on. We're at the top of the hour. I promise we'll be more into the phones this coming hour from the High Desert. I'm Art Bell. This is Coast.
 
-[02:08:54] Unknown Speaker 9:  
+[02:08:54] Unknown Speaker 8:  
 So I'll do the drowning when we're all
 
 [02:09:31] Art Bell:  
@@ -1575,7 +1566,7 @@ I appreciate the question, Carlisle. First of all, my statement was the Earth is
 If you've listened to all the program, you know that I direct a scientific project, and there is a lot of discovery in the last 400 years that is beneficial. But did you realize that every one of the scientific disciplines was established by a creationist? And I could read a long list of 30 names, and there's not time to do so on the program. 30 plus names of individuals who established the basic foundations of what is now benefiting us from the barometer to the computer. All of these were Bible-believing creationists. The creation mindset of cause and effect has benefited the world. So while there is the Darwinian intervention, because the secular mindset really doesn't like to give an accountability to a creator, while there is the Darwinian intervention, the pattern of the last 400 years has not been evolutionary information.
 
 [02:20:25] Art Bell:  
-Can I point something out to you, Doctor? You know, I interview some really-I interview some strange people, and then I interview some extremely credible scientists, physicists, theoretical physicists, men of science of all kinds of stripes. And a lot of times, in in the course of those interviews, I actually pin them down and I say, " Do you believe in God? And do you know that at least eight out of ten times the answer is no? I say, " Do you believe in the God of the Bible? and the answer is no. Eight out of ten times, with scientists.
+Can I point something out to you, Doctor? You know, I interview some really-I interview some strange people, and then I interview some extremely credible scientists, physicists, theoretical physicists, men of science of all kinds of stripes. And a lot of times, in in the course of those interviews, I actually pin them down and I say, "Do you believe in God? And do you know that at least eight out of ten times the answer is no? I say, "Do you believe in the God of the Bible? and the answer is no. Eight out of ten times, with scientists.
 
 [02:21:04] Carl Edward Baugh:  
 Well, I I can appreciate that because there was a time I was in that camp. I very seriously questioned the existence of a God. I think a very interesting guest might be to consider Dr. Michael Behe of Lehigh University, microbiologist, and Cardoline was talking about the scientific discoveries. This is cutting edge discovery where they have found at the microscopic level, in fact, lower than that at the microbiological level, an incredible design. Cardoline, I think it may be of interest for you to to realize that when we're talking about these factors, we're not just saying my grandmother believed it, so I have a religious mindset.
@@ -1599,10 +1590,10 @@ After, because it doesn't volunteer anything. Yeah. You know, you can't fortune 
 All right, I'm going to stop you right there and just ask you another question. Not even respond to that. Considering that several species are being driven to extinction every day, and assuming that we have lost perhaps millions of species in the past, why are there so many species today? And and and back then, how did Moses squeeze them all on the ark? And if he did get them all on the ark, how did he tend to them during that long period when he had to?
 
 [02:23:58] Carl Edward Baugh:  
-Now we're getting down to serious business. First of all, it wasn't Moses. That's a different. I'm
+Now we're getting down to serious business. First of all, it wasn't Moses. That's a different name.
 
 [02:24:03] Art Bell:  
-Sorry.
+I'm sorry.
 
 [02:24:03] Carl Edward Baugh:  
 No, that's right. Yeah, Moses was in a little ark himself as an infant.
@@ -1623,10 +1614,10 @@ You know that bothered me for years, and I had to find the answer to that. Okay,
 That's still, but but but still, I mean, someone was joking on a previous show and said you couldn't even, no, couldn't even shovel all the poop.
 
 [02:24:46] Carl Edward Baugh:  
-Okay, let's address that. John Woodmorappe, a friend of mine, published an entire book on that. He found that if you take those by twos and sevens, you have at the outside thirty-five thousand vertebrate life forms necessary, plus plus some insects, et cetera. Thirty-five thousand. Is there space on the ark for that? The ark was five hundred feet long, eighty-five feet wide, fifty-two feet high, three levels. If you take even the great dinosaurs and average those, the sauropod was one hundred forty feet long. You know, incredibly big. You take two of each of those. You average through the little mice and the smaller creatures, the average comes out to be the size of a sheep. Art, there's room on one level of the ark for all thirty-five thousand. Now to the poop. During a storm, normally a lion will not attack a chicken. In a storm, there is hibernation potential or estivation potential. Estivation is simply a stupor. Hibernation is when we assume the temperature around us. Not all creatures have the ability to hibernate, but most creatures have the ability of going into a stupor. So
+Okay, let's address that. John Woodmorappe, a friend of mine, published an entire book on that. He found that if you take those by twos and sevens, you have at the outside thirty-five thousand vertebrate life forms necessary, plus plus some insects, et cetera. Thirty-five thousand. Is there space on the ark for that? The ark was five hundred feet long, eighty-five feet wide, fifty-two feet high, three levels. If you take even the great dinosaurs and average those, the sauropod was one hundred forty feet long. You know, incredibly big. You take two of each of those. You average through the little mice and the smaller creatures, the average comes out to be the size of a sheep. Art, there's room on one level of the ark for all thirty-five thousand. Now to the poop. During a storm, normally a lion will not attack a chicken. In a storm, there is hibernation potential or estivation potential. Estivation is simply a stupor. Hibernation is when we assume the temperature around us. Not all creatures have the ability to hibernate, but most creatures have the ability of going into a stupor.
 
 [02:26:15] Art Bell:  
-You're saying they essentially slept through the trip.
+So you're saying they essentially slept through the trip.
 
 [02:26:18] Carl Edward Baugh:  
 Essentially slept through the trip, but I've done research on Noah's Ark. Ed Davis, who died recently, saw Noah's Ark in 1943, or claims to have seen it in 43. The description is that actually there were portholes for refuse disposal, and you take three men, four men, including Noah, Shem, Ham, and Japheth, his sons, and their abilities to to shovel the poop of creatures in a stupor, and the potential is absolutely there.
@@ -1634,7 +1625,7 @@ Essentially slept through the trip, but I've done research on Noah's Ark. Ed Dav
 [02:26:55] Art Bell:  
 All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got to admit, and I guess it's all right back where we started from, and we will be back.
 
-[02:28:29] Unknown Speaker 10:  
+[02:28:29] Unknown Speaker 9:  
 Couldn't
 
 [02:29:33] Art Bell:  
@@ -1644,7 +1635,7 @@ My guest is Dr. Carl Edward Baugh, a very serious creationist. Everything happen
 Ah, what a mixture we get in the middle of the night, huh? Eric in Seattle, Washington, asks kind of an interesting question. He says, if Earth's magnetic field is decreasing, isn't it possible that it will in turn increase in a future pole shift? Now, a lot of my guests talk about the possibility of a pole shift that the Earth's magnetic field will go to a neutral condition for a period of time, then the poles will shift. He says, my University of Washington geology instruction suggests this is indeed possible, Doctor.
 
 [02:30:40] Carl Edward Baugh:  
-All right, I ask that very question of the world's leading specialist on the Earth's geomagnetic field, Dr. Mario Acuña of NASA. Dr. Acuña not only monitors the field, but he has designed the instrumentation that's now in orbit to monitor the field from space. I asked him that very question, and he said, " No, the Earth is only a whimper of its. The field is only a whimper of its original energy. It is far beyond the potential of recharging." That's the world's leading expert. I'm simply quoting him.
+All right, I ask that very question of the world's leading specialist on the Earth's geomagnetic field, Dr. Mario Acuña of NASA. Dr. Acuña not only monitors the field, but he has designed the instrumentation that's now in orbit to monitor the field from space. I asked him that very question, and he said, "No, the Earth is only a whimper of its. The field is only a whimper of its original energy. It is far beyond the potential of recharging." That's the world's leading expert. I'm simply quoting him.
 
 [02:31:19] Art Bell:  
 All right, back to the phone lines. I promised East of the Rockies. You're on there with Dr. Baugh. Hi.
@@ -1740,10 +1731,10 @@ Well, that is infinite velocity of light.
 Well, well, it could be creation, though. Well, this is where this is where people like yourself and and scientists might have a meeting. Not not you particularly, because you're talking six thousand years, but people who believe that that that God, in fact, was the the creative force that there was nothing essentially. That that's consistent with theoretical physicists who say there was no time, there was no space, there was nothing, and then there was something. Now they don't try to. They they don't even try to explain the instant prior to the Big Bang. And it seems to me that's where people like you and theoretical physicists might sit down and be able to have a decent conversation because why couldn't God have a hand in that instant?
 
 [02:36:30] Carl Edward Baugh:  
-Well, I have on staff a degree physicist, Doctor Larry Mitcham, and I think we should actually address all primary issues so we're not pursuing he arguing any of them? Does he
+Well, I have on staff a degreed physicist, Doctor Larry Mitcham, and I think we should actually address all primary issues so we're not pursuing he arguing any of them?
 
 [02:36:46] Art Bell:  
-Argue that with you? I mean,
+Does he argue that with you? I mean,
 
 [02:36:48] Carl Edward Baugh:  
 Oh, he a few years ago was a staunch evolutionist, as I had been some decades ago. But he has looked into the actual empirical data, and has found it consistent with creation and with recent creation. For instance, Dr. Barry Setterfield of Australia did a very interesting piece of work. He took the data we're talking about, the infinite velocity of light, and and if that tiny quark of of material expanded in ten to the minus fiftieth of a second to ten to the fifty third power of dimension, that brief amount of time, that's infinite velocity of light. Light does not travel at infinite velocity. There are two professors, one at Oxford and one at Harvard, who collaborated on a research project and published in Physical Review, I believe. That's a very prestigious physical scientific journal. Published data indicating that light traveled essentially at an infinite velocity in the past, and that is not inconsistent with the creation model. Dr. Barry Setterfield found evidence that light has decayed at an exponential rate. It is now leveled off at this one hundred eighty six thousand two hundred eighty two point zero two four four eight six six miles per second, but it had it was faster in the past, and that decay matches. I don't want to get technical, but I'll have to use a particular sine curve, an exponentially damped sinusoidal curve. It matches that. If those data are true, then light would have been traveling at an infinite velocity six thousand six hundred forty years plus or minus twenty years. That's mind boggling.
