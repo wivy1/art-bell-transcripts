@@ -2746,4 +2746,7 @@ Well, at least the sun is out there, and the green child. You have a good day. G
 Thank you, Art. Good night. Bye bye.
 
 [02:50:07] Art Bell:  
-And here she is to take us out. Good night from the High Desert. This is Crystal. Ciao.
+And here she is to take us out. Good night from the High Desert.
+
+[02:50:13] Crystal Gayle (recording):  
+This is Crystal. Ciao.
