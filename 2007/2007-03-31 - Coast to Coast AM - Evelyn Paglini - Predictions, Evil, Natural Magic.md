@@ -5,7 +5,7 @@
 **Topics:** Predictions, Evil, Natural Magic  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's time zones. Each and every one covered like a blanket by this program, Coast to Coast AM. I'm Art Bell, here to escort you through the weekend. Actually, it's my honor and privilege to do so. Speaking of honors, they've rolled my way this year. It really has been something. Listen, I got a note from my boss, which essentially said, " Hey, Art, it really is your year. You've been nominated for the National Radio Hall of Fame in Chicago," and that really is an honor. And so, there you have it. I'm honored. That doesn't mean I'm in the National Radio Hall of Fame. It means I'm nominated to be in it, and I guess the voting occurs sometime later in the year, and then you're inducted or not inducted or whatever happens. So just being nominated, from my point of view, is an extreme honor, a very extreme honor.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's time zones. Each and every one covered like a blanket by this program, Coast to Coast AM. I'm Art Bell, here to escort you through the weekend. Actually, it's my honor and privilege to do so. Speaking of honors, they've rolled my way this year. It really has been something. Listen, I got a note from my boss, which essentially said, "Hey, Art, it really is your year. You've been nominated for the National Radio Hall of Fame in Chicago," and that really is an honor. And so, there you have it. I'm honored. That doesn't mean I'm in the National Radio Hall of Fame. It means I'm nominated to be in it, and I guess the voting occurs sometime later in the year, and then you're inducted or not inducted or whatever happens. So just being nominated, from my point of view, is an extreme honor, a very extreme honor.
 
 The webcam tonight. If you go to `coasttocoastam.com`, upper left hand side, Art's webcam is me, and that was taken just a few hours ago. And by the way, for those of you wondering, there is no more wondering about a baby day. Asia Rayne Bell will be here June 1st, right around noon time. So don't expect me on that weekend. I will be busy. So that's actually Friday, June 1st, just about noon time.
 
@@ -85,7 +85,7 @@ No, it's like they've been abducted or raptured.
 Yeah, that's very bizarre. Another thing people might look into is the Oklahoma City bombing. I think that's still been unresolved. I guess, of course, how it may relate to the 9/11 information, but
 
 [00:15:27] Art Bell:  
-I don't, I'm not sure what connection I see there. One was entirely domestic; the other, not. Both involved buildings. I guess I could give you that. Other than that, I don't think there's a connection. Yeah, the bee thing is worrisome, but it kind of goes along with all the other news we're getting-the environmental news. It's getting very serious. Really, is getting very serious. Could we possibly be that stupid? In other words, as the signs continue to mount, at what point will the consciousness of the world's people, not just us, the world's people, say, " Hey, something's wrong." I'm Art Bell. Ah, indeed, here I am, Marissa from Rio Dell, California, and a million other people keep asking me, so I will repeat it once anyway. Here, this pizza topping that I've been talking about is available at. Here's the website, `ArtBellsPizzaPunch.com`. That's Art Bell's plural. A R T B E L L S P I Z Z A P U N C H dot com. Pizza Punch something. Ramona and myself, mostly Ramona actually, discovered. My gosh, is it a decade ago now? I think a decade ago, and made promises about a decade ago, and now a decade later, here it finally is. Just amazing. All right, we're going to continue with unscreened open lines. In a moment. Well, all right, to the phones we go as promised. Wildcard line, you're on the air. Howdy.
+I don't, I'm not sure what connection I see there. One was entirely domestic; the other, not. Both involved buildings. I guess I could give you that. Other than that, I don't think there's a connection. Yeah, the bee thing is worrisome, but it kind of goes along with all the other news we're getting-the environmental news. It's getting very serious. Really, is getting very serious. Could we possibly be that stupid? In other words, as the signs continue to mount, at what point will the consciousness of the world's people, not just us, the world's people, say, "Hey, something's wrong." I'm Art Bell. Ah, indeed, here I am, Marissa from Rio Dell, California, and a million other people keep asking me, so I will repeat it once anyway. Here, this pizza topping that I've been talking about is available at. Here's the website, `artbellspizzapunch.com`. That's Art Bell's plural. A R T B E L L S P I Z Z A P U N C H dot com. Pizza Punch something. Ramona and myself, mostly Ramona actually, discovered. My gosh, is it a decade ago now? I think a decade ago, and made promises about a decade ago, and now a decade later, here it finally is. Just amazing. All right, we're going to continue with unscreened open lines. In a moment. Well, all right, to the phones we go as promised. Wildcard line, you're on the air. Howdy.
 
 [00:17:08] Caller 3:  
 Hi.
@@ -283,7 +283,7 @@ Yes, sir.
 Don't you think it's pretty much happening now? What happened already?
 
 [00:29:47] Art Bell:  
-Yes. The answer is yes. You're going to get a ding next year.
+Yes, so far. The answer is yes. You're going to get a ding next year.
 
 [00:29:51] Caller 8 (John):  
 Oh, there we go.
@@ -391,13 +391,13 @@ Right, right.
 That time in 2003, I called you. I was down in Pensacola, Florida, and when that shuttle went and broke up, like the next day, there was like this pollen-looking stuff all over the garbage cans all the way down to Pensacola, and it was all over the chairs and everything. And my neighbors were saying it looked like pollen, and I'm saying no, we're just coming out of winter. Nothing's bloomed, and what was weird about this stuff was where it had rain that night, where you got to have dust to have rain, and every little raindrop had its own little speck of this yellow powder stuff.
 
 [00:35:32] Art Bell:  
-There's been a lot of that going on
+There's been a lot of that going on.
 
 [00:35:33] Caller 12 (Lady of Knik):  
-That night, and this stuff-it's like it hated water.
+It had to have rain that night, and this stuff-it's like it hated water.
 
 [00:35:36] Art Bell:  
-I got it. Listen, I'm sorry, I've got to break it off. It's the end of the hour, but I'm with you all the way. We're all speculating, but it's something. Well, I'll tell you, it's been a long, long time, Dr. Evelyn Paglini. She actually she got on the air many years ago because I said I'm looking for a real broom riding cauldron stirring witch, the real McCoy. And I sort of went on a search, and Evelyn is who I found. She was a very very close friend of Ramona's. That said, there is nobody on. Well, let me read you what Shelley from Hallandale, Florida, sent, and Shelley's dead on. Shelley made a couple of nice comments to me, and then said, " Listen, Art, I wanted to comment on Saturday's guest, Evelyn Paglini, was right on target when she was your guest in early 2005. This may refresh some of your memories. She warned everyone that, according to the client readings she was giving, something was going to happen with weather that would profoundly impact many people. She saw, she said, thousands of people having to leave a part of the country. She was picking up Hurricane Katrina and all of the damage it did to New Orleans and the surrounding areas. Thousands had to move away. She's one of the most accurate psychics you've had on your program." Well, she doesn't bill herself technically as a psychic, but Shelley, you're exactly right. She hit that one as hard as you can hit anything, right on the head. Evelyn Paglini coming right up.
+I got it. Listen, I'm sorry, I've got to break it off. It's the end of the hour, but I'm with you all the way. We're all speculating, but it's something. Well, I'll tell you, it's been a long, long time, Dr. Evelyn Paglini. She actually she got on the air many years ago because I said I'm looking for a real broom riding cauldron stirring witch, the real McCoy. And I sort of went on a search, and Evelyn is who I found. She was a very very close friend of Ramona's. That said, there is nobody on. Well, let me read you what Shelley from Hallandale, Florida, sent, and Shelley's dead on. Shelley made a couple of nice comments to me, and then said, "Listen, Art, I wanted to comment on Saturday's guest, Evelyn Paglini, was right on target when she was your guest in early 2005. This may refresh some of your memories. She warned everyone that, according to the client readings she was giving, something was going to happen with weather that would profoundly impact many people. She saw, she said, thousands of people having to leave a part of the country. She was picking up Hurricane Katrina and all of the damage it did to New Orleans and the surrounding areas. Thousands had to move away. She's one of the most accurate psychics you've had on your program." Well, she doesn't bill herself technically as a psychic, but Shelley, you're exactly right. She hit that one as hard as you can hit anything, right on the head. Evelyn Paglini coming right up.
 
 Parapsychologist, one of the leading authorities on the occult and the supernatural in the United States, she was born into a centuries-old family of practitioners of the occult. And at the age of four, her grandfather began teaching her natural magic. She is a psychic. Well, there you go. Well, actually, not psychic. A psych metaphysical teacher, lecturer, consultant, Doctor of Divinity, and spiritual warrior. She's also founder of the International Psychic Center, a research investigation organization. So she really is psychic. She's been called an expert by law enforcement agencies. She's set precedents in the Texas court systems on abuse cases with ritual overtones. Worked with law enforcement on missing persons and murder cases involving the occult and the supernatural coming up in a moment. Dr. Evelyn Paglini. In my opinion, when you hit something that big, and that is big, that's really big. I mean, when you talk about the wet weather, how wet it's going to be, and that the weather is going to be so bad, thousands and thousands of people are going to have to move. You hit something that big on the head. You deserve being listened to, and so tonight I suggest you listen very carefully. Evelyn Paglini, welcome back to the program.
 
@@ -720,10 +720,16 @@ Absolutely, that is knowing beyond a shadow of a doubt. The entire event.
 That's true.
 
 [01:07:39] Evelyn Paglini:  
-That's right. That's precognition. Very different. There is no- pardon me.
+That's right. That's precognition. Very different. There is no-
+
+[01:07:43] Art Bell:  
+Premonition is much lighter.
+
+[01:07:45] Evelyn Paglini:  
+Pardon me?
 
 [01:07:46] Art Bell:  
-Premonition is a sort of a be the right word. A more subtle warning.
+Premonition is a sort of a, that would be the right word, a more subtle warning.
 
 [01:07:52] Evelyn Paglini:  
 Subtle warning, low end of prophecy, not with a lot of detail.
@@ -915,7 +921,7 @@ Divine.
 That's usually on. It's like a plastic on casters, where there is a pencil that is placed in the middle, the hand rests upon the casters, and automatic writing or automatic drawing is done, and is usually being done by the communication of spirits or through spirits.
 
 [01:22:49] Art Bell:  
-I've got to tell you a story, Evelyn, very quickly about Ramona that I'm-I don't think you ever heard, and I'm pretty darn sure the audience never heard. Many years ago, fifteen, sixteen years ago, when we decided we were going to move to Pahrump, we came out looking for property, Evelyn, and I'm a ham radio operator, so I like you know high up places, and we took a look at this property just off Highway 160, and boy, it was incredible. It overlooked all of Pahrump, and I said, "This has got to be it. This has got to be it." It's a look at this view, and so we did negotiation for that property. And in the process of that negotiation, we wondered about water, and Ramona got out a dowsing. She made a dowsing rod, and she found a place. This was a very rocky area, kind of way high up. It was a rocky area, and we made she made this X way down in the lower left hand area of this property, and she said, "There's where the water is." And anyway, it turned out it was in Clark County, and there were all kinds of regulations and stuff. When we ended up not getting the property, well, years went by, and the property didn't develop for the same reasons that I didn't get it. But then something changed. It turned out that it could develop. Well, of course, being on the highway, we would pass it every day, coming and going to Las Vegas and such. And we watched them drill for water when they were developing this property, this piece, single piece of property. Twice they drilled and missed. They didn't get it. And finally, when they did get it, my God, Evelyn, it was exactly. Ramona had drawn an X in the ground, and it was exactly where she had put the X. That's where they drilled, and finally, had hit water.
+I've got to tell you a story, Evelyn, very quickly about Ramona that I'm-I don't think you ever heard, and I'm pretty darn sure the audience never heard. Many years ago, 15, 16 years ago, when we decided we were going to move to Pahrump, we came out looking for property, Evelyn, and I'm a ham radio operator, so I like you know high up places, and we took a look at this property just off Highway 160, and boy, it was incredible. It overlooked all of Pahrump, and I said, "This has got to be it. This has got to be it." It's a look at this view, and so we did negotiation for that property. And in the process of that negotiation, we wondered about water, and Ramona got out a dowsing. She made a dowsing rod, and she found a place. This was a very rocky area, kind of way high up. It was a rocky area, and we made she made this X way down in the lower left hand area of this property, and she said, "There's where the water is." And anyway, it turned out it was in Clark County, and there were all kinds of regulations and stuff. When we ended up not getting the property, well, years went by, and the property didn't develop for the same reasons that I didn't get it. But then something changed. It turned out that it could develop. Well, of course, being on the highway, we would pass it every day, coming and going to Las Vegas and such. And we watched them drill for water when they were developing this property, this piece, single piece of property. Twice they drilled and missed. They didn't get it. And finally, when they did get it, my God, Evelyn, it was exactly. Ramona had drawn an X in the ground, and it was exactly where she had put the X. That's where they drilled, and finally, had hit water.
 
 [01:24:45] Evelyn Paglini:  
 Isn't that fantastic? And it shows that dowsing works.
@@ -960,7 +966,7 @@ No, not this evening, but tomorrow and all through the week they can certainly c
 Yes.
 
 [01:29:43] Evelyn Paglini:  
-And I'd like people to learn how to influence in their lives. Some of the rituals, if they went to `MysticalBlend.com` or in my catalog, is like health and well-being, and let's say legal and justice, or let's say leave and separation and breakup, but let's take health and well-being. For those people who have maladies and disorders and dysfunctions, there is a ritual that they can do using remote influencing, using an effigy, an image, candle representative of themselves, where they can accelerate the healing process, or they can help destroy that malfunction or that disorder that is causing them the illness. And so that is only one specific meditation visualization ritual where influencing, okay, can be done on a remote basis for another as well as for yourself, and there are out there in this audience of yours some of my clients, especially one that I'd really like to give kudos to. There is a package up there called Legal and Justice, Art, and in the coming years, there's going to be an awful lot of problems that are going to have to be faced by people having court cases, child custody battles, and lawsuits. And there's one person out there that I really wanted to give kudos to because she took on the system and used the Legal and Justice Ritual. And I want you to know that this is a mother that fought for a child and beat the legal system. It took her months, but one by one, she got these charges broken down and dismissed. And she did the ritual of
+And I'd like people to learn how to influence in their lives. Some of the rituals, if they went to `mysticalblend.com` or in my catalog, is like health and well-being, and let's say legal and justice, or let's say leave and separation and breakup, but let's take health and well-being. For those people who have maladies and disorders and dysfunctions, there is a ritual that they can do using remote influencing, using an effigy, an image, candle representative of themselves, where they can accelerate the healing process, or they can help destroy that malfunction or that disorder that is causing them the illness. And so that is only one specific meditation visualization ritual where influencing, okay, can be done on a remote basis for another as well as for yourself, and there are out there in this audience of yours some of my clients, especially one that I'd really like to give kudos to. There is a package up there called Legal and Justice, Art, and in the coming years, there's going to be an awful lot of problems that are going to have to be faced by people having court cases, child custody battles, and lawsuits. And there's one person out there that I really wanted to give kudos to because she took on the system and used the Legal and Justice Ritual. And I want you to know that this is a mother that fought for a child and beat the legal system. It took her months, but one by one, she got these charges broken down and dismissed. And she did the ritual of
 
 [01:31:38] Art Bell:  
 She did this using
@@ -1287,7 +1293,7 @@ That's good. My question is kind of a general question, but how do you just view
 Well, I'll tell you, lately, okay, and I-I'll say some of the television shows and some of the movies are giving more precise information. There is an awful lot to magic that people do not recognize, and so I think they're tablespooning it. Now, yes, there are times that they exaggerate, but believe me, there is more than meets the eye out there.
 
 [01:59:02] Art Bell:  
-Evelyn, have you ever been asked to consult for television or?
+Evelyn, have you ever been asked to consult for television or motion picture?
 
 [01:59:06] Evelyn Paglini:  
 Yes, I have.
@@ -1350,10 +1356,10 @@ I have a personal question. I've been working with a company for a long time for
 Well, I'd have to have a little bit more information, honey. I'd need to know what is the name of the company and how long has this been going on.
 
 [02:02:22] Art Bell:  
-No, we can't do that on the.
+No, we can't do that on the air.
 
 [02:02:23] Evelyn Paglini:  
-That's on a personal level because I have to get into the vibration of what she's up against and what have they got against her.
+Because that's on a personal level because I have to get into the vibration of what she's up against and what have they got against her.
 
 [02:02:30] Art Bell:  
 How could she figure it out for herself?
@@ -1638,13 +1644,16 @@ Awesome. Would that also work the same for my dogs?
 No, honey, because you would have to do a remote healing. In other words, you would have to be doing the ritual for the dog, and then it can help the dog. Yes.
 
 [02:20:25] Caller 23 (Joanne):  
-Thank you so much. It's been my pleasure to speak with
+Thank you so much. It's been my pleasure to speak with you.
 
 [02:20:27] Evelyn Paglini:  
-My pleasure also.
+It's been my pleasure also.
 
 [02:20:28] Caller 23 (Joanne):  
 Have a nice holiday.
+
+[02:20:29] Evelyn Paglini:  
+Thank you.
 
 [02:20:29] Art Bell:  
 And you as well. Stephanie. Coming up from Indianapolis, you're on with Dr. Paglini.
@@ -1839,7 +1848,7 @@ All right, sir. Thank you. Thank you very much. All right, take care, Evelyn. In
 Yes,
 
 [02:30:07] Art Bell:  
-Inevitably, whether it's a French study or other countries, you know, you'll hear that 75, and that's a generous figure, or a realistic figure of the people that see these things. These can be explained away as weather phenomena, other very, I don't know, earthly phenomena that can be explained, and 25 anywhere between 1 and 25 percent simply cannot be explained. Now, in your world, in this world that we're talking about tonight, how many of these people that we've been listening to that think they may be getting attacked really are being attacked versus just a rough life?
+Inevitably, whether it's a French study or other countries, you know, you'll hear that 75, and that's a generous figure, or a realistic figure of the people that see these things. These can be explained away as weather phenomena, other very, I don't know, earthly phenomena that can be explained, and 25 anywhere between 1% and 25% simply cannot be explained. Now, in your world, in this world that we're talking about tonight, how many of these people that we've been listening to that think they may be getting attacked really are being attacked versus just a rough life?
 
 [02:30:55] Evelyn Paglini:  
 I would have to say that there may be some people that are being attacked or visited by extraterrestrial beings, and there are also those that are being attacked by either those who have called upon spirits, entities, or beings and sent them forth as a spell or a curse onto a victim.
@@ -1863,7 +1872,7 @@ There you go, Evelyn.
 Well, I'll tell you again. The course, the mind development course that I have, is the basic foundation. It not only teaches you how to increase your own psi abilities, but to control meditation and visualization. Once you have that ability, you are able to not only share that knowledge with others, but increase your own potential. No matter what tradition you want to go into, I don't care if it's Buddhism or magic.
 
 [02:32:23] Art Bell:  
-`Mysticalblend.com`. Listen, Evelyn, we're out of time. That's it.
+`mysticalblend.com`. Listen, Evelyn, we're out of time. That's it.
 
 [02:32:26] Evelyn Paglini:  
 Thank you.
