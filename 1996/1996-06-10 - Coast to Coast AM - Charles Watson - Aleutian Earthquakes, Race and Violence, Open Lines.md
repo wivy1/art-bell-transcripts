@@ -615,7 +615,7 @@ They they have active creep in which they get you know a few dozen you know ones
 All right, listen, we've got to get going. And now I will get back to you as events dictate. This is very interesting in the Aleutians, though, Charles. I want to thank you for coming on. Tell people how to get involved with your fax setup. I love that.
 
 [00:38:04] Charles Watson:  
-Yeah, if they if they'd like to get a fax, they can call us at one eight hundred eight five two two nine six zero and request a, a fax bulletin, and we can we can send those out to them and see if they like this. We also do email.
+Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 and request a, a fax bulletin, and we can we can send those out to them and see if they like this. We also do email.
 
 [00:38:20] Art Bell:  
 All right.
@@ -624,7 +624,7 @@ All right.
 They can go visit our our web page at `www.seismo-watch.com`, and they can leave me or our group a a message that they'd like to receive these these bulletins.
 
 [00:38:36] Art Bell:  
-All right, but I really really really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of of the world geography shows me just where it is and all the information about it. That's one eight hundred eight five two two nine six zero. Right. That's
+All right, but I really really really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
 
 [00:38:56] Charles Watson:  
 It.
