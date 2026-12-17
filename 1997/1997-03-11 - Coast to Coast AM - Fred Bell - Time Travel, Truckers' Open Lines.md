@@ -1469,7 +1469,7 @@ Very good.
 [01:22:25] Art Bell:  
 All right, Doctor Fred Bell. We'll be back. This is is CBC. Anybody remember?
 
-[01:23:30] Ross Mitchell:  
+[01:23:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:24:04] Art Bell:  
