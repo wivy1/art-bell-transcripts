@@ -16,7 +16,7 @@ Well, yesterday time and today Nightline, yes.
 That's that's right.
 
 [00:00:39] Richard C. Hoagland:  
-So I I really want to extend a very sincere appreciation to Ted Koppel. I met with him a few years ago, and he said to me, " Dick, he says I can't believe any of this could be going on, meaning the stuff on Mars and on the Moon, without us being aware." I've been in this town 25 years, and someone would have leaked. He says, " Bring me some evidence." So tonight, his staff, his able staff, including my dear friend Keith Morgan, brought him the evidence. The NASA press conference held today at JPL at about 11 o'clock this morning, West Coast time, with a group of very excited scientists sitting there, all amazed at these stunning images which have come in now from Galileo, which passed in February 363 miles above the ice fields of Europa.
+So I I really want to extend a very sincere appreciation to Ted Koppel. I met with him a few years ago, and he said to me, "Dick, he says I can't believe any of this could be going on, meaning the stuff on Mars and on the Moon, without us being aware." I've been in this town 25 years, and someone would have leaked. He says, "Bring me some evidence." So tonight, his staff, his able staff, including my dear friend Keith Morgan, brought him the evidence. The NASA press conference held today at JPL at about 11 o'clock this morning, West Coast time, with a group of very excited scientists sitting there, all amazed at these stunning images which have come in now from Galileo, which passed in February 363 miles above the ice fields of Europa.
 
 [00:01:22] Art Bell:  
 Richard, what in essence do they show?
@@ -61,13 +61,13 @@ Next week. Yes, I did say that, didn't I? Congratulations, Richard. It's certain
 Well, occasionally you win one for the gipper, and this time everybody won one tonight. And next week we will fill in details, and we have some surprises. And there is a major, very large announcement that I have been planning for some time, Art, and I've decided that we're going to make it on your show. In in in gratitude for the exposure to the investigation and to our team and to our results, we're going to make this first not on Nightline but on your show.
 
 [00:06:18] Art Bell:  
-Thank you. We will talk about which day next week off the air this weekend. Okay. All right. Now, last night we were talking about this incredible plasma, whatever it is, that blew out of the sun, and I said to you last night, it's headed straight for the Earth, and you said, " Oh no, it isn't. It's on a long curve shot."
+Thank you. We will talk about which day next week off the air this weekend. Okay. All right. Now, last night we were talking about this incredible plasma, whatever it is, that blew out of the sun, and I said to you last night, it's headed straight for the Earth, and you said, "Oh no, it isn't. It's on a long curve shot."
 
 [00:06:42] Richard C. Hoagland:  
 That's right.
 
 [00:06:42] Art Bell:  
-And now, for some reason, the long curve shot was supposed to end up hitting Earth, but tonight they're saying, " Guess what? It's just going to miss us." Now, it's kind of like you know the guy with. I was using a golf analogy last night when they're trying to do a shot on a hill and have it come back down. It's like it's not quite going to go in the cup.
+And now, for some reason, the long curve shot was supposed to end up hitting Earth, but tonight they're saying, "Guess what? It's just going to miss us." Now, it's kind of like you know the guy with. I was using a golf analogy last night when they're trying to do a shot on a hill and have it come back down. It's like it's not quite going to go in the cup.
 
 [00:07:07] Richard C. Hoagland:  
 Nope.
@@ -565,7 +565,7 @@ Well, he struck me as a very straightforward kind of guy. Yeah,
 Exactly.
 
 [00:33:40] Art Bell:  
-And I, by the way, I briefly discussed with him the Alien autopsy film, and he said, " You know, Art, I'm one of the few remaining true believers." He thinks the Alien Autopsy film, and he'd be glad to come on the show and talk about it, is absolutely genuine. Well,
+And I, by the way, I briefly discussed with him the Alien autopsy film, and he said, "You know, Art, I'm one of the few remaining true believers." He thinks the Alien Autopsy film, and he'd be glad to come on the show and talk about it, is absolutely genuine. Well,
 
 [00:33:55] Whitley Strieber:  
 I think you ought
@@ -772,7 +772,7 @@ A government within
 A government within that does not have access to the to to to the duly constituted authorities of the United States. And when it needs enforcement, it has to resort to the tactics of thugs.
 
 [00:46:59] Art Bell:  
-Well, I'm beginning to wonder if those involved in ufology generally should all. I I got a call from Barbie Taylor, who warned me about all of this today, and she said, " Take care, look out." Well,
+Well, I'm beginning to wonder if those involved in ufology generally should all. I I got a call from Barbie Taylor, who warned me about all of this today, and she said, "Take care, look out." Well,
 
 [00:47:12] Whitley Strieber:  
 I'm you know I personally I've known for a long time, and my whole family has, that we're soldiers fighting in a war, and I can tell you right now that I expect to continue to fight until I can't. Period.
@@ -928,7 +928,7 @@ Yeah, and I would
 Say so.
 
 [00:59:00] Art Bell:  
-And I thought that guy made a pretty good point. He said, " Look, when you get when it gets this serious, and people's lives are being threatened and their homes are being burned, what that means is that you're getting close to something."
+And I thought that guy made a pretty good point. He said, "Look, when you get when it gets this serious, and people's lives are being threatened and their homes are being burned, what that means is that you're getting close to something."
 
 [00:59:14] Whitley Strieber:  
 Exactly. I think that Dr. Greer. My impression is that, with there has been a lot of false starts and confusion connected with that whole operation. But at the same time, there's been a basic level of a threatness that's always been there, and I think that that's beginning to, to threaten somebody. Obviously, very much.

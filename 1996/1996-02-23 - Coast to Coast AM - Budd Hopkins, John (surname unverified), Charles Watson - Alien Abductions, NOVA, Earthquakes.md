@@ -129,7 +129,7 @@ And John, both in New York. Budd, I think the thing to do now is kind of turn it
 Great. Well, I think that John could start by talking about how he happened to call me up and feel that he had UFO experiences to begin with and then his thought process was when NOVA was asking people to come forward. So, John, why don't you tell us about how you how you how you decided that there was something strange going on in your life?
 
 [00:22:33] John:  
-Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about the whole abduction phenomenon. Although I really didn't know that much about it, I was very skeptical. My wife bought me a book. It happened to be Budd's book, Intruders. And as I was reading into the book, I was getting more. I became more and more disturbed because in the accounts of the abductees, I was recognizing, I mean, a whole laundry list of memories and experiences that I've had in my life, and here me in a book, you know that my my own personal life experiences fit this pattern, and that that pattern was connected to UFOs and aliens, and it just blew me out of the water. I think I put the book down at three thirty in the morning and knocked the letter out to Budd right away. And what I did was describe what I thought was a horrible, vivid nightmare I had had some years before. And when I mailed the letter, I didn't. First of all, I never expected to hear back from Budd, and if I did hear back from him, I fully expected him to, you know, bash off a little note saying, " Oh, don't worry about it. This has nothing to do with anything." Instead, what we ended up doing was arranging an interview, and the more I talked, the more I realized how much material was there, and it became very frightening for me initially.
+Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about the whole abduction phenomenon. Although I really didn't know that much about it, I was very skeptical. My wife bought me a book. It happened to be Budd's book, Intruders. And as I was reading into the book, I was getting more. I became more and more disturbed because in the accounts of the abductees, I was recognizing, I mean, a whole laundry list of memories and experiences that I've had in my life, and here me in a book, you know that my my own personal life experiences fit this pattern, and that that pattern was connected to UFOs and aliens, and it just blew me out of the water. I think I put the book down at three thirty in the morning and knocked the letter out to Budd right away. And what I did was describe what I thought was a horrible, vivid nightmare I had had some years before. And when I mailed the letter, I didn't. First of all, I never expected to hear back from Budd, and if I did hear back from him, I fully expected him to, you know, bash off a little note saying, "Oh, don't worry about it. This has nothing to do with anything." Instead, what we ended up doing was arranging an interview, and the more I talked, the more I realized how much material was there, and it became very frightening for me initially.
 
 [00:24:09] Art Bell:  
 All right, John, let me stop you there and ask Budd. Budd, I know because I get hundreds of letters, I get email I can't ever answer. Right, you you get probably many times that, and so what was it in John's letter that inspired you to to write back to respond?
@@ -228,7 +228,7 @@ Yeah, it was what I was hoping for. And it turns out that there was, in fact, no
 Wait a minute, John. Wait a minute. You mean these these experts that were rendering a judgment on you never talked to you?
 
 [00:35:56] John:  
-No, sir. They never. They never interviewed me. Never tested me. Never requested any material on my case from Budd Hopkins. They knew me only from a video clip they viewed. Actually, you'll see it on the segment when it airs Tuesday night. Their expert is sitting in front of a TV monitor. I'm on the monitor going through a hypnosis regression. They stop the tape, and then the expert says, " Well, he's obviously suffering from false memory syndrome." I mean, the whole thing was a complete sham. It's the most insulting, demeaning, degrading kind of thing treatment I've ever seen. Well, I know. This was genuinely sorry I participated, John.
+No, sir. They never. They never interviewed me. Never tested me. Never requested any material on my case from Budd Hopkins. They knew me only from a video clip they viewed. Actually, you'll see it on the segment when it airs Tuesday night. Their expert is sitting in front of a TV monitor. I'm on the monitor going through a hypnosis regression. They stop the tape, and then the expert says, "Well, he's obviously suffering from false memory syndrome." I mean, the whole thing was a complete sham. It's the most insulting, demeaning, degrading kind of thing treatment I've ever seen. Well, I know. This was genuinely sorry I participated, John.
 
 [00:36:37] Art Bell:  
 This is the kind of thing, in Bud, that you would expect of you know, Geraldo.
@@ -654,7 +654,7 @@ That's quite a testimonial for you.
 Yeah, we've got a lot of these customers.
 
 [01:21:45] Art Bell:  
-All right. Here's what, and I want to follow up on that. That's what I've noted, Charles. I've been disgusted. These are major events that have been occurring, and we're going to discuss some of them. But what about the press? How in the world? I called you. That's how we got in contact. When that big earthquake occurred in the Pacific, I called Charles for the first time, and I said, " Look, am I nuts, or is this a major geologic event that's not being reported by the press? Is that about the way we began the conversation?"
+All right. Here's what, and I want to follow up on that. That's what I've noted, Charles. I've been disgusted. These are major events that have been occurring, and we're going to discuss some of them. But what about the press? How in the world? I called you. That's how we got in contact. When that big earthquake occurred in the Pacific, I called Charles for the first time, and I said, "Look, am I nuts, or is this a major geologic event that's not being reported by the press? Is that about the way we began the conversation?"
 
 [01:22:20] Charles Watson:  
 That's right.
@@ -883,7 +883,7 @@ He just got off a a set from Encounters, I believe. What he said, and somebody, 
 I remember that program.
 
 [01:35:55] Charles Watson:  
-Yeah. And he and somebody said, " Have you seen that?" And they handed him my newsletter, and which is what it is. It's a it's a collection of seismic of maps showing the epicenters for different regions around the country, and it's got a world map and so on and so forth. It's really comprehensive. But Gordon just said, " This is great. I got to call this guy and you know what that was about." Is
+Yeah. And he and somebody said, "Have you seen that?" And they handed him my newsletter, and which is what it is. It's a it's a collection of seismic of maps showing the epicenters for different regions around the country, and it's got a world map and so on and so forth. It's really comprehensive. But Gordon just said, "This is great. I got to call this guy and you know what that was about." Is
 
 [01:36:19] Art Bell:  
 Well, he's a smart cookie. Well, I mean, in more ways than one, he's a very smart cookie. So I'm not surprised that he called you. I I did the same thing. I was so impressed with the I guess down to earth way you present this information when a quake occurs.
@@ -1116,7 +1116,7 @@ I had one two weeks ago call me on that, one in the San Francisco Bay Area.
 Are you talking to everybody in San Francisco right now?
 
 [01:55:09] Charles Watson:  
-That's all right. They know. They know who I am. had to not stop. I had to say to one newspaper down in Southern California, " I'm sorry, but you know this isn't going to work. I cannot portray that information to to the public in that way." And we just we just severed our It's. I think that I have an excellent product, and I. I think that what I do is toned down enough, or even a six-footer. I mean, I give talks at local schools here in Reno about earthquakes. I'm on the state seismic safety commission, so I'm. I've got. I've bent it down on how to tell people about this, and yeah,
+That's all right. They know. They know who I am. had to not stop. I had to say to one newspaper down in Southern California, "I'm sorry, but you know this isn't going to work. I cannot portray that information to to the public in that way." And we just we just severed our It's. I think that I have an excellent product, and I. I think that what I do is toned down enough, or even a six-footer. I mean, I give talks at local schools here in Reno about earthquakes. I'm on the state seismic safety commission, so I'm. I've got. I've bent it down on how to tell people about this, and yeah,
 
 [01:55:51] Art Bell:  
 That's what I'm enjoying about you right now.
@@ -1554,7 +1554,7 @@ Well, all right. Again, you're talking about. Thank you for the call. What Gordo
 Yeah. Yeah.
 
 [02:21:39] Art Bell:  
-And what do you say? Do you say, " Come on, Gordon"?
+And what do you say? Do you say, "Come on, Gordon"?
 
 [02:21:43] Charles Watson:  
 Well, I've often tried to tone Gordon's magnitudes down. You know, if you were just to drop them an order of magnitude less, instead of saying 8 to 9, if you were to say 7 to 8, he would drum up a lot more believable audience.

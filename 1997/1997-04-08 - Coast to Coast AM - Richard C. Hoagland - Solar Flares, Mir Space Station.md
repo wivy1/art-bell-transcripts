@@ -185,7 +185,7 @@ Okay.
 That's why everybody's looking at this solar variability. All
 
 [00:09:43] Art Bell:  
-Right. Explain to us there is a. I don't understand something myself, and I followed this whole thing. When I heard this afternoon, I ran to WWV and listened, and there was nothing abnormal at all. And I said, " Come on, Richard, what's going on?" And you played a six-minute John Hollomon piece from CNN on this whole thing for me. Yep. And I went, " Holy mackerel!" Now I I know what sun flares are. Yes. And I couldn't find any indication on WWV, the National Bureau of Standards, that the numbers were changing, and yet they're saying this massive thing is coming our way. And I so I understand what a flare and then a consequent storm is. Yep. I don't understand, Richard, the difference between a solar flare and what they're calling a solar plasma ejection.
+Right. Explain to us there is a. I don't understand something myself, and I followed this whole thing. When I heard this afternoon, I ran to WWV and listened, and there was nothing abnormal at all. And I said, "Come on, Richard, what's going on?" And you played a six-minute John Hollomon piece from CNN on this whole thing for me. Yep. And I went, "Holy mackerel!" Now I I know what sun flares are. Yes. And I couldn't find any indication on WWV, the National Bureau of Standards, that the numbers were changing, and yet they're saying this massive thing is coming our way. And I so I understand what a flare and then a consequent storm is. Yep. I don't understand, Richard, the difference between a solar flare and what they're calling a solar plasma ejection.
 
 [00:10:28] Richard C. Hoagland:  
 Mm-hmm.
@@ -344,7 +344,7 @@ Well, then we had to tell the truth. But the partly business was interesting. We
 At the margins.
 
 [00:16:29] Richard C. Hoagland:  
-Yes, at the margins. So, all right. The fact that they're not saying anything. The fact that John Holliman actually got on and said, " We thought you ought to know."
+Yes, at the margins. So, all right. The fact that they're not saying anything. The fact that John Holliman actually got on and said, "We thought you ought to know."
 
 [00:16:37] Art Bell:  
 Yeah,
@@ -356,7 +356,7 @@ Yeah. I thought was very telling.
 Oh, it was a very serious
 
 [00:16:41] Richard C. Hoagland:  
-Report. NASA is scrambling to put together a press conference for sometime tomorrow. So you know that they're wanting to get on the side of the angels and say, " Oh, we were up front."
+Report. NASA is scrambling to put together a press conference for sometime tomorrow. So you know that they're wanting to get on the side of the angels and say, "Oh, we were up front."
 
 [00:16:48] Art Bell:  
 NASA will have a press conference tomorrow.
@@ -368,7 +368,7 @@ Sometime tomorrow, we don't know the time yet.
 All right, Richard, hold tight. We'll get right back to you. Richard C. Hoagland is my guest, and this comes under the category of " I thought you should know." A huge solar plasma ejection has occurred. This may also mean the northern lights are going to come south. We'll talk a little bit about that and more in a moment. I'm Art Bell. This is CBC.
 
 [00:17:28] Art Bell:  
-Now to Richard C. Hoagland and Richard, you're the science end of it, but I must tell you, a lot of people are faxing. I had Father Malachi Martin on. He said, " Watch the sky for an event." Now, that's a Catholic priest with a metaphysical sort of a word to us, but it kind of fits in. What might happen regarding the Northern Lights coming south?
+Now to Richard C. Hoagland and Richard, you're the science end of it, but I must tell you, a lot of people are faxing. I had Father Malachi Martin on. He said, "Watch the sky for an event." Now, that's a Catholic priest with a metaphysical sort of a word to us, but it kind of fits in. What might happen regarding the Northern Lights coming south?
 
 [00:17:59] Richard C. Hoagland:  
 Well, look, there's nothing mumbo jumbo or mystical about this. In terms of the physics
@@ -596,7 +596,7 @@ Let me get to why NASA, you know, is not telling us the truth about this.
 Please.
 
 [00:28:24] Richard C. Hoagland:  
-NASA's got this model. They have refined Nelson's model. Some folks deep inside know about the physics and are using it in the space program. They're not telling you, all right? They somehow got wind of in their computer models that a big, huge event was going to happen on the sun before it happened on Saturday, and they had to come up with a cover story. And now they can't say, " Oh look, boys, we've been able to predict the sun based on hyperdimensional physics." Because if they did that, a whole bunch of other stuff would fall out of the closet. Not the least of which is free energy.
+NASA's got this model. They have refined Nelson's model. Some folks deep inside know about the physics and are using it in the space program. They're not telling you, all right? They somehow got wind of in their computer models that a big, huge event was going to happen on the sun before it happened on Saturday, and they had to come up with a cover story. And now they can't say, "Oh look, boys, we've been able to predict the sun based on hyperdimensional physics." Because if they did that, a whole bunch of other stuff would fall out of the closet. Not the least of which is free energy.
 
 [00:28:59] Art Bell:  
 We couldn't
@@ -704,7 +704,7 @@ All right. So anyway, it'll be interesting to watch the sun. You've got suspicio
 Well, as as Mark Twain used to say about being ridden out of town on a rail after being tarred and feathered, if it weren't for the honor of the thing, I'd just as soon pass it up. Tell them what we're talking
 
 [00:31:40] Art Bell:  
-About. All right. In an article which I've been telling my audience about, entitled " The Man Who Started the Myth," Time Magazine wrote about me, wrote about my show. You know, it's the connection they tried to make to the the suicides in Rancho Santa Fe. And interestingly, as they wrote about me in their style, it says, "Other remarkable Bell shows" (I'm reading from the Time article) "have involved such subjects as a 57 Chevy that just fell out of the sky in Long Beach" (true), "a farmer who threw machinery and dead cows into a hole on his property and claimed that they never hit bottom" (true), "and an interview with Richard C. Hoagland who claims the government is suppressing news of alien structures on the Moon and Mars." Now, I did the interview with a guy from Time. Your name never came up, and yet you showed up
+About. All right. In an article which I've been telling my audience about, entitled "The Man Who Started the Myth," Time Magazine wrote about me, wrote about my show. You know, it's the connection they tried to make to the the suicides in Rancho Santa Fe. And interestingly, as they wrote about me in their style, it says, "Other remarkable Bell shows" (I'm reading from the Time article) "have involved such subjects as a 57 Chevy that just fell out of the sky in Long Beach" (true), "a farmer who threw machinery and dead cows into a hole on his property and claimed that they never hit bottom" (true), "and an interview with Richard C. Hoagland who claims the government is suppressing news of alien structures on the Moon and Mars." Now, I did the interview with a guy from Time. Your name never came up, and yet you showed up
 
 [00:32:38] Richard C. Hoagland:  
 In the article. Isn't that interesting? By almost like church lady.

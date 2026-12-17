@@ -25,7 +25,7 @@ I'm in serious desert here.
 Yes.
 
 [00:01:49] Art Bell:  
-And a lot of people look on my desert and they say, " What a desolate, no man's, nothing land." Oh no. They have no idea. The place teems with life. It has its own ecology, and as you said, it's really delicate,
+And a lot of people look on my desert and they say, "What a desolate, no man's, nothing land." Oh no. They have no idea. The place teems with life. It has its own ecology, and as you said, it's really delicate,
 
 [00:02:01] Ken Goddard:  
 Especially early in the morning.
@@ -199,7 +199,7 @@ Is
 It
 
 [00:10:32] Ken Goddard:  
-Working? Yes, it works. It doesn't mean that the little creatures don't get through every now and then. I mean, first of all, they'll tend to ask you, " Do you have any fruits and vegetables?" And if you say no, they let you typically go through. And if you lied to them, you could bring one with you. It's kind of unless they're going to search every car. It's really hard to stop a little fly that's what thirty-seconds of an inch long.
+Working? Yes, it works. It doesn't mean that the little creatures don't get through every now and then. I mean, first of all, they'll tend to ask you, "Do you have any fruits and vegetables?" And if you say no, they let you typically go through. And if you lied to them, you could bring one with you. It's kind of unless they're going to search every car. It's really hard to stop a little fly that's what thirty-seconds of an inch long.
 
 [00:10:56] Art Bell:  
 In a perfect world, I guess they would be searching every car, wouldn't they? Why? I don't know about that. I don't want to live in a police state. Well, right, but I meant scientifically pure. Sure, okay. I'm sorry. I didn't mean socially or politically pure. Yeah, scientifically, you'd have to have some sort of scientific
@@ -450,7 +450,7 @@ Going to happen more and more now? Lately, the CDC seems to be saying, time and 
 Predictable from the standpoint of the way history has worked. These things erupt; they occur, and every now and then, they're going to occur in a fairly devastating manner. You know, we've got a lot of skills, a lot of capabilities to contain these things, and CDC is clearly one of them. How we use it, how thoughtful we are, but you get into things like the HIV or the Ebola, and how you deal with a quarantine This, this, this is population dynamics.
 
 [00:21:49] Art Bell:  
-Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz bang. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed with a thermonuclear device, with an airburst fuel-air device, burned up. In other words, sure, of course, they're a biological entity. As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. he talked about it the other day. They they knew exactly where these biological, chemical facilities were in Iraq, and they came. They came to the general and they said, " General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
+Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz bang. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed with a thermonuclear device, with an airburst fuel-air device, burned up. In other words, sure, of course, they're a biological entity. As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. he talked about it the other day. They they knew exactly where these biological, chemical facilities were in Iraq, and they came. They came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
 
 [00:23:13] Ken Goddard:  
 Was. Yes, probably knowing some of the lethal types of disease vectors they had, the anthrax and things like
@@ -468,7 +468,7 @@ Well,
 You want never to be put in that situation.
 
 [00:24:01] Art Bell:  
-Yeah, but you remember the movie? They threw pictures of the women and children down on the table. They threw down copies of the Constitution and the Bill of Rights, and they said, " Look here, these are U.S. citizens you're talking about."
+Yeah, but you remember the movie? They threw pictures of the women and children down on the table. They threw down copies of the Constitution and the Bill of Rights, and they said, "Look here, these are U.S. citizens you're talking about."
 
 [00:24:14] Ken Goddard:  
 That's right. And you guys decide: Do you you set up something equivalent to martial law to try to stop the spread, or do you not? Let's hope we're not put in those situations. Those those are terrifying.
@@ -767,7 +767,7 @@ Hey Ken, Ken, we're at the top of the hour. How are you doing? Can you hang in?
 Sure, this is fun.
 
 [00:36:20] Art Bell:  
-All right. Well, there's more fun then ahead for you. A copy of the Seattle Times, Thursday, January 18th, and it is entitled under the sports section, Fish and Wildlife. It says, and I'm quoting the headline: " Deadly virus sweeps through sheep herds." A deadly flu virus that nearly wiped out a herd of southeastern Washington bighorn sheep two months ago, has now spread to the treatment facility, and now other herds roaming the breaks. The virus, called the, oh no, pasteurellosis or something, is infecting and causing pneumonia in sheep at the treatment center in Caldwell, Idaho. They've recovered seventy-four sheep; thirty-five have died thus far of it. And so, there it is, right in the middle of your field. Ken, have you heard of this?
+All right. Well, there's more fun then ahead for you. A copy of the Seattle Times, Thursday, January 18th, and it is entitled under the sports section, Fish and Wildlife. It says, and I'm quoting the headline: "Deadly virus sweeps through sheep herds." A deadly flu virus that nearly wiped out a herd of southeastern Washington bighorn sheep two months ago, has now spread to the treatment facility, and now other herds roaming the breaks. The virus, called the, oh no, pasteurellosis or something, is infecting and causing pneumonia in sheep at the treatment center in Caldwell, Idaho. They've recovered seventy-four sheep; thirty-five have died thus far of it. And so, there it is, right in the middle of your field. Ken, have you heard of this?
 
 [00:37:27] Ken Goddard:  
 Yeah, I have. Something that folks may not be aware of is that we have a laboratory specifically designed to deal with these types of disease vectors. It's the Madison Health Lab in Madison, Wisconsin, that was a part of the Fish and Wildlife Service and is now a part of the National Biological Service. They they go after these things much the way we go after our crime scenes, trying to figure out what's happening, trying to contain, control. They have one heck of a
@@ -920,7 +920,7 @@ Yeah,
 Uh huh,
 
 [00:43:35] Art Bell:  
-Yeah, and when you get up there with your boss, he might say, " Now listen here, Ken, I'm sorry, but you know what we've got here is a panic situation." Sure. So you might not pick up phone call or a bell at all.
+Yeah, and when you get up there with your boss, he might say, "Now listen here, Ken, I'm sorry, but you know what we've got here is a panic situation." Sure. So you might not pick up phone call or a bell at all.
 
 [00:43:48] Ken Goddard:  
 Huh. Maybe I... Actually, it might make it difficult on you. Pull you into that same emotional conflict.
@@ -956,7 +956,7 @@ Did I have it about right when I said it? Because I think I read it in a news re
 Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a famous horse trainer there, but his assistant, his his lady friend, she hasn't come down with it yet, and she was as close to those animals as he was. And one other thing about the rabbits, too. Yes, sir. I'm from Australia. Yes, sir. The island was only about 50 kilometers off of the coast of South Australia, right? Where the CSIRO, which is a government laboratory department, were working on this rabbit virus. Yes. And so it got unleashed into onto the mainland. And mind you, they had been using myxomatosis for a long time, but the rabbits had become immune to it. Right. And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
 
 [00:45:52] Art Bell:  
-There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, " Who cares?" Well, it
+There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?" Well, it
 
 [00:46:07] Caller 10 (Mark):  
 Sounds like there may be a one, three, five percent of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.

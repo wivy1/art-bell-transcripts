@@ -11,7 +11,7 @@ This is the CBC Radio Network.
 It certainly is. Good morning, everybody. We'll turn now from the very serious to the lighter, or is it still the serious? That's for you to decide. It certainly is fascinating. My guest coming up is David John Oates. The subject: reverse speech. And believe me, you've never heard anything like it. It absolutely incredible. We had David on several weeks ago, and we'll let him tell you what happened. All right, I I have the bio of David John Oates, but I've got something better. I've got a letter from somebody he knows, and he has no idea I'm going to read this, but I'm going to read it. Art, I've had the privilege of being a private client of David John Oates since September 26, 1995. I was referred to David by my former osteopath, who sensed I had some major unconscious blocks to my healing. I was poisoned from ingesting contaminated and a certain contaminated drug in January of 1990, and my life has been a downward spiral of constant pain, illness, abandonment, medical bills, insurance hassles, maltreatment from dozens of various professionals in the medical field since such time. This brief background of my life circumstance is what led me to open my mind to work with David at an unconscious level. After reading the cover story article on David John Oates in a holistic newspaper last September, I went to hear a lecture he gave in San Diego. I went intending to only briefly stay, as my pain level is such it makes sitting for extended periods hard. However, I sat mesmerized in my chair for the entire three hours, and at the insistence of the awestruck, eager crowd, David generously gave us an extra hour of his time and expertise. From the first moment I saw David and heard his genius discovery of reverse speech, I knew I was destined to work with him. Arent I been seen by some of the big name doctors at prominent research facilities up and down the West Coast? Not one of them had given me any hope for healing from my life of pain and misery. David, on the other hand, has given me genuine hope for a pain-free life by working with me on an intimate, deep, unconscious level. David has demonstrated extraordinarily high integrity in working with me and has never quit on me when many others had. Despite the fact that his discovery of reverse speech is of Nobel Prize caliber, David remains a humble, approachable man of great character and depth. I feel honored to work so closely with David. I commend you, Art, for hosting David on your prominent radio show so he can spread his amazing technology throughout the world. Reverse speech reveals the truth, and the ramifications of David's monumental discovery, can be used for tremendous good in the world. On a personal note, I'm overjoyed to report that I'm finally beginning to heal myself of things experts deemed incurable. David John Oates, remarkable man and gifted therapist, deserves all the credit for this miracle. That's from Cassandra, in San Diego. David John Oates is the founder and developer of reverse speech technologies. He proposes a theory that language, ours, all language, is twofold: forward and reverse. By analyzing speech in reverse, the newly discovered voices of the unconscious may easily be heard by a trained ear, and in many cases, an untrained ear. David is a popular guest on radio and TV, including CNN's The Larry King Show, Extra, and Strange Universe, and he conducts student training in reverse speech. And if you have never heard it, prepare to have your mind blown. This is going to be a real experience for you. Here is David John Oates, and David has a speech impediment. And this, by the way, which we discussed on the last show, is what led him logically into a study Of speech, and that's how all this really began, is it not, David?
 
 [00:05:18] David John Oates:  
-That is correct, Art. Yeah, I've had a speech stutter since I, well, since my early teenage years, and actually, when I was in high school, I could barely get two words out. And I can actually recall when I was in first year high school, I stood up to ask a question of my teacher at the time, and I could barely speak. And he said to me, " David, would you sit down and don't talk to me again until you can speak correctly."
+That is correct, Art. Yeah, I've had a speech stutter since I, well, since my early teenage years, and actually, when I was in high school, I could barely get two words out. And I can actually recall when I was in first year high school, I stood up to ask a question of my teacher at the time, and I could barely speak. And he said to me, "David, would you sit down and don't talk to me again until you can speak correctly."
 
 [00:05:50] Art Bell:  
 Oh my!
@@ -53,7 +53,7 @@ Oh yeah, they did it quite intensely with their whole Paul is dead controversy. 
 One is intentional, and one is not intentional. There you are.
 
 [00:08:55] David John Oates:  
-Yeah, and and that's just that's just and that's just caused by the way the words spoken or sung at the time, and religious fundamentalists got a hold of this, and they they heard these messages, and they were saying, " Oh, what? Gee, how did this get there?" And the only the only possible explanation is the singers are demon possessed, you know. I
+Yeah, and and that's just that's just and that's just caused by the way the words spoken or sung at the time, and religious fundamentalists got a hold of this, and they they heard these messages, and they were saying, "Oh, what? Gee, how did this get there?" And the only the only possible explanation is the singers are demon possessed, you know. I
 
 [00:09:14] Art Bell:  
 Know. Therein lies a question. When you're talking about music, David, would would the backmasking be the person who wrote the song or the person who sings it?
@@ -152,7 +152,7 @@ Have a special request for you.
 Yes.
 
 [00:17:59] Art Bell:  
-And that is it comes from several listeners. We're about after the bottom of the hour to get into some incredible examples of reverse speech, but the big first debate is coming this Sunday, and I've had many many people fax me already and say, " Be sure, David records the full debate."
+And that is it comes from several listeners. We're about after the bottom of the hour to get into some incredible examples of reverse speech, but the big first debate is coming this Sunday, and I've had many many people fax me already and say, "Be sure, David records the full debate."
 
 [00:18:21] David John Oates:  
 I have every intention of doing that. In point of fact, I did have a camping trip scheduled for my family this weekend, and much to my daughter's dismay, I cancelled the trip.
@@ -391,7 +391,7 @@ Yeah. Right. This is when they're seven months of age, and I'm running around th
 Typical gibberish, right?
 
 [00:31:00] David John Oates:  
-Correct. And backwards it says, " What's that?" And that's quite clear.
+Correct. And backwards it says, "What's that?" And that's quite clear.
 
 [00:31:15] Art Bell:  
 Quite clear. What's that? And that is exactly how a child would say it.
@@ -574,7 +574,7 @@ All right, difficult
 To tell. I've never
 
 [00:42:46] Art Bell:  
-One. All right, now here's another good one. Art, I'm never going to forget giving my nephew a cup of water to drink, and I heard him say, " Mmm, it's good." Only problem was, he couldn't talk at the time. He was only mouthing sounds. Can somebody occasionally hear reverse sound? It was eerie to have heard the words from a child that wasn't saying more than " dada" or " mama."
+One. All right, now here's another good one. Art, I'm never going to forget giving my nephew a cup of water to drink, and I heard him say, "Mmm, it's good." Only problem was, he couldn't talk at the time. He was only mouthing sounds. Can somebody occasionally hear reverse sound? It was eerie to have heard the words from a child that wasn't saying more than " dada" or " mama."
 
 [00:43:10] David John Oates:  
 Right, most definitely, yes. The it's been well documented for quite some time that the brain is capable of reversing functions. I mean, in one sense, what I'm saying is not out of keeping with accepted theories about how the human mind works.
@@ -1188,7 +1188,7 @@ Yeah, he really has. And so here he is, forward saying, you know, this this does
 The press does not lean our way, and many Beltway pundits confidently dismiss my chances of victory. I do not find this disheartening. I do not find it discouraging. For this is where I touch the ground.
 
 [01:06:11] David John Oates:  
-Okay, now backwards we hear a slightly different story, and he says in reverse, " Those jerks have they now finally done him?" Here we go, three speed.
+Okay, now backwards we hear a slightly different story, and he says in reverse, "Those jerks have they now finally done him?" Here we go, three speed.
 
 [01:06:25] Unknown Speaker 11 (recording):  
 The jerks have been now finally done Him.
@@ -1260,7 +1260,7 @@ All right.
 And you'll actually hear the reversal amongst the gibberish. See, when I when I when I play these for air, I've actually isolated the reversal.
 
 [01:08:00] Art Bell:  
-I understand. Isolated the reversal. I wanted that to be clear to the the audience because they're sitting out there saying, " Now, wait a minute. The reversal is very short compared to the forward."
+I understand. Isolated the reversal. I wanted that to be clear to the the audience because they're sitting out there saying, "Now, wait a minute. The reversal is very short compared to the forward."
 
 [01:08:08] David John Oates:  
 Correct. Correct. I play the entire forward so you can get the context, and my computer's still reversing this track. It's one of the reasons why computers are a little bit difficult to find. I mean, you can find them quite easily, but they're very time-consuming.

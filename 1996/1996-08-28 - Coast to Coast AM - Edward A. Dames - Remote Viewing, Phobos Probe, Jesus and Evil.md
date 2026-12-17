@@ -95,7 +95,7 @@ Okay, and until recently, nobody in America knew that all of that had been going
 I don't have to imagine for that. Of course, having been a senior intelligence officer and plugged in at celestial levels of intelligence, I generally have old cronies of mine that are still there, and it's not going on because I took all of the best and the brightest with me to form my my company, PSI TECH, and that technology, those that technology resides with my company at present. That no long, it's no longer within the the Defense Intelligence Agency or DOD or CIA, and those are for reasons that we've discussed in the past. It has just become such a political liability and white elephant that a hot potato that it it was taken off the hands of all those agencies.
 
 [00:06:44] Art Bell:  
-All right, the last time you were on the program, you clearly said before any of the news broke, and we replayed the program while I was on vacation. You said, " Watch Mars."
+All right, the last time you were on the program, you clearly said before any of the news broke, and we replayed the program while I was on vacation. You said, "Watch Mars."
 
 [00:06:56] Edward A. Dames:  
 I did.
@@ -596,7 +596,7 @@ I understand you had a specific mission, and anything that interfered with that 
 That's right. Now that's not to say that we if that if we put more work into inducing out of body states that we couldn't get somebody so used to that state that they would that they would be able to complete their military missions, we just turn to this this other technique that we now call technical remote viewing because it works. If it's not broken, don't fix it. Type
 
 [00:54:56] Art Bell:  
-Of mentality. Right. If I'm a major manufacturer in this country, and I'm manufacturing, you know, some electronic goody, and I have become aware that Japanese are two or three or five steps ahead of me, and I walk into your office with a bundle of cash and say, " Look here, I want to know what Mitsubishi is doing right now. Here's the money. How about it?"
+Of mentality. Right. If I'm a major manufacturer in this country, and I'm manufacturing, you know, some electronic goody, and I have become aware that Japanese are two or three or five steps ahead of me, and I walk into your office with a bundle of cash and say, "Look here, I want to know what Mitsubishi is doing right now. Here's the money. How about it?"
 
 [00:55:21] Edward A. Dames:  
 No, we won't do it. That's called in the old days it was industrial espionage. The buzzword now, as you might know, is business research, research, and that's not
@@ -935,7 +935,7 @@ Yeah, the Chupacabra is an on-demand project that we get from the public.
 High on the list. Well, you know, there's a lot of laughing going on. T-shirts being printed, and all the rest of it. But the fact of the matter is, if you watch Telemundo or Mexican television, it sure as hell is no joke down there, and thousands of animals have been taken out by something. There's something out there. Any any thoughts, or are you holding that for later?
 
 [01:24:44] Edward A. Dames:  
-We're going to hold that because it's more interesting than you might imagine. It is esoteric, but it's nevertheless interesting. The only reason we're doing it once again, this area of phenomenology, is because there's high demand. People have said, " Do this, do this, do this." Many of the requests that we get on the internet.
+We're going to hold that because it's more interesting than you might imagine. It is esoteric, but it's nevertheless interesting. The only reason we're doing it once again, this area of phenomenology, is because there's high demand. People have said, "Do this, do this, do this." Many of the requests that we get on the internet.
 
 [01:25:00] Art Bell:  
 Uh huh. And again, they can get to your site through my site very simply. It's just a quick jump. Go up to my site. You'll see it there, and it's `www.artbell.com`, and it's available right now. West of the Rockies, you're on the air with Major Ed Dames.
@@ -1016,7 +1016,7 @@ All right. Here's a real whiz bang. Er, as you look into the future and you get 
 There is an event in the future that we don't understand. It is so abstract and esoteric, and beyond that, it's as if people change. It's as if they're not people anymore. We don't understand what the event is. We don't understand what happens to people. We have not prosecuted this as a project because my company can't make any money on it, and we have to, you know, make a living like any other business does. But we find this event fascinating, and it doesn't appear to be in the distant future. And that's what is so fascinating. One of the things is so fascinating. It appears to be not far away, and I don't know what else to say about this.
 
 [01:30:48] Art Bell:  
-Oh, all right, then I will ask you about the opposite. Scientists have puzzled, and there is incredible controversy about all how all that is got here. You know, they talk about the Big Bang, and then you will ask, and I've had many physicists and and people who think of these things on the air. And there's one place where they inevitably get stuck. They say, " Yes, we believe in the Big Bang," and you ask them what happened in your view one second before the Big Bang, and that's where they stop. They're puzzled. They have no answer. Any thoughts on that? It's kind of like the reverse of the question I asked you about the future. In other words, as you go back, is there a point past which there is nothing?
+Oh, all right, then I will ask you about the opposite. Scientists have puzzled, and there is incredible controversy about all how all that is got here. You know, they talk about the Big Bang, and then you will ask, and I've had many physicists and and people who think of these things on the air. And there's one place where they inevitably get stuck. They say, "Yes, we believe in the Big Bang," and you ask them what happened in your view one second before the Big Bang, and that's where they stop. They're puzzled. They have no answer. Any thoughts on that? It's kind of like the reverse of the question I asked you about the future. In other words, as you go back, is there a point past which there is nothing?
 
 [01:31:37] Edward A. Dames:  
 I have not done any work like that using technical remote viewing. Not nothing like that. I probably have not had the interest.
@@ -1388,7 +1388,7 @@ Actually, I meant to speak hypothetically and say that, and most and generally s
 Sure.
 
 [02:01:58] Edward A. Dames:  
-And we can walk into that specific person and say, " You have the answer to this engineering problem or something else." In the case of AIDS, we really have looked at remote viewers have independently come up with at least three separate individuals worldwide. And there's mutually supporting data here that indicates that three individuals have three separate possible solutions, near-term solutions to the AIDS problem. Until we do this as a corporate contract, because there's so much work involved, we're really not going to be able to make a public statement about this or to go in and solve it.
+And we can walk into that specific person and say, "You have the answer to this engineering problem or something else." In the case of AIDS, we really have looked at remote viewers have independently come up with at least three separate individuals worldwide. And there's mutually supporting data here that indicates that three individuals have three separate possible solutions, near-term solutions to the AIDS problem. Until we do this as a corporate contract, because there's so much work involved, we're really not going to be able to make a public statement about this or to go in and solve it.
 
 [02:02:42] Art Bell:  
 In other words, resources resources are important, and if you set your people to work, your company to work on a project, and you have no support for that, you are in essence doing charity work. Yeah, we're
@@ -1514,7 +1514,7 @@ Why not do the same thing? Send it out to the civilian community and let them wo
 Nothing.
 
 [02:10:42] Edward A. Dames:  
-Nothing. So you're not dealing with a classified material. If it were classified, you wouldn't have it, and it might be scrap material. But if it were scrap material, somebody from Alcoa or somebody else that has classified government contracts to make missile fuselages or something else like that, like Aurora, diamond coated surfaces, would be able to say, " Oh yeah, we remember making something like that." And they have not done that.
+Nothing. So you're not dealing with a classified material. If it were classified, you wouldn't have it, and it might be scrap material. But if it were scrap material, somebody from Alcoa or somebody else that has classified government contracts to make missile fuselages or something else like that, like Aurora, diamond coated surfaces, would be able to say, "Oh yeah, we remember making something like that." And they have not done that.
 
 [02:11:07] Art Bell:  
 That is correct.

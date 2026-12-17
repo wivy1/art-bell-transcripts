@@ -536,7 +536,7 @@ Right.
 Yes.
 
 [00:40:46] Harold Levison:  
-So and so, while I firmly believe in this, it you know, I mean, after all, there was Descartes who said, " I think, therefore I am," and the argument was that the only thing he really knows is that he exists.
+So and so, while I firmly believe in this, it you know, I mean, after all, there was Descartes who said, "I think, therefore I am," and the argument was that the only thing he really knows is that he exists.
 
 [00:40:58] Art Bell:  
 Right. Correct. If we are able to repeat, go to the Antarctic, find more rocks that are arguably from Mars that contain fossilized remains of microbial life. Where do we go from there? In other words, once you have established that, and more rocks, no doubt, will establish it. Then what?
@@ -749,7 +749,7 @@ Yes. You wanted me to speculate how my thought processes would change if these o
 That's right.
 
 [01:08:06] Harold Levison:  
-And you asked me to contemplate that question. I'm contemplating that question, and it's a very difficult question because if that did turn out to be the case, or indeed, we found evidence of intelligent life elsewhere. You know, with the SETI programs looking for radio waves, it would represent such a fundamental change in how we view ourselves that I wouldn't even I couldn't even begin. I guess I'm going to limp out on this question to speculate how my thinking would change. And the analogy I came up with while I was waiting is that I have a young baby girl. She's two years old. It's my first little girl, first baby. And somebody asked me about a month before she was born, " Well, how do you think it's going to feel to be a father?" Right. And I could have tried to answer that question, but it wouldn't even have compared to the change that actually occurred, and I really think that's it's on that kind of level. It would be, it would shake my, you know, shake my view of the universe down to such a fundamental level. I don't know how I would respond.
+And you asked me to contemplate that question. I'm contemplating that question, and it's a very difficult question because if that did turn out to be the case, or indeed, we found evidence of intelligent life elsewhere. You know, with the SETI programs looking for radio waves, it would represent such a fundamental change in how we view ourselves that I wouldn't even I couldn't even begin. I guess I'm going to limp out on this question to speculate how my thinking would change. And the analogy I came up with while I was waiting is that I have a young baby girl. She's two years old. It's my first little girl, first baby. And somebody asked me about a month before she was born, "Well, how do you think it's going to feel to be a father?" Right. And I could have tried to answer that question, but it wouldn't even have compared to the change that actually occurred, and I really think that's it's on that kind of level. It would be, it would shake my, you know, shake my view of the universe down to such a fundamental level. I don't know how I would respond.
 
 [01:09:16] Art Bell:  
 It's an interesting point, and actually, it's a good answer. There was something called the Brookings Report. Are you familiar with it?
@@ -884,7 +884,7 @@ Correct.
 Exactly what it would do on Europa if it were there,
 
 [01:21:02] Art Bell:  
-Fascinating. Arthur C. Clarke, I believe, the man who speculated about the Clarke Belt and then had it named after him, wrote in a science fiction book, as I'm sure you're well aware, something to the effect of, " You may go anywhere, you may do anything, but hands off Europa." Do you suppose that he was thinking about exactly what we're discussing right now when he wrote that?
+Fascinating. Arthur C. Clarke, I believe, the man who speculated about the Clarke Belt and then had it named after him, wrote in a science fiction book, as I'm sure you're well aware, something to the effect of, "You may go anywhere, you may do anything, but hands off Europa." Do you suppose that he was thinking about exactly what we're discussing right now when he wrote that?
 
 [01:21:28] Harold Levison:  
 Absolutely. The book 2010, which is the book you're referring to,
@@ -1694,7 +1694,7 @@ Thank you.
 Good luck. Good luck, doctor. Why, I mean, I understand that times are tough. Money is tough to come by, but aren't we really going the wrong way at a time when discoveries like this are increasing? It's very exciting, and we're going the wrong way.
 
 [02:17:13] Harold Levison:  
-Well, I certainly think so, but I think a politician would answer, " You can only pay for certain things, and society has to decide what is more important to it." And I think that you know, astronomy, although the numbers sound large when you look at it in just you know, in terms of what our salaries are, for example, is actually a fairly small amount compared to other things in the federal budget. And I think that it, this is again my personal belief, is that it's shortsighted. That science has a lot of very does a lot of very positive things on many levels in our society, and by I'm not destroying is too strong a word, but by decreasing the scientific output, I think it has very negative long-term effects on society.
+Well, I certainly think so, but I think a politician would answer, "You can only pay for certain things, and society has to decide what is more important to it." And I think that you know, astronomy, although the numbers sound large when you look at it in just you know, in terms of what our salaries are, for example, is actually a fairly small amount compared to other things in the federal budget. And I think that it, this is again my personal belief, is that it's shortsighted. That science has a lot of very does a lot of very positive things on many levels in our society, and by I'm not destroying is too strong a word, but by decreasing the scientific output, I think it has very negative long-term effects on society.
 
 [02:18:12] Art Bell:  
 Doctor, if you had your way, and money was no object, and you could direct the priorities of the U.S. manned space program, and you could say, all right, let's go to the moon, or let's go to Mars, or let's go to Europa, or you know, we just really we're pouring the bucks in, and you could set the priorities. What would you want to go look at first?
@@ -1727,7 +1727,7 @@ Do you subscribe to the Big Bang theory?
 That is, yeah, I think that's accepted by most scientists.
 
 [02:20:22] Art Bell:  
-I had a lady who called me up not long ago with a simple but interesting question. She said, " Why are the planets basically round?" And when you consider the Big Bang, she asked, " Well, were all of these planets, in essence, thrown out from the Big Bang in a liquid form, much as a drop of liquid would be thrown out if you were to just toss a glass of water up into the air?"
+I had a lady who called me up not long ago with a simple but interesting question. She said, "Why are the planets basically round?" And when you consider the Big Bang, she asked, "Well, were all of these planets, in essence, thrown out from the Big Bang in a liquid form, much as a drop of liquid would be thrown out if you were to just toss a glass of water up into the air?"
 
 [02:20:50] Harold Levison:  
 Well, those are very, very, very different questions. Okay, the solar system, which is the sun and the planets, formed about four billion years ago. The Big Bang is believed to have occurred something like 15 billion years ago. The number is debated by factor of two, right? It can be, you know, half as much or twice as much, depending on who you talk to. The the creation of the universe, what was believed to be created, was just a plasma, very very hot gas, and that all every all the stars and the planets formed through evolutionary processes that occurred inside of stars over that 10 billion years in order to set up the situation where the solar system could form. All right, so that the planets are the sun is believed to be something like third or fourth generation after the Big Bang, most of the stuff for which the rocky planets are made of actually was made inside of large stars early on.
@@ -2252,7 +2252,7 @@ If our current understanding of physics is right.
 That's a good place, I guess, to leave it hanging. If I guess there is a possibility, it may turn out not to be. It
 
 [02:54:01] Harold Levison:  
-You never know, right? A hundred years ago, a famous physicist said, " All we have to do is explain two small problems in physics, and all physics would be solved." And those two small problems have led us into the modern age of physics. And so you never know when a whole new area of physics is going to open up because of a small discovery,
+You never know, right? A hundred years ago, a famous physicist said, "All we have to do is explain two small problems in physics, and all physics would be solved." And those two small problems have led us into the modern age of physics. And so you never know when a whole new area of physics is going to open up because of a small discovery,
 
 [02:54:25] Art Bell:  
 Something like a meteorite, something like that. Doctor, it has been a great pleasure and honor to have you on the program.

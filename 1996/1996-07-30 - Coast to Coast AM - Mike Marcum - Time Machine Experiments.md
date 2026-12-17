@@ -293,7 +293,7 @@ Yeah, it seems that way. But
 All right. So anyway,
 
 [00:12:04] Mike Marcum:  
-I think the way the cops are looking at it, saying, " Well, you guys, you guys are idiots for believing this guy," so because
+I think the way the cops are looking at it, saying, "Well, you guys, you guys are idiots for believing this guy," so because
 
 [00:12:13] Art Bell:  
 Ignorance is no excuse for
@@ -380,7 +380,7 @@ Now, well, so what did the cops do? Just come and knock on the door?
 Okay. This was all okay.
 
 [00:15:15] Art Bell:  
-Or did they stand outside with a bullhorn saying, " You're surrounded, Marcum"?
+Or did they stand outside with a bullhorn saying, "You're surrounded, Marcum"?
 
 [00:15:20] Mike Marcum:  
 Okay. Basically, the incident with the BB gun happened about, if I remember right, about two o'clock. This was on Sunday. This I happened around two. Then the guy, the cop, comes next with a BB gun about six. Then at eleven o'clock that night, they come in. They just walk right in with a search warrant.
@@ -1560,7 +1560,7 @@ See, I got to throw this thing through two or three times because I thought I wa
 Right.
 
 [00:55:19] Mike Marcum:  
-And I said, " Cool, I discovered something here. I got to get this on tape."
+And I said, "Cool, I discovered something here. I got to get this on tape."
 
 [00:55:23] Art Bell:  
 Right.
@@ -2353,7 +2353,7 @@ You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rock
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 one eight hundred six one eight two five five east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:28] Art Bell:  
-It is, and we are hearing the story, the new story, and the big plans of Madman Marcum. I call him that. His real name is Mike Marcum. He's in Missouri, and he is building to me what sounds like Stargate. It really does sound like Stargate. We'll get him to describe it again here in a few moments. I went out and talked to my wife during the break. I said, " Honey, you know this really sounds like Stargate." She said that to me. It sounds like a barbecue. Then she could be right, I suppose. Anyway, back to Madman and your questions in a moment. Needs to understand the scale of what Madman Marcum is building. He began with a small-scale model, which he of this Jacob's Ladder controlled by a laser. He threw a steel screw through. It disappeared for about a half, full half second, then reappeared. Then he built a big one. He had to appropriate some power company transformers to do it, unfortunately, and they caught him and put him in jail. He did his time. We did a show with him some time ago, but now, now he's acquired a gigantic generator, and he has built these gigantic transformers, many of them, and electromagnets, and he is building, to me, what seems to be roughly Stargate, actually. And at some point, of course, he is going to walk through it. Now, first of all, Madman, are you there?
+It is, and we are hearing the story, the new story, and the big plans of Madman Marcum. I call him that. His real name is Mike Marcum. He's in Missouri, and he is building to me what sounds like Stargate. It really does sound like Stargate. We'll get him to describe it again here in a few moments. I went out and talked to my wife during the break. I said, "Honey, you know this really sounds like Stargate." She said that to me. It sounds like a barbecue. Then she could be right, I suppose. Anyway, back to Madman and your questions in a moment. Needs to understand the scale of what Madman Marcum is building. He began with a small-scale model, which he of this Jacob's Ladder controlled by a laser. He threw a steel screw through. It disappeared for about a half, full half second, then reappeared. Then he built a big one. He had to appropriate some power company transformers to do it, unfortunately, and they caught him and put him in jail. He did his time. We did a show with him some time ago, but now, now he's acquired a gigantic generator, and he has built these gigantic transformers, many of them, and electromagnets, and he is building, to me, what seems to be roughly Stargate, actually. And at some point, of course, he is going to walk through it. Now, first of all, Madman, are you there?
 
 [01:25:05] Mike Marcum:  
 Yeah.
@@ -2437,7 +2437,7 @@ A ton or two a piece. And how many of them do you have?
 Six.
 
 [01:27:21] Art Bell:  
-Six. So here will be the three million volts. Here will be this incredible circle of magnets, seven circles. And then at some point, you are going to you're going to go through it. Now here's Dave in Houston, Texas. He says, " Madman, I have relatives in St. Joseph, Missouri. Is that far from you?"
+Six. So here will be the three million volts. Here will be this incredible circle of magnets, seven circles. And then at some point, you are going to you're going to go through it. Now here's Dave in Houston, Texas. He says, "Madman, I have relatives in St. Joseph, Missouri. Is that far from you?"
 
 [01:27:44] Mike Marcum:  
 That's why it's the town I'm in.
@@ -2850,7 +2850,7 @@ Well, I didn't really think I owe a lot of it, but I've heard some. Like one of 
 Yeah.
 
 [01:45:05] Mike Marcum:  
-But anyhow, okay, this was. This wasn't too long. I forgot the utility transformers. Basically, about a week later, we, me and let's see, one two, me and three others. Let's see. Yeah, me and three other friends were, basically, like partying. Okay, a friend of mine stands on the couch, reaches over the counter, get a beer. Okay, then they go back, and that was roughly seven o'clock. Okay, at seven twenty, another friend of mine goes, " Hey, Mike, where's your couch?" And I wasn't. This was like in the room next to where I, like, the room over from where the room I was
+But anyhow, okay, this was. This wasn't too long. I forgot the utility transformers. Basically, about a week later, we, me and let's see, one two, me and three others. Let's see. Yeah, me and three other friends were, basically, like partying. Okay, a friend of mine stands on the couch, reaches over the counter, get a beer. Okay, then they go back, and that was roughly seven o'clock. Okay, at seven twenty, another friend of mine goes, "Hey, Mike, where's your couch?" And I wasn't. This was like in the room next to where I, like, the room over from where the room I was
 
 [01:45:45] Art Bell:  
 Right?
@@ -3276,7 +3276,7 @@ Well, see, the idea is when you find the cat, if you find the cat, if it really 
 Yeah, that would be true. But Madman, I really do recommend a dog. I mean, cats just it's for example when you say to a cat come, it doesn't come.
 
 [01:57:46] Art Bell:  
-So if the cat was on the other side, it might just sit there, or for all you know, it'd get on the other side and find an extra-dimensional bird, and that would be the last you'd heard of that cat. Yeah, it'd be gone. At least the dog, you'd say, " Come on back here, Rover," and he'd be back. West of the Rockies, you're on the air with Madman Marcum.
+So if the cat was on the other side, it might just sit there, or for all you know, it'd get on the other side and find an extra-dimensional bird, and that would be the last you'd heard of that cat. Yeah, it'd be gone. At least the dog, you'd say, "Come on back here, Rover," and he'd be back. West of the Rockies, you're on the air with Madman Marcum.
 
 [01:58:03] Caller 25 (Brian):  
 Art, Art, this is Brian from Oahu.

@@ -155,7 +155,7 @@ I remember
 Nothing really there that held me back.
 
 [00:17:56] Art Bell:  
-Yeah, I remember Emmanuel when I was young and lived in the Northeast, and we would ride through on on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, " Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
+Yeah, I remember Emmanuel when I was young and lived in the Northeast, and we would ride through on on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
 
 [00:18:28] Emmanuel McLittle:  
 Well, they don't because they are told that there's nowhere else to be. They don't because we are constantly told as blacks that there is a world out there that does not welcome us. We are given all kinds of illusions that actually create psychological prison around those areas that we designate ourselves to live in. You see?
@@ -182,7 +182,7 @@ Is to know what the right amount of payback is?
 All right, we will talk about reparations and payback and that kind of thing when we come back in just a moment. Emmanuel McLittle is my guest. There'll be more.
 
 [00:22:47] Art Bell:  
-My guest is Emmanuel McLittle. He is the editor in chief of Destiny Magazine, aptly named, I guess. Came from the inner city area of Detroit, and we're not going to open the phones yet. But when we do, you know what I think I'm going to do? I'm going to restrict my East of the Rockies line to the inner city area of Detroit that might be very interesting. So if that's where you are when we open the lines, everybody else hold off. And on our east of the Rockies line, I want to hear from nobody but inner city Detroit people. Hello there, we're talking to you. The number is 1-800-825-5033. That's 1-800-825-5033. A spark, something in Emmanuel that lifted him up by bootstraps. That's something well-worn phrase, I suppose, and made him decide, " I'm out of here. I'm into a different life. I'm going to educate myself." Up, up and out, as it were. We're going to explore that and some other very interesting race-related issues with Emmanuel. There's a lot of interesting stuff coming up. In the most immediate reparations, we'll talk about that and his attitude about them compared to Minister Farrakhan's, for example.
+My guest is Emmanuel McLittle. He is the editor in chief of Destiny Magazine, aptly named, I guess. Came from the inner city area of Detroit, and we're not going to open the phones yet. But when we do, you know what I think I'm going to do? I'm going to restrict my East of the Rockies line to the inner city area of Detroit that might be very interesting. So if that's where you are when we open the lines, everybody else hold off. And on our east of the Rockies line, I want to hear from nobody but inner city Detroit people. Hello there, we're talking to you. The number is 1-800-825-5033. That's 1-800-825-5033. A spark, something in Emmanuel that lifted him up by bootstraps. That's something well-worn phrase, I suppose, and made him decide, "I'm out of here. I'm into a different life. I'm going to educate myself." Up, up and out, as it were. We're going to explore that and some other very interesting race-related issues with Emmanuel. There's a lot of interesting stuff coming up. In the most immediate reparations, we'll talk about that and his attitude about them compared to Minister Farrakhan's, for example.
 
 [00:24:54] Art Bell:  
 Back now to Emmanuel McLittle, who publishes, editor-in-chief, in fact, of Destiny magazine.
@@ -230,7 +230,7 @@ Yes, not wanted to do live on a small Ponderosa.
 I have experience.
 
 [00:29:29] Art Bell:  
-Yeah, but you don't understand. They'd be coming at you. I do understand from that place of anger. They'd be saying, " Well, he's a black man, maybe only in skin color. Only he's a white man now in his head."
+Yeah, but you don't understand. They'd be coming at you. I do understand from that place of anger. They'd be saying, "Well, he's a black man, maybe only in skin color. Only he's a white man now in his head."
 
 [00:29:40] Emmanuel McLittle:  
 But if I would allow that kind of criticism to put a boulder in the road of my dreams, I would be back there with them, slapping backs and playing gin rummy. But I'm not, you see, and I say it out of no anger and malice whatsoever.
@@ -2109,7 +2109,7 @@ If he had not left his first wife, it would have never occurred. He'd have never
 But how? How are we to know?
 
 [02:27:53] Emmanuel McLittle:  
-He'd have found an autograph and said, " Listen, young lady, go home. I'm a married man. What are you doing?"
+He'd have found an autograph and said, "Listen, young lady, go home. I'm a married man. What are you doing?"
 
 [02:28:00] Art Bell:  
 Emmanuel, what if his first wife had been Nicole?
@@ -2250,7 +2250,7 @@ Well, that's really refreshing. You know, you listen to all the talk shows, you 
 Yeah.
 
 [02:38:01] Caller 17 (Ed):  
-If you don't feel like the relationship is working, then ditch them, and you and that seems to be the attitude, you know. And you know, I've been married for 29 years. My wife's got a lot of money, and now she's decided to get a divorce, and I talk to psychologists, whoever I can talk to, and they all just say, " Well, you know, if she wants the divorce, there's nothing you can do about it." You know, it's like, and it it it really I understand the reason for the court systems and whatever from the no-fault divorce, but you talk about the, you know, the basics of the family, the the ability to, you know, greet those issues and to learn who you are, and I think that you know even more than any racial kinds of difficulties, I think the no-fault divorce has really really hurt that that problem. I I I call it no blame or irresponsible divorce is is the way I call it because you don't even get a chance to say you know what's going on.
+If you don't feel like the relationship is working, then ditch them, and you and that seems to be the attitude, you know. And you know, I've been married for 29 years. My wife's got a lot of money, and now she's decided to get a divorce, and I talk to psychologists, whoever I can talk to, and they all just say, "Well, you know, if she wants the divorce, there's nothing you can do about it." You know, it's like, and it it it really I understand the reason for the court systems and whatever from the no-fault divorce, but you talk about the, you know, the basics of the family, the the ability to, you know, greet those issues and to learn who you are, and I think that you know even more than any racial kinds of difficulties, I think the no-fault divorce has really really hurt that that problem. I I I call it no blame or irresponsible divorce is is the way I call it because you don't even get a chance to say you know what's going on.
 
 [02:38:54] Emmanuel McLittle:  
 Do what you can to be patient with your wife and park your car outside our new house and and if you love her, make sure that if she separates from you, she doesn't do it with a firm knowledge that you loved in a way that she cannot duplicate. She won't die a happy death, my friend. I'm not saying to wish that on her, but don't yourself give up on it. Something may have happened to her. We're not inside each other's minds. We can't make judgments about. You can't even make a judgment about your wife. I don't know your particular situation, but follow her to work, get on the freeway, and get behind her. Twenty nine years. Don't let it go so easy. Make your wife know that there's a love, deep love for her in your own self.
