@@ -97,8 +97,8 @@ Couple weeks later, he let some guy in to use the phone. Guy broke a knife out. 
 [00:20:34] Art Bell:  
 Well, you know what, sir? It may be that you experienced a precog had a precognitive thought about what was going to happen to him, just like that little girl who kissed her dad four times in Iran the other night. And he asked her why four kisses, and she said, "Because I may never see you again." Clearly, for a little child of what four years of age, that's precognitive. I'm sure she, thankfully, didn't know that it was going to be because she wasn't going to be here because of what was about to happen. But somehow she knew, from somewhere deep inside her core, she knew, and she was just a little child, so she blurted it right out. This is Coast.
 
-[00:22:23] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:22:23] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:04] Art Bell:  
 Those are the numbers we're about to rock right into open lines. Anything you've got on your mind is fair game. Again, reminding you, tomorrow night and then Wednesday night as well, we take numbered predictions for the year 2004. My expectations are very high. Into the dark of night we plunge. First time caller line, you're on the air.
@@ -499,7 +499,7 @@ And you asked him whether or not that those Greys were God, if you can remember.
 [00:42:27] Art Bell:  
 There you are, all right, sir. That will have to do, I'm afraid, because we have got to go. James McCanney coming up in a moment. We're going to be talking about Americans. Then go to Mars. Private spacecraft going to the moon and Mars. That's what we're going to be talking about from the high desert. This is Coast to Coast AM. I'm Art Bell.
 
-[00:43:45] Ross Mitchell:  
+[00:43:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:44:26] Art Bell:  
@@ -799,8 +799,8 @@ And there is a great deal of indication in the archaeology around the world that
 [01:03:25] Art Bell:  
 Well, again, this is pretty far out for somebody like yourself to believe all of this. I'm going to be very interested in finding out how you arrived at these conclusions. I mean, there may certainly we can look at the Sphinx and the pyramids, and we can argue about their date, but not too much. I mean, we know pretty much when they were built, and I don't know that there's a whole lot of evidence for human civilization that goes back say hundreds of thousands of years. But I'm certainly willing to listen, and that we may have gone to Mars, maybe even done a little trade with Mars or something, interplanetary commerce. Why not? Think of the protests. From the high desert in the nighttime where we belong. This is Coast to Coast AM. I'm Art Bell.
 
-[01:06:00] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:06:00] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:41] Art Bell:  
 It's a pleasure to meet with you in the middle of the night. This moment, toward the end of the year, as we're kind of winding things up, my guest is Professor James McCanney, and we've got all kinds of totally fascinating ground to cover. So don't budge. All right, Professor. As an archaeologist, where would be the evidence that would convince you that humans were trudging around on the planet hundreds of thousands, millions of years ago?
@@ -1123,8 +1123,8 @@ And so there's, they're both huge.
 [01:25:32] Art Bell:  
 Let's say that they are both huge. All right, Professor McCanney, hold on. This really is fascinating. You've got to get your computer and take a look.
 
-[01:27:28] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:27:28] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:09] Art Bell:  
 This is absolutely fascinating. I've had my own hints that there's definitely power to be obtained from the atmosphere. I've just had little hints, you know. I've got this monster antenna up, and I've had some pretty jolting hints actually that something really is up with this. And seeing Tesla's tower is incredible. I mean, it's just incredible. I had no idea it was here. Definitely go up to the website `coasttocoastam.com`, click on tonight's guest website, and then just scroll down on the main page just a little bit, and you'll bump right into a picture of Tesla's tower. Probably the one in Colorado. It's hard to say, but clearly this was a structure designed to tap free energy. And it was explained by Professor McCanney that you would literally, in effect, drill up through the atmosphere until you connected with the ionosphere. And when you did, a path would be born that would be then self-sustaining, delivering large amounts of both current and voltage to that tower. More in a moment. Stay right there, Professor McCanney. If Nikola Tesla's papers are no longer a matter of national security, I mean they were seized a very long time ago, and certainly by now a review of his lab papers would have been thoroughly done. So if they're no longer a matter of national security, then why have they not yet, still not yet, been released?
@@ -1369,7 +1369,7 @@ Yes, and then they tore down the Saturn V complex, which was the most amazing ro
 [01:47:23] Art Bell:  
 Well, we did in fact do that. All right, professor. Professor James McCanney is my guest, and as you can see, this is going to be absolutely fascinating stuff. Certainly, a bit of a counter point of view from a very well educated man, and he backs it up.
 
-[01:49:17] Ross Mitchell:  
+[01:49:17] Ross Mitchell (recording):  
 To talk with Art Bell, call a Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:59] Art Bell:  
@@ -1639,10 +1639,10 @@ The audience always is amazing. I love the some of the very original points they
 [02:08:36] Art Bell:  
 Well, that's what this program was here for. All right, hold on. Professor James McCanney is my guest, and if you do have questions, comments, or whatever, here we are. Just sailing through the night with the White Bird.
 
-[02:09:05] Ross Mitchell:  
+[02:09:05] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter and reserve your free CD of Art Bell and the late Father Malachi Martin. 888-727-5505.
 
-[02:10:40] Ross Mitchell:  
+[02:10:40] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:22] Art Bell:  
@@ -1957,8 +1957,8 @@ Well, I'm in the same boat as you. I watched all of that and bought it hook, lin
 [02:30:36] Art Bell:  
 All right, Professor, hold tight. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[02:32:19] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:32:19] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:00] Art Bell:  
 It certainly is, and I am who I am. And you know, people like Richard C. Hoagland, the passionate Richard C. Hoagland that so many love and hate, are probably James McCanney too. Tonight's guest, unlike everybody else, and I kind of cherry pick, like the moon thing, for example. I do believe we went to the moon, but that may be some old, I don't know, prejudice of some sort. I just, I don't know. I maybe I'm just not sufficiently cynical or something, and I've become pretty cynical over the years about a lot of things. You know, finding out we subjected our own people to radiation, experimented on U.S. citizens, that kind of thing. That all threw me for a pretty good loop, but I'm not sure the loop was good enough to include we faked the whole thing to the moon. And so I tend to cherry pick. On the other hand, the Tesla stuff that I heard tonight from Professor McCanney just blew me away. I mean, absolutely blew me away, and I take a hard big bite out of that one. So I tend to cherry pick, and with Richard, certainly agreement. There's something on Mars. How it all got there, and whether or not we're Martians, I don't know about that part. So I'm like every other human being. I tend to sit here as I do the program, and I kind of cherry pick. Once again, Professor James McCanney. So, can you appreciate the fact that I kind of cherry pick as we go along, Professor?
