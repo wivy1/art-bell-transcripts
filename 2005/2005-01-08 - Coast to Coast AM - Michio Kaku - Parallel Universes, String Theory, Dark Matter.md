@@ -511,7 +511,7 @@ Overall, it was interesting. I felt that a few parts were exaggerated. One thing
 [00:41:48] Art Bell:  
 Yes. Well, I okay. Thank you very much. I think that all of these things underdo the possibility of evil intent. And for some reason, we always almost automatically assume these are warm, fuzzy little creatures, or they're warm, fuzzy with nothing but good intent and the very best for us. Because after all, they're smart; they can communicate across the barrier to the other side, or to other star systems, or whatever. Well, I've always been very cautious about this kind of thing, and I think it's at least 50% possible that whoever these people are, whether they're from the other side of the veil or the other side of the cosmos, they may well not have our best interests in mind. Something all you should all keep locked away in the back of your brain someplace, especially when you hear of attempts to transmit to ETs or to the other side, for that matter. Just be careful out there. Coming up on the other side of the news, Dr. Michio Kaku, one of America's brightest physicists.
 
-[00:44:46] Ross Mitchell:  
+[00:44:46] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:27] Art Bell:  
@@ -1277,7 +1277,7 @@ Yeah, well, I think that when I look in the night sky and look at all those plan
 [01:48:06] Art Bell:  
 Maybe that's why it's so dark out there, and we don't have any signals yet. Professor, hold on. From the high desert, I'm Art Bell. We will be right back.
 
-[01:50:17] Ross Mitchell:  
+[01:50:17] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:58] Art Bell:  
