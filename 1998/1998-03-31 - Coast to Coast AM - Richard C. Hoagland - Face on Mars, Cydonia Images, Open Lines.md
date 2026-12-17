@@ -325,7 +325,7 @@ Well, they're getting flooded out, and as far as the flies, they're just the nor
 [00:39:29] Art Bell:  
 All right, thank you. It certainly is a horrible death, and as the person in the email suggested, for the ants, it's like a polar reversal. I mean, in the ant world, it would be just like a polar reversal, wouldn't- High desert, I'm Art Bell. Richard C. Hoagland, if he's awake, up next. Stay right where you are.
 
-[00:39:59] Ross Mitchell:  
+[00:39:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:40:16] Art Bell:  
@@ -499,8 +499,8 @@ At this point in time, I would have great hesitation in thinking that it would b
 [00:59:22] Art Bell:  
 I suppose so, Richard. I don't. We're at a break point here. I don't mind getting scolded. I get scolded all the time. It's just part of the job. No problem. Anyway, it's coming soon, folks. April sixth, we should have the first picture. April fourteenth, number two, and then April twenty third. Posted on the twenty fourth, we should have the final Cydonia image of the face on Mars.
 
-[01:00:31] Ross Mitchell:  
-For Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
+[01:00:31] Ross Mitchell (recording):  
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:00:48] Art Bell:  
 Here again I am. Good morning, everybody. Richard C. Hoagland is here. He'll be right back. Eight hundred. That's 1-800-627-8800. Now, you want the ignition system Art Bell has on his hot rod Metro? It's like a heart transplant for your car. That's 1-800-627-8800. And check out their web page at `www.jacobselectronics.com`. Well, actually, Richard and I've been friends for years. He's absolutely right about that. And there have been many other times we have come to opposite poles on issues. I remember when the little robot landed on Mars. Richard, you were saying it didn't land. I was saying yes, it was. You're out of your mind. And of course, it did land. But and now we're we were at odds the other day over metaphors. And
@@ -1114,7 +1114,7 @@ I nobody understands it. I understand. I acknowledge that. If we are to imagine 
 [02:03:42] KSTP Station ID:  
 AM 1500 KSTP.
 
-[02:03:44] Ross Mitchell:  
+[02:03:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:04:47] Art Bell:  
@@ -1318,7 +1318,7 @@ Okay, I'll have a couple more little things.
 [02:24:14] Art Bell:  
 All right, let's do that, and then we'll get to the audience. We'll be right back.
 
-[02:24:43] Ross Mitchell:  
+[02:24:43] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art
 
 [02:25:36] Art Bell:  
@@ -1732,7 +1732,7 @@ Very dark.
 [02:45:48] Art Bell:  
 All right, Richard, hold on. We're at the top of the hour. In the markets where we continue, we will continue to let you ask questions. My guest, Richard C. Hoagland. The issue, Mars Cydonia. We're going to have photographs in about five days. It ought to be something. I'm Art Bell. This is Coast to Coast AM.
 
-[02:46:59] Ross Mitchell:  
+[02:46:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:47:35] Art Bell:  
@@ -1990,8 +1990,8 @@ No, they are seeing reflections of the sun on the glass. And there is a project 
 [03:05:12] Art Bell:  
 All right, on that note, we're going to have to hold on. We're at the bottom of the hour, and we must break away. One more segment to go. I'm Art Bell from the high and rainy desert. Damn, I'm sick of the rain. This is Coast to Coast AM.
 
-[03:05:56] Ross Mitchell:  
-Way to talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art
+[03:05:56] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art
 
 [03:07:08] Art Bell:  
 Love that song. Good morning, everybody. Richard C. Hoagland is here. We'll get right back to him. The fat endorsed by the way by Mister Hankey. All right, back to Richard C. Hoagland. Richard,
