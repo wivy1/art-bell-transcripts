@@ -1650,4 +1650,7 @@ Wow. Okay, I'll look forward to it, and I certainly appreciate your appearance o
 Take care, Art. Bye bye.
 
 [03:09:40] Art Bell:  
-Bye bye. That's Jason Martell, and that's it, everybody. Thank you very much for being here. We'll be back and do it again tomorrow. Don't forget the ghost photographs. We're judging them, and of course, ghost stories. Email me. I'm `artbell@artbell.com`. Good night.
+Bye bye. That's Jason Martell.
+
+[03:09:42] Art Bell:  
+And that's it, everybody. Thank you very much for being here. We'll be back and do it again tomorrow. Don't forget the ghost photographs. We're judging them, and of course, ghost stories. Email me. I'm `artbell@artbell.com`. Good night.
