@@ -1328,25 +1328,19 @@ I do have another question for you. Do you mind?
 No. Go ahead.
 
 [01:19:09] Caller 9 (Nathan):  
-Okay. When we decide actually to send a probe to Mars and and explore it,
-
-[01:19:15] Art Bell:  
-Do
-
-[01:19:15] Caller 9 (Nathan):  
-They have any landing sites that are picked? I would imagine that the pyramids of Elysian or whatever they're called would be one major site, or those pyramids where the
+Okay. When we decide actually to send a probe to Mars and explore it, do they have any landing sites that are picked? I would imagine that the pyramids of Elysian or whatever they're called would be one major site, or those pyramids where the -
 
 [01:19:22] Art Bell:  
-Cydonia, sir, Cydonia is the region. Oh,
+Cydonia, sir, Cydonia is the region.
 
 [01:19:25] Caller 9 (Nathan):  
-Cydonia.
+Oh, Cydonia?
 
 [01:19:26] Art Bell:  
-Yes, but my feeling is they will not go to Cydonia. They don't want to go to Cydonia. I appreciate the call. They don't want to review with orbiting craft Cydonia for some reason. NASA has a an aversion to going back to Cydonia. You tell me why.
+Yes, but my feeling is they will not go to Cydonia. They don't want to go to Cydonia. I appreciate the call. They don't want to review with orbiting craft Cydonia for some reason. NASA has an aversion to going back to Cydonia. You tell me why.
 
 [01:20:17] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [01:20:19] Caller 10 (Steve):  
 Hi, Art. How are you?
