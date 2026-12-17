@@ -18,7 +18,13 @@ And as I listened to the open, I thought I was hearing phrases of my own, like t
 Of course, we will find the world's expert on crop circles, animal mutilations, and has branched out really into other areas of UFO-related phenomenon. Linda Moulton Howe. Linda, welcome to the program.
 
 [00:02:17] Linda Moulton Howe:  
-Hi, Art. Hi. Well, you know those recordings of that alleged Bigfoot scream, near Snohomish, Washington, that I played again last weekend, were heard by another Dreamland listener who lives in central Utah. She said that she could not believe that in the week after hearing the alleged Bigfoot screams on Dreamland, she heard the same kind of sound near her Utah mountain home. She has asked to remain anonymous, but allowed me to record an interview with her about the sounds in an area of central Utah where friends of hers also encountered a Bigfoot-like creature in 1992.
+Hi, Art.
+
+[00:02:18] Art Bell:  
+Hi.
+
+[00:02:19] Linda Moulton Howe:  
+Well, you know those recordings of that alleged Bigfoot scream, near Snohomish, Washington, that I played again last weekend, were heard by another Dreamland listener who lives in central Utah. She said that she could not believe that in the week after hearing the alleged Bigfoot screams on Dreamland, she heard the same kind of sound near her Utah mountain home. She has asked to remain anonymous, but allowed me to record an interview with her about the sounds in an area of central Utah where friends of hers also encountered a Bigfoot-like creature in 1992.
 
 [00:02:56] Art Bell:  
 All right.
@@ -58,7 +64,7 @@ Wow.
 Yeah, what is it that could disappear in a flash of light? And at the same time, the Cascade County Sheriff's office was flooded with animal mutilation reports and eyewitnesses who were saying and reporting moving lights and disks above pastures and above their homes.
 
 [00:08:13] Art Bell:  
-Linda, name for the kind of creature that's able to take any form, isn't there?
+Linda, there is a name for the kind of creature that's able to take any form, isn't there?
 
 [00:08:21] Linda Moulton Howe:  
 Well, from a shamanic tradition, yes, that there would be what they would call the shapeshifters.
