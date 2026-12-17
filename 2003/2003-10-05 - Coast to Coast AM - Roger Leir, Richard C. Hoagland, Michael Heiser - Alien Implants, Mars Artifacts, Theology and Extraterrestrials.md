@@ -887,28 +887,28 @@ That it's it doesn't qualify as heat at all.
 Okay.
 
 [00:59:53] Richard C. Hoagland:  
-The thermal infrared is much farther out on the spectrum, and there are fifteen bands of of imagery that are devoted to that in a separate camera
+The thermal infrared is much farther out on the spectrum, and there are 15 bands of of imagery that are devoted to that in a separate camera.
 
 [01:00:02] Art Bell:  
 And radiation would not
 
 [01:00:04] Richard C. Hoagland:  
-Radiation would not because it would be diffused it wouldn't be directed it wouldn't be mirrored it certainly wouldn't be no I mean this camera is not sensitive to radiation in fact if there was radiation coming from the surface of Mars what you'd see is a noisy speckle picture because how would the radiation be focused by the optics of the camera lenses of the telescope
+Radiation would not, because it would be diffused. It wouldn't be directed. It wouldn't be mirrored. It certainly wouldn't be. No, I mean, this camera is not sensitive to radiation. In fact, if there was radiation coming from the surface of Mars, what you'd see is a noisy speckle picture, because how would the radiation be focused by the optics of the camera lenses of the telescope?
 
 [01:00:26] Art Bell:  
-This alone it has
+This alone
 
 [01:00:28] Richard C. Hoagland:  
-To be visible light
+It has to be visible light.
 
 [01:00:29] Art Bell:  
-Richard this alone should cause them to want to go back and take many many more photographs not just pass it over and keep mapping Mars but but I mean what do they say about this at NASA
+Richard, this alone should cause them to want to go back and take many, many more photographs, not just pass it over and keep mapping Mars. But, but I mean, what do they say about this at NASA?
 
 [01:00:39] Richard C. Hoagland:  
-They don't say a word
+They don't say a word.
 
 [01:00:41] Art Bell:  
-Why not
+Why not?
 
 [01:00:41] Richard C. Hoagland:  
 What they do is they do clever little things like this summer. JPL threw a party. It was the sixth International Mars Conference.
