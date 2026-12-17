@@ -56,10 +56,7 @@ Oh God!
 Yeah. Now, in a Catholic country, would you think there would be a radio station on six six six? No, but there is.
 
 [00:25:07] Caller 1 (Ken):  
-Oh, you, oh man, you think that one monster came out that you talked about? Oh,
-
-[00:25:12] Caller 1 (Ken):  
-I can't remember the name of the monster.
+Oh, you, oh man, you think that one monster came out that you talked about? Oh, I can't remember the name of the monster.
 
 [00:25:12] Art Bell:  
 It's the aswang, sir.
@@ -140,21 +137,16 @@ Anyway, that's not why I called. I grew up in North Central Idaho, and you know,
 So how many?
 
 [00:35:13] Caller 5 (Mike):  
-By the length of football fields. okay, and about a little over football field away, across this dry meadow, were these two birds standing, and the grass was just at their breasts, their bellies. They looked like cranes,
-
-[00:35:36] Caller 5 (Mike):  
-You
-
-Know, or herons. They were a medium brown, long beaks, and they were they were like eating, you know, insects or frogs or something in in the marsh. And they had to have stood at the shoulders at the back, at least six foot tall.
+By the length of football fields. Okay, and about a little over football field away, across this dry meadow, were these two birds standing, and the grass was just at their breasts, their bellies. They looked like cranes, you know, or herons. They were a medium brown, long beaks, and they were they were like eating, you know, insects or frogs or something in in the marsh. And they had to have stood at the shoulders at the back, at least six foot tall.
 
 [00:36:00] Art Bell:  
 Oh my God!
 
 [00:36:02] Caller 5 (Mike):  
-I mean, there
+I mean, they were.
 
 [00:36:02] Art Bell:  
-Were those. Those really are gigantic birds. Now in the desert, in the Nevada desert, we have some absolutely monstrous birds. I have seen a few unaccountably large birds here, but I can't say that I've seen anything that that would achieve six feet in height. I can't imagine what that would be. I did post a picture that I thought was absolutely authentic of an aswang, which is a terrible creature here, absolutely a terrible mythological creature. Many Americans would say, I don't think you'd hear any Filipino say that. It it's said to be half human, half. half creature, bird-like creature. Are there things still in our world that we don't know about? Probably there are. Are there creatures that may not be fully physically here and may be part of the metaphysical world because they seem to come and go as Bigfoot does, almost disappearing? You know, the tracks go along for a while and then gone. That's also a possibility. Could it be an alternate, some sort of alternate reality or alternate universe that they sort of blink in and out of? Sure, it could be. There are things here that are simply inexplicable. Going west of the Rockies to Joy in Arizona.
+Those really are gigantic birds. Now in the desert, in the Nevada desert, we have some absolutely monstrous birds. I have seen a few unaccountably large birds here, but I can't say that I've seen anything that that would achieve six feet in height. I can't imagine what that would be. I did post a picture that I thought was absolutely authentic of an aswang, which is a terrible creature here, absolutely a terrible mythological creature. Many Americans would say, I don't think you'd hear any Filipino say that. It it's said to be half human, half. half creature, bird-like creature. Are there things still in our world that we don't know about? Probably there are. Are there creatures that may not be fully physically here and may be part of the metaphysical world because they seem to come and go as Bigfoot does, almost disappearing? You know, the tracks go along for a while and then gone. That's also a possibility. Could it be an alternate, some sort of alternate reality or alternate universe that they sort of blink in and out of? Sure, it could be. There are things here that are simply inexplicable. Going west of the Rockies to Joy in Arizona.
 
 [00:37:31] Caller 6 (Joy):  
 Hello, Art.
@@ -331,10 +323,7 @@ I would say God. Yes, the intelligence, the supreme intelligence, transcendent i
 All right, all right, doctor. Hold it right there. We're at we're at a break point. We'll be right back. I'm Art Bell. So, consciousness, in a sense, equals God. I could probably get kind of next to that theory. We're going to talk about this fascinating stuff. Doctor Bernard Haisch is my guest. Now, I want you to remember, we're talking to a man who, a scientist. You just don't hear this kind of thing from scientists. An astrophysicist, a man who's worked, headed NASA projects, a man who you just would not expect to hear this sort of thing from. So, we're going to explore this in detail. Stay right where you are. Just very quickly, because I think it's going to fit into what we're talking about here in a moment. I I rarely recommend movies or books unless they're just over the top. But I must tell you, the other day I went out and rented a DVD that I have not had on previously seen called A.I. Artificial Intelligence. AI is the name of the movie. If you have not yet seen that, oh my God, go out and and rent it or buy it or whatever and look at it, and It just knocked me right off the couch. AI, Doctor, welcome back. So it's an oversimplification, but in in a sense, then our consciousness equals the God within us, or the the God, the the God.
 
 [01:02:32] Bernard Haisch:  
-I
-
-[01:02:33] Bernard Haisch:  
-Think that's right. I think basically our consciousness is the same as that of gods, except of course it's been it's been attenuated by the fact that it has to has to deal with and reside in mortal bodies. So it's just a tiny, tiny fraction of that infinite consciousness. But I think it is the same stuff. And I think that I think there's even there's even some evidence that this is we're going along the right path by considering consciousness to be something like that, something we share with the with the intelligence behind the universe. Aldous Huxley wrote about his experience in the 1950s with the drug mescaline. He had one very intense experience in which this drug, which is the same one used by the Indians in their in their ceremonies, Native American ceremonies, he used the the drug to put himself into an altered state, and then he tried to to describe what that what that world was like because he was in a different reality for several hours. And he wasn't, of course, entirely successful because he had to use the words of one of one world to describe the the feelings in another. His explanation was that he viewed the brain as as a filter of consciousness rather than as a source of consciousness. And by that I mean that he was assuming that perhaps his consciousness was tuned to that of a universal one, that of the of a creative intelligence behind the universe, and when he took the drug, it put a crack in his mental filter. He was able to see things and experience things that he wouldn't ordinarily be able to because his brain was not filtering out that vast amount of consciousness that is the the sea of all consciousness. And that was a very interesting idea that suggested to me that maybe there's evidence in the in the behavior of autistic savants. You know, autistic savants are people who sometimes can't do the most simple things like tie their shoes, and yet they can do the most amazing things that you wouldn't expect a human being to be able to do.
+I think that's right. I think basically our consciousness is the same as that of gods, except of course it's been it's been attenuated by the fact that it has to has to deal with and reside in mortal bodies. So it's just a tiny, tiny fraction of that infinite consciousness. But I think it is the same stuff. And I think that I think there's even there's even some evidence that this is we're going along the right path by considering consciousness to be something like that, something we share with the with the intelligence behind the universe. Aldous Huxley wrote about his experience in the 1950s with the drug mescaline. He had one very intense experience in which this drug, which is the same one used by the Indians in their in their ceremonies, Native American ceremonies, he used the the drug to put himself into an altered state, and then he tried to to describe what that what that world was like because he was in a different reality for several hours. And he wasn't, of course, entirely successful because he had to use the words of one of one world to describe the the feelings in another. His explanation was that he viewed the brain as as a filter of consciousness rather than as a source of consciousness. And by that I mean that he was assuming that perhaps his consciousness was tuned to that of a universal one, that of the of a creative intelligence behind the universe, and when he took the drug, it put a crack in his mental filter. He was able to see things and experience things that he wouldn't ordinarily be able to because his brain was not filtering out that vast amount of consciousness that is the the sea of all consciousness. And that was a very interesting idea that suggested to me that maybe there's evidence in the in the behavior of autistic savants. You know, autistic savants are people who sometimes can't do the most simple things like tie their shoes, and yet they can do the most amazing things that you wouldn't expect a human being to be able to do.
 
 [01:04:21] Art Bell:  
 Yes,
@@ -391,10 +380,7 @@ Doctor, does your theory of a creative force, God, include the probability of an
 I think it's not just a probability. I think it's built into the theory because if we, if we really are sparks of an infinite consciousness, then almost by definition that consciousness can't die. And so if that's what we truly are-consciousness inhabiting physical bodies-then it's it becomes a becomes a moot point. We can't possibly die because how could that consciousness die if it's part of the infinite intelligence?
 
 [01:16:42] Bernard Haisch:  
-I think
-
-[01:16:43] Bernard Haisch:  
-That a statement by Pierre Teilhard de Chardin, the the Jesuit paleontologist, says it quite well. He wrote, " Surely we are not human beings having a spiritual experience, but spiritual beings having a human experience." If that's the case, then I think it becomes almost self evident that indeed when we die, we we transition into some other realm where consciousness resides, but that we probably come back again, and that's probably the purpose. It's probably the purpose of being in this universe to have experience and to give.
+I think that a statement by Pierre Teilhard de Chardin, the the Jesuit paleontologist, says it quite well. He wrote, " Surely we are not human beings having a spiritual experience, but spiritual beings having a human experience." If that's the case, then I think it becomes almost self evident that indeed when we die, we we transition into some other realm where consciousness resides, but that we probably come back again, and that's probably the purpose. It's probably the purpose of being in this universe to have experience and to give.
 
 [01:17:13] Art Bell:  
 Now that was going to be my next question: In in what manner do you imagine consciousness to continue? And I guess your answer is reincarnation of some sort.
@@ -460,10 +446,7 @@ Well, now you've gotten into an area that could take a long time to discuss, and
 And there are those who point to zero, the zero-point field, and equate it with God.
 
 [01:27:28] Bernard Haisch:  
-Yes,
-
-[01:27:29] Bernard Haisch:  
-There are, and that's that's a very, very superficial comparison because the zero-point field is defined very precisely in physics. It has to do with with quantum radiation, very precise, very limited definition. Now, might there be something deeper to it than that? I admit I do speculate on a deeper connection in my book, especially the one having to do with the the work that we did over the last ten or twelve years, suggesting that maybe the inertia of matter could be traced back to the zero-point field. That sort of metaphorically implies, well, there's an underlying form of quantum light that makes the world solid and stable. Gee, that begins to sound kind of kind of esoteric. That begins to sound like it, and maybe a physics perspective on something that the the religious traditions have alluded to. And it's that kind of connection that I speculate about in the book. But I wouldn't want to take it any deeper than that because it is purely speculation.
+Yes, there are, and that's that's a very, very superficial comparison because the zero-point field is defined very precisely in physics. It has to do with with quantum radiation, very precise, very limited definition. Now, might there be something deeper to it than that? I admit I do speculate on a deeper connection in my book, especially the one having to do with the the work that we did over the last ten or twelve years, suggesting that maybe the inertia of matter could be traced back to the zero-point field. That sort of metaphorically implies, well, there's an underlying form of quantum light that makes the world solid and stable. Gee, that begins to sound kind of kind of esoteric. That begins to sound like it, and maybe a physics perspective on something that the the religious traditions have alluded to. And it's that kind of connection that I speculate about in the book. But I wouldn't want to take it any deeper than that because it is purely speculation.
 
 [01:28:19] Art Bell:  
 You apparently feel that physics in the modern world is facing a some kind of crisis today. Is that correct?
@@ -493,16 +476,10 @@ Well, I hope I have people curious about what I say because I would like I would
 Oh, of course!
 
 [01:31:59] Art Bell:  
-But
-
-[01:32:00] Art Bell:  
-No, no, no, no. It's fascinating, and I'm with you. I'm just saying that the scientific community is probably going to be banging on your head, and the religious community is probably going to be trying to sock you in the stomach.
+But no, no, no, no. It's fascinating, and I'm with you. I'm just saying that the scientific community is probably going to be banging on your head, and the religious community is probably going to be trying to sock you in the stomach.
 
 [01:32:12] Bernard Haisch:  
-Well, that's quite possible, and I would suggest that both sides go to my website, the Calphysics or the website, `TheGodTheory.com`, and see some of my questions and answers, and some of my perspective on why I've written this book. Because I, I wrote it because I think that ideas like this could put could
-
-[01:32:31] Bernard Haisch:  
-Put the planet in on a better trajectory. If we could put behind us some of the outdated ideas of religion, some of the the aspects of religion that are causing more problems than they're benefiting mankind, we would be in much better shape. And on the other hand, I don't think that a kind of materialistic philosophy that says, " Look, there there is no purpose behind the universe. There's no purpose behind our lives. It's all just an accident. It's all just statistics. Move on and don't worry about there being any God or any purpose for your life, that's not a good philosophy for a civilization to have. In fact, I think that's ultimately a deadly philosophy for a civilization to have.
+Well, that's quite possible, and I would suggest that both sides go to my website, the Calphysics or the website, `TheGodTheory.com`, and see some of my questions and answers, and some of my perspective on why I've written this book. Because I, I wrote it because I think that ideas like this could put the planet on a better trajectory. If we could put behind us some of the outdated ideas of religion, some of the the aspects of religion that are causing more problems than they're benefiting mankind, we would be in much better shape. And on the other hand, I don't think that a kind of materialistic philosophy that says, " Look, there there is no purpose behind the universe. There's no purpose behind our lives. It's all just an accident. It's all just statistics. Move on and don't worry about there being any God or any purpose for your life, that's not a good philosophy for a civilization to have. In fact, I think that's ultimately a deadly philosophy for a civilization to have.
 
 [01:33:10] Art Bell:  
 Yeah, I was going to say not for one that wants to survive. Might I ask, Doctor, how you got from being in the hard sciences, which you're clearly very much in, to writing this book?
@@ -529,10 +506,7 @@ How how has your book been greeted by your colleagues?
 You know I don't really hold the book up to my colleagues and say here look at this because I realize that as I said when we started the interview 93 percent of the members of the National Academy of Sciences reject God so I assume probably 93 percent of my colleagues probably feel the same way so I don't put my book up in their face and say look what I wrote you know I kind of have gotten myself into enough hot water perhaps by writing it in the first place.
 
 [01:39:00] Bernard Haisch:  
-So
-
-[01:39:01] Bernard Haisch:  
-I don't I don't promote it among my my professional colleagues.
+So I don't promote it among my professional colleagues.
 
 [01:39:05] Art Bell:  
 So, but still, there must have been some feedback. Somebody must have sent you an email saying, " Hey, what happened to you?"
@@ -568,10 +542,7 @@ You could, but if there weren't any quantum laws, and you couldn't even have a q
 Well, if there was just great emptiness, Doctor, and there were no, you didn't even have two objects. I mean, in order to even have time, a measurable thing, you must have one object moving in relationship to another.
 
 [01:45:25] Bernard Haisch:  
-Yes,
-
-[01:45:26] Bernard Haisch:  
-That's exactly correct. Yes.
+Yes, that's exactly correct. Yes.
 
 [01:45:31] Art Bell:  
 Well, I guess we're both in an area that you can only speculate about, but it really does inevitably lead to something so much greater than ourselves that it has to be a god. So why is it that scientists can't or won't make that that little leap or big leap?
@@ -580,19 +551,13 @@ Well, I guess we're both in an area that you can only speculate about, but it re
 Well, I think that there is this, as I said before, this historic problem of the the conflict between science and religion that goes back to back centuries to Galileo and Bruno and so on. There's also the the the problem that I think we need we need a more modern, up to date concept of God. I think the concept of God that we have in many religions is very anthropomorphic, and as such, it's been the source of a lot of conflict. It's been the source of a lot of abuse and misuse of powers. And I think that science is reacting to notions of God that that are too simple to be true. That I think if we have a concept of God as an intelligence behind the universe, not one that microengineers life forms and and creates the universe that is a you know a six thousand year old universe, that makes no sense at all.
 
 [01:46:43] Bernard Haisch:  
-I
-
-[01:46:44] Bernard Haisch:  
-Think it's possible to come up with a concept of God that even even a hardcore scientist would say, well, that's that's an acceptable idea. I may or may not believe that. In fact, I probably won't believe anything because as a scientist, I don't believe things. I insist on proof. But it's a possibility I will hold in mind. One that I think stands on equal logical ground with the idea that there is no God and that everything can be traced back to some kind of quantum fluctuation or inflation field. But where do those come from? So we're terra incognita here, and it cannot be proven one way or the other. and I'm not claiming in my book that I've proven anything. Only that there are two possibilities, and that you can accept whichever one you want. But you know, I think there's actually a slight edge for the possibility that there is an intelligence, and that has to do with the reports throughout the ages of mystics and the prayerful and spontaneous, exceptional human experiences people have had. People have have communed with the with this intelligence throughout history, and that's part of our human knowledge. And I think to to discard that and say, well, that's not scientific evidence, you can do that. But I think we'll discover in the century ahead that that there is reality to those kinds of perceptions, and that there's much to be learned from that.
+I think it's possible to come up with a concept of God that even even a hardcore scientist would say, well, that's that's an acceptable idea. I may or may not believe that. In fact, I probably won't believe anything because as a scientist, I don't believe things. I insist on proof. But it's a possibility I will hold in mind. One that I think stands on equal logical ground with the idea that there is no God and that everything can be traced back to some kind of quantum fluctuation or inflation field. But where do those come from? So we're terra incognita here, and it cannot be proven one way or the other. and I'm not claiming in my book that I've proven anything. Only that there are two possibilities, and that you can accept whichever one you want. But you know, I think there's actually a slight edge for the possibility that there is an intelligence, and that has to do with the reports throughout the ages of mystics and the prayerful and spontaneous, exceptional human experiences people have had. People have have communed with the with this intelligence throughout history, and that's part of our human knowledge. And I think to to discard that and say, well, that's not scientific evidence, you can do that. But I think we'll discover in the century ahead that that there is reality to those kinds of perceptions, and that there's much to be learned from that.
 
 [01:47:54] Art Bell:  
 Well, as quickly, Doctor, as science is now moving, maybe toward the quantum world, do you think it's possible that science may one day run right into God?
 
-[01:48:06] Unassigned speaker:  
-A
-
-[01:48:08] Bernard Haisch:  
-Very good question. I guess what I'm hoping is that someday the knowledge of our spiritual nature, the understanding of our spiritual characteristics, of our spiritual abilities, of the the nature of our consciousness, that that will become part of the scientific mainstream. It will begin to explore things that sometimes are pejoratively just thrown out as quote supernatural, as part of what a greater science has to has to encompass.
+[01:48:06] Bernard Haisch:  
+A very good question. I guess what I'm hoping is that someday the knowledge of our spiritual nature, the understanding of our spiritual characteristics, of our spiritual abilities, of the the nature of our consciousness, that that will become part of the scientific mainstream. It will begin to explore things that sometimes are pejoratively just thrown out as quote supernatural, as part of what a greater science has to has to encompass.
 
 [01:48:39] Art Bell:  
 What do you suppose socially would occur if science did what it's so unlikely to do, and that is actually prove the existence of God?
@@ -744,10 +709,7 @@ It's possible that it has. It really is.
 East of the Rockies, let's see. In Clinton, Massachusetts, Michael, you're on the air with Dr. Haisch.
 
 [02:09:10] Caller 8 (Michael):  
-Hello. I would like to talk about how you were saying God
-
-[02:09:19] Caller 8 (Michael):  
-Is the overall consciousness, and how, all right, how you said before you had you took you took eleven experiments of making rain.
+Hello. I would like to talk about how you were saying God is the overall consciousness, and how, all right, how you said before you had you took you took eleven experiments of making rain.
 
 [02:09:34] Art Bell:  
 That was me. Yes.
@@ -756,10 +718,7 @@ That was me. Yes.
 Yep.
 
 [02:09:37] Caller 8 (Michael):  
-I'm
-
-[02:09:40] Caller 8 (Michael):  
-Nervous because I'm on the air, but
+I'm nervous because I'm on the air, but
 
 [02:09:43] Art Bell:  
 Just relax, Michael. I know you know what you wanted to say, so just take a deep breath and think about it and say it.
@@ -795,13 +754,7 @@ It's a very good question, an excellent question. In fact, I tend to think that 
 Have you looked into any of the apparent evidence of, for example, hypnotic regression that does move into another life with some amazing things, sometimes including other languages spoken, that that sort of thing?
 
 [02:15:43] Bernard Haisch:  
-Well, indeed, I would point to the work of Professor Ian Stevenson, who has really done. I mean, his work stands head and shoulders above that of anybody else. Ian Stevenson is a professor at the University of Virginia,
-
-[02:15:53] Bernard Haisch:  
-Psychiatrist,
-
-[02:15:54] Bernard Haisch:  
-And he began to investigate cases of reincarnation scientifically sixty years ago. What he did was to identify children that remember past lives, because children seem to remember these things and then forget them as they grow older. And what he tried to find was correlation between the child's story and actual families that could verify that indeed this individual that the child remembers was indeed so and so. And he he
+Well, indeed, I would point to the work of Professor Ian Stevenson, who has really done. I mean, his work stands head and shoulders above that of anybody else. Ian Stevenson is a professor at the University of Virginia, psychiatrist, and he began to investigate cases of reincarnation scientifically sixty years ago. What he did was to identify children that remember past lives, because children seem to remember these things and then forget them as they grow older. And what he tried to find was correlation between the child's story and actual families that could verify that indeed this individual that the child remembers was indeed so and so. And he he
 
 [02:16:20] Art Bell:  
 Found it.
@@ -840,10 +793,7 @@ Yeah, if you're alluding to the idea of whether or not there is a thing like Sat
 Doctor, heaven and hell?
 
 [02:19:31] Bernard Haisch:  
-No, I don't
-
-[02:19:34] Bernard Haisch:  
-Believe in heaven and hell because I I think that if we're going to have this continuation of consciousness, then you wouldn't really need a heaven anyway because the the idea is to be conscious or to live a life in a physical body and to transition back and forth, I suppose, between those two.
+No, I don't believe in heaven and hell because I I think that if we're going to have this continuation of consciousness, then you wouldn't really need a heaven anyway because the the idea is to be conscious or to live a life in a physical body and to transition back and forth, I suppose, between those two.
 
 [02:19:50] Art Bell:  
 But one moment, if we do have reincarnation with some eventual result or graduation, if you want to use that term, then then why not a heaven? Why not a a final place for a soul or a consciousness, if you will, that has traveled the path intended and has landed?
@@ -925,10 +875,7 @@ Well, I am I am still sort of a Christian. I'm a very independent minded Christi
 A lot of what you've said sounds closer to Buddhism to me than Christianity.
 
 [02:27:13] Bernard Haisch:  
-It
-
-[02:27:14] Bernard Haisch:  
-Probably does. It probably does, and I'm not I'm not all that surprised. And in fact, if the things I say correspond to the things said by religions like Buddhism or Hinduism, then that's not surprising. In fact, it's a good thing because if what I said contradicted those, then probably one of us would be wrong.
+It probably does. It probably does, and I'm not I'm not all that surprised. And in fact, if the things I say correspond to the things said by religions like Buddhism or Hinduism, then that's not surprising. In fact, it's a good thing because if what I said contradicted those, then probably one of us would be wrong.
 
 [02:27:32] Art Bell:  
 Wildcard line, Daniel in California. You're on the air with Dr. Haisch.
@@ -976,13 +923,10 @@ Ah, well, I'd have I would have a ton of questions. But you see, my problem is t
 Wouldn't we all? East of the Rockies, Larry in Missouri. You're on the air with Dr. Haisch.
 
 [02:35:38] Caller 15 (Larry):  
-Oh, hi Artie. Hi Bernie. Yeah, this is Larry. You and first of all, thanks a lot for reaffirming my belief that I'm God. If you have any questions for me, Bernard, and also, what about hell?
-
-[02:35:58] Unknown Speaker 1:  
-You
+Oh, hi Artie. Hi Bernie. Yeah, this is Larry. You and first of all, thanks a lot for reaffirming my belief that I'm God. If you have any questions for me, Bernard, and also, what about hell? You mentioned.
 
 [02:35:59] Art Bell:  
-Okay? we we actually already covered that. It is an interesting, it is an interesting concept to to squash. But if you've been listening carefully to Dr. Haisch, there really cannot be a hell. But there can be, I suppose, another life that punishes one with with karma. Is that pretty close, Doctor?
+Okay, we actually already covered that. It is an interesting, it is an interesting concept to to squash. But if you've been listening carefully to Dr. Haisch, there really cannot be a hell. But there can be, I suppose, another life that punishes one with with karma. Is that pretty close, Doctor?
 
 [02:36:23] Bernard Haisch:  
 That's that's pretty much what I'm saying. Yes.
