@@ -5,7 +5,7 @@
 **Topics:** Solar System Climate Change, Hyperdimensional Energy  
 
 [00:00:25] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, as the time zone may dictate. All of them covered, like a blanket, by this program, Coast to Coast AM. I'm Art Bell. It's weekend, and I am honored to be with you a Saturday night, going into Sunday morning, and of course tomorrow night as well. I have some shocking and tragic news for you at the top of the program, and I'm sure Richard's going to have a lot to say about this, and probably fill me in on details I don't yet have. But what it boils down to is Dr. Eugene Mallove is dead, and it is indeed with great sadness that we report the passing of Gene Mallove, who died. No, correction, was killed on May 14th, apparently due to some sort of we don't know about this. Allegedly, some are saying some kind of property dispute. It is considered by the police to be a homicide, and an investigation is underway now. Gene is survived by his wife Joanne, son Ethan, and daughter Kim. No funeral arrangements are known at this time. Gene Mallove, in 1991, wrote the book *Fire from Ice*. Now, maybe you know him. If you didn't, searching for the truth behind the cold fusion furor was the first to courageously and boldly express the truth behind cold fusion long before any science journalist ever dared to. He maintained the cold fusion torch at great personal sacrifice, which initially drew many to learn the truth behind cold fusion. Gene's generosity and commitment to a better world will be forever appreciated. That was written by Steven B. Krivit. Were, you know, a hundred emails in my inbox about the apparent bludgeoning death of Dr. Mallove, and I have, I just don't know what to say about this except the number of scientists and research biologists and astronomers who have met their death prematurely in so many cases is beginning to add up to a fairly large number. Briefly, in the world, the U.S. military said Saturday it killed 18 gunmen believed loyal to radical cleric Al Sadr in Baghdad, and jet fighters bombarded militia positions on the capital's outskirts. Defense Secretary Donald Rumsfeld authorized the expansion of a secret program that encouraged physical coercion and sexual humiliation of Iraqi prisoners to obtain intelligence about the growing insurgency in Iraq. The New Yorker is reporting this. That would be certainly a bombshell if true. The Defense Department strongly denied the claims made in that report, which cited unnamed current and former intelligence officials and was published on the magazine's website. Pentagon spokesperson Lawrence Di Rita issued a statement calling the claims outlandish, conspiratorial, and filled with error and anonymous conjecture. Meanwhile, the president's approval ratings have hit the lowest levels of his tenure. Presently, 42 percent. Overall job approval at 42 percent. That's a Newsweek poll. So, that's the world news. Of course, the real shocking news about Eugene Mallove. We're about to, I'm sure, hear more from Richard C. Hoagland. We're also going to be joined shortly by David Wilcock, assuming he can find, perhaps at the bottom of the hour, and he's on a mad dash trying to find telephone. But Richard C. Hoagland, you all know, a former space science museum curator, a former NASA consultant, and during the historic Apollo missions to the moon, was science advisor to Walter Cronkite. And of course, CBS News. For the last 19 years, Hoagland has been leading an outside scientific team in a critically acclaimed, independent analysis of possible intelligently designed artifacts on Mars. In the past four years, he and his team's investigators have been quietly extended, or the investigation itself, to include over 30 years of previously hidden data from NASA, Soviet, and Pentagon missions to the moon. As I mentioned, as soon as we're able, perhaps shortly, we'll have a conversation simultaneously with David Wilcock. All of that coming right up. Good evening. I think we're going to look out and get David on the line right away. Tell you about that in a moment. There is one other thing that I'd like to mention. As you know, the movie coming up, the big blockbuster movie, The Day After Tomorrow, is causing a firestorm. I mean, a literal firestorm of publicity, which I guess, in a way, is probably good for a movie. From the moment when NASA said that they weren't allow their scientists going to weren't going to let them comment on to on the whole thing. To the next moment, when all of a sudden they decided they would. To stories from Britain, the highest officials in the government in Britain saying that it's realistic, to others saying it's not. To this simple email I got that I think says well says it all just about I read your book Art and loved it. He refers there to the coming global superstorm, which of course, you know in part was the basis for The Day After Tomorrow movie that's about to break over our heads in more ways than one. Anyways, Art, I read your book and I'm looking forward to seeing the movie. However, both the left and right wings of this country are misrepresenting your book. Unless I misread the book, it was not an indictment of global warming. It was, however, a description of a natural geological process which may or may not have been pushed along by pollution. Thank you. In your book to me, you pointed out that this geological process happens about every 12 million years, and you tie it to the zodiac as a possible device the ancients used to warn the future people of Earth. Or did I miss the point? No, my friend, that's from Atoka. Atoka is it? A T O C A J. You didn't miss the point at all. You have the point dead on, my friend. And I've been trying to make it and make it and remake it. And the left, of course, is using this as a sort of this is going to be your tomorrow, and you better get on the Bush administration and you know knock some sense into them. The right, of course, dismisses the whole thing as ridiculous and impossible. Bearing in mind, this is a science fiction movie. It's not a documentary. It's a science fiction movie, based though I'm afraid on what may be a rather accurate forecast of what is going to come, because it has been here before. We have archaeological evidence that mostly we try and bury and not think about with respect to this. But this emailer had it right on the head. I mean, both sides have this totally wrong, and in the end, it doesn't matter whether it's a natural occurrence, one done by the hand of man, or the hand of man just helping it along, or any of the above. And we should all be past that. And if you look at what happened to Europe this last year and all the dead there, it's only the beginning. Our weather is changing, and it's going to change, and we think rather radically. So I think we should be looking at alternative energy sources. And we haven't. We had a little tip of the hat during the Carter administration for that, remember, and nothing since by any administration, so we ought to be looking at ways that we could prolong our energy independence. And after all, we're over there, many believe, fighting a war for exactly all of that right now. And so it's fitting, in a way, I guess, that tonight we will discuss the murder of somebody who is at the forefront of energy research and ultimate independence for the United States. I'm so sorry to have to been the voice, probably, to bring you that news. Dr. Eugene Mallove murdered, and here with what may be more details would be Richard C. Hoagland. Hey, buddy.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, as the time zone may dictate. All of them covered, like a blanket, by this program, Coast to Coast AM. I'm Art Bell. It's weekend, and I am honored to be with you a Saturday night, going into Sunday morning, and of course tomorrow night as well. I have some shocking and tragic news for you at the top of the program, and I'm sure Richard's going to have a lot to say about this, and probably fill me in on details I don't yet have. But what it boils down to is Dr. Eugene Mallove is dead, and it is indeed with great sadness that we report the passing of Gene Mallove, who died. No, correction, was killed on May 14th, apparently due to some sort of we don't know about this. Allegedly, some are saying some kind of property dispute. It is considered by the police to be a homicide, and an investigation is underway now. Gene is survived by his wife Joanne, son Ethan, and daughter Kim. No funeral arrangements are known at this time. Gene Mallove, in 1991, wrote the book *Fire from Ice*. Now, maybe you know him. If you didn't, searching for the truth behind the cold fusion furor was the first to courageously and boldly express the truth behind cold fusion long before any science journalist ever dared to. He maintained the cold fusion torch at great personal sacrifice, which initially drew many to learn the truth behind cold fusion. Gene's generosity and commitment to a better world will be forever appreciated. That was written by Steven B. Krivit. Were, you know, a hundred emails in my inbox about the apparent bludgeoning death of Dr. Mallove, and I have, I just don't know what to say about this except the number of scientists and research biologists and astronomers who have met their death prematurely in so many cases is beginning to add up to a fairly large number. Briefly, in the world, the U.S. military said Saturday it killed 18 gunmen believed loyal to radical cleric Al Sadr in Baghdad, and jet fighters bombarded militia positions on the capital's outskirts. Defense Secretary Donald Rumsfeld authorized the expansion of a secret program that encouraged physical coercion and sexual humiliation of Iraqi prisoners to obtain intelligence about the growing insurgency in Iraq. The New Yorker is reporting this. That would be certainly a bombshell if true. The Defense Department strongly denied the claims made in that report, which cited unnamed current and former intelligence officials and was published on the magazine's website. Pentagon spokesperson Lawrence Di Rita issued a statement calling the claims outlandish, conspiratorial, and filled with error and anonymous conjecture. Meanwhile, the president's approval ratings have hit the lowest levels of his tenure. Presently, 42 percent. Overall job approval at 42 percent. That's a Newsweek poll. So, that's the world news. Of course, the real shocking news about Eugene Mallove. We're about to, I'm sure, hear more from Richard C. Hoagland. We're also going to be joined shortly by David Wilcock, assuming he can find, perhaps at the bottom of the hour, and he's on a mad dash trying to find telephone. But Richard C. Hoagland, you all know, a former space science museum curator, a former NASA consultant, and during the historic Apollo missions to the moon, was science advisor to Walter Cronkite. And of course, CBS News. For the last 19 years, Hoagland has been leading an outside scientific team in a critically acclaimed, independent analysis of possible intelligently designed artifacts on Mars. In the past four years, he and his team's investigators have been quietly extended, or the investigation itself, to include over 30 years of previously hidden data from NASA, Soviet, and Pentagon missions to the moon. As I mentioned, as soon as we're able, perhaps shortly, we'll have a conversation simultaneously with David Wilcock. All of that coming right up. Good evening. I think we're going to look out and get David on the line right away. Tell you about that in a moment. There is one other thing that I'd like to mention. As you know, the movie coming up, the big blockbuster movie, The Day After Tomorrow, is causing a firestorm. I mean, a literal firestorm of publicity, which I guess, in a way, is probably good for a movie. From the moment when NASA said that they weren't allow their scientists going to weren't going to let them comment on to on the whole thing. To the next moment, when all of a sudden they decided they would. To stories from Britain, the highest officials in the government in Britain saying that it's realistic, to others saying it's not. To this simple email I got that I think says, well, says it all, just about. "I read your book, Art, and loved it." He refers there to The Coming Global Superstorm, which of course, you know in part was the basis for The Day After Tomorrow movie that's about to break over our heads in more ways than one. And he writes, "Art, I read your book and I'm looking forward to seeing the movie. However, both the left and right wings of this country are misrepresenting your book. Unless I misread the book, it was not an indictment of global warming. It was, however, a description of a natural geological process which may or may not have been pushed along by pollution. Thank you. In your book to me, you pointed out that this geological process happens about every 12 million years, and you tie it to the zodiac as a possible device the ancients used to warn the future people of Earth. Or did I miss the point?" No, my friend. That's from Atoka. Atoka is it? A T O C A J. You didn't miss the point at all. You have the point dead on, my friend. And I've been trying to make it and make it and remake it. And the left, of course, is using this as a sort of this is going to be your tomorrow, and you better get on the Bush administration and you know knock some sense into them. The right, of course, dismisses the whole thing as ridiculous and impossible. Bearing in mind, this is a science fiction movie. It's not a documentary. It's a science fiction movie, based though I'm afraid on what may be a rather accurate forecast of what is going to come, because it has been here before. We have archaeological evidence that mostly we try and bury and not think about with respect to this. But this emailer had it right on the head. I mean, both sides have this totally wrong, and in the end, it doesn't matter whether it's a natural occurrence, one done by the hand of man, or the hand of man just helping it along, or any of the above. And we should all be past that. And if you look at what happened to Europe this last year and all the dead there, it's only the beginning. Our weather is changing, and it's going to change, and we think rather radically. So I think we should be looking at alternative energy sources. And we haven't. We had a little tip of the hat during the Carter administration for that, remember, and nothing since by any administration, so we ought to be looking at ways that we could prolong our energy independence. And after all, we're over there, many believe, fighting a war for exactly all of that right now. And so it's fitting, in a way, I guess, that tonight we will discuss the murder of somebody who is at the forefront of energy research and ultimate independence for the United States. I'm so sorry to have to been the voice, probably, to bring you that news. Dr. Eugene Mallove murdered, and here with what may be more details would be Richard C. Hoagland. Hey, buddy.
 
 [00:09:44] Richard C. Hoagland:  
 Hi, Art.
@@ -44,7 +44,7 @@ Well, as I said on George's show the other night, when we were in Washington at 
 It certainly does, Richard. So he was a leader in cold fusion. Now, cold fusion in America, cold fusion in America was a very controversial thing, as you know. Some institutions of higher learning were able to duplicate the experiments while others were not. It was kind of quietly dropped. Pons and Fleischmann moved to Europe, got fed up with the way it was being treated in this country. Where did Dr. Eugene Mallove fit in, in the scheme of things?
 
 [00:15:15] Richard C. Hoagland:  
-Well, Gene started out like we all started out, very squeaky clean, mainstream. You know, my background was Cronkite, NASA. His background was MIT. He had two or three PhDs. I kind of lost track. He was a nuclear physicist. He was an environmental scientist. He knew the bad downside of nuclear physics and nuclear fission and the myth of you know hot fusion, which we've always been promised would happen, and it hasn't happened for thirty, forty years. It's all it's almost like the quote from Alice in Wonderland, you know, jam tomorrow, jam yesterday, but never jam today.
+Well, Gene started out like we all started out, very squeaky clean, mainstream. You know, my background was Cronkite, NASA. His background was MIT. He had two or three PhDs. I kind of lost track. He was a nuclear physicist. He was an environmental scientist. He knew the bad downside of nuclear physics and nuclear fission and the myth of you know hot fusion, which we've always been promised would happen, and it hasn't happened for 30, 40 years. It's all it's almost like the quote from Alice in Wonderland, you know, jam tomorrow, jam yesterday, but never jam today.
 
 [00:15:49] Art Bell:  
 He was still an advocate of it.
@@ -65,13 +65,13 @@ I've heard this.
 Oh, it's not, it's not rumor. It's fact.
 
 [00:16:21] Art Bell:  
-Actually altering
+Actually altering-
 
 [00:16:24] Richard C. Hoagland:  
 Altering the data.
 
 [00:16:25] Art Bell:  
-In other words, to show
+In other words, to show-
 
 [00:16:27] Richard C. Hoagland:  
 Their experiment, which received a positive result, actually perceived a negative result, and he was so incensed when his department would do nothing about this egregious violation of every science ethic, if not moral ethic, one can imagine.
@@ -89,7 +89,7 @@ Yes.
 And you can't get a job. And he tried to launch an independent laboratory and journal devoted to cold fusion. He had done his homework. He had written the book Fire from Ice. If you read the book, you'll see there was a multitude of data even back in 1989 showing that this was a real, if completely mysterious phenomenon, but he spent a tremendous number of years, Art, basically paying the price of being a man of integrity, and that's one of the wonderful things that I loved about him, because he was unstoppable. He was determined to get at the truth, whatever the truth was, make it public, and bring this paradigm, this new age, where this planet no longer has to suffer from the want and privation of the oil economy and the control of limited resources, which we're seeing the bitter, bitter fruits of now in the Middle East and on our TV screens every single night.
 
 [00:17:58] Art Bell:  
-Yes,
+Yes.
 
 [00:17:58] Richard C. Hoagland:  
 He was looking to a different day, a different path, a different dawning of the real human age, and on the eve of potentially some breakthroughs in that direction, he has been brutally murdered.
@@ -107,7 +107,7 @@ Richard, how much do you know about this in quotes breakthrough that he had told
 Well, there are several levels. There are the technical breakthroughs which I can talk about. This was a political breakthrough because remember, Art, the problem has always been once you solve the science, how do you get it before the American people?
 
 [00:19:20] Art Bell:  
-Of course,
+Of course.
 
 [00:19:21] Richard C. Hoagland:  
 And investors and a-
@@ -134,7 +134,7 @@ We'll get to the details after the break. But he said that they were going to co
 All right, Richard C. Hoagland, hold tight. When we come back, we'll be joined, incidentally, by David Wilcock. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:21:07] Ross Mitchell:  
-Time travel? Go back to past shows on StreamLink. Sign up online at `coasttocoastam.com`. Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Want to time travel? Go back to past shows on StreamLink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:22] Art Bell:  
 If you're just joining us, Richard C. Hoagland is here. We're about to be joined by David Wilcock. We're discussing the bludgeoning murder of Dr. Eugene Mallove. Just announced tonight. Now, Dr. Mallove has been a guest on this program any number of times. He was a leader, a proponent of cold fusion, and we're discussing his life, what he did, and what he may have been onto with Richard C. Hoagland. Shortly, David Wilcock. Stay right where you are. By the way, what I read at the beginning about Dr. Mallove's death was written by Steven B. Krivit. I believe that's. I hope that's correct, Steven, of the New Energy Times. So it's a somber moment. There's no question about it. A really solemn moment. And Annabelle in Los Angeles writes, "Do you ever worry about your own safety? If all our brilliant scientists keep dying under mysterious circumstances, and you're one who brings us some of that information, I hope you're safe." Well, I don't know. I've wondered about that over the years, Richard, and I'm sure there have been a few times when you have too. When you deal in this kind of information, somebody's going to be unhappy with you, inevitably, and I suppose it's a risk of life. But I never gave it a whole lot of thought. I just, how about you?
@@ -143,7 +143,7 @@ If you're just joining us, Richard C. Hoagland is here. We're about to be joined
 As you know, I've had some interesting experiences. You know, back in '99, the heart attack under very mysterious circumstances.
 
 [00:25:00] Art Bell:  
-Yes,
+Yes.
 
 [00:25:01] Richard C. Hoagland:  
 George had Robin on the other night, and he wanted to go into that, so we did a bit. But no, this is certainly not something that you wake up every morning, you know, frozen in indecision. And Gene, if he had known that this was part of the landscape, I don't think he would have changed one thing he was doing. It's too important. Too many people's lives hang in the balance for the better. Let me make one small correction. I'm now going back to that conversation, trying to remember every nuance, as you do when it's your last conversation,
@@ -179,13 +179,13 @@ All right.
 One of the things that was serendipitously discovered in the Pons and Fleischmann post-era, which Gene was heavily involved in, in terms of monitoring the efforts to replicate Pons and Fleischmann and the cold fusion in a bottle on a desk,
 
 [00:26:49] Art Bell:  
-Yes,
+Yes.
 
 [00:26:50] Richard C. Hoagland:  
 That kind of thing,
 
 [00:26:50] Art Bell:  
-Of course,
+Of course.
 
 [00:26:51] Richard C. Hoagland:  
 Was the mysterious appearance of isotopes, nuclear materials in the experiments that were not there in the beginning, right? And they discovered that what was happening, and this went all the way from University of Texas to Los Alamos to France to Japan, that they were getting nuclear transmutation.
@@ -269,7 +269,7 @@ Is the suggestion through all of this, Richard, that this element could then be 
 If you had a Bin Laden type, all right, who wanted to make a lot of U-235 to make a fission bomb,
 
 [00:29:52] Art Bell:  
-Yes,
+Yes.
 
 [00:29:52] Richard C. Hoagland:  
 Like the old Oak Ridge.
@@ -281,7 +281,7 @@ You're saying you could manufacture in-
 A garage, in a basement, in a chem lab, anywhere on Earth, with trivial expenditure of resources, money, equipment. That's why the DoD and the DOE are suddenly interested in cold fusion.
 
 [00:30:10] Art Bell:  
-All right,
+All right.
 
 [00:30:10] Richard C. Hoagland:  
 Because it can kill people.
@@ -329,7 +329,7 @@ So that's right, and that's really the answer to the danger question. You just c
 Well, what was so ironic is that in our conversation, we were talking about the dam appears to be about to break. It's been 15 years, coming up on 15 years since Pons and Fleischmann, and the stunning negative DOE report, which basically killed all official scientific interest. You know, by the journals, by Nature, by Science, by the DOE itself as a source of funding, by most scientists who basically have to chase after grants to stay alive and to keep you know publishing. But Gene, you know, held the torch very high, and he was able to marshal some very prestigious people on the board of the magazine and on the board of the foundation. And I'm confident tonight that this will go on. That this is a desperate, stupid, insane act of something.
 
 [00:35:15] Art Bell:  
-Yes,
+Yes.
 
 [00:35:15] Richard C. Hoagland:  
 But I can't believe it's just coincidence.
@@ -353,7 +353,7 @@ So that's how big a deal it is that we're talking about here. I mean, everything
 Hypothetically, let's say that part of the reason, or maybe the main reason, for the extinguishing of these free energy scientists, of which I'm aware of more examples than I've given, has to do with money. Well, the bottom line is that how can you make money when there's nobody there? How can you make money when the world itself has been irreversibly damaged by the continuing abuse of these fossil fuels? If there's any truth to the idea of peak oil, then we don't really have much more, and that's why gas is $2 a gallon right now.
 
 [00:36:47] Art Bell:  
-Actually, hit three bucks a gallon in Santa Barbara, $3.09 or something horrible like that in Santa Barbara. I knew we'd hit $3 gas, and
+Actually, it hit $3 a gallon in Santa Barbara, $3.09 or something horrible like that in Santa Barbara. I knew we'd hit $3 gas, and-
 
 [00:36:55] Richard C. Hoagland:  
 For full service, it went over $4.07 last night.
@@ -392,19 +392,19 @@ Now that I don't have Gene to act as a go-between, it will be more difficult to 
 But you're saying you have this.
 
 [00:41:57] Richard C. Hoagland:  
-I know. I
+I know. I-
 
 [00:41:58] Art Bell:  
 Or you can lay your hand on.
 
 [00:41:59] Richard C. Hoagland:  
-I know Gene personally saw it, witnessed it, wrote about it, gave testimonials. And
+I know Gene personally saw it, witnessed it, wrote about it, gave testimonials. And-
 
 [00:42:07] Art Bell:  
 All right, well, you see, all right, hold on, Richard, hold on, David, we're approaching the top of the hour. If all of that is true, then that would potentially be a motive for murder. If you really had that, that would certainly be a motive for murder. And that's not to say that's why he was just murdered, bludgeoned to death. But if you really had what we just talked about, that would be a motive, no question about it. From the high desert, in the middle of the night, on the weekend, this is Coast to Coast AM, rocking along.
 
 [00:43:57] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:38] Art Bell:  
 Indeed, so Richard C. Hoagland, David Wilcock are both here. We to this moment have been discussing the world's oil situation. Huh. Actually, we've been talking about the alternative to that, but you're really talking about the oil situation, the desperate situation that has us in a war, has people after us and us after them, as in a war, and it's going to get a lot worse before it gets better. As you see that price at the pump go up and up and up and up, you're soon going to see our economy going down and down and down and down. That's what's at stake. Nothing less than ultimately our survival. And a leader in the alternative field of energy, Dr. Eugene Mallove, has been bludgeoned to death, and that's news this night. So we've been discussing it. Listen, a programming note: I am not going to be here next weekend. Ramona and myself are going to New York, where we have been invited to see premiere of the movie The Day After Tomorrow. And in case you've never seen what an invitation to a $125 million movie looks like, I thought I'd share it with you. So I scanned it, omitting, blocking out a little bit of the RSVP number, telephone number, which I don't think you could have read anyway. But I thought you'd be interested to see what an invitation of that sort would look like, and that's what's up on the webcam tonight. So we'll be attending that next weekend, and on the 24th, actually in New York, instead of being here. So this time next week, I'll be well on my way to New York City for that event, once in a lifetime kind of deal, really. So I wanted you to know. Next week, I believe that we'll have one replay, and then Barbara Simpson will be here for the other evening. All right. In a moment, back to our guests, Richard C. Hoagland and David Wilcock. Stay right there.
@@ -415,7 +415,7 @@ Once again, my guests, Richard C. Hoagland and David Wilcock, gentlemen, welcome
 Oh no, it's absolutely incredibly on point.
 
 [00:47:02] Art Bell:  
-It really is. Yeah. Here's what I want, Richard. Look, we've got a neighborhood. We're Earth. We can look at Mars, and we're looking very hard at Mars now. Oh, you know what, Richard? There's something else I want to settle just before we even get into all of this, and that is, for a few weeks or months now, the audience has featured or believes that we have a feud going on, and it's not true. At least I don't think it's true, not on my part. What I did do, I went on the air and said, with regard to some photographs that had gone up, that you know what, I'm sorry, I see rocks, and then I hadn't heard from you in a while, and you know, two dimensional me, I'm not changing that. Some of the things that you pointed out as possibly, I don't know, the various different artifacts that you see, I don't see the same junk. I see rocks, and I still just see rocks. But we have had no feud that I'm aware of going on. I'm sure word of my saying that reached you.
+It really is. Yeah. Here's what I want, Richard. Look, we've got a neighborhood. We're Earth. We can look at Mars, and we're looking very hard at Mars now. Oh, you know what, Richard? There's something else I want to settle just before we even get into all of this, and that is, for a few weeks or months now, the audience has featured or believes that we have a feud going on, and it's not true. At least I don't think it's true, not on my part. What I did do, I went on the air and said, with regard to some photographs that had gone up, that you know what, I'm sorry, I see rocks, and then I hadn't heard from you in a while, and you know, two dimensional me, I'm not changing that. Some of the things that you pointed out as possibly, I don't know, the various different mechanical artifacts that you see, I don't see the same junk. I see rocks, and I still just see rocks. But we have had no feud that I'm aware of going on. I'm sure word of my saying that reached you.
 
 [00:48:12] Richard C. Hoagland:  
 Yes, it did.
@@ -472,7 +472,7 @@ There are people out there that I'm sure would love to create a feud.
 Yeah, they always do that. You know, it just hasn't happened.
 
 [00:49:19] Richard C. Hoagland:  
-And when David and I cooked up this little thing we're going to do tonight, the first person I picked up the phone and called was you, because you and I started this on the air many, many years ago, discussing the backdrop to the new physics that Gene Mallove gave his life for, which is a complete revolution in the paradigm that is not being discussed in any mainstream halls, any mainstream venues. In fact, what I like to do to kind of intro this section of the program tonight is to read a short section. And I know you hate reading, but
+And when David and I cooked up this little thing we're going to do tonight, the first person I picked up the phone and called was you, because you and I started this on the air many, many years ago, discussing the backdrop to the new physics that Gene Mallove gave his life for, which is a complete revolution in the paradigm that is not being discussed in any mainstream halls, any mainstream venues. In fact, what I like to do to kind of intro this section of the program tonight is to read a short section. And I know you hate reading, but-
 
 [00:49:56] Art Bell:  
 Yeah, I do.
@@ -481,7 +481,7 @@ Yeah, I do.
 And you know, I just want to set this up. We and I started to. Well, let me read what I wanted to read, and then you can decide.
 
 [00:50:02] Art Bell:  
-Yes,
+Yes.
 
 [00:50:03] Richard C. Hoagland:  
 This is Gene's last editorial, which is so incredibly prescient. It's almost like he knew he wasn't going to be with us.
@@ -493,7 +493,7 @@ Read.
 I'm sitting here holding it in my lap, reading it again.
 
 [00:50:14] Art Bell:  
-Go ahead and read it
+Go ahead and read it.
 
 [00:50:15] Richard C. Hoagland:  
 For the second time.
@@ -502,7 +502,7 @@ For the second time.
 Right, just do it.
 
 [00:50:16] Richard C. Hoagland:  
-Okay, he calls it "Breakthrough: Science Censorship, the Invisible Evil." "The Spirit and Opportunity rovers on Mars have left their landing cocoons and are exploring the surface of an alien world that has been long captivating the human imagination. The robotic laboratories are sending back spectacular imagery and other data, which, thanks to the internet, give scientists and laypeople around the world an unprecedented chance to explore vicariously another planet. There is no doubt that this is a huge accomplishment. It demonstrates progress in technological sophistication in astronautics, communications, computer technology, and robotics applied toward valuable ends to learn about another world by touching it from afar. The success of the latest Martian initiative might suggest to some that all is well in the halls of science. Everything is working as planned. New vistas are opening up. We may soon be confronted with further evidence that Mars harbors some kind of life, or perhaps once had living things that left remains. Science has triumphed. We are collectively experiencing the fruits of over four centuries of revolutionary scientific progress. There appears to be no obvious evidence of science censorship in these missions. Everyone gets to see pretty much all the data all at once in nearly real time, wonderful. But beneath this triumph of the extension of human exploration stands another reality about science, one that is not pleasant to contemplate. Just at this moment of success, for those of us who most of our lives have dreamed of Martian vistas opening up, we are now all too aware of how much more human beings would be accomplishing at this time, and how fantastically better off civilization would be were we allowed to use collectively all of our faculties and powers of reason. But isn't science supposed to be one of the most liberating endeavors? How can I claim that we are not being allowed to use all our faculties and powers toward making a better world? Easy. If there is even one choke point at which such appropriate information about scientific discoveries is withheld or diminished, the community of scientists and the supportive citizenry who fund their work publicly and privately are defrauded. Sadly, today such a choke point exists. It is the routine censoring of scientific information that does not conform to dominant scientific paradigms of the day.
+Okay, he calls it "Breakthrough: Science Censorship, the Invisible Evil." "The Spirit and Opportunity rovers on Mars have left their landing cocoons and are exploring the surface of an alien world that has been long captivating the human imagination. The robotic laboratories are sending back spectacular imagery and other data, which, thanks to the internet, give scientists and laypeople around the world an unprecedented chance to explore vicariously another planet. There is no doubt that this is a huge accomplishment. It demonstrates progress in technological sophistication in astronautics, communications, computer technology, and robotics applied toward valuable ends to learn about another world by touching it from afar. The success of the latest Martian initiative might suggest to some that all is well in the halls of science. Everything is working as planned. New vistas are opening up. We may soon be confronted with further evidence that Mars harbors some kind of life, or perhaps once had living things that left remains. Science has triumphed. We are collectively experiencing the fruits of over four centuries of revolutionary scientific progress. There appears to be no obvious evidence of science censorship in these missions. Everyone gets to see pretty much all the data all at once in nearly real time, wonderful. But beneath this triumph of the extension of human exploration stands another reality about science, one that is not pleasant to contemplate. Just at this moment of success, for those of us who most of our lives have dreamed of Martian vistas opening up, we are now all too aware of how much more human beings would be accomplishing at this time, and how fantastically better off civilization would be were we allowed to use collectively all of our faculties and powers of reason. But isn't science supposed to be one of the most liberating endeavors? How can I claim that we are not being allowed to use all our faculties and powers toward making a better world? Easy. If there is even one choke point at which such appropriate information about scientific discoveries is withheld or diminished, the community of scientists and the supportive citizenry who fund their work publicly and privately are defrauded. Sadly, today such a choke point exists. It is the routine censoring of scientific information that does not conform to dominant scientific paradigms of the day."
 
 [00:53:03] Art Bell:  
 That's Eugene Mallove, brutally-
@@ -514,7 +514,7 @@ And then he went on to detail what exactly he was talking about.
 Brutally murdered today in Connecticut. All right, Richard. We are exploring Mars. We ultimately will explore our other planets. We have neighbors; they are these planets that we can look to. If we're trying to figure out what might happen to Earth, or what has happened to Earth, or even how we got here, the whole mess, then we've got to study our neighbors. And as we study our neighbors, we come to certain conclusions. And I kind of, I think that's kind of the center of where we are tonight. What is it that we know about Mars or any of our other planets, our close neighbors, that gives us clues about our own situation?
 
 [00:53:52] Richard C. Hoagland:  
-Well, the thing that brought Gene and me together and David Wilcock is a kind of a common thread, which is exploration on the cutting edge of the unknown. When we tripped over the Cydonia problem, you know, decades ago now, two decades ago, and tried to unravel, you know, if it was real, and then what did it mean? One of the key things that I figured out with the help of Erol Torun and some other folks is that there appeared to be a message left in the ruins of an ancient Martian civilization at a place called Cydonia on Mars, and that message had to do with the underpinnings of reality, how physics really works, what relates us as conscious beings on this planet to stars, the galaxy, energy processes, possible technologies that don't use oil, the whole nine yards, appeared to be in those geometric formation.
+Well, the thing that brought Gene and me together and David Wilcock is a kind of a common thread, which is exploration on the cutting edge of the unknown. When we tripped over the Cydonia problem, you know, decades ago now, two decades ago, and tried to unravel, you know, if it was real, and then what did it mean? One of the key things that I figured out with the help of Erol Torun and some other folks is that there appeared to be a message left in the ruins of an ancient Martian civilization at a place called Cydonia on Mars, and that message had to do with the underpinnings of reality, how physics really works, what relates us as conscious beings on this planet to stars, the galaxy, energy processes, possible technologies that don't use oil, the whole nine yards, appeared to be in those geometric formations.
 
 [00:54:53] Art Bell:  
 How do you get that out of that, Richard? How do you get from there to there? In other words, if you would.
@@ -532,13 +532,13 @@ Meaning they were laid out.
 No, no, I understand that. Meaning what though?
 
 [00:55:16] Richard C. Hoagland:  
-Well, what we then discovered was this geometry was not just any old geometry, but appeared to be a geometry that was the underpinnings of physics in the 19th century, and that physics talked not about quanta and you know zero point energy and things that go bump in the night that we that can't be measured like you know xteen number of dimensions that can never be tested. It talked about higher dimensions that could be tested, where energy could flow from higher dimensions into our dimension and literally create all of the realities that we see.
+Well, what we then discovered was this geometry was not just any old geometry, but appeared to be a geometry that was the underpinnings of physics in the 19th century, and that physics talked not about quanta and you know zero point energy and things that go bump in the night that we that can't be measured like you know X-teen number of dimensions that can never be tested. It talked about higher dimensions that could be tested, where energy could flow from higher dimensions into our dimension and literally create all of the realities that we see.
 
 [00:55:53] Art Bell:  
 Well, that's pretty wild, but I don't understand what in the geometry. But when you find the same, I don't understand what in the geometry tells you that story.
 
 [00:56:03] Richard C. Hoagland:  
-That's where things get complicated, and that's where websites come in and books and twenty years of teaching people. So I don't want to, you know, we can do that as we go through this set of examples of things we're finding in the solar system now. I don't want to bog down people with a tutorial, all right. I want to get to the good stuff.
+That's where things get complicated, and that's where websites come in and books and 20 years of teaching people. So I don't want to, you know, we can do that as we go through this set of examples of things we're finding in the solar system now. I don't want to bog down people with a tutorial, all right. I want to get to the good stuff.
 
 [00:56:21] Art Bell:  
 But that's an incredible statement to make on its face.
@@ -592,7 +592,7 @@ Because when I laid out my take on this, and he came at it from 20th century phy
 But people can see this is what I'm trying to get through to them. If you look at the 19.5 place on a planet,
 
 [01:00:30] Richard C. Hoagland:  
-Yep,
+Yep.
 
 [01:00:31] Art Bell:  
 That much is obvious. Oh yeah, any planet.
@@ -628,7 +628,7 @@ Okay, I found years ago in an old Scientific American, one of the key solar expe
 All right, both of you hold on. God knows the world does need a very fast change, doesn't it? I think everybody out there, sort of knows that. In your stomach, in your gut, you know it, right? That we've got to initiate a change, and that it's got to come very, very soon. I'm Art Bell. This is Coast to Coast AM.
 
 [01:05:34] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in Sprint access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:15] Art Bell:  
 Tomorrow night at this time, Dr. Michio Kaku is going to be my guest. He is certainly a proponent of the idea that there are multi dimensions. In fact, the very best theoretical physicists of our time believe that there are as many as 11 dimensions. Now, if you've been struggling, as I always have, to understand what Richard calls hyperdimensional physics, maybe we can explain it. We can give it a try anyway. Kind of on the way there now. If you consider all of these worlds that do have an anomalous amount of energy that you can see, or a major flaw or something at the 19.5 giveaway point, even our own Earth. We'll get to that in a moment. At one moment, there is something very mysterious about all of these things on all of these planets. By the way, even the sun, I believe, at 19.5, and even our own Earth. Is that correct, Richard? What do we have at 19.5 here on Earth that would be?
@@ -652,16 +652,16 @@ Because we're on Earth, we can actually we got ground truth. We can measure this
 What about 19.5? Everybody knows about Hawaii. As you continue around the world, are there more remarkable?
 
 [01:07:45] Richard C. Hoagland:  
-Well, no, because what happens is you get a consolidation of the energy upwellings in a physical form like a vortex or a volcano into one biggie. But if you look at earthquake data, seismic data, we know that there's a plume of hot lava coming up from the outer core of the Earth, 1,800 miles straight up under Hawaii, and this plume of energy is like an arrow coming up from the core of the Earth, bursting through the crust at 19.5, and because of plate tectonics, because of the motion of the crust of the Earth across the Earth laterally, like ships in the night, the upwelling punches through the crust at different positions and creates the different islands. And if you actually unroll the film, if you reel back time, and look at where the islands were, you know, millions of years ago, you find that it's almost like you had a cigarette under a sheet of paper, and you burned a little hole in the paper. Then you move the cigarette or you move the paper and you burn another mark and then another. And you have this linear chain of upwellings that burst through the surface
+Well, no, because what happens is you get a consolidation of the energy upwellings in a physical form like a vortex or a volcano into one biggie. But if you look at earthquake data, seismic data, we know that there's a plume of hot lava coming up from the outer core of the Earth, 1,800 miles straight up under Hawaii, and this plume of energy is like an arrow coming up from the core of the Earth, bursting through the crust at 19.5, and because of plate tectonics, because of the motion of the crust of the Earth across the Earth laterally, like ships in the night, the upwelling punches through the crust at different positions and creates the different islands. And if you actually unroll the film, if you reel back time, and look at where the islands were, you know, millions of years ago, you find that it's almost like you had a cigarette under a sheet of paper, and you burned a little hole in the paper. Then you move the cigarette or you move the paper and you burn another mark and then another. And you have this linear chain of upwellings that burst through the surface.
 
 [01:09:02] Art Bell:  
 At 19.5.
 
 [01:09:03] Richard C. Hoagland:  
-At nineteen point five, because the latitude is fixed relative to the pole.
+At 19.5, because the latitude is fixed relative to the pole.
 
 [01:09:07] Art Bell:  
-Gotcha. What about our sun, Richard? Does it also have anomalies at nineteen five?
+Gotcha. What about our sun, Richard? Does it also have anomalies at 19.5?
 
 [01:09:12] Richard C. Hoagland:  
 As I said in this paper, this critical paper I found a few years ago by Parker, who was the first to notice this. He was a big solar expert in the 1950s. He noted that the peak of the sunspot cycle occurred with sunspots, which are not all over the sun equally. They basically start at around 30, 40 degrees north latitude, and as the cycle progresses, they winch their way down, a term I use very specifically, toward the equator from both sides: the north pole of the sun, the south pole of the sun. And at the peak of the sunspot cycle, which is every 11 years, they peak at about 19.5 degrees north and south latitude on the sun.
@@ -676,13 +676,13 @@ All the individual spinning planets in this solar system, the solar system itsel
 You don't have to. I said, is it a universal?
 
 [01:10:18] Richard C. Hoagland:  
-Yes, it appears to be universal. What I've been trying to do for the last you know ten years or so is to quietly accumulate more and more mainstream scientific evidence, observational evidence, which basically confirms the theory, the model.
+Yes, it appears to be universal. What I've been trying to do for the last, you know, 10 years or so is to quietly accumulate more and more mainstream scientific evidence, observational evidence, which basically confirms the theory, the model.
 
 [01:10:35] Art Bell:  
 Okay, this is observable. Everybody in the audience who cares to try and prove it to themselves can about this 19.5 point on every planet, but it's something we can actually see. We can verify for ourselves. It seems very much this dimensional, at least the effects of it.
 
 [01:10:55] Richard C. Hoagland:  
-Well, the effects are of course in this dimension because this is where we live. But the cause is not in this dimension, and that's where we go back to the 19th century mathematicians like Cayley and physicists like you know Faraday and
+Well, the effects are of course in this dimension because this is where we live. But the cause is not in this dimension, and that's where we go back to the 19th century mathematicians like Cayley and physicists like you know Faraday and-
 
 [01:11:10] Art Bell:  
 Okay, well David, good.
@@ -691,7 +691,7 @@ Okay, well David, good.
 Maxwell is the other guy.
 
 [01:11:13] Art Bell:  
-Maxwell, yes. All right, fine, David, again, you were a student of Richard's. You read his book. You obviously are on fire about
+Maxwell, yes. All right, fine, David, again, you were a student of Richard's. You read his book. You obviously are on fire about-
 
 [01:11:22] Richard C. Hoagland:  
 A distant student.
@@ -715,7 +715,7 @@ Well, what I basically saw was that there was room for the hyperdimensional mode
 Mars,
 
 [01:12:49] David Wilcock:  
-Mars, from the mid-1970s to 1997, on the Hubble telescope website, the director of NASA at the time, Dr. Don Savage, said that between the late 1970s and 1997, Mars had developed clouds, had lost most of its dust, and had picked up a surprise abundance of ozone. Now, one of the things we're talking about in this model has to do with the emergence of this charged energy, like ozone or plasma, as it's called, this luminous sea of electrons and protons. This is a sign in this new model of a higher degree of energy that's bleeding through to the third dimension, the Mars Surveyor probe was orbiting Mars in 1997, and encountered in one area a 200 percent increase in the atmospheric pressure from what was expected there,
+Mars, from the mid-1970s to 1997, on the Hubble telescope website, the director of NASA at the time, Dr. Don Savage, said that between the late 1970s and 1997, Mars had developed clouds, had lost most of its dust, and had picked up a surprise abundance of ozone. Now, one of the things we're talking about in this model has to do with the emergence of this charged energy, like ozone or plasma, as it's called, this luminous sea of electrons and protons. This is a sign in this new model of a higher degree of energy that's bleeding through to the third dimension, the Mars Surveyor probe was orbiting Mars in 1997, and encountered in one area a 200% increase in the atmospheric pressure from what was expected there,
 
 [01:13:44] Richard C. Hoagland:  
 At a couple hundred miles altitude.
@@ -748,34 +748,34 @@ The problem is that the timescales don't fit. There is something on Mars, on Ear
 Yes.
 
 [01:14:50] Richard C. Hoagland:  
-For the Earth, it's 23 and a half degrees. For Mars, it's 25 degrees. For Jupiter, it's around three degrees. For Saturn, it's about 27. You know, you all see models of the solar system where you have these little canted planets rakishly tilted the orbit around the sun.
+For the Earth, it's 23.5 degrees. For Mars, it's 25 degrees. For Jupiter, it's around 3 degrees. For Saturn, it's about 27. You know, you all see models of the solar system where you have these little canted planets rakishly tilted the orbit around the sun.
 
 [01:15:06] Art Bell:  
 Absolutely.
 
 [01:15:07] Richard C. Hoagland:  
-Planets obliquities change over time. In mainstream models, this is probably due to gravitational and tidal effects between planets, even over millions of miles. This is a small point of contention, but let's assume that's true. What it means is that you can construct models in the computer, which will predict, you know, from here forward or from here back, you know, a million years ago, five million years ago, twenty million years ago, what the tilt of the planet would be, and the effect of that on the total solar insolation of the planet, how much energy is absorbed and reflected, and what it would do to the planetary climate.
+Planets' obliquities change over time. In mainstream models, this is probably due to gravitational and tidal effects between planets, even over millions of miles. This is a small point of contention, but let's assume that's true. What it means is that you can construct models in the computer, which will predict, you know, from here forward or from here back, you know, a million years ago, 5 million years ago, 20 million years ago, what the tilt of the planet would be, and the effect of that on the total solar insolation of the planet, how much energy is absorbed and reflected, and what it would do to the planetary climate.
 
 [01:15:48] Art Bell:  
 All right, Richard, hold tight for a second. David,
 
 [01:15:51] David Wilcock:  
-Yes,
+Yes.
 
 [01:15:51] Art Bell:  
 Venus.
 
 [01:15:52] David Wilcock:  
-Venus. Between 1978 to 1983, the amount of sulfur gases in Venus's atmosphere, according to Bullock and Grinspoon and Scientific American magazine, decreased dramatically. I'll say that again: the amount of sulfur gas, obviously smells like rotten eggs, decreased dramatically between 1978 to '83. A parallel study was done between the Russian probes known as the Venera, that visited Venus in 1975, and then with our ground-based Keck telescopes in 1999. There was a difference noticed between the amount of brightness. There's this green light that shows up in Venus's atmosphere. In 1975, they didn't see it at all, and in 1999, it was 2,500 percent brighter. So this is an enormous change.
+Venus. Between 1978 to 1983, the amount of sulfur gases in Venus's atmosphere, according to Bullock and Grinspoon and Scientific American magazine, decreased dramatically. I'll say that again: the amount of sulfur gas, which obviously smells like rotten eggs, decreased dramatically between 1978 to '83. A parallel study was done between the Russian probes known as the Venera, that visited Venus in 1975, and then with our ground-based Keck telescopes in 1999. There was a difference noticed between the amount of brightness. There's this green light that shows up in Venus's atmosphere. In 1975, they didn't see it at all, and in 1999, it was 2,500% brighter. So this is an enormous change.
 
 [01:16:44] Richard C. Hoagland:  
-2,500 percent.
+2,500%.
 
 [01:16:45] Art Bell:  
 An increase in energy.
 
 [01:16:49] Richard C. Hoagland:  
-Actual physical green light. It's the green line of oxygen. It's the same line that's in the air glow over the Earth. Now here's the weird part: the Earth's oxygen atmosphere is like 20 percent, right?
+Actual physical green light. It's the green line of oxygen. It's the same line that's in the air glow over the Earth. Now here's the weird part: the Earth's oxygen atmosphere is like 20%, right?
 
 [01:17:01] Art Bell:  
 Yes.
@@ -793,7 +793,7 @@ These are Genesis-like changes.
 Huge.
 
 [01:17:23] Art Bell:  
-We're talking
+We're talking-
 
 [01:17:23] David Wilcock:  
 About the whole world's atmosphere all at once having a dramatic decline in sulfur in five years.
@@ -820,7 +820,7 @@ Yes.
 Jupiter.
 
 [01:18:09] David Wilcock:  
-Oh man, Jupiter is just incredible. There is this donut-shaped cloud of energy that goes around in the orbit of the moon Io, which is the closest moon to Jupiter. This cloud didn't even show up at all as of 1974. As of 1979, there's this donut luminous cloud showing up around Jupiter, and then between 1979 to 1995, the cloud becomes 200 percent brighter and denser. At the same time, the moon Io becomes a thousand percent higher in its ionosphere, which is where the charged energy goes. It was originally measured in 1973 at between 30 and 60 miles. In 1996, it was at 555 miles. That was from Dr. Louis Frank from NASA. The surface of Io is actually three times hotter than the surface of Mercury. Okay, now Mercury is right next to the Sun, but here's Io hanging out around Jupiter, three times hotter than the surface of Mercury, and it increased in its temperature by over 200 percent between 1979 and 1998. That's not counting the volcanoes, right?
+Oh man, Jupiter is just incredible. There is this donut-shaped cloud of energy that goes around in the orbit of the moon Io, which is the closest moon to Jupiter. This cloud didn't even show up at all as of 1974. As of 1979, there's this donut luminous cloud showing up around Jupiter, and then between 1979 to 1995, the cloud becomes 200% brighter and denser. At the same time, the moon Io becomes 1,000% higher in its ionosphere, which is where the charged energy goes. It was originally measured in 1973 at between 30 and 60 miles. In 1996, it was at 555 miles. That was from Dr. Louis Frank from NASA. The surface of Io is actually three times hotter than the surface of Mercury. Okay, now Mercury is right next to the Sun, but here's Io hanging out around Jupiter, three times hotter than the surface of Mercury, and it increased in its temperature by over 200% between 1979 and 1998. That's not counting the volcanoes, right?
 
 [01:19:30] Art Bell:  
 Boy, oh, boy! Are you beginning to see a commonality here, folks?
@@ -832,7 +832,7 @@ And I'm telling you, just pick a planet; it doesn't even matter.
 Saturn.
 
 [01:19:38] David Wilcock:  
-Saturn. There is an aurora that was first seen, this glowing, luminous energy, seen for the first time in 1999. I'm sorry, '95 at the polar regions. Some weird stuff is going on there. I found one study from Dr. Ed Sittler et al. that shows that between 1981 and 1993, a donut of energy very similar to the one we see around Jupiter, similar one around Saturn, had become a thousand percent more dense and bright.
+Saturn. There is an aurora that was first seen, this glowing, luminous energy, seen for the first time in 1999. I'm sorry, '95 at the polar regions. Some weird stuff is going on there. I found one study from Dr. Ed Sittler et al. that shows that between 1981 and 1993, a donut of energy very similar to the one we see around Jupiter, similar one around Saturn, had become 1,000% more dense and bright.
 
 [01:20:10] Art Bell:  
 Wow.
@@ -841,19 +841,19 @@ Wow.
 These are global changes of geological proportion, occurring in just years, Art,
 
 [01:20:19] David Wilcock:  
-Yeah,
+Yeah.
 
 [01:20:20] Richard C. Hoagland:  
 Not thousands of years or millions of years,
 
 [01:20:22] Art Bell:  
-Just years,
+Just years.
 
 [01:20:23] Richard C. Hoagland:  
 But stunningly short periods of time.
 
 [01:20:25] David Wilcock:  
-Twelve years in this case.
+12 years in this case.
 
 [01:20:26] Art Bell:  
 I've got it. That is very fast indeed. All right, David. Earth. Earth. Earth.
@@ -871,7 +871,7 @@ Remember that one?
 Clearly.
 
 [01:21:15] David Wilcock:  
-It melts, and you know, it's this- Just for the reader's sake, I'll say that it's this satellite that's attached to this very thin wire.
+It melts, and you know, it's this satellite. Just for the reader's sake, I'll say that it's this satellite that's attached to this very thin wire.
 
 [01:21:23] Art Bell:  
 Listeners.
@@ -943,7 +943,7 @@ Yes, right.
 Lofted a couple hundred feet in the air.
 
 [01:24:35] Art Bell:  
-Not a couple hundred feet. 78, 75 feet and 68, respectively, but a mile of wire. Okay.
+Not a couple hundred feet. 78, 75 feet and 68 feet, respectively, but a mile of wire. Okay.
 
 [01:24:42] Richard C. Hoagland:  
 You have got a conductor suspended above the planet on a rotating ball, you have a miniature free energy N machine generator. Because it has nothing to do with air electricity.
@@ -958,7 +958,7 @@ It's not cutting through the Earth's magnetic field; it's moving with the field.
 Okay, Richard, we've got to hold it right there. Well, you know, I can confirm certain aspects of that. That energy is there in AC and DC components on a clear, windless day. Just to preclude a lot of, you know, "Well, you're just getting static" kind of calls. I've tested and tested again, and I'm telling you right now that energy is there on a clear, windless, sunny, beautiful, still birds chirping kind of day. So there you are. I don't know what it is that I've got. I guess Richard thinks he knows, but I can tell you it's real. From the high desert in the middle of the night. This is Coast to Coast AM.
 
 [01:26:58] Ross Mitchell:  
-Talk with Art Bell, call line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:38] Art Bell:  
 I was asking David about Earth for a good reason. Well, aside from the fact that it's home, if these energy anomalies are exhibited at 19.5 on every planet, maybe every sun, every body that's out there rotating. And by the way, at 19.5, I'm told you'll also find Mexico City, Veracruz, Mexico. You'll find Guantanamo Bay, Cuba. You'll find a lot at 19.5 besides just Hawaii. But geologic history teaches us a very great deal if we want to listen, and that's the key phrase. If we want to listen, it's got those old woolly mammoths, you know, that were flash frozen. Now in South America, the same deal with plants, flash frozen. Now, the scenario on The Day After Tomorrow, scientists complain, is not possible because there's simply not enough energy to generate that kind of superstorm. Well, geologic history teaches us, if you want to listen, that there was at one time enough energy, which means there can be again. Now, if you connect that to what David and Richard have been saying about all the things that float out there in space, like suns and planets and all the rest of it, have this energy, this dimension or another, if they all have it, then maybe that's where you get enough energy for what we've got geologic evidence of happening in the past, and maybe that's where you get the energy for it to happen again. Once again, Richard C. Hoagland and David Wilcock. So the big question is, where is the energy coming from? Is there enough energy to produce these kinds of rapid, dramatic, profound Earth changes, as in our climate flipping suddenly? Well, there's a lot of evidence to indicate that yes. As a matter of fact, they just, as a matter of fact, there was a story last week that all of the what was the Dust Bowl in the United States, a very tragic event. It was really horrible. You should do some reading about the Dust Bowl. It's incredible. Was produced by just a couple of degrees of ocean change temperature. So I don't know. Would there be energy, gentlemen, for a kind of global superstorm, the kind of thing that would have perhaps frozen plants in woolly mammoth mouths? It flash froze stuff down in South America. They're finding now, and even corpses and all kinds of things. But the geologists all kind of can't figure it out, so they put it up on a shelf somewhere and say we're not going to deal with this.
@@ -1009,7 +1009,7 @@ Right?
 And they've now figured out that the reason they vanished is because they created this incredible technology that could materialize out of nothing, just consciousness,
 
 [01:31:44] Art Bell:  
-Thought,
+Thought.
 
 [01:31:44] Richard C. Hoagland:  
 Physical, just thought, physical objects and energy, and could cut through even incredible numbers of feet of so-called Krell supermetal.
@@ -1024,7 +1024,7 @@ And there is this picture, this stunning scene that had been done by this set de
 Times ten, times ten, times ten.
 
 [01:32:08] Richard C. Hoagland:  
-Yeah, exactly. And he's
+Yeah, exactly. And he's-
 
 [01:32:09] Art Bell:  
 To infinity virtually. In other words,
@@ -1033,7 +1033,7 @@ To infinity virtually. In other words,
 As the power of infinity, that is the amount of energy art in hyperdimensional space, in hyperspace, available to do all of the awful things you just described. There is no limit to it.
 
 [01:32:26] Art Bell:  
-All right, and I guess here's where David comes back in. Are you saying, David, that we're now seeing on all planetary bodies that we're able to observe sufficiently an increase energy level output? I think I've got that right. You're certainly saying yes. The answer is yes. Where do you think this is headed?
+All right, and I guess here's where David comes back in. Are you saying, David, that we're now seeing on all planetary bodies that we're able to observe sufficiently an increased energy level output? I think I've got that right. You're certainly saying yes. The answer is yes. Where do you think this is headed?
 
 [01:32:48] David Wilcock:  
 Well, I want to. You know, I want to give fair airtime to my hypothesis as well as Richard's because I think both of us are on the right track.
@@ -1069,7 +1069,7 @@ That's not what you're saying.
 No. What I'm saying is the trigger mechanism to access it.
 
 [01:36:31] Art Bell:  
-Yes,
+Yes.
 
 [01:36:32] Richard C. Hoagland:  
 Is different than David's model. David is using some Russian work, which basically says we move from one region of the galaxy to another,
@@ -1081,13 +1081,13 @@ And we're going to run into this energy. All right.
 I'm saying that even if we didn't have a galaxy, if the Earth and the Sun existed all by itself,
 
 [01:36:50] Art Bell:  
-Yes,
+Yes.
 
 [01:36:50] Richard C. Hoagland:  
-These changes would still be going on
+These changes would still be going on.
 
 [01:36:53] Art Bell:  
-As a result of
+As a result of-
 
 [01:36:54] Richard C. Hoagland:  
 Of modulation by the movements of the planets around the sun, particularly some big guys way out there in the dark that have not yet been rediscovered by modern 21st century science. They act like potentiometers, ratcheting up and ratcheting down this energy, you know, gated in from higher dimensional space.
@@ -1099,13 +1099,13 @@ Would one of those be the infamous Planet X?
 Yes, but it's not on a collision course. It's on a circular orbit, more or less. It's permanently out there. There may be another one. If you do the numbers, it looks like we probably need two. They're in very, very long orbits. This new little tiny asteroid they discovered Sedna the other day,
 
 [01:37:39] Art Bell:  
-Yes,
+Yes.
 
 [01:37:40] Richard C. Hoagland:  
 And announced. Don't you find it rather curious that? And again, we know we have a space agency that's dealing in rituals and symbolism and you know hidden messages, but don't you find it interesting that this thing has an orbital period of 11,500 years, which happens to be the Bauval age when Graham Hancock and Robert Bauval think that the civilization you know last peaked on Earth and built the pyramids and had high technology and then was wiped out by some massive terrestrial cataclysm.
 
 [01:38:15] David Wilcock:  
-Intriguing.
+Quite intriguing.
 
 [01:38:15] Richard C. Hoagland:  
 And wait, wait for the good stuff. Do you know where the name Sedna comes from? It's the Inuit goddess of victims. The press said it was goddess of the sea, but when you actually read the legends, she's the goddess of victims. It's kind of like the in crowd are projecting that because of these planetary movements and in this time frame on a cyclic recurring pattern, there will be more victims. Art, so we have a separation. We have the in crowd that may know a little more than they're letting on in these papers. We then have the science community publishing all these observations, and then we have David and myself putting the data together and saying, wait a minute, it's a different picture than the mainstream is conveying to you, and much more serious, and we got to pay very close attention.
@@ -1138,10 +1138,10 @@ I have a little different take on it, Art.
 All right.
 
 [01:41:04] Richard C. Hoagland:  
-I think that, and again, we're leaping now to the end of the story, and you know I hate doing that. I like to document so people can.
+I think that, and again, we're leaping now to the end of the story, and you know I hate doing that. I like to document so people can see where we're going.
 
 [01:41:12] Art Bell:  
-Right. Where we're going. Just play along.
+Right. Just play along.
 
 [01:41:14] Richard C. Hoagland:  
 Okay. Well, I can do that. I think that the Mars experience is a cautionary tale for what human beings have done over and over and over again, which is to basically kill themselves off. I think we're looking at the end product of a cataclysmic war, which round up with literal destruction of some members of the ancient solar system, and when that happened, this physics which used to work like a well-oiled machine, like a perfectly tuned Accutron watch, became broken. Now, here's where you have to understand a little bit of how the physics works. It isn't the static geometry. In other words, we're not looking at tetrahedrons and planets with you know vertices poking out through the crust. We're looking at resonance patterns in the ether, mediating the energy between dimensions. So it's kind of like sound waves or any other kind of waveform. You get what are called standing wave patterns, and those patterns can look solid, but in fact they're all energy. They're just basically patterns of energy in empty space.
@@ -1171,7 +1171,7 @@ Okay, let's say for example that we want to save the oil fields. We want to get 
 Okay.
 
 [01:45:45] David Wilcock:  
-There was a academy in Moscow known as the Gubkin Moscow Academy of Oil and Gas. They built some pyramids over the oil wells, and they discovered that the viscosity, the thickness of the oil under the pyramids, decreased by 30 percent, which also caused an increase in production by 30 percent compared to all the surrounding wells.
+There was a academy in Moscow known as the Gubkin Moscow Academy of Oil and Gas. They built some pyramids over the oil wells, and they discovered that the viscosity, the thickness of the oil under the pyramids, decreased by 30%, which also caused an increase in production by 30% compared to all the surrounding wells.
 
 [01:46:06] Art Bell:  
 Easier to bring up.
@@ -1192,7 +1192,7 @@ If this were tried here in the United States and had the same results as happene
 Hold it right there, gentlemen. Richard C. Hoagland and David Wilcock are my guests. We're discussing an energy, a universal energy source that we're right in the middle of. It's all around us. We're also, of course, discussing the death, the murder, Eugene Mallove, somebody who is leading the charge toward that energy. Bad news for this night. I'm Art Bell.
 
 [01:48:32] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:14] Art Bell:  
 Well, you know, I'm just talk show host. That's all I am, a talk show host. But there are some things that I see clearly because of the work I do. We're on kind of a slide toward 2012, and obviously we're in the middle of something that's happening right now. Our weather is clearly changing, and the energy will come from someplace. And if you listen to the intuitives, if you listen to the remote viewers, if you listen to the Hopi, doesn't matter. They're all saying roughly the same thing. And now some guys of science are beginning to say the same thing too. So, I don't know. There are some things for which you need not be a rocket scientist. And even if you're a casual listener to this show and all the people we've had on, people who can't see past certain barriers, the Hopi who come on in sort of an emergency mode, and we did a show which required a translation, and they talked of all this, ladies and gentlemen. And the year was roughly the same, just about the same from all of them. That song is pretty easy to hear. It really is. It's like a whole chorus singing the same thing. Interesting. A Bob in Lincoln, Nebraska, says that Richard has relied too much on science. Bob from Lincoln says we are the ones that are broken. We are the ones that are broken, not the universe. We are the energy of everything, all that is. That's a slightly, perhaps, egotistical point of view, but who knows?
@@ -1219,7 +1219,7 @@ And I stood in the desert next to one of next to the Great Pyramid actually, and
 The pyramids were machines. They were an astonishing legacy of a super science, a hyperdimensional science that Gene and I were discussing, that came and went, and probably was left as kind of the terrestrial marker for the kind of science we have to reinvent if we're going to save ourselves as the years progress.
 
 [01:52:53] Art Bell:  
-Do you recall as the year 2000 came about, you two, as we were coming up to the big change? Why, Wilcock. Zahi said that there was going to be a capstone put back on the Great Pyramid.
+Do you recall as the year 2000 came about, you two, as we were coming up to the big change, Y2K, Zahi said that there was going to be a capstone put back on the Great Pyramid.
 
 [01:53:10] David Wilcock:  
 I remember that.
@@ -1243,7 +1243,7 @@ He was, yes,
 In the desert around the pyramids,
 
 [01:53:56] Art Bell:  
-Yes,
+Yes.
 
 [01:53:57] Richard C. Hoagland:  
 On 2000. That was the same moment, by the way, when we crossed from 1999 to 2000, and you and I shared that night. Remember, Art?
@@ -1282,7 +1282,7 @@ By the way, with one homage to David, the galaxy is important, but only in terms
 Try and explain to me how pyramids, properly placed, and I presume operating with capstones or whatever, would affect this.
 
 [01:55:59] Richard C. Hoagland:  
-Well, that's not what
+Well, that's not what-
 
 [01:56:00] Art Bell:  
 Otherwise dissonant.
@@ -1291,10 +1291,10 @@ Otherwise dissonant.
 That's not what Zahi was trying to do.
 
 [01:56:02] Art Bell:  
-Well, Zahi
+Well, Zahi-
 
 [01:56:03] Richard C. Hoagland:  
-Was trying to do was
+Was trying to do was-
 
 [01:56:03] Art Bell:  
 I know what Zahi. I know what Zahi was.
@@ -1303,13 +1303,13 @@ I know what Zahi. I know what Zahi was.
 What I'm asking is, can I finish where we were going?
 
 [01:56:09] Art Bell:  
-Yes,
+Yes.
 
 [01:56:09] Richard C. Hoagland:  
 Because as we were looking at this run up to 2012 and how any of this could make sense any rational person. I tripped over a remarkable piece of astronomical information. A key factor in the whole Egyptian mythology, cosmology is the star Sirius, right? She stands for Isis,
 
 [01:56:30] Art Bell:  
-Yes,
+Yes.
 
 [01:56:31] Richard C. Hoagland:  
 The goddess of fertility and the mother of mankind and all that.
@@ -1366,7 +1366,7 @@ Pole shift. Exactly.
 Okay.
 
 [02:00:01] Richard C. Hoagland:  
-If the pole flips over, we are 78 percent area water. If you get what's called the slosh effect, and oceans slosh over the continents at a thousand miles per hour, scouring everything down to bedrock. The atmosphere whistles across the plains at a thousand miles an hour, scouring everything down to bedrock. There's almost nothing left if the planet physically flips over in space. I'm not talking a magnetic shift. I'm talking a physical flip from one obliquity orientation dramatically in a heartbeat to another obliquity orientation.
+If the pole flips over, we are 78% area water. If you get what's called the slosh effect, and oceans slosh over the continents at 1,000 miles per hour, scouring everything down to bedrock. The atmosphere whistles across the plains at 1,000 miles an hour, scouring everything down to bedrock. There's almost nothing left if the planet physically flips over in space. I'm not talking a magnetic shift. I'm talking a physical flip from one obliquity orientation dramatically in a heartbeat to another obliquity orientation.
 
 [02:00:37] Art Bell:  
 Okay. And again, my question is, how do we prevent this catastrophic event from occurring? What is it that pyramids do, and how do they do it? What do we know about that?
@@ -1384,7 +1384,7 @@ On the same page. Okay, I might have imagined. Okay, we're coming at this from t
 Yes.
 
 [02:01:35] Richard C. Hoagland:  
-And every once in a while, you will have a little electron go flip. It does that because it cannot handle the energy coming into it in its current state. It must change its orientation to an antiparallel spin so that it equalizes out the waves, so that the music is harmonious as opposed to discordant. It really is kind of like celestial music. What seems to happen is in the broken condition of the solar system, the broken condition of the Earth, when the energy mounting in the background, which is what all this planetary data that we have now we're going to put on the Enterprise website in a three-part series beginning the next couple of days. We got part one up there tonight. You can go to `enterprisemission.com` and read it. It's right at the top of the page. We'll have the two parts showing all the data, all the sources, all the institutions, all the evidence that something big is building all over the solar system. When that building crescendo hits, the Earth can't take it. It must do something physically to reorient itself to the frequencies and the vibration of the energy because it's a massive overload. It's like a huge short circuit. So what it does is it reorients its physical spin axes. It also changes the rate of the day length and it may even change the orbit a little bit. But the primary effect is it reorients the spin axis where most of the energy is stored, and then it comes to equilibrium again for the next 12,000-plus years. We do not want that to happen. That is bad for beagles and begonias, as Carl Sagan used to say. It wipes out almost everybody when this hits the fan. So what do the ancients try to do? They tried to build, in essence, a modulator, an energized modulator, which is the Great Pyramid, connected, made of limestone, six million tons of limestone, connected to God knows how many gigatons of limestone in a band of 70-million-year limestone stretching from Giza all the way to Indonesia in the crust of the Earth, ancient, ancient, ancient coral reefs.
+And every once in a while, you will have a little electron go flip. It does that because it cannot handle the energy coming into it in its current state. It must change its orientation to an antiparallel spin so that it equalizes out the waves, so that the music is harmonious as opposed to discordant. It really is kind of like celestial music. What seems to happen is in the broken condition of the solar system, the broken condition of the Earth, when the energy mounting in the background, which is what all this planetary data that we have now we're going to put on the Enterprise website in a three-part series beginning the next couple of days. We got part one up there tonight. You can go to `enterprisemission.com` and read it. It's right at the top of the page. We'll have the two parts showing all the data, all the sources, all the institutions, all the evidence that something big is building all over the solar system. When that building crescendo hits, the Earth can't take it. It must do something physically to reorient itself to the frequencies and the vibration of the energy because it's a massive overload. It's like a huge short circuit. So what it does is it reorients its physical spin axes. It also changes the rate of the day length and it may even change the orbit a little bit. But the primary effect is it reorients the spin axis where most of the energy is stored, and then it comes to equilibrium again for the next 12,000-plus years. We do not want that to happen. That is bad for beagles and begonias, as Carl Sagan used to say. It wipes out almost everybody when this hits the fan. So what do the ancients try to do? They tried to build, in essence, a modulator, an energized modulator, which is the Great Pyramid, connected, made of limestone, 6 million tons of limestone, connected to God knows how many gigatons of limestone in a band of 70-million-year limestone stretching from Giza all the way to Indonesia in the crust of the Earth, ancient, ancient, ancient coral reefs.
 
 [02:03:48] Art Bell:  
 All right.
@@ -1447,13 +1447,13 @@ I know. Yes, I know that's true. And you're saying the Russians built pyramids o
 Old, defunct oil wells, right?
 
 [02:06:01] Art Bell:  
-Increase their
+Increase their-
 
 [02:06:02] Richard C. Hoagland:  
-Production by 20 to 30 percent.
+Production by 20 to 30%.
 
 [02:06:03] Art Bell:  
-30 percent through thinning the viscosity, right? Yeah. So that the production increased and they got that much more out. Yeah.
+30% through thinning the viscosity, right? Yeah. So that the production increased and they got that much more out. Yeah.
 
 [02:06:11] Richard C. Hoagland:  
 One of the side effects is it changes molecular viscosities. There's umpteen experiments in labs all over the world. I mean, if we were to go and do the same thing for physics and chemistry that we're trying to do for planetary science in this three-part paper, we'd have the work for the next decade cut out for us. It's just, Art, that no one has assembled this data into a coherent, different paradigm picture of really what's going on. You guys stuck with some very old ideas, and my question, and this is going to sound almost treasonous, is: are we stuck with this through ignorance, or because somebody wants a lot of people to die?
@@ -1486,10 +1486,10 @@ And I'm sure you did too. The closer we get to this date, and the more I learn, 
 I had somebody from Black Ops tell me that the so-called astronaut named Grodin was actually an anagram for Gordon, and we're not talking the guy whose first name is Gordon. We're talking an astronaut whose last name was Gordon. That a lot of that stuff actually was true. What *Alternative 3* said way back in the '70s was that the whole solar system was going to be heating up, and that Mars would become a more viable place to live as a result.
 
 [02:07:55] Art Bell:  
-All right, gentlemen, hold on. This is *Alternative 3* for me. I've got to break. We've got the news coming up. Certainly, talking of cosmic things this morning, aren't we? What do you feel about it as you listen to all these different people of all these different? Oh, what's the right word? All these different persuasions. Remote viewers, the whole be intuitives. People like Richard C. Hoagland and David. We'll be right back.
+All right, gentlemen, hold on. This is *Alternative 3* for me. I've got to break. We've got the news coming up. Certainly, talking of cosmic things this morning, aren't we? What do you feel about it as you listen to all these different people of all these different? Oh, what's the right word? All these different persuasions. Remote viewers, the Hopi, intuitives. People like Richard C. Hoagland and David. We'll be right back.
 
 [02:09:36] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:17] Art Bell:  
 Well, if I'm hearing all this correctly, I think it means that if we don't want the world as we know it to change irretrievably, irrevocably from our point of view, we don't want the song to end in 2012, then we had better have music in us, or we better figure out what it is about the pyramids that puts everything back on track. What do you think? Anyway, that's the way it sounds. Back to it in a moment with my guests Richard C. Hoagland and David Wilcock. Geologically, I have no problem whatsoever believing that the magnitude of the changes that we're discussing right now have occurred in the past. We have evidence of that. We just sort of put it up on the shelf and ignore it. But you really can't. It did happen. I think most of us in the pit of our stomach know that it happened and that it can happen again. Once again, my guests Richard C. Hoagland, David Wilcock, gentlemen. An email which I just happened to grab very quickly. "The program tonight seems to indicate that the size of the pyramid has the ability to focus the energy from the cosmos. If the fluid parameters of oil have changed, as demonstrated by what you said in Russia, imagine what would happen if the surface tension of biochemical reaction were changed. All reactions in our body require the surface tension or contact with molecules to cause biochemical reactions." Jerry from Vista, California. So, comments, David.
@@ -1522,7 +1522,7 @@ God, these are incredible things you're saying. So, if these things are true, th
 Well, given that we've had 15 years of non-progress in the so-called cold fusion area,
 
 [02:13:59] Art Bell:  
-Yes,
+Yes.
 
 [02:13:59] Richard C. Hoagland:  
 Where we had a stunning experiment, you know, with eminently world-class, reputable scientists in Utah, with an astonishing support from the Congress, because I know Robert Roe enacted legislation to try to move to help them almost immediately. How do I know this? Because I had a meeting with him on the Mars question. He was the head of the House Science Committee. I had a meeting on Cydonia, and one of the things we discussed back then in 1989 was you know cold fusion and how he was moving to get the committee to help. You know what happened to Robert Roe? He was first drummed out of his House chairmanship. He then was drummed out of the House itself, and he having sideswiped and almost killed a woman and her little girl in a van one dark night because he was basically an alcoholic. He fell from the supreme science position in the U.S. Congress to a drunk because something intervened in his career and what he wanted to do to help Pons and Fleischmann and to help me with Cydonia redounded to his profound detriment. You want to know why this stuff is not mainstream? There is a control mechanism. There is censorship. It is as Gene Mallove said in his last editorial: it is the evil, the invisible evil of science and politics in 21st century.
@@ -1588,7 +1588,7 @@ But my overall question is not being answered. Why would we want to block a tech
 We don't, Art. We are not in charge.
 
 [02:17:00] Art Bell:  
-Well, no, I'm not. I don't. I don't mean you, Richard. No, no, no. We, the collective
+Well, no, I'm not. I don't. I don't mean you, Richard. No, no, no. We, the collective-
 
 [02:17:04] Richard C. Hoagland:  
 Body of Americans, yes, the collective body of citizens of Italy or France or Germany or Soviet Union. Yes. We're not in charge. Somebody else is, and they dictate our reality. They dictate the rules. They dictate the funding, and those who do not go along pay awful prices, up to and maybe including the ultimate price.
@@ -1618,7 +1618,7 @@ I recall extremely well. Yes.
 And I you saw, and then ultimately Whitley wound up putting it on NBC, what looked to be like extraordinary spaceships cavorting around in Earth orbit that are light years beyond the shuttle.
 
 [02:18:11] Art Bell:  
-Yes,
+Yes.
 
 [02:18:12] Richard C. Hoagland:  
 And my model is that they aren't aliens, they aren't ETs, they are ours. They're part of a secret black budget program which has been going on ever since 1947, when according to your friend, you know, a certain Philip Corso.
@@ -1642,7 +1642,7 @@ Yes.
 I'm walking through the airport in O'Hare, in Chicago, one afternoon, and I happen to see on the newsstand this extraordinary color cover image of Life magazine, and it's a picture of Mars in full color taken by the broken Hubble telescope, which at that point, because I was kind of close to Hubble, remember the school project I had in Washington where we had the Hubble guys coming in and talking to the kids, I knew a lot about what was going on, and I said to myself, why in the world, in the middle of their crisis, are they taking pictures of Mars with this damn broken telescope? The title of that Life cover was "Our Next Home." I wonder who that cover was directed to.
 
 [02:19:43] Art Bell:  
-I don't know. To imagine with you, Richard, all of this is to imagine that somebody's making a pretty poor bet. If their bet is to hell with Earth, we're going to let go through its cyclical change without trying to harness whatever powers you're suggesting to me can change it. That had to do with pyramids, and we're going to go racing off to Mars where we're going to have a jolly old time while everybody else on Earth dies. I mean, just it just doesn't make sense to me that that would be a plan of anybody. I mean, it's not such a good bet, Richard. Right now, going to Mars and abandoning a dying Earth. I just
+I don't know. To imagine with you, Richard, all of this is to imagine that somebody's making a pretty poor bet. If their bet is to hell with Earth, we're going to let go through its cyclical change without trying to harness whatever powers you're suggesting to me can change it. That had to do with pyramids, and we're going to go racing off to Mars where we're going to have a jolly old time while everybody else on Earth dies. I mean, just it just doesn't make sense to me that that would be a plan of anybody. I mean, it's not such a good bet, Richard. Right now, going to Mars and abandoning a dying Earth. I just-
 
 [02:20:30] Richard C. Hoagland:  
 I'm not quite sure what your problem is. That they wouldn't have the audacity to do that. They wouldn't have the technology. They wouldn't have the money. They wouldn't have the secrecy. They wouldn't have the instinct. They wouldn't have the motivation. Where's the problem in the model in the theory?
@@ -1669,7 +1669,7 @@ And we used to have them powered by nuclear power before the environmentalists c
 Yes.
 
 [02:21:32] Richard C. Hoagland:  
-That have lived in a little bubble of technology and light in the middle of such desolation and such privation and cold that you could not survive outside ten minutes unprotected, right?
+That have lived in a little bubble of technology and light in the middle of such desolation and such privation and cold that you could not survive outside 10 minutes unprotected, right?
 
 [02:21:45] Art Bell:  
 Yes.
@@ -1681,7 +1681,7 @@ Mars is far more benign than the Antarctic.
 Why? But still not a cakewalk.
 
 [02:21:52] Richard C. Hoagland:  
-But with proper technology and all the money they can pick from your pocket and mine that no one ever is tracking, a few, a thousand, ten thousand, a hundred thousand, whatever number you think is the few, could keep the human race alive when the rest of it goes to heck in a handbasket.
+But with proper technology and all the money they can pick from your pocket and mine that no one ever is tracking, a few, 1,000, 10,000, 100,000, whatever number you think is the few, could keep the human race alive when the rest of it goes to heck in a handbasket.
 
 [02:22:08] Art Bell:  
 Why let that happen, Richard?
@@ -1708,7 +1708,7 @@ David, do you agree with all of that for the most part, or if you disagree, wher
 I see that, for example, you've probably heard about this Area 51 scientist, Dr. Dan Burisch.
 
 [02:24:00] Art Bell:  
-Yes, but I followed that trail, David, and I'm not at all satisfied with the genuine aspect of that. I talked to the people. Okay, I think the first thing is
+Yes, but I followed that trail, David, and I'm not at all satisfied with the genuine aspect of that. I talked to the people. Okay, I think the first thing is-
 
 [02:24:13] David Wilcock:  
 You got to hear where I was going.
@@ -1747,7 +1747,7 @@ That's right, and you've got to be very fine tuned and know when your BS detecto
 Okay, we agree on that.
 
 [02:27:44] Richard C. Hoagland:  
-Apart from that, I don't
+Apart from that, I don't-
 
 [02:27:45] David Wilcock:  
 Yeah, I don't disagree either.
@@ -1777,7 +1777,7 @@ All right, it's like the old joke about the guys, you know, all blind guys handl
 All right, gentlemen, hold tight. Richard C. Hoagland, David Wilcock, and truly, a galaxy-like discussion. It comes again and again. I wonder if this next time we'll be able to do anything at all about it.
 
 [02:30:44] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:00] Art Bell:  
 It is indeed, and of this morning show, I'll tell you I buy the cyclical events part with regard to Earth. I mean, there's plenty of evidence to back that up. It's happened, it'll happen again. I might even buy where the energy comes from to achieve this change, the hyperdimensional physics aspect of it. I think when you look at the 19.5 evidence, there's plenty of support for it there. So I buy almost all of that. In fact, once again, plug for the movie The Day After Tomorrow. That's where the energy would come from. So I can buy all of that. I can even understand it. What I can't grasp, what I just cannot grasp, is that a group of humans would covertly, understanding this was coming, whether they thought they could do something about it or not, virtually build something to save their butts, go to Mars, and let Earth and all its inhabitants perish, and that being some great secret plan to save a few butts while all of ours roast. That part I just can't digest. Once again, Richard C. Hoagland, David Wilcock, gentlemen, welcome back. So I can buy a lot of this. As I said, the cyclical part seems real and supportable. Even the hyperdimensional energy, certainly the energy is real and probably supportable and maybe tappable. But you know, then to extend out to where you've got this secret group of people who are realizing this catastrophic event's coming to Earth, and they're going to escape in their spaceships to Mars or something, leaving us to our awful.
@@ -1831,16 +1831,16 @@ Can you make your way to this device?
 I can probably. Well, I'm going to call them, but maybe I shouldn't call them. Maybe I should physically go there, because the last person I called, very nasty things happened to. So I may have to be a little smarter about it this time. But yes, I know who they are, and I know what they've done, and I know the foundations it will rock if I can demonstrate to these people in Washington,
 
 [02:37:03] Art Bell:  
-Of course,
+Of course.
 
 [02:37:03] Richard C. Hoagland:  
 The honest people, which I totally agree with David, that regardless of whether there's a cabal or not,
 
 [02:37:08] Art Bell:  
-Right,
+Right.
 
 [02:37:09] Richard C. Hoagland:  
-99.99 percent of the system, Art, is completely ignorant of anything.
+99.99% of the system, Art, is completely ignorant of anything.
 
 [02:37:14] Art Bell:  
 All right, David, you wanted to say something.
@@ -1858,7 +1858,7 @@ Probably this, it's probably the same one that Doctor Eugene Mallove was talking
 No, it's not. Well, this one works.
 
 [02:37:33] David Wilcock:  
-Well, that's the thing. I just wanted to say that I saw a film, and this is
+Well, that's the thing. I just wanted to say that I saw a film, and this is-
 
 [02:37:37] Richard C. Hoagland:  
 Not just a device. It is a physics of a multiple series of devices, including, Art, one that produces anti-gravitational effects.
@@ -1918,7 +1918,7 @@ Okay. So if it works and we're dealing with a ruffled physics, a out of tune, a 
 Yeah.
 
 [02:40:44] Richard C. Hoagland:  
-Think of that magnified a hundred billion times, and that's what the world feels, and it tips over. But the antidote is maybe not just technology, maybe not gadgets, maybe not machines, maybe not what Gene was looking at, but what Art Bell has been doing, which is to focus people's energies, their concentration,
+Think of that magnified 100 billion times, and that's what the world feels, and it tips over. But the antidote is maybe not just technology, maybe not gadgets, maybe not machines, maybe not what Gene was looking at, but what Art Bell has been doing, which is to focus people's energies, their concentration,
 
 [02:41:04] Art Bell:  
 Maybe,
@@ -1939,7 +1939,7 @@ Well, I'm glad you're satisfied because I've been saying that for a long time. I
 Yes.
 
 [02:42:41] David Wilcock:  
-And if consciousness can move the energy the same way, then what if each person is sort of like a little portable Stargate, and the reason why we're having so much trouble has to do with people's inability to be honest with themselves, honest with each other. Then their own internal shadow side gets projected out into the collective, so you get the shadow of each person being acted out in these occult politics. And when we get right with ourselves inside, the whole hologram changes. So, I do have a portion of my work that focuses extensively on what we can do, just in terms of getting to know ourselves better, and basically just being nice to people, and the difference that that can really make. Meditating for world peace can decrease the crime in a given city by 76 percent. That was the Maharishi effect.
+And if consciousness can move the energy the same way, then what if each person is sort of like a little portable Stargate, and the reason why we're having so much trouble has to do with people's inability to be honest with themselves, honest with each other. Then their own internal shadow side gets projected out into the collective, so you get the shadow of each person being acted out in these occult politics. And when we get right with ourselves inside, the whole hologram changes. So, I do have a portion of my work that focuses extensively on what we can do, just in terms of getting to know ourselves better, and basically just being nice to people, and the difference that that can really make. Meditating for world peace can decrease the crime in a given city by 76%. That was the Maharishi effect.
 
 [02:43:31] Richard C. Hoagland:  
 The numbers are there. The studies are there.
@@ -1951,7 +1951,7 @@ Yes, it's true.
 Now remember Bob's fast blast a few hours ago, where he asked, "Is the problem, you know, in ourselves?"
 
 [02:43:42] Art Bell:  
-Yes,
+Yes.
 
 [02:43:43] Richard C. Hoagland:  
 And not the universe.
@@ -1963,7 +1963,7 @@ Yes.
 The answer is yes. We are part of the broken physics of this system. The difference is the planet can't change itself because it's not conscious. We are conscious. We can control this dynamic, and you and I have lived through these experiments. Remember our Princeton colleagues and their little eggs, right?
 
 [02:44:05] Art Bell:  
-Clearly,
+Clearly.
 
 [02:44:06] Richard C. Hoagland:  
 We know that if we harness the combined good positive energies of enough people, miracles, what anybody else would define as a miracle, can happen. I am literally tonight talking to you, Art, because I'm living proof of your faith and confidence in people to make a difference in my life.
@@ -2005,7 +2005,7 @@ So the antidote is to provide people with hope, with a capital H. And there's so
 Oh yes.
 
 [02:47:07] Richard C. Hoagland:  
-How she said that, and I went to her website, and I'm going to link to a story we're doing on this. You know, after David and I, you know, have finished with this program tonight, but she interviewed this guy who was the chief scientist on the spectrometer on the Mars Express spacecraft, and he came within a whisker, within a hair's breadth, of admitting he's found benzene, formaldehyde, and other organic molecules produced only by life, because they disappear in the Mars atmosphere in hours unless they're replaced, and he plans to announce his firm findings either in July, across by the way, David, the canonical July 20th date, the post bar meeting, the sacred Egyptian ritual date of July 20th, or at the September meeting later in the fall, just before the American election. What he's going to announce is that these molecules have been found, they've been confirmed, and they prove conclusively, because they can't be there otherwise, that there's current life on Mars. Art, when that happens, and this is what I was telling Gene, and we had such joy sharing our positive outcomes now that we've gone through the vineyards and labored for so long to see light at the end of this tunnel. I said, Gene, when that happens, he said, you don't have to tell me, Dick. He said, all kinds of other paradigms will come marching through that door, and things people thought were impossible, outrageous nonsense, bunk, pseudoscience will suddenly have to be taken seriously, and the media will become our friend because they'll be avidly following up on the stories of all the other discoveries that nobody thought were true that turn out to be true, and that by the way is the title of my talk on Capitol Hill: Life on Mars and Other Fantasies That Are Real.
+How she said that, and I went to her website, and I'm going to link to a story we're doing on this. You know, after David and I, you know, have finished with this program tonight, but she interviewed this guy who was the chief scientist on the spectrometer on the Mars Express spacecraft, and he came within a whisker, within a hair's breadth, of admitting he's found benzene, formaldehyde, and other organic molecules produced only by life, because they disappear in the Mars atmosphere in hours unless they're replaced, and he plans to announce his firm findings either in July, across by the way, David, the canonical July 20th date, at the COSPAR meeting, the sacred Egyptian ritual date of July 20th, or at the September meeting later in the fall, just before the American election. What he's going to announce is that these molecules have been found, they've been confirmed, and they prove conclusively, because they can't be there otherwise, that there's current life on Mars. Art, when that happens, and this is what I was telling Gene, and we had such joy sharing our positive outcomes now that we've gone through the vineyards and labored for so long to see light at the end of this tunnel. I said, Gene, when that happens, he said, you don't have to tell me, Dick. He said, all kinds of other paradigms will come marching through that door, and things people thought were impossible, outrageous nonsense, bunk, pseudoscience will suddenly have to be taken seriously, and the media will become our friend because they'll be avidly following up on the stories of all the other discoveries that nobody thought were true that turn out to be true, and that by the way is the title of my talk on Capitol Hill: Life on Mars and Other Fantasies That Are Real.
 
 [02:48:55] Art Bell:  
 Well, that should get their attention.
@@ -2014,7 +2014,7 @@ Well, that should get their attention.
 Part of the fulfillment of the prophecies. I mean, there are all these prophecies that talk about the kind of conditions we're going through right now.
 
 [02:49:05] Art Bell:  
-There are,
+There are.
 
 [02:49:06] David Wilcock:  
 And they describe a massive change in the whole way in which society functions and how people think about themselves.
@@ -2047,7 +2047,7 @@ Well, I think that's the biggest thing you've said tonight to document the chang
 Thank you, Art. I have one little surprise for you.
 
 [02:50:51] Art Bell:  
-Very quickly,
+Very quickly.
 
 [02:50:52] Richard C. Hoagland:  
 Fox has invited Robin and me to be with you at the premiere.
