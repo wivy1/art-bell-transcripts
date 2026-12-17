@@ -281,7 +281,7 @@ Gerber baby food.
 Yeah, a healthy starling is really one of the healthiest birds you can own as a pet.
 
 [00:32:27] Art Bell:  
-All right, do me a favor. A lot of people are going to be going, " Oh, come on!" So send me an email. Include all of this and more, if you would please. All right?
+All right, do me a favor. A lot of people are going to be going, "Oh, come on!" So send me an email. Include all of this and more, if you would please. All right?
 
 [00:32:35] Caller 3:  
 Okay, but about the cats, you'll want to keep them away because they'll learn to associate the spraying.
@@ -566,7 +566,7 @@ Oh, now that makes- that's a better question to me.
 Okay.
 
 [00:48:09] Derrel Sims:  
-The first thing is which this is real unusual. My parents, I never told them anything. In fact, my 74-year-old mother saw me on the History Channel the other night, and she says, " I knew you do the investigations, but Derrel, they said you were an abductee."
+The first thing is which this is real unusual. My parents, I never told them anything. In fact, my 74-year-old mother saw me on the History Channel the other night, and she says, "I knew you do the investigations, but Derrel, they said you were an abductee."
 
 [00:48:27] Art Bell:  
 What were you doing on the History- Oh, you were interviewed as an abductee or an investigator?
@@ -782,7 +782,7 @@ With an MRI, and they're sitting there stunned because it can't be there because
 Yeah.
 
 [00:55:56] Derrel Sims:  
-Obviously. And I said, " Well, what I don't have on there, and I didn't tell anybody in great detail, is the details of what happened to me." And I only did that after he had revealed to me what had happened to him.
+Obviously. And I said, "Well, what I don't have on there, and I didn't tell anybody in great detail, is the details of what happened to me." And I only did that after he had revealed to me what had happened to him.
 
 [00:56:07] Art Bell:  
 Right.
@@ -797,7 +797,7 @@ I'm sure you two had quite a talk.
 We certainly did.
 
 [00:56:29] Art Bell:  
-Hold it right there. There's one thing that I want to do first, though, and that is I mentioned at the head of the program tonight that scientists had recorded the sound of the Earth breaking apart, and I've got it. Thank you. As Derrel was telling us about what happened to him, I emailed it to myself, ripped it off on a CD, and I've got it right here. Now these are microphones used to detect nuclear devices, breaking treaties-you know that kind of thing. Normally, it's dead quiet, and indeed, in this recording, that's the way it starts off, dead quiet. And then I hope your speakers-you're going to have to turn up your radio. I hope your speakers are going to be able to reproduce this properly because it's at a very low frequency, not generally conducive to playing on broadcast radio. But who cares? I'm going to play it anyway. And first, you have relative silence. You can hear a gathering. I'm just going to let this go. If you've got good speakers, you're going to be able to hear this. If not, I don't know. But here comes the 9.3 tsunami earthquake that produced the tsunami. And obviously, this goes on for almost eight minutes. That's the Earth ripping, the sound of the Earth tearing, a big part of the Earth itself tearing. Just thought I'd pass that along. I mean, can you imagine the scientists who started hearing this? Obviously, these sounds that you're now hearing are alarms going off. Those are audible alarms of some sort going off, and some guy must have sat there with a headphone, saying, " Hey, boss, someone just lit off 500 megatons somewhere on Earth," and then saying, " No, wait, it's bigger. Oh, wait, this is really something horrible." Can you imagine? Once again, Derrel Sims. Derrel, welcome back.
+Hold it right there. There's one thing that I want to do first, though, and that is I mentioned at the head of the program tonight that scientists had recorded the sound of the Earth breaking apart, and I've got it. Thank you. As Derrel was telling us about what happened to him, I emailed it to myself, ripped it off on a CD, and I've got it right here. Now these are microphones used to detect nuclear devices, breaking treaties-you know that kind of thing. Normally, it's dead quiet, and indeed, in this recording, that's the way it starts off, dead quiet. And then I hope your speakers-you're going to have to turn up your radio. I hope your speakers are going to be able to reproduce this properly because it's at a very low frequency, not generally conducive to playing on broadcast radio. But who cares? I'm going to play it anyway. And first, you have relative silence. You can hear a gathering. I'm just going to let this go. If you've got good speakers, you're going to be able to hear this. If not, I don't know. But here comes the 9.3 tsunami earthquake that produced the tsunami. And obviously, this goes on for almost eight minutes. That's the Earth ripping, the sound of the Earth tearing, a big part of the Earth itself tearing. Just thought I'd pass that along. I mean, can you imagine the scientists who started hearing this? Obviously, these sounds that you're now hearing are alarms going off. Those are audible alarms of some sort going off, and some guy must have sat there with a headphone, saying, "Hey, boss, someone just lit off 500 megatons somewhere on Earth," and then saying, "No, wait, it's bigger. Oh, wait, this is really something horrible." Can you imagine? Once again, Derrel Sims. Derrel, welcome back.
 
 [00:59:22] Derrel Sims:  
 Thank you, Art.
@@ -812,7 +812,7 @@ I was that was curious that because when I was waiting, I heard that entire-
 That's because I-
 
 [00:59:30] Derrel Sims:  
-And I wondered what in the world, and you weren't on, and I was hearing every bit of that, and I went, " What in the world?"
+And I wondered what in the world, and you weren't on, and I was hearing every bit of that, and I went, "What in the world?"
 
 [00:59:36] Art Bell:  
 Yeah, that was me making sure it worked after I burned the CD. Incredible. All right, and so is what happened to you, Derrel. I have a doctor that I interview that I'm, I know that you know who removes implants. I have others who claim they have implants, and now you met this other fellow who had an implant inserted, obviously, the very same way you did, or close to it. Do you have any idea? Since you've had it, since your friend that you've now met has had it, has it done anything you're aware of?
@@ -848,7 +848,7 @@ What he found in an object in a man's hand in Italy was that the individual he s
 Good?
 
 [01:02:18] Derrel Sims:  
-Good for him, and that in that respect. And I asked the question. I said, " Doctor, I said, and I'm not trying to be negative here. I'm just, I said, I'm going to put my police hat on here. I used to be a cop, and I worked in intelligence community for two years in the Central Intelligence Agency." So-
+Good for him, and that in that respect. And I asked the question. I said, "Doctor, I said, and I'm not trying to be negative here. I'm just, I said, I'm going to put my police hat on here. I used to be a cop, and I worked in intelligence community for two years in the Central Intelligence Agency." So-
 
 [01:02:32] Art Bell:  
 You did?
@@ -884,7 +884,7 @@ You-
 I guess I can see that, but again, going back to this doctor, he found he they did an MRI and they found this object. Was there any way to describe it? A bit you said a BB.
 
 [01:03:57] Derrel Sims:  
-It was a little ball like object in the individual's hand. And another thing he found was that there were certain times that many of the abductees. We correlated a lot of our information as well, and some of the things we came up with that the specific times, three o'clock in the morning and other times, specifically that abductees report most of their events occurring, not all of them certainly, because some of them are daylight events, as some of mine were when I was hunting, but some of these times, these people are extremely susceptible based on their sleep patterns. Of course, now your debunkers are going to come after that and say, " Well, it's because it's sleep paralysis." Well, anybody that has half a brain knows about sleep paralysis and can figure that out. In fact, one of the parts in our book, a surgical nurse is writing with me, and Pat goes into great detail since she's also a surgical patient of sleep paralysis and other altered states from various kinds of anesthesia drugs and so on, and what they do and what they produce. So it's going to be quite an interesting read from that point of view because she goes into every.
+It was a little ball like object in the individual's hand. And another thing he found was that there were certain times that many of the abductees. We correlated a lot of our information as well, and some of the things we came up with that the specific times, three o'clock in the morning and other times, specifically that abductees report most of their events occurring, not all of them certainly, because some of them are daylight events, as some of mine were when I was hunting, but some of these times, these people are extremely susceptible based on their sleep patterns. Of course, now your debunkers are going to come after that and say, "Well, it's because it's sleep paralysis." Well, anybody that has half a brain knows about sleep paralysis and can figure that out. In fact, one of the parts in our book, a surgical nurse is writing with me, and Pat goes into great detail since she's also a surgical patient of sleep paralysis and other altered states from various kinds of anesthesia drugs and so on, and what they do and what they produce. So it's going to be quite an interesting read from that point of view because she goes into every.
 
 [01:05:13] Art Bell:  
 Well, look, the fact that there's an implant in somebody-that's about enough for me. I've had them described in various ways by a surgeon who's actually cut into them, and they're covered by some sort of web-like material that is really strange and resists even the very sharpest scalpels. And then, sort of, after a while, after it's out, if they can get it, disintegrates. And so, you know, I've heard a lot about this. I mean, there is something to it. Something is being put in people.
@@ -950,7 +950,7 @@ That made no sense whatsoever.
 Any indication from those who studied it of any machine-like or functional nature?
 
 [01:08:05] Derrel Sims:  
-No. As a matter of fact, let me back up just a little bit to set the stage a little better for the audience. In 1994, I was invited to speak to 250 surgeons at John Muir Medical Hospital. The subject was medical complications of alleged human alien contact. Now, this is a continuing education program for surgeons, and here I come in with this presentation, and they're literally, literally stunned at what the presentation is, and they're stunned that there's medical evidence, and they're amazed that I'm not. I told them I'm not here to convince you of this, the entities that do this stuff. I'm simply asking you to, but really, I want you to prove me wrong. That's what I'm here for, and here's how you prove me wrong. And I told them when these people start coming in, and I brought two abductees who had medical anomalies with on them, and they gave their testimony, and I told the surgeons, I said, " Listen, if you'll start checking these lumps, bumps, scars, and different things these people come in with, what you're going to find is some of these people are going to have nerve cells that are not native to that part of the body in this place. What you're looking for, most of the time, to see if it's benign or it's you know it might be cancerous. That's pretty much all you're looking for. Please start analyzing these things closer, and you'll if they're really alien in origin. I said, here's what you're going to find. I said, so prove me wrong. Here are the points. First of all, you'll find that there'll be no technology, no discernible technology whatsoever, none. That's the first thing. It's going to stun everybody about these implants when they're first removed. Second, we're going to find that nerve cells are not going to be are going to be present that are not native to that part of the body."
+No. As a matter of fact, let me back up just a little bit to set the stage a little better for the audience. In 1994, I was invited to speak to 250 surgeons at John Muir Medical Hospital. The subject was medical complications of alleged human alien contact. Now, this is a continuing education program for surgeons, and here I come in with this presentation, and they're literally, literally stunned at what the presentation is, and they're stunned that there's medical evidence, and they're amazed that I'm not. I told them I'm not here to convince you of this, the entities that do this stuff. I'm simply asking you to, but really, I want you to prove me wrong. That's what I'm here for, and here's how you prove me wrong. And I told them when these people start coming in, and I brought two abductees who had medical anomalies with on them, and they gave their testimony, and I told the surgeons, I said, "Listen, if you'll start checking these lumps, bumps, scars, and different things these people come in with, what you're going to find is some of these people are going to have nerve cells that are not native to that part of the body in this place. What you're looking for, most of the time, to see if it's benign or it's you know it might be cancerous. That's pretty much all you're looking for. Please start analyzing these things closer, and you'll if they're really alien in origin. I said, here's what you're going to find. I said, so prove me wrong. Here are the points. First of all, you'll find that there'll be no technology, no discernible technology whatsoever, none. That's the first thing. It's going to stun everybody about these implants when they're first removed. Second, we're going to find that nerve cells are not going to be are going to be present that are not native to that part of the body."
 
 [01:09:55] Art Bell:  
 Right.
@@ -968,19 +968,19 @@ Well, after in the first set of surgeries that were public, and I had already do
 Yes.
 
 [01:10:44] Derrel Sims:  
-And what we found was those statements. In fact, the two surgeons that were involved in this called me at 11 o'clock that night and said, " You're not going to believe what we found." I said, " I bet I do." They said, " No signs of inflammatory response like you predicted." To those surgeons, wrong nerve cells present, no discernible technology. We don't even know what the thing is. And they're of course just stunned. And I said, " They said, ' Well, how in the world did you? Could you possibly know?'" And I said, " Well, you're not going to like the answer." And they said, " What's that?" I said, " I was there, twelve years old, 1960, in Alamogordo, New Mexico. I got the same procedure." I said, " I know what happens to these people. I was there. I don't have to research it. I was present. I am an eyewitness."
+And what we found was those statements. In fact, the two surgeons that were involved in this called me at 11 o'clock that night and said, "You're not going to believe what we found." I said, "I bet I do." They said, "No signs of inflammatory response like you predicted." To those surgeons, wrong nerve cells present, no discernible technology. We don't even know what the thing is. And they're of course just stunned. And I said, "They said, ' Well, how in the world did you? Could you possibly know?'" And I said, "Well, you're not going to like the answer." And they said, "What's that?" I said, "I was there, twelve years old, 1960, in Alamogordo, New Mexico. I got the same procedure." I said, "I know what happens to these people. I was there. I don't have to research it. I was present. I am an eyewitness."
 
 [01:11:32] Art Bell:  
 All right, so you got all this confirmed, and that's a lot to have confirmed: meteoric in origin, not of this earth, in other words, and removed from a human body. And you called it. So now what?
 
 [01:11:46] Derrel Sims:  
-Well, we also thought. I also decided that there were other things we need to be looking for too. And this was 1992, and I. We had a lady who was in Houston, Texas, who was a millionaire, and of course she said, " You don't understand. I'm a we're quite well-to-do, and we don't have these kind of problems. You know, we don't have time for it, and we don't have we just don't have these kind of problems."
+Well, we also thought. I also decided that there were other things we need to be looking for too. And this was 1992, and I. We had a lady who was in Houston, Texas, who was a millionaire, and of course she said, "You don't understand. I'm a we're quite well-to-do, and we don't have these kind of problems. You know, we don't have time for it, and we don't have we just don't have these kind of problems."
 
 [01:12:14] Art Bell:  
 I see. We're above them.
 
 [01:12:15] Derrel Sims:  
-I said, " Yes, ma'am. I understand the problem, but here you are, and here I am, and here you are with your therapist because you have severe headaches, so severe that they have to take you away in an ambulance when you start talking about this UFO thing. Why do you suppose that might be? Well, anyway, long story short is I pulled out a black light and said, ' Do you mind if I check you with this?'" And she said, " Of course." Had another investigator there and her psychotherapist, and she said, " Well, not at all. Go ahead." And I said I just want to look at your exposed skin.
+I said, "Yes, ma'am. I understand the problem, but here you are, and here I am, and here you are with your therapist because you have severe headaches, so severe that they have to take you away in an ambulance when you start talking about this UFO thing. Why do you suppose that might be? Well, anyway, long story short is I pulled out a black light and said, ' Do you mind if I check you with this?'" And she said, "Of course." Had another investigator there and her psychotherapist, and she said, "Well, not at all. Go ahead." And I said I just want to look at your exposed skin.
 
 [01:12:47] Art Bell:  
 And what does a black light tell you?
@@ -1004,7 +1004,7 @@ Exactly, and it was on the inside of her arm in brilliant blue. And she now.
 How did you even have the? How did you anticipate that you would find that? How did you know you would find that? What prior research had you done indicating?
 
 [01:13:35] Derrel Sims:  
-I had to go back to and my the surgical nurse asked me the same question. She says I said I'm just stunned. I have to answer ask this question. She says, " How do you come up with these flashes of intuition?"
+I had to go back to and my the surgical nurse asked me the same question. She says I said I'm just stunned. I have to answer ask this question. She says, "How do you come up with these flashes of intuition?"
 
 [01:13:50] Art Bell:  
 Yes.
@@ -1064,10 +1064,10 @@ According to a DSP satellite specialist, who they use infrared, ultraviolet, and
 Right.
 
 [01:15:24] Derrel Sims:  
-When he met me in Los Angeles, he said, " I've got the biggest question in the world." He said, " How in the world could you possibly think that?" And I said, " Because that's how they see."
+When he met me in Los Angeles, he said, "I've got the biggest question in the world." He said, "How in the world could you possibly think that?" And I said, "Because that's how they see."
 
 [01:15:46] Art Bell:  
-Incidentally, just a quick note: a number of people have Fast Blasted to say, " You know, that's not the right recording you're playing of the Earth tearing." Yes, it is. The recording I have is identical to the ones that others have sent. It's a rolling thunder, I guess would be described, kind of a rolling thunder, a horrible sound, and that is indeed there, along with the beeping. Now, my recording is one of the ones that came directly from the folks that did this, and I caught the alarms going off with it, so that's what you're hearing. But the fact that the rolling didn't come through to everybody, it did to some. You know, as I go through it, it's about fifty-fifty. If your receiver didn't have a good bass response, you're not going to be able to hear it, but it was clearly there along with the alarm sound. Some have a recording of just the, I guess, the rolling thunder sound alone, and that's fine. But for some people with small radios, you know, small speaker systems, it's just not going to come through. So it was definitely there in spades, but you just couldn't hear it. Now, once again, with regard to Derrel Sims, Derrel, that's how I feel about it. You know, I mean, people telling stories, interesting, even fascinating, but stories. When you get down to, we've pulled this from somebody's body, we've had it tested, and it's not of Earth origin. Then you've placed your hand on something that's definitely a notch above in the proof category.
+Incidentally, just a quick note: a number of people have Fast Blasted to say, "You know, that's not the right recording you're playing of the Earth tearing." Yes, it is. The recording I have is identical to the ones that others have sent. It's a rolling thunder, I guess would be described, kind of a rolling thunder, a horrible sound, and that is indeed there, along with the beeping. Now, my recording is one of the ones that came directly from the folks that did this, and I caught the alarms going off with it, so that's what you're hearing. But the fact that the rolling didn't come through to everybody, it did to some. You know, as I go through it, it's about fifty-fifty. If your receiver didn't have a good bass response, you're not going to be able to hear it, but it was clearly there along with the alarm sound. Some have a recording of just the, I guess, the rolling thunder sound alone, and that's fine. But for some people with small radios, you know, small speaker systems, it's just not going to come through. So it was definitely there in spades, but you just couldn't hear it. Now, once again, with regard to Derrel Sims, Derrel, that's how I feel about it. You know, I mean, people telling stories, interesting, even fascinating, but stories. When you get down to, we've pulled this from somebody's body, we've had it tested, and it's not of Earth origin. Then you've placed your hand on something that's definitely a notch above in the proof category.
 
 [01:17:17] Derrel Sims:  
 I think that's what it's all about. At some point, Art, we have to get away from just the stories. And since I've traveled worldwide and got over a thousand cases worldwide, you have to. You're obviously the events are real. You're going to come up with certain things, features that work. Number one, traits or things that occur to abductees that are consistent worldwide in any language, whether they even where they live out in the bush of Brazil, it doesn't make any difference.
@@ -1088,7 +1088,7 @@ Fascinating.
 Tell me.
 
 [01:18:21] Derrel Sims:  
-I was at a conference in the United States, and a lady came up to me, and about ten o'clock at night, Budd Hopkins and I were all going to several of us were going to dinner, and this elderly lady said, " Mr. Sims, would you work with me? I've been waiting to see you for a long time." And I said, " Well, young lady, we're going to go eat, and this is a previous arranged meeting and all that, and I'll tell you what: if you're here when I get back, if you fill these forms out, I'll be glad to work with you."
+I was at a conference in the United States, and a lady came up to me, and about ten o'clock at night, Budd Hopkins and I were all going to several of us were going to dinner, and this elderly lady said, "Mr. Sims, would you work with me? I've been waiting to see you for a long time." And I said, "Well, young lady, we're going to go eat, and this is a previous arranged meeting and all that, and I'll tell you what: if you're here when I get back, if you fill these forms out, I'll be glad to work with you."
 
 [01:18:49] Art Bell:  
 But you were having dinner with
@@ -1112,13 +1112,13 @@ So she, I came back about eleven o'clock, and lovely lady was standing there wit
 What are these standard abduction?
 
 [01:19:12] Derrel Sims:  
-They're abduction forms that we put together Dale Musser and myself in 1992. We had them finalized, and they have become a standard in some circles. Quite effective for eliciting information. So we went to my room and we sat down and talked. She says, " I am a retired surgical nurse," and she says, " So I have, I know a lot about what I'm going to be telling you about." And I said, " Very good." I said, " I prefer professional if I can get that."
+They're abduction forms that we put together Dale Musser and myself in 1992. We had them finalized, and they have become a standard in some circles. Quite effective for eliciting information. So we went to my room and we sat down and talked. She says, "I am a retired surgical nurse," and she says, "So I have, I know a lot about what I'm going to be telling you about." And I said, "Very good." I said, "I prefer professional if I can get that."
 
 [01:19:43] Art Bell:  
 Of course.
 
 [01:19:43] Derrel Sims:  
-And so, what's your story? And she said, " Well, she said I've been to a hypnotist, and we get all the way up to an event where I everything gets real foggy, and I see two there are two entities. I can remember this even consciously. So there's like there's someone in the room, two people in the room, and I can't figure out what they're doing there. And then I'm just completely blocked. I can't figure anything out." She said, " Can you help me?" And I said, " Yes, I can." And she says, " Why couldn't the hypnotist get this information?" I said, " Because your story is real," I said, "and I'm going to find that out real quick here. You're going to find out that the entity has placed a block inside your memory." And she said, " Why would they do that?" And I said, " Well, I really don't want to discuss all that with you. Let's find out first of all if you even have a real event or not." I said, " You know, we don't know that yet." And she said, " Well, the event is so severe that I divorced my husband over it." So she said, " This is not something I took lightly." And I said, " Why would you divorce your husband over this event?" She said, " We had decided not to have sex during this time years ago, in the time of Betty and Barney Hill."
+And so, what's your story? And she said, "Well, she said I've been to a hypnotist, and we get all the way up to an event where I everything gets real foggy, and I see two there are two entities. I can remember this even consciously. So there's like there's someone in the room, two people in the room, and I can't figure out what they're doing there. And then I'm just completely blocked. I can't figure anything out." She said, "Can you help me?" And I said, "Yes, I can." And she says, "Why couldn't the hypnotist get this information?" I said, "Because your story is real," I said, "and I'm going to find that out real quick here. You're going to find out that the entity has placed a block inside your memory." And she said, "Why would they do that?" And I said, "Well, I really don't want to discuss all that with you. Let's find out first of all if you even have a real event or not." I said, "You know, we don't know that yet." And she said, "Well, the event is so severe that I divorced my husband over it." So she said, "This is not something I took lightly." And I said, "Why would you divorce your husband over this event?" She said, "We had decided not to have sex during this time years ago, in the time of Betty and Barney Hill."
 
 [01:20:58] Art Bell:  
 Yes.
@@ -1136,7 +1136,7 @@ She was not going to have a pregnancy. She wanted to finish up the end of her wo
 But unexpectedly, obviously, she-
 
 [01:21:30] Derrel Sims:  
-Wakes up in the middle of the night here, and there's semen all over her stomach, and she's- her husband's sound asleep, and she wakes up and just slaps him silly, and he thinks she's completely insane, and she says, you know, you're. She says all kinds of expletives about what happened to her, and she there's no other explanation, of course, than him. And he doesn't have a clue what in the world's going on. Well, he denied it, and she accused him of it, and basically they're both telling the truth. Neither one of them know the whole story, and they divorced over it. And so I kind of butted in. I said, " Now wait a minute. What happened next?" She said, " Well, I became pregnant." I said, " Well, now wait, wait, wait. You're saying that you woke up with semen all over your stomach. Two people are in the room. You don't know short people, and you can't describe them. And your husband's sound asleep. You divorced him over this matter?" She says yes.
+Wakes up in the middle of the night here, and there's semen all over her stomach, and she's- her husband's sound asleep, and she wakes up and just slaps him silly, and he thinks she's completely insane, and she says, you know, you're. She says all kinds of expletives about what happened to her, and she there's no other explanation, of course, than him. And he doesn't have a clue what in the world's going on. Well, he denied it, and she accused him of it, and basically they're both telling the truth. Neither one of them know the whole story, and they divorced over it. And so I kind of butted in. I said, "Now wait a minute. What happened next?" She said, "Well, I became pregnant." I said, "Well, now wait, wait, wait. You're saying that you woke up with semen all over your stomach. Two people are in the room. You don't know short people, and you can't describe them. And your husband's sound asleep. You divorced him over this matter?" She says yes.
 
 [01:22:32] Art Bell:  
 So that's the part I don't get. She divorced him, or he divorced her?
@@ -1154,13 +1154,13 @@ Well, it she couldn't put together the idea. First of all, there anything? These
 True enough.
 
 [01:22:57] Derrel Sims:  
-This can't happen. So it was him. It had to be. So she said, " I." She said, " Well, I became pregnant. What do you think?" And I said-
+This can't happen. So it was him. It had to be. So she said, " I." She said, "Well, I became pregnant. What do you think?" And I said-
 
 [01:23:08] Art Bell:  
 I think we guys always get the raw deals, is what I think.
 
 [01:23:09] Derrel Sims:  
-I said, " So you-" Then the fetus disappeared in the first trimester. Disappeared, and she looked at me puzzled and said, " Why are you saying that?" I said, " Why don't I?"
+I said, "So you-" Then the fetus disappeared in the first trimester. Disappeared, and she looked at me puzzled and said, "Why are you saying that?" I said, "Why don't I?"
 
 [01:23:20] Art Bell:  
 You made the guess that it disappeared.
@@ -1178,25 +1178,25 @@ And she says she's puzzled because she doesn't know. She is not in the UFO anyth
 Right.
 
 [01:23:35] Derrel Sims:  
-And I said, " Well, I'm just going to shut up and let you tell your story."
+And I said, "Well, I'm just going to shut up and let you tell your story."
 
 [01:23:38] Art Bell:  
 Okay.
 
 [01:23:38] Derrel Sims:  
-And she said, " Okay." She said, " No." She said, " I said that." Well, no. Then the fetus disappeared in the second trimester, which is real unusual. She says, " Why are you saying these things?" She said, " No, I had a full term pregnancy."
+And she said, "Okay." She said, "No." She said, "I said that." Well, no. Then the fetus disappeared in the second trimester, which is real unusual. She says, "Why are you saying these things?" She said, "No, I had a full term pregnancy."
 
 [01:23:56] Art Bell:  
 Oh.
 
 [01:23:57] Derrel Sims:  
-I said, " What? What? Whoa! Stop the bus!"
+I said, "What? What? Whoa! Stop the bus!"
 
 [01:24:00] Art Bell:  
 Right?
 
 [01:24:00] Derrel Sims:  
-Are you telling me, claiming that you have a full term pregnancy due to what may have been some type of artificial insemination? She said yes. And she said, " Now, Mister Sims, I told you I was a surgical nurse, and I'm not somebody who just walks in here with some wild story. I've been a surgical nurse for 35 years, and I've seen about everything."
+Are you telling me, claiming that you have a full term pregnancy due to what may have been some type of artificial insemination? She said yes. And she said, "Now, Mister Sims, I told you I was a surgical nurse, and I'm not somebody who just walks in here with some wild story. I've been a surgical nurse for 35 years, and I've seen about everything."
 
 [01:24:21] Art Bell:  
 Well, Derrel, it is a pretty wild story. Let me. Can I ask a question?
@@ -1214,7 +1214,7 @@ My first question to her was: There anything unusual about the birth of your chi
 Huh?
 
 [01:24:36] Derrel Sims:  
-She said, " I don't know how to describe this any other way." I said, "Just tell me in your own words." She said, " My son looked like a human grasshopper when he was born."
+She said, "I don't know how to describe this any other way." I said, "Just tell me in your own words." She said, "My son looked like a human grasshopper when he was born."
 
 [01:24:46] Art Bell:  
 Huh? Sorry. A human grasshopper?
@@ -1232,13 +1232,13 @@ She did have some photographs. They were not really clear enough that I got any 
 And where now was little grasshopper?
 
 [01:25:23] Derrel Sims:  
-Well, I asked her. I said, " Is he okay?" She said, " Yeah, he's perfectly normal now." And I said, " Has he had a troubled childhood?" And she said, " You have no idea." And I said, " Well, would your son be available for some type of DNA test?"
+Well, I asked her. I said, "Is he okay?" She said, "Yeah, he's perfectly normal now." And I said, "Has he had a troubled childhood?" And she said, "You have no idea." And I said, "Well, would your son be available for some type of DNA test?"
 
 [01:25:39] Art Bell:  
 Indeed.
 
 [01:25:40] Derrel Sims:  
-And she said, " I don't think there would be a problem." Well, I already have hair samples currently, and the next thing we'll do is get a swab inside the mouth and send it off.
+And she said, "I don't think there would be a problem." Well, I already have hair samples currently, and the next thing we'll do is get a swab inside the mouth and send it off.
 
 [01:25:49] Art Bell:  
 Oh, so you haven't done that yet?
@@ -1250,7 +1250,7 @@ We're fixing to do that.
 Oh my goodness!
 
 [01:25:52] Derrel Sims:  
-She says, " Well, now wait a minute." She said, " What do you think we'll find?" And I said, " Well, let me work with you a bit. Let me first of all see if there's-I think there's anything to your story."
+She says, "Well, now wait a minute." She said, "What do you think we'll find?" And I said, "Well, let me work with you a bit. Let me first of all see if there's-I think there's anything to your story."
 
 [01:26:04] Art Bell:  
 Retro question-
@@ -1262,7 +1262,7 @@ Beyond that.
 Retro question, Derrel. Why had there not been a test with regard to paternity for support of Little Grasshopper?
 
 [01:26:16] Derrel Sims:  
-First of all, she's divorced from her husband, and it's the strangest thing with many abductees. They never ever. It's almost as if these people are told not to look or not to look for evidence. That's one of the reasons it's difficult to get abductees to even come forward with evidence. And I've done this in support groups and asked people, " How many of you people ever feel like you've had a medical procedure of some kind by these entities?" Almost every hand will go up. How many of you people will go down and get an X ray for me tomorrow, or this week, or this month? And all hands will go down.
+First of all, she's divorced from her husband, and it's the strangest thing with many abductees. They never ever. It's almost as if these people are told not to look or not to look for evidence. That's one of the reasons it's difficult to get abductees to even come forward with evidence. And I've done this in support groups and asked people, "How many of you people ever feel like you've had a medical procedure of some kind by these entities?" Almost every hand will go up. How many of you people will go down and get an X ray for me tomorrow, or this week, or this month? And all hands will go down.
 
 [01:26:49] Art Bell:  
 Why do you think they won't do it?
@@ -1292,7 +1292,7 @@ Would not be hired probably or taken into the company under that range. So I fou
 What, if I might ask, did you do for the CIA?
 
 [01:28:07] Derrel Sims:  
-I was a I was it was called sheep dipping. Sheep dipping is a process where the Central Intelligence Agency goes in and takes military people, and I volunteered during the Vietnam War for that effort, and I had been I was at Fort Gordon at Military Police School, and while there, about seventy of us were asked to go to a special building, and we had no idea why we had been picked or chosen or anything. We had no idea that they that we'd all been looked at long before, and when we got we were sent to this building, and they were asked. We asked. There were three people there, and asked us a lot of questions, and they pretty much cleaned out the room with the exception of about twenty people, and I was one of the ones that was left. And they asked all kinds of questions after that, and then they singled us out and interviewed us, and I kept asking questions. Said, " Wait a minute, I want to. I need to know some questions. Why are you guys all dressed in suits? Are you military?" They said, " Yes." I said, " Are you CID?" That means Criminal Investigation Division and military police, which these guys dressed in suits, they're our detectives. I'm in military police school, but that doesn't mean you don't know about military police. I said, " Sir, are you CID?" and they said, " No." Then why are you out of uniform, sir? He said, " I can't tell you that." Well, unbeknownst to us, these are military liaison. They're the sheep dippers. They're basically the people who go into the military and pick out what they want for their particular projects, for their covert operation projects.
+I was a I was it was called sheep dipping. Sheep dipping is a process where the Central Intelligence Agency goes in and takes military people, and I volunteered during the Vietnam War for that effort, and I had been I was at Fort Gordon at Military Police School, and while there, about seventy of us were asked to go to a special building, and we had no idea why we had been picked or chosen or anything. We had no idea that they that we'd all been looked at long before, and when we got we were sent to this building, and they were asked. We asked. There were three people there, and asked us a lot of questions, and they pretty much cleaned out the room with the exception of about twenty people, and I was one of the ones that was left. And they asked all kinds of questions after that, and then they singled us out and interviewed us, and I kept asking questions. Said, "Wait a minute, I want to. I need to know some questions. Why are you guys all dressed in suits? Are you military?" They said, "Yes." I said, "Are you CID?" That means Criminal Investigation Division and military police, which these guys dressed in suits, they're our detectives. I'm in military police school, but that doesn't mean you don't know about military police. I said, "Sir, are you CID?" and they said, "No." Then why are you out of uniform, sir? He said, "I can't tell you that." Well, unbeknownst to us, these are military liaison. They're the sheep dippers. They're basically the people who go into the military and pick out what they want for their particular projects, for their covert operation projects.
 
 [01:29:47] Art Bell:  
 All right, let me try again. What were you doing for the CIA?
@@ -1514,7 +1514,7 @@ I don't know. I don't have a handle on this business of what it is that they are
 Inseminating people.
 
 [01:39:18] Derrel Sims:  
-Artificial insemination. Apparently, this takes place. Betty and Barney Hill. They reported it. This lady, this surgical nurse, she reported it. There again, as I told her, I said the what we're going to. I said eventually, I think what we're going to find, and I said I'm going to. After her case was over, I told her I said, " What I think we're going to find is if your story is true." And I said, " And I still don't know it is or isn't, but if it is true, what we're going to find is that your husband is not the daddy, but then that's not going to surprise anybody really. They're just going to say you slept with someone." She's a very moral lady. She would take that very personally if someone said that to her face. She'd probably slap you. The second thing I said I think we're going to find with some of these ladies, if their pregnancy comes to term, is that the mother is probably not going to be the mommy.
+Artificial insemination. Apparently, this takes place. Betty and Barney Hill. They reported it. This lady, this surgical nurse, she reported it. There again, as I told her, I said the what we're going to. I said eventually, I think what we're going to find, and I said I'm going to. After her case was over, I told her I said, "What I think we're going to find is if your story is true." And I said, "And I still don't know it is or isn't, but if it is true, what we're going to find is that your husband is not the daddy, but then that's not going to surprise anybody really. They're just going to say you slept with someone." She's a very moral lady. She would take that very personally if someone said that to her face. She'd probably slap you. The second thing I said I think we're going to find with some of these ladies, if their pregnancy comes to term, is that the mother is probably not going to be the mommy.
 
 [01:40:08] Art Bell:  
 Is the DNA going to reveal itself to be in any way non-human or beginning to be non-human in some manner?
@@ -1604,7 +1604,7 @@ They describe everything exactly.
 I have talked to other guests. One comes to mind from the Bay Area some years ago, who said that they're all over the place. They're grown adults. You pass them on the street, you don't know it. There are a lot of in quotes, "them," here. Do you believe that?
 
 [01:44:37] Derrel Sims:  
-I again, I don't have any. I do not have any. I have the stories of that, but I don't have. I've never met any of them, so to speak. I definitely have abductees who are as credible, and I guarantee you, you would be glad to have them on a. I mean, they're people in the medical field. Some of them doctors. I mean, one of them is in the Who's Who of Houston for doctors and abductees. I've got the three abductees that are NASA scientists. I mean, which of these people do you not like? So these are credible, decent people, and it's not that you have to be a doctor or anything to be credible, anyway. People are just they just because someone sees something, hears something, or feels something that others, most others, have not experienced, doesn't make them a liar. As Travis Walton says, " Absence of evidence isn't evidence of absence." You know, it's just not true.
+I again, I don't have any. I do not have any. I have the stories of that, but I don't have. I've never met any of them, so to speak. I definitely have abductees who are as credible, and I guarantee you, you would be glad to have them on a. I mean, they're people in the medical field. Some of them doctors. I mean, one of them is in the Who's Who of Houston for doctors and abductees. I've got the three abductees that are NASA scientists. I mean, which of these people do you not like? So these are credible, decent people, and it's not that you have to be a doctor or anything to be credible, anyway. People are just they just because someone sees something, hears something, or feels something that others, most others, have not experienced, doesn't make them a liar. As Travis Walton says, "Absence of evidence isn't evidence of absence." You know, it's just not true.
 
 [01:45:33] Art Bell:  
 Travis Walton is absolutely, I think, in my mind, the best case that I ever heard about. I, as you know, I interviewed him at great length several times, and the story never screwed up. The story was right on from everybody involved. It wasn't just one witness; it was many witnesses, as you know.
@@ -1838,13 +1838,13 @@ That's it. Then you get brought to a guy in most cases that looks similar to him
 And they take you to Father Pentium.
 
 [01:56:24] Derrel Sims:  
-They pretty much, and he's often referred to by many abductees as the doctor or the guy that's going to do the exam on you and take care of you or whatever's going to happen. Then you may encounter a mantis-like being. You may encounter a human-type being, and others. In that, but what I think the UFO people, the UFO community in general, has missed, and there again, I could be wrong here, but this is just my perception after 38 years looking at this thing. My thinking is that there are several tiers of this, and the reason I say that is because in my last event, the guys that showed up were not the guys that showed up in the first event or in the other events for 13 years. And this was-I had a group full of people up at in Tampa, Florida. The room was full of engineers and pretty educated people. One individual sitting that room was worth $52 million that I knew about. And they asked a number of questions about my experiences, and I said, " Well, most of you people sitting in this room are think they came here to save the planet." And I said, " That's not my view. So you probably won't want to hear my view." And they said, " We really do."
+They pretty much, and he's often referred to by many abductees as the doctor or the guy that's going to do the exam on you and take care of you or whatever's going to happen. Then you may encounter a mantis-like being. You may encounter a human-type being, and others. In that, but what I think the UFO people, the UFO community in general, has missed, and there again, I could be wrong here, but this is just my perception after 38 years looking at this thing. My thinking is that there are several tiers of this, and the reason I say that is because in my last event, the guys that showed up were not the guys that showed up in the first event or in the other events for 13 years. And this was-I had a group full of people up at in Tampa, Florida. The room was full of engineers and pretty educated people. One individual sitting that room was worth $52 million that I knew about. And they asked a number of questions about my experiences, and I said, "Well, most of you people sitting in this room are think they came here to save the planet." And I said, "That's not my view. So you probably won't want to hear my view." And they said, "We really do."
 
 [01:57:37] Art Bell:  
 I want to hear your view.
 
 [01:57:38] Derrel Sims:  
-I said, " Well, my in my last experience, I said I've never described the entities because I want people to describe them for me, because if you can't describe them accurately, then you simply weren't there. It's just as simple. And I've had eight people be able to answer that question."
+I said, "Well, my in my last experience, I said I've never described the entities because I want people to describe them for me, because if you can't describe them accurately, then you simply weren't there. It's just as simple. And I've had eight people be able to answer that question."
 
 [01:57:54] Art Bell:  
 Okay, if they're not here to save the planet, then what are they here for?
@@ -1901,7 +1901,7 @@ So the difference between an abductee and a contactee, one who has grown to enjo
 I can't see the mentality.
 
 [02:00:18] Art Bell:  
-Right. I did ask you earlier a question that you didn't answer. I asked, " How many of this type are there? Do you believe what percentage of total abductees do you think are quite satisfied with their lot?"
+Right. I did ask you earlier a question that you didn't answer. I asked, "How many of this type are there? Do you believe what percentage of total abductees do you think are quite satisfied with their lot?"
 
 [02:00:32] Derrel Sims:  
 I think that about 25 percent to 30 percent of abductees go along with it. They, in my opinion, have got the Stockholm syndrome from the alien that they've literally identified with their captor,
@@ -1910,7 +1910,7 @@ I think that about 25 percent to 30 percent of abductees go along with it. They,
 Right?
 
 [02:00:46] Derrel Sims:  
-I think that's as true as anything in the world. That argument came up between me and Dr. John Mack when I was in Istanbul, Turkey. He said, " What we're finding is vastly different than what you're finding in some respects." He said, " A lot of our experiences are more-they're more of a."
+I think that's as true as anything in the world. That argument came up between me and Dr. John Mack when I was in Istanbul, Turkey. He said, "What we're finding is vastly different than what you're finding in some respects." He said, "A lot of our experiences are more-they're more of a."
 
 [02:01:03] Art Bell:  
 Would you say you have contempt for these people?
@@ -1928,7 +1928,7 @@ Not at all. I think they have.
 It almost sounded like it.
 
 [02:01:17] Derrel Sims:  
-They have. They-they've made a choice that they-they've chosen to accept, and I have to respect that because there are people who actually do have experiences that are not horrific, and they really were not bad. There are other people had horrific experiences, and they simply were instructed, " You won't remember," and they simply didn't. However, when you use memory retrieval techniques with them, you find quite a different story.
+They have. They-they've made a choice that they-they've chosen to accept, and I have to respect that because there are people who actually do have experiences that are not horrific, and they really were not bad. There are other people had horrific experiences, and they simply were instructed, "You won't remember," and they simply didn't. However, when you use memory retrieval techniques with them, you find quite a different story.
 
 [02:01:44] Art Bell:  
 Many people are critical of memory recovery techniques, as I'm sure you're aware. In hypnosis, the power of suggestion, for example, is very strong, and it can easily be misused. With the net effect being, the person is it is actually suggested to them that they had some specific experience.
@@ -1940,7 +1940,7 @@ I agree that that can happen. The fact is that I did a demonstration down in Ven
 Right.
 
 [02:02:29] Derrel Sims:  
-And I hypnotized the hypnotist and did what we what you would refer to as a stage hypnosis. In other words, we had a lot of fun. She had her. I had her to hallucinate all kinds of things, being in a bus and a bumpy ride and all kinds of fun stuff. Everybody's laughing, and then I brought her out of this state and I looked at her and smiled and said, " Tell us about it." She did, and I said, " It was very real, wasn't it?" She said, " Yes." And I said, " Young lady, you didn't go anywhere. We saw you right here. You never. There was no bus. There was no bus driver. There was no rain. There was no heat. Nothing."
+And I hypnotized the hypnotist and did what we what you would refer to as a stage hypnosis. In other words, we had a lot of fun. She had her. I had her to hallucinate all kinds of things, being in a bus and a bumpy ride and all kinds of fun stuff. Everybody's laughing, and then I brought her out of this state and I looked at her and smiled and said, "Tell us about it." She did, and I said, "It was very real, wasn't it?" She said, "Yes." And I said, "Young lady, you didn't go anywhere. We saw you right here. You never. There was no bus. There was no bus driver. There was no rain. There was no heat. Nothing."
 
 [02:03:00] Art Bell:  
 Right?
@@ -2027,7 +2027,7 @@ Oh, that's a very good question.
 It's and it's a very fair question. First of all, I have done hypnotic anesthesia in OR as well as outpatient basis with people. I do do that, but if you're in an area where I am not, I can recommend people hypnotic anesthesia therapists that can work with you.
 
 [02:06:57] Art Bell:  
-Are you saying it's real, Derrel? I've always wondered about that. You can hypnotize a person and say, " Look, they're going. Somebody's going to cut into your flesh, and it's not going to hurt. This will not hurt," and you can so impress them that indeed, as you know, a doctor can begin to open somebody up, and it won't hurt.
+Are you saying it's real, Derrel? I've always wondered about that. You can hypnotize a person and say, "Look, they're going. Somebody's going to cut into your flesh, and it's not going to hurt. This will not hurt," and you can so impress them that indeed, as you know, a doctor can begin to open somebody up, and it won't hurt.
 
 [02:07:23] Derrel Sims:  
 In one of our films, I'm actually doing full hypnotic anesthesia with a lady in California.
@@ -2036,7 +2036,7 @@ In one of our films, I'm actually doing full hypnotic anesthesia with a lady in 
 That could have been a simple yes or no. You can-
 
 [02:07:32] Derrel Sims:  
-Yes. The answer is yes, and the doctor was sitting there freaking out. He said, " I can't believe I'm cutting on this woman with no anesthesia. This has got to be killing me, killing her." And she told me later. She said, " Tell that doctor keep his big mouth shut. I'm not asleep. I heard every word he said."
+Yes. The answer is yes, and the doctor was sitting there freaking out. He said, "I can't believe I'm cutting on this woman with no anesthesia. This has got to be killing me, killing her." And she told me later. She said, "Tell that doctor keep his big mouth shut. I'm not asleep. I heard every word he said."
 
 [02:07:51] Art Bell:  
 That's incredible.
@@ -2090,10 +2090,10 @@ I'm sitting here giggling because abductees are instructed to destroy or get rid
 So you're telling me she probably got rid of it. So she got rid of it herself.
 
 [02:09:39] Derrel Sims:  
-She could have, and not even known what she did. I know one man that had an object that attached to his back, he pulled it off. It was metallic. He was freaked out about it. Threw it in the commode. Flushed the commode. He said, " What in the world have I done?" And he actually jumped in the commode with both hands and tried to get it and retrieve it and lost it. But he said, " I couldn't believe I destroyed my own evidence. Why would I do that?" And I said, " I don't know. Why don't you ask your captors?"
+She could have, and not even known what she did. I know one man that had an object that attached to his back, he pulled it off. It was metallic. He was freaked out about it. Threw it in the commode. Flushed the commode. He said, "What in the world have I done?" And he actually jumped in the commode with both hands and tried to get it and retrieve it and lost it. But he said, "I couldn't believe I destroyed my own evidence. Why would I do that?" And I said, "I don't know. Why don't you ask your captors?"
 
 [02:10:06] Art Bell:  
-I've actually heard that story. Now, when where did I hear that story? Was that from you? No, others. I've heard it from others who do what you do and investigate this sort of thing. That people actually have destroyed their own evidence and then suddenly said, " What the hell did I do that for?"
+I've actually heard that story. Now, when where did I hear that story? Was that from you? No, others. I've heard it from others who do what you do and investigate this sort of thing. That people actually have destroyed their own evidence and then suddenly said, "What the hell did I do that for?"
 
 [02:10:22] Derrel Sims:  
 Exactly. That's why physical evidence in this field is difficult to acquire. It's not that it doesn't exist. You can find fluorescence on these abductees within 24 hours.
@@ -2123,10 +2123,10 @@ Since the little crop circle under her arm, since that moment, how much more flu
 We have found a plethora-
 
 [02:11:23] Art Bell:  
-You know, you've got to absolutely love the internet. Benjamin in Paris, France, says, " Art, we've spoken on several occasions. Please, if you would, Art, refer to the books of Doctor David Jacobs. I've read *Secret Life* and *The Threat*. Mr. Sims would just be more objective in his findings and less emotional. Perhaps he'd be taken more seriously." Well, I don't know about that part of it, but I do want to ask you about The Threat. Doctor Jacobs is one of only a very few people like yourself, Derrel, that I talk to that clearly suggests, you know, the people who think these are all warm fuzzy little creatures ought to probably be themselves examined. I mean, he may not go quite that far, but that they're not necessarily warm and fuzzy. Their intentions toward us are not necessarily good, and that's a very minimal view in ufology.
+You know, you've got to absolutely love the internet. Benjamin in Paris, France, says, "Art, we've spoken on several occasions. Please, if you would, Art, refer to the books of Doctor David Jacobs. I've read *Secret Life* and *The Threat*. Mr. Sims would just be more objective in his findings and less emotional. Perhaps he'd be taken more seriously." Well, I don't know about that part of it, but I do want to ask you about The Threat. Doctor Jacobs is one of only a very few people like yourself, Derrel, that I talk to that clearly suggests, you know, the people who think these are all warm fuzzy little creatures ought to probably be themselves examined. I mean, he may not go quite that far, but that they're not necessarily warm and fuzzy. Their intentions toward us are not necessarily good, and that's a very minimal view in ufology.
 
 [02:12:20] Derrel Sims:  
-First of all, I met Dr. Jacobs in Brasilia when he stood in a line of about fifty people, waited his turn, and whenever he finally got to me to speak after my presentation, he looked at me and said, " Derrel, I am sad to say that I am not familiar with your work." He said, " First of all, I'm stunned that there is physical evidence. I did not know there was that kind of volume of evidence," and he said, " And I just want to apologize that I am not more familiar with your work." That was Doctor Jacobs' statement to me.
+First of all, I met Dr. Jacobs in Brasilia when he stood in a line of about fifty people, waited his turn, and whenever he finally got to me to speak after my presentation, he looked at me and said, "Derrel, I am sad to say that I am not familiar with your work." He said, "First of all, I'm stunned that there is physical evidence. I did not know there was that kind of volume of evidence," and he said, "And I just want to apologize that I am not more familiar with your work." That was Doctor Jacobs' statement to me.
 
 [02:12:52] Art Bell:  
 Yeah, well, that said, it's irrelevant with regard to what I asked about. His main tenet is that these, whatever they are, don't have our best interests in mind, Derrel.
@@ -2246,7 +2246,7 @@ Well, first of all, I don't adhere to the time, the future time thing, and the r
 All right, you have a question for me?
 
 [02:19:24] Caller 10:  
-Yes, your book, " The Coming Global Superstorm," and the subsequent movie made off of it. You've had Zecharia Sitchin on the show many times talking about the Anunnaki and Planet X possibly being Nibiru,
+Yes, your book, "The Coming Global Superstorm," and the subsequent movie made off of it. You've had Zecharia Sitchin on the show many times talking about the Anunnaki and Planet X possibly being Nibiru,
 
 [02:19:40] Art Bell:  
 That's right.

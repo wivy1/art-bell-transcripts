@@ -32,7 +32,7 @@ Yeah, I was pitching this idea, which oddly enough was influenced by George hims
 Oh yes.
 
 [00:05:38] Arnold Leibovit:  
-And and I was very early. I was actually developing that before Alien came out, and I had this project, and one of my friends, Dan O'Bannon, actually who who wrote the Alien movie, and another friend, Jim Danforth, who did the animation for many of the George Pal movies, like Doctor Lao and Seven Faces, Wonderful World of Brothers Grimm, and many others. Said, " Well, why don't you take the project to George Pal?" And I said, " Is George still alive?" You know, I said it was. You know, I couldn't believe, and then so you know, I made an appointment to see him in Beverly Hills, and I he was very kind, and he let me show him the project, and you know, to me, as growing up as a kid, Pal was was bigger than life. The name George Pal to me, I always imagined this big booming voice guy, you know, George Pal.
+And and I was very early. I was actually developing that before Alien came out, and I had this project, and one of my friends, Dan O'Bannon, actually who who wrote the Alien movie, and another friend, Jim Danforth, who did the animation for many of the George Pal movies, like Doctor Lao and Seven Faces, Wonderful World of Brothers Grimm, and many others. Said, "Well, why don't you take the project to George Pal?" And I said, "Is George still alive?" You know, I said it was. You know, I couldn't believe, and then so you know, I made an appointment to see him in Beverly Hills, and I he was very kind, and he let me show him the project, and you know, to me, as growing up as a kid, Pal was was bigger than life. The name George Pal to me, I always imagined this big booming voice guy, you know, George Pal.
 
 [00:06:35] Art Bell:  
 Ah yes.
@@ -50,7 +50,7 @@ Like yeah, I mean he's like this little, you know, you know he was just hello, m
 Yeah, well this is all to help you relax, you know.
 
 [00:07:06] Arnold Leibovit:  
-Exactly, exactly. I was like, oh my god, I can't believe this, and I was so excited, and I just love the guy. He was a sweet, warm fellow, and and so unpretentious, and you just got to know him right away, and and and very much the old school of filmmaking, you know, the old school of film people you read about like Walt Disney and who he was a good friend of, and and then of course the sad part of it is he passed away a couple of years later, and I was stricken terribly by it. And I called up Mrs. Pal and I said I want to do this film about your husband's life, a tribute. I said he was one of the greatest influences in my life and probably in the film industry to people like Steven Spielberg and George Lucas and Gene Roddenberry and James Cameron and just about everybody. George Pal was the guru, and so she said, " Oh, fine, sure, sure." She heard that from a lot of people. Well, about two years later, I showed up on her doorstep with my camera crew, and I said, " Making this film," and she she couldn't believe it, and that's how it started.
+Exactly, exactly. I was like, oh my god, I can't believe this, and I was so excited, and I just love the guy. He was a sweet, warm fellow, and and so unpretentious, and you just got to know him right away, and and and very much the old school of filmmaking, you know, the old school of film people you read about like Walt Disney and who he was a good friend of, and and then of course the sad part of it is he passed away a couple of years later, and I was stricken terribly by it. And I called up Mrs. Pal and I said I want to do this film about your husband's life, a tribute. I said he was one of the greatest influences in my life and probably in the film industry to people like Steven Spielberg and George Lucas and Gene Roddenberry and James Cameron and just about everybody. George Pal was the guru, and so she said, "Oh, fine, sure, sure." She heard that from a lot of people. Well, about two years later, I showed up on her doorstep with my camera crew, and I said, "Making this film," and she she couldn't believe it, and that's how it started.
 
 [00:08:28] Art Bell:  
 I see. So,
@@ -65,7 +65,7 @@ Well, and the influence that movies have on America.
 Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry O'Quinn, wrote a beautiful, touching article after George Pal passed away, calling his effect on films, filmmakers, and audiences a ripple effect. Where he he made the analogy of how Pal influenced not just filmmakers but writers, Ray Bradbury, Robert Bloch, Robert Heinlein, Harlan Ellison. Talked about how Pal influenced the industry, the science of the industry, like astronauts, Gene Roddenberry, and all of these different effects, just the ripple effect. So he really was the father of the science fiction movie.
 
 [00:09:51] Art Bell:  
-But to remake this, to remake something as classic as this, some decision. I should tell you, I had an unsolicited call last night during open line session where somebody said I just got back from seeing the Time Machine. So I asked him, " What do you think?" He said, " Oh, totally excellent." He said, " I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form with the original movie?" He said, " Yes, but with much better special effects." And so he just really gave a total thumbs up last night.
+But to remake this, to remake something as classic as this, some decision. I should tell you, I had an unsolicited call last night during open line session where somebody said I just got back from seeing the Time Machine. So I asked him, "What do you think?" He said, "Oh, totally excellent." He said, "I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form with the original movie?" He said, "Yes, but with much better special effects." And so he just really gave a total thumbs up last night.
 
 [00:10:23] Arnold Leibovit:  
 Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I talked to Mrs. Pal about this at length. We were, we were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
@@ -116,7 +116,7 @@ Yes.
 You know, in the original movie, of course, the dress shop was key. You saw the fashions changing as time went by, and the clothes would rip on and off. And as time went by, it was so neat. And you have used that in the new film,
 
 [00:13:27] Arnold Leibovit:  
-Right? That's right, and and that was something. John Logan, who wrote the script, who was a really a brilliant screenwriter. He did. He was part of Gladiator. He did RKO 281, the HBO film. He's he's actually going to be writing Steven Spielberg's autobiography film of Abraham Lincoln, and which is going to be upcoming down the road. But that was something a lot of people talked to him about. They said, " Now you're going to write it, but don't forget that scene with the dresses." You know. So that was the interesting thing about Pal. Remember, he was a European filmmaker. He came to America, and his sensibilities were very much of that European place. Everything was very, you know, know, charming and and filled with the types of things that we might not normally think of. He picked up on because he was he was not an American. He grew up there, and then when he came here, he learned to appreciate various things. He didn't even speak English when he came here. But but getting back to the to the film, I think that the decision to make it came about through various circuitous means. I was kind of trying to get it set up here and there and everywhere, and then one day Turner was merged with Warner Brothers, and I was still folded into it. Mrs. Pal let me kind of run with the property, and. Ron Howard became interested in directing the movie.
+Right? That's right, and and that was something. John Logan, who wrote the script, who was a really a brilliant screenwriter. He did. He was part of Gladiator. He did RKO 281, the HBO film. He's he's actually going to be writing Steven Spielberg's autobiography film of Abraham Lincoln, and which is going to be upcoming down the road. But that was something a lot of people talked to him about. They said, "Now you're going to write it, but don't forget that scene with the dresses." You know. So that was the interesting thing about Pal. Remember, he was a European filmmaker. He came to America, and his sensibilities were very much of that European place. Everything was very, you know, know, charming and and filled with the types of things that we might not normally think of. He picked up on because he was he was not an American. He grew up there, and then when he came here, he learned to appreciate various things. He didn't even speak English when he came here. But but getting back to the to the film, I think that the decision to make it came about through various circuitous means. I was kind of trying to get it set up here and there and everywhere, and then one day Turner was merged with Warner Brothers, and I was still folded into it. Mrs. Pal let me kind of run with the property, and. Ron Howard became interested in directing the movie.
 
 [00:15:04] Art Bell:  
 Uh huh.
@@ -254,7 +254,7 @@ Oh gosh, I don't know. I just got a thrill out of seeing all the pieces put toge
 Sure. And
 
 [00:23:24] Arnold Leibovit:  
-I'm sitting in the chair. In fact, I didn't know I wasn't sitting in the chair. I was standing, looking at it, and I dropped to the chair. You know, I said, " Oh my god!"
+I'm sitting in the chair. In fact, I didn't know I wasn't sitting in the chair. I was standing, looking at it, and I dropped to the chair. You know, I said, "Oh my god!"
 
 [00:23:35] Art Bell:  
 Yeah, sure.
@@ -278,7 +278,7 @@ Yeah, I think Matt Sweeney did the machining of it and made it. And I mean, as I
 Oh, that's neat. That's neat, folks. You got to see the photograph again of Arnold sitting in the machine. It's a really good one. The second one is the one you want to click on. Really, it's absolutely excellent. Listen, through all this, and I have no idea what your views, you know, of time travel were prior to doing the movie. But I wonder if the movie provoked deep thought on the subject for you.
 
 [00:25:23] Arnold Leibovit:  
-Well, there are a lot of. I have a lot of thoughts, and first, I want to say I want to mention that I am a I'm a big science fiction fan. First of all, you know I go back to Day the Earth Stood Still and Forbidden Planet and all these films, and I, you know, I have the honor of knowing Robert Wise who directed The Day the Earth Stood Still and a lot of these people. And in fact, I did a website mentioning now called Sci-Fi Station, which is basically came about because of my love of the subject. I'm it's sort of an avocation for me. You know, I make films, but I wanted to do this site that it has a lot of merchandise. You know, we sell Robby the Robots and movies that are hard to find and posters and model kits. But you know, it's really the love of the subject that it all comes from, and and I do that and I feature that and the subject of time travel itself, you know, there's a wonderful line in the script that I like to quote when I, you know, kind of talk about this. And one of the main characters, the Overlord in the film, really the head Morlock fellow, he says, " We all have our time machines, don't we? The ones that take us back are memories, and the ones that take us forward are dreams."
+Well, there are a lot of. I have a lot of thoughts, and first, I want to say I want to mention that I am a I'm a big science fiction fan. First of all, you know I go back to Day the Earth Stood Still and Forbidden Planet and all these films, and I, you know, I have the honor of knowing Robert Wise who directed The Day the Earth Stood Still and a lot of these people. And in fact, I did a website mentioning now called Sci-Fi Station, which is basically came about because of my love of the subject. I'm it's sort of an avocation for me. You know, I make films, but I wanted to do this site that it has a lot of merchandise. You know, we sell Robby the Robots and movies that are hard to find and posters and model kits. But you know, it's really the love of the subject that it all comes from, and and I do that and I feature that and the subject of time travel itself, you know, there's a wonderful line in the script that I like to quote when I, you know, kind of talk about this. And one of the main characters, the Overlord in the film, really the head Morlock fellow, he says, "We all have our time machines, don't we? The ones that take us back are memories, and the ones that take us forward are dreams."
 
 [00:26:41] Art Bell:  
 Well, that is very good. Yes,
@@ -299,7 +299,7 @@ Ah, that's exactly correct. I you know I interview some of the best minds in the
 And that, and that's where that's where you and I, and that's that's where the paradox or the dilemma comes in the ethical question of time travel, because people are writing letters. I'm getting emails from people, and there's things all over the internet. Message boards are filled with this, and the question is, where would you go if you could time travel? Where, what, where would you go? And everyone has an answer for that. Sure, you do.
 
 [00:28:18] Arnold Leibovit:  
-I do. Some people want to see loved ones or meet famous people or maybe do something where they intercede in something. For instance, very recently you see a lot of people saying, " Well, we go back to 9/11, and we try to stop it from happening."
+I do. Some people want to see loved ones or meet famous people or maybe do something where they intercede in something. For instance, very recently you see a lot of people saying, "Well, we go back to 9/11, and we try to stop it from happening."
 
 [00:28:37] Art Bell:  
 Yes.
@@ -443,7 +443,7 @@ Did you go see it? Did you see it in the theater as a kid?
 Gosh, you know, I remember seeing it so many times, Arnold, so many times that I don't even I can't even remember the first time that I saw it. I really, honestly can't. I've seen it probably ten, twelve times.
 
 [00:35:04] Arnold Leibovit:  
-Well, see, for me, it was quite indelible. I mean, I was nine years old. I remember going to a theater. See, I've dated myself, but I, you know, I saw the film and it blew me away. I said, " This is amazing," and I think it had that effect on mostly everyone. It had a real amazing effect, and I think it's part of the Pal legacy, really, of all the things that he did. And and now I want to do this remake of 7 Faces of Dr. Lao, which is another classic of his film about a Chinaman who comes into a small town and changes the lives of all these people. And it has fantasy and and and humor, but it also teaches important lessons about life.
+Well, see, for me, it was quite indelible. I mean, I was nine years old. I remember going to a theater. See, I've dated myself, but I, you know, I saw the film and it blew me away. I said, "This is amazing," and I think it had that effect on mostly everyone. It had a real amazing effect, and I think it's part of the Pal legacy, really, of all the things that he did. And and now I want to do this remake of 7 Faces of Dr. Lao, which is another classic of his film about a Chinaman who comes into a small town and changes the lives of all these people. And it has fantasy and and and humor, but it also teaches important lessons about life.
 
 [00:35:49] Art Bell:  
 Well, it sounds like a DreamWorks project.
@@ -641,7 +641,7 @@ And I and I wrote these down because I said I got to share these first with you 
 Doctor. How many surgeons who do transplant work do you think would laugh and walk away at the concept versus those who would, because of their own experience, let's put it that way, not not laugh and not walk away.
 
 [00:51:40] Paul Pearsall:  
-That's the interesting thing, Art. When I published the book called " The Heart's Code" with the first data, and then two or three journal articles after that, I thought, " Boy, am I going to catch flack?" Do you know the only group from whom I have not caught flack has been the heart transplant surgeons.
+That's the interesting thing, Art. When I published the book called "The Heart's Code" with the first data, and then two or three journal articles after that, I thought, "Boy, am I going to catch flack?" Do you know the only group from whom I have not caught flack has been the heart transplant surgeons.
 
 [00:51:55] Art Bell:  
 Really?
@@ -653,13 +653,13 @@ Take just one very well-known transplant surgeon, Mehmet Oz at Columbia.
 Yes.
 
 [00:52:01] Paul Pearsall:  
-I remember one day out here just paddling in my canoe outside the ocean, and my wife calling me and say, " You better get in here, Doctor Oz is on the phone." And I thought, " Oh, boy, he's read this stuff. I'm going to catch it."
+I remember one day out here just paddling in my canoe outside the ocean, and my wife calling me and say, "You better get in here, Doctor Oz is on the phone." And I thought, "Oh, boy, he's read this stuff. I'm going to catch it."
 
 [00:52:12] Art Bell:  
 Here we go.
 
 [00:52:13] Paul Pearsall:  
-Yeah, and I ran in, and he said, " I just got to tell you, I just finished your book. It's brilliant. You're right. It's time this stuff came out."
+Yeah, and I ran in, and he said, "I just got to tell you, I just finished your book. It's brilliant. You're right. It's time this stuff came out."
 
 [00:52:21] Art Bell:  
 Really?
@@ -833,7 +833,7 @@ Which pertinent to your first guest and the issue of time, you know, as if physi
 Basketball size?
 
 [01:09:08] Paul Pearsall:  
-Yeah, massive. And then they said, " There's not much we can do. We'll try." Went through chemotherapy, and I won't bore your listeners with my long story. And I described it all in Miracle in Maui because I wanted to get it out to the medical community and let them understand what we mean by miracles-not these old kind of weird kind of things, but something profoundly powerful happened. Had they listened to my heart, had I even listened earlier to my heart, might have been diagnosed earlier. And here's all these people now filling my heart-and I mean that literally-with hopelessness, with despair, and I certainly don't embrace. And we can talk about that tonight with any callers or anybody else. I'm not embracing this idea that if you have the right attitude, you're going to live forever. And if you didn't, if you love enough, that's just ridiculous. I know why people die. I've got the answer. We're mortal.
+Yeah, massive. And then they said, "There's not much we can do. We'll try." Went through chemotherapy, and I won't bore your listeners with my long story. And I described it all in Miracle in Maui because I wanted to get it out to the medical community and let them understand what we mean by miracles-not these old kind of weird kind of things, but something profoundly powerful happened. Had they listened to my heart, had I even listened earlier to my heart, might have been diagnosed earlier. And here's all these people now filling my heart-and I mean that literally-with hopelessness, with despair, and I certainly don't embrace. And we can talk about that tonight with any callers or anybody else. I'm not embracing this idea that if you have the right attitude, you're going to live forever. And if you didn't, if you love enough, that's just ridiculous. I know why people die. I've got the answer. We're mortal.
 
 [01:09:58] Art Bell:  
 Yeah.
@@ -851,7 +851,7 @@ Here we are now. That's maybe almost 14 years ago. I feel you'll get a laugh out
 Of course, it'll come back.
 
 [01:10:25] Paul Pearsall:  
-Oh, I just don't know. So I get a call, and the doctor says, " You got to come in and talk to me. I've got bad news." and I thought, oh jeez, I made it. So I go in there, and we sit down, similar to your story, I guess. And he looks at me. He says, " Dr. Pearsall, here's the news: your cholesterol is 210."
+Oh, I just don't know. So I get a call, and the doctor says, "You got to come in and talk to me. I've got bad news." and I thought, oh jeez, I made it. So I go in there, and we sit down, similar to your story, I guess. And he looks at me. He says, "Dr. Pearsall, here's the news: your cholesterol is 210."
 
 [01:10:41] Art Bell:  
 Oh, God!
@@ -893,7 +893,7 @@ You got the right word there. Coincidentally, because they're looking at this an
 Oh!
 
 [01:12:17] Paul Pearsall:  
-So all they have to do is look up the treadmill test time and say, " My gosh, there it is." It's at the same time. It shouldn't surprise us, though. I'm sure you've had other people on, like Dr. Dossey, who talks a lot about non-locality.
+So all they have to do is look up the treadmill test time and say, "My gosh, there it is." It's at the same time. It shouldn't surprise us, though. I'm sure you've had other people on, like Dr. Dossey, who talks a lot about non-locality.
 
 [01:12:29] Art Bell:  
 Yes, oh yes, of course.
@@ -953,7 +953,7 @@ Right, dead on to the heart.
 That's what I just did,
 
 [01:15:21] Paul Pearsall:  
-And I hope tonight that people will open their hearts to this because the brain's going to say, " I don't want to hear this. I'm in charge."
+And I hope tonight that people will open their hearts to this because the brain's going to say, "I don't want to hear this. I'm in charge."
 
 [01:15:30] Art Bell:  
 Okay, let's tell some stories. I know that you've published in the Journal of Integrative Medicine and the Journal of Near-Death Studies, and you told some stories in there. So you know, most of my listeners will not have heard these stories. Let loose. Tell me a couple.
@@ -1025,7 +1025,7 @@ And I'm very cautious. And remember the criterion. I want to I want to interview
 Sure.
 
 [01:18:14] Paul Pearsall:  
-I'll tell you a quick one that doesn't count first. This one doesn't count because I gave a lecture on this, and an internist in the audience was smirking the whole time I was talking, like this is ridiculous. And this happens to me after many lectures. This guy came up afterwards and said, " I need to talk to you in private. I'm going to tell you a story, but you can't tell him I told you."
+I'll tell you a quick one that doesn't count first. This one doesn't count because I gave a lecture on this, and an internist in the audience was smirking the whole time I was talking, like this is ridiculous. And this happens to me after many lectures. This guy came up afterwards and said, "I need to talk to you in private. I'm going to tell you a story, but you can't tell him I told you."
 
 [01:18:35] Art Bell:  
 Huh?
@@ -1099,7 +1099,7 @@ That we know now. You're any good scientists out there are saying there's many w
 Well, no, it certainly counts for me. Oh my God. So she remembered her death and suffering nightmares from from her death.
 
 [01:21:05] Paul Pearsall:  
-And she could see it just as clear. She could, you know, what you do with kids. I said, " Draw it for me, honey." She drew this.
+And she could see it just as clear. She could, you know, what you do with kids. I said, "Draw it for me, honey." She drew this.
 
 [01:21:11] Art Bell:  
 She drew it,
@@ -1117,10 +1117,10 @@ A man had called an hour before. This is a doctor who got a new heart. This is w
 Yes,
 
 [01:21:34] Paul Pearsall:  
-And this guy calls up and he says, " You're the guy doing that work." I always wonder what they mean by that. Does it sound like assault or something?
+And this guy calls up and he says, "You're the guy doing that work." I always wonder what they mean by that. Does it sound like assault or something?
 
 [01:21:41] Paul Pearsall:  
-And I said, " What can I do for you?" He said, " I have a new heart." I've had it for weeks. I can't sleep. I can't nap. I close my eyes. I see the image, or I dream the image, or I nap the image of some young woman falling down three flights of stairs, and it's me, and I break my neck. Three flights of stairs. I read your stupid book, and I and nobody will check. So I call the nurses' station, and I say we have a confidentiality issue here. She said yes. All the nurses are upset. The doctor's upset because we've heard that dream. We're not allowed to tell him, but his donor was a college coed left at a kegger, a beer party, in a frat house, and she was left upstairs about three flights of stairs. Everybody else left to go out and eat. Forgot her. She woke up and stumbled down the three flights of stairs and broke her neck.
+And I said, "What can I do for you?" He said, "I have a new heart." I've had it for weeks. I can't sleep. I can't nap. I close my eyes. I see the image, or I dream the image, or I nap the image of some young woman falling down three flights of stairs, and it's me, and I break my neck. Three flights of stairs. I read your stupid book, and I and nobody will check. So I call the nurses' station, and I say we have a confidentiality issue here. She said yes. All the nurses are upset. The doctor's upset because we've heard that dream. We're not allowed to tell him, but his donor was a college coed left at a kegger, a beer party, in a frat house, and she was left upstairs about three flights of stairs. Everybody else left to go out and eat. Forgot her. She woke up and stumbled down the three flights of stairs and broke her neck.
 
 [01:22:35] Art Bell:  
 Oh my God!
@@ -1141,7 +1141,7 @@ Oh, they are.
 Stories.
 
 [01:22:55] Art Bell:  
-They are, and you know, is there? I mean, what do you? Are you then allowed to go back and say, " Guess what? I did a little checking," or you were
+They are, and you know, is there? I mean, what do you? Are you then allowed to go back and say, "Guess what? I did a little checking," or you were
 
 [01:23:07] Paul Pearsall:  
 Unable? It was hard for me because remember you mentioned earlier correctly. You know the privacy issue, and I said, " Can I talk to him in generalities about this?
@@ -1174,7 +1174,7 @@ Finally, doing what you're doing, what I'm doing, open this up for discussion. A
 All right, hold tight, Doctor. We'll be right back. Doctor Paul Pearsall is my guest, and we're talking about people who have received organs. Specifically, we're talking mostly about the heart, and more than just organs have come along. Now you've just got to ask what that means about us, and obviously the answer is a whole lot more than we ever thought. Remarkable stuff.
 
 [01:27:33] Art Bell:  
-My guest is Dr. Paul Pearsall, and I suggest you stay right where you are. Gary in Westland, Michigan says, " Are you know those of us who are old enough to know know the heart thinks this is why we've had so many hit songs that contain the word heart. Go back and listen to the oldies." Well, I don't have to. I listen to them all the time, and you are exactly correct. Well, okay. Once again, Doctor Paul Pearsall, Doctor, just a quick question: Why do we have these? What is the rationale behind the laws that protect the the donor and the recipient, or the recipient from information about the donor? Why do they do that? What's the rationale?
+My guest is Dr. Paul Pearsall, and I suggest you stay right where you are. Gary in Westland, Michigan says, "Are you know those of us who are old enough to know know the heart thinks this is why we've had so many hit songs that contain the word heart. Go back and listen to the oldies." Well, I don't have to. I listen to them all the time, and you are exactly correct. Well, okay. Once again, Doctor Paul Pearsall, Doctor, just a quick question: Why do we have these? What is the rationale behind the laws that protect the the donor and the recipient, or the recipient from information about the donor? Why do they do that? What's the rationale?
 
 [01:28:23] Paul Pearsall:  
 Well, I think probably everybody, each state, probably has their own reasons that these laws evolved and they vary. But I think the idea is that that donation may lead to the family that is going to get this heart coming back and asking for something more or more acquaintance and intimacy to the donor family than that donor family may want.
@@ -1213,13 +1213,13 @@ They go out to the restaurant and they get the call that every parent dreads. Ru
 Oh my God!
 
 [01:30:20] Paul Pearsall:  
-How this happened was the nurse went to the phone just for a few moments. You know this this drowning reflex in children, and he had drowned. They donated the heart to another boy. Didn't want to have anything to do with this. They were so hurt, understandably, and at least his heart was given to someone else. Later on, a few years later, the mother said, " I really wish I could see the recipient." I believe there was a picture of this reunion and one of the articles that I published actually, but this woman is a physician now, so she goes to meet the the recipient family and sees the little boy who has her son's heart beating in his chest.
+How this happened was the nurse went to the phone just for a few moments. You know this this drowning reflex in children, and he had drowned. They donated the heart to another boy. Didn't want to have anything to do with this. They were so hurt, understandably, and at least his heart was given to someone else. Later on, a few years later, the mother said, "I really wish I could see the recipient." I believe there was a picture of this reunion and one of the articles that I published actually, but this woman is a physician now, so she goes to meet the the recipient family and sees the little boy who has her son's heart beating in his chest.
 
 [01:30:58] Art Bell:  
 Right.
 
 [01:30:59] Paul Pearsall:  
-This little boy looks up at her, and I will never forget this phrase. Says, " Mommy, I missed you."
+This little boy looks up at her, and I will never forget this phrase. Says, "Mommy, I missed you."
 
 [01:31:09] Art Bell:  
 Oh my God!
@@ -1243,7 +1243,7 @@ The transplant has been maybe four or five years ago.
 Huh.
 
 [01:31:27] Paul Pearsall:  
-And again, I hate to sound like melodramatic, but that isn't even the whole story. Because then this woman, a physician, walks over and says, " Can I listen to your son's chest?" The recipient mom's chest, son's chest. She puts her head against this boy's chest and listens to her son's heart beating. At that moment, the recipient boy whispers to this mother of the donor, " How is Auntie Gwen?" Auntie Gwen, says the physician to me later, is her sister, who was dying of cancer when her little boy was still alive.
+And again, I hate to sound like melodramatic, but that isn't even the whole story. Because then this woman, a physician, walks over and says, "Can I listen to your son's chest?" The recipient mom's chest, son's chest. She puts her head against this boy's chest and listens to her son's heart beating. At that moment, the recipient boy whispers to this mother of the donor, "How is Auntie Gwen?" Auntie Gwen, says the physician to me later, is her sister, who was dying of cancer when her little boy was still alive.
 
 [01:32:09] Art Bell:  
 I yeah yeah.
@@ -1255,13 +1255,13 @@ How did this boy know that? I asked the recipient mother if anybody in your fami
 Yes.
 
 [01:32:39] Paul Pearsall:  
-And this poor donor mother begins to cry, and she said, " I used to do that to my son all the time."
+And this poor donor mother begins to cry, and she said, "I used to do that to my son all the time."
 
 [01:32:47] Art Bell:  
 Ah. Ah. Oh my.
 
 [01:32:50] Paul Pearsall:  
-And it just - it is very difficult. And every time the BBC or Germany television just followed me around for a few days, and they said, " We want to talk to your patients." I said never again, never again, because these patients, when they are mocked sometimes, there are as I said before. You've done so many shows on controversial and cutting edge things,
+And it just - it is very difficult. And every time the BBC or Germany television just followed me around for a few days, and they said, "We want to talk to your patients." I said never again, never again, because these patients, when they are mocked sometimes, there are as I said before. You've done so many shows on controversial and cutting edge things,
 
 [01:33:12] Art Bell:  
 Yes,
@@ -1270,7 +1270,7 @@ Yes,
 And so many people pay a horrendous price, Art, for for doing this. I know. I've had to guard their confidence so so carefully, and you have to remember, I'm a clinical neuropsychologist. I was trained to just worship this brain as the as the be-all and end-all, but I have learned now that all these metaphors, everything we've said about the heart, is literally true. It thinks, it connects with other hearts. If we, you know, the brain's had its turn for a few decades, maybe it's time to look at the heart.
 
 [01:33:45] Art Bell:  
-But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, " Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary. How is and so and so?
+But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, "Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary. How is and so and so?
 
 [01:34:49] Paul Pearsall:  
 I think you're absolutely right.
@@ -1339,7 +1339,7 @@ Let me answer your question.
 Sure.
 
 [01:37:40] Paul Pearsall:  
-All three times that I had died, I saw my grandmother in Hawaii, and they call the word tūtū. There she is in her wheelchair, saying clear to me as could possibly be each time, pointing to her heart, which is why she died, her heart, saying, " Go back, you must tell them. Go back, you must tell them." Every time I went through this, I saw her. The surgeons, when I was in for surgery for this cancer, said even under anesthesia, which is bizarre, coming out of this, you would say, " Grandma, tell them what." Grandma, tell them what. So I've had that experience over and over again.
+All three times that I had died, I saw my grandmother in Hawaii, and they call the word tūtū. There she is in her wheelchair, saying clear to me as could possibly be each time, pointing to her heart, which is why she died, her heart, saying, "Go back, you must tell them. Go back, you must tell them." Every time I went through this, I saw her. The surgeons, when I was in for surgery for this cancer, said even under anesthesia, which is bizarre, coming out of this, you would say, "Grandma, tell them what." Grandma, tell them what. So I've had that experience over and over again.
 
 [01:38:28] Art Bell:  
 Do you remember the context in which in which you saw her? I mean, was can you compare the the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? What? How did you? How did this manifest?
@@ -1378,7 +1378,7 @@ Don't you suppose, Doctor, that the critics of this, and there still are critics
 Right. I've been told that, and you're quite right. It's funny. You wonder what those critics so dead against heart transplant would do if their heart was failing totally, or someone they love was losing their heart.
 
 [01:40:49] Art Bell:  
-There was a commercial about that that ran on radio for a long time. That was really, really good. I think the fellow's heart, or something or another, was failing, and the doctor said, " Well, we've got a heart, you know, but it's from a black person, or something or another." Right. And do you ever hear that commercial?
+There was a commercial about that that ran on radio for a long time. That was really, really good. I think the fellow's heart, or something or another, was failing, and the doctor said, "Well, we've got a heart, you know, but it's from a black person, or something or another." Right. And do you ever hear that commercial?
 
 [01:41:07] Paul Pearsall:  
 I've heard about it.
@@ -1387,7 +1387,7 @@ I've heard about it.
 Yes. Yes. And of course, he ended up. The alternative was rather immediate, and so all of a sudden his prejudices just melted right away, and that's
 
 [01:41:20] Paul Pearsall:  
-Funny. Another example: I was rounding with patients and saw a heart transplant patient, and the man had heard that he had received the heart of a black man, a white guy, and he said, " They should have asked me first." And I said, " You're kidding, yeah." And I said, " Don't worry about it." Then I said, " We have a money-back guarantee here. I'm going to cut that out right now and get that right out of you." Yeah,
+Funny. Another example: I was rounding with patients and saw a heart transplant patient, and the man had heard that he had received the heart of a black man, a white guy, and he said, "They should have asked me first." And I said, "You're kidding, yeah." And I said, "Don't worry about it." Then I said, "We have a money-back guarantee here. I'm going to cut that out right now and get that right out of you." Yeah,
 
 [01:41:47] Art Bell:  
 That's right.
@@ -1399,16 +1399,16 @@ Remarkable how he didn't want to have that done.
 I'm sure.
 
 [01:41:50] Paul Pearsall:  
-But anybody listening to my voice now that's had a family member with a transplant, such as me, or a child who's needed a transplant, or those waiting for organs tonight, you know, if I can bring a little bit of lightness to this, I went to Seattle to lecture on transplant and went to the transplant unit, and they all wanted to hear me talk about this. And it was a horrendously rainy, terrible night when we landed. I was there an hour late, and I go into the unit, and I say, " I'm so sorry, it's a terrible, rainy, slippery night." And they all said in unison, " Good," because they're all waiting for transplants.
+But anybody listening to my voice now that's had a family member with a transplant, such as me, or a child who's needed a transplant, or those waiting for organs tonight, you know, if I can bring a little bit of lightness to this, I went to Seattle to lecture on transplant and went to the transplant unit, and they all wanted to hear me talk about this. And it was a horrendously rainy, terrible night when we landed. I was there an hour late, and I go into the unit, and I say, "I'm so sorry, it's a terrible, rainy, slippery night." And they all said in unison, "Good," because they're all waiting for transplants.
 
 [01:42:22] Paul Pearsall:  
-And there's that kind of black humor. Then the photographer stands up on the stool to take our picture together, and he almost falls. And this lady next to me must have been about 50, very weak. Goes, damn. She says, " If he falls, I get his heart." So I don't need to make light of this, but transplant is a sacred thing.
+And there's that kind of black humor. Then the photographer stands up on the stool to take our picture together, and he almost falls. And this lady next to me must have been about 50, very weak. Goes, damn. She says, "If he falls, I get his heart." So I don't need to make light of this, but transplant is a sacred thing.
 
 [01:42:43] Art Bell:  
 Yeah, I know, but I I you know in situations like that there has to still be humor. There's day-to-day life, and you're hoping for a heart, and so especially
 
 [01:42:51] Paul Pearsall:  
-In those units. I lived in that transplant unit. We call ourselves a tribe of the transplanted, and we would sit together late at night when the doctors wouldn't hear us because God forbid we would be referred to a psychiatrist. And these heart transplant patients would say, " We're going to tell you this story, but don't you tell anybody else, because there are heart transplant recipients out there who will hear this and say this guy is nuts." I've had anger from some of them.
+In those units. I lived in that transplant unit. We call ourselves a tribe of the transplanted, and we would sit together late at night when the doctors wouldn't hear us because God forbid we would be referred to a psychiatrist. And these heart transplant patients would say, "We're going to tell you this story, but don't you tell anybody else, because there are heart transplant recipients out there who will hear this and say this guy is nuts." I've had anger from some of them.
 
 [01:43:12] Art Bell:  
 Really?
@@ -1432,7 +1432,7 @@ And that's hard for us, and those of us who speak of it, like many of the guests
 Yes,
 
 [01:44:15] Paul Pearsall:  
-But it's it's. I think that if we don't have start at least in my view, speaking as Hawaiian and as a doctor, start looking to the a generation of the heart. We're going to start continuing to behave as the brain does, which is territorial by boundaries. If the brain is in a lethal alliance with its own body, that's why the heart's getting killed by this brain. It drives us beyond recognition. Who among us has not gone to bed at night and that brain won't let us sleep? The brain says, " Oh, don't you go to sleep. You better worry about this. You better be concerned about that." If we can only let that heart energy come out
+But it's it's. I think that if we don't have start at least in my view, speaking as Hawaiian and as a doctor, start looking to the a generation of the heart. We're going to start continuing to behave as the brain does, which is territorial by boundaries. If the brain is in a lethal alliance with its own body, that's why the heart's getting killed by this brain. It drives us beyond recognition. Who among us has not gone to bed at night and that brain won't let us sleep? The brain says, "Oh, don't you go to sleep. You better worry about this. You better be concerned about that." If we can only let that heart energy come out
 
 [01:44:52] Art Bell:  
 More times than I can count, and I have to sleep twice a day. Doctor, hold on. We're at the bottom of the hour. We'll be right back. Doctor Paul Pearsall is my guest, and we're discussing hard information, actually, about what's come along with heart transplants. I'm Art Bell. This is Coast to Coast AM.
@@ -1486,13 +1486,13 @@ Interesting. I guess that's mild. Good enough. Yes. You know, then that brings u
 Uh-huh. Sometimes donors are really nasty people who get hit by cars, or you know, shot because they were involved in something awful, or you know, who knows why people. And then, and and so, have you run into any cases where the effects, the transference, whatever it is, the consciousness that's transferred is is not welcome because the person who made the donation wasn't a good person?
 
 [01:54:40] Paul Pearsall:  
-Sometimes, and it's interesting. Before I answer your question completely, this controversy really came up because they were in some states contemplating that prisoners who had committed pretty bad crimes, if they would donate an organ - not the heart, of course - but an organ, could buy time off their their sentence or avoid the death sentence. Then the question became: Would you want the kidney of a mass murderer, for example? Well, when you talk to people who are dying, they'll say, " Give me a kidney."
+Sometimes, and it's interesting. Before I answer your question completely, this controversy really came up because they were in some states contemplating that prisoners who had committed pretty bad crimes, if they would donate an organ - not the heart, of course - but an organ, could buy time off their their sentence or avoid the death sentence. Then the question became: Would you want the kidney of a mass murderer, for example? Well, when you talk to people who are dying, they'll say, "Give me a kidney."
 
 [01:55:12] Art Bell:  
 Yes.
 
 [01:55:13] Paul Pearsall:  
-But then you ask me, " Well, have there been cases like this?" I've only had one, and we could speculate together as to why. Maybe something at death happens.
+But then you ask me, "Well, have there been cases like this?" I've only had one, and we could speculate together as to why. Maybe something at death happens.
 
 [01:55:23] Art Bell:  
 Oh, just before you explain that, let's ask you the question: You're on deathbed, your heart's failing, and the only heart available is that of a mass murderer who was just shanked in prison. Knowing what you know, what would you do?
@@ -1522,7 +1522,7 @@ So, however, over time. Over time, again, things changed. Things changed, and th
 Right.
 
 [01:57:14] Paul Pearsall:  
-And say, let's at least learn from this. That's all I'm asking. You know, there was an old statement you might remember by William James that said, " It is enough to prove that all crows aren't black if you can prove just one is white." Yeah,
+And say, let's at least learn from this. That's all I'm asking. You know, there was an old statement you might remember by William James that said, "It is enough to prove that all crows aren't black if you can prove just one is white." Yeah,
 
 [01:57:28] Art Bell:  
 That's right. All right. Here's another good, really good question. Does a blood transfusion confuse the heart, cause it to adapt to the donor's needs and not the recipient's, or or does blood itself, which of course courses through the heart quite frequently. Also, in other words, when you get a transfusion, what are the possibilities?
@@ -1531,7 +1531,7 @@ That's right. All right. Here's another good, really good question. Does a blood
 You had asked me earlier, and I should have answered your question. All organs seem to carry with them these cellular memories, even eye-type transplants. Certainly, kidneys. We see a lot of that with kidney, especially manifested as changing in food preferences to match the person who had donated the kidney.
 
 [01:58:12] Paul Pearsall:  
-But to answer the question about blood, blood is just, of course, just billions of cells coursing through there. But the answer is how we began your show tonight. That heart is an immensely powerful organ, as we talked about earlier, and it is pulsating with immense energy. But I got a call from Sweden the other day, saying to me, and that maybe this addresses your your caller's question. He said, " Dr. Pearsall, I read your book, but you're wrong. You said the heart is not only a pump; it's not a pump at all." I said, " No, wait a minute. What you're talking about?" And he said, " The pump is not strong enough to do what you’re describing - 2.5 times around the Earth." So what we think is that the blood has these cells in the blood have memories of their own, and they're coming to the heart and swinging through it like you would. The heart acts more like a swing, like a child on a swing, and is shoved through by the blood. So your caller's question is that certainly blood donations then certainly also carry these memories. The question is to what degree.
+But to answer the question about blood, blood is just, of course, just billions of cells coursing through there. But the answer is how we began your show tonight. That heart is an immensely powerful organ, as we talked about earlier, and it is pulsating with immense energy. But I got a call from Sweden the other day, saying to me, and that maybe this addresses your your caller's question. He said, "Dr. Pearsall, I read your book, but you're wrong. You said the heart is not only a pump; it's not a pump at all." I said, "No, wait a minute. What you're talking about?" And he said, "The pump is not strong enough to do what you’re describing - 2.5 times around the Earth." So what we think is that the blood has these cells in the blood have memories of their own, and they're coming to the heart and swinging through it like you would. The heart acts more like a swing, like a child on a swing, and is shoved through by the blood. So your caller's question is that certainly blood donations then certainly also carry these memories. The question is to what degree.
 
 [01:59:16] Art Bell:  
 Yes, and most people, I assume, that if they had some new little thought or concern, would never in a million years necessarily think it came as a result of, say, a transfusion. It would just be a new thought or a new remembrance that was perhaps somewhat vague or even specific. It would be sort of just, perhaps disregarded. Yes, it's very.
@@ -1555,13 +1555,13 @@ And you'll feel the hearts fall into sync. They will start to come into sync. Wh
 So much we have to learn. So much we don't know. And I just, you know, a lot of people are going to. Some people will react angrily to this. You know, I can see that in some of what I'm reading here. Some react angrily. They don't want to believe this, and I, I guess I, I do understand why they don't want to believe it. It just, it's, it's too shocking to everything they've believed all their lives,
 
 [02:01:34] Paul Pearsall:  
-Because the brain is telling them that. I'm not being facetious when I say the brain is concerned with self. It thinks I'm going to protect me. This can't be true. This is impossible. This how could this happen? I know you've had Dr. Larry Dossey on your show, and he wrote a brilliant article called " The Right Man Syndrome." He talked about the right men who constantly extend the research goalposts, who won't open their mind and hearts to these such things as non-locality. For heaven's sakes, our Bell's theorem that says that two things once attached are attached forever across time and space, which is quantum physics fact, blows some people's minds. That's a very hard to accept. Yet we know that that's good quantum physics. So even Einstein couldn't accept quantum physics. So we have to start really thinking differently. It's been the purpose of your show for years.
+Because the brain is telling them that. I'm not being facetious when I say the brain is concerned with self. It thinks I'm going to protect me. This can't be true. This is impossible. This how could this happen? I know you've had Dr. Larry Dossey on your show, and he wrote a brilliant article called "The Right Man Syndrome." He talked about the right men who constantly extend the research goalposts, who won't open their mind and hearts to these such things as non-locality. For heaven's sakes, our Bell's theorem that says that two things once attached are attached forever across time and space, which is quantum physics fact, blows some people's minds. That's a very hard to accept. Yet we know that that's good quantum physics. So even Einstein couldn't accept quantum physics. So we have to start really thinking differently. It's been the purpose of your show for years.
 
 [02:02:28] Art Bell:  
 Then how? What about some cutting edge research that's going on now? The kind of stuff where they're going to either grow hearts that will work in humans or grow human organs like hearts in pigs.
 
 [02:02:40] Paul Pearsall:  
-Right. One of my patients the other day said, " If I get a pig valve, am I going to oink?" No, you're not because you're not going to do that because, as I said, the effect typically is subtle. As we began this show, I said I regret that I share most of these very dramatic stories because I suspect that these are being reported by the superstars, just like you know there are some psychic superstars who are able to do some profound things.
+Right. One of my patients the other day said, "If I get a pig valve, am I going to oink?" No, you're not because you're not going to do that because, as I said, the effect typically is subtle. As we began this show, I said I regret that I share most of these very dramatic stories because I suspect that these are being reported by the superstars, just like you know there are some psychic superstars who are able to do some profound things.
 
 [02:03:05] Art Bell:  
 Oh yes,
@@ -1642,7 +1642,7 @@ Yeah, and can you hear the energy he felt from that accident?
 Yes.
 
 [02:11:47] Paul Pearsall:  
-Hear the transplantation seems to be of the event. There is a new energy. He said, " I felt like a 19-year-old again." Got the age right, by the way, by coincidence. I'm sure I got a strong young man's heart, got a woman, because sometimes I can feel like a roar or a surging power coming right at me. Remember the train?
+Hear the transplantation seems to be of the event. There is a new energy. He said, "I felt like a 19-year-old again." Got the age right, by the way, by coincidence. I'm sure I got a strong young man's heart, got a woman, because sometimes I can feel like a roar or a surging power coming right at me. Remember the train?
 
 [02:12:05] Art Bell:  
 Oh yes.
@@ -1762,7 +1762,7 @@ Think of it.
 What it is?
 
 [02:16:21] Paul Pearsall:  
-We bypassed it. We lost it for a while. One of the things I learned is how stupid a researcher can be. Is our patients with donors, recipients - excuse me - would say to me, " Please, when they know I'm open to this kind of talk, not to the other doctors. I'm always the weird one. They'll tell this to. Please, doctor, let me say a very long goodbye to my heart and thank it for what it did." We have to understand that heart will beat sometimes for minutes and longer outside the body.
+We bypassed it. We lost it for a while. One of the things I learned is how stupid a researcher can be. Is our patients with donors, recipients - excuse me - would say to me, "Please, when they know I'm open to this kind of talk, not to the other doctors. I'm always the weird one. They'll tell this to. Please, doctor, let me say a very long goodbye to my heart and thank it for what it did." We have to understand that heart will beat sometimes for minutes and longer outside the body.
 
 [02:16:51] Art Bell:  
 Really,
@@ -1826,7 +1826,7 @@ Same stuff has happened to Ian Stevenson, John Mack. I'll bet you could name me 
 I could.
 
 [02:20:08] Paul Pearsall:  
-Who have tried to get people? I am not on your show to say Paul Pearsall's got it right. Don't study this anymore. We're begging them. Read this. Look at the data. I was so upset the other day at a meeting. Somebody said, " I don't." There's no research on this. I said, " Did you look in the least in the back of my book?" If you don't want to read journals, it's full of bibliography. Look at that. Go to the library. I don't care if you buy the book. Check me out. You have every right to ask me. How do you know? Who says so? Not just because Paul Pearsall says so. Talk to cardiovascular surgeons. Talk to transplant surgeons. See what they say about this. Don't just yield to those who are, as you said, so angry because this threatens their system of belief. Open their hearts. Open your heart. Well, my medical students, you don't have to have a hole in your head to have an open mind.
+Who have tried to get people? I am not on your show to say Paul Pearsall's got it right. Don't study this anymore. We're begging them. Read this. Look at the data. I was so upset the other day at a meeting. Somebody said, "I don't." There's no research on this. I said, "Did you look in the least in the back of my book?" If you don't want to read journals, it's full of bibliography. Look at that. Go to the library. I don't care if you buy the book. Check me out. You have every right to ask me. How do you know? Who says so? Not just because Paul Pearsall says so. Talk to cardiovascular surgeons. Talk to transplant surgeons. See what they say about this. Don't just yield to those who are, as you said, so angry because this threatens their system of belief. Open their hearts. Open your heart. Well, my medical students, you don't have to have a hole in your head to have an open mind.
 
 [02:20:58] Art Bell:  
 Well, a heart transplant surely has a very close connection to the recipient, and these questions really, really must come up after a transplant. After somebody finally, you know, they're failing, and boy, all of a sudden now they've got a new heart. I mean, these questions come up, and I wonder how the average transplant surgeon handles it.
@@ -1874,7 +1874,7 @@ Well, yeah, and as I said, I want to be sure that the ones we're telling now, be
 Sure,
 
 [02:24:26] Paul Pearsall:  
-Who went there. He met now. Now we'll really see if your listeners are listening. He met a man who had raced against another man in the marathon there. The man to whom he had donated his heart. Now I'm hoping people are awake enough to say, " Wait a minute, what'd you just say?"
+Who went there. He met now. Now we'll really see if your listeners are listening. He met a man who had raced against another man in the marathon there. The man to whom he had donated his heart. Now I'm hoping people are awake enough to say, "Wait a minute, what'd you just say?"
 
 [02:24:46] Art Bell:  
 Yeah, what?
@@ -1898,7 +1898,7 @@ You follow my point?
 I certainly do.
 
 [02:25:06] Paul Pearsall:  
-Now here it comes. They, this man who had donated his heart to this other man, raced against the man to whom he had donated his heart in the marathon. My student interviews them afterwards. Dream interview. Wish I could have been there because it was not good research, not carefully done. And the donor had lost in the marathon to his recipient, and he told my student, " You know why I lost? My heart wasn't in it." So they just broke up in laughter, but I don't know where we are in time. But that's not the full story.
+Now here it comes. They, this man who had donated his heart to this other man, raced against the man to whom he had donated his heart in the marathon. My student interviews them afterwards. Dream interview. Wish I could have been there because it was not good research, not carefully done. And the donor had lost in the marathon to his recipient, and he told my student, "You know why I lost? My heart wasn't in it." So they just broke up in laughter, but I don't know where we are in time. But that's not the full story.
 
 [02:25:34] Art Bell:  
 That's not the full story.
@@ -1916,7 +1916,7 @@ Dr. Paul Pearsall, stay right where you are.
 From a little bitty high desert town called Pahrump, Pahrump, Nevada. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial, not yet. All right, doctor, we're back at it. So finish your story.
 
 [02:29:24] Paul Pearsall:  
-The story was interesting. The two couples were sitting across from each other, and my research student is sitting there, and they're telling stories, and he's taking notes. And suddenly, this very quiet Japanese wife named Kim, sitting next to the recipient, yells and interrupts the whole thing, and says to the woman sitting next to the donor, " Is your name Susan?" And she said, " My God, how did you know?" And she said, " Because my name is Kim, and my husband's yelling out your name when he's making love to me."
+The story was interesting. The two couples were sitting across from each other, and my research student is sitting there, and they're telling stories, and he's taking notes. And suddenly, this very quiet Japanese wife named Kim, sitting next to the recipient, yells and interrupts the whole thing, and says to the woman sitting next to the donor, "Is your name Susan?" And she said, "My God, how did you know?" And she said, "Because my name is Kim, and my husband's yelling out your name when he's making love to me."
 
 [02:29:56] Art Bell:  
 Oh my God!
@@ -1958,7 +1958,7 @@ One of the doctors that's on call comes into the into the lounge and starts yell
 All right, I appreciate the call. Thank you. That's that's way out there, but not particularly way out for this program. And well,
 
 [02:33:39] Paul Pearsall:  
-You know, Art, he raises a talking about way out. Another issue that some of the people asking me about my research asked me, and they said, " You talk about the recipient's connection to the donor." Now, this is going to really stretch your imagination. Donor is gone, but as your as your caller just said, what about the donor's connection to the recipient?
+You know, Art, he raises a talking about way out. Another issue that some of the people asking me about my research asked me, and they said, "You talk about the recipient's connection to the donor." Now, this is going to really stretch your imagination. Donor is gone, but as your as your caller just said, what about the donor's connection to the recipient?
 
 [02:33:57] Art Bell:  
 Yes,
@@ -2198,7 +2198,7 @@ Ohio.
 Cincinnati. I'm sorry, I didn't get you up there quickly enough. All right, you're on the air. Go ahead.
 
 [02:41:49] Caller 4:  
-Okay, I'm glad to talk to you, Art. And for the doctor, you were talking before about how the heart, you know, remembers things and that. And even in the Bible, it states how Jesus even said, " Let not your heart be troubled." You know, and even it says, " God knows what's in your heart."
+Okay, I'm glad to talk to you, Art. And for the doctor, you were talking before about how the heart, you know, remembers things and that. And even in the Bible, it states how Jesus even said, "Let not your heart be troubled." You know, and even it says, "God knows what's in your heart."
 
 [02:42:08] Art Bell:  
 There were many such references.
@@ -2216,7 +2216,7 @@ Scripture,
 Religion has always talked about the importance of the role of the heart and a pure heart.
 
 [02:42:22] Caller 4:  
-Yeah, because it even says that Jesus said, " First, thou shall love the Lord with your heart, then with your soul, then with your mind." Well, it doesn't say think it over first, does it?
+Yeah, because it even says that Jesus said, "First, thou shall love the Lord with your heart, then with your soul, then with your mind." Well, it doesn't say think it over first, does it?
 
 [02:42:33] Art Bell:  
 That's exactly right. West of the Rockies, you're on the air with Doctor Pearsall. Hi,
@@ -2309,7 +2309,7 @@ We we tested even Art on that earlier in the show, and he did that. And it worke
 Yes.
 
 [02:46:26] Paul Pearsall:  
-They point to that. So it seems like almost our body's trying to remind us, " Hey, have a heart, will you?"
+They point to that. So it seems like almost our body's trying to remind us, "Hey, have a heart, will you?"
 
 [02:46:34] Art Bell:  
 There you are, caller.

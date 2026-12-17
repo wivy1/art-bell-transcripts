@@ -4,7 +4,7 @@
 **Topics:** Ghost Stories, Ghost to Ghost  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning. In the darkness of a Halloween night, thank you for being here, everybody. This is the 2003 annual edition of Ghost to Ghost AM, always on Halloween night. I want to thank George and Premiere, of course, for the opportunity to host the annual Ghost to Ghost program. And I want to remind the rest of the audience that I'm also here on Saturday and Sunday nights. Now, I don't know if you knew that or not, but I am here on Saturday and Sunday nights. Matter of fact, tomorrow night is going to be Whitley Strieber, and then Sunday night is going to be John Lear. John Lear has not done a radio interview in many years. John Lear is the son of Bill Lear, who invented actually the Learjet. Of course, John has many hours in commercial jet aircraft, and boy, does he have a lot to say. So that's going to occur well Saturday, Whitley, and he's going to be talking about the sun and an awful lot of things that happened to him early in his life that he's just discovered. Very, very interesting stuff. And then Sunday, John Lear. So, if your radio station doesn't get Saturday, Sunday version of Coast, call them up and say, " What's up?" You know, get a Saturday and Sunday. Now, Ghost to Ghost, there will be no guest tonight. This program is entirely caller-driven. Either I will call you because you have sent me a ghost story and your phone number, or you will call me. Either way, the subject is only one, and that's ghosts. Are they an important subject? Yes, not just tonight, but 365 days a year, because you know it may answer the question, the biggest question really in our life, and that is, do we have eternal souls which survive our physical death, inevitable and crawling up minute by minute for all of us? Is there something that comes after this? It's the biggest question in the world. So, is it an important subject? Yes. And those stories that I want from you are the very best, nothing but the best, the scariest, the most frightening of all the stories that might be told, because I know they've well. How do I know so many have happened? Because I have received thousands, thousands of emails and ghost stories. I've selected a few, and we will take, of course, from the phone some number tonight. But is it an important question? Is there any more important question in this life than whether we have, whether that's it, whether it's the worms in and out, or whether there's actually something that comes after this? Well, the stories are going to roll tonight. In a moment, we begin Ghost to Ghost. If you have big orange Halloween cojones, you might want to turn the lights off and sort of provide a setting for what's to come, because that's part of it. And people do enjoy being scared. I enjoy being scared, and so I turn out lights. And this program generally scares the hell out of me. Shall we begin? First time caller line, you're on the air. Hi there.
+From the high desert and the great American Southwest, I bid you all good evening, good morning. In the darkness of a Halloween night, thank you for being here, everybody. This is the 2003 annual edition of Ghost to Ghost AM, always on Halloween night. I want to thank George and Premiere, of course, for the opportunity to host the annual Ghost to Ghost program. And I want to remind the rest of the audience that I'm also here on Saturday and Sunday nights. Now, I don't know if you knew that or not, but I am here on Saturday and Sunday nights. Matter of fact, tomorrow night is going to be Whitley Strieber, and then Sunday night is going to be John Lear. John Lear has not done a radio interview in many years. John Lear is the son of Bill Lear, who invented actually the Learjet. Of course, John has many hours in commercial jet aircraft, and boy, does he have a lot to say. So that's going to occur well Saturday, Whitley, and he's going to be talking about the sun and an awful lot of things that happened to him early in his life that he's just discovered. Very, very interesting stuff. And then Sunday, John Lear. So, if your radio station doesn't get Saturday, Sunday version of Coast, call them up and say, "What's up?" You know, get a Saturday and Sunday. Now, Ghost to Ghost, there will be no guest tonight. This program is entirely caller-driven. Either I will call you because you have sent me a ghost story and your phone number, or you will call me. Either way, the subject is only one, and that's ghosts. Are they an important subject? Yes, not just tonight, but 365 days a year, because you know it may answer the question, the biggest question really in our life, and that is, do we have eternal souls which survive our physical death, inevitable and crawling up minute by minute for all of us? Is there something that comes after this? It's the biggest question in the world. So, is it an important subject? Yes. And those stories that I want from you are the very best, nothing but the best, the scariest, the most frightening of all the stories that might be told, because I know they've well. How do I know so many have happened? Because I have received thousands, thousands of emails and ghost stories. I've selected a few, and we will take, of course, from the phone some number tonight. But is it an important question? Is there any more important question in this life than whether we have, whether that's it, whether it's the worms in and out, or whether there's actually something that comes after this? Well, the stories are going to roll tonight. In a moment, we begin Ghost to Ghost. If you have big orange Halloween cojones, you might want to turn the lights off and sort of provide a setting for what's to come, because that's part of it. And people do enjoy being scared. I enjoy being scared, and so I turn out lights. And this program generally scares the hell out of me. Shall we begin? First time caller line, you're on the air. Hi there.
 
 [00:04:08] Caller 1 (Virginia):  
 Hi.
@@ -55,13 +55,13 @@ That's true.
 Yeah.
 
 [00:05:39] Caller 1 (Virginia):  
-And I kept looking for something, you know. And he wanted to go back after about the first twenty minutes. After we'd been down there about an hour, with me saying, " No, let's just walk a little bit more." I had heard him say the words, " Mom, what's that?" about a million times already, but he said it again, and it sounded different. You know, his voice changed, and I stood up and you know straightened up and shined the light down the beach. We were headed back west at this time, and I saw first. I saw feet, you know, and as I took a few more steps, you know, there was you know the rest of this man laying right where the water meets the sand, laying on his back, his feet towards us, laying right where the water meets the sand, and so I
+And I kept looking for something, you know. And he wanted to go back after about the first twenty minutes. After we'd been down there about an hour, with me saying, "No, let's just walk a little bit more." I had heard him say the words, "Mom, what's that?" about a million times already, but he said it again, and it sounded different. You know, his voice changed, and I stood up and you know straightened up and shined the light down the beach. We were headed back west at this time, and I saw first. I saw feet, you know, and as I took a few more steps, you know, there was you know the rest of this man laying right where the water meets the sand, laying on his back, his feet towards us, laying right where the water meets the sand, and so I
 
 [00:06:40] Art Bell:  
 Apparently alive or dead?
 
 [00:06:42] Caller 1 (Virginia):  
-Well, it was hard to tell at this point. And so to answer my son's question, I said, " Well, you know, it's a man laying in the surf." Well, you know how, when you shine your light on somebody, you instinctively you just kind of have this " oops" reaction, and you shine the light right back off.
+Well, it was hard to tell at this point. And so to answer my son's question, I said, "Well, you know, it's a man laying in the surf." Well, you know how, when you shine your light on somebody, you instinctively you just kind of have this " oops" reaction, and you shine the light right back off.
 
 [00:07:03] Art Bell:  
 Right.
@@ -121,13 +121,13 @@ And I sat on the porch, and you know that down on the coast, the wind is always 
 Yes.
 
 [00:11:10] Caller 1 (Virginia):  
-Because down on the beach, they had sort of their one of the cops had said, " Well, what way is the current going?" And one of the men had said, " Well, he was probably from the state park." And I immediately knew that wasn't right for some reason. I just knew that wasn't right.
+Because down on the beach, they had sort of their one of the cops had said, "Well, what way is the current going?" And one of the men had said, "Well, he was probably from the state park." And I immediately knew that wasn't right for some reason. I just knew that wasn't right.
 
 [00:11:27] Art Bell:  
 Any more contact with this man or what's left of him?
 
 [00:11:31] Caller 1 (Virginia):  
-Yes. While I was sitting on the porch, you know, saying, " Who are you?" You know, I was just- I just had to know who he was.
+Yes. While I was sitting on the porch, you know, saying, "Who are you?" You know, I was just- I just had to know who he was.
 
 [00:11:42] Art Bell:  
 Right.
@@ -385,7 +385,7 @@ Yeah, and so she was, of course, you know, distraught and hysterical. And she we
 Blood there.
 
 [00:24:41] Caller 2 (Eric):  
-Yeah, and it was the same wall that you know my dog enjoyed splattering the mouse blood on, which I thought was something. And you know, I was curious at that point. I said, " Did the did they happen to own any pets?" And she said, " Yeah, they owned a small dog, small black dog." And of course, that kind of sent chills down my spine.
+Yeah, and it was the same wall that you know my dog enjoyed splattering the mouse blood on, which I thought was something. And you know, I was curious at that point. I said, "Did the did they happen to own any pets?" And she said, "Yeah, they owned a small dog, small black dog." And of course, that kind of sent chills down my spine.
 
 [00:25:06] Art Bell:  
 I'm sure that'd be last time I obedient.
@@ -511,7 +511,7 @@ The head nurse, he was a lieutenant commander, had been in the Navy for over twe
 Yes.
 
 [00:31:06] Caller 3 (Rob):  
-And he looked at me and he said, " Did you make a note of it?" And I said, " You know, yes, sir." And he said, " Well, that's good." He said, " Because this kind of stuff happens fairly regular." And he said, " Don't be alarmed." And he said it so matter-of-factly, as if to say, " Yeah, we know what this is."
+And he looked at me and he said, "Did you make a note of it?" And I said, "You know, yes, sir." And he said, "Well, that's good." He said, "Because this kind of stuff happens fairly regular." And he said, "Don't be alarmed." And he said it so matter-of-factly, as if to say, "Yeah, we know what this is."
 
 [00:31:25] Art Bell:  
 I got you. All right. Well, thank you very, very much. Well. On the one hand, you dismiss it because it's a psychiatric patient, but then on the other, there's history. I wonder if the insane at death are as likely to incarnate on the other side in some way, if that really is the other side, as the sane. West of the Rockies, you're on the air. Hello.
@@ -745,7 +745,7 @@ And on like hot dog packages, they have the little Wienermobile on. If you ever 
 Yes.
 
 [00:45:59] Caller 6 (Cindy):  
-And she said, ' If that isn't a message from Dad, you know, I don't know what is because we didn't get to say goodbye to him. And so I said, ' Well, that is really strange because most people in their lifetime will never see this car that drives around with the big hot dog on top. And so that kind of tweaked her out, but she felt it was a message. Well, I'm a school teacher, and after the funeral, I came back to Dallas, and my first day back at school, I'm a high school art teacher. One of my students was looking through a big box of old magazines for an idea for an art project, and just this was my first day back from the funeral. Out of the blue, the student says to me, " I don't know why, but I just found a picture in an old magazine of a Wienermobile."
+And she said, ' If that isn't a message from Dad, you know, I don't know what is because we didn't get to say goodbye to him. And so I said, ' Well, that is really strange because most people in their lifetime will never see this car that drives around with the big hot dog on top. And so that kind of tweaked her out, but she felt it was a message. Well, I'm a school teacher, and after the funeral, I came back to Dallas, and my first day back at school, I'm a high school art teacher. One of my students was looking through a big box of old magazines for an idea for an art project, and just this was my first day back from the funeral. Out of the blue, the student says to me, "I don't know why, but I just found a picture in an old magazine of a Wienermobile."
 
 [00:46:41] Art Bell:  
 I know that might do it for me.
@@ -781,7 +781,7 @@ Now it gets a little more strange. I'm almost finished. Okay. I decide I'm going
 Mm-hmm.
 
 [00:47:32] Caller 6 (Cindy):  
-And so I have it in my hands, and I come home, and my mother watched my daughter, who is about seven at the time. And so my little girl comes running up to me as I have this picture of a Wienermobile in my hand, and she was like, " Mommy, mommy, look what Grandma found and Grandma gave me today." And I said, " What's that?" And she opened her hand, and she had the little red weenie whistle in her hand.
+And so I have it in my hands, and I come home, and my mother watched my daughter, who is about seven at the time. And so my little girl comes running up to me as I have this picture of a Wienermobile in my hand, and she was like, "Mommy, mommy, look what Grandma found and Grandma gave me today." And I said, "What's that?" And she opened her hand, and she had the little red weenie whistle in her hand.
 
 [00:47:55] Art Bell:  
 Ha ha ha.
@@ -859,7 +859,7 @@ Right. There shouldn't be any children. At first, I thought it was a family visi
 Sure.
 
 [00:51:03] Caller 7 (Colleen):  
-Well, they would point. Of course, there was no little boy there, and I'd be like, " Well, where is he?" And they would say, " Over there. Can't you see him? He's in the elevator, or he's on top of my dresser. Please take him away."
+Well, they would point. Of course, there was no little boy there, and I'd be like, "Well, where is he?" And they would say, "Over there. Can't you see him? He's in the elevator, or he's on top of my dresser. Please take him away."
 
 [00:51:13] Art Bell:  
 And all of these older people would be seeing him, and you wouldn't.
@@ -931,7 +931,7 @@ Oh yeah. It was like you were just. I don't know how to even explain it. You wer
 You're doing fine.
 
 [00:56:00] Caller 8 (Pat):  
-Yes. And so it left, and I got up to see what the girls were doing, and they were quiet by then. But as I was checking them, there was a terrible pounding on the living room front door, and so I started to go to the front door, and my friend started just sobbing, just saying, " Please don't go to the front door. Don't go. Don't go. It won't do any good." And I was like, " Well, I'm going to go see who's at the door." Well, then the pounding kind of moved around to the garage door.
+Yes. And so it left, and I got up to see what the girls were doing, and they were quiet by then. But as I was checking them, there was a terrible pounding on the living room front door, and so I started to go to the front door, and my friend started just sobbing, just saying, "Please don't go to the front door. Don't go. Don't go. It won't do any good." And I was like, "Well, I'm going to go see who's at the door." Well, then the pounding kind of moved around to the garage door.
 
 [00:56:32] Art Bell:  
 You're like every lady who dies in any horror flick I've ever seen. Yeah, sure. Let's go to the basement. Well, let's go open the door. Oh, let's see who's out there with the kitchen knife. Yeah, right. That's right. That's right. So you go to the door, huh?
@@ -943,7 +943,7 @@ Right. So I go. I'm headed for the kitchen to go to the garage door because that
 Well, it's about time.
 
 [00:57:14] Caller 8 (Pat):  
-Just come back, you know, don't go. But I did. I called the police. I called 911 and got the police. And it was a very exclusive part of Houston, so they were there as fast as you could put the phone down, almost. And I let them in to the house because they wanted to check it out. And my friend was going, " Oh, please, please, no one is here. Just won't do any good." She was hysterical by then. Yeah. So the police checked the doors, and they decided to walk around the perimeter of the house. Well, it had been raining so much, there were no footprints outside at all. Right. But they could hear the pounding on the garage door, to the kitchen. So, they came into the garage, to the kitchen, and tried to open the garage door.
+Just come back, you know, don't go. But I did. I called the police. I called 911 and got the police. And it was a very exclusive part of Houston, so they were there as fast as you could put the phone down, almost. And I let them in to the house because they wanted to check it out. And my friend was going, "Oh, please, please, no one is here. Just won't do any good." She was hysterical by then. Yeah. So the police checked the doors, and they decided to walk around the perimeter of the house. Well, it had been raining so much, there were no footprints outside at all. Right. But they could hear the pounding on the garage door, to the kitchen. So, they came into the garage, to the kitchen, and tried to open the garage door.
 
 [00:58:04] Art Bell:  
 Yes.
@@ -955,7 +955,7 @@ They could not even wedge that door open. My friends had not unpacked all their 
 Right.
 
 [00:58:19] Caller 8 (Pat):  
-So, they said, " Well, we'll go check around at the patio door." So they went to look there, and there had, there was nobody there at all. But when the policemen saw my friend, they remembered that they had been there once before, but they had never been able to find anybody at the house. So my friend said, " Okay, you can leave. You know, it'll be okay. Now we never hear this more than once a night." So I, what do you mean? You never hear this more than once a night? Well, it seems that the original owner that had the house had hung herself in the kitchen.
+So, they said, "Well, we'll go check around at the patio door." So they went to look there, and there had, there was nobody there at all. But when the policemen saw my friend, they remembered that they had been there once before, but they had never been able to find anybody at the house. So my friend said, "Okay, you can leave. You know, it'll be okay. Now we never hear this more than once a night." So I, what do you mean? You never hear this more than once a night? Well, it seems that the original owner that had the house had hung herself in the kitchen.
 
 [00:59:02] Art Bell:  
 This is like the third or the fourth suicide. It seems like suicides, for some reason, are more likely to remain than others. That should be telling. That's a strong message, I think. So she had hung herself.
@@ -1153,7 +1153,7 @@ And, then finally on August 8, you know, I got the news that he had died, and it
 Yes.
 
 [01:10:07] Caller 10 (Elizabeth):  
-And I thought my mom had gone to sleep also, so I wouldn't even think anything. But then at 11:05, exactly four hours after he was pronounced dead, I heard the kitchen door open, and I heard it slam shut, and I heard my brother call out, " Mom, Beth, I'm home." And I remember looking up because you know my clock was right there by my bed, and I'm like, that's wishful thinking. That's just wishful thinking, and I literally cried until I cried myself to sleep. And the next morning, I went in to check on my mom, and she had been awake all night, just crying and crying, you know. And I was just trying to comfort her, and then she said, Beth, last night, I heard the kitchen door open, and I heard it slam, and I heard Lonnie call out, " Mom, Beth, I'm home." And I said, " What time was that?" And she said, " I looked at my clock. It was 11:05."
+And I thought my mom had gone to sleep also, so I wouldn't even think anything. But then at 11:05, exactly four hours after he was pronounced dead, I heard the kitchen door open, and I heard it slam shut, and I heard my brother call out, "Mom, Beth, I'm home." And I remember looking up because you know my clock was right there by my bed, and I'm like, that's wishful thinking. That's just wishful thinking, and I literally cried until I cried myself to sleep. And the next morning, I went in to check on my mom, and she had been awake all night, just crying and crying, you know. And I was just trying to comfort her, and then she said, Beth, last night, I heard the kitchen door open, and I heard it slam, and I heard Lonnie call out, "Mom, Beth, I'm home." And I said, "What time was that?" And she said, "I looked at my clock. It was 11:05."
 
 [01:11:04] Art Bell:  
 Well, gee, what can I say? I guess he did come home one more time, huh?
@@ -1237,7 +1237,7 @@ So he started playing, and he asked the neutral questions at first, and he would
 Yes.
 
 [01:14:10] Caller 11 (Steve):  
-And he asked a question. I don't think he should have asked. He asked the güija, " Do you know when I'm going to die?"
+And he asked a question. I don't think he should have asked. He asked the güija, "Do you know when I'm going to die?"
 
 [01:14:20] Art Bell:  
 And
@@ -1249,7 +1249,7 @@ It was matter of fact. It spelled out "Claro que si," which is, of course. And h
 Yeah.
 
 [01:14:30] Caller 11 (Steve):  
-And he said, " Okay, if you know, you liar." He called it. When? And the güija spelled out in " Esta noche," which is " This night."
+And he said, "Okay, if you know, you liar." He called it. When? And the güija spelled out in " Esta noche," which is " This night."
 
 [01:14:41] Art Bell:  
 Really? Yeah. Huh. A good answer.
@@ -1261,7 +1261,7 @@ Yeah.
 So you just don't do that. And so now, what happened to our friend?
 
 [01:14:51] Caller 11 (Steve):  
-Well, his girlfriend was crying hysterically, like, " Stop this! I'm getting scared." And he's like, " I'm not scared. This is nothing." And so I think my friend told me, like they all started going home, maybe like at one in the morning.
+Well, his girlfriend was crying hysterically, like, "Stop this! I'm getting scared." And he's like, "I'm not scared. This is nothing." And so I think my friend told me, like they all started going home, maybe like at one in the morning.
 
 [01:15:09] Art Bell:  
 Yeah.
@@ -1573,7 +1573,7 @@ Yeah, so I turn down the gravel road, and the gravel road is like a mile complet
 Huh.
 
 [01:35:30] Caller 15 (Darrell):  
-And so I'm just coasting down the gravel road, and he's telling me, you know, well this, that, and the other, and I'm and it's like as soon as I can think of a question, the answer's already there. And he's it's like I'm a computer downloading information or whatever. And so I'm coasting down this gravel road, and like one of the things I was stressing out about was the brakes were bad on my truck, and I was like, oh, there's snow on the ground. It's January. I'm going to have to get out there, you know. And he goes, why don't you go up there to the house, to our old house in the garage, and build a wood fire and do it up there in the garage, and I'm like, I didn't even think of that. What, you know, what's wrong with me? And so I get right down there, and as soon as I get to the pond, right in front of our house, there's this little pond. He's telling me all this stuff, and then he's gone, instantly gone. And so I pull up to the back of the house, and my wife, ex-wife now, comes running out the door. She goes, " Are you all right? Are you all right? Are you all right?" And I go, " Yeah. Why?" And I'm just crying, you know. And she goes, "Because I was sitting in the kitchen watching out the window, and the whole time you're coming down the gravel road, there's this bright white light above the top of your truck, and I thought it was a UFO, and I thought it was going to beam you up or something."
+And so I'm just coasting down the gravel road, and he's telling me, you know, well this, that, and the other, and I'm and it's like as soon as I can think of a question, the answer's already there. And he's it's like I'm a computer downloading information or whatever. And so I'm coasting down this gravel road, and like one of the things I was stressing out about was the brakes were bad on my truck, and I was like, oh, there's snow on the ground. It's January. I'm going to have to get out there, you know. And he goes, why don't you go up there to the house, to our old house in the garage, and build a wood fire and do it up there in the garage, and I'm like, I didn't even think of that. What, you know, what's wrong with me? And so I get right down there, and as soon as I get to the pond, right in front of our house, there's this little pond. He's telling me all this stuff, and then he's gone, instantly gone. And so I pull up to the back of the house, and my wife, ex-wife now, comes running out the door. She goes, "Are you all right? Are you all right? Are you all right?" And I go, "Yeah. Why?" And I'm just crying, you know. And she goes, "Because I was sitting in the kitchen watching out the window, and the whole time you're coming down the gravel road, there's this bright white light above the top of your truck, and I thought it was a UFO, and I thought it was going to beam you up or something."
 
 [01:36:35] Art Bell:  
 Oh, really?
@@ -1741,7 +1741,7 @@ She didn't appear in full body, but it was more like from the waist up. She had 
 You were in immediate lust,
 
 [01:44:24] Caller 17 (Rob):  
-Something of that nature. In any event, I was just staring at her, and I don't remember her lips moving, but somehow she was communicating to me, and she was summoning me. And she said, " Come here, blue eyes. Come here, blue eyes. Come here."
+Something of that nature. In any event, I was just staring at her, and I don't remember her lips moving, but somehow she was communicating to me, and she was summoning me. And she said, "Come here, blue eyes. Come here, blue eyes. Come here."
 
 [01:44:41] Art Bell:  
 Oh,
@@ -1909,19 +1909,19 @@ Okay. When my daughter was a little girl, we lived in a big house in. It was a b
 Right.
 
 [01:56:34] Caller 20 (Sarah):  
-Anyway, so everybody went to sleep, and everything was fine, and we woke up the next morning, and they were we kind of in the kitchen eating breakfast and everything, and they were talking about how cute our kids were, and I said, Oh, they when you meet you know my daughter, and they said, Oh, well, last night they were playing on the stairs, and I said, " Well, it was it you know early in the morning because sometimes she gets up and crawls out of her crib and everything."
+Anyway, so everybody went to sleep, and everything was fine, and we woke up the next morning, and they were we kind of in the kitchen eating breakfast and everything, and they were talking about how cute our kids were, and I said, Oh, they when you meet you know my daughter, and they said, Oh, well, last night they were playing on the stairs, and I said, "Well, it was it you know early in the morning because sometimes she gets up and crawls out of her crib and everything."
 
 [01:57:09] Art Bell:  
 Yes.
 
 [01:57:09] Caller 20 (Sarah):  
-And they said, " They said, well, it was really cute how your son let her back upstairs and you know looked like he was going to put her back to bed." And I said, " Well, I don't have a son. I just have the one daughter." And they looked at each other, and I looked at my husband, and we go, " You know, it's kind of strange that you saw two children."
+And they said, "They said, well, it was really cute how your son let her back upstairs and you know looked like he was going to put her back to bed." And I said, "Well, I don't have a son. I just have the one daughter." And they looked at each other, and I looked at my husband, and we go, "You know, it's kind of strange that you saw two children."
 
 [01:57:33] Art Bell:  
 Yes.
 
 [01:57:33] Caller 20 (Sarah):  
-And he, they go, " Yeah, we saw two children playing on the stairs." And I said, " Well, that's impossible, you know, because we just have the one child." Right. And so kind of, at that point, realized that they'd seen two children, and after that, I was, always, you know, thinking that maybe she had a little playmate in the middle of the night that she got up to go play with,
+And he, they go, "Yeah, we saw two children playing on the stairs." And I said, "Well, that's impossible, you know, because we just have the one child." Right. And so kind of, at that point, realized that they'd seen two children, and after that, I was, always, you know, thinking that maybe she had a little playmate in the middle of the night that she got up to go play with,
 
 [01:58:00] Art Bell:  
 And so the playmate took her back to safety.
@@ -2059,19 +2059,19 @@ Oh, thanks. Yeah, this story begins in a hospital, actually, before the ghost, i
 Sure.
 
 [02:04:24] Caller 21 (Tim):  
-And the next morning he died, and immediately after that, just right at the same time, a clock stopped in her house and would not start back up again. A couple of months later, I was on a train from St. Louis to Minneapolis, which was oh several hundred miles away from where my dad died. Right. And when my dad had been in the hospital, he was in a coma for about a week. I kept meeting people that he worked with who were coming by the hospital, and they kept telling me, " Your dad is really proud of you. He talks about you all the time." And that that phrase, " Your dad is really proud of you," is important because several months later, when I'm on this train, I went to the car behind the one we were riding in, which they had cleared out the car because they were going to drop it off over overnight. But I had to go back there to use the bathroom because the bathroom in our car didn't work. There was one man back there, right, and a very old black man with white hair. And as I passed him, we made eye contact, and he said, " I talked to your father the other day. He's really proud of you."
+And the next morning he died, and immediately after that, just right at the same time, a clock stopped in her house and would not start back up again. A couple of months later, I was on a train from St. Louis to Minneapolis, which was oh several hundred miles away from where my dad died. Right. And when my dad had been in the hospital, he was in a coma for about a week. I kept meeting people that he worked with who were coming by the hospital, and they kept telling me, "Your dad is really proud of you. He talks about you all the time." And that that phrase, "Your dad is really proud of you," is important because several months later, when I'm on this train, I went to the car behind the one we were riding in, which they had cleared out the car because they were going to drop it off over overnight. But I had to go back there to use the bathroom because the bathroom in our car didn't work. There was one man back there, right, and a very old black man with white hair. And as I passed him, we made eye contact, and he said, "I talked to your father the other day. He's really proud of you."
 
 [02:05:53] Art Bell:  
 Just out of the blue, he said that.
 
 [02:05:54] Caller 21 (Tim):  
-Just out of the blue, yeah. And so I, you know, this was in the middle of the night. I was about half asleep, so I didn't really think a whole lot about it. And as I got back to the car, I told the steward in the car I was riding in about it. Said, " You know, there's a elderly gentleman back there who seems a bit confused. Can you go back and check on him?" And so the
+Just out of the blue, yeah. And so I, you know, this was in the middle of the night. I was about half asleep, so I didn't really think a whole lot about it. And as I got back to the car, I told the steward in the car I was riding in about it. Said, "You know, there's a elderly gentleman back there who seems a bit confused. Can you go back and check on him?" And so the
 
 [02:06:23] Art Bell:  
 We've got less than a minute here.
 
 [02:06:25] Caller 21 (Tim):  
-Okay, the steward goes back there and comes back up a couple minutes later by himself, just looking at me like, " What are you talking about?"
+Okay, the steward goes back there and comes back up a couple minutes later by himself, just looking at me like, "What are you talking about?"
 
 [02:06:36] Art Bell:  
 There was nobody there.
@@ -2173,13 +2173,13 @@ Okay, I'm calling to tell you about a friend's house. In North Carolina, was bui
 Yeah, Hurricaneville.
 
 [02:14:25] Caller 23 (Joan):  
-Yes, and we've known these people for a long time. They have a very large, multi-generational family, and they're always inviting other people to come and stay there. And so we went down one time to visit, and she said, " And I want to warn you before you come that we do have a ghost, or multiple ghosts."
+Yes, and we've known these people for a long time. They have a very large, multi-generational family, and they're always inviting other people to come and stay there. And so we went down one time to visit, and she said, "And I want to warn you before you come that we do have a ghost, or multiple ghosts."
 
 [02:14:46] Art Bell:  
 Oh.
 
 [02:14:47] Caller 23 (Joan):  
-And I said, " Oh, great! I thought that was super. I have my chance." And she told us that there was a woman who walks through one certain bedroom, who wears a dark, long, body-fitting dark vest with many buttons down the front, and she has a white blouse underneath it with long, loose sleeves. And that one time, she walked in the room, and somebody had put a crib with a baby there, and she walked right through the crib and the baby, and the mother was just horrified. Took the child and went to a motel for the night. Never stayed in the house again.
+And I said, "Oh, great! I thought that was super. I have my chance." And she told us that there was a woman who walks through one certain bedroom, who wears a dark, long, body-fitting dark vest with many buttons down the front, and she has a white blouse underneath it with long, loose sleeves. And that one time, she walked in the room, and somebody had put a crib with a baby there, and she walked right through the crib and the baby, and the mother was just horrified. Took the child and went to a motel for the night. Never stayed in the house again.
 
 [02:15:29] Art Bell:  
 A normal reaction, I think.
@@ -2335,7 +2335,7 @@ Yeah.
 Yeah. Okay. Well,
 
 [02:22:55] Caller 24 (Michael):  
-I thought it was my dream, and I was thinking I would come to this place. I'm walking through the orchard, it's a full moon, and all of a sudden I hear footsteps behind me. And I turn around just briefly to look, and there's nothing there. So I thought maybe it was a piece of fruit falling or something, so I walk into this open area, and I hear more footsteps. And then I look around and make sure, and there's nothing behind me. So I head up to the end of this valley, and I'm thinking, " Well, the stream- I'm going to come to it, and maybe these people that I'm seeing in the stream are going to be there, and I'll be safe." I get up to the top of the valley, and I realize something's wrong. And I go to turn around, and all of a sudden, this black net comes over top of me.
+I thought it was my dream, and I was thinking I would come to this place. I'm walking through the orchard, it's a full moon, and all of a sudden I hear footsteps behind me. And I turn around just briefly to look, and there's nothing there. So I thought maybe it was a piece of fruit falling or something, so I walk into this open area, and I hear more footsteps. And then I look around and make sure, and there's nothing behind me. So I head up to the end of this valley, and I'm thinking, "Well, the stream- I'm going to come to it, and maybe these people that I'm seeing in the stream are going to be there, and I'll be safe." I get up to the top of the valley, and I realize something's wrong. And I go to turn around, and all of a sudden, this black net comes over top of me.
 
 [02:23:48] Art Bell:  
 A black net.
@@ -2521,13 +2521,13 @@ Yeah, Tony. Tony was always telling me he was going to stick around for a while 
 Yeah, I wonder if we have that choice. So there was Tony. Did he materialize completely, or what?
 
 [02:34:30] Caller 26 (Dwayne):  
-Oh, quite completely. And I reached over and shook his hand, and I said, " How on earth did you do that, Tony?"
+Oh, quite completely. And I reached over and shook his hand, and I said, "How on earth did you do that, Tony?"
 
 [02:34:36] Art Bell:  
 Yes,
 
 [02:34:37] Caller 26 (Dwayne):  
-Says ectoplasm. He says this was really, really hard to do. And he said, " I had a message. I want you to do something for me."
+Says ectoplasm. He says this was really, really hard to do. And he said, "I had a message. I want you to do something for me."
 
 [02:34:47] Art Bell:  
 You're not pulling my leg.
@@ -2635,7 +2635,7 @@ And yeah, and at first he said he was a small child that was killed in a car wre
 That's quite a story. You're saying he lied.
 
 [02:39:00] Caller 27 (Jerry):  
-Yeah, yeah. He told me he lied later, and so, anyways, he tells us this whole story about how he died. And at first, he was really nice, and we were just asking different questions, and then he started to get meaner, meaner, and we started asking, " Are you really a small boy?" And finally, he said, " No, I'm not. Are you stupid?" And started, you know, insulting everyone, and some of the girls started getting scared, and so they were telling the people that were touching the little ring to tell him to leave, and he started saying, " I can do whatever I want, and I won't leave unless I want to." And so they got pushier and pushier, and finally, he said, " You'll be sorry." And so that night, everyone they split their different ways, and two of the girls on their way home. One, the girl driving looks in the rearview mirror, and she sees a shadow person sitting in the back seat. And so they're freaking out. She drives as quickly as she can home. They run inside. It actually was walking back and forth on the porch, and they could see it like a three-dimensional shadow.
+Yeah, yeah. He told me he lied later, and so, anyways, he tells us this whole story about how he died. And at first, he was really nice, and we were just asking different questions, and then he started to get meaner, meaner, and we started asking, "Are you really a small boy?" And finally, he said, "No, I'm not. Are you stupid?" And started, you know, insulting everyone, and some of the girls started getting scared, and so they were telling the people that were touching the little ring to tell him to leave, and he started saying, "I can do whatever I want, and I won't leave unless I want to." And so they got pushier and pushier, and finally, he said, "You'll be sorry." And so that night, everyone they split their different ways, and two of the girls on their way home. One, the girl driving looks in the rearview mirror, and she sees a shadow person sitting in the back seat. And so they're freaking out. She drives as quickly as she can home. They run inside. It actually was walking back and forth on the porch, and they could see it like a three-dimensional shadow.
 
 [02:40:05] Art Bell:  
 And then, well, see, all right, I, you know, I don't know if there's more to it, but I mean, that's the lesson. These things walk through. You open the door, they walk through, and they can be with you for years.
@@ -2653,7 +2653,7 @@ I'm 28.
 And 28, and it still is with you.
 
 [02:40:27] Caller 27 (Jerry):  
-Yeah, it doesn't bother me as much, but that night, one of the people at that house happened to be my girlfriend, and she called me crying, saying something was scratching her wall. I thought, well, maybe it was a mouse in the wall, just making a little scratching noise. And I heard a loud scratch, so I said, " I'm coming over to pick you up. I'll be right there." So I turn on my light and I get up. I hear something over my head, and I look up, and the chains from the fan,
+Yeah, it doesn't bother me as much, but that night, one of the people at that house happened to be my girlfriend, and she called me crying, saying something was scratching her wall. I thought, well, maybe it was a mouse in the wall, just making a little scratching noise. And I heard a loud scratch, so I said, "I'm coming over to pick you up. I'll be right there." So I turn on my light and I get up. I hear something over my head, and I look up, and the chains from the fan,
 
 [02:40:56] Art Bell:  
 Yes,
@@ -2755,7 +2755,7 @@ I think so. I don't. I don't think there's any Ward Cleavers out there.
 That's right.
 
 [02:43:05] Caller 28 (Aaron):  
-So for the longest time, you know, strange things used to happen in the house. My sister, when we used to come home from school, used to literally come home and pet the porch and go, " Nice house, nice house," because she was scared to go inside.
+So for the longest time, you know, strange things used to happen in the house. My sister, when we used to come home from school, used to literally come home and pet the porch and go, "Nice house, nice house," because she was scared to go inside.
 
 [02:43:20] Art Bell:  
 Sure.
@@ -2767,7 +2767,7 @@ And we'd be sitting in the living room watching TV, and you'd look over, and all
 Of course.
 
 [02:43:42] Caller 28 (Aaron):  
-My thirteenth birthday, I decided. Well, we're getting ready to. My mother was going to throw me a party. We're going to have a few friends over, and so I you know ran, took a shower, whatever. And my bedroom was on the top floor, along with my sister, and nobody was upstairs, and so I went to cut on the light in the hallway to run up the steps. Right. And light went out. Poof! I said, " Oh man!" So I'm thirteen. I think we just got through watching Jaws. You know, earlier that week, I ran into the kitchen to get the flashlight, which was up over the counter, and had my towel on. Of course, there's a window there, and the towel fell off, and I'm trying to reach for the flashlight. Of course, Mom didn't like that, so get up here and change. So, so I go running up the steps, and I get all the way up to the top of the steps, and a big sweeping arm, you know, to reach in to cut my light on in the bedroom. Boom! I hit something midstream. I'm thinking I know there's nothing there because it's just empty space there.
+My thirteenth birthday, I decided. Well, we're getting ready to. My mother was going to throw me a party. We're going to have a few friends over, and so I you know ran, took a shower, whatever. And my bedroom was on the top floor, along with my sister, and nobody was upstairs, and so I went to cut on the light in the hallway to run up the steps. Right. And light went out. Poof! I said, "Oh man!" So I'm thirteen. I think we just got through watching Jaws. You know, earlier that week, I ran into the kitchen to get the flashlight, which was up over the counter, and had my towel on. Of course, there's a window there, and the towel fell off, and I'm trying to reach for the flashlight. Of course, Mom didn't like that, so get up here and change. So, so I go running up the steps, and I get all the way up to the top of the steps, and a big sweeping arm, you know, to reach in to cut my light on in the bedroom. Boom! I hit something midstream. I'm thinking I know there's nothing there because it's just empty space there.
 
 [02:44:48] Art Bell:  
 What do you mean you hit something? Like what?
@@ -3031,7 +3031,7 @@ And the ceilings were fairly low, also. Very cozy room, and I had this bank of w
 Yes, when these things begin to happen, not only had you been awake enough, you would have felt it prior to the beginning. There would have been a sort of a foreshock of feeling. But then, when the incident is underway, it's big time.
 
 [02:56:08] Caller 30 (Cynthia):  
-It happened so fast, and I was wide awake. My adrenaline had just dumped into my system, I was just laying there, going, " Oh my gosh, what's happening?" And remember, I said it was a moonlit night.
+It happened so fast, and I was wide awake. My adrenaline had just dumped into my system, I was just laying there, going, "Oh my gosh, what's happening?" And remember, I said it was a moonlit night.
 
 [02:56:20] Art Bell:  
 Oh yes.
@@ -3157,19 +3157,19 @@ And I went up there one day, and I got a map, and went up to the roads above Gri
 Okay.
 
 [03:01:22] Caller 31 (Steve):  
-And so I walked back into the mine, and I walked back into the mine, and I stopped, and I was like, gee, you know, I wonder where the gold is, and I'm looking around. I can't find it, and so I start drilling into the wall with these old tools. And a gentleman dressed in a business suit and a top hat, you know, almost like 1890s, 1900s era, comes and he looks at me and he says, " You're doing that wrong, son."
+And so I walked back into the mine, and I walked back into the mine, and I stopped, and I was like, gee, you know, I wonder where the gold is, and I'm looking around. I can't find it, and so I start drilling into the wall with these old tools. And a gentleman dressed in a business suit and a top hat, you know, almost like 1890s, 1900s era, comes and he looks at me and he says, "You're doing that wrong, son."
 
 [03:01:53] Art Bell:  
 Oh, you're kidding!
 
 [03:01:54] Caller 31 (Steve):  
-No, I said, " Excuse me," and I'm looking around, and I, you know, I'm thinking, " Where did this guy come from?"
+No, I said, "Excuse me," and I'm looking around, and I, you know, I'm thinking, "Where did this guy come from?"
 
 [03:02:01] Art Bell:  
 Yeah,
 
 [03:02:01] Caller 31 (Steve):  
-And I say, " Okay, what's the right way?"
+And I say, "Okay, what's the right way?"
 
 [03:02:07] Art Bell:  
 How about who are you and what are you doing here?
@@ -3187,7 +3187,7 @@ It's bizarre how much gold will affect people.
 You're correct.
 
 [03:02:31] Caller 31 (Steve):  
-So, anyways, he comes over without missing a beat, and he takes the tools out of my hand, and he grabs my hand, and he walks me down to the edge of this mine shaft, and he sinks the pickaxe into the wall, and he starts drilling, and he's like, " Okay, the rest is up to you," and I said, " Okay, thanks for your," and I turned around, and he was gone. The guy had just disappeared, and so I sunk my pickaxe in there, and sure enough, out popped a nugget.
+So, anyways, he comes over without missing a beat, and he takes the tools out of my hand, and he grabs my hand, and he walks me down to the edge of this mine shaft, and he sinks the pickaxe into the wall, and he starts drilling, and he's like, "Okay, the rest is up to you," and I said, "Okay, thanks for your," and I turned around, and he was gone. The guy had just disappeared, and so I sunk my pickaxe in there, and sure enough, out popped a nugget.
 
 [03:03:03] Art Bell:  
 And he took you right to it.
@@ -3259,7 +3259,7 @@ Well, I was entering high school one year, and when my grandmother died, and wel
 Yes.
 
 [03:06:29] Caller 32 (Terry):  
-Anyway, all of a sudden I heard my grandmother's voice, and she yelled at me in my left ear, and she said, " For God's sakes, Terry, you have to put your seatbelt on now!" And I just went, and I looked up at my friend, and she was just listening to the radio, and she obviously hadn't heard it. And I said, " Oh my God, Donna, did you hear that?" And she said, " No, what?" And I said, " Oh, nothing." I said, " I've just got to put my seatbelts on." So I put my seatbelts on, and within two minutes, all of a sudden we hear this explosion, and this truck next to us had a blowout, and it was a huge truck, and so it just starts throwing debris in front of us and everything. And my friend screams and puts her hands up to her face, and I'm like, " Donna, just calm down, take your hands off your face, put them back on the steering wheel, and drive." And I told her to slow down. So she was just scared, and so anyway, she starts slowing down. Well, this truck, because it had a blowout, you know, it tries to slow down as well.
+Anyway, all of a sudden I heard my grandmother's voice, and she yelled at me in my left ear, and she said, "For God's sakes, Terry, you have to put your seatbelt on now!" And I just went, and I looked up at my friend, and she was just listening to the radio, and she obviously hadn't heard it. And I said, "Oh my God, Donna, did you hear that?" And she said, "No, what?" And I said, "Oh, nothing." I said, "I've just got to put my seatbelts on." So I put my seatbelts on, and within two minutes, all of a sudden we hear this explosion, and this truck next to us had a blowout, and it was a huge truck, and so it just starts throwing debris in front of us and everything. And my friend screams and puts her hands up to her face, and I'm like, "Donna, just calm down, take your hands off your face, put them back on the steering wheel, and drive." And I told her to slow down. So she was just scared, and so anyway, she starts slowing down. Well, this truck, because it had a blowout, you know, it tries to slow down as well.
 
 [03:07:38] Art Bell:  
 Yep.
@@ -3331,7 +3331,7 @@ By my seatbelt, and it's strangling me, and I can't breathe. And so I'm trying t
 Yes,
 
 [03:09:52] Caller 32 (Terry):  
-And you know are really concerned and they want to help us. A man and woman go to my friend's side of the car, and then this other gentleman comes to my side, and I'm just really upset and I'm scared. And he grabs my arm and he just starts stroking my arm, and he tells me to focus on his voice. And I said, " How can I do this? I'm strangling. I can't breathe." Yeah. Anyway, and I'm just entombed inside this metal, and I can just barely see my friend through all the metal. And anyway, he just tells me to calm down and listen to his voice and focus on him. I did this, and he just talked constantly. And he told me that when the truck hit us the first time, he had immediately called 911, and so they were on their way out. So anyway, he said, " Just hang on." Well, they tried to get us out of the car, and they couldn't get us out.
+And you know are really concerned and they want to help us. A man and woman go to my friend's side of the car, and then this other gentleman comes to my side, and I'm just really upset and I'm scared. And he grabs my arm and he just starts stroking my arm, and he tells me to focus on his voice. And I said, "How can I do this? I'm strangling. I can't breathe." Yeah. Anyway, and I'm just entombed inside this metal, and I can just barely see my friend through all the metal. And anyway, he just tells me to calm down and listen to his voice and focus on him. I did this, and he just talked constantly. And he told me that when the truck hit us the first time, he had immediately called 911, and so they were on their way out. So anyway, he said, "Just hang on." Well, they tried to get us out of the car, and they couldn't get us out.
 
 [03:10:45] Art Bell:  
 Not a lot of time left, hon.
@@ -3343,7 +3343,7 @@ Okay. Anyway, so finally, the paramedics get there, and the highway patrol. They
 Of course.
 
 [03:10:57] Caller 32 (Terry):  
-And so I'm looking around at all these people, and I see one man standing while the others are kneeling around us. And I'm I look up at him, and I just thought, " Oh my God!" And I look at him, and I said, " Has anybody ever told you that you look just like Jack Collins?" And he just threw his head back and laughed, and then he leaned down and grabbed my face with his hands, and he said, " I am, honey, but that's not important now. The important thing is that you're alive and you're going to be okay."
+And so I'm looking around at all these people, and I see one man standing while the others are kneeling around us. And I'm I look up at him, and I just thought, "Oh my God!" And I look at him, and I said, "Has anybody ever told you that you look just like Jack Collins?" And he just threw his head back and laughed, and then he leaned down and grabbed my face with his hands, and he said, "I am, honey, but that's not important now. The important thing is that you're alive and you're going to be okay."
 
 [03:11:22] Art Bell:  
 Oh, what a story!
@@ -3364,7 +3364,7 @@ Oh, good night. This is Ghost to Ghost AM.
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
 
 [03:13:36] Art Bell:  
-From the high desert town of Pahrump, Nevada. In fact, this is Coast to Coast AM. I'm Art Bell, and we're hour number five right now. On this morning, it's good morning to do five hours, isn't it, Tim? That's very interesting. Fast blast from Tim in Los Angeles, who says, " Art, I'll never, ever, ever listen to Coast Ghost Coast again. Never. I was driving home listening to your show, and I saw a ghost floating. I swerved, nearly hit a cop car. The cop saw what I saw. Asked if I was okay, and told me to go home." You know, Tim. Well, I never said that listening to this program wasn't a conduit for something to happen to you. It didn't come with that guarantee, Tim. In fact, we may be as much of a focus and an open door as any you might create. First time caller line, you're on the air. Hi.
+From the high desert town of Pahrump, Nevada. In fact, this is Coast to Coast AM. I'm Art Bell, and we're hour number five right now. On this morning, it's good morning to do five hours, isn't it, Tim? That's very interesting. Fast blast from Tim in Los Angeles, who says, "Art, I'll never, ever, ever listen to Coast Ghost Coast again. Never. I was driving home listening to your show, and I saw a ghost floating. I swerved, nearly hit a cop car. The cop saw what I saw. Asked if I was okay, and told me to go home." You know, Tim. Well, I never said that listening to this program wasn't a conduit for something to happen to you. It didn't come with that guarantee, Tim. In fact, we may be as much of a focus and an open door as any you might create. First time caller line, you're on the air. Hi.
 
 [03:14:42] Caller 33 (Michael):  
 Hi, how's it going, Art?
@@ -3595,7 +3595,7 @@ Okay,
 What happened?
 
 [03:23:51] Caller 35:  
-Well, anyways, I actually I somehow talked the person that I was with into when we made our trip to Mount Fuji to taking this taking me to the forest. So we went ahead against her wishes, and so we started walking. In we walked, we walked, we walked. It basically looked identical. Everything looked basically the same because it was like the same type of trees and everything. And I made sure to make, I made sure that I wouldn't get myself lost. So we got ourselves to a point, and I saw somebody run by the trees, and so did she. It was a male. He's about probably in his mid twenties or whatever. And we were both pretty, pretty shocked because there was nobody. Nobody goes there. I mean, this, this, this poor young lady. I had her shaking. She was really scared to go up in there. Anyways. I said, " Look at that," and she said, " I see it." And she was just trembling. I said, " Hey," and I ran to the trees, where the trees where he was. And as soon as I got there, there was blood all over this tree, and there was a piece of rope, and it had been. It looked like it had been ripped, or somehow it was. It was like mangled.
+Well, anyways, I actually I somehow talked the person that I was with into when we made our trip to Mount Fuji to taking this taking me to the forest. So we went ahead against her wishes, and so we started walking. In we walked, we walked, we walked. It basically looked identical. Everything looked basically the same because it was like the same type of trees and everything. And I made sure to make, I made sure that I wouldn't get myself lost. So we got ourselves to a point, and I saw somebody run by the trees, and so did she. It was a male. He's about probably in his mid twenties or whatever. And we were both pretty, pretty shocked because there was nobody. Nobody goes there. I mean, this, this, this poor young lady. I had her shaking. She was really scared to go up in there. Anyways. I said, "Look at that," and she said, "I see it." And she was just trembling. I said, "Hey," and I ran to the trees, where the trees where he was. And as soon as I got there, there was blood all over this tree, and there was a piece of rope, and it had been. It looked like it had been ripped, or somehow it was. It was like mangled.
 
 [03:25:13] Art Bell:  
 Where you were in the forest of the dead.
@@ -3673,7 +3673,7 @@ Like he had he was dressed like with a short skirt kind of whatever that's calle
 A kilt?
 
 [03:29:16] Caller 36 (Nancy):  
-Yeah, and a thing going across his chest, and he was just huge. And I said, " This is my imagination." I turned around and I started to iron again.
+Yeah, and a thing going across his chest, and he was just huge. And I said, "This is my imagination." I turned around and I started to iron again.
 
 [03:29:28] Art Bell:  
 Yes.
@@ -3691,7 +3691,7 @@ Like it was a hot poker.
 Right.
 
 [03:29:39] Caller 36 (Nancy):  
-And the hot started to spread out in a circle across my back, and I jumped up and I said, " Okay, but you have to stay downstairs. I'll go upstairs. You stay downstairs." And I ran upstairs and locked the door. Of course, that's not going to do anything, but you know.
+And the hot started to spread out in a circle across my back, and I jumped up and I said, "Okay, but you have to stay downstairs. I'll go upstairs. You stay downstairs." And I ran upstairs and locked the door. Of course, that's not going to do anything, but you know.
 
 [03:29:57] Art Bell:  
 That's all right. It's rational. What I do, lock it anyway. Sure, it can walk right through and munch on you, but lock it anyway.
@@ -3703,7 +3703,7 @@ And then it finally. This happened like about the first two or three months we h
 Yes.
 
 [03:30:11] Caller 36 (Nancy):  
-And my husband, you know, thought I was nuts. He just wouldn't even listen, and so I used to teach catechism, and so one the last time I had all these papers spread out on this big dining room table, and there was a big chandelier above it, and all of a sudden the table started to shake, and I thought, oh no, because it was in California, I thought, oh no, we're having an earthquake, and I looked under the table, and the cat was sound asleep, he hadn't moved, and I looked at the chandelier, and it was still, and my left arm started to flop all over, and I'm right-handed, and so I just leaned back in the chair, and I just said, " Look, ghost, I don't have time to play." And very slowly the table, you know, stopped shaking, and
+And my husband, you know, thought I was nuts. He just wouldn't even listen, and so I used to teach catechism, and so one the last time I had all these papers spread out on this big dining room table, and there was a big chandelier above it, and all of a sudden the table started to shake, and I thought, oh no, because it was in California, I thought, oh no, we're having an earthquake, and I looked under the table, and the cat was sound asleep, he hadn't moved, and I looked at the chandelier, and it was still, and my left arm started to flop all over, and I'm right-handed, and so I just leaned back in the chair, and I just said, "Look, ghost, I don't have time to play." And very slowly the table, you know, stopped shaking, and
 
 [03:31:02] Art Bell:  
 Yes,

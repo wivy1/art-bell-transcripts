@@ -34,7 +34,7 @@ How frequently in your life have you noticed that you've had a completely blank 
 Yes, yes, it was.
 
 [00:05:51] Art Bell:  
-I mean, just all of a sudden, you said to yourself, " Wow, I'm not thinking about a damn thing."
+I mean, just all of a sudden, you said to yourself, "Wow, I'm not thinking about a damn thing."
 
 [00:05:56] Caller 1 (Rex):  
 Exactly.
@@ -187,7 +187,7 @@ Right. There was no face, no facial expression, but it was facing me because jus
 That'd be enough for me. You would know it was a spirit.
 
 [00:11:22] Caller 2 (Anthony):  
-Exactly, exactly. So, like any five, six-year-old young man would do, I ducked under the sheets. I said, " Whoa, wait a minute."
+Exactly, exactly. So, like any five, six-year-old young man would do, I ducked under the sheets. I said, "Whoa, wait a minute."
 
 [00:11:32] Art Bell:  
 That would have been my move too. Right under the covers.
@@ -271,7 +271,7 @@ So it's kind of strange. Well, anyway, he walked through the hallway, and there 
 I know the feeling. No need to describe it.
 
 [00:16:27] Caller 3 (John):  
-Right. There's something else in the room that's a sentient being of some type. Absolutely, and that's when I, you know, kind of got scared and left the room. And then I met, I walked down the hallway and I met my brother in his room, and he said, " Did Dad just walk by?" And I said, " Yes, he did." What? Really? Absolutely. Now the really strange part about it is, my father was wearing a particular sweatshirt that I remember him wearing a lot when I grew up. He used to wear it when he'd work on cars in the garage.
+Right. There's something else in the room that's a sentient being of some type. Absolutely, and that's when I, you know, kind of got scared and left the room. And then I met, I walked down the hallway and I met my brother in his room, and he said, "Did Dad just walk by?" And I said, "Yes, he did." What? Really? Absolutely. Now the really strange part about it is, my father was wearing a particular sweatshirt that I remember him wearing a lot when I grew up. He used to wear it when he'd work on cars in the garage.
 
 [00:16:58] Art Bell:  
 Yes.
@@ -367,7 +367,7 @@ Oh yeah, he said something like, " Oh boy, chili! They knew I was coming.
 Uh huh.
 
 [00:21:47] Caller 4 (Burke):  
-Well, I didn't like chili. I just ate bread. It's nice dinner rolls for us. After we finished eating, Andrew picked up this sugar cube from a little bowl. He said, " You see this? I'm going to feed it to that goat out there."
+Well, I didn't like chili. I just ate bread. It's nice dinner rolls for us. After we finished eating, Andrew picked up this sugar cube from a little bowl. He said, "You see this? I'm going to feed it to that goat out there."
 
 [00:22:03] Art Bell:  
 Goat.
@@ -379,13 +379,13 @@ Goat. Yes, there was a little, little barnyard with a little barn. I think it wa
 Oh yes, all right.
 
 [00:22:12] Caller 4 (Burke):  
-Well, anyway, I said to Andrew, " You can't do that." It says on the sign out there in Norwegian, English, and German, " Please don't feed the animals."
+Well, anyway, I said to Andrew, "You can't do that." It says on the sign out there in Norwegian, English, and German, "Please don't feed the animals."
 
 [00:22:20] Art Bell:  
 Right.
 
 [00:22:20] Caller 4 (Burke):  
-He said, " Oh yeah, watch me."
+He said, "Oh yeah, watch me."
 
 [00:22:24] Art Bell:  
 I've known kids just like your brother.
@@ -409,13 +409,13 @@ Yes, Andrew.
 Andrew.
 
 [00:22:32] Caller 4 (Burke):  
-Yes. Well, we walked outside. Andrew stepped over the two rail fence. He walked around the corner of a little barn. Then he came running back, climbed back over the fence, and said to me, " That goat was evil. It wanted to kill me." He looked around, and he said, " Hey, look at that mine over there. Let's explore it." And I said, " You got lost in that castle in Bergen. You have a bad sense of direction."
+Yes. Well, we walked outside. Andrew stepped over the two rail fence. He walked around the corner of a little barn. Then he came running back, climbed back over the fence, and said to me, "That goat was evil. It wanted to kill me." He looked around, and he said, "Hey, look at that mine over there. Let's explore it." And I said, "You got lost in that castle in Bergen. You have a bad sense of direction."
 
 [00:23:00] Art Bell:  
 You're going to have to get to the point of the story.
 
 [00:23:02] Caller 4 (Burke):  
-Yes. We walked into this mine. He looked to the left and he said, " Hi, how are you?" Yeah. There's a human head in there.
+Yes. We walked into this mine. He looked to the left and he said, "Hi, how are you?" Yeah. There's a human head in there.
 
 [00:23:12] Art Bell:  
 A human head.
@@ -469,7 +469,7 @@ She lived on the bottom floor, and it just it was just unbelievably loud. I said
 Sure.
 
 [00:24:46] Caller 5:  
-The manager, we finally got a hold of. This was one o'clock in the morning. We went inside, and she said, " What is the problem up here? I don't understand this." And I said, " Well, the loud thumping." And she says, " Well, no one's lived in here for about six weeks. This is where Colonel Wilson died." Oh. And I, yeah, and I said I had stepped it off from the front of her condominium to the point of the noise right above us.
+The manager, we finally got a hold of. This was one o'clock in the morning. We went inside, and she said, "What is the problem up here? I don't understand this." And I said, "Well, the loud thumping." And she says, "Well, no one's lived in here for about six weeks. This is where Colonel Wilson died." Oh. And I, yeah, and I said I had stepped it off from the front of her condominium to the point of the noise right above us.
 
 [00:25:16] Art Bell:  
 So you were standing about where it would have come from, right?
@@ -481,7 +481,7 @@ And I also stepped it off from the empty our condominium to the point where the 
 Yes.
 
 [00:25:28] Caller 5:  
-And she put her and manager put her hands on either side of her face and said, " Oh my God, that's exactly where his head was laying when we got him when we found him."
+And she put her and manager put her hands on either side of her face and said, "Oh my God, that's exactly where his head was laying when we got him when we found him."
 
 [00:25:38] Art Bell:  
 Another human head story. Oh my God!
@@ -532,7 +532,7 @@ Thank you so much.
 You bet.
 
 [00:27:23] Art Bell:  
-Take care. That suggests a spirit behind, you know, a spirit left behind, and that brings up all kinds of questions about whether we're really conscious on the other side, and apparently we are. I think from everything I've heard, from all the investigations I've done into ghost phenomena, I would have to say I think we're probably conscious on the other side. Although it seems fairly clear that an awful lot of the dead don't know they're dead; they simply don't know they have died. And that's interesting because you would think any attempted interaction of a consciousness on the other side would immediately notice: " Hey, something's wrong here. I'm passing through walls. People aren't hearing me. Something. You know, I'm dead." Or maybe it's not that easy. Wildcard line, you're on the air. Hello.
+Take care. That suggests a spirit behind, you know, a spirit left behind, and that brings up all kinds of questions about whether we're really conscious on the other side, and apparently we are. I think from everything I've heard, from all the investigations I've done into ghost phenomena, I would have to say I think we're probably conscious on the other side. Although it seems fairly clear that an awful lot of the dead don't know they're dead; they simply don't know they have died. And that's interesting because you would think any attempted interaction of a consciousness on the other side would immediately notice: "Hey, something's wrong here. I'm passing through walls. People aren't hearing me. Something. You know, I'm dead." Or maybe it's not that easy. Wildcard line, you're on the air. Hello.
 
 [00:28:19] Caller 6 (Dean):  
 Hello, sir. How you doing tonight?
@@ -586,7 +586,7 @@ All right, all right. And to make it,
 Yes, sir. To make it very quickly and short. Two weeks later, I'm coming around a left turn in Irving, Texas. Suddenly, it's a rainy thing. All of a sudden, I start losing the grip of the car. I go. I'm just starting to go over a cliff. Suddenly, I stop, sir. I got out of the car. I look around. There's handprints on the front of my car as the rain's dropping like that. You can literally see as somebody tried to stop my car. There are people out there protecting.
 
 [00:31:08] Art Bell:  
-Shades of San Antonio, Texas. All right. Well, that is interesting. Have you ever wondered? Have you ever wondered when you see an accident that's so horrible? You know, a car is totaled. It's mushed. There is nothing, and somehow somebody came through it completely unscathed. It occurs; these things happen, and a lot of times you get stories like the one that man just told. No matter what chaos was around him at the moment, the instant all of this occurred, it does occur, of course, basically in an instant. An accident like that, he kind of gave it to us in slow motion. It may well be that, and who knows why, but there may be some protection. And of course, everybody would say, " Well, then, why doesn't everybody get protected?" I don't know; they just don't. But something that, through it all, won't let you get touched, no matter the mayhem all around you. You hear about these miracles, seeming miracles, all the time. East of the Rockies, you're on the air.
+Shades of San Antonio, Texas. All right. Well, that is interesting. Have you ever wondered? Have you ever wondered when you see an accident that's so horrible? You know, a car is totaled. It's mushed. There is nothing, and somehow somebody came through it completely unscathed. It occurs; these things happen, and a lot of times you get stories like the one that man just told. No matter what chaos was around him at the moment, the instant all of this occurred, it does occur, of course, basically in an instant. An accident like that, he kind of gave it to us in slow motion. It may well be that, and who knows why, but there may be some protection. And of course, everybody would say, "Well, then, why doesn't everybody get protected?" I don't know; they just don't. But something that, through it all, won't let you get touched, no matter the mayhem all around you. You hear about these miracles, seeming miracles, all the time. East of the Rockies, you're on the air.
 
 [00:32:18] Caller 7 (Dave):  
 Hello, Art. How are you this evening?
@@ -961,7 +961,7 @@ It probably wouldn't have done a whole lot of good. I think she was already beyo
 Good that you could realize that.
 
 [00:49:24] Caller 10 (Paul):  
-Man. Anyhow, she looked at me, and she just had this-if you can imagine-a little old lady kind of ornery and just knows that she's pulling the best trick in the world on somebody. She just had that kind of bemused old lady ornery look on her face, and so, like I said, I asked her, " What do you want?" And she just kind of grinned at me and then faded out and disappeared. And we haven't had any-I haven't seen her since then. Or any other. She doesn't, you know, move things around in my house or anything. The only thing that ever happens that might be out of the ordinary is every once in a while, you know, if my wife or and I are in the living room watching television or something, we have a dog, and there's been a few times that she goes in the kitchen because that's where food dish is, and she's like the not the kind of dog that spooks easy. She loves people, and you know, nothing really scares her too much. But she'll be in the kitchen, and we'll just hear her let out a little yip, and then she'll just come running back in the living room and cower at our feet.
+Man. Anyhow, she looked at me, and she just had this-if you can imagine-a little old lady kind of ornery and just knows that she's pulling the best trick in the world on somebody. She just had that kind of bemused old lady ornery look on her face, and so, like I said, I asked her, "What do you want?" And she just kind of grinned at me and then faded out and disappeared. And we haven't had any-I haven't seen her since then. Or any other. She doesn't, you know, move things around in my house or anything. The only thing that ever happens that might be out of the ordinary is every once in a while, you know, if my wife or and I are in the living room watching television or something, we have a dog, and there's been a few times that she goes in the kitchen because that's where food dish is, and she's like the not the kind of dog that spooks easy. She loves people, and you know, nothing really scares her too much. But she'll be in the kitchen, and we'll just hear her let out a little yip, and then she'll just come running back in the living room and cower at our feet.
 
 [00:50:20] Art Bell:  
 Sure.
@@ -1078,7 +1078,7 @@ Well, nothing happens. So we're kind of well. What are we going to do now? Let's
 Right.
 
 [00:54:10] Caller 11 (Dave):  
-And we're like, " Wow, look at that! There's a shack back in the woods." So we all start to approach it, and it appears that someone's sitting inside the shack, actually in the door opening, sitting on a stool, with a shotgun in their hand. This is on Halloween night at, you know, 12 o'clock at night. It's midnight.
+And we're like, "Wow, look at that! There's a shack back in the woods." So we all start to approach it, and it appears that someone's sitting inside the shack, actually in the door opening, sitting on a stool, with a shotgun in their hand. This is on Halloween night at, you know, 12 o'clock at night. It's midnight.
 
 [00:54:30] Art Bell:  
 With a shotgun.
@@ -1186,7 +1186,7 @@ The house still seems haunted. Never seen any people.
 All right, we're running short on- Okay,
 
 [00:57:52] Caller 11 (Dave):  
-Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvettes parked around that house. And I was like, " Are you kidding me? You know, what are you talking about?" He said, " Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvettes parked around that house. You were talking about." Yes, I was. So I decided to grab a friend of mine, and we went out there.
+Okay. About nine months later, a friend of mine tells me that he's seen a bunch of Corvettes parked around that house. And I was like, "Are you kidding me? You know, what are you talking about?" He said, "Man, I just drove by there, you know, an hour ago, and I seen a bunch of Corvettes parked around that house. You were talking about." Yes, I was. So I decided to grab a friend of mine, and we went out there.
 
 [00:58:18] Art Bell:  
 And?
@@ -1375,7 +1375,7 @@ Sometimes the drums were right on the other side of our number ten canvas wall.
 And so you lived through the night.
 
 [01:07:19] Caller 13 (Ann):  
-Yes. About five o'clock, I suddenly got really tired. Five o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. Thirty minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, " My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
+Yes. About five o'clock, I suddenly got really tired. Five o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. Thirty minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
 
 [01:08:00] Art Bell:  
 No, I've got you. Bad night. Thank you.
@@ -1447,7 +1447,7 @@ And the doorknob was turning, and it scared us to death. And I ran to my father'
 Yes, of course.
 
 [01:10:43] Caller 14 (Lynette):  
-And he saw nothing. And this was the same man that, when he died in 1973 after a lengthy illness, he had built a house downtown in the little town of a thousand. And his wife survived him by three weeks, and she was the archetypal evil stepmother. Had no friends, and not a friend of ours. She had two girls that took care of her that my dad had hired, and she died three weeks later, and we were at the cemetery doing interring her. And one of the two girls told me that when she, the day she died, the day they called me before I got there, when someone dies at home, she had been ill and hypochondriac all her life, and so it was not unexpected. And she was older. A police officer just simply sent, and they verify that someone's died. Sure, no big deal. So the police officer was standing there talking to one of these two girls, and or I guess to both of them. And then he turned to, he looked toward the front door, and then he looked to them. He said, " Who was the man that just walked through?" And both of the girls looked at each other and they looked at him and they said, " Well, we didn't see anything." What she told me, or both of the girls told me, is that they had seen a man walking from the front door of the house to the back of the house, down the hall to this woman's bedroom since my father's death.
+And he saw nothing. And this was the same man that, when he died in 1973 after a lengthy illness, he had built a house downtown in the little town of a thousand. And his wife survived him by three weeks, and she was the archetypal evil stepmother. Had no friends, and not a friend of ours. She had two girls that took care of her that my dad had hired, and she died three weeks later, and we were at the cemetery doing interring her. And one of the two girls told me that when she, the day she died, the day they called me before I got there, when someone dies at home, she had been ill and hypochondriac all her life, and so it was not unexpected. And she was older. A police officer just simply sent, and they verify that someone's died. Sure, no big deal. So the police officer was standing there talking to one of these two girls, and or I guess to both of them. And then he turned to, he looked toward the front door, and then he looked to them. He said, "Who was the man that just walked through?" And both of the girls looked at each other and they looked at him and they said, "Well, we didn't see anything." What she told me, or both of the girls told me, is that they had seen a man walking from the front door of the house to the back of the house, down the hall to this woman's bedroom since my father's death.
 
 [01:12:22] Art Bell:  
 Well, there you are. Thank you. I, you know, that's typical in so many ways. Frequently, when one person, one soulmate dies, the other follows very quickly. And of course, the other aspect of that, again, a police officer there to actually observe this. A lot of cops see these things. A lot of cops. Why? Because they're around extremely stressful situations. Frequently, they are around or close to death and dying because they are called right all the time. They're called. So would it surprise you that they would see so many things? Not really. Not really. West of the Rockies, you're on the air. Hi. Hello.
@@ -1495,7 +1495,7 @@ We were shining the flashlights out there and everything. There's nobody out the
 Right.
 
 [01:14:22] Caller 15 (Heather):  
-And so the guys took their turns going in there, and then it was my turn to go in. And normally the gate was open, and nobody had been there forever. The weeds were like four feet tall around everything, so you can tell nobody's been there for years or taking care of it. And the door was stuck open with the weeds. And when it was my turn that night to go, it was the next night. The door was shut, and I'm like, " Oh, that's just wonderful." So I was already scared. So I'm like, " All right, I can do this." So I'm trying to show off, you know, because I was the only chick there. So I like open the door, and I just turn. I go right into the shack part. I look. There's just like an old mattress and some chicken coop wires. And I was like, " Oh, this isn't that bad." And then I'm sitting there and I'm looking around in like where the fenced area and something like to the right of me, the door was on, the door was on the right, the slaughterhouse door, and the other side was the left. And something from the left started running through the weeds, like you know, like you couldn't see anything, but it looked like there was something like four feet tall running through it. It went down this side, went the corner, and it was like going towards the door on the other side of the gate. And I was looking at the door, waiting for something to just jump out me, and I was about to wet myself. And right before it got to the door, something right where it has first started running, something smashed into the fence and just goes and it just shook it back and forth, and the whole fence moved. And I just dropped to my knees and started crying, and I screamed for my boyfriend. The two chicken shit, excuse my language, guys were in the car with the windows rolled up and the doors locked, and I was screaming for him. And I was crying. I was so scared because I like getting scared.
+And so the guys took their turns going in there, and then it was my turn to go in. And normally the gate was open, and nobody had been there forever. The weeds were like four feet tall around everything, so you can tell nobody's been there for years or taking care of it. And the door was stuck open with the weeds. And when it was my turn that night to go, it was the next night. The door was shut, and I'm like, "Oh, that's just wonderful." So I was already scared. So I'm like, "All right, I can do this." So I'm trying to show off, you know, because I was the only chick there. So I like open the door, and I just turn. I go right into the shack part. I look. There's just like an old mattress and some chicken coop wires. And I was like, "Oh, this isn't that bad." And then I'm sitting there and I'm looking around in like where the fenced area and something like to the right of me, the door was on, the door was on the right, the slaughterhouse door, and the other side was the left. And something from the left started running through the weeds, like you know, like you couldn't see anything, but it looked like there was something like four feet tall running through it. It went down this side, went the corner, and it was like going towards the door on the other side of the gate. And I was looking at the door, waiting for something to just jump out me, and I was about to wet myself. And right before it got to the door, something right where it has first started running, something smashed into the fence and just goes and it just shook it back and forth, and the whole fence moved. And I just dropped to my knees and started crying, and I screamed for my boyfriend. The two chicken shit, excuse my language, guys were in the car with the windows rolled up and the doors locked, and I was screaming for him. And I was crying. I was so scared because I like getting scared.
 
 [01:15:51] Art Bell:  
 And you had to go in yourself.
@@ -1507,13 +1507,13 @@ Yes, well, we all dare each other, and I went all the way in, and I was scared s
 Oh, I can imagine this thing.
 
 [01:15:59] Caller 15 (Heather):  
-I mean, I was like, " What the heck was that?" You know? And I didn't know what was going on because you never expect anything to really happen. And so I was like, " Ah!" I screamed for my boyfriend. He had to carry me out because I was so scared I couldn't even walk.
+I mean, I was like, "What the heck was that?" You know? And I didn't know what was going on because you never expect anything to really happen. And so I was like, "Ah!" I screamed for my boyfriend. He had to carry me out because I was so scared I couldn't even walk.
 
 [01:16:11] Art Bell:  
 What do you think you saw? What do you think that was?
 
 [01:16:14] Caller 15 (Heather):  
-What do you think I was? Well, I was thinking about it, and I don't know because there was a guy that was bitching at us about. I'm sorry, my language. I'm only 22. I can do that. There was this guy across the street that never wanted us to go there, and he goes, " No, this place is not for sale, and no, you can't go there." And the house looked like it had covers all over the furniture in it and stuff. And there was another couple things that happened at that place, but I'm sure you're in a hurry to get me off the phone, so I won't tell you that.
+What do you think I was? Well, I was thinking about it, and I don't know because there was a guy that was bitching at us about. I'm sorry, my language. I'm only 22. I can do that. There was this guy across the street that never wanted us to go there, and he goes, "No, this place is not for sale, and no, you can't go there." And the house looked like it had covers all over the furniture in it and stuff. And there was another couple things that happened at that place, but I'm sure you're in a hurry to get me off the phone, so I won't tell you that.
 
 [01:16:39] Art Bell:  
 But no, you tell a good story.
@@ -1537,7 +1537,7 @@ Maybe a cow trying to get out?
 Do you think animals have souls?
 
 [01:17:06] Caller 15 (Heather):  
-I didn't used to, but there's another. Can I tell you something else real quick? Really. I was in my apartment one time and I was sitting there. It was 8:30 at night and I was reading a book. It was I mean, I was wide awake. Okay, and my boyfriend was in the living room watching TV. And I looked down at the end of my bed, and something I couldn't see it. Four little paw prints jump up on the bed like a kitten or a puppy. Starts running towards me, and right when it got to my leg, it disappeared. I go, " What the hell is that?" So I know that wasn't a person. It's obviously a little animal. So I'm assuming that. I guess they do. I mean, I don't know if they have souls. I really don't think they do. But I can. I. I don't know. I don't know. Maybe. Maybe animals are like that too. They don't know if they're dead or not. Maybe they do. Has nine lives.
+I didn't used to, but there's another. Can I tell you something else real quick? Really. I was in my apartment one time and I was sitting there. It was 8:30 at night and I was reading a book. It was I mean, I was wide awake. Okay, and my boyfriend was in the living room watching TV. And I looked down at the end of my bed, and something I couldn't see it. Four little paw prints jump up on the bed like a kitten or a puppy. Starts running towards me, and right when it got to my leg, it disappeared. I go, "What the hell is that?" So I know that wasn't a person. It's obviously a little animal. So I'm assuming that. I guess they do. I mean, I don't know if they have souls. I really don't think they do. But I can. I. I don't know. I don't know. Maybe. Maybe animals are like that too. They don't know if they're dead or not. Maybe they do. Has nine lives.
 
 [01:17:44] Art Bell:  
 All right. Thanks for the story.
@@ -1615,7 +1615,7 @@ We went back in, and it was about the second evening there. I was actually talki
 Right.
 
 [01:23:31] Caller 16 (Steve):  
-And I told them, you know, cut it out. And my daughter says to me, " Well, Dad, I'm not doing nothing, and my brothers are asleep." And about this time, from the basement, the scream starts coming again, and it got very, very cold. By the time I reached her, she was speechless, of course, and I got him out of there.
+And I told them, you know, cut it out. And my daughter says to me, "Well, Dad, I'm not doing nothing, and my brothers are asleep." And about this time, from the basement, the scream starts coming again, and it got very, very cold. By the time I reached her, she was speechless, of course, and I got him out of there.
 
 [01:23:50] Art Bell:  
 You mean suddenly cold?
@@ -1822,7 +1822,7 @@ Maybe for an invitation.
 Yeah.
 
 [01:32:56] Art Bell:  
-I got you, sir. Thank you. There was an interesting- Somebody sent me an interesting fast blast from, I think, the Chicago area. Yeah, here it is. Mandy in Chicago says, " You know, can't call at work. I saw this is tonight. I saw a burly man dressed as a lumberjack, flannel cap, suspenders, at my window, looking in, seemingly tired and lost." And then she adds, " I'm on the ninth floor of a high-rise." First time caller line, you're on the air.
+I got you, sir. Thank you. There was an interesting- Somebody sent me an interesting fast blast from, I think, the Chicago area. Yeah, here it is. Mandy in Chicago says, "You know, can't call at work. I saw this is tonight. I saw a burly man dressed as a lumberjack, flannel cap, suspenders, at my window, looking in, seemingly tired and lost." And then she adds, "I'm on the ninth floor of a high-rise." First time caller line, you're on the air.
 
 [01:33:43] Caller 20 (Nathan):  
 Hi, Art. This is Nathan from Sacramento.
@@ -1999,7 +1999,7 @@ Ah, Mike from Sarasota, Florida.
 Okay, Mike.
 
 [01:44:32] Caller 22 (Mike):  
-Ah, this happened when I was about five years old, and it was kind of like a nightmare the way you remember it, but it actually happened. And I was laying in my bed, and you know, my parents were in the living room, and all of a sudden I felt this like, you know, this presence like everybody talks about, and something like staring at me. And I looked out the window from my bedroom. Yes. And there was a- I you've been calling them shadow people. There was a shadow, you know, the head of a person, and this was like in '66. You know how they wore the men would wear those hats and the long coats. It was winter time. Yes. That's what he was dressed in, and that's all you could make out. Anyhow, I just laid there for I don't know how long. I finally was able to just scream, and my parents came running in, and they were like, " What's wrong?" I was saying, " You know, there's a man at the window. A man at the window." And my parents, you know, ran over, and like I said, it was winter time. All the windows were frosted up, but my window was there was no frost on it.
+Ah, this happened when I was about five years old, and it was kind of like a nightmare the way you remember it, but it actually happened. And I was laying in my bed, and you know, my parents were in the living room, and all of a sudden I felt this like, you know, this presence like everybody talks about, and something like staring at me. And I looked out the window from my bedroom. Yes. And there was a- I you've been calling them shadow people. There was a shadow, you know, the head of a person, and this was like in '66. You know how they wore the men would wear those hats and the long coats. It was winter time. Yes. That's what he was dressed in, and that's all you could make out. Anyhow, I just laid there for I don't know how long. I finally was able to just scream, and my parents came running in, and they were like, "What's wrong?" I was saying, "You know, there's a man at the window. A man at the window." And my parents, you know, ran over, and like I said, it was winter time. All the windows were frosted up, but my window was there was no frost on it.
 
 [01:45:37] Art Bell:  
 Sure.
@@ -2059,7 +2059,7 @@ And my story's not really that scary. We've had some scary encounters, but it's 
 Oh.
 
 [01:48:16] Caller 23 (Patty):  
-And this was some time ago, but oh, maybe about a year after that happened, my kids and I were living at a isolated ranch in Colorado, and it was like an 800-acre ranch on the edge of a wilderness area. I mean, we were way out in the boonies, and we were 30 miles from the closest grocery store. And one night we were sleeping, but my oldest son was 15 at the time, and he was awake. And he said, " He hears this truck, this diesel, come up our driveway." And he thought maybe it was a hay truck or something that had gotten lost, looking for a ranch or something.
+And this was some time ago, but oh, maybe about a year after that happened, my kids and I were living at a isolated ranch in Colorado, and it was like an 800-acre ranch on the edge of a wilderness area. I mean, we were way out in the boonies, and we were 30 miles from the closest grocery store. And one night we were sleeping, but my oldest son was 15 at the time, and he was awake. And he said, "He hears this truck, this diesel, come up our driveway." And he thought maybe it was a hay truck or something that had gotten lost, looking for a ranch or something.
 
 [01:48:58] Art Bell:  
 Yeah, diesel is unmistakable.
@@ -2083,13 +2083,13 @@ Oh yeah, he was. He said he came in, shook his hand, sat down and talked to him.
 And now your son said that Richard was full form. I mean, right?
 
 [01:49:52] Caller 23 (Patty):  
-I asked. I asked him. I said, " Well, what did it feel like when he shook your hand?" You know. Right. And he said, " Just like if anybody else shook your hand, solid and real."
+I asked. I asked him. I said, "Well, what did it feel like when he shook your hand?" You know. Right. And he said, "Just like if anybody else shook your hand, solid and real."
 
 [01:50:02] Art Bell:  
 That's very unusual. Normally, spirits are unable to manifest that physically.
 
 [01:50:07] Caller 23 (Patty):  
-Well, he actually came to another time after this, but on this occasion, the odd thing is in the morning. You know, he's telling us the story, and we're kind of going, " Oh yeah, all right, sure." You know, right? And but we looked, and there was Pepsi cans on the table, and he said, " This is." We were thirty miles from a store that was, even if there would have been one open, you know, at this time and night.
+Well, he actually came to another time after this, but on this occasion, the odd thing is in the morning. You know, he's telling us the story, and we're kind of going, "Oh yeah, all right, sure." You know, right? And but we looked, and there was Pepsi cans on the table, and he said, "This is." We were thirty miles from a store that was, even if there would have been one open, you know, at this time and night.
 
 [01:50:32] Art Bell:  
 Yep. Well, again, you know, there's something about those who take their own lives. I don't know what. I just know there is something different, and by percentage, there are many more of them than of others, and I don't know what that means.
@@ -2167,7 +2167,7 @@ And then I was looking around, and his roommate was a woman who had children, an
 That looked like what?
 
 [01:52:59] Caller 24 (Debbie):  
-He was a large man. He was bald. He had a brown suit and a white shirt. And I knew he was a ghost because I could see the wall behind him, and he had no feet. I could see him, but I couldn't see his feet. He just stopped right at his ankles, and he immediately raised his finger and pointed to the door, and he said, " Get out of my house!"
+He was a large man. He was bald. He had a brown suit and a white shirt. And I knew he was a ghost because I could see the wall behind him, and he had no feet. I could see him, but I couldn't see his feet. He just stopped right at his ankles, and he immediately raised his finger and pointed to the door, and he said, "Get out of my house!"
 
 [01:53:18] Art Bell:  
 Oh my God! Really?
@@ -2179,7 +2179,7 @@ Oh my God! I swear this is a true story. I ran so fast that I tore the carpet ru
 Wow!
 
 [01:53:28] Caller 24 (Debbie):  
-And I went down and told my friend about it, and he immediately wanted to meditate for the ghost to leave the house. This is really true, and I wanted to leave, but he said, " Well, let's just sit down and say, you know, to meditate for the spirit to leave." So we did that, and then right above us, where this room was, where this ghost had been seen by me, I swear to you, we heard footsteps walking out of the room and coming down the stairs, and I was out of the house. We both ran out of the house. We both ran out. I would not go back in the house.
+And I went down and told my friend about it, and he immediately wanted to meditate for the ghost to leave the house. This is really true, and I wanted to leave, but he said, "Well, let's just sit down and say, you know, to meditate for the spirit to leave." So we did that, and then right above us, where this room was, where this ghost had been seen by me, I swear to you, we heard footsteps walking out of the room and coming down the stairs, and I was out of the house. We both ran out of the house. We both ran out. I would not go back in the house.
 
 [01:53:58] Art Bell:  
 So much for meditation.
@@ -2239,13 +2239,13 @@ And she was waving her arms like to stop me.
 Right.
 
 [01:56:51] Caller 25:  
-Well, I couldn't just slam on the brakes, so not you don't do that with a big rig. No, you don't. Kill the guy in the back and throw him through the windshield if you do. So I, by the time I got up there, I was just about level with where she should have been. I got it stopped, and I got out of the truck. I walked all the way around the truck, and I couldn't see anything. And when I got back in the truck, I thought I scratched my head. You know, I thought I'm not tired. There's nothing wrong. What's going on here? There's no gal. Well, then about my dad said, " What's going on?" I said, " Nothing. Go back to sleep, Dad." I thought I saw something in the road. He says, " Well, are you tired?" I said, " No." He said, " Okay." He rolled over, went back to sleep. Well, I drove about four more hours, and the same thing happened again. I saw way out there. I saw this lady, small little woman with a long white dress on.
+Well, I couldn't just slam on the brakes, so not you don't do that with a big rig. No, you don't. Kill the guy in the back and throw him through the windshield if you do. So I, by the time I got up there, I was just about level with where she should have been. I got it stopped, and I got out of the truck. I walked all the way around the truck, and I couldn't see anything. And when I got back in the truck, I thought I scratched my head. You know, I thought I'm not tired. There's nothing wrong. What's going on here? There's no gal. Well, then about my dad said, "What's going on?" I said, "Nothing. Go back to sleep, Dad." I thought I saw something in the road. He says, "Well, are you tired?" I said, "No." He said, "Okay." He rolled over, went back to sleep. Well, I drove about four more hours, and the same thing happened again. I saw way out there. I saw this lady, small little woman with a long white dress on.
 
 [01:57:43] Art Bell:  
 Yes.
 
 [01:57:44] Caller 25:  
-And her arms like mad, and then I haven't had things like this happen. So I thought, you know, what is going? Anyway, by the time I got the truck stopped again, I should have just passed where she was at. I got out of the truck, walked back around the truck, looked everywhere because it's pretty well lit out there. There, there's like lights, you know, along that stretch of highway. Sure. And there was nothing there, nothing anywhere. I got back in the truck and my dad said, " What's going on?" I said, " You know, Dad, maybe you ought to get up." So he got up and I told him what was going on and he said, " Are you tired?" I said, " No, Dad, I'm not. I'm getting there, but I'm not tired yet." And he said, " Well, I feel pretty good. Why don't I take over?" I says, " Well, okay, but I'm not going to go to bed. I'm going to sit up for a while."
+And her arms like mad, and then I haven't had things like this happen. So I thought, you know, what is going? Anyway, by the time I got the truck stopped again, I should have just passed where she was at. I got out of the truck, walked back around the truck, looked everywhere because it's pretty well lit out there. There, there's like lights, you know, along that stretch of highway. Sure. And there was nothing there, nothing anywhere. I got back in the truck and my dad said, "What's going on?" I said, "You know, Dad, maybe you ought to get up." So he got up and I told him what was going on and he said, "Are you tired?" I said, "No, Dad, I'm not. I'm getting there, but I'm not tired yet." And he said, "Well, I feel pretty good. Why don't I take over?" I says, "Well, okay, but I'm not going to go to bed. I'm going to sit up for a while."
 
 [01:58:35] Art Bell:  
 Okay, we don't have much time here.
@@ -2377,7 +2377,7 @@ Cold.
 Not good.
 
 [02:04:09] Caller 27 (Jack):  
-It slammed into me and said, " Don't go in." I heard this in my head. Don't go in. Don't go in. I was trying to go back into my room, and there's my brother, laying there in the bed, being enveloped by this thing.
+It slammed into me and said, "Don't go in." I heard this in my head. Don't go in. Don't go in. I was trying to go back into my room, and there's my brother, laying there in the bed, being enveloped by this thing.
 
 [02:04:26] Art Bell:  
 Holy moly!
@@ -2407,7 +2407,7 @@ And they're screaming, yelling, fur is flying, and they're in the room. They're 
 Yep, there you are.
 
 [02:04:56] Caller 27 (Jack):  
-After it was over, he says, " Jack, what was that? What was it?" He had ice crystals in his hair. Holy smokes! So he said, " I was trying to scream. I was trying to scream, and nothing would come out. Not a thing."
+After it was over, he says, "Jack, what was that? What was it?" He had ice crystals in his hair. Holy smokes! So he said, "I was trying to scream. I was trying to scream, and nothing would come out. Not a thing."
 
 [02:05:12] Art Bell:  
 Did you after before you went, after this being had stopped you, and you saw it at work on your brother with the cats around, could you have gone forward at that point?
@@ -2425,7 +2425,7 @@ Run to my parents' room. There's something wrong with Dennis. There's something 
 Right.
 
 [02:05:37] Caller 27 (Jack):  
-Immediately, my father wakes up, and he's a police officer in the town. He grabs his gun and he runs into the room, and there's this thing is on the wall, and it slides through the window, not out the window, through the window. My dad grabs my brother, and he says to my mom, " He's ice cold. He's ice cold, and I don't feel anything." To the hospital. The next morning, he gets back and he tells me that your brother was treated for hypothermia. They're going to keep him overnight. Holy smokes! So I am never without cats. My brother's never without cats. I swear by them. I mean, and I don't know what was shadow people or whatever it was, but that lingers in my mind, Art.
+Immediately, my father wakes up, and he's a police officer in the town. He grabs his gun and he runs into the room, and there's this thing is on the wall, and it slides through the window, not out the window, through the window. My dad grabs my brother, and he says to my mom, "He's ice cold. He's ice cold, and I don't feel anything." To the hospital. The next morning, he gets back and he tells me that your brother was treated for hypothermia. They're going to keep him overnight. Holy smokes! So I am never without cats. My brother's never without cats. I swear by them. I mean, and I don't know what was shadow people or whatever it was, but that lingers in my mind, Art.
 
 [02:06:26] Art Bell:  
 I'll bet that'll be there forever, imprinted on your brain. Breathe well. I'll tell you that. I appreciate the call, sir. Thank you.
@@ -2461,7 +2461,7 @@ Oh yeah. Well, it was about the size of a VW Beetle, except it wasn't quite as s
 Oh yeah, it's hey, it's a car, you know.
 
 [02:07:34] Caller 28 (Austin):  
-Yeah, well, it was a lot of fun. One night, buddy of mine and I were cruising around out in La Habra, California, near where we lived, and he said, " Oh, why don't we go out to Sleepy Hollow?" And I said, " What the hell is Sleepy Hollow?" He says, " Well, it's a place out in Brea." So the next thing you know, this is right around midnight. We're driving down Brea Canyon Boulevard. This is in the boonies in those days. It's probably all houses by now. Sure. But we're getting we're going down the road a couple of miles. He says, " Hey, it's that dirt road up ahead. Turn off to the right." So we I stop and I turn off onto this dirt road and we start going up into the hills. And there's just a few cabins there, and the road is so narrow that if another car had been coming down, there was we would have no way to pass because it's very, very narrow and very rocky, and it's just a dirt road. And you can see everything that's there-just a few houses scattered here and there. And there's only one road in, and that's the only road out. And finally, we get up to the top of the hill, and the road suddenly makes a jog to the left, and we empty into this open rectangular area that's about eighty feet square. And right there, in front of my headlights, is parked a 1939 Cadillac hearse. Well, I can't even imagine how that Cadillac hearse would have even gotten into such a small passageway. Right. But the hearse wasn't even when I was thinking about it that moment, because right there, dead centered in front of my headlights, is the Phantom of the Opera? That's the only way I can describe it. If you remember what the Phantom of the Opera looked like in the old movies,
+Yeah, well, it was a lot of fun. One night, buddy of mine and I were cruising around out in La Habra, California, near where we lived, and he said, "Oh, why don't we go out to Sleepy Hollow?" And I said, "What the hell is Sleepy Hollow?" He says, "Well, it's a place out in Brea." So the next thing you know, this is right around midnight. We're driving down Brea Canyon Boulevard. This is in the boonies in those days. It's probably all houses by now. Sure. But we're getting we're going down the road a couple of miles. He says, "Hey, it's that dirt road up ahead. Turn off to the right." So we I stop and I turn off onto this dirt road and we start going up into the hills. And there's just a few cabins there, and the road is so narrow that if another car had been coming down, there was we would have no way to pass because it's very, very narrow and very rocky, and it's just a dirt road. And you can see everything that's there-just a few houses scattered here and there. And there's only one road in, and that's the only road out. And finally, we get up to the top of the hill, and the road suddenly makes a jog to the left, and we empty into this open rectangular area that's about eighty feet square. And right there, in front of my headlights, is parked a 1939 Cadillac hearse. Well, I can't even imagine how that Cadillac hearse would have even gotten into such a small passageway. Right. But the hearse wasn't even when I was thinking about it that moment, because right there, dead centered in front of my headlights, is the Phantom of the Opera? That's the only way I can describe it. If you remember what the Phantom of the Opera looked like in the old movies,
 
 [02:09:06] Art Bell:  
 Oh sure.
@@ -2473,7 +2473,7 @@ The sunken eyes, the hollow cheeks, the white pale complexion, and these hollowe
 Yes.
 
 [02:09:30] Caller 28 (Austin):  
-And I raced back down that dirt road until I got back to the pavement. We jumped out of the car. I opened the pop. I popped the front hood. I grabbed my tire iron, and by this time we're starting to recover a little bit from the initial shock, and I said, " Let's go back and take another look."
+And I raced back down that dirt road until I got back to the pavement. We jumped out of the car. I opened the pop. I popped the front hood. I grabbed my tire iron, and by this time we're starting to recover a little bit from the initial shock, and I said, "Let's go back and take another look."
 
 [02:09:48] Art Bell:  
 Oh no, that's where- All right.
@@ -2590,7 +2590,7 @@ I understand now.
 Come to find out that the house in town that this lady had in Branson-there were many stories that people had seen things in that house, but nothing had ever been seen out in the house.
 
 [02:15:05] Art Bell:  
-You realize, other than this audience, perhaps there are a lot of people who would say, " What a bunch of baloney." But you know, once you've seen it yourself, you don't have any more questions. I mean, you don't doubt for one second, do you?
+You realize, other than this audience, perhaps there are a lot of people who would say, "What a bunch of baloney." But you know, once you've seen it yourself, you don't have any more questions. I mean, you don't doubt for one second, do you?
 
 [02:15:23] Caller 29 (Rosemary):  
 No, I'll tell you something else, Art. That night, because we had another night in that house, Mom snored, so I had to sleep downstairs in downstairs bedroom, and I heard moaning behind the bed, and it sounded like a woman who would have like a bad stomachache.
@@ -2761,7 +2761,7 @@ Yeah, it was there. I should have seen her.
 No feet is bad. Not as bad as no heads, but it's bad.
 
 [02:22:05] Caller 31 (Mary):  
-It was scary. So I looked. I closed my eyes and I looked back, and she was gone. And my friend came out then, and I told him all about it, and he was like, " Oh wow!" But we left, and we went for burgers. And while we were gone, something really horrible happened. My brother-in-law had gone. They decided to go off in the woods, and while they were going down the trail, this boulder, just out of nowhere came and like took his head off.
+It was scary. So I looked. I closed my eyes and I looked back, and she was gone. And my friend came out then, and I told him all about it, and he was like, "Oh wow!" But we left, and we went for burgers. And while we were gone, something really horrible happened. My brother-in-law had gone. They decided to go off in the woods, and while they were going down the trail, this boulder, just out of nowhere came and like took his head off.
 
 [02:22:37] Art Bell:  
 Oh my God!
@@ -2851,13 +2851,13 @@ It was flat, maybe thirty feet deep. I mean, you know, the width of it and 150 f
 Right.
 
 [02:26:23] Caller 32 (Roger):  
-And I had this instant shock and pain, but my arms, you know, I spread my right arm out to the right, my left arm out to the left to hold my balance, and I gently went, fell down to the ground, you know, using my right leg for balance. Meanwhile, my left leg is above my head, and boom! I hit the ground. So this man, the 35-year-old man, he comes running down the hill with his son over there and everything. Says, " Are you okay? Are you okay?" And you know, it took him about oh maybe two minutes to get to me. And I says, " Yeah, I'm fine." I says, " I don't know what happened." He says, " Well, that was really a neat kung fu kick." He says, " You do that often?" I says, " Ah, no." He says, " Are you okay?" You know, because I'd landed on my butt. And he says, " Wow, look at your leg. The back of your calf has a big footprint on it." Wow! And it was black. So anyway, and then my ankle started swelling up, and there wasn't any. Well, we took a piece of driftwood or something, and he tied it up on my leg, and we had to walk a mile and a half back to my car. Well, it gets better because he took me to the Marine Corps hospital there at the base, and I spent about two hours in there. They put a full cast on my left leg, but I had to explain to the doctor what happened, and it a Navy ensign and two corpsmen. So they write it in the logbook, and then they type it up in their computer system, and they give me a printout. He says, " I can't put this stuff in your log." Well, he did. He says, " You know what? I can't really leave this cast on you. It's an experimental cast." And he starts giving me the story. Says, " I have to send you over to Tripler Army Hospital, which is about 16 miles away."
+And I had this instant shock and pain, but my arms, you know, I spread my right arm out to the right, my left arm out to the left to hold my balance, and I gently went, fell down to the ground, you know, using my right leg for balance. Meanwhile, my left leg is above my head, and boom! I hit the ground. So this man, the 35-year-old man, he comes running down the hill with his son over there and everything. Says, "Are you okay? Are you okay?" And you know, it took him about oh maybe two minutes to get to me. And I says, "Yeah, I'm fine." I says, "I don't know what happened." He says, "Well, that was really a neat kung fu kick." He says, "You do that often?" I says, "Ah, no." He says, "Are you okay?" You know, because I'd landed on my butt. And he says, "Wow, look at your leg. The back of your calf has a big footprint on it." Wow! And it was black. So anyway, and then my ankle started swelling up, and there wasn't any. Well, we took a piece of driftwood or something, and he tied it up on my leg, and we had to walk a mile and a half back to my car. Well, it gets better because he took me to the Marine Corps hospital there at the base, and I spent about two hours in there. They put a full cast on my left leg, but I had to explain to the doctor what happened, and it a Navy ensign and two corpsmen. So they write it in the logbook, and then they type it up in their computer system, and they give me a printout. He says, "I can't put this stuff in your log." Well, he did. He says, "You know what? I can't really leave this cast on you. It's an experimental cast." And he starts giving me the story. Says, "I have to send you over to Tripler Army Hospital, which is about 16 miles away."
 
 [02:28:12] Art Bell:  
 I know where it is.
 
 [02:28:13] Caller 32 (Roger):  
-And then it gets okay. That was the 2:30 when my leg got broken. So this is now about 5:30 at night. They put me in an ambulance, send me over to Tripler, and I'm in there with a couple of army sergeants and an army captain, and then the full-bird colonel comes in, who would never come in. You know, like with such a little thing as a broken leg, and he just asked everybody to please step aside, and he took complete charge of my leg, and he started asking me all kinds of questions. That was five about five forty-five, continued questioning me, and he says, " Well, you know what? We have to take this cast off because it's an experimental one."
+And then it gets okay. That was the 2:30 when my leg got broken. So this is now about 5:30 at night. They put me in an ambulance, send me over to Tripler, and I'm in there with a couple of army sergeants and an army captain, and then the full-bird colonel comes in, who would never come in. You know, like with such a little thing as a broken leg, and he just asked everybody to please step aside, and he took complete charge of my leg, and he started asking me all kinds of questions. That was five about five forty-five, continued questioning me, and he says, "Well, you know what? We have to take this cast off because it's an experimental one."
 
 [02:28:57] Art Bell:  
 What?
@@ -2887,7 +2887,7 @@ Oh yeah, yeah. I'm laying on my stomach, and he goes in, and they're all taking 
 Right.
 
 [02:29:53] Caller 32 (Roger):  
-He says, " Okay, time to put them back together." So they come along with this cast, and I can remember right now when he put it on. You know how this material just gets red hot as it's solidifying on your leg, and it was the exact same material that they put on a cameo. I says, " Wait a minute! You told me this was an experimental cast." Says, " Well, that was just to get you over here. We had to double check everything." Oh, and I-I don't know what it was that hit my leg, what it was that kicked me, anything else.
+He says, "Okay, time to put them back together." So they come along with this cast, and I can remember right now when he put it on. You know how this material just gets red hot as it's solidifying on your leg, and it was the exact same material that they put on a cameo. I says, "Wait a minute! You told me this was an experimental cast." Says, "Well, that was just to get you over here. We had to double check everything." Oh, and I-I don't know what it was that hit my leg, what it was that kicked me, anything else.
 
 [02:30:26] Art Bell:  
 Sounded like they wondered what it was.

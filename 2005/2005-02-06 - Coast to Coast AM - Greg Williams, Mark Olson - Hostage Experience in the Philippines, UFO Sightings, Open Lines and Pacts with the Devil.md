@@ -108,7 +108,7 @@ Oh yeah, I checked into the Holiday Inn, and I walked over there, and he wasn't 
 So you called her.
 
 [00:18:46] Greg Williams:  
-Yeah, so here I was with nobody, and I called her, and I said, " Well, I, yeah, I guess I'd like to go with you guys." And what they did is they headed down into the southern Philippines, where, unbeknownst to me and most other people, that's where the Abu Sayyaf was active.
+Yeah, so here I was with nobody, and I called her, and I said, "Well, I, yeah, I guess I'd like to go with you guys." And what they did is they headed down into the southern Philippines, where, unbeknownst to me and most other people, that's where the Abu Sayyaf was active.
 
 [00:19:04] Art Bell:  
 Now I think I'm aware of that, and so how did they get you?
@@ -213,13 +213,13 @@ Well, they wanted money. They wanted me to tell them where they could contact th
 Yeah,
 
 [00:27:29] Greg Williams:  
-And you know, I was still even during these interrogations, we're getting a little bit more heated and that kind of thing. Right, I remember there was a telling moment when during our they were still saying, " You are a missionary. We know you're a missionary," and I finally realized it hit me like an anvil over the head. I'd better shut up. I better quit saying I'm not a missionary because these guys, from what I had seen, you know, if I wasn't useful to them in some way, they'd just probably just kill me. And that's when I started playing a little more coy with them and stopped saying that I was not a missionary. But they, it got worse. They did take me down and they shackled me by chain in this little hut. And while at least in the hut, I had some, you know, shade.
+And you know, I was still even during these interrogations, we're getting a little bit more heated and that kind of thing. Right, I remember there was a telling moment when during our they were still saying, "You are a missionary. We know you're a missionary," and I finally realized it hit me like an anvil over the head. I'd better shut up. I better quit saying I'm not a missionary because these guys, from what I had seen, you know, if I wasn't useful to them in some way, they'd just probably just kill me. And that's when I started playing a little more coy with them and stopped saying that I was not a missionary. But they, it got worse. They did take me down and they shackled me by chain in this little hut. And while at least in the hut, I had some, you know, shade.
 
 [00:28:20] Art Bell:  
 Yes.
 
 [00:28:21] Greg Williams:  
-And I did strange little things like playing marbles with seeds in little holes. And one of the highlights was when I was feeling quite in despair. I had this little mole, this little black mole. You know, they have the big long snout. He used to visit once in a while and eat some of my scraps, like any rice that I had on the ground. And one day during the afternoon, he came to visit me, and he didn't even look for food. I was lying down, and he curled up in the back of my knee and went to sleep. And it was like the hand of God touched me and said, " You know, I'm still here."
+And I did strange little things like playing marbles with seeds in little holes. And one of the highlights was when I was feeling quite in despair. I had this little mole, this little black mole. You know, they have the big long snout. He used to visit once in a while and eat some of my scraps, like any rice that I had on the ground. And one day during the afternoon, he came to visit me, and he didn't even look for food. I was lying down, and he curled up in the back of my knee and went to sleep. And it was like the hand of God touched me and said, "You know, I'm still here."
 
 [00:28:59] Art Bell:  
 Yeah. Anyway, you're you were tortured during that time.
@@ -381,7 +381,7 @@ I was working on the cruise missile project.
 Oh,
 
 [00:38:18] Caller 1 (Kate):  
-I was a systems analyst, and you know, basically just analyzing all of the information for the missile. And they had Tomahawk and Sidewinder out there also. And the almost two years that I was working on the project, three days after starting at the lab, I met a gentleman who had an office down the way from mine. And I walked around in the first three days and said hello to everybody and introduced myself. And this gentleman was coming out of his office, and I knew by the name plate that his name was Roger. So I yelled down and I said, " Roger, how are you? Good morning." And he didn't stop. And I thought, okay, maybe he didn't hear me. You know, maybe he has a hearing disability or something. So I kind of hurried behind him and tapped him on the shoulder, and I said, Roger, how are you doing today? My name is Kate. I just started. I just wanted to, you know, introduce myself. And he turned and looked at me, and you could see in his face, his name was not Roger. To start off the story there. So over the next few months, I made friends with Roger. He, in the course of speaking with him on our lunch hours, he, from what I gathered, he was at Roswell. So he said he was seventeen. So that alerted me to the fact that he was born in 1930.
+I was a systems analyst, and you know, basically just analyzing all of the information for the missile. And they had Tomahawk and Sidewinder out there also. And the almost two years that I was working on the project, three days after starting at the lab, I met a gentleman who had an office down the way from mine. And I walked around in the first three days and said hello to everybody and introduced myself. And this gentleman was coming out of his office, and I knew by the name plate that his name was Roger. So I yelled down and I said, "Roger, how are you? Good morning." And he didn't stop. And I thought, okay, maybe he didn't hear me. You know, maybe he has a hearing disability or something. So I kind of hurried behind him and tapped him on the shoulder, and I said, Roger, how are you doing today? My name is Kate. I just started. I just wanted to, you know, introduce myself. And he turned and looked at me, and you could see in his face, his name was not Roger. To start off the story there. So over the next few months, I made friends with Roger. He, in the course of speaking with him on our lunch hours, he, from what I gathered, he was at Roswell. So he said he was seventeen. So that alerted me to the fact that he was born in 1930.
 
 [00:39:51] Art Bell:  
 So this must have been a fairly older fella.
@@ -393,19 +393,19 @@ Yeah, yeah. So in '77, I'm not, you know, let me see, '77, and he was born in '3
 That's fine.
 
 [00:40:04] Caller 1 (Kate):  
-So anyway, during the course of the time that I was there, I only saw him maybe a dozen times, and what bothered me was the fact that he seemed like a very nice fellow, but there was something within his very being that he was fearful of. He did not want to speak of what he was doing. I asked him, well, you know, what do you do here? And he said, " Oh, I, you know, do this and that." But it wasn't happiness that he, you know, liked his job. He was very just fearful. You could tell that there was something going on that he didn't want to be a part of.
+So anyway, during the course of the time that I was there, I only saw him maybe a dozen times, and what bothered me was the fact that he seemed like a very nice fellow, but there was something within his very being that he was fearful of. He did not want to speak of what he was doing. I asked him, well, you know, what do you do here? And he said, "Oh, I, you know, do this and that." But it wasn't happiness that he, you know, liked his job. He was very just fearful. You could tell that there was something going on that he didn't want to be a part of.
 
 [00:40:47] Art Bell:  
 Did you find out what that was?
 
 [00:40:49] Caller 1 (Kate):  
-Well, when I asked him, I kind of trapped him. When I asked him what he was doing, and he kind of hemmed and hawed about it, and then when I asked him again, he came out. I'm a geneticist, and then he stopped really short and said, " I shouldn't have said that." And I said, " So you're in the medical field?" And he said, " I'm a geneticist." I said, " What is a geneticist doing on a naval base?" And he just looked at me and gave me a look like, " Don't ask, do not say another word." And I said, " Okay, I'm not going to say another word."
+Well, when I asked him, I kind of trapped him. When I asked him what he was doing, and he kind of hemmed and hawed about it, and then when I asked him again, he came out. I'm a geneticist, and then he stopped really short and said, "I shouldn't have said that." And I said, "So you're in the medical field?" And he said, "I'm a geneticist." I said, "What is a geneticist doing on a naval base?" And he just looked at me and gave me a look like, "Don't ask, do not say another word." And I said, "Okay, I'm not going to say another word."
 
 [00:41:22] Art Bell:  
 Right.
 
 [00:41:23] Caller 1 (Kate):  
-So, I didn't see him every day. There were weeks that would go by that I didn't see him. But one day, he came out. I was sitting under the tree out in front having my lunch, and he came out and sat down. And I said, " My God, where have you been? I haven't seen you in ages. Are you okay?" He had this look of just mortal fear on his face, and he said, " You have been seen talking with me. Watch your back. Just be careful."
+So, I didn't see him every day. There were weeks that would go by that I didn't see him. But one day, he came out. I was sitting under the tree out in front having my lunch, and he came out and sat down. And I said, "My God, where have you been? I haven't seen you in ages. Are you okay?" He had this look of just mortal fear on his face, and he said, "You have been seen talking with me. Watch your back. Just be careful."
 
 [00:41:55] Art Bell:  
 Great.
@@ -417,7 +417,7 @@ And me, you know, I've been into UFOs and all sorts of things my entire life, an
 But no, stay with Roger. I mean, is there more? Do you know what Roger was doing? Did you figure out what Roger was doing?
 
 [00:42:20] Caller 1 (Kate):  
-Well, I didn't know what Roger was doing, but he told me what he gave me an idea of what he was doing at Roswell. He said he was 17 years old. He had enlisted early. Back then, they didn't need the required documentation that they do now. So, if you were 14 or 15, you could enlist, and they wouldn't ask any questions. And he told me that he was doing guard duty on something that happened in Roswell, and he looked at me like, " You don't need to know."
+Well, I didn't know what Roger was doing, but he told me what he gave me an idea of what he was doing at Roswell. He said he was 17 years old. He had enlisted early. Back then, they didn't need the required documentation that they do now. So, if you were 14 or 15, you could enlist, and they wouldn't ask any questions. And he told me that he was doing guard duty on something that happened in Roswell, and he looked at me like, "You don't need to know."
 
 [00:42:54] Art Bell:  
 All right, Kate, hold tight, and we'll finish this up after the break. From the High Desert in the nighttime, this is Coast to Coast AM Weekend Version. I'm Art Bell. Keep it where you've got it.
@@ -435,13 +435,13 @@ Oh, definitely, Art. And I do apologize that this is such a lengthy story.
 That's okay. Go, go right ahead.
 
 [00:46:27] Caller 1 (Kate):  
-A lot I'm leaving out, but just the gist of it is that was the last time I saw him. But in during the conversation on my lunch hour, I let him know that I knew his name was not Roger, and I said, " I know you feel that we're being watched, so why don't you just blink your eyes once for yes, twice for no." So the conversation was, " You were at Roswell." He blinked once for yes. I said, " The stories that we have heard over the forty some odd years, fifty some odd years, are they all true?" He blinked twice for no. I said, " Was there a crash of a UFO?" He blinked once. The gist of it was that a little less than a fourth of the information that's out there is correct? He said the rest of it is not correct.
+A lot I'm leaving out, but just the gist of it is that was the last time I saw him. But in during the conversation on my lunch hour, I let him know that I knew his name was not Roger, and I said, "I know you feel that we're being watched, so why don't you just blink your eyes once for yes, twice for no." So the conversation was, "You were at Roswell." He blinked once for yes. I said, "The stories that we have heard over the forty some odd years, fifty some odd years, are they all true?" He blinked twice for no. I said, "Was there a crash of a UFO?" He blinked once. The gist of it was that a little less than a fourth of the information that's out there is correct? He said the rest of it is not correct.
 
 [00:47:24] Art Bell:  
 Even a fourth ain't bad.
 
 [00:47:25] Caller 1 (Kate):  
-Even a fourth ain't bad. And so I was being a you know a smart person. I won't say that on the air, but I said, " Did this creature like strawberry milkshakes?" Like we all heard about. And his face softened as though he was remembering a memory that actually made him happy. And he blinked once. And my zinger, you know, we all have our intuition. Well, I call mine my zinger, and my zinger went off, and I knew this man was there. I knew he was telling the truth, and I knew this man was scared. I never saw him again after that day. To get the story going, during this next six months, various animals were found out in Inyokern, which is west of China Lake by about excuse me about eight miles.
+Even a fourth ain't bad. And so I was being a you know a smart person. I won't say that on the air, but I said, "Did this creature like strawberry milkshakes?" Like we all heard about. And his face softened as though he was remembering a memory that actually made him happy. And he blinked once. And my zinger, you know, we all have our intuition. Well, I call mine my zinger, and my zinger went off, and I knew this man was there. I knew he was telling the truth, and I knew this man was scared. I never saw him again after that day. To get the story going, during this next six months, various animals were found out in Inyokern, which is west of China Lake by about excuse me about eight miles.
 
 [00:48:21] Art Bell:  
 Yes.
@@ -489,13 +489,13 @@ The biggest one was some kids, some college kids, driving north on 395, heading 
 Oh, brother!
 
 [00:51:20] Caller 1 (Kate):  
-So anyway, there were animals like this. Well, in the summer, I had had a friend who was a police officer, and he called one night and he said, " You're not working on Friday night. Why don't you do a ride along?" And I'm like, " Hey, great, no problem." Ridgecrest is not really, you know, a big spot for a lot of excitement. So I thought, you know, what the heck?
+So anyway, there were animals like this. Well, in the summer, I had had a friend who was a police officer, and he called one night and he said, "You're not working on Friday night. Why don't you do a ride along?" And I'm like, "Hey, great, no problem." Ridgecrest is not really, you know, a big spot for a lot of excitement. So I thought, you know, what the heck?
 
 [00:51:44] Art Bell:  
 Sure.
 
 [00:51:44] Caller 1 (Kate):  
-So we were having dinner, and we got a call, and some woman out in Inyokern once again out in Inyokern, called and had complained about a week straight, saying that there was a bear going through her trash can, and she called and nobody paid any attention. She said, " I want somebody out here now." So they called my friend, and we went out there, and he told me, " You stay in the car." I'm like, " Yeah, right, sure." So I got out of the car with him. We walked around. She was out in Inyokern. There's mobile homes. There's not any houses, just to set the picture. There were three rows of mobile homes that went down about a mile. They're each on about an acre, and down at the very end of one of these little dirt roads was a big dumpster, and this woman was standing on the porch of her mobile home. Her dogs were in the front yard barking at this creature, and we went around. We heard this grunting noise. Go around the corner of the fence where the bushes, and we see what we thought was a bear, but there are no bears in the desert. But when it turned around, I could not believe my eyes, and my friend Daryl just about-I just
+So we were having dinner, and we got a call, and some woman out in Inyokern once again out in Inyokern, called and had complained about a week straight, saying that there was a bear going through her trash can, and she called and nobody paid any attention. She said, "I want somebody out here now." So they called my friend, and we went out there, and he told me, "You stay in the car." I'm like, "Yeah, right, sure." So I got out of the car with him. We walked around. She was out in Inyokern. There's mobile homes. There's not any houses, just to set the picture. There were three rows of mobile homes that went down about a mile. They're each on about an acre, and down at the very end of one of these little dirt roads was a big dumpster, and this woman was standing on the porch of her mobile home. Her dogs were in the front yard barking at this creature, and we went around. We heard this grunting noise. Go around the corner of the fence where the bushes, and we see what we thought was a bear, but there are no bears in the desert. But when it turned around, I could not believe my eyes, and my friend Daryl just about-I just
 
 [00:53:06] Art Bell:  
 Try me. Give me the best description.
@@ -519,7 +519,7 @@ And-
 So, what did you do?
 
 [00:54:10] Caller 1 (Kate):  
-So anyway, I just yelled at it. I said, " Hey!" I mean, when it looked at me, I swear it looked like it had human eyes. It they didn't glow red like an animal. It was acting kind of like a human that had been out in the forest for all of its life. And it made no, it didn't try to come at us. It didn't scream at us. It just grunted and was looking for food. It was just foraging. That's all it was doing.
+So anyway, I just yelled at it. I said, "Hey!" I mean, when it looked at me, I swear it looked like it had human eyes. It they didn't glow red like an animal. It was acting kind of like a human that had been out in the forest for all of its life. And it made no, it didn't try to come at us. It didn't scream at us. It just grunted and was looking for food. It was just foraging. That's all it was doing.
 
 [00:54:42] Art Bell:  
 Then what? It just left.
@@ -543,7 +543,7 @@ Yes, may I finish off?
 Yes.
 
 [00:55:16] Caller 1 (Kate):  
-Okay, I never saw Roger again. That was in 1977. I ran across Roger in 1992 in San Diego. I was down visiting relatives and at a supermarket, and I saw him shopping in a supermarket. Again, I called out, " Roger." He didn't turn around, so I went and tapped him on the shoulder, and he said, " Oh my God, you cannot be seen talking to me." He said, " Kate, I'm supposed to be dead. You've got to get away from me." And I just, I was just kind of stunned. And it's very hard to stun me. And I didn't say much. And he turned around and walked away. In the year 2003, I hadn't seen or heard about Roger. I mean, it's not like we exchanged Christmas cards.
+Okay, I never saw Roger again. That was in 1977. I ran across Roger in 1992 in San Diego. I was down visiting relatives and at a supermarket, and I saw him shopping in a supermarket. Again, I called out, "Roger." He didn't turn around, so I went and tapped him on the shoulder, and he said, "Oh my God, you cannot be seen talking to me." He said, "Kate, I'm supposed to be dead. You've got to get away from me." And I just, I was just kind of stunned. And it's very hard to stun me. And I didn't say much. And he turned around and walked away. In the year 2003, I hadn't seen or heard about Roger. I mean, it's not like we exchanged Christmas cards.
 
 [00:56:04] Art Bell:  
 Yeah.
@@ -603,7 +603,7 @@ Yes, sir.
 Is there all right? Is there anything that you saw? I mean, the tape is self-evident. It's just self-evident, but is there anything that you saw? Boy, that is so convincing. Any, can you give us an idea of how far away this thing was from you?
 
 [00:58:38] Mark Olson:  
-I'd say maybe a mile, if that. It was. It just came right over the mountain. The first thing it did was it came from behind the mountain and then went back down behind it again. Then it popped back up, and by that time I was ready with the camcorder, going, " What is that?" And as I videotaped this thing, it went straight up and then went right over my head.
+I'd say maybe a mile, if that. It was. It just came right over the mountain. The first thing it did was it came from behind the mountain and then went back down behind it again. Then it popped back up, and by that time I was ready with the camcorder, going, "What is that?" And as I videotaped this thing, it went straight up and then went right over my head.
 
 [00:59:00] Art Bell:  
 It's got three distinct white lights. Were they light white? Rather,
@@ -717,7 +717,7 @@ No, nobody in general. I don't know why I was talking like that, but and a voice
 Ah.
 
 [01:02:55] Caller 2:  
-I you know I don't normally hear voices in my head, and so I said, " Who is this?" I thought I was crazy, and the voice told me that it was Satan.
+I you know I don't normally hear voices in my head, and so I said, "Who is this?" I thought I was crazy, and the voice told me that it was Satan.
 
 [01:03:05] Art Bell:  
 Well, see, that should have been an alert right there.
@@ -732,16 +732,16 @@ Yeah, Satan. But nevertheless, curious, I suppose.
 Well, yeah, it was curiosity, and
 
 [01:03:14] Art Bell:  
-Somebody says it's something. Says, " I'm Satan," and I mean, it's hard to imagine what you responded to that. I mean, what did you respond? I'm Satan, and you said?
+Somebody says it's something. Says, "I'm Satan," and I mean, it's hard to imagine what you responded to that. I mean, what did you respond? I'm Satan, and you said?
 
 [01:03:29] Caller 2:  
-I said, " Well, I don't want anything to do with you." Oh, and he says, " But I can help you." I said, " Well, yeah, but you know, what do you want?"
+I said, "Well, I don't want anything to do with you." Oh, and he says, "But I can help you." I said, "Well, yeah, but you know, what do you want?"
 
 [01:03:38] Art Bell:  
 Ha! That's the right question.
 
 [01:03:41] Caller 2:  
-He says, " Nothing."
+He says, "Nothing."
 
 [01:03:43] Art Bell:  
 I don't know if that's the right answer.
@@ -894,13 +894,13 @@ But yes, it's not hallucination.
 Yes.
 
 [01:11:11] Caller 3 (Bill):  
-So what happened? I meet him. First of all, what was strange was I had a compulsion to go. Just one night, I said I had to go down there, and I asked my wife to come with me. It was raining out in a storm. She says, " You're a crazy driver. I'm not going to go with you at night. You want to wait till morning? I'll go with you." I said, " Well, I really, for some, I was under compulsion to go." So I just left, and she says, " Don't get beamed up, Scotty. You know." So I meet my brother down there, and after being there a couple of days, and he's with his wife. He says, at that time in that time frame, the there was a collapse of a radio telescope, a 300 foot in diameter, down in Green Bank, West Virginia, and it was in the papers at the time. And
+So what happened? I meet him. First of all, what was strange was I had a compulsion to go. Just one night, I said I had to go down there, and I asked my wife to come with me. It was raining out in a storm. She says, "You're a crazy driver. I'm not going to go with you at night. You want to wait till morning? I'll go with you." I said, "Well, I really, for some, I was under compulsion to go." So I just left, and she says, "Don't get beamed up, Scotty. You know." So I meet my brother down there, and after being there a couple of days, and he's with his wife. He says, at that time in that time frame, the there was a collapse of a radio telescope, a 300 foot in diameter, down in Green Bank, West Virginia, and it was in the papers at the time. And
 
 [01:12:03] Art Bell:  
 That's a big radio telescope, three hundred feet in diameter.
 
 [01:12:07] Caller 3 (Bill):  
-Yes, and he says, " Let's go down to Green Bank and take a look at it." So we get down there, and we started heading off into the woods, having no idea. And have many antennas down there. They're like six, seven, eight, ten stories high. Some of these things.
+Yes, and he says, "Let's go down to Green Bank and take a look at it." So we get down there, and we started heading off into the woods, having no idea. And have many antennas down there. They're like six, seven, eight, ten stories high. Some of these things.
 
 [01:12:25] Art Bell:  
 Yes, sir.
@@ -936,7 +936,7 @@ No. That was reported in the paper. Was on a calm, windless night. So we look at
 Yes.
 
 [01:14:02] Caller 3 (Bill):  
-And I, at a later date, I had talked to a woman where these radio astronomers eat in a luncheonette. I went in there, and I asked, " Was there anyone working the night of that collapse?" And they brought out this elderly woman from the rear, and she says I was. I said, " Can you tell me what went on that night?"
+And I, at a later date, I had talked to a woman where these radio astronomers eat in a luncheonette. I went in there, and I asked, "Was there anyone working the night of that collapse?" And they brought out this elderly woman from the rear, and she says I was. I said, "Can you tell me what went on that night?"
 
 [01:14:20] Art Bell:  
 Uh huh.
@@ -1014,7 +1014,7 @@ Yes. In other words, I had always wished I was seeing a UFO, never realizing. An
 Yes.
 
 [01:17:56] Caller 3 (Bill):  
-And as we make an turn, they had the oldest tree in West Virginia was on a right. As we just we make a right angle turn and is a range of mountains right ahead. We're almost like on a forty five degree angle going up. When my brother saw something come down and hover over the mountain, he brings it to my attention. He says, " You see that?" He says, " It doesn't look like a helicopter and it doesn't look like a plane." Let's pull the car over and take a look. So as I'm looking at this thing from arm's length, it looked like the size at arm's length the size of a pea. It was brown, and it seemed to be emitting something into atmosphere, brownish, like was spraying something three times the length of his body. While I'm getting a fix on it before I get out of the car, this thing disappears. So I doubt in my senses. I get out of the car. My brother brings to my attention. He says, " Look at that contrail above us. Like a J. It's a vertical, like a J contrail." I said, " Well, whatever that was, it went up into the stratosphere, you know." So I look over his shoulder, and what's coming down out of the sky is a bigger than the moon. It's this cold. It was a UFO coming down, and clouds swirling on the circumference of it, like in a storm. And it was so dramatic. It had this that if you placed Jesus in it, on in that luminescent disc, it would look. You know, it was
+And as we make an turn, they had the oldest tree in West Virginia was on a right. As we just we make a right angle turn and is a range of mountains right ahead. We're almost like on a forty five degree angle going up. When my brother saw something come down and hover over the mountain, he brings it to my attention. He says, "You see that?" He says, "It doesn't look like a helicopter and it doesn't look like a plane." Let's pull the car over and take a look. So as I'm looking at this thing from arm's length, it looked like the size at arm's length the size of a pea. It was brown, and it seemed to be emitting something into atmosphere, brownish, like was spraying something three times the length of his body. While I'm getting a fix on it before I get out of the car, this thing disappears. So I doubt in my senses. I get out of the car. My brother brings to my attention. He says, "Look at that contrail above us. Like a J. It's a vertical, like a J contrail." I said, "Well, whatever that was, it went up into the stratosphere, you know." So I look over his shoulder, and what's coming down out of the sky is a bigger than the moon. It's this cold. It was a UFO coming down, and clouds swirling on the circumference of it, like in a storm. And it was so dramatic. It had this that if you placed Jesus in it, on in that luminescent disc, it would look. You know, it was
 
 [01:19:25] Art Bell:  
 That kind of dramatic. Yeah, gotcha.
@@ -1032,13 +1032,13 @@ And I could tell it was spinning from the turning of the clouds, like a storm ri
 Okay, we're kind of short on time here, so
 
 [01:19:52] Caller 3 (Bill):  
-Okay. And so my brother had binoculars. He said he saw leading windows on the side. What happened is we continue on our trip. We go into Maryland, nineteen. I look to my right. I see this little pea shaped thing coming again, and all of a sudden it increased to the size of a golf ball, and I noticed it didn't have a 3D look to it, and if you draw a circle like five feet in diameter, it was shimmering. So I said to myself, " This is like a projected image. I manipulate an image." So I get out of the car. I have the camcorder. I turn to my left and I'm looking at a UFO across the road, the size of a VW. It was a metallic brown. I could see dark windows on it, and I couldn't tell if it was spinning.
+Okay. And so my brother had binoculars. He said he saw leading windows on the side. What happened is we continue on our trip. We go into Maryland, nineteen. I look to my right. I see this little pea shaped thing coming again, and all of a sudden it increased to the size of a golf ball, and I noticed it didn't have a 3D look to it, and if you draw a circle like five feet in diameter, it was shimmering. So I said to myself, "This is like a projected image. I manipulate an image." So I get out of the car. I have the camcorder. I turn to my left and I'm looking at a UFO across the road, the size of a VW. It was a metallic brown. I could see dark windows on it, and I couldn't tell if it was spinning.
 
 [01:20:41] Art Bell:  
 Well, that's pretty close up. So you got this on film?
 
 [01:20:44] Caller 3 (Bill):  
-No, I didn't catch what happened. Is when I'm looking at this object, I said the first reaction I had is, " Why would this thing kill me?" You know, because I knew I was looking something from another universe. You know, it was just like an instinctive thought. But then I felt like a connection with it, you know, not threatened or anything.
+No, I didn't catch what happened. Is when I'm looking at this object, I said the first reaction I had is, "Why would this thing kill me?" You know, because I knew I was looking something from another universe. You know, it was just like an instinctive thought. But then I felt like a connection with it, you know, not threatened or anything.
 
 [01:21:04] Art Bell:  
 Okay, we're going to have to go. So, anything else you want to add?
@@ -1098,19 +1098,19 @@ Another fireman. And back in my rookie career, I'd worked an accident where we h
 Yeah, I was about to say 40 minutes of CPR is exhausting.
 
 [01:23:11] Caller 4 (Gene):  
-It is. It's a rough deal. So the hospital crew's working him, and I'm leaned up against the wall in the ER, and I kind of saw somebody out of the corner of my eye. Looked, and there's a guy standing next to me, and he goes, " I wish they'd just leave me alone."
+It is. It's a rough deal. So the hospital crew's working him, and I'm leaned up against the wall in the ER, and I kind of saw somebody out of the corner of my eye. Looked, and there's a guy standing next to me, and he goes, "I wish they'd just leave me alone."
 
 [01:23:30] Art Bell:  
 What?
 
 [01:23:31] Caller 4 (Gene):  
-And I said, " Excuse me?" I said, " I just wish they would just let me go."
+And I said, "Excuse me?" I said, "I just wish they would just let me go."
 
 [01:23:36] Art Bell:  
 Oh my god!
 
 [01:23:36] Caller 4 (Gene):  
-And the doctor that was working, he looked at me, and I, you can just tell he saw the same thing, and that's when he called the code. He says, " That's it. We can't do any more." And I was freaked out. There was a physician assistant there.
+And the doctor that was working, he looked at me, and I, you can just tell he saw the same thing, and that's when he called the code. He says, "That's it. We can't do any more." And I was freaked out. There was a physician assistant there.
 
 [01:23:52] Art Bell:  
 Did the two of you discuss this? How could you not?
@@ -1206,7 +1206,7 @@ Yeah, you do. In case in point, I was going to tell you about this car accident 
 Sure.
 
 [01:31:04] Caller 4 (Gene):  
-And we had two that were obviously gone when we got there in the front seat. They it was a small car. I think it was a Volkswagen Jetta versus a Dodge van, head on. And there was a girl in the back seat. She was conscious, broken bones. I'm in the back seat working with her, and there was a girl outside banging on the window, yelling and screaming. And I'm looking at her, and her, and she kept saying, " My sister, my sister." And I'm like, you know, okay, you know, I just figured maybe she was out of her body, need to go back in her body. She kept saying, " Her sister, sister." Well, she went unconscious, and we transferred to the hospital. She came conscious again. She kept, you know, yelling for another girl's name. And later, I found out this was her twin sister that had died two years before in a car accident, about three or four blocks away from where that had happened. So she saw her sister. I saw her sister, and her sister is panicking, wanting us to make sure that we're doing everything we're doing.
+And we had two that were obviously gone when we got there in the front seat. They it was a small car. I think it was a Volkswagen Jetta versus a Dodge van, head on. And there was a girl in the back seat. She was conscious, broken bones. I'm in the back seat working with her, and there was a girl outside banging on the window, yelling and screaming. And I'm looking at her, and her, and she kept saying, "My sister, my sister." And I'm like, you know, okay, you know, I just figured maybe she was out of her body, need to go back in her body. She kept saying, "Her sister, sister." Well, she went unconscious, and we transferred to the hospital. She came conscious again. She kept, you know, yelling for another girl's name. And later, I found out this was her twin sister that had died two years before in a car accident, about three or four blocks away from where that had happened. So she saw her sister. I saw her sister, and her sister is panicking, wanting us to make sure that we're doing everything we're doing.
 
 [01:32:07] Art Bell:  
 No wonder you couldn't figure it out.
@@ -1332,13 +1332,13 @@ I believe he was dead. Yes, I'm sure he was dead. And then all of a sudden, he s
 Wonderful.
 
 [01:37:33] Caller 5 (Debbie):  
-And he said, " Debbie, where was I when you walked in the room?" And I said, " You were right here in bed."
+And he said, "Debbie, where was I when you walked in the room?" And I said, "You were right here in bed."
 
 [01:37:41] Art Bell:  
 Yes.
 
 [01:37:41] Caller 5 (Debbie):  
-And he said, " No, no, I wasn't. I was over by the window, which is where I started looking." He said, " I was over by the window, yelling for you. Hold on to me. I don't want to go. I'm not ready. Hold on to me. You were looking right at me. You held on to me, and you kept me here." And I'm like, " Okay." And then his roommate heard all the noise from the bed, and said, " What are you guys doing over there?" And so that's my story.
+And he said, "No, no, I wasn't. I was over by the window, which is where I started looking." He said, "I was over by the window, yelling for you. Hold on to me. I don't want to go. I'm not ready. Hold on to me. You were looking right at me. You held on to me, and you kept me here." And I'm like, "Okay." And then his roommate heard all the noise from the bed, and said, "What are you guys doing over there?" And so that's my story.
 
 [01:38:10] Art Bell:  
 Well, that's one whale of a story.
@@ -1518,7 +1518,7 @@ You know, these are things that you know thirty years later let you know that yo
 Or should have hit you. In other words, he braked after he passed through you.
 
 [01:44:35] Caller 7 (Laura):  
-Right. He, you know, he didn't have any reaction to it. You know, he just he hit it, brakes, and he stopped somewhere down the road. And people came running up to us, other cars, and they're screaming, " We saw you get hit. We saw you got hit." And my husband and I, we were just like, you know, we were just like totally freaked out. We were just so stunned, people, you know, they ran up to us, and they're looking, and they realize we're not damaged, we're not hit. They realize something was wrong. You know, we weren't, you know, smeared all over the road,
+Right. He, you know, he didn't have any reaction to it. You know, he just he hit it, brakes, and he stopped somewhere down the road. And people came running up to us, other cars, and they're screaming, "We saw you get hit. We saw you got hit." And my husband and I, we were just like, you know, we were just like totally freaked out. We were just so stunned, people, you know, they ran up to us, and they're looking, and they realize we're not damaged, we're not hit. They realize something was wrong. You know, we weren't, you know, smeared all over the road,
 
 [01:45:10] Art Bell:  
 Which you probably should have been. And so, not only did you see this happen, but there were other witnesses who saw what should have happened.
@@ -1530,7 +1530,7 @@ Mm-hmm. Exactly.
 Did any of the witnesses describe the crash that didn't happen, or the meshing of the vehicles in the way you described? Did they see it that way, or how did they see it?
 
 [01:45:35] Caller 7 (Laura):  
-Well, I think I can remember two things very distinctly. One was this one man that came up to us, and he was like literally howling. I saw him hit you. I saw him hit you, and then he just gets this really stunned look, like the realization hit him, and he's just like, " How? Why?" You know, he just was like standing back, and other people are standing back, and I think it was like collectively we kind of realized something very strange happened, and you know, people just were looking at us like we were terribly strange, and at the guy down, you know, he was farther down the road, the one who had should have hit us or did hit us, and he got out of his car and he just was looking stunned and got in his car and drove off.
+Well, I think I can remember two things very distinctly. One was this one man that came up to us, and he was like literally howling. I saw him hit you. I saw him hit you, and then he just gets this really stunned look, like the realization hit him, and he's just like, "How? Why?" You know, he just was like standing back, and other people are standing back, and I think it was like collectively we kind of realized something very strange happened, and you know, people just were looking at us like we were terribly strange, and at the guy down, you know, he was farther down the road, the one who had should have hit us or did hit us, and he got out of his car and he just was looking stunned and got in his car and drove off.
 
 [01:46:24] Art Bell:  
 What do you think happened?
@@ -1725,7 +1725,7 @@ Okay. I haven't seen it for a few years, but what I remembered as a child, when 
 Thirty foot round hole.
 
 [01:58:27] Caller 9 (Kimberly):  
-Yeah, and it's over the years the family has just let it get bushy. I don't know if you can see it from the air. I don't know. I mean, that's a fair-sized hole. The walls are. I had said to you on the phone earlier, like a marble, and my daughter was listening, and she said, " Mom, you don't know that's marble." And I said, " Well, yeah, I know, but the only way I could describe it."
+Yeah, and it's over the years the family has just let it get bushy. I don't know if you can see it from the air. I don't know. I mean, that's a fair-sized hole. The walls are. I had said to you on the phone earlier, like a marble, and my daughter was listening, and she said, "Mom, you don't know that's marble." And I said, "Well, yeah, I know, but the only way I could describe it."
 
 [01:58:52] Art Bell:  
 It was like marble.
@@ -1791,7 +1791,7 @@ Oh yeah, like each summer you would go and you'd think, well, what can we take t
 Of the poor little girl who was lowered into the hole.
 
 [02:00:52] Caller 9 (Kimberly):  
-Like he had, I don't know, a hundred feet of rope, and he's going to tie it to the tree. I said, " No, you know."
+Like he had, I don't know, a hundred feet of rope, and he's going to tie it to the tree. I said, "No, you know."
 
 [02:00:56] Art Bell:  
 Did you actually throw flashlights in there?
@@ -1977,7 +1977,7 @@ Very, very, very grim. The firefighters and paramedics were there, though, at th
 And so, what happened with him? I mean, with such a grim prognosis.
 
 [02:09:00] Caller 10 (Jeannie):  
-Well, several weeks later, we tried to put the story together for Andrew in six-year-old terms. He, at that time, was able to talk, even though he had an endotracheal tube placed. And he argued with me, and said that no, mom, that he did not ride in the helicopter. He rode over it. He said that he could see himself as he looked down, and he said that he saw a light, and he saw God and the angels, and he saw his dad. Well, his dad had died in a car accident when I was six weeks pregnant with Andrew. Andrew never saw his dad. I asked him how he knew who his daddy was and who the angels were, and he looked at me and said, " Mom, they're wearing name tags." Like that was something that everyone should know. He described God as a very old man with a long beard and long white dress on, and he told me that his daddy told him to come back to Earth because his mommy still needed him. A few hours after the accident, I questioned why the accident had to happen on Christmas Day, and someone told me that Andrew was a Christmas miracle for that he was still with us. Andrew has a very brave spirit, and I feel that that's because he's seen the other side and he's not scared anymore.
+Well, several weeks later, we tried to put the story together for Andrew in six-year-old terms. He, at that time, was able to talk, even though he had an endotracheal tube placed. And he argued with me, and said that no, mom, that he did not ride in the helicopter. He rode over it. He said that he could see himself as he looked down, and he said that he saw a light, and he saw God and the angels, and he saw his dad. Well, his dad had died in a car accident when I was six weeks pregnant with Andrew. Andrew never saw his dad. I asked him how he knew who his daddy was and who the angels were, and he looked at me and said, "Mom, they're wearing name tags." Like that was something that everyone should know. He described God as a very old man with a long beard and long white dress on, and he told me that his daddy told him to come back to Earth because his mommy still needed him. A few hours after the accident, I questioned why the accident had to happen on Christmas Day, and someone told me that Andrew was a Christmas miracle for that he was still with us. Andrew has a very brave spirit, and I feel that that's because he's seen the other side and he's not scared anymore.
 
 [02:10:15] Art Bell:  
 That's what they all say. Sorry for the cliche, but I mean that is what they all say. You're not afraid of death anymore. All right, we got to hold it there. That's Matthew, and she's saying it's a miracle, right?
@@ -2076,7 +2076,7 @@ And but quite frankly, she really didn't need a will because it wasn't that comp
 Well, now I'm curious. Now the lady, the old lady who had appeared to you, sir, surely as time went on, you were able to get a description of this lady who had died.
 
 [02:18:24] Caller 11 (Bill):  
-Oh yeah, yeah, and it matches perfectly. Even the demeanor. I mean, you know, because I described how she acted, and they said, " Well, yeah, that sure seemed like her."
+Oh yeah, yeah, and it matches perfectly. Even the demeanor. I mean, you know, because I described how she acted, and they said, "Well, yeah, that sure seemed like her."
 
 [02:18:35] Art Bell:  
 Oh, brother!
@@ -2178,7 +2178,7 @@ Bright green fur.
 Not normal in nature, as far as I know.
 
 [02:21:52] Caller 12 (Beach):  
-Yeah, you know, I was a kid, so I really didn't know any better. I remember my grandfather kind of swore, which is something that he never did in his life, and he basically slowed down, and the thing crossed the road, and we ended up going up to the pump station. I asked him what was that, and he says, " Oh, that's the boogeyman for sure," and he says, " And it likes to play with my pipes."
+Yeah, you know, I was a kid, so I really didn't know any better. I remember my grandfather kind of swore, which is something that he never did in his life, and he basically slowed down, and the thing crossed the road, and we ended up going up to the pump station. I asked him what was that, and he says, "Oh, that's the boogeyman for sure," and he says, "And it likes to play with my pipes."
 
 [02:22:14] Art Bell:  
 Huh?
@@ -2220,7 +2220,7 @@ Yeah.
 Well, you understand that in most of the world we know about, four minutes would I think mean that you would be without much of a functioning brain left.
 
 [02:24:24] Caller 13:  
-Yeah, and you know what? I felt like I was floating. And then when I told my doctor about it, he looked at my medication. He goes, " Oh, he says you're allergic to codeine."
+Yeah, and you know what? I felt like I was floating. And then when I told my doctor about it, he looked at my medication. He goes, "Oh, he says you're allergic to codeine."
 
 [02:24:33] Art Bell:  
 Well, that makes two of us, my friend. I am too.
@@ -2292,13 +2292,13 @@ Yes, in six lifetimes I have, and in this lifetime, I am on a path.
 You've cleaned up. Yeah, you've cleaned up. But my point is, karmically, having made so many deals in the in past lifetimes, isn't it overwhelming that something's going to happen to you in this one?
 
 [02:26:30] Caller 14 (Georgia):  
-No, actually, you can go ahead and work against that karma, and that's what I'm doing in this lifetime. And by trying to help myself and help others and work with sentient beings, I am reducing the karma from past. And that's why we're all here. We have karma, and so we're locked here until we can relieve ourselves of that karma. And I was given a guidance this evening, and that's the reason why I'm calling. There's something that people can say. They have to say it four times, and who they would say it to is in their own belief system. They would say to whoever represents in their own belief system God. They would say, " In my belief system, I would say bodhicitta." But in another,
+No, actually, you can go ahead and work against that karma, and that's what I'm doing in this lifetime. And by trying to help myself and help others and work with sentient beings, I am reducing the karma from past. And that's why we're all here. We have karma, and so we're locked here until we can relieve ourselves of that karma. And I was given a guidance this evening, and that's the reason why I'm calling. There's something that people can say. They have to say it four times, and who they would say it to is in their own belief system. They would say to whoever represents in their own belief system God. They would say, "In my belief system, I would say bodhicitta." But in another,
 
 [02:27:22] Art Bell:  
 What are the words?
 
 [02:27:23] Caller 14 (Georgia):  
-It would be for a person that says God. They would say, " God, please forgive me for the lives in which I compromised myself," and they would say that four times to develop a protocol
+It would be for a person that says God. They would say, "God, please forgive me for the lives in which I compromised myself," and they would say that four times to develop a protocol
 
 [02:27:37] Art Bell:  
 And to take. I've got it to take that away. All right. Well, that wasn't exactly what I was looking for. What I'm actually looking for is people who have made deals in this lifetime with the devil. I know there's a lot of you out there. Father Martin told me there were. He told me that in fact, when he passed them on the street, he recognized them. It was easy to tell. They had made perfect deals with the devil. Wildcard line, you're on the air. Hello.
@@ -2550,7 +2550,7 @@ So, your calls for the devil have rung as hollow as for God.
 Right.
 
 [02:36:39] Art Bell:  
-What are you going to do if you know? Suppose, just suppose, that you hang up from me, and it makes an appearance and says, " Well, okay, I heard you. Now you are on national radio, so I'm here. I'm ready to make the deal. What do you want?"
+What are you going to do if you know? Suppose, just suppose, that you hang up from me, and it makes an appearance and says, "Well, okay, I heard you. Now you are on national radio, so I'm here. I'm ready to make the deal. What do you want?"
 
 [02:37:03] Caller 15:  
 I'm not sure.
@@ -2625,13 +2625,13 @@ Yes, it. Okay. Like I said, I was out in Phoenix, Arizona. I had a knock on my f
 And so.
 
 [02:38:44] Caller 16:  
-Anyways, I see through the peephole, so I open the door. I'm like, Hey, what's up, man? You know, how you been? You know, what are you doing here? You know. And he just looks at me and he goes, " I'm okay." You know, he's like, " I'm fine." And I'm like, " What are you talking about? You're okay. You're fine." And I, and as I was looking at him, his clothes were like ripped up, and it wasn't like it was. It was really him. He was there, standing right in front of me.
+Anyways, I see through the peephole, so I open the door. I'm like, Hey, what's up, man? You know, how you been? You know, what are you doing here? You know. And he just looks at me and he goes, "I'm okay." You know, he's like, "I'm fine." And I'm like, "What are you talking about? You're okay. You're fine." And I, and as I was looking at him, his clothes were like ripped up, and it wasn't like it was. It was really him. He was there, standing right in front of me.
 
 [02:39:09] Art Bell:  
 Yes.
 
 [02:39:09] Caller 16:  
-And he looked a little bruised up, and like his clothes were kind of ripped. And I'm like, " Well, what's going on? Do you want to come in? You know?" And he's like, " No, I just want to tell you, I'm everything's fine. I'm just fine. It's great." And then he started walking away, and it looked like he was walking across the courtyard to my neighbor's house, and I kind of like, you know, went back in, you know, kind of put on my pants a little better, and ran back out, and then he was gone. Well, what was really crazy, you know, and I looked all around for him, you know, I drove around, I looked around. About two days later, you know, I'll skip all the stuff. I'm talking to my ex girlfriend overseas, and she tells me, you know, you need to sit down for this. And I'm like, what? What's going on? She's like just sit down. And I'm like, okay, I'm sitting down. And I can say first names, right?
+And he looked a little bruised up, and like his clothes were kind of ripped. And I'm like, "Well, what's going on? Do you want to come in? You know?" And he's like, "No, I just want to tell you, I'm everything's fine. I'm just fine. It's great." And then he started walking away, and it looked like he was walking across the courtyard to my neighbor's house, and I kind of like, you know, went back in, you know, kind of put on my pants a little better, and ran back out, and then he was gone. Well, what was really crazy, you know, and I looked all around for him, you know, I drove around, I looked around. About two days later, you know, I'll skip all the stuff. I'm talking to my ex girlfriend overseas, and she tells me, you know, you need to sit down for this. And I'm like, what? What's going on? She's like just sit down. And I'm like, okay, I'm sitting down. And I can say first names, right?
 
 [02:40:03] Art Bell:  
 Yeah.
@@ -2679,7 +2679,7 @@ Yeah, okay, okay. Well, I paid about $300 on the car, and he'd pay the rest. You
 Yeah.
 
 [02:42:21] Caller 16:  
-So I look up, I look back up at the ceiling, and I go, " I'll send it to your mother," I swear.
+So I look up, I look back up at the ceiling, and I go, "I'll send it to your mother," I swear.
 
 [02:42:27] Art Bell:  
 And so did you? Did you?
@@ -2817,7 +2817,7 @@ And I have to say, since I had no, I was not prepared for this at all. I had bee
 Attractive.
 
 [02:49:53] Caller 18 (Kathy):  
-Irresistible, and the force you know was irresistible. And then at the last second before I touched him, I said, " No, I want God." And he-I don't know why I said that either. It was just like it just came out, and he disappeared. And I thought, " Oh, thankfully, it's gone. It's over." And then I looked at the side of the bed, and he reappeared. But now I could see like souls in hell below him. He was like I could see he was like standing on their shoulders or physically
+Irresistible, and the force you know was irresistible. And then at the last second before I touched him, I said, "No, I want God." And he-I don't know why I said that either. It was just like it just came out, and he disappeared. And I thought, "Oh, thankfully, it's gone. It's over." And then I looked at the side of the bed, and he reappeared. But now I could see like souls in hell below him. He was like I could see he was like standing on their shoulders or physically
 
 [02:50:26] Art Bell:  
 So you could clearly see you made the right choice.
