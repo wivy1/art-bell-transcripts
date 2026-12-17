@@ -1446,5 +1446,5 @@ Thank you both, and good night from the high desert. Well, there you are, Dave O
 
 Now, again, I want to say this because it is deadline time right now. If you want our newsletter, where you will continually see this kind of thing documented, I'm, I'm absolutely - I'm very intent on that, so that you don't have to just believe what I'm telling you. You can see for yourself. Art Bell After Dark, the newsletter. It's got to be ordered before the sun comes up in the morning. It's not after dark, then you see. The deadline is now 1-800-917-4278. That's 1-800-917-4278. From the high desert near Dreamland. Good night.
 
-[01:42:10] Art Bell:  
+[01:42:10] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
