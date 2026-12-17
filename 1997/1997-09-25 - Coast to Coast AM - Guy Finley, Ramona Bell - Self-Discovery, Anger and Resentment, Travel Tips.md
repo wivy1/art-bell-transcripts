@@ -349,10 +349,10 @@ No, I don't feel that way. I don't feel as though I hurt myself at all. If there
 All right, let's look at it at a slightly different angle, and I want you to, Art. I am. I promise you, I'm not trying to change your thinking. I'm asking you to think this through with me.
 
 [00:35:51] Art Bell:  
-I'm trying to do that, and I can promise you, you're not going to change my thinking. Well,
+I'm trying to do that, and I can promise you, you're not going to change my thinking.
 
 [00:35:59] Guy Finley:  
-Let's add a little more light to this. Let's look at it from a slightly different angle.
+Well, let's add a little more light to this. Let's look at it from a slightly different angle.
 
 [00:36:03] Art Bell:  
 Sure.
