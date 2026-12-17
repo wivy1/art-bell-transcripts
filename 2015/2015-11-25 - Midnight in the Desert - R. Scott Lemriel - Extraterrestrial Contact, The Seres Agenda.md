@@ -689,22 +689,22 @@ Normal human the normal human being should not have a subconscious mind at all. 
 Right.
 
 [01:06:15] R. Scott Lemriel:  
-That's a problem. Tyrants love that. They can put plant things in the field around a person's aura, their electromagnetic field, that are like holographic, that have terror and fear and torture, and they're artificial. And they plant them there without you being able to feel it's being done. You don't feel it. But when you try to access some of your higher faculties, these implants kick into the nervous system and affect your nervous system with two things occluded: the visual and the sound. You just feel it. This drives people away from uncovering certain things. If you want to control a mass of people, that's what you do
+That's a problem. Tyrants love that. They can put plant things in the field around a person's aura, their electromagnetic field, that are like holographic, that have terror and fear and torture, and they're artificial. And they plant them there without you being able to feel it's being done. You don't feel it. But when you try to access some of your higher faculties, these implants kick into the nervous system and affect your nervous system with two things occluded: the visual and the sound. You just feel it. This drives people away from uncovering certain things. If you want to control a mass of people, that's what you do to them.
 
 [01:06:51] Art Bell:  
-To them. Okay, you realize, Scott? I mean, you sound very rational, and you know you're telling a very wild story. That
+Okay, you realize, Scott? I mean, you sound very rational, and you know you're telling a very wild story. That
 
 [01:07:00] R. Scott Lemriel:  
 I know
 
 [01:07:01] Art Bell:  
-That right that tells us all the history we thought we had. We don't. That tells us that we can't. There's
+That right that tells us all the history we thought we had. We don't. That tells us that we can't.
 
 [01:07:07] R. Scott Lemriel:  
-Just much more of
+There's just much more of it.
 
 [01:07:08] Art Bell:  
-It. That we won't have a nuclear war because they won't allow it.
+That we won't have a nuclear war because they won't allow it.
 
 [01:07:12] R. Scott Lemriel:  
 That's right.
