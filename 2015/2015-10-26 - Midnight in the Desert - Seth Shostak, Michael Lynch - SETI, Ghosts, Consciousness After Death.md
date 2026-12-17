@@ -304,7 +304,7 @@ Yes. Well, not only orbs. No, we're talking about a lot of variety of things.
 Okay.
 
 [00:36:40] Michael Lynch:  
-And that's where we're going to go. Now, orbs are generally 90- I'm going to say 90%, 80%, of basic consciousness in its basic state, because it has to meet some kind type of three dimensional standard, and that term orb or globe has been around for a long time. A Dave Oester coined that phrase. We just kept it, and so the orb is a three dimensional sphere, and that sphere is basically energy in a wave packet. It's a packet of energy.
+And that's where we're going to go. Now, orbs are generally 90- I'm going to say 90%, 80%, of basic consciousness in its basic state, because it has to meet some type of three-dimensional standard, and that term orb or globe has been around for a long time. A Dave Oester coined that phrase. We just kept it, and so the orb is a three dimensional sphere, and that sphere is basically energy in a wave packet. It's a packet of energy.
 
 [00:37:19] Art Bell:  
 All right, Doctor. So what you and I are going to tangle a little bit on orbs, I think, or maybe not. Yeah, well, maybe you can prove to me that I'm wrong. Let's back up. How do you know, or do you know that ghosts are real? And let's define it so that we know what we're talking about. When I say ghost, I mean an entity that has once been alive as a human being and is now presenting itself in a different form. That is what I mean by ghost.
@@ -607,7 +607,7 @@ No, I meant with your naked eye.
 Oh no, no, no, you can't.
 
 [00:55:38] Art Bell:  
-Okay, you can't. All right, all right. So this must have- it must have occurred within seconds, I would presume, right?
+Okay, you can't. All right, all right. So this must have occurred within seconds, I would presume, right?
 
 [00:55:45] Michael Lynch:  
 Yes.
@@ -682,7 +682,7 @@ Don't even know where it came from. Okay, and then the next thing we know, the B
 Seriously.
 
 [00:59:50] Michael Lynch:  
-The other toys are. Yeah, it disappears. Okay, so everybody goes, " This is madness," because we were just in that room. There's no way this Barbie doll could disappear. Is the closest object to the little girl. All the other toys were- we brought them and set them up. We searched the entire house, find it in a closet, like back in the back on the top shelf of this empty closet. So this thing, these things, can move objects, manipulate matter, can scratch or manipulate the human body,
+The other toys are. Yeah, it disappears. Okay, so everybody goes, " This is madness," because we were just in that room. There's no way this Barbie doll could disappear. It's the closest object to the little girl. All the other toys were- we brought them and set them up. We searched the entire house, find it in a closet, like back in the back on the top shelf of this empty closet. So this thing, these things, can move objects, manipulate matter, can scratch or manipulate the human body,
 
 [01:00:31] Art Bell:  
 Obviously.
