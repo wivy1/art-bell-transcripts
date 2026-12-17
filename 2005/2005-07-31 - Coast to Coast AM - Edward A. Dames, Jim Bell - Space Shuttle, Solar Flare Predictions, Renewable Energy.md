@@ -9,7 +9,7 @@ The Bell- to update you, The Bell family barnyard is well. Our little bird Tower
 
 NASA, well actually the headline is kind of worrisome. What exactly is the headline? It's Discovery may need unprecedented repair. That might be a little strong, but NASA is saying it's discovered yet another problem on the space shuttle Discovery. Engineers are still trying to determine what kind of repairs to make. They're looking at a couple of dangling strips on the belly of the shuttle. The strips are filler material of a felt-like material and ceramics. They fill the space between thermal tiles. Now flapping loose, the strips present a big potential risk of overheating during reentry. So everybody's scared. NASA flight director Paul Hill said Sunday such material has come loose on previous flights and posed no harm then. But you know, there's a lot of sensitivity at NASA right now. They say Eileen Collins, the commander, says it's definitely not a big concern to me right now. On Monday, NASA is going to decide whether to have two spacewalks, cut the dangling strips, or perhaps shove the material back into the cracks between the tiles. Such fix could involve the Canadian-supplied arm and would mean an astronaut standing at the arm's end to reach the underside of the shuttle. And you know, there are complications in possibly doing that. In other words, they could actually do more damage with the arm. So yes, this strange confluence of events, and that'll have Ed Dames here shortly.
 
-There was a downpour that struck Bombay Tuesday. Five hundred people died. Did you know it? This is from Whitley Strieber's `UnknownCountry.com`. Five hundred dead, maybe more. Parts of the state of Maharashtra received thirty. Get this, 37 inches of rain over a very short time, and Bombay got 26 inches of rain. Can you imagine that? It was, of course, a record rainfall for India, and one of the great deluges of history. Very strong monsoon storms, and by the way, here in the desert, we're also now experiencing the monsoons at their height. Every single day we wake up to crash, boom, lightning everywhere, and thunders, big thunderstorms. And yet the thirteen bell towers, to date, despite many close hits, remain, as yet, untouched. But it's bad. We're really getting monsoons here.
+There was a downpour that struck Bombay Tuesday. Five hundred people died. Did you know it? This is from Whitley Strieber's `unknowncountry.com`. Five hundred dead, maybe more. Parts of the state of Maharashtra received thirty. Get this, 37 inches of rain over a very short time, and Bombay got 26 inches of rain. Can you imagine that? It was, of course, a record rainfall for India, and one of the great deluges of history. Very strong monsoon storms, and by the way, here in the desert, we're also now experiencing the monsoons at their height. Every single day we wake up to crash, boom, lightning everywhere, and thunders, big thunderstorms. And yet the thirteen bell towers, to date, despite many close hits, remain, as yet, untouched. But it's bad. We're really getting monsoons here.
 
 Now, apparently, our government is considering changing daylight savings time. The idiots. They're going to change daylight savings time by a month. And I got somebody who sent me an email who points out, doesn't anybody realize? There're probably going to be hundreds of millions of gadgets, including, for example, VCRs, computers, digital clocks that automatically change their time setting for DST. None of these change according to some mystical vibration from the ether. Well, there are a few VCRs that do that, you know, but otherwise all are programmed to change the readings on specific dates. And so there could be, I suppose, a mini Y2K type disaster. These will all show the wrong time, and for at least a month each year, causing much confusion, missed appointments, showing up late for work. And now there's a good excuse, actually, if you do show up late for work, blame it on the government. What the hell?
 
@@ -524,7 +524,7 @@ Do I think it's too far? We've gone.
 Have we gone too far already? Is it too late?
 
 [00:44:01] Jim Bell:  
-Well, you know, I've been in this field for over thirty years, and I, you know, I think when I first got in it, I was like, you know, young and or younger anyway, and you know, like, wow, look how bad things are. But our planet's life support system has been remarkable in terms of its ability not to collapse under the constant onslaught. That human, you know, it's not just like pointing fingers because, you know, we didn't we were born into this. We didn't make it up.
+Well, you know, I've been in this field for over 30 years, and I, you know, I think when I first got in it, I was like, you know, young and or younger anyway, and you know, like, wow, look how bad things are. But our planet's life support system has been remarkable in terms of its ability not to collapse under the constant onslaught. That human, you know, it's not just like pointing fingers because, you know, we didn't we were born into this. We didn't make it up.
 
 [00:44:29] Art Bell:  
 So you're saying very possibly not too late.
@@ -536,7 +536,7 @@ I you know, and I think anybody who's going to try to work in this area has to a
 Only because it's better to be positive.
 
 [00:44:42] Jim Bell:  
-Yeah, and it feels a lot better. And
+Yeah, and it feels a lot better. And -
 
 [00:44:44] Art Bell:  
 Okay, I don't know how strong an endorsement that is of no, it's not too late, but we'll proceed anyway because I'm like you, I'm I want to be optimistic about things, and there are things.
@@ -545,7 +545,7 @@ Okay, I don't know how strong an endorsement that is of no, it's not too late, b
 Well, well, let I tell you what. Why don't we go back, come back to this?
 
 [00:44:58] Art Bell:  
-Okay,
+Okay.
 
 [00:44:59] Jim Bell:  
 After I get to make my case a little bit.
@@ -560,10 +560,10 @@ Okay.
 Sorry, all this didn't mean anything. We're doomed.
 
 [00:45:06] Jim Bell:  
-No, I know, I know. But there's, I mean, they're actually in as our society because I talk with a lot of young people, and most of them are pretty pessimistic, you know. And there's,
+No, I know, I know. But there's, I mean, they're actually in as our society because I talk with a lot of young people, and most of them are pretty pessimistic, you know. And there's -
 
 [00:45:14] Art Bell:  
-Well, they've got some cause, Jim. Yeah,
+Well, they've got some cause, Jim. Yeah.
 
 [00:45:16] Jim Bell:  
 Yeah, and, but you know, well, as long as we're kicking and breathing, and we can communicate with each other, and you know, there's, I think there's still hope. And the human family has done amazing things when it understood what you know what was necessary and how we had to get together and pull together.
@@ -575,16 +575,16 @@ Well, all right, there is a really good question, all by itself, and that is, if
 Well, I know I'm sure awake.
 
 [00:45:53] Art Bell:  
-Well, I know you are,
+Well, I know you are.
 
 [00:45:54] Jim Bell:  
 And but I mean that's obvious. But instead of you know, it's almost like my job, or I mean, this is really about consciousness on some level, and you know, I'm like the you know, like a plumber.
 
 [00:46:05] Art Bell:  
-Yeah, but you use.
+Yeah, but you used the word -
 
 [00:46:05] Jim Bell:  
-I know what I'll talk about is well, how do we produce all our energy in a way that isn't polluting?
+I mean, I know what I'll talk about is, well, how do we produce all our energy in a way that isn't polluting?
 
 [00:46:10] Art Bell:  
 Sure, but you used the word numb a little while ago.
@@ -632,7 +632,7 @@ I think there's definitely an excellent case for it, and there's been a lot of p
 Right, but Jim, I don't see it happening. Not in San Diego. In fact, actually, not anywhere. Do you?
 
 [00:50:27] Jim Bell:  
-Well, if well, I'm you know I'm planning to you know live out my life here, so I'm going to work you know toward it. And like you know we have a like there's just the I don't know you mentioned the Apollo Project which I which I've been working with and it's a group of it's it consists of labor, community groups and environmental groups, and we're actually meeting the in the electricians' hall, you know here in the United Brotherhood of Electrical Workers' hall. I apologize to the hall. I don't know that the number.
+Well, if well, I'm you know I'm planning to you know live out my life here, so I'm going to work you know toward it. And like you know we have a like there's just the I don't know you mentioned the Apollo Project which I've been working with and it's a group of it's it consists of labor, community groups and environmental groups, and we're actually meeting the in the electricians' hall, you know here in the United Brotherhood of Electrical Workers' hall. I apologize to the hall. I don't know that the number.
 
 [00:51:02] Art Bell:  
 It doesn't matter. And the so this is
@@ -695,7 +695,7 @@ Oh yeah, I'm totally there. I believe it.
 What's happened is with these. I mean, this it almost sounds too good, you know, too good to be true.
 
 [00:54:29] Art Bell:  
-That's when it usually is, Jim. And I'm not saying
+That's when it usually is, Jim. And I'm not saying -
 
 [00:54:32] Jim Bell:  
 I've had several experiences with it. I mean, the San Diego Police Department just did it, and they're tickled pink, and they even put included solar energy.
@@ -710,7 +710,7 @@ I think what happens in these deals, well, I mean, in every experience that I ha
 Yeah, that's pretty impressive. I again, for example, can you quote dollars? Do you know how much it costs to go into the San Diego Police Department and change it all around, make it clean?
 
 [00:55:24] Jim Bell:  
-No, I don't. I don't. I wasn't privy to the budget, but you know it has been touted and there was another building that was done even earlier by a you know about ten years ago called the Environmental Services Building, and it was all retrofitted, existing building next door to another building that was identical.
+No, I don't. I don't. I wasn't privy to the budget, but you know it has been touted and there was another building that was done even earlier by a you know about 10 years ago called the Environmental Services Building, and it was all retrofitted, existing building next door to another building that was identical.
 
 [00:55:44] Art Bell:  
 And you're saying an energy company
@@ -758,19 +758,19 @@ Venezuela, or even to another state, other than yours. You know, certainly not y
 It's very good point.
 
 [00:57:19] Jim Bell:  
-Yeah, and here in our in San Diego County, you know the figure fluctuates a lot because it depends on how what the price of energy is. But I've kind of said well, more or less $6 billion a year we export each year just to pay for the energy we import.
+Yeah, and here in our - in San Diego County, you know the figure fluctuates a lot because it depends on how - what the price of energy is. But I've kind of said well, more or less $6 billion a year we export each year just to pay for the energy we import.
 
 [00:57:34] Art Bell:  
 Did you say $6 billion?
 
 [00:57:36] Jim Bell:  
-Six billion dollars
+$6 billion.
 
 [00:57:37] Art Bell:  
 In your area alone?
 
 [00:57:39] Jim Bell:  
-Well, San Diego County is three million people.
+Well, San Diego County is 3 million people.
 
 [00:57:43] Art Bell:  
 Man, that's a lot of money, Jim. I have no illusions about energy in any way at all. I've taken a number of steps myself, as many of you know. I have enough solar power and wind power here to power my house. I have batteries, inverters. You know, I went the whole megillah, and I know, and I can tell you that when I did it now several years ago, and so the situation might have changed, and we'll ask Jim about that. But when I did it was so expensive that I really wouldn't see the return in my lifetime. So obviously, I did it for other reasons. I wanted uninterrupted power. I wanted pure power. I wanted. There were there are a lot of reasons that I did it, not all of which are necessarily green. They're just things that I wanted, and I wanted to be able to see if I could do it. Frankly, and but it costs far too much money, and I'll be dead and gone by the time the payoff occurs. And that's just fact, or was a fact when I did it. Now, Jim, you should know that as I do the program, and people are listening to you, and they listen, believe me, to every word you and I say. I get computer messages from the audience. The audience can be cruel. Jim, Don in Tallahassee is a little cruel. He says, "Look, how can your guest say he's an expert in the field and yet not be specific on anything? He can say that so and so company saved X number of dollars or percent of money or something, but he can't give any specifics. I also cannot find any company named Energy Services Company."
@@ -824,7 +824,7 @@ But they published that this building. But there's good people. There's good peo
 I hear you. So they said what?
 
 [01:01:00] Jim Bell:  
-They said that this building has been returning 25 percent on the investment in the efficiency improvements.
+They said that this building has been returning 25% on the investment in the efficiency improvements.
 
 [01:01:06] Art Bell:  
 How damn good!
@@ -854,7 +854,7 @@ Just I don't know. They just get caught up. You know, we've had a lot of scandal
 Well, there's that goes on everywhere, Jim.
 
 [01:01:44] Jim Bell:  
-Yeah,
+Yeah.
 
 [01:01:45] Art Bell:  
 That's just the way the world works.
@@ -866,7 +866,7 @@ Yeah, but I-
 When you're involved in energy, Jim, you are in politics, buddy.
 
 [01:01:52] Jim Bell:  
-Well, but you know what I'm trying to I guess what I'm trying to say is there you know there are ways. I mean, for example, in the economic model that I'm that I present in my book and it's there and it's all footnoted and everything else, it basically shows that initially you would invest 97% of the money you know that that energy service company would put up or even if the you know the city was going to put it up, it's actually better if the city did because they get they can get a lower interest rate than the energy service company and do introduce some kind of private, you know, public partnership, and that would be more lucrative for everybody, really. But basically, puts the money up and begins investing in efficiency. And the parameters are that you're going to save every kilowatt of capacity that you can save per $1,000 per kilowatt of capacity saved, assuming you know buildings being used ten hours a day.
+Well, but you know what I'm trying to I guess what I'm trying to say is there you know there are ways. I mean, for example, in the economic model that I'm that I present in my book and it's there and it's all footnoted and everything else, it basically shows that initially you would invest 97% of the money you know that that energy service company would put up or even if the you know the city was going to put it up, it's actually better if the city did because they get they can get a lower interest rate than the energy service company and do introduce some kind of private, you know, public partnership, and that would be more lucrative for everybody, really. But basically, puts the money up and begins investing in efficiency. And the parameters are that you're going to save every kilowatt of capacity that you can save per $1,000 per kilowatt of capacity saved, assuming you know buildings being used 10 hours a day.
 
 [01:02:44] Art Bell:  
 Huh. Governments are rarely into saving money; they just spend other people's money, taxpayers' money.
@@ -902,7 +902,7 @@ Yeah.
 So you're saying you're not full of that stuff?
 
 [01:04:07] Jim Bell:  
-I mean, I think if people give my book a fair read, and see, I'm offering the book free to the world. You know,
+I mean, I think if people give my book a fair read, and see, I'm offering the book free to the world. You know -
 
 [01:04:15] Art Bell:  
 There is something to that. You're offering. You're going to go broke doing that, actually, Jim.
@@ -917,19 +917,19 @@ All right, I'm interested. What's the name of your book?
 It's titled "Creating a Sustainable Economy and Future on Our Planet."
 
 [01:04:48] Art Bell:  
-And it's
+And it's -
 
 [01:04:49] Jim Bell:  
-And the subtitle
+And the subtitle -
 
 [01:04:50] Art Bell:  
 And it's free.
 
 [01:04:51] Jim Bell:  
-Yeah, and the subtitle is " The San Diego-Tijuana Region: A Case Study."
+Yeah, and the subtitle is "The San Diego-Tijuana Region: A Case Study."
 
 [01:04:56] Art Bell:  
-A case study, and so all your work is in that specific area. You certainly keep referring to that's fine.
+A case study, and so all your work is in that specific area. You certainly keep referring to - that's fine.
 
 [01:05:02] Jim Bell:  
 I well, I did actually because somebody said, well, you know, people kept saying, well, gee, that's good for us here because we got plenty of sunshine here, but you know, what about Seattle? You know, so I did run the numbers for Seattle, and whereas we have to cover 18% of our buildings and parking lots. And I didn't do a survey of, you know, per capita, you know, buildings and parking lots in Seattle. But I said, well, if there's the same number of buildings and parking lots per person in Seattle, they'd only have to cover 28%.
@@ -938,7 +938,7 @@ I well, I did actually because somebody said, well, you know, people kept saying
 28%. Gee, I figured people living in Seattle would have to walk around with solar powered hats. No, huh?
 
 [01:05:37] Jim Bell:  
-Might happen there. But no, it's it like whereas we need two square meters per kilowatt hour per day on average, you know, for production, and we only get five hours of sunlight a day, so that's why the energy savings is so much better because you get to save energy longer.
+Might happen there. But no, it's it like whereas we need 2 square meters per kilowatt hour per day on average, you know, for production, and we only get 5 hours of sunlight a day, so that's why the energy savings is so much better because you get to save energy longer.
 
 [01:05:54] Art Bell:  
 Well, do you know where I live, Jim?
@@ -968,16 +968,16 @@ Well, like in your area though, like you know, doing something underground would
 Well, that is true. How far into the Earth must one go to reach a somewhat neutral temperature? Do you know?
 
 [01:06:51] Jim Bell:  
-About five feet.
+About 5 feet.
 
 [01:06:53] Art Bell:  
-Five feet. So if maybe
+5 feet. So if -
 
 [01:06:55] Jim Bell:  
-Six feet there, you know.
+Maybe 6 feet there, you know.
 
 [01:06:55] Art Bell:  
-Maybe six. So if people built homes literally in the ground at five or six feet, the temperature would fall to a steady what?
+Maybe 6. So if people built homes literally in the ground at 5 or 6 feet, the temperature would fall to a steady what?
 
 [01:07:03] Jim Bell:  
 Be about 65 degrees, I think.
@@ -1016,7 +1016,7 @@ Yeah, they actually have done it here in San Diego, which I wouldn't recommend i
 Yeah, you look up at your living room wall, and it's pouring through.
 
 [01:08:15] Jim Bell:  
-Yeah,
+Yeah.
 
 [01:08:15] Art Bell:  
 There is that.
@@ -1058,25 +1058,25 @@ That's correct.
 J-I-M-B-E-L-L dot com, and on that website, what do people have to do to get the free book?
 
 [01:09:41] Jim Bell:  
-On the left hand side of the screen, they're going to see some you know little click on buttons, and the second one is going to say Jim's new book. So you just click on that,
+On the left-hand side of the screen, they're going to see some, you know, little click-on buttons, and the second one is going to say "Jim's new book." So you just click on that.
 
 [01:09:49] Art Bell:  
-Yes,
+Yes.
 
 [01:09:50] Jim Bell:  
 And then the title will come up, and there'll be a click here under that title, and it'll come up in the PDF format, which is 50 pages including the covers. And if you're on the dialup, it's going to take a while to get it to go down. But if you're on cable of some sort, it'll you know it doesn't take very long at all.
 
 [01:10:06] Art Bell:  
-So your book then is in- aha! Smart, Jim. It's in a PDF format available on the web.
+So your book then is in - aha! Smart, Jim. It's in a PDF format available on the web.
 
 [01:10:13] Jim Bell:  
 Yes.
 
 [01:10:13] Art Bell:  
-So you were right. People will be able to get it into your until your website crashes, which will be well, I bet it's going down right now, Jim, and I'm not even checking.
+So you were right. People will be able to get it into your - until your website crashes, which will be - well, I bet it's going down right now, Jim, and I'm not even checking.
 
 [01:10:23] Jim Bell:  
-Well, my servers, my I talked to my server, and he said he could handle it, but you know we'll see.
+Well, my servers, my - I talked to my server, and he said he could handle it, but you know we'll see.
 
 [01:10:30] Art Bell:  
 I've had a lot of server guys say, "Hey, we can handle it."
@@ -1091,13 +1091,13 @@ Big corporations, Jim, but maybe your guy's really good.
 Yeah. Well, I've noticed. You know, I've noticed. I listen to your show enough to know that a lot of people's website have crashed.
 
 [01:10:44] Art Bell:  
-Yes. All right, folks. So once again, for your free book in Adobe format, you simply go to `www.jimbell`, J-I-M-B-E-L-L, dot com, and you said about eighty pages, something like that.
+Yes. All right, folks. So once again, for your free book in Adobe format, you simply go to `www.jimbell`, J-I-M-B-E-L-L, dot com, and you said about 80 pages, something like that?
 
 [01:11:01] Jim Bell:  
-Fifty.
+50.
 
 [01:11:01] Art Bell:  
-Fifty,
+50.
 
 [01:11:02] Jim Bell:  
 Including the cover. It comes out in kind of like a magazine format.
@@ -1106,7 +1106,7 @@ Including the cover. It comes out in kind of like a magazine format.
 That's a smart way to have done it, Jim. And I guess after the crash, people can then slowly go in the next day or two, and when your website recovers, yeah,
 
 [01:11:20] Jim Bell:  
-Yeah,
+Yeah.
 
 [01:11:21] Art Bell:  
 They'll get it.
@@ -1118,7 +1118,7 @@ It's going to be there, you know. And really, everything on my website is free, 
 This is coming from your heart.
 
 [01:11:32] Jim Bell:  
-Yeah, and like I, you know, I, you know, like if some somebody would maybe look at my life and say, well, I don't think I would, you know, like to live there, but I do like to live where I live, and it's actually comfortable. I have good friends, and we're doing. I think we're doing some important things, and I have a lot of fun. And
+Yeah, and like I, you know, I, you know, like if some - somebody would maybe look at my life and say, well, I don't think I would, you know, like to live there, but I do like to live where I live, and it's actually comfortable. I have good friends, and we're doing. I think we're doing some important things, and I have a lot of fun. And -
 
 [01:11:51] Art Bell:  
 You wouldn't go as far to say you live a sort of a commune type life, right?
@@ -1136,10 +1136,10 @@ It is. Well, I'll talk with my server in the morning.
 At least that's what people are saying here. So we'll see. Maybe it's just stunned temporarily.
 
 [01:12:13] Jim Bell:  
-Have some,
+Have some -
 
 [01:12:13] Art Bell:  
-Yeah,
+Yeah.
 
 [01:12:14] Jim Bell:  
 Some patience with it.
@@ -1157,7 +1157,7 @@ But it's not fair to say that a third of what you've said here is footnotes. Wha
 Well, I mean, they're footnotes to validate the calculations that were done, and you know, it's all that. It's.
 
 [01:12:44] Art Bell:  
-All right. I here's a question for you, out of left field. You heard what I said at the bottom of the hour, Jim. I actually went out and bought all the stuff I needed. You know, solar panels, wind energy, inverters, battery banks. Oh my God, I went crazy.
+All right. I - here's a question for you, out of left field. You heard what I said at the bottom of the hour, Jim. I actually went out and bought all the stuff I needed. You know, solar panels, wind energy, inverters, battery banks. Oh my God, I went crazy.
 
 [01:13:01] Jim Bell:  
 And probably when you did it, a solar panel was costing maybe ten bucks a peak watt. Plus you're kind of out there, sort of remote, so somebody had to haul everything out there.
@@ -1178,7 +1178,7 @@ Well, I mean, it's horrible. I mean, people, even regular residential people tha
 All right, but my question to you is today, right now, if I lived in California where they do have some kind of program, although they might be ending it, I heard rumors, by the way, they were ending the subsidies. Is that true?
 
 [01:13:42] Jim Bell:  
-It very well may be true because they've been cutting them down. I think forty cents every three months or something like that.
+It very well may be true because they've been cutting them down. I think 40 cents every three months or something like that.
 
 [01:13:49] Art Bell:  
 No kidding.
@@ -1199,16 +1199,16 @@ Why would they cut the subsidies down, Jim?
 It's well, it's the usual argument of well, you know, if it's being subsidized, it's not free market, it's not fair. The you know people point out that well gee the oil companies are subsidized and the nuclear power companies are subsidized.
 
 [01:14:20] Art Bell:  
-Yeah
+Yeah.
 
 [01:14:21] Jim Bell:  
 And we subsidize them by breathing in their pollution and all that kind of stuff too. I mean, when we pay our doctor bill they don't sign a check.
 
 [01:14:28] Art Bell:  
-Well
+Well -
 
 [01:14:29] Jim Bell:  
-But
+But -
 
 [01:14:29] Art Bell:  
 But I mean you know we're going to inevitably be talking about politics, Jim, whether it's at your local San Diego level or at the national level and that's a political decision to begin ending subsidies would encourage people to put in solar power.
@@ -1220,7 +1220,7 @@ Well with my plan you don't really need subsidies.
 Your plan?
 
 [01:14:48] Jim Bell:  
-The plan you know the plan that I present in the book
+The plan, you know, the plan that I present in the book -
 
 [01:14:50] Art Bell:  
 Yes, but-
@@ -1232,13 +1232,13 @@ Because it basically makes a free market argument that if you see initially when
 Right?
 
 [01:15:03] Jim Bell:  
-You know, you're still going to pay some interest on it, you know. But you probably get something less than five percent, which is a pretty good interest. Whereas the energy service company is probably going to get twelve percent, you know, on their money. So it means you know, some opportunities are not going to be as cost effective as they would be if the money was cheaper. But you invest in the efficiency initially, that pays back very fast, so you get completely out of debt. And now you're rolling, you're basically rolling that money over and continuing to invest it. You know, people, you know, crews are, you know, you have economies scale production, you have crews that are trained that are basically just going right down the block.
+You know, you're still going to pay some interest on it, you know. But you probably get something less than 5%, which is a pretty good interest. Whereas the energy service company is probably going to get twelve percent, you know, on their money. So it means you know, some opportunities are not going to be as cost effective as they would be if the money was cheaper. But you invest in the efficiency initially, that pays back very fast, so you get completely out of debt. And now you're rolling, you're basically rolling that money over and continuing to invest it. You know, people, you know, crews are, you know, you have economies scale production, you have crews that are trained that are basically just going right down the block.
 
 [01:15:35] Art Bell:  
 This is very attractive if it's really true.
 
 [01:15:39] Jim Bell:  
-I mean, if it well, you know, we, you know, what we people have to get together and they have to figure it out. And I'm not, it's not even, I'm not trying to say that my idea is the only idea or even the best idea, but it's the best idea I've come up with. And
+I mean, if it well, you know, we, you know, what we people have to get together and they have to figure it out. And I'm not, it's not even, I'm not trying to say that my idea is the only idea or even the best idea, but it's the best idea I've come up with. And -
 
 [01:15:51] Art Bell:  
 Well, if your idea is a profitable idea, then it's a good idea.
@@ -1286,13 +1286,13 @@ But you know, our planet, our life support system has, you know, has been amazin
 Resilient.
 
 [01:18:48] Jim Bell:  
-Resilient. I mean, just when you really begin to think about it, it's just amazing because I mean, the millions. I mean, like
+Resilient. I mean, just when you really begin to think about it, it's just amazing because I mean, the millions. I mean, like -
 
 [01:18:55] Art Bell:  
 You're quite right, Jim. But is there a point?
 
 [01:18:57] Jim Bell:  
-Oh, there will be. Yeah, and
+Oh, there will be. Yeah, and -
 
 [01:19:00] Art Bell:  
 You know where it's like somebody throws a switch. The human beings are on this planet and exist in a very narrow margin. Actually, wouldn't take very many degrees one way or the other to virtually make life not sustainable in many areas.
@@ -1349,7 +1349,7 @@ Where, how high does it have to get, Jim, before people begin to do drastic thin
 Well, you know, as it goes up, more people do it. Just you know, it doesn't make the news. We're more interested in Michael Jackson or something like that, you know, or at least the media is more interested in it.
 
 [01:21:50] Art Bell:  
-Well, yes, I have no answer for that. I can't. I don't answer the media. I don't know what they're doing. Some crazy things. But at some point, $3, $5, $6, $7 for a gallon of gasoline. At some point, the world changes. I'm somewhere before that seven dollar mark. The world changes.
+Well, yes, I have no answer for that. I can't. I don't answer the media. I don't know what they're doing. Some crazy things. But at some point, $3, $5, $6, $7 for a gallon of gasoline. At some point, the world changes. I'm somewhere before that $7 mark. The world changes.
 
 [01:22:14] Jim Bell:  
 You know, it's like the frog in the pot.
@@ -1367,7 +1367,7 @@ Well, I'm glad they did. Did they make any such prediction about you know as we 
 Well, what how I first met Dr. Gin was he had a there was he was quoted in the newspaper of that every 10-cent rise in the price of gasoline meant $7 million left our county economy each month.
 
 [01:23:26] Art Bell:  
-Do that again every
+Do that again. Every -
 
 [01:23:28] Jim Bell:  
 For every 10-cent rise in the price of gasoline, $7 million was exported out of our county's economy each month.
@@ -1376,7 +1376,7 @@ For every 10-cent rise in the price of gasoline, $7 million was exported out of 
 Wow!
 
 [01:23:37] Jim Bell:  
-So when you look at rises of fifty cents and stuff like that, it's starting to talk about big dollars here.
+So when you look at rises of 50 cents and stuff like that, it's starting to talk about big dollars here.
 
 [01:23:44] Art Bell:  
 Yeah, there's never been any question about that. And then there's this oil thing, Jim. Let's talk a little bit about the you know the oil thing. Right now we have an economy that runs on oil. If we were to attach a number to it, I'll bet you, I don't know. Well,
@@ -1433,13 +1433,13 @@ Yeah. As a matter of fact, XFi, yeah.
 Mine has almost just edging up to 200,000 miles, so and it's I've never had to do anything to the engine.
 
 [01:25:38] Art Bell:  
-Well, I've been suspicious about this, Jim. Geo, actually, I own two Geo Metros, and I must tell you that well, the three cylinder version. What kind of mileage do you think you get, Jim?
+Well, I've been suspicious about this, Jim. Geo, actually, I own two Geo Metros, and I must tell you that well, the three-cylinder version. What kind of mileage do you think you get, Jim?
 
 [01:25:51] Jim Bell:  
-I think I'm still getting close to forty.
+I think I'm still getting close to 40.
 
 [01:25:53] Art Bell:  
-Forty,
+40.
 
 [01:25:53] Jim Bell:  
 You know, after all these years.
@@ -1448,7 +1448,7 @@ You know, after all these years.
 Yeah, you can get even quite a bit more than that, depending on kind of driving you do. But I was always suspicious, suspicious, Jim, that the Geo Metro is no longer sold. I'm very suspicious about that. How about you?
 
 [01:26:12] Jim Bell:  
-Yeah. Well, no, it was definitely a wonderful, wonderful. You know, and I'm six foot four, and I there's more room for me to sit in that car and you know drive than there is in most.
+Yeah. Well, no, it was definitely a wonderful, wonderful. You know, and I'm 6 foot 4, and I - there's more room for me to sit in that car and you know drive than there is in most.
 
 [01:26:23] Art Bell:  
 Maybe, you know, maybe somebody just said they're a little too good.
@@ -1457,13 +1457,13 @@ Maybe, you know, maybe somebody just said they're a little too good.
 They're not making enough money on them.
 
 [01:26:30] Art Bell:  
-Could that be true? I mean, a car that goes a couple hundred thousand miles, a car that gets forty or fifty miles, or even sixty to the gallon. Well, I guess we just can't have that.
+Could that be true? I mean, a car that goes a couple hundred thousand miles, a car that gets 40 or 50 miles, or even 60 to the gallon. Well, I guess we just can't have that.
 
 [01:26:41] Jim Bell:  
 Yeah.
 
 [01:26:41] Art Bell:  
-So
+So -
 
 [01:26:42] Jim Bell:  
 It's this. You know, this gets into the whole issue of does our economy even create wealth? Does it increase the material energy wealth of our planet? And the answer is no. I mean, even if it's because it's all dependent on these fossil fuels and non you know basically not a non renewable world. And all you have to do is go to a landfill and, you know, and you know, watch what's happening there for five minutes.
@@ -1478,22 +1478,22 @@ Well, there. I mean, but there is Shell Solar and BP Solar. I mean, they're all.
 Well, then let me ask you a hardball question. Right now, in the United States, what percentage of our energy is derived from alternative methods, anywhere from solar to wind to geothermal to whatever? What percentage?
 
 [01:27:44] Jim Bell:  
-I yeah, I don't know the exact number, but I would say even if you threw in hydropower, it's
+I - yeah, I don't know the exact number, but I would say even if you threw in hydropower, it's -
 
 [01:27:49] Art Bell:  
-Well, if you throw in that's not right. We've got commercial dams, so
+Well, if you throw in - that's not right. We've got commercial dams, so -
 
 [01:27:53] Jim Bell:  
-Yeah. But I mean,
+Yeah. But I mean -
 
 [01:27:54] Art Bell:  
 All right, go ahead, throw in hydropower.
 
 [01:27:55] Jim Bell:  
-I think it's only like five or six percent.
+I think it's only like 5 or 6%.
 
 [01:27:58] Art Bell:  
-Five or six percent. The rest of it
+5 or 6%. The rest of it -
 
 [01:28:02] Jim Bell:  
 Is all fossil fuel.
@@ -1742,10 +1742,10 @@ Well, you know I don't know. I'm just doing the best I can. But I think you know
 You may be underestimating us.
 
 [01:42:24] Jim Bell:  
-Or you mean over?
+Or you mean overestimating us?
 
 [01:42:27] Art Bell:  
-No, actually. So anyway,
+No, actually. So anyway -
 
 [01:42:29] Jim Bell:  
 I mean, I'm a bumbly. We're all bumbly, you know. It's like we don't, you know, we don't have to put on airs or anything. It's like we, the sooner we, you know, respect that in ourselves, the sooner we're going to be able to work together and do something good.
@@ -1781,10 +1781,10 @@ Well, okay, you know we don't have fusion yet, but I'm presuming that.
 Well, but I mean, solar panels are warranted by Shell Solar, BP Petroleum, Sharp Solar.
 
 [01:44:43] Art Bell:  
-Absolutely. What about
+Absolutely. What about -
 
 [01:44:44] Jim Bell:  
-For twenty five years.
+For 25 years.
 
 [01:44:45] Art Bell:  
 But what about the fact, Jim, that producing that massive a number of solar panels in itself is going to hit the economy really hard? Those are not cheap to make.
@@ -1817,7 +1817,7 @@ Right.
 There's a little bit of you know. There's some things that need to be done better in terms of being able to monitor them because, I mean, at the food co-op where I'm on the board, we have a 30 kilowatt system, and you know it provides about 30 percent, 35 percent of our energy, but it's hard to you know is any part of it malfunctioning? It's sort of we're sort of trying to figure out. Well, how can we measure that so if there is any problem, we can attend to it right away? Because it's if it isn't working properly, it's actually money out of our pocket.
 
 [01:46:40] Art Bell:  
-That's right. That's correct. So you feel there's not sufficient monitoring available for this stuff. Need a little
+That's right. That's correct. So you feel there's not sufficient monitoring available for this stuff? Need a little -
 
 [01:46:46] Jim Bell:  
 Well, like when you're like if you're net metered out, like a lot of people, you know, they put in enough so that they're actually pushing more kilowatt hours into the grid each year than they're using.
@@ -1838,7 +1838,7 @@ Well, if they focus on efficiency first, you know, really just do everything to 
 No, I just want to focus on economics.
 
 [01:48:16] Jim Bell:  
-Well, but I mean, but see, that's where the economic comes in because you can save energy much less, you know, for much less money than you can produce it, no matter how you're producing it. And so the first step is that you know you put in that new refrigerator, you put in better lights, you do you know you do the things that are going to cut down your you know going to give you the same energy service, but you're not going to need very much energy to supply it. Then you size your system. If you do that, you know, you're maybe probably talking about maybe nine, eight, nine, ten year payback. There are some actually some companies though that will do.
+Well, but I mean, but see, that's where the economic comes in because you can save energy much less, you know, for much less money than you can produce it, no matter how you're producing it. And so the first step is that you know you put in that new refrigerator, you put in better lights, you do you know you do the things that are going to cut down your you know going to give you the same energy service, but you're not going to need very much energy to supply it. Then you size your system. If you do that, you know, you're maybe probably talking about maybe 9, 8, 9, 10-year payback. There are some actually some companies though that will do.
 
 [01:48:51] Art Bell:  
 All right, stop right there. That should be enough. You really feel as though the average household could replace the hoggy appliances with good and efficient ones, and then scale it and go out and get the solar and the wind and the rest, and have a payback in eight or nine years.
@@ -1850,10 +1850,10 @@ Yes.
 That's not bad.
 
 [01:49:16] Jim Bell:  
-I mean, if you do the solar by itself, you know, like in your situation, it's probably a little more severe. But you know, you're looking at maybe a twenty year payback. You know, that's at current interest rates, it's not too bad. But when you throw in the security and all that sort of stuff, you know, it sort of makes sense even economically. But the efficiency improvements, is the key because if you can get the same energy service for a lot less energy,
+I mean, if you do the solar by itself, you know, like in your situation, it's probably a little more severe. But you know, you're looking at maybe a 20-year payback. You know, that's at current interest rates, it's not too bad. But when you throw in the security and all that sort of stuff, you know, it sort of makes sense even economically. But the efficiency improvements, is the key because if you can get the same energy service for a lot less energy,
 
 [01:49:40] Art Bell:  
-Yes,
+Yes.
 
 [01:49:41] Jim Bell:  
 You don't have to pay very much for those panels.
@@ -1865,7 +1865,7 @@ Speaking of panels, has the price of panels? You mentioned that Germany is buyin
 Yeah, and this is reflected in most of the solar companies are like doubling or close to doubling their production, whether it's Sharp or BP or Shell or whatever, and it and also even though there is the pressure, there people I've talked with some local installers here, and they're still getting panels around $3 to $3.15, maybe a little under three per peak watt. Which is you know when you bought yours, it was much higher than that.
 
 [01:50:23] Art Bell:  
-Yes,
+Yes.
 
 [01:50:24] Jim Bell:  
 Still been coming down.
@@ -1877,7 +1877,7 @@ All right, well that's encouraging news. Plus, if the world can look at Germany 
 Yeah, well they're not taking advantage of you know they're doing it as foolishly as we are, in my view.
 
 [01:50:42] Art Bell:  
-Oh,
+Oh.
 
 [01:50:43] Jim Bell:  
 They're just doing more of it. But there's other and what I'm you know pointing out in the book that there's some very intelligent ways to do it that we're you know it's just it's all gravy, and you get the security too.
@@ -1889,7 +1889,7 @@ Why aren't they doing it the smart way?
 Well, new it's new ideas. I mean, I'm presenting you know with the help of my friends here in San Diego a new way of looking at this. You know, to what I saw was is like well, you know, if you look at solar by itself or even wind, unless you have a lot of wind, you know, the payback is a long time.
 
 [01:51:18] Art Bell:  
-If I were a billionaire, which I'm certainly not, Jim, and I would, you know, I looked at investing a couple hundred million dollars into this. How would the return that you claim I what kind of return would I get compared to other investments I might make with that $200 million?
+If I were a billionaire, which I'm certainly not, Jim, and I would, you know, I looked at investing a couple hundred million dollars into this. How would the return that you claim I - what kind of return would I get compared to other investments I might make with that $200 million?
 
 [01:51:40] Jim Bell:  
 I you know from my understanding after talking with people in the energy service industry, they call them ESCOs.
@@ -1925,7 +1925,7 @@ Well, that's pretty. That's all very convincing stuff. And you're suggesting tha
 Yeah.
 
 [01:52:59] Art Bell:  
-So
+So -
 
 [01:52:59] Jim Bell:  
 And I talk about becoming water and food self sufficient as well in this region.
@@ -2081,13 +2081,13 @@ La Jolla. Okay.
 And actually, I wanted to say hello to my friend Jim Bell. We're fellow alumni from Clairemont High School in San Diego.
 
 [02:03:50] Art Bell:  
-Oh,
+Oh.
 
 [02:03:51] Caller 5:  
 Yes.
 
 [02:03:51] Jim Bell:  
-Hi
+Hi.
 
 [02:03:52] Caller 5:  
 And hi, Jim. It's great to hear you. It kind of blew me away when I heard earlier that you were going to be on the show. And I would like to say, in your defense, that I know you know what you're talking about. When Art was pressing you earlier for companies to name that are in the energy conservation service and that kind of thing, if you look in the current San Diego Yellow Pages, you will find 14 companies under Energy Conservation and Energy Consulting, and Documentation.
@@ -2102,22 +2102,22 @@ They are there.
 Yeah, I don't mind naming them. Well,
 
 [02:04:32] Caller 5:  
-I don't want to do that either because I'm not in the and I'm not on Jim's behalf on behalf of his book. But he has run for mayor down here a couple of times.
+I don't want to do that either because I'm not in the - and I'm not on Jim's behalf on behalf of his book. But he has run for mayor down here a couple of times.
 
 [02:04:41] Art Bell:  
-Well, it's unusual that my callers are more unwilling than myself to name names. But
+Well, it's unusual that my callers are more unwilling than myself to name names. But -
 
 [02:04:47] Caller 5:  
 Well, no, there are over two dozen energy companies here that provide cogeneration, home energy conservation, as you have done with your place in Pahrump and so on. And it has everything to do with solar panels and the rest.
 
 [02:05:04] Art Bell:  
-Well, it sounds like it's become cheaper and more efficient since I did it, but still, let's see, eight to nine years. Yeah, and
+Well, it sounds like it's become cheaper and more efficient since I did it, but still, let's see, 8 to 9 years. Yeah, and -
 
 [02:05:13] Jim Bell:  
 And that's if you're doing it as an individual. I mean, if you have a you know like you actually have leadership in a community, on the political level, and you do this efficiently and you know you set up the you know parameters, I mean like the energy service company is not interested in your home because it's too small of a you know of a project by itself. But if it's a whole neighborhood, then they're totally interested.
 
 [02:05:38] Art Bell:  
-No, but I'm still, and I ask the question on behalf of all the homeowners because I want to know, and I think a lot of them want to know. Can I do it? Could would it be reasonable for me to do it? And a payback of eight or nine years for an individual, I think, is kind of encouraging.
+No, but I'm still, and I ask the question on behalf of all the homeowners because I want to know, and I think a lot of them want to know. Can I do it? Could - would it be reasonable for me to do it? And a payback of 8 or 9 years for an individual, I think, is kind of encouraging.
 
 [02:05:54] Jim Bell:  
 It kind of depends on how much energy you use. I mean, like if you're a bigger you know if you're like a more middle class or more affluent family, it's probably going to work better, you know, for you. I mean, if you're like a, you know, you're like you're a low income and, you know, it's going to take because you're not using so much energy, so the amount of money you have to actually, you know, make the payback over time.
@@ -2225,10 +2225,10 @@ Well, I mean, all renewable energy.
 Well, wind, for example, I understand wind, Jim, is cheaper than solar.
 
 [02:12:16] Jim Bell:  
-Well, if you have, if you're in an area where you have good wind, I would be all over that, and would be recommending wind. Here in San Diego, we don't have, you know, we have some wind up in the back country, but
+Well, if you have, if you're in an area where you have good wind, I would be all over that, and would be recommending wind. Here in San Diego, we don't have, you know, we have some wind up in the backcountry, but -
 
 [02:12:28] Art Bell:  
-Right,
+Right.
 
 [02:12:28] Jim Bell:  
 It's not really sufficient.
@@ -2258,7 +2258,7 @@ That figures. All right. Joe says, "Art, look." The one thing that always is avo
 Yeah, with those, I mean, he's right. But in terms of the oil and other fossil fuels we use for energy, even the plastics industry is you know is pretty small potatoes in the bigger picture. And anything, I mean, since oil is ultimately made out of plants, anything made from oil can ultimately made be made out of plants.
 
 [02:14:43] Art Bell:  
-Okay, well, that's a good answer. All right, first time caller line, you're on the air with Jim Bell. Good morning.
+Okay, well, that's a good answer. All right, first-time caller line, you're on the air with Jim Bell. Good morning.
 
 [02:14:50] Caller 8:  
 Hi. Good morning, gentlemen.
@@ -2270,7 +2270,7 @@ Hi.
 Good to hear you all talking about this. I just through being part of a family who's worked in the energy industry have I don't know just you know absorbed some knowledge through dinner table discussions. And my father was talking about something that I thought I wanted to hear your comments on which was he thinks the future is certainly solar and renewable energy sources combined with whatever is left in the old grid. But the whole idea is the way we have distributed computing today he thinks the best way to go about integrating more power with less environmental impact would be integrating small fuel cells, solar cells, in a sort of like a distributed network,
 
 [02:15:48] Art Bell:  
-A distributed grid. Of course, Joe, or I'm sorry, Jim. What about that? In fact,
+A distributed grid. Of course, Joe, or I'm sorry, Jim. What about that? In fact -
 
 [02:15:56] Jim Bell:  
 I mean, like when I look at our region here. I mean, initially we can use the grid as a battery. You know, as we're you know doing this, we're going to be producing, pushing. The goal is to produce more kilowatt hours into the grid.
@@ -2285,7 +2285,7 @@ Oh, definitely. I mean, well, now you know there's the Western States grid and t
 Right.
 
 [02:16:51] Jim Bell:  
-So at nighttime they're still producing the same amount of power, but nobody wants to buy it, so they use it to pump the water from the bottom of the dam back into the dam, and it's about 90 percent efficient.
+So at nighttime they're still producing the same amount of power, but nobody wants to buy it, so they use it to pump the water from the bottom of the dam back into the dam, and it's about 90% efficient.
 
 [02:17:01] Art Bell:  
 Wow.
@@ -2339,7 +2339,7 @@ Well, it was kind of funny thing because I think the last time I heard you had y
 That's wrong.
 
 [02:19:27] Jim Bell:  
-But
+But -
 
 [02:19:28] Art Bell:  
 No, no, no, no. I've had two sightings.
@@ -2351,10 +2351,10 @@ Oh, you have?
 Oh, yeah, Jim.
 
 [02:19:31] Jim Bell:  
-Okay. Well, I had one, and this was when I was a kid. I was ten years old, and I was actually living in Carlsbad, New Mexico, kind of outside Carlsbad, New Mexico. And you know, had no, you know, no idea or even imagined anything like a flying saucer. I went over to some kid's house, and they had captured some ground squirrels and had them in cages. I, you know, I'm ten years old. You know, I'm fascinated by the animals, and there was a, it was kind of like a Sunday. It must have been a Sunday or Saturday because there was a lot of adults around. They're kind of talking over the fence. Yeah, housing project, and somebody said, "Look up," and everybody ended up looking up, and there was this big white cloud, and then below the cloud was this shiny disc, and it wasn't like a wiggly light or anything like you know that you see on TV and all that?
+Okay. Well, I had one, and this was when I was a kid. I was 10 years old, and I was actually living in Carlsbad, New Mexico, kind of outside Carlsbad, New Mexico. And you know, had no, you know, no idea or even imagined anything like a flying saucer. I went over to some kid's house, and they had captured some ground squirrels and had them in cages. I, you know, I'm 10 years old. You know, I'm fascinated by the animals, and there was a, it was kind of like a Sunday. It must have been a Sunday or Saturday because there was a lot of adults around. They're kind of talking over the fence. Yeah, housing project, and somebody said, "Look up," and everybody ended up looking up, and there was this big white cloud, and then below the cloud was this shiny disc, and it wasn't like a wiggly light or anything like you know that you see on TV and all that?
 
 [02:20:16] Art Bell:  
-All right, let me make
+All right, let me make -
 
 [02:20:17] Jim Bell:  
 A jet plane.
@@ -2375,7 +2375,7 @@ Well, no, I agree with you because the way I looked at it was, you know, because
 Well, congratulations.
 
 [02:21:23] Jim Bell:  
-And I didn't, you know, I didn't really, you know, I didn't really register because I was ten years old, but I remember all the, you know, it kind of impressed me with the adults.
+And I didn't, you know, I didn't really, you know, I didn't really register because I was 10 years old, but I remember all the, you know, it kind of impressed me with the adults.
 
 [02:21:30] Art Bell:  
 Well, yes, but some leaders like Steven Greer are saying yes, it's real. Now you've seen it with your own eyes, so you might even say yes, it's real.
@@ -2414,7 +2414,7 @@ Yeah, I'm with you, Jim. You know, he who helps himself, you know, probably gets
 Yeah, good morning, Art. It's Kinte. I'm calling from Iowa.
 
 [02:22:48] Art Bell:  
-Yes,
+Yes.
 
 [02:22:49] Caller 10 (Kinte):  
 You're a scholar and a gentleman, and it's a privilege to talk to you.
@@ -2444,7 +2444,7 @@ That's my second question. Actually, leads to that. How can one get a job being 
 And don't people with your jobs frequently starve to death, Jim?
 
 [02:23:55] Jim Bell:  
-Well, you know, it's a little bit of a little bit of an engineering seat, in a way, but you know, just so everybody knows, I eat regular, really good food, and I have a warm place to sleep, and dry place to sleep, and have a lot of fun, and I'm not so oriented toward money, like money isn't my measure.
+Well, you know, it's a little bit of an engineering feat, in a way, but you know, just so everybody knows, I eat regular, really good food, and I have a warm place to sleep, and dry place to sleep, and have a lot of fun, and I'm not so oriented toward money, like money isn't my measure.
 
 [02:24:17] Art Bell:  
 That's clear. That's clear. You're giving your book away, so.
@@ -2471,7 +2471,7 @@ Thank you. So you can keep them awake award. Cool.
 Oh, absolutely. So my question, I'm going to take off the air. I'm actually also in Canada, and I also live in on Vancouver Island, and I was just wondering if I could ask your guest impressions and if he's aware of this new, I guess, process that they've been going through with local. Like, there's a company in Canada called Canadian Tire, and they've been putting out these integrated power packs that they sell in addition with solar cells.
 
 [02:25:33] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:25:33] Caller 11:  
 That was just I've bought three of them and actually bought the solar panels that come with them.
@@ -2483,13 +2483,13 @@ No kidding! What tell us about them? What do they do? How much?
 The basic unit started anywhere from about $80 Canadian to about $200 Canadian, and the solar panels that they sell along that line are about the same. And I actually bought three of the heavy duty units, and I put my entire cabin on this, and it cost me just about $750 for the whole entire thing. Now my cabin hydro bill before that averaged about $600 a year, and since then I've been able to take the entire thing off the grid. This includes fridges, TVs, microwaves-the whole nine yards.
 
 [02:26:19] Art Bell:  
-All right, that's very impressive. And again, for an investment of how much? Totally,
+All right, that's very impressive. And again, for an investment of how much? Totally?
 
 [02:26:24] Caller 11:  
 $750, and I was able to buy it right from the Canadian Tire, which is my equivalent of a local hardware store and sporting goods store.
 
 [02:26:34] Art Bell:  
-And so this is-it's solar panels plus what?
+And so this is - it's solar panels plus what?
 
 [02:26:37] Caller 11:  
 Well, the solar panels come individually. The solar panels actually, this setup comes with conventional plugins, well as plugins that cigarette lighter.
@@ -2519,7 +2519,7 @@ Well, all right. There have been a number.
 Have you heard of Home Power? Home Power magazine?
 
 [02:27:49] Art Bell:  
-I have. Of course,
+I have. Of course.
 
 [02:27:51] Jim Bell:  
 They do excellent work.
