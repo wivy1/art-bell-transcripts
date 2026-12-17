@@ -16,7 +16,7 @@ That's it. You listen very closely. Some of the words are pretty cool. It should
 [00:21:03] Art Bell:  
 That's right, friend of mine. Jim Watkins put this together. Listen carefully. Celebrates it pretty well, huh? Can you hear my I like this bumper music? Yeah, you probably can. I want you to listen to the phone numbers coming up very carefully because we're about to do open lines, and the numbers are a little different here on the weekend. So, listen carefully.
 
-[00:22:44] Ross Mitchell:  
+[00:22:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:26] Art Bell:  
@@ -394,10 +394,10 @@ Okay. In the case of North Korea, if I was North Koreans and United States was p
 [00:40:26] Art Bell:  
 Because that's what we are. I mean, we are, after all, interested in our own welfare, aren't we? And do you have to apologize for that? I don't think so. You don't have to apologize for being interested in your own welfare. And no, we don't want those crazy bastards in North Korea to have nuclear weapons. I don't either. Do you? They are crazy. Go and do a little reading about North Korea. So I'm not going to apologize for acting in our own best interest. Although I might argue a bit about what our own best interest is, I'm not sure that at the time we invaded Iraq, that we were invading the country that was really threatening us. Didn't turn out to have weapons of mass destruction, but Korea does have them. North Korea not only has them, but they're threatening to use them. So if the measurement was our own self-interest, what America best does to protect herself and her people and her borders, then probably attacking North Korea would have been a better bet, wouldn't you think? Let's see. On one hand, we've got a country like Iraq, which we thought might have something, and on the other hand, we've got a country like North Korea that says we do have something. We know they've got nuclear weapons. Moreover, they're stating they're going to use them on us. You know, they've talked about attacking California with a nuclear weapon. So I'm not an apologist for a nation like ours. It protects its own. That's what we have to do. I'm simply saying that weighing everything together, and that's what I'm trying to do here. We'd been better off attacking North Korea, taking the damn things away from them before they do use them on us. Well, that's an interesting start. All right, to an hour coming up. Actually, the next three hours coming up with Major Ed Dames. Now, Major Dames has hit a few recently, really big ones like that shot across the bow thing. I'll read that story again. There, there's no question about it. That was it.
 
-[00:42:40] Ross Mitchell:  
+[00:42:40] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
-[00:44:12] Ross Mitchell:  
+[00:44:12] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:53] Art Bell:  
@@ -1123,7 +1123,7 @@ Yeah, I don't know what the albedo would be, and theoretically, they have to be 
 [01:46:17] Art Bell:  
 Three months. That would be a very interesting three months in human history, or should I be saying that will be a very three, a very very interesting three months in human history? I guess I should say will be, depending on how you feel about Ed Dames, love him or hate him, he's quite the messenger, isn't he? From the high desert in the middle of the night, which is exactly where we do what we do. This is Coast to Coast AM.
 
-[01:47:55] Ross Mitchell:  
+[01:47:55] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:36] Art Bell:  
@@ -1462,10 +1462,10 @@ I have no idea. I've never looked that far.
 [02:07:28] Art Bell:  
 It's actually good to hear you occasionally say you have no idea. All right, hold on, Ed. When we get back, yes, we're going to go to the lines, and yes, I know you have a lot of questions. I'm Art Bell from the High Desert in the middle of the night. This is Coast to Coast AM tonight. Major Ed Dames is here, and you've been warned.
 
-[02:07:50] Ross Mitchell:  
+[02:07:50] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter and reserve your free CD of Art Bell and the late Father Malachi Martin. 888-727-5505.
 
-[02:09:16] Ross Mitchell:  
+[02:09:16] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:09:58] Art Bell:  
@@ -1783,13 +1783,13 @@ The kind of dream that you'll get reported will be of a cosmic situation where y
 [02:29:00] Art Bell:  
 Hold it right there.
 
-[02:29:02] Ross Mitchell:  
+[02:29:02] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [02:29:21] Art Bell:  
 This is Coast to Coast AM. Major Ed Dames is here.
 
-[02:30:52] Ross Mitchell:  
+[02:30:52] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:43] Art Bell:  
