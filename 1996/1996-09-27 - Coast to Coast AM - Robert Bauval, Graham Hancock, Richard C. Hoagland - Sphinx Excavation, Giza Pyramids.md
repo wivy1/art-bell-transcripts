@@ -197,10 +197,10 @@ John he took on Joe Schor after this personal thing with Zahi Hawass. The point 
 Richard, can I can I just say this? I mean, what you said about Doctor Hawass's attitude towards John West is absolutely correct. But he's not the only one who has suffered from this almost paranoid attitude that Hawass has demonstrated concerning all these affairs, we've had the same thing with the German robotic engineer Rudolf Gantenbrink, who has been very much abused by by Dr. Hawass in certain statements.
 
 [00:29:28] Richard C. Hoagland:  
-Well, see, I don't know Gantenbrink. I do know John asked me about certainly.
+Well, see, I don't know Gantenbrink. I do know John West.
 
 [00:29:33] Robert Bauval:  
-John West was not the only one who was involved with the Sphinx project that took place in 1990. There's been heavy abuse on the credibility of Robert Schoch, for example. Yeah, we were. I mean, so John West, in a sense, is one of the persons who has suffered from the virulent attacks from Hawass, and now we find ourselves in the same boat.
+Certainly, John West was not the only one who was involved with the Sphinx project that took place in 1990. There's been heavy abuse on the credibility of Robert Schoch, for example. Yeah, we were. I mean, so John West, in a sense, is one of the persons who has suffered from the virulent attacks from Hawass, and now we find ourselves in the same boat.
 
 [00:30:02] Graham Hancock:  
 And frankly, these personal games and animosities are not something that anybody should pander to. I think it's important to come back to the basic issue that we're dealing with monuments of extraordinary importance, which should not be subjected to such petty and and vile behavior on the part of the authorities responsible for them.
