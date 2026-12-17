@@ -520,10 +520,13 @@ Yes. It becomes an act of intention, but the intention has rules because we know
 But I don't know that it is very, very clear. I see exactly what you're doing, but I don't know that it's very, very clear that it is in any way different from somebody or even millions of people. And I want to talk to you about the numbers of people involved in doing this and whether it makes a difference or whether one person can actually do it. I'm not sure of that myself. I think that millions of minds focusing intention on something like changing the weather somewhere may be, and I say maybe more powerful than a single person doing it.
 
 [01:29:29] Starfire Tor:  
-Actually, it's not, and I'm going to give you an example of the fallibility of that. And if you'll just remind me in about a minute, I just want to complete this thought so I don't leave you or myself or the listeners sort of up in the air on this. I'm concerned about that. I just want to say that using the protocol, which we will revisit in more detail, using the protocol of reality shift manifestation, I announced to the world I was going to do this. I guess the way that you did what you did, Art, and so anybody could see that there was no chance of rain. And I said when the rain was going to fall, and so it did. Okay,
+Actually, it's not, and I'm going to give you an example of the fallibility of that. And if you'll just remind me in about a minute, I just want to complete this thought so I don't leave you or myself or the listeners sort of up in the air on this. I'm concerned about that. I just want to say that using the protocol, which we will revisit in more detail, using the protocol of reality shift manifestation, I announced to the world I was going to do this. I guess the way that you did what you did, Art, and so anybody could see that there was no chance of rain. And I said when the rain was going to fall, and so it did. Okay?
 
-[01:30:15] Art Bell:  
-And so it did. And you have all of this. You have all of this.
+[01:30:15] Starfire Tor:  
+And so it did.
+
+[01:30:17] Art Bell:  
+You have all of this. You have all of this.
 
 [01:30:18] Starfire Tor:  
 This is documented. Any of your listeners, you don't have to be a scientist. Any of your listeners can join my Facebook or my interdimension list, and you can go. It's right there. It's timestamped. It's on my profile page. You can see where I post what I'm going to do. You can see when I did it. You can see the comment during the comment after, where people are bringing the evidence forward, and they are posting links to pouring rain here and pouring rain there, and the moisture going up here. It was great. And normally, I do this sort of work very privately. Either I'm doing it myself, or with a small group, or through my research list. The reason why I chose to make this public at that time was I saw this as the perfect conditions to show people that these reality shifts are instantaneous as far as their consciousness is concerned, and they can all see that there was no rain forecast before, and now there's rain on time, as I said there would be. So now I am demonstrating the accuracy of my understanding of the research that I do and the claims that I'm making. That I understand how the mechanics of how it works, and I've just proven it to you. So-
