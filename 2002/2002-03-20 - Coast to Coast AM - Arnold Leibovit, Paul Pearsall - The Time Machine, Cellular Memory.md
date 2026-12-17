@@ -2360,4 +2360,4 @@ Doctor, thank you so very much for being here tonight. What an excellent guest y
 Thanks for all the support, Art.
 
 [02:48:12] Art Bell:  
-Good night, Doctor. Aloha. Aloha, Dave. All right, well, folks, that's it for tonight. What an incredible interview that was. That definitely will go down as a classic. From the High Desert, a little town called Pahrump. I'm Art Bell. Good night.
+Good night, Doctor. Aloha. Aloha indeed. All right, well, folks, that's it for tonight. What an incredible interview that was. That definitely will go down as a classic. From the High Desert, a little town called Pahrump. I'm Art Bell. Good night.
