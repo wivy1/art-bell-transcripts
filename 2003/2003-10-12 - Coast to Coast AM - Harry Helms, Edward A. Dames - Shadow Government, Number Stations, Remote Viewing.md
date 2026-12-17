@@ -915,7 +915,7 @@ Another problem
 All right hold tight there my guest is Major Ed Dames otherwise affectionately known as Doctor Doom, and he has worked on some pretty exotic things lately. You're going to be hearing about them all night long tonight. So, in the middle of the night, like a freight train, moving through it. This is coast.
 
 [01:04:01] Ross Mitchell:  
-Subscribe to After Dark. Call toll free one eight eight eight seven two seven five five zero five.
+Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [01:05:34] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1140,7 +1140,7 @@ And see what happens.
 All right, see what happens. Indeed, hold on, Ed. We'll be back to you after the break. We are obligated to do that, and we'll get some news and information. Then we'll be back. We'll talk about the People's Republic of China and the most secret weapons program that they have because Ed apparently knows what it is from the high desert in the middle of the night. This is coast to coast AM.
 
 [01:25:37] Ross Mitchell:  
-Subscribe to After Dark. Call toll free one eight eight eight seven two seven five five zero five. Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Subscribe to After Dark. Call toll free 1-888-727-5505. Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:38] Art Bell:  
 So folks, if an extraterrestrial agency has been collecting key materials from Earth, we have to ask for what reason, for our salvation, or perhaps will it be our Waterloo? I rather think most of us can buy into the fact that we're being watched. Perhaps material is being gathered from Earth in investigation of us, or something is going on. Most people can buy into that, even according to the world proposals and all the rest of it. They sort of buy into that that something is in fact going on. This is a real phenomena. But I think the key question is: is it our ultimate salvation or Waterloo? and I guess you really can't answer that, Ed. But wouldn't that be a worthy target to address in some manner, a friend or foe? What are we facing?
