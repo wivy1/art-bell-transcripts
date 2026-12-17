@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 I've always hated them. I don't know how to say them right and all that kind of stuff. So not going to be a lot of it. In fact, as little as I can muster.
 
-In my life, there's been music that you know has affected me. I'm really really really attached to the music that I play. I don't play it just to play it. I play it. The bumper music I choose because it has meaning to me, and music has always been one of the best altered states in the world, and that's true for me. I can literally alter my state by listening to a certain piece of music, and as you know, and I think you will recognize, the song I'm about to play holds a lot of meaning for me. Really holds a lot of meaning for me. Just went straight to my heart and grabbed it, and sort of tore it out, and it just holds a lot of meaning. And I know when you hear it, as many times as I've played it at critical moments, and I pick my moments with music, as you well know, you know it has a lot of meaning to me.
+In my life, there's been music that you know has affected me. I'm really really really attached to the music that I play. I don't play it just to play it. I play it, the bumper music I choose. I choose because it has meaning to me, and music has always been one of the best altered states in the world, and that's true for me. I can literally alter my state by listening to a certain piece of music, and as you know, and I think you will recognize, the song I'm about to play holds a lot of meaning for me. It really holds a lot of meaning for me. It just went straight to my heart and grabbed it, and sort of tore it out, and it just holds a lot of meaning. And I know when you hear it, as many times as I've played it at critical moments, and I pick my moments with music, as you well know, you know it has a lot of meaning to me.
 
 That song has held a lot of meaning for me, for all these years, and I've been playing it, playing it, playing it. And the angel who sings it is Crystal Gayle. Hi, Crystal.
 
@@ -41,7 +41,7 @@ You know, I actually think that I said it before. Music is like it puts you in a
 It does. Yeah, yeah. I know that certain sounds, I can feel it when I sing a certain sound. I feel it through my body, and my ears are different than other sounds that I can sing. It's like, whoa, I like that. And it's not, you know, how I'm singing it. It's just that tone that'll come. It's like listening to some beautiful flute music that I love the Indian flute, the pan flutes. I love that sound.
 
 [00:07:10] Art Bell:  
-Oh, I love the pan flute too. I've got. I'm going to tell you a little story about you that you didn't know about, you wouldn't know about. Have you ever been on a cruise?
+Oh, I love the pan flute too. I've got. I'm going to tell you a little story about you that you didn't know about and you wouldn't know about. Have you ever been on a cruise?
 
 [00:07:20] Crystal Gayle:  
 Yes.
@@ -110,7 +110,7 @@ I like that.
 Yeah, comfort. I think that's the word that I would apply to it. In some of the you know troubled times that I've had, it's just been downright comforting.
 
 [00:10:12] Crystal Gayle:  
-Well, thank you, and you mean a lot to me too. I mean, you inspired me as well, and your books have given me a lot to think about as well.
+Well, thank you, and you mean a lot to me too. I mean, you've inspired me as well, and your books have given me a lot to think about as well.
 
 [00:10:22] Art Bell:  
 Well, thank you, and I'm sure we owe you lots of residuals. Listen, maybe we'll we'll remember when we met out here in Las Vegas, and you said you'd love to come out here sometime rock hunting.
@@ -461,7 +461,7 @@ What do you imagine will happen if we discover the theory of everything? How wil
 Well, you know, people ask me that all the time. They say, "So what? Is it going to give me, you know, better colored television? Will I get better reception on the internet?"
 
 [00:57:10] Art Bell:  
-I'll tell you what. This is obviously going to take a second answer. Dr. Kaku, hold on. We're at the bottom of the hour, and we'll be right back. My guest is Dr. Michio Kaku, and he is one of our nation's greatest theoretical physicists, co-founder of the string theory. And now we're talking about dark matter and the theory of everything, the unfinished Einstein theory of everything. I guess actually, if it gets finished, it wouldn't be his. It would be whoever finishes I think, I don't know. We'll ask about that too. But yeah, how would it change everything to know about everything? We'll be right back.
+I'll tell you what. This is obviously going to take a second to answer. Dr. Kaku, hold on. We're at the bottom of the hour, and we'll be right back. My guest is Dr. Michio Kaku, and he is one of our nation's greatest theoretical physicists, co-founder of the string theory. And now we're talking about dark matter and the theory of everything, the unfinished Einstein theory of everything. I guess actually, if it gets finished, it wouldn't be his. It would be whoever finishes I think, I don't know. We'll ask about that too. But yeah, how would it change everything to know about everything? We'll be right back.
 
 [00:58:49] Ross Mitchell:  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -478,7 +478,7 @@ This is Bob Crane from C. Crane Company. Art, I know the first thing you'd say i
 Hi, Art. This is Sue Crane, and it's been wonderful listening to your shows at night. And I'm going to miss you on air. But remember, this is just the beginning of a new era.
 
 [01:01:21] Bob Crane (recording):  
-Art, I personally want to thank you, and actually, our company would like to thank you for the many great years and wish you and Ramona well. The memories of your best radio shows will go down in radio history as some of the best content of any radio show in the history of broadcasting. What you did with your radio show has created something out of nothing. Nothing existed in the nighttime, and you took nothing and grew into the top talk show host ever in the nighttime radio. And I would not be surprised if 100 years from now, people were listening to the Art Bell show. So I want to thank you for your contribution to radio history. Certainly, you will be one of the top broadcasters in the history of radio, and lastly, please take care of your family and yourself. Get out and do some things and have some fun. So some day, some place, we hope to hear you again.
+Art, I personally want to thank you, and actually, our company would like to thank you for the many great years and wish you and Ramona well. The memories of your best radio shows will go down in radio history as some of the best content of any radio show in the history of broadcasting. What you did with your radio show is create something out of nothing. Nothing existed in the nighttime, and you took nothing and grew into the top talk show host ever in the nighttime radio. And I would not be surprised if 100 years from now, people were listening to the Art Bell show. So I want to thank you for your contribution to radio history. Certainly, you will be one of the top broadcasters in the history of radio, and lastly, please take care of your family and yourself. Get out and do some things and have some fun. So some day, some place, we hope to hear you again.
 
 [01:02:32] Art Bell:  
 Somewhere in time. That's Bob Crane. Thanks, Bob. And it has been a very, very long, wonderful relationship with Bob. So Bob and Sue Crane and the C. Crane Company. Thank you. By the way, Bob Crane, I think fits somewhere into the theory of everything. I don't know where.
@@ -822,7 +822,7 @@ Away from us and getting colder as a consequence, right? And that's kind of depr
 Yes.
 
 [01:34:43] Michio Kaku:  
-Pinch off a small baby balloon. Pinch off a little piece of the balloon so that buds. It buds into a small little thing that gets bigger and bigger and bigger, and you basically inflate your life raft to create a baby universe out there.
+Pinch off a small baby balloon. Pinch off a little piece of the balloon so that it buds. It buds into a small little thing that gets bigger and bigger and bigger, and you basically inflate your life raft to create a baby universe out there.
 
 [01:34:57] Art Bell:  
 You create a new place for yourself.
@@ -1151,7 +1151,7 @@ Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at
 [02:01:58] Art Bell:  
 When you think really hard about it, you gotta wonder how a theory.
 
-By the way, somebody just noticed and sent me a fax about the fact that the final webcam picture that we are taking, my wife and I took together, and I've got a t-shirt here, a new one from South Park that says Cartman. But if you'll notice, when my wife is in the picture, the C is not there, and it just says Art Man. Purely, I assure you, completely unintentional. I didn't even notice till I got a fax. Amazing. Maybe not. Yeah, who knows? Final webcam photo is pretty interesting. And of course, as I said, Dr. Kaku's new website is now there for your perusal.
+By the way, somebody just noticed and sent me a fax about the fact that the final webcam picture that we are taking, my wife and I took together, and I've got a t-shirt here, a new one from South Park that says Cartman. But if you'll notice, when my wife is in the picture, the C is not there, and it just says Art Man. Purely, I assure you, completely unintentional. I didn't even notice till I got a fax. Amazing. Maybe not. Yeah, who knows? That final webcam photo is pretty interesting. And of course, as I said, Dr. Kaku's new website is now there for your perusal.
 
 Now, here comes a question, Professor, from Neil at Topaz Ranch. Art. So here we are, stuck with all our primal instincts inside the bubble foot of some balloon horse that a clown has made for some kid at a circus midway in some circus that's so huge we don't even know it exists. Well, just another reason not to quit smoking, right, Art? In other words, that is certainly one possibility that people like yourself have to consider. And how do you, at times, as you mull these things over, Professor, keep from getting depressed? Okay.
 
@@ -1559,7 +1559,7 @@ All right, stay right where you are. We'll be right back. And in your market, if
 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:39:25] Art Bell:  
-It is such sweet sorrow. Good morning, everybody. My guest is one of our nation's greatest theoretical physicists, Dr. Michio Kaku, from New York City, and we've got a link to his brand new website on ours. So I suggest you check it out for all the questions that we're not able to cover here. You just might find the answers there. And he has a wonderful, wonderful book called Visions. It's my favorite. Visions really is my favorite. Is one you've got to pick up and is available nationwide, Amazon.com, all the usual places. So pick it up, check it out, read it.
+It is such sweet sorrow. Good morning, everybody. My guest is one of our nation's greatest theoretical physicists, Dr. Michio Kaku, from New York City, and we've got a link to his brand new website on ours. So I suggest you check it out for all the questions that we're not able to cover here. You just might find the answers there. And he has a wonderful, wonderful book called Visions. It's my favorite. Visions really is my favorite. It's one you've got to pick up, and it's available nationwide, Amazon.com, all the usual places. So pick it up, check it out, read it.
 
 Well, all right. I meant to fling the phone lines open about a half hour ago, but some of that information was absolutely too riveting to let go. But we'll do it now. Dr. Kaku, are you ready?
 
