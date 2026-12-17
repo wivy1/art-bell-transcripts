@@ -5,7 +5,7 @@
 **Topics:** Mars Polar Lander, NASA Conspiracies  
 
 [00:00:05] Art Bell:  
-From Lost in Space. You got to be old enough to remember that, or if you don't get that one, maybe you'll remember the more sedate version from the recent movie called Lost in Space. And Lost in Space is what we're going to be talking about. I think the the fax I got earlier sums it up. Dear citizens of Earth, thank you for the Mars Lander Happy Meal with exclusive primitive data recorder toy. It was delicious. but not as good as you Homo sapiens are going to be. Please send us another lander with a side of huge wasted taxpayer dollars. Signed, the McMartians. So I thought lost in space would be appropriate. Coming up in a moment, by popular demand, Richard C. Hoagland, immortalized by statues at NASA and JPL. Actually, truly a one-time advisor to NASA, Richard has been a regular on the program for years. He won the Angstrom Science Award. He knows a lot about this kind of stuff, and he's the obvious guy to have on. on a day when CNN is showing pictures of a lot of controllers at their consoles with their chins in their hands, looking kind of dejected. The official news here, CBS. I read you this one. I get it from any of them. Silence from Mars. Still no radio signal from Polar Lander. The last best opportunity passes early Tuesday. In other words, past. NASA to review Mars program future missions. NASA has all but given up contacting the Mars Polar Lander after another overnight attempt to get the signal failed. Early Tuesday morning, scientists tried to contact the lander using an alternate antenna. It was their last realistic chance to find it, but the ten-minute window came and went, and nobody phoned home. And now they're saying, in bold here, we're at a point where our expectations are remote. So, in a moment, I have no idea what Richard C. Hoagland is going to say. And I told him before the show, I don't want to know. We'll all find out together in a moment. Well, faster, cheaper, more dysfunctional. I don't know, Richard. Welcome to the program.
+From Lost in Space. You got to be old enough to remember that, or if you don't get that one, maybe you'll remember the more sedate version from the recent movie called Lost in Space. And Lost in Space is what we're going to be talking about. I think the the fax I got earlier sums it up. Dear citizens of Earth, thank you for the Mars Lander Happy Meal with exclusive primitive data recorder toy. It was delicious. but not as good as you Homo sapiens are going to be. Please send us another lander with a side of huge wasted taxpayer dollars. Signed, the McMartians. So I thought lost in space would be appropriate. Coming up in a moment, by popular demand, Richard C. Hoagland, immortalized by statues at NASA and JPL. Actually, truly a one-time advisor to NASA, Richard has been a regular on the program for years. He won the Angstrom Science Award. He knows a lot about this kind of stuff, and he's the obvious guy to have on. on a day when CNN is showing pictures of a lot of controllers at their consoles with their chins in their hands, looking kind of dejected. The official news here, CBS. I'll read you this one. I can get it from any of them. Silence from Mars. Still no radio signal from Polar Lander. The last best opportunity passes early Tuesday. In other words, past. NASA to review Mars program future missions. NASA has all but given up contacting the Mars Polar Lander after another overnight attempt to get the signal failed. Early Tuesday morning, scientists tried to contact the lander using an alternate antenna. It was their last realistic chance to find it, but the ten-minute window came and went, and nobody phoned home. And now they're saying, in bold here, we're at a point where our expectations are remote. So, in a moment, I have no idea what Richard C. Hoagland is going to say. And I told him before the show, I don't want to know. We'll all find out together in a moment. Well, faster, cheaper, more dysfunctional. I don't know, Richard. Welcome to the program.
 
 [00:02:58] Richard C. Hoagland:  
 Hi, Art. Thank you. I wish we were doing this under better circumstances.
@@ -104,7 +104,7 @@ But in the early days of the space effort, when we were not good at this stuff, 
 I recall.
 
 [00:08:53] Richard C. Hoagland:  
-We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Canada, which is a little town next JPL, next to Pasadena. We were-I had just come off the off the Apollo Eleven beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
+We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Cañada, which is a little town next to JPL, next to Pasadena. We were-I had just come off the off the Apollo Eleven beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
 
 [00:09:18] Art Bell:  
 And
@@ -119,7 +119,7 @@ So in those days, you know, you had to literally-it wasn't alphanumeric. It just
 I remember.
 
 [00:10:02] Richard C. Hoagland:  
-So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, "They've lost it. We got to get the hell out of here. We got to get back." So we all punted the bottle in the car, raced back around to JPL, up, you know, that that little road that goes past the the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner Six, which was trundling in toward Mars, following by about several million miles, Mariner Seven had gone off the air; had just disappeared.
+So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, "They've lost it. We got to get the hell out of here. We got to get back." So we all piled in the car, raced back around to JPL, up, you know, that that little road that goes past the the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner Six, which was trundling in toward Mars, following by about several million miles, Mariner Seven had gone off the air; had just disappeared.
 
 [00:10:34] Art Bell:  
 Poof!
@@ -203,7 +203,7 @@ You know.
 So why not why not why not save the just plunge ahead with the best first?
 
 [00:14:59] Richard C. Hoagland:  
-Precisely. So that was one of the first telltale's I had that something about this was not copacetic. Then, and I'm gonna I'm gonna get this guy a bottle of champagne. This guy deserves from Enterprise Mission an absolute best bottle of champagne for the new year that money can buy. It was the correspondent for Irish Television, and I have his name. I recorded it. I have it on tape, so I know who he is. I forget his name at the moment, but he was the senior correspondent for Irish Television, sitting there in a in a cardigan sweater. You know, you're doing what reporters used to do: think and ask real questions.
+Precisely. So that was one of the first telltales I had that something about this was not copacetic. Then, and I'm gonna I'm gonna get this guy a bottle of champagne. This guy deserves from Enterprise Mission an absolute best bottle of champagne for the new year that money can buy. It was the correspondent for Irish Television, and I have his name. I recorded it. I have it on tape, so I know who he is. I forget his name at the moment, but he was the senior correspondent for Irish Television, sitting there in a in a cardigan sweater. You know, you're doing what reporters used to do: think and ask real questions.
 
 [00:15:36] Art Bell:  
 Yeah.
@@ -373,7 +373,7 @@ Absolutely, and this is one of the things we pointed out in one of our postings 
 Yeah.
 
 [00:32:34] Richard C. Hoagland:  
-Now I've got another one that came in from a Canadian radio station this morning to Mike Barisite to the `LunarAnomalies.com`. Right. And let's see, we got what about eight minutes here?
+Now I've got another one that came in from a Canadian radio station this morning to Mike Bara's site, to the `lunaranomalies.com`. Right. And let's see, we got what about eight minutes here?
 
 [00:32:49] Art Bell:  
 Well, not quite, but enough time. Go ahead.
@@ -562,7 +562,7 @@ They do. Yeah.
 All right. What I need now is for the honest people to to make a very important decision tonight. I love what NASA stands for-the real NASA, the NASA that you go to work every single morning and would pay them to let you work there and do what you do as the last best hope of mankind. What I need is for a few brave people to send art, or send me, or send Mike Vera either email or fax information that will allow us to catch the guilty here to finally get enough evidence together for critical mass to take to a congressional investigation or take to some of the presidential candidates who right now.
 
 [00:52:31] Art Bell:  
-Richard, hold it right there. Hold it right there. We'll be right back. By the way, our new affiliate, Las Vegas KXNT eight forty on the AM dial, is very very good down the LA corridor. In other words, as you head toward Los Angeles from Las Vegas, and or the other way around, you'll find eight forty a very pleasurable listening opportunity. It fills in a lot of holes for some people who have had tough opportunity in that area. So, welcome again, eight forty KXNT Las Vegas, just over the hill from me. Richard, welcome back.
+Richard, hold it right there. Hold it right there. We'll be right back. By the way, our new affiliate, Las Vegas KXNT eight forty on the AM dial, is very very good down the LA corridor. In other words, as you head toward Los Angeles from Las Vegas, and or the other way around, you'll find eight forty a very pleasurable listening opportunity. It fills in a lot of holes for some people who have had a tough opportunity in that area. So, welcome again, eight forty KXNT Las Vegas, just over the hill from me. Richard, welcome back.
 
 [00:53:13] Richard C. Hoagland:  
 Hi there.
@@ -637,7 +637,7 @@ So obviously, there is an emotional, subjective, psychological, qualitative comp
 Right?
 
 [01:00:37] Richard C. Hoagland:  
-And we'll all make our own decisions. And we walk out of the studio, obviously with ABC, you know, in our corner because the the host at one point said, "Look, Dr. French, why don't you just do what these guys wanted? They're all crazy. We'll all go home."
+And we'll all make our own decisions. And we walk out of the studio, obviously with ABC, you know, in our corner because the the host at one point said, "Look, Dr. French, why don't you just do what these guys want? If they're all crazy, we'll all go home."
 
 [01:00:50] Art Bell:  
 Yeah,
@@ -983,7 +983,7 @@ Well, here's here's a note from an opinion maker, dear Richard. I am a reporter 
 Really?
 
 [01:32:32] Richard C. Hoagland:  
-I always regretted not being able to get the interview on the air. But I just wanted to let you know that some members of the national media do support you. I find your analysis far more believable and plausible than any of the Pavlovs spoon-fed from NASA or the so-called experts. You could be 100% wrong, but isn't it worth reporting as part of the infinite possibilities of ongoing space exploration?
+I always regretted not being able to get the interview on the air. But I just wanted to let you know that some members of the national media do support you. I find your analysis far more believable and plausible than any of the pablum spoon-fed from NASA or the so-called experts. You could be 100% wrong, but isn't it worth reporting as part of the infinite possibilities of ongoing space exploration?
 
 [01:32:56] Art Bell:  
 Indeed.
@@ -1511,7 +1511,7 @@ I got you. All right, hold right there, Richard. It is. Maybe we'll find out bec
 But if you put the song says, if we get that far, the night has a thousand eyes. Some of them are tightly shut. Once again, Richard C. Hoagland. Richard, we are back on.
 
 [02:01:28] Richard C. Hoagland:  
-I've got a fact I got to read you. It's one line and it's fascinating.
+I've got a fact I've got to read you. It's one line and it's just fascinating.
 
 [02:01:32] Art Bell:  
 Oh sure, fire away.
