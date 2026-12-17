@@ -8,19 +8,19 @@
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's time zones. Every single one of them covered like a great woolly blanket by this program called Coast to Coast AM, and I am your host throughout the weekend. And I'm honored and privileged to be doing so. It's going to be an extremely interesting weekend. We'll see who we can make angry this weekend. Not in the beginning, though. Let's let's first go through a couple of these sort of show things. Somebody asked me last week to how the program gets from here to there, how it gets to your radio, you know, that kind of thing. Well, the first big giant step that it takes in that direction is from the uplink facility located here at my house in a closet. So, for those of you who over the years have wondered what sends the signal from here to there, there is an associated parabolic dish outside that receives the signal sent from this stuff that's in my closet, and it's been there for I don't know about a decade or so, and I would imagine, if that were to be replaced now, it would be the size of a suitcase or something. But that is a complete satellite Ku band uplink setup thing you're seeing in my closet there, which is where it has resided since the very beginning. That that photograph is on my, on the website, `coasttocoastam.com`. Simply click on Art's webcam, and there it will be sitting in its closet. Where if you don't want to look at it or hear it, you can just shut the door, and it's like it's not even there. And now, I want to promo tomorrow night a little bit. I'm going to do. it's going to be open lines? So a lot of times, a talk show host would like to launch a discussion in a certain direction for a program, and a lot of times it doesn't work at all. In other words, the audience will take it in the direction they want to take it, and that that may occur tomorrow night. But I want to talk to you about oil and gas and the price of gas, which is now going up to the point where a lot of people who commute aren't going to, or it's not going to be worth their while soon enough to continue that commute. They're not going to be able to afford it. We have a crisis ahead of us, directly ahead of us in energy. No question about it. Last week I had Willie Nelson on. Willie talked about his biodiesel, and I just noticed tonight before I came on the air, CNN Headline News ran about, I think, a two or three or a four-minute piece at least, on Willie Nelson's biodiesel. showed his vehicles, all the rest of it. So that's one thing we'll talk about tomorrow night. I hope that CNN got the idea from the show here last Saturday. I rather imagine they did. Good for them. And now, so tomorrow night I'm going to want to talk to all of you and have you talk to me about oil, and about the crisis. And I've got some facts that I've dug up for the occasion, and they're pretty bleak facts indeed. So I'll sort of choose what what to how much reality to give you, and I'll give it all. I was just talking about that with a group of friends on a ham radio before I came on here tonight. Reality, you know, how much reality the American people really want? Boy, is that a good question. How much reality do the American people want, and how much can they take? In other words, with regard to the energy situation, the the honest facts are so bleak that I'm not sure everybody wants to hear them. So we'll talk about that tomorrow night. This is a place where you do that kind of thing, where they won't talk about it elsewhere. We will. It's an emergency situation. There was one article I read, which I've got, which I may read part of it. Which was something. It was called the Long Emergency. Well, yeah, it's going to be a long emergency, but the effects of it are being felt already. Been to the gas station lately? In a moment, we'll look at world news, and I, you know, maybe I guess, I guess maybe I'll hold that up for a moment, because even though I want to talk about oil tomorrow night and energy, I have a feeling if it is still appropriate, the audience is going to want to talk about the Schiavo case. Maybe I'm wrong. but this has been a national traumatic event. It is currently a nationally traumatic event. Everybody's traumatized by this case. I mean, really traumatized, honestly traumatized. The latest would appear to be after another round of losses in the courts. Terri Schiavo's parents kept watch over their dying daughter Saturday. Described, depending on whose lawyer you want to listen to, as being in peace or looking like you know a concentration camp person. Anyway, trying in vain to give her Easter communion as their attorneys acknowledged, the fight to reconnect the brain-damaged woman's feeding tube was nearing an end. They're about ready to give up, I guess. Attorneys for Bob and Mary Schindler decided not to file another motion with federal with the federal appeals court, essentially ending their effort to persuade the federal judges to intervene. Something allowed only by an extraordinary law passed by Congress. Meantime, they're telling the people that are protesting and standing outside, " Go home and be with your loved ones." Pat Buchanan said, in part, " Our nation, ours is a nation where a judge may not sentence Beltway sniper Lee Malvo to death because he's too young to die, too young to die, but can sentence Terri Schiavo to death because she is too severely handicapped to live. Schiavo continues a process of dying by starvation and dehydration, a method capital punishment, a method of capital punishment. Honestly, that most people would consider criminal if perpetrated to on a pet, done to a pet. Wouldn't let a dog or a cat starve to death, and you know, if a dog or a cat was starving to death, the protest would be incredible. You know, the animal or organizations would all be out like crazy, and it's not that the pro-lifers are not out on this; they certainly are, but they have not prevailed. Never. Here's somebody who sent me. You know, I've had a million emails on this subject, on the Schiavo. I think every talk show host in America has been inundated with this sort of stuff. This person says, " Hey, Art, I wonder why the United Nations hasn't said anything, anything at all, concerning the way our justice system is treating Ms. Schiavo. I thought they were concerned about human rights." That's Tim. This was an interesting one. I thought on the morning of three three oh five, I told my husband Art that something will affect changes in consciousness worldwide. You told us, meaning me, I believe it was the fifth of March. I did that. The Princeton Consciousness Research Lab eggs had indicated unrest. Yes, as she says, obviously it was a prelude to the Terri Schiavo situation, and and I haven't checked, but I would be willing to bet you that that might be true, and that the eggs have registered a very great deal in in the Schiavo case. People have been so emotional, so incredibly emotional about this. Either, either on one side or the other side, and damn near evenly divided. It is as divisive an issue as abortion. Actually, it is the same issue as abortion. It's a whole life thing, right? I think that we should have erred on the side of life in this case. There was no written document. This is what I told you last week. No written document did she leave. And so, that's my personal take. I understand others feel. And then again, I'm a libertarian too, and I, I, I believe in less government. But yet, I support the the government's intervention. Unsuccessful, albeit I support that effort, and I shouldn't normally do so. I'm not a perfect libertarian. I'm not really a perfect anything. I don't. I guess I don't fit into any exact description of what I ought to be. Libertarianism should be, you know, behind the government staying the hell out of this. So politically, I ought to be coming at it from that direction. But this is a question of life and death, and I think there should be a written document from the person involved. And I've got you know I've seen what all of you have seen the assault on the internet. I'm sure most of you did not get it to the degree that I have, but I have had all all of these supposed testimonies, documents from nurses, and things that bring tears to your eyes and make you think. And and I can't know they're all real, or even whether half of them are real. You know, neither can you, not unless we were there. But you know, people are saying she has spoken. Her attorneys are suggesting she has said she wanted to live, and others have said no, it's just a reflexive sound, reflexive sound, a reflex of a dying brain or something or another. This has been a trauma for America, a big trauma for America. So, the Princeton eggs around here ought to be jumping up and down. And I, I don't have the chart to prove it, but I would be willing to bet you that during this Schiavo situation, and prior to it, in fact, or just prior to it, they have been jumping around. More in a moment.
 
 [00:11:37] Unknown Speaker 1:  
-What really? The
+What really?
 
 [00:11:56] Art Bell:  
-Schiavo case absolutely has been a gigantic trauma for America. I have not seen anything like this in some time. So my guess is people want to talk about it. That's usually the case. Dutch scientists are urgently checking whether perhaps the bird flu virus sweeping the country has now mutated into a dangerous human pathogen. After it claimed its first human victim, a 57-year-old Dutch veterinarian died of pneumonia in the southern city of Den Bosch on Thursday, and the most likely cause, that's in quotes, say investigators, was the bird flu virus. Concern about the virus has been mounting ever since it became clear that the highly pathogenic avian flu had been ravaging Dutch poultry farms since 28 February, and it also now, they're suggesting, can infect, be you know, go from human to human. That would be horrible if true. Thus far, 82 people with clinical symptoms have tested for positive for the bird flu virus. Doesn't sound like a lot, right? Nearly all have conjunctivitis, a mild eye infection. Six people had typical flu-like symptoms. Worryingly, there has been strong evidence, that's in quotes, that three of these cases did not catch the virus from sick poultry, but from a family member working on infected poultry farms. So there's still the possibility that it, you know, that it came directly from poultry and not from one human to the next. When that occurs, believe me, we'll all know about it. It's gonna it's gonna go around the world as quickly as any flu. And for some reason, the scientists seem convinced because we get story after story after story about how it's going to jump and become suddenly, you know, infective from human to human. I don't know how they know that, but they sort of seem to know it. As speaking of knowing things, the federal government kept it secret for three months, but it does seem that genetically modified corn seed was sold, accidentally to some U.S. farms for, let's see here, four years, and may have gotten into the American food supply. The accidental use of unapproved seed became public when the scientific journal Nature published a story and blew the whistle on Tuesday. The corn seed was probably safe, however, America's food supply and plant and animal stocks were not harmed and remain safe to eat, according to officials of the seed company and the federal government. However, they decided to keep all of this secret from us. I wonder if they would have told us. You know, if suddenly everything had gone wrong, what do you all think? Would they have told us? Well, we know why everything's going wrong. It's because, unfortunately, this seed stuff got out. It's not enough for everybody. Sheldon Krimsky, a Tufts University environmental policy professor, said it's not acceptable. He's a longtime foe of genetically modified crops. He says, " quote They have both a moral and legal obligation to reveal violations." Krimsky said, "This is a government that's operating in a stealth manner that wants to keep bad news from the public." End quote. I I don't mean to laugh, but. you know this might have been bad news, right? Now they've told us now that we know it isn't bad news. We know apparently that it's all right. But you've got to wonder if it didn't go right, if it had all gone terribly wrong, and people began getting sick, would they have revealed this now? Well, I sort of doubt it. So this professor at Tufts is probably right. But think how that whole principle applies to the oil and gasoline crisis, for example. You got to keep bad news from the American public. Let me tell you, folks, it's really bad news. What's about to happen with energy in America and the world? Actually, the world, not just America, is really bad news. So, I guess that principle carries over, huh? What do you think? A 70 million old, year old Tyrannosaurus rex fossil that they have dug out of a hunk of sandstone has yielded a real bonanza, folks. Soft tissue, soft tissue from a Tyrannosaurus rex. How incredible is that? Not hardened, petrified, something or another, but real, honest to God, soft tissue, blood vessels, whole cells, pliable, malleable inside guts of a T. Rex. Do you know what that means? Well, potentially a lot of things. me keep reading here. When they got it into a lab and chemically removed the hard minerals, they found what looked like blood vessels, bone cells, and perhaps even blood cells. They are transparent. They're flexible, said Mary Higby Schweitzer of North Carolina State University and Montana State University. She conducted the study. I guess she said the vessels were flexible, and in some cases, their contents could be squeezed out. Squeezed out. How could it possibly have been kept in that kind of shape for that long? A preservation of this extent, she said, where you still have this flexibility and transparency has never before seen in in a dinosaur. So could it mean Jurassic Park? Well, the sixty four billion dollar question, of course, is whether they can get some sort of genetics from it. If they get a genetic, a perfect genetic fingerprint of a trionysaur, you've got to wonder: Would they attempt to recreate the trionysaur? How would you vote? If it turns out because of this wonderfully a pliable, soft, fresh, gutsy material of a T. Rex, I wonder how all all of you would vote if we could create a T-Rex, should we create a T-Rex? And we may be on the horns of that dilemma. We may have the goods. Now, down in Florida, something not so good is happening. Seven children have contracted a life-threatening kidney infection. Health officials are very concerned, and apparently because they have gone to a petting zoo. Five of the seven were hospitalized in critical condition, including one on dialysis, according to the Orlando Sentinel. And again, these children only went and petted some animals. Yikes. So I guess you you better be careful. Of course, could turn out to be something else. But they were just petting the animals, and they've come down with this. This is a fascinating story. I don't think I'm gonna have time for it. Marion Fife and her family never thought they'd see their three-year-old cat Kane again. But when the movers were at the Fifes Iroquois Point home, December fifteenth, Kane was nowhere to be found. The Fifes thought the Kane might have run out of the house. He's an indoor cat, but the movers had left all the doors of the Albatross Avenue home open. Well, you know cats, right? They like to hide in stuff, and they particularly like a dresser drawer. Well, Cain figuring out how to open drawers, I guess. But unfortunately, the movers in this case-remember, this family was moving-taped all the drawers shut. So, of course, they missed their cat before they moved, and they called and they called in the night, and they went out and they called this poor little cat Cain, and Cain did not come back. Cain appeared lost forever, but I think you know where Cain is. Tell you all about it in a moment. The rest of the story, as Paul would say. From the high desert, where once again there is rain forecast for Monday. About twenty miles here from Death Valley, home of the new Redwood Forest. Soon, if this keeps up, this is Coast to Coast AM. I'm Art Bell.
+The Schiavo case absolutely has been a gigantic trauma for America. I have not seen anything like this in some time. So my guess is people want to talk about it. That's usually the case. Dutch scientists are urgently checking whether perhaps the bird flu virus sweeping the country has now mutated into a dangerous human pathogen. After it claimed its first human victim, a 57-year-old Dutch veterinarian died of pneumonia in the southern city of Den Bosch on Thursday, and the most likely cause, that's in quotes, say investigators, was the bird flu virus. Concern about the virus has been mounting ever since it became clear that the highly pathogenic avian flu had been ravaging Dutch poultry farms since 28 February, and it also now, they're suggesting, can infect, be you know, go from human to human. That would be horrible if true. Thus far, 82 people with clinical symptoms have tested for positive for the bird flu virus. Doesn't sound like a lot, right? Nearly all have conjunctivitis, a mild eye infection. Six people had typical flu-like symptoms. Worryingly, there has been strong evidence, that's in quotes, that three of these cases did not catch the virus from sick poultry, but from a family member working on infected poultry farms. So there's still the possibility that it, you know, that it came directly from poultry and not from one human to the next. When that occurs, believe me, we'll all know about it. It's gonna it's gonna go around the world as quickly as any flu. And for some reason, the scientists seem convinced because we get story after story after story about how it's going to jump and become suddenly, you know, infective from human to human. I don't know how they know that, but they sort of seem to know it. As speaking of knowing things, the federal government kept it secret for three months, but it does seem that genetically modified corn seed was sold, accidentally to some U.S. farms for, let's see here, four years, and may have gotten into the American food supply. The accidental use of unapproved seed became public when the scientific journal Nature published a story and blew the whistle on Tuesday. The corn seed was probably safe, however, America's food supply and plant and animal stocks were not harmed and remain safe to eat, according to officials of the seed company and the federal government. However, they decided to keep all of this secret from us. I wonder if they would have told us. You know, if suddenly everything had gone wrong, what do you all think? Would they have told us? Well, we know why everything's going wrong. It's because, unfortunately, this seed stuff got out. It's not enough for everybody. Sheldon Krimsky, a Tufts University environmental policy professor, said it's not acceptable. He's a longtime foe of genetically modified crops. He says, " quote They have both a moral and legal obligation to reveal violations." Krimsky said, "This is a government that's operating in a stealth manner that wants to keep bad news from the public." End quote. I I don't mean to laugh, but. you know this might have been bad news, right? Now they've told us now that we know it isn't bad news. We know apparently that it's all right. But you've got to wonder if it didn't go right, if it had all gone terribly wrong, and people began getting sick, would they have revealed this now? Well, I sort of doubt it. So this professor at Tufts is probably right. But think how that whole principle applies to the oil and gasoline crisis, for example. You got to keep bad news from the American public. Let me tell you, folks, it's really bad news. What's about to happen with energy in America and the world? Actually, the world, not just America, is really bad news. So, I guess that principle carries over, huh? What do you think? A 70 million old, year old Tyrannosaurus rex fossil that they have dug out of a hunk of sandstone has yielded a real bonanza, folks. Soft tissue, soft tissue from a Tyrannosaurus rex. How incredible is that? Not hardened, petrified, something or another, but real, honest to God, soft tissue, blood vessels, whole cells, pliable, malleable inside guts of a T. Rex. Do you know what that means? Well, potentially a lot of things. me keep reading here. When they got it into a lab and chemically removed the hard minerals, they found what looked like blood vessels, bone cells, and perhaps even blood cells. They are transparent. They're flexible, said Mary Higby Schweitzer of North Carolina State University and Montana State University. She conducted the study. I guess she said the vessels were flexible, and in some cases, their contents could be squeezed out. Squeezed out. How could it possibly have been kept in that kind of shape for that long? A preservation of this extent, she said, where you still have this flexibility and transparency has never before seen in in a dinosaur. So could it mean Jurassic Park? Well, the sixty four billion dollar question, of course, is whether they can get some sort of genetics from it. If they get a genetic, a perfect genetic fingerprint of a trionysaur, you've got to wonder: Would they attempt to recreate the trionysaur? How would you vote? If it turns out because of this wonderfully a pliable, soft, fresh, gutsy material of a T. Rex, I wonder how all all of you would vote if we could create a T-Rex, should we create a T-Rex? And we may be on the horns of that dilemma. We may have the goods. Now, down in Florida, something not so good is happening. Seven children have contracted a life-threatening kidney infection. Health officials are very concerned, and apparently because they have gone to a petting zoo. Five of the seven were hospitalized in critical condition, including one on dialysis, according to the Orlando Sentinel. And again, these children only went and petted some animals. Yikes. So I guess you you better be careful. Of course, could turn out to be something else. But they were just petting the animals, and they've come down with this. This is a fascinating story. I don't think I'm gonna have time for it. Marianne Fife and her family never thought they'd see their three-year-old cat Kane again. But when the movers were at the Fifes' Iroquois Point home, December 15, Kane was nowhere to be found. The Fifes thought that Kane might have run out of the house. He's an indoor cat, but the movers had left all the doors of the Albatross Avenue home open. Well, you know cats, right? They like to hide in stuff, and they particularly like a dresser drawer. Well, Cain figuring out how to open drawers, I guess. But unfortunately, the movers in this case - remember, this family was moving - taped all the drawers shut. So, of course, they missed their cat before they moved, and they called and they called in the night, and they went out and they called this poor little cat Cain, and Cain did not come back. Cain appeared lost forever, but I think you know where Cain is. Tell you all about it in a moment. The rest of the story, as Paul would say. From the high desert, where once again there is rain forecast for Monday. About 20 miles here from Death Valley, home of the new Redwood Forest. Soon, if this keeps up, this is Coast to Coast AM. I'm Art Bell.
 
 [00:23:01] Art Bell:  
 All right, everybody, listen very carefully. The phone numbers, the magic numbers to join us on the air, are a little different during the weekend, and here they are.
 
 [00:23:10] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:52] Art Bell:  
-All right. In a moment, we'll do the rest of the Kane the Cat story and then dive into the phone lines. Stay right there. Secret. All right, let's let's continue with Kane the cat. Now again, Kane's family lived in the islands. You know why? Kane liked drawers. Remember all of this. Well, Kane went missing. The Fifes, who owned Kane, stayed or were you know part of the family stayed in the Iroquois Point home five more days. Five more days waiting out on the lanai every night for Kane to possibly return. The day before they moved into a hotel. Marianne and her 18-year-old daughter drove around the neighborhood looking for Kane. She was crying, calling out his name. Marianne said. Marianne gave the neighbors and maintenance workers her number and said, "You know, call if you see Kane. Call." And the family left Hawaii on December 26 without Kane. Very sad. The Fives settled in Crofton, Kentucky. That's a long ways away, and their household items arrived January 27. Just in case Kane had been packed with the furniture, Larry Fives sent his wife and daughter away from the house before the movers arrived. You know, expecting to find the worst, of course. When the movers unloaded the dresser, there was indeed a foul odor. Larry thought the worst was about to be realized. But when he opened the dresser, Kane was in one of the drawers, staring back at him, meowing. He called Marianne with the news. He said, "You're not going to believe this. The cat's alive." Marianne was driving around with her her daughter. I told her she was jumping up and down. She was crying. I was crying. We were all hyperventilating. Kane had weighed 13 and a half pounds in Hawaii. When he arrived in Crofton after 44 days inside the dresser, he weighed less than three pounds. But Kane's alive. And of course, got him water right away. Took him to an animal clinic, stayed overnight there, was released the following day. No liver or kidney damage. It's a miracle. Up to eleven and a half pounds right now, and definitely charged one of his cat lives. So there you have that story of Cain. Forty-four days without food or water. Forty-four days without food or water. Boy, we wouldn't do that to an animal, would we? Mm mm. We wouldn't do that to a dog or a cat. We wouldn't starve them to death, would we? Mm mm. First time caller line. You're on the air. Hello.
+All right. In a moment, we'll do the rest of the Kane the Cat story and then dive into the phone lines. Stay right there. All right, let's continue with Kane the cat. Now again, Kane's family lived in the islands. You know why? Kane liked drawers. Remember all of this. Well, Kane went missing. The Fifes, who owned Kane, stayed or were you know part of the family stayed in the Iroquois Point home five more days. Five more days waiting out on the lanai every night for Kane to possibly return. The day before they moved into a hotel, Marianne and her 18-year-old daughter drove around the neighborhood looking for Kane. "She was crying, calling out his name," Marianne said. Marianne gave the neighbors and maintenance workers her number and said, "You know, call if you see Kane. Call." And the family left Hawaii on December 26 without Kane. Very sad. The Fifes settled in Crofton, Kentucky. That's a long ways away, and their household items arrived January 27. Just in case Kane had been packed with the furniture, Larry Fife sent his wife and daughter away from the house before the movers arrived. You know, expecting to find the worst, of course. When the movers unloaded the dresser, there was indeed a foul odor. Larry thought the worst was about to be realized. But when he opened the dresser, Kane was in one of the drawers, staring back at him, meowing. He called Marianne with the news. He said, "You're not going to believe this. The cat's alive." Marianne was driving around with her daughter. I told her she was jumping up and down. She was crying. I was crying. We were all hyperventilating. Kane had weighed 13.5 pounds in Hawaii. When he arrived in Crofton after 44 days inside the dresser, he weighed less than three pounds. But Kane's alive. And of course, got him water right away. Took him to an animal clinic, stayed overnight there, was released the following day. No liver or kidney damage. It's a miracle. Up to 11.5 pounds right now, and definitely charged one of his cat lives. So there you have that story of Cain. 44 days without food or water. 44 days without food or water. Boy, we wouldn't do that to an animal, would we? Mm mm. We wouldn't do that to a dog or a cat. We wouldn't starve them to death, would we? Mm mm. First-time caller line. You're on the air. Hello.
 
 [00:27:00] Caller 1 (Mike):  
 Hey, Art. Yes. Hey, this is Mike from Circus.
@@ -29,7 +29,7 @@ Hey, Art. Yes. Hey, this is Mike from Circus.
 Hello, Mike.
 
 [00:27:05] Caller 1 (Mike):  
-Big fan, man. Yeah, I had a story about about Hale-Bopp there.
+Big fan, man. Yeah, I had a story about Hale-Bopp there.
 
 [00:27:11] Art Bell:  
 Hale-Bopp, the comet.
@@ -50,16 +50,22 @@ Yeah, everything.
 I got a crazy story. I used to. It was a while ago. You worked in a high security area, and you know, I was janitor there. I didn't do anything important, but they smoked my cigarette.
 
 [00:27:31] Art Bell:  
-Excuse me, a high security area of what?
+Excuse me, a high-security area of what?
 
 [00:27:35] Caller 1 (Mike):  
-I don't know if I should really
+I don't know if I should really say that.
 
 [00:27:36] Art Bell:  
-Say. Well, don't give me the name of a business or something like that. Is is that what it is? The government. Oh well, that's a business. Yeah.
+Well, don't give me the name of a business or something like that. Is that what it is?
+
+[00:27:40] Caller 1 (Mike):  
+The government.
+
+[00:27:41] Art Bell:  
+Oh well, that's a business. Yeah.
 
 [00:27:44] Caller 1 (Mike):  
-Well, there there was a bunch of people, and it was wasn't just one thing. It was, you know, Army, Air Force, and whole lot.
+Well, there was a bunch of people, and it was wasn't just one thing. It was, you know, Army, Air Force, and whole lot.
 
 [00:27:52] Art Bell:  
 I think I get the picture. And so, out on coffee breaks, you overheard things.
@@ -71,10 +77,10 @@ Well, that's you know, you start talking, you're smoking cigarettes, you know, o
 Yes.
 
 [00:28:06] Caller 1 (Mike):  
-You know, they they would never say, you know, oh, we got this back here or this, you know, just little things pop out here and there.
+You know, they would never say, you know, oh, we got this back here or this, you know, just little things pop out here and there.
 
 [00:28:13] Art Bell:  
-Well, so what what do you learn?
+Well, so what do you learn?
 
 [00:28:15] Caller 1 (Mike):  
 What's that?
@@ -83,28 +89,28 @@ What's that?
 What did you learn?
 
 [00:28:18] Caller 1 (Mike):  
-Well, this one thing in particular, I was reading the newspaper, and it was about those Heaven's Gate people, and I was laughing and making jokes, you know, and this one guy, he was like, " Do you know why they, what they're the whole deal was, why they thought the aliens were coming back and all
+Well, this one thing in particular, I was reading the newspaper, and it was about those Heaven's Gate people, and I was laughing and making jokes, you know, and this one guy, he was like, "Do you know why they, what they're the whole deal was, why they thought the aliens were coming back and all that?"
 
 [00:28:37] Art Bell:  
-That." They thought something trailed the comet.
+They thought something trailed the comet.
 
 [00:28:39] Caller 1 (Mike):  
-Yeah, and I and I had no idea. And he's like, "Come in my office, I want to show you something."
+Yeah, and I had no idea. And he's like, "Come in my office, I want to show you something."
 
 [00:28:44] Art Bell:  
 And.
 
 [00:28:45] Caller 1 (Mike):  
-And he showed me this picture, and it had the comet, and there was it five spheres behind it, and I was like, "Wow!" Wouldn't they take you know? That's pretty cool. He's like, "We took this in 1959." I'm like, "Hi, 1959." And he's like, "Yeah." He goes, "But you know, here's here's here's the kicker. I want you to look at this." And he had it on the NASA website, and there was a picture of the front of it, and he said that as the comet comes through, he goes, "Check this out." The Hubble telescope is taking pictures, but just as the comet is, we're about to find out what's really behind that. You know, the million dollar question.
+And he showed me this picture, and it had the comet, and there was it five spheres behind it, and I was like, "Wow!" Wouldn't they take you know? That's pretty cool. He's like, "We took this in 1959." I'm like, "Hi, 1959." And he's like, "Yeah." He goes, "But you know, here's the kicker. I want you to look at this." And he had it on the NASA website, and there was a picture of the front of it, and he said that as the comet comes through, he goes, "Check this out." The Hubble telescope is taking pictures, but just as the comet is, we're about to find out what's really behind that. You know, the million dollar question.
 
 [00:29:24] Art Bell:  
-Oh, the Hubble failed. Yes, I I recall very well. Yes.
+Oh, the Hubble failed. Yes, I recall very well. Yes.
 
 [00:29:28] Caller 1 (Mike):  
-Yeah, yeah. I was like
+Yeah, yeah. I was like -
 
 [00:29:30] Art Bell:  
-As the comet was leaving, and we were able to. I remember they said they were going to get absolutely wonderful photographs of the comet as it was leaving, and there was in fact a very mysterious failure of the Hubble at exactly that time, and so they couldn't do it. One of the the greatest by magnitude events of that sort, and probably in our lifetimes, right? And they had the Hubble all set to go, and and it failed. I remember that. Wildcard line, you're on the air. Hi.
+As the comet was leaving, and we were able to. I remember they said they were going to get absolutely wonderful photographs of the comet as it was leaving, and there was in fact a very mysterious failure of the Hubble at exactly that time, and so they couldn't do it. One of the greatest by magnitude events of that sort, and probably in our lifetimes, right? And they had the Hubble all set to go, and it failed. I remember that. Wildcard line, you're on the air. Hi.
 
 [00:30:04] Caller 2 (Jerry):  
 Hello.
@@ -137,7 +143,7 @@ Following the money, it appears to me that there's three groups that are just re
 Well, I'm not sure what that has to do with this, but all right.
 
 [00:30:49] Caller 2 (Jerry):  
-Well, if their if their if their brains are eat up, you know, got holes in them and they're non-repairable.
+Well, if their brains are eat up, you know, got holes in them and they're non-repairable.
 
 [00:30:57] Art Bell:  
 Oh, oh, oh, I see. Precedent setting.
@@ -164,7 +170,7 @@ I got it.
 And the government don't want to take the hospitals. You know, it bankrupt them. The insurance companies. I think there's a mad scramble.
 
 [00:31:15] Art Bell:  
-All right, you're listen, sir. Hold on. You're breaking up on your cell phone. I definitely have the idea. He's suggesting that we're establishing a precedent here, and that if something like mad cow disease should come along, then perhaps the Schiavo case established law would apply to millions and millions of people affected by CJD. There is an angle I I have not considered. I must confess. Well, would it apply to people with Alzheimer's? Where would we draw the line? How much memory and consciousness do you have to display before you might not be lumped in with some sort of thing that comes out of this this new newly established? It is it's sort of newly established law, isn't it? In a lot of different ways, in terms of the intervention of the federal government, in terms of what they've not been willing to listen to, you know, some of this stuff. I, you know, I must admit, I have no way of knowing. In fact, we're going to talk about the internet tonight. We're having just for a lighter break here. Kevin Mitnick will be on. Kevin is one of the, you know, famous hackers, most famous hackers in all the world. On the website, it says the most celebrated hacker in the world, Kevin Mitnick. Doesn't I added the world? I wonder if that's the right word to use for a hacker. Celebrated hacker, celebrated, infamous perhaps. I I don't know if any. Well, maybe maybe he is celebrated in a way. We'll find out tonight. We'll ask him all about it. He's a fascinating guy. He was a. He got in so much trouble. Kevin got in so much trouble hacking. At any rate, let I'll tell you what. Let's continue. East of the Rockies, you're on the air. Hi.
+All right, you're listen, sir. Hold on. You're breaking up on your cell phone. I definitely have the idea. He's suggesting that we're establishing a precedent here, and that if something like mad cow disease should come along, then perhaps the Schiavo case established law would apply to millions and millions of people affected by CJD. There is an angle I have not considered. I must confess. Well, would it apply to people with Alzheimer's? Where would we draw the line? How much memory and consciousness do you have to display before you might not be lumped in with some sort of thing that comes out of this this new newly established? It is it's sort of newly established law, isn't it? In a lot of different ways, in terms of the intervention of the federal government, in terms of what they've not been willing to listen to, you know, some of this stuff. I, you know, I must admit, I have no way of knowing. In fact, we're going to talk about the internet tonight. We're having just for a lighter break here. Kevin Mitnick will be on. Kevin is one of the, you know, famous hackers, most famous hackers in all the world. On the website, it says the most celebrated hacker in the world, Kevin Mitnick. Doesn't I added the world? I wonder if that's the right word to use for a hacker. Celebrated hacker, celebrated, infamous perhaps. I I don't know if any. Well, maybe maybe he is celebrated in a way. We'll find out tonight. We'll ask him all about it. He's a fascinating guy. He was a. He got in so much trouble. Kevin got in so much trouble hacking. At any rate, let I'll tell you what. Let's continue. East of the Rockies, you're on the air. Hi.
 
 [00:33:13] Caller 3 (Emily):  
 Hi, Art.
@@ -176,10 +182,10 @@ Hello.
 Yes, this is Emily from Milwaukee calling.
 
 [00:33:17] Art Bell:  
-Good morning, Emily. Yes,
+Good morning, Emily.
 
 [00:33:18] Caller 3 (Emily):  
-Happy Easter to you and Ramona.
+Yes, happy Easter to you and Ramona.
 
 [00:33:20] Art Bell:  
 Thank you.
@@ -200,19 +206,19 @@ You know, through all this, you got to wonder why didn't he just divorce her? Ab
 You
 
 [00:34:21] Art Bell:  
-Know, could money have anything to do with this? It
+Know, could money have anything to do with this?
 
 [00:34:24] Caller 3 (Emily):  
-Could have very well have had something because, of course, the 1.5 million dollars that he did receive initially for the the suit as she did have that accident that fatal accident that
+It could have very well have had something because, of course, the $1.5 million that he did receive initially for the suit as she did have that accident that fatal accident that
 
 [00:34:38] Art Bell:  
-Is that what the settlement was one and a half mil
+Is that what the settlement was, $1.5 million?
 
 [00:34:40] Caller 3 (Emily):  
-One and a half mil and there was very little rehab very little rehab that would possibly possibly have gotten her
+$1.5 million, and there was very little rehab, very little rehab that would possibly have gotten her -
 
 [00:34:50] Art Bell:  
-I know I although I must admit and and maybe you should too I look I've read all the internet stuff who the hell knows what you can believe and what you can't believe it's one of the complaints I have about the internet if I if I were to believe I don't know a third of what I've read on the Schiavo case I'd probably be over there out in front of the street myself protesting. I just don't know what to believe on the internet anymore. How can you know what to believe? Even off the internet, even even if you go and you read the headlines, you know. According to one lawyer, it's one thing. According to another lawyer, it's a peaceful, quiet death. And people, my God, this is emotional. Saying, "All right, so if it's so peaceful and quiet, then let in a camera, and we'll see how peaceful and quiet a death it really is." We don't starve dogs or cats to death. God, really traumatic. This is really traumatic for all of America, not just Terri Schiavo. This is this is really put a dent in the American psyche, and I hope we come out of it okay. West of the Rockies, you're on the air. Hello.
+I know. I - although I must admit, and maybe you should too, I - look, I've read all the internet stuff. Who the hell knows what you can believe and what you can't believe? It's one of the complaints I have about the internet. If I were to believe, I don't know, a third of what I've read on the Schiavo case, I'd probably be over there out in front of the street myself protesting. I just don't know what to believe on the internet anymore. How can you know what to believe? Even off the internet, even if you go and you read the headlines, you know. According to one lawyer, it's one thing. According to another lawyer, it's a peaceful, quiet death. And people, my God, this is emotional. Saying, "All right, so if it's so peaceful and quiet, then let in a camera, and we'll see how peaceful and quiet a death it really is." We don't starve dogs or cats to death. God, really traumatic. This is really traumatic for all of America, not just Terri Schiavo. This is this is really put a dent in the American psyche, and I hope we come out of it okay. West of the Rockies, you're on the air. Hello.
 
 [00:36:08] Caller 4 (Dina):  
 Hi, Art.
@@ -233,31 +239,31 @@ It is a pleasure to finally talk to you, sir.
 Glad to have you.
 
 [00:36:16] Caller 4 (Dina):  
-I'm also calling about Terri Schiavo. I'm really broken hearted by this whole thing, and one of the things that I was thinking, and maybe this is just a stupid question, but I wondered why apparently she can is is able to swallow. Is that right?
+I'm also calling about Terri Schiavo. I'm really broken hearted by this whole thing, and one of the things that I was thinking, and maybe this is just a stupid question, but I wondered why apparently she can - is able to swallow. Is that right?
 
 [00:36:37] Art Bell:  
 I guess.
 
 [00:36:39] Caller 4 (Dina):  
-Why don't they put a glass of water in front of her and see, you know, if she if she swallows the water? I mean, wouldn't that show, with the judges sitting there? You know, wouldn't that show that she wanted to live, that she did not want to starve?
+Why don't they put a glass of water in front of her and see, you know, if she swallows the water? I mean, wouldn't that show, with the judges sitting there? You know, wouldn't that show that she wanted to live, that she did not want to starve?
 
 [00:36:54] Art Bell:  
 I don't know. It's gone further than that. It's you know, one of the lawyers claims to have heard her saying, you know, something like, "I want to live."
 
 [00:37:03] Caller 4 (Dina):  
-Yeah, yeah, yeah, yeah. But I mean, why don't they do a test? You know, this where, where it's you know, something she is able to do, and you know, is able to answer basically by by swallowing water or not. You know whether she wants to take water into into her body or not. That was one thing I was just wondering, and then you know another thing is is the whole a thing that just really sits wrong with me is is that this this vow that Terri took or said to Michael supposedly
+Yeah, yeah, yeah, yeah. But I mean, why don't they do a test? You know, this where, where it's you know, something she is able to do, and you know, is able to answer basically by swallowing water or not. You know whether she wants to take water into her body or not. That was one thing I was just wondering, and then you know another thing is the whole a thing that just really sits wrong with me is that this vow that Terri took or said to Michael supposedly
 
 [00:37:39] Art Bell:  
-Yes
+Yes.
 
 [00:37:40] Caller 4 (Dina):  
-Is so so so important to him and yet his marital vows are obviously of little or no no
+Is so so so important to him, and yet his marital vows are obviously of little or no -
 
 [00:37:49] Art Bell:  
-In that he's living with another woman and all right you know I God I know I don't know what to say about all this except that it's been just incredibly traumatic I I don't think since the the fiery days of Roe versus Wade that we've had it this rough and this is precedent setting it is precedent setting. I mean, in a way, that caller was right. Right, right. If if some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on, on the air with a lot of noise there. Hello.
+In that he's living with another woman and - all right, you know, I - God, I know. I don't know what to say about all this except that it's been just incredibly traumatic. I don't think since the fiery days of Roe versus Wade that we've had it this rough. And this is precedent-setting. It is precedent-setting. I mean, in a way, that caller was right. Right, right. If if some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on the air with a lot of noise there. Hello.
 
 [00:39:56] Caller 5 (Terry):  
-Hello, Art. Hi.
+Hello, Art. How are you tonight?
 
 [00:39:58] Art Bell:  
 I'm all right.
@@ -269,31 +275,31 @@ This is Terry from Montezuma, Georgia.
 Yes, ma'am.
 
 [00:40:02] Caller 5 (Terry):  
-I want
+I want to ask you.
 
 [00:40:03] Art Bell:  
-To ask you. Wait a minute. How's the weather there? I heard there was like tornado warnings and everything.
+Wait a minute. How's the weather there? I heard there was like tornado warnings and everything.
 
 [00:40:08] Caller 5 (Terry):  
 Yes, sir. It's pretty bad down there right now. So I'm headed that way. I drive a truck. I'm over here on 47 South in Illinois.
 
 [00:40:15] Art Bell:  
-Oh, okay. You're not near home then. No, but my
+Oh, okay. You're not near home then.
 
 [00:40:18] Caller 5 (Terry):  
-My family tells me that it's pretty bad down there right now.
+No, but my family tells me that it's pretty bad down there right now.
 
 [00:40:21] Art Bell:  
-Yeah, I can hear the Georgia in you. Anyway, what's up? Do
+Yeah, I can hear the Georgia in you. Anyway, what's up?
 
 [00:40:23] Caller 5 (Terry):  
-You remember that movie Soylent Green?
+Do you remember that movie Soylent Green?
 
 [00:40:27] Art Bell:  
 Yes.
 
 [00:40:28] Caller 5 (Terry):  
-I feel like if let let Terri die, that that's going to happen to us. That's going to open the door for so much, you know, so many different things to happen. Now
+I feel like if they let Terri die, that's going to happen to us. That's going to open the door for so much, you know, so many different things to happen. Now -
 
 [00:40:39] Art Bell:  
 It might. I mean, the caller who called earlier, I couldn't figure out where it was going at first, and then it dawned on me like a brick hitting my head. Of course, if a lot of people became mentally disabled, oh well, we'd have a precedent, wouldn't we?
@@ -302,19 +308,16 @@ It might. I mean, the caller who called earlier, I couldn't figure out where it 
 Uh huh. I know, and I thought about that movie with all this. This is really upsetting me. I can't believe we're letting this happen.
 
 [00:41:01] Art Bell:  
-I guess I can't either. Hey, you
+I guess I can't either. Hey, you have a good night.
 
 [00:41:03] Caller 5 (Terry):  
-Have a good night. I really appreciate you talking to me.
-
-[00:41:07] Art Bell:  
-I
+I really appreciate you talking to me.
 
 [00:41:07] Caller 5 (Terry):  
-Enjoy your show.
+I enjoy your show.
 
 [00:41:08] Art Bell:  
-Take care. Yeah, that's it. I can't believe it's happening either. I really can't. Take what I said to heart. Why? Why does it matter? Why would it matter if she's really brain dead? To stop and examine some of these incredible allegations. You know, some of them are supposedly signed affidavits, that kind of stuff. If if it's really there, that stuff is real. Then that really does bear examination. Because once she's gone, then that's that, isn't it? What wild card line? You're on the air. Hello.
+Take care. Yeah, that's it. I can't believe it's happening either. I really can't. Take what I said to heart. Why? Why does it matter? Why would it matter if she's really brain dead? To stop and examine some of these incredible allegations. You know, some of them are supposedly signed affidavits, that kind of stuff. If if it's really there, that stuff is real. Then that really does bear examination. Because once she's gone, then that's that, isn't it? What Wildcard line? You're on the air. Hello.
 
 [00:41:46] Caller 6 (Robert):  
 Hi there. This is Robert from Washington D.C. And I guess you would call me a former contemporary of Mr. Mitnick's. We knew a lot of the same people.
@@ -356,7 +359,7 @@ That was told me by one of the FBI agents who was participating in the arrest.
 I appreciate your call, sir. Thank you. A a comrade in arms. In arms. Coming up in a moment, folks. The person in question himself, Kevin Mitnick. He is described as the most celebrated hacker. I'll add in the world from the high desert in the middle of the night. Indeed, it's a lot.
 
 [00:44:37] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:18] Art Bell:  
 It is, and in a moment, the world's most celebrated hacker, Kevin Mitnick. Mitnick, Mitnick, that's what it is. He's quite a guy, and in a moment, we'll try and find out why he's so celebrated. Kevin Mitnick, directly ahead.
@@ -365,10 +368,10 @@ It is, and in a moment, the world's most celebrated hacker, Kevin Mitnick. Mitni
 Meet.
 
 [00:45:55] Art Bell:  
-Kevin Mitnick is a security consultant to corporations worldwide. He's co-founder of Defensive Thinking, a Los Angeles-based consulting firm, `DefensiveThinking.com`. He has testified before the Senate Committee on Governmental Affairs on the need for legislation to ensure the security of the government's information systems. His articles have appeared in major news magazines and trade journals. He's appeared on Court TV. I bet. Good Morning America, 60 Minutes, CNN's Burden of Proof, and headline news, Kevin has been a keynote speaker as well at numerous industry events, and in fact has hosted his weekly his own weekly radio program on KFI six forty in Los Angeles, the fifty thousand watt torch in L A. Here is Kevin Mitnick. Kevin, welcome to the program.
+Kevin Mitnick is a security consultant to corporations worldwide. He's co-founder of Defensive Thinking, a Los Angeles-based consulting firm, `DefensiveThinking.com`. He has testified before the Senate Committee on Governmental Affairs on the need for legislation to ensure the security of the government's information systems. His articles have appeared in major news magazines and trade journals. He's appeared on Court TV. I bet. Good Morning America, 60 Minutes, CNN's Burden of Proof, and headline news, Kevin has been a keynote speaker as well at numerous industry events, and in fact has hosted his weekly his own weekly radio program on KFI 640 in Los Angeles, the 50,000-watt torch in L.A. Here is Kevin Mitnick. Kevin, welcome to the program.
 
 [00:46:51] Kevin Mitnick:  
-Hey, good good evening, Art. Good to be on your show again.
+Hey, good evening, Art. Good to be on your show again.
 
 [00:46:53] Art Bell:  
 You're down in L A. somewhere, right?
@@ -707,7 +710,7 @@ Well, I want to ask a lot about that. I mean, I see advertisements on TV for shr
 Well, usually that's not how it's done. Usually, the bad guys are able to get like certain non-public personal identifying information, like your your mother's maiden name or your
 
 [01:04:29] Art Bell:  
-Yes
+Yes.
 
 [01:04:29] Kevin Mitnick:  
 Or your social security number, and and people think these pieces of information are private, but anybody with an internet connection and a credit card could easily obtain these details and then become you.
@@ -716,7 +719,7 @@ Or your social security number, and and people think these pieces of information
 Those are very important details, Kevin. Hold on, we're at the bottom of the hour. When you call Social Security, talk about Social Security. They want to know your mother's maiden name and a couple other things, and then they know it's you.
 
 [01:06:50] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:31] Art Bell:  
 It is my guest Kevin Mitnick. Now, when you steal a company's source code and then you pass it around on the internet, you are toying with the force. I mean, you really are toying with the force, messing with the force. In other words, these very large companies with millions of dollars invested in this software, and when you get it and look for vulnerabilities and go after it, you're definitely tampering with the force. And that force has a lot of money, and that force knows the FBI real well, and they go after you. And in Kevin's case, they caught him. The story is kind of what happened afterwards.
@@ -773,7 +776,7 @@ What they're doing is they're basically doing it based on information, you know.
 No, don't listen.
 
 [01:12:06] Kevin Mitnick:  
-Yes,
+Yes.
 
 [01:12:06] Art Bell:  
 You've already scared the hell out of me. Every day, I get no less than about twenty messages that say, "You've been approved for a sixty thousand dollar mortgage." Yeah, or something just like that.
@@ -824,7 +827,7 @@ God, but it costs you a lot of money to prove it wasn't you.
 Well, well, time, and as we know, time equates to money. And what what the biggest headache is, and I'm sure there's people in your audience that have also been victimized by this is is having your credit profile changed negatively and then going back to these bureaus. I'm talking about TransUnion, Equifax, and Experian, and getting them to correct it. It's really time consuming process, and and the burden of proof shifts on you.
 
 [01:15:17] Art Bell:  
-Yes,
+Yes.
 
 [01:15:18] Kevin Mitnick:  
 And I really believe that when your identity is stolen, that to make it easier for the victim, that the ident that the burden of proof shouldn't shift to the victim, but should shift to the bureau.
@@ -926,7 +929,7 @@ Give me an example.
 Example: A guy walks into a building, a building of a company, and during the day when the receptionist is quite busy,
 
 [01:20:59] Art Bell:  
-Yes,
+Yes.
 
 [01:20:59] Kevin Mitnick:  
 Walks up to the receptionist. Maybe ten minutes after sitting down, the person's dressed in the suit, so the person has that authority. You know, looks like a typical business man or woman.
@@ -1079,10 +1082,10 @@ So, so there's an example of a social engineering attack, which is a little bit 
 Yeah, David Hall, by the way, is just the kind of guy that probably would have hired you back in your heyday. Hold on, Kevin. We'll be back to you. Kevin Mitnick is my guest. Check those Ethernet ports, folks, down at our building. I have this awful shivery feeling running right up my spine. He is our guest, nevertheless. I'm Art Bell. This is Coast to Coast AM in the night time.
 
 [01:28:35] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell and
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:17] Art Bell:  
-My guest Kevin Mitnick. Not somebody you'd want to meet in a dark cyber alley somewhere. Kevin was arrested by the FBI, did his time, and all that stuff. And he was a hacker, and he's been writing about it and talking about it ever since. And he's got a lot of worthwhile things to say. If you don't mind having the hair on the back of your neck stand up a little bit. I don't know. To me, to me, what Kevin just described really does seem like cyber grifting. Maybe I don't know. Grifting, I suppose, is the art of the short con. Maybe it's a long con. I don't know, but pretty close anyway. Kevin, welcome back.
+And my guest, Kevin Mitnick. Not somebody you'd want to meet in a dark cyber alley somewhere. Kevin was arrested by the FBI, did his time, and all that stuff. And he was a hacker, and he's been writing about it and talking about it ever since. And he's got a lot of worthwhile things to say. If you don't mind having the hair on the back of your neck stand up a little bit. I don't know. To me, to me, what Kevin just described really does seem like cyber grifting. Maybe I don't know. Grifting, I suppose, is the art of the short con. Maybe it's a long con. I don't know, but pretty close anyway. Kevin, welcome back.
 
 [01:30:11] Kevin Mitnick:  
 Oh, thank you, Art.
@@ -1202,10 +1205,10 @@ Was that mitigate the risk or, or, or Mitnick the risk?
 Mitigate mitigate
 
 [01:37:31] Art Bell:  
-All right
+All right.
 
 [01:37:33] Kevin Mitnick:  
-Yeah
+Yeah.
 
 [01:37:33] Art Bell:  
 Well, how many companies have you helped mitigate risk for?
@@ -1367,7 +1370,7 @@ Hell no.
 That was a hell no, folks. All right, hold it right there. Kevin Mitnick is my guest.
 
 [01:50:32] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:51:13] Art Bell:  
 If there is such a thing as Echelon, Kevin responded. Would he get into it? Given the code, the back door, everything. Would he go go and take a look at Echelon? What does he say? Not only no, but hell no. So, nothing like the inside of a jail cell to form an opinion, huh? I mean, that really is where that came from, right? You remember incarceration and disappointment and aggravation, and well, wasn't looking back on it now, was it all worth it or no?
@@ -1634,7 +1637,7 @@ Go
 With AVG. If you're under Windows,
 
 [02:01:55] Art Bell:  
-Yes,
+Yes.
 
 [02:01:56] Kevin Mitnick:  
 Don't use Internet Explorer. I mean, I heard Bill Gates recently was at some conference. I think the CES show in Vegas, and he mentioned that they're working on a new release of Internet Explorer seven. You know, but I would use Firefox. I would absolutely never use Internet Explorer. I was on. I went to `Aerosmith.com` like six months ago, and I got a piece of spyware dropped on my computer that exploited a a a security hole with Internet Explorer. So I'd stay away from that. Next thing is keeping your operating system to the latest release level. So if you're running, you know, if you're running Windows, you know, XP Pro Service Pack Two with the latest, you know, updates, I wouldn't be running Windows ninety eight. Same thing if you're running like on the Mac, Mac OS. I wouldn't be running Mac OS nine. I'd be running the latest release of Panther. You know, ten point you know three five. I think it's at or ten point four. Installing the security patches. You know, if you're in the consumer environment, it shouldn't be a problem to immediately upgrade any security patches as soon as possible. With Windows, you can turn this on automatically to do it in the middle of the night if you keep your computer on to automatically update your your system. And then running utilities under at least the Windows environment to try to identify spyware that's already been installed on your computer.
@@ -1793,7 +1796,7 @@ Okay.
 All right. Hold it right there. Yeah, sure they are. You know these are night people. These hackers in the small hours of the morning, three, four a.m. They're into well, who knows what.
 
 [02:12:30] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:12] Art Bell:  
 With my guest Kevin, the reformed, in fact, as you listen to him, almost angelic sounding Mitnick. He was a big time hacker till the FBI took the wind out of his sails, and now, and now he works for the side of lights and goodness, and he'll be right back. Kevin, let's try you out on one more little scenario here.
@@ -1850,7 +1853,7 @@ Other higher priorities.
 That's right in life, and you know, playing you know playing games is not one of them these days.
 
 [02:15:34] Art Bell:  
-All righty, then. Here comes the general public, first time caller line. You're on the air with Kevin Mitnick.
+All righty, then. Here comes the general public, first-time caller line. You're on the air with Kevin Mitnick.
 
 [02:15:41] Caller 7 (TJ):  
 Good morning, Art, Mr. Mitnick. It's a honor to speak with both of you. This is TJ in Kansas City.
@@ -2141,7 +2144,7 @@ All right, look, that that gets me down. To I live out here in the country. I sa
 No, you're absolutely correct.
 
 [02:26:52] Art Bell:  
-Okay,
+Okay.
 
 [02:26:52] Kevin Mitnick:  
 Because you know you could have someone that skims it at a restaurant and using it over or using now. Of course, the vulnerability is that a lot of these e-commerce sites store, especially if they're doing any type of reoccurring billing, they'll store your credit card in their database, and if their and if their system is compromised by a group of Russian hackers and they steal the the database, they have they have your number.
@@ -2177,7 +2180,7 @@ And so, is it as safe as going to a teller?
 Well, there's always the chance that, well, if you're using internet banking, you're using static passwords, and and it's possible for an attacker to get your static passwords. They can cause you some difficulties, but I I'd have to be you know I'm curious about the legal the legalities involved. If someone were to obtain your password and commit fraud,
 
 [02:28:08] Art Bell:  
-Yes,
+Yes.
 
 [02:28:08] Kevin Mitnick:  
 Who who takes the risk? You or the bank? If it was me, the consumer, I'd rather go to a teller. If it's the bank, all I have to do is fill out an affidavit and they credit my account back the money that was illegally transferred or used. Then I would say using the internet because there's no risk to you as the consumer.
@@ -2213,7 +2216,7 @@ Thank you.
 I have a couple of computer questions, but I just wanted to tell you first of all that I'm possessed by demons, and if they start talking, I'm sorry.
 
 [02:29:24] Art Bell:  
-All right, now we can't hang on for demons, dear. Sorry, that's a different show, different time. First time caller line, you're on the air.
+All right, now we can't hang on for demons, dear. Sorry, that's a different show, different time. First-time caller line, you're on the air.
 
 [02:29:31] Caller 12:  
 Hello.
@@ -2297,10 +2300,10 @@ Hey, you know what? It's quite quite funny. I was also in a conference in New Yo
 I don't even want to re ask it because we're rolling in music here to the bottom of the hour. So hold tight, we'll be right back with Kevin Mitnick. Is a guy who worries me. The whole the whole thing worries me. How much reality can the American people take? We're finding out tonight, and believe me, we'll find out tomorrow night.
 
 [02:34:09] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at eight hundred eight two five five zero three three. From west of the Rockies, call Art at eight hundred six one eight eight two five five. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:50] Art Bell:  
-Worldwide on the internet, indeed. The the internet a subject all by itself, really, in a lot of ways. Kevin Mitnick is my guest. Kevin is a reformed, as I mentioned earlier, very nearly angelic figure who now helps out corporations and poor people protect themselves against the evil black hatted doers of wrong. We'll be right back. We will be back to Kevin Mitnick in just one moment tomorrow night. I'm going to do something a little bit different, even though it's going to be an open line session, which means you can really talk about anything you want to. I am going to begin the show by sort of laying out the situation with regard to energy, America, and energy in the world, and energy and where we are right now, and what I think is about to happen. And so, give it a little bit of thought yourself tonight. In fact, if you have anything specific to offer in this area, I'm available by email. Two email addresses to get to me: artbell at aol dot com or artbell at mindspring dot com. Either one of those two will reach me. So, if you have something specific with regard to this energy emergency time that I think we're about to enter, you're welcome to email me, twix now and then. And if you want to include a phone number, perhaps I'll get you on the air. It will be an open line night, but believe me, that's going to be one subject I'm going to open up right at the beginning. Kevin, you're back on the air again with a first time caller line. Hi.
+Worldwide on the internet, indeed. The internet a subject all by itself, really, in a lot of ways. Kevin Mitnick is my guest. Kevin is a reformed, as I mentioned earlier, very nearly angelic figure who now helps out corporations and poor people protect themselves against the evil black hatted doers of wrong. We'll be right back. We will be back to Kevin Mitnick in just one moment tomorrow night. I'm going to do something a little bit different, even though it's going to be an open line session, which means you can really talk about anything you want to. I am going to begin the show by sort of laying out the situation with regard to energy, America, and energy in the world, and energy and where we are right now, and what I think is about to happen. And so, give it a little bit of thought yourself tonight. In fact, if you have anything specific to offer in this area, I'm available by email. Two email addresses to get to me: artbell at aol dot com or artbell at mindspring dot com. Either one of those two will reach me. So, if you have something specific with regard to this energy emergency time that I think we're about to enter, you're welcome to email me, twix now and then. And if you want to include a phone number, perhaps I'll get you on the air. It will be an open line night, but believe me, that's going to be one subject I'm going to open up right at the beginning. Kevin, you're back on the air again with a first-time caller line. Hi.
 
 [02:36:39] Caller 13:  
 Hello. Hello. Yeah, I was calling actually about a topic that is sort of unique to the internet called massive multiplayer games. I don't know if he's heard of this or not, but what they are is there's multiple millions of people that actually play these games all around the world. They actually subscribe to them. It's almost like a virtual reality type of thing where people actually become addicted. And matter of fact, I got a friend that's been playing for six years and he's lost his job over the over the game.
@@ -2543,13 +2546,13 @@ The morning.
 It's late. Understand, but anyway, they jump on the bandwagon and and and maybe change their business model, and maybe they could exploit the situation and create a you know a service that works you know in conjunction with the internet.
 
 [02:50:56] Art Bell:  
-Maybe first time caller line, you're on the air with Kevin Mitnick. hi,
+Maybe first-time caller line, you're on the air with Kevin Mitnick. hi,
 
 [02:51:00] Caller 17:  
 Hi, Kevin. This is USO in San Diego. Hey, how are you? Hey, good. Hey, Kevin. I work in computers and go to people's homes. And the biggest problem I find is that people have Morpheus and Kazaa and LimeWire.
 
 [02:51:15] Kevin Mitnick:  
-Oh yeah,
+Oh yeah.
 
 [02:51:15] Caller 17:  
 The peer-to-peer networks. Oh, it's awful. They just get infected incredibly. I cleaned 212 trojans off a computer the other day with the AVG a few months ago. Actually, Adelphia Cable shut down a guy's computer because he had a spam bot on there.
