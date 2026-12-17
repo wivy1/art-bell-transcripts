@@ -744,7 +744,7 @@ Loose ends need to be tied up.
 [00:41:59] Art Bell:  
 Hence the name, the quickening. All right, dear, I got to run. Thank you very much. We're gonna be talking to an astronomer in a moment. And he thinks we're looking in the wrong place for aliens if they are here.
 
-[00:43:53] Ross Mitchell:  
+[00:43:53] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:34] Art Bell:  
@@ -1574,8 +1574,8 @@ You know, we are materially extraterrestrial, and maybe also, you know, as we sa
 [01:47:07] Art Bell:  
 Yeah. Yes, indeed. All right, professor. Hold on. We've got lots more territory to cover. My guest is Professor David Darling, an astronomer and a British astronomer at that, and we're discussing the possibility of life. Life, just period, life. I guess here or there. I'm Art Bell.
 
-[01:49:14] Ross Mitchell:  
-Talk with Art Bell, call a wild card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:49:14] Ross Mitchell (recording):  
+To talk with Art Bell, call a wild card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:55] Art Bell:  
 Astronomer David Darling is my guest. This is such an incredible concept. There really is that our junk DNA contains a message, perhaps from our designers, that it's not junk DNA at all, but like the Bible code, there's a message encoded, and we're simply supposed to get to the point. And we are very close to that, having just unravelled the human genome, where we can read the message in the junk DNA. Let's have a little contest, shall we? What do you think of the ten most likely things that our junk DNA will say when it's unravelled? I await your emails. Once again, Professor David Darling, Professor, I have again, you know, watched American movies and oh, I don't know, endless television programs on the subject, and done a million radio programs myself, and the popular view across America, probably across the world, has been developed by ET. You know, with a little warm, fuzzy little thing. You know that hides in the kids' closet and all that is very friendly. Just loves kids and little dogs. Then there's another side presented by people like Dr. David Jacobs and others who say, "Now wait a minute. There's no guarantee that these intelligent beings will necessarily be friendly."
@@ -2215,8 +2215,8 @@ Absolutely.
 [02:30:16] Art Bell:  
 So either it's big story A or big story B, which is a secret and ought not be a secret. Anyway, hold on, Professor, and we'll be right back. Professor David Darling, who is an astronomer, a British astronomer, is my guest, and we're talking about a whole universe of things. Join us if you dare.
 
-[02:32:12] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:32:12] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:55] Art Bell:  
 It is. How you doing this morning? David Darling is our guest, and he is an astronomer, a British astronomer, who really does think outside the box. So, if you'd like to challenge that, stretch him a little bit. You've got the numbers. Let's rock. Once again, Professor Darling, Professor, Adam in Cincinnati says, " Hey, I've got a question for Professor Darling. I find the most important question about aliens are not who they are, if they're here or not, or why they could be here, but rather what we're going to do about their presence. In other words, he's somebody who totally is convinced they're here.
