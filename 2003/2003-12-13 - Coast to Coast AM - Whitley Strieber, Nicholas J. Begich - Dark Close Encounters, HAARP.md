@@ -458,7 +458,13 @@ That's right. Daily news of the edge every day.
 All right. Well, as I always do, I really want to thank you for being here, and we will have you back on a regular basis because frankly, you're fascinating, Whitley.
 
 [00:42:11] Whitley Strieber:  
-Thank you, Art. Thank you. It's mutual.
+Thank you, Art.
+
+[00:42:12] Art Bell:  
+Thank you.
+
+[00:42:12] Whitley Strieber:  
+Well, it's mutual.
 
 [00:42:14] Art Bell:  
 Good night.
