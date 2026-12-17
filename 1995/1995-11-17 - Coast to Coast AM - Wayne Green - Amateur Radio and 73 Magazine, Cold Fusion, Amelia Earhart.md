@@ -1160,7 +1160,7 @@ Obviously, you see, unfortunately, this is self-sustaining because the school sy
 [01:18:13] Art Bell:  
 All right, hold right there. Where's the top of the hour? We'll be right back. Relax.
 
-[01:18:44] Ross Mitchell:  
+[01:18:44] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:06] Art Bell:  
