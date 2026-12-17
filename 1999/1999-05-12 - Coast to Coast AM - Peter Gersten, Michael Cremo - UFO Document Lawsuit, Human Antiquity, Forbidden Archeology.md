@@ -409,10 +409,10 @@ And he's about to return. He's writing an article that will soon be posted, I wo
 Richard more vocal?
 
 [00:37:04] Peter Gersten:  
-Well, as far as-
+Well, as far as
 
-[00:37:06] Art Bell:  
-Criticism is concerned.
+[00:37:06] Peter Gersten:  
+criticism is concerned,
 
 [00:37:07] Peter Gersten:  
 He used to avoid responding.
