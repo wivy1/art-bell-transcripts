@@ -176,7 +176,7 @@ All right, on that note, hold on for a minute, Richard. I didn't do my break. I 
 Boy. All right, now to the photographs that we are going to be discussing that'll be on my website. Actually, not mine, but if you'll go to my website, you'll see a link to Richard's very shortly. They're in the process of going up. Richard loves doing stuff at the last minute.
 
 [00:06:49] Richard C. Hoagland:  
-You know how many hundred square miles we've got suddenly dumped on us?
+Do you know how many hundred square miles we've got suddenly dumped on us?
 
 [00:06:53] Art Bell:  
 I know.
@@ -248,7 +248,7 @@ It's raised, yes. The shadows are coming from the left.
 I got you.
 
 [00:09:51] Richard C. Hoagland:  
-And it is oval. It is not round. That thing on the top is kind of like a ditch or a moat or something. But the neat discoveries, and there should be a composite up there, is that when we look now at these extraordinary high-res images, which have probably four or five feet per pixel-
+And it is oval. It is not round. That thing on the top is kind of like a ditch or a moat or something. But the neat discoveries, and there should be a composite up there, is that when we look now at these extraordinary high-res images, which have probably 4 or 5 feet per pixel-
 
 [00:10:08] Art Bell:  
 Oh God, these are absolutely great compared to what we had in the cat box photo.
@@ -356,7 +356,7 @@ All right.
 There's also links to Carlotto's initial take on some of these images a few days ago.
 
 [00:12:45] Art Bell:  
-Just go to my website, folks. There's a link right there to take you, you know, Tonight Show Info will take you right there. God, I- Professor, you've had a few more days now to look at all this. What is your professional opinion? Well, I mean, you know, I asked you the other night.
+Just go to my website, folks. There's a link right there to take you, you know, Tonight's Show Info will take you right there. God, I- Professor, you've had a few more days now to look at all this. What is your professional opinion? Well, I mean, you know, I asked you the other night.
 
 [00:13:04] Tom Van Flandern:  
 Mm-hmm.
@@ -416,10 +416,10 @@ Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOM
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:17:20] Art Bell:  
-Yes, indeed it is. Richard C. Hoagland is here along with Professor Tom Van Flandern. We are discussing the high resolution photographs of the Cydonia area minus the face, which is like talking about a body without a face, trying to describe a body without a face. But these really are high res photos, and the entrance really is interesting. We're going to get the professor's take on that in a moment. Stay right where you are. MindSpring and EarthLink used to be deadly competitors. Probably were spying on each other and everything. They both were incredible internet service providers, and they were both trying to top each other. And now they have become one. Individually, they have won award after award after award, and you know for good reason. I mean, they provide outstanding internet access, fast connections, friendly service. They really have all this. They have reliable connections. The end of busy signals. Aren't you tired of that? And then when you do get in, it's so slow. Well, not with MindSpring. It's fast. It's reliable, and it's got the spaminator. I, I'll tell you, I'd have it for that if nothing else. It eliminates 99.9 percent of all the crap. You know the X-rated solicitations and the how to make a million while you sleep and your computer works all that junk that you don't want to see, and you don't want your children to see either. So look, the deal is simple. You buy one month of service. Use my name. Call now. I'm about to give you the number. Write it down. And they'll give you two more months of service free of charge. Confident you'll never go away, and you won't. I mean, how you going to get them back to the farm once they poke Perry, right? So, poke Perry. Here's the number: 1-888-677-7464. That's 1-888-677-7464. That's just a true statement. That's where you can reach me, by the way. That is my email address: `artbell@mindspring.com`.
+Yes, indeed it is. Richard C. Hoagland is here along with Professor Tom Van Flandern. We are discussing the high resolution photographs of the Cydonia area minus the face, which is like talking about a body without a face, trying to describe a body without a face. But these really are high res photos, and the entrance really is interesting. We're going to get the professor's take on that in a moment. Stay right where you are. MindSpring and EarthLink used to be deadly competitors. Probably were spying on each other and everything. They both were incredible internet service providers, and they were both trying to top each other. And now they have become one. Individually, they have won award after award after award, and you know for good reason. I mean, they provide outstanding internet access, fast connections, friendly service. They really have all this. They have reliable connections. The end of busy signals. Aren't you tired of that? And then when you do get in, it's so slow. Well, not with MindSpring. It's fast. It's reliable, and it's got the spaminator. I'll tell you, I'd have it for that if nothing else. It eliminates 99.9% of all the crap. You know the X-rated solicitations and the how to make a million while you sleep and your computer works all that junk that you don't want to see, and you don't want your children to see either. So look, the deal is simple. You buy one month of service. Use my name. Call now. I'm about to give you the number. Write it down. And they'll give you two more months of service free of charge. Confident you'll never go away, and you won't. I mean, how you going to get them back to the farm once they poke Perry, right? So, poke Perry. Here's the number: 1-888-677-7464. That's 1-888-677-7464. That's just a true statement. That's where you can reach me, by the way. That is my email address: `artbell@mindspring.com`.
 
 [00:19:57] Art Bell:  
-Do you want to melt away excess body fat and trim those unwanted inches? If you think Metabolife works, listen closely. Introducing Ultimate Slim, a unique all-natural formula designed to metabolize fat into energy and rid your body of excess water weight, so you'll quickly lose pounds and inches within minutes. You're going to feel more energy within days. You'll lose inches. Your clothes will be looser, and within weeks, your waist will be thinner. Ultimate Slim is perfect if you want a lean, sexy body, but don't have time for a lot of caloric counting or long, sweaty workouts. If your goal is to lose inches from your hips, thighs, waist, and buns quickly and easily. Then Ultimate Slim is for you. Here's a special introductory offer for a limited time only. When you order two bottles of Ultimate Slim, you get two more absolutely free. Now that's 50 percent off, averaging to just $14.97 per bottle. A tremendous savings off the typical $30 to $40 for comparable products. So call now 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627. All right. Once again, Richard C. Hoagland and Professor Tom Van Flandern. And Professor, we were just talking about, you know, we've got these wonderful high-res photographs of part of the Cydonia region minus the all-important face. And I want to discuss these photographs that we just have up tonight in a moment. But is it beyond the pale that we do not yet, after 15 passes, have another good clear photograph this good as I'm seeing this stuff tonight of the face?
+Do you want to melt away excess body fat and trim those unwanted inches? If you think Metabolife works, listen closely. Introducing Ultimate Slim, a unique all-natural formula designed to metabolize fat into energy and rid your body of excess water weight, so you'll quickly lose pounds and inches within minutes. You're going to feel more energy within days. You'll lose inches. Your clothes will be looser, and within weeks, your waist will be thinner. Ultimate Slim is perfect if you want a lean, sexy body, but don't have time for a lot of caloric counting or long, sweaty workouts. If your goal is to lose inches from your hips, thighs, waist, and buns quickly and easily. Then Ultimate Slim is for you. Here's a special introductory offer for a limited time only. When you order two bottles of Ultimate Slim, you get two more absolutely free. Now that's 50% off, averaging to just $14.97 per bottle. A tremendous savings off the typical $30 to $40 for comparable products. So call now 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627. All right. Once again, Richard C. Hoagland and Professor Tom Van Flandern. And Professor, we were just talking about, you know, we've got these wonderful high-res photographs of part of the Cydonia region minus the all-important face. And I want to discuss these photographs that we just have up tonight in a moment. But is it beyond the pale that we do not yet, after 15 passes, have another good clear photograph this good as I'm seeing this stuff tonight of the face?
 
 [00:22:44] Tom Van Flandern:  
 Well, that's bad luck, but not beyond the pale. One of the snapshots I posted at the Meta Research site is an overview of where the strips are in the Cydonia region, and you can see that we've, despite eight new strip images added to the three we already had, we've still only covered a fraction of the Cydonia region, approximately a 20-kilometer square region of Mars. Just bad luck. Yes, there was one of the images that started out heading toward the face, and that was the one that had a malfunction.
@@ -443,13 +443,13 @@ Okay. Just as an example, the entrance that I'm looking at that is interesting. 
 That's probably of the order of half a kilometer to a kilometer in diameter.
 
 [00:25:04] Richard C. Hoagland:  
-Oh no, not the entrance on the tholus. The whole tholus itself is only a mile across. Okay. So look at the size of the hole compared to the diameter of the structure, and that'll give you a rough rule of thumb.
+Oh no, not the entrance on the tholus. The whole tholus itself is only a mile across. Okay. So look at the size of the hole, Art, compared to the diameter of the structure, and that'll give you a rough rule of thumb.
 
 [00:25:16] Art Bell:  
 Okay, well then bring it down size for me. How big?
 
 [00:25:20] Richard C. Hoagland:  
-Oh, it's on the order of a hundred, maybe seventy-five feet. So the things we're seeing in there are structural kind of supports we're familiar with.
+Oh, it's on the order of 100, maybe 75 feet. So the things we're seeing in there are structural kind of supports we're familiar with.
 
 [00:25:28] Art Bell:  
 You agree with that, Tom?
@@ -461,10 +461,10 @@ Okay, well if you're just talking about the entrance, he's calling the entrance 
 Well, that's a pretty damn good picture of it. I mean, there's a lot of relief there. There's a lot of detail, and if they had one of the face of that magnitude, the argument would be over.
 
 [00:25:51] Richard C. Hoagland:  
-Well, remember, back when I got involved in this, I was interested in Cydonia not just because of the face, which is the potential for being a trick of light and shadow, a projection. You know the clouds of Berengaria VII, to quote from Star Trek. What got me involved was the relationship of these very interesting geometries to each other, and the way I've been trying to construct our protocols is you look for things that will build on that model. Now finding a ruined tetrahedron on the top of the Tholus at the tetrahedral angle of 19 and a half degrees to another tetrahedron up north on the edge of that cliff, the edge of that crater, that's the kind of redundancy which is echoed on the other side of the complex in the mountains that I originally looked at, and then that Horace Crater and Stan McDaniel did a lot of work on and found overwhelming tetrahedral redundancies to the level of trillions to one against chance. It's not any one object or any one feature. It's the sum total of the whole ball of wax.
+Well, remember, back when I got involved in this, I was interested in Cydonia not just because of the face, which is the potential for being a trick of light and shadow, a projection. You know the clouds of Berengaria VII, to quote from Star Trek. What got me involved was the relationship of these very interesting geometries to each other, and the way I've been trying to construct our protocols is you look for things that will build on that model. Now finding a ruined tetrahedron on the top of the Tholus at the tetrahedral angle of 19.5 degrees to another tetrahedron up north on the edge of that cliff, the edge of that crater, that's the kind of redundancy which is echoed on the other side of the complex in the mounds that I originally looked at, and then that Horace Crater and Stan McDaniel did a lot of work on and found overwhelming tetrahedral redundancies to the level of trillions to one against chance. It's not any one object or any one feature. It's the sum total of the whole ball of wax.
 
 [00:26:55] Art Bell:  
-You agree with that assessment, Doctor?
+Do you agree with that assessment, Doctor?
 
 [00:26:59] Tom Van Flandern:  
 No, I don't agree with it. But I have to say that although I'm working on my own interpretation of what the Cydonia images contain and what they mean, any interpretation at this point, including mine, is somewhat speculative and, shall we say, depends completely for its credibility on the argument that purports to prove that the face is artificial. Because if that isn't a given, then the other things we're seeing here, and you'll see quite a number of them at my site, of the objects that I think are suspicious-looking and trying to give us a message about what Cydonia is all about. None of those would be impressive enough to compel a conclusion that they have to be artificial, unless the face is. But given that the face is artificial, then all of these other things are certainly artificial too, because we get triangles, sharp angles, parallel lines, special shapes far, far more often than occur normally on planetary and moon surfaces.
@@ -488,10 +488,10 @@ And the face would be at the top of the list of Cydonia.
 That's right, it sure would. Top of my list.
 
 [00:29:11] Richard C. Hoagland:  
-Well, the nice part about Cydonia is you got so many neat things in a relatively small area that you could use rovers, and depending upon your stay time, if it was a year, you could visit everything and best eat all kinds of things. Go inside. I mean, that's the place to land because if you're looking for intelligent life or ruins, it's the single signal in the noise that says come here.
+Well, the nice part about Cydonia is you've got so many neat things in a relatively small area that you could use rovers, and depending upon your stay time, if it was a year, you could visit everything, investigate all kinds of things. Go inside. I mean, that's the place to land because if you're looking for intelligent life or ruins, it's the single signal in the noise that says, "Come here."
 
 [00:29:31] Art Bell:  
-Richard, is it a reasonable place to land, Richard? In other words,
+Richard, is it a reasonable place to land, Richard? In other words, could you land?
 
 [00:29:36] Richard C. Hoagland:  
 Oh, there's lots of flat areas.
@@ -500,7 +500,7 @@ Oh, there's lots of flat areas.
 Could you get one of their little buggies down there?
 
 [00:29:39] Richard C. Hoagland:  
-Tons of flat areas. In fact, as you know, we were really, really hoping that the Pathfinder had been targeted secretly to land, you know, somewhere at Cydonia. Yeah. Let me make one one important point. First of all, you guys have all crashed Enterprise. We can't get in. That's a success tonight. And you're going to have to look over the next several days to see these things and to linger over them and to download them and to look at them yourselves. You're going to have to read the analyses that we're posting because that's important. And you're going to have to look at the new stuff we're going to upload in the next several days. And then in about two weeks, in the first major weekend in May, in conjunction with CAUS and Peter Gersten, Enterprise is going to Phoenix, Arizona, actually to Scottsdale, to do a major two-day series of seminars, workshops on all the new data and the political implications of the real mission to Mars, and we will have photographs, and you can look at them at your leisure. We'll spend hours and hours with you. There's going to be two sets of presentations on Sunday. There's a contact number if you want more information. Just call 602-850-3254. That's 602-850-3254, and they will give you all the information you need. We're going to repeat this between now and the time that Art unfortunately is leaving us. But this is a way to get up close and personal because I frankly think, and I think Tom does agree with me, that we're at some kind of watershed. I mean, for two years we wanted new pictures, wanted new pictures, wanted new pictures. We then have an administrator, who has a huge set of problems with JPL.
+There's tons of flat areas. In fact, as you know, we were really, really hoping that the Pathfinder had been targeted secretly to land, you know, somewhere at Cydonia. Yeah. Let me make one one important point. First of all, you guys have all crashed Enterprise. We can't get in. That's a success tonight. And you're going to have to look over the next several days to see these things and to linger over them and to download them and to look at them yourselves. You're going to have to read the analyses that we're posting because that's important. And you're going to have to look at the new stuff we're going to upload in the next several days. And then in about two weeks, in the first major weekend in May, in conjunction with CAUS and Peter Gersten, Enterprise is going to Phoenix, Arizona, actually to Scottsdale, to do a major two-day series of seminars, workshops on all the new data and the political implications of the real mission to Mars, and we will have photographs, and you can look at them at your leisure. We'll spend hours and hours with you. There's going to be two sets of presentations on Sunday. There's a contact number if you want more information. Just call 602-850-3254. That's 602-850-3254, and they will give you all the information you need. We're going to repeat this between now and the time that Art unfortunately is leaving us. But this is a way to get up close and personal because I frankly think, and I think Tom does agree with me, that we're at some kind of watershed. I mean, for two years we wanted new pictures, wanted new pictures, wanted new pictures. We then have an administrator, who has a huge set of problems with JPL.
 
 [00:31:19] Art Bell:  
 Richard, there is some news that we didn't get a chance to get to last time. Speaking of the administrator, there is talk now of a mission, a manned mission to Mars. How soon?
@@ -518,7 +518,7 @@ You will see this on our website. We will compare the photographs and show you w
 Yeah.
 
 [00:31:52] Richard C. Hoagland:  
-It looks like he's saying, I got it, I got it. Now the article inside says that the first opportunity to go is 2007, and what's this is you know seven years from now.
+It looks like he's saying, "I got it, I got it." Now the article inside says that the first opportunity to go is 2007, and what's this is you know seven years from now.
 
 [00:32:06] Art Bell:  
 Well, I know. But is Dan saying he's going? We're going.
@@ -602,7 +602,7 @@ There'll be more pictures, folks. Don't be greedy. You know, let everybody have 
 Yeah, he's good. He's good for you.
 
 [00:36:22] Richard C. Hoagland:  
-They're thank you. They're very geometric. They're very regular. They're all the same size. They're highly polished. They're glinting in the sun. They look metallic, and one of them, the one that's most well preserved, which is maybe a hundred feet across, if not a little bigger, has regular arches around the bottom, like it was standing on legs, and there were you could walk under it.
+They're thank you. They're very geometric. They're very regular. They're all the same size. They're highly polished. They're glinting in the sun. They look metallic, and one of them, the one that's most well preserved, which is maybe 100 feet across, if not a little bigger, has regular arches around the bottom, like it was standing on legs, and there were you could walk under it.
 
 [00:36:44] Art Bell:  
 Yes.
@@ -686,10 +686,10 @@ KOMO News Talk 1000, home of Dr. Laura, weekdays noon to four. At 11:02, I'm Eri
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [00:47:45] Ross Mitchell:  
-West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Call Art Bell from west of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:48:45] Art Bell:  
-Well, good evening, good morning, if appropriate. I am Art Bell. Coming up shortly is Professor Charles T. Tart, who's internationally known for his psychological work on the nature of consciousness, and particularly with respect to altered states of consciousness. I'll tell you a lot more about him shortly. But in a moment, I have an announcement coming up, as was promised to you last week. We're going to announce, and many of you, I'm sure, know I'm retiring from the program. And just retiring back in private life. Period. On the 26th of this month, it'll be my final show. And the successor to the program has now been named. In a few moments, I'm going to have that name for you. Well, all right. Let's talk for a second about something I love: radio. We have the deal of the century for you on a radio. It's the Super Baygen radio, and there's never ever been anything like it. It is a crank radio. It's the new version of the crank radio. It's got a crank on the side. You turn it for 30 seconds, and this amazing device plays 30 minutes of AM/FM and seven shortwave bands at full room volume. Full room volume. That's right. Crank 30 seconds every time you do, you get another 30 minutes. Indeed, it's got more double the sensitivity of the original Baygen. It has a light that is three times brighter than the original Baygen. This one's built right in. You pull it out, you've got a 10-foot cord, magnetic light, LED array, 100,000 hours of service from that array. This is a remarkable machine, really is. It's got a solar panel on top, so sensitive that even ambient light from a lamp or an open window doesn't have to be in direct sunlight. Will drive this radio to full room volume. It even has batteries in it that'll charge. So this is some kind of machine. Let me tell you. Now, between now and the end of the month, the end of April, they're giving you with the at the regular price for the new Super Baygen. They're giving you a Super Baygen clear lantern, wind-up lantern. Traced saw it on CNN, worth $70. So this is some kind of deal, and it's going to end at the end of the month. That's it, April thirtieth, kaput. But between now and then, what a package! The Super Baygen radio with a light, which nobody else has, incidentally, and the Baygen lantern for $149.95. So you can kiss this one off April 30th. Act now, or you'll be sorry, and believe me, you will. The number to call is 1-800-522-8863. Now you do that in the morning, beginning about 6:30 Pacific time, 9:30 Eastern. 1-800-522-8863, the C. Crane Company. Whether or not you're a big fan of William Shatner's singing, `Priceline.com` really is a great way to save on airline tickets. That's because you get to name your own price. Want to fly to Paris this weekend? Name your own price. Didn't think you could afford tickets to Florida for vacation this summer. That's right. Name your own price. Priceline customers can save forty percent or more off the lowest available retail airfares, even if you've missed the airline's advance purchase window. So, what are you waiting for? Priceline makes air travel affordable again for everybody. Log on to `priceline.com` and name your own price today.
+Well, good evening, good morning, if appropriate. I am Art Bell. Coming up shortly is Professor Charles T. Tart, who's internationally known for his psychological work on the nature of consciousness, and particularly with respect to altered states of consciousness. I'll tell you a lot more about him shortly. But in a moment, I have an announcement coming up, as was promised to you last week. We're going to announce, and many of you, I'm sure, know I'm retiring from the program. And just retiring back in private life. Period. On the 26th of this month, it'll be my final show. And the successor to the program has now been named. In a few moments, I'm going to have that name for you. Well, all right. Let's talk for a second about something I love: radio. We have the deal of the century for you on a radio. It's the Super Baygen radio, and there's never ever been anything like it. It is a crank radio. It's the new version of the crank radio. It's got a crank on the side. You turn it for 30 seconds, and this amazing device plays 30 minutes of AM/FM and seven shortwave bands at full room volume. Full room volume. That's right. Crank 30 seconds every time you do, you get another 30 minutes. Indeed, it's got more double the sensitivity of the original Baygen. It has a light that is three times brighter than the original Baygen. This one's built right in. You pull it out, you've got a 10-foot cord, magnetic light, LED array, 100,000 hours of service from that array. This is a remarkable machine, really is. It's got a solar panel on top, so sensitive that even ambient light from a lamp or an open window doesn't have to be in direct sunlight. Will drive this radio to full room volume. It even has batteries in it that'll charge. So this is some kind of machine. Let me tell you. Now, between now and the end of the month, the end of April, they're giving you with the at the regular price for the new Super Baygen. They're giving you a Super Baygen clear lantern, wind-up lantern. Traced saw it on CNN, worth $70. So this is some kind of deal, and it's going to end at the end of the month. That's it, April thirtieth, kaput. But between now and then, what a package! The Super Baygen radio with a light, which nobody else has, incidentally, and the Baygen lantern for $149.95. So you can kiss this one off April 30th. Act now, or you'll be sorry, and believe me, you will. The number to call is 1-800-522-8863. Now you do that in the morning, beginning about 6:30 Pacific time, 9:30 Eastern. 1-800-522-8863, the C. Crane Company. Whether or not you're a big fan of William Shatner's singing, `priceline.com` really is a great way to save on airline tickets. That's because you get to name your own price. Want to fly to Paris this weekend? Name your own price. Didn't think you could afford tickets to Florida for vacation this summer. That's right. Name your own price. Priceline customers can save 40% or more off the lowest available retail airfares, even if you've missed the airline's advance purchase window. So, what are you waiting for? Priceline makes air travel affordable again for everybody. Log on to `priceline.com` and name your own price today.
 
 [00:52:55] Art Bell:  
 In September of 1857, the steamship SS Central America, en route to New York, sank off the coast of North Carolina during a terrible storm. The principal cargo of that ship, a massive amount of gold from the gold fields of California and fresh from the U.S. Mint in San Francisco, due to the great depth of the water, it wasn't until years later that modern technology would allow recovery of the wreck. Called America's greatest treasure, the ship was like a time capsule from the era of Abe Lincoln. For a free videotape of the actual discovery, that's free. Call David Hall's North American Trading at 1-800-359-4255. Now, a few of these wonderful coins are being made available to the public, most as new and beautiful as the day they were minted 140 years ago. Share the excitement of the search for the treasure. Be with the explorers when the first piece of incredible gold is found on the ocean floor, over a mile and a half below the surface. Every American should have this free video of our national treasure. That's 1-800-359-4255. All right, indeed, there may be some of you who do not know, but I announced my retirement. I don't know, a week ago or so, and my last program is going to be the 26th of April, 26th of April, and I will then be retired, grazing in the grass, whatever. We're going to have a new host, and it is my pleasure tonight to be able to announce the new host's name to you. After much thought, trial, and tribulation, listening to various people who have applied for the job, kind of like who wants to be a talk show host, I'm proud to announce it's Leonard Palmore Wozinsky. No, it isn't. Leonard would have liked it, though. No, actually, after an exhaustive search and trials that went on for virtually a year, the new talk show host I am proud to announce is Mike Siegel. Now, I imagine that a lot of you probably imagined that after hearing Mike for the last four nights. Mike Siegel is a veteran broadcaster, many, many, many years under his belt, with a background in Seattle, in the Great American Northwest, kind of like my Great American Southwest. He's been in the Great American Northwest in the Seattle area, and most recently in Spokane, and will continue, I believe, to broadcast from the Great American Northwest. And he was here secretly today at my home, along with others, and we had a confab. And he is, I think, you're going to find he is going to be a great pleasure for you to listen to. Now, it was promised to you, and it is going to be true. This program will continue in the same genre. He wouldn't have it any other way. He's a bit of a novice at these kinds of topics, but that's a good thing, because when I began, so was I, and so I think it will be a great exploratory experience for all of you, as well as for Mike, who will be with you, learning many new things, and many of the things that no doubt we have covered on this program. Mike will continue to cover from his unique perspective, and he will add a unique perspective to it. And because he might not know as much about the paranormal, he will be inquisitive. His nature, to be sure, that's I think a prime directive for anybody who's going to do this show. That they have a naturally inquisitive mind, and if they do, they're going to do fine. And that's Mike. He's articulate. He has many, many years' experience as a broadcaster. But more important to me, he's interested in these topics. And though he'll be a novice at many of them, he will explore them from the beginning. Which for many of you is going to be very, very good, because a lot of you have come into this midstream, and so you can kind of explore with Mike. He's a great guy. He's got a great sense of humor, and he's really gung ho on doing this program. And so I really am proud to announce that it's going to be Mike Siegel, of great American Northwest fame, the Seattle area, then KGA in Spokane, I think maybe he can be heard for the rest of the week doing his normal show. Before jumping on this, you will hear him for the balance of the month on the four days live. As a matter of fact, he'll be live for the four days that I am not here. In other words, I'm here Tuesday, Wednesday, and Thursday. He'll be here Friday, Saturday, Sunday, and Monday. And so you will begin to have an opportunity to get introduced to Mike. That'll take a while, as it does with anybody new. You learn about them, they learn about you, and together you have an experience. And doing this program, I promise Mike, and I promise you, it'll be an experience. So, Mike Siegel is the heir apparent. Actually, no, that's before you're named. You're the heir apparent, right? So he is the heir named, the heir obvious. The guy, the dude. He's going to be the one, folks. Mike Siegel, proud to announce it, happy to have him here today. The guy has a constitution of steel. I'll tell you that. He's been doing his program at KGA, then he's been doing this program, then he's been flying on airplanes and coming down here to have secret meetings with me, stuff like that. So he's obviously got a constitution of steel. He's going to need it, and he's going to need your help. So that's what I would say to you. Sit back, listen, give the fellow a good, even break. He's going to need it. He's got all of you, after all. So the program will continue in the genre in which you have come to enjoy it. And there you have it, Mike Siegel. Da da da da da da. Mike Siegel. That's the announcement. Now comes the program. Charles T. Tart, PhD, Doctor, obviously is internationally known for his psychological work on the nature of consciousness, particularly altered states of consciousness, as one of the founders of the field of transpersonal psychology and for his research in parapsychology, his two classic books, "Altered States of Consciousness" and "Transpersonal Psychologies," were widely used texts that were instrumental in allowing these areas to become part of modern psychology. He was a radio engineer, man after my own heart. He is a core faculty member at the Institute of Transpersonal Psychology, Palo Alto, a unique PhD-granting institution that believes that you should educate a person's body, spirit, and emotions as well as their talking mind. Professor emeritus of psychology at the Davis Campus of the University of California, consulted on the original remote viewing research at SRI, where some of his work was important in influencing government policy against the deployment of the multi-billion-dollar MX missile system. Wow. Now he's written some other interesting books that we will talk about tonight. For example, he wrote a book called On Being Stoned: A Psychological Study of Marijuana Intoxication. Oh, wonder how he fit that one in there. On Being Stoned, States of Consciousness, Symposium on Consciousness, Learning to Use Extrasensory Perception, PSI: Scientific Studies of the Psychic Realm. I mean, it just goes on and on. Mind at Large: Institute of Electrical and Electronic Engineers Symposium on the Nature of Extrasensory Perception. Holy mackerel! Open Mind, Discriminating Mind: Reflections on Human Possibilities, Living the Mindful Life. It just goes on and on and on and on. He's also a student of Aikido. I think it's Aikido, in which he holds a black belt, a black belt of meditation. That's interesting. So, in other words, if you don't agree with him, he can beat the hell out of you, I guess. Psychologically, at least. Ha ha ha ha! Here he is, Doctor. Welcome.
@@ -698,7 +698,7 @@ In September of 1857, the steamship SS Central America, en route to New York, sa
 Good evening, Art. It's a pleasure to be here.
 
 [01:02:56] Art Bell:  
-Does that mean you have a black belt in the kisu? Is that correct?
+Does that mean you have a black belt in Aikido? Is that correct?
 
 [01:03:02] Charles T. Tart:  
 Yeah, that's right.
@@ -707,10 +707,10 @@ Yeah, that's right.
 Now, does that mean the meditation side of it, or the physical side, or both?
 
 [01:03:11] Charles T. Tart:  
-Oh, they both go together. They both go.
+Oh, they both go together.
 
 [01:03:12] Art Bell:  
-So you really could beat the hell out of somebody.
+They both go together. So you really could beat the hell out of somebody.
 
 [01:03:14] Charles T. Tart:  
 No, that's not my style, and that's not.
@@ -719,10 +719,10 @@ No, that's not my style, and that's not.
 Well, no, I didn't say would you. I said you could.
 
 [01:03:21] Charles T. Tart:  
-I could, presumably, yes. You could.
+I could, presumably, yes.
 
 [01:03:23] Art Bell:  
-All right. You've never had to do that, though.
+You could. All right. You've never had to do that, though.
 
 [01:03:26] Charles T. Tart:  
 And I hope I never will.
@@ -764,7 +764,7 @@ Well, thank you, thank you very much. I think he's going to do just fine. Now, l
 Yep.
 
 [01:05:30] Art Bell:  
-Consciousness is virtually everything. It should have been one of the first things thought of, not one of the last. Here in the year two thousand, with regard to modern science, what is consciousness?
+Consciousness is virtually everything. It should have been one of the first things thought of, not one of the last. Here in the year 2000, with regard to modern science, what is consciousness?
 
 [01:05:45] Charles T. Tart:  
 You know I can't define it, and I'll tell you why.
@@ -779,7 +779,7 @@ Well, that is one of the problems. You know, people like to work on problems tha
 Well, if you're yes, but when you start moving off into areas of altered consciousness, don't you first, before you can describe those, you must be able to some degree describe that from which you are departing from.
 
 [01:06:33] Charles T. Tart:  
-That's right, and you can do that either in terms of a detailed look at the way your mind's functioning, or in terms of its overall feel. For instance, I sometimes ask people, and I'll ask all our listeners right now, are you dreaming? You know, it could be a dream. I mean, people can dream about listening to the radio and having somebody talk to them about consciousness. But I bet there's very few people who'd want to seriously argue, yeah, I'm dreaming right now. I occasionally get a very philosophical type who really want to argue that yeah, this might be a dream. But when I say, well, you want to bet fifty bucks that you'll wake up at home in bed in five minutes, all the philosophy disappears. The feel of people's minds when they're awake has a certain feel to it, and it doesn't feel like what we associate with dreaming.
+That's right, and you can do that either in terms of a detailed look at the way your mind's functioning, or in terms of its overall feel. For instance, I sometimes ask people, and I'll ask all our listeners right now, are you dreaming? You know, it could be a dream. I mean, people can dream about listening to the radio and having somebody talk to them about consciousness. But I bet there's very few people who'd want to seriously argue, yeah, I'm dreaming right now. I occasionally get a very philosophical type who really want to argue that yeah, this might be a dream. But when I say, well, you want to bet $50 that you'll wake up at home in bed in five minutes, all the philosophy disappears. The feel of people's minds when they're awake has a certain feel to it, and it doesn't feel like what we associate with dreaming.
 
 [01:07:18] Art Bell:  
 No, I mean I can touch the desk, I can touch the cards I've got here, I can touch things, I can feel them. I have all kinds of sensory input that's confirming for me that this is real.
@@ -788,7 +788,7 @@ No, I mean I can touch the desk, I can touch the cards I've got here, I can touc
 That's not good enough, Art. Okay, see, you're jumping down to particulars, and some people will do that. Some people will say, for instance, I can touch things now, and in my dreams I have no sense of touch.
 
 [01:07:42] Art Bell:  
-No, that's not true. I I've dreamt touch.
+No, that's not true. I've dreamt touch.
 
 [01:07:45] Charles T. Tart:  
 Oh, that's right. That's my point. Other people will say, no, I touch things in my dreams all the time, so I can't tell whether it's a dream or waking by touch. I have to use some other thing.
@@ -845,7 +845,7 @@ It's good to know what state of consciousness you're in.
 All right, I would hold it right there, Doctor. We'll be right back. Professor Charles Tart is my guest. I'm Art Bell.
 
 [01:15:30] Ross Mitchell:  
-East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:16:17] Art Bell:  
 Well, as previously announced, and let me lay it out one more time. We promised you the announcement tonight, and we have made it. And I'll give it again just for those of you who may have had late baseball or something going on on your radio station, didn't hear it. Make it very brief. A week and a half or so ago, actually April first, I announced. Technically March thirty first, this time zone. I announced that I was retiring. That announcement, my retirement announcement, is on the website. You can read the text of it, or you can hear the audio on my website right now. It's there for you now. The Successor is going to be Mike Siegel, who you've been hearing over the last several nights, and who is very capable indeed. In fact, had a secret meeting here, my house earlier today. And I want you to welcome him with open arms. He will be an explorer. He is a many-year broadcaster, and he will keep this program on course in the present genre. And I think you're going to have a wonderful time with him. That's Mike Siegel. For those of you who had not heard, Mike Siegel takes over this program beginning April 27th. That will be his first. I guess it's like finally doing a solo in an aircraft. You know, he's been here sort of the four days that I'm not actually the majority of the time. But on April 27th, he flies solo. So please help him. Please welcome him, and I think you're going to like him, Mike Siegel, the new guy. Are you on the internet? Well, you should be on the internet. Even if you're one of those people who says, I'll never get one of those damn computers, never. If you have children, you better get one of those damn computers because they need the education. They need to know. They need to know about computers. They need to know about the internet because it's what's going to happen, whether you like it or not. It is happening. It is happening, and you can't afford to not allow your children to be in on it because if they're not, I don't know where they're going to find work. You know, it's getting there. I mean, you cannot watch a commercial on TV without seeing www dot something, and if you watch the game shows, you'll see a lot of the contestants now are website builders, internet providers, and on and on and on and on, and that's where it's going, folks. So you've got to have the internet in your home, and the best way to get the internet, in my opinion, you can reach me by the way by email. I'm `artbell@mindspring.com`. `artbell@mindspring.com`, and that's where you ought to be. Why? Faster connections, more reliable connections, very friendly people who will help you out. Should there be a problem, rare though it does happen, a lot of other services don't have those kind of people on board. The spaminator that gets rid of about half the junk that you don't want in your mailbox. So all of these good, plus the deal. Mention my name, Art Bell, when you call the number I'm about to give out, and you buy one month of service, they give you two more months free. Now, if you didn't stick around, in other words, if they didn't have a record of people staying around after this offer, just to get the freebie, then they'd go broke, right? Well, they don't because people stick around because there's if what you've got now is less than ideal, then come on over to a better place, MindSpring. The number is 1-888-677-7464. That's 1-888-677-7464. It's an unbeatable deal.
@@ -872,7 +872,7 @@ That's one of the ways we can define it, and that's a good way to define it for 
 You know, I'd lock my gate and wouldn't let them in.
 
 [01:22:33] Charles T. Tart:  
-Yeah. Then if they said the next person was depressed, well, you just start getting ready to treat them in a different kind of way. Just so it's just like it's useful to know that this is waking and not dreaming. It's useful to know what kind of state of consciousness it's in, and you know there are obvious exotic states of consciousness like drunk or drugged on something, but also
+Yeah. Then if they said the next person was depressed, well, you just start getting ready to treat them in a different kind of way. Just so it's just like it's useful to know that this is waking and not dreaming. It's useful to know what kind of state of consciousness it's in, and you know there are obvious exotic states of consciousness like drunk or drugged on something, but also-
 
 [01:22:53] Art Bell:  
 Yeah, but I don't see that we can even reasonably get to those until we understand the normal state of consciousness, and I'm really struggling to do that. And I know you are too. And you said you can't really explain it, but there's got to be the dream one was good, but there's got to be another way of identifying consciousness.
@@ -908,19 +908,19 @@ Well, actually, most of those tests are not about the state of your mind at any 
 Yes.
 
 [01:26:06] Charles T. Tart:  
-But it gets really interesting if I say, "Now wait a minute, I'm a Martian anthropologist, right? I know how to spell 'depressed,' but I don't know what that actually means. Can you tell me in more detail what that means?" And by really inquiring about other people's experience like that, you find out quite fascinating stuff, and you realize how many assumptions you've made that may not be true. That's really interesting. So and important if you really want to get rapport with other people. You know, we don't do it most of the time. Most of the time, we want to be liked and like other people, so we just sort of look at our similarities. But if we get to be really good friends with people or really trusting, it's really interesting to explore the differences in the way our minds function, and
+But it gets really interesting if I say, "Now wait a minute, I'm a Martian anthropologist, right? I know how to spell 'depressed,' but I don't know what that actually means. Can you tell me in more detail what that means?" And by really inquiring about other people's experience like that, you find out quite fascinating stuff, and you realize how many assumptions you've made that may not be true. That's really interesting. So and important if you really want to get rapport with other people. You know, we don't do it most of the time. Most of the time, we want to be liked and like other people, so we just sort of look at our similarities. But if we get to be really good friends with people or really trusting, it's really interesting to explore the differences in the way our minds function, and-
 
 [01:26:54] Art Bell:  
-That really prevents a inconcrete definition of consciousness, doesn't it?
+That really prevents any concrete definition of consciousness, doesn't it?
 
 [01:27:00] Charles T. Tart:  
 Let me give you an example of that kind of misunderstanding. A friend of mine who's a good psychic was inspired to become a psychic by another woman who she heard was a good psychic and heard this other woman talking about learning to see all this information. So she spent years trying to develop visual images that would bring psychic information to her. And then when she talked to this first person years later, she found out, oh no, she didn't mean she got visual images. That was just a figure of speech. She'd been going down the wrong track for years.
 
 [01:27:30] Art Bell:  
-That is interesting. I have interviewed some of the world's best intuitives, and they have put partially into words what they have felt when they have visions or when they have intuitive sessions. Gordon Michael Scallion's a really good example of that. He's yeah.
+That is interesting. I have interviewed some of the world's best intuitives, and they have put partially into words what they have felt when they have visions or when they have intuitive sessions. Gordon Michael Scallion's a really good example of that. He's-
 
 [01:27:52] Charles T. Tart:  
-I think you've had Joe McMoneagle on.
+Yeah. I think you've had Joe McMoneagle on.
 
 [01:27:54] Art Bell:  
 Sure, sure I have. Yeah, Joe's really good. You did a lot of the early work on remote viewing, and a lot of my audience is very skeptical of remote viewing. Although perhaps as many guests as I've had in the area, not so many anymore. I don't know. Remote viewing is it? Is it, Doctor? Is it? Is it real?
@@ -989,7 +989,7 @@ Yes.
 You know why am I saying this? I didn't know why, but I sort of noted it. Went back to work. The next morning, I go into the university. There's a letter from Mrs. Coup d'etat there.
 
 [01:32:52] Art Bell:  
-So it's
+So it's-
 
 [01:32:52] Charles T. Tart:  
 That surprise element.
@@ -1031,7 +1031,7 @@ Ha ha ha ha!
 I can't live up to that idea.
 
 [01:34:45] Art Bell:  
-Oh please, nobody can. There was only one guy who walked around could do that supposedly, and
+Oh please, nobody can. There was only one guy who walked around could do that supposedly, and-
 
 [01:34:50] Charles T. Tart:  
 Well, but that's the professional level of my answer. Even the best remote viewers are often wrong or often incomplete.
@@ -1112,10 +1112,10 @@ Well, and if they do, they better have the discretion to be quiet about what the
 Well, that's a true fact. Stand by, doctor. Doctor Charles T. Tart is my guest. Talking about consciousness and soon altered states of the same.
 
 [01:40:16] KOMO Announcer:  
-Talk 1000 is KOMO Seattle, Fisher Broadcasting. The news now. From ABC News.
+KOMO News Talk 1000 is KOMO Seattle, Fisher Broadcasting. The news now. From ABC News.
 
 [01:40:29] Dorothy McIntyre:  
-I'm Dorothy MacIntyre. In Miami, a show of support for Lazaro Gonzalez, the great uncle of Elian Gonzalez, after he announced early this morning that today's planned meeting in Washington between the boy and his father may or may not take place. Here's ABC's Dean Staley.
+I'm Dorothy McIntyre. In Miami, a show of support for Lazaro Gonzalez, the great uncle of Elian Gonzalez, after he announced early this morning that today's planned meeting in Washington between the boy and his father may or may not take place. Here's ABC's Dean Staley.
 
 [01:40:47] Dean Staley:  
 Here's the meeting that had been scheduled in Washington between Elian's great uncle and Elian's cousin here in Miami, who are going to travel up there to meet Elian's father. It looks like that meeting is off. Elian's great uncle saying that he has no intention of taking Elian to Washington, and that he himself will not attend that meeting. Apparently, now we are back here in Miami to waiting for the INS letter to be delivered to Elian's Miami relatives.
@@ -1142,7 +1142,7 @@ At 12:02, I'm Dennis Shannon with our top local story: a large drug bust in Bell
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [01:47:00] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:00] Art Bell:  
 Heartache, teardrops, only a state of mind, really, right? Professor Charles Tart, Doctor Tart, actually, I guess, I don't know, Professor, Doctor. He calls himself Doctor, so I guess we'll go with that. We're talking about consciousness, and we're about to launch into an associated area. And I guess we'd have to talk that one out too, and that is altered states of consciousness. Coming right up. Would you like to look and feel ten years younger in ten weeks? Now there's proof that aging can be slowed down, even reversed with HGH, human growth hormone. You've heard me talk several times about the incredible age-reversing benefits of HGH. According to thousands of studies, HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost your body's own production of HGH, designed from the research in the book Ten Weeks to a Younger You by Dr. Klatz. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision. Then Ultimate HGH is for you too. And when you order two bottles of Ultimate HGH, you get a third absolutely free. Only about $33 a month. It's a tremendous savings off the typical $100 a month for comparable products. Plus, you'll receive the amazing book, Ten Weeks to a Younger You by Doctor Klatz, a $20 value, free. So call now 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627.
@@ -1163,10 +1163,10 @@ Well, you know, Art, I'm an informal kind of guy, and I usually call myself Char
 All right. A very good friend of mine, who was very much into altered states, Terence McKenna, just passed.
 
 [01:52:13] Charles T. Tart:  
-Oh yeah, I
+Oh yeah, I-
 
 [01:52:16] Art Bell:  
-He wasn't a very good poster child for the war on drugs. I mean, this guy did about every drug you could imagine, psychedelic drug, some of the more exotic ones, and yet his mind was not destroyed. His mind was sharp. His mind was, in fact, even brilliant. He was as articulate as you would ever have anybody be in describing his experiences and social comment of any kind you would elicit from him. The guy was brilliant. There's no question about it. Brilliant
+He wasn't a very good poster child for the war on drugs. I mean, this guy did about every drug you could imagine, psychedelic drug, some of the more exotic ones, and yet his mind was not destroyed. His mind was sharp. His mind was, in fact, even brilliant. He was as articulate as you would ever have anybody be in describing his experiences and social comment of any kind you would elicit from him. The guy was brilliant. There's no question about it. Brilliant.
 
 [01:52:49] Charles T. Tart:  
 And a natural poet, which gave him a real beauty of expression to work with. That too. That too. They'd feel tongue-tied by comparison.
@@ -1178,10 +1178,10 @@ So, then, what is one to say then about the big old war on drugs. I'd be interes
 Oh yeah, I can make a few comments.
 
 [01:53:13] Art Bell:  
-Yeah, go go ahead.
+Yeah, go ahead.
 
 [01:53:15] Charles T. Tart:  
-First off, I want to say that drugs are dangerous. But we have to put that against the baseline. So so
+First off, I want to say that drugs are dangerous. But we have to put that against the baseline. So-
 
 [01:53:22] Art Bell:  
 Yeah, but so is life.
@@ -1244,7 +1244,7 @@ Well, that's what I'm saying. A lot of them, when a cop will do a traffic stop, 
 Yeah. I mean, you know, just from what I know as a scientist and applying that to our political situation, this war on drugs is crazy. It's not going to do any good. It makes things much worse.
 
 [01:56:35] Art Bell:  
-Well, a high percentage of the money in the war on drugs is is spent on the war on marijuana,
+Well, a high percentage of the money in the war on drugs is spent on the war on marijuana,
 
 [01:56:41] Charles T. Tart:  
 Which is totally stupid.
@@ -1379,10 +1379,10 @@ Mm-hmm. That danger is very real.
 So I'm saying that from their point of view, it's a danger no matter how you get there.
 
 [02:07:00] Charles T. Tart:  
-Mm-hmm. Yep. Don't question authority unless you're prepared to take some consequences. And you know, I've run into trouble at various times in my life because you know students of mine have been asking questions and they weren't supposed to ask questions. They're like the ones I've been asking tonight.
+Mm-hmm. Yep. Don't question authority unless you're prepared to take some consequences. And you know, I've run into trouble at various times in my life because you know students of mine have been asking questions and they weren't supposed to ask questions.
 
 [02:07:17] Art Bell:  
-I mean, how do you answer those?
+They're like the ones I've been asking tonight. I mean, how do you answer those?
 
 [02:07:19] Charles T. Tart:  
 You'd be the kind of student of mine who'd get in trouble.
@@ -1403,13 +1403,13 @@ Well, I don't. I don't know how to answer that.
 You only honestly. How about honestly?
 
 [02:08:02] Charles T. Tart:  
-Well, that's what I'm trying to do, but I don't actually know. Okay, I've taught fifteen thousand students or so in my lifetime, but my classes have been very popular and so forth. No, I'll tell you what. Most of those students go and I never hear from, but every once in a while I get a letter from one saying you talked about so and that clarified something in my life and I'm going more in that direction. I like that.
+Well, that's what I'm trying to do, but I don't actually know. Okay, I've taught 15,000 students or so in my lifetime, but my classes have been very popular and so forth. No, I'll tell you what. Most of those students go and I never hear from, but every once in a while I get a letter from one saying you talked about so and that clarified something in my life and I'm going more in that direction. I like that.
 
 [02:08:23] Art Bell:  
 Hold on, hold on. Stay right there, and I want you to think about that during the break. Are there a lot of them or these days disappointingly few? We'll be right back.
 
 [02:13:39] Art Bell:  
-Do you want to melt away excess body fat and trim those unwanted inches? If you think Metabolife works, listen closely. Introducing Ultimate Slim, a unique all natural formula designed to metabolize fat into energy and rid your body of excess water weight, so you'll quickly lose pounds and inches within minutes. You're going to feel more after long, sweaty workouts. If your goal is to lose inches from your hips, thighs, waist and buns quickly and easily, then Ultimate Slim is for you. Here's a special introductory offer. Only when you order two bottles of Ultimate Slim, you get two more absolutely free. Now that's 50 percent off, averaging to just $14.97 per bottle. A tremendous savings off the typical $30 to $40 for comparable products. So call now. 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627. So then, these altered states of consciousness, no matter how we reach them by a use of a drug or a natural means, both are natural enemies of the present structure, and therefore outlawed, or perhaps called cults, or you know who knows what. These altered states of consciousness-it's a fascinating thing-and I was asking you about your students, Doctor. As you think about it, are there more students today who are asking the right questions, the hard questions, or are there disappointingly fewer?
+Do you want to melt away excess body fat and trim those unwanted inches? If you think Metabolife works, listen closely. Introducing Ultimate Slim, a unique all natural formula designed to metabolize fat into energy and rid your body of excess water weight, so you'll quickly lose pounds and inches within minutes. You're going to feel more after long, sweaty workouts. If your goal is to lose inches from your hips, thighs, waist and buns quickly and easily, then Ultimate Slim is for you. Here's a special introductory offer. Only when you order two bottles of Ultimate Slim, you get two more absolutely free. Now that's 50% off, averaging to just $14.97 per bottle. A tremendous savings off the typical $30 to $40 for comparable products. So call now. 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627. So then, these altered states of consciousness, no matter how we reach them by a use of a drug or a natural means, both are natural enemies of the present structure, and therefore outlawed, or perhaps called cults, or you know who knows what. These altered states of consciousness-it's a fascinating thing-and I was asking you about your students, Doctor. As you think about it, are there more students today who are asking the right questions, the hard questions, or are there disappointingly fewer?
 
 [02:15:25] Charles T. Tart:  
 As I think about it, Art, I don't think so, but I'm not sure. When I first began teaching back in the 60s and 70s. Lots of students were very seriously asking questions, and then students got more conformist in thinking about jobs, and fewer of them asked really serious questions. But the last 10 years, I've been teaching mainly older students at the Institute for Transpersonal Psychology. People who are successful in the establishment, they have careers and all that, but get the realization they need a spiritual side to their life, and they want an academic component too to study, help find out what really works for a real spiritual life for people.
@@ -1583,7 +1583,7 @@ Yeah, I hear you. But see, that's Ingo said that yeah, it's his belief that if i
 Yeah, I think so. I think most of the trouble in the world doesn't come from evil, but from stupidity.
 
 [02:26:07] Art Bell:  
-Well, it's certainly true that the larger any entity becomes, the dumber it becomes. I, I'm afraid I've seen that again and again and again.
+Well, it's certainly true that the larger any entity becomes, the dumber it becomes. I'm afraid I've seen that again and again and again.
 
 [02:26:21] Charles T. Tart:  
 I hope Ingo's right. I don't know.
@@ -1679,10 +1679,10 @@ At 1:02, I'm Debra Shannon with our top local story. The FAA has ordered inspect
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [02:41:27] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:42:23] Art Bell:  
-It sure is, and we're talking about consciousness, altered states of consciousness, and now consciousness continued after death, physical death. That is whether we are more than the bag or the sack of water and meat that we are. Pretty important question. And I think that I would ask the doctor if you were given, say, I don't know, $50 million to go scientifically after the proof that we survive death. How would you apply the $50 million? That should be an interesting answer, I suspect. MindSpring. MindSpring is a better place to be if you want to be on the internet. If you're on the internet now and you're with some lesser supplier, then you will instantly, just like that, you'll notice the difference. Boom, like that. They have faster, more reliable connections. They've got friendly people. They've got the spaminator; it keeps the junk out of your box. So, you know, if you have an email box, you have just the real email that you want, not the junk. It's remarkable. This company is truly remarkable. It's where you can reach me. I am `artbell@mindspring.com`. I'm there for a good reason. It's better. It's just plain better. That's where I get my email. That's where you should be getting yours. So they're all the things I say they are, and I have this offer. It's a really good one. I don't know how you beat it. I don't know what kind of service you have now, but listen to this. You buy one month of service from them, one month, and they will give you two more months for free. Now I just know of no way at all to beat that. And not only that, but after the free offer, a very generous one I might add, is over. Just about everybody sticks around, and the reason is because it's a better place to be. So it's an obvious temptation to get you there. Give into it. Trust me. Here's their number. You use my name, Art Bell, when you call to get that deal. And the number is 1-888-677-7464, 1-888-677-7464. Whether or not you're a big fan of William Shatner's singing, `Priceline.com` really is a great way to save on airline tickets. That's because you get to name your own price. Want to fly to Paris this weekend? Name your own price. Didn't think you could afford tickets to Florida for vacation this summer? That's right, name your own price. Priceline customers can save forty percent or more off the lowest available retail airfares, even if you've missed the airline's advance purchase window. So, what are you waiting for? Priceline makes air travel affordable again for everybody. Log on to `priceline.com` and name your own price today.
+It sure is, and we're talking about consciousness, altered states of consciousness, and now consciousness continued after death, physical death. That is whether we are more than the bag or the sack of water and meat that we are. Pretty important question. And I think that I would ask the doctor if you were given, say, I don't know, $50 million to go scientifically after the proof that we survive death. How would you apply the $50 million? That should be an interesting answer, I suspect. MindSpring. MindSpring is a better place to be if you want to be on the internet. If you're on the internet now and you're with some lesser supplier, then you will instantly, just like that, you'll notice the difference. Boom, like that. They have faster, more reliable connections. They've got friendly people. They've got the spaminator; it keeps the junk out of your box. So, you know, if you have an email box, you have just the real email that you want, not the junk. It's remarkable. This company is truly remarkable. It's where you can reach me. I am `artbell@mindspring.com`. I'm there for a good reason. It's better. It's just plain better. That's where I get my email. That's where you should be getting yours. So they're all the things I say they are, and I have this offer. It's a really good one. I don't know how you beat it. I don't know what kind of service you have now, but listen to this. You buy one month of service from them, one month, and they will give you two more months for free. Now I just know of no way at all to beat that. And not only that, but after the free offer, a very generous one I might add, is over. Just about everybody sticks around, and the reason is because it's a better place to be. So it's an obvious temptation to get you there. Give into it. Trust me. Here's their number. You use my name, Art Bell, when you call to get that deal. And the number is 1-888-677-7464, 1-888-677-7464. Whether or not you're a big fan of William Shatner's singing, `priceline.com` really is a great way to save on airline tickets. That's because you get to name your own price. Want to fly to Paris this weekend? Name your own price. Didn't think you could afford tickets to Florida for vacation this summer? That's right, name your own price. Priceline customers can save 40% or more off the lowest available retail airfares, even if you've missed the airline's advance purchase window. So, what are you waiting for? Priceline makes air travel affordable again for everybody. Log on to `priceline.com` and name your own price today.
 
 [02:45:54] Art Bell:  
 All right, we've got one more thing to do here, and then it's back to the conversation. And that thing is now. Arthritis sufferers, why live with the agonizing pain caused by arthritis? A little talk with your pharmacist could change your life. He'll tell you all about a new scientific breakthrough in the treatment of arthritis called Joint-Ritis. Joint-Ritis is a pain relief ointment available now at Walgreens, Longs, and Rite Aid. Joint-Ritis combines a powerful and clinically proven external pain relief medicine with lanolin, glucosamine, and chondroitin. The menthol in Joint-Ritis is the strongest pain reliever of its type without prescription. It penetrates deeply, works fast to relieve minor arthritis pain. Applied every day, it builds its power to relieve more and more. And when it peaks, you'll experience pain relief you never thought possible. Relief so wonderful, relief that can continue day after day. So, talk to your pharmacist about new Joint-Ritis arthritis pain relief ointment with triple skin conditioners, lanolin, glucosamine, and Chondroitin. It could change your life. Joint-Ritis for joint relief. Available at Walgreens, Longs, and Rite Aid. All right, back to Dr. Charles Tart, Professor Tart. If somebody were to give you $50 million and say establish a scientific study to determine if there is some sort of survival of consciousness or soul following physical death, how would you apply the money?
@@ -1796,10 +1796,10 @@ Yeah, I took it mainly as a demonstration that you could take this exotic, alter
 Did you have a magnetometer, other instruments of that sort, around as well?
 
 [02:52:51] Charles T. Tart:  
-No, I would be the richest parapsychologist in the world if I had my own magnetometer. Now, and this was done some years ago when that kind of instrumentation wasn't readily available. You, it could be done much better now. But of course, you need. If you had that, you could have out of the body experiences. It will.
+No, I would be the richest parapsychologist in the world if I had my own magnetometer. Now, and this was done some years ago when that kind of instrumentation wasn't readily available. You, it could be done much better now. But of course, you need. If you had that, you could have out of the body experiences at will.
 
 [02:53:07] Art Bell:  
-If you had that fifty million dollars, you'd have your magnetometer.
+If you had that $50 million, you'd have your magnetometer.
 
 [02:53:11] Charles T. Tart:  
 I'd have my magnetometer, and I'd also do a national talent search to find people who could reliably have out of the body experiences, and then bring them into the lab.
@@ -1907,7 +1907,7 @@ Why is that a treadmill then? That the Chinese are getting on. They are certainl
 Well, yeah, their official spiritual background with Buddhism and Confucianism. But sure, you know, they've been poor for a long time. They see all this stuff on television. You know, we stimulate needs in people. We make the richest people feel like they don't have enough and they need more. And that may be good for the gross national product, but there's something real gross about it. Now, my understanding is that happiness comes from your internal state. Heaven is is very much a state of mind, even if it's something else, and that doesn't get cultivated simply by always going after more. You've got to step back on quality, to really make a difference.
 
 [03:00:46] Art Bell:  
-Would part of that $50 million go to investigate reports of ghosts, poltergeists, and some? There's some fairly strong evidence out there that something survives. We're arguing about what, but
+Would part of that $50 million go to investigate reports of ghosts, poltergeists, and some? There's some fairly strong evidence out there that something survives. We're arguing about what, but-
 
 [03:01:02] Charles T. Tart:  
 Yeah, I'd have some of it go for ghosts. Some ghosts look like they might represent something surviving. Others seem more like some kind of psychic tape recording. And if you happen to be sensitive, this tape loop plays. All right, I'm going to date myself talking about tape loops. Right, they're probably getting old-fashioned.
@@ -1949,7 +1949,7 @@ Or put another way, the buck stops there. Yeah, doctor, hold on. We're gonna ope
 Good morning, everybody. We're about to take questions for Professor Tart, and it's a wide range of questions indeed. So if your interest and curiosity are piqued, pick up the phone.
 
 [03:09:21] Ross Mitchell:  
-It's your turn. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+It's your turn. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:09:57] Art Bell:  
 In a moment, we will take on a severe critic of some of what you've been hearing tonight. Directly. So stay right where you are. Would you like to look and feel ten years younger in ten weeks? Now there's proof that aging can be slowed down, even reversed, with HGH, human growth hormone. You've heard me talk several times about the incredible age-reversing benefits of HGH. According to thousands of studies, HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost your body's own production of HGH, designed from the research in the book Ten Weeks to a Younger You by Dr. Klatz. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for you too. And when you order two bottles of Ultimate HGH, you get a third absolutely free. Only about $33 a month. It's a tremendous savings off the typical $100 a month for comparable products. Plus, you'll receive the amazing book Ten Weeks to a Younger You by Dr. Klatz, a $20 value, free. So call now 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627. In September of 1857, the steamship S.S. Central America, en route to New York, sank off the coast of North Carolina during a terrible storm. The principal cargo of that ship-a massive amount of gold from the gold fields of California and fresh from the U.S. Mint in San Francisco-due to the great depth of the water, it wasn't until years later that modern technology would allow recovery of the wreck. Called America's greatest treasure, the ship was like a time capsule from the era of Abe Lincoln. For a free videotape of the actual discovery, that's free. Call David Hall's North American Trading at 1-800-359-4255. Now, a few of these wonderful coins are being made available to the public. Most as new and beautiful as the day they were minted 140 years ago. Share the excitement of the search for the treasure. Be with the explorers when the first piece of incredible gold is found on the ocean floor, over a mile and a half below the surface. Every American should have this free video of our national treasure. That's 1-800-359-4255. All right, this is kind of interesting, actually. Just before we go to the phones, it comes from Art in Lakeland, Florida. Says it's unfortunate that one of your last shows is devoted, for the most part, to promoting the use of drugs. Oh, gee, what a bunch of crap! I'm not promoting the use of drugs. I have discussed their effects. Do you consider that to be promoting the use? To discuss the effects. He goes on, study after study, and I could fax them to you, support the fact that pot smoking is a gateway to heroin and cocaine. Well, you know, that just plain pisses me off. So, so's milk is exactly right. That was exactly what I was going to say. It's ridiculous to say that, and you know, nothing makes me more angry because what really makes it a gateway to these other things is that we're lying our asses off to young people about the effects of marijuana, and so when they discover that lie, they try, they smoke a little pot, and they say, Oh, gee, I didn't go crazy. My brain isn't sizzling in a pan, whatever. You know, it's I'm okay. I don't seem to be affected. No giant negative effects. It's okay. It's even I even like it or whatever. Then they've been lied to. So when somebody hands them something else with one lie behind them, they are indeed liable to go on to something else because they've been lied to. If we would only tell the truth to our young people about the relative dangers of drugs, then I think they would not be a gateway. But we don't tell the truth; we lie to them. Doctor,
@@ -1993,17 +1993,14 @@ Wildcard line, you're on the air with Professor Tart. Hi.
 [03:17:53] Caller 2 (Alan):  
 Hello, hello, Art. Yes. First, let me say I consider it a great honor to be able to get on your program in this last month.
 
-[03:18:03] Charles T. Tart:  
-Thank you.
-
-[03:18:04] Art Bell:  
-Where are you?
+[03:18:03] Art Bell:  
+Thank you. Where are you?
 
 [03:18:05] Caller 2 (Alan):  
 I am calling from Arizona.
 
 [03:18:07] Art Bell:  
-And your first name.
+And your first name?
 
 [03:18:08] Caller 2 (Alan):  
 My first name is Alan.
@@ -2156,13 +2153,13 @@ All right. What is your email address?
 `cttart@ucdavis.edu`. Okay, not just Charles Tart, but CTTart at `ucdavis.edu`.
 
 [03:29:36] Art Bell:  
-Boy, we've got to get away to get these things simpler. And we will eventually. The net will mature. Right, your books and you are you're very prolific writer. Very. How many do you have actually, only?
+Boy, we've got to get a way to get these things simpler. And we will eventually. The net will mature. Right, your books, and you're very prolific writer. Very. How many do you have actually, only?
 
 [03:29:54] Charles T. Tart:  
-I think it's twelve or thirteen now.
+I think it's 12 or 13 now.
 
 [03:29:56] Art Bell:  
-Twelve or thirteen books. If you were to say, here's the first book you ought to read from me, what would it be?
+12 or 13 books. If you were to say, here's the first book you ought to read from me, what would it be?
 
 [03:30:05] Charles T. Tart:  
 Living the Mindful Life.
@@ -2180,7 +2177,7 @@ Authors always go for the most recent.
 That's not the most recent, actually.
 
 [03:30:12] Art Bell:  
-It's not.
+It's not?
 
 [03:30:13] Charles T. Tart:  
 Okay. That's the second one back. That takes this stuff into a very practical orientation of what people can do as part of their ordinary lives to live a richer, more awake, more conscious kind of life. You know, and I mean all this exotic stuff and the altered state stuff is real interesting and has its specialized uses, but if we can't sort of wake up more in ordinary life and get a clearer perception of ourselves and our reality and other people, what good is it?
@@ -2207,7 +2204,7 @@ Oh yeah,
 You are. Oh good. All right then. We're going to ask about altered states, those kinds of altered states, when we get back. My guest is Professor Charles T. Tart, and if you've listened with an open mind, then you must have questions. If you do, then that's what the phone is for, and we certainly have-well, actually, not open lines right now. But if you work at it, you'll get through. I'm Art Bell, and this is Coast to Coast AM.
 
 [03:33:58] KOMO Announcer:  
-News Talk 1000 is KOMO Seattle. Fisher Broadcasting. The news now. Now. From ABC News.
+KOMO News Talk 1000 is KOMO Seattle. Fisher Broadcasting. The news now. Now. From ABC News.
 
 [03:34:08] Dorothy McIntyre:  
 I'm Dorothy McIntyre. Still up in the air. The decision on whether there will be a meeting today in Washington between Elian Gonzalez and his father. The boy's great uncle says the reunion has been called off, but a spokeswoman for the Immigration and Naturalization Service says efforts continue to arrange a meeting. More from ABC's Dean Staley in Miami.
@@ -2228,7 +2225,7 @@ Yesterday, protesters were outnumbered by police as authorities deployed heavy s
 At 2:02, I'm Dennis Shannon with our top local story. New court documents indicate Ahmed Ressam's fingerprints were found on the timing devices seized in his rental car following his arrest in Port Angeles. Investigators say Ressam was part of a well-organized terrorist ring that plotted to bomb U.S. targets to punish the United States backing of a military regime in Algeria. The Seattle Times reports Ressam's fingerprints could undermine a defense claim that he was an unwitting courier in an international bomb plot. Checking the KOMO 24-hour traffic network. No problems on Interstate 5, both I-20 and I-90, wide open right now. But they are doing some construction work eastbound inside the Mount Baker tunnels. Watch out for that. This update brought to you by Pearle Vision. All ten Puget Sound locations, including the new Tukwila store, have half-off frames and lenses. Hurry, the sale ends Saturday. Call 800 Yes Eyes for the closest location. Restrictions apply. The forecast calling for some clouds moving in. The highs in the lower 60s. Art Bell next on KOMO News Talk 1000.
 
 [03:40:15] Ross Mitchell:  
-Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [03:41:24] Art Bell:  
 There is absolutely no question about the fact that music produces an altered state of consciousness. I do it to myself all the time. During the breaks, I don't listen to the news. I don't do anything else. I sit and listen to the music. That's what I do, and it absolutely produces an altered state of consciousness for me, and a good one. It puts me in a better place. Music has that power. There are other things, but rarely as powerful outside of the world of drugs and, I suppose, some sorts of meditation. Music has that power. We'll get right back to Doctor Tart.
@@ -2345,7 +2342,7 @@ That depends on the mind. Okay, I tried it several times with very little effect
 Well, you said your mind was too busy and just kept on trucking. I understand that. Did you ever get to the point with it where you were able to unbusy your mind and achieve a true altered state in that kind of?
 
 [03:54:51] Charles T. Tart:  
-I've gotten to that point through meditation, sometimes rather than through sensory deprivation, which is a lot more convenient because carrying around six hundred pounds of salt water is not terribly handy. But you know, originally I thought I had no talent for meditation at all. But the last fifteen years, I've been being taught by a man named Shinzen Young, a Westerner who really went to the East and learned the stuff and then translated it back into Western stuff, and I get to the point where my mind can be quiet for brief periods now, and much more clear. And it certainly makes life much more alive. And I figure if somebody as recalcitrant as me can pull it off, there's hope. You know, I've got a book manuscript I'm trying to place right now on basic meditation that I taught to scientifically inclined people. So there is hope for us, thoughtaholics.
+I've gotten to that point through meditation, sometimes rather than through sensory deprivation, which is a lot more convenient because carrying around 600 pounds of salt water is not terribly handy. But you know, originally I thought I had no talent for meditation at all. But the last fifteen years, I've been being taught by a man named Shinzen Young, a Westerner who really went to the East and learned the stuff and then translated it back into Western stuff, and I get to the point where my mind can be quiet for brief periods now, and much more clear. And it certainly makes life much more alive. And I figure if somebody as recalcitrant as me can pull it off, there's hope. You know, I've got a book manuscript I'm trying to place right now on basic meditation that I taught to scientifically inclined people. So there is hope for us, thoughtaholics.
 
 [03:55:39] Art Bell:  
 All right, Wildcard Line, you are on the air with Dr. Charles Tart. Hi.
@@ -2363,7 +2360,7 @@ Colorado.
 All right. You're going to have to speak up, good and loud.
 
 [03:55:53] Caller 5:  
-Thanks. My question is to Mr. Tart. I feel that canines communicate with pitches, and I think we can do do the same, as opposed to any other symbol, the words or symbols. Does Mister Tart feel that's true?
+Thanks. My question is to Mr. Tart. I feel that canines communicate with pictures, and I think we can do the same, as opposed to any other symbol, the words or symbols. Does Mister Tart feel that's true?
 
 [03:56:08] Art Bell:  
 Well, that's a heck of a question. When you think about it, we have no idea how animals communicate. Well, we watch them, and I guess you can see animals interacting with each other. But we truly have no idea of what their consciousness is. Hell, we can't even describe our own. So he suggests animals communicate with pictures. Possible, huh?
@@ -2405,7 +2402,7 @@ So we can get some indirect knowledge there, but I'd love to understand the cons
 Why I would too.
 
 [03:58:38] Charles T. Tart:  
-I and I think my cat must have a really altered state of consciousness compared to a human mind.
+And I think my cat must have a really altered state of consciousness compared to a human mind.
 
 [03:58:44] Art Bell:  
 There's absolutely no. I'm okay. I have three. And if you study them, which we do in great detail, it's obvious they have a very, very different state of consciousness, and yet they interact with us.
@@ -2471,7 +2468,7 @@ Yes, I think so.
 Most surely.
 
 [04:01:30] Charles T. Tart:  
-Some hypnosis researchers finally found out that there are oh maybe five or ten percent of people around who are so good at waking imagination that it's a major part of their life. It's completely real to them. They feel their life would be barren if they didn't have these stretches of imagination.
+Some hypnosis researchers finally found out that there are oh maybe 5 or 10% of people around who are so good at waking imagination that it's a major part of their life. It's completely real to them. They feel their life would be barren if they didn't have these stretches of imagination.
 
 [04:01:46] Art Bell:  
 Oh, you're exactly right, Doctor. Hold on, we're at the bottom of the hour again. Speaking of imagination, why? How about you? You can conjure up just about anything, can't you? If you want to.
@@ -2480,7 +2477,7 @@ Oh, you're exactly right, Doctor. Hold on, we're at the bottom of the hour again
 Now, Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [04:08:00] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [04:08:56] Art Bell:  
 Good morning, Professor Charles T. Tart is here. I'm Art Bell, and this is that freight train moving through the night known as Coast to Coast AM.
@@ -2507,7 +2504,7 @@ I have just. I have fallen in love with your voice.
 Thank you.
 
 [04:12:44] Caller 6 (Michelle):  
-And I stay with you every night just because I work the late shift. Anyhow, I was wanting to know about the effects of those like self hypnosis tapes.
+And I stay with you every night just because I work the late shift. Anyhow, I was wanting to know about the effects of those like self-hypnosis tapes.
 
 [04:12:52] Art Bell:  
 Ah.
@@ -2516,7 +2513,7 @@ Ah.
 And how they work? Actually, I had used one. It was Zygon. It was called like an open mind. Know those relaxing tapes where you just have the sound of the bells in the back, and it just sort of it relaxes you. Anyhow, the strangest thing happened to me once. It happened, oh gosh, ten years ago. You were talking about like leaving your body. Actually, the first time I listened to it, I would fall asleep with it. And one night I woke up, and I couldn't move. And I swear I heard that music, as if it was on the radio, like if I had headphones on. And of course I wasn't listening to it. And I thought that was quite bizarre because they say that when you listen to those, the music almost is mapped with your brainwaves. Sort of, you know, are you do you know what I'm talking about? Actually, I was wondering, you know, the doctor, I'm sure you know. I'm actually looking through my psychology book, and I've got, you know, hypnosis. And actually, you know where the word mesmerized came from? Yep. I'm sorry, I can't hear you.
 
 [04:14:01] Charles T. Tart:  
-Is is that a question, or are you going to make a statement?
+Is that a question, or are you going to make a statement?
 
 [04:14:04] Caller 6 (Michelle):  
 Oh no, actually, it was it's Franz Anton Mesmer. Actually, I just learned that. How I well, it's been a long time. I'm getting nervous. Actually, it's really great. Okay, but anyhow, as I was reading through here, it makes what people what makes people susceptible to hypnosis. And I know I'm not talking about like hypnosis. Say like if someone was standing, you know, in front of you, saying you know you're getting tired, getting sleepy, and you know those people are hypnotized. Like this, if you know you're by yourself, I think there's a difference.
@@ -2525,10 +2522,10 @@ Oh no, actually, it was it's Franz Anton Mesmer. Actually, I just learned that. 
 Well, hypnosis is absolutely an altered state. There's no question about that. So I think that's a good question.
 
 [04:14:41] Charles T. Tart:  
-Yeah, and you've actually asked a question that doesn't have a good answer. If the question's been asked for a long time. If you there are standardized ways of measuring how susceptible a person is to hypnosis, I think of it as sort of measuring their hypnotic talent level, and a person's talent level is usually fairly stable. But there's big differences. There's about five percent of the population, for instance, that is totally unresponsive to hypnosis. I'm one of them. And there's another twenty percent who are extremely good at this sort of thing, and everybody's sort of in between on a normal distribution. But as to why some people are more hypnotizable, all the usual measures of personality don't correlate at all with it. It's got nothing to do with intelligence or neuroticism or gullibility or anything. The one thing that's tended to correlate with it is if you have tremendous imaginative involvement in life. If you had imaginary playmates, for instance, if you have an extremely vivid imagination, life now, you probably respond pretty well to hypnosis.
+Yeah, and you've actually asked a question that doesn't have a good answer. If the question's been asked for a long time. If you there are standardized ways of measuring how susceptible a person is to hypnosis, I think of it as sort of measuring their hypnotic talent level, and a person's talent level is usually fairly stable. But there's big differences. There's about 5% of the population, for instance, that is totally unresponsive to hypnosis. I'm one of them. And there's another 20% who are extremely good at this sort of thing, and everybody's sort of in between on a normal distribution. But as to why some people are more hypnotizable, all the usual measures of personality don't correlate at all with it. It's got nothing to do with intelligence or neuroticism or gullibility or anything. The one thing that's tended to correlate with it is if you have tremendous imaginative involvement in life. If you had imaginary playmates, for instance, if you have an extremely vivid imagination, life now, you probably respond pretty well to hypnosis.
 
 [04:15:39] Art Bell:  
-Doctor, I used to hypnotize. I was quite good at it, actually. Hypnotized quite a number of people, and I have never been hypnotized, and I cannot be hypnotized. And there have been some pretty good people that have tried, and I've really made an effort. I have a busy mind. Yeah. That is, I'm a total control freak, no question about it. And
+Doctor, I used to hypnotize. I was quite good at it, actually. Hypnotized quite a number of people, and I have never been hypnotized, and I cannot be hypnotized. And there have been some pretty good people that have tried, and I've really made an effort. I have a busy mind. Yeah. That is, I'm a total control freak, no question about it. And-
 
 [04:16:03] Charles T. Tart:  
 Resonate.
@@ -2540,7 +2537,7 @@ And there's no way anybody can hypnotize me. I can sit there and pay attention t
 Yeah, well, of course, hypnotizing someone else has nothing to do with whether you're susceptible to hypnosis. It's a matter of knowing some skills.
 
 [04:16:29] Art Bell:  
-Ah, but I think one though explains the other, to a degree. In other words, to hypnotize, you must have the ability to absolutely convince the person you're going to hypnotize that you are going to successfully be able to do it. That's one of the
+Ah, but I think one though explains the other, to a degree. In other words, to hypnotize, you must have the ability to absolutely convince the person you're going to hypnotize that you are going to successfully be able to do it. That's one of the-
 
 [04:16:45] Charles T. Tart:  
 That certainly helps.
@@ -2615,7 +2612,7 @@ Well, you're already off the air, but yep.
 Well, it's getting late in Atlanta.
 
 [04:20:24] Caller 7 (John):  
-It's a very synchronistic night for me. I was just thinking about Ingo Swann and that wonderful interview that you did with him the other day, and I turned on the TV and the movie The Matrix is playing, which term probably was dubbed from remote viewing. I'm not too sure about, but
+It's a very synchronistic night for me. I was just thinking about Ingo Swann and that wonderful interview that you did with him the other day, and I turned on the TV and the movie The Matrix is playing, which term probably was dubbed from remote viewing. I'm not too sure about, but-
 
 [04:20:43] Charles T. Tart:  
 Well, that is synchronicity. All right, be careful where you wake up in the morning.
@@ -2705,7 +2702,7 @@ Well, is there any what is there any way that people are sharing these?
 Well, actually, it has happened in one way. I'm getting ready to do a lecture on this at this remote viewing conference in Mesquite at the end of May. Remote viewing is the area of parapsychology that picked up on my suggestion that you need to give people feedback training, and it became standard. And remote viewing works very, very reliably, and people don't talk about it getting worse like they did with the old style EFT. And so, you know, in a way, I hadn't anticipated. It's worked out really well. I should say something about that. You know, if somebody says use your ESP, I think an intelligent response to that is, huh? Do what? It's not like you know, pick up the glass in front of you-a minor variation on something you already know. You don't know what to do, so you have to just try things. You know, shots in the dark, and if you get feedback on how you're doing, you can gradually start to figure out. Well, this way never works, and this way works some of the time. So let me refine it and so forth. And I think that's happened real well in the remote viewing area.
 
 [04:25:45] Caller 8 (Alessandra):  
-What is the difference? You had two books. One is Awaken, I think I said, and
+What is the difference? You had two books. One is Awaken, I think I said, and-
 
 [04:25:49] Charles T. Tart:  
 I don't have that. One is called Living the Mindful Life, and that's still in print. The other is called Waking Up, and that one's officially out of print, but you can get that through my website.
@@ -2798,7 +2795,7 @@ It's about a ham operator who gets in touch with a dead relative.
 Ah.
 
 [04:28:50] Art Bell:  
-And it's called Frequency, and it's is just coming out into the theaters now, or just about to. And of course, I'm looking forward to it. Are you still an active ham, Doctor?
+And it's called Frequency, and it's just coming out into the theaters now, or just about to. And of course, I'm looking forward to it. Are you still an active ham, Doctor?
 
 [04:29:02] Charles T. Tart:  
 No, I haven't been on the air in 40 years. I'm afraid.
@@ -2828,7 +2825,7 @@ It's really getting wild up there. Well, look,
 Boy, you do great shows. I'll tell you, you do absolutely. You draw it out, Art. I hope your successor can display some of your talent.
 
 [04:29:32] Art Bell:  
-Well, I'm sure he will. I'm hopeful he will, and it's one of those things that doesn't happen overnight. It didn't happen to me overnight, and so everybody out there is going to have to give the band a little time to grow.
+Well, I'm sure he will. I'm hopeful he will, and it's one of those things that doesn't happen overnight. It didn't happen to me overnight, and so everybody out there is going to have to give the man a little time to grow.
 
 [04:29:43] Charles T. Tart:  
 And I'll try and give him some help if he wants it.
