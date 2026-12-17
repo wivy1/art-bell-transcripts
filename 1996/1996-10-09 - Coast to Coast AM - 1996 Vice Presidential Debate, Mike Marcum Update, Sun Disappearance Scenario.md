@@ -39,7 +39,7 @@ When I called you a couple months ago, you just dismissed me.
 [00:21:38] Art Bell:  
 No, I didn't. I was aware of it, and you were simply stating the obvious. I I know that he claimed that. I've watched the speeches, sir. I I saw it when he said it. Oh,
 
-[00:21:49] Unknown Speaker 2:  
+[00:21:49] Caller 1:  
 Okay,
 
 [00:21:50] Art Bell:  
@@ -161,7 +161,7 @@ Yes.
 [00:26:33] Caller 3 (Sharon):  
 I moved here to Tucson almost four years ago from Omaha, Nebraska.
 
-[00:26:38] Unknown Speaker 3:  
+[00:26:38] Unknown Speaker 2:  
 Mm-hmm.
 
 [00:26:39] Caller 3 (Sharon):  
@@ -305,7 +305,7 @@ Yeah. So as the legend goes, he wakes up in a bathtub full of ice with a badly s
 [00:38:47] Caller 5:  
 No. Or a note. What I heard was there was a note saying, "Call nine one one."
 
-[00:38:51] Unknown Speaker 4:  
+[00:38:51] Unknown Speaker 3:  
 Yeah.
 
 [00:38:52] Caller 5:  
@@ -323,13 +323,13 @@ I've got to go, sir. Urban legend.
 [00:39:02] Caller 5:  
 Oh, thank you very much.
 
-[00:39:03] Unknown Speaker 5:  
+[00:39:03] Unknown Speaker 4:  
 Uh huh.
 
 [00:39:04] Art Bell:  
 Yep. Have A good morning.
 
-[00:39:23] Unknown Speaker 6:  
+[00:39:23] Unknown Speaker 5:  
 Bring
 
 [00:39:35] Art Bell:  
@@ -458,7 +458,7 @@ Yes.
 [00:56:33] Caller 8:  
 And this one comes from the the New England Journal of Medicine.
 
-[00:56:36] Unknown Speaker 7:  
+[00:56:36] Unknown Speaker 6:  
 Mm-hmm.
 
 [00:56:38] Caller 8:  
@@ -659,7 +659,7 @@ I did know it was going to happen. I mean, I've been saying it right along.
 [01:03:44] Caller 10 (Radio Free America):  
 This is ridiculous. You know, he's the one to blame for that bill, and these people are getting serious. You well know that, and this this one party scam. If they're working in unison, and you know the guns are exactly like.
 
-[01:03:59] Unknown Speaker 8:  
+[01:03:59] Unknown Speaker 7:  
 Excuse me.
 
 [01:04:00] Art Bell:  
@@ -871,7 +871,7 @@ Yeah, but the one thing that about six six months ago, they were talking about t
 [01:13:06] Art Bell:  
 The latest on the ozone layer, sir. Yes. Is that it is record sized the ozone hole rather? It's about twice the size of Europe.
 
-[01:13:16] Unknown Speaker 9:  
+[01:13:16] Unknown Speaker 8:  
 Well,
 
 [01:13:17] Art Bell:  
@@ -1053,7 +1053,7 @@ Well, he got matching funds.
 [01:21:43] Caller 15:  
 Ah, well, then we should have at least heard him. Then I guess.
 
-[01:21:46] Unknown Speaker 10:  
+[01:21:46] Unknown Speaker 9:  
 See,
 
 [01:21:46] Art Bell:  
@@ -1461,19 +1461,19 @@ Yeah. Well, there you go. What do you think?
 [01:40:36] Caller 20:  
 I'm wondering if it has something to do with black budget stuff. I'm wondering if it has something to do with this human genome thing and testing things and animals and who's messing with this and why.
 
-[01:40:48] Unknown Speaker 11:  
+[01:40:48] Unknown Speaker 10:  
 So
 
 [01:40:48] Art Bell:  
 You think
 
-[01:40:48] Unknown Speaker 11:  
+[01:40:48] Unknown Speaker 10:  
 The government's?
 
 [01:40:49] Caller 20:  
 I'm beginning to think there aren't that we do have one party.
 
-[01:40:51] Unknown Speaker 11:  
+[01:40:51] Unknown Speaker 10:  
 Oh
 
 [01:40:51] Caller 20:  
@@ -1700,7 +1700,7 @@ Hey, I was I was thinking that maybe these these frogs are evolving into the chu
 [01:53:03] Art Bell:  
 Well, you know what you say has actually some value. They're not evolving into chupacabras, but if there are deformed frogs, then why should we not believe there are chupas?
 
-[01:53:17] Unknown Speaker 12:  
+[01:53:17] Unknown Speaker 11:  
 That's right.
 
 [01:53:18] Art Bell:  
@@ -1727,7 +1727,7 @@ God, scared me. Yeah, I'm in Houston, Texas here, and we have a problem here tha
 [01:53:46] Art Bell:  
 Yes, sir.
 
-[01:53:47] Unknown Speaker 13:  
+[01:53:47] Unknown Speaker 12:  
 Now.
 
 [01:53:47] Caller 24:  
@@ -2096,7 +2096,7 @@ Dan Quayle has matured a great deal.
 [02:11:55] Caller 29:  
 Yeah, I think he would have done really good, and not only that, Americans shouldn't be surprised that economy's doing really good and everything like that. That's
 
-[02:12:03] Unknown Speaker 14:  
+[02:12:03] Unknown Speaker 13:  
 Right.
 
 [02:12:03] Caller 29:  
@@ -2180,7 +2180,7 @@ Right.
 [02:16:02] Caller 31 (the Shadow):  
 And so, to me, when I heard that, this only gave more proof to my own belief in creationism.
 
-[02:16:08] Unknown Speaker 15:  
+[02:16:08] Unknown Speaker 14:  
 Well,
 
 [02:16:08] Art Bell:  
@@ -2339,7 +2339,7 @@ Well, okay, I guess this says it pretty well, dear art. The national elections a
 [02:22:07] Caller 33 (Mike):  
 Hello,
 
-[02:22:07] Unknown Speaker 16:  
+[02:22:07] Unknown Speaker 15:  
 David. Hello, Art.
 
 [02:22:07] Art Bell:  
@@ -2459,7 +2459,7 @@ Sorry. Number one, always number one.
 [02:26:43] Caller 34:  
 And then I remembered something that my dad had told me about. Now they live back in Northern Indiana, and if there's ever an expert on fishing, it's my dad.
 
-[02:26:52] Unknown Speaker 17:  
+[02:26:52] Unknown Speaker 16:  
 Mm-hmm.
 
 [02:26:54] Caller 34:  
@@ -2696,7 +2696,7 @@ But when, yeah, later, when I finally got through again. But that's all I wanted
 [02:36:09] Art Bell:  
 Okay, well then, thanks for calling.
 
-[02:36:11] Unknown Speaker 18:  
+[02:36:11] Unknown Speaker 17:  
 Okay,
 
 [02:36:12] Caller 37 (Jeff):  
@@ -2780,7 +2780,7 @@ It's the revenge of the frogs.
 [02:39:35] Caller 39:  
 No, not the revenge of frogs. No, no, no,
 
-[02:39:38] Unknown Speaker 19:  
+[02:39:38] Unknown Speaker 18:  
 No, no.
 
 [02:39:38] Art Bell:  
