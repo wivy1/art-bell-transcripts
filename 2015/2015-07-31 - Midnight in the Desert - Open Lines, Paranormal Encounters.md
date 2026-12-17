@@ -85,7 +85,7 @@ Yeah, I have to go right in here.
 Yes, right in there.
 
 [00:15:32] Caller 1 (Robert):  
-You're looking at me, or am I just on the phone?
+Are you looking at me, or am I just on the phone?
 
 [00:15:35] Art Bell:  
 No, you're just on the phone. I mean, I can see your picture.
@@ -103,7 +103,7 @@ I just sent you an email a couple of days ago about Gap, wonder whether you read
 I don't think I have, so tell me.
 
 [00:15:50] Caller 1 (Robert):  
-Okay. Well, basically I was up there in 1967, and I'd hired a Mini Moke. I don't know if you know them; they're tiny little jeep-like cars. And I was out in the desert. We were going to a place called Eagle Gap, and all of a sudden the car conked out. And I thought, oh, feels like the battery's gone, but couldn't find the battery. I hadn't up the front, not there.
+Okay. Well, basically I was up there in 1967, and I'd hired a Mini Moke. I don't know if you know them; they're tiny little jeep-like cars. And I was out in the desert. We were going to a place called Eagle Gap, and all of a sudden the car conked out. And I thought, oh, feels like the battery's gone, but couldn't find the battery. I've opened up the front, not there.
 
 [00:16:13] Art Bell:  
 So you couldn't find the battery.
@@ -439,7 +439,7 @@ Right.
 And there was, she pointed out that in my headlights there were no footprints at all in the snow. And so we kind of looked in the ditch a little bit, and she refused. My girlfriend refused to call anybody. She thought I was joking.
 
 [00:35:09] Art Bell:  
-So you probably said, "Honey, was something this scary out here? I've really got to stay with you."
+So you probably said, "Honey, with something this scary out here, I've really got to stay with you tonight."
 
 [00:35:16] Caller 3:  
 Well, let's just say that if this woman was trying to warn me from my girlfriend, I should have listened.
@@ -1950,7 +1950,7 @@ All right. It started in a dream. I kept seeing this young girl with long dark h
 All right, you've got your radio on in the background, or your whatever. Gotta have that off.
 
 [01:43:16] Caller 18:  
-I apologize. Anyway, me and my friend were coming home one night from this dance place I used to frequent, and we were getting ready to pass by this church. Now we used to take the side road right before we get to the church, and yeah, this is going to sound really weird, but it was about two o'clock in the morning, and there's this extremely large African American man on a unicycle going down the road.
+I apologize. Anyway, me and my friend were coming home one night from this dance place that we used to frequent, and we were getting ready to pass by this church. Now we used to take the side road right before we get to the church, and yeah, this is going to sound really weird, but it was about two o'clock in the morning, and there's this extremely large African American man on a unicycle going down the road.
 
 After that, we got to the church, and my friend who's sitting next to me asked me if what we were seeing at the church was really there. And what happened to be there was a young girl standing on the front porch of the steps at about two o'clock in the morning. And there's no houses around this place. The place is completely empty.
 
@@ -2185,7 +2185,7 @@ Oh, yes. Well, I do have 5,000 friends on Facebook, but Joy, yes, I know you.
 Yeah. Hi. The only problem I have with listening online is that I can't when I'm on the phone. I can't hear the show.
 
 [01:55:57] Art Bell:  
-When you're on the phone, you can't hear. You- well, no, but we do ship the audio down the line anyway.
+When you're on the phone, you can't hear the show. Well, no, but we do ship the audio down the line anyway.
 
 [01:56:05] Caller 21 (Joy):  
 Anyway, ah, two things I have to share with you. One is my paranormal experience.
