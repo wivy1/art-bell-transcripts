@@ -294,7 +294,7 @@ Yeah, no, that wouldn't have been very good for getting a raise or anything like
 Yeah,
 
 [00:36:54] Albert Taylor:  
-I thought, okay, I don't remember her leg being broken at class, so that's something interesting to remember. And another thing I remember is seeing they it was twin beds, and her husband or somebody was I knew she was married sleeping on the other side of the room in another bed. I guess they'd been married for a long time, but that might be beside the point.
+I thought, okay, I don't remember her leg being broken at class, so that's something interesting to remember. And another thing I remember is seeing they- it was twin beds, and her husband or somebody was, I knew she was married, sleeping on the other side of the room in another bed. I guess they'd been married for a long time, but that might be beside the point.
 
 [00:37:14] Art Bell:  
 Right.
@@ -874,7 +874,7 @@ Well, let me say I don't fault them. I don't think anybody's done anything inten
 Yes,
 
 [01:24:59] Albert Taylor:  
-That's where my robots came in, is because they were capable of recording the same amount, same type of digital or audio tapes or information, and the I was able to collect EVPs with my robots, and they weren't asking any questions. So that told me that this is going on all the time, not necessarily because we have sit have asked a question.
+That's where my robots came in, is because they were capable of recording the same amount, same type of digital or audio tapes or information, and the I was able to collect EVPs with my robots, and they weren't asking any questions. So that told me that this is going on all the time, not necessarily because we have- have asked a question.
 
 [01:25:26] Art Bell:  
 Okay, well now you have to back up again. So you built robots to collect EVPs. Is that the bottom line?
