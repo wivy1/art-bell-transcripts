@@ -1465,10 +1465,7 @@ Yes.
 I had a. I was fascinated when I heard Ed Dames or Dames
 
 [02:00:50] Art Bell:  
-Major Dames,
-
-[02:00:51] Unknown Speaker 6:  
-Yes.
+Major Dames, yes.
 
 [02:00:51] Caller 21 (Patrick):  
 Major Dames. My father was in the or is in the Air Force. He's a major in Okinawa, and I used to ask him about alien crafts at Nellis Air Force Base. That's where he was stationed.
@@ -1480,43 +1477,31 @@ Yes,
 And he would always get mysteriously quiet. And I was wondering if there is still any activity out there because we used to we used to hear things about objects crashing near the Las Vegas, and they would send the Air Force out there. Is there is there still any of that activity going on out there? I was out there about ten years ago. Do you hear anything in the desert?
 
 [02:01:33] Art Bell:  
-That that that's mysterious quiet you just heard. Just
-
-[02:01:36] Unknown Speaker 7:  
-Like
+That's mysterious quiet you just heard.
 
 [02:01:39] Caller 21 (Patrick):  
-My father, yeah.
+Just like my father, yeah.
 
 [02:01:43] Art Bell:  
-You don't honestly think I can talk about this kind of thing, do you? No,
+You don't honestly think I can talk about this kind of thing, do you?
 
 [02:01:46] Caller 21 (Patrick):  
-I understand you're in a compromised position, Art, and I appreciate that.
+No, I understand you're in a compromised position, Art, and I appreciate that.
 
 [02:01:51] Art Bell:  
-Well, I appreciate your understanding, sir. I
+Well, I appreciate your understanding, sir.
 
-[02:01:53] Unknown Speaker 8:  
-Wonder
-
-[02:01:54] Caller 21 (Patrick):  
-When, if you can narrow down when Ed Major Major Dames might be on your program.
+[02:01:53] Caller 21 (Patrick):  
+I wonder when, if you can narrow down when Ed Major Major Dames might be on your program.
 
 [02:01:59] Art Bell:  
 Well, what is today anyway? It's Wednesday night, Thursday. Maybe I'll give him a call tomorrow, and we'll see what comes up.
 
-[02:02:06] Unknown Speaker 9:  
-All
-
 [02:02:06] Caller 21 (Patrick):  
-Right.
+All right.
 
 [02:02:06] Art Bell:  
-All
-
-[02:02:06] Unknown Speaker 9:  
-Right.
+All right.
 
 [02:02:07] Caller 21 (Patrick):  
 Keep up the good work, Art.
@@ -2075,7 +2060,7 @@ Well, I thought that maybe that caller who called from the
 [02:31:12] Art Bell:  
 IRS.
 
-[02:31:12] Unknown Speaker 10:  
+[02:31:12] Unknown Speaker 6:  
 Yes.
 
 [02:31:12] Caller 31:  
@@ -2166,13 +2151,7 @@ How he said, " Oh, I feel so sorry for the Alaskans." Anyway, the nation puts a 
 Charlie doesn't like Alaskans.
 
 [02:36:20] Caller 32 (Rachel):  
-I know,
-
-[02:36:21] Art Bell:  
-But
-
-[02:36:22] Caller 32 (Rachel):  
-He still should show some sympathy.
+I know, but he still should show some sympathy.
 
 [02:36:23] Art Bell:  
 He doesn't like Hawaiians either. Charlie doesn't like most people, actually.
@@ -2181,19 +2160,22 @@ He doesn't like Hawaiians either. Charlie doesn't like most people, actually.
 I think that he feels that us Alaskans and Hawaiians aren't really part of the United States. You know, we're way up here.
 
 [02:36:35] Art Bell:  
-That's that's right. That's right. And because Alaska is generally a conservative place, I think that affects his. Oh yes,
-
-[02:36:44] Unknown Speaker 11:  
-He
+That's that's right. That's right. And because Alaska is generally a conservative place, I think that affects his.
 
 [02:36:44] Caller 32 (Rachel):  
-Being liberal,
+Oh yes, he being liberal,
 
 [02:36:46] Art Bell:  
 Yeah,
 
 [02:36:47] Caller 32 (Rachel):  
-You know the liberals. I do. I just want to say also that one of the worst things about the fire that I feel bad for are the families who don't know if their house is burned down or not because they can't say anything about specific structures.
+You know the liberals.
+
+[02:36:48] Art Bell:  
+I do.
+
+[02:36:49] Caller 32 (Rachel):  
+I just want to say also that one of the worst things about the fire that I feel bad for are the families who don't know if their house is burned down or not because they can't say anything about specific structures.
 
 [02:37:00] Art Bell:  
 That's right.
@@ -2202,16 +2184,13 @@ That's right.
 So I think that the worst part would be waiting.
 
 [02:37:03] Art Bell:  
-Well, that's bad, but being in its path is worse. Yeah,
-
-[02:37:07] Unknown Speaker 12:  
-Is
+Well, that's bad, but being in its path is worse.
 
 [02:37:07] Caller 32 (Rachel):  
-Much
+Yeah, is much worse.
 
 [02:37:08] Art Bell:  
-Worse. I mean, all right, all right. Thank you very much. Sure, it's bad, and when they get going this fast, this out of control, it's really frightening. Really, really frightening. These kinds of fires are. It's like an earthquake. You're helpless in its path. Man is helpless. In its path, and for all the good we can do with firefighting, when nature is really out of control and the conditions are right and the winds are bad, you can't stop it. You just got to get out of its way. West of the Rockies, you're on the air. Hello.
+I mean, all right, all right. Thank you very much. Sure, it's bad, and when they get going this fast, this out of control, it's really frightening. Really, really frightening. These kinds of fires are. It's like an earthquake. You're helpless in its path. Man is helpless. In its path, and for all the good we can do with firefighting, when nature is really out of control and the conditions are right and the winds are bad, you can't stop it. You just got to get out of its way. West of the Rockies, you're on the air. Hello.
 
 [02:37:45] Caller 33 (Ed):  
 Oh, hi, Art. This is Ed in Simlan, California.
@@ -2558,14 +2537,8 @@ Oh my God.
 [02:52:25] Caller 39 (Carl):  
 They had firefighters just arriving at the scene, and I then heard on the radio that the highway was closed. This was 30 seconds after I drove through. Is
 
-[02:52:40] Unknown Speaker 13:  
-So
-
-[02:52:40] Caller 39 (Carl):  
-You're you're
-
-[02:52:41] Art Bell:  
-One of the last people to come through then?
+[02:52:40] Art Bell:  
+So you're one of the last people to come through then?
 
 [02:52:43] Caller 39 (Carl):  
 Apparently so. Is apparently it is burning on the outskirts of the small city of Houston. You could see the smoke coming up from behind car lots and this sort of thing.
