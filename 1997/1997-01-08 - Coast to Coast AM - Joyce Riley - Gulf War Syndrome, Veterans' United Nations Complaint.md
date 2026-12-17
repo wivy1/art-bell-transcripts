@@ -93,7 +93,7 @@ Well, Nation magazine printed a statistic stating that 67 percent of the affecte
 What would the percentage figure be in the general population?
 
 [00:17:15] Joyce Riley:  
-I I couldn't answer, but it certainly be under ten percent.
+I couldn't answer, but it certainly be under 10%.
 
 [00:17:18] Art Bell:  
 All right.
@@ -104,7 +104,7 @@ So we're talking about something that is horrendously high. Now this didn't make
 Now the permethrin and the DEET and the pyridostigmine bromide they that may be a problem, and I don't doubt it. But you see, what we have now are conflicting studies, and which is exactly what the Pentagon wants. This is part of their whole entire plan in the presentation of this, because you have southwestern medical school saying yes, we've got this problem, we found out low level organophosphate poisoning. Then you have the University of Iowa coming forth with their study, which was in conjunction with the CDC, which I knew about at the time because the Gulf War veterans brought me their questionnaires, and I could see immediately what was going on there, and they find no problem. So now we have all these conflicting studies, and meanwhile, who's suffering, the veterans? I must tell you that my phone rang off the hook last night from disgusted, disgruntled, absolutely disillusioned veterans who said, "
 
 [00:18:19] Art Bell:  
-Sure, sure,
+Sure, sure.
 
 [00:18:19] Joyce Riley:  
 I was willing to die for this country, and they they wanted me to make life and death decisions over there. And when I come back here and tell them my lymph nodes are swollen and I have this this horrible pain in my back or my my whatever, they don't believe me on that. Why would they ask me to do things that required levels of national security, but they won't even believe me when I tell they I tell them I can't walk, and they give them some weak excuse. This is what I've actually heard: is that this one young man was told we did a psych eval on you and we found out you're really a latent homosexual. And if you would just admit it, you could walk. Well, the wife of that man went for the doctor's jugular. She was so mad, and she said, "How dare you say that to my husband, who was willing to die for this country?"
@@ -130,7 +130,7 @@ Well, there, yeah, but there's a lot of military doctors, Joyce. They're about t
 Some of them are. Some of the VA doctors also are. Now, here's where I think the real issue is more the VA doctors now than the military doctors.
 
 [00:24:53] Art Bell:  
-I understand because about eighty percent are now out.
+I understand because about 80% are now out.
 
 [00:24:58] Joyce Riley:  
 Correct. In fact, it's. I think it's up around six hundred thousand out of the seven hundred thousand are out now. So what we need to look at are the VA doctors. Now, I got a phone call from one of those today, and and Dr. Leisure said that I could use her name, and she said that she cannot believe the incorrect information that came out in the studies today. She is appalled by that. She has gone on record to say that this is a communicable illness. I received several letters from her on VA letterhead, and in fact, I just received one from her, and she said that you may tell people that there is one doctor in Hershey, Pennsylvania, who is attempting to get the word out. But she has been threatened with firing, just as Dr. Baumzweiger was fired or told he can no longer treat Gulf War veterans at the Los Angeles VA. So any physician so far that has talked about this within the military or within the VA system has been reprimanded. We don't have any system of redress right now where they can be heard, and that's the sad part. So what you're hearing is really government study information, government information, and those people that are coming out are are being chastised.
@@ -197,7 +197,7 @@ All right. If you took that, though, that much of the envelope gene of AIDS, and
 [00:35:08] Joyce Riley:  
 Well, what you do is you combine it with mycoplasma, and when you combine it with mycoplasma, then, that's my understanding. You get Mycoplasma incognitus, and what you get then is a disease that mimics the AIDS virus. It mimics it in many, many different ways. For instance, you first get the night sweats, the lymph node swelling, the rash, headache, inability to eat, nausea, and then it goes on to different other problems. But you see, this is where the person usually goes to the doctor and says, "I've got this horrible chronic fatigue, this horrible rash, I can't function, I don't feel well." And the doctor says, "Wow, I need to test you for AIDS." It happens universally.
 
-[00:35:51] Unknown Speaker 1:  
+[00:35:51] Art Bell:  
 Right.
 
 [00:35:51] Joyce Riley:  
@@ -215,11 +215,8 @@ And there is a test.
 [00:36:17] Joyce Riley:  
 That's correct.
 
-[00:36:18] Art Bell:  
-There's
-
-[00:36:19] Joyce Riley:  
-Only a couple of places that that can be done. One of them is at a lab called the Immunosciences Lab in Los Angeles. The other place is by Dr. Garth Nicolson. It's a very specific test, and it is not done obviously because mycoplasma is essentially a an agent that is not used in this country, is not seen in this country. At least it was until the Gulf War, pretty much. now, Dr. Vojdani at the Immunosciences Lab has agreed to do this test, and is doing it for Gulf War veterans. So this, by the way, though, is what the Associated Press recently came out with the announcement, via Dr. Nicolson and via Dr. Representative Norm Dicks of Washington State, in which Representative Dicks wanted to know why haven't I heard about this information on the mycoplasma? Why are we this far after the war and we don't know about this? And Representative Dicks did call me personally and ask me why he hadn't heard about what we were talking about. I told him the information's been out there. We have been trying to get it out. It's been provided to Congress, Dr. Nicolson has provided it to the Pentagon, but it was going nowhere. So he called a news conference on the 23rd of December, and it hit the newspapers. The reason I think that it did was because Norm Dicks called in the Pentagon and said, "Let's look at this thing." Now, Norm Dicks sits on the Appropriations Committee over the Pentagon, and I think that is probably why the Pentagon listened to him. Be that as it may, we want it looked at. Now, right now, we're doing independent testing on Gulf War veterans. Dr. Nicolson has been doing it for three years on his own dime, and he was recently told by the MD Anderson Cancer Center, "Stop doing research on Gulf War veterans." He refused to do it. They terminated him, and he went to California. I shouldn't say terminated for whatever reason he left at that point. He was a tenured professor. Right. He went to California, where he is now setting up his own laboratory there to do it to do the test and the research on Gulf War veterans.
+[00:36:18] Joyce Riley:  
+There's only a couple of places that that can be done. One of them is at a lab called the Immunosciences Lab in Los Angeles. The other place is by Dr. Garth Nicolson. It's a very specific test, and it is not done obviously because mycoplasma is essentially a an agent that is not used in this country, is not seen in this country. At least it was until the Gulf War, pretty much. now, Dr. Vojdani at the Immunosciences Lab has agreed to do this test, and is doing it for Gulf War veterans. So this, by the way, though, is what the Associated Press recently came out with the announcement, via Dr. Nicolson and via Dr. Representative Norm Dicks of Washington State, in which Representative Dicks wanted to know why haven't I heard about this information on the mycoplasma? Why are we this far after the war and we don't know about this? And Representative Dicks did call me personally and ask me why he hadn't heard about what we were talking about. I told him the information's been out there. We have been trying to get it out. It's been provided to Congress, Dr. Nicolson has provided it to the Pentagon, but it was going nowhere. So he called a news conference on the 23rd of December, and it hit the newspapers. The reason I think that it did was because Norm Dicks called in the Pentagon and said, "Let's look at this thing." Now, Norm Dicks sits on the Appropriations Committee over the Pentagon, and I think that is probably why the Pentagon listened to him. Be that as it may, we want it looked at. Now, right now, we're doing independent testing on Gulf War veterans. Dr. Nicolson has been doing it for three years on his own dime, and he was recently told by the MD Anderson Cancer Center, "Stop doing research on Gulf War veterans." He refused to do it. They terminated him, and he went to California. I shouldn't say terminated for whatever reason he left at that point. He was a tenured professor. Right. He went to California, where he is now setting up his own laboratory there to do it to do the test and the research on Gulf War veterans.
 
 [00:38:28] Art Bell:  
 All right. Another question for you: AIDS patients have been known to generate for the rest of the population all kinds of bronchial conditions and so forth that cannot be treated with traditional antibiotics. Is it possible that because of the AIDS connection, of the AIDS envelope gene, that what we have here is something from the Gulf War that some AIDS patients caught and then began infecting other people with.
@@ -228,7 +225,7 @@ All right. Another question for you: AIDS patients have been known to generate f
 I don't think that's plausible. I don't think it's probable. I mean, anything is possible, but I think that there were too many people that got mycoplasma pneumonia very shortly during the war or after the war. For instance, I myself was sick within six months after the war. So we're talking about a pretty fast evolution of the disease. I can't answer that question. I don't know about all the possibilities that could exist, but we're seeing about fifty percent of the Gulf War veterans now positive for mycoplasma incognitus.
 
 [00:39:36] Art Bell:  
-Fifty percent.
+50%.
 
 [00:39:37] Joyce Riley:  
 That's correct. So this is where we have to say, wait a minute. We've got a very strong case here.
@@ -267,12 +264,12 @@ That's correct. Because it was a UN action, which I wasn't even aware of at the 
 Yikes!
 
 [00:44:49] Joyce Riley:  
-So they have made the decision to go to this level of activity, and the individuals that I'm talking about, or the group that I'm talking about, is a group called the Operation Desert Shield Desert Shield, Desert Storm Association with Vic Silvester in Odessa, Texas, who has been a leader in this area for a long time, and what they did was file a complaint with the United Nations on December third or fourth of nineteen ninety-six.
+So they have made the decision to go to this level of activity, and the individuals that I'm talking about, or the group that I'm talking about, is a group called the Operation Desert Shield/Desert Storm Association with Vic Sylvester in Odessa, Texas, who has been a leader in this area for a long time, and what they did was file a complaint with the United Nations on December 3rd or 4th of 1996.
 
 I'm just going to read you. They've made some incredible allegations here.
 
 [00:45:20] Art Bell:  
-All right,
+All right.
 
 [00:45:21] Joyce Riley:  
 Sir. It is with great distress that I have to inform you that, in our considered opinion, the United States Department of Defense and its personnel, the Department of Veterans Affairs and its personnel, now stand in violation of that charter, in violation of the Nuremberg Code, the Declaration of Helsinki, and in the detriment and in detriment to the common interest and concerns of the United Nations Veterans Community. Now, pursuant to this United States own staff report dated December 8, 1994, prepared for the Committee of Veterans Affairs, the United States Department of Defense was found to have done the following. This is in a government report. A. They have intentionally exposed military personnel to potentially dangerous substances, often in secret. B. Repeatedly failed to comply with required ethical standards when using human subjects in military research during war or threat of war. C. The United States Department of Defense, the DoD Department of Affairs, have repeatedly failed to provide information and medical follow-up of those who participated in military research or who were ordered to take investigational drugs. D. The United States Department of Defense has demonstrated a pattern of misrepresenting the danger of various military exposures that continue today. Now, with that, they have stated that the United States veterans community believes, or the United Nations veterans community believes, that this evidence indicates a pattern of crimes against humanity and potential war crime activity by members of the administration of the DOD and the Veterans Affairs and the CIA. So, what they are essentially saying is that they want, and they filed this with the UN to ask for a investigation into all personnel within the CIA, the Department of Defense, and the Department of Veterans Affairs, and literally they want every person looked at. In fact, those Gulf War veterans who had physicians that would not treat, who continued to make them believe they were a psychiatric patient, et cetera, they want every person evaluated.
@@ -376,7 +373,7 @@ Yeah, I know. Actually, there was a story about some UN guys who drilled a hole.
 Wow, that sounds like a government employee to me that would do that. Yeah,
 
 [00:57:57] Art Bell:  
-All right, we've we've got calls. Oh, there is one more thing. After you were on, I think the last time, you told us about a U.S. Code Chapter fifty, I think it was.
+All right, we've got calls. Oh, there is one more thing. After you were on, I think the last time, you told us about a U.S. Code Chapter 50, I think it was.
 
 [00:58:10] Joyce Riley:  
 Correct.
@@ -400,7 +397,13 @@ I know.
 It was the topic.
 
 [00:59:12] Art Bell:  
-Well, that's it was true. That's right. And people were astounded.
+Well, that's- it was true.
+
+[00:59:14] Joyce Riley:  
+That's right.
+
+[00:59:14] Art Bell:  
+And people were astounded.
 
 [00:59:16] Joyce Riley:  
 And you were the first one. Now, why is it that some nurse from Missouri City, Texas, has to spend her life savings trying to tell the world what is going on? Now, I don't mind doing it, but surely there are people a lot smarter than I am out there that should have discovered this, should have voted against it, and should have told USA Today or CNN what was going on. There is an agenda out there to keep information from us. Now, one of the things that I hope that you understand that I have been doing is I am providing you documentation. I don't bring you anything I can't support.
@@ -421,7 +424,7 @@ Oh, absolutely not. But one gets labeled that you are too eccentric because you'
 How big? How big are your files now? How many Gulf War vets claiming illness have you talked to?
 
 [01:02:29] Joyce Riley:  
-Oh, in the thousands. I don't know. I've talked to so many. I mean, I I couldn't tell you. I I must get. I get over a hundred phone calls a day.
+Oh, in the thousands. I don't know. I've talked to so many. I mean, I couldn't tell you. I must get- I get over 100 phone calls a day.
 
 [01:02:40] Art Bell:  
 All right, Joyce, hold on. We're at the bottom of the hour. We will be back with Joyce Riley in a moment, and I have just one other question. Then we'll go to the phones. I do wonder what exactly might the government experiment on us civilians with? We'll be right back.
@@ -433,7 +436,7 @@ Back now to Joyce Riley in Houston, Texas. Joyce, just a little bit of speculati
 Well, we already know that they have experimented with different types of viruses and bacteria. That's pretty well documented. That information has been put into some actual government documents that we've been able to obtain. And the concern is, is why are they doing this?
 
 [01:05:12] Art Bell:  
-Yeah,
+Yeah.
 
 [01:05:13] Joyce Riley:  
 Yeah. If they want to see how a disease affects a certain population. You know, one of them was done at an airport to see how far it would transfer. I mean, the kinds of you know within the people within the airport. These kinds of experiments, I think, are violation of our our human rights.
@@ -445,7 +448,7 @@ I should say.
 Absolutely, it's been going on for so long. I cannot tell you the number. Well, I wish I could. I've got an example here of the CIA experiments that have gone on in this country, and it would just depress you totally. It lists, of course, we know about MK Ultra and MK Naomi, the biological warfare testing, Operation White Coat, which was the Seventh Day Adventist testing, and all of these things have been done without our knowledge. In fact, I've even got some information on MK Ultra that said that they protected the researchers because they didn't want to divulge their confidentiality or release their, you know, it was against their rights to divulge their confidentiality. Nothing was mentioned about, of course, the 55 schools and the, you know, on and on that were experimented upon. There are some testing areas where they're saying they're testing biological type agents for forests, for deforestation, for water, and really we don't know. We don't know, but there's large epidemics of things like in Incline Village, Nevada, where they had huge outbreaks of chronic fatigue. Why? And is that mycoplasma based? We're going to find out. So those are the ones that I can think of offhand.
 
 [01:06:43] Art Bell:  
-I I don't know what to say to that. Anyway, we'll be right back.
+I don't know what to say to that. Anyway, we'll be right back.
 
 [01:07:06] Art Bell:  
 I've got a fax here that says, "At the end of the Gulf War, Saddam Hussein boasted to his own people that he had won the war. Considering the sickness in our military, now here, could he, in effect, have been right?"
@@ -459,7 +462,7 @@ All right, now here's one more for you. The open-air bombing of Iraq of chemical
 [01:09:08] Joyce Riley:  
 Excellent point. I think we need to look at the fact that first of all we sold them the stuff, then we went over and decided to bomb it out of there.
 
-[01:09:14] Unknown Speaker 2:  
+[01:09:14] Art Bell:  
 Yeah.
 
 [01:09:14] Joyce Riley:  
@@ -498,7 +501,7 @@ Don't ask again. I mean, that's incredible. No, no thought of G. We knew he had 
 Well, the way things are going right now, maybe with this Chapter 50 thing, to find out whether it's really true, they will blow up some U.S. munitions depot somewhere near some city. See what happens.
 
 [01:12:53] Joyce Riley:  
-That that makes too much sense. You know that, don't you?
+That makes too much sense. You know that, don't you?
 
 [01:12:57] Art Bell:  
 Well, in trying to figure out what happened to Flight 800, they're going to blow up a 747.
@@ -534,10 +537,10 @@ I'd sure like to talk to you, please.
 Yeah, well, I'm here in Houston by coincidence.
 
 [01:15:53] Joyce Riley:  
-Oh, wonderful,
+Oh, wonderful, wonderful.
 
 [01:15:54] Caller 1:  
-Wonderful. If you got a number, if you could put it out at the end of the show or something.
+If you got a number, if you could put it out at the end of the show or something.
 
 [01:15:57] Joyce Riley:  
 Sure, let me give it right now.
@@ -552,19 +555,19 @@ And the documentation to support it.
 And the documentation to support it.
 
 [01:16:21] Joyce Riley:  
-So in the cover up.
+And the cover-up.
 
 [01:16:22] Art Bell:  
-Are you beginning to get more press inquiries?
+And are you beginning to get more press inquiries?
 
 [01:16:24] Joyce Riley:  
 Yes, yes. In fact, I just came back from Odessa, Texas, where I met with the German 60 Minutes people who are doing a full-blown story on this in Germany. You know the Germans did not provide any troops during the during the war, and by the way, they had vehicles like you cannot imagine that were in. They did provide vehicles though, and they did not take one of their vehicles back. They left them all in the sand over there. Thought that was kind of interesting.
 
 [01:16:53] Art Bell:  
-It is wild card line. You're on the air with Joyce Riley. Hi. Hello. Oh,
+It is wild card line. You're on the air with Joyce Riley. Hi. Hello.
 
 [01:16:59] Caller 2:  
-Hello.
+Oh, hello.
 
 [01:16:59] Art Bell:  
 Yes, hi.
@@ -585,10 +588,10 @@ Joyce, war is never going to be the same, is it?
 Oh, I think war has changed forever. I think that's why they're decreasing the amount of ammunition that they're using in the military and artillery and armaments because it is going to be a war of viruses and bacteria from now on.
 
 [01:18:28] Art Bell:  
-East of the Rockies, you're on the air with Joyce Riley.
+East of the Rockies, you're on the air with Joyce Riley. Hi.
 
 [01:18:31] Caller 3:  
-Hi. Hi. I'm an nurse in an emergency room, and I've seen a couple people. I work in a civilian hospital.
+Hi. I'm a nurse in an emergency room, and I've seen a couple people. I work in a civilian hospital.
 
 [01:18:38] Art Bell:  
 Where are you? What part of the country?
@@ -612,10 +615,10 @@ Yes, and I think she's very right in what she's saying. I agree with that. I bel
 Great. West of the Rockies. You're on the air with Joyce Riley. Hello.
 
 [01:20:19] Caller 4:  
-Hi. Hi.
+Hi.
 
 [01:20:20] Art Bell:  
-Where are you?
+Hi, where are you?
 
 [01:20:21] Caller 4:  
 I'm calling from Los Angeles.
@@ -654,10 +657,10 @@ Boris Yeltsin looks as though he's back in the hospital has pneumonia, and we'll
 
 There have been around the world suddenly, I am becoming aware because of all of the messages that I'm getting. There's been an explosion, not just of UFO sightings, but of apparitions, locutions, heavenly signs, weeping statues-they're all over the place. Suddenly, why? Why are we suddenly being flooded with these extraordinary signs and graces? Why is Mary appearing all over the world? What's going on? Do you see any connection between the rash of supposed UFO sightings, abductions, and all the rest of it, and the religious sightings? Is it Millennium Madness, as some would say, or is something real going on? What do you conclude? I've done a very great deal of thinking about this, and I'm going to do more than just think about it.
 
-By the way, here's an interesting newspaper headline: Study finds fish sex mutation. Egg protein levels high in Mississippi's male carp. The carp in the Mississippi are beginning to mutate. Now, that's kind of interesting because Lake Mead has a very similar problem. What in the world? Where with the world is going on out there? All right, folks, open lines. Anything you want to talk about? Fair game. Here we go. West of the Rockies, you're on the air.
+By the way, here's an interesting newspaper headline: Study finds fish sex mutation. Egg protein levels high in Mississippi's male carp. The carp in the Mississippi are beginning to mutate. Now, that's kind of interesting because Lake Mead has a very similar problem. What in the world? Where with the world is going on out there? All right, folks, open lines. Anything you want to talk about? Fair game. Here we go. West of the Rockies, you're on the air. Hi.
 
 [01:28:43] Caller 5 (Skip):  
-Hi. Hi, Art. Hello. Hey, enjoying the show as usual.
+Hi, Art. Hello. Hey, enjoying the show as usual.
 
 [01:28:47] Art Bell:  
 Good. Where are you?
@@ -669,7 +672,7 @@ Ah, I'm Skip out in Coalinga, in California.
 Yes, sir.
 
 [01:28:52] Caller 5 (Skip):  
-Shaken, baked land. Now your musings on what's going on with all the oddball stuff in the world. I think it's not so much to do with millennia, but the fact that there's a damn many of us, and we're getting crowded. Like Heinlein said, when you put too many rats in a too small a cage,
+Shake and bake land. Now your musings on what's going on with all the oddball stuff in the world. I think it's not so much to do with millennia, but the fact that there's a damn many of us, and we're getting crowded. Like Heinlein said, when you put too many rats in too small a cage,
 
 [01:29:13] Art Bell:  
 Yep.
@@ -678,10 +681,10 @@ Yep.
 They start eating each other, and man is the only animal that voluntarily does that to himself. You know, I don't know. I think it would be interesting if some of these things came to pass. It would probably make the world a lot more interesting. But my own take on it is that I figure that we'll probably just continue to see promises of things happening and nothing happening.
 
 [01:29:42] Art Bell:  
-Well, that would be all right too, in view of some of the promises. And by the way, while we're on that subject, somebody called and said, "Well, where is Ed Dames? We haven't heard from Ed Dames. Let me tell you and catch you up on what's going on there." I got a telephone answering machine message from Ed Dames yesterday. He was calling from some point undisclosed outside the U.S. Working on some, he said, big project. He gave some warnings about dams breaking, rather non-specific. He said he would be back in about two weeks, so my guess is, about a week and a half or two weeks from now, we will hear from Ed Dames. Or, if from wherever Ed Dames is now, he would like to contact us, we would put him on the air. But he indicated about two weeks, and that he was not in the country. So there you go. Wildcard line, you're on the air.
+Well, that would be all right too, in view of some of the promises. And by the way, while we're on that subject, somebody called and said, "Well, where is Ed Dames? We haven't heard from Ed Dames." Let me tell you and catch you up on what's going on there. I got a telephone answering machine message from Ed Dames yesterday. He was calling from some point undisclosed outside the U.S. Working on some, he said, big project. He gave some warnings about dams breaking, rather non-specific. He said he would be back in about two weeks, so my guess is, about a week and a half or two weeks from now, we will hear from Ed Dames. Or, if from wherever Ed Dames is now, he would like to contact us, we would put him on the air. But he indicated about two weeks, and that he was not in the country. So there you go. Wildcard line, you're on the air.
 
 [01:30:52] Caller 6 (Dave):  
-Yeah, hi, Art. Hello. This is Dave from St. Louis, Missouri. Here.
+Yeah, hi, Art. Hello. This is Dave from St. Louis, Missouri here.
 
 [01:30:57] Art Bell:  
 Yes, sir.
@@ -762,7 +765,7 @@ I don't think I did.
 Oh, okay. Say, listen, if I send two faxes and a cover, would that get through?
 
 [01:32:42] Art Bell:  
-It might, but I I don't recommend sending cover sheets. They are useless wastes of paper.
+It might, but I don't recommend sending cover sheets. They are useless wastes of paper.
 
 [01:32:48] Caller 6 (Dave):  
 Yeah.
@@ -786,13 +789,13 @@ So why, whoever started cover sheets should be shot.
 I think the guy down at Kinko's.
 
 [01:33:03] Art Bell:  
-Yeah, somebody at Kinko's. Yeah,
+Yeah, somebody at Kinko's. Yeah, that's right.
 
 [01:33:06] Caller 6 (Dave):  
-That's right. Yeah. Okay, Art. Thanks a lot.
+Yeah. Okay, Art. Thanks a lot.
 
 [01:33:07] Art Bell:  
-Thank you. Take care. Yeah, if you if you can avoid a cover sheet, avoid it. It's a totally useless piece of paper. Just send the message. First time cover. First time cover. First time caller line. You're on the air. Hi.
+Thank you. Take care. Yeah, if you can avoid a cover sheet, avoid it. It's a totally useless piece of paper. Just send the message. First time cover- First time caller line. You're on the air. Hi.
 
 [01:33:25] Caller 7 (Barbara):  
 Yes. This is Barbara from Hawaii.
@@ -825,7 +828,7 @@ Right, right. You have your whole circle, and influential, creeping in, infiltra
 Well, yes. All right. Thank you. That too has been going on through many administrations. I do not think Bill Clinton is a Nazi fascist, nor do I think was George Bush. However, we well know that our government does all kinds of things and has done all kinds of things that most Americans would have thought to be totally, completely, utterly unthinkable. My God, to experiment on children, pregnant women, that sort of thing. People don't talk about it a lot because it's almost beyond the pale, not almost is beyond the pale, and they don't want to believe that of their own government. I have come to see very little difference between administrations at the top. How much real difference is there between George Bush and Bill Clinton? Barely any that I can delineate, and I mean barely any. First time caller line, you're on the air.
 
 [01:36:31] Caller 8 (Gary):  
-Oh hi. Hi. You you haven't talked about the this is Gary from Tanana.
+Oh, hi. Hi. You haven't talked about the- this is Gary from Tanana.
 
 [01:36:38] Art Bell:  
 Ah yes, Gary.
@@ -879,7 +882,7 @@ I think it's the greatest thing there is, really.
 It is different.
 
 [01:38:23] Caller 9:  
-Yeah, and it covers so many things. What I'd like to talk about right now is I was watching the show on CNN, and Janet Reno and all her lackeys was there, and they were talking real bad about the the government crackdown on California and Arizona.
+Yeah, and it covers so many things. What I'd like to talk about right now is I was watching the show on CNN, and Janet Reno and all her lackeys was there, and they were talking real bad about the government crackdown on California and Arizona.
 
 [01:38:45] Art Bell:  
 Oh yes.
@@ -891,10 +894,10 @@ Because they voted.
 Yes.
 
 [01:38:47] Caller 9:  
-You know, and and brought up you know a bunch of stuff about it, and I mean they were saying that it's just wrong, and it's not just wrong. I mean, people voted it in, and if I mean, your your most fundamental right in this country is to vote. And if if they just come in, and they say, well, we're the government, and we can pretty much do whatever we want, and we can just you know come in and say, well, it's a it's a law, it's a federal law, and you can't do it. But these people, these people in
+You know, and brought up you know a bunch of stuff about it, and I mean they were saying that it's just wrong, and it's not just wrong. I mean, people voted it in, and if I mean, your most fundamental right in this country is to vote. And if they just come in, and they say, well, we're the government, and we can pretty much do whatever we want, and we can just you know come in and say, well, it's a law, it's a federal law, and you can't do it. But these people, these people in Carol, Arizona.
 
 [01:39:27] Art Bell:  
-Carol, Arizona. What they said was, what they said was, sir, that the people in California and Arizona, when they voted for this medicinal marijuana use, were asleep at the switch. It is arrogant. It's hypocritical, and it is a shame that the government did not sit back for a little while, think about this, and perhaps use that as a way to begin to consider a change nationally in the way we treat marijuana with respect to other illicit drugs. No, no, they're not going to do that. They're going to take the McCaffrey hardline military position that we got to get them. Not only do they have to say no, but if they don't, they're going to jail. West of the Rockies, you're on the air. Hi.
+What they said was, what they said was, sir, that the people in California and Arizona, when they voted for this medicinal marijuana use, were asleep at the switch. It is arrogant. It's hypocritical, and it is a shame that the government did not sit back for a little while, think about this, and perhaps use that as a way to begin to consider a change nationally in the way we treat marijuana with respect to other illicit drugs. No, no, they're not going to do that. They're going to take the McCaffrey hardline military position that we got to get them. Not only do they have to say no, but if they don't, they're going to jail. West of the Rockies, you're on the air. Hi.
 
 [01:40:22] Caller 10:  
 Hi. How are you?
@@ -909,13 +912,13 @@ I wanted to make some comments. Is this Art Bell?
 Yes.
 
 [01:40:28] Caller 10:  
-Okay, Art. And first of all, there is a very big difference between Bush and Clinton. First of all, I want to take everybody back to about 1989, 1990. First of all, we realized metaphysically and spiritually. Now, I need everyone to get up on a little bit higher level that there was this unequilibrium, balance in the life universe. We realized the line no longer ran through the earth through the twelve and the six; it had backslid. Then, because of man's pollution, and I just felt like personally, my self-defense mechanisms went off as an international spiritual visionary. All right, fine. That,
+Okay, Art. And first of all, there is a very big difference between Bush and Clinton. First of all, I want to take everybody back to about 1989, 1990. First of all, we realized metaphysically and spiritually. Now, I need everyone to get up on a little bit higher level that there was this unequilibrium balance in the life universe. We realized the line no longer ran through the earth through the 12 and the 6; it had backslid. Then, because of man's pollution, and I just felt like personally, my self-defense mechanisms went off as an international spiritual visionary. All right, fine. That-
 
 [01:41:07] Art Bell:  
 Sir, hold it. What? What are the differences between George Bush and Bill Clinton?
 
 [01:41:12] Caller 10:  
-Well, we were going too fast. We were overlooking one of the most important things of all existence of life, that there was this crack in the earth, this equilibrium balance.
+Well, we were going too fast. We were overlooking one of the most important things of all existence of life, that there was this crack in the earth, this unequilibrium balance.
 
 [01:41:21] Art Bell:  
 All right, all right. What is the difference, sir? What is it? What is the difference? What is the difference between the way George Bush reacted to your crack in the earth and Bill Clinton has?
@@ -927,16 +930,16 @@ Okay, well, not so much a crack in the earth, but an unequilibrium balance.
 I'm using your words.
 
 [01:41:34] Caller 10:  
-Okay, an unequilibrium balance, a line that is no longer through the twelve and the six, but backsliding like a clock.
+Okay, an unequilibrium balance, a line that is no longer through the 12 and the 6, but backsliding like a clock, okay?
 
 [01:41:43] Art Bell:  
-Okay, you know, I don't know what the hell you're talking about. I have no idea what you're talking about.
+You know, I don't know what the hell you're talking about. I have no idea what you're talking about.
 
 [01:41:45] Caller 10:  
-When we got Clinton, we got to slow down. We got to take things a little slower. Bush and all the Republicans and everybody would have just gone so fast and so forward that we would have overlooked this. Then Saddam Hussein come along and let the fires burn in Kuwait for 48 days and nights, which made the unequilibrium balance even get worse. So now Mother Nature is vomiting during five days of a full moon, and everybody's wondering why all these disruptions are in the life universe. This was a crime against humanity. If if we would have continued to go Republican, we probably would be in worse shape than we are now. Because we were able to go Democratic and take things slower, catch our breath, and look around a little bit, which is still the unequilibrium bounces again being overseen.
+When we got Clinton, we got to slow down. We got to take things a little slower. Bush and all the Republicans and everybody would have just gone so fast and so forward that we would have overlooked this. Then Saddam Hussein come along and let the fires burn in Kuwait for 48 days and nights, which made the unequilibrium balance even get worse. So now Mother Nature is vomiting during five days of a full moon, and everybody's wondering why all these disruptions are in the life universe. This was a crime against humanity. If we would have continued to go Republican, we probably would be in worse shape than we are now. Because we were able to go Democratic and take things slower, catch our breath, and look around a little bit, which is still the unequilibrium balance is again being overseen.
 
 [01:42:25] Art Bell:  
-Sir.
+Sir?
 
 [01:42:26] Caller 10:  
 Yes.
@@ -954,7 +957,7 @@ Hi. Oh, how nice to hear you. This is Ann in Chicago.
 Hi, Ann.
 
 [01:44:35] Caller 11 (Ann):  
-I just received a call, and I'm thrilled you're on the you're on the air out here now. I've been desperately here you for a year and a half from Portland, Oregon, when I had to move back for family. In any case, I wanted to ask you. You were mentioning all week that you had were in talk with Joyce, and that she had information on the First Lady.
+I just received a call, and I'm thrilled you're on the air out here now. I've been desperate to hear you for about a year and a half from Portland, Oregon, when I had to move back for family. In any case, I wanted to ask you. You were mentioning all week that you had- were talking with Joyce, and that she had information on the First Lady.
 
 [01:44:53] Art Bell:  
 That's right. And I reviewed that with Joyce earlier in the day.
@@ -966,16 +969,16 @@ Huh. This is information being developed by an attorney, not by Joyce. And I am 
 Okay. Well, thanks, love. Stay on the air. We need you. Okay. Okay.
 
 [01:45:22] Art Bell:  
-Thank you, Chicago. West of the Rockies. You're on the air.
+Thank you, Chicago. West of the Rockies, you're on the air. Hi.
 
 [01:45:26] Caller 12 (PJ):  
-Hi. Hi, Art. It's PJ from Canyon Country.
+Hi, Art. It's PJ from Canyon Country.
 
 [01:45:29] Art Bell:  
 Yes, sir. Turn your radio off, please.
 
 [01:45:32] Caller 12 (PJ):  
-Sorry, I pushed the button by mistake. One thing I like to bring up-it's I've been noticing about the quickening. It seems like every generation, I think ten years or so, every generation youth or or people tend to be soft. I mean, they can't take things as much. They, you know, even in aspects of like the NFL or any any aspect of life, you know, you can't tackle the quarterback as hard. You can't, you can't, you know, different rules for different people. It's just not, just not the same. I wonder if every generation going back until like biblical times has gotten softer from the previous generation.
+Sorry, I pushed the button by mistake. One thing I like to bring up- it's- I've been noticing about the quickening. It seems like every generation, I think 10 years or so, every generation of youth or people tend to be soft. I mean, they can't take things as much. They, you know, even in aspects of like the NFL or any any aspect of life, you know, you can't tackle the quarterback as hard. You can't, you can't, you know, different rules for different people. It's just not, just not the same. I wonder if every generation going back until like biblical times has gotten softer from the previous generation.
 
 [01:46:17] Art Bell:  
 We have become progressively softer, sir, since World War II. We are now to the point where if we had a full national need to defend our country, more people than not would turn away. We're at the point where, if there was a depression at the level of the Great Depression, the suicides now would make the suicides then look like nothing. We are soft. There's no question.
@@ -993,7 +996,7 @@ I agree.
 I appreciate the call, sir. Bye. He's exactly correct. We have softened, of course. Do you honestly think that the gimme generation today, and I include not just Generation X, but to a large degree my own generation, if it really, really came down to sacrifice, do you think they would sacrifice? Well, I don't think so.
 
 [01:48:03] Art Bell:  
-Time caller line, you're on the air.
+First time caller line, you're on the air.
 
 [01:48:06] Caller 13 (Tom):  
 Ah, yes, sir.
@@ -1014,7 +1017,7 @@ Des Moines, Iowa. My name's Tom.
 Okay. Hi, Tom.
 
 [01:48:16] Caller 13 (Tom):  
-This is the only program you'll ever hear me say dittoes on. I'm very salute your free thinking and you know your open mind.
+This is the only program you'll ever hear me say dittoes on. I'm very- I salute your free thinking and, you know, your open mind.
 
 [01:48:22] Art Bell:  
 Thank you.
@@ -1068,7 +1071,7 @@ Yes, and the Lower Congo region also is rumored to have remnants of a population
 I sure would like to see one.
 
 [01:51:27] Caller 14 (Stu):  
-Yeah, but of course the scientific community would fight to the nail against any such facts being presented, because I've maintained for years that science is a religion, and the high priests of that religion, frankly, don't want to have egg on their face
+Yeah, but of course the scientific community would fight tooth and nail against any such facts being presented, because I've maintained for years that science is a religion, and the high priests of that religion, frankly, don't want to have egg on their face.
 
 [01:51:47] Art Bell:  
 Or dinosaur poop.
@@ -1092,16 +1095,16 @@ Yeah, this is Dale and Reddy.
 Hi, Dale.
 
 [01:52:28] Caller 15 (Dale):  
-And I was listening program tonight, and I got to thinking about Wayne Green's May of '96 article on the bioelectrifier.
+And I was listening to your program tonight, and I got to thinking about Wayne Green's May of '96 article on the bioelectrifier.
 
 [01:52:36] Art Bell:  
 Yes, we're going to have Wayne Green on again soon.
 
 [01:52:39] Caller 15 (Dale):  
-Wonderful. I I've built. I'm working on number eleven. I sit here at night and build them for you. Build them for people.
+Wonderful. I've built- I'm working on number 11. I sit here at night and build them for you. Build them for people.
 
 [01:52:44] Art Bell:  
-Oh, you do.
+Oh, you do?
 
 [01:52:45] Caller 15 (Dale):  
 Oh yeah.
@@ -1116,7 +1119,13 @@ I can't give you a definitive answer. One lady's got an abscess and a malum pois
 Right?
 
 [01:53:02] Caller 15 (Dale):  
-And he said that he had a definite improvement the next day. He'd been down for four days in a row. And so I think that that's an alternative the vets might look at because I don't think the government is going to give us any relief on this. I really don't, and I don't feel it's our government anymore. It's went away. Well, it's not the same. No, it's not. Unfortunately, and so anyway, this is Dale, and also known as Rocco.
+And he said that he had a definite improvement the next day. He'd been down for four days in a row. And so I think that that's an alternative the vets might look at because I don't think the government is going to give us any relief on this. I really don't, and I don't feel it's our government anymore. It's went away.
+
+[01:53:22] Art Bell:  
+Well, it's not the same.
+
+[01:53:24] Caller 15 (Dale):  
+No, it's not, unfortunately. And so anyway, this is Dale, and also known as Rocco.
 
 [01:53:30] Art Bell:  
 All right, my friend.
@@ -1128,7 +1137,7 @@ Thank you.
 Thank you. And he is building something that Wayne Green has talked about-an electrical device that passes a small current. I think they do it down near the ankles through the bloodstream, and they claim that it will purify the blood, even from the AIDS virus. A definitive testing has not been done, and I keep asking people like that man what kind of results they've had. West of the Rockies, you're on the air.
 
 [01:54:05] Caller 16:  
-I'm on.
+I'm on?
 
 [01:54:06] Art Bell:  
 Yep, you're on.
@@ -1137,10 +1146,16 @@ Yep, you're on.
 Huh?
 
 [01:54:08] Caller 16:  
-I'm on.
+I'm on?
 
 [01:54:08] Art Bell:  
-You're on. All right, turn that radio off. That's good. Where are you?
+You're on. All right, turn that radio off.
+
+[01:54:11] Caller 16:  
+It's off.
+
+[01:54:11] Art Bell:  
+That's good. Where are you?
 
 [01:54:13] Caller 16:  
 Spokane, Washington.
@@ -1175,9 +1190,10 @@ How did you get? Did you go to your doctor?
 [01:54:34] Caller 16:  
 Yes, and her physician's assistant questioned me and was going against me, and I said I want to talk to her.
 
-[01:54:44] Caller 16:  
+[01:54:44] Art Bell:  
 Right.
 
+[01:54:44] Caller 16:  
 She did not question me. She put the prescription through instantly. She never said a word. She just said okay. She put it through, and it worked. I mean, my rashes are leaving.
 
 [01:54:59] Art Bell:  
@@ -1193,13 +1209,13 @@ Doxycycline.
 Doxycycline. It did work.
 
 [01:55:14] Art Bell:  
-Well, that's wonderful. Yes,
+Well, that's wonderful.
 
 [01:55:16] Caller 16:  
-And I I need to get your mailing address.
+Yes, and I need to get your mailing address.
 
 [01:55:19] Art Bell:  
-You do.
+You do?
 
 [01:55:20] Caller 16:  
 Yes, sir.
@@ -1211,22 +1227,19 @@ All right. Are you ready?
 I'm ready.
 
 [01:55:24] Art Bell:  
-Art Bell, P. O. Box, four seven five five.
+Art Bell, P.O. Box 4755.
 
 [01:55:29] Caller 16:  
 Okay.
 
 [01:55:30] Art Bell:  
-In Pahrump, P A H R U M P, Pahrump, Nevada. Zip code eight nine zero four one dash four seven five five.
+In Pahrump, P-A-H-R-U-M-P, Pahrump, Nevada. ZIP code 89041-4755.
 
-[01:55:45] Unknown Speaker 3:  
-Five.
-
-[01:55:46] Caller 16:  
-Mhm. P Pahrump. That's spelled really different. P
+[01:55:45] Caller 16:  
+Five. Mhm. P-Pahrump. That's spelled really different.
 
 [01:55:49] Art Bell:  
-A H R U M P.
+P-A-H-R-U-M-P.
 
 [01:55:51] Caller 16:  
 Pahrump. Okay. Oh, that's awesome.
@@ -1240,7 +1253,7 @@ But yeah, I was really, really excited about telling her about that, and I'm rea
 [01:56:05] Art Bell:  
 All right. I thank you for the call, and I want to say something. Please do not send me cursed things. Somebody earlier today sent me a long letter and a doll.
 
-That person knows who that person is. This was a little child's doll. This doll was cursed. This doll caused a house to burn down. And some kind listener out there decided to send me the entire story as well as this old doll. Well, I'm telling you right now, we took this doll out to the trash can where it presently resides and poured salt all over it. That was my wife's idea. Something about keeping the bad something or another in there or absorbed by the salt. I don't really understand that sort of thing. But do not send me things that are supposedly cursed. Not that I necessarily believe in curses, mind you. But why take a chance? And and more than that, why send it to me? Wildcard line, you're on the air.
+That person knows who that person is. This was a little child's doll. This doll was cursed. This doll caused a house to burn down. And some kind listener out there decided to send me the entire story as well as this old doll. Well, I'm telling you right now, we took this doll out to the trash can where it presently resides and poured salt all over it. That was my wife's idea. Something about keeping the bad something or another in there or absorbed by the salt. I don't really understand that sort of thing. But do not send me things that are supposedly cursed. Not that I necessarily believe in curses, mind you. But why take a chance? And more than that, why send it to me? Wildcard line, you're on the air.
 
 [01:57:19] Caller 17 (Sandy):  
 Hi.
@@ -1255,7 +1268,7 @@ My name is Sandy. I'm calling from Wisconsin.
 Well, hi there.
 
 [01:57:23] Caller 17 (Sandy):  
-Hi. I would like to know if anyone has called in with any recent information on the goat sucker in the states.
+Hi. I would like to know if anyone has called in with any recent information on the goat sucker in the States.
 
 [01:57:32] Art Bell:  
 You know, I saw something about the goat sucker, the chupacabra.
@@ -1270,7 +1283,13 @@ Something about Wisconsin too.
 Really?
 
 [01:57:44] Art Bell:  
-Yeah, yeah. I know what it was. A guy. I know what it was. A guy in Wisconsin sent me a fax saying that he hit one with his car. Wow. Yeah, that it was flying. That it had about a fifteen foot wingspan, and that the body was gigantic, and it was right up there near you.
+Yeah, yeah. I know what it was. A guy. I know what it was. A guy in Wisconsin sent me a fax saying that he hit one with his car.
+
+[01:57:56] Caller 17 (Sandy):  
+Wow.
+
+[01:57:57] Art Bell:  
+Yeah, that it was flying. That it had about a 15-foot wingspan, and that the body was gigantic, and it was right up there near you.
 
 [01:58:09] Caller 17 (Sandy):  
 Good, good. I've already got the squirrels coming around for fig bars, so we'll see what happens. I've been following up on it quite closely.
@@ -1306,10 +1325,10 @@ Wow, that's a new one. That sure is a new one. All right, thank you.
 Thank you.
 
 [01:59:00] Art Bell:  
-The latest chupacabra, camels, three camels. My, I had not heard about that one. First time caller line would have been on the air west of the Rockies. Uh-oh, here we go again. Hold on a second. We'll put you over here, west of the Rockies. You're on the air.
+The latest chupacabra, camels, three camels. My, I had not heard about that one. First time caller line would have been on the air west of the Rockies. Uh-oh, here we go again. Hold on a second. We'll put you over here, west of the Rockies. You're on the air. Hi.
 
 [01:59:17] Caller 18 (Jim):  
-Hi. Hi, Art. Jim from Fresno, California.
+Hi, Art. Jim from Fresno, California.
 
 [01:59:20] Art Bell:  
 Hey, Jim.
@@ -1321,10 +1340,10 @@ Hey. You know, you guys were talking earlier about the fascist government. All y
 Mm-hmm.
 
 [01:59:38] Caller 18 (Jim):  
-And that's called a fasces, and that's symbol for world fascism. They're about 12 feet tall. There's one on each side of the Congress platform. You guys were talking the other night too about the the idea that it may be the experience, the enlightened experience of marijuana, that actually that government is trying to make illegal. Well, the
+And that's called a fasces, and that's a symbol for world fascism. They're about 12 feet tall. There's one on each side of the Congress platform. You guys were talking the other night too about the idea that it may be the experience, the enlightened experience of marijuana, that actually that government is trying to make illegal.
 
 [02:00:04] Art Bell:  
-Euphoria. And and I was just simply asking, and I will again right now, if somebody came up with some substance that produced absolute euphoria in human beings with no after effects, no brain damage, no side effects that could be documented in any way, all it did was produce euphoria. You can bet your bottom dollar it would be illegal.
+Well, the euphoria. And I was just simply asking, and I will again right now, if somebody came up with some substance that produced absolute euphoria in human beings with no after effects, no brain damage, no side effects that could be documented in any way, all it did was produce euphoria. You can bet your bottom dollar it would be illegal.
 
 [02:00:30] Caller 18 (Jim):  
 Yeah, well, that's for sure. You know, what they want to make legal, they want to make legal alcohol, which deadens the mind, reduces inhibition.
@@ -1333,40 +1352,43 @@ Yeah, well, that's for sure. You know, what they want to make legal, they want t
 It is legal.
 
 [02:00:41] Caller 18 (Jim):  
-Right. I know. You know, it is legal. That that's what they want. They want stuff that they want you, or us, or I, or whoever, to have stuff that makes you stupid. But they don't want you to have stuff that makes you think. Now, that's really the bottom line. They don't want you to have something that.
+Right. I know. You know, it is legal. That's what they want. They want stuff that they want you, or us, or I, or whoever, to have stuff that makes you stupid. But they don't want you to have stuff that makes you think. Now, that's really the bottom line. They don't want you to have something that-
 
 [02:01:00] Art Bell:  
 Well, now let's not get too far out on a limb. Marijuana alters your, puts you in an altered state. There is no question about that.
 
 [02:01:10] Caller 18 (Jim):  
-Right. Well,
+Right. Well-
 
 [02:01:11] Art Bell:  
-But whether or not you are thinking creatively is another question. It it may make you dumb in another way. That is not the argument. The argument is its relative danger compared to alcohol. The argument is the government including it with the really hard and dangerous drugs, which then turns the whole thing into a lie, causing our children to say, "Hey, they lie their butts off about this," and so it makes it easier to go to the white powder.
+But whether or not you are thinking creatively is another question. It may make you dumb in another way. That is not the argument. The argument is its relative danger compared to alcohol. The argument is the government including it with the really hard and dangerous drugs, which then turns the whole thing into a lie, causing our children to say, "Hey, they lie their butts off about this," and so it makes it easier to go to the white powder.
 
 [02:01:42] Caller 18 (Jim):  
 And that's a very good point, and that's that's a point that really deserves a lot of attention because they should never lump together all of the drugs that they have lumped together. They lump crack cocaine together with marijuana. Now get real, you know, you got a guy out there that's smoking a joint, that's sitting back going, "Wow, you know, this TV program's really interesting," or " Wow, this music sounds really good," or " Wow, look at the pretty flowers or the pretty trees," you know. Then you have a guy out there that he's sitting in the back alley, shoving a needle in his arm full of heroin, and and those guys could both go to jail for the same amount of time. It's absolutely ludicrous, and the fact that they're trying to say that California and Arizona cannot pass laws just shows that they are a fascist government, and they're blatant about it by the fasces that are on the sides of the back of Congress.
 
 [02:02:35] Art Bell:  
-All right,
+All right.
 
 [02:02:35] Caller 18 (Jim):  
 Thanks, Arthur.
 
 [02:02:36] Art Bell:  
-Thank you very much. I wonder how this is going to unfold. That is what's occurred in Arizona and California. What do you think is going to happen? Do you think that California and Arizona, in fear of losing every federal government return of taxpayer money, will shy away or somehow pass laws in opposition to what the people have voted for by initiative. Do you think the feds are going to move in, do their own enforcement? What do you think is going to happen? It's a it's a very interesting question. The the one thing that sticks in my craw is that the feds are saying the voters, you folks, were asleep at the switch when you voted for this. Now that's really really arrogant, because as I keep saying, they should bear in mind the very same voters may feel asleep switch, the next time they're asked to vote for the people who make this accusation. So, it's going to be interesting, very interesting battle indeed. All right, we are near the top of the hour. In some markets, we have a couple of hours yet to go, and we will continue to do nothing but open line, straight on through. In other words, anything you want to talk about, no matter how strange, no matter how weird, no matter how bizarre, is fair game.
+Thank you very much. I wonder how this is going to unfold. That is, what's occurred in Arizona and California. What do you think is going to happen? Do you think that California and Arizona, in fear of losing every federal government return of taxpayer money, will shy away or somehow pass laws in opposition to what the people have voted for by initiative. Do you think the feds are going to move in, do their own enforcement? What do you think is going to happen? It's a it's a very interesting question. The the one thing that sticks in my craw is that the feds are saying the voters, you folks, were asleep at the switch when you voted for this. Now that's really really arrogant, because as I keep saying, they should bear in mind the very same voters may feel asleep switch, the next time they're asked to vote for the people who make this accusation. So, it's going to be interesting, very interesting battle indeed. All right, we are near the top of the hour. In some markets, we have a couple of hours yet to go, and we will continue to do nothing but open lines, straight on through. In other words, anything you want to talk about, no matter how strange, no matter how weird, no matter how bizarre, is fair game.
 
 [02:04:23] Art Bell:  
 Somebody out there might tell me if pouring salt, all this salt on this cursed doll, will really make a difference. We have this big trash container out there, and any moment I expect to hear it banging up and down with this cursed doll trying to get out. The stuff that people send to you, and you wonder why I'm hesitant to give out my address.
 
 [02:06:36] Art Bell:  
-Once again, here I am. It's another song I'm hooked on. I don't know why. I always have been hooked on All right, back to it we go. East of the Rockies, you're on the air. Ah, wait a minute, let me try it over here. East of the Rockies, you're on the air. Hello,
+Once again, here I am. It's another song I'm hooked on. I don't know why. I always have been hooked on this.
+
+[02:07:01] Art Bell:  
+All right, back to it we go. East of the Rockies, you're on the air. Ah, wait a minute, let me try it over here. East of the Rockies, you're on the air.
 
 [02:07:11] Caller 19:  
-Hello, hi.
+Hello. Hello.
 
 [02:07:12] Art Bell:  
-Turn your radio off, sir. There you go. All right.
+Hi. Turn your radio off, sir. There you go. All right.
 
 [02:07:18] Caller 19:  
 Okay. I just wanted to know. I was here, heard about the CIA selling cocaine in Los Angeles. I heard it on CNN a couple of months ago, but you never really hear anything about on the news anymore.
@@ -1381,10 +1403,16 @@ You mean like it didn't happen?
 Well, yeah, like it didn't happen. I'm not saying it didn't. I'm just saying since you've not heard much more about it, there must not be much evidence out there, I would guess.
 
 [02:07:47] Caller 19:  
-What did you hear anything about it?
+Well, did you hear anything about it?
 
 [02:07:49] Art Bell:  
-Oh yes, I I heard the reports, but as you, I have not heard any follow up. So there you go. All right, thanks a lot. You're welcome. What can I tell you? Heard no more about it. A wild card line. You're on the air.
+Oh yes, I heard the reports, but as you, I have not heard any follow-up.
+
+[02:07:54] Caller 19:  
+So there you go. All right, thanks a lot.
+
+[02:07:59] Art Bell:  
+You're welcome. What can I tell you? Heard no more about it. Wildcard line, you're on the air.
 
 [02:08:05] Caller 20 (Brian):  
 Oh boy, how you doing, Art?
@@ -1393,7 +1421,7 @@ Oh boy, how you doing, Art?
 Oh boy, I'm fine.
 
 [02:08:09] Caller 20 (Brian):  
-Art Brian in Auburn.
+Art, Brian in Auburn.
 
 [02:08:10] Art Bell:  
 Yes, sir.
@@ -1405,7 +1433,7 @@ Hey, I'll tell you what.
 What?
 
 [02:08:14] Caller 20 (Brian):  
-Art of Talk. It's fantastic.
+"The Art of Talk." It's fantastic.
 
 [02:08:16] Art Bell:  
 Oh, the book.
@@ -1429,7 +1457,7 @@ I just got it. I'll tell you what they say: seven days ground. I had it three da
 Three days.
 
 [02:08:30] Caller 20 (Brian):  
-I want to thank C. Crane for that. pretty powerful stuff you got on the radio tonight. Disturbing, torment. I mean, just you know, I mean, it's earth shaking.
+I want to thank C. Crane for that. Pretty powerful stuff you got on the radio tonight. Disturbing, torment. I mean, just you know, I mean, it's earth-shaking.
 
 [02:08:44] Art Bell:  
 Yes.
@@ -1440,19 +1468,19 @@ You know, in your soul. To think that the United States government would turn th
 [02:09:24] Art Bell:  
 There was a day, sir, when I thought too it could not be true that the people that worked in our military, particularly with regard to those who were in the military service, they would be, if anything, extremely protective of them.
 
-By the way, this just in from Steve Art. what? There is a new Hale-Bopp photo now on the Vatican Observatory's image server, and he gives the address here. He says it does not show Hail Mary, but it is a nice picture of Hale-Bopp. Of course, the Vatican has absolutely no interest in this comet, do they? Really? This is from the the Arizona Observatory. No kidding, Steve. I'll have to go take a look. First time caller line, you're on the air. Hi.
+By the way, this just in from Steve Art. what? There is a new Hale-Bopp photo now on the Vatican Observatory's image server, and he gives the address here. He says it does not show Hail Mary, but it is a nice picture of Hale-Bopp. Of course, the Vatican has absolutely no interest in this comet, do they? Really? This is from the Arizona Observatory. No kidding, Steve. I'll have to go take a look. First time caller line, you're on the air. Hi.
 
 [02:10:23] Caller 21 (Joe):  
-Oh.
+Oh. Hello.
 
 [02:10:26] Art Bell:  
-Hello. I'll turn your radio off, please. Yes.
+Now, turn your radio off, please.
 
 [02:10:29] Caller 21 (Joe):  
-Hello, Bell.
+Yes. Hello, Art Bell?
 
 [02:10:30] Art Bell:  
-Yes,
+Yes.
 
 [02:10:33] Caller 21 (Joe):  
 I'm calling Joe from Kodiak, Alaska.
@@ -1467,7 +1495,7 @@ Yeah, I just wanted to wonder: have you ever got any calls from Kodiak, Alaska?
 Yes, we do get calls from Kodiak. There's a little bit of a time lag when we get calls from Kodiak. I'm not sure why, but yes, we get calls.
 
 [02:10:52] Caller 21 (Joe):  
-Oh, good. I was just wondering. I listened to your station here. I'm in a way outside of the times. I'm 42 miles, and our telephones-they use like a beam into the town. I'm across this bay.
+Oh, good. I was just wondering. I listened to your station here. I'm in a way outside of the town. See, I'm 42 miles, and our telephones, they use like a beam into the town. I'm across this bay.
 
 [02:11:05] Art Bell:  
 Right.
@@ -1476,16 +1504,16 @@ Right.
 Okay, so that might be why a lot of the delays are.
 
 [02:11:09] Art Bell:  
-I'm sure that's true. You've got to remember now. There are well over 315 radio stations. Radio stations all on at once, so the odds of hearing from Kodiak at any given moment might be a little slim.
+I'm sure that's true. You've got to remember now. There are well over 315 radio stations all on at once, so the odds of hearing from Kodiak at any given moment might be a little slim.
 
 [02:11:24] Caller 21 (Joe):  
-Well, I'm glad I got through. I just want to compliment you. I like your open mindedness, and we need talk radio more and more to get more the. I think it really brings out the true American way.
+Well, I'm glad I got through. I just want to compliment you. I like your open-mindedness, and we need talk radio more and more to get more of the- I think it really brings out the true American way.
 
 [02:11:35] Art Bell:  
 I do too. I do too, sir. Thank you very much for the call and the compliment. Just open lines. Whatever anybody wants to bring up is fair game. West of the Rockies, you're on the air. Hi.
 
 [02:11:47] Caller 22:  
-Hello there. I I wanted to let me turn off the radio. Okay. Find out what you have heard as far as the Freemans were concerned. You know, I haven't heard anything about them. It seems like they got swept under the carpet.
+Hello there. I wanted to- let me turn off the radio. Okay. Find out what you have heard as far as the Freemen were concerned. You know, I haven't heard anything about them. It seems like they got swept under the carpet.
 
 [02:12:01] Art Bell:  
 Let's see. What have I heard?
@@ -1494,22 +1522,19 @@ Let's see. What have I heard?
 A thing has been said on the on TV.
 
 [02:12:04] Art Bell:  
-Yeah. Yep. Yep. Yep. Isn't that weird?
+Yeah. Yep. Yep. Yep.
 
 [02:12:06] Caller 22:  
-And that's the way they always do. They always like they sweep it right under the carpet, so the public forgets about it, and then they put something else in front of them to keep them entertained.
+And isn't that weird? And that's the way they always do. They always like they sweep it right under the carpet, so the public forgets about it, and then they put something else in front of them to keep them entertained.
 
 [02:12:14] Art Bell:  
 Yep.
 
 [02:12:14] Caller 22:  
-I know. Now the Hale-Bopp was on TV tonight. Did you see that? No. I.
+I know. Now the Hale-Bopp was on TV tonight. Did you see that?
 
-[02:12:18] Unknown Speaker 4:  
-No.
-
-[02:12:19] Art Bell:  
-I. No.
+[02:12:18] Art Bell:  
+No, I- no.
 
 [02:12:21] Caller 22:  
 Oh yeah, they did a whole segment on it on the news.
@@ -1524,7 +1549,7 @@ Well, they said it was coming like however many miles close to the Earth, super 
 It'll be 123 million million miles, sir.
 
 [02:12:41] Caller 22:  
-Right. The closest object that size.
+Right. The closest object that size?
 
 [02:12:43] Art Bell:  
 Yep.
@@ -1566,10 +1591,10 @@ Yes.
 And you don't have a lot of talk about ghosts on your show.
 
 [02:13:09] Art Bell:  
-I don't.
+I don't?
 
 [02:13:12] Caller 23 (Rob):  
-That's what I've heard. I'm sorry. I just have a quick.
+Not that I've heard. I'm sorry. I just have a quick-
 
 [02:13:15] Art Bell:  
 We're doing a show on ghosts Friday night.
@@ -1584,10 +1609,10 @@ Yes. Wow. Doctor Taff is going to be here.
 Oh, wow.
 
 [02:13:23] Art Bell:  
-And he is the was the principal investigator on the case that came to be known as well, actually, it was a movie called The Entity.
+And he is the- was the principal investigator on the case that came to be known as- well, actually, it was a movie called The Entity.
 
 [02:13:33] Caller 23 (Rob):  
-Wow, that'll be great. I'll be I'll be listening to that.
+Wow, that'll be great. I'll be listening to that.
 
 [02:13:37] Art Bell:  
 And if you've got a computer, do you?
@@ -1599,13 +1624,13 @@ Yeah, I was on your website last night, as a matter of fact.
 Did you see the photographs?
 
 [02:13:46] Caller 23 (Rob):  
-Yeah, I did. I I downloaded the the Jesus at the Vatican and.
+Yeah, I did. I downloaded the Jesus at the Vatican and-
 
 [02:13:51] Art Bell:  
-No, no, no. I'm talking about the Entity photo. Oh yeah,
+No, no, no. I'm talking about the Entity photographs.
 
 [02:13:54] Caller 23 (Rob):  
-I did see those. Yes, I did. I didn't download download those, but yeah, I did see them.
+Oh yeah, I did see those. Yes, I did. I didn't download those, but yeah, I did see them.
 
 [02:13:59] Art Bell:  
 All right.
@@ -1629,7 +1654,7 @@ They say most ghosts haunt when, like, it's a tragic death or some sort of major
 Right.
 
 [02:14:18] Caller 23 (Rob):  
-What I was thinking was, is the body, your your aura expands when some sort of tragedy or traumatic event happens, and it has like an imprint on a dimension.
+What I was thinking was, is the body, your aura expands when some sort of tragedy or traumatic event happens, and it has like an imprint on a dimension.
 
 [02:14:29] Art Bell:  
 Yeah.
@@ -1640,7 +1665,7 @@ And then what, like a ripple effect in water happens that it bounces off of a di
 [02:14:42] Art Bell:  
 Well, I'm not sure what a ghost is, and we could talk a little bit about that. Thank you on the show if anybody would like to.
 
-I've been giving that a lot of thought lately. Whether, first of all, it seems absolutely obvious there is something real, something. I don't know what. Is it an echo of what was life? Is it an echo, a repetitive, just constantly repeating echo of some traumatic event that occurred? Is it actually the soul of a person still on Earth? What is a ghost? Is it a projection of a overly energized teenage girl's mind? I don't know. I don't know. But there's something. West of the Rockies, you're on the air. Hi.
+I've been giving that a lot of thought lately. Whether, first of all, it seems absolutely obvious there is something real, something. I don't know what. Is it an echo of what was life? Is it an echo, a repetitive, just constantly repeating echo of some traumatic event that occurred? Is it actually the soul of a person still on Earth? What is a ghost? Is it a projection of an overly energized teenage girl's mind? I don't know. I don't know. But there's something. West of the Rockies, you're on the air. Hi.
 
 [02:15:39] Caller 24:  
 Oh, thank you.
@@ -1649,7 +1674,7 @@ Oh, thank you.
 You're welcome.
 
 [02:15:41] Caller 24:  
-I'm on.
+I'm on?
 
 [02:15:41] Art Bell:  
 You're on.
@@ -1658,22 +1683,22 @@ You're on.
 Yes, thank you. Actually, I would like to give you my philosophy.
 
 [02:15:48] Art Bell:  
-Your entire philosophy of life, or no, no,
+Your entire philosophy of life, or-
 
 [02:15:51] Caller 24:  
-Just just a small one about how I feel, why what's happening today.
+No, no, just a small one about how I feel, why what's happening today.
 
 [02:15:58] Art Bell:  
 Okay.
 
 [02:15:59] Caller 24:  
-Well, I feel that if if there was more love in this world, you can actually you can tell how much love is in any society, any government, even the home place, the workplace. Because if there's love there, there's a respect of persons, and you don't need so many laws and rules. And when love is absent, then the rules have to take over. And when you look at the workplace and the government, they just pass laws every day, just hundreds of them.
+Well, I feel that if there was more love in this world, you can actually you can tell how much love is in any society, any government, even the home place, the workplace. Because if there's love there, there's a respect of persons, and you don't need so many laws and rules. And when love is absent, then the rules have to take over. And when you look at the workplace and the government, they just pass laws every day, just hundreds of them.
 
 [02:16:33] Art Bell:  
 Okay, but sometimes unconditional love actually creates the need for rules. And look at the family unit. When you have a spoiled child, for example, you love that child. You give that child everything that child wants, and sometimes that child does not turn out so well because it got too much too easy.
 
 [02:16:59] Caller 24:  
-Well, if you you can spoil a child by giving them too many material things, but I don't think you can spoil anything or anybody with too much love.
+Well, if you can spoil a child by giving them too many material things, but I don't think you can spoil anything or anybody with too much love.
 
 [02:17:06] Art Bell:  
 That I agree with. But sometimes love has got to be tempered with inculcating responsibility and those kinds of ideas as well, and that's part of love, isn't it?
@@ -1703,7 +1728,7 @@ Yes. You know, I find it quite fascinating on this Gulf War syndrome. Yes. The f
 Basically, that's about right.
 
 [02:18:45] Caller 25:  
-Yes, and the man that I truly honored-I mean, I mean practically worship-was Bush. And now I have to kind of think about, you know, don't do it. Read my lips. I-I it's just been a phenomenon, and I really don't want to say much more than that. But with all the research that I've done on this here, there's more in pointing the finger than you can far imagine. It's unbelievable.
+Yes, and the man that I truly honored-I mean, I mean practically worship-was Bush. And now I have to kind of think about, you know, don't do it. Read my lips. I- it's just been a phenomenon, and I really don't want to say much more than that. But with all the research that I've done on this here, there's more in pointing the finger than you can far imagine. It's unbelievable.
 
 [02:19:10] Art Bell:  
 Yeah.
@@ -1757,7 +1782,7 @@ Right.
 And so we are waiting those results. It's a very difficult test.
 
 [02:20:19] Caller 26 (Rob):  
-That is so amazing. You know, I've believed in pretty much UFOs most of my life. There was a a flap back in '68 when I was a kid, and I remember me and my brothers and my sisters. My mom was in the den, and I heard something about it on the news. And there was activity in the sky, but you know, I was too young to understand. But I just barely remember that, and I wonder. And you know, there was a big sighting in that area at that time. So it's pretty interesting. Keep up the good work, and I hope you know you get some results and all that stuff on the parts.
+That is so amazing. You know, I've believed in pretty much UFOs most of my life. There was a flap back in '68 when I was a kid, and I remember me and my brothers and my sisters. My mom was in the den, and I heard something about it on the news. And there was activity in the sky, but you know, I was too young to understand. But I just barely remember that, and I wonder. And you know, there was a big sighting in that area at that time. So it's pretty interesting. Keep up the good work, and I hope you know you get some results and all that stuff on the parts.
 
 [02:21:01] Art Bell:  
 All right, my friend. Thank you. They remain anomalous through an incredible amount of testing. So even though you're not hearing anything right now, some of the tests they're doing are very difficult, very difficult, and you have to be very careful with the results that you announce because of the implications. So they are being very careful. East of the Rockies, you're on the air. Hi.
@@ -1790,13 +1815,19 @@ That Bush knew this. That we were, in effect, poisoning our own troops for whate
 Not necessarily poisoning our own troops, but that that it was an extremely risky thing.
 
 [02:22:34] Art Bell:  
-Net effect. All right, even risky. Terribly risky. George Bush may be a lot of things, but I don't think he would take unnecessary chances with our own people. But let's say he did. We have now had President Clinton for how long? Long time, huh? Yep. Second term, about to be inaugurated again, right? Uh huh. He's privy to the same kind of secret information that George Bush was, so he would have to be part of the cover-up.
+Net effect? All right, even risky. Terribly risky. George Bush may be a lot of things, but I don't think he would take unnecessary chances with our own people. But let's say he did. We have now had President Clinton for how long? Long time, huh?
+
+[02:22:56] Caller 27 (David):  
+Yep.
+
+[02:22:57] Art Bell:  
+Second term, about to be inaugurated again, right? Uh huh. He's privy to the same kind of secret information that George Bush was, so he would have to be part of the cover-up.
 
 [02:23:11] Caller 27 (David):  
 I don't believe that he would be privy anywhere to the same degree that Bush's head of the CIA was, and I have to believe that there's a major difference in character, in spite of the flaws.
 
 [02:23:24] Art Bell:  
-I don't think there's there may be a difference in character. Yeah, they're not the same men.
+I don't think there's- there may be a difference in character. Yeah, they're not the same men.
 
 [02:23:28] Caller 27 (David):  
 Not at all.
@@ -1814,7 +1845,7 @@ And you don't think that Bill Clinton knows about that?
 Again, not in the same way, and I don't think he had anywhere near the same influence.
 
 [02:24:08] Art Bell:  
-What about Ronald Reagan
+What about Ronald Reagan?
 
 [02:24:09] Caller 27 (David):  
 To stop it?
@@ -1829,13 +1860,13 @@ I think he was more privy to knowing it than Clinton.
 Really? How about Jimmy Carter?
 
 [02:24:25] Caller 27 (David):  
-Carter, I'm not. I'm not sure of. I think he was the most intelligent person we had in in Washington, and I think that's one of the reasons he was never reelected because people were so scared of him with his not needing to go looking for the answers to other people like the ordinary presidents
+Carter, I'm not sure of. I think he was the most intelligent person we had in Washington, and I think that's one of the reasons he was never reelected because people were so scared of him with his not needing to go looking for the answers to other people like the ordinary presidents do.
 
 [02:24:45] Art Bell:  
-Sorry, but thank you very much for the call. I see a very small amount of difference in the way recent presidents have run the country. There are large differences in the way they campaign, big differences. And when they don't have big, real differences, they find small, insignificant, dumb differences to argue about. But when any of them get into the White House, they all do roughly the same thing. I'm Sorry, but I have come to believe that, and in this last election, I saw less difference than in any prior election, and I believe in the next one, there will be even less difference. That's me. Maybe I'm wrong, but I don't think so. All right, it's open lines tonight. Anything you guys want to talk about is fair game, and I mean anything under the sun of the moon, which is not out right now. I went out last night and I looked and I looked and I couldn't even find Mars. Very disappointing.
+I'm sorry, but thank you very much for the call. I see a very small amount of difference in the way recent presidents have run the country. There are large differences in the way they campaign, big differences. And when they don't have big, real differences, they find small, insignificant, dumb differences to argue about. But when any of them get into the White House, they all do roughly the same thing. I'm Sorry, but I have come to believe that, and in this last election, I saw less difference than in any prior election, and I believe in the next one, there will be even less difference. That's me. Maybe I'm wrong, but I don't think so. All right, it's open lines tonight. Anything you guys want to talk about is fair game, and I mean anything under the sun or the moon, which is not out right now. I went out last night and I looked and I looked and I couldn't even find Mars. Very disappointing.
 
 [02:27:03] Art Bell:  
-Here again, I am top of the morning, everybody. Great to be here. Really is great to be here. Very enjoyable. I kind of like it when we're going anywhere, and that's what we're doing this morning. Anywhere you want to go is fine by me.
+Here again, I am. Top of the morning, everybody. Great to be here. Really is great to be here. Very enjoyable. I kind of like it when we're going anywhere, and that's what we're doing this morning. Anywhere you want to go is fine by me.
 
 [02:27:39] Art Bell:  
 All right, east of the Rockies, you're on the air. Hi.
@@ -1859,7 +1890,7 @@ Which is that for the 10,000 years preceding the 1900s, we were an agricultural-
 True.
 
 [02:28:08] Caller 28 (Pan):  
-And in the subsequent hundred years, less than a hundred years, we have completely transformed ourselves into an information-based society. And the consequences are are tremendous with respect to changes in social patterns, in in religions, in government. I find people with their traditional family values are trying to go back to an agricultural base. But what we need to be doing is looking forward and figuring out what this new economic base is going to produce in terms of social forms.
+And in the subsequent 100 years, less than 100 years, we have completely transformed ourselves into an information-based society. And the consequences are tremendous with respect to changes in social patterns, in religions, in government. I find people with their traditional family values are trying to go back to an agricultural base. But what we need to be doing is looking forward and figuring out what this new economic base is going to produce in terms of social forms.
 
 [02:28:51] Art Bell:  
 Well, what do you think it will produce?
@@ -1871,13 +1902,13 @@ Well, I don't have a lot of tangible answers. I think what we need to do is cons
 Why do you think it did not work?
 
 [02:29:32] Caller 28 (Pan):  
-Well, certainly partially because it was embedded in a in a in a larger society which had all the traditional restraints with it. It's very hard to grow a new flower in the midst of an of an old weed patch.
+Well, certainly partially because it was embedded in a larger society which had all the traditional restraints with it. It's very hard to grow a new flower in the midst of an old weed patch.
 
 [02:29:47] Art Bell:  
-Let me tell you, thank you. Let's talk about that a little bit. I think I know why communes did not work, and I believe it is because it is an unnatural unit, and that when you get many people together, as in a commune, eventually cliques form, little political groups within form, differences manifest, and as we can have differences between a man and a wife, multiply that by many times. Just as if and and this goes back to what I was talking about with regard to the internet, I'm still thinking about that. If you have a committee of three people who are set on a task to accomplish something, they're likely going to get it done. If you have a committee of thirty, you're not going to get very much done if you have a committee of three thousand. Forget it; they're going to be utterly paralyzed. And I think that's why the idea of communes never worked. Too many cooks in the kitchen. Put simply, wildcard line. You're on the air.
+Let me tell you, thank you. Let's talk about that a little bit. I think I know why communes did not work, and I believe it is because it is an unnatural unit, and that when you get many people together, as in a commune, eventually cliques form, little political groups within form, differences manifest, and as we can have differences between a man and a wife, multiply that by many times. Just as if- and this goes back to what I was talking about with regard to the internet, I'm still thinking about that. If you have a committee of three people who are set on a task to accomplish something, they're likely going to get it done. If you have a committee of 30, you're not going to get very much done. If you have a committee of 3,000, forget it; they're going to be utterly paralyzed. And I think that's why the idea of communes never worked. Too many cooks in the kitchen, put simply. Wildcard line, you're on the air.
 
 [02:31:04] Caller 29:  
-Hello.
+Hello?
 
 [02:31:05] Art Bell:  
 Hello.
@@ -1895,7 +1926,7 @@ One is, I think I can explain ghosts.
 All right.
 
 [02:31:12] Caller 29:  
-I I believe, as you do, that there is no time. It's a human construct. We're all trapped in the eternal here and now.
+I believe, as you do, that there is no time. It's a human construct. We're all trapped in the eternal here and now.
 
 [02:31:19] Art Bell:  
 Right.
@@ -1907,7 +1938,7 @@ But there is a multitude of dimensions coexisting, and what a ghost is is a blee
 I I think that may be so, and I think at times even the future may leak through to the present. That time is, you know, I've said it a million times. I think it's our invention, and that time is something we don't really quite understand, and that there could be feed-through effect from both directions. Yes, I believe that could be true.
 
 [02:32:07] Caller 29:  
-And I'd like also like to address your theory on the quickening. I believe what that is is a form of it's media induced perception. For example, if you walked out of your house and had never read a newspaper, watched a TV show, heard a radio show, seen a movie, would you think the world was going to hell in a handbasket? No, you wouldn't, because you'd walk outside. It'd be a beautiful day.
+And I'd also like to address your theory on the quickening. I believe what that is, is a form of- it's media-induced perception. For example, if you walked out of your house and had never read a newspaper, watched a TV show, heard a radio show, seen a movie, would you think the world was going to hell in a handbasket? No, you wouldn't, because you'd walk outside. It'd be a beautiful day. You'd say hi to your neighbor.
 
 [02:32:31] Art Bell:  
 I don't know. I don't know about that, sir. If you had not been exposed to the media, and you took a day trip through L.A., what kind of impressions do you think you'd have by the end of the day?
@@ -1919,12 +1950,12 @@ Oh, that it was a horribly overcrowded city. But how often do you actually see a
 Not frequently. But as you approach your fellow loving, caring citizens for help. Say, let's say you were helpless, then you would be, because you wouldn't know anything about the city, and you would approach people and try to get them to help you. Right? How much help do you think you'd get?
 
 [02:33:11] Caller 29:  
-That that that's due to a lack of spirituality, and I'm not talking religion. I'm talking the the oneness that we've lost in seeing ourselves in our fellow man.
+That's due to a lack of spirituality, and I'm not talking religion. I'm talking the oneness that we've lost in seeing ourselves in our fellow man.
 
 [02:33:23] Art Bell:  
 Well, then I'm afraid your theory is destroyed. Sorry about that. Thank you very much for the call, though.
 
-The quickening is real. The social deterioration, the economic deterioration. Do you know that? Do you know how many people today have no regard for money whatsoever, and they go out and get every credit card they can lay their hands on, run them all up to the limit, and then declare bankruptcy. Do you know how many people are doing that today? Where do you think they learned that kind of behavior? East of the Rockies, you're on the air.
+The quickening is real. The social deterioration, the economic deterioration. Do you know that? Do you know how many people today have no regard for money whatsoever, and they go out and get every credit card they can lay their hands on, run them all up to the limit, and then declare bankruptcy? Do you know how many people are doing that today? Where do you think they learned that kind of behavior? East of the Rockies, you're on the air.
 
 [02:34:04] Caller 30:  
 Hello, let me turn the radio down. Hello, Art. Hi. I got a couple things. You know how you talk about to legalize marijuana?
@@ -1933,16 +1964,16 @@ Hello, let me turn the radio down. Hello, Art. Hi. I got a couple things. You kn
 Decriminalize, yes.
 
 [02:34:16] Caller 30:  
-Okay, decriminalize. Oh, that's the best word. Yeah, decriminalize. I was going to say that, like alcohol, it's not legal. You know, for a little kid to go buy it, there's there's restrictions and stuff of that nature on alcohol.
+Okay, decriminalize. Oh, that's the best word. Yeah, decriminalize. I was going to say that, like alcohol, it's not legal. You know, for a little kid to go buy it, there's restrictions and stuff of that nature on alcohol.
 
 [02:34:28] Art Bell:  
 Right.
 
 [02:34:29] Caller 30:  
-I was going to talk about the the marijuana like that, you know, put your restrictions on it, and put your rules and regulations on it, and your taxes. But that's the only way, like the government can make their money right now. They can't make their money if they legalize it, all right? Because then you got the tobacco companies. So if they switch from tobacco, you know, over to dope, they can make their money.
+I was going to talk about the marijuana like that, you know, put your restrictions on it, and put your rules and regulations on it, and your taxes. But that's the only way, like the government can make their money right now. They can't make their money if they legalize it, all right? Because then you got the tobacco companies. So if they switch from tobacco, you know, over to dope, they can make their money.
 
 [02:34:59] Art Bell:  
-Not if not if people grow in their backyard.
+Not if people grow in their backyard.
 
 [02:35:01] Caller 30:  
 Yeah, well that's true too. Yeah, and there's more stuff like a. You don't hear about people going out and buying a joint and killing somebody over a joint. You hear them going out and killing somebody for five dollar rock, you know, piece of cocaine. so you got population control. The government says, you know, hey, they're out killing people. It's one less person. You know, most people that smoke cocaine and do that hard drugs, they're on the low totem pole anyway. So, in a way, you got population control there too.
@@ -1963,7 +1994,7 @@ Calling from Indiana.
 Yes, sir.
 
 [02:36:25] Caller 31:  
-First of all, on the communes, I think that a big part of it, why things didn't work out too well, is that there's too many takers and not enough givers. Now, a commune, you suspect, you're going to have a lot more givers than takers, because they're self-selected that way. But over the long run, it just seems like there's too many takers and not enough givers, and the level of commitment is too low, so that you don't have the sticktoiveness and the continuity that you need. That's part of it. So you have a lot of communes that just kind of disintegrate after a while.
+First of all, on the communes, I think that a big part of it, why things didn't work out too well, is that there's too many takers and not enough givers. Now, a commune, you suspect, you're going to have a lot more givers than takers, because they're self-selected that way. But over the long run, it just seems like there's too many takers and not enough givers, and the level of commitment is too low, so that you don't have the stick-to-itiveness and the continuity that you need. That's part of it. So you have a lot of communes that just kind of disintegrate after a while.
 
 [02:36:57] Art Bell:  
 That's part of it, sir. But any group you get together for a cause, the very best of causes-I mean, even church groups-they begin to form little cliques and political advocacy groups, and then there begins to be a war within. It's natural.
@@ -1975,7 +2006,7 @@ Well, I've seen that happen to some extent. My own experience is that the two th
 Yes.
 
 [02:37:34] Caller 31:  
-The one thing I don't hear anybody bring up is that when a person gets sufficiently disabled that they're they're causing a great load on society, and with our technology we can make that an enormous load very very quickly. Trying to just to maintain a person. That if I was in that situation, I would feel like if I'm not doing anybody any good, and people are just committing resources to me, what good is that?
+The one thing I don't hear anybody bring up is that when a person gets sufficiently disabled that they're causing a great load on society, and with our technology we can make that an enormous load very very quickly. Trying to just to maintain a person. That if I was in that situation, I would feel like if I'm not doing anybody any good, and people are just committing resources to me, what good is that?
 
 [02:38:05] Art Bell:  
 Yes, perhaps not at all. But that ought to be your judgment. And look, I am enough of a libertarian that no matter how I personally feel about the issue of suicide, doctor-assisted or otherwise, I know one thing for absolute sure, and that is it is not the government's business. It's not their business. It's yours. And if you want to go to a physician, or several, and have them assist you in some way to avoid the final, painful, agonized days of a fatal illness, then damn it, it's your choice, and that of the doctor. Not all doctors should do it, nor would they. But it sure isn't the government's business. You know, I listen to a lot of so-called Republicans with libertarian tendencies, and they're all the time for smaller government and less regulation. See, I'm going to start sounding just like Harry Browne. But when it really comes down to the moral issues that they cherish or claim to, then they're all set to make all the laws in the world to get in your face. And this is a one area where it's there's a very it's a very good example. East of the Rockies, you're on the air. Yeah. Good morning. Good morning.
@@ -1987,7 +2018,7 @@ Yeah, I'm calling about your thing. You had a web page for the biological warfar
 Yes.
 
 [02:39:40] Caller 32:  
-Yeah, I took a copy that down to my congressman a couple weeks ago.
+Yeah, I took a copy of that down to my congressman a couple weeks ago.
 
 [02:39:43] Art Bell:  
 Was your congressman surprised?
@@ -2005,10 +2036,10 @@ An envelope.
 Yes.
 
 [02:39:53] Caller 32:  
-And it was Dan Quayle put that in there.
+And it was Dan Quayle who put that in there.
 
 [02:39:56] Art Bell:  
-Dan Quayle.
+Dan Quayle?
 
 [02:39:57] Caller 32:  
 Yeah.
@@ -2029,7 +2060,7 @@ So he had to put in. But he sent me a whole bunch of other stuff. I guess they d
 Great.
 
 [02:40:15] Caller 32:  
-Yeah, between 1949 and 69.
+Yeah, between 1949 and '69.
 
 [02:40:17] Art Bell:  
 Well, maybe well, you say Indiana, huh? Dan Quayle had a lot of trouble with spelling, you know.
@@ -2095,22 +2126,31 @@ And first time I've ever gotten through.
 Well, there.
 
 [02:42:10] Caller 33 (Eric):  
-Now I can buy a Reel-Talk. But I just wanted to thank you for your years of enjoyment. I'm kind of like you. Some of the things that you do, we have a talk show host up here that really thinks you're nuts. Nuts, yeah. But he doesn't listen. He doesn't. I'm surprised they don't have real talks. You know, he had a well.
+Now I can buy a Reel-Talk. But I just wanted to thank you for your years of enjoyment. I'm kind of like you. Some of the things that you do, we have a talk show host up here that really thinks you're nuts.
+
+[02:42:26] Art Bell:  
+Nuts, yeah.
+
+[02:42:28] Caller 33 (Eric):  
+But he doesn't listen. He doesn't. I'm surprised they don't have real talks. You know, he had a-
 
 [02:42:34] Art Bell:  
-There's a good reason for that. A lot of them think I'm nuts or say I'm nuts, and it's because they don't understand what I'm doing. They don't understand why it's popular, and therefore it is to them threatening. So, you know, I've given up a long time ago on the people taking potshots at me. Let them take potshots. Who cares?
+Well, there's a good reason for that. A lot of them think I'm nuts or say I'm nuts, and it's because they don't understand what I'm doing. They don't understand why it's popular, and therefore it is to them threatening. So, you know, I've given up a long time ago on the people taking potshots at me. Let them take potshots. Who cares?
 
 [02:42:58] Caller 33 (Eric):  
 Do you remember a fellow from Colorado that called you with a strange name of Zuhair?
 
 [02:43:02] Art Bell:  
-Vaguely. Vaguely.
+Vaguely.
+
+[02:43:04] Caller 33 (Eric):  
+Vaguely?
 
 [02:43:04] Art Bell:  
 Yes.
 
 [02:43:05] Caller 33 (Eric):  
-Well, why don't we wish him a happy marriage? He just got married. He's a fairly young guy. He's about twenty-three.
+Well, why don't we wish him a happy marriage? He just got married. He's a fairly young guy. He's about 23.
 
 [02:43:12] Art Bell:  
 Happy marriage to you.
@@ -2154,7 +2194,7 @@ Hey, I've been trying for days to get through.
 Well, you've got me, but the program is ending.
 
 [02:47:30] Caller 35:  
-Ah, oh, I just like to say that I like your show. It's very interesting.
+Ah, oh, I'd just like to say that I like your show. It's very interesting.
 
 [02:47:33] Art Bell:  
 Where are you?
