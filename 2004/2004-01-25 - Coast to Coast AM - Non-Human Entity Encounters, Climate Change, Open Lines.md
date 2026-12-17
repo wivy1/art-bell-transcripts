@@ -13,7 +13,7 @@ This one should raise your hackles a little. Thai boy dies as bird flu hits Indo
 I wrote a book with Whitley Strieber. It's called *The Coming Global Superstorm*. And when Whitley and I wrote this, we envisioned by looking ahead. So yes, of course, it's part science and part science fiction. And it's of course the book used in part. Based in the movie is based in part. The coming movie, *The Day After Tomorrow*, it's called. You can see the trailer if you haven't seen it yet. It's based in part on this book, which many, of course, dismissed as science fiction, environmental scare stuff. Anyway, in the premise, if you those of you who have the book, just turn to the inside cover, and in *The Coming Global Superstorm*, we have this paragraph right there on the inside cover. What will trigger it? Meaning the coming global superstorm. What will trigger it? Let me read from that one paragraph. Global warming is about to cause the North Atlantic Current, which pumps warm water into the Arctic, to suddenly drop to a more southerly route. This will cause an explosive change in climate, spawning a massive storm, as cold Arctic air is freed to pour south, clashing with overheated air in temperate zones. That's what it says in the science fiction book. Now I want to read you a story. I'm sorry we don't have it up. I did, just before showtime, phone Lex Lonehood to try and get a link up to this. But if you want to check out what I'm about to read you, you can go to the `independent.co.uk` and read it because that's where the story has come from. Breaking tonight with today's date, January 25th. The `independent.co.uk`. And as soon as Lex gets it, we'll get a link up there. Well, I'll tell you what, it's a pretty long story, so let's quickly take a break, bearing in mind what I just read to you from our book, *The Coming Global Superstorm*. Keeping that in mind, we'll be right back.
 
 [00:08:01] Art Bell:  
-Once again, this story that I'm about to read you, breaking in the last couple of hours from the `independent.co.uk`. Headline is, "Global warming will plunge Britain into new ice age within decades." Listen to this: Britain is likely to be plunged into an ice age within our lifetime by global warming, new research suggests. It always begins that way, new research suggests. A study which is being taken seriously by top government scientists has uncovered a change of, quote, "remarkable amplitude," end quote, in the circulation of the waters of the North Atlantic. Now, this, you're just hearing about this, a remarkable, let's see, use their words, "a change of remarkable amplitude." Similar events in prehistory are known to have caused sudden flips of the climate, bringing ice ages to northern Europe within a few decades. The development described as, quote, "the largest and most dramatic oceanic change ever measured in the era of modern instruments," end quote, by the U.S. Woods Hole Oceanographic Institute, very well respected, which led the research, threatens to turn off the Gulf Stream, which keeps Europe's weather mild. Turn it off, folks. If that happens, Britain and northern Europe are expected to switch abruptly to the climate of Labrador, which is on the same latitude, bringing a nightmare scenario where farmland turns to tundra and winter temperatures drop below minus 20 degrees centigrade. Much heralded cold snap predicted for the coming weeks would seem balmy by comparison. A report by the International Geosphere-Biosphere Program in Sweden, launched by Nobel Prize winner Professor Paul Crutzen and other top scientists, warned last week that pollution threatened to trigger quote trigger changes with catastrophic consequences end quote like these.
+Once again, this story that I'm about to read to you, breaking in the last couple of hours from the `independent.co.uk`. Headline is, "Global warming will plunge Britain into new ice age within decades." Listen to this: Britain is likely to be plunged into an ice age within our lifetime by global warming, new research suggests. It always begins that way, new research suggests. A study which is being taken seriously by top government scientists has uncovered a change of, quote, "remarkable amplitude," end quote, in the circulation of the waters of the North Atlantic. Now, this, you're just hearing about this, a remarkable, let's see, use their words, "a change of remarkable amplitude." Similar events in prehistory are known to have caused sudden flips of the climate, bringing ice ages to northern Europe within a few decades. The development described as, quote, "the largest and most dramatic oceanic change ever measured in the era of modern instruments," end quote, by the U.S. Woods Hole Oceanographic Institute, very well respected, which led the research, threatens to turn off the Gulf Stream, which keeps Europe's weather mild. Turn it off, folks. If that happens, Britain and northern Europe are expected to switch abruptly to the climate of Labrador, which is on the same latitude, bringing a nightmare scenario where farmland turns to tundra and winter temperatures drop below minus 20 degrees centigrade. Much heralded cold snap predicted for the coming weeks would seem balmy by comparison. A report by the International Geosphere-Biosphere Program in Sweden, launched by Nobel Prize winner Professor Paul Crutzen and other top scientists, warned last week that pollution threatened to trigger quote trigger changes with catastrophic consequences end quote like these.
 
 Scientists have long expected that global warming could, paradoxically (and it does seem that way, I know), cause a devastating cooling in Europe by disrupting the Gulf Stream, which brings as much heat to Britain in winter as the sun, as does our sun. The U.S. National Academy of Sciences has even described such abrupt, dramatic changes as "likely." But until now, it has been thought this would be at least a century away. The new research by scientists at the Center for Environmental Fisheries and Agricultural Science at Lowestoft and Canada's Bedford Institute of Oceanography, as well as Woods Hole, indicate that this may already be beginning to happen, Dr. Ruth Curry, the study's lead scientist, says, quote, "This has the potential to change the circulation of the oceans significantly in our lifetime. Northern Europe will likely experience a significant cooling." Robert Gagosian, the director of Woods Hole, considered one of the world's leading oceanographic institutes, said, quote, "We may be approaching a threshold that would shut down the Gulf Stream and cause abrupt climate changes. Even as the Earth as a whole continues to warm gradually, large regions may experience a precipitous and disruptive shift into colder climates."
 
@@ -97,7 +97,7 @@ Yes.
 If the cameras actually do spot one of Richard Hoagland's, you know, statues or tunnels or tubes.
 
 [00:27:29] Art Bell:  
-Well, let's back up a little bit. The whole reason we sent there is not life. You know, that's certainly a possible byproduct of what they might discover, but really, we want to know about water. I think that was a prime objective. But that kind of equates to life.
+Well, let's back up a little bit. The whole reason we sent them there is not life. You know, that's certainly a possible byproduct of what they might discover, but really, we want to know about water. I think that was a prime objective. But that kind of equates to life.
 
 [00:27:46] Caller 1 (Paul):  
 Yeah, all I'm saying is, if they did get a picture of it, would the government or NASA get to show the public? Would we actually get to see it, or would they cover it up?
@@ -136,7 +136,7 @@ I live on the west side, way outside of town.
 Right.
 
 [00:29:18] Caller 2:  
-Pretty much for miles, miles around, all you see is sand, brush, and cactus. A couple weeks ago, we were me and my brother and my cousin. We were out there on my porch, relaxing, watching the sunset. And a coyote jetted through the right in front of my trailer there.
+Pretty much for miles and miles around, all you see is sand, brush, and cactus. A couple weeks ago, we were me and my brother and my cousin. We were out there on my porch, relaxing, watching the sunset. And a coyote jetted through the right in front of my trailer there.
 
 [00:29:37] Art Bell:  
 A fairly common sight in this part of the world.
@@ -438,7 +438,7 @@ So anyhow, she comes up with this information, and one of it is that the chemtra
 Did you ask her what the purpose of the chemtrails would be?
 
 [00:48:08] Caller 5 (Dan):  
-Didn't get into that much, but boy, she sure described as a spout coming out the back, coming out underneath.
+Didn't get into that that much, but boy, she sure described it as a spout coming out the back, coming out underneath.
 
 [00:48:14] Art Bell:  
 All right, I think I've got it. So somebody's sort of channeling in a way. Well, here's one scenario that I don't toss away as impossible. There have been many reports of what appear to be not the normal contrails of an airplane, but rather something else. And we've had a lot of chemical reports and guests on the subjects, and they're called chemtrails. And people are suspicious that something's coming out of these jets other than, you know, the normal contrail. Well, a wild, a wag, a wild-ass guess might be that our government or governments of the world have, in fact, determined what we're just beginning to find out now, and that is that the world is in for a massive climate change of some sort. And you have to imagine that this effort might be some attempt to make less or even stop what otherwise appears to be underway. And that's truly a wild-ass guess. That's all it is. But you know, why else would you spray? Well, you might be spraying people. You might be testing bio weapons. You might be trying to prevent some sort of disease or terrorist act, or you might be trying to change the weather. International line, you're on the air. Hello, where are you?
@@ -684,7 +684,7 @@ This is Joe, calling from the area of WNAX, the blowtorch in Yankton, South Dako
 Yankton, South Dakota. Yes, sir.
 
 [01:01:33] Caller 9 (Joe):  
-About 120 miles from there, we've had one little dusting of snow all winter.
+We're about 120 miles from there, and we've had one little dusting of snow all winter.
 
 [01:01:38] Art Bell:  
 Oh, oh, you're kidding.
@@ -1532,7 +1532,7 @@ Yeah, I got a couple things to talk about. First, to start with the ocean. We ha
 Yes,
 
 [01:37:37] Caller 21 (Morris):  
-And it makes it enough so you can go swimming, cold but bearable.
+And it makes it cold enough so you can go swimming, cold but bearable.
 
 [01:37:43] Art Bell:  
 Right.
@@ -1865,7 +1865,7 @@ Yeah. The idea of sitting down and watching TV and seeing a sports game may be o
 Yes, our entire understanding of life as it is right now, in ten years, it's hard to think of it. You know, it's hard to think of it. But in ten years or less, it could all be gone, and these would be what would be taught in the history books as good old days, you know, before it happened.
 
 [01:52:37] Caller 24 (Daniel):  
-Yeah. Well, I remember some of the good old days of the past, and they weren't so good old. And so, I don't know. Like I said, it's going to be the lucky few, and a lot of adaptation all at the same time. Basically, we're going to learn to help ourselves.
+Yeah. Well, I remember some of the good old days of the past, and they weren't so good old. And so, I don't know. Like I said, it's going to be the lucky few, and a lot of adaptation all at the same time. Basically, we're going to have to learn to help ourselves.
 
 [01:52:54] Art Bell:  
 Well, then a lot of people are in a lot of trouble.
@@ -2486,7 +2486,7 @@ Ah, Amsterdam actually sounds like fun.
 Yeah, it does. I'm thinking about going myself. It's in March 27, 28. Final question: a little bit of humor on the humorous side. What do you think all the millionaires are going to do without all their luxuries and fancy automobiles if this happens?
 
 [02:21:08] Art Bell:  
-Well, I wonder. Well, okay, thank you. Yeah, it makes me wonder about the whole social setup and how you know whether the rich, for example, will be able to insulate themselves in some way, perhaps in some parts of the world. A war, whether it will get to point where money doesn't really mean anything, or how far something like this could certainly it would be disruptive to the entire world's economy. I mean, the implications of Europe freezing are pretty severe when you think about it. If you really sit down and give this a little bit of thought. What they're suggesting is probably about to occur here, or already has begun. Would change everything we know about the world. Everything in every one of those towns that you're in, even if you didn't sound like you were in the immediately affected area. International line, you're on the air.
+Well, I wonder. Well, okay, thank you. Yeah, it makes me wonder about the whole social setup and how you know whether the rich, for example, will be able to insulate themselves in some way, perhaps in some parts of the world, or whether it will get to a point where money doesn't really mean anything, or how far something like this could certainly it would be disruptive to the entire world's economy. I mean, the implications of Europe freezing are pretty severe when you think about it. If you really sit down and give this a little bit of thought. What they're suggesting is probably about to occur here, or already has begun. Would change everything we know about the world. Everything in every one of those towns that you're in, even if you didn't sound like you were in the immediately affected area. International line, you're on the air.
 
 [02:22:06] Caller 33:  
 Yes, sir.
@@ -2495,7 +2495,7 @@ Yes, sir.
 Hello.
 
 [02:22:08] Caller 33:  
-Second time in 17 years I got through. Anyway, we want to talk about this effect with regards to the Gulf Stream. I'm amazed. Right away, I thought that there must be something very active happening in the deep parts of our planet have some kind of effect like this, and then when you mentioned, or another person on the program later mentioned the magnetic field shifting, that kind of confirmed the feeling that I had that we've got some big stuff happening deep down there.
+Second time in 17 years I got through. Anyway, we want to talk about this effect with regards to the Gulf Stream. I'm amazed. Right away, I thought that there must be something very active happening in the deep parts of our planet to have some kind of effect like this, and then when you mentioned, or another person on the program later mentioned the magnetic field shifting, that kind of confirmed the feeling that I had that we've got some big stuff happening deep down there.
 
 [02:22:42] Art Bell:  
 Well, now wait a minute. Our magnetic field has been oscillating, and it does normally. It's oscillated an awful lot more than normal. It really has.
@@ -2936,7 +2936,7 @@ All right. First of all, is I'm the one that short while ago back I drew the dra
 Ah, okay.
 
 [02:48:54] Caller 41 (Brennan):  
-And I'm looking at the one I just drew of you that finished short while ago, and I'm going to send it into you guys.
+And I'm looking at the one I just drew of you that finished a short while ago, and I'm going to send it into you guys.
 
 [02:49:00] Art Bell:  
 Why? Thank you. I think.
