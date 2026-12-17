@@ -915,10 +915,10 @@ Because again, in current batteries like your garden variety car battery, you ha
 That's right.
 
 [01:12:51] Charles Ostman:  
-Which has been around for you know a century or more. But the problem is, if you try to fill up an entire car with these things, which some of the earlier electric vehicles did, it's very bad. If a the car crashes, you have battery acid everywhere, and b the batteries don't last very long. And there's a lot of reasons why it's not so
+Which has been around for you know a century or more. But the problem is, if you try to fill up an entire car with these things, which some of the earlier electric vehicles did, it's very bad. If a the car crashes, you have battery acid everywhere, and b the batteries don't last very long. And there's a lot of reasons why it's not so good.
 
 [01:13:06] Art Bell:  
-Good. C they're very heavy.
+C, they're very heavy.
 
 [01:13:07] Charles Ostman:  
 Very heavy, and just a dangerous thing to do. By extreme contrast, and there are several companies working this now, which I won't go into because they're still under sort of patent filing. But the basic idea is
@@ -1149,10 +1149,10 @@ I would suggest there are dozens of companies now who are pushing at this becaus
 Well, that's it. But the dollars are waiting for them because all of this can be patented, right?
 
 [01:24:49] Charles Ostman:  
-That's part of the process. Now, just to tell the audience how this works: usually, when venture capital groups say we like something, let's have a look at it. The first thing they want to know is what's the patent status. I mean, that's not the beginning of the
+That's part of the process. Now, just to tell the audience how this works: usually, when venture capital groups say we like something, let's have a look at it. The first thing they want to know is what's the patent status. I mean, that's not the beginning of the process.
 
 [01:25:00] Art Bell:  
-Process. Of course, of course, because that's if they're going to invest money, they want to know they're going to get a return.
+Of course, of course, because that's if they're going to invest money, they want to know they're going to get a return.
 
 [01:25:05] Charles Ostman:  
 That is exactly right, and you know, this is a good and a bad thing. I'm not saying this is a panacea. I'm just saying this is how that particular process works. But to to kind of carry on a step further, I think that there are many people now who are much more willing to recognize that we have to sort of turn a corner in terms of our energy policy, not just with cars but with everything, electrical grids, and the whole nine yards. So the acceptance of looking at new things is much greater than it was before, and therefore the motivation to invest in these things is much more than it once was. And I think that actually is a good thing.
@@ -2349,11 +2349,8 @@ Hey, Ed,
 [02:41:56] Caller 24 (Ed):  
 And I was wondering to ask Charles, is this photovoltaic paint actually available now? And who would we contact? Is there websites?
 
-[02:42:06] Charles Ostman:  
-I'll go for
-
 [02:42:06] Art Bell:  
-That. I'd like to know too.
+I'll go for that. I'd like to know too.
 
 [02:42:08] Charles Ostman:  
 Well, I don't know about the paint specifically because I haven't interacted with the company that produces it, but I have interacted with companies who are producing the the printed foils or the laminates that are organic material based solar photovoltaics.
