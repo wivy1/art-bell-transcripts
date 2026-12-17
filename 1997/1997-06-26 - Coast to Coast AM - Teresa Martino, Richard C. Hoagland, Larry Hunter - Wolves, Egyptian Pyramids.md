@@ -1655,7 +1655,7 @@ Or the policeman either. Yes, but I got their stories and I cross referenced it 
 Aware of it. All right, gentlemen, we've got a pause right there. When we come back, the big news. This has been leading up to what we're about to tell you is going on inside the pyramid, with nobody's knowledge, has secretly been going on for some time. So brace yourself. I promise you that coming up in this next half hour, because I realize we'll lose many of you at the end of this half hour. So it's all coming together. Stay right where you are. This is CBC.
 
 [02:18:56] Ross Mitchell:  
-Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:20] Art Bell:  
 Once again, here I am, and we're going to get right down to it in a moment, folks. I promise. If I have to ring next, we're going to get down to it because I realize we've got just about a half hour here, and that's it. Before some of you will lose us,  All right, now back to Richard C. Hoagland and Larry Hunter. Larry's in L.A. Richard is in or near Manhattan. And gentlemen, we have got to get to it. That's it. We got to get to it now.
@@ -2264,7 +2264,7 @@ Be in my notes because over the last, well, ever since I exposed the sabotage ag
 Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about it until now.
 
 [02:59:14] Ross Mitchell:  
-Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:00:20] Art Bell:  
 Top of the morning, everybody. I am Art Bell, and in a moment we'll get back to our guests, and we'll sort of wrap this up, and we'll kind of put it in perspective so you understand the significance of what you're hearing.  All right. Just side note. This in from Reuters, and Richard will no doubt find this interesting. An unmanned progress cargo craft carrying vital repair supplies to the damaged Mir space station is going to be launched on July fourth, or at latest July fifth, but in all probability July fourth. They just announced. So interesting date, eh, Richard?
