@@ -231,10 +231,10 @@ This is east of the Rockies.
 Oh,
 
 [00:33:59] Art Bell:  
-I'm. The number you want to call is 1-800-618-8255. Hold
+I'm. The number you want to call is 1-800-618-8255.
 
 [00:34:06] Caller 2:  
-On, I don't even have a pen.
+Hold on, I don't even have a pen.
 
 [00:34:06] Art Bell:  
 Well, that's the number. All right. So thank you very much for the call, and I'll repeat it again: 1-800-618-8255. West of the Rockies, east of the Rockies, it's 1-800-825-5033. Again, east, you're on the air. Hi.
