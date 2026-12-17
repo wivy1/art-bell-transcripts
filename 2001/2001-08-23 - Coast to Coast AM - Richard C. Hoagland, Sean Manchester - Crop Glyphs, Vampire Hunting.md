@@ -14,7 +14,7 @@ Now, one-time advisor to NASA, of course, science advisor. Height, Angstrom Scie
 Good evening, Art. Hi there. At your melodramatic best.
 
 [00:04:06] Art Bell:  
-Well, it's, you listen, this is a pretty dramatic crop circle. No matter what you think of it, this is dramatic stuff.
+Well, it's... you... listen, this is a pretty dramatic crop circle. No matter what you think of it, this is dramatic stuff.
 
 [00:04:14] Richard C. Hoagland:  
 Well, the more I got into it today, after having heard it last night and followed up, and as you said, you know, it is something that deserves careful study, and we've done a lot of studying today, and we've got some pretty intriguing links and dots to connect tonight.
@@ -47,10 +47,10 @@ And the weaving and the pixel size of the little cells that make up a picture, l
 Yes.
 
 [00:05:35] Richard C. Hoagland:  
-Are specifically designed, obviously, to dismiss the idea that this was easily hoaxed. Because if you or I were go out in the field, you know, and try to start to do this, this thing is about 120 feet tall and maybe 75 feet wide. It's got the same proportions, by the way, as our friend on Mars, roughly. It has a left and right half. The right half is a little different from the left half. It's laid in a field at an angle to the tram lines.
+Are specifically designed, obviously, to dismiss the idea that this was easily hoaxed. Because if you or I were to go out in the field, you know, and try to start to do this, this thing is about 120 feet tall and maybe 75 feet wide. It's got the same proportions, by the way, as our friend on Mars, roughly. It has a left and right half. The right half is a little different from the left half. It's laid in a field at an angle to the tram lines.
 
 [00:06:04] Art Bell:  
-There's a look on the right hand side. Clearly, I see macrame erosion.
+There's a... look, on the right-hand side, clearly, I see macrame erosion.
 
 [00:06:10] Richard C. Hoagland:  
 Well, yeah, the cell size is bigger, but this is a very artistic and sophisticated production. And given that it appeared in one night, you know, and it's got this intricate, multiple levels of complexity. This isn't just a bunch of simple circles in the field.
@@ -62,7 +62,7 @@ Right.
 This is an incredible. There are probably I haven't counted all of them, but there are probably upwards of 200 individual little cells that are woven in the wheat to make this thing. And the size changes as you go from the right, which is the shadowed side, to the left, which is the sunlit side. The sun is supposed to be shining from the left. You can see a shadow of the nose on the right. You can see these deep eye sockets that indicate to me that we have a massive eyebrow ridge, a primitive hominid. Now, where have you heard me use that phrase before? But to describe the left-hand side of our friend on Mars, right? That's right.
 
 [00:07:09] Art Bell:  
-That's right.
+That's right, that's right.
 
 [00:07:10] Richard C. Hoagland:  
 So I'm looking at this and I'm saying, okay.
@@ -77,7 +77,7 @@ Heavy browed. This is a primitive hominid. It's not an alien. It's not a gray. I
 I never looked like that. You might have looked like that.
 
 [00:07:32] Richard C. Hoagland:  
-Ancient ancestors. You would find. Go to your National Geographic. You know, the last several years of issues where they've dealt with anthropological issues, and you will see this type of image staring back at you, as representative of what we used to be. So then you ask yourself: This is, by the way, the first time a face, in this intricate manner, has ever appeared at any of the quote crop circles at any time in the whole phenomenon going back to the seventies.
+Ancient ancestors. You would find... go to your National Geographic. You know, the last several years of issues where they've dealt with anthropological issues, and you will see this type of image staring back at you, as representative of what we used to be. So then you ask yourself: This is, by the way, the first time a face, in this intricate manner, has ever appeared at any of the quote crop circles at any time in the whole phenomenon going back to the seventies.
 
 [00:07:58] Art Bell:  
 Yeah, absolutely. Ever. Nobody's ever seen this until now.
@@ -92,7 +92,7 @@ No, it was a caller's last night. I mean, everybody said the same thing. I kept 
 Let us scroll down from where we have Hoagland images on your site.
 
 [00:08:49] Art Bell:  
-Okay, we've got to redirect people a little bit. In other words, go to my website, `ArtBell.com`, then go to Program Tonight's Guest Info, then down to Richard C. Hoagland's name right there at the top, actually, and then simply click on New Crop Formation Images. That's what Richard has put up tonight for us to look at.
+Okay, we've got to redirect people a little bit. In other words, go to my website, `artbell.com`, then go to Program Tonight's Guest Info, then down to Richard C. Hoagland's name right there at the top, actually, and then simply click on New Crop Formation Images. That's what Richard has put up tonight for us to look at.
 
 [00:09:07] Richard C. Hoagland:  
 Yeah, we've got seven images arrayed one through seven, top to bottom. Right. And the one we've been discussing is the first image. So you're now going to want to, when you get to that link, go down to image number two, and this is where things for me about midday got really exciting, because what you see there is a wide angle aerial shot taken in the last few days. This, by the way, image appeared on August 19th, as near as we can find out.
