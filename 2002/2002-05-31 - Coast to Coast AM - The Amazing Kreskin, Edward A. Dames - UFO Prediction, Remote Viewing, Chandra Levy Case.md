@@ -8,10 +8,10 @@
 From the high desert and the Great American Southwest, I bid you good evening, good morning, good afternoon in all of Earth's time zones, worldwide coverage, and the program is called Coast to Coast AM. I'm Art Bell. It's great to be here. In a moment, we're going to hear from the Amazing Kreskin. Now he is asked for five minutes of air time, so that's what we're going to give him, and it's going to be interesting to see what he has to say. I I assume. No, I don't know what he's going to say. So I assume it's going to have something to do with his prediction, but maybe not. He says, " quote I'm convinced that in May or June of this year, we are then May, right? The largest sighting to date, that's UFO sighting, will take place in the Nevada desert. Probably, he says, the largest sighting in the past century. And he is so convinced of the accuracy of that prediction that he's put up fifty grand to an as yet unnamed charity. If it does not happen, so in a moment, for whatever reason, we're going to have the Amazing Kreskin. He's got an announcement, and I'm every bit as curious as you. night, Saturday morning. In a second, Kreskin. In the next hour, Ed Dames. First item up on the agenda is the Levy case, Chandra Levy. So we'll ask him about that, of course, and then we will move on from there. But any night that has Major Dames included in it is going to be a wild night of talk radio. That would be this night, believe me. Let's let's now see with the man who's got fifty thousand dollars out on the hook, virtually suggesting, saying that a gigantic UFO, perhaps largest ever sighted in the century, will or perhaps may appear above my very head here from I think the Silverton in Las Vegas where he's performing is Kreskin.
 
 [00:02:18] The Amazing Kreskin:  
-Art, how are you? And and my regards too from a writer who I guess is going to be with you, tomorrow, Dannion Brinkley, who is came to the show. Danyan
+Art, how are you? And and my regards too from a writer who I guess is going to be with you, tomorrow, Dannion Brinkley, who came to the show.
 
 [00:02:29] Art Bell:  
-Brinkley, yeah.
+Dannion Brinkley, yeah.
 
 [00:02:29] The Amazing Kreskin:  
 I've got it, and I appreciate the time because you've been important guests. And sometime in the future, I'd like to share with you my comments on the Levy case because this goes back to when it first broke. But that's a whole other story. Okay. Our reason I'm calling you is first of all, the thousands of people who called, officers at my office and everywhere else. I I owe this to you. I can't I can't talk to all of you folks. I understand how you feel and the tremendous curiosity and the interest and so forth. So I made a decision because I cannot address three three hundred three thousand some calls. You have to understand this, and this is why I decided to do first of all.
@@ -20,13 +20,13 @@ I've got it, and I appreciate the time because you've been important guests. And
 So we generated a few calls for you.
 
 [00:03:08] The Amazing Kreskin:  
-You sure have calls from Ireland, from I would go on and on. Yes, yes. But I owe this. I owe this out of all integrity. First of all, since I'm going to, I made it. I'm going to announce nationally, and the Associated Press is going to attend on Monday, the day that this incident will happen. It will happen next week. I'm going to announce the approximate time of the day it will take place. All right. However, there's concern. There's concern with the police and everybody else of masses. I don't want to go in, but because documentary cues are coming in as well as press and everything else, I think what I have to do is this. We sort this. I'm going to just hold a meeting, not a show. No one is to come here. Please, folks, do not come here expecting a show. The Silverton here in in in in Las Vegas is going to set aside a gigantic room. Those who want to attend the the event as a group, because we don't want chaos on the desert. I've been on the desert at night. I have visions. Don't worry, look,
+You sure have calls from Ireland, from I would go on and on. Yes, yes. But I owe this. I owe this out of all integrity. First of all, since I'm going to, I made it. I'm going to announce nationally, and the Associated Press is going to attend on Monday, the day that this incident will happen. It will happen next week. I'm going to announce the approximate time of the day it will take place. All right. However, there's concern. There's concern with the police and everybody else of masses. I don't want to go in, but because documentary cues are coming in as well as press and everything else, I think what I have to do is this. We sort this. I'm going to just hold a meeting, not a show. No one is to come here. Please, folks, do not come here expecting a show. The Silverton here in Las Vegas is going to set aside a gigantic room. Those who want to attend the the event as a group, because we don't want chaos on the desert. I've been on the desert at night. I have visions. Don't worry, look,
 
 [00:04:14] Art Bell:  
 You don't worry about my listeners. They can handle this.
 
 [00:04:16] The Amazing Kreskin:  
-No, no, but but at the same time, people can't be running about with with with press to interview them and understand, you know how, you know what has happened. So I'm going to have a meeting at 7:30 Monday here, and those who are really serious, I will explain to them exactly where we pick the site where people can gather with relative safety. I mean, this is not these places are not lit. You're going to get to get.
+No, no, but but at the same time, people can't be running about with press to interview them and understand, you know how, you know what has happened. So I'm going to have a meeting at 7:30 Monday here, and those who are really serious, I will explain to them exactly where we pick the site where people can gather with relative safety. I mean, this is not these places are not lit. You're going to get to get.
 
 [00:04:41] Art Bell:  
 In other words, so you're going to nail it right down to the exact time, the day and time.
@@ -44,7 +44,7 @@ Nighttime. That's the concern.
 It's going to be nighttime.
 
 [00:04:55] The Amazing Kreskin:  
-It's going to be late. It's going to be late art. That's that's the concern, and I I just don't want. Listen, I I'm excited, but damn it, it is it is going to
+It's going to be late. It's going to be late, Art. That's that's the concern, and I I just don't want. Listen, I I'm excited, but damn it, it is it is going to
 
 [00:05:02] Art Bell:  
 Be it is going to be in my show, isn't it?
@@ -62,7 +62,7 @@ No, but I think I should offer a number just in case there's confusion because I
 All right, all right, we got that down. All right. So, what is your number?
 
 [00:05:31] The Amazing Kreskin:  
-It's at the Silverton 702. 2637777. It's 2637777. I can't speak to anyone. They will be courteously explained the time and and and art. It will happen next week and and Monday. I will give.
+It's at the Silverton 702-263-7777. It's 263-7777. I can't speak to anyone. They will be courteously explained the time and and and art. It will happen next week and and Monday. I will give.
 
 [00:05:49] Art Bell:  
 No, hold it, hold it, hold it, hold it, hold it. Let me be clear about this. You're giving out this number and you're saying people can call it and find out when.
@@ -85,10 +85,10 @@ That's what.
 That's it.
 
 [00:06:39] Art Bell:  
-Okay. I mean, all right. All right. And
+Okay. I mean, all right. All right.
 
 [00:06:41] The Amazing Kreskin:  
-I appreciate the time, Art. Very, very much.
+And I appreciate the time, Art. Very, very much.
 
 [00:06:43] Art Bell:  
 Oh, happy to give it.
@@ -251,7 +251,7 @@ Oh, you're talking about the number of craft.
 You would have him on when he felt something coming.
 
 [00:21:55] Art Bell:  
-Yeah, yeah, and and and that's exactly what he did. He came on when he said he's now discerned the date and the time this is going to happen. So it's appropriate that he come back, and but that's even though he didn't give us the date and time, which he could have. He obviously wants to have a meeting to announce this, but you know, all things considered, he still got to say it's a pretty cojones filled prediction, especially when you get down to naming the the the date and the time, even even though he didn't name it here, in a pretty close in. I mean, probably now closer than the end of June, because originally it was either in May or June, right? So it's now almost June. The timeline is closing in, but but to name the the exact date and time. huh. wildcard line, you're on the air. Hello.
+Yeah, yeah, and that's exactly what he did. He came on when he said he's now discerned the date and the time this is going to happen. So it's appropriate that he come back, and but that's even though he didn't give us the date and time, which he could have. He obviously wants to have a meeting to announce this, but you know, all things considered, he still got to say it's a pretty cojones filled prediction, especially when you get down to naming the date and the time, even even though he didn't name it here, in a pretty close in. I mean, probably now closer than the end of June, because originally it was either in May or June, right? So it's now almost June. The timeline is closing in, but but to name the the exact date and time. huh. wildcard line, you're on the air. Hello.
 
 [00:22:55] Caller 2:  
 Hello, Art.
