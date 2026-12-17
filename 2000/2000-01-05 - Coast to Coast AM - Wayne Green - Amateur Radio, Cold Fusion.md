@@ -2093,7 +2093,10 @@ Good morning,
 Brett from Santa Cruz.
 
 [02:18:30] Art Bell:  
-Hi, Brett. West of the Rockies, call toll free 1-800-618-8255.
+Hi, Brett.
+
+[02:18:31] Art Bell (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
 
 [02:18:37] Caller 19 (Brett):  
 You mentioned there is a
