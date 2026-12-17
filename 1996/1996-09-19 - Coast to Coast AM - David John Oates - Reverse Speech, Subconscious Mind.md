@@ -2768,16 +2768,16 @@ Yes.
 All right.
 
 [02:50:52] Caller 19 (Jane):  
-I really hated that I missed the first hour. Okay. Also, I wanted to ask the sleep paralysis thing. Yes. Recently, I heard show on sleep disorders, and the lady was saying that when you're in the REM state, the dream state,
+I really hated that I missed the first hour. Okay. Also, I wanted to ask the sleep paralysis thing. Yes. Recently, I heard a show on sleep disorders, and the lady was saying that when you're in the REM state, the dream state,
 
 [02:51:09] Art Bell:  
-Yes,
+Yes.
 
 [02:51:10] Caller 19 (Jane):  
-You're you you are paralyzed. She said because if you didn't, you would get up and act out your dreams. So I don't know if that's the same thing that your other callers are talking about, but maybe they're just dreaming.
+You are paralyzed. She said because if you didn't, you would get up and act out your dreams. So I don't know if that's the same thing that your other callers are talking about, but maybe they're just dreaming.
 
 [02:51:23] Art Bell:  
-I I don't think so.
+I don't think so.
 
 [02:51:26] Caller 19 (Jane):  
 I've never had it. I hope it never happens to me.
@@ -2786,13 +2786,13 @@ I've never had it. I hope it never happens to me.
 It's not fun. It's very disturbing. That's all I can say. And and I just told the story about myself.
 
 [02:51:36] Caller 19 (Jane):  
-Yeah, that was that was interesting.
+Yeah, that was interesting.
 
 [02:51:38] Art Bell:  
 Interesting.
 
 [02:51:39] Caller 19 (Jane):  
-And then one other comment about the reverse speech when I think it was a fax. They said, did he ever study animals? Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say that?
+And then one other comment about the reverse speech when I think it was a fax. They said, "Did he ever study animals?" Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say that?
 
 [02:51:56] Art Bell:  
 Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and we heard examples of both. You want to record your parrot?
@@ -2807,19 +2807,19 @@ Okay,
 That's all I had this morning, and it was a really good show. Maybe you could have him again.
 
 [02:52:08] Art Bell:  
-Ah, no doubt. Yeah, Pollywanna cracker really means dumb, stupid human. I'm hungry. East of the Rockies, you're on the air.
+Ah, no doubt. Yeah, "Polly wanna cracker" really means, "Dumb, stupid human. I'm hungry." East of the Rockies, you're on the air.
 
 [02:52:17] Caller 20 (Chris):  
-Hi, this is Chris in Seminole, and I want to say that I'm out and about quite often, but usually I don't, I don't recognize it until I'm already out there. But I've found that it it helps quite a lot to move your neck if you if you feel the need to want to move much more quickly. But
+Hi, this is Chris in Seminole, and I want to say that I'm out and about quite often, but usually I don't, I don't recognize it until I'm already out there. But I've found that it helps quite a lot to move your neck if you feel the need to want to move much more quickly. But
 
 [02:52:37] Art Bell:  
 Well, a lot of people can't move at all.
 
 [02:52:40] Caller 20 (Chris):  
-Well, this has helped, but I've I found that moving my neck doesn't much faster. And the the it said that the energy comes in through your medulla oblongata at the the base of your your spine or the base your neck. I mean. And what did you
+Well, this has helped, but I've found that moving my neck does it much faster. And the... it said that the energy comes in through your medulla oblongata at the base of your spine or the base of your neck, I mean.
 
 [02:52:55] Art Bell:  
-Well, sir? What what did you think of the man who talked about the motor part of your brain and sleepwalking versus the intellectual part of your brain and sleep paralysis?
+And what did you... Well, sir, what did you think of the man who talked about the motor part of your brain and sleepwalking versus the intellectual part of your brain and sleep paralysis?
 
 [02:53:07] Caller 20 (Chris):  
 I don't know, but I believe your astral body resynchronizes with your physical body, and you just need to give it time.
@@ -2831,7 +2831,7 @@ Well, right now my physical body has got to end the program.
 Oh, thank you.
 
 [02:53:18] Art Bell:  
-Because that's it. So you you know what the honors are?
+Because that's it. So you know what the honors are?
 
 [02:53:22] Caller 20 (Chris):  
 I believe so.
@@ -2843,4 +2843,4 @@ Well, it’s been a while. All right. Well, let's hear your best shot.
 Oh, good night, America.
 
 [02:53:30] Art Bell:  
-You've got it, Dan. All right. Well, that's it. I'm sorry. Clock says we've got to go. If you get a repeat of the first hour, trust me, you don't want to miss what's coming up from the High Desert. I'm Art Bell. Good night, America.
+You've got it, Dan. All right. Well, that's it. I'm sorry. Clock says we've got to go. If you get a repeat of the first hour, trust me, you don't want to miss what's coming up. From the High Desert, I'm Art Bell. Good night, America.
