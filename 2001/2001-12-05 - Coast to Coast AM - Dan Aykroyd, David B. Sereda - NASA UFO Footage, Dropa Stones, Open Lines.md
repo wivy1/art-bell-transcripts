@@ -538,25 +538,25 @@ It's really wonderful. I've had people with me, and we've been rapt and just gri
 Okay, you're going to be doing a program kind of like this, aren't you?
 
 [00:47:54] Dan Aykroyd:  
-Well, one can never do a program of the scope and quality of the Art Bell show in any medium. I don't. I don't think.
+Well, one can never do a program of the scope and quality of the Art Bell show in any medium, I don't- I don't think.
 
 [00:48:01] Art Bell:  
 Very kind.
 
 [00:48:02] Dan Aykroyd:  
-However, I am. I am attempting to catalog on video on the Sci-Fi Channel and treat with you know the proper degree of respect and humor and perhaps skepticism some of the theories that have been put forth and that will be put out there, which is the name of the show, by the leading experts in the fields which I've been interested in. I guess since being a teenager and being exposed to my father's and my family's interest in supernatural and paranormal occurrences. Now this ranges from healers to the apparition at Fatima to religious rapture to spontaneous combustion. All of the things are basically that you know that interests us.
+However, I am. I am attempting to catalog on video on the Sci-Fi Channel and treat with you know the proper degree of respect and humor and perhaps skepticism some of the theories that have been put forth and that will be put *Out There*, which is the name of the show, by the leading experts in the fields which I've been interested in, I guess, since being a teenager and being exposed to my father's and my family's interest in supernatural and paranormal occurrences. Now this ranges from healers to the apparition at Fatima to religious rapture to spontaneous combustion. All of the things are basically that- you know, that interest us.
 
 [00:48:48] Art Bell:  
 Yes,
 
 [00:48:48] Dan Aykroyd:  
-As folkloric inquirers, I'm not a scientist, and I'll never say I am. But I am an entertainer, and it is entertaining. And it and I am a folkloric researcher, and so under that sort of umbrella, I think I'm going to be able to make some very interesting inquiries and have really fascinating guests on, and hopefully open up to get some answers and maybe look where we're going in the future as a species, as a body of spirits, and point to maybe the fact that there will be some positive revelation that will affect mankind in a good sense, and God knows we need it today.
+As folkloric inquirers. I'm not a scientist, and I'll never say I am. But I am an entertainer, and it is entertaining. And it- and I am a folkloric researcher, and so under that sort of umbrella, I think I'm going to be able to make some very interesting inquiries and have really fascinating guests on, and hopefully open up to get some answers and maybe look where we're going in the future as a species, as a body of spirits, and point to maybe the fact that there will be some positive revelation that will affect mankind in a good sense, and God knows we need it today.
 
 [00:49:28] Art Bell:  
 So you'll probably touch base with a number of guests I've had on the program.
 
 [00:49:33] Dan Aykroyd:  
-No doubt, of course, and we'll get them on camera there, and I will attempt to open up to the sci-fi audience, which I imagine you know it's about seven hundred thousand people we estimate, you know, given their current ratings. Some of these ideas, and hopefully expose some of these people too to for commercial purposes, so they can sell their tapes and books and get a living out of the way that they've devoted their lives, like Steven Greer and Linda Moulton Howe. You know, they've devoted their lives to this.
+No doubt, of course, and we'll get them on camera there, and I will attempt to open up to the sci-fi audience, which I imagine you know it's about seven hundred thousand people we estimate, you know, given their current ratings. Some of these ideas, and hopefully expose some of these people too to- for commercial purposes, so they can sell their tapes and books and get a living out of the way that they've devoted their lives, like Steven Greer and Linda Moulton Howe. You know, they've devoted their lives to this.
 
 [00:50:09] Art Bell:  
 They sure have.
