@@ -1280,7 +1280,7 @@ Yes, it is. It's very self-sustaining. The only thing that we maybe in some area
 All right, there you are, doctor. Hold it right there, we're at the top of the hour. We'll be right back, folks.
 
 [01:23:45] Art Bell:  
-Especially in view of what Ed Dames had to say, which was fascinating. No matter what you think about Ed Dames, this is an interesting UFO photograph. Just go to the my website `www.artbell.com`. Go to the What's New area and click on. Let's see. What does it say there? It says new UFO picture from a digital archive. Da. Shouldn't be too hard to get to, right? Take a look at that and let me know what you think. All right. Now back to Dr. David Anderson, who's located way way back east. Where are where is your where are your laboratories?
+Especially in view of what Ed Dames had to say, which was fascinating. No matter what you think about Ed Dames, this is an interesting UFO photograph. Just go to my website `www.artbell.com`. Go to the What's New area and click on… let's see, what does it say there? It says, “New UFO picture from a digital archive.” Duh. Shouldn't be too hard to get to, right? Take a look at that and let me know what you think. All right. Now back to Dr. David Anderson, who's located way way back east. Where are where is your where are your laboratories?
 
 [01:24:20] David Anderson:  
 Our laboratories are located in Long Island, New York.
@@ -1289,7 +1289,7 @@ Our laboratories are located in Long Island, New York.
 Interesting place, actually. A lot of interesting and sometimes worrisome research is being done on Long Island, isn't it?
 
 [01:24:32] David Anderson:  
-Well, yeah. With I guess the Brookhaven Labs here, and sometimes get a lot of attention for different things. But actually, it's a pretty quiet place.
+Well, yeah. I guess the Brookhaven Labs here sometimes get a lot of attention for different things. But actually, it's a pretty quiet place.
 
 [01:24:41] Art Bell:  
 What do you think about Brookhaven? I mean, is there the possibility, just very quickly, that they could push a button and we could suddenly have a minor bang, which would be all it would take.
@@ -1490,13 +1490,15 @@ Holy smokes!
 Now,
 
 [01:42:33] Art Bell:  
-All right, listen, we're at a break point here, doctor. Hold on, we're at the bottom of the hour. Do you believe all of this is going on right here in the good USA, good old USA, right in on Long Island, and we've got the man who's doing it, Doctor David Anderson. So you might just be hearing something new tonight. Are you surprised by what you're hearing? Intrigued? I am. Stay right where you are. This is Coast to Coast AM. All right. I can't resist Doctor David Anderson doing a fabulous job tonight, describing his research laboratory research ongoing right now. Doctor Anderson, are you there?
+All right, listen, we're at a break point here, doctor. Hold on, we're at the bottom of the hour. Do you believe all of this is going on right here in the good USA, good old USA, right in on Long Island, and we've got the man who's doing it, Doctor David Anderson. So you might just be hearing something new tonight. Are you surprised by what you're hearing? Intrigued? I am. Stay right where you are. This is Coast to Coast AM.
+
+All right. I can't resist. Doctor David Anderson doing a fabulous job tonight, describing his research, laboratory research ongoing right now. Doctor Anderson, are you there?
 
 [01:43:12] David Anderson:  
 Yes, I am.
 
 [01:43:13] Art Bell:  
-All right. Here's this curious guy who's still awake after having a, no doubt, a invigorating, hormone producing debate in the first hour. Richard C. Hoagland.
+All right. Here's this curious guy who's still awake after having a, no doubt, an invigorating, hormone-producing debate in the first hour. Richard C. Hoagland.
 
 [01:43:25] Richard C. Hoagland:  
 Well, I'm working on a new book.
