@@ -85,7 +85,7 @@ I'm glad you said that. I wouldn't either. I like vampires, and I'm not a woman.
 My wife is fascinated by vampires as well as most women are in some sort of probably better not to comment on way, I suppose. Whitley, listen, I could read, you heard me read the story from CNN that was airing I think yesterday or the day before on CNN.
 
 [00:08:31] Whitley Strieber:  
-But you know there was an article in Nature magazine, which is that super prestigious scientific magazine, I think in issue before last or about a month ago anyway, to the effect essentially saying that what we said in our book could happen. I mean, that the ocean currents are slowing down, and if they stop, or when they stop, there's going to be a huge climate flip. And I thought to myself, you know, why did we went out there and we got the lousy reviews, basically saying, " Oh, this couldn't happen." We got that Matt Lauer coming after us, looking down his nose at us on the Today Show. At least I thought he did.
+But you know there was an article in Nature magazine, which is that super prestigious scientific magazine, I think in issue before last or about a month ago anyway, to the effect essentially saying that what we said in our book could happen. I mean, that the ocean currents are slowing down, and if they stop, or when they stop, there's going to be a huge climate flip. And I thought to myself, you know, why did we went out there and we got the lousy reviews, basically saying, "Oh, this couldn't happen." We got that Matt Lauer coming after us, looking down his nose at us on the Today Show. At least I thought he did.
 
 [00:09:15] Art Bell:  
 Oh, yes, he did.

@@ -349,7 +349,7 @@ Can I suggest one quick avenue of inquiry? Our navy, you know damn well, has bee
 It's worth asking.
 
 [00:42:37] Art Bell:  
-They'll probably say, " Sorry, yeah, we don't know anything." Yeah, but they do know something. You know they know what's around the waters of Cuba. You just know they do, Linda.
+They'll probably say, "Sorry, yeah, we don't know anything." Yeah, but they do know something. You know they know what's around the waters of Cuba. You just know they do, Linda.
 
 [00:42:47] Linda Moulton Howe:  
 Yeah.

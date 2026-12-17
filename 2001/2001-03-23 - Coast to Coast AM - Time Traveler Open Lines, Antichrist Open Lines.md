@@ -1384,7 +1384,7 @@ Oh yeah.
 Eating vegetables all that time, and oh, would they be angry?
 
 [01:16:58] Caller 10 (Jason):  
-The interesting thing is, is we all expect that a good ninety percent of the population won't be around within forty years because of the incubation period for it. But nothing has really happened. People haven't changed their lives or anything. There was a little bit of panic, but everybody just kind of went, " Oh well, here it comes." So let's just live our lives.
+The interesting thing is, is we all expect that a good ninety percent of the population won't be around within forty years because of the incubation period for it. But nothing has really happened. People haven't changed their lives or anything. There was a little bit of panic, but everybody just kind of went, "Oh well, here it comes." So let's just live our lives.
 
 [01:17:21] Art Bell:  
 Well, hey, listen, thanks for the really jolly news from Europe from 2008. Obviously, you made it, so there's a little bit of hope. Might have to be like winning the lottery, but somebody got through.

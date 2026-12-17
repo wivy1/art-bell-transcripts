@@ -313,7 +313,7 @@ Oh really?
 Yeah. Which is 800-898-0284, and anyone who wants to call there get it now.
 
 [00:36:24] Art Bell:  
-This is a really good book, folks. By the way, it really is a good book. Everybody I talk to, my friends, aside from myself, my own testimony, my friends are coming to me and saying, " Boy, boy, is The Key a good book?"
+This is a really good book, folks. By the way, it really is a good book. Everybody I talk to, my friends, aside from myself, my own testimony, my friends are coming to me and saying, "Boy, boy, is The Key a good book?"
 
 [00:36:39] Whitley Strieber:  
 Thank you.

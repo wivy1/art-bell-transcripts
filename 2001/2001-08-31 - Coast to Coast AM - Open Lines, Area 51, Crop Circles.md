@@ -340,7 +340,7 @@ And they formed up on the bear. You know, they'd be taking pictures. They'd be t
 Right.
 
 [00:32:35] Caller 6 (Matt):  
-And her and the senior pilot said, "Say, Ivan, do you guys know you're headed through the Bermuda Triangle on your way to Havana?" And everybody laughed except for one Russian who said, " The Bermuda Triangle is nothing but a tool that capitalists use to frighten the masses."
+And her and the senior pilot said, "Say, Ivan, do you guys know you're headed through the Bermuda Triangle on your way to Havana?" And everybody laughed except for one Russian who said, "The Bermuda Triangle is nothing but a tool that capitalists use to frighten the masses."
 
 [00:32:54] Art Bell:  
 Ah ha ha ha!

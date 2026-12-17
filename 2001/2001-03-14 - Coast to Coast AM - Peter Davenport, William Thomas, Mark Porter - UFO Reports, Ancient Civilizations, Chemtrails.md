@@ -214,7 +214,7 @@ You mean like a picture of Jesus, for example, on the wall,
 Or statues, this and that, things made by men's hands.
 
 [00:35:55] Art Bell:  
-Yeah, but there are idols. See, they're okay because they're Christian idols. There are idols. It's other idols that are idol idols. No, I can't agree with. It's like the Taliban. You know, the Taliban in Afghanistan. They look at Buddha and they say, " Oh, look at that idol." Yeah, they're not God.
+Yeah, but there are idols. See, they're okay because they're Christian idols. There are idols. It's other idols that are idol idols. No, I can't agree with. It's like the Taliban. You know, the Taliban in Afghanistan. They look at Buddha and they say, "Oh, look at that idol." Yeah, they're not God.
 
 [00:36:13] Caller 3:  
 Well, people worship these things.

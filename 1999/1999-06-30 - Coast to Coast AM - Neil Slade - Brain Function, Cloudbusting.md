@@ -61,7 +61,7 @@ Money dries up. So he thought, well, what can I do? And he thought about it. Wel
 No kidding.
 
 [00:08:19] Neil Slade:  
-Yeah, and so he went on that show, and he did well. And then he ended up on another show, and I can't recall what show it was, but he won $16,000 on that show. So he saved that money, and then a Hollywood producer saw him on the Groucho Marx show, and he said, " Hey, that-" I says, "I know a good phony when I see one, and that guy is a great one." Right? Because what Lingo did is he dressed up. He was from Colorado.
+Yeah, and so he went on that show, and he did well. And then he ended up on another show, and I can't recall what show it was, but he won $16,000 on that show. So he saved that money, and then a Hollywood producer saw him on the Groucho Marx show, and he said, "Hey, that-" I says, "I know a good phony when I see one, and that guy is a great one." Right? Because what Lingo did is he dressed up. He was from Colorado.
 
 [00:08:55] Art Bell:  
 Yeah,
