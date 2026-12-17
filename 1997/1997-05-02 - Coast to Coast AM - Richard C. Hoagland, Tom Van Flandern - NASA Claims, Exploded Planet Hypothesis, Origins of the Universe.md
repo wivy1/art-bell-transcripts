@@ -25,7 +25,7 @@ I'm doing great, and we are going to have our first for real meeting. We had kin
 Well, good. Now you get to talk to everybody around San Antonio. So, what do you want to tell them? What's going to happen tomorrow?
 
 [00:02:21] Caller 1 (Floyd):  
-I'm saying tomorrow. We're talking about Saturday, May third, right? At twelve noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and O'Blate Street.
+I'm saying tomorrow. We're talking about Saturday, May third, right? At twelve noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and Oblate Street.
 
 [00:02:37] Art Bell:  
 I like the name, the Unlimited Thought Bookstore.
@@ -43,7 +43,7 @@ Right, we're going to start at twelve noon tomorrow. We'll be there till three, 
 You can draw a lot of people. All right. Well, that's tomorrow in San Antonio. Then one more time, tell them where it is.
 
 [00:03:24] Caller 1 (Floyd):  
-Yeah, we're saying tomorrow, but it's actually it's Saturday. Yeah, today. Saturday, May third. Right. From twelve noon to three p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblete.
+Yeah, we're saying tomorrow, but it's actually it's Saturday. Yeah, today. Saturday, May third. Right. From twelve noon to three p.m. Unlimited Thought Bookstore, intersection of Blanco Road and Oblate.
 
 [00:03:35] Art Bell:  
 All right, my friend. Let us know how it turns out.
@@ -94,7 +94,7 @@ Of course.
 All right. Last night, I'm sure you both had an opportunity to listen. We had two people from NASA here, a rather unusual opportunity to to have NASA present, in the personages of Don Savage and Ray Villard. And I guess I would be interested in your takes on what you heard last night, and that will take us, I suppose, many places. Who would like to begin? Tom, go ahead.
 
 [00:05:17] Tom Van Flandern:  
-Okay. Well, it seems as though NASA has had a a long history of having difficulty dealing with new paradigms. I'm thinking, especially when it was first brought to NASA's attention that there were some unusual landforms that they'd photographed on Mars back in the late 70s, and when De Petro and Molinar first brought the so-called face on Mars to the attention of the American Astronomical Society, NASA's first reaction was denial, instead of interest. This is something that is a potential discovery. There is potential there for something to be artificial, to be built by intelligent beings. The evidence was very sketchy, very preliminary, but enough to be interested in following up on. But their their gut reaction was to say it was a trick of light and shadow, and not to research it. It was left to private astronomers and other specialists in other fields to do the researching on it. And that pattern of denial seems to right down to the present. Any number of incidents can be cited. know that Don Savage and Ray Villard are doing their best. They are justifiably proud of what NASA is accomplishing with the massive new instrumentation that we have, bringing in data all the time. And none of the individual thousands of men and women who work for NASA necessarily agree with everything NASA as an agency says is its policy or its its consensus view. Nonetheless, it is strange how the the official pronouncements of NASA always seem to be denial, even where there's a lot of good evidence, that one ought to be looking close, more closely at many of these issues, and I think we'll touch on several of them tonight.
+Okay. Well, it seems as though NASA has had a a long history of having difficulty dealing with new paradigms. I'm thinking, especially when it was first brought to NASA's attention that there were some unusual landforms that they'd photographed on Mars back in the late 70s, and when DiPietro and Molenaar first brought the so-called face on Mars to the attention of the American Astronomical Society, NASA's first reaction was denial, instead of interest. This is something that is a potential discovery. There is potential there for something to be artificial, to be built by intelligent beings. The evidence was very sketchy, very preliminary, but enough to be interested in following up on. But their their gut reaction was to say it was a trick of light and shadow, and not to research it. It was left to private astronomers and other specialists in other fields to do the researching on it. And that pattern of denial seems to right down to the present. Any number of incidents can be cited. know that Don Savage and Ray Villard are doing their best. They are justifiably proud of what NASA is accomplishing with the massive new instrumentation that we have, bringing in data all the time. And none of the individual thousands of men and women who work for NASA necessarily agree with everything NASA as an agency says is its policy or its its consensus view. Nonetheless, it is strange how the the official pronouncements of NASA always seem to be denial, even where there's a lot of good evidence, that one ought to be looking close, more closely at many of these issues, and I think we'll touch on several of them tonight.
 
 [00:07:39] Art Bell:  
 All right, I have one question for you. Give us all a little one. Why it's important that we understand the makeup, for example, of comets. What what will comets tell us about our own origins?
@@ -150,7 +150,7 @@ And I've been particularly zeroing in on the professional observatories and the 
 Yes, that's right
 
 [00:12:39] Richard C. Hoagland:  
-In Chile. In Chile, along with places like Sierra Tololo and the and the the National Astronomical Observatory of the Japanese. I mean, I was on their web page last night while I was listening to you discuss with your NASA friends, Art, what you were discussing. 
+In Chile. In Chile, along with places like Cerro Tololo and the and the the National Astronomical Observatory of the Japanese. I mean, I was on their web page last night while I was listening to you discuss with your NASA friends, Art, what you were discussing. 
 
 And what I've been doing is compiling and synthesizing all of these little bits and pieces of electronic public snippets, flash pictures from this place and that researcher, and this observatory and that research institute, to try to gather this material together on what is being painted of what we know about this incredible thing called Hale-Bopp, the real Hale-Bopp. And the more I have been putting this together, and obviously there's there's a reason why I'm doing this. I'm going to put expanded papers or articles the one that I put on last week relating to Tom's model, and what I've been looking for is evidence to either support or refute some of the major predictions of the Van Flandern cometary satellite model. And what's so incredibly interesting and really exciting and thrilling is that the more I'm looking, the more evidence already is in hand in favor of Tom's basic thesis: comets are fragments of a former exploded planet.
 
@@ -164,7 +164,7 @@ Well, Tom, I mean, you got to understand, Tom, that I used to do astronomy and s
 I know, but what is it about the exploded planet theory, Tom's, that that that lends itself to validating Cydonia or anything else that you believe?
 
 [00:14:51] Richard C. Hoagland:  
-Well, that kind of comes at the end of the story. What's exciting to start with is that if Van Flandern is right, if the asteroids and comets are not little bergy bits left over from the mop-up formation processes of the whole solar system billions of remains of a planet or planets plural?
+Well, that kind of comes at the end of the story. What's really exciting to start with is that if Van Flandern is right, if the asteroids and comets are not little bergy bits left over from the mop-up formation processes of the whole solar system billions of remains of a planet or planets plural?
 
 [00:15:09] Art Bell:  
 Yes,
@@ -386,7 +386,7 @@ First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here ag
 Last night it was Don Savage and Ray Villard from NASA. This night it is Dr. Tom Van Flandern, who is an astronomer, PhD from Yale in 1969, and Richard C. Hoagland. Back in a moment. All right, now back to Richard C. Hoagland and Dr. Tom Van Flandern. Doctor, I have a question for you. It comes from, I believe it's Joan. Art, please ask the good doctor if light is redshifted when passing near great masses like galaxies. If this is true, could the tremendous redshifts that have been reported to be at least partly due to the mass redshifting the light light, rather than the speed of the object emitting the light, or the expansion rate of the universe, and if true, would not the Hubble constant be much lower than reported?
 
 [00:39:12] Tom Van Flandern:  
-Okay. Well, touches on something that I think you asked your guests last night too. That's another area where NASA sort of has started to promote and grant funding for one theory, the Big Bang, the origin of the universe. When in fact there there are about six competing theories that should be on the scientific table for testing. What
+Okay. Well, it touches on something that I think you asked your guests last night too. That's another area where NASA sort of has started to promote and grant funding for one theory, the Big Bang, the origin of the universe. When in fact there there are about six competing theories that should be on the scientific table for testing. What
 
 [00:39:38] Art Bell:  
 Is your favorite?
@@ -537,7 +537,7 @@ Well, not many people do, and I would take them at their word because Don is in 
 Right.
 
 [00:59:38] Richard C. Hoagland:  
-And some of those occasions, I thought he was probably he didn't know, and the other occasions, I thought maybe he knew, but he didn't know enough to know exactly what to say and what not to say. So discretion is the better. Many people have seen this footage. What we have done, including Tom, what we have done is now to go back to Houston. We have requested and received with credit cards, so there's a paper trail. Copies of this footage from the NASA master tapes themselves. That's the first thing I wanted to do was to verify that political NASA data. That you always have to wonder is someone in this day and age of the computer pulling a very interesting hoax.
+And some of those occasions, I thought he was probably he didn't know, and the other occasions, I thought maybe he knew, but he didn't know enough to know exactly what to say and what not to say. So discretion is the better practice. How many people have seen this footage? What we have done, including Tom, what we have done is now to go back to Houston. We have requested and received with credit cards, so there's a paper trail. Copies of this footage from the NASA master tapes themselves. That's the first thing I wanted to do was to verify that political NASA data. That you always have to wonder is someone in this day and age of the computer pulling a very interesting hoax.
 
 [01:00:15] Art Bell:  
 Sorry, you have not yet even sent me the LCS tape, so I'm standing against Richard.
@@ -1275,7 +1275,7 @@ All right, Richard, we are going to discuss coming up Cydonia, but somebody writ
 Tom?
 
 [01:50:29] Tom Van Flandern:  
-No, I hear. Short answer to that one is no. That that was it was great science fiction, but no, it was just it was like who was it? Jonathan the prediction of the moons of Mars before they were discovered. Swift. Yes, it was just an inspiration by a well educated, well informed, and very creative writer.
+No, I think. The short answer to that one is no. That that was it was great science fiction, but no, it was just it was like who was it? Jonathan the prediction of the moons of Mars before they were discovered. Swift. Yes, it was just an inspiration by a well educated, well informed, and very creative writer.
 
 [01:50:54] Art Bell:  
 Yes, but it it it points to the high probability in his mind when he wrote that science fiction of life of Europa being the one place where life is most likely other than Earth to exist,
@@ -1455,7 +1455,7 @@ Right, but you're getting ahead.
 Photographed,
 
 [02:03:15] Art Bell:  
-Richard. Now you're getting ahead of his stop. I want to ask Tom. Tom, you've looked very carefully, as carefully as a person can look at the images we already have of Cydonia. Yes. You know what Richard believes with regard to the geometry of the various objects at Cydonia.
+Richard. Now you're getting ahead of us. Stop. I want to ask Tom. Tom, you've looked very carefully, as carefully as a person can look at the images we already have of Cydonia. Yes. You know what Richard believes with regard to the geometry of the various objects at Cydonia.
 
 [02:03:32] Richard C. Hoagland:  
 Well, that's not where I was going.
@@ -1543,7 +1543,7 @@ Sure. Well, okay, then if there is a compelling argument, I know damn well NASA 
 And and and you know, we are now approaching a reason for a good debate between you gentlemen and NASA with regard to Cydonia and with regard to Europa. Richard, you said they start running in the opposite Well, as a average guy out here, I look at it the same way. I'm sorry, I look at it the same way. They're going the exact opposite direction. The minute they discover something really interesting, they want to go somewhere else.
 
 [02:09:57] Richard C. Hoagland:  
-If there's life attached to it, and that's the pattern. And remember, science begins in patterns. It was so interesting to listen to Savage and Valard on your show last night because out of their own mouths, the thinking, the raison d’être for NASA's current decision making was so obvious. And it didn't take me or Tom or anybody else to try to describe what they're doing. What they're doing is right out in the open, and it's the antithesis of what they claim they want to do. NASA goes to the hill, all right, with a variety of different mission options to get money. What's the one common thread that they always somehow wind in to their requests to the American people for money to go and do things? The search for life.
+If there's life attached to it, and that's the pattern. And remember, science begins in patterns. It was so interesting to listen to Savage and Villard on your show last night because out of their own mouths, the thinking, the raison d’être for NASA's current decision making was so obvious. And it didn't take me or Tom or anybody else to try to describe what they're doing. What they're doing is right out in the open, and it's the antithesis of what they claim they want to do. NASA goes to the hill, all right, with a variety of different mission options to get money. What's the one common thread that they always somehow wind in to their requests to the American people for money to go and do things? The search for life.
 
 [02:10:46] Art Bell:  
 Sure.
