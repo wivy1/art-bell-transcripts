@@ -190,7 +190,7 @@ All right, you got it.
 And hope that, and enjoy listening to the show. And probably George is in St. Louis. I'm guessing.
 
 [00:12:34] Art Bell:  
-That could be, but we won't talk about that. Google phone. Now, see, I didn't know they're coming out with a phone service. Wonder how many of you have wondered because I have wondered. There are a lot of very good phone services right now that utilize the internet, right? So, how's the phone company going to survive? I've been trying to figure that one out for a long time. More and more people are making the move. More and more people are carrying wireless devices now. Once everything is wireless, people are going to make their phone calls over the internet, whether they're home or on the road, right? So, what's going to happen to the phone company? Wildcard line, you are on the air. Good morning.
+That could be, but we won't talk about that. Google phone. Now, see, I didn't know they were coming out with a phone service. Wonder how many of you have wondered because I have wondered. There are a lot of very good phone services right now that utilize the internet, right? So, how's the phone company going to survive? I've been trying to figure that one out for a long time. More and more people are making the move. More and more people are carrying wireless devices now. Once everything is wireless, people are going to make their phone calls over the internet, whether they're home or on the road, right? So, what's going to happen to the phone company? Wildcard line, you are on the air. Good morning.
 
 [00:13:25] Caller 3 (Bill):  
 Hello, Art.
@@ -406,14 +406,14 @@ Well, that's disembodied.
 Well, I suppose non-local.
 
 [00:20:14] Art Bell:  
-Well, yeah, yeah, and it could be that. Well, I hope it's for I don't know something really bad-MS, cancer, one of the biggies, Alzheimer's, something like that. Debbie, thank you very much for the call and the prediction. We will continue with more predictions after the top of the hour news. Always somewhat depressing to listen to the national and international news. Nevertheless, here it comes. I'm Art Bell. Here I am. Well, if you didn't get a full dose of the headlines at bottom of the hour, you'll get a full five minutes of news at the top. We were talking last night about why news and, in fact, the predictions we do are so negative, and it's just the nature of things, I guess. But it's actually, I think, worth doing an entire program on one day, and so I will do that. We will actually do a show on why negativity sells and positive stuff doesn't. Great curiosity about that.
+Well, yeah, yeah, and it could be that. Well, I hope it's for I don't know something really bad-MS, cancer, one of the biggies, Alzheimer's, something like that. Debbie, thank you very much for the call and the prediction. We will continue with more predictions after the top of the hour news. Always somewhat depressing to listen to the national and international news. Nevertheless, here it comes. I'm Art Bell. Here I am. Well, if you didn't get a full dose of the headlines at the bottom of the hour, you'll get a full five minutes of news at the top. We were talking last night about why news and, in fact, the predictions we do are so negative, and it's just the nature of things, I guess. But it's actually, I think, worth doing an entire program on one day, and so I will do that. We will actually do a show on why negativity sells and positive stuff doesn't. Great curiosity about that.
 
 All right, reviewing a few more of the predictions made last year, or returning to Bonkville, however you want to put it. George Bush announces that the ISS is in fact an embassy, the International Space Station. That's a big bonk. Number 62. Bush ratings drop to 55% by November. Well, they're a lot lower than that. So I'll give that a ding. I'm going to ding that one. 63. Let's see, rebuilding of Solomon's Temple. Well, not yet. Bonk. 64. The CERN black hole swallows Earth. Bonk. Not yet. They're getting ready to turn on CERN, but hasn't been turned on yet. So, 65. One of the U.S. Supreme Court justices resigns because of a scandal. That's a definite bonk. Number 66. Gold. See, they overdid it a little bit. Gold breaks $1,000. Now I'm going to give this a ding just on. Oh, I don't know. Last year at this time, there wasn't even a hint that gold was going to go soaring up toward $800, right? But it did. Didn't break a thousand, but just in the spirit of doing good, I'm going to give it a ding. Number 67: the grave of Genghis Khan is found. Bonk, I believe. Don't forget, you can correct me if I missed some important news during the year and got something wrong. You can correct me. 68: crop circles on the White House lawn. Don't we wish? Bonk. 69: the U.S. government taxes internet gambling. Bonk. 70 Jimmy Carter negotiates a treaty with North Korea. Bonk. 71. In February, a giant solar flare hits. Now I'm not sure about that one. I'm going to tentatively bonk it, but we could have had a big solar flare. 72. A large earthquake in an unlikely area. Ding, ding, ding, ding. Number 73. A new kind of music based on whales. I thought that was a very unique prediction. Nevertheless, it bonks. And 74. June sixth at 3:58 p.m. will bring a large earthquake in the Philippines. Bonk. Okay, we'll stop there for now, and pick it up with number 75 as we continue to review what was not that great a year, we'll be right back.
 
 Well, all right, folks. Once again, predictions for 2008. Wildcard line. You are on the air. Good morning.
 
 [00:24:12] Caller 7 (Justin):  
-Good morning, Art. Happy New Year.
+Good morning, Art, and Happy New Year.
 
 [00:24:14] Art Bell:  
 And the very same to you. Where are you, and what's your first name?
@@ -1010,7 +1010,7 @@ That would be a resistant form of TB.
 Some sort of a virus that cannot be treated by anything.
 
 [00:51:11] Art Bell:  
-Yeah, I'm a little worried that something like that is going to happen, and the reason I'm worried is the amount of population that we have. As you get an overbearing population, Mother Nature doesn't get angry. Mother Nature gets even, and so to balance the scales, Mother Nature inevitably will come up with something that will thin the herd a bit.
+Yeah, I'm a little worried that something like that is going to happen, and the reason I'm worried is the amount of population that we have. As you get an overbearing population, Mother Nature, Mother Nature doesn't get angry. Mother Nature gets even, and so to balance the scales, Mother Nature inevitably will come up with something that will thin the herd a bit.
 
 [00:51:36] Caller 20 (Sherry):  
 True. So, kind of on another angle from that, I do not like to take inoculations or anything like flu shots because I'm afraid of that. But maybe I should. So I'm like in the.
@@ -1127,7 +1127,7 @@ Oh, I'm sorry, Art. I didn't realize I was on the air. Yeah, I have a - It's not
 Okay.
 
 [00:55:45] Caller 23 (Jeff):  
-Well, I'm. What happened was I fell asleep one night while Coast to Coast was on, and I was dreaming along with the show. And anyhow, George is going to be away somewhere, and he's going to be there, and so is Linda Moulton Howe, and George is going to propose to her. And I see them getting married some around this time next year.
+Well, I'm. What happened was I fell asleep one night while Coast to Coast was on, and I was dreaming along with the show. And anyhow, George is going to be, George is going to be away somewhere, and he's going to be there, and so is Linda Moulton Howe, and George is going to propose to her. And I see them getting married some around this time next year.
 
 [00:56:14] Art Bell:  
 Really?
@@ -1231,7 +1231,7 @@ Yeah, but you never gave me a number, and I got cut off. You just cut me right o
 All right. What was your prediction, John?
 
 [01:01:34] Caller 15 (John):  
-Well, the first prediction was which you did give me a ding for was that UFO sightings not just double but triple.
+Well, the first prediction was which you did give me a ding for was that UFO sightings will not just double but triple.
 
 [01:01:42] Art Bell:  
 But what was your new prediction?
@@ -1261,7 +1261,7 @@ Hello. Hi. Yes. Yes, it's Art Bell?
 It is.
 
 [01:02:46] Caller 26:  
-Yes, Mr. Bell, I predict that there's going to be a new source of water found in the West, particularly in Arizona and Nevada, and it's going to be found near volcanic mountains, and it's going to be an almost unlimited source of water - primal water.
+Yes, Mr. Bell, I predict that there's going to be a new source of water found in the West, particularly in Arizona and Nevada, and it's going to be found near volcanic mountains, and it's going to be almost an unlimited source of water - primal water.
 
 [01:03:13] Art Bell:  
 Well, we can certainly use it. It's going to be prediction number 81. And a lot of echo in that call. A new source of water near some sort of volcanic activity, and out here in my area, well, we could certainly use it. We have very good underground water. If you were to look at the area where I live, you would not think there is water here, but indeed there is. We've got one of the largest aquifers in the U.S. directly below us. It's really quite amazing. Wildcard line, you're on the air. Hello. Well, you would have been, but we missed you. Redo that. Oh, wait a minute here. There we go. All right. Wildcard line. You are on the air.
@@ -1390,7 +1390,7 @@ That's right. New Madrid fault.
 And I'm so proud I got to talk to you. I've called and called and called, and I started listening when you and George started switching, and everything. I've kept up with you, and I remember when you had climbed on top of that building, and when you had moved off, and all that. And I thought, Lord, he's going to get hurt. You know.
 
 [01:11:01] Art Bell:  
-Well, it was close, very, very, very close. That's prediction number 84, and he's referring to the time. It was my own damn fault. I had an absolute habit during breaks of walking out on my porch. You know, here in the desert, we've got a beautiful, beautiful view of the stars, and in summer here in the desert, it is beautiful. The outside temperature is just sort of blood warm, just beautiful. And so, during every break, whether it be four or five minutes or a longer break at the top of the hour, I'd walk out on my porch and look at the stars. And I had my construction crew had given them orders to tear down the little porch that we had and put up a big porch. You know, that went the length of the house, you know, kind of a Southern style, redwood porch that would just be wonderful to sit out and sort of watch the world go by, and great to look at the stars from. And so they had begun construction, and toward that end, they had torn down the little porch that I had there, and they had begun construction, the early stages of construction of the new porch. And again, toward that end, they had these stanchions, these metal stanchions that were to hold the vertical supports, you know, the big vertical supports for the porch. And these things were metal, and they, you know, stuck out about I don't know three or four or five inches out of the newly poured cement.
+Well, it was close, very, very, very close. That's prediction number 84, and he's referring to the time. It was my own damn fault. I had an absolute habit during breaks of walking out on my porch. You know, here in the desert, we've got a beautiful, beautiful view of the stars, and in summer here in the desert, it is beautiful. The outside temperature is just sort of blood warm, just beautiful. And so, during every break, whether it be four or five minutes or a longer break at the top of the hour, I'd walk out on my porch and look at the stars. And I had my construction crew had given them orders to tear down the little porch that we had and put up a big porch. You know, that went the length of the house, you know, kind of a Southern style, redwood porch that would just be wonderful to sit out and sort of watch the world go by, and great to look at the stars from. And so they had begun construction, and toward that end, they had torn down the little porch that I had there, and they had begun construction, the early stages of construction of the new porch. And again, toward that end, they had these stanchions, these metal stanchions that were to hold the vertical supports, you know, the big vertical supports for the porch. And these things were metal, and they, you know, it stuck out about, oh, I don't know, three or four or five inches out of the newly poured cement.
 
 Well, like an idiot, I had forgotten they tore down the porch. Break came. I went strolling outside, took one, put one foot into midair, and fell flat on my face. I guess it was about a four-foot fall, four, four and a half feet. But my head ended up about one inch from one of these metal stanchions, and had it hit that, I would have impaled my brain on that, and that would have been the end of everything. So as it was, it was sort of a, I was all cut up and got bruised. It was awful. It's one of those. It's kind of like a cartoon. Wouldn't have been so funny had I really hit that metal. But otherwise, it was I suppose funny. There is something else about others' pain that's absolutely hilarious, unless you're the one. First-time caller line, you're on the air. Hi,
 
@@ -1452,7 +1452,7 @@ All right. Thank you.
 You're quite welcome.
 
 [01:16:20] Art Bell:  
-And take care. And your prediction is number 85. Now that's interesting. Two very similar descriptions of a UFO, this gentleman saying, "North, tracks north from Arizona and ends up over water, apparently disabled or in some distress." Boy, wouldn't it be something to get a undeniable, an absolutely undeniable thing of that magnitude, sighting of that magnitude? Even better if you know. I don't really want something to crash, but I do want some undeniable proof of what so many millions of us have been seeing in our skies. I've had two unambiguous sightings - two sightings where you went, "Wow, that's not from here," that kind of thing. And when you get something like that, it changes your life. And it drove me in the direction of this program and doing what we do. So, would I like to see something like that before leaving this planet? You bet I would.
+And take care. And your prediction is number 85. Now that's interesting. Two very similar descriptions of a UFO, this gentleman saying, "North, tracks north from Arizona and ends up over water, apparently disabled or in some distress." Boy, wouldn't it be something to get an undeniable, an absolutely undeniable thing of that magnitude, sighting of that magnitude? Even better if you know. I don't really want something to crash, but I do want some undeniable proof of what so many millions of us have been seeing in our skies. I've had two unambiguous sightings - two sightings where you went, "Wow, that's not from here," that kind of thing. And when you get something like that, it changes your life. And it drove me in the direction of this program and doing what we do. So, would I like to see something like that before leaving this planet? You bet I would.
 
 From the high desert and the great American Southwest, I'm Art Bell. Happy New Year here on the West Coast. Just had an opportunity to go in the other room and watch the New Year come in in Las Vegas. My goodness, what a celebration! So, I'm sure many of the rest of you did as well. I wonder if people on the East Coast waited out to see Las Vegas, or wait for the next day to see it on CNN, and they will, of course, repeat it. So if you missed it, you'll get to see it. It was really something. All right, we're doing predictions for the year that we're now in for a couple of more hours. Then we will seal them, put them in the Bell family vault, and bring them out next year and see how you did. No pros, no remote viewers or psychics, professional psychics or any of that. Just all of you making predictions for what you think is going to occur as this brand new year winds out. I'm Art Bell, and we'll be right back. Well, all right, back to the lines we go. Your predictions continue. Let's make it west of the Rockies. You're on the air. Happy New Year, and welcome.
 
@@ -2099,7 +2099,7 @@ And also the gas prices are going to be between $4 and $5 a gallon by the summer
 That's believable.
 
 [01:50:44] Caller 44 (Richard):  
-And that's not going to drop below about $3.73 a gallon, even when the winter cool down approaches in you know November December. I don't know if Hillary, or I mean, excuse me, or whoever's in office, he or she's in office at that time. Gets elected, going to be able to do anything about it for a while. But I just really hope that mine ends up with a bonk.
+And that's not going to drop below about $3.73 a gallon, even when the winter cool down approaches in you know November December. I don't know if Hillary, or I mean, excuse me, or whoever's in office, he or she's in office at that time, gets elected, is going to be able to do anything about it for a while. But I just really hope that mine ends up with a bonk.
 
 [01:51:09] Art Bell:  
 Okay. Well, let's say that you're right. What I'm curious about is how what you plan to do, how you're going to handle it personally. If you believe this to be true, what are you going to do between now and say next summer, next July, to get ready for this yourself?
@@ -2381,7 +2381,7 @@ Yeah, some mountain in the northeast. It could be Massachusetts, Vermont, somewh
 That's pretty weird, but you didn't get a glimpse of what it was.
 
 [02:04:54] Caller 50 (Bob):  
-No, it broke away as fast as it came to my mind. Like you said, close your eyes, see what comes to you, and that was just flashed my mind real quick, and that was it. It was brief.
+No, it broke away as fast as it came to my mind. Like you said, close your eyes, see what comes to you, and that was just flashed to my mind real quick, and that was it. It was brief.
 
 [02:05:03] Art Bell:  
 All right. Well, if something like that happens, it's 104.
@@ -3079,7 +3079,7 @@ But the people in Alabama are hurting real bad too because Lake Allatoona is jus
 So, that's something to contemplate. A major American city, Atlanta, is certainly that. It's an airline hub. It's a really a major city, and for a major city in America to be without water is unthinkable.
 
 [02:33:26] Caller 65 (Stephen):  
-Yes, sir. The old saying is that if you want to go to hell, you've got to go to Atlanta, and that's just about the way it is. But I hope somebody comes up with a remedy to this problem because this is going to affect a lot of folks, and I just hope, just, I would kind of, we were wishing for tropical storms this past summer, but none came our way, even though some of them were predicted.
+Yes, sir. The old saying is that if you want to go to hell, you've got to go to Atlanta, and that's just about the way it is. But I hope somebody comes up with a remedy to this problem because this is going to affect a lot of folks, and I just hope, I just, I would kind of, we were wishing for tropical storms this past summer, but none came our way, even though some of them were predicted.
 
 [02:33:52] Art Bell:  
 Well, perhaps in the fall. Listen, I've got to run. That's prediction 115, and a pretty dire one it is. I want to thank everybody. It has been a wonderful two days. It's been great to be back on the air. And by the way, this coming week, I'll spend a couple of more days with you on the air. One with Whitley Strieber. One about a new disease. Good night, all.
