@@ -526,7 +526,7 @@ Good night, Arthur.
 [00:38:39] Art Bell:  
 You listen. Go to my website at `www.artbell.com`. Jump over to the CAUS website and sign up for the daily news flash that will come to you for free. It's quite a deal. I'm Art Bell. This is Coast to Coast AM.
 
-[00:39:28] Ross Mitchell:  
+[00:39:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:39:38] Art Bell:  
@@ -1273,7 +1273,7 @@ By one Michael Wolf, who's talking about them like mad in his book.
 [01:36:37] Art Bell:  
 Ingo, hold it right there. We're at a break point. Listen, everybody. Ingo has written a whole bunch of books that you're going to want to read about. On my website, we've got links to his books. Go up there, `www.artbell`, scroll down to the name Ingo Swann and read.
 
-[01:37:40] Ross Mitchell:  
+[01:37:40] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:38:17] Art Bell:  
@@ -1771,7 +1771,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [02:17:51] Art Bell:  
 You know, every line in the house, of course, has been ringing since Ingo Swann has been on, and I have not yet opened the line, and I'm not sure I'm not. I may not open the lines, and the reason is that Ingo does not want to comment on other remote viewers. And I know, I know, I can see those lines blinking and ringing and dialing, and I know that you want to do exactly that and ask about other remote viewers. But I can't let you do that because he doesn't want to talk about them by name. But we'll squeeze a question in, generally about what's going on in the remote viewing community, in a moment.
 
-[02:18:32] Ross Mitchell:  
+[02:18:32] Ross Mitchell (recording):  
 Wanna take a ride?
 
 [02:18:34] Art Bell:  
@@ -2500,7 +2500,7 @@ That's right. They'd go absolutely berserk. So I don't know that I'm surprised t
 [02:56:14] Art Bell:  
 Tell me, how intuitive are you? Actually, all you've got to do is listen carefully. That's all. I'm Art Bell, and we'll get back to open lines in one moment.
 
-[02:57:15] Ross Mitchell:  
+[02:57:15] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:58:13] Art Bell:  
