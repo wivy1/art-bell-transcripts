@@ -5,14 +5,14 @@
 **Topics:** LADEE Moon Mission, Lunar Structure Claims, Mars Gale Crater  
 
 [00:01:34] Ross Mitchell:  
-Take a ride from the high desert and the Great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
+Wanna take a ride? From the high desert and the Great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
-Extraterrestrial Radio, actually broadcast from my home in Pahrump, Nevada, immediately adjacent to Area 51. A couple of a few programming notes, actually. If you want to follow me, I'm Art Bell 51 on Twitter, and I go there and make announcements every now and then. That's Art Bell 51. Five one on Twitter. Email me. Probably the best email to use is `artbell@artbell.com`. How's that? `artbell@artbell.com`. It will reach me. Trust me. Now, I was told that this program now reaches Canadian listeners. Okay, we're going to find out about that right now. I have just left three phone lines open, and I would like them filled with three tasty Canadians. We used to call Canadians " tasty Canadians." Anyway, if you're in Canada, you can help us that you know confirm that you're really there, that you really can call by calling. So call right now if you're in Canada only, only if you're in Canada, call 1-855-732-5836 and call now, or 1-855-REAL-UFO. That's 1-855-REAL-UFO, only from Canada. So we're going to find out if we've really got Canada there. Now, updating on a few things. The weekend schedule. Here's what's going to happen. I am told, and they told me this. Over the next, and by the way, you can screen those Canadians. Make sure they're really Canadians before you put them on hold. Because I'm going to talk to them. Make sure they're Canadians. The weekend, we are going to do something interesting over the weekend. Meaning Friday, Saturday, and Sunday. We're going to replay three shows twice. That's right, three shows twice. We're going to pick three from the week and replay them twice. Actually, every day, Friday, Saturday, and Sunday. So, if you miss something or a friend did, they're going to get a chance to probably hear it.
+Extraterrestrial Radio, actually broadcast from my home in Pahrump, Nevada, immediately adjacent to Area 51. A couple of a few programming notes, actually. If you want to follow me, I'm Art Bell 51 on Twitter, and I go there and make announcements every now and then. That's Art Bell 51. Five one on Twitter. Email me. Probably the best email to use is `artbell@artbell.com`. How's that? `artbell@artbell.com`. It will reach me. Trust me. Now, I was told that this program now reaches Canadian listeners. Okay, we're going to find out about that right now. I have just left three phone lines open, and I would like them filled with three tasty Canadians. We used to call Canadians "tasty Canadians." Anyway, if you're in Canada, you can help us that you know confirm that you're really there, that you really can call by calling. So call right now if you're in Canada only, only if you're in Canada, call 1-855-732-5836 and call now, or 1-855-REAL-UFO. That's 1-855-REAL-UFO, only from Canada. So we're going to find out if we've really got Canada there. Now, updating on a few things. The weekend schedule. Here's what's going to happen. I am told, and they told me this. Over the next, and by the way, you can screen those Canadians. Make sure they're really Canadians before you put them on hold. Because I'm going to talk to them. Make sure they're Canadians. Over the next weekend, we are going to do something interesting over the weekend. Meaning Friday, Saturday, and Sunday. We're going to replay three shows twice. That's right, three shows twice. We're going to pick three from the week and replay them twice. Actually, every day, Friday, Saturday, and Sunday. So, if you missed something or a friend did, they're going to get a chance to probably hear it.
 
-Then I got a lot of emails about how are all the ABs. They're very well, thank you. And that's Art Bell, Airyn Bell, Asia Bell, and then at least as many about my cats. My cats are fine. This is pretty incredible. Yeti, who I'm sure you all remember, is now check it out, 22 years old. A lot of you will have been listening way back when he bounded into our yard. Yeti is now 22 years old, and his bones are stiff, but he motivates around, and when he has to, he can run at about a thousand miles an hour. Abby is fine. Dolly is fine. All three of these cats have been around the world now. One, two, three times. They've been around the world three times. That's right. I shipped them back and forth, and they had to go through Europe, Scandinavia, actually. So, leave that to get to Philippines. Remember, folks, if you want to wish me well, I'm stealing from Rush here. If you want to wish me well, it's Roswells. Roswells, Art. That means welcome back. Happy to have you. If not, then just don't say a word. You know, have nothing good to say. Don't say anything.
+Then I got a lot of emails about how are all the ABs. They're very well, thank you. And that's Art Bell, Airyn Bell, Asia Bell, and then at least as many about my cats. My cats are fine. This is pretty incredible. Yeti, who I'm sure you all remember, is now check it out, 22 years old. A lot of you will have been listening way back when he bounded into our yard. Yeti is now 22 years old, and his bones are stiff, but he motivates around, and when he has to, he can run at about 1,000 miles an hour. Abby is fine. Dolly is fine. All three of these cats have been around the world now. One, two, three times. They've been around the world three times. That's right. I shipped them back and forth, and they had to go through Europe, Scandinavia, actually. So, leave that to get to the Philippines. Remember, folks, if you want to wish me well, I'm stealing from Rush here. If you want to wish me well, it's Roswells. Roswells, Art. That means welcome back. Happy to have you. If not, then just don't say a word. You know, have nothing good to say. Don't say anything.
 
-From the Times of India, and this is really, really sad. There were predictions that 2013 would see an upsurge in solar activity. The sun would be going nuts, and geomagnetic storms abounding, communication systems afallen. You know, just we'd really get it. Well, hasn't worked out that way. Something went wrong. Something terribly wrong. This is the weakest solar cycle that we have had in a hundred years. I repeat, a hundred years. Now I don't know if my Canadian callers are on there or not. Oh yes, I guess. I guess. Okay, let's find out, shall we? Very quickly. I'm very curious. And Dark Matter. There, I think we've done it. You are on the air. Hello. Okay, I'm not getting good vibes yet. Was that a Canadian? Hello there.
+From the Times of India, and this is really, really sad. There were predictions that 2013 would see an upsurge in solar activity. The sun would be going nuts, and geomagnetic storms abounding, communication systems afallen. You know, just we'd really get it. Well, it hasn't worked out that way. Something went wrong. Something terribly wrong. This is the weakest solar cycle that we have had in a hundred years. I repeat, a hundred years. Now I don't know if my Canadian callers are on there or not. Oh yes, I guess. I guess. Okay, let's find out, shall we? Very quickly. I'm very curious. And Dark Matter. There, I think we've done it. You are on the air. Hello. Okay, I'm not getting good vibes yet. Was that a Canadian? Hello there.
 
 [00:07:22] Caller 1:  
 Hello.
@@ -27,7 +27,7 @@ Not bad. Have you had your station on in Canada, like Toronto, like AM radio?
 No.
 
 [00:07:32] Caller 1:  
-Oh, okay. Maybe I'm
+Oh, okay. Maybe I'm mistaken.
 
 [00:07:34] Art Bell:  
 No. We're on Sirius XM. Where have you been?
@@ -39,13 +39,13 @@ Oh no, I think I've heard of you on the radio two or three years ago in AM radio
 Oh no no no! You're not mistaking me with anybody. I was on AM radio for well most of my adult life.
 
 [00:07:52] Caller 1:  
-Oh okay yeah because my brother used to listen to you all the time at three a.m. and yes three or four a.m.
+Oh okay yeah because my brother used to listen to you all the time at 3 a.m. and yes, 3 or 4 a.m.
 
 [00:07:59] Art Bell:  
 That's right.
 
 [00:07:59] Caller 1:  
-Oh nice. Can I? So where?
+Oh nice. Can I tell you? So where?
 
 [00:08:02] Art Bell:  
 Wait a minute. Wait wait wait wait wait wait. Where are you? You're in Toronto. Is that right?
@@ -69,7 +69,7 @@ Well, I listened to Rotten Tomatoes on this channel.
 Yes.
 
 [00:08:24] Caller 1:  
-And I just finished work at ten o'clock, and the station was on, so I started listening to it, and I said, "Hey, that's the same voices what I heard a few years ago." Or
+And I just finished work at 10 o'clock, and the station was on, so I started listening to it, and I said, "Hey, that's the same voice as what I heard a few years ago." Or
 
 [00:08:34] Art Bell:  
 So I have Rotten Tomatoes to thank for your being here.
@@ -105,13 +105,13 @@ I'm a West Coast, Vancouver.
 Okay, West Coast. And how, pray tell, did you hear about the show?
 
 [00:09:18] Caller 2:  
-I was a listener for ever, for just for years and years and years, and I had wanted. I actually had kind of wanted a Sirius radio for a while. I hadn't bothered, and then I heard somewhere somehow. I think I was keeping an eye on your website, or I saw an announcement somewhere. I'm not even hundred percent sure where. But as soon as I saw that you were coming back on here, that was enough. I bought it right away.
+I was a listener forever, for just for years and years and years, and I had wanted. I actually had kind of wanted a Sirius radio for a while. I hadn't bothered, and then I heard somewhere somehow. I think I was keeping an eye on your website, or I saw an announcement somewhere. I'm not even 100% sure where. But as soon as I saw that you were coming back on here, that was enough. I bought it right away.
 
 [00:09:48] Art Bell:  
 Cool. All right. Well, I really really appreciate your call, and it's good to know that you're listening up there in Canada.
 
 [00:09:54] Caller 2:  
-Yeah, just great to hear your voice again, and I'll be listening from now on.
+Yeah, it's just great to hear your voice again, and I'll be listening from now on.
 
 [00:09:59] Art Bell:  
 All right, my friend, take care.
@@ -123,7 +123,7 @@ Take it easy.
 All right. I think we've got a problem with our software here for controlling these phones. We'll straighten that out. I may have one more tasty Canadian to go, so let's make that switch and go to the next tasty Canadian. Possibly here. I don't know. You're on Dark Matter. Hello.
 
 [00:10:19] Caller 3:  
-Hi, Art. How you doing? I got a little bit of a cold today, and I'm calling you from Montreal, Canada.
+Hi, Art. How are you doing? I got a little bit of a cold today, and I'm calling you from Montreal, Canada.
 
 [00:10:24] Art Bell:  
 Montreal. All right. Well, that kind of does it. I mean, that's all the way across the country. So cool. It works. Do you have any trouble getting through?
@@ -177,10 +177,10 @@ Yeah. Yeah.
 So it kind of covers a lot. Okay, listen. Thank you very very much. I just I wanted to be sure we were getting into Canada. All right, there we go.
 
 [00:12:08] Caller 3:  
-Yeah, I'm listening to you. So,
+Yeah, I'm listening to you on the other side.
 
 [00:12:10] Art Bell:  
-How about that? No question about Canada anymore, I guess, huh? The Pope, amazingly to me, this is a real wow. The Pope is warning that the Catholic Church's moral structure might fall like a his words house of cards if it doesn't balance its divisive rules about abortion and gays and contraception. My goodness gracious, what kind of Pope is this? He's really going for change. Now I'm married to a Catholic, as you know. And these are indeed serious matters to so many Catholics, you know. Certainly here in the U.S., that's really big news. This Pope is going to make big changes. Okay, you can stop calling in Canada. I see them all. It's okay, we've got it covered apparently. But you know, you'll be welcome to the show. Mexico has trouble. The horror there, you know, storm after storm, and now dirt and rock come tumbling down a hillside. There's 97 dead. They're really going through in Mexico, in Syria, they're moving around chemical weapons like a little shell game. Meanwhile, Al Qaeda militants seized a town near the Turkish border on Thursday after expelling Western-backed rebels from the area, demonstrating the growing power of jihadis. Great, just absolutely great. Al Qaeda militants take a town near the Turkish border. Just perfect. All right, blew away too much time. Richard C. Hoagland is coming up in a moment. My old friend Richard. Richard C. Hoagland is a former NASA consultant and former science adviser to Walter Cronkite and CBS News, all during the epic Apollo missions to the Moon. That must been so cool. He's author of two best-selling books on his forty years of intensive research into the possibility of a former ancient solar system-wide high-tech civilization, the Monuments of Mars: A City on the Edge of Forever, and with Mike Bara, Dark Mission: The Secret History of NASA. Hoagland is currently principal investigator of the not-for-profit space research and public policy organization, the Enterprise Mission. It's been a long time coming. Up in a moment, Richard C. "Can you see it now?" Hoagland? So, from space and 29,000 miles above your head, I'm Art Bell, and this is Dark Matter.
+So, how about that? No question about Canada anymore, I guess, huh? The Pope, amazingly to me, this is a real wow. The Pope is warning that the Catholic Church's moral structure might fall like a his words house of cards if it doesn't balance its divisive rules about abortion and gays and contraception. My goodness gracious, what kind of Pope is this? He's really going for change. Now I'm married to a Catholic, as you know. And these are indeed serious matters to so many Catholics, you know. Certainly here in the U.S., that's really big news. This Pope is going to make big changes. Okay, you can stop calling in Canada. I see them all. It's okay, we've got it covered apparently. But you know, you'll be welcome to the show. Mexico has trouble. The horror there, you know, storm after storm, and now dirt and rock come tumbling down a hillside. There's 97 dead. They're really going through in Mexico, in Syria, they're moving around chemical weapons like a little shell game. Meanwhile, Al Qaeda militants seized a town near the Turkish border on Thursday after expelling Western-backed rebels from the area, demonstrating the growing power of jihadis. Great, just absolutely great. Al Qaeda militants take a town near the Turkish border. Just perfect. All right, blew away too much time. Richard C. Hoagland is coming up in a moment. My old friend Richard. Richard C. Hoagland is a former NASA consultant and former science adviser to Walter Cronkite and CBS News, all during the epic Apollo missions to the Moon. That must have been so cool. He's author of two best-selling books on his 40 years of intensive research into the possibility of a former ancient solar system-wide high-tech civilization, the Monuments of Mars: A City on the Edge of Forever, and with Mike Bara, Dark Mission: The Secret History of NASA. Hoagland is currently principal investigator of the not-for-profit space research and public policy organization, the Enterprise Mission. It's been a long time coming. Up in a moment, Richard C. "Can you see it now?" Hoagland? So, from space and 29,000 miles above your head, I'm Art Bell, and this is Dark Matter.
 
 [00:16:54] Ross Mitchell:  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -261,7 +261,7 @@ Well, think of this: you've got a TV camera. This is an old-style Vidicon TV cam
 I'm buying it so far, sure.
 
 [00:19:17] Richard C. Hoagland:  
-Okay, and the idea was to, after sunset on the moon, which has no air, no atmosphere, to look toward the horizon when the sun got like about one solar diameter below the horizon, which takes like an hour or so, because the moon rotates really slowly, like you know, one once every thirty days.
+Okay, and the idea was to, after sunset on the moon, which has no air, no atmosphere, to look toward the horizon when the sun got like about one solar diameter below the horizon, which takes like an hour or so, because the moon rotates really slowly, like you know, one once every 30 days.
 
 [00:19:40] Art Bell:  
 Right.
@@ -291,7 +291,7 @@ And above the brilliant beading along the horizon, and you see those little jagg
 Sure,
 
 [00:20:36] Richard C. Hoagland:  
-Those are rock shadows. The horizon here is around two miles away, because you're on the moon. The moon is smaller than the Earth. On the Earth, the horizon is roughly thirty miles away. If you're six foot high, and the lunar camera was on Surveyor at about a six foot elevation, human size, and then above that brilliant beading was all this light? Now they had expected if they took time exposures because these cameras actually could take a time exposure, and they could record stars down to about sixth magnitude, which is about the dimmest star that a human eye can see in a good dark place like a desert or on the ocean.
+Those are rock shadows. The horizon here is around two miles away, because you're on the moon. The moon is smaller than the Earth. On the Earth, the horizon is roughly 30 miles away. If you're six foot high, and the lunar camera was on Surveyor at about a six foot elevation, human size, and then above that brilliant beading was all this light? Now they had expected if they took time exposures because these cameras actually could take a time exposure, and they could record stars down to about sixth magnitude, which is about the dimmest star that a human eye can see in a good dark place like a desert or on the ocean.
 
 [00:21:19] Art Bell:  
 I can see stars in the shot. Yeah, sure.
@@ -300,10 +300,10 @@ I can see stars in the shot. Yeah, sure.
 The bright one over on the right is, I think, Antares. The one.
 
 [00:21:27] Art Bell:  
-Look, I better stop. I better tell everybody. Look, what we're talking about is on `ArtBell.com`. So everybody, listen. You know, if you want to follow along, you really have to go to the website `www.ArtBell.com`. And
+Look, I better stop. I better tell everybody. Look, what we're talking about is on `artbell.com`. So everybody listening, you know, if you want to follow along, you really have to go to the website `www.artbell.com`.
 
 [00:21:40] Richard C. Hoagland:  
-Keith on the right hand side has put a thing called Nine Nineteen Hoagland Images for tonight, making it really easy. Just click on that,
+And Keith on the right-hand side has put a thing called Nine Nineteen Hoagland Images for tonight, making it really easy. Just click on that,
 
 [00:21:48] Art Bell:  
 Okay,
@@ -357,7 +357,7 @@ Exactly. If you're outside, you're looking in.
 Okay, fine.
 
 [00:23:02] Richard C. Hoagland:  
-And if you're inside the shattered dome, you're looking out. The key thing is that it's a wall of geometric glass. Now we've all had the experience of driving west at sunset or east at sunrise on a long trip with windshield full of bugs and scratches and dust and all that, and you know you can barely see out of it because a phenomenon known as scattering, the sunlight bounces off every little imperfection on the glass, including scratches if there are any, and you can't see out because of the haze created by the bouncing sunlight. Right.
+And if you're inside the shattered dome, you're looking out. The key thing is that it's a wall of geometric glass. Now we've all had the experience of driving west at sunset or east at sunrise on a long trip with windshield full of bugs and scratches and dust and all that, and you know you can barely see out of it because of a phenomenon known as scattering, the sunlight bounces off every little imperfection on the glass, including scratches if there are any, and you can't see out because of the haze created by the bouncing sunlight. Right.
 
 [00:23:38] Art Bell:  
 Yes, I even see a scratch on there, like it was.
@@ -453,7 +453,7 @@ Lunar domes on the moon are not like the little tiny things that McMurdo Sound a
 Oh, I know.
 
 [00:29:19] Richard C. Hoagland:  
-Anyway, so if you got a window, look out with a telescope, and you'll see right in the middle of that brilliant circle, the moon lit by the sun behind you. This dark little splotch called Sinus Medii, the Middle Bay in Latin, and that whole bay may have been the dome. Surveyor 6 landed fortuitously, or maybe NASA knew something. Not too far from one of the edges of that dome, you're seeing a tiny, tiny, tiny portion of a huge, ancient, shattered glass structure. I got to emphasize the shattered because what you see there is not a uniform structure. It's got all kinds of holes and ragged places, and it's been beaten to hell in a handbag.
+Anyway, so if you got a window, look out with a telescope, and you'll see right in the middle of that brilliant circle, the moon lit by the sun behind you. This dark little splotch called Sinus Medii, the Middle Bay in Latin, and that whole bay may have been the dome. Surveyor 6 landed fortuitously, or maybe NASA knew something. Not too far from one of the edges of that dome, you're seeing a tiny, tiny, tiny portion of a huge, ancient, shattered glass structure. I've got to emphasize the shattered because what you see there is not a uniform structure. It's got all kinds of holes and ragged places, and it's been beaten to hell in a handbag.
 
 [00:30:05] Art Bell:  
 Okay, all right. Question: If it is a shattered dome, then I you know I can understand how our telescopes would not see a dome made of glass. It's glass, so you're not going to see it
@@ -471,7 +471,7 @@ Well, depending upon the rate of the turnover of the regolith on the moon, the b
 Yes,
 
 [00:30:44] Richard C. Hoagland:  
-It would quickly meld into the background because you're looking straight down. Remember, from the Earth, you're looking like down through the roof, to the top, the zenith. The pieces on the ground would quickly be mangled and by meteors turned into the dirt and soil. And so, very quickly, relatively speaking, in space, you know, a few thousand years, it would be indistinguishable. Now, what's really interesting is that when the astronauts who landed years after, you know, two years after this photo was taken was the roughly the Apollo 11 mission, and two years almost to the day after this picture was taken was the Apollo 12 mission with Alan Bean and Pete Conrad on Apollo 12, not far from where this thing is, and they brought back rock samples. Right, the proportion of shattered glass in the lunar surface regolith is an extraordinary twenty, thirty, forty percent by actual measurement in the lab here on Earth from the lunar samples. Lunar glass occupied a huge fraction of the materials the astronauts brought back. Now it's been attributed to volcanic eruption somewhere at an ancient time, or more likely meteor bombardment, but the surface of the moon is basically like the surface of the Earth, the rocky surface. It's silicon dioxide. It's like sand, which is
+It would quickly meld into the background because you're looking straight down. Remember, from the Earth, you're looking like down through the roof, to the top, the zenith. The pieces on the ground would quickly be mangled and by meteors turned into the dirt and soil. And so, very quickly, relatively speaking, in space, you know, a few thousand years, it would be indistinguishable. Now, what's really interesting is that when the astronauts who landed years after, you know, two years after this photo was taken was the roughly the Apollo 11 mission, and two years almost to the day after this picture was taken was the Apollo 12 mission with Alan Bean and Pete Conrad on Apollo 12, not far from where this thing is, and they brought back rock samples. Right, the proportion of shattered glass in the lunar surface regolith is an extraordinary 20, 30, 40% by actual measurement in the lab here on Earth from the lunar samples. Lunar glass occupied a huge fraction of the materials the astronauts brought back. Now it's been attributed to volcanic eruption somewhere at an ancient time, or more likely meteor bombardment, but the surface of the moon is basically like the surface of the Earth, the rocky surface. It's silicon dioxide. It's like sand, which is
 
 [00:32:23] Art Bell:  
 All right. That's glass. Right? That's glass. And now I'm getting an echo for some reason. Richard, are you like in the high ninety percentile range sure that that's what this is, is a dome?
@@ -483,10 +483,10 @@ Well, science is always about corroboration, right?
 Give me a percentage of sureness.
 
 [00:32:45] Richard C. Hoagland:  
-Oh, I'm up in the high nineties. Yes,
+Oh, I'm up in the high 90s. Yes,
 
 [00:32:47] Art Bell:  
-High nineties.
+High 90s.
 
 [00:32:48] Richard C. Hoagland:  
 Yeah, this is wow. This is not the only data we got. We've got data from unmanned missions. We've got the data from the manned missions. We have data from the U.S. space program. We've got data from the Russian program. We've got data from the Indian space program. We've got data from the Japanese mission SELENE from the Chinese mission Chang'e 2. I think is was its name.
@@ -504,13 +504,13 @@ You know, I really hope you're right, Richard. Honest to God, I hope you're righ
 Well, we have to go to the evidence. It's not about hope. It's about the evidence.
 
 [00:33:42] Art Bell:  
-Maybe we have to go back to the moon. You want evidence? And
+Maybe we have to go back to the moon. You want evidence?
 
 [00:33:45] Richard C. Hoagland:  
-We are going back. We are literally tonight with unmanned spacecraft. No, well, we need to go with men and women, of course. But even instruments, unmanned spacecraft, if it has the right instrumentation, can confirm this model. And it just so happens, in honor of your return to the air, NASA a few days ago launched an unmanned mission called the LADEE mission, which stands for Lunar Atmosphere Dust Environment Explorer.
+And we are going back. We are literally tonight with an unmanned spacecraft. No, well, we need to go with men and women, of course. But even instruments, unmanned spacecraft, if it has the right instrumentation, can confirm this model. And it just so happens, in honor of your return to the air, NASA a few days ago launched an unmanned mission called the LADEE mission, which stands for Lunar Atmosphere Dust Environment Explorer.
 
 [00:34:16] Art Bell:  
-Because they did not, they didn't launch it for my.
+Because they did not, they didn't launch it for my-
 
 [00:34:20] Richard C. Hoagland:  
 Well,
@@ -531,7 +531,7 @@ So
 Look, I, you know, I want to believe. I want to believe, Richard. There's a website called that. It's a good one too. Look, I want to believe that there somebody put it on there. That we did it, they did it, we did it in an earlier incarnation, whatever. I want to believe it because well, it's
 
 [00:34:56] Richard C. Hoagland:  
-We won't find out who did this until we land with men and women and we begin serious exploration, which I hoped was going to happen after the Bush initiative when you know the president announced back in what 2004 we're going back to the moon,
+We won't find out who did this until we land with men and women and we begin serious exploration, which I hoped was going to happen after the Bush initiative when you know the president announced back in, what, 2004, we were going back to the moon,
 
 [00:35:10] Art Bell:  
 Right?
@@ -552,7 +552,7 @@ Pretty cool. Then, when we're done with it, we can aim it at Syria, and be done.
 That would give us something to think about. You know, there's actually folks on the internet who are actually saying that this is a terrible idea because of exactly that.
 
 [00:37:14] Art Bell:  
-Well, yeah, you hope no mistakes when you're dealing with asteroids.
+Well, yeah, you hope for no mistakes when you're dealing with asteroids.
 
 [00:37:17] Richard C. Hoagland:  
 No, oh, the idea is when you put this into orbit, you do it in such a way that if you do screw up, there is no way it can impact the Earth. The worst thing that can happen is it falls on the moon and makes another hole in one of these ancient domes,
@@ -567,13 +567,13 @@ Let me. I want you to go to photo number two.
 All right.
 
 [00:37:36] Richard C. Hoagland:  
-This is really important. Remember, the photo number one is a print I scanned, and my detractors say, "Oh, you just you know didn't clean your scanner, and all that crud is on your yeah." Yeah, really, guys.
+This is really important. Remember, the photo number one is a print I scanned, and my detractors say, "Oh, you just you know didn't clean your scanner, and all that crud is on your screen." Yeah, really, guys.
 
 [00:37:50] Art Bell:  
 Okay. Here I am.
 
 [00:37:51] Richard C. Hoagland:  
-All right. So go to number two now. You have a way to toggle back and forth easily?
+All right. So go to number two now. Do you have a way to toggle back and forth easily?
 
 [00:37:56] Art Bell:  
 Not easily.
@@ -621,13 +621,13 @@ Well,
 They're very different,
 
 [00:38:34] Richard C. Hoagland:  
-But there's two different processings. One, remember, back in the 60s, we didn't have digital. Everything was dark rooms, photographs. Remember film, guys. Remember Tri-X and Ektachrome and all those.
+But there's two different processings. One, remember, back in the 60s, we didn't have digital. Everything was dark rooms, photographs. Remember film, guys. Remember Tri-X and Ektachrome and all those things.
 
 [00:38:49] Art Bell:  
 Sure, sure, sure.
 
 [00:38:50] Richard C. Hoagland:  
-Ninety percent of our audience doesn't know what we're talking about. Kodachrome, yeah, Kodachrome, wonderful Kodachrome, yeah. This is a digital version from the original magnetic tapes that were recorded from the signal sent back by Surveyor in '67.
+90% of our audience doesn't know what we're talking about. Kodachrome, yeah, Kodachrome, wonderful Kodachrome, yeah. This is a digital version from the original magnetic tapes that were recorded from the signal sent back by Surveyor in '67.
 
 [00:39:10] Art Bell:  
 Right.
@@ -648,7 +648,7 @@ Ah yes, Saurus Berkeley Edu. Right.
 That is a paper by a bunch of lunar specialists published in a peer-reviewed journal in 2009, where I got this image from.
 
 [00:39:47] Art Bell:  
-All right, if you're just tuning in, we're looking at these photographs on `ArtBell.com`. Look on the right hand side, and it says what, Richard? Richard C. Hoagland photographs or something?
+All right, if you're just tuning in, we're looking at these photographs on `artbell.com`. Look on the right hand side, and it says what, Richard? Richard C. Hoagland photographs or something?
 
 [00:40:00] Richard C. Hoagland:  
 Yeah, Hoagland images for tonight.
@@ -687,13 +687,13 @@ Oh, you caught me!
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:43:08] Art Bell:  
-Ah, my, had the mic open, that I actually started singing. I do that with my bumper music, and I think I got the first little tiny syllable out and realized, oh no! Welcome back to Dark Matter, everybody. I'm Art Bell. My guest is Richard C. Hoagland, and, here's somebody who says, " Art, I have absolutely no idea what Richard is talking about. I'm not following this dome on the moon thing. No idea." All right. Well, look, it's up to you. But what we're talking about is at `artbell.com`, my website. So go there, `artbell.com`. Look for the photographs. We're now on the second photograph, which is photograph number two of a dome on the moon. Now, this would have to be a dome that either we put there. I'll get back to that in a moment, or the Russians put there, or ET put there. One of the three. If it was us, then it would have been an earlier civilization, and you have to admit that's certainly a possibility-that it was an earlier civilization. After all, it is our moon. Why would somebody want to build a condo on somebody else's moon? So, I'm going for the " it was us a long time ago" idea at best, Richard. Hello, Richard.
+Ah, my, had the mic open, that I actually started singing. I do that with my bumper music, and I think I got the first little tiny syllable out and realized, oh no! Welcome back to Dark Matter, everybody. I'm Art Bell. My guest is Richard C. Hoagland, and, here's somebody who says, "Art, I have absolutely no idea what Richard is talking about. I'm not following this dome on the moon thing. No idea." All right. Well, look, it's up to you. But what we're talking about is at `artbell.com`, my website. So go there, `artbell.com`. Look for the photographs. We're now on the second photograph, which is photograph number two of a dome on the moon. Now, this would have to be a dome that either we put there. I'll get back to that in a moment, or the Russians put there, or ET put there. One of the three. If it was us, then it would have been an earlier civilization, and you have to admit that's certainly a possibility-that it was an earlier civilization. After all, it is our moon. Why would somebody want to build a condo on somebody else's moon? So, I'm going for the "it was us a long time ago" idea at best, Richard. Hello, Richard.
 
 [00:44:35] Richard C. Hoagland:  
 Yeah, I'm right here. Sorry. Okay.
 
 [00:44:37] Art Bell:  
-Yeah, I said I'm going for the " it was us a long time ago" at best idea.
+Yeah, I said I'm going for the "it was us a long time ago" at best idea.
 
 [00:44:42] Richard C. Hoagland:  
 It's not current us or the Russians for a simple reason. It's all in shattered ruins. It's incredibly old. Given that nothing happens on the moon except under very long time scales, basically micrometeorite erosion-that's that's it. Right. There's no earthquakes. There's no atmosphere. There's no hurricanes. No storms. No, no nothing except micro meteorite abrasion and big and small rocks occasionally falling from the sky. All the shattered holes and disorganized stuff you see is because it's really been battered to hell. We can say hell on Sirius now, right?
@@ -714,7 +714,7 @@ Oh really? Okay. Well, look closely; they're there.
 I see stars. Is it to the right of the stars, toward the light, or to the left of the stars?
 
 [00:45:54] Richard C. Hoagland:  
-Oh, it's to the left of the peak brightness, above the beads, above where it says "Surveyor Internal Light Collections" above the horizon. On the left, horizontal lines paralleling the horizon.
+Oh, it's to the left of the peak brightness, above the beads, above where it says "Surveyor Internal Light Reflections" above the horizon. On the left, horizontal lines paralleling the horizon.
 
 [00:46:10] Art Bell:  
 Well, of course, I yeah, I've seen those in both photographs. Yeah,
@@ -744,7 +744,7 @@ So the hallmark of intelligence anywhere in the universe. This comes from my old
 Oh yeah. Okay.
 
 [00:46:52] Richard C. Hoagland:  
-So that's your rule of thumb. If you look at any planetary surface on any NASA image, either from the surface, from orbit, through the Hubble telescope, spacecraft going past any other place, even on other stars, when we ever get there, which at this rate we're not going to, the only way you know if it's a dead civilization that they used to be there, is by looking at their geometric constructions. So when you see geometry, and the key thing here is these two pictures are separated by thirty some years, the two versions of the same shot.
+So that's your rule of thumb. If you look at any planetary surface on any NASA image, either from the surface, from orbit, through the Hubble telescope, spacecraft going past any other place, even on other stars, when we ever get there, which at this rate we're not going to, the only way you know if it's a dead civilization that they used to be there, is by looking at their geometric constructions. So when you see geometry, and the key thing here is these two pictures are separated by 30-some years, the two versions of the same shot.
 
 [00:47:31] Art Bell:  
 That is amazing.
@@ -996,7 +996,7 @@ Okay.
 Angry? She's angry.
 
 [00:57:52] Richard C. Hoagland:  
-All right. Oh, we can't use that other word. Okay.
+All right. Oh, you mean we can't use that other word. Okay.
 
 [00:57:55] Art Bell:  
 Well, I'd rather not.
@@ -1023,16 +1023,16 @@ I'd need special medicine for it, but.
 If now let's get to image number four because this is where the MacGuffin is. This is where Hitchcock's, you know, end of the story comes to a point.
 
 [00:58:35] Art Bell:  
-All right, we're on `ArtBell.com`, folks. So when you hear him say image four, that means you should be following along with this, or it's going to be hard for you to even comment. `ArtBell.com`. All right, now that's a nice picture.
+All right, we're on `artbell.com`, folks. So when you hear him say image four, that means you should be following along with this, or it's going to be hard for you to even comment. `artbell.com`. All right, now that's a nice picture.
 
 [00:58:50] Richard C. Hoagland:  
-No, it's an artistic rendering, and what it shows is the eight hundred pound unmanned LADEE robotic spacecraft, which is headed toward the moon tonight. It's going to take him about thirty days in these wandering orbits that are very low energy to get there. Even though you can go there in three days, they've chosen because of the rocket system they used a very elaborate way of saving energy, so they can put as much payload in their spacecraft as possible, and this is the spacecraft that could, if we keep NASA honest, tell us if we're looking at ancient glass domes, or we're looking at just some natural phenomenon that has never been encountered before in space and is just from everybody.
+No, it's an artistic rendering, and what it shows is the 800-pound unmanned LADEE robotic spacecraft, which is headed toward the moon tonight. It's going to take him about 30 days in these wandering orbits that are very low energy to get there. Even though you can go there in three days, they've chosen because of the rocket system they used a very elaborate way of saving energy, so they can put as much payload in their spacecraft as possible, and this is the spacecraft that could, if we keep NASA honest, tell us if we're looking at ancient glass domes, or we're looking at just some natural phenomenon that has never been encountered before in space and is just from everybody.
 
 [00:59:34] Art Bell:  
 All right, that's very hopeful, Richard. I would like, trust me, I would like nothing more in the world than for you to be right and for them to take the images. And here comes a clear image of a dome. But you, I just know that you're going to say, if there's any dome in the picture, they're going to eliminate it before we ever see it.
 
 [01:00:00] Richard C. Hoagland:  
-Well, maybe and maybe not. Remember when you and I did shows ten years ago? The politics were a certain way. You know, when you were talking with Steven Greer earlier in the week, you know, we had the phase of this bullet has your name on it to keep secrets.
+Well, maybe and maybe not. Remember when you and I did shows 10 years ago? The politics were a certain way. You know, when you were talking with Steven Greer earlier in the week, you know, we had the phase of this bullet has your name on it to keep secrets.
 
 [01:00:16] Art Bell:  
 Right.
@@ -1074,19 +1074,19 @@ If Snowden hadn't carefully, carefully stashed away on all those thumb drives, t
 No, no, and I'm saying if there was a Snowden within NASA, he'd pack away on microfilm or whatever he had to pack it away in the real photographs and get them to us.
 
 [01:02:10] Richard C. Hoagland:  
-Well, there's evidence that back way back when thirty some years ago, when NASA was preparing some of these films, if you know how film is prepared, you know where you basically splice different segments together, and you had to physically splice it. You had to make what's called internegatives and all that.
+Well, there's evidence that back way back when 30-some years ago, when NASA was preparing some of these films, if you know how film is prepared, you know where you basically splice different segments together, and you had to physically splice it. You had to make what's called internegatives and all that.
 
 [01:02:27] Art Bell:  
 Yes, yes.
 
 [01:02:28] Richard C. Hoagland:  
-Somebody actually did stash interesting information between the splices on some of these films, and the reason I know that is back when I started doing this work was, which was what now twenty some years. I had a guy, an expert Hollywood guy who was a technician who worked in the major film industry, north of Los Angeles, and he was an inventor. He was a brilliant engineering genius, and he had created kind of the next generation of the Moviola, you're familiar with Moviolas, right?
+Somebody actually did stash interesting information between the splices on some of these films, and the reason I know that is back when I started doing this work was, which was what now 20-some years. I had a guy, an expert Hollywood guy who was a technician who worked in the major film industry, north of Los Angeles, and he was an inventor. He was a brilliant engineering genius, and he had created kind of the next generation of the Moviola, you're familiar with Moviolas, right?
 
 [01:03:04] Art Bell:  
 Yes.
 
 [01:03:05] Richard C. Hoagland:  
-Which was this gadget that used to spool film through.
+Which was this gadget that you used to spool film through.
 
 [01:03:08] Art Bell:  
 That's right.
@@ -1167,7 +1167,7 @@ Well, no. But if NASA comes back and says it's a dome,
 They won't. That's the huge sociological things in this culture, which we have time to get into later in the evening. They have been publishing official images from Mars from Curiosity, and we'll get to that in a couple of minutes. Of artifacts all over the Martian surface of Gale Crater, and because they don't hold a press conference and say that's an artificial piece of junk left by some prior civilization, nobody looking at the picture wants to say what it is, except us, and who's going to believe us because we're not official. We have a culture where, unless the president comes out and tells everybody what reality is, nobody independently wants to make a judgment.
 
 [01:08:28] Art Bell:  
-All right, Richard, hold it there. We're going to take a short break. Domes. I've been saying this for the last few days because I think it goes over well. Trust me on this. This is such a cool idea. Do you have an FM transmitter? Probably not. I'm suggesting you get one, and I've got one for you to get. Now, this transmitter will transmit anything you want. You just plug a little wire into your iPhone and or your iPad, your iPod, your smartphone, your computer, your internet radio, your Sirius XM radio, or if you've got me coming in on your iPhone, you can plug the iPhone into it, and this transmitter will transmit throughout your house. It'll transmit my show to any FM radio in your house on any part of the FM dial. Pretty cool stuff, I'm telling you. Now I want to remind everybody not to attach a 30-inch wire for improved distance. I want to remind you not to go on the internet and read about the C. Crane transmitter. And I want to. I want to tell you. I guess I better not say anything else. I want to tell you that it comes with an AC adapter. It can run on a couple of AA batteries. But seriously, my friends, this thing will. Well, it'll fill you with joy when you hear this program or whatever else coming out of your FM radio on the other side of the house. It's $59.95. That's cheap for an FM transmitter. Take it from somebody who's bought a lot of them. Call C Crane now at 800-522-8863. You're asking for, the C Crane FM transmitter, 1-800-522-8863, and of course you can get a free catalog and see it at `ccrane.com`. So, I'm contemplating domes on the moon, and you should be too. I mean, if there is a chance that there is a dome on the moon, that means one of three incredible things. Wouldn't that be something? Somebody else built it, or even if it was us a long time ago. Don't think it was the Russians, but a prior civilization. Yeah, baby. We'll be right back.
+All right, Richard, hold it there. We're going to take a short break. Domes. I've been saying this for the last few days because I think it goes over well. Trust me on this. This is such a cool idea. Do you have an FM transmitter? Probably not. I'm suggesting you get one, and I've got one for you to get. Now, this transmitter will transmit anything you want. You just plug a little wire into your iPhone and or your iPad, your iPod, your smartphone, your computer, your internet radio, your Sirius XM radio, or if you've got me coming in on your iPhone, you can plug the iPhone into it, and this transmitter will transmit throughout your house. It'll transmit my show to any FM radio in your house on any part of the FM dial. Pretty cool stuff, I'm telling you. Now I want to remind everybody not to attach a 30-inch wire for improved distance. I want to remind you not to go on the internet and read about the C. Crane transmitter. And I want to. I want to tell you. I guess I'd better not say anything else. I want to tell you that it comes with an AC adapter. It can run on a couple of AA batteries. But seriously, my friends, this thing will. Well, it'll fill you with joy when you hear this program or whatever else coming out of your FM radio on the other side of the house. It's $59.95. That's cheap for an FM transmitter. Take it from somebody who's bought a lot of them. Call C Crane now at 800-522-8863. You're asking for, the C Crane FM transmitter, 1-800-522-8863, and of course you can get a free catalog and see it at `ccrane.com`. So, I'm contemplating domes on the moon, and you should be too. I mean, if there is a chance that there is a dome on the moon, that means one of three incredible things. Wouldn't that be something? Somebody else built it, or even if it was us a long time ago. Don't think it was the Russians, but a prior civilization. Yeah, baby. We'll be right back.
 
 [01:12:56] Ross Mitchell:  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -1194,13 +1194,13 @@ Okay,
 The face on Mars. What is your position now on the face on Mars?
 
 [01:14:16] Richard C. Hoagland:  
-Well, do you want to leave the moon yet? Because I wanted to get to
+Well, do you want to leave the moon yet? Because I wanted to get to the point.
 
 [01:14:18] Art Bell:  
 Just for a moment. I will come back to the moon.
 
 [01:14:20] Richard C. Hoagland:  
-Well, the face on Mars is real. There's an ancient city around it. There's been umpteen spacecraft that has taken you know images of it. Do you know that for a place that NASA claims it has no scientific interest in the Cydonia region of Mars, where the face is, is the most photographed region on Mars of any place on Mars in the last thirty years?
+Well, the face on Mars is real. There's an ancient city around it. There's been umpteen spacecraft that has taken you know images of it. Do you know that for a place that NASA claims it has no scientific interest in the Cydonia region of Mars, where the face is, is the most photographed region on Mars of any place on Mars in the last 30 years?
 
 [01:14:48] Art Bell:  
 And that's probably thanks to you.
@@ -1266,7 +1266,7 @@ Yeah, at the moment, because we don't have the ground truth.
 All right.
 
 [01:18:15] Richard C. Hoagland:  
-It'd be really cool to have a human mission to Mars in our lifetime, where astronauts, multinational, of course, walk in the front door, take, set up TV cameras, send live transmission, and say, "Good God, look at that!" Is that going to happen? I don't know. I
+It'd be really cool to have a human mission to Mars in our lifetime, where astronauts, multinational, of course, walk in the front door, take, set up TV cameras, send a live transmission, and say, "Good God, look at that!" Is that going to happen? I don't know. I
 
 [01:18:34] Art Bell:  
 I don't know. You are getting some support from some of the people that are, you know.
@@ -1278,7 +1278,7 @@ Can I interrupt?
 Sending messages.
 
 [01:18:43] Richard C. Hoagland:  
-Can I interrupt? Science is not a popularity contest. That's why I'm so upset when people say, "Oh, so and so was with you, or so and so's against."
+Can I interrupt? Science is not a popularity contest. That's why I'm so upset when people say, "Oh, so and so was with you, or so and so's against you."
 
 [01:18:52] Art Bell:  
 Yeah, I know. I'm not. I'm not turning it into that. I'm just saying, Richard, there are people that have looked at these images, you know, back from the Face on Mars to the present, and they are seeing what you see. And Cydonia is a absolutely fascinating place. And I can imagine that you know NASA thought, yeah, well, maybe, and so they went back and took more photographs.
@@ -1302,13 +1302,13 @@ Look, we now we live in the 21st century.
 I'm agreeing with you. Let me actually say yes to you. I agree. I think they've been fascinated with Cydonia, and so they went back again and again and again. And I think they did it in part because of you, Richard. Really, I do. And the fact and. Richard, and the fact that it looks like a face.
 
 [01:20:19] Richard C. Hoagland:  
-It has nothing to do with me. The in crowd and the out crowd are totally separate. We and I'm talking now about everybody listening to my voice, including you, Art. We don't count from these people's perspectives. There are two separate civilizations almost going on. There's the in crowd, which we can call euphemistically the one percent or the one hundredth of one percent, and then there's all the rest of us. And history in the last twenty years has proven that we don't count. Look around at all the mainstream news and all the things that we used to talk about that were spooky or conspiratorial or oh, there's no way that could be true. Every worst nightmare that you and I and all your other guests have ever discussed has come true, has it not? The worst case scenario is worse than anybody could have imagined, up to and including Edward Snowden.
+It has nothing to do with me. The in crowd and the out crowd are totally separate. We and I'm talking now about everybody listening to my voice, including you, Art. We don't count from these people's perspectives. There are two separate civilizations almost going on. There's the in crowd, which we can call euphemistically the 1% or the one hundredth of 1%, and then there's all the rest of us. And history in the last 20 years has proven that we don't count. Look around at all the mainstream news and all the things that we used to talk about that were spooky or conspiratorial or oh, there's no way that could be true. Every worst nightmare that you and I and all your other guests have ever discussed has come true, has it not? The worst case scenario is worse than anybody could have imagined, up to and including Edward Snowden.
 
 [01:21:14] Art Bell:  
 A lot of them, yes, have come true.
 
 [01:21:16] Richard C. Hoagland:  
-Not a lot, all of them. There is a very important report called "Report from Iron Mountain." You want to have someone on some night to discuss " Report from Iron Mountain."
+Not a lot, all of them. There is a very important report called "Report from Iron Mountain." You want to have someone on some night to discuss "Report from Iron Mountain."
 
 [01:21:27] Art Bell:  
 Here, I want to say something, Richard. If okay, let me say something, Richard. Okay, I'm going to support you. I think that if the current spying being done on the American people was done in 1950, let's say 1950, Richard, and the American people became aware that all of their phone calls were being listened to or monitored, and all of their emails, if they had email or mail or whatever,
@@ -1317,7 +1317,7 @@ Here, I want to say something, Richard. If okay, let me say something, Richard. 
 Their actual hard copy mail was opened at some secret office.
 
 [01:21:59] Art Bell:  
-Okay, fine. All right, I said, man, that they were being spied on by the government en masse, as they are now. I think there would have been a revolution.
+Okay, fine. All right, I said mail, that they were being spied on by the government en masse, as they are now. I think there would have been a revolution.
 
 [01:22:08] Richard C. Hoagland:  
 Yeah,
@@ -1332,7 +1332,7 @@ In a nation with a lot of people carrying guns, there would have been a real rev
 Yes.
 
 [01:22:52] Richard C. Hoagland:  
-It changes everything because it gives us the tools so that seven billion human beings technologically can live off the Earth without destroying the Earth. They can all have incomes, they can all have jobs, they can all have a life, they can all have families. They don't have to go to war with each other and shoot each other because of something stupid like oil. It totally changes the equation of the haves versus the have-nots, and that's why this information has been locked up. Art, they want us in chains.
+It changes everything because it gives us the tools so that 7 billion human beings technologically can live off the Earth without destroying the Earth. They can all have incomes, they can all have jobs, they can all have a life, they can all have families. They don't have to go to war with each other and shoot each other because of something stupid like oil. It totally changes the equation of the haves versus the have-nots, and that's why this information has been locked up. Art, they want us in chains.
 
 [01:23:24] Art Bell:  
 Well, we're getting there.
@@ -1350,16 +1350,16 @@ Totally.
 Yeah. Okay. That I'll give you.
 
 [01:24:09] Richard C. Hoagland:  
-Unless there's a break inside, unless the politics of cover up, a la Brookings, is a nice excuse, have changed, we won't know from this current mission. And unfortunately, there's indications they're planning to really try to sneak another one past us. Let me tell you how. When I when one of my you know readers on Enterprise saw that I was going to be on your show, he sent me an email the other night and he said, "What are those two weird things on the top of the LADEE spacecraft?" And I went and looked, and I didn't see anything unusual, and so we got into this dialogue. And I actually started doing some homework and digging and digging, and finally, I found an obscure engineering thing out of NASA that said they were what's called what are called star trackers. Now, star trackers are important because you need to maintain the attitude of a spacecraft in space, so you can give the inertial measuring units, the gyroscopes inside, that are spinning, up basic updates, so that you know where the thing is pointing. If you don't know where it's pointing, you can't point the instruments, you can't get data, et cetera, et cetera. So, star trackers have been on every single unmanned spacecraft we ever launched. As the technology has gotten more sophisticated, they basically evolved from little slit scan thingies, where you basically are looking through two razor blades butted up against each other, and the star has to fall right between them, so there's a little sliver of light, and that's how you know you're pointed at the star.
+Unless there's a break inside, unless the politics of cover up, a la Brookings, which is a nice excuse, have changed, we won't know from this current mission. And unfortunately, there's indications they're planning to really try to sneak another one past us. Let me tell you how. When I when one of my you know readers on Enterprise saw that I was going to be on your show, he sent me an email the other night and he said, "What are those two weird things on the top of the LADEE spacecraft?" And I went and looked, and I didn't see anything unusual, and so we got into this dialogue. And I actually started doing some homework and digging and digging, and finally, I found an obscure engineering thing out of NASA that said they were what's called what are called star trackers. Now, star trackers are important because you need to maintain the attitude of a spacecraft in space, so you can give the inertial measuring units, the gyroscopes inside, that are spinning, up basic updates, so that you know where the thing is pointing. If you don't know where it's pointing, you can't point the instruments, you can't get data, et cetera, et cetera. So, star trackers have been on every single unmanned spacecraft we ever launched. As the technology has gotten more sophisticated, they basically evolved from little slit scan thingies, where you basically are looking through two razor blades butted up against each other, and the star has to fall right between them, so there's a little sliver of light, and that's how you know you're pointed at the star.
 
 [01:25:41] Art Bell:  
 Yes,
 
 [01:25:42] Richard C. Hoagland:  
-They've evolved into CCD cameras. When the Clementine mission went back in the early '90s, '92, it was a DOD mission. They had these Star Tracker cameras that, frankly, were a damn sight better than the best NASA cameras, like on Surveyor, because they were built on state of the art CCD technology and not using old vidicon tubes, TV tubes. Those pictures of the moon showed an extended glow around the moon, like you were looking at the combined scattered light of a lot of lunar domes, shattered, made of glass, and scattering light that shouldn't be there. And then, when the astronauts, I'm going to back up a bit.
+They've evolved into CCD cameras. When the Clementine mission went back in the early '90s, '92, it was a DOD mission. They had these Star Tracker cameras that, frankly, were a damn sight better than the best NASA cameras, like on Surveyor, because they were built on state of the art CCD technology and not using old vidicon tubes, TV tubes. Those pictures of the moon showed an extended glow around the moon, like you were looking at the combined scattered light of a lot of lunar domes, shattered, made of glass, and scattering light that shouldn't be there.
 
 [01:26:30] Art Bell:  
-I want to ask a question about the astronauts right now, and that is, if what you're saying is true, and there are many domes and/or buildings, very tall buildings, you've talked about those before, glass buildings, right?
+And then, when the astronauts-and I'm going to back up a bit-I want to ask a question about the astronauts right now, and that is, if what you're saying is true, and there are many domes and/or buildings, very tall buildings, you've talked about those before, glass buildings, right?
 
 [01:26:42] Richard C. Hoagland:  
 Yep.
@@ -1410,13 +1410,13 @@ The zenith of your life. When I met him, because I palled around with him early 
 Very, very curious, Richard. It's yeah, it's very curious.
 
 [01:29:52] Richard C. Hoagland:  
-Let me leap to the end of the chase here. The guest of the therapist, who's a well-known household name. If I told you the name, you'd go, "Oh, that person," and they're in their first session, and this person is trying hypnotic regression to eliminate all the fuzzy stuff and get him to calm and to focus. And she gets to the point, and he says, "That's not important. I don't need to know that." And he absolutely resists the hypnotic regression. They can't break through the block. He had some psychological inhibition against remembering his real experience, and it has bedeviled the bejesus out of him for forty years, as it has with all the other astronauts. When I was researching for Dark Mission, I found to my amazement and sadness, because when you think of national heroes being tampered with to this degree, it goes back to what I said a few minutes ago: how the 1.01% doesn't give a damn about the rest of us, including national heroes who are their slaves to do their bidding and put out their political spin, but not to be valued as individual human beings under the Constitution. Each one of them has a way of working around this problem that none of them can remember what it felt like.
+Let me leap to the end of the chase here. The guest of the therapist, who's a well-known household name. If I told you the name, you'd go, "Oh, that person," and they're in their first session, and this person is trying hypnotic regression to eliminate all the fuzzy stuff and get him to calm and to focus. And she gets to the point, and he says, "That's not important. I don't need to know that." And he absolutely resists the hypnotic regression. They can't break through the block. He had some psychological inhibition against remembering his real experience, and it has bedeviled the bejesus out of him for 40 years, as it has with all the other astronauts. When I was researching for Dark Mission, I found to my amazement and sadness, because when you think of national heroes being tampered with to this degree, it goes back to what I said a few minutes ago: how the 1.01% doesn't give a damn about the rest of us, including national heroes who are their slaves to do their bidding and put out their political spin, but not to be valued as individual human beings under the Constitution. Each one of them has a way of working around this problem that none of them can remember what it felt like.
 
 [01:31:20] Art Bell:  
 I can offer no argument to this, and if people don't find this strange and really strange, then they're not listening. That's all I can say. I have no argument. It's weird.
 
 [01:31:33] Richard C. Hoagland:  
-Yeah, Art, they say to me. Well, why haven't we been back to the moon for forty years? Well, duh.
+Yeah, Art, they say to me. Well, why haven't we been back to the moon for 40 years? Well, duh.
 
 [01:31:39] Art Bell:  
 I say that
@@ -1494,7 +1494,7 @@ No one seems to understand that the way you get to the bottom of this is you hav
 Richard, it's called a talk show for a reason. All right, all right, enough of that. So anyway, back to Brookings.
 
 [01:34:20] Richard C. Hoagland:  
-Well, I
+Well, I think it's a good idea.
 
 [01:34:22] Art Bell:  
 Brookings does give us. I think it gives us a legitimate reason to hide this, and short of Brookings and what they say in there, What reason would there be to hide it?
@@ -1509,7 +1509,7 @@ I agree with that. Yes.
 So if
 
 [01:35:24] Art Bell:  
-And that's and that and since I agree with that, hold on, Richard. We're going to do a quick break here. We do have them. The again is it's got to be a matter of trust. And plus, I want you to go to the C. Crane website, the Senta Ally. This is the coolest thing you've ever seen. I'm telling you, trust me. I've taken this ally and the Senta Ally and shown my friends. Every single one of them said, " I have to have it," and that that includes my wife. We went to see Bob and Sue Crane, and Bob demonstrated the Senta. It wasn't out yet, you know. It was just getting started, and my wife saw it, and my wife started jumping up and down, wanting one. And of course, he gave it to her. What it is is a nine-inch. That's all. I had said more. It's only nine-inch. It's a portable stereo oval cylinder speaker that you can carry anywhere you go. It's very lightweight. Fits into a giant pant pocket, actually, backpack, or even a briefcase. Has excellent audio and delivers crisp, full stereo sound that's totally out of this world. The Senta gets together with anything you've got by Bluetooth. You know, just like that. It's got a USB thumb drive if you want an SD card, eighth inch patch cord, and listen with the Ally, you can stream audio via Bluetooth from your phone, tablet, laptop, satellite radio, da da, or any other Bluetooth-enabled device, and it comes out sounding like you're in a concert hall. It's got rechargeable batteries; it'll play for up to ten hours. How's that? Ten hours on rechargeables. It's you know good for barbecues, out at the beach, trips to the lake. You can leave it on your kitchen counter, and what's on that little cell phone sounds like an orchestra. Trust me. Call them now. 800-522-8863. That's 800-522-8863. Operators are sitting around right now, waiting for you to call. And by the way, after you get the set and try it, you call me on the air and tell everybody how it sounds. All right? And they've got a free catalog too. `ccrane.com`. It's awesome stuff. Richard C. Hoagland is my guest, and yes, we're having a discussion. It's called a talk show.
+And that's and that and since I agree with that, hold on, Richard. We're going to do a quick break here. We do have them. The again is it's got to be a matter of trust. And plus, I want you to go to the C. Crane website, the Senta Ally. This is the coolest thing you've ever seen. I'm telling you, trust me. I've taken this ally and the Senta Ally and shown my friends. Every single one of them said, "I have to have it," and that that includes my wife. We went to see Bob and Sue Crane, and Bob demonstrated the Senta. It wasn't out yet, you know. It was just getting started, and my wife saw it, and my wife started jumping up and down, wanting one. And of course, he gave it to her. What it is is a nine-inch. That's all. I had said more. It's only nine-inch. It's a portable stereo oval cylinder speaker that you can carry anywhere you go. It's very lightweight. Fits into a giant pant pocket, actually, backpack, or even a briefcase. Has excellent audio and delivers crisp, full stereo sound that's totally out of this world. The Senta gets together with anything you've got by Bluetooth. You know, just like that. It's got a USB thumb drive if you want an SD card, eighth inch patch cord, and listen with the Ally, you can stream audio via Bluetooth from your phone, tablet, laptop, satellite radio, da da, or any other Bluetooth-enabled device, and it comes out sounding like you're in a concert hall. It's got rechargeable batteries; it'll play for up to 10 hours. How's that? 10 hours on rechargeables. It's you know good for barbecues, out at the beach, trips to the lake. You can leave it on your kitchen counter, and what's on that little cell phone sounds like an orchestra. Trust me. Call them now. 800-522-8863. That's 800-522-8863. Operators are sitting around right now, waiting for you to call. And by the way, after you get the set and try it, you call me on the air and tell everybody how it sounds. All right? And they've got a free catalog too. `ccrane.com`. It's awesome stuff. Richard C. Hoagland is my guest, and yes, we're having a discussion. It's called a talk show.
 
 [01:39:07] Ross Mitchell:  
 Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -1524,19 +1524,19 @@ I'm here.
 Okay, so I'm with you on that part, and I guess what I want to ask you now is, in your mind, is Brookings no longer viable?
 
 [01:40:30] Richard C. Hoagland:  
-Well, I've always thought you know when I say always I mean you know you and I haven't it's like Rip Van Winkle. You know I was listening to the other night and it was like I had woken up from a ten-year sleep, and there was Art and there were guests and there was good conversation. And it's like you're in the groove. You are really in the groove and I love talking with you. I don't know why people think I'm angry. I'm passionate because I'm tired of being lied to.
+Well, I've always thought you know when I say always I mean you know you and I haven't it's like Rip Van Winkle. You know I was listening to you the other night and it was like I had woken up from a 10-year sleep, and there was Art and there were guests and there was good conversation. And it's like you're in the groove. You are really in the groove and I love talking with you. I don't know why people think I'm angry. I'm passionate because I'm tired of being lied to.
 
 [01:40:57] Art Bell:  
 Right. I'm passionate too and that's all it is. It's talk.
 
 [01:41:02] Richard C. Hoagland:  
-The American people were so tired, so sick to death of endless endless war. They said in the last couple of weeks, "No," and the most amazing thing is the system listened. This is unheard of, and I think this is going to progress. Now, if this is part of something new, which is bubbling under the body politic, this mission to the moon could be finally the vindication of all the things that will change the world for the better. If this data comes out and people realize, oh my God, not only are we not alone, but it was us at one time. We did astonishing, amazing things. There's amazing stuff left there which, if brought back to Earth could be turned on and could give everybody a human life, regardless the fact that there's seven billion people destroying the planet tonight. I mean, this is a game changer in every sense of the word, which is why it's important to argue and to debate and to discuss data and to have a vigorous conversation at an international space satellite level, reaching multiple continents. Because this is not just about Americans or hi, Canadians; it's about everybody. This changes everything, and this unmanned mission-if the good guys can sneak one past the bad guys-if they set this up correctly to where that spacecraft in three weeks goes into orbit and they begin to take data and they confirm what I've been showing in these pictures, and it's just the tip of the proverbial iceberg.
+The American people were so tired, so sick to death of endless endless war. They said in the last couple of weeks, "No," and the most amazing thing is the system listened. This is unheard of, and I think this is going to progress. Now, if this is part of something new, which is bubbling under the body politic, this mission to the moon could be finally the vindication of all the things that will change the world for the better. If this data comes out and people realize, oh my God, not only are we not alone, but it was us at one time. We did astonishing, amazing things. There's amazing stuff left there which, if brought back to Earth could be turned on and could give everybody a human life, regardless of the fact that there's 7 billion people destroying the planet tonight. I mean, this is a game changer in every sense of the word, which is why it's important to argue and to debate and to discuss data and to have a vigorous conversation at an international space satellite level, reaching multiple continents. Because this is not just about Americans or hi, Canadians; it's about everybody. This changes everything, and this unmanned mission-if the good guys can sneak one past the bad guys-if they set this up correctly to where that spacecraft in three weeks goes into orbit and they begin to take data and they confirm what I've been showing in these pictures, and it's just the tip of the proverbial iceberg.
 
 [01:42:47] Art Bell:  
 Okay, but Richard, my question is: Are we ready?
 
 [01:42:51] Richard C. Hoagland:  
-Yes, we'll never be more ready. Like as Greer said the other night, it would have been a lot easier, I think, fifty years ago, because the fifties we were all expecting there was somebody out there. Now the movies had them all being really, really bad guys, right?
+Yes, we'll never be more ready. Like as Greer said the other night, it would have been a lot easier, I think, 50 years ago, because the fifties we were all expecting there was somebody out there. Now the movies had them all being really, really bad guys, right?
 
 [01:43:09] Art Bell:  
 That's right.
@@ -1557,7 +1557,7 @@ All right. I'll give you this, Richard. You'll have 3D. If there is a library, i
 Well, look, let's assume the worst case scenario, and something happens, and everything disappears tomorrow morning on Earth, right?
 
 [01:44:54] Art Bell:  
-Kaku's thing would have done that. W, what is it? W R one hundred four. Yes.
+Kaku's thing would have done that. W, what is it? WR 104. Yes.
 
 [01:45:00] Richard C. Hoagland:  
 You know. Think of your channel and Sirius, huh? Yeah, and I'm not sure I agree with the astrophysics of that, but that's a whole other discussion. The point is that assume something terrible happens and everybody dies, but all
@@ -1578,7 +1578,7 @@ Now, suppose an alien civilization comes and finds this little blue planet. They
 All the movies do. You might as well.
 
 [01:45:56] Richard C. Hoagland:  
-If they bury, if they dig deep under underground, let's say ten, twenty, thirty, forty feet, they'll find stuff, and they'll find it in fairly good condition because it will have been protected because of dirt and sand and stuff on top of it, and there's no oxygen underground if you get down deep enough. What if they find a computer?
+If they bury, if they dig deep under underground, let's say 10, 20, 30, 40 feet, they'll find stuff, and they'll find it in fairly good condition because it will have been protected because of dirt and sand and stuff on top of it, and there's no oxygen underground if you get down deep enough. What if they find a computer?
 
 [01:46:18] Art Bell:  
 I'm probably more likely to find a slot machine.
@@ -1686,7 +1686,7 @@ So you've got JC calls you all the time. If JC were confronted tomorrow with evi
 No,
 
 [01:51:01] Richard C. Hoagland:  
-You think he would pay attention?
+Do you think he would pay attention?
 
 [01:51:03] Art Bell:  
 No, he would banish them to boiling pits of sewage.
@@ -1698,13 +1698,7 @@ Yeah, sewage, right? And he would refuse to acknowledge the existence of the inf
 Maybe. Maybe.
 
 [01:52:00] Richard C. Hoagland:  
-Well,
-
-[01:52:00] Art Bell:  
-I look.
-
-[01:52:01] Richard C. Hoagland:  
-Technologies I'm talking about are the same technologies you were talking about with Steven the other night.
+Well, look, the technologies I'm talking about are the same technologies you were talking about with Steven the other night.
 
 [01:52:06] Art Bell:  
 If Genesis was no longer true in the minds of those who looked at the evidence, there'd be big trouble, Richard. Big trouble.
@@ -1722,7 +1716,7 @@ Why? Why do the two go hand in hand?
 Well, you're beginning. You're hitting the underpinnings of religion, Richard, really hard when you say life didn't originate. Look, if Genesis goes, a lot goes.
 
 [01:53:00] Richard C. Hoagland:  
-Or Genesis gets reinterpreted, and my feeling is, those who are fundamentally religious will continue to believe what they want to believe, data notwithstanding, and the rest of us can move on to create a real civilization on this planet. Can I go?
+Or Genesis gets reinterpreted, and my feeling is, those who are fundamentally religious will continue to believe what they want to believe, data notwithstanding, and the rest of us can move on to create a real civilization on this planet. Can I go back to the next one?
 
 [01:53:14] Art Bell:  
 Well, maybe we need a new assessment of what would happen. Maybe we need a new Brookings.
@@ -1746,7 +1740,7 @@ Well,
 We'll wait and see how Syria turns out.
 
 [01:54:44] Richard C. Hoagland:  
-One, well, yeah, exactly. One of their possibilities that they offered as an alternative to endless war, a la Orwell, was a huge space program that would basically have the budget of the Pentagon. I mean, look, NASA spends-I'm going to use round numbers now-about sixteen billion dollars a year. The Pentagon is up in the hundreds of billions a year.
+One, well, yeah, exactly. One of their possibilities that they offered as an alternative to endless war, a la Orwell, was a huge space program that would basically have the budget of the Pentagon. I mean, look, NASA spends-I'm going to use round numbers now-about $16 billion a year. The Pentagon is up in the hundreds of billions a year.
 
 [01:55:10] Art Bell:  
 Good point.
@@ -1767,7 +1761,7 @@ I'd love to see it.
 I would too.
 
 [01:55:58] Art Bell:  
-I'd love it.
+I'd love to see it.
 
 [01:55:59] Richard C. Hoagland:  
 But this was formulated before NASA's first missions into the solar system and to the moon. Now, of course, if the objective of the controllers is control, you can't possibly have a big unlimited space program because my God, you can't control it. They'll find out what's really out there. They'll find out their real history. They'll find out all the incredible technologies that make oil and all the other control mechanisms obsolete. Holy cow, we can't have that. So what are we seeing from NASA? We've seen a long, slow attrition down to death.
@@ -1848,7 +1842,7 @@ Because Barack Hussein Obama is president. He's the guy.
 You're right. I kind of like the answer.
 
 [02:01:20] Richard C. Hoagland:  
-He's the guy who has been picked to do this. Now I have completely independent data. I've been watching this guy like a hawk. Back when he was just a twinkle in the eye of the pollsters when he was at twenty percent in the polls in 2007. I predicted he was going to win the presidency, and I was so certain based on my data. I made a bet with George, and my bet with George was that if I won, meaning the president was elected, I would get to host Coast. All by myself, pick my own, you know, guests. Do an entire four-hour show on whatever I chose, and I've got that in the bank. I have not played that card because it hasn't been time.
+He's the guy who has been picked to do this. Now I have completely independent data. I've been watching this guy like a hawk. Back when he was just a twinkle in the eye of the pollsters when he was at 20% in the polls in 2007. I predicted he was going to win the presidency, and I was so certain based on my data. I made a bet with George, and my bet with George was that if I won, meaning the president was elected, I would get to host Coast. All by myself, pick my own, you know, guests. Do an entire four-hour show on whatever I chose, and I've got that in the bank. I have not played that card because it hasn't been time.
 
 [02:02:08] Art Bell:  
 Yeah. Well, good luck with that. And hold on for a moment.
@@ -1890,16 +1884,10 @@ We made news tonight.
 Oh.
 
 [02:05:37] Richard C. Hoagland:  
-Yeah. The reason I wanted this up there is because, given the implications of this mission, I thought it was very bizarre that out of all the NASA missions that I have covered over decades, I mean, I've been at the Cape for launches, I've been at the pads, I've seen where the cameras are. Do you know that Florida is a swamp?
-
-[02:05:56] Art Bell:  
-Do you know more or less
-
-[02:05:58] Richard C. Hoagland:  
-Having them over in a over overwhelmingly in abundance,
+Yeah. The reason I wanted this up there is because, given the implications of this mission, I thought it was very bizarre that out of all the NASA missions that I have covered over decades, I mean, I've been at the Cape for launches, I've been at the pads, I've seen where the cameras are. Do you know that Florida is a swamp? Do you know what swamps have in them overwhelmingly in abundance?
 
 [02:06:03] Art Bell:  
-Lot of frogs,
+A lot of frogs.
 
 [02:06:04] Richard C. Hoagland:  
 Lots of insects, tons of insects. You can't stand there without being bitten to death and eaten to death by every creepy crawly creature you can imagine.
@@ -2028,7 +2016,7 @@ Radio is limited when you want to really send a lot of information down a pipeli
 It can also be eavesdropped on.
 
 [02:10:12] Richard C. Hoagland:  
-So, for you've got to stop reading my mind, Mr. Bell. Really, you know. So, it has been discussed for literally since Surveyor. They did a laser experiment forty years ago, forty some years ago, on Surveyor, where they shone laser beams up at the Surveyor spacecraft, and they used the TV cameras to actually see the little tiny spot beams on the night side of the Earth.
+So, for you've got to stop reading my mind, Mr. Bell. Really, you know. So, it has been discussed for literally since Surveyor. They did a laser experiment 40 years ago, 40-some years ago, on Surveyor, where they shone laser beams up at the Surveyor spacecraft, and they used the TV cameras to actually see the little tiny spot beams on the night side of the Earth.
 
 [02:10:41] Art Bell:  
 Right.
@@ -2040,7 +2028,7 @@ As a prelude to someday using laser communication. Now, why would lasers be a re
 All of that, and I can't get a good clean phone connection with you.
 
 [02:11:16] Richard C. Hoagland:  
-Exactly, but we don't know about lasers here in New Mexico. Anyway, so on of all missions, what do they put this super duper expensive, complicated, and really snazzy laser communication system on? Of all the missions we've ever sent anywhere in the solar system for the last fifty years, this mission. Now, in honest truth, the three instruments that they're going to be publicly using to take data on lunar dust and the atmosphere basically have minuscule bandwidth requirements. It doesn't take a lot of bandwidth to send bar graphs or squiggly lines, right?
+Exactly, but we don't know about lasers here in New Mexico. Anyway, so on of all missions, what do they put this super duper expensive, complicated, and really snazzy laser communication system on? Of all the missions we've ever sent anywhere in the solar system for the last 50 years, this mission. Now, in honest truth, the three instruments that they're going to be publicly using to take data on lunar dust and the atmosphere basically have minuscule bandwidth requirements. It doesn't take a lot of bandwidth to send bar graphs or squiggly lines, right?
 
 [02:12:02] Art Bell:  
 Right.
@@ -2145,10 +2133,10 @@ Well, you need a dome.
 Well, yeah, you need a dome to keep the air in, and you only build those by having high technology, a la Kaku and Kardashev. A really high technology can
 
 [02:18:19] Art Bell:  
-Do type two, type three,
+Do Type II, Type III,
 
 [02:18:21] Richard C. Hoagland:  
-Exactly. Well, I'm just restricting my projections to type two because type two. By the way, we're not going to go to one. We're going to leap to two. If any of this comes out, we leap to two immediately.
+Exactly. Well, I'm just restricting my projections to Type II because Type II. By the way, we're not going to go to one. We're going to leap to two. If any of this comes out, we leap to two immediately.
 
 [02:18:34] Art Bell:  
 Okay,
@@ -2184,7 +2172,7 @@ Over a hundred years.
 Wow.
 
 [02:19:35] Richard C. Hoagland:  
-And remember, Spirit and Opportunity are going strong after seven or eight years, or at least Opportunity is, and they were projected for have lifetimes of ninety days.
+And remember, Spirit and Opportunity are going strong after seven or eight years, or at least Opportunity is, and they were projected for have lifetimes of 90 days.
 
 [02:19:46] Art Bell:  
 Well, credit where credit is due, Richard. They really know how to build these things, and getting this down to the surface was amazing.
@@ -2199,7 +2187,7 @@ Yeah, it was amazing.
 Absolutely amazing. So then let's go to photograph number eight.
 
 [02:20:14] Art Bell:  
-Okay. I like it. Let's go to eight, and presume a lot of people are following with us. By the way, things are crashing. My little message wormhole has just been down about ten times. Anyway, okay, here we are on eight, and right away I kind of don't like it.
+Okay. I like it. Let's go to eight, and presume a lot of people are following with us. By the way, things are crashing. My little message wormhole has just been down about 10 times. Anyway, okay, here we are on eight, and right away I kind of don't like it.
 
 [02:20:37] Richard C. Hoagland:  
 Okay,
@@ -2244,7 +2232,7 @@ Oh, absolutely not. No, it's not. That's
 One. How do you know that?
 
 [02:21:38] Richard C. Hoagland:  
-Because there's nothing like that on the spacecraft, and it would it didn't the sky crane when it left, the way the entry happened is you had a big heat shield. Thing zaps into Mars atmosphere at 13,000 miles an hour. Takes seven screaming minutes to go from the stratosphere all the way to the surface. The last few thousand feet, it is lowered on a device called a sky crane, which basically was a rocket-powered helicopter kind of craft with four sets of rockets. As it's hovering on the rockets, like an old 1950s sci-fi movie, it lowers Curiosity on nylon ropes to the surface. The computer then senses the lack of weight when the wheels touch the ground. The sky crane cuts with squibs, the nylon ropes, and the sky crane dashes off into the atmosphere and lands a couple of miles away over the hill.
+Because there's nothing like that on the spacecraft, and it would it didn't the sky crane when it left, the way the entry happened is you had a big heat shield. Thing zaps into Mars atmosphere at 13,000 miles an hour. It takes seven screaming minutes to go from the stratosphere all the way to the surface. The last few thousand feet, it is lowered on a device called a sky crane, which basically was a rocket-powered helicopter kind of craft with four sets of rockets. As it's hovering on the rockets, like an old 1950s sci-fi movie, it lowers Curiosity on nylon ropes to the surface. The computer then senses the lack of weight when the wheels touch the ground. The sky crane cuts with squibs, the nylon ropes, and the sky crane dashes off into the atmosphere and lands a couple of miles away over the hill.
 
 [02:22:40] Art Bell:  
 Right, I saw the simulation, and what I'm asking is how do you know that some little piece of something didn't break off? There'd be no way to not know that. And
@@ -2304,10 +2292,10 @@ And it's got a pipe.
 And it's shiny too. And it's shiny.
 
 [02:24:29] Richard C. Hoagland:  
-Got a pipe sticking out of it, right toward the camera.
+It's got a pipe sticking out of it, right toward the camera.
 
 [02:24:32] Art Bell:  
-All right, I see it. All right, folks. If you haven't looked at anything else, you need to go to `ArtBell.com`. And this is, I'm sorry, what number ten?
+All right, I see it. All right, folks. If you haven't looked at anything else, you need to go to `artbell.com`. And this is, I'm sorry, what number ten?
 
 [02:24:41] Richard C. Hoagland:  
 Nine. Number nine.
@@ -2406,13 +2394,13 @@ We live in a culture.
 This is good, Richard.
 
 [02:27:58] Richard C. Hoagland:  
-This is how I know that we are on the cusp of something huge. It's been.
+This is how I know that we are on the cusp of something huge. It's been a long time.
 
 [02:28:03] Art Bell:  
-This is good. This is good, Richard. Number nine is better, but this is good. All right, listen. Now, what you want to do? I'm going to instruct them to begin. Go ahead, open up the lines and begin to get some calls for Richard. Please, you can start now because we're going to do that shortly, Richard. We really got to. You got me with number nine, buddy.
+This is good. This is good, Richard. Number nine is better, but this is good. All right, listen. Now, what you want to do? I'm going to instruct them to begin. Go ahead, open up the lines and begin to get some calls for Richard. Please, you can start now because we're going to do that shortly, Richard. We've really got to. You got me with number nine, buddy.
 
 [02:28:27] Richard C. Hoagland:  
-It only took us three hours, twenty-seven minutes and ten seconds.
+It only took us 3 hours, 27 minutes and 10 seconds.
 
 [02:28:31] Art Bell:  
 Well, you didn't show me number nine that long ago, so
@@ -2475,7 +2463,7 @@ That would be Roswells. Thank you.
 You know, how many years ago was it that the Vatican actually came out and said the question: If there is life out there, they are our brothers.
 
 [02:33:42] Richard C. Hoagland:  
-And that is not a metaphor. They mean it, absolutely, one hundred percent for real.
+And that is not a metaphor. They mean it, absolutely, 100% for real.
 
 [02:33:49] Art Bell:  
 How long ago was it?
@@ -2502,7 +2490,7 @@ Okay.
 They want to look before they leap. They have.
 
 [02:34:32] Caller 4:  
-Okay. Can I follow up another question? Am I the only one that, when I read the Book of Genesis, saw it right there in black and white? They're pretty much admitting it when God says, "We will make man in our likeness." Yeah, he was the only one at the time. Who was he talking to? Because that was before Adam and Eve.
+Okay. Can I follow up with another question? Am I the only one that, when I read the Book of Genesis, saw it right there in black and white? They're pretty much admitting it when God says, "We will make man in our likeness." Yeah, he was the only one at the time. Who was he talking to? Because that was before Adam and Eve.
 
 [02:34:54] Richard C. Hoagland:  
 Exactly.
@@ -2514,13 +2502,13 @@ There you go. All right. Fair enough. I and maybe if they were to redo Brookings
 Yeah. Hey, Richard. I'm a supporter of your premise here, but I was wondering when you use the term civilization, what if they just uncovered like a small complex of structures, like an outpost? Would you know Would you say that's a civilization or?
 
 [02:35:30] Richard C. Hoagland:  
-Well, you've got to look at all the missions we've sent, the orbital missions, the landed missions. There's stuff on every mission that's all over Mars. Just thinking of Mars as one place. When you look at all the NASA spacecraft over the last thirty, forty years, which includes you know the mission to Mercury, MESSENGER, the mission to Saturn, Cassini, the Galileo missions to Jupiter, the mission like Voyager to the outer planets Uranus and Neptune, there's artificial stuff that I can build the case for all over the solar system, in which case we're talking about living- Do you remember that movie, Art, that Katharine Hepburn starred in called Love Among the Ruins?
+Well, you've got to look at all the missions we've sent, the orbital missions, the landed missions. There's stuff on every mission that's all over Mars. Just thinking of Mars as one place. When you look at all the NASA spacecraft over the last 30, 40 years, which includes you know the mission to Mercury, MESSENGER, the mission to Saturn, Cassini, the Galileo missions to Jupiter, the mission like Voyager to the outer planets Uranus and Neptune, there's artificial stuff that I can build the case for all over the solar system, in which case we're talking about living- Do you remember that movie, Art, that Katharine Hepburn starred in called Love Among the Ruins?
 
 [02:36:20] Art Bell:  
 Not offhand.
 
 [02:36:22] Richard C. Hoagland:  
-We are living amid the ruins, I believe, of a Type II civilization, and we're the dim dim dim descendants, fifteen million generations removed of something extraordinary. And when Genesis talks about the fall, frankly, I think this is what it's really referring to because ultimately, when you lose your history, you lose 99.999% of everybody, and you lose planets in the process of a huge interplanetary war. The survivors are going to cling to scraps of information. They're going to mythologize them. They're going to put them on pedestals. They're going to make them sacred, and the things used to be real and practical will be looked at as metaphors or as examples of something else. I think we're living, you know, with genuine you know homage to Michio and to Kardashev before him, amid the ruins of an extraordinary Type II civilization, and it's now almost time to tell people who we really are.
+We are living amid the ruins, I believe, of a Type II civilization, and we're the dim dim dim descendants, 15 million generations removed of something extraordinary. And when Genesis talks about the fall, frankly, I think this is what it's really referring to because ultimately, when you lose your history, you lose 99.999% of everybody, and you lose planets in the process of a huge interplanetary war. The survivors are going to cling to scraps of information. They're going to mythologize them. They're going to put them on pedestals. They're going to make them sacred, and the things used to be real and practical will be looked at as metaphors or as examples of something else. I think we're living, you know, with genuine you know homage to Michio and to Kardashev before him, amid the ruins of an extraordinary Type II civilization, and it's now almost time to tell people who we really are.
 
 [02:37:34] Art Bell:  
 Okay, caller. Anything else?
@@ -2553,7 +2541,7 @@ Hello, Art. Super mega Roswell to you both.
 Thank you.
 
 [02:39:44] Caller 6:  
-Hey, I got two quick questions for one for Art and one for Richard. Art, the other night was listening to Dr. Greer, and he's talking about all the data that nobody has access to, such as presidents, congressmen, leaders.
+Hey, I've got two quick questions for one for Art and one for Richard. Art, the other night I was listening to Dr. Greer, and he's talking about all the data that nobody has access to, such as presidents, congressmen, leaders.
 
 [02:39:59] Art Bell:  
 Right.
@@ -2580,7 +2568,7 @@ That's a fair question. All right, Richard.
 `enterprisemission.com`. I've got part one of an extraordinarily deep expose on Curiosity, the real secret mission of Curiosity. The title is One White Crow, and part two will be up in a few days as soon as I figure out what data I have to eliminate to fit within certain space limits.
 
 [02:41:52] Art Bell:  
-Well, I love number nine, Richard. God, I love it. It's just great. It's your white.
+Well, I love number nine, Richard. God, I love it. It's just great. It's your white bird.
 
 [02:41:58] Richard C. Hoagland:  
 The more you look, the more you see. Right.
@@ -2610,7 +2598,7 @@ Oh, you're breaking up on us.
 Terrible phone.
 
 [02:42:24] Caller 7:  
-I'm sorry. There was a probe sent to Mars a few years back that was apparently destroyed by a laser from Mars. Did that happen?
+I'm sorry. There was a probe sent to Mars a few years back that was apparently destroyed by a laser from Mars. Did that actually happen?
 
 [02:42:38] Richard C. Hoagland:  
 No. the probe you're talking about is a Mars Observer. They were putting it into orbit, and they suddenly lost communication. And of course, I was on CNN with a press conference that very afternoon, and I said on the record that this is the way you take the mission black. And with the sophistication of computers, even back in the early nineties, what used to take hundreds of people sitting in a mission control, you could run with five guys in a basement and a few laptops. So I always felt Mars Observer disappeared, so that again they could look at what they were going to see and make the political decision: do we tell them or do we wait?
@@ -2766,7 +2754,7 @@ Exactly. Why not? For a mission which is named Curiosity.
 Right.
 
 [02:50:14] Richard C. Hoagland:  
-Number Nine is only one of dozens and dozens and dozens of objects. I mean, poor Keith this afternoon. He said, "Stop" when I got to my thirteenth image because I could have kept loading him.
+Number Nine is only one of dozens and dozens and dozens of objects. I mean, poor Keith this afternoon. He said, "Stop" when I got to my 13th image because I could have kept loading him.
 
 [02:50:28] Art Bell:  
 Yeah, I get it.
@@ -2898,7 +2886,7 @@ Well, if you terraform the moon, if you don't use artificial gravity, the atmosp
 Okay, so why didn't they give it artificial gravity as well?
 
 [02:53:59] Richard C. Hoagland:  
-Because maybe on a scale like that you can't. Maybe you can do it in pockets, in local regions, and that's where the domes are. In other words, there's so much about this that we don't know because we don't have the physics. Because the physics we're currently using, and I got a whole bunch of graphs on our site tonight about the physics that we're not going to obviously get to. So I guess we'll have to do that the next time. But I've been able to prove using actual field measurements with our torsion field technology that the kinds of physics that would be used to terraform and modify the solar system is actually measurable with current techniques, and I've been using them for 10 years since the Venus transit back in 2004. That's what those other three diagrams are on the bottom of our image page here, so yeah, they could have maybe terraform the moon, but we don't know whether there are limitations to where it's easier and more efficient and has a much longer life to do it in a way that it will last thousands or maybe even millions of years. In which case, you build yourself artificial environments. I mean, what? What's the biggest thing about the moon that makes it a cool, cool place to hang out?
+Because maybe on a scale like that you can't. Maybe you can do it in pockets, in local regions, and that's where the domes are. In other words, there's so much about this that we don't know because we don't have the physics. Because the physics we're currently using, and I got a whole bunch of graphs on our site tonight about the physics that we're not going to obviously get to. So I guess we'll have to do that the next time. But I've been able to prove using actual field measurements with our torsion field technology that the kinds of physics that would be used to terraform and modify the solar system is actually measurable with current techniques, and I've been using them for 10 years since the Venus transit back in 2004. That's what those other three diagrams are on the bottom of our image page here, so yeah, they could have maybe terraformed the moon, but we don't know whether there are limitations to where it's easier and more efficient and has a much longer life to do it in a way that it will last thousands or maybe even millions of years. In which case, you build yourself artificial environments. I mean, what? What's the biggest thing about the moon that makes it a cool, cool place to hang out?
 
 [02:55:17] Art Bell:  
 Who are you asking?
@@ -2913,7 +2901,7 @@ Gotcha. Yeah, it'd be gorgeous, absolutely gorgeous. Okay, Richard, we're going 
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:57:51] Art Bell:  
-And it's pretty darn close to the area, the fifty one, by the way, just over the hill. I am Art Bell. Richard C. Hoagland is my guest, and here comes a caller on Dark Matter. You're on the air. Hi.
+And it's pretty darn close to the Area 51, by the way, just over the hill. I am Art Bell. Richard C. Hoagland is my guest, and here comes a caller on Dark Matter. You're on the air. Hi.
 
 [02:58:06] Caller 13:  
 Hey Art, I'm a hey a long time listener, first time caller. So Roswells to you.
@@ -2934,13 +2922,13 @@ That's going to be a little hard since we didn't really get into any of the back
 How about a short and sweet? I mean, torsion field measurements. What are we talking about, Richard?
 
 [02:58:44] Richard C. Hoagland:  
-Okay, torsion field is the ether. Remember how Einstein claims to have gotten rid of the ether back in the you know latter part of the nineteenth century with the theories of relativity.
+Okay, torsion field is the ether. Remember how Einstein claims to have gotten rid of the ether back in the you know latter part of the 19th century with the theories of relativity.
 
 [02:58:57] Art Bell:  
 Yes.
 
 [02:58:57] Richard C. Hoagland:  
-And the first part of the twentieth century, well, he didn't. And a lot of experimentation has proven there is an ether. Obviously, in two minutes, I don't have time to go through the experiments. But the Russians, the British, the Australians, there's a huge cadre of physicists who have been publishing for years experiments proving there is an ether, there is a medium, a matrix, a plenum between everything, out of which matter and light and energy that we understand derives from. What I did, based on the geometry and the physics models that seem to be laid out on the ground at Cydonia, in those recurring specific geometric numbers and geometries, is I created a technology which can actually measure the changes in the torsion field in the ether here on Earth. And it's portable. It's digitized. It's built around the inertial properties of a tuning fork in an Accutron Bulova commercial watch, which was a huge rage back in the 60s when Bulova first brought it out. And NASA zapped it into everything they could think of: spacecraft, astronauts, you know, control systems. And then they quietly took them all out. And why did they do that? Because they're responding to changes in the torsion field, and they're lousy under certain circumstances at keeping time. Because they don't keep time; they change the frequency depending upon what the field is doing.
+And the first part of the 20th century, well, he didn't. And a lot of experimentation has proven there is an ether. Obviously, in two minutes, I don't have time to go through the experiments. But the Russians, the British, the Australians, there's a huge cadre of physicists who have been publishing for years experiments proving there is an ether, there is a medium, a matrix, a plenum between everything, out of which matter and light and energy that we understand derives from. What I did, based on the geometry and the physics models that seem to be laid out on the ground at Cydonia, in those recurring specific geometric numbers and geometries, is I created a technology which can actually measure the changes in the torsion field in the ether here on Earth. And it's portable. It's digitized. It's built around the inertial properties of a tuning fork in an Accutron Bulova commercial watch, which was a huge rage back in the 60s when Bulova first brought it out. And NASA zapped it into everything they could think of: spacecraft, astronauts, you know, control systems. And then they quietly took them all out. And why did they do that? Because they're responding to changes in the torsion field, and they're lousy under certain circumstances at keeping time. Because they don't keep time; they change the frequency depending upon what the field is doing.
 
 So what we've done over the last 10 years, since 2004, is we've taken this instrumentation and gone to various places to measure astronomical events, alignments like the transit of Venus across the surface of the Sun in 2004, and then again in 2012, and eclipses like the one in May of last year in 2012, and the one that occurred in Hawaii. I'm sorry, a few months ago. Okay. We've also taken it to various archaeological sites built by Mayans, built by Native Americans, built by. We haven't been to Egypt yet. That's one of the places I'm going to go. You know, current problems there notwithstanding. And what we've discovered is that the ancient cultures, when they were building these man-made mountains, pyramids, actually were building a solid-state amplifier of the background torsion field that allows me to measure changes both in the field and the really amazing part that we measured at Chichen Itza before the solstice last year. You can actually measure in that field the changing impressions of consciousness on the readings of the field.
 
@@ -2996,13 +2984,13 @@ It's incontrovertible that something weird's going on. The question is, what? It
 All right. Dark Matter. You're on the air with Richard C. Hoagland. Hi.
 
 [03:05:55] Caller 15:  
-Hi. It's just me on the air.
+Hi. Is it me on the air?
 
 [03:05:58] Art Bell:  
 It is you, and extinguish your radio, please.
 
 [03:06:02] Caller 15:  
-Okay, turn the radio off. Yes, Roswells to you, Art. Good to hear you back.
+Okay, turn the radio off. Yes, Roswells to you, Art. It's good to hear you back.
 
 [03:06:09] Art Bell:  
 Thank you. Thank you.
@@ -3059,13 +3047,13 @@ Not handy. I could. We have a break. I can go look.
 We'll have one more break. I don't know if okay. Well,
 
 [03:07:40] Caller 15:  
-That's okay. I appreciate that information, and it's one thing sure that was not artificial. Whatever it is, and I mean
+That's okay. I appreciate that information, and it's one thing sure that was not artificial, whatever it is, and I mean-
 
 [03:07:48] Art Bell:  
-You mean it is no.
+You mean it is artificial?
 
 [03:07:49] Caller 15:  
-That I mean it is artificial. It's not natural.
+I mean it is artificial. It's not natural.
 
 [03:07:52] Richard C. Hoagland:  
 Well, the thing you want the thing, sir, you want to look for is look at the eyes. Yeah. And their irises like camera lenses.
@@ -3110,13 +3098,13 @@ Is this me on the air?
 It is you. It is you. Yes.
 
 [03:08:51] Caller 16:  
-Look at that. Okay. First of all, Art, I'd like to say Roswells, and you've
+Look at that. Okay. First of all, Art, I'd like to say Roswells, and-
 
 [03:09:00] Richard C. Hoagland:  
-Started something, my friend.
+You've started something, my friend.
 
 [03:09:02] Caller 16:  
-Yes, and I wanted to say Roswells quite dramatically, in such a way because it is quite a dramatic thing to have him back. Picture nine. Quite interesting. It kind of.
+Yes, and I wanted to say Roswells quite dramatically, in such a way because it is quite a dramatic thing to have him back. Picture nine, it's quite interesting. It kind of.
 
 [03:09:18] Art Bell:  
 Yes, you're good. I'm glad you said that. Please, your impressions of number nine.
@@ -3125,7 +3113,7 @@ Yes, you're good. I'm glad you said that. Please, your impressions of number nin
 Number nine, it kind of looks like a wheel with a pipe sticking out of it.
 
 [03:09:29] Richard C. Hoagland:  
-You got it. If you tilt your head to the right, and you think of it as an eighteen wheeler axle without a tire on it,
+You got it. If you tilt your head to the right, and you think of it as an 18-wheeler axle without a tire on it,
 
 [03:09:37] Art Bell:  
 Yeah,
@@ -3206,10 +3194,10 @@ Yeah, it's my two favorite people. My name is Marge. As a youth, I carried that 
 Could be tired by now.
 
 [03:11:58] Caller 17 (Marge):  
-Yeah, it was. It was pretty ratty by the time I was finished with it. No, I like the Roswell thing, Art, but there's one other greeting that could be a little more functional that I'd like to suggest if Roswell's gets old, and that's " turn off your radio." It's my favorite thing you say. It's constant, and we can turn it into a greeting rather than a robot. Anyway,
+Yeah, it was. It was pretty ratty by the time I was finished with it. No, I like the Roswell thing, Art, but there's one other greeting that could be a little more functional that I'd like to suggest if Roswell's gets old, and that's "turn off your radio." It's my favorite thing you say. It's constant, and we can turn it into a greeting rather than a roadblock.
 
 [03:12:20] Art Bell:  
-Well, Roswell's pretty good.
+Anyway, well, Roswell's pretty good.
 
 [03:12:22] Caller 17 (Marge):  
 Yeah, it is pretty good. But my question for Richard was: the first plethora of probes they sent to Mars-I guess they didn't sterilize them.
@@ -3317,7 +3305,7 @@ Let me say two things. One is, do you know that cats are the closest non-primate
 Ah, no, I actually did not know that.
 
 [03:24:01] Richard C. Hoagland:  
-That's part. It's Google. You use your friend. It's part of the data I'm going to put in Dark Mission because I discovered back oh, must have been what twenty years ago that the right hand side of the face is a feline image, a lioness image, married to the left hand side, which is a hominid anthropoid image, which always said to me when I figured that out that this was some meta message about genetic engineering on a mega scale.
+That's part. It's Google. You use your friend. It's part of the data I'm going to put in Dark Mission because I discovered back oh, must have been what 20 years ago that the right hand side of the face is a feline image, a lioness image, married to the left hand side, which is a hominid anthropoid image, which always said to me when I figured that out that this was some meta message about genetic engineering on a mega scale.
 
 [03:24:33] Art Bell:  
 Well, perhaps so. We have very little time left in the show. We have a little bit, but here, take it, Richard, and say whatever else you would like to say?
@@ -3335,7 +3323,7 @@ Given the stakes, which is nothing less than the future destiny of the human rac
 Thank you.
 
 [03:25:22] Richard C. Hoagland:  
-You know, the concept of peer review is people who have enough background to understand anomalies when they see them, and not just go to sleep or, you know, play the party line. The fact that you see number nine for what it is, and you're going to see a lot more when you go to Enterprise Mission and read part one and part two of " It Only Takes One White Crow," because I think the real mission of Curiosity is to prepare us by dumping hundreds and hundreds and hundreds of things like number nine, and it's just you know we don't have the staff to go through and clean them up and make sure that the colors are balanced and that the contrast is good because they're covered by all this icky icky yellowish dust, which makes it impossible to see anything, and that's what they want. They want to delay the inevitable as long as possible while they figure out, and I think what ultimately is the political agenda here is that when ultimately someone says yes, there was stuff on Mars, NASA can point back to the Curiosity mission and say, "Well, we published it all along, just like we said we would, not hiding anything. If you're too damn dumb to notice it, it's not our fault." It's called plausible deniability. It's an old game in Washington.
+You know, the concept of peer review is people who have enough background to understand anomalies when they see them, and not just go to sleep or, you know, play the party line. The fact that you see number nine for what it is, and you're going to see a lot more when you go to Enterprise Mission and read part one and part two of "It Only Takes One White Crow," because I think the real mission of Curiosity is to prepare us by dumping hundreds and hundreds and hundreds of things like number nine, and it's just you know we don't have the staff to go through and clean them up and make sure that the colors are balanced and that the contrast is good because they're covered by all this icky icky yellowish dust, which makes it impossible to see anything, and that's what they want. They want to delay the inevitable as long as possible while they figure out, and I think what ultimately is the political agenda here is that when ultimately someone says yes, there was stuff on Mars, NASA can point back to the Curiosity mission and say, "Well, we published it all along, just like we said we would. We're not hiding anything. If you're too damn dumb to notice it, it's not our fault." It's called plausible deniability. It's an old game in Washington.
 
 [03:26:44] Art Bell:  
 I wonder if that's what ultimately they will say. Well, we had it up there; you could have seen it any, you know, any old time.
