@@ -2402,7 +2402,13 @@ Hey, Art, how you doing?
 I'm all right.
 
 [03:14:49] Caller 37:  
-Yeah, thanks for taking my call. Sure. I was wondering. I've heard of this theory, that like the elite stage the various apocalypses.
+Yeah, thanks for taking my call.
+
+[03:14:50] Art Bell:  
+Sure.
+
+[03:14:51] Caller 37:  
+I was wondering. I've heard of this theory, that like the elite stage the various apocalypses.
 
 [03:14:58] Art Bell:  
 Mm-hmm.
