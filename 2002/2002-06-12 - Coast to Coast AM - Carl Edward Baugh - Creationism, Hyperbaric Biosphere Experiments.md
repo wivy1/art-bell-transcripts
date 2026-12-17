@@ -28,7 +28,7 @@ And then there's one more here. It's kind of interesting. Art. The other day, my
 Bob in Fort Lauderdale, Fast Blast to me: “Hey, Art, Would you rather be able to fly or be invisible?” That's easy. Fly. Invisible? Eh. I can. I can see small possible advantages and things, but but Bob would fly. Oh, listen, build me those wings. Remember, we were talking with geneticist who said that might actually be able to build wings on a human being. Hey, put me down right at the top of the list. Boy, would I love to be able to fly. Maybe I was a bird in some previous incarnation, or maybe I'll be one in some future incarnation. If in fact that's what happens, I doubt Doctor Baugh, who's on in a little while, is going to think that's true at all.
 
 [00:23:01] Art Bell:  
-I want to remind my audience that something's coming up, and very happily so, and I hope so, if my back does not intervene. I'm going on vacation from the from July 20th, June 20th rather, through July 1st. And I know with the time off I've had, with the wicked disease in the back and all the rest of it, seems strange. But I actually haven't had a vacation. Not a, believe me, those weren't vacations. And so I'm actually I'm going to take vacation. It's a unique time in the taking of ratings when there's one break. There's one break in the entire year. That's when it is. So I am going to, and we don't know what we're going to do. We're probably going to get in the RV and go short trips. You know, short trips. Now vacations for me have always been problematic because usually the world falls apart. I mean, something really awful happens, and we're going to hope this is the exception year. Nothing gigantic happens. If something too monstrous happens, I'll just come back because I'll be around. I'm not going that far. We're going to stay on the road, which is what a lot of Americans are doing. But I just-if you hadn't heard that, I announced it a week or so ago or something. I thought I would mention it. All right, into the night we go. On the first-time caller line, you're on the air. Good morning. Hello.
+I want to remind my audience that something's coming up, and very happily so, and I hope so, if my back does not intervene. I'm going on vacation from the from July 20th, June 20th rather, through July 1st. And I know with the time off I've had, with the wicked disease in the back and all the rest of it, seems strange. But I actually haven't had a vacation. Not a, believe me, those weren't vacations. And so I'm actually I'm going to take a vacation. It's a unique time in the taking of ratings when there's one break. There's one break in the entire year. That's when it is. So I am going to, and we don't know what we're going to do. We're probably going to get in the RV and go short trips. You know, short trips. Now vacations for me have always been problematic because usually the world falls apart. I mean, something really awful happens, and we're going to hope this is the exception year. Nothing gigantic happens. If something too monstrous happens, I'll just come back because I'll be around. I'm not going that far. We're going to stay on the road, which is what a lot of Americans are doing. But I just-if you hadn't heard that, I announced it a week or so ago or something. I thought I would mention it. All right, into the night we go. On the first-time caller line, you're on the air. Good morning. Hello.
 
 [00:24:26] Caller 1 (John):  
 Good morning.
@@ -127,7 +127,7 @@ That beam of light is a beam of light of the coordinates that I gave them.
 Well, all I can say is, we must have lost our minds. Who you got to wonder? Who would make the decision to take classified, real-time U.S. intel satellite photographs and aircraft photographs of ongoing military operations and put it on a satellite? Put it on a satellite in the clear, and for six months at that. And so, you know, if the average person knows, then you can be pretty damn sure the enemy knows, and they were probably sitting there with their big screen on, watching what we're watching. And as it was pointed out in the article, if they know what we're watching, then they know where not to be. You know, I mean, that's the mildest form of trouble it would cause. They would know where not to be. Hi, hi, hi. East of the Rockies, you're on the air. Hello.
 
 [00:29:30] Caller 3 (Willie):  
-Morning, Art. How you doing?
+Morning, Art. How are you doing?
 
 [00:29:31] Art Bell:  
 Okay, sir.
@@ -238,7 +238,7 @@ How are you today?
 Fine.
 
 [00:32:03] Caller 4 (Brian):  
-Well, I'm calling because I talked to you a couple days ago. I asked you if you had read the Urantia Book.
+Well, I'm calling because I talked to you a couple of days ago. I asked you if you had read the Urantia Book.
 
 [00:32:11] Art Bell:  
 Oh, yes.
@@ -456,7 +456,7 @@ Dreams.
 [00:44:04] Art Bell:  
 Now this should be very interesting, and let me tell you what I'm hoping for to begin with. I'm hoping for some form of a intelligent debate. That means that, Well, you're about to hear who I'm going to have on, and he is a creationist. He's the creationist creationist, I guess. And therefore, I think it would be very interesting to hear from those of you out there who are not creationists, who are evolutionists, and you know that'll that'll make it zippy and interesting. The guest certainly is zippy and interesting. Dr. Carl Baugh, a Baugh, has been invited as a guest lecturer at NASA headquarters in Greenbelt, Maryland, as a result of his independent research on the world's first hyperbaric biosphere. This biosphere is a simulation of the original ecospheric conditions of planet Earth. In his pioneering role as an independent researcher in this field, he is president and CEO of Creation Research Systems Inc. More than 30 years of his life have been spent researching Earth's atmospheric conditions before the Genesis flood. From this research, he has synthesized the Creation in Symphony model. 
 
-Dr. Baugh is also director of the Creation Evidence Museum. He began his excavation project on the is it P A L U X Y, Paluxy River, I guess, in Glen Rose, Texas, back in March of '82. Since that time, Baugh, along with teams of volunteers, have uncovered over 400 dinosaur tracks and over 80 human footprints in Cretaceous limestone. He is the discoverer and excavation director of two major dinosaurs, one in Texas, one in Colorado. I will not attempt to pronounce them. Several NASA scientists have recognized the scientific significance of the Colorado dinosaur excavation under Baugh's direction, and have participated in four such excavations under his auspices. Dr. Baugh is co-director of a research team along with Dr. Don Shockley, who have been searching for Noah's Ark on Mount Ararat in Turkey. As a matter of fact, he personally negotiated a 49-year lease of Mount Ararat with the Turkish government during the administration of one of the presidents there. Other expeditions include excavating an Indian princess for the archaeology department of the University of Texas, and a radio broadcast from atop Cheops Pyramid in Egypt. Do you wonder what time of year he did that? I was there and it was really hot. He's also led three scientific expeditions into the rainforests of Papua New Guinea in search of living pterodactyls. 
+Dr. Baugh is also director of the Creation Evidence Museum. He began his excavation project on the is it P A L U X Y, Paluxy River, I guess, in Glen Rose, Texas, back in March of '82. Since that time, Baugh, along with teams of volunteers, have uncovered over 400 dinosaur tracks and over 80 human footprints in Cretaceous limestone. He is the discoverer and excavation director of two major dinosaurs, one in Texas, one in Colorado. I will not attempt to pronounce them. Several NASA scientists have recognized the scientific significance of the Colorado dinosaur excavation under Baugh's direction, and have participated in four such excavations under his auspice. Dr. Baugh is co-director of a research team along with Dr. Don Shockley, who have been searching for Noah's Ark on Mount Ararat in Turkey. As a matter of fact, he personally negotiated a 49-year lease of Mount Ararat with the Turkish government during the administration of one of the presidents there. Other expeditions include excavating an Indian princess for the archaeology department of the University of Texas, and a radio broadcast from atop Cheops Pyramid in Egypt. Do you wonder what time of year he did that? I was there and it was really hot. He's also led three scientific expeditions into the rainforests of Papua New Guinea in search of living pterodactyls. 
 
 Dr. Baugh is the author of three books: Why Do Men Believe Evolution Against All Odds? Against All Odds: Dinosaur Scientific Evidence That Man and Dinosaurs Walked Together, and Panorama of Creation and the host of a weekly television program Creation in the 21st Century on Trinity Broadcasting Network. So this is going to be a very, very, very, very interesting program if you will simply remain seated. Ah, you could stand.
 
@@ -488,7 +488,7 @@ Well, normally they come up to me privately, and they they do ask the question, 
 All right. Well, listen. I want to ask you a little bit about the the first hyperbaric biosphere. I'm taking it that this was an attempt to create or recreate conditions that you have probably figured out one way or the other existed on Earth at the time that life began or during that period. Is that was that the idea?
 
 [00:49:56] Carl Edward Baugh:  
-Yes, I think you've got it right. And I think rather than a recreation, since I was not there, nor my colleagues, none of my colleagues were there to monitor the context. We take a lot of this inference, but it is all documentable. Hopefully, there will be time to discuss the parameters when when life was much more luxuriant than we enjoy today. When longevity was the principle of life, from reptiles all the way to man, the original context of planet Earth. In fact, that's the reason NASA had me there to lecture to their scientists and engineers. And I've received three overtures since lecturing there that there is interest in some areas of NASA's research in using these data and in using this technology in deep space exploration.
+Yes, I think you've got it right. And I think rather than a recreation, since I was not there, nor my colleagues, none of my colleagues were there to monitor the context. We take a lot of this by inference, but it is all documentable. Hopefully, there will be time to discuss the parameters when when life was much more luxuriant than we enjoy today. When longevity was the principle of life, from reptiles all the way to man, the original context of planet Earth. In fact, that's the reason NASA had me there to lecture to their scientists and engineers. And I've received three overtures since lecturing there that there is interest in some areas of NASA's research in using these data and in using this technology in deep space exploration.
 
 [00:50:54] Art Bell:  
 Well, it's obvious why NASA would be interested. I mean, if you can understand how life began here on Earth, then you can understand how it might begin elsewhere. So of course they'd be interested. But what I want to know is, there was actually a biosphere created. What happened? What were the conditions that were set up inside this biosphere?
@@ -1542,7 +1542,7 @@ I am in Saint Catharines, Ontario. I'm listening to you on WBEN out of Buffalo.
 All right, excellent. Go ahead.
 
 [02:16:25] Caller 10:  
-I just like to say, Dr. Baugh, is it?
+I'd just like to say, Dr. Baugh, is it?
 
 [02:16:28] Art Bell:  
 Yes, Baugh.
@@ -1629,7 +1629,7 @@ All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got t
 Couldn't
 
 [02:29:33] Art Bell:  
-My guest is Dr. Carl Edward Baugh, a very serious creationist. Everything happened six thousand years ago in six days. That's pretty serious creationist. All right, we'll get right back to him.
+My guest is Dr. Carl Edward Baugh, a very serious creationist. Everything happened six thousand years ago in six days. That's a pretty serious creationist. All right, we'll get right back to him.
 
 [02:30:09] Art Bell:  
 Ah, what a mixture we get in the middle of the night, huh? Eric in Seattle, Washington, asks kind of an interesting question. He says, if Earth's magnetic field is decreasing, isn't it possible that it will in turn increase in a future pole shift? Now, a lot of my guests talk about the possibility of a pole shift that the Earth's magnetic field will go to a neutral condition for a period of time, then the poles will shift. He says, my University of Washington geology instruction suggests this is indeed possible, Doctor.
@@ -1835,7 +1835,7 @@ Oh, yes. And that that egg was so unusual. I believe that's from China.
 Yes, we. I think she's referring to a double-yolked dinosaur egg that we have, as far as we know, the only one in existence. What that means is that, on occasion, dinosaurs could hatch twins. Now, as Macy would attest, we are in temporary facilities. We're building our permanent facility. So, Art, if any of your guests arrive, I hope they're not disappointed with temporary facilities.
 
 [02:42:26] Caller 14 (Macy):  
-The greatest thing! I I love it.
+The greatest thing I ever. I I love it.
 
 [02:42:27] Art Bell:  
 All right. Well, that was a good ad for it. Do you have a question, ma'am?
