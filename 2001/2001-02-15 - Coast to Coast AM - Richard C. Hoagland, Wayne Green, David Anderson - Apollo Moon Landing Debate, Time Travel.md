@@ -80,16 +80,16 @@ Well, let's say they were altered. Faked is different from altered.
 Okay. It occurred to me maybe the crosshatch that was supposed to be across the American flag was removed, so you could see the American flag.
 
 [00:05:38] Richard C. Hoagland:  
-Yeah. Well, this is you got to go to the PR department because the sequence of these images and the model that we went to the moon is you take film to the moon, puts it in the cameras of astronauts. They take pictures. Film comes back to an aircraft carrier in the middle of Pacific.
+Yeah. Well, this is… you got to go to the PR department because the sequence of these images and the model that we went to the moon is you take film to the moon, puts it in the cameras of astronauts. They take pictures. Film comes back to an aircraft carrier in the middle of the Pacific.
 
 [00:05:53] Art Bell:  
 Yes.
 
 [00:05:54] Richard C. Hoagland:  
-Picked up, is flown to Houston, went to the NASA photographic laboratory run by a guy named Dick Underwood,
+Picked up, is flown to Houston, went to the NASA photographic laboratory run by a guy named Dick Underwood in Houston.
 
 [00:06:01] Art Bell:  
-And what in Houston? Yeah, and what is done there?
+And what is done there?
 
 [00:06:04] Richard C. Hoagland:  
 And then prints were prepared because the originals were not prints; they were slides, Ektachrome-type slides.
@@ -149,7 +149,7 @@ Yes, yes, yes.
 Has been in public domain.
 
 [00:08:29] Art Bell:  
-So, Richard, you believe that the ruins that they found were airbrushed out, just the way the crosshair on the flag or the crosshair on the piece of equipment was airbrushed out. All right, I want to bring on somebody else. Wayne Green has been for years now. He's been telling me we never went to the moon, right, Wayne?
+So, Richard, you believe that the ruins that they found were airbrushed out, just the way the crosshair on the flag or the crosshair on the piece of equipment was airbrushed out. All right, I want to bring on somebody else. I want to bring on somebody else. Wayne Green has been for years now… he's been telling me we never went to the moon, right, Wayne?
 
 [00:08:52] Wayne Green:  
 Well, I think I've mentioned it a few times.
