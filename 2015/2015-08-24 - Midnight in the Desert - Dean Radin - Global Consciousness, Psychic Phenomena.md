@@ -1685,7 +1685,7 @@ I do understand. I guess, Doctor, we don't have much time, so I'm just going to 
 Absolutely. In fact, one of the next books I'm writing is about developing your psychic abilities and why that may not be such a great idea. For the very reason that the caller is saying.
 
 [02:15:47] Art Bell:  
-All right, I want to get this in because time is short. Your book is your current book, Supernormal, and it's available everywhere that books and e-books are sold. That's an easy way to get it. Boy, we live in a great world now, don't we? So, your next book will deal with developing these talents and suggest that it may not be such a hot idea for what that caller just said.
+All right, I want to get this in because time is short. Your book is- your current book, Supernormal, and it's available everywhere that books and e-books are sold. That's an easy way to get it. Boy, we live in a great world now, don't we? So, your next book will deal with developing these talents and suggest that it may not be such a hot idea for what that caller just said.
 
 [02:16:15] Dean Radin:  
 Right. So, part of the notion of training or developing these abilities is to learn how to turn them off. It's almost more important to learn how to turn it off than to turn it on.
