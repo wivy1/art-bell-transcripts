@@ -5,7 +5,7 @@
 **Topic:** Witchcraft  
 
 [00:00:00] Art Bell:  
-So, news today. Well, the first news is I had a bad, bad, bad car day. You ever have a bad car day? We had two cars up at the dealership for separate problems. When does that happen? Today. All right. So, that's just my bad day in Las Vegas. A bad day for a triple seven. I saw it in flames. It was an aborted takeoff. According to the FAA, the left engine was thoroughly on fire. More trouble for the triple seven. Who knows exactly what it is? Not, not of course, the body of the craft probably the engine caught on fire for some reason. But I'll tell you those are some lucky people because about five more seconds or ten more seconds they would have been in the air and it would not have been an aborted takeoff. It would have been an aborted flight, put it mildly. The Obama administration would like to help its allies across the Atlantic with the escalating migrant crisis, but we are unlikely to open our doors to all those poor people that are trying to get across Europe and get to Germany. They're you know they're breaking through set up barriers and that kind of thing to get where they need to go, and I guess they ought to just stop trying to stop them and let them go. The Kentucky County Clerk, who was jailed for refusing to issue marriage licenses to gay couples, has been released out of jail. Five days behind bars, and you know, as I watched her, I thought, you know, she's not going to change. So back behind bars, we'll see. Again, in Kazakhstan, a mysterious black smoky ring. This thing is really weird. I don't know if you've seen it hovering in the sky, a giant ring, and then it slowly dissipates. What could possibly put a black ring in the sky? A perfect black ring, and then just slowly dissipate like it was smoke. Not a UFO. Well, in a way, a UFO, I guess. Certainly unidentified. Definitely for at least a period of time, an object. And then this. This is just so gross. I got this email, “Hi, Art. I'm sending you this email to show you something you might want to show your audience.” I debated about it. Apparently, a hunter killed a wild pig with some kind of strange mutation. Why? Why the guy opened the pig for cleaning when he did? Rather, he discovered that it had bright blue fat. And he sent very overly detailed photographs, and they're on my site now at `artbell.com`. Can imagine sitting down morning to breakfast, maybe green eggs and blue bacon. Ugh! What would possibly turn a pig bright blue? And it is bright blue. I'm telling you, you you you've got to see it to believe it. And even then, all right. So I promised a witch tonight, and so I shall deliver. Debbie Anderson is a witch working in the Blue Star tradition of witchcraft. I don't know what that is, but we're going to find out. She has attained the third degree. I do know a little of what that is, and you should be wary. and is high priestess of Keepers of the Rede coven. Another reason you should be cautious. Debbie was born and raised on Maui, Hawaii. Moved to Washington D.C. as a teenager. In the ' 60s, along with so many others who were searching for life's meaning, she was drawn to witchcraft. In 1991, Debbie met Fred “Buck”, the founder and creative genius behind MagiCrafts Jewelers, the company that supplied hand-woven pentacles and other metaphysical jewelry to the huge neo-pagan community. ' Twas Fred who introduced Debbie to Blue Star Witchcraft, neo-paganism in the United States, in many forms and shapes that witchcraft took. Fred also introduced her to me, Art Bell, and apparently earlier in life they would fall asleep at night while listening to this program, or me. The pagan festival circuit attracted practitioners of all persuasions, and Debbie earned learned a great deal about the magical practices of these disparate groups, and incorporated many different magical applications into her own practice. In the twenty-four years since Debbie has embraced the more formal craft structure, I love that word, the craft. I don't know why. I guess it was the movie. I guess it's just short for what is so interesting, pursuing not only the ritual part of the Wiccan path but also the practical, applied aspects of magic working and spell casting. Debbie is a former officer of the Covenant of the Goddess, an officer and member of the Louis Goaziou-that'd be a lodge of co-freemasonry. I saw everybody just wake up, Le Droit Humain, and a criminal defense attorney practicing in Washington D.C. So, I'm sorry, I didn't mean to laugh at that last part. It just-it seems I don't know so. So, I'll I'll wait until after the break to come up with a word for a witch who is a an attorney and a criminal defense attorney at that. Welcome back, everybody. All right, going all the way now to the current center of drama in the world, Washington D.C. and Debbie Anderson, witch. Hello, Debbie.
+So, news today. Well, the first news is I had a bad, bad, bad car day. You ever have a bad car day? We had two cars up at the dealership for separate problems. When does that happen? Today. All right. So, that's just my bad day in Las Vegas. A bad day for a triple seven. I saw it in flames. It was an aborted takeoff. According to the FAA, the left engine was thoroughly on fire. More trouble for the triple seven. Who knows exactly what it is? Not, not of course, the body of the craft probably the engine caught on fire for some reason. But I'll tell you those are some lucky people because about five more seconds or ten more seconds they would have been in the air and it would not have been an aborted takeoff. It would have been an aborted flight, put it mildly. The Obama administration would like to help its allies across the Atlantic with the escalating migrant crisis, but we are unlikely to open our doors to all those poor people that are trying to get across Europe and get to Germany. They're you know they're breaking through set up barriers and that kind of thing to get where they need to go, and I guess they ought to just stop trying to stop them and let them go. The Kentucky County Clerk, who was jailed for refusing to issue marriage licenses to gay couples, has been released out of jail. Five days behind bars, and you know, as I watched her, I thought, you know, she's not going to change. So back behind bars, we'll see. Again, in Kazakhstan, a mysterious black smoky ring. This thing is really weird. I don't know if you've seen it hovering in the sky, a giant ring, and then it slowly dissipates. What could possibly put a black ring in the sky? A perfect black ring, and then just slowly dissipate like it was smoke. Not a UFO. Well, in a way, a UFO, I guess. Certainly unidentified. Definitely for at least a period of time, an object. And then this. This is just so gross. I got this email, “Hi, Art. I'm sending you this email to show you something you might want to show your audience.” I debated about it. Apparently, a hunter killed a wild pig with some kind of strange mutation. Why? Why the guy opened the pig for cleaning when he did? Rather, he discovered that it had bright blue fat. And he sent very overly detailed photographs, and they're on my site now at `artbell.com`. Can you imagine sitting down in the morning to breakfast, maybe green eggs and blue bacon. Ugh! What would possibly turn a pig bright blue? And it is bright blue. I'm telling you, you you you've got to see it to believe it. And even then, all right. So I promised a witch tonight, and so I shall deliver. Debbie Anderson is a witch working in the Blue Star tradition of witchcraft. I don't know what that is, but we're going to find out. She has attained the third degree. I do know a little of what that is, and you should be wary. and is high priestess of Keepers of the Rede coven. Another reason you should be cautious. Debbie was born and raised on Maui, Hawaii. Moved to Washington D.C. as a teenager. In the ' 60s, along with so many others who were searching for life's meaning, she was drawn to witchcraft. In 1991, Debbie met Fred “Buck”, the founder and creative genius behind MagiCrafts Jewelers, the company that supplied hand-woven pentacles and other metaphysical jewelry to the huge neo-pagan community. ' Twas Fred who introduced Debbie to Blue Star Witchcraft, neo-paganism in the United States, in many forms and shapes that witchcraft took. Fred also introduced her to me, Art Bell, and apparently earlier in life they would fall asleep at night while listening to this program, or me. The pagan festival circuit attracted practitioners of all persuasions, and Debbie earned learned a great deal about the magical practices of these disparate groups, and incorporated many different magical applications into her own practice. In the twenty-four years since Debbie has embraced the more formal craft structure, I love that word, the craft. I don't know why. I guess it was the movie. I guess it's just short for what is so interesting, pursuing not only the ritual part of the Wiccan path but also the practical, applied aspects of magic working and spell casting. Debbie is a former officer of the Covenant of the Goddess, an officer and member of the Louis Goaziou-that'd be a lodge of co-freemasonry. I saw everybody just wake up, Le Droit Humain, and a criminal defense attorney practicing in Washington D.C. So, I'm sorry, I didn't mean to laugh at that last part. It just-it seems I don't know so. So, I'll I'll wait until after the break to come up with a word for a witch who is a an attorney and a criminal defense attorney at that. Welcome back, everybody. All right, going all the way now to the current center of drama in the world, Washington D.C. and Debbie Anderson, witch. Hello, Debbie.
 
 [00:06:26] Debbie Anderson:  
 Hello, Art. It is such a pleasure, and it is so good to have you back. Well, thank you for giving us the gift of you again.
@@ -209,15 +209,15 @@ Oh, it's doing it.
 Possibly be lucky enough to have a call from JC this evening.
 
 [00:16:52] Art Bell:  
-Yeah, JC, huh? You're breaking up right now, actually, which is really weird. I have no indication that we've got a bad connection. That is that is very strange. It's okay. Let let us reconnect. I I will call you right back. Okay. Okay. Okay. Huh? Wonder what that could Let's see. I said I'd call her back, and now she's somewhere down my list. All right. This is going to be tough. Interesting. Well, this is what happens, I guess, when you have Skype. That you know, on the plus side of Skype, you of course get really, really good quality audio most of the time. But then all of a sudden, you get something like that where it just goes weird on you, and there's no way to know why or anything. But she'll be back any second. So actually, I attempted a call and it didn't go through. So, let's see. Something's going to have to be reset, I guess, on her end. I can well, I can try it this way. Let me see. There is some. Yeah, here it is. Try it this way. Strange, really strange. Skype is amazing. Of course, again, the nature of what we're discussing right now might be bringing this on. And no, still we have no no answer. We are calling and not getting.
+Yeah, JC, huh? You're breaking up right now, actually, which is really weird. I have no indication that we've got a bad connection. That is that is very strange. It's okay. Let let us reconnect. I I will call you right back. Okay. Okay. Okay. Huh? Wonder what that could have been. Let's see. I said I'd call her back, and now she's somewhere down my list. All right. This is going to be tough. Interesting. Well, this is what happens, I guess, when you have Skype. That you know, on the plus side of Skype, you of course get really, really good quality audio most of the time. But then all of a sudden, you get something like that where it just goes weird on you, and there's no way to know why or anything. But she'll be back any second. So actually, I attempted a call and it didn't go through. So, let's see. Something's going to have to be reset, I guess, on her end. I can well, I can try it this way. Let me see. There is some. Yeah, here it is. I can try it this way. Strange, really strange. Skype is amazing. Of course, again, the nature of what we're discussing right now might be bringing this on. And no, still we have no no answer. We are calling and not getting.
 
-[00:18:37] Unknown Speaker 1:  
+[00:18:37] Unknown Speaker 1 (recording):  
 The person whom you are trying to reach is currently unavailable. Please leave a message after the beep.
 
 [00:18:43] Art Bell:  
 Whoa, that beep hurt. Hi there. You're going to get this a long time from now, Linda. I tried calling you and you weren't there, so I'm going to try your landline number. And I'm going to do that after we take a break. So if if somebody would like to make a call right now, I think I'll take a call and see. See, that's what I get. So is this going to be my night? Ah, we'll try the call again. Really weird stuff. Really weird. you all heard that developing, and it just got scratchier and scratchier. Really weird stuff. So we're trying Linda again. I think what she's done probably is that she's gone to a landline. You know,
 
-[00:19:34] Unknown Speaker 1:  
+[00:19:34] Unknown Speaker 1 (recording):  
 The person whom you're trying to reach is currently unavailable.
 
 [00:19:35] Art Bell:  
@@ -524,7 +524,7 @@ I did a show with Blanche Barton. You know about that? I think Church of Satan, 
 I don't consider her to be a witch because I don't see a spiritual aspect to what she does or what she believes. And I there's there is woefully little that any of us agree on what witchcraft is or what makes a witch. But I think we're all pretty much we're all unanimous in that idea that there has to be a spiritual element there. And I don't see it with her. I thought she was fantastic guest.
 
 [00:37:20] Art Bell:  
-She was, and and and I guess you heard my reaction, and it was a a delayed reaction. It was a very very. I rarely have such a reaction to a guest as I did to her, because when I interviewed her, she was articulate, she was smooth as silk, and I just I sort of sat here in a trance, not quite but close, as I listened to her. And then I went home and I thought about it. And people said, " Oh man, that wasn't a scary show at all. That really, that was awful. It just wasn't scary." And then the next day, when I thought about it, I thought, you know, actually that was scary, because instead of making it seem scary, no rattling bones, no skeletons, none of that baloney. She did the sweet sell, and I realized once it was all over, I bought it, at least temporarily.
+She was, and and and I guess you heard my reaction, and it was a a delayed reaction. It was a very very. I rarely have such a reaction to a guest as I did to her, because when I interviewed her, she was articulate, she was smooth as silk, and I just I sort of sat here in a trance, not quite but close, as I listened to her. And then I went home and I thought about it. And people said, "Oh man, that wasn't a scary show at all. That really, that was awful. It just wasn't scary." And then the next day, when I thought about it, I thought, you know, actually that was scary, because instead of making it seem scary, no rattling bones, no skeletons, none of that baloney. She did the sweet sell, and I realized once it was all over, I bought it, at least temporarily.
 
 [00:38:19] Debbie Anderson:  
 She was extremely articulate and a very good voice for her for her path.
@@ -548,7 +548,7 @@ Okay,
 But I'm sure she doesn't. That that has no effect on her at all. What weather? You know, she doesn't come to me for legitimacy, and I I would be curious as to why she would call herself a witch. I just don't. I don't see it.
 
 [00:38:47] Art Bell:  
-Yeah, I don't see it either. And then on top of everything else, I think the first question I I have trouble with my first questions, just like I hit you up with one tonight. I think I asked her, " Do you worship Satan?" Long pause. No. It's like, okay, what are we going to do now? From the high priestess of the Church of Satan, and you don't worship Satan.
+Yeah, I don't see it either. And then on top of everything else, I think the first question I I have trouble with my first questions, just like I hit you up with one tonight. I think I asked her, "Do you worship Satan?" Long pause. No. It's like, okay, what are we going to do now? From the high priestess of the Church of Satan, and you don't worship Satan.
 
 [00:39:16] Debbie Anderson:  
 I read the Satanic Bible many, many years ago, and what I got from it, and what I know of Anton LaVey, is that he was a consummate carny, a showman, and it's a lot of smoke and mirrors. I don't know what they really believe, but it's a lot of effect, and good ritual is a good effect of whether it be a satanic ritual, which I've never seen or participated in, or a Wiccan ritual, or a Freemasonic ritual, or a Catholic ritual. These are all very powerful, experiential, passion plays, if you will. And it takes an artist to pull it off.
@@ -656,7 +656,7 @@ I'm trying to think. Certainly, it's
 Possible,
 
 [00:48:31] Debbie Anderson:  
-Obvious on my Facebook page. I have listings under LinkedIn and also on Avvo, which are business sites. I don't believe. I don't think so. Actually, I don't think so. It's not something I push in that way. But I don't hide it. But I don't say, " Hi there, I'm a witch." You know, it's not. It's not part of what I do when first meeting somebody or my very shallow public face.
+Obvious on my Facebook page. I have listings under LinkedIn and also on Avvo, which are business sites. I don't believe. I don't think so. Actually, I don't think so. It's not something I push in that way. But I don't hide it. But I don't say, "Hi there, I'm a witch." You know, it's not. It's not part of what I do when first meeting somebody or my very shallow public face.
 
 [00:49:09] Art Bell:  
 So you know, somebody looked you all up on Facebook. They'd become aware. But otherwise, you've got a foot in the broom closet, sort of, or did till tonight, maybe.
@@ -677,7 +677,7 @@ Or intimidating.
 Well, being a woman and being a mason seems to be more of an issue in some circles than being a witch, quite honestly. I don't know what that's about, but that's just been my experience.
 
 [00:50:13] Art Bell:  
-Okay, so here we go. Nick says, " Art, I'm a tax attorney, and I also practice witchcraft. I routinely deal with clients of various faiths, and often have difficult conversations about the intersection of my beliefs and profession." And he's asking how you deal with that.
+Okay, so here we go. Nick says, "Art, I'm a tax attorney, and I also practice witchcraft. I routinely deal with clients of various faiths, and often have difficult conversations about the intersection of my beliefs and profession." And he's asking how you deal with that.
 
 [00:50:33] Debbie Anderson:  
 I am not familiar with tax issues so much, Nick. But when people come to me, they're in trouble. They really don't care about what my religion is. What they care about is how I can help them stay out of jail. And I have a pretty good record of doing that. That's all that people care about.
@@ -707,7 +707,7 @@ And apparently, very well too. That's that's quite just the little bit you gave 
 Absolutely.
 
 [00:52:04] Art Bell:  
-I mean, people people may go, " That's terrible." It's really not. It's no no worse than a Catholic saying they they pray for a good outcome.
+I mean, people people may go, "That's terrible." It's really not. It's no no worse than a Catholic saying they they pray for a good outcome.
 
 [00:52:13] Debbie Anderson:  
 Exactly.
@@ -854,7 +854,7 @@ Problems that people come to witches with are generally, I think, in three categ
 Well, I was going. There is a question about ethics. You have a code of ethics in witchcraft, right, Debbie?
 
 [01:01:14] Debbie Anderson:  
-Yes, we do. The basic statement is " An ye harm none, do as ye will." I believe in that, and I believe that forcing someone to act in a way contrary to their nature is harming them. So that's why I don't do love spells to force X Y Z to fall in love with you.
+Yes, we do. The basic statement is "An ye harm none, do as ye will." I believe in that, and I believe that forcing someone to act in a way contrary to their nature is harming them. So that's why I don't do love spells to force X Y Z to fall in love with you.
 
 [01:01:36] Art Bell:  
 But it can be done.
@@ -968,7 +968,7 @@ Thank you.
 You're welcome.
 
 [01:08:23] Debbie Anderson:  
-Witch. There are certainly people who have a greater ability than others. I think we're probably all natural witches if we decide that we want to enhance certain abilities.
+A natural witch. There are certainly people who have a greater ability than others. I think we're probably all natural witches if we decide that we want to enhance certain abilities.
 
 [01:08:38] Art Bell:  
 Okay, but if you want to hone that ability, if you really want to get good in witchcraft, it requires many years, if not decades. Right.
@@ -1288,12 +1288,12 @@ Great.
 Yeah. So I'm glad to have you back. I'm glad you called back, and my our Skype connection is fine. And Debbie, let's test ours.
 
 [01:27:59] Debbie Anderson:  
-How am I sounding?
+How am I sounding now, Art?
 
 [01:28:04] Art Bell:  
 Not good. Oh dear, dear, not not good. Let let me try to call you back this time, okay? So let's disconnect, and I will call you back, and we'll see if perhaps the the other path is going to work. Isn't this odd? It's kind of like, well, I don't know. It's kind of like somebody's somebody's after us. Somebody has cast a spell out there or something. So I am calling Linda now. We'll see if she answers. In the meantime, let's let's go back.
 
-[01:28:37] Unknown Speaker 1:  
+[01:28:37] Unknown Speaker 1 (recording):  
 The person whom you're trying to reach.
 
 [01:28:39] Art Bell:  
@@ -1387,7 +1387,7 @@ Excellent.
 So, caller, you are so in luck. She's right here. Go.
 
 [01:32:18] Caller 9:  
-Awesome, awesome. All right, and I do have two quick questions, but can I just finish my thought real quick? What I was going to say to you are yes, really important.
+Awesome, awesome. All right, and I do have two quick questions, but can I just finish my thought real quick? What I was going to say to you, Art, it's really important.
 
 [01:32:25] Art Bell:  
 Yes,
@@ -1486,7 +1486,7 @@ Goddess.
 I think you must have heard Mister Butch, who is my familiar and my dear wonderful kitty.
 
 [01:35:51] Caller 10 (Brad):  
-Ah yes, okay. That's good. Because that was I was sitting here scratching my head and saying " boss," but but anyway, I have seen a lot of the chat traffic tonight, and yes, there have been trolls. But I just want to let some of the others know that I am also a practicing witch. I just about knocked over one of my cauldrons trying to get my headphones, and I at first thought, " Okay, real witch, you know, do the air quotes." Okay, and as as far as I have listened tonight, it sets well with my with with the heart of souls. I've been practicing for about twenty five years as a pagan, and I would assume that you would qualify yourself as a pagan.
+Ah yes, okay. That's good. Because that was I was sitting here scratching my head and saying "boss," but but anyway, I have seen a lot of the chat traffic tonight, and yes, there have been trolls. But I just want to let some of the others know that I am also a practicing witch. I just about knocked over one of my cauldrons trying to get my headphones, and I at first thought, "Okay, real witch, you know, do the air quotes." Okay, and as as far as I have listened tonight, it sets well with my with with the heart of souls. I've been practicing for about twenty five years as a pagan, and I would assume that you would qualify yourself as a pagan.
 
 [01:36:51] Debbie Anderson:  
 Well, certainly, witches are pagans. Yes.
@@ -1558,7 +1558,7 @@ Hang on. Let me turn my radio off.
 Yeah, turn it off. Always do that.
 
 [01:41:40] Caller 11 (Matthew):  
-Praise the Lord, Art Bell. This woman has not been cutting out because of Linda the witch. It is because I prayed against her.
+Hallelujah. Praise the Lord, Art Bell. This woman has not been cutting out because of Linda the witch. It is because I prayed against her.
 
 [01:41:47] Art Bell:  
 Yeah.
@@ -1651,10 +1651,10 @@ You're going to be fine. You just, you know, it's one of those things where the 
 I will.
 
 [01:45:49] Art Bell:  
-And and and whenever in doubt, take a deep breath and just plow forward. Round
+And whenever in doubt, take a deep breath and just plow forward.
 
 [01:45:54] Debbie Anderson:  
-And center.
+Ground and center.
 
 [01:45:55] Art Bell:  
 Yes, that's right. Scott, hello. You're on with Debbie.
@@ -1678,7 +1678,7 @@ Yeah, 61 square miles surrounded by reality. But anyway, two questions. One is, 
 All right. Actually, that's a really good question. Is there any application in witchcraft for material gain?
 
 [01:47:01] Debbie Anderson:  
-Absolutely. It is in his case finding where you can go to get such a critter. I would like to address also the first part of his question, Blue Star, the tradition Blue Star has changed over time. the The form that is practiced in my coven is a much more traditional hierarchical form than it later became. And the book that I always recommend to people that I think is just an excellent book is " What Witches Do" by Stewart Farrar, F A R R A R.
+Absolutely. It is in his case finding where you can go to get such a critter. I would like to address also the first part of his question, Blue Star, the tradition Blue Star has changed over time. the The form that is practiced in my coven is a much more traditional hierarchical form than it later became. And the book that I always recommend to people that I think is just an excellent book is "What Witches Do" by Stewart Farrar, F A R R A R.
 
 [01:47:43] Art Bell:  
 Right.
@@ -2035,7 +2035,7 @@ Yeah. Well, I don't plan on killing anybody or raping anybody, so I guess I'll b
 You know what? Most people who kill don't plan on it. Generally, killing is mostly a crime of passion. Most people are sorry after they do it.
 
 [02:05:30] Debbie Anderson:  
-A very wise man who ran for president several years ago on the Socialist Party ticket, David McReynolds, once said in a speech, " Everybody has one good murder in them."
+A very wise man who ran for president several years ago on the Socialist Party ticket, David McReynolds, once said in a speech, "Everybody has one good murder in them."
 
 [02:05:43] Art Bell:  
 Yeah.
