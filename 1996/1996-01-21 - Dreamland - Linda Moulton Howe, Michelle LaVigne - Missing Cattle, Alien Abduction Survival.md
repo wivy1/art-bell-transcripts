@@ -4,8 +4,11 @@
 **Guests:** Linda Moulton Howe, Michelle LaVigne  
 **Topics:** Missing Cattle, Alien Abduction Survival  
 
-[00:00:01] Art Bell:  
-Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland. Another Sunday evening and another Dreamland underway. Hi everybody, I'm Art Bell. Should be a good one. Linda Moulton Howe leads off as usual tonight with her regular report. Last week, a full three hours, followed then by Michelle LaVigne, who's written a book called The Alien Abduction Survival Guide. That should be interesting. And as a matter of fact, she was regressed, I believe, by. Well, let me see, John Mack. John Mack regressed her, and she'll have a lot to tell us about how to survive if you are one of those, or worry you might be. Who'll be snatched up? And anyway, we'll get her story. So, that will comprise Dreamland this evening. Fine. Now, with all of that out of the way, all the way to Philadelphia, Pennsylvania, and here she is, Linda Moulton Howe. Hello, Linda.
+[00:00:01] Art Bell (recording):  
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
+
+[00:00:28] Art Bell:  
+Another Sunday evening and another Dreamland underway. Hi everybody, I'm Art Bell. Should be a good one. Linda Moulton Howe leads off as usual tonight with her regular report. Last week, a full three hours, followed then by Michelle LaVigne, who's written a book called The Alien Abduction Survival Guide. That should be interesting. And as a matter of fact, she was regressed, I believe, by. Well, let me see, John Mack. John Mack regressed her, and she'll have a lot to tell us about how to survive if you are one of those, or worry you might be. Who'll be snatched up? And anyway, we'll get her story. So, that will comprise Dreamland this evening. Fine. Now, with all of that out of the way, all the way to Philadelphia, Pennsylvania, and here she is, Linda Moulton Howe. Hello, Linda.
 
 [00:01:23] Linda Moulton Howe:  
 Well, hi, Art.
