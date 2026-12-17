@@ -1718,13 +1718,10 @@ What's that supposed to mean?
 [01:37:24] Art Bell:  
 What is unclear about that?
 
-[01:37:26] Unknown Speaker 2:  
-Okay, okay,
+[01:37:26] Caller 8:  
+Okay, okay, okay.
 
-[01:37:27] Art Bell:  
-Okay.
-
-[01:37:28] Caller 8:  
+[01:37:28] Art Bell:  
 I'll see you later.
 
 [01:37:30] Caller 8:  
@@ -1743,16 +1740,10 @@ Hi, Tim.
 I was expecting Denell to call me today and try to talk me out of a shirt. I never heard a word from her.
 
 [01:37:46] Art Bell:  
-Oh well, she's got the number, so
-
-[01:37:48] Caller 9 (Tim):  
-I
-
-[01:37:49] Art Bell:  
-Suspect you will. Did you get some calls? Oh, did we
+Oh well, she's got the number, so I suspect you will. Did you get some calls?
 
 [01:37:52] Caller 9 (Tim):  
-Ever?
+Oh, did we ever?
 
 [01:37:52] Art Bell:  
 Oh, did you ever? Huh?
@@ -4246,7 +4237,7 @@ Art Bell.
 [03:18:47] Art Bell:  
 Yes, sir.
 
-[03:18:47] Unknown Speaker 3:  
+[03:18:47] Unknown Speaker 2:  
 Alz,
 
 [03:18:48] Caller 58 (Brian):  
