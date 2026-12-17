@@ -926,7 +926,13 @@ All right, but again, you can't really reveal the nature.
 No, because of the switchback of. No. Okay. If you need to know, just get my DD two form. Two fourteen. Yeah, two fourteen, and you'll know.
 
 [01:25:08] Art Bell:  
-All right, first-time caller line. You're on the air with Dan Sherman. Good morning. Hello. Hello.
+All right, first-time caller line. You're on the air with Dan Sherman. Good morning.
+
+[01:25:13] Caller 1 (Virginia):  
+Hello.
+
+[01:25:14] Art Bell:  
+Hello.
 
 [01:25:14] Caller 1 (Virginia):  
 My name is Virginia, and I'm in British Columbia.
