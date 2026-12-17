@@ -914,10 +914,10 @@ And that's correct. I think you know.
 You think that's what it is?
 
 [01:09:54] Melvin Morse:  
-Oh sure. I mean, a guy named Frank Tipler, theoretical physicist, wrote a book called The Omega Point, which made that very point that we are, you know, at least in some theoretical sense, eternal. In that, you know, our lives are just patterns of behavior and energy.
+Oh sure. I mean, a guy named Frank Tipler, a theoretical physicist, wrote a book called The Omega Point, which made that very point that we are, you know, at least in some theoretical sense, eternal in that, you know, our lives are just patterns of behavior and energy.
 
 [01:10:13] Art Bell:  
-Yes, but specifying not eternally conscious, eternal in another sense, right?
+Yes, but I'm specifying not eternally conscious, eternal in another sense, right?
 
 [01:10:19] Melvin Morse:  
 Correct, not eternally conscious, but eternal in that we're, and you know, let's skip from past lives to then after death communications. Most after death communications are very simple, almost like the echoes you discussed earlier. They're usually things like the child returning to their parents saying, "Don't cry.
@@ -2072,7 +2072,7 @@ Doctor.
 Yeah, boy, I'm going to pass on that. Art, I think that's way that's outside my area of expertise.
 
 [02:26:47] Caller 6 (Michael):  
-Well, actually, no, it doesn't really require any expertise because if you make the assumption that mankind was produced by evolution, and they have
+Well, actually, no, it doesn't really require any expertise because if you make the assumption that mankind was produced by evolution, and they have...
 
 [02:26:56] Art Bell:  
 Yeah, let's find out. Let's find out if you do, right, Doctor.
@@ -2087,7 +2087,7 @@ All right, all right. Okay, with that assumption on the table, then we must also
 All right, hold it there, caller.
 
 [02:27:23] Melvin Morse:  
-I certainly agree with that. I think you know Christian de Duve is a Nobel Prize-winning scientist who, you know, writes. I think most movingly about this. He wrote a book called Conscious Dust.
+I certainly agree with that. I think you know Christian de Duve is a Nobel Prize-winning scientist who, you know, writes, I think, most movingly about this. He wrote a book called Conscious Dust.
 
 [02:27:34] Caller 6 (Michael):  
 Okay, now I got you locked in, doctor.
@@ -2108,7 +2108,7 @@ Is bumper music synchronicity or what? Good morning everybody, Dr. Melvin Morse 
 Well, the problem for any honest evolutionist in who really believes in evolution and outright rejects the Bible is this: they are the equivalent, or you come to the equivalent conclusion for this reason. If you believe that intelligences exist in the universe that may precede us by millions or even billions of years, then you have to accept the possibility that those intelligences may have been responsible for the phrase "Let us make man after our image."
 
 [02:31:35] Art Bell:  
-All right. Well, that's your obviously your crashing point, Doctor. Do you make that leap?
+All right. Well, that's your... obviously your crashing point. Doctor, do you make that leap?
 
 [02:31:43] Melvin Morse:  
 Well, you know, you ever heard about this Dogon tribe in Africa? That this is a tribe that they that believes that we came from the Dog Star.
@@ -2123,7 +2123,7 @@ In another galaxy.
 Yes.
 
 [02:32:02] Melvin Morse:  
-But they have a sophisticated knowledge of astronomy, and I never quite put it together with what the caller was saying. But yes, there is. I mean, there are some sort of intriguing hints like that from you know when you study anthropology and such as that. This is a I think it's called the Sirius Mysteries. It's written by a astronomer in England, and he took the trouble to actually document what this tribe believed, and he showed how they have a lot of sort of belief systems that match with modern astronomy, and their myths are that they came from this star, and you know such as that.
+But they have a sophisticated knowledge of astronomy, and I never quite put it together with what the caller was saying. But yes, there is. I mean, there are some sort of intriguing hints like that from you know when you study anthropology and such as that. This is a... I think it's called The Sirius Mysteries. It's written by an astronomer in England, and he took the trouble to actually document what this tribe believed, and he showed how they have a lot of sort of belief systems that match with modern astronomy, and their myths are that they came from this star, and you know such as that.
 
 [02:32:42] Art Bell:  
 Or you could have just watched Arthur C. Clarke's 2001. Remember the obelisk?
