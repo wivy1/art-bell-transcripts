@@ -1604,10 +1604,10 @@ I'm fading fast.
 Back east. All right, Doctor. Stay right there. We'll be right back. This is Coast to Coast AM from the high desert.
 
 [02:51:05] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:51:48] Art Bell:  
-Tell you, the song has a lot of meaning for me. Good morning, Dr. Dennis McKenna. He's my guest, brilliant man, obviously. About little after four in the morning, where he is right now. I forgot about the time zone difference. He'll be right back. All right, back two time zones to Dr. Dennis McKenna. Doctor, you're back on, and lots of people still want to talk to you. It's loaded up, so here we go once again. All right. First time caller line. You're on the air with Dr. McKenna. Hi.
+Well, I'll tell you, the song has a lot of meaning for me. Good morning, Dr. Dennis McKenna. He's my guest, brilliant man, obviously. About a little after four in the morning, where he is right now. I forgot about the time zone difference. He'll be right back. All right, back two time zones to Dr. Dennis McKenna. Doctor, you're back on, and lots of people still want to talk to you. It's loaded up, so here we go once again. All right. First time caller line. You're on the air with Dr. McKenna. Hi.
 
 [02:52:31] Caller 10:  
 You doing, sir?
