@@ -1121,7 +1121,7 @@ A black, diamond-shaped, six-sided object.
 Almost diamond-shaped. It's pseudo diamond-shaped.
 
 [01:40:48] Jonathan Reed:  
-Right, kind of a marquee diamond. Right. Laying on its side, it measured about two and a half by three feet tall, about four by four and a half feet wide, and nine nine and a half feet long.
+Right, kind of a marquise diamond. Right. Laying on its side, it measured about two and a half by three feet tall, about four by four and a half feet wide, and nine nine and a half feet long.
 
 [01:41:00] Art Bell:  
 And it's just hanging there in midair.
