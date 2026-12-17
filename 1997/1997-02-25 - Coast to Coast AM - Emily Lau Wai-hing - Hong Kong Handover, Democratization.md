@@ -808,7 +808,7 @@ All right, 40 reasons why dogs are better than women. Actually, 39. There's one 
 Hello, can you hear me?
 
 [01:50:01] Art Bell:  
-I hear you. Yeah,
+I hear you. Yeah.
 
 [01:50:02] Caller 9 (Steve):  
 I'm calling from Daytona Beach, Florida. This is Steve.
@@ -823,7 +823,7 @@ Yes, I like to know a few things. Number one, this Select-A-Tenna that the peopl
 Yes.
 
 [01:50:16] Caller 9 (Steve):  
-Does it amplify the signal 75 times? What it is like? If you if you barely hear a signal, how many times does it amplify the signal?
+Does it amplify the signal 75 times what it is? Like, if you barely hear a signal, how many times does it amplify the signal?
 
 [01:50:28] Art Bell:  
 All right. I can tell you. I guess I can put it to you this way. I don't know about 75 times. Was your name Steve?
@@ -832,19 +832,19 @@ All right. I can tell you. I guess I can put it to you this way. I don't know ab
 Yeah. Uh huh.
 
 [01:50:37] Art Bell:  
-Steve. It'll it'll cut out. You know how? I don't know what station you're listening to, but as it fades in and out.
+Steve. It'll cut out. You know how? I don't know what station you're listening to, but as it fades in and out.
 
 [01:50:43] Caller 9 (Steve):  
 Yeah, I'm familiar with that.
 
 [01:50:45] Art Bell:  
-It'll cut 90 percent of that out.
+It'll cut 90% of that out.
 
 [01:50:47] Caller 9 (Steve):  
 Right.
 
 [01:50:47] Art Bell:  
-Not all of it because nothing will do that, but about 90 percent without adding any noise. A lot of schemes to increase AM signals add noise with the signal. The Select-A-Tenna increases the signal without adding any noise at all, and then during the day, it would enable you to hear radio stations that you would just plain not even hear.
+Not all of it because nothing will do that, but about 90% without adding any noise. A lot of schemes to increase AM signals add noise with the signal. The Select-A-Tenna increases the signal without adding any noise at all, and then during the day, it would enable you to hear radio stations that you would just plain not even hear.
 
 [01:51:10] Caller 9 (Steve):  
 Right.
@@ -853,7 +853,7 @@ Right.
 Otherwise.
 
 [01:51:12] Caller 9 (Steve):  
-Right. Well, the reason I'm asking you this is because I was listening to the G. Gordon Liddy show a couple weeks ago. He had the best of G Gordon Liddy,
+Right. Well, the reason I'm asking you this is because I was listening to the G. Gordon Liddy show a couple weeks ago. He had the best of G. Gordon Liddy,
 
 [01:51:19] Art Bell:  
 Yeah.
@@ -862,7 +862,7 @@ Yeah.
 And he mentioned that some people in the oil industry in the North Slope of Alaska,
 
 [01:51:24] Art Bell:  
-Yes,
+Yes.
 
 [01:51:24] Caller 9 (Steve):  
 They had a special apparatus that could pick up AM stations in the lower 48, and he was not sure what the name of it was. He thought the name of it was called the Eliminator, like you like you want to assassinate somebody.
@@ -871,13 +871,13 @@ They had a special apparatus that could pick up AM stations in the lower 48, and
 Yeah, he was. Yeah, well, that's G. Gordon Liddy thinking for you. No, it's a Select-A-Tenna, I'm sure. And they also put up big sky hooks up there. They listen to us up there on the North Slope a lot.
 
 [01:51:47] Caller 9 (Steve):  
-But the way he was explaining it, they told him that the people in the oil industry can amplify a signal seventy-five times what it is. You know, like something you put on the frequency and you turn the volume, and you don't hear nothing, right?
+But the way he was explaining it, they told him that the people in the oil industry can amplify a signal 75 times what it is. You know, like something you put on the frequency and you turn the volume, and you don't hear nothing, right?
 
 [01:52:00] Art Bell:  
 Yeah.
 
 [01:52:01] Caller 9 (Steve):  
-You put the thing up against the radio and connected the radio somehow, and it will amplify the signal seventy-five times. And he thought it was called the eliminator, but he wasn't sure.
+You put the thing up against the radio and connected to the radio somehow, and it will amplify the signal 75 times. And he thought it was called the Eliminator, but he wasn't sure.
 
 [01:52:10] Art Bell:  
 Uh huh.
@@ -886,7 +886,7 @@ Uh huh.
 And I wanted to check with you to see, well, you aware of another thing other than the?
 
 [01:52:15] Art Bell:  
-No, I I I think that that was a Liddyism. that it was the Select-A-Tenna that he was talking about.
+No, I think that that was a Liddyism, that it was the Select-A-Tenna that he was talking about.
 
 [01:52:20] Caller 9 (Steve):  
 Oh, okay. Can I talk to you about a couple other things?
@@ -895,19 +895,19 @@ Oh, okay. Can I talk to you about a couple other things?
 Yeah, sure.
 
 [01:52:23] Caller 9 (Steve):  
-Okay. this gentleman that you interviewed the other night in North Carolina about having open hearings about UFOs coming on the planet Earth. Oh,
+Okay. This gentleman that you interviewed the other night in North Carolina about having open hearings about UFOs coming on the planet Earth.
 
 [01:52:33] Art Bell:  
-Doctor Doctor Steven Greer of CSETI, yes.
+Oh, Doctor Steven Greer of CSETI, yes.
 
 [01:52:37] Caller 9 (Steve):  
-Right now, I listened to the interview, and best of my knowledge, you didn't ask him why the people that you're working with are y'all going to ask for the people in the government who kept this covered up. Y'all going to ask for a special prosecutor to investigate and prosecute if anybody in the government?
+Right now, I listened to the interview, and to the best of my knowledge, you didn't ask him why the people that you're working with are y'all going to ask for the people in the government who kept this covered up. Y'all going to ask for a special prosecutor to investigate and prosecute if anybody in the government?
 
 [01:52:55] Art Bell:  
 No, we're just going to have them summarily hung.
 
 [01:52:59] Caller 9 (Steve):  
-So, so there won't be no prosecution.
+So there won't be no prosecution.
 
 [01:53:00] Art Bell:  
 Yeah, hung. They're just going to be hung on the spot.
@@ -928,7 +928,7 @@ No. A very simple manipulation of the genetic structure could ensure there would
 But if you want to make a copy of Art Bell, could you, if you wanted to, have the clone have a brain? If you chose to.
 
 [01:53:50] Art Bell:  
-I'm not sure. I want to proceed with that.
+I'm not sure I want to proceed with that.
 
 [01:53:52] Caller 9 (Steve):  
 I don't mean you personally.
@@ -943,7 +943,7 @@ Hello, my name is Mary from Honolulu.
 Hello, Mary. How are the islands?
 
 [01:55:04] Caller 10 (Mary):  
-Excuse me.
+Excuse me?
 
 [01:55:04] Art Bell:  
 How are the islands this morning?
@@ -952,7 +952,7 @@ How are the islands this morning?
 Oh, they're windy.
 
 [01:55:08] Art Bell:  
-Yeah, you know, I had a report that there were 80 mile an hour winds on the Big Island the other day, and 200 homes had the roofs taken right off.
+Yeah, you know, I had a report that there were 80-mile-an-hour winds on the Big Island the other day, and 200 homes had the roofs taken right off.
 
 [01:55:18] Caller 10 (Mary):  
 Yeah, we got a warning that we had to take all our furniture off the lanai.
@@ -963,11 +963,8 @@ Where is all of this wind coming from?
 [01:55:26] Caller 10 (Mary):  
 Well, we get a lot of wind, cold wind from the Arctic.
 
-[01:55:31] Art Bell:  
-That's where
-
 [01:55:31] Caller 10 (Mary):  
-We get all our winds.
+That's where we get all our winds.
 
 [01:55:32] Art Bell:  
 I haven't seen. I didn't know that weather systems moved from the Arctic to Hawaii.
@@ -997,10 +994,10 @@ I wanted to ask you. Well, if Mel is listening.
 Yes.
 
 [01:55:50] Caller 10 (Mary):  
-If somehow he can, like, tell us on the air or something, I was wondering if there's Indian reservation by where he, where where his hole is.
+If somehow he can, like, tell us on the air or something, I was wondering if there's Indian reservation by where he, where his hole is.
 
 [01:56:03] Art Bell:  
-Oh, I see. You're wondering if it would be protected sacred ground of some kind.
+Oh, I see. You're wondering if it would be protected sacred ground of some kind?
 
 [01:56:07] Caller 10 (Mary):  
 Yeah. You know, it's interesting.
@@ -1012,7 +1009,7 @@ It is. I suppose it's a possibility, but Mel privately owns the land now, so.
 Yeah, but back when the hole might have been produced or made.
 
 [01:56:21] Art Bell:  
-Well, nobody knows when that was, dear. I I appreciate the call. I think the next question is whether Mel is going to allow the press to investigate, and that's what we're hanging on right now. I've got a message into him, so we'll see. I've got a number, as I anticipated, a number of press requests. People wanted to get hold of Mel and go trudging out to the property to investigate. Of course, it's a fascinating story. First time caller line, you're on the air. Hi.
+Well, nobody knows when that was, dear. I appreciate the call. I think the next question is whether Mel is going to allow the press to investigate, and that's what we're hanging on right now. I've got a message into him, so we'll see. I've got a number, as I anticipated, a number of press requests. People wanted to get hold of Mel and go trudging out to the property to investigate. Of course, it's a fascinating story. First-time caller line, you're on the air. Hi.
 
 [01:56:54] Caller 11:  
 Yeah. Hi. I have two questions for you.
@@ -1027,13 +1024,13 @@ And I'm calling from Santa Rosa, California.
 Yes, sir.
 
 [01:57:01] Caller 11:  
-And one of the questions I have is about the the VTech phone.
+And one of the questions I have is about the VTech phone.
 
 [01:57:05] Art Bell:  
 All right.
 
 [01:57:06] Caller 11:  
-Is is that digitally encrypted?
+Is that digitally encrypted?
 
 [01:57:08] Art Bell:  
 Yes.
@@ -1045,7 +1042,7 @@ Okay.
 Well, is that no? In other words, the process of breaking your voice down into digital components, transmitting it, and then reassembling it is in itself encryption.
 
 [01:57:22] Caller 11:  
-The reason I ask is I have two different kinds of phones. Both are digital. One isn't encrypted, and the other is encrypted. And the difference being that if somebody had very sophisticated digital equipment, they they would would be able to zoom in on the one, but not the other.
+The reason I ask is I have two different kinds of phones. Both are digital. One isn't encrypted, and the other is encrypted. And the difference being that if somebody had very sophisticated digital equipment, they would be able to zoom in on the one, but not the other.
 
 [01:57:42] Art Bell:  
 Well, for example, on a scanner, when you listen to a digital signal, you hear nothing. You hear an increase in the noise floor, the white noise, maybe you know the sound, but you don't even hear anything that resembles a human voice. So, to reassemble that would be technically so difficult that you know these digital security channels. That's what you're talking about, right?
@@ -1057,30 +1054,28 @@ Yeah.
 Meaningless. That just means that there's a digital signal that's changing your frequency every now and then, jumping to a clear frequency, and there is no more real protection for you than a regular. What you want is a total digital, true digital phone, not digital security codes. That's meaningless. Then you've got an analog signal. I can sit and listen to you all day on that.
 
 [01:58:37] Caller 11:  
-Okay, and and the other thing I want and I appreciate that. The other thing I wanted to ask you about was with Mel.
+Okay, and the other thing I want and I appreciate that. The other thing I wanted to ask you about was with Mel.
 
 [01:58:42] Art Bell:  
 Yes.
 
 [01:58:42] Caller 11:  
-And this, I I think it's a it's almost like going back to the whole thing with with Hale-Bopp and and the fraud and and trying or or the potential fraud and trying to go back and and find out what the story was.
+And this, I think it's a it's almost like going back to the whole thing with Hale-Bopp and the fraud and trying or the potential fraud and trying to go back and find out what the story was.
 
 [01:58:55] Art Bell:  
-No,
-
-I don't think it's potential. I think it was absolute fraud.
+No, I don't think it's potential. I think it was absolute fraud.
 
 [01:58:57] Caller 11:  
-Oh, right, right. And and I'm saying with with Mel, here's a person who's taken a lot of your time. He's taken a lot of our time, and and he's making some, you know, some some very bold statements about what he has. And if you have his phone number,
+Oh, right, right. And I'm saying with Mel, here's a person who's taken a lot of your time. He's taken a lot of our time, and he's making some, you know, some very bold statements about what he has. And if you have his phone number,
 
 [01:59:11] Art Bell:  
 I do.
 
 [01:59:12] Caller 11:  
-Oh no, and I know you do. That means not you, because I know you don't have the time. But there's people who have the ability to go out there and find out whether this man is wasting our time, or whether he's got something. And and if
+Oh no, and I know you do. That means not you, because I know you don't have the time. But there's people who have the ability to go out there and find out whether this man is wasting our time, or whether he's got something. And if
 
 [01:59:24] Art Bell:  
-That's true, but without his permission, I'm not just going to willy-nilly give his phone number out. That's that's what I said. I've got a message into him now, requesting permission to give his phone number to the press. Now, if he refuses to allow that, I would say that would increase the suspicion of many that his story is a whale of a tale. I do not put Mel's story into the same class as the Hale-Bopp business because with the Halebop business, we had a tenured professor at a major U.S. university giving us physical evidence that turned out to be fraudulent. Mel is giving us a whale of a tale, and so far has supplied no physical evidence for examination.
+That's true, but without his permission, I'm not just going to willy-nilly give his phone number out. That's what I said. I've got a message into him now, requesting permission to give his phone number to the press. Now, if he refuses to allow that, I would say that would increase the suspicion of many that his story is a whale of a tale. I do not put Mel's story into the same class as the Hale-Bopp business because with the Hale-Bopp business, we had a tenured professor at a major U.S. university giving us physical evidence that turned out to be fraudulent. Mel is giving us a whale of a tale, and so far has supplied no physical evidence for examination.
 
 [02:00:11] Caller 11:  
 Can he send you photos? Can he? Can he get some kind of?
@@ -1098,13 +1093,13 @@ Look, you heard on the air everything that I heard, so your guess is as good as 
 I mean, but a cavern would meet these requisites, wouldn't it? If you had an underground.
 
 [02:00:42] Art Bell:  
-No, a cavern, as I understand it, is something that runs either at an angle down or even up or or horizontally, but not a vertical precise vertical hole in the ground.
+No, a cavern, as I understand it, is something that runs either at an angle down or even up or horizontally, but not a vertical precise vertical hole in the ground.
 
 [02:00:54] Caller 11:  
-But if you've got filament with the wind blowing on it, and you're trying to drop this, and he's saying 18 miles or 16 miles, if you've got wind blowing and this this thing is very very light,
+But if you've got filament with the wind blowing on it, and you're trying to drop this, and he's saying 18 miles or 16 miles, if you've got wind blowing and this thing is very very light,
 
 [02:01:05] Art Bell:  
-But you don't, but sir, you don't you don't have wind blowing on it. That's a whole point. Thank you. You've got a what is purported to be a perfectly vertical shaft, or you would not be able and of pretty good size too. What nine feet nine inches, I believe he said, or you would not be able to do things like dropping a refrigerator directly down, never hearing it smash into the side or anything else. In other words, falling perfectly vertically, seemingly forever. East of the Rockies, you're on the air. Hello.
+But you don't, but sir, you don't have wind blowing on it. That's the whole point. Thank you. You've got a what is purported to be a perfectly vertical shaft, or you would not be able and of pretty good size too. What, 9 feet 9 inches, I believe he said, or you would not be able to do things like dropping a refrigerator directly down, never hearing it smash into the side or anything else. In other words, falling perfectly vertically, seemingly forever. East of the Rockies, you're on the air. Hello.
 
 [02:01:38] Caller 12 (Jim):  
 Yes. Good morning, Art.
@@ -1119,7 +1114,7 @@ My name's Jim from Southwest Michigan.
 Hi, Jim.
 
 [02:01:43] Caller 12 (Jim):  
-Just calling to make a comment on on the hole there. What he said last night of the dog that reappeared that had been thrown in the hole.
+Just calling to make a comment on the hole there. What he said last night of the dog that reappeared that had been thrown in the hole.
 
 [02:01:54] Art Bell:  
 Yes.
@@ -1137,10 +1132,7 @@ Hope the government has no plans on doing anything along that line.
 Well, I wonder, like cloning, who the government would choose to throw into its newly acquired hole.
 
 [02:02:12] Caller 12 (Jim):  
-I
-
-[02:02:13] Caller 12 (Jim):  
-Don't know. I have some suggestions. as long as they stay gone.
+I don't know. I have some suggestions, as long as they stay gone.
 
 [02:02:17] Art Bell:  
 Well, see, that's exactly it, though. The idea, as in Pet Sematary, is that whoever you throw in, comes crawling back later.
@@ -1152,7 +1144,7 @@ Right, except Pet Sematary, they come back a lot worse.
 That's right, real angry. Yeah.
 
 [02:02:32] Caller 12 (Jim):  
-Okay, well, that's that's my comment for leaving.
+Okay, well, that's my comment for the evening.
 
 [02:02:34] Art Bell:  
 All right, sir. Thank you. Among the forty reasons that dogs are better than women, one: dogs don't cry. Dogs love it when your friends come over. Dogs don't care if you use their shampoo. Dogs think you sing great. A dog's time in the bathroom is confined to a quick drink. Dogs don't expect you to call even when you're late. In fact, the later you are, the more excited dogs are to see you. Dogs will forgive you for playing with other dogs. Dogs don't notice when you call them by another dog's name. Dogs rather are excited by rough play. Dogs don't mind if you give their offspring away. Dogs can really appreciate body hair. Even fat, ugly guys can get a beautiful, loving dog. If a dog is gorgeous, other dogs don't hate it. Female dogs don't mind if you call them a bitch. Dogs don't shop. Dogs don't like it when you leave lots of things on the floor. In fact, they like it. They love things on the floor. A dog's disposition stays the same all month long. Dogs never need to examine the relationship. A dog's parents never visit. Dogs love long car trips. Dogs understand that instincts are better than asking for directions. When a dog gets old and snaps at you incessantly. you can shoot it. Dogs like beer. Dogs don't hate their bodies. Dogs don't ever put on a hundred pounds after reaching adulthood. Dogs never criticize. Dogs agree that you have to raise your voice to get your point across. Dogs never expect gifts. Dogs don't worry about germs. Dogs don't want to know about every other dog that you've ever had. Dogs don't let magazine articles guide their lives. You never have to wait on a dog, as they're ready to go 24 hours a day. Dogs have no use for flowers, cards, or jewelry. Dogs never borrow your shirts. Dogs enjoy heavy petting in public. Dogs find you amusing when you're drunk. Dogs can't talk. Dogs seldom outlive you. First-time caller line, you're on the air. Hi.
@@ -1170,24 +1162,28 @@ First-time caller. I happen to be a reproductive geneticist, and with your speak
 Really? That was on Dreamland, and the guest was talking about a pole shift.
 
 [02:06:00] Caller 13 (Nelson):  
-Right, right, and that's what I wanted to ask you about. I couldn't get through that evening, and there he did cite another author who was talking about the Mayan prophecies, talking about possible magnetic changes in the Earth, and this other author predicted major Earth changes on twelve twenty eight two thousand and twelve.
+Right, right, and that's what I wanted to ask you about. I couldn't get through that evening, and there he did cite another author who was talking about the Mayan prophecies, talking about possible magnetic changes in the Earth, and this other author predicted major Earth changes on 12/28/2012.
 
 [02:06:22] Art Bell:  
-That was five five rather
+That was 5/5...
 
 [02:06:24] Caller 13 (Nelson):  
-Than five five two thousand.
+Rather than 5/5/2000.
 
 [02:06:25] Art Bell:  
 Oh, I see. Yes, sir.
 
 [02:06:26] Caller 13 (Nelson):  
-But it was an interesting an interesting comparison between the two. And I did have a question. We have problems with our America Online up here in Alaska because we only have one line here. I did.
+But it was an interesting comparison between the two. And I did have a question. We have problems with our America Offline up here in Alaska because we only have one line here. I did want...
 
 [02:06:39] Art Bell:  
-Wait, wait a minute. Wait,
+Wait, wait a minute. Wait, hold it. One.
 
-Hold it. One first time callers area 702-727-1222. Oh, don't please don't give out the number.
+[02:06:42] Unknown Speaker 2 (recording):  
+First-time callers, area 702-727-1222.
+
+[02:06:49] Art Bell:  
+Oh, don't, please don't give out the number.
 
 [02:06:51] Caller 13 (Nelson):  
 Oh, okay.
@@ -1196,19 +1192,19 @@ Oh, okay.
 In fact, as a matter of fact, if you give out the number, you're simply going to make it that much worse.
 
 [02:06:56] Caller 13 (Nelson):  
-Oh, for America Online.
+Oh, for America Online?
 
 [02:06:57] Art Bell:  
-Yeah, yeah, don't give out the number. However, you have so for all of Anchorage, there's one number,
+Yeah, yeah, don't give out the number. However, you have... So, for all of Anchorage, there's one number?
 
 [02:07:06] Caller 13 (Nelson):  
-Right? Right.
+Right. Right.
 
 [02:07:07] Art Bell:  
 Well, there must be more than one number.
 
 [02:07:08] Caller 13 (Nelson):  
-Anything else is a surcharge that's anywhere between two and six dollars an hour.
+Anything else is a surcharge that's anywhere between $2 and $6 an hour.
 
 [02:07:13] Art Bell:  
 Uh huh.
@@ -1220,7 +1216,7 @@ And so I was trying to write you a letter because I had heard that you were goin
 Yep, coming to Alaska.
 
 [02:07:21] Caller 13 (Nelson):  
-And I was thinking, just as a suggestion, that you could have Mr. or Professor Nick Begich speak at one of your one of your stops.
+And I was thinking, just as a suggestion, that you could have Mr. or Professor Nick Begich speak at one of your stops.
 
 [02:07:31] Art Bell:  
 That's a good idea.
@@ -1232,7 +1228,7 @@ And rather than there's really not a whole lot to see out in Gakona at the HAARP
 Well, we're going to get to if you were in Anchorage or Denali.
 
 [02:07:43] Art Bell:  
-Yeah, I've got you. We're going to get to hear HAARP online pretty soon. There's a of this big a HAARP test coming up. We've got the frequencies on the website and transmit times. So if you're ham or a SWL out there, check it out. Hey, we are coming to Alaska. Boy, are we ever coming to Alaska? Now, what I would like you to do is to get out a pen, would you please? Because when we come back from the break, I'm going to give you the numbers for the Alaskan cruise. Now, there are a lot of Alaskan cruises out there, folks. You'll hear other people talking about cruises going hither and yon, but the cruise that we're going to take to Alaska is the real thing. Now, what do I mean by the real thing? I mean that when we get to Alaska, we're not just going to cruise by the ice, the Inside Passage. Oh yeah, we'll do all of that, but we're going to go see the real Alaska, and to see the real Alaska, every Alaskan will tell you, you can't just sort of move on by in a cruise ship. We're going to do that, all the beautiful sights, but then we're going to do so much more because we're going to Interior Alaska, Anchorage, Fairbanks, Denali. You'll be seeing you'll be seeing the real thing. So, run and get a pencil or a pen. And after the break, I'll tell you a little bit about the Alaskan cruise. It's coming up and why you're going to want to choose this one.
+Yeah, I've got you. We're going to get to hear HAARP online pretty soon. There's a big HAARP test coming up. We've got the frequencies on the website and transmit times. So if you're a ham or a SWL out there, check it out. Hey, we are coming to Alaska. Boy, are we ever coming to Alaska? Now, what I would like you to do is to get out a pen, would you please? Because when we come back from the break, I'm going to give you the numbers for the Alaskan cruise. Now, there are a lot of Alaskan cruises out there, folks. You'll hear other people talking about cruises going hither and yon, but the cruise that we're going to take to Alaska is the real thing. Now, what do I mean by the real thing? I mean that when we get to Alaska, we're not just going to cruise by the ice, the Inside Passage. Oh yeah, we'll do all of that, but we're going to go see the real Alaska, and to see the real Alaska, every Alaskan will tell you, you can't just sort of move on by in a cruise ship. We're going to do that, all the beautiful sights, but then we're going to do so much more because we're going to Interior Alaska, Anchorage, Fairbanks, Denali. You'll be seeing the real thing. So, run and get a pencil or a pen. And after the break, I'll tell you a little bit about the Alaskan cruise. It's coming up and why you're going to want to choose this one.
 
 [02:10:56] Art Bell:  
 This is typical of what I'm getting, Art. Please clone Cindy Crawford for me. I promise not to abuse her. Signed, waiting for Cindy, baby. Ah, we're doomed. I'm telling you, folks, this is it. The end is closing in. can't you tell? Do you believe them? I've got a bridge for you, the cloned bridge. They will be interesting times, though. We've been cursed to live through the exciting times, wouldn't you say?
@@ -1256,7 +1252,7 @@ Yes.
 And I'm always, I've always wondered, like, why he doesn't ever go after some of the mid-sized radio markets because it would seem to, you know,
 
 [02:14:59] Art Bell:  
-Well, the answer, the answer is he does. The question should be why can't he get into some of the midsize radio markets? And the answer to that I can give you. It's because of the kind of material he does. If Howard Stern eliminated about one percent of the totally grossest kind of stuff that he does, he'd be in those radio markets that you're talking about. As it is, you know, he plays in New York, he plays in L.A., he plays in the the large city, sophisticated, we've heard everything kind of markets. But he doesn't play in Peoria.
+Well, the answer, the answer is he does. The question should be why can't he get into some of the midsize radio markets? And the answer to that I can give you. It's because of the kind of material he does. If Howard Stern eliminated about 1% of the totally grossest kind of stuff that he does, he'd be in those radio markets that you're talking about. As it is, you know, he plays in New York, he plays in L.A., he plays in the large city, sophisticated, we've heard everything kind of markets. But he doesn't play in Peoria.
 
 [02:15:36] Caller 14 (Travis):  
 Right.
@@ -1265,7 +1261,7 @@ Right.
 That's the answer.
 
 [02:15:38] Caller 14 (Travis):  
-Or in Carbondale. Okay. Well, one of my manager friends said he charges like a lot of money for his for his show, and you know that your sense makes a lot, or your
+Or in Carbondale. Okay. Well, one of my manager friends said he charges like a lot of money for his show, and you know that your sense makes a lot, or your
 
 [02:15:49] Art Bell:  
 Explanation.
@@ -1274,7 +1270,7 @@ Explanation.
 There you go. Sorry, I'm nervous. So.
 
 [02:15:52] Art Bell:  
-Oh, that's right. All right. Thank you very much for the call. No, that's the answer. That is the answer, and that's his choice. He has material that's so far out on the edge. But you know the answer. I've said this for a couple of years now about Howard. He's actually a very talented person. But he chooses to be out on that edge that will eliminate him from the middle-sized markets. He just doesn't play. Oh, that's that's his choice, and that's your answer. First-time caller line. You're on the air. Hello.
+Oh, that's all right. All right. Thank you very much for the call. No, that's the answer. That is the answer, and that's his choice. He has material that's so far out on the edge. But you know the answer. I've said this for a couple of years now about Howard. He's actually a very talented person. But he chooses to be out on that edge that will eliminate him from the middle-sized markets. He just doesn't play. Oh, that's his choice, and that's your answer. First-time caller line. You're on the air. Hello.
 
 [02:16:25] Caller 15 (Todd):  
 Hi, Art.
