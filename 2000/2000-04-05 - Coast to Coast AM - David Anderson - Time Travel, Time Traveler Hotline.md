@@ -2327,7 +2327,7 @@ I will make it. Make it happen.
 All right, let's make it happen then. Shall we? Maybe with this technology, we won't have quite the same wait. That occur to anybody out there? I'm Art Bell. I've got to tell you, I've-
 
 [02:37:45] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:38:19] Art Bell:  
 We're having a very interesting talk with Doctor Anderson about time travel and what has already been achieved, which is an amazing bulletin. Hello there, time control. He's already done that. Think about that. He's already done it. Just one more year. We'll be right back. All right, I've got one of those difficult breaks that I've got to get done here, so we'll just kind of take it as it comes, and here it comes. All right, Doctor Anderson, welcome back.
