@@ -2044,7 +2044,7 @@ Exactly. You know, and is looking at those with a scientific eye and saying, fir
 [02:23:10] Art Bell:  
 That's right, or a modern man. It would be. Yeah,
 
-[02:23:12] Unknown Speaker 3:  
+[02:23:12] David Darling:  
 Yeah.
 
 [02:23:12] David Darling:  
