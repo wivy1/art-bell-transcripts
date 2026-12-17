@@ -5,7 +5,7 @@
 **Topics:** Podcast RSS Feeds, Remote Viewing  
 
 [00:00:00] Art Bell:  
-That's it. Two rules: no bad language, one call per show. People to thank: quite a few. Telos for the great sound; it is amazing sound. Joe Talbot at Telos, thank you. Keith Rowland, my webmaster. He'll be up next for a reason, and I'll explain in a moment. My producer Heather Wade. All of you, the BellGab people, the BellGab inhabitants. People Who Love Art Bell and the Midnight in Desert sites. StreamGuys who get it to you, `LV.net`, who gets it to them. Our sales guy Peter Eberhardt. If you want to advertise, he's your guy, Peter Eberhardt. And boy, do your commercials get heard, but first tonight we are going to do something that needs to be done. Well, we've already done something that needs to be done. People screamed at us. Oh, get us an RSS feed! I didn't even know what an RSS feed was. I still am a little foggy on the subject. If you own an Apple product, it's really easy. If you own an Android product, it's still pretty easy. What it does, it's one application sits on your phone or your iPad or something or another, and my shows just show up on it. And by the way, they're one hour each now instead of in three parts. Already converted the ones in there too, but the whole RSS thing is really hard to explain. So I am bringing my webmaster, my old friend of 5,000 years, Keith Rowland, on the air to tell you what we have done and how to get involved with it. Keith?
+That's it. Two rules: no bad language, one call per show. People to thank: quite a few. Telos for the great sound; it is amazing sound. Joe Talbot at Telos, thank you. Keith Rowland, my webmaster. He'll be up next for a reason, and I'll explain in a moment. My producer Heather Wade. All of you, the BellGab people, the BellGab inhabitants. People Who Love Art Bell and the Midnight in Desert sites. StreamGuys who get it to you, `lv.net`, who gets it to them. Our sales guy Peter Eberhardt. If you want to advertise, he's your guy, Peter Eberhardt. And boy, do your commercials get heard, but first tonight we are going to do something that needs to be done. Well, we've already done something that needs to be done. People screamed at us. Oh, get us an RSS feed! I didn't even know what an RSS feed was. I still am a little foggy on the subject. If you own an Apple product, it's really easy. If you own an Android product, it's still pretty easy. What it does, it's one application sits on your phone or your iPad or something or another, and my shows just show up on it. And by the way, they're one hour each now instead of in three parts. Already converted the ones in there too, but the whole RSS thing is really hard to explain. So I am bringing my webmaster, my old friend of 5,000 years, Keith Rowland, on the air to tell you what we have done and how to get involved with it. Keith?
 
 [00:01:50] Keith Rowland:  
 Hello there. Good evening.
@@ -35,10 +35,10 @@ I mean, that'll keep going.
 Yep.
 
 [00:02:17] Art Bell:  
-Yeah. Keep going. And we go ahead. Tell them what we've got.
+Yeah. Keep it going. And we go ahead. Tell them what we've got.
 
 [00:02:21] Keith Rowland:  
-Okay. Well, the 20-second precursor to what we have is RSS stands for Really Simple Syndication. At least that's what it did when it first started. It's changed. Back in 1999, thereabouts, or a little bit earlier than that, this was a protocol that allowed you to kind of get a list every day of what's new on a website. So you could have a news reader or some kind of a reading program. Boom! Get all the headlines and pick what you want to read without having to go through the website all on your own. So essentially, content was pushed down to you to your program, and so every day you could get those listings and so on. And then shortly afterwards, a man named Dave Winer took on a task that Adam Curry asked for, and everybody should know Adam Curry. Maybe way back from MTV or VH1 days. Anyway, he wanted to be able to have his podcast audio file attached to these RSS feeds. So instead of it just being news stories and blog posts, you could actually send down a link to an audio file. So Dave added on what's called MP3 enclosures, and you could attach things to it. So now this functionality of adding an MP3 audio enclosure to this RSS feed is now what podcast players use to get the listing of files to download, get the listing of the daily updates and what's new, and download it to your podcast player. And so, once you get sign up or subscribe, they call it subscribing to an RSS feed. Not to be confused with subscribing to the Time Travelers, but it's sort of kind of thing you sign up for it.
+Okay. Well, the 20-second precursor to what we have is RSS stands for Really Simple Syndication. At least that's what it did when it first started. It's changed. Back in 1999, thereabouts, or a little bit earlier than that, this was a protocol that allowed you to kind of get a list every day of what's new on a website. So you could have a news reader or some kind of a reading program. Boom! Get all the headlines and pick what you want to read without having to go through the website all on your own. So essentially, content was pushed down to you to your program, and so every day you could get those listings and so on. And then shortly afterwards, a man named Dave Winer took on a task that Adam Curry asked for, and everybody should know Adam Curry. Maybe way back from MTV or VH1 days. Anyway, he wanted to be able to have his podcast audio file attached to these RSS feeds. So instead of it just being news stories and blog posts, you could actually send down a link to an audio file. So Dave added on what's called MP3 enclosures, and you could attach things to it. So now this functionality of adding an MP3 audio enclosure to this RSS feed is now what podcast players use to get the listing of files to download, get the listing of the daily updates and what's new, and download it to your podcast player. And so, once you get sign up or subscribe, they call it subscribing to an RSS feed. Not to be confused with subscribing to the Time Travelers, but it's sort of the kind of thing you sign up for it.
 
 [00:04:01] Art Bell:  
 If you're a time traveler, you already are entitled to the RSS feed, right?
@@ -62,7 +62,7 @@ Eventually you're going to get over to the Dark Matter Digital Network archive t
 Right, they want to do this with Safari, right?
 
 [00:05:00] Keith Rowland:  
-Right on the iOS devices, the Safari browser is the easiest one. So if you're using Chrome, it doesn't quite work this way. So initially, you only have to do this one time to get started, and then it's automatic after that. So again, it's inside the archived area under the Time Traveler area. This is not free for everybody. It's just another way of getting the files much easier than we had previously working. So, you go to your Safari browser. You go to the page. You log in, and you go to the archive page with all the Midnight in the Desert files at. And at the top of that page, there is a link there, and so you will click on that link, and it will then go off to another server that we had to put up together this weekend. So it's going to ask you for your username, password again. And this again, we just have to do this one time, and then once it does that, Safari will then go and launch the podcast player inside your iPhone or iPad, the Apple podcast player, and it will pass along to it the name of that podcast that you wanted to subscribe to.
+Right on the iOS devices, the Safari browser is the easiest one. So if you're using Chrome, it doesn't quite work this way. So initially, you only have to do this one time to get started, and then it's automatic after that. So again, it's inside the archived area under the Time Traveler area. This is not free for everybody. It's just another way of getting the files much easier than we had previously working. So, you go to your Safari browser. You go to the page. You log in, and you go to the archive page with all the Midnight in the Desert files at. And at the top of that page, there is a link there, and so you will click on that link, and it will then go off to another server that we had to put up together this weekend. So it's going to ask you for your username and password again. And this again, we just have to do this one time, and then once it does that, Safari will then go and launch the podcast player inside your iPhone or iPad, the Apple podcast player, and it will pass along to it the name of that podcast that you wanted to subscribe to.
 
 [00:06:02] Art Bell:  
 All right, brief little thing. After you've clicked on the link, put in your password and everything. It may or may not automatically launch your podcast player. So if it doesn't, just go to your podcast player after you put your you know password in, and it'll be alive.
@@ -74,7 +74,7 @@ Ah, correct. But it should launch it because it's got to pass that URL. If not, 
 And you're going to be saying bad words by then.
 
 [00:06:46] Keith Rowland:  
-Yep. But again, this is only the one time you have to do that. Okay. So then, once you entered in, it'll say, "Do you want to subscribe?" Yes. What's your username, password? Da da da da da. Okay. Then give it about oh, 5, 10 seconds because now it's going off and going to grab a list of all the files that are in the RSS feed.
+Yep. But again, this is only the one time you have to do that. Okay. So then, once you enter it in, it'll say, "Do you want to subscribe?" Yes. What's your username and password? Da da da da da. Okay. Then give it about oh, 5, 10 seconds because now it's going off and going to grab a list of all the files that are in the RSS feed.
 
 [00:07:01] Art Bell:  
 All the shows that we've done.
@@ -89,7 +89,7 @@ It is incredibly cool. I know it sounds kind of complicated when Keith talks abo
 Yes, Android. Since Android is, you know, has a variety of browsers, has a variety of podcast players, they don't really have a default one. So if you're browsing around in Chrome and you find a link and you click it, it's just not going to automatically go to some Android podcast player. You get to pick which one you would like. We have one that we've tested that we think is the best one to start with. You might like something better later.
 
 [00:08:41] Art Bell:  
-So you're about to get the name of an app to use with Android. Listen carefully. It is
+So you're about to get the name of an app to use with Android. Listen carefully. It is?
 
 [00:08:46] Keith Rowland:  
 Called BeyondPod.
@@ -206,7 +206,7 @@ Okay, I've been doing remote viewing now for a little over 37 years, not quite 3
 I did?
 
 [00:15:26] Joseph McMoneagle:  
-Was the Secret Service. Oh, of course, you did cover the labs, and I've also done remote viewing for major television networks in seven different countries, and dozens of sheriff's, state and city police forces, private detective agencies, multitude of major corporations, and of course, hundreds of private citizens.
+Was the Secret Service. Oh, of course, you did cover the labs, and I've also done remote viewing for major television networks in seven different countries, and dozens of sheriff's, state and city police forces, private detective agencies, a multitude of major corporations, and of course, hundreds of private citizens.
 
 [00:15:54] Art Bell:  
 You see, I can't resist. You say you worked with the NSA, right, and the Secret Service. Now, I have had some dealings with the Secret Service because every time somebody predicts that a president will get assassinated, two Secret Service guys come to see me, and I've noted that these guys absolutely have no sense of humor whatsoever. Is it that way with the NSA? You know, other agencies.
@@ -257,7 +257,7 @@ So, you worked with just about every humorless agency there is. I'm wondering ho
 Yeah. What happened is when they first decided they were going to pursue this idea of remote viewing, it initially was supposed to be a study project that was going to last approximately three years, and they were going to find and recruit counterintelligence people and that sort of thing, and teach us to be remote viewers. If they couldn't find somebody that could remote view, and then the way they did that was kind of strange because they knew if they brought us into a room and said everybody who thinks they're psychic raise your hand, we'd all just stand there and stare at each other. So they were able though they went through the records and they found people who basically were exceptional in the jobs that they really shouldn't have been exceptional in, and decided that they were either extremely lucky, in most cases, or were probably psychic to some degree. And once they identified those people, I being one of them, they brought us in and asked for volunteers to be tested.
 
 [00:20:47] Art Bell:  
-Do you know how they actually got onto you? I mean, was there a website that said psychic McMoneagle or something? How did they get you?
+Do you know how they actually got onto you? I mean, was there a website that said psychic McMoneagle or something? How did they get to you?
 
 [00:20:57] Joseph McMoneagle:  
 They actually talked to my bosses, and most of my bosses said, "Yeah, he's a little strange. He seems to know the answer when a lot of people don't." So what they did is they called me in and they laid a lot of psychic stuff on a table in front of me and asked me if I thought any of that stuff was real. And I told them that I needed to review it before I could make a an astute comment on it. And so they gave me a couple hours to look over a lot of the material. At the end of which I said that I felt that a lot of it was bogus, but some of it seemed to be serious enough that it could pose a threat. And if it could pose a threat, then it needed to be investigated. And they thought that that was a straightforward answer, so I got recruited.
@@ -266,7 +266,7 @@ They actually talked to my bosses, and most of my bosses said, "Yeah, he's a lit
 Can you talk about the kind of stuff that they were asking you to evaluate?
 
 [00:21:57] Joseph McMoneagle:  
-Yeah, it was a it's a mix of things. There were a lot of it was classified material that had been collected during the Cold War from the Soviet Union and China and other places. Much of it was classified, and mixed in with that were all kinds of newspaper articles, magazine articles, things that were not classified. Much of that was pretty much garbage. So they had a true mixture from the bottom of the pile to the top, and I would say maybe 15% of it was truly research, and the rest was just bogus storytelling or mythology. After saying all the right answers, I had an interview with Doctor Hal Puthoff and Russell Targ, Stanford Research Institute. And as a result of that interview, they requested that the Army send me out to be tested, and so I went out and did a series of six remote viewings. And my remote viewings turned out to be I had a p value of 0.003, which was the best that they had seen.
+Yeah, it was a it's a mix of things. There were a lot of it was classified material that had been collected during the Cold War from the Soviet Union and China and other places. Much of it was classified, and mixed in with that were all kinds of newspaper articles, magazine articles, things that were not classified. Much of that was pretty much garbage. So they had a true mixture from the bottom of the pile to the top, and I would say maybe 15% of it was truly research, and the rest was just bogus storytelling or mythology. After saying all the right answers, I had an interview with Doctor Hal Puthoff and Russell Targ from the Stanford Research Institute. And as a result of that interview, they requested that the Army send me out to be tested, and so I went out and did a series of six remote viewings. And my remote viewings turned out to be I had a p value of 0.003, which was the best that they had seen.
 
 [00:23:19] Art Bell:  
 Wow!
@@ -292,13 +292,13 @@ Okay, Joe, I am so sorry to do this. Hold that thought. We're at this longer bre
 [00:24:25] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[00:24:28] Unknown Speaker 1:  
+[00:24:28] Unknown Speaker 1 (recording):  
 Come back over here! Get over here!
 
 [00:24:39] Leo Ashcraft:  
 Authorities have declared a state of emergency in St. Louis County as they prepared for a second night of protests, marking a year since a police officer killed Ferguson, Missouri teen Michael Brown.
 
-[00:24:50] Jon Belmar:  
+[00:24:50] Jon Belmar (recording):  
 There is a small group of people out there that are intent on making sure that we don't have peace that prevails.
 
 [00:24:57] Leo Ashcraft:  
@@ -354,7 +354,7 @@ Over a week's period, and described four of them about as accurately as you coul
 That's incredible. No wonder they grabbed you.
 
 [00:30:55] Joseph McMoneagle:  
-Well, it surprised me as much as does anyone else, and I have to admit that when I got back, we went into a year, began a year of training, and I had 24 straight failures.
+Well, it surprised me as much as does anyone else, and I have to admit that when I got back, we went into a year, we began a year of training, and I had 24 straight failures.
 
 [00:31:09] Art Bell:  
 Oh, all right. Now, to be clear, was this already the CIA Stargate program? Is that what you were in at that point?
@@ -450,7 +450,7 @@ That's correct. Every time managerial authority was altered or changed, they cha
 I was honored to have interviewed in earlier years, Robert Monroe, the Monroe Institute, and I guess you went to the Monroe Institute, correct?
 
 [00:38:10] Joseph McMoneagle:  
-That's correct. Yes, the Army sent me here. In fact, on couple of occasions, and I ended up working with Bob on long weekends for approximately 14 months in his lab, with the idea that he would teach me to control my out of body events, which were occurring spontaneously since my near death experience in 1970. He also we also expected him to help me reduce some of the problems I was having with my cool down prior to remote viewing, because they were become my cool down periods are becoming extensive as a result of so much remote viewing.
+That's correct. Yes, the Army sent me here. In fact, on a couple of occasions, and I ended up working with Bob on long weekends for approximately 14 months in his lab, with the idea that he would teach me to control my out of body events, which were occurring spontaneously since my near death experience in 1970. He also we also expected him to help me reduce some of the problems I was having with my cool down prior to remote viewing, because they were become my cool down periods are becoming extensive as a result of so much remote viewing.
 
 [00:38:54] Art Bell:  
 What do you mean cool down periods?
@@ -534,7 +534,7 @@ I know it's argumentative for a lot of people. You know, my one of my best frien
 Wouldn't want you to. I just want to ask you about it. You were gone a long time, so I am exceptionally curious about your near death. It really should be called death. You were on the other side. What happened?
 
 [00:43:40] Joseph McMoneagle:  
-Well, the I don't. It was a classic near death experience. I mean, I found myself out of body watching everything, and when I followed the car and my body to the emergency room, and when they got there, I watched them cart me in and throw me on the table and cut my clothing off and stick things in my body and whatnot. And I floated up near the ceiling, and I felt heat on the back of my neck, and I thought, oh, I must be up against that you know that really bright light they have in the ceilings of emergency rooms, right? And so I turned around to look at it, and found myself falling through a tunnel, and the tunnel walls were made up of people. And I closed my eyes to shut them out and reviewed my whole life, basically in an instant, and popped out the end of the tunnel and was enveloped in a very intense white light.
+Well, the I don't. It was a classic near death experience. I mean, I found myself out of body watching everything, and when I followed the car and my body to the emergency room, and when they got there, I watched them cart me in and throw me on the table and cut my clothing off and stick things in my body and whatnot. And I floated up near the ceiling, and I felt heat on the back of my neck, and I thought, oh, I must be up against that you know that really bright light they have in the ceilings of emergency rooms, right? And so I turned around to look at it, and found myself falling through a tunnel, and the tunnel walls were made up of people. And I closed my eyes to shut them out and reviewed my whole life, basically in an instant, and popped out of the end of the tunnel and was enveloped in a very intense white light.
 
 [00:44:43] Art Bell:  
 Was it when you were in review? Was it judgmental?
@@ -564,7 +564,7 @@ Well, something passed because I decided I was going to stay and it decided I wa
 Uh-huh.
 
 [00:46:27] Joseph McMoneagle:  
-I woke up the next day on a gurney, with being put in the back of a limo with the windows taped up with tinfoil, and they took me to Munich and put me in a rest home. In the wing of rest home, they at least, I guess.
+I woke up the next day on a gurney, with being put in the back of a limo with the windows taped up with tinfoil, and they took me to Munich and put me in a rest home. In the wing of a rest home, they at least, I guess.
 
 [00:46:44] Art Bell:  
 Wow.
@@ -594,7 +594,7 @@ It was. It was partly that, and it was partly the fact that I came to understand
 Got it.
 
 [00:48:40] Joseph McMoneagle:  
-And that also, it had great effect on the kinds of reciprocal action that I got to enjoy as a result of my own action. In other words, I viewed myself from that point on as sort of being a farmer that plants seeds all the time that grow fruit, and the fruit I always get the harvest myself. The problem is if you're unconsciously and if you're unconscious and totally unaware in your planting seeds, you may be planting them in anger, and that produces a negative or deconstructive fruit that you get to enjoy.
+And that also, it had great effect on the kinds of reciprocal action that I got to enjoy as a result of my own action. In other words, I viewed myself from that point on as sort of being a farmer that plants seeds all the time that grow fruit, and the fruit I always get the harvest myself. The problem is if you're unconsciously and if you're unconscious and totally unaware and you're planting seeds, you may be planting them in anger, and that produces a negative or deconstructive fruit that you get to enjoy.
 
 [00:49:23] Art Bell:  
 All right. Briefly,
@@ -627,7 +627,7 @@ Maybe you can help me out with something that really has been driving me nuts. A
 Yes.
 
 [00:53:11] Art Bell:  
-In an interview he did with me, classically, told me, Art, if you die, don't go to the light. It's a trick. That is true. Driving me nuts. Absolutely driving me nuts.
+In an interview he did with me, classically, told me, Art, if you die, don't go to the light. It's a trick. That is a trick. Driving me nuts. Absolutely driving me nuts.
 
 [00:53:28] Joseph McMoneagle:  
 Well, it. You know, I guess you could call it a trick, because we call it- most people who have an experience a near death experience, eventually become enveloped by the light, and in almost all cases report that this is what God is. The problem is, it's such an overwhelming experience. We have no definition for it. We have nothing within us that has had anything close to that experience before. So we call it the ultimate thing, the one thing that we've not been able to address, which is God, and I don't think that's what it is. I think what the light is is what I call the totality of identity. It's what we are as an energy being when we are no longer physical, and so it's the reason why in the light we feel so comfortable and so at home and so whole and at peace. It's because we are finally in our major construct again. Where all of our experience relies, you know, lies. It's the same place where all knowledge that we've collected over a multitude of lifetimes comes together or coheses, and so we have this huge urge to call it God. But I think, in the sense that we're created in the image of the Creator, it's probably representative of what the Supreme Being might be, but only in the sense that we can understand it. In terms of what God might be, I don't think we have the tools for it. I really don't. I all these definitions we have for God in our physical world, I think, are just human manifestations of what we would like to see, and of course we imbue those manifestations with all kinds of rules and laws and things, and we kill each other over it.
@@ -720,7 +720,7 @@ I was seeing people in certainly in emotional pain, wanting help because they we
 Joe, not that individual. I've interviewed people with near death experiences who have described. Trust me when I say this. Just about what you're saying. Even the people along the way. All of that. It really was about the same, frankly.
 
 [01:00:03] Joseph McMoneagle:  
-Yeah, in that in itself is humbling. I mean, you can't come back from that experience and not want to have empathy for others, and understanding for others, especially for those that aren't doing the right thing. It's kind of a funny way of looking at it, but it you start looking at your enemies differently, looking at people you don't like differently, and wishing that there was something you could do for them.
+Yeah, and that in itself is humbling. I mean, you can't come back from that experience and not want to have empathy for others, and understanding for others, especially for those that aren't doing the right thing. It's kind of a funny way of looking at it, but it you start looking at your enemies differently, looking at people you don't like differently, and wishing that there was something you could do for them.
 
 [01:00:38] Art Bell:  
 Well, I guess that you're blessed in a way because you've had this experience, this experience that others have not had, and they just go on with their ways until the end, and then they get a really tough review,
@@ -826,7 +826,7 @@ Indeed. All right.
 [01:10:45] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Two Russian cosmonauts ventured out of the International Space Station for a lengthy walk this morning. Space Station Commander Gennady Padalka and Mikhail Kornienko of the Russian Federal Space Agency are installing new equipment on the Russian segment of the station. The pair are also conducting a detailed photographic inspection of the station. Specifically, they installed gap spanners that will help future spacewalkers. They also installed fasteners on communications antennas and replaced one antenna. They also conducted a bit of house cleaning as they cleaned the windows of the Russian service module. The spacewalk lasted about six and a half hours and was the 188th in space station history. The crew, for the first time, tasted red romaine lettuce leaves grown on the space outpost as part of an experiment to harvest plants in zero gravity. They left some for Padalka and Kornienko to sample after their return.
 
-This is Dark Matter News. Nuclear evacuees will be allowed soon to stay overnight in the Fukushima town. The central government will allow evacuees from Kawamata, Fukushima Prefecture, to stay overnight in their homes on a temporary basis for a three-month period starting August 31st. The plan presented at a meeting of town assembly members is a preparatory step towards allowing the evacuees to return permanently. The government will allow 1,192 people from 555 households to temporarily return to the town's Yamakiya district, which falls in the band measuring 30 to 40 kilometers from Tokyo Electric Power Company's Fukushima Number One nuclear power plant. Of 11 administrative regions in the district, one is currently designated as a residents-restricted area with access allowed for temporary visits only, while the remaining 10 are designated as areas preparing for the lifting of the government's evacuation order. This will be the first time that people will be allowed to stay overnight in a residents-restricted area, while it is the fourth case in which overnight stays will be allowed in an evacuation zone. The EPA says it has released three million gallons of contaminated water into the San Juan River. The spill, which sent heavy metals, arsenic, and other contaminants into a waterway that flows into the San Juan National Forest, occurred Wednesday. The EPA initially said one million gallons of wastewater had been released, but that figure has risen sharply. The EPA now estimates three million gallons of wastewater spilled from the mine into the Animas River. They also confirmed lead concentrations had spiked over 3,500 times historic levels just above the town of Durango. New tests show significant increases in arsenic levels, and some mercury has been detected. Durango and La Plata County have declared a state of emergency. Officials are warning residents, farmers, and outdoor enthusiasts to avoid the water. The spill occurred at Cement Creek, releasing contaminants that will eventually make their way downstream towards New Mexico and Utah in a river system that links to the Colorado River in Arizona. After waiting a day to reveal the incident, the EPA has been criticized by those who say it didn't announce the accident soon enough. EPA officials say it took time to realize the magnitude of the spill. The EPA had been working on the Gold King mine near Silverton, an area that has many abandoned mines. Scientists say it's the largest untreated mine drainage in the state, and problematic concentrations of zinc, copper, cadmium, iron, lead, manganese, and aluminum are choking off the upper Animas River's ecosystem. Reporting on how the breach occurred, Colorado Public Radio says that an EPA team used heavy equipment to dig into a dam at the Gold King mine site, hoping to install a drain pipe. But due to the large volume of water and the dam's makeup of soil and rock, it spewed zinc, iron, and contaminants into a runoff channel that leads to the nearby creek. For more news, visit `DarkMatterNews.com`. I'm Leo Ashcraft for Dark Matter News.
+This is Dark Matter News. Nuclear evacuees will be allowed soon to stay overnight in the Fukushima town. The central government will allow evacuees from Kawamata, Fukushima Prefecture, to stay overnight in their homes on a temporary basis for a three-month period starting August 31st. The plan presented at a meeting of town assembly members is a preparatory step towards allowing the evacuees to return permanently. The government will allow 1,192 people from 555 households to temporarily return to the town's Yamakiya district, which falls in the band measuring 30 to 40 kilometers from Tokyo Electric Power Company's Fukushima Number One nuclear power plant. Of 11 administrative regions in the district, one is currently designated as a residents-restricted area with access allowed for temporary visits only, while the remaining 10 are designated as areas preparing for the lifting of the government's evacuation order. This will be the first time that people will be allowed to stay overnight in a residents-restricted area, while it is the fourth case in which overnight stays will be allowed in an evacuation zone. The EPA says it has released three million gallons of contaminated water into the San Juan River. The spill, which sent heavy metals, arsenic, and other contaminants into a waterway that flows into the San Juan National Forest, occurred Wednesday. The EPA initially said one million gallons of wastewater had been released, but that figure has risen sharply. The EPA now estimates three million gallons of wastewater spilled from the mine into the Animas River. They also confirmed lead concentrations had spiked over 3,500 times historic levels just above the town of Durango. New tests show significant increases in arsenic levels, and some mercury has been detected. Durango and La Plata County have declared a state of emergency. Officials are warning residents, farmers, and outdoor enthusiasts to avoid the water. The spill occurred at Cement Creek, releasing contaminants that will eventually make their way downstream towards New Mexico and Utah in a river system that links to the Colorado River in Arizona. After waiting a day to reveal the incident, the EPA has been criticized by those who say it didn't announce the accident soon enough. EPA officials say it took time to realize the magnitude of the spill. The EPA had been working on the Gold King mine near Silverton, an area that has many abandoned mines. Scientists say it's the largest untreated mine drainage in the state, and problematic concentrations of zinc, copper, cadmium, iron, lead, manganese, and aluminum are choking off the upper Animas River's ecosystem. Reporting on how the breach occurred, Colorado Public Radio says that an EPA team used heavy equipment to dig into a dam at the Gold King mine site, hoping to install a drain pipe. But due to the large volume of water and the dam's makeup of soil and rock, it spewed zinc, iron, and contaminants into a runoff channel that leads to the nearby creek. For more news, visit `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News.
 
 [01:14:43] Art Bell:  
 So that brings on another question, and here it is: As you look back in time, Joe, when remote viewing, do you think that the magnitude of the event that you're trying to remote view has an effect on of seeing it either more clearly or not?
@@ -838,7 +838,7 @@ No, I don't. In fact, we know from the research that what generally drives more 
 Are you familiar with all the research being done into consciousness? Because it sounds like it might fit in a little bit here, as an example, in the studies that they have done at a university with these things they call eggs, which are random number generators, and they found that near large events like 9/11 is the best example probably. There is this giant spike in random number generators worldwide, becoming less random, and what you just talked about a little bit sounds like it could relate in some way to the amount of intent consciousness.
 
 [01:16:38] Joseph McMoneagle:  
-It might. I'm not personally. I'm not seeing a good definition of consciousness yet. That seems to be eluding everyone, and I think that that's absolutely needed in order to pursue any kind of you know any kind of serious discussion about it. There are so many different variations in the understanding of what consciousness represents that until we have that, you know, everybody's just kind of arguing from their own.
+It might. I'm not personally. I'm not seeing a good definition of consciousness yet. That seems to be eluding everyone, and I think that that's absolutely needed in order to pursue any kind of you know any kind of serious discussion about it. There are so many different variations in the understanding of what consciousness represents that until we have that, you know, everybody's just kind of arguing from their own street corner.
 
 [01:17:08] Art Bell:  
 I mean, maybe we've got to settle for you know, like porn. You know it when you see it. Something, I don't know.
@@ -940,7 +940,7 @@ Yeah.
 All right, we're going to step into some deep water here, more ways than one, and that is there's a gigantic fight going on in our country right now, and I guess the world. The scientists are saying we are in the middle of very, very, very serious climate change. There is no question about it. It is settled science. The opposition, mostly political, I guess, is saying nonsense. We couldn't affect the planet if we wanted to. We were not big enough to affect the planet. So, have you remote viewed this whole problem of climate change that we're going through? And if so, is it real? And what's coming? What can we expect?
 
 [01:23:03] Joseph McMoneagle:  
-I've been collecting lots of remote viewing data on it, and this is where I'll make some statements that are kind of scary. Example, we know that the water has risen a number of feet already over the last 30 or 35 years. In the next 25 years, we fully expect the water to rise another two to three feet. If that occurs and we have a high tide in conjunction with a full moon, then all of the nuclear power plants that are shoreline in America will be inundated with seawater, and we're going to have more than one Fukushima going off. And that's a significant problem.
+I've been collecting lots of remote viewing data on it, and this is where I'll make some statements that are kind of scary. As an example, we know that the water has risen a number of feet already over the last 30 or 35 years. In the next 25 years, we fully expect the water to rise another two to three feet. If that occurs and we have a high tide in conjunction with a full moon, then all of the nuclear power plants that are shoreline in America will be inundated with seawater, and we're going to have more than one Fukushima going off. And that's a significant problem.
 
 [01:23:52] Art Bell:  
 How sure? How sure are you of what you're saying?
@@ -1006,7 +1006,7 @@ That's right. That's exactly right. And then we have the what's happening to the
 So, do you actually see cities inundated as you look into the future?
 
 [01:27:40] Joseph McMoneagle:  
-Absolutely, Florida's in. I think Florida's already in trouble, and it will get only worse. And certainly, the coastal areas, in particular, the vacation areas along the coastal areas of North Carolina and Virginia, places where they build lots of multi-million-dollar beach homes. I think in the next 25 years, you can kiss all those homes goodbye. And if we don't change the structure of insurance for those homes, then we will be paying the taxpayer will be paying into huge amounts of money to replace those homes about every five years, which is ridiculous.
+Absolutely, Florida's in. I think Florida's already in trouble, and it will get only worse. And certainly, the coastal areas, in particular, the vacation areas along the coastal areas of North Carolina and Virginia and places where they build lots of multi-million-dollar beach homes. I think in the next 25 years, you can kiss all those homes goodbye. And if we don't change the structure of insurance for those homes, then we will be paying the taxpayer will be paying into huge amounts of money to replace those homes about every five years, which is ridiculous.
 
 [01:28:22] Art Bell:  
 Until they go broke.
@@ -1114,7 +1114,7 @@ They have to operate by their gut.
 I've got it. I've got to go to the phones. If I don't do that, they'll scalp me. I could do two more shows on the stuff we've got to talk about, Joe. You're on the air with Joe.
 
 [01:40:28] Caller 1:  
-Hey, can you hear?
+Hey, can you hear me?
 
 [01:40:29] Art Bell:  
 I hear you.
@@ -1204,10 +1204,10 @@ Oh,
 The fact that there's life on other planets, I think, is a foregone conclusion. Anyone who looks out at the stars and says there's no possibility needs to have their head examined.
 
 [01:44:19] Art Bell:  
-That said,
+That said, what specifically?
 
 [01:44:20] Joseph McMoneagle:  
-Yes, specifically life on other planets. Now, the difficulty is whether or not they have the capacity to visit us, and I think that that's quite possible. I think that there probably are what I call star jumpers that jump from star to star, and they do so almost instantaneously. And by virtue of that, that makes them time travelers, which opens up a whole raft of common beings that they can contact or interact with. I think that we're moving in that direction, and that's it. Probably is not going to happen in my lifetime or my son's lifetime, but at some point in the next 50 years to 75 years, I think we're going to figure out how to do that as well.
+Yes, there's definitely life on other planets. Now, the difficulty is whether or not they have the capacity to visit us, and I think that that's quite possible. I think that there probably are what I call star jumpers that jump from star to star, and they do so almost instantaneously. And by virtue of that, that makes them time travelers, which opens up a whole raft of common beings that they can contact or interact with. I think that we're moving in that direction, and that's it. Probably is not going to happen in my lifetime or my son's lifetime, but at some point in the next 50 years to 75 years, I think we're going to figure out how to do that as well.
 
 [01:45:14] Art Bell:  
 Okay, well, it's irresistible. Do you know anything about the nature of this life? In other words, we always talk about intelligent life. Are you looking at slugs crawling across some planet, or are you talking about intelligent life?
@@ -1243,7 +1243,7 @@ I'm sorry about that.
 You came that close. Anyway, go ahead.
 
 [01:46:36] Caller 3 (Kurt):  
-Oh my goodness. President Kennedy wanted to do away with CIA. He was tired of them. He they did wrong to him, and in that pathetic three letter agency, did when you remote viewed, did you ever like remote view to people to do certain bad acts like murder these people, or did you do the counteract and make people do bad things? CIA, we're going to shut them down one day.
+Oh my goodness. President Kennedy wanted to do away with the CIA. He was tired of them. He they did wrong to him, and in that pathetic three letter agency, did when you remote viewed, did you ever like remote view to people to do certain bad acts like murder these people, or did you do the counteract and make people do bad things? CIA, we're going to shut them down one day.
 
 [01:47:09] Art Bell:  
 I don't know about that.
@@ -1326,7 +1326,7 @@ What you're asking is really about two different things, and they're very specif
 The difficulty comes in, in the differences when someone might ask you while you're in the out of body state to tell them where something is made. If it doesn't have a label on it that says made in Mexico or something, then it will be impossible to tell. In many cases, where in the remote viewing sense, if you just start describing something on a table, and your monitor says, "Do you have any idea where that's made?" You immediately jump to the country or the place in which it was made, and you can give a pretty detailed description of the factory and how it was made. So everything in the remote viewing sense is sort of tied together, item to item. Where in the out of body state, you're pretty much fixed in space time in the place that you have settled, and you're using your out of body state in. And it's also a very difficult state to maintain, especially if you have to focus on something. I don't know if that answers much of the question, but
 
 [01:53:33] Caller 4 (Trey):  
-Oh, that definitely did, and I could just listen to you talk about the Monroe Institute. It's a whole show.
+Oh, that definitely did, and I could just listen to you talk about the Monroe Institute as a whole show.
 
 [01:53:37] Art Bell:  
 Yes, all right.
@@ -1344,7 +1344,7 @@ Appreciate it, guys. Great show.
 Thank you, caller. Is it fair, Joe, to call it soul travel? In other words, do you believe that we? Well, you obviously do that we have an immortal soul. Is that what's traveling, Joe?
 
 [01:54:01] Joseph McMoneagle:  
-Well, I would think of the immortal soul as being consciousness. I think that consciousness exists within everything, right on down to the subquantum level. And in fact, we wrote a paper. I and Professor Emeritus at Texas A and M by the name of Ron Bryan,
+Well, I would think of the immortal soul as being consciousness. I think that consciousness exists within everything, right on down to the subquantum level. And in fact, we wrote a paper. I and Professor Emeritus at Texas A&M by the name of Ron Bryan,
 
 [01:54:21] Art Bell:  
 Right?
@@ -1391,11 +1391,11 @@ Their computer was basically accessed completely inappropriately in an unauthori
 [01:57:15] Leo Ashcraft:  
 Constable Scott Mills says the best thing you can do is close your laptop after you've used it. Don't just kind of fall asleep with your laptop open and put it over to the side. He said more awareness could help. It's definitely possible that your webcam can get hacked.
 
-[01:57:29] Unknown Speaker 2:  
+[01:57:29] Unknown Speaker 2 (recording):  
 Any device that has a webcam, whether it's a laptop, a tablet, or a smartphone, make sure that it has security software on it and that it is constantly being maintained. The reason being, that's how the malware gets onto your system. That's how the hackers are able to take control remotely of your device.
 
 [01:57:46] Leo Ashcraft:  
-Toronto police said the couple reported the incident immediately after they received the pictures on July 23. Adding that an investigation is ongoing and the computer had been seized for analysis. For more news, visit `darkmatternews.com`. So Google is now part of Alphabet, a new holding company that will manage Google and all of its other products. Why is the new company called Alphabet? Google Alphabet CEO Larry Page says it's because Alphabet means a collection of letters that represent language, one of humanity's most important innovations, and is the core of how they index the Google search. But the domain name for Alphabet is abc.xyz. `Alphabet.com`, which is currently getting hammered with traffic. It seems it looks like neither Google nor Alphabet own `Alphabet.com`. BMW does. Alphabet is part of the BMW Group and a business mobility solution with a focus on fleet management and financing. Alphabet was founded in 1997, so it's unlikely that the company will give up its long-established domain name. Language takes an astonishing variety of forms across the world to such a huge extent that a long-standing debate rages around the question of whether all languages have even a single property in common. Well, there's a new candidate for the elusive title of language universal, according to a paper in this week's issue of PNAS. All languages, the author says, self-organize in such a way that related concepts stay as close together as possible within a sentence, making it easier to piece together the overall meaning. Language universals are a big deal because they shed light on heavy questions about human cognition. The most famous proponent of the idea of language universals is Noam Chomsky, who suggested a universal grammar that underlies all languages. Finding a property that occurs in every single language would suggest that some element of language is genetically predetermined, and perhaps that there is a specific brain architecture dedicated to language. We're Dark Matter News. I'm Leo Ashcraft.
+Toronto police said the couple reported the incident immediately after they received the pictures on July 23. Adding that an investigation is ongoing and the computer had been seized for analysis. For more news, visit `darkmatternews.com`. So Google is now part of Alphabet, a new holding company that will manage Google and all of its other products. Why is the new company called Alphabet? Google Alphabet CEO Larry Page says it's because Alphabet means a collection of letters that represent language, one of humanity's most important innovations, and is the core of how they index the Google search. But the domain name for Alphabet is abc.xyz. `alphabet.com`, which is currently getting hammered with traffic. It seems it looks like neither Google nor Alphabet own `alphabet.com`. BMW does. Alphabet is part of the BMW Group and a business mobility solution with a focus on fleet management and financing. Alphabet was founded in 1997, so it's unlikely that the company will give up its long-established domain name. Language takes an astonishing variety of forms across the world to such a huge extent that a long-standing debate rages around the question of whether all languages have even a single property in common. Well, there's a new candidate for the elusive title of language universal, according to a paper in this week's issue of PNAS. All languages, the author says, self-organize in such a way that related concepts stay as close together as possible within a sentence, making it easier to piece together the overall meaning. Language universals are a big deal because they shed light on heavy questions about human cognition. The most famous proponent of the idea of language universals is Noam Chomsky, who suggested a universal grammar that underlies all languages. Finding a property that occurs in every single language would suggest that some element of language is genetically predetermined, and perhaps that there is a specific brain architecture dedicated to language. We're Dark Matter News. I'm Leo Ashcraft.
 
 [01:59:57] Art Bell:  
 Let's try a anonymous line here, very quickly, you're on the air with Joe. Hi.
@@ -1419,7 +1419,7 @@ I have a question. There was a class they did with remote viewers.
 Right.
 
 [02:00:20] Caller 6 (Sid):  
-And their test to see this one thing, and it turned out was some sort of giant orb.
+And their test to see this one thing, and it turned out it was some sort of giant orb.
 
 [02:00:29] Art Bell:  
 Oh, you're losing me a little now. You're saying they were trying to remote view some giant orb?
@@ -1533,7 +1533,7 @@ First third of the pyramid was done that way. The rest was done with smaller sto
 Okay. Red Oak, Texas. You're on with Joe. Hi.
 
 [02:05:13] Caller 8:  
-Hi. Was going to ask, have y'all ever remote viewed a like another dimension, a fourth dimension, or something like that?
+Hi. I was going to ask, have y'all ever remote viewed a like another dimension, a fourth dimension, or something like that?
 
 [02:05:23] Art Bell:  
 Oh, that's actually a very good question.
@@ -1740,7 +1740,7 @@ Yeah, I'd really like to promote the Monroe Institute. I teach remote viewing he
 In other words, if they're interested, Joe, they can get hold of the Monroe Institute and they can begin following up themselves.
 
 [02:16:54] Joseph McMoneagle:  
-Yes, it's `MonroeInstitute.org`.
+Yes, it's `monroeinstitute.org`.
 
 [02:16:57] Art Bell:  
 All right. Well, that certainly is the place, my friend. Thank you so much for being here tonight, and I'm sorry we had so little time.
