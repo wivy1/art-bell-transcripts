@@ -201,7 +201,7 @@ A pleasure, Art.
 [00:20:24] Art Bell:  
 Thank you so much. Take care. That's Danuta. Five years, folks, with Pat Robertson, and that's the story that I thought we ought to get out that you needed to hear. Coming up, Richard C. Hoagland, James Collier, and we're going to be debating about whether the U.S. actually did or did not go to the moon.
 
-[00:20:59] Ross Mitchell:  
+[00:20:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:21:56] Art Bell:  
@@ -384,7 +384,7 @@ I've got to deal with it. All right, that's what I thought. Good. Stay right the
 [00:43:23] KSTP Station ID (recording):  
 At nine on AM 1500 KSTP.
 
-[00:43:45] Ross Mitchell:  
+[00:43:45] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:08] Art Bell:  
@@ -717,7 +717,7 @@ No, we're talking only six people who could. Twelve people could ever prove they
 [01:03:19] Art Bell:  
 All right, break time, you guys. Hold tight, and I'm not going to let you hold. I'm not going to let you talk. Not during the break, anyway. We'll pick it up where we left off. Did we go to the moon? What do you think? That's what we're talking about, James Collier, Richard C. Hoagland.
 
-[01:04:10] Ross Mitchell:  
+[01:04:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:04:32] Art Bell:  
@@ -1227,8 +1227,8 @@ Yes, I'd love to.
 [01:23:59] Art Bell:  
 All right, hold gentlemen. We're at the top of the hour, and again, I'm separating you, audio-wise, and we'll bring you both back after the top of the hour. This is cool. What do you think? Did we go to the moon or not? I don't know. It's obviously going to be a very, very interesting evening. So buckle in, stay right where you are. More to come from the High Desert near Dreamland. I'm Art Bell, and this is CBC.
 
-[01:25:01] Ross Mitchell:  
-Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+[01:25:01] Ross Mitchell (recording):  
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:25:23] Art Bell:  
 It is. Good morning. I'm Art Bell. For two hours, we have been debating and will continue to about whether we went to the moon or not. James Collier in New York says we never went to the moon. Richard C. Hoagland near Albuquerque says we certainly did. That's the debate. It will continue in a moment. Somebody just sent me a Science and Mechanics magazine dated January of nineteen sixty-six. It looks like says exclusive proof that the Russians faked their space walk. Four months of research uncovers new evidence from over thirty scientists. That's all I've got as the cover. All right, folks. Before we get back to it, a few things. Number one, on the website, a lot of things to do. Oh boy, there are a lot of things to do. That website is `www.artbell.com`. `www.artbell.com`. On there tonight, you will find a new picture of a chupacabra. You tell me what that thing is. God, it's weird. You will find a brand new crop circle at Alton Barnes. Very, very, very, very much like a duplicate, nearly, but not quite. At Silbury Hill, right below it. You go take a look. You let me know what you think, and don't forget the Rogue Market. Buy Art Bell stock, and the earlier you get in, the more you're going to make. All you do is click on Rogue Market, fill out their form and go buy all the Art Bell stock you can get as quick as you can get it. That is what you can be doing on the website. Coming up in the near future, by the way, tomorrow night Rio DiAngelo and a real shocker. There are more Heaven's Gate folks out there. We will discuss their philosophy and what they're going to do tomorrow night with Rio DiAngelo. He's the one that found the bodies at Heaven's Gate in Rancho Santa Fe. Maybe we'll get some real information instead of what the press said. Then Friday, Professor Michio Kaku, and he is a professor of theoretical physics at City University in New York. Monday, tentative. I hope waiting to hear. I believe James Van Praagh, September fourth, Mark Berman. Just some of what's coming here. Fine. You've got nothing to lose but the pain. Well, all right. Now here we go again. James Collier, Richard C. Hoagland, the debate. Did we or did we not go to the moon? James, are you there?
@@ -1506,7 +1506,7 @@ Okay, so let me in thirty seconds. I'm going to tell them this.
 [01:42:26] Art Bell:  
 Well, you can't. You don't have thirty seconds. You will when we come back. We're at the bottom of the hour. We spent a lot of time giving out numbers and information and stuff. All right. Right. So everybody hold tight, and we'll be right back. James Collier from New York, Richard C. Hoagland from an area near Albuquerque. Did we or did we not go to the moon? That's the question.
 
-[01:43:30] Ross Mitchell:  
+[01:43:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:56] Art Bell:  
@@ -1817,8 +1817,8 @@ Right? So you're going to spend at least a half an hour in the lower, most deadl
 [02:03:24] Art Bell:  
 All right, this is one of the big guns. I know it is, gentlemen. We're at the top of the hour. Everybody, take a good deep breath. When we come back, we will discuss one of the major contentious issues regarding whether or not we went to the moon. That is whether the astronauts and or cosmonauts would have been killed by the amount of radiation we'll pick up on that issue. It is a very important one when we come back. James Collier in New York, Richard C. Hoagland in New Mexico, near Albuquerque, near Dreamland in the Nevada desert. I'm Art Bell, and this is CBC.
 
-[02:04:20] Ross Mitchell:  
-Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+[02:04:20] Ross Mitchell (recording):  
+Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:04:50] Art Bell:  
 Well, good morning, everybody. Richard C. Hoagland and James Collier square off. Did we or did we not go to the moon? James Collier says no. Richard says yes. In a moment, we're going to be talking about the radiation and the astronauts would both have had to have gone through to get to the moon. Why should you go to my website `www.artbell.com` because there's a new chupacabra picture there. This one's going to be. I want this identified. I've never seen a creature like this. It's dead. It was hit by some, but boy, it's weird. You tell me, chupacabra or not? A new crop circle photograph that'll knock your socks off at Alton Barnes, very much like one, except not quite like one at Silbury Hill that appeared short time ago, and then of course the Rogue Market. Don't forget the rogue market. You've got to get in there now and buy Art Bell stock. The rumor is it may split soon. Then one more item: the rogue market is something you can click on, go, fill out a little form, and then buy the stock. One more item, and that is tomorrow night, Rio DiAngelo. He's the man who found the bodies at Heaven's Gate. Did you know? I bet you didn't. There's more Heaven's Gate people out there. Tomorrow night you're going to learn what their real philosophy is, Rio DiAngelo, because we've got time in radio to do that kind of thing. In a moment, Richard C. Hoagland, James Collier, back.
@@ -2045,8 +2045,8 @@ No, sir. I know Rene personally. I met him. I vetted his book, and I know where 
 [02:22:58] Art Bell:  
 All right, gentlemen, hold it right there. Bottom of the hour, we're going to break, and we'll be right back and see what other big guns await examination. The moon. Did we go?
 
-[02:24:16] Ross Mitchell:  
-Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+[02:24:16] Ross Mitchell (recording):  
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [02:24:35] Art Bell:  
 Now here again, Art Bell. Well, what do you think? Did we go to the moon? James Collier says, uh-uh. Astronauts, cosmonauts would have died. Radiation would have killed them. Richard Hoagland says, "No, they had drugs, and besides, there was cancer." We'll find out if there's any more big guns up ahead. All right, back now to my guests, James Collier in New York, and Richard C. Hoagland in New Mexico, and this fact: if we didn't go to the moon, says Harry near Albuquerque, then the Russians would have exposed it. After all, we were in a race to the moon with them at the time, and certainly the Russians were no dummies. Unless you want to contend that it was a fake gap, and both sides were trying to come up with best fake pictures, which I presume, Mr. Collier, is what you believe occurred. Right,
@@ -2309,8 +2309,8 @@ It's bad footage.
 [02:45:35] Art Bell:  
 All right, hold it there. We're at the top of the hour, and we'll be back. To get a copy of this program, you can call 1-800-917-4278. Obviously, it's going to be a five hour show. That's 1-800-917-4278. Operators are you know standing around and waiting. We'll be right back.
 
-[02:46:53] Ross Mitchell:  
-Of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+[02:46:53] Ross Mitchell (recording):  
+West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:47:13] Art Bell:  
 Was it Capricorn One? All done in a studio somewhere, or did we really go to the moon? James Collier in New York says we didn't go. Richard C. Hoagland in New Mexico says, "Oh yes, we did." In a moment, I think I've got a pretty good question. Back now to James Collier in New York and Richard C. Hoagland in New Mexico. James, I have one quick question for you, and then I'll let the two of you proceed with more big guns. Right. All those years of space shots, including even the more recent years, but particularly during the moonshots, when those great big giant Saturn fives thundered the Earth for miles and miles around at the Cape and lifted off into the sky and seemed to go into space. If they didn't go where they, you know, you're arguing they didn't go, then where did they go?
@@ -2549,7 +2549,7 @@ I know, but I got photos of that. They're wired. I show it in the video. I show 
 [03:05:30] Art Bell:  
 All right, let Richard consider that, if you would please. We're at the bottom of the hour, and we'll come back and do the stretch run. Very, very, very interesting. If you would like to get a copy of this program, and I can imagine you might want that, you can get one by calling 1-800-917-4278. That applies to any show we do with a guest here. 1-800-917-4278 from an area near Dreamland, this is Coast to Coast AM.
 
-[03:06:37] Ross Mitchell:  
+[03:06:37] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [03:07:02] Art Bell:  
