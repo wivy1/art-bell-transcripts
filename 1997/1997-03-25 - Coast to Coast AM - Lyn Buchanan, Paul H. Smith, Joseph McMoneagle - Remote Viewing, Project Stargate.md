@@ -608,7 +608,10 @@ Yeah, I I'm actually a Mormon, and some people ask, well, has this affected your
 You know. It's eerie listening to the three of you agree like this. All right,
 
 [01:14:07] Unknown Speaker 7:  
-It happens so seldom. Remote viewers do agree now and then.
+It happens so seldom.
+
+[01:14:10] Lyn Buchanan:  
+Remote viewers do agree now and then.
 
 [01:14:12] Art Bell:  
 Does anybody know why it was called Operation Stargate in the first place. I've always wondered.
@@ -1213,7 +1216,7 @@ Back now to Lyn Buchanan. It is your hour with him. Whatever questions you might
 [02:16:41] Lyn Buchanan:  
 The answer is yes. However, let me say that that type of work is sometimes achieved much more easily by some other disciplines.
 
-[02:16:59] Unknown Speaker 12:  
+[02:16:59] Lyn Buchanan:  
 I've
 
 [02:17:00] Art Bell:  
@@ -1545,7 +1548,7 @@ Yes. There are some things that people always ask about. You know, have you remo
 [02:41:18] Art Bell:  
 Personally, I think there'd be a lot more joy in remote viewing Marilyn Monroe's life. Right.
 
-[02:41:23] Unknown Speaker 13:  
+[02:41:23] Unknown Speaker 12:  
 Wildcard.
 
 [02:41:25] Lyn Buchanan:  
@@ -1593,7 +1596,7 @@ Damn! I hate that. I, you know, even though you feel the results will be differe
 [02:43:55] Lyn Buchanan:  
 It is to me too. In fact, one of the questions that I have on that subdirectory of your page, someone asked me about it, and I said that if it shows up on the internet, then these what's called open source intelligence gatherers-they gather intelligence from newspapers, magazines, the internet, and so on. They have search engines, and if I speak about this on the internet, I know that by the next morning, if I have said the word "Hussein," Arab country stuff like this, then that winds up in an intelligence database in a foreign country.
 
-[02:44:43] Unknown Speaker 14:  
+[02:44:43] Unknown Speaker 13:  
 Really?
 
 [02:44:44] Lyn Buchanan:  
