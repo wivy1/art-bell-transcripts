@@ -14,7 +14,7 @@ Okay, so again, open lines, anything goes. Okay, anything doesn't matter. I just
 
 Now, if you want to sound commanding and good, you can call in on Skype. This is the full boogie description tonight. If you have a, you know, a phone, an iPhone or Android or whatever it is you've got, pad whatever, you download Skype. It's free, right? You go to your store, whatever, and Skype. It's free. And once you get Skype installed, then install us, and you do that by going to add a contact. And at that point, you enter, if you're in North America, Canada, America, MITD51. That's as in Midnight in the Desert, M I T D. Just the letters M-I-T-D 51. And then we'll be in your contact list, and you can punch us up and dial us instantly, and sound really really good if you're you know on a phone. Don't use speaker phones. That is a big no-no. Also remember to turn down your device prior to speaking on the air. Once you can hear my voice, once or music or whatever, then you'll know you're going to get on. So hang on, don't hang up. And if you can't get through, keep trying. If at first you don't succeed, dial again. Now the same goes for international callers. Anybody outside the U.S. and Canada, can call us at MITD55. So in Skype, you put in MITD55.
 
-All right, a little bit of news, and that's all there is. A little bit of news. As you know, by my reference to sogginess at the beginning of the program, it's been pretty darn bad in places out west here, up to six feet deep. Mud. Can you imagine that mud up and in cars, roiling rivers of mud, going into homes, causing terrible problems, closing I-5. Oh, it's a mess. And they say this year is going to be a real mess. You know, all year long. El Niño is a coming, and I guess this is just sort of a I don't know, a little preview. Turkey appears to have shot down a drone that flew into its airspace on Friday. Now they have every right to shoot the thing down, but nobody admits to owning it. The- we say it's not ours, and it didn't really look like one of ours to be honest. The Russians say nope, not theirs. Wonder if it could be an Iranian knockoff. Anyway, it's shot down, and it's a mess. From the Anomalous- Anomalist, rather, dot com, the Browns of Missouri claim their house across the street from one of the oldest cemeteries in the entire state is full of restless spirits, and they've got the creepy evidence to prove it. Kind of, they've dug up so many strange artifacts, including medical tools, human bones, that their cellar has become a virtual museum. Not surprisingly, then we hear their ghostly visitors are not willing to leave. They'd be fun to interview, wouldn't they? And then the Anomalist, for some reason, has a story about somebody who claims they were kidnapped by reptilian aliens and taken to the moon for sex. That's right. Not just once, but repeatedly taken to the moon for sex. And you have to wonder, as they do, why the reptilians could not manage a more efficient way to conduct their nefarious, awful business than to pick somebody up and take them all the way to the moon for sex. I know all the old lines about I love you like the moon, the stars, so forth and so- And by the way, she is a former U.S. Air Force radar tracker that claims this raped again and again by the reptilians on the moon, and then brought back to Earth. Got to figure. If you follow me at ArtBell51, that's my Twitter address. If you follow me there. If you don't follow me, why don't you follow me? Because if I put Periscope up later in the show, if I get in a really good mood, and I put up Periscope, you will then have the chance to watch the back of my head as I do the talk show. It's excitement you can't beat for a Friday night. Let me tell you. Bell 51, that's me at Twitter. Follow away. I don't, you know, I will not jam up your phone with useless stuff.
+All right, a little bit of news, and that's all there is. A little bit of news. As you know, by my reference to sogginess at the beginning of the program, it's been pretty darn bad in places out west here, up to six feet deep. Mud. Can you imagine that mud up and in cars, roiling rivers of mud, going into homes, causing terrible problems, closing I-5. Oh, it's a mess. And they say this year is going to be a real mess. You know, all year long. El Niño is a coming, and I guess this is just sort of a I don't know, a little preview. Turkey appears to have shot down a drone that flew into its airspace on Friday. Now they have every right to shoot the thing down, but nobody admits to owning it. The- we say it's not ours, and it didn't really look like one of ours to be honest. The Russians say nope, not theirs. Wonder if it could be an Iranian knockoff. Anyway, it's shot down, and it's a mess. From the Anomalous- Anomalist, rather, dot com, the Browns of Missouri claim their house across the street from one of the oldest cemeteries in the entire state is full of restless spirits, and they've got the creepy evidence to prove it. Kind of, they've dug up so many strange artifacts, including medical tools, human bones, that their cellar has become a virtual museum. Not surprisingly, then we hear their ghostly visitors are not willing to leave. They'd be fun to interview, wouldn't they? And then the Anomalist, for some reason, has a story about somebody who claims they were kidnapped by reptilian aliens and taken to the moon for sex. That's right. Not just once, but repeatedly taken to the moon for sex. And you have to wonder, as they do, why the reptilians could not manage a more efficient way to conduct their nefarious, awful business than to pick somebody up and take them all the way to the moon for sex. I know all the old lines about I love you like the moon, the stars, so forth and so- And by the way, she is a former U.S. Air Force radar tracker that claims this raped again and again by the reptilians on the moon, and then brought back to Earth. Got to figure. If you follow me at ArtBell51, that's my Twitter address. If you follow me there. If you don't follow me, why don't you follow me? Because if I put Periscope up later in the show, if I get in a really good mood, and I put up Periscope, you will then have the chance to watch the back of my head as I do the talk show. It's excitement you can't beat for a Friday night. Let me tell you. ArtBell51, that's me at Twitter. Follow away. I don't, you know, I will not jam up your phone with useless stuff.
 
 Regarding the chilling message that I played last night, remember that the coded message, it was chilling too. I said it came from a SAC frequency, and sure enough, it did. I got this anonymous response today from somebody who obviously knows what it was, and it reads: "Dear Art, very nice EAM or emergency action message you played for us last night. If it had been an actual emergency, we would not have seen the sun today, nor drank coffee above ground. The EAMs are uncommon, but other instances have been recorded that follow the same format as the ones you played. The phone tones at the end, number sign and nine, were unique. EAMs best received upper sideband 40.724 megahertz, 6.739 megahertz, 8.992 megahertz, and 11.175 megahertz." That's where we got that one, or that's where somebody on Reddit got that one. Boy. It is chilling to listen to too. I mean, if it was the real thing, you know, all-out nuclear, whatever. That's what that's kind of thing that you would hear, just exactly like that. So it's we caught a pretty rare one actually. All right, so that's kind of the story for tonight. Again, all the phone lines are now full. Everything is going full tilt boogie already. So I have no idea what awaits. But on open lines nights, I just try to have fun. So anything you've got that's good, you're going to want to phone in. You've got the numbers, so let's rock, shall we? Friday night, open lines, anything goes. Bring it on. I think I'm ready. I'm Art Bell, and this is Midnight in the Desert.
 
@@ -109,7 +109,7 @@ How? There you go. Is this better?
 It is. Yes, thank you.
 
 [00:18:36] Caller 2 (Corey):  
-I remember many years ago you had a pilot that was flying over Area 51 that was live on your show, and all of a sudden the pilot cut out. Do you remember or do you anything about that? What happened to that pilot?
+I remember many years ago you had a pilot that was flying over Area 51 that was live on your show, and all of a sudden the pilot cut out. Do you remember or did you hear anything about that? What happened to that pilot?
 
 [00:18:49] Art Bell:  
 Well, I presume he's dead. I mean, what would you think would happen if you fly an airplane into areas where they kill you just for walking past a sign? You're gonna be dead.
@@ -979,7 +979,7 @@ Superpowers.
 Yes, superpower.
 
 [01:03:02] Caller 16 (Artie):  
-Well, no, nothing, nothing out the ordinary. You know what I mean? I could hold a drink, and I could hold a smoke. Is that a superpower?
+Well, no, nothing, nothing out of the ordinary. You know what I mean? I could hold a drink, and I could hold a smoke. Is that a superpower?
 
 [01:03:11] Art Bell:  
 Well, it depends on how you look at it, I guess. I love your accent.
@@ -1171,7 +1171,7 @@ Hey, what's up?
 You.
 
 [01:12:51] Caller 19:  
-Yeah, I am. Oh, sorry, you kind of caught me off guard. I have a quick question. Since you're always talking about like the radio stations and all that, how you affiliate-
+Yeah, I am. Oh, sorry, you kind of caught me off guard. I have a quick question. Since you're always talking about like the radio stations and all that, how you get an affiliate-
 
 [01:13:00] Art Bell:  
 Sure.
@@ -1309,7 +1309,7 @@ You would see 0.0018% of the whole entire library.
 Wow!
 
 [01:20:48] Caller 21 (Mario):  
-So this is where it becomes even more spooky and interesting. The library is searchable, and if I'd love to talk to you a little bit more about. I don't have any sponsorship or anything like that. I just found it to be a mind-blowing experience. So, yeah, just wondering if you'd like to know a little bit more about it.
+So this is where it becomes even more spooky and interesting. The library is searchable, and if I'd love to talk to you a little bit more about it. I don't have any sponsorship or anything like that. I just found it to be a mind-blowing experience. So, yeah, just wondering if you'd like to know a little bit more about it.
 
 [01:21:06] Art Bell:  
 Well, I'll find out more about it. How's that?
@@ -1993,7 +1993,7 @@ She did.
 All right. Thank you very much for the call. I don't know about that. I mean, I've got two people on the line telling me the same thing. Total of four people witnessing it, just rising and falling. After supposed death, right? In the casket, right? That doesn't seem to me to be a reaction that computes. Whew! Wow. Gardnerville, hi. On my superpower line, you are on the air.
 
 [01:51:32] Caller 28:  
-Hi. Yeah, Art. I had a couple times. I had traveled with another person, but with our eyes were closed. One time, I was at this meeting, a spiritual meeting. They said, "Close your eyes, see what you see, hear what you hear." And so I did, and I saw this group of men sitting in a circle. And they said, "Oh my God, where have you been? I haven't seen you in a long time." And I could see it perfectly clear. My eyes were closed, and they said, "Just remember, all is one. All is one." So I went home. Friend called. He said he was coming over. He had something to tell me. And when he got there, he said he was laying at home, and he saw there was six men in the circle. He heard them say, "All is one." He saw the same thing I did, and I had proof because at the meeting they told us to write down what we and write down what we. So and he saw it, he heard it. So then we thought, well, I wonder if we could do this at will.
+Hi. Yeah, Art. I had a couple times. I had traveled with another person, but with our eyes were closed. One time, I was at this meeting, a spiritual meeting. They said, "Close your eyes, see what you see, hear what you hear." And so I did, and I saw this group of men sitting in a circle. And they said, "Oh my God, where have you been? I haven't seen you in a long time." And I could see it perfectly clear. My eyes were closed, and they said, "Just remember, all is one. All is one." So I went home. Friend called. He said he was coming over. He had something to tell me. And when he got there, he said he was laying at home, and he saw there was six men in the circle. He heard them say, "All is one." He saw the same thing I did, and I had proof because at the meeting they told us to write down what we saw and write down what we heard. And he saw it, he heard it. So then we thought, well, I wonder if we could do this at will.
 
 [01:52:38] Art Bell:  
 Yes.
@@ -2065,7 +2065,7 @@ Fair enough. Just thought I'd ask. Hello to BellGab.
 All right. Yes. Hello to BellGab. Let's see. Hello there. You're on the air. On my superpower line.
 
 [01:56:04] Caller 30 (Rob):  
-Hey, Art. This Rob somewhere in Texas. How you doing?
+Hey, Art. This is Rob somewhere in Texas. How you doing?
 
 [01:56:07] Art Bell:  
 Doing well, sir.
@@ -2389,7 +2389,7 @@ Well, also, when I was in kindergarten, I was eating with utensils. You know, of
 Now you mentioned this is in kindergarten, is that right?
 
 [02:11:45] Caller 33:  
-Yes, in kindergarten, and I was in kindergarten, and I ended up breaking several utensils and getting huge trouble. And my mom had to buy utensils to this. Yeah, and then she told me never, ever, ever do that again. So I have not been able to do that since then.
+Yes, in kindergarten, and I was in kindergarten, and I ended up breaking several utensils and getting in huge trouble. And my mom had to buy utensils to this. Yeah, and then she told me never, ever, ever do that again. So I have not been able to do that since then.
 
 [02:12:03] Art Bell:  
 Well, you know what? You should give it a try as an adult.
