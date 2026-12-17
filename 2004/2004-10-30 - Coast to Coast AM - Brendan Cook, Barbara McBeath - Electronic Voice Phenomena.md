@@ -404,7 +404,7 @@ The first thing I thought, I felt two hands. I felt the fingers and the thumbs o
 And you knew it was not your partner.
 
 [00:32:16] Caller 10:  
-Yeah, it woke me up. The first thing I thought, I said, " oh, somebody's in my truck." Yeah, And I couldn't move. I couldn't move my arms or my legs, and I just started screaming. And it finally let me go. And as I got to thinking about it was like somebody was holding me down, not letting me go nowhere. Like maybe it was my guardian angel. I don't know.
+Yeah, it woke me up. The first thing I thought, I said, " oh, somebody's in my truck." Yeah, And I couldn't move. I couldn't move my arms or my legs, and I just started screaming. And it finally let me go. And as I got to thinking about it, it was like somebody was holding me down, not letting me go nowhere. Like maybe it was my guardian angel. I don't know.
 
 [00:32:40] Art Bell:  
 Now, were you by yourself in the truck, or did you have a partner who was driving at the time?
@@ -1136,13 +1136,13 @@ It's acting weird.
 Wow. Are you alone? Are you alone? Well, there's nothing. You know, that's absolutely clear. While there are some of them that are perhaps difficult to understand, there's nothing hard to understand about that. That voice asks, "Are you alone?" Now, is it your impression, Brendan, that that was addressed to you?
 
 [01:12:17] Brendan Cook:  
-Yeah, yeah, I would think so. But I think that's mainly just because I was there and I know, you know, how it was set up in the context of how it happened. I would think that it was directed towards me, but at the same time, it may have been, you know, like some of these other EVP recordings where it has absolutely nothing to do with what we're doing at the time.
+Yeah, yeah, I would think so. But I think that's mainly just because I was there and I know, you know, how it was set up in the context of how it happened. I would think that it was directed towards me, but at the same time, it may have been, you know, like some of these other EVP recordings where it has absolutely nothing to do with what we were doing at the time.
 
 [01:12:39] Art Bell:  
 Such a clear voice, obviously feminine. No chance. It was Barbara, right?
 
 [01:12:45] Barbara McBeath:  
-Not my voice, and it's not Jenny's voice, and we were the only two females in the Brewery Lodge that night.
+It's not my voice, and it's not Jenny's voice, and we were the only two females in the Brewery Lodge that night.
 
 [01:12:53] Art Bell:  
 All right, listen closely one more time, folks. Here it is. Now listen closely. The " Are you alone?" Part is coming out of nowhere.
@@ -1372,7 +1372,7 @@ Nah. Would you now? You'll find me up around twenty-eight Megs if conditions All
 Yep.
 
 [01:31:41] Art Bell:  
-Here we go to. How many different prisons have you been to?
+Here we go to a prison. How many different prisons have you been to?
 
 [01:31:44] Brendan Cook:  
 We've done three, no, four. Four prisons.
@@ -1483,7 +1483,7 @@ Yeah, I'm with you. All right. Now listen, everybody. Listen to this again. And 
 He probably did what they deserved. Probably gave what they deserved.
 
 [01:37:57] Art Bell:  
-That is exactly what it sounds like to me. Now, is that the idea implanted in my mind or not? I don't know. Some of them are so unambiguous that it's clearly what's being said, and other times we've had little arguments. What it is, I'm sure that sitting around the table reviewing these tapes, when you do get one of these, it's how long in sitting there playing it again and again, trying to decide what really is being said.
+That is exactly what it sounds like to me. Now, is that the idea implanted in my mind or not? I don't know. Some of them are so unambiguous that it's clearly what's being said, and other times we've had little arguments about what it is. I'm sure that sitting around the table reviewing these tapes, when you do get one of these, it's how long in sitting there playing it again and again, trying to decide what really is being said.
 
 [01:38:31] Brendan Cook:  
 You know, some are really quick. I mean, some we can come up with an answer within you know two minutes of hearing it. I mean, especially this they sat back to back one. I think all of us pretty much heard the same thing. One person I think heard we sat back to back, but I mean the majority of it was sat back to back that we heard.
@@ -1612,7 +1612,7 @@ I want to say Pius Pope Pius, but I think that's wrong, actually.
 So this has all been going on that long without a very, as we mentioned, very serious university level funded investigation. It's high time it was done. I think so. And I guess I wasn't kidding, hon. I think the movie Hollywood may force something like this. What do you think?
 
 [01:46:16] Barbara McBeath:  
-Well, let's hope so, because of course you know the thing that I have noticed with the EVPs that we've recorded compared a lot of other, you know, investigators or very quickly, is I think that the quality that we get is superior for some reason.
+Well, let's hope so, because of course you know the thing that I have noticed with the EVPs that we've recorded compared to a lot of other, you know, investigators or very quickly, is I think that the quality that we get is superior for some reason.
 
 [01:46:43] Art Bell:  
 I do too. We'll be right back.
@@ -1888,7 +1888,7 @@ And Brendan responds that he still got it because he makes backups of all of the
 All right. Here we go.
 
 [02:04:56] Brendan Cook (recording):  
-I still got it. I make backups of all of them?
+I still got it. Do I make backups of all of them?
 
 [02:05:02] Unknown Speaker 1 (recording):  
 I have to go now. I have to go now. I have to go now.
@@ -1903,7 +1903,7 @@ That's correct. I really don't think that they have a concept of time. I mean, a
 All right. Here it is. Here it is again, folks.
 
 [02:06:24] Brendan Cook (recording):  
-I still got it. I make backups of all of them.
+I still got it. Do I make backups of all of them?
 
 [02:06:42] Art Bell:  
 So troubling. That is so troubling. I have to go now. I'm dead. Have you all ever had any other references to time or the passage of time, or anything that that would give us an idea that they feel a sense of time or a lack of it, a complete lack of it?
@@ -2203,7 +2203,7 @@ Yes, correct.
 That's easy. `Ghostpix.com`. Now, if somebody like the lady that we just heard is having is being haunted, and they need your help, are there ways on the website? I would presume for people to contact you for help.
 
 [02:25:32] Brendan Cook:  
-Oh yeah, yeah. You can go on there and actually individually email each member of the site. You can also send a collective email to just the webmaster, and then from there gets forwarded to every other member of the site.
+Oh yeah, yeah. You can go on there and actually individually email each member of the site. You can also send a collective email to just the webmaster, and then from there it gets forwarded to every other member of the site.
 
 [02:25:47] Art Bell:  
 Also, how many pleas for help do you get? I mean, do you get calls from people in Missouri or something saying, "Look, we're haunted. We'll pay your plane fare. Get out here and help us."
@@ -2389,7 +2389,7 @@ Yeah, there really isn't one.
 Right. Listen again, folks. This is a good or a bad one, depending on your point of view.
 
 [02:37:27] Barbara McBeath (recording):  
-Can you tell me who you are? My name Barbara and this is Brendan.
+Can you tell me who you are? My name is Barbara and this is Brendan.
 
 [02:37:36] Brendan Cook (recording):  
 How old are you?
@@ -2407,7 +2407,7 @@ Huh? I, you know, I guess it's a good thing you can't hear these in real time, h
 I don't know. If anything, if we heard them in real time, we may stay longer just because we know there is something there.
 
 [02:38:31] Art Bell:  
-Yeah, maybe me, I'd run. Here we go. Oh. Yeah, please run. A woman's voice, no question about it. Please run. You can hear it's outside too. Listen. You know, the other thing is, there are people say, "Well, you're picking up part of a TV or radio broadcast somehow or another." You know, obviously, that's not part of any TV or radio broadcast. That's just somebody saying something.
+Yeah, maybe me, I'd run. Here we go. Oh. Yeah, please run. A woman's voice, no question about it. Please run. You can hear it's outside too. Listen. You know, the other thing is, there are people who say, "Well, you're picking up part of a TV or radio broadcast somehow or another." You know, obviously, that's not part of any TV or radio broadcast. That's just somebody saying something.
 
 [02:39:19] Barbara McBeath:  
 Oh yeah, radio sounds exactly like radio.
