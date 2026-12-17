@@ -246,211 +246,211 @@ Thank you.
 [00:10:03] Art Bell:  
 Take care. Indeed, rainy. Wildcard line, you're on the air. Hi.
 
-[00:10:09] Caller 4:  
+[00:10:09] Caller 4 (Ten):  
 KQMS, Redding, California.
 
 [00:10:10] Art Bell:  
 Oh, here she is. Oh my! You've made it in early. Early and frequently of late. It's nice to be hearing your cheery little voice again.
 
-[00:10:18] Caller 4:  
+[00:10:18] Caller 4 (Ten):  
 It is. Well, I think cats meditate. Do you think cats meditate?
 
 [00:10:27] Art Bell:  
 How the hell would I know?
 
-[00:10:30] Caller 4:  
+[00:10:30] Caller 4 (Ten):  
 Listen. You know, there and they're in that alpha state. You know.
 
 [00:10:33] Art Bell:  
 Well, there, no, and now cats clearly see things that we don't see.
 
-[00:10:39] Caller 4:  
+[00:10:39] Caller 4 (Ten):  
 I know.
 
 [00:10:40] Art Bell:  
 Now, stupid humans look at that and they say, "What the hell's a matter with that cat?" Look at it. Well, it's probably seeing something that we just can't see. That's what I think.
 
-[00:10:51] Caller 4:  
+[00:10:51] Caller 4 (Ten):  
 Well, I think they meditate.
 
 [00:10:53] Art Bell:  
 I might even. I thought they even see rods. You know. You know what rods?
 
-[00:10:57] Caller 4:  
+[00:10:57] Caller 4 (Ten):  
 Yeah, those that rod thing. I always wondered about that.
 
 [00:11:00] Art Bell:  
 Don't you think that's possible?
 
-[00:11:01] Caller 4:  
+[00:11:01] Caller 4 (Ten):  
 I think it's possible that they want to see things and they just get tired of not seeing anything. They just pounce on it.
 
 [00:11:06] Art Bell:  
 And so they make them up.
 
-[00:11:08] Caller 4:  
+[00:11:08] Caller 4 (Ten):  
 Yeah, like my feet when I don't want them to pounce on them.
 
 [00:11:12] Art Bell:  
 Yeah, I wonder why they do that.
 
-[00:11:13] Caller 4:  
+[00:11:13] Caller 4 (Ten):  
 To irritate you. Cats communicate with us on a certain level, you know.
 
 [00:11:19] Art Bell:  
 No, a foot under a cover is not like a foot. It's not the same thing as a foot at all. It's a mystery object that appears to be moving under the covers.
 
-[00:11:31] Caller 4:  
+[00:11:31] Caller 4 (Ten):  
 I agree, and they don't know what it is. By the way, I have special powers. As you recall, I am a goddess.
 
 [00:11:39] Art Bell:  
 I know. Oh, I'll ask you about that in a moment. But first, let me read this to you in case you missed it earlier.
 
-[00:11:44] Caller 4:  
+[00:11:44] Caller 4 (Ten):  
 Okay.
 
 [00:11:44] Art Bell:  
 When a cat, since you brought up cats, right? When a cat is dropped, it always lands on its feet. When toast is dropped, it always lands on the butter side down. So John Carter of Northridge, California, sent me this. He said, "I propose to strap buttered toast to the back of a cat, with the butter facing up. The two obviously will hover in midair, spinning inches above the ground. With a giant buttered toast cat array, a high-speed monorail could easily link Los Angeles and Las Vegas."
 
-[00:12:20] Caller 4:  
+[00:12:20] Caller 4 (Ten):  
 Yeah, it's like instead of a Levitron, it's a Catatron.
 
 [00:12:26] Art Bell:  
 Somehow, I picture these miles and miles of cats meowing with buttered bread strapped to them.
 
-[00:12:33] Caller 4:  
+[00:12:33] Caller 4 (Ten):  
 Yeah, the PETA people would really hate that.
 
 [00:12:38] Art Bell:  
 Yeah, every train a new cruelty.
 
-[00:12:40] Caller 4:  
+[00:12:40] Caller 4 (Ten):  
 Yeah, they'd be protesting everywhere. Raa, raa! You're silly.
 
 [00:12:46] Art Bell:  
 I don't.
 
-[00:12:47] Caller 4:  
+[00:12:47] Caller 4 (Ten):  
 You are definitely silly.
 
 [00:12:49] Art Bell:  
 Well, well.
 
-[00:12:51] Caller 4:  
+[00:12:51] Caller 4 (Ten):  
 Are you gonna ask me about being a goddess?
 
 [00:12:53] Art Bell:  
 Yep.
 
-[00:12:53] Caller 4:  
+[00:12:53] Caller 4 (Ten):  
 Okay, ask.
 
 [00:12:54] Art Bell:  
 Well, what kind of goddess are you?
 
-[00:12:56] Caller 4:  
+[00:12:56] Caller 4 (Ten):  
 I'm a fertility goddess.
 
 [00:12:59] Art Bell:  
 I should have figured a fertility goddess. And what does a
 
-[00:13:02] Caller 4:  
-You're so easy?
+[00:13:02] Caller 4 (Ten):  
+You're so easy.
 
 [00:13:03] Art Bell:  
 What does a fertility goddess? No, I shouldn't be asking this.
 
-[00:13:08] Caller 4:  
+[00:13:08] Caller 4 (Ten):  
 Go ahead, ask. Ask away.
 
 [00:13:10] Art Bell:  
 Oh, what the hell? What does a fertility goddess do in the normal course of a goddess's daily duties?
 
-[00:13:17] Caller 4:  
+[00:13:17] Caller 4 (Ten):  
 Day, well,
 
 [00:13:18] Art Bell:  
 And day and night.
 
-[00:13:20] Caller 4:  
+[00:13:20] Caller 4 (Ten):  
 First, I open my email and answer all my prayers that have been sent to me. Well, then I cause crops to grow.
 
 [00:13:29] Art Bell:  
-You cause crops to grow.
+You cause crops to grow?
 
-[00:13:30] Caller 4:  
+[00:13:30] Caller 4 (Ten):  
 Yes.
 
 [00:13:31] Art Bell:  
 Ooh.
 
-[00:13:32] Caller 4:  
+[00:13:32] Caller 4 (Ten):  
 I also punish people who've been bad with drought.
 
 [00:13:38] Art Bell:  
 Oh. That's bad. So you stand in judgment of people.
 
-[00:13:43] Caller 4:  
+[00:13:43] Caller 4 (Ten):  
 Yes, I do. That's heavy, huh?
 
 [00:13:48] Art Bell:  
 Yeah, it's pretty heavy responsibility.
 
-[00:13:49] Caller 4:  
+[00:13:49] Caller 4 (Ten):  
 I know. That's why I meditate a lot. I have a very stressful day. Then, of course, I take over the question of mammalian fertility.
 
 [00:13:59] Art Bell:  
 Really?
 
-[00:14:00] Caller 4:  
+[00:14:00] Caller 4 (Ten):  
 Yeah, I get lots of prayers over that.
 
 [00:14:04] Art Bell:  
 Can you make a young man who is not fertile fertile?
 
-[00:14:08] Caller 4:  
+[00:14:08] Caller 4 (Ten):  
 Of course.
 
 [00:14:11] Art Bell:  
 Really? And a young woman who is not fertile fertile?
 
-[00:14:14] Caller 4:  
+[00:14:14] Caller 4 (Ten):  
 Of course, that's my job. I also do.
 
 [00:14:20] Art Bell:  
 Do you ever remove fertility from the unworthy?
 
-[00:14:24] Caller 4:  
+[00:14:24] Caller 4 (Ten):  
 There are people who should never, ever have children.
 
 [00:14:28] Art Bell:  
 Well, that's what I was asking.
 
-[00:14:29] Caller 4:  
+[00:14:29] Caller 4 (Ten):  
 Yeah, well.
 
 [00:14:30] Art Bell:  
 As a goddess,
 
-[00:14:31] Caller 4:  
+[00:14:31] Caller 4 (Ten):  
 That's right. And I get lots of prayers about children.
 
 [00:14:36] Art Bell:  
 How do you do that, by the way, as a goddess? You just sort of close your eyes, squinch them together, and say, "Squeeze that tube shut."
 
-[00:14:44] Caller 4:  
+[00:14:44] Caller 4 (Ten):  
 No, I actually, what I'll do is I'll give her a case of acne, and then he doesn't like her.
 
 [00:14:53] Art Bell:  
 That's just as it. You are so bad.
 
-[00:14:57] Caller 4:  
+[00:14:57] Caller 4 (Ten):  
 You're bad. You're worse than I am. But you are the best thing in radio.
 
 [00:15:01] Art Bell:  
 All right. Well, thanks for the call.
 
-[00:15:03] Caller 4:  
+[00:15:03] Caller 4 (Ten):  
 Love you.
 
 [00:15:03] Art Bell:  
