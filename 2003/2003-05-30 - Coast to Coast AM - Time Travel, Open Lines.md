@@ -121,7 +121,13 @@ Because let me turn my radio down. I'm
 Turn it off. Actually, oh, yeah,
 
 [00:27:15] Caller 1 (Steve):  
-Feedback. Okay, there it is. Another subject. Yes, there we go. Now I got. Okay, thank you. Yeah, well, thank you. Reason why I know this was time travel was because as I progressed through this dream over the last fifty-two years, because like I said, I'm pushing sixty.
+Feedback. Okay, there it is.
+
+[00:27:16] Art Bell:  
+Another subject.
+
+[00:27:17] Caller 1 (Steve):  
+Yes, there we go. Now I got. Okay, thank you. Yeah, well, thank you. Reason why I know this was time travel was because as I progressed through this dream over the last fifty-two years, because like I said, I'm pushing sixty.
 
 [00:27:32] Art Bell:  
 Yeah, we don't have a lot of time. And I'm taking up, so we got to get to it here.
@@ -517,10 +523,10 @@ Robert said we were ordered off the moon.
 That's right. Okay,
 
 [00:41:14] Art Bell:  
-That's very
+That's...
 
 [00:41:14] Caller 5 (Charlie):  
-Official, which was Ed Mitchell.
+Very high official, which was Ed Mitchell.
 
 [00:41:18] Art Bell:  
 Ed Mitchell, the astronaut.
