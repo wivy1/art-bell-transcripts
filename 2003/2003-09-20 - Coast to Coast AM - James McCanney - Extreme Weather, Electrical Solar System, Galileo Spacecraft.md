@@ -139,10 +139,10 @@ All right.
 Hoping you did. I love your bumper music. It's. I love your music, your style, and everything about you, Art.
 
 [00:32:14] Art Bell:  
-Well, you're a sweetheart. Thank you.
+Well, you're a sweetheart.
 
 [00:32:15] Caller 2 (Lisa):  
-You've made my weekend.
+Thank you. You've made my weekend.
 
 [00:32:16] Art Bell:  
 Thank you very much. Okay,
@@ -249,7 +249,7 @@ Hi, right. It's great to hear you again.
 Thank you.
 
 [00:38:18] Caller 5 (Max):  
-Great to be hearing Ramona laughing in the background once again.
+It's great to be hearing Ramona laughing in the background once again.
 
 [00:38:23] Art Bell:  
 Well, you know, she really can't help herself. We have a pretty good wall that separates us, but if I say something that really hits her, she gets going and it comes right through.
@@ -647,7 +647,7 @@ Yeah, blew everything out. Yeah.
 So, this is some world we live in. All right, all right, James, hold on. James McCanney is my guest. Anybody else know about that base up there in Canada? Oh my! Whatever I expected to begin here at the beginning of this interview, it it wasn't that. I'm Art Bell. This is Coast to Coast AM.
 
 [01:05:05] Ross Mitchell:  
-The Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty-two, and the wildcard line is open at one seven seven five seven two seven twelve ninety-five. To reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty-two, and the wildcard line is open at one seven seven five seven two seven twelve ninety-five. To reach Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:39] Art Bell:  
 It certainly is, and I want to remind everybody you can go up to the website `coasttocoastam.com` and you'll find a new Fast Blast facility there, and you can fast blast me a question for our guest James McCanney, who's pretty far out on a limb right now with a secret base up in Canada causing the Northeast blackout. Extremely interesting stuff, and I certainly didn't expect to expect that. We'll get right back to it and James in a moment. Whitney in Sioux Falls, South Dakota says, " Hey, that's why all those cars shut down around Detroit right before the grid went down." Heard people talking about it on national TV. Couldn't figure out why new cars had their radios and engines just quit. Did you hear those reports, James?
@@ -1115,10 +1115,10 @@ But it's different than say Hawaii, where they say, well, it's 78 and the winds 
 Yeah.
 
 [01:42:40] James McCanney:  
-That's the weather report. But definitely, the sun is much more active, and here's here's the thing that I want to account also, is that back when I did all my original theoretical work decades ago, I said that the solar energy, is not coming from its core; it's coming from the surface, and it's subject to very rapid changes. And science
+That's the weather report. But definitely, the sun is much more active, and here's here's the thing that I want to account also, is that back when I did all my original theoretical work decades ago, I said that the solar energy, is not coming from its core; it's coming from the surface, and it's subject to very rapid changes.
 
 [01:43:06] Art Bell:  
-Has recently confirmed that for you.
+And science has recently confirmed that for you.
 
 [01:43:08] James McCanney:  
 Yes, yes, it has, it has, and the the Russians did a very interesting experiment in the mid 90s where they scanned across the sun with an X-ray detector, and as they scanned in from the edge, they would subtract off what they knew was coming from the outer regions, and as they scanned and got deeper into the solar atmosphere, the X-rays got cooler, not hotter. Which basically, and they said they even found at a certain level there was a cool core. In other words, there was some kind of a planetary core to the sun, and literally the fusion was up in the atmosphere, which right there confirmed everything I said.
@@ -1154,7 +1154,7 @@ But all right, listen, we're at a break point. So hold it right there for a seco
 All
 
 [01:47:26] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty two, and the wildcard line is open at one seven seven five seven two seven twelve ninety five. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:02] Art Bell:  
 Phone lines are going wide open at the top of the hour, and we'll take your calls for James McCanney, a physicist who says that they've got it all wrong-that it's really radiation coming from the sun and possibly elsewhere that drives our weather here on Earth. Now, in a moment, I'm going to ask him if he thinks other than the sun and whatever all else, whether planets, other planets, and the motion of other planets also contribute to this electrical activity that drives our weather and more here on Earth. That's what we'll ask in a moment. Once again, James McCanney. James, do you believe that planets also, which of course have their own energy, or are being affected in the same way Earth is. That planets themselves, other planets in our system, for example, contribute energy to this whole process.
