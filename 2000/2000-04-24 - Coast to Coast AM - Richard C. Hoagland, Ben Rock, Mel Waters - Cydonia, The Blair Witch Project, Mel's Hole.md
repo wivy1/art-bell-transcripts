@@ -17,7 +17,7 @@ Is it? I can't believe it, Mel.
 Yes,
 
 [00:00:45] Art Bell:  
-Listen, brother, I just spent an hour red faced, embarrassed, because I thought the Blair Witch Project was real, and I really thought it was real, Mel. I, you know, I really thought it was real. I mean, I've got, I've still got the hook in my mouth here, and so I guess the first question I had to ask you is, how long ago, Mel, did we do the shows that we did?
+Listen, brother, I just spent an hour red-faced, embarrassed, because I thought the Blair Witch Project was real, and I really thought it was real, Mel. I, you know, I really thought it was real. I mean, I've got, I've still got the hook in my mouth here, and so I guess the first question I ought to ask you is, how long ago, Mel, did we do the shows that we did?
 
 [00:01:11] Mel Waters:  
 Oh gosh, this must have been about. I'm going to say '97.
@@ -83,10 +83,10 @@ Okay, so you lived in a trailer on the property?
 Yeah.
 
 [00:04:10] Art Bell:  
-Okay, and then there were there was another trailer or two on the property.
+Okay, and then there were- there was another trailer or two on the property.
 
 [00:04:14] Mel Waters:  
-Yeah, there was there were several outbuildings out there, and I basically was doing a lot of research in various Indian herbal medicine and so forth. I grew.
+Yeah, there was- there were several outbuildings out there, and I basically was doing a lot of research in various Indian herbal medicine and so forth. I grew various things.
 
 [00:04:26] Art Bell:  
 Yeah, I remember that. I remember that. I remember that.
@@ -95,7 +95,7 @@ Yeah, I remember that. I remember that. I remember that.
 That was my thing. That and actually, I used to spend a lot of time going to Nevada, dealing with the various bands of Indians down there because they're the herbs that they use are the ones that I've been researching, and we might talk a little bit about that too at some point. Sure, because I think you might find that interesting as well.
 
 [00:04:51] Art Bell:  
-All right, now the location of this, is near Ellensburg.
+All right, now the location of this is near Ellensburg.
 
 [00:04:56] Mel Waters:  
 It's on the Manastash Ridge, which is a little bit south of Ellensburg, but it's the prominent mountains surrounding the Ellensburg area. There, Ellensburg is a little town, basically in the center of Washington State, right, right off of I-90,
@@ -104,13 +104,19 @@ It's on the Manastash Ridge, which is a little bit south of Ellensburg, but it's
 Right.
 
 [00:05:19] Mel Waters:  
-And it's a very nice old place.
+And it's a very nice little place.
 
 [00:05:22] Art Bell:  
 Yeah, I hear you. How long had you been living there?
 
 [00:05:24] Mel Waters:  
-Oh, we'd been there for several years. Several years. I'd married this woman in Ellensburg, and you know we lived there for a while, and then we kind of got broken up.
+Oh, we'd been there for several years.
+
+[00:05:26] Art Bell:  
+Several years.
+
+[00:05:27] Mel Waters:  
+I'd married this woman in Ellensburg, and you know we lived there for a while, and then we kind of got broken up.
 
 [00:05:38] Art Bell:  
 Well, at the time that you faxed me, you simply said, I don't even remember the fax now, but you said there was a hole on your property,
@@ -146,7 +152,7 @@ Well, well, you know, if you looked at it, you know, if you were walking up to i
 Nine feet across,
 
 [00:07:00] Mel Waters:  
-And there was stone work around it. And I don't know when the stone work got put into it, but it was sort of
+And there was stonework around it. And I don't know when the stonework got put into it, but it was sort of-
 
 [00:07:05] Art Bell:  
 It was round then.
@@ -155,7 +161,7 @@ It was round then.
 Yes, it was. It was perfectly round.
 
 [00:07:09] Art Bell:  
-And you're saying it was nine feet in diameter.
+And you're saying it was nine feet in diameter?
 
 [00:07:11] Mel Waters:  
 The diameter of was nine feet, and what I did is I built a metal cover for the top, so when it wasn't being used as a garbage disposal, for lack of a better term, it was covered up because I didn't want any problems. You know, people falling into it, kids falling into it, whatever you know. I was.
@@ -176,10 +182,10 @@ Yeah, just kind of going on into infinity. But I'd written to you and I said, I'
 Oh yeah, but there's even more before that. I mean, you said that people were throwing like dead cows.
 
 [00:08:00] Mel Waters:  
-Oh yeah, cows. I used to- one of my favorite things to chuck in there was like television tubes. Man, I throw television tubes, the picture tube down there, and
+Oh yeah, cows. I used to- one of my favorite things to chuck in there was like television tubes. Man, I'd throw television tubes, the picture tube down there, and-
 
 [00:08:12] Art Bell:  
-If you, and it was big enough so you could drop it. In other words, the hole-I take it for as far as one could see or hear-went straight down. It must have.
+If you, and it was big enough so you could drop it. In other words, the hole- I take it for as far as one could see or hear- went straight down. It must have.
 
 [00:08:22] Mel Waters:  
 I would, if I would hold something over, like towards the center of the hole, I couldn't go all the way to the center because, you know, going by nine feet across, that's more than four feet, four and a half feet across. But sure, if I held something out like the size of a picture tube, you know, 19-inch picture tube from an old TV set and drop that in there, I would never hear it hit anything. It would just fall
@@ -188,7 +194,13 @@ I would, if I would hold something over, like towards the center of the hole, I 
 And fall and fall and fall.
 
 [00:08:46] Mel Waters:  
-And that's what made me curious: is that how come? You know, I mean, you know, I didn't hear a splash. No crash. No crashing. No, you know, I mean, I could hear something if I didn't get things like dead center there, you know, and if it spun and
+And that's what made me curious: is that how come? You know, I mean, you know, I didn't hear a splash.
+
+[00:08:52] Art Bell:  
+No crash.
+
+[00:08:53] Mel Waters:  
+No crashing. No, you know, I mean, I could hear something if I didn't get things like dead center there, you know, and if it spun and
 
 [00:08:59] Art Bell:  
 If it would hit the sides, yeah.
@@ -200,7 +212,7 @@ But then eventually that sound would give up too.
 So, by the way, going back, do you have any idea what this hole originally was? Was it anything? Was it something that anybody dug? Do you think? Was it something that was naturally always there, or what do you think it was?
 
 [00:09:21] Mel Waters:  
-As far as I can determine, and you know, everyone that I'd spoken with, so that hole has always been associated with that property. One person that I talked to says, "Well, as far as we know, the hole there, you know, on your property's been there as long as the whalebone has been in the tree out there in Ellensburg." We've got a. Ellensburg is a strange place. We've got a tree out in Ellensburg, yeah, on someone's yard.
+As far as I can determine, and you know, everyone that I'd spoken with said that hole has always been associated with that property. One person that I talked to says, "Well, as far as we know, the hole there, you know, on your property's been there as long as the whalebone has been in the tree out there in Ellensburg." We've got a- Ellensburg is a strange place. We've got a tree out in Ellensburg, yeah, in someone's yard.
 
 [00:09:52] Art Bell:  
 Yes,
@@ -218,7 +230,7 @@ Yeah, the jaw of a whale bone, and it's like embedded in the tree.
 Are you telling me the truth?
 
 [00:10:04] Mel Waters:  
-Yeah, you can go to- In fact, I you know I you know I was familiar with because I used to walk the neighborhoods there and see it. You could see the tree, but you could actually go to the Yakima Herald newspaper.
+Yeah, you can go to- In fact, I, you know, I was familiar with because I used to walk the neighborhoods there and see it. You could see the tree, but you could actually go to the Yakima Herald newspaper.
 
 [00:10:16] Art Bell:  
 Yeah,
@@ -311,16 +323,16 @@ Yeah. In other words, it would be so far down.
 Yeah.
 
 [00:13:15] Art Bell:  
-That anything else you would put down there, I see would obviously be dry by the time you got to back up again.
+That anything else you would put down there, I see, would obviously be dry by the time you got it back up again.
 
 [00:13:21] Mel Waters:  
-Yeah. So you know, I just you know emptied the fishing pole, and then you know when it got to the end of the line, I just let it sit there for a while, and you know it takes a little while for all the lifesavers to melt, but that's how it would have determined that it was wet down. You know, if it was wet down there, they hit water.
+Yeah. So you know, I just you know emptied the fishing pole, and then you know when it got to the end of the line, I just let it sit there for a while, and you know it takes a little while for all the lifesavers to melt, but that's how I would have determined that it was wet down. You know, if it was wet down there, they hit water.
 
 [00:13:40] Art Bell:  
 So how much initial line did you have on that first?
 
 [00:13:42] Mel Waters:  
-It must. You know, I'm going. You know, through trying to remember what these you know big Penn reels held, but there was like it must have been about 1,200 yards on there.
+It must. You know, I'm going, you know, through trying to remember what these you know big Penn reels held, but there was like it must have been about 1,200 yards on there.
 
 [00:13:54] Art Bell:  
 1,200 yards.
@@ -347,7 +359,19 @@ And as you let it down, you didn't feel any turns or twists or
 No twist, no obstruction. The basically I let the line go down freely with the weight on. I had a one pound fishing weight at the end of this line, and basically it went down and down and down and down and down on. You know, it's at the same pace basically. And so, yeah, that's that. That's at that point there when I got the line. You know, when I got all the line up there, I looked at my.
 
 [00:15:22] Art Bell:  
-You must have been scratching your head, saying, "How many feet was that again?" About thirty. That was 3,600. 3,600 feet. I guess there are holes that go down 3,600 feet. I'm not an expert on holes, but that's a little. That's what a little bit more than half a mile, right? Yeah, and so I guess there are holes that maybe go that deep down.
+You must have been scratching your head, saying, "How many feet was that again?"
+
+[00:15:26] Mel Waters:  
+About thirty. That was 3,600.
+
+[00:15:27] Art Bell:  
+3,600 feet. I guess there are holes that go down 3,600 feet. I'm not an expert on holes, but-
+
+[00:15:34] Mel Waters:  
+That's a little- that's what, a little bit more than half a mile, right?
+
+[00:15:38] Art Bell:  
+Yeah, and so I guess there are holes that maybe go that deep down.
 
 [00:15:43] Mel Waters:  
 That's right,
@@ -356,10 +380,10 @@ That's right,
 But that is where the story continues. So hold on, Mel. This is Mel of Mel's Hole, back in the U.S. from Australia. But then again, that's another story entirely. You're just beginning to hear this one. So, with a fishing reel originally, down 3,600 feet, no bottom. But that is not the end of this story. I'm Art Bell. This is Coast to Coast AM.
 
 [00:16:32] Art Bell:  
-After the program we did with Mel, and the one we're doing now, I found out quickly that there was an abiding, gigantic fascination for this kind of thing. I mean, people-I guess-I don't know exactly what the fascination is. Frankly, I really don't know. All I know is I had thousands of emails and faxes from people wanting to know about this hole and telling me, in fact, about other holes. Mel's hole is not the only deep mystery hole in the world, Mel. There are others, and people have told me about them. But yours is quite spectacular, to be sure. But there's some fascination, and you must have felt it when you got down 3,600 feet. You must have been saying to yourself, "What the hell?"
+After the program we did with Mel, and the one we're doing now, I found out quickly that there was an abiding, gigantic fascination for this kind of thing. I mean, people- I guess- I don't know exactly what the fascination is. Frankly, I really don't know. All I know is I had thousands of emails and faxes from people wanting to know about this hole and telling me, in fact, about other holes. Mel's hole is not the only deep mystery hole in the world, Mel. There are others, and people have told me about them. But yours is quite spectacular, to be sure. But there's some fascination, and you must have felt it when you got down 3,600 feet. You must have been saying to yourself, "What the hell?"
 
 [00:17:16] Mel Waters:  
-Well, yeah. At that point, there it became kind of a quest to find out how far this will go down. So I went basically when it hit 3,600 feet and came up with dry lifesaver candies.
+Well, yeah. At that point there, it became kind of a quest to find out how far this will go down. So I went basically when it hit 3,600 feet and came up with dry lifesaver candies.
 
 [00:17:29] Art Bell:  
 Right.
@@ -368,10 +392,10 @@ Right.
 I said, "Well, I'm going to need more fishing line than this." And so basically, I you know let out the 3,600 feet, let another 3,600 feet in from a similar reel. So down at that point to 36 and 36, that's 7,200 feet.
 
 [00:17:47] Art Bell:  
-So you're down over you're like a mile and a half down.
+So you're down over- you're like a mile and a half down.
 
 [00:17:50] Mel Waters:  
-Over a mile at that point there, and I was still going. You know, was still going down. At that point, there the line is still going down. I'm going down. I'm going down.
+Over a mile at that point there, and I was still going. You know, was still going down. At that point there, the line is still going down. I'm going down. I'm going down.
 
 [00:18:00] Art Bell:  
 Now, a number of people said after that first show that after a while the weight on the end of the line would be insignificant with reference to the weight of the line itself.
@@ -383,10 +407,10 @@ Yes, and in fact, I quite in fact, recall that, and I was curious to about it my
 Yeah, you'd be cranking.
 
 [00:18:34] Mel Waters:  
-Yeah, I, you know, I would want to get like a some sort of motor-driven winch at that point to deal with that. I didn't want sure, or deal with that, but anyway, what I did is just attached, looped it around one of the spring fishermen scales, you know, the kinds you know put in your tackle box there, and you know, kind of try to get a weight on that thing there. And I think when I weighed it was like seventeen, eighteen, some somewhere around there, seventeen, eighteen pounds.
+Yeah, I, you know, I would want to get like a some sort of motor-driven winch at that point to deal with that. I didn't want to, or deal with that, but anyway, what I did is just attached, looped it around one of those spring fisherman's scales, you know, the kinds you know put in your tackle box there, and you know, kind of try to get a weight on that thing there. And I think when I weighed it was like 17, 18, somewhere around there, 17, 18 pounds.
 
 [00:19:12] Art Bell:  
-Seventeen or eighteen pounds.
+17 or 18 pounds?
 
 [00:19:13] Mel Waters:  
 Yeah, I'm not. You know, I don't have this written down, so I don't. I don't remember exactly, but the combined weight of the weight that I had on there plus the weight of all the line that went into the hole when I had when I took the final you know reading of line was about seventeen, eighteen pounds of line down there, and that's a lot when you think about monofilament fishing line. I mean, you know that stuff when you have like even if you have a spool of it, it's pretty insignificant stuff. But when you got that much out there, it's going to weigh a lot.
@@ -395,13 +419,13 @@ Yeah, I'm not. You know, I don't have this written down, so I don't. I don't rem
 Yeah, well, sure. And how much? What was the final total of how much you got down there?
 
 [00:19:55] Mel Waters:  
-Oh, I got down exactly at the point that I'd given up putting line in there, and when I contact you, I had 80,000 feet worth of line down in there.
+Oh, I got down exactly at the point that I'd given up putting line in there, and when I contacted you, I had 80,000 feet worth of line down in there.
 
 [00:20:03] Art Bell:  
-80,000 feet
+80,000 feet.
 
 [00:20:04] Mel Waters:  
-Zero, and I don't know that translates to like what 15 miles worth of line.
+Zero. And I don't know, that translates to like, what, 15 miles worth of line?
 
 [00:20:10] Art Bell:  
 Oh my God.
@@ -455,19 +479,19 @@ You know, so-
 You bought the whole thing?
 
 [00:21:37] Mel Waters:  
-I would buy a bolt of line. Is what I did. I said I'm going to need this much here, you know, and I figure I'll get a good deal on the line by the whole darn thing. That was my way of doing that.
+I would buy a bolt of line, is what I did. I said I'm going to need this much here, you know, and I figure I'll get a good deal on the line, buy the whole darn thing. That was my way of doing that.
 
 [00:21:49] Art Bell:  
 Were you telling anybody about this when you were doing this? I mean,
 
 [00:21:52] Mel Waters:  
-Oh, when I was doing that, when I was doing well, I think a couple of people knew that. I you know when I went to buy the fishing line, I didn't tell them that I was going to you know use this to measure the hole on my property. You know and you know they don't really care what you do with the fishing line. I mean you know it's as far as they know.
+Oh, when I was doing that, when I was doing well, I think a couple of people knew that. I you know when I went to buy the fishing line, I didn't tell them that I was going to you know use this to measure the hole on my property. You know and you know they don't really care what you're going to do with the fishing line. I mean you know it's as far as they know.
 
 [00:22:07] Art Bell:  
 Yeah, they don't care.
 
 [00:22:08] Mel Waters:  
-Yeah, I mean by fishing you know fishing line there. You know they said well you know you must have a lot of reels to fill. You know so I think that was the thing there. So no, I didn't have any problem with that. The only thing that really differed at that point in how I dealt with the line is that instead of when I exhausted the two fishing poles worth of line, I hooked the line up to what is known in fishing as an outrigger, which is kind of like a short little fishing pole that you would have. It was like about foot and a half long, and it went through that. And I could swivel it over to the side if I needed to, but it didn't. You know, I was going. You know, it wasn't like going down to the middle of the hole. It was kind of you know about foot and half away from the side, and let it go down from there. So I would let the line go through the outriggers. Basically, what I did.
+Yeah, I mean, buy fishing, you know, fishing line there. You know they said well you know you must have a lot of reels to fill. You know so I think that was the thing there. So no, I didn't have any problem with that. The only thing that really differed at that point in how I dealt with the line is that instead of when I exhausted the two fishing poles' worth of line, I hooked the line up to what is known in fishing as an outrigger, which is kind of like a short little fishing pole that you would have. It was like about a foot and a half long, and it went through that. And I could swivel it over to the side if I needed to, but it didn't. You know, I was going. You know, it wasn't like going down to the middle of the hole. It was kind of you know about a foot and a half away from the side, and let it go down from there. So I would let the line go through the outrigger is basically what I did.
 
 [00:23:05] Art Bell:  
 How could there be a hole? I mean, even if you had hit bottom,
@@ -503,16 +527,16 @@ You know, I-
 Had anything ever come out of that hole? Now,
 
 [00:23:34] Mel Waters:  
-About the is a related for the only thing that we kind of think came out of is some guy who had a hunting dog that passed away. Dog died. He put the dog in the hole threw the dog in the hole, and it was the belief of several people that the dog came back from the dead and
+About the is a related for the only thing that we kind of think came out of is some guy who had a hunting dog that passed away. Dog died. He put the dog in the hole, threw the dog in the hole, and it was the belief of several people that the dog came back from the dead.
 
 [00:23:52] Art Bell:  
-Out of the hole.
+And out of the hole?
 
 [00:23:53] Mel Waters:  
-Well, they didn't see it from the hole. They saw the dog out, you know around town and you know in the area and stuff and so
+Well, they didn't see it from the hole. They saw the dog out, you know around town and you know in the area and stuff.
 
 [00:24:03] Art Bell:  
-Then you're telling me the guy threw his dead dog in the hole.
+And so then you're telling me the guy threw his dead dog in the hole.
 
 [00:24:06] Mel Waters:  
 Dead dog in the hole.
@@ -539,7 +563,7 @@ That was in my will and that's how I wanted my remains to be dealt with.
 More reverently dropped, I guess. Well, it's-
 
 [00:24:29] Mel Waters:  
-I was willing to take that journey you know I thought it would be a great journey I believe when I wrote to you I said the hole was kind of my dogs wouldn't go anywhere near it and things like that it was it kind of had a weird feeling.
+I was willing to take that journey, you know, I thought it would be a great journey. I believe when I wrote to you I said the hole was kind of- my dogs wouldn't go anywhere near it and things like that. It was, it kind of had a weird feeling.
 
 [00:24:46] Art Bell:  
 Yeah. Well, maybe they knew that another dog got lost.
@@ -563,13 +587,13 @@ You get that eerie sense, and then your brain puts together that it is the moon.
 Yeah, sure. That's happened to everybody.
 
 [00:25:32] Mel Waters:  
-You get, but that feeling is like the you get you got that feeling a lot around the hole there. Oh, that's you. You felt that feeling. It was that kind of feeling that you would have. You get that sense that you were constantly surprised by the moon during the day or during the night. Didn't matter if the moon was in the moon was out. Didn't matter. That was the sensation, and I finally was able to nail it down. It occurred to me, and I said, "That's the same feeling I used to get." You know, when I was at my property, it was that strange feeling.
+You get, but that feeling is like the you get you got that feeling a lot around the hole there. Oh, that's you. You felt that feeling. It was that kind of feeling that you would have. You get that sense that you were constantly surprised by the moon during the day or during the night. Didn't matter if the moon was in, the moon was out. Didn't matter. That was the sensation, and I finally was able to nail it down. It occurred to me, and I said, "That's the same feeling I used to get." You know, when I was at my property, it was that strange feeling.
 
 [00:26:06] Art Bell:  
 Well, you said there was one other thing too that happened with that hole that was unusual. Besides the story about the dog,
 
 [00:26:14] Mel Waters:  
-A lot of unusual things about it. If there's a specific unusual thing that you know about it, well, the one thing that it was said, are we talking about the thing where people would see like the dark black shaft of light coming out of it?
+There's a lot of unusual things about it. If there's a specific unusual thing that you know about it, well, the one thing that it was said, are we talking about the thing where people would see like the dark black shaft of light coming out of it?
 
 [00:26:41] Art Bell:  
 No, but tell me about that.
@@ -608,7 +632,7 @@ But and then I guess the light would just flat disappear.
 Yeah, you just run out of light, and I'm not sure if I had one of those huge you know 250,000 candle light power. I don't know how far it would have gone down.
 
 [00:28:20] Art Bell:  
-I've got a six million candle power light.
+I've got a 6 million candlepower light.
 
 [00:28:22] Mel Waters:  
 Yeah,
@@ -629,10 +653,10 @@ Oh, those are. I've had similar uses of.
 Yeah, they take their video cameras and they split, man.
 
 [00:28:39] Mel Waters:  
-Yeah, especially if they have the night vision on.
+Yeah, especially if they have the night vision on, you know.
 
 [00:28:44] Art Bell:  
-You know, so, so then, you were so much of a believer in, I don't know, dare I say, the power of the hole?
+So then, you were so much of a believer in, I don't know, dare I say, the power of the hole?
 
 [00:28:55] Mel Waters:  
 Yeah.
@@ -647,7 +671,7 @@ Yeah, I want. I want it to be. I want it when I died, my body was supposed to be
 And I take it your real reason, if I were to ask you for that, is because of the dog story.
 
 [00:29:11] Mel Waters:  
-Absolutely, and it was just such strange thing. I have, you know, I have talked to people about what the hole actually is. I mean, not the people that know what it is, but you know.
+Absolutely, and it was just such a strange thing. I have, you know, I have talked to people about what the hole actually is. I mean, not the people that know what it is, but you know.
 
 [00:29:30] Art Bell:  
 And there are speculated. There are people who know what it is.
@@ -701,19 +725,19 @@ Yeah. What happened is that the it was like the following day. I went a you know
 Oh yes.
 
 [00:31:19] Mel Waters:  
-And I was basically told that there was an airplane accident there. An airplane crashed on the property, and that you know I couldn't go in there. And
+And I was basically told that there was an airplane accident there. An airplane crashed on the property, and that you know I couldn't go in there.
 
 [00:31:30] Art Bell:  
-Told them it was your property.
+And you told them it was your property.
 
 [00:31:31] Mel Waters:  
-Oh yeah, yes. In fact, I think they knew it was my property. I mean, there was you know those no no you know I mean it was you know I told them no this is my property. So well you know we're going to have to you know we have to deal with the situation. Well, I didn't see any smoke. I didn't see any evidence of a plane crash or anything. But they were not going to let me onto my property.
+Oh yeah, yes. In fact, I think they knew it was my property. I mean, there was, you know, there was no, you know, I mean, it was, you know, I let them know, "This is my property." So well you know we're going to have to you know we have to deal with the situation. Well, I didn't see any smoke. I didn't see any evidence of a plane crash or anything. But they were not going to let me onto my property.
 
 [00:31:51] Art Bell:  
 Yeah.
 
 [00:31:52] Mel Waters:  
-You know, so I decided. Well, I'm going to go back to town. At that point, there, you know, it's okay. This stuff is going on. And I believe I had talked to you again at that point there, and we decided.
+You know, so I decided. Well, I'm going to go back to town. At that point there, you know, I said, "Okay. This stuff is going on." And I believe I had talked to you again at that point there, and we decided.
 
 [00:32:04] Art Bell:  
 You did. I remember you called me that night, and you said, "My God, there's armed people up there, and they won't let me in."
@@ -728,7 +752,7 @@ Okay.
 And so again, all this time here, you know, what I have is a you know situation where my property was taken over, and why they were out there, how come they chose to go to my particular property that they knew was there?
 
 [00:32:28] Art Bell:  
-Well, obvious. There's only one answer.
+Well, obviously, there's only one answer.
 
 [00:32:31] Mel Waters:  
 Yeah,
@@ -737,13 +761,13 @@ Yeah,
 And it's that you were on this program talking about it.
 
 [00:32:34] Mel Waters:  
-That's right. But you know, for someone to have that incredible level of mobilization, curiosity, wherewithal, and all these things here to deal with, you know, to deal with that, you know, I'm saying, it's like this is a big production.
+That's right. But you know, for someone to have that incredible level of mobilization, curiosity, wherewithal, and all these things here to deal with, you know, to deal with that, you know what I'm saying? It's like this is a big production.
 
 [00:32:48] Art Bell:  
 Well,
 
 [00:32:49] Mel Waters:  
-They wanted this.
+They wanted this property.
 
 [00:32:49] Art Bell:  
 Maybe a hole of this kind justifies that kind of big production. I mean, maybe there's something. I can imagine there's something really unusual, special.
@@ -827,7 +851,13 @@ You know, and that never hit me until I just got this fax, they are similar area
 Indeed, also not far from where my property was. Well, I mean, relatively speaking, is where they found Kennewick Man.
 
 [00:35:35] Art Bell:  
-Kennewick Man, yes, right. Along the- So that is that's a very unusual area up there.
+Kennewick Man, yes, right.
+
+[00:35:37] Mel Waters:  
+Along the-
+
+[00:35:38] Art Bell:  
+So that is- that's a very unusual area up there.
 
 [00:35:40] Mel Waters:  
 Yeah, I was talking with my nephew about how peculiar Ellensburg is. I mean, this little town about 12,000 people, half of them college students. Actually, more than half of them college students. You know, so you basically got about 6,000 locals there. Pretty small place.
@@ -839,7 +869,7 @@ All right, all right. Let me stop you. And when you and I last spoke,
 Yeah.
 
 [00:36:11] Art Bell:  
-Your encounter with those strange folks up there-you had another encounter with them, and they made you an offer you couldn't refuse.
+Your encounter with those strange folks up there- you had another encounter with them, and they made you an offer you couldn't refuse.
 
 [00:36:17] Mel Waters:  
 Yeah, yeah. Well, first they intimidated the hell out of me because basically they said, look, you know, one of the civilian fellows there said, "Hey, you know, we could find a drug lab out here, and we could put you out of business in a hurry." You know what I'm talking about?
@@ -851,7 +881,7 @@ Oh, that's right. I remember. Yes,
 And for all intents and purposes, it sure as heck could have looked like I had a drug lab out there. I had a lot of strange, non-native plants growing there. None of them, I have to say, of narcotic nature. These are just your typical desert, high desert type plants, and they basically said, Hey, we could shut you down, and you know we don't have to worry about all of this. Ultimately, they did make me an offer that I could not refuse, and I will tell you the offer that they made me, and it had to do with going to Australia, and I needed money to go to Australia, and I wanted to continue my research in medicinal plants, and so we put together a very interesting package and a very interesting lease on the land to this party.
 
 [00:37:21] Art Bell:  
-Well, as a matter of fact, you told. Oh no, did you tell me you were going to Australia? Yes, you did.
+Well, as a matter of fact, you told- Oh no, did you tell me you were going to Australia? Yes, you did.
 
 [00:37:27] Mel Waters:  
 Yes.
@@ -902,13 +932,13 @@ Oh, oh, I'll tell you, it was great. I built some facilities out there in the ne
 Wombat rescue.
 
 [00:38:50] Mel Waters:  
-Yeah, yeah, they're native marsupials out there, kind of a good sized critter out there, but a lot of them are becoming were endangered, and I can tell you this right now. The wombats now, and I do believe to some degree with the work that I'd done out there, they're making a comeback out there.
+Yeah, yeah, they're native marsupials out there, kind of a good-sized critter out there, but a lot of them are becoming- were becoming endangered, and I can tell you this right now. The wombats now, and I do believe to some degree with the work that I'd done out there, they're making a comeback out there.
 
 [00:39:13] Art Bell:  
 Well, that's wonderful. They're making a comeback, but Mel, what the hell happened? In other words, here you were in Australia with all this money, and now you're back here and you've fallen on hard times.
 
 [00:39:26] Mel Waters:  
-Well, you know, I'll tell you I accept that their offer is good. I was basically, you know, I was to leave town. I left town. I was actually told to leave my car and wait at the rest stop. One of those, you know, we get off the road outside of Ellensburg, and I was taken to the airport, and then taken to San Francisco, and then taken to Australia. And so I left the country. I take had my two dogs with me.
+Well, you know, I'll tell you I accept that their offer is good. I was basically, you know, I was to leave town. I left town. I was actually told to leave my car and wait at the rest stop. One of those, you know, we get off the road outside of Ellensburg, and I was taken to the airport, and then taken to San Francisco, and then taken to Australia. And so I left the country. I had my two dogs with me.
 
 [00:39:56] Art Bell:  
 And they wanted to be damn sure you were going to Australia.
@@ -926,7 +956,7 @@ Yeah.
 It tells you how important this hole must be.
 
 [00:40:29] Mel Waters:  
-They were basically willing to give me $3 million a year for the use of the property and you know basically non disclosure on certain aspects and you know I can only disclose as much I can disclose and there's a lot of things I don't know.
+They were basically willing to give me $3 million a year for the use of the property and you know basically non-disclosure on certain aspects and you know I can only disclose as much as I can disclose and there's a lot of things I don't know.
 
 [00:40:48] Art Bell:  
 Well, listen, I can sympathize with that. Take the money and run. Hell yes.
@@ -944,7 +974,7 @@ Yeah, yeah.
 So not a hard choice.
 
 [00:41:03] Mel Waters:  
-No, no. I ninety-nine of a hundred people in the same situation would take it. You know,
+No, no. I- 99 of 100 people in the same situation would take it. You know,
 
 [00:41:09] Art Bell:  
 I do, and I don't blame you for one second. And so you went to Australia.
@@ -992,10 +1022,10 @@ I'm back here, and as you recall, I was to make an appearance on the show, I bel
 Yeah, that's right. You sent me. That's right.
 
 [00:42:53] Mel Waters:  
-I told you I was going to be in town. We got in touch, and I actually talked to you here from the states.
+I told you I was going to be in town. We got in touch, and I actually talked to you here from the States.
 
 [00:42:57] Art Bell:  
-I promoted. I said, Mel's got hold of me. He's in the states. He's going to come on the show, and then of course you were a no show.
+I promoted it. I said, "Mel's got hold of me. He's in the States. He's going to come on the show," and then of course you were a no-show.
 
 [00:43:05] Mel Waters:  
 Well, I'm gonna relate to you the chain of events that occurred.
@@ -1022,13 +1052,13 @@ We got him a place down in the Olympia area,
 Right.
 
 [00:43:35] Mel Waters:  
-And so you know, we moved him down there and all of that, and we got him down here. And then I was going to basically we had to return the truck back to the Tacoma area. So we got him all settled here. I got up to Tacoma, returned the truck, and I was going to take the bus down to Olympia. Just take the transit. There's a bus that runs from Tacoma to Olympia. So I get on the bus and went down there. And I got on the bus, and there was an altercation on the bus. There was fighting. There was commotion going on. Anyway, we pulled into the, and some of you listeners might actually remember this, but we, if they were on the bus, or they might have heard of it. But we pulled into the 512 Park and Ride, and some apparent transit people got on the bus, and they wanted to ask questions about what happened on the bus. And you know, and you know, I got off the bus, and I said I'd talk to these guys here, but I have to get back. I have to get back to Olympia here because they're going to do all of this here, and so they said that's no problem. We're going to, you know, we'll, you know, we've got the transit bus here. We'll just take you back to Olympia. And I says, okay, and that's the last thing I remember.
+And so you know, we moved him down there and all of that, and we got him down here. And then I was going to basically we had to return the truck back to the Tacoma area. So we got him all settled here. I got up to Tacoma, returned the truck, and I was going to take the bus down to Olympia. Just take the transit. There's a bus that runs from Tacoma to Olympia. So I get on the bus and went down there. And I got on the bus, and there was an altercation on the bus. There was fighting. There was commotion going on. Anyway, we pulled into the, and some of you listeners might actually remember this, but we, if they were on the bus, or they might have heard of it. But we pulled into the 512 Park and Ride, and some apparent transit people got on the bus, and they wanted to ask questions about what happened on the bus. And you know, I got off the bus, and I said I'd talk to these guys here, but I have to get back. I have to get back to Olympia here because they're going to do all of this here, and so they said that's no problem. We're going to, you know, we'll, you know, we've got the transit bus here. We'll just take you back to Olympia. And I says, okay, and that's the last thing I remember.
 
 [00:45:02] Art Bell:  
-The last thing you remember about what do you mean?
+The last thing you remember? About what do you mean?
 
 [00:45:09] Mel Waters:  
-Was it about twelve days later? I found myself in San Francisco.
+Was it about 12 days later? I found myself in San Francisco.
 
 [00:45:14] Art Bell:  
 Somebody hit you or did what to you?
@@ -1052,16 +1082,16 @@ This is exactly what happened.
 And you lost how many days?
 
 [00:45:47] Mel Waters:  
-Twelve days.
+12 days.
 
 [00:45:50] Art Bell:  
 From an altercation on a bus.
 
 [00:45:52] Mel Waters:  
-That's- I was- I was told that they wanted to talk to me about it, and they were willing to take me back to Olympia. From there, so you know, I got onto the little transit van. This last thing I remember.
+That's- I was told that they wanted to talk to me about it, and they were willing to take me back to Olympia from there. So you know, I got onto the little transit van. That's the last thing I remember.
 
 [00:46:05] Art Bell:  
-So twelve days gone when you God knows what were knocked out or kept in some kind of coma or.
+So 12 days gone when you, God knows what, were knocked out or kept in some kind of coma or-
 
 [00:46:13] Mel Waters:  
 When I woke up there, you know, I had nothing on me. Had no identification. Had no wallet. Had no keys. I had the clothes I had when I you know moved, and they were still as grubby and filthy as you know after you get after you move, you get all grubby and filthy.
@@ -1070,16 +1100,16 @@ When I woke up there, you know, I had nothing on me. Had no identification. Had 
 Yeah.
 
 [00:46:29] Mel Waters:  
-As in my clothes, I oriented myself down there. I looked around. I noticed there was pain in my arm. I rolled up my sleeve. It looked like looking at my elbow now. Here looked like what would you say an IV was taped to my skin.
+As in my clothes, I oriented myself down there. I looked around. I noticed there was pain in my arm. I rolled up my sleeve. It looked like looking at my elbow now here. Looked like, what would you say? An IV was taped to my skin.
 
 [00:46:49] Art Bell:  
 Yeah.
 
 [00:46:50] Mel Waters:  
-There was still the residue of tape. On my arms.
+There was still the residue of tape on my arms.
 
 [00:46:55] Art Bell:  
-Yeah, I understand. So obviously somebody kept you out for twelve days for some reason.
+Yeah, I understand. So obviously somebody kept you out for 12 days for some reason.
 
 [00:47:02] Mel Waters:  
 And I listened to the first part of your show. And you know you're talking about teeth.
@@ -1124,16 +1154,16 @@ I had nothing.
 Nothing.
 
 [00:47:46] Mel Waters:  
-I had nothing. You know, I mean that was it. I had no. You know, he gets me on the bus. I take the bus back. You know, and you know, he told me he was just absolutely frantic. You know, because I'd you know I'd call them collect from down there.
+I had nothing. You know, I mean that was it. I had no. You know, he gets me on the bus. I take the bus back. You know, and you know, he told me he was just absolutely frantic. You know, because I'd, you know, I'd called him collect from down there.
 
 [00:48:00] Art Bell:  
 I was frantic too. I couldn't figure out what happened to you.
 
 [00:48:04] Mel Waters:  
-So what happened is there I am. You know, look, looked like something had occurred to me. There I had no teeth. There I have no idea why I have no teeth in the back. I have front teeth.
+So what happened is there I am. You know, look, looked like something had occurred to me there. I had no teeth there. I have no idea why I have no teeth in the back. I have front teeth.
 
 [00:48:16] Art Bell:  
-Were there scars where teeth had been? In other words, if there'd been recent surgery or
+Were there scars where your teeth had been? In other words, if there'd been recent surgery or-
 
 [00:48:24] Mel Waters:  
 Oh yeah, I mean, in fact, at the time there, I was still bleeding from the back of the mouth. I mean, I could still taste blood in the back of my mouth there. So it was pretty ugly.
@@ -1142,7 +1172,7 @@ Oh yeah, I mean, in fact, at the time there, I was still bleeding from the back 
 Well, you were screwing with somebody you shouldn't have been screwing with.
 
 [00:48:43] Mel Waters:  
-Well, you know, you know, I would think that the easy answer would be is that it had something to do with I'm going to get on the air and you know blah blah blah and say this and that.
+Well, you know, I would think that the easy answer would be is that it had something to do with I'm going to get on the air and you know blah blah blah and say this and that.
 
 [00:48:56] Art Bell:  
 In other words, since I had promoted the show.
@@ -1178,7 +1208,7 @@ Mm-hmm.
 You have to imagine there's a possibility of a relationship there.
 
 [00:49:34] Mel Waters:  
-We can take the connection and we can put it on the back burner, but you know, I've you know, I'm a curious fellow. I mean, any guy that runs 80,000 feet of line into a hole
+We could take the connection and we could put it on the back burner, but you know, I've you know, I'm a curious fellow. I mean, any guy that runs 80,000 feet of line into a hole-
 
 [00:49:47] Art Bell:  
 Curious guy, yeah,
@@ -1187,7 +1217,7 @@ Curious guy, yeah,
 A curious guy. You know, I got back. I got back to you know, I got back to my nephews, and I'm still with my nephew now. And-
 
 [00:50:00] Art Bell:  
-Don't even don't even say where.
+Don't even say where.
 
 [00:50:03] Mel Waters:  
 No, but I found out that, and I don't know if you can appreciate this or that, but the next thing that happened to me is that I found that there was some legal action taken against me.
@@ -1232,22 +1262,28 @@ Well, I had made a
 Take a person's teeth, but you take your belt buckle.
 
 [00:51:20] Mel Waters:  
-Well, well, it was just you know I had everything else, and I there was another belt buckle on here, is dope, but I'd made a belt buckle out of silver fork, eating fork.
+Well, well, it was just you know I had everything else, and I there was another belt buckle on here, is dope, but I'd made a belt buckle out of a silver fork, eating fork.
 
 [00:51:33] Art Bell:  
 Yeah.
 
 [00:51:33] Mel Waters:  
-And bent it. I used to bend metal and do all kinds of things with it, and made a fashioned a nice belt buckle out of that, and that was gone. And I used to tumble stones and stuff too, and I just had a nice looking rock that I had on there too that you know I picked up and put on there, and it was like you know I had my pants, I had my shoes, I had my socks, and you know why take my belt buckle? But that's my even that might be getting ahead of myself here. But anyway, get back and find out that there was some legal action taken against me here, and it was initiated by my former wife.
+And bent it. I used to bend metal and do all kinds of things with it, and made a- fashioned a nice belt buckle out of that.
+
+[00:51:41] Art Bell:  
+And that was gone.
+
+[00:51:42] Mel Waters:  
+And I used to tumble stones and stuff too, and I just had a nice looking rock that I had on there too that you know I picked up and put on there, and it was like you know I had my pants, I had my shoes, I had my socks, and you know why take my belt buckle? But that's my even that might be getting ahead of myself here. But anyway, get back and find out that there was some legal action taken against me here, and it was initiated by my former wife.
 
 [00:52:10] Art Bell:  
 I see.
 
 [00:52:11] Mel Waters:  
-Basically, I got I had the property through part of the divorce settlement there, and you know I helped her with the school, and it was pretty worthless land, and she said, "Well, you know, I'll give you that as part of the settlement there," and you know, I mean, I was so.
+Basically, I got I had the property through part of the divorce settlement there, and you know I helped her with the school, and it was pretty worthless land, and she said, "Well, you know, I'll give you that as part of the settlement there," and you know, I mean, I was-
 
 [00:52:26] Art Bell:  
-Then what was the legal action? She wanted the hole back?
+So then what was the legal action? She wanted the hole back?
 
 [00:52:29] Mel Waters:  
 Well, what happened was that the papers I was served with said that I was in violation of the terms of the lease with her.
@@ -1277,19 +1313,16 @@ Oh, it's pretty generous.
 Yeah, I would.
 
 [00:53:31] Art Bell:  
-I would say that would keep her well. She must have smelled the color of the money. I mean...
+I would say that would keep her. Well, she must have smelled the color of the money. I mean...
 
 [00:53:36] Mel Waters:  
 Basically, I figured.
 
 [00:53:37] Art Bell:  
-She must have known if you were giving her 25 grand, there was a lot more in that hole.
+She must have known if you were giving her $25,000, there was a lot more in that hole.
 
 [00:53:41] Mel Waters:  
-Well,
-
-[00:53:42] Mel Waters:  
-But, I mean, there's no way that she would have had access to the property, as far as I can tell, and someone had to get to her.
+Well, but, I mean, there's no way that she would have had access to the property, as far as I can tell, and someone had to get to her.
 
 [00:53:49] Art Bell:  
 Well, yeah, but if she's got control of the property now, then she's probably made a deal.
@@ -1451,13 +1484,13 @@ I well, I'd like to find him. I'd like to find out that he's okay and that you k
 Maybe it's true that everybody who in any way encountered the hole in the area came to problems.
 
 [01:01:04] Mel Waters:  
-Well, the guy with the tires, I want to get in touch with him because I had given his. It must have been a son or must have been grandson of his. He once drove the truck out there and he had some problems on the property, and his son drove out there after him to help him with the truck and you know get him going there, and trouble there too. To make long story short, I gave him a couple of buckets of you know five-gallon paint buckets full of like rocks and metal and stuff that I'd picked up on the property.
+Well, the guy with the tires, I want to get in touch with him because I had given his. It must have been a son or must have been grandson of his. He once drove the truck out there and he had some problems on the property, and his son drove out there after him to help him with the truck and you know get him going there, and he had trouble there too. To make a long story short, I gave him a couple of buckets of you know five-gallon paint buckets full of like rocks and metal and stuff that I'd picked up on the property.
 
 [01:01:44] Art Bell:  
 Yeah.
 
 [01:01:44] Mel Waters:  
-That I was you know I you know instead of chucking them aside, I would just toss them in these buckets and occasionally I'd sort through them and see what's going on. But I gave it to him.
+That I was, you know, instead of chucking them aside, I would just toss them in these buckets and occasionally I'd sort through them and see what's going on. But I gave it to him.
 
 [01:01:53] Art Bell:  
 Right.
@@ -1469,10 +1502,10 @@ To put in the back of his car so he can get out of there because he wasn't getti
 Sure. Sure.
 
 [01:02:06] Mel Waters:  
-So he has a couple of buckets of a rocks and possibly dirt and stuff that I want to get on my hands.
+So he has a couple of buckets of rocks and possibly dirt and stuff that I want to get on my hands.
 
 [01:02:14] Art Bell:  
-So you then that anything that came from that area has unusual properties?
+So you think then that anything that came from that area has unusual properties?
 
 [01:02:18] Mel Waters:  
 I'm beginning to believe that. I'm beginning to believe that. And if we reel this story up to Australia, is that I was approached when I was in Australia because I was dealing with some people in the various ministries there, the government things, the ministries of health and different things there, and they were kind of interested in what I was doing. And I was approached at one point to take some of the things that I had brought from the U.S. and we gave them to some people up there. Three men who had like advanced HIV.
@@ -1508,7 +1541,7 @@ Obviously, a big mistake.
 Back in the U.S. here, and that was my primary reason for coming up here.
 
 [01:03:39] Art Bell:  
-But if you stayed, yeah, I know. But if you had stayed there, you might still be sipping pina coladas and stuff.
+But if you stayed, yeah, I know. But if you had stayed there, you might still be sipping piña coladas and stuff.
 
 [01:03:46] Mel Waters:  
 You know, I do wish I was there. I got to tell you, on the beaches in Australia, the women there were barely more than two Band-Aids and a postage stamp.
@@ -1520,7 +1553,13 @@ I've heard that, Mel.
 I mean, it's gorgeous. More ways than one out there.
 
 [01:04:05] Art Bell:  
-So the money's gone. The postage stamp girls are gone. The teeth are gone. Yes. Belt buckle's gone.
+So the money's gone. The postage stamp girls are gone. The teeth are gone.
+
+[01:04:09] Mel Waters:  
+Yes.
+
+[01:04:09] Art Bell:  
+Belt buckle's gone.
 
 [01:04:11] Mel Waters:  
 Belt buckle's gone.
@@ -1541,16 +1580,22 @@ Yeah.
 Maybe you should do what a lot of people do, and you should write a book about this. Have you considered it?
 
 [01:04:44] Mel Waters:  
-I don't know. I mean, that's my nephew was you know writing something based on me. You know, just he just thought it was great. You know, he's oh, I know this celebrity kind of guy here.
+I don't know. I mean, that's my nephew was you know writing something based on me. You know, just he just thought it was great. You know, he says, "Oh, I know this celebrity kind of guy here."
 
 [01:04:59] Art Bell:  
 No, people wrote songs about what happened to you.
 
 [01:05:05] Mel Waters:  
-Oh, I know. There. My nephew just showed me the other day. He had a compact disc called "The Ballad of Mel's Hole." That's I mean, it's incredible. People told me they had drinks named after all of this and
+Oh, I know. There. My nephew just showed me the other day. He had a compact disc called "The Ballad of Mel's Hole."
+
+[01:05:14] Art Bell:  
+That's right.
+
+[01:05:15] Mel Waters:  
+I mean, it's incredible. People told me they had drinks named after all of this and
 
 [01:05:25] Art Bell:  
-Mel's Hole drinks.
+Mel's Hole drinks?
 
 [01:05:26] Mel Waters:  
 Yeah, you know, in the various bars in town in Ellensburg, and I mean, it was quite a remarkable phenomenon out there. It was really amazing. It's I couldn't, you know, I you know, it really created quite a stir out in that part of the country.
@@ -1574,13 +1619,13 @@ Can happen to you.
 Can happen to you, and it might be worth your while to keep me a little bit quiet about things, you know.
 
 [01:06:32] Art Bell:  
-Say, 25 grand.
+Say, $25,000?
 
 [01:06:34] Mel Waters:  
 Look, right now I'm happy for an acre or two of land and a trailer I can call my own you know where I can keep doing my work.
 
 [01:06:42] Art Bell:  
-Well, this is some odyssey. This is something you've been through, Mel. All over a well, I was going to say stinking hole. It's not a stinking hole. It's an unusual hole.
+Well, this is some odyssey. This is something you've been through, Mel. All over a- well, I was going to say stinking hole. It's not a stinking hole. It's an unusual hole.
 
 [01:06:51] Mel Waters:  
 Yeah, basically it's a hole, but I really did get the shaft in the end.
@@ -1607,13 +1652,13 @@ Is there anything in there you wouldn't want me to talk about on the air?
 Only the names.
 
 [01:07:22] Mel Waters:  
-No specific names.
+No specific names?
 
 [01:07:24] Art Bell:  
 No specific names.
 
 [01:07:26] Mel Waters:  
-Specific incidents.
+Specific incidents?
 
 [01:07:29] Art Bell:  
 Well, we've covered a lot of that.
@@ -1622,13 +1667,13 @@ Well, we've covered a lot of that.
 Okay, can I say this? There is a very, very, very strong connection with the Heaven's Gate incident and my property.
 
 [01:07:47] Art Bell:  
-Well, okay, I will say this. You wanted to make contact with anyone who saw Marshall Applewhite up in that Ellensburg area prior to the last appearance on Coast to Coast. By the way, Mel, for your original appearance here was damn, I had it here
+Well, okay, I will say this. You wanted to make contact with anyone who saw Marshall Applewhite up in that Ellensburg area prior to the last appearance on Coast to Coast. By the way, Mel, for your original appearance here was- damn, I had it here.
 
 [01:08:05] Mel Waters:  
 In February of '97.
 
 [01:08:07] Art Bell:  
-I think it was February 20- February 21st of 1997. I got a call from my board op during the break here, and he said February first, 1997.
+I think it was February 20- February 21st of 1997. I got a call from my board op during the break here, and he said February 1st, 1997.
 
 [01:08:16] Mel Waters:  
 Absolutely.
@@ -1685,10 +1730,10 @@ No, I don't. I don't have a domain name for.
 So that's M-E-L-W-A-T-E-R-S at home. H-O-M-E. Dot com. Dot com. Well, you're going to get a lot of email, Mel, because a lot.
 
 [01:09:21] Mel Waters:  
-Well, I want, I really want to. I want to know if something, if that priest will contact me. I want anyone that knows.
+Well, I want, I really want to. I want to know if something, if that priest will contact me.
 
 [01:09:33] Art Bell:  
-Any of the people from back then that had to do with you and the hole.
+I want anyone that knows any of the people from back then that had to do with you and the hole.
 
 [01:09:37] Mel Waters:  
 That's right. The Hungarian man. I'm very, very, very anxious to get hold of, and I do believe he would get in touch with me.
@@ -1697,10 +1742,10 @@ That's right. The Hungarian man. I'm very, very, very anxious to get hold of, an
 Well, Mel, I'm so sorry all this has happened to you. We're running out of time here, but you will never know how sorry I am that all this has happened to you. And
 
 [01:09:54] Mel Waters:  
-I'm gonna move along here.
+I'm gonna move along here, you know. It's-
 
 [01:09:57] Art Bell:  
-You know, it's you will prevail.
+You will prevail.
 
 [01:09:59] Mel Waters:  
 And who knows? You may not have heard the last of all of this.
