@@ -810,7 +810,7 @@ They've got three different types. They've got hiragana and katakana, which is t
 [01:27:41] Art Bell:  
 That's right. That's right. I remember I learned out of necessity because I would have starved to death and had a burst bladder had I not begun to learn. All right, I want to put you on the line with a couple of people from this country.
 
-[01:27:54] Unknown Speaker 3:  
+[01:27:54] Art Bell:  
 Right.
 
 [01:27:54] Art Bell:  
@@ -825,7 +825,7 @@ Yeah, subduction zone.
 [01:28:44] Caller 1 (Tim):  
 That's right, subduction. Okay, I was born and raised in Vancouver Island, and that's that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program is called Vancouver.
 
-[01:29:16] Unknown Speaker 4:  
+[01:29:16] Unknown Speaker 3:  
 I don't know it. What's it called?
 
 [01:29:17] Caller 1 (Tim):  
