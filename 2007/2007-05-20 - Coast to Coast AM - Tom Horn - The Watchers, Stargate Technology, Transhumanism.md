@@ -17,7 +17,7 @@ This is kind of a sad story. Route 66 motels: an endangered species. The Riviera
 
 Beyond the security checkpoint at the National Aeronautics and Space Administration's Ames Research Center at the southern end of San Francisco Bay, a small group gathered in November for a conference on the topic of managing solar radiation. The real subject was much bigger: how to save the planet from the effects of global warming. There was very little talk among the two dozen scientists and other specialists about carbon taxes, alternative energy, or the usual remedies suggested. Many of the scientists were impatient with such schemes. Some were simply calling for international cooperation, policies, and lifestyle changes needed to curb greenhouse gas emissions. Others had concluded the world's politicians and bureaucrats aren't up to the job, and so they believe it's time now to consider radical measures, perhaps a technological quick fix for global warming. Mitigation is not what's happening; it's not going to happen, according to physicist Lowell Wood, who declared at the NASA conference. Actually, he was a star there, I guess, where he served as one of the Pentagon's chief weapons designers and threat analysts. He reportedly enjoys the "Doctor Evil" nickname bestowed by his critics. The time has come, he said, for an intelligent elimination of undesired heat from the biosphere by technical ways and means, which he asserted could be achieved for a tiny fraction of the cost of the bureaucratic suppression of CO2. His engineering approach, he boasted, would provide instant climate gratification. Would he be an interesting guy to interview? Wood advanced several ideas to fix the Earth's climate, including building up Arctic sea ice to make it function like a planetary air conditioner, to in effect suck heat in from the mid latitude heat bath. A surprisingly practical way of achieving this, he said, would be to use large artillery pieces to shoot as much as a million tons of highly reflective sulfate aerosols, or specifically engineered nanoparticles, into the Arctic stratosphere to deflect the sun's rays. Delivering up to a million tons of material via artillery would require a constant bombardment, basically declaring war on the stratosphere. Alternatively, a fleet of B-747 crop dusters could deliver the particles by flying continuously around the Arctic Circle, or a 25-kilometer-long sky hose could be tethered to a military super blimp high above the planet's surface to pump reflective particles into the atmosphere. Now, I'm not saying that these are good ideas, but I sure would like to hear more about them. So, if we can get Mr. Wood or anybody else who thinks these ideas are practical and actually will work, ooh, I want to interview him.
 
-It is not just a TV show. This from Whitley Strieber's Unknown Country. It's a, it's true. Psychics really do help the police solve crimes. In `NewsMonitor.com`, Danny Penman writes, quote: "The Daily Mail has learned that the police are increasingly turning to psychics and mediums for help in their battle against crime. Sources in the National Criminal Intelligence Service say that officers turn to mediums to help them solve the more difficult cases. There's even a database containing the names of official psychics that officers can tap into, 24 hours a day." I wonder if they have to call a 900 number. Just a joke.
+It is not just a TV show. This from Whitley Strieber's Unknown Country. It's a, it's true. Psychics really do help the police solve crimes. In `newsmonster.com`, Danny Penman writes, quote: "The Daily Mail has learned that the police are increasingly turning to psychics and mediums for help in their battle against crime. Sources in the National Criminal Intelligence Service say that officers turn to mediums to help them solve the more difficult cases. There's even a database containing the names of official psychics that officers can tap into, 24 hours a day." I wonder if they have to call a 900 number. Just a joke.
 
 Reports from Canada are coming in as usual, but in one province, UFO sightings are way up for this time of the year. A massive 73 written sightings, a number of telephone interviews places the total for Ontario to a whopping 81 cases as of May 15, 2007. To come into HBCC UFO Research, which is located in Houston, British Columbia, and UFO Info, located in the United Kingdom, a large number of UFO reports came in during the months of January and February. But it was in March when a flurry of fireball sightings were reported. Then an unexpected huge number of cases were received directly after the fireball meteor event. Witnesses are still writing up and sending in some amazing cases, such as the recent triangular UFO sighting, which took place in Ottawa, Ontario, where multicolored lights were moving around in all directions. And if that wasn't enough of an amazing event, it flew a massive triangular craft, witnessed by three people who drew up an excellent diagram of the thing.
 
@@ -32,7 +32,7 @@ Yeah, this is Steve calling from Reno.
 Yes, Steve. Hi.
 
 [00:13:57] Caller 1 (Steve):  
-Why I finally got through? I don't know how many times I've been trying to get hold of you. It's always busy signal.
+Boy, I finally got through. I don't know how many times I've been trying to get hold of you. It's always busy signal.
 
 [00:14:01] Art Bell:  
 Well, here you are.
@@ -44,7 +44,7 @@ Yeah, I got a question. You interviewed Bob Bigelow several weeks ago.
 That's right.
 
 [00:14:09] Caller 1 (Steve):  
-But I didn't hear anything mentioned about his America's X Prize, you know, for the 50 million.
+But I didn't hear anything mentioned about his America's X Prize, you know, for the $50 million.
 
 [00:14:17] Art Bell:  
 I'm not sure where he is in that race, if he wants to be in that race or anything else. So.
@@ -56,7 +56,7 @@ Well, he was offering something himself, from what I'd heard. That
 No, I don't think so. He's wrapping most of his money into his space effort, which is totally non trivial. I think that's absorbing most of his funds right now. So I'm not aware that he's offering a prize nor in a race for one.
 
 [00:14:45] Caller 1 (Steve):  
-Well, not a race per se, but from what I understood, he was you know like the Ansari X Prize. It was a you know everywhere around the world people could enter. Mr. Bigelow was wanting to do something just you know the best.
+Well, not a race per se, but from what I understood, he was you know like the Ansari X Prize. It was a you know everywhere around the world people could enter. Mr. Bigelow was wanting to do something just, you know, domestic.
 
 [00:14:57] Art Bell:  
 I think he would like to see a prize offered, but I don't believe he's offering one.
@@ -176,10 +176,10 @@ My two sons, Jonathan and Jordan.
 Really? And their ages?
 
 [00:19:26] Caller 3:  
-Seventeen and fourteen.
+17 and 14.
 
 [00:19:28] Art Bell:  
-Seventeen and fourteen, and so all three of you saw this.
+17 and 14, and so all three of you saw this?
 
 [00:19:32] Caller 3:  
 Yeah, it was amazing. He was about, I swear, eight feet tall.
@@ -245,10 +245,10 @@ Yeah.
 Yeah, it's a.
 
 [00:22:23] Art Bell:  
-Yeah, I know. I know. It's the same reason, sir, that a lot of radio stations choose not to stream on the web because they make these crazy assumptions about how many people are listening, and then BMI and ASCAP and all the rest of them just levy a gigantic payment on them that that can't be supported.
+Yeah, I know. I know. It's the same reason, sir, that a lot of radio stations choose not to stream on the web because they make these crazy assumptions about how many people are listening, and then BMI and ASCAP and all the rest of them just levy a gigantic payment on them that can't be supported.
 
 [00:22:44] Caller 4 (Tony):  
-Yeah, I understand. I'm in. I'm kind of in that business. My business, they we have to pay ASCAP fees because we play live music at our shop that we own.
+Yeah, I understand. I mean, I'm kind of in that business. My business, they we have to pay ASCAP fees because we play live music at our shop that we own.
 
 [00:22:55] Art Bell:  
 Sure,
@@ -266,7 +266,7 @@ On the internet.
 The only way this is going to get settled, sir, is when they come up with a realistic way of measuring what the actual audience is for any given internet stream,
 
 [00:23:20] Caller 4 (Tony):  
-Yeah. Well, I was just wondering because they're going to pass the bill. They're trying to pass the bill to either stop it or not stop it, January or excuse me, June fifteenth. I would encourage your listeners to call their congressman to say, "Please save internet radio." If
+Yeah. Well, I was just wondering because they're going to pass the bill. They're trying to pass the bill to either stop it or not stop it, January or excuse me, June 15th. I would encourage your listeners to call their congressman to say, "Please save internet radio." If
 
 [00:23:41] Art Bell:  
 Well, one thing you can do is internet talk. You know, you're not going to get levied for that. So, why not consider doing talk on the internet? That you know, they're not going to send you a bill for that.
@@ -284,7 +284,7 @@ Hello.
 Hello, sir.
 
 [00:24:44] Caller 5:  
-Yeah, I want to know. Please, I want to know if the Earth's getting bigger because all these trees and growing everything.
+Yeah, I want to know. Please, I want to know if the Earth's getting bigger because all these trees can grow and everything.
 
 [00:24:53] Art Bell:  
 You want to know if the Earth is getting bigger?
@@ -359,22 +359,22 @@ Barstow.
 Yeah.
 
 [00:27:09] Art Bell:  
-Barstow happens to be one of the hottest places on Earth. I
+Barstow happens to be one of the hottest places on Earth.
 
 [00:27:14] Caller 6:  
-Wouldn't. I don't know. I just came from Las Vegas. That was one of the hottest places on Earth.
+I wouldn't. I don't know. I just came from Las Vegas. That was one of the hottest places on Earth.
 
 [00:27:18] Art Bell:  
-It absolutely is. So what do you think another ten degrees would do to Vegas in the summer?
+It absolutely is. So what do you think another 10 degrees would do to Vegas in the summer?
 
 [00:27:25] Caller 6:  
-Make it a lot more uncomfortable.
+It would make it a lot more uncomfortable.
 
 [00:27:26] Art Bell:  
 It sure would.
 
 [00:27:27] Caller 6:  
-Degrees would be unsustainable. I mean, if the Earth's temperature does rise, it's only going to be a you know two or three degrees, but that would be enough to do significant damage to crops worldwide.
+10 degrees would be unsustainable. I mean, if the Earth's temperature does rise, it's only going to be a you know two or three degrees, but that would be enough to do significant damage to crops worldwide.
 
 [00:27:40] Art Bell:  
 It sure would. And I think that's a direction we're headed. I don't think there. You know, the old theory, two or three decades ago, was that we were about to go into another ice age. They've simply revised that, and I think with solid scientific evidence have proven that indeed we're in the middle instead of global warming. Now that may be attaching itself to a natural cycle of some sort or another. I can't deny that because I can't prove it one way or the other. But I think clearly we're on the rise. First time caller line, you're on the air. Hello. Hello. Going once.
@@ -455,7 +455,7 @@ Bugs. Yes, we did a show that included Bugs. Not more than what a couple of mont
 Yes, he got quite emotional, and I thought that for a Bigfoot
 
 [00:32:22] Art Bell:  
-Researcher,
+Researcher.
 
 [00:32:23] Caller 9:  
 Researcher that he would have been more excited in trying to get with the guy and go dig up the bones and find the make the big find of the century.
@@ -931,7 +931,7 @@ And for many Christians is still.
 Well, is still, but then, but not so much anymore. I mean, Erich von Däniken came along with Chariots of the Gods, Zecharia Sitchin with his Earth Chronicles series, and those guys, what at first felt I can tell you because I was there, and what felt like a challenge to orthodoxy, actually was good for us because it caused scholars on both the Christian and the secular side, and not just Christian, but other religious people of faith, to begin to ask important questions: What are if UFOs are something other than black budget operations? If aliens are something real, then what would the effect be?
 
 [01:38:08] Art Bell:  
-Is that your view, Tom? Do you believe some of these sightings, some of these ships, some of these abductions are real. That that really is going on on Earth now?
+Is that your view, Tom? Do you believe some of these sightings, some of these ships, some of these abductions are real, that that really is going on on Earth now?
 
 [01:38:19] Tom Horn:  
 Absolutely, I do.
@@ -952,24 +952,12 @@ Well, I mean, when I was a child, my dad was a police officer. He also worked wi
 Oh yes, I interviewed Travis a number of times along with his coworkers. It's a very believable abduction story.
 
 [01:42:01] Tom Horn:  
-I think it is believable. I mean, I don't know Travis. I've never met him, but I've talked to Stanton Friedman. Friedman knows him, and he believes his story is true.
-
-[01:42:08] Art Bell:  
-And
-
-[01:42:09] Tom Horn:  
-And I don't know whether his story was connected at all with what my dad had discovered. My dad worked for Del Webb for a long time. Dad was connected on both sides of the law, if you know what I mean. And what I do know, though, is that after his original discovery, and this happened, you have to keep in mind. Here we are, very conservative family. I mean, we don't. There was nothing about aliens or anything that really there was even no classical definitions of it back then. And my aunt, who lived just down the road from us, right after Dad made that discovery, comes up to our house, face ashen white, telling my mother that she had seen some large circular thing hovering above our house. And Mom went outside and didn't see anything. It was a just a few days after that, and I remember this night vividly, that I was asleep, maybe two o'clock in the morning, and all of a sudden my sister, my older sister, begins screaming in a way that you never want to hear a human scream. And I jumped up, as well as did everybody else in the household. We ran into her room, and she was sitting up in bed with her eyes like silver dollars. My dad immediately made me and my brother go back to our room, and it wasn't until years later. In fact, I was pastoring before I knew what that story was about, and my mother told me that she that my sister had woke up in the middle of the night, heard kind of a clicking sound, and felt something touch her feet, and she woke up, and there was light coming in from the bathroom because we always left the light on in the bathroom, and here are these three small bulbous headed beings that today you would just you would classify them as your typical alien greys, but back then there wasn't any description of them, and they were next to her bed, and they were whispering something, or they were talking in a really low voice.
+I think it is believable. I mean, I don't know Travis. I've never met him, but I've talked to Stanton Friedman. Friedman knows him, and he believes his story is true. And I don't know whether his story was connected at all with what my dad had discovered. My dad worked for Del Webb for a long time. Dad was connected on both sides of the law, if you know what I mean. And what I do know, though, is that after his original discovery, and this happened, you have to keep in mind. Here we are, very conservative family. I mean, we don't. There was nothing about aliens or anything that really there was even no classical definitions of it back then. And my aunt, who lived just down the road from us, right after Dad made that discovery, comes up to our house, face ashen white, telling my mother that she had seen some large circular thing hovering above our house. And Mom went outside and didn't see anything. It was a just a few days after that, and I remember this night vividly, that I was asleep, maybe two o'clock in the morning, and all of a sudden my sister, my older sister, begins screaming in a way that you never want to hear a human scream. And I jumped up, as well as did everybody else in the household. We ran into her room, and she was sitting up in bed with her eyes like silver dollars. My dad immediately made me and my brother go back to our room, and it wasn't until years later. In fact, I was pastoring before I knew what that story was about, and my mother told me that she that my sister had woke up in the middle of the night, heard kind of a clicking sound, and felt something touch her feet, and she woke up, and there was light coming in from the bathroom because we always left the light on in the bathroom, and here are these three small bulbous headed beings that today you would just you would classify them as your typical alien greys, but back then there wasn't any description of them, and they were next to her bed, and they were whispering something, or they were talking in a really low voice.
 
 It wasn't English; she didn't have no idea what they were saying, but it just terrified her. And she was looking at them, trying to figure out whether she was asleep, having a nightmare, or whether this was really happening. But her senses told her it was really happening. And these things seemed to have an interest in her feet and her legs, and so they were touching her feet and her legs. And then they one of them walked up and laid its hand on her head. And when it did, she started screaming. Now, Art, that experience didn't stop there; it continued, continues. And what you have to understand is that we this was simply not something that could be adaptable to our world view.
 
 [01:45:04] Art Bell:  
-Of course not.
-
-[01:45:05] Tom Horn:  
-And
-
-[01:45:06] Art Bell:  
-And so how did you adapt to it? I mean, how? Obviously, it launched you into the line of inquiry that you're doing right now, which would be regarded by many Christians as having way across the line. But I get-I guess you got pushed across the line.
+Of course not. And so how did you adapt to it? I mean, how? Obviously, it launched you into the line of inquiry that you're doing right now, which would be regarded by many Christians as having way across the line. But I get-I guess you got pushed across the line.
 
 [01:45:23] Tom Horn:  
 Well, I'm-I'm not as concerned about what people think about me as I am in knowing what the truth is.
@@ -1026,7 +1014,7 @@ Yeah, and I read a news story just this week where now through nanotechnology, t
 You say that you could accept extraterrestrials within your worldview, and I can understand that, but again, if the evidence Tom begins to point to the fact that these are those who created us, or took whatever was on Earth at that time and made us what we are now, could you accept that?
 
 [01:54:18] Tom Horn:  
-No, well, I you know I I'm
+No, well, I you know I'm
 
 [01:54:21] Art Bell:  
 I think you said no.
@@ -1056,7 +1044,7 @@ Yeah, well, that's what.
 But you're wandering beyond that. You're wondering beyond that, and quite clearly, you're flirting with the possibility that it is something else entirely that most Christians would dismiss as demons.
 
 [01:56:28] Tom Horn:  
-Well, even Keel and Vallée and other people have said that sometimes the behavior of these unknowns seems to be the same as what was defined by the early church as demonological. But I don't think that Keel or Vallée would say they are demons. Not in the traditional you know.
+Well, even Keel and Vallée and other people have said that sometimes the behavior of these unknowns seems to be the same as what was defined by the early church as demonological. But I don't think that Keel or Vallée would say they are demons. Not in the traditional, you know, church.
 
 [01:56:54] Art Bell:  
 No, they wouldn't.
@@ -1245,10 +1233,10 @@ Three months ago was the last time. Now let me tell you about this experience ve
 Right.
 
 [02:17:02] Tom Horn:  
-The blankets are folded up beside her. And she so she goes to stand up, and can't stand up. Something's wrong with her legs, and she calls my mother, and my mother comes in and is trying to help her stand up. She can't stand up; her legs won't work. Doesn't have any feeling in them.
+The blankets are folded up beside her. And she so she goes to stand up, and can't stand up. Something's wrong with her legs, and she calls my mother, and my mother comes in and is trying to help her stand up. She can't stand up; her legs won't work. She doesn't have any feeling in them. She can't.
 
 [02:17:23] Art Bell:  
-She can't. All right, Tom, hold it right there. What a break point. We have to break here. Tom Horn is my guest. I can certainly understand how, what he's explaining right now, would have caused a lot of deep thought about what he believes. I'm Art Bell. All of this is becoming much more clear to me now, as the tragedy of what occurred to and is occurring to Tom Horn's sister is becoming clear. We'll get more of it in a moment. All right, Tom, to finish up with your sister, your mom got there. I take it. What from there?
+All right, Tom, hold it right there. What a break point. We have to break here. Tom Horn is my guest. I can certainly understand how, what he's explaining right now, would have caused a lot of deep thought about what he believes. I'm Art Bell. All of this is becoming much more clear to me now, as the tragedy of what occurred to and is occurring to Tom Horn's sister is becoming clear. We'll get more of it in a moment. All right, Tom, to finish up with your sister, your mom got there, I take it. What from there?
 
 [02:17:59] Tom Horn:  
 She said she sat up in the bed, tried to get up, couldn't, and started, you know, crying out. And my mother, my sister lives with my mother now, and my mother came to her, tried to help her stand up and couldn't. That she called the ambulance, and the ambulance came. When the ambulance got there, they actually told her she had had a stroke. That's what they
@@ -1269,7 +1257,7 @@ No, it's well. I didn't know that at one time. There was a point actually at whi
 Okay, some people have had difficulty in finding these things you've been talking about. Where are they?
 
 [02:20:39] Tom Horn:  
-`Officialdisclosure.com`.
+`officialdisclosure.com`.
 
 [02:20:41] Art Bell:  
 And when you get there,
@@ -1391,4 +1379,4 @@ That's right. All right, Tom. We've got to stop here. Your book is Nephilim Star
 Art, thank you for having me on.
 
 [02:36:06] Art Bell:  
-Good night, my friend. All right, everybody, that's it for this weekend. I'll be interested in the emails to see what you took away from this program. In the meantime, everybody have a good week ahead. And here in the Bell household, we're hoping we make it through to June first. Good night.
+Good night, my friend. All right, everybody, that's it for this weekend. I'll be interested in the emails to see what you took away from this program. In the meantime, everybody have a good week ahead. And here in the Bell household, we're hoping we make it through to June 1st. Good night.
