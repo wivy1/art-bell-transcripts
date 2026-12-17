@@ -706,7 +706,7 @@ Okay. One minor point. I'm an industrial engineer, but I didn't come up with the
 [01:22:41] Art Bell:  
 All right, stay right where you are, and we'll be right back to you after the top of the hour. My guest is Gene Meyers, and we will begin taking phone calls after the top of the hour. Tourism in space: 300 tourists to a station in space. How would you like to go from the high desert? This is Coast to Coast AM.
 
-[01:23:05] Ross Mitchell:  
+[01:23:05] Ross Mitchell (recording):  
 800-893-0903. 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [01:23:40] Art Bell:  
@@ -1354,8 +1354,8 @@ Guys are about two or three inches taller.
 [02:21:49] Art Bell:  
 We'll be right back.
 
-[02:22:44] Ross Mitchell:  
-Talk with Art Bell from West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
+[02:22:44] Ross Mitchell (recording):  
+To talk with Art Bell from West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [02:23:01] Art Bell:  
 Once again, here I am. Aside from the obvious fun and erotic aspects of what taking a cruise in space or maybe even to the moon might bring, imagine. I try and imagine you can. Looking back at the earth, that's why I'm playing this. Get you in that mood. Looking back at the earth, watching the continents go by, the rivers, the rainforest. Try and imagine. Just about reaching out, he grabs it from the poem and touching the face of God. What would that be worth? Oh my. What you're hearing tonight is not just pie in the sky. It's entirely plausible, practical, and financially reasonable. All we need is support, and we're going to get to that part here in a minute. Hey, I promise you, in the next few days, we will get high-res photographs of the graphic presentation of exactly what the space station will look like. But as a quick and dirty way, bless his heart, David Adair, who's going to be my guest on Monday night, sent me a couple of faxes. These are just faxes of photographs, and I held one of them up to my studio cam. So if you want to see what it looks like, go to my website right now and hit which is `www.artbell.com` and take a look. And in the next few days, we'll get some good high-res graphics up there. If Gene or David would send them to me by next day, I don't know FedEx or something. I will scan them myself and get them up on the website. I promise you. From Greg down at KABC, the flagship station of the ABC network in Los Angeles, my affiliate there. Many congratulations, Art, on WABC beginning Monday. Greg says, "Welcome home to where most of us eastern radio heads grew up suckling on 77." He's right. I grew up listening to WABC did I'm sure many of you from the east. So obviously, we're looking forward to it. In addition, we're also on 77, 770, if you will, in Albuquerque. And I was talking with the program director of WABC in New York, and he said, "You know something, Art? He said you would actually, from the islands of Hawaii and so forth, be able to listen to 77. You could hear Art Bell from Hawaii all the way across the entire United States to New York, and well out into the Atlantic on one frequency, 77." And he's absolutely right. All right, back now to Gene Meyers. Gene, before we go any further, if you've got a phone number, what I want to do is get you a lot of press. Any magazine, any newspaper who doesn't want to write a story on this has got to be out of their circulation grubbing minds. So, give me a phone number.
@@ -1513,8 +1513,8 @@ It's not that the with the fighter planes is not that the windshield. I mean tha
 [02:40:47] Art Bell:  
 And that sort of thing. All right, Gene, hold on. We're still not done with you. I know you must be getting tired, but we're not getting tired of hearing about it. So there will be more, and again, to borrow from the movie Contact, folks, remember this. Wanna take a ride? This is Coast to Coast AM.
 
-[02:45:44] Ross Mitchell:  
-At area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here is Art.
+[02:45:44] Ross Mitchell (recording):  
+Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here is Art.
 
 [02:46:10] Art Bell:  
 It just fits. Wanna take a ride from Contact? I'll never forget that. Can you imagine in your lifetime soon going to space, going to orbit, going to the moon? Wanna go? Oh man. Man, what a subject! Gene Meyers is here, and he has a plan to take us to space in the next few years. And I'm talking about a luxurious cruise ship kind of stay in space for a couple of weeks, maybe a month, or maybe around the moon and back in our lifetimes. It can be done. It really can be done. This is not high in the sky. This is absolutely possible. We'll tell you more about it in a moment. We're keeping him up way past his bedtime. I'm sure. Gene Meyers is my guest. He's telling us how we can get to space in our lifetimes. As a matter of fact, in a few years, I don't know. This is so exciting for me, and I'm sure it must be the same way for you. Now, again, what I want, I think, what I think needs to happen, and I've been sort of mulling this over in my mind. This idea is so dynamic, so interesting, that all we really need do is make Gene Meyers, available to the press, magazines, newspapers, television shows. This is a fantastic idea, and all we need to do is get the idea out there, and the rest will occur automatically. So, Gene, one more time, if you wouldn't mind, give out the number the press could call you at.
