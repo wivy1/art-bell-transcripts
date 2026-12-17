@@ -955,7 +955,7 @@ Mad Max thing.
 [01:00:24] George Carlin:  
 Yeah, yes, people, the roving bands of maniacs, I call them. The various roving bands of maniacs. There'll be all different kinds. There'll be the ones that got out of the insane asylums, the ones that got out of the prisons. Then there'll be my people, the Scotch Irish, will be wandering across the land, looking for things to drink and your sister. They want to find your sister.
 
-[01:00:45] Unknown Speaker 1:  
+[01:00:45] Art Bell:  
 Your sister.
 
 [01:00:46] George Carlin:  
@@ -1489,7 +1489,7 @@ So you can imagine how I feel about you.
 [01:37:11] George Carlin:  
 Oh wow, yeah, it's very very true. I mean, this culture has degraded all of us to some degree or another, and all you can try to do is to cling to some little portions of yourselves, and I mean self with almost like with a capital S that are important and that define you, and let the rest just fly. That's why I take pleasure in the disasters and in the troubles. And let me say something about this about the millennium thing, the the Y two K, and what you spoke so so directly to before. I think it's kind of wonderful that the arrogance of this species is what will bring it down. If it goes as badly as you say, and if it really sends us back several decades or centuries or whatever to some level of barbarism, I think it's kind of interesting and ironic and poetic and literary that the fact that we have this admiration for triple zero, for round numbers and for a false calculation to start with. Never mind that we're a year off because people are so ignorant that they think the millennium begins with the two and not not ends with the zero.
 
-[01:38:28] Unknown Speaker 2:  
+[01:38:28] Unknown Speaker 1:  
 Right.
 
 [01:38:28] George Carlin:  
@@ -1660,7 +1660,7 @@ Really? Yeah. You know, my biggest sadness is that I do go to sleep. Not my bigg
 [01:49:48] Art Bell:  
 Then listen to me. Tomorrow night,
 
-[01:49:49] Unknown Speaker 3:  
+[01:49:49] Unknown Speaker 2:  
 I don't.
 
 [01:49:50] Art Bell:  
@@ -1705,7 +1705,7 @@ Sure.
 [01:53:09] George Carlin:  
 Got to have a free extra added complimentary bonus gift album for no cost to you. this is 70 minutes of things no one has ever heard of mine. So it's like a new album within the box set.
 
-[01:53:20] Unknown Speaker 4:  
+[01:53:20] Unknown Speaker 3:  
 Oh
 
 [01:53:20] George Carlin:  
@@ -1738,7 +1738,7 @@ In the arcades, you put in a quarter, and for a minute, they'd record your voice
 [01:54:31] Art Bell:  
 That's right. I oh yes, I remember.
 
-[01:54:33] Unknown Speaker 5:  
+[01:54:33] Unknown Speaker 4:  
 Well,
 
 [01:54:33] George Carlin:  
@@ -2005,7 +2005,7 @@ Ah, you know, it's exciting to me. I just love that that punctuation in history 
 [02:05:15] Art Bell:  
 They warned me. East of the Rockies, you're on the air with George Carlin. Good morning.
 
-[02:05:19] Unknown Speaker 6:  
+[02:05:19] Unknown Speaker 5:  
 Hello. Hello.
 
 [02:05:21] George Carlin:  
@@ -2053,11 +2053,8 @@ Right. That's right. Yes, that is right.
 [02:06:23] George Carlin:  
 Well, the thing about words is that they're arbitrary designations, and they freeze meaning. They don't allow for nuance or any sort of spectrum, and that's one of the difficulties and limitations of language. And then when you add religious superstition and fear, guilt, and shame of the human body, this is what religion has done to us in this area of obscenity. It has taken the human body, its functions concerning sex, and and as it happens, excretory procedures, and and assigned to it an evil, a bad attitude. I'm sorry, I'm not being too articulate about it.
 
-[02:06:59] Unknown Speaker 7:  
-Yes,
-
 [02:06:59] Art Bell:  
-You are.
+Yes, you are.
 
 [02:07:00] George Carlin:  
 I'm trying to rush, but but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but but these two things are considered obscene, and and these are the most irrepressible forces in nature.
@@ -2116,7 +2113,7 @@ Well, there is erosion. I mean, Newsweek would not have even put that much in th
 [02:09:43] Art Bell:  
 Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
 
-[02:09:57] Unknown Speaker 8:  
+[02:09:57] Unknown Speaker 6:  
 No,
 
 [02:09:57] George Carlin:  
@@ -2413,7 +2410,7 @@ Think so?
 [02:29:42] Caller 11:  
 Oh yeah.
 
-[02:29:42] Unknown Speaker 9:  
+[02:29:42] Unknown Speaker 7:  
 What
 
 [02:29:43] Art Bell:  
