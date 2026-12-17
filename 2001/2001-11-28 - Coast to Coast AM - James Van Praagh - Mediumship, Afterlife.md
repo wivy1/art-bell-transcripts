@@ -2150,7 +2150,7 @@ Yeah, it's hard. It's hard, and it takes years and years of development. When I 
 So in James' private life, there are times when you turn off the psychic switch and you sit down and watch a good movie or do whatever else you like to do in life that is a diversion from what you do.
 
 [02:24:26] James Van Praagh:  
-Oh yeah, and that comes from development. I wrote in Heaven and Earth, the new book. I wrote a development circle. And what the development circle is, there are ways that you learn how to open yourself up and close yourself down. And that is, you know what? That's such a vital part of development in intuition and mediumship and so many practices, practitioners out there, or teachers, do not teach that basic fundamental.
+Oh, yeah. And that comes from development. And I wrote in *Heaven and Earth*, the new book, I wrote a development circle. And what the development circle is, there are ways that you learn how to open yourself up and close yourself down. And that is- you know what? That's such a vital part of development in intuition and mediumship. And so many practices- practitioners out there, or teachers, do not teach that basic fundamental.
 
 [02:24:50] Art Bell:  
 And that's probably a pretty big pitfall, isn't it?
@@ -2168,10 +2168,10 @@ Hi. Hello. Hello. Hello.
 Yes, go ahead, ma'am.
 
 [02:25:23] Caller 16:  
-Hoping it's me, it's on. It is. Yes, I have a question. I wonder if we're troubled, troubling to the departed.
+Hoping it's me, it's on. It is. Yes, I have a question. I wonder if we're troubled- troubling to the departed.
 
 [02:25:32] James Van Praagh:  
-If we keep on thinking about them.
+If we keep on thinking about them?
 
 [02:25:34] Caller 16:  
 Yes, and when we talk to them all day long, which I do quite a bit because we were married 60 years.
@@ -2180,10 +2180,10 @@ Yes, and when we talk to them all day long, which I do quite a bit because we we
 I know, honey. He's around you strong.
 
 [02:25:43] Art Bell:  
-Well, but your question is a pretty good one. In other words, is there, in some way, is she maintaining a tie that might not be good for the spirit?
+Well, but her question is a pretty good one. In other words, is there- in some way, is she maintaining a tie that might not be good for the spirit?
 
 [02:25:54] James Van Praagh:  
-It's a very good question, and the answer is yes or no. And what I'll say to you is this: It is like us in a room when the telephone is ringing and ringing and ringing, and we want to just leave the room because we have other things to do. We have that darn phone keeps on ringing. We have to answer it.
+It's a very good question, and the answer is yes or no. And what I'll say to you is this: It is like us in a room when the telephone is ringing and ringing and ringing, and we want to just leave the room because we have other things to do. We have- that darn phone keeps on ringing, and we have to answer it.
 
 [02:26:09] Art Bell:  
 Right.
@@ -2201,7 +2201,7 @@ It holds. Yes. In a way, in a way, Art, it's holding them back. Yeah. In a way, 
 Well, that's kind of a tough love message, but it makes sense.
 
 [02:27:16] James Van Praagh:  
-Well, that's. I have to tell you what I know.
+Well, that's- I have to tell you what I know.
 
 [02:27:19] Art Bell:  
 Yes, thank you. I appreciate that. East of the Rockies, you're on the air with James Van Praagh. Hi.
