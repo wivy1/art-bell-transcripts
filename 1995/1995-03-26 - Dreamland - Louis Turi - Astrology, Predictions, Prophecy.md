@@ -1007,8 +1007,11 @@ Okay, and do you foresee the daggers of Agamotto being found?
 [00:58:17] Louis Turi:  
 Absolutely, too, but you have to give a time here. That's not going to be done overnight.
 
-[00:58:21] Art Bell:  
-Okay. Thank you. Thank you very much for the call. And on the first-time caller line, you're on the air with Dr. Turi.
+[00:58:21] Caller 12:  
+Okay. Thank you.
+
+[00:58:22] Art Bell:  
+Thank you very much for the call. And on the first-time caller line, you're on the air with Dr. Turi.
 
 [00:58:28] Caller 13:  
 Yes, I'm calling from Grass Valley, California.
