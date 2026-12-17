@@ -2487,10 +2487,10 @@ Ridiculous. That really is ridiculous, and everything's down south, and it's blo
 On our local weather, they said the jet stream was just completely skipping Alaska and heading down south.
 
 [02:24:29] Art Bell:  
-That's what it looks like, and that's what's got the northwest, I believe, in trouble. I
+That's what it looks like, and that's what's got the northwest, I believe, in trouble.
 
 [02:24:33] Caller 33:  
-Think so.
+I think so.
 
 [02:24:34] Art Bell:  
 Well, that's fine. Now we've done it. We've screwed up the jet stream. Damn rockets! All right, thank you for the call.
