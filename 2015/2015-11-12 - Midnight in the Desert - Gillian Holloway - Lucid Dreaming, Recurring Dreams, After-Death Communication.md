@@ -5,13 +5,13 @@
 **Topics:** Lucid Dreaming, Recurring Dreams, After-Death Communication  
 
 [00:00:00] Art Bell:  
-I don't know why I say that. I just give all three greetings and then I say good evening at the end of it all. Okay, so two rules for this show: two rules only, and those would be no bad language because little ones listen to this program, and only one call per show. That's it. I know I don't look over at the wormhole often enough, but Mark, I don't know, he got my attention tonight. Such a simple little statement. He says, " Art, why do two UFOs never? Why do they never look the same? They never look the same." He misspelled a couple things, bad Mark. And don't use the number two. Write out T W O. Nevertheless, what a hell of a good question. In all my years, now many, I have not seen two actually two UFOs that could be said to be identical. Now maybe they've got you know more than Ford and Chevy in the UFO manufacturing business up there somewhere, and maybe there are millions of races visiting. Who knows? But I thought what a good question. Anybody else thought about that? They never look the same. They're always different, right? Even if they're a little foggy, or even if they're clear, they're always different. Why would that be?
+I don't know why I say that. I just give all three greetings and then I say good evening at the end of it all. Okay, so two rules for this show: two rules only, and those would be no bad language because little ones listen to this program, and only one call per show. That's it. I know I don't look over at the wormhole often enough, but Mark, I don't know, he got my attention tonight. Such a simple little statement. He says, "Art, why do two UFOs never? Why do they never look the same? They never look the same." He misspelled a couple things, bad Mark. And don't use the number two. Write out T W O. Nevertheless, what a hell of a good question. In all my years, now many, I have not seen two actually two UFOs that could be said to be identical. Now maybe they've got you know more than Ford and Chevy in the UFO manufacturing business up there somewhere, and maybe there are millions of races visiting. Who knows? But I thought what a good question. Anybody else thought about that? They never look the same. They're always different, right? Even if they're a little foggy, or even if they're clear, they're always different. Why would that be?
 
 Well, okay, some good news and mostly bad news. Good news, I guess, is that the United States claims that we flew a drone in the right place and we killed Jihadi John. You know the guy with a British accent cutting off American heads. So they may be picking up pieces of Jihadi John right now, or not. But they think they got him, pretty sure. In other, not such good news, Kurdish Iraqi fighters launched a long-awaited offensive to retake the strategic town of Sinjar from the Islamic State group, you know ISIS, and it looks like early reports are they're doing well. They broke supply lines, and so now they've got to push on in. Twin suicide bombings, courtesy of ISIS, struck in southern Beirut, killing at least 43 people, wounding scores more. So again, ISIS. I will tell you that whole part of the world right now, and I'm afraid I even include Egypt to some degree in it. Maybe Italy soon. This is spreading like a horrible virus. It's like a bomb went off in that part of the world. Even Europe in general doesn't seem that safe, and may not be unless we stop these fools. It's like a bomb went off in that whole part of the world, and I got to tell you, we lit the fuse. Back with Iraq, we have ourselves to thank for what's going on over there right now.
 
-For months and months, our Marco Rubio's campaign has sort of, well, they've worked out of a garage, for example, right? Now, all of a sudden, it looks like Rubio might be getting some traction. I told you I thought he might be the one, and so they're moving on up, and they've got actual campaign headquarters now, out of the garage. It's a ways from there to the presidency, but you never know, right? Moving on up, and then the federal government is proposing Thursday. This is pretty incredible to ban smoking inside and out of public housing nationwide. You can imagine what kind of reaction this is getting nationwide. Probably not so good. Even non-smokers are saying, " My God, the government not passing a law against doing something that is legal for citizens to do inside their own home." Yeah, I love government too.
+For months and months, our Marco Rubio's campaign has sort of, well, they've worked out of a garage, for example, right? Now, all of a sudden, it looks like Rubio might be getting some traction. I told you I thought he might be the one, and so they're moving on up, and they've got actual campaign headquarters now, out of the garage. It's a ways from there to the presidency, but you never know, right? Moving on up, and then the federal government is proposing Thursday. This is pretty incredible to ban smoking inside and out of public housing nationwide. You can imagine what kind of reaction this is getting nationwide. Probably not so good. Even non-smokers are saying, "My God, the government not passing a law against doing something that is legal for citizens to do inside their own home." Yeah, I love government too.
 
-Well, all right. Coming up is a very, very, very interesting show. Dr. Gillian Holloway has been on the faculty of Marylhurst University in Portland, Oregon, for 21 years, and is dedicated to making dreams more accessible to everyone. I love these shows; I really do. Her research into the meaning of dreams is known internationally, and she is the author of four books on working with dream messages to change our lives. Her work has been featured in the Washington Post, the New York Times health blog, magazines like Shape, Allure, Cosmopolitan, Self, and Woman's World. She is a veteran of over 500 radio and television interviews. She should be wearing a flak jacket or something. She leads private dream discussion groups and appears as a trainer and speaker for those interested in dream analysis. So, coming up in a moment, if you will, simply stay about where you are. Dr. Gillian Holloway is going to be here, and I'm sure she's going to get an opportunity to talk to you about your dreams. And I know she's going to hear about one of mine, and you're probably going to want to hear it too. I debated and debated about talking about this dream, but it was so genuinely funny that there's just no way I can not do it. My wife said, " Don't do it." No, I'm going to tell this dream. Everybody dreams, so everybody's going to be interested tonight. Stay right where you are. This is Midnight in the Desert.
+Well, all right. Coming up is a very, very, very interesting show. Dr. Gillian Holloway has been on the faculty of Marylhurst University in Portland, Oregon, for 21 years, and is dedicated to making dreams more accessible to everyone. I love these shows; I really do. Her research into the meaning of dreams is known internationally, and she is the author of four books on working with dream messages to change our lives. Her work has been featured in the Washington Post, the New York Times health blog, magazines like Shape, Allure, Cosmopolitan, Self, and Woman's World. She is a veteran of over 500 radio and television interviews. She should be wearing a flak jacket or something. She leads private dream discussion groups and appears as a trainer and speaker for those interested in dream analysis. So, coming up in a moment, if you will, simply stay about where you are. Dr. Gillian Holloway is going to be here, and I'm sure she's going to get an opportunity to talk to you about your dreams. And I know she's going to hear about one of mine, and you're probably going to want to hear it too. I debated and debated about talking about this dream, but it was so genuinely funny that there's just no way I can not do it. My wife said, "Don't do it." No, I'm going to tell this dream. Everybody dreams, so everybody's going to be interested tonight. Stay right where you are. This is Midnight in the Desert.
 
 Dr. Gillian Holloway, welcome to Midnight in the Desert.
 
@@ -85,7 +85,7 @@ I'm going to tell you about one, despite my thinking I probably ought not.
 And those are the best kind.
 
 [00:11:22] Art Bell:  
-Really? Okay. Well, so here it was. This just happened like a couple days ago, and I was having this dream, and I was sitting somewhere. I don't remember where, but what I do remember is some big fat dude came along and planted his butt on my hand, and I was saying, " Hey, that's my hand." I'm yanking on my hand, right? Trying to pull it out from under his butt, but it's big and it's heavy, and I can't get it out. And that's the instant I woke up, and with one last tug, I pulled my right hand out from under my butt. Interpret that one, Gillian. And I was laughing. I told my wife she was cracking up.
+Really? Okay. Well, so here it was. This just happened like a couple days ago, and I was having this dream, and I was sitting somewhere. I don't remember where, but what I do remember is some big fat dude came along and planted his butt on my hand, and I was saying, "Hey, that's my hand." I'm yanking on my hand, right? Trying to pull it out from under his butt, but it's big and it's heavy, and I can't get it out. And that's the instant I woke up, and with one last tug, I pulled my right hand out from under my butt. Interpret that one, Gillian. And I was laughing. I told my wife she was cracking up.
 
 [00:12:15] Gillian Holloway:  
 Well, was this your right hand by any chance?
@@ -121,7 +121,7 @@ Maybe my brain is preparing for a bigger butt.
 Let's hope not. Shoot.
 
 [00:12:45] Art Bell:  
-No idea. Anyway, now that that's out of the way, we can get into real stuff here. But it really was a dream, and the funny part of it was that I woke up, and my final action was a final tug, pulling my own hand out. I went, " Oh man, it's my own butt."
+No idea. Anyway, now that that's out of the way, we can get into real stuff here. But it really was a dream, and the funny part of it was that I woke up, and my final action was a final tug, pulling my own hand out. I went, "Oh man, it's my own butt."
 
 [00:13:07] Gillian Holloway:  
 Well, I'm glad you shared that because that kind of clears the air, doesn't it?
@@ -166,7 +166,7 @@ Well, it's you're not alone. In fact, the people who are studying it still don't
 So you become self-aware, full awareness. You're talking about oh, as in now, awake, full awareness within the dream.
 
 [00:17:43] Gillian Holloway:  
-Oh, absolutely, absolutely. And there are the way I hear about this most is through my research with people who are having communications. They say with the dead, where they meet their grandmother, and she comes back, and they say, " Shoot, Grandma! I thought you were dead. Am I dreaming? Are you here?" And Grandma says, " Oh, yeah, I'm here, and yeah, you're dreaming. I'm in your dream." And the person's completely aware they're dreaming, and then they have their little visit.
+Oh, absolutely, absolutely. And there are the way I hear about this most is through my research with people who are having communications. They say with the dead, where they meet their grandmother, and she comes back, and they say, "Shoot, Grandma! I thought you were dead. Am I dreaming? Are you here?" And Grandma says, "Oh, yeah, I'm here, and yeah, you're dreaming. I'm in your dream." And the person's completely aware they're dreaming, and then they have their little visit.
 
 [00:18:14] Art Bell:  
 Yeah, that's pretty wild. All right, boy, that's really wild. Now, let me be absolutely clear here. This is, in other words, you're in a sleep state, right? It begins in a sleep state, or not?
@@ -184,7 +184,7 @@ Well, that's not typical. But they have had people in the sleep laboratories tha
 Oh yes,
 
 [00:19:02] Gillian Holloway:  
-But they can give a special signal with a prearranged signal to say, " Oh, I'm dreaming now, guys. Make note. I'm doing the signal for you."
+But they can give a special signal with a prearranged signal to say, "Oh, I'm dreaming now, guys. Make note. I'm doing the signal for you."
 
 [00:19:10] Art Bell:  
 Indicating awareness.
@@ -282,7 +282,7 @@ And he was an amazing man, an absolutely amazing man. And-
 [00:24:06] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. At least 37 have been killed and 180 injured after a suicide bomb attack in Beirut. ISIS are claiming responsibility for the twin suicide attacks on the Shia majority suburb of Lebanon's capital. They stated on social media that one bomber had parked a motorcycle rigged with explosives, detonated it, and the other detonated his suicide vests in the crowds that gathered after the first explosion. A third bomber was found dead at the scene. His suicide vest had not yet been detonated. The governor of Utah has condemned the decision of Judge Scott Johansen in taking away a baby from lesbian foster parents, putting the child in the care of a heterosexual couple. Governor Gary Herbert told reporters he may not like the law, but he should follow the law. We don't want to have activism on the bench in any way, shape, or form. He also added that the judge should not quote inject his personal beliefs and feelings into superseding the law. The decision, however, has not been reversed. Utah's Division of Child and Family Services are looking to challenge the ruling. Reports say that Judge Johansen has a bizarre ruling record. He once sent a teen to juvenile detention after a poor report card, and in 2012 had a girl's ponytail cut off in court. The girl was being punished for cutting a three-year-old's hair.
 
-A mayoral race in Florida was said to have been decided by a game of poker. A local election in the town of Bradenton, Florida, with a population of 1,482, resulted in a tie. The Manatee County election supervisor told the press, " The state of Florida and the charter for Bradenton Beach specifies that in case of an absolute tie, this tie will be settled by drawing for lots, but they don't define what lots really are." They discussed flipping a coin, rolling dice, and rock-paper-scissors, but the fairest way to settle the race resulted in a four-dollar pack of poker cards from a Walgreens. Mayor Jack Clarke lost the game, making Bill Shearon mayor once more. Shearon made headlines in 2013 when he had won a past mayoral election by only 17 votes, becoming the first legally blind mayor in all of Florida. Tuesday marked the 40th anniversary of the famous shipwreck of the Edmund Fitzgerald. The ship, caught in hurricane-force winds on Lake Superior, was in Canadian waters, approximately 530 feet deep, when it sank just 17 miles from Whitefish Bay. A distance that maritime enthusiasts and experts say could have been traversed in less than an hour. The ship, carrying iron ore pellets, was found almost a year later at the bottom of the bay. No distress signals were sent, and of the 29 aboard the ship, every single crew member is said to have vanished without a trace. This has been Amy Martin for Dark Matter Network News.
+A mayoral race in Florida was said to have been decided by a game of poker. A local election in the town of Bradenton, Florida, with a population of 1,482, resulted in a tie. The Manatee County election supervisor told the press, "The state of Florida and the charter for Bradenton Beach specifies that in case of an absolute tie, this tie will be settled by drawing for lots, but they don't define what lots really are." They discussed flipping a coin, rolling dice, and rock-paper-scissors, but the fairest way to settle the race resulted in a four-dollar pack of poker cards from a Walgreens. Mayor Jack Clarke lost the game, making Bill Shearon mayor once more. Shearon made headlines in 2013 when he had won a past mayoral election by only 17 votes, becoming the first legally blind mayor in all of Florida. Tuesday marked the 40th anniversary of the famous shipwreck of the Edmund Fitzgerald. The ship, caught in hurricane-force winds on Lake Superior, was in Canadian waters, approximately 530 feet deep, when it sank just 17 miles from Whitefish Bay. A distance that maritime enthusiasts and experts say could have been traversed in less than an hour. The ship, carrying iron ore pellets, was found almost a year later at the bottom of the bay. No distress signals were sent, and of the 29 aboard the ship, every single crew member is said to have vanished without a trace. This has been Amy Martin for Dark Matter Network News.
 
 [00:27:06] Art Bell:  
 So, Dr. Gillian Holloway is my guest, and it's all about dreams, and that's why I know you're stacking up like cordwood. Everybody has them. There are realms beyond the, in quotes, common dream, and I love talking about those. And those are lucid dreaming, which I'm understanding a little bit better now. And of course, OBEs, and so we're talking about all of that, and it's all sort of, I guess, wound together. Anyway, a dream interpreter is here. Is that what you would call yourself, Dr. Holloway?
@@ -312,7 +312,7 @@ That's one way to think about it.
 Yes. I guess so. But sometimes you have a dream. And then later it comes true. But the problem with this is you can't. There's no little label that flashes as you're having the dream, saying precognitive, precognitive warning, precognitive. You can't know when you're having that dream until it actually happens.
 
 [00:28:54] Gillian Holloway:  
-Yeah, that is that's the rub, as we say. The more you know about your dreams, the more you pay attention in general, the more likely you are to have some kind of a gut reaction to the dream when you wake up that you can take forward that quickens your sense of recognition. But you're right. In very few instances, do we know that we're having a precognitive dream, unless it's a lucid dream, and then people have had the experience of being told or hearing a voice or saying, " Be sure to remember this tomorrow." So the more lucid, that's an argument for learning a little bit about how to be more lucid in your dreams, because you have a lot better shot at recognizing, especially any kind of a warning that you have in a dream.
+Yeah, that is that's the rub, as we say. The more you know about your dreams, the more you pay attention in general, the more likely you are to have some kind of a gut reaction to the dream when you wake up that you can take forward that quickens your sense of recognition. But you're right. In very few instances, do we know that we're having a precognitive dream, unless it's a lucid dream, and then people have had the experience of being told or hearing a voice or saying, "Be sure to remember this tomorrow." So the more lucid, that's an argument for learning a little bit about how to be more lucid in your dreams, because you have a lot better shot at recognizing, especially any kind of a warning that you have in a dream.
 
 [00:29:46] Art Bell:  
 Okay, I've heard that it's even possible for two people to have the same dream at the same time, and have them be lucid dreams-true or false?
@@ -354,7 +354,7 @@ Oh, okay.
 Anyway, so you could actually cook up a dream to fix something in your life or improve something.
 
 [00:31:34] Gillian Holloway:  
-Yes, you can ask for another perspective. You can ask for an aerial view. You can ask, " What am I missing?"
+Yes, you can ask for another perspective. You can ask for an aerial view. You can ask, "What am I missing?"
 
 [00:31:40] Art Bell:  
 An aerial view, really? Now,
@@ -468,7 +468,7 @@ It can be yes, it can be, and there are all sorts of romantic scenarios, erotic 
 Well then we need to have a different doctor on.
 
 [00:38:57] Gillian Holloway:  
-Yeah. Well then that can be a clue that if you ask yourself, " Does this make any kind of sense at all when you wake up?" and the answer is no, then you've got a symbolic dream on your hands. Thankfully, and you can start to look at, you know, why Carol Burnett, why
+Yeah. Well then that can be a clue that if you ask yourself, "Does this make any kind of sense at all when you wake up?" and the answer is no, then you've got a symbolic dream on your hands. Thankfully, and you can start to look at, you know, why Carol Burnett, why
 
 [00:39:18] Art Bell:  
 Carol Burnett, really?
@@ -702,7 +702,7 @@ Well, visitation dreams or after death communication dreams are qualitatively ve
 So that is almost a verified way of actually communicating with those who have passed away. And wow, yeah, what leads you down the path of authenticity makes you believe it's real?
 
 [00:51:20] Gillian Holloway:  
-Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very very different. They're on all points. The visually they're different. In the conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, " But aren't you dead?" I mean, they know. Am I dreaming? They're asking. This is part of the conversation.
+Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very very different. They're on all points. The visually they're different. In the conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. Am I dreaming? They're asking. This is part of the conversation.
 
 [00:51:57] Art Bell:  
 If you can push yourself to the lucid state within that dream, then yes, right?
@@ -786,7 +786,7 @@ No, it's not hypnosis. It's like a meditation. So if someone were driving, you k
 Uh huh. Yeah, don't do this while driving. Definitely. All right. Just for fun, I want to hear what it sounds like. Here it is.
 
 [00:56:10] Gillian Holloway (recording):  
-Hello, and welcome to a simple meditation on lucid dreaming called " Doorways to Lucid Dreams." My name is Gillian Holloway. First of all, keep in mind, lucid dreaming is perfectly natural. People have been having lucid dreams since we've been talking about dreams, so there's nothing extraordinary about this undertaking.
+Hello, and welcome to a simple meditation on lucid dreaming called "Doorways to Lucid Dreams." My name is Gillian Holloway. First of all, keep in mind, lucid dreaming is perfectly natural. People have been having lucid dreams since we've been talking about dreams, so there's nothing extraordinary about this undertaking.
 
 [00:56:34] Art Bell:  
 Okay.
@@ -846,7 +846,7 @@ Yeah. Oh, yeah. This is so. That's one of the myths about lucid dreaming, and I 
 Well, is there when you suddenly come to a lucid state? Is it a shock?
 
 [01:02:32] Gillian Holloway:  
-It can be. So a lot of people report that the first few times they become lucid, they wake up because they get all excited and they're like, " Wow!" and then they bam, they're awake, and that's a problem for people who are trying to learn. But it need not be such a shock. What happens more naturally, more organically, if you will, is as people pay attention to their dreams, they read about them, they talk about them with other folks. They begin to notice that they're dreaming while they're in the movie, so to speak, and that is not such a big shock. For example, years ago when I started to become lucid, I would find myself telling somebody about the dream I just had, and saying something like, " A couple of dreams back, I had this great thing that happened," and they'll, and then the other person would say, " Well, we're dreaming now. You know that, right?" And so it was a more subtle effect, and so I never awakened from that. And in talking with other students and other dream enthusiasts, I find that that's pretty common. So when it's more gradual, you actually retain more control, and you don't pop out and become awake.
+It can be. So a lot of people report that the first few times they become lucid, they wake up because they get all excited and they're like, "Wow!" and then they bam, they're awake, and that's a problem for people who are trying to learn. But it need not be such a shock. What happens more naturally, more organically, if you will, is as people pay attention to their dreams, they read about them, they talk about them with other folks. They begin to notice that they're dreaming while they're in the movie, so to speak, and that is not such a big shock. For example, years ago when I started to become lucid, I would find myself telling somebody about the dream I just had, and saying something like, "A couple of dreams back, I had this great thing that happened," and they'll, and then the other person would say, "Well, we're dreaming now. You know that, right?" And so it was a more subtle effect, and so I never awakened from that. And in talking with other students and other dream enthusiasts, I find that that's pretty common. So when it's more gradual, you actually retain more control, and you don't pop out and become awake.
 
 [01:03:48] Art Bell:  
 Okay. Well, assuming you don't pop out out of shock and become awake, and that I get. Can you describe to us using words? And I know it's tough to describe, but it's in other words, I know what a dream is like for me, and it's just a dream. I haven't managed the lucid part yet, so I'm trying to understand if I were to pop into a lucid state, how I would sort of know that. Would I still see the dream unfolding in front of me? A dream that I mean, you're almost always part of your own dream, right? In some way, and I-it's kind of like you'd have to be standing back from it and watch it unfold like a movie, as opposed to suddenly being or being part of it.
@@ -858,7 +858,7 @@ Well, gosh, you're smart. That's one of the giveaways, Art, is the point of view
 Ooh.
 
 [01:05:20] Gillian Holloway:  
-I had a dream where I said, " Well, where's the dog?" And somebody said, " Well, she's on the couch." And I looked up, and the couch was floating on the ceiling. And I thought, "You know what? Couches don't float." And then I knew I was dreaming.
+I had a dream where I said, "Well, where's the dog?" And somebody said, "Well, she's on the couch." And I looked up, and the couch was floating on the ceiling. And I thought, "You know what? Couches don't float." And then I knew I was dreaming.
 
 [01:05:32] Art Bell:  
 Yes, good observation.
@@ -867,7 +867,7 @@ Yes, good observation.
 Yeah. So that was you know that can happen. You don't have to pop out of your body to have those types of realizations.
 
 [01:05:43] Art Bell:  
-So can you wake up in the morning? And now I'm talking just about the average dream, and say, oh, that was an important dream, or that was a precognitive dream. I in my life have had one precognitive absolute experience, which I will save everybody from hearing, and because I'm not going to repeat it. But this was while I was very much awake. It's possible to have precognitive dreams while you're asleep. We talked about it a while ago. But how would you know it's precognitive unless it was saying something like " Buy Apple stock now, quickly, buy, buy, buy!" or whatever? How would you know unless it was suggesting something in the future? And I'm not sure I've ever had a suggestion about the future. It's always been the past.
+So can you wake up in the morning? And now I'm talking just about the average dream, and say, oh, that was an important dream, or that was a precognitive dream. I in my life have had one precognitive absolute experience, which I will save everybody from hearing, and because I'm not going to repeat it. But this was while I was very much awake. It's possible to have precognitive dreams while you're asleep. We talked about it a while ago. But how would you know it's precognitive unless it was saying something like "Buy Apple stock now, quickly, buy, buy, buy!" or whatever? How would you know unless it was suggesting something in the future? And I'm not sure I've ever had a suggestion about the future. It's always been the past.
 
 [01:06:37] Gillian Holloway:  
 Sometimes there's a sensation, you know, and an intuition or a wave of feeling or knowing that comes over you in the morning when you think about a dream, and a lot of people have reported to me that they've dreamt about someone on the other side of the world that they were connected to and thought, you know what, I'm just going to give him a call today, and sure enough, something was happening that day, and they were able to provide a warning or one woman stopped a friend who had the pills all out on his bedside table. He was all ready to commit suicide, and her call, he said, stopped him.
@@ -936,7 +936,7 @@ Okay.
 Here's the talk. Are you ready? Yes, we're going to take calls, and so if you would like to connect with us and continue this conversation or enlarge on it, you can call our national phone number. I have about six lines available for you on that number, area code 952-225-5278, 952-225-5278. Now we have something called a first time caller line. If you have never called the show previously, you may call this once. It's a one shot deal, so make it worth it. First time callers at area code 775-285-5800 5800. One more time, first-time callers at area code 775-285-5800. Now, finally, you can call us on Skype. We really like Skype calls because it makes you sound so good. As long as you're using, I mean, for example, your iPhone. You can download Skype. It's free, free, free, free. Once you get Skype, you can enter us. You go to add a contact and put in MITD51 for North America, America and Canada. MITD51, just the letters and then the numbers all together, no spaces, and then we'll be in your contact list. If you're outside North America, and I mean anywhere outside North America in the rest of the world, we are MITD55. That's MITD55. After that, we'll always be in your contact list, and you can look down there and go and call us instantly at no charge whatsoever, and sound like a million bucks. How's that for a deal? I'm Art Bell.
 
 [01:14:02] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. Authorities in Friendship, Wisconsin, have found the owner of a casket which mysteriously appeared on an Adams County highway. The mystery casket's owner said that it had disappeared after transporting it in a boat. The coffin is said to be one used in a Halloween hayride by a nonprofit organization. The original posts on social media by Adams County Sheriff's Office read, " If this fell off the back of your truck over the weekend, get in touch with us. It's a little creepy, and we'd like to get it back to you." The pristine casket seemed to be undamaged, with locking mechanisms still intact, though it was missing its fabric and other lining. Astronomers have discovered a new Venus-like planet in a neighboring star system, located just 39 light years away. GJ 1132b orbits a red dwarf star, only one fifth the size of our sun. The star is also cooler and much fainter than our own sun, emitting just one two hundredth as much light. GJ 1132b circles its star every 1.6 days at a distance of 1.4 million miles, which is much closer than the 36 million mile orbit of Mercury in our own solar system. It also has a mass 60 percent larger than Earth's and is 16 percent larger, with a diameter of 9,200 miles. Though extremely hot, scientists speculate that it could still house some sort of an atmosphere. David Charbonneau of the Harvard Smithsonian Center for Astrophysics said in a press briefing, " Our ultimate goal is to find a twin Earth, but along the way, we found a twin Venus." The team has requested follow-up observations with both Hubble and Spitzer telescopes to see if the new world may even have undetected sister planets.
+Dark Matter Network News. This is Amy Martin. Authorities in Friendship, Wisconsin, have found the owner of a casket which mysteriously appeared on an Adams County highway. The mystery casket's owner said that it had disappeared after transporting it in a boat. The coffin is said to be one used in a Halloween hayride by a nonprofit organization. The original posts on social media by Adams County Sheriff's Office read, "If this fell off the back of your truck over the weekend, get in touch with us. It's a little creepy, and we'd like to get it back to you." The pristine casket seemed to be undamaged, with locking mechanisms still intact, though it was missing its fabric and other lining. Astronomers have discovered a new Venus-like planet in a neighboring star system, located just 39 light years away. GJ 1132b orbits a red dwarf star, only one fifth the size of our sun. The star is also cooler and much fainter than our own sun, emitting just one two hundredth as much light. GJ 1132b circles its star every 1.6 days at a distance of 1.4 million miles, which is much closer than the 36 million mile orbit of Mercury in our own solar system. It also has a mass 60 percent larger than Earth's and is 16 percent larger, with a diameter of 9,200 miles. Though extremely hot, scientists speculate that it could still house some sort of an atmosphere. David Charbonneau of the Harvard Smithsonian Center for Astrophysics said in a press briefing, "Our ultimate goal is to find a twin Earth, but along the way, we found a twin Venus." The team has requested follow-up observations with both Hubble and Spitzer telescopes to see if the new world may even have undetected sister planets.
 
 Scientists have discovered a new species of duck-billed dinosaur, Probrachylophosaurus, given the nickname Super Duck, is said to have lived 79 million years ago, according to PLOS ONE. The previously undiscovered species of dinosaur showcases an evolutionary transition from an earlier duck-billed species to other dinosaur descendants. Evidence of the new dino was first uncovered in 2007 as a crew excavated an area of north-central Montana. After returning from the dig, they had discovered most of the skull and postcranium of the new dinosaur species. According to one of the paleontologists, "The Late Cretaceous of western North America is the only place in the world where we can do these kinds of intense paleobiological studies on dinosaurs. Nowhere else combines the precise dating of rocks coupled with an exceptional fossil record that has been so extensively collected." Read more about this new discovery on `sciencedaily.com`. This has been Amy Martin for Dark Matter Network News.
 
@@ -956,7 +956,7 @@ Hi. I have a dream I would like analyzed.
 Okay.
 
 [01:17:27] Caller 1 (Chelsea):  
-So, a little bit of context. Somebody wrote in the snow of my car, " I love you with a big heart." Now I'm, I have this huge crush on this German guy in my math class, so I was kind of hoping it was him. But anyway, the dream was that somebody had left this Tom Petty record on my car, and it's one of those records that has a big heart on it, and so I go to the record store and I say, " Who left this record on my car?" And the record store owner says, " Oh, it was this foreign blonde guy." So my question is: Is that just wishful thinking, or am I, is it intuition, and am I picking up on something?
+So, a little bit of context. Somebody wrote in the snow of my car, "I love you with a big heart." Now I'm, I have this huge crush on this German guy in my math class, so I was kind of hoping it was him. But anyway, the dream was that somebody had left this Tom Petty record on my car, and it's one of those records that has a big heart on it, and so I go to the record store and I say, "Who left this record on my car?" And the record store owner says, "Oh, it was this foreign blonde guy." So my question is: Is that just wishful thinking, or am I, is it intuition, and am I picking up on something?
 
 [01:18:15] Art Bell:  
 Good question.
@@ -1190,7 +1190,7 @@ But it's like this one that really stands out was. I was walking along, looked l
 Right?
 
 [01:28:30] Caller 5:  
-And I asked the question: What exactly am I looking at? I wasn't asking anybody in particular, and it was like there was somebody there that was with me that said, " I can't remember the exact words she said, but it was something about like the souls of the dead."
+And I asked the question: What exactly am I looking at? I wasn't asking anybody in particular, and it was like there was somebody there that was with me that said, "I can't remember the exact words she said, but it was something about like the souls of the dead."
 
 [01:28:46] Gillian Holloway:  
 Oh my!
@@ -1363,7 +1363,7 @@ No, you are talking to your own mind. You're talking to yourself.
 Yes. Prior to
 
 [01:38:35] Gillian Holloway:  
-And all you have to say is, " Look, I get that. You know, I got it. I'm listening.
+And all you have to say is, "Look, I get that. You know, I got it. I'm listening.
 
 [01:38:40] Art Bell:  
 Okay, is this
@@ -1381,7 +1381,7 @@ Yes. Yes. Or after you wake up from a nightmare and your heart's pounding and yo
 Right.
 
 [01:38:52] Gillian Holloway:  
-Go get a drink of water. Lie down again and say, " Okay, let's start over. I get that this is big, but give it to me another way because I can't handle much more of this," and your dreams will give you something similar but without the terror.
+Go get a drink of water. Lie down again and say, "Okay, let's start over. I get that this is big, but give it to me another way because I can't handle much more of this," and your dreams will give you something similar but without the terror.
 
 [01:39:07] Art Bell:  
 Cool. All right, I'm very hesitant to answer this next call. It comes from Mitch, and I need to have a talk with Mitch about his profile picture. It looks like a booking picture, and his eyes are really wide, like he's done a lot of speed. So I'm hesitant, but I will. Hello, Mitch.
@@ -1468,7 +1468,7 @@ I wonder. It's almost like a tear in the future, right? The echo comes back,
 Right?
 
 [01:43:50] Art Bell:  
-I wonder, doctor, if very large events like that cause a large number of precognitive dreams. Now, I'm sure if we asked, there'd be a landslide of people saying, " Yes, I also dreamt of planes going into buildings." So, if the event is larger, a world scale type event, are there going to be more precognitive dreams of it? It'd be an interesting study.
+I wonder, doctor, if very large events like that cause a large number of precognitive dreams. Now, I'm sure if we asked, there'd be a landslide of people saying, "Yes, I also dreamt of planes going into buildings." So, if the event is larger, a world scale type event, are there going to be more precognitive dreams of it? It'd be an interesting study.
 
 [01:44:19] Gillian Holloway:  
 Oh yeah, yeah. I mean, there-that's the theory that it is almost an echo across time, and the bigger the event, the louder the sound.
@@ -1573,7 +1573,7 @@ There's people in my dreams I don't recognize, and it's not like a blank face wh
 Okay. When you dream that you're someone else, do you ever see Richard?
 
 [01:48:57] Caller 11 (Richard):  
-No. It's mostly because I'm relating to them. I didn't look in the mirror like I did in my death dream, because when I looked in the mirror, I didn't see anything. You know, and I was like, " Wow, I'm not here, but I am." But in the other people's dream, like I'm somebody else. Like one dream, I killed somebody, I murdered somebody.
+No. It's mostly because I'm relating to them. I didn't look in the mirror like I did in my death dream, because when I looked in the mirror, I didn't see anything. You know, and I was like, "Wow, I'm not here, but I am." But in the other people's dream, like I'm somebody else. Like one dream, I killed somebody, I murdered somebody.
 
 [01:49:15] Art Bell:  
 Wow.
@@ -1597,7 +1597,7 @@ And sometimes I have smells in my dream, which isn't that great. And you know, I
 You know, this guy who called a little while ago and wanted nightmares. You need to get together with him.
 
 [01:50:14] Caller 11 (Richard):  
-We can get together. I have dreams like I don't understand why I'm somebody else. Like I was in the Marines, I don't know anything about being in the Marines or the Army, but I had a dream I was they dug a hole. There's like a ditch, and they made the CIA was screaming, " Get in that hole, get in there," and you had to swim because it was filled with water to the other side and come out. I don't know if that's a real thing, but I wouldn't doubt it if there's such a thing. You know, to train somebody to you know swim underwater in the dark and you know stuff like that. You know, it's
+We can get together. I have dreams like I don't understand why I'm somebody else. Like I was in the Marines, I don't know anything about being in the Marines or the Army, but I had a dream I was they dug a hole. There's like a ditch, and they made the CIA was screaming, "Get in that hole, get in there," and you had to swim because it was filled with water to the other side and come out. I don't know if that's a real thing, but I wouldn't doubt it if there's such a thing. You know, to train somebody to you know swim underwater in the dark and you know stuff like that. You know, it's
 
 [01:50:48] Art Bell:  
 Sounds like SEAL training.
@@ -1771,7 +1771,7 @@ Yes, Dennis, Massachusetts. I'm Joe. I wanted to. Well, an earlier caller touche
 Yes.
 
 [02:02:21] Caller 14 (Joe):  
-And this is a common theme in many of my dreams. You know, to get around instead of just walking like everybody else, I like hover like a foot off the ground. And I just I move around that way, and sometimes I could go a little higher up in the air. And people look at me and say, " Wow, how do you do that?" And I say, " Well, I've always been able to do that." And that's all I really remember from it.
+And this is a common theme in many of my dreams. You know, to get around instead of just walking like everybody else, I like hover like a foot off the ground. And I just I move around that way, and sometimes I could go a little higher up in the air. And people look at me and say, "Wow, how do you do that?" And I say, "Well, I've always been able to do that." And that's all I really remember from it.
 
 [02:02:50] Art Bell:  
 That's enough. I'd love to do that. That sounds like fun.
@@ -1809,7 +1809,7 @@ Dark Matter Network News. This is Amy Martin. According to the Associated Press,
 Joel Hodgson, creator of cult television classic Mystery Science Theater 3000, debuted an unexpected campaign to bring the show, also known as MST3K, back online. The campaign has currently reached over $1.5 million in backers in just a little under 48 hours. The campaign comes as a surprise to fans of the show, who have been waiting for nearly 16 years after the show's cancellation. Fans took out an ad in entertainment trade publication Variety in an attempt to convince major networks to bring the series back. The show, which started out on public access channel KTMA, enjoyed 12 years on cable television networks Sci-Fi and Comedy Central. Rights to the series were tied up for several years in a legal battle. Now Hodgson hopes to bring back original cast members such as those working on similar side projects like RiffTrax and Cinematic Titanic to include in new episodes, as well as new cast members for a mad scientist test subject and the two robot puppets known as Crow and Tom Servo. Read more about the story of this campaign on `Wired.com`. The company Turing Pharmaceuticals, which raised the price of an anti-parasitic drug treatment by 5,000 percent, has posted a net loss for its third quarter of $14.6 million. The loss is thought to be in response to the 62-year-old drug treatment Daraprim, used to treat malaria, parasitic infections and patients with weakened immune systems, which saw prices hike from $13 a pill to just over $750. This has been Amy Martin for Dark Matter Network News.
 
 [02:06:56] Art Bell:  
-With regard to that last commercial, straight edge screwdrivers don't bother me a bit. Terrified of Phillips, though, they've got kind of a otherworldly tip to them, right? Just kidding. All right, Doctor, welcome back. And my guest is, so that you all know, Doctor Gillian Holloway. We're talking about dreams, and there is a type of dream I have that is really annoying, Doctor, and it is annoying. In other words, I wake up usually having to use the restroom, right? And I wake up from the dream and I say, " That was annoying. That was frustrating." I, that dream really. There's a word for it that I don't want to use. It was awful. In other words, I had to work. I was trying to attain some goal that I couldn't attain, and I was just frustrated as hell. And then I woke up and I said, " I'm not going for that one again." And when I came back to bed, I did what you suggested: turned over the other way, had a restful night for the rest of the night. That's happened to me quite a number of times. Is that normal?
+With regard to that last commercial, straight edge screwdrivers don't bother me a bit. Terrified of Phillips, though, they've got kind of a otherworldly tip to them, right? Just kidding. All right, Doctor, welcome back. And my guest is, so that you all know, Doctor Gillian Holloway. We're talking about dreams, and there is a type of dream I have that is really annoying, Doctor, and it is annoying. In other words, I wake up usually having to use the restroom, right? And I wake up from the dream and I say, "That was annoying. That was frustrating." I, that dream really. There's a word for it that I don't want to use. It was awful. In other words, I had to work. I was trying to attain some goal that I couldn't attain, and I was just frustrated as hell. And then I woke up and I said, "I'm not going for that one again." And when I came back to bed, I did what you suggested: turned over the other way, had a restful night for the rest of the night. That's happened to me quite a number of times. Is that normal?
 
 [02:08:07] Gillian Holloway:  
 Yeah, actually, it is. I mean, what you're bringing up is one of the secrets to dream re-entry, which is going back into the same dream or dream avoidance, or you want to go into a completely other one.
@@ -1899,7 +1899,7 @@ Basically, I had a dream. It's just a short one. I was- I saw this big iron door
 Mm-hmm.
 
 [02:09:29] Caller 15 (Alex):  
-And I was thinking, " Wow, that's weird." Then later on that day, I was watching a movie, and there it was-that exact iron door, exactly as I saw it in the dream.
+And I was thinking, "Wow, that's weird." Then later on that day, I was watching a movie, and there it was-that exact iron door, exactly as I saw it in the dream.
 
 [02:09:40] Art Bell:  
 Ooh.
@@ -2148,7 +2148,7 @@ There was not a lot of contact with my father in the course of these dreams. It 
 Maybe you were closer to him than you think you were, and the psychological effect of his death was more than you think it was. Anyway, I'm not an analyst, but that's kind of be my guess. What do you think, Doctor?
 
 [02:21:58] Gillian Holloway:  
-That's a really interesting one, and I'm glad you brought it up. It's called " It's All a Mistake," and that's a very common grief dream. That's not considered a visitation, but rather a process, a personal process dream. And because it's taken place over so many years, it has become a part of your psyche. And I'm sure it's emblematic for a combination of things for you. It's a real marker, and I think you sense that from the tone of your voice as you describe it,
+That's a really interesting one, and I'm glad you brought it up. It's called "It's All a Mistake," and that's a very common grief dream. That's not considered a visitation, but rather a process, a personal process dream. And because it's taken place over so many years, it has become a part of your psyche. And I'm sure it's emblematic for a combination of things for you. It's a real marker, and I think you sense that from the tone of your voice as you describe it,
 
 [02:22:30] Art Bell:  
 Sure. Okay, not a lot of time here. Gee, let's go to the phones. And hello, you're on the air. Hello, going once, going. Yes, hello.
@@ -2223,7 +2223,7 @@ Take care, Doctor Gillian Holloway. Wow, that's hot stuff. All right. I've decid
 What am I listening to? Oh, my iPhone.
 
 [02:24:46] Art Bell:  
-Your iPhone. Okay. What I'd like you to do is say, " Good night, all 25 time zones and the world."
+Your iPhone. Okay. What I'd like you to do is say, "Good night, all 25 time zones and the world."
 
 [02:24:55] Caller 19 (David):  
 Good night, all 25 time zones and the world.
