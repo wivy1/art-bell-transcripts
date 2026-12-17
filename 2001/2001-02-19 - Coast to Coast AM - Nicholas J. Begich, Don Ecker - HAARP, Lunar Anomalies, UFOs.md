@@ -768,10 +768,10 @@ A robot mission that took over 2 million photographs, completely remapped the en
 Cheaper, faster stuff.
 
 [01:18:36] Don Ecker:  
-Well, hey, look. Now I've got to ask myself if it's true what NASA said years ago that we basically know everything there is to know about the moon. The moon's not interesting anymore. That's balderdash. That's not even close. And then when we do go back, it's the military that goes back. Now that you know all those little things make me go, "There's something just a little strange."
+Well, hey, look. Now I've got to ask myself if it's true what NASA said years ago that we basically know everything there is to know about the moon. The moon's not interesting anymore. That's balderdash. That's not even close. And then when we do go back, it's the military that goes back. Now that you know all those little things make me go, "Hmm, there's something just a little strange."
 
 [01:19:01] Art Bell:  
-I know they make me go, too. But again, answer my question: Why would it not be? What would be so incredible that it would not be in the best interest of NASA to splash it all over the place to get the manned space program really humming? If I mean, if there was evidence of extraterrestrial presence or even some early Earth civilization presence that we don't know about, whatever you might imagine on the moon, why wouldn't NASA announce it to the world? Why?
+I know, they make me go hmm, too. But again, answer my question: Why would it not be... What would be so incredible that it would not be in the best interest of NASA to splash it all over the place to get the manned space program really humming? If... I mean, if there was evidence of extraterrestrial presence or even some early Earth civilization presence that we don't know about, whatever you might imagine on the moon, why wouldn't NASA announce it to the world? Why?
 
 [01:19:33] Don Ecker:  
 It all falls down to one very simple phrase, but one phrase that is so deep, it's literally mind-boggling. National security. It's the same phrase that has made the UFO subject persona non grata for 50, 60 years.
@@ -786,7 +786,7 @@ Well, I do. Oh, I do. Okay. It's not there. Although I have no doubt that there 
 Sure.
 
 [01:20:25] Don Ecker:  
-You know, the oldest rock ever discovered on our planet, the Earth, can only be dated back about 3.5 billion years. Now, there's a lot of reasons for that. The Sun, our star, Sol, is considered to be between 4.5 and 5 billion years old. The solar system, somewhere in that general vicinity. Now, it's not even really known where our moon came from, and we actually have kind of an odd setup with the moon. You know, most other planets that have moons, Mars has two. Saturn has better than eight or nine. Jupiter has a bunch of major moons and then minor moons. We only have one moon around our planet, and when we went there, one of the oldest rocks discovered on the moon was actually older than our solar system. It was dated at 5.3 billion years old. But you know what's even more interesting, Art? The soil that that rock was found in was a billion years older than the rock itself. Now this was reported in Harvard's respected astronomy journal, Sky and Telescope, back in 1973.
+You know, the oldest rock ever discovered on our planet, the Earth, can only be dated back about 3.5 billion years. Now, there's a lot of reasons for that. The Sun, our star, Sol, is considered to be between 4.5 and 5 billion years old. The solar system, somewhere in that general vicinity. Now, it's not even really known where our moon came from, and we actually have kind of an odd setup with the moon. You know, most other planets that have moons, Mars has two. Saturn has better than eight or nine. Jupiter has a bunch of major moons and then minor moons. We only have one moon around our planet, and when we went there, one of the oldest rocks discovered on the moon was actually older than our solar system. It was dated at 5.3 billion years old. But you know what's even more interesting, Art? The soil that that rock was found in was a billion years older than the rock itself. Now this was reported in Harvard's respected astronomy journal, *Sky & Telescope*, back in 1973.
 
 [01:21:41] Art Bell:  
 Wow.
