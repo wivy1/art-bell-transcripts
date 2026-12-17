@@ -5,12 +5,12 @@
 **Topics:** Nevada Marijuana Legalization, Cave Exploration  
 
 [00:00:27] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, wherever you may be across the world's many time zones. I'm Art Bell, and this is Coast to Coast AM. A lot of things we're going to be doing tonight. A lot, actually. In the first hour, I told you I would go on a hunt for Billy Rogers, he's the man spearheading the initiative, the amazing initiative here in Nevada. We've always been a very staunchly, in many ways, you know what, not conservative, libertarian kind of state. In other words, people here have always been more, more or less, kind of rough, tough, out west libertarians. They still are, believe me, in my town. And marijuana has always been a very serious offense here. In fact, it was a marijuana was a felony. And then, not too long ago, that suddenly became changed. I mean, I live in a very unusual state, where we have legal gambling galore everywhere, where we have legal prostitution in many more counties than not, and things happen here that don't happen elsewhere. It's just a very unusual state. Soon we'll have all that nuclear waste here. Now, I have for years said that the madness, really, it's time the madness stopped. And the, I'm not talking about reefer. I'm talking about reefer madness, and not the madness described by our government so long ago, but the madness of continuing to put people in jail for this. Now I know the money forces, and I know what's going on. And I really do, politically. I understand the forces aligned against marijuana, not the least which is the government. But there are certain facts, in fact most facts surrounding marijuana, that have simply been lied about, misrepresented. Use whatever word you want to use. And along comes this AP story, and I just flipped out. And they're getting ready to try and legalize. The voters have approved, signed enough signatures to approve a ballot on the a ballot question that would legalize three ounces of marijuana for personal use. Now this in a state where it was a felony not very long ago, and I flipped out. And furthermore, the Associated Press story that I read to you said that the organizers and promoters of this-it's about fifty-fifty right now, you know, split down the middle-and and the organizers are gaining ground. And so I thought, let's find out what's going on. And so here comes Billy Rogers.
+From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, wherever you may be across the world's many time zones. I'm Art Bell, and this is Coast to Coast AM. A lot of things we're going to be doing tonight. A lot, actually. In the first hour, I told you I would go on a hunt for Billy Rogers, he's the man spearheading the initiative, the amazing initiative here in Nevada. We've always been a very staunchly, in many ways, you know what, not conservative, libertarian kind of state. In other words, people here have always been more, more or less, kind of rough, tough, out west libertarians. They still are, believe me, in my town. And marijuana has always been a very serious offense here. In fact, it was a marijuana was a felony. And then, not too long ago, that suddenly became changed. I mean, I live in a very unusual state, where we have legal gambling galore everywhere, where we have legal prostitution in many more counties than not, and things happen here that don't happen elsewhere. It's just a very unusual state. Soon we'll have all that nuclear waste here. Now, I have for years said that the madness, really, it's time the madness stopped. And the, I'm not talking about reefer. I'm talking about reefer madness, and not the madness described by our government so long ago, but the madness of continuing to put people in jail for this. Now I know the money forces, and I know what's going on. And I really do, politically. I understand the forces aligned against marijuana, not the least which is the government. But there are certain facts, in fact most facts surrounding marijuana, that have simply been lied about, misrepresented. Use whatever word you want to use. And along comes this AP story, and I just flipped out. And they're getting ready to try and legalize. The voters have approved, signed enough signatures to approve a ballot on the a ballot question that would legalize three ounces of marijuana for personal use. Now this in a state where it was a felony not very long ago, and I flipped out. And furthermore, the Associated Press story that I read to you said that the organizers and promoters of this-it's about 50-50 right now, you know, split down the middle-and the organizers are gaining ground. And so I thought, let's find out what's going on. And so here comes Billy Rogers.
 
-Billy Rogers is campaign manager and spokesperson for Nevadans for Responsible Law Enforcement. He's a man behind the drive to make Nevada the first state with legal marijuana. An avid sports fan and blackjack player, he has made three or four trips a year to Las Vegas since he was 21. Rogers moved to Las Vegas in May to take over the petition-gathering drive of Nevadans for Responsible Law Enforcement. He had been hired in December by the Washington, D.C.-based Medical Marijuana Project as its Director of State Policies. During the spring, he worked on efforts, so far unsuccessful, to establish medical marijuana programs in Vermont and Massachusetts. Then, the Marijuana Policy Project offered him a job here in Nevada for what we're about to talk about. With passage of Question Nine in November, and again in 2004, adult Nevadans would be permitted under the state constitution to possess up to three ounces of marijuana in the privacy of their homes. Nevadans have already approved the use of medical marijuana, and about 200 have signed up for that program. For the most part of his adult life, Rogers ran political campaigns. That's what this is, after all, right? He and his parents have all served as campaign managers for Democrats seeking the governor's office in Texas. It's just like a political campaign when you're trying to get something through. In the early 1990s, Rogers spent three years in Russia, editing the Moscow Guardian magazine and conducting seminars to try to teach ex-communists the benefits of capitalism. And so we shall have now a little capitalism. Then we shall have Billy Rogers. It seems to me we do incredible amounts of harm to our young people when we lie to them. When we tell them lies about drugs like marijuana, when we tell them it's addictive, it will lead you down the long path to self-destruction and all the rest of that sort of thing. It's not physically addictive. We don't have to, I suppose, sell its properties here, but I would be sure proud to be the state, the first state, to tell its young people the truth. And that doesn't mean marijuana or anything else you would smoke or any drug is good for you, because probably the answer is it's not. But you know, this is reality, folks, and people use things like alcohol and drugs and all the rest of it for at least some escape from what they consider to be their everyday reality. I mean, it's always going to be around. It's always been around. Is probably the second world's oldest commodity. Here is Billy Rogers, Billy, hi.
+Billy Rogers is campaign manager and spokesperson for Nevadans for Responsible Law Enforcement. He's a man behind the drive to make Nevada the first state with legal marijuana. An avid sports fan and blackjack player, he has made three or four trips a year to Las Vegas since he was 21. Rogers moved to Las Vegas in May to take over the petition-gathering drive of Nevadans for Responsible Law Enforcement. He had been hired in December by the Washington, D.C.-based Medical Marijuana Project as its Director of State Policies. During the spring, he worked on efforts, so far unsuccessful, to establish medical marijuana programs in Vermont and Massachusetts. Then, the Marijuana Policy Project offered him a job here in Nevada for what we're about to talk about. With passage of Question 9 in November, and again in 2004, adult Nevadans would be permitted under the state constitution to possess up to three ounces of marijuana in the privacy of their homes. Nevadans have already approved the use of medical marijuana, and about 200 have signed up for that program. For the most part of his adult life, Rogers ran political campaigns. That's what this is, after all, right? He and his parents have all served as campaign managers for Democrats seeking the governor's office in Texas. It's just like a political campaign when you're trying to get something through. In the early 1990s, Rogers spent three years in Russia, editing the Moscow Guardian magazine and conducting seminars to try to teach ex-communists the benefits of capitalism. And so we shall have now a little capitalism. Then we shall have Billy Rogers. It seems to me we do incredible amounts of harm to our young people when we lie to them. When we tell them lies about drugs like marijuana, when we tell them it's addictive, it will lead you down the long path to self-destruction and all the rest of that sort of thing. It's not physically addictive. We don't have to, I suppose, sell its properties here, but I would be sure proud to be the state, the first state, to tell its young people the truth. And that doesn't mean marijuana or anything else you would smoke or any drug is good for you, because probably the answer is it's not. But you know, this is reality, folks, and people use things like alcohol and drugs and all the rest of it for at least some escape from what they consider to be their everyday reality. I mean, it's always going to be around. It's always been around. It's probably the second world's oldest commodity. Here is Billy Rogers, Billy, hi.
 
 [00:06:06] Billy Rogers:  
-Hi, you are. It's good to be on your show. I'm a longtime fan, and this is a real thrill for me to be.
+Hi, Art. It's good to be on your show. I'm a longtime fan, and this is a real thrill for me to be.
 
 [00:06:11] Art Bell:  
 Really?
@@ -31,7 +31,7 @@ Oh, I can hear the Texas in your voice.
 Absolutely.
 
 [00:06:26] Art Bell:  
-Hold on one sec. We have a little echo. Let me see if I can get rid of that. Might be better. I don't know. Anyway, you obviously were brought in by this local group who had decided they wanted to try and make marijuana virtually. Is it? Would it do that? Question Nine. If it passes, would it virtually make marijuana legal?
+Hold on one sec. We have a little echo. Let me see if I can get rid of that. Might be better. I don't know. Anyway, you obviously were brought in by this local group who had decided they wanted to try and make marijuana virtually. Is it? Would it do that? Question 9. If it passes, would it virtually make marijuana legal?
 
 [00:06:49] Billy Rogers:  
 Well, it does a few things. First of all, adults 21 and older would be allowed to possess three ounces or less of marijuana in the privacy of their own home. We also have a medical marijuana provision under the care of a doctor. Seriously ill patients, cancer patients, would have much easier access to medical marijuana. But smoking marijuana would be prohibited in all public places. Anyone who sold marijuana to children would go to prison under this initiative. Marijuana would be taxed just like tobacco products, which should provide the state with millions and millions of dollars. And most importantly, law enforcement officers wouldn't be wasting their time and resources arresting people for small amounts of marijuana.
@@ -58,7 +58,7 @@ Now we will put him on economy class, so you know we're not going to spend a lot
 Very unlikely, very unlikely, Billy.
 
 [00:08:55] Billy Rogers:  
-But what they're doing right now is using federal tax dollars to campaign against Question Nine.
+But what they're doing right now is using federal tax dollars to campaign against Question 9.
 
 [00:09:00] Art Bell:  
 Yes.
@@ -130,13 +130,13 @@ Well, exactly, and especially in a regulated marketplace. I mean, what happened 
 Yeah.
 
 [00:13:50] Billy Rogers:  
-You know, and you don't see people, you know, you don't see people in front of schools trying to sell six-pack of beers to kids. I mean, that just that that just doesn't happen. So you know, in a regulated marketplace, first of all, we believe that marijuana would be much less available to children. I mean, there's a difference between you know the clerk at the 7-Eleven and a drug dealer. The clerk at the 7-Eleven will card a sixteen kid trying to buy beer. The drug dealer doesn't card anybody.
+You know, and you don't see people, you know, you don't see people in front of schools trying to sell six-pack of beers to kids. I mean, that just doesn't happen. So you know, in a regulated marketplace, first of all, we believe that marijuana would be much less available to children. I mean, there's a difference between you know the clerk at the 7-Eleven and a drug dealer. The clerk at the 7-Eleven will card a 16-year-old kid trying to buy beer. The drug dealer doesn't card anybody.
 
 [00:14:18] Art Bell:  
 Doesn't care.
 
 [00:14:19] Billy Rogers:  
-There's a Columbia University study recently. It came out last month that said that they polled more than a thousand kids between the ages of twelve and seventeen, and they reported that it was three times easier to buy marijuana than it was to buy beer.
+There's a Columbia University study recently. It came out last month that said that they polled more than 1,000 kids between the ages of 12 and 17, and they reported that it was three times easier to buy marijuana than it was to buy beer.
 
 [00:14:36] Art Bell:  
 I imagine that to be true. So, so at least let us begin to tell the truth. And what is you know in a nutshell, Billy, what is the truth about marijuana versus what we're told?
@@ -148,7 +148,7 @@ Well, I don't think anybody on our campaign is going to advocate that people use
 I understand.
 
 [00:14:59] Billy Rogers:  
-But what the scientific evidence shows is that marijuana is much less addictive than alcohol, much less addictive than cigarettes, much less addictive than cocaine or heroin. A small percentage of people do develop addiction, but the vast
+But what the scientific evidence shows is that marijuana is much less addictive than alcohol, much less addictive than cigarettes, much less addictive than cocaine or heroin. A small percentage of people do develop addiction, but the vast majority...
 
 [00:15:17] Art Bell:  
 Psychological addiction.
@@ -157,7 +157,7 @@ Psychological addiction.
 Absolutely. But the vast majority of people who use marijuana, and 80 million Americans have tried marijuana. 80 million Americans haven't tried cocaine. 80 million Americans haven't tried heroin. So I think the evidence is pretty clear that marijuana is not a gateway drug, and that marijuana certainly is not as dangerous as drinking alcohol.
 
 [00:15:41] Art Bell:  
-All right. Well, let's stay for a second. Let's stay with the question of marijuana, with alcohol, people some people get sad, some people get more people get bold, people drive horrendously. They, in other words, the effects of alcohol pretty well known by everybody. You've got a lot of really nasty drunks. Generally, what are the effects of marijuana versus alcohol?
+All right. Well, let's stay for a second. Let's stay with the question of marijuana, with alcohol, people some people get sad, some people get more people get bold, people drive horrendously. They, in other words, the effects of alcohol are pretty well known by everybody. You've got a lot of really nasty drunks. Generally, what are the effects of marijuana versus alcohol?
 
 [00:16:08] Billy Rogers:  
 It's been a long- I don't smoke marijuana now. It's been a long time, but I would say probably the worst thing that happens when somebody's smoking marijuana is they watch a little bit too much television. You know, it's you know it's not you don't hear stories about people smoking marijuana and getting in fights, you know, like you don't have marijuana brawls like you've got bar brawls.
@@ -178,13 +178,13 @@ Well, we certainly haven't seen any evidence of that.
 Really?
 
 [00:17:21] Billy Rogers:  
-No, not at all. You know, the opponents, the most vocal opponents in this campaign have been the federal drugs czar and the head of the DEA. We've got some local law enforcement officers who've taken upon themselves to wage a campaign against us. I think what's interesting, though, is of all the people who are opposing us, every single opposing us publicly, every single one of them gets a check from the taxpayers. There has yet to be any vocal opposition from anyone who actually earns their money in the private sector or through a political campaign, and you know it's interesting to me that the opponents of this measure, you know, I guess if I had you know if my salary were paid by the taxpayers and I could fly around on an airplane across the country, I guess I wouldn't want to set up a political action committee either to wage campaign.
+No, not at all. You know, the opponents, the most vocal opponents in this campaign have been the federal drugs czar and the head of the DEA. We've got some local law enforcement officers who've taken it upon themselves to wage a campaign against us. I think what's interesting, though, is of all the people who are opposing us publicly, every single one of them gets a check from the taxpayers. There has yet to be any vocal opposition from anyone who actually earns their money in the private sector or through a political campaign, and you know it's interesting to me that the opponents of this measure, you know, I guess if I had you know if my salary were paid by the taxpayers and I could fly around on an airplane across the country, I guess I wouldn't want to set up a political action committee either to wage campaign.
 
 [00:18:17] Art Bell:  
 I was in Alaska and read the teletype on KENI when Alaska actually legalized small amounts of pot with a decision by the U.S., or rather the Alaskan Supreme Court. And there was never a problem in Alaska with people using marijuana. I was there. I know the problem came when the federal government came to town and said this just can't be and waged a real war until it was turned around. Billy, hold on. We're at the bottom of the hour. We'll be right back with a little more of this. Bonnie Crystal up at top of the hour. Whoa, what a fascinating lady! One of the more fascinating women you're ever going to meet your whole life. Bonnie Crystal, she's a caver and she's a whole lot more. I'm Art Bell. This is Coast to Coast AM in the nighttime.
 
 [00:20:20] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:20:56] Art Bell:  
 A gigantic night ahead for you. I am Art Bell and we are going to explore many mysteries. By the way, speaking of exploring mysteries, the pyramid thing the other night-I think I've got the smoking gun on the pyramid show the other night. I really think I've got. I'm afraid I've got the smoking gun, and I'm not saying that the whole thing was staged and fake, because I'm a personal friend of Zahi Hawass, and I don't want to believe that. But I'm going to have to send you to my website, and any of you who still have this program on tape are welcome to check it out for yourself at the beginning of the show, and at least five times at the beginning of the show, they showed the shaft that they were going to attempt to penetrate at the end of the program. That is represented by the top photograph under "What's New Right Now." That's what they showed, and then when they went live, and the program was in and out of live. You know, they said when they were live, there was no hanky panky there. They were live, and then they went to tape segments, came back live. When they finally came back live and penetrated the door in the pyramid, it wasn't the same. And if you doubt that, go take a look. Just go take a look. Be my guest. At the picture taken in 1993 and the picture taken in 2002, the very same photographs that you could see on the television show itself, and you're welcome to go back and compare. And I don't know, folks, they didn't go through the same chamber, unless these pictures lie, unless the same pictures they had on the show lie. They did not go through the same chamber, and I've got the photographic smoking gun. And if anybody has any argument with this, you're welcome to make it. Happy to have you. In a moment, we'll return to Billy Rogers. Stay right where you are.
@@ -192,16 +192,16 @@ A gigantic night ahead for you. I am Art Bell and we are going to explore many m
 Once again, here's Billy Rogers, and as I explained, Billy, I was in Alaska. I actually read the Associated Press bullet when it came across the wire. The Alaska Supreme Court allowed marijuana an ounce, I think it was, or whatever it was, and this went on for a long time and after the Supreme Court decision in Alaska, and everything was just spiffy. I mean, there really were not problems with it at all in Alaska for a long time. That is until the government declared the war on drugs. When they declared war on drugs, they sent people up to Alaska and got it overturned. I mean, campaigned until it was overturned. Is that the way you recall it?
 
 [00:23:38] Billy Rogers:  
-That's absolutely the way I recall it. And you know, again, they've got a lot invested in this war on drugs. I mean, John Walters just announced that he's going to spend $1 billion over the next ten years on television commercials. I mean, there's a whole bureaucracy behind this, and you know, they want to protect the money that they're getting. I mean, I think that's a big part of the opposition, and I think that's why you see that most of the opposition is not coming from just ordinary people, but they're coming from the opposition is coming from people who work for the government. I did want to let your listeners know, you know, we are going up, you know, against the federal government on this issue, and it costs a lot of money to run a political campaign. We're up on television right now, and we bought television ads through October first, but we're going to need more money to complete this television buy during the month of October. And I did want to let your listeners know if they want to make a contribution to our campaign, they can go to `nrle.org` and make a contribution right on the internet to our campaign.
+That's absolutely the way I recall it. And you know, again, they've got a lot invested in this war on drugs. I mean, John Walters just announced that he's going to spend $1 billion over the next 10 years on television commercials. I mean, there's a whole bureaucracy behind this, and you know, they want to protect the money that they're getting. I mean, I think that's a big part of the opposition, and I think that's why you see that most of the opposition is not coming from just ordinary people, but they're coming from the opposition is coming from people who work for the government. I did want to let your listeners know, you know, we are going up, you know, against the federal government on this issue, and it costs a lot of money to run a political campaign. We're up on television right now, and we bought television ads through October first, but we're going to need more money to complete this television buy during the month of October. And I did want to let your listeners know if they want to make a contribution to our campaign, they can go to `nrle.org` and make a contribution right on the internet to our campaign.
 
 [00:24:46] Art Bell:  
 That's `nrle.org`?
 
 [00:24:48] Billy Rogers:  
-Dot org. Nevadans for Responsible Law Enforcement acronym. I'm sorry,
+Dot org. Nevadans for Responsible Law Enforcement. Acronym N-R-L-E.
 
 [00:24:53] Art Bell:  
-N-R-L-E.
+I'm sorry, N-R-L-E.
 
 [00:24:54] Billy Rogers:  
 N-R-L-E.
@@ -216,13 +216,13 @@ Nevadans for Responsible Law Enforcement. `nrle.org`. You know, the federal gove
 So in other words, you're in a political campaign really against federal dollars.
 
 [00:25:11] Billy Rogers:  
-Exactly. I mean, you know, I mean it's really interesting. I mean, we've raised about $900,000 thus far for this campaign, but we're going up against the drug czar and his $1 billion advertising campaign over the next ten years. So it's really important that we stay on television through the month of October, we're running dead even right now in the polls.
+Exactly. I mean, you know, I mean it's really interesting. I mean, we've raised about $900,000 thus far for this campaign, but we're going up against the drug czar and his $1 billion advertising campaign over the next 10 years. So it's really important that we stay on television through the month of October, we're running dead even right now in the polls.
 
 [00:25:35] Art Bell:  
 Yeah, that's how. Okay, I read that. I was going to bring that up. I read that in the Associated Press story. It said dead even in the polls, but it said also that proponents, meaning yourself, are gaining.
 
 [00:25:46] Billy Rogers:  
-Yeah, we're seeing it, and we went up on television last week. And I've got a lot of people in this town of some days fifty or sixty people going door to door in Las Vegas asking people to vote for Question Nine. The reports we get back from them are good. We're also conducting our own polling in the campaign. We've seen a surge over the last few days. I mean, obviously our television commercials are having an impact. We're defining what this issue is for voters. This is about protecting people in the privacy of their own home or under the care of a doctor, and I think when people understand what this initiative really does, we win, and we're in a real fortunate position in this political campaign, and it's kind of unique to political campaigns. All we have to do to win is get the truth out and tell the truth.
+Yeah, we're seeing it, and we went up on television last week. And I've got a lot of people in this town, some days 50 or 60 people, going door to door in Las Vegas asking people to vote for Question 9. The reports we get back from them are good. We're also conducting our own polling in the campaign. We've seen a surge over the last few days. I mean, obviously our television commercials are having an impact. We're defining what this issue is for voters. This is about protecting people in the privacy of their own home or under the care of a doctor, and I think when people understand what this initiative really does, we win, and we're in a real fortunate position in this political campaign, and it's kind of unique to political campaigns. All we have to do to win is get the truth out and tell the truth.
 
 [00:26:39] Art Bell:  
 Yeah, I hear you.
@@ -231,7 +231,7 @@ Yeah, I hear you.
 The only way they beat us is if people buy the lies of the opposition.
 
 [00:26:44] Art Bell:  
-And what about local? Let's say it passes. What about local law enforcement? If local law enforcement were happen to be in your home or something and saw marijuana, what would they be able to do or not be able to do?
+And what about local? Let's say it passes. What about local law enforcement? If local law enforcement happened to be in your home or something and saw marijuana, what would they be able to do or not be able to do?
 
 [00:26:56] Billy Rogers:  
 Nothing. I mean, if this thing passes and you've got less than three ounces of marijuana in your house. It'd be like if a law enforcement officer walked into your living room and saw six-pack of beer. They wouldn't. They wouldn't be able to do anything.
@@ -252,7 +252,7 @@ Absolutely, as it should. And you know basically this is the way we look at it. 
 Well, it says driving under the influence, right? I mean, that's driving
 
 [00:28:29] Billy Rogers:  
-Driving under the influence, absolutely, it would remain illegal. But what our opponents are doing in this campaign, see, they can't argue on protecting people in the privacy of their own home. Most people are with us on that. So what our opponents do is they just start making things up. And you know they've, I mean, from this will abolish all drunk driving laws. They claim that three ounces of marijuana is three hundred marijuana cigarettes, which is absurd. You know the federal drugs czar said the state of Nevada would be a mecca for drug dealers if this passed.
+Driving under the influence, absolutely, it would remain illegal. But what our opponents are doing in this campaign, see, they can't argue on protecting people in the privacy of their own home. Most people are with us on that. So what our opponents do is they just start making things up. And you know they've, I mean, from this will abolish all drunk driving laws. They claim that three ounces of marijuana is 300 marijuana cigarettes, which is absurd. You know the federal drugs czar said the state of Nevada would be a mecca for drug dealers if this passed.
 
 [00:29:03] Art Bell:  
 Oh yeah, what about that?
@@ -273,7 +273,7 @@ Well, no, wait a minute. I think the drug dealers would leave the state.
 Yeah, so do I.
 
 [00:29:15] Art Bell:  
-In other words, didn't you say that it would be sold in stores under control
+In other words, didn't you say that it would be sold in stores under control?
 
 [00:29:21] Billy Rogers:  
 In state-licensed shops? And I guess here's my point. I don't think the state of Nevada is going to license drug dealers to sell marijuana.
@@ -318,7 +318,7 @@ Yeah, and you know so you know in terms of whether it would help or hurt tourism
 There could be a case made that it would help.
 
 [00:32:46] Billy Rogers:  
-I think it would. And you know whether you whether I was up in Vermont working on the medical marijuana issue earlier in the year, and whether you approve or disapprove of gay marriages, they have the civil union up there, but what it has done is it has attracted tourism from all over the country, gay couples who come into Vermont to have a civil union. So, you know, I think on a you know, if Nevada is the first state that actually does this, I you know, I do think you'd have people who might take a trip to Las Vegas or Reno, you know, instead of just
+I think it would. And you know whether you whether I was up in Vermont working on the medical marijuana issue earlier in the year, and whether you approve or disapprove of gay marriages, they have the civil union legislation up there, but what it has done is it has attracted tourism from all over the country, gay couples who come into Vermont to have a civil union. So, you know, I think on a you know, if Nevada is the first state that actually does this, I you know, I do think you'd have people who might take a trip to Las Vegas or Reno, you know, instead of just
 
 [00:33:25] Art Bell:  
 Just to experience doing it legally.
@@ -384,13 +384,13 @@ Andy Anderson, who's the former president of the largest police union here, I th
 Yeah.
 
 [00:37:55] Billy Rogers:  
-When the big crime happens, they don't want to be in the station doing the paperwork on some guy for a small amount of marijuana. I mean, law enforcement officers that what they wanted what they tell me is they want to be out there to stop the big crimes to stop the violent criminals, and you know this is taken, you know nationwide you're talking about two and a half million hours a year.
+When the big crime happens, they don't want to be in the station doing the paperwork on some guy for a small amount of marijuana. I mean, law enforcement officers that what they wanted what they tell me is they want to be out there to stop the big crimes to stop the violent criminals, and you know this is taken, you know nationwide you're talking about 2.5 million hours a year.
 
 [00:38:15] Art Bell:  
 Look, even locally, if you could talk about 10,000 hours devoted to finding children who have been snatched by somebody for God knows what horrible reason, maybe we'd solve more of those crimes.
 
 [00:38:26] Billy Rogers:  
-Absolutely, absolutely. And again, you know, I think law enforcement officers know this. They've certainly told us this. We briefly had the endorsement of a large police union here. The board had voted unanimously, nine to nothing, and then they got all the heat, all this heat from the bosses.
+Absolutely, absolutely. And again, you know, I think law enforcement officers know this. They've certainly told us this. We briefly had the endorsement of a large police union here. The board had voted unanimously, 9 to nothing, and then they got all the heat, all this heat from the bosses.
 
 [00:38:43] Art Bell:  
 I'm sure.
@@ -435,7 +435,7 @@ And we'll have you back.
 I'm looking forward to it.
 
 [00:40:37] Art Bell:  
-Take care, my friend. We'll watch Question Nine on the ballot here in Nevada. Nevada may be the first, and if it is, I'd be very proud that would be that we'd be the first state that would say not reefer madness, but stop the madness from the high desert. I'm Art Bell.
+Take care, my friend. We'll watch Question 9 on the ballot here in Nevada. Nevada may be the first, and if it is, I'd be very proud that would be that we'd be the first state that would say not reefer madness, but stop the madness. From the high desert, I'm Art Bell.
 
 [00:42:31] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -457,11 +457,11 @@ You're up in the Bay Area.
 Yes, I'm here just south of San Francisco.
 
 [00:47:14] Art Bell:  
-Okay. Bonnie. Just so we have this straight for everybody in the audience, because this is an amazing story I'm about to tell, and I'm not sure how to tell it except just to briefly tell it again. I put up a gigantic antenna. I had my contractor come and pour you know concrete and put up these big two inch steel poles. They're made out of steel and in preparation for what I my dream was. My dream was to put up this monster, biggest ever ham antenna. That was a cool idea. Yeah, we did that. Anyway, the contractor did his thing very proficiently, and then you, being the wonderful friend you are, knowing the condition of my back, which is lousy, came down and volunteered. Flew down here and volunteered to help put up the wire, the actual antenna itself, which you did, and this antenna is now in the air at the highest point, about a hundred feet, and then the rest of it's about sixty feet in the air. So, big end had a thousand feet in circumference. It's a big mama, and it performs as you would imagine such a magnificent antenna would perform. I mean, the world is mine. And I've made a couple changes since we first put it up, as you know.
+Okay. Bonnie. Just so we have this straight for everybody in the audience, because this is an amazing story I'm about to tell, and I'm not sure how to tell it except just to briefly tell it again. I put up a gigantic antenna. I had my contractor come and pour you know concrete and put up these big two inch steel poles. They're made out of steel and in preparation for what I my dream was. My dream was to put up this monster, biggest ever ham antenna. That was a cool idea. Yeah, we did that. Anyway, the contractor did his thing very proficiently, and then you, being the wonderful friend you are, knowing the condition of my back, which is lousy, came down and volunteered. Flew down here and volunteered to help put up the wire, the actual antenna itself, which you did, and this antenna is now in the air at the highest point, about 100 feet, and then the rest of it's about 60 feet in the air. It's a big antenna, 1,000 feet in circumference. It's a big mama, and it performs as you would imagine such a magnificent antenna would perform. I mean, the world is mine. And I've made a couple changes since we first put it up, as you know.
 
-But Bonnie, there's this thing. I began noticing that I was getting a terrible shocks. I mean, really electrical, big time shocks from the antenna. When I would touch the antenna, and then I would touch the ground, I would get these damn shocks, big shocks. And so I measured the voltage with an automatic volt-ohm meter, probably 10 or 20 k. I don't know what it was, and it showed 349, 350 volts on this wire. Now, you told me that's not good. It's eventually going to blow up some of my equipment or me. So I, you're definitely right. So I began a quest to get rid of this voltage, but and we'll get to that in a moment. I have finally gotten rid of the voltage, thanks to you, thanks to your help. But you know, this is a pretty big question, Bonnie. All I've got is a thousand feet of wire high up in the air, and here's all of this intriguing voltage, enough to make every time you touch ground with it, a big blue arc. Now, with no wind outside, it's coated wire. You can take the and tap tap tap tap tap tap tap. Every time you tap, you get this nice little blue spark arc, actually a blue arc, and so that's quite a bit of voltage. I mean, and the big question here is where in the hell is it coming from? Where is the voltage coming from?
+But Bonnie, there's this thing. I began noticing that I was getting a terrible shocks. I mean, really electrical, big time shocks from the antenna. When I would touch the antenna, and then I would touch the ground, I would get these damn shocks, big shocks. And so I measured the voltage with an automatic volt-ohm meter, probably 10 or 20 k. I don't know what it was, and it showed 349, 350 volts on this wire. Now, you told me that's not good. It's eventually going to blow up some of my equipment or me. So I, you're definitely right. So I began a quest to get rid of this voltage, but and we'll get to that in a moment. I have finally gotten rid of the voltage, thanks to you, thanks to your help. But you know, this is a pretty big question, Bonnie. All I've got is 1,000 feet of wire high up in the air, and here's all of this intriguing voltage, enough to make every time you touch ground with it, a big blue arc. Now, with no wind outside, it's coated wire. You can take the antenna and tap tap tap tap tap tap tap. Every time you tap, you get this nice little blue spark arc, actually a blue arc, and so that's quite a bit of voltage. I mean, and the big question here is where in the hell is it coming from? Where is the voltage coming from?
 
-Now, I called my local. I've got a power cooperative here in Pahrump, Nevada, and I called them today, Bonnie, and I spoke with their chief engineer, who was absolutely intrigued. I said to the guy, look, you guys, you're a power company. You got probably two miles of wire sometimes up there that you're not running anything through. It's just real high wire in the air. And he said, Yeah. I said, What do you guys do? He said, Oh, we always ground it. I told him what I've got out here, and I said, Is it possible I'm coupling somehow to your lines? And he said, How far? I said, Well, about 20 or 30 feet horizontally, and about 20 feet above your zanah. Ah, that's a 12 kilovolt line. He said, It's loaded. It wouldn't couple.
+Now, I called my local. I've got a power cooperative here in Pahrump, Nevada, and I called them today, Bonnie, and I spoke with their chief engineer, who was absolutely intrigued. I said to the guy, look, you guys, you're a power company. You got probably two miles of wire sometimes up there that you're not running anything through. It's just real high wire in the air. And he said, Yeah. I said, What do you guys do? He said, Oh, we always ground it. I told him what I've got out here, and I said, Is it possible I'm coupling somehow to your lines? And he said, How far? I said, Well, about 20 or 30 feet horizontally, and about 20 feet above yours. Ah, that's a 12-kilovolt line. He said, It's loaded. It wouldn't couple.
 
 [00:50:41] Bonnie Crystal:  
 Right.
@@ -485,7 +485,7 @@ Yes.
 And you were as loud as the Voice of America on your ham station.
 
 [00:52:07] Art Bell:  
-Really, Voice of America? That's good. Yeah, it as an antenna. It's of course does its job. At any rate, last night I finally took your advice. I said this is too much. I can't stand getting shocked anymore. So I went out there with a 10 megohms of I had 10 one-megohm resistances for each side of the line, and I put them in, and ah the voltage was still there. I was still getting. I got shocked ten, twelve times last night, Bonnie. I got so sick. I knocked everything over in the room from jumping around from these shocks. Finally, I kept reducing the resistance until I got to about 250,000 ohms at four watts. In other words, four of those resistors in parallel instead of ten in series, and that knocked out the voltage. But the moment I take them out, it's going to be there again, and I can experiment, and I'm going to do that. So, do you think this could this be what Tesla initially got onto when he began talking about free power, free power, free power? Well, hell, this is free power in a sense. I mean, what if you had two or three miles of this wire up 300 feet.
+Really, Voice of America? That's good. Yeah, it as an antenna. It's of course does its job. At any rate, last night I finally took your advice. I said this is too much. I can't stand getting shocked anymore. So I went out there with a 10 megohms of I had 10 one-megohm resistances for each side of the line, and I put them in, and ah the voltage was still there. I was still getting shocked. I got shocked 10, 12 times last night, Bonnie. I got so sick. I knocked everything over in the room from jumping around from these shocks. Finally, I kept reducing the resistance until I got to about 250,000 ohms at 4 watts. In other words, 4 of those resistors in parallel instead of 10 in series, and that knocked out the voltage. But the moment I take them out, it's going to be there again, and I can experiment, and I'm going to do that. So, do you think this could this be what Tesla initially got onto when he began talking about free power, free power, free power? Well, hell, this is free power in a sense. I mean, what if you had two or three miles of this wire up 300 feet?
 
 [00:53:17] Bonnie Crystal:  
 Well, for sure, Tesla experimented with this, and a lot of other people experimented with this. Ben Franklin, as a matter of fact, was an experimenter with electricity from the air, and he went a step further and actually started flying kites in thunderstorms and that sort of thing, which is not a very good idea.
@@ -512,7 +512,7 @@ Well, he was trying to broadcast power too.
 Yeah.
 
 [00:54:46] Bonnie Crystal:  
-He was. He was taking big generators and hooking them up to a giant tower, and at broadcasting at RF frequencies like we do on our ham radios, right? On our AM radio stations and that sort of thing, only at much higher power levels. And then picking them up, he would walk around with round globes filled with gas that would light up in the presence of this radio frequency field. And you know, not connected any wires. You just walk around with this sphere of glowing gas, you know, in a glass envelope.
+He was. He was taking big generators and hooking them up to a giant tower, and at broadcasting at RF frequencies like we do on our ham radios, right? On our AM radio stations and that sort of thing, only at much higher power levels. And then picking them up, he would walk around with round globes filled with gas that would light up in the presence of this radio frequency field. And you know, not connected to any wires. You just walk around with this sphere of glowing gas, you know, in a glass envelope.
 
 [00:55:29] Art Bell:  
 No doubt, while you're irradiating yourself as well.
@@ -551,7 +551,7 @@ Yeah, that's what I was going to ask. The culture of it. What was the good of it
 Well, the good of it was that it's a free communication system for everyone in the world that, you know, has a country that allows it, and that's a lot of countries now. And it's independent communication, independent of the internet, independent of cell phones, free. You can talk to each other over short distances, less than say 20 miles.
 
 [00:57:16] Art Bell:  
-Although there is this guy, Bonnie, in Europe. I think maybe France. I can't remember. Somewhere, Italy, France, and he's claiming that he's using FM to talk to American CBs. I don't know if you've heard about that or not.
+Although there is this guy, Bonnie, in Europe. I think maybe France. I can't remember. Somewhere, Italy, France, and he's claiming that he's using FM to talk to American CBers. I don't know if you've heard about that or not.
 
 [00:57:29] Bonnie Crystal:  
 Sure.
@@ -584,7 +584,7 @@ I think it probably would have been good from the standpoint of clarity of commu
 What's the downside of CB that you wrote about?
 
 [00:59:13] Bonnie Crystal:  
-Well, I guess the downside is that you know there are people who just like you know somebody cuts you off on as you're driving along or gets in front of you. There are people who get on there and cuss you out. I guess, but you know that sort of thing. It's
+Well, I guess the downside is that you know there are people who just like you know somebody cuts you off on as you're driving along or gets in front of you. There are people who will get on there and cuss you out. I guess, but you know that sort of thing. It's
 
 [00:59:29] Art Bell:  
 Yeah.
@@ -614,7 +614,7 @@ So, you know, and then they talk about it afterwards.
 Really? Isn't that interesting? Well, I have, you know, I have an RV as you well know and I have a ham rig in there, but I also have a CB rig in there. I wouldn't be without it because when you're out on the road, and the truckers are your best friends, and they've all got CB, and most of them
 
 [01:01:37] Bonnie Crystal:  
-Talk to each other.
+Most of the truckers talk to each other.
 
 [01:01:38] Art Bell:  
 Yeah, that's right. I they have saved me more times than I can tell you.
@@ -629,13 +629,13 @@ Yeah, I've run with them on the highway, and they also, by the way, know the ver
 They sure do.
 
 [01:02:16] Art Bell:  
-And so this is all the kind of information you get. Yeah, yeah, and that's right. But best cheapest places to get gas. And there's an accident, you hear about it. If there's a road problem, you hear about it. If you've got to take a road to avoid an hour's wait, you hear about it. That's what you get on CB. Bonnie, hold on. We'll be right back to Bonnie Crystal, the big part of the show lying directly ahead of us. Well, I'm having Bonnie look at the photographs on my website of the thing from Egypt the other night. We'll talk about that here in a moment because Bonnie's an underground cave explorer, some of the deepest caves in the entire world. I'm Art Bell.
+And so this is all the kind of information you can get from CB. Yeah, yeah, and that's right. The best, cheapest places to get gas. And there's an accident, you hear about it. If there's a road problem, you hear about it. If you've got to take a road to avoid an hour's wait, you hear about it. That's what you get on CB. Bonnie, hold on. We'll be right back to Bonnie Crystal, the big part of the show lying directly ahead of us. Well, I'm having Bonnie look at the photographs on my website of the thing from Egypt the other night. We'll talk about that here in a moment because Bonnie's an underground cave explorer, some of the deepest caves in the entire world. I'm Art Bell.
 
 [01:03:44] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:04:31] Art Bell:  
-Bonnie Crystal, an incredible woman, is my guest and a very good friend. Now listen, do me a favor, do everybody a favor, go up to the website. If you happen to see this, even if you didn't see this special on the opening of the or the drilling of the hole and the looking through the stone block in this post-Gantenbrink chamber, of course I had Gantenbrink on the other night. Now I want you to look at these photographs. Number one photograph is from 1993, and it's one they showed early on in the program of what was at the end of the shaft that Gantenbrink explored, that they were just about to drill a hole in which they did drill a hole in, and then look through to another empty sort of chamber and another door, you know, increasing the mystery. The problem I have here is that the picture from 1993 and the reality of the program's video itself from now or this week, they're not the same thing, not to my eye. And I have a listener who sent this in and shows us the two photographs, one above the other. Now, if you can tell me that's the same, anyway. Bonnie's, you know, somebody who explores underground. Now, of course, this is above ground in the pyramids, but still locked in stone. And so I asked her to take a look at it. We'll get her evaluation and, no doubt, yours as the program continues. But I think this is a smoking gun. These cannot be the same doors.
+Bonnie Crystal, an incredible woman, is my guest and a very good friend. Now listen, do me a favor, do everybody a favor, go up to the website. If you happen to see this special, even if you didn't see this special on the opening of the or the drilling of the hole and the looking through the stone block in the supposed Gantenbrink chamber, of course I had Gantenbrink on the other night. Now I want you to look at these photographs. Number one photograph is from 1993, and it's one they showed early on in the program of what was at the end of the shaft that Gantenbrink explored, that they were just about to drill a hole in which they did drill a hole in, and then look through to another empty sort of chamber and another door, you know, increasing the mystery. The problem I have here is that the picture from 1993 and the reality of the program's video itself from now or this week, they're not the same thing, not to my eye. And I have a listener who sent this in and shows us the two photographs, one above the other. Now, if you can tell me that's the same, anyway. Bonnie's, you know, somebody who explores underground. Now, of course, this is above ground in the pyramids, but still locked in stone. And so I asked her to take a look at it. We'll get her evaluation and, no doubt, yours as the program continues. But I think this is a smoking gun. These cannot be the same doors.
 
 All right. Now we're going back to Bonnie Crystal, and she's got extensive experience underground, the world's deepest caves. In fact, she was in Peru the last time we had her on. We actually talked to I talked to her from Peru, and then I talked to her by ham radio when she was in Peru, and since she was able to hear me very well, I remember that, Bonnie.
 
@@ -769,7 +769,7 @@ You know, if that really happened, Zahi would have gone ballistic. I mean, Zahi 
 Yeah, that's true. Well, I don't know if anybody else noticed on TV. I saw Zahi himself with a crowbar damage one of the sarcophagi.
 
 [01:11:22] Art Bell:  
-Yeah, that's right. I know, I saw that.
+Yeah, that's right. I know, I saw that too.
 
 [01:11:25] Bonnie Crystal:  
 Did anybody else notice that?
@@ -826,7 +826,7 @@ And so we went to this trade show, and we said, okay, we're going to make a big 
 Really?
 
 [01:14:30] Bonnie Crystal:  
-And we rented out the whole parking lot of the Consumer Electronic Show down there near the Hilton in Las Vegas.
+And we rented out the whole parking lot of the Consumer Electronics Show down there near the Hilton in Las Vegas.
 
 [01:14:37] Art Bell:  
 Yes.
@@ -892,7 +892,7 @@ And the image is not quite as good. So we developed this really brilliant image,
 Only flat. Wow. And it's as bright and as detailed as regular TV.
 
 [01:19:01] Bonnie Crystal:  
-Right. And eventually it's going to replace plasma. You know, plasma is so expensive. It's so bulky. You put the plasma screen on your wall, and it becomes a heater for your room. It's so hot, and it's just you know they have a short lifetime. And so this new technology, high gain emissive display, will eventually replace plasma and CRT and a lot of applications. Of course, we'll still have LCD on our cell phones and that sort of thing. We'll still have it in our laptops. But think about it: every 50 years or so, a new display technology comes along, and typically they have a lifetime of about 50 useful years before they're replaced by a newer, better way to view images. If you think about the very first projections of images, they were done. This was like hundreds of years ago. A German priest figured out a way to make a candle display an image on the wall. With you know, and the Chinese used shadow plays and that sort of thing. Well, every 50 years or so, there's a new way, a new and better way. And I like to think that you know my grandchildren are going to be watching the flat panel TVs that I'm creating today for the next 50 years.
+Right. And eventually it's going to replace plasma. You know, plasma is so expensive. It's so bulky. You put the plasma screen on your wall, and it becomes a heater for your room. It's so hot, and it's just you know they have a short lifetime. And so this new technology, high gain emissive display, will eventually replace plasma and CRT and a lot of applications. Of course, we'll still have LCD on our cell phones and that sort of thing. We'll still have it in our laptops. But think about it: every 50 years or so, a new display technology comes along, and typically they have a lifetime of about 50 useful years before they're replaced by a newer, better way to view images. If you think about the very first projections of images, they were done. This was like hundreds of years ago. A German priest figured out a way to make a candle display an image on the wall. With you know, and the Chinese used shadow images to make plays and that sort of thing. Well, every 50 years or so, there's a new way, a new and better way. And I like to think that you know my grandchildren are going to be watching the flat panel TVs that I'm creating today for the next 50 years.
 
 [01:20:33] Art Bell:  
 And you and Jessica found the better way.
@@ -910,7 +910,7 @@ There is. Yeah.
 I mean, the Chinese.
 
 [01:20:46] Bonnie Crystal:  
-And we're working with all of those people, and we, you know, we feel that we are not like the Sony Betamax. Okay. We are not the Sony Betamax. We are the VHS. We will license to other countries, we were licensed to other companies.
+And we're working with all of those people, and we, you know, we feel that we are not like the Sony Betamax. Okay. We are not the Sony Betamax. We are the VHS. We will license to other countries, we will license to other companies.
 
 [01:21:03] Art Bell:  
 And by the way, my understanding is, in the vacuum tube technology aspect of what you were doing, it was so hard to find anybody who knew anything about vacuum tubes anymore that you had to go to Russia.
@@ -925,10 +925,10 @@ And we forgot about vacuum tubes. I mean, to the degree that people retired and 
 Yes, and it was a lost art, and so we've had to recreate that here, and we brought in a lot of people that knew about vacuum technology. I came from the old school. I learned about vacuum tubes. I worked with vacuum tubes, and I we got together a bunch of folks, engineers, scientists, who knew enough about vacuums and vacuum devices to be able to marry the latest inventions in semiconductors with the best parts of the vacuum tube, and bring that into something that is more than just a semiconductor or a vacuum tube.
 
 [01:22:28] Art Bell:  
-That's incredible. Hold on, Bonnie. We're at the top of the hour. Take a breather. We're going to talk a lot about the underground, the deepest caves in the world, and that sort of thing, with one of the most interesting women you're ever going to meet. Her name is Bonnie Crystal, and she's a genius. So's Jessica, by the way. I have just gone some time. I can tell you stories, only I'd have to kill you. From the high desert, I'm Art Bell.
+That's incredible. Hold on, Bonnie. We're at the top of the hour. Take a breather. We're going to talk a lot about the underground, the deepest caves in the world, and that sort of thing, with one of the most interesting women you're ever going to meet. Her name is Bonnie Crystal, and she's a genius. So's Jessica, by the way. I have to have Jessica on sometime. I can tell you stories, only I'd have to kill you. From the high desert, I'm Art Bell.
 
 [01:24:02] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:24:49] Art Bell:  
 It certainly is. My guest is my friend Bonnie Crystal. Her vocation is what you've been hearing about with this high definition flat screen technology that Telegen Corporation is developing, which she is a part of. But her avocation is caving, going down into the deepest holes in the world, the deepest caves in the entire world. I mean that's freaky stuff, and we're going to talk about that coming up after one more flat panel question from Chicago. We'll be right back.
@@ -936,19 +936,19 @@ It certainly is. My guest is my friend Bonnie Crystal. Her vocation is what you'
 Going back now to Bonnie Crystal, and by the way, when we're done with the show tonight, maybe I can prevail upon Bonnie to jump on 3830, our favorite frequency. We move around a little bit because of this odd thing coming out of the Far East. We had to talk about it a little bit. This odd noise coming out of the Far East, but 3830, we'll try 3830 at about 2 a.m. Bonnie, can you get on for a brief period after we're done here?
 
 [01:25:54] Bonnie Crystal:  
-Sure, we'll be on the air with you.
+Sure, we'll be on the air with you, Art.
 
 [01:25:55] Art Bell:  
 Really? All right, that'll be fun. So if you're a shortwave listener out there or whatever, 3.830, 3830, 75-meter band, and we'll do a little chatting, of programming stuff. So one more question about your flat panel display from Chicago. He says, look, the big one. Here's a big one. Is it going to be high definition? That's a good question.
 
 [01:26:23] Bonnie Crystal:  
-Yes, absolutely. That's the wave of the future. Is high definition, high resolution, the new kind of television that is coming out, which is wide format, widescreen, and our level five technology, Telegen HGED level five. We have various levels of the technology.
+Yes, absolutely. That's the wave of the future. Is high definition, high resolution, the new kind of television that is coming out, which is wide format, widescreen, and our level 5 technology, Telegen HGED level 5. We have various levels of the technology.
 
 [01:26:44] Art Bell:  
 Right.
 
 [01:26:44] Bonnie Crystal:  
-Level three, level four, level five.
+Level 3, level 4, level 5.
 
 [01:26:46] Art Bell:  
 Right.
@@ -1020,13 +1020,13 @@ On this show
 From Peru, yes.
 
 [01:29:58] Bonnie Crystal:  
-And then the very next day, we went out and we found the deepest freefall pit in the southern hemisphere, thousand feet straight down.
+And then the very next day, we went out and we found the deepest freefall pit in the southern hemisphere, 1,000 feet straight down.
 
 [01:30:10] Art Bell:  
 Oh my God!
 
 [01:30:11] Bonnie Crystal:  
-We threw a- We didn't know how deep it was at first. You know, it was only about eight feet in diameter.
+We threw a- We didn't know how deep it was at first. You know, it was only about 8 feet in diameter.
 
 [01:30:16] Art Bell:  
 Yes.
@@ -1110,7 +1110,7 @@ Uh-huh.
 Oh God, Bonnie.
 
 [01:32:38] Bonnie Crystal:  
-Several of us did it. I mean, we're a team. Caving is a team effort, and we had nine people on this expedition, nine experienced cavers, and I've got a picture of them, the whole group on my website. If you click on
+Several of us did it. I mean, we're a team. Caving is a team effort, and we had nine people on this expedition, nine experienced cavers, and I've got a picture of them, the whole group on my website. If you click on that.
 
 [01:32:53] Art Bell:  
 Oh yeah, we've got it. We've got a link. As a matter of fact, we got a couple things on the website. If you'll go to my website, `artbell.com`, go to program tonight's guest info. You will see below Billy Rogers' name. You'll see Bonnie Crystal, and then we're going to get to the Wildcard Cave diagram. That's really cute. You got to see that. And then of course a link to Bonnie's website. And there's what all is on the website.
@@ -1125,25 +1125,25 @@ What?
 That you run into occasionally.
 
 [01:34:33] Art Bell:  
-Two feet, two two-legged lizards.
+Two feet, two-legged lizards?
 
 [01:34:35] Bonnie Crystal:  
-Yep, that's certainly what looks like.
+Yep, that's certainly what it looks like.
 
 [01:34:38] Art Bell:  
 How big are the footprints?
 
 [01:34:42] Bonnie Crystal:  
-Well, we estimate that the lizards are only about twenty pounds.
+Well, we estimate that the lizards are only about 20 pounds.
 
 [01:34:47] Art Bell:  
-Twenty pounds.
+20 pounds.
 
 [01:34:48] Bonnie Crystal:  
 I don't think I'd want to run into one, and I didn't run into one at that particular instant. I just was right near it and saw the tracks of it.
 
 [01:34:55] Art Bell:  
-Oh man, it's got to be on your mind, though. I mean, if you see the tracks, then obviously it's been there and might be there. So you have to imagine you might run into it-a twenty-foot or a twenty-pound lizard on two legs. You know, I'd have a heart attack. I mean, if I saw something like that underground, that far underground, where no man has been, I would have, on the spot, a heart attack. No question about it. I mean, haven't you worried over this kind of thing and what you might meet that far underground?
+Oh man, it's got to be on your mind, though. I mean, if you see the tracks, then obviously it's been there and might be there. So you have to imagine you might run into it-a 20-foot or a 20-pound lizard on two legs. You know, I'd have a heart attack. I mean, if I saw something like that underground, that far underground, where no man has been, I would have, on the spot, a heart attack. No question about it. I mean, haven't you worried over this kind of thing and what you might meet that far underground?
 
 [01:35:27] Bonnie Crystal:  
 Well, I don't think I'd want to get up real close to one first off before figuring out whether it was going to, you know, lunge at me or something like that. But I would love to find one and see one. And I came so close to it that was just, you know, we were looking all around to try and find where it was. But it had been there in the passage right before we walked through the passage. And I've got a picture of the tracks on my website there.
@@ -1152,7 +1152,7 @@ Well, I don't think I'd want to get up real close to one first off before figuri
 Oh, you do.
 
 [01:35:54] Bonnie Crystal:  
-And you know, it's The World That Time Forgot. This cave is just amazing. You go through the jungle to get to this cave. You come to an arroyo, which is kind of a river that flows occasionally when the when there's a lot of rain, sort of like a wash. In
+And you know, it's The World That Time Forgot. This cave is just amazing. You go through the jungle to get to this cave. You come to an arroyo, which is kind of a river that flows occasionally when the when there's a lot of rain, sort of like a wash in the water.
 
 [01:36:13] Art Bell:  
 Can I stop you for a second? Can you guide me? I'm on your website. How would I get to the track pictures?
@@ -1197,7 +1197,7 @@ Well, there's your picture on the left or the right?
 On the right. I've got several pictures.
 
 [01:37:05] Art Bell:  
-Well, I'm explore the world of Bonnie Crystal. Bonnie Crystal, 21st century exploring technologist, the Underground World of Bonnie Crystal. Your picture on the right won't let me click on it at all.
+Well, I'm explore the world of Bonnie Crystal. Bonnie Crystal, 21st century explorer and technologist, the Underground World of Bonnie Crystal. Your picture on the right won't let me click on it at all.
 
 [01:37:16] Bonnie Crystal:  
 Okay. Do you see where it says go thousands of feet under the earth? You're on `telegen.com/crystal.html`.
@@ -1257,7 +1257,7 @@ At the tracks, yeah. I see them here.
 Get some scale.
 
 [01:38:32] Art Bell:  
-Bonnie, what could be? I mean, you've been as far underground, maybe as any human. What could be really below the earth? I mean, I have a million questions. Does when you get down a thousand feet, has it cooled off or is beginning to warm up? I mean, we imagine the center of the earth to be warm. If you go down a thousand feet, what begins to happen?
+Bonnie, what could be? I mean, you've been as far underground, maybe as any human. What could be really below the earth? I mean, I have a million questions. Does when you get down 1,000 feet, has it cooled off or is beginning to warm up? I mean, we imagine the center of the earth to be warm. If you go down 1,000 feet, what begins to happen?
 
 [01:38:55] Bonnie Crystal:  
 It does. It starts to get hot.
@@ -1278,13 +1278,13 @@ We have only touched the very surface. We've only explored down to less than 0.2
 Oh yes.
 
 [01:39:33] Bonnie Crystal:  
-And they're drilling a hole, and they've gone down seven and a half miles. But the deepest caves, the deepest natural caves are not quite that deep. They're only a little over a mile deep.
+And they're drilling a hole, and they've gone down 7.5 miles. But the deepest caves, the deepest natural caves are not quite that deep. They're only a little over a mile deep.
 
 [01:39:52] Art Bell:  
 Mile deep.
 
 [01:39:53] Bonnie Crystal:  
-But the nature of the way that caves are formed, there's several different types of cave formations. There's caves that are formed in volcanic rock by volcanoes, and actually, sometimes right in the center of the volcano, you have these giant pits that go down very, very deep. And I've rappelled down into these volcanic pits, and they go real, real deep. And then there are side fissures in the rock where the lava flows down the mountain, and those form what's called lava tubes, and the lava tubes, eventually the lava flows out of them. It's molten, and forms a shell. And some islands in the Pacific, such as Hawaii, and various other volcanic islands, have been totally formed by caves. They are the Hawaiian Islands themselves are totally honeycombed with caves. The lava tubes are what have formed the islands, and you can go through these caves. There's a couple of.
+But the nature of the way that caves are formed, there's several different types of cave formations. There's caves that are formed in volcanic rock by volcanoes, and actually, sometimes right in the center of the volcano, you have these giant pits that go down very, very deep. And I've rappelled down into these volcanic pits, and they go real, real deep. And then there are side fissures in the rock where the lava flows down the mountain, and those form what's called lava tubes, and the lava tubes, eventually the lava flows out of them. It's molten, and forms a shell. And some islands in the Pacific, such as Hawaii, and various other volcanic islands, have been totally formed by caves. They are the Hawaiian Islands themselves are totally honeycombed with caves. The lava tubes are what have formed the islands, and you can go through these caves. There's a couple of caves.
 
 [01:41:03] Art Bell:  
 Or isn't it possible, Bonnie, that a lava tube, if you found the right one, could take you way down into the earth? Because after all, this lava has come up from way down below the earth, right?
@@ -1296,7 +1296,7 @@ So it is very possible. In fact, one of the lava tubes that I went in, in Hawaii
 And you went in there.
 
 [01:41:31] Bonnie Crystal:  
-Well, we timed the steam. It was sort of like Old Faithful. Every forty minutes, it would gush steam out.
+Well, we timed the steam. It was sort of like Old Faithful. Every 40 minutes, it would gush steam out.
 
 [01:41:39] Art Bell:  
 Yeah.
@@ -1308,10 +1308,10 @@ And it was very very hot near what they call the rift zone, where magma flows up
 And so you timed it and descended.
 
 [01:41:56] Bonnie Crystal:  
-Yes, we went in for a certain amount of time, back as far as we could, and we accounted for the amount of time, and we could only get in for less than twenty minutes at a time, so that we could run back out.
+Yes, we went in for a certain amount of time, back as far as we could, and we accounted for the amount of time, and we could only get in for less than 20 minutes at a time, so that we could run back out.
 
 [01:42:09] Art Bell:  
-Yeah, of course, and oh, Bonnie, you know, to the average person that sounds like madness. I mean, you're delaying. I mean, if anything went wrong, that were to delay you for ten minutes, I mean, anything serious, then you would have to be ready for what would be coming, wouldn't you?
+Yeah, of course, before the eruption. Oh, Bonnie, you know, to the average person that sounds like madness. I mean, you're delaying. I mean, if anything went wrong, that were to delay you for 10 minutes, I mean, anything serious, then you would have to be ready for what would be coming, wouldn't you?
 
 [01:42:31] Bonnie Crystal:  
 A big gush of steam.
@@ -1323,10 +1323,10 @@ Which would potentially what boil you alive or something?
 That's very possible.
 
 [01:42:39] Art Bell:  
-Oh God! All right, hold on. Bonnie Crystal is my guest. Can you imagine that? Timing when the steam would come rushing out, not to count the possibility of lava, and then descending for twenty minutes, half the time, because you've got to get back up before she, before Old Faithful. There, let's go. How many of you would do that? Lava tubes. You can imagine, can't you, that a lava tube, if you found the right one, might take you down toward the center of the earth. I'm Art Bell.
+Oh God! All right, hold on. Bonnie Crystal is my guest. Can you imagine that? Timing when the steam would come rushing out, not to count the possibility of lava, and then descending for 20 minutes, half the time, because you've got to get back up before she, before Old Faithful. There, let's go. How many of you would do that? Lava tubes. You can imagine, can't you, that a lava tube, if you found the right one, might take you down toward the center of the earth. I'm Art Bell.
 
 [01:44:47] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:24] Art Bell:  
 Good morning, Bonnie Crystal, ham radio operator KQ6XA, and a very good friend is my guest, and she's at the top of the technological world in terms of innovation. She's got many inventions and patents under her belt, along with Jessica Stevens, and but her avocation is to go to the deepest pits, the deepest caves, get as close to the center of the earth as she can. All right, I'm trying to imagine, you know, getting my butt back up before the 20 minutes passes and this thing explodes on my butt, frying me alive. That's incredible. But is it possible, Bonnie, that one day you'll discover a lava tube that goes substantially toward, further toward the center of the earth?
@@ -1338,7 +1338,7 @@ Well, it's very possible that we can get one that, you know, maybe could take us
 That's how far down is that? Probably.
 
 [01:46:28] Bonnie Crystal:  
-Well, on some islands in the Pacific, that such as Hawaii, that may not be very far. That may be only you know a thousand feet or hundreds of feet in some cases, depending on when the lava is there. So, but there are definitely fissures in the earth in Iceland and in Hawaii that go you know 500 feet or so deep and that have still not reached the lava. But
+Well, on some islands in the Pacific, that such as Hawaii, that may not be very far. That may be only you know 1,000 feet or hundreds of feet in some cases, depending on when the lava is there. So, but there are definitely fissures in the earth in Iceland and in Hawaii that go you know 500 feet or so deep and that have still not reached the lava. But
 
 [01:46:54] Art Bell:  
 Iceland, isn't that where Journey to the Center of the Earth, the old Pat Boone movie? Isn't that where they went, Iceland?
@@ -1350,7 +1350,7 @@ Right. What a classic picture! I love Journey to the Center of the Earth. And as
 Really? All right. Here's something on my website that I would like to explain. When I first saw it, of course, we had proposed to do a show with you a long time ago, and my back prevented that. But you have this diagram. Again, folks, go to my website `artbell.com`, program tonight's guest Bonnie Crystal, and you'll see related info. There's this Wildcard Cave diagram, and we've got it separately listed here. And when I first saw this, I exploded laughing. I have this is in the Andes in South America. This is the cave that you talked about.
 
 [01:47:50] Bonnie Crystal:  
-Yes, it's one of the caves. The day that I talked to you on the satellite phone on this program back in '99, in July- I discovered this cave and explored it. You know, threw a rope down, and I was with my friend Cynthia, who was also on the expedition with me. Just the two of us out there, and we nearly stumbled into this cave. I'm literally, you know, some of the places around there. You walk along, and you have to really watch every step, or you might drop down a hole like this. But that very day that I talked to you, I found this cave, and I thought, and it was right on the ridge. You know, if you consider the Rocky Mountains as they go down through North America, and then they kind of go down and think of them as extending down through Central America and down into America, and eventually become the Andes. It's really, in a way, geologically speaking, it's kind of like the a long mountain chain that goes down through the spine of the continents. And you always say on your program, east of the Rockies, call this one number. West of the Rockies, call this. And the Wildcard line. Well, here we were on the top of this continental divide down there. And I said, this is the Wildcard Cave. It's neither east of the Rockies nor west of the Rockies.
+Yes, it's one of the caves. The day that I talked to you on the satellite phone on this program back in '99, in July- I discovered this cave and explored it. You know, threw a rope down, and I was with my friend Cynthia, who was also on the expedition with me. It was just the two of us out there, and we nearly stumbled into this cave. I'm literally, you know, some of the places around there. You walk along, and you have to really watch every step, or you might drop down a hole like this. But that very day that I talked to you, I found this cave, and I thought, and it was right on the ridge. You know, if you consider the Rocky Mountains as they go down through North America, and then they kind of go down and think of them as extending down through Central America and down into South America, and eventually become the Andes. It's really, in a way, geologically speaking, it's kind of like the a long mountain chain that goes down through the spine of the continents. And you always say on your program, east of the Rockies, call this one number. West of the Rockies, call this. And the Wildcard line. Well, here we were on the top of this continental divide down there. And I said, this is the Wildcard Cave. It's neither east of the Rockies nor west of the Rockies.
 
 [01:49:15] Art Bell:  
 So you call it the Wildcard Cave. How high up in the Andes were you when you found this?
@@ -1359,7 +1359,7 @@ So you call it the Wildcard Cave. How high up in the Andes were you when you fou
 This was at elevation 14,000 feet.
 
 [01:49:23] Art Bell:  
-Oh man, that's pretty high already. Fourteen thousand feet. That's way up there. That's.
+Oh man, that's pretty high already. 14,000 feet. That's way up there. That's.
 
 [01:49:27] Bonnie Crystal:  
 Breathe a little bit hard when you're climbing a rope down in a cave at that high of altitude.
@@ -1500,16 +1500,16 @@ Well, Jessica, I also named a separate cave Jessica's Cave as well. She's a very
 Okay.
 
 [01:54:03] Bonnie Crystal:  
-And I and also I think that she can see the crossroads of different kinds of technologies in ways that she's a genius. Okay. And so I thought, okay, this is the crossroads of this entire cave system here. I thought I'll call this Jessica Junction. And had a catchy name. You know, we like to name things in caves funny names. Okay. If you go into Lechuguilla Cave, which is an underground wilderness area, we have named it. There's a hundred miles of passage in this cave and all kinds of beautiful formations. But because you're seeing these for the first time, there's no real reference point. You don't get to say, okay, here's something that's previously on the map because you make the map, so you get to name these places as an explorer.
+And I and also I think that she can see the crossroads of different kinds of technologies in ways that she's a genius. Okay. And so I thought, okay, this is the crossroads of this entire cave system here. I thought I'll call this Jessica Junction. And had a catchy name. You know, we like to name things in caves funny names. Okay. If you go into Lechuguilla Cave, which is an underground wilderness area, we have named it. There's 100 miles of passage in this cave and all kinds of beautiful formations. But because you're seeing these for the first time, there's no real reference point. You don't get to say, okay, here's something that's previously on the map because you make the map, so you get to name these places as an explorer.
 
 [01:54:54] Art Bell:  
 And you, so cavers have. What happens to the map and the names? I mean, when you get back and you register all this somewhere, or you send it into some publication, or how does it get remembered and reprinted so the next explorer can take advantage of it?
 
 [01:55:11] Bonnie Crystal:  
-Well, these maps are generally closely guarded secrets of most cavers and explorers, and they exchange them with each other. We try to minimize the impact of the public on caves where there's a potential for either danger of the public, or that they will be vandalized, so we have separate storehouses, you might say, of cave maps. In some cases, we let the National Park Service, if it's in a national park, know about the cave. We give them the cave; they hang on to it. Sometimes these are used by archaeologists. Sometimes they're used by other scientists studying bacteria or microbes in caves, or speleothems, paleomagnetism. But we mark on the cave these little neat little names because we get to do that. You know, it's a fun thing. Places like Apricot Pit, Shop.
+Well, these maps are generally closely guarded secrets of most cavers and explorers, and they exchange them with each other. We try to minimize the impact of the public on caves where there's a potential for either danger of the public, or that they will be vandalized, so we have separate storehouses, you might say, of cave maps. In some cases, we let the National Park Service, if it's in a national park, know about the cave. We give them the cave; they hang on to it. Sometimes these are used by archaeologists. Sometimes they're used by other scientists studying bacteria or microbes in caves, or speleothems, paleomagnetism. But we mark on the cave these little neat little names because we get to do that. You know, it's a fun thing. Places like Apricot Pit, the China Shop.
 
 [01:56:16] Art Bell:  
-By the way, folks, Bonnie sent me this wonderful thing. I just took a webcam photograph that you should see. It is a wonderfully framed Wildcard Cave diagram, Amazon Basin Andes Mountain, South America, discovered and explored by Bonnie Crystal, and it's inscribed for me and signed. It says, "To Art and Ramona, for the inspiration in naming this cave, Bonnie Crystal," and we shall hang it reverently on our wall here in the house, Bonnie. It's and so I just took a well, I took a picture of it with my webcam. So anybody wanting to go up to my website and see this nicely framed, this is so cool, Bonnie. Nobody ever gets a cave named after them, or even a chamber. That really sounds good. Heartfelt chamber. You know, aren't you to some degree concerned with dying?
+By the way, folks, Bonnie sent me this wonderful thing. I just took a webcam photograph that you should see. It is a wonderfully framed Wildcard Cave diagram, Amazon Basin, Andes Mountains, South America, discovered and explored by Bonnie Crystal, and it's inscribed for me and signed. It says, "To Art and Ramona, for the inspiration in naming this cave, Bonnie Crystal," and we shall hang it reverently on our wall here in the house, Bonnie. It's and so I just took a well, I took a picture of it with my webcam. So anybody wanting to go up to my website and see this nicely framed, this is so cool, Bonnie. Nobody ever gets a cave named after them, or even a chamber. That really sounds good. Art Bell Chamber. You know, aren't you to some degree concerned with dying?
 
 [01:57:12] Bonnie Crystal:  
 Absolutely, and so I train on a regular basis with other cavers who are also concerned about dying, and we depend upon each other for our lives, and so we put a lot of trust in each other. We carry three sources of light. We carry backup equipment. We go into caves in pairs or threes or fours. It's not something that we'd like to do on a solo basis.
@@ -1551,7 +1551,7 @@ Are any of those things in your category of fear?
 Those are not in my category of fear. I don't know if I want to talk about what is my category of fear or not.
 
 [02:01:26] Art Bell:  
-That's a pretty well. Let's talk about that. Just for fun, because you said you don't know if you want to talk about it. What does make you afraid? Well, come on, let's hear it.
+That's a pretty interesting question. Well, let's talk about that. Just for fun, because you said you don't know if you want to talk about it. What does make you afraid? Well, come on, let's hear it.
 
 [02:01:42] Bonnie Crystal:  
 I used to be afraid of needles.
@@ -1688,7 +1688,7 @@ Well, I've heard some pretty strange noises underground.
 Oh.
 
 [02:09:16] Bonnie Crystal:  
-Normally, when you get down in a cave, it's so quiet. It's the silent. You know, they say the silence is deafening.
+Normally, when you get down in a cave, it's so quiet. It's the silence. You know, they say the silence is deafening.
 
 [02:09:25] Art Bell:  
 Yes, of course.
@@ -1712,7 +1712,7 @@ You know, and we didn't know what it was. We were back near the very back part o
 Do you have any guesses?
 
 [02:11:06] Bonnie Crystal:  
-Well, there are several different theories, and some of it has to do with the fact that caves react to barometric pressure outside, and any time that the barometric pressure changes, even a few inches of mer, parts of the barometric pressure, you have this enormous exchange of air with the cave and the outside world through the entrance. And sometimes caves have micro entrances that are smaller than a human can fit through, places where it's just like very small fissures in the earth and that sort of thing. And so you have this sometimes an oscillation of almost a standing waves of acoustic resonance underground, and you go to places like Wind Cave up in South Dakota. There are some really neat caves all around the U.S. where you can experience this sort of thing. National Park System has tours and that sort of thing. But Wind Cave is one place where it does this. As for the Taos Hum or the Taos, you know, the noise that people are
+Well, there are several different theories, and some of it has to do with the fact that caves react to barometric pressure outside, and any time that the barometric pressure changes, even a few inches of mercury, parts of the barometric pressure, you have this enormous exchange of air with the cave and the outside world through the entrance. And sometimes caves have micro entrances that are smaller than a human can fit through, places where it's just like very small fissures in the earth and that sort of thing. And so you have this sometimes an oscillation of almost a standing waves of acoustic resonance underground, and you go to places like Wind Cave up in South Dakota. There are some really neat caves all around the U.S. where you can experience this sort of thing. National Park System has tours and that sort of thing. But Wind Cave is one place where it does this. As for the Taos Hum or the Taos, you know, the noise that people are
 
 [02:12:21] Art Bell:  
 Or Kokomo, yes.
@@ -1745,7 +1745,7 @@ Bonnie, how much of the Earth have we explored? Are we getting near the end of i
 We are less than a percent, less than 1% of the depth of the Earth has been explored. Although a lot of area on the surface has been explored, and probably a lot, most of it has been mapped, except for some areas of South America where they don't have topo maps. But the underground world, we have just barely scratched the surface. It's like you compare it to we know more about outer space than we do what's below our feet. Although we know a lot about what's below our feet, we haven't been to the places that are below our feet, and we can't see it.
 
 [02:14:49] Art Bell:  
-Okay. Well, you've been down perhaps lower than any living human being, or very close. Now, you know there are a lot of people have theories that there have been civilizations on Earth before modern man, and when I say that, I mean that achieved some level of technological development that we don't imagine today. If that were true, Bonnie, there might be artifacts or suggestions of that far beneath the Earth. That, for one reason or another, geologically, God knows what went on in the Earth. You know, big asteroids hit, things happened. That might be, in other words, artifacts that might be found underground that would not be so easily explained. Have you run into any?
+Okay. Well, you've been down perhaps lower than any living human being, or very close. Now, you know there are a lot of people who have theories that there have been civilizations on Earth before modern man, and when I say that, I mean that achieved some level of technological development that we don't imagine today. If that were true, Bonnie, there might be artifacts or suggestions of that far beneath the Earth. That, for one reason or another, geologically, God knows what went on in the Earth. You know, big asteroids hit, things happened. That might be, in other words, artifacts that might be found underground that would not be so easily explained. Have you run into any?
 
 [02:15:36] Bonnie Crystal:  
 We've certainly run into a lot of artifacts and that sort of thing. And generally, cave explorers don't touch those kind of things. Or we almost there. There is some, I will say, some amount of superstition involved among cave explorers, as well as there is among other types of explorers.
@@ -1805,10 +1805,10 @@ Can I go back and ask something? Remember, I said it gets hotter when you go dow
 Well, the caves can go down maybe a mile down. You have other places like the deep mines. Like there's a copper mine up in Michigan that's very, very deep. There's other mines in other areas in South Africa that 9,000 feet deep. You start to get very hot as you get that deep, and it's ten foot.
 
 [02:20:15] Art Bell:  
-Well, my question was, where does that transition usually begin? Is it 100 feet, 200 feet, 500 feet, a thousand feet? Where does it begin to get hotter than cooler?
+Well, my question was, where does that transition usually begin? Is it 100 feet, 200 feet, 500 feet, 1,000 feet? Where does it begin to get hotter than cooler?
 
 [02:20:26] Bonnie Crystal:  
-Well, it depends a lot on where you start and which part of the globe you're on and what part of the geology, the local geology is. Some places the magma is closer to the surface than others. Even a couple hundred feet to a thousand feet deep, you can start to notice it starting to get hotter. And in some cases, you know, it can be much much deeper than that that you notice it.
+Well, it depends a lot on where you start and which part of the globe you're on and what part of the geology, the local geology is. Some places the magma is closer to the surface than others. Even a couple hundred feet to 1,000 feet deep, you can start to notice it starting to get hotter. And in some cases, you know, it can be much much deeper than that that you notice it.
 
 [02:20:48] Art Bell:  
 Other than the lava or the steam venting areas you talked about that I wouldn't touch with a ten-foot pole, how hot can it get? In other words, when you're as deep as you're going to go, and it's starting to get hot. What do you mean by hot? Is it?
@@ -1895,7 +1895,7 @@ Right, you're talking about OLED, the display technology.
 Right.
 
 [02:27:10] Bonnie Crystal:  
-And the flexible LCDs. I think that the thing about OLED is that it's a very speculative technology right now. Even though there's a lot of money being dumped into it, there are some. It's really not proven yet. It's a very high cost technology. Although you know, more power to them if they can produce something like that. It's you know OLED is sensitive to heat. It can decay over a period of short time. There's a lot of stuff to be solved with
+And the flexible LCDs. I think that the thing about OLED is that it's a very speculative technology right now. Even though there's a lot of money being dumped into it, there are some. It's really not proven yet. It's a very high cost technology. Although you know, more power to them if they can produce something like that. It's you know OLED is sensitive to heat. It can decay over a period of short time. There's a lot of stuff to be solved with it, you know.
 
 [02:27:45] Art Bell:  
 All right, well that one went right over my head. Wildcard line, probably should have gone there first for tradition. You're on the air with Bonnie Crystal. Hello.
@@ -1910,7 +1910,7 @@ Oh.
 And on the North Shore there, we have a wet cave, and it is an old lava tube. Yeah. And they've done explorations, Jacques Cousteau and stuff, and they've made it I think something like 800 feet down, and they were going to send a thing even farther. Do you know of that one?
 
 [02:28:21] Bonnie Crystal:  
-Yes, and that's a very interesting cave. And there's quite a few very interesting. So in fact, the longest lava cave in the world is there in Hawaii. It's called Kazumura Cave, and it's 41 miles long and 3,600 feet deep.
+Yes, and that's a very interesting cave. And there's quite a few very interesting things. So in fact, the longest lava cave in the world is there in Hawaii. It's called Kazumura Cave, and it's 41 miles long and 3,600 feet deep.
 
 [02:28:42] Art Bell:  
 Oh my God!
@@ -2024,7 +2024,7 @@ Hi, Bonnie. Hi, Art.
 Hi. Hi.
 
 [02:33:30] Caller 4 (Kathy):  
-This is Kathy in Phoenix. Got a question. Recently, a friend told me about a Reader's Digest article, and they were talking about these gigantic crystals that had been recently discovered somewhere. And she said it looked like they were maybe fifty or sixty feet long.
+This is Kathy in Phoenix. Got a question. Recently, a friend told me about a Reader's Digest article, and they were talking about these gigantic crystals that had been recently discovered somewhere. And she said it looked like they were maybe 50 or 60 feet long.
 
 [02:33:48] Bonnie Crystal:  
 Yes.
@@ -2075,7 +2075,7 @@ That would be perhaps okay, depending on what it takes to get to them. I mean, c
 You can walk right in. There are trails inside the cave, and it's huge.
 
 [02:36:45] Art Bell:  
-That's my cave. All right, let's continue. Wildcard line, you're on the air with Bonnie Crystal. Good morning.
+That's my kind of cave. All right, let's continue. Wildcard line, you're on the air with Bonnie Crystal. Good morning.
 
 [02:36:51] Caller 5 (Miles):  
 Hey, this is Miles from New Orleans.
@@ -2087,7 +2087,7 @@ Yes, Miles, what can we do for you?
 Yeah, I was wondering if she knew about the lizard people. You got that Irish Indian guy? He's always loving Jesus. He was talking about some hole.
 
 [02:37:06] Art Bell:  
-Lizard and lizard people. Yeah. All right. Why not? I mean, you. Okay, let's talk about the lizard people. You talked about, you know, big lizards, twenty pounds on two legs, and we've seen the tracks. So maybe it's outlandish. Maybe it's over the top. But there are. We just lost a phone lines again. I'm gonna have to take a look at what's going on here. This is ridiculous. I am so sorry. Let me go ahead and redial Bonnie's number again. We're losing the phone lines faster than I can dial. This is ridiculous. This has never happened with this frequency. I don't think it's my equipment here. In fact, I heard the crackle, horrible telephone noise there. Bonnie?
+Lizard and lizard people. Yeah. All right. Why not? I mean, you. Okay, let's talk about the lizard people. You talked about, you know, big lizards, 20 pounds on two legs, and we've seen the tracks. So maybe it's outlandish. Maybe it's over the top. But there are. We just lost a phone lines again. I'm gonna have to take a look at what's going on here. This is ridiculous. I am so sorry. Let me go ahead and redial Bonnie's number again. We're losing the phone lines faster than I can dial. This is ridiculous. This has never happened with this frequency. I don't think it's my equipment here. In fact, I heard the crackle, horrible telephone noise there. Bonnie?
 
 [02:38:05] Bonnie Crystal:  
 Yeah.
@@ -2138,7 +2138,7 @@ Cave science. C-A-V-E-S-C-I-E-N-C-E at AOL dot com. Cave science.
 Cave science at AOL dot com. That's easy.
 
 [02:39:42] Bonnie Crystal:  
-Or you can just you know plug.
+Or you can just, you know, plug it in.
 
 [02:39:44] Art Bell:  
 Actually, that's plural, right? You said caves.
@@ -2240,7 +2240,7 @@ Well, we believe that there are quite a few. In fact, there's a lot of caves, we
 Oh, you do,
 
 [02:42:50] Bonnie Crystal:  
-And we certainly would respect the spirits that are in any cave. Up around Mount Shasta, of course there are caves that have spirits. In fact, a lot of the Native Americans consider certain caves to contain the spirits of ages past, and you know they talk about the aliens underneath the Mount Shasta. Well, we've been in those caves under Mount Shasta, and so far we haven't found many aliens, but we have recognized the that that is part of the earth.
+And we certainly would respect the spirits that are in any cave. Up around Mount Shasta, of course there are caves that have spirits. In fact, a lot of the Native Americans consider certain caves to contain the spirits of ages past, and you know they talk about the aliens underneath the Mount Shasta. Well, we've been in those caves under Mount Shasta, and so far we haven't found many aliens, but we have recognized the spirit that is part of the earth.
 
 [02:43:33] Art Bell:  
 Yeah, that's what we're part of. We're all part of the earth, right?
