@@ -1192,31 +1192,31 @@ It's a good audience.
 Oh, there's a doctor who has come forward who helped us get into a hospital that was very difficult to get into where they where it is.
 
 [01:32:55] Art Bell:  
-Okay, let me ask you this, Whitley. You described to me sort of a procedure she's going to go through in which something is inserted through a vein somewhere and goes all the way up to the brain to try and fix the aneurysm is that what's yeah
+Okay, let me ask you this, Whitley. You described to me sort of a procedure she's going to go through in which something is inserted through a vein somewhere and goes all the way up to the brain to try and fix the aneurysm. Is that what's happening?
 
 [01:33:10] Whitley Strieber:  
-This is what's going to happen is they're going to insert this thing in her leg goes all the way up the body through the veins into the brain and into the aneurysm where it becomes a coil and it just replaces the aneurysm with the coiled platinum
+Yeah. This is what's going to happen is they're going to insert this thing in her leg, goes all the way up the body, through the veins, into the brain and into the aneurysm, where it becomes a coil. And it just replaces the aneurysm with the coiled platinum.
 
 [01:33:26] Art Bell:  
-It's incredible
+It's incredible.
 
 [01:33:27] Whitley Strieber:  
-I listened I it is incredible and it is
+I, listen, I, it is incredible. And it is.
 
 [01:33:33] Art Bell:  
-When might they attempt this
+When might they attempt this?
 
 [01:33:35] Whitley Strieber:  
-They will start at a seven o'clock tomorrow morning
+They will start at a seven o'clock tomorrow morning.
 
 [01:33:39] Art Bell:  
-As in this morning
+As in this morning?
 
 [01:33:40] Whitley Strieber:  
-Yeah this morning
+Yeah, this morning.
 
 [01:33:41] Art Bell:  
-Oh my God all right you really need to get sleep man.
+Oh, my God. All right, you really need to get sleep, man.
 
 [01:33:45] Whitley Strieber:  
 I'm telling you, I am crashed. I just wanted to come on to just thank everyone who helped us and everyone who prayed, because I know this is a group of people who knows how to pray. A lot of you are serious about it as we are.
