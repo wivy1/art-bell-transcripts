@@ -560,7 +560,7 @@ Thank you.
 [00:42:55] Art Bell:  
 Yep. Good night. Coming up, we'll examine the possibility, the probability of an afterlife with a man who's studied the subject scientifically, Dr. Brian Weiss. From the high desert, I'm Art Bell.
 
-[00:44:41] Ross Mitchell:  
+[00:44:41] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
@@ -782,7 +782,7 @@ Yes, I heard him, and I heard the question.
 [01:03:56] Art Bell:  
 Oh, you did? Wonderful. All right, stay right there, Doctor. Doctor Brian Weiss is my guest. Thousands, tens of thousands of patients, perhaps, and many, many lives. In fact, that resonates with the title of the book: "Same Soul, Many Bodies." That's one of the books. We'll explore all of that, and you can make your own decision as the night progresses with Doctor Brian Weiss.
 
-[01:06:16] Ross Mitchell:  
+[01:06:16] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:57] Art Bell:  
@@ -930,7 +930,7 @@ And all the others.
 [01:25:55] Art Bell:  
 Hold it right there. We're at the top of the hour. Dr. Brian Weiss is my guest, a very credentialed man here talking about past lives, and incidentally, also future lives. We've yet to get that, and oh boy, would they hold a lot of action-packed information, I would think. Future lives, future lives. Maybe that's time travel, not in a capsule. I'm Art Bell.
 
-[01:28:47] Ross Mitchell:  
+[01:28:47] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:28] Art Bell:  
