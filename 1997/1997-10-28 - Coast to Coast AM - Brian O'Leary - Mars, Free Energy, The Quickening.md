@@ -398,7 +398,7 @@ All right, Doctor. We will do a longer show in the near future. Thank you. But I
 Oh, it's very beautiful, very, very beautiful.
 
 [00:37:36] Art Bell:  
-Indeed. All right, Dr. O'Leary, thank you, and good night. That's Dr. Brian O'Leary from Haiku, Hawaii, astronaut scientist. All right, when we come back, we are going to do open lines. Anything anybody out there wants to do, is going to be fair game. Open lines, traditional, old fashioned, you name it, we'll talk about it. Open lines coming up next from the high desert. I'm Art Bell, and this is Coast to Coast AM.
+Indeed. All right, Dr. O'Leary, thank you, and good night. That's Dr. Brian O'Leary from Haiku, Hawaii, astronaut scientist. All right, when we come back, we are going to do open lines. Anything anybody out there wants to do, is going to be fair game. Open lines, traditional, old fashioned, you name it, we'll talk about it. Open lines coming up next. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [00:38:27] Ross Mitchell:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network. Taking your calls on the wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
