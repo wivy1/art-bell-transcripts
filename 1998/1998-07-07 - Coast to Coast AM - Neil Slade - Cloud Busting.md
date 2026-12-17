@@ -1499,10 +1499,10 @@ What you'll find is it's simpler than you thought. It's like flying a kite.
 Okay.
 
 [01:45:19] Neil Slade:  
-You know the way to fly a kite is you don't throw it up in the air and then run along the ground, right? You let the wind blow it. Okay. Well, I
+You know the way to fly a kite is you don't throw it up in the air and then run along the ground, right? You let the wind blow it. Okay. Well,
 
 [01:45:30] Art Bell:  
-Used to run to get it going.
+I used to run to get it going.
 
 [01:45:31] Neil Slade:  
 Oh, well, to get it, but that's a very hard way. Yes, sir. If you're going to use your, if you're going to try to turn on your paranormal abilities, it's not something that you force to happen. You let it happen, and by doing that, that's how you're going to do the cloud busting, I did want to ask you a favor, though. I sure people who are have to go to bed early and would like to get some more information. Can I go ahead and give out that 800 number? So if they want to contact,
