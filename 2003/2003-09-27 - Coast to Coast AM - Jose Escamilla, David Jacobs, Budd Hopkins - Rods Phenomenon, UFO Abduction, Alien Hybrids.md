@@ -233,7 +233,7 @@ I don't understand. You shouldn't worry, I said. That ain't no crime. As if you 
 Ah, bum
 
 [00:22:19] Ross Mitchell:  
-Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:53] Art Bell:  
 This song is English, French, and African. It's pretty unusual stuff, and obviously a favorite of the producers of a program called Dead Like Me, which is a favorite program of mine. And so that's how I picked up on it. Pretty wild stuff, huh? If you ever get a chance during the summer reruns, they just had their last show. Check out Dead, Like Me with George. It's pretty neat show. In the meantime, we're talking about rods with Jose Escamilla, and I urge you to get up to the website and take a look at what `ufotheater.com` has presented, and you know decide for yourself. Bearing in mind what Jose said about the shutter speed and all of that, I don't know. They sure do look like rods. We'll be right back.
