@@ -24,7 +24,7 @@ I don't know who did that. nineteen seventy.
 I just took a guess. Yeah, nineteen seventy. James, everybody wants to think that their vote counts. I vote. I'm a registered voter, and I go down and do my duty, and I somehow feel that it really does count. Is it really true that it doesn't?
 
 [00:04:04] James Collier:  
-In most of the country, it does not count, and it's really I always hate saying that because it's the birthright of American people, and and and it's like kicking the pins out from under people when you say that. But the thing is, what I've been around the country. I just got back from a week long, ten day tour of Florida. Just got back two days ago. Spoke down there, and I'm going up to California in a week, and people from across this country know what I'm saying is true, and you know the people getting on the Art Bell show. When you're a writer out there, you've really got to to rise to the top. I mean, I know because the Victoria House Press has been trying to get me on, and so I suspect that so many people must have called you that you said, "Let's take a shot at this guy." So, yeah, something's happening out there.
+In most of the country, it does not count, and it's really I always hate saying that because it's the birthright of American people, and it's like kicking the pins out from under people when you say that. But the thing is, what I've been around the country. I just got back from a week long, ten day tour of Florida. Just got back two days ago. Spoke down there, and I'm going up to California in a week, and people from across this country know what I'm saying is true, and you know the people getting on the Art Bell show. When you're a writer out there, you've really got to to rise to the top. I mean, I know because the Victoria House Press has been trying to get me on, and so I suspect that so many people must have called you that you said, "Let's take a shot at this guy." So, yeah, something's happening out there.
 
 [00:04:54] Art Bell:  
 Well, yes, it is, and yes, a lot of people have contacted me, and I've always not scoffed at it, but been in doubt about it. I guess I'm a little, I guess I'm naive. Anyway, we'll find out whether I'm naive or not. I've always sort of felt that, basically, you know, I know about the dead people voting in Chicago and that kind of thing, but beyond that, I thought basically our voting was honest.
@@ -239,7 +239,7 @@ Yeah. How how was it determined? Just because there were no messy marks, that de
 Yeah, because no, not a fiber was broken on the paper with the pointed lead pencil, and
 
 [00:18:27] Art Bell:  
-Okay. Then how was the the the lead? It was a lead pencil. How was it transferred to the paper?
+Okay. Then how was the lead? It was a lead pencil. How was it transferred to the paper?
 
 [00:18:34] James Collier:  
 Ah, well, wait. All right.
@@ -419,7 +419,7 @@ But there is none on fraud. But anyway, she, Alice, eventually writes an affidav
 All right. Now, you say that the same kind of machines that you just talked about are in 30 percent of the precincts across America.
 
 [00:27:19] James Collier:  
-Right. There's a woman in Waterloo, Iowa, who who who read the book, and then she had a public access TV show there, and she was on the school board, and she went to the election supervisor there and said, "I want to look in the back of the machines and see what's on those printomatic that piece of paper in there." And he said, "When hell freezes over." And the Waterloo, Iowa Courier vilified her, and and told everybody in editorials, "Don't read Votescam. It's not true. Don't read it." And I called up the guys over there, the head editorial writer and Eric Wolson, and I had a long talk with him and explained just like I'm explaining to you. And he'd read the book and all that. And I said, "You know, this is wrong what you're doing." And he says, "I know, but I'll never get the other guys on the board to to allow you a rebuttal."
+Right. There's a woman in Waterloo, Iowa, who read the book, and then she had a public access TV show there, and she was on the school board, and she went to the election supervisor there and said, "I want to look in the back of the machines and see what's on those printomatic that piece of paper in there." And he said, "When hell freezes over." And the Waterloo, Iowa Courier vilified her, and and told everybody in editorials, "Don't read Votescam. It's not true. Don't read it." And I called up the guys over there, the head editorial writer and Eric Wolson, and I had a long talk with him and explained just like I'm explaining to you. And he'd read the book and all that. And I said, "You know, this is wrong what you're doing." And he says, "I know, but I'll never get the other guys on the board to to allow you a rebuttal."
 
 [00:28:11] Art Bell:  
 Well, in every in every case, you've got a candidate, an incumbent, usually, and you've got a challenger at least. Now, when a vote comes out a certain way, you would think if there was vote fraud, and with your material out there, the guy who lost would be inclined to say, " look, look at Collier's material. They did. It was it was stolen from me.
@@ -485,7 +485,7 @@ Okay, they sit around and have hole punching parties, and then when the the poll
 What actually do you have on video?
 
 [00:32:10] James Collier:  
-All right, now I'll tell you. Anyway, we were told we would be arrested if we did do what we're doing. If we followed this ballot cart by David Leahy, the election supervisor of Dade County. So we went to a precinct and we created a lot of noise at seven, ten minutes to seven, and then they called Leahy and the cops, and we we we ducked out of there and went to another precinct and quietly went in and had a camera. Said we were from the Miami Herald and we photographed the whole process and followed it down to the the procedures. The same across America goes from the precinct to like say a high school where ten precincts will bring their twenty or fifty precincts.
+All right, now I'll tell you. Anyway, we were told we would be arrested if we did do what we're doing. If we followed this ballot cart by David Leahy, the election supervisor of Dade County. So we went to a precinct and we created a lot of noise at seven, ten minutes to seven, and then they called Leahy and the cops, and we ducked out of there and went to another precinct and quietly went in and had a camera. Said we were from the Miami Herald and we photographed the whole process and followed it down to the the procedures. The same across America goes from the precinct to like say a high school where ten precincts will bring their twenty or fifty precincts.
 
 [00:32:50] Art Bell:  
 Sure,
@@ -740,7 +740,7 @@ Back in this all started. We we digging for investigative reporting is mainly pa
 Until
 
 [00:48:06] James Collier:  
-1995\. Well, that was wrong. According, Wolper told me 95, but it's past that. So, will not contradict that Lee Harvey Oswald was the lone gunman. But we want the right to count the vote in America. And so they formed. They got it, and they formed a pool called News Election Services, NES, and it's a network pool. So when you see Brokaw, Rather, and Jennings go on the air saying we're the first with the most at 701, and the president's Clinton, and they're not. They're all getting it from the same tote board at three at 225 West 34th Street, New York City, just like the Miami thing that I explained in the first hour, League of Women Voters out calling back numbers, their computer same game. The pilot project is now national, and so and their computers tie into every mainframe computer in every county in America that counts the vote downtown by computer, and it can change those numbers in in in counties across America at will, and is tied into every Secretary of State's office mainframe computer, and can register the vote.
+1995\. Well, that was wrong. According, Wolper told me 95, but it's past that. So, will not contradict that Lee Harvey Oswald was the lone gunman. But we want the right to count the vote in America. And so they formed. They got it, and they formed a pool called News Election Services, NES, and it's a network pool. So when you see Brokaw, Rather, and Jennings go on the air saying we're the first with the most at 701, and the president's Clinton, and they're not. They're all getting it from the same tote board at three at 225 West 34th Street, New York City, just like the Miami thing that I explained in the first hour, League of Women Voters out calling back numbers, their computer same game. The pilot project is now national, and so and their computers tie into every mainframe computer in every county in America that counts the vote downtown by computer, and it can change those numbers in counties across America at will, and is tied into every Secretary of State's office mainframe computer, and can register the vote.
 
 So the news media has total control of the vote, and I just found out from an investigator in Polk County, Florida, that there's a company called AIS, American Information Systems. Now, what we also discovered was that companies? They're a private companies, and I have an open letter to Ross Perot in the book telling him about this, and he's gotten it from many people, believe me. Is saying that these companies go and run the elections for the election supervisors around America because they don't know how to the election people don't know how to run the computers, and they come in for thousands of taxpayers dollars unbeknownst to the taxpayer without public bid, and they run these elections on every election hundreds of thousands of dollars per election.
 
@@ -919,7 +919,7 @@ James Collier is my guest. He wrote "Votescam" along with Kenneth Collar. Collie
 Yeah, you would think so, wouldn't you?
 
 [01:02:08] Art Bell:  
-I do think so, and and and how how do you argue otherwise?
+I do think so, and how how do you argue otherwise?
 
 [01:02:11] James Collier:  
 I've sat in right in the middle of them and infiltrated the group, and they would sit there and talk about the good old days when they could punch holes in the card. Believe me, believe me. I hate that line. It's most Americans are good Americans. That's that's a romantic feeling. A lot of Americans who have special interest and participate in politics are good Americans. I mean, I would go to war with them and all that, but they'll rig elections on you in a flash.
@@ -1135,7 +1135,7 @@ Oh no. Oh well, those paper ballots run through a computer.
 Correct.
 
 [01:10:48] James Collier:  
-Well, they're using them wherever the the the card reader is, and I don't know if it's in your area.
+Well, they're using them wherever the card reader is, and I don't know if it's in your area.
 
 [01:10:55] Caller 5 (Craig):  
 The whole ballot is run through.
@@ -1489,7 +1489,7 @@ Yeah, I mean, I'm not sure if I can get away with it, but I
 Would certainly try. But if you're not sure you can get away with it, that should make you sick to your stomach. Every part of the vote count in this country must be open and not secret. You're right. If you have to hide in America because you can't get away with it, already you're buying into my game.
 
 [01:20:11] Caller 9:  
-I understand, and I just, it's, I think, I think my my my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe
+I understand, and I just, it's, I think, I think my love for this country just makes me. I mean, I don't. I don't want to believe something like this. I don't want to believe
 
 [01:20:20] James Collier:  
 That I don't have. Especially in Houston, my dear. In Houston, you're going to find out it is true what I'm saying.
@@ -1612,7 +1612,7 @@ And I've been avidly listening. Now, I'm a transplanted New Yorker, and I do bel
 Well, there's a book out called "Dirty Little Secrets," and it's all and that's a big right now. Those two guys are doing the radio circuit, and they're talking about vote rigging across the country in " Dirty Little Secrets."
 
 [01:24:27] Caller 11:  
-I just wanted to extend this further, by the way. I have always, and and and by way of disclaimer for what are the language I'm going to use, which is not foul. I'm going to say I have never been anything more than a liberal democrat, but we find now going back to the language of communism and such, the running dogs of capitalism, the lackeys of capitalism. That is what the press is, and consequently, when we have to look, we I believe we should delve somewhat further and see who is being represented when we have votes being rigged. But also, a question arises: How is it that there were so many freshman Republicans, non-incumbents?
+I just wanted to extend this further, by the way. I have always, and by way of disclaimer for what are the language I'm going to use, which is not foul. I'm going to say I have never been anything more than a liberal democrat, but we find now going back to the language of communism and such, the running dogs of capitalism, the lackeys of capitalism. That is what the press is, and consequently, when we have to look, we I believe we should delve somewhat further and see who is being represented when we have votes being rigged. But also, a question arises: How is it that there were so many freshman Republicans, non-incumbents?
 
 [01:25:21] Art Bell:  
 Aha, good question. That is, that's a very good question.
@@ -1852,7 +1852,7 @@ They're not done in public. Well, we hand
 Them in at a little opening in a warehouse.
 
 [01:32:37] James Collier:  
-Right. Or they're on a back street in Downey, California. The the the anyway, Jackie, I said, do you put header cards in front of the the the deck of cards before you read it in that ballot multiplexer? And she says, yes. Well, header cards tell the computer how to read the deck, the cards that come after. Right. And so that's across America. you people will videotape that header cards being put in front of your vote cards, and those header cards' only purpose is to tell it how to read what comes next.
+Right. Or they're on a back street in Downey, California. The the the anyway, Jackie, I said, do you put header cards in front of the deck of cards before you read it in that ballot multiplexer? And she says, yes. Well, header cards tell the computer how to read the deck, the cards that come after. Right. And so that's across America. you people will videotape that header cards being put in front of your vote cards, and those header cards' only purpose is to tell it how to read what comes next.
 
 [01:33:10] Art Bell:  
 All right, all right, ma'am. Thank you. I I don't know how to react to what I'm hearing. It's disturbing. It's upsetting. I hope to hell it's not true, and I hope a bunch of people go out and follow the election process this next election. And I suspect they will. West of the Rockies, you're on the air with James Collier. Hi.
@@ -1879,7 +1879,7 @@ In the state of California? A group out of Irvine, California, called DMF. I don
 One other
 
 [01:34:42] James Collier:  
-Question, and and and and by the way, the reel of tape that the vote is counted on in L.A. goes twenty miles away to Downey to be counted.
+Question, and by the way, the reel of tape that the vote is counted on in L.A. goes twenty miles away to Downey to be counted.
 
 [01:34:53] Caller 15:  
 Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it's a vote for only three of the the following. Oh no, there's six on the list. You punch the extra hole.
@@ -2481,7 +2481,7 @@ Hey, I'm sorry I missed Jim Gillespie last hour, but unlike Charlie Liberal in R
 I assume you're referring to James Collier.
 
 [02:13:30] Caller 25 (Harry):  
-Oh, Collier. Does that Gillespie? Okay. Anyway, the the the Votescam author.
+Oh, Collier. Does that Gillespie? Okay. Anyway, the Votescam author.
 
 [02:13:35] Art Bell:  
 Right.
@@ -2686,7 +2686,7 @@ Athletes.
 I understand.
 
 [02:21:51] Caller 28:  
-And it it it eats very well, and it digests very well, and it doesn't it doesn't take your body on the digestive roller coaster, and so forth. But we're here to set up an international sales and marketing organization for all of Europe.
+And it eats very well, and it digests very well, and it doesn't it doesn't take your body on the digestive roller coaster, and so forth. But we're here to set up an international sales and marketing organization for all of Europe.
 
 [02:22:07] Art Bell:  
 Wow, excellent.
@@ -2719,13 +2719,13 @@ I'm actually my my particular issue is drug legalization. I've lived for quite s
 Oh yes.
 
 [02:23:06] Caller 28:  
-And it's unfortunate. I've been discussing this with my colleague. I don't think that we'll see any kind of drug law reform in the United States in my lifetime, and I'm only 30. And the reason is because the the the issue is simply not up for discussion.
+And it's unfortunate. I've been discussing this with my colleague. I don't think that we'll see any kind of drug law reform in the United States in my lifetime, and I'm only 30. And the reason is because the issue is simply not up for discussion.
 
 [02:23:26] Art Bell:  
 How do they How do they treat drugs in Germany?
 
 [02:23:29] Caller 28:  
-In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to to to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be four kilograms, which which is about eight pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until ten grams of marijuana, nothing happens to
+In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be four kilograms, which which is about eight pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until ten grams of marijuana, nothing happens to
 
 [02:24:20] Art Bell:  
 You. All right. Well, look, I'm going to have to run, but I that's fine. Sincerely appreciate your call. Sure. You've got our international number. Call anytime.
@@ -2746,7 +2746,7 @@ Yes, sir.
 Like many people, I'm a regular listener to you and others. But about ten minutes prior to the news, your signal, I lost it.
 
 [02:25:56] Art Bell:  
-Yes, we we we know. I meant to say something about that. I got a bunch of faxes about it. And it turns out that a person from the Council on Foreign Relations cut our wire.
+Yes, we know. I meant to say something about that. I got a bunch of faxes about it. And it turns out that a person from the Council on Foreign Relations cut our wire.
 
 [02:26:11] Caller 29 (Raven):  
 Somehow, I just knew you were going to say that.
@@ -3358,7 +3358,7 @@ They're called volcanoes.
 Volcano. Sometimes we're speechless when we talk to you, you know. And anyway, I've always had this crazy idea that there is a very advanced civilization within the core of the earth, and that's how they throw out their excrement, which is usually what is it, pure poo, protein, or pure.
 
 [02:49:12] Art Bell:  
-You mean a volcano is like the the the underground people pooping on us?
+You mean a volcano is like the underground people pooping on us?
 
 [02:49:17] Caller 36:  
 Well, the opposite way, you know. But I'm
@@ -3686,7 +3686,7 @@ Hi, George.
 I wanted to start off by asking you. Thank God that you did not put your little sister in your homemade electric chair. Did you ever get that thing working when you was a young boy, or?
 
 [03:03:18] Art Bell:  
-I can't talk about all of that. I I I did do it actually. I had her all wired in.
+I can't talk about all of that. I did do it actually. I had her all wired in.
 
 [03:03:24] Caller 42 (George):  
 I just got your book, by the way, and it's fantastic.

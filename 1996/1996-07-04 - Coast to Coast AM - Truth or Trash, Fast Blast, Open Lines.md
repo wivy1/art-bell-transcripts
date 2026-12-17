@@ -272,7 +272,7 @@ In February, at the time,
 Absolutely,
 
 [00:25:42] Art Bell:  
-And and and at altitude, certainly it would.
+And at altitude, certainly it would.
 
 [00:25:44] Caller 1 (Marv):  
 Well, sure, and you know, there's a there's a mountain range just south of Nellis. There, I guess it's called the White Mountain Range. And as we were getting going across that, is when this all well, actually, when the de icing took place.
@@ -433,7 +433,7 @@ Yeah. All right. All right. Thank you very much. All right. Well, they have tras
 Well, sorry. The thing that bothers me the most is that it's true, and I I wish you would have turned that money over to me. I don't know if I could have been so honest.
 
 [00:30:27] Art Bell:  
-I. The part I don't understand is the taxi driver went away happy. This is what blew me away. Out of out of trashed it, Vinnie, because the taxi driver went away happy that he got a reward for for for turning money over to somebody whose money it wasn't in the first place.
+I. The part I don't understand is the taxi driver went away happy. This is what blew me away. Out of out of trashed it, Vinnie, because the taxi driver went away happy that he got a reward for turning money over to somebody whose money it wasn't in the first place.
 
 [00:30:43] Caller 6 (Vinny):  
 Uh huh. Exactly. No, it's true. It still bothers me, but it's true.
@@ -1004,7 +1004,7 @@ You didn't take the money out of your wallet.
 It was full of travel checks and the like, and they were and cash, and they were hanging out of the wallet.
 
 [00:49:35] Art Bell:  
-And and and you just said it there, and that number came up
+And you just said it there, and that number came up
 
 [00:49:38] Caller 24 (Eugene):  
 Each time the number came up. Everyone they go, oh rupees, boxes, you know, meant like big money. Well,
@@ -2254,7 +2254,7 @@ So I say, okay, whatever. So I go out, and as I'm by the pool, I think, this is 
 So far.
 
 [01:39:02] Caller 65 (Eric):  
-Okay. So I'm struggling with this umbrella, and I I I think, hey, you know, I'll I'll fall into the pool. So I fall into the pool on purpose, so I can you know go home and change my clothes and get these flyers,
+Okay. So I'm struggling with this umbrella, and I think, hey, you know, I'll I'll fall into the pool. So I fall into the pool on purpose, so I can you know go home and change my clothes and get these flyers,
 
 [01:39:18] Art Bell:  
 Right?
@@ -2670,7 +2670,7 @@ And if if I would have been to the left or right just a few inches, literally pr
 What What do you mean, official observers?
 
 [01:53:23] Caller 75 (Rich):  
-Well, to to to get this record,
+Well, to get this record,
 
 [01:53:26] Art Bell:  
 Oh,
