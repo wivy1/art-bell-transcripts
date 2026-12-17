@@ -518,16 +518,22 @@ I would. I would be like. Well, where are you from?
 I'm from the future.
 
 [00:37:26] Caller 12 (Brian):  
-Okay. Well, you can't come. I. I don't know. I just come on, Brian. Pepper me with questions. Yeah. Okay. My point is, it seems like you hang up on them.
+Okay. Well, you can't come. I. I don't know. I just-
+
+[00:37:31] Art Bell:  
+Come on, Brian. Pepper me with questions.
+
+[00:37:34] Caller 12 (Brian):  
+Yeah. Okay. My point is, it seems like you hang up on them.
 
 [00:37:36] Art Bell:  
 Pepper me with questions, Brian.
 
 [00:37:38] Caller 12 (Brian):  
-It seems like you hang up on them. Like Brian.
+It seems like you hang up on them. Like-
 
 [00:37:40] Art Bell:  
-Brian, this is your chance. Pepper me with questions.
+Brian, Brian, this is your chance. Pepper me with questions.
 
 [00:37:44] Caller 12 (Brian):  
 I'm not. I'm not skilled in the ways of.
