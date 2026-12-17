@@ -373,11 +373,8 @@ I I know that it's possible. I was talking to Colm Kelleher at NIDS. He thinks t
 [00:32:27] Art Bell:  
 I know. Oh, I know. Star Children. All
 
-[00:32:29] Unknown Speaker 3:  
-Star Children.
-
 [00:32:29] Roger Leir:  
-The Indigo Children.
+Star Children. The Indigo Children.
 
 [00:32:30] Art Bell:  
 Right. And okay, then let's try this angle. What What do you think is the difference between these children and my generation? What's the difference?
@@ -526,11 +523,8 @@ You're welcome, Mark.
 [00:41:50] Art Bell:  
 Good night, Doctor Leir. It is a very odd world we live in, isn't it? All right. Coming up, this is going to be really fun, I think. Richard C. Hoagland is coming on next. He's got some kind of breaking news for you on the face on Mars, and then we're going to move into another area, which will be the subject of one of Richard's conferences coming up shortly. And I think it's been needed for a very, very long time. And that is what the world is going to do from the point of view of religion and all of that. If they become obvious, how will we all handle it? That's what we're going to be talking about. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:42:44] Unknown Speaker 4:  
-All
-
-[00:43:02] Unknown Speaker 4:  
-Your love, all your love. All your
+[00:43:02] Music:  
+All your love, all your love. All your
 
 [00:43:44] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code seven seven five seven two seven twelve twenty two, or call the Wild Card line at seven seven five seven two seven twelve ninety five to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
@@ -1504,11 +1498,8 @@ If some of it is related to us, what does it mean for all of us, and when do we 
 [01:24:32] Art Bell:  
 Remember earlier on the telephone, we were talking about. You said you enjoyed last night's show with Dr. Klatz, and one of the things was that a lot of people actually expressed total disdain for the concept of not dying, total disdain. I mean, they're just happy to pass on. They're happy to die, and seemed impossible. And yet, that's what they want. That's what they believe. That's what they think is true. And there's a relationship here, a parallel. And we're going to find out all about that. So, Richard, hold on. We'll scratch up. Mike Heiser, and we'll have this discussion about man. Well, no, let's put God first. God, man, and ET, and what it all means. Coming right up in the night time from the high desert. This is Coast to Coast AM.
 
-[01:26:47] Recorded voice:  
-Want to take a ride?
-
-[01:26:48] Ross Mitchell:  
-Well, call Art Bell from West of the Rockies at one eight hundred six one eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty-two. The wildcard line is open at one seven seven five seven two seven twelve ninety-five. And to reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[01:26:47] Ross Mitchell:  
+Want to take a ride? Well, call Art Bell from West of the Rockies at one eight hundred six one eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty-two. The wildcard line is open at one seven seven five seven two seven twelve ninety-five. And to reach Art on the toll-free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:27:23] Art Bell:  
 Is there just one God, man's God, or do you think that He's God for all? No, feeling we'll talk about stuff like that coming up. Mike Heiser earned a master's degree in ancient history with emphasis in Egyptology and ancient Palestine, and earned a second master's degree in Hebrew and Semitic languages. Mike's graduate work has resulted in his ability to do translation work in over a dozen ancient languages. He recently completed work on his first academic paper in English in the last fifty years on the subject. Make that the first paper, not his, on the subject of Nibiru. You know Nibiru, right? Mike has also had a lifelong interest in the paranormal, particularly ufology. His interest prompted him to write *The Facade* two years ago, which is a fictionalization of Mike's thoughts on two questions: Could mainstream Christianity and Judaism accommodate a genuine ET reality? And is there any relationship between the modern ET and abduction phenomena and various ancient texts, biblical and otherwise, that describe human encounters with serpentine beings? I guess that's really serpentine anyway. Coming up in a moment, we're going to talk about this and who's God he is anyway. That kind of thing. Stay right there. Once again, Richard C. Hoagland. Here he is, Richard.
@@ -1666,13 +1657,13 @@ I thought we evolved from.
 [01:38:45] Richard C. Hoagland:  
 Well, but I'm saying if you didn't know, if you didn't have a genetic, if
 
-[01:38:48] Unknown Speaker 5:  
+[01:38:48] Unknown Speaker 3:  
 We're
 
 [01:38:48] Michael Heiser:  
 If we're all related. Mm-hmm.
 
-[01:38:50] Unknown Speaker 5:  
+[01:38:50] Unknown Speaker 3:  
 And
 
 [01:38:51] Michael Heiser:  
@@ -1831,10 +1822,10 @@ I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask yo
 [01:46:38] Ross Mitchell:  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
-[01:47:14] Unknown Speaker 6:  
+[01:47:14] Unknown Speaker 4:  
 Remember
 
-[01:47:54] Unknown Speaker 6:  
+[01:47:54] Unknown Speaker 4:  
 Skies
 
 [01:47:59] Ross Mitchell:  
@@ -1927,7 +1918,7 @@ Six thousand years ago.
 [01:55:03] Michael Heiser:  
 On on Tuesday night here on Coast, George is going to have Hugh Ross on, and Hugh Ross is a very well known old Earth creationist, PhD astronomer, blah blah blah blah blah.
 
-[01:55:14] Unknown Speaker 6:  
+[01:55:14] Unknown Speaker 4:  
 Right.
 
 [01:55:15] Michael Heiser:  
@@ -2319,7 +2310,7 @@ Well, a lot of this, though, gentlemen, is going to depend on how this occurs. A
 [02:20:51] Michael Heiser:  
 Well, the first, the first question of thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh well, there's a visual similarity. Oh well, there's this. Oh well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So even if there's a genetic, if there's a genetic similarity, that doesn't mean that that one species created another.
 
-[02:21:17] Unknown Speaker 7:  
+[02:21:17] Unknown Speaker 5:  
 Let me read.
 
 [02:21:17] Michael Heiser:  
