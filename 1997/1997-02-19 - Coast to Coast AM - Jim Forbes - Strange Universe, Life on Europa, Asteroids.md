@@ -496,7 +496,7 @@ Well, Kansas City would not be; it would be Ground Zero, and wouldn't be the pla
 It sure does.
 
 [00:46:38] Jim Forbes:  
-I mean, that happened 49,000 years ago, which geologically speaking was yesterday. So next time we're ten minutes late, think about that. And you know, it's forty thirty five forty miles east of Flagstaff, and I standing on the edge said to Dr. Shoemaker, "I said, now this was in the middle of nowhere. Obviously, 49,000 miles or thousand years ago, it still is in the middle of nowhere. No real damage if it were to hit now. But what if this were Midtown Manhattan?" And he quite glibly says, "Well, that's the end of Midtown Manhattan." I think there are a couple things to answer your question more directly. Art, one is where we know it's coming, and that's where our danger is right now. And it's the point that Eugene Shoemaker makes. It's the point Paul Chodas at JPL makes, John Matese at Southwestern Louisiana State University make, and that is that right now we are looking at a quarter of the sky about a quarter of the time.
+I mean, that happened 49,000 years ago, which geologically speaking was yesterday. So next time we're ten minutes late, think about that. And you know, it's forty thirty five forty miles east of Flagstaff, and I standing on the edge said to Dr. Shoemaker, "I said, now this was in the middle of nowhere. Obviously, 49,000 miles or thousand years ago, it still is in the middle of nowhere. No real damage if it were to hit now. But what if this were Midtown Manhattan?" And he quite glibly says, "Well, that's the end of Midtown Manhattan." I think there are a couple things to answer your question more directly. Art, one is, will we know it's coming? And that's where our danger is right now. And it's the point that Eugene Shoemaker makes. It's the point Paul Chodas at JPL makes, John Matese at Southwestern Louisiana State University make, and that is that right now we are looking at a quarter of the sky about a quarter of the time.
 
 [00:47:31] Art Bell:  
 You bet.
@@ -1104,7 +1104,7 @@ All right, done deal. Then we'll be right back.
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:00] Art Bell:  
-It certainly is, and I am not dead. Somebody called KABC in Los Angeles and said, "Woohoo! CNN's running a story saying Art Bell's dead." Well, no, they didn't. No, I'm not. It is, however, the way I feel, somewhat subjective. But I thought I would, I would come on the air this morning, just prove to you that I am indeed alive, albeit only a little bit. But I continue to cling to life. I've had something that I caught on an airplane coming back from Mexico. Every time I go on an airplane, I get something awful. I've got a guest, and he's a great guy. His name is Jim Forbes. He is the fellow who did the best television news story on me that has ever been done, and that's, it's as a matter of fact, it's not even close. It is the best one that's ever been done, and Jim actually captured the essence of the show that we do here, the program we do. And I did not think that would be possible. At any rate, we are exploring the strange universe of Mr. Jim Forbes. Back now to Jim Forbes, who is kindly answering your questions about the television show that he is the you are you are the chief correspondent. Is that correct?
+It certainly is, and I am not dead. Somebody called KABC in Los Angeles and said, "Woohoo! CNN's running a story saying Art Bell's dead." Well, no, they didn't. No, I'm not. It is, however, the way I feel, somewhat subjective. But I thought I would come on the air this morning, just prove to you that I am indeed alive, albeit only a little bit. But I continue to cling to life. I've had something that I caught on an airplane coming back from Mexico. Every time I go on an airplane, I get something awful. I've got a guest, and he's a great guy. His name is Jim Forbes. He is the fellow who did the best television news story on me that has ever been done, and that's, it's as a matter of fact, it's not even close. It is the best one that's ever been done, and Jim actually captured the essence of the show that we do here, the program we do. And I did not think that would be possible. At any rate, we are exploring the strange universe of Mr. Jim Forbes. Back now to Jim Forbes, who is kindly answering your questions about the television show that he is the- You are the chief correspondent. Is that correct?
 
 [01:24:28] Jim Forbes:  
 Well, they say senior, but I think that's old guy.
@@ -1122,7 +1122,7 @@ Yes.
 Now, if we play your recording backwards, it's not going to say Art is dead, is it?
 
 [01:24:46] Art Bell:  
-No, it's funny you should say that because had I dis-I-I was in the throes of trying to decide whether I was going to go on the air tonight. I'm feeling so lousy, Jim. And the network had made up this little announcement that they were going to run if if if I wasn't going to be here, and it had something to do with-I-I-I should have the network play it back, but in it was R.I.P. and they-they were going to start something or another. But I decided-I-I mean, there were getting to be serious rumors that I was dead. I-I mean, KABC called me and said people are calling us, telling us CNN's running the story, saying Art Bell's dead. Now that's basically why I'm here, Jim. I wanted to. I felt it necessary to prove that I'm not dead.
+No, it's funny you should say that because had I dis-I was in the throes of trying to decide whether I was going to go on the air tonight. I'm feeling so lousy, Jim. And the network had made up this little announcement that they were going to run if I wasn't going to be here, and it had something to do with-I should have the network play it back, but in it was R.I.P. and they were going to start something or another. But I decided-I mean, there were getting to be serious rumors that I was dead. I mean, KABC called me and said, "People are calling us, telling us CNN's running the story, saying Art Bell's dead." Now that's basically why I'm here, Jim. I wanted to. I felt it necessary to prove that I'm not dead.
 
 [01:25:32] Jim Forbes:  
 Well, and also, you know, based on our history, I'd be extremely disappointed if I hadn't gotten the exclusive.
@@ -1140,13 +1140,13 @@ Hi, it's Rick in Vegas.
 Ah, hello, Rick.
 
 [01:25:52] Caller 8 (Rick):  
-In passing, you mentioned the ' 52 Chevy.
+In passing, you mentioned the '52 Chevy.
 
 [01:25:55] Art Bell:  
 Oh yes.
 
 [01:25:55] Caller 8 (Rick):  
-Ah, can they get those films from the police? Can
+Ah, can they get those films from the police? Can-
 
 [01:26:01] Art Bell:  
 Jim? Do you know about? Have you heard about this story, Jim?
@@ -1155,19 +1155,19 @@ Jim? Do you know about? Have you heard about this story, Jim?
 Vaguely.
 
 [01:26:05] Art Bell:  
-All right. Down in Southern California, near Long Beach, as the story goes, a 1952 Chevrolet apparently fell out of the sky, not something that happens every day. I mean, they there was a 52 Chevy. All the wheels were bent out, the the body of the car was flat to the road. There was damage to the pavement, and I had somebody on about it the other day. So, I don't know where a 52 Chevy would come from, but supposedly Long Beach police have got videotape of the whole thing. Do you have ways of prying, wrong word, in encouraging them to turn over that kind of videotape?
+All right. Down in Southern California, near Long Beach, as the story goes, a 1952 Chevrolet apparently fell out of the sky, not something that happens every day. I mean, they there was a '52 Chevy. All the wheels were bent out, the body of the car was flat to the road. There was damage to the pavement, and I had somebody on about it the other day. So, I don't know where a '52 Chevy would come from, but supposedly Long Beach police have got videotape of the whole thing. Do you have ways of prying, wrong word, in encouraging them to turn over that kind of videotape?
 
 [01:26:45] Jim Forbes:  
-Well, ways sounds very ominous, but
+Well, "ways" sounds very ominous, but-
 
 [01:26:48] Art Bell:  
-Yeah,
+Yeah.
 
 [01:26:48] Jim Forbes:  
-Yeah,
+Yeah.
 
 [01:26:49] Art Bell:  
-Huh, yeah. Well, that's one you ought to go to work on. I don't know what a 52 Chevy'd be doing falling out of the air.
+Huh, yeah. Well, that's one you ought to go to work on. I don't know what a '52 Chevy'd be doing falling out of the air.
 
 [01:26:55] Jim Forbes:  
 It didn't fall out of the side of one of those popular chain restaurants.
@@ -1176,46 +1176,46 @@ It didn't fall out of the side of one of those popular chain restaurants.
 A lot of people speculated that maybe there was a movie, and they were, you know, a helicopter. But nobody heard anything. Just boom! Chevy just fell out of there. Very interesting story. Wildcard line, you're on the air with Jim Forbes of Strange Universe. Hello.
 
 [01:27:16] Caller 9 (Chris):  
-Hi. Thank you very much. This is Chris, Seminole, Florida.
+Hi. Thank you very much. This is Chris in Seminole, Florida.
 
 [01:27:20] Art Bell:  
 Yes, hi, Chris.
 
 [01:27:21] Caller 9 (Chris):  
-I'm pleased to be able to speak to both of you. Strange Universe has had on the show before various people who are good healers, good at helping others heal. And there's been a man, I believe, on Strange Universe and on other shows, who has brought two or three people out of their comas. And this man's brain waves were within two of the five known ranges of brain waves. And I understand a fifth, the fifth brainwave has recently been discovered. A friend of mine who has a healing church has been tested and was within all five brainwave ranges at once. And so I'm suggesting that when you have people on in the future, that you test them with an EKG, electroencephalographic, whatever recorder device. And also, both she and I can affect. You know those plasma balls, aren't the plasma balls with the tendrils?
+I'm pleased to be able to speak to both of you. Strange Universe has had on the show before various people who are good healers, good at helping others heal. And there's been a man, I believe, on Strange Universe and on other shows, who has brought two or three people out of their comas. And this man's brain waves were within two of the five known ranges of brain waves. And I understand a fifth, the fifth brainwave has recently been discovered. A friend of mine who has a healing church has been tested and was within all five brainwave ranges at once. And so I'm suggesting that when you have people on in the future, that you test them with an EKG, electroencephalographic, whatever recorder device. And also, both she and I can affect- You know those plasma balls, Art? The plasma balls with the tendrils?
 
 [01:28:16] Art Bell:  
 Yes, yes, yes. Yes.
 
 [01:28:16] Caller 9 (Chris):  
-Not the not the ones that fly through the air. But anyway, we've been able to affect a plasma ball so that the tendrils within the ball are noticeably more active. So you're referring to chi earlier. so I suggest that those who you have on in the future might want to demonstrate using a plasma ball, and you know this is just to demonstrate that the chi that all of us direct through our bodies to show the validity of those who are more effective in helping others to heal, so others will seek their help.
+Not the ones that fly through the air. But anyway, we've been able to affect a plasma ball so that the tendrils within the ball are noticeably more active. So you're referring to chi earlier. so I suggest that those who you have on in the future might want to demonstrate using a plasma ball, and you know this is just to demonstrate that the chi that all of us direct through our bodies to show the validity of those who are more effective in helping others to heal, so others will seek their help.
 
 [01:28:49] Art Bell:  
 All right, Jim, have you investigated healers, people who claim they can lay on hands, or even do surgery as in the Philippines, that sort of thing? Have you looked into that?
 
 [01:29:00] Jim Forbes:  
-Yes, we we've done a variety of stories in that range, and actually, spiritualist healers is one I personally did down in Cassadaga, in the state of Florida.
+Yes, we've done a variety of stories in that range, and actually, spiritualist healers is one I personally did down in Cassadaga, in the state of Florida.
 
 [01:29:11] Art Bell:  
 What did you conclude?
 
 [01:29:13] Jim Forbes:  
-I, you know, it's a very impressive. Well, what was very interesting about Cassadaga itself? I mean, it's tucked between Orlando and Daytona Beach, and the so-called spook factor of the town. That you speak to locals, and this is this is the honest to God truth. I asked the woman at the rental car counter when I got in as to how long it would take me to drive there, and she was absolutely astounded that I would consider going to Cassadaga. I said, "Why?" She said, "The spooks there. I mean, you'll never come out alive."
+I, you know, it's a very impressive. Well, what was very interesting about Cassadaga itself? I mean, it's tucked between Orlando and Daytona Beach, and the so-called spook factor of the town. That you speak to locals, and this is the honest-to-God truth. I asked the woman at the rental car counter when I got in as to how long it would take me to drive there, and she was absolutely astounded that I would consider going to Cassadaga. I said, "Why?" She said, "The spooks there. I mean, you'll never come out alive."
 
 [01:29:47] Art Bell:  
 Really?
 
 [01:29:48] Jim Forbes:  
-And I laughed and thought she was kidding, and she was dead serious. By the time I checked into the hotel at Daytona, the clerk had already read all the faxes that were waiting for me from the offices at Strange Universe, said the same thing. Said so you're into that stuff, aren't you? Don't go there. And finally, a waitress said the same thing. There's a particular church minister who drives through town and has the children yell to scare the spirits away. It is one of the most peaceful Americana towns, Norman Rockwellish that I've ever seen. It's a throwback to New England. In fact, it doesn't fit in with the typical architecture of Florida. And I went there and watched the healing ceremony. And you know, only the individual knows what's within them. You can only assess what you see. And what I saw were people who certainly found an awful lot of peace and tranquility, and what they described as healing. I'm in no position to argue that's exactly what they were receiving.
+And I laughed and thought she was kidding, and she was dead serious. By the time I checked into the hotel at Daytona, the clerk had already read all the faxes that were waiting for me from the offices at Strange Universe, said the same thing. Said, "So you're into that stuff, aren't you? Don't go there." And finally, a waitress said the same thing. There's a particular church minister who drives through town and has the children yell to scare the spirits away. It is one of the most peaceful Americana towns, Norman Rockwellish that I've ever seen. It's a throwback to New England. In fact, it doesn't fit in with the typical architecture of Florida. And I went there and watched the healing ceremony. And you know, only the individual knows what's within them. You can only assess what you see. And what I saw were people who certainly found an awful lot of peace and tranquility, and what they described as healing. I'm in no position to argue that's exactly what they were receiving.
 
 [01:30:53] Art Bell:  
 Do you think it was the placebo effect, or do you think there's a real power involved? That's the bottom line question.
 
 [01:31:02] Jim Forbes:  
-I always think, in some cases, there's certainly a placebo effect. That was a question that was presented in the story the gentleman was just referring to the chi
+I always think, in some cases, there's certainly a placebo effect. That was a question that was presented in the story the gentleman was just referring to the chi-
 
 [01:31:10] Art Bell:  
-Exactly
+Exactly.
 
 [01:31:11] Jim Forbes:  
 Situation that we were describing, and with the basketball team, I think that's an open book. I do think there are people who very definitely have healing powers, just as a medical doctor does. Those who practice metaphysics and holistic approaches, I think, are equally as valid and have healing effects. You've got to be open to it. You've got to want to receive it.
@@ -1230,7 +1230,7 @@ Absolutely.
 All right, east of the Rockies, you're on the air with Jim Forbes. Hi.
 
 [01:31:42] Caller 10 (Mike):  
-Hey, Art. Hey, Jim. This is Mike in Mon, Minnesota.
+Hey, Art. Hey, Jim. This is Mike in Mound, Minnesota.
 
 [01:31:45] Art Bell:  
 Yes, sir.
@@ -1266,10 +1266,10 @@ Wasn't it Belize? Well, the country Belize.
 Not this in particular, as I understand it, was off the Florida coast. Yeah.
 
 [01:32:52] Art Bell:  
-Okay, but that's where they did the digging that found the layers that verified it. But I think the the crater itself was
+Okay, but that's where they did the digging that found the layers that verified it. But I think the crater itself was-
 
 [01:32:58] Jim Forbes:  
-Exactly exactly. I'm sorry. And and the layers and the theory was that the the impact was so great that it washed over, literally washed over the state of Florida.
+Exactly, exactly. I'm sorry. And the layers and the theory was that the impact was so great that it washed over, literally washed over the state of Florida.
 
 [01:33:09] Art Bell:  
 Yeah.
@@ -1287,19 +1287,19 @@ I had a question. I've seen things. I've seen isn't like I could say it was a UF
 How long ago was that, Mike?
 
 [01:34:03] Caller 10 (Mike):  
-About four years ago. Okay. We were coming into Las Vegas. I'm not sure exactly where we were, you know, in the state, but then just about a week ago, I live in Minnesota. We saw one, and it looked like it arced. It looked like. Well, my and so it was me and my dad the first time, then me and him this time, and my girlfriend couldn't see it happen, and because she was in the back of the van and we were driving, and it appeared to, like, come up out of the atmosphere and then arc back down, and then it was really a really thick band of green, and we could see, the you know, like burning red. And Art, you were talking about that with Whitley Strieber last week,
+About four years ago. Okay. We were coming into Las Vegas. I'm not sure exactly where we were, you know, in the state, but then just about a week ago, I live in Minnesota. We saw one, and it looked like it arced. It looked like- Well, my- And so it was me and my dad the first time, then me and him this time, and my girlfriend couldn't see it happen, and because she was in the back of the van and we were driving. And it appeared to, like, come up out of the atmosphere and then arc back down, and then it was really a really thick band of green, and we could see, the you know, like burning red. And Art, you were talking about that with Whitley Strieber last week.
 
 [01:34:43] Art Bell:  
 Right?
 
 [01:34:43] Caller 10 (Mike):  
-And I couldn't tell because it, you know, it happened, but it was like it hung in the air, you know, like the color. And
+And I couldn't tell because it, you know, it happened, but it was like it hung in the air, you know, like the color. And-
 
 [01:34:51] Art Bell:  
 Well, what do you think you saw?
 
 [01:34:52] Caller 10 (Mike):  
-If it was burning in the front or in the back?
+I don't know if it was burning in the front or in the back.
 
 [01:34:54] Art Bell:  
 What do you think you saw?
@@ -1308,7 +1308,7 @@ What do you think you saw?
 Well, I don't know. It's the only thing that I could say that I've actually seen. I've been to Gulf Breeze and didn't see anything there.
 
 [01:35:03] Art Bell:  
-All right. Well, that that'll bring up a good question about UFOs in general, Jim. one of the things your show must have looked at a million times are various UFO reports.
+All right. Well, that'll bring up a good question about UFOs in general, Jim. One of the things your show must have looked at a million times are various UFO reports.
 
 [01:35:14] Jim Forbes:  
 What?
@@ -1317,7 +1317,7 @@ What?
 What is the general consensus around Strange Universe that UFOs are what?
 
 [01:35:22] Jim Forbes:  
-I think we reflect the general population. I think we we reflect all ends the spectrum on that from absolute believers to skeptics, and that's the beauty of the show. Again, is the balance that it's point counterpoint. That sounds familiar, doesn't it, Art?
+I think we reflect the general population. I think we reflect all ends of the spectrum on that, from absolute believers to skeptics, and that's the beauty of the show. Again, is the balance that it's point-counterpoint. That sounds familiar, doesn't it, Art?
 
 [01:35:42] Art Bell:  
 Yes, yes, yes, yes, yes.
@@ -1329,16 +1329,16 @@ That's an inside joke for you. And you know, as I said, Stacy Gualandi absolutel
 That's right.
 
 [01:36:18] Jim Forbes:  
-And I-I spoke to a number of people, acquaintances and others, who all swore it landed in the the field just over the over the horizon from where they were.
+And I spoke to a number of people, acquaintances and others, who all swore it landed in the field just over the horizon from where they were.
 
 [01:36:29] Art Bell:  
-Well, you know, NASA is offering a five thousand dollar reward for anybody who would find it. And my guess would be that if you were to find this, five thousand dollars would be where somebody would open the bidding war for something like that. So, I, what do you think?
+Well, you know, NASA is offering a $5,000 reward for anybody who would find it. And my guess would be that if you were to find this, $5,000 would be where somebody would open the bidding war for something like that. So, I, what do you think?
 
 [01:36:50] Jim Forbes:  
-Well, I, yeah, I couldn't agree with you more, and that's where some of my skepticism comes from. I, there, doesn't matter which organization now, but we were trying to do a story with them, and and they were declining and saying that, well, you know, we brought out one of the other shows, predecessor to Strange Universe, not not a news magazine style, but similar in in certain areas, and they said, you know, we had a UFO come down and make contact with us,
+Well, I, yeah, I couldn't agree with you more, and that's where some of my skepticism comes from. I, there, doesn't matter which organization now, but we were trying to do a story with them, and they were declining and saying that, well, you know, we brought out one of the other shows, predecessor to Strange Universe, not a news magazine style, but similar in certain areas, and they said, you know, we had a UFO come down and make contact with us,
 
 [01:37:25] Art Bell:  
-Oh,
+Oh.
 
 [01:37:25] Jim Forbes:  
 And they caught it on videotape, and for some reason, they didn't use it. Well, you know, it was a very low-rated show, and I know this industry well enough that if they had captured a UFO, that it made contact with them on videotape, I guarantee you that was in their lead story. That
@@ -1371,34 +1371,31 @@ No.
 No matter how hot it might be. I mean, let's take the ultimate example. I've got videotape of a saucer landing. Now we're testing your theory.
 
 [01:38:22] Jim Forbes:  
-That's that's the difference. Paying for a story and paying for videotape that is previously shot are two different things. You acquire videotape. Is it any different than paying a photographer to go take that picture?
+That's the difference. Paying for a story and paying for videotape that is previously shot are two different things. You acquire videotape. Is it any different than paying a photographer to go take that picture?
 
 [01:38:37] Art Bell:  
 Okay, so you might then pay for a special piece of videotape.
 
 [01:38:41] Jim Forbes:  
-Sure, I mean that that's commonly done throughout the industry. Home videotape right now is, you know, obviously bought by every news organization.
+Sure, I mean that's commonly done throughout the industry. Home videotape right now is, you know, obviously bought by every news organization.
 
 [01:38:53] Art Bell:  
 Okay, well that answers it.
 
 [01:38:54] Jim Forbes:  
-But that's not that's I answer in the sense that that's different than paying for a story.
+But that's not- That's- I answer in the sense that that's different than paying for a story.
 
 [01:38:59] Art Bell:  
-Ah, That's true. West of the Rockies, you're on the air with Jim Forbes. Hi.
+Ah, that's true. West of the Rockies, you're on the air with Jim Forbes. Hi.
 
 [01:39:03] Caller 11 (Ted):  
-Yeah, this is Ted from Moses Lake,
-
-[01:39:04] Art Bell:  
-Washington.
+Yeah, this is Ted from Moses Lake, Washington.
 
 [01:39:06] Art Bell:  
 Hi, Ted.
 
 [01:39:07] Caller 11 (Ted):  
-You know, I got my my main question is on time travel, but on UFOs. Years ago, I seen a round white object moving across the sky, and this wasn't too long after the first UFOs. And I was thinking about this, and then it moved between me and a tree not too far away. It was a piece of cotton cotton weed fluff. But the the thing I called about, if you was to go back in time 24 hours to the same exact spatial coordinates, where would you be?
+You know, I got my main question is on time travel, but on UFOs. Years ago, I seen a round white object moving across the sky, and this wasn't too long after the first UFOs. And I was thinking about this, and then it moved between me and a tree not too far away. It was a piece of cottonweed fluff. But the thing I called about, if you was to go back in time 24 hours to the same exact spatial coordinates, where would you be?
 
 [01:39:56] Art Bell:  
 Well, that goes to the nature of time. It's a question about the nature of time, and I'm not sure either one of us are qualified to answer that. You want to try that, Jim?
@@ -1407,13 +1404,13 @@ Well, that goes to the nature of time. It's a question about the nature of time,
 No, I was just going to step right up there and say, I know I'm certainly not qualified to answer that. I don't know.
 
 [01:40:12] Art Bell:  
-I I'm fascinated by time. I've always been fascinated by time, and I I'm I've been pursuing people who are working on machines. I've interviewed a couple of them. So I'll just leave it at that. I you know, if that's why I asked you if you had done anything at all on time or on time travel. First-time caller line, you're on the air with Jim Forbes from Strange Universe. Hello.
+I'm fascinated by time. I've always been fascinated by time, and I- I'm- I've been pursuing people who are working on machines. I've interviewed a couple of them. So I'll just leave it at that. I you know, if that's why I asked you if you had done anything at all on time or on time travel. First-time caller line, you're on the air with Jim Forbes from Strange Universe. Hello.
 
 [01:40:42] Caller 12:  
-Hello.
+Hello. How are you?
 
 [01:40:43] Art Bell:  
-Hi. Fine. Where are you?
+Fine. Where are you?
 
 [01:40:45] Caller 12:  
 I'm from Edmonton.
@@ -1425,16 +1422,16 @@ Edmonton, Alberta. Alberta.
 All right.
 
 [01:40:49] Art Bell:  
-I sir, do you get Strange Universe up there in Canada?
+Sir, do you get Strange Universe up there in Canada?
 
 [01:40:52] Caller 12:  
-Yes, we do. We get at 12:30 now. All right. Yeah, I watch it mostly on a regular basis, and I've been listening to Art Bell for the past eight months, and I've been really wanting to say what I have on my mind about Hale-Bopp's companion.
+Yes, we do. We get it at 12:30 now. All right. Yeah, I watch it mostly on a regular basis, and I've been listening to Art Bell for the past eight months, and I've been really wanting to say what I have on my mind about Hale-Bopp's companion.
 
 [01:41:09] Art Bell:  
 Oh yes.
 
 [01:41:12] Caller 12:  
-I had a trip back in ' 89 spring, which would be the spring equinox to Egypt, and we decided to stay at St. Catherine's Monastery in Egypt, and we took a tour up to Mount Sinai one evening. Early in the morning, we actually got we got going about one o'clock in the morning. But on our trail, our first part of the trail, I looked up and I noticed a huge, what looked like a planet. It was not the moon. The moon was on the right of us, and this was just sort of like sitting there, which looked like it was in between the moon and the earth. And it didn't look like a ship, and it was glowing from within. So that kind of, when I heard the descriptions of the companion, it sort of struck a chord with me because of what I saw.
+I had a trip back in '89 spring, which would be the spring equinox to Egypt, and we decided to stay at St. Catherine's Monastery in Egypt, and we took a tour up to Mount Sinai one evening. Early in the morning, we actually got going about one o'clock in the morning. But on our trail, our first part of the trail, I looked up and I noticed a huge, what looked like a planet. It was not the moon. The moon was on the right of us, and this was just sort of like sitting there, which looked like it was in between the moon and the earth. And it didn't look like a ship, and it was glowing from within. So that kind of, when I heard the descriptions of the companion, it sort of struck a chord with me because of what I saw.
 
 [01:42:07] Art Bell:  
 All right, I'm going to turn that into a different question, Jim. Have you been to the pyramids in Egypt?
@@ -1443,7 +1440,7 @@ All right, I'm going to turn that into a different question, Jim. Have you been 
 I have not, and it is absolutely a place I need and want to go very much.
 
 [01:42:20] Art Bell:  
-Well, that makes the two of us. I'm just I'm compelled to go, and I am going in in October, and I'm looking forward to that. All right, bottom of the hour, we'll be right back. Jim Forbes from Strange Universe is my guest. I would ask you to go and get a pen and a pencil because I want to tell you about a cruise that we're going to be taking when we get back. Very special one up to Alaska, and I haven't been here for a couple of days, as you know. I've been under weather, so we'll come back and do that in a moment. This is CBC.
+Well, that makes the two of us. I'm just I'm compelled to go, and I am going in October, and I'm looking forward to that. All right, bottom of the hour, we'll be right back. Jim Forbes from Strange Universe is my guest. I would ask you to go and get a pen and a pencil because I want to tell you about a cruise that we're going to be taking when we get back. Very special one up to Alaska, and I haven't been here for a couple of days, as you know. I've been under weather, so we'll come back and do that in a moment. This is CBC.
 
 [01:43:21] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1452,13 +1449,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Back now to Strange Universe's Jim Forbes. Jim, how long a run do you think Strange Universe is going to have?
 
 [01:43:55] Jim Forbes:  
-I'm debating between ten and fifteen years.
+I'm debating between 10 and 15 years.
 
 [01:44:00] Art Bell:  
-Ten fifteen. Well, it's doing very well.
+10, 15. Well, it's doing very well.
 
 [01:44:02] Jim Forbes:  
-It is, and it's growing. All the numbers show that people are finding us. You know, like anything that's new, it takes time for audiences to find you, and they are. And the numbers are are growing in in the land of television. That's all all good news.
+It is, and it's growing. All the numbers show that people are finding us. You know, like anything that's new, it takes time for audiences to find you, and they are. And the numbers are growing in the land of television. That's all good news.
 
 [01:44:20] Art Bell:  
 That's right. That's exactly right. First-time caller line. You're on the air with Jim Forbes. Hi.
@@ -1473,10 +1470,10 @@ Hello.
 Glad you're back, dear.
 
 [01:44:28] Art Bell:  
-Well, thank you. Where where are you?
+Well, thank you. Where are you?
 
 [01:44:33] Caller 13:  
-Hello, Jim. Bye. I watch your show all the time. I'm glad to hear that you're got a program on. Like Art, without you guys, we don't know what we do out here.
+Hello, Jim. Hi. I watch your show all the time. I'm glad to hear that you've got a program on. Like Art, without you guys, we don't know what we do out here.
 
 [01:44:41] Art Bell:  
 Huh.
@@ -1491,16 +1488,16 @@ That? That's the Kramer case. Yes.
 Yeah, and he was missing. Well, Jim, you had a program about four or five days ago where you had a remote viewer named Smith,
 
 [01:45:01] Jim Forbes:  
-Lyn Buchanan,
+Lyn Buchanan.
 
 [01:45:02] Caller 13:  
-Or Buchanan,
+Or Buchanan.
 
 [01:45:03] Jim Forbes:  
 Right?
 
 [01:45:03] Caller 13:  
-He did a remote viewing on the the drummer,
+He did a remote viewing on the drummer.
 
 [01:45:09] Jim Forbes:  
 Yeah.
@@ -1512,10 +1509,10 @@ And he said that he pictured him in Upper New York by a lake in some little buil
 Right. Actually, he was a bass player.
 
 [01:45:19] Caller 13:  
-Oh, the bass player. Yeah. Yeah. Well, I just wondered if I didn't pick up on all that. I tuned in kind of late, and I just gotten home, so I just wondered if you would fill me in on that a little bit.
+Oh, the bass player. Yeah. Yeah. Well, I just wondered if I didn't pick up on all that. I tuned in kind of late, and I had just gotten home, so I just wondered if you would fill me in on that a little bit.
 
 [01:45:33] Jim Forbes:  
-Well, we also, as Art did, we did the story on Philip Taylor Kramer. Ours originally aired last Wednesday, February the twelfth, which was the two year anniversary of his disappearance, and then as part of that particular story, Representative James Traficant, a Democratic congressman from Ohio, represents Youngstown, Ohio, where the Kramer family is originally from, had written to Lyn Buchanan to ask him to remote view and with his assigned witness program, and to see if he, in fact, was getting any idea as to the whereabouts or whether Kramer was alive or not. And we aired the piece this Monday concerning his thoughts about upstate New York, as you said. Now, Kathy Kramer, Phillips, Philip Taylor Kramer's sister, who Art did have on a couple weeks ago, called this morning to say that she, in the two days since, has received several hundred phone calls from people with leads based on that story alone. Now, of course, none of the leads have panned out.
+Well, we also, as Art did, we did the story on Philip Taylor Kramer. Ours originally aired last Wednesday, February the twelfth, which was the two-year anniversary of his disappearance, and then as part of that particular story, Representative James Traficant, a Democratic congressman from Ohio, represents Youngstown, Ohio, where the Kramer family is originally from, had written to Lyn Buchanan to ask him to remote view and with his Assigned Witness Program, and to see if he, in fact, was getting any idea as to the whereabouts or whether Kramer was alive or not. And we aired the piece this Monday concerning his thoughts about upstate New York, as you said. Now, Kathy Kramer, Philip's- Philip Taylor Kramer's sister, who Art did have on a couple weeks ago, called this morning to say that she, in the two days since, has received several hundred phone calls from people with leads based on that story alone. Now, of course, none of the leads have panned out.
 
 Yeah, panned out. Yeah, but it's that's much too soon to tell.
 
@@ -1526,10 +1523,10 @@ All right, I had Kathy's number, and I need, as a matter of fact, while I've got
 Okay.
 
 [01:47:10] Art Bell:  
-Absolutely. Okay. Good. As a matter of fact,
+Absolutely. Okay. Good. As a matter of fact, I think she's probably listening tonight.
 
 [01:47:12] Jim Forbes:  
-I think she's probably listening tonight. She probably is.
+She probably is.
 
 [01:47:15] Art Bell:  
 All right, a wild card line. You're on the air with Jim Forbes. Hi.
@@ -1550,7 +1547,7 @@ There are no stupid questions.
 Okay. I have to go by Sam Spy. I can't give my real name. Okay. I have seen a spaceship in my backyard, hovering over my house, 350 feet up in the air. I don't take drugs. I don't drink and or chew gum.
 
 [01:47:50] Art Bell:  
-Do Do you take pictures?
+Do you take pictures?
 
 [01:47:52] Caller 14 (Sam Spy):  
 I couldn't take a picture. This was really quick. This was about 30 seconds, half a minute. It hovered over my backyard and it took off very fast. It was humongous. It was three times as big as my home. My home is 18 square feet, 1800 square feet, and it was about three or four times as big as that. It was 350 feet up in the air. I have a swimming pool in my backyard. It's quite humongous itself, and this thing was black and brown in color. It looked very very unusual. I can't really describe it. It had antennas or something on top of it that was just there were quite a few of them coming out from the top. And like I said, this thing took off very quickly. But you know, it stopped up in the sky. You know, I looked out my front window. I came inside. I don't know. The subconscious mind works that way, where you don't stay outside because you're afraid. So I came in and I looked out my window, and this thing hovered. I mean, it took off and it was up in the sky like a star, and it would turn off and turn on. And I watched it for about half an hour, and it stayed up in the sky like a star.
@@ -1583,7 +1580,7 @@ Did you grab a camera?
 See, this is what I'm saying. I did not have enough time. It was this happened in an amount of thirty seconds. Yeah, I don't see it that way.
 
 [01:49:42] Art Bell:  
-Yeah, I have sympathy with that, Jim. I saw one too in my life. I've only seen one, and there was no camera. It was at night. Even as a matter of fact, if I'd had a camera, it would not have captured what I saw. I might have, I might have got an image of a light or something, but that's not going to prove a thing. So, I have a lot of sympathy with people who have sightings, and you always ask, did you take a photograph? No, no, of course not. It all occurred too quickly. But there are photographs out there.
+Yeah, I have sympathy with that, Jim. I saw one too in my life. I've only seen one, and there was no camera. It was at night. Even as a matter of fact, if I'd had a camera, it would not have captured what I saw. I might have, I might have got an image of a light or something, but that's not going to prove a thing. So, I have a lot of sympathy with people who have sightings, and you always ask, "Did you take a photograph?" No, no, of course not. It all occurred too quickly. But there are photographs out there.
 
 [01:50:17] Jim Forbes:  
 Yes, there are.
@@ -1625,19 +1622,13 @@ Terrific.
 I want to tell Art he's absolutely right about talking about things before they happen. Seems to turn out that way quite often.
 
 [01:51:10] Art Bell:  
-In other words, movies about asteroids
-
-[01:51:13] Caller 15:  
-Talk about
-
-[01:51:13] Art Bell:  
-Asteroids, and before you know it, asteroids.
+In other words, movies about asteroids, talk about asteroids, and before you know it, asteroids.
 
 [01:51:16] Caller 15:  
 Exactly. I don't know if it's the cosmic consciousness or slow leakage. I do remember a similar phenomenon before Reagan announced his SDI program.
 
 [01:51:24] Caller 15:  
-The various stories in the media over a period of about eighteen months or so. But you're absolutely right about that. Some of the stories I'd like to see you cover on your program, Mr. Forbes. I'd like to hear more about these time travelers, so-called time travelers, and really grill these people. What have they seen? Where have they been? What have they done? As far as the two arks go, the Ark of the Covenant and the the Noah's Ark, I can give you some information on them if you like. There was a book, a very fine book by Graham Hancock, as Mister Bell probably knows, the Sign and the Seal, and he has indeed convinced me that the Ethiopians have it, like they say they have. They don't brag about it, and I've known quite a few personally because I worked at a university.
+The various stories in the media over a period of about eighteen months or so. But you're absolutely right about that. Some of the stories I'd like to see you cover on your program, Mr. Forbes. I'd like to hear more about these time travelers, so-called time travelers, and really grill these people. What have they seen? Where have they been? What have they done? As far as the two arks go, the Ark of the Covenant and the Noah's Ark, I can give you some information on them if you like. There was a book, a very fine book by Graham Hancock, as Mister Bell probably knows, *The Sign and the Seal*, and he has indeed convinced me that the Ethiopians have it, like they say they have. They don't brag about it, and I've known quite a few personally because I worked at a university.
 
 [01:52:11] Art Bell:  
 Well, let's see what he thinks of Graham's stuff. I know, Jim, your program has done quite an extensive piece on Graham Hancock.
@@ -1646,19 +1637,19 @@ Well, let's see what he thinks of Graham's stuff. I know, Jim, your program has 
 That's correct. Again, I was not the one who did it, but they have, and they continue to search that information. Obviously, you know, just from what I'm hearing this evening, that the interest is tremendous, and that it goes to what you asked earlier as to where our ideas come from. And you know, obviously, people are have tremendous interest in this, and I'm certain we'll be doing a lot more.
 
 [01:52:48] Art Bell:  
-Do you have kind of a? Is is your show like a a newspaper? In other words, do you have sort of a committee meeting where you all sit around a table and decide what stories are pending, what stories are hot, what should be covered or not covered?
+Do you have kind of a? Is your show like a newspaper? In other words, do you have sort of a committee meeting where you all sit around a table and decide what stories are pending, what stories are hot, what should be covered or not covered?
 
 [01:53:01] Jim Forbes:  
-Yes, I mean, logistically, it always doesn't take place that that way. But yes, there is that that function. Like any solid journalistic organization, you sit down, you hash out ideas, spitball them as we like to call it, and and flesh out what are the best angles to take on it. What's the new information, and in our case, what's strange?
+Yes, I mean, logistically, it always doesn't take place that way. But yes, there is that function. Like any solid journalistic organization, you sit down, you hash out ideas, spitball them as we like to call it, and flesh out what are the best angles to take on it. What's the new information, and in our case, what's strange?
 
 [01:53:25] Art Bell:  
 It must be particularly difficult because with television, you've got to have video, you've got to have pictures, and so many stories of the paranormal don't seem to involve things that you can see, just things that you're told about.
 
 [01:53:42] Jim Forbes:  
-It's true, and that's where you need to be creative in your storytelling. And now, some people are going to hear "creative" one way and others another. I mean it in the sense of being a good storyteller. Every story has a good or has a beginning, middle, and an end, and it goes back to what I was saying earlier about conjuring up the imagination. Put it in perspective. Put it into into terms that anyone can understand. And I don't, by any means, suggest talking down. I mean, talk to me, as two people speaking over the water cooler would talk.
+It's true, and that's where you need to be creative in your storytelling. And now, some people are going to hear "creative" one way and others another. I mean it in the sense of being a good storyteller. Every story has a good or has a beginning, middle, and an end, and it goes back to what I was saying earlier about conjuring up the imagination. Put it in perspective. Put it into terms that anyone can understand. And I don't, by any means, suggest talking down. I mean, talk to me, as two people speaking over the water cooler would talk.
 
 [01:54:15] Art Bell:  
-Right. I couldn't be with you more. I I understand exactly what you're saying. That's what I try to do on this program as well. West of the Rockies, you're on the air with Jim Forbes. Hi.
+Right. I couldn't be with you more. I understand exactly what you're saying. That's what I try to do on this program as well. West of the Rockies, you're on the air with Jim Forbes. Hi.
 
 [01:54:25] Caller 16 (Pat):  
 Good morning, Art. Good morning, Jim.
@@ -1670,7 +1661,7 @@ Good morning.
 Good morning.
 
 [01:54:28] Caller 16 (Pat):  
-I'm from I'm Pat from Burbank, California.
+I'm from- I'm Pat from Burbank, California.
 
 [01:54:31] Art Bell:  
 Yes, Pat.
@@ -1691,7 +1682,7 @@ Yeah, where information comes in daily and put up on a big board, and every litt
 Well, General Bell. Yeah, in a way, that is what we do. I guess some things slip between the cracks. In other words, I will have a big story on, and I'm sure this occurs to you too, Jim. In fact, it's a good thing to ask you about. And it's a big story, or it's a really interesting story, and I run it, and then there's not a follow-up to it. And I'm sure you get the same thing. People will write letters to you, I'm sure, and say, "What is the follow-up, or what happened with the following?" And there's just no way to follow up on it. Right? Have you run into that?
 
 [01:56:10] Jim Forbes:  
-Sure, certainly. And you know, in some cases, there isn't a natural follow-up, and in other cases, it's a natural failing of our business. Is that we seize the iron while it's hot, and then we tend to forget about it. Sure,
+Sure, certainly. And you know, in some cases, there isn't a natural follow-up, and in other cases, it's a natural failing of our business is that we seize the iron while it's hot, and then we tend to forget about it. Sure.
 
 [01:56:24] Art Bell:  
 Sure, that happens to me, and then sometimes there's just no way to get follow-up.
@@ -1715,16 +1706,16 @@ I'm calling from Montgomery, Alabama.
 All right.
 
 [01:56:39] Caller 17:  
-The other day, I was trying to listen to one of your shows, and when you were out sick, and my station was carrying it, but I noticed that four of the other stations that I can pick up when my station doesn't come in very clear wasn't carrying anything on Art Bell, and I'm just kind of wondering if that was partly the stemming of slowly you had died. I mean, it's really strange because I could pick you up on different bands from 8:40 up to 11:70, which is my station. And when I couldn't get you on that station, I was out actually going out to go look at the comet, and I was fading on that station, so I was trying to pick you up on one of the other stations that normally get you, and I couldn't find you on none of those other four stations.
+The other day, I was trying to listen to one of your shows, and when you were out sick, and my station was carrying it, but I noticed that four of the other stations that I can pick up when my station doesn't come in very clear wasn't carrying anything on Art Bell, and I'm just kind of wondering if that was partly the stemming of slowly you had died. I mean, it's really strange because I could pick you up on different bands from 840 up to 1170, which is my station. And when I couldn't get you on that station, I was out actually going out to go look at the comet, and I was fading on that station, so I was trying to pick you up on one of the other stations that normally get you, and I couldn't find you on none of those other four stations.
 
 [01:57:23] Art Bell:  
 Well, maybe they just simply weren't coming in.
 
 [01:57:26] Caller 17:  
-Well, I thought that too. The station was actually broadcasting, but they weren't covering your program. And the program that you were having on was the repeat of 93 with
+Well, I thought that too. The station was actually broadcasting, but they weren't covering your program. And the program that you were having on was the repeat of '93 with-
 
 [01:57:36] Art Bell:  
-Al Bielek.
+Al Bielek?
 
 [01:57:37] Caller 17:  
 Yes, Al Bielek.
@@ -1736,7 +1727,7 @@ Okay. Well, I have no answer for that for you. I'm sorry. I have no way of knowi
 Hello, Art.
 
 [01:58:15] Art Bell:  
-Hello,
+Hello.
 
 [01:58:15] Caller 18 (Matthew):  
 Matthew. I'm calling from Leadville, Colorado.
@@ -1745,13 +1736,13 @@ Matthew. I'm calling from Leadville, Colorado.
 Yes, sir.
 
 [01:58:19] Caller 18 (Matthew):  
-I'm. I got two questions. Number one is, has Jim ever done anything on the vibrations? you know the weird vibrations, like you said, your neighbor built that porch.
+I'm- I got two questions. Number one is, has Jim ever done anything on the vibrations? You know the weird vibrations, like you said, your neighbor built that porch.
 
 [01:58:33] Art Bell:  
 Yes, yes.
 
 [01:58:34] Caller 18 (Matthew):  
-And couldn't couldn't stand the vibrations.
+And couldn't stand the vibrations?
 
 [01:58:36] Art Bell:  
 Yes.
@@ -1760,10 +1751,10 @@ Yes.
 And then I also want to know if he's ever heard of the San Luis Valley and done anything on that.
 
 [01:58:43] Jim Forbes:  
-In the first question, I haven't done the story. The show has. That's the beauty of having several correspondents. In the second, yes, I have done a story in the San Luis Valley. We did it back in October, I believe it was. And you know, there's there's just no denial of the the evidence of the cattle that have been mutilated down there. Again, it's as when we were speaking about the chupacabras. There's no denying the existence of what is occurring. The question that remains and hasn't been adequately answered is why is it occurring?
+In the first question, I haven't done the story. The show has. That's the beauty of having several correspondents. In the second, yes, I have done a story in the San Luis Valley. We did it back in October, I believe it was. And you know, there's just no denial of the evidence of the cattle that have been mutilated down there. Again, it's as when we were speaking about the chupacabras. There's no denying the existence of what is occurring. The question that remains and hasn't been adequately answered is why is it occurring?
 
 [01:59:23] Art Bell:  
-There's no question about the fact that cattle are being mutilated. One favorite theory is that our government is doing it. Our government does not need to travel into the middle of a farmer's field in the middle of a night to get cattle. It can get all the cattle it wants. So that that has never made sense to me, Jim. Do you have any thoughts?
+There's no question about the fact that cattle are being mutilated. One favorite theory is that our government is doing it. Our government does not need to travel into the middle of a farmer's field in the middle of a night to get cattle. It can get all the cattle it wants. So that has never made sense to me, Jim. Do you have any thoughts?
 
 [01:59:44] Jim Forbes:  
 No, I agree with you on that. I mean, you as you wrestle with it, I mean, you look at the precision of the mutilation, and you it's frankly disgusting, befuddling, and there is no plausible answer. I agree with you totally in terms of the government. Why? You know, any journalist's question is why, and if it doesn't pass that threshold, then I move on to the next theory, and I really have no answer for it.
@@ -1775,7 +1766,7 @@ Any chance that Strange Universe is going to run out of stories to do? You guys 
 Never.
 
 [02:00:23] Art Bell:  
-Never.
+Never?
 
 [02:00:23] Jim Forbes:  
 Never.
@@ -1796,16 +1787,16 @@ Again, those aren't questions I'm necessarily capable of answering. But in terms
 That's right.
 
 [02:01:09] Jim Forbes:  
-We're in the calm. We're within ourselves. We're not distracted by all the other things we do during the day, and so we sit, we ponder, we listen, and we imagine. And frankly, our show, the Number Show, works very well at this hour of the night. I told you there's a particular talk show host on CBS who's getting the pants beaten off in New York and L.A. That's not so bad for a new show.
+We're in the calm. We're within ourselves. We're not distracted by all the other things we do during the day, and so we sit, we ponder, we listen, and we imagine. And frankly, our show, the numbers show, works very well at this hour of the night. I told you there's a particular talk show host on CBS who's getting the pants beaten off in New York and L.A. That's not so bad for a new show.
 
 [02:01:36] Art Bell:  
 That's not so bad for a new show. Well, I, boy, it has been a blast having you here.
 
 [02:01:41] Jim Forbes:  
-It's been my pleasure that the tide has turned. I'm not used to this.
+It's been my pleasure. The tide has turned. I'm not used to this.
 
 [02:01:44] Art Bell:  
-No, have you done a lot of radio?
+No? Have you done a lot of radio?
 
 [02:01:48] Jim Forbes:  
 In college, I did radio at Northwestern briefly, and that was that.
@@ -1814,7 +1805,7 @@ In college, I did radio at Northwestern briefly, and that was that.
 Well, all right, Jim, my friend. Thank you so very much, and a lot of people, I guess. Check your TV guides. Is that what you tell people for Strange Universe?
 
 [02:02:02] Jim Forbes:  
-Check the TV guide, check the internet, and keep calling in and and and urging Art to come back on.
+Check the TV guide, check the internet, and keep calling in and urging Art to come back on.
 
 [02:02:11] Art Bell:  
 Goodbye, Jim. See you later.
@@ -1834,7 +1825,7 @@ Yes, I just have a quick question.
 All right.
 
 [02:07:04] Caller 19:  
-If a 52 Chevy fell out of the sky and no one was around to hear it, would it really make a noise?
+If a '52 Chevy fell out of the sky and no one was around to hear it, would it really make a noise?
 
 [02:07:14] Art Bell:  
 Well, Yes.
