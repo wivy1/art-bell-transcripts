@@ -636,7 +636,7 @@ That was going to be my question.
 Absolutely possible. No question about that. Time and time again, Art, we have near-death experiencers that come back and say they had knowledge of the experience taken away that it wasn't for them to know here, and I'm sure that a significant proportion of people that die that don't remember an event actually did have an experience, and the memory was taken away.
 
 [00:32:24] Tricia McGill:  
-I think, Art, sometimes it's really, and this is going to sound really funky, but I don't believe it's really meant for some people to know about the NDE because they could not ever adjust back to normal life. They are of the temperament that it would be very difficult for them. They would be full of rage and resentment that they had to come back. It might actually be a negative thing in their life instead of a positive. So those memories were taken away.
+I think, Art, sometimes it's really, and this is going to sound really funky, but I don't believe it's really meant for some people to know about the NDE because they could not ever adjust back to normal life. They are of the temperament that it would be very difficult for them. They would be full of rage and resentment if they had to come back. It might actually be a negative thing in their life instead of a positive. So those memories were taken away.
 
 [00:32:50] Art Bell:  
 All right, you two hold it right there because we're at the top of the hour. We'll be right back. Doctor Jeff Long and Tricia McGill, and joining us from I think somewhere in Arizona is a young lady named Karen. Who would like to introduce Karen?
@@ -1164,7 +1164,13 @@ Okay.
 Okay. Let me think. And the reason, you know, the reason why I say that it wasn't that I was judging and that I felt that anyone else was judging whether I did right or wrong. It was taking a look at, you know, at the good that had happened as a result of my being here and what I had actually accomplished. So.
 
 [01:00:40] Art Bell:  
-Okay. These experiences seem so very, very different. Your- Sarah's and what you've told us of yours so far. But the fact of the matter is, you're back with us, right? Now it seems so conclusive that you were dead. You were well into the process of the life review of seeing your own death, all the rest of it. So, excuse me for being blunt, but how come you're back?
+Okay. These experiences seem so very, very different. Your- Sarah's and what you've told us of yours so far. But the fact of the matter is, you're back with us.
+
+[01:01:05] Karen:  
+Right.
+
+[01:01:06] Art Bell:  
+Now it seems so conclusive that you were dead. You were well into the process of the life review of seeing your own death, all the rest of it. So, excuse me for being blunt, but how come you're back?
 
 [01:01:24] Karen:  
 As I was listening to them talking and you know, having them show me, you know, all of these different things. I began to think about the people that I had left behind, and even though their voices and it wasn't really voices, it was more like their thoughts. You know, it seemed to be pulling me away, and helping me to transition.
@@ -1344,7 +1350,7 @@ Yeah, we are.
 Good, great. All right, well, that- now this is really becoming some story. Here we have Karen beginning to see her own funeral, not being able to handle it, and I, well, and then I guess they withdrew you from that, and then what?
 
 [01:10:38] Karen:  
-Okay, once they pulled me away from the funeral, and we were up above everything again. It wasn't in the same spot with the park and everything. It was almost more of an astral projection. I remember just stars and blackness, and I don't know where exactly we were, but that wasn't important because I wasn't focusing on that. But once they pulled me back, you know, back out of the funeral, then they started discussing with me again the purpose of life, the fact that we go down to because we have lessons to learn and we have lessons to teach, and that you know, here my family had lessons that they were supposed to be learning from my death, and that because of that, you know, then this was critical, and they started telling me, you know, the fact that I was not going to- that once I had transitioned, I wouldn't see the pain that they were in as something that was bad and something that I felt sorry about, but it was going to be something that I was happy about, that I would be happy to see that they're going through this grieving process.
+Okay, once they pulled me away from the funeral, and we were up above everything again. It wasn't in the same spot with the park and everything. It was almost more of an astral projection. I remember just stars and blackness, and I don't know where exactly we were, but that wasn't important because I wasn't focusing on that. But once they pulled me back, you know, back out of the funeral, then they started discussing with me again the purpose of life, the fact that we go down to Earth because we have lessons to learn and we have lessons to teach, and that you know, here my family had lessons that they were supposed to be learning from my death, and that because of that, you know, then this was critical, and they started telling me, you know, the fact that I was not going to- that once I had transitioned, I wouldn't see the pain that they were in as something that was bad and something that I felt sorry about, but it was going to be something that I was happy about, that I would be happy to see that they're going through this grieving process.
 
 [01:11:50] Art Bell:  
 So in other words, they were sort of in a strange kind of way saying, "Look, it's okay to be dead. Everything's going to work out. Here we can show it to you."
@@ -1698,7 +1704,7 @@ And you know, make my final transition, or I wasn't. And when I felt myself at t
 Yes.
 
 [01:32:58] Karen:  
-And I felt that I was just, you know, completely enveloped by this higher being, higher than what my spirit guides were, and I felt this immediate sense of love and compassion and peace, and I was told it's okay, you know, don't worry about it. My spirit guides were told to allow me to return, and they actually began arguing a little bit about it that I was almost there, I was almost through the transition, that they needed just a little bit longer, and then my spirit would be whole, and this higher being said no, that they felt or this, you know, this being felt that because it was taking me so long to transition, that they didn't believe that my spirit would actually be at rest. That they feared that if I chose to come down to the earth realm, that I could become one of those lost. Right. That I would stay stuck here so that I could be around them as much. That I would, you know, become the ghost here on earth.
+And I felt that I was just, you know, completely enveloped by this higher being, higher than what my spirit guides were, and I felt this immediate sense of love and compassion and peace, and I was told, "It's okay, you know, don't worry about it." My spirit guides were told to allow me to return, and they actually began arguing a little bit about it that I was almost there, I was almost through the transition, that they needed just a little bit longer, and then my spirit would be whole, and this higher being said no, that they felt or this, you know, this being felt that because it was taking me so long to transition, that they didn't believe that my spirit would actually be at rest. That they feared that if I chose to come down to the earth realm, that I could become one of those lost. Right. That I would stay stuck here so that I could be around them as much. That I would, you know, become the ghost here on earth.
 
 [01:34:10] Art Bell:  
 Right.
@@ -1941,7 +1947,7 @@ Not only that, but I want whoever is out there that thinks this is fraudulent to
 Well, let me say this.
 
 [01:45:25] Tricia McGill:  
-We're not in it for money.
+We're not in it for the money.
 
 [01:45:27] Art Bell:  
 Listen to me, you two. I don't for one second- I heard Sarah. Now I've heard Karen, and I don't for one second think it's a fraud.
