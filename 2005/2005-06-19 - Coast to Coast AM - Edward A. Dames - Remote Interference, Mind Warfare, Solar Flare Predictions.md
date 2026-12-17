@@ -64,16 +64,16 @@ Hybrids, human and other species, aliens.
 Oh, oh, that's bigger than the black helicopter. Yeah. How do you know they were hybrids as opposed to just you know odd humans?
 
 [00:16:31] Caller 1 (Matt):  
-Well, I think it's on your website. They showed the pictures of the old skulls, where the back of the head, the occipital area comes out like four or five inches beyond the neck, and it's almost conical as opposed to being rounded,
+Well, I think it's on your website. They showed the pictures of the old skulls, where the back of the head, the occipital area, comes out like 4 or 5 inches beyond the neck, and it's almost conical as opposed to being rounded.
 
 [00:16:46] Art Bell:  
 Like cone heads.
 
 [00:16:48] Caller 1 (Matt):  
-Almost,
+Almost, yeah.
 
 [00:16:49] Art Bell:  
-Yeah. From the rear?
+From the rear?
 
 [00:16:50] Caller 1 (Matt):  
 Yeah.
@@ -139,7 +139,7 @@ Well, there's one of two things, sir. It's going to turn out to be true. Either 
 Yeah, so I'm just throwing it out there into the wind. I believe starting this Wednesday, both natural and manmade cataclysms.
 
 [00:19:40] Art Bell:  
-And remember, what happens in Vegas stays in Vegas. First time caller line, you're on the air.
+And remember, what happens in Vegas stays in Vegas. First-time caller line, you're on the air.
 
 [00:20:02] Caller 3 (Brian):  
 Hello.
@@ -157,10 +157,10 @@ Brian from Oakland. Yes, sir.
 Yeah, I wanted to make a comment about the new podcast.
 
 [00:20:12] Art Bell:  
-You know, the podcast. Oh man, I've been getting email about the podcast. Yes,
+You know, the podcast. Oh man, I've been getting email about the podcast. Yes.
 
 [00:20:17] Caller 3 (Brian):  
-Yeah. What I mean, can't is there anything that we can do?
+Yeah. What I mean, can't - is there anything that we can do?
 
 [00:20:21] Art Bell:  
 No, I tell you exactly what's up, man. I bitched myself. I called the network. I said, "What the hell's up with this? You can't take the bumper music out of the show. It's like cutting the right arm off." You know, we use bumper music. I do anyway. I use bumper music to sort of accent whatever I'm doing at the time. And here's the deal: if they put the music in the pod thing broadcast, then they have to pay this enormous, outrageous fee that would then have to be passed on to the podcast users. And so instead of doing that, they chop it out, which is rough, but it makes it affordable for podcast users. So that's what they were faced with. You know, either charge them a lot more or take out the music and just give you the meat.
@@ -169,7 +169,7 @@ No, I tell you exactly what's up, man. I bitched myself. I called the network. I
 Well, I guess they have to do what they have to do.
 
 [00:21:13] Art Bell:  
-Well, you know, I mean, would you want to pay twenty bucks more?
+Well, you know, I mean, would you want to pay $20 more?
 
 [00:21:16] Caller 3 (Brian):  
 No, no, $6 is enough.
@@ -178,13 +178,13 @@ No, no, $6 is enough.
 Well, see, there you go. So it's outrageous what they're doing, but it's the way the world is.
 
 [00:21:25] Caller 3 (Brian):  
-One other question: Can you be sure to ask Major Ed Dames in the next hour about his RV lottery DVDs? And
+One other question: Can you be sure to ask Major Ed Dames in the next hour about his RV lottery DVDs? And -
 
 [00:21:32] Art Bell:  
 Yeah, I sure will.
 
 [00:21:34] Caller 3 (Brian):  
-If it possibly pertains to the California State Lottery,
+If it possibly pertains to the California State Lottery?
 
 [00:21:37] Art Bell:  
 I absolutely will. Thank you. I sure will. In fact, you know, if enough people had the ability to read the numbers and win the lottery, that would put the lottery out of business, or would it? Or would these people that have learned this secret method of determining the numbers, few as they are, keep the secret, and therefore keep the ability to hit the lottery every now and then safe? I don't know. I wonder about these kinds of things, and I'm sure you do too. Wildcard line, you're on the air. Good morning. Hello. Are you there? Going once, going twice, going three times, east of the Rockies. You're on the air. Hello.
@@ -301,7 +301,7 @@ Yeah, thanks.
 I know exactly how that feels. How long did you have this particular cat?
 
 [00:25:16] Art Bell:  
-Fifteen years.
+15 years.
 
 [00:25:17] Caller 5 (Cindy):  
 I had one four years ago that I'd had for eighteen years, and it was the longest I'd ever had any particular cat. And she and I went through some really heavy stuff together. She was around when my husband passed away, and my dad, and a lot of my family members.
@@ -328,7 +328,7 @@ Yeah, not surprising.
 Well, yeah, it is surprising because really the Bible sort of says that people, human beings,
 
 [00:26:17] Caller 5 (Cindy):  
-Right,
+Right.
 
 [00:26:17] Art Bell:  
 Are the only ones that have souls.
@@ -382,7 +382,7 @@ Indeed.
 Yes.
 
 [00:28:25] Caller 6 (Dina):  
-Yes, I do. And I was just thinking when you were advertising the or mentioning the ad for the dirt, canned dirt, that we really don't need it here. He'd lose money in Mexico.
+Yes, I do. And I was just thinking when you were advertising the - or mentioning the ad for the dirt, canned dirt, that we really don't need it here. He'd lose money in Mexico.
 
 [00:28:37] Art Bell:  
 Well, no, but see, what an export it could be. I see. I was thinking the same thing. We've got dirt with a high clay content here, right? And it would really stick nicely to the side of an SUV. And so I was thinking, boy, what a business opportunity, you know? Just, I'm sure. I mean, you can't patent mud, right? So the guy doesn't have a patent on this.
@@ -397,19 +397,19 @@ It's a good idea.
 Let's get together on this and talk about it.
 
 [00:29:03] Art Bell:  
-Well, that see that way you could have like Mexican mud. Now there's a real ballsy SUV. It's got Mexico mud on it,
+Well, that - see, that way you could have like Mexican mud. Now there's a real ballsy SUV. It's got Mexico mud on it.
 
 [00:29:12] Caller 6 (Dina):  
-And it looks it too. Every time I come through. I actually was calling. I was a little surprised that the gentleman who called from Kentucky,
+And it looks it too, every time I come through. I actually was calling. I was a little surprised that the gentleman who called from Kentucky,
 
 [00:29:22] Art Bell:  
-Yes,
+Yes.
 
 [00:29:22] Caller 6 (Dina):  
 Talk about earthquakes, didn't mention this weekend's quake in Paducah.
 
 [00:29:28] Art Bell:  
-Oh, oh yes,
+Oh, oh yes.
 
 [00:29:31] Caller 6 (Dina):  
 Because Paducah being not too very far east, northeast of New Madrid, Missouri.
@@ -1654,7 +1654,7 @@ What if we found out we could all get another hundred years of life if we just w
 What does remember, Jiminy Cricket? I'm no fool, no siree. Going to live to be 103. The Freudian slip there.
 
 [01:42:59] Art Bell:  
-Yes, yes, yes. Anyway, I wish you luck in that arena. People want to know certain things when you're on the air. One of them, chiefly, naturally, without question, you have a website called `Killshot.com`, right?
+Yes, yes, yes. Anyway, I wish you luck in that arena. People want to know certain things when you're on the air. One of them, chiefly, naturally, without question, you have a website called `killshot.com`, right?
 
 [01:43:12] Edward A. Dames:  
 That's one of my websites. My primary website.
@@ -1849,7 +1849,7 @@ Oh, I make sure they I use remote influencing to keep them awake.
 And what can they order?
 
 [01:54:39] Edward A. Dames:  
-They can order my complete DVD set at `LearnRV.com`, or they can call the following number, toll free, 1-866-607-8439.
+They can order my complete DVD set at `learnrv.com`, or they can call the following number, toll free, 1-866-607-8439.
 
 [01:54:54] Art Bell:  
 8439\. 1-866-607-8439, and they get a complete RV course.
@@ -1861,7 +1861,7 @@ That's right. Or they can just order the first DVD if they want to just test the
 Oh yes, yes, yes.
 
 [01:55:15] Edward A. Dames:  
-They can go to `RVLottery.com` and look at that. But if they really want to see the payoff, they go into my community forum, which is at `LearnRV.com`. They can see my team members' actual winning tickets for the last few months.
+They can go to `rvlottery.com` and look at that. But if they really want to see the payoff, they go into my community forum, which is at `learnrv.com`. They can see my team members' actual winning tickets for the last few months.
 
 [01:55:31] Art Bell:  
 All right. Well, this impresses me, Ed. Of course, you know if you can teach somebody to actually hit the lottery numbers, now you've done something real serious. And you know what I was thinking, Ed. And maybe you can answer this. If you heard the first hour, then you heard me think it out loud. If you taught enough people to hit the lottery, the lottery couldn't exist. So that must mean that what? People keep their mouths shut about it.
