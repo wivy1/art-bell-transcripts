@@ -33,7 +33,7 @@ Like that yesterday on Wall Street.
 [00:29:39] Caller 1 (Dave):  
 Yeah, that was exciting. Just remember, though, about the vampires-don't go toward the light. At any rate, yesterday on Wall Street, it was awesome.
 
-[00:29:48] Unknown Speaker 1:  
+[00:29:48] Art Bell:  
 Yes.
 
 [00:29:49] Caller 1 (Dave):  
@@ -73,19 +73,10 @@ Well, let me finish.
 If there's a problem in the market, this is on you know who's watch.
 
 [00:31:21] Caller 1 (Dave):  
-Yeah, but it's the freshman Republicans
-
-[00:31:23] Art Bell:  
-Who are restricting the monetarist policy, just like
-
-[00:31:26] Unknown Speaker 2:  
-Herbert
-
-[00:31:26] Caller 1 (Dave):  
-Hoover
+Yeah, but it's the freshman Republicans who are restricting the monetarist policy, just like Herbert Hoover did.
 
 [00:31:27] Art Bell:  
-Did. Oh, please. I can't take that. You know that's too asinine. I mean, go sell that somewhere else, please. This this is not something the freshman Republicans have managed to get through. I mean, I would even argue with you that it would be causing market troubles had they managed to get it through, but they didn't, and there's no chance they will. So the market absolutely was not reacting to that, and you can only have cooked that up in your ideological narrow little mind so that you can make a call saying something nasty about the Republicans. Look, take it easy on the Republicans. They've got Bob Dole right now. They've got troubles. Just lay off, will you? East of the Rockies, you're on the
+Oh, please. I can't take that. You know that's too asinine. I mean, go sell that somewhere else, please. This this is not something the freshman Republicans have managed to get through. I mean, I would even argue with you that it would be causing market troubles had they managed to get it through, but they didn't, and there's no chance they will. So the market absolutely was not reacting to that, and you can only have cooked that up in your ideological narrow little mind so that you can make a call saying something nasty about the Republicans. Look, take it easy on the Republicans. They've got Bob Dole right now. They've got troubles. Just lay off, will you? East of the Rockies, you're on the
 
 [00:32:15] Caller 2 (Jack):  
 Yes, Jack in Charleston, South Carolina.
@@ -280,16 +271,10 @@ Tres,
 Cuatro. Yes. Ah, it's all yes, it's all code. Usually meaning something like meet you at Mina at four. No, I I don't know what they are. I have no idea.
 
 [00:39:05] Caller 5 (Scott):  
-I was just twinning around and I heard them in there, and I wonder if Art wouldn't know what the heck these things are. E
+I was just twinning around and I heard them in there, and I wonder if Art wouldn't know what the heck these things are.
 
 [00:39:10] Art Bell:  
-T A Mina four A M. There
-
-[00:39:13] Caller 5 (Scott):  
-You
-
-[00:39:13] Art Bell:  
-Go. No, something like that. I mean, who knows? No, I I know of what you speak. It's probably a code. It probably is related to drug traffic.
+E T A Mina four A M. There you go. No, something like that. I mean, who knows? No, I I know of what you speak. It's probably a code. It probably is related to drug traffic.
 
 [00:39:22] Caller 5 (Scott):  
 Yeah, that's what I was thinking too. If it's some drug traffickers or some nuts out there like that, but it just seemed real weird to me. I come across that, and I'm like, what in the world is this?
@@ -352,7 +337,7 @@ It's sponsored by ICAAR. It's out of New Hampshire. It's a nationwide thing. It 
 In the meantime, thank you. I want to urge everybody to go up there and get it. Can you believe this person sent me a faxed as a perfectly good, accurate picture of Stonehenge? But they have, they've obviously computer generated this crop circle, which proves to me that no matter how good the evidence of anything would be, there would be people who would doubt it. I mean, if this is not absolute proof of that, I don't know what is. Now, I'm not saying this is absolute proof of ETs, but I'll tell you one thing for sure: that crop circle absolutely is there. This is no computer manifestation of or trickery or anything like that. And yet, that's exactly what this person said. A lot of fun, but obviously a fake. Well, it's not. It's not obviously a fake. It's not a fake at all. That crop circle really is there. You need to take a look at it. It is astounding. It's on my webpage, which is w w w. dot That's `www.artbell.com`. We break here at the top of the hour. Who knows what lies ahead? Uncharted, uncharted talk waters. I would say
 
 [00:44:38] Art Bell:  
-We could talk about stock market and its indecipherable ups and downs, or we could talk about the Dole prospects. Matter of fact, Bob Dole lately sounds like Boris Yeltsin looks rough, So I don't know what we're going to dredge out of that, or we could talk about unmarried teens who are being arrested in Idaho and charged with fornication. Fornication. Fornication. Got 17 year old girl got had baby. They arrested her for fornication, and she's saying, " Un momento." Now this isn't quite fair because if you're going to arrest me for fornication, I don't note that this fornication law says anything about 17 and under, or 21 and under. It speaks of everybody, so I particularly, of course, would like to hear from Idaho. Now, if they were to go around arrest these sex police, you know, I understand it's a noble thing they're trying to do to, you know, put a curb on teenage pregnancy. But this is not the way to do it, unless you want to modify the law to apply to those under 21. Make fornication okay at the age of consent, 21, but fornication without without benefit of marriage earlier than that would be against the law. Then you'd have something. But as the law stands right now, seems to me it'd be applicable to everybody, and the Idaho jails would be real full. Or we could talk about vampires. I read the Internet vampire story a few moments ago, and now I have received this. Listen now, Arthur. I've been away for some time now, but I returned tonight to hear you speaking of Claudia and her exploits on the Internet's IRC channels. I fear the harm has already been done, but I sincerely hope if you read this to your audience, it will help to curb some of what is certain to occur. Our friend Claudia is indeed an immortal. I think she calls herself a vampire simply because there are so many people, especially on the Internet, who are fascinated with vampires. Now, see, I didn't know that. She uses Claudia because that is the name of the child vampire in Anne Rice's novel *Interview with a Vampire*, which has been recently brought to life in the form of a movie. I just have to say to all of those people who have heard your show that what Claudia and her type are doing is purely evil. And by reading that letter, not only have thousands of victims been lured to the vampire rooms on the internet, but many, many of Claudia's kind are now aware of the grand pool of victims present there as well. Indeed, as you have undoubtedly surmised, there are a great deal of immortals who listen to your show. Yes, I know that. Please, to all those listening, do not fall victim. you will lose your soul. As some callers have previously stated, religious symbols will protect the faithful. However, there are immortal predators that are not affected by that sort of thing. Whoo! So there you have it. And then this art vampires on the internet. Well, what do I say? Superstition lives, eh? Maybe you should open a vampire line, Matt, in Portland. Matt, you're a genius. Yes, a vampire line. I have never talked to a vampire. Now I've got a computer sitting right here. I'm half tempted to go up there and take a look and see if there are vampire rooms. I've never seen one. Now, anyway, I hereby and officially, and I will screen the calls. I'm warning you ahead of time. When I have special function lines, I screen my calls. Yes, a vampire line. Are there really any vampires out there? Now, you know, this is a great promo for the show that I'm going to be doing Sunday because I am going to be doing the first program I've ever done on Dreamland on vampires. Konstantinos is going to be my guest, author of *Vampires: The Occult Truth*, and and you can darn well bet I will save this story, internet story, for Constantinos. And so we're going to do a show about vampires. But in the meantime, I thought tonight that Matt here in Portland is dead on the money. Let us do it. Let us open a vampire line. Only vampires, real vampires. Anybody caught joking around, if I can recognize your voice, and after all the years of doing this, I'm getting very good at that. Anybody joking around will be ejected for all time, eternal on this program. So unless you're a serious vampire, don't you call this line? Only real vampires, serious vampires. Area code 702-727-1222. That is, as of this moment, my vampire line: 702-727-1222. Incubus, succubus, soul suckers. Are they real? Apparently, they are on the internet. One quick note: Hello, Art D from Peoria, Illinois. I've been listening to you talking about the Levitron spinning top. Have you gotten one to levitate? If so, how long did it take you to be successful at it? The sad answer is an honest no. I have not. Now let me tell you the story. The Levitron is a most amazing, amazing device. And when I got it, I unpacked it and I said, " Cool, levitation! I have got to see this." And so for the next two hours, I fumbled and fumbled and fumbled, and I couldn't get it to levitate. And I got angry at it, and I almost threw it through a window. Actually, you see, it's a bit of a puzzle. Now I'm going to admit a truth to you. I I I restrained myself. I'm older now. I don't throw things through windows. So I said, " I will give it to my son." I gave it to my son. I said, " Here, take this. Enjoy. Here, it. There's a videotape. Go watch it. Let me see if you can do it." Well, sadly, embarrassingly, about twenty minutes later, he came into the living room, laid down the magnetic base, took the Levitron, went, lifted it up, and that Levitron sat there levitating in space, minute after embarrassing minute after embarrassing minute, and he kept doing it and doing it and doing it. So, the answer to the question is, I have not yet done it. That, however, obviously does not mean that it cannot be done. In fact, a determined fifteen-year-old can embarrass his father in about five minutes with the Levitron. So I'm going to-I've got another one, and I'm going to dedicate myself. I mean, if he can do it, I know damn well I can do it. That's the answer to that. There's also a picture of the Levitron levitating on my web page. W and and get that crop circle photograph, Stonehenge. It is `www.artbell.com`. `www.artbell`. Back to the lines in a moment.
+We could talk about stock market and its indecipherable ups and downs, or we could talk about the Dole prospects. Matter of fact, Bob Dole lately sounds like Boris Yeltsin looks rough, So I don't know what we're going to dredge out of that, or we could talk about unmarried teens who are being arrested in Idaho and charged with fornication. Fornication. Fornication. Got 17 year old girl got had baby. They arrested her for fornication, and she's saying, " Un momento." Now this isn't quite fair because if you're going to arrest me for fornication, I don't note that this fornication law says anything about 17 and under, or 21 and under. It speaks of everybody, so I particularly, of course, would like to hear from Idaho. Now, if they were to go around arrest these sex police, you know, I understand it's a noble thing they're trying to do to, you know, put a curb on teenage pregnancy. But this is not the way to do it, unless you want to modify the law to apply to those under 21. Make fornication okay at the age of consent, 21, but fornication without without benefit of marriage earlier than that would be against the law. Then you'd have something. But as the law stands right now, seems to me it'd be applicable to everybody, and the Idaho jails would be real full. Or we could talk about vampires. I read the Internet vampire story a few moments ago, and now I have received this. Listen now, Arthur. I've been away for some time now, but I returned tonight to hear you speaking of Claudia and her exploits on the Internet's IRC channels. I fear the harm has already been done, but I sincerely hope if you read this to your audience, it will help to curb some of what is certain to occur. Our friend Claudia is indeed an immortal. I think she calls herself a vampire simply because there are so many people, especially on the Internet, who are fascinated with vampires. Now, see, I didn't know that. She uses Claudia because that is the name of the child vampire in Anne Rice's novel *Interview with a Vampire*, which has been recently brought to life in the form of a movie. I just have to say to all of those people who have heard your show that what Claudia and her type are doing is purely evil. And by reading that letter, not only have thousands of victims been lured to the vampire rooms on the internet, but many, many of Claudia's kind are now aware of the grand pool of victims present there as well. Indeed, as you have undoubtedly surmised, there are a great deal of immortals who listen to your show. Yes, I know that. Please, to all those listening, do not fall victim. You will lose your soul. As some callers have previously stated, religious symbols will protect the faithful. However, there are immortal predators that are not affected by that sort of thing. Whoo! So there you have it. And then this: "Art, vampires on the internet. Well, what do I say? Superstition lives, eh? Maybe you should open a vampire line." Matt, in Portland. Matt, you're a genius. Yes, a vampire line. I have never talked to a vampire. Now I've got a computer sitting right here. I'm half tempted to go up there and take a look and see if there are vampire rooms. I've never seen one. Now, anyway, I hereby and officially, and I will screen the calls. I'm warning you ahead of time. When I have special function lines, I screen my calls. Yes, a vampire line. Are there really any vampires out there? Now, you know, this is a great promo for the show that I'm going to be doing Sunday because I am going to be doing the first program I've ever done on Dreamland on vampires. Konstantinos is going to be my guest, author of *Vampires: The Occult Truth*, and and you can darn well bet I will save this story, internet story, for Konstantinos. And so we're going to do a show about vampires. But in the meantime, I thought tonight that Matt here in Portland is dead on the money. Let us do it. Let us open a vampire line. Only vampires, real vampires. Anybody caught joking around, if I can recognize your voice, and after all the years of doing this, I'm getting very good at that. Anybody joking around will be ejected for all time, eternal on this program. So unless you're a serious vampire, don't you call this line? Only real vampires, serious vampires. Area code 702-727-1222. That is, as of this moment, my vampire line: 702-727-1222. Incubus, succubus, soul suckers. Are they real? Apparently, they are on the internet. One quick note: Hello, Art D from Peoria, Illinois. I've been listening to you talking about the Levitron spinning top. Have you gotten one to levitate? If so, how long did it take you to be successful at it? The sad answer is an honest no. I have not. Now let me tell you the story. The Levitron is a most amazing, amazing device. And when I got it, I unpacked it and I said, " Cool, levitation! I have got to see this." And so for the next two hours, I fumbled and fumbled and fumbled, and I couldn't get it to levitate. And I got angry at it, and I almost threw it through a window. Actually, you see, it's a bit of a puzzle. Now I'm going to admit a truth to you. I restrained myself. I'm older now. I don't throw things through windows. So I said, " I will give it to my son." I gave it to my son. I said, " Here, take this. Enjoy. Here, it. There's a videotape. Go watch it. Let me see if you can do it." Well, sadly, embarrassingly, about twenty minutes later, he came into the living room, laid down the magnetic base, took the Levitron, went, lifted it up, and that Levitron sat there levitating in space, minute after embarrassing minute after embarrassing minute, and he kept doing it and doing it and doing it. So, the answer to the question is, I have not yet done it. That, however, obviously does not mean that it cannot be done. In fact, a determined fifteen-year-old can embarrass his father in about five minutes with the Levitron. So I'm going to-I've got another one, and I'm going to dedicate myself. I mean, if he can do it, I know damn well I can do it. That's the answer to that. There's also a picture of the Levitron levitating on my web page. W and and get that crop circle photograph, Stonehenge. It is `www.artbell.com`. `www.artbell`. Back to the lines in a moment.
 
 [00:53:36] Art Bell:  
 All right, back to it we go. Now, see, I've already screened out a whole bunch of calls on the vampire line-people that are not vampires. Anybody calling? I'm telling you, on that line, who is not a real serious attempt at being a vampire on my show. Is dog meat? They're more than vampire. I mean, they're just out of luck. For all I know, they are real, and they do suck souls. Who knows? East of the Rockies, you're on the air. Hello.
@@ -465,7 +450,7 @@ Yeah, and I was just going to say tonight on local news that they were showing t
 [00:58:05] Art Bell:  
 That's the Chupacabra. Chupacabra. It is my mission in life to teach people how to pronounce that. So let's do it. Say Chupa, Chupa, Cabra, Cabra. Now say it all at once. Chupacabra.
 
-[00:58:18] Unknown Speaker 3:  
+[00:58:18] Caller 9 (Chris):  
 Chupacabra.
 
 [00:58:19] Art Bell:  
@@ -537,7 +522,7 @@ I just wanted to call and tell you I think your program is one of the greatest. 
 [01:00:25] Art Bell:  
 Well, if if anything will keep a security guard awake all night long, it'd be something like this. Oh, it's
 
-[01:00:31] Unknown Speaker 4:  
+[01:00:31] Unknown Speaker 1:  
 It's funny.
 
 [01:00:32] Caller 10 (Ray):  
@@ -652,55 +637,46 @@ I love this thing. Why do I like this? It's an old Pat Boone song. It takes me b
 I can give you several bits of proof. I tell you the industry that I'm in right now. I'm in the telemarketing industry, and I touch base with somewhat vampire-like, actually, hundreds of people every day. Bob Keats, who's a well-known author, is a personal friend of mine.
 
 [01:08:32] Art Bell:  
-All right. Well, I don't want to identify you too closely. You're telling us you really are a vampire. I
+All right. Well, I don't want to identify you too closely. You're telling us you really are a vampire.
 
 [01:08:36] Caller 12:  
-Really am a vampire.
+I really am a vampire.
 
 [01:08:38] Art Bell:  
-All right. What? First of all, what? Let me clear
+All right. What? First of all, what?
 
 [01:08:41] Caller 12:  
-Up a couple of things, though.
+Let me clear up a couple of things, though.
 
 [01:08:42] Art Bell:  
-Please. What? In other words, what is a vampire? So we all might understand. I read the. You heard the facts. I read. I take it on the internet deal. I'm
+Please. What? In other words, what is a vampire? So we all might understand. I read the. You heard the facts. I read. I take it on the internet deal.
 
 [01:08:51] Caller 12:  
-Afraid
-
-[01:08:51] Art Bell:  
-That
-
-[01:08:51] Caller 12:  
-I'm not familiar with that.
+I'm afraid that I'm not familiar with that.
 
 [01:08:53] Art Bell:  
-Oh, that's
-
-[01:08:54] Caller 12:  
-Too bad. I'm sorry you didn't hear that.
+Oh, that's too bad. I'm sorry you didn't hear that.
 
 [01:08:55] Art Bell:  
-All right.
+All right. Well, anyway, go ahead.
 
 [01:08:55] Caller 12:  
-Well, anyway, go ahead. As first of all, I have the ability to suck blood through fangs that I naturally have. However, I don't need to do that. As far as things like garlic, other things like that, sunshine-that's all a bunch of BS.
+As first of all, I have the ability to suck blood through fangs that I naturally have. However, I don't need to do that. As far as things like garlic, other things like that, sunshine-that's all a bunch of BS.
 
 [01:09:11] Art Bell:  
-Yeah, I suspected that might. It
+Yeah, I suspected that might.
 
 [01:09:13] Caller 12:  
-Doesn't hurt you at all.
+It doesn't hurt you at all.
 
 [01:09:14] Art Bell:  
-Doesn't it? As
+Doesn't it?
 
 [01:09:15] Caller 12:  
-Far as super strength and super adrenaline, that's absolutely true. How
+As far as super strength and super adrenaline, that's absolutely true.
 
 [01:09:19] Art Bell:  
-About crosses and Bibles?
+How about crosses and Bibles?
 
 [01:09:22] Caller 12:  
 It it actually has. It depends on your inner self and your own belief and your own faith and your level, you know, within the cult. But actually, that shouldn't be too much of a hindrance either.
@@ -801,7 +777,7 @@ And you'd have said yes, sure.
 [01:15:25] Caller 13 (Robert):  
 And there's not even four floors to the place. It's a little small place on a corner.
 
-[01:15:30] Unknown Speaker 5:  
+[01:15:30] Art Bell:  
 Huh.
 
 [01:15:31] Caller 13 (Robert):  
@@ -1188,388 +1164,382 @@ After after listening to you, I feel in great danger. Listen, I've got to go. Th
 [01:28:38] Art Bell:  
 The stock market yesterday very nearly sucking the vital juices from many investors. The day before, definitely doing so. Volatile. Boris Yeltsin, looking like his vital juices are not exactly at a high point. Vice President says they are, but you've got to wonder about his vital juices altogether. Everybody else, the reporters who saw Yeltsin, think that he looks kind of pale, perhaps drained. Actually, heart trouble. Otherwise, there is not a lot in the news. Bob Dole, I guess. Everybody's wondering about his vital juices. Otherwise, believe it or not, we have for the last couple of hours been talking vampires. I was asked yesterday to reread a fax I had received from somebody who was on the internet-a vampire fax-which I did. Then somebody faxed me and said, " Open a vampire line," and you know me. So I opened a vampire line. I just finished talking to a nurse who admitted she was a vampire for five years. She drank blood, and and she had a ready supply of blood, and she also took it from people who volunteered to give it. So we've been talking about the nature of vampires a little bit. It's been actually very interesting. Right now, my wife is entertaining those with the guts to go up into America Online's chat room. She's up using my name. That's how you'll know it's Ramona because she's using my logon, Art Bell. And if you want to go in and say hello, you may do so. Simply go on America Online, hit keyword up there, and type in Art Bell, and you'll go to this little area where you'll see my photograph, and then check on the grassy knoll. Just check or click on Grassy Knoll, and you'll be in that chat room, and there she will be. So I've got two things. Oh yes, in the Nashville story, I want to find out about that. Doggone it! Where's my Nashville story? Darn it! There is a a story that apparently ran on the Nashville News tonight about a man, a man who swears he was attacked by an alien. It actually ripped up part of his porch and bit his dog. And so, would somebody from Nashville please give me a call and tell me if this is true or baloney? He says it's really true and swears he will take a lie detector test. So an attack in Nashville, maybe. so. How about it, Nashville? Only Nashville, please. East of the Rockies. If anybody knows anything about this story, please call now. 1-800-825-5033. Everybody else, hold off. Hold off. Nashville only at 1-800-825-5033. Reminding you, we return your radio to normal talk tomorrow night. Harry Browne, the Libertarian candidate, will be here. And by the way, thank you for all the faxes regarding vampirism, as it as it relates in your opinion to politicians and attorneys and ex-wives. But I choose not to read them. One politician, Harry Browne, will be here tomorrow night, and we will interview him. He is Libertarian Party's candidate for the presidency. Then on Friday, Courtney Brown, a professor from Emory University, doing a lot of work with remote viewing, is going to be here. His target: Mars. He'll tell you about Mars and more. Now to my vampire line. You are on the air.
 
-[01:32:42] Unknown Speaker 6:  
+[01:32:42] Caller 16:  
 Good morning, Mr. Bell.
 
 [01:32:43] Art Bell:  
 Good morning.
 
-[01:32:44] Unknown Speaker 6:  
+[01:32:44] Caller 16:  
 Before we start, I'd like to say one thing. After 15 years of coast to coast, it's about time you got around to us.
 
 [01:32:50] Art Bell:  
 Well, I know it is one of those things that I and I don't know how I've overlooked you suckers, but apparently, I have, and that is now over. As you can see, this morning we're doing vampires, and so tell us about it. You claim you are a vampire, right?
 
-[01:33:07] Unknown Speaker 6:  
+[01:33:07] Caller 16:  
 Yes, I am.
 
 [01:33:07] Art Bell:  
 Okay, let's hear your story, Van.
 
-[01:33:11] Unknown Speaker 6:  
+[01:33:11] Caller 16:  
 Well, I became a vampire on June eighth, nineteen sixty six. I was approximately twenty five years old at the time.
 
 [01:33:17] Art Bell:  
 June
 
-[01:33:19] Unknown Speaker 6:  
+[01:33:19] Caller 16:  
 Eighth. I was seduced by a female, and ever since then, I have had to survive off of feeding off of other people.
 
 [01:33:27] Art Bell:  
-All right. Without giving me the the no doubt titillating details of the seduction, would it be fair to say that she traded herself to you for your soul? Yeah,
+All right. Without giving me the the no doubt titillating details of the seduction, would it be fair to say that she traded herself to you for your soul?
 
-[01:33:44] Unknown Speaker 6:  
-That would be a fair estimate.
+[01:33:44] Caller 16:  
+Yeah, that would be a fair estimate.
 
 [01:33:48] Art Bell:  
 I mean, was there actually were you bitten? I don't even know if biting is the right word. I don't even know if if that physical act occurs. Now you heard the nurse before this hour. She said she drank blood.
 
-[01:34:02] Unknown Speaker 6:  
+[01:34:02] Caller 16:  
 Yes, the drinking blood part is optional. It depends on how you get your nourishment. You can feed off of blood, souls, or emotions.
 
 [01:34:13] Art Bell:  
 Blood, souls, or emotions. So you can take literally take the essence then of another person.
 
-[01:34:21] Unknown Speaker 6:  
+[01:34:21] Caller 16:  
 Yes.
 
 [01:34:23] Art Bell:  
 And what does that do for you? It nourishes you. It makes you stronger. It makes you immortal. What does it do?
 
-[01:34:30] Unassigned speaker:  
-It...
-
-[01:34:30] Unknown Speaker 6:  
-It does all that. It gives you your nourishment, and it's addictive. You cannot get by without it.
+[01:34:30] Caller 16:  
+It... It does all that. It gives you your nourishment, and it's addictive. You cannot get by without it.
 
 [01:34:40] Art Bell:  
 I've heard that. There have been strange, obscure stories in the news. There was a story, for example, about a wife who I think, I think, was killed by her husband who had seen a movie about vampirism and actually took all drank his wife's blood.
 
-[01:34:59] Unknown Speaker 6:  
+[01:34:59] Caller 16:  
 That's entirely possible. Some people get into it just because of a mental state or implanted thought. Others have no choice.
 
 [01:35:10] Art Bell:  
-Don't you think that what you're doing? Do you regard what you're doing? as evil.
+Don't you think that what you're doing? Do you regard what you're doing as evil?
 
-[01:35:18] Unknown Speaker 6:  
-I suppose that all depends on which part of it you take. If you actually take a life, or if you deprive somebody of their soul, yes, I
+[01:35:18] Caller 16:  
+I suppose that all depends on which part of it you take. If you actually take a life, or if you deprive somebody of their soul, yes, I consider it evil.
 
 [01:35:29] Art Bell:  
-Consider it evil. The and if you feed on their emotions, if you feed on their being, that is not evil.
+The and if you feed on their emotions, if you feed on their being, that is not evil.
 
-[01:35:38] Unknown Speaker 6:  
+[01:35:38] Caller 16:  
 I suppose it could be considered evil, but you leave them you leave them whole,
 
 [01:35:44] Art Bell:  
-Also. All right. Back on June eighth, nineteen six and six, did this woman tell you what she was doing?
+Also. All right. Back on June eighth, nineteen sixty six, did this woman tell you what she was doing?
 
-[01:35:51] Unassigned speaker:  
-In a...
-
-[01:35:51] Unknown Speaker 6:  
-Roundabout way, yes. She did not come right out and say it.
+[01:35:51] Caller 16:  
+In a roundabout way, yes. She did not come right out and say it.
 
 [01:35:58] Art Bell:  
 Then how do you know it happened?
 
-[01:35:59] Unknown Speaker 6:  
+[01:35:59] Caller 16:  
 Afterwards, it was brought brought to my attention rather abruptly. You
 
 [01:36:10] Art Bell:  
 Are you then compelled?
 
-[01:36:12] Unknown Speaker 6:  
+[01:36:12] Caller 16:  
 Yes, you are. You, like I said, you have no choice. You become addicted, and you have to feed it.
 
 [01:36:19] Art Bell:  
 That's odd. I I appreciate your call. Thank you. All right, there is another one. You know, I've been there. Have been novels written, and Rice writes them. we will do this subject on Dreamland coming up this Sunday. I am I am never disappointed in this audience, I mean, if you stick with it long enough, you're going to get the real thing. I mean, if there is really such a thing as vampires, and whether there is or not, it seems like an awful lot of people believe there that there is, and that they are such a thing. Isn't that something? East of the Rockies, you're on the air. Hello.
 
-[01:37:07] Caller 16 (Steve):  
+[01:37:07] Caller 17 (Steve):  
 Hello, Art Bell.
 
 [01:37:07] Art Bell:  
 Yes, sir.
 
-[01:37:08] Caller 16 (Steve):  
+[01:37:08] Caller 17 (Steve):  
 This is Steve from Franklin, Kentucky.
 
 [01:37:10] Art Bell:  
 Franklin, Kentucky.
 
-[01:37:12] Caller 16 (Steve):  
+[01:37:12] Caller 17 (Steve):  
 Yeah, about 35 miles north of Nashville.
 
 [01:37:14] Art Bell:  
 All right. Did you hear the story I read?
 
-[01:37:17] Caller 16 (Steve):  
+[01:37:17] Caller 17 (Steve):  
 Yes, I did.
 
 [01:37:18] Art Bell:  
 Have you guys been hearing anything about that locally?
 
-[01:37:21] Caller 16 (Steve):  
+[01:37:21] Caller 17 (Steve):  
 I heard about it. I think it was Sunday on the news.
 
 [01:37:26] Art Bell:  
 So there is something to it.
 
-[01:37:28] Caller 16 (Steve):  
+[01:37:28] Caller 17 (Steve):  
 Yes.
 
 [01:37:28] Art Bell:  
 Okay. Are the details that I had roughly correct? A man claiming he was outside, an alien or something like it, attacked him, ripped up his porch, bit his dog, and he's willing to take a lie detector test.
 
-[01:37:44] Caller 16 (Steve):  
+[01:37:44] Caller 17 (Steve):  
 Well, he claims it's true. He said it left scratch marks on his porch and bit his dog twice.
 
 [01:37:51] Art Bell:  
 Did they take a camera crew out there?
 
-[01:37:53] Caller 16 (Steve):  
+[01:37:53] Caller 17 (Steve):  
 Yes.
 
 [01:37:54] Art Bell:  
 Did you did you see it?
 
-[01:37:57] Caller 16 (Steve):  
+[01:37:57] Caller 17 (Steve):  
 Well, I saw his dog. They showed two little marks on his dog where it looked like it been bit. Maybe I don't know, but that's what he's claiming. He he also claimed that there was something above that was, I don't know, firing some kind of lasers or something at whatever was on the ground.
 
 [01:38:16] Art Bell:  
 Really?
 
-[01:38:17] Caller 16 (Steve):  
+[01:38:17] Caller 17 (Steve):  
 Yeah.
 
 [01:38:18] Art Bell:  
 Now we've had a number of laser stories. There is a confirmed story in California last few days of a sheriff and a driver of one of the big eighteen-wheelers that got hit with a laser, retinal damage and burns.
 
-[01:38:33] Caller 16 (Steve):  
+[01:38:33] Caller 17 (Steve):  
 Yeah, I heard that the other night on your show. The hell's going
 
 [01:38:35] Art Bell:  
 On?
 
-[01:38:36] Caller 16 (Steve):  
+[01:38:36] Caller 17 (Steve):  
 I don't know.
 
 [01:38:38] Art Bell:  
 All right. Well, listen. I appreciate the confirmation, sir, and I thank you for the call on my Vampire line. You're on the air.
 
-[01:38:45] Caller 17 (Peter):  
+[01:38:45] Caller 18 (Peter):  
 Good morning, Mr. Bell. Good morning. You wanted to speak to a vampire? That's right. A real one. That's correct. You're talking to one. Name's Peter. I have been a vampire since October 21st, 1927.
 
 [01:38:58] Art Bell:  
 Wait a minute. October twenty first, nineteen twenty seven.
 
-[01:39:03] Caller 17 (Peter):  
+[01:39:03] Caller 18 (Peter):  
 Exactly.
 
 [01:39:04] Art Bell:  
 You're then obviously immortal.
 
-[01:39:08] Caller 17 (Peter):  
+[01:39:08] Caller 18 (Peter):  
 Exactly.
 
 [01:39:10] Art Bell:  
 How did you become a vampire?
 
-[01:39:13] Caller 17 (Peter):  
+[01:39:13] Caller 18 (Peter):  
 I was brought into this world by my master. His name was Gregory. He took me in on that date after I surrendered my soul to
 
 [01:39:24] Art Bell:  
 Him. you know what I'm curious about? How did Gregory talk you into it?
 
-[01:39:35] Caller 17 (Peter):  
+[01:39:35] Caller 18 (Peter):  
 I had just lost my love to another man. In anger, he came to me and gave me an option, and I took it.
 
 [01:39:47] Art Bell:  
 You, you were, or are, homosexual?
 
-[01:39:52] Caller 17 (Peter):  
+[01:39:52] Caller 18 (Peter):  
 No.
 
 [01:39:54] Art Bell:  
 Oh, you had lost your love. I'm sorry. A woman.
 
-[01:39:57] Caller 17 (Peter):  
+[01:39:57] Caller 18 (Peter):  
 Yes.
 
 [01:39:57] Art Bell:  
 To another man. Yes. You were angry. Mm-hmm. And this man offered you what?
 
-[01:40:04] Caller 17 (Peter):  
+[01:40:04] Caller 18 (Peter):  
 A chance for revenge and immortality. And I was willing to surrender my soul for it.
 
 [01:40:10] Art Bell:  
 Revenge and immortality. revenge in what form?
 
-[01:40:15] Caller 17 (Peter):  
+[01:40:15] Caller 18 (Peter):  
 I took them both.
 
 [01:40:18] Art Bell:  
 You did.
 
-[01:40:18] Caller 17 (Peter):  
+[01:40:18] Caller 18 (Peter):  
 Yes, I did.
 
 [01:40:21] Art Bell:  
 Killed them.
 
-[01:40:22] Caller 17 (Peter):  
+[01:40:22] Caller 18 (Peter):  
 Exactly.
 
 [01:40:27] Art Bell:  
 By taking their blood.
 
-[01:40:29] Caller 17 (Peter):  
+[01:40:29] Caller 18 (Peter):  
 As much
 
 [01:40:30] Art Bell:  
 As
 
-[01:40:30] Caller 17 (Peter):  
+[01:40:30] Caller 18 (Peter):  
 I could.
 
 [01:40:32] Art Bell:  
 Apparently, sufficiently.
 
-[01:40:33] Caller 17 (Peter):  
+[01:40:33] Caller 18 (Peter):  
 Yes.
 
 [01:40:36] Art Bell:  
 And you have been about since 1927. Yes. How old were you in 1927? I was
 
-[01:40:44] Caller 17 (Peter):  
+[01:40:44] Caller 18 (Peter):  
 25\.
 
 [01:40:44] Art Bell:  
 25\. And has the process of aging within you ceased?
 
-[01:40:51] Caller 17 (Peter):  
+[01:40:51] Caller 18 (Peter):  
 Yes, exactly. I'm the same age I was since then.
 
 [01:40:57] Art Bell:  
 That's absolutely amazing. Do you have regrets? Are you sorry? Is it a terrible existence? Why
 
-[01:41:04] Caller 17 (Peter):  
+[01:41:04] Caller 18 (Peter):  
 Would I have any regrets?
 
 [01:41:07] Art Bell:  
 I'm just asking.
 
-[01:41:07] Caller 17 (Peter):  
+[01:41:07] Caller 18 (Peter):  
 For trading my soul. What what a puny thing to lose when you when there's no more right or wrong. There's no more conscience. Nothing can stop you. Take what you want, and there's nothing there to stop you. Why would it be? Why would have any regrets?
 
 [01:41:24] Art Bell:  
 When did right and wrong stop?
 
-[01:41:27] Caller 17 (Peter):  
+[01:41:27] Caller 18 (Peter):  
 Since that day.
 
 [01:41:29] Art Bell:  
 For you.
 
-[01:41:29] Caller 17 (Peter):  
+[01:41:29] Caller 18 (Peter):  
 Yes.
 
 [01:41:34] Art Bell:  
 Well, I suppose there's a lot of ways of looking at it. You claim you are immortal, and yet the world someday will end, physically end. At that point, wouldn't you be a bit of a lost soul?
 
-[01:41:52] Caller 17 (Peter):  
+[01:41:52] Caller 18 (Peter):  
 Well, yes, you can look at it that way. But how do you know it's going to ever end?
 
 [01:41:58] Art Bell:  
 Well, you don't. So, from your point of view, no right, no wrong. You just take what you need.
 
-[01:42:04] Caller 17 (Peter):  
+[01:42:04] Caller 18 (Peter):  
 Exactly.
 
 [01:42:04] Art Bell:  
 And I am curious now. What is it you need to sustain yourself in this immortality?
 
-[01:42:10] Caller 17 (Peter):  
+[01:42:10] Caller 18 (Peter):  
 The blood of a living person.
 
 [01:42:13] Art Bell:  
 And how frequently is that needed?
 
-[01:42:15] Caller 17 (Peter):  
+[01:42:15] Caller 18 (Peter):  
 Oh, I often do it once every two weeks. If I'm really, really in the mood, maybe three times a week.
 
 [01:42:24] Art Bell:  
 What about the law? I mean, do you not fear being caught in the act?
 
-[01:42:30] Caller 17 (Peter):  
+[01:42:30] Caller 18 (Peter):  
 No. Never. Never have it.
 
-[01:42:37] Caller 17 (Peter):  
+[01:42:37] Caller 18 (Peter):  
 That's one of the things you lose. There is nothing to fear now. There is nothing to fear.
 
 [01:42:43] Art Bell:  
 Once the soul is gone and lost. Is it, as we understand it, evil?
 
-[01:42:52] Caller 17 (Peter):  
+[01:42:52] Caller 18 (Peter):  
 Evil.
 
 [01:42:53] Art Bell:  
 Yeah.
 
-[01:42:54] Caller 17 (Peter):  
+[01:42:54] Caller 18 (Peter):  
 You get so many people. You know, what is good and evil? Just because you're not like me, you're good.
 
 [01:43:04] Art Bell:  
 No, it was a question, not a statement. With
 
-[01:43:06] Caller 17 (Peter):  
+[01:43:06] Caller 18 (Peter):  
 Regard, well, no, no. Well, here's what. Here's what I'm trying to get at. Good. Doesn't a normal man kill for his food?
 
 [01:43:17] Art Bell:  
 Yes.
 
-[01:43:18] Caller 17 (Peter):  
+[01:43:18] Caller 18 (Peter):  
 For his freedom.
 
 [01:43:19] Art Bell:  
 Yes.
 
-[01:43:21] Caller 17 (Peter):  
+[01:43:21] Caller 18 (Peter):  
 So what's evil?
 
 [01:43:24] Art Bell:  
 Well, you
 
-[01:43:25] Caller 17 (Peter):  
+[01:43:25] Caller 18 (Peter):  
 See, as black and white,
 
 [01:43:27] Art Bell:  
 Possibly the surrendering of one soul. is an evil thing. I I don't know that for sure. I'm asking. I I kind of feel it is. Well,
 
-[01:43:37] Caller 17 (Peter):  
+[01:43:37] Caller 18 (Peter):  
 That's that's one interpretation of it. I guess you can say that. Okay, if I am evil, I'm evil. Subjective. Yes, exactly. Now among among my brethren, we don't see anything evil about it.
 
 [01:43:53] Art Bell:  
 I understand. Have you brought others into this same situation?
 
-[01:44:01] Caller 17 (Peter):  
+[01:44:01] Caller 18 (Peter):  
 A few. Some that I feel are worthy. Worthy. Yeah. Some some aren't.
 
 [01:44:06] Art Bell:  
 What What would make a person worthy of receiving this this gift from your?
 
-[01:44:13] Caller 17 (Peter):  
+[01:44:13] Caller 18 (Peter):  
 I'll give you an example. We had one that we brought across, and eventually his conscience got to him.
 
 [01:44:22] Art Bell:  
 Okay.
 
-[01:44:22] Caller 17 (Peter):  
+[01:44:22] Caller 18 (Peter):  
 Yeah. That's a mistake. We can't have that. Once you decide to come across, you have to abandon everything.
 
 [01:44:31] Art Bell:  
 Are there? Are there many like you?
 
-[01:44:33] Caller 17 (Peter):  
+[01:44:33] Caller 18 (Peter):  
 There's. It's more than you you would believe. They could be your next door neighbor. They could be a cop driving a police car. I appreciate your
 
 [01:44:46] Art Bell:  
@@ -1578,97 +1548,97 @@ Call, Peter. Okay. Thank you. That's kind of chilling.
 [01:46:22] Art Bell:  
 All right, east of the Rockies, you're on the air. Hi.
 
-[01:46:26] Caller 18 (Kevin):  
+[01:46:26] Caller 19 (Kevin):  
 Yes, this is Kevin from Pulaski, Tennessee.
 
 [01:46:29] Art Bell:  
 Hello, Kevin.
 
-[01:46:30] Caller 18 (Kevin):  
+[01:46:30] Caller 19 (Kevin):  
 I was the one that called you about the fifty-six cats. I just want to tell you, my dad drives a cab in.
 
 [01:46:36] Art Bell:  
 Kevin, that was fifty-eight cats.
 
-[01:46:38] Caller 18 (Kevin):  
+[01:46:38] Caller 19 (Kevin):  
 Or fifty-eight cats.
 
 [01:46:38] Art Bell:  
 I've got an awfully good memory.
 
-[01:46:41] Caller 18 (Kevin):  
+[01:46:41] Caller 19 (Kevin):  
 My dad drives a cab in Nashville, Tennessee.
 
 [01:46:43] Art Bell:  
 Yes, sir.
 
-[01:46:43] Caller 18 (Kevin):  
+[01:46:43] Caller 19 (Kevin):  
 And I'm sixty miles south of Nashville.
 
 [01:46:45] Art Bell:  
 Right.
 
-[01:46:46] Caller 18 (Kevin):  
+[01:46:46] Caller 19 (Kevin):  
 And he told me about this alien kind of guy last night or tonight when he come into work.
 
 [01:46:52] Art Bell:  
 So all right. So then there is something to this story. There is something
 
-[01:46:55] Caller 18 (Kevin):  
+[01:46:55] Caller 19 (Kevin):  
 In Nashville. He said that all the cab drivers were talking about.
 
 [01:46:58] Art Bell:  
 Uh huh.
 
-[01:46:59] Caller 18 (Kevin):  
+[01:46:59] Caller 19 (Kevin):  
 So I just wanted to let you know about that.
 
 [01:47:02] Art Bell:  
 Nashville nights, huh?
 
-[01:47:03] Caller 18 (Kevin):  
+[01:47:03] Caller 19 (Kevin):  
 Nashville nights.
 
 [01:47:04] Art Bell:  
 I wouldn't be out there.
 
-[01:47:05] Caller 18 (Kevin):  
+[01:47:05] Caller 19 (Kevin):  
 I hear you. All right. Appreciate.
 
 [01:47:08] Art Bell:  
 Thank you. So there you go, folks. There is something going on in Nashville. Well, ladies, are you walking out late at night, Nashville now, or are you taking a little extra protection with you west of the Rockies? You're on the air.
 
-[01:47:27] Caller 19:  
+[01:47:27] Caller 20:  
 Hi.
 
 [01:47:28] Art Bell:  
 Hello.
 
-[01:47:29] Caller 19:  
+[01:47:29] Caller 20:  
 Hi, Art. Hi. I want to talk about Art’s Parts. I'm kind of tired of the vampire thing. I'm not seeing much, and I think my lunch was much more interesting than theirs.
 
 [01:47:41] Art Bell:  
 Well, that's subjective, but you talk about anything you want to.
 
-[01:47:45] Caller 19:  
+[01:47:45] Caller 20:  
 On the arts part, I was thinking that the the Dan was that the the gentleman's name, the scientist.
 
 [01:47:56] Art Bell:  
 Yes.
 
-[01:47:57] Caller 19:  
+[01:47:57] Caller 20:  
 Uh huh. The bismuth. I'm a psychic, and this was not my reading, but another psychic's reading. Yes. And this was what she said to me. What she said, and she didn't know anything about arts parts. I just asked her to concentrate while I was transmitting.
 
 [01:48:15] Art Bell:  
 All right. So she said what?
 
-[01:48:17] Caller 19:  
+[01:48:17] Caller 20:  
 She said, and I she she had absolutely no idea I was talking.
 
 [01:48:22] Art Bell:  
 We we got to get to it, or we're going to lose it. She said what?
 
-[01:48:26] Caller 19:  
+[01:48:26] Caller 20:  
 She said that in a planet that is dense, that they need a they would take an element such that would be very dense, heavily, and try to make it lighter. The thought would never occur to them to take a light metal and go like aluminum and transport in it because they did not have it.
 
 [01:48:56] Art Bell:  
@@ -1677,43 +1647,43 @@ I've got you. All right. Thank you. We'll be back.
 [01:50:31] Art Bell:  
 Well, good morning. What shall we call this? Interviews with vampires. Nobody else does this kind of thing, far as I know, except Ann Rice, and she only writes about it. Oh man, weird, weird stuff. So we've got a vampire line open at area code 702-727-1222 seven zero two seven two seven one triple two, and we go back to that line now. You're on the air.
 
-[01:51:06] Caller 20:  
+[01:51:06] Caller 21:  
 Hello,
 
 [01:51:06] Art Bell:  
 Hello. How are you?
 
-[01:51:08] Caller 20:  
+[01:51:08] Caller 21:  
 Not
 
 [01:51:08] Art Bell:  
 Good. Not.
 
-[01:51:10] Caller 20:  
+[01:51:10] Caller 21:  
 I'm very ill right now.
 
 [01:51:12] Art Bell:  
 You're ill.
 
-[01:51:12] Caller 20:  
+[01:51:12] Caller 21:  
 Yes. And right now, I'd like. Excuse me. I'm very shaky. I had several compulsions this evening. I have an irresistible compulsion to receive a life force tonight.
 
 [01:51:28] Art Bell:  
 You're claiming you're a vampire.
 
-[01:51:30] Caller 20:  
+[01:51:30] Caller 21:  
 Please don't. Do not use that word. That word was brought forth by your own history and folklore.
 
 [01:51:36] Art Bell:  
 It's all I knew. What should I call
 
-[01:51:39] Caller 20:  
+[01:51:39] Caller 21:  
 You? My soul is damned. I don't enjoy this, Mister. But I.
 
 [01:51:43] Art Bell:  
 All right. Then why don't
 
-[01:51:44] Caller 20:  
+[01:51:44] Caller 21:  
 Enjoy
 
 [01:51:44] Art Bell:  
@@ -1722,61 +1692,61 @@ This at all.
 [01:51:45] Art Bell:  
 Then why did you get into it then?
 
-[01:51:47] Caller 20:  
+[01:51:47] Caller 21:  
 I had no choice. Well, tell me. I give you a small and short history. All right, as much as I can remember. Go right ahead. The early twentieth century, somewhere I don't remember exactly-nineteen nine, ten, somewhere around there. I played professional baseball in New York City on a team, the New York Nine, one of the very first professional ball clubs here in the United States of America. Okay. Upon that team were several players who had homosexual tendencies. Okay. Anyone who tells you that a damn soul's life has nothing to do with sex is a liar, Mister Belt. Avidity and lust feeds the fire. Every part of my life details with sex and lust and desire. And that was the. I was taking. I was taken by one of my teammates. I don't remember exactly. A person never does. Right now, your papers talk about repressed memory syndrome. I believe I have a repressed memory syndrome. I can remember several details. Excuse me, several details of being indoctrinated. But since then, much of it's a blur. I hear you smoke. You have a compulsion to smoke. Is that correct? Yes. My compulsion is similar to yours. You cannot go without a cigarette for a day or so. I cannot go without a life force or nourishment for longer than 24 hours. The longer I live, the worse it becomes. I can tell you what it's like in detail. How the life force is taking. Would you be interested? Go ahead. I will tell you one thing. Once you spill the blood, once you've tasted the blood, and I'm calling up blood right now because that is what your folklore and your history has provided. I have the soul. You become that person. You take that soul. Now,
 
 [01:54:06] Art Bell:  
 And that nourishes you, feeds you.
 
-[01:54:08] Caller 20:  
+[01:54:08] Caller 21:  
 No, it doesn't. It keeps it keeps me from doing it again within 24 hours or however the time span is. Now, I don't have much time here.
 
 [01:54:18] Art Bell:  
 I'm very
 
-[01:54:19] Caller 20:  
+[01:54:19] Caller 21:  
 Ill.
 
 [01:54:19] Art Bell:  
 All right, very well. I will let you go to whatever whatever it is you're going to do. That's an interesting. That is an interesting description. That it is a compulsion, as other things are compulsions. He compared it to smoking. Something you have to do. Something you have to repeat. Now, I asked him, " Was it sustenance? Was it maintenance? And his answers just sort of seemed to be that it it it had to be. He had to do it. There's a compulsion to do it. An interesting answer and plausible. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Good morning.
 
-[01:55:07] Caller 21 (Mike):  
+[01:55:07] Caller 22 (Mike):  
 Art?
 
 [01:55:07] Art Bell:  
 Yes.
 
-[01:55:08] Caller 21 (Mike):  
+[01:55:08] Caller 22 (Mike):  
 This is Mike from Indiana.
 
 [01:55:09] Art Bell:  
 Hello, Mike.
 
-[01:55:10] Caller 21 (Mike):  
+[01:55:10] Caller 22 (Mike):  
 Just want to tell you we love your show here.
 
 [01:55:11] Art Bell:  
 Ah, thank you.
 
-[01:55:13] Caller 21 (Mike):  
+[01:55:13] Caller 22 (Mike):  
 And I know what that is in Nashville. It's not an alien.
 
 [01:55:15] Art Bell:  
 What is it?
 
-[01:55:16] Caller 21 (Mike):  
+[01:55:16] Caller 22 (Mike):  
 The chupacabra.
 
 [01:55:17] Art Bell:  
 I well, obviously, we all were thinking that two marks on the dogs on the dog, right? Yes. What he said. So it could have been. Boy, I wonder if the chupa's in Nashville. It could be. moving further north and east. And east, yeah. We will stand by for more reports from Nashville, but it doesn't sound good. Yeah. Alrighty. All right. You take care. Thank you. Yeah. Pretty weird. There is a story about a man again whose porch was scratched or damaged in some manner. His dog was bitten. He saw an alien. He saw some kind of craft. He's willing to take a lie detector test, and this apparently is in the Nashville press. And the first I heard of it was a fax I got, and then several successive calls confirming the story. Very odd. Wildcard line, you're on the on the air. Hello. Hello. Hello. Yes, it is. Turn your radio off, please.
 
-[01:56:23] Unknown Speaker 7:  
+[01:56:23] Caller 23:  
 Okay, sure. You know this immortality thing. I wrote you a letter or sent you a fax. You were asking about time travel and immortality.
 
 [01:56:38] Art Bell:  
 Yes.
 
-[01:56:38] Unknown Speaker 7:  
+[01:56:38] Caller 23:  
 And I don't know if you remember, I told you about a man in San Jose who was using a machine or something that was invented by Nikola Tesla.
 
 [01:56:49] Art Bell:  
@@ -1785,25 +1755,25 @@ I recall very well, ma'am, and I got your letter.
 [01:56:52] Art Bell:  
 Huh. But but in your letter, then you seemed to back away from what you had told me on the phone.
 
-[01:56:58] Unknown Speaker 7:  
+[01:56:58] Caller 23:  
 Well, now this talk that you just had from this from these people, you know, vampires. Actually, vampireism is necessary for time travel, but a different sort. We all are composed of essence, and the experience I had with this machine.
 
 [01:57:16] Art Bell:  
 Yes, but but what I'm what I'm saying to you here on the air, right to your face, is that what you told me on the phone, and then what you told me in the letter were two very different things. You you went all the way away from the machine angle of it into another area, and I was sort of disappointed in that.
 
-[01:57:34] Unknown Speaker 7:  
+[01:57:34] Caller 23:  
 Well, I've got to apologize. I tend to wander a little. Please forgive me. Anyway, this idea of taking life force that has come across to us tonight from these people.
 
 [01:57:48] Art Bell:  
-Do you
+Do you believe it?
 
-[01:57:48] Unknown Speaker 7:  
-Believe it? Actually, this machine attracts essence.
+[01:57:48] Caller 23:  
+Actually, this machine attracts essence.
 
 [01:57:52] Art Bell:  
 Essence. Do you do you believe what you've been hearing tonight?
 
-[01:57:57] Unknown Speaker 7:  
+[01:57:57] Caller 23:  
 I would be a fool to disbelieve it. I mean, you can't believe or disbelieve it on the evidence we have right now. But essence, life essence, can be attracted by a multi-phase oscillator.
 
 [01:58:12] Art Bell:  
@@ -1812,157 +1782,157 @@ Well, that that is all right. Thank you. It is possible. Sure, it's possible. Yo
 [02:00:52] Art Bell:  
 Back to the vampire line. You're on the air. Hello.
 
-[02:00:55] Caller 22:  
+[02:00:55] Caller 24:  
 Hi.
 
 [02:00:55] Art Bell:  
 Hi.
 
-[02:00:56] Caller 22:  
+[02:00:56] Caller 24:  
 Hi. Yeah, I just wanted to say though that I was in it, and it is real evil.
 
 [02:01:03] Art Bell:  
 You you were a vampire.
 
-[02:01:04] Caller 22:  
+[02:01:04] Caller 24:  
 Yes.
 
 [02:01:05] Art Bell:  
 You
 
-[02:01:05] Caller 22:  
+[02:01:05] Caller 24:  
 Have to give your soul to the devil to get into it. It's evil.
 
 [02:01:09] Art Bell:  
 Well, I don't see how you get out of it. In other words, you. I don't see how there could be an ex-vampire. Once you're a vampire, you are a vampire, and once you've want. Wait a minute. Once you've given given up your soul, I don't think you can take it back.
 
-[02:01:24] Caller 22:  
+[02:01:24] Caller 24:  
 But I think God's mercy is a lot stronger than the devil.
 
 [02:01:29] Art Bell:  
 But you gave up your soul.
 
-[02:01:31] Caller 22:  
+[02:01:31] Caller 24:  
 Yeah, but I, I thank God. Don't hold it to if you don't know what you're really doing, and if you don't really realize what you're getting into.
 
 [02:01:40] Art Bell:  
 What exactly did you do?
 
-[02:01:43] Caller 22:  
+[02:01:43] Caller 24:  
 Well, you have to drink. Well, you don't have to drink blood, but to drink blood, you-it is all sexual. I mean, people do horrible things for sex, and
 
 [02:01:57] Art Bell:  
 Um-that's true.
 
-[02:01:58] Caller 22:  
+[02:01:58] Caller 24:  
 Yeah, that lady that's saying it wasn't-it is. It's
 
 [02:02:01] Art Bell:  
 All that. Were you were you seduced, or were you the seducer, or both?
 
-[02:02:07] Caller 22:  
+[02:02:07] Caller 24:  
 I got into it because I wanted to kill someone that hurt me, and I knew I couldn't do it on my own. So I knew the devil can help me. That's how I got into it.
 
 [02:02:19] Art Bell:  
 And did you kill that person?
 
-[02:02:21] Caller 22:  
+[02:02:21] Caller 24:  
 No, I didn't. No, no.
 
 [02:02:27] Art Bell:  
 How did you come to give up your soul?
 
-[02:02:32] Caller 22:  
+[02:02:32] Caller 24:  
 I don't know. You just, you just do it. You just tell the devil that, whatever.
 
 [02:02:45] Art Bell:  
 You say, devil, whatever.
 
-[02:02:46] Caller 22:  
+[02:02:46] Caller 24:  
 Well, no, I don't know. It's really horrible. It's horrible to go back into that. It's, in fact, just talking about it. You're opening up doors to things that you don't even realize that you're opening up to.
 
 [02:02:58] Art Bell:  
 That's what I do for a living. I open doors, dear.
 
-[02:03:01] Caller 22:  
+[02:03:01] Caller 24:  
 But this is something not to even mess around with, though.
 
 [02:03:06] Art Bell:  
 I'm not messing around with it. You did.
 
-[02:03:08] Caller 22:  
+[02:03:08] Caller 24:  
 Yeah, I did, and I I know what it does. And it's not a lot of people go into it for the game of it. It's not
 
 [02:03:19] Art Bell:  
 A game. It's not a game.
 
-[02:03:20] Caller 22:  
+[02:03:20] Caller 24:  
 No, it's not.
 
 [02:03:21] Art Bell:  
 Well, one of the reasons that I opened this line was I wanted to find out if it was real.
 
-[02:03:27] Caller 22:  
+[02:03:27] Caller 24:  
 Yeah, it's real.
 
 [02:03:29] Art Bell:  
 That's what I thought. I really did think it was real. I I mean, I started out with this fax, the internet business, but I really am coming to believe this is real. I thank you for the call, Art vampires are not evil in the sense that Claudia is. They are simply a product of their nature. They do consume blood, however, they do not need it nearly as much as is commonly believed. After they are embraced, which is the word used to describe when a human is taken and transformed into a vampire, they need to replace the blood which was taken from them in the process almost immediately. However, after that, they only need, in caps, to feed every few days, and as months and years pass, they must feed less and less. The blood does not get digested and ejected as food does; it becomes transformed into vampire tissue and begins to harden and strengthen the organs. Eventually, the entire body will have been transformed, and blood is no longer necessary. I do not know any individuals who have achieved it. Typically, in modern times, vampires mostly feed off the willing. They lure a following and feed off of them in small amounts to quench their thirst. However, there are vampires who are evil in nature and do enjoy the hunt. They are very good at the game, have learned methods of avoiding authorities. Vampires cannot get AIDS; they're not human any longer. they cannot fall ill from disease, any disease that would afflict man, and can only be killed through unique means. The only illness I've ever known to afflict a vampire is through a type of magic that hinders the flow of energy that night gives them. West of the Rockies, you're on the air. Hello.
 
-[02:05:43] Caller 23 (Stewart):  
+[02:05:43] Caller 25 (Stewart):  
 Well, Glorievsky, I got through with you. Art, my name's Stewart. I'm in Oakland, KSFO country. Yes, sir. Yeah, I'd like to see what I can do to help put the vampirism thing into a wider perspective, a wider context. Sure, I'm. I am biased. I'm a. I'm an Anne Rice fan. And if you had a gift so so precious, half the world would want to kill you, destroy you. The other half would would would give anything to have it. And yeah, give anything to have it. I got to calm my heart here for a second. Yes. Would you Would you want that Would you want that to be common knowledge? I mean. No.
 
 [02:06:39] Art Bell:  
 No. No. No. No. The
 
-[02:06:40] Caller 23 (Stewart):  
+[02:06:40] Caller 25 (Stewart):  
 Answer is a clear
 
 [02:06:42] Art Bell:  
 No. You would not want that to be common knowledge. Thank you, but I'll tell you something. There are people willing to tell a story as long as a forum is given for it. Now I know when we began the the program this morning earlier, a lot of people went. Oh yeah, right. Come on, sure. What a bunch of baloney. And then an hour went by, and fewer people were saying that. Then two hours went by, and people were going, " Oh my god." Well, has it occurred to a lot of you out there that in this country we have, you want to call the chupacabra? We've got a lot of dead animals south of the border, thousands. There are missing children and missing people that nobody can and will account for. There are mutilations going on that some want to attribute to aliens. Well, if not aliens, then what? Vampires? No, you're sure? I'm not. Not at all. Listen carefully to what these people are saying before you dismiss it. So that-that's why we're doing this program this morning. Wildcard line, you're on the air. Hello.
 
-[02:08:01] Caller 24 (Jack):  
+[02:08:01] Caller 26 (Jack):  
 Hi, R.
 
 [02:08:01] Art Bell:  
 Hello.
 
-[02:08:02] Caller 24 (Jack):  
+[02:08:02] Caller 26 (Jack):  
 This is Jack in Portland.
 
 [02:08:03] Art Bell:  
 Yes, Jack.
 
-[02:08:05] Caller 24 (Jack):  
+[02:08:05] Caller 26 (Jack):  
 I was thinking maybe you should open a werewolf line some night.
 
 [02:08:08] Art Bell:  
 Maybe I should, but tonight it's vampires, not werewolves.
 
-[02:08:11] Caller 24 (Jack):  
+[02:08:11] Caller 26 (Jack):  
 Yeah. And you have a couple questions for you.
 
 [02:08:14] Art Bell:  
 Yes.
 
-[02:08:15] Caller 24 (Jack):  
+[02:08:15] Caller 26 (Jack):  
 Have you seen Independence Day yet?
 
 [02:08:17] Art Bell:  
 Not yet.
 
-[02:08:18] Caller 24 (Jack):  
+[02:08:18] Caller 26 (Jack):  
 If you did, I was-I wanted to get a review from you.
 
 [02:08:20] Art Bell:  
 Well, I'm holding out, and I'm waiting. I-I may see it. You never know. I may see it on the way to Europe.
 
-[02:08:28] Caller 24 (Jack):  
+[02:08:28] Caller 26 (Jack):  
 And I notice you haven't done an extra hour in a long time.
 
 [02:08:35] Art Bell:  
 Yeah, it's been a while.
 
-[02:08:37] Caller 24 (Jack):  
+[02:08:37] Caller 26 (Jack):  
 Do you think you'll do it soon?
 
 [02:08:39] Art Bell:  
@@ -1974,25 +1944,25 @@ Okay. All right. That's all. Bye. Thank you. Bye.
 [02:08:46] Art Bell:  
 As a matter of fact, I am actually leaving for Europe. By the way, it's toll-free to call from Transylvania. Just get the AT&T USA direct number from Transylvania, And then, or get the AT&T operator and call 800-893-0903 from Transylvania or anywhere else around the world. We really do have a toll free international line. I always forget to mention it. AT&T USA direct operator or access number, and then 800-893-0903. And good morning on my vampire line. You're on the air. Hello. Goodbye. Wildcard line. You're on the air. East of the Rockies. You're on the air.
 
-[02:09:42] Caller 25:  
+[02:09:42] Caller 27:  
 Hi, Art. Hello. Calling from St. Paul.
 
 [02:09:44] Art Bell:  
 Ah, yes, sir.
 
-[02:09:45] Caller 25:  
+[02:09:45] Caller 27:  
 I have an idea for you.
 
 [02:09:47] Art Bell:  
 Okay.
 
-[02:09:47] Caller 25:  
+[02:09:47] Caller 27:  
 It seems to be such a split in different kinds of vampires you're getting on your vampire line. I was thinking you should have one of your debates, debate between two vampires: one that thinks they need blood, the other that doesn't think they need blood, or the vampire that thinks it's good versus the vampire that thinks it's evil.
 
 [02:10:07] Art Bell:  
 Well, you know, I don't think any of them have said good. If I've divined anything so far, there's been a couple
 
-[02:10:13] Caller 25:  
+[02:10:13] Caller 27:  
 That said that it's not evil,
 
 [02:10:14] Art Bell:  
@@ -2001,7 +1971,7 @@ Though. Well, yeah, they said what there is no good and evil. so I'm not sure th
 [02:10:33] Art Bell:  
 Did that make sense to you?
 
-[02:10:37] Caller 25:  
+[02:10:37] Caller 27:  
 Yeah, it made sense.
 
 [02:10:38] Art Bell:  
@@ -2010,352 +1980,349 @@ It did to me too. All right, well, we're gonna break here at the top of the hour
 [02:12:21] Art Bell:  
 On the first-time caller, no, the Vampire Line. You're on the Vampire Line.
 
-[02:12:26] Caller 26:  
+[02:12:26] Caller 28:  
 I've already called you once before.
 
 [02:12:28] Art Bell:  
 Not, not tonight, right?
 
-[02:12:31] Caller 26:  
+[02:12:31] Caller 28:  
 Oh no, no, not tonight.
 
 [02:12:33] Art Bell:  
 Yes, ma'am.
 
-[02:12:33] Caller 26:  
+[02:12:33] Caller 28:  
 A long time ago. All right. This took a lot of courage because I usually don't like to talk about what I am, but I can dispel a couple of myths for you.
 
 [02:12:47] Art Bell:  
 Fire away. Take take a bite out of it.
 
-[02:12:53] Caller 26:  
+[02:12:53] Caller 28:  
 When a vampire is not initiated into being a vampire, a vampire is born. A vampire. Period. The people that are initiated into it, all they really are hosts. In other words, they supply the blood for the true vampire.
 
 [02:13:20] Art Bell:  
 Vampires do require blood.
 
-[02:13:23] Caller 26:  
+[02:13:23] Caller 28:  
 I'm afraid so. There is a way to get around it, and often a vampire will be born this way and not realize it for quite some time.
 
 [02:13:37] Art Bell:  
 By that time, they must be famished.
 
-[02:13:40] Caller 26:  
+[02:13:40] Caller 28:  
 Well, there are, like I said, ways to get around it.
 
 [02:13:44] Art Bell:  
 For example, well, we're listening.
 
-[02:13:47] Caller 26:  
+[02:13:47] Caller 28:  
 For one thing, this is going to really inspire a lot of phone calls from other people that say they're vampires. But for one thing, diet, and oddly enough, the addition of iron does hold the disease at bay.
 
 [02:14:08] Art Bell:  
 Now that's interesting. Iron, as in iron poor blood.
 
-[02:14:12] Caller 26:  
+[02:14:12] Caller 28:  
 That's correct. Are are you still there?
 
 [02:14:16] Art Bell:  
 Well,
 
-[02:14:16] Caller 26:  
+[02:14:16] Caller 28:  
 I heard a click. That's
 
 [02:14:18] Art Bell:  
 What I
 
-[02:14:18] Caller 26:  
+[02:14:18] Caller 28:  
 Wondered.
 
 [02:14:19] Art Bell:  
 Well, it probably tapped.
 
-[02:14:21] Caller 26:  
+[02:14:21] Caller 28:  
 I can tell you only this, and I'll try to make it brief.
 
 [02:14:24] Art Bell:  
 Right.
 
-[02:14:25] Caller 26:  
+[02:14:25] Caller 28:  
 I did not know I was a vampire until I had minor surgery, which turned into major surgery.
 
 [02:14:34] Art Bell:  
 Right.
 
-[02:14:36] Caller 26:  
+[02:14:36] Caller 28:  
 And then I had this blood transfusion, and when I came home,
 
 [02:14:40] Art Bell:  
 Yes,
 
-[02:14:40] Caller 26:  
+[02:14:40] Caller 28:  
 And the doctor notified me that he had to give me more blood than usual.
 
 [02:14:46] Art Bell:  
 Yes.
 
-[02:14:47] Caller 26:  
+[02:14:47] Caller 28:  
 I came home and I felt like I was on top of the world, and I couldn't understand why. And I can't. I can't explain the feeling.
 
 [02:14:57] Art Bell:  
 It was the. It was the infusion.
 
-[02:15:00] Caller 26:  
+[02:15:00] Caller 28:  
 It was the transfusion, yeah. And
 
 [02:15:04] Art Bell:  
 But how did you?
 
-[02:15:05] Caller 26:  
+[02:15:05] Caller 28:  
 How did I know?
 
 [02:15:06] Art Bell:  
 Yeah, how did you? How did you make the jump from that feeling of well-being or wellness?
 
-[02:15:12] Caller 26:  
+[02:15:12] Caller 28:  
 Because I could have very well been addicted to the transfusion itself, and I feel that vampirism, while it's an adjective, that is really all it is. It might not be an accurate adjective of a medical condition.
 
 [02:15:29] Art Bell:  
 Well, what exactly is it for you?
 
-[02:15:33] Caller 26:  
+[02:15:33] Caller 28:  
 Okay, we were talking about the transfusion. The transfusion I had, and like that one fellow that called in and said it was addicting.
 
 [02:15:46] Art Bell:  
 Yeah,
 
-[02:15:47] Caller 26:  
+[02:15:47] Caller 28:  
 That's where I felt after I had the transfusion, like I was addicted to something because I felt so great. And when I mentioned it to my doctor when I
 
 [02:16:01] Art Bell:  
 Saw him,
 
-[02:16:02] Caller 26:  
+[02:16:02] Caller 28:  
 He got a very weird look in his face and did not want to stay in the same room with me. I was quite
 
 [02:16:08] Art Bell:  
 Young. I understand, but
 
-[02:16:11] Caller 26:  
+[02:16:11] Caller 28:  
 But then I realized I what I was driving for. I
 
 [02:16:15] Art Bell:  
 Mean, you actually you actually admitted this to your doctor.
 
-[02:16:18] Caller 26:  
+[02:16:18] Caller 28:  
 Well, I just told him that I felt great after the transfusion and I couldn't figure out why.
 
 [02:16:24] Art Bell:  
 Were you eyeing his neck at the time?
 
-[02:16:26] Caller 26:  
+[02:16:26] Caller 28:  
 No, no. What I think was in the back of my mind was to talk him into giving me another transfusion.
 
 [02:16:34] Art Bell:  
 Uh huh. A little RX.
 
-[02:16:36] Caller 26:  
+[02:16:36] Caller 28:  
 Yeah, and so he he became nervous. I didn't realize why, and he left the room.
 
 [02:16:42] Art Bell:  
 I understand.
 
-[02:16:43] Caller 26:  
+[02:16:43] Caller 28:  
 Well, okay. Now about three months later,
 
 [02:16:47] Art Bell:  
 Right?
 
-[02:16:49] Caller 26:  
+[02:16:49] Caller 28:  
 I went into convulsions, and I scared the holy heck out of my parents.
 
 [02:16:55] Art Bell:  
 How old were you then?
 
-[02:16:57] Caller 26:  
+[02:16:57] Caller 28:  
 I was in barely twenty, I think.
 
 [02:17:00] Art Bell:  
 Twenty.
 
-[02:17:01] Caller 26:  
+[02:17:01] Caller 28:  
 It was a long time ago, and so they called the doctor because they were there, you know, visiting me at my house.
 
 [02:17:10] Art Bell:  
 Yes.
 
-[02:17:11] Caller 26:  
+[02:17:11] Caller 28:  
 And when he came in, I. I heard him talking, and he says, " Well, she must have had a reaction to the transfusion," and so I accepted that. I thought, " Yeah, that's what's wrong with me." And so he gave me some pain pills. He had not had me on pain pills before, but he had to then.
 
 [02:17:33] Art Bell:  
 Right.
 
-[02:17:34] Caller 26:  
+[02:17:34] Caller 28:  
 And I got over it, but it took a long time. But I never quite felt as good as I did on the transfusion.
 
 [02:17:43] Art Bell:  
 So, did you ever go out and?
 
-[02:17:46] Caller 26:  
+[02:17:46] Caller 28:  
 Ah no no no uh huh.
 
 [02:17:49] Art Bell:  
 So you kicked the habit. I
 
-[02:17:50] Caller 26:  
+[02:17:50] Caller 28:  
 Ordered my steaks rare and noticed I felt somewhat better, you know, but not really like the transfusion. Okay, it still didn't dawn on me why. Because I talked.
 
 [02:18:04] Art Bell:  
 Well, what I'm asking you now is, in all that time to your present age, have you ever revisited the the same feeling that you had?
 
-[02:18:18] Caller 26:  
+[02:18:18] Caller 28:  
 I sometimes miss the feeling that I got with the transfusion. Yes, I, you know, began to slowly but surely realize. Well, that must be a vampire, and and it was not a blood mismatch like I had been talked into believing it was because I wouldn't have felt so great after I had it.
 
 [02:18:36] Art Bell:  
 But I mean, what I'm really asking is, haven't you ever wanted to go out and acquire some?
 
-[02:18:45] Caller 26:  
+[02:18:45] Caller 28:  
 You know I think that's a fetish. I, I now there might be different kinds of vampires.
 
 [02:18:53] Art Bell:  
 Well, now listen. All right. Well, listen. I've got to run, but I think that's right. I, I you say it's a fetish. All right. A guy called earlier, and I thought his explanation was quite good. He said you smoke cigarettes, right? I admitted it, of course. And he said you've got to have them, right? Can you go a day, two days? He said the compulsion, once you've given into it, is exactly like that. You've got to have it. And another fellow was is seemingly a totally immoral. All right, well that's it. There you have it. A bit of an exploration into the darkness. Indeed, the right hours to do that, huh? Okay, all the lines are open for whatever you want to do in the in the remaining time that we have this morning. And you know what the numbers are. So here we go. East of the Rockies, you are on the air. Hello.
 
-[02:20:03] Caller 27 (Adam):  
-Good morning, Artis. This is Adam calling from Illinois.
+[02:20:03] Caller 29 (Adam):  
+Good morning, Art. This is Adam calling from Illinois.
 
 [02:20:06] Art Bell:  
 Yes, Adam. How are you doing this morning?
 
-[02:20:08] Caller 27 (Adam):  
+[02:20:08] Caller 29 (Adam):  
 Fine.
 
 [02:20:08] Art Bell:  
 I'm just fine.
 
-[02:20:09] Caller 27 (Adam):  
+[02:20:09] Caller 29 (Adam):  
 Great. I'm otherwise known as Adam One on the undernet.
 
 [02:20:13] Art Bell:  
 Okay.
 
-[02:20:13] Caller 27 (Adam):  
-I called last night. I've got a few questions for you from the group here. I've been trying to call in on that. I'll try and make it quick. Okay. Do you know when Gordon Michael Skye will be on again?
+[02:20:13] Caller 29 (Adam):  
+I called last night. I've got a few questions for you from the group here. I've been trying to call in on that. I'll try and make it quick. Okay. Do you know when Gordon Michael Scallion will be on again?
 
 [02:20:24] Art Bell:  
 No, I don't. He will be on again. When? No, the answer is no. I don't know.
 
-[02:20:29] Caller 27 (Adam):  
-Okay. And secondly, you were talking months ago, Roy, about getting coast to coast on the short wave. Yes. What's the deal with that situation? Well, when when I go to
+[02:20:29] Caller 29 (Adam):  
+Okay. And secondly, you were talking months ago, Roy, about getting coast to coast on the short wave. Yes. What's the deal with that situation?
 
 [02:20:41] Art Bell:  
-Russia, I am going to be meeting with some people on that topic.
+Well, when when I go to Russia, I am going to be meeting with some people on that topic.
 
-[02:20:48] Caller 27 (Adam):  
+[02:20:48] Caller 29 (Adam):  
 Okay. Well, great. And lastly, I was-he was telling me to mention this. I was talking to a guy earlier on the channel. He said he's going to email this to you, this wave file. He claims it's an actual recording of Satan that was recorded by some guys that are satans at a church late one night about two months ago.
 
 [02:21:09] Art Bell:  
 All right.
 
-[02:21:10] Unknown Speaker 8:  
+[02:21:10] Caller 29 (Adam):  
 So.
 
-[02:21:10] Caller 27 (Adam):  
-All
-
 [02:21:10] Art Bell:  
-Right. I'll look forward to it. Okay. Thank you, Anifa. Yeah, you know me. If I get an actual recording of Satan, I will. I'll play it for you. I guess. God, that really would be weird. Remember the story about the hole they dug and the microphone they put down? God, that was chilling. Wildcard line, you're on the air. Good morning.
+All right. I'll look forward to it. Okay. Thank you, Anifa. Yeah, you know me. If I get an actual recording of Satan, I will. I'll play it for you. I guess. God, that really would be weird. Remember the story about the hole they dug and the microphone they put down? God, that was chilling. Wildcard line, you're on the air. Good morning.
 
-[02:21:36] Caller 28 (Glenn):  
+[02:21:36] Caller 30 (Glenn):  
 Hello, Art.
 
 [02:21:37] Art Bell:  
 Hello.
 
-[02:21:37] Caller 28 (Glenn):  
+[02:21:37] Caller 30 (Glenn):  
 Yeah, this is Glenn from Merced.
 
 [02:21:39] Art Bell:  
 Hello, Glenn.
 
-[02:21:40] Caller 28 (Glenn):  
+[02:21:40] Caller 30 (Glenn):  
 Two questions I want to ask you real quick. I've been trying to call you for a while.
 
 [02:21:43] Art Bell:  
 Yes, sir.
 
-[02:21:43] Caller 28 (Glenn):  
+[02:21:43] Caller 30 (Glenn):  
 You talk about downloading, you know, on the internet.
 
 [02:21:47] Art Bell:  
 Yes. Did you
 
-[02:21:49] Caller 28 (Glenn):  
+[02:21:49] Caller 30 (Glenn):  
 Say a twenty-eight eight is the best thing to use? The fourteen four is it quick enough to download it all?
 
 [02:21:54] Art Bell:  
 No, you can use fourteen four. There's still a lot of people out there with twelve hundred baud modems, that kind of thing. That's a no-no.
 
-[02:22:02] Caller 28 (Glenn):  
+[02:22:02] Caller 30 (Glenn):  
 Yeah, and just one other quick question. You know, with Clinton and the presidential pardons and all that stuff. What
 
 [02:22:10] Art Bell:  
 Presidential pardons?
 
-[02:22:11] Caller 28 (Glenn):  
+[02:22:11] Caller 30 (Glenn):  
 Well, you know, the executive pardon privilege from the
 
 [02:22:14] Art Bell:  
 President. Yes, I know what it is. Yeah.
 
-[02:22:16] Caller 28 (Glenn):  
+[02:22:16] Caller 30 (Glenn):  
 All these people in involved with Whitewater and all this stuff, Jim Guy Tucker, and all the people back in Arkansas.
 
 [02:22:23] Art Bell:  
 Yep.
 
-[02:22:23] Caller 28 (Glenn):  
+[02:22:23] Caller 30 (Glenn):  
 If they don't dump on him, will he be able to pardon them all and just kind of clear his name?
 
 [02:22:29] Art Bell:  
 Know what? After the election, it would not surprise. It's a very good question you're asking, and the answer would could be that after the election, with nothing to lose, or very little to lose, being at that point, you know, a lame duck. I suppose the president, if we can imagine that he is threatened by stories that might be told, could issue a pardon. It could happen. It would be politically very difficult, and it would be a high price to pay. And you could almost presume, just thinking about this in a linear fashion, that if such a pardon was issued, it would be a virtual admission of guilt. But could it be done? Yes, it could. West of the Rockies, you're on the air. Hi.
 
-[02:23:26] Caller 29 (Harv):  
+[02:23:26] Caller 31 (Harv):  
 Hi. My name is Harv. I'm from Morro Bay, California.
 
 [02:23:31] Art Bell:  
 Hello,
 
-[02:23:31] Caller 29 (Harv):  
+[02:23:31] Caller 31 (Harv):  
 Harv. I listen to you every night with my Sangean radio that I bought from Eddie Crane. It's a good one. It's wonder. It's wonderful.
 
 [02:23:39] Art Bell:  
 Yes.
 
-[02:23:40] Caller 29 (Harv):  
+[02:23:40] Caller 31 (Harv):  
 I just wanted to suggest that the crop circles are nothing more than Harp system test patterns.
 
 [02:23:52] Art Bell:  
 Well, it's as good a suggestion as any. Except for one thing.
 
-[02:23:57] Caller 29 (Harv):  
+[02:23:57] Caller 31 (Harv):  
 What?
 
 [02:23:58] Art Bell:  
 Harp has not been going on for the number of years that we have been seeing crop circles. How about that?
 
-[02:24:06] Caller 29 (Harv):  
+[02:24:06] Caller 31 (Harv):  
 Well, that's okay.
 
 [02:24:10] Art Bell:  
 You've
 
-[02:24:10] Caller 29 (Harv):  
+[02:24:10] Caller 31 (Harv):  
 Got me in a corner.
 
 [02:24:11] Art Bell:  
 Just a little monkey wrench there,
 
-[02:24:13] Caller 29 (Harv):  
+[02:24:13] Caller 31 (Harv):  
 But
 
 [02:24:14] Art Bell:  
@@ -2364,181 +2331,181 @@ It was a good thought, sir. Thank you.
 [02:24:41] Art Bell:  
 All right, back now to the telephones and let's see, wildcard line. You're on the air.
 
-[02:24:48] Caller 30 (Mark):  
+[02:24:48] Caller 32 (Mark):  
 Good morning, Art. Good
 
 [02:24:49] Art Bell:  
 Morning.
 
-[02:24:50] Caller 30 (Mark):  
+[02:24:50] Caller 32 (Mark):  
 This is Mark calling from Lenexa, Kansas.
 
 [02:24:53] Art Bell:  
 Hello, Mark.
 
-[02:24:54] Caller 30 (Mark):  
+[02:24:54] Caller 32 (Mark):  
 How are you?
 
 [02:24:54] Art Bell:  
 Fine.
 
-[02:24:55] Caller 30 (Mark):  
+[02:24:55] Caller 32 (Mark):  
 I am an independent voter. I voted Republican. I voted Independent, and I voted Democrat. And my question is, why Bob Dole? If Clinton is so bad, why don't the Republicans come up with a better answer than Bob Dole?
 
 [02:25:16] Art Bell:  
 That requires. I'm not really sure I have the answer to that.
 
-[02:25:20] Caller 30 (Mark):  
+[02:25:20] Caller 32 (Mark):  
 You you would think that they would they would find some flashy flashy young guy with
 
 [02:25:25] Art Bell:  
 Yeah yeah why do we have Bob Dole
 
-[02:25:27] Caller 30 (Mark):  
+[02:25:27] Caller 32 (Mark):  
 Outside of Washington that doesn't have the the Beltway influence, like Bob Dole has thirty five years in Congress.
 
 [02:25:35] Art Bell:  
 Yep.
 
-[02:25:36] Caller 30 (Mark):  
+[02:25:36] Caller 32 (Mark):  
 So that's my question.
 
 [02:25:38] Art Bell:  
 All right, I'll struggle with it. Thank you. Why Bob Dole? Because the Republican Party is a conservative party. The Republican Party is a a party of loyalty, and the Republican Party is being loyal to Bob Dole right now. Now look here. Don't don't ask me whether this is smart or not. I'm just giving you. I'm giving you an answer, one that you may not like, or a lot of people may not like. But in in a way, Bob Dole achieved the nomination by succession, almost by succession. That's my answer. He earned it. He was tenured into the position. That's one answer. Another is, it was a setup. In other words, because of the reasons I just stated with regard to the root beliefs and values of the Republican Party. His chief opponent was allowed to be Pat Buchanan, who was able to be painted as an extremist, fairly or unfairly. It was it was always going to be a fairly easy job to do that, and he was painted as the main opposition. He grabbed the core, radical part of the party, the Republican Party, and appealed to those people, and that gave him an early running start against Bob Dole. But all along, there could not have been, and I told you this, and I'm telling you again now, there could not have been another result. Bob Dole would beat Pat Buchanan, purity, no problem. I knew that all along. So it was a done deal. Bob Dole was and is the presumptive nominee. Indeed, is going to be. I would like to believe that the Republican Party could have what would amount to an insurrection, George Will's words, and there would be an open convention. Bob Dole would politely concede to someone else, but it's not going to happen. Bob Dole is going to be the nominee, and frankly, I'm glad that I'm going to be in Europe when it happens. I'm not looking forward to this convention. Bob Dole has made so many concessions on the way that I'm not sure what's left. You know about the keynote speaker, right? Even Pat Buchanan had a nice word or two to say about the keynote speaker. Bob Dole has changed his mind on the assault weapons business and so many things now that I have no idea what he is, except as I just explained. In in in a sense, he has simply risen through the ranks, kind of like a private who rarely can become a general. He has risen through the ranks, and the nomination is his by right. Now that may not be smart; it may not be a winning strategy, certainly. But you asked how it happened, why it happened, and that is my answer. Wildcard line, you're on the air.
 
-[02:29:39] Caller 31 (Bill):  
+[02:29:39] Caller 33 (Bill):  
 This is Van Parch Bell.
 
 [02:29:41] Art Bell:  
 Yep.
 
-[02:29:42] Caller 31 (Bill):  
+[02:29:42] Caller 33 (Bill):  
 Mr. Van Parch Bell, I got to tell you something. This is Bill in Sacramento.
 
 [02:29:46] Art Bell:  
 Hi, Bill.
 
-[02:29:47] Caller 31 (Bill):  
-I'm 71 years old. Did you ever hear of Sybil
+[02:29:47] Caller 33 (Bill):  
+I'm 71 years old. Did you ever hear of Sybil Leek?
 
 [02:29:49] Art Bell:  
-Leake? Ah, yes, that is a familiar name.
+Ah, yes, that is a familiar name.
 
-[02:29:54] Caller 31 (Bill):  
+[02:29:54] Caller 33 (Bill):  
 Yeah, she was an anthropologist, a social anthropologist.
 
 [02:29:56] Art Bell:  
 Yes.
 
-[02:29:57] Caller 31 (Bill):  
+[02:29:57] Caller 33 (Bill):  
 Huh. I went to visit her when she was living in Melbourne Beach, she's passed on now.
 
 [02:30:03] Art Bell:  
 Right,
 
-[02:30:04] Caller 31 (Bill):  
+[02:30:04] Caller 33 (Bill):  
 And I can't help making a very sarcastic joke and a comment because if anyone knows anything about vampires, it would be Sybil Leek, and I yes I do too because I was part of a Macumba cult in Brazil, which is a next step better than a voodoo.
 
 [02:30:27] Art Bell:  
 Really?
 
-[02:30:28] Caller 31 (Bill):  
+[02:30:28] Caller 33 (Bill):  
 Oh yeah. Oh yeah. I have photographs and tape recordings and.
 
 [02:30:32] Art Bell:  
 So what you're saying is all of this really is real. It's below the surface. The public doesn't know about it. They hear about it only at the edges or in movies, but it is real.
 
-[02:30:43] Caller 31 (Bill):  
+[02:30:43] Caller 33 (Bill):  
 It's weakness. It's a person. They prey upon people's weaknesses. As soon as I find out how weak you are and where your Achilles' heel is, I'm going to
 
 [02:30:57] Art Bell:  
 Prey on that. Is it like a battle of wills? Is that a way? Yeah,
 
-[02:31:02] Caller 31 (Bill):  
+[02:31:02] Caller 33 (Bill):  
 Yeah. When you're searching for something, when you're on a quest, you're searching for someone, and someone tantalizes you with some bait. You will follow that bait to satisfy your quest, thinking that you're going to be satisfied. Let me give you a joke. You listening? Are you ready? About the vampire bar?
 
 [02:31:24] Art Bell:  
 Yeah, let's hear it.
 
-[02:31:25] Caller 31 (Bill):  
+[02:31:25] Caller 33 (Bill):  
 Okay, the three vampires go to the vampire bar, and first vampire says, " Give me a glass of blood, and the bartender says, " The other one. What do you have? I want a glass of blood too." So the third vampire says, " Man, give me a glass of plasma." So the bartender says, " Just a minute now. You want two bloods and one blood light?"
 
 [02:31:47] Art Bell:  
 Oh, that's that's really not half bad. I was sure that was going to end up with a Bloody Mary, but it didn't. West of the Rockies, you're on the air. Hello.
 
-[02:32:01] Caller 32:  
+[02:32:01] Caller 34:  
 Whoa, it's been a long time, man.
 
 [02:32:02] Art Bell:  
 How you doing?
 
-[02:32:03] Caller 32:  
+[02:32:03] Caller 34:  
 I have a suggestion for you.
 
 [02:32:05] Art Bell:  
 Do you?
 
-[02:32:05] Caller 32:  
+[02:32:05] Caller 34:  
 Okay, you remember how you were talking? You're advertising for the Sangean radio.
 
 [02:32:09] Art Bell:  
 Yes.
 
-[02:32:09] Caller 32:  
+[02:32:09] Caller 34:  
 I'm from Carson Stockton, California, by the way.
 
 [02:32:11] Art Bell:  
 Yes, sir.
 
-[02:32:12] Caller 32:  
+[02:32:12] Caller 34:  
 But anyway, you said you couldn't do it. Do it legally, you know. Rebroadcast anything?
 
 [02:32:18] Art Bell:  
 That's
 
-[02:32:18] Caller 32:  
+[02:32:18] Caller 34:  
 Right. Anyway, I was thinking about buying one of those Vtech phones, right?
 
 [02:32:23] Art Bell:  
 Yes.
 
-[02:32:23] Caller 32:  
+[02:32:23] Caller 34:  
 And so I was wondering if, like, you could do that, you know?
 
 [02:32:26] Art Bell:  
 I have done that.
 
-[02:32:28] Caller 32:  
+[02:32:28] Caller 34:  
 Oh, really?
 
 [02:32:28] Art Bell:  
 Oh, yeah, several times. One night, I put myself on the air. I took the telephone and I walked all over my property outside. Oh man, I missed that one. Yeah, I did.
 
-[02:32:39] Caller 32:  
+[02:32:39] Caller 34:  
 Because we just got you in Stockton recently,
 
 [02:32:40] Art Bell:  
 So. Uh huh. Yes, I did, and it was a blast. I wanted to demo the phone. Maybe I'll do that again for you one of these days. How would that be?
 
-[02:32:49] Caller 32:  
+[02:32:49] Caller 34:  
 Yeah, that'd be cool.
 
 [02:32:50] Art Bell:  
 All right, done deal.
 
-[02:32:51] Caller 32:  
+[02:32:51] Caller 34:  
 I have a, I have an idea for president and vice president.
 
 [02:32:54] Art Bell:  
 You'll have to hold on.
 
-[02:32:55] Caller 32:  
+[02:32:55] Caller 34:  
 No, no, no, real quick.
 
 [02:32:56] Art Bell:  
 Oh yeah, who then?
 
-[02:32:57] Caller 32:  
+[02:32:57] Caller 34:  
 Beavis and Butthead.
 
 [02:32:59] Art Bell:  
@@ -2547,172 +2514,169 @@ Okay, well that qualifies you for half the ticket.
 [02:34:20] Art Bell:  
 Well, I just checked. It's about 3:35 in the morning here on the West Coast. Temperature outside right now here in the desert about seventy-six degrees. Really is the nicest time of day, you know. Here's some news, not so good. After Robert Downey Jr. is under arrest this morning, after sheriff's deputies found him passed out inside a Malibu home, authorities say Downey has been booked for investigation of trespassing and being under the influence of a controlled substance. Last night's arrest came only hours after authorities filed charges against the 31-year-old actor for alleged drug possession, driving under the influence, and having a concealed weapon in a vehicle. Those charges stem from a June 23rd traffic stop in Malibu. The most recent incident occurring at about 9:30 p.m. That's last night now, when the sheriff's station received a call about a possibly intoxicated, suspicious person inside a home in Malibu. He's presently in the hospital and will be charged and released, apparently when he is stabilized. So that's the latest news there. First-time caller line, you're on the air.
 
-[02:35:48] Caller 33:  
+[02:35:48] Caller 35:  
 Hi. Hi, Art. Good morning. How are you this morning?
 
 [02:35:51] Art Bell:  
 I'm fine.
 
-[02:35:52] Caller 33:  
+[02:35:52] Caller 35:  
 Good. Do you know the the night that you had Robert Morning Sky on?
 
 [02:35:58] Art Bell:  
 Yes.
 
-[02:35:58] Caller 33:  
+[02:35:58] Caller 35:  
 Well, our caller called in, and they started talking about Josephus. Do you remember that?
 
 [02:36:05] Art Bell:  
 Yes, I do.
 
-[02:36:05] Caller 33:  
+[02:36:05] Caller 35:  
 Well, they said that he only had one had only written one paragraph about Jesus, but the
 
 [02:36:11] Art Bell:  
 That's right.
 
-[02:36:11] Caller 33:  
+[02:36:11] Caller 35:  
 But I have like five paragraphs in front of me, and and quite long paragraphs about what they had written about Jesus, and I felt like Jesus should get equal time after what they had to say, and it's all the things that we know about already about Jesus. But there was one last paragraph that had to do about what Jesus. I mean, Josephus. Josephus wrote about the rending of the veil at the time of the resurrection. And I was wondering, do you think I could just read it real quick to you?
 
 [02:36:45] Art Bell:  
 No, I don't allow people.
 
-[02:36:46] Caller 33:  
+[02:36:46] Caller 35:  
 Oh, that's what I thought I heard you say. Well, anyways, it talks about it, and it's really wonderful the way he does talk about Jesus. And at the end, he does say. Moreover, it stated that how could he have been stolen away because guards were posted at his tomb, and there were thirty Romans and one thousand Jews. And I had read that many times before too.
 
 [02:37:09] Art Bell:  
 All right. Well, I thank you for that. No, we don't allow reading on the air, of scripture or really anything else. Actually, any reading on the air at all because it just doesn't work out. It just doesn't work out. So that's been one of the rules: no reading, no poetry. especially no singing. Oh boy, I've heard some horrible shows where people sing. I won't go into it. West of the Rockies, you're on the air. Hello.
 
-[02:37:43] Caller 34 (Italian Stallion):  
+[02:37:43] Caller 36 (Italian Stallion):  
 Hey, the Italian Stallion in Portland, Oregon.
 
 [02:37:45] Art Bell:  
 Top of the morning.
 
-[02:37:47] Caller 34 (Italian Stallion):  
+[02:37:47] Caller 36 (Italian Stallion):  
 How you doing, Art?
 
 [02:37:47] Art Bell:  
 Just fine.
 
-[02:37:48] Caller 34 (Italian Stallion):  
+[02:37:48] Caller 36 (Italian Stallion):  
 Hey, you know, speaking of Linda Muldaur, I had her husband, Geoff Muldaur.
 
 [02:37:54] Art Bell:  
 That's Maria Muldaur.
 
-[02:37:55] Unknown Speaker 9:  
-Or
-
-[02:37:55] Caller 34 (Italian Stallion):  
-Maria, but Geoff Muldaur. That's her. I don't know if she's still with him, but he packed my club when he came down here in Portland.
+[02:37:55] Caller 36 (Italian Stallion):  
+Or Maria, but Geoff Muldaur. That's her. I don't know if she's still with him, but he packed my club when he came down here in Portland.
 
 [02:38:02] Art Bell:  
 Oh,
 
-[02:38:03] Caller 34 (Italian Stallion):  
+[02:38:03] Caller 36 (Italian Stallion):  
 He's really talented himself, too. I see. A lot of Portlanders really enjoyed him when he was here. Anyway, I wanted to mention another thing. I've never heard you talk about much about winter circles. I don't know much about that. I know you had a crop circle.
 
 [02:38:20] Art Bell:  
 No, I definitely have asked about that. Winter circles, whether you want to talk about the snow, or excuse me, or you want to talk about just in the dirt, both have occurred.
 
-[02:38:30] Caller 34 (Italian Stallion):  
+[02:38:30] Caller 36 (Italian Stallion):  
 Yeah, like I've heard on this program where the winter circles occurred on like on a pond, on like a lake or some. Now that would be kind of hard to do on a lake or a pond, wouldn't it? Or
 
 [02:38:41] Art Bell:  
 Not? Not if it's frozen, and not if it's heated. Thank you. Yes, we've. That's been one of my areas of inquiry with Linda Moulton Howe. Once again, no matter what else you do or don't do, if you have a computer, if you can get to the net, go to my web page and get a copy of the Stonehenge crop circle. It is one of the most amazing things you've ever seen. Period. So you've got to get up there. My web page is `www.artbell.com`. You take a look at that and contemplate what you see in the scale of it. East of the Rockies, you're on the air.
 
-[02:39:25] Caller 35:  
+[02:39:25] Caller 37:  
 Art.
 
 [02:39:26] Art Bell:  
 Yes.
 
-[02:39:26] Caller 35:  
+[02:39:26] Caller 37:  
 Art, I can't believe it. This is the first time I've ever called and I got right through.
 
 [02:39:30] Art Bell:  
 Well, that is going to happen.
 
-[02:39:32] Caller 35:  
+[02:39:32] Caller 37:  
 I'm really enjoying your program.
 
 [02:39:34] Art Bell:  
 Thank you. Where are you?
 
-[02:39:35] Caller 35:  
+[02:39:35] Caller 37:  
 I'm in Canton, Ohio, just outside of Canton, Ohio.
 
 [02:39:38] Art Bell:  
 All right.
 
-[02:39:39] Caller 35:  
+[02:39:39] Caller 37:  
 And I've been a listener for about the last year or four months, and I enjoy all the programs, but I have a question for you. You broach virtually every subject openly, but every time somebody brings up something about Freemasonry, you cut it off. I'm not bringing it up, other than to ask why you do that.
 
 [02:40:01] Art Bell:  
 I can't answer that.
 
-[02:40:04] Caller 35:  
+[02:40:04] Caller 37:  
 Oh, okay. Well, I really enjoy your program, all the program.
 
 [02:40:10] Art Bell:  
 What would you say if I were to tell you you're speaking with a 99th degree Freemason?
 
-[02:40:18] Caller 35:  
+[02:40:18] Caller 37:  
 I know nothing about Freemasonry. My dad was a Mason, and he.
 
 [02:40:24] Art Bell:  
 I see. It's proof right there. I mean, you were the son of a Freemason, right? And you know nothing about it.
 
-[02:40:29] Caller 35:  
+[02:40:29] Caller 37:  
 Yeah.
 
 [02:40:29] Art Bell:  
 Does that tell you why I don't talk about it?
 
-[02:40:33] Caller 35:  
+[02:40:33] Caller 37:  
 I see. Okay, I do know that it's a that it's a relatively secret society.
 
 [02:40:37] Art Bell:  
 Relatively, they train CIA people. Aha! Got to run, sir. Thank you.
 
-[02:40:45] Caller 35:  
+[02:40:45] Caller 37:  
 Thank you.
 
 [02:40:45] Art Bell:  
 See you later. And it was great fun telling you absolutely nothing. West of the Rockies, you're on the air. Going once, going twice, gone. First time caller line, you're on the air.
 
-[02:40:57] Caller 36 (Mike):  
+[02:40:57] Caller 38 (Mike):  
 Hello, Art. This Mike in Spokane.
 
 [02:41:00] Art Bell:  
 Hi, Mike.
 
-[02:41:01] Caller 36 (Mike):  
+[02:41:01] Caller 38 (Mike):  
 These last couple of nights, boy, between the temple knights and vampires and everything, I'm really not sure where things are going to go anymore. I'm not sure how many more subjects you have left to discover.
 
 [02:41:14] Art Bell:  
 What fun would it be if we talked about the same crap every night? That's true. I mean, you want to spend five hours talking about Bob Dole not winning against Bill Clinton?
 
-[02:41:23] Caller 36 (Mike):  
+[02:41:23] Caller 38 (Mike):  
 No, no, no. But there is one thing I wanted to mention to you about Dole and Clinton.
 
 [02:41:27] Art Bell:  
 Yeah.
 
-[02:41:28] Caller 36 (Mike):  
+[02:41:28] Caller 38 (Mike):  
 I haven't heard anybody mention. I wonder if we should be so much looking at those two as we should the vice presidents in this next race.
 
 [02:41:34] Art Bell:  
 Why? What difference? What difference? Look, other than the vice president declaring a pale, sick-looking Yeltsin to be healthy, what have you seen our vice president do lately?
 
-[02:41:47] Caller 36 (Mike):  
+[02:41:47] Caller 38 (Mike):  
 Exactly, and that's what I'm looking at. Well, so what?
 
 [02:41:51] Art Bell:  
 So then, what possible difference does it make who he picks?
 
-[02:41:56] Caller 36 (Mike):  
+[02:41:56] Caller 38 (Mike):  
 Well, that's true. Yeah, but I just kind of thought that might be something people might look at with the age of Gore, and I don't think Clinton will be around that long after if he does win.
 
 [02:42:06] Art Bell:  
@@ -2721,70 +2685,67 @@ Would you vote or not vote for Clinton based on anything that that Mister Two by
 [02:44:25] Art Bell:  
 Wildcard line, you're on the air.
 
-[02:44:27] Caller 37:  
+[02:44:27] Caller 39:  
 Hi, Art. How are you?
 
 [02:44:29] Art Bell:  
 Okay.
 
-[02:44:29] Caller 37:  
+[02:44:29] Caller 39:  
 I'm wondering if you're up for a little constructive criticism here.
 
 [02:44:34] Art Bell:  
 Anytime.
 
-[02:44:35] Caller 37:  
+[02:44:35] Caller 39:  
 Okay. I'm really going to try to help you here, Art.
 
 [02:44:40] Art Bell:  
 I need help, sir.
 
-[02:44:41] Caller 37:  
+[02:44:41] Caller 39:  
 Okay. Number one,
 
 [02:44:42] Art Bell:  
 Help me.
 
-[02:44:42] Caller 37:  
+[02:44:42] Caller 39:  
 Number one, the demographic of your audience tends to appeal to mass America, judging by your advertisers, and you. Essentially, what I want to try to do is help help take you to the next level.
 
 [02:44:55] Art Bell:  
 Oh, take me to the next level.
 
-[02:44:56] Caller 37:  
+[02:44:56] Caller 39:  
 With
 
-[02:44:57] Caller 37:  
+[02:44:57] Caller 39:  
 Twentieth Century
 
-[02:44:58] Caller 37:  
+[02:44:58] Caller 39:  
 Fox, friend.
 
 [02:44:58] Art Bell:  
-Tell me how to be successful. Wait a minute! Wait a minute! Wait a minute! Twentieth Century Fox. I don't want a thing to do with them. I hate TV. I don't want the movies. I don't want anything like that. I like radio. I don't. I don't want to go to the next level. Well, depending on the offer, my friend. Anyway, as a matter of fact, did you know that Rush Limbaugh's TV shows? I don't. I don't care about Rush
+Tell me how to be successful. Wait a minute! Wait a minute! Wait a minute! Twentieth Century Fox. I don't want a thing to do with them. I hate TV. I don't want the movies. I don't want anything like that. I like radio. I don't. I don't want to go to the next level. Well, depending on the offer, my friend. Anyway, as a matter of fact, did you know that Rush Limbaugh's TV shows? I don't. I don't care about Rush Limbaugh.
 
-[02:45:16] Unknown Speaker 10:  
-Limbaugh.
-
-[02:45:17] Caller 37:  
+[02:45:17] Caller 39:  
 By the way, that's one. One. One thing you should do is concentrate on the topic at hand. The politics are irrelevant at this stage in the game. You should just forget about that.
 
 [02:45:24] Art Bell:  
 I have.
 
-[02:45:24] Unknown Speaker 10:  
+[02:45:24] Unknown Speaker 2:  
 And
 
-[02:45:25] Unknown Speaker 11:  
+[02:45:25] Unknown Speaker 3:  
 And
 
 [02:45:25] Art Bell:  
 Concentrate on. If you're a listener, on the unknown.
 
-[02:45:28] Caller 37:  
+[02:45:28] Caller 39:  
 Well, if you're a listener, you know that. Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one, word of mouth. Okay, number one, this this vampire stuff. A lot of this stuff. I'm sure you're a smart enough guy to understand that all of these people are full of crap. I don't understand that at all. Well, okay then. You you must
 
-[02:45:56] Caller 37:  
+[02:45:56] Caller 39:  
 You must be able to understand patterns in people's voice and actions. For instance, look at the you
 
 [02:46:01] Art Bell:  
@@ -2792,220 +2753,220 @@ You can understand that. In other words, that's well, it all depends. I mean, yo
 
 In other words, that's your opinion, and that's fine. You can have yours. Don't tell me what mine must be.
 
-[02:46:12] Caller 37:  
+[02:46:12] Caller 39:  
 No, I'm not telling you what your opinion must be. But you also have to understand that more
 
-[02:46:17] Caller 37:  
+[02:46:17] Caller 39:  
 Intelligent human beings are able to pick up easier able to assemble patterns from other people and other and other observations they make.
 
 [02:46:26] Art Bell:  
 All right.
 
-[02:46:26] Caller 37:  
+[02:46:26] Caller 39:  
 Therefore, they can easily detect lies and truths.
 
 [02:46:29] Art Bell:  
 Okay.
 
-[02:46:30] Caller 37:  
+[02:46:30] Caller 39:  
 Now, and also, you must understand, and I'm sure you do, from interviewing a lot of the doctors and PhD level people you you talk to.
 
 [02:46:37] Art Bell:  
 Yes.
 
-[02:46:38] Caller 37:  
+[02:46:38] Caller 39:  
 These people in dealing with theoretical physics and stuff like that can automatically look at certain a certain group of people and say, " Well, these people are full of crap," because it's simply.
 
 [02:46:47] Art Bell:  
 But that doesn't mean it's so. That doesn't mean it's so. Thanks for the call, but look, you know, the PhDs don't know everything. The degree'd people don't know everything, and and I have no idea what in the world makes you think that four or eight or twelve years of formal education gives one The wisdom to declare that whatever else they hear is a bunch of crap-that is the kind of elitist BS that keeps a lot of eyes closed out there. Now, no, I have no way of knowing how many of these people were serious. Some of them sounded very serious. And half of what I did, I did for entertainment. Half of what I did, I did seriously. So, no, thank you. I don't want to go to the next 20th Century Fox level, which is what you were apparently dangling in front of me and telling me if I just do it your way, I'll end up at-I don't want to end up at 20th Century Fox. I don't want to be on TV. If I want to do any of that, I'd have already done a long time ago. I'm doing. You see, I know that I'm doing what I was meant to do, what I love doing. This, I don't want to do anything else. I do not wish to be part of the Peter Principle, which absolutely assures somebody will eventually, given enough a blind ambition, rise past their level of competence. No, I don't want to do that. So, I very much enjoy what I'm doing, and I think it is very presumptuous and elitist of you to suggest that why anybody with enough formal education would declare these people full of crap. That sort of myopic thinking is what gets us in trouble. Wildcard line, you're on the air.
 
-[02:48:55] Caller 38 (Dave Pinhead):  
+[02:48:55] Caller 40 (Dave Pinhead):  
 Yeah, hi, Art. This is Dave Pinhead in Sacramento.
 
 [02:48:59] Art Bell:  
 Pinhead?
 
-[02:49:00] Caller 38 (Dave Pinhead):  
+[02:49:00] Caller 40 (Dave Pinhead):  
 Yeah, I've called you before. I guess you probably don't remember.
 
 [02:49:02] Art Bell:  
 Well, not not yet, but.
 
-[02:49:05] Caller 38 (Dave Pinhead):  
+[02:49:05] Caller 40 (Dave Pinhead):  
 Well, anyhow, I'm glad you kind of caught up. The flew by on the Mason thing and Knights Templar with the with that guest you had on Friday, I believe.
 
 [02:49:15] Art Bell:  
 Yes.
 
-[02:49:16] Caller 38 (Dave Pinhead):  
+[02:49:16] Caller 40 (Dave Pinhead):  
 Have you got a chance to get a copy of that book, Holy Blood, Holy Grail?
 
 [02:49:19] Art Bell:  
 No, not yet.
 
-[02:49:21] Caller 38 (Dave Pinhead):  
+[02:49:21] Caller 40 (Dave Pinhead):  
 It's about 13 years old. I'm surprised you haven't heard anything about any of that stuff. Anyhow, I thought that you'd be probably cutting out that joke about the 99th degree Mason that you've been working on.
 
 [02:49:34] Art Bell:  
 Who told you it was a joke? I know it's a joke. Okay. It doesn't go up
 
-[02:49:38] Caller 38 (Dave Pinhead):  
+[02:49:38] Caller 40 (Dave Pinhead):  
 To that.
 
 [02:49:39] Art Bell:  
 You're right, sir. Both on both my right side. You're correct. You're correct, sir. It doesn't go up that high. It's a. It is a joke. I admit it is a joke.
 
-[02:49:49] Caller 38 (Dave Pinhead):  
+[02:49:49] Caller 40 (Dave Pinhead):  
 Okay.
 
 [02:49:57] Art Bell:  
 Anything else, sir?
 
-[02:49:59] Caller 38 (Dave Pinhead):  
+[02:49:59] Caller 40 (Dave Pinhead):  
 Well, that's about it. I just thought you'd kind of stop doing
 
 [02:50:01] Art Bell:  
 That, maybe. Oh yes, I admit it. It's a joke, sir. Okay. Got to go. Okay, thanks. West of the Rockies, you're on the air alone.
 
-[02:50:12] Caller 39 (Phil):  
+[02:50:12] Caller 41 (Phil):  
 You know, Phil in Downey, California.
 
 [02:50:14] Art Bell:  
-Yes, Phil. I
+Yes, Phil.
 
-[02:50:15] Caller 39 (Phil):  
-Was trying to figure out this pyramid thing, and a thought occurred to me of like an ant hill. Why couldn't like a hundred thousand slaves carry up two fixed in position molds that were already set? You know, a hundred thousand slaves pouring concrete mixture into the molds, let layer number one dry, and then put some more molds on top of the first layer, and so on, clear on up up to the top. Instead of you know dragging one hundred ton slabs along, you know, like the movies show it to be, I was thinking. Well, I
+[02:50:15] Caller 41 (Phil):  
+I was trying to figure out this pyramid thing, and a thought occurred to me of like an ant hill. Why couldn't like a hundred thousand slaves carry up two fixed in position molds that were already set? You know, a hundred thousand slaves pouring concrete mixture into the molds, let layer number one dry, and then put some more molds on top of the first layer, and so on, clear on up up to the top. Instead of you know dragging one hundred ton slabs along, you know, like the movies show it to be, I was thinking.
 
 [02:50:54] Art Bell:  
-Believe that these are cut and carved stones, sir, not poured.
+Well, I believe that these are cut and carved stones, sir, not poured.
 
-[02:51:00] Caller 39 (Phil):  
+[02:51:00] Caller 41 (Phil):  
 They're
 
 [02:51:00] Art Bell:  
 They're
 
-[02:51:00] Caller 39 (Phil):  
+[02:51:00] Caller 41 (Phil):  
 Positive about that,
 
 [02:51:02] Art Bell:  
 Right?
 
-[02:51:02] Caller 39 (Phil):  
+[02:51:02] Caller 41 (Phil):  
 I think they are. Yeah. Also, I had a kind of a problem with his head, the bearded head, Mister Morning Sky had on the show. Bearded
 
 [02:51:13] Art Bell:  
 Head. Yes.
 
-[02:51:14] Caller 39 (Phil):  
+[02:51:14] Caller 41 (Phil):  
 If if it's Mary Magdalene, supposed to be her head, represents her head. What he said, yeah. I I don't quite follow the beard.
 
 [02:51:23] Art Bell:  
 Well, it's a good point and one that I am not prepared to discuss at the moment. or don't dare. I look, there's a lot of things he said I wouldn't dare discuss. I wouldn't dare say, and I don't. I dare say I don't believe. All right, but I aired it, as I air many things. This program is designed to be an open forum, and sometimes it's one thing, sometimes it's another, many different things on many different nights. If you've not learned that yet, art, what a show! There are some incredibly creative people out there. I don't envy your job on nights like this. Well, I do. It's when I have fun. One parting line. Sounds like your wife is also a night owl, as you are. I also love the night, but I know I'm not a vampire. That's for sure. Anyway, I envy you and wish my wife loved the night also. Signed, not a vampire, just another old person suffering from a severe lack of melatonin. Well, glad to have you along. Whatever the case is, sir. West of the Rockies, you're on the air. Yeah, yeah, Art. Yeah, yeah, sir.
 
-[02:52:38] Caller 40:  
+[02:52:38] Caller 42:  
 California, one of the states being used as a guinea pig right now. No. In the plans of the now, the Clinton and Gore support this highly. Now the plans. Wait,
 
 [02:52:47] Art Bell:  
 Wait, wait. What guinea pig for what?
 
-[02:52:49] Caller 40:  
+[02:52:49] Caller 42:  
 A new auto test.
 
 [02:52:52] Art Bell:  
 Oh yes.
 
-[02:52:52] Caller 40:  
+[02:52:52] Caller 42:  
 It's connected to with this formulated gas, which has caused some car fires. Actually, the gas mileage has does go up if you contact Channel Seven News. You'll find out about that.
 
 [02:53:05] Art Bell:  
 I know all about it.
 
-[02:53:07] Caller 40:  
+[02:53:07] Caller 42:  
 Okay, here's the other thing, though. They have plans for motorbikes, motorcycles, cars over four years old.
 
 [02:53:13] Art Bell:  
 Yep.
 
-[02:53:14] Caller 40:  
+[02:53:14] Caller 42:  
 They declare it as growth.
 
 [02:53:15] Art Bell:  
 You want to grow, sir, sir.
 
-[02:53:17] Caller 40:  
+[02:53:17] Caller 42:  
 Yeah.
 
 [02:53:17] Art Bell:  
 You want to make a really good friend.
 
-[02:53:19] Caller 40:  
+[02:53:19] Caller 42:  
 Yes.
 
 [02:53:20] Art Bell:  
 Okay. You call up. You call Bill Wattenburg this next weekend and tell him you love the EPA and you think the EPA is the only thing that can possibly save America. Do not, however, tell him I told you to call. Wildcard line, you're on the air. Hello.
 
-[02:53:41] Caller 41:  
+[02:53:41] Caller 43:  
 Hi. Yeah. You're right about the the pyramid. They said that they did not pour molds or anything.
 
 [02:53:47] Art Bell:  
 That's
 
-[02:53:47] Caller 41:  
+[02:53:47] Caller 43:  
 Right. And about the head and the beard. they said that the word beard derived from something meaning head, and they mistook it for head.
 
 [02:53:53] Art Bell:  
 Ah, good, good. Because I would, I would, you know, I wouldn't touch that one with a ten foot pole.
 
-[02:53:59] Caller 41:  
+[02:53:59] Caller 43:  
 And finally, do an ad on your show, and you mention an Asian lecturer by the name of Deepak Chopra. Yes, and you pronounce it Deepak Chopra.
 
 [02:54:09] Art Bell:  
 I think I do. Yes,
 
-[02:54:10] Caller 41:  
+[02:54:10] Caller 43:  
 And we should rename him Deepak Chupacabra.
 
 [02:54:17] Art Bell:  
 Ah, Chupas in Nashville. Have you heard? Yeah. Yeah, Chupas in Nashville. All right, first-time caller line. You're on the air. Hello.
 
-[02:54:26] Caller 42:  
+[02:54:26] Caller 44:  
 Hi.
 
 [02:54:27] Art Bell:  
 Hi.
 
-[02:54:27] Caller 42:  
+[02:54:27] Caller 44:  
 Art.
 
 [02:54:28] Art Bell:  
 Yes.
 
-[02:54:28] Caller 42:  
+[02:54:28] Caller 44:  
 Hi. This. I had one question. You mentioned the other night that Scallion was going to be on CNBC.
 
 [02:54:35] Art Bell:  
 That's right. Yes. What
 
-[02:54:35] Caller 42:  
+[02:54:35] Caller 44:  
 Happened?
 
 [02:54:37] Art Bell:  
 I guess he was on.
 
-[02:54:38] Caller 42:  
+[02:54:38] Caller 44:  
 Okay. Did you hear anything about what he said? I have about ten people that are trying to find out what happened.
 
 [02:54:43] Art Bell:  
 No, I'm.
 
-[02:54:44] Caller 42:  
+[02:54:44] Caller 44:  
 Because we couldn't it.
 
 [02:54:45] Art Bell:  
 No, I'm sorry. I have not heard, and I did not see it myself.
 
-[02:54:50] Caller 42:  
+[02:54:50] Caller 44:  
 Well, listen. I enjoyed all your shows tonight. Was a bit creepy, but I guess you have to take the good with the bad. I I really appreciate all the callers that come in with some really interesting, intelligent things that aren't on speed.
 
 [02:55:02] Art Bell:  
