@@ -1410,7 +1410,7 @@ Well, happened today, I'm sure the president would claim that we've met a new ci
 [01:38:20] David Darling:  
 Exactly. Yeah, it would be manipulated somehow. You betcha. Absolutely. And of course, with it being election year, that's exactly how the public would. Yeah,
 
-[01:38:33] Unknown Speaker 2:  
+[01:38:33] Art Bell:  
 That's right.
 
 [01:38:34] David Darling:  
@@ -1589,7 +1589,7 @@ What do you think about that?
 [01:51:34] David Darling:  
 Well, we've only got ourselves to go off, really. But if you look at us, you know, we're the products of four billion years of live and let die evolution, right?
 
-[01:51:43] Unknown Speaker 3:  
+[01:51:43] Unknown Speaker 2:  
 Oh,
 
 [01:51:43] David Darling:  
@@ -2044,7 +2044,7 @@ Exactly. You know, and is looking at those with a scientific eye and saying, fir
 [02:23:10] Art Bell:  
 That's right, or a modern man. It would be. Yeah,
 
-[02:23:12] Unknown Speaker 4:  
+[02:23:12] Unknown Speaker 3:  
 Yeah.
 
 [02:23:12] David Darling:  
