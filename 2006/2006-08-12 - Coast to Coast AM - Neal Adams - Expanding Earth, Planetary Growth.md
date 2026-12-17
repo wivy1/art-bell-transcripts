@@ -917,7 +917,7 @@ Neal. And I wish you a lot. I wish you a lot of luck. I hope that you're working
 Right.
 
 [02:09:44] Caller 9:  
-And of course, we know Ages in Chaos, etc. So I want to know, and I listen over the air because I can hear much better. But I want to know where and what you think of his work, and where his work factors in, in addition to people like Michael Cremo and his Forbidden Archaeology, David Hatcher Childress, and I'll continue to listen. I'm enjoying the show. Thank you.
+And of course, we know Ages in Chaos, etc. So I want to know, and I listen over the air because I can hear much better. But I want to know where and what you think of his work, and where his work factors in, in addition to people like Michael Cremo and his *Forbidden Archeology*, David Hatcher Childress, and I'll continue to listen. I'm enjoying the show. Thank you.
 
 [02:10:07] Art Bell:  
 Okay. All right. Thank you very much. All right. The genesis of all this.
