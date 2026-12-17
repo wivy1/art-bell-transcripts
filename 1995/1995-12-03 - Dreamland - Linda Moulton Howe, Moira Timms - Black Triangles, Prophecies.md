@@ -853,7 +853,7 @@ Oh no! I was just wondering if you would ask Gordon Michael or Edgar Cayce, were
 [01:24:57] Moira Timms:  
 Well, because the point on the planet that is exactly opposite turns out to be the Fiji Basin in the Southwest Pacific.
 
-[01:25:06] Unknown Speaker 5:  
+[01:25:06] Moira Timms:  
 You see, oh yeah, I do.
 
 [01:25:09] Moira Timms:  
