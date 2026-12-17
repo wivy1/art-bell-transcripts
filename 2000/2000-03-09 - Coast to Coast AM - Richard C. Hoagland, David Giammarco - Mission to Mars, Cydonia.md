@@ -5,7 +5,7 @@
 **Topics:** Mission to Mars, Cydonia  
 
 [00:00:00] Art Bell:  
-Richard C. Hoagland, Richard, who was a one-time advisor to NASA to Walter Cronkite during the really exciting space years, won the Anschutz Science Award. He's onto this thing about Mission to Mars, the $120 million movie that is going to be released tomorrow that we've been discussing, and I've had so much input, and so has Richard. There is a raging, raging controversy about what's going on with this movie. Now, I, I have some of my own thoughts on the matter after receiving a lot of messages from those of you who have seen the movie already, but we'll get to that after a while. Let me first, destroy all the bandwidth of my website. We have the trailer. We have the audio of the trailer. Thanks to David Giammarco, who you're going, you will hear shortly. If you go to my website and you scroll down to tonight's guests, Richard Hoagland and David Giammarco, before Georgia Durante later, you will see under related information. Just click on Mission to Mars trailer, and by God, there it is. A NASA cover up for 25 years. You can listen to the actual trailer itself. I almost didn't believe it was real until I heard it for myself about 10 minutes ago. we've got it on the website right now. Don't believe me? Go listen to it. So, from the mountains of New Mexico, here is Richard C. Hoagland.
+Richard C. Hoagland, Richard, who was a one-time advisor to NASA to Walter Cronkite during the really exciting space years, won the Angstrom Science Award. He's onto this thing about Mission to Mars, the $120 million movie that is going to be released tomorrow that we've been discussing, and I've had so much input, and so has Richard. There is a raging, raging controversy about what's going on with this movie. Now, I, I have some of my own thoughts on the matter after receiving a lot of messages from those of you who have seen the movie already, but we'll get to that after a while. Let me first, destroy all the bandwidth of my website. We have the trailer. We have the audio of the trailer. Thanks to David Giammarco, who you're going, you will hear shortly. If you go to my website and you scroll down to tonight's guests, Richard Hoagland and David Giammarco, before Georgia Durante later, you will see under related information. Just click on Mission to Mars trailer, and by God, there it is. A NASA cover up for 25 years. You can listen to the actual trailer itself. I almost didn't believe it was real until I heard it for myself about 10 minutes ago. we've got it on the website right now. Don't believe me? Go listen to it. So, from the mountains of New Mexico, here is Richard C. Hoagland.
 
 [00:01:42] Richard C. Hoagland:  
 Good evening, Art.
@@ -20,7 +20,7 @@ Well, we've been at this what twenty some years, looking at the possibilities th
 Yeah, you wrote the book, Mission … The Monuments of Mars.
 
 [00:02:07] Richard C. Hoagland:  
-City on the Edge of Forever. Yeah. A few years ago, like four or five years ago, a bunch of guys at Disney apparently got together and said, " let's make a Mars picture." Spurred on in part, and their deliberations went forward by the enormous success of the Pathfinder mission and the hundred plus million web hits and all that.
+City on the Edge of Forever. Yeah. A few years ago, like four or five years ago, a bunch of guys at Disney apparently got together and said, "Hey, let's make a Mars picture." Spurred on in part, and their deliberations went forward by the enormous success of the Pathfinder mission and the hundred plus million web hits and all that.
 
 [00:02:25] Art Bell:  
 Yeah.
@@ -185,10 +185,10 @@ Oh, exactly, exactly.
 So this trailer then really exists. Twenty five years of cover up. It shows the actual face on Mars at Cydonia. And this, what does this mean to you that there are two trailers out there running, and even possibly two versions of the ending of the film? Could that be true?
 
 [00:11:06] David Giammarco:  
-It's. I checked out the film as I said. I saw it two weeks ago, and I checked it out again last night. And the print that was here in Toronto still was the exact same L.A. So, as of last night, it was still the same print.
+It's. I checked out the film as I said. I saw it two weeks ago, and I checked it out again last night. And the print that was here in Toronto still was the exact same version I saw in L.A. So, as of last night, it was still the same print.
 
 [00:11:21] Art Bell:  
-All right then. Why this trailer is? Do you suppose they sat in there and said, you know, we've really had it with Hoagland, and we're going to put this trailer out. We're going to drive him totally up a tree. It's either that, or they want a little controversy to get people into the theater, or I don't know what.
+All right then. Why this trailer? Do you suppose they sat in there and said, you know, we've really had it with Hoagland, and we're going to put this trailer out, and we're going to drive him totally up a tree? It's either that, or they want a little controversy to get people into the theater, or I don't know what.
 
 [00:11:40] Richard C. Hoagland:  
 Look, I have an ego as big as anybody else, but this is much bigger than that because David has been on the phone with NASA headquarters, and the reaction of the official space agency to this is also completely off the wall. It makes no sense, David.
@@ -337,13 +337,13 @@ Major classic, Richard. I give.
 During the Siskel and Ebert, now it took a generation for 2001 to become that classic. Almost, you know, from the time it was made to 2001.
 
 [00:20:06] Art Bell:  
-Well, yeah. When people first went to it, the critics said, "What the hell?" And I, people to this very day are saying, "What the hell?" But they still watch it. It's a great movie.
+Well, yeah. When people first went to it, the critics said, "What the hell?" Many people to this very day are saying, "What the hell?" But they still watch it. It's a great movie.
 
 [00:20:14] Richard C. Hoagland:  
 Well, it's now like modern art, where if you don't understand it, you're with the in crowd. Therefore, you kind of go, go, yes, wonderful, great depth. Look, I think this film will become a classic if for no other reason. We know there's a face on Mars. We know there's a cover up. We know there's an alien ancient civilization with some connections, and this is the first major film dealing in the history of film with that reality. It cannot help but become a classic.
 
 [00:20:40] Art Bell:  
-David, this other trailer in mind, you think two endings have been written for this movie?
+David, this other trailer in mind, do you think two endings have been written for this movie?
 
 [00:20:46] David Giammarco:  
 It's possible. I'm not saying it's for sure, but it's possible. I mean, it has happened before where we've seen a film two, three weeks before it's due for release, and based on the critical response to a screening, they will change the ending, or they will change certain certain portions of the film, or they will shorten it, or you know that sort of thing. So it has happened where, in that three week window before release, they can change a movie.
@@ -451,7 +451,7 @@ Sure.
 In this case none of that is available. Brian will just not talk to anybody.
 
 [00:25:15] Richard C. Hoagland:  
-You know the thing that strikes me about this is that normally when you play this game of conspiracy you have a great deal of speculation and almost no facts. Here we have a lot of facts and some interesting speculation based on the facts. Fact number one: NASA bed with Disney and De Palma on the making of this film. Everybody agrees. NASA is not saying, "Oh, we had nothing to do with it." They admit they had a lot to do with it. Fact number two, the director was Brian De Palma, whose brother, the physicist, was intimately connected with this enterprise investigation of the real face on Mars and the mysteries of Cydonia for almost ten years. Now, news tonight regarding that relationship, which we teased a couple nights ago, David.
+You know the thing that strikes me about this is that normally when you play this game of conspiracy you have a great deal of speculation and almost no facts. Here we have a lot of facts and some interesting speculation based on the facts. Fact number one: NASA was in bed with Disney and De Palma on the making of this film. Everybody agrees. NASA is not saying, "Oh, we had nothing to do with it." They admit they had a lot to do with it. Fact number two, the director was Brian De Palma, whose brother, the physicist, was intimately connected with this enterprise investigation of the real face on Mars and the mysteries of Cydonia for almost ten years. Now, news tonight regarding that relationship, which we teased a couple nights ago, David.
 
 [00:25:58] David Giammarco:  
 Well, thank you, Richard. When I was interviewing Story Musgrave, his handler was a employee, but works with NASA, and he handles a lot of. He's a liaison between Hollywood and NASA when they're involved in Hollywood productions, said to me that Bruce De Palma was on set last June, and he was involved. He was on set in Vancouver when they were shooting, and he was there. And I said, "Did you know that he passed away last summer?" And he didn't even know that.
