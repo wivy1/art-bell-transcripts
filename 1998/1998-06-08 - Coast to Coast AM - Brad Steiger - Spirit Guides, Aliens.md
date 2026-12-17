@@ -317,7 +317,7 @@ Well, here again, now we have. When we answer that, we have to answer in regard 
 Well, you're speaking to people who. Some people. Yep. I'm sorry. No, I'm sorry. I didn't mean to. I said when you're talking to my audience, you're talking to people who are open-minded and ready to listen.
 
 [00:29:33] Brad Steiger:  
-Right. They will accept why I put guardian angels and spirit guides together because a lot of people were upset with that. You see, strictly speaking, spirit guide is associated with well, with the Native American tradition, with our totem. Spirit guide is what mediums say they have that takes them to the other side to get their sources, and angels, of course, come from the heavenly kingdom. I put them together in saying we don't know. I mean, who are we to be that presumptuous? Though many of us are, to make the separation. I'm saying that when from the other side or from the unseen world we receive a benevolent assistance, then that is serving the same function. Now, in the book, I also put in all the cautions about we don't worship them, we don't pray to them, and I have learned so much. Here, I've already said it once tonight, but the time I've spent with shamans from different tribes, and there it's a dictum that when you go on your vision quest and you receive your guide, you don't then call upon your guide. You know, help me with this guide. No, I need a little help here. Help me find a parking place. That is not what a guide is for. I mean, you're very. It is simply then your assistance or your symbol or your contact on the other side. The same way I have had, and I write about in the book, the appearance of angels or guides in my life. I can't control this. I wouldn't presume to try. I wouldn't. And there have been times I would like to say, I need a little help here, guys. But the help has come, and in a number of instances, by entities that are just as solid as any physical entity could possibly be. To the point, as I write in the book, the first time this happened to me, I tried to punch. I tried to punch the figure.
+Right. They will accept why I put guardian angels and spirit guides together because a lot of people were upset with that. You see, strictly speaking, spirit guide is associated with well, with the Native American tradition, with our totem. Spirit guide is what mediums say they have that takes them to the other side to get their sources, and angels, of course, come from the heavenly kingdom. I put them together in saying we don't know. I mean, who are we to be that presumptuous? Though many of us are, to make the separation. I'm saying that when from the other side or from the unseen world we receive a benevolent assistance, then that is serving the same function. Now, in the book, I also put in all the cautions about we don't worship them, we don't pray to them, and I have learned so much. I've already said it once tonight, but the time I've spent with shamans from different tribes, and there it's a dictum that when you go on your vision quest and you receive your guide, you don't then call upon your guide. You know, help me with this guide. No, I need a little help here. Help me find a parking place. That is not what a guide is for. I mean, you're very. It is simply then your assistance or your symbol or your contact on the other side. The same way I have had, and I write about in the book, the appearance of angels or guides in my life. I can't control this. I wouldn't presume to try. I wouldn't. And there have been times I would like to say, I need a little help here, guys. But the help has come, and in a number of instances, by entities that are just as solid as any physical entity could possibly be. To the point, as I write in the book, the first time this happened to me, I tried to punch. I tried to punch the figure.
 
 [00:31:53] Art Bell:  
 You tried.
@@ -539,7 +539,7 @@ Well, that's what I say. In the English language, we're just allowed to make all
 Well, the only reason that I think I may be somewhat pessimistic is I interview people from all stripes. I interview Catholic priests who have advised popes. I interview remote viewers. I interview prophets like Gordon tomorrow night. I interview Native Americans, and it absolutely blows me away because they're all virtually saying roughly the same thing, and it ain't good, right?
 
 [00:58:35] Brad Steiger:  
-But and I recognize all those same things, and I've gone through this. I mean, the lectures, time after time, where someone will say, "Oh, but," and then will call me. How do you call? Again, these things will happen, but we must keep our indomitable spirit strong. We must recognize that to be a human being is a marvelous thing that most of us haven't even begun to touch the capacity in the abilities that we have to get through this dismal swamp.
+But and I recognize all those same things, and I've gone through this. I mean, the lectures, time after time, where someone will say, "Oh, but," and then will call me. How do you call? Again, these things will happen, but we must keep our indomitable spirit strong. We must recognize that to be a human being is a marvelous thing that most of us haven't even begun to touch the capacity and the abilities that we have to get through this dismal swamp.
 
 [00:59:05] Art Bell:  
 All right, Brad, hold on. We'll be right back. It is the bottom of the hour. Shortly, we are going to open lines. If you'd like to speak with Brad Steiger, I'm Art Bell. This is Coast to Coast AM. This is Art Bell, host of Coast to Coast AM. We'll have the news before the media. We'll take your calls. Talk about headlines, UFOs, supernatural events, whatever's on your mind.
@@ -832,7 +832,7 @@ And what were the comments of the observers seeing all this?
 Totally blew their minds.
 
 [01:23:41] Art Bell:  
-I bet it did. So you're saying, but I don't know if I think it's the same realm sort of, but I'm not quite sure that leaving your body and reading a label on the other side of the earth is quite the same as your soul projecting itself toward eternity. I'm not sure it's the same.
+I bet it did. So you're saying, but I don't know if it's, I think it's the same realm, sort of, but I'm not quite sure that leaving your body and reading a label on the other side of the earth is quite the same as your soul projecting itself toward eternity. I'm not sure it's the same.
 
 [01:24:04] Brad Steiger:  
 But you can make a turn, and that's where you can head. You can visit.
@@ -841,13 +841,25 @@ But you can make a turn, and that's where you can head. You can visit.
 Can you really?
 
 [01:24:10] Brad Steiger:  
-I believe so, and we've done it many many times with individuals and subjects, and come back with extraordinary information. Again, you know, probably it's not going to satisfy every living cynic on the planet. But I think if you're at all open, will accept the same type of evidence that would be found in a legal court of law as to prove something is real. Then I say yes.
+I believe so, and we've done it many many times with individuals and subjects, and come back with extraordinary information. Again, you know, probably it's not going to satisfy every living cynic on the planet. But I think if you're at all open, will accept the same type of evidence that would be found in a legal court of law to prove something is real. Then I say yes.
 
 [01:24:34] Art Bell:  
-All right, let's go to the phones. First time caller line. You're on the air with Art Bell and Brad Steiger. Hello, hello, hello.
+All right, let's go to the phones. First time caller line. You're on the air with Art Bell and Brad Steiger.
+
+[01:24:39] Caller 1:  
+Hello, hello.
+
+[01:24:40] Brad Steiger:  
+Hello?
 
 [01:24:41] Caller 1:  
-Hello, Art? Yes. I'm sorry, I didn't know I was on. Um, Brad Steiger had written some books back in the '60s on the Star People.
+Hello, Art?
+
+[01:24:42] Art Bell:  
+Yes.
+
+[01:24:43] Caller 1:  
+I'm sorry, I didn't know I was on. Um, Brad Steiger had written some books back in the '60s on the Star People.
 
 [01:24:51] Brad Steiger:  
 Yes.
@@ -1470,7 +1482,7 @@ Intent and desire. Yeah, I mean, I was intent on having a moment's peace. Believ
 You wanted to stop the world and get off.
 
 [02:15:19] Caller 10:  
-Yeah, I really or come into balance with it, you know, or bring it into balance with what I.
+Yeah, I really did. Or come into balance with it, you know, or bring it into balance with what I do.
 
 [02:15:25] Art Bell:  
 Sometimes you need to step off and then get balanced.
