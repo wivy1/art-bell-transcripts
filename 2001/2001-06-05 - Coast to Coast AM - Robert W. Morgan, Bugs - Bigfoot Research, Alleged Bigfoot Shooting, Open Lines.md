@@ -11,13 +11,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Listening with both ears.
 
 [00:02:14] Art Bell:  
-You are there. Okay? Let's see. The first thing you wanted me to do was to give out your phone number on the air, right?
+You are there. Okay. Let's see. The first thing you wanted me to do was to give out your phone number on the air, right?
 
 [00:02:21] Robert W. Morgan:  
 Yeah, just like I'm going to give out your home. You betcha.
 
 [00:02:27] Art Bell:  
-All right. So you're kind of in retreat right now. When you first wrote to me, you said I'm kind of undercover with a pal. So you've been nobody has found you for a while, Robert.
+All right. So you're kind of in retreat right now. When you first wrote to me, you said I'm kind of undercover with a pal. So you've been... nobody's found you for a while, Robert.
 
 [00:02:37] Robert W. Morgan:  
 Yes, I'm living somewhere in Montana, and as you know, it's a pretty large state.
@@ -38,10 +38,10 @@ Yes, and so what I'm trying here is, since I found that I needed an area where I
 All right. So your quest continues, and you've been researching Bigfoot for how long, Robert?
 
 [00:03:38] Robert W. Morgan:  
-Well, my first sighting was 1957, but I didn't start serious research until about I think it was 1969.
+Well, my first sighting was 1957, but I didn't start serious research until about, I think it was 1969.
 
 [00:03:48] Art Bell:  
-And you have? Did you write a book?
+And you have... did you write a book?
 
 [00:03:51] Robert W. Morgan:  
 No, I did an audio cassette. The book is incomplete because I haven't finished it yet for obvious reasons.
@@ -53,7 +53,7 @@ All right. Well, I may have another chapter for you here.
 Good. I'm all ready.
 
 [00:04:03] Art Bell:  
-All right. So you'll be doing a lot of listening. Although you're welcome to ask a question as the story unfolds.
+All right. So you'll be doing a lot of listening, although you're welcome to ask a question as the story unfolds.
 
 [00:04:09] Robert W. Morgan:  
 Thank you.
@@ -80,10 +80,10 @@ Yeah, I'm in Texas, Art.
 Texas. All right. How long ago, Bugs, did you tell me originally the story of what you did?
 
 [00:04:35] Bugs:  
-Gosh, already spent three or four years.
+Gosh, Art, it's been three or four years.
 
 [00:04:37] Art Bell:  
-Three or four years. Yeah, I thought was quite a while. Time flies.
+Three or four years. Yeah, I thought it was quite a while. Time flies.
 
 [00:04:41] Bugs:  
 Yeah, I'm getting older every day.
