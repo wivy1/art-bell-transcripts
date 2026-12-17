@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Ted Twietmeyer  
 **Topics:** Mars Missions, Challenger Disaster  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:00:58] Art Bell:  
@@ -364,7 +364,7 @@ So we're getting spectacular images caught kind of on the fly in the non-circula
 [00:20:56] Art Bell:  
 Which is what we will tell everybody about after the bottom of hour break, which is coming now, I'm telling you folks, this one is absolutely going to cause your blood to boil. And remember, Dan Goldin told everybody that he would take pictures of Cydonia at every available opportunity. Every time he had a chance, he said he would take a picture of Cydonia because that's what the American public wanted. This is Coast to Coast AM.
 
-[00:21:44] Ross Mitchell:  
+[00:21:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:22:22] Art Bell:  
@@ -658,7 +658,7 @@ It borders on almost a religious psychosis of not wanting to know.
 [00:40:23] Art Bell:  
 I agree, Richard. Hold on, we're at the top of the hour. All right, listen, I'm going to give this information again for those of you who may have just run to get a paper and a pencil. Please, folks, send these faxes and simply make a good, fair, intellectual argument that Dan Goldin keep his promise. And if need be, order Dr. Michael Malin to keep the camera on just a little bit longer so we can finally settle this very important argument. If the odds say this face and those artifacts are not natural, it is one of the most important stories that mankind has ever had the opportunity to investigate and finally settle. Dan Goldin's fax number is area code two zero two. Please help out here two zero three five eight twenty eight ten. Again, 202-358-2810. Now you want to be sure and copy. Richard is correct about this. Two of the people that we consider to be very fair. One is Ted Koppel at ABC, and that number is area code 202-222-7976. And then John Holliman at CNN. Copy him as well. At area code 404-681-3578. And I'll be repeating those numbers as we come out of this next hour, and we're going to have more for you. My guest is Richard C. Hoagland, and never have I thought we had a more worthy opportunity to do something very important for all of mankind. Tonight we have that opportunity. So if you don't have the numbers yet, get a paper and a pencil, and I'll repeat them for you. I'm Art Bell from the High Wet Desert. This is Coast to Coast AM.
 
-[00:43:13] Ross Mitchell:  
+[00:43:13] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:43:31] Art Bell:  
@@ -1087,7 +1087,7 @@ Let me just say, there's the real space program, and then there's NASA.
 [01:26:09] Art Bell:  
 All right, hold it right there. We'll come back and try and clear all this up for you folks in a moment. This is Coast to Coast AM.
 
-[01:26:28] Ross Mitchell:  
+[01:26:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [01:26:49] Art Bell:  
@@ -1339,7 +1339,7 @@ This is not an anonymous source. This is an individual, an engineer of many year
 [01:46:12] Art Bell:  
 All right. On that note, what I'm going to do is turn you over to the audience now, Richard. I think that I have asked most of the questions that I want to ask. Next comes the audience from the High Desert. This is Coast to Coast AM.
 
-[01:46:29] Ross Mitchell:  
+[01:46:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:47:46] Art Bell:  
@@ -1606,8 +1606,8 @@ Well, Arthur again has been the subject of bad rumors, and unfortunately, becaus
 [02:08:33] Art Bell:  
 All right, Richard. On that note, we're at the top of the hour. Hang tight. We'll be back to you in some markets from the high and very soggy desert. This is a very dangerous coast to coast AM.
 
-[02:09:44] Ross Mitchell:  
-Coast to Coast AM with Art Bell from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is coast to coast AM with Art Bell. Now again, here's Art.
+[02:09:44] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is coast to coast AM with Art Bell. Now again, here's Art.
 
 [02:10:20] Art Bell:  
 Once again, here I am, and to repeat briefly, with regard to the Mars Global Surveyor and the imaging of Cydonia, Dr. Michael Malin, according to his own website, is threatening to have the camera turned off as Surveyor passes over Cydonia. We're trying to prevent that. To prevent that, we are faxing Dan Goldin, head of NASA, and two media people. We're copying them. So please send a fax to Dan Goldin, urging him not to turn this camera off. His fax number is area code two zero two. That's 202-358-2810 2810, 202-358-2810. Please also copy Ted Koppel of ABC fax number is area code 202-222-7976. Also, please send a copy of that same fax to John Holliman at CNN, which is area code 404-681-3578. 404-681-3578. We'll get back to Richard C. Hoagland and your questions in a moment. All right. Tomorrow night, Professor Michio Kaku will be here, and it is going to be a fascinating discussion. You're not going to want to miss it. Back now to Richard C. Hoagland in Albuquerque, where I presume you're still dry, huh?
