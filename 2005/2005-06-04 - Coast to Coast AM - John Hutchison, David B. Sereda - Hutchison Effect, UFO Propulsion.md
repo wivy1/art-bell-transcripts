@@ -137,7 +137,7 @@ Proving?
 Proving that man was there underneath this coal when it was formed, and it wasn't formed you know millions of years ago, according to that. So, but in any event, what this was leading up to, if this is the case, if the Earth is fairly young, then the ice has to be very young, and has been melting ever since it deposited, which would have been probably about Noah's flood. And as it melts, you get more humidity surrounding the remaining ice, and that humidity zaps the cold out and transfers it to the warm, and mixes them together and melts it out. It's like an ice cube. It looks pretty big for a long time, and when it gets to certain size, it just disappears, you know, before your eyes.
 
 [00:26:04] Art Bell:  
-All right, I appreciate it, but I think the Earth is far older. Man is far older than 6,000 years, and I think the evidence academically is simply absolutely overwhelming, absolutely overwhelming, and I don't think that it's necessary that man necessarily interpret the Bible in such a literal fashion and demand that it simply cannot be any older than 6,000 years. Now, when the scientific evidence is so compelling that it's far, far older than that, and so are we. First time caller line, you're on the air. Hello.
+All right, I appreciate it, but I think the Earth is far older. Man is far older than 6,000 years, and I think the evidence academically is simply absolutely overwhelming, absolutely overwhelming, and I don't think that it's necessary that man necessarily interpret the Bible in such a literal fashion and demand that it simply cannot be any older than 6,000 years. Now, when the scientific evidence is so compelling that it's far, far older than that, and so are we. First-time caller line, you're on the air. Hello.
 
 [00:26:41] Caller 4:  
 Hello, Art. How you doing?
@@ -200,13 +200,13 @@ Hey, Art.
 Hello.
 
 [00:29:12] Caller 6:  
-I have a theory about you know those that the Voyager spacecraft
+I have a theory about you know those that the Voyager spacecraft -
 
 [00:29:17] Art Bell:  
 Yes.
 
 [00:29:17] Caller 6:  
-Flying out there. I was playing with my Windows Media Player and I went to cursor forward on it and I accidentally hit in the middle of the screen and I moved the whole window. And I remembered it was Einstein or Velikovsky who said that the planets revolve around the sun like in a groove and like on a phonograph player.
+Flying out there? I was playing with my Windows Media Player and I went to cursor forward on it and I accidentally hit in the middle of the screen and I moved the whole window. And I remembered it was Einstein or Velikovsky who said that the planets revolve around the sun like in a groove and like on a phonograph player.
 
 [00:29:42] Art Bell:  
 Sort of, yes.
@@ -221,10 +221,10 @@ Yes.
 It blew the sun faster and took all the planets with it.
 
 [00:30:05] Art Bell:  
-But that's an interesting theory. I don't know that you know it has any substance as in scientific backing. But it's an interesting theory. In other words, the planets are attached gravitationally to the sun, which is certainly true, and the sun actually moved or was propelled, in effect, by the coronal discharges. That's part of it I have some doubt about. I don't think that has occurred. Otherwise, his theory could conceivably be sound because as goes the sun, so would go the planets that are magnetically attracted to it, so interesting stuff. First time caller line, you're on the air. Hi.
+But that's an interesting theory. I don't know that you know it has any substance as in scientific backing. But it's an interesting theory. In other words, the planets are attached gravitationally to the sun, which is certainly true, and the sun actually moved or was propelled, in effect, by the coronal discharges. That's part of it I have some doubt about. I don't think that has occurred. Otherwise, his theory could conceivably be sound because as goes the sun, so would go the planets that are magnetically attracted to it, so interesting stuff. First-time caller line, you're on the air. Hi.
 
 [00:30:52] Caller 7 (Tim):  
-Hi, Tim in Seattle.
+Hi, it's Tim in Seattle.
 
 [00:30:53] Art Bell:  
 Yes.
@@ -242,13 +242,13 @@ The Canadians do, and they-
 Well, let them take Canada then.
 
 [00:31:28] Caller 7 (Tim):  
-I just wondered if you'd heard anything about that, or
+I just wondered if you'd heard anything about that, or -
 
 [00:31:32] Art Bell:  
 No.
 
 [00:31:33] Caller 7 (Tim):  
-If there had been any discussion about that,
+If there had been any discussion about that.
 
 [00:31:35] Art Bell:  
 Not that I'm aware of. And I think that we would be very upset if the Chinese tried to take over here.
@@ -371,7 +371,7 @@ What about all this controversy, John? We're going to cover the Hutchison effect
 Well, I know that it's quite controversial. I tend to - the main contacts I do have seem to be from the military-industrial complex, mostly from the United States government and from NASA. However, I do get occasional emails myself. Oh, John, you're nothing but basically a crackpot, blah blah blah, that kind of thing. But
 
 [00:41:41] Art Bell:  
-Yes,
+Yes.
 
 [00:41:42] John Hutchison:  
 Everybody's entitled to their opinion.
@@ -515,7 +515,7 @@ So you believe that the technology, or something close to the technology of the 
 Yeah, I mean, how we already know that you know Einstein's law tells us, and it's been tested, that matter or mass in its current state cannot attain the speed of light because of the increased mass law. The faster you go,
 
 [00:50:06] Art Bell:  
-That's right,
+That's right.
 
 [00:50:06] David B. Sereda:  
 Inertia pushes on you. You get heavier and heavier and heavier, and pretty soon you're so heavy that the amount of energy required to go a millimeter faster eventually equals the entire energy, the whole universe, just to move at 99.99% the speed of light. So matter in its current state cannot attain the speed of light or go beyond. So that is obviously not how the E.T.s or these UFO craft are working. But if you transform mass and you, what I have coined the term, reduce the mass gravity effect by wave transformation, and turns steel into essentially it resembles light or photonic energy. You're reducing the mass gravity effect down to zero, and once it's near zero, you can do the speed of light on tiny amounts of energy.
@@ -536,7 +536,7 @@ Well,
 Yes, right, he did. He did.
 
 [00:51:59] Art Bell:  
-Okay,
+Okay.
 
 [00:51:59] John Hutchison:  
 And it's a good paper. It's a well-written presentation.
@@ -572,10 +572,10 @@ Why?
 Well, I think it's basically the crudeness of the equipment. It seems I'm always steering all the different controls and that to lock onto the effects. And once that happens, I can average towards the late '80s, roughly about five major effects per hour, which is pretty good.
 
 [00:54:16] Art Bell:  
-It's
+It's -
 
 [00:54:16] John Hutchison:  
-And then
+And then -
 
 [00:54:17] Art Bell:  
 Really good.
@@ -584,10 +584,10 @@ Really good.
 I would leave the lab, then the other team would take over, and they managed to levitate objects also. So at that time, we were doing pretty good.
 
 [00:54:26] Art Bell:  
-All right, David, have you seen enough of the hardcore evidence, the videos, the 8 millimeter stuff, whatever it is that John has?
+All right, David, have you seen enough of the hardcore evidence, the videos, the 8-millimeter stuff, whatever it is that John has?
 
 [00:54:36] David B. Sereda:  
-Yeah, I've seen
+Yeah, I've seen it.
 
 [00:54:37] Art Bell:  
 To believe that this is irrefutably a fact?
@@ -602,7 +602,7 @@ Yeah, go ahead.
 Marc Millis, who is the head of NASA's Breakthrough Propulsion Physics Lab, I've been on the phone with him.
 
 [00:54:55] Art Bell:  
-Yes,
+Yes.
 
 [00:54:56] David B. Sereda:  
 He's a young physicist, and they look at really exotic ideas over there. And he said, "Oh, they know all about the Hutchison effect, and they have tried to duplicate it, and they have had some problems." So I said to Marc,
@@ -650,7 +650,7 @@ Yeah, wow. It was wow, actually. Yeah. And so we have some of this, and I imagin
 Well, I would love to help others. It's just that I was doing some levitation experiments for Discovery Channel networks.
 
 [01:00:07] Art Bell:  
-Yes,
+Yes.
 
 [01:00:07] John Hutchison:  
 And it caused a bit of a problem for the local tenants in the area.
@@ -665,7 +665,7 @@ Well, there's stuff moving around, doors moving around, people's ornaments getti
 Now,
 
 [01:00:18] John Hutchison:  
-Mayor of New Westminster actually came here about a month ago with a councilman.
+The mayor of New Westminster actually came here about a month ago with a councilman.
 
 [01:00:22] Art Bell:  
 This is very interesting. You were doing this for Discovery?
@@ -710,7 +710,7 @@ Whoa, whoa, entities flying around in the room?
 That's right. That's what Rudy was saying. "I think my camera's not working properly," he said. So He double checked the film when he was filming. Like this is like six months of work we did.
 
 [01:02:07] Art Bell:  
-Yes,
+Yes.
 
 [01:02:08] John Hutchison:  
 For Blue Book Films, who's a contractor for Discovery Channel Networks. So the main thing was major lightning and flames and white lights and strange little entities, and I had.
@@ -782,7 +782,7 @@ Yes.
 There was an experiment done 30 years ago in a university somewhere back east, where they did this, and this thing caused major havoc, and they dismantled. So I went on the premise that okay this thing has to be powered by maybe electrostatics. We tried all the other ways with even some of my crystal material as a cement. We tried grapefruit, and then we tried the voltaic piles. That was quite a weighty voltaic pile, getting up to a hundred volts. And then I thought, no, maybe something simple like electrostatics. So I supplied perhaps the conditions you'd find in Egypt: dry winds,
 
 [01:04:58] Art Bell:  
-Yes,
+Yes.
 
 [01:04:58] John Hutchison:  
 And that, and especially the tabernacle, which is cloth, which would collect a lot of ions in that.
@@ -809,7 +809,7 @@ Yes, sir.
 You produced effects that included entities that they caught and documented on camera?
 
 [01:05:23] John Hutchison:  
-Right on.
+Right on camera.
 
 [01:05:24] Art Bell:  
 And David Sereda, you're standing behind this?
@@ -845,7 +845,7 @@ That's right, and he's also appeared on several TLC TV specials with me.
 All right, no offense, John or David, but if they had video of John creating an effect which produced recordable, videotaped entities in a field, that would be so hot.
 
 [01:10:10] David B. Sereda:  
-Oh yeah,
+Oh yeah.
 
 [01:10:10] Art Bell:  
 It would be so hot.
@@ -860,10 +860,10 @@ Then how can it not run as a special?
 It should. I feel it should run two hours instead of one hour.
 
 [01:10:21] David B. Sereda:  
-I mean, I'm in the business of making films now. My newest film, Dan Aykroyd Unplugged on UFOs, just appeared at Cannes Film Festival, and I've got you know major studio releasing it in Hollywood, and you know I'm just going to make more and more of these films,
+I mean, I'm in the business of making films now. My newest film, Dan Aykroyd Unplugged on UFOs, just appeared at Cannes Film Festival, and I've got you know major studio releasing it in Hollywood, and you know I'm just going to make more and more of these films.
 
 [01:10:35] Art Bell:  
-And that's great, David. But how could this? I mean, this would be so hot that it's it doesn't take you to think of, gee, what a great idea! Why don't I do that? There should be - they should be clamoring to do that.
+And that's great, David. But how could this? I mean, this would be so hot that it's - it doesn't take you to think of, gee, what a great idea! Why don't I do that? There should be - they should be clamoring to do that.
 
 [01:10:45] David B. Sereda:  
 You think they would if they were so open-minded? But look at the Peter Jennings special. I mean, they didn't. There's real UFO footage out there that I offered the producers of Peter Jennings, and they wanted to do simulations. They didn't want to show the real thing because that would scare people too much.
@@ -875,7 +875,7 @@ Oh, you really believe that?
 I believe that. I think a simulation is more safe. It's like a buffer zone. You know, you're hearing you know eyewitness accounts and testimony and hearsay, but if you're looking at real videotape, you know of the giant triangles, the you know the Phoenix Lights, the UFOs that Jeff Willes is getting in Phoenix.
 
 [01:11:17] Art Bell:  
-Yes,
+Yes.
 
 [01:11:18] David B. Sereda:  
 Pat Uskert's stuff, Mark Olson's stuff up in Sonora. I mean, I've met all these guys. This is good footage, and I think that. And I offered it to the producers of Peter Jennings, and they didn't want to run it.
@@ -1073,7 +1073,7 @@ I think they could share that with the Chinese and the Russians and say, "Look, 
 All right, David. Let's see what you know about this. I think most in the audience agree that these craft or whatever the hell they are, they are here. Why don't we intervene? I mean, occasionally, individually. For example, I had a call. Oh, I don't know, a week ago, a guy said that a UFO followed his truck and followed his truck, and he finally got so angry that this good old boy hopped out of the truck and took several shots at this UFO with a three fifty seven or something. Anyway, he shot at the UFO. That's an individual occurrence. I think ill advised. Are we nationally doing this? I mean, you know, it's ridiculous that our government say UFOs are not a national security threat.
 
 [01:29:44] David B. Sereda:  
-Well, see, I think
+Well, see, I think -
 
 [01:29:46] Art Bell:  
 It's just crazy, David, because if they're flying in our airspace and we don't control them, they're a threat.
@@ -1088,7 +1088,7 @@ Why are we not intervening? We've never watched the skies this carefully as you 
 Yeah, and why aren't your jets up there chasing these things around? If we can see them, and people are videotaping them over Phoenix all the time, where are you guys?
 
 [01:30:31] Art Bell:  
-Yes, and
+Yes, and -
 
 [01:30:32] David B. Sereda:  
 And that concerns me because what if they're not from another planet? What if they are from another country and they're probes or they are advanced aircraft and we're not up there?
@@ -1250,7 +1250,7 @@ Yeah, of course.
 They made a documentary, and this is stunning because this documentary was never released, and I got to see it. A very famous astrophysicist who is working at major universities today, and I have his name written down. He took a telescope with a - and surrounded it with a Faraday cage to block out interfering radiation, and pointed it at the star system of Sirius, and put living mustard seeds at the end of the telescope to receive the light rays from Sirius.
 
 [01:51:53] Art Bell:  
-Now mustard seeds,
+What mustard seeds?
 
 [01:51:54] David B. Sereda:  
 Sprouted mustard seeds, living.
@@ -1280,10 +1280,10 @@ Once again, John Hutchison and David Sereda, and I wonder if what we're talking 
 They were mustard sprouted, living mustard seeds, and you know that's what the book, The Secret Life of Plants, initiated was to, you know, communicate signals.
 
 [01:53:05] Art Bell:  
-You're right
+You're right.
 
 [01:53:06] David B. Sereda:  
-With plants, and even now, go back to Philip - Colonel Corso for a minute, and his
+With plants. And even now, go back to Philip - Colonel Corso for a minute, and his -
 
 [01:53:11] Art Bell:  
 Or to understand how the plants communicated to each other as quantum objects have been noted to do through time and space faster than the speed of light, certainly, unmeasurable, actually. And so this whole quantum thing has been - so many of my guests, David and John, have been talking about this new quantum world we're about to leap into. And so I'm curious, with regard to the mustard seeds, please, what was actually seen through the telescope that was not seen otherwise when looking at Sirius?
@@ -1376,7 +1376,7 @@ So you don't believe in the gravity amplifiers?
 No, I think what happens is that initially you need a huge energy burst to affect a lot of mass, and then when you just like John is using, he uses a lot of static electricity energy, which is ultra low frequency energy.
 
 [02:01:32] Art Bell:  
-That's right. Yes,
+That's right. Yes.
 
 [02:01:33] David B. Sereda:  
 Almost unmeasurable in a wave sense, and then he starts applying a mid-range frequency and then a higher frequency. That's what John is doing.
@@ -1388,7 +1388,7 @@ Very quickly, John, I'd like to understand the effect once underway. Once you've
 Well, it after all the machines are shut down.
 
 [02:02:02] Art Bell:  
-Yes,
+Yes.
 
 [02:02:03] John Hutchison:  
 There are certain metal samples that tend to keep on changing, and on a very rare occasion, it was measured by the Max Planck Institute by Roland Brede and Bruno Bachmann, it seems that the metal samples are going ahead in time, a little bit.
@@ -1415,7 +1415,7 @@ I have one sample here, downstairs, and it seems that it's a stainless steel sam
 Yes.
 
 [02:02:40] John Hutchison:  
-And it seems to be rotting away, and I can only go by my own calculations. Perhaps a piece of stainless steel sitting around
+And it seems to be rotting away, and I can only go by my own calculations. Perhaps a piece of stainless steel sitting around.
 
 [02:02:47] Art Bell:  
 Rotting away?
@@ -1463,7 +1463,7 @@ Quite disturbing. I could move around okay, but gee, I mean, it was quite discon
 Very unusual.
 
 [02:04:51] John Hutchison:  
-I haven't grown a like six fingers or.
+I haven't grown a - like, six fingers or -
 
 [02:04:54] David B. Sereda:  
 Didn't Tesla expose himself to a lot of those fields?
@@ -1484,7 +1484,7 @@ I like to put my hand by the sparks from the Tesla coils.
 You do?
 
 [02:05:05] John Hutchison:  
-I feel it. It feels good to me. It sounds crazy. It's like
+I feel it. It feels good to me. It sounds crazy. It's like -
 
 [02:05:09] Art Bell:  
 Yes, a little bit, John.
@@ -1502,7 +1502,7 @@ You know me. But.
 Yeah, yeah. Pretty much like that, actually. What about a half million volts?
 
 [02:05:22] John Hutchison:  
-With a thimble in my finger, of course, to not get burned. I just felt that it felt good, and
+With a thimble in my finger, of course, to not get burned. I just felt that it felt good, and -
 
 [02:05:30] Art Bell:  
 You're not concerned that one of these days you're going to plop into a different dimension as a result of all this?
@@ -1547,7 +1547,7 @@ Well, of course, Colonel Corso disseminated technology supposedly from the Roswe
 I think when I saw that photo on your site, I mean it just looked like it. It looked like cargo being you know moved out into and from the planet. But you know, looking what John just said about time dilations on certain you know effects from the Hutchison effect.
 
 [02:08:07] Art Bell:  
-Yes,
+Yes.
 
 [02:08:08] David B. Sereda:  
 Go to Roswell for a minute and remember that Trinity, the first nuclear bomb, was tested on July 5th, sometime between the fifth and the ninth, you get different dates depending on where you go. 1945, that was the first bomb. Now, right? Imagine these craft are hovering around, you know, wondering what these humans are doing. This is a huge scientific experiment, and they're vibrating up in the gamma spectrum, or ultraviolet spectrum, as I propose. And they have low mass craft, and they're invisible. When you detonate a nuclear bomb, you get an intense burst of gammas and all sorts of different other types of radioactivity. And in higher frequency dimensions, time is slowed down. In lower frequency dimensions, time accelerates. In Einstein physics, also when you accelerate towards the speed of light, time slows down, and when you slow down, time accelerates relative to that. So, time is not a constant. It is - it can be quantified depending on frequency or velocity.
@@ -1592,7 +1592,7 @@ Really. I mean, it's when it gets into the mathematics. Don't forget that I'm ve
 Why it's happening?
 
 [02:13:05] John Hutchison:  
-Yeah,
+Yeah.
 
 [02:13:05] Art Bell:  
 I understand, John. You're a - I don't know, you're a tinkerer, an experimenter, a man hands-on, real machine kind of guy, and not a theoretical physicist. David, do you agree with this?
@@ -1604,10 +1604,10 @@ Yeah, the way I look at John is he's like an intuitive genius. I mean, he intuit
 And was Tesla the same kind of man?
 
 [02:13:47] David B. Sereda:  
-Yes, I think
+Yes, I think.
 
 [02:13:48] Art Bell:  
-Who intuited you know intuited a lot of what he invented.
+Who intuited a lot of what he invented.
 
 [02:13:51] David B. Sereda:  
 He wrote a paper on a unified field theory that was not very popular, but Einstein apparently read it and said it was beyond his ability. Whether it was beyond Einstein's ability or he just didn't understand it, it was a unified field theory. And now the you know the theory of everything or unified field theory is what we are seeking, which essentially is a theory that unifies all the four major nuclear forces, the strong forces and the weak forces, into one, and to merge electromagnetism and gravity into a single theory was a desire in Einstein's time, but no one could prove how to do it. Does matter have an electromagnetic charge on it? And Einstein basically said no, because it's basically dead. You have a proton and antiproton pair canceling each other out, an electron-antielectron pair canceling each other out. So the overall charge is zero. But I found if you put it on a full four-dimensional model, they don't cancel each other out to zero. There is a differential between them that is so tiny and so weak, it's very easy to miss it. But I predict that that very weak differential between particle-antiparticle pairs, which you can't really see on when I'm talking on a radio show, but on paper, in my paper, I demonstrate where it is. I believe that is the particle that everyone's looking for right now, which is called the graviton. We haven't found it.
@@ -1667,7 +1667,7 @@ Well, I can certainly tell you that if you could make a piece of metal invisible
 You - ultimate stealth technology is to make mass invisible,
 
 [02:21:01] Art Bell:  
-Not just radar. Absolutely,
+Not just radar. Absolutely.
 
 [02:21:03] David B. Sereda:  
 But it's slow. It's like people will see a videotape and they won't believe it, and then while they get in their car or take a trip and come to John's lab, his lab is crammed into an apartment.
@@ -1706,7 +1706,7 @@ Mm-hm.
 Pons, Fleischmann, they couldn't get funding here. They had to end up going to Europe.
 
 [02:24:18] David B. Sereda:  
-Isn't that - that is so- To me, it disgusts me that we are losing the pioneering spirit that this country was built on.
+Isn't that - that is so - to me, it disgusts me that we are losing the pioneering spirit that this country was built on.
 
 [02:24:25] Art Bell:  
 Well, maybe John should be in Europe. Well, have you thought about it, John?
@@ -1730,7 +1730,7 @@ Yes, I do.
 You do.
 
 [02:25:16] John Hutchison:  
-I have all the stuff on paper,
+I have all the stuff on paper.
 
 [02:25:18] Art Bell:  
 And you've seen that, David?
@@ -1739,7 +1739,7 @@ And you've seen that, David?
 Yeah, I've seen all the letters and I've read them. I had a whole pile of them. I had photocopies, and you know, to me, Canada. I mean, these guys up there. I mean, the Avro Arrow story. Prime Minister Diefenbaker. They were doing over Mach 2. He dismantled all the planes because the Americans told him that they weren't interested in doing Mach 2 because we had missiles. He destroys the whole program, destroys all the airplanes that were built up there, and then all the engineers get hired by Boeing and NASA down here, and they revolutionize aerospace. John should be swallowed by the Canadian government right now, but no one up there, you know.
 
 [02:25:57] John Hutchison:  
-No, no. I mean, it's like
+No, no. I mean, it's like -
 
 [02:25:59] David B. Sereda:  
 Taking the back seat.
@@ -1751,7 +1751,7 @@ Like yeah, like NASA approached me some months ago, and it was the Kennedy Space
 Mm-hmm.
 
 [02:26:23] John Hutchison:  
-And now,
+And now -
 
 [02:26:25] Art Bell:  
 But part of that, John, being honest, comes from this irregular ability to repeat your experiments. Just like Pons and Fleischmann, really.
@@ -1775,7 +1775,7 @@ Blocked. I don't know if it's on a higher level or maybe it's my own way I look.
 I understand. You're-
 
 [02:27:15] John Hutchison:  
-You know they say, "Well, John, you don't keep notes and you-" And I said, "Well, that takes the fun out of what I'm doing." I'm sorry. I'm just.
+You know they say, "Well, John, you don't keep notes and you -" And I said, "Well, that takes the fun out of what I'm doing." I'm sorry. I'm just.
 
 [02:27:25] Art Bell:  
 It makes it so difficult for people from official agencies that live on tracked paperwork and all that sort of thing to get anything from you. That doesn't mean what you're doing doesn't have value or isn't real. It's just that without documentation, they have nowhere to go. They're oriented that way completely. They're bureaucrats.
@@ -1790,7 +1790,7 @@ I guess, David, this may be where you can help John out. John is working at one 
 Yeah, I mean, like I said, I really believe it doesn't matter if he can't reproduce it every time. Some of the earliest scientific breakthroughs we ever had in history, including radio, couldn't be duplicated every time in the beginning until we perfected it. That's why he needs a team around him. He needs top scientists, top physicists, and engineers working with him, and in doing this on a very large scale, and I think that is just a tragic mistake to not do it in the Western world. I mean, it is really tragic. So somehow we will pay the price if lose air superiority. We will pay the price.
 
 [02:28:44] Art Bell:  
-Oh,
+Oh.
 
 [02:28:44] John Hutchison:  
 We almost had that happen in 1997 through the good graces of Prince Hans-Adam, Liechtenstein. That was to fund me and some scientists down in Bodega Bay to set up a massive laboratory where the scientists could come in and study the effects. But unfortunately, due to the letters from Prince Hans-Adam, nothing ever came in. No money ever came this way except endless letters and Christmas cards.
@@ -1802,13 +1802,13 @@ All right, John. Well, you do what you do, and you do it very well. And David, I
 Yeah, that would be good.
 
 [02:29:30] Art Bell:  
-That's what you're trying.
+That's what you're trying?
 
 [02:29:31] David B. Sereda:  
 I'm you know I'm in constant contact with John, and whenever a door opens for me, I try to find a way in there, and I'm always talking to these people and trying to convince them. But I haven't seen, you know, I've even been approached in UFO conferences by people who claim to be multimillionaires, and they're going to give me money. And they never do.
 
 [02:29:50] Art Bell:  
-All right, I - listen. You two, I can only wish you both well, John.
+All right, I - listen. You two, I can only wish you both well. John -
 
 [02:29:54] John Hutchison:  
 Yes, sir.
