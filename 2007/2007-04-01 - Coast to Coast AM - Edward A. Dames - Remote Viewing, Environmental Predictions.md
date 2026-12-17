@@ -1660,4 +1660,4 @@ Good night, Ed.
 Good night.
 
 [02:36:10] Art Bell:  
-All right, his toll free number is 866-607-8439. That's the weekend for me. George will pick up the gauntlet and run with it tomorrow night from the High Desert, from the Great American Southwest. I am Art Bell. Good night, all.
+All right, his toll free number is 866-607-8439. That's the weekend for me. George will pick up the gauntlet and run with it tomorrow night. From the High Desert, from the Great American Southwest, I am Art Bell. Good night, all.
