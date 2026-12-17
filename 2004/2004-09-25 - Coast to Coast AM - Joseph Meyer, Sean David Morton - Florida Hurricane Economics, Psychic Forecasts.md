@@ -89,7 +89,7 @@ But is there something to that, Joe? That if you have one hurricane, then you ca
 I believe that's correct, Art.
 
 [00:08:57] Art Bell:  
-So some people, I heard some people on CNN saying it's better to wait. You might as well wait in view of them coming in. Of course, you wouldn't know to wait, but in retrospect, certainly would be better to wait. So how I'm hearing power maybe not to the affected areas for three weeks. I mean, this has got a cost on top of the tourist dollars, the damage, the infrastructure damage, just incredible amounts of money and a long time to fix up.
+So some people, I heard some people on CNN saying it's better to wait. You might as well wait in view of them coming in. Of course, you wouldn't know to wait, but in retrospect, certainly it would be better to wait. So how I'm hearing power maybe not to the affected areas for three weeks. I mean, this has got a cost on top of the tourist dollars, the damage, the infrastructure damage, just incredible amounts of money and a long time to fix up.
 
 [00:09:25] Joseph Meyer:  
 Well, through Hurricane Ivan, we had over two million people without power, and we were without power here for several days. And when the power did come on, it was really not too reliable. So I think so far with the storm having made landfall about two hours ago, we already have over 150,000 people without power.
@@ -202,13 +202,13 @@ It's been about like half an hour so far.
 About thirty minutes. You may have up to two or three hours. I was hearing on CNN of the eye, if you know if you get full effect of it. Prior to the eye crossing your point, how bad was it there?
 
 [00:16:52] Caller 3:  
-We were just hearing all these noises and we didn't know what they were, and so we went out and there's this palm tree that the city moved after Frances, like it's fallen a power line, but they didn't take it down. They just leaned it on another tree, and I think it fell in our car. It fell nearby it,
+We were just hearing all these noises and we didn't know what they were, and so we went out and there's this palm tree that the city moved after Frances, like it fell on a power line, but they didn't take it down. They just leaned it on another tree, and I think it fell in our car. It fell nearby it,
 
 [00:17:07] Art Bell:  
 And nearby it, or you think it actually fell on your car?
 
 [00:17:11] Caller 3:  
-I couldn't see. We couldn't. It was just so dark outside, but either fell nearby it or on the car. We're not sure yet. And there's just roofing material everywhere, all over the place, like on the cars and everything.
+I couldn't see. We couldn't. It was just so dark outside, but it either fell nearby it or on the car. We're not sure yet. And there's just roofing material everywhere, all over the place, like on the cars and everything.
 
 [00:17:24] Art Bell:  
 So all kinds of debris.
@@ -525,7 +525,7 @@ All right, my friend. Anyway, listen. Thanks, and take care. In the middle of th
 Okay. Thanks a lot, Art.
 
 [00:30:54] Art Bell:  
-Right. Bye. I wonder how many of the rest of you have this eerie feeling that we're seeing the beginning of a larger change. But you know, you know, I know that everybody goes, "Hey, oh well, it's just a cycle," you know, and they were doing probably that's right. But it has a feel; it really does, of more than just a cycle. First-time caller line. You're on the air. Hello.
+Right. Bye. I wonder how many of the rest of you have this eerie feeling that we're seeing the beginning of a larger change. But you know, you know, I know that everybody goes, "Hey, oh well, it's just a cycle," you know, and they were due, and probably that's right. But it has a feel; it really does, of more than just a cycle. First-time caller line. You're on the air. Hello.
 
 [00:31:19] Caller 9:  
 Hello, Art. I'm calling from Pensacola, Florida.
@@ -717,7 +717,7 @@ Uh huh.
 I ever bought something from someone advertising.
 
 [00:39:11] Art Bell:  
-I listen. I'm sure they appreciate, and I appreciate the plug. And he's right; it's the best radio in the world. And that's something the rest of you might think about because when something like this comes along, and increasingly over the years, I've told you it's going to come along more and more. There are certain basic things you've got to have. One of them is a radio. It's the only comfort you're going to have. Electricity goes out, telephones go out, television goes out. All of that happens when storms of this magnitude occur and will increasingly occur. And you need to have a good radio. So that's good radio, and other things, lights. They sell those. And by the way, particularly the newer style light with LEDs that last millions of times longer. I don't want to do a commercial here, but these are the things that you need to have with you. First time caller line, you're on the air.
+I listen. I'm sure they appreciate it, and I appreciate the plug. And he's right; it's the best radio in the world. And that's something the rest of you might think about because when something like this comes along, and increasingly over the years, I've told you it's going to come along more and more. There are certain basic things you've got to have. One of them is a radio. It's the only comfort you're going to have. Electricity goes out, telephones go out, television goes out. All of that happens when storms of this magnitude occur and will increasingly occur. And you need to have a good radio. So that's good radio, and other things, lights. They sell those. And by the way, particularly the newer style light with LEDs that last millions of times longer. I don't want to do a commercial here, but these are the things that you need to have with you. First time caller line, you're on the air.
 
 [00:40:05] Caller 14:  
 Hi. Ah yes,
@@ -846,7 +846,7 @@ I think I made it. Actually, I talked about it on George Noory's show back in Fe
 In February. Okay,
 
 [00:55:50] Sean David Morton:  
-This being a this would be a record year for hurricanes. But let me point out that this has a lot to do with the trend of what's going on, and this has a great deal to do with what you have been saying on this program with guests like myself, with other people who have talked about these types of earth changes, whether or not is the Hopi elders or people are experts on the Mayan calendar or whatever. That we are entering a phase of time, a speeding up, a quickening, as you have said for many many years, and I remember going all the way back to the original nineteen nineties when we talked about this about the two thousand four to two thousand five timeframe becoming a fantastically wild period of weather that would be exacerbated by a couple of things by what I think is a couple of things in my humble opinion number one we have a solar cycle that we seem to be going through in which there are there continue to be a massive mammoth amount of solar flares and basically it's supposed to be like an eleven point five year cycle or a twenty two year cycle that just hasn't stopped for like the past four years or so
+This being a this would be a record year for hurricanes. But let me point out that this has a lot to do with the trend of what's going on, and this has a great deal to do with what you have been saying on this program with guests like myself, with other people who have talked about these types of earth changes, whether or not is the Hopi elders or people who are experts on the Mayan calendar or whatever. That we are entering a phase of time, a speeding up, a quickening, as you have said for many many years, and I remember going all the way back to the original nineteen nineties when we talked about this about the two thousand four to two thousand five timeframe becoming a fantastically wild period of weather that would be exacerbated by a couple of things by what I think is a couple of things in my humble opinion number one we have a solar cycle that we seem to be going through in which there are there continue to be a massive mammoth amount of solar flares and basically it's supposed to be like an eleven point five year cycle or a twenty two year cycle that just hasn't stopped for like the past four years or so
 
 [00:56:57] Art Bell:  
 It has been incredible
@@ -1123,7 +1123,7 @@ See how people are on this program when I predicted the Northridge quake months 
 Right?
 
 [01:22:44] Sean David Morton:  
-And I gave exact epicenters and magnitudes of the Northridge, you know, over and or the stock market or when it was going to go up and down, and you know, over and over and over again. And it's just, you know, the detractors are people that aren't paying attention. I'm the first one to admit in my newsletter on this program when I've been wrong, always.
+And I gave exact epicenters and magnitudes of the Northridge, you know, over and or the stock market or when it was going to go up and down, and you know, over and over and over again. And it's just, you know, the detractors are people that aren't paying attention. I'm the first one to admit in my newsletter or on this program when I've been wrong, always.
 
 [01:22:59] Art Bell:  
 You also have a lot of people who love you, so it's not just detractors. No, a lot of people dearly love you, but just acknowledging there are, you know, really active detractors out there.
@@ -1354,7 +1354,7 @@ That's a gigantic number, thirty percent. Revolutions have been accomplished by 
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:51] Art Bell:  
-It sure is sobering watching Mother Nature's fury really unleashing. It's one thing to talk about it; it's another to actually see it happening. And she really is unleashing on Florida. There's no two ways about it. It's going to be a lot of damage in a lot of areas. This is a serious hurricane underway right now. My guest, the controversial psychic Sean David Morton, He'll be right back. With us once again, Sean David Morton. Welcome back, Sean.
+It sure is sobering watching Mother Nature's fury really unleashing. It's one thing to talk about it, and it's another to actually see it happening. And she really is unleashing on Florida. There's no two ways about it. It's going to be a lot of damage in a lot of areas. This is a serious hurricane underway right now. My guest, the controversial psychic Sean David Morton, He'll be right back. With us once again, Sean David Morton. Welcome back, Sean.
 
 [01:50:36] Sean David Morton:  
 Thank you.
@@ -1766,7 +1766,7 @@ Sean, you're one of my favorite guests, and I have three quick questions for you
 Sure.
 
 [02:29:15] Caller 17:  
-One of them is what you see for the Hawaiian Islands specifically, and then my second question.
+One of them is what do you see for the Hawaiian Islands specifically, and then my second question.
 
 [02:29:21] Art Bell:  
 Hold up, one at a time. Hawaii. Do you see anything for Hawaii?
