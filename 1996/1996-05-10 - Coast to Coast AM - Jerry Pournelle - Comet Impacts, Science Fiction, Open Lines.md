@@ -1054,7 +1054,7 @@ Well, there you go.
 [01:13:11] Art Bell:  
 All right. Well, he wants to ask about the comet Hale-Bopp, and it's a big one out there. All right.
 
-[01:13:18] Unknown Speaker 3:  
+[01:13:18] Art Bell:  
 Yes.
 
 [01:13:20] Art Bell:  
@@ -1069,7 +1069,7 @@ When I was, you know, as I said, I've been on the board of directors of the Lowe
 [01:14:15] Art Bell:  
 Yes,
 
-[01:14:15] Unknown Speaker 4:  
+[01:14:15] Jerry Pournelle:  
 I know that their time scheme is the same as ours.
 
 [01:14:18] Art Bell:  
@@ -1522,7 +1522,7 @@ Yeah,
 [01:37:44] Art Bell:  
 Yeah,
 
-[01:37:44] Unknown Speaker 5:  
+[01:37:44] Unknown Speaker 3:  
 Yeah.
 
 [01:37:45] Caller 13 (Enrique):  
@@ -2485,7 +2485,7 @@ Ooh. "Art, about the five-foot egg. Wouldn't it be a kick in the pants if when i
 [02:24:40] Art Bell:  
 God, I love this thing.
 
-[02:24:44] Unknown Speaker 6:  
+[02:24:44] Unknown Speaker 4:  
 I've
 
 [02:24:57] Art Bell:  
@@ -3202,7 +3202,7 @@ Well, I agree with you, but if you come across in a strong, clear, assertive fas
 [02:57:43] Art Bell:  
 Yeah, I guess so. That and that's a shame because it hurts everybody. You're listening to CBC.
 
-[02:58:04] Unknown Speaker 7:  
+[02:58:04] Unknown Speaker 5:  
 Midnight at the Oasis. Sing your camel to bed. Shadows painting on faces. Traces of romance in our heads. Heaven's holding a half moon, shining just for
 
 [02:58:48] Art Bell:  
