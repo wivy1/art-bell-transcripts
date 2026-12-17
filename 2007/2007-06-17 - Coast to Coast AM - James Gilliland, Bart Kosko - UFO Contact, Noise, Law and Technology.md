@@ -8,13 +8,13 @@
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, and whatever time zone you reside in. All of them being covered by this program, Coast to Coast AM, the largest program of its sort in the world. Quite a claim, and totally true. I'm Art Bell, second half of the weekend, escorting you through my honor and privilege, as always. Now, coming up immediately is James Gilliland. Now, now I've got a couple of things to say about James before I read the ever-present bio. Say what you will about James Gilliland, and people say much. He's got a ranch. I've, I guess it's been a couple of years now. I don't know how long I've been interviewing James, but I can tell you this: I have received no less than oh a hundred emails from people who have physically gone to the Gilliland Ranch, and they've all seen they've all seen these UFOs that visit this area for I don't know what reason, but it's real. No less, I'm telling you, take my word for it. No less than a hundred emails from people who have gone to the ranch and then written to me in exquisite detail about what they've seen, blown their minds. So it's real. All right, so here we go. James Gilliland is an internationally known speaker, minister, visionary, author of two books, Reunion with Source and Becoming Gods Two. He is the the director of the Self Mastery Earth Institute and ECETI, Enlightened Contact with Extraterrestrial Intelligence. After a near death experience, James returned with what he refers to as interdimen an interdimensional mind, the ability to move beyond the body and the personality into other planes and dimensions throughout the multiverse. This includes the ability to experience different timelines and future probabilities. He is dedicated to the awakening and the healing of humanity, and the Earth, as well as researching and ushering in new healing and Earth-friendly energy technologies. So let me stress again, no less than a hundred. I mean it, a hundred emails from people who have just had their socks blown off by going to the ranch, and witnessing for themselves. And you can't undo that one. They have seen. We'll be right back. Coming at the top of the next hour, Bart Kosko. But for this hour, we've got James Gilliland. James, no question about it. I've had, as I said, at least a hundred emails from people who have been witnesses to what happens up on your ranch, and I. First of all, James, where are you located?
 
 [00:03:08] James Gilliland:  
-Oh, we're located in Trout Lake, Washington, right at the base of of Mount Adams, just about about a little over an hour from Portland, and probably about thirty minutes from Hood River, Oregon.
+Oh, we're located in Trout Lake, Washington, right at the base of Mount Adams, just about a little over an hour from Portland, and probably about 30 minutes from Hood River, Oregon.
 
 [00:03:20] Art Bell:  
 Okay, why your ranch? I mean, it's why your ranch?
 
 [00:03:26] James Gilliland:  
-Well, there's a real long history of UFO activity that goes back to the Native American traditions and legends, and they had a lot of contact in the past, and they they had actually some beings they had contact with were doing all kinds of healings and and things of that nature, and actually living with some of the different nations here, the Yakama Nation and and others all know about it.
+Well, there's a real long history of UFO activity that goes back to the Native American traditions and legends, and they had a lot of contact in the past, and they had actually some beings they had contact with were doing all kinds of healings and things of that nature, and actually living with some of the different nations here, the Yakama Nation and others all know about it.
 
 [00:03:51] Art Bell:  
 Well, did anybody anywhere along the line, including yourself, ask why that area?
@@ -26,10 +26,10 @@ Yeah, I know why this area. Basically, there's a lot of massive bases around on 
 So, okay, so you think they're inner Earth dwellers? I guess is the right word. I don't know.
 
 [00:04:22] James Gilliland:  
-It's a combination. A lot of our ancient ancestors, and some of them went inward during the cataclysms and continued with their technologies and there's some that left and and escaped the cataclysms and went on, and you know the Earth is being colonized for thousands of years, and and that's the history we don't hear about. A lot of people are digging up the relics right now and starting to put the pieces together.
+It's a combination. A lot of our ancient ancestors, and some of them went inward during the cataclysms and continued with their technologies and there's some that left and escaped the cataclysms and went on, and you know the Earth is being colonized for thousands of years, and that's the history we don't hear about. A lot of people are digging up the relics right now and starting to put the pieces together.
 
 [00:04:45] Art Bell:  
-All right, what what kind of other than your NDE, other than your NDE, what contacts? And I know they're in your skies, damn near every night, but other than that, what close contact have you had, James?
+All right, what kind of other than your NDE, other than your NDE, what contacts? And I know they're in your skies, damn near every night, but other than that, what close contact have you had, James?
 
 [00:05:01] James Gilliland:  
 Well, I've had about three different experiences. One was a face to face with a group called the Pleiadians, and they're exquisitely beautiful beings. They're very genetically refined and very advanced.
@@ -65,10 +65,10 @@ Uh huh. And their language?
 They don't speak. They can. They have the ability. The ones that are working with the planet right now have the ability to speak most languages. But it's usually telepathic. It's thought to thought.
 
 [00:06:55] Art Bell:  
-And what what thoughts did you exchange with them, if any?
+And what thoughts did you exchange with them, if any?
 
 [00:07:01] James Gilliland:  
-Talked quite a bit about the condition of the consciousness here on Earth and the condition of the environment and how we need to raise our consciousness and clean up our act down here and some big changes that are in the wind and they're they're warning us that we need to to completely change the way we treat each other and the way we treat nature and start living in harmony with each other and the planet. Very very beautiful messages. Very spiritual messages. Almost they could be mistaken for an angelic message if you didn't know the difference.
+Talked quite a bit about the condition of the consciousness here on Earth and the condition of the environment and how we need to raise our consciousness and clean up our act down here and some big changes that are in the wind and they're warning us that we need to completely change the way we treat each other and the way we treat nature and start living in harmony with each other and the planet. Very very beautiful messages. Very spiritual messages. Almost they could be mistaken for an angelic message if you didn't know the difference.
 
 [00:07:32] Art Bell:  
 Well, maybe if you were a person of faith, you would take them as angels.
@@ -86,16 +86,16 @@ Well,
 In other words, I guess I'm asking, why do they care?
 
 [00:08:20] James Gilliland:  
-Well, basically, they are very, very advanced, very spiritually and technologically evolved, and they have evolved to the level of where they're in pure service mode, and they serve creation wherever it is, and we're a part of creation that is in dire straits right now, and and everything is connected. They know that there's a unifying force or field in which everything is connected. So they they know there's no separation and omnipresence. There's no divisions. There's no, you know, quantum physics is teaching us this as well, and they they can they they just know that this is a part of creation that needs some major help right now to get through this time.
+Well, basically, they are very, very advanced, very spiritually and technologically evolved, and they have evolved to the level of where they're in pure service mode, and they serve creation wherever it is, and we're a part of creation that is in dire straits right now, and everything is connected. They know that there's a unifying force or field in which everything is connected. So they know there's no separation and omnipresence. There's no divisions. There's no, you know, quantum physics is teaching us this as well, and they can they just know that this is a part of creation that needs some major help right now to get through this time.
 
 [00:09:02] Art Bell:  
-Quantum physics is beginning to teach us that we're only taking little baby steps in quantum physics right now. But yes, we're beginning now. I'm not sure that our technology is going to move fast enough because I can clearly see how quickly the the environment is deteriorating and human behavior hasn't changed much at all. So it you know if it's a race right now we're losing. That doesn't mean to say that I've I've lost all hope because I haven't. But I am I am concerned that right now we we appear to be losing the race. If all If all right, here we go. If they have all of this technology, they're so advanced they can see we're wallowing in difficulties and trouble. Why in God's name, not to belittle you in any way, James, but why not the White House lawn?
+Quantum physics is beginning to teach us that we're only taking little baby steps in quantum physics right now. But yes, we're beginning now. I'm not sure that our technology is going to move fast enough because I can clearly see how quickly the environment is deteriorating and human behavior hasn't changed much at all. So it you know if it's a race right now we're losing. That doesn't mean to say that I've lost all hope because I haven't. But I am concerned that right now we appear to be losing the race. If all right, here we go. If they have all of this technology, they're so advanced they can see we're wallowing in difficulties and trouble. Why in God's name, not to belittle you in any way, James, but why not the White House lawn?
 
 [00:10:03] James Gilliland:  
 I think we covered that last time. They're looking for intelligent life, you know, men with integrity, and there's really no reason for landing there.
 
 [00:10:11] Art Bell:  
-Yeah, but yeah, but no matter how you view the current administration and politicians, James, if they actually landed on the White House lawn or anywhere else of substance, I have faith that that our president and our leaders would take a moment out and notice, don't you think?
+Yeah, but yeah, but no matter how you view the current administration and politicians, James, if they actually landed on the White House lawn or anywhere else of substance, I have faith that our president and our leaders would take a moment out and notice, don't you think?
 
 [00:10:33] James Gilliland:  
 Oh yeah, they'd take a moment out and notice. They'd call in the military and they'd try to capture their vehicle and back engineer it for the war industry and incarcerate them.
@@ -110,7 +110,7 @@ You know, they don't want to deal with any kind of aggressiveness whatsoever. Th
 So they're avoiding governments.
 
 [00:11:09] James Gilliland:  
-They are now. In the beginning, they tried to work with governments, and now they're moving back to the common people, because that just didn't go well, and they found most of the people that sought out positions of power usually were lacking in the consciousness and the integrity that it takes to maintain the contact, and and they weren't exactly what they wanted to work with, and they couldn't really work with them.
+They are now. In the beginning, they tried to work with governments, and now they're moving back to the common people, because that just didn't go well, and they found most of the people that sought out positions of power usually were lacking in the consciousness and the integrity that it takes to maintain the contact, and they weren't exactly what they wanted to work with, and they couldn't really work with them.
 
 [00:11:32] Art Bell:  
 Do you have any idea what their social structure is, what their religious beliefs are, if any, any of that?
@@ -119,7 +119,7 @@ Do you have any idea what their social structure is, what their religious belief
 Yes, they they they have families just like we do. They're very. They don't have all the rigid rules and regulations that we do. They're very free. They, you know, they have the whole universe as their playground. They have the unlimited technologies, the fuelless energies. They can, you know, not just fly seven thousand miles an hour in this atmosphere, but they can jump dimensions. And and you know, you think about the I don't know how many billions of stars we have, something like two hundred billion. I think it's more than that now in our own Milky Way galaxy alone. And there's five hundred billion galaxies out there. And then you add all the dimensions-at least eleven that we know about. The life out there is just beyond imagination. And and when you have that as your backyard and your playground, they're pretty unlimited. Their lives are very unlimited. They've they've transcended disease. They've transcended, you know, material need. All of that.
 
 [00:12:38] Art Bell:  
-If they really have, if they can transcend, oh, if they can do seven thousand miles an hour in our atmosphere, or better. They can transcend dimensions, that sort of thing. That means they have a power source. That if we were to be able to get our hands on it, and I know that I sound like somebody who is investigating what just landed on the White House lawn, but if we could get our hands on a power source, then a lot of the troubles that they're concerned about would evaporate because we would stop using fossil fuels at a rate that's polluting the planet. And so, even if they won't deal with the president or somebody on down the line, if they were to give you some of that technology and you passed it on, well, the whole process could begin.
+If they really have, if they can transcend, oh, if they can do 7,000 miles an hour in our atmosphere, or better. They can transcend dimensions, that sort of thing. That means they have a power source. That if we were to be able to get our hands on it, and I know that I sound like somebody who is investigating what just landed on the White House lawn, but if we could get our hands on a power source, then a lot of the troubles that they're concerned about would evaporate because we would stop using fossil fuels at a rate that's polluting the planet. And so, even if they won't deal with the president or somebody on down the line, if they were to give you some of that technology and you passed it on, well, the whole process could begin.
 
 [00:13:29] James Gilliland:  
 Yeah, unfortunately, I know quite a few people that are dead right now that did have that technology. One recent one, I think his name was Stanley Meyer, who actually split water on demand on a car, and he had a big meeting with the military boys, and the next day he's found dead. You know, so and that's just a small, small blip in as far as the the energy. You know, just splitting water is one thing, but when you get into fuelless energy and and things that produce tremendous amounts of power, people that have that kind of technology, I know some of them. They've they've had their labs burned down, their families threatened. It's it's. I mean, I've been in that predicament myself, and the guys that I was working with, they just backed off. They took it apart and said, "Forget it. I'm not. I'm waiting. You know, I'm waiting for the something to happen, some kind of a change to happen, for the people to rise up and make this available."
@@ -128,7 +128,7 @@ Yeah, unfortunately, I know quite a few people that are dead right now that did 
 Hey, how much, if anything, do you actually know about the technology?
 
 [00:14:32] James Gilliland:  
-Well, I don't know. I have an understanding of how it works. It taps into zero point, and it's that space in between. What physics? The way physics talk about the way things are created on the universe, we have the big bang, and everything expands outward like a big balloon. But it's really incorrect because you have to have contraction. You know, you have to have two sides of the equation, and they've eliminated the generative side that that contracts and it hits the zero point, and then you have the big bang, and it expands outward. And they're tapping that that source of creation, you might say, that unlimited energy is the same amount of energy that set this whole universe into motion.
+Well, I don't know. I have an understanding of how it works. It taps into zero point, and it's that space in between. What physics? The way physics talk about the way things are created on the universe, we have the big bang, and everything expands outward like a big balloon. But it's really incorrect because you have to have contraction. You know, you have to have two sides of the equation, and they've eliminated the generative side that contracts and it hits the zero point, and then you have the big bang, and it expands outward. And they're tapping that source of creation, you might say, that unlimited energy is the same amount of energy that set this whole universe into motion.
 
 [00:15:17] Art Bell:  
 So do they frequently go back home? In other words, do they traverse the space between here and the Pleiadian system back and forth, or
@@ -140,19 +140,19 @@ Yeah,
 Are yes,
 
 [00:15:30] James Gilliland:  
-Yes, and they can they can do it in a moment. They can jump. You know, they they don't really fly necessarily. We we have a lot of footage of them here appearing, and a jet will vector in on them and come come zing and right in on them, and all of a sudden they just disappear, and the jet goes by, and they reappear right and fly up at the tailpipe. You know, so
+Yes, and they can do it in a moment. They can jump. You know, they don't really fly necessarily. We have a lot of footage of them here appearing, and a jet will vector in on them and come zinging right in on them, and all of a sudden they just disappear, and the jet goes by, and they reappear right and fly up at the tailpipe. You know, so
 
 [00:15:48] Art Bell:  
 Right.
 
 [00:15:49] James Gilliland:  
-We have a lot of witnesses. I mean, we've got over four thousand witnesses right now, and Air Force Base commanders. One of the guys that we interviewed, not the last show, but the one before, actually had three PhDs, and he was with Skunk Works with a with a major. Can't really mention the name of it. I don't want to get these guys in trouble.
+We have a lot of witnesses. I mean, we've got over 4,000 witnesses right now, and Air Force Base commanders. One of the guys that we interviewed, not the last show, but the one before, actually had three PhDs, and he was with Skunk Works with a major. Can't really mention the name of it. I don't want to get these guys in trouble.
 
 [00:16:08] Art Bell:  
 Yeah, listen, I I'm not a doubter anymore. I mean, I've I've had more than enough emails from people who have gone to your place and they just rave about what they've seen. Can't be from Earth. It's extraterrestrial. No question about it. I was a doubter when I came up here. I mean, I could go on and on and on. Emails all over the place. How how do you work that, by the way? How do you accept or reject visitors to your ranch?
 
 [00:16:33] James Gilliland:  
-You know, we we don't. Almost the energy here rejects them. You know, if they come up here with a bad attitude, it gets amplified because this is a vortex. It's a very high energy place. So if somebody comes up here with a bad attitude or ill intent, it just amplifies and intensifies, and they don't they don't last very long here. But most of the people that come here are just have an open mind, a loving heart, and just want to know the truth. And and that's why I created this place because I found out you there's no way you're going to really get this out even through the UFO community. There's a lot of
+You know, we don't. Almost the energy here rejects them. You know, if they come up here with a bad attitude, it gets amplified because this is a vortex. It's a very high energy place. So if somebody comes up here with a bad attitude or ill intent, it just amplifies and intensifies, and they don't last very long here. But most of the people that come here are just have an open mind, a loving heart, and just want to know the truth. And that's why I created this place because I found out you there's no way you're going to really get this out even through the UFO community. There's a lot of
 
 [00:17:08] Art Bell:  
 Have you had a lot of people with what you called evil intent?
@@ -170,7 +170,7 @@ Yeah. So there's something watching out after me. I've always, you know, I just 
 Right, a lot of listeners.
 
 [00:17:48] James Gilliland:  
-Yeah. You know, when you go that public, all of a sudden it backs off. And so, you know, the best way to do it is to hide out in public. You know, not not to shrink in fear and
+Yeah. You know, when you go that public, all of a sudden it backs off. And so, you know, the best way to do it is to hide out in public. You know, not to shrink in fear and
 
 [00:17:58] Art Bell:  
 Yeah, hide in plain sight, right?
@@ -182,19 +182,19 @@ Exactly.
 Are you out most nights, or how do you work it now?
 
 [00:18:07] James Gilliland:  
-Pretty much. If we've got clear skies, I'm usually out. A lot of times lately, you know, getting ready for this conference we're having up, I've been working twenty four seven, and I come in just dirt all over me, beaten, and I go out for maybe half an hour or so, and then collapse. But I'm out there almost every night when we have clear skies, and I usually have a camera on me. And just two nights ago, we had the Pacific UFO group here. They're a whole bunch of young guys that have the gear you wouldn't imagine. I mean, they have night vision spotting scopes, binoculars with night vision. They had 30 mile mile lasers. They had all these incredible things, and we had a massive ship come over, and we were hitting it with the laser and and watching it through the night. It was just incredible. I wish I had that kind of gear here.
+Pretty much. If we've got clear skies, I'm usually out. A lot of times lately, you know, getting ready for this conference we're having up, I've been working 24/7, and I come in just dirt all over me, beaten, and I go out for maybe half an hour or so, and then collapse. But I'm out there almost every night when we have clear skies, and I usually have a camera on me. And just two nights ago, we had the Pacific UFO group here. They're a whole bunch of young guys that have the gear you wouldn't imagine. I mean, they have night vision spotting scopes, binoculars with night vision. They had 30 mile lasers. They had all these incredible things, and we had a massive ship come over, and we were hitting it with the laser and watching it through the night. It was just incredible. I wish I had that kind of gear here.
 
 [00:18:58] Art Bell:  
 Yeah, by the way, and that's something I want to ask about. We live in an age now of high definition, low light cameras, just amazing cameras. I've got a high def Sony camera, and it's awesome. Now, if you could combine that, how many daytime sightings do you get, James?
 
 [00:19:17] James Gilliland:  
-You know, unfortunately, we don't get that many daytime sightings, and a lot of the photographs we get, the people never see the ships. They just appear on their film, so they stay pretty much cloaked. Every once in a while, I mean, I've seen some massive cigar-shaped ships. I've seen ones that look like pyramids. And at the last conference, we had a huge triangular ship come in, and two huge green like motherships came in, one from the south and north. And we had like 400 people here, plus the speaker. I think we had 12 speakers, and we talked. Most of them have been on your show. You've interviewed a lot of these speakers that have been on. Wendell Stevens was here. Nick Begich, Brooks Agnew, both Dr. Salla and Dr. Weber for you know with the Exopolitics movements. All of them were here, and they got to see the ships. And you know, next time you have them on the show, ask them about their experience.
+You know, unfortunately, we don't get that many daytime sightings, and a lot of the photographs we get, the people never see the ships. They just appear on their film, so they stay pretty much cloaked. Every once in a while, I mean, I've seen some massive cigar-shaped ships. I've seen ones that look like pyramids. And at the last conference, we had a huge triangular ship come in, and two huge green like motherships came in, one from the south and north. And we had like 400 people here, plus the speaker. I think we had 12 speakers, and we talked. Most of them have been on your show. You've interviewed a lot of these speakers that have been on. Wendell Stevens was here. Nick Begich, Brooks Agnew, both Dr. Salla and Dr. Webre for you know with the Exopolitics movements. All of them were here, and they got to see the ships. And you know, next time you have them on the show, ask them about their experience.
 
 [00:20:14] Art Bell:  
-Oh, I believe me, I will, and I don't doubt you for one second. Hold on, James. James Gilliland is my guest, and he's right. All of these people and many more have gone up there, and without a doubt, have sworn on a stack of Bibles about what they've seen. Pictures. Well, if it's at night and it's a light, that's what you get. I'm Art Bell. 62 years ago, exactly. 62 years ago, before Roswell, I was born on June 17th, 1945, and if you check your calendars, you'll find that was a Sunday, as is today in this time zone, so yes, it is my birthday today once again, Sunday, June seventeenth, and so I'm sixty-two years old today. If you want to check the website `coasttocoastam.com`, upper left-hand corner where it says Art's Webcam, you will see a picture of me and my little darling, our little darling, Asia. That was taken I don't know just hours ago. Actually, Airyn took the photograph. That's why she's not in it. We'll try and get one with all three of us in it. But it's a Father's Day photograph. There you have it. Sixty-two years ago, I began to begin. I don't know. Anyway, James Gilliland is my guest, and say what you may, and a lot of people say a lot of things like all baloney and all the rest of it. It's not baloney. Hundreds of people have now gone to his ranch. They have had these sightings. They are real. I can't tell you what they are. James claims he can, and we're in the middle of doing that. These are creatures. Some of them indistinguishable from supermodels, which makes contact sound like an enjoyable experience. So indistinguishable from human beings, very beautiful ones at that. James will be right back. James, do these visitors believe in a God as such?
+Oh, I believe me, I will, and I don't doubt you for one second. Hold on, James. James Gilliland is my guest, and he's right. All of these people and many more have gone up there, and without a doubt, have sworn on a stack of Bibles about what they've seen. Pictures. Well, if it's at night and it's a light, that's what you get. I'm Art Bell. 62 years ago, exactly. 62 years ago, before Roswell, I was born on June 17th, 1945, and if you check your calendars, you'll find that was a Sunday, as is today in this time zone, so yes, it is my birthday today once again, Sunday, June 17, and so I'm 62 years old today. If you want to check the website `coasttocoastam.com`, upper left-hand corner where it says Art's Webcam, you will see a picture of me and my little darling, our little darling, Asia. That was taken I don't know just hours ago. Actually, Airyn took the photograph. That's why she's not in it. We'll try and get one with all three of us in it. But it's a Father's Day photograph. There you have it. 62 years ago, I began to begin. I don't know. Anyway, James Gilliland is my guest, and say what you may, and a lot of people say a lot of things like all baloney and all the rest of it. It's not baloney. Hundreds of people have now gone to his ranch. They have had these sightings. They are real. I can't tell you what they are. James claims he can, and we're in the middle of doing that. These are creatures. Some of them indistinguishable from supermodels, which makes contact sound like an enjoyable experience. So indistinguishable from human beings, very beautiful ones at that. James will be right back. James, do these visitors believe in a God as such?
 
 [00:22:36] James Gilliland:  
-They do believe in a God, but it's not a an entity like the little old man with a beard that a lot of people push, or that you know the wrathful God. And you know, there's there's over eleven thousand religions on the planet right now, and they have over eleven thousand you know experiences and and images and doctrines. It's amazing, but they go far beyond that, and they they consider it more of a divine intelligence. It's a creative intelligence. It's the it's the one consciousness that encompasses all consciousness on all planes and all dimensions throughout the universe-that cosmic glue that holds everything together-and they just have a whole different image of it. It's a much more expanded image.
+They do believe in a God, but it's not a an entity like the little old man with a beard that a lot of people push, or that you know the wrathful God. And you know, there's over 11,000 religions on the planet right now, and they have over 11,000 you know experiences and images and doctrines. It's amazing, but they go far beyond that, and they consider it more of a divine intelligence. It's a creative intelligence. It's the one consciousness that encompasses all consciousness on all planes and all dimensions throughout the universe-that cosmic glue that holds everything together-and they just have a whole different image of it. It's a much more expanded image.
 
 [00:23:24] Art Bell:  
 All right, but not the God of our Bible.
@@ -206,7 +206,7 @@ Well, the gods of our Bible. There was more than one God of the Bible, and a lot
 For exactly the reason that you mentioned, all these religions here on Earth, no matter where you go, no matter to the deepest, darkest jungle, something is worshipped. You know, so worship is what's right word. Universal, it's universal, and I'm no different. So I believe there is a creator, James, and apparently they do too. And that's kind of, I guess, what I I wanted to know. They're watching our environment deteriorate, they're watching our continued more more than not misbehavior. At any point, is it your impression they will intervene if things continue to go downhill to the point where we're all threatened or our existence is threatened? At any point, would they intervene or would they watch it all collapse upon us?
 
 [00:25:07] James Gilliland:  
-Well, there's there's a limit to allowing. They let things go so far, and they know that we gain wisdom through experience, and sometimes we have to walk through our creations before we gain the wisdom from it. And they also know that we're eternal souls, but they really feel a planet and a civilization is a terrible thing to waste, and so they they're doing all they can right now to help us and assist us in in more ways unseen, but
+Well, there's a limit to allowing. They let things go so far, and they know that we gain wisdom through experience, and sometimes we have to walk through our creations before we gain the wisdom from it. And they also know that we're eternal souls, but they really feel a planet and a civilization is a terrible thing to waste, and so they're doing all they can right now to help us and assist us in more ways unseen, but
 
 [00:25:35] Art Bell:  
 All right. Do you know any of those ways? Do you know anything they're doing?
@@ -230,10 +230,10 @@ For making it this far. Anyway,
 Yeah.
 
 [00:26:56] James Gilliland:  
-Hey, considering all the amazing work you've been doing, and also, too, congratulations on on Asia Bell, your daughter. I I've kind of sensed her energy, and she's got some sweet, powerful energy. She's going to go places.
+Hey, considering all the amazing work you've been doing, and also, too, congratulations on Asia Bell, your daughter. I've kind of sensed her energy, and she's got some sweet, powerful energy. She's going to go places.
 
 [00:27:08] Art Bell:  
-She's something else. Believe me, she's something else. I, you know, I don't want to sound like a, you know, a proud, beaming daddy, but I am, and she is the most aware. Ah, she actually stayed awake almost eight hours today, and that's that's ridiculous. I mean, she was born May thirtieth, and if ever, I'll tell you, James, if ever there was an old soul,
+She's something else. Believe me, she's something else. I, you know, I don't want to sound like a, you know, a proud, beaming daddy, but I am, and she is the most aware. Ah, she actually stayed awake almost eight hours today, and that's ridiculous. I mean, she was born May 30, and if ever, I'll tell you, James, if ever there was an old soul,
 
 [00:27:33] James Gilliland:  
 mm-hmm.
@@ -248,25 +248,25 @@ I've had three face-to-face encounters, and some of the people that have come to
 Right?
 
 [00:28:00] James Gilliland:  
-And you know, we had everything from spontaneous healings that were very well documented that happened to people seeing beings appear to them. A lot of things happening in the dream state, a lot of healing, a lot of information, you know, transferred. So there's all-it's not just myself. This is happening with. It's happening with a lot of people globally right now, and this is just a hot spot where the veils are very thin, and people can have those experiences. And you know, we're going to do it again this July sixth through eighth. We're having another big Science Spirit and World Transformation Conference, and so people can come out and have their own transformation process.
+And you know, we had everything from spontaneous healings that were very well documented that happened to people seeing beings appear to them. A lot of things happening in the dream state, a lot of healing, a lot of information, you know, transferred. So there's all-it's not just myself. This is happening with. It's happening with a lot of people globally right now, and this is just a hot spot where the veils are very thin, and people can have those experiences. And you know, we're going to do it again this July 6 through 8. We're having another big Science Spirit and World Transformation Conference, and so people can come out and have their own transformation process.
 
 [00:28:41] Art Bell:  
-Is there is there any way that you can be fairly sure that one of during one of these events something interesting will happen, or could it all fall flat and a couple days go by and nothing at all happens?
+Is there any way that you can be fairly sure that one of during one of these events something interesting will happen, or could it all fall flat and a couple days go by and nothing at all happens?
 
 [00:28:54] James Gilliland:  
-You know, they've never let us down. The I'm still getting reports from people that were here and saw. I mean, one guy saw a huge triangle ship come over and he was beaming it with that 30 mile laser, and it actually slowed down and stopped. And and some of the people freaked out when they got really scared when it stopped, and then it just took off again and moved on. So they they sense the energy of the group, and they see where you're at in consciousness, and if you're ready. But if there's fear, they just you know they'll stop and scan you and go, nah, they're not ready yet, and they just move on.
+You know, they've never let us down. The I'm still getting reports from people that were here and saw. I mean, one guy saw a huge triangle ship come over and he was beaming it with that 30 mile laser, and it actually slowed down and stopped. And some of the people freaked out when they got really scared when it stopped, and then it just took off again and moved on. So they sense the energy of the group, and they see where you're at in consciousness, and if you're ready. But if there's fear, they just you know they'll stop and scan you and go, nah, they're not ready yet, and they just move on.
 
 [00:29:30] Art Bell:  
 All right. Well, obviously you are in a hot spot. Are there any other hot spots equivalent to where you are that you're aware of around the world right now?
 
 [00:29:39] James Gilliland:  
-Well, you know, Mexico is having just phenomenal footage. I've seen hundreds, if not thousands, of ships video footage of ships in the sky, and it's just amazing. And low flying metallic ships flying over cities and and you know houses, you know, it's got telephone poles in them in the footage and everything. So you have really good reference points and Lima, Peru, is now becoming an incredible hotspot. It's always had UFO activity, but there seems to be huge flotillas coming into Lima, Peru, right now. So, a lot of these you might call them power spots. This this place where we live is a power spot as well. They're kind of like vortices of energy, and and you'll see them around the pyramids and around you know even Iraq and Iran are seeing ships in the sky and they're not knowing what to do about them because you know they're scrambling.
+Well, you know, Mexico is having just phenomenal footage. I've seen hundreds, if not thousands, of ships video footage of ships in the sky, and it's just amazing. And low flying metallic ships flying over cities and you know houses, you know, it's got telephone poles in them in the footage and everything. So you have really good reference points and Lima, Peru, is now becoming an incredible hotspot. It's always had UFO activity, but there seems to be huge flotillas coming into Lima, Peru, right now. So, a lot of these you might call them power spots. This place where we live is a power spot as well. They're kind of like vortices of energy, and you'll see them around the pyramids and around you know even Iraq and Iran are seeing ships in the sky and they're not knowing what to do about them because you know they're scrambling.
 
 [00:30:32] Art Bell:  
 Well, I'm a little suspicious of anything over Iraq and Iran. If we've got anything new and whiz-bangy, I'm sure we're using it there.
 
 [00:30:41] James Gilliland:  
-Oh yeah, I'm sure we are, and and there's other things watching that as well.
+Oh yeah, I'm sure we are, and there's other things watching that as well.
 
 [00:30:44] Art Bell:  
 I mean, after all, James, even you would have to admit that a lot of what we call UFOs probably are test aircraft of our own. I mean, that's just a fact of life.
@@ -275,28 +275,28 @@ I mean, after all, James, even you would have to admit that a lot of what we cal
 Oh, there definitely are some. We've been back engineering UFOs for quite some time, and I know some of the people involved in that, and we definitely do have some models. But but I've actually had some of those people here, and they've seen the ships here, and they said those aren't ours. We don't know who those are because these are massive, and they do things that our ships can't do, and and you know these guys know what they're looking at.
 
 [00:31:23] Art Bell:  
-I'm interested in the manner of contact. Okay, they're not going to governments. They're not going to our leaders. They're making contact with people like you, and as you mentioned in Mexico, for example, it's now become so common that a lot of the Mexican people just sort of almost take it for granted, and and don't even report these things anymore. So I'm trying to figure out how they're going to initiate change from the bottom up.
+I'm interested in the manner of contact. Okay, they're not going to governments. They're not going to our leaders. They're making contact with people like you, and as you mentioned in Mexico, for example, it's now become so common that a lot of the Mexican people just sort of almost take it for granted, and don't even report these things anymore. So I'm trying to figure out how they're going to initiate change from the bottom up.
 
 [00:31:53] James Gilliland:  
-Well, it's mainly done through consciousness. We've got a lot of information about that. There, if you understand the vibrational continuum, it goes from a physical reality to energy to light, and then into consciousness, and they're working down through that vibrational continuum to create change. And everything begins in in consciousness and quantum physics is teaching us that you know this theory now and it's actually fast becoming a fact with a lot of Bruce Lipton's work out there and you know What the Bleep and these other movies they're they're actually realizing that consciousness is you know the creator of our tomorrow. So they are working a lot with inspiration through higher consciousness and energy and they're changing the collective consciousness grid on the planet and they're making changes on that level and it's very hard now to hold on to those energies of tyranny and againstness and separation and the ignorance of the past you know and the people that arrogantly believe they're beyond karma and you know those those mindsets have a frequency or a vibration to them and they're just getting hammered with these new frequencies coming in right now, and and that's the way, you know, they work in their process of you know the awakening healing of humanity.
+Well, it's mainly done through consciousness. We've got a lot of information about that. There, if you understand the vibrational continuum, it goes from a physical reality to energy to light, and then into consciousness, and they're working down through that vibrational continuum to create change. And everything begins in consciousness and quantum physics is teaching us that you know this theory now and it's actually fast becoming a fact with a lot of Bruce Lipton's work out there and you know What the Bleep and these other movies they're actually realizing that consciousness is you know the creator of our tomorrow. So they are working a lot with inspiration through higher consciousness and energy and they're changing the collective consciousness grid on the planet and they're making changes on that level and it's very hard now to hold on to those energies of tyranny and againstness and separation and the ignorance of the past you know and the people that arrogantly believe they're beyond karma and you know those mindsets have a frequency or a vibration to them and they're just getting hammered with these new frequencies coming in right now, and that's the way, you know, they work in their process of you know the awakening healing of humanity.
 
 [00:33:08] Art Bell:  
 Okay, is it your opinion that they react to directed intent, you know, directed consciousness?
 
 [00:33:16] James Gilliland:  
-Oh, hundred percent. They, if you can raise your frequency and put the intent out there, and send out that love and joy and bliss, the mind in which you seek is the mind in which you're going to connect.
+Oh, 100%. They, if you can raise your frequency and put the intent out there, and send out that love and joy and bliss, the mind in which you seek is the mind in which you're going to connect.
 
 [00:33:28] Art Bell:  
 So, if somebody's out there right now, and they want contact, you're suggesting they can get it.
 
 [00:33:36] James Gilliland:  
-They can. They can put out the intent, and it'll come as close as they're ready for it. And if they get into fear, it'll usually back off and move away. But if they, if they focus on just that love and joy and bliss, and they have pure heart and open mind, you know, pure intent, they're going to have an experience. They they're looking for people like that to to assist them in this awakening healing process.
+They can. They can put out the intent, and it'll come as close as they're ready for it. And if they get into fear, it'll usually back off and move away. But if they, if they focus on just that love and joy and bliss, and they have pure heart and open mind, you know, pure intent, they're going to have an experience. They're looking for people like that to assist them in this awakening healing process.
 
 [00:34:00] Art Bell:  
 Anything about it? Abductions now. Abductions for the most part, James, are considered kind of negative. I mean, it's kind of like kidnapping, right? So, have they ever related anything to you about the taking of a cows, the taking of people, the against their will, that sort of thing? Do you know anything about that?
 
 [00:34:25] James Gilliland:  
-Yes, I do. That's not really my focus. There's a lot of other people, you know, they just had a kind of an abduction that happened. I was in Yelm working on a movie. There's a world premiere movie that that's going to be screened at the conference, and it's Contact Has Begun with me, James Gilliland, and it's called His Story. And people can see the trailer on the website. But I was there going to Yelm to do this trailer, and they actually abducted these people right off the rooftop at Walmart. They're building a Walmart there, and Linda Moulton Howe actually did a story on that on Coast to Coast. I can't remember if she was with you or
+Yes, I do. That's not really my focus. There's a lot of other people, you know, they just had a kind of an abduction that happened. I was in Yelm working on a movie. There's a world premiere movie that's going to be screened at the conference, and it's Contact Has Begun with me, James Gilliland, and it's called His Story. And people can see the trailer on the website. But I was there going to Yelm to do this trailer, and they actually abducted these people right off the rooftop at Walmart. They're building a Walmart there, and Linda Moulton Howe actually did a story on that on Coast to Coast. I can't remember if she was with you or
 
 [00:35:06] Art Bell:  
 No, not me.
@@ -308,10 +308,10 @@ It's probably with George. I think it was, but it's amazing.
 Taken from the roof of Walmart.
 
 [00:35:13] James Gilliland:  
-Yeah, these roofers were up on the roof and the inspector was up there with them and they all got abducted and it was pretty amazing and and their story was that they came back and when they started talking about 2012 they all started crying and they it was very upsetting for them because they said that they met a beautiful woman and she showed them the future and she and and also gave them a warning said you've got to change your ways and when when they were when you bring up 2012 they it they start getting tear eyed.
+Yeah, these roofers were up on the roof and the inspector was up there with them and they all got abducted and it was pretty amazing and their story was that they came back and when they started talking about 2012 they all started crying and they it was very upsetting for them because they said that they met a beautiful woman and she showed them the future and she and also gave them a warning said you've got to change your ways and when they were when you bring up 2012 they it they start getting tear eyed.
 
 [00:35:46] Art Bell:  
-All right, did they did they go beyond tears and explain what we can expect without any change between now and 2012?
+All right, did they go beyond tears and explain what we can expect without any change between now and 2012?
 
 [00:35:54] James Gilliland:  
 Well, you know what, I've been doing my darndest to get a hold of them, but I've been receiving the same information, but I've been trying to get it validated from a second source. And
@@ -320,37 +320,37 @@ Well, you know what, I've been doing my darndest to get a hold of them, but I've
 Well, just give me what you've got from a single source.
 
 [00:36:08] James Gilliland:  
-Yeah, they don't want to talk about it right now. They don't. They're they're leery of losing their jobs and things like that, so they they want to keep quiet about.
+Yeah, they don't want to talk about it right now. They don't. They're leery of losing their jobs and things like that, so they want to keep quiet about what they're doing.
 
 [00:36:16] Art Bell:  
 Well, without naming names, can you tell me what they told you?
 
 [00:36:20] James Gilliland:  
-Well, basically, I didn't talk to him. I got the information from from her report, Linda Moulton Howe's report.
+Well, basically, I didn't talk to him. I got the information from her report, Linda Moulton Howe's report.
 
 [00:36:27] Art Bell:  
 Oh, okay.
 
 [00:36:27] James Gilliland:  
-And it was very clear on there. And then I then I called the inspector's office and I called around, and I just got kind of a secondhand story about this. And so I haven't been able to interview any of the guys. If any of those guys are there, they can contact me through the ECETI website or even contact you and fill you in on the rest of the story. But it's the same thing I've been seeing. You know, it's the same thing you've written your book about. It's the global warming and the Earth changes, and and you know we are in dire straits right now. We're going to need all the help we can get to get through these times, and that's exactly why I'm working with these beings because I really believe they're our best shot right now.
+And it was very clear on there. And then I called the inspector's office and I called around, and I just got kind of a secondhand story about this. And so I haven't been able to interview any of the guys. If any of those guys are there, they can contact me through the ECETI website or even contact you and fill you in on the rest of the story. But it's the same thing I've been seeing. You know, it's the same thing you've written your book about. It's the global warming and the Earth changes, and you know we are in dire straits right now. We're going to need all the help we can get to get through these times, and that's exactly why I'm working with these beings because I really believe they're our best shot right now.
 
 [00:37:09] Art Bell:  
-Well, I hope they step forward and help us in in some big ways because we really, really need it, James.
+Well, I hope they step forward and help us in some big ways because we really, really need it, James.
 
 [00:37:16] James Gilliland:  
-We definitely do. Considering what's coming, you know, we've got an incredible increase. You know, the the with storms and tornadoes and hurricanes, that's all going to be on the increase. Earthquakes, volcanoes. You know, we've got a slight pole shift we're going to be experiencing. There's a lot of things that are coming up, and and the ships that these beings have, some of them are miles and miles wide, and they can alter continents and things like that. So, if we get our act together as a species down here and start asking for help and clean up our consciousness, you know, the help is there to turn these things around.
+We definitely do. Considering what's coming, you know, we've got an incredible increase. You know, the with storms and tornadoes and hurricanes, that's all going to be on the increase. Earthquakes, volcanoes. You know, we've got a slight pole shift we're going to be experiencing. There's a lot of things that are coming up, and the ships that these beings have, some of them are miles and miles wide, and they can alter continents and things like that. So, if we get our act together as a species down here and start asking for help and clean up our consciousness, you know, the help is there to turn these things around.
 
 [00:37:53] Art Bell:  
 Boy, I don't know. I would like to say that human behavior is on the mend and that some new consciousness is descending on the human psyche, but I don't know, James. I don't know that I've seen it yet.
 
 [00:38:06] James Gilliland:  
-Yeah, it's kind of like we were talking about. It's a grassroots thing. If if you talk to most of the common people, they basically want to live in harmony with each other, and they they don't really want to destroy the environment, and you know they they have the right consciousness. And as you move up the line, and you get up, you know, into the leadership levels, that's where the real change has to happen because, you know, they're leading us down the downward spiral. And
+Yeah, it's kind of like we were talking about. It's a grassroots thing. If you talk to most of the common people, they basically want to live in harmony with each other, and they don't really want to destroy the environment, and you know they have the right consciousness. And as you move up the line, and you get up, you know, into the leadership levels, that's where the real change has to happen because, you know, they're leading us down the downward spiral. And
 
 [00:38:32] Art Bell:  
 So that's where it's least likely going to change is at the higher levels. When you obtain some manner of comfort, industrialization, and wealth, you want to maintain it, and you can't blame those who want it. When you look at India and you look at China, you look at the industrialization that's going on right now and the use of fossil fuels. I you can't really raise hell about it. They only want what we have, James, and and why shouldn't they?
 
 [00:39:05] James Gilliland:  
-You know, they could have more than we have, and we probably will see this happen in other countries due to the resistance in this country. But you'll probably see these water technologies and these fuelless energy technologies. All of these things are probably going to come out through other countries, which is very sad, and it's going to leave America in the dust. And and it's mainly again due to you know our leadership. I've only seen two. I don't watch TV, and I'm not you know really into that. I get on the internet once in a while, and I mean I'm not a political person, but probably I think Ron Paul and Dennis Kucinich are about the only ones I've seen with the courage and the integrity to say it like it is.
+You know, they could have more than we have, and we probably will see this happen in other countries due to the resistance in this country. But you'll probably see these water technologies and these fuelless energy technologies. All of these things are probably going to come out through other countries, which is very sad, and it's going to leave America in the dust. And it's mainly again due to you know our leadership. I've only seen two. I don't watch TV, and I'm not you know really into that. I get on the internet once in a while, and I mean I'm not a political person, but probably I think Ron Paul and Dennis Kucinich are about the only ones I've seen with the courage and the integrity to say it like it is.
 
 [00:39:44] Art Bell:  
 Okay, listen, we're out of time. We'll do a whole show in the near future. You've got something you want to plug? Do it quick.
@@ -386,7 +386,7 @@ Happy Father's Day.
 And Father's Day. Yes, yes. Every few years, Father's Day rolls around on June seventeenth, Sunday, as the day I was born, and this is one of those. Anyway, it's great to have you back, and and very interesting topic. Noise. I I lived, as you know, for eight months in the Philippines, and in the Philippines, Bart, noise is part of the culture, and I mean very seriously. So every little store has speakers out blasting at ear-splitting levels. I mean, it's just part of the culture. And when I brought Airyn to America, the first thing that hit her, as the noise hit me when I got there, was the amazing by contrast silence. It was bothersome.
 
 [00:42:54] Bart Kosko:  
-Well, enjoy it while it lasts, Art, because I think you've got a taste of things to come. Those those stereo systems are becoming more frequent, more powerful, and it's not going to go in the other direction.
+Well, enjoy it while it lasts, Art, because I think you've got a taste of things to come. Those stereo systems are becoming more frequent, more powerful, and it's not going to go in the other direction.
 
 [00:43:05] Art Bell:  
 What made you even decide to look into the subject of noise?
@@ -401,16 +401,16 @@ But
 The other reason, Art, is I hate noise.
 
 [00:44:26] Art Bell:  
-I I do too. And what I was about to say is, I go into a restaurant, for example, and it is-I mean, it is so annoying. Noise starts, and you can have a large group of people, and it's relatively quiet, or like a group of-I I don't know-mindless sheep. It starts getting louder and louder and louder and louder, and the louder it gets, the louder it gets, because nobody can hear the person across from them, across table from them, and so they start talking louder, and pretty soon it's unbearable.
+I do too. And what I was about to say is, I go into a restaurant, for example, and it is-I mean, it is so annoying. Noise starts, and you can have a large group of people, and it's relatively quiet, or like a group of-I don't know-mindless sheep. It starts getting louder and louder and louder and louder, and the louder it gets, the louder it gets, because nobody can hear the person across from them, across table from them, and so they start talking louder, and pretty soon it's unbearable.
 
 [00:45:00] Bart Kosko:  
-In fact, I call that the the restaurant effect. It's like the cocktail party effect, when several people are talking and trying to pick out the voice in the background. The restaurant effect, just as you described it, is such that if you and I are talking, we now are, we have an average signal to noise ratio between us. And as the ambient background noise increases, we have to speak louder, to maintain that same ratio. But as we do that, we contribute to this collective failure of raising the overall noise level for everybody else. Who then they have to respond by raising their signal level, which is noise to us. And before you know it, for a fixed audience, it can only get louder. It gets louder and louder until people are almost shouting. In some cases, if you go into a modern bar where the music, the background ambient music is so loud, they really are shouting. But it doesn't go in the other direction really until people start to leave.
+In fact, I call that the restaurant effect. It's like the cocktail party effect, when several people are talking and trying to pick out the voice in the background. The restaurant effect, just as you described it, is such that if you and I are talking, we now are, we have an average signal to noise ratio between us. And as the ambient background noise increases, we have to speak louder, to maintain that same ratio. But as we do that, we contribute to this collective failure of raising the overall noise level for everybody else. Who then they have to respond by raising their signal level, which is noise to us. And before you know it, for a fixed audience, it can only get louder. It gets louder and louder until people are almost shouting. In some cases, if you go into a modern bar where the music, the background ambient music is so loud, they really are shouting. But it doesn't go in the other direction really until people start to leave.
 
 [00:45:48] Art Bell:  
 I hate that, and and of course I don't go to bars. I don't drink. I'm not a drinker, so I have an aversion to to bars in general, and particularly where they have either a jukebox going full blast or a band going full blast, and you can't have an enjoyable quiet dinner conversation. You can't do it.
 
 [00:46:10] Bart Kosko:  
-I agree fully. Last time I was at a place that had a band, hard was friend of mine came. This is fifteen twenty years ago. Wanted to go to Sunset Boulevard. Wanted to go the Whisky a Go Go where the Doors started out, and we went there like one or two in the morning, and everybody's wearing black leather jackets, and the music was so loud. I think terrible too, but just in this this heavy metal music, and I remember one woman in a black leather jacket was holding her little baby in the midst of that. Just thinking about all that shock wave energy going into the into that young brain.
+I agree fully. Last time I was at a place that had a band, hard was friend of mine came. This is 15, 20 years ago. Wanted to go to Sunset Boulevard. Wanted to go the Whisky a Go Go where the Doors started out, and we went there like one or two in the morning, and everybody's wearing black leather jackets, and the music was so loud. I think terrible too, but just in this heavy metal music, and I remember one woman in a black leather jacket was holding her little baby in the midst of that. Just thinking about all that shock wave energy going into the into that young brain.
 
 [00:46:46] Art Bell:  
 There are, there are some technologies that allow you to put on some headphones. You know, they're advertised widely on TV.
@@ -431,7 +431,7 @@ In other words, cancel it,
 Which cancels exactly. So you can have waves. One wave, the peak comes in at the trough of the other. If you do a lot of that, though, there's still a background hum. So on an airplane, it's very effective because you get a good sense of the the changes in the engine noise. And a helicopter, it's tougher. I had a student did a project on that recently, and there's so many different kinds of rotor noise and other noise. And the helicopter is more difficult. Had other students go to the Harbor Freeway, which is right next to USC, stand over it on a bridge and take measurements during rush hour, and the bulk of the noise you can cancel. It'll gonna have this humming sound, but when there's an impulse of noise, a car honking or something else making a lot of noise, an engine backfiring, that you can't cancel, and it'll come through.
 
 [00:48:15] Art Bell:  
-You can't cancel it because the processor can't can't get hold of it quick enough to to cancel it. To
+You can't cancel it because the processor can't get hold of it quick enough to cancel it. To
 
 [00:48:22] Bart Kosko:  
 Kill it off, it really comes down to signal plus noise minus noise. And if your estimate of that noise is good enough, you know, it literally kills it off as subtraction mathematically. But the trouble is, it won't be good enough for a quick impulse, like all of a sudden someone, which could happen around Los Angeles, a gunfire shooting a gun. You won't be able to do that now. If you had a an overall pattern of gunfire, you could probably develop some smart techniques. But the
@@ -488,25 +488,25 @@ Right.
 And so it's probably in some cases getting amplified and quite loud. Other stations have a lot of dynamic range, and they might just hear it at a very low level. But it's there, and so it's noise. You say noise? Noise is become a legal nuisance. In other words, we're beginning to get legislation about noise.
 
 [00:51:31] Bart Kosko:  
-Yeah, lots of legislation about noise. It really started about eighty years ago with zoning statutes, and of all things, piggeries. As as urban centers started colliding with with farms and the like, the smell of pigs, the sounds of pigs. There are a lot of there's a lot of case law about that. And over time, I think the economist's argument won, saying, look, it's just too difficult or to to litigate each case of a of a noise violation of a private nuisance. Right up to today, when someone's playing a boombox or speaking loudly into a cell phone, it's a lot easier to have an overall rule, whether it's put out by the government or your employer, or simply recommended by a friend. That has been codified. There are federal rules. There's OSHA rules for heavy industry type things and a variety of other things. But increasingly in cities, you have most cities have noise ordinances and technically decibel level measurements that you're not supposed to go beyond, but they're not heavily enforced.
+Yeah, lots of legislation about noise. It really started about 80 years ago with zoning statutes, and of all things, piggeries. As urban centers started colliding with farms and the like, the smell of pigs, the sounds of pigs. There are a lot of there's a lot of case law about that. And over time, I think the economist's argument won, saying, look, it's just too difficult or to litigate each case of a noise violation of a private nuisance. Right up to today, when someone's playing a boombox or speaking loudly into a cell phone, it's a lot easier to have an overall rule, whether it's put out by the government or your employer, or simply recommended by a friend. That has been codified. There are federal rules. There's OSHA rules for heavy industry type things and a variety of other things. But increasingly in cities, you have most cities have noise ordinances and technically decibel level measurements that you're not supposed to go beyond, but they're not heavily enforced.
 
 [00:52:34] Art Bell:  
 No, you still see a lot of cars. I was in Las Vegas the other day for a doctor's appointment, and why is it that people feel it's so cool to remove a muffler? It's a small thing, but it's not so small. I mean, a car without a muffler is very, very noisy.
 
 [00:52:56] Bart Kosko:  
-Yes, it is. Yeah, this is the problem. The the economic structure of noise is a market failure. Somebody's getting a benefit. The person who removed that muffler is getting whatever benefit they get from that. But they're imposing all these costs on third parties and not having to pay for it, and that's not economically efficient. And that argues whether we like it or not, but we don't. But it really does argue for some kind of coercion, some kind of government action, and that's the basis of noise ordinances, whether they're muffler rules or something comparable.
+Yes, it is. Yeah, this is the problem. The economic structure of noise is a market failure. Somebody's getting a benefit. The person who removed that muffler is getting whatever benefit they get from that. But they're imposing all these costs on third parties and not having to pay for it, and that's not economically efficient. And that argues whether we like it or not, but we don't. But it really does argue for some kind of coercion, some kind of government action, and that's the basis of noise ordinances, whether they're muffler rules or something comparable.
 
 [00:53:27] Art Bell:  
 Do you actually think that we might ban cell phones in public places?
 
 [00:53:34] Bart Kosko:  
-You know, I think we might in places like libraries, and they certainly are banned on the on the airplane once you take off, but for kind of a questionable reason of whether that cell phone could interfere with electronics.
+You know, I think we might in places like libraries, and they certainly are banned on the airplane once you take off, but for kind of a questionable reason of whether that cell phone could interfere with electronics.
 
 [00:53:46] Art Bell:  
 I've always had high doubts about that.
 
 [00:53:48] Bart Kosko:  
-I do too, but I understand they don't want to take any any chances with that. And beyond that, Art, it's just hard to believe that that could that could happen. For example, California is about to implement a law that Governor Schwarzenegger signed that said you can still have speak on a cell phone a car, but you have to have both hands on the wheel. And some cities have, in places, have experimented with banning cell phones. But I don't think those politicians stay in office very long.
+I do too, but I understand they don't want to take any chances with that. And beyond that, Art, it's just hard to believe that that could happen. For example, California is about to implement a law that Governor Schwarzenegger signed that said you can still have speak on a cell phone a car, but you have to have both hands on the wheel. And some cities have, in places, have experimented with banning cell phones. But I don't think those politicians stay in office very long.
 
 [00:54:16] Art Bell:  
 Well, I have other complaints. You're a bright guy, Bart. Cell phone technology, in my estimation, while on the one hand has progressed, it has regressed. In other words, we've gone from the relatively good analog connections we had, correct, fairly good analog connections. They could be, could have been better, to really lousy, narrow, digital. I don't even, I barely recognize the voice on the other end, kind of connections, and I'm waiting for the first company to come along and actually increase bandwidth on cell phones and provide a really good, old-fashioned, honest-to-God connection.
@@ -515,10 +515,10 @@ Well, I have other complaints. You're a bright guy, Bart. Cell phone technology,
 You know, Art, I think that will happen someday, but right now there's so much competition.
 
 [00:55:03] Art Bell:  
-I know
+I know.
 
 [00:55:03] Bart Kosko:  
-For carriers that it's gone just as you know the other direction. A lot of the kids we teach at USC and our graduate program in signal processing go out and get jobs. They're the ones who drop your calls. They're the ones if you're in LA who who go around with antenna devices measuring the current signal strengths and they make decisions directly or algorithmically whether to add more bits, more juice to to your channel or to cut you off. It is tightly constrained. You know, those companies I think have fairly thin profit margins, but over time it should improve. But you're absolutely right. The quality isn't real great. I think, on the other hand, Art, other than folks like you have more experience in audio, I don't think there's a lot of consumer complaints about it.
+For carriers that it's gone just as you know the other direction. A lot of the kids we teach at USC and our graduate program in signal processing go out and get jobs. They're the ones who drop your calls. They're the ones if you're in LA who go around with antenna devices measuring the current signal strengths and they make decisions directly or algorithmically whether to add more bits, more juice to your channel or to cut you off. It is tightly constrained. You know, those companies I think have fairly thin profit margins, but over time it should improve. But you're absolutely right. The quality isn't real great. I think, on the other hand, Art, other than folks like you have more experience in audio, I don't think there's a lot of consumer complaints about it.
 
 [00:55:42] Art Bell:  
 Well, there ought to be.
@@ -527,16 +527,16 @@ Well, there ought to be.
 There may be
 
 [00:55:44] Art Bell:  
-Doing a you know so many people have cell phones now, Bart, that I would say seventy or eighty percent of the calls we get on a talk show like this, when we go to open lines, are from cell phones.
+Doing a you know so many people have cell phones now, Bart, that I would say 70% or 80% of the calls we get on a talk show like this, when we go to open lines, are from cell phones.
 
 [00:55:57] Bart Kosko:  
-That's right. You think about that, Art. All the different services available and how those manufacturers and providers have to cut those fees down to the to the bone. Many of them go under, and I think that's why you're not seeing the bandwidth you'd like to see.
+That's right. You think about that, Art. All the different services available and how those manufacturers and providers have to cut those fees down to the bone. Many of them go under, and I think that's why you're not seeing the bandwidth you'd like to see.
 
 [00:56:09] Art Bell:  
 I suppose, but you know, I for one would be willing to pay extra for a good connection, and I, I really think, Bart, that a lot of people would.
 
 [00:56:22] Bart Kosko:  
-Yeah, I think we'll get back to that premium service at some point, but I don't see it right now. Everything's headed towards the disposable, be more expensive to have more cell phones than ever. Again, cheaper cell phone service. On the other hand, you you have to admit, Art, it's quite reasonable the fee structure in cell phones now versus what it was say five years ago.
+Yeah, I think we'll get back to that premium service at some point, but I don't see it right now. Everything's headed towards the disposable, more inexpensive, have more cell phones than ever. Again, cheaper cell phone service. On the other hand, you have to admit, Art, it's quite reasonable the fee structure in cell phones now versus what it was say five years ago.
 
 [00:56:39] Art Bell:  
 Yes.
@@ -563,31 +563,31 @@ Now that you're a lawyer, you're going to be harder to talk to.
 Yeah, a little harder to talk to. But what the findings are-looking at the meta studies-that is, studies that look at all the other studies-that it tends to go both ways. And everyone's waiting for more data to come in. With the exception, usually, a recommendation in case of children, because they have thinner skulls and because their brains are developing, it probably makes sense to hedge your bets and give them a headset tuned down, and not have them spend a lot of time blasting radio frequency energy into their brains.
 
 [00:58:31] Art Bell:  
-It it must be a lot safer to get a Bluetooth device, put that on your ear, and put cell phone on your hip, right?
+It must be a lot safer to get a Bluetooth device, put that on your ear, and put cell phone on your hip, right?
 
 [00:58:38] Bart Kosko:  
 I think that would be.
 
 [00:58:40] Art Bell:  
-Huh. Are the cell phone manufacturers? I don't know why I'm asking a lawyer this. Are are are the cell phone manufacturers doing honest to God studies about the possible danger to people's brains by holding the cell phone close?
+Huh. Are the cell phone manufacturers? I don't know why I'm asking a lawyer this. Are the cell phone manufacturers doing honest to God studies about the possible danger to people's brains by holding the cell phone close?
 
 [00:58:55] Bart Kosko:  
-They really have done studies, Art, and as have a lot of other people in industry and the government. This is a worldwide phenomenon. I think Europe has probably done more. But there was an article not too long ago on IEEE Spectrum looking at the overall data, and it's that finding that so far we really can't say there's no immediate cause for alarm, but it's that difficulty of trying to prove a negative. And if you see, you know, any experience with the legal products liability, the potential downside is is enormous.
+They really have done studies, Art, and as have a lot of other people in industry and the government. This is a worldwide phenomenon. I think Europe has probably done more. But there was an article not too long ago on IEEE Spectrum looking at the overall data, and it's that finding that so far we really can't say there's no immediate cause for alarm, but it's that difficulty of trying to prove a negative. And if you see, you know, any experience with the legal products liability, the potential downside is enormous.
 
 [00:59:22] Art Bell:  
-Listen, if twenty years from now they find that
+Listen, if 20 years from now they find that
 
 [00:59:26] Bart Kosko:  
 Asbestos.
 
 [00:59:27] Art Bell:  
-Yeah, if twenty years from now they find that oh, there was there's been all kinds of damage, early Alzheimer's, all kinds of problems popping up. You guys who are lawyers, you're going to have a a field day.
+Yeah, if 20 years from now they find that oh, there was there's been all kinds of damage, early Alzheimer's, all kinds of problems popping up. You guys who are lawyers, you're going to have a field day.
 
 [00:59:38] Bart Kosko:  
 That's all too true.
 
 [00:59:40] Art Bell:  
-All right, hold it right there, Bart. Tonight's subject is noise. Although Bart is qualified to talk about all kinds of other things, like oh, for example, Heaven in a Chip. But we're gonna we're gonna cover noise, various kinds of noise, and in fact, coming up, how you can noise-proof your home, and if there's one place that you want noise-proof and you want quiet solitude, it would be your home. We'll talk about it in a moment. Bart Kosko is my guest, and we're talking about noise. It's actually a much more interesting topic than you might imagine. Noise is quite a study, and I wonder how it's affected your life. In a moment, we'll talk about how you can have a much less noisy home. We'll be right back. Interesting. I've got a couple of messages here. A couple. I've got hundreds. Somebody says they don't understand the the topic of noise. Let's see. Well, I'm not going to even give the name here in Kent, Washington. Says Happy birthday. Bart Kosko's a genius, but I don't understand the noise discussion. Isn't sound noise what you make of it? I love all sorts of music and sounds, but others others that would think is pure noise. I'd rather hear him talk about heaven on a chip. I will. We'll do a little bit of that. Noise, folks, is an extremely important of important part of your environment for the good or the bad of it. And for those who are understanding what we're talking about, how does how does one go about correcting minimizing the noise in your home, your castle, the one place you want it to be quiet.
+All right, hold it right there, Bart. Tonight's subject is noise. Although Bart is qualified to talk about all kinds of other things, like oh, for example, Heaven in a Chip. But we're gonna cover noise, various kinds of noise, and in fact, coming up, how you can noise-proof your home, and if there's one place that you want noise-proof and you want quiet solitude, it would be your home. We'll talk about it in a moment. Bart Kosko is my guest, and we're talking about noise. It's actually a much more interesting topic than you might imagine. Noise is quite a study, and I wonder how it's affected your life. In a moment, we'll talk about how you can have a much less noisy home. We'll be right back. Interesting. I've got a couple of messages here. A couple. I've got hundreds. Somebody says they don't understand the topic of noise. Let's see. Well, I'm not going to even give the name here in Kent, Washington. Says Happy birthday. Bart Kosko's a genius, but I don't understand the noise discussion. Isn't sound noise what you make of it? I love all sorts of music and sounds, but others that would think is pure noise. I'd rather hear him talk about heaven on a chip. I will. We'll do a little bit of that. Noise, folks, is an extremely important of important part of your environment for the good or the bad of it. And for those who are understanding what we're talking about, how does one go about correcting minimizing the noise in your home, your castle, the one place you want it to be quiet.
 
 [01:01:31] Bart Kosko:  
 Well, one thing, Art, is to replace tile floors with carpets. That may be the biggest thing you can do. You know, in corporations and the places, a lot of folks like tiles because it's easy to clean. But it just bounces the sound waves off and they ricochet around. You want something that absorbs the vibrations, sound.
@@ -623,7 +623,7 @@ Well, I live here in the desert, Bart, where heat is a big problem, noise is not
 Absolutely, it's insulation.
 
 [01:03:16] Art Bell:  
-Very good. That's that's just and and then the idea of putting something rubber under the appliances is superb. I bet that really cuts it down.
+Very good. That's just and then the idea of putting something rubber under the appliances is superb. I bet that really cuts it down.
 
 [01:03:27] Bart Kosko:  
 Cuts it down, and I think it helps clean things ultimately and move things.
@@ -638,10 +638,10 @@ You're welcome.
 Okay, have you done that in your own home?
 
 [01:03:41] Bart Kosko:  
-I've done some of that, and always doing more of it. But I I put up a lot of layers on the windows to to block out sound and light. I think also sleep better that way. And I go further. I like to sleep with a fan. I like to approximate that white noise sound of of a stream or fountain. And when it when it goes off, you know, much more likely to to hear the other sounds. But it tends to mask sounds. One of the big health problems with noise is lack of sleep or lower quality sleep. Yes. Another symptom of modern society.
+I've done some of that, and always doing more of it. But I put up a lot of layers on the windows to block out sound and light. I think also sleep better that way. And I go further. I like to sleep with a fan. I like to approximate that white noise sound of a stream or fountain. And when it goes off, you know, much more likely to hear the other sounds. But it tends to mask sounds. One of the big health problems with noise is lack of sleep or lower quality sleep. Yes. Another symptom of modern society.
 
 [01:04:13] Art Bell:  
-What is what is white noise, Bart?
+What is white noise, Bart?
 
 [01:04:16] Bart Kosko:  
 White noise is it doesn't technically exist, though we act like it does in science. White noise is noise where each hiss and pop in the noise, if you were to slow it down and play it, is completely independent of the one before it, just as if somebody were flipping a coin, and whether it comes up heads or tails is independent of the previous flip. But in fact, there's a little bit of correlation, and nothing's perfect. And if there's a little bit of correlation between each hiss and pop, then we usually call that pink noise. But if you were to put on sci-fi glasses and look at the spectrum of white noise, it'd be flat across a constant energy level across all the frequencies. Pink noise would gently roll off. Your ear actually hears it as white noise, and more correlated noise, which is created all kinds of real thermal processes around you and in you, that we call brown noise, and even more correlated noise, often called black noise. So there's a whole spectrum of colors in the analogy with visible light.
@@ -659,16 +659,16 @@ Yeah.
 Have a good spectrum and be approximately flat.
 
 [01:05:29] Art Bell:  
-Yeah, that's just taking a VHF radio with no signal, removing the squelch, and and that's basically that's almost white noise.
+Yeah, that's just taking a VHF radio with no signal, removing the squelch, and that's basically that's almost white noise.
 
 [01:05:37] Bart Kosko:  
-That's right. You know, a lot of electronic devices produce a kind of pink noise, crackle noise, popcorn noise. There's all kind in the book. I talk about forty different kinds in one section. But most attempts to to add noise to a system that we use use just what you did, something electronic or otherwise to generate that to approximate that. It's used in a variety of ways to to boost the energy of the signal, to hide things in the background, to mask it, and in some cases, even I discuss in the book to use it as a way to code. I mean, that's in effect what's going on a lot of those cell phones. All those signals are crossing in the air, and it's as if there's background noise. One analogy I heard once I think does this very effectively. If you're using what's called CDMA in your phone, code division multiple access, is if you're in a room and several people are talking, and each of the two people talking are speaking in a different foreign language, so you can understand each other, but all the other talking sounds like soft background noise. Now that's as opposed to putting each people each person in a separate room, which be frequency division multiplexing, the older way, or to say two people speak at a time, you go, then you go, then you go. That would be time division multiplexing, another older way. So it is a way of using, letting all this crosstalk interference create a kind of faint background noise.
+That's right. You know, a lot of electronic devices produce a kind of pink noise, crackle noise, popcorn noise. There's all kind in the book. I talk about 40 different kinds in one section. But most attempts to add noise to a system that we use just what you did, something electronic or otherwise to generate that to approximate that. It's used in a variety of ways to boost the energy of the signal, to hide things in the background, to mask it, and in some cases, even I discuss in the book to use it as a way to code. I mean, that's in effect what's going on a lot of those cell phones. All those signals are crossing in the air, and it's as if there's background noise. One analogy I heard once I think does this very effectively. If you're using what's called CDMA in your phone, code division multiple access, is if you're in a room and several people are talking, and each of the two people talking are speaking in a different foreign language, so you can understand each other, but all the other talking sounds like soft background noise. Now that's as opposed to putting each people each person in a separate room, which be frequency division multiplexing, the older way, or to say two people speak at a time, you go, then you go, then you go. That would be time division multiplexing, another older way. So it is a way of using, letting all this crosstalk interference create a kind of faint background noise.
 
 [01:06:58] Art Bell:  
 Okay. And you say that some white noise, kind of like, for example, a soft fan above you at night, is actually helps.
 
 [01:07:08] Bart Kosko:  
-It certainly helps threshold-like systems, thresholds like neurons that are on off switches, and your brain consists of a few hundred billion of those, and also throughout your body. That's a mathematical fact, something we call the forbidden interval theorem. You can prove that will occur. A lot of simulations have shown it. A variety of scientists have demonstrated it with different kinds of life forms. There's never been a demonstration of an internal noise source in a creature affecting other parts of body and improving it, but we have been able to take, we being my colleague, noise and add it to a system, and and improve the overall performance of the system. So it doesn't. That's called SR or stochastic resonance.
+It certainly helps threshold-like systems, thresholds like neurons that are on off switches, and your brain consists of a few hundred billion of those, and also throughout your body. That's a mathematical fact, something we call the forbidden interval theorem. You can prove that will occur. A lot of simulations have shown it. A variety of scientists have demonstrated it with different kinds of life forms. There's never been a demonstration of an internal noise source in a creature affecting other parts of body and improving it, but we have been able to take, we being my colleague, noise and add it to a system, and improve the overall performance of the system. So it doesn't. That's called SR or stochastic resonance.
 
 [01:07:51] Art Bell:  
 You broke up there.
@@ -677,7 +677,7 @@ You broke up there.
 I'm sorry. It's called stochastic resonance or SR.
 
 [01:07:55] Art Bell:  
-Okay. All right. You're now a lawyer. Are you going to are you going to use your law degree in in this area anywhere?
+Okay. All right. You're now a lawyer. Are you going to use your law degree in this area anywhere?
 
 [01:08:09] Bart Kosko:  
 You know, Art, my law degree is something I use largely for scholarly purposes. For example, working with the law school to set up a course on statistics and other types of uncertainty. I I want to help bridge scientists on the one hand and lawyers and judges on the other. Scientists need to learn a lot more about the law, especially intellectual property. And my experience that lawyers and judges need a great deal more about law. And and so it's more along those lines. An occasional incidental practice. And I did work, as you said at the outset, for the district attorney.
@@ -701,16 +701,16 @@ Well, I watch Law & Order. It's one of my favorite shows. And the moment the att
 And that's right. My experience at the DA's office, and I witnessed a lot of prosecutions, and I read hundreds of files and others. Is that usually the defendant hangs his or herself, usually himself, in that process of interrogation? Quite often. Look, the fact is, unlike TV, criminals often are not the sharpest tools in the shed, and they're often drunk, and it isn't clear why they're doing these things. They're drunk or drugged up, and the heat of passion, they say all kinds of incriminatory, incriminating things. I remember one case involving some local gangsters. The there was a fight in the parking lot, and the girl bit the fellow on the arm, and he was so mad about that that he wanted. He just kind of fessed up to everything. Was a big drug deal going on, and he thought that the DA would prosecute the girl for the bite. Well, they never did. The prosecutor has full discretion, but his admissions at that time sent him to prison.
 
 [01:11:30] Art Bell:  
-Fascinating. I've always wondered why it is legal in the process of an interrogation after the subject has been Mirandaized and so forth for the police to lie to the person being interrogated. I mean, you know, saying things like, "Well, your buddy Johnny in the other interrogation room just gave you up, so you might as well go ahead and tell us the story."
+Fascinating. I've always wondered why it is legal in the process of an interrogation after the subject has been Mirandized and so forth for the police to lie to the person being interrogated. I mean, you know, saying things like, "Well, your buddy Johnny in the other interrogation room just gave you up, so you might as well go ahead and tell us the story."
 
 [01:11:54] Bart Kosko:  
-You know, if you use the verb " lie," I think the legal system would say that's not permissible. But the fact is, most police departments in major cities are the policemen are trained on how to conduct interrogations. They they really push it to the limit on on rules like Miranda and related related decisions. I don't know if they lie, but they you know there's a but this way the Miranda rights are not nearly as powerful as you think they are. And by the way, most studies show almost all studies show that defendants simply waive them. That outside of TV, you don't see them carrying a lot of weight. But the key thing behind Miranda and and that kind of 1950s stuff that came out of where the police would give the third degree is that there be no coercion. And so once you've been notified that you're have a right to the attorney, been fully Mirandaized, and and you proceed with the interrogation. The nature of the questioning can be quite broad. Now, before that, it's very different.
+You know, if you use the verb "lie," I think the legal system would say that's not permissible. But the fact is, most police departments in major cities are the policemen are trained on how to conduct interrogations. They they really push it to the limit on on rules like Miranda and related related decisions. I don't know if they lie, but they you know there's a but this way the Miranda rights are not nearly as powerful as you think they are. And by the way, most studies show almost all studies show that defendants simply waive them. That outside of TV, you don't see them carrying a lot of weight. But the key thing behind Miranda and and that kind of 1950s stuff that came out of where the police would give the third degree is that there be no coercion. And so once you've been notified that you're have a right to the attorney, been fully Mirandaized, and and you proceed with the interrogation. The nature of the questioning can be quite broad. Now, before that, it's very different.
 
 [01:12:54] Art Bell:  
 Well, people are very easily intimidated. In other words, for example, once you request an attorney, at that point they are, if television is correct, which it frequently is not, you they have to stop and get you an attorney, don't they?
 
 [01:13:11] Bart Kosko:  
-Well, almost. Almost the Edwards rule. This in television is largely accurate here. That this is the one case, unlike the right to silence, where the police have the right to come back and reinitiate the interrogation. If you unequivocally, I stress that adverb there, unequivocally say, "I want my attorney" or " I want a attorney," then all questioning must cease. To go beyond that would be unconstitutional. But you have to make that crystal clear. It wouldn't be like, hey, wouldn't it be neat if I had an attorney? That that won't do. You have to state it quite clearly. Whether they have to go get it for you, get the attorney for you is different. But does start a process, and and any further questioning is forbidden.
+Well, almost. Almost the Edwards rule. This in television is largely accurate here. That this is the one case, unlike the right to silence, where the police have the right to come back and reinitiate the interrogation. If you unequivocally, I stress that adverb there, unequivocally say, "I want my attorney" or "I want a attorney," then all questioning must cease. To go beyond that would be unconstitutional. But you have to make that crystal clear. It wouldn't be like, hey, wouldn't it be neat if I had an attorney? That that won't do. You have to state it quite clearly. Whether they have to go get it for you, get the attorney for you is different. But does start a process, and and any further questioning is forbidden.
 
 [01:13:52] Art Bell:  
 Well, on the other hand, if you're so you're saying that you should do that, keep your mouth shut, get an attorney, even if you're innocent as new new driven snow, you can still get yourself in trouble. Or if you're really innocent, is it okay to say, look, no, I'll talk to you. What do you want to know? I didn't do a thing. So let's talk.
@@ -752,7 +752,7 @@ You know, sometimes you'll see decisions in the Supreme Court and elsewhere wher
 Wow.
 
 [01:18:25] Bart Kosko:  
-On the other hand, judges are supposed to resort to what's called equity and to deal with hardships like that, and that's where the the debate lies now.
+On the other hand, judges are supposed to resort to what's called equity and to deal with hardships like that, and that's where the debate lies now.
 
 [01:18:33] Art Bell:  
 Now that you're attorney, an attorney, is there any itch in you to to practice criminal law? Either side, you've done a little on one side. What about the other?
@@ -770,7 +770,7 @@ But patents and copyrights and trademark and trade secret and all the stuff that
 All right, Bart, hold it right there. Bart Kosko is my guest. I'm Art Bell. Ah, I see they've got me back in the U.S. That was a quick flight. Hi, everybody. Indeed, from the high desert, I am Art Bell. Doctor Bart Kosko is my guest. Degrees on degrees. He's now an attorney as well, and I do want to ask about patent law because it seems to me that in this technological world we live in, and it certainly is increasingly so, a lot of that which is sent to the patent office, and I don't want to bad-rap the patent office at all, but it's so complicated and so technological that I wonder, frankly, how they make judgments about what's a good and a bad invention these days. We'll ask in a moment. Caulking and the rubber under the fixtures, I'm really going to do that. A couple of interesting fast blasts here, opposite kind of one from New York City. Joanna says the main reason I'm considering moving out of Manhattan is the noise level of sound even makes sleeping difficult. My poor dog is a wreck because of the daily walks he does. They're filled with honks, booms, and bams, making the general hum an unending assault. And then from Oregon, ham operator there says, "Why can I only work if there's noise in the room? I need the TV or talk radio or something to function at my best." Thanks, jury. So there are two opposites, Bart: one who can't stand the noise, and the other who can't work and function without it.
 
 [01:21:24] Bart Kosko:  
-I think both points are accurate, and in particular, if it's light background noise, I find if it's music without words in it, like orchestral music, for me, that works just fine. If there's words in it, I find it distracting. I've told the story before how when I sat for the bar on the two days where everyone's typing madly, the typing creates a wonderful background approximation of white noise. Keeps the brain energized. On the day of all multiple choice, is dead quiet. You can hear every noise and every pin drop, literally, and it's very different. You get kind of tired too. So a little bit of noise energizes. Too much is is too much. I also like to comment on the the dog in New York. We know that noise does affect the environment and affects animals, but we haven't thought enough, I think, Art, about how it affects sea creatures. I touched on this in the book, but I have done a lot more research on it since.
+I think both points are accurate, and in particular, if it's light background noise, I find if it's music without words in it, like orchestral music, for me, that works just fine. If there's words in it, I find it distracting. I've told the story before how when I sat for the bar on the two days where everyone's typing madly, the typing creates a wonderful background approximation of white noise. Keeps the brain energized. On the day of all multiple choice, is dead quiet. You can hear every noise and every pin drop, literally, and it's very different. You get kind of tired too. So a little bit of noise energizes. Too much is too much. I also like to comment on the dog in New York. We know that noise does affect the environment and affects animals, but we haven't thought enough, I think, Art, about how it affects sea creatures. I touched on this in the book, but I have done a lot more research on it since.
 
 [01:22:14] Art Bell:  
 Oh.
@@ -791,7 +791,7 @@ Right.
 If you ever go underwater and you try to locate a sound, you really can't do it because it's about five times faster. The way you locate sound right now in air is the sound hits one ear a little faster than the other. Underwater, as far as your brain is concerned, it's hitting at the same time. You know, fish and sea creatures can't see but a few meters in the water, but they can hear up to kilometers, many kilometers, many, many, many miles. Some cases apparently hundreds of miles. So evolution has adapted sea creatures very differently than us. And when you start fiddling with their sonar structure, their brain structure, and bombarding them with with the kind of pressure waves, I mean, the waves that come from an airgun looking for oil, they're on the order of 200 to 230 decibels. So it's almost enough like being at the base of the space shuttle when it takes off. It's just incomprehensible. It's trillions of times louder than the noise in your room.
 
 [01:24:58] Art Bell:  
-Well, the the oceans are in enough trouble right now as it is, and sea life is certainly in enough trouble. And I was aware of the lawsuits in Hawaii.
+Well, the oceans are in enough trouble right now as it is, and sea life is certainly in enough trouble. And I was aware of the lawsuits in Hawaii.
 
 [01:25:08] Bart Kosko:  
 Right.
@@ -803,22 +803,22 @@ Is anybody raising any legal noise about what's going to occur near Australia ne
 You know, I don't know if there has been specific action. That's tough to do because of jurisdictional issues. Usually go to federal court and ask for an injunction. There's been a lot of those. Asking the Navy's agreed quite reasonably, I think, to study it more closely. At the same time, you know, they do have to test their submarines. The International Whaling Commission, backed by 200 top whale experts and scientists from around the world, have have come down opposed to it. You know, Europe has the European Union; it hasn't banned the use of that kind of sonar, but it has recommended it be avoided. I don't know if this particular action, Art, but everyone's watching it. It's a very big deal in the noise world because it's just about to have starts Tuesday and it goes on for about two weeks. There'll be up to, I think, seventeen thousand or so troops from the U.S. over there, and the exercise, including nuclear U.S. submarines.
 
 [01:26:04] Art Bell:  
-I must admit, I I haven't thought a lot about the noise except from the stories emanating from Hawaii,
+I must admit, I haven't thought a lot about the noise except from the stories emanating from Hawaii,
 
 [01:26:13] Bart Kosko:  
 Right?
 
 [01:26:14] Art Bell:  
-Because of the lawsuits, but yes, I guess undersea noise, and particularly as you point out, the airguns they use to look for oil-that's a lot of noise. And you know, the the ecological situation in the world right now is pretty delicate. So
+Because of the lawsuits, but yes, I guess undersea noise, and particularly as you point out, the airguns they use to look for oil-that's a lot of noise. And you know, the ecological situation in the world right now is pretty delicate. So
 
 [01:26:33] Bart Kosko:  
 It's very delicate. It's like the the case of the boombox. Somebody gets a benefit, or the muffler missing that you talked about, and the costs are imposed on third parties. You know, we have unintentionally polluted the oceans. I mean, I don't think anyone meant to do that, but it's a third-party market failure kind of thing. And we're doing it now in this noise way. I really wasn't aware of that until I researched this and didn't realize how it harms. And for example, squid seem to be very sensitive to noise. And once you have a a look at the crust, mining. Look at the crust through an air gun. Big schools of squid often just float up dead, and we just don't know how much damage it's causing and the stress effects. Although a lot of people are starting to look at it.
 
 [01:27:12] Art Bell:  
-All right, let's switch to for a moment patents. I'm very interested in that, and I wonder how these days, and whether the patent office is able to keep up with the kind of technological patents they're receiving or requests for patents they're receiving. Whether they have the the brain power in staff to make these kinds of judgments.
+All right, let's switch to for a moment patents. I'm very interested in that, and I wonder how these days, and whether the patent office is able to keep up with the kind of technological patents they're receiving or requests for patents they're receiving. Whether they have the brain power in staff to make these kinds of judgments.
 
 [01:27:38] Bart Kosko:  
-I don't want to question their brain power. I mean, after all, Albert Einstein was a patent examiner. But the staff, I think, is the issue. The money is the issue. They get over three hundred thousand filings a year. Art, as you said, these are real complicated.
+I don't want to question their brain power. I mean, after all, Albert Einstein was a patent examiner. But the staff, I think, is the issue. The money is the issue. They get over 300,000 filings a year. Art, as you said, these are real complicated.
 
 [01:27:50] Art Bell:  
 Right.
@@ -838,7 +838,7 @@ But you can do it in terms of how you fund. Somebody got a patent on how you fun
 Yeah.
 
 [01:29:02] Bart Kosko:  
-And and it's just real hard stuff.
+And it's just real hard stuff.
 
 [01:29:03] Art Bell:  
 Yeah, it's got to be hard. If you file, say, I don't know, a fairly complicated biomedical patent of some sort these days, what are you looking at in terms of cost, time before you finally get it or don't. What
@@ -850,7 +850,7 @@ First? There's several hundred dollars just naked filing fee. That's if you kind
 Oh my God!
 
 [01:29:52] Bart Kosko:  
-And so the trouble is the backlog has gotten worse. There's some patents that take up to seven or eight years to issue. So you would think it would be from date of issue. It used to be 17 years from the date the patent issued. That's no longer true. So it's 20 years, and just it just depends if it's a biotech patent. It's likely if it's something that really has economic merit to be heavily contested, and it can take quite a while. And then the law has changed radically just in the last two months about what happens after it's issued. But it's a crapshoot. It's very expensive. A tremendous amount of high tech innovation, the cash, the R&D money, are spent on on patent infringement and getting cross licenses, in general, IP litigation. And it's not frivolous litigation. This is complex stuff. I'll give you an example. One of the most famous cases in patent law recently had to do with the question: Who interprets the claims of a patent? Usually, about 20 claims. It's based on the old prospecting model of claims to land, and it had always been the case that a jury interpreted, because it's a matter of fact. But the Supreme Court looked at that, Justice Souter writing for the majority in 1996 in the so-called Markman case, and said, and they said nine to zero. No, this really should be for the judge because claims are like statutes. So suddenly the law changed. But the neat thing about the case to me was, as a fuzzy theorist, the whole dispute centered on one word, the word " inventory," and it had to do with automated dry cleaning. And the parties both had legitimate interpretations of that word. Words are vague. Words are fuzzy. And so you're going to, and they litigated that all the way to the Supreme Court.
+And so the trouble is the backlog has gotten worse. There's some patents that take up to seven or eight years to issue. So you would think it would be from date of issue. It used to be 17 years from the date the patent issued. That's no longer true. So it's 20 years, and just it just depends if it's a biotech patent. It's likely if it's something that really has economic merit to be heavily contested, and it can take quite a while. And then the law has changed radically just in the last two months about what happens after it's issued. But it's a crapshoot. It's very expensive. A tremendous amount of high tech innovation, the cash, the R&D money, are spent on on patent infringement and getting cross licenses, in general, IP litigation. And it's not frivolous litigation. This is complex stuff. I'll give you an example. One of the most famous cases in patent law recently had to do with the question: Who interprets the claims of a patent? Usually, about 20 claims. It's based on the old prospecting model of claims to land, and it had always been the case that a jury interpreted, because it's a matter of fact. But the Supreme Court looked at that, Justice Souter writing for the majority in 1996 in the so-called Markman case, and said, and they said nine to zero. No, this really should be for the judge because claims are like statutes. So suddenly the law changed. But the neat thing about the case to me was, as a fuzzy theorist, the whole dispute centered on one word, the word "inventory," and it had to do with automated dry cleaning. And the parties both had legitimate interpretations of that word. Words are vague. Words are fuzzy. And so you're going to, and they litigated that all the way to the Supreme Court.
 
 [01:31:26] Art Bell:  
 Wow.
@@ -865,7 +865,13 @@ Yeah.
 And this
 
 [01:32:03] Art Bell:  
-Well, let me tell you something, Bart. I have friends who do invent electronic things, new electronic things, and they are so fed up with the whole patent system that what they're doing is they're simply going ahead and manufacturing a product product X with this new invention in it, and they're saying, look, instead of getting involved in in patent law and lawsuits that are going to come out of it and all the rest of it, we might as well put this product on the market, make as much money as we can as fast as we can because we know somebody's going to steal it and not get involved in the in the big litigation that's sure to happen, and even trying to file a patent, just go ahead and market the damn thing, make the money, and be done with it.
+Well, let me tell you something, Bart. I have friends who do invent electronic things, new electronic things, and they are so fed up with the whole patent system
+
+[01:32:17] Bart Kosko:  
+I bet they are.
+
+[01:32:18] Art Bell:  
+That what they're doing is they're simply going ahead and manufacturing a product X with this new invention in it, and they're saying, look, instead of getting involved in patent law and lawsuits that are going to come out of it and all the rest of it, we might as well put this product on the market, make as much money as we can as fast as we can because we know somebody's going to steal it and not get involved in the big litigation that's sure to happen, and even trying to file a patent, just go ahead and market the damn thing, make the money, and be done with it.
 
 [01:32:58] Bart Kosko:  
 Here's the trouble with that, Art, and I understand the motivation and the frustration of the inventor in that case, because the average patent litigation case, again, I think it's $2 million now, but that's got to be on the downside. The cases I've been involved with, in different ways over the years, I've seen them up to $10 million, $15 million, $20 million in terms of litigation fees, and really warranted fees. The problem is, you go ahead and do that, Art, then you may be looking down the wrong side of the gun barrel because someone else has got a patent or is getting a patent, and and you may have to defend anyway against that. You might have been much better off having gone in and gotten the patent yourself.
@@ -874,10 +880,10 @@ Here's the trouble with that, Art, and I understand the motivation and the frust
 I don't think there's any easy way out of this.
 
 [01:33:31] Art Bell:  
-Yeah, apparently not. And I'll I'll bring that up, but that's finally the decision they came to. All right.
+Yeah, apparently not. And I'll bring that up, but that's finally the decision they came to. All right.
 
 [01:33:39] Bart Kosko:  
-So, but one of the thing, one decision you make as an inventor is, do I want to go with a patent, which in the best case is twenty years, or trade secret. I mean, Coca-Cola has done real well with its formula locked in a vault in Atlanta for over a hundred years. That would have run out on the patent. They had a patent, what's called a design patent on the shape of that bottle. They also have a trademark on it that's still good. That design patent ran out, but they had made the decision to just patent that technology. Well, it'd be a very different soft drink world.
+So, but one of the thing, one decision you make as an inventor is, do I want to go with a patent, which in the best case is 20 years, or trade secret. I mean, Coca-Cola has done real well with its formula locked in a vault in Atlanta for over 100 years. That would have run out on the patent. They had a patent, what's called a design patent on the shape of that bottle. They also have a trademark on it that's still good. That design patent ran out, but they had made the decision to just patent that technology. Well, it'd be a very different soft drink world.
 
 [01:34:08] Art Bell:  
 So what they have is a trade secret. In other words, they've got the secret in a vault, right? Somewhere, and that legally means what?
@@ -892,7 +898,7 @@ Okay, well that's a good tip I guess. So your advice to and we have many invento
 My advice is the same as before: get a lawyer and get a good one, and pay for it up front and do it right.
 
 [01:35:04] Art Bell:  
-Well, I I guess that's good advice. I guess it sounds like good advice for somebody in in your business.
+Well, I guess that's good advice. I guess it sounds like good advice for somebody in your business.
 
 [01:35:13] Bart Kosko:  
 My principal income is through books and the university, but I really think if you get involved in inventions and you want to make money on it, Art. There's so much. The hardest document in all of law to draft is not a contract, that's hard. It's a patent claim. It has to appropriately capture the invention, and you know as wide as you can throw the net and anticipate objections from opponents and from the patent and trademark office. And it has to prepare for a potential massive, little legal proceeding in civil court. Some of the most complex law there is. It's very difficult to balance the science on the one hand and the the law on the other. You need an expert to do that. And also, if you if someone sends you a letter, which happens all the time to companies saying, Hey, we think you're infringing our patent. Sign this licensing agreement, or else. You need to see an attorney.
@@ -901,7 +907,7 @@ My principal income is through books and the university, but I really think if y
 Okay, that it sure makes business a complicated affair, doesn't it?
 
 [01:36:06] Bart Kosko:  
-Does indeed.
+It does indeed.
 
 [01:36:07] Art Bell:  
 Albert Einstein published his first paper on the special theory of relativity in 1905. What did he contribute to the history of noise?
@@ -925,10 +931,10 @@ Brownian motions. When Robert Brown in the early 19th century looked at pollen g
 Right.
 
 [01:37:34] Bart Kosko:  
-So physical matter molecules are not in atoms. They're not like you you learned in grade school where they were like marbles together. They're they're always bouncing around, colliding, and they're not they don't look like marbles at all. They're actually clouds. It's a random froth, and the deeper you go into the universe, all the way down to Planck level, ten to minus forty three level, real tiny era area. It's random froth atop the froth, and Einstein really opened that door with his 1905 paper.
+So physical matter molecules are not in atoms. They're not like you learned in grade school where they were like marbles together. They're always bouncing around, colliding, and they're not they don't look like marbles at all. They're actually clouds. It's a random froth, and the deeper you go into the universe, all the way down to Planck level, 10 to the minus 43 level, real tiny area. It's random froth atop the froth, and Einstein really opened that door with his 1905 paper.
 
 [01:38:03] Art Bell:  
-Okay, Bart, if you could, we live in an amazing age. You know, with nanotechnology and all the the bio stuff that's going on. If you could be in any field right now, or let me restructure that. What do you think is the fastest, most productive, moving field of technology right now?
+Okay, Bart, if you could, we live in an amazing age. You know, with nanotechnology and all the bio stuff that's going on. If you could be in any field right now, or let me restructure that. What do you think is the fastest, most productive, moving field of technology right now?
 
 [01:38:25] Bart Kosko:  
 I think nanotech. I think I would combine chemistry with computer science, something like that.
@@ -940,7 +946,7 @@ Uh huh. Do you see that? I was about to ask. Do you see that in patent filings?
 Absolutely. It's the frontier. It's the real assault on matter underway right now. It's a golden age. It's a gold rush.
 
 [01:38:44] Art Bell:  
-A gold rush. So perhaps you can give us some idea after the break, which is coming up here shortly, of what we can expect. I know you you you keep an eye on patent filings, which means that you should have some idea of some of the real practical things that are about to happen in the nano world, right?
+A gold rush. So perhaps you can give us some idea after the break, which is coming up here shortly, of what we can expect. I know you keep an eye on patent filings, which means that you should have some idea of some of the real practical things that are about to happen in the nano world, right?
 
 [01:39:02] Bart Kosko:  
 Some idea.
@@ -961,7 +967,7 @@ Yes.
 How much so?
 
 [01:39:44] Bart Kosko:  
-I think quite radically. I think it changes how we manipulate the basic elements of electrons and photons, so-called fermions and bosons. We've done a lot of stuff with light. We're doing more things now with electricity, not at this macroscopic level, but at the nanoscopic level and and lower. And what I said before the break, I think, is and what we refer to Einstein is really the heart of it, the difficulty of it. Everything is random down there. Everything looks like noise, appears to be noise. And how do you work with that? How do you compute with that? Is the issue. And and to make the point a little more vividly, a student once asked me, " Well, what's the secret to the universe?" My answer was, " It's written in stone, on a grave in Austria, in Vienna, Austria, and it's on the grave of the great physicist Ludwig Boltzmann and says S equals k log W is the definition for entropy, the second law of thermodynamics that things get more disordered, and it was that S equals k log W, the fact that the there's a logarithm of something random, the W is like a probability, that led Max Planck to modern quantum mechanics. That was the insight of going over and viewing things now fundamentally from a random or noise-like perspective. Einstein came back to that in extended Brownian motion, but it starts there. Well, that's great. We can explain things, and it means today we usually work with averages. What we want to do, Art, is get down there in the small and work with individual photons and electrons as best we can, and in particular to create gates, on-off switches, ones or zeros, at least on average for quantum computing, for example, or nano computing, ANDs and ORs and NOTs and IFs and those kinds of things. And those are coming. Some of those there have been filings of patents, and we had I think a really big breakthrough last month in the journal Science from some French researchers. They demonstrated the first electron gun, where you can shoot a single electron, just like a gun, like a single photon, and that hadn't been done before. And you can approach quantum computing in a much more powerful way, in theory, because electrons are what are called fermions, and they're different than photons. The photons are bosons; they can pass through one another without interference. Electrons electrons can't, and so they're entangled in very different ways. But we've never before been able to quantize a voltage like we can do now and control it. We have with this the emission and absorption out of what's called a quantum dot of an individual electron, a kind of quantized alternating current.
+I think quite radically. I think it changes how we manipulate the basic elements of electrons and photons, so-called fermions and bosons. We've done a lot of stuff with light. We're doing more things now with electricity, not at this macroscopic level, but at the nanoscopic level and and lower. And what I said before the break, I think, is and what we refer to Einstein is really the heart of it, the difficulty of it. Everything is random down there. Everything looks like noise, appears to be noise. And how do you work with that? How do you compute with that? Is the issue. And and to make the point a little more vividly, a student once asked me, "Well, what's the secret to the universe?" My answer was, "It's written in stone, on a grave in Austria, in Vienna, Austria." And it's on the grave of the great physicist Ludwig Boltzmann and says S equals k log W is the definition for entropy, the second law of thermodynamics that things get more disordered, and it was that S equals k log W, the fact that the there's a logarithm of something random, the W is like a probability, that led Max Planck to modern quantum mechanics. That was the insight of going over and viewing things now fundamentally from a random or noise-like perspective. Einstein came back to that in extended Brownian motion, but it starts there. Well, that's great. We can explain things, and it means today we usually work with averages. What we want to do, Art, is get down there in the small and work with individual photons and electrons as best we can, and in particular to create gates, on-off switches, ones or zeros, at least on average for quantum computing, for example, or nano computing, ANDs and ORs and NOTs and IFs and those kinds of things. And those are coming. Some of those there have been filings of patents, and we had I think a really big breakthrough last month in the journal Science from some French researchers. They demonstrated the first electron gun, where you can shoot a single electron, just like a gun, like a single photon, and that hadn't been done before. And you can approach quantum computing in a much more powerful way, in theory, because electrons are what are called fermions, and they're different than photons. The photons are bosons; they can pass through one another without interference. Electrons electrons can't, and so they're entangled in very different ways. But we've never before been able to quantize a voltage like we can do now and control it. We have with this the emission and absorption out of what's called a quantum dot of an individual electron, a kind of quantized alternating current.
 
 [01:42:18] Art Bell:  
 Yeah, it's going over a lot of heads out there. What is this going to mean?
@@ -1009,7 +1015,7 @@ But what about turn it around? We cannot crack terrorist codes now if they use p
 Right, right. I guess that's great for the military, but I mean, for the people listening right now, what kind of products can they expect that will change their lives?
 
 [01:45:15] Bart Kosko:  
-In the case of nanotech, I think ultimately we have devices that would enable you to to build things, or at least to compute things. But to build things, out of them, the classic sci fi example is you take a bunch of dirt, throw it into the nano machine, heat it up with some energy, give it instructions, and like Aristotle, who said you can combine a blueprint with cement and get a building, out pops a hamburger. I mean, that kind of thing. I mean, that's a bit off, and there's all kind of problems overcome in the atoms, but the first order, we can strengthen materials so that you don't have to worry about a side impact collision in a car, for example.
+In the case of nanotech, I think ultimately we have devices that would enable you to build things, or at least to compute things. But to build things, out of them, the classic sci fi example is you take a bunch of dirt, throw it into the nano machine, heat it up with some energy, give it instructions, and like Aristotle, who said you can combine a blueprint with cement and get a building, out pops a hamburger. I mean, that kind of thing. I mean, that's a bit off, and there's all kind of problems overcome in the atoms, but the first order, we can strengthen materials so that you don't have to worry about a side impact collision in a car, for example.
 
 [01:45:51] Art Bell:  
 Well, wait, come back to the hamburger. Yeah, I like burgers. What, what would, how would that work? I mean, remember Star Trek with the replicator?
@@ -1027,13 +1033,13 @@ The classic Eric Drexler model for 20 years now has been that you would take a p
 That's right.
 
 [01:47:15] Bart Kosko:  
-It's like a comb losing teeth, and as you get older, they fall apart. If you get an accident, they bend and break, and that can lead to tinnitus, for example, which a lot of people have. But wouldn't it be neat if we could, with a little bit of invasive surgery, go in there and replace that in their ear with something at least as good as you started with, maybe much better, with lots of little instead of hairs, little carbon nanotubes that can detect those frequencies, and maybe.
+It's like a comb losing teeth, and as you get older, they fall apart. If you get an accident, they bend and break, and that can lead to tinnitus, for example, which a lot of people have. But wouldn't it be neat if we could, with a little bit of invasive surgery, go in there and replace that inner ear with something at least as good as you started with, maybe much better, with lots of little instead of hairs, little carbon nanotubes that can detect those frequencies, and maybe do lots of things?
 
 [01:47:37] Art Bell:  
 Oh, that would be incredible. How far are we from that?
 
 [01:47:40] Bart Kosko:  
-You know, we we at USC have at least put that on the drawing board. I know other groups have done that. That kind of thing, I think, is feasible. I call that nano signal processing. That's very different than trying to assemble things. We're still just routing information, and I think at some point, a real nano shirt where the materials are stitched together in a way that adapt and chemically change, you know, convert your smells or whatever happen to be into whatever you want them to be into cologne-like smells, and change color to reflect the environment like an octopus would. A lot of people are looking at that because that's signal processing. We have the the algorithms all worked out in theory of how to convert inputs into outputs, and trying to get little devices to approximate them is the issue. And the thing about nanotubes, you can make a lot of them, but as I mentioned before, they tend to get stuck together, and when you put them in a resin, it's very hard to unstick them. But that's that's a technology problem. We'll overcome it.
+You know, we at USC have at least put that on the drawing board. I know other groups have done that. That kind of thing, I think, is feasible. I call that nano signal processing. That's very different than trying to assemble things. We're still just routing information, and I think at some point, a real nano shirt where the materials are stitched together in a way that adapt and chemically change, you know, convert your smells or whatever happen to be into whatever you want them to be into cologne-like smells, and change color to reflect the environment like an octopus would. A lot of people are looking at that because that's signal processing. We have the algorithms all worked out in theory of how to convert inputs into outputs, and trying to get little devices to approximate them is the issue. And the thing about nanotubes, you can make a lot of them, but as I mentioned before, they tend to get stuck together, and when you put them in a resin, it's very hard to unstick them. But that's a technology problem. We'll overcome it.
 
 [01:48:32] Art Bell:  
 Okay, let's talk a little bit about this spooky action at a distance. These two particles that have, I guess, have to have some original association with each other, but then I think you can take one of them to the other side of the world.
@@ -1048,16 +1054,16 @@ And it will flip and flop in exact concert with the other one,
 Or at least in some kind of statistically correlated way. That's right. That's that's the hardest thing to grasp about quantum computing, and it looks like magic. It looks like action at a distance.
 
 [01:49:08] Art Bell:  
-What is magic? Because there has got to be, and I bet eventually there will be discovered some kind of communication between the two. Now we may not understand on what frequency or in what way, but there's got to be something. And and people say no, no, no. There there isn't.
+What is magic? Because there has got to be, and I bet eventually there will be discovered some kind of communication between the two. Now we may not understand on what frequency or in what way, but there's got to be something. And people say no, no, no. There isn't.
 
 [01:49:27] Bart Kosko:  
-Well, and Einstein shared your intuition. I think I understand that. You know, we. I don't think I have a good sense. I mean, another thing, Art. What What happened to your past life of 30 minutes ago? Where did it go? You know, we we really don't know. I mean, we know it's sitting there in the space time continuum, but can we access that? And and maybe if we could, it would give some insight into what appears to be action at a distance because of the the time thing. But we tend to associate, you know, whatever now is with like the current playing of a movie and ignore that what you are is the the entire film in the camera.
+Well, and Einstein shared your intuition. I think I understand that. You know, we. I don't think I have a good sense. I mean, another thing, Art. What happened to your past life of 30 minutes ago? Where did it go? You know, we really don't know. I mean, we know it's sitting there in the space time continuum, but can we access that? And maybe if we could, it would give some insight into what appears to be action at a distance because of the time thing. But we tend to associate, you know, whatever now is with like the current playing of a movie and ignore that what you are is the entire film in the camera.
 
 [01:50:00] Art Bell:  
-Do you Do you have any sense of how these two particles act in concert without communication that we're able to detect?
+Do you have any sense of how these two particles act in concert without communication that we're able to detect?
 
 [01:50:08] Bart Kosko:  
-I can give you the mathematically. I can do it over the phone, but I understand mathematically. Intuitively, I really don't. You just you you learn the properties of entanglement, what to expect, how to manipulate the equations, and and you know that to the extent these things have been tested or approximately tested, it's come up so far so good. But I don't think anyone has that what we'd all like to see that next layer down, so called hidden variables explanation of it.
+I can give you the mathematically. I can do it over the phone, but I understand mathematically. Intuitively, I really don't. You just you learn the properties of entanglement, what to expect, how to manipulate the equations, and you know that to the extent these things have been tested or approximately tested, it's come up so far so good. But I don't think anyone has that what we'd all like to see that next layer down, so called hidden variables explanation of it.
 
 [01:50:31] Art Bell:  
 Gotta be something somewhere. There just has to be.
@@ -1069,13 +1075,13 @@ Well, hopefully we'll encounter aliens or someone or find something else written
 And so far, any attempt at communication using this entanglement has failed. Yes.
 
 [01:50:52] Bart Kosko:  
-No. There's been there's been I think it was the Danube River, where some European scientists were able to send teleports. I recall a a qubit, a quantum bit, from one side of the river to the other. These are kind of toy experiments, but there's some there's been some simple demonstrations of that. Not the kind of thing that we're all thinking of, simultaneous occurrences, conversations at a distance. But that potentially could come. Again, the trouble here is is the noise, the random nature of quantum mechanics. Most of these properties we talk about are only averages. And once you go to Boltzmann's grave, once you get the world of entropy that that Planck found, if he didn't if he didn't introduce this, Art, what happened was you had what was called the ultraviolet catastrophe, which said as you increase the frequency of light, its intensity went up. And if that were true, when you look at a fireplace, your eyeball should burn out. Your eyeballs don't burn out.
+No. There's been I think it was the Danube River, where some European scientists were able to send teleports. I recall a qubit, a quantum bit, from one side of the river to the other. These are kind of toy experiments, but there's some there's been some simple demonstrations of that. Not the kind of thing that we're all thinking of, simultaneous occurrences, conversations at a distance. But that potentially could come. Again, the trouble here is the noise, the random nature of quantum mechanics. Most of these properties we talk about are only averages. And once you go to Boltzmann's grave, once you get the world of entropy that Planck found, if he didn't if he didn't introduce this, Art, what happened was you had what was called the ultraviolet catastrophe, which said as you increase the frequency of light, its intensity went up. And if that were true, when you look at a fireplace, your eyeball should burn out. Your eyeballs don't burn out.
 
 [01:51:47] Art Bell:  
 Right.
 
 [01:51:47] Bart Kosko:  
-You light a match, you should go blind. And instead, it kind of goes up and then it falls off. And and to make that work, the the quantum hypothesis came in with Boltzmann, and that only says on average, but all kind of strange things can happen. So you're in a room now, and there are air molecules, but it's totally permissible. In fact, it has to occur mathematically that there's a configuration of those molecules where they all go to one side the room, and anybody in the room would suffocate. It's just that that's so infinitesimally small in probability that so-called fluctuation. And we're now getting a sense in the noise research of how to manipulate those fluctuations in the case what are called Brownian motors and other structures to do work or do forms of energy transportation.
+You light a match, you should go blind. And instead, it kind of goes up and then it falls off. And to make that work, the quantum hypothesis came in with Boltzmann, and that only says on average, but all kind of strange things can happen. So you're in a room now, and there are air molecules, but it's totally permissible. In fact, it has to occur mathematically that there's a configuration of those molecules where they all go to one side the room, and anybody in the room would suffocate. It's just that's so infinitesimally small in probability that so-called fluctuation. And we're now getting a sense in the noise research of how to manipulate those fluctuations in the case what are called Brownian motors and other structures to do work or do forms of energy transportation.
 
 [01:52:31] Art Bell:  
 Do you think that eventually we're going to be able to download the contents of a human mind into perhaps a quantum computer, or perhaps even a computer that will come before a quantum computer?
@@ -1087,10 +1093,10 @@ Yes, I do. I think we talk about the other direction, the upload. But if we can 
 And if you were able to do that, what would you have?
 
 [01:53:26] Bart Kosko:  
-I think you would have an approximation of going to heaven or hell, depending on the case. But you would have a your stream of bits, your being, your pattern would exist in that form of the bits. So you'd have a soul, but it wouldn't have the problems of where the soul goes. Your consciousness wouldn't be limited by how fast or slow electrical pulses flow through neural wires. It would occur millions, billions, maybe trillions of times faster. Access, subject only to the speed of light, of all knowledge bases and databases. The ability to create worlds just by thinking them in it, and that I think is is heaven in a chip.
+I think you would have an approximation of going to heaven or hell, depending on the case. But you would have a your stream of bits, your being, your pattern would exist in that form of the bits. So you'd have a soul, but it wouldn't have the problems of where the soul goes. Your consciousness wouldn't be limited by how fast or slow electrical pulses flow through neural wires. It would occur millions, billions, maybe trillions of times faster. Access, subject only to the speed of light, of all knowledge bases and databases. The ability to create worlds just by thinking them in it, and that I think is heaven in a chip.
 
 [01:54:02] Art Bell:  
-How do you know though that you would transfer the consciousness? That that part you can't know, and and surely can't know. You transfer the soul.
+How do you know though that you would transfer the consciousness? That part you can't know, and surely can't know. You transfer the soul.
 
 [01:54:11] Bart Kosko:  
 Just a minute. I think the consciousness is like where we are in the movie right now. We're playing the movie. It's got a lot of energy and heat and light behind it, but there's the whole strip which is the brain. And if we can go in and really approximate what's going on your brain, not just its architecture, but its current functioning. So, well, these neurons are on, and these are firing. We have a pulse train over here, and not a pulse train here. Then, in theory, we should be able to take a snapshot of your brain, just like we can take a snapshot now of your computer when you back it up.
@@ -1099,19 +1105,19 @@ Just a minute. I think the consciousness is like where we are in the movie right
 Right.
 
 [01:54:36] Bart Kosko:  
-And and that snapshot, when when unfolded, as it unfolds in real time, would be what we had heretofore called consciousness.
+And that snapshot, when unfolded, as it unfolds in real time, would be what we had heretofore called consciousness.
 
 [01:54:46] Art Bell:  
-I'm trying to assimilate that. In other words, but but but it would be just a snapshot, or could you could you take all that a person is, transfer it to a computer? Would you then have two separately unfolding consciousness tracks?
+I'm trying to assimilate that. In other words, but it would be just a snapshot, or could you take all that a person is, transfer it to a computer? Would you then have two separately unfolding consciousness tracks?
 
 [01:55:09] Bart Kosko:  
-Well, you you might, and that's a real problem here. That you can get the existence of the new thing, but you wouldn't have the uniqueness because you could make a hundred copies, a million copies. They could run in parallel.
+Well, you might, and that's a real problem here. That you can get the existence of the new thing, but you wouldn't have the uniqueness because you could make 100 copies, a million copies. They could run in parallel.
 
 [01:55:18] Art Bell:  
 Yes.
 
 [01:55:19] Bart Kosko:  
-But I do want to make a little point of distinction. I don't think it's going from you to a computer. I think it's going from computer to computer. On this model, you and I and the rest of us are just computers. Computers. The, the meat computers, the three pounds of of neural tissue, it is a computing device at this level. Very sophisticated, sloppy thing needs sleep, lots of sugar, things like that. But it is a computing device. It is playing a kind of music that we call consciousness and mind, and we can play it on other instruments.
+But I do want to make a little point of distinction. I don't think it's going from you to a computer. I think it's going from computer to computer. On this model, you and I and the rest of us are just computers. Computers. The, the meat computers, the three pounds of neural tissue, it is a computing device at this level. Very sophisticated, sloppy thing needs sleep, lots of sugar, things like that. But it is a computing device. It is playing a kind of music that we call consciousness and mind, and we can play it on other instruments.
 
 [01:55:45] Art Bell:  
 But it's a perishable device.
@@ -1132,10 +1138,10 @@ Bart, do you have any idea? Because I certainly don't. In some of the, in some o
 I think they speculate, Art. I think with the electron gun that shows you how it tends to proceed at a piecemeal level, and and I don't think the researchers typically working on that can see the forest for the trees. No fault of their own. It's just very difficult to see that. But the research is so hyper fine and and its precision as it has to be something like that, and then you can create things. And I think someone else comes along, what are called second movers, and they put together the pieces. I don't see a lot of that, other than in science fiction and futurists like myself and others talking about that. You just don't know in advance how a new device or gadget will really be applied. One thing I like to think about is some of the most famous scientific papers published. If you go back and actually read them, what they're famous for, like what they got the Nobel Prize for, maybe a paper in economics or physics, it often wasn't even the main subject of the paper. It was some secondary thing buried in there. Very hard to foresee that, but I do think it will leave its footprints in the patents office. I think this began in 1945 when Glenn Seaborg was able to patent an atom, and he patented americium, and you know it's one of the my favorite patents because the first claim just says element ninety five, and and it withstood scrutiny. It withstood. Also patented curium, and now there's an effort to patent artificial atoms, and structures like that, and and things built upon them. The good thing about those, remember though, they run out after twenty years, so you can freely use and manipulate. You might ask how that was doable, as the law is, you can patent anything under the sun that's created by man, and americium is not a naturally occurring element. It's three three elements above uranium, and through neutron bombardment that man brought about, you could have that artificial artificial atom. Well, now we're going much beyond that in the the various filings for quantum gates and quantum devices and nanodevices. Well, it started with him.
 
 [01:58:34] Art Bell:  
-Since you're involved in science and the law, and we're coming up to a break here, but I'm very curious how you feel about whether there's enough oversight and legal restraints in place for some of the incredible science that we're right on the edge of. In other words, scientists tend to invent the light bulb goes off, and then they can throw the switch and do the experiment or not. And really, who's there to say not this might be dangerous for all of society? We'll be right back. That's right. We are opening the lines for Bart Kosko now, whether you you want to talk about Heaven in a Chip, you want to talk about noise, you want to talk about well, any of the things that he's such an expert at nanotechnology, for example. Pick up a phone, pick one of those numbers, and join us. He'll be right back. All right. If I was listening properly, and I think I was, and it's possible to take, as you mentioned, a snapshot, or maybe possible eventually to take a snapshot of somebody's brain, then this is about a perfect question, I think, for a lawyer. Mark in Mexico, all the way down in Mexico, says, "Yeah, noisy here too. However, I want to comment That imagine the legal implications if we could download or upload, if you will, memories and then use them in legal proceedings." Bart?
+Since you're involved in science and the law, and we're coming up to a break here, but I'm very curious how you feel about whether there's enough oversight and legal restraints in place for some of the incredible science that we're right on the edge of. In other words, scientists tend to invent the light bulb goes off, and then they can throw the switch and do the experiment or not. And really, who's there to say not this might be dangerous for all of society? We'll be right back. That's right. We are opening the lines for Bart Kosko now, whether you want to talk about Heaven in a Chip, you want to talk about noise, you want to talk about well, any of the things that he's such an expert at nanotechnology, for example. Pick up a phone, pick one of those numbers, and join us. He'll be right back. All right. If I was listening properly, and I think I was, and it's possible to take, as you mentioned, a snapshot, or maybe possible eventually to take a snapshot of somebody's brain, then this is about a perfect question, I think, for a lawyer. Mark in Mexico, all the way down in Mexico, says, "Yeah, noisy here too. However, I want to comment That imagine the legal implications if we could download or upload, if you will, memories and then use them in legal proceedings." Bart?
 
 [02:00:11] Bart Kosko:  
-That's a great point. It goes to the question of intent. So much the law turns on your brain state. For example, if you punch someone, that's a battery, but you have to show that that harmful or offensive touching was intentional-that you either desired that outcome or knew to what the law calls a substantial certainty that it will occur. Now, let's suppose you you do the same fist, you hit the person, cause the same damage, break the same nose, but you didn't intend to. You were just being careless. We either have regular negligence or we have a slightly higher level of gross negligence, be recklessness, and it's important because if it's regular negligence, you have to show damages. Where you go to get those? If it's gross negligence, you can get punitive damages, and it may be even beyond that. It may have been an involuntary. You may have had epilepsy, so there'd be no criminal culpability. There may still be some civil culpability. So if you could get insight into that, what someone really thought, man, it would just be great for contract law. It would also help a lot, I think, on on issues of criminal law. And it's not hard to envision a society where we trust the government with the inevitable implants or backups that we have, or maybe not this society, but in others. And when there's an accident, when there's a dispute, let's go to the video, so to speak.
+That's a great point. It goes to the question of intent. So much the law turns on your brain state. For example, if you punch someone, that's a battery, but you have to show that harmful or offensive touching was intentional-that you either desired that outcome or knew to what the law calls a substantial certainty that it will occur. Now, let's suppose you do the same fist, you hit the person, cause the same damage, break the same nose, but you didn't intend to. You were just being careless. We either have regular negligence or we have a slightly higher level of gross negligence, be recklessness, and it's important because if it's regular negligence, you have to show damages. Where you go to get those? If it's gross negligence, you can get punitive damages, and it may be even beyond that. It may have been an involuntary. You may have had epilepsy, so there'd be no criminal culpability. There may still be some civil culpability. So if you could get insight into that, what someone really thought, man, it would just be great for contract law. It would also help a lot, I think, on issues of criminal law. And it's not hard to envision a society where we trust the government with the inevitable implants or backups that we have, or maybe not this society, but in others. And when there's an accident, when there's a dispute, let's go to the video, so to speak.
 
 [02:01:28] Art Bell:  
 Bart, Bart, what?
@@ -1147,10 +1153,10 @@ I mean, here's another example. It would add all too much force to the notion of
 Oh, okay, that's a good one. Or how about this? What's the difference between second degree murder and first degree murder?
 
 [02:01:41] Bart Kosko:  
-Exactly. Exactly right. Because first degree murder, it's got to be willful and deliberate. It's got to be intentional and premeditated. Intentional means intent. Premeditated means some kind of time element, and as they say, a wink of an eye. And to be deliberate means you weighed the pros and cons. So we could, you know, play the tape and see, you know, before you squeeze the trigger, did you really believe it was such and such, or did you weigh the cons and do some complex calculation? You know, it would be, I think, put this way, it would be what we call discoverable. It may not be always admissible in court, but the the breadth of discovery is really huge in our legal system, and it may be something we want to quote unquote discover on, and then based on that do something beyond it. But it does open a Pandora's box mental mental element.
+Exactly. Exactly right. Because first degree murder, it's got to be willful and deliberate. It's got to be intentional and premeditated. Intentional means intent. Premeditated means some kind of time element, and as they say, a wink of an eye. And to be deliberate means you weighed the pros and cons. So we could, you know, play the tape and see, you know, before you squeeze the trigger, did you really believe it was such and such, or did you weigh the cons and do some complex calculation? You know, it would be, I think, put this way, it would be what we call discoverable. It may not be always admissible in court, but the breadth of discovery is really huge in our legal system, and it may be something we want to quote unquote discover on, and then based on that do something beyond it. But it does open a Pandora's box mental element.
 
 [02:02:31] Art Bell:  
-Here, this asks you just for an opinion, but but here it goes.
+Here, this asks you just for an opinion, but here it goes.
 
 [02:02:36] Bart Kosko:  
 As long as not on a specific case, because I can't.
@@ -1165,7 +1171,7 @@ Right.
 How many second degree murder indictments do you think would be converted to first degree, by percentage?
 
 [02:03:14] Bart Kosko:  
-Yeah, as a fuzzy theorist, I get to use fuzzy terms like more than, or some would, or maybe quite a few. But those things, as they say in the law, are fact by fact, fact by factual questions, case by case basis. Are it would increase it if you could really get insight into the brain state, and we know the fact is it's there, isn't it? It's there. It's an electrochemical state. We just don't record it, but at some point we might. At least if you have that computer backup or some kind of computer implant chip, which might even have secondary effects, echo type effects, and it could very well weigh in on the decision, which would still probably be a jury decision of of the level of intent. I don't know, but it could, as they say in the law, it could be a factor.
+Yeah, as a fuzzy theorist, I get to use fuzzy terms like more than, or some would, or maybe quite a few. But those things, as they say in the law, are fact by fact, fact by factual questions, case by case basis. Are it would increase it if you could really get insight into the brain state, and we know the fact is it's there, isn't it? It's there. It's an electrochemical state. We just don't record it, but at some point we might. At least if you have that computer backup or some kind of computer implant chip, which might even have secondary effects, echo type effects, and it could very well weigh in on the decision, which would still probably be a jury decision of the level of intent. I don't know, but it could, as they say in the law, it could be a factor.
 
 [02:03:56] Art Bell:  
 Well, I guess what I'm saying is, an awful lot of cases become second degree instead of first degree because it's very difficult to prove. You know, you can talk about time elements. Oh, he had time to go and get his gun or something like that. But if they could really look at the brain, and maybe they wouldn't need an implant, Bart. It may be that that information remains stored in the brain. Well, if if they get access to it,
@@ -1174,13 +1180,13 @@ Well, I guess what I'm saying is, an awful lot of cases become second degree ins
 That that could be, Art. But I think that's a little tougher sell that you get out of the memory trace. Let me also point out, though, many cases you what's called mitigate down. Here's an example where you fully intend to to kill someone, and and do so is it murder? Well, what if it's the old case of finding catching your wife with another man? There you've got not just an aggravating circumstance, but adequate provocation. So you're going to have a kind of voluntary manslaughter. You know, there's a lot of factors like that. You would still have the intent, but that wouldn't be the key issue. It would be how upset you were. Did you have adequate time to cool off? Maybe you could get evidence on that too, and other objective factors outside of your brain.
 
 [02:05:05] Art Bell:  
-And then of course there's the question of even if the technical aspect becomes possible, doesn't that walk right into the Fourth Amendment? I mean, how can there be any more intrusive? And and even the Fifth Amendment-that is to say, implicating yourself.
+And then of course there's the question of even if the technical aspect becomes possible, doesn't that walk right into the Fourth Amendment? I mean, how can there be any more intrusive? And even the Fifth Amendment-that is to say, implicating yourself.
 
 [02:05:26] Bart Kosko:  
 You know, I think again, for criminal matters, you're going to implicate, you're going to have that implication. But remember that about the Constitution, with one exception, it does not apply to the people, the United States. It applies to the government, and that sole exception is the Thirteenth Amendment prohibition on slavery in the private sector. That doesn't apply, by the way, in the public sector, and hence we have military drafts and juries. But the Constitution does not apply to non-state actors. So in civil litigations, the Fourth Amendment is irrelevant. I can I can go to your room and and find your marijuana and give it to the police, and they can use that. I have no warrant, but they can't go to your room and use that unless they have an adequate warrant, because there's state action in one case and not in the other. So, for the civil proceedings, be very different.
 
 [02:06:12] Art Bell:  
-Okay, all right. Well, listen, we we should go to the lines. A lot of people want to talk to you. Jim, in Northern Ohio. You're on with Bart Kosko. Hi.
+Okay, all right. Well, listen, we should go to the lines. A lot of people want to talk to you. Jim, in Northern Ohio. You're on with Bart Kosko. Hi.
 
 [02:06:19] Caller 1 (Jim):  
 Yeah. Hi, Art and Bart. Sounds like a Las Vegas magic show, but anyway, I what I wanted to ask you was I once I'm a healthcare professional, a physician assistant. I once worked with a an audiologist years ago, and we were investigating the harmful effects of live rock music that were playing at clubs and bars, and we typically found that we had to go 40 feet into the parking lot behind closed doors, before the decibel level did not cause permanent hearing damage. Now I myself and still find loud music nearly nauseating, but when I would ask people coming out of the bar, you know, and I showed them our findings, they did not seem to be fazed by it. So what I want to ask you are some people addicted to like loud noise, loud music, loud noise? And before I let you go to tinnitus, which you probably know is ringing in the ears.
@@ -1198,7 +1204,7 @@ I call it tinnitus. Answer is it often is. It can also be a bump on a head. An a
 But because so many people have already subjected themselves to hearing loss, doesn't that mean that a new rock band, sensitive as they might be to the the idea that they're causing hearing damage, has to make it loud, or they're gonna they're gonna flop?
 
 [02:09:34] Bart Kosko:  
-Yeah, they do seem to be playing to an expectation there, and a lot of hard of hearing people. I know I know a lot of people here in L. A. in the music business, and they're all hard of hearing. A friend of mine produces obscure bands, and I always have to make sure I'm speaking to the correct ear-the left or the right one. He's almost totally deaf in the other one, and that's all too symptomatic, Art.
+Yeah, they do seem to be playing to an expectation there, and a lot of hard of hearing people. I know a lot of people here in L. A. in the music business, and they're all hard of hearing. A friend of mine produces obscure bands, and I always have to make sure I'm speaking to the correct ear-the left or the right one. He's almost totally deaf in the other one, and that's all too symptomatic, Art.
 
 [02:09:54] Art Bell:  
 Yeah, but as I'm saying, doesn't a new group have to make it loud? They have to play to the addiction.
@@ -1306,7 +1312,7 @@ Yeah, that's pretty close to a lot of science fiction, isn't it?
 Well, I don't know. To me, the hard part is getting what's going on your brain now through the porting technology. Everyone's working; a lot of universities are working on it of trying to get what the chatter of your neurons captured or written onto a chip. But once we have done that, then getting the chips to talk to one another well, that's old news.
 
 [02:22:04] Art Bell:  
-Ross in Toronto, Canada, you're on with Dr. Kosko. Hi,
+Ross in Toronto, Canada, you're on with Dr. Kosko. Hi.
 
 [02:22:08] Caller 6 (Ross):  
 Hi. Good morning, gentlemen. Well, to digress for a moment, based on the last caller's comments, check out the CompuWest September 1982 and Harold Weinberg, W-E-I-N-B-E-R-G, of Simon Fraser's Neurobiomagnetism Lab, who developed the first ever contract for a psychoactivated interface, and that based on some work that I sent him at the turn of the ' 80s from Dr. Donald York at the University of Missouri Medical Center, who was at that time and in my communications with him developing a technology to actually depict dream states. But I won't get into that at this particular point. I wanted to ask your guest, guest Art, what kind of patent are we talking about if we're developing, let's say, a new health occupations nomenclature that would revamp medicine and wanting to place new names for whatever reason someone would want to do that and however it might be challenged and why do it? But let's say we're going to do that. What kind of patent are we talking about in connection with that kind of development?
@@ -1318,7 +1324,7 @@ You know, I have to answer that. I didn't hear all the call. I think there was a
 The concern is what kind of patent classification would exist for a patent that would develop a new health occupations classification for, let's say, the whole of medicine. So retooling all the current existing terminology for the occupations.
 
 [02:23:37] Bart Kosko:  
-You know, I think they would call that vague and indefinite in the patent office. But if you if you did have a new health system, you could get what's called a method patent, which is the same legal reasoning that led to software patents. That is, you're you're telling the world how to achieve something by through taking a sequence of steps. In the case of software, by telling the computer to take a sequence of steps, and there are many method patents. You could patent your own way of doing CPR, for example. It may well be such a patent. I don't know.
+You know, I think they would call that vague and indefinite in the patent office. But if you did have a new health system, you could get what's called a method patent, which is the same legal reasoning that led to software patents. That is, you're telling the world how to achieve something by through taking a sequence of steps. In the case of software, by telling the computer to take a sequence of steps, and there are many method patents. You could patent your own way of doing CPR, for example. It may well be such a patent. I don't know.
 
 [02:24:06] Art Bell:  
 There probably is. Marie in New Mexico, you're on with Dr. Kosko. Hi.
@@ -1333,10 +1339,10 @@ Just fine.
 Good. I'm a little nervous here, but my question for Dr. Kosko is: If someone was manipulated in some kind of time travel experiment, and they realize that, can they alter that destiny of that manipulation? Basically, if they're aware of it, and can they change it to their benefit?
 
 [02:24:39] Bart Kosko:  
-The trouble with time travel is twofold. First, we don't see time travelers around us. That's pretty good evidence. No one's done in the future. Not conclusive evidence, but it's evidence. The second problem is the extent that we see how you would do that through wormholes or other techniques. As I understand it, you've got to, in effect, bend two parts of the universe, just like you take two parts of a piece of paper and make them touch. That takes such tremendous amounts of energy. Just to do it would be hard, but to go back and then undo it would take even more energy. I think highly unlikely.
+The trouble with time travel is twofold. First, we don't see time travelers around us. That's pretty good evidence. No one's done it in the future. Not conclusive evidence, but it's evidence. The second problem is the extent that we see how you would do that through wormholes or other techniques. As I understand it, you've got to, in effect, bend two parts of the universe, just like you take two parts of a piece of paper and make them touch. That takes such tremendous amounts of energy. Just to do it would be hard, but to go back and then undo it would take even more energy. I think highly unlikely.
 
 [02:25:07] Art Bell:  
-There is some indication, Doctor, that consciousness, as being measured by experiments that were going on at Princeton, may may eclipse time in in a way. I don't know if you followed any of that or not. It's very interesting.
+There is some indication, Doctor, that consciousness, as being measured by experiments that were going on at Princeton, may eclipse time in a way. I don't know if you followed any of that or not. It's very interesting.
 
 [02:25:26] Bart Kosko:  
 I'm not sure I followed it. Eclipse time?
@@ -1360,34 +1366,34 @@ Look into it.
 It's fascinating. Okay. Bart in Lancaster, Pennsylvania. You're on the air with Bart Kosko.
 
 [02:27:23] Caller 8 (Bart):  
-Hi, my extreme pleasure to speak to both you gentlemen. Thank you, Dr. Kosko. A lot of your concepts are over my head, and this is a college graduate with which I was, and I thought I was, I had a good grasp both of new, new, new concepts, but you have had several references interfacing with the human body. Do I understand that correctly? Like with the brain, in particular,
+Hi, my extreme pleasure to speak to both you gentlemen. Thank you, Dr. Kosko. A lot of your concepts are over my head, and this is a college graduate with which I was, and I thought I was, I had a good grasp both of new, new, new concepts, but you have had several references to interfacing with the human body. Do I understand that correctly, like with the brain?
 
 [02:27:50] Bart Kosko:  
-The brain interface, the chip neuron interface. A lot of work on it, especially in the hippocampus.
+In particular, the brain interface, the chip-neuron interface. A lot of work on it, especially in the hippocampus.
 
 [02:27:55] Caller 8 (Bart):  
 Do you foresee any hope for a person like me who is in dire need of difficult open heart surgery? Yet I'm not able to have it because of other complications. It would be too much of a strain on other parts of my body, which the heart has depleted their their ability to function correctly, like my liver. So I'm faced with this dilemma, and you and I'm looking for any. I'm casting about for some kind of hope somewhere. If I can hang on for another five or ten years and not die in between, do you see any possibility of that?
 
 [02:28:29] Art Bell:  
-Yeah, that's a very good question. A lot of people, of course, in in a very similar position. So medically and with nanotechnology and any other developments that are going on, how much hope for people who can hang for another five years or so?
+Yeah, that's a very good question. A lot of people, of course, in a very similar position. So medically and with nanotechnology and any other developments that are going on, how much hope for people who can hang for another five years or so?
 
 [02:28:44] Bart Kosko:  
-Such a hard question for lawyers. How much hope? Of course, I want everyone to have hope, and I think the. And I'm not a physician. I can't give medical advice. I don't know all the facts here, etc. But I do think the one thing we know in general is that the longer you can hold on, the more technology available to help you. And so, if you can extend it, going from from one to five years is great. Going from five to ten, I think you get an exponential increase in the availability, just given the rapidity with which we're developing products and services. Hang in there.
+Such a hard question for lawyers. How much hope? Of course, I want everyone to have hope, and I think the. And I'm not a physician. I can't give medical advice. I don't know all the facts here, etc. But I do think the one thing we know in general is that the longer you can hold on, the more technology available to help you. And so, if you can extend it, going from one to five years is great. Going from five to ten, I think you get an exponential increase in the availability, just given the rapidity with which we're developing products and services. Hang in there.
 
 [02:29:16] Art Bell:  
 Okay, David in Knoxville, Tennessee. On with Dr. Kosko. Hi.
 
 [02:29:20] Caller 9 (David):  
-Hi. How you doing, Art? Happy birthday to you! And pleasure to talk with Professor Kosko. My question has to do with general mathematics, and it comes from a friend of mine. Is a PhD in mathematics here in Knoxville, and I was looking at some of his equations, you know, his papers one day, and you know, it's just all symbols, and you know, it looks like Greek, right? You know, it's just all symbols, and so I said, "Well, what are these symbols?" And he said, "They're all theories." And I've I've always followed mathematics as a layman. I'm not. I don't have the IQ to understand it, but I got the feeling over the years that you know all this math that we understand is is is it all just theory upon theory upon theory? Do we really know what we know, or is it just you know a house of cards? Is is that why we don't get anywhere? Or I mean, I know you've got the basic applications of like electronics, but as far as general math goes, I'd I'd like you to comment on that and all this and off the air. Thanks,
+Hi. How you doing, Art? Happy birthday to you! And pleasure to talk with Professor Kosko. My question has to do with general mathematics, and it comes from a friend of mine who's a Ph.D. in mathematics here in Knoxville, and I was looking at some of his equations, you know, his papers one day, and you know, it's just all symbols, and you know, it looks like Greek, right? You know, it's just all symbols, and so I said, "Well, what are these symbols?" And he said, "They're all theories." And I've always followed mathematics as a layman. I'm not. I don't have the IQ to understand it, but I got the feeling over the years that you know all this math that we understand is it all just theory upon theory upon theory? Do we really know what we know, or is it just you know a house of cards? Is that why we don't get anywhere? Or I mean, I know you've got the basic applications of like electronics, but as far as general math goes, I'd like you to comment on that, and I'll listen off the air. Thanks.
 
 [02:30:20] Bart Kosko:  
-David. First off, let me say a lot of colleagues in Tennessee and Knoxville, including my my first Ph.D. student Song Gong Kong, he has a very deep question there. The kind of thing you discuss in a course in the philosophy of mathematics is mathematics real? You know, if I hold two marbles in my hand, am I holding the number two in my hand? And where does math exist? You could take all the matter out of the universe, and math would still seem to be there. What math is, I think, is structure. It shows the pure relationships. It doesn't matter which two marbles I hold or any two things. It's just the twoness, and that's literally how we define math. And by the way, it's an interesting exercise, Art, to see the definition of the number one. It takes a full page, single space of symbolic logic to do that correctly. Why math matches fact so well is one of the great mysteries. Is it something we're creating, or as I suspect, as a kind of Platonist or Pythagorean, that this is like the voice of God? The world of mathematics consists of infinitely many truths, and we've just touched a little bit on them. The number of possible truths for a physical universe with a finite amount of energy has to be finite, and it's just hard to reconcile the infinity of knowledge and truth with mathematics, with the finiteness of the universe.
+David, first off, let me say I have a lot of colleagues in Tennessee and Knoxville, including my first Ph.D. student, Seong-Gon Kong. Here's a very deep question there. The kind of thing you discuss in a course in the philosophy of mathematics is mathematics real? You know, if I hold two marbles in my hand, am I holding the number two in my hand? And where does math exist? You could take all the matter out of the universe, and math would still seem to be there. What math is, I think, is structure. It shows the pure relationships. It doesn't matter which two marbles I hold or any two things. It's just the twoness, and that's literally how we define math. And by the way, it's an interesting exercise, Art, to see the definition of the number one. It takes a full page, single space of symbolic logic to do that correctly. Why math matches fact so well is one of the great mysteries. Is it something we're creating, or as I suspect, as a kind of Platonist or Pythagorean, that this is like the voice of God? The world of mathematics consists of infinitely many truths, and we've just touched a little bit on them. The number of possible truths for a physical universe with a finite amount of energy has to be finite, and it's just hard to reconcile the infinity of knowledge and truth with mathematics, with the finiteness of the universe.
 
 [02:31:34] Art Bell:  
 All right,
 
 [02:31:34] Bart Kosko:  
-Let's meet an alien and ask ask him or her it that.
+Let's meet an alien and ask him or her it that.
 
 [02:31:38] Art Bell:  
 Let's go to a source of white noise, Niagara Falls, New York. John, you're on with Dr. Kosko.
@@ -1408,7 +1414,7 @@ Good morning, gentlemen.
 Good morning.
 
 [02:33:39] Caller 11 (Dan):  
-Three quick points, observations on noise, and I don't know why this is, but when you're watching television, you're watching a show and you have your volume at one level. It seems a lot of times when a commercial comes on, it's two to three times louder.
+I have three quick points, observations on noise, and I don't know why this is, but when you're watching television, you're watching a show and you have your volume at one level. It seems a lot of times when a commercial comes on, it's two to three times louder.
 
 [02:33:53] Bart Kosko:  
 They juice it up.
@@ -1429,7 +1435,7 @@ Very annoying. And then the other thing with noise is, you go to the hospital to
 Oh, is that true?
 
 [02:34:28] Caller 11 (Dan):  
-But my question on noise. I'm a DJ and a drummer. Have played in bands and DJed for about 20 years, and I kind of have a theory. You know, you're playing a cocktail set, playing a quiet bossa nova, and people are just sitting and drinking and talking. And as soon as you start playing a Rolling Stones song and crank it up, they're out on the dance floor and just interacting and being moved by the loudness of the music. Do you think it it emotionally triggers endorphins to cause this scenario?
+But my question on noise. I'm a DJ and a drummer. Have played in bands and DJed for about 20 years, and I kind of have a theory. You know, you're playing a cocktail set, playing a quiet bossa nova, and people are just sitting and drinking and talking. And as soon as you start playing a Rolling Stones song and crank it up, they're out on the dance floor and just interacting and being moved by the loudness of the music. Do you think it emotionally triggers endorphins to cause this scenario?
 
 [02:35:01] Bart Kosko:  
 I think it does. I don't know the evidence for that, but let me come back to your point about hospital sounds. There was a study, and I cited in the book Noise, coming out of Johns Hopkins, and they looked at average noise levels in hospital waiting rooms, and they found in 1965 was about 57 decibels, which is pretty loud, typical conversation levels. And as of 2005, it risen from 57 to 72 decibels on average. So hospitals are getting noisier, and that's just general noise and not just that annoying loudspeaker going all the time.
@@ -1459,7 +1465,7 @@ Amazing. Listen, your book. We're about done with the show. Actually, we are don
 It came out in August. Not quite a year.
 
 [02:36:39] Art Bell:  
-In August. So go get it, folks. `Amazon.com`. Read all about it. Bart, as always, it's been such a pleasure. You are so good in so many areas that we'll talk to you again soon.
+In August. So go get it, folks. `amazon.com`. Read all about it. Bart, as always, it's been such a pleasure. You are so good in so many areas that we'll talk to you again soon.
 
 [02:36:51] Bart Kosko:  
 Thanks, Art. It's been fun.
