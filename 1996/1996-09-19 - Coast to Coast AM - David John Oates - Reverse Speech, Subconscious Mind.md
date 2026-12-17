@@ -914,34 +914,31 @@ Correct.
 Can you name which wire service that is?
 
 [00:58:54] David John Oates:  
-Gee whiz, I don't know offhand. I know my pub, my pub, my publisher's listening to this in to you tonight. He might like to call in and let you know. I'm not too sure. My book's coming out in six weeks' time. In point of fact, I'm I've got four. I'm releasing four books. So for the next year, that release all my findings, and we've already contacted the wire services. They have, they have agreed to to carry the story.
+Gee whiz, I don't know offhand. I know my publisher's listening to this in to you tonight. He might like to call in and let you know. I'm not too sure. My book's coming out in six weeks' time. In point of fact, I've got four. I'm releasing four books. So for the next year, that release all my findings, and we've already contacted the wire services. They have agreed to carry the story.
 
 [00:59:24] Unknown Speaker 1:  
 Maybe
 
 [00:59:25] David John Oates:  
-I'd like to put up my one eight hundred number if anyone wants to buy the book. By the way, absolutely. Yes, one one eight hundred one one eight hundred two three one seventeen seventy six. That's eight hundred two three one seventeen seventy six, and you can get an advance copy of the book. Also, *A Strange Universe* filmed a special on reverse speech this week.
+I'd like to put up my 1-800 number if anyone wants to buy the book, by the way. Absolutely. Yes, 1-800-231-1776. That's 800-231-1776, and you can get an advance copy of the book. Also, *A Strange Universe* filmed a special on reverse speech this week.
 
 [00:59:50] Art Bell:  
-Oh, they did.
-
-[00:59:51] Art Bell:  
-When will that air?
+Oh, they did. When will that air?
 
 [00:59:52] David John Oates:  
-That's going to be airing in about two weeks. I don't have the exact view date yet, but they were up here for several for several hours, and you
+That's going to be airing in about two weeks. I don't have the exact view date yet, but they were up here for several hours.
 
 [01:00:01] Art Bell:  
-Saw Strange Universe earlier tonight. They did a bit on the Chupacabra that I was interested in. Oh right.
+Matter of fact, I saw *Strange Universe* earlier tonight. They did a bit on the Chupacabra that I was interested in. Oh right.
 
 [01:00:05] David John Oates:  
 Yeah.
 
 [01:00:06] Art Bell:  
-And about a half hour prior to air time. All right. Well, what else have you?
+And about a half hour prior to airtime. All right. Well, what else have you?
 
 [01:00:11] David John Oates:  
-This is Tom Cruise after his latest, after his last movie, talking. Oh, talking about Mission Impossible. I'm trying to keep these fairly tame, you know. If I play some of my rough examples, I could get into a fair bit of trouble. This one's bordering on the line, just a touch. So here he is talking about Mission Impossible. I lost my speakers.
+This is Tom Cruise after his latest, after his last movie, talking. Oh, talking about *Mission: Impossible*. I'm trying to keep these fairly tame, you know. If I play some of my rough examples, I could get into a fair bit of trouble. This one's bordering on the line, just a touch. So here he is talking about *Mission: Impossible*. I lost my speakers.
 
 [01:00:34] Art Bell:  
 Oh.
@@ -952,26 +949,23 @@ Okay. We're going to try this one one more time. I've got some slight technical 
 [01:00:44] Art Bell:  
 All right.
 
-[01:00:45] David John Oates:  
-Know, be part of it right now. I, I can't control what happens at this stage. I. We missed the beginning of them. I'm just proud to be a part of it right now, is what he says. Forward and backwards, he says, I'll be vain.
+[01:00:45] Tom Cruise (recording):  
+Just proud to be part of it right now. I, I can't control what happens at this stage. I.
+
+[01:00:52] David John Oates:  
+We missed the beginning of them. "I'm just proud to be a part of it right now," is what he says forward, and backwards, he says, "I'll be vain."
 
 [01:00:59] Art Bell:  
-I'll be
-
-[01:01:00] David John Oates:  
-Vain.
+"I'll be vain."
 
 [01:01:07] Art Bell:  
 There we go.
 
-[01:01:08] Art Bell:  
-And
-
 [01:01:08] David John Oates:  
-So you watch Tom Cruise over the next few weeks and months and just see how his demeanor changes. And that's another thing that reverse speech does. It has a whole category of reversals that I call future tense reversals that actually predict what is going to happen over the next few weeks and days and months, because the unconscious mind, which has a wealth of knowledge, can with great accuracy predict what is going to happen in in the future. My sum of my advanced studies with reverse speech indicates fairly strongly that a lot of what we call ESP, for example, and intuition, psychic ability, is actually after hearing and responding to the reverse phrases
+And so you watch Tom Cruise over the next few weeks and months and just see how his demeanor changes. And that's another thing that reverse speech does. It has a whole category of reversals that I call future tense reversals that actually predict what is going to happen over the next few weeks and days and months, because the unconscious mind, which has a wealth of knowledge, can with great accuracy predict what is going to happen in the future. Some of my advanced studies with reverse speech indicates fairly strongly that a lot of what we call ESP, for example, and intuition, psychic ability, is actually us hearing and responding to the reverse phrases.
 
 [01:01:59] Art Bell:  
-At the subconscious level, so manifests itself. I I understand.
+At the subconscious level, so it manifests itself as well. I understand.
 
 [01:02:03] David John Oates:  
 Yeah.
@@ -986,7 +980,7 @@ Let me move on to something a little bit different. Okay.
 All right.
 
 [01:02:07] David John Oates:  
-Let's look at the communication in reverse, because reverse speech is a communication process. We are constantly having conversations forwards and but backwards. So I'll just lead into this slowly at first. This is this is me conducting a session with a client who's attempting to give up cigarette smoking. And partway into the session, I'm wanting to know her, wanting to know her her age. So you'll hear me, you'll hear me start to ask a question, and before I can finish the question, she actually chips in and asks and answers it for me.
+Let's look at the communication in reverse, because reverse speech is a communication process. We are constantly having conversations forwards and backwards. So I'll just lead into this slowly at first. This is me conducting a session with a client who's attempting to give up cigarette smoking. And partway into the session, I'm wanting to know her age. So you'll hear me start to ask a question, and before I can finish the question, she actually chips in and asks and answers it for me.
 
 [01:02:44] Art Bell:  
 So
@@ -1001,7 +995,7 @@ Older.
 So what I'm going to do now is I'm going to play the soundtrack forwards again, and I'm going to splice the reversal right into the forward track. So you'll actually hear the reversal mixed in the forward dialogue, and you'll hear how she directly responds to my speech.
 
 [01:03:28] Art Bell:  
-That's that's fine. Go ahead.
+That's fine. Go ahead.
 
 [01:03:31] David John Oates:  
 Yeah.
@@ -1010,16 +1004,16 @@ Yeah.
 How old? How old are you? Since I was 17. And you're. Ah, older. I'm 47. And
 
 [01:03:39] David John Oates:  
-You can hear that. That's a very simple example of a conversation backwards. Well, that's you know a quite a quite a simple one. Let me let me play another simple one, and we can get we can get as complex as you want. You know, I mean I've got thousands of thousands of these examples. Every single tape I have ever analysed for the last thirteen years, I have stored away with all the transcripts and reversals, dumps. I've got so much ev evidence to verify this is this is this is real.
+You can hear that. That's a very simple example of a conversation backwards. Well, that's you know quite a simple one. Let me play another simple one, and we can get as complex as you want. You know, I mean I've got thousands and thousands of these examples. Every single tape I have ever analysed for the last 13 years, I have stored away with all the transcripts and reversals dumped. I've got so much evidence to verify this is real.
 
 [01:04:16] Art Bell:  
-All right, all right, David, hold on. We're at the bottom of the hour here. Okay. Just dig out some of your best, and we'll be back to you after the bottom of the hour. David John Oates is my guest. The subject is reverse speech. Almost makes you afraid to say something forward, doesn't it? You are listening to Art Bell,
+All right, all right, David, hold on. We're at the bottom of the hour here. Okay. Just dig out some of your best, and we'll be back to you after the bottom of the hour. David John Oates is my guest. The subject is reverse speech. Almost makes you afraid to say something forward, doesn't it?
 
 [01:06:17] Art Bell:  
-Reverse speech. Does it have meaning? Is it straight out of the subconscious? You listen. You be the judge. It's not manipulated. It's simply reversed. That's it. My guest is David John Oates, and he'll be back in a moment. We just registered a six point two earthquake off the northeast eastern coast of Mindanao in the Philippines. That's pretty good size, and so I thought I'd make note. We'll get back to reverse speech, and David, in a moment.
+Reverse speech. Does it have meaning? Is it straight out of the subconscious? You listen. You be the judge. It's not manipulated. It's simply reversed. That's it. My guest is David John Oates, and he'll be back in a moment. We just registered a 6.2 earthquake off the northeast eastern coast of Mindanao in the Philippines. That's pretty good size, and so I thought I'd make note. We'll get back to reverse speech, and David, in a moment.
 
 [01:07:48] Art Bell:  
-Yesterday I had a fax from somebody who said they clearly heard their cat in a conversation, or actually another cat who challenged their cat and kept saying Who are you? Who are you? Who are you? Demanding to know Who are you? You know, those two cats meet, and it was really kind of cute. And then the other cat said clearly, "You ugly." Then there was a cat fight, and it was just a cute fax to read. But here's an interesting angle, dear. I remember last night's fax from the man who claimed that he heard the cat speaking English. Has Mr. Oates ever tried analyzing the sounds made by animals to see if there's any meaning in them? It'd be interesting too to compare domestic animals and pets who grow up hearing human speech with wild animals that have never seen mankind. That's Ron in Birmingham, Alabama, and he says, by the way, here's a personal experience. He claims one day one of my cats went to the back door, looked back, looked back from the door to me, and clearly said what sounded very much like out. It was clearly not meow. It was out, and that is-it's kind of far out, but it is fascinating. David, have you ever researched animals?
+Yesterday I had a fax from somebody who said they clearly heard their cat in a conversation, or actually another cat who challenged their cat and kept saying, "Who are you? Who are you? Who are you?" Demanding to know, "Who are you?" You know, those two cats meet, and it was really kind of cute. And then the other cat said clearly, "You ugly." Then there was a cat fight, and it was just a cute fax to read. But here's an interesting angle. "Dear Art, remember last night's fax from the man who claimed that he heard the cat speaking English? Has Mr. Oates ever tried analyzing the sounds made by animals to see if there's any meaning in them? It'd be interesting, too, to compare domestic animals and pets who grow up hearing human speech with wild animals that have never seen mankind." That's Ron in Birmingham, Alabama, and he says, by the way, here's a personal experience. He claims, "One day one of my cats went to the back door, looked back from the door to me, and clearly said what sounded very much like 'out.' It was clearly not 'meow.' It was 'out.'" And that is, it's kind of far out, but it is fascinating. David, have you ever researched animals?
 
 [01:09:11] David John Oates:  
 Well, no, not really. I've done it occasionally. I've been asked that question a surprising number of times in my lectures. I haven't found anything. I'm finding meows forwards, meows backwards, and barks forwards and barks backwards. So I'm really-that's all I can tell you. You know, if they are speaking a language, then I can't translate it.
@@ -1409,19 +1403,19 @@ Right, and that's what, and that's very similar to single sideband for the amate
 All right,
 
 [01:25:48] David John Oates:  
-Make sure the vowels and watch watch for the tone shift.
+Make sure the vowels and watch for the tone shift.
 
 [01:25:51] Art Bell:  
-All right, David, listen, we're out of time. Give out your eight hundred number again for your books. I want you to be able to do that. It's one eight eight one eight hundred two
+All right, David, listen, we're out of time. Give out your 800 number again for your books. I want you to be able to do that.
 
 [01:25:58] David John Oates:  
-Three one seventeen seventy six.
+It's 1-800-231-1776.
 
 [01:26:01] Art Bell:  
-Two three one seventeen seventy
+231-1776.
 
 [01:26:03] David John Oates:  
-Six. And they can call my office direct if they wish on area code six one nine seven three two three zero nine seven. And my website is www dot.
+And they can call my office direct if they wish on area code 619-732-3097. And my website is `www.reversespeech.com`.
 
 [01:26:18] Art Bell:  
 All right, and we have a link up for you tonight and for the next few days.
@@ -1433,7 +1427,7 @@ Okay.
 At my website, so they can jump across and they can hear many, many examples of what you've been doing tonight, right?
 
 [01:26:29] David John Oates:  
-All yeah, absolutely.
+Oh, yeah, absolutely.
 
 [01:26:31] Art Bell:  
 On the web page. Yeah,
@@ -2504,16 +2498,16 @@ If i concentrate it real, real hard, I mean, you know, it seemed like it would t
 Very scary.
 
 [02:30:43] Caller 14 (Mike):  
-One time I didn't remember to catch myself. Landed right on my
+One time I didn't remember to catch myself. Landed right on my face.
 
 [02:30:47] Art Bell:  
-Face. All right, my friend. Thank you. I I have not had sleep paralysis, but I have had the falling dreams, and I don't like those. I don't like those at all. I bet a lot of you have had those. You're suddenly falling. It's like you just jumped off a cliff, and I have never hit bottom. I've had a couple people call me and tell me I hit bottom and died. I don't think I'd enjoy that in a dream. You are listening to Art Bell,
+All right, my friend. Thank you. I have not had sleep paralysis, but I have had the falling dreams, and I don't like those. I don't like those at all. I bet a lot of you have had those. You're suddenly falling. It's like you just jumped off a cliff, and I have never hit bottom. I've had a couple people call me and tell me, "I hit bottom and died." I don't think I'd enjoy that in a dream.
 
 [02:33:11] Art Bell:  
 Quickening. This is quickening material, and if you have children in the room, get them out. I'm serious, get children out of the room. I'm going to read this to you because it comes from a legitimate newspaper, the Orange County Register, but it is it's horrible. It's really horrible. And if this doesn't exemplify what we're going through as a society right now, I'll just read it. It's entitled " Woman's Death Caused by explosive in body. A naked woman found lying along a highway near Syracuse, New York, was killed by an explosive device that had been inserted into her body. The district attorney said, " This was a horrible, horrible way to die." William Fitzpatrick said all that on Tuesday. Carol Ryan, 42, of Syracuse, was found September 1st in Jamesville, outside Syracuse. She died at a hospital. An explosive had been inserted into her vagina and then detonated. Emergency workers who treated her were given counseling. Police said they had no suspects and asked for the FBI's help. Now, you tell me that we're not in one sick society. Who would do such a thing? West of the Rockies, you're on the air.
 
 [02:34:53] Caller 15 (Matt):  
-Hello, Arch.
+Hello, Art.
 
 [02:34:54] Art Bell:  
 Hi.
