@@ -3808,7 +3808,7 @@ Dave.
 Hi, Dave.
 
 [02:35:00] Caller 26 (Dave):  
-Yeah, I've been trying to to get on Herb Bell's web page from American Online.
+Yeah, I've been trying to get on Art Bell's web page from America Online.
 
 [02:35:06] Art Bell:  
 Yes.
@@ -3928,7 +3928,7 @@ G E E. Uh-huh. I hope I send you an email tomorrow when I check in. Yeah, I hope
 He
 
 [02:37:59] Caller 28 (Commander Keyboard):  
-Has been promoted. And Art, I did go up to your web page. I couldn't access your web page on AOL and tried chatting with people briefly in the grassy knoll. Got off of AOL and went on. I have five different servers.
+Has been promoted. And Art, I did go up to your web page. I couldn't access your web page on AOL and tried chatting with people briefly in the Grassy Knoll. Got off of AOL and went on. I have five different servers.
 
 [02:38:17] Art Bell:  
 Lucky you.
