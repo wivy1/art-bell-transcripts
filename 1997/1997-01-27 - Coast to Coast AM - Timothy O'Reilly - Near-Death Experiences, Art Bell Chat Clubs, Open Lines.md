@@ -1832,9 +1832,7 @@ I'm concerned. My daughter just got her polio on Friday.
 Ah.
 
 [02:34:18] Caller 23 (Judy):  
-She's only
-
-Four months old. Did he say what book that came out of? And.
+She's only four months old. Did he say what book that came out of? And.
 
 [02:34:23] Art Bell:  
 Well, not that news. No. Ah, no. So.
