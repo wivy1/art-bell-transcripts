@@ -1305,19 +1305,19 @@ Getting a list of the various. You know, I have copies of my editorials and stuf
 Correct.
 
 [01:28:48] Wayne Green:  
-Eight hundred six seven seven. Eight eight three eight.
+800-677-8838.
 
 [01:28:55] Art Bell:  
 Sure.
 
 [01:28:55] Wayne Green:  
-And if you didn't have a pencil handy, that was eight hundred. Six seven seven, eight eight three eight.
+And if you didn't have a pencil handy, that was 800-677-8838.
 
 [01:29:01] Art Bell:  
 Right.
 
 [01:29:02] Wayne Green:  
-And the other number is eight hundred. Two seven four. Seven three seven three.
+And the other number is 800-274-7373.
 
 [01:29:09] Art Bell:  
 Seventy three seven three.
@@ -2134,7 +2134,7 @@ They're open nine to five here Eastern Time. Eight hundred two seven four sevent
 Mm
 
 [02:16:42] Wayne Green:  
-Eight hundred two seven four seventy three seventy three. If that's busy, try eight hundred six seven seven eight eight three eight. Six seven seven eight eight three eight. And if my past appearances on this show are any indication, they're going to be busy.
+Eight hundred two seven four seventy three seventy three. If that's busy, try 800-677-8838. Six seven seven eight eight three eight. And if my past appearances on this show are any indication, they're going to be busy.
 
 [02:16:58] Art Bell:  
 Yeah, they're going to be busy.
@@ -3068,7 +3068,7 @@ All right. Wayne's address is Wayne Green. Actually, here it says seventy North 
 That's Route Two Hundred Two. Oh, I see. And I have a building called Seventy North Two Hundred Two. So it doesn't-that doesn't have to be there, though, Wayne Green. Oh gosh,
 
 [02:59:22] Art Bell:  
-Peterborough, New Hampshire, zip code zero three four five eight, and the two eight hundred numbers that are relevant. The easy one to remember is one eight hundred two seven four seventy three seventy three, and the other is one eight hundred six seven seven eight eight three eight.
+Peterborough, New Hampshire, zip code zero three four five eight, and the two eight hundred numbers that are relevant. The easy one to remember is one eight hundred two seven four seventy three seventy three, and the other is 1-800-677-8838.
 
 [02:59:47] Wayne Green:  
 Right, those are nine to five numbers, Eastern Time. Eastern Time. Well, actually, you'll get Christine probably.
