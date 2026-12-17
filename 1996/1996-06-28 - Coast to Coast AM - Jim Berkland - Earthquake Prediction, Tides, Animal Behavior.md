@@ -2834,10 +2834,10 @@ Well, keep them small.
 This program, the one we're doing right now, is going to repeat Sunday night, Monday morning.
 
 [02:42:21] Unknown Speaker 17:  
-Oh. Oh,
+Oh.
 
 [02:42:22] Art Bell:  
-And then by then we're going to be we're going to have what a full moon.
+Oh, and then by then we're going to be we're going to have what a full moon.
 
 [02:42:25] Jim Berkland:  
 Yeah, the full moon is on the thirtieth, and it'll be the highest tides on the first.
