@@ -30,7 +30,7 @@ Gerald Celente, founder and director of the Trends Research Institute is today's
 Here he is, Gerald Celente. Welcome back to Coast to Coast AM, Gerald.
 
 [00:08:31] Gerald Celente:  
-Oh, all right. So nice to hear your voice, and thank you for having me on.
+Oh, it's so nice to hear your voice, and thank you for having me on.
 
 [00:08:35] Art Bell:  
 You're very welcome. You're very welcome indeed. Did you hear that little article I read from Boston.com?
