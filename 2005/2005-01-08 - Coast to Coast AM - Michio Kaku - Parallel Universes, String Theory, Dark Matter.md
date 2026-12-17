@@ -677,7 +677,7 @@ Physicists often talk about it being perhaps no more than a millimeter away, but
 [01:04:33] Art Bell:  
 All right, Professor, hold it right there. Oh boy, if you could see the big smile on my face, a big, broad Enzyte-like grin, because of what he's saying and what so many of you have said. And I'm not saying one absolutely underwrites the other, but well, I don't know. Like Iraq and Vietnam, I see lots of really good parallels. From the high desert in the middle of the darkness, it's exactly where we do our business. This is Coast to Coast AM.
 
-[01:06:49] Ross Mitchell:  
+[01:06:49] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:30] Art Bell:  
@@ -962,7 +962,7 @@ So that's why I think that by the time they're Type Three, they are going to be 
 [01:26:30] Art Bell:  
 Well, okay, Professor. Hold on. We're at the top of the hour. Being the Type Zero I am, I still have to take commercial and news breaks. That's all right, because it brings you all of this from the high desert. This is Coast to Coast AM. I'm Art Bell.
 
-[01:28:04] Ross Mitchell:  
+[01:28:04] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:45] Art Bell:  
@@ -1477,7 +1477,7 @@ Well, many other unexpected occurrences, like a disease, malaria, dengue fever, 
 [02:09:50] Art Bell:  
 I'm one of those people. All right, Professor, hold on. We'll resume in a moment. By the way, yes, of course, we'll open lines for Professor Michio Kaku. Whatever subject you might like to probe. From the high desert, the soggy high desert. This is Coast to Coast AM. I'm Art Bell.
 
-[02:11:38] Ross Mitchell:  
+[02:11:38] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:19] Art Bell:  
@@ -1690,7 +1690,7 @@ Well, you know, we physicists don't do physics for the money. We don't do physic
 [02:31:04] Art Bell:  
 All right, Professor, hold it right there. We're at the bottom of the hour with Professor Michio Kaku. Always an absolute adventure for the mind. String theory, yes. That would be us out at the end of the strings, being jerked around like little marionettes, going through life as a CD-ROM in the sky dictates. Yikes. We'll be right back.
 
-[02:33:26] Ross Mitchell:  
+[02:33:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:34:08] Art Bell:  
