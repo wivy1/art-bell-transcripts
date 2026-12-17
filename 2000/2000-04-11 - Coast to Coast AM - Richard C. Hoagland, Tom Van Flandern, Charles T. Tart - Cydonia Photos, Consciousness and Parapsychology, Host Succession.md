@@ -403,7 +403,7 @@ Not of the face.
 [00:14:42] Art Bell:  
 Yeah, I know, but the question would be, Tom, if what you're saying professionally is accurate, that the best case is for the face regarding artificiality, almost beyond any shadow of a doubt, pun intended, then where the hell are the pictures of the face? We'll be right back. How many opportunities? 15 opportunities? It is, even if you look at the last movie, the most interesting part of Mars, and where are the photos, huh? Where are they? We'll be right back.
 
-[00:15:24] KSTP Announcer:  
+[00:15:24] KSTP Announcer (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:15:31] Eric Kirschner:  
