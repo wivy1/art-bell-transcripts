@@ -631,7 +631,7 @@ That's not the American way. You really got to remember the story of the ant and
 All right, I want to take a few calls, if we could, and let's hop, skip, and jump around and see what's out there. Fascinating topic. East of the Rockies, you're on the air with Andrew Gause.
 
 [00:48:58] Caller 1:  
-Hi. Yeah. Hi, Art. I've got a couple, one question and one comment. Andrew, I think if the economy does collapse, that the IMF or the Federal Reserve will wipe out the whole debt and create a one-world currency. And also, I heard that 401k funds hold on to them because eventually they have to go back up. I mean, they have to at least get something out of them. Okay. Have your comments on that. Thanks.
+Hi. Yeah. Hi, Art. I've got a couple, one question and one comment. Andrew, I think if the economy does collapse, that the IMF or the Federal Reserve will wipe out the whole debt and create a one-world currency. And also, I heard that 401k funds hold on to them because eventually they have to go back up. I mean, they have to at least get something out of them. Can I have your comments on that? Thanks.
 
 [00:49:26] Art Bell:  
 All right.
@@ -700,7 +700,7 @@ Well, but you weren't even listening before you called, were you?
 No.
 
 [00:52:11] Art Bell:  
-No. All right. Goodbye. West of the Rockies. You're on the air with Andrew Gause. Hello. Going once. Going twice. Oh, I didn't get the right button push. Let's go to the wildcard line. You're on the air with Andrew Gause. Hi.
+No. All right. Goodbye. West of the Rockies. You're on the air with Andrew Gause. Hello. Going once. Going twice. Oh, I didn't get the right button pushed. Let's go to the wildcard line. You're on the air with Andrew Gause. Hi.
 
 [00:52:24] Caller 3 (Greg):  
 Hi. This is Greg from KEX in Portland.
@@ -1336,7 +1336,7 @@ Well, that would be the setup for the foreclosure, right?
 And I see the Bureau of Land Management running through the United States, perfecting its land patents, and that's another important thing. All of the titles to federal lands, the Bureau of Land Management has been under this mysterious effort to perfect all of their titles, and I wonder about that too. So, yeah, there are signs of a foreclosure out there, but at the same time, an inflationary cycle will do the same thing. So I think I think we have one more inflationary.
 
 [01:32:53] Art Bell:  
-I would like to run this by you. I have a little pet theory that I talk about all the time in the show, as it relates to social, political, economic matters, I call it the Quickening. It seems to me as though we have entered, and that's not a religious necessarily a maybe it is I don't know. It's just a pet phrase of mine. I've noticed doing the show now for what eleven, twelve years that events are accelerating at an ever increasing pace. Now your area is money, monetary matters, and so forth. Would you say that economically we are at the moment quickening?
+I would like to run this by you. I have a little pet theory that I talk about all the time in the show, as it relates to social, political, economic matters, I call it the Quickening. It seems to me as though we have entered, and that's not a religious- necessarily a religion. Maybe it is, I don't know. It's just a pet phrase of mine. I've noticed doing the show now for what eleven, twelve years that events are accelerating at an ever increasing pace. Now your area is money, monetary matters, and so forth. Would you say that economically we are at the moment quickening?
 
 [01:33:34] Andrew Gause:  
 Various do, yeah, our, yes, very the quickening. Mind if I use that?
@@ -1650,7 +1650,7 @@ Frederick W. Gause, close enough.
 Hi, okay, Mr. Gause. Listen, hey Art, you know I haven't been listening tonight, so I don't know what this guy's about. You run it down for me real quick.
 
 [01:49:59] Art Bell:  
-No, we can't, sir. It's all about money. You called in the blind. We just can't take the time to update you. We got about 11 minutes to go or less. West of the Rockies, you're on the air with Andrew Gause. Hi.
+No, we can't, sir. It's all about money. You called in the blind. We just can't take the time to update you. We've got about 11 minutes to go or less. West of the Rockies, you're on the air with Andrew Gause. Hi.
 
 [01:50:10] Caller 19 (Barb):  
 Hi, Art. This is Barb in Bellevue.
@@ -1974,7 +1974,7 @@ No.
 Yeah, and then I saw a movie tonight, and somebody else, Isabella Rossellini. You could really see Ingrid Bergman in her face. It was amazing. Anyway, it's real good to talk to you. I really appreciate your show, and like I say, it kind of created a incurable insomnia here.
 
 [02:05:47] Art Bell:  
-I appreciate the support. Thank you very much. What we do here is nothing regular. As you heard tonight, we had a very serious program about the economy, about money. And then I'm just as likely to go the other way and do something totally silly. It just you know night to night, this program is not the same. It's kind of funny because they'll come to me and ask me to make a promo for the show. How do you promo what we do here? It is not consistent enough to promo, and I don't want it to be. And so inevitably, I end up in promo saying, " Look, you know, tune in. It's live, interactive, unscreened, provocative, funny, sad, scary. You know, it's different every night what we do, and I I wouldn't have it. The only way I could keep going if I had to come on here every day and do do the same damn thing, I couldn't do it. I don't know how Rush does it. I mean, nothing but politics all day. How can he do it? Here are some excerpts from an AP story I saw the other day. Art Bob Kerrey. Oh, I know Bob Kerrey, a Democratic senator from Nebraska, was quoted in the January issue of *Esquire* magazine as saying, "Clinton's an unusually good liar. Unusually good. Do you realize that?" Kerrey said Tuesday he apologized to Clinton in December after learning the quote was made public. It was an unfortunate remark. That once it's in print, it looks a lot worse than it actually is. Kerrey said. But does he think the president is a liar? "I don't really want to comment further," Kerrey replied.
+I appreciate the support. Thank you very much. What we do here is nothing regular. As you heard tonight, we had a very serious program about the economy, about money. And then I'm just as likely to go the other way and do something totally silly. It just is, you know, night to night. This program is not the same. It's kind of funny because they'll come to me and ask me to make a promo for the show. How do you promo what we do here? It is not consistent enough to promo, and I don't want it to be. And so inevitably, I end up in promos saying, " Look, you know, tune in. It's live, interactive, unscreened, provocative, funny, sad, scary. You know, it's different every night what we do, and I I wouldn't have it. The only way I could keep going if I had to come on here every day and do do the same damn thing, I couldn't do it. I don't know how Rush does it. I mean, nothing but politics all day. How can he do it? Here are some excerpts from an AP story I saw the other day. Art Bob Kerrey. Oh, I know Bob Kerrey, a Democratic senator from Nebraska, was quoted in the January issue of *Esquire* magazine as saying, "Clinton's an unusually good liar. Unusually good. Do you realize that?" Kerrey said Tuesday he apologized to Clinton in December after learning the quote was made public. It was an unfortunate remark. That once it's in print, it looks a lot worse than it actually is. Kerrey said. But does he think the president is a liar? "I don't really want to comment further," Kerrey replied.
 
 This is from a Russell in L.A. Well, Russell, at least he didn't use the c-word. East of the Rockies, you're on the air.
 
@@ -2651,7 +2651,7 @@ I just did. Okay. That was not God. That was Art Bell. Believe me.
 All right, and I do enjoy your show.
 
 [02:32:43] Art Bell:  
-Well, I enjoyed your call. Thank you. That was fun. What would you ask God? Ooh, that's a good topic. What would you ask God? Very good question. What would you ask God? But do you have one answer for that? That is, while we're still here on Earth, Wildcard Line, you're on the air. Hi.
+Well, I enjoyed your call. Thank you. That was fun. What would you ask God? Ooh, that's a good topic. What would you ask God? Very good question. What would you ask God? Anybody have one answer for that? That is, while we're still here on Earth, Wildcard Line, you're on the air. Hi.
 
 [02:33:02] Caller 34 (Debbie):  
 Hello, Mr. Bell. This is Debbie from Gardena.
@@ -2882,7 +2882,7 @@ Well, look, you get the honors. Do you know what the honors are?
 No.
 
 [02:39:47] Art Bell:  
-You get to say good night, America.
+But you get to say good night, America.
 
 [02:39:49] Caller 37:  
 Good night, America.
