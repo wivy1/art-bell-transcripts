@@ -1529,7 +1529,7 @@ Well, Sylvia, you're an awesome woman.
 Oh.
 
 [02:10:01] Caller 1 (Sean):  
-You've changed my life so much. You helped me with God, and actually, there's a point in my life where I didn't believe God, and you kind of brought that faith back.
+You've changed my life so much. You've helped me with God, and actually, there's a point in my life where I didn't believe God, and you kind of brought that faith back.
 
 [02:10:11] Sylvia Browne:  
 Oh, I'm so glad. And it's people like you that keep me going. If it wasn't for that, I wouldn't keep going.
