@@ -521,7 +521,13 @@ Otherwise, Puyallup, all right, huh?
 Puyallup, great.
 
 [00:42:58] Art Bell:  
-Puyallup. Very nice. All right. All right. That's right. Thank you very much. Great place. Otherwise, except this year, they're canceling Halloween. Canceling an entire special day like that, unbelievable. I'm Art Bell. This is Coast to Coast AM.
+Puyallup. Very nice.
+
+[00:42:59] Caller 8 (Jennifer):  
+Yeah, Puyallup.
+
+[00:43:00] Art Bell:  
+All right. All right. That's right. Thank you very much. Great place. Otherwise, except this year, they're canceling Halloween. Canceling an entire special day like that, unbelievable. I'm Art Bell. This is Coast to Coast AM.
 
 [00:44:32] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
