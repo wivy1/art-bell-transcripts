@@ -8,7 +8,7 @@
 From the high desert and the great American Southwest, exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:00:01] Art Bell:  
-Extra terrestrial radio, actually. Hi everybody. I am Art Bell, and this is Dark Matter. And it's going to be quite a night. I've got several things I've got to get off my mind quickly, if I can do it. Last night's show, love hate. Most loved it, but people up on BellGab hated it. They didn't like that Barbara wasn't there and Chunga was. Well, that's life. Ah, but I missed her too. Now, onward. The other thing they said was it was too clear. It's got to be fake because it was too clear. Let me tell you something. We're on Sirius XM Radio now, baby, and it is clear. It's not like the old AM days when we played. As a matter of fact, about half of what we played last night was the old stuff, done long ago. Same stuff we played on AM. Difference is now you can really hear it. The audio response that we've got here compared to AM radio is like separate universes. We've got a lot of audio here. In fact, we petitioned and received extra bandwidth from XM Sirius. Sirius XM. That's the way I'm supposed to say it, right? All right. Let's see. I got a big thank you from a listener to Vice Vice President Stern. I mean Howard Stern, who said we've been asking Howard for a long time for a ninety-minute timeout, timeout, and now we've got it. Thank you, Vice President Stern. A lot of stuff. Listen to me now. You're going to want to go. You're going to want to go to `artbell.com`. You're really going to want to go. I'm going to give you a lot of reasons. You're going to want to go. But first, you might as well get going now. First, SiriusXM has upped the prize for the ghost photograph. If you've got a ghost photograph, a good one, send it because the winner, as determined by all of you, the winner of the ghost photograph contest now receives one year of SiriusXM free and a SiriusXM brand new radio. Ooh, nice! A brand new radio and a year subscription free to the winner. So there you go. Then we've got ghost stories. Don't forget, if you've got a ghost story, Spooky Matter happens on Halloween night. That's our ghost story night. Send me a brief, like one paragraph, sort of summary of it, and leave me your phone number. We'll call you. You don't even have to call us. We'll call you. pretty cool, huh? So send it to me, Art Bell at `artbell.com`. My email's up there on the website. Don't forget that phone number, and you got to be home. Don't forget that. And by the way, it's better if you have a landline phone. If you have only a cell phone, then I don't know, make it work. Don't forget Art's Parts. That's a special new place. We had so many requests for dark matter T-shirts, mugs, hats, stuff like that. That that's part of the website. Now you can go to Art's Parts. Now here's why you want to go to the website right now. Three reasons. I'll give you three. I think. Number one, there's been a find at the Denver Airport Hotel dig site. They have found a skull there, and that skull, for all the world, looks like an ET skull. Take a look at it. Don't know what it is, but we just got the photograph. You tell me what it is. Reason number two: we've got a UFO video tonight, which is really weird. I thought it was just junk at first, but now I don't think so. This UFO is shown in the sky by whoever took the video with seagulls. You can see the seagulls flying by, and at first it just looks like a little piece of junk or something, and then after a while, it looks like something else. It looks like a small but definite UFO of some kind. I, you tell me. You'll see the seagulls, and then and then maybe the best reason for you to go tonight to `ArtBell.com` is if you haven't seen it yet. It's gone viral, and it should be viral. It's hilarious. It'll be the best laugh you've had all night. It's the telekinetic coffee shop. That's really kind of a promo for Carrie the movie, but this thing is a riot. They set up this coffee shop. I don't want to spoil it for you, so that it would be telekinetic heaven. And then they got a bunch of people in there drinking coffee, and they pulled this gig on them, and I'm telling you, it's hilarious-absolutely hilarious. Things and people are flying all over the place. The customers are going berserk. You don't want to miss this. The Telekinetic Coffee Shop. Okay. Now down to biz. I've cut an hour out of John Hogue tonight, and it's because of not politics. The government is still shut down, as you know. I've gone from anger about that to virtual indifference. You know, I understand it's hurting some people, so I should not be indifferent. But you know, they're nuts back there, absolutely nuts. But can they be crazy enough to go to default? Now default means we don't pay the people we're borrowing money from. We stop paying them back. It's like it's kind of like bankruptcy, I guess. I don't know if that's fair. I've got a guest that we're going to ask about that shortly. I'm not sure that's a fair analogy, but it's kind of like bankruptcy, and you stop paying people that you owe money to. That's really bad. And I I said last night, I mean I I think awful things, awful things would happen. And I think I can justify what I'm saying. I said, look, if they really, really go to default, I'm taking my shekels, money, my wife, my daughter, back to the Philippines. I'm a permanent resident there. My wife is a citizen, and so, you know, change these shekels into those shekels, and I think they'd be safer, because I think the dollar would fall like a rock. Inflation would. Anyway, you know, I'm no economist. What do I know about the economy? So I brought somebody who does know about the economy. Yalman Onaran from Bloomberg News will be here in a moment. First, as I said last night, a lot of people who have cutouts when they're listening to me or something else on SiriusXM, sometimes it's their fault, and sometimes it's because you've got a lousy Wi-Fi signal. Here's a way to boost it in your house, or if you're a truck driver, and I know a lot of truck drivers are listening to me. You take this thing; it's like a wand, and it's got a suction cup on each end. It's got a 15-foot wire, and on the end of the wire is a USB plug. You plug it into your computer, and oh my! You can start to hear Wi-Fi signals. Some of them free, of course, from a very, very long distance. Or if you're at home, it'll improve your Wi-Fi signal so you don't get dropouts. Either way, the Super USB Wi-Fi Antenna 3 is for you. I know it's for me. I use it. I used it in Manila. I use it here. It's so good that if you're seeing one or two Wi-Fi signals in your neighborhood, you take the sucker, put it in the window, plug it into your computer, add the software, and voila! You're going to be seeing signals all over your neighborhood. It's only $99.95. Very very reasonable, and it's available by calling C. Crane right now. Operators are sitting there probably sipping on coffee and awaiting your call. 800-522-8863. That's 1-800-522-8863. The C. Crane Company. World War Z, really good actually. Maybe it will all begin in banks. It usually does. Anyway, Zombie Banks was published in November of 2011. He has degrees from the College of Wooster in Ohio and Columbia University in New York. Before joining Bloomberg, he worked for the Associated Press. Yalman, welcome to Dark Matter.
+Extra terrestrial radio, actually. Hi everybody. I am Art Bell, and this is Dark Matter. And it's going to be quite a night. I've got several things I've got to get off my mind quickly, if I can do it. Last night's show, love hate. Most loved it, but people up on BellGab hated it. They didn't like that Barbara wasn't there and Chunga was. Well, that's life. Ah, but I missed her too. Now, onward. The other thing they said was it was too clear. It's got to be fake because it was too clear. Let me tell you something. We're on Sirius XM Radio now, baby, and it is clear. It's not like the old AM days when we played. As a matter of fact, about half of what we played last night was the old stuff, done long ago. Same stuff we played on AM. Difference is now you can really hear it. The audio response that we've got here compared to AM radio is like separate universes. We've got a lot of audio here. In fact, we petitioned and received extra bandwidth from XM Sirius. Sirius XM. That's the way I'm supposed to say it, right? All right. Let's see. I got a big thank you from a listener to Vice Vice President Stern. I mean Howard Stern, who said we've been asking Howard for a long time for a ninety-minute timeout, timeout, and now we've got it. Thank you, Vice President Stern. A lot of stuff. Listen to me now. You're going to want to go. You're going to want to go to `artbell.com`. You're really going to want to go. I'm going to give you a lot of reasons. You're going to want to go. But first, you might as well get going now. First, SiriusXM has upped the prize for the ghost photograph. If you've got a ghost photograph, a good one, send it because the winner, as determined by all of you, the winner of the ghost photograph contest now receives one year of SiriusXM free and a SiriusXM brand new radio. Ooh, nice! A brand new radio and a year subscription free to the winner. So there you go. Then we've got ghost stories. Don't forget, if you've got a ghost story, Spooky Matter happens on Halloween night. That's our ghost story night. Send me a brief, like one paragraph, sort of summary of it, and leave me your phone number. We'll call you. You don't even have to call us. We'll call you. pretty cool, huh? So send it to me, Art Bell at `artbell.com`. My email's up there on the website. Don't forget that phone number, and you got to be home. Don't forget that. And by the way, it's better if you have a landline phone. If you have only a cell phone, then I don't know, make it work. Don't forget Art's Parts. That's a special new place. We had so many requests for dark matter T-shirts, mugs, hats, stuff like that. That that's part of the website. Now you can go to Art's Parts. Now here's why you want to go to the website right now. Three reasons. I'll give you three. I think. Number one, there's been a find at the Denver Airport Hotel dig site. They have found a skull there, and that skull, for all the world, looks like an ET skull. Take a look at it. Don't know what it is, but we just got the photograph. You tell me what it is. Reason number two: we've got a UFO video tonight, which is really weird. I thought it was just junk at first, but now I don't think so. This UFO is shown in the sky by whoever took the video with seagulls. You can see the seagulls flying by, and at first it just looks like a little piece of junk or something, and then after a while, it looks like something else. It looks like a small but definite UFO of some kind. I, you tell me. You'll see the seagulls, and then and then maybe the best reason for you to go tonight to `artbell.com` is if you haven't seen it yet. It's gone viral, and it should be viral. It's hilarious. It'll be the best laugh you've had all night. It's the telekinetic coffee shop. That's really kind of a promo for Carrie the movie, but this thing is a riot. They set up this coffee shop. I don't want to spoil it for you, so that it would be telekinetic heaven. And then they got a bunch of people in there drinking coffee, and they pulled this gig on them, and I'm telling you, it's hilarious-absolutely hilarious. Things and people are flying all over the place. The customers are going berserk. You don't want to miss this. The Telekinetic Coffee Shop. Okay. Now down to biz. I've cut an hour out of John Hogue tonight, and it's because of not politics. The government is still shut down, as you know. I've gone from anger about that to virtual indifference. You know, I understand it's hurting some people, so I should not be indifferent. But you know, they're nuts back there, absolutely nuts. But can they be crazy enough to go to default? Now default means we don't pay the people we're borrowing money from. We stop paying them back. It's like it's kind of like bankruptcy, I guess. I don't know if that's fair. I've got a guest that we're going to ask about that shortly. I'm not sure that's a fair analogy, but it's kind of like bankruptcy, and you stop paying people that you owe money to. That's really bad. And I I said last night, I mean I I think awful things, awful things would happen. And I think I can justify what I'm saying. I said, look, if they really, really go to default, I'm taking my shekels, money, my wife, my daughter, back to the Philippines. I'm a permanent resident there. My wife is a citizen, and so, you know, change these shekels into those shekels, and I think they'd be safer, because I think the dollar would fall like a rock. Inflation would. Anyway, you know, I'm no economist. What do I know about the economy? So I brought somebody who does know about the economy. Yalman Onaran from Bloomberg News will be here in a moment. First, as I said last night, a lot of people who have cutouts when they're listening to me or something else on SiriusXM, sometimes it's their fault, and sometimes it's because you've got a lousy Wi-Fi signal. Here's a way to boost it in your house, or if you're a truck driver, and I know a lot of truck drivers are listening to me. You take this thing; it's like a wand, and it's got a suction cup on each end. It's got a 15-foot wire, and on the end of the wire is a USB plug. You plug it into your computer, and oh my! You can start to hear Wi-Fi signals. Some of them free, of course, from a very, very long distance. Or if you're at home, it'll improve your Wi-Fi signal so you don't get dropouts. Either way, the Super USB Wi-Fi Antenna 3 is for you. I know it's for me. I use it. I used it in Manila. I use it here. It's so good that if you're seeing one or two Wi-Fi signals in your neighborhood, you take the sucker, put it in the window, plug it into your computer, add the software, and voila! You're going to be seeing signals all over your neighborhood. It's only $99.95. Very very reasonable, and it's available by calling C. Crane right now. Operators are sitting there probably sipping on coffee and awaiting your call. 800-522-8863. That's 1-800-522-8863. The C. Crane Company. World War Z, really good actually. Maybe it will all begin in banks. It usually does. Anyway, Zombie Banks was published in November of 2011. He has degrees from the College of Wooster in Ohio and Columbia University in New York. Before joining Bloomberg, he worked for the Associated Press. Yalman, welcome to Dark Matter.
 
 [00:09:41] Yalman Onaran:  
 Thanks for having me.
@@ -20,43 +20,43 @@ It is a dark matter indeed. I, as you may have heard at the beginning, I said it
 I mean, of course, it's very hard to know because all these things, you know, depend on millions of people making decisions with their money. But I mean, you know, we have examples from the past about smaller events and how they could ravage the economy in the U.S. and globally. So, you know, I was covering Lehman Brothers and Bear Stearns five years ago and then six years ago when the crisis started, and one of the similarities between now and then was one thing that everybody was sure in financial markets was that the government would not let Lehman fail, that they would rescue Lehman because they had rescued Bear Stearns and because everybody expected that the big banks were too big to fail, a term that we've heard often in the last five years now. But then they did let Lehman fail, and then.
 
 [00:11:39] Art Bell:  
-May I ask you a quick, yeah, a quick question if I can? If the government had not allowed Lehman to fail, Yalman, and they had come in and they had saved Lehman, would that have prevented was prevented what then occurred, or would it have delayed it? Europe? Ah,
+May I ask you a quick, yeah, a quick question if I can? If the government had not allowed Lehman to fail, Yalman, and they had come in and they had saved Lehman, would that have prevented was prevented what then occurred, or would it have delayed it in your opinion?
 
 [00:12:00] Yalman Onaran:  
-That's a great question. It would have probably delayed it. It would have probably spread it over time. I mean, the fundamental problems were there. We had the housing bubble here that was losing air, and there were housing bubbles in Europe and other places in the world. So all those bubbles really had to burst somehow. But perhaps it could have happened slowly, not as sudden, with Lehman's collapse. This a lot of markets that are all related to investment banking and securities, and which was also connected to the housing market. That was one of the things Lehman was doing. They all started falling apart really fast, and when and there was a trigger reaction, you know, it's like a domino effect, and and they all sort of start affecting each other. Which is why the default would be, I mean, multiples worse because you know the U.S. government has 25 times more debt than Lehman did when it went bankrupt. And also, Lehman was just an investment bank, and investment banks do fail sometimes. And you know, we had Salomon Brothers in the 90s, and and many other examples. But the U.S. government has never defaulted. I mean, we, you know, when when the United States was founded 200 some years ago, there was a brief period where they said we were not going to pay the interest immediately, and they delayed it. But that was the beginning of the republic, and that was it. Since then, we've always stuck to paying our debts. So the Treasury securities, bonds, bills, all the kinds of things that the U.S. government issues to borrow money, are considered the most-I mean, the safest instrument in the world by any investors around the world. Everybody owns U.S. Treasuries. People in the U.S. put a lot of their savings into into Treasury securities. So this would be-that's why one of the reasons this would be a catastrophe.
+That's a great question. It would have probably delayed it. It would have probably spread it over time. I mean, the fundamental problems were there. We had the housing bubble here that was losing air, and there were housing bubbles in Europe and other places in the world. So all those bubbles really had to burst somehow. But perhaps it could have happened slowly, not as sudden, with Lehman's collapse. This a lot of markets that are all related to investment banking and securities, and which was also connected to the housing market. That was one of the things Lehman was doing. They all started falling apart really fast, and when and there was a trigger reaction, you know, it's like a domino effect, and they all sort of start affecting each other. Which is why the default would be, I mean, multiples worse because you know the U.S. government has 25 times more debt than Lehman did when it went bankrupt. And also, Lehman was just an investment bank, and investment banks do fail sometimes. And you know, we had Salomon Brothers in the 90s, and many other examples. But the U.S. government has never defaulted. I mean, we, you know, when the United States was founded 200 some years ago, there was a brief period where they said we were not going to pay the interest immediately, and they delayed it. But that was the beginning of the republic, and that was it. Since then, we've always stuck to paying our debts. So the Treasury securities, bonds, bills, all the kinds of things that the U.S. government issues to borrow money, are considered the most-I mean, the safest instrument in the world by any investors around the world. Everybody owns U.S. Treasuries. People in the U.S. put a lot of their savings into Treasury securities. So this would be-that's why one of the reasons this would be a catastrophe.
 
 [00:14:17] Art Bell:  
 And how big? How big? How big a catastrophe?
 
 [00:14:22] Yalman Onaran:  
-I haven't found. I haven't. You know, I've been doing research on this for a while to write the article that I that I that was published this Monday. I've been looking into lots of reports, talking to analysts, talking to fund managers. I haven't seen exact figures that could quantify the problem because sort of everybody tries to hold from one other one end or the other. But there are so many aspects of it, so many markets around the world, financial markets, and and so many economies would be impacted that you know it's really I have not seen a number that tries to put all of it together, but stock markets in 2011, when the U.S. Congress and Obama again sort of had this back and forth about the debt ceiling, but they actually did extend it at the last minute. They did reach a deal, but even just the the debate, the dispute, the fear that something might happen caused $6 trillion of market value destruction in about four months. So that that that's when it didn't happen. Imagine when it happens, it could be multiples of that $6 trillion that was lost in stock markets around the world. A lot of it in the U.S. Then the prices of bonds would fall, borrowing costs all around the world could go up, and that means you know to buy a house you'd have to pay more. Already you know borrowing costs have been going up in the last year because you know of the fears that the Federal Reserve might might not be having so much monetary you know loose monetary policy. But this would be many times more than that. So you know companies would have to pay more, countries would have to pay more, U.S. government would have to pay more, and and those could be another trillions of dollars that could hurt. And these all could result in recession, going back to recession here and and elsewhere in the in the world.
+I haven't found. I haven't. You know, I've been doing research on this for a while to write the article that I that was published this Monday. I've been looking into lots of reports, talking to analysts, talking to fund managers. I haven't seen exact figures that could quantify the problem because sort of everybody tries to hold from one other one end or the other. But there are so many aspects of it, so many markets around the world, financial markets, and so many economies would be impacted that you know it's really I have not seen a number that tries to put all of it together, but stock markets in 2011, when the U.S. Congress and Obama again sort of had this back and forth about the debt ceiling, but they actually did extend it at the last minute. They did reach a deal, but even just the debate, the dispute, the fear that something might happen caused $6 trillion of market value destruction in about four months. So that's when it didn't happen. Imagine when it happens, it could be multiples of that $6 trillion that was lost in stock markets around the world. A lot of it in the U.S. Then the prices of bonds would fall, borrowing costs all around the world could go up, and that means you know to buy a house you'd have to pay more. Already you know borrowing costs have been going up in the last year because you know of the fears that the Federal Reserve might not be having so much monetary you know loose monetary policy. But this would be many times more than that. So you know companies would have to pay more, countries would have to pay more, U.S. government would have to pay more, and those could be another trillions of dollars that could hurt. And these all could result in recession, going back to recession here and elsewhere in the world.
 
 [00:16:30] Art Bell:  
-So all right. Even even today, even today, the Dow fell about 160 points, the Nasdaq 75 points, and that's just a taste. You know, as we sort of approach the the date of the 17th. Now, if if it really happened, if real default happened, it's possible that social security checks would stop, food stamps would stop, disability would stop, and you know, that's 148 million Americans, Yalman, that that get 148 million. That's like half our population. You cut that money off, and you're going to have a revolution.
+So all right. Even today, even today, the Dow fell about 160 points, the Nasdaq 75 points, and that's just a taste. You know, as we sort of approach the date of the 17th. Now, if it really happened, if real default happened, it's possible that social security checks would stop, food stamps would stop, disability would stop, and you know, that's 148 million Americans, Yalman, that that get 148 million. That's like half our population. You cut that money off, and you're going to have a revolution.
 
 [00:17:10] Yalman Onaran:  
 Yes, I mean the money that the government makes payments on is not only the debt we have, as you said. There are so many other places where the money goes, including people's pensions, you know, social security, food stamps, all kinds of spending. The money that's paid to the soldiers who are in Iraq and Afghanistan and and in those aircraft carriers all around the world in in the middle of the oceans. So, you know, there is a lot of discussion whether we can keep paying the debt if we just stop paying everything else. But everything else is is worse than proper default. I mean, there was one estimate on on that by Goldman Sachs analysts that said if if they cut all these other payments like social security and others, defense contracts, companies and and and military personnel, everything, then the the U.S. economy would shrink by five percent. So, this is the this is the other end of the default. So five percent, ten percent. I mean, you know, it it could be disaster because all these people not getting paid, they couldn't spend money. These companies not getting paid, they could start going bankrupt. I mean, again, the chain reaction is so hard to fathom.
 
 [00:18:33] Art Bell:  
-The economy has just begun to sort of get its legs back after what happened in two thousand and eight. Forward, and I guess the deficit is actually falling somewhat. Things are just beginning to look up. My opinion is they can't possibly be crazy enough to let this happen, can they?
+The economy has just begun to sort of get its legs back after what happened in 2008. Forward, and I guess the deficit is actually falling somewhat. Things are just beginning to look up. My opinion is they can't possibly be crazy enough to let this happen, can they?
 
 [00:18:57] Yalman Onaran:  
-Well, you know, when I when I was preparing this article and talking to lots of people last week, nobody thought it could happen. They said, "No, no, no. I mean, it's not going to happen." But if it happened, here's what might happen. But this week it looks more likely because, despite all the the worrying, the fears, and everybody warning, the jockeying between politicians it just never ends. And and apparently there's a. I mean, I saw an opinion poll today. There's a big part of the public who's not worried about a default really doing anything, and there there. So I mean, there's a lot of I don't think I don't think most people understand what a default would mean. You were talking about it before I came on the air. I was listening. You said, "Is it like bankruptcy?" I mean, how do we explain default to people? I talked to my friends, and they're like, "What do you mean the U.S. government defaults? What does that mean?" What? And it is like bankruptcy, and and it's a really weird form of bankruptcy because when you have credit card debt and you lose your job and you just cannot pay, you know, you have to declare bankruptcy, and there's no option. But with the U.S. government, we have all the means to pay, but one day we just call up the bank and say, "Sorry, I'm not going to pay my credit card debt because I just don't feel like it."
+Well, you know, when I was preparing this article and talking to lots of people last week, nobody thought it could happen. They said, "No, no, no. I mean, it's not going to happen." But if it happened, here's what might happen. But this week it looks more likely because, despite all the worrying, the fears, and everybody warning, the jockeying between politicians it just never ends. And apparently there's a. I mean, I saw an opinion poll today. There's a big part of the public who's not worried about a default really doing anything, and there there. So I mean, there's a lot of I don't think most people understand what a default would mean. You were talking about it before I came on the air. I was listening. You said, "Is it like bankruptcy?" I mean, how do we explain default to people? I talked to my friends, and they're like, "What do you mean the U.S. government defaults? What does that mean?" What? And it is like bankruptcy, and it's a really weird form of bankruptcy because when you have credit card debt and you lose your job and you just cannot pay, you know, you have to declare bankruptcy, and there's no option. But with the U.S. government, we have all the means to pay, but one day we just call up the bank and say, "Sorry, I'm not going to pay my credit card debt because I just don't feel like it."
 
 [00:20:20] Art Bell:  
 That's right.
 
 [00:20:22] Yalman Onaran:  
-And so we we have the means to pay. We you know we have lots of revenues. We can you know, but we always haven't. We have been having deficits for many many years. You know, for since the Clinton administration, we haven't had a budget surplus. The government has always had deficits, but that doesn't mean we're really bankrupt in the fundamental sense. But if we stop paying our debt, that's saying I'm bankrupt. Sorry, I'm not going to pay.
+And so we have the means to pay. We you know we have lots of revenues. We can you know, but we always haven't. We have been having deficits for many many years. You know, for since the Clinton administration, we haven't had a budget surplus. The government has always had deficits, but that doesn't mean we're really bankrupt in the fundamental sense. But if we stop paying our debt, that's saying I'm bankrupt. Sorry, I'm not going to pay.
 
 [00:20:51] Art Bell:  
-And even even even the treasury, even the treasury said, and I'm quoting here, "A default would be unprecedented, has the potential to be (their word) catastrophic. Credit markets would freeze. The value of the dollar would plummet. U.S. interest rates skyrocket. The negative spillovers could reverberate (and I'm sure they would) around the world." Now I do understand that it would reverberate around the world, but I'll tell you something, and maybe you can you know confirm this or not, Yalman. But in 2008, I saw it coming, and I went to the Philippines. And while the Philippines is a very poor country, their banking practices there are frankly pretty solid, and they don't loan out money easily. In fact, it's very difficult to get a loan. So I had my money in that time in in pesos, Yalman, and I felt very very safe as things fell apart back here. Indeed, the Philippine, the whole country, continued to have positive growth right through that whole period. So while it would go around the world, it wouldn't be even, would it? And in other words, we would be hurt more certainly than many other countries and currencies.
+And even the treasury, even the treasury said, and I'm quoting here, "A default would be unprecedented, has the potential to be (their word) catastrophic. Credit markets would freeze. The value of the dollar would plummet. U.S. interest rates skyrocket. The negative spillovers could reverberate (and I'm sure they would) around the world." Now I do understand that it would reverberate around the world, but I'll tell you something, and maybe you can you know confirm this or not, Yalman. But in 2008, I saw it coming, and I went to the Philippines. And while the Philippines is a very poor country, their banking practices there are frankly pretty solid, and they don't loan out money easily. In fact, it's very difficult to get a loan. So I had my money in that time in pesos, Yalman, and I felt very very safe as things fell apart back here. Indeed, the Philippine, the whole country, continued to have positive growth right through that whole period. So while it would go around the world, it wouldn't be even, would it? And in other words, we would be hurt more certainly than many other countries and currencies.
 
 [00:22:12] Yalman Onaran:  
-Oh yes, definitely. We would we would be hurt more than many others, but we would we would hurt a lot of emerging markets too. I don't I don't know whether the Philippines would still manage to skirt this one. You know, several emerging markets, as you said, during the 2008 crisis, actually, continued to grow, but a lot of them didn't. I mean, because really, the global economy does rely on the U.S. as the engine of growth. I know. And we were, as you were saying earlier, we were just emerging from that the big mess that was 2008, and this could just take everything back, and and we would seriously be hurt. And and our banking system was also just recovering from from the extremes and the troubles of the 2008 crisis. And you know, you mentioned my book at the beginning, Zombie Banks. In that, I argue that we haven't really done the right things. I mean, we basically, in the last five years, by keeping interest rates at zero, we have given a subsidy from savers to the banks and borrowers to write the write off the the extremes of borrowing during the bubble years. So that's that's helped a little, and and the banks are not as bad as they were five years ago. But they could they're still vulnerable, and everything could turn around very easily if all this starts falling apart, and and the U.S. default would really bring that devastation back again. So,
+Oh yes, definitely. We would be hurt more than many others, but we would hurt a lot of emerging markets too. I don't know whether the Philippines would still manage to skirt this one. You know, several emerging markets, as you said, during the 2008 crisis, actually, continued to grow, but a lot of them didn't. I mean, because really, the global economy does rely on the U.S. as the engine of growth. I know. And we were, as you were saying earlier, we were just emerging from that the big mess that was 2008, and this could just take everything back, and we would seriously be hurt. And our banking system was also just recovering from the extremes and the troubles of the 2008 crisis. And you know, you mentioned my book at the beginning, Zombie Banks. In that, I argue that we haven't really done the right things. I mean, we basically, in the last five years, by keeping interest rates at zero, we have given a subsidy from savers to the banks and borrowers to write the write off the extremes of borrowing during the bubble years. So that's helped a little, and the banks are not as bad as they were five years ago. But they could they're still vulnerable, and everything could turn around very easily if all this starts falling apart, and the U.S. default would really bring that devastation back again. So,
 
 [00:23:53] Art Bell:  
-All right, real quick question: the the banks that you mentioned that were too big to fail back then, some of them actually now now they're bigger, aren't they?
+All right, real quick question: the banks that you mentioned that were too big to fail back then, some of them actually now they're bigger, aren't they?
 
 [00:24:03] Yalman Onaran:  
 They are. They are. During the crisis, they were gobbling each other up. You know, they got bigger. Bank of America bought the Merrill Lynch and Countrywide, which were both falling apart and failing. Wells Fargo bought a couple. J P Morgan bought a couple. So they all really were buying failing rivals, and and so they're much bigger. And we have a bigger, you know, a smaller group concentrated. So they are more vulnerable, and the interconnections between these these giants, financial giants, are worse than ever. They have all kinds of esoteric securities that they trade with each other. They write all these contracts that they call derivatives that are still impossible to understand by anyone who, except the person who deals with seven of them at a time, and and so just you know all of that would again come crumbling down like a house of cards if the treasuries, which are considered the safest investment in the world in the last 250 years, would no longer be so.
@@ -65,13 +65,13 @@ They are. They are. During the crisis, they were gobbling each other up. You kno
 That's almost impossible to believe. I mean, every time there's trouble in the world, money just floods into the safe haven, the dollar, and so to put all that to risk over some stupid political fight seems to me to be on the verge of absolute insanity, economic insanity. But you know, I mean, we're within days of it. I'm really thinking they won't do it, Yalman. But I'm starting to get worried. I mean, seriously worried.
 
 [00:25:59] Yalman Onaran:  
-I mean, there are there are other people getting starting to get worried too. And as I said, just even in the last few days, the chances of it happening has gone up. It's still not massive, I don't think. You know, last last week people were saying it's 0 to 1%. Now people are saying it's 7% to 10%. Those are still low probabilities, but the fact that there are, you know, more, you know, that it's bigger than zero, it's pretty scary. And as I was mentioning earlier, you know, there are opinion polls that show that a lot of American people are not worried about this, perhaps because they don't realize what it would mean. That is also worrying because politicians look at the polls and say, "Oh, so it's not a big deal and and people aren't worried, so we can just do this." Of course, people not worrying about it doesn't mean it's not going to bring down the whole financial global financial system, and then the global economic system with it. So I.
+I mean, there are other people getting starting to get worried too. And as I said, just even in the last few days, the chances of it happening has gone up. It's still not massive, I don't think. You know, last week people were saying it's 0 to 1%. Now people are saying it's 7% to 10%. Those are still low probabilities, but the fact that there are, you know, more, you know, that it's bigger than zero, it's pretty scary. And as I was mentioning earlier, you know, there are opinion polls that show that a lot of American people are not worried about this, perhaps because they don't realize what it would mean. That is also worrying because politicians look at the polls and say, "Oh, so it's not a big deal and people aren't worried, so we can just do this." Of course, people not worrying about it doesn't mean it's not going to bring down the whole financial global financial system, and then the global economic system with it. So I.
 
 [00:27:04] Art Bell:  
 So you're saying it does have the potential to bring it all down.
 
 [00:27:11] Yalman Onaran:  
-Definitely, it certainly does, and already, you know, the connections are incredible. I mean, for example, today there was a short-term Treasury bill auction, and the the yield, the what, the the interest rate that the government had to pay for for these three-month bills, I think they were, was double what it was a month ago.
+Definitely, it certainly does, and already, you know, the connections are incredible. I mean, for example, today there was a short-term Treasury bill auction, and the yield, the what, the interest rate that the government had to pay for these three-month bills, I think they were, was double what it was a month ago.
 
 [00:27:36] Art Bell:  
 Wow.
@@ -83,61 +83,61 @@ All of a sudden, those costs went up twice, and this was the highest interest ra
 Begun has
 
 [00:27:51] Yalman Onaran:  
-Already begun. And Italian, Italian, and Spanish government bond yields went up the roof as well in the last two days. You think Italian, Spain? Why? Well, because those countries are already in trouble. And if things are going backwards again, if if the financial system is shaking because of this default issue in the U.S., the weak countries are the first to go. So they're already feeling it before anything happens. So, and we're feeling it. So, you know, the more these things, I mean, hopefully there will be more market pressure as we get closer to October 17, which is the date that that Treasury Secretary Jack Lew said is is when we run out of money, and with more market pressure, politicians will feel that they have to do this and get reach a deal and extend the debt ceiling, and we're not going to default.
+Already begun. And Italian, Italian, and Spanish government bond yields went up the roof as well in the last two days. You think Italian, Spain? Why? Well, because those countries are already in trouble. And if things are going backwards again, if the financial system is shaking because of this default issue in the U.S., the weak countries are the first to go. So they're already feeling it before anything happens. So, and we're feeling it. So, you know, the more these things, I mean, hopefully there will be more market pressure as we get closer to October 17, which is the date that that Treasury Secretary Jack Lew said is is when we run out of money, and with more market pressure, politicians will feel that they have to do this and get reach a deal and extend the debt ceiling, and we're not going to default.
 
 [00:28:48] Art Bell:  
 In other words, the market has to drop and scare the hell out of them before they're going to do anything.
 
 [00:28:52] Yalman Onaran:  
-That sometimes seems to be the only medicine, unfortunately. I mean, I look back, there are many examples of it during the crisis. Congress didn't approve TARP, the money that was going to be given to the banks that were all falling apart, and House voted against it, voted it down, and that day stock market fell seven percent, harsh. that they said. Oh, maybe we need to do this, and so the more market pressure, the more you know, not just U.S. but other world global markets start to tank. Then, then probably that will be the right kind of pressure. Even if opinion polls aren't showing people fear because they're not as close to financial markets as as market players are, that could probably help.
+That sometimes seems to be the only medicine, unfortunately. I mean, I look back, there are many examples of it during the crisis. Congress didn't approve TARP, the money that was going to be given to the banks that were all falling apart, and House voted against it, voted it down, and that day stock market fell 7%, harsh. That they said. Oh, maybe we need to do this, and so the more market pressure, the more you know, not just U.S. but other world global markets start to tank. Then, then probably that will be the right kind of pressure. Even if opinion polls aren't showing people fear because they're not as close to financial markets as market players are, that could probably help.
 
 [00:29:41] Art Bell:  
 Okay, Yalman, let me ask you a personal question, and I really mean personal. If you became convinced, Yalman, that this was going to happen, that there was going to be a major full default in the United States, what would you do with your money?
 
 [00:30:03] Yalman Onaran:  
-Yeah, I I was asked this yesterday as well. I was on another show, and in a different way, they were we were talking about the the some of the contingency plans that banks are are making, and and reports are that they're putting more cash into their ATMs and their branches so people can have access to money if there's something like this. But what I what I was saying then, and what I still think, it's not really access to cash. It's more. I mean, if all this happens, millions of people will lose their jobs again. So you might access your cash in the bank. You might just not have cash to access anymore because if you lose your job and your savings are eaten up in the next three months, there won't be money to access. So it's not really about taking the money out and putting it under the mattress. It's more about, you know, are we going to go back to ten, fifteen percent unemployment, which means millions and millions of people losing their jobs? And I have friends who lost their jobs during the crisis. And
+Yeah, I was asked this yesterday as well. I was on another show, and in a different way, they were we were talking about the some of the contingency plans that banks are making, and reports are that they're putting more cash into their ATMs and their branches so people can have access to money if there's something like this. But what I was saying then, and what I still think, it's not really access to cash. It's more. I mean, if all this happens, millions of people will lose their jobs again. So you might access your cash in the bank. You might just not have cash to access anymore because if you lose your job and your savings are eaten up in the next three months, there won't be money to access. So it's not really about taking the money out and putting it under the mattress. It's more about, you know, are we going to go back to 10, 15% unemployment, which means millions and millions of people losing their jobs? And I have friends who lost their jobs during the crisis. And
 
 [00:31:17] Art Bell:  
 I have friends too. I agree with you. But even beyond that, Yalman, the dollar they say would tank, meaning the dollar would be worth less, and then at the same time, inflation would begin. So the dollar that's now worth less won't buy much.
 
 [00:31:34] Yalman Onaran:  
-Right, those are all possibilities, and and that means you know when we when we travel anywhere or the goods we buy here are are gonna be more expensive. Even the goods from China that are cheap because you know they're made cheaper there would would be worth more because because the dollar would be worth less. So, I mean, it could be all kinds of things, and and perhaps eventually the dollar would rise again because it's the safe currency, and despite all the defaults and everything, the people would come back to dollar. But if we are back to twelve percent unemployment and and millions of people are are out there again, and we're and we've lost, you know, half our market value of the stock market. We'll be poorer, and and our housing market will crash again. So, even if the dollar isn't in the doldrums, all these other elements are so horrendous, and the impact on real people's lives are so big that that I I just can't. I mean, I hope they realize that that it's not only one side of it. There are so many sides to this equation that that one has to consider, and and they don't go there.
+Right, those are all possibilities, and that means you know when we travel anywhere or the goods we buy here are gonna be more expensive. Even the goods from China that are cheap because you know they're made cheaper there would be worth more because the dollar would be worth less. So, I mean, it could be all kinds of things, and perhaps eventually the dollar would rise again because it's the safe currency, and despite all the defaults and everything, the people would come back to dollar. But if we are back to 12% unemployment and millions of people are out there again, and we're and we've lost, you know, half our market value of the stock market. We'll be poorer, and our housing market will crash again. So, even if the dollar isn't in the doldrums, all these other elements are so horrendous, and the impact on real people's lives are so big that I just can't. I mean, I hope they realize that it's not only one side of it. There are so many sides to this equation that that one has to consider, and they don't go there.
 
 [00:32:51] Art Bell:  
-Okay, well, there are some people making the argument that look, even if we default, you mentioned it earlier. Some people are saying, okay, fine, let's have it default and see how it goes. It's my understanding that right now the money we they you know they say, oh it'll be all right because you know we we get enough money every month to cover well frankly either our payments that we have to make on what we borrowed or all of these social programs, social security, support checks, I don't know, food stamps, all that kind of stuff. So we could do one or the other, but but not both on a month to month basis. Is that about right?
+Okay, well, there are some people making the argument that look, even if we default, you mentioned it earlier. Some people are saying, okay, fine, let's have it default and see how it goes. It's my understanding that right now the money we they you know they say, oh it'll be all right because you know we get enough money every month to cover well frankly either our payments that we have to make on what we borrowed or all of these social programs, social security, support checks, I don't know, food stamps, all that kind of stuff. So we could do one or the other, but not both on a month to month basis. Is that about right?
 
 [00:33:36] Yalman Onaran:  
-Yes, I mean we always of course do get revenues, but the problem with such a drastic stop in U.S. payments, the government's payments, because it would force us into a back into a recession. Revenues would also drop, so it's not a solution to cut spending. It would or plug the budget deficit. In fact, it would make the deficit get bigger because the revenue side of the equation would be hurt even more. Now, because the economy is finally recovering slowly, that we are growing, people are there are people are back in their jobs, companies are producing and and selling goods again. That means we're actually they're paying taxes. We're all paying more taxes to the government, so that is able to shrink the budget deficit. If we stop paying our bills and bring, you know, go back into a financial disaster, then that deficit is going to grow bigger, and we won't be able to do that. So it's really it's the opposite of what they think is going to happen.
+Yes, I mean we always of course do get revenues, but the problem with such a drastic stop in U.S. payments, the government's payments, because it would force us into a back into a recession. Revenues would also drop, so it's not a solution to cut spending. It would or plug the budget deficit. In fact, it would make the deficit get bigger because the revenue side of the equation would be hurt even more. Now, because the economy is finally recovering slowly, that we are growing, people are there are people are back in their jobs, companies are producing and selling goods again. That means we're actually they're paying taxes. We're all paying more taxes to the government, so that is able to shrink the budget deficit. If we stop paying our bills and bring, you know, go back into a financial disaster, then that deficit is going to grow bigger, and we won't be able to do that. So it's really it's the opposite of what they think is going to happen.
 
 [00:34:55] Art Bell:  
 I mean, even now, terrible things are happening. You know, those getting killed overseas are not being compensated for funerals and the normal death benefit and all that sort of stuff. It's awful. But again, if we were to go into default and 148 million Americans stopped getting what they had been previously getting from the government, you know, nobody really wants to go here. But that's social unrest time, in my opinion. I just can't. It's beyond the pale. They just could not do it and expect to survive as a government, in my opinion.
 
 [00:35:32] Yalman Onaran:  
-I cannot imagine what would happen because I don't think we've ever really gone there. There's been no no example of the U.S. ever stopping to pay any of those things before. We were always stuck to to being the best borrower and the best government that always pays its bills on time. So who knows what would happen? I mean, we've already you know gone through five years of pain, economic pain. We were just sort of getting back on our feet. So this would be terrible timing.
+I cannot imagine what would happen because I don't think we've ever really gone there. There's been no example of the U.S. ever stopping to pay any of those things before. We were always stuck to being the best borrower and the best government that always pays its bills on time. So who knows what would happen? I mean, we've already you know gone through five years of pain, economic pain. We were just sort of getting back on our feet. So this would be terrible timing.
 
 [00:36:08] Art Bell:  
 Okay, so let me come back to the question. You personally, if you knew this was coming, absolutely knew default was coming, what would you do with your money or yourself or your family? I mean, how would you handle it?
 
 [00:36:22] Yalman Onaran:  
-I don't know if I can do anything. I don't have that much money in the bank. I you know I have a little bit saved, so I'm not a rich person. I don't have massive investments. You know, I have I have a 401(k) for retirement. Thank God I don't have to retire very soon, so I'm not really. I don't need to take it out that soon because what would happen is that 401(k) would lose half its value again, and I wouldn't be able to retire very soon. But hopefully, in the next 25 years or so that I have until retirement, that things would recover. One would hope. Looking at Japan, you never know. They have been stuck in in a mess for 20 some years. So I don't. I wouldn't be able to do anything different. I can't. You know, I don't have that much money. I I have a you know a house which is at least you know that and I have a fixed mortgage rate, so that wouldn't change. But you know, people who have money, I don't know where they could put it. And and if I lose my job, then I wouldn't know what to do. So those those are the kind of things that I worry about. unemployment. You know, if you have investments, but but you know, if you do have investments and you ask me, should I move it from stocks to bonds, bonds to stocks? I I don't know where you could put it because they could all or one of them might do better, but which one? Who knows? Because they're everything is connected together.
+I don't know if I can do anything. I don't have that much money in the bank. I you know I have a little bit saved, so I'm not a rich person. I don't have massive investments. You know, I have a 401(k) for retirement. Thank God I don't have to retire very soon, so I'm not really. I don't need to take it out that soon because what would happen is that 401(k) would lose half its value again, and I wouldn't be able to retire very soon. But hopefully, in the next 25 years or so that I have until retirement, that things would recover. One would hope. Looking at Japan, you never know. They have been stuck in a mess for 20 some years. So I don't. I wouldn't be able to do anything different. I can't. You know, I don't have that much money. I have a you know a house which is at least you know that and I have a fixed mortgage rate, so that wouldn't change. But you know, people who have money, I don't know where they could put it. And if I lose my job, then I wouldn't know what to do. So those are the kind of things that I worry about. Unemployment. You know, if you have investments, but you know, if you do have investments and you ask me, should I move it from stocks to bonds, bonds to stocks? I don't know where you could put it because they could all or one of them might do better, but which one? Who knows? Because they're everything is connected together.
 
 [00:37:58] Art Bell:  
 All right. In the '08 mess, well, 401(k)s lost, a lot of them, roughly half their value. A default, if it were to keep going, would be magnitudes worse than what happened in '08, right?
 
 [00:38:15] Yalman Onaran:  
-I think so because again, in '08, the one difference was that government bonds, treasuries, investments in the fixed income did better because that was the safety. People turned to that as the safety. But if that's the one that's no longer safe because the government is not paying its debt, then where do you turn? I mean, people will go buy German bonds, German government bonds. I don't know, perhaps Japanese bonds. Japan's debt to GDP ratio, debt to its national income is is 250 percent or something. It's one of the most indebted countries in the world. So
+I think so because again, in '08, the one difference was that government bonds, treasuries, investments in the fixed income did better because that was the safety. People turned to that as the safety. But if that's the one that's no longer safe because the government is not paying its debt, then where do you turn? I mean, people will go buy German bonds, German government bonds. I don't know, perhaps Japanese bonds. Japan's debt to GDP ratio, debt to its national income is is 250% or something. It's one of the most indebted countries in the world. So
 
 [00:39:02] Art Bell:  
 It's rocky. Yeah.
 
 [00:39:03] Yalman Onaran:  
-I mean, is that safe? I, you know, where where's safe? We have to go invest in the Philippines, but I mean, you know, emerging markets are always tricky as well. You know, we don't know enough about them. So one person might know about one country, but you know, we're they're far away. So it's harder to even think where how how we could you know invest invest anything we have.
+I mean, is that safe? I, you know, where's safe? We have to go invest in the Philippines, but I mean, you know, emerging markets are always tricky as well. You know, we don't know enough about them. So one person might know about one country, but you know, we're they're far away. So it's harder to even think where how we could you know invest anything we have.
 
 [00:39:28] Art Bell:  
-Well, listen, I want to thank you for coming on. I I guess Yalman, we have to hope that they're not nuts enough to do this, and I and I I trust they're not, but I'm worried, and that's that's why I wanted you on tonight. I. I surely do appreciate your coming on. If you've got anything else you want to get on now, if you want another plug-in for your book, I'd love you to do that. Especially anything that's called Zombie Banks.
+Well, listen, I want to thank you for coming on. I guess Yalman, we have to hope that they're not nuts enough to do this, and I trust they're not, but I'm worried, and that's why I wanted you on tonight. I. I surely do appreciate your coming on. If you've got anything else you want to get on now, if you want another plug-in for your book, I'd love you to do that. Especially anything that's called Zombie Banks.
 
 [00:39:57] Yalman Onaran:  
-Well, yes, and and I hope the next book that I need to write isn't going to be zombie economies or zombie nations. If we end up doing doing what we did to our banks to ourselves as a nation, as a as a government, as a country, you know, I hope I hope I don't have to write that follow-up book.
+Well, yes, and I hope the next book that I need to write isn't going to be zombie economies or zombie nations. If we end up doing what we did to our banks to ourselves as a nation, as a government, as a country, you know, I hope I hope I don't have to write that follow-up book.
 
 [00:40:23] Art Bell:  
 All right, my friend. Thank you for coming on tonight.
@@ -161,13 +161,13 @@ Actually, it's welcome. You've never been on Dark Matter before.
 No, and I'm honored to be one of your early guests for your new launching.
 
 [00:42:47] Art Bell:  
-Thank you very much. It's been actually how how long, John?
+Thank you very much. It's been actually how long, John?
 
 [00:42:53] John Hogue:  
 Well, I was looking. I it could be as long as 2002 when you were in Manila and we were doing a show between two typhoons.
 
 [00:43:05] Art Bell:  
-Or was that later? I don't. I don't. I wasn't in Manila that that early. No, that would have been later.
+Or was that later? I don't. I don't. I wasn't in Manila that early. No, that would have been later.
 
 [00:43:11] John Hogue:  
 Probably 2005.
@@ -176,19 +176,19 @@ Probably 2005.
 Two thousand three, six, six. I would say. Anyway, a long time, and so there's a lot to catch up on. I would say. Yeah. Now, why do you call yourself a rogue scholar? Why not just a scholar? Why rogue?
 
 [00:43:36] John Hogue:  
-Well, when I was fighting my way through the de-education system, better known as our education systems, which seems to take, what I experienced, people that are naturally intelligent and turns them in about twenty-one years or so into functional mediocrities for the society. The the last step in that process is quote unquote higher learning, which I call higher conditioning. At least that's when I took a look at the possibility I was going to go to USC on music scholarship. I was going to do some other things, and I looked at it and I said, " This looks like the icing on the cake of mediocrity for me, so I'm going to enroll in the University of Life, and I am going to travel around and experience things firsthand. I think what started that was that right at the time I was getting a music scholarship to be an opera singer at USC. I also ran into William Chapman, who was one of the lead baritones in New York City Opera, who was looking for a protege. He had been the protege of Lauritz Melchior, the Wagnerian tenor of of repute, and I ended up going with him because I figured why do a couple shows in a year when I could do 30 and really learn my trade. So that kind of rolled onto other things, and it rolled on to getting out of opera and into the study of the mysteries of the world. And I started wandering around, and probably have done as much study as anyone who obtains a Rhodes scholarship. Rhodes scholarship, and I just thought, since I love alliterations, that what I really am is a rogue scholar. I'm, I'm not. I am free of the dogma of the education system. I'm also because my prophecy work often takes me into studying. Well, if you look at the future of countries, you're looking at the future of politics because a country is a political identity. and so in the same way, I try to look at it not as a left-wing person or a right-wing person, but as a free-wing that can just look beyond those polarities. And in the same way, I became fascinated with how the past repeats itself in cycles. And then, as I studied the spiritual world and the religions, I noticed in their scriptures and their future history, their their prophecies about tomorrow that there was the same pattern and the same hopes and fears that are in the past. And when I was also studying throughout India and Asia, studying at ashrams and others on the path of meditation, I came across concepts like the fact that the present is not really a part of the past that the present is where eternity exists in this moment-the same moment that the illusion says is a hundred thousand years from now or a hundred thousand years before now-and that's what the mystics propose in a very scientific discipline, unlike a lot of faith-based religions. Meditation is not a religion. In fact, many people who practice it are also atheists. Some of the great religions of the East are atheistic, like Buddhism, Buddhism and Jainism. It is a question. It is a path that became the core of my rogue scholarship, and I like to think it gives me that unique insight into the future.
+Well, when I was fighting my way through the de-education system, better known as our education systems, which seems to take, what I experienced, people that are naturally intelligent and turns them in about twenty-one years or so into functional mediocrities for the society. The the last step in that process is quote unquote higher learning, which I call higher conditioning. At least that's when I took a look at the possibility I was going to go to USC on music scholarship. I was going to do some other things, and I looked at it and I said, "This looks like the icing on the cake of mediocrity for me, so I'm going to enroll in the University of Life, and I am going to travel around and experience things firsthand." I think what started that was that right at the time I was getting a music scholarship to be an opera singer at USC. I also ran into William Chapman, who was one of the lead baritones in New York City Opera, who was looking for a protege. He had been the protege of Lauritz Melchior, the Wagnerian tenor of of repute, and I ended up going with him because I figured why do a couple shows in a year when I could do 30 and really learn my trade. So that kind of rolled onto other things, and it rolled on to getting out of opera and into the study of the mysteries of the world. And I started wandering around, and probably have done as much study as anyone who obtains a Rhodes scholarship. Rhodes scholarship, and I just thought, since I love alliterations, that what I really am is a rogue scholar. I'm, I'm not. I am free of the dogma of the education system. I'm also because my prophecy work often takes me into studying. Well, if you look at the future of countries, you're looking at the future of politics because a country is a political identity. and so in the same way, I try to look at it not as a left-wing person or a right-wing person, but as a free-wing that can just look beyond those polarities. And in the same way, I became fascinated with how the past repeats itself in cycles. And then, as I studied the spiritual world and the religions, I noticed in their scriptures and their future history, their their prophecies about tomorrow that there was the same pattern and the same hopes and fears that are in the past. And when I was also studying throughout India and Asia, studying at ashrams and others on the path of meditation, I came across concepts like the fact that the present is not really a part of the past that the present is where eternity exists in this moment-the same moment that the illusion says is a hundred thousand years from now or a hundred thousand years before now-and that's what the mystics propose in a very scientific discipline, unlike a lot of faith-based religions. Meditation is not a religion. In fact, many people who practice it are also atheists. Some of the great religions of the East are atheistic, like Buddhism, Buddhism and Jainism. It is a question. It is a path that became the core of my rogue scholarship, and I like to think it gives me that unique insight into the future.
 
 [00:47:10] Art Bell:  
 You're certainly right about one thing. Maybe being a rogue scholar and you know predicting things and being uptight with Nostradamus and all the rest of it makes it easy to predict the future. Is not so hard to predict. You said it yourself. We keep repeating the past. Now, why? Why do we keep repeating the past? You would think through some sort of genetic memory or God knows what we would not repeat the past, particularly the bad stuff. But we do again and again and again. Why?
 
 [00:47:48] John Hogue:  
-This is the subject of the last thirty plus years of my study. It's taken me three times around the world trying to answer that question for my readers and all the books that I've written from my direct experience. I would say that, and that's an important thing. If you look deep into yourself, you you are a microcosm of the whole human potential and problem. And so, and meditation has helped me to look at myself and look at the things and how I started acting in a way that repeats the past and calls it the future and makes it a misery. And a lot of it, I think, has less to do with genetics and far more to do with the way societies sort of allow people to accidentally, on purpose, repeat those things. They when when somebody give you an example when somebody says to somebody, " You're born in this part of the world, therefore, you will be a Christian, or you will be a Jew, or you will be a Muslim, and there's no question about it. As a child, dependent on those big giants that are your parents, your pedagogues, your priests, and politicians, you you to live and be loved, you will have to learn pretty quick to start seeing that the emperor isn't naked, and and that the emperor's new clothes are wonderful, and you are an adherent to it, you identify with it, you'll even go to war for those emperor's new clothes. And so it's almost a cosmic joke because a lot of people. I mean, one time one time I had this amazing interview with Shirley MacLaine on her show, and for one hour we just talked about one topic was what does evil have a conscience? Does it plan things? And and my my response was it just looks like it does, just like it's true. A shadow is real because it's reflecting the real, but we get kind of in a habit of of looking at shadows as the reality. We're sort of training every generation does it to every generation, so every generation is doomed to repeat.
+This is the subject of the last 30-plus years of my study. It's taken me three times around the world trying to answer that question for my readers and all the books that I've written from my direct experience. I would say that, and that's an important thing. If you look deep into yourself, you are a microcosm of the whole human potential and problem. And so, and meditation has helped me to look at myself and look at the things and how I started acting in a way that repeats the past and calls it the future and makes it a misery. And a lot of it, I think, has less to do with genetics and far more to do with the way societies sort of allow people to accidentally, on purpose, repeat those things. They when somebody give you an example when somebody says to somebody, "You're born in this part of the world, therefore, you will be a Christian, or you will be a Jew, or you will be a Muslim, and there's no question about it." As a child, dependent on those big giants that are your parents, your pedagogues, your priests, and politicians, you to live and be loved, you will have to learn pretty quick to start seeing that the emperor isn't naked, and that the emperor's new clothes are wonderful, and you are an adherent to it, you identify with it, you'll even go to war for those emperor's new clothes. And so it's almost a cosmic joke because a lot of people. I mean, one time I had this amazing interview with Shirley MacLaine on her show, and for one hour we just talked about one topic was what does evil have a conscience? Does it plan things? And my response was it just looks like it does, just like it's true. A shadow is real because it's reflecting the real, but we get kind of in a habit of looking at shadows as the reality. We're sort of training every generation does it to every generation, so every generation is doomed to repeat.
 
 [00:49:59] Art Bell:  
 Well, let me give you two examples. One at the macro level, women tend to marry the same kind of jerks who beat them up time after time after time after time. That's a macro example. A bigger example would be our country, which goes to war again and again and again and again, even if we don't really need to, we almost manufacture reasons go to war and we go to war. So it's true. History repeats itself, and I just can't figure it out.
 
 [00:50:30] John Hogue:  
-I can give you one word that answers it. It is a fundamental word, and it answers the whole thing in the root. The thing, the motive force that makes this happen, is a simple word: stupid. We we are fighting a war against stupid. We are with stupid. We follow stupid. Sometimes stupid is a verb. Sometimes stupid is a personal pronoun. Sometimes it's a noun. But basically, my experience of it, because yes, when I look at your your analogy, I often used to think, why does it? Why do I always end up with crazy women as my girlfriend?
+I can give you one word that answers it. It is a fundamental word, and it answers the whole thing in the root. The thing, the motive force that makes this happen, is a simple word: stupid. We are fighting a war against stupid. We are with stupid. We follow stupid. Sometimes stupid is a verb. Sometimes stupid is a personal pronoun. Sometimes it's a noun. But basically, my experience of it, because yes, when I look at your analogy, I often used to think, why does it? Why do I always end up with crazy women as my girlfriend?
 
 [00:51:17] Art Bell:  
 So you are stuck in the same cycle, aren't you?
@@ -200,13 +200,13 @@ Yeah, I mean this is me. And the thing is that when I finally had the courage to
 Current is not listening.
 
 [00:51:39] John Hogue:  
-Well, they'll forgive me. They were great crazy women. A lot of, a lot of, they're all my friends now, so it's okay. The, but I had to. I mean, it wasn't their fault. It was my fault of disempowerment. I was the one who was in a pattern, and I had to take a look at myself, and I had to look at stupid working in me, and and making my relationships uncreative, and not nourishing. Maybe there was the thrill, but there was also the price, and I think you could expand that out to anything. People in this country have not taken stock about how, since Vietnam, we've been going into the same mistake and trying to repeat it again and again in civil wars, starting with Vietnam to civil wars in Syria, and all the civil wars in between Afghanistan, Iraq, all of that. Civil war we actually created it, and we're not learning. And we tried again to get Russia into one just last a few weeks ago. And then what fortunately happened was a little cosmic joke called joke diplomacy at HogueProphecy dot com, where I have a whole article that everybody can read right now, which is going to be related to a lot of what we're possibly going to talk about tonight. And and basically, joke was picked up by Putin and his and Lavrov, his his foreign minister and they ran with it and now basically it's afforded an attempt to make a war.
+Well, they'll forgive me. They were great crazy women. A lot of, a lot of, they're all my friends now, so it's okay. The, but I had to. I mean, it wasn't their fault. It was my fault of disempowerment. I was the one who was in a pattern, and I had to take a look at myself, and I had to look at stupid working in me, and making my relationships uncreative, and not nourishing. Maybe there was the thrill, but there was also the price, and I think you could expand that out to anything. People in this country have not taken stock about how, since Vietnam, we've been going into the same mistake and trying to repeat it again and again in civil wars, starting with Vietnam to civil wars in Syria, and all the civil wars in between Afghanistan, Iraq, all of that. Civil war we actually created it, and we're not learning. And we tried again to get Russia into one just last a few weeks ago. And then what fortunately happened was a little cosmic joke called Joke Diplomacy at `hogueprophecy.com`, where I have a whole article that everybody can read right now, which is going to be related to a lot of what we're possibly going to talk about tonight. And basically, joke was picked up by Putin and his and Lavrov, his foreign minister and they ran with it and now basically it's thwarted an attempt to make a war.
 
 [00:53:21] Art Bell:  
-Although you know what I think, you know what I think happened. I think that when Obama went there and talked with Putin, they said, "Oh well, there there was nothing to talk about." Well, baloney. I think that they did, in fact, talk this out. This whole Syria thing. That's my opinion. Anyway, listen. Is Syria mentioned in in all of Nostradamus? Is there anything mentioned about Syria?
+Although you know what I think, you know what I think happened. I think that when Obama went there and talked with Putin, they said, "Oh well, there was nothing to talk about." Well, baloney. I think that they did, in fact, talk this out. This whole Syria thing. That's my opinion. Anyway, listen. Is Syria mentioned in all of Nostradamus? Is there anything mentioned about Syria?
 
 [00:53:47] John Hogue:  
-Oh yes. In fact, the the prophecies about Syria are something I've been looking at in my books for a while, and I'm just prompting one up right now. I have these links on my website to different things, and let's see.
+Oh yes. In fact, the prophecies about Syria are something I've been looking at in my books for a while, and I'm just prompting one up right now. I have these links on my website to different things, and let's see.
 
 [00:54:11] Art Bell:  
 It's all right. You don't have to look these things up and quote them. I'm sure you want to.
@@ -242,7 +242,7 @@ It's important to understand. There's two countries that have been countries in 
 Right.
 
 [01:01:49] John Hogue:  
-And one is Egypt, which has been around for 5,000 years, and the other are the Aryans who live in Iran, which in Iranian means " land of the Aryans."
+And one is Egypt, which has been around for 5,000 years, and the other are the Aryans who live in Iran, which in Iranian means "land of the Aryans."
 
 [01:01:59] Art Bell:  
 Okay.
@@ -254,7 +254,7 @@ And the the Iranian culture, even the Iranian conditioning, is not like those ot
 All right. Well, I'm sure you've seen all the overtures from Iran. I mean, they're sounding like our best buddies lately, and there was even a phone call and all the rest of it. But my question is, looking at the patterns of the past, is it BS?
 
 [01:04:03] John Hogue:  
-I don't think it is. It's not. It's not that cut and dry. See, here's the problem: we in the West are programmed. It's this or that. It's not rhetorical. You're talking to a a culture which is lived on a very complicated Oriental rhetoricalness.
+I don't think it is. It's not. It's not that cut and dry. See, here's the problem: we in the West are programmed. It's this or that. It's not rhetorical. You're talking to a culture which is lived on a very complicated Oriental rhetoricalness.
 
 [01:04:20] Art Bell:  
 So it's like you're saying it could go either way.
@@ -263,7 +263,7 @@ So it's like you're saying it could go either way.
 Well, they don't want a war, certainly, and it's not at all clear from my sources in Iran and things that I study, that they are actually pursuing a nuclear weapon. I would say this when I say it in the book. When your supreme leader, who is basically the pope of your Shia sect of Iran, says that atomic weapons are un-Islamic, I mean, in the West we just go, "Yeah, he's just another politician shining it on." But one has what if one has lived in Muslim countries, and I have, you've got to understand that certain statements, when they're made, if you go against them, if you contradict yourself, that is kuf, that is blasphemy, and it means a lot in that area. He would if he just turned around and said, "Oh, I was just kidding about that." As the supreme leader, the person who has the power to interpret Sharia law over all other levels of governance of his country, if he makes such a sidestep, he's gone. That's suicide. And he is so. When he makes a statement like that, Westerners don't understand how profound and important a statement that is. The other,
 
 [01:05:37] Art Bell:  
-I think I do. If he if he says it is un-Islamic, then that that is a very strong statement. And I think you're right. I think you're probably right in that he will keep his word there. You know, he's still there.
+I think I do. If he says it is un-Islamic, then that is a very strong statement. And I think you're right. I think you're probably right in that he will keep his word there. You know, he's still there.
 
 [01:05:54] John Hogue:  
 Yeah. Now another thing. Well, he's definitely there. In fact, it's because he's decided to try another tactic to get this thing solved, and he has now got his own picked new president after Ahmadinejad, who was really a disaster for them.
@@ -272,7 +272,7 @@ Yeah. Now another thing. Well, he's definitely there. In fact, it's because he's
 Yes, yes.
 
 [01:06:12] John Hogue:  
-And and now now with Rouhani, who's also noticed he's wearing a turban. Rouhani is another big thing going on in Iran that Westerners don't get talked talking about. There is a struggle. It's very complicated the politics of Iran, just like the politics of Israel. It's just as complicated. There's there is actually the working class people loved Ahmadinejad because he was from their poor districts of Tehran. People view in Iran the the ayatollahs and the clerics as the one percent, like a lot of Americans don't like the one percent billionaires. well, they they look at the the clerics as the same rich, corrupt, and influential oligarchy that's running their country. So when I see a man with a white turban return, this is another attempt of Khamenei, the supreme leader, to like he did with the one before Ahmadinejad, have a a moderate go in to see if they can test the waters of moderation. But it's important also in this book I try to be fair with all my defenses and my hits of all three potential combatants, and one has to understand something that our press kind of overlooks because of certain biases that are sympathetic to whatever Israel does. When Ahmadinejad made that notorious statement, which even Adolf Hitler wouldn't make such a statement in public, where wipe Israel off the face of the map. It was a translation error. That does not mean that they didn't feel that way. But what was not state was not given much exposure was what Netanyahu people said in response to that. He said, " Think Amalek. Now, if you understand your Bible, and I go through a whole chapter going through Samuel, the book of Samuel, and what that's all about. God told Saul to go against the Amalekites, and not only kill all the men, kill all the women, kill all the babies, kill all the cats, dogs, and livestock, and raze their buildings to the ground, and a complete eugenic destruction of that group. When somebody in the land of the Bible makes a statement, think Amalek, and doesn't retract it. Basically, it's the the Iranians may have mistakenly used the wrong term for wiping Israel off the map, but the government of Israel, through Netanyahu's channels, told them back, " We will wipe you off the map."
+And and now now with Rouhani, who's also noticed he's wearing a turban. Rouhani is another big thing going on in Iran that Westerners don't get talked talking about. There is a struggle. It's very complicated the politics of Iran, just like the politics of Israel. It's just as complicated. There's there is actually the working class people loved Ahmadinejad because he was from their poor districts of Tehran. People view in Iran the the ayatollahs and the clerics as the one percent, like a lot of Americans don't like the one percent billionaires. well, they they look at the the clerics as the same rich, corrupt, and influential oligarchy that's running their country. So when I see a man with a white turban return, this is another attempt of Khamenei, the supreme leader, to like he did with the one before Ahmadinejad, have a a moderate go in to see if they can test the waters of moderation. But it's important also in this book I try to be fair with all my defenses and my hits of all three potential combatants, and one has to understand something that our press kind of overlooks because of certain biases that are sympathetic to whatever Israel does. When Ahmadinejad made that notorious statement, which even Adolf Hitler wouldn't make such a statement in public, where wipe Israel off the face of the map. It was a translation error. That does not mean that they didn't feel that way. But what was not state was not given much exposure was what Netanyahu people said in response to that. He said, "Think Amalek." Now, if you understand your Bible, and I go through a whole chapter going through Samuel, the book of Samuel, and what that's all about. God told Saul to go against the Amalekites, and not only kill all the men, kill all the women, kill all the babies, kill all the cats, dogs, and livestock, and raze their buildings to the ground, and a complete eugenic destruction of that group. When somebody in the land of the Bible makes a statement, think Amalek, and doesn't retract it. Basically, it's the the Iranians may have mistakenly used the wrong term for wiping Israel off the map, but the government of Israel, through Netanyahu's channels, told them back, "We will wipe you off the map."
 
 [01:08:45] Art Bell:  
 How do you know? How do you know that that statement was in error?
@@ -293,7 +293,7 @@ Yes, yes, yes. Oh
 Well, no. Well, here, here again. Here we go back.
 
 [01:09:05] Art Bell:  
-Wasn't retracted. I never heard any retraction.
+It wasn't retracted. I never heard any retraction.
 
 [01:09:08] John Hogue:  
 Yeah, it was. The problem is a lot of things. A lot of things never get into the U.S. press.
@@ -302,16 +302,16 @@ Yeah, it was. The problem is a lot of things. A lot of things never get into the
 I know that.
 
 [01:09:16] John Hogue:  
-And and it was retracted. See, I do my work. Thank God for the internet because I can actually go everywhere. I can actually hear what people are saying in Iran, and I can also hear what they're propagating too, both sides. The thing is that it's called everything. The Middle East is complicated in in that everybody's got a piece of righteous indignation, and they're all kind of sticking it to each other too. For okay,
+And it was retracted. See, I do my work. Thank God for the internet because I can actually go everywhere. I can actually hear what people are saying in Iran, and I can also hear what they're propagating too, both sides. The thing is that it's called everything. The Middle East is complicated in that everybody's got a piece of righteous indignation, and they're all kind of sticking it to each other too. For okay,
 
 [01:09:44] Art Bell:  
 I watch Al Jazeera, John, and I never saw any. I never heard about any retraction.
 
 [01:09:50] John Hogue:  
-But that was years. Have you been watching it for the last ten years?
+But that was years. Have you been watching it for the last 10 years?
 
 [01:09:54] Art Bell:  
-Not for ten years, no. Yeah,
+Not for 10 years, no. Yeah,
 
 [01:09:56] John Hogue:  
 No, no, it's there. I mean, I.
@@ -320,7 +320,7 @@ No, no, it's there. I mean, I.
 Okay, all right. Where? Tell me when was the retraction made, and where can I read about it?
 
 [01:10:03] John Hogue:  
-You can read about it in my book and the source. I can't think of the moment right now what it is, but it's there. It was retracted. Is meaning he did it a number of times. He did it on Ahmadinejad. Did it on his website. He did it also a number of times where he said it was a translation error. I go through the whole story of how his press corps, because in Farsi they don't have a word for he was what he was trying to say, and I have the Persian right there in phonetic Romanized letters, and explain how in the Persian Farsi language they don't have a word for taking a state out of existence. Maybe they don't have it because Iran's lasted for three thousand years, and it's just one of those habits.
+You can read about it in my book and the source. I can't think of the moment right now what it is, but it's there. It was retracted. Is meaning he did it a number of times. He did it on Ahmadinejad. Did it on his website. He did it also a number of times where he said it was a translation error. I go through the whole story of how his press corps, because in Farsi they don't have a word for he was what he was trying to say, and I have the Persian right there in phonetic Romanized letters, and explain how in the Persian Farsi language they don't have a word for taking a state out of existence. Maybe they don't have it because Iran's lasted for 3,000 years, and it's just one of those habits.
 
 [01:10:46] Art Bell:  
 Good point.
@@ -356,7 +356,7 @@ Basically launch their 250 to 300 nuclear weapons at any... all and anyone who w
 You know, if you can break this down in simple language or the simplest language you can, rather, I know you can go off into Nostradamus and biblical quoting. You know, yeah, keep it simple is right.
 
 [01:15:45] John Hogue:  
-Keep it simple. The Holocaust, people did not do enough to to prevent it. So now, people are trying to prevent what they view as a coming Holocaust. But in fact, in the action, may actually bring one on.
+Keep it simple. The Holocaust, people did not do enough to prevent it. So now, people are trying to prevent what they view as a coming Holocaust. But in fact, in the action, may actually bring one on.
 
 [01:16:01] Art Bell:  
 Well, won't Israel view America's cozying up to Iran as the worst possible thing that could happen? I mean, they're kind of depending on us to be their partners in taking down any sort of nuclear capability that the Iranians may have.
@@ -365,7 +365,7 @@ Well, won't Israel view America's cozying up to Iran as the worst possible thing
 Well, I I can totally understand if I were a small country with a superpower watching my back. I mean, I can't I can't fault. And we got to remember when you say Israel, because we all do this in America, Israel is not just one monolithic thing. There are upwards to sixty-two to sixty-three percent of the Israeli population that, when Netanyahu was really rattling the saber, were telling him, "No, we don't want to go to war." And it got so bad that even some of his highest cabinet members, including his former head of Mossad, actually publicly went out and castigated him, saying this whole concept of attacking Iran is idiotic. And I tell you, in Israel, they just don't do that. It's the leaders coming that out out like that. It was huge shock. But there's a lot of people in Israel that don't see this as the solution. But as actually, there are a lot of people in Israel who who actually recognize what I'm saying is that to to prevent a second Holocaust, there are leaders in Israel that are doing all the wrong things to actually make it happen by pushing war and pushing fear and not. So,
 
 [01:17:33] Art Bell:  
-John, if Israel attacks, would that be the beginning in your view or the view of Nostradamus? I don't as as the beginning of Armageddon
+John, if Israel attacks, would that be the beginning in your view or the view of Nostradamus? I don't as the beginning of Armageddon
 
 [01:17:43] John Hogue:  
 For the prophetic record. Israel, I don't think will attack. What I think will happen, though, is people underestimate just what Barack Obama will do. If right now we're in a period which I did describe in the book astrologically, a period where diplomatic breakthroughs are possible between now and 2014. You're going to see a period where it looks like it could be solved, but there are forces on all three sides. I mean, they're even throwing eggs at Rouhani when he came home for talking to Americans. There are forces on all three sides that want this war to happen, and and and because of their their religious and sometimes political geopolitical views, they need this war to happen, and so they're going to try to sabotage this this work on peace.
@@ -383,10 +383,10 @@ Wow. Okay. Let's move on, or actually, let's move back. I want a quick, if you c
 Well, he did just about everything. He did dreams. He did magic mirrors. He did he read moles. He he did just about every kind of thing. He was a jack of all prophetic trades, divinatory trades. But the most interesting things that were the mainstay of what he did was that he built a brass tripod so that he could repeat what the priests and priestesses of the oracles of Delphi used to have. And he didn't have a fissure of rock with the fumes that he could sit under in this brass tripod and then breathe in the fumes and get high on them and then start in his meditative state, start seeing the future. He didn't have that, so he did what a lot of even says he used the tradition of Branchidae, which is an Apollonian tradition in the Asia Minor Greek colonies. It also didn't have a volcanic fissure, so they put a brisket with boiling gaseous, odorous column of mist that could come out of it, and then they put the tripod over that. And he would walk on that. He wouldn't be wearing his street clothes like you see in all these many Hollywood renditions. I've been on many of them. I've tried to tell the producers and directors, please get Nostradamus out of his street clothes. He never did it that way. He would dress up like a first or second century Neo-Neo Platonian mystic, and he would have a white hood, and he would have a laurel branch in his hand and long sleeves and he said I used to sit down and in the middle of the night and he would start a lilting mantra and then he would get calm and then he would feel a shaking suddenly happen in his robes like a wind coming through his robes this would happen after he took the end of his mantra took the laurel branch and stuck it in the boiling water and then whipped it the hot water stinging his foot in the hem of his robe then the robe would start shaking he'd feel like he was like being blown up with some kind of spirit coming inside of him and then divine splendor he said he'd be terrified at first and then he suddenly would lift into a divine splendor, and he describes it kind of as a continuum, where all futures are happening at once, and it's our choices that engages on specific paths through the history of the potential histories of humanity, and that's why a lot of his prophecies don't really go anywhere, or they sound like they're going it, but they don't end up at.
 
 [01:22:51] Art Bell:  
-Okay, we're going to talk about that in a moment. I want you to sit there during this break and think of what has Nostradamus been right about so far, and what has he been wrong about, and we'll come back to that in a moment. Stay right where you are. Let's face it, smartphones-they're wonderful. I don't know what I'd do without my iPhone five. I love it actually. tablets-they're great. I've got a couple of iPads. Asia loves hers, but the audio is little, tinny, not great unless you've got headphones on, right? I think everybody can agree on that because, of course, they're small speakers. They have to be because they're small things. But it doesn't have to be that way. Now there is the Senta Ally Bluetooth speaker. This thing from C. Crane is awesome. It will pair up with whatever you want by Bluetooth, and that only takes you know one minute or less to pair them. And this thing has batteries in it that last for ten hours, but its main function is it's about nine inches long, a cylinder. And when you play the music through your iPhone or iPad or whatever, and it comes out of the Senta, it sounds like an orchestra. It sounds like a big hi-fi, and it's not. It's small enough to carry around. When we first saw it, that was at Bob Crane's. My wife and I went to visit Bob Crane. It was one of those oh my god moments. I mean, just incredible. It it can't possibly sound that good, and yet it does. This is something you've got to have. You've just got to have one. So, what more can I say? Trust me. It uses a USB thumb drive. You can put an SD card in it. An eighth-inch patch cord. In fact, it's even got a built-in FM radio. But most of all, after all of this, it'll play this music that just sounds spectacular. Great for the human voice too. So, if you were to hook it up to say, well, an XM receiver, you get the idea, right? Take a look at `ccrane.com`. They've got a photograph there, and it's hard to describe. So, take a look. The Senta Ally Bluetooth Speaker. How much? Well, let's see here. I guess I should remind you first. Its batteries will last up to ten hours. That's right, ten hours of music at that volume. Amazing. Call and order one. The Senta Ally Bluetooth Speaker, $69.95. Call 1-800-522-8863. That's one.
+Okay, we're going to talk about that in a moment. I want you to sit there during this break and think of what has Nostradamus been right about so far, and what has he been wrong about, and we'll come back to that in a moment. Stay right where you are. Let's face it, smartphones-they're wonderful. I don't know what I'd do without my iPhone five. I love it actually. tablets-they're great. I've got a couple of iPads. Asia loves hers, but the audio is little, tinny, not great unless you've got headphones on, right? I think everybody can agree on that because, of course, they're small speakers. They have to be because they're small things. But it doesn't have to be that way. Now there is the Senta Ally Bluetooth speaker. This thing from C. Crane is awesome. It will pair up with whatever you want by Bluetooth, and that only takes you know one minute or less to pair them. And this thing has batteries in it that last for 10 hours, but its main function is it's about nine inches long, a cylinder. And when you play the music through your iPhone or iPad or whatever, and it comes out of the Senta, it sounds like an orchestra. It sounds like a big hi-fi, and it's not. It's small enough to carry around. When we first saw it, that was at Bob Crane's. My wife and I went to visit Bob Crane. It was one of those oh my god moments. I mean, just incredible. It it can't possibly sound that good, and yet it does. This is something you've got to have. You've just got to have one. So, what more can I say? Trust me. It uses a USB thumb drive. You can put an SD card in it. An eighth-inch patch cord. In fact, it's even got a built-in FM radio. But most of all, after all of this, it'll play this music that just sounds spectacular. Great for the human voice too. So, if you were to hook it up to say, well, an XM receiver, you get the idea, right? Take a look at `ccrane.com`. They've got a photograph there, and it's hard to describe. So, take a look. The Senta Ally Bluetooth Speaker. How much? Well, let's see here. I guess I should remind you first. Its batteries will last up to 10 hours. That's right, 10 hours of music at that volume. Amazing. Call and order one. The Senta Ally Bluetooth Speaker, $69.95. Call 1-800-522-8863. That's one.
 
 [01:26:04] John Hogue:  
-It's a hard question to answer because, like I was saying before, the prophecies of Nostradamus, as he explained them, is there's a continuum. history has happened all at once in its infinite possibilities, and his experience was to try to gauge which line of future actions we would take. So the the bean count.
+It's a hard question to answer because, like I was saying before, the prophecies of Nostradamus, as he explained them, is there's a continuum. history has happened all at once in its infinite possibilities, and his experience was to try to gauge which line of future actions we would take. So the bean count.
 
 [01:26:31] Art Bell:  
 Oh come on, John! Give me some examples of what
@@ -398,7 +398,7 @@ I'm going to. I'm going to, but you know, this is not. You're asking a lot for a
 I know I am.
 
 [01:26:42] John Hogue:  
-Yeah, I'm going to give you the simple stuff, but here it you have to know the context. So the the situation is that there are definitely prophecies that didn't work. For instance, he describes the Russians going all the way to the Rhine in World War II. Well, they didn't do that.
+Yeah, I'm going to give you the simple stuff, but here it you have to know the context. So the situation is that there are definitely prophecies that didn't work. For instance, he describes the Russians going all the way to the Rhine in World War II. Well, they didn't do that.
 
 [01:27:05] Art Bell:  
 Okay, now you're telling me the stuff he didn't do.
@@ -407,7 +407,7 @@ Okay, now you're telling me the stuff he didn't do.
 Yeah, these are the goofs. He said it would happen. Well, that didn't happen.
 
 [01:27:12] Art Bell:  
-All right. Well, I did ask for the stuff he he did predict first, but if you want,
+All right. Well, I did ask for the stuff he did predict first, but if you want,
 
 [01:27:17] John Hogue:  
 Well, there's so much more that I thought I'd.
@@ -431,31 +431,31 @@ All right.
 So those three, all those things happened, but the last line, he said people would be poisoned by sulphurous waters that would flood the tub. Was supposed to break, it didn't. So he's wrong about that.
 
 [01:28:45] Art Bell:  
-Well, people were poisoned by the air, but not
+Well, people were poisoned by the air, but not in a flood.
 
 [01:28:49] John Hogue:  
-In a flood. But not in
+But not in a flood.
 
 [01:28:50] Art Bell:  
-A flood. That's right, not in a flood.
+Not in a flood. That's right.
 
 [01:28:52] John Hogue:  
-You know, so so he's wrong. So one can look at that and say, okay, he got it wrong. Or the other, what makes it complicated is we didn't quite go down all the steps of that timeline. It's true that Russians didn't get all the way to the Rhine, but maybe in that vision of a alternative future, the Normandy landings failed, and the attack which he describes in great detail that happened in August forty four, where the Allies landed in Provence, his homeland, remarkable string of prophecies describing the maneuvers of the Germans, the French, and the British all the way up the Rhone River Valley, where they would meet the Russians on the Rhine. Well, that that could have happened if Normandy failed. He also described that the way that Hitler would incorporate lands into Greater Germany. One he got them all right except Switzerland. He said Switzerland would also be united. The the German cantons of Switzerland. Well, that didn't happen. So rather than just brush brush it off as oh well, he got it wrong, which he did. I, as a researcher and a scholar, a rogue scholar, to look deeper into that and just see is there any evidence that the German cantons might have wanted to become like the Austrians, a part of Greater Germany. Well, they did. It was a very close vote. There was a seventy thousand people in the Swiss Nazi Party that were working as hard in the Swiss German cantons as the Nazis in Austria were to pull that part of their country into the Greater Reich, and they failed. But they were trying.
+Not in a flood. You know, so he's wrong. So one can look at that and say, okay, he got it wrong. Or the other, what makes it complicated is we didn't quite go down all the steps of that timeline. It's true that Russians didn't get all the way to the Rhine, but maybe in that vision of a alternative future, the Normandy landings failed, and the attack which he describes in great detail that happened in August forty four, where the Allies landed in Provence, his homeland, remarkable string of prophecies describing the maneuvers of the Germans, the French, and the British all the way up the Rhone River Valley, where they would meet the Russians on the Rhine. Well, that that could have happened if Normandy failed. He also described that the way that Hitler would incorporate lands into Greater Germany. One he got them all right except Switzerland. He said Switzerland would also be united. The the German cantons of Switzerland. Well, that didn't happen. So rather than just brush brush it off as oh well, he got it wrong, which he did. I, as a researcher and a scholar, a rogue scholar, to look deeper into that and just see is there any evidence that the German cantons might have wanted to become like the Austrians, a part of Greater Germany. Well, they did. It was a very close vote. There was a seventy thousand people in the Swiss Nazi Party that were working as hard in the Swiss German cantons as the Nazis in Austria were to pull that part of their country into the Greater Reich, and they failed. But they were trying.
 
 [01:30:44] Art Bell:  
 Okay, got a lot right, and if he didn't get every part of something right, I don't think that necessarily destroys the value of hitting the prediction, just because there was one little tiny part of it that didn't come true.
 
 [01:31:01] John Hogue:  
-Well, and and that's also my feeling, and I think what it also shows in people that say, well, if he doesn't get a hundred percent right, then I'm not going to agree with it or I'm going to blow him off. I'm thinking, well, that says more about the person saying that and their attitude, the way they filter things, than it does about actually whether Nostradamus got the thing right or wrong. In my estimation, it says that's a person who's using the term skepticism in the negative and who doesn't know study what the word actually means in Greek. It means to investigate and do so without prejudice for or against. I mean, there's equally people that daily write me everything around the anything that comes into their head. They just say Nostradamus saw it. They are blind believers, and they are just as off the mark for me as the many skeptics and who are more cynics than skeptics. They don't understand the word skeptic. See him at only in negatives, and there's people who can't see anything wrong with what he says, and they're both wrong about him. He's somewhere in the murky middle.
+Well, and that's also my feeling, and I think what it also shows in people that say, well, if he doesn't get a hundred percent right, then I'm not going to agree with it or I'm going to blow him off. I'm thinking, well, that says more about the person saying that and their attitude, the way they filter things, than it does about actually whether Nostradamus got the thing right or wrong. In my estimation, it says that's a person who's using the term skepticism in the negative and who doesn't know study what the word actually means in Greek. It means to investigate and do so without prejudice for or against. I mean, there's equally people that daily write me everything around the anything that comes into their head. They just say Nostradamus saw it. They are blind believers, and they are just as off the mark for me as the many skeptics and who are more cynics than skeptics. They don't understand the word skeptic. See him at only in negatives, and there's people who can't see anything wrong with what he says, and they're both wrong about him. He's somewhere in the murky middle.
 
 [01:32:09] Art Bell:  
-The murky middle. Well, murky middle is still pretty good. I mean, if you try to predict the future, you'll find out very quickly if you had enough time to actually view whether you were right or wrong. That you're mostly all wrong. So, so what he he did was absolutely amazing. There's no question about it. Any any other hits or misses? Yeah, yeah.
+The murky middle. Well, murky middle is still pretty good. I mean, if you try to predict the future, you'll find out very quickly if you had enough time to actually view whether you were right or wrong. That you're mostly all wrong. So, so what he did was absolutely amazing. There's no question about it. Any other hits or misses? Yeah, yeah.
 
 [01:32:31] Unknown Speaker 1:  
 Yeah.
 
 [01:32:31] John Hogue:  
-I mean, you know, he he would say at a time when people were in bullock carts and there was no electricity, he talked about the the force of lightning, which is so so dreadful. To the rod shall be with great efforts by man contained and controlled, and then suspended in the air. Wow. He talked about there would be great air fleets in future battles of piloted by half pigmen. You would hear their chants and demands on the very air itself.
+I mean, you know, he would say at a time when people were in bullock carts and there was no electricity, he talked about the force of lightning, which is so so dreadful. To the rod shall be with great efforts by man contained and controlled, and then suspended in the air. Wow. He talked about there would be great air fleets in future battles of piloted by half pigmen. You would hear their chants and demands on the very air itself.
 
 [01:33:02] Art Bell:  
 That's amazing.
@@ -463,10 +463,10 @@ That's amazing.
 And so everybody understands these were made in in what time span, please?
 
 [01:33:10] John Hogue:  
-From 1555 to 1566. So
+From 1555 to 1566.
 
 [01:33:13] Art Bell:  
-That's some pretty good stuff because you couldn't even imagine half of that then.
+So that's some pretty good stuff because you couldn't even imagine half of that then.
 
 [01:33:21] John Hogue:  
 Two great scourges would hit two port city ports on the ocean with an invisible plague, and the date is probably upside down. It's dating Hiroshima. He talked about how in this French Revolution prophecies are quite remarkable. He names people outright. He calls Louis XVI Capet, which was his name that they forced upon him when he was deposed. Citizen Capet says, Elected Capet will do this and that. And it's like only somebody knew that intimate experience or that intimate information who could see that in the future could say it. He also said that at that time when they destroy the king, they'll think it's a new age and they'll think it's such an important thing. The vulgar people, the peasants, and the non-royalists, because he was a biased royalist, he did not like what was happening in the future of the kings. He said in the year 1792, they will consider it like a new age and they'll build and they'll create a new calendar. Was exactly what they did in the year 1792 after the king was deposed and turned into a constitutional monarch, and before they killed him, which Nostradamus describes also in detail in his prophecies in the following year, there's the thing long ago forgotten shall be rediscovered by Pasteur. He will be considered a near god, half godlike figure. Before and after, he will be much maligned and by scandals that are foul. Louis Pasteur, and he also said in that prophecy this would take place when the current lunar transit, grand transit, comes to completion. Now, if you're an astrologer, you understand that he's dating it to the end of 1889. So there's only two times that Pasteur is mentioned in the Bible. Once the pastor of Rome, so it's obviously the shepherd of Rome in Latin, pastor. That leaves one other person who did something in 1889. Discovered something that had been long ago forgotten and rediscovered by a man named Pasteur. He does it in 1889. He's called demi-god. Actually, the British Encyclopedia Britannica called him le demi-om in the French term that means demi-god. And in 1994, his legacy was besmirched when somebody read and published his letters and notes of his experiments and on vaccinations and discovered that he did not use animals, but he used almost solely street urchins, poor children on the street were his guinea pigs, and so he was dishonored. So there are those things.
@@ -475,13 +475,13 @@ Two great scourges would hit two port city ports on the ocean with an invisible 
 Those things are remarkable, nothing short of remarkable, for him to have made those predictions when he did, and for us to have seen them come true.
 
 [01:36:17] John Hogue:  
-Well, and I love how people who who make a career putting Nostradamus down. I love how they're kind of predatory. It's like if you look at Nostradamus's prophecies as a big herd of wildebeest, and you're some skeptical lion, you're not going to go against the horns of the really powerful wildebeest. You're going to take the weak ones, the ones that are open to interpretation. You're not going to actually have to answer for these things, and when they do, they're so lame and so like. I mean, I'd love, you know, I do a lot of work with prophets, and there are a lot of them that I've dumped over the last thirty years because they just weren't for real. This this prophet is a lot of trouble for me because it's a lot of study and work. And if there wasn't anything here, I would have dumped Michel de Nostredame a long time ago.
+Well, and I love how people who make a career putting Nostradamus down. I love how they're kind of predatory. It's like if you look at Nostradamus's prophecies as a big herd of wildebeest, and you're some skeptical lion, you're not going to go against the horns of the really powerful wildebeest. You're going to take the weak ones, the ones that are open to interpretation. You're not going to actually have to answer for these things, and when they do, they're so lame and so like. I mean, I'd love, you know, I do a lot of work with prophets, and there are a lot of them that I've dumped over the last 30 years because they just weren't for real. This prophet is a lot of trouble for me because it's a lot of study and work. And if there wasn't anything here, I would have dumped Michel de Nostredame a long time ago.
 
 [01:37:09] Art Bell:  
-All right, is there is there a modern? Has there been since his time anybody that you would consider to be in the same class as Nostradamus?
+All right, is there a modern? Has there been since his time anybody that you would consider to be in the same class as Nostradamus?
 
 [01:37:21] John Hogue:  
-Well, it the the problem is that if you ask that question in 1556, when Nostradamus was just in the midst of publishing his serialized prophecies, you know, nobody had the idea then because that he would be this great prophet. Because it takes time. If there are people, well, for instance, even I'm making a stab at it. I document all of my predictions in my books and my articles at `HogueProphecy.com`. People get to see where I get it right, where I get it wrong, and I'm using myself as an experiment in divination and with the premise of my theory that it's a gift that everybody possesses if they can get out of the way of it and allow it to happen.
+Well, it the problem is that if you ask that question in 1556, when Nostradamus was just in the midst of publishing his serialized prophecies, you know, nobody had the idea then because that he would be this great prophet. Because it takes time. If there are people, well, for instance, even I'm making a stab at it. I document all of my predictions in my books and my articles at `hogueprophecy.com`. People get to see where I get it right, where I get it wrong, and I'm using myself as an experiment in divination and with the premise of my theory that it's a gift that everybody possesses if they can get out of the way of it and allow it to happen.
 
 [01:38:10] Art Bell:  
 Okay. Well, my question was: Is there anybody in his class? Are you saying you're in his class?
@@ -499,13 +499,13 @@ No. No. Not that I have found.
 All right.
 
 [01:38:50] John Hogue:  
-But but there could be. It'll take time, but I have not. I at this stage looking at anyone. I mean Edgar Cayce. There have been some very good ones who have also done us the the gift of of documenting their prophecies. Edgar Cayce documented all of his prophecies, and they are quite remarkable. And he so there.
+But there could be. It'll take time, but I have not. I at this stage looking at anyone. I mean Edgar Cayce. There have been some very good ones who have also done us the gift of documenting their prophecies. Edgar Cayce documented all of his prophecies, and they are quite remarkable. And he so there.
 
 [01:39:13] Art Bell:  
-I'm kind of surprised you didn't toss his name out. I want to move on to a few specifics, if we could. A super volcano erupting for years, in the in the Arctic Circle.
+I'm kind of surprised you didn't toss his name out. I want to move on to a few specifics, if we could. A super volcano erupting for years, in the Arctic Circle.
 
 [01:39:27] John Hogue:  
-Yes, it's as large as the Arctic Circle. It's been erupting for years. I started writing about it in my almanacs, which I do at the end of each year for the next year. I'm working on 2014 right now, and will be out just before Christmas. This was I started writing about this in predictions for 2009, predictions to 2010 and 2011, and then once again with 2013, 2014, I also talked about it, which is my most recent book. And it is basically this super volcano. If if it was something you could see, because of what it's ejecting into the atmosphere, it would be a major alarm bell for the world. But because what is ejecting into the atmosphere is methane, because it is coming out of the vents, quote unquote, if you will, of thousands and thousands of methane laced lakes all across the permafrost, ringing the polar ice cap in Russia, Alaska, and Canada. That when people when scientists go out on these lakes in the first frost in the Arctic, when the when the lake ice is clear, you can see the frozen contained bubbles in vast tracts of lakes. They poke one with a big iron stick, light a little match, and a ten-foot fireball comes out of it.
+Yes, it's as large as the Arctic Circle. It's been erupting for years. I started writing about it in my almanacs, which I do at the end of each year for the next year. I'm working on 2014 right now, and will be out just before Christmas. This was I started writing about this in predictions for 2009, predictions to 2010 and 2011, and then once again with 2013, 2014, I also talked about it, which is my most recent book. And it is basically this super volcano. If it was something you could see, because of what it's ejecting into the atmosphere, it would be a major alarm bell for the world. But because what is ejecting into the atmosphere is methane, because it is coming out of the vents, quote unquote, if you will, of thousands and thousands of methane laced lakes all across the permafrost, ringing the polar ice cap in Russia, Alaska, and Canada. That when people when scientists go out on these lakes in the first frost in the Arctic, when the lake ice is clear, you can see the frozen contained bubbles in vast tracts of lakes. They poke one with a big iron stick, light a little match, and a ten-foot fireball comes out of it.
 
 [01:41:01] Art Bell:  
 Mm-hmm. Methane.
@@ -526,7 +526,7 @@ Define what you mean by climate change.
 Means a the world is warming. It is about to cascade into a warming event. That even though in prophecy, collective prophecies, there's a lot of prophecies that say that a sudden warm will actually bring an ice age. That in prophecy, in many many traditions, but equally there are other predictions that indicate the other timeline is that it just starts warming and we create artificially a Permian extinction. Which is where, and just today, just actually an hour before I was talking to Art on Russia Today, they had a. a climatologist Benson from the University of Bristol talking to Tom Herman or Sermon I can't remember his name that on his big picture show talking about how more and more science is coming out even today declaring that we are now triggering a cascade of venting this sort of greenhouse gas from our own artificial tipping of the scales we are now starting to tip other larger sinks or pools of this trapped gas into the atmosphere the per the permafrost volcano if you excuse my metaphor, is one of them the super volcano of methane that is even a more volatile greenhouse gas that captures the sun's heat and keeps it like a greenhouse inside the atmosphere. Just recently, the United Nations has reported that though most of the heat is going into the oceans rather than heating up the climate's air, it does explain why are these huge floods and violent storms that all have a common thread. They are full of rain, full of great floods from Boulder, from just a few days ago in China with the typhoon that just hit the second typhoon in length of a week. I mean, it is this energy is being trapped by the ocean. The ocean is evaporating into the atmosphere. This is fuel for all the storms getting stronger. I mean, we
 
 [01:44:30] Art Bell:  
-Well that that's going on, John. But also, the ocean is rising, and there are islands in the Pacific that are virtually disappearing. Parts of the Philippines have had floods that you just cannot imagine unless you're either there or seeing an awful lot of footage of it. And we don't in the U.S. because we don't get a lot of news, frankly, of the rest of the world. But the oceans are indeed rising. Our own coastal cities had better watch out. And all of this is changing. I see it as well, and I don't think you need to be a prophet to to understand what we're headed for.
+Well that's going on, John. But also, the ocean is rising, and there are islands in the Pacific that are virtually disappearing. Parts of the Philippines have had floods that you just cannot imagine unless you're either there or seeing an awful lot of footage of it. And we don't in the U.S. because we don't get a lot of news, frankly, of the rest of the world. But the oceans are indeed rising. Our own coastal cities had better watch out. And all of this is changing. I see it as well, and I don't think you need to be a prophet to understand what we're headed for.
 
 [01:45:03] John Hogue:  
 You know, it's dangerous when you don't have to when you don't need the prophets anybody to tell you when the future is on your doorstep.
@@ -535,7 +535,7 @@ You know, it's dangerous when you don't have to when you don't need the prophets
 That's right. All right. You there was something about Nostradamus and extraterrestrials, was there not?
 
 [01:45:21] John Hogue:  
-Well, I I'm eventually going to put together all the prophecies and traditions of the world, including Nostradamus, and look at the the visions of collective prophecy concerning man's destiny and humanity's destiny in space. And of course, that destiny links it to finding other intelligent life or being found by intelligent life.
+Well, I'm eventually going to put together all the prophecies and traditions of the world, including Nostradamus, and look at the visions of collective prophecy concerning man's destiny and humanity's destiny in space. And of course, that destiny links it to finding other intelligent life or being found by intelligent life.
 
 [01:45:43] Art Bell:  
 Maybe,
@@ -550,7 +550,7 @@ Okay. David writes, you know, I don't accept his meaning. Your premise that Nost
 Well, I think a lot of people say that. How do you answer them?
 
 [01:47:50] John Hogue:  
-And that is a closed mind statement because I mean, first off, it's noticed how it's an exaggeration, and I get it all the time. It's an emotional statement. It's not a thinking statement. It's a statement that, like, like some of my great crazy girlfriends used to say, "Oh, you never do this," or " You're always like that." It's sort of a, you never get it right. Well, I can refute that simply. One of the simple things Nostradamus said is that in his death, he would become far more famous and long-lasting in his prophecies than ever time when he was alive. So he got that right. Louis Pasteur got that right. A man will walk on the corner of the moon and place his foot on alien land. Got that right. I mean, Hister as as the captain of Greater Germany with the crooked cross. Right, right, right. I mean, you know, at a certain point, when somebody makes a sweeping generality, it says more about their closed mind than it does about whether Nostradamus was right or not.
+And that is a closed mind statement because I mean, first off, it's noticed how it's an exaggeration, and I get it all the time. It's an emotional statement. It's not a thinking statement. It's a statement that, like, like some of my great crazy girlfriends used to say, "Oh, you never do this," or "You're always like that." It's sort of a, you never get it right. Well, I can refute that simply. One of the simple things Nostradamus said is that in his death, he would become far more famous and long-lasting in his prophecies than ever time when he was alive. So he got that right. Louis Pasteur got that right. A man will walk on the corner of the moon and place his foot on alien land. Got that right. I mean, Hister as as the captain of Greater Germany with the crooked cross. Right, right, right. I mean, you know, at a certain point, when somebody makes a sweeping generality, it says more about their closed mind than it does about whether Nostradamus was right or not.
 
 [01:48:53] Art Bell:  
 Okay, I think that's fair. Hopi prophecies-I've had the Hopi on my radio program in the past. They're remarkable. They, like many native populations, look at comets as predictors of very bad things coming. I guess is the way to put it. Do they? What has he said? We've got Comet ISON coming.
@@ -571,7 +571,7 @@ John, I have a question. I'm sorry, I've got it, and it's why? Why do we regard 
 I think it's in our cellular memory. If you ask me personally, my meditation on it over these years is that when comets crash into the Earth, it usually completely upends the whole ecosystem and ends one race's dominance and brings in the other. It ended the Mesozoic and brought the Cenozoic and the mammals after the dinosaurs died. I think in some way, I mean, Tom Robbins has talked about it in a funny way, but I think there is a kind of matter memory in us, in ourselves that we don't that that you know. In fact, one of our classic shows, and you don't need to push your button. The I sometimes I once joked with you during the whole 2000 and May 5th 2000 time we did a show, and I think what they we were talking about axis shifts, and I think the last famous last words of the dinosaurs that they looked up and saw the comet hitting was oh shift.
 
 [01:52:02] Art Bell:  
-Yeah, I'm sure. And I I too have said that I think that it may be in our genetic memory that something horrible happened, and it's embedded in us. We see we see a comet and we kind of have a shiver of fear that is there for a reason.
+Yeah, I'm sure. And I too have said that I think that it may be in our genetic memory that something horrible happened, and it's embedded in us. We see a comet and we kind of have a shiver of fear that is there for a reason.
 
 [01:52:23] John Hogue:  
 Well, and and the strange thing is what call it coincidence or wicked coincidence or not, there is a whole lot of times when comets, like the Great Comet of 1812, even Tolstoy describes it in War and Peace, and Pierre, his main character, thinks it's an omen of good change, and it ended up being the year that Napoleon invaded Russia and burned down Moscow, fought the bloodiest battle of the 19th century, Borodino, and and apocalyptic, but also great change, and ultimately good happened from it for some people, the ones who won it. So I think also there's a deeper layer in us that we're afraid of change, we're afraid of our comfort zones, even if they're prisons, being in upheaval, and we are definitely not just because of comets, but because of certain aspects in astrology. We are. ever notice how every everything that starts as a mass movement seems to be leaderless and it crashes up against the status quo that eventually kind of crushes it? In the last few years, it goes clockwork with Uranus is square with Pluto, which in in layman's terms means Uranus revolution. But when it's negatively affected, squared, it's like a mob. It doesn't. It's a revolution with all the right ideas and aspirations, but it has no leadership, so it just crumbles against Pluto status quo and Capricorn. You know, police cops in leather. You know, with APCs going up and down streets of Boston looking for one guy, closing down the whole town. You know, this is this whole this cycle has been here before. 250 years ago, when Pluto was transiting the last time it was transiting Capricorn, which gave birth to the United States and the U.S. Constitution. Well, not the U.S. Constitution, but the Declaration of Independence. So, and middle classes. The concept was born during the last transit. It comes 250 years or so again, and you see the spread of middle class is now going global. The middle class that was born at the time of the last transit is now in a midlife crisis in Europe and America, not knowing where to turn next and where it's going next. And you have a new aristocracy. Rather than of blood, it's of the bottom line. It's those who have the gold are the aristocrats, and they rule. That's the golden rule.
@@ -634,16 +634,16 @@ Oh, I know you are. All fired up. It's not just you, Art. It's my own. You shoul
 I know.
 
 [02:04:43] John Hogue:  
-That's part of it. You got you know if you got this is this is a
+That's part of it. You got you know if you got this is a hot kitchen.
 
 [02:04:46] Art Bell:  
-Hot kitchen. You've got to get thick skin. You've got to learn to live with it. Is what you've got to do.
+You've got to get thick skin. You've got to learn to live with it. Is what you've got to do.
 
 [02:04:51] John Hogue:  
-Yeah, and I I embrace it. It's my karma and freedom to be in this field, and I get it even worse because I make political predictions that get everybody upset with me. I know I'm doing my job when I get all left, right, and center upset with me. You know I've made presidential predictions since 1968. They're documented. I'm now 12 and zero.
+Yeah, and I embrace it. It's my karma and freedom to be in this field, and I get it even worse because I make political predictions that get everybody upset with me. I know I'm doing my job when I get all left, right, and center upset with me. You know I've made presidential predictions since 1968. They're documented. I'm now 12-0.
 
 [02:05:15] Art Bell:  
-You want to make one now? Is is it going to be Hillary next?
+You want to make one now? Is it going to be Hillary next?
 
 [02:05:19] John Hogue:  
 I still, I'm still not there with it yet. I usually make that prediction about 18 months in, and I am still delving into it. I think what it hinges a lot on what's happening with next week with the shutdown, the government turning into the debt ceiling thing, and whether that creates a backlash for the midterm election primaries that might actually.
@@ -652,7 +652,7 @@ I still, I'm still not there with it yet. I usually make that prediction about 1
 Wait a minute, you're saying that you're waiting for events to show you who's going to be up and who's going to be down? No, it's not good in the field.
 
 [02:05:50] John Hogue:  
-Well, no. All right, now come on. You gotta you gotta look at my website and see that when I made the prediction that Barack Obama.
+Well, no. All right, now come on. You gotta look at my website and see that when I made the prediction that Barack Obama.
 
 [02:05:58] Art Bell:  
 I've got you here on the phone. I don't need a website. I know. Okay.
@@ -661,7 +661,7 @@ I've got you here on the phone. I don't need a website. I know. Okay.
 Okay.
 
 [02:06:03] John Hogue:  
-Okay. It's like my book. Let me speak. The if you go to `hogueprophecy.com` in two thousand seven March, I described who would be president and how the two people that would run and how one would lose it, Hillary, if she didn't deal with her Iraq war stance and Barack Obama would use that to come to power too soon, and he would be not ready for the job and says his destiny would be president in twenty twelve. Now I've been saying, documented on the thing that I have a very strong feeling that you will see Hillary try again. Although I think that's waning, I do think Jeb Bush has got a greater chance, and I do think it will be a Republican in the next period. I'm just not clear yet. You know, it's like I understand the bias you have; it, everybody has. It's like push a button and give me a prediction. If I were doing this, I could do that for you.
+Okay. It's like my book. Let me speak. The if you go to `hogueprophecy.com` in 2007, March, I described who would be president and how the two people that would run and how one would lose it, Hillary, if she didn't deal with her Iraq war stance and Barack Obama would use that to come to power too soon, and he would be not ready for the job and says his destiny would be president in 2012. Now I've been saying, documented on the thing that I have a very strong feeling that you will see Hillary try again. Although I think that's waning, I do think Jeb Bush has got a greater chance, and I do think it will be a Republican in the next period. I'm just not clear yet. You know, it's like I understand the bias you have; it, everybody has. It's like push a button and give me a prediction. If I were doing this, I could do that for you.
 
 [02:07:08] Art Bell:  
 Well, I like predictions. Everybody doesn't. You know, one thing about Ed Dames, even though he's wrong, wrong, wrong, a lot, lot, lot, he sticks his neck out and he makes the predictions. I guess if you could be-
@@ -682,13 +682,13 @@ Okay.
 I even documented in writing.
 
 [02:07:25] Art Bell:  
-Well, I mean, Ed's are too. They're on the broadcast, so. But
+Well, I mean, Ed's are too. They're on the broadcast, so.
 
 [02:07:28] John Hogue:  
-You can look at my documentations, and you'll find that they are about eighty percent right where Ed's are not.
+But you can look at my documentations, and you'll find that they are about 80% right where Ed's are not.
 
 [02:07:34] Art Bell:  
-All right, give me a sense of your eighty percent hits. What have you been right about?
+All right, give me a sense of your 80% hits. What have you been right about?
 
 [02:07:42] John Hogue:  
 Twelve and zero on the predictions for presidents. I make the prediction at least eighteen months in print before the election. I base it on the popular vote, and so that's one. That's twelve of them right there. I predicted in in this book twenty twelve twenty thirteen twenty fourteen that the using the astrology, I said there was, and I said this in early April of this year. I said there was going to be a chemical weapons attack in early May and late May. That would be used as an excuse to try to get into Syria. But for NATO,
@@ -697,16 +697,16 @@ Twelve and zero on the predictions for presidents. I make the prediction at leas
 You made that prediction when?
 
 [02:08:22] John Hogue:  
-Yes, I made it April April 10th.
+Yes, I made it April 10th.
 
 [02:08:26] Art Bell:  
 April 10th,
 
 [02:08:26] John Hogue:  
-And it happened at the end of April, and it happened the end of May. I then reminded people at `HogueProphecy.com` because I had made it earlier that these things had happened. I also predicted that there would be the most significant period of danger in Syria would be around end of August into October. Fortunately, that did come, but we averted that for now because it's not written in stone. Things, you know, one of the things you do when you make predictions that millions of people read is you actually start changing the future? I mean, I have people even in Obama's cabinet that read me, and the CIA and other places.
+And it happened at the end of April, and it happened the end of May. I then reminded people at `hogueprophecy.com` because I had made it earlier that these things had happened. I also predicted that there would be the most significant period of danger in Syria would be around end of August into October. Fortunately, that did come, but we averted that for now because it's not written in stone. Things, you know, one of the things you do when you make predictions that millions of people read is you actually start changing the future? I mean, I have people even in Obama's cabinet that read me, and the CIA and other places.
 
 [02:09:09] Art Bell:  
-How do you how do you know that?
+How do you know that?
 
 [02:09:11] John Hogue:  
 Do you think I'd tell you on a public line?
@@ -739,7 +739,7 @@ Well, yes, but also on your show, I've been talking about a lot of the climate c
 You want to name a few of those?
 
 [02:10:17] John Hogue:  
-Well, I think me and the previous Pope, John Paul II, hold the record of trying to predict his own end and get it wrong more than anybody. I mean, even John Paul II believed he was going to die in the year thousand.
+Well, I think me and the previous Pope, John Paul II, hold the record of trying to predict his own end and get it wrong more than anybody. I mean, even John Paul II believed he was going to die in the year 2000.
 
 [02:10:30] Art Bell:  
 This last pope stuff.
@@ -760,7 +760,7 @@ All right, so back in Washington, open the lines and hold on because we're going
 Said, "Oh, don't worry, he won't bite," and I yelled back, "But I do."
 
 [02:11:14] Art Bell:  
-No, it's fine. You can bite back. Double Scorpio man. Feel free to bite back. Just as I mentioned, and this goes for the audience too. Keep it clean, but intellectually, take a big take a big bite. Here we go. Dark Matter. You're on the air with John Hogue.
+No, it's fine. You can bite back. Double Scorpio man. Feel free to bite back. Just as I mentioned, and this goes for the audience too. Keep it clean, but intellectually, take a big bite. Here we go. Dark Matter. You're on the air with John Hogue.
 
 [02:11:31] Caller 1:  
 Hi there. First of all, Art, you sound great. It's great to have you back. Thanks for coming back. Really appreciate it.
@@ -769,10 +769,10 @@ Hi there. First of all, Art, you sound great. It's great to have you back. Thank
 Great to be here. Thank you.
 
 [02:11:39] Caller 1:  
-You guys were talking about last Pope just just briefly. That book is just for the biographies on the popes. It's still worth it today. I think nobody could have predicted what would have happened after 1999 2000. That may Skew the prediction there, but the but the book for for the history of the popes is really worth it.
+You guys were talking about last Pope just briefly. That book is just for the biographies on the popes. It's still worth it today. I think nobody could have predicted what would have happened after 1999 2000. That may Skew the prediction there, but the book for the history of the popes is really worth it.
 
 [02:12:07] John Hogue:  
-Are you are you speaking? Are you speaking about my book?
+Are you speaking? Are you speaking about my book?
 
 [02:12:10] Caller 1:  
 Yeah.
@@ -781,13 +781,13 @@ Yeah.
 Oh, all right. Yeah, the last pope, the decline and fall of the Church of Rome. Yes.
 
 [02:12:15] Caller 1:  
-Yeah. the The question that I have for you, John, is not so much who's going to. It's an American political question, and that's: Do you think we're going to see when we this election cycle? Well, not not the midterms. When we get to the presidential, are we going to have two parties, or are we going to have three? Are the Republicans going to throw the Tea Party out, and we have three parties, or are the Republicans going to be able to swallow and and and manage this this Tea Party problem, and we're going to have our regular binary choice, or is it or is it going to be a three way choice?
+Yeah. the question that I have for you, John, is not so much who's going to. It's an American political question, and that's: Do you think we're going to see when we this election cycle? Well, not the midterms. When we get to the presidential, are we going to have two parties, or are we going to have three? Are the Republicans going to throw the Tea Party out, and we have three parties, or are the Republicans going to be able to swallow and manage this Tea Party problem, and we're going to have our regular binary choice, or is it going to be a three way choice?
 
 [02:12:59] Art Bell:  
 Oh no, I think that's a great question, John.
 
 [02:13:02] John Hogue:  
-Yes, and I finally can get an opportunity to say something very distinct and and unveiled. Yes, there's going to be a split. I've been writing about it for three years, and I have never considered. And I'm a former Republican. I've never been a Democrat. I have, in viewing the future, have always thought the Republicans had made a kind of Faustian choice to bring in the Tea Party so that they could attempt to take back the House and the Senate. The the thing I've always cautioned the Republican party is that the price is that you have to follow the Tea Party's view. And this is I've always said the Tea Party is its own party, and I think in its own evolution it needs to actually become its own party, and it will.
+Yes, and I finally can get an opportunity to say something very distinct and unveiled. Yes, there's going to be a split. I've been writing about it for three years, and I have never considered. And I'm a former Republican. I've never been a Democrat. I have, in viewing the future, have always thought the Republicans had made a kind of Faustian choice to bring in the Tea Party so that they could attempt to take back the House and the Senate. The thing I've always cautioned the Republican party is that the price is that you have to follow the Tea Party's view. And this is I've always said the Tea Party is its own party, and I think in its own evolution it needs to actually become its own party, and it will.
 
 [02:13:57] Art Bell:  
 You're predicting that that is going to happen. The Tea Party will split from the Republicans and become their own party.
@@ -796,7 +796,7 @@ You're predicting that that is going to happen. The Tea Party will split from th
 Yes.
 
 [02:14:05] Art Bell:  
-Wow. I guess that's possible. We'll certainly write that down as a as a prediction. Yes. Goodness. All right. Dark Matter. You're on the air with John Hogue. Hello.
+Wow. I guess that's possible. We'll certainly write that down as a prediction. Yes. Goodness. All right. Dark Matter. You're on the air with John Hogue. Hello.
 
 [02:14:15] Caller 2 (Kelly):  
 Good evening, gentlemen. How are you?
@@ -805,16 +805,16 @@ Good evening, gentlemen. How are you?
 Just fine. I'm
 
 [02:14:20] Caller 2 (Kelly):  
-Good. Great. Great. My name is Kelly. I'm a sensitive, and I have I have a question mainly about the Mayans. A lot of people that, in my opinion, have I guess researched, you know, the Mayans. They thought that the world was going to end around the year 2000. Of course, that wasn't true.
+Good. Great. Great. My name is Kelly. I'm a sensitive, and I have a question mainly about the Mayans. A lot of people that, in my opinion, have I guess researched, you know, the Mayans. They thought that the world was going to end around the year 2000. Of course, that wasn't true.
 
 [02:14:49] John Hogue:  
 They never predicted that.
 
 [02:14:50] Caller 2 (Kelly):  
-Right. So here's my question. They talked about it in a 25,000 year cycle, as if every twenty five thousand years, you know, some sort of big thing is going to happen.
+Right. So here's my question. They talked about it in a 25,000-year cycle, as if every 25,000 years, you know, some sort of big thing is going to happen.
 
 [02:15:07] John Hogue:  
-Well, actually, sorry, sorry, just interject. I'm, I just, sure, yeah, and we'll go back and forth. I definitely, but I, I just got to qualify that the the thirteenth baktun cycle is a little over five thousand years, and the concept of twenty five thousand years is often coming from what I would call the gringos from the north, who even some of them even try to say they're reincarnated Mayan mystics who have made quite a run on books on this subject for about three thousand titles in the last twenty five years.
+Well, actually, sorry, sorry, just interject. I'm, I just, sure, yeah, and we'll go back and forth. I definitely, but I, I just got to qualify that the thirteenth baktun cycle is a little over 5,000 years, and the concept of 25,000 years is often coming from what I would call the gringos from the north, who even some of them even try to say they're reincarnated Mayan mystics who have made quite a run on books on this subject for about 3,000 titles in the last 25 years.
 
 [02:15:41] Caller 2 (Kelly):  
 Right.
@@ -823,13 +823,13 @@ Right.
 I made a point to wait until 2012 was over, and then I wrote my book, Nostradamus 2012: The End of End Times, a month afterwards to say what happened.
 
 [02:15:52] Caller 2 (Kelly):  
-Sure, that makes sense. So, so I guess going a little bit further into my question, being a sensitive, I've been feeling some really strong energies. I guess is basically the only way to put it. About something is going to happen here pretty soon. Yes, it could be you know the the global the global warming. It could be anything. It could be a culmination of all of the things together. So here's my question: What do you think Will happen in the next, say, ten to fifteen years when it comes to people becoming enlightened, people understanding what's really going on, the fact that we're really destroying the only planet that we live on, and what do you think we can do to fix it?
+Sure, that makes sense. So, so I guess going a little bit further into my question, being a sensitive, I've been feeling some really strong energies. I guess is basically the only way to put it. About something is going to happen here pretty soon. Yes, it could be you know the global the global warming. It could be anything. It could be a culmination of all of the things together. So here's my question: What do you think Will happen in the next, say, 10 to 15 years when it comes to people becoming enlightened, people understanding what's really going on, the fact that we're really destroying the only planet that we live on, and what do you think we can do to fix it?
 
 [02:16:51] John Hogue:  
-Okay. First off, first off, there is there is no collective enlightenment. If you're asking me as a person on the path of meditation, my experience is that there is no collective enlightenment any more than there's such a thing called a forest or a humanity. These are tools of communication that we have turned into identities that makes us ignore the real source of enlightenment, which is one individual at a time. Now, so
+Okay. First off, first off, there is no collective enlightenment. If you're asking me as a person on the path of meditation, my experience is that there is no collective enlightenment any more than there's such a thing called a forest or a humanity. These are tools of communication that we have turned into identities that makes us ignore the real source of enlightenment, which is one individual at a time. Now, so
 
 [02:17:19] Art Bell:  
-We're not going to wake up one morning and all sing Kumbaya and be moving hands.
+We're not going to wake up one morning and all sing Kumbaya and be holding hands.
 
 [02:17:23] John Hogue:  
 No, no, because the very nature of the mob psychology is unenlightened. It tends to look at how masses of people behave. Do you see an army of Jesuses, an army of Buddhas, an army of Mohammeds? You might see an army behind Mohammed, but Mohammed's all alone. Buddha came alone. Jesus came alone. The great teachers have always been on their own, alone. They may gather a multitude of followers and even be the cause of religions being created, but the very phenomenon of enlightenment is alone. It is here now and only with you and nobody else. Now,
@@ -898,10 +898,10 @@ In other words, it would be my view, for whatever it's worth, that John started 
 Okay. Well, I'll agree with that. I'm a Buddhist myself, and but I think that I think he's very gifted in what he's looking at.
 
 [02:20:52] John Hogue:  
-Well, here's the thing that happens. I think to explain how this evolution from my own side has happened, It's a subjective science. It's about subject. It's about the person who makes predictions. And if one goes deep into prophecy, one has to, at a certain point, encounter the mystic theurgy inside oneself. One has to start. It's just like if I were an expert on love, but the strength of my expertise was that I never loved anybody. But I could because I could then be objective and look at love from afar. In in the more subjective world of life, that would not qualify me to know through experience anything about love. If you're going to know about something as subjective as prophecy, you have to immerse yourself totally and deeply into it. You do have to become your own Nostradamus.
+Well, here's the thing that happens. I think to explain how this evolution from my own side has happened, It's a subjective science. It's about subject. It's about the person who makes predictions. And if one goes deep into prophecy, one has to, at a certain point, encounter the mystic theurgy inside oneself. One has to start. It's just like if I were an expert on love, but the strength of my expertise was that I never loved anybody. But I could because I could then be objective and look at love from afar. In the more subjective world of life, that would not qualify me to know through experience anything about love. If you're going to know about something as subjective as prophecy, you have to immerse yourself totally and deeply into it. You do have to become your own Nostradamus.
 
 [02:21:44] Caller 4 (Jim):  
-Agreed, and I would say, Art, I would beg that you have this gentleman on for the New Year's show, and I don't necessarily count him amongst the 100, but I love the the ant and the ding, ding, ding on the predictions, and
+Agreed, and I would say, Art, I would beg that you have this gentleman on for the New Year's show, and I don't necessarily count him amongst the 100, but I love the ant and the ding, ding, ding on the predictions, and
 
 [02:21:59] Art Bell:  
 Yes,
@@ -910,10 +910,10 @@ Yes,
 Let's put him to the let's put him to the test.
 
 [02:22:03] Art Bell:  
-Okay, well, we'll do exactly that, and we'll also do, of course, predictions. We do that every year, John, for the coming year, predictions for the coming year, and remarkable number of them actually turn out pretty well, frankly. Well,
+Okay, well, we'll do exactly that, and we'll also do, of course, predictions. We do that every year, John, for the coming year, predictions for the coming year, and remarkable number of them actually turn out pretty well, frankly.
 
 [02:22:22] John Hogue:  
-By by the time we do the show, I should have my about thirty six thousand words of predictions for you. I'll probably have it done around the fifteenth of December, or no later than on the winter solstice.
+Well, by the time we do the show, I should have my about 36,000 words of predictions for you. I'll probably have it done around the 15th of December, or no later than on the winter solstice.
 
 [02:22:34] Art Bell:  
 I see. All right. Well, I'm still waiting for these people. Other than that one clown that came along and didn't say anything meaningful at all.
@@ -922,7 +922,7 @@ I see. All right. Well, I'm still waiting for these people. Other than that one 
 Yeah, where are all you hit and runners?
 
 [02:22:44] Art Bell:  
-Listen to me. If you've got, yeah, the hit and runners. I don't really want hit and run. I want somebody to come on here and say, "Look, something like they're selling." Well, all right. They're trying to sell me on on the screen that oh, he's just selling his books. He's just mentioning his books again and again and again. He's mentioning his books. All right, you want to say that? Say it here. Yeah, and actually have the guts to come on here and say it. You're on the air with John Hogue. Hello.
+Listen to me. If you've got, yeah, the hit and runners. I don't really want hit and run. I want somebody to come on here and say, "Look, something like they're selling." Well, all right. They're trying to sell me on the screen that oh, he's just selling his books. He's just mentioning his books again and again and again. He's mentioning his books. All right, you want to say that? Say it here. Yeah, and actually have the guts to come on here and say it. You're on the air with John Hogue. Hello.
 
 [02:23:15] Caller 5:  
 Yes, hello.
@@ -952,34 +952,34 @@ Yes.
 Okay. Specifically, to the King of the North and the King of the South, what are your thoughts there?
 
 [02:23:42] John Hogue:  
-Well, in in context to what?
+Well, in context to what?
 
 [02:23:46] Caller 5:  
 Well, what's happening now? I know the King of the South and the King of the North is a is a is a. There's a history behind it. You can go and and you can match them up with, you know, Israel and things that's happened in their past. and but the last bit, so right there at the end, the king of the now, the south. I mean, the north comes against the king of the south. The last little bit, you can't match it up. And I was wondering if you had studied that any and had any thoughts on it.
 
 [02:24:13] John Hogue:  
-Well, the reason why I asked your context is that oftentimes when people come to ask me questions, whether it's about Buddhist prophecy or biblical prophecy or others, they they come with their own ideas inside themselves, and they, you know, I I sometimes need to know what your context is because there's a whole lot of different interpretations of that. For instance, Daniel, which was then later kind of put on steroids by Saint John the Divine in the Book of Revelation, was was there's there's a very strong school of prophecy that says that a lot of what Daniel was talking about was indeed fulfilled by Alexander the Great and the Maccabean rebellion in Israel and other things. Similar, there there's there's a movement in Christianity that also sees that the Book of Revelations is a metaphorical prediction for events that happened up to the sacking of Jerusalem by the Romans, and has nothing to do with our future. One of the most important and powerful evidences of this is Revelation 13, which talks about the number of the beast, where John, who's either the apostle or one of the many Johns in early Christianity, there's still some dispute about that. Basically, wanted people very badly to get this code broken, where he said if you take these, see number before the Arabs made numbers, letters in the alphabet had a numerical value. So if you to get the term six six six, or six one six, which are the two numbers in the biblical surviving scriptures, the the way you can do that in Greek numerics of letters and Hebrew is six six six is six six six is Nero Caesar because it was written in Greek book Revelation. Nero Caesar is Nero Caesar. That is the name of Nero, and that is the man who's supposed to be on the coin. That is the Antichrist. He is the Emperor of Rome. The six one six version of the Book of Revelation actually looks at the spelled out Nero Caligula. Now Caligula was also damned by a lot of Christian mystics and Jewish mystics because he attempted to build a temple of Jupiter in the holiest of holies in the shrine of the temple in Jerusalem.
+Well, the reason why I asked your context is that oftentimes when people come to ask me questions, whether it's about Buddhist prophecy or biblical prophecy or others, they come with their own ideas inside themselves, and they, you know, I sometimes need to know what your context is because there's a whole lot of different interpretations of that. For instance, Daniel, which was then later kind of put on steroids by Saint John the Divine in the Book of Revelation, was there's a very strong school of prophecy that says that a lot of what Daniel was talking about was indeed fulfilled by Alexander the Great and the Maccabean rebellion in Israel and other things. Similar, there's a movement in Christianity that also sees that the Book of Revelations is a metaphorical prediction for events that happened up to the sacking of Jerusalem by the Romans, and has nothing to do with our future. One of the most important and powerful evidences of this is Revelation 13, which talks about the number of the beast, where John, who's either the apostle or one of the many Johns in early Christianity, there's still some dispute about that. Basically, wanted people very badly to get this code broken, where he said if you take these, see number before the Arabs made numbers, letters in the alphabet had a numerical value. So if you to get the term 666, or 616, which are the two numbers in the biblical surviving scriptures, the way you can do that in Greek numerics of letters and Hebrew is 666 is 666 is Nero Caesar because it was written in Greek book Revelation. Nero Caesar is Nero Caesar. That is the name of Nero, and that is the man who's supposed to be on the coin. That is the Antichrist. He is the Emperor of Rome. The 616 version of the Book of Revelation actually looks at the spelled out Nero Caligula. Now Caligula was also damned by a lot of Christian mystics and Jewish mystics because he attempted to build a temple of Jupiter in the holiest of holies in the shrine of the temple in Jerusalem.
 
 [02:26:50] Art Bell:  
-All right, we need to hold it there, and we need to keep these fairly short, John. We have a lot of people trying to get on. Somebody named Hollow Mountain says, "Come on, Art, you're not challenging him on anything." Nonsense. I've challenged him on all kinds of things. Hollow Mountain. I think your your name should be Hollow Head. Unless you're willing, unless you're willing to come on here and intellectually defend what you're saying, then don't send me any more messages. I want to hear from you. The number is 855-REAL-UFO. Easy number. You're on the air with John Hogue. Hello. Hello.
+All right, we need to hold it there, and we need to keep these fairly short, John. We have a lot of people trying to get on. Somebody named Hollow Mountain says, "Come on, Art, you're not challenging him on anything." Nonsense. I've challenged him on all kinds of things. Hollow Mountain. I think your name should be Hollow Head. Unless you're willing, unless you're willing to come on here and intellectually defend what you're saying, then don't send me any more messages. I want to hear from you. The number is 855-REAL-UFO. Easy number. You're on the air with John Hogue. Hello. Hello.
 
 [02:27:26] Caller 6:  
-Comstock Hana.
+Kumusta ka na?
 
 [02:27:29] Art Bell:  
 I'm sorry.
 
 [02:27:29] Caller 6:  
-I said Comstock Hana.
+I said, "Kumusta ka na?"
 
 [02:27:33] Art Bell:  
-Comstock.
+Kumusta.
 
 [02:27:35] Caller 6:  
-Fabien. Anyways, my questions. I had two. One was if he thinks maybe Ted Cruz has any chance of maybe becoming a presidential candidate for the 2016s? Man, candidate, yeah, third
+Fabien. Anyways, my questions. I had two. One was if he thinks maybe Ted Cruz has any chance of maybe becoming a presidential candidate for the 2016s? Man, candidate, yeah.
 
 [02:27:53] Art Bell:  
-Party, but a presidential. Maybe of that third party you talked about.
+Third party, but a presidential. Maybe of that third party you talked about.
 
 [02:27:57] Caller 6:  
 Right, I just thought with maybe you know some of the stuff he's done lately, and just you know might put him over the top like Obama did in the previous. And then my other question was about Earth changes. Just, I'm not a big, I'm not a big believer in global warming. I think I personally think it has more to do with the way the world works to begin with. But I've always been interested in the predictions of Earth changes and leading up to the end days.
@@ -988,7 +988,7 @@ Right, I just thought with maybe you know some of the stuff he's done lately, an
 Okay, so for the first thing, yes, Cruz will definitely be a candidate, but so will Rand Paul and Marco Rubio. And for the second question, it wasn't really a question.
 
 [02:28:45] Caller 6:  
-Well, basically predictions about earth changes. You know, like Edgar Cayce has a lot of safe zones, and and your question about that. Would Nostradamus's predictions about safe zones? What are good areas to live in?
+Well, basically predictions about earth changes. You know, like Edgar Cayce has a lot of safe zones, and your question about that. Would Nostradamus's predictions about safe zones? What are good areas to live in?
 
 [02:29:00] John Hogue:  
 Okay, it is a common question, and prophecy does describe a lot about that. I know that in the prophecies of the Mormons, it's one of the reasons why Utah was chosen as a safe place. It would have been very interesting if Mitt Romney had won, because we would be talking a lot about these fascinating prophecies that that Joseph Smith created before he died or assassinated and martyred. That sound very similar to the breakdown of the government, and that basically the people in Utah take his prophecies very seriously in the Mormon Church, and they are preparing what they feel is a safe haven for for their view of the world being sustained after the chaos. Oh, this is
@@ -1048,16 +1048,16 @@ Okay.
 3797 A.D.
 
 [02:31:40] Caller 7:  
-Oh, okay. I'm sorry. It's in the preface
+Oh, okay. I'm sorry.
 
 [02:31:42] John Hogue:  
-Of Nostradamus' prophecies. Yeah.
+It's in the preface of Nostradamus' prophecies.
 
 [02:31:44] Caller 7:  
-But but basically, the Bible seems to say the same thing, and probably less. I don't know. More obscurely, or so then it's up in hell where death occurs on the Earth, where hell is located beneath the Earth, and the lake of fire. I would assume would be the sun. So therefore, the lake of fire, the Earth would be thrown into, would be the sun.
+Yeah. But basically, the Bible seems to say the same thing, and probably less. I don't know. More obscurely, or so then it's up in hell where death occurs on the Earth, where hell is located beneath the Earth, and the lake of fire. I would assume would be the sun. So therefore, the lake of fire, the Earth would be thrown into, would be the sun.
 
 [02:32:09] John Hogue:  
-Well, it's an interesting metaphorical idea. I've never heard it quite that way. That is interesting. I don't think that probably was intended in the original scriptures, but but you know, it's like we're all we're all like picking straws in the future. So maybe that's what the lake needs.
+Well, it's an interesting metaphorical idea. I've never heard it quite that way. That is interesting. I don't think that probably was intended in the original scriptures, but you know, it's like we're all like picking straws in the future. So maybe that's what the lake means.
 
 [02:32:34] Art Bell:  
 Maybe, maybe. All right, hold on.
@@ -1081,7 +1081,7 @@ I understand. I think it's a good idea.
 Thank you.
 
 [02:32:56] Caller 8 (Derek):  
-I have two questions for John. first one is: What is the most long-reaching or the furthest-out prediction that you have that you're comfortable talking about?
+I have two questions for John. First one is: What is the most long-reaching or the furthest-out prediction that you have that you're comfortable talking about?
 
 [02:33:12] John Hogue:  
 Wow, let's see. Wow. Well, yes, the five evolutions of human politics that will expand the next thousand years. The...
@@ -1096,7 +1096,7 @@ No, it is kind of a... It’s laughable, but...
 Yeah, that’s a huge... I’m sorry, it’s a huge question, almost.
 
 [02:33:31] John Hogue:  
-Politics. Yes, I'm developing a book on it. A lot of people think everybody in their own time thinks that whatever they have attained is the peak and the end. It's kind of the hubris of every present period in history, but I look at what's beyond democracy, and there are in prophecy five major evolutions of politics in the human race that can take seven hundred to a thousand years into the future.
+Politics. Yes, I'm developing a book on it. A lot of people think everybody in their own time thinks that whatever they have attained is the peak and the end. It's kind of the hubris of every present period in history, but I look at what's beyond democracy, and there are in prophecy five major evolutions of politics in the human race that can take 700 to 1,000 years into the future.
 
 [02:34:04] Art Bell:  
 Wow!
@@ -1123,7 +1123,7 @@ I think a lot of people are ready for that.
 What is it? Yes, what is it? What is it? What is it?
 
 [02:34:18] John Hogue:  
-Okay, the the first the first thing is we don't live in a democracy. We will confront the fact that we live in a mobocracy, where the mob rules, and that usually leads inherently into a period of fascism, which I'm talking about.
+Okay, the first the first thing is we don't live in a democracy. We will confront the fact that we live in a mobocracy, where the mob rules, and that usually leads inherently into a period of fascism, which I'm talking about.
 
 [02:34:36] Art Bell:  
 If it's not democracy, I'm sorry, John. If it's not democracy, how can we get beyond it?
@@ -1153,7 +1153,7 @@ I am laying out a picture. You guys want it freeze-dried. I'm going to talk abou
 Where individuals are able to govern themselves.
 
 [02:37:08] John Hogue:  
-Yeah, that's right. Where where it is understood the perfect balance between individual and community freedom and responsibility. So that's in a nutshell. What's our future in the next thousand years?
+Yeah, that's right. Where it is understood the perfect balance between individual and community freedom and responsibility. So that's in a nutshell. What's our future in the next thousand years?
 
 [02:37:22] Art Bell:  
 Can I say something now?
@@ -1168,13 +1168,13 @@ Okay, you said earlier that we would never get to a great enlightenment. Now you
 That's what you heard. I was answering that woman about the period of 15 years.
 
 [02:37:46] Art Bell:  
-Okay, and not further out. Yeah, what disturbed me originally was yeah. What what? Okay, I'm with you there. What originally disturbed me about what you said was that I'm going to take you from democracy on up, you know, into the future, and then you said, but we don't have democracy. Yes,
+Okay, and not further out. Yeah, what disturbed me originally was yeah. What? Okay, I'm with you there. What originally disturbed me about what you said was that I'm going to take you from democracy on up, you know, into the future, and then you said, but we don't have democracy.
 
 [02:38:05] John Hogue:  
-I was beginning. My analogy is that the first step is to understand. Let me be clearer then, because I obviously I'm responsible for you not understanding what I'm saying to empower communication. One has to be responsible for when it doesn't work, even if, as you all know. So let me clarify that the first step is understanding what we don't have, but believe we do have. I should have said that at the beginning.
+Yes, I was beginning. My analogy is that the first step is to understand. Let me be clearer then, because I obviously I'm responsible for you not understanding what I'm saying to empower communication. One has to be responsible for when it doesn't work, even if, as you all know. So let me clarify that the first step is understanding what we don't have, but believe we do have. I should have said that at the beginning.
 
 [02:38:33] Art Bell:  
-Ah, oh well, that would have cleared it all up. A caller, anything else?
+Ah, oh well, that would have cleared it all up. Caller, anything else?
 
 [02:38:36] John Hogue:  
 You're my editor.
@@ -1189,16 +1189,16 @@ Anything else, caller?
 Right, just like, just like we don't exactly have a republic right now, but exactly think we are a republic.
 
 [02:38:47] Caller 8 (Derek):  
-Yes, my second question is, you know, somebody I think tried to ask you a question similar before, but the way I would like to put it is, what what percentage of your prophecies is from discernment and research, and what percentage is from divination, meditation, or visions?
+Yes, my second question is, you know, somebody I think tried to ask you a question similar before, but the way I would like to put it is, what percentage of your prophecies is from discernment and research, and what percentage is from divination, meditation, or visions?
 
 [02:39:09] John Hogue:  
-Great question. A lot of what I do is collecting knowledge and seeing, like, okay, here's knowledge that gives me five pathways that this thing in the present can go to, and then what becomes divination is that I choose which of the five is what we're going to take. But it is based a little on both when I do that. The other thing is just subjective. Yeah, I can't explain why I wrote in 1983 an article that when Reagan was running for a second term, I wrote in the article that he'd be a two-term president, followed by Bush, senior, as a single-term president, and then there'd be a two-term Democrat in 1992. At that point, I didn't know who it was. Now, you know why that comes out of my mouth, and and and it comes out with a certain ease and a certain quality that makes me respect it, because that's usually when it's very effortless. That's usually when it's got something going.
+Great question. A lot of what I do is collecting knowledge and seeing, like, okay, here's knowledge that gives me five pathways that this thing in the present can go to, and then what becomes divination is that I choose which of the five is what we're going to take. But it is based a little on both when I do that. The other thing is just subjective. Yeah, I can't explain why I wrote in 1983 an article that when Reagan was running for a second term, I wrote in the article that he'd be a two-term president, followed by Bush, senior, as a single-term president, and then there'd be a two-term Democrat in 1992. At that point, I didn't know who it was. Now, you know why that comes out of my mouth, and it comes out with a certain ease and a certain quality that makes me respect it, because that's usually when it's very effortless. That's usually when it's got something going.
 
 [02:40:14] John Hogue:  
-In the same article, I almost didn't put it in the article because I was so my buttons were pushed by it. I said there was going to be a guy crawling over the fence, the iron fence, who was going to try to abduct Ronald Reagan in the Oval Office because he was a disgruntled employee, and then... and it happened in June. I said, " Oh man, that is just so specific, but so weird." And I don't feel good with it, but I'll go with it. I'll hang with it, and we can do the with that one too. Well, it turned out that there was an unemployed electrician who was climbing over the wrought iron fence and was shot and wounded. And when he was interrogated by the Secret Service, he wanted to abduct Ronald Reagan because he was angry about a job. And that's when that when that happened, I started thinking, " Wow, that's not coming from my conscious mind, and that's not coming from from extrapolating in a futurological way different possible datas and streams. That's that's coming out of the blue, and I don't know where that's coming from. and so that's about ten percent of my work. Is that where did that come from?
+In the same article, I almost didn't put it in the article because I was so my buttons were pushed by it. I said there was going to be a guy crawling over the fence, the iron fence, who was going to try to abduct Ronald Reagan in the Oval Office because he was a disgruntled employee, and then... and it happened in June. I said, "Oh man, that is just so specific, but so weird." And I don't feel good with it, but I'll go with it. I'll hang with it, and we can do the with that one too. Well, it turned out that there was an unemployed electrician who was climbing over the wrought iron fence and was shot and wounded. And when he was interrogated by the Secret Service, he wanted to abduct Ronald Reagan because he was angry about a job. And that's when that happened, I started thinking, "Wow, that's not coming from my conscious mind, and that's not coming from extrapolating in a futurological way different possible datas and streams. That's coming out of the blue, and I don't know where that's coming from." And so that's about 10% of my work. Is that where did that come from?
 
 [02:41:22] Art Bell:  
-Okay, give me line three, please, because our our ability to control the lines right now is kaput. So give me line three, and I'll say you're on the air with John Hogue. Hello,
+Okay, give me line three, please, because our ability to control the lines right now is kaput. So give me line three, and I'll say you're on the air with John Hogue. Hello,
 
 [02:41:40] Caller 9:  
 Hello,
@@ -1207,19 +1207,19 @@ Hello,
 Yes,
 
 [02:41:44] Caller 9:  
-Hi, hi, Roswell, thank you. I I had a question for John there. I was thinking as he was talking about this with possibilities of the French or the Swedish outcome in World War II, If it's possible, the Nostradamus maybe looked at something the way that the shroud drinkers kept doing. Maybe looked at stuff, and I'll take my answer off air.
+Hi, hi, Roswell, thank you. I had a question for John there. I was thinking as he was talking about this with possibilities of the French or the Swedish outcome in World War II, if it's possible that Nostradamus maybe looked at something the way that the Schrödinger's cat theory maybe looked at stuff, and I'll take my answer off air.
 
 [02:42:12] Art Bell:  
 Okay.
 
 [02:42:12] John Hogue:  
-Okay. I don't quite understand the question. Oops. it was kind of.
+Okay. I don't quite understand the question. Oops. It was kind of.
 
 [02:42:18] Art Bell:  
-That's too bad because he he just went away. So
+That's too bad because he just went away. So
 
 [02:42:21] John Hogue:  
-Yeah, I know. I was going to try to catch him before he did it. I think if I understand the question, well, here's what I understand. I'll just go the best I can with it. One of the most important ways to get into Nostradamus's head is to think like a Frenchman. That's similar to the way Americans think today about the world that they're the center of the known world, whether they know about the world or not, the French also have a collective conditioning that makes them very arrogant in the same way. And Nostradamus in the sixteen hundreds, sixteenth century, was no less a Frenchman, and so, and even more so. Try to see the view from one corner of France that he came from: the Midi, the Provence, the the southern end of France. In French
+Yeah, I know. I was going to try to catch him before he did it. I think if I understand the question, well, here's what I understand. I'll just go the best I can with it. One of the most important ways to get into Nostradamus's head is to think like a Frenchman. That's similar to the way Americans think today about the world that they're the center of the known world, whether they know about the world or not, the French also have a collective conditioning that makes them very arrogant in the same way. And Nostradamus in the sixteen hundreds, sixteenth century, was no less a Frenchman, and so, and even more so. Try to see the view from one corner of France that he came from: the Midi, the Provence, the southern end of France. In French
 
 [02:43:13] Art Bell:  
 Museum of Surrender.
@@ -1234,10 +1234,10 @@ To add for a change.
 Yes, and but the the the I wondered why there's such clarity about the Persian Gulf and these this battle between ships that be melted and sunk. Well, how is Nostradamus so clearly talking about the Strait of Hormuz as Carmania, which is what the Persian side, the Iranian coast side of the Strait of, where twenty percent of the oil the world passes, that's where their bases are, where their terror boats would come out. And he's describing the Ishmaelites coming out of there in some suicidal naval attack out of Carmania, which is the northern coast of the Strait of Hormuz in Iran. Why so clear? There must be a French connection here, and there is. The French are building a base in the UAE.
 
 [02:44:42] Art Bell:  
-All right, I'm going to. We've got to move quickly, John, because we don't have a lot of time. But we got a lot of callers. You're on the air as
+All right, I'm going to. We've got to move quickly, John, because we don't have a lot of time. But we got a lot of callers. You're on the air.
 
 [02:44:47] John Hogue:  
-Fast as I can.
+I'm going as fast as I can.
 
 [02:44:49] Art Bell:  
 Okay, call line four, please, back there. Okay, you're on the air with John Hogue.
@@ -1255,7 +1255,7 @@ This is Earl, truck driving in South Dakota. I had a question for John. What he 
 Oh, that's a good question. All right, I think I've got control of the lines here again. Go ahead.
 
 [02:45:21] John Hogue:  
-I've been writing a lot about Obamacare, and I said it would at a time when it was everybody thought it was dead in the water at the end of 2009. My my own oracle work said it by the end of March it would be passed into law. This huge misshapen monster that would take 20 to 25 years to fix. But it. But I still feel very clear. No matter how many attempts have been, for better or worse, we're stuck with it, and no one's going to overthrow it. So it's time for people to fix it.
+I've been writing a lot about Obamacare, and I said it would at a time when it was everybody thought it was dead in the water at the end of 2009. My own oracle work said it by the end of March it would be passed into law. This huge misshapen monster that would take 20 to 25 years to fix. But it. But I still feel very clear. No matter how many attempts have been, for better or worse, we're stuck with it, and no one's going to overthrow it. So it's time for people to fix it.
 
 [02:45:55] Art Bell:  
 All right.
@@ -1263,7 +1263,7 @@ All right.
 [02:45:55] John Hogue:  
 And he also asked about President Obama's legacy.
 
-I think, in the end, strangely enough, though it doesn't feel like now, he will be remembered more positively for Obamacare than negatively. I think it'll be one of the things he can take out of this presidency and historically crow about. But it'll take twenty years.
+I think, in the end, strangely enough, though it doesn't feel like now, he will be remembered more positively for Obamacare than negatively. I think it'll be one of the things he can take out of this presidency and historically crow about. But it'll take 20 years.
 
 [02:46:15] Art Bell:  
 Are going to be right up there with Social Security?
@@ -1290,28 +1290,28 @@ Yeah. I have a question to ask. I'm going to take us back to the back in time, b
 Yes,
 
 [02:47:08] Caller 11 (Dan):  
-With Orson Welles. Okay. what I wanted to ask was back in back to his first prediction that they made for the future predictions. They said that when Halley's Comet would pass through, that there would be like a worldwide drought or something like that, and then people would become man eaters or something like that.
+With Orson Welles. Okay. What I wanted to ask was back in back to his first prediction that they made for the future predictions. They said that when Halley's Comet would pass through, that there would be like a worldwide drought or something like that, and then people would become man eaters or something like that.
 
 [02:47:29] John Hogue:  
 Yes.
 
 [02:47:30] Caller 11 (Dan):  
-Now, some of that movie got some things wrong, but then again, the movie got some things right. Yes. Because there was a Midwest drought, I remember back then that caused a lot of a lot of problems with the drought and stuff like that.
+Now, some of that movie got some things wrong, but then again, the movie got some things right. Yes. Because there was a Midwest drought, I remember back then that caused a lot of problems with the drought and stuff like that.
 
 [02:47:44] John Hogue:  
 Yes.
 
 [02:47:45] Caller 11 (Dan):  
-But and it was the same with the earthquake they did in the movie too. The prediction was a year later than there was a small sort of a kind of a larger earthquake in California, but it wasn't enough to be what what they said in the movie.
+But and it was the same with the earthquake they did in the movie too. The prediction was a year later than there was a small sort of a kind of a larger earthquake in California, but it wasn't enough to be what they said in the movie.
 
 [02:47:57] John Hogue:  
-But and 1999 was the beginning of the war the Antichrist rather the end? I remember writing about it, and I I was against that idea, and then I had to say a mea culpa in 1997, saying yes, I think that movie, which I consider the greatest documentary ever done on Nostradamus, the most balanced.
+But and 1999 was the beginning of the war the Antichrist rather the end? I remember writing about it, and I was against that idea, and then I had to say a mea culpa in 1997, saying yes, I think that movie, which I consider the greatest documentary ever done on Nostradamus, the most balanced.
 
 [02:48:15] Caller 11 (Dan):  
 Yeah, I think it's a great movie.
 
 [02:48:16] John Hogue:  
-Yeah, and Orson Welles, I'm a big fan ever since I was a kid. When I saw him in in Macbeth, so I love the guy.
+Yeah, and Orson Welles, I'm a big fan ever since I was a kid. When I saw him in Macbeth, so I love the guy.
 
 [02:48:26] Caller 11 (Dan):  
 Right, right. So technically, there wasn't really a worldwide drought, right? And then people didn't come man eaters.
@@ -1323,7 +1323,7 @@ No,
 No,
 
 [02:48:34] John Hogue:  
-And and and they even use that amazing Bruce Pennington painting of the guy crawling with the steel eyes, very frightening picture from his *Eschatus* book, which is a remarkable rare book of illustrations based on his Bruce Pennington's vision of Nostradamus's prophecies way in the distant future. Remarkable! I highly recommend people see that book. It. He was talking about the famine prophecies of Nostradamus, which, of course, they wanted to tag it to perhaps what was going on in Ethiopia at the time that that was made in 1982. I think there was some bias in that, but it is a real problem, and it is something. The prophecy basically says, you know, you'll see it come in certain regions here and there, and then the famine becomes worldwide. It should be so great that the that the bark will be stripped off the tree and the baby taken from the breast. And he talks in the prophecy. There's two prophecies about this strange pipe that comes through the floor and makes these mountains of grain when people are eating their fellow men. As kind of gives the idea that there's going to be a lot of people have lots of food where large tracts of the world are eating each other. And I don't like the way that sounds more and more topical.
+And they even use that amazing Bruce Pennington painting of the guy crawling with the steel eyes, very frightening picture from his *Eschatus* book, which is a remarkable rare book of illustrations based on his Bruce Pennington's vision of Nostradamus's prophecies way in the distant future. Remarkable! I highly recommend people see that book. It. He was talking about the famine prophecies of Nostradamus, which, of course, they wanted to tag it to perhaps what was going on in Ethiopia at the time that that was made in 1982. I think there was some bias in that, but it is a real problem, and it is something. The prophecy basically says, you know, you'll see it come in certain regions here and there, and then the famine becomes worldwide. It should be so great that the bark will be stripped off the tree and the baby taken from the breast. And he talks in the prophecy. There's two prophecies about this strange pipe that comes through the floor and makes these mountains of grain when people are eating their fellow men. As kind of gives the idea that there's going to be a lot of people have lots of food where large tracts of the world are eating each other. And I don't like the way that sounds more and more topical.
 
 [02:49:55] Art Bell:  
 Yeah, you're on the air with John Hogue. Hello. Hello. Going once. Going twice. Oh, wait a minute. I don't have them on the air. That's now. I'm not in control anymore. Give me six. Give me line six. All right, line six. You're on the air. Hello.
@@ -1394,7 +1394,7 @@ Thank you.
 My question is about Yosemite and the Ring of Fire. You know that with Mount Rainier and all that.
 
 [02:53:00] John Hogue:  
-So, so your your question is.
+So, so your question is.
 
 [02:53:04] Caller 13:  
 When do when I when do you perceive? Yosemite going up, going up.
@@ -1403,7 +1403,7 @@ When do when I when do you perceive? Yosemite going up, going up.
 Yeah.
 
 [02:53:12] John Hogue:  
-Well, the Ring of Fire almost did it. Thank goodness it didn't. We're going to see a lot more mega fires. That's unfortunately that that's also in the prophecies about great uncontrolled fires as well as floods, and that also seems to follow scientific climate theory that as the edges of the Earth's continents get more flooded, the interiors, as things get hotter, dry out. So that's one thing. So what was your other question?
+Well, the Ring of Fire almost did it. Thank goodness it didn't. We're going to see a lot more mega fires. That's unfortunately that's also in the prophecies about great uncontrolled fires as well as floods, and that also seems to follow scientific climate theory that as the edges of the Earth's continents get more flooded, the interiors, as things get hotter, dry out. So that's one thing. So what was your other question?
 
 [02:53:42] Art Bell:  
 She's gone, and I don't recall either. So the central question was about Yellowstone, right?
@@ -1427,7 +1427,7 @@ I don't. I don't see a super volcano event happening in our lifetime. But I do s
 Wow.
 
 [02:54:30] John Hogue:  
-That is because of a very interesting thing that I'm studying that deals with comet. No, deals with eclipses passing total eclipses passing over a region, and in that region, in the next 18 months to 24 months, having significant seismic activity, it's something I write about a lot at `HogueProphecy.com`, and I have my eyes out on what may happen in Pacific Northwest in August when the eclipse.
+That is because of a very interesting thing that I'm studying that deals with comet. No, deals with eclipses passing total eclipses passing over a region, and in that region, in the next 18 months to 24 months, having significant seismic activity, it's something I write about a lot at `hogueprophecy.com`, and I have my eyes out on what may happen in Pacific Northwest in August when the eclipse.
 
 [02:55:02] Art Bell:  
 Hogue, hello. Hello. Hi.
@@ -1454,10 +1454,10 @@ I want to know too. Well, all right, let's attack them. Will the Catholic Church
 No, not in any distance. Not, not soon. No. I think I am now updating the last pope, and it'll be released next year. The book that the other caller was talking about, it was released in 1998, and I'm going to change its title. And I think there's an amazing.
 
 [02:56:29] Art Bell:  
-Why don't you call it? Why don't you call it the last last pope?
+Why don't you call it? Why don't you call it the last pope?
 
 [02:56:32] John Hogue:  
-Well, interesting thing about the last pope, the almost last, the last, yes. It's like those those the son of this, this the grandson of that, yes. Yeah. In the movies, yeah, it's a the problem with the the prophecies of Saint Malachi, which are attributed to the Irish saint from medieval times, is that they are actually under a prophet from using his name from the 1590s, and they they're numbered, but the final one is in a coda that's not just a motto of Latin medieval phrases. It's a whole paragraph, and there's a feeling amongst prophet watchers that when the 111th, which was Gloria Olivae, which was glory of the olive, which was Benedict, which is actually a Benedictine symbol, when he left the church, it left only one left, which is and that was the last one that was really counted. Now we have Petrus Romanus, Peter of Rome. The problem is there could be a hundred popes because it could grammatically just be jumping to okay, I've stopped with the list. Now I'm going to tell you what's going to happen to the pope at Doomsday. That's one possibility.
+Well, interesting thing about the last pope, the almost last, the last, yes. It's like those the son of this, this the grandson of that, yes. Yeah. In the movies, yeah, it's a the problem with the prophecies of Saint Malachi, which are attributed to the Irish saint from medieval times, is that they are actually under a prophet from using his name from the 1590s, and they're numbered, but the final one is in a coda that's not just a motto of Latin medieval phrases. It's a whole paragraph, and there's a feeling amongst prophet watchers that when the 111th, which was Gloria Olivae, which was glory of the olive, which was Benedict, which is actually a Benedictine symbol, when he left the church, it left only one left, which is and that was the last one that was really counted. Now we have Petrus Romanus, Peter of Rome. The problem is there could be a hundred popes because it could grammatically just be jumping to okay, I've stopped with the list. Now I'm going to tell you what's going to happen to the pope at Doomsday. That's one possibility.
 
 [02:57:46] Art Bell:  
 All right, John, we have such little time. I need a yes or no answer. Alien life.
@@ -1474,11 +1474,8 @@ Hey, how's it going, guys? Well, my question was. My question is, it was the las
 [02:58:28] John Hogue:  
 Well, Art wanted a simple yes or no from me, but actually I was going to actually expose a mistake of mine in predictions that we had on this show. But now that you've re asked the question, I can talk about something I got wrong. Okay. I said that, and may I mean maybe I won't get it wrong, but we're getting very close. I said that some of our on on his show long ago, I said that around the middle of this decade we would probably find that the planets that we're looking at with our new telescopes will see artificial light or something in evidence in the spectrum that shows a civilization is existing in a nearby world, and that is how we will come to understand that there is extraterrestrial life, and it will become a mainstream understanding. Now we're getting really close to me being wrong on that.
 
-[02:59:14] Unknown Speaker 6:  
-Okay.
-
-[02:59:16] Art Bell:  
-Not there yet. So you can't. Okay, you're on the air with John Hogue. Hello. Hello. Hello.
+[02:59:14] Art Bell:  
+Okay, but not there yet. So you can't. Okay, you're on the air with John Hogue. Hello. Hello. Hello.
 
 [02:59:24] Caller 16:  
 Yeah.
@@ -1535,7 +1532,7 @@ Yes, this is Peggy and Roswell Park.
 Yes, thank you.
 
 [03:00:48] Caller 17 (Peggy):  
-Yes, listen. I've worked in the ER for many, many years, and one thing that's always concerned me is that one of these days that that there will be a modern epidemic that we haven't seen before, and I I personally think we're so unprepared because on any given day, many of the nation's ERs are inundated with. We're understaffed. We're inundated with patients. We're already nearly over the top, and it just I just wondered if the guest has any thoughts on prophecies on any modern contagious epidemics.
+Yes, listen. I've worked in the ER for many, many years, and one thing that's always concerned me is that one of these days that there will be a modern epidemic that we haven't seen before, and I personally think we're so unprepared because on any given day, many of the nation's ERs are inundated with. We're understaffed. We're inundated with patients. We're already nearly over the top, and it just I just wondered if the guest has any thoughts on prophecies on any modern contagious epidemics.
 
 [03:01:28] Art Bell:  
 Oh, you are so right on the money, ma'am. So right on the money. Thank you, John. We're running out of time. Quick.
@@ -1544,10 +1541,10 @@ Oh, you are so right on the money, ma'am. So right on the money. Thank you, John
 Bird flu, foreseen by Nostradamus, is the many strange birds that come crying today, now today, and then will pass, and they are the first instance of a whole series of apocalyptic events.
 
 [03:01:48] Art Bell:  
-Oof. So you you do see it coming, and you see it coming as that lady soon.
+Oof. So you do see it coming, and you see it coming as that lady soon.
 
 [03:01:57] John Hogue:  
-I I was wrong actually in seeing it would be coming. Well, no, no. Actually, now that I think of it, next year is one possibility. Although I think I'll be wrong, but yes, it is. It is. It'll be avian flu.
+I was wrong actually in seeing it would be coming. Well, no, no. Actually, now that I think of it, next year is one possibility. Although I think I'll be wrong, but yes, it is. It is. It'll be avian flu.
 
 [03:02:11] Art Bell:  
 Avian flu. I think we. If you can do that, nail them quick. We can get another one in. You're on the air with John Hogue. Hello.
@@ -1574,10 +1571,10 @@ Bonds away. That's the way to end a program, John. That's the way to do it, budd
 I know it's gritty. I like it.
 
 [03:02:54] Art Bell:  
-Yeah, we'll you gritty. That's what we are, gritty. You take care, buddy. We'll do it again.
+Yeah, well, you're gritty. That's what we are, gritty. You take care, buddy. We'll do it again.
 
 [03:02:59] John Hogue:  
 Okay,
 
 [03:03:00] Art Bell:  
-All right. Right. Good night. All right. If I if I have to have one more conversation, you know, I used to have to tell people to turn down radios. Now it's very rare. Now it's is it me? Am I on? Is it me? If I hear that one more time, I'll be going to the ER. Good night.
+All right. Right. Good night. All right. If I have to have one more conversation, you know, I used to have to tell people to turn down radios. Now it's very rare. Now it's is it me? Am I on? Is it me? If I hear that one more time, I'll be going to the ER. Good night.
