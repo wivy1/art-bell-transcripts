@@ -1269,7 +1269,7 @@ What element was that? Element
 [01:28:54] Glenn Campbell:  
 115?
 
-[01:28:55] Unknown Speaker 4:  
+[01:28:55] Art Bell:  
 115\.
 
 [01:28:56] Art Bell:  
@@ -1357,7 +1357,7 @@ Now, the East of the Rockies line, the only one not given in a little phone numb
 
 Now, a quick word about Linda Moulton Howe. You heard Linda Moulton Howe much earlier in the program. If you want to know more about her and what she does, listen carefully. If
 
-[01:34:57] Unknown Speaker 5:  
+[01:34:57] Unknown Speaker 4:  
 You enjoy Dreamland's weekly news segments by Linda and firsthand eyewitnesses, Linda Moulton Howe's two books, An Alien Harvest and Glimpses of Other Realities, are acclaimed for their quality, depth, photographs and drawings.
 
 If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial 1-800-707-9993 to order. That's 1-800-707-9993.
