@@ -1027,7 +1027,7 @@ But the original story is available in the book. So, thank you for the call.
 [01:46:55] Art Bell:  
 That's quite a coincidence. Yes. East of the Rockies, you're on air with
 
-[01:46:59] Ross Mitchell:  
+[01:46:59] Ross Mitchell (recording):  
 Call the Wild Card Lines, area 702-727-1295.
 
 [01:47:04] Art Bell:  
