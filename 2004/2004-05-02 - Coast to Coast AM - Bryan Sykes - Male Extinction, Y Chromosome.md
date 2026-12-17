@@ -5,7 +5,7 @@
 **Topics:** Male Extinction, Y Chromosome  
 
 [00:00:26] Art Bell:  
-From the High Desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, in whatever time zone you may reside. All of them covered thoroughly, indeed, by this program, Coast to Coast AM. I'm Art Bell. It's great to be here. An honor to be with you on the weekend. This night, we will interview somebody that I've been dying to interview for I don't know four or five months at least. It was about four or five months ago that a total bombshell of a story broke on the news wires. It was on all the networks. You may remember it said a researcher has discovered that the Y chromosome, the male chromosome, is deteriorating. It's falling apart, and in another hundred thousand years or whatever, there'll be no more of us guys. That's it. We're gone. No more men in the world. That is one researcher's view. His name is Bryan Sykes, and we're going to have him on in the next hour, eleven o'clock Pacific time. And I've got his book here. It's called Adam's Curse. That's an appropriate name for a book like that. Adam's Curse, huh? It is like a curse. Eventually, you are no more. I think he's down in Australia somewhere like that. Let's see. I don't know. Maybe Great Britain. I don't know. Anyway, he's far away somewhere, and we'll be calling him in the next hour. This hour, we'll have open lines and a few things that I've got that I want to run by you.
+From the High Desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, in whatever time zone you may reside. All of them covered thoroughly, indeed, by this program, Coast to Coast AM. I'm Art Bell. It's great to be here. An honor to be with you on the weekend. This night, we will interview somebody that I've been dying to interview for I don't know four or five months at least. It was about four or five months ago that a total bombshell of a story broke on the news wires. It was on all the networks. You may remember it said a researcher has discovered that the Y chromosome, the male chromosome, is deteriorating. It's falling apart, and in another hundred thousand years or whatever, there'll be no more of us guys. That's it. We're gone. No more men in the world. That is one researcher's view. His name is Bryan Sykes, and we're going to have him on in the next hour, eleven o'clock Pacific time. And I've got his book here. It's called Adam's Curse. That's an appropriate name for a book like that. Adam's Curse, huh? It is like a curse. Eventually, you are no more. I think he's down in Australia or somewhere like that. Let's see. I don't know. Maybe Great Britain. I don't know. Anyway, he's far away somewhere, and we'll be calling him in the next hour. This hour, we'll have open lines and a few things that I've got that I want to run by you.
 
 News-wise, in a daring escape, an American hostage in Iraq, Thomas Hamill, just pried open the doors of the house where he was being held and walked out, virtually into the arms of U.S. troops. And you know, I had seen some video of this guy, Thomas Hamill, and I thought when I saw him, they had a shot. You may have seen it on CNN or something of him in a car. And I thought, you know, he looks like CIA or Special Forces or something. But they say he was just an American. Well, so you know, I'm not saying he's CIA. I'm just saying he kind of had that look to him, like he was one tough mama of a guy. Anyway, he walked right out, and he's now free. Not a good day in Iraq. There aren't many of those lately at all. Matter of fact, make that 11 Americans died at the hands of insurgents again, and the numbers are going up at an extremely concerning rate for the administration. And of course, there was a big hoo-ha over the Nightline business the other night, and now the story about torture. Dhia al-Shweiri spent several stints in Baghdad's notorious prison, twice under Saddam Hussein's rule, once under American. He prefers Saddam's torturer to ours, I guess. Says he was stripped naked by American guards. Told the Associated Press, all kinds of things were done to him. General Richard Myers said Sunday. On the other hand, there is no evidence of systematic abuse, and the actions of just a handful have unfairly tainted all American forces.
 
@@ -21,7 +21,7 @@ Florida, it's Manalapan or something like that. Florida Associated Press: One of
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:23] Art Bell:  
-That would be me. Good evening. Good morning. Whatever. It's great to be with you, everybody. We're in open lines. Anything you want to talk about is fair game, unscreened, untouched, unanswered until we get to them. That's what it is. No net coming right up. Stay right there. Now that's fast service. Look at this. I got a fast blast from Lex, who's the webmaster. Lex Lonehood. "Hey, Art, I found that Popular Mechanics article you were reading from and have it posted first under the Hot Stories section, lower right side of the page." That's fast. All right, East of the Rockies, you're on the air. Hi. That didn't work too well. Let me try it again. East of the Rockies. Hello, you're on the air.
+That would be me. Good evening. Good morning. Whatever. It's great to be with you, everybody. We're in open lines. Anything you want to talk about is fair game, unscreened, untouched, unanswered until we get to them. That's what it is. No net coming right up. Stay right there. Now that's fast service. Look at this. I got a fast blast from Lex, who's the webmaster. Lex Lonehood. "Hey, Art, I found that Popular Mechanics article you were reading from and have it posted first under the Hot Stories section in the lower right side of the page." That's fast. All right, East of the Rockies, you're on the air. Hi. That didn't work too well. Let me try it again. East of the Rockies. Hello, you're on the air.
 
 [00:24:19] Caller 1 (Bob):  
 This is Bob.
@@ -279,7 +279,7 @@ Robo- Robonaut. That's pretty good.
 Yeah, it looks pretty- Looks pretty cool. Looks like a- Looks like a robot with a base like the Segway.
 
 [00:37:55] Art Bell:  
-Well, they've got a lot of work to do with robots to get them really, really where we expect. You know, robots by now we're supposed to be doing everything for us, the dishes, everything, and just hasn't happened. It's very disappointing.
+Well, they've got a lot of work to do with robots to get them really, really where we expect. You know, robots by now we're supposed to be doing everything for us, the dishes, everything, and it just hasn't happened. It's very disappointing.
 
 [00:38:08] Caller 6 (Experiment 626):  
 Just like you, I've been waiting for that, and we said way more. Weren't we promised that back in 2000?
@@ -444,7 +444,7 @@ Because if I answer that question straight away, it would take me about 20 minut
 No, that's just fine. So then, why don't we ask you instead? Then you're saying that basically we're only genetically modified women anyway. What do you mean by that?
 
 [00:50:46] Bryan Sykes:  
-Yeah. Yep. Well, I think that there's not actually all that much dispute about that. I mean, the sort of motive for writing Adam's Curse is because I wanted to try to bring out the genetic reasons behind and the consequences of the fact that something that's perfectly blindingly obvious to everybody and it actually affects us every single day, which is that our species, unlike every species actually, is divided into males and females. And well, you know, we could talk an entire program about the repercussions of that in our everyday social encounters.
+Yeah. Yep. Well, I think that there's not actually all that much dispute about that. I mean, the sort of motive for writing Adam's Curse is because I wanted to try and sort of bring out the genetic reasons behind and the consequences of the fact that something that's perfectly blindingly obvious to everybody and it actually affects us every single day, which is that our species, unlike every species actually, is divided into males and females. And well, you know, we could talk an entire program about the repercussions of that in our everyday social encounters.
 
 [00:51:26] Art Bell:  
 Professor, is the ratio roughly exactly 50-50?
@@ -576,7 +576,7 @@ Well, I don't know. I mean, I don't know. They're going to be there. That's that
 I'm just trying to find some little bright side to this somewhere.
 
 [01:02:25] Bryan Sykes:  
-No, no, no. It's not. It's not necessarily. I mean, there are things we can do about it. I think. Ah, all good. This is a process that. This is one of the features of the Y chromosome, which, I mean, in the book, which is, I was again, we are really talking about the end of the book now, rather than the rest of it. But in the book, because my main research has been looking at what the Y chromosome can tell us about history, our own human history, in the history of men, it's clear from my research and those other people that some Y chromosomes have done remarkably well, and those are Y chromosomes that have been associated with extremely unsavoury figure, historical figures. A lot.
+No, no, no. It's not. It's not necessarily. I mean, there are things we can do about it. I think. Ah, all good. This is a process that. This is one of the features of the Y chromosome, which, I mean, in the book, which is, I was again, we are really talking about the end of the book now, rather than the rest of it. But in the book, because my main research has been looking at what the Y chromosome can tell us about the history, our own human history and the history of men, it's clear from my research and those other people that some Y chromosomes have done remarkably well, and those are Y chromosomes that have been associated with extremely unsavoury figure, historical figures. A lot.
 
 [01:03:18] Art Bell:  
 Really?
@@ -1297,7 +1297,7 @@ Of course not. But they were- you said the word "vicious."
 Yes.
 
 [02:24:41] Art Bell:  
-Yes. People don't understand how very difficult it is to be a messenger, and how perilous it's truly perilous to be a messenger, particularly this kind of news.
+Yes. People don't understand how very difficult it is to be a messenger, and how perilous it's truly perilous to be a messenger, particularly with this kind of news.
 
 [02:24:55] Bryan Sykes:  
 Well, I mean, in a way, they didn't amount to anything, I'm glad to say, but in a way, they kind of proved the point, really, didn't they?
@@ -1312,7 +1312,7 @@ And then there were- and- but then they were equally balanced, or balanced far m
 Well, let's put it right after that. How many sounded like that young lady?
 
 [02:25:51] Bryan Sykes:  
-Well, not very many, actually, because what was interesting was that when I've asked, you know, I've asked people, and I've had responses to well, even though a lot of women say, well, men are utterly useless and all the rest of it, we've heard that incantation for many, many years now. But actually, women have said, "Oh no! I mean, a world without men would be utterly awful." So not like that lady from San Antonio, was it? So there's. So I think, in a sense, of course, in when it actually happened, of course, men would be completely forgotten. I mean, like the dodo or something like that, never would have been known. But certainly, a world without men would be extremely difficult and different, and be well, would be more boring, I guess.
+Well, not very many, actually, because what was interesting was that when I've asked, you know, I've asked people, and I've had responses to well, even though a lot of women say, well, men are utterly useless and all the rest of it, we've heard that incantation for many, many years now. But actually, women have said, "Oh no! I mean, a world without men would be utterly awful." So not like that lady from San Antonio, was it? So there's. So I think, in a sense, of course, in when it actually happened, of course, men would be completely forgotten. I mean, like the dodo or something like that, it never would have been known. But certainly, a world without men would be extremely difficult and different, and be well, would be more boring, I guess.
 
 [02:26:48] Art Bell:  
 Oh, maybe so. But that I'll tell you, that lady could have been their leader.
@@ -1324,7 +1324,7 @@ Yeah, she could. I mean, yeah, I hope she enjoys reading Adam's Curse, and she b
 Well, all right. If she wants Adam's Curse, where would she go? I mean, would it probably be `amazon.com`?
 
 [02:27:07] Bryan Sykes:  
-Get it from Amazon. But as say, it was published last Monday, so in the United States, it's in Barnes and Noble and all the all good bookshops, as they say.
+Get it from Amazon. But I say, it was published last Monday, so in the United States, so it's in Barnes and Noble and all the all good bookshops, as they say.
 
 [02:27:21] Art Bell:  
 Excellent. I'm sure many will be on their way. East of the Rockies, you're on the air with Professor Sykes. Hello.
@@ -1585,7 +1585,7 @@ Oh, yeah.
 I'd have heard that too.
 
 [02:46:27] Caller 15:  
-And Darwin was no first theory on survival of the fittest or survival of the most adaptable, as it were. So, if this theory is true, and well, how would wouldn't the longevity of the human race species rely on becoming or becoming more adaptable to the world or environment around him? And what would what's your opinion on that?
+And Darwin was known for his theory on survival of the fittest or survival of the most adaptable, as it were. So, if this theory is true, and well, how would wouldn't the longevity of the human race species rely on becoming or becoming more adaptable to the world or environment around him? And what would what's your opinion on that?
 
 [02:46:49] Bryan Sykes:  
 Yeah, that's right. I mean, well, not all species manage to adapt, though. So that's the problem that when the environment changes, some species and we've seen extinctions. Most species become extinct, of course. That it's not necessary that we or any other species will be able to adapt to changes. And the faster they happen, the more the less likely we are to adapt. Actually, interestingly, the average life expectancy of a species when it starts or when it becomes extinct is only a hundred thousand years. So extinctions are happening all the time.
