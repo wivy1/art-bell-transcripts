@@ -1340,7 +1340,7 @@ Let me.
 I want to get some callers on the line.
 
 [02:26:22] Richard C. Hoagland:  
-Absolutely, absolutely. Let me do a couple things. One is let me give out the eight hundred number for people who want to see the documented story of how we got here tonight, because it's critically important to assessing where we're going. All right. 888 338-8581. 888-338-8581. That's The Monuments of Mars is available there. The video series, you know, our NASA presentations, our UN presentation, Ohio State, and soon to come the Phoenix video. It's really important that we take this opportunity as seriously as it is presented, and that's my caveat with NASA tonight, from Dave Perlman's you know article, and from some of the other news coverage I've seen, the NASA people on the inside, when reporters called them, it's snicker, snicker, snicker, and I'm telling you that if that's what's going to go down, there's a very interesting light at the end of the tunnel, and it's in the Constitution of the state of New Mexico.
+Absolutely, absolutely. Let me do a couple things. One is let me give out the eight hundred number for people who want to see the documented story of how we got here tonight, because it's critically important to assessing where we're going. All right. 888-338-8581. 888-338-8581. That's The Monuments of Mars is available there. The video series, you know, our NASA presentations, our UN presentation, Ohio State, and soon to come the Phoenix video. It's really important that we take this opportunity as seriously as it is presented, and that's my caveat with NASA tonight, from Dave Perlman's you know article, and from some of the other news coverage I've seen, the NASA people on the inside, when reporters called them, it's snicker, snicker, snicker, and I'm telling you that if that's what's going to go down, there's a very interesting light at the end of the tunnel, and it's in the Constitution of the state of New Mexico.
 
 [02:27:28] Art Bell:  
 Okay.
@@ -2006,7 +2006,7 @@ I've never done that before.
 You're right.
 
 [03:07:29] Richard C. Hoagland:  
-You never. Many, many years ago, I did it, and I, you know, five thousand in one day, and I said this is screwy. So, but given what's going on and where we are, and the fact that it's critical that people get this data and look at these images and make their own decisions, I will sit down at a desk and autograph till my hands give out. They call eight eight eight three three eight eight five eight one.
+You never. Many, many years ago, I did it, and I, you know, five thousand in one day, and I said this is screwy. So, but given what's going on and where we are, and the fact that it's critical that people get this data and look at these images and make their own decisions, I will sit down at a desk and autograph till my hands give out. They call 888-338-8581.
 
 [03:07:54] Art Bell:  
 Okay, well, you may be sorry. I've done the same thing, and I've been sorry each time.
