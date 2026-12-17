@@ -19,7 +19,7 @@ Millions of fans cried out in joy as they saw the latest trailer for Star Wars. 
 
 One more thing I want to say, then we'll take a break and do tonight's important business with Dr. Jacobs. We are accepting Halloween ghost stories. This is going to be tough, but here's how you do it. If you've got a good ghost story, we haven't even named the program yet. Don't even know what I'm going to call it. Send your ghost story with a telephone number where we can reach you at airtime. But actually, no, we. It's just me. So I have to do it during a break. But if you've got a class A ghost story, and I mean scary stuff, I want scary stuff. Email me just a very short little summary and your phone number. Send it to `artbell@knye.com`. That's Art Bell, A R T B E L L at KNYE, Kilowatt Nancy Yokohama Easy. `artbell@knye.com`. Okay, so there you have it. Coming up is Doctor David Jacobs, and this is about no less than an invasion of Earth. Insufficient for- I mean, when somebody says invasion of Earth, it's not like you say, oh yeah, do the show and then say next. No, no, no. We need to hear more, and so we shall. Invasion.
 
-[00:13:29] Ross Mitchell:  
+[00:13:29] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:13:45] Art Bell:  
@@ -537,7 +537,7 @@ No, not look like that. He looks just like an average Joe, but he is his only th
 [01:13:54] Art Bell:  
 All right, Professor, hold it right there. We're going to break, and this really is a good place to take a very deep breath. He said the most terrifying thing that he's ever faced, and I think we're pretty close to that. So, Professor David Jacobs, and we'll find out all about it when we return.
 
-[01:14:49] Ross Mitchell:  
+[01:14:49] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:04] Art Bell:  
@@ -705,7 +705,7 @@ So, but that's why all I can do is say it facilitates them. Now, I was once told
 [01:34:09] Art Bell:  
 It makes sense to me, and even your reference to cows makes sense to me in view of the history of what they have done that we know about. All right, every line is full, everything is ringing. We have so many people who want to talk to Professor Jacobs, and we'll try and get you all. Really, I'm going to lay heavily into the phones. So stay right where you are. Invasion is what we're talking about.
 
-[01:35:12] Ross Mitchell:  
+[01:35:12] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:35:28] Art Bell:  
