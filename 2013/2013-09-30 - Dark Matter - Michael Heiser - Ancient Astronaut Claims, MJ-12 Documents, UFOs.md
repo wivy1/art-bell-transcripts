@@ -641,13 +641,13 @@ You'd want proof.
 Well, I would want proof, but in that in that scenario, I'd also want to know why. I mean, why? I know you're telling me that I had to be at a certain maturity level. I get that part, but I'd want to know things about. Well, why was I up for adoption? You know, you know. What about my biological parent? I would want to know what the history is behind that a little bit. So, I think my own reflex, given the first scenario with the extraterrestrial question, is, I think it'd be very natural to have you know questions that relate to validation. I think, as human beings, that's a normal reflex with us. I don't see any reason to suppress it or or to hide it at that point.
 
 [01:59:16] Art Bell:  
-All right, hold it right there. We've got a break. What I want to do is open the phone lines. Okay, 1-855-REAL-UFO. That's eight five five real UFO for Michael Heiser. Should be a very very interesting discussion.
+All right, hold it right there. We've got a break. What I want to do is open the phone lines. Okay, 1-855-REAL-UFO. That's 855-REAL-UFO for Michael Heiser. Should be a very very interesting discussion.
 
 [02:01:04] Ross Mitchell:  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:01:20] Art Bell:  
-My guest is Mike Heiser, and I'd love to have you get into it with him if you would like to. The numbers are easy: eight five five Real UFO. that translates to eight five five seven three two five eight three six, and I think the field is wide open. In other words, any kind of question you have, I think, is certainly fair game. And I'd invite you to pick up the phone and join in, Mike. You think you're ready for some questions?
+My guest is Mike Heiser, and I'd love to have you get into it with him if you would like to. The numbers are easy: 855-REAL-UFO. that translates to 855-732-5836, and I think the field is wide open. In other words, any kind of question you have, I think, is certainly fair game. And I'd invite you to pick up the phone and join in, Mike. You think you're ready for some questions?
 
 [02:01:54] Michael Heiser:  
 Absolutely, that's what the show is about.
