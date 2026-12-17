@@ -1628,7 +1628,7 @@ Absolutely.
 [02:24:27] Art Bell:  
 All right, good. We'll do it. Richard C. Hoagland is here. He'll spend the last hour on the phones. So if you have a question, here we are. I'm Art Bell. This is Coast to Coast AM.
 
-[02:25:51] Ross Mitchell:  
+[02:25:51] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:26:27] Art Bell:  
@@ -2011,7 +2011,7 @@ I got you. Hold it right there, Richard. I'm Art Bell. This is Coast to Coast AM
 [02:44:14] Unknown Speaker 1:  
 You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP.
 
-[02:44:55] Ross Mitchell:  
+[02:44:55] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:45:26] Art Bell:  
