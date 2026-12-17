@@ -688,9 +688,7 @@ Well, what do you think the relationship to the UFO sightings on such an almost 
 Well, there are people down there who have actual photos and videos of these saucers going down into the volcano.
 
 [00:36:54] Art Bell:  
-Into
-
-The volcano.
+Into the volcano.
 
 [00:36:55] Joyce Murphy:  
 Into the volcano. And now they may be full of virgins, I don't know, but they're going into the volcano, and the people actually feel that they're there to help them. So possibly they are. The thing has almost erupted many times, and it's it hasn't quite done it yet.
@@ -1755,9 +1753,7 @@ Well, I've been all in this life since I've been seven years old. I've been watc
 Well, no, wait a minute. I don't mind discussion of the Bible, but what does that have to do with children and viruses?
 
 [01:39:50] Art Bell:  
-And
-
-Your involvement? You're going to have to straighten that out.
+And your involvement? You're going to have to straighten that out.
 
 [01:39:52] Caller 15 (Mary):  
 Well, I'm not involved in it. It kind of like goes with prayer and meditation, and through your dream episodes that you have. Occasionally, I'll catch them. Usually, it's gone once, once, twice, gone, or your answering machine blowing up.
@@ -3500,12 +3496,10 @@ Well, I believe there's a lot of gung-ho fighter pilots out there that just comi
 So you think some some gung-ho fighter pilot shot it down?
 
 [03:02:07] Caller 42:  
-Shot it. I
-
-Really believe that, and our government will never admit it
+Shot it. I really believe that, and our government will never admit it.
 
 [03:02:10] Art Bell:  
-For the fun of it.
+For the fun of it?
 
 [03:02:11] Caller 42:  
 For
