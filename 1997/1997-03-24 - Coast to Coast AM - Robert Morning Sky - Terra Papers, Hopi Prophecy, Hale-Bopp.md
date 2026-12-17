@@ -1183,11 +1183,8 @@ Well, I was just wondering, in regards to the pyramids, it seems to me like most
 [02:18:06] Unknown Speaker 6:  
 Okay.
 
-[02:18:08] Unknown Speaker 7:  
-Yes,
-
-[02:18:09] Robert Morning Sky:  
-I I with all the respect that's due, I I don't agree that it that most religions start or or end with the pyramid. I think it has played a major role in many of the religions.
+[02:18:08] Robert Morning Sky:  
+Yes, I I with all the respect that's due, I I don't agree that it that most religions start or or end with the pyramid. I think it has played a major role in many of the religions.
 
 [02:18:22] Art Bell:  
 That's Robert. That's going to have to do. We're at the bottom of the hour once again. It just flies by, doesn't it?
@@ -1198,7 +1195,7 @@ Yes,
 [02:18:28] Art Bell:  
 Thank you. Stay right where you are. We'll be right back. This is CBC.
 
-[02:18:44] Unknown Speaker 8:  
+[02:18:44] Unknown Speaker 7:  
 Art
 
 [02:19:10] Ross Mitchell:  
@@ -1587,7 +1584,7 @@ Well, you labeled me as such last night because I tried to tell you about a thre
 [02:43:07] Art Bell:  
 I thought you were a postal worker for a minute.
 
-[02:43:09] Unknown Speaker 9:  
+[02:43:09] Unknown Speaker 8:  
 No,
 
 [02:43:10] Caller 22 (Machine Gun John):  
@@ -1950,7 +1947,7 @@ That's all I wanted to say. Was good. I think a lot of people do have trouble, t
 [03:01:43] Art Bell:  
 Well, I I think it just has to do with the the images that we have created. God as an old guy with a white beard, you know.
 
-[03:01:50] Unknown Speaker 10:  
+[03:01:50] Unknown Speaker 9:  
 Well,
 
 [03:01:50] Caller 28:  
@@ -2037,7 +2034,7 @@ Okay. I think I could confirm what Sean David Morton was saying about the alien 
 [03:04:11] Art Bell:  
 Ah, you know what? You're not the only one. Since he was on the air, and since that photograph has been on my website, I have had a cascade of people saying, you know, including Linda Moulton Howe. She'll mention it next week. We talked privately.
 
-[03:04:26] Unknown Speaker 11:  
+[03:04:26] Unknown Speaker 10:  
 Huh.
 
 [03:04:26] Art Bell:  
@@ -2130,7 +2127,7 @@ Well, then I missed it.
 [03:08:09] Caller 32:  
 Well, I guess so.
 
-[03:08:11] Unknown Speaker 12:  
+[03:08:11] Unknown Speaker 11:  
 But I wonder what that
 
 [03:08:11] Art Bell:  
@@ -2292,7 +2289,7 @@ Before they became finite and invisible.
 [03:13:23] Caller 35 (Mike):  
 Yeah, but to you, they it would appear to to move just like light. It would still move at at that speed away from you. That's one of the interesting properties of light, though.
 
-[03:13:33] Unknown Speaker 13:  
+[03:13:33] Unknown Speaker 12:  
 All
 
 [03:13:33] Caller 35 (Mike):  
