@@ -340,10 +340,10 @@ That's excellent.
 But I had a dinner with a politician here about three years ago, and he said they'll never outlaw guns; they'll just outlaw the bullets.
 
 [00:39:52] Art Bell:  
-Yeah, I've heard that, and I don't know if I buy that either. Plenty of ammunition available. I don't. I don't think any of that's going to happen in our lifetimes. Now, that's not to say that in another hundred, two hundred years, they'll be outlawing phasers or something. What do I know? East of the Rockies, you're on the air. Hi,
+Yeah, I've heard that, and I don't know if I buy that either. Plenty of ammunition available. I don't. I don't think any of that's going to happen in our lifetimes. Now, that's not to say that in another hundred, two hundred years, they'll be outlawing phasers or something. What do I know? East of the Rockies, you're on the air.
 
 [00:40:13] Caller 11 (Barry):  
-Art. It's Barry from Pennsylvania.
+Hi, Art. It's Barry from Pennsylvania.
 
 [00:40:16] Art Bell:  
 Yes, Barry.
@@ -466,10 +466,10 @@ All right. Well, having said that, it's been quite a while since we talked to yo
 You know, I think that the thing that's come out in recent years, because the changes in our population has been the the the rise of a tidal wave, really, of these empathic death experiences experiences where the people standing beside the beds say that they have the same experience that we that we know of now as the near-death experience.
 
 [00:58:49] Art Bell:  
-That's really a new one to me. How common is it,
+That's really a new one to me. How common is it?
 
 [00:58:53] Raymond Moody:  
-Art? I think that these probably now are just as common as near-death experiences, maybe even more so. The first one I heard was in 1972 from one of my own professors of medicine who said that her mother collapsed and had a cardiac arrest right in front of her, and she vigorously tried to resuscitate her mother, and her mother did pass away. But she said, from her experience, she, as her mother died, she actually got out of her own body, looked down, saw her own body standing beside her mother's now deceased body, trying to resuscitate it. To use her exact words, I was trying to get my bearings. She said, and looked around, saw her own mother again. To use her word, now in spirit form, there beside her, said her said her goodbyes to her mother. Saw her mother's spirit recede off into the distance toward this light. Saw relatives and friends. Some of them she recognized as friends of her mother's who had died. Others she didn't know, but she surmised they had been friends or relatives of her mother's who had died before she was even born, and saw them all after this reunion. Be sort of drawn back into this aperture, as she said, a bright light beaming from it. She said, as this aperture closed, it closed like the the lens of a camera does, spiraling down, and then she found herself there beside the body of her now deceased mother. I think probably in 1972, those were quite rare. When I went to medical school in seventy two, the the practice we all fell into because this was what everybody did, was that when the patient was dying, the doctors and nurses would come in and we would sort of usher the family out under the theory that this would be too overwhelming for them.
+Art, I think that these probably now are just as common as near-death experiences, maybe even more so. The first one I heard was in 1972 from one of my own professors of medicine who said that her mother collapsed and had a cardiac arrest right in front of her, and she vigorously tried to resuscitate her mother, and her mother did pass away. But she said, from her experience, she, as her mother died, she actually got out of her own body, looked down, saw her own body standing beside her mother's now deceased body, trying to resuscitate it. To use her exact words, I was trying to get my bearings. She said, and looked around, saw her own mother again. To use her word, now in spirit form, there beside her, said her said her goodbyes to her mother. Saw her mother's spirit recede off into the distance toward this light. Saw relatives and friends. Some of them she recognized as friends of her mother's who had died. Others she didn't know, but she surmised they had been friends or relatives of her mother's who had died before she was even born, and saw them all after this reunion. Be sort of drawn back into this aperture, as she said, a bright light beaming from it. She said, as this aperture closed, it closed like the the lens of a camera does, spiraling down, and then she found herself there beside the body of her now deceased mother. I think probably in 1972, those were quite rare. When I went to medical school in seventy two, the the practice we all fell into because this was what everybody did, was that when the patient was dying, the doctors and nurses would come in and we would sort of usher the family out under the theory that this would be too overwhelming for them.
 
 [01:01:04] Art Bell:  
 Of course.
