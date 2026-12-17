@@ -141,7 +141,7 @@ Yes. Does anybody own space? Does anybody own the moon? Does anybody own Mars?
 That answer changes according to the geography that is the target. If you're talking about, you know, there are air rights over real estate, over land, and each country has a different. Each sovereign country can dictate more or less where its air rights stop, and that changes from country to country. And when you go talk about the moon and other celestial bodies, you encounter the '67 Moon Treaty, and which the United States is a part, and you know that's a piece of a treaty that has constrictions as to who can do what, and you know so then that's actually something that's in debate as to whether or not it's even valid, and it's quite a complex.
 
 [00:24:28] Art Bell:  
-What are the Bob? What are the basics of it? I mean, what does it say? What can we and can't we do? I don't need all the details, but I mean the big picture.
+What are the - Bob, what are the basics of it? I mean, what does it say? What can we and can't we do? I don't need all the details, but I mean the big picture.
 
 [00:24:38] Robert Bigelow:  
 Well, it was passed in '67. A lot of countries were not part of that, and so at that point in time, it was anticipating that there was a mad lunar rush, and so the treaty wound up dictating that it was to be used for the general good of mankind, and essentially you could put a base on the moon, you could operate it like McMurdo in the Antarctic, but you couldn't really, you could never use it for military purposes, which is a good thing. That's good. And you also would be if you were to put any kind of business enterprise affiliated with the moon, it would fail because it would be required that that enterprise be sort of a charitable kind of operation. It would be something that would be for the good of mankind, essentially. But the language really is vague, and so there's ambiguity as to what the private sector might be able to do versus the sovereign countries. And there's a lot of countries that never agreed to anything because they never signed the treaty.
@@ -291,7 +291,7 @@ Do you remember the moment in your life, Bob, when you decided to make this unbe
 Well, I made a commitment. I never knew exactly what direction it was going to take because it was so many years ago, and I just kind of had a general passion and feeling that, by God, I was going to get involved in some major way, and it happened just when I was a kid. And you know, I've told you that story. And sometimes when you're a young kid, you get something in your head because of some of a an event or a story that someone has told you about, and you never forget it. And it's lived with me all my life.
 
 [00:38:18] Art Bell:  
-Yeah, but as an adult, I guess for some years you've had reasonably the you know the financial structure to be able to do something like this. There must have been a moment, though, as an adult when you said, "All the hell with it, let's do it."
+Yeah, but as an adult, I guess for some years you've had reasonably the you know the financial structure to be able to do something like this. There must have been a moment, though, as an adult when you said, "Oh, the hell with it, let's do it."
 
 [00:38:35] Robert Bigelow:  
 Well, yeah, that actually occurred in about 1997. I felt that I was financially ready and that I had waited long enough, and that's when I started casting about looking for what the hell to do.
@@ -405,7 +405,7 @@ There was one more thing that I remember you said to me that really worried me d
 Oh yeah.
 
 [00:53:32] Art Bell:  
-Inherit space station.
+Inherit the space station.
 
 [00:53:34] Robert Bigelow:  
 Yeah.
@@ -1017,7 +1017,7 @@ Hear, hear. Did you find, or do you believe there to be any connection, Robert, 
 Oh gosh, yes. Oh yeah.
 
 [02:08:10] Art Bell:  
-Thought you might say that.
+I thought you might say that.
 
 [02:08:11] Robert Bigelow:  
 Oh gosh, yes.
