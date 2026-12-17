@@ -397,7 +397,7 @@ Yeah. Bye bye.
 [00:46:51] Art Bell:  
 Good night. I hate red eyes. I really hate red eyes. Angels with red eyes. I don't think so.
 
-[00:47:57] Ross Mitchell:  
+[00:47:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:49:03] Art Bell:  
@@ -694,7 +694,7 @@ Yeah, yeah. You know how some people hate snakes and some people are scared of s
 [01:11:34] Bumper montage (recording):  
 You are on the air on the international line. Where are you calling from, please? In Scotland. You are the first caller from Scotland. Where are you, please? I'm in Madrid, Spain. In Madrid, Spain. On the internet.
 
-[01:11:54] Ross Mitchell:  
+[01:11:54] Ross Mitchell (recording):  
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:12:52] Art Bell:  
@@ -1054,7 +1054,7 @@ John, oh, you read it, John. Hold on, stay right there. I'm Art Bell, and this i
 [01:35:16] Art Bell:  
 You've known Dan Aykroyd since Saturday Night Live, The Blues Brothers, and The House of Blues, but did you know he's got a deep interest in UFOs? You can read about Dan in the February issue of the After Dark newsletter. You'll find out about his interest in the NASA UFO cover up, and yes, there is evidence that UFO activity has been seen at NASA. Also, read about the future of nanotechnology, real life stories of levitation.
 
-[01:35:57] Ross Mitchell:  
+[01:35:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:36:50] Art Bell:  
@@ -1747,7 +1747,7 @@ Yeah, let's give it a try.
 [02:21:48] Art Bell:  
 All right, I know a lot of people would like to speak to you, so stay right where you are, John. Okay. Have a cup of coffee. Right. All right. John A. Keel, staying up very late with us, and believe me, he's been doing the rounds for the people who are releasing this movie. A lot of publicity, it's like all the time. So for him to spend this much time with us is really really something. Your opportunity to talk with John A. Keel coming up next. The World Trade Center burned for almost three months-a very, very long time-but not the longest burning fire in the U.S. Find out what blaze has burned a lot longer in the February issue of the After Dark newsletter. You can also read about evidence of UFO activity that's been covered up by NASA and how Dan Aykroyd got involved in the case. Plus, levitation, nanotechnology, and much, much more-it's all in the February issue of the After Dark newsletter. Call now 1-888-727-5505 for only $39.95. You'll get two free issues. 14 for the price of 12. That number to subscribe 1-888-727-5505 or log on to `artbell.com`. Hit the library link to the secure server.
 
-[02:23:57] Ross Mitchell:  
+[02:23:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:24:54] Art Bell:  
@@ -2122,7 +2122,7 @@ It would be frightening.
 [02:45:45] Art Bell:  
 That is the thought of nuclear war itself. Hold on, John. We'll be right back. John A. Keel is my guest. He's got a very good point there. The phoenix rising from the ashes would get about a foot off the ground and crash. I'm Art Bell.
 
-[02:47:26] Ross Mitchell:  
+[02:47:26] Ross Mitchell (recording):  
 Call at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:47:48] Art Bell:  
