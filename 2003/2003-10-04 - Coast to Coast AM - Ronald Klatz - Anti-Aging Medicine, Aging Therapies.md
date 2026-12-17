@@ -1449,25 +1449,25 @@ Yeah, that's that's quite right, Art. Art, could I do one thing with it? Can I h
 Ah, absolutely.
 
 [02:02:02] Ronald Klatz:  
-You know, my new book, the the *New Anti-Aging Revolution*.
+You know, my new book, *The New Anti-Aging Revolution*.
 
 [02:02:05] Art Bell:  
 Yes,
 
 [02:02:06] Ronald Klatz:  
-600 pages, and it's 24.95 at `Amazon.com`, and about 5.95 postage and handling, so it's about 31 bucks.
+600 pages, and it's $24.95 at `amazon.com`, and about $5.95 postage and handling, so it's about 31 bucks.
 
 [02:02:13] Art Bell:  
 Mm-hmm.
 
 [02:02:15] Ronald Klatz:  
-I really like you, and I love your listeners. They're the best. It's the best show I've ever done all these years. I'd like to make it available at special price if you'll let me.
+I really like you, and I love your listeners. They're the best. It's the best show I've ever done all these years. I'd like to make it available at a special price if you'll let me.
 
 [02:02:23] Art Bell:  
 I will always let someone do that.
 
 [02:02:25] Ronald Klatz:  
-Okay, seventeen ninety-five. How's that sound?
+Okay, $17.95. How's that sound?
 
 [02:02:28] Ronald Klatz:  
 And free shipping.
@@ -1482,25 +1482,25 @@ You save thirteen bucks.
 And how do you get this great buy?
 
 [02:02:33] Ronald Klatz:  
-Okay, you got to go to the academy. It has to be through the academy. So call Mildred at the American Academy of Anti-Aging Medicine in Chicago, and the number is seven seven three five two eight one thousand.
+Okay, you got to go to the academy. It has to be through the academy. So call Mildred at the American Academy of Anti-Aging Medicine in Chicago, and the number is 773-528-1000.
 
 [02:02:46] Art Bell:  
-Wait a minute. Let's get this. It's poor Mildred. All right, Mildred. One one lady, Mildred. What's the number?
+Wait a minute. Let's get this. It's poor Mildred. All right, Mildred. One lady, Mildred. What's the number?
 
 [02:02:53] Ronald Klatz:  
-Seven seven three.
+773.
 
 [02:02:55] Art Bell:  
 Yeah.
 
 [02:02:55] Ronald Klatz:  
-Five two eight one thousand.
+528-1000.
 
 [02:02:57] Art Bell:  
-Five two eight one thousand.
+528-1000?
 
 [02:02:58] Ronald Klatz:  
-Yep. And ask for Mildred. and tell her you know from Art Bell, and she'll send it to you for seventeen ninety five.
+Yep. And ask for Mildred and tell her, you know, from Art Bell, and she'll send it to you for $17.95.
 
 [02:03:05] Art Bell:  
 Mildred, who actually is four hundred and four years old,
@@ -1512,7 +1512,7 @@ She's up there actually,
 But she's great. I'm kidding. I'm kidding, of course.
 
 [02:03:11] Ronald Klatz:  
-Or you can send an email, and we'll contact you to books to books at worldhealth dot net, and send your email address, and someone will contact you and ship you out a book. And I'll tell you what, Art, if they mention your name,
+Or you can send an email, and we'll contact you to books, to `books@worldhealth.net`, and send your email address, and someone will contact you and ship you out a book. And I'll tell you what, Art, if they mention your name,
 
 [02:03:27] Art Bell:  
 Yes,
@@ -1527,10 +1527,10 @@ Really?
 Yes, I will.
 
 [02:03:31] Art Bell:  
-This is a big book. Okay, anti aging revolution. What? Give me a just a fingernail sketch of what I'll learn from this book.
+This is a big book. Okay, *Anti-Aging Revolution*. What? Give me a just a fingernail sketch of what I'll learn from this book.
 
 [02:03:42] Ronald Klatz:  
-Well, the anti aging revolution, you know, is the compilation of the latest information from the 12,000 members of the American Academy of Anti-Aging Medicine. So we talk about what are the what causes aging and how to interrupt it and how to form how to put together your own anti-aging medicine program. We talk about nutrients, exercise, diet. We also talk about drug therapies. We talk about how to find a doctor. We give the relevant websites that are out there, and this new book has a free interactive web program included, so you can use the book and you can have constant updates from the internet with this book. So it's really a fantastic fantastic deal, and it's over 600 pages. and if anyone doesn't like it, I'll give them their money back. You know, I have had I've sold over a million and a half books in my years. I have over thirty two books in print, and I made this offer with all my books. You know how many books I've gotten returned?
+Well, *The Anti-Aging Revolution*, you know, is the compilation of the latest information from the 12,000 members of the American Academy of Anti-Aging Medicine. So we talk about what are the what causes aging and how to interrupt it and how to form how to put together your own anti-aging medicine program. We talk about nutrients, exercise, diet. We also talk about drug therapies. We talk about how to find a doctor. We give the relevant websites that are out there, and this new book has a free interactive web program included, so you can use the book and you can have constant updates from the internet with this book. So it's really a fantastic fantastic deal, and it's over 600 pages. And if anyone doesn't like it, I'll give them their money back. You know, I have had I've sold over a million and a half books in my years. I have over 32 books in print, and I made this offer with all my books. You know how many books I've gotten returned?
 
 [02:04:42] Art Bell:  
 Oh no,
@@ -1539,10 +1539,10 @@ Oh no,
 Less than ten.
 
 [02:04:44] Art Bell:  
-That's pretty good. All right, it's Mildred, folks, at area code seven seven three five two eight one thousand seven seven three five two eight one thousand. Now,
+That's pretty good. All right, it's Mildred, folks, at area code 773-528-1000. 773-528-1000. Now,
 
 [02:04:54] Ronald Klatz:  
-A couple of things from WorldHealth dot net.
+A couple of things from `worldhealth.net`.
 
 [02:04:56] Art Bell:  
 All right, and a couple of things from your book. One, how big a factor in the process of aging is stress? I mean, we're we're all we all have stress, right, to some degree or another. But some people stress out like crazy. Other people just like nothing bothers.
@@ -2046,7 +2046,7 @@ Ronald
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:32:12] Art Bell:  
-Moving through the nighttime, talking about arresting, turning back the hands of time, not aging. Doctor Ronald Klatz is my guest. His book is *The New Anti-Aging Revolution*, or *Stopping the Clock*. And he's got quite a deal on it-an autographed copy for you. This is a big book, by the way. And all you have to do is call Mildred. We'll call her Busy Mildred. And that number is area code seven seven three five two eight one thousand. That's seven seven three five two eight one thousand. We'll get right back to Doctor Klatz. Well, believe it or not, I'm getting a lot like Harry in Claymont, Delaware, for example, wherever that is. Harry says, " Hey, Art, please understand me when I say I want to die. I would not even perceive living forever. I can't. I want to be part of all the energy that makes us what we are. You know, not a pawn, an equation of who we will be. So, I mean, there's a lot of people like that, doctor, and not to you know put them down in any way or anything else. I mean, a lot of people.
+Moving through the nighttime, talking about arresting, turning back the hands of time, not aging. Doctor Ronald Klatz is my guest. His book is *The New Anti-Aging Revolution*, or *Stopping the Clock*. And he's got quite a deal on it, an autographed copy for you. This is a big book, by the way. And all you have to do is call Mildred. We'll call her Busy Mildred. And that number is area code 773-528-1000. That's 773-528-1000. We'll get right back to Doctor Klatz. Well, believe it or not, I'm getting a lot like Harry in Claymont, Delaware, for example, wherever that is. Harry says, "Hey, Art, please understand me when I say I want to die. I would not even perceive living forever. I can't. I want to be part of all the energy that makes us what we are. You know, not a pawn, an equation of who we will be." So, I mean, there's a lot of people like that, doctor, and not to you know put them down in any way or anything else. I mean, a lot of people.
 
 [02:33:30] Ronald Klatz:  
 Maybe the argument shouldn't be about living forever. I really don't think we we. It may not be desirable to live forever. You know, it may not be desirable to live more than 300 years.
@@ -2390,7 +2390,7 @@ No, it's not. Human growth hormone. The research was done on injectable forms of
 Huh.
 
 [02:49:24] Ronald Klatz:  
-However, there are products out there that are growth hormone stimulators, secretagogues, and these are amino acids that work very well in young athletes, and millions of young athletes have taken these amino acids to boost their athletic performance, and it does so in part by stimulating the production of growth hormone or augmenting the natural production of growth hormone. And these things do work. Now they only work up to a certain age, about fifty, fifty-five, depends on the individual, and then you start to lose the ability to release growth hormone. Period. And the only thing that's going to work for you at that point is the injectable form. There are spray products on the market, but they are pretty much without science. They don't really; they are not really growth hormone. There's more marketing than anything else. You have to be buyer beware. Caveat emptor when it comes to anti-aging because it's such a powerful term. Marketeers glom onto anti-aging and they create a real problem for us, the scientists and the physicians in anti-aging medicine. So if you're trying to get hard answers, we address many of these issues with regard to consumer protection at `WorldHealth.net`.
+However, there are products out there that are growth hormone stimulators, secretagogues, and these are amino acids that work very well in young athletes, and millions of young athletes have taken these amino acids to boost their athletic performance, and it does so in part by stimulating the production of growth hormone or augmenting the natural production of growth hormone. And these things do work. Now they only work up to a certain age, about fifty, fifty-five, depends on the individual, and then you start to lose the ability to release growth hormone. Period. And the only thing that's going to work for you at that point is the injectable form. There are spray products on the market, but they are pretty much without science. They don't really; they are not really growth hormone. There's more marketing than anything else. You have to be buyer beware. Caveat emptor when it comes to anti-aging because it's such a powerful term. Marketeers glom onto anti-aging and they create a real problem for us, the scientists and the physicians in anti-aging medicine. So if you're trying to get hard answers, we address many of these issues with regard to consumer protection at `worldhealth.net`.
 
 [02:50:36] Art Bell:  
 Well, I mean, forever there's been Doctor Hook's magic elixir, right? The magic potion
@@ -2408,7 +2408,7 @@ It's hard for people to take it seriously when there's these scam artists out th
 I
 
 [02:50:56] Ronald Klatz:  
-Ask. Anti-aging science is absolutely for real. Clinical medicine is absolutely for real. There are a lot of products out there that just don't live up to the hype. And so again, go to `WorldHealth.net`. We list a lot of consumer information on there.
+Ask. Anti-aging science is absolutely for real. Clinical medicine is absolutely for real. There are a lot of products out there that just don't live up to the hype. And so again, go to `worldhealth.net`. We list a lot of consumer information on there.
 
 [02:51:09] Art Bell:  
 Well, as a guest though, you lived up to the hype. Hey, bless your heart for being here.
