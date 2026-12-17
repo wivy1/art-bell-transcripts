@@ -692,7 +692,7 @@ Well, he was just calling us a name.
 Sticks and stones, huh? And headstones. All right, track number 7. What have we got here?
 
 [00:47:52] Brendan Cook:  
-Well, this voice, this is kind of an interesting one. It we record this in a bookstore here called the Thought Continuum, and it's a lady's voice saying, "Is anybody here?" But what's interesting is if you were to go onto our website and download this,
+Well, this voice, this is kind of an interesting one. It... we record this in a bookstore here called the Thought Continuum, and it's a lady's voice saying, "Is anybody here?" But what's interesting is if you were to go onto our website and download this,
 
 [00:48:11] Art Bell:  
 Yes,
@@ -1091,9 +1091,9 @@ You really are making a very good point. The strength of the personalities comin
 This one is really interesting because it's one that's directed right towards what we're talking about. Barbara had recorded a voice, and we were all sitting around her. She was playing this voice for us, and we were trying to figure out what this voice said. And this man's voice comes in, and he says, "It says Arthur."
 
 [01:08:40] Art Bell:  
-Oh, it says Arthur. Uh-huh. No, you threw this one in for me, didn't you?
+Oh, it says Arthur? Uh-huh. No, you threw this one in for me, didn't you?
 
-[01:08:48] Brendan Cook:  
+[01:08:48] Barbara McBeath:  
 We thought you'd appreciate this.
 
 [01:08:49] Art Bell:  
@@ -1484,7 +1484,7 @@ I don't know.
 All right. Well, anyway, listen. I've got a question from a listener, Gary in Hopkinsville, Kentucky. Says hi, Art. I've been listening to most of the show this morning, and I'm curious as to what type of recording equipment they use if they are willing to say great show, creepy stuff. So, do you use different types of recording equipment, or specifically what do you use? Obviously, people are going to want to try this at home.
 
 [01:26:50] Brendan Cook:  
-Oh yeah, and you know we encourage people to try this. I mean, that's our goal in doing this is to get people to research this more than what we'll ever be able to do. We use, like I said before, we do use microcassette recorders just because they're easier to handle. They're portable. We ask that you use an external mic just to cut down background noise and the motor noise and such. The microcassette recorders we use are the TPM 920 Aiwa recorders. I mean, they come in really clear. They're really good for doing this kind of stuff.
+Oh yeah, and you know we encourage people to try this. I mean, that's our goal in doing this is to get people to research this more than what we'll ever be able to do. We use, like I said before, we do use microcassette recorders just because they're easier to handle. They're portable. We ask that you use an external mic just to cut down background noise and the motor noise and such. The microcassette recorders we use are the TP-M920 Aiwa recorders. I mean, they come in really clear. They're really good for doing this kind of stuff.
 
 [01:27:28] Barbara McBeath:  
 Plus, they have a counter so that we know exactly where the voice is on the tape.
