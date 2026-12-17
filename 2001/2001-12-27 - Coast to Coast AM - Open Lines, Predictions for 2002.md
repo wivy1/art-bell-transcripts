@@ -2689,16 +2689,22 @@ That's a very serious prediction.
 And you know, that's not to say there won't be the privately owned you know single aircraft pilots out there that are going to be out scabbing flights here and there. I mean, you know that the possibility for that main.
 
 [02:41:30] Art Bell:  
-I know, I know, but to imagine, I think I've got to thank you. To imagine that the U.S. would be reduced to one single carrier that would basically be a government carrier, government controlled to the degree that it would be government, like El Al. Sure, hope not. Now I would miss that a lot about America, wouldn't you? Booking flights, going online, booking flights, and seeing the competition out there between the airlines. Can you imagine what a plane ticket would cost if only one airline existed? Can you imagine? That man can. First-time caller line, you are on the air. Hello. Hello.
+I know, I know, but to imagine, I think I've got to thank you. To imagine that the U.S. would be reduced to one single carrier that would basically be a government carrier, government controlled to the degree that it would be government, like El Al. Sure, hope not. Now I would miss that a lot about America, wouldn't you? Booking flights, going online, booking flights, and seeing the competition out there between the airlines. Can you imagine what a plane ticket would cost if only one airline existed? Can you imagine? That man can. First-time caller line, you are on the air.
+
+[02:42:18] Caller 40 (Northbound Bob):  
+Hello.
+
+[02:42:19] Art Bell:  
+Hello.
 
 [02:42:21] Caller 40 (Northbound Bob):  
 Hey, you got Northbound Bob here.
 
 [02:42:23] Art Bell:  
-Northbound Bob, from where, Bob? Are you northbound?
+Northbound Bob. From where, Bob, are you northbound?
 
 [02:42:27] Caller 40 (Northbound Bob):  
-I'm northbound at California.
+I'm northbound in California.
 
 [02:42:29] Art Bell:  
 Okay.
