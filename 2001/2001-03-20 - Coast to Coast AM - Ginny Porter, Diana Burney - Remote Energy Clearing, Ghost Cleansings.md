@@ -5,7 +5,7 @@
 **Topics:** Remote Energy Clearing, Ghost Cleansings  
 
 [00:00:00] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning wherever you may be across this great land of ours and beyond. Actually, from the island of Guam in the West, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the old internet, this is Coast to Coast AM, and I'm Art Bell, and I'd like to welcome KMLB in Monroe, Louisiana, a place where I once lived for a short time. As a matter of fact, 1440 on the dial there, big signal, and so welcome KMLB, Monroe, Louisiana. Listen, I've got a lot to say about power tonight. We'll get to that in a minute. First, I want to try to be in a good mood, and you've got to see my webcam photo tonight. A doctor with a sense of humor. That's what we've got, Doctor Lorraine Day. Remember, I wonder how many of you heard the show I did with Doctor Day. We were talking about vegetables, and I was saying that the lima bean is the most useless piece of vegetable that a human being could ever consider consuming. It is foul in every regard. In any regard, I mean, you look at a lima bean; it looks bad. The texture of a lima bean is enough to cause a person to choke. The taste of a lima bean is definitely enough to cause a human to choke. I've always hated lima beans. I told Doctor Day when I was young, we had a rule in our house: you eat everything on your plate, or you don't get dessert. That was a big rule. And I love the dessert, so I always I swallowed my lima beans whole, one at a time, like pills, green pills. Put a lima bean in there. Drink a little milk. Swallow it whole. Till you finally get to your dessert. Well, Doctor Day sent me a box of chocolate covered lima beans, in a special box. Chocolate covered lima beans with a taste that is simply out of this world. She made a special box for him. And if there's anything that I think would be, unless it totally erased the texture, feel, touch, and taste of a lima bean, there is no amount of chocolate that could cause me to eat a lima bean. And she writes that she doesn't approve of the chocolate, but if that'll get me to eat lima beans, fine. Well, it won't. But I did take a picture of the box of chocolate-covered lima beans. Good Lord. We took a picture with the special box she sent me. Thank you, Doctor Day. Well, all right, here we go. Lead story this hour: an unseasonably warm first day of spring led to a second straight day of rolling blackouts across the entire length of the state in California Tuesday. Well, Californians fear could be a preview of this summer. Oh, you bet. The electricity went out in a half million homes and businesses from San Diego to the Oregon state line. Air conditioners and refrigerators stopped humming. Trust blinked out, went dark, along with computer screens. All this began at about 9:30 in the morning, lasting up to 90 minutes in any given neighborhood, and continued until about 2 p.m. The keepers of the state's power grid ordered the blackouts after electricity reserves dwindled to almost nothing. Now, this country is run by idiots. And I and after the program last night, I guess some people misinterpreted what I said. I don't mean the press, the current idiots only. The last administration, the Clinton administration, as far as power policy is concerned, they were idiots. In fact, every administration going back to well, you've got to give Carter brownie points. He tried with respect to energy, but he was the only one. The Clinton administration did a big eight years of big fat zero, nothing, nothing. Why are we not moving to alternative power? Do you realize, just in California, for example, to alleviate the present situation, I say again, the present situation. You're dealing in a few percentage points up near saturation of the grid in California. To alleviate the current situation would not take that much solar, wind. We look at any of them: solar, wind, geothermal. California has those resources. Oh, now wait a minute, they've got a coast, so they've got all that ocean energy they could be using. My point is, whether it's solar, wind, or any of the other methods of generation, the green methods of generation, we're not doing them, and it's not just California; it's everywhere else as well. New York City, you know, a lot of people are wanting New York City to put an emergency plan, power plan, into place before summertime gets here. I mean, this is hey, listen, this is just the beginning of spring, folks. It's only just warming up. It's not hot yet. Just wait till it really gets hot. Sacramento, it can get just like it is here in the desert. You know, way up there, and everybody's going to turn on air conditioning, and those compressors are going to go thumpety thump, and your power grid is going to go. That's what's going to happen. But I want to strongly make the point that, as far as I'm concerned, save the Carter administration, which tried every administration, every damn administration that we've had in office, bar none, has roundly ignored alternative power to the point where, in my opinion, if they weren't politicians, they'd be criminally negligent. Criminal negligence. That's what it would be if they weren't be if they weren't what they are, immune from that sort of thing. They're absolutely clueless. It's a word I used last night. I'll use again tonight. It's insanity. We have. This is not future shock. This is not something that we could be doing in the future if the technology evolves properly. All of this technology is available now, and I'm not talking about any free energy trip. Maybe one day there will be free energy, but that day isn't today. Everything costs something, and solar still costs quite a bit of money, no doubt about it. As I pointed out to you last night, I've got enough solar and wind power here to run my house. That's very expensive to do, but if people just did a little bit, if they used the newer bulbs, for example, in their house instead of this, do you know that, for example, there's a bulb sold by Philips and other people sell it, and it uses 20 percent, 20 percent of the energy. Take for example a 60 watt bulb. It produces 60 watts of light, just like any 60 watt bulb. But it uses 20 percent of the power. Now, if people in California were using those instead of what they're using, wouldn't have a problem now. Think about it. If few percent of you out there had solar power, and you were feeding the grid with what you weren't using, wouldn't have a problem out there. Wind power very attractive in some areas. Ocean power, thermal power. But I think I would center my attention right now on solar power because it's there. You can go buy it right now, and it works. And these people are absolutely clueless. I mean, what do we see? I picked on the Bush administration because they're the ones responding to the headlines right now. And what do they respond with? I see pictures of trucks with coal piled high. I see wishes and hopes and recommendations to drill for more oil in ANWR and elsewhere. Well, in the short term, you can bet we're going to have to do that. Absolute insanity to begin to do that and not say one word about the future because, you know, this stuff isn't going to be around that long. The oil's going to be gone. Eventually, and not very far down the line, the coal, the clean coal, is going to be gone, and we'll have to use dirtier and dirtier coal. So they need to get off their duffs. They really need to get off their duffs. And begin to get a clue. So for those who said I was a communist pinko tree hugger, fine, fine, but I wanted to be sure you understood that, as far as I'm concerned, it in all of this applies to every administration I can think of for all my life, including the present one. With the exception of Jimmy Carter, who sort of tried in that category and didn't get very much done. And I think when Reagan got in office, he had whatever Carter had put in the White House torn down. Good green symbol, huh? And Ronald Reagan was one of my favorite presidents, to be sure. But in terms of alternative energy and looking to the future, I mean that's what our leaders are supposed to do, right? They're supposed to look into the future and they're supposed to begin planning for it today. That's what leadership means. Can you imagine working for a company that has around 500 employees and posts the following statistics? 29 have been accused of spousal abuse. Of that 500, seven have been arrested for fraud, 19 accused of writing bad checks, 117 have directly or indirectly bankrupted at least two businesses, three have done time for assault, 71 cannot get credit cards due to bad credit, 14 have been arrested for drug-related charges, eight have been arrested for shoplifting, 21 currently defendants in lawsuits, 84 have been arrested for drunk driving in the last year, can you guess what organization that would be? It's the 525 members of the U.S. Congress, the same people who are helping you out with the energy crisis right now. And again, here's another one, typical, right? This one a little less strident. Mister Bell, last night you castigated the current president for not providing leadership on alternative fuels. Did the previous administration provide such leadership? Hell no. Hell no. Of course they didn't. So in case you were thinking that I was lambasting only the Bush administration, wrong. They're all guilty. It's just that the Bush administration is the current guilty one. Carter didn't do damn not Carter, but Clinton didn't do a damn thing for eight years. Not for eight years. We sat on our duff. So why should we be surprised now? California has power problems, big power problems. What about the rest of the country? We might begin to have them too. This has been building for a long time, and still we do nothing. Still we do absolutely nothing. Enjoy the blackness, son. And I have got such a good ghost story here. I may dig it out. This is such a good ghost story. We've got a couple of guests coming next hour, and we'll see what they have to say. Ginny Porter and Diana Burney. And you know, they wrote to me. They wrote a pretty interesting letter to me, and that's why they're on. They said, as predicted by Gordon Michael Scallion in his newsletter issue 37, October of '94. That's some time ago now. He stated that astral entities would be on the increase and would be creating great psychic disturbances. Our work confirms this prediction as truth. What during the past 18 months we have noticed an almost exponential increase in entities with our clients and these people who cleanse these sorts of things. But they say that we are going through what Gordon Michael Scallion predicted would occur: an exponential increase in entities, things creating great psychic disturbances. It almost goes back to a show we did the other day about evil and that sort of thing. So we'll see what these guys have to say. I think they're in Florida. Let me see, Jacksonville, Florida. Yes. All right, let us take a few phone calls, shall we? Wildcard line, you're on the air. Good morning.
+From the high desert and the great American Southwest, I bid you all good evening or good morning wherever you may be across this great land of ours and beyond. Actually, from the island of Guam, the Rock, in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the old internet, this is Coast to Coast AM, and I'm Art Bell, and I'd like to welcome KMLB in Monroe, Louisiana, a place where I once lived for a short time. As a matter of fact, 1440 on the dial there, big signal, and so welcome KMLB, Monroe, Louisiana. Listen, I've got a lot to say about power tonight. We'll get to that in a minute. First, I want to try to be in a good mood, and you've got to see my webcam photo tonight. A doctor with a sense of humor. That's what we've got, Doctor Lorraine Day. Remember, I wonder how many of you heard the show I did with Doctor Day. We were talking about vegetables, and I was saying that the lima bean is the most useless piece of vegetable that a human being could ever consider consuming. It is foul in every regard. In any regard, I mean, you look at a lima bean; it looks bad. The texture of a lima bean is enough to cause a person to choke. The taste of a lima bean is definitely enough to cause a human to choke. I've always hated lima beans. I told Doctor Day when I was young, we had a rule in our house: you eat everything on your plate, or you don't get dessert. That was a big rule. And I love the dessert, so I always I swallowed my lima beans whole, one at a time, like pills, green pills. Put a lima bean in there. Drink a little milk. Swallow it whole. Till you finally get to your dessert. Well, Doctor Day sent me a box of chocolate covered lima beans, in a special box. Chocolate covered lima beans with a taste that is simply out of this world. She made a special box for him. And if there's anything that I think would be, unless it totally erased the texture, feel, touch, and taste of a lima bean, there is no amount of chocolate that could cause me to eat a lima bean. And she writes that she doesn't approve of the chocolate, but if that'll get me to eat lima beans, fine. Well, it won't. But I did take a picture of the box of chocolate-covered lima beans. Good Lord. We took a picture with the special box she sent me. Thank you, Doctor Day. Well, all right, here we go. Lead story this hour: an unseasonably warm first day of spring led to a second straight day of rolling blackouts across the entire length of the state in California Tuesday. Well, Californians fear could be a preview of this summer. Oh, you bet. The electricity went out in a half million homes and businesses from San Diego to the Oregon state line. Air conditioners and refrigerators stopped humming. Traffic lights blinked out, went dark, along with computer screens. All this began at about 9:30 in the morning, lasting up to 90 minutes in any given neighborhood, and continued until about 2 p.m. The keepers of the state's power grid ordered the blackouts after electricity reserves dwindled to almost nothing. Now, this country is run by idiots. And I and after the program last night, I guess some people misinterpreted what I said. I don't mean the present, the current idiots only. The last administration, the Clinton administration, as far as power policy is concerned, they were idiots. In fact, every administration going back to well, you've got to give Carter brownie points. He tried with respect to energy, but he was the only one. The Clinton administration did a big eight years of big fat zero, nothing, nothing. Why are we not moving to alternative power? Do you realize, just in California, for example, to alleviate the present situation, I say again, the present situation. You're dealing in a few percentage points up near saturation of the grid in California. To alleviate the current situation would not take that much solar, wind. We look at any of them: solar, wind, geothermal. California has those resources. Oh, now wait a minute, they've got a coast, so they've got all that ocean energy they could be using. My point is, whether it's solar, wind, or any of the other methods of generation, the green methods of generation, we're not doing them, and it's not just California; it's everywhere else as well. New York City, you know, a lot of people are wanting New York City to put an emergency plan, power plan, into place before summertime gets here. I mean, this is hey, listen, this is just the beginning of spring, folks. It's only just warming up. It's not hot yet. Just wait till it really gets hot. Sacramento, it can get just like it is here in the desert. You know, way up there, and everybody's going to turn on air conditioning, and those compressors are going to go thumpety thump, and your power grid is going to go. That's what's going to happen. But I want to strongly make the point that, as far as I'm concerned, save the Carter administration, which tried every administration, every damn administration that we've had in office, bar none, has roundly ignored alternative power to the point where, in my opinion, if they weren't politicians, they'd be criminally negligent. Criminal negligence. That's what it would be if they weren't what they are, immune from that sort of thing. They're absolutely clueless. It's a word I used last night. I'll use again tonight. It's insanity. We have. This is not future shock. This is not something that we could be doing in the future if the technology evolves properly. All of this technology is available now, and I'm not talking about any free energy trip. Maybe one day there will be free energy, but that day isn't today. Everything costs something, and solar still costs quite a bit of money, no doubt about it. As I pointed out to you last night, I've got enough solar and wind power here to run my house. That's very expensive to do, but if people just did a little bit, if they used the newer bulbs, for example, in their house instead of this, do you know that, for example, there's a bulb sold by Philips and other people sell it, and it uses 20%, 20% of the energy. Take for example a 60-watt bulb. It produces 60 watts of light, just like any 60-watt bulb. But it uses 20% of the power. Now, if people in California were using those instead of what they're using, wouldn't have a problem now. Think about it. If few percent of you out there had solar power, and you were feeding the grid with what you weren't using, wouldn't have a problem out there. Wind power very attractive in some areas. Ocean power, thermal power. But I think I would center my attention right now on solar power because it's there. You can go buy it right now, and it works. And these people are absolutely clueless. I mean, what do we see? I picked on the Bush administration because they're the ones responding to the headlines right now. And what do they respond with? I see pictures of trucks with coal piled high. I see wishes and hopes and recommendations to drill for more oil in ANWR and elsewhere. Well, in the short term, you can bet we're going to have to do that. Absolute insanity to begin to do that and not say one word about the future because, you know, this stuff isn't going to be around that long. The oil's going to be gone. Eventually, and not very far down the line, the coal, the clean coal, is going to be gone, and we'll have to use dirtier and dirtier coal. So they need to get off their duffs. They really need to get off their duffs. And begin to get a clue. So for those who said I was a communist pinko tree hugger, fine, fine, but I wanted to be sure you understood that, as far as I'm concerned, it in all of this applies to every administration I can think of for all my life, including the present one. With the exception of Jimmy Carter, who sort of tried in that category and didn't get very much done. And I think when Reagan got in office, he had whatever Carter had put in the White House torn down. Good green symbol, huh? And Ronald Reagan was one of my favorite presidents, to be sure. But in terms of alternative energy and looking to the future, I mean that's what our leaders are supposed to do, right? They're supposed to look into the future and they're supposed to begin planning for it today. That's what leadership means. Can you imagine working for a company that has around 500 employees and posts the following statistics? 29 have been accused of spousal abuse. Of that 500, seven have been arrested for fraud, 19 accused of writing bad checks, 117 have directly or indirectly bankrupted at least two businesses, three have done time for assault, 71 cannot get credit cards due to bad credit, 14 have been arrested for drug-related charges, eight have been arrested for shoplifting, 21 currently defendants in lawsuits, 84 have been arrested for drunk driving in the last year, can you guess what organization that would be? It's the 525 members of the U.S. Congress, the same people who are helping you out with the energy crisis right now. And again, here's another one, typical, right? This one a little less strident. Mister Bell, last night you castigated the current president for not providing leadership on alternative fuels. Did the previous administration provide such leadership? Hell no. Hell no. Of course they didn't. So in case you were thinking that I was lambasting only the Bush administration, wrong. They're all guilty. It's just that the Bush administration is the current guilty one. Carter didn't do damn not Carter, but Clinton didn't do a damn thing for eight years. Not for eight years. We sat on our duff. So why should we be surprised now? California has power problems, big power problems. What about the rest of the country? We might begin to have them too. This has been building for a long time, and still we do nothing. Still we do absolutely nothing. Enjoy the blackness, son. And I have got such a good ghost story here. I may dig it out. This is such a good ghost story. We've got a couple of guests coming next hour, and we'll see what they have to say. Ginny Porter and Diana Burney. And you know, they wrote to me. They wrote a pretty interesting letter to me, and that's why they're on. They said, as predicted by Gordon Michael Scallion in his newsletter issue 37, October of '94. That's some time ago now. He stated that astral entities would be on the increase and would be creating great psychic disturbances. Our work confirms this prediction as truth. What during the past 18 months we have noticed an almost exponential increase in entities with our clients and these people who cleanse these sorts of things. But they say that we are going through what Gordon Michael Scallion predicted would occur: an exponential increase in entities, things creating great psychic disturbances. It almost goes back to a show we did the other day about evil and that sort of thing. So we'll see what these gals have to say. I think they're in Florida. Let me see, Jacksonville, Florida. Yes. All right, let us take a few phone calls, shall we? Wildcard line, you're on the air. Good morning.
 
 [00:14:59] Caller 1:  
 Hey, Art, how you doing?
@@ -113,7 +113,7 @@ Well, no, not at this time of night.
 No, my highest bill's only been $20.
 
 [00:18:02] Art Bell:  
-Twenty dollars. Twenty dollars. What do you use? Just an electric toothbrush?
+$20. $20. What do you use? Just an electric toothbrush?
 
 [00:18:07] Caller 3:  
 No, just one light.
@@ -137,10 +137,10 @@ Uh huh.
 And a radio. No, anyway. I was listening to you last night. Didn't I thought I read somewhere?
 
 [00:18:27] Art Bell:  
-I bet the electric guys who come to read your meter look at that thing and they go. What's wrong? $20? That can't be. Nobody gets.
+I bet the electric guys who come to read your meter look at that thing and they go. What's wrong? $20? That can't be. Nobody gets a $20-
 
 [00:18:35] Caller 3:  
-I know less than a thermogas too.
+I know less than a therm of gas too.
 
 [00:18:37] Art Bell:  
 Nobody gets a $20 power bill.
@@ -203,10 +203,10 @@ That's the plan.
 More global warming. That's the plan. All right, all right. Take care.
 
 [00:20:01] Art Bell:  
-Yeah, we all better take care. There is a great plan for you. Of more oil, and I forget the percentage of that we are now dependent to. On the Middle East for oil, but it's way, way up there. If you think we were dependent in the '60s, man, you ought to take a look at what the president. 60 percent, maybe a little bit better than that, something like that. We're really dependent. And if they get angry, they can cut us off, and we'll be sleeping in another bed.
+Yeah, we all better take care. There is a great plan for you. More oil, and I forget the percentage of that we are now dependent on the Middle East for oil, but it's way, way up there. If you think we were dependent in the '60s, man, you ought to take a look at what the percentage- 60%, maybe a little bit better than that, something like that. We're really dependent. And if they get angry, they can cut us off, and we'll be sleeping in another bed.
 
 [00:21:48] Ross Mitchell:  
-Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at one seven seven five seven two seven twelve twenty. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:22] Art Bell:  
 Ah, good morning. How are you? Somebody eternally asking in the fast blast, "Do I ever read these things?" Yes, I do all the time. Chris in Eugene, Oregon asks, "Art, would you rather eat chocolate covered bugs or your beans?" I think that chocolate covered bugs, depending on the you'd have to specify the bugs and lima beans are right on up there near coin toss. All right, back to it. And one more thing about the damn blackouts in California and soon probably elsewhere. You know, I don't really care whether it's the power companies that are doing this, whether it's poor planning that did it, whether there's just not enough energy, whether this plant or that plant is offline, whatever it is, the fact of the matter is that at the margins, right now, soon, if anybody was doing it, if anybody was talking about it, we could be having enough solar and wind power and other alternative measures to stop it. Whatever is causing it, let's not even have that argument. Who cares? It's happening. So we could make the difference at the margins. No, we couldn't put up enough solar and wind to power the state of California, and we couldn't do that for quite a while. That would be quite a significant project, if not presently impossible. But to do it at the margins to prevent what's going on right now, you bet your bippy, we could do it. All it takes is the will. We had a president stand up and say, "Let's go to the moon," and we went. Surely we can keep the power on in California. Keep lights on in California, if we want to. East of the Rockies, you're on the air. Hello.
@@ -233,13 +233,13 @@ That's good.
 That saves a lot. Yeah. If people realize when they're out working all through the day, they don't have to have their water heater on. So we turn it off during the day because we don't use it.
 
 [00:26:11] Art Bell:  
-That's also true. So
+That's also true. So-
 
 [00:26:11] Caller 4:  
 And that saves an awful lot of power.
 
 [00:26:15] Art Bell:  
-There is a slight trade off. In other words, when you have your water heater off, then when you do turn it on, however electrically or with gas, you heat your water. It's got to take it from cold all the way back up to whatever temperature you normally have it at. So
+There is a slight trade off. In other words, when you have your water heater off, then when you do turn it on, however electrically or with gas, you heat your water. It's got to take it from cold all the way back up to whatever temperature you normally have it at. So-
 
 [00:26:29] Caller 4:  
 Well, I still save a lot in my electric bill.
@@ -266,7 +266,7 @@ I just wanted you to know that a long time ago, I heard a really wonderful speak
 Yes.
 
 [00:27:30] Caller 5 (Ricky):  
-He was talking about the fact that we actually do not have a shortage of oil at all. He's a man of some notoriety. Who it would be wonderful if you had him on the show. And
+He was talking about the fact that we actually do not have a shortage of oil at all. He's a man of some notoriety. Who it would be wonderful if you had him on the show. And-
 
 [00:27:43] Art Bell:  
 Dear lady, at present rates of consumption, in probably 35 years, all the oil in the world is going to be effectively gone.
@@ -311,7 +311,7 @@ In other words, last night I reserved my comments for what we're doing right now
 Well, and plus, they well-they probably have oil money on their mind. But then you have to think, as far as the economy and everything, what about all the businesses that would be losing business and money and time if the power went out?
 
 [00:31:02] Art Bell:  
-You know, the power failure yesterday was right through a very important part of California, where they do a lot of chip work, where there are computers everywhere, Silicon Valley, and that's where the power went out. Do you have any idea what it does to a company in manufacturing to have the power suddenly just go out? It will eventually. Actually, it'll drive them out of the state eventually, and California will begin to lose yet more businesses. So
+You know, the power failure yesterday was right through a very important part of California, where they do a lot of chip work, where there are computers everywhere, Silicon Valley, and that's where the power went out. Do you have any idea what it does to a company in manufacturing to have the power suddenly just go out? It will eventually. Actually, it'll drive them out of the state eventually, and California will begin to lose yet more businesses. So-
 
 [00:31:35] Caller 6:  
 Exactly. Well, can I ask you one question? Yeah. When you say that it's really expensive, and I know the previous caller gave the estimate of how much it would have cost her to power her house. Yep. Is that just an initial like setup, like cost that it's that's expensive?
@@ -320,7 +320,7 @@ Exactly. Well, can I ask you one question? Yeah. When you say that it's really e
 Oh yes, yes, yes, yes. That's exactly what it is.
 
 [00:31:53] Caller 6:  
-And then once you get past that, then it's
+And then once you get past that, then it's-
 
 [00:31:55] Art Bell:  
 Well, obviously it's amortized over years, and eventually, because it's still there generating power, green power.
@@ -356,7 +356,7 @@ Hi. I have a headline for the year 2051 for you.
 All right.
 
 [00:32:26] Caller 7 (Dave):  
-Okay. Last human laid off. Dow rockets to ninety thousand.
+Okay. Last human laid off. Dow rockets to 90,000.
 
 [00:32:33] Art Bell:  
 Yeah. By then, I guess the machines will have taken over, huh? Entirely.
@@ -524,10 +524,10 @@ No, no, you're pretty clear actually.
 You're not. You sound like you're underwater. Anyway, go ahead.
 
 [00:37:14] Caller 10 (James):  
-I apologize. So, who is your alter ego there in New York that you bumped his show an hour and he was looking to? I'm talking about
+I apologize. So, who is your alter ego there in New York that you bumped his show an hour and he was looking to cure us all?
 
 [00:37:25] Art Bell:  
-Curtis, right?
+I'm talking about Curtis, right?
 
 [00:37:26] Caller 10 (James):  
 Yeah, yeah, yeah. Sliwa, was it?
@@ -536,7 +536,7 @@ Yeah, yeah, yeah. Sliwa, was it?
 Curtis Sliwa. What about him?
 
 [00:37:32] Caller 10 (James):  
-Well, he was looking for the cure for art belitis. He had that whole thing going on.
+Well, he was looking for the cure for Art Bellitis. He had that whole thing going on.
 
 [00:37:37] Art Bell:  
 The cure for Art Bell-itis? Yeah.
@@ -548,13 +548,13 @@ Do you remember his whole thing?
 Does he like itch?
 
 [00:37:41] Caller 10 (James):  
-I don't know. Not sure what the symptom.
+I don't know. Not sure what the symptoms are.
 
 [00:37:44] Art Bell:  
 Anyway, what's the deal?
 
 [00:37:46] Caller 10 (James):  
-Ah, no. I was. You played this commercialized this ongoing thing for a while, and I drive a.
+Ah, no. I was. You played this commercial, this ongoing thing for a while, and I drive a-
 
 [00:37:57] Art Bell:  
 You there? You said I drive it, and then you blanked out. I mean, this telephone connection sucks. Hello? Now he's gone altogether. You see, that's what I mean. Why do people use telephone? And why do people even sell telephones like that? They call that telephone communication. You just heard it, just as I did. Totally next to useless. What a giant step behind for mankind. West of the Rockies, you're on the air.
@@ -578,7 +578,7 @@ I'm in Los Angeles. Ah, in 1999, the state of California spent $17 billion to bu
 Mm.
 
 [00:38:44] Caller 11:  
-And this year they will spend $70 billion. Yet the increase in demand has only gone up four percent in that period.
+And this year they will spend $70 billion. Yet the increase in demand has only gone up 4% in that period.
 
 [00:38:52] Art Bell:  
 Mm.
@@ -586,14 +586,11 @@ Mm.
 [00:38:52] Caller 11:  
 Ah, so the there's a three problem thing. One is that we have power companies exploiting the situation through the deregulation. The other is we have a San Onofre power plant down that supplies power to over a million customers.
 
-[00:39:07] Art Bell:  
-And
-
 [00:39:07] Caller 11:  
-The third is we have a government that is does not respond to the disaster that they are participating. This is like a very violent savings and loan debacle.
+And the third is we have a government that is- does not respond to the disaster that they are participating in. This is like a very violent savings and loan debacle.
 
 [00:39:17] Art Bell:  
-Yeah, I know, but you know, none of that. What whatever it is, we can argue that until we're blue in the face about what's doing this. I don't care if we began to put up alternative power; it wouldn't mess. Everything in the world is supply and demand.
+Yeah, I know, but you know, none of that. Whatever it is, we can argue that until we're blue in the face about what's doing this. I don't care if we began to put up alternative power; it wouldn't mess. Everything in the world is supply and demand.
 
 [00:39:32] Caller 11:  
 Just a point: is if the state of California decides to seize back the power companies here that are transferring power to other states, it's all on you, people.
@@ -602,7 +599,7 @@ Just a point: is if the state of California decides to seize back the power comp
 Well, that may be, but you're still you're missing my point. I mean, you are so what? Well, we are everybody. If everybody begins to put a little bit alternative power onto the grid,
 
 [00:39:52] Caller 11:  
-We are doing that. Anyone in the state of California who does any type of solar, any type of their own generating through natural gas, et cetera, et cetera, the state is already covering costs for 50 percent of that.
+We are doing that. Anyone in the state of California who does any type of solar, any type of their own generating through natural gas, et cetera, et cetera, the state is already covering costs for 50% of that conversion.
 
 [00:40:02] Art Bell:  
 Yeah, I know. I know.
@@ -617,10 +614,10 @@ Yeah, but the people can affect supply and demand.
 We are the number one. As of today, we're the number one conservation state in the nation. I don't know what else we can do.
 
 [00:40:23] Art Bell:  
-Well, we can begin generating power. That's what we can do. We can begin talking. This is something people can do.
+Well, we can begin generating power. That's what we can do. We can begin talking to people. This is something people can do.
 
 [00:40:29] Caller 11:  
-Sell your
+Sell your-
 
 [00:40:29] Art Bell:  
 I mean, forget writing to your congressman or writing to the president. We know what they're all about. Just start doing it yourself.
@@ -644,10 +641,10 @@ Well, you know you got it right though. We've got a bunch of idiots managing the
 Yeah, unbelievable. Well, I know the idiocy. It's from the it's the idiocy follows from the top down. I appreciate your call, sir, and believe me, it's all the way through the grid. There's no question about it. But just to emphasize one more time, I'm not just talking about George Bush. Although, obviously, the news is about him because he's the current president. But Clinton sat on his butt for eight years, eight years, eight long years. He sat on his butt on this issue. Anyway, we're going to turn our attention to other things, to Florida, and a couple of young ladies and what they have to say about ghosts.
 
 [00:43:23] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:59] Art Bell:  
-It certainly is. Good morning, everybody. It's great to be here. Coming up in a moment, Ginny Porter and Diana Burney, and they're on the air because they sent me a very interesting fax about what they do. They suggested Gordon Michael Scallion in his newsletter, issue 37, 1994, stated, astral entities would be on the increase and would be creating great psychic disturbances. Their work, they explain, confirms all of this is true. During the last 18 months, they have noticed an almost exponential increase in entities. They have clients. They clear these kinds of things, apparently, but they have noticed a gigantic increase, and that's the main focus of my interest. Is well, you know, we talked for quite a while about real evil in this world versus the evil inside man, and I tend to think there really is real evil. We'll talk to them about that a lot more in a moment. All right, now to Florida and Ginny Porter and Diana Burney. Welcome you two.
+It certainly is. Good morning, everybody. It's great to be here. Coming up in a moment, Ginny Porter and Diana Burney, and they're on the air because they sent me a very interesting fax about what they do. They suggested that, as Gordon Michael Scallion in his newsletter, issue 37, 1994, stated, astral entities would be on the increase and would be creating great psychic disturbances. Their work, they explain, confirms all of this is true. During the last 18 months, they have noticed an almost exponential increase in entities. They have clients. They clear these kinds of things, apparently, but they have noticed a gigantic increase, and that's the main focus of my interest. Is well, you know, we talked for quite a while about real evil in this world versus the evil inside man, and I tend to think there really is real evil. We'll talk to them about that a lot more in a moment. All right, now to Florida and Ginny Porter and Diana Burney. Welcome you two.
 
 [00:45:13] Ginny Porter:  
 Hi, Art. This is Ginny Porter, and we're very, very happy to be here.
@@ -803,10 +800,10 @@ How many? Well, then I'm very curious if you have. What percentage of these are,
 Here, I haven't. I mean, I don't have that. I mean, you know, I'm not even thinking about that right now.
 
 [00:54:21] Diana Burney:  
-We could probably say 40 percent.
+We could probably say 40%.
 
 [00:54:23] Art Bell:  
-Forty percent off-planet. Yeah. And when you say off-planet, do you mean non-human or, as in, fallen or angels or, demonic entities, as in they were never human, or do you mean alien entities, or do you mean both?
+40% off-planet. Yeah. And when you say off-planet, do you mean non-human or, as in, fallen or angels or, demonic entities, as in they were never human, or do you mean alien entities, or do you mean both?
 
 [00:54:42] Ginny Porter:  
 We have both. Both.
@@ -869,10 +866,10 @@ Well, I would see when we release the curse, we release all the other blockages 
 Huh.
 
 [00:59:00] Diana Burney:  
-And I would say 95 percent of the time we get those calls.
+And I would say 95% of the time we get those calls.
 
 [00:59:04] Art Bell:  
-A 95 percent success rate with those kind of calls.
+A 95% success rate with those kind of calls.
 
 [00:59:08] Diana Burney:  
 Yes, because we probably get, I would say, we average four referrals for every clearing we do, and it's all word of mouth.
@@ -893,13 +890,13 @@ Yes. And we also do things like we spent two whole days releasing the trapped so
 Uh-huh. Suppose I were to call you. How much do you charge for a clearing? Typically, I mean, I guess an average clearing.
 
 [01:00:01] Diana Burney:  
-For a person.
+For a person?
 
 [01:00:02] Art Bell:  
 Yeah.
 
 [01:00:02] Diana Burney:  
-Okay, it's 125.
+Okay, it's $125.
 
 [01:00:05] Art Bell:  
 Dollars?
@@ -914,28 +911,28 @@ All right. Suppose I were to call you up, the two of you, and I would say, look,
 Oh, you got to be kidding, Art.
 
 [01:00:31] Art Bell:  
-No, I'm never kidding about.
+No, I'm never kidding about that.
 
 [01:00:32] Diana Burney:  
-We're on the wrong end. We're on the
+We're on the wrong end. We're on the-
 
 [01:00:33] Ginny Porter:  
 Devilish. That would not be a possibility with us because we would never create a problem for ourselves.
 
 [01:00:39] Art Bell:  
-How about a thousand dollars?
+How about $1,000?
 
 [01:00:40] Ginny Porter:  
-No, there's no money in the universe that we could. In fact, not only that, but
+No, there's no money in the universe that we could. In fact, not only that, but-
 
 [01:00:44] Art Bell:  
-There's always enough a half million dollars. There is one curse.
+There's always enough. $500,000. There is one curse.
 
 [01:00:48] Ginny Porter:  
-No money. You could not give me Bill Gates' fortune for me. Believe me, but well,
+No money. You could not give me Bill Gates' fortune for me. Believe me, but-
 
 [01:00:54] Art Bell:  
-There's days when I'd want the curse put on Bill.
+Well, there's days when I'd want the curse put on Bill.
 
 [01:00:57] Ginny Porter:  
 Oh, I hope not.
@@ -959,7 +956,7 @@ Well, suppose that I mean you are in the business of psychic battles, right? No,
 Well, we have help. We you know we work with other dimensions, and we actually do work with angels.
 
 [01:01:30] Art Bell:  
-You work with angels and other dimensions, and you do all that for 125 bucks.
+You work with angels and other dimensions, and you do all that for $125?
 
 [01:01:33] Diana Burney:  
 Yes.
@@ -967,14 +964,14 @@ Yes.
 [01:01:34] Art Bell:  
 Per kit. That's really good. All right, hold on. We'll be right back. My guests are from Earth Release. They're Ginny Porter and Diana Burney. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:02:58] Maggie:  
+[01:02:58] Maggie (recording):  
 Wanna take a ride?
 
 [01:03:07] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:03:41] Art Bell:  
-Can anybody of you remember this? Has the night the lights went out in Georgia? Well, so far it's only California. But no doubt Georgia's on the pay. We've got two guests, Diana Burney and Ginny Porter, and they get rid of things, entities, whatever you want to call them, and that's kind of what we're in the process of finding out right now. What it is that we're dealing with here? Probably a variety of things. Say eighty. All right, back now to my guests, Earth Release. They call themselves in Florida, Jacksonville, Florida. Ginny Porter and Diana Burney, and you're both back on the air again.
+Can anybody of you remember this? That's "The Night the Lights Went Out in Georgia." Well, so far it's only California. But no doubt Georgia's on the pay. We've got two guests, Diana Burney and Ginny Porter, and they get rid of things, entities, whatever you want to call them, and that's kind of what we're in the process of finding out right now. What it is that we're dealing with here? Probably a variety of things. Say 80. All right, back now to my guests, Earth Release. They call themselves in Florida, Jacksonville, Florida. Ginny Porter and Diana Burney, and you're both back on the air again.
 
 [01:04:26] Diana Burney:  
 Yes.
@@ -1091,7 +1088,7 @@ In Israel.
 Sounds like Desert of the Sea. Oh, in Israel. Uh-huh. And what did you do there?
 
 [01:08:52] Diana Burney:  
-Well, we got a group through the internet. We arranged for a group of people that all would focus same time to relieve energies. We did that every week for five weeks before the peace talks, and the levels of energy of negativity there were probably the most profound I've ever seen. The numbers, the quantity, you know, huge quantity.
+Well, we got a group through the internet. We arranged for a group of people that all would focus at the same time to relieve energies. We did that every week for five weeks before the peace talks, and the levels of energy of negativity there were probably the most profound I've ever seen. The numbers, the quantity, you know, huge quantity.
 
 [01:09:21] Ginny Porter:  
 We also found that were there were portals there, Art, and a portal for us is like, and for anybody is like, there's a hole that where negative energies can come into the earth plane.
@@ -1187,13 +1184,13 @@ Well, we both have developed some gift. We have psychic abilities that we've dev
 Dowsing is indeed very effective. I've watched my wife do it. I've seen wells drilled, and I've seen exactly what she said come true. I know dowsing works. What I don't know is why, or how. Do you?
 
 [01:14:29] Diana Burney:  
-No, that's I don't really think I could explain it either because I know it's taken me a long time to get adept at it. The douser dowsing is only as good as the douser is clear.
+No, that's I don't really think I could explain it either because I know it's taken me a long time to get adept at it. The dowser- dowsing is only as good as the dowser is clear.
 
 [01:14:43] Art Bell:  
 Sure, sure.
 
 [01:14:45] Diana Burney:  
-And it's taken me quite a while to get the confidence and the clarity to do that. So
+And it's taken me quite a while to get the confidence and the clarity to do that. So-
 
 [01:14:50] Art Bell:  
 Do you think it's a talent inherent in all human beings at some level or another?
@@ -1247,7 +1244,7 @@ Oh yes, definitely.
 Any particular animals more than others? Yes. Really.
 
 [01:18:26] Ginny Porter:  
-Cats are very very known for doing that
+Cats are very, very known for doing that.
 
 [01:18:30] Diana Burney:  
 And healing too. Cats do a lot of healing for their owners,
@@ -1352,7 +1349,7 @@ Yes, and that had not been after the death of the tragic death of Versace. The h
 Wow. Wow. All right. Yes, I've got that newspaper story here. All right, gals, hold on. We're at the top of the hour. I'm Art Bell. This is Coast to Coast AM. Eighty different varieties. It's more than the ice cream place has.
 
 [01:23:57] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:24:34] Art Bell:  
 I live among the creatures of the night, and I like it that way. Good morning, everybody. This is Coast to Coast AM. My guests right now are Ginny Porter and Diana Burney, and they clear things. They're in the clearance business. About eighty different varieties, they say. We'll get back to them in a moment. All right, back to the spirit busters in Jacksonville, Florida. That's where you guys are, you gals, right? In Jacksonville, Florida. Correct. Okay, I want to pause for a moment. I'm going to take your pots down, and I'm going to read you a story from a police officer in Jacksonville, Florida. All right.
@@ -1361,7 +1358,7 @@ I live among the creatures of the night, and I like it that way. Good morning, e
 Okay.
 
 [01:25:16] Art Bell:  
-Okay, here it comes. Art, I am a police officer in Jacksonville, Florida. I've attached a story that I've meant to send you for a while now. I work midnight and listen quite often. Glad you're back, by the way. Working one summer evening shift, myself and another officer were flagged down by a local convenience store clerk. The clerk stated that an old black man went into the store and disappeared. The clerk said that she was about to go outside to smoke a cigarette when he drove up in a brown Cadillac and came inside. He walked past the store counter, which is all of five feet in front of the store. He smiled at the clerk and went into the men's restroom without uttering a single word. After about fifteen minutes and the arrival of yet another person, the man had not returned from the restroom yet. Both ladies went to the bathroom door and knocked, asking if he was okay. No answer. They tried the doorknob; it was locked. After several more minutes, they went back and checked the door again. It opened, and no one was inside. Neither lady had left the store, and the man would have to have walked past them to leave the business. That's where myself and the officer come into the story. We checked the entire building, inside and out, including trash cans, the suspended ceiling, the walk-in cooler. After several minutes of searching, we informed the ladies that he must have left without them seeing him go. However, the old Cadillac was still in the parking lot, so we left the store and continued our patrol. Around an hour later, I heard from the other officer. He said he went back to the business. The car was gone, and he asked about the old man. Clerk told him that shortly after we left, the men's bathroom door opened, and the old man came out. He just smiled at her as he left in his Cadillac without saying a word to her. Well, about two years and a beat and shift change later, I was in the same store one day to get a drink. I told the clerk on duty about the old man, but not about the car. He asked me if he was driving a brown Cadillac, and if the man wore a golf Kangoo hat. That's K-A-N-G-O, Kangoo hat, I guess. A bit shocked, I said that indeed he had been. The new clerk said that he had lived in the neighborhood behind the store all his life, and that an old man had committed suicide behind the store several years before. He ran a hose from his exhaust pipe to inside the car, which happened to be an old brown Cadillac. Ladies, what was it that those people in that store and those police officers were experiencing this man committed suicide in an old brown Cadillac behind that store.
+Okay, here it comes. Art, I am a police officer in Jacksonville, Florida. I've attached a story that I've meant to send you for a while now. I work midnight and listen quite often. Glad you're back, by the way. Working one summer evening shift, myself and another officer were flagged down by a local convenience store clerk. The clerk stated that an old black man went into the store and disappeared. The clerk said that she was about to go outside to smoke a cigarette when he drove up in a brown Cadillac and came inside. He walked past the store counter, which is all of five feet in front of the store. He smiled at the clerk and went into the men's restroom without uttering a single word. After about fifteen minutes and the arrival of yet another person, the man had not returned from the restroom yet. Both ladies went to the bathroom door and knocked, asking if he was okay. No answer. They tried the doorknob; it was locked. After several more minutes, they went back and checked the door again. It opened, and no one was inside. Neither lady had left the store, and the man would have to have walked past them to leave the business. That's where myself and the officer come into the story. We checked the entire building, inside and out, including trash cans, the suspended ceiling, the walk-in cooler. After several minutes of searching, we informed the ladies that he must have left without them seeing him go. However, the old Cadillac was still in the parking lot, so we left the store and continued our patrol. Around an hour later, I heard from the other officer. He said he went back to the business. The car was gone, and he asked about the old man. Clerk told him that shortly after we left, the men's bathroom door opened, and the old man came out. He just smiled at her as he left in his Cadillac without saying a word to her. Well, about two years and a beat and shift change later, I was in the same store one day to get a drink. I told the clerk on duty about the old man, but not about the car. He asked me if he was driving a brown Cadillac, and if the man wore a golf Kango hat. That's K-A-N-G-O, Kango hat, I guess. A bit shocked, I said that indeed he had been. The new clerk said that he had lived in the neighborhood behind the store all his life, and that an old man had committed suicide behind the store several years before. He ran a hose from his exhaust pipe to inside the car, which happened to be an old brown Cadillac. Ladies, what was it that those people in that store and those police officers were experiencing this man committed suicide in an old brown Cadillac behind that store.
 
 [01:28:37] Diana Burney:  
 Well, that's a discarnate soul. That's like in the Sixth Sense movie.
@@ -1448,7 +1445,7 @@ Well, on the one hand, then you've got profound pain and suffering, and the othe
 Well, when the people have the profound pain and suffering, a lot of times they're tied to the family too, or the family won't release them.
 
 [01:32:10] Art Bell:  
-Yeah, you know that's
+Yeah, you know that's-
 
 [01:32:12] Diana Burney:  
 Families can say you know have bedside be hyper vigilant and prayers, and just hang on to this person who does want to leave. We see that too on the other end.
@@ -1466,13 +1463,13 @@ But that's a function of love. I mean, if somebody were to lose their mate after
 Well, no, I'm not saying that necessarily because the grief process is very important and it takes a number of months and sometimes years to complete because it is a process. But I'm saying that there are some pathological things that do keep people tied to the Earth by grieving unnecessarily for someone and not letting them move on.
 
 [01:33:26] Art Bell:  
-Well, that's what I mean then, the grieving and the love and the fact that you're holding on to them in your mind, which is something we tend to do with people who leave us.
+Well, that's what I mean then, the grieving and the love and the fact that you're holding on to them in your mind, which is something we tend to do with people who leave us in a way.
 
 [01:33:36] Diana Burney:  
-There's healthy grief and there's pathological grief. I guess that's what I'm trying to make a distinction.
+But there's healthy grief and there's pathological grief. I guess that's what I'm trying to make a distinction between.
 
 [01:33:41] Art Bell:  
-Oh, okay, that no, no, that's very interesting. There's pathological grief. How do you
+Oh, okay, that's right. No, no, that's very interesting. There's pathological grief. How do you-
 
 [01:33:47] Diana Burney:  
 Like after five years if you haven't gotten over the death of someone? That's pathological. I mean, not that you're going to forget them, but I mean, if you're still you burst into tears in every moment, you haven't worked through the process. You're stuck somewhere in the process, so you need some counseling.
@@ -1490,7 +1487,7 @@ Well, I think we're staying more even because what the newspapers and the media 
 No, but I disagree with you. When I was in school, we didn't have these stories. In fact, I can't remember one. If there was one, I'd be shocked. Now, it's every few days you hear about a school shooting, students planning to poison their teachers, students killing other students and/or teachers. It's almost as though an evil has been loosed on the world.
 
 [01:36:04] Diana Burney:  
-Well, it has increased. I agree with that, and the Earth vibrations have increased, which has been documented scientifically. And time is increased because allegedly we have like a 45-minute hour now. So I think people are having trouble dealing also with these energies, and they're acting out.
+Well, it has increased. I agree with that, and the Earth's vibrations have increased, which has been documented scientifically. And time is increased because allegedly we have like a 45-minute hour now. So I think people are having trouble dealing also with these energies, and they're acting out.
 
 [01:36:24] Art Bell:  
 What do you mean we have a 45-minute hour?
@@ -1508,7 +1505,7 @@ No, that's why people seem to be more stressed, like they don't have enough time
 Well, let's see. Then I'm not even doing a five-hour show, am I? It shaves 15 minutes off each hour.
 
 [01:36:56] Diana Burney:  
-Well, it might not be 15 minutes, but it really has shortened because of the increase in the Earth axis and the in the vibrations.
+Well, it might not be 15 minutes, but it really has shortened because of the increase in the Earth's axis and the in the vibrations.
 
 [01:37:08] Art Bell:  
 Is there a difference between your I don't know if I can say this average kind of entity presence and possession, and I'm talking about demonic possession?
@@ -1526,10 +1523,10 @@ And we find those many times when people have been in comas or nursing home situ
 Let me tell you something. Maybe this will resonate with you, and maybe not. But there's a great deal of current research to indicate it's not talked about a lot, but to indicate after somebody has undergone a very invasive procedure, for example, a heart bypass operation, that on the other side, once they've recovered and the blood is circulating around just fine. They're not the same. That their personality has materially altered. Are you familiar with that?
 
 [01:38:24] Diana Burney:  
-I'm not familiar with the research, but frequently people that undergo anesthetic or invasive procedures do have entities come in because they are their aura field, that area that protects us around electromagnetically around us. They're vulnerable.
+I'm not familiar with the research, but frequently people that undergo anesthetic or invasive procedures do have entities come in because they are their auric field, that area that protects us around electromagnetically around us. They're vulnerable.
 
 [01:38:44] Art Bell:  
-They're vulnerable. And
+They're vulnerable. And-
 
 [01:38:46] Diana Burney:  
 One of the best places where you can find entities are in hospitals because all those entities have died. And also you can also there's a lot of research about transplants and taking on the personalities of people because they're still attached like soul fragments.
@@ -1541,10 +1538,10 @@ No, it's absolutely true. You're right about that. I'm sure you know the story a
 Well, there's a lot of stories. I don't know that one particularly.
 
 [01:39:18] Art Bell:  
-This one was on several network level shows, and she got the heart and lungs of a young man. She was an older,
+This one was on several network level shows, and she got the heart and lungs of a young man. She was an older one.
 
 [01:39:26] Diana Burney:  
-The beer-drinking one.
+The beer-drinking one?
 
 [01:39:27] Art Bell:  
 Yeah, that's the one. That's one you've heard that right.
@@ -1580,7 +1577,7 @@ Right. Yes, the person has to give permission because it's their body. We can't 
 Well, then, what does an exorcist do? Because sure as heck, those things are not giving permission.
 
 [01:41:20] Diana Burney:  
-Oh no. Well, the person is because they've hired the exorcist. The
+Oh no. Well, the person is because they've hired the exorcist. The-
 
 [01:41:25] Art Bell:  
 Yeah, but not the possessed person. Most times, it's somebody in the family who throws up their hands and hires an exorcist because they've tried everything else.
@@ -1637,16 +1634,16 @@ I mean, presumably, a coin flipping around zillions of times in the air before i
 I guess so, but you know, I never did well in statistics.
 
 [01:43:29] Art Bell:  
-Right, listen. Hold it right there, gals. We'll break at the bottom of the hour, and we'll do one more segment with these gals, and we'll do some.
+Right, listen. Hold it right there, gals. We'll break at the bottom of the hour, and we'll do one more segment with these gals, and we'll do some more.
 
 [01:44:59] Art Bell:  
 I wish I could figure out what it is about this song that haunts me so. It's really unlike any other Presley song, any other song he ever did. Something haunting about it. Good morning.
 
-[01:45:20] Maggie:  
+[01:45:20] Maggie (recording):  
 Wanna take a ride?
 
 [01:45:24] Ross Mitchell:  
-Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:00] Art Bell:  
 Incidentally, I should remind you one more time: we have prefeeds going on now, right now, actually three hours before every live show. We have three hours of the previous evening show. So, notice to listeners and program directors and all of you out there: three hours of the previous night show before the beginning of the live show. So that means we actually begin at seven o'clock Pacific time. Check it out. Once again, Ginny Porter and Diana Burney, welcome back, you two. Thank you. Here's a question: If the universe decides with the pendulum whether or not you should proceed, Chris in Eugene asks, "Couldn't a malevolent spirit mess with the pendulum? How would you know that it's the good guys that are answering?"
@@ -1784,7 +1781,7 @@ And when I got home to the states, I had a lot of gastrointestinal problems, whi
 Really?
 
 [01:51:13] Diana Burney:  
-And I was the boss, and so they started asking me some questions, and then I realized I had an entity, so I had to do a depo session. But I didn't learn this technique till nine months later.
+And I was the boss, and so they started asking me some questions, and then I realized I had an entity, so I had to do a depossession. But I didn't learn this technique till nine months later.
 
 [01:51:26] Art Bell:  
 Oh, I know. I've worked for some possessed bosses. I know I have. I mean, it's just like the evil comes out in them all of a sudden, out of nowhere.
@@ -1808,7 +1805,7 @@ Okay.
 I'm serious about that. You've got to watch the news. I know that you probably feel that negative energies are reported on the news, and they are, but they're without question increasing.
 
 [01:52:28] Diana Burney:  
-Yes, I agree. I do agree with Oh, that's why we developed this business
+Yes, I agree. I do agree with that. Oh, that's why we developed this business.
 
 [01:52:33] Art Bell:  
 And how's business?
@@ -1850,7 +1847,7 @@ Well, we call that soul fragment, but a living ghost would probably be.
 A rose by any other name would still be slamming the cabinets. That's really, really interesting, and I'm trying to figure out exactly what it means with regard to life and death. We think we have ghosts, and I guess we do of those who have passed. Something left, but then there's something left when people are alive too. So does that take away from the vision that you know we've moved somewhere else when we die?
 
 [01:54:58] Diana Burney:  
-Well, mostly that isn't in all the cases, but there are people that do get attached to their belongings and to addictions, you know, and to their bodies. People get attached to their bodies, and they that part of them wants to say, I don't think it's the whole thing. That's just my personal belief.
+Well, mostly that isn't in all the cases, but there are people that do get attached to their belongings and to addictions, you know, and to their bodies. People get attached to their bodies, and they- that part of them wants to stay. I don't think it's the whole thing. That's just my personal belief.
 
 [01:55:22] Art Bell:  
 Well, for me, it's radios, and I can tell you after I'm gone, I sure wouldn't want to own any of my radios because I'm going to be flying around in there for sure.
@@ -1931,7 +1928,7 @@ And how do you strengthen an aura?
 Well, one of the ways that you can do that is just by being conscious of it and what you think about, what you do. Actually, those are the things, the activities that you actually participate in, actually create problems for yourself.
 
 [02:00:29] Art Bell:  
-Well, I believe in that too. So
+Well, I believe in that too. So-
 
 [02:00:31] Diana Burney:  
 You can use visualization too. You can imagine that you're encased in a bubble of some color.
@@ -1985,7 +1982,7 @@ Yeah. Not advertised. All right. Well, listen. How do people contact you, ladies
 Well,
 
 [02:03:32] Diana Burney:  
-It's on the website. We
+It's on the website. We-
 
 [02:03:33] Art Bell:  
 Yeah, I know, but not everybody has a computer.
@@ -2047,11 +2044,11 @@ Thank you. We've enjoyed it.
 [02:04:54] Art Bell:  
 Good night. The haunted way. I figures the West Coast would have more, huh? Probably in the grid somewhere. Haunted grid.
 
-[02:06:10] Maggie:  
-A ride?
+[02:06:10] Maggie (recording):  
+Wanna take a ride?
 
 [02:06:11] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:06:44] Art Bell:  
 Morning, everybody. I'm Art Bell, and we're about to head into open lines. Did you hear the news? Top of the hour. More rolling blackouts later today for California. It just continues. The warm weather continues. It's getting warmer. In fact, soon it'll be summertime, and it'll be hot. And you've got to really got to wonder what's going to happen then. All right, we're going to open lines here in a moment. Just a couple of things that I wanted to run by you. Somebody sent this to me, and I thought it was really cute. These are ads that actually have run in newspapers, but ads that should have been proofread. For example, dinner special: turkey $2.35, chicken or beef $2.25, children $2. Dog for sale eats anything and is fond of children. Dog for sale eats anything and is fond of children. We do not tear your clothing with machinery. We do it carefully by hand. Mount Kilimanjaro, the breathtaking backdrop for the Serena Lodge. Swim in the lovely pool while you drink it all in. So simple. Stock up and save, limit one. Used cars. Why go elsewhere to be cheated? Come here first. Wanted. Prepare a food must be dependable, like the food business, and be willing to get hands dirty. Semi-annual Christmas sale. Semi-annual Christmas sale. Scientists have now discovered that the purring of cats. This is new, folks. Is a natural healing mechanism that has helped inspire the myth that they have nine lives. Wounded cats, wild and domestic, purr because it helps their bones and organs to heal and grow stronger. Say researchers who have now analyzed the purring of different feline species. This, they say, explains why cats survive falls from high buildings, why they are said to have nine lives. Exposure to similar sound frequencies is known to improve bone density in humans. So, the old myth about cats having nine lives has a foundation to it. The scientists from the Fauna (F-A-U-N-A) Communications Research Institute, North Carolina, found that between 27 and 44 hertz, aha, a measure of the number of cycles per second, was the dominant frequency for a house cat, and 20 to 50 hertz for the puma, ocelot, cheetah, and others. This reinforces studies confirming that exposure to frequencies of 20 to 50 hertz strengthens human bones and helps them to grow. So there's an old wives' tale with an obvious grain of truth in it. Interesting, huh? I thought so. I've always wondered. It still doesn't exactly tell us where the purr comes from. I don't think that science knows about that. Oh, and by the way, for any hams out there, I know a lot of hams listening. I'm a ham, W6OBB. Here's something I thought I'd heard of everything under the sun, but in Green Bay, Wisconsin, the Live Wire Group, an amateur radio organization, recorded the first liquid antenna to liquid antenna contact today. Liquid antennas are a new concept developed on the Live Wire Group and are currently being experimented with by the group's members. A liquid antenna. Some of them are liquid pumpable to resonant lengths. That's really interesting. And by the way, the liquid contains salt, so it's conductive, and I suppose the more salt, the more conductive. But this really is a new thing under the sun. I had never heard of liquid antennas before, but I have now. Makes a person want to try one. Conductive liquid antennas. That is really wild. All right. Anyway, open lines. Whatever you want to talk about is fair game. And let's go east of the Rockies first. You're on the air. Good morning.
@@ -2078,16 +2075,22 @@ I don't know about able to. I said none of them have done a damn thing. Yeah.
 Well, maybe you should give more consideration to the secret societies, because if none of them can do anything, including Carter, maybe somebody else is pulling the strings.
 
 [02:12:16] Art Bell:  
-I've always wondered about that
+I've always wondered about that.
 
 [02:12:18] Caller 12 (Rick):  
-Personally. You remember Jim Marrs's book, Rule by Secrecy.
+Personally, you remember Jim Marrs's book, Rule by Secrecy?
 
 [02:12:21] Art Bell:  
 Yep.
 
 [02:12:22] Caller 12 (Rick):  
-I assume you have read it. Oh yes. Well, what do? What's your thoughts on the secret societies then?
+I assume you have read it.
+
+[02:12:24] Art Bell:  
+Oh yes.
+
+[02:12:25] Caller 12 (Rick):  
+Well, what do- What's your thoughts on the secret societies then?
 
 [02:12:29] Art Bell:  
 No, I don't know. You know, sometimes I too, have thoughts that there are people behind the scenes pulling the strings. But then other days I don't. So I'm not exactly sure what to tell you about that. I, you know, some days I really do think it because things are so screwed up. It just doesn't seem possible that people are acting on semi-logic. You know, they're having their strings yanked, but I don't know. The answer to that is I really don't know. Some days I believe it, some days I don't. Then a lot of people think I'm in a secret society. That I am part of some secret society. And I might be. West of the Rockies, you're on the air. Hello.
@@ -2108,7 +2111,7 @@ I know Fred Bell. I'll take that kindly.
 Okay, we'll have a good evening.
 
 [02:13:52] Art Bell:  
-All right, you too. See you later. First time caller line, you're on the air. Hello.
+All right, you too. See you later. First-time caller line, you're on the air. Hello.
 
 [02:13:57] Caller 14:  
 Yeah, Mr. Bell.
@@ -2135,7 +2138,7 @@ Okay, I'm actually on a cell phone. Sorry about that. Okay. Yeah, it was. I was 
 Yes.
 
 [02:14:46] Caller 14:  
-And she was going on about the Bible the whole night. And at that time, I was about to go to the Coast Guard in a few months, and I really wasn't into a set religion. So the whole night she was going on about how I should get into a religion, and that night, I went to bed in her daughter's room. She was away to college, so there an extra room, and I actually said prayers for the first time in about probably six seven years. Why? Because of what she had been saying, kind of I guess sunk into me. Scared you? Kind of scared me, yeah. So in my prayers, I remember asking, you know, if there is a God, if there's some type of high power, give me a sign while I'm sleeping. Went to sleep about ten o'clock. About twelve thirty, one o'clock in the morning, I was awakened by all the dogs in the neighborhood barking, and the two dogs they had actually ran all the way through their backyard, up to the back window, to where I was sleeping, and stopped. And basically, I was awakened, but I was in a kind of like a paralysis state, where I couldn't move, but I could hear. And I was sleeping face down with my head in between two pillows.
+And she was going on about the Bible the whole night. And at that time, I was about to go to the Coast Guard in a few months, and I really wasn't into a set religion. So the whole night she was going on about how I should get into a religion, and that night, I went to bed in her daughter's room. She was away to college, so they had an extra room, and I actually said prayers for the first time in about probably six seven years. Why? Because of what she had been saying, kind of I guess sunk into me. Scared you? Kind of scared me, yeah. So in my prayers, I remember asking, you know, if there is a God, if there's some type of high power, give me a sign while I'm sleeping. Went to sleep about ten o'clock. About twelve thirty, one o'clock in the morning, I was awakened by all the dogs in the neighborhood barking, and the two dogs they had actually ran all the way through their backyard, up to the back window, to where I was sleeping, and stopped. And basically, I was awakened, but I was in a kind of like a paralysis state, where I couldn't move, but I could hear. And I was sleeping face down with my head in between two pillows.
 
 [02:16:04] Art Bell:  
 This doesn't sound real godlike.
@@ -2153,10 +2156,10 @@ It was definitely a scary feeling. Heart was pounding immediately. Like I said, 
 Oh man.
 
 [02:16:27] Caller 14:  
-Yeah, and I couldn't move, and could barely talk. I actually could whisper the words "stop" in the name of Jesus, please stop. As soon as I did that, my body fell back to the bed, and I actually heard the dogs in the neighborhood barking in the opposite direction. I mean, I'm talking like miles down
+Yeah, and I couldn't move, and could barely talk. I actually could whisper the words "stop" in the name of Jesus, please stop. As soon as I did that, my body fell back to the bed, and I actually heard the dogs in the neighborhood barking in the opposite direction. I mean, I'm talking like miles down the road.
 
 [02:16:45] Art Bell:  
-The road, as though something was leaving.
+As though something was leaving.
 
 [02:16:47] Caller 14:  
 Right, exactly.
@@ -2165,7 +2168,7 @@ Right, exactly.
 But see, all of this came to you why? Because you prayed and asked for a sign from God. So how do you reconcile that? Yeah. What kind of sign is that?
 
 [02:16:58] Caller 14:  
-Right. That's. I was hoping to ask those ladies the question. What
+Right. That's- I was hoping to ask those ladies the question. What-
 
 [02:17:02] Art Bell:  
 It kind of sounds to me like God said, "Okay, I'm going to paralyze you and have the dogs eat you."
@@ -2186,7 +2189,7 @@ What kind of what is this with cell phones? Doesn't anybody out there have a dam
 Well, this is supposed to be the high grade digital, but I am sorry.
 
 [02:17:41] Art Bell:  
-Oh, you should hear
+Oh, you should hear-
 
 [02:17:42] Caller 15:  
 Closer to the mic.
@@ -2237,37 +2240,37 @@ What kind of batteries are you using?
 Sealed gel cell batteries, 20-year batteries, just like the telephone company uses.
 
 [02:18:29] Caller 15:  
-Lead acid.
+Lead-acid?
 
 [02:18:30] Art Bell:  
 No, I just said sealed gel cell.
 
 [02:18:33] Caller 15:  
-A wet chemistry, lead acid, nickel cadmium.
+What chemistry? Lead-acid, nickel-cadmium?
 
 [02:18:35] Art Bell:  
 You don't know what a gel cell battery is?
 
 [02:18:37] Caller 15:  
-Yes, there's lots of them. Nickel cadmium is one chemistry. Lead acid is another.
+Yes, there's lots of them. Nickel-cadmium is one chemistry. Lead-acid is another.
 
 [02:18:41] Art Bell:  
-Yes, they're not lead acid, or they couldn't be sealed that way.
+Yes, they're not lead-acid, or they couldn't be sealed that way.
 
 [02:18:44] Caller 15:  
 Yes, they can.
 
 [02:18:45] Art Bell:  
-Well, I guess they could, but still, that there would be a danger. Do you
+Well, I guess they could, but still, that there would be a danger.
 
 [02:18:49] Caller 15:  
-Have to? Do you have to fully discharge them before you charge them?
+Do you have to fully discharge them before you charge them?
 
 [02:18:51] Art Bell:  
 Yeah. No, these are not that type.
 
 [02:18:54] Caller 15:  
-Oh, then they're lead
+Oh, then they're lead-acid.
 
 [02:18:55] Art Bell:  
 Yeah.
@@ -2279,10 +2282,10 @@ The L is now available in every chemistry, including your cell phones. Is there 
 Oh yeah, lithium ions can drive good and bad cell phones.
 
 [02:19:07] Caller 15:  
-Yeah, but I have to say that I'm in a weak signal strength area. Right at this moment, and that I was using the car speakerphone adapter to get the higher power, which comes to the thirteen point eight
+Yeah, but I have to say that I'm in a weak signal strength area. Right at this moment, and that I was using the car speakerphone adapter to get the higher power, which comes with a 13.8 volt.
 
 [02:19:18] Art Bell:  
-Four. Yeah, but it also sent an echo. You should have heard the echo of my own voice coming back.
+Yeah, but it also sent an echo. You should have heard the echo of my own voice coming back.
 
 [02:19:24] Caller 15:  
 Well, I can imagine because I've played myself a voicemail of the echo just.
@@ -2294,7 +2297,7 @@ Oh, see, there you are. It's like torture.
 Yes. Well, I'm sorry to say, I should have called analog. I could have switched analog, but I didn't get it in time, and I was so glad to get through.
 
 [02:19:36] Art Bell:  
-I understand. Anyway, the fact of the matter is
+I understand. Anyway, the fact of the matter is-
 
 [02:19:39] Caller 15:  
 How many watts are you capable at maximum sun of producing solar only?
@@ -2306,19 +2309,19 @@ You mean just direct charge to the batteries?
 Yes.
 
 [02:19:47] Art Bell:  
-I can produce about four kilowatts.
+I can produce about 4 kilowatts.
 
 [02:19:50] Caller 15:  
-Four thousand watts. Yes. Direct sun. Yes. Aimed perpendicular.
+4,000 watts. Yes. Direct sun. Yes. Aimed perpendicular.
 
 [02:19:54] Art Bell:  
 Yes.
 
 [02:19:54] Caller 15:  
-Four thousand watts.
+4,000 watts.
 
 [02:19:55] Art Bell:  
-Four thousand watts. Yes.
+4,000 watts. Yes.
 
 [02:19:57] Caller 15:  
 Where you are, you probably get that four hours a day.
@@ -2440,11 +2443,11 @@ Well, I will.
 [02:24:50] Art Bell:  
 All right, I'll tell you what. I will consider having them back on. I still have the contact information for Doctor Pearl, so I will definitely. By the way, if you want to see some uplifting spirits, check out the picture of the XFL cheerleaders that I put on my website. It's still there under What's New. I like the XFL. In fact, I've got a few words I want to say about the XFL in a few moments. But if you'll check out that picture, you will find many pretty women. I'm Art Bell. This is Coast to Coast AM. Stay right where you are.
 
-[02:26:20] Maggie:  
-Ride?
+[02:26:20] Maggie (recording):  
+Wanna take a ride?
 
 [02:26:32] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area seven five seven two seven twelve twenty two, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:27:16] Art Bell:  
 By the way, speaking of women named Brandy, a blonde woman named Brandy finds herself in dire trouble. Her business has gone bust and she's in serious financial straits. In fact, Brandy's so desperate that she decides to ask God for help. She begins to pray, God, please help me. I've lost my business and if I don't get some money, I'm going to lose my house as well. Please let me win the lottery. Lotto night comes. Somebody else wins. Brandy again prays, God, please let me win the lotto. I've lost my business, my house, and I'm going to lose my car as well. Lotto night comes and Brandy still has no luck. Once again she prays, My God, why have you forsaken me? I've lost my business, my house, and my car. My children are starving. I don't often ask you for help, and I've always been a good servant to you. Please, just let me win this lotto, just this one time, so I can get my life back in order. Suddenly there's a blinding flash of light. The heavens open, and Brandy is confronted by the voice of God Himself. Brandy, work with me on this. Buy a ticket. All right, as many of you know, I am a football fan. I like the NFL and I like the XFL. And I think I'll make my request for the NFL first. Number one, I think the Raiders deserve a new stadium. I wanted to say that. Number two, I wanted to say that I need a new Raiders cheerleaders calendar. Last year, the Raiders cheerleaders signed a calendar for me and sent it to me, and my year has run out, and I need a new one. God, they've got great-looking cheerleaders. Plus, I love the Raiders. So, if anybody out there has control of cheerleader calendars, I really want one of those. Really want one for this year. Having said that, I'll probably now erase the possibility of my getting one. I'm a fan of football, and that includes the XFL. And I think the XFL, I just wanted to say this, is getting a really rotten, and they're getting it from the sports media. They're either being ignored or attacked by the sports media. Bob Costas on HBO the other day just really tore into Vince McMahon. I thought really unfairly. I'll tell you, I bought season tickets to the Outlaws here in Las Vegas, and I go to their games, and that's how I got the cheerleader picture. And they're playing good football. They are playing their little hearts out, and aside from the you know the flash that the XFL is putting on it, when you get right down to the game, it's good football, and I think that the XFL is being treated unfairly by the whole reporting sport. You don't even see CNN doing; they don't even give the game scores. I mean, they're really being ignored. Now, some of it may be their own doing. They came out pretty hard against the NFL when they opened up. I've noticed they've lightened up on that. It's a good thing. They don't need a war. Football is good, and if the XFL succeeds, it is not going to hurt the NFL. It's just going to mean that football fans have more football to watch, and I say again, these guys are playing their hearts out. They're really playing good football, and it's getting better all the time. So I hope the public gives it another chance. Some sports writer back in Ohio somewhere, I can't remember where it was, wrote this article saying he knew that the XFL was going to fail when Art Bell said he liked it. Which I thought, how can you get a cheaper shot than that? How can you possibly get a cheaper shot than that? Anyway, for what it's worth, these guys are playing good football. So if you haven't been back for a while, go back and check out the XFL again. It's good, pure football with a few changes that, by the way, I think the NFL might want to consider, like the human coin toss. East of the Rockies, you're on the air. Hi.
@@ -2633,7 +2636,7 @@ Well, hopefully the caller will send these photographs to me, and I'll get it on
 Oh, you bet.
 
 [02:37:55] Art Bell:  
-Right, take care. From Reuters News, a Ghanaian man was shot to death by a fellow villager while testing a magic spell designed to make him bulletproof, according to the official Ghana news agency. Aleobiga Aberima, 23, and around 15 other men from Lambu village, northeast of Ghana, had asked a juju man or witch doctor, if you will, to make them invisible to bullets. After smearing his body with a concoction of herbs every day for two solid weeks, our nomination for no doubt he's going to be a nominee for a Darwin Award volunteered to be shot to check and see if the spell had worked. One of the others fetched a rifle and shot him. He died instantly from a single bullet wound. First time caller line, you're on the air.
+Right, take care. From Reuters News, a Ghanaian man was shot to death by a fellow villager while testing a magic spell designed to make him bulletproof, according to the official Ghana news agency. Aleobiga Aberima, 23, and around 15 other men from Lambu village, northeast of Ghana, had asked a juju man or witch doctor, if you will, to make them invisible to bullets. After smearing his body with a concoction of herbs every day for two solid weeks, our nomination for no doubt he's going to be a nominee for a Darwin Award volunteered to be shot to check and see if the spell had worked. One of the others fetched a rifle and shot him. He died instantly from a single bullet wound. First-time caller line, you're on the air.
 
 [02:38:54] Caller 21 (Dave):  
 Hey Art, how you doing?
@@ -2657,7 +2660,7 @@ Yes,
 Does that qualify me to use 800 numbers now?
 
 [02:39:09] Art Bell:  
-Well, it qualifies you to be using the first time caller line for me, but then after this, you will have to revert to the 800 lines.
+Well, it qualifies you to be using the first-time caller line for me, but then after this, you will have to revert to the 800 lines.
 
 [02:39:16] Caller 21 (Dave):  
 Oh, very good. Okay, just wanted to go by the rules properly.
@@ -2696,10 +2699,10 @@ Yeah, interesting life. Very interesting.
 Well, how many years did you fly?
 
 [02:39:44] Caller 21 (Dave):  
-Almost thirty?
+Almost 30?
 
 [02:39:46] Art Bell:  
-Thirty years, right? What kind of aircraft?
+30 years, right? What kind of aircraft?
 
 [02:39:48] Caller 21 (Dave):  
 The Boeing 767, the 757, the Boeing 727, the 737.
@@ -2708,7 +2711,7 @@ The Boeing 767, the 757, the Boeing 727, the 737.
 Boy, you really did fly a lot, didn't you?
 
 [02:39:59] Caller 21 (Dave):  
-Oh man, yeah. The YF eleven, the Fairchild FH-227, the F-27, the Martin 404, and the DC-3.
+Oh man, yeah. The YS-11, the Fairchild FH-227, the F-27, the Martin 404, and the DC-3.
 
 [02:40:09] Art Bell:  
 Wow! And for a total of how many hours, probably?
@@ -2774,7 +2777,7 @@ Yes, Art.
 That's me. Turn off your radio, please.
 
 [02:44:46] Caller 22 (Don):  
-It is, officer. Thank you. Yeah, this is Don in Hillsboro, Oregon, about 20 miles west of Portland.
+It is off, sir. Thank you. Yeah, this is Don in Hillsboro, Oregon, about 20 miles west of Portland.
 
 [02:44:52] Art Bell:  
 Yes, Don.
@@ -2804,13 +2807,13 @@ Right. And when I heard that, it was more of a muffled sound. But the scream you
 Ah, yeah, they were close.
 
 [02:45:35] Caller 22 (Don):  
-And another thing I was wondering about: you remember Steve that used to call in a long time ago when you were on before you went off, time traveler Steve? Yeah. Yes. I thought he was pretty interesting talking about the comodot and how Kennedy was killed and stuff. Do you think he really knew anything, or what's your opinion on that?
+And another thing I was wondering about: you remember Steve that used to call in a long time ago when you were on before you went off, time traveler Steve? Yeah. Yes. I thought he was pretty interesting talking about the Commandant and how Kennedy was killed and stuff. Do you think he really knew anything, or what's your opinion on that?
 
 [02:45:57] Art Bell:  
 I don't know. I that's an honest answer. I don't know whether he really knew anything. I'm sure that if we do a time traveler night, Steve will pop up.
 
 [02:46:07] Caller 22 (Don):  
-Yeah, because the things he said. I mean, he didn't even stop to think about them. They were just popped right off his head. You know, just right now, everything just
+Yeah, because the things he said. I mean, he didn't even stop to think about them. They were just popped right off his head. You know, just right now, everything just-
 
 [02:46:15] Art Bell:  
 Yeah. I agree with you. So either, you know, either on the one hand, he really was giving us information he knew about and was just able to give it. Either that, or he rehearsed like crazy.
@@ -2822,7 +2825,7 @@ Right.
 One of the two.
 
 [02:46:30] Caller 22 (Don):  
-Just one other quick thing. I know you could probably got to go now for
+Just one other quick thing. I know you probably got to go now for-
 
 [02:46:32] Art Bell:  
 Yeah, we got a break coming.
