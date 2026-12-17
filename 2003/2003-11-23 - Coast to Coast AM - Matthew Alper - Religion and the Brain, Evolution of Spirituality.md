@@ -664,10 +664,10 @@ All right, hold that thought. We're at the bottom of the hour, Matthew. My guest
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:43] Art Bell:  
-You've really got to ask yourself, no matter where in the world you go, the deepest jungles of the Philippines, some of the islands in that part of the world, South America, areas where they found tribes that have never, ever encountered modern man. What modern man has found is that these tribes always worship something. Always are spiritual in some way. Perhaps to us as Christians or Buddhists or whatever we happen to be, we consider it strange or bizarre. But always something is worshipped. There is a reason for that. Perhaps Matthew Alper has the answer. Perhaps Matthew, I am fast blasted by Lexi in Seattle, Washington. We have lungs because there is air. We have mouths because there is food. We have eyes because there is light. Doesn't it follow that we have a god center of the brain, because there is a God. Seems logical to me. Anyway, we were, I think, stuck at the amygdala. And
+You've really got to ask yourself, no matter where in the world you go, the deepest jungles of the Philippines, some of the islands in that part of the world, South America, areas where they found tribes that have never, ever encountered modern man. What modern man has found is that these tribes always worship something. Always are spiritual in some way. Perhaps to us as Christians or Buddhists or whatever we happen to be, we consider it strange or bizarre. But always something is worshipped. There is a reason for that. Perhaps Matthew Alper has the answer. Perhaps Matthew, I am fast blasted by Lexi in Seattle, Washington. We have lungs because there is air. We have mouths because there is food. We have eyes because there is light. Doesn't it follow that we have a god center of the brain, because there is a God. Seems logical to me. Anyway, we were, I think, stuck at the amygdala.
 
 [01:06:54] Matthew Alper:  
-I will answer that question. I will go back later as to why do we have this.
+And I will answer that question. I will go back later as to why do we have this.
 
 [01:06:59] Art Bell:  
 All right.
