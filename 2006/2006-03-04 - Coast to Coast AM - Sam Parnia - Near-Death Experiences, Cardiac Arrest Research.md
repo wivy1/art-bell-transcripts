@@ -62,10 +62,10 @@ Well, you see, the more of those things you see flying around. then then the les
 What do you think?
 
 [00:16:48] Art Bell:  
-I guess you know it's as good a theory as any I've heard. You
+I guess you know it's as good a theory as any I've heard.
 
 [00:16:52] Caller 1 (Mike):  
-Know, my brother, my brother saw. I'm guessing thirty years ago. He told me about three triangular shaped objects going to the sky silently.
+You know, my brother, my brother saw. I'm guessing thirty years ago. He told me about three triangular shaped objects going to the sky silently.
 
 [00:17:01] Art Bell:  
 Yes.
@@ -245,10 +245,10 @@ Hello, Jeff.
 And I have been a long-time avid listener of your program, and I do a little newsletter put promote in from your program,
 
 [00:26:45] Art Bell:  
-Promoting the program. It's
+Promoting the program.
 
 [00:26:46] Caller 4 (Jeff):  
-Called the Chronicles of the Ambassador. I'm sci-fi, but I've been an avid watcher of the weather, and I have a feeling that before all this really super bizarre stuff, which is already gets a little thicker, we'll probably see a little heavier UFO activity.
+It's called the Chronicles of the Ambassador. I'm sci-fi, but I've been an avid watcher of the weather, and I have a feeling that before all this really super bizarre stuff, which is already gets a little thicker, we'll probably see a little heavier UFO activity.
 
 [00:27:04] Art Bell:  
 You think that the the climate change, the environment, is connected to the presence of others?
