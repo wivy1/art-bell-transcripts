@@ -2388,7 +2388,7 @@ Well, I will say I was skeptical, but since that day, I am no longer a skeptic o
 No, and no, we don't really have that advertisement here. What affiliate do you listen to?
 
 [02:33:57] Caller 50:  
-I listen to a couple. Listen to a KBC and KOGO in Southern California.
+I listen to a couple. Listen to KABC and KOGO in Southern California.
 
 [02:34:02] Art Bell:  
 All right. Well, one of those stations, I'm sure, is running that as a local ad.
