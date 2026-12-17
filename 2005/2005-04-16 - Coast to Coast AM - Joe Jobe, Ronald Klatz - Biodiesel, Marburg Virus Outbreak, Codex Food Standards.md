@@ -5,7 +5,7 @@
 **Topics:** Biodiesel, Marburg Virus Outbreak, Codex Food Standards  
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good weekend as it begins, and welcome to this program that covers all the world's time zones ever so well, called Coast to Coast AM. I am its host throughout the weekend. My name is Art Bell, and before we get to this evening's first guest, and we do have one in the first hour, all about biodiesel. And if you've been to the gas pump lately, this will be a big duh for everybody. We've got to have it, and we've got to have it right away. Actually, in my opinion, at any rate, we'll get to that in a moment. Just a couple of things. One, my webcam photo this night. No, that is not a new kitten in our household. Although Ramona and myself have talked about the possibility of having a kitten, of getting a kitten, and we'd really love to have one, but we have four cats: one, two, three, four cats. And you know, the cat box already is jumbo size. So we just really we, but boy, when you look at this little face, now it's a it's a picture of a cat who, well, of course it's kitten, and its entire life is wrapped up in this ball of twine. You know how cats are with balls of twine, right? And obviously, it has been playing with this ball of twine for a long, long time. So long that, like most kittens do, they just fall asleep in place. This little guy, you can tell he was in love, just in love, and he just decided that he couldn't do it anymore. He was tired, and he went to sleep on the ball of twine. It's quite a photograph. That's on the the webcam. Now, this is much more serious. I have any number of emails from people who watch the Princeton Eggs. The Princeton Eggs are actually just individual computers generating random numbers and then reporting back to the mother hen at Princeton University in something called the Human Consciousness Project. And going back now with a long, honorable track record, these eggs seem to register human consciousness before. This is a key word. Before the actual event occurs. Now the track record is so far better than any any psychic that I know. There's something about when something big is about to happen. These eggs go berserk. You see, when these random number generators begin to generate non-random numbers, they start to become non-random. Then the alarms go off. Quite literally, the alarms go off. You can see all of these world's so-called eggs on a graph with a kind of a heartbeat sound in the background. And then when things start to go berserk, or maybe that's that's an inaccurate usage of it is of that where they don't go berserk. They seem to go berserk from a pictorial, graphic point of view, but in fact they're becoming non-random, and that's a reason for worry. Looking back, the number of years a project has been in place, its hit rate is well, just about cannot be argued. At any rate, if you want to know more about the Princeton eggs, and it's one hell of a subject, go to Google and put in black box, and and then Princeton, black box, and then Princeton, and it will take you to an article that will explain all about the experiments being done at Princeton, and the reason I did all this setup is I have a whole bunch of emails. I'll read you a couple. Hey Art, as of twenty one thirty sixteen April oh five, the eggs at the Global Consciousness Project are extremely active. Dings, nearly every beat, multiple dings, gongs every two to three beats. Or this from John: Hey Art, we're in for some deep doo doo. I've been monitoring the Global Consciousness Project for about two years now, and the beeps and gongs are absolutely off the hook today. So, I don't know. Keep your heads low out there. In a moment, Joe Jobe is the executive director for the National Biodiesel Board, the NBB, is the National Trade Association representing biodiesel industry as the coordinating body for biodiesel research and development here in the U.S. Its members include feedstock producers, processors, soybean commodity boards, biodiesel suppliers, and fuel marketers and distributors. Joe has been with the NBB since 1997. Has served as the executive director since 1999, January of that year. Joe's duties included serving as the principal investigator for the 2.2 million dollar biodiesel health effects testing program. Ha ha! Joe became interested in agricultural, environmental, and energy issues. Growing up on a farm in central Missouri, prior to working for the NBB, Joe was a fraud investigator for the Missouri Attorney General's Office. So, if there was any fraud involved in the whole biodiesel thing, you just know Joe would sniff it out in a moment. We've got lots of questions for Joe, as you might imagine. Radio. This last week, Ramona and myself went down to the Phoenix area in the RV, you know, a big old thirty-seven foot diesel pusher RV that I've got. Most of the time we drive a little Geo Metro around, but we took the RV. And let me tell you, baby, I I don't have to tell you, right? You drive, you know. The prices of fuel are becoming scary, scary individually and scary as a nation because it will affect everything. Everything you own, everything you use, is all transported to you by big trucks with big diesel engines. And so this is a big topic, really big topic. Gasoline, the cost of gasoline, what we can do. Here's Joe Jobe. Joe, welcome to the program.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good weekend as it begins, and welcome to this program that covers all the world's time zones ever so well, called Coast to Coast AM. I am its host throughout the weekend. My name is Art Bell, and before we get to this evening's first guest, and we do have one in the first hour, all about biodiesel. And if you've been to the gas pump lately, this will be a big duh for everybody. We've got to have it, and we've got to have it right away. Actually, in my opinion, at any rate, we'll get to that in a moment. Just a couple of things. One, my webcam photo this night. No, that is not a new kitten in our household. Although Ramona and myself have talked about the possibility of having a kitten, of getting a kitten, and we'd really love to have one, but we have four cats: one, two, three, four cats. And you know, the cat box already is jumbo size. So we just really we, but boy, when you look at this little face, now it's a it's a picture of a cat who, well, of course it's kitten, and its entire life is wrapped up in this ball of twine. You know how cats are with balls of twine, right? And obviously, it has been playing with this ball of twine for a long, long time. So long that, like most kittens do, they just fall asleep in place. This little guy, you can tell he was in love, just in love, and he just decided that he couldn't do it anymore. He was tired, and he went to sleep on the ball of twine. It's quite a photograph. That's on the webcam. Now, this is much more serious. I have any number of emails from people who watch the Princeton Eggs. The Princeton Eggs are actually just individual computers generating random numbers and then reporting back to the mother hen at Princeton University in something called the Human Consciousness Project. And going back now with a long, honorable track record, these eggs seem to register human consciousness before. This is a key word. Before the actual event occurs. Now the track record is so far better than any psychic that I know. There's something about when something big is about to happen. These eggs go berserk. You see, when these random number generators begin to generate non-random numbers, they start to become non-random. Then the alarms go off. Quite literally, the alarms go off. You can see all of these world's so-called eggs on a graph with a kind of a heartbeat sound in the background. And then when things start to go berserk, or maybe that's that's an inaccurate usage of it is of that where they don't go berserk. They seem to go berserk from a pictorial, graphic point of view, but in fact they're becoming non-random, and that's a reason for worry. Looking back, the number of years a project has been in place, its hit rate is well, just about cannot be argued. At any rate, if you want to know more about the Princeton eggs, and it's one hell of a subject, go to Google and put in black box, and then Princeton, black box, and then Princeton, and it will take you to an article that will explain all about the experiments being done at Princeton, and the reason I did all this setup is I have a whole bunch of emails. I'll read you a couple. Hey Art, as of twenty one thirty sixteen April oh five, the eggs at the Global Consciousness Project are extremely active. Dings, nearly every beat, multiple dings, gongs every two to three beats. Or this from John: Hey Art, we're in for some deep doo doo. I've been monitoring the Global Consciousness Project for about two years now, and the beeps and gongs are absolutely off the hook today. So, I don't know. Keep your heads low out there. In a moment, Joe Jobe is the executive director for the National Biodiesel Board, the NBB, is the National Trade Association representing biodiesel industry as the coordinating body for biodiesel research and development here in the U.S. Its members include feedstock producers, processors, soybean commodity boards, biodiesel suppliers, and fuel marketers and distributors. Joe has been with the NBB since 1997. Has served as the executive director since 1999, January of that year. Joe's duties included serving as the principal investigator for the 2.2 million dollar biodiesel health effects testing program. Ha ha! Joe became interested in agricultural, environmental, and energy issues. Growing up on a farm in central Missouri, prior to working for the NBB, Joe was a fraud investigator for the Missouri Attorney General's Office. So, if there was any fraud involved in the whole biodiesel thing, you just know Joe would sniff it out in a moment. We've got lots of questions for Joe, as you might imagine. Radio. This last week, Ramona and myself went down to the Phoenix area in the RV, you know, a big old thirty-seven foot diesel pusher RV that I've got. Most of the time we drive a little Geo Metro around, but we took the RV. And let me tell you, baby, I I don't have to tell you, right? You drive, you know. The prices of fuel are becoming scary, scary individually and scary as a nation because it will affect everything. Everything you own, everything you use, is all transported to you by big trucks with big diesel engines. And so this is a big topic, really big topic. Gasoline, the cost of gasoline, what we can do. Here's Joe Jobe. Joe, welcome to the program.
 
 [00:07:30] Joe Jobe:  
 Thank you, Art. Pleasure to be here. I'm very, very honored to be invited on your show.
@@ -14,7 +14,7 @@ Thank you, Art. Pleasure to be here. I'm very, very honored to be invited on you
 Well, we're honored to have you. All of a sudden, this is a really, really big topic because, oh well, because everybody's feeling the shock out there right now. God, it's awful.
 
 [00:07:47] Joe Jobe:  
-Well, yeah, absolutely, and and you know, we've been working on energy issues for forever, and we've been working on biodiesel for you know over a decade. But it really hits home when those when those fuel prices spike up, and that's when only when it really hits the pocketbook do people really want to think about it.
+Well, yeah, absolutely, and you know, we've been working on energy issues for forever, and we've been working on biodiesel for you know over a decade. But it really hits home when those fuel prices spike up, and that's when only when it really hits the pocketbook do people really want to think about it.
 
 [00:08:10] Art Bell:  
 Well, it's hit. It's hit, Joe. It's here. So people are definitely thinking about. There's a lot of things that we all want to know about diesel. I had Willie Nelson on the program about three weeks ago, and Willie said he's got a series of fueling stations for diesel, and he said the following: that there's no problem with diesel. He said you can take it any trucker on the road right now. God knows there are millions of them. Many of them listening to me can make their next fill up biodiesel, something made out of soybeans essentially, and they can put it right in the truck with no conversion, no problem, no mess, no fuss. Just go fill up and use it like you use your regular diesel. Is that right?
@@ -32,43 +32,37 @@ Yeah. Now it's not the same thing as just the crude vegetable oil that you would
 Right.
 
 [00:09:15] Joe Jobe:  
-But you take that product, and it and it can actually be any natural vegetable oil or animal fat. Animal fats, any triglyceride source.
+But you take that product, and it can actually be any natural vegetable oil or animal fat. Animal fats, any triglyceride source.
 
-[00:09:25] Unknown Speaker 1:  
+[00:09:25] Art Bell:  
 Okay.
 
 [00:09:26] Joe Jobe:  
-Natural oil, vegetable oil or animal fat: corn oil, sunflower oil, canola. We use primarily soybeans in this country because that's our primary oil seed crop. In Europe, the primary oil seed crop is rapeseed oil, which is the same as we know of as canola oil in this country, but you take the vegetable oil and you react it with an alcohol to remove the glycerin, and the glycerin is sold as a as a byproduct for cosmetics and pharmaceuticals and other industrial chemicals, and the the remaining compound is called an alkyl ester. That's a chemical name for biodiesel, and acts very chemically similar to diesel fuel in a diesel engine, except that it is ten times less toxic than table salt.
+Natural oil, vegetable oil or animal fat: corn oil, sunflower oil, canola. We use primarily soybeans in this country because that's our primary oil seed crop. In Europe, the primary oil seed crop is rapeseed oil, which is the same as we know of as canola oil in this country, but you take the vegetable oil and you react it with an alcohol to remove the glycerin, and the glycerin is sold as a byproduct for cosmetics and pharmaceuticals and other industrial chemicals, and the remaining compound is called an alkyl ester. That's a chemical name for biodiesel, and acts very chemically similar to diesel fuel in a diesel engine, except that it is ten times less toxic than table salt.
 
 [00:10:17] Art Bell:  
-All right, here we go. This I I want to ask some questions here, one at a time. All right, because it's so important. Everybody's worried about global warming, and so we want to know how does this biodiesel compared compared to regular diesel, for example, in terms of what it's going to do to the environment.
+All right, here we go. This I want to ask some questions here, one at a time. All right, because it's so important. Everybody's worried about global warming, and so we want to know how does this biodiesel compare to regular diesel, for example, in terms of what it's going to do to the environment.
 
 [00:10:35] Joe Jobe:  
-Right. Well, what you have to do in turn in in order to examine the impacts on global warming is you have to do a wheel to wells analysis. The Department of Energy did that wheels to wells analysis. In other words, you look at all of the inputs that it takes to produce biodiesel. In other words, sure,
+Right. Well, what you have to do in turn in order to examine the impacts on global warming is you have to do a wheel to wells analysis. The Department of Energy did that wheels to wells analysis. In other words, you look at all of the inputs that it takes to produce biodiesel. In other words, sure.
 
 [00:10:56] Art Bell:  
-Sure, the the cost to produce it,
-
-[00:10:58] Joe Jobe:  
-Energy
-
-[00:10:59] Art Bell:  
-And so forth.
+Sure, the cost to produce it, energy and so forth.
 
 [00:11:00] Joe Jobe:  
-Yep. All of the energy costs, all of the fertilizers, and all of those things to grow the soybeans and and to harvest them and to process the vegetable oil and turn it into biodiesel and use it. All of those things.
+Yep. All of the energy costs, all of the fertilizers, and all of those things to grow the soybeans and to harvest them and to process the vegetable oil and turn it into biodiesel and use it. All of those things.
 
 [00:11:14] Art Bell:  
 Okay.
 
 [00:11:15] Joe Jobe:  
-Department of Energy did did that analysis, and what they determined was that there is an 80% reduction in carbon dioxide compared to to regular diesel fuel.
+Department of Energy did that analysis, and what they determined was that there is an 80% reduction in carbon dioxide compared to regular diesel fuel.
 
 [00:11:27] Art Bell:  
 Holy mackerel!
 
 [00:11:29] Joe Jobe:  
-And
+And -
 
 [00:11:29] Art Bell:  
 80%.
@@ -83,16 +77,16 @@ Yeah, that's right. So 80% less.
 80%. 79%, 78.9%.
 
 [00:11:40] Art Bell:  
-That's that's very serious indeed. So it's environmentally friendly compared to what we have now. Is the true answer?
+That's very serious indeed. So it's environmentally friendly compared to what we have now. Is the true answer?
 
 [00:11:48] Joe Jobe:  
 Yes.
 
 [00:11:49] Art Bell:  
-Ah, what about human health in general? We we talked about the environment, the air, and the atmosphere, and all the rest. But what about human health? We've all been behind diesel engines that are kind of dirty, and they smell awful.
+Ah, what about human health in general? We talked about the environment, the air, and the atmosphere, and all the rest. But what about human health? We've all been behind diesel engines that are kind of dirty, and they smell awful.
 
 [00:12:06] Joe Jobe:  
-Yes, there've been behind a school bus. You know, all those school children are are up in there, and and the school bus is just billowing black smoke, and you can't hardly drive behind it.
+Yes, there've been behind a school bus. You know, all those school children are up in there, and the school bus is just billowing black smoke, and you can't hardly drive behind it.
 
 [00:12:18] Art Bell:  
 Anybody who drives knows what it smells like.
@@ -104,13 +98,13 @@ Exactly.
 So, how would this be different?
 
 [00:12:23] Joe Jobe:  
-Well, the primary there there are a couple of primary differences. First of all, that diesel fuel that's in that school bus has sulfur in it, and biodiesel essentially has no sulfur. And the second thing is biodiesel is it contains oxygen. It's about 11% oxygen by weight, whereas diesel fuel is just a straight hydrocarbon. It has no has no oxygen, and that the presence of oxygen causes it to burn more completely and combust more fully. And so the result, when you burn biodiesel in a diesel engine, is that it creates less of those particulates. That's what you see in that black smoke.
+Well, the primary there are a couple of primary differences. First of all, that diesel fuel that's in that school bus has sulfur in it, and biodiesel essentially has no sulfur. And the second thing is biodiesel is it contains oxygen. It's about 11% oxygen by weight, whereas diesel fuel is just a straight hydrocarbon. It has no oxygen, and that the presence of oxygen causes it to burn more completely and combust more fully. And so the result, when you burn biodiesel in a diesel engine, is that it creates less of those particulates. That's what you see in that black smoke.
 
 [00:13:06] Art Bell:  
 What about horsepower? What about efficiency for the engine? Are the engines going to be every bit as powerful as they are now?
 
 [00:13:15] Joe Jobe:  
-Yeah, well, pure biodiesel is is very comparable to to number two diesel fuel. It has slightly less of the slightly less energy content to number two diesel fuel. It has more similar to number one diesel fuel.
+Yeah, well, pure biodiesel is very comparable to number two diesel fuel. It has slightly less of the slightly less energy content to number two diesel fuel. It has more similar to number one diesel fuel.
 
 [00:13:31] Art Bell:  
 Would I notice the difference if I put a tank of bio in my RV diesel RV? Would I notice?
@@ -128,13 +122,13 @@ Less.
 Less. Oh, 7% less. Oh,
 
 [00:13:53] Joe Jobe:  
-That's if you're using pure pure biodiesel. But most biodiesel currently is is being used in blends, and the most common blend is a 20% blend of biodiesel with 80% petroleum. And the reason for that there's a couple of reasons. First of all, the the 20% blend because biodiesel is an alternative fuel, it is more expensive currently than conventional petroleum-based fossil fuels because you know if
+That's if you're using pure pure biodiesel. But most biodiesel currently is being used in blends, and the most common blend is a 20% blend of biodiesel with 80% petroleum. And the reason for that there's a couple of reasons. First of all, the 20% blend because biodiesel is an alternative fuel, it is more expensive currently than conventional petroleum-based fossil fuels because you know if
 
 [00:14:21] Art Bell:  
 You tell me maybe you know why, but diesel used to be much less than even regular gas, and then it surpassed regular gas. And damn, if its price isn't headed toward you know the more expensive gas. So what's up with that?
 
 [00:14:37] Joe Jobe:  
-Yeah, it is a very strange thing that that I can't I can't explain. Other than it does flip flop. It most people believe that it is always it's always been cheaper, but it does flip flop because diesel is somewhat of a seasonal fuel. In the in the summer, more people are traveling. They're using more gasoline. People are taking vacations. They're getting out on the road. They're, you know, going to Yellowstone Park, whatever.
+Yeah, it is a very strange thing that I can't explain. Other than it does flip flop. It most people believe that it is always it's always been cheaper, but it does flip flop because diesel is somewhat of a seasonal fuel. In the summer, more people are traveling. They're using more gasoline. People are taking vacations. They're getting out on the road. They're, you know, going to Yellowstone Park, whatever.
 
 [00:15:07] Art Bell:  
 Yes.
@@ -146,25 +140,25 @@ In the winter time, they're using, you know, they're gearing up for Christmas, w
 Huh.
 
 [00:15:31] Joe Jobe:  
-And. So
+And -
 
 [00:15:32] Art Bell:  
-It's just supply and demand.
+So it's just supply and demand.
 
 [00:15:33] Joe Jobe:  
-It's supply and demand, but typically diesel fuel is has been less expensive. But right now, it it is more expensive than gasoline, which is is a strange anomaly, and I don't know why that is.
+It's supply and demand, but typically diesel fuel is has been less expensive. But right now, it is more expensive than gasoline, which is a strange anomaly, and I don't know why that is.
 
 [00:15:48] Art Bell:  
-I don't either, but we all suspect the worst. That is in terms of I don't know, dirty, rotten dealings on the part of the oil companies that are raping us. So, at what price level is diesel profitable? I mean, is there a price point as as the price of gas and number two diesel goes up? Is there a price point where biodiesel becomes even more attractive?
+I don't either, but we all suspect the worst. That is in terms of I don't know, dirty, rotten dealings on the part of the oil companies that are raping us. So, at what price level is diesel profitable? I mean, is there a price point as the price of gas and number two diesel goes up? Is there a price point where biodiesel becomes even more attractive?
 
 [00:16:18] Joe Jobe:  
-Yes. The first of all, back in terms of the comparison to diesel and gasoline, one thing you know, most Americans don't really have a very good. The general public, the U.S. general consuming public, doesn't have a really good concept about diesel technology. Most people think in terms of gasoline because their personal vehicle is a gasoline vehicle. Only about 2% of Americans drive a diesel vehicle, which is is
+Yes. The first of all, back in terms of the comparison to diesel and gasoline, one thing you know, most Americans don't really have a very good concept. The general public, the U.S. general consuming public, doesn't have a really good concept about diesel technology. Most people think in terms of gasoline because their personal vehicle is a gasoline vehicle. Only about 2% of Americans drive a diesel vehicle, which is -
 
 [00:16:50] Art Bell:  
-That right?
+Is that right?
 
 [00:16:51] Joe Jobe:  
-Which is unique because
+Which is unique because -
 
 [00:16:52] Art Bell:  
 Did you say 2%?
@@ -173,7 +167,7 @@ Did you say 2%?
 2%.
 
 [00:16:55] Art Bell:  
-2% of Americans drive diesel. That's incredible. All right, look. Again, I've got this RV that's a diesel pusher, and I can tell you there's no difference between diesel and and gasoline in terms of of the way a vehicle performs. Period. Except the diesel gets better mileage than the the gas engine.
+2% of Americans drive diesel. That's incredible. All right, look. Again, I've got this RV that's a diesel pusher, and I can tell you there's no difference between diesel and gasoline in terms of the way a vehicle performs. Period. Except the diesel gets better mileage than the gas engine.
 
 [00:17:13] Joe Jobe:  
 Right. And it's unique in to America because Europe, for example, about well, it's different country by country, but on average, more than half of the cars on the road are diesel.
@@ -182,7 +176,7 @@ Right. And it's unique in to America because Europe, for example, about well, it
 In Europe.
 
 [00:17:30] Joe Jobe:  
-In Europe, and the reason for that is because they that the fuel cost is higher. It's significantly higher at the pump. It is you know in some cases well, it's euros per liter, but it translated into into dollars per gallon. It's sometimes $5 a gallon.
+In Europe, and the reason for that is because they that the fuel cost is higher. It's significantly higher at the pump. It is you know in some cases well, it's euros per liter, but it translated into dollars per gallon. It's sometimes $5 a gallon.
 
 [00:17:50] Art Bell:  
 $5 a gallon.
@@ -191,16 +185,16 @@ $5 a gallon.
 So, so
 
 [00:17:52] Art Bell:  
-People, you're telling me people switch because it is better mileage, and they've got such high prices they can't afford not to do it.
+People, you're telling me people switch because it is better mileage, and they've got such high prices they can't afford not to do it?
 
 [00:17:58] Joe Jobe:  
 Exactly, fuel efficiency is much more important there, and a diesel engine is 30% to 50% more fuel efficient.
 
 [00:18:06] Art Bell:  
-I know, it's astounding. Well, why have we not followed suit in in America? Just because our prices haven't been that high, or they've been artificially low, or what?
+I know, it's astounding. Well, why have we not followed suit in America? Just because our prices haven't been that high, or they've been artificially low, or what?
 
 [00:18:17] Joe Jobe:  
-No, it's because American consumers have a very long, stubborn memory for failed experiments. And if you recall back in the in the eighties, there was a failed introduction of diesel cars with the with the Oldsmobile cars that they took a gasoline engine, they converted it to diesel, and it was it was was horrible. It was stinky and smoky and smelly, and you had to plug it in.
+No, it's because American consumers have a very long, stubborn memory for failed experiments. And if you recall back in the eighties, there was a failed introduction of diesel cars with the Oldsmobile cars that they took a gasoline engine, they converted it to diesel, and it was horrible. It was stinky and smoky and smelly, and you had to plug it in.
 
 [00:18:44] Art Bell:  
 All true, but now we've got the Mercedes diesel, right?
@@ -209,25 +203,25 @@ All true, but now we've got the Mercedes diesel, right?
 Exactly, but that failed introduction. People just, you know, the word was out, and it still lingers today that you don't want anything to do with a diesel car because it's just bad. But yeah,
 
 [00:19:01] Art Bell:  
-I I thought the opposite.
+I thought the opposite.
 
 [00:19:04] Joe Jobe:  
-Well, you know, you might you might poll some some listeners and see what they think. You know, people that are not very familiar with with diesel, there is a there is a stigma to diesel cars. It's that same stigma that everybody knows. You know, following that same black smoky school bus.
+Well, you know, you might poll some listeners and see what they think. You know, people that are not very familiar with diesel, there is a stigma to diesel cars. It's that same stigma that everybody knows. You know, following that same black smoky school bus.
 
 [00:19:25] Art Bell:  
 Oh sure.
 
 [00:19:26] Joe Jobe:  
-And and there's a stigma on performance because the the diesels were very slow and doggy and they were just awful and but but diesel technology has dramatically improved.
+And there's a stigma on performance because the diesels were very slow and doggy and they were just awful and but diesel technology has dramatically improved.
 
 [00:19:40] Art Bell:  
-Well, if it's so, you know, it's not so bad. Obviously, I mean, the whole thing's a a stupid myth. All of our truckers drive diesel or almost. I what the high ninety percentile drive 100%. 100%. Okay, there you go. They all drive diesel trucks, so that's what moves our goods across America. How's how's it get better than that?
+Well, if it's so, you know, it's not so bad. Obviously, I mean, the whole thing's a stupid myth. All of our truckers drive diesel or almost. I what the high ninety percentile drive 100%. 100%. Okay, there you go. They all drive diesel trucks, so that's what moves our goods across America. How's it get better than that?
 
 [00:20:04] Joe Jobe:  
-Yeah, well, that's true. But the passenger cars right now, well, before this year, if you wanted to buy an American-made diesel vehicle, you had to you had to buy a three-quarter ton pickup, which is what I drove for the last five years. is a is an F three fifty pickup with a Power Stroke seven point three liter engine. Just absolutely loved it. But they do have Mercedes has been offering diesels diesel cars since the well since the late sixties, but in a in a very high performance vehicle since the eighties. I have one now, an eighty seven Mercedes Benz, a little four cylinder, and gets thirty seven miles to the gallon. It's wonderful.
+Yeah, well, that's true. But the passenger cars right now, well, before this year, if you wanted to buy an American-made diesel vehicle, you had to buy a three-quarter ton pickup, which is what I drove for the last five years. Is a, is an F-350 pickup with a Power Stroke 7.3-liter engine. Just absolutely loved it. But they do have Mercedes has been offering diesels diesel cars since the well since the late sixties, but in a very high performance vehicle since the eighties. I have one now, an '87 Mercedes-Benz, a little four-cylinder, and gets 37 miles to the gallon. It's wonderful.
 
 [00:20:55] Art Bell:  
-All right, Joe. Listen, we're coming up on a break, so hold on a moment. Listen, I'll tell you something else. Diesel engines will run two or three times as far before they need maintenance as a regular engine. So what's the matter with people anyway? The truckers know what's going on. Why aren't you four wheelers out there getting smart? Demand diesel diesel engines in your vehicles. If the American people want it, they'll get it.
+All right, Joe. Listen, we're coming up on a break, so hold on a moment. Listen, I'll tell you something else. Diesel engines will run two or three times as far before they need maintenance as a regular engine. So what's the matter with people anyway? The truckers know what's going on. Why aren't you four wheelers out there getting smart? Demand diesel engines in your vehicles. If the American people want it, they'll get it.
 
 [00:21:44] Unknown Speaker 1:  
 My
@@ -236,31 +230,31 @@ My
 Love. Heya, heyo. Heya, heya, heyo. Heya, heya, heyo. Heya, heya, heyo. Heya, heya, heyo.
 
 [00:23:16] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:58] Art Bell:  
-As you know, I'm a night owl, and as a good friend of mine says, that evil, God-forsaken sunshine. You have to be a night person to understand that point of view. But he's a pretty, pretty funny guy. Jim is his name, and he he works, loves the same shift that I love, and that's the all-night shift. I heard him talking one night about he he has to get asleep before the sun actually starts to come up, before that first little evil sliver of sun slips through the the slats and defiles his room. He sounds like Dracula or something, doesn't he? Anyway, he's funny to listen talk talk about it. I drive at night. I'm a night driver. I stay up at night, and so if I drive all night long and ride before the first evil sliver of sunshine, that's just great with me. And being out on the roads, the highways, the the major interstates, forty ten, you know those kind. I would say 90% of the traffic easily is eighteen wheelers. I mean, there's just good zillions of them out there transporting everything that you walk into a store and buy. Everything goes by road. These guys are out there, and believe me, they're out there in force at night. Thousands, millions, and millions and millions of gallons of diesel is required. So whether or not the American people have grasped the significance of having a vehicle that has a diesel engine, doesn't matter. The truck industry grasped it long ago. So there's plenty of market. Plenty of market for diesel. Trust me on that. We've got an expert on it, Joe Jobe, with the National Biodiesel Board, with us, and he'll be right back. Stay right where you are. When the
+As you know, I'm a night owl, and as a good friend of mine says, that evil, God-forsaken sunshine. You have to be a night person to understand that point of view. But he's a pretty, pretty funny guy. Jim is his name, and he works, loves the same shift that I love, and that's the all-night shift. I heard him talking one night about he has to get asleep before the sun actually starts to come up, before that first little evil sliver of sun slips through the slats and defiles his room. He sounds like Dracula or something, doesn't he? Anyway, he's funny to listen talk about it. I drive at night. I'm a night driver. I stay up at night, and so if I drive all night long and ride before the first evil sliver of sunshine, that's just great with me. And being out on the roads, the highways, the major interstates, forty ten, you know those kind. I would say 90% of the traffic easily is eighteen wheelers. I mean, there's just good zillions of them out there transporting everything that you walk into a store and buy. Everything goes by road. These guys are out there, and believe me, they're out there in force at night. Thousands, millions, and millions and millions of gallons of diesel is required. So whether or not the American people have grasped the significance of having a vehicle that has a diesel engine, doesn't matter. The truck industry grasped it long ago. So there's plenty of market. Plenty of market for diesel. Trust me on that. We've got an expert on it, Joe Jobe, with the National Biodiesel Board, with us, and he'll be right back. Stay right where you are. When the
 
 [00:26:05] Ross Mitchell:  
 World.
 
 [00:26:17] Art Bell:  
-Remember, everybody, we're not talking about some future science fiction dream. We're talking about right now. You go to a station that has biodiesel. You can you can fill up your truck and use it just as you would have used the regular diesel. Every bit is good. 80% less harmful to the environment, much less harmful to human beings. Smells a whole lot better, and there's simply no reason not to do it. Or is there, Joe? In other words, the heck, forget the four wheelers for a minute. The big trucks are all using diesel by the millions and millions of gallons. So the market is ready now.
+Remember, everybody, we're not talking about some future science fiction dream. We're talking about right now. You go to a station that has biodiesel. You can fill up your truck and use it just as you would have used the regular diesel. Every bit as good. 80% less harmful to the environment, much less harmful to human beings. Smells a whole lot better, and there's simply no reason not to do it. Or is there, Joe? In other words, the heck, forget the four wheelers for a minute. The big trucks are all using diesel by the millions and millions of gallons. So the market is ready now.
 
 [00:26:58] Joe Jobe:  
-The biggest reason not to use it, Art, is it costs more and the other thing is
+The biggest reason not to use it, Art, is it costs more, and the other thing is -
 
 [00:27:04] Art Bell:  
-Oh no wait stop right there what do you mean it costs more if I fill up with biodiesel as compared to number two diesel right now how much more
+Oh, no, wait. Stop right there. What do you mean it costs more? If I fill up with biodiesel as compared to number two diesel right now, how much more?
 
 [00:27:13] Joe Jobe:  
-Well it differs differs by you know volume purchased and and region and what the what the product's made out of but
+Well, it differs by, you know, volume purchased and region and what the product's made out of, but -
 
 [00:27:25] Art Bell:  
-Give me some kind of average some idea
+Give me some kind of average, some idea.
 
 [00:27:28] Joe Jobe:  
-Yeah it's really tough to say but I'll take a swing at it well okay there are a couple of state incentives that are going on this summer for example the state of Minnesota has passed legislation that by this summer, 2% of all the diesel fuel sold in the state of Minnesota will be biodiesel. So it won't be any more expensive in Minnesota. In Illinois, truckers are using it because they are giving a state sales tax exemption on biodiesel blends.
+Yeah, it's really tough to say, but I'll take a swing at it. Well, okay. There are a couple of state incentives that are going on. This summer, for example, the state of Minnesota has passed legislation that by this summer, 2% of all the diesel fuel sold in the state of Minnesota will be biodiesel. So it won't be any more expensive in Minnesota. In Illinois, truckers are using it because they are giving a state sales tax exemption on biodiesel blends.
 
 [00:28:03] Art Bell:  
 Really?
@@ -276,7 +270,7 @@ You said more expensive.
 How much more expensive by the gallon?
 
 [00:28:16] Joe Jobe:  
-Most of the time, biodiesel is going to be a little bit more. With probably, gosh, it ranges so much. But I'd say B20 might cost might cost anywhere from less expensive to you know let's say 10¢ to 15¢ per gallon more expensive.
+Most of the time, biodiesel is going to be a little bit more. With probably, gosh, it ranges so much. But I'd say B20 might cost anywhere from less expensive to, you know, let's say 10¢ to 15¢ per gallon more expensive.
 
 [00:28:40] Art Bell:  
 Well, that's still significant.
@@ -288,28 +282,28 @@ Yes.
 Now, now let's track along here. If the price of regular diesel and gasoline continues to rise, which it's going to, I wrote down before I started the show my own question: At what price level does biodiesel become profitable, become competitive, competitive and profitable?
 
 [00:29:05] Joe Jobe:  
-Yes. Well, biodiesel is becoming as diesel fuel prices rise. Biodiesel is becoming more and more head to head cost competitive. You know, when I started with the National Biodiesel Board eight years ago, I was, you know, we were doing testing and demonstration. We tested biodiesel in in every diesel engine type and every diesel engine application. More than fifty million successful road miles, and so we were buying it to do testing with. And I was paying routinely $6 a gallon. And at that time, diesel fuel bulk wholesale diesel fuel was about 40¢ a gallon. This bulk wholesale diesel.
+Yes. Well, biodiesel is becoming as diesel fuel prices rise. Biodiesel is becoming more and more head to head cost competitive. You know, when I started with the National Biodiesel Board eight years ago, I was, you know, we were doing testing and demonstration. We tested biodiesel in every diesel engine type and every diesel engine application. More than 50 million successful road miles, and so we were buying it to do testing with. And I was paying routinely $6 a gallon. And at that time, diesel fuel bulk wholesale diesel fuel was about 40¢ a gallon. This bulk wholesale diesel.
 
 [00:29:47] Art Bell:  
 This is back during an early testing phase.
 
 [00:29:50] Joe Jobe:  
-This was back during during the late ' 90s. During that, you know, in that same time period, diesel fuel bulk wholesale diesel fuel has more than tripled.
+This was back during the late '90s. During that, you know, in that same time period, diesel fuel bulk wholesale diesel fuel has more than tripled.
 
 [00:30:01] Art Bell:  
 That's right.
 
 [00:30:01] Joe Jobe:  
-Bio diesel, there's been a number of bio diesel production facilities going into place, and now rather than specialty ordering bio diesel, you're seeing it distributed by tanker truck and rail car and barge and
+Biodiesel, there's been a number of biodiesel production facilities going into place, and now rather than specialty ordering biodiesel, you're seeing it distributed by tanker truck and rail car and barge and -
 
 [00:30:15] Art Bell:  
 Right.
 
 [00:30:15] Joe Jobe:  
-And so, bio diesel is getting less expensive, and it's closing that gap.
+And so, biodiesel is getting less expensive, and it's closing that gap.
 
 [00:30:21] Art Bell:  
-The other thing is Joe, and the reason I'm so anxious, and I know the reason Willie Nelson is so anxious. You know, he's he's been a friend of the farmer for a long time, Joe, the American farmer, and the American farmer is on kind of hard times. But on the other side of the coin, the American farmer is the most efficient farmer, probably, or one of the most efficient in the world. We have a wonderful farming industry, and a fuel like this that comes from the ground would be one hell of a boost for America's farmers, right?
+The other thing is Joe, and the reason I'm so anxious, and I know the reason Willie Nelson is so anxious. You know, he's been a friend of the farmer for a long time, Joe, the American farmer, and the American farmer is on kind of hard times. But on the other side of the coin, the American farmer is the most efficient farmer, probably, or one of the most efficient in the world. We have a wonderful farming industry, and a fuel like this that comes from the ground would be one hell of a boost for America's farmers, right?
 
 [00:30:56] Joe Jobe:  
 America's farmers, absolutely, definitely, but America's food consumers and Americans in general, because it's going to help the economy. When you crush a soybean, you get 80% protein meal and 20% oil.
@@ -326,7 +320,7 @@ And it's somewhat of a byproduct,
 Or in this case, fuel.
 
 [00:31:23] Joe Jobe:  
-In this case, fuel. Well, there's been three economic studies done in the last two years, independent studies that have been done, all of them conclude a couple of very important things. One of the very interesting conclusions is that the increased utilization of soybean oil for biodiesel will will allow the meal portion of the oil to have to absorb less of the value, while the oil portion of the soybean is absorbing more of the value. So what happens is the the meal will actually be sold as food and feed. The meal will actually be cheaper to domestic livestock producers and as food and feed in international protein markets. While while the oil is then used for biodiesel, and it increases the manufacturing sector and decreases imported petroleum, which is our single largest component of our national trade.
+In this case, fuel. Well, there's been three economic studies done in the last two years, independent studies that have been done, all of them conclude a couple of very important things. One of the very interesting conclusions is that the increased utilization of soybean oil for biodiesel will allow the meal portion of the oil to have to absorb less of the value, while the oil portion of the soybean is absorbing more of the value. So what happens is the meal will actually be sold as food and feed. The meal will actually be cheaper to domestic livestock producers and as food and feed in international protein markets. While while the oil is then used for biodiesel, and it increases the manufacturing sector and decreases imported petroleum, which is our single largest component of our national trade.
 
 [00:32:28] Art Bell:  
 Joe, big question: If we made a sudden move, if America made a sudden move to biodiesel, are we equipped agriculturally now in America to produce sufficient amounts?
@@ -335,7 +329,7 @@ Joe, big question: If we made a sudden move, if America made a sudden move to bi
 Well, we will. I won't say never, but it is unlikely that we are going to be able to completely displace all diesel fuel out there.
 
 [00:32:58] Art Bell:  
-I didn't say that
+I didn't say that.
 
 [00:32:59] Joe Jobe:  
 Biodiesel.
@@ -350,16 +344,16 @@ Okay.
 But if we made a very large switch toward biodiesel or blends, whatever, is our agricultural situation ready to handle that much production?
 
 [00:33:13] Joe Jobe:  
-Yes. Well, it depends on what, how much production you mean. But the the agricultural sector is responding to the market right now because we're in a we are in a vast era of growth. Last year, Congress passed and the president signed a biodiesel tax credit, first ever tax credit for biodiesel that is similar to the ethanol tax credit, and that has gone into place. And we our manufacturers are there's about twenty biodiesel manufacturing plants nationwide-they are spitting out as much fuel as they can produce right now. There are more plants going into place. There are two 30 million gallon a year plants going in in Minnesota alone, and there's about 20 going in nationwide. The market is responding to that. Agriculture is responding to that, and agriculture will and can and does have agricultural shifts and an agricultural response. And if we continue to use more and more biodiesel, agricultural responses can take on the the result of shifting to more higher oil seed crops, for example.
+Yes. Well, it depends on what, how much production you mean. But the agricultural sector is responding to the market right now because we're in a we are in a vast era of growth. Last year, Congress passed and the president signed a biodiesel tax credit, first ever tax credit for biodiesel that is similar to the ethanol tax credit, and that has gone into place. And we our manufacturers are there's about twenty biodiesel manufacturing plants nationwide-they are spitting out as much fuel as they can produce right now. There are more plants going into place. There are two 30 million gallon a year plants going in in Minnesota alone, and there's about 20 going in nationwide. The market is responding to that. Agriculture is responding to that, and agriculture will and can and does have agricultural shifts and an agricultural response. And if we continue to use more and more biodiesel, agricultural responses can take on the result of shifting to more higher oil seed crops, for example.
 
 [00:34:25] Art Bell:  
 Joe, I wonder what it'll do for the, for example, the soy market. I wonder if the soy market will go berserk, realizing there's a sudden call for lots of soy production. Is soy suddenly going to be a much more valuable commodity, meaning a better life for the farmers? I'm really interested in that.
 
 [00:34:46] Joe Jobe:  
-It it will, and soybeans are already facing, and the soybean market and soybean farmers are already facing a lot of threats because Brazil is going. They are. They have almost unlimited potential to to put more and more and more acres into soybeans, competing with U.S. soybean markets, and they are. and imports, soybean imports, both the oil, the meal, the whole beans, and the processing, are all you know increasing from Brazil and South America, but primarily Brazil, but all South America. And there are other threats in the edible oils market that are threatening the value of U.S. soybeans and U.S. soybean farmers. And biodiesel is offering a tremendous opportunity to to hedge those threats. You know some of the discussions about trans trans fatty acids and some of those other things. Biodiesel is offering an opportunity to hedge those threats to U.S. soybean.
+It will, and soybeans are already facing, and the soybean market and soybean farmers are already facing a lot of threats because Brazil is going. They are. They have almost unlimited potential to put more and more and more acres into soybeans, competing with U.S. soybean markets, and they are. and imports, soybean imports, both the oil, the meal, the whole beans, and the processing, are all you know increasing from Brazil and South America, but primarily Brazil, but all South America. And there are other threats in the edible oils market that are threatening the value of U.S. soybeans and U.S. soybean farmers. And biodiesel is offering a tremendous opportunity to hedge those threats. You know some of the discussions about trans fatty acids and some of those other things. Biodiesel is offering an opportunity to hedge those threats to U.S. soybean farmers.
 
 [00:35:56] Art Bell:  
-All right. How much does the the cost, the current cost of biodiesel, have to do with its limited production. In other words, if production were to crank up on the national level to the area where I think we all would hope it would, wouldn't that also bring the price tend to bring the price down?
+All right. How much does the cost, the current cost of biodiesel, have to do with its limited production? In other words, if production were to crank up on the national level to the area where I think we all would hope it would, wouldn't that also bring the price tend to bring the price down?
 
 [00:36:13] Joe Jobe:  
 Yes, it absolutely would. What we're moving to, what we're likely to move to in the in the coming years, beginning next year, diesel fuel, on road diesel fuel, and all the all your listeners out there that are truckers already know about this because truckers are. I have in my experience, truckers are very well informed and they know their business. Oh yes, your trucker audience out there knows that beginning next year there's going to be a 97% reduction in sulfur in diesel fuel in on on-road diesel fuel,
@@ -368,31 +362,31 @@ Yes, it absolutely would. What we're moving to, what we're likely to move to in 
 Right?
 
 [00:36:46] Joe Jobe:  
-And that is a that's going to create tremendous opportunity for biodiesel because the the refinery process to remove that sulfur also removes the lubricating characteristic of the fuel because the diesel engine, diesel fuel injection system relies on the fuel to keep its rotors and seals and gaskets and pumps all properly lubricated,
+And that is a that's going to create tremendous opportunity for biodiesel because the refinery process to remove that sulfur also removes the lubricating characteristic of the fuel because the diesel engine, diesel fuel injection system relies on the fuel to keep its rotors and seals and gaskets and pumps all properly lubricated,
 
 [00:37:09] Art Bell:  
 Right?
 
 [00:37:10] Joe Jobe:  
-Well, because that that removal of sulfur also removes lubricity. There's most of the diesel fuel is going to have to have a lubricity additive added back to it. Biodiesel is highly effective as a lubricity additive. 1% biodiesel can improve lubricity by as much as 65%.
+Well, because that removal of sulfur also removes lubricity. There's most of the diesel fuel is going to have to have a lubricity additive added back to it. Biodiesel is highly effective as a lubricity additive. 1% biodiesel can improve lubricity by as much as 65%.
 
 [00:37:27] Art Bell:  
 Wow!
 
 [00:37:28] Joe Jobe:  
-So it is. Wow! It is very likely that what will happen is, as we move forward into the into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we we have the opportunity to, in the very near term, to immediately displace up to 5% of our of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
+So it is. Wow! It is very likely that what will happen is, as we move forward into the into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we have the opportunity to, in the very near term, to immediately displace up to 5% of our of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
 
 [00:38:13] Art Bell:  
-Got it. All right, listen, Joe. Question: You were a fraud investigator for the Missouri Attorney General's office, so you you look at the. You I'm sure your mind still tends to look for the holes, for the catches, for the, you know, fraud's a strong word, but I mean, you know, if there's something wrong with an idea like biodiesel, seems to me you would have sniffed it out and found it by now.
+Got it. All right, listen, Joe. Question: You were a fraud investigator for the Missouri Attorney General's office, so you look at the. You I'm sure your mind still tends to look for the holes, for the catches, for the, you know, fraud's a strong word, but I mean, you know, if there's something wrong with an idea like biodiesel, seems to me you would have sniffed it out and found it by now.
 
 [00:38:38] Joe Jobe:  
-Yes, one would one would hope that I would have, and you know, really, the the magic about biodiesel is it works. It works, and it it really is as simple as we.
+Yes, one would hope that I would have, and you know, really, the magic about biodiesel is it works. It works, and it really is as simple as we.
 
 [00:38:53] Art Bell:  
 No catch. No catches, Joe. That you found really.
 
 [00:38:57] Joe Jobe:  
-You know there, there are there are strengths and weaknesses to everything, you know. Right? It it comes down to economics. As it becomes more and more economical, and you know, customers have to use it. People have to use it. But you know, this isn't a this. People get excited about it when they first learn about it because they think this is so great. Why have I heard about it before?
+You know there, there are strengths and weaknesses to everything, you know. Right? It comes down to economics. As it becomes more and more economical, and you know, customers have to use it. People have to use it. But you know, this isn't a this. People get excited about it when they first learn about it because they think this is so great. Why have I heard about it before?
 
 [00:39:23] Joe Jobe:  
 The truth of the matter is that Rudolf Diesel, Doctor Christian Rudolf Carl Diesel, who invented the diesel engine, and he exhibited his first diesel engine in 1900 at the World's Fair in Paris. It was running on peanut oil. Most people don't know that,
@@ -401,7 +395,7 @@ The truth of the matter is that Rudolf Diesel, Doctor Christian Rudolf Carl Dies
 Mr. Diesel.
 
 [00:39:40] Joe Jobe:  
-Mr. Diesel himself, which there, you know, I know Art, You you are never one to turn down a mysterious story. But Doctor Diesel was found floating in the English Channel. Is how he died.
+Mr. Diesel himself, which there, you know, I know Art, You are never one to turn down a mysterious story. But Doctor Diesel was found floating in the English Channel. Is how he died.
 
 [00:39:55] Art Bell:  
 I'm not surprised.
@@ -410,10 +404,10 @@ I'm not surprised.
 Died a very mysterious death.
 
 [00:39:58] Art Bell:  
-I'm not surprised. Not for one second. You don't think that was as threatening then as it would be now? Sure, it was threatening. The oil companies probably. Well, then, of course. Well, we thought the the oil would keep coming from the ground forever. In fact, you know what? There are people today who think that the oil wells, the the oil. This is the truth, Joe. That you know, the oil that we pumped out of the ground is being magically replaced by Mother Nature. Have you heard that story?
+I'm not surprised. Not for one second. You don't think that was as threatening then as it would be now? Sure, it was threatening. The oil companies probably. Well, then, of course. Well, we thought the oil would keep coming from the ground forever. In fact, you know what? There are people today who think that the oil wells, the oil. This is the truth, Joe. That you know, the oil that we pumped out of the ground is being magically replaced by Mother Nature. Have you heard that story?
 
 [00:40:28] Joe Jobe:  
-I have heard that theory, and it and and it's pretty ridiculous. Everyone knows. Everyone that has seriously looked at this, the National Geological Survey, the Department of Energy, and and all of the world's the preponderance of the evidence is clearly, mineral oil, fossil fuel is a finite resource. We know that we that it we're going to run out of it. But what is not known, what there is not general agreement on, is when estimates are anywhere from forty years out to you know we could be declining and and reach peak oil production, you know, in the in the very near term. Some people think we may have already.
+I have heard that theory, and it and it's pretty ridiculous. Everyone knows. Everyone that has seriously looked at this, the National Geological Survey, the Department of Energy, and all of the world's the preponderance of the evidence is clearly, mineral oil, fossil fuel is a finite resource. We know that we that it we're going to run out of it. But what is not known, what there is not general agreement on, is when estimates are anywhere from forty years out to you know we could be declining and reach peak oil production, you know, in the very near term. Some people think we may have already.
 
 [00:41:21] Art Bell:  
 Yes, we may be at peak oil right now.
@@ -425,7 +419,7 @@ Yeah.
 Meaning the second half of the oil, still a lot left, is going to be a lot harder and more expensive to get out of the ground. Hence, the prices keep going up.
 
 [00:41:32] Joe Jobe:  
-Right, and so there there is an agreement on on when peak oil will get here, but there is agreement that it's going to get here. Peak peak oil production will get here, and even if it's forty years out, you know, my children are going to be faced with what to do, and so it's a question of whether we want a hard landing, whether we want a soft landing, and we darn well better start doing something now in order to figure out how we're going to transition, or because energy is, you know, it is right up there with agriculture. The food that we eat, agriculture is so very important. If you don't have food, you don't have much else. Energy is just like that because if you don't have energy, well, then you don't have food, and you don't have an economy, and you don't have anything else. And so, and and the environment. So, biodiesel is something that impacts all three of those: energy, environment, agriculture. It impacts them all in a positive way, which is the reason that I'm so proud to be able to work on something like this.
+Right, and so there is an agreement on when peak oil will get here, but there is agreement that it's going to get here. Peak peak oil production will get here, and even if it's forty years out, you know, my children are going to be faced with what to do, and so it's a question of whether we want a hard landing, whether we want a soft landing, and we darn well better start doing something now in order to figure out how we're going to transition, or because energy is, you know, it is right up there with agriculture. The food that we eat, agriculture is so very important. If you don't have food, you don't have much else. Energy is just like that because if you don't have energy, well, then you don't have food, and you don't have an economy, and you don't have anything else. And so, and the environment. So, biodiesel is something that impacts all three of those: energy, environment, agriculture. It impacts them all in a positive way, which is the reason that I'm so proud to be able to work on something like this.
 
 [00:42:41] Art Bell:  
 Joe, and I'm proud to have had you on the program. I wish you nothing but the best, and I think that is the best for America. So I'm going to pray that it all goes well. But I think that the natural course of events ahead of us, Joe, will ensure, trust me, that it's going to go well for biodiesel. And I want to thank you for being on the program.
@@ -437,7 +431,7 @@ Thank you so much for having me, Art.
 Take care, buddy. And I really meant that. The events unfolding before our very eyes every day at the pump, those will ensure that biodiesel is going to be a big thing in our lives. Another possible big event in our lives is happening in Africa right now. It's called Marburg. It's one of the most horrible diseases known to mankind. We'll talk about it with Dr. Ronald Klatz coming up next. I'm Art Bell.
 
 [00:44:57] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:38] Art Bell:  
 It is escorting you all through the weekend. How you doing? It's a beautiful one here in the desert, kind of a clear, cool, high desert kind of night with the stars blazing out there, completely clear, just ideal. What not? What is not so ideal? Maybe coming up. Of course, he's probably the world's leading authority in the new clinical science of anti-aging medicine, and so normally he's a very, very optimistic guy, doctor actually. For over a decade now, Dr. Klatz has been integral in the pioneering exploration of new therapies for the treatment and prevention of age-related degenerative disease. He is the physician founder and president of the American Academy of Anti-Aging Medicine., Dr. Klatz is highly regarded by scientific and academic colleagues for his continuing medical education lectures on the demographics of aging and the impact of biomedical technologies on longevity. A consultant for the biotechnology industry and a respected advisor to several members of the U.S. Congress and others on Capitol Hill, Dr. Klatz devotes much of his time to research and to the development of advanced biosciences for the benefit of humanity. So, there's the outline of a very optimistic guy, and normally when when he's on the program, he is very optimistic and very excited about the ability of science, the increasing ability to keep us alive for longer and longer, and and perhaps ultimately even indefinite amounts of time. But he may not sound quite as optimistic tonight because we're going to discuss kind of a different thing with Dr. Klatz, although I'm sure we'll certainly touch on anti-aging. The the news on Marburg is not good. Marburg is a disease, terrible. Actually, we will describe the disease in some detail and its current outbreak in Africa. Some are very concerned that it may be or may be about to become airborne, which would be a nightmare of the of the really of the first most dire degree. So, coming up in a moment, Doctor Ronald Klatz. Stay right where you are. Would you like? Perhaps I'm easily frightened. I don't know. But last week, I read to all of you, and there have been many stories since. A couple of stories about Marburg, which has broken out now in Africa in a very in a very terrible way. Two stories. The second story concerned the possibility that it may be may become airborne, or perhaps already has become airborne. And they were saying that healthcare workers who were using precautions, you know, standard precautions, were coming down with this killer disease. And killer is an understatement, indeed. The mortality rate of this particular strain of Marburg appears to be up around ninety-two to a hundred percent. I mean, it you get it, it kills you. That's all there is to it. But let us begin at the beginning. Doctor Klatz, welcome to the program.
@@ -623,7 +617,7 @@ People prior to fifty seven would probably, you know, there would be. Well, it's
 Doctor, hold on. Doctor Ronald Klatz is my guest, and we're discussing once again the little things. But it's the little things that can get you. I can't fathom how they could have sent that out. I can't fathom it. Can any of you out there?
 
 [01:06:39] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:21] Art Bell:  
 The new strain of Marburg, nearly nearly one hundred percent fatal, and it's a disease that virtually causes you to disintegrate, gets rid of the clotting factor in your blood, and then disintegrates your organs, and you bleed to death. Everywhere, it's horrible, and it appears to be a new strain in Africa, a particularly deadly strain. We'll be right back with Dr. Klatz. Here's a question. Once again, Dr. Ronald Klatz. Dr. Klatz, I think I said pretty dramatically. You know, I cannot fathom. I in my wildest dreams, I can't fathom how something like this could get sent out worldwide in a test kit. First of all, it would take so much of the virus; it would have to be an awful lot of the virus in the first place. I mean, you know, I'm sure we keep samples of deadly viruses around on a routine basis. In fact, I know we do. Even the 1918 is held somewhere or another. But but do we manufacture gigantic amounts of it enough to send out to labs all around the world?
@@ -885,7 +879,7 @@ Oh, you're right. We're going to talk about all that. Hold on, Doctor. We are at
 Now it begins.
 
 [01:28:49] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:29] Art Bell:  
 It is, and of course Dr. Ronald Klatz, who is my guest. We're talking about Marburg. We're going to talk about other things, but this current outbreak in Africa certainly is disturbingly suspicious. Would that be a good way to put it? This music is ideal for this sort of thing. You remember the beginning of that movie, Captain Tripsville, and the the music starts. The guy drops the vial, and pretty soon the guard at the gate is running, and that's about it. That is to say, the beginning, the end of the world. We'll be right back.
@@ -1212,7 +1206,7 @@ And this is what's going on right now. There's a neurosurgeon in China, in Beiji
 But in China. All right, doctor, hold tight. We're here at the bottom of the hour. Fact of the matter is, there's very great deal more of this kind of experimentation going on in China, because here, of course, we have laws against some of it. So China is racing right ahead. They don't have those laws.
 
 [01:50:45] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:27] Art Bell:  
 Welcome back to what I cynically dub the Hour of Hope show on Coast to Coast AM. You know I've always been a fan of end of the world novels, which, well, in the fifties and sixties, concentrated on the possibility of nuclear holocaust. But now, there's an endless supply of things that could rather neatly, or not so neatly, end our world. And all these things are little, and we're talking about them: viruses like Marburg, now loose in Africa, like, oh, I don't know, perhaps something from the world of nanotechnology or stem cell research or somebody's new newest idea of what to clone. So many little things. Once again, Doctor Klatz, Doctor, welcome back. Most of these technologies, certainly Marburg and viruses, and nanotechnology. Oh boy, a lot of probable, possible downsides to the world of nanotechnology. But you know this this business with stem cells. I'm almost afraid to ask, but it it nearly seems like stem cells might be an area of research that holds nothing but good possibilities. Or is there a possible downside and something to be concerned about with stem cell research?
@@ -1518,7 +1512,7 @@ Why the heck is that not out on the market already?
 Well, we have a lot of really good questions, don't we, Doctor? And and in a moment, let's let the audience ask some really good questions themselves. My guest is Dr. Ronald Klatz. By now, you should have written down the appropriate number for your area. If not, there'll be one more chance after the break, and Dr. Ronald Klatz will take calls. It's been quite a night, and the next hour promises to be quite quite an hour. It'll be all yours from the High Desert. I'm Art
 
 [02:12:26] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. from west of the Rockies. Call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. from west of the Rockies. Call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:13:07] Art Bell:  
 It is, and we kind of specialize in having people at the top of their game on this program. Dr. Ronald Klatz is clearly, clearly in that category. So we're going to go to the phones. If you have a question for Dr. Klatz about any of these new biological areas of research, these wild things, the wild things, nanotechnology, cloning-we have to touch on cloning, the Marburg virus, the dangerous things that are going on right now, the general state of the world, which is, I guess, what we've been talking about a little bit. We're about to dive into the phones. That means your turn tomorrow night. We're going to talk more about. Well, you remember at the beginning of the program, I talked to you about the Princeton eggs, the fact they're going berserk right now. Something you ought to pay close attention to. Incidentally, very close attention. Tomorrow night, we're going to sort of delve into that field a little more. Prayer, human consciousness, that sort of thing. It's absolutely fascinating the work going on at Princeton, and it'll be in that area that we travel tomorrow night on this program. In the meantime, Dr. Klatz and all of you coming up directly.
@@ -1816,7 +1810,7 @@ Yeah, and and the next question associated with that, with these people on vacat
 All right, all right, all right. Hold hold that answer, Doctor, until after the break. It's a is George Bush doing it? Question. I guess. Right. So we are going to take a break. If you have a question for Dr. Klatz, we are at your disposal at those numbers.
 
 [02:34:17] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:58] Art Bell:  
 This music is so appropriate, isn't it? The material we're covering. On the one hand, the world stands at the juncture of a wonderful, wonderful advance in so many areas of medicine that might keep us alive forever. And at that exact moment, as we're at that precipice, we also face the extinction of mankind. It's incredible, both at once. Once again, Dr. Ronald Klatz, and he's absolutely earned the opportunity to plug the heck out of his website. If you want to read more, that's what his website is for. Doctor, hit it again.
