@@ -386,7 +386,7 @@ Yes, the paper I wrote, putting forward a new global warming strategy targeting 
 Do you have any idea how many vegetarians there are in the U.S. right now?
 
 [00:37:03] Noam Mohr:  
-That's a good question. It depends partly on how people define the term vegetarian, and I don't know the number off the top of my head, but it's in the millions and it keeps growing. That's the thing. This is a real trend that we're seeing more and more vegetarians, partly for environmental reasons. As people become more environmentally conscious, they learn about the dramatic environmental harms of factory farms, not just because of global warming, but because of the land pollution and water pollution and the waste of resources.
+That's a good question. It depends partly on how people define the term vegetarian, and I don't know the number off the top of my head, but it's in the millions and it keeps growing. That's the thing. This is a real trend that we're seeing more and more vegetarians, partly for environmental reasons. As people become more environmentally conscious, they learn about the dramatic environmental harms of factory farms, not just because of global warming, but because of the land pollution and the water pollution and the waste of resources.
 
 [00:37:33] Art Bell:  
 So nobody really has a count on the number of vegetarians in the country.
@@ -1082,7 +1082,7 @@ Ah.
 There's just dramatic consequences that might well happen.
 
 [01:30:44] Art Bell:  
-Yes, there have been a number of recent proclamations by people who have studied this current that currently keeps Europe sort of artificially warm. I mean, if that current were to be disturbed or stop,
+Yes, there have been a number of recent proclamations by people who have studied this current that currently keeps Europe sort of artificially warm. I mean, if that current were to be disturbed or stopped,
 
 [01:30:59] Lisa Randall:  
 Reversed, the direction of flow reversed,
@@ -1691,10 +1691,10 @@ I think it's rather presumptuous to think that we're the only life. Frankly,
 I would think.
 
 [02:11:53] Lisa Randall:  
-I think it's unlikely that we'll necessarily know about the other forms of life. They could well be beyond what we can detect, but I think it's hard to believe that we're the only life out there.
+I think it's unlikely that we'll necessarily know about the other forms of life. They could well be beyond what we can detect, but I think it's hard to believe that we're the only life out there, frankly.
 
 [02:12:05] Art Bell:  
-Frankly, if we were to make an attempt to contact other life forms, what would be the most productive avenue to proceed along? Would you send a radio signal? Would you send again, you know, a light signal?
+If we were to make an attempt to contact other life forms, what would be the most productive avenue to proceed along? Would you send a radio signal? Would you send again, you know, a light signal?
 
 [02:12:21] Lisa Randall:  
 I'm talking about in Warped Passages. You know, if there are branes and there are other dimensions, it could be the radio signals just don't go out into the other dimension.
@@ -1751,7 +1751,7 @@ Yes, indeed.
 We talked briefly about gravity, and your guest had mentioned gravity is fascinating. My question actually pertains to gravity in a twofold sense. First of all, have we been able to measure the speed at which gravity waves propagate?
 
 [02:15:42] Lisa Randall:  
-We haven't even seen gravity waves yet. The answer is no.
+We haven't even seen gravity waves yet, so the answer is no.
 
 [02:15:45] Caller 8 (Bill):  
 Pardon me?
