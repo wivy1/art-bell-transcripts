@@ -110,7 +110,7 @@ Oh, I can try. They don't talk to me very much. They don't talk to you. We made 
 Did we?
 
 [00:15:41] Nicholas J. Begich:  
-It's- yeah, it's pretty difficult. We've gotten a few email responses, but they're fairly cryptic and short. They don't.
+It's- yeah, it's pretty difficult. We've gotten a few email responses, but they're fairly cryptic and short. They don't talk about it.
 
 [00:15:47] Art Bell:  
 But perhaps since I have you on the air here, and no doubt they can hear the fact that I'm asking you to ask a simple question.
@@ -134,7 +134,7 @@ Oh.
 Would that surprise and possibly even worry you?
 
 [00:16:30] Nicholas J. Begich:  
-It- but not surprise me, because when they originally started this project, yeah, they couldn't get the thing to configure right. And you know what it boiled down to? They failed to put Loctite on the components that they were steering from the computers. They weren't steering them correctly.
+It would worry me, but not surprise me, because when they originally started this project, yeah, they couldn't get the thing to configure right. And you know what it boiled down to? They failed to put Loctite on the components that they were steering from the computers. They weren't steering them correctly.
 
 [00:16:43] Art Bell:  
 Really?
@@ -188,7 +188,7 @@ However, it may be that there are some factors that were not modeled into the co
 About 60-degree temperature below, you know, 120-degree temperature swings in that region of the state. You know, in terms of highs and lows, right?
 
 [00:20:46] Art Bell:  
-Yeah. There could be a magnetic anomaly associated pattern. There could be any number of things. But see, my point is that all you need to do is ask them one question for me: Do they or do they not understand and have verified the antenna pattern? And if the answer is not, then I would say the way we're rolling the dice with what we're doing is just nothing short of absolutely stupid until we understand what we're doing.
+Yeah. There could be a magnetic anomaly associated with the pattern. There could be any number of things. But see, my point is that all you need to do is ask them one question for me: Do they or do they not understand and have verified the antenna pattern? And if the answer is not, then I would say the way we're rolling the dice with what we're doing is just nothing short of absolutely stupid until we understand what we're doing.
 
 [00:21:16] Nicholas J. Begich:  
 Well, here's the thing: is even if they understand it at some level, the understanding of all of the mechanics of the planet is not well modeled. That's the whole purpose of all of this experimentation: is to try and figure out how to better manipulate natural systems to serve some thought to be beneficial purpose.
@@ -527,7 +527,7 @@ Well, that includes it all.
 Well, but it doesn't date it.
 
 [00:45:39] Kent Hovind:  
-Well, it does say there was no death until Adam sinned. The reason we have death and suffering in this world, according to Romans 5 and First Corinthians 15, is because of Adam's disobedience in the Garden.
+Well, it does say there was no death until Adam sinned. The reason we have death and suffering in this world, according to Romans 5 and First Corinthians 15, is because of Adam's disobedience in the Garden of Eden.
 
 [00:45:52] Art Bell:  
 Adam was then no different than any of the rest of us.
@@ -1541,10 +1541,10 @@ Okay, he's asking how did that occur.
 I see nothing other than a miracle that caused that to happen.
 
 [01:38:30] Art Bell:  
-Okay, there's your answer. Miracle. You're going to have to settle for miracle.
+Okay, there's your answer. Miracle. You're going to have to settle for a miracle.
 
 [01:38:33] Kent Hovind:  
-Yes, I can do.
+That's the best I can do.
 
 [01:38:34] Caller 8:  
 The second one is how does the Earth become the center of the universe, and the sun and everything else evolve, rather, revolved around the Earth, and we've had people like Copernicus and Da Vinci gone ahead and hung by the church, but because of their belief and proof otherwise.
@@ -2591,4 +2591,4 @@ All right.
 Outside the U.S., 850. Website is `drdino.com`. D-R-D-I-N-O dot com.
 
 [02:29:58] Art Bell:  
-Good enough. Listen, my friend, thank you so much for being here. All right, have a good night. We'll do it again. All right, bye bye. Take care. He sounds every bit as lively as he did years ago, maybe even a little more so. Been a pleasure. It really has. Tomorrow night, William Thomas contrails. For now, I'm Art Bell from the High Desert, Tato.
+Good enough. Listen, my friend, thank you so much for being here. All right, have a good night. We'll do it again. All right, bye bye. Take care. He sounds every bit as lively as he did years ago, maybe even a little more so. It's been a pleasure. It really has. Tomorrow night, William Thomas contrails. For now, I'm Art Bell from the High Desert. Ta-ta.
