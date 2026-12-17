@@ -50,10 +50,10 @@ Yeah, yeah, but Noory, did you listen to the show? Noory had an interview about 
 Yeah, I, you know, all right, let me jump on that a little bit. Yes, I have all of that here, but I chose not to air it because, frankly, I don't think it's anything more than an internet rumor at this point, and I don't think there's any, there's not enough substance to be scaring the hell out of people about that, in my opinion. So until there's more, until there's some substance to the story, I would, I wouldn't, I sort of chose not to air it. I've got it here, of course, and there are all kinds of things going around. I'm sure you've seen them on the internet, like all the Muslims have been leaving, or will assume Christian names, and all the rest of it. I'm sure many of you have seen the internet reports because something absolutely awful is going to happen. But at this point, I'm not going to air that as you know a reported article or even rumor for that matter. First time caller line, you're on the air. Hello.
 
 [00:25:03] Caller 2:  
-Yes. Good morning.
+Yes. Good morning. Thank you.
 
 [00:25:04] Art Bell:  
-Thank you. Good morning, or whatever it is where you are.
+Good morning, or whatever it is where you are.
 
 [00:25:08] Caller 2:  
 Morning. I was just curious. Now I get the impression from your response to the previous caller that perhaps you and George may differ as to what you choose to air.
