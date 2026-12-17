@@ -829,10 +829,10 @@ Oh man, I got near it with it with that pigeon I caught, and the thing attacked 
 [00:59:35] Art Bell:  
 Oh no! There was there, I forget what it was. Thank you very much for the call. But my wife and I saw a movie in which it was a comedy. It wasn't even a movie; it was a comedy skit in which all animals turned against their owners, and it was horrible. Dogs and cats jumping on people's faces. You know they're struggling to get the dogs and the cats off, and all the animals in the world had turned against their owners and even goldfish were leaping out of bowls and doing unmentionable things to people. It was It was pretty funny. Well, let me see. What have I got to get done? Do I have anything I've got to get done? No, I think I'm clear.
 
-Don't forget our new international line. It's up and running. It's totally cool. Wherever you are in the world, we want to hear from you. If you're listening on the internet in Europe, in Britain, in Australia, it doesn't matter where you are. It's toll free. It won't cost you any money. So call us. Get the AT&T USA direct access number for America. And then simply dial 800-893-0903. Now, in some countries, like we found out yesterday in Hong Kong, you've got to call the operator, and she'll take the eight hundred number from you, and there'll be no charge. USA Direct Access, then 800-893-0903. West of the Rockies, you're on the air. Hello.
+Don't forget our new international line. It's up and running. It's totally cool. Wherever you are in the world, we want to hear from you. If you're listening on the internet in Europe, in Britain, in Australia, it doesn't matter where you are. It's toll free. It won't cost you any money. So call us. Get the AT&T USA direct access number for America. And then simply dial 800-893-0903. Now, in some countries, like we found out yesterday in Hong Kong, you've got to call the operator, and she'll take the eight hundred number from you, and there'll be no charge. USA Direct Access, then 800-893-0903. West of the Rockies, you're on the air.
 
 [01:01:10] Caller 11:  
-I'm sorry.
+Hello. I'm sorry.
 
 [01:01:11] Art Bell:  
 You're on the air. Why are you sorry?
