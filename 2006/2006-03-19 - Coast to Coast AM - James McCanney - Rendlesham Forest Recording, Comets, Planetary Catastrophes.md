@@ -10,18 +10,18 @@ If you talk about our climate, if you discuss our climate, then that makes you p
 [00:00:57] Art Bell:  
 I asked you to watch it, so I would presume a good, probably I don't know, healthy bunch of you got to see 60 Minutes, right? And James Hansen, the scientist who can't talk, talked sort of. It was called rewriting the science.
 
-It was all about the White House rewriting the science, and oh my God, did they ever rewrite the science? Talk about redaction. I'm sorry, I know I shouldn't laugh, but it's you got to laugh or you'll cry. He is a very calm, very non-alarmist. Best in his field, he said. You may, somebody else said you may find somebody as good, but you're not gonna find anybody better than James Hansen. He's he's it. James Hansen is it. Top of NASA, top of the climate modeling. And the 60 Minutes story, I thought, laid it out superbly, elegantly, without political tilt. In my opinion, they just laid it out. They showed you what the White House had changed, and if you're not angry as hell, then you weren't watching. It was an elegant story, to be sure. You know, so this is a many, many, many years-oh, going on a decades project for me, trying to sound the alarm bells on this-and so I was very thankful to see the hard-hitting piece. Sixty Minutes did tonight. Hey, were you watching Matt Lauer? I wonder if Matt Lauer was watching. Somebody, somebody, do me a favor and send a send a VCR tape or a a DVD over to Matt Lauer, will you? Tell him courtesy of Art Bell. I I had a whole lot of email on the subject. This is just one I thought it'd be worth reading. It's from a gal named Honey. There's a good name for you, Honey, huh? Who writes, "Art, The the idiots are ruining our earth, and just where do they think we're all going to go when the earth decides it's hot enough? I cannot say how brave. I just can't talk about how brave this man is for stepping forward. But we need to keep this in the public eye, or once again the government will shove it back down under the rug. I truly believe they don't care, since you see, in ten years most of these old men will be dead. But see, I have I have three granddaughters, so it upsets me greatly. Why are we allowing these men, these men, who not only are waging war on other men but ruining our very lives by waging war with the environment? As women, we should all be standing up and demanding change. We need a woman to run and win before there's nothing left to save." And here I am still staring at the story from yesterday called " Climate Change Irreversible as Arctic Sea Ice Fails to Reform." They're talking about tipping points. And by the way, again, I'm going to be gone for a couple of weeks or so, and I'm going to do a little Earth tipping myself, little change of scenery, and we'll be right back. Tipping points. All right, you know what? For the next, at the bottom of the hour, I'm going to do something a little outrageous. I'm going to play the Rendlesham audio now. It's about 17 minutes long, so I'm not going to do it right now. Right now, I'd like people to call up and comment on the 60 Minutes piece. If you saw it and you're not ticked off. I don't know. So I mean, if you want to dial in real quick, I'm going to take some calls on the 60 Minutes piece. But then at the bottom of the hour in 1980, we talked about it last night on the program, the Rendlesham affair. And it's one thing to talk about it. Let me tell you something. It's something else to hear it. And this was a military unit that went out to investigate a UFO, actually a smaller UFO, perhaps a remote-controlled craft of some sort, but definitely not of this Earth. And the audio at the very beginning is a little difficult to understand, but then it gets real good. And you, oh man, at the end of the thing, they actually begin to see these objects, and it's pretty wild to hear. And I'm really surprised that nobody's ever played it for you. So I'm going to do that.
+It was all about the White House rewriting the science, and oh my God, did they ever rewrite the science? Talk about redaction. I'm sorry, I know I shouldn't laugh, but it's you got to laugh or you'll cry. He is a very calm, very non-alarmist. Best in his field, he said. You may, somebody else said you may find somebody as good, but you're not gonna find anybody better than James Hansen. He's he's it. James Hansen is it. Top of NASA, top of the climate modeling. And the 60 Minutes story, I thought, laid it out superbly, elegantly, without political tilt. In my opinion, they just laid it out. They showed you what the White House had changed, and if you're not angry as hell, then you weren't watching. It was an elegant story, to be sure. You know, so this is a many, many, many years-oh, going on a decades project for me, trying to sound the alarm bells on this-and so I was very thankful to see the hard-hitting piece. 60 Minutes did tonight. Hey, were you watching Matt Lauer? I wonder if Matt Lauer was watching. Somebody, somebody, do me a favor and send a send a VCR tape or a a DVD over to Matt Lauer, will you? Tell him courtesy of Art Bell. I I had a whole lot of email on the subject. This is just one I thought it'd be worth reading. It's from a gal named Honey. There's a good name for you, Honey, huh? Who writes, "Art, The the idiots are ruining our earth, and just where do they think we're all going to go when the earth decides it's hot enough? I cannot say how brave. I just can't talk about how brave this man is for stepping forward. But we need to keep this in the public eye, or once again the government will shove it back down under the rug. I truly believe they don't care, since you see, in ten years most of these old men will be dead. But see, I have I have three granddaughters, so it upsets me greatly. Why are we allowing these men, these men, who not only are waging war on other men but ruining our very lives by waging war with the environment? As women, we should all be standing up and demanding change. We need a woman to run and win before there's nothing left to save." And here I am still staring at the story from yesterday called " Climate Change Irreversible as Arctic Sea Ice Fails to Reform." They're talking about tipping points. And by the way, again, I'm going to be gone for a couple of weeks or so, and I'm going to do a little Earth tipping myself, little change of scenery, and we'll be right back. Tipping points. All right, you know what? For the next, at the bottom of the hour, I'm going to do something a little outrageous. I'm going to play the Rendlesham audio now. It's about 17 minutes long, so I'm not going to do it right now. Right now, I'd like people to call up and comment on the 60 Minutes piece. If you saw it and you're not ticked off. I don't know. So I mean, if you want to dial in real quick, I'm going to take some calls on the 60 Minutes piece. But then at the bottom of the hour in 1980, we talked about it last night on the program, the Rendlesham affair. And it's one thing to talk about it. Let me tell you something. It's something else to hear it. And this was a military unit that went out to investigate a UFO, actually a smaller UFO, perhaps a remote-controlled craft of some sort, but definitely not of this Earth. And the audio at the very beginning is a little difficult to understand, but then it gets real good. And you, oh man, at the end of the thing, they actually begin to see these objects, and it's pretty wild to hear. And I'm really surprised that nobody's ever played it for you. So I'm going to do that.
 
 I mean, we're talking about a military unit here. There's no question. And as I listen to it, and as you listen to it, it'll be obvious that that Lieutenant Colonel Charles Halt and this military unit are encountering UFO evidence of a landing, and then they're encountering UFOs. And I'm, you know, it's on tape, it's recorded. So, yeah, I'm going to play it. What the hell? You know, in fact, about a lot of things. Again, I'm a libertarian, but I have deep, Deep, deep abiding concerns, worries about what's going on with our climate. And I am now too old and been in this game too long to give a damn and and not say what I believe. And what I believe is that we're headed for an unmitigated disaster if we don't start doing something about it. This is not Republican. It's not Democrat. It's not even Libertarian. It's just science. And if we don't get off our butts and do something pretty quick, we're just going to be. Well, it won't be us, will it? It'll be our children. Wildcard line, you're on air. Hello.
 
 [00:07:24] Caller 1:  
-Yeah. Hi, Art. Do you suppose it would be mechanically advantageous from the point of view of future Mars colonists to conjoin Mars's. Okay,
+Yeah. Hi, Art. Do you suppose it would be mechanically advantageous from the point of view of future Mars colonists to conjoin Mars's motion? Okay,
 
 [00:07:35] Art Bell:  
-Right, right, right now, sir. Is your comment about the sixty minutes piece?
+Right, right, right now, sir. Is your comment about the 60 Minutes piece?
 
 [00:07:39] Caller 1:  
-Excuse me. It's
+Excuse me? It's -
 
 [00:07:40] Art Bell:  
 It's not, is it?
@@ -30,7 +30,7 @@ It's not, is it?
 About the climate change?
 
 [00:07:43] Art Bell:  
-Yes, uh huh. Because that's that's what I'm taking calls on right now.
+Yes, uh huh. Because that's what I'm taking calls on right now.
 
 [00:07:45] Caller 1:  
 Well, it is censorship. It is definitely censorship.
@@ -60,7 +60,7 @@ That's all right.
 Oh well, I'm.
 
 [00:08:16] Art Bell:  
-Did you see the sixty minutes piece, sir?
+Did you see the 60 Minutes piece, sir?
 
 [00:08:18] Caller 2:  
 I didn't see it, but I would like to comment on the fact that we're being the scientists are being censored.
@@ -69,19 +69,19 @@ I didn't see it, but I would like to comment on the fact that we're being the sc
 Why, yes, actually, yes.
 
 [00:08:27] Caller 2:  
-I don't understand that. I mean, this is America. I I just don't understand how they can do that. How they expect us to stand for it?
+I don't understand that. I mean, this is America. I just don't understand how they can do that. How they expect us to stand for it?
 
 [00:08:35] Art Bell:  
 It was America.
 
 [00:08:36] Caller 2:  
-Oh, exactly. It was. But I mean, we're fighting for freedom. They they love to say that.
+Oh, exactly. It was. But I mean, we're fighting for freedom. They love to say that.
 
 [00:08:41] Art Bell:  
 That's a godforsaken thing to even say. This was America, but there was a time when our top scientists. I mean, the top scientists. Whatever you think of him, in climate, he's number one. And to have him muzzled, to have his words changed, certainly to the degree that it's changing the meaning that he's trying to get across to the world and to America, well, that's just not American.
 
 [00:09:03] Caller 2:  
-But I did read the the CBS news print that you had on the web page.
+But I did read the CBS newsprint that you had on the web page.
 
 [00:09:08] Art Bell:  
 Good for you.
@@ -90,7 +90,7 @@ Good for you.
 And it's very alarming. Ten years.
 
 [00:09:12] Art Bell:  
-Oh. And and you know what? He might be he might be being conservative. What if it's six years? What if he is being conservative and it's six years? Wildcard line. You're on the air. Hello.
+Oh. And you know what? He might be being conservative. What if it's six years? What if he is being conservative and it's six years? Wildcard line. You're on the air. Hello.
 
 [00:09:25] Caller 3 (Rick):  
 Hello, Art. This is Rick from Rio Linda.
@@ -111,10 +111,10 @@ Well, Art, I've been listening to your program for many, many years, and it's th
 I know.
 
 [00:09:53] Caller 3 (Rick):  
-I can only say one thing about our our illustrious president sitting in the Oval Office right now: the guy's an idiot.
+I can only say one thing about our illustrious president sitting in the Oval Office right now: the guy's an idiot.
 
 [00:10:00] Art Bell:  
-Oh well, see, I think that's wrong to say that. I he's not an idiot. He's not. He's a Republican. He's a dedicated Republican. He believes what the party believes, and that just happens to be not what the science is. That's what's wrong with party politics. And see, the moment somebody like myself gets on the radio and does what I'm doing right now, all hell breaks loose. And as I told you earlier, I'm just too old to care. I've been doing this long too long to give a a damn one way or the other. Actually, I've been that way for years now. East of the Rockies, you're on the air. Hello.
+Oh well, see, I think that's wrong to say that. I he's not an idiot. He's not. He's a Republican. He's a dedicated Republican. He believes what the party believes, and that just happens to be not what the science is. That's what's wrong with party politics. And see, the moment somebody like myself gets on the radio and does what I'm doing right now, all hell breaks loose. And as I told you earlier, I'm just too old to care. I've been doing this long too long to give a damn one way or the other. Actually, I've been that way for years now. East of the Rockies, you're on the air. Hello.
 
 [00:10:41] Caller 4 (David):  
 Hello.
@@ -129,7 +129,7 @@ Well, hello, Art.
 Hi.
 
 [00:10:47] Caller 4 (David):  
-Hi. I did see the sixty minutes program. By the way, this is David. I'm over in Southeast Virginia, and and the the term censorship, in my mind, it's not quite strong enough. When you consider that the person who rewrote some of those specific statements,
+Hi. I did see the 60 Minutes program. By the way, this is David. I'm over in Southeast Virginia, and the term censorship, in my mind, it's not quite strong enough. When you consider that the person who rewrote some of those specific statements,
 
 [00:11:13] Art Bell:  
 A lawyer.
@@ -156,13 +156,13 @@ Yeah.
 So.
 
 [00:11:30] Art Bell:  
-I mean, are you concerned? Are you concerned that that?
+I mean, are you concerned? Are you concerned that - that?
 
 [00:11:34] Caller 4 (David):  
 Oh, absolutely.
 
 [00:11:36] Art Bell:  
-Well, that you just might not be getting the truth, and that the planning that we should be doing because of what they say is happening-not might be happening, but is happening-that we ought to be doing something about it.
+Well, that you just might not be getting the truth, and that the planning that we should be doing because of what they say is happening-not might be happening, but is happening - that we ought to be doing something about it.
 
 [00:11:46] Caller 4 (David):  
 Well, of course, I think that the recent past shows us that we have to take preparations of our own.
@@ -180,7 +180,7 @@ Yes.
 But I don't think this is really new. You know that the story is being rewritten. What we're getting is
 
 [00:12:08] Art Bell:  
-Well, what's new is the fact that it's being rewritten on that scale, on the kind of scale that makes you know take something that they're saying, the scientists are saying is, and they're saying, well, not not really. No, it isn't. It could be, or it might be, or insufficient data, or whatever it is they added to change the meaning of the science reports. That's
+Well, what's new is the fact that it's being rewritten on that scale, on the kind of scale that makes you know take something that they're saying, the scientists are saying is, and they're saying, well, not really. No, it isn't. It could be, or it might be, or insufficient data, or whatever it is they added to change the meaning of the science reports. That's
 
 [00:12:32] Caller 4 (David):  
 Right.
@@ -279,7 +279,7 @@ I've listened to you forever, and I love you. Anyway, a long
 Time, forever.
 
 [00:14:59] Caller 7:  
-Well, forever is a long time, but that's okay. I did watch on your advice. I normally don't watch sixty minutes.
+Well, forever is a long time, but that's okay. I did watch on your advice. I normally don't watch 60 Minutes.
 
 [00:15:05] Art Bell:  
 Yes,
@@ -342,13 +342,13 @@ Honey said, you know, basically we need a woman in the White House, and I, you k
 Well, I think you know, even though they say we're all equals, we do look at things a little differently.
 
 [00:17:21] Art Bell:  
-Well, yeah, I agree with that, and and I really think it's time we got a woman in the White House-not Hillary, for my taste, thank you-but a woman.
+Well, yeah, I agree with that, and I really think it's time we got a woman in the White House - not Hillary, for my taste, thank you - but a woman.
 
 [00:17:30] Caller 7:  
 Well, it would be, you know, we've had all other kinds of people. Why not try a woman, huh?
 
 [00:17:34] Art Bell:  
-Let's get Gina. Some people will understand that. All right, you-you have a good night.
+Let's get Gina. Some people will understand that. All right, you have a good night.
 
 [00:17:38] Caller 7:  
 You too.
@@ -375,10 +375,10 @@ Yeah, and you told me I should be in front of Congress answering questions once 
 I'm going to do UFOs here in a minute, but
 
 [00:18:05] Caller 8 (Ricardo):  
-Yes, on this issue, it is extremely important to go back to stories that were out initially around February 9th on this George Deutsch, the man Deutsch, who is a NASA official, and the other official, Dean Acosta, who was the press secretary, when they were finally talking about James Hansen and how many other scientists have been mothballed at this point. After I see stories on this issue from February, I've seen them from March 19th and going back to. But doesn't
+Yes, on this issue, it is extremely important to go back to stories that were out initially around February 9th on this George Deutsch, the man Deutsch, who is a NASA official, and the other official, Dean Acosta, who was the press secretary, when they were finally talking about James Hansen and how many other scientists have been mothballed at this point. After I see stories on this issue from February, I've seen them from March 19th and going back to -
 
 [00:18:38] Art Bell:  
-This stuff make you angry?
+But doesn't this stuff make you angry?
 
 [00:18:40] Caller 8 (Ricardo):  
 Well, according to I remember the quickening and what you've always talked about, and I've listened to you for so many years, and Linda Moulton Howe, who have spoken to unenumerable times about these issues, and it just keeps welling and welling and welling into planetary catastrophe, and that's why people should really tune in and figure out what the ominous parallels are with government and censorship, and the amount of what's turning this country into something other than this free republic we call America.
@@ -387,12 +387,12 @@ Well, according to I remember the quickening and what you've always talked about
 I I remember when I started doing a talk show long ago, and people used to make the kind of statements that you just made, and I would go, "Oh, come on! It's maybe a lot of things, but it's still America." Now, you know, now I don't know. Maybe that maybe that sentiment fits, and man, that's one sad thing to contemplate. That you know, it's not America, not the America we knew. This will chill you, I promise. Hold on, get close to the radio, turn the volume up a little bit, because coming up, I don't think you've ever, ever heard this. Twenty six years ago, you know, I take my own program seriously. Bentwaters occurred twenty six years ago, nineteen eighty. and last night it was a kick butt show. I hope you got to hear it. If you didn't, go back and listen to the archives about Bentwaters. Now, listen to me carefully. What you're about to hear is Rendlesham. Now, this is a military unit that responded, and they're out in the forest in Rendlesham, and it's obviously a military unit. Now, after we talked about it on the show last night, I said, "My God, there's a tape of this," and he said, "Yes, oh yes." And so, as I say, I take my own show seriously. I went on the web immediately after the program and listened. I went, "Oh my God!" You know, it's like the audience has got to hear this. Now, the first part of it's going to be difficult to hear, but then it'll begin to sort of clear up, and and you'll get used to listening to it after a moment. What I'd like you to do is kind of curl around your radio and listen very carefully, because again, you're going to hear a military unit responding to a UFO landing report, finding some physical evidence, and then oh my God, at the end they're going to actually see them themselves. You're also going to hear them taking a, a taking a Geiger counter reading. So I mean, this is dramatic stuff. It's about 17 minutes. Here it is. 26 years ago, here's what happened.
 
 [00:21:40] Rendlesham patrol recording:  
-150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients. Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything. Just find that foot. Find our clicks. You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-designed. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes sir, we're now on the 510 scale and we're reading about the 4th acorn. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir. Got them up the center, Bruce? Yes. Okay, let's go to the center. Yes, I'm getting more. That's that's the best best deflection needle I've seen yet.
+150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients. Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything? Just minor clicks. Minor clicks. You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes sir, we're now on the 510 scale and we're reading about the 4th acorn. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir. That about the center, Bruce? Yes. Okay, let's go to the center. Yes, I'm getting more. That's the best deflection of the needle I've seen yet.
 
 [00:23:57] Rendlesham patrol recording:  
 Okay, can you give me an estimation?
 
-We're on the . go farther. Okay, we'll go out toward the. Now it's picking up. This is out toward the number one indentation where we first got the strongest reading. It's similar to what we got last time. Cut it
+We're on the .5 scale ... go farther. Okay, we'll go out toward the. Now it's picking up. This is out toward the number one indentation where we first got the strongest reading. It's similar to what we got last time. Cut it
 
 [00:24:23] Rendlesham patrol recording:  
 Apart. This right now looks like an area here. Possibly it
@@ -419,60 +419,60 @@ Picking up something.
 Picking up.
 
 [00:27:00] Rendlesham patrol recording:  
-Okay, it's still not going above three or four units. Picking up more, though. More frequently. Yes, you're staying steady. You're you're staying steady up around two to three to four units now. Yeah.
+Okay, it's still not going above three or four units. Picking up more, though. More frequently. Yes, you're staying steady. You're staying steady up around two to three to four units now. Yeah.
 
 [00:27:14] Rendlesham patrol recording:  
-Each one of these trees is facing in a blast, but we assume is a landing site. All have an abrasion facing in the same direction towards the center. See anything? Let's let's go around the circle here. Turn it back down here. Pick it up. Let me see that. That's kind of funny. That's you're right about the abrasion. And I've never seen a tree that's never seen a pine tree as the damage reacts that way. I've got a bottle to put that in. You've got a sample bottle? Yes, for the soil. Yeah, here. Let's identify that as point number one. Let's state there. So you all know where it is. We have to sketch it. You got that, Sergeant Nevels? Yes, sir. Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise from there. Point two. Point two. So this tree is between point two. Point
+Each one of these trees is facing in a blast, what we assume is a landing site. All have an abrasion facing in the same direction towards the center. See anything? Let's go around the circle here. Turn it back down here. Pick it up. Let me see that. That's kind of funny. That's you're right about the abrasion. And I've never seen a tree that's never seen a pine tree as the damage reacts that way. I've got a bottle to put that in. You've got a sample bottle? Yes, for the soil. Yeah, here. Let's identify that as point number one. Let's state there. So you all know where it is. We have to sketch it. You got that, Sergeant Nevels? Yes, sir. Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise from there. Point two. Point two. So this tree is between point two and point three.
 
 [00:28:13] Rendlesham patrol recording:  
 Zero. That two other trees there with twenty. You find the movement. Tell them negative at this time.
 
 [00:28:18] Rendlesham patrol recording:  
-We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast. There's other trees here that are damaged in a similar fashion. Your picture, and you got to be writing this down. It's going to be on the tape. I got a tape measure with you. This is the picture. Your first picture will be at the first tree, the one mark two and three. Meantime, I'm going to look a couple of these trees over here. We are getting. Are getting rings on the tree? Taking samples from on the side facing the suspected landing site. Four clicks max, up to four. Interesting. That's right. We're taking a sample now. Four. That's the strongest point on the tree. Yes, sir. If you come to the back, there's no clicks whatsoever. No clicks at all on the back. It's all on the side facing. Interesting. The annotations look like something twisted as it got, you know, as it sat down on them. Looks like someone took something and sat it down and twisted it from side to side. Very strange. We're looking at the same tree we took the sample off with this. What do you call it, star scope? Starlight. Get the definite heat reflection off the tree, about three to four feet off the ground. Yes. Where the spot is, same place. Same spot. We're getting the heat. Spot on the tree directly behind us. I picked up the same thing. One off to your right. All right. Look, three trees in the area, immediately adjacent to the site, within ten feet of the suspected landing site. We're picking up heat reflection off the trees. Like five and up. What's that again? Well, shine the light on again, Bob. When you turn the light on, the spot, and then when you want them, you turn the light on, you'll notice the white streak on the tree. Indicates.
+We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast. There's other trees here that are damaged in a similar fashion. Your picture, and you got to be writing this down. It's going to be on the tape. You got a tape measure with you? This is the picture. Your first picture will be at the first tree, the one between mark two and three. Meantime, I'm going to look a couple of these trees over here. We are getting. Are getting readings on the tree? Taking samples from on the side facing the suspected landing site. Four clicks max, up to four. Interesting. That's right. We're taking a sample now. Four. That's the strongest point on the tree. Yes, sir. If you come to the back, there's no clicks whatsoever. No clicks at all on the back. It's all on the side facing. Interesting. The indentations look like something twisted as it got, you know, as it sat down on them. Looks like someone took something and sat it down and twisted it from side to side. Very strange. We're looking at the same tree we took the sample off with this. What do you call it, star scope? Starlight. Get the definite heat reflection off the tree, about three to four feet off the ground. Yes. Where the spot is, same place. Same spot. We're getting the heat. Spot on the tree directly behind us. I picked up the same thing. One off to your right. All right. Look, three trees in the area, immediately adjacent to the site, within ten feet of the suspected landing site. We're picking up heat reflection off the trees. Like five and up. What's that again? Well, shine the light on again, Bob. When you turn the light on, the spot, and then when you want them, you turn the light on, you'll notice the white streak on the tree. Indicates.
 
 [00:30:46] Rendlesham patrol recording:  
-Let me turn around to this tree over here now. Just a second. Which direction? Tree. I can see it. Give me a little sideline, so I can find the tree. Okay, off. Alpha
+Let me turn around to this tree over here now. Just a second. Which direction? Tree. I can see it. Give me a little side light, so I can find the tree. Okay, off.
 
 [00:30:59] Rendlesham patrol recording:  
-Security. I
+Alpha 2 Security.
 
 [00:31:02] Charles Halt (recording):  
-Lost the tree. Okay, stop,
+I've lost the tree. Okay, stop,
 
 [00:31:03] Rendlesham patrol recording:  
-Stop. Wait on. Hey, this is eerie. What's the?
+Stop. Light off. Hey, this is eerie. What's the?
 
 Odd spot.
 
 [00:31:13] Rendlesham patrol recording:  
-This is strange. Here, tell me one look at the spots in the ground. Oops. Watch your step. Don't walk all over the place, sir. Here's the line, step. Okay, let's step back and not walk all over. Come back here, let me put a beam on them. You got to be back ten or fifteen feet. See it? Okay, fine. Okay, lights off. He took this long to dock. What do you think about
+This is strange. Here, tell me one look at the spots in the ground. Oops. Watch your step. Don't walk all over the place, sir. Here's the line, step. Okay, let's step back and not walk all over. Come back here, let me put a beam on them. You got to be back ten or fifteen feet. See it? Okay, fine. Okay, lights off. He took this long to document. What do you think about the spot?
 
 [00:31:47] Rendlesham patrol recording:  
-The spot? Yeah. I see the first spot.
+Yeah. I see the first spot.
 
 [00:32:00] Rendlesham patrol recording:  
-Okay, that's what we call spot number three. Let's go to the back corner and get spot number one. Spot number one. Here's spot number one, right here. Spot number one, right here. You Let's go look at spot number two. Spot number two is right over here. Right here. See?
+Okay, that's what we call spot number three. Let's go to the back corner and get spot number one. Spot number one. Here's spot number one, right here. Spot number one, right here. You - let's go look at spot number two. Spot number two is right over here. Right here. See?
 
 [00:32:38] Rendlesham patrol recording:  
 Okay, get focused on it. Tell me when. Okay.
 
 [00:32:43] Rendlesham patrol recording:  
-Lights on. Let's see if we get on it. Just a slight increase. Try to center. Center spot. Well, it really isn't centered. This is the center spot. It really isn't the center. It's slightly off center. It's right there. Okay. I'm going to get you reading on it right there. Tell me when you're ready. Okay, light's on. This is the center spot we're looking at now. We're almost to center. Slight increase there. This is slightly off center toward the one-two side. It's sometimes an abrasion or something in the ground where the pine needles are all pushed back, and we get a high radiact or high reading about deflection of two to three, maybe four, depending on the point of it. Yes. You see, there's a positive after effect. Yes, there is definitely. That's on the center There is an aftereffect. What does that mean? Means when the lights are turned off, once we are focused in and allow time for the eyes to adjust, we are getting an indication of a heat source coming out of that center spot, as which will show up on the. Heat or some form of energy. It's hardly heat at this stage of the game. Looking directly overhead, one can see an opening in the trees, plus some freshly broken pine branches on the ground underneath. Looks like someone came off about 15 to 20 feet up. Some small branches, about an inch or less in diameter.
+Lights on. Let's see if we get on it. Just a slight increase. Try to center. Center spot. Well, it really isn't centered. This is the center spot. It really isn't the center. It's slightly off center. It's right there. Okay. I'm going to get you reading on it right there. Tell me when you're ready. Okay, light's on. This is the center spot we're looking at now. We're almost to center. Slight increase there. This is slightly off center toward the one-two side. It's sometimes an abrasion or something in the ground where the pine needles are all pushed back, and we get a high radiact or high reading about deflection of two to three, maybe four, depending on the point of it. Yes. You see, there's a positive aftereffect? Yes, there is definitely. That's on the center spot. There is an aftereffect. What does that mean? Means when the lights are turned off, once we are focused in and allow time for the eyes to adjust, we are getting an indication of a heat source coming out of that center spot, as which will show up on the. Heat or some form of energy. It's hardly heat at this stage of the game. Looking directly overhead, one can see an opening in the trees, plus some freshly broken pine branches on the ground underneath. Looks like someone came off about 15 to 20 feet up. Some small branches, about an inch or less in diameter.
 
 [00:34:20] Rendlesham patrol recording:  
-Zero one forty-eight, we're hearing very strange sounds out of the farmer's barnyard. Animals. 1:48. Seven. Very, very active, making a awful lot of noise. It wasn't a figmentation. You just saw it like where? Right in this position here, straight ahead, in between. There it is again. Watch. Straight ahead off my flash right there. There it is. I see it too. What is it? We We don't know, sir. Show you. Yeah, it's a strange, small red light. Looks to be maybe a quarter to half mile, maybe further out. And I switch off the light. The light is gone now. It was approximately 120 degrees. Your sight is it back again? Yes, sir. Hold down the flashlight, son. Let's move out to the edge of the clearing so we can get a better look at it. See if we can get the star scope on it. The light's still there, and all the barnyard animals have gotten quiet now. Yeah,
+Zero one forty-eight, we're hearing very strange sounds out of the farmer's barnyard. Animals. 1:48. Seven. Very, very active, making a awful lot of noise. It wasn't a figmentation. You just saw a light. Where? Right in this position here, straight ahead, in between. There it is again. Watch. Straight ahead off my flashlight right there. There it is. I see it too. What is it? We don't know, sir. Show you. Yeah, it's a strange, small red light. Looks to be maybe a quarter to half mile, maybe further out. And I switch off the light. The light is gone now. It was approximately 120 degrees. Your sight is it back again? Yes, sir. Hold down the flashlight, son. Let's move out to the edge of the clearing so we can get a better look at it. See if we can get the star scope on it. The light's still there, and all the barnyard animals have gotten quiet now. Yeah,
 
 [00:35:13] Rendlesham patrol recording:  
 We're 110, 120 degrees from the site. True to the clearing now. Still getting a reading on the meter, about two clicks. Meter jumped three to four clicks, getting stronger.
 
 [00:35:22] Rendlesham patrol recording:  
-Now it's now it's coming up.
+Now it's coming up.
 
 [00:35:26] Rendlesham patrol recording:  
-Hold up, there we go. About approximately four foot off the ground, coming to 110 degrees. All right, just turn the meter
+Hold up, there we go. About approximately four foot off the ground, coming to 110 degrees. All right, just turn the meter off.
 
 [00:35:36] Rendlesham patrol recording:  
-Off. Gotta say that again. About four feet off the ground, about 110 degrees, getting a reading of about four clicks. Yes, sir. Yeah, but.
+Gotta say that again. About four feet off the ground, about 110 degrees, getting a reading of about four clicks. Yes, sir. Yeah, but.
 
 [00:35:45] Rendlesham patrol recording:  
 See it?
@@ -487,7 +487,7 @@ Pieces of it are shooting off. There is no doubt about it. This is weird. To the
 There are definitely two lights.
 
 [00:36:22] Rendlesham patrol recording:  
-One light to the front. One light to the left. Keep flashlights off. There's something very, very strange. Get the headset on, see if it gets any stronger. Okay. Give us a. We've got a notation that this is on a beta reading too. On beta reading. Okay. The beta shield has been removed. Okay. Pieces are falling off it again. It just moved to the right. Yeah. Off to the right. Strange. I don't want to get left. Let's push to the edge of the woods up there. Can you undo a lot of lights? Let's do it carefully. Come on. next field. Now we have multiple sightings of up to five lights with a similar shape and all, but they seem to be steady now, rather than pulsating or glow with a red flash. We just crossed the the creek. creek
+One light to the front. One light to the left. Keep flashlights off. There's something very, very strange. Get the headset on, see if it gets any stronger. Okay. Give us a. We've got a notation that this is on a beta reading too. On beta reading. Okay. The beta shield has been removed. Okay. Pieces are falling off it again. It just moved to the right. Yeah. Off to the right. Strange. I don't want to get left. Let's push to the edge of the woods up there. Can you undo a lot of lights? Let's do it carefully. Come on. Next field. Now we have multiple sightings of up to five lights with a similar shape and all, but they seem to be steady now, rather than pulsating or glow with a red flash. We just crossed the creek.
 
 [00:37:30] Rendlesham patrol recording:  
 And we're getting what kind of readings? Getting three good clicks on the meter. We're seeing strange lights in the sky.
@@ -496,7 +496,7 @@ And we're getting what kind of readings? Getting three good clicks on the meter.
 At 2:44, we're at the far side of the farmer's, the second farmer's field, and made sighting again, about 110 degrees. This looks like it's clear off to the coast. It's right on the horizon. Moves about a bit and flashes from time to time. Still steady, red in color. Also, after negative readings in the farmer's field, we're picking up the slight readings, four or five clicks now on the meter. 305. We see strange strobe-like flashes. They're sporadic, but there's definitely something there. Some kind of phenomenon. 305. At about 10 degrees, horizon directly north, we've got two strange objects, half-moon shape.
 
 [00:38:54] Art Bell:  
-Thing in the world I can add to that. As real as a heart attack. As real as a heart attack. That was from Lieutenant Colonel Charles Halt. Absolutely real. So if you know you want to deny it, then probably you ought to be like an editor at the White House or something. Incredible. Coming up, Professor James McCanney, M.S. is a physicist who has now spent decades promoting his theoretical work, showing that the solar system is ever changing and is electrically active. These theories have been confirmed with space probe data and prove that there are definite Earth effects resulting from our sun's electrical activity. He has openly opposed NASA's view That outer space is electrically neutral. McCanney was a faculty member of the physics and mathematics departments of Cornell University, Ithaca, New York. He has researched theoretical celestial mechanics and plasma physics for the layman. That would be studies of planetary motion and electrified gases in outer space, and has presented his theories at Los Alamos National Labs and the American Geophysical Union. That would certainly seem to qualify him, wouldn't it, James McCanney? In a moment.
+Not a thing in the world I can add to that. As real as a heart attack. As real as a heart attack. That was from Lieutenant Colonel Charles Halt. Absolutely real. So if you know you want to deny it, then probably you ought to be like an editor at the White House or something. Incredible. Coming up, Professor James McCanney, M.S. is a physicist who has now spent decades promoting his theoretical work, showing that the solar system is ever changing and is electrically active. These theories have been confirmed with space probe data and prove that there are definite Earth effects resulting from our sun's electrical activity. He has openly opposed NASA's view That outer space is electrically neutral. McCanney was a faculty member of the physics and mathematics departments of Cornell University, Ithaca, New York. He has researched theoretical celestial mechanics and plasma physics for the layman. That would be studies of planetary motion and electrified gases in outer space, and has presented his theories at Los Alamos National Labs and the American Geophysical Union. That would certainly seem to qualify him, wouldn't it, James McCanney? In a moment.
 
 [00:40:39] Art Bell:  
 This is obviously going to be interesting, James McCanney. Welcome back to the program. How are you doing, James?
@@ -520,10 +520,10 @@ Which you might be a little familiar with. There,
 I've heard of it.
 
 [00:41:00] James McCanney:  
-And then the Principia Meteorologia, the physics of sun, earth, weather. That's my latest book, which I released 2005 September on coast to coast. And we we're going to talk about some earth changes, but in a different context than what people have possibly heard before.
+And then the Principia Meteorologia, the physics of sun, earth, weather. That's my latest book, which I released 2005 September on Coast to Coast. And we're going to talk about some earth changes, but in a different context than what people have possibly heard before.
 
 [00:41:22] Art Bell:  
-Well, before we switch context, did you happen to catch sixty minutes tonight?
+Well, before we switch context, did you happen to catch 60 Minutes tonight?
 
 [00:41:27] James McCanney:  
 No, I. Oh,
@@ -535,7 +535,7 @@ What a shame!
 I missed it.
 
 [00:41:31] Art Bell:  
-Oh, gee, what a shame! It was so very interesting about the the climate, and there there was so much. Well, anyway, it doesn't matter. You're essentially then as a virgin going to talk about this anyhow. So there is a lot going on right now with our climate, and finally, it's being acknowledged. You just think that it's coming from a different source, right?
+Oh, gee, what a shame! It was so very interesting about the climate, and there was so much. Well, anyway, it doesn't matter. You're essentially then as a virgin going to talk about this anyhow. So there is a lot going on right now with our climate, and finally, it's being acknowledged. You just think that it's coming from a different source, right?
 
 [00:41:56] James McCanney:  
 Well, there are many factors, and one of the things that I'm starting to say is that we have to stop quibbling over some of this scientific theoretical stuff, and of course that's important. But I believe that global warming is inevitable. We're seeing it. We can't reverse it. And I think one of the biggest myths is that if somehow in 10 years we stop CO2 emissions or something, that we're going to reverse what's going on.
@@ -544,19 +544,19 @@ Well, there are many factors, and one of the things that I'm starting to say is 
 Well, James Hansen seems to think there's at least a chance. I don't think there's a chance that we'll actually stop. And whether it would make any difference or not is probably academic. I mean, the change is upon us, in my opinion. That's just my opinion.
 
 [00:42:43] James McCanney:  
-Oh, that's that's exactly right. I'm real familiar with Hansen and his work in the NASA silencing him. So if that's
+Oh, that's exactly right. I'm real familiar with Hansen and his work in the NASA silencing him. So if that's what I'm saying.
 
 [00:42:51] Art Bell:  
-Well, that's it was all about that. Actually, what they they showed on the program, James, was the the stuff that was actually redacted, and it was not trivial. I mean, it changed the entire the entire report, the the power and the importance of the report, which is going to affect every single person on the planet. It literally changed the meaning of it, James. And in America, oh, that's not right.
+Well, that's - it was all about that. Actually, what they showed on the program, James, was the stuff that was actually redacted, and it was not trivial. I mean, it changed the entire report, the power and the importance of the report, which is going to affect every single person on the planet. It literally changed the meaning of it, James. And in America, oh, that's not right.
 
 [00:43:23] James McCanney:  
-Oh well, I've been talking about this, and of course, in the in the general science, space science sense, for a long time, that NASA has been controlling its scientists, and tonight we'll probably talk about cometary topics. The same issue is going on where, if you don't march the party line, you don't talk. It's very controlled.
+Oh well, I've been talking about this, and of course, in the general science, space science sense, for a long time, that NASA has been controlling its scientists, and tonight we'll probably talk about cometary topics. The same issue is going on where, if you don't march the party line, you don't talk. It's very controlled.
 
 [00:43:45] Art Bell:  
-You know, you wouldn't think science, James, would be the place where there'd be party lines. I mean, you just-I mean, science. What is science?
+You know, you wouldn't think science, James, would be the place where there'd be party lines. I mean, you just - I mean, science. What is science?
 
 [00:43:55] James McCanney:  
-Well,
+Well -
 
 [00:43:56] Art Bell:  
 It is the search for truth, right? It's for facts. It's for absolutes. In science, you have absolutes,
@@ -574,10 +574,10 @@ Right?
 Completely beyond politics, but apparently not.
 
 [00:44:21] James McCanney:  
-That “but” in there is a big one, and it's so odd that NASA is nobody has gotten more funding to study study global warming than NASA, and now they're reversing their stance on it. So, because it's politically correct with the current regime.
+That “but” in there is a big one, and it's so odd that NASA is nobody has gotten more funding to study global warming than NASA, and now they're reversing their stance on it. So, because it's politically correct with the current regime.
 
 [00:44:41] Art Bell:  
-Well, I'm not not sure they're reversing their stance. What's happening is their stance is getting rewritten. So, that's not NASA's fault. In fact, Hansen's one brave guy, in my opinion, very brave. Anyway, look. Let's let's for a second. Let's talk about comets. I mean, you and I have talked about comets. Traditionally, science has thought, as astronomers have thought, they were big, dirty snowballs. And you know, in in all the interviews we've done over the years, James, you have maintained it ain't true. So, like, they sent this satellite up to capture comet dust, and we'll talk about the advisability of doing that in the first place. But they actually caught some comet dust and they brought it back. Isn't that true?
+Well, I'm not sure they're reversing their stance. What's happening is their stance is getting rewritten. So, that's not NASA's fault. In fact, Hansen's one brave guy, in my opinion, very brave. Anyway, look. Let's for a second. Let's talk about comets. I mean, you and I have talked about comets. Traditionally, science has thought, as astronomers have thought, they were big, dirty snowballs. And you know, in all the interviews we've done over the years, James, you have maintained it ain't true. So, like, they sent this satellite up to capture comet dust, and we'll talk about the advisability of doing that in the first place. But they actually caught some comet dust and they brought it back. Isn't that true?
 
 [00:45:32] James McCanney:  
 Correct.
@@ -598,10 +598,10 @@ Well, they found what are known as CAIs.
 What are those?
 
 [00:46:16] James McCanney:  
-Those are calcium, aluminum, in what are the
+Those are calcium, aluminum, and what are the -
 
 [00:46:22] Art Bell:  
-Calcium, calcium, and aluminum.
+Calcium, calcium, and aluminum?
 
 [00:46:24] James McCanney:  
 Yeah, and they are formed under extreme high temperatures, and then they found other materials that were. Let me read
@@ -610,16 +610,16 @@ Yeah, and they are formed under extreme high temperatures, and then they found o
 Kind of a lot of this. No, no, no. Wait a minute. Now, most of the time, if you boil water, usually you don't get aluminum. Do you?
 
 [00:46:43] James McCanney:  
-No. In a in a in a in a composite form with other materials. So these are little like pebbles, micro pebbles, pebbles of minerals,
+No. In a composite form with other materials. So these are little like pebbles, micro pebbles, pebbles of minerals,
 
 [00:46:56] Art Bell:  
-Pebbles minerals
+Pebbles. Minerals.
 
 [00:46:57] James McCanney:  
-That you would find, for example, in volcanic area or something like that. In the
+That you would find, for example, in volcanic area or something like that. In the -
 
 [00:47:04] Art Bell:  
-Well, still doesn't sound like water.
+Well, it still doesn't sound like water.
 
 [00:47:06] James McCanney:  
 No, and it doesn't sound like dust. And they know that this did not form in a cold environment of outer space.
@@ -628,7 +628,7 @@ No, and it doesn't sound like dust. And they know that this did not form in a co
 So what did they say? Well, there was water there, but you know it evaporated.
 
 [00:47:16] James McCanney:  
-Well, and that's the thing also that in taking photographs of these comet nuclei, they've been next to Halley's nucleus back in ' 86. They thought it would be white and snowy and very little dust, and it turns out to be the blackest object in the solar system. And
+Well, and that's the thing also that in taking photographs of these comet nuclei, they've been next to Halley's nucleus back in '86. They thought it would be white and snowy and very little dust, and it turns out to be the blackest object in the solar system. And
 
 [00:47:34] Art Bell:  
 Son of a gun.
@@ -640,10 +640,10 @@ And on Comet Wild, which is the one that Stardust, the Stardust mission, went by
 If this actually came from the White House, it would have said might have gone by. Conceivably, could have gone by,
 
 [00:47:57] James McCanney:  
-And we believe it. But
+And we believe it.
 
 [00:47:59] Art Bell:  
-There's still sufficient doubt about whether it actually went by,
+But there's still sufficient doubt about whether it actually went by,
 
 [00:48:02] James McCanney:  
 Right? Even though we have photos, we can deny them at a later date. So it's amazing they have. In fact, the point is they haven't found any water or ice of any kind on a comet nucleus. And
@@ -652,7 +652,7 @@ Right? Even though we have photos, we can deny them at a later date. So it's ama
 Isn't that embarrassing?
 
 [00:48:22] James McCanney:  
-Well, they found it in the tail, so they keep saying, "Well, it's got to be coming from the nucleus." And what I keep saying is, "No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well, let me
+Well, they found it in the tail, so they keep saying, "Well, it's got to be coming from the nucleus." And what I keep saying is, "No, it's being pulled into the nucleus." And these small comets are too warm to maintain it, so that water just gets funneled back out into the comet tail region as in the form of neutrals, and that's a term, a cometary science term, For a neutral atom or molecule that is then flowing back out in the solar wind, so it's kind of a cycling process. But when they crashed into Tempel 1 this past July Fourth, a couple things: the entire surface, well, out of the exploded area of the crater, they found chemicals and organic chemicals and other types of dust and other materials, but no water. And they were expecting that the water must be just right under the surface. Well, let me
 
 [00:49:17] Art Bell:  
 Ask you a question, James. Sorry to interrupt. Oh, that's fine. I'm just curious. They advertised this ahead of time as a big July Fourth. You might even see it with your own eyes, kind of deal. I guess they figured they were going to crash into the snowball and split it into fifty million pieces, and there was going to be this incredible sky show that people on Earth could see. Well, that didn't seem to happen. So, does that give credence to what you're saying? I mean, they didn't.
@@ -664,16 +664,16 @@ Well, that part it was just a bit harder than they thought. They did have a pret
 Well, it was fair. I mean, the spacecraft there that was taking the photographs that was impressive, but it wasn't visible from Earth. It wasn't that big.
 
 [00:49:59] James McCanney:  
-No, no. In fact, the the most powerful telescopes could see a brightening, but then again, they saw brightenings the day before also when nothing was going on.
+No, no. In fact, the most powerful telescopes could see a brightening, but then again, they saw brightenings the day before also when nothing was going on.
 
 [00:50:09] Art Bell:  
-Yeah. So it seems to me that kind of bears on your case a little bit. In other words, the magnitude or or the lack of it.
+Yeah. So it seems to me that kind of bears on your case a little bit. In other words, the magnitude or the lack of it.
 
 [00:50:16] James McCanney:  
-Right, and the the spectrometer data was finally released just about a month ago from the Deep Impact. In fact, George and Richard Hoagland and myself were on July fourth, waiting for this data.
+Right, and the spectrometer data was finally released just about a month ago from the Deep Impact. In fact, George and Richard Hoagland and myself were on July fourth, waiting for this data.
 
 [00:50:30] Art Bell:  
-Yes,
+Yes.
 
 [00:50:30] James McCanney:  
 And we're all with our jaws on the ground when NASA said, "Well, we're not going to release the spectrometer data, which is the most important data because that tells you the composition, the temperature."
@@ -682,10 +682,10 @@ And we're all with our jaws on the ground when NASA said, "Well, we're not going
 Well, no, wait, wait, wait. Why did they not release that?
 
 [00:50:46] James McCanney:  
-Well, we now know why. Because at first they said, "Well, we don't know if it was pointed in the right direction." Well, we already knew something was amiss, and of course it was pointed in the right direction because it points based on the cameras, and they had all the photographic imagery, so why would the spectrometer not be pointed? Well, see,
+Well, we now know why. Because at first they said, "Well, we don't know if it was pointed in the right direction." Well, we already knew something was amiss, and of course it was pointed in the right direction because it points based on the cameras, and they had all the photographic imagery, so why would the spectrometer not be pointed?
 
 [00:51:03] Art Bell:  
-Actually, maybe it was pointed at somebody's career.
+Well, see, actually, maybe it was pointed at somebody's career.
 
 [00:51:06] James McCanney:  
 Well, they, of course, had to wait for the proper way to release the data, and this is somewhat like Hansen and his greenhouse the
@@ -714,31 +714,31 @@ And so, just to give perspective, of the forty-five square miles of surface area
 Well, James, doesn't this explode some careers?
 
 [00:52:39] James McCanney:  
-Well, this past month, much to my surprise, I was walking by a TV monitor, and the History Channel was airing a TV show, a special just made, called "Comets: Prophets of Doom," where all the NASA entourage of comet scientists were on, telling how this explained the dirty snowball comet model. And I and I thought, now I hadn't heard that term for about two years.
+Well, this past month, much to my surprise, I was walking by a TV monitor, and the History Channel was airing a TV show, a special just made, called "Comets: Prophets of Doom," where all the NASA entourage of comet scientists were on, telling how this explained the dirty snowball comet model. And I thought, now I hadn't heard that term for about two years.
 
 [00:53:09] Art Bell:  
 Yes.
 
 [00:53:09] James McCanney:  
-In the media, they they were talking about these icy bodies and on and on, but they never used that term, and all of a sudden, out of the woodwork came that special. Then the Thursday morning after, the BBC released an article on the Stardust result called "Comets Are Born of Fire and Ice," and that got wide coverage. And it came from the LA Times; it was reprinted in all the national newspapers, explaining these icy objects from the distant solar system also have some hot stuff in them.
+In the media, they were talking about these icy bodies and on, but they never used that term, and all of a sudden, out of the woodwork came that special. Then the Thursday morning after, the BBC released an article on the Stardust result called "Comets Are Born of Fire and Ice," and that got wide coverage. And it came from the LA Times; it was reprinted in all the national newspapers, explaining these icy objects from the distant solar system also have some hot stuff in them.
 
 [00:53:45] Art Bell:  
 Can you objectively tell me how they made their argument based on the data we just talked about that they are indeed dirty snowballs? How did they how they do that, James?
 
 [00:53:57] James McCanney:  
-Well, they said it's a mystery, And they decided that there is something called the X wind, which they didn't believe in before. That somehow this X wind-I'm not sure why they didn't call it the Z wind or the Y wind-but supposedly they the Y
+Well, they said it's a mystery, and they decided that there is something called the X wind, which they didn't believe in before. That somehow this X wind - I'm not sure why they didn't call it the Z wind or the Y wind - but supposedly they -
 
 [00:54:16] Art Bell:  
-Wind would have been good.
+The Y wind would have been good.
 
 [00:54:17] James McCanney:  
 I think so.
 
 [00:54:18] Art Bell:  
-Why? Why? Why? I
+Why? Why? Why?
 
 [00:54:19] James McCanney:  
-Liked that better.
+I liked that better.
 
 [00:54:19] Art Bell:  
 Yeah.
@@ -750,19 +750,19 @@ But the but they claimed that possibly early in the formation of the solar syste
 Ah.
 
 [00:54:36] James McCanney:  
-And so now we have a formed over here, flew over there, and it kind of rings of what they criticized Velikovsky for for that stuff that just kind of flew around the solar system with no physical means of support, visible means of support, so to speak. And also with these, they've talked about z winds and and x winds and the thing called the T Tauri wind, which they believed was a high gaseous wind coming off the protostar early in the formation of the solar system.
+And so now we have a formed over here, flew over there, and it kind of rings of what they criticized Velikovsky for that stuff that just kind of flew around the solar system with no physical means of support, visible means of support, so to speak. And also with these, they've talked about Z winds and X winds and the thing called the T Tauri wind, which they believed was a high gaseous wind coming off the protostar early in the formation of the solar system.
 
 [00:55:14] Art Bell:  
-Sounds like there was a lot of gaseous wind. Oh,
+Sounds like there was a lot of gaseous wind.
 
 [00:55:18] James McCanney:  
-Art! Well, it's just trying to
+Oh, Art!
 
 [00:55:23] Art Bell:  
-Help you.
+Well, it's just trying to help you.
 
 [00:55:24] James McCanney:  
-Yes, yes, I appreciate that, but it's really the the big question now to me is why are they riding this extinct dinosaur and bringing it back? That is the big question. We've talked about this before on the air. Why are they? I believe that there was sufficient data that I had in like ' 79 when I was happened to be at Cornell. I felt there was plenty of data at that time to conclusively say that the dirty snowball comet model couldn't possibly be true. And now we have all of this piled on top of it, and they are still sticking to their story.
+Yes, yes, I appreciate that, but it's really the big question now to me is why are they riding this extinct dinosaur and bringing it back? That is the big question. We've talked about this before on the air. Why are they? I believe that there was sufficient data that I had in like '79 when I was happened to be at Cornell. I felt there was plenty of data at that time to conclusively say that the dirty snowball comet model couldn't possibly be true. And now we have all of this piled on top of it, and they are still sticking to their story.
 
 [00:56:06] Art Bell:  
 Why? Why is science, which should be a seeker of facts and a reviser when necessary of data, you know, admitting that well, okay, here's the truth because science is the search for truth. So, I mean, what's going on here, James?
@@ -777,7 +777,7 @@ Once again, James McCanney, welcome back, James.
 Thank you, Art.
 
 [00:57:31] Art Bell:  
-So then, comets are not not at all what they're suggesting, but you would describe them not as dirty. How would you describe them as what?
+So then, comets are not at all what they're suggesting, but you would describe them not as dirty. How would you describe them as what?
 
 [00:57:43] James McCanney:  
 Well, the term I use is the plasma discharge comet model, and what that means is that comets are basically any rock or item. It could be a microscopic piece of material. It could be something the size of Jupiter, and in fact, all the planets are discharging what I call the solar capacitor, and objects in elliptical orbits.
@@ -792,10 +792,10 @@ Discharge.
 No, stop. Oops, stop. I want to understand that discharging the solar capacitor. Comets are doing that. Planets are doing that. Discharging the solar capacitor. Do you mean our sun?
 
 [00:58:23] James McCanney:  
-Well, the sun, it turns out, puts out an excess of positive current primarily primarily in the way of protons and ions, pushing out in the solar wind, and it forms a capacitor that is far beyond Pluto, with the positive side being out there, and the negative, the relative negative, sun, in the center.
+Well, the sun, it turns out, puts out an excess of positive current primarily in the way of protons and ions, pushing out in the solar wind, and it forms a capacitor that is far beyond Pluto, with the positive side being out there, and the negative, the relative negative, sun, in the center.
 
 [00:58:49] Art Bell:  
-Yeah, we have this big solar wind that whips by and causes solar storms and all that stuff. So yeah, that's true. The sun does that. Now, what what are you saying though that comets,
+Yeah, we have this big solar wind that whips by and causes solar storms and all that stuff. So yeah, that's true. The sun does that. Now, what are you saying though that comets,
 
 [00:58:57] James McCanney:  
 That there are localized potentials in this, and then also the overall capacitor, which is way out there, and it's kind of like that backyard bug zapper that people see when the bug flies in between the grid plates, zit.
@@ -807,7 +807,7 @@ Yeah.
 The electrical discharge occurs in the path of the bug.
 
 [00:59:16] Art Bell:  
-Okay, and and so in in our case, we're thinking of the bug as the comet, right?
+Okay, and so in our case, we're thinking of the bug as the comet, right?
 
 [00:59:21] James McCanney:  
 As any object in that path, and so when an object comes in or is in an elliptical orbit, orbit, it's cutting down through the potential gradient of that electric field.
@@ -819,10 +819,10 @@ Okay, James, and discharges it. Is there any validity then, in your opinion, you
 Well, in fact, it is a myth, and it comes a lot of our mythology of the ancient Greeks comes down from the fact that the planets were fighting, and that's what Velikovsky is all about. That he wrote about what the ancients saw.
 
 [01:00:16] Art Bell:  
-Yeah, except that I'm saying maybe you know maybe it isn't really a myth. No, a myth is just sort of a an old thing that was said. But I mean, it it has reason to be said, right? And what is that reason?
+Yeah, except that I'm saying maybe you know maybe it isn't really a myth. No, a myth is just sort of a an old thing that was said. But I mean, it has reason to be said, right? And what is that reason?
 
 [01:00:28] James McCanney:  
-Well, the reason is because we have not in historic or scientific times seen these big comets, so scientists deny that they could exist. Yet the ancient history and every ancient text that I see talks about comets. The legends from around the world all talk about the comets, and they have various names for them: the Zephyr, the Thunderbolt down in your neck of the woods there, and the the oh, the Egyptians had theirs: the Quetzalcoatl is the Mayan, Inca, Inca, and Aztec version of the Plumed Serpent,
+Well, the reason is because we have not in historic or scientific times seen these big comets, so scientists deny that they could exist. Yet the ancient history and every ancient text that I see talks about comets. The legends from around the world all talk about the comets, and they have various names for them: the Zephyr, the Thunderbolt down in your neck of the woods there, and the oh, the Egyptians had theirs: the Quetzalcoatl is the Mayan, Inca, Inca, and Aztec version of the Plumed Serpent,
 
 [01:01:08] Art Bell:  
 Right?
@@ -846,22 +846,22 @@ Right.
 Is there? Do they have a basis in reality for believing this? James is what I'm getting at again.
 
 [01:02:16] James McCanney:  
-Absolutely,
+Absolutely.
 
 [01:02:17] Art Bell:  
 There you go, folks.
 
 [01:02:18] James McCanney:  
-Once again, it comes down from all the nations of the world. In fact, just looking at the fact that we have this segmented population of of of races, we would call them, of people from all over the world, who obviously many were in communication at one time with other parts of the world, and there were vast worldwide civilizations at one time. Well,
+Once again, it comes down from all the nations of the world. In fact, just looking at the fact that we have this segmented population of races, we would call them, of people from all over the world, who obviously many were in communication at one time with other parts of the world, and there were vast worldwide civilizations at one time. Well,
 
 [01:02:46] Art Bell:  
 There had to be, James. Otherwise, how would you have these pyramids all over the globe?
 
 [01:02:51] James McCanney:  
-Oh yeah, and you find pyramids in Tikal or whatever that are just like the ones in
+Oh yeah, and you find pyramids in Tikal or whatever that are just like the ones in -
 
 [01:02:56] Art Bell:  
-Oh yeah all over the place, all over the place, and so the world was that you can't just get by that. The world was in communication.
+Oh yeah, all over the place, all over the place, and so the world was that you can't just get by that. The world was in communication.
 
 [01:03:06] James McCanney:  
 Right.
@@ -870,13 +870,13 @@ Right.
 Everything we thought about the old world has got to be wrong.
 
 [01:03:11] James McCanney:  
-The whole evolution of man, the the story that they came out of the cradle of civilization and somehow walked around the the Bering Strait and then came down and populated the South American continent is it just can't be true. There are cities they're unearthing right now in Peru along the coastline that they believe housed about forty million people. Some of the cities and they're simply gone. There's no trace of a bone, very few potsherds, but very advanced. What they do find is very exquisite artwork, but simply gone.
+The whole evolution of man, the story that they came out of the cradle of civilization and somehow walked around the Bering Strait and then came down and populated the South American continent is it just can't be true. There are cities they're unearthing right now in Peru along the coastline that they believe housed about 40 million people. Some of the cities and they're simply gone. There's no trace of a bone, very few potsherds, but very advanced. What they do find is very exquisite artwork, but simply gone.
 
 [01:03:48] Art Bell:  
-Forty million people living
+40 million people.
 
 [01:03:51] James McCanney:  
-In a city along the west coast of what is now Peru.
+Living in a city along the west coast of what is now Peru.
 
 [01:03:54] Art Bell:  
 Fine. Try and explain to me, James, if you can. I've always wanted to know how a civilization, for example, ours right now, could, in I don't know, less than a million years certainly, just disappear and not leave really a trace. I mean, just not nothing. I mean, you've got to explain that because you're saying it happened.
@@ -888,13 +888,13 @@ Right, and what happened was a vast ocean wave, which they also talk about that 
 Ah.
 
 [01:04:37] James McCanney:  
-And you know there have been events in the past where Earth has been hit by things, but in most of the cases these objects come by and they do a great deal of damage without hitting directly. I call it action at a distance. We have the the mountain building, the the tears in the planetary surface. The ancients are very clear that Mars at one time was a blue planet, was a water planet, and it was relieved of its atmosphere and oceans by one of the large comets.
+And you know there have been events in the past where Earth has been hit by things, but in most of the cases these objects come by and they do a great deal of damage without hitting directly. I call it action at a distance. We have the mountain building, the tears in the planetary surface. The ancients are very clear that Mars at one time was a blue planet, was a water planet, and it was relieved of its atmosphere and oceans by one of the large comets.
 
 [01:05:10] Art Bell:  
 Can you imagine that entire oceans and a whole atmosphere Just gone, gone,
 
 [01:05:17] James McCanney:  
-And they could see it, and they-that's one of the reasons they talk about the snake image, because as that extension, that plasma extension, came off the comet coming by, reached out and grabbed Mars, it looked like a snake because the auroras around the planet looked like the snake's mouth as the serpent had the planet in its grasp, and they could see it go from a blue planet to the red planet we see today.
+And they could see it, and they - that's one of the reasons they talk about the snake image, because as that extension, that plasma extension, came off the comet coming by, reached out and grabbed Mars, it looked like a snake because the auroras around the planet looked like the snake's mouth as the serpent had the planet in its grasp, and they could see it go from a blue planet to the red planet we see today.
 
 [01:05:42] Art Bell:  
 And here we have this red planet beginning to yield signs of underground water. Some of the most puzzling photographs have come back from Mars. I mean, photographs showing erosion and where great amounts of water had been running, and so here we sit on Earth, on our nice little green and blue planet, just beautiful, sparkling, and you got to think, folks, it happened to Mars. They had oceans, they had atmosphere, and phew, it was gone.
@@ -906,22 +906,22 @@ It was gone.
 If that happened here,
 
 [01:06:16] James McCanney:  
-Well, it actually probably has happened on Earth in the past. But
+Well, it actually probably has happened on Earth in the past.
 
 [01:06:20] Art Bell:  
-I mean, if it happened now,
+But I mean, if it happened now,
 
 [01:06:22] James McCanney:  
 Could it happen now? Or
 
 [01:06:23] Art Bell:  
-Just if it did happen now, would would we all have time to say, "Damn," or you know, how if it happened, how much time would we have?
+Just if it did happen now, would we all have time to say, "Damn," or you know, how if it happened, how much time would we have?
 
 [01:06:35] James McCanney:  
 Well, these things happen very quickly because the exchange, the encounter lasts, the direct encounter lasts probably less than a month as these things move in proximity in outer space, and it turns out that we did have two encounters with that same comet, according to the legends, the Quetzalcoatl or Venus comet, what Velikovsky calls the Venus comet, and we were bigger. Our gravitational, our surface gravity of Earth is larger than that of Venus, and oddly enough, the surface gravity of Venus is greater than that of Mars. So in the tug of war over Mars's atmosphere, Venus won, and in the tug of war over atmospheres when Venus came by Earth, Earth won, and we had a large pollution event. They talk about the rain of naphtha, the black blood that came from the sky. Some of it burning as the brimstone and hail,
 
 [01:07:30] Art Bell:  
-Yes,
+Yes.
 
 [01:07:30] James McCanney:  
 Brimstone and fire came in. This is in all of the old texts, in the legends, and the Hopi elders. They all talk about this. They talk about the severe winds, and so like in my weather book, I have a chapter on biblical weather, and I've learned a lot just from studying what the ancients went through, and understanding that our weather is driven by electrical currents of electrical activity in the solar system, and not by just the warmth of the sun from solar light.
@@ -936,7 +936,7 @@ Right, and these are not frequent events. So if somebody says, "Well, is it goin
 There really isn't. But you know what, James, I feel like biblical weather is coming.
 
 [01:08:32] James McCanney:  
-Well, exactly, and your your book clearly had an impression on a few people.
+Well, exactly, and your book clearly had an impression on a few people.
 
 [01:08:38] Art Bell:  
 A few.
@@ -966,10 +966,10 @@ Who?
 Rush. Boy, I tell you, he just loved that movie. He talked, man. He talked about it every day for a while. And anyway, go ahead, James. I'm sorry.
 
 [01:09:07] James McCanney:  
-Yeah, but the the the the point is, we can maybe have some differences on theoretical about this or that or what may cause it. But we're in a very dynamic, changing solar system. Electrical nature. That's what I keep harping on. Is the meteorologists don't have a handle on the electrical component of this weather system. But be that as it may. Well,
+Yeah, but the point is, we can maybe have some differences on theoretical about this or that or what may cause it. But we're in a very dynamic, changing solar system. Electrical nature. That's what I keep harping on. Is the meteorologists don't have a handle on the electrical component of this weather system. But be that as it may. Well,
 
 [01:09:31] Art Bell:  
-Of course, they don't have much of a a grasp of their own science. I mean, how accurate is weather forecasting?
+Of course, they don't have much of a grasp of their own science. I mean, how accurate is weather forecasting?
 
 [01:09:39] James McCanney:  
 Well, and that's the problem. If you had all the factors and the best supercomputers in the world, you'd probably do a little better.
@@ -978,7 +978,7 @@ Well, and that's the problem. If you had all the factors and the best supercompu
 I think it's great. It's where you can be wrong most of the time and still draw your paycheck and smile. It's a good job.
 
 [01:09:52] James McCanney:  
-That's a good job. I want that job. But what what we're seeing, what what I believe is happening, is that what I keep talking about is the many Planet X objects. We talk about this term Planet X.
+That's a good job. I want that job. But what we're seeing, what I believe is happening, is that what I keep talking about is the many Planet X objects. We talk about this term Planet X.
 
 [01:10:07] Art Bell:  
 Yes.
@@ -1017,10 +1017,7 @@ Well, what if we found one that was headed more or less toward us? And of course
 Right, and in fact, it actually happened in the 90s. You remember Hale-Bopp?
 
 [01:12:31] Art Bell:  
-Oh, yes, of course. Yeah, but but I'm talking about Hale-Bopp is big, but I'm talking about something something
-
-[01:12:37] James McCanney:  
-Humongous,
+Oh, yes, of course. Yeah, but I'm talking about Hale-Bopp is big, but I'm talking about something humongous.
 
 [01:12:38] Art Bell:  
 Planetary size. Let's stick with Planet X for a second. Right. If there were one headed that was going to make a close pass enough to do earth-changing, devastating type events to us. I'm just asking how quickly we would find it.
@@ -1029,13 +1026,13 @@ Planetary size. Let's stick with Planet X for a second. Right. If there were one
 Well, it would certainly rear its ugly head once it got into, say, around the region of Pluto. It would become a large comet, and at that point, mostly everybody would probably see it.
 
 [01:13:05] Art Bell:  
-Okay,
+Okay.
 
 [01:13:06] James McCanney:  
-And you would see this thing up there, but and we'd
+And you would see this thing up there, but -
 
 [01:13:08] Art Bell:  
-Have how long?
+And we'd have how long?
 
 [01:13:10] James McCanney:  
 And you mean before we realized it coming even closer to us?
@@ -1053,10 +1050,10 @@ Earth. Okay, well, I'm still stuck back on years. You said it could be years, so
 Zero.
 
 [01:14:20] Art Bell:  
-We would have zero chance of diverting.
+We would have zero chance of diverting it.
 
 [01:14:23] James McCanney:  
-No, these are,
+No, these are not -
 
 [01:14:23] Art Bell:  
 And we would have several years of notice. There would be a party unlike anybody has ever seen that would go on for that many years.
@@ -1065,16 +1062,16 @@ And we would have several years of notice. There would be a party unlike anybody
 But the other possibility is this thing would be coming in at some kind of a super speed, and we might not detect it until maybe weeks before. Short party. Short party. Short short spring break there.
 
 [01:14:50] Art Bell:  
-What do you think? How do you think the Earth's population would react to a inevitable, absolute extinction, unavoidable event.
+What do you think? How do you think the Earth's population would react to a inevitable, absolute extinction, unavoidable event?
 
 [01:15:02] James McCanney:  
-It would it would be pretty bonkers, I believe. I think it would just go crazy. And see, this is why I think they keep promoting this iceball charade is so that when something appears up there in the form of a comet, they'll just go, oh, that's one of those little iceball things. Don't worry about that.
+It would be pretty bonkers, I believe. I think it would just go crazy. And see, this is why I think they keep promoting this iceball charade is so that when something appears up there in the form of a comet, they'll just go, oh, that's one of those little iceball things. Don't worry about that.
 
 [01:15:22] Art Bell:  
-So, in other words, do you think they would conclude, James, that the result of such an inevitable, absolute announcement would, I don't know, it would it would cause such disruption as to not be actually worth telling the people. So, an extinction level event would be kept secret as long as until it happened,
+So, in other words, do you think they would conclude, James, that the result of such an inevitable, absolute announcement would, I don't know, it would cause such disruption as to not be actually worth telling the people. So, an extinction level event would be kept secret as long as until it happened,
 
 [01:15:46] James McCanney:  
-Right? The the only thing we know is that the people there are a lot of people preparing for such events, and they have cave cities and well stocked. And somebody's been doing a lot of preparing, including NASA.
+Right? The only thing we know is that the people there are a lot of people preparing for such events, and they have cave cities and well stocked. And somebody's been doing a lot of preparing, including NASA.
 
 [01:16:12] Art Bell:  
 My guest is James McCanney, and he's just causing all kinds of trouble. So, you know, I didn't, I wasn't ready for that answer, James. You know, you say it as though with some conviction, like they know something's coming, or They're just being prudent, or what?
@@ -1083,10 +1080,10 @@ My guest is James McCanney, and he's just causing all kinds of trouble. So, you 
 Well, the we saw this machine. It was actually the bit of the drilling, the tunnel drilling device. It came into Duluth, Minnesota, on an airport on an aircraft that was the only one in the world that could carry it. Was a Russian built. It had six engines. It looked like a pregnant seven forty seven. And then this was trucked down to Texas, and they wanted to keep it rather quiet, but it's hard to keep something like that quiet.
 
 [01:17:04] Art Bell:  
-Well, you're confusing me. What? What? What is this? So they're going to build a giant tunnel where they plan to to run from Houston and Florida and everywhere, and go down into the tunnel when this happens.
+Well, you're confusing me. What? What? What is this? So they're going to build a giant tunnel where they plan to run from Houston and Florida and everywhere, and go down into the tunnel when this happens.
 
 [01:17:18] James McCanney:  
-Well, it it was yeah. I mean, this is a tunnel drilling bit, and so to this had to go on a very large tunnel drilling machine, and I suspect they were going to use it. It's not on display in a museum somewhere, so
+Well, it was yeah. I mean, this is a tunnel drilling bit, and so to this had to go on a very large tunnel drilling machine, and I suspect they were going to use it. It's not on display in a museum somewhere, so
 
 [01:17:34] Art Bell:  
 So they'll save NASA and save their families.
@@ -1110,7 +1107,7 @@ No, but I wouldn't personally want to be in a cave myself. When one of these sta
 Would a couple of shovelfuls help you either?
 
 [01:18:10] James McCanney:  
-Well, the the ancients talk about being in caves.
+Well, the ancients talk about being in caves.
 
 [01:18:16] Art Bell:  
 Yes.
@@ -1122,7 +1119,7 @@ And so.
 Oh well, so.
 
 [01:18:19] James McCanney:  
-You know, because of the wind and the the rain and the the severe conditions above ground. But there are also I've heard tales where people survived by laying in, you know, just in surface regions. So the the bottom line is, with one of these, there are no. I know people have published like safe area maps and all kinds of things.
+You know, because of the wind and the rain and the severe conditions above ground. But there are also I've heard tales where people survived by laying in, you know, just in surface regions. So the bottom line is, with one of these, there are no. I know people have published like safe area maps and all kinds of things.
 
 [01:18:42] Art Bell:  
 Oh, I know.
@@ -1170,7 +1167,7 @@ Right,
 There's a very strong possibility that not even bacteria would survive.
 
 [01:23:06] James McCanney:  
-Right. The the other one of my what I call mega projects is to develop space colonies, which literally. literally, I've developed a process for doing this.
+Right. The the other one of my what I call mega projects is to develop space colonies, which literally, I've developed a process for doing this.
 
 [01:23:18] Art Bell:  
 Get off the planet.
@@ -1179,31 +1176,31 @@ Get off the planet.
 Get off the planet, and there are certain people who would would go for this. And in a colony, would probably be I talk about launching tubes, large carbon fiber tubes with a rocket. I've talked about the water rockets that the Russians used back in the late ' 80s, early ' 90s. They were a nuclear powered water rocket, and they were a steam rocket basically. But they could get these things into orbit. But launch the tubes, strap them together, build a city like the much like the 2001: A Space Odyssey, rotating tire like or wheel like city, and then spin these off away from Earth and have them around the solar system. Also, they would need electromagnetic shielding because the comets, when they come through, are going to be zapping everything in sight electrically. So you would need shunts and bypass circuitry so these electric currents would would not damage the
 
 [01:24:25] Art Bell:  
-Just to see the human race survive. Well, maybe
+Just to see the human race survive.
 
 [01:24:28] James McCanney:  
-Great.
+Well, maybe. Great.
 
 [01:24:28] Art Bell:  
-But what would they? What would the human race do? I mean, would there there probably be no chance now to reach another habitable planet? So the new home would have to be space itself, wouldn't it?
+But what would they? What would the human race do? I mean, would there probably be no chance now to reach another habitable planet? So the new home would have to be space itself, wouldn't it?
 
 [01:24:42] James McCanney:  
-And that's part of the the whole plan of habitating space rather than waiting 20 years to send one guy to the moon. I think our space program is marching completely down the wrong road. We need more science. I know all the science guys at NASA don't like me, but that's okay. I think we need a lot more science where we're really discovering what's out there, and we need a Russian type of space program, manned space program, where we learn how to live in space and and actually live out there. We can't be sending Tang and McDonald's hamburgers out in little packages from Earth. These people have to sustain themselves out there long term. So all of this would be a space program that I would want to see developed. I always said that the Chinese are probably the closest to having such a space program because they got an overabundance of people. They're starting to become spacefaring, and it just takes that one little kind of change in thought, where we're not just going to send one guy to orbit the Earth. We're going to send five hundred thousand people up there, and just like the pioneers that came across in covered wagons, they didn't know how they were going to survive, but they did.
+And that's part of the whole plan of habitating space rather than waiting 20 years to send one guy to the moon. I think our space program is marching completely down the wrong road. We need more science. I know all the science guys at NASA don't like me, but that's okay. I think we need a lot more science where we're really discovering what's out there, and we need a Russian type of space program, manned space program, where we learn how to live in space and actually live out there. We can't be sending Tang and McDonald's hamburgers out in little packages from Earth. These people have to sustain themselves out there long term. So all of this would be a space program that I would want to see developed. I always said that the Chinese are probably the closest to having such a space program because they got an overabundance of people. They're starting to become spacefaring, and it just takes that one little kind of change in thought, where we're not just going to send one guy to orbit the Earth. We're going to send five hundred thousand people up there, and just like the pioneers that came across in covered wagons, they didn't know how they were going to survive, but they did.
 
 [01:25:57] Art Bell:  
-Yeah, well, it would be worth a shot. I mean, if it was actually either that or the the true end of this version of the human race.
+Yeah, well, it would be worth a shot. I mean, if it was actually either that or the true end of this version of the human race.
 
 [01:26:06] James McCanney:  
-Right. Carefully
+Right.
 
 [01:26:08] Art Bell:  
-Chosen words there.
+Carefully chosen words there.
 
 [01:26:09] James McCanney:  
 Right.
 
 [01:26:09] Art Bell:  
-I I'd love to see them give it a shot. But you know, we're nowhere near that technology right now, are we?
+I'd love to see them give it a shot. But you know, we're nowhere near that technology right now, are we?
 
 [01:26:17] James McCanney:  
 Well, if we started today, or unfortunately, if we would have started 30 years ago, on a program to really live in space instead of sending onesies, twosies up there.
@@ -1212,25 +1209,25 @@ Well, if we started today, or unfortunately, if we would have started 30 years a
 Yeah, you got a point.
 
 [01:26:30] James McCanney:  
-And I've always said that our space program has has been a way for corporations to make money, not to go into space. And I think that's very close to accurate. But we have to change this whole concept of going into space. And I kind of liken it to the surfboard industry, where these guys go out there and get on a surfboard and and learn how to ride the waves, and and nobody taught them. Nobody, there was no surfboard school. They just went and did it, and that's the way I see outer space. Also, and you kind of see this in the entrepreneurial spirit with Branson and and the you
+And I've always said that our space program has been a way for corporations to make money, not to go into space. And I think that's very close to accurate. But we have to change this whole concept of going into space. And I kind of liken it to the surfboard industry, where these guys go out there and get on a surfboard and learn how to ride the waves, and nobody taught them. Nobody, there was no surfboard school. They just went and did it, and that's the way I see outer space. Also, and you kind of see this in the entrepreneurial spirit with Branson and the -
 
 [01:27:10] Art Bell:  
-See a you know a little bit of it. I you know it's not at a scale that I'm happy with. Right, we should all be doing it through government. This is one. See, you know, it's I don't like government in much of anything, but in terms of the space program, really only a government has the the capacity and the means to do it.
+You see a, you know, a little bit of it. I you know it's not at a scale that I'm happy with. Right, we should all be doing it through government. This is one. See, you know, it's I don't like government in much of anything, but in terms of the space program, really only a government has the capacity and the means to do it.
 
 [01:27:31] James McCanney:  
-It's really true. So if it becomes misdirected, then everybody loses
+It's really true. So if it becomes misdirected, then everybody loses.
 
 [01:27:35] Art Bell:  
 On the kind of scale that we're talking about here. Certainly, that that would be true.
 
 [01:27:39] James McCanney:  
-Right. Oh, absolutely. And and it it really it is a vast project, kind of like building a dam system or a hydroelectric power system, and say a grid system. All of these things were managed from works projects from the government, and certainly these mega projects are the same type of thing. The only problem that I see is that every time something gets in the government, it becomes profiteering, and who gets the money and the contract, and and you know it it fails for that reason.
+Right. Oh, absolutely. And it really it is a vast project, kind of like building a dam system or a hydroelectric power system, and say a grid system. All of these things were managed from works projects from the government, and certainly these mega projects are the same type of thing. The only problem that I see is that every time something gets in the government, it becomes profiteering, and who gets the money and the contract, and you know it fails for that reason.
 
 [01:28:12] Art Bell:  
-You know the the Catholic Church, Rome, actually, from Rome, they've got this observatory down in Arizona that they just they blew right through all kinds of environmental obstacles just magically. I guess they can do that from Rome, and they got this observatory built. And I always wondered what the hell they were-you know, what the heck they were looking for.
+You know the Catholic Church, Rome, actually, from Rome, they've got this observatory down in Arizona that they just they blew right through all kinds of environmental obstacles just magically. I guess they can do that from Rome, and they got this observatory built. And I always wondered what the hell they were - you know, what the heck they were looking for.
 
 [01:28:37] James McCanney:  
-Great. Well, the that telescope is very interesting. In fact, there was a picture of it taken by an astronomer who worked there was put on coast to coast within the last six months.
+Great. Well, the that telescope is very interesting. In fact, there was a picture of it taken by an astronomer who worked there was put on Coast to Coast within the last six months.
 
 [01:28:47] Art Bell:  
 Yeah. What do you think they're looking for?
@@ -1260,7 +1257,7 @@ Well, most telescopes look at planets or galaxies or little things that are some
 So then, what you use some version of a very wide-angle lens? You're looking at a very great deal of the sky, and that defines a telescope looking at a for a comet,
 
 [01:30:00] James McCanney:  
-Great, and and so you're not trying to get down to one little pinpoint. Pinpoint. You're trying to get this vast area of the sky, and plus you have spectral analysis points in many areas of your photographic array of the CCD. So you have the equipment is totally, totally, totally different than anything else.
+Great, and so you're not trying to get down to one little pinpoint. Pinpoint. You're trying to get this vast area of the sky, and plus you have spectral analysis points in many areas of your photographic array of the CCD. So you have the equipment is totally, totally, totally different than anything else.
 
 [01:30:24] Art Bell:  
 So then we know they're looking for comets.
@@ -1272,7 +1269,7 @@ They're looking for comets. Now, what is the Vatican's interest in comets?
 Well, that was going to be my question.
 
 [01:30:32] James McCanney:  
-Well, I think we know they are very much looking for these objects that could be of historical record importance, and they know also also that there's not just one of these; that there are many, and that's what I keep talking about: is that the many Planet X objects. There's not just one of these. There could be some out there. These dark objects, as you were calling them, that come back every million years or three hundred thousand years, and and how would we have a history of any of this?
+Well, I think we know they are very much looking for these objects that could be of historical record importance, and they know also that there's not just one of these; that there are many, and that's what I keep talking about: is that the many Planet X objects. There's not just one of these. There could be some out there. These dark objects, as you were calling them, that come back every million years or 300,000 years, and how would we have a history of any of this?
 
 [01:31:06] Art Bell:  
 I don't know, but you know, from our point of view as humans, it would only take one.
@@ -1281,7 +1278,7 @@ I don't know, but you know, from our point of view as humans, it would only take
 Great, and there's probably we've seen comets come through the solar system that are pretty pretty amazing. What was 1886 had the the great comet? They called it. It was seen over Europe, etc. The ancients talk about these. When you see one of these big comets raging from one end of the sky to the other in the daylight sky,
 
 [01:31:38] Art Bell:  
-Yes,
+Yes.
 
 [01:31:39] James McCanney:  
 Everybody's going to know that that ain't no little snowball.
@@ -1293,19 +1290,19 @@ Can can I ask a dumb maybe a dumb question?
 Sure.
 
 [01:31:46] Art Bell:  
-Well, we think I guess we've been observing the sky truly scientifically for relatively short amount of time, actually. but we think we have all these things identified. But see, space lives in millions and billions and trillions of years, while we've only been observing for a little while. So, what I guess what I'm saying is, we don't have all of these comets categorized. And what are the chances that one that we haven't heard about before suddenly appears and starts to grow larger and larger, basically headed in our in our direction?
+Well, we think I guess we've been observing the sky truly scientifically for relatively short amount of time, actually. But we think we have all these things identified. But see, space lives in millions and billions and trillions of years, while we've only been observing for a little while. So, what I guess what I'm saying is, we don't have all of these comets categorized. And what are the chances that one that we haven't heard about before suddenly appears and starts to grow larger and larger, basically headed in our direction?
 
 [01:32:24] James McCanney:  
-Well, it it appears that that's what happened to the ancients, and they saw that, and it's going to happen again.
+Well, it appears that that's what happened to the ancients, and they saw that, and it's going to happen again.
 
 [01:32:31] Art Bell:  
 Well, yeah, what I'm saying is we haven't seen them all come by. We don't have them all categorized at all. This is like a constant sort of barrage, and so it's not predictable, right?
 
 [01:32:42] James McCanney:  
-Yeah, and and what is amazing is why astronomers are so adamant about denying that this could ever happen.
+Yeah, and what is amazing is why astronomers are so adamant about denying that this could ever happen.
 
 [01:32:48] Art Bell:  
-I don't I don't get it. I mean, there are some that are in relatively short orbits. I guess to bring them back around that we know about those, but then there's some in very long ones that we don't know a thing about yet, right?
+I don't get it. I mean, there are some that are in relatively short orbits. I guess to bring them back around that we know about those, but then there's some in very long ones that we don't know a thing about yet, right?
 
 [01:32:59] James McCanney:  
 Right. Well, the the object Sedna is in an orbit which brings it the closest distance is three times the distance to Pluto, and then it goes out to something like 87 times the distance to Pluto. And I'm talking
@@ -1314,10 +1311,10 @@ Right. Well, the the object Sedna is in an orbit which brings it the closest dis
 About a complete intruder, though.
 
 [01:33:14] James McCanney:  
-Right. That's just an example. Yeah, it
+Right. That's just an example.
 
 [01:33:16] Art Bell:  
-Is.
+Yeah, it is.
 
 [01:33:17] James McCanney:  
 And what's the probability that when we found Sedna, that's the only one out there? You know that, or that's the biggest one, or it's the smallest one. The if you look at the statistics of I call it the size distribution of objects, we have grain size stuff in the solar system and asteroids and moons and planets, and the bigger you get, the fewer there are. But outside there, you're. That's exactly right. We don't know.
@@ -1326,7 +1323,7 @@ And what's the probability that when we found Sedna, that's the only one out the
 Is is a rogue planet possible? A total rogue planet, and by that I mean not captured by any sun or not captured by anything, but rather as a rogue traveling through the universe.
 
 [01:33:57] James McCanney:  
-Well, supposedly NASA has discovered some of these, and and it was actually Frank Drake took this information of the Drake equation, which deals with the statistical probability of life in the universe, and they updated that equation a number of years ago based on that fact that they were finding these rogue planets.
+Well, supposedly NASA has discovered some of these, and it was actually Frank Drake took this information of the Drake equation, which deals with the statistical probability of life in the universe, and they updated that equation a number of years ago based on that fact that they were finding these rogue planets.
 
 [01:34:31] Art Bell:  
 Last hour, we normally reserve and will this time for people to ask questions, but we've got so much material to get through. James, welcome back.
@@ -1374,31 +1371,31 @@ Well, that's the thing. They just simply don't know. And of course, geologists a
 Well, I don't know if I want to be alarmed, but I do want to know the truth. I mean, and so the truth is, they really don't know, or they don't want to tell us.
 
 [01:38:08] James McCanney:  
-Well, volcanoes are hard to predict, and like I'm monitoring one right now in the Popocatépetl, which is outside of Mexico City, and it it could just go wham someday, or it it typically though they'll go in rhythms and they'll start almost like a birthing process where they start in a rhythm and then it gets the the patterns get shorter and all of a sudden then you know you start getting the rumbling under the volcano and then it goes, but they don't always do that.
+Well, volcanoes are hard to predict, and like I'm monitoring one right now in the Popocatépetl, which is outside of Mexico City, and it could just go wham someday, or it typically though they'll go in rhythms and they'll start almost like a birthing process where they start in a rhythm and then it gets the patterns get shorter and all of a sudden then you know you start getting the rumbling under the volcano and then it goes, but they don't always do that.
 
 [01:38:38] Art Bell:  
-Yeah, well, I think of coke cans. I I mean, if you pick up a coke can and it's all bloated out, well, you just know if you pop the top on that, you're going to get drenched, right?
+Yeah, well, I think of coke cans. I mean, if you pick up a coke can and it's all bloated out, well, you just know if you pop the top on that, you're going to get drenched, right?
 
 [01:38:49] James McCanney:  
 That's right.
 
 [01:38:50] Art Bell:  
-So it's like the bloated out coke can. See, and I I'm just wondering, there must be somebody who has measurements who can tell us? Look, it it has this much stress right now, and if it gets that much, it's going to blow up.
+So it's like the bloated out coke can. See, and I'm just wondering, there must be somebody who has measurements who can tell us? Look, it has this much stress right now, and if it gets that much, it's going to blow up.
 
 [01:39:07] James McCanney:  
-Well, there's different kinds of blowing up. There's the the shield volcanoes which just ooze like the Hawaiian Pacific volcanoes. Good
+Well, there's different kinds of blowing up. There's the shield volcanoes which just ooze like the Hawaiian Pacific volcanoes. Good
 
 [01:39:15] Art Bell:  
 Point.
 
 [01:39:16] James McCanney:  
-But this one, according to the USGS own numbers, is overdue by about a few hundred thousand years to go off. But there are two major things that cause volcanoes to blow. One is sulfur, high sulfur content. We know that that the Yellowstone Basin has a very high sulfur content. The other thing that makes them go off the top is water, and that's one of the mega projects that I've defined that the Earth really needs. We have to drain the water out of the basin in the caldera at Yellowstone, because if you took that amount of water and turned it into steam, if that were to drain down into a fissure, we know that when when that bulge is occurring, it's not due to lava; it's due to gases. So if that were to break and the lake would fall down into that chasm and hit the magma and blow, and you turn, you know, what steam will do, it would be one of the largest volcanoes the Earth has ever seen in any kind of geological history.
+But this one, according to the USGS own numbers, is overdue by about a few hundred thousand years to go off. But there are two major things that cause volcanoes to blow. One is sulfur, high sulfur content. We know that the Yellowstone Basin has a very high sulfur content. The other thing that makes them go off the top is water, and that's one of the mega projects that I've defined that the Earth really needs. We have to drain the water out of the basin in the caldera at Yellowstone, because if you took that amount of water and turned it into steam, if that were to drain down into a fissure, we know that when that bulge is occurring, it's not due to lava; it's due to gases. So if that were to break and the lake would fall down into that chasm and hit the magma and blow, and you turn, you know, what steam will do, it would be one of the largest volcanoes the Earth has ever seen in any kind of geological history.
 
 [01:40:26] Art Bell:  
 And for the states adjacent to this event,
 
 [01:40:30] James McCanney:  
-Well, it wouldn't last long because the steam and the just the how fast that would turn to steam and blow the material all over the place. It it would just be a huge mess. So we can't do anything about the sulfur content that's locked in the ground. But what we can do is drain that water out of there. And there's a natural path out the southeast arm of the lake.
+Well, it wouldn't last long because the steam and the just the how fast that would turn to steam and blow the material all over the place. It would just be a huge mess. So we can't do anything about the sulfur content that's locked in the ground. But what we can do is drain that water out of there. And there's a natural path out the southeast arm of the lake.
 
 [01:40:56] Art Bell:  
 And if they drain the water, you think that will at least prevent the steam part of it?
@@ -1407,40 +1404,40 @@ And if they drain the water, you think that will at least prevent the steam part
 Right. And the other part of it is the lake is becoming poisoned. So you want to get that water out of there while it's still relatively fresh water.
 
 [01:41:10] Art Bell:  
-But if they started draining that lake, don't you think that reporters would say, " Hey, why are you draining that lake?
+But if they started draining that lake, don't you think that reporters would say, "Hey, why are you draining that lake?"
 
 [01:41:17] James McCanney:  
 Well, it would have to be something that moving water is a big issue. But once it becomes poisoned and obviously dead,
 
 [01:41:27] Art Bell:  
-Yeah,
+Yeah.
 
 [01:41:27] James McCanney:  
 In a few year period, you have a problem.
 
 [01:41:31] Art Bell:  
-Well,
+Well -
 
 [01:41:31] James McCanney:  
-Yeah,
+Yeah.
 
 [01:41:31] Art Bell:  
 Obviously. But I mean, again, wouldn't reporters say, "Hey, why are you draining that lake?"
 
 [01:41:36] James McCanney:  
-Right. Oh, and the answer
+Right.
 
 [01:41:38] Art Bell:  
-Would be would be what
+Oh, and the answer would be what?
 
 [01:41:39] James McCanney:  
-That that we have to move that water out of there to prevent the case of it falling down into the into a breach in like there's one of these air bubbles which we know are under that region, and that's where the bulge is. The bulge is right under the lake.
+That we have to move that water out of there to prevent the case of it falling down into the into a breach in like there's one of these air bubbles which we know are under that region, and that's where the bulge is. The bulge is right under the lake.
 
 [01:41:55] Art Bell:  
-Right, but wouldn't that be this big tip off that you know something potentially really bad is about to happen. Is what I guess I was getting.
+Right, but wouldn't that be this big tip-off that you know something potentially really bad is about to happen, is what I guess I was getting at?
 
 [01:42:02] James McCanney:  
-Well, yeah, and and there again, I don't think you'd get government agencies to spring on this idea. They would balk until the cows come home. Yes. But it has. But it has to be done, and that's why we get into this realm of politics. Maybe that's why the Hansen incident is so valuable, because it tells you what's going on in other areas of science, geology, and planetary science.
+Well, yeah, and there again, I don't think you'd get government agencies to spring on this idea. They would balk until the cows come home. Yes. But it has. But it has to be done, and that's why we get into this realm of politics. Maybe that's why the Hansen incident is so valuable, because it tells you what's going on in other areas of science, geology, and planetary science.
 
 [01:42:28] Art Bell:  
 Well, that's if that's true. It's extremely sad.
@@ -1449,7 +1446,7 @@ Well, that's if that's true. It's extremely sad.
 And can we allow government agencies to be in control of these when they have political agendas? To not scare the people, or to you know say things that are politically correct. A volcano going off in the Western U.S. is exactly a politically correct statement.
 
 [01:42:52] Art Bell:  
-Well, I mean, for example, last night on Sixty Minutes, they pointed out that one of the Democrat administrations tried to pressure Hansen into saying that it was actually worse than it was at that time, and he wouldn't do that either. I just thought I'd throw that in for balance. So, agendas, yes, they they seem to carry the day, don't they? Right,
+Well, I mean, for example, last night on 60 Minutes, they pointed out that one of the Democrat administrations tried to pressure Hansen into saying that it was actually worse than it was at that time, and he wouldn't do that either. I just thought I'd throw that in for balance. So, agendas, yes, they seem to carry the day, don't they? Right,
 
 [01:43:17] James McCanney:  
 And it's unfortunate when scientists. The other unfortunate thing is hard to get a group of scientists in a room and have them all agree.
@@ -1458,16 +1455,16 @@ And it's unfortunate when scientists. The other unfortunate thing is hard to get
 Yes, for sure,
 
 [01:43:28] James McCanney:  
-And the global warming issue, I've always tried to insert a few things in there. One is that they are measuring temperature rise, which is not the equivalent of heat content rise. I use the example of if you take two boxes, same size, you fill them full of gaseous material, but you say put more water vapor in one. You can have a lower temperature in the box without the water vapor, but more heat content. If you have the lower temperature in the box with water content, you can actually have more heat content content in that box, even though it's at a lower temperature. So temperature is not an indicator of heat content in the greenhouse. Global warming scientists are using them interchangeably, and it's a totally scientifically incorrect comparison. It's too difficult for them to measure true heat content because that would require the knowing the atmospheric components like water, which holds a lot of heat.
+And the global warming issue, I've always tried to insert a few things in there. One is that they are measuring temperature rise, which is not the equivalent of heat content rise. I use the example of if you take two boxes, same size, you fill them full of gaseous material, but you say put more water vapor in one. You can have a lower temperature in the box without the water vapor, but more heat content. If you have the lower temperature in the box with water content, you can actually have more heat content in that box, even though it's at a lower temperature. So temperature is not an indicator of heat content in the greenhouse. Global warming scientists are using them interchangeably, and it's a totally scientifically incorrect comparison. It's too difficult for them to measure true heat content because that would require the knowing the atmospheric components like water, which holds a lot of heat.
 
 [01:44:36] Art Bell:  
-Back to water for a second, because I'm not done with this Yellowstone thing. I guess I want to understand if the if the lake fell into the broken bulge. I really do want to know what would occur in the surrounding states and to what distance this would occur. Can you estimate even?
+Back to water for a second, because I'm not done with this Yellowstone thing. I guess I want to understand if the lake fell into the broken bulge. I really do want to know what would occur in the surrounding states and to what distance this would occur. Can you estimate even?
 
 [01:44:58] James McCanney:  
-It's hard to estimate, but we we've seen very small lakes like this. For example, Mount St. Helens. Let's take a good example of a volcano that blew due to both water and sulfur.
+It's hard to estimate, but we've seen very small lakes like this. For example, Mount St. Helens. Let's take a good example of a volcano that blew due to both water and sulfur.
 
 [01:45:11] Art Bell:  
-Yes,
+Yes.
 
 [01:45:11] James McCanney:  
 There was probably a chasm underground that, when that rumbling was going on, the the breaks and the fissures were occurring, and water probably from a freshwater underground reservoir dumped down into the chasm, and that's what took the top of Mount St. Helens off. And you saw it took the top third of that mountain off in a matter of seconds and blew it 60 miles in the sky. The same thing with Krakatoa.
@@ -1491,28 +1488,28 @@ Wow!
 So that means as far as eastern Minnesota, and then of course the dust cloud would encircle the globe. When Mount St. Helens went off, they were selling Mount St. Helens dust from New York City in little vials.
 
 [01:46:46] Art Bell:  
-Yes,
+Yes.
 
 [01:46:46] James McCanney:  
-So that was a relatively small volcano. And
+So that was a relatively small volcano.
 
 [01:46:52] Art Bell:  
-Now a lot of scientists believe that. Well, I guess we know, don't we, that volcanoes actually lower the temperature on Earth because they obscure the sun to a certain degree, right?
+And now a lot of scientists believe that. Well, I guess we know, don't we, that volcanoes actually lower the temperature on Earth because they obscure the sun to a certain degree, right?
 
 [01:47:05] James McCanney:  
 Oh, absolutely.
 
 [01:47:06] Art Bell:  
-Okay, so something the size of Yellowstone, fifty million years apart or so, that would throw up enough dust to to probably do what?
+Okay, so something the size of Yellowstone, 50 million years apart or so, that would throw up enough dust to probably do what?
 
 [01:47:18] James McCanney:  
-Well, we'd we'd go into a mini ice age. There's a good record of one, and I'm trying to think of the.
+Well, we'd go into a mini ice age. There's a good record of one, and I'm trying to think of the.
 
 [01:47:23] Art Bell:  
 That would really screw up global warming.
 
 [01:47:25] James McCanney:  
-Right. Oh yeah, yeah. And the one that went off in the 1800s, it was well documented. The temperatures all around the world were measured measured by the British Navy in the 1800s, and I'm trying to think of the name. It's out in the in the Pacific there, in the I think like the the Micronesia area.
+Right. Oh yeah, yeah. And the one that went off in the 1800s, it was well documented. The temperatures all around the world were measured by the British Navy in the 1800s, and I'm trying to think of the name. It's out in the Pacific there, in the I think like the Micronesia area.
 
 [01:47:49] Art Bell:  
 Now, do you think that global warming could conceivably get bad enough that somebody would come up with the idea of blowing Yellowstone to cool it off?
@@ -1527,7 +1524,7 @@ Well, now there's some guys at NASA who were talking about changing the Earth's 
 Well, I did not hear that one. I
 
 [01:48:12] Art Bell:  
-Heard. On, I told you not. They were going to move the Earth further away from the Sun temporarily to deal with global warming, and then at the end of that time, they were going to move it back. And the way they were going to move it was to take something like a giant-I don't know, maybe a comet, some some planetary something that's headed in our direction, but not close enough-and then insert it in exactly the right passage of Earth to just bump us out of the current orbit by a little bit. And then the idea was to get another rock and put us back in orbit after we had cooled off.
+Heard. On, I told you not. They were going to move the Earth further away from the Sun temporarily to deal with global warming, and then at the end of that time, they were going to move it back. And the way they were going to move it was to take something like a giant - I don't know, maybe a comet, some planetary something that's headed in our direction, but not close enough - and then insert it in exactly the right passage of Earth to just bump us out of the current orbit by a little bit. And then the idea was to get another rock and put us back in orbit after we had cooled off.
 
 [01:48:49] James McCanney:  
 The only problem with that that I see is probably what would happen. It wouldn't go out into a farther circular orbit. We would go into an elliptical orbit, so we'd go farther and then closer.
@@ -1545,10 +1542,10 @@ But it was real. I read the story. They really thought about it.
 The one I saw, they were going to cast material up in outer space. I think fine aluminum particles or something, and it would block the sun, and then cause cooling.
 
 [01:49:22] Art Bell:  
-Yeah, I bet it would cause a lot other stuff too.
+Yeah, I bet it would cause a lot of other stuff too.
 
 [01:49:24] James McCanney:  
-Yeah, start to play with those kind of things, and the side effects and the unknown, you know, like like anything, when you change nature, five other things that you didn't expect happen
+Yeah, start to play with those kind of things, and the side effects and the unknown, you know, like anything, when you change nature, five other things that you didn't expect happen.
 
 [01:49:38] Art Bell:  
 Inevitably.
@@ -1572,19 +1569,19 @@ Somebody is probably aware of the size. I mean, we have GPS. You could drop sens
 But why would they stop the data, James?
 
 [01:50:06] James McCanney:  
-Well, the the woman I forget her name that was publishing this all up to a few years ago was kind of silenced, and then at that point they had data on the amount that it had risen. But you would think by now they would have a volumetric measurement where you could get exactly a daily measurement, exactly how this has grown. And
+Well, the woman I forget her name that was publishing this all up to a few years ago was kind of silenced, and then at that point they had data on the amount that it had risen. But you would think by now they would have a volumetric measurement where you could get exactly a daily measurement, exactly how this has grown. And -
 
 [01:50:30] Art Bell:  
-One would think,
+One would think.
 
 [01:50:31] James McCanney:  
 And somebody's got that data. I bet it exists somewhere. But it didn't show up.
 
 [01:50:37] Art Bell:  
-I mean, that's just impossible. If this is really a danger, and they're doing specials on Discovery Channel and such about it, and you're telling me they were giving us a data indicating it was bulging, and then the data stopped-that's very troubling, James.
+I mean, that's just impossible. If this is really a danger, and they're doing specials on Discovery Channel and such about it, and you're telling me they were giving us a data indicating it was bulging, and then the data stopped - that's very troubling, James.
 
 [01:50:51] James McCanney:  
-It is, and there again, it's just like the Hansen incident or the the issue with the dirty snowball comet model. Science is not science, and it is so controlled and distorted today that you could hardly recognize it as science. Somewhere above, however, I talk about the different tiers of science. Much of what we see today is I call Tier Two science. There are groups of scientists you don't know their names or you never hear from them. They don't publish, but they have real data and real information, and it does go somewhere.
+It is, and there again, it's just like the Hansen incident or the issue with the dirty snowball comet model. Science is not science, and it is so controlled and distorted today that you could hardly recognize it as science. Somewhere above, however, I talk about the different tiers of science. Much of what we see today is I call Tier Two science. There are groups of scientists you don't know their names or you never hear from them. They don't publish, but they have real data and real information, and it does go somewhere.
 
 [01:51:26] Art Bell:  
 Not to us.
@@ -1596,16 +1593,22 @@ Not to us.
 Did they give any reason why they stopped the data about the caldera bulging there?
 
 [01:51:38] James McCanney:  
-Actually, there was a statement. Really? Yeah, and I, I trying to think, but it was basically. don't want to release this until further analysis because it may alarm the public. And
+Actually, there was a statement.
+
+[01:51:40] Art Bell:  
+Really?
+
+[01:51:40] James McCanney:  
+Yeah, and I'm trying to think, but it was basically we don't want to release this until further analysis because it may alarm the public. And -
 
 [01:51:52] Art Bell:  
 Did they really say that?
 
 [01:51:53] James McCanney:  
-I'm just trying to think exactly what it said. So, but that was the what I read into it. I guess. But there was actually
+I'm just trying to think exactly what it said. So, but that was the what I read into it. I guess. But there was actually -
 
 [01:52:05] Art Bell:  
-So they they actually didn't quite say that.
+So they actually didn't quite say that.
 
 [01:52:07] James McCanney:  
 Probably not.
@@ -1626,16 +1629,22 @@ No.
 Well, that's just remarkable. It would sure be fun to get hold of whatever that memo or document was. Once again, here's James McCanney. And James, I this is part of the show where we turn it over to the audience. Who knows where they'll take it? But all over the place. Listen, do you want to promote your books?
 
 [01:52:54] James McCanney:  
-Sure. Do it. Do it. Give a little. And by the way, I remember the name of that volcano. It's Tambora.
+Sure.
+
+[01:52:55] Art Bell:  
+Do it. Do it. Give a little.
+
+[01:52:57] James McCanney:  
+And by the way, I remember the name of that volcano. It's Tambora.
 
 [01:53:00] Art Bell:  
 Oh, thank you.
 
 [01:53:01] James McCanney:  
-1800s blew up and caused a mini ice age. Yeah, the website, of course, is linked from the coast to coast web page
+1800s blew up and caused a mini ice age. Yeah, the website, of course, is linked from the Coast to Coast web page.
 
 [01:53:11] Art Bell:  
-Naturally,
+Naturally.
 
 [01:53:11] James McCanney:  
 And that's the best way to get to my site. So you get to the correct location. Yeah,
@@ -1647,7 +1656,7 @@ But see, there's people like out on the road and stuff like that, and they might
 Put J M McCanney M C C A N N E Y, and I'm the top one that comes up, and all those misinformation sites of bad mouthing me come up right underneath me. So pick the top one.
 
 [01:53:46] Art Bell:  
-All right. So you mean there's there's actually sites that bad mouth you?
+All right. So you mean there's actually sites that bad mouth you?
 
 [01:53:49] James McCanney:  
 Oh yes.
@@ -1668,13 +1677,13 @@ And so the address is J M C C, P.O. Box 58, Navar n a N-A-V-A-R-R-E, Minnesota, 
 You ever sign them?
 
 [01:55:05] James McCanney:  
-I they go out from a place where I don't I don't see them actually, but if I go to talk like I did recently, then I sign them. That's
+I they go out from a place where I don't see them actually, but if I go to talk like I did recently, then I sign them.
 
 [01:55:18] Art Bell:  
-Nice. All right, so somebody could find you and present you with your book, and you would then sign it.
+That's nice. All right, so somebody could find you and present you with your book, and you would then sign it.
 
 [01:55:24] James McCanney:  
-Oh, absolutely! I've signed many, many, many, many of them. Just that when when things come in through either the web page or, unfortunately, I I have had to step out of the the process of that just to so that I could direct my attention to other my research etc.
+Oh, absolutely! I've signed many, many, many, many of them. Just that when things come in through either the web page or, unfortunately, I have had to step out of the process of that just to so that I could direct my attention to other my research etc.
 
 [01:55:44] Art Bell:  
 Got it. All right, here they come. International line, you're on the air with James McCanney. Where are you, please?
@@ -1698,19 +1707,19 @@ Hi, James. Earlier in the show, you were talking about the or NASA importing a m
 Who's talking about the drill bit?
 
 [01:56:10] James McCanney:  
-The drill bit for tunnel drilling, and they they put a big rotary machine behind this, and they just tunneled through the ground, so they make long tunnels, and this one was an extra large one.
+The drill bit for tunnel drilling, and they put a big rotary machine behind this, and they just tunneled through the ground, so they make long tunnels, and this one was an extra large one.
 
 [01:56:21] Caller 9 (Mick):  
 Okay, I understand that, and that reminded me of a movie I saw called Armageddon. Oh
 
 [01:56:27] James McCanney:  
-Yes,
+Yes.
 
 [01:56:28] Caller 9 (Mick):  
-Where a comet was coming, and and they had this idea of sending these guys out to drill big holes in in the meteor, and then like put some nukes in there and blow it up. And I was just wondering, is that even possible? Like if they had a big enough spaceship to get that bit out there.
+Where a comet was coming, and they had this idea of sending these guys out to drill big holes in the meteor, and then like put some nukes in there and blow it up. And I was just wondering, is that even possible? Like if they had a big enough spaceship to get that bit out there.
 
 [01:56:44] Art Bell:  
-That really is a cool question. Is is that kind of thing? They is the kind of thing they depicted there with the size of the the rock that they were trying to affect. Is was that realistic from a physics point of view?
+That really is a cool question. Is is that kind of thing? They is the kind of thing they depicted there with the size of the rock that they were trying to affect. Is was that realistic from a physics point of view?
 
 [01:56:57] James McCanney:  
 The problem is now you've got many pieces, so the question is, do you want to be hit by a bigger bullet or a shotgun?
@@ -1719,7 +1728,7 @@ The problem is now you've got many pieces, so the question is, do you want to be
 Well, as I recall, they split it in two, and both sides went on each side of Earth and neatly missed us. Is that not a likely outcome?
 
 [01:57:15] James McCanney:  
-Well, the the problem with drilling in outer space is that there's nothing to grab onto. When we drill on Earth, you have gravity and you can drill. But the drilling in outer space has posed a problem because there's no relatively zero gravity on these objects.
+Well, the problem with drilling in outer space is that there's nothing to grab onto. When we drill on Earth, you have gravity and you can drill. But the drilling in outer space has posed a problem because there's no relatively zero gravity on these objects.
 
 [01:57:32] Art Bell:  
 Well, if something was headed our way, we would try something.
@@ -1746,25 +1755,25 @@ So therein lies the tail,
 And and you induce the tail, the discharge of the solar capacitor, which then creates the tail, which is drawn in and ultimately changes the orbit.
 
 [01:58:42] Art Bell:  
-Got it. First time caller line, your turn with James McCanney. Hello. This wild card line. First time caller line, sir.
+Got it. First-time caller line, your turn with James McCanney. Hello. This Wildcard line. First-time caller line, sir.
 
 [01:58:50] Caller 10 (Ken):  
-Oh, am I?
+Oh, am I on?
 
 [01:58:51] Art Bell:  
-Are you not a first time caller?
+Are you not a first-time caller?
 
 [01:58:53] Caller 10 (Ken):  
-Yeah, I'm sorry. I thought I called the wild card line.
+Yeah, I'm sorry. I thought I called the Wildcard line.
 
 [01:58:55] Art Bell:  
-No, you called the first time caller line. You are a first time caller, right?
+No, you called the first-time caller line. You are a first-time caller, right?
 
 [01:58:59] Caller 10 (Ken):  
 Okay, Art. My name.
 
 [01:58:59] Art Bell:  
-Are you a first time caller?
+Are you a first-time caller?
 
 [01:59:01] Caller 10 (Ken):  
 Yes.
@@ -1782,7 +1791,7 @@ Yes.
 And I've got a question for Mr. McCanney.
 
 [01:59:08] Art Bell:  
-Yes,
+Yes.
 
 [01:59:08] Caller 10 (Ken):  
 It is. James, how are you doing?
@@ -1791,49 +1800,49 @@ It is. James, how are you doing?
 Oh, good, Ken.
 
 [01:59:13] Caller 10 (Ken):  
-Thank you. Okay, I'm not a scientist, but I have a lot of common sense more than I would say the average person. And what you was talking about that that lake draining that lake for the Yellowstone Park I forget the name of the lake Yellowstone
+Thank you. Okay, I'm not a scientist, but I have a lot of common sense more than I would say the average person. And what you was talking about that lake draining that lake for the Yellowstone Park I forget the name of the lake.
 
 [01:59:28] James McCanney:  
-Lake
+Yellowstone Lake.
 
 [01:59:29] Caller 10 (Ken):  
-Yellowstone Lake Okay, wouldn't that lake present a lot of pressure on that bulge on the bottom the water itself
+Yellowstone Lake? Okay, wouldn't that lake present a lot of pressure on that bulge on the bottom, the water itself?
 
 [01:59:38] Art Bell:  
 Ah, well, in other words, he's saying that might be keeping the bulge from going kaboom.
 
 [01:59:44] Caller 10 (Ken):  
-Right, and not only that, it might be.
+Right, and not only that, it might be keeping -
 
 [01:59:46] Art Bell:  
 Well, no, wait a minute, wait a minute. That's a good one. Stop right there while you're ahead. What about that, James?
 
 [01:59:50] James McCanney:  
-Well, that that's a good question. I don't believe the lake is very deep, but certainly water is heavy. Yeah, the the the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the ah like maybe engineering of this
+Well, that that's a good question. I don't believe the lake is very deep, but certainly water is heavy. Yeah, the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the ah like maybe engineering of this.
 
 [02:00:15] Caller 10 (Ken):  
-Cause it to blow sooner
+Cause it to blow sooner.
 
 [02:00:16] James McCanney:  
-If you took. Well, I'm glad you brought that up. I mean, though, you know, that's the kind of thing I always thought, like on Star Trek, instead of having a commander that made all the decisions, sometimes the guy you know that maybe is closer to the action or whatever would have the best idea. So we have to. That's great to have input like this because
+If you took. Well, I'm glad you brought that up. I mean, though, you know, that's the kind of thing I always thought, like on Star Trek, instead of having a commander that made all the decisions, sometimes the guy you know that maybe is closer to the action or whatever would have the best idea. So we have to. That's great to have input like this because -
 
 [02:00:37] Art Bell:  
 Very good caller, you've saved us.
 
 [02:00:39] Caller 10 (Ken):  
-And also the temperature, the water wouldn't that have a cooling effect on the the molten rock that's pushing up.
+And also the temperature, the water wouldn't that have a cooling effect on the molten rock that's pushing up?
 
 [02:00:46] Art Bell:  
 Another good point.
 
 [02:00:47] James McCanney:  
-Lava. Well, there again, but it's going in the wrong direction, and in both of these cases, the if if the water is there when this thing breaks, we're in big trouble. Why? But
+Lava. Well, there again, but it's going in the wrong direction, and in both of these cases, the if the water is there when this thing breaks, we're in big trouble. Why?
 
 [02:01:02] Caller 10 (Ken):  
-If we cause it to break sooner, there would be less water
+But if we cause it to break sooner, there would be less water to make it.
 
 [02:01:06] Art Bell:  
-To make. Plus, everybody would be angry with USGS or whoever did it,
+Plus, everybody would be angry with USGS or whoever did it,
 
 [02:01:09] James McCanney:  
 Or Jim
@@ -1845,13 +1854,13 @@ McCanney. I was thinking I would hate to be you and make that decision of pumpin
 I'm glad you have that input because whenever you mess with nature, as we were saying before,
 
 [02:01:23] Art Bell:  
-Yes,
+Yes.
 
 [02:01:24] James McCanney:  
-There are side effects, and this could be one of them. so there. There
+There are side effects, and this could be one of them. So there might be a way.
 
 [02:01:31] Art Bell:  
-Might good call. It didn't sound like a good call at the beginning, but it obviously was. Wildcard line, you're on the air with James McCanney. Hello.
+Good call. It didn't sound like a good call at the beginning, but it obviously was. Wildcard line, you're on the air with James McCanney. Hello.
 
 [02:01:38] Caller 11:  
 Good morning, Arthur.
@@ -1869,7 +1878,7 @@ Hello.
 When one of these objects comes floating through, if it's sufficiently large to cause trouble, it would also be sufficiently large to, through some associated side effects, pick up a few rocks from the asteroid belt and also add to the shotgun effect, would it not?
 
 [02:02:02] James McCanney:  
-Oh, they absolutely do, and that's that's part of the comet phenomenon. Is the what we call the meteor stream associated with comets, and the ancients talk about this, the the hail of brimstone and fire. The brimstone was the meteor streams that came in along with the oil from the comet tail, the hydrocarbons. So, absolutely, it's going to be picking these up, and there's an actual physical process by which comets cause the metallic structure in, like small rocks and pebbles, to be attracted. It's called the induced electric dipole force. But absolutely, and how big an object they would pick up depends on how big the comet is. But absolutely.
+Oh, they absolutely do, and that's part of the comet phenomenon. Is the what we call the meteor stream associated with comets, and the ancients talk about this, the hail of brimstone and fire. The brimstone was the meteor streams that came in along with the oil from the comet tail, the hydrocarbons. So, absolutely, it's going to be picking these up, and there's an actual physical process by which comets cause the metallic structure in, like small rocks and pebbles, to be attracted. It's called the induced electric dipole force. But absolutely, and how big an object they would pick up depends on how big the comet is. But absolutely.
 
 [02:02:51] Caller 11:  
 So this side effect could be in itself rather horrendous.
@@ -1878,7 +1887,7 @@ So this side effect could be in itself rather horrendous.
 Oh, absolutely. Yeah, there are fields of rocks. They don't know where they came from over in the Middle East. That are they? They call them rock fields, and they're literally entire vast regions of the the desert that are just covered in rocks. And they have no idea where these come from. But the speculation is they come from outer space. There's a series of elliptical lakes. They're small lakes down in South Carolina, and the same thing. It appears that a big barrage of objects from outer space came in and dug these out. But there again, all we see now is the the result. So obviously, these things have happened in the past. And now that Shoemaker-Levy 9, the 21 pieces hit Jupiter, scientists have become acutely aware of these objects coming and having multiple pieces coming in at one time.
 
 [02:03:51] Art Bell:  
-Is Jupiter our protector in that regard? In other words, it it's got so much yank to it that anything of substance it would likely get us would instead be captured and eaten by Jupiter.
+Is Jupiter our protector in that regard? In other words, it's got so much yank to it that anything of substance it would likely get us would instead be captured and eaten by Jupiter.
 
 [02:04:04] James McCanney:  
 Yes, in a sense, that's very true. But then again, like with the Venus event, it captured something that eventually ended up where we are. So it can work both ways.
@@ -1902,31 +1911,31 @@ East of the Rockies. You're on the air with James McCanney. Hello,
 Hi. This is Jean from Michigan.
 
 [02:04:43] Art Bell:  
-Yes,
+Yes.
 
 [02:04:44] James McCanney:  
 Hello, Jean.
 
 [02:04:44] Caller 12 (Jean):  
-I I have a couple quick questions. One of them is: Have we ever got a manned vehicle through the Van Allen radiation belt? Do you know?
+I have a couple quick questions. One of them is: Have we ever got a manned vehicle through the Van Allen radiation belt? Do you know?
 
 [02:04:57] James McCanney:  
-Well, I don't personally know. I have my doubts. Right. The that's a problem. It's a very serious problem, and NASA's one of their major two programs. They have two programs that are cover all programs within NASA. One is called Living with a Star, and that program. The other one is called Sun-Earth Connection. But the Living with the Star program is to learn how to deal with space radiation. And one of their they have hundreds of scientists right now trying to figure out how to safely maneuver through the the Earth near Earth radiation belts, which are the Van Allen belts. So that is a huge ongoing issue, and a lot of people are working on it. But to answer your question, I don't. I can't personally say yes or no to that. Wow!
+Well, I don't personally know. I have my doubts. Right. The that's a problem. It's a very serious problem, and NASA's one of their major two programs. They have two programs that are cover all programs within NASA. One is called Living with a Star, and that program. The other one is called Sun-Earth Connection. But the Living with the Star program is to learn how to deal with space radiation. And one of their they have hundreds of scientists right now trying to figure out how to safely maneuver through the Earth near Earth radiation belts, which are the Van Allen belts. So that is a huge ongoing issue, and a lot of people are working on it. But to answer your question, I don't. I can't personally say yes or no to that.
 
 [02:05:49] Caller 12 (Jean):  
-Right.
+Wow! Right.
 
 [02:05:50] Art Bell:  
 All right.
 
 [02:05:50] Caller 12 (Jean):  
-The other the other quick question I wanted to know is what would that radiation belt perhaps help protect us? if something came at us.
+The other quick question I wanted to know is, what - would that radiation belt perhaps help protect us if something came at us?
 
 [02:06:02] James McCanney:  
-Well, no, it's wouldn't deflect anything particularly in that sense. And if an object were coming to us, for example, they're just it's extremely low density out there. the The thing with the radiation belts is the speed of these particles. They're at relativistic speeds. They're zipping around out there, trapped in our magnetic field, and they're moving at extreme high velocity. So when they hit a metal spacecraft, that turns into an X ray, and therein lies the radiation problem.
+Well, no, it wouldn't deflect anything particularly in that sense. And if an object were coming to us, for example, they're just it's extremely low density out there. The thing with the radiation belts is the speed of these particles. They're at relativistic speeds. They're zipping around out there, trapped in our magnetic field, and they're moving at extreme high velocity. So when they hit a metal spacecraft, that turns into an X-ray, and therein lies the radiation problem.
 
 [02:06:37] Unknown Speaker 1:  
-Mm
+Mm.
 
 [02:06:38] Art Bell:  
 So big that you think we might not have done it.
@@ -1935,7 +1944,7 @@ So big that you think we might not have done it.
 Well, there is some problems when NASA went to the moon. The moon, the Apollo program in the late 60s, early 70s. The the only radiation they were aware of at the time were alpha and beta beta particles, which are actual particles that might hit somebody in their detectors, their badges that they wore. Actually, that NASA symbol on their chest was also a radiation detector. They had no X-ray detection of any kind at the time. And there are there's an example when they first had the shuttle. They brought it up to about a 500 mile orbit, and the astronauts' eyes began to glow, or their eyelids and or I mean their eyebrows began to fluoresce, etc. And so they brought them back down very quickly.
 
 [02:07:31] Art Bell:  
-Really,
+Really?
 
 [02:07:32] James McCanney:  
 And they never went up that far again.
@@ -1965,10 +1974,10 @@ Well, we'll see,
 Doctor McCanney. You said earlier comets can cause surface fusion on the sun. So, through the solar capacitor function and Comet Tempel 1's impact, could it have been an electrical short caused, thus the sun displaying an increase in solar flare activity and/or a measurable change in the heliosphere that could be responsible for our strange weather happenings on the continental U.S. with hurricanes and tornadoes?
 
 [02:08:41] James McCanney:  
-No, you're talking about Tempel 1, the the Deep Impact,
+No, you're talking about Tempel 1, the Deep Impact,
 
 [02:08:45] Caller 13 (Blair):  
-Yeah,
+Yeah.
 
 [02:08:45] James McCanney:  
 Probe hitting the comet. Is is that correct? That is correct. Oh, okay. No, the any events like that. In fact, we did see a bright flash, a secondary flash after the probe hit Comet Tempel 1 nucleus, the plume of material came out, and then there was an incredible flash, and that was an electrical discharge that attached to that material as it came out. But it's so far away from the sun that any of that would have been contained within the local plasma environment of the comet nucleus. So no, I wouldn't associate that with.
@@ -1977,10 +1986,10 @@ Probe hitting the comet. Is is that correct? That is correct. Oh, okay. No, the 
 All right, we're almost out of time, caller. Second question, fast.
 
 [02:09:25] Caller 13 (Blair):  
-Well, Richard Hoagland is working on the release of post-Comet Tempel 1 information. He said last year would make your hair stand on end, and that the imaging absence from the Deep Impact spacecraft is not due to equipment malfunction. You have any comment on that?
+Well, Richard Hoagland is working on the release of post-Comet Tempel 1 information. He said last year would make your hair stand on end, and that the imaging absence from the Deep Impact spacecraft is not due to equipment malfunction. Do you have any comment on that?
 
 [02:09:38] James McCanney:  
-Oh, I yeah, I was on the night with Richard, July 4th, when we were waiting for that data to come in, and we agreed on the air that there's something very hokey going on with the data. But absolutely, there's something missing there completely. But the the photographs and the the video series of clips they made it into an actual video makes it clear that that this is not a snowball. A lot of other things happen there. The spectrometer data we were talking about earlier clearly shows this is a hot, dry rock with no water. It's not producing anything that would form a comet tail, sublimating water of any kind. There's no. You have to understand when you look at one of these comet nuclei. When the artists drew the artist conception earlier in the NASA program, expecting they they expected this to look like a steam locomotive belching out water and etc. to form the comet tail. Nothing of the sort was found.
+Oh, I yeah, I was on the night with Richard, July 4th, when we were waiting for that data to come in, and we agreed on the air that there's something very hokey going on with the data. But absolutely, there's something missing there completely. But the photographs and the video series of clips they made it into an actual video makes it clear that this is not a snowball. A lot of other things happen there. The spectrometer data we were talking about earlier clearly shows this is a hot, dry rock with no water. It's not producing anything that would form a comet tail, sublimating water of any kind. There's no. You have to understand when you look at one of these comet nuclei. When the artists drew the artist conception earlier in the NASA program, expecting they expected this to look like a steam locomotive belching out water and etc. to form the comet tail. Nothing of the sort was found.
 
 [02:10:46] Art Bell:  
 All right, hold it right there.
@@ -1992,7 +2001,7 @@ Once again, James McCanney. Welcome back, James. Been a wild show, huh?
 Oh, this is great. Yeah, we've covered a lot of territory.
 
 [02:11:06] Art Bell:  
-You sure have. First time caller line. Your turn to cover some territory with James. Hi.
+You sure have. First-time caller line. Your turn to cover some territory with James. Hi.
 
 [02:11:13] Caller 14 (Roy):  
 Hello.
@@ -2016,13 +2025,13 @@ Well, no, no. I'm not saying it is true that it's done. It's true that the rumor
 Huh. Okay. I cannot confirm it myself, but if here's the thing with this kind of information, in public they would never admit that, but that's the real source of information. Those people lived through it; they have handed this information down, and they're the best source of information on what's really going on.
 
 [02:12:13] Caller 14 (Roy):  
-One more question,
+One more question, if I may.
 
 [02:12:13] James McCanney:  
-If I may. Go ahead. If
+Go ahead.
 
 [02:12:16] Caller 14 (Roy):  
-There's also a rumor in ' 99, the Earth took a three-degree tilt on its axis.
+If - there's also a rumor in '99, the Earth took a three-degree tilt on its axis.
 
 [02:12:24] Art Bell:  
 You think we'd know about that one?
@@ -2034,13 +2043,13 @@ That I can tell you personally, it did not.
 It did not.
 
 [02:12:28] James McCanney:  
-I'm an astronomer myself, and there are so many rumors that the moon is not where it's supposed to be, and that the Earth is, you know, out of its orbit, etc. No, we're very much where we're supposed to be within any margin of error. There's small changes that go on all the time, some of which we don't totally understand, like the Chandler wobble or things like that. But no, we're where we're at. And
+I'm an astronomer myself, and there are so many rumors that the moon is not where it's supposed to be, and that the Earth is, you know, out of its orbit, etc. No, we're very much where we're supposed to be within any margin of error. There's small changes that go on all the time, some of which we don't totally understand, like the Chandler wobble or things like that. But no, we're where we're at.
 
 [02:12:56] Art Bell:  
-Oh, you brought up Chandler wobble. Wobble. Can you tell me anything about that? Is it true that it has somewhat mysteriously stopped wobbling?
+And oh, you brought up Chandler wobble. Wobble. Can you tell me anything about that? Is it true that it has somewhat mysteriously stopped wobbling?
 
 [02:13:05] James McCanney:  
-Well, it it changes and it's known to change. And the cause of the wobble itself is unknown. Some people believe it's due to the sloshing of the oceans in the cavities.
+Well, it changes and it's known to change. And the cause of the wobble itself is unknown. Some people believe it's due to the sloshing of the oceans in the cavities.
 
 [02:13:14] Art Bell:  
 And occasionally, even stops for a while. Is that correct?
@@ -2070,7 +2079,7 @@ Oh, my name is Jeff, and I'm from Orlando.
 Yes, Jeff.
 
 [02:14:02] Caller 15 (Jeff):  
-And one thing that I would have to ask James is when these large cometary bodies come by Earth, you know, he was saying that they don't necessarily hit, and I I believe that entirely. the probability is that they don't hit. But when they do come by, is that one of the factors that changes the polarity in the Earth?
+And one thing that I would have to ask James is when these large cometary bodies come by Earth, you know, he was saying that they don't necessarily hit, and I believe that entirely. The probability is that they don't hit. But when they do come by, is that one of the factors that changes the polarity in the Earth?
 
 [02:14:26] James McCanney:  
 Huh. You mean like the magnetic polarity?
@@ -2079,7 +2088,7 @@ Huh. You mean like the magnetic polarity?
 Well, it could either be a magnetic shift or something worse. But his question is a good one. Could it precipitate such a thing?
 
 [02:14:36] James McCanney:  
-Oh, absolutely. And what the Earth? Yeah. Yeah. Yeah. The Earth is structured. We have the magnetic, what we call the magnetic north pole, which is somewhat loosely coupled with the Earth. But the the crust and mantle of the Earth ride over a viscous layer, which has actually been measured. It's not hypothetical. And then beneath that is the core. In this surface can slide over the lower layers, and that actually happens a lot of times during major earthquakes and plate shifting, etc. But the bottom line is, you have a large object coming by; it sets up a gravitational wave, which then can shift this whole surface kind of shell over the core, and then it redistributes. During this process, the core continues to spin at the same rate and direction that it was spinning before. So, and all of this then kind of locks back together after the event, and it's very clear that our old North Pole used to be somewhere in the state of Ontario. That's why the magnetic North Pole is trying to migrate up to where the real North Pole is right now. So this really takes Earth takes a very good jar, jarring and so to answer your question, both the magnetic pole and the celestial pole, which is the rotational pole, can change dramatically during one of these events.
+Oh, absolutely. And what the Earth? Yeah. Yeah. Yeah. The Earth is structured. We have the magnetic, what we call the magnetic north pole, which is somewhat loosely coupled with the Earth. But the crust and mantle of the Earth ride over a viscous layer, which has actually been measured. It's not hypothetical. And then beneath that is the core. In this surface can slide over the lower layers, and that actually happens a lot of times during major earthquakes and plate shifting, etc. But the bottom line is, you have a large object coming by; it sets up a gravitational wave, which then can shift this whole surface kind of shell over the core, and then it redistributes. During this process, the core continues to spin at the same rate and direction that it was spinning before. So, and all of this then kind of locks back together after the event, and it's very clear that our old North Pole used to be somewhere in the state of Ontario. That's why the magnetic North Pole is trying to migrate up to where the real North Pole is right now. So this really takes Earth takes a very good jar, jarring and so to answer your question, both the magnetic pole and the celestial pole, which is the rotational pole, can change dramatically during one of these events.
 
 [02:15:59] Art Bell:  
 All right. So that was a yes. Yes. East of the Rockies, you're on the air with James McCanney.
@@ -2094,7 +2103,7 @@ That's you.
 Okay. I never can hear the East of the Rockies.
 
 [02:16:09] Art Bell:  
-Where Where are you?
+Where are you?
 
 [02:16:11] Caller 16 (Paula):  
 I am calling you from Canton, Ohio. My name is Paula.
@@ -2118,13 +2127,13 @@ Yes.
 Actually, there's some good data. A friend of mine from Turkey is a head of a group over there, and they have actual footage taken by an airline pilot of an object coming in, kind of like you would see almost in the Deep Impact movie. And all of a sudden, a laser beam comes out of nowhere and zaps this thing. There are three installations on Earth that we know of. That there's one in Russia. There's one in Turkey, and I'm not sure where the other one is, but that have been identified as what are believed to be ancient Earth-protecting automated sites, which can basically zap objects as they come in.
 
 [02:17:33] Art Bell:  
-Man, every every time I expect a big no from you, it turns out to be a yes. It blows me away. And so there is evidence.
+Man, every time I expect a big no from you, it turns out to be a yes. It blows me away. And so there is evidence.
 
 [02:17:41] James McCanney:  
 There is evidence that yes, that someone has tried to protect this planet. The other issue is that the big ones that would come by and probably do the most damage. There's nothing available for those guys.
 
 [02:17:56] Art Bell:  
-Okay, west of the Rockies, you're on the air with James McCanney. morning. Hello, going once, going twice, gone. International line, you're on the air with James McCanney. Good morning.
+Okay, west of the Rockies, you're on the air with James McCanney. Morning. Hello, going once, going twice, gone. International line, you're on the air with James McCanney. Good morning.
 
 [02:18:10] Caller 17:  
 Good morning, Art, and hi, James.
@@ -2148,7 +2157,7 @@ Art and James. I'd like to ask about the abandoned super collider project in Tex
 Well, then why are they drilling?
 
 [02:19:34] James McCanney:  
-I'm not sure. I'm not sure. It's a big tunnel. I'm not sure how big the cavity itself is. A lot of times, the the the chamber is relatively small where the particles are.
+I'm not sure. I'm not sure. It's a big tunnel. I'm not sure how big the cavity itself is. A lot of times, the chamber is relatively small where the particles are.
 
 [02:19:49] Art Bell:  
 You know, I try to get my mail every day. I don't have my invitation yet.
@@ -2163,16 +2172,13 @@ Damn.
 But the I understand there's a lot of ants there. One of the problems they had with that were the red ants eating the insulation on the wires.
 
 [02:20:04] Art Bell:  
-Oh,
+Oh.
 
-[02:20:05] James McCanney:  
-That was like a
+[02:20:05] Caller 18:  
+That was like a bad place to hide out.
 
-[02:20:06] Caller 18:  
-Bad place to hide out.
-
-[02:20:07] James McCanney:  
-Maybe I don't want to go
+[02:20:07] Caller 18:  
+Maybe I don't want to go.
 
 [02:20:09] James McCanney:  
 Unless you like red ants, which I've had a few encounters with those guys.
@@ -2184,7 +2190,7 @@ That'd be a hell of a way to go.
 That would not be good.
 
 [02:20:16] Art Bell:  
-No, I'd rather stay on top. Rather stay on top. All right, caller. That it.
+No, I'd rather stay on top. Rather stay on top. All right, caller. Is that it?
 
 [02:20:22] Caller 18:  
 Yes.
@@ -2214,7 +2220,7 @@ Well, moving the planet is going to be a big job, but say that you did it. Your 
 As water levels go, would that nullify everything that we're trying to stop as far as global warming goes?
 
 [02:21:35] James McCanney:  
-Well, the tides are separate. They're due to the gravitational influence of the moon and the sun to a lesser degree, but. anytime you start changing these things, you don't know of all of the side effects. One of the the projects I had in my mega projects list was to take when we have this increased runoff from Antarctica and Greenland, say for example, to take that water and move it to desert areas, and so we'd have to develop ocean liners or maybe big plastic vessels. You would pull behind ocean liners. It turns out that in nineteen, I believe ninety one, Asia sent an an entourage of ships into the Great Lakes and took one hundred and fifty two million gallons of Lake Superior lake water over to Asia, and they finally got it stopped.
+Well, the tides are separate. They're due to the gravitational influence of the moon and the sun to a lesser degree, but anytime you start changing these things, you don't know of all of the side effects. One of the projects I had in my mega projects list was to take when we have this increased runoff from Antarctica and Greenland, say for example, to take that water and move it to desert areas, and so we'd have to develop ocean liners or maybe big plastic vessels. You would pull behind ocean liners. It turns out that in nineteen, I believe ninety one, Asia sent an entourage of ships into the Great Lakes and took 152 million gallons of Lake Superior lake water over to Asia, and they finally got it stopped.
 
 [02:22:29] Art Bell:  
 Wow!
@@ -2262,7 +2268,7 @@ Hi.
 Hi.
 
 [02:23:26] Caller 20 (Perry):  
-This is Perry from Sedalia, Missouri, and I've heard you reference a lot of times the legends and myths and old texts and stuff, and I'm kind of interested in Zecharia Sitchin and and I just never heard of this. It interested me, intrigued me whenever you mentioned about Venus taking the atmosphere from Mars. I'd never heard it heard that Venus did it and got trapped, and it also makes me think of Major Ed Dames. Something that he remote viewed one time was something to the effect of something some object bouncing off the atmosphere of Mars and stripping away its atmosphere.
+This is Perry from Sedalia, Missouri, and I've heard you reference a lot of times the legends and myths and old texts and stuff, and I'm kind of interested in Zecharia Sitchin and I just never heard of this. It interested me, intrigued me whenever you mentioned about Venus taking the atmosphere from Mars. I'd never heard it heard that Venus did it and got trapped, and it also makes me think of Major Ed Dames. Something that he remote viewed one time was something to the effect of something some object bouncing off the atmosphere of Mars and stripping away its atmosphere.
 
 [02:24:02] Art Bell:  
 Oh yes, you said that. Yes.
@@ -2286,10 +2292,10 @@ Hi. Besides wanting to say that I think George had a caller of a truck driver wh
 Maybe into this drilled out tunnel, huh?
 
 [02:25:09] Caller 21:  
-Yeah, right. That's what I was thinking. And and and and the the primary reason I called may not be the most important, which I hope I have a chance to say last. Okay, I don't know whether this is a cuckoo idea, but there are
+Yeah, right. That's what I was thinking. And the primary reason I called may not be the most important, which I hope I have a chance to say last. Okay, I don't know whether this is a cuckoo idea, but -
 
 [02:25:24] James McCanney:  
-No cuckoo ideas.
+There are no cuckoo ideas.
 
 [02:25:25] Caller 21:  
 Yeah. Okay. What about the idea that the bird flu is a way to thin out the population for the known coming disaster, so that the people who are going to go into the bunkers will have less trouble getting in there.
@@ -2322,7 +2328,7 @@ Well, I don't care about that.
 Well, I do. I do. So how long?
 
 [02:26:32] James McCanney:  
-The the oil, literally, comes from the tail of comets. When we pass through these comet tails, it might take up to a month, where we actually are passing through. The ancients talk about the hail of brimstone and naphtha, the burning naphtha coming in from outer space, and that occurred at the time of the great flood, which also came in from the water came from outside the planet. But to answer your question, the hydrocarbons form relatively quickly in outer space, and this is a whole branch of chemistry. The water in the comet tail forms when hydrogen and oxygen molecules form the water molecule in outer space. And this is a whole branch of chemistry, forming these, for example, hydrocarbon chains up to crude oil. In the chemistry of oil, in general, you just have hydrocarbon chains. So methane and propane and all of these different things we break out of oil are smaller hydrocarbon chains. But the big ones, the crude oil, the black oil, is built up in outer space, and it doesn't
+The oil, literally, comes from the tail of comets. When we pass through these comet tails, it might take up to a month, where we actually are passing through. The ancients talk about the hail of brimstone and naphtha, the burning naphtha coming in from outer space, and that occurred at the time of the great flood, which also came in from the water came from outside the planet. But to answer your question, the hydrocarbons form relatively quickly in outer space, and this is a whole branch of chemistry. The water in the comet tail forms when hydrogen and oxygen molecules form the water molecule in outer space. And this is a whole branch of chemistry, forming these, for example, hydrocarbon chains up to crude oil. In the chemistry of oil, in general, you just have hydrocarbon chains. So methane and propane and all of these different things we break out of oil are smaller hydrocarbon chains. But the big ones, the crude oil, the black oil, is built up in outer space, and it doesn't
 
 [02:27:42] Art Bell:  
 Really. So then, what you're telling me then that dinosaurs were dust to dust. That's it. They weren't. They're not 10W-30 now. I.
@@ -2334,7 +2340,7 @@ That's right.
 Is that really right?
 
 [02:27:52] James McCanney:  
-That's that's correct. We have oil all over the planet. We have large pools under the ocean, and it came from outer space.
+That's correct. We have oil all over the planet. We have large pools under the ocean, and it came from outer space.
 
 [02:28:01] Art Bell:  
 All right. And on that note, buddy, we're out of time.
