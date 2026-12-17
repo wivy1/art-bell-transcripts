@@ -91,7 +91,7 @@ Ah, I, I was wondering. You, you sort of threw it out there, seeing if anybody e
 [00:19:57] Art Bell:  
 Oh, that's right. No, actually, the schematic diagrams and all of that stuff for it are up there. I'll come up with a name for you here in a few moments. Somebody hit hit me with it, if you would please, on on fast blast, and I'll come up with a name. But they've got schematic diagrams. The whole experiment they did was laid out, and they actually, in live time, talked to a professor who helped them help them get this, help them develop the the the circuitry for better communication with the dead. It was absolutely amazing. From the high desert, I'm Art Bell.
 
-Yes, indeed. Back in the Kingdom of Nye, and it's great to be back back in the back in the USA. How you doing, everybody? It's going to be a very good night. We've got a doctor coming on, and as I said at the beginning of the program, most of the physicians that I talk to, along with the scientists, are not believers in God. Now, clearly, this doctor is a believer in things spiritual. whether that actually means God or not, I don't know. But he mentions heaven, and I think it's pretty well connected to the more traditional God that we know. So we'll find out at the top of the hour. In the meantime, and in a moment, we will continue with open lines. All right, for the last caller, thank you very much. Of course, as always, everybody on Fast Blast. The last caller, no, it's not EVP. Well, it is EVP, but it's a very live form of EVP, and it was called Spiritcom. That's S P I R I C O M. If you want to look it up on the web, it's really fascinating. Or Spiritcom, S P I R I T C O M M. Anyway, something like that, and the man's name was George Meeks. George Meeks, and what they did was set up this elaborate electronic circuitry that allowed them to speak to this man who had passed on, and he was an electronics expert, and he actually helped them work on the circuitry to improve the communications with the other side. And there were hours of live recorded experimentation with talking to the other side. I actually, at one point, played about forty-five minutes of it on the air. It it would cause the hair on the back of your neck to stand straight up. You can download that audio from the web. So, I would suggest you look up George Meeks or Spiritcom, S P I R I C O M, or try Spiritcom. Either way, it probably will come up. It's well worth investigation. And if somebody into electronics out there wants to look into it and give it a shot, boy, would I ever be interested in the results? Let's go to Tim in North Carolina, my state of birth. How are you doing, Tim?
+Yes, indeed. Back in the Kingdom of Nye, and it's great to be back back in the back in the USA. How you doing, everybody? It's going to be a very good night. We've got a doctor coming on, and as I said at the beginning of the program, most of the physicians that I talk to, along with the scientists, are not believers in God. Now, clearly, this doctor is a believer in things spiritual. whether that actually means God or not, I don't know. But he mentions heaven, and I think it's pretty well connected to the more traditional God that we know. So we'll find out at the top of the hour. In the meantime, and in a moment, we will continue with open lines. All right, for the last caller, thank you very much. Of course, as always, everybody on Fast Blast. The last caller, no, it's not EVP. Well, it is EVP, but it's a very live form of EVP, and it was called Spiricom. That's S P I R I C O M. If you want to look it up on the web, it's really fascinating. Or Spiritcom, S P I R I T C O M M. Anyway, something like that, and the man's name was George Meeks. George Meeks, and what they did was set up this elaborate electronic circuitry that allowed them to speak to this man who had passed on, and he was an electronics expert, and he actually helped them work on the circuitry to improve the communications with the other side. And there were hours of live recorded experimentation with talking to the other side. I actually, at one point, played about forty-five minutes of it on the air. It it would cause the hair on the back of your neck to stand straight up. You can download that audio from the web. So, I would suggest you look up George Meeks or Spiricom, S P I R I C O M, or try Spiritcom. Either way, it probably will come up. It's well worth investigation. And if somebody into electronics out there wants to look into it and give it a shot, boy, would I ever be interested in the results? Let's go to Tim in North Carolina, my state of birth. How are you doing, Tim?
 
 [00:22:58] Caller 3 (Tim):  
 I'm doing all right tonight. Glad to have you back in the United States. I just wanted to say that I'm a huge fan of the show. Haven't had the honor to talk to you yet. Thank,
@@ -244,10 +244,10 @@ How much do you like cicadas, sir?
 Well, I've kind of studied a little bit of research here and there, and I've kind of got attracted to them because of the fact that they come up every year in the in the the one year ones. And when the tsunami hit a few years ago, and this and of course it was mentioned on the news broadcast. I think was sixty minutes that they brought this kind of thing up, and I thought, wow, this could be, you know, a help. And I and I know there's been animal research, you know, done with dog, dogs and cats and birds and things and how they
 
 [00:32:45] Art Bell:  
-They know about earthquakes that kind of things. So why
+They know about earthquakes that kind of things. So why not?
 
 [00:32:47] Caller 6 (Maurice):  
-Not right? Yeah, and and I think we need to kind of help along with that sort of thing. And and what's the word I'm looking for? Amalgamate that research and kind of make it beneficial to man.
+Right? Yeah, and and I think we need to kind of help along with that sort of thing. And and what's the word I'm looking for? Amalgamate that research and kind of make it beneficial to man.
 
 [00:32:59] Art Bell:  
 I agree with you completely. There are people who predict earthquakes based on the lost dog ads and newspapers and that sort of thing. Humans also have this ability. You know, we have the ability to to know when something like that is coming. We have the ability to understand if we listen to ourselves. If we're quiet and listen to ourselves, we can feel it coming. We can feel something really evil coming our way. But we've sort of given up on that. Instead, we're and I'm as guilty. I'm probably more guilty. I rely on modern communications. I love my cell phone. I love to text. I love shortwave radio. I love every form of radio and communications, the internet-I'm into it all. So I'm probably as deaf to this sort of thing as the next guy. But I do recognize that human beings have this basic intuitive ability that animals have, and all we have to do is listen carefully. Okay, let us go to what's-I guess-wildcard line five. Matt in Florida, you're on the air.
@@ -295,7 +295,7 @@ But you know what? If he did something like that, I'm sure a lot of us Patriots 
 Well, I'm he's had quite a bit of that too. I think Kevin needs to to rest, but there are others ready to pick up the mantle.
 
 [00:35:53] Caller 7 (Matt):  
-Yeah, that's true. Okay, Art, you have a good one. It's good to have you back, and let me give a shout out to my nephew, Micah. What's
+Yeah, that's true. Okay, Art, you have a good one. It's good to have you back, and let me give a shout out to my nephew, Micah. What's up?
 
 [00:36:00] Art Bell:  
 Right. Well, we're not supposed to allow that, but when it occurs just like that, what can you do? Wildcard line, Jared in Winslow, Arizona. Hello.
@@ -800,10 +800,10 @@ Well, I'm just saying that's perhaps one possibility. We don't know.
 You know,
 
 [01:26:45] T. Lee Baumann:  
-Martian meteorites found. Oh
+Martian meteorites found.
 
 [01:26:48] Art Bell:  
-Yes, yes, yes. But life was seeded. When you say that, that opens up all kinds of possibilities other than Adam and Eve.
+Oh, yes, yes, yes. But life was seeded. When you say that, that opens up all kinds of possibilities other than Adam and Eve.
 
 [01:26:57] T. Lee Baumann:  
 Well, now please understand, I didn't say it was seeded. I just said that was a possibility.
@@ -1239,7 +1239,7 @@ Okay. Uh huh. All right. So that's what you saw. Very difficult. Then I I agree 
 Right.
 
 [02:21:18] Art Bell:  
-And it's really hard to separate separate it all. And I guess all you can do is keep studying. But agreed. That's that's kind of interesting.
+And it's really hard to separate separate it all. And I guess all you can do is keep studying. But a grid. That's that's kind of interesting.
 
 [02:21:28] T. Lee Baumann:  
 I continue to search. There is no doubt.
