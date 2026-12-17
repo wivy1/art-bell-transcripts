@@ -98,7 +98,7 @@ That's correct. Yeah, it was. You know, it was intended as kind of a demo. I don
 Okay, if you go down on the web page, I know you're on the one that says Hoagland crop glyphs part three, and you go down to image number three on the right. There is what appears to be, I don't know what you would call this, a glyph. It looks like a glyph, sort of, which is supposed to be what was sent out from Arecibo on that day in 1974. Is that a representation of the zeros and ones, the digital signal that roughly was sent out?
 
 [00:05:29] Seth Shostak:  
-Yes, it is. In fact, it is the signal that was sent out. With the only caveat there is that this picture here on the website it's been colored in just so you can makes it a little easier to separate one thing from another.
+Yes, it is. In fact, it is the signal that was sent out. With the only caveat there is that this picture here on the website it's been colored in just so you can make it a little easier to separate one thing from another.
 
 [00:05:43] Art Bell:  
 Okay, but it is a fair representation.
@@ -307,7 +307,7 @@ One could imagine. Yeah, that's a bit of a mystery, but it's clearly changed.
 [00:16:05] Art Bell:  
 All right, all right, Seth, hold tight. We're at the bottom of the hour. I think we all now have a 101 on that signal that was sent out. I had no idea it was an effective radiated power of two trillion watts. Holy mackerel! That is one mother of a signal. Coming up in a few moments, more Seth and Richard C. Hoagland. Well, this incredible crop glyph. And by the way, those who think it was computer simulation, you're all wrong. It really is crop circle. That'll be verified again and again tonight. That's really not even in question. Although some people inevitably question and say, Oh, it's a computer thing. Well, no, it's not. It's a rendering of what exactly appeared in that wheat field. I might add near a Chilbolton Observatory.
 
-Seth, welcome back. Just two fast things. Actually, three. One is it did appear, and we've got a photograph of it further down the page. This thing appeared right in front, not further down the page, up the page one, right in front of the. Is it the Chilbolton Observatory?
+Seth, welcome back. Just two fast things. Actually, three. One is it did appear, and we've got a photograph of it further down the page. This thing appeared right in front, not further down the page, up the page one, right in front of the- is it the Chilbolton Observatory?
 
 [00:17:11] Seth Shostak:  
 Yes, it is. Yes, it is. It's by the way, not the first time they've had
@@ -466,7 +466,7 @@ There are thousands. There are thousands that have appeared, not just 160.
 Yes, but the phenomenon.
 
 [00:24:23] Richard C. Hoagland:  
-The phenomenon. I mean, I have a little experience with signals because if you go up to the top of our page there, you'll notice that we have a little representation of the Pioneer plaque. Eric Burgess and I were the guys who suggested to Carl that we start, you know, sending messages into the galaxy, and we started with a set of glyphs. We started with an actual picture who we were and how big we were compared to the spacecraft and what planet we came from and where it was in the galaxy and all that good stuff. This is the first message in '71 that the human race actually sent into the galaxy.
+The phenomenon. I mean, I have a little experience with signals because if you go up to the top of our page there, you'll notice that we have a little representation of the Pioneer plaque. Eric Burgess and I were the guys who suggested to Carl that we start, you know, sending messages into the galaxy, and we started with a set of glyphs. We started with an actual picture of who we were and how big we were compared to the spacecraft and what planet we came from and where it was in the galaxy and all that good stuff. This is the first message in '71 that the human race actually sent into the galaxy.
 
 [00:24:57] Art Bell:  
 That is kind of a neat message, and it really is kind of a glyph, isn't it?
@@ -508,7 +508,7 @@ I went and I looked and I found the most remarkable thing from the Scripps Insti
 Right, Richard, but I think Seth would probably say that's an obvious draw from science fiction. Seth,
 
 [00:28:29] Seth Shostak:  
-Yes, would say that. I think that it would pay instead of you know looking at these differences, and we ought to do that because, but I think that all the differences can be ascribed to either a good imagination or a fair familiarity with science fiction.
+Yes, I would say that. I think that it would pay instead of you know looking at these differences, and we ought to do that because, but I think that all the differences can be ascribed to either a good imagination or a fair familiarity with science fiction.
 
 [00:28:43] Art Bell:  
 You must admit, though, Seth, that in terms of an answer, this is not or doesn't seem to be an amateur attempt. In other words, the differences are subtle and interesting and meaningful. So whoever did this was quite clever, if it was a hoax.
