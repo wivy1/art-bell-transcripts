@@ -662,7 +662,7 @@ New Jersey, okay. Well, land where many people have made deals with the devil, t
 Well, that's you mentioned earlier that it may not be like a contractual deal, but a deal that you make yourself at end.
 
 [01:21:32] Art Bell:  
-No, absolutely. It's just something you can say in your mind. You can say, " Look, well, let's find out what you did say." So, you kind of made a deal in your mind. What's what was your situation when you made the deal?
+No, absolutely. It's just something you can say in your mind. You can say, "Look, well, let's find out what you did say." So, you kind of made a deal in your mind. What's what was your situation when you made the deal?
 
 [01:21:44] Caller 15 (Chris):  
 Well, as you sort of mentioned, I was without going into too much detail. I was sort of down on the way things were going, and it was sort of that. And I was kind of unpleasantly surprised because, as we'll get to in a minute, because I never thought that anything would actually happen, and you know, sort of didn't work out that way. But well, so what happened was, it was a quiet night, and I'm just sitting there, and I started thinking in my head, what if I you know sold my soul and
@@ -686,7 +686,7 @@ There it was, just being dumped right in your lap.
 Yes, yes, more or less, and even you know, with relationships and things, and you know, I started getting involved with a woman not too long after that either, and you know, I hate to say it, but maybe fortunately or unfortunately for me, my life has taken a turn for the better since the proverbial deal was made.
 
 [01:24:21] Art Bell:  
-Yes, yes, yes, and I'm sure that as you get comfortable with your winnings and your women, at some point you think back and you say to yourself, " Oh my God, I did make that deal, and now it's going better." Is there a way I can take it back?
+Yes, yes, yes, and I'm sure that as you get comfortable with your winnings and your women, at some point you think back and you say to yourself, "Oh my God, I did make that deal, and now it's going better." Is there a way I can take it back?
 
 [01:24:38] Caller 15 (Chris):  
 Well, more or less, and that sort of brings up a question that I'd like to pose to you, Art: a contractual agreement would have to be one where both parties would agree to terms. Wherein, if I say that I will sell my soul, then someone will have to be there on the other end to finalize the deal. Would you agree with that?
@@ -827,7 +827,7 @@ Yep, that's absolutely correct. It's an honor to talk to you, Art Bell. Okay, I'
 Ah, Anton LaVey. Yes, of course.
 
 [01:35:12] Caller 17 (Wesley and Josie):  
-Yeah, well, she introduced me to Anton LaVey type Satanism first, and I was very interested from the start. I've met people that were saying this before, and I was just really impressed by it. And I did make a deal with the devil in a sense. I actually offered him my soul, but what he told me was, " I don't want your soul. I just want your allegiance." And I was completely convinced, you know.
+Yeah, well, she introduced me to Anton LaVey type Satanism first, and I was very interested from the start. I've met people that were saying this before, and I was just really impressed by it. And I did make a deal with the devil in a sense. I actually offered him my soul, but what he told me was, "I don't want your soul. I just want your allegiance." And I was completely convinced, you know.
 
 [01:35:50] Art Bell:  
 Well, but Wesley, those who give their allegiance to the devil ultimately give their soul, don't they?
@@ -848,7 +848,7 @@ Oh yeah, but that's a big jump, Wesley, from being agnostic or even an atheist t
 Actually, the jump got even bigger because she used to be Christian. Then she became kind of like searching for another religion, and she turned to Satanism, and it appealed to her. And she introduced me to it. I was actually born and raised an atheist.
 
 [01:36:38] Art Bell:  
-How did she bring that up? I mean, were you just sitting around one evening and she said, " Hey, listen, honey, I'm in league with the devil now, and I'll tell you all about it. And you can join me if you want."
+How did she bring that up? I mean, were you just sitting around one evening and she said, "Hey, listen, honey, I'm in league with the devil now, and I'll tell you all about it. And you can join me if you want."
 
 [01:36:56] Caller 17 (Wesley and Josie):  
 Yes.
@@ -935,7 +935,7 @@ Yep.
 Josie, Josie, Josie. So, Josie, you went from being Christian to agnostic to well, I guess all the way then to the devil. Is that well? Is it really the devil? Is it Lucifer? What? Are you a Satanist?
 
 [01:40:09] Caller 17 (Wesley and Josie):  
-Well, yeah, we're kind of what I mean. People always say, " Oh, you're probably just some gothic kid because you're a Satanist and want attention," and it's not that way. We don't follow all of LaVey's preachings. I mean, yeah, he was a good guy. He came up with a lot of great ideas, but I don't. Where I used when I first became a Satanist, I did follow his preachings, but then I kind of evolved and looked into spiritual Satanism more.
+Well, yeah, we're kind of what I mean. People always say, "Oh, you're probably just some gothic kid because you're a Satanist and want attention," and it's not that way. We don't follow all of LaVey's preachings. I mean, yeah, he was a good guy. He came up with a lot of great ideas, but I don't. Where I used when I first became a Satanist, I did follow his preachings, but then I kind of evolved and looked into spiritual Satanism more.
 
 [01:40:37] Art Bell:  
 Well, let's find out how long this. How old are you now?
@@ -959,13 +959,13 @@ Yes.
 And you went through the usual " What's your sign?" Thing, and then you got down to a " No, by the way, I'm a Satanist." How did he react when you told?
 
 [01:41:06] Caller 17 (Wesley and Josie):  
-I usually ask people, " Do you have a religion?" You know, when I'm talking to someone online, " Hey, do you have a religion?"
+I usually ask people, "Do you have a religion?" You know, when I'm talking to someone online, "Hey, do you have a religion?"
 
 [01:41:13] Art Bell:  
 Sure.
 
 [01:41:14] Caller 17 (Wesley and Josie):  
-And then they'll say, " Yeah, I'm this or that," and he said, " Well, I'm kind of atheist, basically." He was raised atheist, so I said, " Well," and then he asked the rhetorical question, " Do you have a religion?" And I said, " Well, yeah, but I don't want you to get scared. I'm a Satanist. I mean, we don't sacrifice babies, don't drink blood."
+And then they'll say, "Yeah, I'm this or that," and he said, "Well, I'm kind of atheist, basically." He was raised atheist, so I said, "Well," and then he asked the rhetorical question, "Do you have a religion?" And I said, "Well, yeah, but I don't want you to get scared. I'm a Satanist. I mean, we don't sacrifice babies, don't drink blood."
 
 [01:41:35] Art Bell:  
 You don't drink blood?
@@ -1007,7 +1007,7 @@ Right.
 So how did you charm him into well moving to the dark side?
 
 [01:42:40] Caller 17 (Wesley and Josie):  
-I just told him what I was, and then he asked me to explain it, so I explained it the best I could, and I said, " Well, here, look at this link; it'll tell you more than I know." Then he got interested and read more and more and liked it more and more, and we talked about it. Yeah, you know the whole we don't sacrifice kids, animals, drink blood-all the common.
+I just told him what I was, and then he asked me to explain it, so I explained it the best I could, and I said, "Well, here, look at this link; it'll tell you more than I know." Then he got interested and read more and more and liked it more and more, and we talked about it. Yeah, you know the whole we don't sacrifice kids, animals, drink blood-all the common.
 
 [01:43:04] Art Bell:  
 Okay, those are things you don't do. What do you do?
@@ -1043,7 +1043,7 @@ I really don't know for sure, but I guess I've always been the black sheep, in a
 Have you, well, come out of the dark closet with regard to your family? You've told them you're a Satanist.
 
 [01:44:11] Caller 17 (Wesley and Josie):  
-Well, yeah, my mom doesn't like it. She said, " Well, I'm still going to pray for you every night," and it's like, Mom.
+Well, yeah, my mom doesn't like it. She said, "Well, I'm still going to pray for you every night," and it's like, Mom.
 
 [01:44:15] Art Bell:  
 I bet that didn't go over well at all.
@@ -1055,7 +1055,7 @@ No, and it's like, Mom, how would you like me to pray for you to the devil? I do
 I see.
 
 [01:44:28] Caller 17 (Wesley and Josie):  
-I mean, you can say, " I'll think."
+I mean, you can say, "I'll think."
 
 [01:44:29] Art Bell:  
 That's a good point. So you threatened to pray to the devil for her?
@@ -1181,13 +1181,13 @@ The devil?
 Yeah. In other words, if you're going to be the devil's assistant when you pass, then what about Wesley? Is he also going to be, you know, sort of privileged down there?
 
 [01:50:14] Caller 17 (Wesley and Josie):  
-I think so. I mean, because I mean, we both done our little dabbling in the Ouija board. When I was like thirteen, I asked the Ouija board with my friends, and I said, " Is anybody here the devil's advocate kind of thing, assistant?" And the
+I think so. I mean, because I mean, we both done our little dabbling in the Ouija board. When I was like thirteen, I asked the Ouija board with my friends, and I said, "Is anybody here the devil's advocate kind of thing, assistant?" And the
 
 [01:50:36] Art Bell:  
 God, that was a great movie.
 
 [01:50:37] Caller 17 (Wesley and Josie):  
-Yeah, that was and the planchette thing turned directly to me, and I was like, " Oh, okay."
+Yeah, that was and the planchette thing turned directly to me, and I was like, "Oh, okay."
 
 [01:50:47] Art Bell:  
 Have the two of you had any? Have you spawned yet? Have you had a baby yet?
@@ -1391,7 +1391,7 @@ I talked to George before. I never talked to you. It was last spring, and I, you
 I've only done one. I've only done one other show like this, Ray. So at one other time, I did this. That was it.
 
 [01:57:21] Caller 19 (Ray):  
-Well, I don't know when. When this idea came into my head, but you know, I had to go somewhere, and a buddy picked me up, a professional buddy. And you know, I said, " Hey, I'm thinking about selling my soul to the devil." He goes, " Really? Yeah." As I said, God's never done anything for me. Why don't I just sell my soul to the devil?
+Well, I don't know when. When this idea came into my head, but you know, I had to go somewhere, and a buddy picked me up, a professional buddy. And you know, I said, "Hey, I'm thinking about selling my soul to the devil." He goes, "Really? Yeah." As I said, God's never done anything for me. Why don't I just sell my soul to the devil?
 
 [01:57:45] Art Bell:  
 In return for what, Ray?
@@ -1481,7 +1481,7 @@ Yeah.
 I thought eBay had regulations against that sort of thing.
 
 [02:02:58] Caller 20 (Eric):  
-They did, but there is a ways to hide it, like you know, if you know sell an object or something, and then like in the background say, " Oh, it's my soul," kind of thing.
+They did, but there is a ways to hide it, like you know, if you know sell an object or something, and then like in the background say, "Oh, it's my soul," kind of thing.
 
 [02:03:09] Art Bell:  
 Really, really. So you sort of snuck the soul in along with something or another.
@@ -1721,7 +1721,7 @@ There you go.
 It's a much distorted fact, but it's a fact.
 
 [02:16:31] Caller 22 (Jim):  
-It's just like when they ask that one philosopher. Now his name slips my mind. Do you believe in God? And his response was, " I know." And I can't think of his name, philosopher. Shoot, the way his name's written isn't the way it's pronounced. Anyway, but I'm agnostic. There is no ag in my agnosticism because agnostic is an American creation.
+It's just like when they ask that one philosopher. Now his name slips my mind. Do you believe in God? And his response was, "I know." And I can't think of his name, philosopher. Shoot, the way his name's written isn't the way it's pronounced. Anyway, but I'm agnostic. There is no ag in my agnosticism because agnostic is an American creation.
 
 [02:17:02] Art Bell:  
 It doesn't sound like you're happy.
@@ -1751,7 +1751,7 @@ Well, true. I've been thoroughly blessed, if that's what you want to call it.
 Well, let's back up a little bit to the selling the soul part.
 
 [02:19:01] Caller 23 (Karen):  
-All right, I was 21, young and dumb. I was touring the United States in a band, and I got kind of tired of all the manipulation and everything, and I said to myself, " You know, I would do anything to be famous. I'd even, you know, blah, blah, blah."
+All right, I was 21, young and dumb. I was touring the United States in a band, and I got kind of tired of all the manipulation and everything, and I said to myself, "You know, I would do anything to be famous. I'd even, you know, blah, blah, blah."
 
 [02:19:24] Art Bell:  
 Okay,
@@ -1763,7 +1763,7 @@ Right. We were at a beautiful club in Dalton, Georgia, I don't even know if I sh
 That's all right.
 
 [02:19:35] Caller 23 (Karen):  
-And a security guard had come up to me and said, " Hey, there's somebody I want to introduce you to." This was like the very next day, and he was telling me that how much money this man was worth and everything. Well, I said, " Well, that would be fine, but I can't guarantee I'm not going to do anything, you know, just whatever." I mean, I'll meet him.
+And a security guard had come up to me and said, "Hey, there's somebody I want to introduce you to." This was like the very next day, and he was telling me that how much money this man was worth and everything. Well, I said, "Well, that would be fine, but I can't guarantee I'm not going to do anything, you know, just whatever." I mean, I'll meet him.
 
 [02:19:58] Art Bell:  
 And the first step.
@@ -1805,7 +1805,7 @@ No, I didn't, and I still have never.
 They're not throwing it up there just to see the green flash in the light, you know.
 
 [02:20:47] Caller 23 (Karen):  
-Well, I didn't care how big the bill was. I'd pick up the bill and hand it back to the man and say, " You dropped something."
+Well, I didn't care how big the bill was. I'd pick up the bill and hand it back to the man and say, "You dropped something."
 
 [02:20:53] Art Bell:  
 Oh. Oh, did you now?
@@ -1835,7 +1835,7 @@ Yeah. Dare I drop a name?
 No, please don't. I mean, so you knew you could drop a name. I mean, you knew who this person was-mafia. No question about it.
 
 [02:21:52] Caller 23 (Karen):  
-He gave me a card and said I must call him. Get rid of the band. He only wanted me. He had a little club on the strip, and yeah, you know who it is. And I heard the word " strip," and I'm very perceptive and clairvoyant, yada yada. And I'm sitting at the table, and he says, " Do you know who I am?" And I see this flash of this huge room with a huge desk and suits all around, and I don't know. And then he says it again: " Do you know who I am?" And then I see a baseball team, and I'm like, " No." And he says it a third time, and I said, " No." And he says, " I'm a pimp."
+He gave me a card and said I must call him. Get rid of the band. He only wanted me. He had a little club on the strip, and yeah, you know who it is. And I heard the word " strip," and I'm very perceptive and clairvoyant, yada yada. And I'm sitting at the table, and he says, "Do you know who I am?" And I see this flash of this huge room with a huge desk and suits all around, and I don't know. And then he says it again: "Do you know who I am?" And then I see a baseball team, and I'm like, "No." And he says it a third time, and I said, "No." And he says, "I'm a pimp."
 
 [02:22:41] Art Bell:  
 No.

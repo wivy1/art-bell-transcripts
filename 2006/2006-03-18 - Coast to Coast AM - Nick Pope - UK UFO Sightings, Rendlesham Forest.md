@@ -115,7 +115,7 @@ I'm not. All right.
 Then, then, then.
 
 [00:15:10] Caller 2:  
-But there's interesting things. Let me just take one. You want to go climate? Let's go climate. There's people who are saying, " Oh my God, Greenland is melting."
+But there's interesting things. Let me just take one. You want to go climate? Let's go climate. There's people who are saying, "Oh my God, Greenland is melting."
 
 [00:15:19] Art Bell:  
 Yes.
@@ -778,7 +778,7 @@ It's about oil.
 You're not going to do anything. You want it both ways. It's not. That's not against the war. You're just against Bush.
 
 [00:38:25] Art Bell:  
-No, I'm not against Bush. And you know what else? I'm not even. I'm not even against the war, sir. As a matter of fact, if they'd come out and they'd actually said something like, " Oh, I don't know. Yeah, we need oil. We absolutely have got to have oil in Iraq," but we didn't. Hey, Corporal, look, a nuke, weapon of mass destruction, but we didn't do that. That's to our benefit. Listen again. I want to remind you. After this weekend, I'm going to jump for a brief change of scenery. So I'll be gone for a couple of weekends, and oh oh. While we're on that subject, if you're listening out there, Ms. Producer, how about rerunning one of the early, maybe even the first interview with Colonel Philip Corso? I think that that was one of the more important interviews that I ever did, top ten for sure. And Colonel Corso knew he was at the end of his life, and he told us the story of what he did. You know, he exchanged alien technology. He slowly integrated it into the modern day world. And if you believe Colonel Corso and I tend to, then a lot of things that we have today, we can thank Roswell for. Now is an important interview, and I think if you're going to rerun an interview during my change of scenery here, why that'd be certainly one hint, hint, hint to rerun. Coming up now in a moment, Nick Pope. This ought to be good. I mean, he used to run the British government's UFO project at the Ministry of Defence. He was initially skeptical, as I'm sure he should have been, to do this. His investigation of newly reported UFO incidents and access to government files on the subjects soon convinced him that the phenomenon raised very important national security issues. I love that one, especially when the witnesses were military pilots or where UFOs were actually tracked on radar, Nick also looked into other mysteries such as alien abductions, crop circles. So we'll ask about all of this. He now continues his research in a private capacity. is recognized as leading authority, of course, on UFOs and the unexplained. He's done extensive media work, has lectured all around the world, has acted as consultant on several TV documentaries. Now, I've always wondered. The U.S. has always said whatever they are, they're not a threat to national security. And I've always wondered how the U.S. government defines national security. If an object racing at 25,000 miles an hour traverses your atmosphere, and the fastest gun you have will not shoot it down. And the fastest airplane you have can't possibly catch it. Then, how is it that our government or any government defines national security in the first place? So, Nick Pope coming up to answer that question. I'm sure in a moment. So, what it boils down to, I think, is Nick Pope essentially ran the equivalent of Project Blue Book in Great Britain, and as a matter of fact, that's where he is right now. Great Britain, somewhere or another. Where are you, Nick?
+No, I'm not against Bush. And you know what else? I'm not even. I'm not even against the war, sir. As a matter of fact, if they'd come out and they'd actually said something like, "Oh, I don't know. Yeah, we need oil. We absolutely have got to have oil in Iraq," but we didn't. Hey, Corporal, look, a nuke, weapon of mass destruction, but we didn't do that. That's to our benefit. Listen again. I want to remind you. After this weekend, I'm going to jump for a brief change of scenery. So I'll be gone for a couple of weekends, and oh oh. While we're on that subject, if you're listening out there, Ms. Producer, how about rerunning one of the early, maybe even the first interview with Colonel Philip Corso? I think that that was one of the more important interviews that I ever did, top ten for sure. And Colonel Corso knew he was at the end of his life, and he told us the story of what he did. You know, he exchanged alien technology. He slowly integrated it into the modern day world. And if you believe Colonel Corso and I tend to, then a lot of things that we have today, we can thank Roswell for. Now is an important interview, and I think if you're going to rerun an interview during my change of scenery here, why that'd be certainly one hint, hint, hint to rerun. Coming up now in a moment, Nick Pope. This ought to be good. I mean, he used to run the British government's UFO project at the Ministry of Defence. He was initially skeptical, as I'm sure he should have been, to do this. His investigation of newly reported UFO incidents and access to government files on the subjects soon convinced him that the phenomenon raised very important national security issues. I love that one, especially when the witnesses were military pilots or where UFOs were actually tracked on radar, Nick also looked into other mysteries such as alien abductions, crop circles. So we'll ask about all of this. He now continues his research in a private capacity. is recognized as leading authority, of course, on UFOs and the unexplained. He's done extensive media work, has lectured all around the world, has acted as consultant on several TV documentaries. Now, I've always wondered. The U.S. has always said whatever they are, they're not a threat to national security. And I've always wondered how the U.S. government defines national security. If an object racing at 25,000 miles an hour traverses your atmosphere, and the fastest gun you have will not shoot it down. And the fastest airplane you have can't possibly catch it. Then, how is it that our government or any government defines national security in the first place? So, Nick Pope coming up to answer that question. I'm sure in a moment. So, what it boils down to, I think, is Nick Pope essentially ran the equivalent of Project Blue Book in Great Britain, and as a matter of fact, that's where he is right now. Great Britain, somewhere or another. Where are you, Nick?
 
 [00:42:02] Nick Pope:  
 I am indeed. I'm in London, so it's seven fifteen in the morning here.
@@ -796,13 +796,13 @@ Thank you for getting up early on a Sunday morning. That's very nice of you. Sat
 That's absolutely correct. I mean, the terms of reference for the British government's UFO project are really identical to the old United States Air Force project. It was basically as simple as look at all the UFO sightings reported to the department, be they by public or military sources, evaluate them, investigate to the best of your ability, and see whether you think there's evidence of any threat to the defence of the country. Anything, as it were, of any defence significance.
 
 [00:42:55] Art Bell:  
-Yeah, it always comes down to that, Nick, and that leads me right back to what I was saying before I came to you, and that is, the United States has sort of always laid back in the end and said, " Well, whatever they are, they're not a threat to national security." And you know, that's such that's so cool that they would say that. If an object's doing twenty-five thousand miles an hour through the atmosphere, and we can't catch it, we can't shoot it down, we can't figure out who it is, and we can't stop them, and that doesn't constitute a threat to national security, then what does?
+Yeah, it always comes down to that, Nick, and that leads me right back to what I was saying before I came to you, and that is, the United States has sort of always laid back in the end and said, "Well, whatever they are, they're not a threat to national security." And you know, that's such that's so cool that they would say that. If an object's doing twenty-five thousand miles an hour through the atmosphere, and we can't catch it, we can't shoot it down, we can't figure out who it is, and we can't stop them, and that doesn't constitute a threat to national security, then what does?
 
 [00:43:28] Nick Pope:  
-Well, when you said that in your introduction, I kind of winced a little bit here because I thought, " How can I actually go any better than the answer you've just given?" There's really not much I can do except agree with the assessment you've just you've just made.
+Well, when you said that in your introduction, I kind of winced a little bit here because I thought, "How can I actually go any better than the answer you've just given?" There's really not much I can do except agree with the assessment you've just you've just made.
 
 [00:43:43] Art Bell:  
-Yes, yes, yes, yes. So maybe what they mean is, " Yeah, there is objects going 25,000 miles an hour. No, we can't catch them. No, we can't shoot them down." But on the other hand, they haven't shot at us yet.
+Yes, yes, yes, yes. So maybe what they mean is, "Yeah, there is objects going 25,000 miles an hour. No, we can't catch them. No, we can't shoot them down." But on the other hand, they haven't shot at us yet.
 
 [00:43:55] Nick Pope:  
 Yes. Therefore, they're not
@@ -928,7 +928,7 @@ That that was it, huh?
 There was a fundamental mindset there, which is, you know, it couldn't possibly be anything else. But there's no proof. There's no there's no way of knowing what it was.
 
 [00:54:03] Art Bell:  
-No, you're quite right. I mean, unless they find an impact point, and then they can say, " Oh, gee, look, a meteorite." Otherwise, something going that fast, you know, is automatically said to be a meteorite or or whatever. And I've always said, " How do you know it's a meteorite?" You know, that stops people cold. They go, " Well, you know, actually, I I don't."
+No, you're quite right. I mean, unless they find an impact point, and then they can say, "Oh, gee, look, a meteorite." Otherwise, something going that fast, you know, is automatically said to be a meteorite or or whatever. And I've always said, "How do you know it's a meteorite?" You know, that stops people cold. They go, "Well, you know, actually, I I don't."
 
 [00:54:25] Nick Pope:  
 Sure, but going back to your question, I think what I would tell pilots is, generally speaking, if you see a UFO, it's probably got greater speed and maneuverability than you, and I'm sure it doesn't want to crash. In a sense, the advice is probably
@@ -955,7 +955,7 @@ Yeah, but I'm going to. It's on my list of extremely urgent things to do to chec
 Yeah, you know that that part of it's really got to stop. I mean, the intimidation that goes with-I mean, pilots, after all, these are good careers, whether they're military or civilian. They're either very prestigious or they're very high-paying. And who wants to report one of those things? I mean, that's career-ending or at least career-limiting.
 
 [00:56:35] Nick Pope:  
-Yeah, I had one person say to me, and he made a joke of it, but it's a comment that sticks in my mind all these years later. An Air Force pilot said to me, " I didn't want to be known as Flying Saucer Fred in the officers' mess."
+Yeah, I had one person say to me, and he made a joke of it, but it's a comment that sticks in my mind all these years later. An Air Force pilot said to me, "I didn't want to be known as Flying Saucer Fred in the officers' mess."
 
 [00:56:52] Art Bell:  
 Yeah.
@@ -994,7 +994,7 @@ Oh yeah! Oh, real close, Nick. Well, I'm
 Extremely envious of you.
 
 [01:00:09] Art Bell:  
-Real close, Nick. I mean, my wife and I were on the way home from Las Vegas one night, and she turned around, said, " What the hell's that?" And I stopped the car. It's in the desert where you could hear crickets at a quarter mile, and this thing flew straight over our head and out toward Area 51, Nick. And it made no sound. The moon and the stars went away above us. It was that big. I felt like I could have thrown a rock at it, Nick. It made no noise whatsoever, absolutely silent. And we stood and just watched it sail. And and that's a word I'd use, sail, because it wasn't flying; it wasn't supported by aerodynamic flight. It was floating, either because of anti-gravity or lighter than air. I have no way of knowing, but it didn't look at all earthly to me, and that's how close it was. That's why I was laughing because,
+Real close, Nick. I mean, my wife and I were on the way home from Las Vegas one night, and she turned around, said, "What the hell's that?" And I stopped the car. It's in the desert where you could hear crickets at a quarter mile, and this thing flew straight over our head and out toward Area 51, Nick. And it made no sound. The moon and the stars went away above us. It was that big. I felt like I could have thrown a rock at it, Nick. It made no noise whatsoever, absolutely silent. And we stood and just watched it sail. And and that's a word I'd use, sail, because it wasn't flying; it wasn't supported by aerodynamic flight. It was floating, either because of anti-gravity or lighter than air. I have no way of knowing, but it didn't look at all earthly to me, and that's how close it was. That's why I was laughing because,
 
 [01:01:00] Nick Pope:  
 Well,
@@ -1021,7 +1021,7 @@ Well, he said he said it was almost as if the thing was looking for something.
 Huh.
 
 [01:01:59] Nick Pope:  
-He said there was a faint sound. He didn't hear it at first, but it was a low frequency humming sound. He said it was one of those sounds that you could feel as well as hear, and he said it was quite disturbing. And suddenly, the beam just flicked off, and the craft shot away. He said, " Suddenly, from just 20 or 30 miles an hour, it accelerated away to the horizon." Now, this this guy is in the air force, and he said, " Well, significantly faster than than a fast jet," and that was the story of of what happened.
+He said there was a faint sound. He didn't hear it at first, but it was a low frequency humming sound. He said it was one of those sounds that you could feel as well as hear, and he said it was quite disturbing. And suddenly, the beam just flicked off, and the craft shot away. He said, "Suddenly, from just 20 or 30 miles an hour, it accelerated away to the horizon." Now, this this guy is in the air force, and he said, "Well, significantly faster than than a fast jet," and that was the story of of what happened.
 
 [01:02:36] Art Bell:  
 Well, that's one hell of a story.
@@ -1119,7 +1119,7 @@ I just can't answer or or speculate on that.
 Just whisper it in my ear, Nick. Do Do you think that? Do you think that a lot of people in Great Britain do? I mean, you can answer it this way. Do Do you think they suspect the American government knows much more than anybody's been told?
 
 [01:07:50] Nick Pope:  
-That's a fairly widely held belief. Yes, as to whether it's a belief within government here, I would say probably not. But that said, don't don't let me imply in any way that many many people in government, in the military, in intelligence, don't actually believe this. They do. They certainly believe in the possibilities of an extraterrestrial reality, it's just that it's a difficult subject to talk about. But you know, this is where this is one of the things that I think with all of this, you know, a lot of listeners may be saying, " Well, so what?"
+That's a fairly widely held belief. Yes, as to whether it's a belief within government here, I would say probably not. But that said, don't don't let me imply in any way that many many people in government, in the military, in intelligence, don't actually believe this. They do. They certainly believe in the possibilities of an extraterrestrial reality, it's just that it's a difficult subject to talk about. But you know, this is where this is one of the things that I think with all of this, you know, a lot of listeners may be saying, "Well, so what?"
 
 [01:08:29] Art Bell:  
 Well, I mean, I just heard you get very cautious, Nick, and and so I I guess I want to ask, how many things are there that you would react just that way too if I were to ask about them? Things that you just cannot talk about that's in some way related to ufology.
@@ -1167,13 +1167,13 @@ Do you have a vast triangular-shaped hypersonic craft that can do these things?
 Huh.
 
 [01:11:43] Nick Pope:  
-The American government said, " No." Do you? And did they
+The American government said, "No." Do you? And did they
 
 [01:11:48] Art Bell:  
-Really? Did they come back and say, " No, we don't"? Do you?
+Really? Did they come back and say, "No, we don't"? Do you?
 
 [01:11:51] Nick Pope:  
-Yeah. Oh. This was the interesting thing. Wow. The reason they were asking, of course, is because in places like Hudson Valley, they'd had sightings of these things as well. They were asking. They took the opportunity to ask if the Royal Air Force had had such a craft, and we just smiled and said, " Well, we wish we did."
+Yeah. Oh. This was the interesting thing. Wow. The reason they were asking, of course, is because in places like Hudson Valley, they'd had sightings of these things as well. They were asking. They took the opportunity to ask if the Royal Air Force had had such a craft, and we just smiled and said, "Well, we wish we did."
 
 [01:12:15] Art Bell:  
 Is that exchange public anywhere?
@@ -1260,7 +1260,7 @@ Well, then obviously you're in a unique position to tell us all about it.
 Yeah, the story is that in December 1980, effectively on Christmas night, a patrol of United States Air Force security officers at the twin bases of Bentwaters and Woodbridge in Suffolk saw lights in the forest, and they thought that a an aircraft from these these bases these were American Air Force bases in Britain
 
 [01:17:34] Nick Pope:  
-They thought that maybe one of the aircraft had crashed, so they went out to investigate and to initiate a search and rescue operation. They didn't find a a crashed aircraft. They found a landed UFO, a small, a triangular shaped craft which was manoeuvring through the trees, and at one point this thing actually touched down in a clearing, and this is hugely important because this is where some of the best evidence came. And effectively, one of them, Jim Penniston, there were three people in the patrol. Jim Penniston got close enough to touch the side of this craft. So you know, this is for all the people who say, " Well, it was a meteor or just the lights of the lighthouse." No, this was something that you could reach up and touch the side of. And there are sketches in the official witness statement, the United States Air Force documentation, showing the craft and showing some symbols on the side of it, which I can only liken to Egyptian hieroglyphs.
+They thought that maybe one of the aircraft had crashed, so they went out to investigate and to initiate a search and rescue operation. They didn't find a a crashed aircraft. They found a landed UFO, a small, a triangular shaped craft which was manoeuvring through the trees, and at one point this thing actually touched down in a clearing, and this is hugely important because this is where some of the best evidence came. And effectively, one of them, Jim Penniston, there were three people in the patrol. Jim Penniston got close enough to touch the side of this craft. So you know, this is for all the people who say, "Well, it was a meteor or just the lights of the lighthouse." No, this was something that you could reach up and touch the side of. And there are sketches in the official witness statement, the United States Air Force documentation, showing the craft and showing some symbols on the side of it, which I can only liken to Egyptian hieroglyphs.
 
 [01:18:42] Art Bell:  
 Very much like the symbols, and of course I actually have heard this story before, Nick. But I'm kind of comparing notes here. What I heard and what I'm hearing now is very much the same. But but hieroglyphic type things.
@@ -1305,7 +1305,7 @@ I could not agree more, and I sure would like to see a copy of that shown to Jes
 Yes, that would be interesting.
 
 [01:20:56] Art Bell:  
-Oh, wouldn't it ever? I wonder. I wonder if it is the same. I wonder if you'd say, " Yeah, that's it."
+Oh, wouldn't it ever? I wonder. I wonder if it is the same. I wonder if you'd say, "Yeah, that's it."
 
 [01:21:03] Nick Pope:  
 Well, as I say, I've posted it on my website in in the photographic section,
@@ -1374,7 +1374,7 @@ And I won't say they froze, but they were certainly just mesmerised by this.
 Is there any any indication at all, Nick, that they were actually perhaps directly affected in some manner, anything like that?
 
 [01:25:06] Nick Pope:  
-There are some hints and clues, and certainly I've subsequently seen some interviews with Jim Penniston, and it's quite clear it's affected him quite deeply. But you know the interesting thing about all this is this wasn't just these three people that saw it because it came back on the following night, and on that occasion, there were many, many more witnesses, including a man who I'm sure you and your listeners have heard a lot about, Colonel Charles Halt. And what happened was, Halt, of course, knew about these UFO sightings, and it was he who had the the witness statements drawn up, the sketches formally recorded. And he was at a a function the following evening, and the door burst open, and a young airman rushed up to him, and he said, " Sir, it's back." And Halt looked a bit confused, and he said, " What? What's back?" And the person said, " The UFO. The UFO's back, sir." So Halt threw together a small team of about half a dozen people, and they went out into the woods. He he took again a Geiger counter with him. He took a tape recorder and he's recorded his progress through the crime scene, if I can call it almost the crime scene, because that's almost the mentality. So
+There are some hints and clues, and certainly I've subsequently seen some interviews with Jim Penniston, and it's quite clear it's affected him quite deeply. But you know the interesting thing about all this is this wasn't just these three people that saw it because it came back on the following night, and on that occasion, there were many, many more witnesses, including a man who I'm sure you and your listeners have heard a lot about, Colonel Charles Halt. And what happened was, Halt, of course, knew about these UFO sightings, and it was he who had the the witness statements drawn up, the sketches formally recorded. And he was at a a function the following evening, and the door burst open, and a young airman rushed up to him, and he said, "Sir, it's back." And Halt looked a bit confused, and he said, "What? What's back?" And the person said, "The UFO. The UFO's back, sir." So Halt threw together a small team of about half a dozen people, and they went out into the woods. He he took again a Geiger counter with him. He took a tape recorder and he's recorded his progress through the crime scene, if I can call it almost the crime scene, because that's almost the mentality. So
 
 [01:26:31] Art Bell:  
 With the recorder,
@@ -1499,7 +1499,7 @@ I would agree with you on that, and it's interesting. Again, talking, looking ba
 Oh, kidding!
 
 [01:33:38] Nick Pope:  
-We had it downloaded onto VHS video cassette, sent to us, and we sat in front of a TV looking at these these little dots fade in and out, but it was, as I say, it was inconclusive. It was nothing like Belgium, where it was solid enough that a fighter controller instantly said, " We've got an uncorrelated target in our airspace. Launch."
+We had it downloaded onto VHS video cassette, sent to us, and we sat in front of a TV looking at these these little dots fade in and out, but it was, as I say, it was inconclusive. It was nothing like Belgium, where it was solid enough that a fighter controller instantly said, "We've got an uncorrelated target in our airspace. Launch."
 
 [01:34:01] Art Bell:  
 A launch,
@@ -1535,7 +1535,7 @@ You may be right. I think it would come down almost to an individual decision fr
 Nick, out of curiosity, if you were in charge of doing exactly that, reaching out with a hand of friendship-something very unmilitary-like-but nevertheless, you were in charge of trying to do that. How would you go about it?
 
 [01:38:35] Nick Pope:  
-I think what I would start with is just information. There was an article, and I'm afraid it escapes my memory. Upon me, who it was, but somebody wrote an article, I believe, in Scientific American some years ago, suggesting that SETI, if SETI SETI detects signals from extraterrestrial civilizations, because of the light speed problem, the radio signals won't go any faster. So we won't be having two-way conversations, but there'll be a kind of galactic internet, a kind of cosmic internet, where where civilizations effectively they they put information about themselves out there. And I think to answer your question, that's what I would do. I would I would say this is our art, this is our mathematics, this is our poetry. This is now a lot of that may not translate at all, but our understanding of mathematics would would translate. Of course, that's the truly universal language. So I would just put up all the information and say, " Look, this is us. Now, now tell us something about yourselves."
+I think what I would start with is just information. There was an article, and I'm afraid it escapes my memory. Upon me, who it was, but somebody wrote an article, I believe, in Scientific American some years ago, suggesting that SETI, if SETI SETI detects signals from extraterrestrial civilizations, because of the light speed problem, the radio signals won't go any faster. So we won't be having two-way conversations, but there'll be a kind of galactic internet, a kind of cosmic internet, where where civilizations effectively they they put information about themselves out there. And I think to answer your question, that's what I would do. I would I would say this is our art, this is our mathematics, this is our poetry. This is now a lot of that may not translate at all, but our understanding of mathematics would would translate. Of course, that's the truly universal language. So I would just put up all the information and say, "Look, this is us. Now, now tell us something about yourselves."
 
 [01:39:55] Art Bell:  
 Well, okay. If this will drag you off point a little bit, but if a I don't know, intergalactic civilization were monitoring us, and we have every reason to believe that they probably are. I mean, that's what these crafts are all about-some sort of monitoring. They would be able to look down on our world and look at what's going on and make certain judgments, even from relatively afar. Nick, yeah, they could come to some conclusions, and you know, not all of them would necessarily have favorable results for us.
@@ -1570,7 +1570,7 @@ You think the good qualities would shine through, Nick?
 I think they would, and I think the curiosity as well-the fact that we're doing things like sending space probes to to nearby planets and indeed out of the solar system-the fact that we have a SETI program listening-I think it it shows shows that the human spirit is is ultimately one of questing, one of adventure, one of trying to reach out for answers. And I think even if they are more advanced than us by a big factor, that there's something about that that would say, well, you know, they're explorers too; they're adventurers.
 
 [01:42:43] Art Bell:  
-Let's talk a little bit about reaction. You mentioned SETI, and I've always been fascinated by that. And of course, you're right. If we got a signal, in all likelihood, it would be so many light years away that we, in our lifetimes, we would not have an opportunity to respond. But, Nick, what if instead, we had the equivalent of a fifty thousand watt broadcast from low orbit, saying, " Earthlings, look up. We're here." Now, what kind of reaction do you think that would provoke?
+Let's talk a little bit about reaction. You mentioned SETI, and I've always been fascinated by that. And of course, you're right. If we got a signal, in all likelihood, it would be so many light years away that we, in our lifetimes, we would not have an opportunity to respond. But, Nick, what if instead, we had the equivalent of a fifty thousand watt broadcast from low orbit, saying, "Earthlings, look up. We're here." Now, what kind of reaction do you think that would provoke?
 
 [01:43:18] Nick Pope:  
 Well, I'm not a psychologist, but I think what I could say is that the world would change forever on that day, and people would look back and and they would characterize this as as there being a time before we knew for sure, and there being a time after we knew for sure that we're not alone.
@@ -1630,7 +1630,7 @@ Oh, really?
 But I would have been. I would have been moved on a level transfer anyway.
 
 [01:46:22] Art Bell:  
-Was that for saying something like, " Well, whatever these are, they're not a threat to national security"?
+Was that for saying something like, "Well, whatever these are, they're not a threat to national security"?
 
 [01:46:29] Nick Pope:  
 I couldn't possibly comment.
@@ -1654,7 +1654,7 @@ Good.
 There was nothing untoward or sinister. It was just it's just the regular cycle of postings that you get in in government all the time.
 
 [01:46:49] Art Bell:  
-A lot of people in the audience would certainly like to know that during your tour of duty doing this, was there ever an instance where somebody in greater authority than yourself said, " Don't report that." Don't.
+A lot of people in the audience would certainly like to know that during your tour of duty doing this, was there ever an instance where somebody in greater authority than yourself said, "Don't report that." Don't.
 
 [01:47:03] Nick Pope:  
 No, no, there wasn't.
@@ -1669,7 +1669,7 @@ No.
 Nor even even subtle pressure, like, do you like your job?
 
 [01:47:13] Nick Pope:  
-Well, there were some comments along the lines of, " I think you've probably spent as much time on that investigation as as oh really productive." But I don't read that before before you before you react. I I don't read that as anything other than effectively good line management. Just saying, look, there comes a point in any UFO investigation where if you're not going to crack it, you're not going to crack it. There are other things. It wasn't at all sinister.
+Well, there were some comments along the lines of, "I think you've probably spent as much time on that investigation as as oh really productive." But I don't read that before before you before you react. I I don't read that as anything other than effectively good line management. Just saying, look, there comes a point in any UFO investigation where if you're not going to crack it, you're not going to crack it. There are other things. It wasn't at all sinister.
 
 [01:47:47] Art Bell:  
 Okay. Of course, there'd be no way of knowing whether that person who had just made that comment to you, which is sort of a suggestion, might have known that you were about to stumble into something gigantic.
@@ -1741,7 +1741,7 @@ Well, you certainly have spoken out. Were you concerned when you began speaking 
 Well, I did wonder whether it would affect my career, but I think looking back over the years, and again, I've written about this quite widely. But looking back, even right at the heart of the British establishment, there's been almost a skeptic versus believer debate raging for for many years about the UFO phenomenon, and many many senior figures in Britain, great figures like Lord Mountbatten, Earl Mountbatten, Mountbatten, Lord Dowding, great establishment heroes, have spoken out as to their belief in an extraterrestrial reality.
 
 [01:52:40] Art Bell:  
-It's just the nature of the connection with Great Britain. Now, beyond that, obviously, don't call and say, " Nick, my uncle Fred saw a light back in back in Ohio somewhere. Can you tell me what it was?" Because obviously, he's not going to be able to. Here we have the man who ran the equivalent of Project Blue Book in Britain. So, if you have something to ask about his career, or about what he's encountered, or you know something that would make sense to ask Nick, then please bring it on. We just gave the the numbers, the portals, to get in and be part of all this. It should be a very interesting hour. It all depends on the nature of your questions coming up. Once again, Nick Pope. And just before we go to the phones, Nick, I I want to ask something. most of our world is water, not land, right?
+It's just the nature of the connection with Great Britain. Now, beyond that, obviously, don't call and say, "Nick, my uncle Fred saw a light back in back in Ohio somewhere. Can you tell me what it was?" Because obviously, he's not going to be able to. Here we have the man who ran the equivalent of Project Blue Book in Britain. So, if you have something to ask about his career, or about what he's encountered, or you know something that would make sense to ask Nick, then please bring it on. We just gave the the numbers, the portals, to get in and be part of all this. It should be a very interesting hour. It all depends on the nature of your questions coming up. Once again, Nick Pope. And just before we go to the phones, Nick, I I want to ask something. most of our world is water, not land, right?
 
 [01:53:50] Nick Pope:  
 Sure.
@@ -1750,7 +1750,7 @@ Sure.
 Yeah. There there have been all these reports, Nick, that we've sort of heard rumors about here in the U.S. about these fast walkers, these things that are tracked by, you know, national security agencies, whether it be from the ground or satellite, that actually they've seen many of these things traversing the atmosphere at like twenty-five thousand miles an hour, the higher atmosphere. And I wonder what you've got from Britain on that sort of thing. Have you looked into any of that?
 
 [01:54:21] Nick Pope:  
-Well, certainly we've had all sorts of uncorrelated targets on the radar, and I was saying earlier about the mindset. Sometimes is that whether you're looking at a conventional air traffic control radar, whether you're looking at a military radar, or even if you're using, say, the ballistic missile early warning center space tracking radar, all sorts of strange things, as you say, do turn up. But if the mindset is that anything that moves incredibly fast must be a fireball, then then it's the mindset that that you really need to challenge. Yes, we do get these things, but until the training manuals say, " Don't assume," please don't assume that just because it goes that fast, it's a meteor or a fireball. Until that change is made, we won't get any answers.
+Well, certainly we've had all sorts of uncorrelated targets on the radar, and I was saying earlier about the mindset. Sometimes is that whether you're looking at a conventional air traffic control radar, whether you're looking at a military radar, or even if you're using, say, the ballistic missile early warning center space tracking radar, all sorts of strange things, as you say, do turn up. But if the mindset is that anything that moves incredibly fast must be a fireball, then then it's the mindset that that you really need to challenge. Yes, we do get these things, but until the training manuals say, "Don't assume," please don't assume that just because it goes that fast, it's a meteor or a fireball. Until that change is made, we won't get any answers.
 
 [01:55:19] Art Bell:  
 All right, let's go to the phones. First time caller line, you're on the air with Nick Pope.

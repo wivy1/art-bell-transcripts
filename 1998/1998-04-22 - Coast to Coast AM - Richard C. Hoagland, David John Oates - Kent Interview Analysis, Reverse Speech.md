@@ -131,10 +131,10 @@ Exactly, that's what he communicated very strongly.
 That's right. All right. So at that point,
 
 [00:12:08] Richard C. Hoagland:  
-And he said at that point, he said, " I'm not going to go to Washington. I'm not going to see anybody. I've just got to hide. I got to get lost. You know, they're going to get me. They're going to get me." And he went on to describe the activities of the Defense Intelligence Agency at JPL. Now this rang a kind of a bell in my, you know, alarm system because he had moved from dumb courier who sees photographs he's not supposed to see to someone who now was telling me that there was a lot going on at JPL. There was military influence. People were being watched, and that there were other missions involved besides Mars Surveyor.
+And he said at that point, he said, "I'm not going to go to Washington. I'm not going to see anybody. I've just got to hide. I got to get lost. You know, they're going to get me. They're going to get me." And he went on to describe the activities of the Defense Intelligence Agency at JPL. Now this rang a kind of a bell in my, you know, alarm system because he had moved from dumb courier who sees photographs he's not supposed to see to someone who now was telling me that there was a lot going on at JPL. There was military influence. People were being watched, and that there were other missions involved besides Mars Surveyor.
 
 [00:12:47] Art Bell:  
-Well, as a matter of fact, he was so afraid for his life. We should tell the audience that you said, " Look, stay off the phones without notice. Show up at my home."
+Well, as a matter of fact, he was so afraid for his life. We should tell the audience that you said, "Look, stay off the phones without notice. Show up at my home."
 
 [00:12:59] Richard C. Hoagland:  
 That I was going to get to that.
@@ -185,7 +185,7 @@ Okay. One of the developments was David Oates was on vacation and traveling arou
 Yeah, doing reversals on a thirty or forty-five minute interview with short notice is very, very tough.
 
 [00:16:31] Richard C. Hoagland:  
-It's incredibly time consuming and intensive, and David, you know, really deserves a gold star for coming through because, frankly, if I had not had David Oates reversals to confront our friend Kent with, we would still be in limbo and not know whether this was real or you know some big shaggy dog story. But the fact of the matter is that when he called me tonight, he sounded much more coherent. He said, " I've thought it over." He said, " I'm going to come." He said, " I'll be arriving, you know, sometime on Thursday."
+It's incredibly time consuming and intensive, and David, you know, really deserves a gold star for coming through because, frankly, if I had not had David Oates reversals to confront our friend Kent with, we would still be in limbo and not know whether this was real or you know some big shaggy dog story. But the fact of the matter is that when he called me tonight, he sounded much more coherent. He said, "I've thought it over." He said, "I'm going to come." He said, "I'll be arriving, you know, sometime on Thursday."
 
 [00:17:03] Art Bell:  
 Oh, did he? Now, so you hadn't told me this. He said he was going to be on his way to you.
@@ -311,7 +311,7 @@ It was a little stronger. And then he said he started telling me he completely c
 Well, that's silly.
 
 [00:25:48] Richard C. Hoagland:  
-And he said we didn't think you'd catch on this quickly. He says, " How did you do it?" I said, " It's called science." And he says, " Look," he says, " You're a nice guy." He says, " You know," he says, " You're probably wondering why I'm owning up to this." He said, " Because when you invited me to your house," he said, " I realized that some people could get hurt with this."
+And he said we didn't think you'd catch on this quickly. He says, "How did you do it?" I said, "It's called science." And he says, "Look," he says, "You're a nice guy." He says, "You know," he says, "You're probably wondering why I'm owning up to this." He said, "Because when you invited me to your house," he said, "I realized that some people could get hurt with this."
 
 [00:26:10] Art Bell:  
 I see.
@@ -329,7 +329,7 @@ Which we've agreed we're not going to use on the air tonight because
 No, once a liar, twice a liar.
 
 [00:26:23] Richard C. Hoagland:  
-If he picks some other poor slob out of the phone book, we don't want people to, you know, go after him. You know, I said, " Look, I said we're really all on the same side here. You know, there's a constitution. Does anybody above you, behind you, and back of you putting you up to this understand that all we're after is the truth?" And then that's when he said, " Well, he said my phone card's running out. Can you call me back?" And he gave me the number of the phone booth he was in. And he hung up. I dialed him back within three seconds, and the line was busy. It for a minute and 37 seconds, and then when it rang, it rang through, and he wasn't there. So obviously he was calling his superiors, and then he obviously split. And I don't think we're going to hear from Kent again.
+If he picks some other poor slob out of the phone book, we don't want people to, you know, go after him. You know, I said, "Look, I said we're really all on the same side here. You know, there's a constitution. Does anybody above you, behind you, and back of you putting you up to this understand that all we're after is the truth?" And then that's when he said, "Well, he said my phone card's running out. Can you call me back?" And he gave me the number of the phone booth he was in. And he hung up. I dialed him back within three seconds, and the line was busy. It for a minute and 37 seconds, and then when it rang, it rang through, and he wasn't there. So obviously he was calling his superiors, and then he obviously split. And I don't think we're going to hear from Kent again.
 
 [00:27:13] Art Bell:  
 Well, as I said, he's got my private number, as you well know, and if he wants to call right now, I, you and I both know damn well he's listening to this. If he has any defense for what's coming up and what's been said already, then he should be calling my private number and giving me a number where I can call him back and get him on the air. But I doubt he's going to do it.
@@ -470,7 +470,7 @@ That's what I mean.
 Right, like everyone else, I wanted it to be true.
 
 [00:42:04] Richard C. Hoagland:  
-It's kind of amusing when David called me this afternoon. He sounded like death warmed over. I mean, you know, he's usually kind of up, and he was like, " Well," and he then told me a few things, and I said, " David, why are you so down?" He says, " Aren't you?" And I said, " No, I want to know the truth. This is dynamite because the pattern is what is important."
+It's kind of amusing when David called me this afternoon. He sounded like death warmed over. I mean, you know, he's usually kind of up, and he was like, "Well," and he then told me a few things, and I said, "David, why are you so down?" He says, "Aren't you?" And I said, "No, I want to know the truth. This is dynamite because the pattern is what is important."
 
 [00:42:29] David John Oates:  
 Well, I'm always hesitant relaying news that I think people will find disappointing, and what I was finding on the Kent reversals was not gelling with his story at all, and I was very hesitant calling Richard, and I and so I finally did.
@@ -506,7 +506,7 @@ Okay. He's talking about the cylinder which the photos were in.
 And that's right. Right.
 
 [00:43:49] David John Oates:  
-Okay. Now the first reversal, it's not so much what it told me. It was as you probably know, reversals are generally complementary. By complementary, I mean they relate to the forward dialogue. They either confirm or deny what the man is saying forwards. Now the first thing about those Kent reversals is that the reversal itself was not totally related to what he was saying forwards. It was more of a commentary of thought that he was thinking at the time. The first one says, " We deal with the snide bigot."
+Okay. Now the first reversal, it's not so much what it told me. It was as you probably know, reversals are generally complementary. By complementary, I mean they relate to the forward dialogue. They either confirm or deny what the man is saying forwards. Now the first thing about those Kent reversals is that the reversal itself was not totally related to what he was saying forwards. It was more of a commentary of thought that he was thinking at the time. The first one says, "We deal with the snide bigot."
 
 [00:44:20] Kent (recording):  
 You deal with a snide bigot.
@@ -656,7 +656,7 @@ And okay, now we've got two reversals here. The first one says, " See a war, you
 Okay, yeah, see a war, you're wanting it. Very clear.
 
 [00:48:46] David John Oates:  
-Do it again. See why you want it. And then he says, " Had to bring in a new guy." Now the end's very quick, so probably it's probably best to hear " had to bring in." Sorry, " had to bring a new guy." Yeah, bring a new guy. And let's do it again. Yeah, bring a new guy.
+Do it again. See why you want it. And then he says, "Had to bring in a new guy." Now the end's very quick, so probably it's probably best to hear " had to bring in." Sorry, " had to bring a new guy." Yeah, bring a new guy. And let's do it again. Yeah, bring a new guy.
 
 [00:49:04] Art Bell:  
 A new guy or God? It almost sounded like-
@@ -695,7 +695,7 @@ Okay, here it is.
 Yes, it's a new God. I think it's God, quite frankly. I hear a D myself, and that fits in with.
 
 [00:49:40] David John Oates:  
-Okay, now that rang warning bells in my mind. I maybe saw a pattern back to other NASA reversals. I saw a reversal on Michael Malin about a new father in the light. Reversal on some Mars commentators when the rover was on the planet about who will meet God, and I got bang the spiritual connection that connected me back to other NASA reversals. And by the time I got this third reversal, there was a definite trend running. We deal with the snide bigot. They were smart. See a war, you're wanting it. Had to bring a new God, whatever it was. Clearly, this is not some simple courier. This is someone who is thinking and planning and strategizing a very carefully laid out scenario. Right. And all my warning bells are ringing at this stage. My stomach was dropping down to my boots, and thinking, " Oh my gosh, I got to call Richard." And bearing in mind, I've been on vacation for two weeks. I've been completely out of the loop. I have no idea what's been going on. And I had up and up until I heard Richard on the program tonight, I had no idea of this other investigation that he was running. So, oh,
+Okay, now that rang warning bells in my mind. I maybe saw a pattern back to other NASA reversals. I saw a reversal on Michael Malin about a new father in the light. Reversal on some Mars commentators when the rover was on the planet about who will meet God, and I got bang the spiritual connection that connected me back to other NASA reversals. And by the time I got this third reversal, there was a definite trend running. We deal with the snide bigot. They were smart. See a war, you're wanting it. Had to bring a new God, whatever it was. Clearly, this is not some simple courier. This is someone who is thinking and planning and strategizing a very carefully laid out scenario. Right. And all my warning bells are ringing at this stage. My stomach was dropping down to my boots, and thinking, "Oh my gosh, I got to call Richard." And bearing in mind, I've been on vacation for two weeks. I've been completely out of the loop. I have no idea what's been going on. And I had up and up until I heard Richard on the program tonight, I had no idea of this other investigation that he was running. So, oh,
 
 [00:50:52] Art Bell:  
 There's been a whole lot going on in the background. Believe me. Anyway, proceed.
@@ -803,10 +803,10 @@ Oh, you've been at Warp Nine ever since you've got onto this, right?
 I'm amazed I've even got it ready to this stage, right? So let's keep. So this is raw, unchecked, and generally before I go to the air, I would normally throw out probably 20 or 30 percent of these reversals. So we're seeing it live as we plan it, but the whole trend is still there.
 
 [00:54:36] Richard C. Hoagland:  
-Well, you can't knock success, right? The guy sounded so stunned. He said, " How did you know?"
+Well, you can't knock success, right? The guy sounded so stunned. He said, "How did you know?"
 
 [00:54:44] David John Oates:  
-And this is actually how I have worked with police and investigative agencies in the past. I was telling Richard this is not uncommon to me. I've found reversals before in the cases I've worked on. The investigative officers have then gone and confronted the suspects and said, " We have information in our possession that says this and this and this and this." And when and I have seen people crack just like that. And when Richard told me this guy cracked and admitted, I wasn't in the least bit surprised because it's in total keeping with the way I've seen reverse speech used in the past before. The information is found, taken back to the suspect, he's confronted with it, and more often than not, he breaks down and confesses.
+And this is actually how I have worked with police and investigative agencies in the past. I was telling Richard this is not uncommon to me. I've found reversals before in the cases I've worked on. The investigative officers have then gone and confronted the suspects and said, "We have information in our possession that says this and this and this and this." And when and I have seen people crack just like that. And when Richard told me this guy cracked and admitted, I wasn't in the least bit surprised because it's in total keeping with the way I've seen reverse speech used in the past before. The information is found, taken back to the suspect, he's confronted with it, and more often than not, he breaks down and confesses.
 
 [00:55:30] Art Bell:  
 All right, well let us continue.
@@ -878,7 +878,7 @@ All right, David, hold it right there. At least enough to determine that you fel
 Fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast with Art Bell. Now here again is Art.
 
 [01:01:33] Art Bell:  
-Once again, here I am. Well, all right. Back now to Richard C. Hoagland and David John Oates. And gentlemen, I have a fax here from a ham in Richmond, Virginia, fellow ham who says, " Look, what was said was they handle Houston." Now, I don't know if that is in fact what was said or not, but we were wondering, and if that in fact what was said, it would be very meaningful. David, do you have that one?
+Once again, here I am. Well, all right. Back now to Richard C. Hoagland and David John Oates. And gentlemen, I have a fax here from a ham in Richmond, Virginia, fellow ham who says, "Look, what was said was they handle Houston." Now, I don't know if that is in fact what was said or not, but we were wondering, and if that in fact what was said, it would be very meaningful. David, do you have that one?
 
 [01:02:05] David John Oates:  
 Ah, yes, I do. Here it is.
@@ -983,7 +983,7 @@ And I heard this reversal. The reversal itself doesn't make much sense to me, bu
 All right, let's hear it.
 
 [01:05:45] Kent (recording):  
-Yes, I did. Yes, I yes I did. And he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, " No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures.
+Yes, I did. Yes, I yes I did. And he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, "No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures.
 
 [01:06:04] David John Oates:  
 We don't need the American public looking at these pictures. And backwards, it's a very long reversal. They see it on you, being naughty when they grabbed her ship. An unusual reversal, but it's a pattern that got me going. The her ship, we've had her on the NASA reversals and ship as well. Art, I'm sorry, the reversal is art. They see it on you, being naughty when they grabbed her ship. Art, they see it on you, being naughty when they grabbed her ship. Wow, hear that?
@@ -1064,7 +1064,7 @@ Okay. Now there's two reversal here. The first one is not a. Once again, I didn'
 That's an American reference to a comedy show about home fix-it builders.
 
 [01:10:44] David John Oates:  
-Oh right, tools they use. Yeah. Okay. Doing starting with an S. Exactly. And then he says, " Your bell will see this," and it's the your bell that actually, and I'm sure that's direct reference to you because he does reference you forwards. It's the your bell that's got my questions raised. I'm not too sure exactly what he means by that, but here we go. Right. I guess you're about to see. I'm so he says, " So loving it, your bell will see this." Right. Speech. Alright, bring it. Reverse speech. Actually, let's just play the last half. That's probably a bit easier. Reverse speech.
+Oh right, tools they use. Yeah. Okay. Doing starting with an S. Exactly. And then he says, "Your bell will see this," and it's the your bell that actually, and I'm sure that's direct reference to you because he does reference you forwards. It's the your bell that's got my questions raised. I'm not too sure exactly what he means by that, but here we go. Right. I guess you're about to see. I'm so he says, "So loving it, your bell will see this." Right. Speech. Alright, bring it. Reverse speech. Actually, let's just play the last half. That's probably a bit easier. Reverse speech.
 
 [01:11:23] Richard C. Hoagland:  
 Okay.
@@ -1220,7 +1220,7 @@ Take care.
 There you have it, folks. There is the unraveling of Kent. When we come back, we're going to be in open lines throughout the remainder of this night. If you want to react to what you've heard, fine. If you want to react towards, oh, by the way, I do have something on Area 51. Reference an early caller show, and I'll get that on, and we'll talk about anything else you like. So that's it. You heard it here from the High Desert. This is Coast to Coast AM.
 
 [01:21:13] Art Bell:  
-Well, how about that? During the break, my phone rang. There was a message on my machine which said, " I think you know who this is," and then gave me a phone number. And yes, I thought I recognized that voice. And indeed, it is that man that we thought we knew as and here is that man we thought we knew as Kent. Kent, are you? I'll call you Kent for lack of a better name. Lack of a better name because I don't have one.
+Well, how about that? During the break, my phone rang. There was a message on my machine which said, "I think you know who this is," and then gave me a phone number. And yes, I thought I recognized that voice. And indeed, it is that man that we thought we knew as and here is that man we thought we knew as Kent. Kent, are you? I'll call you Kent for lack of a better name. Lack of a better name because I don't have one.
 
 [01:21:55] Kent:  
 Oh, that. Oh, I can't give it to you.

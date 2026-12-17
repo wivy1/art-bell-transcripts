@@ -29,7 +29,7 @@ Well, of course, we have to define the very best treatment available. If she fol
 Well, she had done that.
 
 [00:06:31] Wayne Green:  
-And number two is to give your body the nutrients that it needs, all of the missing minerals, and the you know lots of water, which most of us don't do, and that's water without fluoride and without chlorine and dioxin in it. And you know, we have mercury in our teeth, and we kind of say, " Well, you know, gee, everybody has that." Well, everybody's dying too.
+And number two is to give your body the nutrients that it needs, all of the missing minerals, and the you know lots of water, which most of us don't do, and that's water without fluoride and without chlorine and dioxin in it. And you know, we have mercury in our teeth, and we kind of say, "Well, you know, gee, everybody has that." Well, everybody's dying too.
 
 [00:07:02] Art Bell:  
 Well, yeah, we're all going to eventually die.
@@ -137,7 +137,7 @@ Well, I don't either. They have to have a lot of evidence before I say. Well, I 
 But here we're talking about a guy who says we never went to the moon. That's you. You say we never went to the moon, right?
 
 [00:11:56] Wayne Green:  
-I say that I've been convinced of that. Yes. Well, it started out with René's book, NASA Mooned America, and when that arrived, I said, " Oh boy, here's another kook," because I get a lot of you know really weird stuff coming into me, and I read it, and he made thirty really good solid points in there, and I said, " Golly, I think he must be right," and then I read Bill Kaysing's We Never Went to the Moon, and then I read. What was it?
+I say that I've been convinced of that. Yes. Well, it started out with René's book, NASA Mooned America, and when that arrived, I said, "Oh boy, here's another kook," because I get a lot of you know really weird stuff coming into me, and I read it, and he made thirty really good solid points in there, and I said, "Golly, I think he must be right," and then I read Bill Kaysing's We Never Went to the Moon, and then I read. What was it?
 
 [00:12:33] Art Bell:  
 Well,
@@ -197,7 +197,7 @@ Well, when the astronauts first went out into space, they remarked on how incred
 Right, they ought to be bright and steady without the atmospheric flicker.
 
 [00:15:00] Wayne Green:  
-Exactly. So none of these pictures show any. Now, if you put yourself in the place of NASA, if they show stars, there's going to be some astronomer somewhere that says, " Well, now let's see if those stars are in the right place for those people standing on the moon at that particular moment."
+Exactly. So none of these pictures show any. Now, if you put yourself in the place of NASA, if they show stars, there's going to be some astronomer somewhere that says, "Well, now let's see if those stars are in the right place for those people standing on the moon at that particular moment."
 
 [00:15:16] Art Bell:  
 Ah, I see. I was going to say, if you were going to fake somebody being on the moon, you'd put stars in there, right?
@@ -389,7 +389,7 @@ And according to René, he says these rocks, according to a number of experts th
 Right.
 
 [00:24:34] Wayne Green:  
-I got a letter from a ham who said, " Look, I was in Antarctica, and I picked up 800 pounds of rocks, and I put them in crates and shipped them to NASA."
+I got a letter from a ham who said, "Look, I was in Antarctica, and I picked up 800 pounds of rocks, and I put them in crates and shipped them to NASA."
 
 [00:24:47] Art Bell:  
 You Are you serious?
@@ -518,7 +518,7 @@ That is true. That really is true. And when you ask them in person about the moo
 Right. Yeah,
 
 [00:30:27] Art Bell:  
-I heard that. You heard it, and Ed Mitchell actually got to the point where he said he had an open mind with regard to the things that Richard said were on the moon. Now, that really blew me away because if you were there and you had looked all around the horizon and you had looked and you didn't see glass structures rising into the sky, there would be no doubt about it. You wouldn't end up saying, " Well, I'll keep an open mind on the subject." You'd say, " Hey, you're full of you know what." I was there, buddy, and there was no such thing.
+I heard that. You heard it, and Ed Mitchell actually got to the point where he said he had an open mind with regard to the things that Richard said were on the moon. Now, that really blew me away because if you were there and you had looked all around the horizon and you had looked and you didn't see glass structures rising into the sky, there would be no doubt about it. You wouldn't end up saying, "Well, I'll keep an open mind on the subject." You'd say, "Hey, you're full of you know what." I was there, buddy, and there was no such thing.
 
 [00:31:05] Wayne Green:  
 Sure,
@@ -566,7 +566,7 @@ Well, look here. I interview theoretical physicists, some of the best minds in A
 Yep,
 
 [00:33:00] Art Bell:  
-And they're telling me right now that they believe that time travel is indeed going to be possible. I mean, they're going from one day when they said impossible, not a chance. Today, you interview the brightest minds in America, and they're saying, " Oh yes, oh yes, there is going to be time travel."
+And they're telling me right now that they believe that time travel is indeed going to be possible. I mean, they're going from one day when they said impossible, not a chance. Today, you interview the brightest minds in America, and they're saying, "Oh yes, oh yes, there is going to be time travel."
 
 [00:33:20] Wayne Green:  
 Well, we have precognition.
@@ -641,7 +641,7 @@ And the spirit guides, Hilarion, Seth, and so forth.
 Yes,
 
 [00:36:09] Wayne Green:  
-Think are the spirits of the people that are contacting. Every major composer has said the music comes to me from somewhere, and you know John Philip Sousa said that every one of his marches came to him when he was kind of meditating, and all of a sudden it came to him completely written. And Mozart reported the same thing as did Beethoven and many other composers. Authors say, " Look, I sat down and the book wrote itself."
+Think are the spirits of the people that are contacting. Every major composer has said the music comes to me from somewhere, and you know John Philip Sousa said that every one of his marches came to him when he was kind of meditating, and all of a sudden it came to him completely written. And Mozart reported the same thing as did Beethoven and many other composers. Authors say, "Look, I sat down and the book wrote itself."
 
 [00:36:43] Art Bell:  
 I've said that myself.
@@ -965,7 +965,7 @@ And I'm publishing a journal on cold fusion.
 And yeah, very hardware oriented. Now, the Wayne Green I'm hearing tonight is a really different kind of Wayne Green. This is a almost metaphysical Wayne Green. When did all this begin integrating into your personality?
 
 [00:49:59] Wayne Green:  
-Oh golly, early on. I have always been interested in anomalies, and I say these are red flags saying, " Hey, there's something here you need to know about." And of course, the normal reaction for scientists is sweep an anomaly under the and say you know that's an anomaly and not have to think about it again.
+Oh golly, early on. I have always been interested in anomalies, and I say these are red flags saying, "Hey, there's something here you need to know about." And of course, the normal reaction for scientists is sweep an anomaly under the and say you know that's an anomaly and not have to think about it again.
 
 [00:50:22] Art Bell:  
 You, early on, you published a magazine all about ham radio, and I remember reading it. And then you were at the forefront of computers when computers came on the scene. Man, you were there right away.
@@ -974,7 +974,7 @@ You, early on, you published a magazine all about ham radio, and I remember read
 I started a magazine within five weeks.
 
 [00:50:37] Art Bell:  
-Well, actually, what you really did in the beginning, because I remember reading about it, you started writing and, in fact, getting ads and writing about computers in a ham magazine, which outraged a lot of hams. Oh sure, and they said, " What the hell is Green doing? This is supposed to be a ham magazine. It looks more like a computer magazine."
+Well, actually, what you really did in the beginning, because I remember reading about it, you started writing and, in fact, getting ads and writing about computers in a ham magazine, which outraged a lot of hams. Oh sure, and they said, "What the hell is Green doing? This is supposed to be a ham magazine. It looks more like a computer magazine."
 
 [00:50:59] Wayne Green:  
 Now, and then I started Byte Magazine.
@@ -1004,10 +1004,10 @@ I remember that.
 Right.
 
 [00:51:39] Art Bell:  
-I remember that. And frankly, I'm going to tell you, I felt that way at the time. I said, " What the hell is he doing?"
+I remember that. And frankly, I'm going to tell you, I felt that way at the time. I said, "What the hell is he doing?"
 
 [00:51:44] Wayne Green:  
-Then gradually I began to get letters saying, " Hey, boy, you're right. Hey, these are fabulous."
+Then gradually I began to get letters saying, "Hey, boy, you're right. Hey, these are fabulous."
 
 [00:51:49] Art Bell:  
 Yeah, well, I bet it was a while before those came in.
@@ -1443,7 +1443,7 @@ Well, of course, and with the brain, it is. We have not located any place in the
 All right, makes sense. Maybe, but I'm not. I'm not convinced there will not eventually be a sentience. Because I don't know what consciousness really is. We can say things like self awareness, but we don't know what adds up to self awareness, do we?
 
 [01:16:19] Wayne Green:  
-We don't really know. We don't know what consciousness is. We have just barely begun to investigate it, and regular, you know, I should say the regular scientists do everything they can to prevent that and not fund it. So and ridicule people that do that. So it's been a very difficult thing for. But as you learn more and more about what is known about consciousness, it is amazing. And of course, I've had experiences myself of telepathy and clairvoyance, and enough to convince me so that no skeptic can ever, you know, turn my belief in that. You know, when I had a problem with my first wife who wanted to commit suicide, my mother called up and said, " What's wrong? I know something's terribly wrong."
+We don't really know. We don't know what consciousness is. We have just barely begun to investigate it, and regular, you know, I should say the regular scientists do everything they can to prevent that and not fund it. So and ridicule people that do that. So it's been a very difficult thing for. But as you learn more and more about what is known about consciousness, it is amazing. And of course, I've had experiences myself of telepathy and clairvoyance, and enough to convince me so that no skeptic can ever, you know, turn my belief in that. You know, when I had a problem with my first wife who wanted to commit suicide, my mother called up and said, "What's wrong? I know something's terribly wrong."
 
 [01:17:13] Art Bell:  
 Oh, I hear a million stories like that, Wayne.
@@ -1470,7 +1470,7 @@ Hi. I've got two things for you on the Asian way of writing. When you come into 
 Well, I'm sure you've read a lot of the same manuals I have.
 
 [01:19:33] Wayne Green:  
-And in Osaka, they had a pizza restaurant with a big sign out front that said, " All the pies and flies you can eat."
+And in Osaka, they had a pizza restaurant with a big sign out front that said, "All the pies and flies you can eat."
 
 [01:19:44] Art Bell:  
 Yeah, when the Japanese and the Koreans try to write in English and the Chinese as well,
@@ -1506,7 +1506,7 @@ Why? Well, on account of I don't really have any interest in money, and I just l
 Well, I mean, you do write about how to make money.
 
 [01:21:03] Wayne Green:  
-Sure, and hundreds and hundreds of people have taken my advice, and they write back and say, " Wow, it works! It works!" Of course, it works.
+Sure, and hundreds and hundreds of people have taken my advice, and they write back and say, "Wow, it works! It works!" Of course, it works.
 
 [01:21:14] Art Bell:  
 I know. I've had the same reaction.
@@ -2189,7 +2189,7 @@ Okay, sir.
 So you can paraphrase it.
 
 [01:49:09] Caller 5 (John):  
-Well, Jesus said something like, " Some folks have their eyes on the stars, but they fail to see the signs of the times."
+Well, Jesus said something like, "Some folks have their eyes on the stars, but they fail to see the signs of the times."
 
 [01:49:17] Art Bell:  
 Yes, sir.
@@ -2348,7 +2348,7 @@ Right. This is the same thing that I'm hammering home in my journal, in my edito
 Yeah. Oh, yeah.
 
 [01:55:29] Wayne Green:  
-And so we're inventing the heck out of things and coming up with patent after patent of things that are working, and we don't have a marketing agent in there saying, " Okay, here's how we put that on the market."
+And so we're inventing the heck out of things and coming up with patent after patent of things that are working, and we don't have a marketing agent in there saying, "Okay, here's how we put that on the market."
 
 [01:55:41] Art Bell:  
 All right, but here's a challenge for you now. The Japanese are damn good at doing what we don't do-marketing. They're good at that. The Japanese took their best shot at cold fusion and came up empty. Went belly bust on the project.
@@ -2366,13 +2366,13 @@ Other investors, you know, other people that had money and other things had the 
 So you're essentially saying they were bought off or shut up, right?
 
 [01:56:23] Wayne Green:  
-And we've seen this a number of times. There's a fellow that's invented a way to improve plant growth by about five to seven times, and Citgo looked into it and said, " Gee, this is great." But then they had some of their customers were selling pesticides, and they say, " Well, gee, once you do this, you don't need pesticides anymore." So they dropped the whole thing.
+And we've seen this a number of times. There's a fellow that's invented a way to improve plant growth by about five to seven times, and Citgo looked into it and said, "Gee, this is great." But then they had some of their customers were selling pesticides, and they say, "Well, gee, once you do this, you don't need pesticides anymore." So they dropped the whole thing.
 
 [01:56:49] Art Bell:  
 See, that's the kind of thing that's liable to bring me to tears. Again, everything,
 
 [01:56:55] Wayne Green:  
-Money, talks. It talks in Congress. It talks in science. It talks in research. The researchers in the cold fusion field, for the almost without exception, are not funded by any of the normal funding. You know, not by the government. Certainly, the government has set down a rule saying, " Look, if you're going to do, if anybody in your place is going to do any cold fusion research, you get no more money from us for anything." And this has stopped all the universities.
+Money, talks. It talks in Congress. It talks in science. It talks in research. The researchers in the cold fusion field, for the almost without exception, are not funded by any of the normal funding. You know, not by the government. Certainly, the government has set down a rule saying, "Look, if you're going to do, if anybody in your place is going to do any cold fusion research, you get no more money from us for anything." And this has stopped all the universities.
 
 [01:57:33] Art Bell:  
 All right. I have to go to the top of the hour here, Wayne. You good to go for an hour here?
@@ -2423,7 +2423,7 @@ I know, I know. When I heard, when I saw the picture of The Sting, I heard Scott
 Yeah.
 
 [01:59:29] Wayne Green:  
-I said, " Wow."
+I said, "Wow."
 
 [01:59:30] Art Bell:  
 Yeah.
@@ -2435,7 +2435,7 @@ Where have I been? How did I miss that? And I bought every LP I could find about
 Yes.
 
 [01:59:39] Wayne Green:  
-And the more I played them, the more I said, " These guys aren't getting it. They don't get it. Don't gun it." And one day, I was down in New Orleans, and I'm coming back from a riverboat jazz concert, and about midnight, and I walk by this little bar. Sherry and I walk by this little dingy bar, there was piano music coming out. It was Scott Joplin, and I listened for a minute and I said, " Wow, we've got to go in." And we went in, and there was a youngster there called Scott Kirby, and he was playing Scott Joplin the way I heard it in my mind. So immediately brought him to New Hampshire, and we and I built a recording studio, the latest state-of-the-art recording studio, and recorded the entire Scott Joplin and put it out on four CDs in a set. And that has changed ragtime. At that when I first started, there was one ragtime festival in the country down in Missouri, in Sedalia, and now there are dozens of them, and they're over in Europe. And Scott Kirby is the star in all of these, and he has changed the way ragtime music is played because they're all of the big performers now are playing it the way Scott Kirby was playing it. But that was-I just fell in love immediately when I heard that.
+And the more I played them, the more I said, "These guys aren't getting it. They don't get it. Don't gun it." And one day, I was down in New Orleans, and I'm coming back from a riverboat jazz concert, and about midnight, and I walk by this little bar. Sherry and I walk by this little dingy bar, there was piano music coming out. It was Scott Joplin, and I listened for a minute and I said, "Wow, we've got to go in." And we went in, and there was a youngster there called Scott Kirby, and he was playing Scott Joplin the way I heard it in my mind. So immediately brought him to New Hampshire, and we and I built a recording studio, the latest state-of-the-art recording studio, and recorded the entire Scott Joplin and put it out on four CDs in a set. And that has changed ragtime. At that when I first started, there was one ragtime festival in the country down in Missouri, in Sedalia, and now there are dozens of them, and they're over in Europe. And Scott Kirby is the star in all of these, and he has changed the way ragtime music is played because they're all of the big performers now are playing it the way Scott Kirby was playing it. But that was-I just fell in love immediately when I heard that.
 
 [02:01:13] Art Bell:  
 That is what you do; you fall in love. Now, what is it, do you suppose, in our brains that causes that to occur? I'm probably asking an impossible question, but you're Wayne Green, so what the hell?
@@ -2582,13 +2582,13 @@ And one of the things I really always felt about Paul McCartney was he wrote ver
 Oh, do I agree? Oh, sure.
 
 [02:05:42] Caller 7:  
-Songs like " Let It Be," he would say to like his partner John Lennon that he did not even know what he was writing about.
+Songs like "Let It Be," he would say to like his partner John Lennon that he did not even know what he was writing about.
 
 [02:05:47] Wayne Green:  
 Yep.
 
 [02:05:48] Caller 7:  
-And then Lennon would say, " No, you know, I know exactly what you're writing about," or like, " Hey Jude," things like that. He'd be writing very godly type songs.
+And then Lennon would say, "No, you know, I know exactly what you're writing about," or like, "Hey Jude," things like that. He'd be writing very godly type songs.
 
 [02:05:56] Wayne Green:  
 Right.
@@ -2717,7 +2717,7 @@ All right, stand by. I'll hold you right there, and Wayne will be right back. An
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:14:54] Art Bell:  
-You know it is kind of ironic, and maybe a little embarrassing. That I had, I couldn't remember who I was quoting when I talked about the entity or that was which was before time blowing itself up. I just got a fax that said, " Art, you know, you just quoted Courtney Brown from one of his remote viewing sessions with Ed Dames as a guide. It was in his book, great book. Too bad about him. I think he was politically assassinated." Chris in Beaverton, Oregon. Well, Chris, it's still just as good a quote. And what I would say regarding the political assassination part is no, Chris, it was political suicide, actually, political suicide. Anyway, whoever said it, and it was Courtney. It was good. And then one more little item here, Art. I'll send you a free energy toy. You can consider this a contract. If you do not have a free energy device in hand in one month, I'll send you a $100 bill in its place. To be perfectly explicit, this device will sit on your desk and perform work without any mechanical, electrical, or chemical connections. It will have no batteries, no gears or levers. It will need no winding up or shocking or effort on your part to work. It will have observable continuous movement to give evidence of energy being expended. The shelf life will be 100 years plus. Okay. All right. Back now to Wayne Green in New Hampshire, the Live Free or Die state. How come you're not dead yet?
+You know it is kind of ironic, and maybe a little embarrassing. That I had, I couldn't remember who I was quoting when I talked about the entity or that was which was before time blowing itself up. I just got a fax that said, "Art, you know, you just quoted Courtney Brown from one of his remote viewing sessions with Ed Dames as a guide. It was in his book, great book. Too bad about him. I think he was politically assassinated." Chris in Beaverton, Oregon. Well, Chris, it's still just as good a quote. And what I would say regarding the political assassination part is no, Chris, it was political suicide, actually, political suicide. Anyway, whoever said it, and it was Courtney. It was good. And then one more little item here, Art. I'll send you a free energy toy. You can consider this a contract. If you do not have a free energy device in hand in one month, I'll send you a $100 bill in its place. To be perfectly explicit, this device will sit on your desk and perform work without any mechanical, electrical, or chemical connections. It will have no batteries, no gears or levers. It will need no winding up or shocking or effort on your part to work. It will have observable continuous movement to give evidence of energy being expended. The shelf life will be 100 years plus. Okay. All right. Back now to Wayne Green in New Hampshire, the Live Free or Die state. How come you're not dead yet?
 
 [02:16:48] Wayne Green:  
 Just obstinate. By the way, on that gadget that the fellow promised.
@@ -3071,7 +3071,7 @@ I think so.
 I appreciate your call, sir. That's giving you a little olive branch there, Wayne.
 
 [02:33:19] Wayne Green:  
-It seems impossible. John, thanks a lot for the idea on the magazine. If we have any entrepreneurs, that's a good hint for them. I have a number of magazines that people should be publishing, and I've written about them in my editorials and say, " Look, come on, fellas, get on the stick. These magazines are needed badly, and they'll make all kinds of money."
+It seems impossible. John, thanks a lot for the idea on the magazine. If we have any entrepreneurs, that's a good hint for them. I have a number of magazines that people should be publishing, and I've written about them in my editorials and say, "Look, come on, fellas, get on the stick. These magazines are needed badly, and they'll make all kinds of money."
 
 [02:33:41] Art Bell:  
 Well, there you are. Look, Wayne has a list he will send you of books that you're out of your mind, crazy if you don't read. That's five bucks. Or he's got a list of Wayne Green stuff that he'll send you for free if you send at least a number ten legal size envelope with a stamp on it, and he'll send it to you for free. And you would send it to Wayne Green. Hancock, H A N C O C K, Hancock, New Hampshire, zip code 03449. Is that right, Wayne?

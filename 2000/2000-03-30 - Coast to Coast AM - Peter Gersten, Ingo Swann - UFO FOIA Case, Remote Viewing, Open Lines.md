@@ -614,7 +614,7 @@ Was he connected with the government?
 Well, Stanford Research Institute is was at that time called the nation's second largest think tank, and the scientists there actually SRI itself didn't really fund much research, but it invited top notch researchers in, and gave them rooms and typewriters to work with and things like that. But they had to go out and get their own money and their own projects. So Puthoff was trying to get people interested in the properties of minds to develop it beyond static potentials and so forth and so on. And so he's the one who had the contacts in Washington and things, and eventually attracted attention to remote viewing.
 
 [00:48:44] Art Bell:  
-So somebody finally came and knocked on the door from the government and said, " This is interesting. We'd like to explore the possibilities of some sort of program for intelligence gathering purposes, something like that."
+So somebody finally came and knocked on the door from the government and said, "This is interesting. We'd like to explore the possibilities of some sort of program for intelligence gathering purposes, something like that."
 
 [00:48:59] Ingo Swann:  
 Well, it's a bit more complicated than that. People forget now that back then there was a cold war going on, and these guys that came knocking at the door had, much to their embarrassment, found out that the Soviet Union was conducting research in these areas, which took everybody by surprise because you have to remember back in 1972 that the conventional scientific systems of the world did not believe in this, and so this was a big shock. So they were actually jumping around trying to find somebody who could educate them on these matters.
@@ -689,7 +689,7 @@ Well, I didn't mean to stop it. It just stopped. It just was somehow these-if yo
 Yes. Yes.
 
 [00:53:23] Ingo Swann:  
-And it stopped. It went up. It broke its sine wave and it wandered around for a while, and you could see nine faces turn pale right around me, you know. And one guy who I think was a doctoral student turned around and started to rush out of the room and bumped into a post and nearly knocked himself out. And so I was sitting there, and you know, I said, " Well, what happened? What happened?" I didn't even know what happened at that time, you know. But then they said, " Oh, can you do this again?" I said, " Well, I don't know what I did in the first place." So anyhow, I continued drawing, and then it did it again. It stopped again, but not as dramatically as the first time. And that impressed everybody right across the nation, because if the mind can do that to a quark detector, hypothetically speaking, it could also do it to a missile or an atomic bomb. And so this immediately, within one week, Puthoff had plane loads of people coming out to talk to him.
+And it stopped. It went up. It broke its sine wave and it wandered around for a while, and you could see nine faces turn pale right around me, you know. And one guy who I think was a doctoral student turned around and started to rush out of the room and bumped into a post and nearly knocked himself out. And so I was sitting there, and you know, I said, "Well, what happened? What happened?" I didn't even know what happened at that time, you know. But then they said, "Oh, can you do this again?" I said, "Well, I don't know what I did in the first place." So anyhow, I continued drawing, and then it did it again. It stopped again, but not as dramatically as the first time. And that impressed everybody right across the nation, because if the mind can do that to a quark detector, hypothetically speaking, it could also do it to a missile or an atomic bomb. And so this immediately, within one week, Puthoff had plane loads of people coming out to talk to him.
 
 [00:54:26] Art Bell:  
 Oh my!
@@ -989,7 +989,7 @@ The man said to be the man with the greatest natural ability in the areas we've 
 Oh yeah.
 
 [01:19:34] Art Bell:  
-He called during the break, and he said, " Why don't you ask?" I don't want to take credit for his question. He said, " Art, why don't you ask Ingo, if such a program, in his opinion, could be going on without him?"
+He called during the break, and he said, "Why don't you ask?" I don't want to take credit for his question. He said, "Art, why don't you ask Ingo, if such a program, in his opinion, could be going on without him?"
 
 [01:19:47] Ingo Swann:  
 Oh yes, absolutely. They don't want me around anymore.
@@ -1040,7 +1040,7 @@ Over this issue, and I said, you know, I'd really rather go back to New York and
 Well, I once got fired by a boss six times. So there you are. Ideas of your own, in other words, avenues of research that you wanted to pursue that they were not interested in. I would take it to mean that.
 
 [01:22:01] Ingo Swann:  
-Well, they had it had to be one. You see, in the early seventies, the only frames of reference that most people had for these kind of things were drawn from science fiction. I mean, nobody sat around and read boring parapsychology periodicals and things like that. So, they had these science fiction ideas, and that's what they were thinking. They were working with, and I said, " Well, we have to change that right away." In fact, I once gave a presentation in a place I don't even think I should mention here, and say you can't get anywhere if you're going to be think of this in terms of science fiction. You have to think of it in terms of real phenomena, and real phenomena are acting differently from what how these things are presented in science fiction. So.
+Well, they had it had to be one. You see, in the early seventies, the only frames of reference that most people had for these kind of things were drawn from science fiction. I mean, nobody sat around and read boring parapsychology periodicals and things like that. So, they had these science fiction ideas, and that's what they were thinking. They were working with, and I said, "Well, we have to change that right away." In fact, I once gave a presentation in a place I don't even think I should mention here, and say you can't get anywhere if you're going to be think of this in terms of science fiction. You have to think of it in terms of real phenomena, and real phenomena are acting differently from what how these things are presented in science fiction. So.
 
 [01:22:49] Art Bell:  
 Did you scare the people you worked for?
@@ -1052,7 +1052,7 @@ Sure. I mean, I didn't set about to do that, but you know, for instance, all thr
 Could you?
 
 [01:23:12] Ingo Swann:  
-Well, sometimes. And I said, " Well, you know, what can I do about this?" So I had to eat lunch alone. You know, I had to go to this little cheapo cafeteria while they sat in the dining room over there and talked about me.
+Well, sometimes. And I said, "Well, you know, what can I do about this?" So I had to eat lunch alone. You know, I had to go to this little cheapo cafeteria while they sat in the dining room over there and talked about me.
 
 [01:23:29] Art Bell:  
 Well, that's going to engender some resentment right there.
@@ -1151,7 +1151,7 @@ So then, we should imagine it's certainly possible they have something going, an
 That's right.
 
 [01:28:51] Art Bell:  
-Absolutely. Now, now, why won't any of the other remote viewers say that? I mean, inevitably, almost to the one, they say, " Oh no, there's no program going on now. Politics killed it. It was an embarrassment. All the rest of it. It's dead. I guarantee you, there's nothing going on now." That's what they say. Do they lack imagination?
+Absolutely. Now, now, why won't any of the other remote viewers say that? I mean, inevitably, almost to the one, they say, "Oh no, there's no program going on now. Politics killed it. It was an embarrassment. All the rest of it. It's dead. I guarantee you, there's nothing going on now." That's what they say. Do they lack imagination?
 
 [01:29:14] Ingo Swann:  
 Well, as you know, I don't like to talk about other people.
@@ -1205,7 +1205,7 @@ Oh, sure.
 That's it's not the same today, but back then it was. That was it. And in fact, the greatest worry of the executives that took the decision to support our program was how they could cover their asses against this accusation of dealing in irrationality. So we had to produce the evidence that it worked right from the start, and it was only that evidence that can explain the long investment of the various agencies that kicked in money for it.
 
 [01:32:56] Art Bell:  
-What do you think explains the sudden Nightline program and the revelation of the whole program to begin with. In other words, was this about to leak out anyway? Was there some threat that was looming that caused them to come forward and say, " Guess what we've been doing," and now we're not doing it? What brought that on?
+What do you think explains the sudden Nightline program and the revelation of the whole program to begin with. In other words, was this about to leak out anyway? Was there some threat that was looming that caused them to come forward and say, "Guess what we've been doing," and now we're not doing it? What brought that on?
 
 [01:33:18] Ingo Swann:  
 The CIA has only volunteered to go public on something three times in their history, and the discrediting of remote viewing was one time, and it was completely unexpected at that time.
@@ -1310,13 +1310,13 @@ Indeed it can. And it was a good way to show how the entire field of energetics 
 All right, then give us just a sort of a 101 on human ET contact. Is it extensive? Has it been going on a long time? Are there a lot of bases? People have a lot of questions about this, Ingo.
 
 [01:40:39] Ingo Swann:  
-Yes, I know they do. The only thing I can do is, many years ago when I was working at the United Nations, I came across a book called " Spacemen in the Ancient East."
+Yes, I know they do. The only thing I can do is, many years ago when I was working at the United Nations, I came across a book called "Spacemen in the Ancient East."
 
 [01:40:56] Art Bell:  
 Uh huh.
 
 [01:40:57] Ingo Swann:  
-And I wrote to the author, who's I'm sure deceased by now, and carried on a correspondence with him. You know, and he had tracked the historical story of ET's coming to Earth, and then he wrote a book called *Ancient Astronauts in the West*, *Ancient Astronauts in Israel*, and oh, it just went on and on and on. And I said, Good heavens, you know. And the thing about this book is that he, this guy learned nine languages in order to read original texts and things like that. And he gave the references. So I checked out some of the references, and they were there, you know. So this is a well-researched document. He couldn't get his books published in the United States. He got to be quite famous in England and in Europe, and especially in Italy for some reason. But there was one version of *Spacemen in the Ancient East* published here in the United States, and then after that, no publisher would take his books on, and he wrote about ten of them. So, you know, I said, " Well, why is it that these books won't get published in America?" And at the bottom line, they're just too revealing, right? I mean, you know, they say the right things, they do the right history, they documented and everything like that. So I said, " Well, there's some kind of cover-up going on here," you know. I mean, powerful people do have control of book publishers, and so that started me off in the '60s on this kind of interest, and that was before I started doing experiments in laboratories on ESP and PK and things like.
+And I wrote to the author, who's I'm sure deceased by now, and carried on a correspondence with him. You know, and he had tracked the historical story of ET's coming to Earth, and then he wrote a book called *Ancient Astronauts in the West*, *Ancient Astronauts in Israel*, and oh, it just went on and on and on. And I said, Good heavens, you know. And the thing about this book is that he, this guy learned nine languages in order to read original texts and things like that. And he gave the references. So I checked out some of the references, and they were there, you know. So this is a well-researched document. He couldn't get his books published in the United States. He got to be quite famous in England and in Europe, and especially in Italy for some reason. But there was one version of *Spacemen in the Ancient East* published here in the United States, and then after that, no publisher would take his books on, and he wrote about ten of them. So, you know, I said, "Well, why is it that these books won't get published in America?" And at the bottom line, they're just too revealing, right? I mean, you know, they say the right things, they do the right history, they documented and everything like that. So I said, "Well, there's some kind of cover-up going on here," you know. I mean, powerful people do have control of book publishers, and so that started me off in the '60s on this kind of interest, and that was before I started doing experiments in laboratories on ESP and PK and things like.
 
 [01:42:49] Art Bell:  
 First-hand knowledge in this area, Ingo?
@@ -1334,7 +1334,7 @@ This is the home of strange.
 Yeah.
 
 [01:43:02] Ingo Swann:  
-Well, in 1975, I got it. Found myself invited into a very strange, remote viewing thing, and that's the whole story of that. Is the first part of my book, Penetration. And it turned out that I mean this was really, really strange, the way it went about and things. But it turned out that the guy involved was very obviously part of a larger system having deep concern in extraterrestrial matters. He wanted me to remote view certain locations on the moon, of all things. So I did that, and then he kept asking while we were doing this. It took about three days in an underground installation somewhere. It took about three days, and he kept introducing the topic of telepathy as a oh by the way type of thing. And so finally, I, you know, I can be really naive sometimes, and it took me about 48 hours to say this guy's not interested in remote viewing. He already knows what's on the moon. He's interested in the telepathic thing, you know. And so I said, " Come on, you guys have a problem, a telepathic problem with ETs, don't you?" And of course, I blew the cool of everybody. And I had promised not to talk about this for ten years.
+Well, in 1975, I got it. Found myself invited into a very strange, remote viewing thing, and that's the whole story of that. Is the first part of my book, Penetration. And it turned out that I mean this was really, really strange, the way it went about and things. But it turned out that the guy involved was very obviously part of a larger system having deep concern in extraterrestrial matters. He wanted me to remote view certain locations on the moon, of all things. So I did that, and then he kept asking while we were doing this. It took about three days in an underground installation somewhere. It took about three days, and he kept introducing the topic of telepathy as a oh by the way type of thing. And so finally, I, you know, I can be really naive sometimes, and it took me about 48 hours to say this guy's not interested in remote viewing. He already knows what's on the moon. He's interested in the telepathic thing, you know. And so I said, "Come on, you guys have a problem, a telepathic problem with ETs, don't you?" And of course, I blew the cool of everybody. And I had promised not to talk about this for ten years.
 
 [01:44:34] Art Bell:  
 For ten years,
@@ -1373,7 +1373,7 @@ Nor have we gone anywhere else with men.
 That's right.
 
 [01:45:33] Art Bell:  
-And a lot of people have been really curious about that, and I know they talk about money, and they talk about a lot of other things, and I've interviewed a lot of astronauts, Ingo, and when you ask them about their time on the moon, walking on the moon. They give you really strange answers. Like you know, they'll say, " Well, you know, it's funny, but when I think about it, the entire experience was surreal." And we've asked specific questions about like, did you see this or did you see that? And there's sort of a stutter, stop, hesitation, and they'll say, " No, but it could have been there, and I could have not seen it. I was in such a-"
+And a lot of people have been really curious about that, and I know they talk about money, and they talk about a lot of other things, and I've interviewed a lot of astronauts, Ingo, and when you ask them about their time on the moon, walking on the moon. They give you really strange answers. Like you know, they'll say, "Well, you know, it's funny, but when I think about it, the entire experience was surreal." And we've asked specific questions about like, did you see this or did you see that? And there's sort of a stutter, stop, hesitation, and they'll say, "No, but it could have been there, and I could have not seen it. I was in such a-"
 
 [01:46:18] Ingo Swann:  
 Did they go that far?
@@ -1550,7 +1550,7 @@ Did you follow that?
 Sure.
 
 [02:00:56] Ingo Swann:  
-So I had done a series of those and got tired of doing them, and so they got Hella Hammid and a couple other people to try this, and Hella was very good at this. You know, she was really terrific, but she was also a stubborn person. And one day they came in, and she was. I know she told me that she didn't want to do the experiment because she had an appointment having to do with getting a show of her photography at Stanford University. So I says, Well, I don't know what to do about it. It's up to you. So I left him alone, and pretty soon Puthoff and Targ came running into my office and said, " Hella says she already knows what the site's going to be. What are we supposed to do?" And I said, " Well, have her tell you what the site is, you know." So Hella did that, and then took off for her appointment. So then Puthoff and Targ had to go get in their car, and they drove two miles, and then they opened up the envelope and went to the site. And it was the matching of Hella's description and her drawing with the site was simply incontrovertible. So she had viewed some site that had not yet been selected as a site. Well, that's soundproof. Where we got the idea that remote viewing experiments could be front timed to go somewhere in the near future or back timed to go into the past.
+So I had done a series of those and got tired of doing them, and so they got Hella Hammid and a couple other people to try this, and Hella was very good at this. You know, she was really terrific, but she was also a stubborn person. And one day they came in, and she was. I know she told me that she didn't want to do the experiment because she had an appointment having to do with getting a show of her photography at Stanford University. So I says, Well, I don't know what to do about it. It's up to you. So I left him alone, and pretty soon Puthoff and Targ came running into my office and said, "Hella says she already knows what the site's going to be. What are we supposed to do?" And I said, "Well, have her tell you what the site is, you know." So Hella did that, and then took off for her appointment. So then Puthoff and Targ had to go get in their car, and they drove two miles, and then they opened up the envelope and went to the site. And it was the matching of Hella's description and her drawing with the site was simply incontrovertible. So she had viewed some site that had not yet been selected as a site. Well, that's soundproof. Where we got the idea that remote viewing experiments could be front timed to go somewhere in the near future or back timed to go into the past.
 
 [02:02:30] Art Bell:  
 Well, now wait a minute. There's one other possibility, of course, and that is that it was telepathy.
@@ -1700,7 +1700,7 @@ Well, I mean, if they can harness you to use for their purposes, then I guess yo
 That's what I mean. You're not harnessed now, so
 
 [02:12:43] Ingo Swann:  
-In terms of other people, there was a very famous psychic. I guess we should call him that in Poland at the turn of the century, named Ossowiecki, and he just outdid me in every direction, you know. And when the Germans at that time became aware of him, and they said, " You have to come and work with us," that he wouldn't do it, and so he didn't have too much more time to spend among us. So I mean, there's historical precedent for what I'm saying. I'm not just saying.
+In terms of other people, there was a very famous psychic. I guess we should call him that in Poland at the turn of the century, named Ossowiecki, and he just outdid me in every direction, you know. And when the Germans at that time became aware of him, and they said, "You have to come and work with us," that he wouldn't do it, and so he didn't have too much more time to spend among us. So I mean, there's historical precedent for what I'm saying. I'm not just saying.
 
 [02:13:17] Art Bell:  
 You're saying he was killed.
@@ -1850,7 +1850,7 @@ It can be almost complete. You know, early in my career, I worked with the New Y
 Yes.
 
 [02:27:16] Ingo Swann:  
-And when you came across victims that had their throat slit and their hands cut off and things like this, you know, I mean, remember you can view it if you can main remain objective for these things. You know, like you can sort of detach, but if you start experiencing what the victims went through, then your whole system thinks that's what's happening to you. And so after two years, I said, "Hey guys, I can't do this anymore. You have to use these." There were at that time there were three female psychics in New Jersey who could tolerate this, and I said, " You have to use them. I can't do this anymore. I'm not built that way." And even though I had a background in biology, you know, I used to draw autopsies at the Salt Lake City General Hospital while they were being done and things. But there you remained objective, you know, you didn't sense the sensations and so forth and so on. So no, this was this East German thing was just awful, because actually it was the first time I'd ever seen anything like that, you know, and the extent of it and the smells in these underground chambers were not to be believed.
+And when you came across victims that had their throat slit and their hands cut off and things like this, you know, I mean, remember you can view it if you can main remain objective for these things. You know, like you can sort of detach, but if you start experiencing what the victims went through, then your whole system thinks that's what's happening to you. And so after two years, I said, "Hey guys, I can't do this anymore. You have to use these." There were at that time there were three female psychics in New Jersey who could tolerate this, and I said, "You have to use them. I can't do this anymore. I'm not built that way." And even though I had a background in biology, you know, I used to draw autopsies at the Salt Lake City General Hospital while they were being done and things. But there you remained objective, you know, you didn't sense the sensations and so forth and so on. So no, this was this East German thing was just awful, because actually it was the first time I'd ever seen anything like that, you know, and the extent of it and the smells in these underground chambers were not to be believed.
 
 [02:28:28] Art Bell:  
 All of that came through.
@@ -1859,7 +1859,7 @@ All of that came through.
 All of that came through. It was just terrible.
 
 [02:28:32] Art Bell:  
-Ingo, I'm looking at my own website right now, and I know you say you've only got two books, but " Penetration" is the first one listed. " Penetration: The Question of Extraterrestrial and Human Telepathy," but it's followed by " The Great Apparitions of Mary."
+Ingo, I'm looking at my own website right now, and I know you say you've only got two books, but " Penetration" is the first one listed. "Penetration: The Question of Extraterrestrial and Human Telepathy," but it's followed by " The Great Apparitions of Mary."
 
 [02:28:49] Ingo Swann:  
 Yes, that's still in print, but I didn't publish that myself.
@@ -1940,7 +1940,7 @@ Yeah, I did the introduction to that.
 I'm very interested in the apparitions of Mary. What work did you do on that, and what can you tell us about that?
 
 [02:30:14] Ingo Swann:  
-Well, early on at SRI, part of our mandate was to assess this whole general field of everything, you know. And I got it. I said, well, you know, the apparitions of Mary are paranormal. We were supposed to assess the paranormal, okay? And the client wasn't interested in that, but I got interested in it, and I started accumulating information about these things. And these are tremendous stories. And actually, it took a long time to sell that book or this version of it because publishers said, " Well, nobody's really interested in those things." But these are tremendous stories. So I wrote it from the societal historical point of view, and just sort of reported what I could find went on at these times. And these are some of them. I mean, these are really amazing events. So that's what that book's about.
+Well, early on at SRI, part of our mandate was to assess this whole general field of everything, you know. And I got it. I said, well, you know, the apparitions of Mary are paranormal. We were supposed to assess the paranormal, okay? And the client wasn't interested in that, but I got interested in it, and I started accumulating information about these things. And these are tremendous stories. And actually, it took a long time to sell that book or this version of it because publishers said, "Well, nobody's really interested in those things." But these are tremendous stories. So I wrote it from the societal historical point of view, and just sort of reported what I could find went on at these times. And these are some of them. I mean, these are really amazing events. So that's what that book's about.
 
 [02:31:13] Art Bell:  
 Were they real events?
@@ -1991,7 +1991,7 @@ Are you really?
 I'll come out where you are and watch the sand move around. You know, I was born in Telluride, Colorado, so I appreciate natural beauty really much.
 
 [02:33:56] Art Bell:  
-And a lot of people look at the desert and they go, " Oh my God, a wasteland!" But it's not.
+And a lot of people look at the desert and they go, "Oh my God, a wasteland!" But it's not.
 
 [02:34:03] Ingo Swann:  
 The desert's fabulous.
@@ -2183,7 +2183,7 @@ Why not somebody who wants to finally get something off their chest?
 Or new information.
 
 [02:43:17] Art Bell:  
-Uh huh. Well, I'll tell you what I tell everybody about the JFK thing, and that is, I don't talk about it, because there is no way, absolutely no way, to know the truth, even if you heard it. There are so many assassination theories and thoughts and imaginations and supposed facts that, frankly, if I open a line, somebody came out and said, " Well, I was the guy or the gal in the grassy knoll," or you know, Oswald did it by himself. I know that to be true. There would simply be agreement and disagreement out there. We would get absolutely nowhere. There is so much on that situation that you would never know the truth if you heard it. That's why I don't do it. Wildcard line, you're on the air. Hi.
+Uh huh. Well, I'll tell you what I tell everybody about the JFK thing, and that is, I don't talk about it, because there is no way, absolutely no way, to know the truth, even if you heard it. There are so many assassination theories and thoughts and imaginations and supposed facts that, frankly, if I open a line, somebody came out and said, "Well, I was the guy or the gal in the grassy knoll," or you know, Oswald did it by himself. I know that to be true. There would simply be agreement and disagreement out there. We would get absolutely nowhere. There is so much on that situation that you would never know the truth if you heard it. That's why I don't do it. Wildcard line, you're on the air. Hi.
 
 [02:44:17] Caller 2 (Tim):  
 Hey, good morning, Art.
@@ -2234,7 +2234,7 @@ Maybe you're having Ed Dames tomorrow night.
 That's right. Technically tonight.
 
 [02:45:40] Caller 2 (Tim):  
-We should. I hope the cattle mutilations all. This last case is just. We've had a bunch up here in Canada. Actually, I was at one back in 1979 before we really knew what was going on, and it was just a strange looking thing. I went out with the Mounties. I was with military police, and it happened just off a base. And the Mounties, being good friends with us, said, " Hey Tim, you want to come out and have a look at this? This is really weird." Had a look, and very strange. But not knowing all the background that we have today, it's just like you know, when is this stuff going to stop, or when will someone be caught and convicted?
+We should. I hope the cattle mutilations all. This last case is just. We've had a bunch up here in Canada. Actually, I was at one back in 1979 before we really knew what was going on, and it was just a strange looking thing. I went out with the Mounties. I was with military police, and it happened just off a base. And the Mounties, being good friends with us, said, "Hey Tim, you want to come out and have a look at this? This is really weird." Had a look, and very strange. But not knowing all the background that we have today, it's just like you know, when is this stuff going to stop, or when will someone be caught and convicted?
 
 [02:46:13] Art Bell:  
 Well, that's one of the better points I thought that was brought up last night. That nobody ever has been caught and convicted. Nobody ever, never. And moreover, let's consider the nature of these things. These animals, perfectly skinned with no blood.
@@ -2255,7 +2255,7 @@ No, I'm not done. No blood immediately around her. Very little of it compared to
 That is very scary. And there's one other factor here that you know about when it comes to police work and about convictions and getting arrests and the information stream you get. You know, nine times out of ten, people convict themselves by what they say or whether they give a statement or there's an informant. There's nothing to do with informants in this. There's no information coming from second or third parties, tips. This is a cold avenue. It's going down a dead end. And why is that? Because there's something that we don't know about that's happening here. And this is really big news.
 
 [02:47:29] Art Bell:  
-I'm with you. I agree completely. That's why we have concentrated on what's going on in Oregon. It's really big news. It has to be really big news when you consider what's been going on. There is no reasonable logical explanation. And occasionally I get faxes from people say, " Oh, it's the Satan worshippers out there doing their thing." Yeah, right. Sure. With all of the perfect surgical cuts, with a lack of blood, with a lack of any, you know, footprints nearby, or any other forensic evidence indicating humans had something to do with it, and quite to the contrary. And oh, by the way, how do you get a cow in a tree? No, it's pretty interesting stuff. East of the Rockies, you're on the air. Hi.
+I'm with you. I agree completely. That's why we have concentrated on what's going on in Oregon. It's really big news. It has to be really big news when you consider what's been going on. There is no reasonable logical explanation. And occasionally I get faxes from people say, "Oh, it's the Satan worshippers out there doing their thing." Yeah, right. Sure. With all of the perfect surgical cuts, with a lack of blood, with a lack of any, you know, footprints nearby, or any other forensic evidence indicating humans had something to do with it, and quite to the contrary. And oh, by the way, how do you get a cow in a tree? No, it's pretty interesting stuff. East of the Rockies, you're on the air. Hi.
 
 [02:48:24] Caller 3 (Scott):  
 Hi. Hi, Art. How's it going?
@@ -2828,7 +2828,7 @@ Yeah.
 So and you used to sleep outside?
 
 [03:09:03] Caller 9:  
-Well, just in his house. His sister wouldn't let anyone in the house at nighttime. She's, I, that she's another subject. Anyway, I think she saw something that she couldn't deal with, and she's just been nutty ever since. Anyway, but this one night, I'm standing out by my car, and she's yelling, " Get out! Get out of the house!" And this light came shooting through the top of the house, and it was really intimidating. I stood there frozen for about eight hours, all night long, unable to move. So I was so scared, and so I went home. I'd had enough of that since that experience.
+Well, just in his house. His sister wouldn't let anyone in the house at nighttime. She's, I, that she's another subject. Anyway, I think she saw something that she couldn't deal with, and she's just been nutty ever since. Anyway, but this one night, I'm standing out by my car, and she's yelling, "Get out! Get out of the house!" And this light came shooting through the top of the house, and it was really intimidating. I stood there frozen for about eight hours, all night long, unable to move. So I was so scared, and so I went home. I'd had enough of that since that experience.
 
 [03:09:44] Art Bell:  
 Yes.
@@ -2885,7 +2885,7 @@ Why don't you get an X-ray or an MRI and have them take a look?
 How do I go about doing that? Do I have to tell them something else is wrong? I mean, will they X-ray something like that?
 
 [03:12:23] Art Bell:  
-Yes, they will. You might have to be a little careful about, you know, how you explain it to the doctor. You might just say, " Look, I feel like there might be a foreign object in there. I don't know how it happened. It might have happened when I was sleeping." Don't tell them the whole story. I wouldn't do that.
+Yes, they will. You might have to be a little careful about, you know, how you explain it to the doctor. You might just say, "Look, I feel like there might be a foreign object in there. I don't know how it happened. It might have happened when I was sleeping." Don't tell them the whole story. I wouldn't do that.
 
 [03:12:42] Caller 9:  
 You can feel. You can feel. You can feel a little lump in there, about the size of half a half the pin.
@@ -2936,7 +2936,7 @@ What we'll have is actually NASA trying to save their butt after sending all the
 Think so?
 
 [03:14:34] Caller 10:  
-I think so, sir, because it's be right after the election. The gas prices will go down, and basically we'll be looking at you know, because the face of the Mars, the face on Mars, I think is just somebody like our own society leaving behind a monument to say, " Look, we need to learn from lessons like that. That we need to take care of our planet, or at least learn not to you know kill ourselves."
+I think so, sir, because it's be right after the election. The gas prices will go down, and basically we'll be looking at you know, because the face of the Mars, the face on Mars, I think is just somebody like our own society leaving behind a monument to say, "Look, we need to learn from lessons like that. That we need to take care of our planet, or at least learn not to you know kill ourselves."
 
 [03:14:50] Art Bell:  
 Well, the argument that I found compelling, thank you, from last night, was that there are a number of artifacts here on Earth, done by earlier man, that were also, for inexplicable reasons, obviously only intended to be seen from space, not on the ground. I mean, it's something you wouldn't even see on the ground, but things that could only be seen as you backed away from the planet, or you were beyond its atmosphere and looking down, or even farther back. That's our planet. So why is it unreasonable to assume a prior civilization on Mars would not have, at a very relatively early stage of development, done the very same thing? East of the Rockies, you're on the air.

@@ -130,7 +130,7 @@ Oh, that that's very unnerving.
 Suddenly, be in the shower soaping up and feel the brush of another body next to you.
 
 [00:24:12] Caller 2:  
-Real sensation of something or somebody, and you quickly look out the curtain and no one's there. You quickly lather off and say, " But I know I did." But here again, I oh well, I guess it's my mind. Well, everyone was experiencing these things, but no one told anybody. I didn't for the specific purpose. I didn't want to scare the children. They didn't tell me, thinking as a child, think that if they told me it would come true.
+Real sensation of something or somebody, and you quickly look out the curtain and no one's there. You quickly lather off and say, "But I know I did." But here again, I oh well, I guess it's my mind. Well, everyone was experiencing these things, but no one told anybody. I didn't for the specific purpose. I didn't want to scare the children. They didn't tell me, thinking as a child, think that if they told me it would come true.
 
 [00:24:39] Art Bell:  
 Right.
@@ -164,7 +164,7 @@ No, he didn't even want to deal with it. He didn't want to hear about it. I mean
 Well, we're about out of time. How did it become resolved?
 
 [00:27:13] Caller 2:  
-Well, another priest. We found another priest to come and bless the house. The thing got very agitated. It started throwing things and making noises. And when the priest left, it was still here. We all, my children, just became hysterical. I got a crucifix and very corny, I guess, but I went through the house, sending it back to where it came, and it left. But I was still about two weeks later. Now we're still sleeping together. No one can move. We're paralyzed. No one's eating. No one's going to school. No one's anything. And I'm just saying in my mind, what could it have been? And a voice said, " Your brother." Oh. Sure enough, I called around the last known address he was at. No one had seen him in about 15 years. Somehow, I was able to track him down in San Francisco. He had died two months before.
+Well, another priest. We found another priest to come and bless the house. The thing got very agitated. It started throwing things and making noises. And when the priest left, it was still here. We all, my children, just became hysterical. I got a crucifix and very corny, I guess, but I went through the house, sending it back to where it came, and it left. But I was still about two weeks later. Now we're still sleeping together. No one can move. We're paralyzed. No one's eating. No one's going to school. No one's anything. And I'm just saying in my mind, what could it have been? And a voice said, "Your brother." Oh. Sure enough, I called around the last known address he was at. No one had seen him in about 15 years. Somehow, I was able to track him down in San Francisco. He had died two months before.
 
 [00:28:07] Art Bell:  
 Oh my God! Thank you, thank you very much for the call. Oh, that sends shivers down my spine. That's the kind of thing that does it, and that's the kind of thing that is so frequent. When you hear these stories, it comes again and again. Somebody who's passed away. Somebody who's passed away without leaving a message or finishing something that was so important in their life that it couldn't be ignored even in death. Well, let's break for a moment. Good evening. You're on the air.
@@ -284,7 +284,7 @@ They saw the same person, and I guess the point that I'm getting at is, I see my
 Yeah, do you tend to see her at critical junctures in your life?
 
 [00:36:12] Caller 4:  
-You know, that's funny. You should say that. A month ago, I was in the hospital facing major surgery, and the door opened one night, and she came in and sat on the bed, took my hand, and said, " The doctors are wrong. They've misdiagnosed you. You need to tell them that." The next morning, I asked the doctor to rerun tests because I felt something wasn't right, and sure enough, the tests had come out wrong, and I didn't need surgery.
+You know, that's funny. You should say that. A month ago, I was in the hospital facing major surgery, and the door opened one night, and she came in and sat on the bed, took my hand, and said, "The doctors are wrong. They've misdiagnosed you. You need to tell them that." The next morning, I asked the doctor to rerun tests because I felt something wasn't right, and sure enough, the tests had come out wrong, and I didn't need surgery.
 
 [00:36:36] Art Bell:  
 Oh man! All right, sir, I've got to run. We're out of time, but believe me, that's a that's a prime.
@@ -346,7 +346,7 @@ In a solid form. And it was my biological father, and I had never seen him since
 And you had a conversation with this man?
 
 [00:40:43] Caller 5:  
-Yes, I did. Yes, I did. And what he said? He said not to be afraid. And he said, " Kiss the children for me." And it just it brought tears to my eyes. I was so frightened, and yet I was at peace. It was just amazing.
+Yes, I did. Yes, I did. And what he said? He said not to be afraid. And he said, "Kiss the children for me." And it just it brought tears to my eyes. I was so frightened, and yet I was at peace. It was just amazing.
 
 [00:40:59] Art Bell:  
 Believe me, I understand that cross of emotions. I have got to go. Thank you so much for the story. Did you hear her voice? At the end, did you hear Do you believe that lady? I do. Do you believe these stories? I do. Do you understand what it means? I think I do. Is there life after this one? I think there is. Are these things we don't understand? They certainly are. Are they a little frightening? They absolutely are.
@@ -724,7 +724,7 @@ Okay, thank you. Well, anyway, to make a long story short, we were just joking a
 Tell me something." Had you said this mentally, crying out, or had you said it aloud?
 
 [01:07:37] Caller 13:  
-We were talking about, and I in the conversation, we said I said it out loud. I told him, I said, " Bill, I said, you know, Len, just show me out there, God, if you're out there, make me a believer." And you know, a couple strikes around us, but then, you know, well, that was close. Give me another sign. Make sure that I that you can hear me. You know,
+We were talking about, and I in the conversation, we said I said it out loud. I told him, I said, "Bill, I said, you know, Len, just show me out there, God, if you're out there, make me a believer." And you know, a couple strikes around us, but then, you know, well, that was close. Give me another sign. Make sure that I that you can hear me. You know,
 
 [01:08:00] Art Bell:  
 Well, I'm glad you didn't ask for absolute proof.
@@ -820,7 +820,7 @@ Doing Las Vegas?
 Yes, sir.
 
 [01:13:03] Caller 15:  
-I'd like to relate an experience I had, but first I'd like to see if I can jog your memory. The last time I called in was a year or so ago, and I'd put out a question over the air, and I think the somewhat apropos tonight also. The question that you put out was that night was, " What do you think the purpose of life is?"
+I'd like to relate an experience I had, but first I'd like to see if I can jog your memory. The last time I called in was a year or so ago, and I'd put out a question over the air, and I think the somewhat apropos tonight also. The question that you put out was that night was, "What do you think the purpose of life is?"
 
 [01:13:23] Art Bell:  
 That's right.
@@ -872,7 +872,7 @@ Oh, I wanted to get the story out. Anyway, so I walked into the kitchen, and whi
 We're about to run out of time.
 
 [01:16:35] Caller 15:  
-I went up the stairs slowly, and I got to the head of the stairs. There were two bedrooms. I could not enter either of the bedrooms. I just had to leave. It was became unbearable to be there, even though my mind was saying, " There's nothing wrong here. There's nothing wrong here." I just couldn't stay. It was extremely uncomfortable.
+I went up the stairs slowly, and I got to the head of the stairs. There were two bedrooms. I could not enter either of the bedrooms. I just had to leave. It was became unbearable to be there, even though my mind was saying, "There's nothing wrong here. There's nothing wrong here." I just couldn't stay. It was extremely uncomfortable.
 
 [01:16:50] Art Bell:  
 All right, we're going to have to hold it there. Thank you very much for the call, and good morning. Have you ever had that happen? Something inside of you so strongly compelling you to leave, telling you that something is urgently, terribly, profoundly wrong. Good morning, first time caller line. You're on the air.
@@ -1269,7 +1269,7 @@ And I have no doubt that it's true. He doesn't engage in lying. But my brother w
 People always say that he was fine.
 
 [01:38:10] Caller 22 (Chris):  
-He was, and we were joking about a local casino. There were, I like, and he didn't. He was saying, " Well, if I go in there to cash a check with you, I've got to take a shower because it's so greasy," you know. And he was just joking.
+He was, and we were joking about a local casino. There were, I like, and he didn't. He was saying, "Well, if I go in there to cash a check with you, I've got to take a shower because it's so greasy," you know. And he was just joking.
 
 [01:38:21] Art Bell:  
 Yeah.
@@ -1583,7 +1583,7 @@ She was in the bathroom combing her hair, and she let out a scream like I have n
 Huh.
 
 [02:03:18] Caller 27:  
-And then she said, " I had." She described Lisa right to a T. And she walked out of the bathroom and turned and looked right at Lisa's room and said, " That's her room." Well, the first thing I thought was that these people were trying to play a very sick joke, and got together with a couple other people and were talking about it. And this girl from the band kept wanting to leave. And before she had gone into the bathroom. She had been so excited about playing this gig. Later in the evening, I was standing in Lisa's bedroom, talking to somebody, and I looked into the window and saw her reflection from behind me, and heard her voice asking me to leave. And I left the party, and then later that night, over $10,000 damage was done to that house by people getting out of hand. And I
+And then she said, "I had." She described Lisa right to a T. And she walked out of the bathroom and turned and looked right at Lisa's room and said, "That's her room." Well, the first thing I thought was that these people were trying to play a very sick joke, and got together with a couple other people and were talking about it. And this girl from the band kept wanting to leave. And before she had gone into the bathroom. She had been so excited about playing this gig. Later in the evening, I was standing in Lisa's bedroom, talking to somebody, and I looked into the window and saw her reflection from behind me, and heard her voice asking me to leave. And I left the party, and then later that night, over $10,000 damage was done to that house by people getting out of hand. And I
 
 [02:04:13] Art Bell:  
 Wow,
@@ -1643,7 +1643,7 @@ Anyway, my husband had had commando training. I knew he was going into battle in
 Sure
 
 [02:06:20] Caller 28 (Margaret):  
-I went with a friend of mine down to Alfarra Street, and I didn't I don't believe in fortune telling or anything. Well, maybe I do a little bit now. But anyway, then we went into this fortune teller, and she was listening to a young girl who was there with a sailor, she was through, I said, " Well, I didn't want to rush her or anything, you know." And she says, " Well, that's okay. She all she wanted was find out whether the boy liked her or something like that, you know."
+I went with a friend of mine down to Alfarra Street, and I didn't I don't believe in fortune telling or anything. Well, maybe I do a little bit now. But anyway, then we went into this fortune teller, and she was listening to a young girl who was there with a sailor, she was through, I said, "Well, I didn't want to rush her or anything, you know." And she says, "Well, that's okay. She all she wanted was find out whether the boy liked her or something like that, you know."
 
 [02:06:57] Art Bell:  
 Sure.
@@ -1938,7 +1938,7 @@ But this it's real mundane. He just walks through the place and doesn't bother a
 Sure.
 
 [02:25:13] Caller 33:  
-Very old, very impressive building. everyone I know who lived there was terrified. I mean, literally terrified to go downstairs when it was dark. And you know, it just it was my job, for instance, to go turn on the lights in the morning, Sunday morning. I had to go turn. My dad, many years later, said, " Well, I didn't want your sisters doing that. You know, why do I have to?"
+Very old, very impressive building. everyone I know who lived there was terrified. I mean, literally terrified to go downstairs when it was dark. And you know, it just it was my job, for instance, to go turn on the lights in the morning, Sunday morning. I had to go turn. My dad, many years later, said, "Well, I didn't want your sisters doing that. You know, why do I have to?"
 
 [02:25:39] Art Bell:  
 Well, right, lucky you.
@@ -1962,7 +1962,7 @@ That made and it made it made in fact it made the news here in town. And this ha
 Right?
 
 [02:27:02] Caller 33:  
-Some of those cadets got it in their mind to go down and kill a homeless person. The military academy got closed down because their cadets had committed murder. I went back a couple years ago, and with a friend who also used to live there, we went to the place because she still lives in Santa Barbara. She goes, " Well, it's a coffee house now."
+Some of those cadets got it in their mind to go down and kill a homeless person. The military academy got closed down because their cadets had committed murder. I went back a couple years ago, and with a friend who also used to live there, we went to the place because she still lives in Santa Barbara. She goes, "Well, it's a coffee house now."
 
 [02:27:20] Art Bell:  
 Now that's not just something you get on your mind.
@@ -2069,7 +2069,7 @@ Well, my story is, my son used to come in. He was 19 years old and used to pick 
 Right.
 
 [02:33:43] Caller 35:  
-So one day he said. that he was going to go out of state, and I didn't agree. He says, " Let me go." He says, " I have a premonition that I don't have a lot of life span." I says, "Don't be silly. If it's anybody that's going to go first, it'll be me." He says, " Well," he says, " Promise me if anything happens to me, he says, you'll send me roses." I says, " Oh yeah, and send me lilacs."
+So one day he said. that he was going to go out of state, and I didn't agree. He says, "Let me go." He says, "I have a premonition that I don't have a lot of life span." I says, "Don't be silly. If it's anybody that's going to go first, it'll be me." He says, "Well," he says, "Promise me if anything happens to me, he says, you'll send me roses." I says, "Oh yeah, and send me lilacs."
 
 [02:34:08] Art Bell:  
 Right.
@@ -2162,7 +2162,7 @@ Morning, Art.
 Oh, good morning.
 
 [02:37:16] Caller 36:  
-Yes, I wanted to say when I was a teenager, I was sleeping away, and an endless dream. I was holding up my casket, so I was screaming, and my mother come running in, and she said, " What's the matter?" I said, " I'm holding up a casket," and she said, " Who's in it?" And I said, " Your brother." So in two days, she got the call he had died.
+Yes, I wanted to say when I was a teenager, I was sleeping away, and an endless dream. I was holding up my casket, so I was screaming, and my mother come running in, and she said, "What's the matter?" I said, "I'm holding up a casket," and she said, "Who's in it?" And I said, "Your brother." So in two days, she got the call he had died.
 
 [02:37:43] Art Bell:  
 Oh, how did she? You know, when you told her that in the first place,
@@ -2180,7 +2180,7 @@ She was more or less a psychic herself, and she believed that he had a sunstroke
 Sure.
 
 [02:38:31] Caller 36:  
-And sure enough, the clock used to went bong bong. This time went bong bong. So my mother said, " Hey, she just died, and she did."
+And sure enough, the clock used to went bong bong. This time went bong bong. So my mother said, "Hey, she just died, and she did."
 
 [02:38:44] Art Bell:  
 Well, your mother had the power then.
@@ -2192,13 +2192,13 @@ Yes, the clock really told us that she had died.
 Thank you. Have a good morning. Coincidence? Maybe. All of these stories, coincidence? Not likely. What do you conclude? Wildcard line three, you're on the air.
 
 [02:39:09] Caller 37 (Pat Fitzpatrick):  
-Oh, this is a true story. This is Pat Fitzpatrick from Silver Springs, Nevada. This is a true story about an Irish and a British ghost, and about whom a poem was written by William Butler Yeats called " The Ghost of Roger Casement." In it, Casement was executed by the British and the Irish government since they became independent. Wanted his body every year, they asked for his body, and finally they got the body back thirty years later when a Labour government came to power, but one of Casement's last wishes was, " Do not let my body rest in this place." But which is England?
+Oh, this is a true story. This is Pat Fitzpatrick from Silver Springs, Nevada. This is a true story about an Irish and a British ghost, and about whom a poem was written by William Butler Yeats called "The Ghost of Roger Casement." In it, Casement was executed by the British and the Irish government since they became independent. Wanted his body every year, they asked for his body, and finally they got the body back thirty years later when a Labour government came to power, but one of Casement's last wishes was, "Do not let my body rest in this place." But which is England?
 
 [02:39:53] Art Bell:  
 Yes.
 
 [02:39:53] Caller 37 (Pat Fitzpatrick):  
-Butler wrote the poem. He said, " I can't sleep at night. I hear a knocking on my door. I just cannot sleep." And finally, at the end of it, he says, " It's the ghost of Roger Casement knocking on my door." And then the British guy. And of course, that poem it was published by Yeats just when Ireland was about to go in on the British side in the Second World War, and because the British government had refused to give the body back, the Irish government stayed neutral.
+Butler wrote the poem. He said, "I can't sleep at night. I hear a knocking on my door. I just cannot sleep." And finally, at the end of it, he says, "It's the ghost of Roger Casement knocking on my door." And then the British guy. And of course, that poem it was published by Yeats just when Ireland was about to go in on the British side in the Second World War, and because the British government had refused to give the body back, the Irish government stayed neutral.
 
 [02:40:25] Art Bell:  
 That's quite a story.
