@@ -462,7 +462,7 @@ All right. Listen, take this down, folks. Senator McCain, fax number public, are
 [00:33:45] Unknown Speaker 1:  
 AM 840, KXNT.
 
-[00:34:29] Ross Mitchell:  
+[00:34:29] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:35:38] Art Bell:  
@@ -738,7 +738,7 @@ I remember Paul Smith looking. We were tracking down for Ross Perot was in town,
 [01:32:15] Art Bell:  
 You're gonna have to hold that thought. All right. We'll be right back. Transference. Can you imagine that having to live what the victim is going through in order to try to figure it all out? I could just never do it. I took it home with me every night, and eventually the luggage got too heavy. From the high desert, this is Coast to Coast AM.
 
-[01:33:44] Ross Mitchell:  
+[01:33:44] Ross Mitchell (recording):  
 If you wanna take a ride, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:34:34] Art Bell:  
@@ -846,7 +846,7 @@ So I think because it, I think it's very close to the year two thousand.
 [01:53:02] Art Bell:  
 All right, all right, all right. Ed, hold on. We'll be right back. We're at the top of the hour already. Ed did indeed say that about Y2K. Timelines are the most difficult thing. All remote viewers say that, but Ed has been consistent with what he said about the sun. We'll be right back.
 
-[01:53:50] Ross Mitchell:  
+[01:53:50] Ross Mitchell (recording):  
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:54:13] Art Bell:  
